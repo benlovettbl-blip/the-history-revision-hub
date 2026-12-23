@@ -205,7 +205,7 @@
       },
       {
         "stage": 5,
-        "prose_hash": "58908062b2",
+        "prose_hash": "2f2d23159a",
         "question_hash": "07133fe5a9",
         "passage": [
           {
@@ -246,7 +246,7 @@
           }
         ],
         "watch_out": "Always balance strengths and weaknesses—Weimar had genuinely progressive rights, but Proportional Representation and Article 48 became fatal flaws during crises.",
-        "prose_fp": "94d09d1a"
+        "prose_fp": "e4bf8d00"
       }
     ],
     "lesson_1_2": [
@@ -304,19 +304,19 @@
         "passage": [
           {
             "hint": "Dictated settlement",
-            "bullet": "Allied invasion threats forced signing without negotiation → Germans condemned Versailles as a humiliating Diktat"
+            "bullet": "Allied invasion threats forced signing without talks → Germans condemned Versailles as a humiliating Diktat"
           },
           {
             "hint": "Guilt and debt",
-            "bullet": "Article 231 imposed sole War Guilt and £6.6 billion reparations → fuelled outrage at crippling tribute"
+            "bullet": "Article 231 imposed sole War Guilt and £6.6 billion reparations → fuelled early unpopularity of the Republic"
           },
           {
-            "hint": "Land and military cuts",
-            "bullet": "Losing 13% of European land, all colonies, and capping the army at 100,000 → wounded national pride"
+            "hint": "Lost lands & navy",
+            "bullet": "Lost West Prussia, Posen, Polish Corridor, Danzig, Saar; capped forces at 100,000 men, six battleships, 15,000 sailors, zero submarines"
           },
           {
             "hint": "Betrayal conspiracy",
-            "bullet": "Nationalists spread the Dolchstoss stab-in-the-back myth → falsely blamed socialists and Jews for military defeat"
+            "bullet": "Angry generals spread the stab-in-the-back myth → falsely blamed socialists and Jews for 1918 defeat"
           }
         ],
         "context": [
@@ -344,8 +344,8 @@
           }
         ],
         "watch_out": "In June 1919 Germany signed Article 231 as a blank cheque—Allies fixed the exact £6.6 billion reparations total later in 1921.",
-        "prose_hash": "eb442f30c6",
-        "prose_fp": "b9db5a42",
+        "prose_hash": "03027f656b",
+        "prose_fp": "940f7fec",
         "question_hash": "dae81c88f6"
       },
       {
@@ -1536,19 +1536,19 @@
         "passage": [
           {
             "hint": "Rising Communist vote",
-            "bullet": "Jobless urban workers lifted the KPD past 100 Reichstag seats → terrified property owners with revolution"
+            "bullet": "Ernst Thälmann’s KPD neared six million votes and 100 seats → urged a Soviet Germany"
           },
           {
             "hint": "Street battle chaos",
-            "bullet": "Bloody street brawls between Communist fighters and SA stormtroopers → made Weimar authorities appear impotent"
+            "bullet": "Bloody street fights between Red fighters and SA stormtroopers → made Weimar police look helpless"
           },
           {
-            "hint": "Mittelstand safeguards",
-            "bullet": "Hitler promised anxious shopkeepers and farmers protection from Marxist confiscation and rival department stores"
+            "hint": "Middle-class fear",
+            "bullet": "Red flags sparked terror of a communist takeover → shopkeepers, farmers, and clerks turned right"
           },
           {
-            "hint": "Big business backing",
-            "bullet": "Industrialists such as steel magnate Fritz Thyssen feared Bolshevism → channelled vital donations to the Nazis"
+            "hint": "Propaganda & donors",
+            "bullet": "Goebbels’ Hitler over Germany flights and Fritz Thyssen’s funds widened Nazi reach"
           }
         ],
         "context": [
@@ -1576,9 +1576,9 @@
           }
         ],
         "watch_out": "Large industrialists remained cautious before January 1933—figures like Fritz Thyssen funded Hitler early, though many tycoons still preferred traditional conservatives until Papen’s deal.",
-        "prose_hash": "01a62b2584",
-        "prose_fp": "dd6626ce",
-        "question_hash": "201fef0d97"
+        "prose_hash": "dd37630efc",
+        "prose_fp": "c0731a27",
+        "question_hash": "fc9b8e6848"
       },
       {
         "stage": 4,
@@ -1670,8 +1670,8 @@
           }
         ],
         "watch_out": "July 1932 was the highest share—37.3%—the Nazis won in a free election; Hitler never won a majority vote for Chancellor.",
-        "prose_hash": "99bdf3191f",
-        "prose_fp": "2a453fd7",
+        "prose_hash": "15b3276035",
+        "prose_fp": "6ab6ef05",
         "question_hash": "4c74343f69"
       }
     ],
@@ -2718,8 +2718,8 @@
           }
         ],
         "watch_out": "Left-wing underground cells kept anti-Nazi ideas alive, yet fierce SPD-KPD rivalry and Gestapo arrests prevented them threatening Hitler's grip on power.",
-        "prose_hash": "a7a8c21170",
-        "prose_fp": "efd1ed4b",
+        "prose_hash": "b5142fac3c",
+        "prose_fp": "f2c6eb96",
         "question_hash": "1a91e05bd1"
       },
       {
@@ -3090,16 +3090,16 @@
         "stage": 1,
         "passage": [
           {
-            "hint": "Combat sports focus",
-            "bullet": "Baldur von Schirach's Hitlerjugend put fitness, route marches, and rifle shooting ahead of classroom study"
+            "hint": "Military focus",
+            "bullet": "Baldur von Schirach expanded the Hitler Youth to drill boys aged fourteen to eighteen for armed service"
           },
           {
-            "hint": "Weekend fieldcraft camps",
-            "bullet": "Over eight million members practised route marches, trench map reading, and military signalling"
+            "hint": "Weekend camps",
+            "bullet": "Total youth ranks climbed toward 8 million by 1939 with route marches, map reading, and rifle shooting"
           },
           {
             "hint": "Engraved dagger oath",
-            "bullet": "Fitness graduates received Blood and Honour daggers → cemented personal loyalty to Hitler"
+            "bullet": "Fitness graduates won a Blood and Honour dagger and swore to die for Hitler, curbing family influence"
           }
         ],
         "context": [
@@ -3126,10 +3126,10 @@
             "stem": "Awarding engraved daggers stamped ____________ bound boys emotionally to the Führer above their own families."
           }
         ],
-        "watch_out": "Younger boys aged 10 to 14 joined the Deutsches Jungvolk first before advancing into the full Hitlerjugend at fourteen.",
-        "prose_hash": "9a11a08852",
-        "prose_fp": "c714b379",
-        "question_hash": "c621b9c66f"
+        "watch_out": "Younger boys aged 10 to 14 joined the Deutsches Jungvolk first before advancing into the full Hitler Youth at fourteen.",
+        "prose_hash": "4eb7cdfa24",
+        "prose_fp": "ba3e0a23",
+        "question_hash": "cfd6efd9ef"
       },
       {
         "stage": 2,
@@ -3217,8 +3217,8 @@
           }
         ],
         "watch_out": "Separate the two laws: December 1936 made the HJ the sole official group, whereas March 1939 made membership legally compulsory.",
-        "prose_hash": "b8a509964b",
-        "prose_fp": "4805755b",
+        "prose_hash": "ed62999a4e",
+        "prose_fp": "d2a1a33b",
         "question_hash": "7962ef2cdf"
       },
       {
@@ -3268,7 +3268,7 @@
       },
       {
         "stage": 5,
-        "prose_hash": "9cae43db0b",
+        "prose_hash": "954bf7e6df",
         "question_hash": "c78f4760fd",
         "passage": [
           {
@@ -3309,7 +3309,7 @@
           }
         ],
         "watch_out": "Be specific about how ordinary subjects changed—even maths and biology were warped to teach militarism, hatred of minorities, and devaluation of disabled people.",
-        "prose_fp": "9d6d8ff9"
+        "prose_fp": "6a03df93"
       }
     ],
     "lesson_4_3": [
@@ -3493,13 +3493,13 @@
           }
         ],
         "watch_out": "Ocean cruises mostly went to Party officials and wealthier staff, and zero civilian Volkswagens were delivered before war broke out in 1939.",
-        "prose_hash": "8ee66ecf97",
-        "prose_fp": "d4d95f46",
+        "prose_hash": "835a2c26d0",
+        "prose_fp": "1378e557",
         "question_hash": "8281a013ea"
       },
       {
         "stage": 5,
-        "prose_hash": "491766cac1",
+        "prose_hash": "187f31a7fe",
         "question_hash": "bdfd74f847",
         "passage": [
           {
@@ -3540,7 +3540,7 @@
           }
         ],
         "watch_out": "Never say living standards simply rose or fell for everyone—jobs returned and skilled arms workers earned overtime, yet hours lengthened and food choices shrank.",
-        "prose_fp": "b8902050"
+        "prose_fp": "f53c4e5a"
       }
     ],
     "lesson_4_4": [
@@ -3679,8 +3679,8 @@
           }
         ],
         "watch_out": "Nuremberg defined Jewish identity by grandparents' ancestry rather than synagogue attendance—even practising Christians with three Jewish grandparents were classified as Jews.",
-        "prose_hash": "5e91cce466",
-        "prose_fp": "efa424ae",
+        "prose_hash": "c29d22510c",
+        "prose_fp": "9d93b73a",
         "question_hash": "f8bd362646"
       },
       {
@@ -3777,8 +3777,8 @@
           }
         ],
         "watch_out": "Prior to September 1939, Nazi policy aimed at economic plunder and forced emigration—systematic mass extermination camps began later during World War Two.",
-        "prose_hash": "34e5909b5d",
-        "prose_fp": "7bcb79e6",
+        "prose_hash": "e898662245",
+        "prose_fp": "49297ff3",
         "question_hash": "fd9a3d1381"
       }
     ]

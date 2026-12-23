@@ -1105,7 +1105,7 @@ function generateTextbookHtml(unitData) {
       font-family: var(--font-sans);
     }
     .masthead-title {
-      font-size: 7.2pt;
+      font-size: 7.6pt;
       font-weight: 800;
       letter-spacing: 0.10em;
       color: #ffffff;
@@ -1114,7 +1114,7 @@ function generateTextbookHtml(unitData) {
     .masthead-badge {
       background: rgba(255, 255, 255, 0.15);
       color: #ffffff;
-      font-size: 6.2pt;
+      font-size: 7.5pt;
       font-weight: 700;
       padding: 1.5px 6px;
       border-radius: 2px;
@@ -1131,7 +1131,7 @@ function generateTextbookHtml(unitData) {
       background: rgba(255, 255, 255, 0.15);
       color: #e2e8f0;
       font-family: var(--font-sans);
-      font-size: 6.6pt;
+      font-size: 7.5pt;
       font-weight: 700;
       letter-spacing: 0.08em;
       padding: 1.5px 8px;
@@ -1167,7 +1167,7 @@ function generateTextbookHtml(unitData) {
     }
     .cover-hero-img-box {
       width: 100%;
-      height: 144mm;
+      height: 138mm;
       overflow: hidden;
     }
     .cover-hero-img-box img {
@@ -1179,7 +1179,7 @@ function generateTextbookHtml(unitData) {
     }
     .cover-hero-caption {
       font-family: var(--font-sans);
-      font-size: 6.0pt;
+      font-size: 7.5pt;
       color: #94a3b8;
       background: #0b1329;
       padding: 3px 8px;
@@ -1209,7 +1209,7 @@ function generateTextbookHtml(unitData) {
     }
     .cover-synopsis-badge {
       font-family: var(--font-sans);
-      font-size: 6.6pt;
+      font-size: 7.5pt;
       font-weight: 800;
       color: var(--navy-deep);
       text-transform: uppercase;
@@ -1217,7 +1217,7 @@ function generateTextbookHtml(unitData) {
     }
     .cover-synopsis-tag {
       font-family: var(--font-sans);
-      font-size: 6.2pt;
+      font-size: 7.5pt;
       font-weight: 700;
       color: var(--crimson-accent);
       letter-spacing: 0.04em;
@@ -1235,23 +1235,26 @@ function generateTextbookHtml(unitData) {
     }
 
     .cover-curriculum-strip {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3px 10px;
       background: rgba(255, 255, 255, 0.08);
       border: 1px solid rgba(255, 255, 255, 0.15);
       border-radius: 3px;
-      padding: 4.5px 12px;
+      padding: 4px 8px;
       font-family: var(--font-sans);
-      font-size: 6.0pt;
+      font-size: 7.5pt;
       color: #cbd5e1;
-      white-space: nowrap;
+      white-space: normal;
       margin-bottom: 2.5mm;
     }
     .ccs-item {
       display: flex;
       align-items: center;
       gap: 4px;
+    }
+    .ccs-divider {
+      display: none;
     }
     .ccs-code {
       font-weight: 800;
@@ -1754,24 +1757,24 @@ function generateTextbookHtml(unitData) {
       border: 1px solid #cbd5e1;
       border-left: 3px solid #0f172a;
       border-radius: 3px;
-      padding: 4px 8px;
-      font-size: 7.2pt;
+      padding: 3px 7px;
+      font-size: 7.6pt;
       color: #334155;
-      margin-bottom: 6px;
-      line-height: 1.35;
+      margin-bottom: 4px;
+      line-height: 1.3;
     }
 
     .quiz-grid {
       flex: 1;
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 6px 12px;
+      gap: 4px 10px;
     }
 
     .quiz-card {
       border: 1px solid #cbd5e1;
       border-radius: 4px;
-      padding: 5px 8px;
+      padding: 3.5px 7px;
       background: #ffffff;
       display: flex;
       flex-direction: column;
@@ -1783,18 +1786,18 @@ function generateTextbookHtml(unitData) {
       align-items: baseline;
       justify-content: space-between;
       border-bottom: 1px solid #e2e8f0;
-      padding-bottom: 2px;
-      margin-bottom: 3px;
+      padding-bottom: 1.5px;
+      margin-bottom: 2px;
     }
 
     .quiz-card-topic {
-      font-size: 7.2pt;
+      font-size: 7.5pt;
       font-weight: 700;
       color: #0f172a;
     }
 
     .quiz-card-loc {
-      font-size: 6pt;
+      font-size: 7.5pt;
       color: #64748b;
       font-weight: 600;
     }
@@ -1808,13 +1811,13 @@ function generateTextbookHtml(unitData) {
     }
 
     .quiz-card-list li {
-      font-size: 6.6pt;
-      line-height: 1.25;
+      font-size: 7.5pt;
+      line-height: 1.16;
       color: #1e293b;
       display: flex;
       align-items: flex-start;
       gap: 3px;
-      margin-bottom: 1px;
+      margin-bottom: 0.5px;
     }
 
     .quiz-card-list li:last-child {
@@ -2202,19 +2205,35 @@ function generateTextbookHtml(unitData) {
         }
 
         let up = 0;
-        while (!checkOverflow() && up < 60 && pSize < 13.4) {
-          if (footerTop - getTextBottom() <= 10) break;
+        while (!checkOverflow() && up < 160 && pSize < 15.8) {
+          if (footerTop - getTextBottom() <= 6) break;
           up++;
-          const nextSize = pSize + 0.05;
-          const nextLine = Math.min(1.64, pLine + 0.004);
-          const nextMb = Math.min(11.0, mb + 0.12);
-          const nextBmb = Math.min(11.0, blockMb + 0.12);
+          const nextSize = pSize + 0.025;
+          const nextLine = Math.min(1.78, pLine + 0.003);
+          const nextMb = Math.min(16.5, mb + 0.10);
+          const nextBmb = Math.min(16.5, blockMb + 0.10);
           apply(nextSize, nextLine, nextMb, nextBmb);
           if (checkOverflow()) {
             apply(pSize, pLine, mb, blockMb);
             break;
           }
           pSize = nextSize;
+          pLine = nextLine;
+          mb = nextMb;
+          blockMb = nextBmb;
+        }
+
+        let fine = 0;
+        while (!checkOverflow() && fine < 60 && (footerTop - getTextBottom() > 12)) {
+          fine++;
+          const nextLine = Math.min(1.88, pLine + 0.006);
+          const nextMb = Math.min(18.0, mb + 0.25);
+          const nextBmb = Math.min(18.0, blockMb + 0.25);
+          apply(pSize, nextLine, nextMb, nextBmb);
+          if (checkOverflow()) {
+            apply(pSize, pLine, mb, blockMb);
+            break;
+          }
           pLine = nextLine;
           mb = nextMb;
           blockMb = nextBmb;

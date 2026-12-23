@@ -38,7 +38,7 @@
             "lessonIndex": 0,
             "stageIndex": 0,
             "searchTerm": "Tannenberg",
-            "gloss": "Q3d Core Debate: View 1 argues First World War defeats and economic collapse doomed Tsarism vs View 2 argues Nicholas II’s personal command at Mogilev and Rasputin destroyed loyalty.",
+            "gloss": "Q3d Core Debate: View 1 argues First World War defeats and economic collapse doomed Tsarism vs View 2 argues Nicholas II’s personal command at Mogilev and Rasputin destroyed loyalty. Growing discontent among peasants and town workers; social effects of the war; the Tsar as commander-in-chief.",
             "children": [
               {
                 "id": "kt1_1_s1",
@@ -447,7 +447,7 @@
             "lessonIndex": 1,
             "stageIndex": 0,
             "searchTerm": "Putilov",
-            "gloss": "Q3d Core Debate: View 1 argues spontaneous bread queues and worker strikes toppled Tsarism vs View 2 argues the Petrograd garrison mutiny and Duma/Soviet leadership proved decisive.",
+            "gloss": "Q3d Core Debate: View 1 argues spontaneous bread queues and worker strikes toppled Tsarism vs View 2 argues the Petrograd garrison mutiny and Duma/Soviet leadership proved decisive. Immediate reasons for the February Revolution.",
             "children": [
               {
                 "id": "kt1_2_s1",
@@ -856,7 +856,7 @@
             "lessonIndex": 2,
             "stageIndex": 0,
             "searchTerm": "Dual Control",
-            "gloss": "Q3d Core Debate: View 1 argues Dual Control and Soviet Order Number 1 crippled ministers from birth vs View 2 argues continuing WWI and delaying land reform destroyed their own support.",
+            "gloss": "Q3d Core Debate: View 1 argues Dual Control and Soviet Order Number 1 crippled ministers from birth vs View 2 argues continuing WWI and delaying land reform destroyed their own support. Establishment of the Provisional Government and the problems it faced.",
             "children": [
               {
                 "id": "kt1_3_s1",
@@ -1265,7 +1265,7 @@
             "lessonIndex": 3,
             "stageIndex": 0,
             "searchTerm": "April Theses",
-            "gloss": "Q3d Core Debate: View 1 argues Provisional Government collapse handed power to the Bolsheviks vs View 2 argues Lenin’s April Theses and Trotsky’s MRC coup won October 1917.",
+            "gloss": "Q3d Core Debate: View 1 argues Provisional Government collapse handed power to the Bolsheviks vs View 2 argues Lenin’s April Theses and Trotsky’s MRC coup won October 1917. Bolshevik revolution and reasons for their success.",
             "children": [
               {
                 "id": "kt1_4_s1",
@@ -1557,7 +1557,7 @@
             "lessonIndex": 4,
             "stageIndex": 0,
             "searchTerm": "Sovnarkom",
-            "gloss": "Q3d Core Debate: View 1 argues Sovnarkom’s Peace and Land decrees built early support vs View 2 argues banning rivals, closing the Assembly, and Brest-Litovsk exposed ruthless dictatorship.",
+            "gloss": "Q3d Core Debate: View 1 argues Sovnarkom’s Peace and Land decrees built early support vs View 2 argues banning rivals, closing the Assembly, and Brest-Litovsk exposed ruthless dictatorship. Early Bolshevik decrees of November–December 1917; removal of opposition; main terms of Brest-Litovsk and different reactions in Russia to the Treaty.",
             "children": [
               {
                 "id": "kt2_1_s1",
@@ -2375,7 +2375,7 @@
             "lessonIndex": 6,
             "stageIndex": 0,
             "searchTerm": "War Communism",
-            "gloss": "Q3d Core Debate: View 1 argues Civil War siege forced harsh War Communism and Red Terror vs View 2 argues Bolshevik ideology drove grain seizures, Kronstadt suppression, and one-party rule.",
+            "gloss": "Q3d Core Debate: View 1 argues Civil War siege forced harsh War Communism and Red Terror vs View 2 argues Bolshevik ideology drove grain seizures, Kronstadt suppression, and one-party rule. Bolshevik centralisation; causes of its unpopularity.",
             "children": [
               {
                 "id": "kt2_3_s1",
@@ -2517,7 +2517,7 @@
                 "lessonIndex": 6,
                 "stageIndex": 1,
                 "searchTerm": "prodrazverstka",
-                "gloss": "State control of factories and armed grain requisitioning fed the Red Army but triggered catastrophic famine by 1921.",
+                "gloss": "State control of factories and armed grain requisitioning fed the Red Army but triggered catastrophic famine by 1921. Led by Alexander Antonov in Tambov (1920–21).",
                 "children": [
                   {
                     "id": "kt2_3_s2_w1",
@@ -2649,7 +2649,7 @@
                 "lessonIndex": 6,
                 "stageIndex": 3,
                 "searchTerm": "Kronstadt",
-                "gloss": "Crushing the Kronstadt naval mutiny, banning party factions, and forming the USSR locked in centralised Moscow rule.",
+                "gloss": "Crushing the Kronstadt naval mutiny, banning party factions, and forming the USSR locked in centralised Moscow rule. Heavy casualties saw survivors sent to Solovki camp.",
                 "children": [
                   {
                     "id": "kt2_3_s3_w1",
@@ -2784,7 +2784,7 @@
             "lessonIndex": 7,
             "stageIndex": 0,
             "searchTerm": "NEP",
-            "gloss": "Q3d Core Debate: View 1 argues the NEP and Zhenotdel reforms revived food and expanded rights vs View 2 argues Nepmen, the Scissors Crisis, and easy divorces betrayed socialist ideals.",
+            "gloss": "Q3d Core Debate: View 1 argues the NEP and Zhenotdel reforms revived food and expanded rights vs View 2 argues Nepmen, the Scissors Crisis, and easy divorces betrayed socialist ideals. The New Economic Policy and different reactions to the NEP; changes in education.",
             "children": [
               {
                 "id": "kt2_4_s1",
@@ -3208,7 +3208,7 @@
             "lessonIndex": 8,
             "stageIndex": 0,
             "searchTerm": "Testament",
-            "gloss": "Q3d Core Debate: View 1 argues General Secretary patronage and the Lenin Enrolment secured Stalin’s victory vs View 2 argues rivals’ tactical blunders and hiding Lenin’s Testament handed him power.",
+            "gloss": "Q3d Core Debate: View 1 argues General Secretary patronage and the Lenin Enrolment secured Stalin’s victory vs View 2 argues rivals’ tactical blunders and hiding Lenin’s Testament handed him power. The removal of rivals for the leadership in the years 1924–28.",
             "children": [
               {
                 "id": "kt3_1_s1",
@@ -3617,7 +3617,7 @@
             "lessonIndex": 9,
             "stageIndex": 0,
             "searchTerm": "Kirov",
-            "gloss": "Q3d Core Debate: View 1 argues Stalin directed the Great Terror from above to crush rivals vs View 2 argues local denunciation spirals and NKVD quotas pushed purges out of control.",
+            "gloss": "Q3d Core Debate: View 1 argues Stalin directed the Great Terror from above to crush rivals vs View 2 argues local denunciation spirals and NKVD quotas pushed purges out of control. Conditions in labour camps and the importance of terror.",
             "children": [
               {
                 "id": "kt3_2_s1",
@@ -3627,7 +3627,7 @@
                 "lessonIndex": 9,
                 "stageIndex": 0,
                 "searchTerm": "Show Trials",
-                "gloss": "Sergei Kirov’s December 1934 murder gave Stalin the pretext for three public Show Trials destroying Old Bolsheviks.",
+                "gloss": "Sergei Kirov’s December 1934 murder gave Stalin the pretext for three public Show Trials destroying Old Bolsheviks. Foreshadowed by 1928 Shakhty trial and 1932 Ryutin Platform.",
                 "children": [
                   {
                     "id": "kt3_2_s1_w1",
@@ -3891,7 +3891,7 @@
                 "lessonIndex": 9,
                 "stageIndex": 3,
                 "searchTerm": "Gulag",
-                "gloss": "Purging 35,000 officers weakened Soviet defence while millions of zeks suffered lethal forced labour in the Gulag.",
+                "gloss": "Purging 35,000 officers weakened Soviet defence while millions of zeks suffered lethal forced labour in the Gulag. 13 of 15 army commanders shot; ~2 million in Gulag by 1939.",
                 "children": [
                   {
                     "id": "kt3_2_s3_w1",
@@ -4026,7 +4026,7 @@
             "lessonIndex": 10,
             "stageIndex": 0,
             "searchTerm": "Glavlit",
-            "gloss": "Q3d Core Debate: View 1 argues Glavlit censorship, socialist realism, and the 1936 Constitution masked tyranny vs View 2 argues genuine worker pride and traditional veneration fuelled the Cult of Stalin.",
+            "gloss": "Q3d Core Debate: View 1 argues Glavlit censorship, socialist realism, and the 1936 Constitution masked tyranny vs View 2 argues genuine worker pride and traditional veneration fuelled the Cult of Stalin. Official culture and religion; meaning of the Cult of Stalin, reasons for its introduction and how the Cult of Stalin was achieved.",
             "children": [
               {
                 "id": "kt3_3_s1",
@@ -4727,7 +4727,7 @@
             "lessonIndex": 12,
             "stageIndex": 0,
             "searchTerm": "kolkhozes",
-            "gloss": "Q3d Core Debate: View 1 argues collectivisation doubled state grain deliveries to fund industry vs View 2 argues dekulakisation and livestock slaughter caused millions of famine deaths.",
+            "gloss": "Q3d Core Debate: View 1 argues collectivisation doubled state grain deliveries to fund industry vs View 2 argues dekulakisation and livestock slaughter caused millions of famine deaths. Stalin’s reasons for changes in agriculture; organisation of collectives; mechanisation; widespread opposition and failures of collectivisation.",
             "children": [
               {
                 "id": "kt4_1_s1",
@@ -4737,7 +4737,7 @@
                 "lessonIndex": 12,
                 "stageIndex": 0,
                 "searchTerm": "kolkhozes",
-                "gloss": "Ending the NEP, Stalin sent activists and OGPU police to merge private strips into kolkhozes under MTS control.",
+                "gloss": "Ending the NEP, Stalin sent activists and OGPU police to merge private strips into kolkhozes under MTS control. Distinct kolkhoz (shared produce) vs state sovkhoz (fixed wages); sparked by 1927–28 grain crisis.",
                 "children": [
                   {
                     "id": "kt4_1_s1_w1",
@@ -4869,7 +4869,7 @@
                 "lessonIndex": 12,
                 "stageIndex": 2,
                 "searchTerm": "kulaks",
-                "gloss": "Deporting 1.8 million alleged kulaks provoked women’s riots and mass livestock slaughter across villages.",
+                "gloss": "Deporting 1.8 million alleged kulaks provoked women’s riots and mass livestock slaughter across villages. Over half quit collectives by June 1930 before forced return.",
                 "children": [
                   {
                     "id": "kt4_1_s2_w1",
@@ -5001,7 +5001,7 @@
                 "lessonIndex": 12,
                 "stageIndex": 4,
                 "searchTerm": "Holodomor",
-                "gloss": "Impossible state grain quotas, railway cordons, and exports caused up to seven million famine deaths in 1932–33.",
+                "gloss": "Impossible state grain quotas, railway cordons, and exports caused up to seven million famine deaths in 1932–33. Grain fell 73m to 68m tonnes while exports surged.",
                 "children": [
                   {
                     "id": "kt4_1_s3_w1",
@@ -5136,7 +5136,7 @@
             "lessonIndex": 13,
             "stageIndex": 0,
             "searchTerm": "Gosplan",
-            "gloss": "Q3d Core Debate: View 1 argues Gosplan quadrupled coal and steel to prepare Soviet defence by 1941 vs View 2 argues waste, low living standards, and Gulag labour undermined achievements.",
+            "gloss": "Q3d Core Debate: View 1 argues Gosplan quadrupled coal and steel to prepare Soviet defence by 1941 vs View 2 argues waste, low living standards, and Gulag labour undermined achievements. Stalin’s motives for rapid industrialisation and the failings of the NEP; failures of industrialisation.",
             "children": [
               {
                 "id": "kt4_2_s1",
@@ -5410,7 +5410,7 @@
                 "lessonIndex": 13,
                 "stageIndex": 3,
                 "searchTerm": "Stakhanov",
-                "gloss": "Weight-only targets produced shoddy goods and faked books while Gulag zeks and Stakhanovite quotas drove workers.",
+                "gloss": "Weight-only targets produced shoddy goods and faked books while Gulag zeks and Stakhanovite quotas drove workers. First Plan declared complete in 4 years (1932); oil/pig iron rose despite consumer shortages.",
                 "children": [
                   {
                     "id": "kt4_2_s3_w1",
@@ -5545,7 +5545,7 @@
             "lessonIndex": 14,
             "stageIndex": 0,
             "searchTerm": "kommunalki",
-            "gloss": "Q3d Core Debate: View 1 argues overcrowding, labour laws, and rural serfdom worsened ordinary life vs View 2 argues full employment, healthcare, and Metro palaces brought urban progress.",
+            "gloss": "Q3d Core Debate: View 1 argues overcrowding, labour laws, and rural serfdom worsened ordinary life vs View 2 argues full employment, healthcare, and Metro palaces brought urban progress. Working conditions in towns; differing experiences of social groups.",
             "children": [
               {
                 "id": "kt4_3_s1",
@@ -5555,7 +5555,7 @@
                 "lessonIndex": 14,
                 "stageIndex": 0,
                 "searchTerm": "kommunalki",
-                "gloss": "Twenty million migrants crammed into kommunalki and mud barracks under harsh internal passports and 1940 work laws.",
+                "gloss": "Twenty million migrants crammed into kommunalki and mud barracks under harsh internal passports and 1940 work laws. Average space shrank to 4–5 sq m; real wages fell 40–50% vs 1928.",
                 "children": [
                   {
                     "id": "kt4_3_s1_w1",
@@ -5687,7 +5687,7 @@
                 "lessonIndex": 14,
                 "stageIndex": 2,
                 "searchTerm": "nomenklatura",
-                "gloss": "Kolkhoz peasants lived without passports or wages while nomenklatura elites enjoyed closed stores beside public welfare gains.",
+                "gloss": "Kolkhoz peasants lived without passports or wages while nomenklatura elites enjoyed closed stores beside public welfare gains. Taxed private plots fed much of USSR; literacy passed 80%.",
                 "children": [
                   {
                     "id": "kt4_3_s2_w1",
@@ -6096,7 +6096,7 @@
                 "lessonIndex": 15,
                 "stageIndex": 3,
                 "searchTerm": "Koreans",
-                "gloss": "Reversing 1920s tolerance, Stalin enforced compulsory Russian, NKVD National Operations, and mass borderland deportations.",
+                "gloss": "Reversing 1920s tolerance, Stalin enforced compulsory Russian, NKVD National Operations, and mass borderland deportations. Over a third of nomadic Kazakhs perished in forced settlement.",
                 "children": [
                   {
                     "id": "kt4_4_s3_w1",

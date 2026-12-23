@@ -629,8 +629,8 @@ const unitData = {
         {
           "title": "Weimar Constitution Architecture & Flaws",
           "act": 5,
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Signed in August 1919, the **Weimar Constitution** mixed bold rights with hidden flaws. It promised free speech, a free press, and faith rights, and gave secret votes to all **citizens aged twenty** and over. Voters picked the Reich President **every 7 years** and elected Reichstag MPs to pass laws and taxes.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Yet two built-in flaws weakened the state from birth. **Proportional Representation** gave seats by exact vote share, letting tiny extreme parties win seats and making coalitions fragile. Worse still, **Article 48** let the President bypass the Reichstag and rule by **emergency decree**, creating a legal path toward dictatorship.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Signed in August 1919, the **Weimar Constitution** mixed bold rights with hidden flaws. It promised free speech, a free press, and faith rights, and gave secret votes to all **citizens aged twenty** and over. Voters picked the Reich President **every 7 years** and elected Reichstag MPs to pass laws and taxes.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Yet two built-in flaws weakened the state from birth. **Proportional Representation** gave seats by exact vote share, letting tiny extreme parties win seats and making coalitions fragile. Worse still, **Article 48** let the President bypass the Reichstag and rule by **emergency decree**, creating a legal path toward dictatorship.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Signed in August 1919, the **Weimar Constitution** promised free speech, press, and faith rights, giving secret votes to citizens aged twenty and over. Voters chose the Reich President every 7 years and elected **Reichstag** MPs every four years alongside the **Reichsrat** upper house. The President appointed the Chancellor.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Yet two built-in flaws weakened the state from birth. **Proportional Representation** gave seats by exact vote share, letting tiny extreme parties win seats and making coalitions fragile. Worse still, **Article 48** let the President bypass the Reichstag and rule by emergency decree, creating a legal path toward dictatorship.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Signed in August 1919, the **Weimar Constitution** promised free speech, press, and faith rights, giving secret votes to citizens aged twenty and over. Voters chose the Reich President every 7 years and elected **Reichstag** MPs every four years alongside the **Reichsrat** upper house. The President appointed the Chancellor.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Yet two built-in flaws weakened the state from birth. **Proportional Representation** gave seats by exact vote share, letting tiny extreme parties win seats and making coalitions fragile. Worse still, **Article 48** let the President bypass the Reichstag and rule by emergency decree, creating a legal path toward dictatorship.</p>",
           "sources": [
             {
               "id": "weimar_l1_source_e",
@@ -681,7 +681,7 @@ const unitData = {
               {
                 "rank": "Middle",
                 "title": "Reichstag Deputies & Coalitions",
-                "role": "Passed national laws and taxes, but seat allocation by vote share multiplied fringe parties.",
+                "role": "Elected every 4 years alongside the Reichsrat; President appointed the Chancellor; PR weakened coalitions.",
                 "badge": "Proportional Representation"
               },
               {
@@ -693,7 +693,7 @@ const unitData = {
             ],
             "title": "The August 1919 Weimar Constitution",
             "placement": "stage",
-            "prose_hash": "219827cbf587"
+            "prose_hash": "ce835bf205b6"
           }
         }
       ],
@@ -1410,7 +1410,7 @@ const unitData = {
           "dates": "Aug 1919",
           "question": "Why did proportional representation and Article 48 weaken Weimar?",
           "questionHeading": "Why did proportional representation and Article 48 weaken Weimar?",
-          "prose_hash": "249befbf55"
+          "prose_hash": "434a90ffe3"
         }
       ],
       "causal_domino_spine": {
@@ -1480,7 +1480,7 @@ const unitData = {
             "desc": "The Weimar Constitution was ratified in August 1919, combining universal democratic voting rights with Proportional Representation and Article 48 emergency powers.",
             "connective": "Fostered dozens of splinter parties and weak coalition cabinets, while Article 48 provided a legal mechanism that later enabled authoritarian rule.",
             "question": "Why did proportional representation and Article 48 weaken Weimar?",
-            "prose_hash": "249befbf55"
+            "prose_hash": "434a90ffe3"
           }
         ]
       },
@@ -2285,8 +2285,8 @@ const unitData = {
         {
           "title": "The Treaty of Versailles (The Diktat)",
           "act": 2,
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> On 28 June 1919, Allied threats to restart the war forced German envoys to sign the **Treaty of Versailles**. Hated across Germany as a **<em>Diktat</em>** (dictated peace), its harsh terms fuelled the early unpopularity of the Republic. **Article 231** was the War Guilt Clause, blaming Germany alone and justifying a £6.6 billion reparations bill.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Versailles also took 13% of Germany’s European land and all overseas colonies, cleared troops from the Rhineland, and capped the army at **100,000 men** with no tanks or planes. Angry generals spread the **‘stab in the back’** theory (<em>Dolchstoss</em>), falsely claiming socialists and Jews betrayed an unbeaten army in 1918.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> On 28 June 1919, Allied threats to restart the war forced German envoys to sign the **Treaty of Versailles**. Hated across Germany as a **<em>Diktat</em>** (dictated peace), its harsh terms fuelled the early unpopularity of the Republic. **Article 231** was the War Guilt Clause, blaming Germany alone and justifying a £6.6 billion reparations bill.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Versailles also took 13% of Germany’s European land and all overseas colonies, cleared troops from the Rhineland, and capped the army at **100,000 men** with no tanks or planes. Angry generals spread the **‘stab in the back’** theory (<em>Dolchstoss</em>), falsely claiming socialists and Jews betrayed an unbeaten army in 1918.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> On 28 June 1919, Allied threats forced German envoys to sign the **Treaty of Versailles**. Hated as a **Diktat** (dictated peace), its terms fuelled early unpopularity of the Republic and imposed **Article 231**, blaming Germany alone for a £6.6 billion reparations bill. Germany lost West Prussia, Posen, the Polish Corridor, Danzig, and Saar coalfields.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Versailles took 13% of Germany’s European land, cleared troops from the Rhineland, and capped forces at **100,000 men**, six battleships, 15,000 sailors, and zero submarines. Angry generals spread the **stab in the back** theory, falsely claiming socialists and Jews betrayed an unbeaten army in 1918.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> On 28 June 1919, Allied threats forced German envoys to sign the **Treaty of Versailles**. Hated as a **Diktat** (dictated peace), its terms fuelled early unpopularity of the Republic and imposed **Article 231**, blaming Germany alone for a £6.6 billion reparations bill. Germany lost West Prussia, Posen, the Polish Corridor, Danzig, and Saar coalfields.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Versailles took 13% of Germany’s European land, cleared troops from the Rhineland, and capped forces at **100,000 men**, six battleships, 15,000 sailors, and zero submarines. Angry generals spread the **stab in the back** theory, falsely claiming socialists and Jews betrayed an unbeaten army in 1918.</p>",
           "sources": [
             {
               "id": "weimar_l2_source_b",
@@ -3575,7 +3575,7 @@ const unitData = {
           "dates": "28 Jun 1919",
           "question": "How did the Versailles Treaty foster deep nationalist hatred of the Republic?",
           "questionHeading": "How did the Versailles Treaty foster deep nationalist hatred of the Republic?",
-          "prose_hash": "e7444c9832"
+          "prose_hash": "608cfd82c0"
         },
         {
           "step": 3,
@@ -3702,7 +3702,7 @@ const unitData = {
             "desc": "Allied leaders forced Germany under threat of renewed invasion to sign the Versailles Treaty, imposing Article 231 War Guilt, £6.6bn reparations, and severe land loss.",
             "connective": "Nationalists branded Weimar politicians the \"November Criminals\" and propagated the Dolchstoßlegende, permanently undermining public faith in democracy.",
             "question": "How did the Versailles Treaty foster deep nationalist hatred of the Republic?",
-            "prose_hash": "e7444c9832"
+            "prose_hash": "608cfd82c0"
           },
           {
             "step": 3,
@@ -4957,12 +4957,12 @@ const unitData = {
           "q": "What permanent military restriction did Germany and Western powers jointly reaffirm under the 1925 Locarno Treaties?",
           "options": [
             "Abolition of the British Royal Navy",
-            "Permanent Rhineland demilitarisation",
+            "A troop-free Rhineland backed by all powers",
             "French annexation of the Ruhr",
             "Compulsory German conscription"
           ],
-          "answer": "Permanent Rhineland demilitarisation",
-          "a": "Permanent Rhineland demilitarisation",
+          "answer": "A troop-free Rhineland backed by all powers",
+          "a": "A troop-free Rhineland backed by all powers",
           "explanation": "Affirming permanent Rhineland demilitarisation reassured France of Germany's peaceful intentions and fostered the cooperative 'Spirit of Locarno'."
         },
         {
@@ -12844,8 +12844,8 @@ const unitData = {
         {
           "title": "The Communist Threat & Polarisation",
           "act": 3,
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Deepening poverty boosted backing for the **Communist Party** (**KPD**). By 1932, KPD support neared six million votes and 100 Reichstag seats as angry city workers called for a Soviet Germany. Bloody street fights between Red fighters and **SA** stormtroopers killed dozens monthly, making Weimar police look helpless.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Seeing red flags in factory towns sparked terror of a communist takeover across middle-class Germany. Drawn by Hitler and the Nazis through radio, posters, and **Joseph Goebbels**’ **‘Hitler over Germany’** flights, shopkeepers, farmers, and clerks turned right. Rich industrialists like steel boss **Fritz Thyssen** also gave huge funds.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Deepening poverty boosted backing for the **Communist Party** (**KPD**). By 1932, KPD support neared six million votes and 100 Reichstag seats as angry city workers called for a Soviet Germany. Bloody street fights between Red fighters and **SA** stormtroopers killed dozens monthly, making Weimar police look helpless.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Seeing red flags in factory towns sparked terror of a communist takeover across middle-class Germany. Drawn by Hitler and the Nazis through radio, posters, and **Joseph Goebbels**’ **‘Hitler over Germany’** flights, shopkeepers, farmers, and clerks turned right. Rich industrialists like steel boss **Fritz Thyssen** also gave huge funds.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Deepening poverty boosted the **Communist Party (KPD)** led by **Ernst Thälmann**. By 1932, KPD support neared six million votes and 100 Reichstag seats as angry city workers urged a Soviet Germany. Bloody street fights between Red fighters and **SA** stormtroopers killed dozens monthly, making Weimar police look helpless.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Red flags in factory towns sparked terror of a communist takeover across middle-class Germany. Drawn by radio, posters, and **Joseph Goebbels’** **Hitler over Germany** flights, shopkeepers, farmers, and clerks turned right. Rich industrialists like steel boss Fritz Thyssen also gave huge funds.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Deepening poverty boosted the **Communist Party (KPD)** led by **Ernst Thälmann**. By 1932, KPD support neared six million votes and 100 Reichstag seats as angry city workers urged a Soviet Germany. Bloody street fights between Red fighters and **SA** stormtroopers killed dozens monthly, making Weimar police look helpless.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Red flags in factory towns sparked terror of a communist takeover across middle-class Germany. Drawn by radio, posters, and **Joseph Goebbels’** **Hitler over Germany** flights, shopkeepers, farmers, and clerks turned right. Rich industrialists like steel boss Fritz Thyssen also gave huge funds.</p>",
           "image": "/images/weimar_nazi_germany/kt2/wng_l2_3_b2_berlin_kpd_liebknecht_haus_march.jpg",
           "image_alt": "Columns of uniformed Nazi SA stormtroopers carrying swastika banners marching under police guard directly in front of the KPD headquarters Karl-Liebknecht-Haus in Berlin, covered in giant anti-fascist slogans and portraits of Karl Liebknecht and Rosa Luxemburg",
           "caption": "Street confrontation in Berlin (BnF Gallica): Uniformed SA columns march with swastika banners directly past Communist Party (KPD) headquarters, Karl-Liebknecht-Haus—capturing the street polarisation and fear of communist revolution that drove middle-class voters and industrialists like Fritz Thyssen toward Hitler.",
@@ -12932,8 +12932,8 @@ const unitData = {
         {
           "title": "The July Reichstag Breakthrough",
           "act": 5,
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Fury over the **‘Hunger Chancellor’** and Versailles lifted Nazi election totals fast. Jumping from 12 MPs to **107 seats** in September 1930, Nazis hit their peacetime peak in July 1932. Winning **37.3%** of the national vote and 230 seats, they became the Reichstag’s biggest party.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Hitler had already won **13.4 million votes** against Hindenburg in spring 1932, yet Hindenburg still refused to name the ‘vulgar corporal’ Chancellor in July. Because Nazis and Communists held over half the seats, no democratic majority could govern, leaving power to backroom deals.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Fury over the **‘Hunger Chancellor’** and Versailles lifted Nazi election totals fast. Jumping from 12 MPs to **107 seats** in September 1930, Nazis hit their peacetime peak in July 1932. Winning **37.3%** of the national vote and 230 seats, they became the Reichstag’s biggest party.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Hitler had already won **13.4 million votes** against Hindenburg in spring 1932, yet Hindenburg still refused to name the ‘vulgar corporal’ Chancellor in July. Because Nazis and Communists held over half the seats, no democratic majority could govern, leaving power to backroom deals.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Fury over the **Hunger Chancellor** and Versailles lifted Nazi election totals fast. Jumping from 12 MPs to **107 seats** in September 1930, Nazis hit their peacetime peak in July 1932. Winning **37.3%** of votes and 230 seats, they became the Reichstag’s biggest party.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> In the April 1932 presidential runoff, Hitler won **13.4 million votes**, taking 37% against **Hindenburg’s** 53%. Yet Hindenburg refused to name the ‘vulgar corporal’ Chancellor in July. Because Nazis and Communists held over half the seats, no democratic majority could govern, leaving power to backroom deals.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Fury over the **Hunger Chancellor** and Versailles lifted Nazi election totals fast. Jumping from 12 MPs to **107 seats** in September 1930, Nazis hit their peacetime peak in July 1932. Winning **37.3%** of votes and 230 seats, they became the Reichstag’s biggest party.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> In the April 1932 presidential runoff, Hitler won **13.4 million votes**, taking 37% against **Hindenburg’s** 53%. Yet Hindenburg refused to name the ‘vulgar corporal’ Chancellor in July. Because Nazis and Communists held over half the seats, no democratic majority could govern, leaving power to backroom deals.</p>",
           "sources": [
             {
               "id": "weimar_l7_source_e",
@@ -12998,13 +12998,13 @@ const unitData = {
               },
               {
                 "color": "#dc2626",
-                "detail": "Largest Reichstag party after Hitler won 13.4 million presidential votes.",
+                "detail": "Largest party; Hitler took 37% (13.4m votes) vs Hindenburg’s 53% in April 1932 runoff.",
                 "label": "July 1932 NSDAP",
                 "percent": 100,
                 "value_label": "230 seats (37.3%)"
               }
             ],
-            "prose_hash": "e7c9b18e142c"
+            "prose_hash": "5ed7ef425113"
           }
         }
       ],
@@ -13781,7 +13781,7 @@ const unitData = {
             }
           ],
           "model_sentence": "Propaganda director <strong>Joseph Goebbels propaganda</strong> innovated modern campaigning through pioneering <strong>'Hitler over Germany' flights</strong> by aeroplane alongside pervasive <strong>radio & mass posters</strong> promising work and bread.",
-          "heading": "How did fear of a Communist revolution drive middle-class voters toward the Nazis?",
+          "heading": "How did fear of a communist takeover drive middle-class voters right?",
           "date": "1930–1932",
           "step": 3,
           "key_terms": [
@@ -13795,9 +13795,9 @@ const unitData = {
               "term": "Industrialist financial backing"
             }
           ],
-          "question": "How did fear of a Communist revolution drive middle-class voters toward the Nazis?",
-          "questionHeading": "How did fear of a Communist revolution drive middle-class voters toward the Nazis?",
-          "prose_hash": "458e7d5762"
+          "question": "How did fear of a communist takeover drive middle-class voters right?",
+          "questionHeading": "How did fear of a communist takeover drive middle-class voters right?",
+          "prose_hash": "095b406d62"
         },
         {
           "stage": 4,
@@ -13882,7 +13882,7 @@ const unitData = {
           "step": 5,
           "question": "Why did the Nazis become the largest party yet remain excluded from power?",
           "questionHeading": "Why did the Nazis become the largest party yet remain excluded from power?",
-          "prose_hash": "d2bc8eff22"
+          "prose_hash": "a5706c90ae"
         }
       ],
       "causal_domino_spine": {
@@ -13925,8 +13925,8 @@ const unitData = {
             "trigger": "The Communist Party surged to 100 Reichstag seats, terrifying middle-class shopkeepers and wealthy industrialists into backing the Nazis as a bulwark.",
             "desc": "The Communist Party surged to 100 Reichstag seats, terrifying middle-class shopkeepers and wealthy industrialists into backing the Nazis as a bulwark.",
             "connective": "Created \"negative cohesion\", mobilising millions of anti-communist protest votes and business campaign donations for Hitler.",
-            "question": "How did fear of a Communist revolution drive middle-class voters toward the Nazis?",
-            "prose_hash": "458e7d5762"
+            "question": "How did fear of a communist takeover drive middle-class voters right?",
+            "prose_hash": "095b406d62"
           },
           {
             "step": 4,
@@ -13952,7 +13952,7 @@ const unitData = {
             "desc": "The Nazis won 230 seats (37.3%) to become the largest party in the Reichstag, though Hindenburg initially refused to appoint Hitler Chancellor.",
             "connective": "Made parliamentary government impossible without Nazi participation, triggering the backstairs political intrigues of late 1932.",
             "question": "Why did the Nazis become the largest party yet remain excluded from power?",
-            "prose_hash": "d2bc8eff22"
+            "prose_hash": "a5706c90ae"
           }
         ]
       },
@@ -19514,12 +19514,12 @@ const unitData = {
           "tier": "schema",
           "question": "How did Nazi treatment of Christian Churches change once Hitler’s regime felt secure in power?",
           "options": [
-            "Initial Catholic agreements gave way to broken promises, priest trials, and a centralised Protestant church",
+            "Hitler broke Concordat promises, staged priest trials, and created one united Protestant Reich Church",
             "Hitler honoured the 1933 Vatican Concordat while closing all German Christian rallies",
             "Six thousand Confessional pastors merged voluntarily into Ludwig Müller’s Reich Church",
             "Gestapo officers protected Catholic schools in exchange for sermons backing Nazi racial policy"
           ],
-          "answer": "Initial Catholic agreements gave way to broken promises, priest trials, and a centralised Protestant church",
+          "answer": "Hitler broke Concordat promises, staged priest trials, and created one united Protestant Reich Church",
           "explanation": "After buying early neutrality via the 1933 Concordat, the regime attacked Catholic schools and tried to Nazify Protestants, provoking Niemöller’s resistance."
         },
         {
@@ -19702,7 +19702,7 @@ const unitData = {
               }
             },
             "inWorkbook": true,
-            "examiner_tip": "Q2 Explain Why (12m): Write 3 analytical PEEL paragraphs linking causes directly to the outcome. Avoid chronological storytelling (\"narrative drift\"), and do NOT write a \"most important factor\" conclusion (0 marks for prioritisation on Q2). Address at least 3 aspects of content to reach Level 4."
+            "examiner_tip": "Q2 Explain Why (12m): Write 3 analytical PEEL paragraphs linking causes directly to the outcome. Avoid chronological storytelling (\"narrative drift\"), and do NOT write a \"most important factor\" conclusion (0 marks for prioritisation on Q2). Address at least 3 aspects of content to reach Level 4. June 2026+ Issue 6 Erratum: Pearson moved Nazi policies towards the Churches (Concordat & Reich Church) from KT 3.2 into KT 3.3 for exams from June 2026 onward."
           },
           {
             "tariff": "8 marks",
@@ -20766,6 +20766,12 @@ const unitData = {
             "explanation": "In 1933, Hitler tried to centralise Germany’s Protestants into a single Nazified Reich Church under Reich Bishop Ludwig Müller."
           },
           {
+            "stage": 5,
+            "question": "What was the name of the illegal, breakaway Protestant church set up in opposition to the Nazis?",
+            "answer": "The Confessional Church",
+            "explanation": "Founded in May 1934 by Pastor Martin Niemöller and Dietrich Bonhoeffer, the Confessional Church resisted Nazi interference in Protestant churches."
+          },
+          {
             "stage": 2,
             "tier": "schema",
             "question": "How could barely 30,000 secret state police officers control a population of nearly seventy million?",
@@ -20778,13 +20784,6 @@ const unitData = {
             "question": "How did the Nazi regime strip ordinary citizens of fair legal protection by 1934?",
             "answer": "Sacking democratic judges, ending jury trials, and locking critics up without trial",
             "explanation": "Nazifying the legal profession, creating the jury-free People’s Court, and placing Gestapo arrests above law ended impartial justice."
-          },
-          {
-            "stage": 4,
-            "tier": "schema",
-            "question": "How did Nazi treatment of Christian Churches change once Hitler’s regime felt secure in power?",
-            "answer": "Initial Catholic agreements gave way to broken promises, priest trials, and a centralised Protestant church",
-            "explanation": "After buying early neutrality via the 1933 Concordat, the regime attacked Catholic schools and tried to Nazify Protestants, provoking Niemöller’s resistance."
           }
         ]
       },
@@ -23056,7 +23055,7 @@ const unitData = {
               {
                 "rank": "Tier 1 • Fewest",
                 "title": "Underground Political Resistance",
-                "role": "Sopade couriers, SPD, and Communist cells ran factory slow-downs, sabotage, and secret leaflets.",
+                "role": "Sopade couriers, banned SPD and KPD cells ran go-slows, sabotage and leaflets; Gestapo jailed thousands before 1939.",
                 "badge": "Sabotage"
               },
               {
@@ -23080,14 +23079,14 @@ const unitData = {
             ],
             "title": "Conformity, Dissent and Resistance (1933–1939)",
             "placement": "post_stage_5",
-            "prose_hash": "e3a070b1eb2b"
+            "prose_hash": "da3b3987dd6e"
           }
         },
         {
           "title": "Left-Wing Underground Workers’ Resistance",
           "act": 2,
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Determined political resistance came mostly from banned left-wing workers’ parties after 1933. From Prague offices, **Sopade (SPD in Exile)** leaders gathered secret mood reports from couriers inside Germany. Activists also smuggled tiny anti-Nazi papers across borders inside soap wrappers and bike frames.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Inside Ruhr mines and Hamburg docks, secret Communist and Socialist cells ran go-slows, plant sabotage, and illegal leaflets exposing war plans. Yet bitter socialist-communist splits crippled both groups. Deep Gestapo spying also sent thousands of brave couriers to camps or the axe before 1939.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Determined political resistance came mostly from banned left-wing workers’ parties after 1933. From Prague offices, **Sopade (SPD in Exile)** leaders gathered secret mood reports from couriers inside Germany. Activists also smuggled tiny anti-Nazi papers across borders inside soap wrappers and bike frames.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Inside Ruhr mines and Hamburg docks, secret Communist and Socialist cells ran go-slows, plant sabotage, and illegal leaflets exposing war plans. Yet bitter socialist-communist splits crippled both groups. Deep Gestapo spying also sent thousands of brave couriers to camps or the axe before 1939.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Determined political resistance came chiefly from banned left-wing workers’ parties after 1933. From Prague offices, **Sopade (SPD in Exile)** leaders collected secret mood reports carried across borders by brave couriers. Activists also smuggled illegal anti-Nazi papers and leaflets inside soap wrappers and bicycle frames.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Inside Ruhr mines and Hamburg docks, secret **Communist and Socialist cells** ran go-slows, machine sabotage, and anti-war leaflets. Bitter SPD and KPD splits crippled unity against Hitler. Deep **Gestapo** spying infiltrated cells repeatedly, sending thousands of underground workers to concentration camps or execution before September 1939.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Determined political resistance came chiefly from banned left-wing workers’ parties after 1933. From Prague offices, **Sopade (SPD in Exile)** leaders collected secret mood reports carried across borders by brave couriers. Activists also smuggled illegal anti-Nazi papers and leaflets inside soap wrappers and bicycle frames.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Inside Ruhr mines and Hamburg docks, secret **Communist and Socialist cells** ran go-slows, machine sabotage, and anti-war leaflets. Bitter SPD and KPD splits crippled unity against Hitler. Deep **Gestapo** spying infiltrated cells repeatedly, sending thousands of underground workers to concentration camps or execution before September 1939.</p>",
           "sources": [
             {
               "id": "weimar_l12_source_a",
@@ -24298,7 +24297,7 @@ const unitData = {
           "step": 2,
           "question": "How did outlawed Communist and Socialist cells maintain clandestine resistance?",
           "questionHeading": "How did outlawed Communist and Socialist cells maintain clandestine resistance?",
-          "prose_hash": "f82d505881",
+          "prose_hash": "fe24410232",
           "theme": "Left-Wing Underground"
         },
         {
@@ -24445,7 +24444,7 @@ const unitData = {
             "desc": "Outlawed socialist and communist cells distributed secret anti-Nazi pamphlets and sabotaged factory lines, but remained crippled by division and Gestapo arrests.",
             "connective": "Maintained clandestine ideological defiance without being able to threaten the regime’s hold on state power.",
             "question": "How did outlawed Communist and Socialist cells maintain clandestine resistance?",
-            "prose_hash": "f82d505881",
+            "prose_hash": "fe24410232",
             "theme": "Left-Wing Underground"
           },
           {
@@ -27005,7 +27004,7 @@ const unitData = {
           "id": "block_1",
           "decimal": "[4.2.1]",
           "title": "The Hitler Youth (Hitlerjugend) for Boys",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Nazi aims towards the young tried to shape German children from age ten into tough soldiers and loyal mothers. Named Reich Youth Leader in 1933, **Baldur von Schirach** ran the **Hitler Youth** (<em>Hitlerjugend</em>) to train boys aged fourteen to eighteen for armed service.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> As total youth ranks hit roughly **8 million** by 1939, boys swapped free weekends for camp life, route marches, map reading, and rifle shooting. Boys who passed tough fitness tests won a sheath dagger marked **<em>Blood and Honour</em>** and swore to die for Hitler.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Nazi aims towards the young tried to shape German children from age ten into tough soldiers and loyal mothers. Named Reich Youth Leader in 1933, **Baldur von Schirach** expanded the **Hitler Youth** to drill boys aged fourteen to eighteen for armed service.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Total youth ranks climbed toward **8 million** by 1939. Boys swapped free weekends for camp life, route marches, map reading, and rifle shooting, leaving little room for family influence. Boys who passed tough fitness tests won a sheath dagger marked **Blood and Honour** and swore to die for Hitler.</p>",
           "image": "/images/weimar_nazi_germany/kt4/wng_kt4_l14_b0_hj_march_camp_1937.jpg",
           "image_alt": "Column of uniformed Hitlerjugend boys carrying field packs marching beside railway carriages toward their spring camp in Venusberg (23 March 1937)",
           "caption": "Hitlerjugend Departure for Spring Field Camp (23 March 1937): Uniformed boys carrying heavy rucksacks and rolled blankets march from the railway station toward camp drills—conditioning teenagers aged 14–18 in route marches, map-reading, and military obedience.",
@@ -27044,7 +27043,7 @@ const unitData = {
             "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Nazi aims towards the young tried to shape German children from age ten into tough soldiers and loyal mothers. Named Reich Youth Leader in 1933, **Baldur von Schirach** ran the **Hitler Youth** (<em>Hitlerjugend</em>) to train boys aged fourteen to eighteen for armed service.</p>",
             "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> As total youth ranks hit roughly **8 million** by 1939, boys swapped free weekends for camp life, route marches, map reading, and rifle shooting. Boys who passed tough fitness tests won a sheath dagger marked **<em>Blood and Honour</em>** and swore to die for Hitler.</p>"
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Nazi aims towards the young tried to shape German children from age ten into tough soldiers and loyal mothers. Named Reich Youth Leader in 1933, **Baldur von Schirach** ran the **Hitler Youth** (<em>Hitlerjugend</em>) to train boys aged fourteen to eighteen for armed service.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> As total youth ranks hit roughly **8 million** by 1939, boys swapped free weekends for camp life, route marches, map reading, and rifle shooting. Boys who passed tough fitness tests won a sheath dagger marked **<em>Blood and Honour</em>** and swore to die for Hitler.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Nazi aims towards the young tried to shape German children from age ten into tough soldiers and loyal mothers. Named Reich Youth Leader in 1933, **Baldur von Schirach** expanded the **Hitler Youth** to drill boys aged fourteen to eighteen for armed service.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Total youth ranks climbed toward **8 million** by 1939. Boys swapped free weekends for camp life, route marches, map reading, and rifle shooting, leaving little room for family influence. Boys who passed tough fitness tests won a sheath dagger marked **Blood and Honour** and swore to die for Hitler.</p>",
           "act": 1,
           "act_title": "Stage 1: The Hitler Youth (Hitlerjugend) for Boys"
         },
@@ -27099,7 +27098,7 @@ const unitData = {
           "id": "block_3",
           "decimal": "[4.2.3]",
           "title": "Compulsory Youth Membership & Resistance",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> At first, joining the **Hitler Youth** (<em>Hitlerjugend</em>, or **HJ**) stayed open by choice, though school pressure pushed millions to sign up. Soon outside scout troops, sports clubs, and Protestant youth groups were banned or folded in. Meanwhile, Catholic youth clubs faced constant Gestapo harassment.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> In December **1936**, the **Law for the Hitler Youth** made the HJ Germany’s sole state youth movement. A stricter March 1939 law made membership legally forced for all ten-to-eighteen-year-olds. Yet endless drill bored many teens, sparking quiet defiance among the **Edelweiss Pirates**.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> At first, joining the **Hitler Youth** stayed open by choice, though fierce school pressure pushed millions to sign up. Soon independent scout troops, sports clubs, and Protestant youth groups were banned or folded in. Meanwhile, Catholic youth clubs endured constant **Gestapo** harassment and closure threats.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> In December **1936**, the **Law for the Hitler Youth** made it Germany’s sole state youth movement. A stricter March 1939 law made membership legally compulsory for all ten-to-eighteen-year-olds. Yet endless drill bored many teens, sparking quiet defiance among working-class **Edelweiss Pirates**.</p>",
           "image_alt": "Massed ranks of Deutsches Jungvolk boys ('Pimpfe') and BDM girls assembled in uniform on the Tübingen market square on 1 May 1937",
           "caption": "Compulsory Youth Mobilisation on May Day, Tübingen (1 May 1937): Following the December 1936 Hitler Youth Law and rival club bans, entire cohorts of 10-to-14-year-old Jungvolk boys and BDM girls were marshalled under adult youth officers—made strictly compulsory by the March 1939 Youth Service Decree.",
           "theme_heading": "Compulsory Youth Membership & Resistance",
@@ -27165,7 +27164,7 @@ const unitData = {
             "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> At first, joining the **Hitler Youth** (<em>Hitlerjugend</em>, or **HJ**) stayed open by choice, though school pressure pushed millions to sign up. Soon outside scout troops, sports clubs, and Protestant youth groups were banned or folded in. Meanwhile, Catholic youth clubs faced constant Gestapo harassment.</p>",
             "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> In December **1936**, the **Law for the Hitler Youth** made the HJ Germany’s sole state youth movement. A stricter March 1939 law made membership legally forced for all ten-to-eighteen-year-olds. Yet endless drill bored many teens, sparking quiet defiance among the **Edelweiss Pirates**.</p>"
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> At first, joining the **Hitler Youth** (<em>Hitlerjugend</em>, or **HJ**) stayed open by choice, though school pressure pushed millions to sign up. Soon outside scout troops, sports clubs, and Protestant youth groups were banned or folded in. Meanwhile, Catholic youth clubs faced constant Gestapo harassment.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> In December **1936**, the **Law for the Hitler Youth** made the HJ Germany’s sole state youth movement. A stricter March 1939 law made membership legally forced for all ten-to-eighteen-year-olds. Yet endless drill bored many teens, sparking quiet defiance among the **Edelweiss Pirates**.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> At first, joining the **Hitler Youth** stayed open by choice, though fierce school pressure pushed millions to sign up. Soon independent scout troops, sports clubs, and Protestant youth groups were banned or folded in. Meanwhile, Catholic youth clubs endured constant **Gestapo** harassment and closure threats.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> In December **1936**, the **Law for the Hitler Youth** made it Germany’s sole state youth movement. A stricter March 1939 law made membership legally compulsory for all ten-to-eighteen-year-olds. Yet endless drill bored many teens, sparking quiet defiance among working-class **Edelweiss Pirates**.</p>",
           "act": 3,
           "act_title": "Stage 3: Compulsory Youth Membership & Resistance",
           "image": "/images/weimar_nazi_germany/kt4/wng_kt4_l14_b2_jungvolk_bdm_compulsory_1937.jpg",
@@ -27193,7 +27192,7 @@ const unitData = {
           "id": "block_5",
           "decimal": "[4.2.5]",
           "title": "Indoctrinating the Curriculum & Elite Schools",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Education chief Bernhard Rust rewrote the school **curriculum** so every subject taught race pride, motherhood, and war readiness. Sport hours doubled to 15% of the week. Rewritten history books painted Germany’s past as a constant fight against Jewish foes and praised eastern living space.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Forced **racial biology** taught pupils to measure skulls with callipers. Even maths books set sums on bomb drops and the state cost of caring for disabled citizens. Beside state schools, SS boarding schools called **Napolas** trained handpicked boys as future army and party commanders.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Education chief Bernhard Rust rewrote the school **curriculum** so every subject taught race pride, motherhood, and war readiness. Sport hours doubled to 15% of the week. Rewritten history painted Germany’s past as a constant fight against Jewish foes and praised eastern living space.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Forced **racial biology** and **eugenics** taught pupils to measure skulls with callipers. Maths books set sums on bomb drops and the state cost of caring for disabled citizens. Elite academies—SS **Napolas**, Adolf Hitler Schools, and Order Castles—trained handpicked boys as future commanders.</p>",
           "theme_heading": "Indoctrinating the Curriculum & Elite Schools",
           "sources": [
             {
@@ -27229,14 +27228,14 @@ const unitData = {
             "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Education chief Bernhard Rust rewrote the school **curriculum** so every subject taught race pride, motherhood, and war readiness. Sport hours doubled to 15% of the week. Rewritten history books painted Germany’s past as a constant fight against Jewish foes and praised eastern living space.</p>",
             "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Forced **racial biology** taught pupils to measure skulls with callipers. Even maths books set sums on bomb drops and the state cost of caring for disabled citizens. Beside state schools, SS boarding schools called **Napolas** trained handpicked boys as future army and party commanders.</p>"
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Education chief Bernhard Rust rewrote the school **curriculum** so every subject taught race pride, motherhood, and war readiness. Sport hours doubled to 15% of the week. Rewritten history books painted Germany’s past as a constant fight against Jewish foes and praised eastern living space.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Forced **racial biology** taught pupils to measure skulls with callipers. Even maths books set sums on bomb drops and the state cost of caring for disabled citizens. Beside state schools, SS boarding schools called **Napolas** trained handpicked boys as future army and party commanders.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Education chief Bernhard Rust rewrote the school **curriculum** so every subject taught race pride, motherhood, and war readiness. Sport hours doubled to 15% of the week. Rewritten history painted Germany’s past as a constant fight against Jewish foes and praised eastern living space.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Forced **racial biology** and **eugenics** taught pupils to measure skulls with callipers. Maths books set sums on bomb drops and the state cost of caring for disabled citizens. Elite academies—SS **Napolas**, Adolf Hitler Schools, and Order Castles—trained handpicked boys as future commanders.</p>",
           "act": 5,
           "act_title": "Stage 5: Indoctrinating the Curriculum & Elite Schools",
           "concept_widget": {
             "cards": [
               {
                 "badge": "Racial Biology",
-                "summary": "Compulsory lessons taught pupils to measure skulls with callipers and absorb racial pride.",
+                "summary": "Compulsory racial biology and eugenics taught pupils to measure skulls with callipers.",
                 "title": "Skull Measurements & Race"
               },
               {
@@ -27251,8 +27250,8 @@ const unitData = {
               },
               {
                 "badge": "Napolas",
-                "summary": "SS-supervised academies trained handpicked boys as ruthless future military and party commanders.",
-                "title": "Elite SS Boarding Schools"
+                "summary": "SS Napolas, Adolf Hitler Schools and Order Castles trained handpicked boys as future commanders.",
+                "title": "Napolas & Elite Academies"
               }
             ],
             "discussion_prompt": "Why did Nazi educators alter mathematics and physical education alongside history and biology?",
@@ -27260,7 +27259,7 @@ const unitData = {
             "eyebrow": "Nazified Schooling",
             "title": "Bernhard Rust’s Rewritten Curriculum (1933–1939)",
             "placement": "stage",
-            "prose_hash": "7131e4515750"
+            "prose_hash": "4e25c345666e"
           }
         }
       ],
@@ -27864,12 +27863,12 @@ const unitData = {
             }
           ],
           "model_sentence": "Male youth were indoctrinated in the <strong>Hitlerjugend for boys</strong>, focusing on rigorous <strong>military drill & camping</strong> expeditions designed as physical <strong>preparation for armed forces</strong> conscription.",
-          "heading": "How did the Hitlerjugend train German boys for war and obedience?",
+          "heading": "How did the Hitler Youth train German boys for war and obedience?",
           "date": "Hitler Youth (Boys)",
           "step": 1,
-          "question": "How did the Hitlerjugend train German boys for war and obedience?",
-          "questionHeading": "How did the Hitlerjugend train German boys for war and obedience?",
-          "prose_hash": "8f2558c547",
+          "question": "How did the Hitler Youth train German boys for war and obedience?",
+          "questionHeading": "How did the Hitler Youth train German boys for war and obedience?",
+          "prose_hash": "4c3aa3e443",
           "theme": "Hitler Youth (Boys)"
         },
         {
@@ -27945,7 +27944,7 @@ const unitData = {
           "step": 3,
           "question": "Why did the regime make youth group attendance legally compulsory in 1939?",
           "questionHeading": "Why did the regime make youth group attendance legally compulsory in 1939?",
-          "prose_hash": "f1ca6a186b",
+          "prose_hash": "bf71819546",
           "theme": "Compulsory Membership"
         },
         {
@@ -28021,7 +28020,7 @@ const unitData = {
           "step": 5,
           "question": "How were academic subjects rewritten to reinforce racial theory and militarism?",
           "questionHeading": "How were academic subjects rewritten to reinforce racial theory and militarism?",
-          "prose_hash": "cb5a89d529",
+          "prose_hash": "407d37afd1",
           "theme": "Curriculum & Napolas"
         }
       ],
@@ -28039,8 +28038,8 @@ const unitData = {
             "trigger": "Boys were drilled in trench warfare, map reading, and small-bore rifle shooting, swearing personal loyalty to Hitler upon receiving their pocket knives.",
             "desc": "Boys were drilled in trench warfare, map reading, and small-bore rifle shooting, swearing personal loyalty to Hitler upon receiving their pocket knives.",
             "connective": "Prepared German boys physically and psychologically for future combat service in the armed forces.",
-            "question": "How did the Hitlerjugend train German boys for war and obedience?",
-            "prose_hash": "8f2558c547",
+            "question": "How did the Hitler Youth train German boys for war and obedience?",
+            "prose_hash": "4c3aa3e443",
             "theme": "Hitler Youth (Boys)"
           },
           {
@@ -28068,7 +28067,7 @@ const unitData = {
             "desc": "The regime banned rival church youth groups and made attendance legally compulsory in 1939, enrolling 8.2 million children into state uniforms.",
             "connective": "Monopolised young people’s leisure time while sparking resentment among rebellious gangs like the Edelweiss Pirates.",
             "question": "Why did the regime make youth group attendance legally compulsory in 1939?",
-            "prose_hash": "f1ca6a186b",
+            "prose_hash": "bf71819546",
             "theme": "Compulsory Membership"
           },
           {
@@ -28096,7 +28095,7 @@ const unitData = {
             "desc": "Schools allocated 15% of time to PE, militarised maths word problems, taught racial science with skull calipers, and trained leaders in Napolas.",
             "connective": "Subverted intellectual inquiry into racial conditioning and military obedience across an entire generation.",
             "question": "How were academic subjects rewritten to reinforce racial theory and militarism?",
-            "prose_hash": "cb5a89d529",
+            "prose_hash": "407d37afd1",
             "theme": "Curriculum & Napolas"
           }
         ]
@@ -28997,8 +28996,8 @@ const unitData = {
         {
           "title": "Strength Through Joy (KdF) & Beauty of Labour (SdA)",
           "act": 4,
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> After banning **Trade Unions** inside the **German Labour Front (DAF)**, **Robert Ley** launched two workplace schemes to keep workers loyal. These were Strength Through Joy (<em>Kraft durch Freude</em>, KdF) and Beauty of Labour (<em>Schönheit der Arbeit</em>, SdA). Strength Through Joy gave out cheap theatre seats, sports clubs, hikes, and cruises to Madeira and Norway.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> **Beauty of Labour** pushed factory owners to fit brighter lights, hot showers, and clean canteens, though staff often scrubbed and painted unpaid after shifts. KdF also ran the **Volkswagen savings scheme** for a People’s Car. Over 336,000 workers paid weekly stamps, yet factories built army trucks in 1939 and nobody got a car.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> After banning **Trade Unions** inside the **German Labour Front (DAF)**, **Robert Ley** launched two workplace schemes to keep workers loyal. These were Strength Through Joy (<em>Kraft durch Freude</em>, KdF) and Beauty of Labour (<em>Schönheit der Arbeit</em>, SdA). Strength Through Joy gave out cheap theatre seats, sports clubs, hikes, and cruises to Madeira and Norway.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> **Beauty of Labour** pushed factory owners to fit brighter lights, hot showers, and clean canteens, though staff often scrubbed and painted unpaid after shifts. KdF also ran the **Volkswagen savings scheme** for a People’s Car. Over 336,000 workers paid weekly stamps, yet factories built army trucks in 1939 and nobody got a car.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> After banning **Trade Unions** inside the **German Labour Front (DAF)**, **Robert Ley** ran two schemes to keep workers loyal. Strength Through Joy gave out cheap theatre seats, hikes, and sports clubs. Around 130,000 workers took subsidised sea cruises to Madeira and Norway.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> **Beauty of Labour** pushed owners to fit brighter lights, hot showers, and clean canteens, though staff often scrubbed unpaid after shifts. KdF also ran the **Volkswagen savings scheme** for a People’s Car. Over 336,000 workers paid weekly stamps, yet factories built army trucks in 1939 and nobody got a car.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> After banning **Trade Unions** inside the **German Labour Front (DAF)**, **Robert Ley** ran two schemes to keep workers loyal. Strength Through Joy gave out cheap theatre seats, hikes, and sports clubs. Around 130,000 workers took subsidised sea cruises to Madeira and Norway.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> **Beauty of Labour** pushed owners to fit brighter lights, hot showers, and clean canteens, though staff often scrubbed unpaid after shifts. KdF also ran the **Volkswagen savings scheme** for a People’s Car. Over 336,000 workers paid weekly stamps, yet factories built army trucks in 1939 and nobody got a car.</p>",
           "act_title": "Stage 4: Strength Through Joy (KdF) & Beauty of Labour (SdA)",
           "sources": [
             {
@@ -29060,8 +29059,8 @@ const unitData = {
         {
           "title": "Four-Year Plan & Guns vs Butter",
           "act": 5,
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Looking at living standards for German workers reveals hard trade-offs as war neared. In 1936, Hitler picked Air Force chief Hermann Göring to run the **Four-Year Plan** to ready Germany’s economy for war in four years. Göring chased Autarky (self-rule in goods) by building fake rubber, steel, and oil-from-coal works.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Choosing ‘guns before butter’ lifted average factory weeks from forty-three to nearly forty-nine hours by 1939. Imports of butter, meat, and fruit were cut or rationed. Skilled arms staff earned steady overtime, yet ordinary families worked longer shifts with fewer goods and zero union rights.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Looking at living standards for German workers reveals hard trade-offs as war neared. In 1936, Hitler picked Air Force chief Hermann Göring to run the **Four-Year Plan** to ready Germany’s economy for war in four years. Göring chased Autarky (self-rule in goods) by building fake rubber, steel, and oil-from-coal works.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Choosing ‘guns before butter’ lifted average factory weeks from forty-three to nearly forty-nine hours by 1939. Imports of butter, meat, and fruit were cut or rationed. Skilled arms staff earned steady overtime, yet ordinary families worked longer shifts with fewer goods and zero union rights.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Living standards showed hard trade-offs as war neared. First, Hjalmar Schacht’s **1934 New Plan** steered trade deals toward raw materials for rearmament. Then in 1936, **Hermann Göring** ran the **Four-Year Plan**, chasing Autarky through artificial rubber, steel, and oil-from-coal works.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Choosing ‘guns before butter’ lifted average factory weeks from forty-three to nearly forty-nine hours by 1939. Imports of butter, meat, and fruit were cut or rationed. Real wages lagged behind rising food prices, leaving ordinary families working longer shifts with fewer goods and zero union rights.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Living standards showed hard trade-offs as war neared. First, Hjalmar Schacht’s **1934 New Plan** steered trade deals toward raw materials for rearmament. Then in 1936, **Hermann Göring** ran the **Four-Year Plan**, chasing Autarky through artificial rubber, steel, and oil-from-coal works.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Choosing ‘guns before butter’ lifted average factory weeks from forty-three to nearly forty-nine hours by 1939. Imports of butter, meat, and fruit were cut or rationed. Real wages lagged behind rising food prices, leaving ordinary families working longer shifts with fewer goods and zero union rights.</p>",
           "sources": [
             {
               "id": "weimar_l15_source_autobahn_works",
@@ -29875,7 +29874,7 @@ const unitData = {
                 "content": "Among industrial workers there is deep bitterness over the relentless speedup of production and the hollowness of pay packets. Since independent trade unions and the right to strike were crushed, workers stand defenceless before management. Hourly wage rates remain frozen while compulsory deductions—German Labour Front dues, Winter Relief, air-raid league fees, and insurance—swallow between twenty and thirty percent of gross earnings. Working hours in metal and armaments plants now reach forty-eight to fifty-four hours a week, and under the compulsory Work Book (Arbeitsbuch) no skilled man may leave his post for better pay."
               }
             ],
-            "examiner_tip": "Differentiate by baseline and sector: compared with 1928 Weimar prosperity or skilled union freedom, Interpretation 2 is right that workers lost autonomy and worked harder; compared with 1932 breadlines—and in skilled armaments plants—Interpretation 1 captures why regular wages and KdF mattered. 2024+ Mark-Scheme Rule: you MUST cover at least THREE distinct aspects of content (do not just rely on the two interpretations) or your essay is capped at 11/16 (Level 3); one-sided or text-only answers are capped in Level 2 (5–8 marks). Treat both as modern historians’ arguments—NEVER criticise them as primary sources (\"they weren’t there\").",
+            "examiner_tip": "Differentiate by baseline and sector: compared with 1928 Weimar prosperity or skilled union freedom, Interpretation 2 is right that workers lost autonomy and worked harder; compared with 1932 breadlines—and in skilled armaments plants—Interpretation 1 captures why regular wages and KdF mattered. 2024+ Mark-Scheme Rule: you MUST cover at least THREE distinct aspects of content (do not just rely on the two interpretations) or your essay is capped at 11/16 (Level 3); one-sided or text-only answers are capped in Level 2 (5–8 marks). Treat both as modern historians’ arguments—NEVER criticise them as primary sources (\"they weren’t there\"). High-band precision: cite Schacht’s 1934 New Plan, ~130,000 workers taking KdF cruises (tiny share of 35m), and real wages lagging rising food prices alongside 43→49 hour weeks.",
             "scaffolding": {
               "acronym": "AO4 Evaluative Verdict: Weigh Both Views + Own Knowledge + Criteria (25 mins)",
               "button_label": "Writing Frame & Word Bank",
@@ -30208,7 +30207,7 @@ const unitData = {
           "step": 4,
           "question": "How did leisure schemes compensate workers for lost political rights?",
           "questionHeading": "How did leisure schemes compensate workers for lost political rights?",
-          "prose_hash": "836265ae7c",
+          "prose_hash": "fb640e1397",
           "theme": "KdF & Beauty of Labour"
         },
         {
@@ -30246,7 +30245,7 @@ const unitData = {
           "step": 5,
           "question": "How did total rearmament erode real worker purchasing power by 1939?",
           "questionHeading": "How did total rearmament erode real worker purchasing power by 1939?",
-          "prose_hash": "8a3f77bbae",
+          "prose_hash": "1e869af07f",
           "theme": "Four-Year Plan"
         }
       ],
@@ -30307,7 +30306,7 @@ const unitData = {
             "desc": "Strength Through Joy (KdF) offered subsidised holidays and the unfulfilled Volkswagen scheme while Beauty of Labour (SdA) campaigned for cleaner factory canteens.",
             "connective": "Compensated workers for frozen wages and lost civil rights with state-controlled leisure and consumer promises.",
             "question": "How did leisure schemes compensate workers for lost political rights?",
-            "prose_hash": "836265ae7c",
+            "prose_hash": "fb640e1397",
             "theme": "KdF & Beauty of Labour"
           },
           {
@@ -30321,7 +30320,7 @@ const unitData = {
             "desc": "Göring prioritised synthetic autarky and rearmament over consumer goods; working hours rose to 47 per week while meat and butter were rationed.",
             "connective": "Eroded workers’ real purchasing power and living standards, subordinating the domestic economy entirely to the machinery of war.",
             "question": "How did total rearmament erode real worker purchasing power by 1939?",
-            "prose_hash": "8a3f77bbae",
+            "prose_hash": "1e869af07f",
             "theme": "Four-Year Plan"
           }
         ]
@@ -31128,12 +31127,12 @@ const unitData = {
                 "title": "The Nuremberg Racial Laws"
               },
               {
-                "detail": "Over 1,000 synagogues burned and 30,000 men were jailed; Aryanisation and fines drove half to flee.",
+                "detail": "Over 1,000 synagogues burned, 30,000 jailed; 1938 doctor/lawyer bans, Israel/Sarah names and red J passports pushed half to flee.",
                 "horizon": "1938–1939 • Violent Terror",
                 "title": "Kristallnacht, Fines & Forced Flight"
               }
             ],
-            "prose_hash": "97cb88349638"
+            "prose_hash": "0e8c6c4f3c6e"
           }
         },
         {
@@ -31187,7 +31186,7 @@ const unitData = {
           "id": "block_2",
           "decimal": "[4.4.3]",
           "title": "The Nuremberg Laws (Citizenship & Blood Protection)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Anti-Jewish hatred became lasting state law at the September **1935** Party Rally through two **Nuremberg Laws**. First, the Reich Citizenship Law stripped Jews of German citizenship and banned them from voting or holding state jobs. Overnight, German Jews, even war-medal veterans, became stateless ‘subjects’ at home.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Second, the Blood Protection Law banned marriage and sexual ties between Jews and Aryans. Rule-breakers faced prison for ‘race defilement’. Later decrees branded anyone with three or four Jewish grandparents as Jewish despite Christian faith, locking race division into German law.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Anti-Jewish hatred became lasting state law at the September **1935** Party Rally through two **Nuremberg Laws**. The Reich Citizenship Law stripped Jews of German citizenship and banned them from voting or state jobs. Even war-medal veterans became stateless ‘subjects’ overnight.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> The Blood Protection Law banned marriage and sexual ties between Jews and Aryans. Later decrees labelled anyone with three or four Jewish grandparents Jewish despite Christian faith. By 1938, new Nazi orders also barred Jewish **doctors and lawyers** from treating or defending non-Jewish Germans.</p>",
           "image": "/images/nuremberg_laws_chart_1935.jpg",
           "image_alt": "Official 1935 Nuremberg Laws racial classification chart",
           "caption": "Official 1935 Nuremberg Laws chart (\"Die Nürnberger Gesetze\") classifying citizens by the racial status of their four grandparents.",
@@ -31226,7 +31225,7 @@ const unitData = {
             "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Anti-Jewish hatred became lasting state law at the September **1935** Party Rally through two **Nuremberg Laws**. First, the Reich Citizenship Law stripped Jews of German citizenship and banned them from voting or holding state jobs. Overnight, German Jews, even war-medal veterans, became stateless ‘subjects’ at home.</p>",
             "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Second, the Blood Protection Law banned marriage and sexual ties between Jews and Aryans. Rule-breakers faced prison for ‘race defilement’. Later decrees branded anyone with three or four Jewish grandparents as Jewish despite Christian faith, locking race division into German law.</p>"
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Anti-Jewish hatred became lasting state law at the September **1935** Party Rally through two **Nuremberg Laws**. First, the Reich Citizenship Law stripped Jews of German citizenship and banned them from voting or holding state jobs. Overnight, German Jews, even war-medal veterans, became stateless ‘subjects’ at home.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Second, the Blood Protection Law banned marriage and sexual ties between Jews and Aryans. Rule-breakers faced prison for ‘race defilement’. Later decrees branded anyone with three or four Jewish grandparents as Jewish despite Christian faith, locking race division into German law.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Anti-Jewish hatred became lasting state law at the September **1935** Party Rally through two **Nuremberg Laws**. The Reich Citizenship Law stripped Jews of German citizenship and banned them from voting or state jobs. Even war-medal veterans became stateless ‘subjects’ overnight.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> The Blood Protection Law banned marriage and sexual ties between Jews and Aryans. Later decrees labelled anyone with three or four Jewish grandparents Jewish despite Christian faith. By 1938, new Nazi orders also barred Jewish **doctors and lawyers** from treating or defending non-Jewish Germans.</p>",
           "act": 3,
           "act_title": "Stage 2: The Nuremberg Laws (Citizenship & Blood Protection)"
         },
@@ -31330,7 +31329,7 @@ const unitData = {
           "id": "block_5",
           "decimal": "[4.4.5]",
           "title": "Aryanisation, Fines & Forced Emigration",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Adding insult to terror, Hermann Göring blamed the **Jewish community** itself for the November wreckage. He seized their insurance payouts and slapped a 1 billion mark fine on German Jews. New decrees banned Jewish pupils from state schools and shut Jews out of parks, cinemas, theatres, and cars.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Under forced ‘Aryanisation’, Jewish shops and homes were seized by Aryans for tiny fractions of their real worth, ruining families. Pressed by Heydrich’s **Reich Office for Jewish Emigration** in 1939, half of Germany’s 500,000 Jews fled abroad penniless, leaving 250,000 trapped when war began.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Adding insult to terror, **Hermann Göring** blamed Jews for November’s wreckage, seizing insurance payouts and imposing a 1 billion mark fine. New 1938 decrees forced middle names **Israel** and **Sarah**, stamped red ‘J’ marks onto Jewish passports, and barred pupils from state schools, parks, and cinemas.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Under forced ‘Aryanisation’, Jewish shops and homes were taken for tiny fractions of real worth, ruining families. Pressed by Heydrich’s **Reich Office for Jewish Emigration** in 1939, half of Germany’s 500,000 Jews fled abroad penniless, leaving 250,000 trapped when war began.</p>",
           "image_alt": "Open German passport from 1939 stamped with a large 'J' and marked with official Nazi restrictions.",
           "caption": "German passport of Siegfried Jacobsberg stamped with the mandatory red 'J' (3 April 1939) and forced middle name 'Israel', documenting Nazi pressure for Jewish emigration.",
           "theme_heading": "Aryanisation, Fines & Forced Emigration",
@@ -31339,7 +31338,7 @@ const unitData = {
             "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Adding insult to terror, Hermann Göring blamed the **Jewish community** itself for the November wreckage. He seized their insurance payouts and slapped a 1 billion mark fine on German Jews. New decrees banned Jewish pupils from state schools and shut Jews out of parks, cinemas, theatres, and cars.</p>",
             "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Under forced ‘Aryanisation’, Jewish shops and homes were seized by Aryans for tiny fractions of their real worth, ruining families. Pressed by Heydrich’s **Reich Office for Jewish Emigration** in 1939, half of Germany’s 500,000 Jews fled abroad penniless, leaving 250,000 trapped when war began.</p>"
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Adding insult to terror, Hermann Göring blamed the **Jewish community** itself for the November wreckage. He seized their insurance payouts and slapped a 1 billion mark fine on German Jews. New decrees banned Jewish pupils from state schools and shut Jews out of parks, cinemas, theatres, and cars.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Under forced ‘Aryanisation’, Jewish shops and homes were seized by Aryans for tiny fractions of their real worth, ruining families. Pressed by Heydrich’s **Reich Office for Jewish Emigration** in 1939, half of Germany’s 500,000 Jews fled abroad penniless, leaving 250,000 trapped when war began.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Adding insult to terror, **Hermann Göring** blamed Jews for November’s wreckage, seizing insurance payouts and imposing a 1 billion mark fine. New 1938 decrees forced middle names **Israel** and **Sarah**, stamped red ‘J’ marks onto Jewish passports, and barred pupils from state schools, parks, and cinemas.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Under forced ‘Aryanisation’, Jewish shops and homes were taken for tiny fractions of real worth, ruining families. Pressed by Heydrich’s **Reich Office for Jewish Emigration** in 1939, half of Germany’s 500,000 Jews fled abroad penniless, leaving 250,000 trapped when war began.</p>",
           "act": 5,
           "act_title": "Stage 5: Economic Expropriation & Forced Emigration",
           "image": "/images/weimar_nazi_germany/museum/museum_06_passport_j_stamp_1939.jpg",
@@ -32474,7 +32473,7 @@ const unitData = {
           "step": 3,
           "question": "Why did the Nuremberg Laws turn antisemitism into legal statute?",
           "questionHeading": "Why did the Nuremberg Laws turn antisemitism into legal statute?",
-          "prose_hash": "f6bde1d010"
+          "prose_hash": "cf07b74f0a"
         },
         {
           "stage": 4,
@@ -32548,7 +32547,7 @@ const unitData = {
           "step": 5,
           "question": "How did the regime eliminate all remaining Jewish participation in economic life?",
           "questionHeading": "How did the regime eliminate all remaining Jewish participation in economic life?",
-          "prose_hash": "6436f19d80"
+          "prose_hash": "2c18c62620"
         }
       ],
       "causal_domino_spine": {
@@ -32592,7 +32591,7 @@ const unitData = {
             "desc": "The Nuremberg Laws stripped Jews of German citizenship, outlawed intermarriage and sexual relations with Aryans, and classified race via parish records.",
             "connective": "Turned racial discrimination into permanent constitutional law, legally isolating Jews from German society.",
             "question": "Why did the Nuremberg Laws turn antisemitism into legal statute?",
-            "prose_hash": "f6bde1d010"
+            "prose_hash": "cf07b74f0a"
           },
           {
             "step": 4,
@@ -32618,7 +32617,7 @@ const unitData = {
             "desc": "The regime imposed a 1-billion-mark collective fine, forcibly \"Aryanised\" remaining businesses, and tasked Heydrich with expelling all Jews from the Reich.",
             "connective": "Liquidated Jewish economic survival in Germany, driving 250,000 into exile and laying the groundwork for wartime genocide.",
             "question": "How did the regime eliminate all remaining Jewish participation in economic life?",
-            "prose_hash": "6436f19d80"
+            "prose_hash": "2c18c62620"
           }
         ]
       },

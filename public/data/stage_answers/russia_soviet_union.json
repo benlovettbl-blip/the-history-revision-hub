@@ -1627,8 +1627,8 @@
           }
         ],
         "watch_out": "The 1921 famine was not caused by drought alone—armed squads seizing spring seed grain pushed peasants to kill cattle, hide crops, and cut sowing sharply.",
-        "prose_hash": "d8a637cb95",
-        "prose_fp": "03651dbb",
+        "prose_hash": "baae1ddf08",
+        "prose_fp": "31f77727",
         "question_hash": "e1caa46aa8"
       },
       {
@@ -1676,8 +1676,8 @@
           }
         ],
         "watch_out": "When loyal Kronstadt sailors who had spearheaded 1917 mutinied demanding free elections and \"Soviets without Bolsheviks\", Trotsky crushed them across the ice. Lenin realised War Communism had to end immediately.",
-        "prose_hash": "1af0a2a4a0",
-        "prose_fp": "d11f4e18",
+        "prose_hash": "13e1185f5a",
+        "prose_fp": "ac222dc6",
         "question_hash": "0f02fb6614"
       },
       {
@@ -2270,8 +2270,8 @@
           }
         ],
         "watch_out": "Stalin feared popular rival Sergei Kirov, Nazi German invasion and economic chaos. Kirov’s suspicious December 1934 murder gave Stalin the pretext to hunt imaginary \"Trotskyite traitors\" and crush any remaining independent voices.",
-        "prose_hash": "e181cf364f",
-        "prose_fp": "c664283d",
+        "prose_hash": "5f236552d3",
+        "prose_fp": "822ba564",
         "question_hash": "30be007841"
       },
       {
@@ -2374,22 +2374,20 @@
       },
       {
         "stage": 4,
+        "prose_hash": "8c95f96b0d",
+        "question_hash": "33a72dc7e0",
         "passage": [
           {
-            "hint": "Tukhachevsky shot June 1937",
-            "bullet": "[10.7] Fearful that Red Army commanders could overthrow him, Stalin launched devastating purges of the armed forces in May 1937."
+            "hint": "Senior Command Purged",
+            "bullet": "Stalin tortured and shot Marshal Tukhachevsky alongside seven senior generals in June 1937."
           },
           {
-            "hint": "3 of 5 Marshals killed",
-            "bullet": "Brilliant moderniser Marshal Mikhail Tukhachevsky and seven senior generals were secretly accused of German espionage, tortured into bloody confessions and executed overnight on 11–12 June 1937."
+            "hint": "Scale of Losses",
+            "bullet": "NKVD teams purged 35,000 officers including three of five Marshals and thirteen army commanders."
           },
           {
-            "hint": "~35,000 officers purged",
-            "bullet": "[10.8] Over eighteen months, NKVD teams purged roughly 35,000 officers across every service—killing three of five Marshals and all eight Admirals."
-          },
-          {
-            "hint": "Tukhachevsky shot June 1937",
-            "bullet": "Untrained junior captains jumped rapidly into generalships while political commissars resumed overriding military decisions."
+            "hint": "Wartime Weakness",
+            "bullet": "Untrained junior captains and political commissars left the Red Army weakened before 1941."
           }
         ],
         "context": [
@@ -2404,22 +2402,20 @@
         ],
         "stems": [
           {
-            "badge": "CAUSAL TRIGGER",
-            "stem": "In 1937 – 1938, __________ helped trigger __________."
+            "badge": "PRACTICAL ENFORCEMENT",
+            "stem": "Enforcing ____________ across ____________ allowed authorities to..."
           },
           {
-            "badge": "CORE MECHANISM",
-            "stem": "Authorities or rivals responded via __________ rather than __________."
+            "badge": "SCALE OF IMPACT",
+            "stem": "As a result of ____________, ____________ shifted while limiting opposition."
           },
           {
-            "badge": "HISTORICAL SIGNIFICANCE",
-            "stem": "Ultimately, __________ altered Russia because __________."
+            "badge": "WIDER CONTEXT",
+            "stem": "Drawing on wider conditions such as ____________, this worked because..."
           }
         ],
-        "watch_out": "In 1937–38 Stalin executed brilliant Marshal Tukhachevsky and purged roughly 35,000 Red Army. Navy and Air Force officers, destroying experienced command on the eve of war.",
-        "prose_hash": "a628503b7d",
-        "prose_fp": "70268ed7",
-        "question_hash": "cacbd7ca1d"
+        "watch_out": "Name both the senior commanders killed and the impact of untrained captains before 1941.",
+        "prose_fp": "2ff37bdc"
       },
       {
         "stage": 5,
@@ -2466,8 +2462,8 @@
           }
         ],
         "watch_out": "Millions of political prisoners and minor offenders were worked to exhaustion in freezing Gulag labour camps in Siberia and Kolyma. Overall, around 700,000 were shot in 1937–38 alone, leaving a silent, frightened state.",
-        "prose_hash": "f2d8d26eea",
-        "prose_fp": "cc6119d8",
+        "prose_hash": "1dac114f95",
+        "prose_fp": "31937cbb",
         "question_hash": "e004f9d62f"
       }
     ],
@@ -2968,22 +2964,20 @@
     "lesson_4_1": [
       {
         "stage": 1,
+        "prose_hash": "4ba871496e",
+        "question_hash": "eadd3e0f64",
         "passage": [
           {
-            "hint": "End of NEP",
-            "bullet": "[13.1] Between 1928 and 1929, Stalin abruptly ended Lenin’s NEP to transform Soviet agriculture."
+            "hint": "1927–28 Grain Crisis",
+            "bullet": "Peasants hoarded wheat because state prices stayed too low and factory goods were scarce."
           },
           {
-            "hint": "Feed new cities",
-            "bullet": "His Five-Year Plans needed millions of new city workers fed on cheap state bread."
+            "hint": "Urban Bread & Exports",
+            "bullet": "Five-Year Plans needed cheap city bread plus wheat exports to buy Western machinery."
           },
           {
-            "hint": "Mechanisation ideal",
-            "bullet": "Moscow also had to export surplus wheat abroad to buy Western machinery."
-          },
-          {
-            "hint": "Smash peasant power",
-            "bullet": "[13.2] Stalin’s reasons for collectivisation were ideological too."
+            "hint": "Ideological Control",
+            "bullet": "Merging strips promised shared tractors and shattered capitalist independence in villages."
           }
         ],
         "context": [
@@ -2998,22 +2992,20 @@
         ],
         "stems": [
           {
-            "badge": "CAUSAL TRIGGER",
-            "stem": "In 1928 – 1929, __________ helped trigger __________."
+            "badge": "UNDERLYING MOTIVE",
+            "stem": "Seeking to secure ____________ without provoking ____________, ..."
           },
           {
-            "badge": "CORE MECHANISM",
-            "stem": "Authorities or rivals responded via __________ rather than __________."
+            "badge": "IMMEDIATE TRIGGER",
+            "stem": "Once ____________ occurred, ____________ became unavoidable because..."
           },
           {
-            "badge": "HISTORICAL SIGNIFICANCE",
-            "stem": "Ultimately, __________ altered Russia because __________."
+            "badge": "WIDER CONTEXT",
+            "stem": "Given contemporary fears over ____________, this mattered because..."
           }
         ],
-        "watch_out": "Stalin ended Lenin’s NEP in 1928–29 to transform agriculture. Feeding millions of city workers on cheap bread, exporting surplus wheat for Western machinery, promoting tractor mechanisation on kolkhozes, and smashing rural capitalist independence.",
-        "prose_hash": "68aa4dbdd7",
-        "prose_fp": "c686bd7d",
-        "question_hash": "72c4e49517"
+        "watch_out": "Combine the economic grain crisis with Stalin’s ideological push against private farming.",
+        "prose_fp": "0c57dc8e"
       },
       {
         "stage": 2,
@@ -3060,8 +3052,8 @@
           }
         ],
         "watch_out": "Stalin sent 25,000 urban activists to herd peasants into kolkhoz farms where Moscow seized quotas first, paid workers in leftover grain days. Rationed tractors through political Machine Tractor Stations.",
-        "prose_hash": "c6a333e054",
-        "prose_fp": "4e3f39f9",
+        "prose_hash": "2c110175eb",
+        "prose_fp": "83247e10",
         "question_hash": "b5356c06a1"
       },
       {
@@ -3109,8 +3101,8 @@
           }
         ],
         "watch_out": "Branding any prosperous or reluctant peasant a greedy \"kulak\", Stalin ordered OGPU squads to strip farms, shoot leaders, and cram 1. 8 million families into cattle wagons bound for Siberian camps and barren settlements.",
-        "prose_hash": "e3bde2beb5",
-        "prose_fp": "cac997a6",
+        "prose_hash": "9ca69b36c2",
+        "prose_fp": "3cb580a1",
         "question_hash": "e6a2195a88"
       },
       {
@@ -3158,28 +3150,26 @@
           }
         ],
         "watch_out": "Rather than hand livestock to the kolkhoz, desperate peasants slaughtered half of Russia’s cattle. Sheep and horses and staged women’s riots, forcing Stalin into a brief March 1930 tactical pause before resuming.",
-        "prose_hash": "5ef23bf4ea",
-        "prose_fp": "a2b36889",
+        "prose_hash": "db7712910b",
+        "prose_fp": "e0981cf6",
         "question_hash": "153540246d"
       },
       {
         "stage": 5,
+        "prose_hash": "de0f20b715",
+        "question_hash": "02fcededa2",
         "passage": [
           {
-            "hint": "1932–33 Holodomor",
-            "bullet": "[13.9] The grim peak struck in 1932–33 with the catastrophic Famine in Ukraine, Kazakhstan and southern Russia."
+            "hint": "Harvest Drop vs Quotas",
+            "bullet": "Harvests fell from 73 million to 68 million tonnes yet Moscow demanded impossible quotas."
           },
           {
-            "hint": "Borders sealed",
-            "bullet": "Suspecting Ukrainian sabotage despite falling yields, Moscow kept enforcing impossible grain quotas."
+            "hint": "Repression & Exports",
+            "bullet": "Blacklisted villages faced the Law of Five Ears and railway cordons while grain was exported."
           },
           {
-            "hint": "5–7m dead",
-            "bullet": "Blacklisted villages lost food supplies, and the \"Law of Five Ears\" punished picking fallen wheat with shooting."
-          },
-          {
-            "hint": "Grain exports continue",
-            "bullet": "[13.10] NKVD troops cordoned railways to trap starving families while ships exported wheat overseas for factory machines."
+            "hint": "Human Toll",
+            "bullet": "Up to seven million citizens starved—four million in Ukraine alone—as seizures doubled."
           }
         ],
         "context": [
@@ -3194,22 +3184,20 @@
         ],
         "stems": [
           {
-            "badge": "KEY ACTOR MOVE",
-            "stem": "Ukrainian Peasants & Moscow Squads drove events forward by __________."
+            "badge": "UNDERLYING MOTIVE",
+            "stem": "Seeking to secure ____________ without provoking ____________, ..."
           },
           {
-            "badge": "PRESSURE POINT",
-            "stem": "Ordinary citizens reacted sharply when __________ threatened __________."
+            "badge": "IMMEDIATE TRIGGER",
+            "stem": "Once ____________ occurred, ____________ became unavoidable because..."
           },
           {
-            "badge": "CONSEQUENCE",
-            "stem": "By closing this stage, __________ left opponents __________."
+            "badge": "WIDER CONTEXT",
+            "stem": "Given contemporary fears over ____________, this mattered because..."
           }
         ],
-        "watch_out": "Refusing to lower impossible quotas, Stalin sealed Ukraine’s borders, sent brigades to seize even hidden soup pots. Exported wheat abroad during the 1932–33 Famine in Ukraine—killing up to seven million people while securing cheap city bread.",
-        "prose_hash": "a8e4952c80",
-        "prose_fp": "1fd5cfed",
-        "question_hash": "75d775513a"
+        "watch_out": "Contrast falling grain harvests against surging exports and railway cordons trapping families.",
+        "prose_fp": "c739feb6"
       }
     ],
     "lesson_4_2": [
@@ -3405,8 +3393,8 @@
           }
         ],
         "watch_out": "Alongside successes lay glaring failures. Chasing weight quotas meant factories wasted materials making brittle boots and faulty tractors, consumer clothes ran chronically short. Gulag slaves perished building prestige projects like the Belomor Canal.",
-        "prose_hash": "c216e94b1e",
-        "prose_fp": "078cbfd6",
+        "prose_hash": "603a2058f4",
+        "prose_fp": "31a05e81",
         "question_hash": "168af8ad3b"
       },
       {
@@ -3454,8 +3442,8 @@
           }
         ],
         "watch_out": "In 1935, Alexei Stakhanov hacked 102 tonnes of coal in a staged shift. Stalin rewarded Stakhanovites with scarce flats and bonuses while raising Gosplan production norms thirty per cent, angering ordinary shopfloors.",
-        "prose_hash": "16cab75f16",
-        "prose_fp": "b8349cb3",
+        "prose_hash": "8a862a7c1c",
+        "prose_fp": "115dd0e8",
         "question_hash": "f734a9909e"
       }
     ],
@@ -3505,8 +3493,8 @@
           }
         ],
         "watch_out": "Over twenty million rural migrants swelled Soviet towns far faster than flats were built. Packing whole families into single kommunalka rooms or muddy barracks alongside six years of bread rationing and endless queues.",
-        "prose_hash": "6741801ba4",
-        "prose_fp": "f9a2ac45",
+        "prose_hash": "5c375f77f9",
+        "prose_fp": "e3adb407",
         "question_hash": "28de26aaca"
       },
       {
@@ -3554,8 +3542,8 @@
           }
         ],
         "watch_out": "To curb workers quitting harsh plants, Moscow imposed 1932 internal passports and 1938 labour work-books restricting jobs. June 1940 decrees restored seven-day shifts and jailed workers arriving over twenty minutes late.",
-        "prose_hash": "721ff17dd1",
-        "prose_fp": "d2abb562",
+        "prose_hash": "a9e6d8f2c0",
+        "prose_fp": "c4babad1",
         "question_hash": "12890fa3d5"
       },
       {
@@ -3603,28 +3591,26 @@
           }
         ],
         "watch_out": "Denied internal passports after 1932 so they could not legally leave the land, kolkhoz peasants worked gruelling seasonal shifts for meagre grain leftovers. Sparse electricity and minimal clinics, surviving via tiny cottage garden plots.",
-        "prose_hash": "6aeb69aa3f",
-        "prose_fp": "57ce1921",
+        "prose_hash": "5c64575ab4",
+        "prose_fp": "af3c82db",
         "question_hash": "e7ee9816a6"
       },
       {
         "stage": 4,
+        "prose_hash": "f915596f19",
+        "question_hash": "50f966b389",
         "passage": [
           {
-            "hint": "Nomenklatura perks",
-            "bullet": "[15.7] Despite claiming classlessness in the 1936 Constitution, Stalinism brought starkly differing experiences across social groups after Stalin attacked equal pay in 1931."
+            "hint": "End of Equal Pay",
+            "bullet": "In 1931 Stalin attacked equal pay, creating stark inequality despite the 1936 Constitution."
           },
           {
-            "hint": "Special shops",
-            "bullet": "At the bottom lingered powerless collective farmers, Gulag prisoners and disenfranchised former elites."
+            "hint": "Nomenklatura Perks",
+            "bullet": "Engineers, officers and top officials enjoyed cars, dachas, Kremlin clinics and closed stores."
           },
           {
-            "hint": "Red directors",
-            "bullet": "[15.8] Above average labourers rose a new elite of engineers, army officers and senior Party officials."
-          },
-          {
-            "hint": "Peasants at bottom",
-            "bullet": "Alongside Stakhanovites, top bosses enjoyed chauffeur-driven cars, country dachas and Kremlin clinics."
+            "hint": "Bottom of Society",
+            "bullet": "Collective farmers, Gulag prisoners and ex-elites remained powerless with harsh living standards."
           }
         ],
         "context": [
@@ -3639,22 +3625,20 @@
         ],
         "stems": [
           {
-            "badge": "EVIDENCE CHECK",
-            "stem": "Concrete proof from this stage shows __________ reaching __________."
+            "badge": "STRATEGIC BALANCE",
+            "stem": "Combining ____________ with ____________ made it possible to..."
           },
           {
-            "badge": "CONTRASTING VIEW",
-            "stem": "Unlike earlier promises of __________, state actions enforced __________."
+            "badge": "OVERCOMING OBSTACLES",
+            "stem": "Despite resistance from ____________, ____________ succeeded in..."
           },
           {
-            "badge": "NEXT LINK",
-            "stem": "As a result, tensions pushed Russia directly toward __________."
+            "badge": "WIDER CONTEXT",
+            "stem": "In a society shaped by ____________, controlling ____________ mattered enormously."
           }
         ],
-        "watch_out": "The 1936 Constitution claimed Russia was classless, yet ending equal pay in 1931 created a privileged elite of directors and officials far above collective farmers.",
-        "prose_hash": "5398ef3760",
-        "prose_fp": "07ad97dd",
-        "question_hash": "a5c7b4a631"
+        "watch_out": "Contrast the nomenklatura’s closed stores and dachas against powerless collective farmers.",
+        "prose_fp": "95f0325b"
       },
       {
         "stage": 5,
@@ -3701,8 +3685,8 @@
           }
         ],
         "watch_out": "Despite shortages, urban living improved as doctor numbers tripled by 1940, free clinics cut epidemics, factory clubs offered sports and cinema. Gleaming 1935 Moscow Metro stations created public pride.",
-        "prose_hash": "e4453dadc2",
-        "prose_fp": "43c29847",
+        "prose_hash": "4957c8d089",
+        "prose_fp": "c2101ba1",
         "question_hash": "7f96615bd7"
       }
     ],
@@ -3752,8 +3736,8 @@
           }
         ],
         "watch_out": "Worried by falling birth rates, teenage street gangs and broken homes needed to raise future workers and soldiers. Stalin abolished Zhenotdel in 1930 and passed the 1936 Family Code banning abortion and taxing divorce.",
-        "prose_hash": "d45548521d",
-        "prose_fp": "f9b776c4",
+        "prose_hash": "101dbfa26b",
+        "prose_fp": "c99dfde2",
         "question_hash": "6951fed9a2"
       },
       {
@@ -3807,22 +3791,20 @@
       },
       {
         "stage": 3,
+        "prose_hash": "f2c5df2ccf",
+        "question_hash": "fe23bf43cc",
         "passage": [
           {
-            "hint": "Local Soviets only",
-            "bullet": "[16.5] Despite posters hailing \"Soviet Women Equals\", the true political position of women stayed sharply restricted across the USSR."
+            "hint": "Workplace vs Party",
+            "bullet": "Women filled 43 per cent of industry and 79 per cent of doctors yet under 15 per cent of Party ranks."
           },
           {
-            "hint": "Zero Politburo women",
-            "bullet": "Closing Zhenotdel ended any dedicated Party lobby for female rights, while female Party membership stayed below 15 per cent."
+            "hint": "Ceremonial Roles Only",
+            "bullet": "Women held roughly 19 per cent of Supreme Soviet seats without real policy authority."
           },
           {
-            "hint": "19% Supreme Soviet",
-            "bullet": "[16.6] Women held around 19 per cent of seats in ceremonial Supreme Soviet assemblies and local welfare panels."
-          },
-          {
-            "hint": "Komsomol drop-off",
-            "bullet": "However, Stalin’s decisive Politburo, NKVD command and Red Army leadership remained completely male."
+            "hint": "Male Monopoly",
+            "bullet": "Zero women sat on Stalin’s Politburo, NKVD command or Red Army leadership."
           }
         ],
         "context": [
@@ -3837,22 +3819,20 @@
         ],
         "stems": [
           {
-            "badge": "EVIDENCE CHECK",
-            "stem": "Concrete proof from this stage shows __________ reaching __________."
+            "badge": "REGIONAL OR SOCIAL DIVIDE",
+            "stem": "While ____________ favoured ____________, rival groups demanded..."
           },
           {
-            "badge": "CONTRASTING VIEW",
-            "stem": "Unlike earlier promises of __________, state actions enforced __________."
+            "badge": "AVOIDING CRISIS",
+            "stem": "Without careful action over ____________, the threat of ____________ would have..."
           },
           {
-            "badge": "NEXT LINK",
-            "stem": "As a result, tensions pushed Russia directly toward __________."
+            "badge": "WIDER CONTEXT",
+            "stem": "Combined with earlier challenges over ____________, this meant..."
           }
         ],
-        "watch_out": "Although women filled local welfare committees and comprised 19 per cent of the powerless Supreme Soviet after 1936. Not a single woman sat on Stalin’s Politburo or commanded real state ministries after Zhenotdel’s closure.",
-        "prose_hash": "b153b49753",
-        "prose_fp": "eb63725e",
-        "question_hash": "a44c689384"
+        "watch_out": "Balance mass female employment in factories and medicine against total exclusion from the Politburo.",
+        "prose_fp": "06590d3f"
       },
       {
         "stage": 4,
@@ -3899,8 +3879,8 @@
           }
         ],
         "watch_out": "Having encouraged local languages in the 1920s, Stalin feared regional nationalism threatened loyalty. From 1932 Moscow purged Ukrainian writers and priests, targeted minority cultures as \"bourgeois nationalists\", and made Russian compulsory in all schools in 1938.",
-        "prose_hash": "2c2b477eae",
-        "prose_fp": "c871b699",
+        "prose_hash": "d4f689a960",
+        "prose_fp": "3dda2bcc",
         "question_hash": "bfb81e34e1"
       },
       {

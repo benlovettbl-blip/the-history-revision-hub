@@ -641,6 +641,40 @@
         "Kissinger conducted secret Paris negotiations with North Vietnam’s Le Duc Tho from 1969, culminating—after the December 1972 Christmas Bombings—in the 27 January 1973 Paris Peace Accords (US withdrawal and POW release under Operation Homecoming).",
         "Constrained by the Pentagon Papers leak (1971), Watergate, and the November 1973 War Powers Act, the US did not re-intervene when General Van Tien Dung’s 1975 Spring Offensive captured Saigon on 30 April 1975."
       ]
+    },
+    {
+      "entity_type": "person",
+      "name": "Ella Baker",
+      "lifespan": "1903 – 1986",
+      "role": "Veteran Civil Rights Organiser & SNCC Co-Founder",
+      "group": "Key Topic 1–2: Civil Rights Movement (1954–1975)",
+      "image": "/images/usa/kt2/usa_l2_1_b1_ella_baker_sncc.jpg",
+      "image_position": "centre 20%",
+      "origins": "Long-time NAACP field secretary and first executive director of the SCLC who believed lasting civil rights change required local grassroots leaders rather than one famous minister at the top.",
+      "significance": "Called the April 1960 Shaw University meeting that founded the independent Student Nonviolent Coordinating Committee (SNCC), mentoring young activists including John Lewis, Diane Nash, and Bob Moses across the Deep South.",
+      "achievements": [
+        "Guided student sit-in leaders in April 1960 to form SNCC as an independent grassroots organisation rather than a youth wing of the SCLC.",
+        "Helped shape the decentralised rural organising model behind the 1964 Freedom Summer campaign and the Mississippi Freedom Democratic Party.",
+        "Provided essential counter-evidence in Paper 3 interpretations assessing whether Martin Luther King Jr. alone drove the civil rights movement."
+      ],
+      "key_distinction": "Contrasts directly with charismatic leader-centred campaigns: Baker championed \"strong people don’t need strong leaders\" and built durable community organisers."
+    },
+    {
+      "entity_type": "person",
+      "name": "Fannie Lou Hamer",
+      "lifespan": "1917 – 1977",
+      "role": "Mississippi Sharecropper, Voting Rights Activist & MFDP Vice-Chair",
+      "group": "Key Topic 2: Civil Rights Movement (1960–1975)",
+      "image": "/images/aqa_america_opportunity/ki_fannie_lou_hamer.jpg",
+      "image_position": "centre 22%",
+      "origins": "Former Mississippi cotton sharecropper evicted from her plantation home in 1962 simply for attempting to register to vote, later brutally beaten by Winona police in 1963.",
+      "significance": "Co-founded the Mississippi Freedom Democratic Party (MFDP) during the 1964 Freedom Summer and delivered unforgettable televised testimony at the 1964 Democratic National Convention exposing violent Southern disenfranchisement.",
+      "achievements": [
+        "Became a leading SNCC field secretary during the 1964 Freedom Summer campaign across rural Mississippi.",
+        "Challenged the all-white Mississippi delegation on national television in August 1964, declaring she was \"sick and tired of being sick and tired\".",
+        "Helped intensify federal pressure on President Johnson that culminated in the Voting Rights Act of 1965."
+      ],
+      "key_distinction": "Gives working-class Black women’s eyewitness testimony against the limits of the 1964 Civil Rights Act before federal voting examiners reached the Deep South."
     }
   ],
   "mock_exams": [
@@ -11312,7 +11346,7 @@
           "act_title": "Stage 3: Passage of the Civil Rights Act of 1964 — How did the Civil Rights Act of 1964 dismantle the legal foundations of Southern Jim Crow segregation?",
           "title": "Passage of the Civil Rights Act of 1964",
           "theme_heading": "Passage of the Civil Rights Act of 1964",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> After **John F. Kennedy** was assassinated in Dallas in November 1963, **President Lyndon B. Johnson** urged lawmakers to pass the stalled civil rights bill in Kennedy's memory. Backed by civil rights lobbyists and moderate northern Republicans, Johnson used relentless Senate persuasion. After fifty-four days, bipartisan allies finally broke the longest Southern filibuster in Senate history.</p>\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Signed on 2 July 1964, the **Civil Rights Act (1964)** outlawed Southern **Jim Crow** segregation in public accommodations such as hotels, restaurants, and theatres. It also gave federal officials power to desegregate schools and created the **Equal Employment Opportunity Commission (EEOC)**. Yet that same Freedom Summer, the Ku Klux Klan Mississippi murders of three voter-registration volunteers proved Southern ballot boxes remained closed.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> After John F. Kennedy’s November 1963 Dallas assassination, **Lyndon B. Johnson** broke a 54-day Senate filibuster to sign the **Civil Rights Act (1964)** on 2 July 1964. The law outlawed Southern Jim Crow segregation in hotels, restaurants, and theatres, enabled federal school desegregation, and created the **Equal Employment Opportunity Commission (EEOC)**.</p>\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Yet that same Freedom Summer in 1964, **SNCC** and Bob Moses led nearly one thousand Northern volunteers into Mississippi to open Freedom Schools and register Black voters. Amid church bombings and arrests, **Fannie Lou Hamer** built the **Mississippi Freedom Democratic Party (MFDP)**. When Klansmen committed the Mississippi murders of James Chaney, Andrew Goodman, and Michael Schwerner in Neshoba County, Americans saw Southern ballot boxes remained violently shut.</p>",
           "paragraphs": [
             "<span class=\"para-ref\">[3.1]</span> After **John F. Kennedy** was assassinated in Dallas in November 1963, **President Lyndon B. Johnson** urged lawmakers to pass the stalled civil rights bill in Kennedy's memory. Backed by civil rights lobbyists and moderate northern Republicans, Johnson used relentless Senate persuasion. After fifty-four days, bipartisan allies finally broke the longest Southern filibuster in Senate history.",
             "<span class=\"para-ref\">[3.2]</span> Signed on 2 July 1964, the **Civil Rights Act (1964)** outlawed Southern **Jim Crow** segregation in public accommodations such as hotels, restaurants, and theatres. It also gave federal officials power to desegregate schools and created the **Equal Employment Opportunity Commission (EEOC)**. Yet that same Freedom Summer, the Ku Klux Klan Mississippi murders of three voter-registration volunteers proved Southern ballot boxes remained closed."
@@ -11347,7 +11381,7 @@
             }
           ],
           "isReversed": true,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> After **John F. Kennedy** was assassinated in Dallas in November 1963, **President Lyndon B. Johnson** urged lawmakers to pass the stalled civil rights bill in Kennedy's memory. Backed by civil rights lobbyists and moderate northern Republicans, Johnson used relentless Senate persuasion. After fifty-four days, bipartisan allies finally broke the longest Southern filibuster in Senate history.</p>\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Signed on 2 July 1964, the **Civil Rights Act (1964)** outlawed Southern **Jim Crow** segregation in public accommodations such as hotels, restaurants, and theatres. It also gave federal officials power to desegregate schools and created the **Equal Employment Opportunity Commission (EEOC)**. Yet that same Freedom Summer, the Ku Klux Klan Mississippi murders of three voter-registration volunteers proved Southern ballot boxes remained closed.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> After John F. Kennedy’s November 1963 Dallas assassination, **Lyndon B. Johnson** broke a 54-day Senate filibuster to sign the **Civil Rights Act (1964)** on 2 July 1964. The law outlawed Southern Jim Crow segregation in hotels, restaurants, and theatres, enabled federal school desegregation, and created the **Equal Employment Opportunity Commission (EEOC)**.</p>\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Yet that same Freedom Summer in 1964, **SNCC** and Bob Moses led nearly one thousand Northern volunteers into Mississippi to open Freedom Schools and register Black voters. Amid church bombings and arrests, **Fannie Lou Hamer** built the **Mississippi Freedom Democratic Party (MFDP)**. When Klansmen committed the Mississippi murders of James Chaney, Andrew Goodman, and Michael Schwerner in Neshoba County, Americans saw Southern ballot boxes remained violently shut.</p>",
           "concept_widget": {
             "discussion_prompt": "Why did the 1964 Civil Rights Act still leave Black Southerners needing another campaign?",
             "nodes": [
@@ -11366,14 +11400,14 @@
               {
                 "date": "2 July 1964",
                 "title": "Civil Rights Act (1964)",
-                "detail": "Breaking a 54-day filibuster, the Act banned public segregation, yet Freedom Summer proved voting blocked."
+                "detail": "Breaking a 54-day filibuster, the Act banned public segregation; Freedom Summer (Chaney, Goodman, Schwerner; Freedom Schools; MFDP) showed voting remained violently blocked."
               }
             ],
             "layout": "domino",
             "eyebrow": "Causal Breakthrough",
             "title": "From Birmingham Protests to the 1964 Act",
             "placement": "stage",
-            "prose_hash": "d37a87e42e88"
+            "prose_hash": "2194e0b01a53"
           }
         },
         {
@@ -12123,7 +12157,7 @@
             "connective": "However, the 1964 Act left the problem of Southern Black voting disenfranchisement unresolved...",
             "exam_link": "Significance: The most important civil rights legislation in modern US history, legally ending segregation.",
             "question": "How did the Civil Rights Act of 1964 outlaw Jim Crow segregation?",
-            "prose_hash": "70e277c73c"
+            "prose_hash": "544cc6947a"
           },
           {
             "step": 4,
@@ -12472,7 +12506,7 @@
           "dates": "2 July 1964",
           "question": "How did the Civil Rights Act of 1964 outlaw Jim Crow segregation?",
           "questionHeading": "How did the Civil Rights Act of 1964 outlaw Jim Crow segregation?",
-          "prose_hash": "70e277c73c"
+          "prose_hash": "544cc6947a"
         },
         {
           "step": 4,
@@ -15593,7 +15627,7 @@
               "Frustration with the limitations of non-violent civil rights laws in northern cities"
             ],
             "inWorkbook": true,
-            "examiner_tip": "Q2 Explain Why (12m): Explain at least THREE discrete aspects of content (own knowledge beyond the two stimulus bullets) to unlock Level 4. Link every paragraph explicitly to the outcome (\"This directly led to...\") rather than telling a chronological story."
+            "examiner_tip": "Q2 Explain Why (12m): Explain at least THREE discrete aspects of content (own knowledge beyond the two stimulus bullets) to unlock Level 4. Link every paragraph explicitly to the outcome (\"This directly led to...\") rather than telling a chronological story. Synoptic link: King’s April 1967 Riverside speech condemning the Vietnam War further split civil rights allies and cost White House backing."
           },
           {
             "tariff": "8 marks",
@@ -17365,7 +17399,7 @@
           "act_title": "Stage 4: Failure of the Strategic Hamlet Program & The Buddhist Crisis — Why did the Strategic Hamlet Program and the Buddhist Crisis fatally undermine South Vietnamese support for Diem?",
           "title": "Failure of the Strategic Hamlet Program & The Buddhist Crisis",
           "theme_heading": "Failure of the Strategic Hamlet Program & The Buddhist Crisis",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Under President **John F. Kennedy**, American military advisers in South Vietnam climbed from nine hundred to over sixteen thousand. In 1962, Washington and Diem launched the **Strategic Hamlet Program** to isolate rural villagers from Vietcong guerrillas. Troops forcibly relocated peasants from their ancestral lands and villages into wired compounds, pushing outraged farmers towards the Vietcong.</p>\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Anger boiled over during the Buddhist Crisis of 1963 after Diem's troops shot demonstrators protesting a ban on Buddhist flags. On 11 June 1963, elderly monk Thích Quảng Đức burned himself to death at a busy Saigon crossroads before foreign reporters. When Diem's sister-in-law Madame Nhu mocked the self-immolation as a \"barbecue\", Washington lost patience with Diem.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Under President **John F. Kennedy**, American military advisers climbed from nine hundred to over sixteen thousand after late 1961 brought **US helicopters** and transport aircraft to support South Vietnamese troops. In 1962, Washington and Diem launched the **Strategic Hamlet Program** to isolate rural villagers from Vietcong guerrillas. Forcing peasants from ancestral lands into wired compounds pushed outraged farmers towards the Vietcong.</p>\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Anger boiled over during the Buddhist Crisis of 1963 after Diem's troops shot demonstrators protesting a ban on Buddhist flags. On 11 June 1963, elderly monk Thích Quảng Đức burned himself to death at a busy Saigon crossroads before foreign reporters. When Diem's sister-in-law Madame Nhu mocked the act as a \"barbecue\", Washington lost patience with Diem.</p>",
           "paragraphs": [
             "<span class=\"para-ref\">[4.1]</span> Under President **John F. Kennedy**, American military advisers in South Vietnam climbed from nine hundred to over sixteen thousand. In 1962, Washington and Diem launched the **Strategic Hamlet Program** to isolate rural villagers from Vietcong guerrillas. Troops forcibly relocated peasants from their ancestral lands and villages into wired compounds, pushing outraged farmers towards the Vietcong.",
             "<span class=\"para-ref\">[4.2]</span> Anger boiled over during the **Buddhist Crisis** of 1963 after Diem's troops shot demonstrators protesting a ban on Buddhist flags. On 11 June 1963, elderly monk **Thích Quảng Đức** burned himself to death at a busy Saigon crossroads before foreign reporters. When Diem's sister-in-law **Madame Nhu** mocked the self-immolation as a \"barbecue\", Washington lost patience with Diem."
@@ -17401,7 +17435,7 @@
           "image": "/units/usa/assets/sources/buddhist-protests-1963.jpg",
           "image_alt": "Armed South Vietnamese security forces deploying tear gas outside the gate of Việt Nam Quốc Tự Pagoda in Saigon during the August 1963 Buddhist Crisis",
           "caption": "South Vietnamese Security Forces Raiding Việt Nam Quốc Tự Pagoda (Saigon, August 1963): Troops loyal to Ngo Dinh Nhu deployed tear gas and automatic rifles against Buddhist shrines, arresting over 1,400 monks and convincing the Kennedy administration that Diem could no longer govern.",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Under President **John F. Kennedy**, American military advisers in South Vietnam climbed from nine hundred to over sixteen thousand. In 1962, Washington and Diem launched the **Strategic Hamlet Program** to isolate rural villagers from Vietcong guerrillas. Troops forcibly relocated peasants from their ancestral lands and villages into wired compounds, pushing outraged farmers towards the Vietcong.</p>\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Anger boiled over during the Buddhist Crisis of 1963 after Diem's troops shot demonstrators protesting a ban on Buddhist flags. On 11 June 1963, elderly monk Thích Quảng Đức burned himself to death at a busy Saigon crossroads before foreign reporters. When Diem's sister-in-law Madame Nhu mocked the self-immolation as a \"barbecue\", Washington lost patience with Diem.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Under President **John F. Kennedy**, American military advisers climbed from nine hundred to over sixteen thousand after late 1961 brought **US helicopters** and transport aircraft to support South Vietnamese troops. In 1962, Washington and Diem launched the **Strategic Hamlet Program** to isolate rural villagers from Vietcong guerrillas. Forcing peasants from ancestral lands into wired compounds pushed outraged farmers towards the Vietcong.</p>\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Anger boiled over during the Buddhist Crisis of 1963 after Diem's troops shot demonstrators protesting a ban on Buddhist flags. On 11 June 1963, elderly monk Thích Quảng Đức burned himself to death at a busy Saigon crossroads before foreign reporters. When Diem's sister-in-law Madame Nhu mocked the act as a \"barbecue\", Washington lost patience with Diem.</p>"
         },
         {
           "act": 5,
@@ -17486,7 +17520,7 @@
               },
               {
                 "date": "1963",
-                "detail": "Advisers topped 16,000; Thích Quảng Đức's protest and US secret cables preceded Diem's murder.",
+                "detail": "Kennedy sent helicopters, 16,000 advisers, and backed Strategic Hamlets that angered villagers.",
                 "title": "Buddhist Crisis & Coup"
               }
             ],
@@ -17495,7 +17529,7 @@
             "title": "How Washington Tied Itself to Saigon (1954–1963)",
             "placement": "post_stage_5",
             "continuity_anchor": "From 1954 to 1963, both presidents funded an unpopular Saigon regime rather than risk a communist victory.",
-            "prose_hash": "4979725ce739"
+            "prose_hash": "db13437a5ebc"
           },
           "pair_bridge": "State Department coup cable vs CIA intelligence warning"
         }
@@ -18171,7 +18205,7 @@
             "connective": "Diem's brutality and incompetence convinced Washington that South Vietnam could not survive under his leadership...",
             "exam_link": "Significance: Completely destroyed the moral and political legitimacy of the Diem regime at home and internationally.",
             "question": "Why did Strategic Hamlets and the 1963 Buddhist Crisis ruin Diem’s support?",
-            "prose_hash": "2bc22ccc2a"
+            "prose_hash": "57c6d4dda3"
           },
           {
             "step": 5,
@@ -18522,7 +18556,7 @@
           "dates": "1962–1963",
           "question": "Why did Strategic Hamlets and the 1963 Buddhist Crisis ruin Diem’s support?",
           "questionHeading": "Why did Strategic Hamlets and the 1963 Buddhist Crisis ruin Diem’s support?",
-          "prose_hash": "2bc22ccc2a"
+          "prose_hash": "57c6d4dda3"
         },
         {
           "step": 5,
@@ -23322,7 +23356,7 @@
           "act_title": "Stage 2: Walter Cronkite Verdict & The Credibility Gap — How did Walter Cronkite's television broadcast deepen the public 'credibility gap' regarding the Vietnam War?",
           "title": "Walter Cronkite Verdict & The Credibility Gap",
           "theme_heading": "Walter Cronkite Verdict & The Credibility Gap",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Militarily, the Tet Offensive cost communist forces nearly **fifty thousand dead** and failed to spark a popular urban uprising. Across America, however, nightly television scenes of desperate city combat widened the domestic Credibility Gap. Millions of families saw a glaring gulf between General Westmoreland's cheerful victory claims and grim battlefield reality.</p>\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Public trust in the administration collapsed on 27 February 1968 when respected CBS evening news anchor Walter Cronkite reported from Vietnam. Declaring the conflict trapped in a bloody stalemate, Cronkite urged negotiated peace talks. Watching from the White House, President Johnson lamented that losing Cronkite meant losing Middle America itself.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Militarily, the Tet Offensive cost communist forces nearly **fifty thousand dead** and sparked no urban uprising. Yet fierce sieges at **Khe Sanh** and Hue, plus General Westmoreland's request for **206,000 extra troops**, shocked Washington. Across America, nightly television scenes exposed a glaring Credibility Gap between cheerful victory claims and grim battlefield reality.</p>\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Public trust in the administration collapsed on 27 February 1968 when respected CBS evening news anchor **Walter Cronkite** reported from Vietnam. Declaring the conflict trapped in a bloody stalemate, Cronkite urged negotiated peace talks. Watching from the White House, President Johnson lamented that losing Cronkite meant losing Middle America itself.</p>",
           "paragraphs": [
             "<span class=\"para-ref\">[2.1]</span> Militarily, the Tet Offensive cost communist forces nearly **fifty thousand dead** and failed to spark a popular urban uprising. Across America, however, nightly television scenes of desperate city combat widened the domestic **Credibility Gap**. Millions of families saw a glaring gulf between General Westmoreland's cheerful victory claims and grim battlefield reality.",
             "<span class=\"para-ref\">[2.2]</span> Public trust in the administration collapsed on 27 February 1968 when respected CBS evening news anchor **Walter Cronkite** reported from Vietnam. Declaring the conflict trapped in a bloody stalemate, Cronkite urged negotiated peace talks. Watching from the White House, President Johnson lamented that losing Cronkite meant losing Middle America itself."
@@ -23360,7 +23394,7 @@
           "image": "/images/usa/kt3/usa_l12_b1_lbj_withdrawal_speech_31mar1968.jpg",
           "image_alt": "President Lyndon B. Johnson seated behind Oval Office microphones and teleprompter glass delivering his televised address on 31 March 1968 announcing a partial bombing halt and withdrawing from the presidential election",
           "caption": "Political Casualty of Tet & the Credibility Gap (31 March 1968): One month after Walter Cronkite declared the US \"mired in stalemate\", a visibly exhausted President Lyndon B. Johnson addresses the nation to halt bombing above the 20th Parallel and announce: \"I shall not seek, and I will not accept, the nomination of my party.\"",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Militarily, the Tet Offensive cost communist forces nearly **fifty thousand dead** and failed to spark a popular urban uprising. Across America, however, nightly television scenes of desperate city combat widened the domestic Credibility Gap. Millions of families saw a glaring gulf between General Westmoreland's cheerful victory claims and grim battlefield reality.</p>\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Public trust in the administration collapsed on 27 February 1968 when respected CBS evening news anchor Walter Cronkite reported from Vietnam. Declaring the conflict trapped in a bloody stalemate, Cronkite urged negotiated peace talks. Watching from the White House, President Johnson lamented that losing Cronkite meant losing Middle America itself.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Militarily, the Tet Offensive cost communist forces nearly **fifty thousand dead** and sparked no urban uprising. Yet fierce sieges at **Khe Sanh** and Hue, plus General Westmoreland's request for **206,000 extra troops**, shocked Washington. Across America, nightly television scenes exposed a glaring Credibility Gap between cheerful victory claims and grim battlefield reality.</p>\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Public trust in the administration collapsed on 27 February 1968 when respected CBS evening news anchor **Walter Cronkite** reported from Vietnam. Declaring the conflict trapped in a bloody stalemate, Cronkite urged negotiated peace talks. Watching from the White House, President Johnson lamented that losing Cronkite meant losing Middle America itself.</p>"
         },
         {
           "act": 3,
@@ -23428,8 +23462,8 @@
             "eyebrow": "Policy Shifts (1969–1972)",
             "title": "Nixon’s ‘Peace with Honour’ Strategy",
             "placement": "post_stage_5",
-            "continuity_anchor": "Throughout phased withdrawals, Washington still relied on heavy bombing—even hitting Hanoi in 1972—to shield Saigon.",
-            "prose_hash": "546244e7923c"
+            "continuity_anchor": "After Tet and Westmoreland’s 206,000-troop request widened distrust, Nixon relied on heavy bombing alongside phased withdrawals.",
+            "prose_hash": "aa0d0eac1a64"
           }
         },
         {
@@ -24914,7 +24948,7 @@
             "connective": "The political fallout demolished President Johnson's standing in his own party...",
             "exam_link": "Significance: Crystallized mainstream American scepticism about the war and doomed Johnson re-election prospects.",
             "question": "How did Walter Cronkite’s broadcast widen the domestic Credibility Gap?",
-            "prose_hash": "4858e30514"
+            "prose_hash": "1debc07337"
           },
           {
             "step": 3,
@@ -25214,7 +25248,7 @@
           "dates": "February–March 1968",
           "question": "How did Walter Cronkite’s broadcast widen the domestic Credibility Gap?",
           "questionHeading": "How did Walter Cronkite’s broadcast widen the domestic Credibility Gap?",
-          "prose_hash": "4858e30514"
+          "prose_hash": "1debc07337"
         },
         {
           "step": 3,
@@ -25823,7 +25857,7 @@
               {
                 "date": "1964–1973",
                 "title": "Unfair Draft System",
-                "detail": "Wealthy students took deferments while working-class and Black youths bore front-line deaths.",
+                "detail": "Wealthy students took deferments while working-class and Black youths faced front-line deaths, even after the 1969 draft lottery.",
                 "hinge": "Atrocity revelations soon shocked millions of readers."
               },
               {
@@ -25848,7 +25882,7 @@
             "eyebrow": "Opposition Catalysts",
             "title": "How Anti-War Opposition Grew (1967–1971)",
             "placement": "post_stage_5",
-            "prose_hash": "cbe9dd00e2a1"
+            "prose_hash": "d1608d23cdcb"
           }
         },
         {
@@ -25856,7 +25890,7 @@
           "act_title": "Stage 2: The Draft System & Class Inequity — Why did class and racial inequalities in the military draft provoke widespread campus resistance and draft card burnings?",
           "title": "The Draft System & Class Inequity",
           "theme_heading": "The Draft System & Class Inequity",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Bitter public anger centred on **the draft system**, which conscripted over two million young American men through local Selective Service boards between 1964 and 1973. Wealthy and middle-class white students routinely escaped combat through **college student deferments**, medical notes, or National Guard places. Working-class, low-income, and Black youths consequently bore a disproportionate share of front-line jungle deaths.</p>\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> On university campuses nationwide, **the student movement** swelled into a mass protest force led by Students for a Democratic Society. Demonstrators held all-night teach-ins, marched on Washington, and staged public **draft card burning** rallies outside federal courthouses. Meanwhile, more than thirty thousand draft-age men crossed into Canada and Sweden rather than fight in Vietnam.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Bitter public anger centred on **the draft system**, which conscripted over two million young men through Selective Service boards between 1964 and 1973. Wealthy white students escaped combat through **college student deferments**, medical notes, or National Guard places. Working-class and Black youths bore a disproportionate share of deaths, even after the televised **December 1969 draft lottery** replaced local picks.</p>\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> On university campuses nationwide, **the student movement** swelled into a mass protest force led by Students for a Democratic Society. Demonstrators held all-night teach-ins, marched on Washington, and staged public **draft card burning** rallies outside federal courthouses. Meanwhile, over thirty thousand draft-age men fled to Canada and Sweden rather than fight.</p>",
           "paragraphs": [
             "<span class=\"para-ref\">[2.1]</span> Bitter public anger centred on **the draft system**, which conscripted over two million young American men through local Selective Service boards between 1964 and 1973. Wealthy and middle-class white students routinely escaped combat through **college student deferments**, medical notes, or National Guard places. Working-class, low-income, and Black youths consequently bore a disproportionate share of front-line jungle deaths.",
             "<span class=\"para-ref\">[2.2]</span> On university campuses nationwide, **the student movement** swelled into a mass protest force led by Students for a Democratic Society. Demonstrators held all-night teach-ins, marched on Washington, and staged public **draft card burning** rallies outside federal courthouses. Meanwhile, more than thirty thousand draft-age men crossed into Canada and Sweden rather than fight in Vietnam."
@@ -25864,7 +25898,7 @@
           "sources": [],
           "isReversed": true,
           "theme": "The Draft System & Class Inequity",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Bitter public anger centred on **the draft system**, which conscripted over two million young American men through local Selective Service boards between 1964 and 1973. Wealthy and middle-class white students routinely escaped combat through **college student deferments**, medical notes, or National Guard places. Working-class, low-income, and Black youths consequently bore a disproportionate share of front-line jungle deaths.</p>\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> On university campuses nationwide, **the student movement** swelled into a mass protest force led by Students for a Democratic Society. Demonstrators held all-night teach-ins, marched on Washington, and staged public **draft card burning** rallies outside federal courthouses. Meanwhile, more than thirty thousand draft-age men crossed into Canada and Sweden rather than fight in Vietnam.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Bitter public anger centred on **the draft system**, which conscripted over two million young men through Selective Service boards between 1964 and 1973. Wealthy white students escaped combat through **college student deferments**, medical notes, or National Guard places. Working-class and Black youths bore a disproportionate share of deaths, even after the televised **December 1969 draft lottery** replaced local picks.</p>\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> On university campuses nationwide, **the student movement** swelled into a mass protest force led by Students for a Democratic Society. Demonstrators held all-night teach-ins, marched on Washington, and staged public **draft card burning** rallies outside federal courthouses. Meanwhile, over thirty thousand draft-age men fled to Canada and Sweden rather than fight.</p>",
           "image": "/images/usa/kt4/usa_kt4_l13_b1_draft_counseling_1967.jpg",
           "image_alt": "Young draft-age American men seated around a table receiving anti-draft legal and conscientious-objector advice inside a student draft-resistance counseling office in 1967",
           "caption": "Draft-Resistance Counseling Centre (1967): Young draft-age Americans meet with volunteer counselors beneath anti-war posters to contest Selective Service induction, seek conscientious-objector status, or plan emigration to Canada—highlighting how class-skewed college deferments made conscription a central flashpoint of anti-war opposition.",
@@ -27300,7 +27334,7 @@
             "connective": "Moral opposition deepened into horror when reports surfaced of atrocities committed by American troops...",
             "exam_link": "Significance: Made anti-war resistance personal and urgent for millions of young Americans facing conscription.",
             "question": "Why did college deferments in the Selective Service draft spark protests?",
-            "prose_hash": "60c036a094"
+            "prose_hash": "56b3b0c496"
           },
           {
             "step": 3,
@@ -27592,7 +27626,7 @@
           "dates": "1966–1969",
           "question": "Why did college deferments in the Selective Service draft spark protests?",
           "questionHeading": "Why did college deferments in the Selective Service draft spark protests?",
-          "prose_hash": "60c036a094"
+          "prose_hash": "56b3b0c496"
         },
         {
           "step": 3,

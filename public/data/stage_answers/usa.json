@@ -1234,7 +1234,7 @@
       },
       {
         "stage": 3,
-        "prose_hash": "fe220989a4",
+        "prose_hash": "c0e2c63774",
         "question_hash": "8d621552af",
         "passage": [
           {
@@ -1275,7 +1275,7 @@
           }
         ],
         "watch_out": "The 1964 Civil Rights Act ended segregation in public places and jobs, but it did NOT ban literacy tests or protect voting.",
-        "prose_fp": "2927f24e"
+        "prose_fp": "27686e04"
       },
       {
         "stage": 4,
@@ -2015,8 +2015,8 @@
           }
         ],
         "watch_out": "Strategic Hamlets aimed to isolate villagers from guerrillas, yet forced relocation and official corruption pushed rural peasants straight into Vietcong ranks.",
-        "prose_hash": "5f9428bd27",
-        "prose_fp": "8f5a7e98",
+        "prose_hash": "bc74bcd423",
+        "prose_fp": "2426e9d4",
         "question_hash": "ce521f1a46"
       },
       {
@@ -2618,8 +2618,8 @@
           }
         ],
         "watch_out": "The 'Credibility Gap' describes public distrust caused by the gulf between optimistic White House statements and grim television war reporting.",
-        "prose_hash": "0386480cc4",
-        "prose_fp": "a957dfdd",
+        "prose_hash": "ed8013a33a",
+        "prose_fp": "fb0f7564",
         "question_hash": "c68b22da14"
       },
       {
@@ -2806,7 +2806,7 @@
       },
       {
         "stage": 2,
-        "prose_hash": "ce2b9b1025",
+        "prose_hash": "3fde098442",
         "question_hash": "446cf15752",
         "passage": [
           {
@@ -2847,7 +2847,7 @@
           }
         ],
         "watch_out": "Most anti-war protest before 1968 was fuelled by unfairness in the draft system—working-class families resented that college deferments shielded middle-class students.",
-        "prose_fp": "ad13076f"
+        "prose_fp": "9eccaec4"
       },
       {
         "stage": 3,

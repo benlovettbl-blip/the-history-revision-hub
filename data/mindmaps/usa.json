@@ -1279,7 +1279,7 @@
                 "lessonIndex": 3,
                 "stageIndex": 1,
                 "searchTerm": "Emmett Till Mamie Till-Mobley",
-                "gloss": "Brutal racial violence in Mississippi peaked with the murder of Emmet Till in 1955 and the rapid acquittal of his killers.",
+                "gloss": "Ku Klux Klan violence, including the murder of Emmett Till in 1955 — Brutal racial violence in Mississippi peaked with the murder of Emmet Till in 1955 and the rapid acquittal of his killers.",
                 "children": [
                   {
                     "id": "kt1_4_s1_c1",
@@ -2246,7 +2246,7 @@
                 "lessonIndex": 5,
                 "stageIndex": 2,
                 "searchTerm": "Civil Rights Act 1964 Freedom Summer",
-                "gloss": "Roles of Presidents Kennedy and Johnson secured passing the Civil Rights Act (1964), while Freedom Summer and the Mississippi murders exposed voting barriers.",
+                "gloss": "Signed after a 54-day filibuster, the Civil Rights Act (1964) outlawed public segregation, while Bob Moses, Freedom Schools, Fannie Lou Hamer (MFDP), and the murders of Chaney, Goodman, and Schwerner exposed violent voting blocks.",
                 "children": [
                   {
                     "id": "kt2_2_s2_c1",
@@ -2365,6 +2365,36 @@
                         "stageIndex": 3,
                         "searchTerm": "voter registration",
                         "gloss": "1964 Act left Black voters unprotected"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_2_s2_c5",
+                    "tier": 4,
+                    "tag": "Evidence",
+                    "label": "Freedom Summer: MFDP & 3 Murders",
+                    "lessonIndex": 5,
+                    "stageIndex": 2,
+                    "searchTerm": "Freedom Summer",
+                    "gloss": "SNCC, Bob Moses & 1,000 volunteers; Chaney, Goodman & Schwerner killed.",
+                    "children": [
+                      {
+                        "id": "kt2_2_s2_c5_t1",
+                        "tier": 5,
+                        "label": "Bob Moses, Freedom Schools & MFDP",
+                        "lessonIndex": 5,
+                        "stageIndex": 2,
+                        "searchTerm": "Freedom Summer",
+                        "gloss": "Fannie Lou Hamer led the MFDP challenge during Freedom Summer 1964."
+                      },
+                      {
+                        "id": "kt2_2_s2_c5_t2",
+                        "tier": 5,
+                        "label": "Chaney, Goodman & Schwerner killed",
+                        "lessonIndex": 5,
+                        "stageIndex": 2,
+                        "searchTerm": "Mississippi murders",
+                        "gloss": "KKK murdered three volunteers in Neshoba County, Mississippi."
                       }
                     ]
                   }
@@ -3623,7 +3653,7 @@
                 "lessonIndex": 8,
                 "stageIndex": 3,
                 "searchTerm": "Strategic Hamlet Program overthrow of Diem",
-                "gloss": "Greater involvement under Kennedy brought 16,000 advisers, the failed Strategic Hamlet Program, and the November 1963 overthrow of Diem.",
+                "gloss": "Greater involvement under Kennedy brought US helicopters and transport aircraft (1961), 16,000 advisers, the failed Strategic Hamlet Program, and the November 1963 overthrow of Diem.",
                 "children": [
                   {
                     "id": "kt3_1_s3_c1",

@@ -259,7 +259,7 @@ function _getStructureStripRaw(questionObj, marks, unitId = '') {
     ((qNum === 'Q1' || qNum === 'Q01') && (unitId === 'weimar_nazi_germany' || unitId === 'usa' || unitId === 'russia_soviet_union' || unitId === 'maos_china'))
   ) {
     return `<strong>4-Mark Source Inference Structure Strip (Edexcel Paper 3 Q1):</strong>
-<div style="font-size: 0.9rem; margin-top: 4px; color: #475569; font-style: italic;">Edexcel Paper 3 (Russia &amp; Soviet Union / Weimar Germany / USA) Question 1 specification format: 4 marks for two inferences from contemporary Source A.</div>
+<div style="font-size: 0.9rem; margin-top: 4px; color: #475569; font-style: italic;">Edexcel Paper 3 (1h 30m from June 2025; Russia &amp; Soviet Union / Mao’s China / Weimar Germany / USA) Question 1 specification format: 4 marks for two inferences from contemporary Source A.</div>
 <ul style="padding-left: 20px; margin-top: 10px; line-height: 1.6;">
   <li><strong>Inference 1 [2 Marks]:</strong> State what you can infer / work out from Source A [1 mark] + support with a direct quote or specific detail from the source [1 mark].</li>
   <li><strong>Inference 2 [2 Marks]:</strong> State a second distinct inference from Source A [1 mark] + support with a different direct quote or detail [1 mark].</li>
@@ -407,7 +407,7 @@ function _getStructureStripRaw(questionObj, marks, unitId = '') {
     /explain why/i.test(qText)
   ) {
     return `<strong>12-Mark 'Explain Why' Structure Strip (PEEL &bull; Causation Only):</strong>
-<div style="font-size: 0.9rem; margin-top: 4px; color: #475569; font-style: italic;">Edexcel Paper 1 Q4, Paper 2B Q2/Q4(b), and Paper 3 Q2 causation question format. Causation only — no evaluation, ranking, or 4th conclusion needed (max 8/12 if fewer than 3 aspects of content; no Level 2 stimulus cap).</div>
+<div style="font-size: 0.9rem; margin-top: 4px; color: #475569; font-style: italic;">Edexcel Paper 1 Q4, Paper 2B Q2/Q4(b), and Paper 3 Q2a/Q2b (dual choice from June 2025; 1h 30m total) causation question format. Causation only — no evaluation, ranking, or 4th conclusion needed (max 8/12 if fewer than 3 aspects of content; no Level 2 stimulus cap).</div>
 <ul style="padding-left: 20px; margin-top: 10px; line-height: 1.6;">
   <li><strong>Cause 1 (Aspect 1):</strong> Clear reason identified &bull; Specific dates/names &bull; Explain <em>how/why</em> this led to the outcome &bull; Link explicitly back to causation and the exact conceptual focus.</li>
   <li><strong>Cause 2 (Aspect 2):</strong> Second cause &bull; Detailed supporting facts &bull; Explain <em>how/why</em> it caused the outcome &bull; Link explicitly back to causation and the exact conceptual focus.</li>

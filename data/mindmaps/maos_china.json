@@ -48,7 +48,7 @@
                 "lessonIndex": 0,
                 "stageIndex": 0,
                 "searchTerm": "Guomindang",
-                "gloss": "At the start of the Civil War, the Guomindang held three million troops and US arms while Mao used mobile retreats and land grants to build rural strength.",
+                "gloss": "At the start of the Civil War, the Guomindang held three million troops and US arms while Mao used mobile retreats and land grants to build rural strength. Liaoshen, Huaihai & Pingjin campaigns; Three Rules of Discipline & Eight Points for Attention. Causes of success of Mao and the CCP included leadership, military factors, and unrest in the towns and cities.",
                 "children": [
                   {
                     "id": "kt1_1_s1_w1",
@@ -457,7 +457,7 @@
                 "lessonIndex": 1,
                 "stageIndex": 0,
                 "searchTerm": "Chairman Mao",
-                "gloss": "Mao adapted Marxism to Chinese peasants and held Party, state, and army command while Premier Zhou Enlai managed daily ministries.",
+                "gloss": "Mao adapted Marxism to Chinese peasants and held Party, state, and army command while Premier Zhou Enlai managed daily ministries. CCP government grew through new mass party membership and democratic centralism.",
                 "children": [
                   {
                     "id": "kt1_2_s1_w1",
@@ -866,7 +866,7 @@
                 "lessonIndex": 2,
                 "stageIndex": 1,
                 "searchTerm": "Counter-Revolutionaries",
-                "gloss": "During the Korean War, Beijing used 1951 counter-revolutionary regulations and stadium accusation rallies to execute at least 700,000 alleged opponents.",
+                "gloss": "During the Korean War, Beijing used 1951 counter-revolutionary regulations and stadium accusation rallies to execute at least 700,000 alleged opponents. Paired with 1951–52 Thought Reform confessions for intellectuals.",
                 "children": [
                   {
                     "id": "kt1_3_s1_w1",
@@ -1567,7 +1567,7 @@
                 "lessonIndex": 4,
                 "stageIndex": 1,
                 "searchTerm": "Speak Bitterness",
-                "gloss": "Under the June 1950 Agrarian Reform Law, Speak Bitterness trials redistributed 40% of farmland to 300 million peasants while killing 1–2 million landlords.",
+                "gloss": "Under the June 1950 Agrarian Reform Law, Speak Bitterness trials redistributed 40% of farmland to 300 million peasants while killing 1–2 million landlords. Early changes featured the attacks on landlordism and moves towards agricultural cooperation.",
                 "children": [
                   {
                     "id": "kt2_1_s1_w1",
@@ -1976,7 +1976,7 @@
                 "lessonIndex": 5,
                 "stageIndex": 1,
                 "searchTerm": "Sino-Soviet Treaty",
-                "gloss": "Driven by Korean War defence needs, the 1953–57 Plan copied Stalin’s command model using $300m Soviet loans, 10,000+ advisers, and 88% heavy-industry spending.",
+                "gloss": "Driven by Korean War defence needs, the 1953–57 Plan copied Stalin’s command model using $300m Soviet loans, 10,000+ advisers, and 88% heavy-industry spending. First Five-Year Plan relied on USSR financial and technical support; weighed success and failures of the first Five-Year Plan.",
                 "children": [
                   {
                     "id": "kt2_2_s1_w1",
@@ -2253,7 +2253,7 @@
                 "lessonIndex": 6,
                 "stageIndex": 1,
                 "searchTerm": "Lysenkoism",
-                "gloss": "Aiming to overtake Britain in 15 years, Mao formed 26,000 People’s Communes abolishing private plots while enforcing Lysenkoism and the Four Pests drive.",
+                "gloss": "Aiming to overtake Britain in 15 years, Mao formed 26,000 People’s Communes abolishing private plots while enforcing Lysenkoism and the Four Pests drive. Great Leap Forward brought organisation of the commune, communal living, the abolition of private farming, and successes and failures of the Great Leap Forward alongside causes of failures.",
                 "children": [
                   {
                     "id": "kt2_3_s1_w1",
@@ -2517,7 +2517,7 @@
                 "lessonIndex": 6,
                 "stageIndex": 4,
                 "searchTerm": "Great Famine",
-                "gloss": "Requisitioning seed grain alongside droughts and floods caused the Great Famine of 1958–62, killing an estimated 30 to 45 million people.",
+                "gloss": "Requisitioning seed grain alongside droughts and floods caused the Great Famine of 1958–62, killing an estimated 30 to 45 million people. 10.7m tonne 1958 steel target; grain fell 200m to 143m tonnes; Xinyang (Henan) famine.",
                 "children": [
                   {
                     "id": "kt2_3_s3_w1",
@@ -2662,7 +2662,7 @@
                 "lessonIndex": 7,
                 "stageIndex": 1,
                 "searchTerm": "private farming",
-                "gloss": "After Liu Shaoqi blamed 70% man-made errors in 1962, Liu and Deng closed canteens, shrank communes, and restored private plots and village markets.",
+                "gloss": "After Liu Shaoqi blamed 70% man-made errors in 1962, Liu and Deng closed canteens, shrank communes, and restored private plots and village markets. Economic reform saw the restoration of private farming under Liu Shaoqi and Deng Xiaoping.",
                 "children": [
                   {
                     "id": "kt2_4_s1_w1",
@@ -2954,7 +2954,7 @@
                 "lessonIndex": 8,
                 "stageIndex": 0,
                 "searchTerm": "dead ancestor",
-                "gloss": "Resenting semi-retirement under Liu and Deng, Mao built an alternative base through Lin Biao’s PLA and Jiang Qing’s Shanghai radical writers.",
+                "gloss": "Resenting semi-retirement under Liu and Deng, Mao built an alternative base through Lin Biao’s PLA and Jiang Qing’s Shanghai radical writers. Reasons included the purification of communism alongside the power struggle.",
                 "children": [
                   {
                     "id": "kt3_1_s1_w1",
@@ -3231,7 +3231,7 @@
                 "lessonIndex": 9,
                 "stageIndex": 0,
                 "searchTerm": "four olds",
-                "gloss": "Eleven million students cheered Mao at eight Tiananmen rallies before smashing shops, temples, libraries, and Qufu’s Confucius shrine as the Four Olds.",
+                "gloss": "Eleven million students cheered Mao at eight Tiananmen rallies before smashing shops, temples, libraries, and Qufu’s Confucius shrine as the Four Olds. Mao’s hold on young people fuelled the 1966 Red Guard mass rallies.",
                 "children": [
                   {
                     "id": "kt3_2_s1_w1",
@@ -3640,7 +3640,7 @@
                 "lessonIndex": 10,
                 "stageIndex": 0,
                 "searchTerm": "Project 571",
-                "gloss": "Over 60% of senior cadres fell, Liu Shaoqi died in 1969, Deng was exiled, and designated heir Lin Biao died in a 1971 Mongolia plane crash.",
+                "gloss": "Over 60% of senior cadres fell, Liu Shaoqi died in 1969, Deng was exiled, and designated heir Lin Biao died in a 1971 Mongolia plane crash. Effects included the rise and fall of Lin Biao, the removal of technicians, and the move to the countryside.",
                 "children": [
                   {
                     "id": "kt3_3_s1_w1",
@@ -4049,7 +4049,7 @@
                 "lessonIndex": 11,
                 "stageIndex": 0,
                 "searchTerm": "Up to the mountains",
-                "gloss": "Facing rail paralysis and Soviet border skirmishes, Mao ordered the PLA to disarm Red Guards and exile 17 million zhiqing youths to frontier farms.",
+                "gloss": "Facing rail paralysis and Soviet border skirmishes, Mao ordered the PLA to disarm Red Guards and exile 17 million zhiqing youths to frontier farms. 1969 Ussuri River clash with USSR pushed PLA order restoration. April 1976 Tiananmen Incident preceded Mao’s death. End included the Up to the mountains and down to the villages campaign, plus the rise and fall of the Gang of Four.",
                 "children": [
                   {
                     "id": "kt3_4_s1_w1",
@@ -4882,7 +4882,7 @@
                 "lessonIndex": 13,
                 "stageIndex": 0,
                 "searchTerm": "foot binding",
-                "gloss": "Ending foot binding and enacting the May 1950 Marriage Law outlawed arranged marriages and granted women divorce rights despite rural backlash.",
+                "gloss": "Ending foot binding and enacting the May 1950 Marriage Law outlawed arranged marriages and granted women divorce rights despite rural backlash. Changes in family life in towns and countryside reflected the impact of collectivisation and communes.",
                 "children": [
                   {
                     "id": "kt4_2_s1_w1",
@@ -5159,7 +5159,7 @@
                 "lessonIndex": 14,
                 "stageIndex": 1,
                 "searchTerm": "Zhou Youguang",
-                "gloss": "Expanding primary schools, winter night classes, simplified characters, and Zhou Youguang’s 1958 Hanyu Pinyin raised Chinese literacy from 20% to 70%.",
+                "gloss": "Expanding primary schools, winter night classes, simplified characters, and Zhou Youguang’s 1958 Hanyu Pinyin raised Chinese literacy from 20% to 70%. Causes of changes in health provision drove successes and failures of healthcare reform.",
                 "children": [
                   {
                     "id": "kt4_3_s1_w1",
@@ -5423,7 +5423,7 @@
                 "lessonIndex": 14,
                 "stageIndex": 3,
                 "searchTerm": "barefoot doctors",
-                "gloss": "Patriotic Hygiene drives and one million trained barefoot doctors helped double life expectancy from 35 to 65 years despite famine censorship and hospital purges.",
+                "gloss": "90% urban doctor skew led to Mao’s June 26 Directive (1965), Cooperative Medical Scheme (CMS), and 1m+ barefoot doctors—doubling lifespan (35→65) and curbing schistosomiasis despite famine censorship and closed colleges.",
                 "children": [
                   {
                     "id": "kt4_3_s3_w1",
@@ -5568,7 +5568,7 @@
                 "lessonIndex": 15,
                 "stageIndex": 0,
                 "searchTerm": "Jiang Qing",
-                "gloss": "Dismissing old operas and clan halls as feudal, Jiang Qing banned classical and Western art after 1966 and imposed Eight Model Operas nationwide.",
+                "gloss": "Dismissing old operas and clan halls as feudal, Jiang Qing banned classical and Western art after 1966 and imposed Eight Model Operas nationwide. Causes of attacks on traditional culture in towns and countryside accompanied the imposition of revolutionary art and culture.",
                 "children": [
                   {
                     "id": "kt4_4_s1_w1",
@@ -5700,7 +5700,7 @@
                 "lessonIndex": 15,
                 "stageIndex": 2,
                 "searchTerm": "Confucianism",
-                "gloss": "The regime attacked Christianity, Buddhism, Confucianism, Islam, and ancestor worship as rivals to Mao, yet private faith persisted quietly.",
+                "gloss": "The regime attacked Christianity, Buddhism, Confucianism, Islam, and ancestor worship as rivals to Mao, yet private faith persisted quietly. 1959 Dalai Lama flight to India; Buddhist & Islamic Patriotic Associations.",
                 "children": [
                   {
                     "id": "kt4_4_s2_w1",
