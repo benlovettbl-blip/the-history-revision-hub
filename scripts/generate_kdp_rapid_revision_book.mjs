@@ -27,6 +27,7 @@ const puppeteer = require('puppeteer');
 const QRCode = require('qrcode');
 const sharp = require('sharp');
 const { PDFDocument } = require('pdf-lib');
+const { selectLessonRetrievalQuestions } = require('./lib/retrieval_selector.cjs');
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -366,6 +367,381 @@ async function prepareCoverImages(relUrl) {
   };
 }
 
+// =========================================================================
+// PAGE MAP & QUIZ / WHO'S WHO DATA BUILDERS (REUSABLE ACROSS BIG 4 BOOKS)
+// =========================================================================
+
+function buildPageMap(lessonCount) {
+  const spreadStart = 6;
+  const spreadEnd = 5 + lessonCount * 2;
+  const bigPicture = spreadEnd + 1;
+  const retest = spreadEnd + 2;
+  const whosWho1 = spreadEnd + 3;
+  const whosWho2 = spreadEnd + 4;
+  const quizStart = spreadEnd + 5;
+  const quizEnd = quizStart + 11; // 12 pages (120 questions)
+  const examTech = quizEnd + 1;
+  const capsGloss = quizEnd + 2;
+  const modelsStart = quizEnd + 3;
+  const modelsEnd = modelsStart + 3; // 4 pages
+  const practiceSecA = modelsEnd + 1;
+  const practiceSecB = modelsEnd + 2;
+  const examWriteStart = practiceSecB + 1;
+  const examWriteEnd = examWriteStart + 7; // 8 pages
+  const practiceModelsStart = examWriteEnd + 1;
+  const practiceModelsEnd = practiceModelsStart + 4; // 5 pages
+  const selfMark = practiceModelsEnd + 1;
+  const quizAnsStart = selfMark + 1;
+  const quizAnsEnd = quizAnsStart + 5; // 6 pages (120 answers)
+  const backInside = quizAnsEnd + 1;
+  return {
+    lessonCount,
+    spreadStart,
+    spreadEnd,
+    bigPicture,
+    retest,
+    whosWho1,
+    whosWho2,
+    quizStart,
+    quizEnd,
+    examTech,
+    capsGloss,
+    modelsStart,
+    modelsEnd,
+    practiceSecA,
+    practiceSecB,
+    examWriteStart,
+    examWriteEnd,
+    practiceModelsStart,
+    practiceModelsEnd,
+    selfMark,
+    quizAnsStart,
+    quizAnsEnd,
+    backInside,
+    totalPages: backInside,
+  };
+}
+
+function getQuizPip(item, answerText) {
+  const len = String(answerText || '').trim().length;
+  if (item?.tier === 'schema' || len > 70) return { pips: '▸▸▸', level: 3 };
+  if (len >= 36) return { pips: '▸▸', level: 2 };
+  return { pips: '▸', level: 1 };
+}
+
+function formatQuizAnswerHtml(raw) {
+  return esc(String(raw || '').trim())
+    .replace(/\b(1[0-9]{3}|20[0-9]{2}(?:[–-][0-9]{2,4})?)\b/g, '<b>$1</b>');
+}
+
+function buildMedicineQuizSections() {
+  const medPath = path.join(ROOT, 'data', 'edexcel_medicine.json');
+  const medData = JSON.parse(fs.readFileSync(medPath, 'utf8'));
+  const badRe = /which of the following|which statement|which option|all of the above|none of the above|select the|tick the/i;
+  const used = new Set();
+
+  const pickFromLesson = (lessonId, k, ktTag) => {
+    const lesson = medData.lessons.find((l) => l.id === lessonId);
+    if (!lesson) throw new Error(`Missing lesson "${lessonId}" in data/edexcel_medicine.json`);
+    const clean = (lesson.quiz || []).filter((x) => {
+      const qt = String(x.question || x.q || '').trim();
+      const at = String(x.answer || x.a || '').trim();
+      return qt && at && !badRe.test(qt) && !used.has(qt.toLowerCase());
+    });
+    const picked = selectLessonRetrievalQuestions(clean, k);
+    if (picked.length < k) {
+      throw new Error(`Lesson "${lessonId}" supplied only ${picked.length}/${k} clean quiz questions`);
+    }
+    return picked.map((item) => {
+      const q = String(item.question || item.q || '').trim();
+      const a = String(item.answer || item.a || '').trim();
+      used.add(q.toLowerCase());
+      const { pips, level } = getQuizPip(item, a);
+      return { lessonId, ktTag, q, a, pips, level };
+    });
+  };
+
+  const specs = [
+    {
+      key: 'kt1',
+      badge: 'KT 1',
+      title: 'Medieval Medicine, c1250–c1500',
+      subtitle: 'Humours, Church power, Black Death (1348) & monastic hospitals',
+      entries: [
+        ['lesson_1_1', 4],
+        ['lesson_1_2', 4],
+        ['lesson_1_3', 4],
+        ['lesson_1_4', 4],
+        ['lesson_1_5', 4],
+      ],
+    },
+    {
+      key: 'kt2',
+      badge: 'KT 2',
+      title: 'The Medical Renaissance, c1500–c1700',
+      subtitle: 'Humanism, Royal Society, Vesalius, Harvey, Sydenham & Great Plague (1665)',
+      entries: [
+        ['lesson_2_1', 4],
+        ['lesson_2_2', 4],
+        ['lesson_2_3', 4],
+        ['lesson_2_4', 4],
+        ['lesson_2_5', 4],
+      ],
+    },
+    {
+      key: 'kt3',
+      badge: 'KT 3',
+      title: '18th & 19th Century Britain, c1700–c1900',
+      subtitle: 'Jenner, Nightingale, Snow, Pasteur, Koch, Lister, chloroform & 1875 Act',
+      entries: [
+        ['lesson_3_1', 4],
+        ['lesson_3_2', 4],
+        ['lesson_3_3', 4],
+        ['lesson_3_4', 4],
+        ['lesson_3_5', 4],
+      ],
+    },
+    {
+      key: 'kt4',
+      badge: 'KT 4',
+      title: 'Modern Medicine, c1900–present',
+      subtitle: 'Magic bullets, penicillin, DNA, NHS (1948), scanners & lung cancer',
+      entries: [
+        ['lesson_4_1', 4],
+        ['lesson_4_2', 4],
+        ['lesson_4_3', 4],
+        ['lesson_4_4', 4],
+        ['lesson_4_5', 4],
+      ],
+    },
+    {
+      key: 'kt5',
+      badge: 'KT 5',
+      title: 'The British Sector of the Western Front, 1914–18',
+      subtitle: 'Evacuation chain, trench illnesses, gas, Thomas splint, X-rays & blood',
+      entries: [
+        ['lesson_5_1', 4],
+        ['lesson_5_2', 3],
+        ['lesson_5_3', 4],
+        ['lesson_5_4', 3],
+        ['lesson_5_5', 3],
+        ['lesson_5_6', 3],
+      ],
+    },
+    {
+      key: 'synoptic',
+      badge: 'MIXED',
+      title: 'Synoptic Mixed-Era Challenge (KT 1–KT 5)',
+      subtitle: 'Interleaved recall across 800 years — perfect for exam-week testing',
+      entries: [
+        ['lesson_1_1', 1, 'KT1'], ['lesson_2_1', 1, 'KT2'], ['lesson_3_1', 1, 'KT3'], ['lesson_4_1', 1, 'KT4'], ['lesson_5_1', 1, 'KT5'],
+        ['lesson_1_2', 1, 'KT1'], ['lesson_2_2', 1, 'KT2'], ['lesson_3_2', 1, 'KT3'], ['lesson_4_2', 1, 'KT4'], ['lesson_5_2', 1, 'KT5'],
+        ['lesson_1_3', 1, 'KT1'], ['lesson_2_3', 1, 'KT2'], ['lesson_3_3', 1, 'KT3'], ['lesson_4_3', 1, 'KT4'], ['lesson_5_3', 1, 'KT5'],
+        ['lesson_1_4', 1, 'KT1'], ['lesson_2_4', 1, 'KT2'], ['lesson_3_4', 1, 'KT3'], ['lesson_4_4', 1, 'KT4'], ['lesson_5_4', 1, 'KT5'],
+      ],
+    },
+  ];
+
+  let nextNum = 1;
+  return specs.map((sec, sIdx) => {
+    const questions = sec.entries.flatMap(([id, count, tagOverride]) =>
+      pickFromLesson(id, count, tagOverride || sec.badge.replace(/\s+/g, '')),
+    );
+    const numbered = questions.map((item) => ({ ...item, num: nextNum++ }));
+    return {
+      ...sec,
+      sectionIndex: sIdx,
+      questions: numbered,
+      startNum: numbered[0].num,
+      endNum: numbered[numbered.length - 1].num,
+    };
+  });
+}
+
+const MEDICINE_WHOS_WHO_P1 = [
+  {
+    name: 'The Medieval Catholic Church',
+    dates: 'c1250–1536',
+    era: 'KT 1',
+    role: 'Spiritual authority, universities & monastic care',
+    detail: 'Ran 1,100+ English hospitals giving “care not cure”, backed Galen’s texts, and silenced critics like Roger Bacon.',
+    examLink: 'Major force for continuity in medical ideas before 1500.',
+  },
+  {
+    name: 'Hippocrates',
+    dates: 'c460–c370 BC',
+    era: 'KT 1',
+    role: 'Ancient Greek physician',
+    detail: 'Originator of the Four Humours (blood, phlegm, yellow bile, black bile), careful observation, and the Hippocratic Oath.',
+    examLink: 'Laid natural (non-supernatural) roots still taught in medieval England.',
+  },
+  {
+    name: 'Claudius Galen',
+    dates: 'AD 129–c216',
+    era: 'KT 1',
+    role: 'Roman physician & anatomist',
+    detail: 'Added the Theory of Opposites and wrote 300+ books based on animal dissections, endorsed by the Church for matching one Creator.',
+    examLink: 'Dominated universities for 1,300 years despite anatomical mistakes.',
+  },
+  {
+    name: 'Andreas Vesalius',
+    dates: '1514–1564',
+    era: 'KT 2',
+    role: 'Renaissance anatomist (Padua)',
+    detail: 'Dissected executed criminals openly and published Fabric of the Human Body (1543), correcting 200+ of Galen’s errors.',
+    examLink: 'Transformed anatomy, though brought few immediate bedside cures.',
+  },
+  {
+    name: 'William Harvey',
+    dates: '1578–1657',
+    era: 'KT 2',
+    role: 'Royal physician to James I & Charles I',
+    detail: 'Used live experiments and valves to prove in 1628 that the heart pumps one circulating blood supply — disproving Galen.',
+    examLink: 'Shook ancient physiology, yet doctors kept bloodletting patients.',
+  },
+  {
+    name: 'Thomas Sydenham',
+    dates: '1624–1689',
+    era: 'KT 2',
+    role: '“The English Hippocrates”',
+    detail: 'Urged bedside observation of whole diseases rather than blind book-learning; grouped scarlet fever and measles separately.',
+    examLink: 'Pioneered scientific diagnosis and backed cinchona bark for fever.',
+  },
+  {
+    name: 'The Royal Society',
+    dates: 'Founded 1660',
+    era: 'KT 2',
+    role: 'Scientific institution (Charter 1662)',
+    detail: 'Published Philosophical Transactions so physicians shared repeatable experiments, drawings, and microscopic studies across Europe.',
+    examLink: 'Replaced blind reverence for authority with peer-checked proof.',
+  },
+  {
+    name: 'Edward Jenner',
+    dates: '1749–1823',
+    era: 'KT 3',
+    role: 'Gloucestershire country doctor',
+    detail: 'In 1796 injected harmless cowpox into James Phipps, proving lasting smallpox immunity without the risks of live inoculation.',
+    examLink: 'First vaccine — made compulsory for infants in 1853, enforced 1871.',
+  },
+  {
+    name: 'Florence Nightingale',
+    dates: '1820–1910',
+    era: 'KT 3',
+    role: 'Nursing reformer (Scutari, 1854)',
+    detail: 'Cut Crimean mortality with ventilation, clean bedding, and sanitation; opened her London training school (1860) and wrote Notes on Nursing.',
+    examLink: 'Turned nursing into a respected profession and shaped airy ward design.',
+  },
+  {
+    name: 'John Snow',
+    dates: '1813–1858',
+    era: 'KT 3',
+    role: 'London physician & anaesthetist',
+    detail: 'Mapped the 1854 Soho cholera outbreak to the Broad Street pump, removed the handle, and traced polluted water — not miasma.',
+    examLink: 'Vital waterborne proof before Pasteur explained the germs inside it.',
+  },
+];
+
+const MEDICINE_WHOS_WHO_P2 = [
+  {
+    name: 'Louis Pasteur',
+    dates: '1822–1895',
+    era: 'KT 3',
+    role: 'French chemist',
+    detail: 'Swan-neck flask experiments proved Germ Theory (1861), destroying spontaneous generation; later developed anthrax and rabies vaccines.',
+    examLink: 'The decisive turning point unlocking prevention, surgery & antiseptics.',
+  },
+  {
+    name: 'Robert Koch',
+    dates: '1843–1910',
+    era: 'KT 3',
+    role: 'German bacteriologist',
+    detail: 'Used agar jelly, dyes, and micro-photography to isolate specific microbes: anthrax (1876), tuberculosis (1882), and cholera (1883).',
+    examLink: 'Enabled targeted vaccines and drug hunting for named killer diseases.',
+  },
+  {
+    name: 'Joseph Lister',
+    dates: '1827–1912',
+    era: 'KT 3',
+    role: 'Glasgow surgeon',
+    detail: 'Inspired by Pasteur, soaked bandages and tools in carbolic acid (1865) to slash post-operative sepsis and amputation deaths.',
+    examLink: 'Launched antiseptic surgery, paving the way for aseptic theatres.',
+  },
+  {
+    name: 'James Simpson',
+    dates: '1811–1870',
+    era: 'KT 3',
+    role: 'Edinburgh obstetrician',
+    detail: 'Discovered chloroform (1847) for rapid pain-free operations; Queen Victoria’s use in 1853 silenced most religious opposition.',
+    examLink: 'Solved pain — yet briefly triggered the deadly “Black Period” of sepsis.',
+  },
+  {
+    name: 'Chadwick & Bazalgette',
+    dates: '1842–1875',
+    era: 'KT 3',
+    role: 'Public health reformer & chief engineer',
+    detail: 'Chadwick’s 1842 report exposed slum filth; Bazalgette built London’s 1,300-mile sewer network after the 1858 Great Stink.',
+    examLink: 'Set up the compulsory 1875 Public Health Act ending laissez-faire.',
+  },
+  {
+    name: 'Alexander Fleming',
+    dates: '1881–1955',
+    era: 'KT 4',
+    role: 'Bacteriologist (St Mary’s Hospital)',
+    detail: 'Spotted Penicillium mould killing staphylococcus bacteria on a petri dish in 1928, though he lacked funding to purify it.',
+    examLink: 'Key lucky discovery — but Oxford scientists unlocked mass use.',
+  },
+  {
+    name: 'Florey & Chain',
+    dates: '1939–1945',
+    era: 'KT 4',
+    role: 'Oxford pathologist & biochemist',
+    detail: 'Purified penicillin (1939–41), tested Albert Alexander, and secured US WWII deep-tank funding for 2.3 million D-Day doses.',
+    examLink: 'Proved government backing + teamwork turn discoveries into cures.',
+  },
+  {
+    name: 'Franklin, Crick & Watson',
+    dates: '1953',
+    era: 'KT 4',
+    role: 'DNA researchers (London & Cambridge)',
+    detail: 'Rosalind Franklin’s X-ray Photo 51 enabled Crick and Watson to map DNA’s double-helix structure in 1953.',
+    examLink: 'Launched the Human Genome Project (1990–2003) & genetic screening.',
+  },
+  {
+    name: 'Aneurin Bevan & the NHS',
+    dates: '5 July 1948',
+    era: 'KT 4',
+    role: 'Minister of Health (Labour government)',
+    detail: 'Overcame BMA opposition to launch free universal hospitals, GPs, clinics, and prescriptions funded through taxation.',
+    examLink: 'Transformed access to modern surgery, vaccines & cancer treatments.',
+  },
+  {
+    name: 'RAMC, FANY, Jones & Robertson',
+    dates: '1914–1918',
+    era: 'KT 5',
+    role: 'Western Front medical innovators',
+    detail: 'RAMC/FANY staffed evacuation; Sir Robert Jones’s Thomas splint cut femur deaths to 20%; Oswald Robertson built 1917 blood banks.',
+    examLink: 'Essential named specifics for Paper 1 Section A (Q1 & Q2a).',
+  },
+];
+
+const MEDICINE_ANCHOR_DATES = [
+  ['1348', 'Black Death'],
+  ['1543', 'Vesalius Fabrica'],
+  ['1628', 'Harvey circulation'],
+  ['1665', 'Great Plague'],
+  ['1796', 'Jenner vaccine'],
+  ['1847', 'Chloroform'],
+  ['1854', 'Snow & Scutari'],
+  ['1861', 'Germ Theory'],
+  ['1865', 'Carbolic acid'],
+  ['1875', 'Public Health Act'],
+  ['1915', 'First gas attack'],
+  ['1928', 'Penicillin found'],
+  ['1948', 'NHS launched'],
+  ['1953', 'DNA structure'],
+  ['2007', 'Smoking ban'],
+];
+
 async function prepareMonoPlate(relUrl) {
   const abs = path.join(ROOT, 'public', String(relUrl || '').replace(/^\/+/, ''));
   if (!fs.existsSync(abs)) throw new Error(`Interior source plate missing: ${abs}`);
@@ -407,7 +783,7 @@ function fontFacesCss() {
 // INTERIOR PAGES (64 PAGES, STRICT MONOCHROME, MIRRORED 14MM GUTTERS)
 // =========================================================================
 
-function renderTitlePage({ meta, monoUri, totalPages, lessonCount, totalFacts }) {
+function renderTitlePage({ meta, monoUri, pm, totalPages, lessonCount, totalFacts }) {
   return `
   <section class="page recto title-page" data-page="1" data-kind="title">
     <div class="tp-top-rule">
@@ -428,10 +804,11 @@ function renderTitlePage({ meta, monoUri, totalPages, lessonCount, totalFacts })
         <figcaption>${esc(meta.coverCaption)}</figcaption>
       </figure>
 
-      <div class="tp-stats">
+      <div class="tp-stats tp-stats-4">
         <div class="tp-stat"><b>${lessonCount}</b><span>Facing Spreads</span></div>
-        <div class="tp-stat"><b>${totalFacts}</b><span>Explained Facts</span></div>
-        <div class="tp-stat"><b>Free QR</b><span>British Studio Audio</span></div>
+        <div class="tp-stat"><b>120 Qs</b><span>Quiz + Full Key</span></div>
+        <div class="tp-stat"><b>Full Mock</b><span>+ Writing Pages</span></div>
+        <div class="tp-stat"><b>Free QR</b><span>Studio Audio</span></div>
       </div>
     </div>
 
@@ -447,7 +824,7 @@ function renderTitlePage({ meta, monoUri, totalPages, lessonCount, totalFacts })
   </section>`;
 }
 
-function renderCopyrightPage({ meta, totalPages }) {
+function renderCopyrightPage({ meta, pm, totalPages }) {
   const hubUrl = `https://historystep.co.uk/${meta.slug}/?recap=1`;
   return `
   <section class="page verso info-page" data-page="2" data-kind="copyright">
@@ -476,7 +853,7 @@ function renderCopyrightPage({ meta, totalPages }) {
         <h2>Verified Museum Provenance &amp; Zero AI Art</h2>
         <p>HistoryStep uses genuine, commercially cleared historical archives &mdash; <b>zero AI-generated artwork</b>.</p>
         <p>${esc(meta.coverCreditFull)}</p>
-        <p><b>Worked model primary sources:</b> Page 64 Source C &mdash; adapted from RAMC Surgical Report on Wound Infections in Flanders (1916), The National Archives, Kew (WO 222, Pre-1976 Crown Copyright Expired / Public Domain). Page 65 Source A &mdash; stretcher bearers near Boezinge, Third Battle of Ypres (Passchendaele), 16 August 1917, official British photograph by Lt John Warwick Brooke, Imperial War Museums (IWM Q 5935, Pre-1976 Crown Copyright Expired / Public Domain). Page 65 Source B &mdash; adapted from Captain J. C. Dunn&rsquo;s 1916 wartime diary, 2nd Bn Royal Welch Fusiliers (d. 1955; Public Domain). Page 68 Source A &mdash; British Machine Gun Corps Vickers crew wearing PH anti-gas helmets near Ovillers, Battle of the Somme, July 1916, official British War Office photograph by Lt John Warwick Brooke, Imperial War Museums (IWM Q 3995, Pre-1976 Crown Copyright Expired / Public Domain). Page 68 Source B &mdash; adapted from a Royal Army Medical Corps medical officer&rsquo;s account of the first German chlorine gas attack at the Second Battle of Ypres, 22 April 1915, official First World War medical records (Public Domain).</p>
+        <p><b>Worked model primary sources:</b> Page ${pm.modelsStart} Source C &mdash; adapted from RAMC Surgical Report on Wound Infections in Flanders (1916), The National Archives, Kew (WO 222, Pre-1976 Crown Copyright Expired / Public Domain). Page ${pm.modelsStart + 1} Source A &mdash; stretcher bearers near Boezinge, Third Battle of Ypres (Passchendaele), 16 August 1917, official British photograph by Lt John Warwick Brooke, Imperial War Museums (IWM Q 5935, Pre-1976 Crown Copyright Expired / Public Domain). Page ${pm.modelsStart + 1} Source B &mdash; adapted from Captain J. C. Dunn&rsquo;s 1916 wartime diary, 2nd Bn Royal Welch Fusiliers (d. 1955; Public Domain). Page ${pm.practiceSecA} Source A &mdash; British Machine Gun Corps Vickers crew wearing PH anti-gas helmets near Ovillers, Battle of the Somme, July 1916, official British War Office photograph by Lt John Warwick Brooke, Imperial War Museums (IWM Q 3995, Pre-1976 Crown Copyright Expired / Public Domain). Page ${pm.practiceSecA} Source B &mdash; adapted from a Royal Army Medical Corps medical officer&rsquo;s account of the first German chlorine gas attack at the Second Battle of Ypres, 22 April 1915, official First World War medical records (Public Domain).</p>
         <p>Full rights and archival accession records are published openly at <b>historystep.co.uk/master_rights_register.html</b>.</p>
       </div>
 
@@ -501,7 +878,7 @@ function renderCopyrightPage({ meta, totalPages }) {
   </section>`;
 }
 
-function renderHowToUsePage({ meta, totalPages }) {
+function renderHowToUsePage({ meta, pm, totalPages }) {
   const steps = [
     {
       num: '1',
@@ -527,7 +904,7 @@ function renderHowToUsePage({ meta, totalPages }) {
 
   const ladder = [
     { day: 'DAY 1', title: 'First Blurt', desc: 'Cover Left Page, blurt in black/blue, fix every gap in green pen.' },
-    { day: 'DAY 3', title: 'Re-Test Gaps', desc: 'Check your Re-Test List (p. 61). Cover the right column and test weak terms.' },
+    { day: 'DAY 3', title: 'Re-Test Gaps', desc: `Check your Re-Test List (p. ${pm.retest}). Cover the right column and test weak terms.` },
     { day: 'DAY 7', title: 'Say Aloud Covered', desc: 'Cover the page and explain 3 facts per pillar + your Verdict out loud.' },
     { day: 'PRE-EXAM', title: 'Mix Across Eras', desc: 'Jump between KT 1–KT 5 randomly to practise spotting links and comparisons.' },
   ];
@@ -586,7 +963,7 @@ function renderHowToUsePage({ meta, totalPages }) {
       <ul>
         <li><b>Short bursts beat marathon cramming:</b> One spread takes 10–12 minutes. Do two spreads a week rather than ten the night before a mock.</li>
         <li><b>Always link back to the question:</b> In exams, bare dates earn few marks. Every <b>&rarr;</b> link box trains you to explain <i>why it mattered</i>.</li>
-        <li><b>Check Exam Technique, Models &amp; Unseen Paper at the back:</b> Once a Key Topic feels solid, turn to <b>pages 62&ndash;75</b> for Paper 1 timings, question formulas, mark caps, glossary, 6 annotated Grade 9 worked model answers, and a full <b>Unseen Exam-Style Practice Paper 1</b> with Grade 9 answers.</li>
+        <li><b>Check Who&rsquo;s Who, Quizzes, Exam Models &amp; Unseen Paper at the back:</b> Once a Key Topic feels solid, turn to <b>pages ${pm.whosWho1}&ndash;${pm.quizAnsEnd}</b> for named key figures, <b>120 Quick-Fire Quiz Questions &amp; Answers</b> (ideal for parent testing), Paper 1 technique, 6 Grade 9 worked models, and a full <b>Unseen Practice Paper 1</b> with 8 ruled exam writing pages.</li>
       </ul>
     </div>
 
@@ -597,7 +974,7 @@ function renderHowToUsePage({ meta, totalPages }) {
   </section>`;
 }
 
-function renderContentsPage({ data, meta, totalPages }) {
+function renderContentsPage({ data, meta, pm, totalPages }) {
   const rows = data.lessons
     .map((l, i) => {
       const lp = 6 + 2 * i;
@@ -641,16 +1018,20 @@ function renderContentsPage({ data, meta, totalPages }) {
     </table>
 
     <div class="ct-backmatter">
-      <div class="ct-bm-title">Back-of-Book Revision &amp; Exam Toolkit</div>
+      <div class="ct-bm-title">Back-of-Book Quizzes, Exam Toolkit &amp; Mock Paper</div>
       <div class="ct-bm-grid">
-        <div><b>p. 60</b> &mdash; Connecting the 5 Key Topics</div>
-        <div><b>p. 61</b> &mdash; My Re-Test List (25 Rows)</div>
-        <div><b>p. 62</b> &mdash; Paper 1 Exam Technique Sheet</div>
-        <div><b>p. 63</b> &mdash; Top 8 Mark Caps &amp; Glossary</div>
-        <div><b>pp. 64&ndash;67</b> &mdash; 6 Grade 9 Worked Model Answers</div>
-        <div><b>pp. 68&ndash;69</b> &mdash; Unseen Practice Paper 1 (52m)</div>
-        <div><b>pp. 70&ndash;75</b> &mdash; Practice Paper Models &amp; Marking</div>
-        <div><b>p. 76</b> &mdash; Free Audio Hub &amp; Series Guide</div>
+        <div><b>p. ${pm.bigPicture}</b> &mdash; Connecting the 5 Key Topics</div>
+        <div><b>p. ${pm.retest}</b> &mdash; My Re-Test List (25 Rows)</div>
+        <div><b>pp. ${pm.whosWho1}&ndash;${pm.whosWho2}</b> &mdash; Who&rsquo;s Who &amp; 15 Anchor Dates</div>
+        <div><b>pp. ${pm.quizStart}&ndash;${pm.quizEnd}</b> &mdash; 120 Quick-Fire Quiz Questions</div>
+        <div><b>pp. ${pm.examTech}&ndash;${pm.capsGloss}</b> &mdash; Technique, Caps &amp; Glossary</div>
+        <div><b>pp. ${pm.modelsStart}&ndash;${pm.modelsEnd}</b> &mdash; 6 Grade 9 Worked Model Answers</div>
+        <div><b>pp. ${pm.practiceSecA}&ndash;${pm.practiceSecB}</b> &mdash; Unseen Practice Paper 1 (52m)</div>
+        <div><b>pp. ${pm.examWriteStart}&ndash;${pm.examWriteEnd}</b> &mdash; Ruled Timed Exam Writing Pages</div>
+        <div><b>pp. ${pm.practiceModelsStart}&ndash;${pm.practiceModelsEnd}</b> &mdash; Unseen Paper Grade 9 Answers</div>
+        <div><b>p. ${pm.selfMark}</b> &mdash; Self-Marking Guide &amp; Feedback QR</div>
+        <div><b>pp. ${pm.quizAnsStart}&ndash;${pm.quizAnsEnd}</b> &mdash; Complete Quiz Answer Key (Q1&ndash;120)</div>
+        <div><b>p. ${pm.backInside}</b> &mdash; Free Audio Hub &amp; Series Guide</div>
       </div>
     </div>
 
@@ -918,6 +1299,362 @@ function renderBlurtRightPage({ data, meta, lesson, index, totalPages }) {
     <footer class="footer">
       <span>HistoryStep &middot; Recall Blurt Sheet ${esc(lesson.kt)}</span>
       <span>Check answers on p.${leftPageNo} &middot; historystep.co.uk &middot; Page ${rightPageNo} of ${totalPages}</span>
+    </footer>
+  </section>`;
+}
+
+function renderWhosWhoPage({ meta, items, pageNo, totalPages, isPart2, anchorDates }) {
+  const sideCls = pageNo % 2 === 0 ? 'verso' : 'recto';
+  const cardsHtml = items
+    .map(
+      (p) => `
+      <div class="ww-card">
+        <div class="ww-head">
+          <div class="ww-name-wrap">
+            <b>${esc(p.name)}</b>
+            <span class="ww-role">${esc(p.role)}</span>
+          </div>
+          <div class="ww-meta">
+            <span class="ww-era">${esc(p.era)}</span>
+            <span class="ww-dates">${esc(p.dates)}</span>
+          </div>
+        </div>
+        <p class="ww-detail">${esc(p.detail)}</p>
+        <div class="ww-link"><b>EXAM VALUE:</b> ${esc(p.examLink)}</div>
+      </div>`,
+    )
+    .join('');
+
+  const datesHtml = isPart2 && anchorDates
+    ? `
+    <div class="ww-dates-strip">
+      <div class="ww-dates-h">15 MUST-KNOW ANCHOR DATES &middot; c1250&ndash;PRESENT</div>
+      <div class="ww-dates-grid">
+        ${anchorDates.map(([yr, lbl]) => `<div class="ww-d-cell"><b>${esc(yr)}</b><span>${esc(lbl)}</span></div>`).join('')}
+      </div>
+    </div>`
+    : '';
+
+  return `
+  <section class="page ${sideCls} info-page whoswho-page" data-page="${pageNo}" data-kind="whos-who">
+    <header class="mini-bar">
+      <div class="brand">HistoryStep &middot; Who&rsquo;s Who &amp; Key Turning Points (${isPart2 ? '2 of 2' : '1 of 2'})</div>
+      <div class="mini-right">${isPart2 ? '19th C., Modern &amp; Western Front' : 'Medieval, Renaissance &amp; Early Industrial'}</div>
+    </header>
+    <div class="ww-intro">
+      <h1>${isPart2 ? 'Key Figures: Germ Theory, Modern &amp; Western Front' : 'Who&rsquo;s Who: Essential Named Evidence (c1250&ndash;c1900)'}</h1>
+      <p>${isPart2 ? 'Exact names, dates, and examiner takeaways for KT 3&ndash;KT 5 essays &mdash; plus the 15 anchor dates every Year 11 should recall instantly.' : 'Top-band GCSE essays reward named individuals and institutions paired with exact dates. Cover the right side to test each person&rsquo;s breakthrough.'}</p>
+    </div>
+    <div class="ww-grid${isPart2 ? ' ww-grid-compact' : ''}">
+      ${cardsHtml}
+    </div>
+    ${datesHtml}
+    <footer class="footer">
+      <span>HistoryStep &middot; Who&rsquo;s Who Dossier &middot; historystep.co.uk</span>
+      <span>Page ${pageNo} of ${totalPages}</span>
+    </footer>
+  </section>`;
+}
+
+function renderQuizBankPage({ meta, section, halfIndex, pageNo, totalPages, ansPageNo, ansRange }) {
+  const sideCls = pageNo % 2 === 0 ? 'verso' : 'recto';
+  const slice = section.questions.slice(halfIndex * 10, halfIndex * 10 + 10);
+  const firstQ = slice[0].num;
+  const lastQ = slice[slice.length - 1].num;
+  const isSynoptic = section.key === 'synoptic';
+
+  const itemsHtml = slice
+    .map(
+      (item) => `
+      <div class="qz-item">
+        <div class="qz-top">
+          <div class="qz-num-col">
+            <span class="qz-num">Q${item.num}</span>
+            <span class="qz-pip">${item.pips}</span>
+          </div>
+          <div class="qz-q">${isSynoptic ? `<span class="qz-era-tag">${esc(item.ktTag)}</span> ` : ''}${esc(item.q)}</div>
+          <div class="qz-chk-col"><span class="chk-sq"></span></div>
+        </div>
+        <div class="qz-line"></div>
+      </div>`,
+    )
+    .join('');
+
+  return `
+  <section class="page ${sideCls} info-page quiz-page" data-page="${pageNo}" data-kind="quiz-bank">
+    <header class="mini-bar">
+      <div class="brand">HistoryStep &middot; Quick-Fire Quiz &middot; ${esc(section.badge)}</div>
+      <div class="mini-right">Questions ${firstQ}&ndash;${lastQ} &middot; Answers on p. ${ansPageNo}</div>
+    </header>
+    <div class="qz-head">
+      <div>
+        <div class="qz-kicker">${esc(section.badge)} &middot; PARENT &amp; SELF-TEST RETRIEVAL &middot; PART ${halfIndex + 1} OF 2</div>
+        <h1>${esc(section.title)}</h1>
+        <p>${esc(section.subtitle)}</p>
+      </div>
+      <div class="qz-score-box">
+        <span>SCORE</span>
+        <b>___ / 10</b>
+      </div>
+    </div>
+    <div class="qz-legend">
+      <span><b>&#x25B8;</b> Fact recall</span>
+      <span><b>&#x25B8;&#x25B8;</b> Linked detail</span>
+      <span><b>&#x25B8;&#x25B8;&#x25B8;</b> Deep challenge</span>
+      <span class="qz-leg-tip">Parent tip: read aloud while covering pp. ${ansRange} &mdash; tick correct answers on the right.</span>
+    </div>
+    <div class="qz-list">
+      ${itemsHtml}
+    </div>
+    <footer class="footer">
+      <span>HistoryStep &middot; Answer Key on p. ${ansPageNo} (full key pp. ${ansRange})</span>
+      <span>Page ${pageNo} of ${totalPages}</span>
+    </footer>
+  </section>`;
+}
+
+function renderExamLines(count, cls = '') {
+  return Array.from({ length: count }, () => `<div class="exw-line ${cls}"></div>`).join('');
+}
+
+function renderExamWritingPages({ meta, pm, totalPages }) {
+  const p = pm.examWriteStart;
+  const pSrc = pm.practiceSecA;
+  const pSecB = pm.practiceSecB;
+
+  const p1 = `
+  <section class="page verso info-page exw-page" data-page="${p}" data-kind="exam-write">
+    <header class="mini-bar">
+      <div class="brand">HistoryStep &middot; Timed Paper 1 Writing Booklet (1 of 8)</div>
+      <div class="mini-right">Section A &middot; Q1 &amp; Q2(b) &middot; Questions on p. ${pSrc}</div>
+    </header>
+    <div class="exw-qhead">
+      <div><span class="exw-qnum">Q1 (a)</span><span class="exw-qtitle">Describe one feature of mobile X-ray units on the Western Front.</span></div>
+      <div class="exw-meta"><span>3 mins</span><b>___ / 2</b></div>
+    </div>
+    <div class="exw-lines">${renderExamLines(4)}</div>
+
+    <div class="exw-qhead" style="margin-top:4mm;">
+      <div><span class="exw-qnum">Q1 (b)</span><span class="exw-qtitle">Describe one feature of trench fever on the Western Front.</span></div>
+      <div class="exw-meta"><span>3 mins</span><b>___ / 2</b></div>
+    </div>
+    <div class="exw-lines">${renderExamLines(4)}</div>
+
+    <div class="exw-qhead" style="margin-top:5mm;">
+      <div><span class="exw-qnum">Q2 (b)</span><span class="exw-qtitle">Source B Follow-Up Enquiry &mdash; Complete all 4 linked rows</span></div>
+      <div class="exw-meta"><span>6 mins</span><b>___ / 4</b></div>
+    </div>
+    <div class="exw-fu-box">
+      <div class="exw-fu-row">
+        <div class="exw-fu-lbl"><b>1. Detail in Source B</b> that I would follow up <span>(short exact quote):</span></div>
+        ${renderExamLines(3, 'exw-line-fu')}
+      </div>
+      <div class="exw-fu-row">
+        <div class="exw-fu-lbl"><b>2. Question I would ask</b> <span>(tied to the effects of gas attacks):</span></div>
+        ${renderExamLines(3, 'exw-line-fu')}
+      </div>
+      <div class="exw-fu-row">
+        <div class="exw-fu-lbl"><b>3. What type of source I could use</b> <span>(1 real contemporary record):</span></div>
+        ${renderExamLines(3, 'exw-line-fu')}
+      </div>
+      <div class="exw-fu-row">
+        <div class="exw-fu-lbl"><b>4. How this might help answer my question</b> <span>(link straight back to Row 2):</span></div>
+        ${renderExamLines(3, 'exw-line-fu')}
+      </div>
+    </div>
+    <footer class="footer">
+      <span>HistoryStep &middot; Write your timed mock here &middot; Answers on pp. ${pm.practiceModelsStart}&ndash;${pm.practiceModelsEnd}</span>
+      <span>Page ${p} of ${totalPages}</span>
+    </footer>
+  </section>`;
+
+  const p2 = `
+  <section class="page recto info-page exw-page" data-page="${p + 1}" data-kind="exam-write">
+    <header class="mini-bar">
+      <div class="brand">HistoryStep &middot; Timed Paper 1 Writing Booklet (2 of 8)</div>
+      <div class="mini-right">Section A &middot; Q2(a) &middot; Sources on p. ${pSrc}</div>
+    </header>
+    <div class="exw-qhead">
+      <div><span class="exw-qnum">Q2 (a)</span><span class="exw-qtitle">How useful are Sources A and B for an enquiry into gas attacks &amp; protection?</span></div>
+      <div class="exw-meta"><span>14 mins</span><b>___ / 8</b></div>
+    </div>
+    <div class="exw-tip">Evaluate separately: <b>Source A</b> (content + exact gas own knowledge + NOP) &bull; <b>Source B</b> (content + exact gas own knowledge + NOP)</div>
+    <div class="exw-lines exw-lines-margin">${renderExamLines(27)}</div>
+    <footer class="footer">
+      <span>HistoryStep &middot; Continue onto extra space on p. ${p + 7} only if needed</span>
+      <span>Page ${p + 1} of ${totalPages}</span>
+    </footer>
+  </section>`;
+
+  const p3 = `
+  <section class="page verso info-page exw-page" data-page="${p + 2}" data-kind="exam-write">
+    <header class="mini-bar">
+      <div class="brand">HistoryStep &middot; Timed Paper 1 Writing Booklet (3 of 8)</div>
+      <div class="mini-right">Section B &middot; Q3 &amp; Q4 &middot; Questions on p. ${pSecB}</div>
+    </header>
+    <div class="exw-qhead">
+      <div><span class="exw-qnum">Q3</span><span class="exw-qtitle">Explain one difference in preventing disease: c1250&ndash;1500 vs c1900&ndash;present.</span></div>
+      <div class="exw-meta"><span>6 mins</span><b>___ / 4</b></div>
+    </div>
+    <div class="exw-tip">State the difference clearly, then give dated evidence from <b>both</b> eras.</div>
+    <div class="exw-lines exw-lines-margin">${renderExamLines(8)}</div>
+
+    <div class="exw-qhead" style="margin-top:5mm;">
+      <div><span class="exw-qnum">Q4</span><span class="exw-qtitle">Explain why there was little change in the treatment of disease, c1500&ndash;c1700.</span></div>
+      <div class="exw-meta"><span>18 mins</span><b>___ / 12</b></div>
+    </div>
+    <div class="exw-tip">3 distinct causes + exact evidence + end each paragraph linking back to the question (continues on p. ${p + 3}).</div>
+    <div class="exw-lines exw-lines-margin">${renderExamLines(14)}</div>
+    <footer class="footer">
+      <span>HistoryStep &middot; Turn over to finish Question 4</span>
+      <span>Page ${p + 2} of ${totalPages}</span>
+    </footer>
+  </section>`;
+
+  const p4 = `
+  <section class="page recto info-page exw-page" data-page="${p + 3}" data-kind="exam-write">
+    <header class="mini-bar">
+      <div class="brand">HistoryStep &middot; Timed Paper 1 Writing Booklet (4 of 8)</div>
+      <div class="mini-right">Section B &middot; Q4 (continued)</div>
+    </header>
+    <div class="exw-qhead">
+      <div><span class="exw-qnum">Q4 (cont.)</span><span class="exw-qtitle">Explain why there was little change in treatment, c1500&ndash;c1700</span></div>
+      <div class="exw-meta"><span>Causation only</span></div>
+    </div>
+    <div class="exw-tip">Remember: <b>zero ranking conclusion</b> needed on Q4 &mdash; 3 explained causes + tight &ldquo;Therefore&hellip;&rdquo; links earn 12/12.</div>
+    <div class="exw-lines exw-lines-margin">${renderExamLines(27)}</div>
+    <footer class="footer">
+      <span>HistoryStep &middot; Next: Choose Q5 OR Q6 on pp. ${p + 4}&ndash;${p + 6}</span>
+      <span>Page ${p + 3} of ${totalPages}</span>
+    </footer>
+  </section>`;
+
+  const p5 = `
+  <section class="page verso info-page exw-page" data-page="${p + 4}" data-kind="exam-write">
+    <header class="mini-bar">
+      <div class="brand">HistoryStep &middot; Timed Paper 1 Writing Booklet (5 of 8)</div>
+      <div class="mini-right">Section B &middot; Essay (1 of 3) &middot; Prompts on p. ${pSecB}</div>
+    </header>
+    <div class="exw-qhead">
+      <div><span class="exw-qnum">Q5 / Q6</span><span class="exw-qtitle">Circle ONE: &nbsp; <span class="exw-circle">Q5</span> &nbsp; <span class="exw-circle">Q6</span> &nbsp; Evaluative Essay (+4 SPaG)</span></div>
+      <div class="exw-meta"><span>30 mins</span><b>___ / 20</b></div>
+    </div>
+    <div class="exw-tip"><b>Intro + criteria</b> &bull; <b>Aspect 1</b> (agree) &bull; <b>Aspect 2</b> (against) &bull; <b>Aspect 3</b> (against/own knowledge) &bull; <b>Weighed verdict</b></div>
+    <div class="exw-lines exw-lines-margin">${renderExamLines(27)}</div>
+    <footer class="footer">
+      <span>HistoryStep &middot; Essay continues on pp. ${p + 5}&ndash;${p + 6}</span>
+      <span>Page ${p + 4} of ${totalPages}</span>
+    </footer>
+  </section>`;
+
+  const p6 = `
+  <section class="page recto info-page exw-page" data-page="${p + 5}" data-kind="exam-write">
+    <header class="mini-bar">
+      <div class="brand">HistoryStep &middot; Timed Paper 1 Writing Booklet (6 of 8)</div>
+      <div class="mini-right">Section B &middot; Essay (2 of 3)</div>
+    </header>
+    <div class="exw-qhead">
+      <div><span class="exw-qnum">Q5 / Q6</span><span class="exw-qtitle">Chosen Essay (continued)</span></div>
+      <div class="exw-meta"><span>Check strand!</span></div>
+    </div>
+    <div class="exw-lines exw-lines-margin">${renderExamLines(28)}</div>
+    <footer class="footer">
+      <span>HistoryStep &middot; Stay locked onto the exact strand (prevention vs treatment)</span>
+      <span>Page ${p + 5} of ${totalPages}</span>
+    </footer>
+  </section>`;
+
+  const p7 = `
+  <section class="page verso info-page exw-page" data-page="${p + 6}" data-kind="exam-write">
+    <header class="mini-bar">
+      <div class="brand">HistoryStep &middot; Timed Paper 1 Writing Booklet (7 of 8)</div>
+      <div class="mini-right">Section B &middot; Essay (3 of 3)</div>
+    </header>
+    <div class="exw-qhead">
+      <div><span class="exw-qnum">Q5 / Q6</span><span class="exw-qtitle">Chosen Essay &mdash; Verdict &amp; Final Check</span></div>
+      <div class="exw-meta"><span>+4 SPaG</span></div>
+    </div>
+    <div class="exw-lines exw-lines-margin">${renderExamLines(26)}</div>
+    <div class="exw-spag-strip">
+      <b>2-MIN SPaG CHECK:</b>
+      <span><span class="chk-sq"></span> Capital letters &amp; names</span>
+      <span><span class="chk-sq"></span> Clear paragraphs</span>
+      <span><span class="chk-sq"></span> Key spellings checked</span>
+      <span><span class="chk-sq"></span> Final judgement clear</span>
+    </div>
+    <footer class="footer">
+      <span>HistoryStep &middot; Finished? Turn to p. ${pm.practiceModelsStart} for Grade 9 Answers &amp; p. ${pm.selfMark} to self-mark!</span>
+      <span>Page ${p + 6} of ${totalPages}</span>
+    </footer>
+  </section>`;
+
+  const p8 = `
+  <section class="page recto info-page exw-page" data-page="${p + 7}" data-kind="exam-write">
+    <header class="mini-bar">
+      <div class="brand">HistoryStep &middot; Timed Paper 1 Writing Booklet (8 of 8)</div>
+      <div class="mini-right">Planning Box &amp; Extra Space</div>
+    </header>
+    <div class="exw-qhead">
+      <div><span class="exw-qnum">PLAN</span><span class="exw-qtitle">5-Minute Essay Plan (Use before writing Q5 or Q6)</span></div>
+      <div class="exw-meta"><span>Not marked</span></div>
+    </div>
+    <div class="exw-plan-grid">
+      <div class="exw-plan-box"><b>My Line &amp; Yardstick (Intro)</b><span>Agree / Disagree + what counts as &ldquo;most significant&rdquo;?</span></div>
+      <div class="exw-plan-box"><b>Aspect 1 (Named Factor)</b><span>Dates, people, exact impact + limit:</span></div>
+      <div class="exw-plan-box"><b>Aspect 2 (Counter-Factor)</b><span>Dates, people, exact impact + comparison:</span></div>
+      <div class="exw-plan-box"><b>Aspect 3 (Own Knowledge)</b><span>Dates, people, exact impact + verdict link:</span></div>
+    </div>
+    <div class="exw-qhead" style="margin-top:4mm;">
+      <div><span class="exw-qnum">EXTRA</span><span class="exw-qtitle">Additional Answer Space &mdash; Write the question number in the margin</span></div>
+      <div class="exw-meta"><span>Optional</span></div>
+    </div>
+    <div class="exw-lines exw-lines-margin">${renderExamLines(18)}</div>
+    <footer class="footer">
+      <span>HistoryStep &middot; STOP &mdash; finish writing before turning to p. ${pm.practiceModelsStart}!</span>
+      <span>Page ${p + 7} of ${totalPages}</span>
+    </footer>
+  </section>`;
+
+  return [p1, p2, p3, p4, p5, p6, p7, p8];
+}
+
+function renderQuizAnswerKeyPage({ section, quizPage1, quizPage2, pageNo, totalPages }) {
+  const sideCls = pageNo % 2 === 0 ? 'verso' : 'recto';
+  const left = section.questions.slice(0, 10);
+  const right = section.questions.slice(10, 20);
+  const renderCol = (items) =>
+    items
+      .map(
+        (item) => `
+        <div class="qa-item">
+          <div class="qa-head">
+            <span class="qa-num">Q${item.num}</span>
+            <span class="qa-pip">${item.pips}</span>
+            ${section.key === 'synoptic' ? `<span class="qz-era-tag">${esc(item.ktTag)}</span>` : ''}
+          </div>
+          <div class="qa-q">${esc(item.q)}</div>
+          <div class="qa-a">${formatQuizAnswerHtml(item.a)}</div>
+        </div>`,
+      )
+      .join('');
+
+  return `
+  <section class="page ${sideCls} info-page quiz-ans-page" data-page="${pageNo}" data-kind="quiz-answers">
+    <header class="mini-bar">
+      <div class="brand">HistoryStep &middot; Quiz Answer Key &middot; ${esc(section.badge)}</div>
+      <div class="mini-right">Q${section.startNum}&ndash;Q${section.endNum} &middot; Matches Quiz pp. ${quizPage1}&ndash;${quizPage2}</div>
+    </header>
+    <div class="qa-intro">
+      <h1>${esc(section.title)} &mdash; Answer Key</h1>
+      <p>Full answers for <b>Q${section.startNum}&ndash;Q${section.endNum}</b> (quiz pages ${quizPage1}&ndash;${quizPage2}). Accept clear equivalents containing the core bolded date, name, or causal point.</p>
+    </div>
+    <div class="qa-cols">
+      <div class="qa-col">${renderCol(left)}</div>
+      <div class="qa-col">${renderCol(right)}</div>
+    </div>
+    <footer class="footer">
+      <span>HistoryStep &middot; Quick-Fire Quiz Answer Key &middot; historystep.co.uk</span>
+      <span>Page ${pageNo} of ${totalPages}</span>
     </footer>
   </section>`;
 }
@@ -1449,7 +2186,7 @@ function renderModelsPage67({ meta, pageNo, totalPages }) {
   </section>`;
 }
 
-function renderPracticePaperSecA({ meta, practiceSourceAUri, pageNo, totalPages }) {
+function renderPracticePaperSecA({ meta, pm, practiceSourceAUri, pageNo, totalPages }) {
   return `
   <section class="page verso info-page practice-page" data-page="${pageNo}" data-kind="practice-secA">
     <header class="mini-bar">
@@ -1461,7 +2198,7 @@ function renderPracticePaperSecA({ meta, practiceSourceAUri, pageNo, totalPages 
       <div class="pr-b-left">
         <div class="pr-kicker">UNSEEN EXAM-STYLE PRACTICE PAPER 1 &middot; ${esc(meta.specCode)}</div>
         <h1>Medicine in Britain &amp; The Western Front</h1>
-        <p>Write your answers on separate lined A4 paper before turning to pages 70&ndash;75 for the Grade 9 worked answers.</p>
+        <p>Write your timed answers directly on the <b>Ruled Exam Writing Pages (pp. ${pm.examWriteStart}&ndash;${pm.examWriteEnd})</b> before turning to pp. ${pm.practiceModelsStart}&ndash;${pm.selfMark} for Grade 9 answers &amp; self-marking.</p>
       </div>
       <div class="pr-b-stats">
         <b>52 Marks</b>
@@ -1514,7 +2251,7 @@ function renderPracticePaperSecA({ meta, practiceSourceAUri, pageNo, totalPages 
       <div class="pr-q-card">
         <div class="pr-q-row">
           <span class="pr-qnum">2 (b)</span>
-          <span class="pr-qtxt">Study Source B. How could you follow up Source B to find out more about <b>the effects of gas attacks on British soldiers</b> on the Western Front?<br><i>In your answer, you must give the question you would ask and the type of source you could use. Copy and complete the 4 rows below on your lined paper:</i></span>
+          <span class="pr-qtxt">Study Source B. How could you follow up Source B to find out more about <b>the effects of gas attacks on British soldiers</b> on the Western Front?<br><i>In your answer, you must give the question you would ask and the type of source you could use. Complete the 4 rows in your Writing Booklet on page ${pm.examWriteStart}:</i></span>
           <span class="pr-qmk">[4]</span>
         </div>
         <table class="pr-fu-mini">
@@ -1526,7 +2263,7 @@ function renderPracticePaperSecA({ meta, practiceSourceAUri, pageNo, totalPages 
     </div>
 
     <div class="pr-turn-note">
-      <b>NEXT &rarr;</b> Continue directly to <b>Section B (Question 3, Question 4, and EITHER Question 5 OR Question 6)</b> on page 69.
+      <b>NEXT &rarr;</b> Continue directly to <b>Section B (Question 3, Question 4, and EITHER Question 5 OR Question 6)</b> on page ${pm.practiceSecB}.
     </div>
 
     <footer class="footer">
@@ -1536,7 +2273,7 @@ function renderPracticePaperSecA({ meta, practiceSourceAUri, pageNo, totalPages 
   </section>`;
 }
 
-function renderPracticePaperSecB({ meta, pageNo, totalPages }) {
+function renderPracticePaperSecB({ meta, pm, pageNo, totalPages }) {
   return `
   <section class="page recto info-page practice-page" data-page="${pageNo}" data-kind="practice-secB">
     <header class="mini-bar">
@@ -1618,7 +2355,7 @@ function renderPracticePaperSecB({ meta, pageNo, totalPages }) {
     </div>
 
     <div class="pr-score-wrap">
-      <div class="pr-score-h">MY TIMED PAPER 1 SCORE RECORD <span>(Fill in after checking pages 70&ndash;75)</span></div>
+      <div class="pr-score-h">MY TIMED PAPER 1 SCORE RECORD <span>(Fill in after checking pages ${pm.practiceModelsStart}&ndash;${pm.selfMark})</span></div>
       <table class="pr-score-tbl">
         <thead>
           <tr>
@@ -1634,7 +2371,7 @@ function renderPracticePaperSecB({ meta, pageNo, totalPages }) {
       <div class="pr-stop-line">
         <span><b>Time taken:</b> ______ mins</span>
         <span><b>Chosen essay:</b> <span class="chk-sq"></span> Q5 &nbsp; <span class="chk-sq"></span> Q6</span>
-        <span><b>STOP &mdash; finish writing before turning to p. 70!</b></span>
+        <span><b>STOP &mdash; write on pp. ${pm.examWriteStart}&ndash;${pm.examWriteEnd} before turning to p. ${pm.practiceModelsStart}!</b></span>
       </div>
     </div>
 
@@ -1649,7 +2386,7 @@ function renderPracticePaperSecB({ meta, pageNo, totalPages }) {
   </section>`;
 }
 
-function renderPracticeModelsPage70({ pageNo, totalPages }) {
+function renderPracticeModelsPage70({ pm, pageNo, totalPages }) {
   return `
   <section class="page verso info-page models-page models-p70" data-page="${pageNo}" data-kind="practice-models-1">
     <header class="mini-bar">
@@ -1659,7 +2396,7 @@ function renderPracticeModelsPage70({ pageNo, totalPages }) {
 
     <div class="md-intro">
       <h1>Unseen Paper 1 Answers: Q1(a)&ndash;(b) &amp; Q2(b) Follow-Up</h1>
-      <p>Calibrated, realistic full-mark Year 11 answers to Section A of your unseen paper on page 68. Short, sharp, and easy to repeat under exam pressure.</p>
+      <p>Calibrated, realistic full-mark Year 11 answers to Section A of your unseen paper on page ${pm.practiceSecA}. Short, sharp, and easy to repeat under exam pressure.</p>
     </div>
 
     <div class="md-block md-block-padded">
@@ -1692,7 +2429,7 @@ function renderPracticeModelsPage70({ pageNo, totalPages }) {
         <div><span class="ex-qnum">Q2(b)</span><span class="md-btitle">Source Follow-Up Enquiry (Source B &middot; 4 Linked Steps)</span></div>
         <span class="ex-marks">4 marks &middot; 6 mins</span>
       </div>
-      <div class="md-stem md-stem-lg">Study Source B (page 68). How could you follow up Source B to find out more about <b>the effects of gas attacks on British soldiers</b> on the Western Front? <span>[4 marks]</span></div>
+      <div class="md-stem md-stem-lg">Study Source B (page ${pm.practiceSecA}). How could you follow up Source B to find out more about <b>the effects of gas attacks on British soldiers</b> on the Western Front? <span>[4 marks]</span></div>
       <table class="md-fu-table md-fu-lg">
         <tbody>
           <tr>
@@ -1742,7 +2479,7 @@ function renderPracticeModelsPage70({ pageNo, totalPages }) {
   </section>`;
 }
 
-function renderPracticeModelsPage71({ pageNo, totalPages }) {
+function renderPracticeModelsPage71({ pm, pageNo, totalPages }) {
   return `
   <section class="page recto info-page models-page" data-page="${pageNo}" data-kind="practice-models-2">
     <header class="mini-bar">
@@ -1752,14 +2489,14 @@ function renderPracticeModelsPage71({ pageNo, totalPages }) {
 
     <div class="md-intro" style="margin-bottom:2.2mm;">
       <h1>Unseen Paper 1 Answers: Q2(a) Source Utility</h1>
-      <p>Full 8/8 answer evaluating Sources A and B from page 68 independently &mdash; content, specific own knowledge, and purposeful NOP.</p>
+      <p>Full 8/8 answer evaluating Sources A and B from page ${pm.practiceSecA} independently &mdash; content, specific own knowledge, and purposeful NOP.</p>
     </div>
 
     <div class="md-bhead md-bhead-top">
       <div><span class="ex-qnum">Q2(a)</span><span class="md-btitle">Evaluating Source Utility (Sources A &amp; B Independently)</span></div>
       <span class="ex-marks">8 marks &middot; 14 mins</span>
     </div>
-    <div class="md-stem md-stem-lg" style="margin-bottom:3mm;">Study Sources A and B on page 68. How useful are Sources A and B for an enquiry into <b>the effects of gas attacks and the methods used to protect soldiers against gas</b> on the Western Front? <span>[8 marks]</span></div>
+    <div class="md-stem md-stem-lg" style="margin-bottom:3mm;">Study Sources A and B on page ${pm.practiceSecA}. How useful are Sources A and B for an enquiry into <b>the effects of gas attacks and the methods used to protect soldiers against gas</b> on the Western Front? <span>[8 marks]</span></div>
 
     <div class="md-answer md-answer-p71">
       <p><b>Source A</b> is very useful for showing British anti-gas protection in July 1916. It clearly shows <b>two Machine Gun Corps soldiers wearing flannel PH anti-gas helmets</b> with round glass eyepieces and breathing tubes while firing a Vickers gun near Ovillers. From my own knowledge, PH hoods were soaked in phenate and hexamine chemicals against chlorine and phosgene, replacing 1915 urine-soaked pads, before the <b>Small Box Respirator</b> arrived later in 1916. Taken by official War Office photographer <b>John Warwick Brooke</b> to keep up civilian morale back home, a third soldier stands casually without a mask behind them, proving the photograph was staged away from live gas. It hides combat panic and fogged eyepieces yet displays genuine frontline equipment.</p>
@@ -1801,7 +2538,7 @@ function renderPracticeModelsPage71({ pageNo, totalPages }) {
   </section>`;
 }
 
-function renderPracticeModelsPage72({ pageNo, totalPages }) {
+function renderPracticeModelsPage72({ pm, pageNo, totalPages }) {
   return `
   <section class="page verso info-page models-page" data-page="${pageNo}" data-kind="practice-models-3">
     <header class="mini-bar">
@@ -1811,7 +2548,7 @@ function renderPracticeModelsPage72({ pageNo, totalPages }) {
 
     <div class="md-intro" style="margin-bottom:2.2mm;">
       <h1>Unseen Paper 1 Answers: Q3 Difference &amp; Q4 Explain Why</h1>
-      <p>Model answers to Section B Q3 and Q4 from page 69. Notice the tight one-paragraph comparison on Q3 and pure 3-aspect causation on Q4.</p>
+      <p>Model answers to Section B Q3 and Q4 from page ${pm.practiceSecB}. Notice the tight one-paragraph comparison on Q3 and pure 3-aspect causation on Q4.</p>
     </div>
 
     <div class="md-block md-block-padded md-block-p66">
@@ -1866,7 +2603,7 @@ function renderPracticeModelsPage72({ pageNo, totalPages }) {
   </section>`;
 }
 
-function renderPracticeModelsPage73({ pageNo, totalPages }) {
+function renderPracticeModelsPage73({ pm, pageNo, totalPages }) {
   return `
   <section class="page recto info-page models-page" data-page="${pageNo}" data-kind="practice-models-4">
     <header class="mini-bar">
@@ -1876,7 +2613,7 @@ function renderPracticeModelsPage73({ pageNo, totalPages }) {
 
     <div class="md-intro" style="margin-bottom:2.2mm;">
       <h1>Unseen Paper 1 Answers: Question 5 Essay (Disagree)</h1>
-      <p>Full 16/16 + 4/4 SPaG answer to Q5 from page 69. Notice how one consistent yardstick drives the intro, every paragraph, and the final verdict.</p>
+      <p>Full 16/16 + 4/4 SPaG answer to Q5 from page ${pm.practiceSecB}. Notice how one consistent yardstick drives the intro, every paragraph, and the final verdict.</p>
     </div>
 
     <div class="md-bhead md-bhead-top">
@@ -1914,7 +2651,7 @@ function renderPracticeModelsPage73({ pageNo, totalPages }) {
   </section>`;
 }
 
-function renderPracticeModelsPage74({ pageNo, totalPages }) {
+function renderPracticeModelsPage74({ pm, pageNo, totalPages }) {
   return `
   <section class="page verso info-page models-page" data-page="${pageNo}" data-kind="practice-models-5">
     <header class="mini-bar">
@@ -1924,7 +2661,7 @@ function renderPracticeModelsPage74({ pageNo, totalPages }) {
 
     <div class="md-intro" style="margin-bottom:2.2mm;">
       <h1>Unseen Paper 1 Answers: Question 6 Essay (Agree)</h1>
-      <p>Full 16/16 + 4/4 SPaG answer to Q6 from page 69 &mdash; demonstrating a confident <b>&ldquo;I agree&rdquo;</b> judgement alongside balanced alternatives.</p>
+      <p>Full 16/16 + 4/4 SPaG answer to Q6 from page ${pm.practiceSecB} &mdash; demonstrating a confident <b>&ldquo;I agree&rdquo;</b> judgement alongside balanced alternatives.</p>
     </div>
 
     <div class="md-bhead md-bhead-top">
@@ -1962,7 +2699,7 @@ function renderPracticeModelsPage74({ pageNo, totalPages }) {
   </section>`;
 }
 
-function renderPracticeSelfMarkPage({ meta, pageNo, totalPages }) {
+function renderPracticeSelfMarkPage({ meta, pm, pageNo, totalPages }) {
   const rows = [
     ['Q1(a)', '/ 2', '1 valid feature of mobile X-ray units [1m] + linked Western Front detail [1m].', 'KT 5.5 (pp. 54–55)'],
     ['Q1(b)', '/ 2', '1 valid feature of trench fever [1m] + linked Western Front detail [1m].', 'KT 5.2 (pp. 48–49)'],
@@ -1971,7 +2708,7 @@ function renderPracticeSelfMarkPage({ meta, pageNo, totalPages }) {
     ['Q3', '/ 4', '1 clear difference in prevention with dated facts from c1250–1500 &amp; c1900+.', 'KT 1.5 & 4.5 (pp. 14–15, 44–45)'],
     ['Q4', '/ 12', '3 separate causes of slow change in c1500–1700 treatment + wrap-up links.', 'KT 2.1–2.5 (pp. 16–25)'],
     ['Q5 / Q6', '/ 16', 'Intro + yardstick + 3 distinct aspects + weighed verdict (strictly on strand).', 'KT 3.1–3.5 or 4.3–4.5 (pp. 26–45)'],
-    ['SPaG', '/ 4', 'Accurate capitals, punctuation, paragraphing &amp; specialist history terms.', 'Glossary (p. 63)'],
+    ['SPaG', '/ 4', 'Accurate capitals, punctuation, paragraphing &amp; specialist history terms.', `Glossary (p. ${pm.capsGloss})`],
   ];
 
   return `
@@ -1983,7 +2720,7 @@ function renderPracticeSelfMarkPage({ meta, pageNo, totalPages }) {
 
     <div class="htu-head" style="margin-bottom:2.8mm;">
       <h1>Self-Mark Your Practice Paper &amp; Target Weak Spreads</h1>
-      <p>Be honest with a green pen &mdash; compare your lined-paper script against pages 70&ndash;74, record each mark below, and jump straight back to any spread where you dropped marks.</p>
+      <p>Be honest with a green pen &mdash; compare your timed script (pp. ${pm.examWriteStart}&ndash;${pm.examWriteEnd}) against pages ${pm.practiceModelsStart}&ndash;${pm.practiceModelsEnd}, record each mark below, and jump straight back to any spread where you dropped marks.</p>
     </div>
 
     <table class="sm-table">
@@ -2024,7 +2761,7 @@ function renderPracticeSelfMarkPage({ meta, pageNo, totalPages }) {
       <div class="sm-qr-txt">
         <div class="cp-qr-kicker">FREE DIGITAL TOOL &middot; ZERO LOGINS &middot; 100% PRIVATE IN YOUR BROWSER</div>
         <h3>Get Tailored Question Feedback &amp; a Personalised Revision Plan</h3>
-        <p>Scan this QR code to open HistoryStep&rsquo;s free <b>Mock Review Studio</b> with <b>all 7 questions from pages 68&ndash;69 pre-loaded</b>. Simply enter your marks from the table above (picking Q5 or Q6) for tailored feedback and a bespoke revision plan &mdash; zero sign-up or data upload.</p>
+        <p>Scan this QR code to open HistoryStep&rsquo;s free <b>Mock Review Studio</b> with <b>all 7 questions from pages ${pm.practiceSecA}&ndash;${pm.practiceSecB} pre-loaded</b>. Simply enter your marks from the table above (picking Q5 or Q6) for tailored feedback and a bespoke revision plan &mdash; zero sign-up or data upload.</p>
       </div>
     </div>
 
@@ -2041,14 +2778,14 @@ function renderPracticeSelfMarkPage({ meta, pageNo, totalPages }) {
         <div class="line"></div>
       </div>
       <div class="sm-target-box">
-        <div class="sm-t-lbl">FIX 3 &mdash; Three exact facts, dates, or spellings I missed &amp; will copy onto page 61:</div>
+        <div class="sm-t-lbl">FIX 3 &mdash; Three exact facts, dates, or spellings I missed &amp; will copy onto page ${pm.retest}:</div>
         <div class="line"></div>
         <div class="line"></div>
       </div>
     </div>
 
     <div class="sm-retest-strip">
-      <b>WHEN TO RE-SIT:</b> Leave <b>7 days</b>, re-blurt the spreads listed in Fix 1 above, then cover pages 70&ndash;74 and re-write your two lowest-scoring questions under strict timed conditions.
+      <b>WHEN TO RE-SIT:</b> Leave <b>7 days</b>, re-blurt the spreads listed in Fix 1 above, then cover pages ${pm.practiceModelsStart}&ndash;${pm.practiceModelsEnd} and re-write your two lowest-scoring questions under strict timed conditions.
     </div>
 
     <footer class="footer">
@@ -2113,16 +2850,16 @@ function renderBackInsidePage({ meta, pageNo, totalPages }) {
   </section>`;
 }
 
-function buildInteriorHtml({ data, meta, backMap, monoUri, sourceAUri, practiceSourceAUri }) {
+function buildInteriorHtml({ data, meta, pm, quizSections, backMap, monoUri, sourceAUri, practiceSourceAUri }) {
   const n = data.lessons.length; // 27
-  const totalPages = 5 + n * 2 + 17; // 76
+  const totalPages = pm.totalPages; // 104
   const totalFacts = n * 9;
 
   const pages = [
-    renderTitlePage({ meta, monoUri, totalPages, lessonCount: n, totalFacts }),
-    renderCopyrightPage({ meta, totalPages }),
-    renderHowToUsePage({ meta, totalPages }),
-    renderContentsPage({ data, meta, totalPages }),
+    renderTitlePage({ meta, monoUri, pm, totalPages, lessonCount: n, totalFacts }),
+    renderCopyrightPage({ meta, pm, totalPages }),
+    renderHowToUsePage({ meta, pm, totalPages }),
+    renderContentsPage({ data, meta, pm, totalPages }),
     renderRoadmapPage({ meta, totalPages }),
   ];
 
@@ -2136,23 +2873,40 @@ function buildInteriorHtml({ data, meta, backMap, monoUri, sourceAUri, practiceS
     pages.push(renderBlurtRightPage({ data, meta, lesson, index, totalPages }));
   });
 
-  pages.push(renderBigPicturePage({ meta, pageNo: 60, totalPages }));
-  pages.push(renderRetestPage({ meta, pageNo: 61, totalPages }));
-  pages.push(renderExamTechniquePage({ meta, pageNo: 62, totalPages }));
-  pages.push(renderCapsGlossaryPage({ meta, pageNo: 63, totalPages }));
-  pages.push(renderModelsPage64({ meta, pageNo: 64, totalPages }));
-  pages.push(renderModelsPage65({ meta, sourceAUri, pageNo: 65, totalPages }));
-  pages.push(renderModelsPage66({ meta, pageNo: 66, totalPages }));
-  pages.push(renderModelsPage67({ meta, pageNo: 67, totalPages }));
-  pages.push(renderPracticePaperSecA({ meta, practiceSourceAUri, pageNo: 68, totalPages }));
-  pages.push(renderPracticePaperSecB({ meta, pageNo: 69, totalPages }));
-  pages.push(renderPracticeModelsPage70({ pageNo: 70, totalPages }));
-  pages.push(renderPracticeModelsPage71({ pageNo: 71, totalPages }));
-  pages.push(renderPracticeModelsPage72({ pageNo: 72, totalPages }));
-  pages.push(renderPracticeModelsPage73({ pageNo: 73, totalPages }));
-  pages.push(renderPracticeModelsPage74({ pageNo: 74, totalPages }));
-  pages.push(renderPracticeSelfMarkPage({ meta, pageNo: 75, totalPages }));
-  pages.push(renderBackInsidePage({ meta, pageNo: 76, totalPages }));
+  pages.push(renderBigPicturePage({ meta, pageNo: pm.bigPicture, totalPages }));
+  pages.push(renderRetestPage({ meta, pageNo: pm.retest, totalPages }));
+  pages.push(renderWhosWhoPage({ meta, items: MEDICINE_WHOS_WHO_P1, pageNo: pm.whosWho1, totalPages, isPart2: false }));
+  pages.push(renderWhosWhoPage({ meta, items: MEDICINE_WHOS_WHO_P2, pageNo: pm.whosWho2, totalPages, isPart2: true, anchorDates: MEDICINE_ANCHOR_DATES }));
+
+  const ansRange = `${pm.quizAnsStart}–${pm.quizAnsEnd}`;
+  quizSections.forEach((sec, sIdx) => {
+    const ansPageNo = pm.quizAnsStart + sIdx;
+    pages.push(renderQuizBankPage({ meta, section: sec, halfIndex: 0, pageNo: pm.quizStart + sIdx * 2, totalPages, ansPageNo, ansRange }));
+    pages.push(renderQuizBankPage({ meta, section: sec, halfIndex: 1, pageNo: pm.quizStart + sIdx * 2 + 1, totalPages, ansPageNo, ansRange }));
+  });
+
+  pages.push(renderExamTechniquePage({ meta, pageNo: pm.examTech, totalPages }));
+  pages.push(renderCapsGlossaryPage({ meta, pageNo: pm.capsGloss, totalPages }));
+  pages.push(renderModelsPage64({ meta, pageNo: pm.modelsStart, totalPages }));
+  pages.push(renderModelsPage65({ meta, sourceAUri, pageNo: pm.modelsStart + 1, totalPages }));
+  pages.push(renderModelsPage66({ meta, pageNo: pm.modelsStart + 2, totalPages }));
+  pages.push(renderModelsPage67({ meta, pageNo: pm.modelsStart + 3, totalPages }));
+  pages.push(renderPracticePaperSecA({ meta, pm, practiceSourceAUri, pageNo: pm.practiceSecA, totalPages }));
+  pages.push(renderPracticePaperSecB({ meta, pm, pageNo: pm.practiceSecB, totalPages }));
+  pages.push(...renderExamWritingPages({ meta, pm, totalPages }));
+  pages.push(renderPracticeModelsPage70({ pm, pageNo: pm.practiceModelsStart, totalPages }));
+  pages.push(renderPracticeModelsPage71({ pm, pageNo: pm.practiceModelsStart + 1, totalPages }));
+  pages.push(renderPracticeModelsPage72({ pm, pageNo: pm.practiceModelsStart + 2, totalPages }));
+  pages.push(renderPracticeModelsPage73({ pm, pageNo: pm.practiceModelsStart + 3, totalPages }));
+  pages.push(renderPracticeModelsPage74({ pm, pageNo: pm.practiceModelsStart + 4, totalPages }));
+  pages.push(renderPracticeSelfMarkPage({ meta, pm, pageNo: pm.selfMark, totalPages }));
+
+  quizSections.forEach((sec, sIdx) => {
+    const qp1 = pm.quizStart + sIdx * 2;
+    pages.push(renderQuizAnswerKeyPage({ section: sec, quizPage1: qp1, quizPage2: qp1 + 1, pageNo: pm.quizAnsStart + sIdx, totalPages }));
+  });
+
+  pages.push(renderBackInsidePage({ meta, pageNo: pm.backInside, totalPages }));
 
   const css = `
     ${fontFacesCss()}
@@ -2399,6 +3153,14 @@ function buildInteriorHtml({ data, meta, backMap, monoUri, sourceAUri, practiceS
       max-width: 158mm;
       margin: 0 auto;
     }
+    .tp-stats-4 {
+      grid-template-columns: repeat(4, 1fr);
+      gap: 2.8mm;
+      max-width: 170mm;
+    }
+    .tp-stats-4 .tp-stat { padding: 2.8mm 1.5mm; }
+    .tp-stats-4 .tp-stat b { font-size: 13.5pt; }
+    .tp-stats-4 .tp-stat span { font-size: 6.8pt; }
     .tp-stat {
       border: 1.1pt solid #000000;
       padding: 3.2mm 2mm;
@@ -2582,7 +3344,7 @@ function buildInteriorHtml({ data, meta, backMap, monoUri, sourceAUri, practiceS
       background: #f3f4f6;
     }
     .ct-table td {
-      padding: 1.65mm 1.5mm;
+      padding: 1.45mm 1.5mm;
       border-bottom: 0.5pt solid #d1d5db;
       vertical-align: middle;
     }
@@ -2592,10 +3354,10 @@ function buildInteriorHtml({ data, meta, backMap, monoUri, sourceAUri, practiceS
     .ct-pg { width: 20mm; text-align: right; font-weight: 700; white-space: nowrap; color: #374151; }
     .ct-chk { width: 9mm; text-align: center; }
     .ct-backmatter {
-      margin-top: 3.8mm;
+      margin-top: 3mm;
       border: 1.1pt solid #000000;
       border-radius: 1.4mm;
-      padding: 2.8mm 3.4mm;
+      padding: 2.4mm 3.2mm;
       background: #f3f4f6;
     }
     .ct-bm-title {
@@ -2603,13 +3365,13 @@ function buildInteriorHtml({ data, meta, backMap, monoUri, sourceAUri, practiceS
       font-weight: 800;
       letter-spacing: 0.08em;
       text-transform: uppercase;
-      margin-bottom: 1.8mm;
+      margin-bottom: 1.5mm;
     }
     .ct-bm-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
-      gap: 1.3mm 5mm;
-      font-size: 7.8pt;
+      gap: 1.1mm 4.5mm;
+      font-size: 7.45pt;
       color: #1f2937;
     }
 
@@ -3601,6 +4363,346 @@ function buildInteriorHtml({ data, meta, backMap, monoUri, sourceAUri, practiceS
     .md-cap-standalone { padding: 2.6mm 3.2mm; font-size: 7.9pt; margin-bottom: 2.4mm; }
 
     /* ============================================================
+       WHO'S WHO & KEY TURNING POINTS (pp. 62–63)
+       ============================================================ */
+    .ww-intro { margin: 0.6mm 0 2.6mm; }
+    .ww-intro h1 { font-family: 'Lora', Georgia, serif; font-size: 16.5pt; line-height: 1.12; margin-bottom: 1mm; }
+    .ww-intro p { font-size: 8.1pt; line-height: 1.36; color: #374151; }
+    .ww-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2.6mm 2.8mm;
+      flex: 1;
+      align-content: stretch;
+    }
+    .ww-grid-compact { gap: 2mm 2.6mm; flex: 1; }
+    .ww-card {
+      border: 1pt solid #000000;
+      border-top: 2.2pt solid #000000;
+      border-radius: 1.2mm;
+      padding: 2.4mm 2.8mm;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      background: #ffffff;
+    }
+    .ww-grid-compact .ww-card { padding: 1.9mm 2.5mm; }
+    .ww-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 2mm;
+      border-bottom: 0.6pt solid #d1d5db;
+      padding-bottom: 1.1mm;
+      margin-bottom: 1.1mm;
+    }
+    .ww-name-wrap b { display: block; font-family: 'Lora', Georgia, serif; font-size: 9.4pt; line-height: 1.14; color: #000000; }
+    .ww-role { display: block; font-size: 6.7pt; font-style: italic; color: #4b5563; margin-top: 0.3mm; line-height: 1.2; }
+    .ww-meta { text-align: right; flex-shrink: 0; }
+    .ww-era {
+      display: inline-block;
+      background: #000000;
+      color: #ffffff;
+      font-size: 6.5pt;
+      font-weight: 800;
+      padding: 0.35mm 1.5mm;
+      border-radius: 0.6mm;
+      letter-spacing: 0.04em;
+    }
+    .ww-dates { display: block; font-size: 6.8pt; font-weight: 700; color: #111827; margin-top: 0.5mm; white-space: nowrap; }
+    .ww-detail { font-size: 7.7pt; line-height: 1.36; color: #1f2937; margin-bottom: 1.1mm; }
+    .ww-grid-compact .ww-detail { font-size: 7.4pt; line-height: 1.3; margin-bottom: 0.9mm; }
+    .ww-link {
+      font-size: 7.1pt;
+      line-height: 1.28;
+      color: #000000;
+      background: #f3f4f6;
+      border-left: 2pt solid #000000;
+      padding: 0.95mm 1.8mm;
+    }
+    .ww-grid-compact .ww-link { font-size: 6.85pt; padding: 0.75mm 1.6mm; }
+    .ww-dates-strip {
+      margin-top: 2.6mm;
+      margin-bottom: 2.4mm;
+      border: 1.1pt solid #000000;
+      border-radius: 1.2mm;
+      padding: 2mm 2.6mm;
+      background: #f8fafc;
+      flex-shrink: 0;
+    }
+    .ww-dates-h {
+      font-size: 6.7pt;
+      font-weight: 800;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      border-bottom: 0.8pt solid #000000;
+      padding-bottom: 0.8mm;
+      margin-bottom: 1.6mm;
+    }
+    .ww-dates-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 1.3mm 2mm;
+    }
+    .ww-d-cell {
+      border: 0.6pt solid #9ca3af;
+      background: #ffffff;
+      border-radius: 0.7mm;
+      padding: 1mm 1.4mm;
+      display: flex;
+      flex-direction: column;
+    }
+    .ww-d-cell b { font-size: 7.9pt; font-weight: 800; color: #000000; line-height: 1.1; }
+    .ww-d-cell span { font-size: 6.5pt; color: #374151; line-height: 1.15; margin-top: 0.2mm; }
+    .whoswho-page .ww-grid { margin-bottom: 2.4mm; }
+    .whoswho-page .ww-grid-compact { margin-bottom: 0; }
+
+    /* ============================================================
+       QUICK-FIRE PARENT & SELF-TEST QUIZ BANK (pp. 64–75)
+       ============================================================ */
+    .qz-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 4mm;
+      margin: 0.6mm 0 2mm;
+      flex-shrink: 0;
+    }
+    .qz-kicker {
+      font-size: 6.6pt;
+      font-weight: 800;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: #4b5563;
+      margin-bottom: 0.5mm;
+    }
+    .qz-head h1 { font-family: 'Lora', Georgia, serif; font-size: 16pt; line-height: 1.12; margin-bottom: 0.6mm; }
+    .qz-head p { font-size: 7.8pt; color: #374151; }
+    .qz-score-box {
+      border: 1.2pt solid #000000;
+      border-radius: 1.2mm;
+      padding: 1.6mm 3.4mm;
+      text-align: center;
+      background: #f8fafc;
+      flex-shrink: 0;
+    }
+    .qz-score-box span { display: block; font-size: 6.5pt; font-weight: 800; letter-spacing: 0.08em; color: #4b5563; }
+    .qz-score-box b { display: block; font-size: 11.5pt; font-weight: 800; color: #000000; margin-top: 0.4mm; white-space: nowrap; }
+    .qz-legend {
+      display: flex;
+      align-items: center;
+      gap: 3.5mm;
+      border: 0.8pt solid #000000;
+      background: #f3f4f6;
+      border-radius: 0.9mm;
+      padding: 1.2mm 2.4mm;
+      font-size: 6.9pt;
+      margin-bottom: 2.2mm;
+      flex-shrink: 0;
+    }
+    .qz-leg-tip { margin-left: auto; font-style: italic; color: #374151; font-weight: 600; }
+    .qz-list {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      margin-bottom: 2.4mm;
+    }
+    .qz-item {
+      border-bottom: 0.4pt solid #e5e7eb;
+      padding: 1.2mm 0 1.4mm;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      flex: 1;
+    }
+    .qz-item:last-child { border-bottom: none; }
+    .qz-top {
+      display: grid;
+      grid-template-columns: 14mm 1fr 6mm;
+      gap: 2mm;
+      align-items: flex-start;
+    }
+    .qz-num-col { display: flex; flex-direction: column; line-height: 1.05; }
+    .qz-num { font-size: 8.6pt; font-weight: 800; color: #000000; }
+    .qz-pip { font-size: 7.4pt; font-weight: 800; letter-spacing: 0.05em; color: #111827; margin-top: 0.3mm; }
+    .qz-q { font-size: 8.3pt; font-weight: 600; line-height: 1.28; color: #111827; }
+    .qz-era-tag {
+      display: inline-block;
+      background: #000000;
+      color: #ffffff;
+      font-size: 6.5pt;
+      font-weight: 800;
+      padding: 0.15mm 1.2mm;
+      border-radius: 0.5mm;
+      margin-right: 0.8mm;
+      vertical-align: 0.4pt;
+    }
+    .qz-chk-col { text-align: right; padding-top: 0.3mm; }
+    .qz-line {
+      height: 8.5mm;
+      border-bottom: 0.65pt solid #6b7280;
+      margin-left: 16mm;
+      margin-right: 8mm;
+      margin-top: auto;
+    }
+
+    /* ============================================================
+       AUTHENTIC RULED TIMED EXAM WRITING PAGES (pp. 84–91)
+       ============================================================ */
+    .exw-qhead {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 3mm;
+      background: #f3f4f6;
+      border: 1pt solid #000000;
+      border-left: 3pt solid #000000;
+      border-radius: 0.9mm;
+      padding: 1.7mm 2.6mm;
+      flex-shrink: 0;
+    }
+    .exw-qnum {
+      display: inline-block;
+      background: #000000;
+      color: #ffffff;
+      font-size: 7.8pt;
+      font-weight: 800;
+      padding: 0.5mm 2mm;
+      border-radius: 0.6mm;
+      margin-right: 2mm;
+      white-space: nowrap;
+    }
+    .exw-qtitle { font-size: 8.4pt; font-weight: 700; color: #000000; }
+    .exw-circle {
+      display: inline-block;
+      border: 1pt solid #000000;
+      border-radius: 99px;
+      padding: 0.2mm 2.2mm;
+      font-weight: 800;
+      background: #ffffff;
+    }
+    .exw-meta { display: flex; align-items: center; gap: 2.5mm; flex-shrink: 0; }
+    .exw-meta span { font-size: 6.9pt; font-weight: 700; color: #4b5563; white-space: nowrap; }
+    .exw-meta b {
+      font-size: 8.2pt;
+      border: 0.8pt solid #000000;
+      background: #ffffff;
+      padding: 0.5mm 2mm;
+      border-radius: 0.6mm;
+      white-space: nowrap;
+    }
+    .exw-tip {
+      font-size: 7.1pt;
+      color: #374151;
+      padding: 1.1mm 2mm;
+      border-bottom: 0.6pt dashed #9ca3af;
+      margin-bottom: 0.5mm;
+      flex-shrink: 0;
+    }
+    .exw-lines {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      margin-top: 0.5mm;
+    }
+    .exw-lines-margin {
+      border-left: 0.8pt solid #9ca3af;
+      padding-left: 2.8mm;
+      margin-left: 5mm;
+    }
+    .exw-line {
+      height: 8.5mm;
+      border-bottom: 0.6pt solid #9ca3af;
+      flex-shrink: 0;
+    }
+    .exw-line-fu { height: 8.5mm; }
+    .exw-fu-box {
+      border: 1pt solid #000000;
+      border-radius: 1.1mm;
+      overflow: hidden;
+      margin-top: 1.8mm;
+      margin-bottom: 2.4mm;
+    }
+    .exw-fu-row {
+      padding: 1.8mm 2.8mm 2.4mm;
+      border-bottom: 0.9pt solid #000000;
+      background: #ffffff;
+    }
+    .exw-fu-row:last-child { border-bottom: none; }
+    .exw-fu-lbl { font-size: 8pt; color: #000000; margin-bottom: 0.6mm; }
+    .exw-fu-lbl span { font-size: 7.1pt; color: #4b5563; font-style: italic; }
+    .exw-spag-strip {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 2.5mm;
+      border: 0.9pt solid #000000;
+      background: #f8fafc;
+      border-radius: 0.9mm;
+      padding: 1.6mm 2.6mm;
+      margin-top: 2.8mm;
+      margin-bottom: 2.2mm;
+      font-size: 7.2pt;
+      font-weight: 600;
+      flex-shrink: 0;
+    }
+    .exw-plan-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2.8mm;
+      margin-top: 2mm;
+      margin-bottom: 2mm;
+    }
+    .exw-plan-box {
+      height: 36mm;
+      border: 0.9pt solid #000000;
+      border-radius: 1mm;
+      padding: 2mm 2.6mm;
+      background: #ffffff;
+    }
+    .exw-plan-box b { display: block; font-size: 7.8pt; color: #000000; margin-bottom: 0.5mm; }
+    .exw-plan-box span { display: block; font-size: 6.9pt; color: #4b5563; font-style: italic; }
+    .exw-page .footer { margin-top: auto; }
+
+    /* ============================================================
+       COMPLETE QUICK-FIRE QUIZ ANSWER KEY (pp. 98–103)
+       ============================================================ */
+    .qa-intro { margin: 0.6mm 0 2.4mm; flex-shrink: 0; }
+    .qa-intro h1 { font-family: 'Lora', Georgia, serif; font-size: 14.8pt; line-height: 1.12; margin-bottom: 0.7mm; }
+    .qa-intro p { font-size: 7.7pt; color: #374151; }
+    .qa-cols {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3.4mm;
+      flex: 1;
+      margin-bottom: 2.4mm;
+    }
+    .qa-col {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border: 0.9pt solid #000000;
+      border-radius: 1.2mm;
+      padding: 2mm 2.6mm;
+      background: #ffffff;
+    }
+    .qa-item {
+      border-bottom: 0.5pt solid #d1d5db;
+      padding: 1.25mm 0 1.4mm;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .qa-item:last-child { border-bottom: none; }
+    .qa-head { display: flex; align-items: center; gap: 1.6mm; margin-bottom: 0.4mm; }
+    .qa-num { font-size: 7.8pt; font-weight: 800; color: #000000; }
+    .qa-pip { font-size: 6.9pt; font-weight: 800; color: #374151; }
+    .qa-q { font-size: 6.85pt; line-height: 1.22; color: #4b5563; margin-bottom: 0.45mm; }
+    .qa-a { font-size: 7.85pt; font-weight: 600; line-height: 1.28; color: #000000; }
+
+    /* ============================================================
        PAGE 68: BACK INSIDE COMPANION & SERIES
        ============================================================ */
     .bi-hero {
@@ -3730,73 +4832,73 @@ function buildWrapCoverHtml({ data, meta, colorUri, totalPages }) {
       flex: 1;
       display: flex;
       flex-direction: column;
-      padding: 10mm 11mm 6.35mm 12.7mm;
+      padding: 8mm 11mm 8.5mm 12.7mm;
     }
     .bk-hook {
       font-family: 'Lora', Georgia, serif;
-      font-size: 21pt;
+      font-size: 20.5pt;
       font-weight: 700;
-      line-height: 1.15;
+      line-height: 1.14;
       color: ${meta.accentNavy};
-      margin-bottom: 4mm;
+      margin-bottom: 3.2mm;
     }
     .bk-lead {
-      font-size: 10.6pt;
-      line-height: 1.5;
+      font-size: 9.8pt;
+      line-height: 1.46;
       color: #1f2937;
-      margin-bottom: 8mm;
+      margin-bottom: 5.5mm;
     }
     .bk-steps-lbl {
-      font-size: 7.6pt;
+      font-size: 7.4pt;
       font-weight: 800;
       letter-spacing: 0.12em;
       text-transform: uppercase;
       color: ${meta.accentNavy};
       border-bottom: 1pt solid ${meta.accentGold};
-      padding-bottom: 1.5mm;
-      margin-bottom: 3.8mm;
+      padding-bottom: 1.2mm;
+      margin-bottom: 3mm;
     }
     .bk-steps {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 3.8mm;
-      margin-bottom: 8.5mm;
+      gap: 3.5mm;
+      margin-bottom: 5.5mm;
     }
     .bk-step {
       background: #ffffff;
       border: 0.9pt solid #cbd5e1;
       border-top: 2.4pt solid ${meta.accentNavy};
       border-radius: 1.5mm;
-      padding: 4mm 3.5mm;
+      padding: 3.2mm 3.2mm;
     }
-    .bk-step b { display: block; font-size: 9pt; color: ${meta.accentNavy}; margin-bottom: 1.4mm; }
-    .bk-step span { font-size: 7.9pt; line-height: 1.38; color: #334155; }
+    .bk-step b { display: block; font-size: 8.8pt; color: ${meta.accentNavy}; margin-bottom: 1.1mm; }
+    .bk-step span { font-size: 7.7pt; line-height: 1.34; color: #334155; }
     .bk-list {
       background: #ffffff;
       border: 0.9pt solid #cbd5e1;
       border-radius: 1.8mm;
-      padding: 5.5mm 6mm;
-      margin-bottom: 7mm;
+      padding: 4mm 5.2mm;
+      margin-bottom: 5mm;
     }
-    .bk-list ul { padding-left: 4.5mm; }
+    .bk-list ul { padding-left: 4.2mm; }
     .bk-list li {
-      font-size: 9.2pt;
-      line-height: 1.5;
+      font-size: 8.55pt;
+      line-height: 1.4;
       color: #1e293b;
-      margin-bottom: 2.7mm;
+      margin-bottom: 1.85mm;
     }
     .bk-list li:last-child { margin-bottom: 0; }
     .bk-kts-grid {
       display: grid;
       grid-template-columns: repeat(5, 1fr);
       gap: 2.2mm;
-      margin-bottom: 7mm;
+      margin-bottom: 4.8mm;
     }
     .bk-kt-pill {
       background: #ffffff;
       border: 0.85pt solid ${meta.accentNavy};
       border-radius: 1.2mm;
-      padding: 2.4mm 2mm;
+      padding: 2.1mm 2mm;
       text-align: center;
     }
     .bk-kt-pill b { display: block; font-size: 8pt; font-weight: 800; color: ${meta.accentNavy}; }
@@ -3808,13 +4910,13 @@ function buildWrapCoverHtml({ data, meta, colorUri, totalPages }) {
       align-self: flex-start;
       background: ${meta.accentNavy};
       color: #ffffff;
-      font-size: 7.6pt;
+      font-size: 7.4pt;
       font-weight: 800;
       letter-spacing: 0.09em;
-      padding: 2.3mm 4.5mm;
+      padding: 2mm 4.2mm;
       border-radius: 1mm;
       border-left: 2.6pt solid ${meta.accentGold};
-      margin-bottom: 5mm;
+      margin-bottom: 3.8mm;
     }
     /* Bottom Back-Cover Row: QR + Disclaimer (left) | Pure White Barcode Zone (right) */
     .bk-bottom {
@@ -3856,12 +4958,32 @@ function buildWrapCoverHtml({ data, meta, colorUri, totalPages }) {
       margin-right: -4.65mm; /* aligns right edge exactly 6.35mm from spine fold */
     }
 
-    /* ---------------- SPINE (NO TEXT FOR <79 PAGES) ---------------- */
+    /* ---------------- SPINE (PRINTED TEXT UNLOCKED AT >=79 PAGES) ---------------- */
     .spine-panel {
       background: ${meta.accentNavy};
       width: 100%;
       height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 25mm 0;
+      overflow: hidden;
     }
+    .spine-text {
+      writing-mode: vertical-rl;
+      text-orientation: mixed;
+      font-family: 'Inter', sans-serif;
+      font-size: 6.6pt;
+      font-weight: 800;
+      letter-spacing: 0.11em;
+      line-height: 1;
+      white-space: nowrap;
+      color: #ffffff;
+      display: inline-block;
+    }
+    .spine-brand { color: ${meta.accentGold}; }
+    .spine-sep { color: rgba(255,255,255,0.55); margin: 2mm 0; }
+    .spine-sub { color: #e2e8f0; font-weight: 700; }
 
     /* ---------------- FRONT COVER (RIGHT PANEL) ---------------- */
     .front-panel {
@@ -4032,12 +5154,12 @@ function buildWrapCoverHtml({ data, meta, colorUri, totalPages }) {
         <div class="bk-list">
           <ul>
             <li><b>All 5 Key Topics covered completely:</b> Medieval (c1250&ndash;c1500), Renaissance (c1500&ndash;c1700), 18th &amp; 19th Century (c1700&ndash;c1900), Modern Medicine (c1900&ndash;present), and the British Sector of the Western Front (1914&ndash;18).</li>
-            <li><b>${data.lessons.length} facing Knowledge + Blurt spreads</b> (${data.lessons.length * 9} explained specifics with causal links, verdicts &amp; counter-arguments).</li>
-            <li><b>Offline Going Deeper clues</b> on every spread &mdash; zero phone needed to complete the book.</li>
-            <li><b>Spaced-Recall Tracker, 800-Year Roadmap &amp; 25-Row Re-Test List</b> built straight in.</li>
-            <li><b>2026+ Paper 1 Exam Technique Cheat Sheet</b>, Top 8 Mark Caps, 10-Term Glossary &amp; <b>6 Annotated Grade 9 Worked Model Answers</b> (authentic Edexcel-style sources).</li>
-            <li><b>Full Unseen Exam-Style Practice Paper 1 (52 marks)</b> with complete Grade 9 answers (Q1&ndash;Q6, incl. both essays +4 SPaG), Self-Marking Guide &amp; <b>free QR Mock Feedback Generator</b>.</li>
-            <li><b>Free British Studio Audio QR codes</b> on every spread (zero logins, zero subscriptions).</li>
+            <li><b>${data.lessons.length} facing Knowledge + Blurt spreads</b> (${data.lessons.length * 9} explained specifics with causal links, verdicts, counter-arguments &amp; offline Going Deeper clues).</li>
+            <li><b>Who&rsquo;s Who Dossier &amp; 15 Anchor Dates</b> &mdash; 20 key figures, dates &amp; essay takeaways at a glance.</li>
+            <li><b>120 Quick-Fire Parent &amp; Self-Test Quiz Questions</b> (tiered &times;3 difficulty) with a <b>complete Answer Key at the back</b> so parents can test across the kitchen table.</li>
+            <li><b>2026+ Paper 1 Exam Technique Cheat Sheet</b>, Top 8 Mark Caps, Glossary &amp; <b>6 Annotated Grade 9 Worked Model Answers</b> (authentic Edexcel-style sources).</li>
+            <li><b>Full Unseen Exam-Style Practice Paper 1 (52 marks) + 8 Ruled Timed Exam Writing Pages</b>, complete Grade 9 answers (Q1&ndash;Q6, incl. both essays +4 SPaG), Self-Marking Guide &amp; <b>free QR Mock Feedback Generator</b>.</li>
+            <li><b>Spaced-Recall Tracker, 800-Year Roadmap, 25-Row Re-Test List &amp; Free British Studio Audio QR codes</b> (zero logins, zero subscriptions).</li>
           </ul>
         </div>
 
@@ -4068,8 +5190,8 @@ function buildWrapCoverHtml({ data, meta, colorUri, totalPages }) {
       </div>
     </div>
 
-    <!-- SPINE (SOLID NAVY, NO TEXT) -->
-    <div class="spine-panel"></div>
+    <!-- SPINE (PRINTED TEXT UNLOCKED AT >=79 PAGES) -->
+    <div class="spine-panel">${totalPages >= 79 ? `<div class="spine-text"><span class="spine-brand">HISTORYSTEP</span><span class="spine-sep">&middot;</span>${esc(meta.displayTitle.toUpperCase())}<span class="spine-sep">&middot;</span><span class="spine-sub">GCSE BLURT BOOK</span></div>` : ''}</div>
 
     <!-- FRONT COVER -->
     <div class="front-panel">
@@ -4098,9 +5220,9 @@ function buildWrapCoverHtml({ data, meta, colorUri, totalPages }) {
       </div>
       <div class="fr-foot">
         <div class="fr-feat"><b>${data.lessons.length} SPREADS</b><span>EXPLAINED + BLURT</span></div>
-        <div class="fr-feat"><b>${data.lessons.length * 9} FACTS</b><span>WITH &rarr; LINKS</span></div>
-        <div class="fr-feat"><b>QR AUDIO</b><span>BRITISH STUDIO</span></div>
-        <div class="fr-feat"><b>UNSEEN PAPER 1</b><span>+ GRADE 9 MODELS</span></div>
+        <div class="fr-feat"><b>120 QUIZ Qs</b><span>+ FULL ANSWERS</span></div>
+        <div class="fr-feat"><b>UNSEEN PAPER 1</b><span>+ WRITING PAGES</span></div>
+        <div class="fr-feat"><b>QR AUDIO</b><span>+ MOCK FEEDBACK</span></div>
       </div>
     </div>
   </div>
@@ -4142,11 +5264,11 @@ function buildListingSheetMd({ meta, data, dims, interiorFile, coverFile }) {
 | Field | Value to Paste |
 | :--- | :--- |
 | **Language** | English |
-| **Book Title** | \`Medicine Through Time, c1250–present & The Western Front: GCSE History Blurt Book\` |
-| **Subtitle** | \`${meta.kdpSubtitle}\` |
+| **Book Title** | \`Medicine Through Time: The 1-Min Knowledge & Blurt Revision Book\` |
+| **Subtitle** | \`Edexcel Paper 1 (1HI0/11): c1250–present & Western Front — 27 Blurt Spreads, 120 Quiz Qs, Unseen Practice Paper & Grade 9 Models\` |
 | **Series** | \`HistoryStep GCSE 1-Min Knowledge & Blurt Revision Series\` |
 | **Edition Number** | \`1\` |
-| **Author** | First Name: \`HistoryStep\` · Last Name: \`Editorial\` *(or your chosen pen name / legal brand)* |
+| **Author** | First Name: *(your chosen public first name / pen name)* · Last Name: *(your chosen surname / pen name)* |
 | **Publishing Rights** | Select **I own the copyright and I hold necessary publishing rights.** |
 | **Primary Marketplace** | **Amazon.co.uk** |
 | **Categories (UK — NOT Teacher Training!)** | 1. \`Young Adult > Education & Reference > History\`<br>2. \`Young Adult > Education & Reference > Study Guides > GCSE\` *(or closest Amazon UK GCSE History Study Guides shelf)* |
@@ -4167,9 +5289,10 @@ ${meta.kdpKeywords.map((k, i) => `${i + 1}. \`${k}\``).join('\n')}
 <ul>
   <li>All <b>5 Key Topics</b>: Medieval (c1250–c1500), Medical Renaissance (c1500–c1700), 18th &amp; 19th Century (c1700–c1900), Modern Medicine (c1900–present), and the British Sector of the Western Front (1914–18).</li>
   <li><b>${data.lessons.length} facing spreads</b> (${data.lessons.length * 9} explained facts + causal links).</li>
-  <li><b>Contents &amp; Spaced-Recall Tracker</b> (D1 / D3 / D7 mastery ticks), <b>800-Year Thematic Roadmap</b>, and a <b>25-row Re-Test List</b>.</li>
+  <li><b>Contents &amp; Spaced-Recall Tracker</b> (D1 / D3 / D7 mastery ticks), <b>800-Year Thematic Roadmap</b>, <b>25-row Re-Test List</b> &amp; <b>Who&rsquo;s Who Dossier + 15 Anchor Dates</b>.</li>
+  <li><b>120 Quick-Fire Parent &amp; Self-Test Quiz Questions</b> (tiered across all 5 Key Topics + Mixed-Era Challenge) with a <b>complete Answer Key at the back</b>.</li>
   <li><b>2026+ Paper 1 Exam Technique Cheat Sheet</b>, Top 8 Examiner Mark Caps, 10-Term Command-Word Glossary &amp; <b>6 Annotated Grade 9 Worked Model Answers</b> (covering Q1a/b, Q2a with authentic Western Front sources, Q2b, Q3, Q4 &amp; Q5/Q6 + 4 SPaG).</li>
-  <li><b>Full Unseen Exam-Style Practice Paper 1 (52 marks)</b> with complete Grade 9 worked answers for every question (Q1&ndash;Q4 plus BOTH Q5 &amp; Q6 + 4 SPaG), a Self-Marking Guide &amp; a <b>free QR Mock Feedback Generator</b> (zero logins, 100% browser-private).</li>
+  <li><b>Full Unseen Exam-Style Practice Paper 1 (52 marks) + 8 Ruled Timed Exam Writing Pages</b>, complete Grade 9 worked answers for every question (Q1&ndash;Q4 plus BOTH Q5 &amp; Q6 + 4 SPaG), a Self-Marking Guide &amp; a <b>free QR Mock Feedback Generator</b> (zero logins, 100% browser-private).</li>
   <li><b>Free QR Digital Companion:</b> Scan any spread QR for British Studio 1-Min Audio Recaps, interactive Hide &amp; Blurt mode, and extra mock papers at historystep.co.uk (zero logins).</li>
 </ul>
 <p><b>100% genuine museum archives — zero AI-generated artwork.</b> Independent publication by HistoryStep; not endorsed by or affiliated with Pearson Education Ltd or Edexcel.</p>
@@ -4184,7 +5307,7 @@ ${meta.kdpKeywords.map((k, i) => `${i + 1}. \`${k}\``).join('\n')}
 | **ISBN** | Free KDP ISBN (£0 to test pilot) **OR** your own Nielsen UK ISBN (shows \`HistoryStep\` as publisher) |
 | **Low-Content Book?** | **LEAVE UNTICKED!** *(This is a full educational textbook/revision book with 50%+ explained content — ticking Low-Content kills Look Inside & free ISBN!)* |
 | **Large-Print Book?** | Leave unticked |
-| **AI-Generated Content Disclosure** | **No** *(Zero AI-generated artwork; editorial revision content built from HistoryStep’s verified curriculum bank)* |
+| **AI-Generated Content Disclosure** | **Yes** — Texts: \`Some sections, with extensive editing\` (\`Gemini\`); Images: \`None\`; Translations: \`None\` |
 | **Ink and Paper Type** | **Black & white interior with white paper** |
 | **Trim Size** | **8.27 x 11.69 in (A4)** |
 | **Bleed Settings** | **No Bleed** |
@@ -4246,8 +5369,16 @@ async function compileBook(args) {
   const sourceAUri = await prepareMonoPlate(meta.sourceAImage);
   const practiceSourceAUri = await prepareMonoPlate(meta.practiceSourceAImage);
 
-  const interiorHtml = buildInteriorHtml({ data, meta, backMap, monoUri, sourceAUri, practiceSourceAUri });
-  const totalPages = 5 + data.lessons.length * 2 + 17;
+  const pm = buildPageMap(data.lessons.length);
+  const totalPages = pm.totalPages;
+  if (totalPages > 110) {
+    throw new Error(`Total pages ${totalPages} exceeds UK KDP £2.15 flat-rate ceiling (110p)!`);
+  }
+  const quizSections = buildMedicineQuizSections();
+  const totalQuizCount = quizSections.reduce((s, sec) => s + sec.questions.length, 0);
+  console.log(`[KDP] Built ${quizSections.length} quiz sections (${totalQuizCount} unique questions) · Target: ${totalPages}p`);
+
+  const interiorHtml = buildInteriorHtml({ data, meta, pm, quizSections, backMap, monoUri, sourceAUri, practiceSourceAUri });
   const { html: coverHtml, dimensions: dims } = buildWrapCoverHtml({ data, meta, colorUri, totalPages });
 
   const tmpDir = path.join(ROOT, 'temp_backups', `kdp_tmp_${meta.unitId}`);
@@ -4284,6 +5415,7 @@ async function compileBook(args) {
       const pages = Array.from(document.querySelectorAll('.page'));
       const overflows = [];
       const badLines = [];
+      const tightFooters = [];
       const ksTextLengths = [];
 
       for (const pg of pages) {
@@ -4301,13 +5433,27 @@ async function compileBook(args) {
         }
         if (kind === 'knowledge') {
           ksTextLengths.push({ page: pNo, len: (pg.innerText || '').length, lesson: pg.getAttribute('data-lesson') });
-          // Verify no sub-card overflows its card box
           const cards = pg.querySelectorAll('.ks-card');
           cards.forEach((c, idx) => {
             if (c.scrollHeight > c.clientHeight + 2) {
               overflows.push({ page: pNo, kind: `ks-card-${idx}`, scrollH: c.scrollHeight, clientH: c.clientHeight, ov: c.scrollHeight - c.clientHeight });
             }
           });
+        }
+        if (kind === 'whos-who' || kind === 'quiz-bank' || kind === 'quiz-answers') {
+          const subSel = kind === 'whos-who' ? '.ww-card' : kind === 'quiz-bank' ? '.qz-item' : '.qa-item';
+          pg.querySelectorAll(subSel).forEach((c, idx) => {
+            if (c.scrollHeight > c.clientHeight + 2) {
+              overflows.push({ page: pNo, kind: `${kind}-${idx}`, scrollH: c.scrollHeight, clientH: c.clientHeight, ov: c.scrollHeight - c.clientHeight });
+            }
+          });
+        }
+        const footer = pg.querySelector('.footer');
+        if (footer && footer.previousElementSibling) {
+          const prevRect = footer.previousElementSibling.getBoundingClientRect();
+          const footRect = footer.getBoundingClientRect();
+          const gapMm = Number((((footRect.top - prevRect.bottom) * 25.4) / 96).toFixed(2));
+          if (gapMm < 1.5) tightFooters.push({ page: pNo, kind, gapMm });
         }
       }
 
@@ -4322,12 +5468,37 @@ async function compileBook(args) {
       ];
       const bannedHits = banned.filter((b) => b.re.test(bodyText)).map((b) => b.label);
 
+      const stalePatterns = [
+        'Page 64 Source C',
+        'Page 65 Source A',
+        'Page 65 Source B',
+        'from pages 68–69',
+        'turning to p. 70',
+        'pages 70–74',
+        'pages 70–75',
+        'on page 68',
+        'on page 69',
+        'from page 68',
+        'from page 69',
+        '(page 68)',
+        'Glossary (p. 63)',
+        'pages 62–75',
+      ];
+      const staleHits = stalePatterns.filter((pat) => bodyText.includes(pat));
+
+      const qzCount = document.querySelectorAll('.qz-item').length;
+      const qaCount = document.querySelectorAll('.qa-item').length;
+
       ksTextLengths.sort((a, b) => b.len - a.len);
       return {
         totalPages: pages.length,
         overflows,
         badLines,
+        tightFooters,
         bannedHits,
+        staleHits,
+        qzCount,
+        qaCount,
         longestKnowledge: ksTextLengths[0] || null,
       };
     });
@@ -4336,7 +5507,10 @@ async function compileBook(args) {
     if (intAudit.totalPages !== totalPages) problems.push(`Interior DOM page count ${intAudit.totalPages} !== ${totalPages}`);
     if (intAudit.overflows.length) problems.push(`Interior overflows: ${JSON.stringify(intAudit.overflows)}`);
     if (intAudit.badLines.length) problems.push(`Bad blurt line pitches: ${JSON.stringify(intAudit.badLines)}`);
+    if (intAudit.tightFooters.length) problems.push(`Tight footer gaps (<1.5mm): ${JSON.stringify(intAudit.tightFooters)}`);
     if (intAudit.bannedHits.length) problems.push(`Interior banned strings: ${intAudit.bannedHits.join(', ')}`);
+    if (intAudit.staleHits.length) problems.push(`Stale page references found: ${intAudit.staleHits.join(', ')}`);
+    if (intAudit.qzCount !== 120 || intAudit.qaCount !== 120) problems.push(`Quiz/Answer count mismatch: qz=${intAudit.qzCount}, qa=${intAudit.qaCount} (expected 120/120)`);
 
     if (intAudit.longestKnowledge) {
       longestIdx = Math.floor((intAudit.longestKnowledge.page - 6) / 2);
@@ -4351,26 +5525,26 @@ async function compileBook(args) {
         [5, 'p05_timeline.png'],
         [6, 'p06_spread01_knowledge.png'],
         [7, 'p07_spread01_blurt.png'],
-        [48, 'p48_spread22_knowledge.png'],
-        [58, 'p58_spread27_knowledge.png'],
-        [59, 'p59_spread27_blurt.png'],
-        [60, 'p60_big_picture.png'],
-        [61, 'p61_retest.png'],
-        [62, 'p62_exam_technique.png'],
-        [63, 'p63_caps_glossary.png'],
-        [64, 'p64_models_secA_q1_q2b.png'],
-        [65, 'p65_models_secA_q2a.png'],
-        [66, 'p66_models_secB_q3_q4.png'],
-        [67, 'p67_models_secB_q5_q6.png'],
-        [68, 'p68_practice_secA.png'],
-        [69, 'p69_practice_secB.png'],
-        [70, 'p70_practice_models_1.png'],
-        [71, 'p71_practice_models_2.png'],
-        [72, 'p72_practice_models_3.png'],
-        [73, 'p73_practice_models_4.png'],
-        [74, 'p74_practice_models_5.png'],
-        [75, 'p75_practice_selfmark.png'],
-        [76, 'p76_back_inside.png'],
+        [pm.bigPicture, `p${pm.bigPicture}_big_picture.png`],
+        [pm.retest, `p${pm.retest}_retest.png`],
+        [pm.whosWho1, `p${pm.whosWho1}_whos_who_1.png`],
+        [pm.whosWho2, `p${pm.whosWho2}_whos_who_2.png`],
+        [pm.quizStart, `p${pm.quizStart}_quiz_kt1_1.png`],
+        [pm.quizStart + 10, `p${pm.quizStart + 10}_quiz_synoptic_1.png`],
+        [pm.examTech, `p${pm.examTech}_exam_technique.png`],
+        [pm.capsGloss, `p${pm.capsGloss}_caps_glossary.png`],
+        [pm.practiceSecA, `p${pm.practiceSecA}_practice_secA.png`],
+        [pm.practiceSecB, `p${pm.practiceSecB}_practice_secB.png`],
+        [pm.examWriteStart, `p${pm.examWriteStart}_exam_write_1.png`],
+        [pm.examWriteStart + 1, `p${pm.examWriteStart + 1}_exam_write_2.png`],
+        [pm.examWriteStart + 2, `p${pm.examWriteStart + 2}_exam_write_3.png`],
+        [pm.examWriteStart + 4, `p${pm.examWriteStart + 4}_exam_write_essay.png`],
+        [pm.examWriteEnd, `p${pm.examWriteEnd}_exam_write_extra.png`],
+        [pm.practiceModelsStart, `p${pm.practiceModelsStart}_practice_models_1.png`],
+        [pm.selfMark, `p${pm.selfMark}_practice_selfmark.png`],
+        [pm.quizAnsStart, `p${pm.quizAnsStart}_quiz_answers_1.png`],
+        [pm.quizAnsEnd, `p${pm.quizAnsEnd}_quiz_answers_6.png`],
+        [pm.backInside, `p${pm.backInside}_back_inside.png`],
       ];
       const longestLeft = 6 + 2 * longestIdx;
       if (longestLeft !== 6 && longestLeft !== 58) {
@@ -4402,10 +5576,21 @@ async function compileBook(args) {
     await cPage.goto(`file:///${coverHtmlPath.replace(/\\/g, '/')}`, { waitUntil: 'networkidle0' });
     await cPage.evaluate(() => document.fonts.ready);
 
-    const covAudit = await cPage.evaluate(() => {
+    const covAudit = await cPage.evaluate((bleedMmVal) => {
       const wrap = document.querySelector('.wrap');
+      const backPanel = document.querySelector('.back-panel');
+      const disclaim = document.querySelector('.bk-disclaim');
       const bc = document.querySelector('.kdp-barcode-reserve');
       const spine = document.querySelector('.spine-panel');
+      const spineTxtEl = document.querySelector('.spine-text');
+      const spineRect = spine?.getBoundingClientRect();
+      const spineTxtRect = spineTxtEl?.getBoundingClientRect();
+      const spineMarginEachMm = spineRect && spineTxtRect
+        ? Number((((spineRect.width - spineTxtRect.width) / 2) * 25.4 / 96).toFixed(2))
+        : null;
+      const backTrimBottomGapMm = backPanel && disclaim
+        ? Number((((backPanel.getBoundingClientRect().bottom - disclaim.getBoundingClientRect().bottom) * 25.4) / 96 - bleedMmVal).toFixed(2))
+        : null;
       const text = document.body.innerText || '';
       const banned = ['Meon' + 'cross', 'The History Department', 'A3 Saddle-Stitch', 'Pass 1', 'Pass 2', 'Chip:'];
       const bannedHits = banned.filter((b) => text.toLowerCase().includes(b.toLowerCase()));
@@ -4418,16 +5603,25 @@ async function compileBook(args) {
         barcodeBg: bc ? getComputedStyle(bc).backgroundColor : 'missing',
         barcodeText: bc ? (bc.innerText || '').trim() : 'missing',
         spineText: spine ? (spine.innerText || '').trim() : 'missing',
+        spineMarginEachMm,
+        backTrimBottomGapMm,
         imgNaturalW: img?.naturalWidth || 0,
         imgNaturalH: img?.naturalHeight || 0,
         bannedHits,
       };
-    });
+    }, BLEED_IN * MM_PER_IN);
 
     console.log('[KDP] COVER AUDIT:', JSON.stringify(covAudit));
     if (covAudit.scrollOvY > 1 || covAudit.scrollOvX > 1) problems.push(`Cover overflow: X=${covAudit.scrollOvX}, Y=${covAudit.scrollOvY}`);
+    if (covAudit.backTrimBottomGapMm === null || covAudit.backTrimBottomGapMm < 6.35) {
+      problems.push(`Back cover disclaimer too close to bottom trim: ${covAudit.backTrimBottomGapMm} mm (KDP requires >= 6.35 mm)`);
+    }
     if (covAudit.barcodeBg !== 'rgb(255, 255, 255)' || covAudit.barcodeText !== '') problems.push(`Barcode zone not pure empty white: ${covAudit.barcodeBg} "${covAudit.barcodeText}"`);
-    if (covAudit.spineText !== '') problems.push(`Spine must be empty for <79p book: "${covAudit.spineText}"`);
+    if (totalPages < 79 && covAudit.spineText !== '') problems.push(`Spine must be empty for <79p book: "${covAudit.spineText}"`);
+    if (totalPages >= 79 && !covAudit.spineText) problems.push('Spine text expected for >=79p book!');
+    if (totalPages >= 79 && (covAudit.spineMarginEachMm === null || covAudit.spineMarginEachMm < 1.59)) {
+      problems.push(`Spine text margin too tight: ${covAudit.spineMarginEachMm} mm (KDP requires >= 1.59 mm each side)`);
+    }
     if (covAudit.bannedHits.length) problems.push(`Cover banned strings: ${covAudit.bannedHits.join(', ')}`);
 
     if (args.previewDir) {
