@@ -744,6 +744,7 @@ const V4_UNIT_PLAYLISTS = {
   aqa_america_opportunity: 'AQA GCSE History (8145): America 1920–1973 Opportunity & Inequality',
   medieval_world_connected: 'The Gallery: Two-Voice Masterpiece Stories | GCSE & KS3 History',
   cme_new: 'GCSE & iGCSE History: Conflict in the Middle East (1945–1995)',
+  spain_new_world: 'GCSE History (Edexcel 1HI0/P1): Spain and the New World (c1490–c1555)',
 };
 
 async function handleUploadV4Shorts(flags) {
@@ -938,6 +939,7 @@ const RAPID_MAP_HASHTAGS = {
   aqa_elizabethan_england: '#GCSEHistory #ElizabethanEngland #EdexcelHistory #AQAHistory #HistoryRevision',
   gcse_cold_war: '#GCSEHistory #ColdWar #EdexcelHistory #AQAHistory #HistoryRevision',
   cme_new: '#GCSEHistory #iGCSEHistory #MiddleEastHistory #EdexcelHistory #HistoryRevision',
+  spain_new_world: '#GCSEHistory #SpainAndTheNewWorld #Conquistadors #EdexcelHistory #HistoryRevision',
 };
 
 const RAPID_MAP_UNIT_FUNNELS = {
@@ -946,6 +948,10 @@ const RAPID_MAP_UNIT_FUNNELS = {
     filmUrl: 'https://youtu.be/5v6O2MzhT3k',
     filmLabel: 'Watch the complete 32-minute chaptered film (1915–1995)',
     boardsLine: 'Pearson Edexcel GCSE (1HI0/P5), Edexcel iGCSE (4HI1) & Cambridge IGCSE (0470)',
+  },
+  spain_new_world: {
+    unitUrl: 'https://historystep.co.uk/gcse-spain-new-world-1490-1555/',
+    boardsLine: 'Pearson Edexcel GCSE History (1HI0/P1), AQA & OCR',
   },
 };
 
