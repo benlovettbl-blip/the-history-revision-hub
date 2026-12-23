@@ -2298,6 +2298,8 @@ export const VERIFIED_PDFS = new Set([
   "/pdfs/usa/usa_pupil_workbook_KT3.pdf",
   "/pdfs/usa/usa_pupil_workbook_KT4.pdf",
   "/pdfs/usa/usa_source_bibliography.pdf",
+  "/pdfs/usa_1min_revision_cards.pdf",
+  "/pdfs/usa_1min_revision_pack.pdf",
   "/pdfs/usa_mastery_KT1.pdf",
   "/pdfs/usa_mastery_KT2.pdf",
   "/pdfs/usa_mastery_KT3.pdf",

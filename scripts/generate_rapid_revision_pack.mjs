@@ -148,6 +148,20 @@ const UNIT_PACK_META = {
       'KT 3': 'The Reformation & Impact, 1529–\u206040',
     },
   },
+  usa: {
+    slug: 'usa-conflict-home-abroad',
+    shortTitle: 'The USA, 1954–75',
+    coverImage: '/images/usa_march_on_washington_leaders.jpg',
+    coverCaption: 'Civil rights leaders linking arms at the March on Washington, 28 August 1963 (Rowland Scherman, USIA / NARA, Public Domain)',
+    accentHex: '#1e3a5f',
+    expectedPages: 20,
+    ktNames: {
+      'KT 1': 'Civil Rights Movement, 1954–\u206060',
+      'KT 2': 'Protest, Progress & Radicalism, 1960–\u206075',
+      'KT 3': 'US Involvement in Vietnam, 1954–\u206075',
+      'KT 4': 'Reactions & End of Vietnam War, 1969–\u206075',
+    },
+  },
 };
 
 function parseArgs(argv) {
@@ -533,7 +547,9 @@ function renderRetestPage({ meta, pageNo, totalPages }) {
 function renderBigPicturePage({ meta, ktSummary, pageNo, totalPages, includeRetest }) {
   const side = pageNo % 2 === 1 ? 'recto' : 'verso';
   const isFiveKt = ktSummary.length >= 5;
-  const lineCount = isFiveKt ? 2 : 3;
+  const isCompactFourKt = includeRetest && ktSummary.length === 4;
+  const lineCount = isFiveKt || isCompactFourKt ? 2 : 3;
+  const retestRowCount = isCompactFourKt ? 7 : 8;
   const boxes = ktSummary
     .map(
       (k) => `
@@ -562,7 +578,7 @@ function renderBigPicturePage({ meta, ktSummary, pageNo, totalPages, includeRete
           </tr>
         </thead>
         <tbody>
-          ${Array.from({ length: 8 }, () => '<tr><td class="rt-col-a"></td><td class="rt-col-b"></td></tr>').join('')}
+          ${Array.from({ length: retestRowCount }, () => '<tr><td class="rt-col-a"></td><td class="rt-col-b"></td></tr>').join('')}
         </tbody>
       </table>
     </div>`

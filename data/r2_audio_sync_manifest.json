@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-23T05:03:37.670Z",
+  "updatedAt": "2026-12-23T05:34:31.205Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -273940,6 +273940,118 @@
       "bytes": 1258413,
       "mtimeMs": 1798002189351,
       "uploadedAt": "2026-12-23T05:03:37.670Z"
+    },
+    "audio/rapid_recap/usa/rapid_map_lesson_1_3.mp3": {
+      "sha256": "fbfb831c374f3f378db580e3187cc96d8bacfe83fff599e87bf1ccc95cb25835",
+      "md5": "2f3a49e526bb76cadfdfe520dd5fe25a",
+      "bytes": 859821,
+      "mtimeMs": 1798002839135,
+      "uploadedAt": "2026-12-23T05:34:31.070Z"
+    },
+    "audio/rapid_recap/usa/rapid_map_lesson_4_1.mp3": {
+      "sha256": "fc105109f08e5fcc7148fe2bfea00ff0b41138a6d07b2a35a7fd13114e87dfe4",
+      "md5": "78fd7fef327a5a055e2e39e8e417493f",
+      "bytes": 866349,
+      "mtimeMs": 1798003711269,
+      "uploadedAt": "2026-12-23T05:34:31.083Z"
+    },
+    "audio/rapid_recap/usa/rapid_map_lesson_3_3.mp3": {
+      "sha256": "ef87568330684453fb38f93deb97216a8bc10123c8c87d876c08c748b70b497c",
+      "md5": "272dec0f4db91cf2750aa84c7a864d65",
+      "bytes": 847533,
+      "mtimeMs": 1798003534130,
+      "uploadedAt": "2026-12-23T05:34:31.083Z"
+    },
+    "audio/rapid_recap/usa/rapid_map_lesson_2_1.mp3": {
+      "sha256": "a56a812cd423bef6efcfea6f07e6892f61610efa5d6e034bcf85d631f06c15bb",
+      "md5": "f6ee9a789046a0ff51e60b8871ec97ec",
+      "bytes": 832941,
+      "mtimeMs": 1798003012934,
+      "uploadedAt": "2026-12-23T05:34:31.107Z"
+    },
+    "audio/rapid_recap/usa/rapid_map_lesson_1_1.mp3": {
+      "sha256": "c73181c0fa76bbc282f4b2b7a9f61e2aeea60937f8e469edece0fc3afa33a65f",
+      "md5": "7c05d3a69d4e52d9cdf233f903662ca9",
+      "bytes": 890157,
+      "mtimeMs": 1798002660390,
+      "uploadedAt": "2026-12-23T05:34:31.124Z"
+    },
+    "audio/rapid_recap/usa/rapid_map_lesson_2_4.mp3": {
+      "sha256": "b16a5b9a45e6c483f9c5e56b56cda7c6fdea4baa09d2eeb762194737a2846107",
+      "md5": "7e0d4c555501a82746fef87dcdfc6be4",
+      "bytes": 855981,
+      "mtimeMs": 1798003269913,
+      "uploadedAt": "2026-12-23T05:34:31.128Z"
+    },
+    "audio/rapid_recap/usa/rapid_map_lesson_3_2.mp3": {
+      "sha256": "50958dc486173d99dbe50b631298ab7cdb5be19859f02ae3be003c5a3cd57421",
+      "md5": "cc6941e645d68de053f524a475fdd0c7",
+      "bytes": 895533,
+      "mtimeMs": 1798003445204,
+      "uploadedAt": "2026-12-23T05:34:31.137Z"
+    },
+    "audio/rapid_recap/usa/rapid_map_lesson_1_4.mp3": {
+      "sha256": "d033f50bf4beac06d24579fe3180817d16395a0d03f67475adadf69d2487889f",
+      "md5": "7a2e6b7fd48b1e32b854cdd16e2f0b6f",
+      "bytes": 799149,
+      "mtimeMs": 1798002925833,
+      "uploadedAt": "2026-12-23T05:34:31.138Z"
+    },
+    "audio/rapid_recap/usa/rapid_map_lesson_2_2.mp3": {
+      "sha256": "20ed2d4329d93708d168eb2caecc0349a67c7b0a98eb762d270520ea71ccf188",
+      "md5": "8718eb12523758f91105ffa1bdfccbcd",
+      "bytes": 827949,
+      "mtimeMs": 1798003099099,
+      "uploadedAt": "2026-12-23T05:34:31.151Z"
+    },
+    "audio/rapid_recap/usa/rapid_map_lesson_3_1.mp3": {
+      "sha256": "0f7ec10d42f0d27b9f749d36658b389a25a71de25277f3865961b8ca11a642e2",
+      "md5": "48b009013881774fbcb10c7bcafb863b",
+      "bytes": 861357,
+      "mtimeMs": 1798003356718,
+      "uploadedAt": "2026-12-23T05:34:31.157Z"
+    },
+    "audio/rapid_recap/usa/rapid_map_lesson_4_3.mp3": {
+      "sha256": "43a25b5197ee3c9ced6bc614a889dc02269b3e0a5862e76c207b6f27256b5c75",
+      "md5": "65fa2d6e004c19e39eb1b3b351eff894",
+      "bytes": 973485,
+      "mtimeMs": 1798003890421,
+      "uploadedAt": "2026-12-23T05:34:31.163Z"
+    },
+    "audio/rapid_recap/usa/rapid_map_lesson_1_2.mp3": {
+      "sha256": "8ab87d408b12254b28d3420af110254cc64a188fde5a851e9808063a92113e92",
+      "md5": "4b1a4befde12a35c56390d29d3dcc5cc",
+      "bytes": 868653,
+      "mtimeMs": 1798002751868,
+      "uploadedAt": "2026-12-23T05:34:31.164Z"
+    },
+    "audio/rapid_recap/usa/rapid_map_lesson_3_4.mp3": {
+      "sha256": "19d01d9ee5c398ca5256cc011891993aef21f2ea08185efc2655f96c6936b87c",
+      "md5": "b693f9bc52ac73e89d0fef9bbe3d1f6f",
+      "bytes": 906285,
+      "mtimeMs": 1798003621633,
+      "uploadedAt": "2026-12-23T05:34:31.179Z"
+    },
+    "audio/rapid_recap/usa/rapid_map_lesson_4_4.mp3": {
+      "sha256": "e8374218aee98f8591671e6baa001f1bd02c7e9aa2bb02b77ab4d668b973eaaf",
+      "md5": "d53c94a76b2fb5fc66097198015e87a1",
+      "bytes": 877101,
+      "mtimeMs": 1798003984098,
+      "uploadedAt": "2026-12-23T05:34:31.179Z"
+    },
+    "audio/rapid_recap/usa/rapid_map_lesson_4_2.mp3": {
+      "sha256": "db87033fa93e8219cb5491f072e05d2e243af3021b76e1423a13344017690568",
+      "md5": "c9c829fe519f43b4235134dcc346c00d",
+      "bytes": 879021,
+      "mtimeMs": 1798003798777,
+      "uploadedAt": "2026-12-23T05:34:31.191Z"
+    },
+    "audio/rapid_recap/usa/rapid_map_lesson_2_3.mp3": {
+      "sha256": "4fc5f6427113f68c32ad36925425183561b640da57811e8680c1f4c098163bea",
+      "md5": "451283bc739361bb494c91f7734aec51",
+      "bytes": 839085,
+      "mtimeMs": 1798003183998,
+      "uploadedAt": "2026-12-23T05:34:31.205Z"
     }
   }
 }
