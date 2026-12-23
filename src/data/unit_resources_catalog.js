@@ -5508,6 +5508,26 @@ export const UNIT_RESOURCES_CATALOG = {
         svgUrl: '/images/migrants_britain/atlas/mb_atlas_era_5_notting_hill_1948_70.svg',
       },
     ],
+    rapidRevisionPack: {
+      title: 'Migrants in Britain 1-Min Revision Pack (24p)',
+      label: '1-Min Revision Pack',
+      pages: '24 Pages',
+      desc: 'Saddle-stitch A3/A4 pupil revision pack covering all 21 1-Min Recaps with Key Facts & Why It Mattered blurt sheets, Verdict & Going Deeper unpackers, progress tracker, and per-page audio QR codes.',
+      htmlUrl: '/pdfs/migrants_britain_1min_revision_pack.pdf',
+      pdfUrl: '/pdfs/migrants_britain_1min_revision_pack.pdf',
+      downloadName: 'GCSE_Migrants_in_Britain_1Min_Revision_Pack.pdf',
+      printSpec: PRINT_SPEC_A3,
+    },
+    rapidRevisionCards: {
+      title: 'Migrants in Britain 1-Min Revision Cards (24p)',
+      label: '1-Min Revision Cards',
+      pages: '24 Pages',
+      desc: '21 double-sided A5 print-and-cut cards plus 1 Bonus Self-Test Card (1 horizontal cut on A4 card). Front: 3 core facts, verdict & counter-argument with QR audio. Back: all 9 points explained with key specifics & links.',
+      htmlUrl: '/pdfs/migrants_britain_1min_revision_cards.pdf',
+      pdfUrl: '/pdfs/migrants_britain_1min_revision_cards.pdf',
+      downloadName: 'GCSE_Migrants_in_Britain_1Min_Revision_Cards.pdf',
+      printSpec: PRINT_SPEC_A5_CARDS,
+    },
   },
 
   warfare_british_society: {

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-23T07:30:43.431Z",
+  "updatedAt": "2026-12-23T08:30:51.144Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -274423,6 +274423,153 @@
       "bytes": 883629,
       "mtimeMs": 1798010596126,
       "uploadedAt": "2026-12-23T07:30:43.431Z"
+    },
+    "audio/rapid_recap/migrants_britain/rapid_map_lesson_1.mp3": {
+      "sha256": "46a040500895c7fe31ef5b60bd30efc41585b4136e98ec9c09465835fa7b9ded",
+      "md5": "b36ea282feda0699e9a94fde811e9e0c",
+      "bytes": 1214637,
+      "mtimeMs": 1798011542877,
+      "uploadedAt": "2026-12-23T08:30:50.710Z"
+    },
+    "audio/rapid_recap/migrants_britain/rapid_map_lesson_10.mp3": {
+      "sha256": "c0f044a17ade38dbb1ddf98c8b20dfa328207e3d1285a65122cb29baf45f19f2",
+      "md5": "bb3ce8d8d5e4f1f46875ab9640babf7b",
+      "bytes": 1303341,
+      "mtimeMs": 1798012939587,
+      "uploadedAt": "2026-12-23T08:30:50.717Z"
+    },
+    "audio/rapid_recap/migrants_britain/rapid_map_lesson_4.mp3": {
+      "sha256": "eadd0292d4e5a110de28d072da673849f00bd395ff4981e5133bff3e4361bb38",
+      "md5": "d25929a4df33929155f0f23d192b3b9a",
+      "bytes": 1123245,
+      "mtimeMs": 1798014386599,
+      "uploadedAt": "2026-12-23T08:30:50.729Z"
+    },
+    "audio/rapid_recap/migrants_britain/rapid_map_lesson_19.mp3": {
+      "sha256": "bffd29155d3206cf12dae1d4dbd253c30d2de0ec964e8386648e3ab6cc830b3e",
+      "md5": "e7a967e90bd2fc65b2dbcccce3a3d0e4",
+      "bytes": 1324845,
+      "mtimeMs": 1798014050760,
+      "uploadedAt": "2026-12-23T08:30:50.743Z"
+    },
+    "audio/rapid_recap/migrants_britain/rapid_map_lesson_11.mp3": {
+      "sha256": "2b6f583e9656263c96c046a5f23ea0200e6fd9bf11208265d661b6cba7ba61ee",
+      "md5": "187f6e14c143010644fb5bc0815a8a0d",
+      "bytes": 1207725,
+      "mtimeMs": 1798013060449,
+      "uploadedAt": "2026-12-23T08:30:50.752Z"
+    },
+    "audio/rapid_recap/migrants_britain/rapid_map_lesson_21.mp3": {
+      "sha256": "b70be231142a9d4814f047f325ce8e582bc25f1824098ed1a16cae63591c81a3",
+      "md5": "27ce777e06271710e27c65585c90b44a",
+      "bytes": 1104813,
+      "mtimeMs": 1798014290027,
+      "uploadedAt": "2026-12-23T08:30:50.760Z"
+    },
+    "audio/rapid_recap/migrants_britain/rapid_map_lesson_15.mp3": {
+      "sha256": "744353681800ab03071abb957472b4fc726159d71d3a837493d36806254b66ff",
+      "md5": "8864d0cbf4668d1d11845821d8146bb9",
+      "bytes": 1373613,
+      "mtimeMs": 1798013565410,
+      "uploadedAt": "2026-12-23T08:30:50.760Z"
+    },
+    "audio/rapid_recap/migrants_britain/rapid_map_lesson_2.mp3": {
+      "sha256": "1635a60935df413304302ec07d5644864b1d7242d54f79b01950dbbed64063d6",
+      "md5": "f11161db41bd1b408ae4c404a2370b8b",
+      "bytes": 1157805,
+      "mtimeMs": 1798012505418,
+      "uploadedAt": "2026-12-23T08:30:50.761Z"
+    },
+    "audio/rapid_recap/migrants_britain/rapid_map_lesson_17.mp3": {
+      "sha256": "c19bd9a6f00a7dbf25ec7b61b4980653ffa679338af221852fd86a601680a094",
+      "md5": "1285c235d97180eeaaab17d8e15412d8",
+      "bytes": 1232685,
+      "mtimeMs": 1798013815768,
+      "uploadedAt": "2026-12-23T08:30:50.767Z"
+    },
+    "audio/rapid_recap/migrants_britain/rapid_map_lesson_12.mp3": {
+      "sha256": "c73f7f1078d1185e22f1cb99c159b09460559458682dbc9d47ee0e635fa23741",
+      "md5": "0f00af28679d4888a3aa537003aa1ead",
+      "bytes": 1231149,
+      "mtimeMs": 1798013179843,
+      "uploadedAt": "2026-12-23T08:30:50.770Z"
+    },
+    "audio/rapid_recap/migrants_britain/rapid_map_lesson_3.mp3": {
+      "sha256": "b0a46f155d075a463c298b6bab1bf88d7ab537613ee44c49334f9cb6e69e4be1",
+      "md5": "e80f23b31a7d1500e3d1d3122fcd1c93",
+      "bytes": 1255725,
+      "mtimeMs": 1798014376297,
+      "uploadedAt": "2026-12-23T08:30:50.806Z"
+    },
+    "audio/rapid_recap/migrants_britain/rapid_map_lesson_14.mp3": {
+      "sha256": "ab06e8226745761be21c170419a1345a5d77582048a776a1cc1a7ed605732581",
+      "md5": "5126aef1c1bef4b948e9ac9e83dce8ed",
+      "bytes": 1391277,
+      "mtimeMs": 1798014436951,
+      "uploadedAt": "2026-12-23T08:30:50.811Z"
+    },
+    "audio/rapid_recap/migrants_britain/rapid_map_lesson_13.mp3": {
+      "sha256": "cd4572e49b4511a89d3f8842d46cc2689356bb1becbea564f242e243d61c80cd",
+      "md5": "928b3643b1badfb18d331cf16969af35",
+      "bytes": 1446573,
+      "mtimeMs": 1798013299436,
+      "uploadedAt": "2026-12-23T08:30:50.829Z"
+    },
+    "audio/rapid_recap/migrants_britain/rapid_map_lesson_16.mp3": {
+      "sha256": "2c6e27106a8de8270881c7c85dc3c99e386f88d8c002d07adbcf06cebc8851d1",
+      "md5": "7a2f94384778d89b910437650500777f",
+      "bytes": 1366701,
+      "mtimeMs": 1798014548255,
+      "uploadedAt": "2026-12-23T08:30:50.836Z"
+    },
+    "audio/rapid_recap/migrants_britain/rapid_map_lesson_20.mp3": {
+      "sha256": "fd7b25242ec39b460ae7a8d46a9927f5e65056de30f0746d5028b3f2b0430ed3",
+      "md5": "0b0f3726be2f78ad8610cc9713b985ae",
+      "bytes": 1310253,
+      "mtimeMs": 1798014173070,
+      "uploadedAt": "2026-12-23T08:30:50.836Z"
+    },
+    "audio/rapid_recap/migrants_britain/rapid_map_lesson_18.mp3": {
+      "sha256": "7542e268d7f6a1d35242987042e753b5e6791c42b357694a105a5bd2f3d06af9",
+      "md5": "5e45f5cd1a43886b7bb30f4e6f9ecf2d",
+      "bytes": 1220781,
+      "mtimeMs": 1798013932253,
+      "uploadedAt": "2026-12-23T08:30:50.836Z"
+    },
+    "audio/rapid_recap/migrants_britain/rapid_map_lesson_6.mp3": {
+      "sha256": "60ca09bad3c606789c5f4a84ee0288ed8693a896bdb9fb0cd52e332bbce419b7",
+      "md5": "ddf7701d13135771708d967cfdc32e21",
+      "bytes": 1301421,
+      "mtimeMs": 1798014397693,
+      "uploadedAt": "2026-12-23T08:30:51.015Z"
+    },
+    "audio/rapid_recap/migrants_britain/rapid_map_lesson_7.mp3": {
+      "sha256": "03c9797c8493eb8476ae63c7f54f7410920b000d7d19fc37130f6b2d851157fa",
+      "md5": "5aa58637eb2f2d8c9c303d4a270c363d",
+      "bytes": 1175085,
+      "mtimeMs": 1798014408240,
+      "uploadedAt": "2026-12-23T08:30:51.025Z"
+    },
+    "audio/rapid_recap/migrants_britain/rapid_map_lesson_9.mp3": {
+      "sha256": "ae2fc968df6be410b05356f637cea5734050d6d0bf0bb94d3513449e48c605fa",
+      "md5": "7ef2da8da1834d9f5570717d24794a84",
+      "bytes": 1324077,
+      "mtimeMs": 1798012814116,
+      "uploadedAt": "2026-12-23T08:30:51.037Z"
+    },
+    "audio/rapid_recap/migrants_britain/rapid_map_lesson_5.mp3": {
+      "sha256": "97b12493de7655f33eba0c4b10556062b7d73fdb7561adf19b6f2a9d12d2ae3d",
+      "md5": "8abc9975a55f09aba21f93813c21a031",
+      "bytes": 1132077,
+      "mtimeMs": 1798012600184,
+      "uploadedAt": "2026-12-23T08:30:51.041Z"
+    },
+    "audio/rapid_recap/migrants_britain/rapid_map_lesson_8.mp3": {
+      "sha256": "9afce16d453392d8a5f529d4e9bacb77851882475704a314e439845b1246fa03",
+      "md5": "da611742a50df24b74cb88a466d3bad5",
+      "bytes": 1242669,
+      "mtimeMs": 1798012690785,
+      "uploadedAt": "2026-12-23T08:30:51.144Z"
     }
   }
 }

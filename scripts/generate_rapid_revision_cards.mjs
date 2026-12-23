@@ -205,6 +205,21 @@ const UNIT_CARD_META = {
       'KT 5': 'Whitechapel, c1870–\u2060c1900',
     },
   },
+  migrants_britain: {
+    slug: 'migrants-in-britain',
+    shortTitle: 'Migrants in Britain',
+    coverImage: '/images/migrants_britain/unit_cover_hmt_empire_windrush.jpg',
+    coverCaption: 'HMT Empire Windrush at sea — arrival at Tilbury Docks, 22 June 1948 (Royal Navy official photograph, Public Domain)',
+    accentHex: '#1e3a5f',
+    expectedPages: 24,
+    ktNames: {
+      'KT 1': 'Medieval England, c800–\u2060c1500',
+      'KT 2': 'Early Modern, c1500–\u2060c1700',
+      'KT 3': '18th & 19th Century, c1700–\u2060c1900',
+      'KT 4': 'Modern Britain, c1900–\u2060present',
+      'KT 5': 'Notting Hill, c1948–\u2060c1970',
+    },
+  },
 };
 
 function parseArgs(argv) {

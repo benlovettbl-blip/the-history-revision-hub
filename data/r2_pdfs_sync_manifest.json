@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-23T07:30:44.228Z",
+  "updatedAt": "2026-12-23T08:30:52.271Z",
   "files": {
     "pdfs/american_west_pupil_workbook_KT1_markscheme.pdf": {
       "sha256": "24c2412c51c79d446695807a34b5d652b67be8d059f95cd786cb1c302244e1f4",
@@ -17222,6 +17222,20 @@
       "bytes": 2824753,
       "mtimeMs": 1798009077620,
       "uploadedAt": "2026-12-23T07:30:44.228Z"
+    },
+    "pdfs/migrants_britain_1min_revision_pack.pdf": {
+      "sha256": "8dc3d1bf9c4335adb98afb1341ae7aa5c2e1888de733370cda5406edb6ec32d8",
+      "md5": "86c362756bdcbd386cca54e8cd52007d",
+      "bytes": 1780221,
+      "mtimeMs": 1798011553776,
+      "uploadedAt": "2026-12-23T08:30:52.069Z"
+    },
+    "pdfs/migrants_britain_1min_revision_cards.pdf": {
+      "sha256": "a619f3e34837b03697f1da18f17b6d14f20b3d92a4cbca0cadd0e802a1fa71ba",
+      "md5": "d6803ddd78c3834a12e4989f942654a3",
+      "bytes": 2843687,
+      "mtimeMs": 1798011563188,
+      "uploadedAt": "2026-12-23T08:30:52.271Z"
     }
   }
 }

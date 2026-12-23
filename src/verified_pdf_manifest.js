@@ -1568,6 +1568,8 @@ export const VERIFIED_PDFS = new Set([
   "/pdfs/migrants_britain/migrants_britain_lesson_19_workbook.pdf",
   "/pdfs/migrants_britain/migrants_britain_lesson_20_workbook.pdf",
   "/pdfs/migrants_britain/migrants_britain_source_bibliography.pdf",
+  "/pdfs/migrants_britain_1min_revision_cards.pdf",
+  "/pdfs/migrants_britain_1min_revision_pack.pdf",
   "/pdfs/migrants_britain_mastery_pack_FULL.pdf",
   "/pdfs/migrants_britain_notting_hill_retrieval_answer_key.pdf",
   "/pdfs/migrants_britain_notting_hill_retrieval_companion.pdf",

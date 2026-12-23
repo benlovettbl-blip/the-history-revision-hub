@@ -225,6 +225,12 @@ function applyTtsPronunciations(text = '') {
     // Paper 1 Crime & Punishment confirmed override (Chirp 3 read German W -> "Vergild" on lesson_1_1 pilot listen)
     .replace(/\bWergild\b/g, 'Were-gild')
     .replace(/\bwergild\b/g, 'were-gild')
+    // Paper 1 Migrants in Britain confirmed overrides (from lesson_2, lesson_5, lesson_8, lesson_14, lesson_16 listens)
+    .replace(/\bJohn\s+Kempe\b/g, 'John Kemp')
+    .replace(/£104,000\b/g, 'one hundred and four thousand pounds')
+    .replace(/\b4,500\b/g, 'four thousand five hundred')
+    .replace(/\b18\.5\s+per\s+cent\b/gi, 'eighteen point five percent')
+    .replace(/\bayahs\b/gi, 'ah-yahs')
     // Speak "c1850" as "circa 1850" instead of spelling "C"
     .replace(/\bc(\d{4})\b/g, 'circa $1');
 }
