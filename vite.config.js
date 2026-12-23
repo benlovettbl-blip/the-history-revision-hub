@@ -837,16 +837,18 @@ function seoCoursePagesPlugin() {
           },
         ],
       };
+      const schoolsOgImage = `${SITE_ORIGIN}/images/schools_showcase/poster_schools_tour_v2.webp`;
       const schoolsBodyHtml = `
           <article class="seo-schools-prerender" style="max-width: 980px; margin: 24px auto; padding: 20px;">
             <h1 style="font-size: 1.85rem; margin-bottom: 10px;">${escapeHtml(SCHOOLS_SEO_PAGE.heading)}</h1>
             <p style="line-height: 1.65; margin-bottom: 16px;">${escapeHtml(SCHOOLS_SEO_PAGE.metaDescription)}</p>
             <h2 style="font-size: 1.2rem; margin-bottom: 8px;">No Student Logins &bull; Print-Ready Booklets &bull; Studio Audio</h2>
             <ul style="line-height: 1.75; padding-left: 22px; margin-bottom: 20px;">
-              <li><strong>100% Verified Museum Archives &bull; Zero AI Art:</strong> Every historical source and portrait is drawn from curated museum and archive collections, published openly in our <a href="/master_rights_register.html">Master Rights Register</a>.</li>
-              <li><strong>${totalRoutesCount} Complete Courses (${totalSchoolsLessons.toLocaleString()} Lessons):</strong> ${ks1RoutesCount} Key Stage 1 Primary units, ${ks2RoutesCount} Key Stage 2 Primary units, ${ks3RoutesCount} Key Stage 3 units, ${gcseRoutesCount} UK GCSE (9–1) units (${edexcelCount} Edexcel 1HI0, ${aqaCount} AQA 8145, ${ocrCount} OCR Ancient History J198), and ${igcseRoutesCount} International GCSE units (${igcseCieCount} Cambridge 0470/0977 &amp; ${igcseEdexcelCount} Edexcel 4HI1).</li>
+              <li><strong>NEW &mdash; 15/15 Edexcel GCSE 1-Min Revision Trios (251 Lessons, 2,259 1-to-1 Card Backs):</strong> Zero-cookie Hide &amp; Blurt British studio audio player (<a href="/weimar-nazi-germany/?recap=lesson_1_1">try Weimar Lesson 1.1 live</a>), saddle-stitch Revision Pack PDFs, and 1-cut duplex A5 Revision Cards.</li>
+              <li><strong>100% Verified Museum Archives &bull; Zero AI Art:</strong> 9,401 registered museum and archive source entries published openly in our <a href="/master_rights_register.html">Master Rights Register</a>.</li>
+              <li><strong>${totalRoutesCount} Complete Courses (${totalSchoolsLessons.toLocaleString()} Lessons):</strong> ${ks1RoutesCount} Key Stage 1 Primary units, ${ks2RoutesCount} Key Stage 2 Primary units, ${ks3RoutesCount} Key Stage 3 units, ${gcseRoutesCount} UK GCSE (9–1) units (${edexcelCount} Edexcel 1HI0, ${aqaCount} AQA 8145 incl. 2027–2029 rotating Historic Environment packs, ${ocrCount} OCR Ancient History J198), and ${igcseRoutesCount} International GCSE units (${igcseCieCount} Cambridge 0470/0977 &amp; ${igcseEdexcelCount} Edexcel 4HI1).</li>
               <li><strong>${totalSchoolsBlocks.toLocaleString()} Studio-Voiced Narrative Blocks &amp; ${totalSchoolsLiterary} Read-Aloud Literary Companions:</strong> British studio narration with sentence highlighting, Calm Read, Easy Read, coloured reading overlays, and local-only Laptop Coach Lens drafts.</li>
-              <li><strong>Beyond Worksheets:</strong> <strong>The Library</strong> (read-aloud stories), <strong>The Museum</strong> (curated artefact audio close-looks), <strong>The Gallery</strong> (two-voice artwork tours), <strong>Step Into</strong> narrated field trips, and <em>Catch the AI</em> claim audits.</li>
+              <li><strong>Beyond Worksheets:</strong> <strong>The Library</strong> (read-aloud stories), <strong>The Museum</strong> (curated artefact audio close-looks), <strong>The Gallery</strong> (two-voice artwork tours), <strong>4 Step Into</strong> narrated field trips (1666 London, Wartime London, Ypres &amp; Divided Berlin), and <em>Catch the AI</em> claim audits.</li>
               <li><strong>Four Separate Print Booklets Per Course:</strong> Narrative Reading Textbooks, photocopy-ready Pupil Workbooks with Teacher Copies, Retrieval Quiz Packs, and Timed GCSE/IGCSE Mock Papers with Grade 9 exemplars.</li>
             </ul>
             <p style="margin-bottom: 20px;"><strong>Open Department Pilots:</strong> Want to trial a unit with your department and share feedback? Email <a href="mailto:contact@historystep.co.uk"><strong>contact@historystep.co.uk</strong></a>. International school? <a href="/international/"><strong>Explore Cambridge 0470 &amp; Edexcel 4HI1</strong></a>. Home educating in the UK? <a href="/home-ed/"><strong>View our Home Education guide</strong></a>.</p>
@@ -884,7 +886,7 @@ function seoCoursePagesPlugin() {
         )
         .replace(
           '</head>',
-          `    <meta name="twitter:card" content="summary" />\n    <script type="application/ld+json">${JSON.stringify(schoolsSchema)}</script>\n  </head>`,
+          `    <meta property="og:image" content="${escapeHtml(schoolsOgImage)}" />\n    <meta name="twitter:card" content="summary_large_image" />\n    <meta name="twitter:title" content="${escapeHtml(SCHOOLS_SEO_PAGE.seoTitle)}" />\n    <meta name="twitter:description" content="${escapeHtml(SCHOOLS_SEO_PAGE.metaDescription)}" />\n    <meta name="twitter:image" content="${escapeHtml(schoolsOgImage)}" />\n    <script type="application/ld+json">${JSON.stringify(schoolsSchema)}</script>\n  </head>`,
         )
         .replace(
           /<div class="content-container" id="main-content"[^>]*>[\s\S]*?<\/div>/,

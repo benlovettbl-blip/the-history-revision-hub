@@ -88,17 +88,30 @@ function collectCatalogPdfUrls(entry, out = []) {
   return out;
 }
 
-function detectPackPills(unitId, ksGroup, catalogEntry, cachedRootFiles) {
+function detectPackPills(unitId, ksGroup, catalogEntry, cachedRootFiles, r2PdfKeysSet) {
   const pills = [];
+  const hasR2Prefix = (prefix) => {
+    if (!r2PdfKeysSet || r2PdfKeysSet.size === 0) return false;
+    for (const k of r2PdfKeysSet) {
+      if (k.startsWith(prefix)) return true;
+    }
+    return false;
+  };
+  const hasR2File = (relKey) => Boolean(r2PdfKeysSet && r2PdfKeysSet.has(relKey));
+
   if (ksGroup === 'ks1') {
     const dir = path.join(PDF_OUT_DIR, unitId);
-    if (fs.existsSync(dir)) {
-      const files = fs.readdirSync(dir);
-      if (files.some((f) => f.includes('storybook'))) pills.push('Storybook');
-      if (files.some((f) => f.includes('carpet_slides'))) pills.push('Slides');
-      if (files.some((f) => f.includes('floorbook'))) pills.push('Floorbook');
-      if (files.some((f) => f.includes('quick_card'))) pills.push('Teacher Card');
-    }
+    const localFiles = fs.existsSync(dir) ? fs.readdirSync(dir) : [];
+    const r2DirPrefix = `pdfs/${unitId}/`;
+    const matchesSub = (token) =>
+      localFiles.some((f) => f.includes(token)) ||
+      (r2PdfKeysSet
+        ? Array.from(r2PdfKeysSet).some((k) => k.startsWith(r2DirPrefix) && k.includes(token))
+        : false);
+    if (matchesSub('storybook')) pills.push('Storybook');
+    if (matchesSub('carpet_slides')) pills.push('Slides');
+    if (matchesSub('floorbook')) pills.push('Floorbook');
+    if (matchesSub('quick_card')) pills.push('Teacher Card');
     return pills.length ? pills.join(' · ') : 'Story Pack';
   }
 
@@ -109,25 +122,39 @@ function detectPackPills(unitId, ksGroup, catalogEntry, cachedRootFiles) {
 
   const hasTb =
     rootFiles.some((f) => f.startsWith(`${unitId}_textbook`) && f.endsWith('.pdf')) ||
+    hasR2Prefix(`pdfs/${unitId}_textbook`) ||
     catalogUrls.some((u) => /textbook/i.test(u));
   const hasWb =
     rootFiles.some((f) => f.startsWith(`${unitId}_pupil_workbook`) && f.endsWith('.pdf')) ||
+    hasR2Prefix(`pdfs/${unitId}_pupil_workbook`) ||
+    hasR2File(`pdfs/${unitId}/${unitId}_lesson_01_workbook.pdf`) ||
     unitFiles.includes(`${unitId}_lesson_01_workbook.pdf`) ||
     catalogUrls.some((u) => /workbook/i.test(u));
   const hasMs =
     rootFiles.some((f) => f.startsWith(`${unitId}`) && f.includes('markscheme') && f.endsWith('.pdf')) ||
+    (r2PdfKeysSet
+      ? Array.from(r2PdfKeysSet).some((k) => k.startsWith(`pdfs/${unitId}`) && k.includes('markscheme'))
+      : false) ||
     catalogUrls.some((u) => /markscheme|answer_key/i.test(u));
   const hasRet =
     rootFiles.some((f) => f.startsWith(`${unitId}_retrieval_companion`) && f.endsWith('.pdf')) ||
+    hasR2Prefix(`pdfs/${unitId}_retrieval_companion`) ||
     catalogUrls.some((u) => /retrieval_companion|Master_Knowledge_Retrieval/i.test(u));
+  const hasTrio =
+    rootFiles.some((f) => f.startsWith(`${unitId}_1min_revision_`) && f.endsWith('.pdf')) ||
+    hasR2File(`pdfs/${unitId}_1min_revision_pack.pdf`) ||
+    hasR2File(`pdfs/${unitId}_1min_revision_cards.pdf`);
   const hasAqaHe =
     rootFiles.some((f) => f.startsWith('aqa_he_') && f.endsWith('.pdf')) ||
+    hasR2Prefix('pdfs/aqa_elizabethan_england/aqa_he_') ||
+    hasR2Prefix('pdfs/aqa_norman_england/aqa_he_') ||
     unitFiles.some((f) => f.startsWith('aqa_he_')) ||
     catalogUrls.some((u) => /aqa_he_/i.test(u));
   if (hasTb) pills.push('TB');
   if (hasWb) pills.push('WB');
   if (hasMs) pills.push('TC');
   if (hasRet) pills.push('QR');
+  if (hasTrio) pills.push('1-Min');
   if (hasAqaHe && (unitId === 'aqa_elizabethan_england' || unitId === 'aqa_norman_england')) {
     pills.push('2027–29 HE');
   }
@@ -146,6 +173,29 @@ function loadLiveInventory(seoRoutes, unitResourcesCatalog) {
   let totalBlocks = 0;
   let totalSources = 0;
   const cachedRootFiles = fs.existsSync(PDF_OUT_DIR) ? fs.readdirSync(PDF_OUT_DIR) : [];
+
+  // Read Cloudflare R2 sync manifests as authoritative live totals so R2-offloaded checkouts never print stale local counts
+  let r2PdfKeysSet = null;
+  let totalPdfs = 0;
+  const pdfManifestPath = path.join(ROOT, 'data', 'r2_pdfs_sync_manifest.json');
+  if (fs.existsSync(pdfManifestPath)) {
+    const pm = JSON.parse(fs.readFileSync(pdfManifestPath, 'utf8'));
+    const keys = Object.keys(pm.files || pm);
+    if (keys.length > 0) {
+      r2PdfKeysSet = new Set(keys);
+      totalPdfs = keys.length;
+    }
+  }
+  if (!totalPdfs) totalPdfs = countFilesByExt(PDF_OUT_DIR, '.pdf');
+
+  let totalAudio = 0;
+  const audioManifestPath = path.join(ROOT, 'data', 'r2_audio_sync_manifest.json');
+  if (fs.existsSync(audioManifestPath)) {
+    const am = JSON.parse(fs.readFileSync(audioManifestPath, 'utf8'));
+    const keys = Object.keys(am.files || am);
+    if (keys.length > 0) totalAudio = keys.length;
+  }
+  if (!totalAudio) totalAudio = countFilesByExt(path.join(ROOT, 'public', 'audio'), '.mp3');
 
   for (const route of seoRoutes) {
     const jsonPath = path.join(ROOT, 'data', `${route.unitId}.json`);
@@ -181,7 +231,7 @@ function loadLiveInventory(seoRoutes, unitResourcesCatalog) {
       board: cleanBoardLabel(route.examBoard),
       rawBoard: route.examBoard,
       lessons,
-      packs: detectPackPills(route.unitId, ksGroup, unitResourcesCatalog?.[route.unitId], cachedRootFiles),
+      packs: detectPackPills(route.unitId, ksGroup, unitResourcesCatalog?.[route.unitId], cachedRootFiles, r2PdfKeysSet),
     });
   }
 
@@ -200,8 +250,8 @@ function loadLiveInventory(seoRoutes, unitResourcesCatalog) {
     totalLessons,
     totalBlocks,
     totalSources,
-    totalPdfs: countFilesByExt(PDF_OUT_DIR, '.pdf'),
-    totalAudio: countFilesByExt(path.join(ROOT, 'public', 'audio'), '.mp3'),
+    totalPdfs,
+    totalAudio,
     registeredSources,
     verifiedAssets,
     dateStamp: new Date().toLocaleDateString('en-GB', {
@@ -637,6 +687,7 @@ function buildCatalogueHtml(inv, logoUri) {
         <strong>WB</strong> = Photocopiable Pupil Workbook &nbsp;&middot;&nbsp;
         <strong>TC</strong> = Page-Matched Teacher Copy &amp; Model Answers &nbsp;&middot;&nbsp;
         <strong>QR</strong> = Retrieval Quiz Companion &amp; Answer Key &nbsp;&middot;&nbsp;
+        <strong>1-Min</strong> = 1-Min Revision Trio (Pack + A5 Cards + Audio) &nbsp;&middot;&nbsp;
         <strong>2027–29 HE</strong> = Rotating AQA Historic Environment Site Packs (Armada, Hastings, Kenilworth, White Tower, Burghley, Castle Acre).
         Every digital lesson also pairs with British studio read-aloud audio, Calm Read, verified archival sources, and zero student logins.
       </p>
@@ -703,14 +754,22 @@ function buildCatalogueHtml(inv, logoUri) {
       'is-ocr',
     )}
 
-    <div class="card is-accent-amber" style="margin-top: 9px; padding: 7px 10px;">
-      <h3>AQA 2027&ndash;2029 Rotating Historic Environment Packs (All 6 Sites Pre-Built)</h3>
-      <p style="font-size: 7.25pt;">
-        <strong>2027:</strong> <em>The Spanish Armada (1588)</em> &amp; <em>Battle of Hastings (1066)</em> &nbsp;&middot;&nbsp;
-        <strong>2028:</strong> <em>Kenilworth Castle</em> &amp; <em>White Tower</em> &nbsp;&middot;&nbsp;
-        <strong>2029:</strong> <em>Burghley&rsquo;s Almshouses</em> &amp; <em>Castle Acre Priory</em>.
-        Each 8-page study &amp; exam pack includes colour site photos, all seven AQA criteria, a British Historian audio tour QR code, timed 16-mark Question 4 sheet, and Page 8 Level 4 mark scheme.
-      </p>
+    <div class="info-grid-2" style="margin-top: 8px;">
+      <div class="card is-accent-indigo" style="padding: 6px 9px;">
+        <h3 style="font-size: 7.9pt; margin-bottom: 2px;">15/15 Edexcel GCSE 1-Min Revision Trios (NEW)</h3>
+        <p style="font-size: 6.95pt; line-height: 1.32;">
+          <strong>251 lessons (2,259 1-to-1 card backs)</strong> across all 15 Edexcel 1HI0 options: zero-cookie <em>Hide &amp; Blurt</em> British studio audio player (<code>?recap=</code> QR deep-links), saddle-stitch Revision Packs, and 1-cut duplex A5 Revision Cards (monochrome test front + colour explained back).
+        </p>
+      </div>
+      <div class="card is-accent-amber" style="padding: 6px 9px;">
+        <h3 style="font-size: 7.9pt; margin-bottom: 2px;">AQA 2027&ndash;2029 Rotating Historic Environment Packs</h3>
+        <p style="font-size: 6.95pt; line-height: 1.32;">
+          <strong>2027:</strong> <em>Spanish Armada</em> &amp; <em>Hastings</em> &nbsp;&middot;&nbsp;
+          <strong>2028:</strong> <em>Kenilworth Castle</em> &amp; <em>White Tower</em> &nbsp;&middot;&nbsp;
+          <strong>2029:</strong> <em>Burghley&rsquo;s Almshouses</em> &amp; <em>Castle Acre Priory</em>.
+          Six 8-page packs with colour site photos, all seven AQA criteria, audio tour QR, timed 16-mark sheet &amp; Level 4 mark scheme.
+        </p>
+      </div>
     </div>
 
     <footer class="page-footer">
@@ -755,7 +814,7 @@ function buildCatalogueHtml(inv, logoUri) {
       </div>
       <div class="card is-accent-teal">
         <h3>Cultural Capital &amp; R&amp;D</h3>
-        <p><strong>The Library</strong> (173 read-aloud stories), <strong>Museum V2</strong> (192 Audio Close-Looks), <strong>The Gallery</strong> (64 Two-Voice artworks), <strong>Step Into</strong> (<em>Wartime London</em> &amp; <em>Ypres</em>), and <em>Catch the AI</em> claim checks.</p>
+        <p><strong>The Library</strong> (173 read-aloud stories), <strong>Museum V2</strong> (192 Audio Close-Looks), <strong>The Gallery</strong> (64 Two-Voice artworks), <strong>4 Step Into</strong> trips (<em>1666 London</em>, <em>Wartime London</em>, <em>Ypres</em> &amp; <em>Divided Berlin</em>), and <em>Catch the AI</em> claim checks.</p>
       </div>
     </div>
 
@@ -860,7 +919,7 @@ function buildDpoSummaryHtml(inv, logoUri) {
         <h3>Hosting, Infrastructure &amp; Third-Party Controls</h3>
         <ul style="font-size: 7.4pt;">
           <li><strong>Self-hosted assets:</strong> Web fonts, Font Awesome icons, JS/CSS, audio tracks, and PDFs served solely via HistoryStep / Cloudflare (<code>media.historystep.co.uk</code>).</li>
-          <li><strong>Zero external ping trackers:</strong> No Google Fonts CDN, no Google Analytics/Meta Pixel, no YouTube thumbnail pings (local posters + click-to-load <code>youtube-nocookie.com</code> only).</li>
+          <li><strong>Zero external ping trackers:</strong> No Google Fonts CDN, no Google Analytics/Meta Pixel, no YouTube thumbnail pings (local posters + click-to-load <code>youtube-nocookie.com</code> only). Optional map modals load OSM/ArcGIS tiles solely on explicit click.</li>
           <li><strong>Automated pre-release checks:</strong> Verified continuously against privacy, third-party ping, and security gates before publishing.</li>
         </ul>
       </div>
@@ -914,7 +973,7 @@ function buildDpoSummaryHtml(inv, logoUri) {
         <h3>Strict Primary / Secondary Safeguarding Fence</h3>
         <ul style="font-size: 7.4pt;">
           <li><strong>Hard separation:</strong> KS1 (${inv.rows.filter((r) => r.ksGroup === 'ks1').length} units) and KS2 (${inv.rows.filter((r) => r.ksGroup === 'ks2').length} units) sessions filter out KS3/GCSE conflict, atrocity, and exam items (e.g. <em>Shoah</em>, <em>Weimar</em>, <em>Middle East</em>) across Global Search, Arcade, The Library, and <em>Step Into</em>.</li>
-          <li><strong>Age-calibrated tone &amp; UX:</strong> Dedicated Primary labels (<em>Easy Read</em>, <em>Page Tint</em>, <em>Story Timeline</em>), <em>Wartime London</em> only for Primary field trips, and U-rated curated educational video references.</li>
+          <li><strong>Age-calibrated tone &amp; UX:</strong> Dedicated Primary labels (<em>Easy Read</em>, <em>Page Tint</em>, <em>Story Timeline</em>), <em>Step Into: 1666 London</em> (KS1) &amp; <em>Wartime London</em> (KS2) field trips, and U-rated curated educational video references.</li>
           <li><strong>BBFC guidance:</strong> KS2 (U / educational); KS3 (U/PG/12A); GCSE (strictly zero 18-rated material).</li>
         </ul>
       </div>
@@ -1001,7 +1060,7 @@ function buildHodBriefHtml(inv, logoUri) {
     <div class="info-grid-2" style="margin-bottom: 10px; gap: 9px;">
       <div class="card is-accent-navy">
         <h3>1. Cuts Sunday-Night Prep &amp; Marking Load</h3>
-        <p>Every unit pairs <strong>four coordinated print packs</strong>: narrative Reading Textbooks, crisp monochrome Pupil Workbooks with real handwriting space, QR-linked Retrieval Quiz Packs, and unseen GCSE/IGCSE mocks with mark schemes &amp; Grade 9 WAGOLLs.</p>
+        <p>Every unit pairs <strong>four coordinated print packs</strong>: narrative Reading Textbooks, crisp monochrome Pupil Workbooks with handwriting space, QR-linked Retrieval Quiz Packs, and unseen GCSE/IGCSE mocks &mdash; plus <strong>15/15 Edexcel 1-Min Revision Trios</strong> (251 cards, duplex A5 decks &amp; Hide &amp; Blurt audio player).</p>
       </div>
       <div class="card is-accent-indigo">
         <h3>2. Protects ECTs, Cover &amp; Non-Specialists</h3>
@@ -1013,7 +1072,7 @@ function buildHodBriefHtml(inv, logoUri) {
       </div>
       <div class="card is-accent-amber">
         <h3>4. Auditable Academic Rigour &amp; Cultural Capital</h3>
-        <p><strong>0% AI-generated historical imagery</strong> &mdash; every plate is museum/archive-sourced and logged in the Master Rights Register. Enriched by <strong>The Library</strong> (173 read-aloud stories), <strong>Museum V2</strong> (192 Audio Close-Looks), <strong>The Gallery</strong> (64 Two-Voice artworks), <strong>Step Into</strong> field trips, and <em>Catch the AI</em> claim audits.</p>
+        <p><strong>0% AI-generated historical imagery</strong> &mdash; every plate is museum/archive-sourced and logged in the Master Rights Register. Enriched by <strong>The Library</strong> (173 read-aloud stories), <strong>Museum V2</strong> (192 Audio Close-Looks), <strong>The Gallery</strong> (64 Two-Voice artworks), <strong>4 Step Into</strong> trips (<em>1666 London</em>, <em>Wartime London</em>, <em>Ypres</em> &amp; <em>Divided Berlin</em>), and <em>Catch the AI</em> claim audits.</p>
       </div>
     </div>
 

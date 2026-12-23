@@ -1,7 +1,7 @@
 /**
  * HistoryStep Multi-Audience Role-Switcher Hub (/schools/)
  * Calm 5-band anti-bloat showcase:
- *   Band 1: Split above-the-fold hero + playable 1:05 flagship walkthrough (existing media untouched)
+ *   Band 1: Split above-the-fold hero + playable 1:39 flagship walkthrough (existing media untouched)
  *   Band 2: URL-synced Role Switcher (?for=secondary|primary|teacher|international|home-ed)
  *   Band 3: 3-tab micro-demo videos (preload="none") + 6 live feature proofs + white-label cover preview
  *   Band 4: Forwardable SLT, Ofsted & Privacy Approval Pack (real live links only)
@@ -15,17 +15,20 @@ import { resolvePdfUrl, resolveVideoUrl } from './engine/assets.js';
 
 const VERIFIED_STATS = {
   lessons: 772,
-  pdfs: 1544,
-  audioTracks: 36547,
+  pdfs: 2464,
+  audioTracks: 39247,
   sourceTours: 2410,
   museumCloseLooks: 192,
   libraryStories: 173,
   plateTabs: 156,
-  registeredSources: 7655,
+  registeredSources: 9401,
   verifiedAssets: 4667,
   keyPeopleUnits: 65,
-  stepIntoTrips: 2,
+  stepIntoTrips: 4,
   galleryArtworks: 64,
+  trioUnits: 15,
+  trioCards: 251,
+  trioBacks: 2259,
 };
 
 const ROLE_ALIASES = {
@@ -36,6 +39,10 @@ const ROLE_ALIASES = {
   mats: 'secondary',
   ks3: 'secondary',
   gcse: 'secondary',
+  revision: 'secondary',
+  recap: 'secondary',
+  trio: 'secondary',
+  shorts: 'secondary',
   primary: 'primary',
   ks1: 'primary',
   ks2: 'primary',
@@ -316,6 +323,24 @@ function wireShowcaseInteractions(root, { roleDemoDefaults, pilotMetaByRole }) {
       }
     });
   });
+
+  // 1b. Deep-link scroll for #schools-revision-trio or ?for=revision|recap|trio|shorts
+  try {
+    const forParam = (new URLSearchParams(window.location.search).get('for') || '').trim().toLowerCase();
+    const wantsTrio =
+      window.location.hash === '#schools-revision-trio' ||
+      ['revision', 'recap', 'trio', 'shorts'].includes(forParam);
+    if (wantsTrio) {
+      const trioEl = root.querySelector('#schools-revision-trio');
+      if (trioEl) {
+        setTimeout(() => {
+          trioEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }, 80);
+      }
+    }
+  } catch {
+    // ignore
+  }
 
   // 2. Flagship 1:39 tour play overlay & chapter seek controls
   const tourVideo = root.querySelector('#schools-tour-video');
@@ -673,6 +698,8 @@ export function renderSchoolsShowcase(options = {}) {
   const ks2EgyptTextbookPdf = resolvePdfUrl('/pdfs/ks2_ancient_egypt_textbook.pdf');
   const interwarSheetPdf = resolvePdfUrl('/pdfs/interwar_ww2/interwar_ww2_lesson_01_workbook.pdf');
   const weimarSheetPdf = resolvePdfUrl('/pdfs/weimar_nazi_germany/weimar_nazi_germany_lesson_01_workbook.pdf');
+  const weimarTrioPackPdf = resolvePdfUrl('/pdfs/weimar_nazi_germany_1min_revision_pack.pdf');
+  const weimarTrioCardsPdf = resolvePdfUrl('/pdfs/weimar_nazi_germany_1min_revision_cards.pdf');
   const aqaArmada2027PackPdf = resolvePdfUrl('/pdfs/aqa_elizabethan_england/aqa_he_elizabeth_2027_spanish_armada_pack.pdf');
   const cie20cTextbookPdf = resolvePdfUrl('/pdfs/cie_20c_core_textbook.pdf');
   const igcseEdexcelGermanyPdf = resolvePdfUrl('/pdfs/igcse_edexcel_germany_textbook.pdf');
@@ -707,12 +734,15 @@ export function renderSchoolsShowcase(options = {}) {
       guideKey: 'edexcel',
       guideLabel: 'Read Teacher Guide',
       extras: [
+        { label: 'Weimar 1-Min Pack PDF', href: weimarTrioPackPdf, external: true },
+        { label: 'Weimar A5 Cards PDF', href: weimarTrioCardsPdf, external: true },
+        { label: 'Live Hide & Blurt Player', href: '/weimar-nazi-germany/?recap=lesson_1_1' },
         { label: 'KS3 Interwar PDF', href: interwarSheetPdf, external: true },
         { label: 'AQA 2027 Armada Pack', href: aqaArmada2027PackPdf, external: true },
         { label: 'Read AQA Site Guide', guideKey: 'aqa-ocr' },
       ],
       points: [
-        { icon: 'fa-layer-group', title: '4-Tier Print & Digital', body: `${VERIFIED_STATS.pdfs.toLocaleString()} compiled PDFs: Textbooks, Workbooks, QR Retrieval Packs, and unseen mocks with Grade 9 models.` },
+        { icon: 'fa-layer-group', title: '4-Tier Print & Digital', body: `${VERIFIED_STATS.pdfs.toLocaleString()} compiled PDFs: Textbooks, Workbooks, QR Retrieval Packs, ${VERIFIED_STATS.trioUnits}/${VERIFIED_STATS.trioUnits} Edexcel 1-Min Revision Trios, and unseen mocks with Grade 9 models.` },
         { icon: 'fa-chalkboard-user', title: 'ECT & Cover Safety', body: 'Every lesson pairs a subject primer, 50-minute plan, misconceptions, and page-matched Teacher Copy.' },
         { icon: 'fa-palette', title: 'White-Label Covers', body: 'Put your school or trust name on booklet covers and match your exact KS3 grading scale.' },
         { icon: 'fa-landmark', title: '0% AI Historical Art', body: `Rotating AQA 2027–2029 site packs and ${VERIFIED_STATS.registeredSources.toLocaleString()} registered source entries in the Rights Register.` },
@@ -785,7 +815,7 @@ export function renderSchoolsShowcase(options = {}) {
         { icon: 'fa-fire-flame-curved', title: '6 KS1 Units + 12 KS2 Units', body: 'Complete story-first Year 1–2 curriculum (Living Memory, Local Postboxes, Castles, Great Fire, Nurses & Flight) plus 12 KS2 units.' },
         { icon: 'fa-book-open', title: 'Illustrated Books + Audio', body: 'KS1 storybooks, carpet slides & floorbooks plus 16-page KS2 books paired with warm British studio narration.' },
         { icon: 'fa-lightbulb', title: 'Non-Specialist Support', body: 'Clear subject primers, ready-to-teach lesson steps, quick checks, and common mix-ups.' },
-        { icon: 'fa-shield-halved', title: 'Primary Safeguarding Fence', body: `Strict separation from Secondary topics, paired with age-safe stories in The Library.` },
+        { icon: 'fa-shield-halved', title: 'Primary Safeguarding Fence', body: `Strict separation from Secondary topics, with Step Into: 1666 London (KS1) & Wartime London (KS2) plus age-safe stories in The Library.` },
       ],
       ctaLabel: 'Email About a Primary Pilot',
       mailto: 'mailto:contact@historystep.co.uk?subject=HistoryStep%20Primary%20KS1-KS2%20Pilot%20Enquiry',
@@ -811,6 +841,8 @@ export function renderSchoolsShowcase(options = {}) {
       guideKey: 'ks3',
       guideLabel: 'Read ECT Teacher Guide',
       extras: [
+        { label: 'Try 1-Min Hide & Blurt', href: '/weimar-nazi-germany/?recap=lesson_1_1' },
+        { label: 'Weimar A5 Cards PDF', href: weimarTrioCardsPdf, external: true },
         { label: 'Try Weimar L1 PDF', href: weimarSheetPdf, external: true },
         { label: 'Explore Catch the AI Lab', href: '/research-labs/evidence-audit/' },
       ],
@@ -818,7 +850,7 @@ export function renderSchoolsShowcase(options = {}) {
         { icon: 'fa-tablet-screen-button', title: '1-Tap iPad Teacher Mode', body: 'Zero-login lesson sharing plus Whiteboard Spotlight and teacher controls right from a portrait iPad.' },
         { icon: 'fa-print', title: 'Sheet + Worked Teacher Copy', body: 'Print a crisp black-and-white double-page spread and follow the page-matched answer copy live.' },
         { icon: 'fa-universal-access', title: 'SEND & Laptop Coach Lens', body: 'Calm Read, Easy Read, gentle page tints, and local-only writing feedback with instant document export.' },
-        { icon: 'fa-wand-magic-sparkles', title: 'Built-In Class Hooks', body: `Two-Voice Gallery tours (${VERIFIED_STATS.galleryArtworks}), Catch the AI claim checks, Compare Two cards, and map-to-photo plates.` },
+        { icon: 'fa-wand-magic-sparkles', title: 'Built-In Class Hooks', body: `1-Min Revision Trios (${VERIFIED_STATS.trioCards} Hide & Blurt audio cards + A5 duplex decks), Two-Voice Gallery tours (${VERIFIED_STATS.galleryArtworks}), Catch the AI, and map-to-photo plates.` },
       ],
       ctaLabel: 'Forward to Your HoD (1-Page PDF)',
       ctaHref: hodBriefPdf,
@@ -949,7 +981,7 @@ export function renderSchoolsShowcase(options = {}) {
       title: 'Step Into',
       count: `${VERIFIED_STATS.stepIntoTrips} field trips`,
       icon: 'fa-street-view',
-      desc: 'Narrated Wartime London & Ypres journeys with then-and-now views.',
+      desc: 'Narrated 1666 London, Wartime London, Ypres & Divided Berlin journeys with then-and-now views.',
       href: '/',
       onclick: "if(window.switchView){event.preventDefault();window.switchView('step-into');}",
     },
@@ -983,7 +1015,7 @@ export function renderSchoolsShowcase(options = {}) {
 
   container.innerHTML = `
     <article class="schools-showcase-wrap" aria-labelledby="schools-hero-heading">
-      <!-- BAND 1: Split Above-the-Fold Hero + Playable 1:05 Tour -->
+      <!-- BAND 1: Split Above-the-Fold Hero + Playable 1:39 Tour -->
       <section class="schools-hero">
         <span id="schools-tour" class="schools-anchor-alias" aria-hidden="true"></span>
         <div class="schools-hero-grid">
@@ -1001,7 +1033,7 @@ export function renderSchoolsShowcase(options = {}) {
             <div class="schools-hero-actions">
               <a href="#schools-tour" class="schools-btn schools-btn-primary">
                 <i class="fa-solid fa-circle-play" aria-hidden="true"></i>
-                <span>Watch 1:40 Tour</span>
+                <span>Watch 1:39 Tour</span>
               </a>
               <a
                 href="/"
@@ -1042,7 +1074,7 @@ export function renderSchoolsShowcase(options = {}) {
                 width="1280"
                 height="720"
                 poster="/images/schools_showcase/poster_schools_tour_v2.webp?v=75"
-                aria-label="1 minute 40 second HistoryStep walkthrough for educators and school leaders"
+                aria-label="1 minute 39 second HistoryStep walkthrough for educators and school leaders"
               >
                 <source src="${escapeHtml(tourVideoUrl)}" type="video/mp4" />
                 <track kind="captions" src="/captions/schools_showcase/historystep_schools_tour_v2.vtt?v=75" srclang="en-GB" label="English (UK)" default />
@@ -1051,7 +1083,7 @@ export function renderSchoolsShowcase(options = {}) {
                 type="button"
                 id="schools-tour-play-overlay"
                 class="schools-video-play-overlay"
-                aria-label="Play 1 minute 40 second educator walkthrough video"
+                aria-label="Play 1 minute 39 second educator walkthrough video"
               >
                 <span class="schools-video-play-circle" aria-hidden="true">
                   <i class="fa-solid fa-play"></i>
@@ -1265,8 +1297,37 @@ export function renderSchoolsShowcase(options = {}) {
               Beyond worksheets &mdash; live tools &amp; cultural capital
             </h2>
             <p class="schools-section-lead">
-              Short previews alongside direct links to ${VERIFIED_STATS.libraryStories} read-aloud stories, ${VERIFIED_STATS.museumCloseLooks} museum close-looks, Step Into field trips, and Catch the AI.
+              Short previews alongside direct links to ${VERIFIED_STATS.libraryStories} read-aloud stories, ${VERIFIED_STATS.museumCloseLooks} museum close-looks, ${VERIFIED_STATS.stepIntoTrips} Step Into field trips, and Catch the AI.
             </p>
+          </div>
+        </div>
+
+        <div id="schools-revision-trio" class="schools-trio-spotlight" aria-labelledby="schools-trio-heading">
+          <div class="schools-trio-copy">
+            <span class="schools-trio-badge">
+              <i class="fa-solid fa-bolt" aria-hidden="true"></i>
+              <span>NEW &middot; ${VERIFIED_STATS.trioUnits}/${VERIFIED_STATS.trioUnits} Edexcel GCSE (1HI0)</span>
+            </span>
+            <h3 id="schools-trio-heading" class="schools-trio-title">
+              1-Min Revision Trios &mdash; ${VERIFIED_STATS.trioCards} lessons, ${VERIFIED_STATS.trioBacks.toLocaleString()} 1-to-1 card backs
+            </h3>
+            <p class="schools-trio-desc">
+              Built for Year 11 form time, projector starters, and phone revision: zero-cookie Hide &amp; Blurt British studio audio player, saddle-stitch Revision Packs, and 1-cut duplex A5 Revision Cards.
+            </p>
+          </div>
+          <div class="schools-trio-actions">
+            <a href="/weimar-nazi-germany/?recap=lesson_1_1" class="schools-btn schools-btn-primary">
+              <i class="fa-solid fa-headphones" aria-hidden="true"></i>
+              <span>Try Hide &amp; Blurt Player</span>
+            </a>
+            <a href="${escapeHtml(weimarTrioPackPdf)}" target="_blank" rel="noopener" class="schools-btn schools-btn-light">
+              <i class="fa-solid fa-file-pdf" aria-hidden="true"></i>
+              <span>Sample Pack PDF</span>
+            </a>
+            <a href="${escapeHtml(weimarTrioCardsPdf)}" target="_blank" rel="noopener" class="schools-btn schools-btn-light">
+              <i class="fa-solid fa-clone" aria-hidden="true"></i>
+              <span>Sample A5 Cards PDF</span>
+            </a>
           </div>
         </div>
 
