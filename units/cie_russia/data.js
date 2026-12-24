@@ -1,5 +1,4 @@
-// Auto-generated unit module for cie_russia (Cambridge IGCSE 0470/0977 Depth Study)
-export default {
+window.unitData = {
   "id": "cie_russia",
   "title": "Russia, 1905–41",
   "subtitle": "Cambridge IGCSE History (0470/0977) • Depth Study C (2027–2029)",
@@ -4427,7 +4426,20 @@ export default {
           "desc": "The unelected Provisional Government had responsibility without full control, while Soviet Order No. 1 handed military obedience to elected councils.",
           "connective": "Worse still, ministers made two fatal choices on war and land.",
           "prose_hash": "ca923f5d06",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> After Nicholas II abdicated, two rival bodies shared authority in Petrograd—a clumsy arrangement called <strong>Dual Power</strong>. Former Duma politicians formed the temporary <strong>Provisional Government</strong> to prepare elections for a Constituent Assembly. Yet it was unelected and quickly granted free speech and freed political prisoners, helping its own critics organise.</p>\n<p><span class=\"para-ref\">[1.2]</span> Meanwhile, the elected <strong>Petrograd Soviet</strong> represented factory workers and soldiers, controlling railways, post offices, and key supplies. Its famous <strong>Order No. 1</strong> ordered troops to obey the Provisional Government only when orders matched Soviet decisions—stripping ministers of real command over the army.</p>"
+          "content": "<p><span class=\"para-ref\">[1.1]</span> After Nicholas II abdicated, two rival bodies shared authority in Petrograd—a clumsy arrangement called <strong>Dual Power</strong>. Former Duma politicians formed the temporary <strong>Provisional Government</strong> to prepare elections for a Constituent Assembly. Yet it was unelected and quickly granted free speech and freed political prisoners, helping its own critics organise.</p>\n<p><span class=\"para-ref\">[1.2]</span> Meanwhile, the elected <strong>Petrograd Soviet</strong> represented factory workers and soldiers, controlling railways, post offices, and key supplies. Its famous <strong>Order No. 1</strong> ordered troops to obey the Provisional Government only when orders matched Soviet decisions—stripping ministers of real command over the army.</p>",
+          "plate_tabs": [
+            {
+              "label": "Soviet Hall",
+              "image": "/images/russia_soviet_union/l02_b2_petrograd_soviet_meeting.jpg",
+              "caption": "Session of the Petrograd Soviet, 1917—rival authority under Dual Power crippled the Provisional Government (Public Domain).",
+              "alt": "Large hall packed with delegates attending a session of the Petrograd Soviet in 1917"
+            },
+            {
+              "label": "Land Decree",
+              "image": "/images/russia_soviet_union/l04_src_b_decree_peace_land.jpg",
+              "caption": "Izvestia front page printing the Decree on Land, 28 October 1917 (Old Style)."
+            }
+          ]
         },
         {
           "id": "cie_russia_l4_b2",
@@ -5765,7 +5777,20 @@ export default {
           "desc": "Trotsky’s MRC captured key communications overnight before storming the weakly defended Winter Palace on 7 November 1917.",
           "connective": "Now Lenin moved rapidly to win loyalty across a starving empire.",
           "prose_hash": "20427f72fd",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> Convinced the Provisional Government was weak, Lenin urged an immediate coup, while <strong>Leon Trotsky</strong> planned every detail as head of the <strong>Military Revolutionary Committee (MRC)</strong>. On the night of 6–7 November 1917 (24–25 October Old Style), disciplined Red Guards quietly seized Petrograd’s bridges, railway stations, telephone exchanges, and State Bank.</p>\n<p><span class=\"para-ref\">[1.2]</span> Next evening, the cruiser <em>Aurora</em> fired a blank shot and Red Guards stormed the Winter Palace, defended mostly by cadets and a women’s battalion. Kerensky had already fled in a borrowed car. With only a handful of casualties, the Bolsheviks announced at the Soviet Congress that they had seized power.</p>"
+          "content": "<p><span class=\"para-ref\">[1.1]</span> Convinced the Provisional Government was weak, Lenin urged an immediate coup, while <strong>Leon Trotsky</strong> planned every detail as head of the <strong>Military Revolutionary Committee (MRC)</strong>. On the night of 6–7 November 1917 (24–25 October Old Style), disciplined Red Guards quietly seized Petrograd’s bridges, railway stations, telephone exchanges, and State Bank.</p>\n<p><span class=\"para-ref\">[1.2]</span> Next evening, the cruiser <em>Aurora</em> fired a blank shot and Red Guards stormed the Winter Palace, defended mostly by cadets and a women’s battalion. Kerensky had already fled in a borrowed car. With only a handful of casualties, the Bolsheviks announced at the Soviet Congress that they had seized power.</p>",
+          "plate_tabs": [
+            {
+              "label": "Winter Palace",
+              "image": "/images/russia_soviet_union/l04_b3_winter_palace_aftermath.jpg",
+              "caption": "Defenders of the Winter Palace, November 1917—almost no forces remained loyal enough to protect the Provisional Government (Public Domain).",
+              "alt": "Soldiers of the Women’s Battalion stationed outside the Winter Palace in November 1917"
+            },
+            {
+              "label": "Pravda 1917",
+              "image": "/images/russia_soviet_union/l03_src_a_pravda_1917.jpg",
+              "caption": "Revolutionary November 1917 front pages of Rabochii Put and Pravda."
+            }
+          ]
         },
         {
           "id": "cie_russia_l5_b2",
@@ -8428,7 +8453,20 @@ export default {
           "desc": "Rivals kept Lenin’s Testament secret to shield themselves, while Stalin posed as chief mourner at Lenin’s funeral as Trotsky missed it.",
           "connective": "Even more powerful than appearances was Stalin’s quiet desk job.",
           "prose_hash": "65e261e8df",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> Before his death in January 1924, Lenin wrote a private letter—<strong>Lenin’s Testament</strong>—warning that Stalin had gathered dangerous power and urging comrades to remove him as General Secretary. Yet because the letter also criticised Trotsky, Zinoviev, Kamenev, and Bukharin, rival leaders agreed not to publish it, sparing Stalin’s career.</p>\n<p><span class=\"para-ref\">[1.2]</span> Stalin swiftly posed as Lenin’s closest disciple. Acting as chief mourner at <strong>Lenin’s funeral</strong>, he swore a solemn oath to guard Lenin’s teachings. Meanwhile, Trotsky missed the ceremony—reportedly because Stalin misled him about the date—making the Red Army hero look arrogant and disrespectful.</p>"
+          "content": "<p><span class=\"para-ref\">[1.1]</span> Before his death in January 1924, Lenin wrote a private letter—<strong>Lenin’s Testament</strong>—warning that Stalin had gathered dangerous power and urging comrades to remove him as General Secretary. Yet because the letter also criticised Trotsky, Zinoviev, Kamenev, and Bukharin, rival leaders agreed not to publish it, sparing Stalin’s career.</p>\n<p><span class=\"para-ref\">[1.2]</span> Stalin swiftly posed as Lenin’s closest disciple. Acting as chief mourner at <strong>Lenin’s funeral</strong>, he swore a solemn oath to guard Lenin’s teachings. Meanwhile, Trotsky missed the ceremony—reportedly because Stalin misled him about the date—making the Red Army hero look arrogant and disrespectful.</p>",
+          "plate_tabs": [
+            {
+              "label": "Lenin Portrait",
+              "image": "/images/russia_soviet_union/ki_lenin.jpg",
+              "caption": "Vladimir Lenin in 1920—his secret Testament warned comrades against Stalin’s growing power (Public Domain).",
+              "alt": "Portrait photograph of Bolshevik founder Vladimir Lenin in 1920"
+            },
+            {
+              "label": "1920 Poster",
+              "image": "/images/russia_soviet_union/l06_src_a_bolshevik_poster_vrangel.jpg",
+              "caption": "Dmitry Moor’s June 1920 Red Army recruitment poster, “Have You Signed Up as a Volunteer?”"
+            }
+          ]
         },
         {
           "id": "cie_russia_l7_b2",
@@ -9765,7 +9803,20 @@ export default {
           "desc": "Kirov’s December 1934 assassination handed Stalin the excuse to blame imaginary plots and launch sweeping Great Purges.",
           "connective": "Next, Stalin put Lenin’s oldest comrades on trial before the world.",
           "prose_hash": "1a609acba1",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> By 1934, Stalin’s harsh policies had bred quiet resentment even inside the Communist Party. At the Seventeenth Party Congress, popular Leningrad leader <strong>Sergei Kirov</strong> reportedly received more approval votes than Stalin. On 1 December 1934, a lone gunman shot Kirov dead outside his office.</p>\n<p><span class=\"para-ref\">[1.2]</span> Historians still debate whether Stalin ordered Kirov’s death, yet he exploited it instantly. Blaming a vast “Trotskyite conspiracy”, Stalin passed emergency laws enabling swift arrests, secret trials, and immediate executions without appeal—turning party paranoia into the sweeping <strong>Great Purges</strong>.</p>"
+          "content": "<p><span class=\"para-ref\">[1.1]</span> By 1934, Stalin’s harsh policies had bred quiet resentment even inside the Communist Party. At the Seventeenth Party Congress, popular Leningrad leader <strong>Sergei Kirov</strong> reportedly received more approval votes than Stalin. On 1 December 1934, a lone gunman shot Kirov dead outside his office.</p>\n<p><span class=\"para-ref\">[1.2]</span> Historians still debate whether Stalin ordered Kirov’s death, yet he exploited it instantly. Blaming a vast “Trotskyite conspiracy”, Stalin passed emergency laws enabling swift arrests, secret trials, and immediate executions without appeal—turning party paranoia into the sweeping <strong>Great Purges</strong>.</p>",
+          "plate_tabs": [
+            {
+              "label": "Kirov Portrait",
+              "image": "/images/russia_soviet_union/ki_kirov.jpg",
+              "caption": "Sergei Kirov and Joseph Stalin in 1934—Kirov’s murder months later gave Stalin the pretext to launch mass terror (Public Domain).",
+              "alt": "Photograph of Leningrad party leader Sergei Kirov walking beside Joseph Stalin in 1934"
+            },
+            {
+              "label": "Godless Print",
+              "image": "/images/russia_soviet_union/l11_src_a_bezbozhnik_poster.jpg",
+              "caption": "Dmitry Moor’s anti-religious poster attacking churches during Stalin’s cultural war."
+            }
+          ]
         },
         {
           "id": "cie_russia_l8_b2",
@@ -13769,7 +13820,20 @@ export default {
           "desc": "Gosplan drove three Five-Year Plans multiplying coal, steel, oil, and electricity before shifting sharply to tanks and defence after 1938.",
           "connective": "Across steppes and rivers, monumental showpiece sites rose at breakneck speed.",
           "prose_hash": "05c4215eb7",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> Stalin warned that unless the USSR modernised in ten years, hostile capitalist nations would crush it. Central planners at <strong>Gosplan</strong> set staggering five-year targets for every mine, railway, and factory—focusing first on <strong>heavy industry</strong> rather than consumer luxuries like shoes or coats.</p>\n<p><span class=\"para-ref\">[1.2]</span> The <strong>First Five-Year Plan</strong> (1928–32) focused on coal, iron, steel, oil, and electricity. The <strong>Second Five-Year Plan</strong> (1933–37) expanded railways, tractors, and chemicals while promising slightly more everyday goods. The <strong>Third Five-Year Plan</strong> (1938–41) switched urgently toward tanks, aircraft, and weapons before Nazi Germany invaded in June 1941.</p>"
+          "content": "<p><span class=\"para-ref\">[1.1]</span> Stalin warned that unless the USSR modernised in ten years, hostile capitalist nations would crush it. Central planners at <strong>Gosplan</strong> set staggering five-year targets for every mine, railway, and factory—focusing first on <strong>heavy industry</strong> rather than consumer luxuries like shoes or coats.</p>\n<p><span class=\"para-ref\">[1.2]</span> The <strong>First Five-Year Plan</strong> (1928–32) focused on coal, iron, steel, oil, and electricity. The <strong>Second Five-Year Plan</strong> (1933–37) expanded railways, tractors, and chemicals while promising slightly more everyday goods. The <strong>Third Five-Year Plan</strong> (1938–41) switched urgently toward tanks, aircraft, and weapons before Nazi Germany invaded in June 1941.</p>",
+          "plate_tabs": [
+            {
+              "label": "Magnitogorsk",
+              "image": "/images/russia_soviet_union/l14_b1_magnitogorsk_furnaces.jpg",
+              "caption": "Official 1931 builder’s badge awarded at Magnitogorsk (“Magnet Mountain”) steelworks—symbol of First Five-Year Plan ambition (Public Domain).",
+              "alt": "Commemorative 1931 Soviet badge honouring builders of the giant Magnitostroi steelworks at Magnitogorsk"
+            },
+            {
+              "label": "Kolkhoz Poster",
+              "image": "/images/russia_soviet_union/l13_src_b_kolkhoz_poster_1930s.jpg",
+              "caption": "Early-1930s Soviet Ukrainian collectivisation poster."
+            }
+          ]
         },
         {
           "id": "cie_russia_l11_b2",
@@ -15106,7 +15170,20 @@ export default {
           "desc": "Workers endured crowded communal flats, rationing, and queues—yet shared pride in the glittering Moscow Metro and zero official unemployment.",
           "connective": "Keeping workers tied to machines required strict new police-style rules.",
           "prose_hash": "bc8cceaf52",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> Rapid industrialisation poured millions of newcomers into cities faster than flats could be built. Families crowded into cramped <strong>kommunalka</strong> communal apartments sharing one kitchen and toilet, or slept inside wooden barracks without running water. Bread, meat, and butter faced strict <strong>rationing</strong> until 1935, leaving long queues for scarce everyday goods.</p>\n<p><span class=\"para-ref\">[1.2]</span> Yet propaganda delivered breathtaking symbols of collective pride. Opening in 1935, the glittering marble <strong>Moscow Metro</strong> boasted chandeliers and mosaics hailed as “palaces for the people”. Free healthcare, cheap holidays, subsidised canteens, and rising employment made some workers feel proud despite tight hardships above ground.</p>"
+          "content": "<p><span class=\"para-ref\">[1.1]</span> Rapid industrialisation poured millions of newcomers into cities faster than flats could be built. Families crowded into cramped <strong>kommunalka</strong> communal apartments sharing one kitchen and toilet, or slept inside wooden barracks without running water. Bread, meat, and butter faced strict <strong>rationing</strong> until 1935, leaving long queues for scarce everyday goods.</p>\n<p><span class=\"para-ref\">[1.2]</span> Yet propaganda delivered breathtaking symbols of collective pride. Opening in 1935, the glittering marble <strong>Moscow Metro</strong> boasted chandeliers and mosaics hailed as “palaces for the people”. Free healthcare, cheap holidays, subsidised canteens, and rising employment made some workers feel proud despite tight hardships above ground.</p>",
+          "plate_tabs": [
+            {
+              "label": "Barracks",
+              "image": "/images/russia_soviet_union/l15_b1_urban_barracks_magnitogorsk.jpg",
+              "caption": "Moscow residents washing laundry in the river during the early 1930s—showing daily hardship behind rapid urban growth (Public Domain).",
+              "alt": "Moscow residents washing laundry in the Moskva River near housing in the early 1930s"
+            },
+            {
+              "label": "Likbez Poster",
+              "image": "/images/russia_soviet_union/l12_src_b_short_course_history.jpg",
+              "caption": "1927 Soviet “Down with Illiteracy!” campaign poster (Russian State Library)."
+            }
+          ]
         },
         {
           "id": "cie_russia_l12_b2",

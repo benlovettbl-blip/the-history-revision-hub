@@ -93,8 +93,8 @@ export const IGCSE_EDEXCEL_USA_CURATED = {
         badge: 'iGCSE USA',
         isGcse: true,
         unitId: 'igcse_edexcel_usa',
-        lessonIndex: 5,
-        title: 'USA 1918–41 · KT 2.3: Prohibition, Crime & Divided Society',
+        lessonIndex: 7,
+        title: 'USA 1918–41 · KT 3.2: Unemployment, Hoovervilles & the Dust Bowl',
       },
     ],
     connected: [

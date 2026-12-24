@@ -1,5 +1,4 @@
-// Auto-generated unit module for anglo_saxon_norman (Paper 2 Option B1: 1HI0/B1)
-export default {
+window.unitData = {
   "id": "anglo_saxon_norman",
   "title": "Anglo-Saxon & Norman England, c1060–88",
   "subtitle": "Pearson Edexcel GCSE (9–1) Paper 2 • British Depth Study Option B1 (1HI0/B1)",
@@ -1757,7 +1756,20 @@ export default {
           "isReversed": false,
           "image": "/images/anglo_saxon_norman/l02_b1_west_stow_hall.jpg",
           "image_alt": "Reconstructed high-gabled Anglo-Saxon timber lordly hall with steep thatched roof at West Stow in Suffolk",
-          "caption": "Reconstructed timber lordly hall at West Stow, illustrating the estate centres from which great Anglo-Saxon lords commanded loyal thegns (CC BY-SA 3.0)."
+          "caption": "Reconstructed timber lordly hall at West Stow, illustrating the estate centres from which great Anglo-Saxon lords commanded loyal thegns (CC BY-SA 3.0).",
+          "plate_tabs": [
+            {
+              "label": "West Stow Hall",
+              "image": "/images/anglo_saxon_norman/l02_b1_west_stow_hall.jpg",
+              "caption": "Reconstructed timber lordly hall at West Stow, illustrating the estate centres from which great Anglo-Saxon lords commanded loyal thegns (CC BY-SA 3.0).",
+              "alt": "Reconstructed high-gabled Anglo-Saxon timber lordly hall with steep thatched roof at West Stow in Suffolk"
+            },
+            {
+              "label": "Edward Penny",
+              "image": "/images/anglo_saxon_norman/l01_src_a_edward_silver_penny.jpg",
+              "caption": "Silver penny of Edward the Confessor, showing England’s tightly regulated pre-1066 coinage (Yorkshire Museum)."
+            }
+          ]
         },
         {
           "stage": 2,
@@ -4579,7 +4591,20 @@ export default {
           "isReversed": false,
           "image": "/images/anglo_saxon_norman/l04_b1_pevensey_castle_keep.jpg",
           "image_alt": "Massive Roman and Norman stone walls and bastion towers of Pevensey Castle in East Sussex",
-          "caption": "Roman Shore Fort and Norman keep walls at Pevensey Castle in Sussex, where William landed on 28 September 1066 and dug an immediate earthwork fortification (CC BY-SA 3.0)."
+          "caption": "Roman Shore Fort and Norman keep walls at Pevensey Castle in Sussex, where William landed on 28 September 1066 and dug an immediate earthwork fortification (CC BY-SA 3.0).",
+          "plate_tabs": [
+            {
+              "label": "Pevensey Keep",
+              "image": "/images/anglo_saxon_norman/l04_b1_pevensey_castle_keep.jpg",
+              "caption": "Roman Shore Fort and Norman keep walls at Pevensey Castle in Sussex, where William landed on 28 September 1066 and dug an immediate earthwork fortification (CC BY-SA 3.0).",
+              "alt": "Massive Roman and Norman stone walls and bastion towers of Pevensey Castle in East Sussex"
+            },
+            {
+              "label": "Nasal Helmet",
+              "image": "/images/anglo_saxon_norman/q09_norman_nasal_helmet_vienna.jpg",
+              "caption": "Eleventh-century conical riveted iron nasal helmet matching the silhouettes worn at Hastings."
+            }
+          ]
         },
         {
           "stage": 2,
@@ -11883,7 +11908,20 @@ export default {
           "isReversed": true,
           "image": "/images/anglo_saxon_norman/l09_b3_portchester_castle_keep.jpg",
           "image_alt": "Tall four-storey Norman stone castle keep and inner bailey curtain wall at Portchester Castle in Hampshire",
-          "caption": "Norman stone keep and inner bailey at Portchester Castle in Hampshire, garrisoned through rotational forty-day feudal castle-guard service owed by knights (CC BY-SA 2.0)."
+          "caption": "Norman stone keep and inner bailey at Portchester Castle in Hampshire, garrisoned through rotational forty-day feudal castle-guard service owed by knights (CC BY-SA 2.0).",
+          "plate_tabs": [
+            {
+              "label": "Portchester",
+              "image": "/images/anglo_saxon_norman/l09_b3_portchester_castle_keep.jpg",
+              "caption": "Norman stone keep and inner bailey at Portchester Castle in Hampshire, garrisoned through rotational forty-day feudal castle-guard service owed by knights (CC BY-SA 2.0).",
+              "alt": "Tall four-storey Norman stone castle keep and inner bailey curtain wall at Portchester Castle in Hampshire"
+            },
+            {
+              "label": "Lewis Warder",
+              "image": "/images/anglo_saxon_norman/q09_lewis_chessmen_knight_bm.jpg",
+              "caption": "Twelfth-century walrus-ivory Lewis Chessmen warder carrying conical helmet and kite shield (British Museum)."
+            }
+          ]
         },
         {
           "stage": 3,

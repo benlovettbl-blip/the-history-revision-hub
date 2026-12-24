@@ -470,7 +470,20 @@
           "desc": "Before his death in January 1924, Lenin wrote a private letter— Lenin’s Testament —warning that Stalin had gathered dangerous power and urging.",
           "connective": "Even more powerful than appearances was Stalin’s quiet desk job.",
           "prose_hash": "65e261e8df",
-          "content": "<p>[1.1] Suffering severe strokes from 1922, Bolshevik founder Vladimir Lenin died in January 1924 without naming a legal successor. Because the Communist Party tolerated zero rival parties or open elections, Lenin’s passing triggered a fierce private struggle inside the seven-member Politburo over Russia’s future direction.</p><p>[1.2] Before dying, Lenin dictated a secret letter—<strong>Lenin’s Testament</strong>—warning that <strong>Joseph Stalin</strong> had concentrated unlimited authority as General Secretary and urging comrades to remove him. Yet because the Testament also criticised Trotsky, Zinoviev, Kamenev, and Bukharin, embarrassed rivals voted in May 1924 to keep the letter hidden, sparing Stalin’s career at its weakest moment.</p>"
+          "content": "<p>[1.1] Suffering severe strokes from 1922, Bolshevik founder Vladimir Lenin died in January 1924 without naming a legal successor. Because the Communist Party tolerated zero rival parties or open elections, Lenin’s passing triggered a fierce private struggle inside the seven-member Politburo over Russia’s future direction.</p><p>[1.2] Before dying, Lenin dictated a secret letter—<strong>Lenin’s Testament</strong>—warning that <strong>Joseph Stalin</strong> had concentrated unlimited authority as General Secretary and urging comrades to remove him. Yet because the Testament also criticised Trotsky, Zinoviev, Kamenev, and Bukharin, embarrassed rivals voted in May 1924 to keep the letter hidden, sparing Stalin’s career at its weakest moment.</p>",
+          "plate_tabs": [
+            {
+              "label": "Lenin Portrait",
+              "image": "/images/russia_soviet_union/ki_lenin.jpg",
+              "caption": "Vladimir Lenin in 1920—his secret Testament warned comrades against Stalin’s growing power (Public Domain).",
+              "alt": "Portrait photograph of Bolshevik founder Vladimir Lenin in 1920"
+            },
+            {
+              "label": "Land Decree",
+              "image": "/images/russia_soviet_union/l04_src_b_decree_peace_land.jpg",
+              "caption": "Izvestia front page printing the Decree on Land, 28 October 1917 (Old Style)."
+            }
+          ]
         },
         {
           "id": "igcse_edexcel_ussr_l1_b2",
@@ -1822,7 +1835,20 @@
           "desc": "After suffering strokes from 1922, Vladimir Lenin died in January 1924 without a legal heir, sparking a fierce struggle for power .",
           "connective": "Pressure soon deepened further.",
           "prose_hash": "fbd4d586fc",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[9.1]</span> After suffering strokes from 1922, Vladimir Lenin died in January 1924 without a legal heir, sparking a fierce <strong>struggle for power</strong>. Earlier in his secret Political Testament, Lenin warned that Joseph Stalin held \"unlimited authority\" as Party <strong>General Secretary</strong>. He even advised comrades to remove Stalin for rudeness.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[9.2]</span> Yet Lenin’s Testament also criticised Trotsky’s overconfidence and recalled Kamenev and Zinoviev’s hesitation during October 1917. Every top Politburo leader felt embarrassed by Lenin’s verdicts. Therefore, Zinoviev and Kamenev persuaded the Central Committee in May 1924 to hide the letter—rescuing Stalin.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[9.1]</span> After suffering strokes from 1922, Vladimir Lenin died in January 1924 without a legal heir, sparking a fierce <strong>struggle for power</strong>. Earlier in his secret Political Testament, Lenin warned that Joseph Stalin held \"unlimited authority\" as Party <strong>General Secretary</strong>. He even advised comrades to remove Stalin for rudeness.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[9.2]</span> Yet Lenin’s Testament also criticised Trotsky’s overconfidence and recalled Kamenev and Zinoviev’s hesitation during October 1917. Every top Politburo leader felt embarrassed by Lenin’s verdicts. Therefore, Zinoviev and Kamenev persuaded the Central Committee in May 1924 to hide the letter—rescuing Stalin.</p>",
+          "plate_tabs": [
+            {
+              "label": "Lenin Portrait",
+              "image": "/images/russia_soviet_union/ki_lenin.jpg",
+              "caption": "Vladimir Lenin: his 1922–23 Political Testament warned comrades to remove Stalin as General Secretary (Public Domain).",
+              "alt": "Vladimir Lenin, Bolshevik leader whose incapacitating strokes and January 1924 death left an explosive Political Testament"
+            },
+            {
+              "label": "Pravda 1917",
+              "image": "/images/russia_soviet_union/l03_src_a_pravda_1917.jpg",
+              "caption": "Revolutionary November 1917 front pages of Rabochii Put and Pravda."
+            }
+          ]
         },
         {
           "id": "igcse_edexcel_ussr_l2_b2",
@@ -4527,7 +4553,20 @@
           "desc": "Stalin’s urgent motives for rapid industrialisation blended military survival with the failings of the NEP.",
           "connective": "Pressure soon deepened further.",
           "prose_hash": "8289cb7a7c",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[14.1]</span> Stalin’s urgent motives for rapid <strong>industrialisation</strong> blended military survival with the failings of the NEP. By 1928 Soviet iron and coal lagged far behind Britain, Germany and the USA. In 1931 Stalin warned: \"We are fifty or a hundred years behind advanced countries—catch up in ten years or they crush us.\"</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[14.2]</span> Economically, \"Socialism in One Country\" needed steel, tractors and tanks made at home without capitalist loans. Replacing slow NEP workshops with giant blast furnaces also expanded the Soviet working class. Rapid growth visibly proved socialist planning beat Western Great Depression unemployment.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[14.1]</span> Stalin’s urgent motives for rapid <strong>industrialisation</strong> blended military survival with the failings of the NEP. By 1928 Soviet iron and coal lagged far behind Britain, Germany and the USA. In 1931 Stalin warned: \"We are fifty or a hundred years behind advanced countries—catch up in ten years or they crush us.\"</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[14.2]</span> Economically, \"Socialism in One Country\" needed steel, tractors and tanks made at home without capitalist loans. Replacing slow NEP workshops with giant blast furnaces also expanded the Soviet working class. Rapid growth visibly proved socialist planning beat Western Great Depression unemployment.</p>",
+          "plate_tabs": [
+            {
+              "label": "Magnitogorsk",
+              "image": "/images/russia_soviet_union/l14_b1_magnitogorsk_furnaces.jpg",
+              "caption": "Magnitostroi shock-builder badge celebrating blast furnaces at Magnitogorsk—the giant new Urals steel city built from bare steppe (Public Domain).",
+              "alt": "Original 1930s Magnitostroi iron and steel plant builder badge displaying bright red blast furnaces built during Stalin’s First Five-Year Plan"
+            },
+            {
+              "label": "Kolkhoz Poster",
+              "image": "/images/russia_soviet_union/l13_src_b_kolkhoz_poster_1930s.jpg",
+              "caption": "Early-1930s Soviet Ukrainian collectivisation poster."
+            }
+          ]
         },
         {
           "id": "igcse_edexcel_ussr_l4_b2",
@@ -5864,7 +5903,20 @@
           "desc": "By 1934, Stalin’s harsh policies had bred quiet resentment even inside the Communist Party.",
           "connective": "Next, Stalin put Lenin’s oldest comrades on trial before the world.",
           "prose_hash": "1a609acba1",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> By 1934, Stalin’s harsh policies had bred quiet resentment even inside the Communist Party. At the Seventeenth Party Congress, popular Leningrad leader <strong>Sergei Kirov</strong> reportedly received more approval votes than Stalin. On 1 December 1934, a lone gunman shot Kirov dead outside his office.</p>\n<p><span class=\"para-ref\">[1.2]</span> Historians still debate whether Stalin ordered Kirov’s death, yet he exploited it instantly. Blaming a vast “Trotskyite conspiracy”, Stalin passed emergency laws enabling swift arrests, secret trials, and immediate executions without appeal—turning party paranoia into the sweeping <strong>Great Purges</strong>.</p>"
+          "content": "<p><span class=\"para-ref\">[1.1]</span> By 1934, Stalin’s harsh policies had bred quiet resentment even inside the Communist Party. At the Seventeenth Party Congress, popular Leningrad leader <strong>Sergei Kirov</strong> reportedly received more approval votes than Stalin. On 1 December 1934, a lone gunman shot Kirov dead outside his office.</p>\n<p><span class=\"para-ref\">[1.2]</span> Historians still debate whether Stalin ordered Kirov’s death, yet he exploited it instantly. Blaming a vast “Trotskyite conspiracy”, Stalin passed emergency laws enabling swift arrests, secret trials, and immediate executions without appeal—turning party paranoia into the sweeping <strong>Great Purges</strong>.</p>",
+          "plate_tabs": [
+            {
+              "label": "Kirov Portrait",
+              "image": "/images/russia_soviet_union/ki_kirov.jpg",
+              "caption": "Sergei Kirov and Joseph Stalin in 1934—Kirov’s murder months later gave Stalin the pretext to launch mass terror (Public Domain).",
+              "alt": "Photograph of Leningrad party leader Sergei Kirov walking beside Joseph Stalin in 1934"
+            },
+            {
+              "label": "Godless Print",
+              "image": "/images/russia_soviet_union/l11_src_a_bezbozhnik_poster.jpg",
+              "caption": "Dmitry Moor’s anti-religious poster attacking churches during Stalin’s cultural war."
+            }
+          ]
         },
         {
           "id": "igcse_edexcel_ussr_l5_b2",
@@ -8570,7 +8622,20 @@
           "desc": "Between 1926 and 1939, the USSR’s urban population doubled as twenty million peasants moved into expanding towns .",
           "connective": "Pressure soon deepened further.",
           "prose_hash": "8e05521115",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[15.1]</span> Between 1926 and 1939, the USSR’s urban population doubled as twenty million peasants moved into expanding <strong>towns</strong>. Yet Gosplan poured concrete into steel mills rather than flats. In Moscow and Leningrad, families squeezed into cramped <strong>kommunalki</strong>—sharing one stove, toilet and corridor between crowded single rooms.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[15.2]</span> In brand-new steel towns like Magnitogorsk, families endured freezing wooden tents and mud barracks without running water. Food rationing returned from 1929 to 1935. Working mothers spent hours queueing daily for coarse bread or a single pair of boots.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[15.1]</span> Between 1926 and 1939, the USSR’s urban population doubled as twenty million peasants moved into expanding <strong>towns</strong>. Yet Gosplan poured concrete into steel mills rather than flats. In Moscow and Leningrad, families squeezed into cramped <strong>kommunalki</strong>—sharing one stove, toilet and corridor between crowded single rooms.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[15.2]</span> In brand-new steel towns like Magnitogorsk, families endured freezing wooden tents and mud barracks without running water. Food rationing returned from 1929 to 1935. Working mothers spent hours queueing daily for coarse bread or a single pair of boots.</p>",
+          "plate_tabs": [
+            {
+              "label": "Magnitogorsk",
+              "image": "/images/russia_soviet_union/l14_b1_magnitogorsk_furnaces.jpg",
+              "caption": "Magnitogorsk steel city emblem—hundreds of thousands of peasant migrants flooded into crowded barracks around such giant plants (Public Domain).",
+              "alt": "1930s Magnitostroi steelworks emblem depicting giant blast furnaces built at Magnitogorsk in the Urals"
+            },
+            {
+              "label": "1920 Poster",
+              "image": "/images/russia_soviet_union/l06_src_a_bolshevik_poster_vrangel.jpg",
+              "caption": "Dmitry Moor’s June 1920 Red Army recruitment poster."
+            }
+          ]
         },
         {
           "id": "igcse_edexcel_ussr_l7_b2",
@@ -11327,7 +11392,20 @@
             "placement": "stage",
             "prose_hash": "6da98a1351ba"
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[16.1]</span> By the early 1930s, easy Bolshevik divorces, crowded flats and famine left homeless orphans roaming streets as birth rates plunged. Determined to build stable homes raising workers and soldiers, Stalin abolished <strong>Zhenotdel</strong> in 1930. Policy swung sharply back toward traditional <strong>family life</strong>.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[16.2]</span> Unveiled in June 1936, Stalin’s <strong>Family Code</strong> outlawed abortion except for severe medical danger. Divorce fees rose steeply from 50 roubles to 300 roubles, while large-family mothers received cash grants. State posters praised loyal motherhood alongside factory shifts.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[16.1]</span> By the early 1930s, easy Bolshevik divorces, crowded flats and famine left homeless orphans roaming streets as birth rates plunged. Determined to build stable homes raising workers and soldiers, Stalin abolished <strong>Zhenotdel</strong> in 1930. Policy swung sharply back toward traditional <strong>family life</strong>.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[16.2]</span> Unveiled in June 1936, Stalin’s <strong>Family Code</strong> outlawed abortion except for severe medical danger. Divorce fees rose steeply from 50 roubles to 300 roubles, while large-family mothers received cash grants. State posters praised loyal motherhood alongside factory shifts.</p>",
+          "plate_tabs": [
+            {
+              "label": "1937 Statue",
+              "image": "/images/russia_soviet_union/l11_b2_worker_kolkhoz_woman_1937.jpg",
+              "caption": "Vera Mukhina’s 1937 Worker and Kolkhoz Woman sculpture (Public Domain).",
+              "alt": "Vera Mukhina’s 1937 Worker and Kolkhoz Woman sculpture (Public Domain)."
+            },
+            {
+              "label": "Likbez Poster",
+              "image": "/images/russia_soviet_union/l12_src_b_short_course_history.jpg",
+              "caption": "1927 Soviet “Down with Illiteracy!” campaign poster (Russian State Library)."
+            }
+          ]
         },
         {
           "id": "igcse_edexcel_ussr_l9_b2",

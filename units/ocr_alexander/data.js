@@ -1,4 +1,4 @@
-export default {
+window.unitData = {
   "id": "ocr_alexander",
   "title": "OCR Paper 1: Alexander the Great, 356–323 BC",
   "subtitle": "OCR GCSE (9–1) Ancient History • J198/01 Section D (Greek Depth Study)",
@@ -10095,7 +10095,20 @@ export default {
             "<span class=\"para-ref\">[1.2]</span> Simple numbers forced a practical partnership, since forty thousand Macedonians could never hold millions of Asian subjects by force alone. Alexander appointed loyal Persians such as **Mazaeus** as satrap of Babylon. He also ordered thirty thousand noble Asian youths, called ***epigoni***, taught Greek and trained in Macedonian ***sarissa*** warfare, alarming his veterans."
           ],
           "text": "<span class=\"para-ref\">[1.1]</span> Between 334 and 327 BC, the changing aims of Alexander’s expeditions transformed his views of Persians and the **Persian empire**. Crossing the Hellespont, he echoed **Aristotle’s** Greek prejudice against \"barbarians\" and preached revenge. Yet once Persepolis fell and **Darius III** died, Alexander aimed to rule all Asia permanently and reach the eastern ocean.\n\n<span class=\"para-ref\">[1.2]</span> Simple numbers forced a practical partnership, since forty thousand Macedonians could never hold millions of Asian subjects by force alone. Alexander appointed loyal Persians such as **Mazaeus** as satrap of Babylon. He also ordered thirty thousand noble Asian youths, called ***epigoni***, taught Greek and trained in Macedonian ***sarissa*** warfare, alarming his veterans.",
-          "content": "<span class=\"para-ref\">[1.1]</span> Between 334 and 327 BC, the changing aims of Alexander’s expeditions transformed his views of Persians and the **Persian empire**. Crossing the Hellespont, he echoed **Aristotle’s** Greek prejudice against \"barbarians\" and preached revenge. Yet once Persepolis fell and **Darius III** died, Alexander aimed to rule all Asia permanently and reach the eastern ocean.\n\n<span class=\"para-ref\">[1.2]</span> Simple numbers forced a practical partnership, since forty thousand Macedonians could never hold millions of Asian subjects by force alone. Alexander appointed loyal Persians such as **Mazaeus** as satrap of Babylon. He also ordered thirty thousand noble Asian youths, called ***epigoni***, taught Greek and trained in Macedonian ***sarissa*** warfare, alarming his veterans."
+          "content": "<span class=\"para-ref\">[1.1]</span> Between 334 and 327 BC, the changing aims of Alexander’s expeditions transformed his views of Persians and the **Persian empire**. Crossing the Hellespont, he echoed **Aristotle’s** Greek prejudice against \"barbarians\" and preached revenge. Yet once Persepolis fell and **Darius III** died, Alexander aimed to rule all Asia permanently and reach the eastern ocean.\n\n<span class=\"para-ref\">[1.2]</span> Simple numbers forced a practical partnership, since forty thousand Macedonians could never hold millions of Asian subjects by force alone. Alexander appointed loyal Persians such as **Mazaeus** as satrap of Babylon. He also ordered thirty thousand noble Asian youths, called ***epigoni***, taught Greek and trained in Macedonian ***sarissa*** warfare, alarming his veterans.",
+          "plate_tabs": [
+            {
+              "label": "Persepolis",
+              "image": "/images/ocr_ancient/persia_persepolis_hundred_columns.jpg",
+              "caption": "Carved royal audience doorway at Persepolis: once Darius III died, Alexander realised forty thousand Macedonians could never hold an empire from Egypt to Bactria without Persian partnership.",
+              "alt": "Stone doorways with royal throne reliefs and column bases in the Hall of a Hundred Columns at Persepolis"
+            },
+            {
+              "label": "Horned Coin",
+              "image": "/images/ocr_ancient/alexander_lysimachus_tetradrachm.jpg",
+              "caption": "Silver tetradrachm of Lysimachus showing Alexander with the ram’s horns of Zeus-Ammon."
+            }
+          ]
         },
         {
           "act": 2,
@@ -15617,7 +15630,20 @@ export default {
             "<span class=\"para-ref\">[1.2]</span> Inside Babylon, eerie portents multiplied, darkening his grief over **Hephaestion**. Ravens fought overhead, a sacrificed victim lacked a liver lobe, and a wind gust blew Alexander’s royal diadem onto ancient kings’ tombs in the Euphrates marshes. Most ominously, an escaped prisoner silently sat upon Alexander’s empty **golden throne** wearing his robes and crown."
           ],
           "text": "<span class=\"para-ref\">[1.1]</span> Approaching **Babylon** in spring 323 BC, Alexander was met by Chaldeans, the city’s astronomer-priests. Citing an oracle of Bel-Marduk, they begged him not to enter facing west lest he meet his death (Plutarch 73 and Arrian 7.24). Suspecting they wanted to keep rich temple revenues, Alexander skirted marshlands before entering anyway.\n\n<span class=\"para-ref\">[1.2]</span> Inside Babylon, eerie portents multiplied, darkening his grief over **Hephaestion**. Ravens fought overhead, a sacrificed victim lacked a liver lobe, and a wind gust blew Alexander’s royal diadem onto ancient kings’ tombs in the Euphrates marshes. Most ominously, an escaped prisoner silently sat upon Alexander’s empty **golden throne** wearing his robes and crown.",
-          "content": "<span class=\"para-ref\">[1.1]</span> Approaching **Babylon** in spring 323 BC, Alexander was met by Chaldeans, the city’s astronomer-priests. Citing an oracle of Bel-Marduk, they begged him not to enter facing west lest he meet his death (Plutarch 73 and Arrian 7.24). Suspecting they wanted to keep rich temple revenues, Alexander skirted marshlands before entering anyway.\n\n<span class=\"para-ref\">[1.2]</span> Inside Babylon, eerie portents multiplied, darkening his grief over **Hephaestion**. Ravens fought overhead, a sacrificed victim lacked a liver lobe, and a wind gust blew Alexander’s royal diadem onto ancient kings’ tombs in the Euphrates marshes. Most ominously, an escaped prisoner silently sat upon Alexander’s empty **golden throne** wearing his robes and crown."
+          "content": "<span class=\"para-ref\">[1.1]</span> Approaching **Babylon** in spring 323 BC, Alexander was met by Chaldeans, the city’s astronomer-priests. Citing an oracle of Bel-Marduk, they begged him not to enter facing west lest he meet his death (Plutarch 73 and Arrian 7.24). Suspecting they wanted to keep rich temple revenues, Alexander skirted marshlands before entering anyway.\n\n<span class=\"para-ref\">[1.2]</span> Inside Babylon, eerie portents multiplied, darkening his grief over **Hephaestion**. Ravens fought overhead, a sacrificed victim lacked a liver lobe, and a wind gust blew Alexander’s royal diadem onto ancient kings’ tombs in the Euphrates marshes. Most ominously, an escaped prisoner silently sat upon Alexander’s empty **golden throne** wearing his robes and crown.",
+          "plate_tabs": [
+            {
+              "label": "Babylon Gate",
+              "image": "/images/ocr_ancient/persia_babylon_marduk_dragon.jpg",
+              "caption": "Glazed-brick dragon (sirrush) of Babylon’s patron god Marduk from the Ishtar Gate (Pergamon Museum): in spring 323 BC, Chaldean priests of Marduk warned Alexander that entering Babylon meant death.",
+              "alt": "Glazed-brick relief of the horned dragon sirrush of Marduk on the blue walls of Babylon’s Ishtar Gate"
+            },
+            {
+              "label": "Clay Diary",
+              "image": "/images/ocr_ancient/alex_babylon_diary_gaugamela.jpg",
+              "caption": "Babylonian Astronomical Diary tablet recording Gaugamela, 331 BC (BM 36761)."
+            }
+          ]
         },
         {
           "act": 2,
@@ -16915,4 +16941,4 @@ export default {
       "spag_marks": 0
     }
   ]
-};
+}

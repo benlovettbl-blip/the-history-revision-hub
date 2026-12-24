@@ -3164,7 +3164,20 @@
           "isReversed": false,
           "image": "/images/henry_viii_ministers/l03_b1_battle_of_spurs_1513.jpg",
           "image_alt": "Sixteenth-century Royal Collection panel painting depicting armoured King Henry VIII meeting Emperor Maximilian I beside the sieges of Thérouanne and Tournai and the Battle of the Spurs in 1513",
-          "caption": "Contemporary Royal Collection painting of the Battle of the Spurs (August 1513), celebrating Henry VIII’s capture of Thérouanne and Tournai in northern France (Public Domain)."
+          "caption": "Contemporary Royal Collection painting of the Battle of the Spurs (August 1513), celebrating Henry VIII’s capture of Thérouanne and Tournai in northern France (Public Domain).",
+          "plate_tabs": [
+            {
+              "label": "Battle of Spurs",
+              "image": "/images/henry_viii_ministers/l03_b1_battle_of_spurs_1513.jpg",
+              "caption": "Contemporary Royal Collection painting of the Battle of the Spurs (August 1513), celebrating Henry VIII’s capture of Thérouanne and Tournai in northern France (Public Domain).",
+              "alt": "Sixteenth-century Royal Collection panel painting depicting armoured King Henry VIII meeting Emperor Maximilian I beside the sieges of Thérouanne and Tournai and the Battle of the Spurs in 1513"
+            },
+            {
+              "label": "Wolsey Arms",
+              "image": "/images/henry_viii_ministers/l02_src_a_wolsey_arms_terracotta.jpg",
+              "caption": "Cardinal Wolsey’s terracotta coat of arms set into Hampton Court Palace brick."
+            }
+          ]
         },
         {
           "stage": 2,
@@ -16021,7 +16034,20 @@
           "isReversed": false,
           "image": "/images/henry_viii_ministers/l12_b1_st_james_church_louth_lincolnshire.jpg",
           "image_alt": "Soaring fifteenth-century crocketed limestone spire of St James’s Parish Church in Louth, Lincolnshire",
-          "caption": "Towering medieval spire of St James’s Parish Church at Louth in Lincolnshire (CC BY-SA 2.0), whose parishioners locked up their silver church treasures on 1 October 1536 to spark the Lincolnshire Rising."
+          "caption": "Towering medieval spire of St James’s Parish Church at Louth in Lincolnshire (CC BY-SA 2.0), whose parishioners locked up their silver church treasures on 1 October 1536 to spark the Lincolnshire Rising.",
+          "plate_tabs": [
+            {
+              "label": "Louth Church",
+              "image": "/images/henry_viii_ministers/l12_b1_st_james_church_louth_lincolnshire.jpg",
+              "caption": "Towering medieval spire of St James’s Parish Church at Louth in Lincolnshire (CC BY-SA 2.0), whose parishioners locked up their silver church treasures on 1 October 1536 to spark the Lincolnshire Rising.",
+              "alt": "Soaring fifteenth-century crocketed limestone spire of St James’s Parish Church in Louth, Lincolnshire"
+            },
+            {
+              "label": "Five Wounds",
+              "image": "/images/henry_viii_ministers/q09_five_wounds_pilgrimage_badge.jpg",
+              "caption": "Copper-alloy Five Wounds devotional badge echoing the 1536 Pilgrimage of Grace emblem."
+            }
+          ]
         },
         {
           "stage": 2,

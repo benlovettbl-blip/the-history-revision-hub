@@ -9567,7 +9567,20 @@
           "image_alt": "Official 1923 archival Cheka document extract detailing arrests and executions during early Soviet political repression",
           "caption": "Archival Soviet secret police execution extract illustrating the Cheka’s sweeping summary powers during the Red Terror (Public Domain).",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[7.1]</span> As Czech Legion forces neared Yekaterinburg in July 1918, local Bolsheviks feared White rescue of a monarchist symbol. On 16–17 July, Moscow sanctioned the <strong>execution of Tsar Nicholas II</strong> and his family. Empress Alexandra, five children and four servants died inside Ipatiev House cellar.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[7.2]</span> Six weeks later, Socialist Revolutionary Fanny Kaplan shot and wounded Lenin in Moscow, while Petrograd Cheka chief Uritsky was murdered. In retaliation, Dzerzhinsky’s <strong>Cheka</strong> unleashed the <strong>Red Terror</strong>. Squads arrested \"class enemies\", priests and strikers without trial, shooting perhaps 140,000 victims by 1922.</p>",
-          "pair_bridge": "Captive royal family vs Cheka summary terror"
+          "pair_bridge": "Captive royal family vs Cheka summary terror",
+          "plate_tabs": [
+            {
+              "label": "Cheka HQ",
+              "image": "/images/russia_soviet_union/l07_b1_cheka_lubyanka_1919.jpg",
+              "caption": "Archival Soviet secret police execution extract illustrating the Cheka’s sweeping summary powers during the Red Terror (Public Domain).",
+              "alt": "Official 1923 archival Cheka document extract detailing arrests and executions during early Soviet political repression"
+            },
+            {
+              "label": "1920 Poster",
+              "image": "/images/russia_soviet_union/l06_src_a_bolshevik_poster_vrangel.jpg",
+              "caption": "Dmitry Moor’s June 1920 Red Army recruitment poster, “Have You Signed Up as a Volunteer?”"
+            }
+          ]
         },
         {
           "act": 2,
@@ -17308,7 +17321,20 @@
           "image_alt": "Uniformed Soviet pupils wearing Young Pioneer neckerchiefs standing beneath an official camp banner",
           "caption": "Uniformed Soviet youth wearing Pioneer neckerchiefs—classroom discipline, exams, and youth organisations trained loyal future citizens (Public Domain).",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[12.1]</span> Stalin sharply overhauled Soviet <strong>education</strong>, reversing 1920s permissive classrooms to train reliable engineers and loyal citizens. From 1931–35, decrees restored strict teacher authority, exams, school uniforms and homework. Expanding primary schooling pushed adult literacy above 87 per cent by 1939.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[12.2]</span> Yet every subject carried heavy ideological weight and strict <strong>censorship</strong>. Nursery rhymes praised Lenin’s wisdom, arithmetic exercises counted kolkhoz grain targets, and posters over desks read \"Thank You, Dear Comrade Stalin, for Our Happy Childhood!\". Compulsory Russian language lessons also spread across non-Russian republics from 1938, tying schooling tightly into central state control.</p>",
-          "pair_bridge": "Fatherly leader image vs politicised reading campaign"
+          "pair_bridge": "Fatherly leader image vs politicised reading campaign",
+          "plate_tabs": [
+            {
+              "label": "Pioneers 1922",
+              "image": "/images/russia_soviet_union/l08_src_b_pioneers_1922.jpg",
+              "caption": "Uniformed Soviet youth wearing Pioneer neckerchiefs—classroom discipline, exams, and youth organisations trained loyal future citizens (Public Domain).",
+              "alt": "Uniformed Soviet pupils wearing Young Pioneer neckerchiefs standing beneath an official camp banner"
+            },
+            {
+              "label": "Godless Print",
+              "image": "/images/russia_soviet_union/l11_src_a_bezbozhnik_poster.jpg",
+              "caption": "Dmitry Moor’s anti-religious poster published by the League of the Militant Godless."
+            }
+          ]
         },
         {
           "act": 2,
@@ -20639,7 +20665,20 @@
           "image": "/images/russia_soviet_union/l14_b1_magnitogorsk_furnaces.jpg",
           "image_alt": "Original 1930s Magnitostroi iron and steel plant builder badge displaying bright red blast furnaces built during Stalin’s First Five-Year Plan",
           "caption": "Magnitostroi shock-builder badge celebrating blast furnaces at Magnitogorsk—the giant new Urals steel city built from bare steppe (Public Domain).",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[14.1]</span> Stalin’s urgent motives for rapid <strong>industrialisation</strong> blended military survival with the failings of the NEP. By 1928 Soviet iron and coal lagged far behind Britain, Germany and the USA. In 1931 Stalin warned: \"We are fifty or a hundred years behind advanced countries—catch up in ten years or they crush us.\"</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[14.2]</span> Economically, \"Socialism in One Country\" needed steel, tractors and tanks made at home without capitalist loans. Replacing slow NEP workshops with giant blast furnaces also expanded the Soviet working class. Rapid growth visibly proved socialist planning beat Western Great Depression unemployment.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[14.1]</span> Stalin’s urgent motives for rapid <strong>industrialisation</strong> blended military survival with the failings of the NEP. By 1928 Soviet iron and coal lagged far behind Britain, Germany and the USA. In 1931 Stalin warned: \"We are fifty or a hundred years behind advanced countries—catch up in ten years or they crush us.\"</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[14.2]</span> Economically, \"Socialism in One Country\" needed steel, tractors and tanks made at home without capitalist loans. Replacing slow NEP workshops with giant blast furnaces also expanded the Soviet working class. Rapid growth visibly proved socialist planning beat Western Great Depression unemployment.</p>",
+          "plate_tabs": [
+            {
+              "label": "Magnitogorsk",
+              "image": "/images/russia_soviet_union/l14_b1_magnitogorsk_furnaces.jpg",
+              "caption": "Magnitostroi shock-builder badge celebrating blast furnaces at Magnitogorsk—the giant new Urals steel city built from bare steppe (Public Domain).",
+              "alt": "Original 1930s Magnitostroi iron and steel plant builder badge displaying bright red blast furnaces built during Stalin’s First Five-Year Plan"
+            },
+            {
+              "label": "Kolkhoz Poster",
+              "image": "/images/russia_soviet_union/l13_src_b_kolkhoz_poster_1930s.jpg",
+              "caption": "Early-1930s Soviet Ukrainian collectivisation poster calling to expel priests and kulaks."
+            }
+          ]
         },
         {
           "act": 2,

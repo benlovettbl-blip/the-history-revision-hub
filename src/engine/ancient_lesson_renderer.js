@@ -46,6 +46,8 @@ import {
 import { initLessonExamPractice } from './lesson_exam_practice_panel.js';
 import { ensureOcrMockBank, isOcrMockBankLoaded } from './mock_exam_bank_data.js';
 import { renderStage5ExamSection } from './stage5_exam_renderer.js';
+import { findMuseumExhibitByImage } from '../data/unit_relics.js';
+import { renderLessonMuseumFieldFindHTML } from './museum_archive.js';
 
 export const OCR_GCSE_CANONICAL_UNITS = [
   'ocr_persian_empire',
@@ -467,6 +469,16 @@ function deriveOcrAtlasEra(lesson, lessonId = '') {
   return m ? `KT${m[1]}` : 'all';
 }
 
+function renderOcrMuseumPlateBtn(imgPath, unitId) {
+  const exhibit = findMuseumExhibitByImage(imgPath, unitId);
+  if (!exhibit || !exhibit.id) return '';
+  const safeId = String(exhibit.id).replace(/[^a-zA-Z0-9_-]/g, '');
+  const safeUnit = String(unitId || exhibit.unitId || '').replace(/[^a-zA-Z0-9_-]/g, '');
+  const isSolemn = exhibit.tone === 'solemn';
+  const label = isSolemn ? 'Archival Witness &middot; Listen' : 'Open in Museum &middot; Listen';
+  return `<button type="button" class="hh-plate-museum-btn${isSolemn ? ' is-solemn' : ''}" data-museum-exhibit-id="${safeId}" onclick="window.hhOpenMuseumExhibit && window.hhOpenMuseumExhibit({ exhibitId: '${safeId}', unitId: '${safeUnit}', autoPlayAudio: true });"><i class="fa-solid fa-landmark" aria-hidden="true"></i><span>${label}</span><span class="hh-sr-only"> to ${esc(exhibit.name || 'this museum object')}</span></button>`;
+}
+
 function renderVisualAnchorHtml(block, unitId, beatIdx, lessonId = '', atlasEra = 'all') {
   const widgetSvg = !block.concept_widget ? (block.concept_widget_svg || '') : '';
   if (widgetSvg) {
@@ -502,22 +514,76 @@ function renderVisualAnchorHtml(block, unitId, beatIdx, lessonId = '', atlasEra 
     `;
   }
 
+  const plateTabs = Array.isArray(block.plate_tabs)
+    ? block.plate_tabs.filter((t) => t && typeof t.image === 'string' && t.image.trim())
+    : [];
+  if (plateTabs.length > 0) {
+    const tabsId = `ocr-plate-tabs-${String(lessonId || 'lesson').replace(/[^a-zA-Z0-9_-]/g, '-')}-${beatIdx}`;
+    const tabBtnsHtml = plateTabs
+      .map((tab, tIdx) => {
+        const isMuseum = Boolean(findMuseumExhibitByImage(tab.image.trim(), unitId));
+        const tabLabel = String(tab.label || `Plate ${tIdx + 1}`).trim();
+        return `<button type="button" class="stage-hook-mode-btn hh-plate-tab-btn${tIdx === 0 ? ' is-active' : ''}${isMuseum ? ' is-museum-tab' : ''}" role="tab" id="${tabsId}-tab-${tIdx}" aria-selected="${tIdx === 0 ? 'true' : 'false'}" aria-controls="${tabsId}-pane-${tIdx}" tabindex="${tIdx === 0 ? '0' : '-1'}" data-plate-tab-idx="${tIdx}">${isMuseum ? '<span class="hh-plate-tab-museum-dot" aria-hidden="true"></span>' : ''}${esc(tabLabel)}</button>`;
+      })
+      .join('');
+    const tabPanesHtml = plateTabs
+      .map((tab, tIdx) => {
+        const tabImg = tab.image.trim();
+        const imgUrl = getAssetUrl(tabImg, unitId);
+        const tabCap = tab.caption || (tIdx === 0 ? block.caption || '' : '');
+        const tabAlt = tab.alt || tabCap || block.image_alt || block.title || `Visual plate ${beatIdx + 1}`;
+        const plateSlotId = `${unitId}_${lessonId || 'lesson'}_plate_${beatIdx + 1}_tab_${tIdx + 1}`;
+        const tabTour = getSourceTourForAsset(tabImg, plateSlotId) || getSourceTourForAsset(imgUrl, plateSlotId);
+        const tabMuseumBtn = renderOcrMuseumPlateBtn(tabImg, unitId);
+        return `
+          <div class="hh-plate-tab-pane${tIdx === 0 ? '' : ' is-hidden'}" id="${tabsId}-pane-${tIdx}" role="tabpanel" aria-labelledby="${tabsId}-tab-${tIdx}" data-plate-tab-pane="${tIdx}"${tIdx === 0 ? '' : ' hidden="hidden"'}>
+            <div style="background:#0f172a;display:flex;align-items:center;justify-content:center;max-height:290px;padding:8px;position:relative;">
+              <img src="${esc(imgUrl)}" alt="${esc(tabAlt)}" class="archival-image" loading="${beatIdx === 0 && tIdx === 0 ? 'eager' : 'lazy'}" style="width:100%;max-height:274px;object-fit:contain;display:block;cursor:${tabTour ? 'pointer' : 'zoom-in'};" data-action="${tabTour ? 'open-source-tour' : 'open-modal'}" ${tabTour ? `data-tour-id="${esc(tabTour.id)}"` : ''} data-src="${esc(imgUrl)}" data-caption="${esc(tabCap)}" />
+            </div>
+            <figcaption style="background:#f8fafc;padding:10px 13px;font-size:0.88rem;line-height:1.5;color:#334155;border-top:1px solid #e2e8f0;">
+              <div style="margin-bottom:${tabCap ? '6px' : '0'};display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+                <span style="display:inline-block;background:#e2e8f0;color:#475569;font-size:0.68rem;font-weight:800;text-transform:uppercase;letter-spacing:0.04em;padding:2px 7px;border-radius:4px;">${findMuseumExhibitByImage(tabImg, unitId) ? 'Museum Object' : 'Context Image'}</span>
+                <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
+                  ${tabTour ? `<button type="button" data-action="open-source-tour" data-tour-id="${esc(tabTour.id)}" onclick="window.openSourceTour && window.openSourceTour('${esc(tabTour.id)}')" style="background:linear-gradient(135deg,#0f172a 0%,#1e3a8a 100%);color:#fef3c7;border:1.5px solid #f59e0b;border-radius:999px;padding:4px 11px;font-size:0.74rem;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;gap:5px;"><i class="fa-solid fa-headphones" style="color:#fbbf24;"></i> Guided Source Tour</button>` : ''}
+                  ${tabMuseumBtn}
+                </div>
+              </div>
+              ${tabCap ? esc(tabCap) : ''}
+            </figcaption>
+          </div>
+        `;
+      })
+      .join('');
+    return `
+      <figure class="has-plate-tabs ocr-plate-tabs" id="${tabsId}" style="margin:0;background:#0f172a;border-radius:12px;overflow:hidden;border:1.5px solid #cbd5e1;box-shadow:0 4px 12px rgba(15,23,42,0.08);">
+        <div class="stage-hook-mode-bar hh-plate-tabs-bar no-print" role="tablist" aria-label="Archival visual plates" style="background:#f1f5f9;border-bottom:1px solid #cbd5e1;border-radius:0;padding:4px 6px;">
+          ${tabBtnsHtml}
+        </div>
+        ${tabPanesHtml}
+      </figure>
+    `;
+  }
+
   const rawImg = block.image || '';
   if (!rawImg) return '';
   const imgUrl = getAssetUrl(rawImg, unitId);
   const plateSlotId = `${unitId}_${lessonId || 'lesson'}_plate_${beatIdx + 1}`;
   const plateTour = getSourceTourForAsset(rawImg, plateSlotId) || getSourceTourForAsset(imgUrl, plateSlotId);
+  const museumBtnHtml = renderOcrMuseumPlateBtn(rawImg, unitId);
   return `
     <figure style="margin:0;background:#0f172a;border-radius:12px;overflow:hidden;border:1.5px solid #cbd5e1;box-shadow:0 4px 12px rgba(15,23,42,0.08);">
       <div style="background:#0f172a;display:flex;align-items:center;justify-content:center;max-height:290px;padding:8px;position:relative;">
         <img src="${esc(imgUrl)}" alt="${esc(block.image_alt || block.title || `Visual plate ${beatIdx + 1}`)}" class="archival-image" loading="${beatIdx === 0 ? 'eager' : 'lazy'}" style="width:100%;max-height:274px;object-fit:contain;display:block;cursor:${plateTour ? 'pointer' : 'zoom-in'};" data-action="${plateTour ? 'open-source-tour' : 'open-modal'}" ${plateTour ? `data-tour-id="${esc(plateTour.id)}"` : ''} data-src="${esc(imgUrl)}" data-caption="${esc(block.caption || '')}" />
       </div>
       ${
-        plateTour || block.caption
+        plateTour || museumBtnHtml || block.caption
           ? `<figcaption style="background:#f8fafc;padding:10px 13px;font-size:0.88rem;line-height:1.5;color:#334155;border-top:1px solid #e2e8f0;">
-              <div style="margin-bottom:6px;display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
-                <span style="display:inline-block;background:#e2e8f0;color:#475569;font-size:0.68rem;font-weight:800;text-transform:uppercase;letter-spacing:0.04em;padding:2px 7px;border-radius:4px;">Context Image</span>
-                ${plateTour ? `<button type="button" data-action="open-source-tour" data-tour-id="${esc(plateTour.id)}" onclick="window.openSourceTour && window.openSourceTour('${esc(plateTour.id)}')" style="background:linear-gradient(135deg,#0f172a 0%,#1e3a8a 100%);color:#fef3c7;border:1.5px solid #f59e0b;border-radius:999px;padding:4px 11px;font-size:0.74rem;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;gap:5px;"><i class="fa-solid fa-headphones" style="color:#fbbf24;"></i> Guided Source Tour</button>` : ''}
+              <div style="margin-bottom:${block.caption ? '6px' : '0'};display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+                <span style="display:inline-block;background:#e2e8f0;color:#475569;font-size:0.68rem;font-weight:800;text-transform:uppercase;letter-spacing:0.04em;padding:2px 7px;border-radius:4px;">${museumBtnHtml ? 'Museum Object' : 'Context Image'}</span>
+                <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
+                  ${plateTour ? `<button type="button" data-action="open-source-tour" data-tour-id="${esc(plateTour.id)}" onclick="window.openSourceTour && window.openSourceTour('${esc(plateTour.id)}')" style="background:linear-gradient(135deg,#0f172a 0%,#1e3a8a 100%);color:#fef3c7;border:1.5px solid #f59e0b;border-radius:999px;padding:4px 11px;font-size:0.74rem;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;gap:5px;"><i class="fa-solid fa-headphones" style="color:#fbbf24;"></i> Guided Source Tour</button>` : ''}
+                  ${museumBtnHtml}
+                </div>
               </div>
               ${block.caption ? esc(block.caption) : ''}
             </figcaption>`
@@ -1184,12 +1250,52 @@ export function renderAncientLesson(lesson, unitData, unitId) {
         isKs3: false,
       })}
 
+      ${renderLessonMuseumFieldFindHTML(unitId, currentLessonIdx)}
+
       <!-- Consolidate Station (Vocab Cloze, Flashcards & 20-Question Retrieval Quiz) -->
       ${renderConsolidateStationHTML(lesson)}
     </div>
   `;
 
   contentArea.innerHTML = html;
+
+  contentArea.querySelectorAll('.ocr-plate-tabs').forEach((wrap) => {
+    if (wrap.dataset.plateTabsBound === '1') return;
+    wrap.dataset.plateTabsBound = '1';
+    const btns = Array.from(wrap.querySelectorAll('[data-plate-tab-idx]'));
+    const panes = Array.from(wrap.querySelectorAll('[data-plate-tab-pane]'));
+    const activateTab = (targetIdx, focusBtn = false) => {
+      btns.forEach((b) => {
+        const active = Number(b.getAttribute('data-plate-tab-idx')) === targetIdx;
+        b.classList.toggle('is-active', active);
+        b.setAttribute('aria-selected', active ? 'true' : 'false');
+        b.setAttribute('tabindex', active ? '0' : '-1');
+        if (active && focusBtn) b.focus();
+      });
+      panes.forEach((p) => {
+        const show = Number(p.getAttribute('data-plate-tab-pane')) === targetIdx;
+        p.classList.toggle('is-hidden', !show);
+        if (show) p.removeAttribute('hidden');
+        else p.setAttribute('hidden', 'hidden');
+      });
+    };
+    btns.forEach((btn, idx) => {
+      btn.addEventListener('click', () => activateTab(idx, false));
+      btn.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+          e.preventDefault();
+          const dir = e.key === 'ArrowRight' ? 1 : -1;
+          activateTab((idx + dir + btns.length) % btns.length, true);
+        } else if (e.key === 'Home') {
+          e.preventDefault();
+          activateTab(0, true);
+        } else if (e.key === 'End') {
+          e.preventDefault();
+          activateTab(btns.length - 1, true);
+        }
+      });
+    });
+  });
 
   voBindQueue.forEach(({ id, cw }) => {
     try {

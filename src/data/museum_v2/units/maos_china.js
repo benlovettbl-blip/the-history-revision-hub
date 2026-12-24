@@ -142,8 +142,8 @@ export const MAOS_CHINA_CURATED = {
         badge: 'GCSE Edexcel P3',
         isGcse: true,
         unitId: 'maos_china',
-        lessonIndex: 10,
-        title: 'Mao’s China · KT 3.3: Effects of the Cultural Revolution, 1966–71',
+        lessonIndex: 15,
+        title: 'Mao’s China · KT 4.4: Cultural Change, Art & Attacks on Religion, 1949–76',
       },
     ],
     connected: [

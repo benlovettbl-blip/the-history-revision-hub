@@ -270,6 +270,86 @@ export const CROSS_BOARD_MUSEUM_BRIDGES = {
       { exhibitId: 'cw_03', lessonIndex: 10, lessonLink: 'KT 3.3 · Vietcong Guerrilla Tactics vs US Warfare (1965–68)' },
     ],
   },
+
+  aqa_norman_england: {
+    unitId: 'aqa_norman_england',
+    title: 'Norman England, c1066–c1100 (AQA GCSE)',
+    badge: 'GCSE AQA',
+    keyStage: 'GCSE',
+    era: 'c1066–c1100',
+    exhibits: [
+      { exhibitId: 'asn_02', lessonIndex: 1, lessonLink: 'KT 1.2 · Military Aspects: Stamford Bridge & Hastings' },
+      { exhibitId: 'asn_03', lessonIndex: 3, lessonLink: 'KT 1.4 · William’s Government & Succession' },
+      { exhibitId: 'asn_01', lessonIndex: 4, lessonLink: 'KT 2.1 · Feudalism, Landholding & Patronage' },
+      { exhibitId: 'asn_05', lessonIndex: 5, lessonLink: 'KT 2.2 · Law, Justice, Forest Laws & Domesday' },
+      { exhibitId: 'asn_04', lessonIndex: 6, lessonLink: 'KT 2.3 · Rural Villages: Continuity & Change' },
+      { exhibitId: 'asn_06', lessonIndex: 7, lessonLink: 'KT 2.4 · Norman Towns, Trade & North Atlantic Links' },
+    ],
+  },
+
+  cie_russia: {
+    unitId: 'cie_russia',
+    title: 'Russia, 1905–41 (Cambridge IGCSE)',
+    badge: 'iGCSE CIE',
+    keyStage: 'GCSE',
+    era: '1905–1941',
+    exhibits: [
+      { exhibitId: 'rsu_01', lessonIndex: 3, lessonLink: 'KT 2.1 · Dual Power, Provisional Govt & Lenin’s Return' },
+      { exhibitId: 'rsu_02', lessonIndex: 4, lessonLink: 'KT 2.2 · November 1917 Revolution & Sovnarkom' },
+      { exhibitId: 'rsu_03', lessonIndex: 6, lessonLink: 'KT 3.1 · Lenin’s Legacy & Stalin’s Rise' },
+      { exhibitId: 'rsu_05', lessonIndex: 7, lessonLink: 'KT 3.2 · Purges, Show Trials & Cultural Control' },
+      { exhibitId: 'rsu_06', lessonIndex: 10, lessonLink: 'KT 4.2 · Five-Year Plans & Collectivisation Context' },
+      { exhibitId: 'rsu_04', lessonIndex: 11, lessonLink: 'KT 4.3 · Daily Life, Literacy & Women Under Stalin' },
+    ],
+  },
+
+  igcse_edexcel_ussr: {
+    unitId: 'igcse_edexcel_ussr',
+    title: 'Dictatorship & Conflict in the USSR, 1924–53',
+    badge: 'iGCSE',
+    keyStage: 'GCSE',
+    era: '1924–1953',
+    exhibits: [
+      { exhibitId: 'rsu_01', lessonIndex: 0, lessonLink: 'KT 1.1 · Lenin’s Legacy & the 1917 Promise' },
+      { exhibitId: 'rsu_02', lessonIndex: 1, lessonLink: 'KT 1.2 · Party Press & Stalin’s Defeat of Rivals' },
+      { exhibitId: 'rsu_06', lessonIndex: 3, lessonLink: 'KT 2.2 · Gosplan, Five-Year Plans & Rural Control' },
+      { exhibitId: 'rsu_05', lessonIndex: 4, lessonLink: 'KT 3.1 · Purges, Terror & Crushing Rival Faith' },
+      { exhibitId: 'rsu_03', lessonIndex: 6, lessonLink: 'KT 4.1 · Mobilising Citizens: Town vs Countryside' },
+      { exhibitId: 'rsu_04', lessonIndex: 8, lessonLink: 'KT 4.3 · Women, Literacy & Social Change (1924–41)' },
+    ],
+  },
+
+  cie_usa: {
+    unitId: 'cie_usa',
+    title: 'The USA, 1919–41 (Cambridge IGCSE)',
+    badge: 'iGCSE CIE',
+    keyStage: 'GCSE',
+    era: '1919–1941',
+    exhibits: [
+      { exhibitId: 'usa19_01', lessonIndex: 0, lessonLink: 'KT 1.1 · Causes of the 1920s Economic Boom' },
+      { exhibitId: 'usa19_03', lessonIndex: 2, lessonLink: 'KT 1.3 · Farmers & Uneven Prosperity' },
+      { exhibitId: 'usa19_02', lessonIndex: 5, lessonLink: 'KT 2.3 · Prohibition, Intolerance & Divided America' },
+      { exhibitId: 'usa19_04', lessonIndex: 7, lessonLink: 'KT 3.2 · Human Impact of the Great Depression' },
+      { exhibitId: 'usa19_06', lessonIndex: 9, lessonLink: 'KT 4.1 · FDR, Hundred Days & First New Deal' },
+      { exhibitId: 'usa19_05', lessonIndex: 10, lessonLink: 'KT 4.2 · Second New Deal & Opposition' },
+    ],
+  },
+
+  aqa_america_opportunity: {
+    unitId: 'aqa_america_opportunity',
+    title: 'America, 1920–73: Opportunity and Inequality',
+    badge: 'GCSE AQA',
+    keyStage: 'GCSE',
+    era: '1920–1973',
+    exhibits: [
+      { exhibitId: 'usa19_01', lessonIndex: 0, lessonLink: 'KT 1.1 · 1920s Economic Boom & Mass Production' },
+      { exhibitId: 'usa19_02', lessonIndex: 2, lessonLink: 'KT 1.3 · Prohibition, Speakeasies & Organised Crime' },
+      { exhibitId: 'usa19_04', lessonIndex: 5, lessonLink: 'KT 2.2 · Franklin D. Roosevelt, the Hundred Days & New Deal' },
+      { exhibitId: 'usa19_06', lessonIndex: 6, lessonLink: 'KT 2.3 · New Deal Effectiveness & Opposition' },
+      { exhibitId: 'uscr_02', lessonIndex: 9, lessonLink: 'KT 3.2 · Civil Rights Movement & Boycotts' },
+      { exhibitId: 'uscr_04', lessonIndex: 10, lessonLink: 'KT 3.3 · Direct Action, March on Washington & Urban Unrest' },
+    ],
+  },
 };
 
 export const CROSS_BOARD_MUSEUM_UNIT_IDS = Object.keys(CROSS_BOARD_MUSEUM_BRIDGES);

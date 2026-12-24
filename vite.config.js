@@ -1865,6 +1865,11 @@ export default defineConfig({
               priority: 98.6,
             },
             {
+              name: 'unit-relics-ks4',
+              test: /src[\\/]data[\\/]unit_relics_ks4\.js/,
+              priority: 98.55,
+            },
+            {
               name: 'unit-relics-data',
               test: /src[\\/]data[\\/]unit_relics\.js/,
               priority: 98.5,
@@ -1878,6 +1883,11 @@ export default defineConfig({
               name: 'museum-v2-units-primary',
               test: /src[\\/]data[\\/]museum_v2[\\/]units[\\/](?:ks1_|ks2_)/,
               priority: 98.35,
+            },
+            {
+              name: 'museum-v2-units-ks4',
+              test: /src[\\/]data[\\/]museum_v2[\\/]units[\\/](?:crime_punishment|american_west|migrants_britain|warfare_british_society|henry_viii_ministers|anglo_saxon_norman|russia_soviet_union|igcse_edexcel_usa|richard_and_john|maos_china|aqa_conflict_interwar|aqa_conflict_asia|ocr_)/,
+              priority: 98.33,
             },
             {
               name: 'museum-v2-units-data',
@@ -1921,7 +1931,7 @@ export default defineConfig({
             },
             {
               name: 'exam-bank-p2-period',
-              test: /src[\\/]engine[\\/](mock_exam_bank_american_west|mock_exam_bank_anglo_saxon_norman|mock_exam_bank_spain_new_world)\.js/,
+              test: /src[\\/]engine[\\/](mock_exam_bank_american_west|mock_exam_bank_anglo_saxon_norman|mock_exam_bank_british_america|mock_exam_bank_spain_new_world)\.js/,
               priority: 82,
             },
             {
@@ -2048,6 +2058,16 @@ export default defineConfig({
               name: 'classroom-reader-tools',
               test: /src[\\/](digital_textbook_reader|fbe_empire_atlas|engine[\\/](classroom_spotlight_and_locator|teacher_guidance_modal)|interactive_labs[\\/]lab_registry)\.js/,
               priority: 45,
+            },
+            {
+              name: 'sow-gcse-edexcel',
+              test: /src[\\/]data[\\/]sow_gcse_edexcel\.js/,
+              priority: 44.5,
+            },
+            {
+              name: 'sow-gcse-other',
+              test: /src[\\/]data[\\/]sow_gcse_other\.js/,
+              priority: 44.4,
             },
             {
               name: 'sow-data',

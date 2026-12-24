@@ -1,4 +1,4 @@
-export default {
+window.unitData = {
   "id": "american_west",
   "title": "Paper 2: The American West, c. 1835–1895",
   "subtitle": "Pearson Edexcel GCSE (9–1) History • Option P3 (1HI0/P3)",
@@ -9498,7 +9498,20 @@ export default {
           "image": "/images/american_west/l07_p1_wild_bill_hickok.png",
           "image_alt": "19th-century sepia portrait photograph of frontier scout and Abilene marshal James Butler Wild Bill Hickok with shoulder-length hair",
           "caption": "James Butler \"Wild Bill\" Hickok, hired as Marshal of Abilene in 1871; his fatal saloon shootout led residents to sack him and close Abilene to Texas cattle drives.",
-          "pair_bridge": "City gun-check ordinance vs newspaper dismissal of Hickok"
+          "pair_bridge": "City gun-check ordinance vs newspaper dismissal of Hickok",
+          "plate_tabs": [
+            {
+              "label": "Wild Bill",
+              "image": "/images/american_west/l07_p1_wild_bill_hickok.png",
+              "caption": "James Butler \"Wild Bill\" Hickok, hired as Marshal of Abilene in 1871; his fatal saloon shootout led residents to sack him and close Abilene to Texas cattle drives.",
+              "alt": "19th-century sepia portrait photograph of frontier scout and Abilene marshal James Butler Wild Bill Hickok with shoulder-length hair"
+            },
+            {
+              "label": "Brand Irons",
+              "image": "/images/american_west/l06_sE_ranch_branding_irons.jpg",
+              "caption": "Forged wrought-iron cattle branding irons used across the unfenced open range."
+            }
+          ]
         },
         {
           "act": 3,
@@ -11005,7 +11018,20 @@ export default {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> **Conflict on the Plains** erupted first in Minnesota during **Little Crow’s War (1862)**. Concentrated onto two narrow strip reservations since 1851–58, around 7,000 **Santee Dakota Sioux** faced starvation in summer 1862. Cutworms ruined their crops just as Civil War delays held back treaty food annuities. Indian Agent Thomas Galbraith refused credit, and trader Andrew Myrick coldly remarked *\"let them eat grass\"*.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> After four hungry young hunters killed five white settlers in August 1862, Chief **Little Crow** (*Taoyateduta*) reluctantly led attacks on agency stores and Fort Ridgely. Over 600 settlers and soldiers died, including Myrick, who was found with grass stuffed in his mouth. Reinforced Union troops soon defeated the Dakota. President Lincoln commuted 265 sentences but approved hanging **38 Dakota men** at Mankato before survivors were expelled to barren **Crow Creek**.</p>",
           "image": "/images/american_west/l08_p1_dakota_war_1862_camp.jpg",
           "image_alt": "1864 carte-de-visite photograph of members of Chief Little Crow’s family held inside the Fort Snelling military internment compound in Minnesota",
-          "caption": "Members of Chief Little Crow’s family photographed inside the Fort Snelling military internment camp after Little Crow’s War (Minnesota Historical Society / Public Domain)."
+          "caption": "Members of Chief Little Crow’s family photographed inside the Fort Snelling military internment camp after Little Crow’s War (Minnesota Historical Society / Public Domain).",
+          "plate_tabs": [
+            {
+              "label": "Dakota Camp",
+              "image": "/images/american_west/l08_p1_dakota_war_1862_camp.jpg",
+              "caption": "Members of Chief Little Crow’s family photographed inside the Fort Snelling military internment camp after Little Crow’s War (Minnesota Historical Society / Public Domain).",
+              "alt": "1864 carte-de-visite photograph of members of Chief Little Crow’s family held inside the Fort Snelling military internment compound in Minnesota"
+            },
+            {
+              "label": "Howling Wolf",
+              "image": "/images/american_west/cinema/cinema_l08_sand_creek_howling_wolf.jpg",
+              "caption": "Cheyenne survivor Howling Wolf’s ledger drawing of the 1864 Sand Creek Massacre."
+            }
+          ]
         },
         {
           "act": 3,
@@ -12690,7 +12716,20 @@ export default {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> After 1876, changes in farming, driven by the impact of new technology and new farming methods, turned struggling sod plots into big commercial wheat farms. Factory production slashed the price of **all-metal wind pumps** whose self-oiling steel blades drew groundwater day and night without hand cranking. Meanwhile, cheaper **double-strand barbed wire** fenced hundreds of thousands of prairie acres.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> New horse-drawn machines multiplied how much land one family could farm. Settlers ploughed wider fields using riding **sulky ploughs** and mechanical seed drills, while Cyrus McCormick’s **twine-knotter reaper-binders** cut grain at five times hand speed. Paired with **dry farming**, hardy Turkey Red wheat, and the 1877 Desert Land Act offering 640 dry acres if irrigated, Plains grain output soared.</p>",
           "image": "/images/american_west/l09_p1_mechanical_reaper_harvest.jpg",
           "image_alt": "Archival photograph of a multi-horse team pulling a mechanical reaper grain binder harvesting wheat across western plains",
-          "caption": "A horse team pulling a mechanical reaper-binder cutting and tying wheat sheaves (OSU Special Collections / No Restrictions), enabling families to harvest 320-acre Plains farms."
+          "caption": "A horse team pulling a mechanical reaper-binder cutting and tying wheat sheaves (OSU Special Collections / No Restrictions), enabling families to harvest 320-acre Plains farms.",
+          "plate_tabs": [
+            {
+              "label": "Reaper",
+              "image": "/images/american_west/l09_p1_mechanical_reaper_harvest.jpg",
+              "caption": "A horse team pulling a mechanical reaper-binder cutting and tying wheat sheaves (OSU Special Collections / No Restrictions), enabling families to harvest 320-acre Plains farms.",
+              "alt": "Archival photograph of a multi-horse team pulling a mechanical reaper grain binder harvesting wheat across western plains"
+            },
+            {
+              "label": "Wire Patent",
+              "image": "/images/american_west/l05_sD_glidden_barbed_wire.jpg",
+              "caption": "Joseph F. Glidden’s twin-twisted barbed wire patent, 24 November 1874 (U.S. National Archives)."
+            }
+          ]
         },
         {
           "act": 2,
@@ -16907,7 +16946,20 @@ export default {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Nothing did more toward Indigenous peoples of the Plains: the destruction of their ways of life than hunting and extermination of the buffalo. In 1871, Pennsylvania tanners discovered how to turn cheap buffalo hides into strong **industrial factory drive-belts** worth $3 each. Armed with long-range .50-calibre Sharps rifles, professional white hide hunters killed up to a hundred animals a day from a single stand. Teams skinned the hides and left millions of carcasses rotting across the prairie. Soon afterward, bone-pickers shipped skeletons east for fertiliser.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Transcontinental railroads carried hides east and split migrations in two. Hunters wiped out the **southern herd by 1875** from Dodge City, and completion of the **Northern Pacific Railroad** destroyed the **northern herd by 1883**. Generals Sheridan and Sherman cheered hide hunters for destroying the \"Indians’ commissary\", reducing around 25 million buffalo in 1840 to fewer than a few hundred wild survivors.</p>",
           "image": "/images/american_west/l12_p1_buffalo_hides_dodge_city.jpg",
           "image_alt": "1878 National Archives photograph of Rath & Wright’s buffalo hide yard in Dodge City, Kansas stacked high with 40,000 dried buffalo hides",
-          "caption": "Rath & Wright’s yard stacked with 40,000 dried buffalo hides awaiting rail shipment at Dodge City, Kansas in 1878 (US National Archives, NARA 520093)."
+          "caption": "Rath & Wright’s yard stacked with 40,000 dried buffalo hides awaiting rail shipment at Dodge City, Kansas in 1878 (US National Archives, NARA 520093).",
+          "plate_tabs": [
+            {
+              "label": "Buffalo Hides",
+              "image": "/images/american_west/l12_p1_buffalo_hides_dodge_city.jpg",
+              "caption": "Rath & Wright’s yard stacked with 40,000 dried buffalo hides awaiting rail shipment at Dodge City, Kansas in 1878 (US National Archives, NARA 520093).",
+              "alt": "1878 National Archives photograph of Rath & Wright’s buffalo hide yard in Dodge City, Kansas stacked high with 40,000 dried buffalo hides"
+            },
+            {
+              "label": "Red Horse",
+              "image": "/images/american_west/l11_sA_red_horse_ledger_bighorn.png",
+              "caption": "Red Horse’s 1881 Lakota ledger drawing of the Battle of the Greasy Grass (Little Bighorn)."
+            }
+          ]
         },
         {
           "act": 2,
@@ -18519,4 +18571,4 @@ export default {
     }
   ],
   "cover_image_position": "center 52%"
-};
+}

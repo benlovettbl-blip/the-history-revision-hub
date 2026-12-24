@@ -2372,11 +2372,11 @@ export const KS4_UNIT_RELIC_COLLECTIONS = {
       {
         id: 'usa19_04',
         tier: 4,
-        lessonIndex: 6,
+        lessonIndex: 7,
         name: 'Wall Street Crash Crowd Photograph (Oct 1929)',
         date: 'October 1929',
-        lessonLink: 'KT 3.1 · Wall Street Crash — Causes & Impact',
-        accreditationCue: 'Complete KT 3.1 Quick Recall (60%+) or Quiz',
+        lessonLink: 'KT 3.2 · Unemployment, Hoovervilles & the Dust Bowl',
+        accreditationCue: 'Complete KT 3.2 Quick Recall (60%+) or Quiz',
         image: 'images/aqa_america_opportunity/l05_banner_wall_street_crash_1929.jpg',
         archive: 'Library of Congress, Washington, D.C.',
         mysteryClues: [
@@ -3000,11 +3000,11 @@ export const KS4_UNIT_RELIC_COLLECTIONS = {
       {
         id: 'mc_04',
         tier: 4,
-        lessonIndex: 12,
+        lessonIndex: 15,
         name: 'Quotations from Chairman Mao (Display Set)',
         date: '1966–70',
-        lessonLink: 'KT 4.1 · Communist Control, Propaganda & the Laogai',
-        accreditationCue: 'Complete KT 4.1 Quick Recall (60%+) or Quiz',
+        lessonLink: 'KT 4.4 · Cultural Change, Art & Attacks on Religion, 1949–76',
+        accreditationCue: 'Complete KT 4.4 Quick Recall (60%+) or Quiz',
         image: 'images/maos_china/l13_banner_little_red_book.jpg',
         archive: 'Foreign Languages Press Archive, Beijing',
         mysteryClues: [

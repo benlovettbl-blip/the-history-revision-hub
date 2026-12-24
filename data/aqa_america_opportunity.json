@@ -439,7 +439,20 @@
           "isReversed": false,
           "image": "/images/aqa_america_opportunity/l01_b1_ford_factory_cars.jpg",
           "image_alt": "Archival 1923 photograph of a Ford Model T chassis moving down an automated assembly line inside a sunlit factory",
-          "caption": "Ford Model T chassis moving along the 1923 assembly line, symbolising standardised mass production (CC BY-SA 4.0)."
+          "caption": "Ford Model T chassis moving along the 1923 assembly line, symbolising standardised mass production (CC BY-SA 4.0).",
+          "plate_tabs": [
+            {
+              "label": "Ford Factory",
+              "image": "/images/aqa_america_opportunity/l01_b1_ford_factory_cars.jpg",
+              "caption": "Ford Model T chassis moving along the 1923 assembly line, symbolising standardised mass production (CC BY-SA 4.0).",
+              "alt": "Archival 1923 photograph of a Ford Model T chassis moving down an automated assembly line inside a sunlit factory"
+            },
+            {
+              "label": "Model T Ad",
+              "image": "/images/aqa_america_opportunity/l01_cameo_model_t_advert.jpg",
+              "caption": "1920s advert showing a Ford Model T powering a small-town motion-picture projector."
+            }
+          ]
         },
         {
           "stage": 2,
@@ -3044,7 +3057,20 @@
           "isReversed": false,
           "image": "/images/aqa_america_opportunity/l03_b1_dry_agents_barrels.jpg",
           "image_alt": "Archival 1921 photograph of federal Prohibition agents using an axe to smash wooden liquor barrels into a street drain while crowds watch",
-          "caption": "Federal agents axing seized liquor barrels into a city street drain in July 1921 under the Volstead Act (LOC, Public Domain)."
+          "caption": "Federal agents axing seized liquor barrels into a city street drain in July 1921 under the Volstead Act (LOC, Public Domain).",
+          "plate_tabs": [
+            {
+              "label": "Dry Agents",
+              "image": "/images/aqa_america_opportunity/l03_b1_dry_agents_barrels.jpg",
+              "caption": "Federal agents axing seized liquor barrels into a city street drain in July 1921 under the Volstead Act (LOC, Public Domain).",
+              "alt": "Archival 1921 photograph of federal Prohibition agents using an axe to smash wooden liquor barrels into a street drain while crowds watch"
+            },
+            {
+              "label": "Copper Still",
+              "image": "/images/aqa_america_opportunity/l03_cameo_moonshine_still_seized.jpg",
+              "caption": "Federal agent inspecting a seized copper moonshine still during 1920s Prohibition (LOC)."
+            }
+          ]
         },
         {
           "stage": 2,
@@ -7023,7 +7049,20 @@
           "isReversed": false,
           "image": "/images/aqa_america_opportunity/l06_b1_fdr_fireside_chat.jpg",
           "image_alt": "Official 1933 White House portrait of newly inaugurated President Franklin D. Roosevelt",
-          "caption": "President Franklin D. Roosevelt in 1933, whose reassuring radio Fireside Chats spoke directly to sixty million anxious listeners (LOC, Public Domain)."
+          "caption": "President Franklin D. Roosevelt in 1933, whose reassuring radio Fireside Chats spoke directly to sixty million anxious listeners (LOC, Public Domain).",
+          "plate_tabs": [
+            {
+              "label": "Fireside Chat",
+              "image": "/images/aqa_america_opportunity/l06_b1_fdr_fireside_chat.jpg",
+              "caption": "President Franklin D. Roosevelt in 1933, whose reassuring radio Fireside Chats spoke directly to sixty million anxious listeners (LOC, Public Domain).",
+              "alt": "Official 1933 White House portrait of newly inaugurated President Franklin D. Roosevelt"
+            },
+            {
+              "label": "Crash Crowd",
+              "image": "/images/aqa_america_opportunity/l05_banner_wall_street_crash_1929.jpg",
+              "caption": "Crowds gathered outside the New York Stock Exchange during the October 1929 Crash (LOC)."
+            }
+          ]
         },
         {
           "stage": 2,
@@ -8252,7 +8291,20 @@
           "isReversed": false,
           "image": "/images/aqa_america_opportunity/l07_ex_okie_migrants_highway.jpg",
           "image_alt": "Archival FSA photograph by Dorothea Lange showing a stranded Missouri migrant father, mother, and children beside a broken-down car on a California road",
-          "caption": "Migrant family from Missouri stranded on a California road in 1937, photographed by Dorothea Lange (\"Broke, baby sick, and car trouble!\") (FSA/LOC, Public Domain)."
+          "caption": "Migrant family from Missouri stranded on a California road in 1937, photographed by Dorothea Lange (\"Broke, baby sick, and car trouble!\") (FSA/LOC, Public Domain).",
+          "plate_tabs": [
+            {
+              "label": "Okie Migrants",
+              "image": "/images/aqa_america_opportunity/l07_ex_okie_migrants_highway.jpg",
+              "caption": "Migrant family from Missouri stranded on a California road in 1937, photographed by Dorothea Lange (\"Broke, baby sick, and car trouble!\") (FSA/LOC, Public Domain).",
+              "alt": "Archival FSA photograph by Dorothea Lange showing a stranded Missouri migrant father, mother, and children beside a broken-down car on a California road"
+            },
+            {
+              "label": "WPA Poster",
+              "image": "/images/aqa_america_opportunity/l06_src_c_wpa_poster.jpg",
+              "caption": "“Work Pays America!” screenprint poster created by the WPA Federal Art Project (LOC)."
+            }
+          ]
         },
         {
           "stage": 2,
@@ -12146,7 +12198,20 @@
           "isReversed": false,
           "image": "/images/aqa_america_opportunity/l10_b1_brown_v_board_1954.jpg",
           "image_alt": "Archival May 1955 Supreme Court implementation decree enforcing Brown v. Board of Education school desegregation across US states",
-          "caption": "Supreme Court 1955 judgment ordering compliance with Brown v. Board of Education; fierce white southern resistance meant change required mass protest (NARA, Public Domain)."
+          "caption": "Supreme Court 1955 judgment ordering compliance with Brown v. Board of Education; fierce white southern resistance meant change required mass protest (NARA, Public Domain).",
+          "plate_tabs": [
+            {
+              "label": "Brown v Board",
+              "image": "/images/aqa_america_opportunity/l10_b1_brown_v_board_1954.jpg",
+              "caption": "Supreme Court 1955 judgment ordering compliance with Brown v. Board of Education; fierce white southern resistance meant change required mass protest (NARA, Public Domain).",
+              "alt": "Archival May 1955 Supreme Court implementation decree enforcing Brown v. Board of Education school desegregation across US states"
+            },
+            {
+              "label": "Bus 2857",
+              "image": "/images/us_civil_rights/museum_02_montgomery_bus_2857_henry_ford.jpg",
+              "caption": "Montgomery City Lines Bus No. 2857 where Rosa Parks sparked the 1955–56 Bus Boycott."
+            }
+          ]
         },
         {
           "stage": 2,
@@ -13561,7 +13626,20 @@
           "image": "/images/aqa_america_opportunity/l11_b3_watts_unrest_1965.jpg",
           "image_alt": "Aerial 1965 photograph of thick black smoke pouring above burning commercial blocks in the Watts district of Los Angeles",
           "caption": "Smoke rising across the Watts neighbourhood of Los Angeles during six days of August 1965 urban riots triggered by policing conflict and ghetto poverty (Public Domain).",
-          "pair_bridge": "Gutted Detroit streets vs official Kerner diagnosis"
+          "pair_bridge": "Gutted Detroit streets vs official Kerner diagnosis",
+          "plate_tabs": [
+            {
+              "label": "Watts 1965",
+              "image": "/images/aqa_america_opportunity/l11_b3_watts_unrest_1965.jpg",
+              "caption": "Smoke rising across the Watts neighbourhood of Los Angeles during six days of August 1965 urban riots triggered by policing conflict and ghetto poverty (Public Domain).",
+              "alt": "Aerial 1965 photograph of thick black smoke pouring above burning commercial blocks in the Watts district of Los Angeles"
+            },
+            {
+              "label": "1963 Program",
+              "image": "/images/us_civil_rights/museum_04_march_on_washington_program_1963.jpg",
+              "caption": "Official printed programme for the March on Washington for Jobs and Freedom, 28 August 1963."
+            }
+          ]
         },
         {
           "stage": 3,

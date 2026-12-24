@@ -2077,7 +2077,20 @@
           "content": "<span class=\"para-ref\">[1.1]</span> In spring **51 BC**, the death of **Ptolemy XII** handed a debt-ridden kingdom to eighteen-year-old Cleopatra and her ten-year-old brother, **Ptolemy XIII**. Before dying, Auletes sent a sealed copy of his royal will to Rome, naming the Roman people guardians of their joint rule. Yet during Cleopatra’s first years as queen, she refused to let boy-king advisers govern her.\n\n<span class=\"para-ref\">[1.2]</span> Taking the Greek cult title **Thea Philopator**, meaning \"Father-Loving Goddess\", Cleopatra dropped Ptolemy XIII’s name from official documents and minted coins alone. Soon afterwards, she sailed south up the Nile to Thebes for the installation of the sacred Buchis bull. That bold ceremony cemented loyal ties with Upper Egyptian priests while Greek courtiers in **Alexandria** grew uneasy.",
           "image": "/images/ocr_ancient/cleopatra_cover_berlin_bust.jpg",
           "image_alt": "Marble portrait bust of Queen Cleopatra VII wearing the royal diadem in the Altes Museum, Berlin",
-          "caption": "Altes Museum Berlin marble bust of Cleopatra VII wearing the broad Hellenistic diadem: aged eighteen in spring 51 BC, she moved immediately to overshadow her ten-year-old brother."
+          "caption": "Altes Museum Berlin marble bust of Cleopatra VII wearing the broad Hellenistic diadem: aged eighteen in spring 51 BC, she moved immediately to overshadow her ten-year-old brother.",
+          "plate_tabs": [
+            {
+              "label": "Berlin Bust",
+              "image": "/images/ocr_ancient/cleopatra_cover_berlin_bust.jpg",
+              "caption": "Altes Museum Berlin marble bust of Cleopatra VII wearing the broad Hellenistic diadem: aged eighteen in spring 51 BC, she moved immediately to overshadow her ten-year-old brother.",
+              "alt": "Marble portrait bust of Queen Cleopatra VII wearing the royal diadem in the Altes Museum, Berlin"
+            },
+            {
+              "label": "Ptolemy Coin",
+              "image": "/images/ocr_ancient/cleo_ptolemy_xii_coin.jpg",
+              "caption": "Silver tetradrachm of Ptolemy XII Auletes, Cleopatra’s father (BnF, Paris)."
+            }
+          ]
         },
         {
           "act": 2,
@@ -3599,6 +3612,19 @@
           "caption": "Alexandrian coin showing the Pharos Lighthouse overlooking the Great Harbour—where Caesar burned the docked Egyptian fleet in 48 BC and famously swam to safety holding dry dispatches above the waves.",
           "inlineSourceIds": [
             "src_cleo_1_3_dio_42"
+          ],
+          "plate_tabs": [
+            {
+              "label": "Pharos Coin",
+              "image": "/images/ocr_ancient/cleo_pharos_coin.jpg",
+              "caption": "Alexandrian coin showing the Pharos Lighthouse overlooking the Great Harbour—where Caesar burned the docked Egyptian fleet in 48 BC and famously swam to safety holding dry dispatches above the waves.",
+              "alt": "Alexandrian bronze coin depicting the Pharos Lighthouse at the mouth of the Great Harbour"
+            },
+            {
+              "label": "Ascalon Coin",
+              "image": "/images/ocr_ancient/cleo_portrait_coin_ascalon.jpg",
+              "caption": "Contemporary silver portrait coin of Cleopatra VII struck at Ascalon (Berlin)."
+            }
           ]
         },
         {
@@ -6516,6 +6542,19 @@
           "caption": "Ptolemaic temple architecture in Upper Egypt (Temple of Horus at Edfu): unlike earlier Ptolemies plagued by southern revolts, Cleopatra’s mastery of Egyptian and temple patronage kept Upper Egypt completely peaceful.",
           "inlineSourceIds": [
             "src_cleo_2_2_plut_27"
+          ],
+          "plate_tabs": [
+            {
+              "label": "Edfu Temple",
+              "image": "/images/ocr_ancient/cleo_edfu_temple.jpg",
+              "caption": "Ptolemaic temple architecture in Upper Egypt (Temple of Horus at Edfu): unlike earlier Ptolemies plagued by southern revolts, Cleopatra’s mastery of Egyptian and temple patronage kept Upper Egypt completely peaceful.",
+              "alt": "Towering sandstone pylon of the Ptolemaic Temple of Horus at Edfu in Upper Egypt"
+            },
+            {
+              "label": "Dendera Wall",
+              "image": "/images/ocr_ancient/cleo_dendera_stone.jpg",
+              "caption": "Temple of Hathor sandstone relief showing Cleopatra VII and Caesarion (Dendera)."
+            }
           ]
         },
         {
@@ -15273,6 +15312,19 @@
           "caption": "Marble relief of a heavy turreted war galley with Nile crocodile emblem from Praeneste (Vatican Museums), illustrating the towering fighting decks and marine shields used in late-Republican naval warfare at Actium.",
           "inlineSourceIds": [
             "src_cleo_4_2_plut_64_68"
+          ],
+          "plate_tabs": [
+            {
+              "label": "Bireme Relief",
+              "image": "/images/ocr_ancient/cleo_praeneste_bireme.jpg",
+              "caption": "Marble relief of a heavy turreted war galley with Nile crocodile emblem from Praeneste (Vatican Museums), illustrating the towering fighting decks and marine shields used in late-Republican naval warfare at Actium.",
+              "alt": "Roman marble relief from Praeneste depicting a heavy war galley with wooden deck tower and crocodile emblem on its prow"
+            },
+            {
+              "label": "Bronze Ram",
+              "image": "/images/ocr_cleopatra/cinema/c10_naval_ram_rostrum.jpg",
+              "caption": "Cast-bronze warship bow ram (rostrum) used in naval battles like Actium, 31 BC."
+            }
           ]
         },
         {

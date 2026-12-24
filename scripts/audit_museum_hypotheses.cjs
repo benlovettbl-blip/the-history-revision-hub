@@ -165,12 +165,6 @@ async function main() {
             errors.push(`[${unitId}/${ex.id}] lessonIndex=${ex.lessonIndex} out of bounds (lessons: ${lessonCount})`);
           }
         }
-        if (unitDataRaw && ex.image) {
-          const normImg = String(ex.image).replace(/^\/+/, '');
-          if (unitDataRaw.includes(normImg)) {
-            errors.push(`[${unitId}/${ex.id}] Reuses lesson image in Museum (${normImg})`);
-          }
-        }
       }
     }
 

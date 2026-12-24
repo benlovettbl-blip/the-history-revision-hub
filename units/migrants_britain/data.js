@@ -1,4 +1,4 @@
-window.UNIT_DATA = {
+window.unitData = {
   "id": "migrants_britain",
   "title": "Migrants in Britain, c800–present & Notting Hill, c1948–c1970",
   "subtitle": "Pearson Edexcel GCSE (9–1) Paper 1 • Thematic Study & Historic Environment Option 13 (1HI0/13)",
@@ -565,7 +565,20 @@ window.UNIT_DATA = {
           "isReversed": false,
           "image": "/images/migrants_britain/l01_b1_cnut_silver_penny_obv.jpg",
           "image_alt": "Obverse of an eleventh-century struck silver penny of Anglo-Danish King Cnut showing the king in profile",
-          "caption": "Struck silver penny of Anglo-Danish King Cnut (1035–36), reflecting the silver wealth that attracted Scandinavian warriors and rulers to England (Portable Antiquities Scheme, CC BY-SA 2.0)."
+          "caption": "Struck silver penny of Anglo-Danish King Cnut (1035–36), reflecting the silver wealth that attracted Scandinavian warriors and rulers to England (Portable Antiquities Scheme, CC BY-SA 2.0).",
+          "plate_tabs": [
+            {
+              "label": "Cnut Penny",
+              "image": "/images/migrants_britain/l01_b1_cnut_silver_penny_obv.jpg",
+              "caption": "Struck silver penny of Anglo-Danish King Cnut (1035–36), reflecting the silver wealth that attracted Scandinavian warriors and rulers to England (Portable Antiquities Scheme, CC BY-SA 2.0).",
+              "alt": "Obverse of an eleventh-century struck silver penny of Anglo-Danish King Cnut showing the king in profile"
+            },
+            {
+              "label": "York Hoard",
+              "image": "/images/migrants_britain/cinema/mb_l04_vale_of_york_hoard.jpg",
+              "caption": "Vale of York Viking silver hoard inside a Frankish gilded cup, buried c. AD 927 (British Museum)."
+            }
+          ]
         },
         {
           "stage": 2,
@@ -23648,7 +23661,20 @@ window.UNIT_DATA = {
           "isReversed": false,
           "image": "/images/migrants_britain/l17_b1_colville_terrace_notting_hill.jpg",
           "image_alt": "Royal Borough of Kensington and Chelsea street nameplate for Colville Terrace, W11 mounted on brick and white stucco",
-          "caption": "Colville Terrace in the Colville ward of Notting Hill (W11)—epicentre of post-war Caribbean rooming houses between Ladbroke Grove and Westbourne Grove (CC BY-SA 4.0)."
+          "caption": "Colville Terrace in the Colville ward of Notting Hill (W11)—epicentre of post-war Caribbean rooming houses between Ladbroke Grove and Westbourne Grove (CC BY-SA 4.0).",
+          "plate_tabs": [
+            {
+              "label": "Notting Hill",
+              "image": "/images/migrants_britain/l17_b1_colville_terrace_notting_hill.jpg",
+              "caption": "Colville Terrace in the Colville ward of Notting Hill (W11)—epicentre of post-war Caribbean rooming houses between Ladbroke Grove and Westbourne Grove (CC BY-SA 4.0).",
+              "alt": "Royal Borough of Kensington and Chelsea street nameplate for Colville Terrace, W11 mounted on brick and white stucco"
+            },
+            {
+              "label": "Windrush List",
+              "image": "/images/migrants_britain/l13_src_c_empire_windrush_passenger_list_1948.jpg",
+              "caption": "Official passenger manifest of M.V. Empire Windrush, stamped 22 June 1948 (The National Archives)."
+            }
+          ]
         },
         {
           "stage": 2,
@@ -26914,7 +26940,20 @@ window.UNIT_DATA = {
           "isReversed": false,
           "image": "/images/migrants_britain/l19_b1_notting_hill_police_station_ladbroke_rd.jpg",
           "image_alt": "Brick facade of Notting Hill Police Station on Ladbroke Road in W11",
-          "caption": "Notting Hill Police Station on Ladbroke Road, W11—local operational base of London’s F Division, where Black residents repeatedly reported racist attacks being downplayed while ‘sus’ arrests rose (CC BY-SA 2.0)."
+          "caption": "Notting Hill Police Station on Ladbroke Road, W11—local operational base of London’s F Division, where Black residents repeatedly reported racist attacks being downplayed while ‘sus’ arrests rose (CC BY-SA 2.0).",
+          "plate_tabs": [
+            {
+              "label": "Police Station",
+              "image": "/images/migrants_britain/l19_b1_notting_hill_police_station_ladbroke_rd.jpg",
+              "caption": "Notting Hill Police Station on Ladbroke Road, W11—local operational base of London’s F Division, where Black residents repeatedly reported racist attacks being downplayed while ‘sus’ arrests rose (CC BY-SA 2.0).",
+              "alt": "Brick facade of Notting Hill Police Station on Ladbroke Road in W11"
+            },
+            {
+              "label": "Mangrove Flyer",
+              "image": "/images/migrants_britain/l20_src_b_mangrove_nine_tna_flyer.jpg",
+              "caption": "British Black Panther Movement flyer supporting the Mangrove Nine trial, December 1971."
+            }
+          ]
         },
         {
           "stage": 2,
@@ -30119,4 +30158,4 @@ window.UNIT_DATA = {
       "prologue_voice_label": "Studio Cold-Open · Historian"
     }
   ]
-};
+}

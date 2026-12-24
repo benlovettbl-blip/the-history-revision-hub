@@ -1,5 +1,4 @@
-// Auto-generated unit module for aqa_conflict_asia (AQA Paper 1 Sec B: 8145/1B/D)
-export default {
+window.unitData = {
   "id": "aqa_conflict_asia",
   "title": "Conflict & Tension in Asia, 1950–1975",
   "subtitle": "AQA GCSE (9–1) Paper 1 Section B • Wider World Depth Study (8145/1B/D)",
@@ -3605,7 +3604,20 @@ export default {
           "image": "/images/aqa_conflict_asia/l03_b4_truman_macarthur_wake_1950.jpg",
           "image_alt": "General Douglas MacArthur and President Harry S. Truman meeting at Wake Island on 15 October 1950.",
           "caption": "MacArthur and Truman at Wake Island (15 October 1950), where MacArthur wrongly claimed China would stay out.",
-          "image_align": "left"
+          "image_align": "left",
+          "plate_tabs": [
+            {
+              "label": "Wake Island",
+              "image": "/images/aqa_conflict_asia/l03_b4_truman_macarthur_wake_1950.jpg",
+              "caption": "MacArthur and Truman at Wake Island (15 October 1950), where MacArthur wrongly claimed China would stay out.",
+              "alt": "General Douglas MacArthur and President Harry S. Truman meeting at Wake Island on 15 October 1950."
+            },
+            {
+              "label": "1953 Truce",
+              "image": "/images/aqa_conflict_asia/l04_banner_panmunjom_armistice_1953.jpg",
+              "caption": "Trilingual signature page of the 27 July 1953 Korean War Armistice signed at Panmunjom."
+            }
+          ]
         },
         {
           "id": "aqa_conflict_asia_l3_s5",
@@ -12605,7 +12617,20 @@ export default {
           "image_alt": "President Richard Nixon and Henry Kissinger reviewing papers at Camp David.",
           "caption": "President Richard Nixon conferring with adviser Henry Kissinger at Camp David on Vietnam diplomacy.",
           "image_align": "right",
-          "pair_bridge": "Nixon credibility rhetoric vs Beijing summit handshake"
+          "pair_bridge": "Nixon credibility rhetoric vs Beijing summit handshake",
+          "plate_tabs": [
+            {
+              "label": "Nixon Strategy",
+              "image": "/images/aqa_conflict_asia/l09_b1_nixon_kissinger_strategy.jpg",
+              "caption": "President Richard Nixon conferring with adviser Henry Kissinger at Camp David on Vietnam diplomacy.",
+              "alt": "President Richard Nixon and Henry Kissinger reviewing papers at Camp David."
+            },
+            {
+              "label": "1969 Lottery",
+              "image": "/images/aqa_conflict_asia/l10_s1_draft_lottery_1969.jpg",
+              "caption": "Televised 1 December 1969 U.S. Selective Service draft lottery capsule drum."
+            }
+          ]
         },
         {
           "id": "aqa_conflict_asia_l9_s2",
@@ -17151,7 +17176,20 @@ export default {
           "image": "/images/aqa_conflict_asia/l12_b2_us_troops_monsoon_swamp.jpg",
           "image_alt": "US infantry wading chest-deep through flooded swamps in South Vietnam (Army Art).",
           "caption": "US Army art showing foot soldiers wading through flooded Mekong waterways.",
-          "image_align": "left"
+          "image_align": "left",
+          "plate_tabs": [
+            {
+              "label": "Monsoon Raid",
+              "image": "/images/aqa_conflict_asia/l12_b2_us_troops_monsoon_swamp.jpg",
+              "caption": "US Army art showing foot soldiers wading through flooded Mekong waterways.",
+              "alt": "US infantry wading chest-deep through flooded swamps in South Vietnam (Army Art)."
+            },
+            {
+              "label": "1970 Poster",
+              "image": "/images/aqa_conflict_asia/l10_s3_may4_student_strike_poster_1970.jpg",
+              "caption": "May 4th 1970 student strike silkscreen poster: “Dare to Struggle, Dare to Win!”"
+            }
+          ]
         },
         {
           "id": "aqa_conflict_asia_l12_s3",

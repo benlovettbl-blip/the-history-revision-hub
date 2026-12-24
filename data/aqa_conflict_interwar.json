@@ -12701,7 +12701,20 @@
           "image": "/images/aqa_conflict_interwar/l09_b3_saar_plebiscite_1935.jpg",
           "image_alt": "January 1935 archival Bundesarchiv photograph of joyful crowds waving swastika flags during the Saar Plebiscite campaign",
           "caption": "Crowds celebrating during the January 1935 Saar Plebiscite, in which 90 per cent of voters legally chose reunion with Germany (CC BY-SA 3.0 DE).",
-          "image_align": "right"
+          "image_align": "right",
+          "plate_tabs": [
+            {
+              "label": "Saar Rally",
+              "image": "/images/aqa_conflict_interwar/l09_b3_saar_plebiscite_1935.jpg",
+              "caption": "Crowds celebrating during the January 1935 Saar Plebiscite, in which 90 per cent of voters legally chose reunion with Germany (CC BY-SA 3.0 DE).",
+              "alt": "January 1935 archival Bundesarchiv photograph of joyful crowds waving swastika flags during the Saar Plebiscite campaign"
+            },
+            {
+              "label": "Saar Stamp",
+              "image": "/images/aqa_conflict_interwar/q09_saar_plebiscite_stamp_1935.jpg",
+              "caption": "1935 Saar Plebiscite 5-franc stamp overprinted “Volksabstimmung 1935”."
+            }
+          ]
         },
         {
           "id": "aqa_conflict_interwar_l9_s4",
@@ -14269,7 +14282,20 @@
           "image": "/images/aqa_conflict_interwar/ki_edvard_benes.jpg",
           "image_alt": "Archival 1930s portrait photograph of Czechoslovak President Edvard Beneš who tried to defend Czechoslovakia’s democracy and borders",
           "caption": "Czechoslovak President Edvard Beneš, whose democratic republic was surrounded on three sides after Anschluss and threatened by Hitler’s Sudetenland demands (CC BY 4.0).",
-          "image_align": "right"
+          "image_align": "right",
+          "plate_tabs": [
+            {
+              "label": "Edvard Beneš",
+              "image": "/images/aqa_conflict_interwar/ki_edvard_benes.jpg",
+              "caption": "Czechoslovak President Edvard Beneš, whose democratic republic was surrounded on three sides after Anschluss and threatened by Hitler’s Sudetenland demands (CC BY 4.0).",
+              "alt": "Archival 1930s portrait photograph of Czechoslovak President Edvard Beneš who tried to defend Czechoslovakia’s democracy and borders"
+            },
+            {
+              "label": "Daily Mirror",
+              "image": "/images/aqa_conflict_interwar/cinema/l11_daily_mirror_chamberlain_1938.jpg",
+              "caption": "Daily Mirror front page, 15 September 1938: “Chamberlain Flying to See Hitler To-Day”."
+            }
+          ]
         }
       ],
       "workbook_stages": [
@@ -15687,7 +15713,20 @@
           "image": "/images/aqa_conflict_interwar/ki_neville_chamberlain.jpg",
           "image_alt": "1938 portrait of British Prime Minister Neville Chamberlain, chief architect of Appeasement",
           "caption": "British Prime Minister Neville Chamberlain (1938), whose policy of Appeasement initially enjoyed overwhelming backing across Britain and the Empire (Public Domain).",
-          "image_align": "right"
+          "image_align": "right",
+          "plate_tabs": [
+            {
+              "label": "Chamberlain",
+              "image": "/images/aqa_conflict_interwar/ki_neville_chamberlain.jpg",
+              "caption": "British Prime Minister Neville Chamberlain (1938), whose policy of Appeasement initially enjoyed overwhelming backing across Britain and the Empire (Public Domain).",
+              "alt": "1938 portrait of British Prime Minister Neville Chamberlain, chief architect of Appeasement"
+            },
+            {
+              "label": "1938 Ballot",
+              "image": "/images/aqa_conflict_interwar/l10_src_c_anschluss_ballot_1938.jpg",
+              "caption": "Rigged 10 April 1938 Anschluss referendum ballot contrasting a giant “Ja” with a tiny “Nein”."
+            }
+          ]
         },
         {
           "id": "aqa_conflict_interwar_l11_s2",
@@ -17254,7 +17293,20 @@
           "image": "/images/aqa_conflict_interwar/l12_b3_invasion_of_poland_1939.jpg",
           "image_alt": "September 1939 Bundesarchiv photograph of shattered trees and battle-scarred ground at Westerplatte near Danzig during the opening battle of the invasion of Poland",
           "caption": "Shattered woods of Westerplatte in Danzig (September 1939), where German shelling opened the Invasion of Poland on 1 September 1939 (CC BY-SA 3.0 DE).",
-          "image_align": "right"
+          "image_align": "right",
+          "plate_tabs": [
+            {
+              "label": "Poland 1939",
+              "image": "/images/aqa_conflict_interwar/l12_b3_invasion_of_poland_1939.jpg",
+              "caption": "Shattered woods of Westerplatte in Danzig (September 1939), where German shelling opened the Invasion of Poland on 1 September 1939 (CC BY-SA 3.0 DE).",
+              "alt": "September 1939 Bundesarchiv photograph of shattered trees and battle-scarred ground at Westerplatte near Danzig during the opening battle of the invasion of Poland"
+            },
+            {
+              "label": "Secret Pact",
+              "image": "/images/aqa_conflict_interwar/cinema/l12_secret_protocol_poland_1939.jpg",
+              "caption": "23 August 1939 Nazi–Soviet Secret Additional Protocol signed by Ribbentrop and Molotov."
+            }
+          ]
         },
         {
           "id": "aqa_conflict_interwar_l12_s4",

@@ -1,4 +1,4 @@
-export default {
+window.unitData = {
   "id": "ocr_foundations_of_rome",
   "title": "OCR Paper 2: The Foundations of Rome: From Kingship to Republic, 753–440 BC",
   "subtitle": "OCR GCSE (9–1) Ancient History • J198/02 Section A (Compulsory Longer Period Study)",
@@ -1908,7 +1908,20 @@ export default {
             "<span class=\"para-ref\">[4.2]</span> After Tatius died at Lavinium, Romulus' conflicts with neighbouring communities shifted north against two Etruscan Tiber rivals: **Fidenae** and **Veii**. At Fidenae, Livy describes Romulus hiding troops in brushwood and feigning retreat—suspiciously copying Hannibal's later Punic War tactics! Defeating Veii next, Romulus took frontier farmland (*Septem Pagi*), salt-works, and a **hundred-year truce**."
           ],
           "text": "<span class=\"para-ref\">[4.1]</span> Romulus' religious initiatives bound worship tightly to war and royal legitimacy. After slaying King Acron of Caenina in single combat, Romulus carried Acron's armour up the Capitol to found Rome's oldest shrine, **Jupiter Feretrius**. There he dedicated the first **spolia opima** ('richest spoils'). Against Tatius he vowed Jupiter Stator to halt flight, and honoured Hercules at the Ara Maxima.\n\n<span class=\"para-ref\">[4.2]</span> After Tatius died at Lavinium, Romulus' conflicts with neighbouring communities shifted north against two Etruscan Tiber rivals: **Fidenae** and **Veii**. At Fidenae, Livy describes Romulus hiding troops in brushwood and feigning retreat—suspiciously copying Hannibal's later Punic War tactics! Defeating Veii next, Romulus took frontier farmland (*Septem Pagi*), salt-works, and a **hundred-year truce**.",
-          "content": "<span class=\"para-ref\">[4.1]</span> Romulus' religious initiatives bound worship tightly to war and royal legitimacy. After slaying King Acron of Caenina in single combat, Romulus carried Acron's armour up the Capitol to found Rome's oldest shrine, **Jupiter Feretrius**. There he dedicated the first **spolia opima** ('richest spoils'). Against Tatius he vowed Jupiter Stator to halt flight, and honoured Hercules at the Ara Maxima.\n\n<span class=\"para-ref\">[4.2]</span> After Tatius died at Lavinium, Romulus' conflicts with neighbouring communities shifted north against two Etruscan Tiber rivals: **Fidenae** and **Veii**. At Fidenae, Livy describes Romulus hiding troops in brushwood and feigning retreat—suspiciously copying Hannibal's later Punic War tactics! Defeating Veii next, Romulus took frontier farmland (*Septem Pagi*), salt-works, and a **hundred-year truce**."
+          "content": "<span class=\"para-ref\">[4.1]</span> Romulus' religious initiatives bound worship tightly to war and royal legitimacy. After slaying King Acron of Caenina in single combat, Romulus carried Acron's armour up the Capitol to found Rome's oldest shrine, **Jupiter Feretrius**. There he dedicated the first **spolia opima** ('richest spoils'). Against Tatius he vowed Jupiter Stator to halt flight, and honoured Hercules at the Ara Maxima.\n\n<span class=\"para-ref\">[4.2]</span> After Tatius died at Lavinium, Romulus' conflicts with neighbouring communities shifted north against two Etruscan Tiber rivals: **Fidenae** and **Veii**. At Fidenae, Livy describes Romulus hiding troops in brushwood and feigning retreat—suspiciously copying Hannibal's later Punic War tactics! Defeating Veii next, Romulus took frontier farmland (*Septem Pagi*), salt-works, and a **hundred-year truce**.",
+          "plate_tabs": [
+            {
+              "label": "Tiber Island",
+              "image": "/images/ocr_ancient/rome_tiber_island.jpg",
+              "caption": "Controlling the River Tiber corridor drew Romulus into fierce traditioned clashes upstream at Fidenae (five miles north) and powerful Etruscan Veii (ten miles north-west).",
+              "alt": "River Tiber channel and stone bridge at Tiber Island controlling river traffic above and below Rome"
+            },
+            {
+              "label": "Hut Urn",
+              "image": "/images/ocr_ancient/rome_villanovan_hut_urn.jpg",
+              "caption": "Bronze Villanovan cremation hut urn echoing Iron Age dwellings (Met Museum)."
+            }
+          ]
         },
         {
           "act": 5,
@@ -3224,6 +3237,19 @@ export default {
           "content": "<span class=\"para-ref\">[1.1]</span> The succession of Numa ended the unpopular *interregnum* when Roman senators agreed to nominate a Sabine king. They chose **Numa Pompilius** of Cures, famed for justice, who insisted on taking bird **augury** before accepting power. Seeing war-hardened Romans needed restraint, Numa's diplomacy and religious policies instilled awe of the gods and shared Romulus' spare **farmland** among poor citizens.\n\n<span class=\"para-ref\">[1.2]</span> Claiming nightly counsel from the water-goddess **Egeria**, Numa's religious reforms created Rome's permanent state priesthoods. He appointed the **Pontifex Maximus**, special *flamines* for Jupiter, Mars, and Quirinus, salaried Vestal Virgins, and twelve dancing Salii shield-priests. Numa also introduced a twelve-month lunar calendar and shut the doors of his **Temple of Janus** across forty-three peaceful years.",
           "inlineSourceIds": [
             "src_rome_1_3_a"
+          ],
+          "plate_tabs": [
+            {
+              "label": "Vesta Temple",
+              "image": "/images/ocr_ancient/rome_temple_vesta.jpg",
+              "caption": "The circular Temple of Vesta in the Roman Forum, whose sacred undying hearth-flame and state-funded Vestal Virgins Roman tradition traced back to King Numa Pompilius.",
+              "alt": "Circular stone podium and reconstructed white marble columns of the Temple of Vesta in the Roman Forum"
+            },
+            {
+              "label": "Janus Coin",
+              "image": "/images/ocr_foundations_of_rome/cinema/c03_aes_grave_janus_prow.jpg",
+              "caption": "Heavy cast bronze Roman Republican Aes Grave coin showing Janus and a warship prow."
+            }
           ]
         },
         {
@@ -4606,6 +4632,19 @@ export default {
           "content": "<span class=\"para-ref\">[1.1]</span> The manner in which each monarch gained power shifted sharply in 616 BC with migrants from Etruscan **Tarquinii**. Wealthy Lucumo inherited a fortune from his father **Demaratus of Corinth**, an exiled Greek merchant. Barred from office in Tarquinii as a foreigner’s son, Lucumo followed his proud Etruscan wife **Tanaquil** to Rome, where Sabine Numa had once ruled.\n\n<span class=\"para-ref\">[1.2]</span> At the Janiculum Hill, an eagle lifted Lucumo’s cap and set it back down, which Tanaquil hailed as Jupiter’s promise of kingship. Renamed **Lucius Tarquinius Priscus**, he showed the importance of **personal wealth** in gaining popularity. He funded Ancus’ wars, aided plebeians, sent Ancus’ sons hunting, and canvassed openly (**ambitus**) to win **election**.",
           "inlineSourceIds": [
             "src_rome_2_1_a"
+          ],
+          "plate_tabs": [
+            {
+              "label": "Etruscan Tomb",
+              "image": "/images/ocr_ancient/rome_etruscan_spouses.jpg",
+              "caption": "Painted terracotta Sarcophagus of the Spouses from Etruscan Cerveteri (c. 520 BC, Musée du Louvre): unlike secluded classical Greek wives, elite Etruscan women dined and advised in public—illuminating Queen Tanaquil's decisive political role.",
+              "alt": "Painted terracotta Sarcophagus of the Spouses from Cerveteri showing an elite Etruscan woman and man reclining side by side on a banquet couch"
+            },
+            {
+              "label": "Bucchero Cup",
+              "image": "/images/ocr_foundations_of_rome/cinema/c04_bucchero_kantharos_met.jpg",
+              "caption": "Burnished black Etruscan bucchero kantharos drinking cup, c. 600 BC (Met Museum)."
+            }
           ]
         },
         {
@@ -6003,6 +6042,19 @@ export default {
           "content": "<span class=\"para-ref\">[2.1]</span> At the heart of Servius Tullius' reforms stood the **Census**, registering every male citizen's property wealth (measured anachronistically by Livy in later bronze *asses* coins). Driving reorganisation of the army along Greek and Etruscan lines, Servius replaced clan warbands with a **hoplite phalanx**. Wealthier citizens now fought shoulder-to-shoulder in **bronze armour** behind interlocking shields.\n\n<span class=\"para-ref\">[2.2]</span> Citizens were graded into **five property classes**, each split between younger field troops (*iuniores*) and older home guards (*seniores*). **Class I** (80 centuries) bought full bronze helmet, round shield (*clipeus*), greaves, breastplate, spear, and sword. Classes II to IV wore lighter gear, Class V carried slings, and **eighteen equites** centuries formed the elite cavalry.",
           "inlineSourceIds": [
             "src_rome_2_2_b"
+          ],
+          "plate_tabs": [
+            {
+              "label": "Mars of Todi",
+              "image": "/images/ocr_ancient/rome_mars_of_todi.jpg",
+              "caption": "Central Italian bronze warrior panoply ('Mars of Todi', Vatican Museums): sixth-century warfare shifted from aristocratic clan duels to disciplined ranks of citizen-soldiers buying their own bronze armour.",
+              "alt": "Etruscan hollow-cast bronze warrior ('Mars of Todi') wearing segmented cuirass armour"
+            },
+            {
+              "label": "Crested Helm",
+              "image": "/images/ocr_foundations_of_rome/cinema/c05_italic_bronze_helmet_met.jpg",
+              "caption": "Tall crested bronze Villanovan helmet from central Italy, 9th–8th century BC (Met Museum)."
+            }
           ]
         },
         {
@@ -7503,6 +7555,19 @@ export default {
           "content": "<span class=\"para-ref\">[5.1]</span> Evaluating the nature and origin of the **historical evidence**—both literary and archaeological sources—exposes a gulf between legend and stone. Writing centuries later, Livy and Dionysius borrowed Greek tyrant tropes: Gabii’s tallest poppies echo Herodotus’ corn-ears tale. Yet Dionysius inspected Superbus’ Gabii treaty on an oxhide shield, and **Polybius** read Rome’s 509 BC treaty with Carthage.\n\n<span class=\"para-ref\">[5.2]</span> Sixth-century archaeology confirms a wealthy royal city. The Capitoline Temple’s **62-by-53-metre tufa podium** and twin shrines at **Sant’Omobono** prove monumental building. Meanwhile, the Forum’s **Lapis Niger** naming a sacred king (*RECEI*) and Caere’s bilingual **Pyrgi Gold Tablets** around 500 BC verify real monarchs and overseas Carthaginian trade ties.",
           "inlineSourceIds": [
             "src_rome_2_3_d"
+          ],
+          "plate_tabs": [
+            {
+              "label": "Capitoline",
+              "image": "/images/ocr_ancient/rome_jupiter_capitolinus.jpg",
+              "caption": "Surviving sixth-century BC tufa stone podium of the Capitoline Temple (62m × 53m, Capitoline Museums): physical proof of monumental royal power in late sixth-century Rome alongside Sant'Omobono and the Lapis Niger.",
+              "alt": "Massive sixth-century BC squared tufa podium wall of the Temple of Jupiter Optimus Maximus in the Capitoline Museums"
+            },
+            {
+              "label": "Lapis Niger",
+              "image": "/images/ocr_foundations_of_rome/cinema/c06_lapis_niger_cippus.jpg",
+              "caption": "The Lapis Niger volcanic tufa pillar — oldest surviving Latin inscription, c. 570–550 BC."
+            }
           ]
         }
       ],
@@ -8883,7 +8948,20 @@ export default {
             "<span class=\"para-ref\">[5.2]</span> Hailed as **Publicola** ('Friend of the People'), he outlawed taking office without popular election. He also granted every citizen **provocatio**, the right of appeal to the people against a consul’s death sentence inside Rome. Alongside suffect consul Marcus Horatius and a public treasury at the **Temple of Saturn**, Rome anchored shared rule just as Tarquin marshalled Etruscan armies."
           ],
           "text": "<span class=\"para-ref\">[5.1]</span> Later in 509 BC, surviving consul **Publius Valerius** sparked kingly rumours by building a stone house high on the Velian ridge. Overnight he hired workmen to tear it down and rebuilt humbly at the foot of the slope. Entering the citizen assembly, he ordered his lictors to lower their **fasces** and remove execution axes inside Rome.\n\n<span class=\"para-ref\">[5.2]</span> Hailed as **Publicola** ('Friend of the People'), he outlawed taking office without popular election. He also granted every citizen **provocatio**, the right of appeal to the people against a consul’s death sentence inside Rome. Alongside suffect consul Marcus Horatius and a public treasury at the **Temple of Saturn**, Rome anchored shared rule just as Tarquin marshalled Etruscan armies.",
-          "content": "<span class=\"para-ref\">[5.1]</span> Later in 509 BC, surviving consul **Publius Valerius** sparked kingly rumours by building a stone house high on the Velian ridge. Overnight he hired workmen to tear it down and rebuilt humbly at the foot of the slope. Entering the citizen assembly, he ordered his lictors to lower their **fasces** and remove execution axes inside Rome.\n\n<span class=\"para-ref\">[5.2]</span> Hailed as **Publicola** ('Friend of the People'), he outlawed taking office without popular election. He also granted every citizen **provocatio**, the right of appeal to the people against a consul’s death sentence inside Rome. Alongside suffect consul Marcus Horatius and a public treasury at the **Temple of Saturn**, Rome anchored shared rule just as Tarquin marshalled Etruscan armies."
+          "content": "<span class=\"para-ref\">[5.1]</span> Later in 509 BC, surviving consul **Publius Valerius** sparked kingly rumours by building a stone house high on the Velian ridge. Overnight he hired workmen to tear it down and rebuilt humbly at the foot of the slope. Entering the citizen assembly, he ordered his lictors to lower their **fasces** and remove execution axes inside Rome.\n\n<span class=\"para-ref\">[5.2]</span> Hailed as **Publicola** ('Friend of the People'), he outlawed taking office without popular election. He also granted every citizen **provocatio**, the right of appeal to the people against a consul’s death sentence inside Rome. Alongside suffect consul Marcus Horatius and a public treasury at the **Temple of Saturn**, Rome anchored shared rule just as Tarquin marshalled Etruscan armies.",
+          "plate_tabs": [
+            {
+              "label": "Saturn Temple",
+              "image": "/images/ocr_ancient/rome_temple_saturn.jpg",
+              "caption": "Standing columns and podium of the Temple of Saturn in the Roman Forum: originally dedicated c. 497 BC at the dawn of the Republic, its stone basement housed Rome’s public state treasury (aerarium).",
+              "alt": "Eight standing stone columns of the ancient Temple of Saturn above its masonry treasury podium in the Roman Forum"
+            },
+            {
+              "label": "Satricum Stone",
+              "image": "/images/ocr_ancient/rome_lapis_satricanus.jpg",
+              "caption": "The Lapis Satricanus dedication stone naming “Poplios Valesios”, c. 500 BC."
+            }
+          ]
         }
       ],
       "workbook_stages": [
@@ -16878,4 +16956,4 @@ export default {
     }
   ],
   "cover_image_position": "center 52%"
-};
+}

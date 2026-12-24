@@ -1,4 +1,4 @@
-export default {
+window.unitData = {
   "id": "ocr_persian_empire",
   "title": "OCR Paper 1: The Persian Empire, 559–465 BC",
   "subtitle": "OCR GCSE (9–1) Ancient History • J198/01 Section A (Compulsory Period Study)",
@@ -3284,7 +3284,20 @@ export default {
           "content": "<span class=\"para-ref\">[1.1]</span> High on the grassy Murghab plain in **Persis**—where Persian riders had defeated **Astyages**—Greek iron chisels rang out across southern Iran. Around 546 BC, **Cyrus** ordered the construction of Pasargadae as his homeland royal capital. Instead of a cramped mud-brick fortress, he built airy stone halls across open parkland.\n\n<span class=\"para-ref\">[1.2]</span> Every cut block showed off the reach of Cyrus’ empire. Skilled **Lydian** and **Ionian Greek** masons from conquered Sardis laid smooth ashlar masonry in black-and-white stone, locked together with iron-and-lead clamps. Working beside **Babylonian** and Elamite carvers, they turned conquered peoples’ talents into Persian royal pride.",
           "image": "/images/ocr_ancient/persia_pasargadae_palace_p.jpg",
           "image_alt": "Tall white limestone columns and ashlar stone bases of Cyrus’ Palace P on the plain of Pasargadae",
-          "caption": "Limestone columns and smooth black-and-white ashlar plinths of Palace P (Residential Palace) at Pasargadae in Persis, crafted with Lydian and Ionian masonry techniques."
+          "caption": "Limestone columns and smooth black-and-white ashlar plinths of Palace P (Residential Palace) at Pasargadae in Persis, crafted with Lydian and Ionian masonry techniques.",
+          "plate_tabs": [
+            {
+              "label": "Pasargadae",
+              "image": "/images/ocr_ancient/persia_pasargadae_palace_p.jpg",
+              "caption": "Limestone columns and smooth black-and-white ashlar plinths of Palace P (Residential Palace) at Pasargadae in Persis, crafted with Lydian and Ionian masonry techniques.",
+              "alt": "Tall white limestone columns and ashlar stone bases of Cyrus’ Palace P on the plain of Pasargadae"
+            },
+            {
+              "label": "Croeseid Coin",
+              "image": "/images/ocr_ancient/persia_croeseid_gold_stater.jpg",
+              "caption": "Lydian gold Croeseid stater showing a roaring lion confronting a bull (Sardis, c. 560–546 BC)."
+            }
+          ]
         },
         {
           "act": 2,
@@ -6110,7 +6123,20 @@ export default {
             "literary_claim": "Cambyses stabbed the newly found Apis bull calf in the thigh, laughed at the bleeding god, whipped its priests, and forced them to bury the carcass in secret without royal rites.",
             "archaeology_label": "Saqqara Limestone Stele & Sarcophagus (Louvre IM 4133)",
             "archaeology_fact": "Dated to Year 6 of Cambyses (524 BC), the official Serapeum Apis Epitaph Stele shows Cambyses kneeling in Egyptian pharaonic dress before the Apis bull and donating a giant granite sarcophagus for its full state funeral!"
-          }
+          },
+          "plate_tabs": [
+            {
+              "label": "Saqqara Vault",
+              "image": "/images/ocr_ancient/persia_serapeum_saqqara_vault.jpg",
+              "caption": "A colossal granite Apis bull sarcophagus inside the underground vaults of the Serapeum at Saqqara near Memphis, where French archaeologist Auguste Mariette discovered Cambyses’ own Year 6 Apis Epitaph Stele.",
+              "alt": "Massive polished dark granite Apis bull sarcophagus inside an underground rock-cut gallery of the Serapeum at Saqqara"
+            },
+            {
+              "label": "Cyrus Cylinder",
+              "image": "/images/ocr_ancient/persia_cyrus_cylinder_closeup.jpg",
+              "caption": "The Cyrus Cylinder clay foundation barrel, Babylon, c. 539 BC (British Museum)."
+            }
+          ]
         },
         {
           "act": 4,
@@ -10356,7 +10382,20 @@ export default {
           "content": "<span class=\"para-ref\">[2.1]</span> Around 513 BC, Darius marched into Europe for the war with the Scythians. Samian engineer Mandrokles lashed ships together across the **Bosporus** strait so Darius’ huge army crossed from Asia, while Ionian Greek tyrants sailed ahead to bridge the wide **River Danube**. North of the Danube, however, nomadic Scythians refused to stand and fight.\n\n<span class=\"para-ref\">[2.2]</span> Burning grass and filling wells as they rode back, Scythian horse-archers wore down Darius’ columns. They even mocked him with a riddle gift of a bird, a mouse, a frog, and five arrows. Only the loyalty of **Histiaeus of Miletus**, who stopped other Greeks breaking the **Danube bridge**, saved Darius’ retreat. Even so, general Megabazus conquered Thrace and won earth and water from King Amyntas of **Macedon**.",
           "image": "/images/ocr_ancient/persia_scythian_gold_warriors.jpg",
           "image_alt": "Ancient golden Solokha comb carved with armoured Scythian horseman and foot warriors in combat",
-          "caption": "Golden Scythian comb from the Solokha royal barrow (late 5th–early 4th century BC, State Hermitage Museum), illustrating the trousered nomadic horsemen who frustrated Darius north of the Danube."
+          "caption": "Golden Scythian comb from the Solokha royal barrow (late 5th–early 4th century BC, State Hermitage Museum), illustrating the trousered nomadic horsemen who frustrated Darius north of the Danube.",
+          "plate_tabs": [
+            {
+              "label": "Scythian Gold",
+              "image": "/images/ocr_ancient/persia_scythian_gold_warriors.jpg",
+              "caption": "Golden Scythian comb from the Solokha royal barrow (late 5th–early 4th century BC, State Hermitage Museum), illustrating the trousered nomadic horsemen who frustrated Darius north of the Danube.",
+              "alt": "Ancient golden Solokha comb carved with armoured Scythian horseman and foot warriors in combat"
+            },
+            {
+              "label": "Gold Daric",
+              "image": "/images/ocr_ancient/persia_gold_daric_coin.jpg",
+              "caption": "Achaemenid gold daric (“archer”) coin introduced under Darius I."
+            }
+          ]
         },
         {
           "act": 3,
@@ -13133,6 +13172,19 @@ export default {
           "caption": "Limestone doorway jamb relief from the Palace of Xerxes (Hadish) at Persepolis: bearded Xerxes strides forward in royal robes while two attendants hold a fly-whisk and royal sun-parasol overhead.",
           "inlineSourceIds": [
             "src_persia_4_1_a"
+          ],
+          "plate_tabs": [
+            {
+              "label": "Xerxes Relief",
+              "image": "/images/ocr_ancient/persia_xerxes_relief_persepolis.jpg",
+              "caption": "Limestone doorway jamb relief from the Palace of Xerxes (Hadish) at Persepolis: bearded Xerxes strides forward in royal robes while two attendants hold a fly-whisk and royal sun-parasol overhead.",
+              "alt": "Carved limestone doorway relief of King Xerxes I attended by royal servants holding a ceremonial parasol at Persepolis"
+            },
+            {
+              "label": "Arrowheads",
+              "image": "/images/ocr_ancient/persia_thermopylae_arrowheads.jpg",
+              "caption": "Bronze Persian arrowheads and iron spearheads excavated at Thermopylae (Athens)."
+            }
           ]
         },
         {
@@ -17297,4 +17349,4 @@ export default {
       "spag_marks": 5
     }
   ]
-};
+}

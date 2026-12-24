@@ -1,5 +1,4 @@
-// Auto-generated unit module for igcse_edexcel_usa (Pearson Edexcel 4HI1 Depth Study)
-export default {
+window.unitData = {
   "id": "igcse_edexcel_usa",
   "title": "The USA, 1918–41",
   "subtitle": "Pearson Edexcel International GCSE History (4HI1/02) • Option A3",
@@ -4526,7 +4525,20 @@ export default {
           "desc": "During the war, American farmers bought new tractors and land to feed Europe.",
           "connective": "Unpaid loans soon cost hundreds of thousands their homes.",
           "prose_hash": "68658f5ab9",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> During the war, American farmers bought new tractors and land to feed Europe. Once peace returned, <strong>European competition</strong> revived and high US tariffs caused foreign buyers to stop purchasing American wheat and cotton.</p>\n<p><span class=\"para-ref\">[1.2]</span> Modern machines pumped out massive <strong>overproduction</strong> that markets could not eat. <strong>Falling crop prices</strong> slashed farm incomes in half—leaving wheat rotting in barns while farm bills stayed high.</p>"
+          "content": "<p><span class=\"para-ref\">[1.1]</span> During the war, American farmers bought new tractors and land to feed Europe. Once peace returned, <strong>European competition</strong> revived and high US tariffs caused foreign buyers to stop purchasing American wheat and cotton.</p>\n<p><span class=\"para-ref\">[1.2]</span> Modern machines pumped out massive <strong>overproduction</strong> that markets could not eat. <strong>Falling crop prices</strong> slashed farm incomes in half—leaving wheat rotting in barns while farm bills stayed high.</p>",
+          "plate_tabs": [
+            {
+              "label": "Sharecroppers",
+              "image": "/images/aqa_america_opportunity/l07_src_b_sharecroppers_1936.jpg",
+              "caption": "Rural sharecropper family—millions working the land missed out on 1920s prosperity entirely (Public Domain).",
+              "alt": "Sharecropper mother and children standing beside a simple wooden farm shack"
+            },
+            {
+              "label": "Jim Crow Sign",
+              "image": "/images/aqa_america_opportunity/l04_src_d_jim_crow_sign.jpg",
+              "caption": "“Colored Waiting Room” metal segregation sign in the interwar American South (LOC)."
+            }
+          ]
         },
         {
           "id": "igcse_edexcel_usa_l4_b2",
@@ -7223,7 +7235,20 @@ export default {
           "desc": "After Russia’s 1917 revolution, fear of communism—the Red Scare —swept America during 1919 strikes and bombings.",
           "connective": "Congress soon slammed the gates against newcomers.",
           "prose_hash": "e296c21d57",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> After Russia’s 1917 revolution, fear of communism—the <strong>Red Scare</strong>—swept America during 1919 strikes and bombings. Attorney General Mitchell Palmer launched violent <strong>Palmer Raids</strong>, arresting thousands of suspected radicals without warrants and deporting hundreds abroad.</p>\n<p><span class=\"para-ref\">[1.2]</span> Anti-immigrant fear peaked in the unfair <strong>Sacco and Vanzetti trial</strong>. Two Italian anarchist workers faced murder charges on weak evidence before a biased judge. Despite global protests, both men were executed in 1927.</p>"
+          "content": "<p><span class=\"para-ref\">[1.1]</span> After Russia’s 1917 revolution, fear of communism—the <strong>Red Scare</strong>—swept America during 1919 strikes and bombings. Attorney General Mitchell Palmer launched violent <strong>Palmer Raids</strong>, arresting thousands of suspected radicals without warrants and deporting hundreds abroad.</p>\n<p><span class=\"para-ref\">[1.2]</span> Anti-immigrant fear peaked in the unfair <strong>Sacco and Vanzetti trial</strong>. Two Italian anarchist workers faced murder charges on weak evidence before a biased judge. Despite global protests, both men were executed in 1927.</p>",
+          "plate_tabs": [
+            {
+              "label": "Red Scare",
+              "image": "/images/aqa_america_opportunity/l04_b1_red_scare_cartoon_1919.jpg",
+              "caption": "1919 Red Scare cartoon stereotyping European immigrants as dangerous anarchists threatening American freedom (Public Domain).",
+              "alt": "1919 cartoon depicting a European anarchist beside the Statue of Liberty"
+            },
+            {
+              "label": "Copper Still",
+              "image": "/images/aqa_america_opportunity/l03_cameo_moonshine_still_seized.jpg",
+              "caption": "Federal agent inspecting a seized copper moonshine still during 1920s Prohibition (LOC)."
+            }
+          ]
         },
         {
           "id": "igcse_edexcel_usa_l6_b2",
@@ -9924,7 +9949,20 @@ export default {
           "desc": "Between 1929 and 1933, over five thousand bank collapses swept America.",
           "connective": "Without national unemployment benefits, charity faced crushing crowds.",
           "prose_hash": "fc165a141d",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> Between 1929 and 1933, over five thousand <strong>bank collapses</strong> swept America. With no government insurance guarding deposits, <strong>wiped-out savings</strong> left cautious pensioners and working families penniless overnight. Terrified crowds stopped spending, starving shops and factories of customers.</p>\n<p><span class=\"para-ref\">[1.2]</span> Brutal <strong>factory closures</strong> followed fast—car output tumbled by nearly three-quarters. By early 1933, more than <strong>12 million unemployed</strong> Americans—one worker in four—roamed streets searching for any shift, while pay for those still employed dropped sharply.</p>"
+          "content": "<p><span class=\"para-ref\">[1.1]</span> Between 1929 and 1933, over five thousand <strong>bank collapses</strong> swept America. With no government insurance guarding deposits, <strong>wiped-out savings</strong> left cautious pensioners and working families penniless overnight. Terrified crowds stopped spending, starving shops and factories of customers.</p>\n<p><span class=\"para-ref\">[1.2]</span> Brutal <strong>factory closures</strong> followed fast—car output tumbled by nearly three-quarters. By early 1933, more than <strong>12 million unemployed</strong> Americans—one worker in four—roamed streets searching for any shift, while pay for those still employed dropped sharply.</p>",
+          "plate_tabs": [
+            {
+              "label": "Breadline",
+              "image": "/images/aqa_america_opportunity/l05_src_b_breadline_1931.jpg",
+              "caption": "Unemployed men queuing outside a Chicago relief kitchen offering free soup, coffee, and doughnuts, 1931 (Public Domain).",
+              "alt": "Long queue of unemployed men waiting outside a free soup, coffee, and doughnut kitchen in Chicago, 1931"
+            },
+            {
+              "label": "Crash Crowd",
+              "image": "/images/aqa_america_opportunity/l05_banner_wall_street_crash_1929.jpg",
+              "caption": "Crowds gathered outside the New York Stock Exchange during the October 1929 Crash (LOC)."
+            }
+          ]
         },
         {
           "id": "igcse_edexcel_usa_l8_b2",
@@ -12623,7 +12661,20 @@ export default {
           "desc": "Telling worried crowds they had nothing to fear but fear itself, Franklin D.",
           "connective": "Next, fifteen bold laws flew through Congress in one hundred days.",
           "prose_hash": "737a0c2172",
-          "content": "<p>[1.1] Telling fearful Americans they had nothing to fear but fear itself, <strong>Franklin D. Roosevelt</strong> immediately closed every US bank for a four-day <strong>Bank Holiday</strong>. Congress rushed through the Emergency Banking Act so inspectors reopened only sound banks backed by federal loans, calming panicked queues swiftly.</p><p>[1.2] Calm Sunday <strong>fireside chats</strong> on family radios rebuilt public trust, returning over a billion dollars in deposits within weeks. Months later, the <strong>Glass-Steagall Act</strong> separated reckless gambling from ordinary savings and launched the <strong>FDIC</strong> guaranteeing bank deposits—paired with the <strong>SEC</strong> policing Wall Street shares.</p>"
+          "content": "<p>[1.1] Telling fearful Americans they had nothing to fear but fear itself, <strong>Franklin D. Roosevelt</strong> immediately closed every US bank for a four-day <strong>Bank Holiday</strong>. Congress rushed through the Emergency Banking Act so inspectors reopened only sound banks backed by federal loans, calming panicked queues swiftly.</p><p>[1.2] Calm Sunday <strong>fireside chats</strong> on family radios rebuilt public trust, returning over a billion dollars in deposits within weeks. Months later, the <strong>Glass-Steagall Act</strong> separated reckless gambling from ordinary savings and launched the <strong>FDIC</strong> guaranteeing bank deposits—paired with the <strong>SEC</strong> policing Wall Street shares.</p>",
+          "plate_tabs": [
+            {
+              "label": "Fireside Chat",
+              "image": "/images/aqa_america_opportunity/l06_b1_fdr_fireside_chat.jpg",
+              "caption": "President Franklin D. Roosevelt—his calm radio fireside chats rebuilt public trust in America’s banking system (Public Domain).",
+              "alt": "Portrait photograph of President Franklin D. Roosevelt"
+            },
+            {
+              "label": "WPA Poster",
+              "image": "/images/aqa_america_opportunity/l06_src_c_wpa_poster.jpg",
+              "caption": "“Work Pays America!” screenprint poster created by the WPA Federal Art Project (LOC)."
+            }
+          ]
         },
         {
           "id": "igcse_edexcel_usa_l10_b2",
@@ -13971,7 +14022,20 @@ export default {
           "desc": "Measuring job gains versus ongoing unemployment exposes clear limits.",
           "connective": "Social groups experienced equally mixed gains across the 1930s.",
           "prose_hash": "a56b088b95",
-          "content": "<p>[1.1] Launching the 1935 <strong>Second New Deal</strong>, Roosevelt created the WPA hiring eight million workers on roads, schools, and arts—plus the NYA funding student jobs keeping youths in school. The <strong>Wagner Act</strong> protected trade unions, while the <strong>Social Security Act</strong> introduced America’s first federal pensions and unemployment pay.</p><p>[1.2] Backed by the Wagner Act, union membership surged past eight million by 1938 after the peaceful 44-day <strong>Flint sit-down strike</strong> forced General Motors to recognise workers. Still, unemployment only fell from twelve million in 1933 to seven million by early 1937.</p>"
+          "content": "<p>[1.1] Launching the 1935 <strong>Second New Deal</strong>, Roosevelt created the WPA hiring eight million workers on roads, schools, and arts—plus the NYA funding student jobs keeping youths in school. The <strong>Wagner Act</strong> protected trade unions, while the <strong>Social Security Act</strong> introduced America’s first federal pensions and unemployment pay.</p><p>[1.2] Backed by the Wagner Act, union membership surged past eight million by 1938 after the peaceful 44-day <strong>Flint sit-down strike</strong> forced General Motors to recognise workers. Still, unemployment only fell from twelve million in 1933 to seven million by early 1937.</p>",
+          "plate_tabs": [
+            {
+              "label": "Sharecroppers",
+              "image": "/images/aqa_america_opportunity/l07_src_b_sharecroppers_1936.jpg",
+              "caption": "Sharecropper family doorway, 1936—rural poverty and slow farm recovery persisted well after First New Deal reforms (Public Domain, FSA).",
+              "alt": "Sharecropper mother and three barefoot children standing in the doorway of a weathered cabin, 1936"
+            },
+            {
+              "label": "Blue Eagle",
+              "image": "/images/aqa_america_opportunity/l06_cameo_nra_blue_eagle.jpg",
+              "caption": "Stencilled NRA Blue Eagle “We Do Our Part” recovery emblem, 1933 (U.S. National Archives)."
+            }
+          ]
         },
         {
           "id": "igcse_edexcel_usa_l11_b2",

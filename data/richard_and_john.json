@@ -1848,7 +1848,20 @@
           "isReversed": false,
           "image": "/images/richard_and_john/l02_b1_coronation_ritual_ms.jpg",
           "image_alt": "Illuminated medieval manuscript miniature inscribed in red showing bishops placing a gold crown upon Richard I’s head during his 1189 coronation",
-          "caption": "Fourteenth-century French Chronicle miniature depicting bishops crowning King Richard I (“li rois richars fu coronez”), highlighting religious ceremony and royal legitimacy (Public Domain)."
+          "caption": "Fourteenth-century French Chronicle miniature depicting bishops crowning King Richard I (“li rois richars fu coronez”), highlighting religious ceremony and royal legitimacy (Public Domain).",
+          "plate_tabs": [
+            {
+              "label": "Coronation MS",
+              "image": "/images/richard_and_john/l02_b1_coronation_ritual_ms.jpg",
+              "caption": "Fourteenth-century French Chronicle miniature depicting bishops crowning King Richard I (“li rois richars fu coronez”), highlighting religious ceremony and royal legitimacy (Public Domain).",
+              "alt": "Illuminated medieval manuscript miniature inscribed in red showing bishops placing a gold crown upon Richard I’s head during his 1189 coronation"
+            },
+            {
+              "label": "Silver Penny",
+              "image": "/images/richard_and_john/l01_src_a_richard_i_silver_penny.jpg",
+              "caption": "Short-cross sterling silver penny struck under Richard I (PAS / British Museum)."
+            }
+          ]
         },
         {
           "stage": 2,
@@ -6009,7 +6022,20 @@
           "isReversed": false,
           "image": "/images/richard_and_john/l05_b1_vezelay_basilica_burgundy.jpg",
           "image_alt": "Romanesque stone facade and bell tower of the Basilica of Sainte-Marie-Madeleine at Vézelay in Burgundy, rallying point of the Third Crusade",
-          "caption": "Abbey Church of Saint-Marie-Madeleine at Vézelay in Burgundy, where Richard I and Philip II mustered their armies in July 1190 after swearing crusading vows (CC BY-SA 3.0)."
+          "caption": "Abbey Church of Saint-Marie-Madeleine at Vézelay in Burgundy, where Richard I and Philip II mustered their armies in July 1190 after swearing crusading vows (CC BY-SA 3.0).",
+          "plate_tabs": [
+            {
+              "label": "Vézelay",
+              "image": "/images/richard_and_john/l05_b1_vezelay_basilica_burgundy.jpg",
+              "caption": "Abbey Church of Saint-Marie-Madeleine at Vézelay in Burgundy, where Richard I and Philip II mustered their armies in July 1190 after swearing crusading vows (CC BY-SA 3.0).",
+              "alt": "Romanesque stone facade and bell tower of the Basilica of Sainte-Marie-Madeleine at Vézelay in Burgundy, rallying point of the Third Crusade"
+            },
+            {
+              "label": "Great Seal",
+              "image": "/images/richard_and_john/l02_b3_richard_i_great_seal.jpg",
+              "caption": "Richard I’s 1198 Great Seal flanked by crescent moon and star (British Library)."
+            }
+          ]
         },
         {
           "stage": 2,
@@ -13009,7 +13035,20 @@
           "image": "/images/richard_and_john/l10_b1_bramber_medieval_castle.jpg",
           "image_alt": "Tall flint and stone curtain wall and battlements of Framlingham Castle in Suffolk, seat of rebellious Bigod earls",
           "caption": "High twelfth-century curtain walls of Framlingham Castle in Suffolk, stronghold of Earl Roger Bigod, one of the East Anglian barons squeezed by royal scutages and debts before 1215 (CC BY-SA 4.0).",
-          "pair_bridge": "Tightened silver coinage vs crushing Fine Roll debts"
+          "pair_bridge": "Tightened silver coinage vs crushing Fine Roll debts",
+          "plate_tabs": [
+            {
+              "label": "Bramber Castle",
+              "image": "/images/richard_and_john/l10_b1_bramber_medieval_castle.jpg",
+              "caption": "High twelfth-century curtain walls of Framlingham Castle in Suffolk, stronghold of Earl Roger Bigod, one of the East Anglian barons squeezed by royal scutages and debts before 1215 (CC BY-SA 4.0).",
+              "alt": "Tall flint and stone curtain wall and battlements of Framlingham Castle in Suffolk, seat of rebellious Bigod earls"
+            },
+            {
+              "label": "John’s Seal",
+              "image": "/images/richard_and_john/l03_src_b_john_great_seal.jpg",
+              "caption": "King John’s surviving brown beeswax Great Seal pendant impression (British Library)."
+            }
+          ]
         },
         {
           "stage": 2,
