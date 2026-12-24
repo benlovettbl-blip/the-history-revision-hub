@@ -73,17 +73,19 @@ export function renderColdOpenLede(lesson, { isKs2 = false, renderAudioPlaybackB
     ? ` data-studio-audio="${escapeAttr(studioAudio)}" data-studio-voice-label="${escapeAttr(voiceLabel)}"`
     : '';
 
-  const voiceBadge = studioAudio
-    ? `<span class="prologue-studio-badge" style="font-size: 0.68rem; font-weight: 700; color: #0369a1; background: #e0f2fe; border: 1px solid #bae6fd; padding: 2px 8px; border-radius: 999px; text-transform: none; letter-spacing: 0;">${escapeHtml(voiceLabel)}</span>`
-    : '';
+  const voiceBadge =
+    studioAudio && !isKs2
+      ? `<span class="prologue-studio-badge" style="font-size: 0.68rem; font-weight: 700; color: #0369a1; background: #e0f2fe; border: 1px solid #bae6fd; padding: 2px 8px; border-radius: 999px; text-transform: none; letter-spacing: 0;">${escapeHtml(voiceLabel)}</span>`
+      : '';
 
+  const audioBarClass = isKs2 ? 'prologue-audio-bar ks2-prologue-audio-bar' : 'prologue-audio-bar';
   const audioBarHtml =
     typeof renderAudioPlaybackBar === 'function'
-      ? renderAudioPlaybackBar(spec.audioLabel, 'prologue-audio-bar')
+      ? renderAudioPlaybackBar(spec.audioLabel, audioBarClass)
       : '';
 
   return `
-        <div class="historical-editorial-lede"${studioAttrs}>
+        <div class="historical-editorial-lede${isKs2 ? ' is-ks2-lede' : ''}"${studioAttrs}>
           <div class="lede-eyebrow" style="display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;">
             <div style="display: inline-flex; align-items: center; gap: 8px;">
               <i class="fa-solid fa-compass"></i>

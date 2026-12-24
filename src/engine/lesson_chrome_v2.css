@@ -1263,3 +1263,88 @@ body.dark-mode .ocr-para-pill {
     display: none !important;
   }
 }
+
+/* Warm Primary Sticky Lesson Bar, Stage Rail & Museum Plate Button (KS2 only) */
+body.ks2-mode-active .sticky-lesson-header.hh-lesson-bar-v2,
+body.ks2-mode-active .hh-stage-link,
+body.ks2-mode-active .hh-bar-btn,
+body.ks2-mode-active .hh-menu-item,
+body.ks2-mode-active .hh-menu-group-label,
+body.ks2-mode-active .hh-plate-museum-btn {
+  font-family: 'Lexend', system-ui, -apple-system, sans-serif;
+}
+
+:root:not([data-theme='space'])
+  body.ks2-mode-active:not(.dark-mode):not(.hh-mobile-dark)
+  .sticky-lesson-header.hh-lesson-bar-v2 {
+  background: #fdfaf3;
+  border-bottom-color: #e2d6c3;
+  box-shadow: 0 2px 8px rgba(120, 82, 36, 0.06);
+}
+
+:root:not([data-theme='space'])
+  body.ks2-mode-active:not(.dark-mode):not(.hh-mobile-dark)
+  .sticky-lesson-header.hh-lesson-bar-v2
+  #progress-bar {
+  background: #0f766e;
+}
+
+:root:not([data-theme='space'])
+  body.ks2-mode-active:not(.dark-mode):not(.hh-mobile-dark)
+  .hh-stage-link {
+  color: #44403c;
+  font-size: 0.81rem;
+  padding: 5px 10px;
+  border-radius: 8px;
+}
+
+:root:not([data-theme='space'])
+  body.ks2-mode-active:not(.dark-mode):not(.hh-mobile-dark)
+  .hh-stage-link:hover {
+  background: #efe6d5;
+  color: #0f172a;
+}
+
+:root:not([data-theme='space'])
+  body.ks2-mode-active:not(.dark-mode):not(.hh-mobile-dark)
+  .hh-stage-link.target-current,
+:root:not([data-theme='space'])
+  body.ks2-mode-active:not(.dark-mode):not(.hh-mobile-dark)
+  .hh-stage-link[aria-current='true'] {
+  color: #115e59;
+  background: #ccfbf1;
+  border-bottom-color: #0f766e;
+}
+
+:root:not([data-theme='space'])
+  body.ks2-mode-active:not(.dark-mode):not(.hh-mobile-dark)
+  .hh-bar-btn:not(.hh-bar-btn-calm):not(.hh-bar-btn-context) {
+  background: #ffffff;
+  border-color: #d6c7b2;
+  color: #1e293b;
+  border-radius: 9px;
+}
+
+:root:not([data-theme='space'])
+  body.ks2-mode-active:not(.dark-mode):not(.hh-mobile-dark)
+  .hh-bar-btn:not(.hh-bar-btn-calm):not(.hh-bar-btn-context):hover {
+  background: #fffdf7;
+  border-color: #0f766e;
+  color: #0f766e;
+}
+
+:root:not([data-theme='space'])
+  body.ks2-mode-active:not(.dark-mode):not(.hh-mobile-dark)
+  .hh-plate-museum-btn:not(.is-solemn) {
+  background: linear-gradient(135deg, #134e4a 0%, #0f766e 100%);
+  border-color: #0f766e;
+  color: #ffffff;
+  box-shadow: 0 2px 8px rgba(15, 118, 110, 0.22);
+}
+
+:root:not([data-theme='space'])
+  body.ks2-mode-active:not(.dark-mode):not(.hh-mobile-dark)
+  .hh-plate-museum-btn:not(.is-solemn):hover {
+  background: linear-gradient(135deg, #115e59 0%, #134e4a 100%);
+  border-color: #115e59;
+}

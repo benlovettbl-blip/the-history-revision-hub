@@ -29,6 +29,9 @@ function syncScrollHiddenClass(hide, isOcr, barEl) {
 
 function buildStageAnchors(container) {
   const items = [];
+  const isKs2Chrome = Boolean(
+    typeof document !== 'undefined' && document.body?.classList.contains('ks2-mode-active'),
+  );
   const topAnchor =
     container.querySelector('#lesson-top-anchor') || document.getElementById('lesson-top-anchor');
   if (topAnchor) {
@@ -46,14 +49,22 @@ function buildStageAnchors(container) {
       if (!el.hasAttribute('tabindex')) el.setAttribute('tabindex', '-1');
       const m = String(el.id || '').match(/(\d+)$/);
       const num = m ? m[1] : String(idx + 1);
-      items.push({ id: el.id, label: `S${num}`, title: `Jump to Stage ${num}` });
+      items.push({
+        id: el.id,
+        label: isKs2Chrome ? `Stage ${num}` : `S${num}`,
+        title: `Jump to Stage ${num}`,
+      });
     });
   } else {
     const chunks = Array.from(container.querySelectorAll('.narrative-chunk'));
     chunks.slice(0, 6).forEach((el, idx) => {
       if (!el.id) el.id = `stage-banner-${idx + 1}`;
       if (!el.hasAttribute('tabindex')) el.setAttribute('tabindex', '-1');
-      items.push({ id: el.id, label: `S${idx + 1}`, title: `Jump to Stage ${idx + 1}` });
+      items.push({
+        id: el.id,
+        label: isKs2Chrome ? `Stage ${idx + 1}` : `S${idx + 1}`,
+        title: `Jump to Stage ${idx + 1}`,
+      });
     });
   }
 

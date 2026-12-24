@@ -237,8 +237,10 @@ export function initializeApp(unitData) {
       cursor: pointer;
       color: inherit;
       font-weight: inherit;
-      padding: 0 2px;
-      border-radius: 3px;
+      padding: 0 0 1px 0;
+      border-radius: 2px;
+      box-decoration-break: clone;
+      -webkit-box-decoration-break: clone;
       transition: all 0.2s ease;
     }
     .vocab-word:hover,

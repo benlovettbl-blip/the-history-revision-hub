@@ -215,17 +215,18 @@ export function syncKs2PortalState(unitId = null, unitData = null, viewName = nu
   const urlParams = new URLSearchParams(window.location.search);
   const portalParam = (urlParams.get('portal') || '').toLowerCase();
   const isKs1OrKs2Portal = portalParam === 'ks1' || portalParam === 'ks2';
-  const isLockedKs2 =
-    portalParam === 'ks2' &&
-    (urlParams.get('locked') === 'true' ||
-      urlParams.get('mode') === 'pupil' ||
-      urlParams.get('safeguard') === 'true');
+  const isLockedFlag =
+    urlParams.get('locked') === 'true' ||
+    urlParams.get('mode') === 'pupil' ||
+    urlParams.get('safeguard') === 'true';
+  const isLockedKs1 = portalParam === 'ks1' && isLockedFlag;
+  const isLockedKs2 = portalParam === 'ks2' && isLockedFlag;
 
   if (isKs1OrKs2Portal) {
     try {
       sessionStorage.setItem('hh_portal', portalParam);
     } catch (e) {}
-  } else if (!isLockedKs2) {
+  } else if (!isLockedKs2 && !isLockedKs1) {
     try {
       sessionStorage.removeItem('hh_portal');
     } catch (e) {}
@@ -238,20 +239,38 @@ export function syncKs2PortalState(unitId = null, unitData = null, viewName = nu
     activeView === 'curriculum' ||
     activeView === 'department-portal' ||
     activeView === 'competitions' ||
-    activeView === 'chess';
+    activeView === 'chess' ||
+    activeView === 'library' ||
+    activeView === 'masterpiece' ||
+    activeView === 'research-labs' ||
+    activeView === 'escape-rooms' ||
+    activeView === 'step-into';
 
-  const unitParam = isGlobalHubView
+  const rawUnitParam = isGlobalHubView
     ? null
     : unitId || urlParams.get('unit') || state.selectedUnitId || window.currentUnitId;
-  const resolvedData = isGlobalHubView
-    ? {}
-    : unitData || state.activeUnitData || window.currentUnitData || {};
+  const isGlobalMuseumAll =
+    activeView === 'museum' && (!rawUnitParam || String(rawUnitParam).toLowerCase() === 'all');
+  const unitParam = isGlobalMuseumAll || String(rawUnitParam || '').toLowerCase() === 'all' ? null : rawUnitParam;
+  const resolvedData =
+    isGlobalHubView || isGlobalMuseumAll || !unitParam
+      ? {}
+      : unitData || state.activeUnitData || window.currentUnitData || {};
 
+  const isKs1UnitContext = Boolean(
+    isLockedKs1 ||
+      (portalParam === 'ks1' && activeView === 'dashboard') ||
+      (!isGlobalHubView && !isGlobalMuseumAll && isKs1UnitId(unitParam, resolvedData)),
+  );
   const isKs2UnitContext = Boolean(
-    isLockedKs2 || (!isGlobalHubView && isKs2UnitIdentifier(unitParam, resolvedData)),
+    !isKs1UnitContext &&
+      (isLockedKs2 ||
+        (portalParam === 'ks2' && activeView === 'dashboard') ||
+        (!isGlobalHubView && !isGlobalMuseumAll && isKs2UnitIdentifier(unitParam, resolvedData))),
   );
 
   if (document.body) {
+    document.body.classList.toggle('ks1-mode-active', isKs1UnitContext);
     document.body.classList.toggle('ks2-mode-active', isKs2UnitContext);
   }
 

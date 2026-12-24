@@ -4650,12 +4650,13 @@ export function renderLessonLaunchpad({
   );
 
   const effectiveUnitId = unitId || (typeof window !== 'undefined' ? window.currentUnitId : '');
+  const isKs2Launchpad = String(effectiveUnitId || '').toLowerCase().startsWith('ks2');
 
   if (hasDoNow) {
     tabs.push({
       key: 'donow',
-      label: 'Do Now',
-      mobileLabel: 'Quick Recall',
+      label: isKs2Launchpad ? 'Quick Start' : 'Do Now',
+      mobileLabel: isKs2Launchpad ? 'Quick Start' : 'Quick Recall',
       icon: 'fa-solid fa-stopwatch icon-donow',
     });
   }
@@ -4668,8 +4669,8 @@ export function renderLessonLaunchpad({
   if (hasVocab) {
     tabs.push({
       key: 'vocab',
-      label: 'Vocab',
-      mobileLabel: 'Vocab',
+      label: isKs2Launchpad ? 'Key Words' : 'Vocab',
+      mobileLabel: isKs2Launchpad ? 'Key Words' : 'Vocab',
       icon: 'fa-solid fa-book-bookmark icon-vocab',
     });
   }
