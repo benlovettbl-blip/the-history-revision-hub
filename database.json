@@ -355721,7 +355721,21 @@
               "image_alt": "Yugoslav and Swedish soldiers of the United Nations Emergency Force (UNEF) patrolling the Sinai desert on 15 January 1957",
               "caption": "Yugoslav and Swedish peacekeepers of the newly created United Nations Emergency Force (UNEF) patrolling the Sinai Peninsula on 15 January 1957, deployed to police the Egyptian–Israeli frontier and reopen the Straits of Tiran after US financial pressure forced Anglo-French and Israeli withdrawal.",
               "isReversed": false,
-              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Instead of restoring imperial power, the secret plot provoked furious superpower anger. US President **Dwight D. Eisenhower** was outraged that allies deceived him while Soviet tanks crushed Hungary. Washington threatened to block IMF loans and collapse the pound, forcing Eden’s ceasefire on **6 November 1956**. By March 1957, invading troops withdrew as **UNEF** deployed along the border and the **Straits of Tiran** reopened to Israeli shipping.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Turning military defeat into political triumph, Nasser kept the canal and united Egypt and Syria in February 1958 into the **United Arab Republic** (UAR), leaving Britain’s empire broken. Even after Syrian officers broke away in 1961, Nasser’s *Voice of the Arabs* radio and Egyptian troops backing Yemen’s 1962 civil war kept Middle Eastern tensions high into 1963.</p>"
+              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Instead of restoring imperial power, the secret plot provoked furious superpower anger. US President **Dwight D. Eisenhower** was outraged that allies deceived him while Soviet tanks crushed Hungary. Washington threatened to block IMF loans and collapse the pound, forcing Eden’s ceasefire on **6 November 1956**. By March 1957, invading troops withdrew as **UNEF** deployed along the border and the **Straits of Tiran** reopened to Israeli shipping.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Turning military defeat into political triumph, Nasser kept the canal and united Egypt and Syria in February 1958 into the **United Arab Republic** (UAR), leaving Britain’s empire broken. Even after Syrian officers broke away in 1961, Nasser’s *Voice of the Arabs* radio and Egyptian troops backing Yemen’s 1962 civil war kept Middle Eastern tensions high into 1963.</p>",
+              "plate_tabs": [
+                {
+                  "label": "UNEF Sinai",
+                  "image": "/images/cme_plate_unef_peacekeepers_sinai_1957.jpg",
+                  "image_alt": "Yugoslav and Swedish soldiers of the United Nations Emergency Force (UNEF) patrolling the Sinai desert on 15 January 1957",
+                  "caption": "Yugoslav and Swedish peacekeepers of the newly created United Nations Emergency Force (UNEF) patrolling the Sinai Peninsula on 15 January 1957, deployed to police the Egyptian–Israeli frontier and reopen the Straits of Tiran after US financial pressure forced Anglo-French and Israeli withdrawal."
+                },
+                {
+                  "label": "UNEF Medal",
+                  "image": "/images/cme_new/museum/cme_museum_03_unef_peacekeeping_badge_1956.jpg",
+                  "image_alt": "Circular textured brass UN Emergency Force badge propped upright on frosted museum acrylic, bearing incised lettering UN EMERGENCY FORCE around a light-blue enamel UN globe disc flanked by gold olive branches and UNITED NATIONS / NATIONS UNIES.",
+                  "caption": "United Nations Emergency Force (UNEF) Peacekeeping Badge (1956–1967): Born after Suez in 1956, this blue-and-brass UN badge guarded Sinai peace for ten years."
+                }
+              ]
             }
           ],
           "draw_tasks": [],
@@ -368609,8 +368623,8 @@
                   "src": "/units/cme_new/assets/sharon_beirut_1982.jpg",
                   "image": "/units/cme_new/assets/sharon_beirut_1982.jpg",
                   "source": "/units/cme_new/assets/sharon_beirut_1982.jpg",
-                  "image_alt": "Israeli Defence Minister Ariel Sharon leaning on a concrete rooftop wall with a military map unfolded beside him, looking toward the high-rise skyline of besieged West Beirut in summer 1982.",
-                  "caption": "Israeli Defence Minister Ariel Sharon studies tactical maps overlooking besieged West Beirut during Operation Peace for Galilee, summer 1982 (Government Press Office, Israel).",
+                  "image_alt": "Israeli Defence Minister Ariel Sharon and Brigadier-General Oded Shamir standing beside a jeep during the 1982 invasion of Lebanon (Israel Defense Forces Spokesperson's Unit, CC BY-SA 3.0).",
+                  "caption": "Israeli Defence Minister Ariel Sharon and Brigadier-General Oded Shamir in Lebanon during the 1982 invasion (IDF Spokesperson's Unit, CC BY-SA 3.0).",
                   "desc": "Israel Government Press Office photograph of Ariel Sharon overlooking West Beirut, summer 1982.",
                   "provenance": "National Photo Collection of Israel, Government Press Office, Jerusalem, summer 1982.",
                   "citation": "National Photo Collection of Israel, GPO.",
@@ -368809,8 +368823,8 @@
               "src": "/units/cme_new/assets/sharon_beirut_1982.jpg",
               "image": "/units/cme_new/assets/sharon_beirut_1982.jpg",
               "source": "/units/cme_new/assets/sharon_beirut_1982.jpg",
-              "image_alt": "Israeli Defence Minister Ariel Sharon leaning on a concrete rooftop wall with a military map unfolded beside him, looking toward the high-rise skyline of besieged West Beirut in summer 1982.",
-              "caption": "Israeli Defence Minister Ariel Sharon studies tactical maps overlooking besieged West Beirut during Operation Peace for Galilee, summer 1982 (Government Press Office, Israel).",
+              "image_alt": "Israeli Defence Minister Ariel Sharon and Brigadier-General Oded Shamir standing beside a jeep during the 1982 invasion of Lebanon (Israel Defense Forces Spokesperson's Unit, CC BY-SA 3.0).",
+              "caption": "Israeli Defence Minister Ariel Sharon and Brigadier-General Oded Shamir in Lebanon during the 1982 invasion (IDF Spokesperson's Unit, CC BY-SA 3.0).",
               "desc": "Israel Government Press Office photograph of Ariel Sharon overlooking West Beirut, summer 1982.",
               "provenance": "National Photo Collection of Israel, Government Press Office, Jerusalem, summer 1982.",
               "citation": "National Photo Collection of Israel, GPO.",
@@ -375781,7 +375795,7 @@
               "id": 7,
               "text": "Israel quadruples its territory in just six days, radically changing the strategic map of the Middle East.",
               "date": "June 1967",
-              "image": "/units/cme_new/assets/palestine_1967_map.png",
+              "image": "/images/cme_gcse_map_1967_six_day_war.svg",
               "image_caption": "Israeli Territory after the 1967 War",
               "key_topic": "KT2: The Arab-Israeli Wars (1956–1979)"
             }
@@ -375796,7 +375810,7 @@
               "text": "Following the overwhelming victory in the Six Day War, Israel occupies the Sinai, Golan Heights, West Bank, and Gaza.",
               "date": "June 1967",
               "key_topic": "KT2: The Arab-Israeli Wars (1956–1979)",
-              "image": "/units/cme_new/assets/palestine_1967_map.png",
+              "image": "/images/cme_gcse_map_1967_six_day_war.svg",
               "image_caption": "Israeli Territory after the 1967 War"
             },
             {
@@ -576274,13 +576288,13 @@
             },
             {
               "stage_num": 3,
-              "title": "Eisenhower’s New Look, Khrushchev & Peaceful Coexistence",
-              "date": "1957–1960s",
-              "question": "How did ICBMs and Polaris submarines change the nuclear Arms Race?",
-              "questionHeading": "How did ICBMs and Polaris submarines change the nuclear Arms Race?",
+              "title": "Peaceful Coexistence & Eisenhower’s New Look",
+              "date": "1953–1955",
+              "question": "How did peaceful coexistence clash with Eisenhower’s New Look strategy?",
+              "questionHeading": "How did peaceful coexistence clash with Eisenhower’s New Look strategy?",
               "para_ref": "[3.1–3.2]",
               "step": 3,
-              "heading": "How did ICBMs and Polaris submarines change the nuclear Arms Race?",
+              "heading": "How did peaceful coexistence clash with Eisenhower’s New Look strategy?",
               "prose_hash": "eb4a8f0022"
             },
             {
@@ -576296,13 +576310,13 @@
             },
             {
               "stage_num": 5,
-              "title": "Limits of Peaceful Coexistence & Costs of Rivalry",
-              "date": "1961–1969",
-              "question": "How did the Apollo programme reverse Soviet space prestige by July 1969?",
-              "questionHeading": "How did the Apollo programme reverse Soviet space prestige by July 1969?",
+              "title": "Limits of Peaceful Coexistence & Secret Speech",
+              "date": "1955–1956",
+              "question": "Why did peaceful coexistence fail to stop competition or 1956 unrest?",
+              "questionHeading": "Why did peaceful coexistence fail to stop competition or 1956 unrest?",
               "para_ref": "[5.1–5.2]",
               "step": 5,
-              "heading": "How did the Apollo programme reverse Soviet space prestige by July 1969?",
+              "heading": "Why did peaceful coexistence fail to stop competition or 1956 unrest?",
               "prose_hash": "fdfddc5428"
             }
           ],
@@ -576336,12 +576350,12 @@
               },
               {
                 "stage": 3,
-                "date": "1957–1960s",
-                "title": "ICBMs, Polaris & Mutually Assured Destruction",
-                "question": "How did ICBMs and Polaris submarines change the nuclear Arms Race?",
-                "actor": "Superpowers",
-                "trigger": "Until the mid-1950s, nuclear weapons depended on slow bombers taking hours to cross oceans.",
-                "desc": "Until the mid-1950s, nuclear weapons depended on slow bombers taking hours to cross oceans.",
+                "date": "1953–1955",
+                "title": "Peaceful Coexistence & Eisenhower’s New Look",
+                "question": "How did peaceful coexistence clash with Eisenhower’s New Look strategy?",
+                "actor": "Khrushchev & Eisenhower",
+                "trigger": "Despite the 1955 Austrian State Treaty and Geneva Summit, Dulles backed Massive Retaliation using nuclear threats.",
+                "desc": "Khrushchev promoted peaceful coexistence after Stalin’s death, meeting Big Four leaders at Geneva in 1955 while Eisenhower and Dulles relied on cheaper nuclear deterrence.",
                 "connective": "Tensions soon deepened further.",
                 "step": 3,
                 "prose_hash": "eb4a8f0022"
@@ -576360,12 +576374,12 @@
               },
               {
                 "stage": 5,
-                "date": "1961–1969",
-                "title": "Kennedy’s Challenge & the Apollo Programme",
-                "question": "How did the Apollo programme reverse Soviet space prestige by July 1969?",
-                "actor": "Superpowers",
-                "trigger": "Gagarin’s flight humiliated Washington just weeks after the Bay of Pigs disaster.",
-                "desc": "Gagarin’s flight humiliated Washington just weeks after the Bay of Pigs disaster.",
+                "date": "1955–1956",
+                "title": "Limits of Peaceful Coexistence & Secret Speech",
+                "question": "Why did peaceful coexistence fail to stop competition or 1956 unrest?",
+                "actor": "Nikita Khrushchev",
+                "trigger": "Billions poured into bombs and spy planes while Khrushchev’s 1956 Secret Speech sparked demands in Poland and Hungary.",
+                "desc": "Geneva smiles never stopped superpower rivalry or draining defence budgets, and Khrushchev’s February 1956 Secret Speech unleashed unrest hitting Warsaw Pact borders.",
                 "connective": "This turning point reshaped superpower rivalry.",
                 "step": 5,
                 "prose_hash": "fdfddc5428"
@@ -582960,35 +582974,35 @@
             },
             {
               "stage_num": 3,
-              "title": "Apollo 8, Strategic Parity & Shared Fear",
-              "date": "1969–Feb 1972",
-              "question": "What were the main reasons for Détente by 1972?",
-              "questionHeading": "What were the main reasons for Détente by 1972?",
+              "title": "Nuclear Parity & Apollo 8’s Earthrise",
+              "date": "Late 1960s",
+              "question": "How did nuclear parity and Apollo 8 boost demand for arms caps?",
+              "questionHeading": "How did nuclear parity and Apollo 8 boost demand for arms caps?",
               "para_ref": "[3.1–3.2]",
               "step": 3,
-              "heading": "What were the main reasons for Détente by 1972?",
+              "heading": "How did nuclear parity and Apollo 8 boost demand for arms caps?",
               "prose_hash": "33dfb16278"
             },
             {
               "stage_num": 4,
-              "title": "Superpower Economic Strain & Vietnam Pressure",
-              "date": "1969–1972",
-              "question": "How did Ostpolitik and nuclear parity unlock Détente by 1972?",
-              "questionHeading": "How did Ostpolitik and nuclear parity unlock Détente by 1972?",
+              "title": "Vietnam Strain & Soviet Economic Trouble",
+              "date": "1969–1971",
+              "question": "Why did Vietnam costs and Soviet farm shortages push leaders toward talks?",
+              "questionHeading": "Why did Vietnam costs and Soviet farm shortages push leaders toward talks?",
               "para_ref": "[4.1–4.2]",
               "step": 4,
-              "heading": "How did Ostpolitik and nuclear parity unlock Détente by 1972?",
+              "heading": "Why did Vietnam costs and Soviet farm shortages push leaders toward talks?",
               "prose_hash": "1aaedb39b6"
             },
             {
               "stage_num": 5,
-              "title": "The Sino-Soviet Split Opens the Road to Détente",
-              "date": "26 May 1972",
-              "question": "What did SALT I achieve in May 1972—and what were its limits?",
-              "questionHeading": "What did SALT I achieve in May 1972—and what were its limits?",
+              "title": "Sino-Soviet Split & Triangular Diplomacy",
+              "date": "1969–1971",
+              "question": "How did the Sino-Soviet split unlock triangular diplomacy by 1971?",
+              "questionHeading": "How did the Sino-Soviet split unlock triangular diplomacy by 1971?",
               "para_ref": "[5.1–5.2]",
               "step": 5,
-              "heading": "What did SALT I achieve in May 1972—and what were its limits?",
+              "heading": "How did the Sino-Soviet split unlock triangular diplomacy by 1971?",
               "prose_hash": "9782648b3a"
             }
           ],
@@ -583022,36 +583036,36 @@
               },
               {
                 "stage": 3,
-                "date": "1969–Feb 1972",
-                "title": "Reasons for Détente: Economic Strain, Vietnam & China",
-                "question": "What were the main reasons for Détente by 1972?",
-                "actor": "Superpowers",
-                "trigger": "By 1969, practical pressures pushed both superpowers toward Détente —a deliberate easing of Cold War tension.",
-                "desc": "By 1969, practical pressures pushed both superpowers toward Détente —a deliberate easing of Cold War tension.",
+                "date": "Late 1960s",
+                "title": "Nuclear Parity & Apollo 8’s Earthrise",
+                "question": "How did nuclear parity and Apollo 8 boost demand for arms caps?",
+                "actor": "Superpowers & Public",
+                "trigger": "Proposed anti-ballistic missile shields threatened ruinous costs while Apollo 8 showed Earth as a fragile blue marble.",
+                "desc": "Rough nuclear parity prevented safe first strikes, and December 1968’s Apollo 8 photograph strengthened global public demand for negotiated arms limits.",
                 "connective": "Tensions soon deepened further.",
                 "step": 3,
                 "prose_hash": "33dfb16278"
               },
               {
                 "stage": 4,
-                "date": "1969–1972",
-                "title": "Ostpolitik & the Logic of Superpower Parity",
-                "question": "How did Ostpolitik and nuclear parity unlock Détente by 1972?",
-                "actor": "Superpowers",
-                "trigger": "Before Washington and Moscow shook hands in 1972, German tensions had to ease to unlock Détente.",
-                "desc": "Before Washington and Moscow shook hands in 1972, German tensions had to ease to unlock Détente.",
+                "date": "1969–1971",
+                "title": "Vietnam Strain & Soviet Economic Trouble",
+                "question": "Why did Vietnam costs and Soviet farm shortages push leaders toward talks?",
+                "actor": "Nixon & Brezhnev",
+                "trigger": "Vietnam cost $150 billion and 58,000 lives, while Soviet defence bills left empty shelves needing American wheat.",
+                "desc": "President Nixon and Henry Kissinger sought Soviet help ending Vietnam, while Leonid Brezhnev needed American wheat and Western industrial technology to ease shortages.",
                 "connective": "Tensions soon deepened further.",
                 "step": 4,
                 "prose_hash": "1aaedb39b6"
               },
               {
                 "stage": 5,
-                "date": "26 May 1972",
-                "title": "SALT I & the May 1972 Moscow Summit",
-                "question": "What did SALT I achieve in May 1972—and what were its limits?",
-                "actor": "Superpowers",
-                "trigger": "In May 1972, Richard Nixon became the first serving American president ever to visit Moscow.",
-                "desc": "In May 1972, Richard Nixon became the first serving American president ever to visit Moscow.",
+                "date": "1969–1971",
+                "title": "Sino-Soviet Split & Triangular Diplomacy",
+                "question": "How did the Sino-Soviet split unlock triangular diplomacy by 1971?",
+                "actor": "Nixon, Kissinger & Mao",
+                "trigger": "River border clashes left Moscow fearing two hostile fronts, letting Nixon open secret China talks via Pakistan.",
+                "desc": "Violent Sino-Soviet border clashes let Nixon and Kissinger play Beijing against Moscow, shifting Cold War confrontation into the pragmatic era of Détente.",
                 "connective": "This turning point reshaped superpower rivalry.",
                 "step": 5,
                 "prose_hash": "9782648b3a"
@@ -584281,8 +584295,8 @@
           "workbook_stages": [
             {
               "stage_num": 1,
-              "title": "Ostpolitik & Easing Tension in Europe",
-              "date": "1969–1971",
+              "title": "Willy Brandt’s Ostpolitik & Berlin Access",
+              "date": "1969–1972",
               "question": "Why did both superpowers feel pressure toward Détente by 1970?",
               "questionHeading": "Why did both superpowers feel pressure toward Détente by 1970?",
               "para_ref": "[1.1–1.2]",
@@ -584292,35 +584306,35 @@
             },
             {
               "stage_num": 2,
-              "title": "Nixon’s Historic Visit to China",
-              "date": "May 1972",
-              "question": "What did Nixon and Brezhnev sign in Moscow in May 1972?",
-              "questionHeading": "What did Nixon and Brezhnev sign in Moscow in May 1972?",
+              "title": "Nixon’s February 1972 Visit to China",
+              "date": "Feb 1972",
+              "question": "Why did Nixon’s February 1972 China visit push Brezhnev toward talks?",
+              "questionHeading": "Why did Nixon’s February 1972 China visit push Brezhnev toward talks?",
               "para_ref": "[2.1–2.2]",
               "step": 2,
-              "heading": "What did Nixon and Brezhnev sign in Moscow in May 1972?",
+              "heading": "Why did Nixon’s February 1972 China visit push Brezhnev toward talks?",
               "prose_hash": "ac03a6b919"
             },
             {
               "stage_num": 3,
-              "title": "Moscow Summit & SALT 1 Agreements",
-              "date": "1969–1972",
-              "question": "How did Ostpolitik ease tensions between West and East Germany?",
-              "questionHeading": "How did Ostpolitik ease tensions between West and East Germany?",
+              "title": "SALT 1 & the 1972 ABM Treaty",
+              "date": "May 1972",
+              "question": "What did the May 1972 SALT 1 and ABM treaties restrict?",
+              "questionHeading": "What did the May 1972 SALT 1 and ABM treaties restrict?",
               "para_ref": "[3.1–3.2]",
               "step": 3,
-              "heading": "How did Ostpolitik ease tensions between West and East Germany?",
+              "heading": "What did the May 1972 SALT 1 and ABM treaties restrict?",
               "prose_hash": "85fccdce1a"
             },
             {
               "stage_num": 4,
-              "title": "Basic Principles & Superpower Cooperation",
-              "date": "Feb 1972",
-              "question": "Why did Nixon’s 1972 visit to China worry Soviet leader Brezhnev?",
-              "questionHeading": "Why did Nixon’s 1972 visit to China worry Soviet leader Brezhnev?",
+              "title": "Basic Principles Agreement & Cooperation",
+              "date": "May 1972",
+              "question": "How did the Basic Principles Agreement and trade calm superpower ties?",
+              "questionHeading": "How did the Basic Principles Agreement and trade calm superpower ties?",
               "para_ref": "[4.1–4.2]",
               "step": 4,
-              "heading": "Why did Nixon’s 1972 visit to China worry Soviet leader Brezhnev?",
+              "heading": "How did the Basic Principles Agreement and trade calm superpower ties?",
               "prose_hash": "da579bef42"
             },
             {
@@ -584341,48 +584355,48 @@
             "stages": [
               {
                 "stage": 1,
-                "date": "1969–1971",
-                "title": "Superpower Pressures Behind Détente",
+                "date": "1969–1972",
+                "title": "Willy Brandt’s Ostpolitik & Berlin Access",
                 "question": "Why did both superpowers feel pressure toward Détente by 1970?",
                 "actor": "Superpowers",
-                "trigger": "By 1970, Vietnam’s endless bills ($150 billion and 58,000 US lives) weighed heavily on Richard Nixon and Henry Kissinger in the USA .",
-                "desc": "By 1970, Vietnam’s endless bills ($150 billion and 58,000 US lives) weighed heavily on Richard Nixon and Henry Kissinger in the USA.",
+                "trigger": "1970 treaties with Moscow and Warsaw accepted post-1945 frontiers, followed by 1971’s Four-Power Berlin Agreement.",
+                "desc": "West German Chancellor Willy Brandt championed Ostpolitik, securing Western access into West Berlin and official mutual recognition under December 1972’s Basic Treaty.",
                 "connective": "Tensions soon deepened further.",
                 "step": 1,
                 "prose_hash": "3859365338"
               },
               {
                 "stage": 2,
-                "date": "May 1972",
-                "title": "The Moscow Summit & SALT 1 Agreements",
-                "question": "What did Nixon and Brezhnev sign in Moscow in May 1972?",
-                "actor": "Superpowers",
-                "trigger": "Inside Moscow’s gilded Kremlin hall in May 1972, Nixon and Brezhnev signed SALT 1 , their first nuclear arms cap.",
-                "desc": "Inside Moscow’s gilded Kremlin hall in May 1972, Nixon and Brezhnev signed SALT 1, their first nuclear arms cap.",
+                "date": "Feb 1972",
+                "title": "Nixon’s February 1972 Visit to China",
+                "question": "Why did Nixon’s February 1972 China visit push Brezhnev toward talks?",
+                "actor": "Nixon, Mao & Brezhnev",
+                "trigger": "Meeting Mao Zedong and issuing the Shanghai Communiqué alarmed Moscow about a possible US–China alignment.",
+                "desc": "Landing in Beijing ended twenty-two years of frozen hostility, pushing fearful Soviet leader Leonid Brezhnev to host Nixon in Moscow three months later.",
                 "connective": "Tensions soon deepened further.",
                 "step": 2,
                 "prose_hash": "ac03a6b919"
               },
               {
                 "stage": 3,
-                "date": "1969–1972",
-                "title": "Ostpolitik & European Relaxation (1969–72)",
-                "question": "How did Ostpolitik ease tensions between West and East Germany?",
-                "actor": "Superpowers",
-                "trigger": "Alongside superpower talks, West German Chancellor Willy Brandt launched Ostpolitik from 1969 to improve relations with communist neighbours.",
-                "desc": "Alongside superpower talks, West German Chancellor Willy Brandt launched Ostpolitik from 1969 to improve relations with communist neighbours.",
+                "date": "May 1972",
+                "title": "SALT 1 & the 1972 ABM Treaty",
+                "question": "What did the May 1972 SALT 1 and ABM treaties restrict?",
+                "actor": "Nixon & Brezhnev",
+                "trigger": "The five-year Interim Agreement froze ICBM and submarine launchers, while the ABM Treaty capped defensive sites at two.",
+                "desc": "Inside the Kremlin, Nixon and Brezhnev signed SALT 1, locking in rough nuclear parity and easing fears of a destabilising anti-ballistic missile shield race.",
                 "connective": "Tensions soon deepened further.",
                 "step": 3,
                 "prose_hash": "85fccdce1a"
               },
               {
                 "stage": 4,
-                "date": "Feb 1972",
-                "title": "Nixon’s Visit to China (February 1972)",
-                "question": "Why did Nixon’s 1972 visit to China worry Soviet leader Brezhnev?",
-                "actor": "Superpowers",
-                "trigger": "Exploiting the bitter Sino-Soviet split, President Richard Nixon stunned the world with Nixon’s visit to China in February 1972.",
-                "desc": "Exploiting the bitter Sino-Soviet split, President Richard Nixon stunned the world with Nixon’s visit to China in February 1972.",
+                "date": "May 1972",
+                "title": "Basic Principles Agreement & Cooperation",
+                "question": "How did the Basic Principles Agreement and trade calm superpower ties?",
+                "actor": "Washington & Moscow",
+                "trigger": "Both powers pledged calm negotiation, massive grain shipments, and joint Apollo–Soyuz space docking plans.",
+                "desc": "Signed on 29 May 1972, the Basic Principles Agreement paired nuclear limits with practical grain trade and space cooperation, creating the calmest ties since 1945.",
                 "connective": "Tensions soon deepened further.",
                 "step": 4,
                 "prose_hash": "da579bef42"
@@ -595424,11 +595438,11 @@
               "stage_num": 1,
               "title": "Goebbels, Rallies, Radio, Press & Book Burnings",
               "date": "1933–1939",
-              "question": "How did Goebbels’s Ministry control everything Germans read, heard, and saw?",
-              "questionHeading": "How did Goebbels’s Ministry control everything Germans read, heard, and saw?",
+              "question": "How did Goebbels’s Ministry control culture, books, and state radio?",
+              "questionHeading": "How did Goebbels’s Ministry control culture, books, and state radio?",
               "para_ref": "[1.1–1.2]",
               "step": 1,
-              "heading": "How did Goebbels’s Ministry control everything Germans read, heard, and saw?",
+              "heading": "How did Goebbels’s Ministry control culture, books, and state radio?",
               "prose_hash": "23b55db1e7"
             },
             {
@@ -595484,10 +595498,10 @@
                 "stage": 1,
                 "date": "1933–1939",
                 "title": "Goebbels, Rallies, Radio, Press & Book Burnings",
-                "question": "How did Goebbels’s Ministry control everything Germans read, heard, and saw?",
+                "question": "How did Goebbels’s Ministry control culture, books, and state radio?",
                 "actor": "Joseph Goebbels",
-                "trigger": "Goebbels controlled newspapers, banned books, staged huge rallies, and filled homes with cheap state radios.",
-                "desc": "In March 1933, Hitler appointed Joseph Goebbels to lead the Ministry of Enlightenment and Propaganda.",
+                "trigger": "Censorship, book burnings, Nuremberg rallies, Riefenstahl films, and cheap state radios reached 70 per cent of homes.",
+                "desc": "Joseph Goebbels led the Ministry of Enlightenment and Propaganda, pairing strict censorship and the Reich Chamber of Culture with rallies, films, and state radios.",
                 "connective": "At the same time, propaganda fuelled escalating attacks on Jewish citizens.",
                 "step": 1,
                 "prose_hash": "23b55db1e7"
@@ -600808,13 +600822,13 @@
             },
             {
               "stage_num": 3,
-              "title": "Women in War Factories & Forced Foreign Labour",
-              "date": "1942–1945",
-              "question": "Who kept Germany’s wartime factories and mines running by 1943–1944?",
-              "questionHeading": "Who kept Germany’s wartime factories and mines running by 1943–1944?",
+              "title": "Occupied Territories & the Final Solution",
+              "date": "1939–1945",
+              "question": "How did Nazi rule exploit occupied territories and escalate the Final Solution?",
+              "questionHeading": "How did Nazi rule exploit occupied territories and escalate the Final Solution?",
               "para_ref": "[3.1–3.2]",
               "step": 3,
-              "heading": "Who kept Germany’s wartime factories and mines running by 1943–1944?",
+              "heading": "How did Nazi rule exploit occupied territories and escalate the Final Solution?",
               "prose_hash": "6a3bdca7be"
             },
             {
@@ -600870,12 +600884,12 @@
               },
               {
                 "stage": 3,
-                "date": "1942–1945",
-                "title": "Women in War Factories & Forced Foreign Labour",
-                "question": "Who kept Germany’s wartime factories and mines running by 1943–1944?",
-                "actor": "Workers & Captives",
-                "trigger": "German women filled munitions lines while over seven million enslaved foreign labourers powered war farms and mines.",
-                "desc": "With millions of German men fighting across occupied territories, Hitler reluctantly ordered women to work in war factories and munitions plants, registering women aged 17–45 from 1943.",
+                "date": "1939–1945",
+                "title": "Occupied Territories & the Final Solution",
+                "question": "How did Nazi rule exploit occupied territories and escalate the Final Solution?",
+                "actor": "SS & Occupied Peoples",
+                "trigger": "Vichy collaboration contrasted with Poland’s brutal General Government, seven million forced foreign labourers, ghettos, and Wannsee.",
+                "desc": "Across occupied territories, Nazi officials exploited forced labour and food before the January 1942 Wannsee Conference launched the systematic Final Solution across extermination camps.",
                 "connective": "Above German cities, Allied bombers began burning whole districts to ash.",
                 "step": 3,
                 "prose_hash": "6a3bdca7be"
@@ -602572,35 +602586,35 @@
             },
             {
               "stage_num": 3,
-              "title": "The Black Period of Surgery & Ward Infection",
-              "date": "1865–1867",
-              "question": "How did Joseph Lister apply Germ Theory to create antiseptic surgery in 1865?",
-              "questionHeading": "How did Joseph Lister apply Germ Theory to create antiseptic surgery in 1865?",
+              "title": "The Black Period of Surgery",
+              "date": "1847–1865",
+              "question": "Why did pain-free surgery trigger the deadly Black Period of Surgery?",
+              "questionHeading": "Why did pain-free surgery trigger the deadly Black Period of Surgery?",
               "para_ref": "[3.1–3.2]",
               "step": 3,
-              "heading": "How did Joseph Lister apply Germ Theory to create antiseptic surgery in 1865?",
+              "heading": "Why did pain-free surgery trigger the deadly Black Period of Surgery?",
               "prose_hash": "b68c05b139"
             },
             {
               "stage_num": 4,
-              "title": "Barriers to Progress & Resistance to Change",
-              "date": "1867–1875",
-              "question": "Why did many British surgeons initially oppose Lister’s antiseptic methods?",
-              "questionHeading": "Why did many British surgeons initially oppose Lister’s antiseptic methods?",
+              "title": "Early Victorian Barriers to Progress",
+              "date": "c.1848–1865",
+              "question": "Which barriers slowed early Victorian medicine?",
+              "questionHeading": "Which barriers slowed early Victorian medicine?",
               "para_ref": "[4.1–4.2]",
               "step": 4,
-              "heading": "Why did many British surgeons initially oppose Lister’s antiseptic methods?",
+              "heading": "Which barriers slowed early Victorian medicine?",
               "prose_hash": "3f414d9d98"
             },
             {
               "stage_num": 5,
-              "title": "Women Doctors: Garrett Anderson & Jex-Blake",
-              "date": "1880s–1890s",
-              "question": "How did surgery evolve from Lister’s antiseptics to aseptic theatres by 1900?",
-              "questionHeading": "How did surgery evolve from Lister’s antiseptics to aseptic theatres by 1900?",
+              "title": "Women Enter Victorian Medicine",
+              "date": "1865–1876",
+              "question": "How did Elizabeth Garrett Anderson and Sophia Jex-Blake open medicine to women?",
+              "questionHeading": "How did Elizabeth Garrett Anderson and Sophia Jex-Blake open medicine to women?",
               "para_ref": "[5.1–5.2]",
               "step": 5,
-              "heading": "How did surgery evolve from Lister’s antiseptics to aseptic theatres by 1900?",
+              "heading": "How did Elizabeth Garrett Anderson and Sophia Jex-Blake open medicine to women?",
               "prose_hash": "c4be4e305d"
             }
           ],
@@ -602634,36 +602648,36 @@
               },
               {
                 "stage": 3,
-                "date": "1865–1867",
-                "title": "Joseph Lister & Carbolic Acid Antiseptics",
-                "question": "How did Joseph Lister apply Germ Theory to create antiseptic surgery in 1865?",
-                "actor": "British Doctors & Reformers",
-                "trigger": "The breakthrough against infection came from Glasgow surgeon Joseph Lister .",
-                "desc": "The breakthrough against infection came from Glasgow surgeon Joseph Lister.",
+                "date": "1847–1865",
+                "title": "The Black Period of Surgery",
+                "question": "Why did pain-free surgery trigger the deadly Black Period of Surgery?",
+                "actor": "Victorian Surgeons",
+                "trigger": "Unconscious patients let surgeons cut deeper inside bodies using unwashed hands, dirty tools, and blood-caked coats.",
+                "desc": "Refusing to accept invisible microbes, surgeons introduced fatal infection, gangrene, and blood poisoning, pushing hospital amputation death rates up near fifty per cent.",
                 "connective": "New evidence soon pushed reform further.",
                 "step": 3,
                 "prose_hash": "b68c05b139"
               },
               {
                 "stage": 4,
-                "date": "1867–1875",
-                "title": "Opposition to Joseph Lister’s Methods",
-                "question": "Why did many British surgeons initially oppose Lister’s antiseptic methods?",
-                "actor": "British Doctors & Reformers",
-                "trigger": "Despite publishing dramatic survival numbers in The Lancet , Lister met fierce opposition to Lister across Britain.",
-                "desc": "Despite publishing dramatic survival numbers in The Lancet, Lister met fierce opposition to Lister across Britain.",
+                "date": "c.1848–1865",
+                "title": "Early Victorian Barriers to Progress",
+                "question": "Which barriers slowed early Victorian medicine?",
+                "actor": "Physicians & Taxpayers",
+                "trigger": "Physicians blamed miasma amid weak microscopes, while laissez-faire taxpayers refused funds and senior surgeons blocked change.",
+                "desc": "Early Victorian medicine lacked reliable science, relying on old textbooks until reformers like Simpson, Nightingale, and John Snow used statistical evidence.",
                 "connective": "New evidence soon pushed reform further.",
                 "step": 4,
                 "prose_hash": "3f414d9d98"
               },
               {
                 "stage": 5,
-                "date": "1880s–1890s",
-                "title": "Aseptic Operating Theatres & Women Doctors",
-                "question": "How did surgery evolve from Lister’s antiseptics to aseptic theatres by 1900?",
-                "actor": "British Doctors & Reformers",
-                "trigger": "By the 1880s, Lister’s chemical sprays evolved into aseptic surgery , keeping all germs out before cutting began.",
-                "desc": "By the 1880s, Lister’s chemical sprays evolved into aseptic surgery, keeping all germs out before cutting began.",
+                "date": "1865–1876",
+                "title": "Women Enter Victorian Medicine",
+                "question": "How did Elizabeth Garrett Anderson and Sophia Jex-Blake open medicine to women?",
+                "actor": "Female Pioneers",
+                "trigger": "Garrett Anderson won the 1865 Apothecaries licence while Jex-Blake’s Edinburgh Seven lobbied for the 1876 Medical Act.",
+                "desc": "Shut out of male universities, persistent campaigning by Elizabeth Garrett Anderson and Sophia Jex-Blake finally won legal licensing for female doctors in 1876.",
                 "connective": "This advance shaped medicine by 1948.",
                 "step": 5,
                 "prose_hash": "c4be4e305d"
@@ -609153,24 +609167,24 @@
           "workbook_stages": [
             {
               "stage_num": 1,
-              "title": "Pasteur’s Vaccines & Almroth Wright",
-              "date": "1861–1875",
-              "question": "How did Louis Pasteur prove Germ Theory (1861) over spontaneous generation?",
-              "questionHeading": "How did Louis Pasteur prove Germ Theory (1861) over spontaneous generation?",
+              "title": "Vaccines for Anthrax, Rabies & Typhoid",
+              "date": "1879–1896",
+              "question": "How did Pasteur and Almroth Wright turn weak microbes into vaccines?",
+              "questionHeading": "How did Pasteur and Almroth Wright turn weak microbes into vaccines?",
               "para_ref": "[1.1–1.2]",
               "step": 1,
-              "heading": "How did Louis Pasteur prove Germ Theory (1861) over spontaneous generation?",
+              "heading": "How did Pasteur and Almroth Wright turn weak microbes into vaccines?",
               "prose_hash": "d023d16c83"
             },
             {
               "stage_num": 2,
-              "title": "Röntgen’s X-Rays & Landsteiner’s Blood Groups",
-              "date": "1876–1883",
-              "question": "How did Robert Koch advance microbe hunting between 1876 and 1883?",
-              "questionHeading": "How did Robert Koch advance microbe hunting between 1876 and 1883?",
+              "title": "X-Rays & ABO Blood Groups",
+              "date": "1895–1901",
+              "question": "How did Röntgen’s X-rays and Landsteiner’s blood groups transform surgery?",
+              "questionHeading": "How did Röntgen’s X-rays and Landsteiner’s blood groups transform surgery?",
               "para_ref": "[2.1–2.2]",
               "step": 2,
-              "heading": "How did Robert Koch advance microbe hunting between 1876 and 1883?",
+              "heading": "How did Röntgen’s X-rays and Landsteiner’s blood groups transform surgery?",
               "prose_hash": "d48a21c4c4"
             },
             {
@@ -609213,24 +609227,24 @@
             "stages": [
               {
                 "stage": 1,
-                "date": "1861–1875",
-                "title": "Louis Pasteur’s Germ Theory (1861)",
-                "question": "How did Louis Pasteur prove Germ Theory (1861) over spontaneous generation?",
-                "actor": "British Doctors & Reformers",
-                "trigger": "In 1860, most British doctors still blamed sickness on miasma (bad smells) or spontaneous generation , the mistaken belief that rotting food or.",
-                "desc": "In 1860, most British doctors still blamed sickness on miasma (bad smells) or spontaneous generation, the mistaken belief that rotting food or flesh magically created germs.",
+                "date": "1879–1896",
+                "title": "Vaccines for Anthrax, Rabies & Typhoid",
+                "question": "How did Pasteur and Almroth Wright turn weak microbes into vaccines?",
+                "actor": "Pasteur & Wright",
+                "trigger": "Charles Chamberland’s aged chicken cholera germs inspired anthrax, rabies, and Britain’s 1896 typhoid vaccines.",
+                "desc": "Weakened microbes trained bodies safely against lethal doses, saving nine-year-old Joseph Meister from rabies and protecting thousands of British troops from typhoid.",
                 "connective": "New evidence soon pushed reform further.",
                 "step": 1,
                 "prose_hash": "d023d16c83"
               },
               {
                 "stage": 2,
-                "date": "1876–1883",
-                "title": "Robert Koch’s Microbe Hunting (Anthrax, TB, Cholera)",
-                "question": "How did Robert Koch advance microbe hunting between 1876 and 1883?",
-                "actor": "British Doctors & Reformers",
-                "trigger": "Pasteur proved germs caused decay, yet had not linked single microbes to specific human illnesses.",
-                "desc": "Pasteur proved germs caused decay, yet had not linked single microbes to specific human illnesses.",
+                "date": "1895–1901",
+                "title": "X-Rays & ABO Blood Groups",
+                "question": "How did Röntgen’s X-rays and Landsteiner’s blood groups transform surgery?",
+                "actor": "Röntgen & Landsteiner",
+                "trigger": "X-rays photographed bones inside living flesh while ABO blood groups explained why random transfusions clotted fatally.",
+                "desc": "Wilhelm Röntgen’s 1895 X-rays located bullets and fractures before surgery, and Karl Landsteiner’s 1901 ABO discovery unlocked safe matched blood transfusions.",
                 "connective": "New evidence soon pushed reform further.",
                 "step": 2,
                 "prose_hash": "d48a21c4c4"
@@ -615818,13 +615832,13 @@
             },
             {
               "stage_num": 5,
-              "title": "D-Day Allied Victory & Post-War Penicillin (1944–1948)",
-              "date": "1944–1948",
-              "question": "How did penicillin help Allied soldiers and post-war NHS patients by 1948?",
-              "questionHeading": "How did penicillin help Allied soldiers and post-war NHS patients by 1948?",
+              "title": "D-Day Penicillin & Resistance Warning",
+              "date": "1944–1945",
+              "question": "How did D-Day penicillin save lives and what did Fleming warn in 1945?",
+              "questionHeading": "How did D-Day penicillin save lives and what did Fleming warn in 1945?",
               "para_ref": "[5.1–5.2]",
               "step": 5,
-              "heading": "How did penicillin help Allied soldiers and post-war NHS patients by 1948?",
+              "heading": "How did D-Day penicillin save lives and what did Fleming warn in 1945?",
               "prose_hash": "19ac3892ef"
             }
           ],
@@ -615882,12 +615896,12 @@
               },
               {
                 "stage": 5,
-                "date": "1944–1948",
-                "title": "D-Day Allied Victory & Post-War Penicillin (1944–1948)",
-                "question": "How did penicillin help Allied soldiers and post-war NHS patients by 1948?",
-                "actor": "British Doctors & Reformers",
-                "trigger": "By June 1944, mass-made penicillin reached every Allied unit landing in Normandy—saving thousands of wounded soldiers from fatal wound infections.",
-                "desc": "By June 1944, mass-made penicillin reached every Allied unit landing in Normandy—saving thousands of wounded soldiers from fatal wound infections.",
+                "date": "1944–1945",
+                "title": "D-Day Penicillin & Resistance Warning",
+                "question": "How did D-Day penicillin save lives and what did Fleming warn in 1945?",
+                "actor": "Allied Medics & Fleming",
+                "trigger": "2.3 million doses slashed gangrene and amputations, while Fleming warned half-finished courses breed antibiotic resistance.",
+                "desc": "American factories shipped 2.3 million pure doses for Normandy in June 1944, and in 1945 Fleming, Florey, and Chain shared the Nobel Prize for Medicine.",
                 "connective": "This advance shaped medicine by 1948.",
                 "step": 5,
                 "prose_hash": "19ac3892ef"
@@ -617079,13 +617093,13 @@
           "workbook_stages": [
             {
               "stage_num": 1,
-              "title": "WWII Surgery: McIndoe & Dried Blood Plasma",
-              "date": "1906–1909",
-              "question": "Why was Salvarsan 606 termed the first \"magic bullet\"?",
-              "questionHeading": "Why was Salvarsan 606 termed the first \"magic bullet\"?",
+              "title": "WWII Burns Surgery & Freeze-Dried Plasma",
+              "date": "1939–1945",
+              "question": "How did Archibald McIndoe and freeze-dried plasma transform WWII surgery?",
+              "questionHeading": "How did Archibald McIndoe and freeze-dried plasma transform WWII surgery?",
               "para_ref": "[1.1–1.2]",
               "step": 1,
-              "heading": "Why was Salvarsan 606 termed the first \"magic bullet\"?",
+              "heading": "How did Archibald McIndoe and freeze-dried plasma transform WWII surgery?",
               "prose_hash": "57b81e610c"
             },
             {
@@ -617101,13 +617115,13 @@
             },
             {
               "stage_num": 3,
-              "title": "Interwar Public Health: Ministry of Health & Housing",
-              "date": "1911–1945",
-              "question": "How did unequal care before 1948 and WWII boost demand for universal care?",
-              "questionHeading": "How did unequal care before 1948 and WWII boost demand for universal care?",
+              "title": "Interwar Public Health & Housing Acts",
+              "date": "1918–1939",
+              "question": "How did interwar health and housing acts widen state care after 1918?",
+              "questionHeading": "How did interwar health and housing acts widen state care after 1918?",
               "para_ref": "[3.1–3.2]",
               "step": 3,
-              "heading": "How did unequal care before 1948 and WWII boost demand for universal care?",
+              "heading": "How did interwar health and housing acts widen state care after 1918?",
               "prose_hash": "2e0ae84b04"
             },
             {
@@ -617139,12 +617153,12 @@
             "stages": [
               {
                 "stage": 1,
-                "date": "1906–1909",
-                "title": "Paul Ehrlich & Salvarsan 606 (1906–1909)",
-                "question": "Why was Salvarsan 606 termed the first \"magic bullet\"?",
-                "actor": "British Doctors & Reformers",
-                "trigger": "Once Robert Koch showed how to stain and spot single germs, German scientist Paul Ehrlich led new advances in medicines by hunting magic bullets .",
-                "desc": "Once Robert Koch showed how to stain and spot single germs, German scientist Paul Ehrlich led new advances in medicines by hunting magic bullets.",
+                "date": "1939–1945",
+                "title": "WWII Burns Surgery & Freeze-Dried Plasma",
+                "question": "How did Archibald McIndoe and freeze-dried plasma transform WWII surgery?",
+                "actor": "McIndoe & Blood Service",
+                "trigger": "Saline baths, skin grafts, and the Guinea Pig Club healed burns while dried plasma needed zero refrigeration.",
+                "desc": "At East Grinstead, New Zealand surgeon Archibald McIndoe rebuilt burned RAF pilots, while Britain’s National Blood Transfusion Service rescued shocked casualties worldwide.",
                 "connective": "New evidence soon pushed reform further.",
                 "step": 1,
                 "prose_hash": "57b81e610c"
@@ -617163,12 +617177,12 @@
               },
               {
                 "stage": 3,
-                "date": "1911–1945",
-                "title": "Unequal Access & The Wartime Emergency Medical Service (1911–1945)",
-                "question": "How did unequal care before 1948 and WWII boost demand for universal care?",
-                "actor": "British Doctors & Reformers",
-                "trigger": "Despite stronger drugs, access to care in Britain before 1948 stayed deeply unfair under the 1911 National Insurance Act .",
-                "desc": "Despite stronger drugs, access to care in Britain before 1948 stayed deeply unfair under the 1911 National Insurance Act.",
+                "date": "1918–1939",
+                "title": "Interwar Public Health & Housing Acts",
+                "question": "How did interwar health and housing acts widen state care after 1918?",
+                "actor": "Parliament & Councils",
+                "trigger": "The 1918 Maternity Act, 1919 Ministry of Health, 1919 Addison Act, and 1930s slum clearance expanded state action.",
+                "desc": "Peacetime governments trained midwives, built council homes fit for heroes, and cleared slums, though uneven 1911 National Insurance still left families facing steep bills.",
                 "connective": "New evidence soon pushed reform further.",
                 "step": 3,
                 "prose_hash": "2e0ae84b04"
@@ -630983,11 +630997,11 @@
               "stage_num": 1,
               "title": "Fireside Chats & Emergency Banking Act",
               "date": "March 1933",
-              "question": "How did FDR’s fireside chats and Bank Holiday restore trust?",
-              "questionHeading": "How did FDR’s fireside chats and Bank Holiday restore trust?",
+              "question": "How did Roosevelt’s fireside chats and Bank Holiday restore trust?",
+              "questionHeading": "How did Roosevelt’s fireside chats and Bank Holiday restore trust?",
               "para_ref": "[1.1–1.2]",
               "step": 1,
-              "heading": "How did FDR’s fireside chats and Bank Holiday restore trust?",
+              "heading": "How did Roosevelt’s fireside chats and Bank Holiday restore trust?",
               "prose_hash": "c6da54da78"
             },
             {
@@ -631043,7 +631057,7 @@
                 "stage": 1,
                 "date": "March 1933",
                 "title": "Fireside Chats & Emergency Banking Act",
-                "question": "How did FDR’s fireside chats and Bank Holiday restore trust?",
+                "question": "How did Roosevelt’s fireside chats and Bank Holiday restore trust?",
                 "actor": "President Roosevelt",
                 "trigger": "Telling worried crowds they had nothing to fear but fear itself, Franklin D.",
                 "desc": "Telling worried crowds they had nothing to fear but fear itself, Franklin D.",
@@ -632330,8 +632344,8 @@
           "workbook_stages": [
             {
               "stage_num": 1,
-              "title": "Second New Deal: WPA, NYA, Wagner & Social Security",
-              "date": "1933–1939",
+              "title": "The Second New Deal & Wagner Act",
+              "date": "1935–1938",
               "question": "Why did the 1937 recession and slow farm recovery limit job gains?",
               "questionHeading": "Why did the 1937 recession and slow farm recovery limit job gains?",
               "para_ref": "[1.1–1.2]",
@@ -632343,11 +632357,11 @@
               "stage_num": 2,
               "title": "Women, Black Cabinet & African American Impact",
               "date": "1933–1940",
-              "question": "What mixed impact did the New Deal have on women and African Americans?",
-              "questionHeading": "What mixed impact did the New Deal have on women and African Americans?",
+              "question": "What mixed impact did relief agencies have on women and African Americans?",
+              "questionHeading": "What mixed impact did relief agencies have on women and African Americans?",
               "para_ref": "[2.1–2.2]",
               "step": 2,
-              "heading": "What mixed impact did the New Deal have on women and African Americans?",
+              "heading": "What mixed impact did relief agencies have on women and African Americans?",
               "prose_hash": "b5001bc8dc"
             },
             {
@@ -632390,12 +632404,12 @@
             "stages": [
               {
                 "stage": 1,
-                "date": "1933–1939",
-                "title": "Job Gains vs 1937 Recession & Slow Farms",
+                "date": "1935–1938",
+                "title": "The Second New Deal & Wagner Act",
                 "question": "Why did the 1937 recession and slow farm recovery limit job gains?",
                 "actor": "Economy & Farmers",
-                "trigger": "Measuring job gains versus ongoing unemployment exposes clear limits.",
-                "desc": "Pushing further left in 1935, Roosevelt’s Second New Deal launched the WPA (Works Progress Administration) hiring eight million workers.",
+                "trigger": "The WPA hired eight million, NYA aided students, Social Security began pensions, and the Wagner Act backed Flint strikers.",
+                "desc": "Launching the 1935 Second New Deal, Roosevelt expanded federal jobs and unions, pushing union membership past eight million by 1938 though seven million stayed jobless.",
                 "connective": "Social groups experienced equally mixed gains across the 1930s.",
                 "step": 1,
                 "prose_hash": "b22bfb7d9d"
@@ -632404,7 +632418,7 @@
                 "stage": 2,
                 "date": "1933–1940",
                 "title": "Women & African Americans: Mixed Impact",
-                "question": "What mixed impact did the New Deal have on women and African Americans?",
+                "question": "What mixed impact did relief agencies have on women and African Americans?",
                 "actor": "Women & Black Citizens",
                 "trigger": "For women , breakthroughs stood beside stubborn barriers.",
                 "desc": "For women, breakthroughs stood beside stubborn barriers.",
@@ -633678,57 +633692,57 @@
           "workbook_stages": [
             {
               "stage_num": 1,
-              "title": "Conservative Critics: Republicans & Liberty League",
-              "date": "1935–1936",
-              "question": "How did the WPA, Wagner Act, and 1935 Social Security Act help workers?",
-              "questionHeading": "How did the WPA, Wagner Act, and 1935 Social Security Act help workers?",
+              "title": "Right-Wing Critics & the Liberty League",
+              "date": "1934–1936",
+              "question": "Why did the American Liberty League attack Roosevelt’s spending and taxes?",
+              "questionHeading": "Why did the American Liberty League attack Roosevelt’s spending and taxes?",
               "para_ref": "[1.1–1.2]",
               "step": 1,
-              "heading": "How did the WPA, Wagner Act, and 1935 Social Security Act help workers?",
+              "heading": "Why did the American Liberty League attack Roosevelt’s spending and taxes?",
               "prose_hash": "fe7af4f08f"
             },
             {
               "stage_num": 2,
-              "title": "Radical Left Critics: Huey Long’s Share Our Wealth",
-              "date": "1936–1937",
-              "question": "How did the Wagner Act encourage unions and spark resistance?",
-              "questionHeading": "How did the Wagner Act encourage unions and spark resistance?",
+              "title": "Huey Long & Share Our Wealth",
+              "date": "1934–1935",
+              "question": "Why did Huey Long’s Share Our Wealth movement alarm Roosevelt?",
+              "questionHeading": "Why did Huey Long’s Share Our Wealth movement alarm Roosevelt?",
               "para_ref": "[2.1–2.2]",
               "step": 2,
-              "heading": "How did the Wagner Act encourage unions and spark resistance?",
+              "heading": "Why did Huey Long’s Share Our Wealth movement alarm Roosevelt?",
               "prose_hash": "7a8ce623f6"
             },
             {
               "stage_num": 3,
               "title": "Father Coughlin & Dr Francis Townsend",
-              "date": "1934–1936",
-              "question": "Why did Republicans and big business attack Roosevelt’s spending and taxes?",
-              "questionHeading": "Why did Republicans and big business attack Roosevelt’s spending and taxes?",
+              "date": "1934–1935",
+              "question": "How did Father Coughlin and Dr Francis Townsend challenge Roosevelt?",
+              "questionHeading": "How did Father Coughlin and Dr Francis Townsend challenge Roosevelt?",
               "para_ref": "[3.1–3.2]",
               "step": 3,
-              "heading": "Why did Republicans and big business attack Roosevelt’s spending and taxes?",
+              "heading": "How did Father Coughlin and Dr Francis Townsend challenge Roosevelt?",
               "prose_hash": "93ff49fffc"
             },
             {
               "stage_num": 4,
-              "title": "Supreme Court Clashes & Schechter Case",
-              "date": "1934–1936",
-              "question": "Why did Huey Long and Father Coughlin draw huge crowds demanding more?",
-              "questionHeading": "Why did Huey Long and Father Coughlin draw huge crowds demanding more?",
+              "title": "Supreme Court Blocks NRA & AAA",
+              "date": "1935–1936",
+              "question": "Why did the Supreme Court strike down the NRA and AAA?",
+              "questionHeading": "Why did the Supreme Court strike down the NRA and AAA?",
               "para_ref": "[4.1–4.2]",
               "step": 4,
-              "heading": "Why did Huey Long and Father Coughlin draw huge crowds demanding more?",
+              "heading": "Why did the Supreme Court strike down the NRA and AAA?",
               "prose_hash": "23399f5e55"
             },
             {
               "stage_num": 5,
-              "title": "The Failed Court-Packing Plan & Limits of Opposition",
-              "date": "1935–1937",
-              "question": "Why did the Schechter case spark FDR’s failed court-packing plan?",
-              "questionHeading": "Why did the Schechter case spark FDR’s failed court-packing plan?",
+              "title": "The 1937 Court-Packing Plan Backlash",
+              "date": "1937",
+              "question": "Why did Congress defeat Roosevelt’s 1937 court-packing plan?",
+              "questionHeading": "Why did Congress defeat Roosevelt’s 1937 court-packing plan?",
               "para_ref": "[5.1–5.2]",
               "step": 5,
-              "heading": "Why did the Schechter case spark FDR’s failed court-packing plan?",
+              "heading": "Why did Congress defeat Roosevelt’s 1937 court-packing plan?",
               "prose_hash": "79333977bf"
             }
           ],
@@ -633738,60 +633752,60 @@
             "stages": [
               {
                 "stage": 1,
-                "date": "1935–1936",
-                "title": "WPA Jobs, Wagner Act & Social Security",
-                "question": "How did the WPA, Wagner Act, and 1935 Social Security Act help workers?",
-                "actor": "Second New Deal",
-                "trigger": "Pushing further left in 1935, the Works Progress Administration ( WPA ) hired eight million people building roads, schools, and airports.",
-                "desc": "Pushing further left in 1935, the Works Progress Administration (WPA) hired eight million people building roads, schools, and airports.",
+                "date": "1934–1936",
+                "title": "Right-Wing Critics & the Liberty League",
+                "question": "Why did the American Liberty League attack Roosevelt’s spending and taxes?",
+                "actor": "Liberty League & Business",
+                "trigger": "Wealthy industrialists condemned higher taxes, crushing national debt, and mocked jobs as wasteful boondoggling.",
+                "desc": "Conservative Republicans and the American Liberty League branded FDR a traitor to his class, yet voters rejected their message in the massive 1936 landslide.",
                 "connective": "Energised workers soon tested those brand-new union powers inside factories.",
                 "step": 1,
                 "prose_hash": "fe7af4f08f"
               },
               {
                 "stage": 2,
-                "date": "1936–1937",
-                "title": "Trade Unions & the Flint Sit-Down Strike",
-                "question": "How did the Wagner Act encourage unions and spark resistance?",
-                "actor": "Factory Unions",
-                "trigger": "Backed by the Wagner Act, union membership surged past eight million by 1938.",
-                "desc": "Backed by the Wagner Act, union membership surged past eight million by 1938.",
+                "date": "1934–1935",
+                "title": "Huey Long & Share Our Wealth",
+                "question": "Why did Huey Long’s Share Our Wealth movement alarm Roosevelt?",
+                "actor": "Huey Long",
+                "trigger": "Promising $5,000 grants and $2,000 yearly income via wealth taxes drew millions, threatening a 1936 third-party split.",
+                "desc": "Louisiana Senator Huey Long built nationwide clubs before an assassin shot him dead in September 1935, pushing Roosevelt toward bolder Second New Deal reforms.",
                 "connective": "Wealthy opponents were only one side attacking the White House.",
                 "step": 2,
                 "prose_hash": "7a8ce623f6"
               },
               {
                 "stage": 3,
-                "date": "1934–1936",
-                "title": "Opposition from Republicans & Big Business",
-                "question": "Why did Republicans and big business attack Roosevelt’s spending and taxes?",
-                "actor": "Republicans & Bosses",
-                "trigger": "Conservative Republicans and the wealthy American Liberty League fiercely condemned higher taxes on high earners and corporations.",
-                "desc": "Conservative Republicans and the wealthy American Liberty League fiercely condemned higher taxes on high earners and corporations.",
+                "date": "1934–1935",
+                "title": "Father Coughlin & Dr Francis Townsend",
+                "question": "How did Father Coughlin and Dr Francis Townsend challenge Roosevelt?",
+                "actor": "Coughlin & Townsend",
+                "trigger": "Coughlin’s radio sermons reached thirty million listeners, while Townsend rallied older voters behind $200 monthly pensions.",
+                "desc": "Catholic priest Father Coughlin turned sharply hostile and antisemitic on radio, while Dr Francis Townsend’s pension plan helped force the 1935 Social Security Act.",
                 "connective": "Meanwhile, louder populist voices attacked FDR for doing far too little.",
                 "step": 3,
                 "prose_hash": "93ff49fffc"
               },
               {
                 "stage": 4,
-                "date": "1934–1936",
-                "title": "Huey Long & Father Coughlin",
-                "question": "Why did Huey Long and Father Coughlin draw huge crowds demanding more?",
-                "actor": "Populist Critics",
-                "trigger": "From the radical left, Louisiana Senator Huey Long launched “Share Our Wealth,” demanding taxes cap vast fortunes to fund $5,000 grants and $2,000.",
-                "desc": "From the radical left, Louisiana Senator Huey Long launched “Share Our Wealth,” demanding taxes cap vast fortunes to fund $5,000 grants and $2,000 annual incomes for every family.",
+                "date": "1935–1936",
+                "title": "Supreme Court Blocks NRA & AAA",
+                "question": "Why did the Supreme Court strike down the NRA and AAA?",
+                "actor": "Supreme Court Justices",
+                "trigger": "In May 1935’s Schechter case, nine conservative justices ruled federal business codes overstepped individual states’ authority.",
+                "desc": "Struck down months after the NRA, overturning the AAA farm programme placed the New Deal in legal peril after Roosevelt won forty-six states in November 1936.",
                 "connective": "Yet Roosevelt’s toughest constitutional battle came inside one marble building.",
                 "step": 4,
                 "prose_hash": "23399f5e55"
               },
               {
                 "stage": 5,
-                "date": "1935–1937",
-                "title": "Supreme Court & Court-Packing Plan",
-                "question": "Why did the Schechter case spark FDR’s failed court-packing plan?",
-                "actor": "Supreme Court",
-                "trigger": "In May 1935’s Schechter case (the “Sick Chicken” case), conservative judges ruled the NRA unconstitutional because federal rules overstepped.",
-                "desc": "In May 1935’s Schechter case (the “Sick Chicken” case), conservative judges ruled the NRA unconstitutional because federal rules overstepped states’ rights.",
+                "date": "1937",
+                "title": "The 1937 Court-Packing Plan Backlash",
+                "question": "Why did Congress defeat Roosevelt’s 1937 court-packing plan?",
+                "actor": "Congress & Supreme Court",
+                "trigger": "Adding up to six new judges over age seventy looked like dangerous tampering with America’s checks and balances.",
+                "desc": "Even loyal Democrats recoiled and defeated Roosevelt’s bill, yet the frightened Supreme Court promptly upheld both the Wagner Act and Social Security.",
                 "connective": "By 1938, Americans began judging how far the whole New Deal had truly succeeded.",
                 "step": 5,
                 "prose_hash": "79333977bf"
@@ -635458,46 +635472,46 @@
             },
             {
               "stage_num": 2,
-              "title": "Strengths & Flaws of the Five Rival Contenders",
+              "title": "The Rival Contenders in 1924",
               "date": "1922–1926",
-              "question": "Why did the General Secretary post hand Stalin control of the party?",
-              "questionHeading": "Why did the General Secretary post hand Stalin control of the party?",
+              "question": "Why did senior Communist rivals underestimate Joseph Stalin?",
+              "questionHeading": "Why did senior Communist rivals underestimate Joseph Stalin?",
               "para_ref": "[2.1–2.2]",
               "step": 2,
-              "heading": "Why did the General Secretary post hand Stalin control of the party?",
+              "heading": "Why did senior Communist rivals underestimate Joseph Stalin?",
               "prose_hash": "995b022ad0"
             },
             {
               "stage_num": 3,
               "title": "General Secretary Patronage & Lenin Enrolment",
               "date": "1924–1927",
-              "question": "Why did ‘Socialism in One Country’ beat ‘Permanent Revolution’?",
-              "questionHeading": "Why did ‘Socialism in One Country’ beat ‘Permanent Revolution’?",
+              "question": "How did the General Secretary post and Lenin Enrolment boost Stalin?",
+              "questionHeading": "How did the General Secretary post and Lenin Enrolment boost Stalin?",
               "para_ref": "[3.1–3.2]",
               "step": 3,
-              "heading": "Why did ‘Socialism in One Country’ beat ‘Permanent Revolution’?",
+              "heading": "How did the General Secretary post and Lenin Enrolment boost Stalin?",
               "prose_hash": "5f7d3185c5"
             },
             {
               "stage_num": 4,
-              "title": "Socialism in One Country vs Permanent Revolution",
+              "title": "Permanent Revolution vs Socialism in One Country",
               "date": "1924–1927",
-              "question": "How did Stalin isolate Trotsky, Zinoviev, and Kamenev?",
-              "questionHeading": "How did Stalin isolate Trotsky, Zinoviev, and Kamenev?",
+              "question": "Why did Socialism in One Country beat Permanent Revolution?",
+              "questionHeading": "Why did Socialism in One Country beat Permanent Revolution?",
               "para_ref": "[4.1–4.2]",
               "step": 4,
-              "heading": "How did Stalin isolate Trotsky, Zinoviev, and Kamenev?",
+              "heading": "Why did Socialism in One Country beat Permanent Revolution?",
               "prose_hash": "e89f1619a4"
             },
             {
               "stage_num": 5,
-              "title": "Why the 1921 Ban on Factions Favoured Stalin",
+              "title": "The 1921 Ban on Factions Trap",
               "date": "1928–1929",
-              "question": "How did Stalin eliminate Bukharin and secure unchallenged leadership by 1929?",
-              "questionHeading": "How did Stalin eliminate Bukharin and secure unchallenged leadership by 1929?",
+              "question": "How did the 1921 Ban on Factions trap Stalin’s rivals?",
+              "questionHeading": "How did the 1921 Ban on Factions trap Stalin’s rivals?",
               "para_ref": "[5.1–5.2]",
               "step": 5,
-              "heading": "How did Stalin eliminate Bukharin and secure unchallenged leadership by 1929?",
+              "heading": "How did the 1921 Ban on Factions trap Stalin’s rivals?",
               "prose_hash": "d31f529b70"
             }
           ],
@@ -635520,11 +635534,11 @@
               {
                 "stage": 2,
                 "date": "1922–1926",
-                "title": "Stalin’s Power as General Secretary",
-                "question": "Why did the General Secretary post hand Stalin control of the party?",
-                "actor": "Joseph Stalin",
-                "trigger": "Ambitious rivals mocked Stalin as a dull bureaucrat, overlooking his appointment in 1922 as General Secretary of the Communist Party.",
-                "desc": "Ambitious rivals mocked Stalin as a dull bureaucrat, overlooking his appointment in 1922 as General Secretary of the Communist Party.",
+                "title": "The Rival Contenders in 1924",
+                "question": "Why did senior Communist rivals underestimate Joseph Stalin?",
+                "actor": "Rival Contenders",
+                "trigger": "Trotsky seemed arrogant, Zinoviev and Kamenev hesitated in 1917, and Bukharin lacked bureaucratic control.",
+                "desc": "Five senior leaders competed for Lenin’s mantle, dismissing quiet Joseph Stalin as a dull filing clerk while ignoring his quiet grip over Communist Party records.",
                 "connective": "Next, Stalin turned ideology into a sharp weapon against Trotsky.",
                 "step": 2,
                 "prose_hash": "995b022ad0"
@@ -635532,11 +635546,11 @@
               {
                 "stage": 3,
                 "date": "1924–1927",
-                "title": "Socialism in One Country vs Permanent Revolution",
-                "question": "Why did ‘Socialism in One Country’ beat ‘Permanent Revolution’?",
-                "actor": "Stalin vs Trotsky",
-                "trigger": "Trotsky championed Permanent Revolution , arguing the USSR could only survive if Communism spread quickly across wealthy industrial Europe.",
-                "desc": "Trotsky championed Permanent Revolution, arguing the USSR could only survive if Communism spread quickly across wealthy industrial Europe.",
+                "title": "General Secretary Patronage & Lenin Enrolment",
+                "question": "How did the General Secretary post and Lenin Enrolment boost Stalin?",
+                "actor": "Joseph Stalin",
+                "trigger": "Controlling hiring, promotions, and 500,000 new workers packed regional congresses with delegates loyal to Stalin.",
+                "desc": "As General Secretary from 1922, Stalin appointed regional officials and launched the 1924 Lenin Enrolment while posing as chief mourner at Lenin’s funeral.",
                 "connective": "Armed with votes and slogans, Stalin calmly destroyed his rivals one group at a time.",
                 "step": 3,
                 "prose_hash": "5f7d3185c5"
@@ -635544,11 +635558,11 @@
               {
                 "stage": 4,
                 "date": "1924–1927",
-                "title": "Defeating Trotsky, Zinoviev & Kamenev",
-                "question": "How did Stalin isolate Trotsky, Zinoviev, and Kamenev?",
-                "actor": "Stalin & Bukharin",
-                "trigger": "First, Stalin allied with Left rivals Lev Kamenev and Grigory Zinoviev to attack Trotsky as a “Menshevik” newcomer plotting against the revolution.",
-                "desc": "First, Stalin allied with Left rivals Lev Kamenev and Grigory Zinoviev to attack Trotsky as a “Menshevik” newcomer plotting against the revolution.",
+                "title": "Permanent Revolution vs Socialism in One Country",
+                "question": "Why did Socialism in One Country beat Permanent Revolution?",
+                "actor": "Stalin & Trotsky",
+                "trigger": "Exhausted Russians dreaded endless foreign conflict and preferred Stalin’s comforting patriotic slogan.",
+                "desc": "Trotsky’s Permanent Revolution urged workers’ uprisings abroad, while Stalin’s Socialism in One Country flattered patriotic pride by promising independent socialist strength at home.",
                 "connective": "Only one final obstacle separated Stalin from supreme dictatorship.",
                 "step": 4,
                 "prose_hash": "e89f1619a4"
@@ -635556,11 +635570,11 @@
               {
                 "stage": 5,
                 "date": "1928–1929",
-                "title": "Removing Bukharin & Total Politburo Control",
-                "question": "How did Stalin eliminate Bukharin and secure unchallenged leadership by 1929?",
-                "actor": "Stalin vs Bukharin",
-                "trigger": "With the Left defeated, Stalin suddenly flipped again in 1928.",
-                "desc": "With the Left defeated, Stalin suddenly flipped again in 1928.",
+                "title": "The 1921 Ban on Factions Trap",
+                "question": "How did the 1921 Ban on Factions trap Stalin’s rivals?",
+                "actor": "Communist Party Congresses",
+                "trigger": "Stacked congresses turned any challenge against Stalin’s majority into a treacherous split risking expulsion.",
+                "desc": "Introduced in March 1921 after Kronstadt unrest, Lenin’s Ban on Factions forbade grouping against congress decisions, handing Stalin ready-made dictatorship machinery.",
                 "connective": "Secure at the top, Stalin soon launched a terror far deadlier than Lenin’s Cheka.",
                 "step": 5,
                 "prose_hash": "d31f529b70"
@@ -646385,11 +646399,11 @@
               "stage_num": 5,
               "title": "Ethnic Operations & Mass Borderland Deportations",
               "date": "1924–1953",
-              "question": "Why did Stalin deport borderland ethnic groups before 1941?",
-              "questionHeading": "Why did Stalin deport borderland ethnic groups before 1941?",
+              "question": "Why did the NKVD deport borderland ethnic groups before 1941?",
+              "questionHeading": "Why did the NKVD deport borderland ethnic groups before 1941?",
               "para_ref": "[5.1–5.2]",
               "step": 5,
-              "heading": "Why did Stalin deport borderland ethnic groups before 1941?",
+              "heading": "Why did the NKVD deport borderland ethnic groups before 1941?",
               "prose_hash": "0f418b0b42"
             }
           ],
@@ -646449,10 +646463,10 @@
                 "stage": 5,
                 "date": "1924–1953",
                 "title": "Ethnic Operations & Mass Borderland Deportations",
-                "question": "Why did Stalin deport borderland ethnic groups before 1941?",
+                "question": "Why did the NKVD deport borderland ethnic groups before 1941?",
                 "actor": "Soviet State",
-                "trigger": "Between 1935 and 1941, Stalin widened terror to entire ethnic border communities.",
-                "desc": "Between 1935 and 1941, Stalin sent terror against whole border groups.",
+                "trigger": "Fear of foreign spies drove mass deportations of 172,000 Soviet Koreans, Poles, Germans, Finns, and Baltic minorities.",
+                "desc": "Between 1935 and 1941, NKVD ethnic operations packed borderland families onto freezing freight trains to Kazakhstan and Uzbekistan steppes.",
                 "connective": "This turning point reshaped the Soviet Union.",
                 "step": 5,
                 "prose_hash": "0f418b0b42"
@@ -661769,24 +661783,24 @@
             },
             {
               "stage_num": 4,
-              "title": "Gallipoli Campaign: Dardanelles & Anzac Cove",
-              "date": "May–Dec 1917",
-              "question": "Why did the Allies launch the 1915 Gallipoli campaign?",
-              "questionHeading": "Why did the Allies launch the 1915 Gallipoli campaign?",
+              "title": "Gallipoli & the Anzac Cove Landings",
+              "date": "Mar–Apr 1915",
+              "question": "Why did Churchill launch the 1915 Gallipoli campaign against Ottoman forces?",
+              "questionHeading": "Why did Churchill launch the 1915 Gallipoli campaign against Ottoman forces?",
               "para_ref": "[4.1–4.2]",
               "step": 4,
-              "heading": "Why did the Allies launch the 1915 Gallipoli campaign?",
+              "heading": "Why did Churchill launch the 1915 Gallipoli campaign against Ottoman forces?",
               "prose_hash": "adfb8b21ce"
             },
             {
               "stage_num": 5,
-              "title": "Suvla Bay, Ottoman Defence & Evacuation",
-              "date": "1914–1918",
-              "question": "Why did the Gallipoli campaign fail by January 1916?",
-              "questionHeading": "Why did the Gallipoli campaign fail by January 1916?",
+              "title": "Suvla Bay & the January 1916 Evacuation",
+              "date": "Aug 1915–Jan 1916",
+              "question": "Why did Suvla Bay stall and force evacuation by January 1916?",
+              "questionHeading": "Why did Suvla Bay stall and force evacuation by January 1916?",
               "para_ref": "[5.1–5.2]",
               "step": 5,
-              "heading": "Why did the Gallipoli campaign fail by January 1916?",
+              "heading": "Why did Suvla Bay stall and force evacuation by January 1916?",
               "prose_hash": "65d8654d94"
             }
           ],
@@ -661832,24 +661846,24 @@
               },
               {
                 "stage": 4,
-                "date": "May–Dec 1917",
-                "title": "Gallipoli Campaign: Dardanelles & Anzac Cove",
-                "question": "Why did the Allies launch the 1915 Gallipoli campaign?",
-                "actor": "German Admiralty",
-                "trigger": "Desperate to knock Britain out through hunger before American armies could arrive, Germany declared unrestricted warfare in February 1917—sinking.",
-                "desc": "Desperate to knock Britain out through hunger before American armies could arrive, Germany declared unrestricted warfare in February 1917—sinking every Allied or neutral ship around.",
+                "date": "Mar–Apr 1915",
+                "title": "Gallipoli & the Anzac Cove Landings",
+                "question": "Why did Churchill launch the 1915 Gallipoli campaign against Ottoman forces?",
+                "actor": "Churchill & Anzac Troops",
+                "trigger": "Planners sought to force the Dardanelles strait and reopen Black Sea supply routes to struggling Russia.",
+                "desc": "After sea mines and cliffside forts sank three battleships in March 1915, Allied and Anzac troops stormed steep beaches at Anzac Cove on 25 April under fierce Ottoman fire.",
                 "connective": "Sailing merchant ships together under armed escort transformed the battle overnight.",
                 "step": 4,
                 "prose_hash": "adfb8b21ce"
               },
               {
                 "stage": 5,
-                "date": "1914–1918",
-                "title": "Suvla Bay, Ottoman Defence & Evacuation",
-                "question": "Why did the Gallipoli campaign fail by January 1916?",
-                "actor": "Allied Convoys",
-                "trigger": "Urged on by Prime Minister David Lloyd George, admirals adopted the Allied convoy system in May 1917.",
-                "desc": "Urged on by Prime Minister David Lloyd George, admirals adopted the Allied convoy system in May 1917.",
+                "date": "Aug 1915–Jan 1916",
+                "title": "Suvla Bay & the January 1916 Evacuation",
+                "question": "Why did Suvla Bay stall and force evacuation by January 1916?",
+                "actor": "Mustafa Kemal & British Forces",
+                "trigger": "Mustafa Kemal held the cliffs while heat, flies, dysentery, and winter storms trapped troops on narrow beaches.",
+                "desc": "Fresh British landings at Suvla Bay stalled through hesitant leadership and disease, forcing a skilful January 1916 evacuation after over 250,000 Allied casualties.",
                 "connective": "While ships ruled the oceans, ordinary citizens faced total war on the home fronts.",
                 "step": 5,
                 "prose_hash": "65d8654d94"
@@ -663112,11 +663126,11 @@
               "stage_num": 2,
               "title": "The Turnip Winter & Ersatz Food",
               "date": "1916–1917",
-              "question": "What made the Turnip Winter of 1916–1917 so devastating?",
-              "questionHeading": "What made the Turnip Winter of 1916–1917 so devastating?",
+              "question": "What made the Turnip Winter of 1916–17 so devastating?",
+              "questionHeading": "What made the Turnip Winter of 1916–17 so devastating?",
               "para_ref": "[2.1–2.2]",
               "step": 2,
-              "heading": "What made the Turnip Winter of 1916–1917 so devastating?",
+              "heading": "What made the Turnip Winter of 1916–17 so devastating?",
               "prose_hash": "d5b7ea8706"
             },
             {
@@ -663173,7 +663187,7 @@
                 "stage": 2,
                 "date": "1916–1917",
                 "title": "The Turnip Winter & Ersatz Food",
-                "question": "What made the Turnip Winter of 1916–1917 so devastating?",
+                "question": "What made the Turnip Winter of 1916–17 so devastating?",
                 "actor": "German Families",
                 "trigger": "Wet blight wiped out Germany’s autumn 1916 potato crop right before freezing frost hit.",
                 "desc": "Wet blight wiped out Germany’s autumn 1916 potato crop right before freezing frost hit.",
@@ -669180,7 +669194,21 @@
               ],
               "heading": "James Watt & The Rotary Steam Revolution (1769–1781)",
               "content": "<p><span class=\"para-ref\">[1.2]</span> Inside a workshop at Glasgow, Scottish toolmaker <strong>James Watt</strong> repaired a model mine pump built by Thomas Newcomen. Watt spotted why that early pump wasted loads of coal: its iron cylinder cooled down after every stroke.</p><p>In 1769, Watt patented a <strong>separate condenser</strong> that kept the main chamber hot and cut fuel bills sharply. Teaming up with Birmingham maker <strong>Matthew Boulton</strong> at Soho, Watt added smooth <strong>rotary shaft motion</strong> by 1781. Spinning wheels in steady circles freed mills and forges from rural river valleys, letting them run anywhere coal reached.</p>",
-              "body": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> At Glasgow University, Scottish instrument-maker James Watt repaired a model of an early mine pump built by English ironmonger Thomas Newcomen. Watt spotted why Newcomen’s pump burned boatloads of coal: its cylinder was cooled after every stroke. In 1769, Watt patented a separate condenser that kept the cylinder hot and slashed fuel bills.</p>\n<p class=\"prose-p\">Watt then partnered with wealthy Birmingham manufacturer Matthew Boulton at the Soho Manufactory. By 1781, Watt adapted his steam engine to turn smooth rotary shaft motion, spinning factory wheels in steady circles. Textile mills and ironworks won complete liberation from river valleys, running anywhere coal could be carted.</p>"
+              "body": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> At Glasgow University, Scottish instrument-maker James Watt repaired a model of an early mine pump built by English ironmonger Thomas Newcomen. Watt spotted why Newcomen’s pump burned boatloads of coal: its cylinder was cooled after every stroke. In 1769, Watt patented a separate condenser that kept the cylinder hot and slashed fuel bills.</p>\n<p class=\"prose-p\">Watt then partnered with wealthy Birmingham manufacturer Matthew Boulton at the Soho Manufactory. By 1781, Watt adapted his steam engine to turn smooth rotary shaft motion, spinning factory wheels in steady circles. Textile mills and ironworks won complete liberation from river valleys, running anywhere coal could be carted.</p>",
+              "plate_tabs": [
+                {
+                  "label": "Watt Engine",
+                  "image": "/images/ks3_ind/ind_l1_b1_watt_rotative_diagram_1782.jpg",
+                  "image_alt": "Technical cross-section diagram titled Fig. 336 — Watt’s double-acting engine (1782) showing cylinder J, separate condenser M, overhead rocking beam B, centrifugal governor Q, sun-and-planet gear E, and heavy rotary flywheel F",
+                  "caption": "Technical Cross-Section of James Watt’s Double-Acting Rotative Steam Engine (1782, Soho / Birmingham): Combining the fuel-saving separate condenser (M) with sun-and-planet gearing (E) and a heavy flywheel (F) produced smooth rotary shaft motion that freed British factories from rural river valleys."
+                },
+                {
+                  "label": "Safety Lamp",
+                  "image": "/images/industrialisation_and_empire/museum_06_brass_miners_safety_lamp.jpg",
+                  "image_alt": "Vertical 19th-century coal miner’s safety lamp on a royal-blue background beside a centimetre scale, featuring a tall riveted dark iron bonnet, curved top hanging hook, protective glass cylinder with guard rods, and a screw-on brass oil base.",
+                  "caption": "Brass & Steel Coal Miner’s Safety Lamp (19th century): Why Davy’s safety lamp sent colliers, women, and child trappers into deeper, deadlier pits."
+                }
+              ]
             },
             {
               "act": 3,
@@ -669286,7 +669314,21 @@
               ],
               "heading": "Grooved Rollers & The Hampshire Archaeology (1783–1784)",
               "content": "<p><span class=\"para-ref\">[1.4]</span> Even clean iron moved slowly off the forge floor. Heavy water-powered trip-hammers took hours of loud pounding to beat out a single bar.</p><p>In January 1783, Cort solved that bottleneck beside the River Meon by patenting water-driven <strong>grooved rollers</strong>. Like a giant mangle, those matched iron cylinders gripped white-hot metal and squeezed out glassy <strong>slag waste</strong>—later stacked into Funtley’s dark roadside wall. Cort’s rollers turned out even naval bars <strong>fifteen times faster</strong> than hammers, ready for wagons heading south to Portsmouth Dockyard.</p>",
-              "body": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> Shaping clean iron remained slow because heavy water-powered trip-hammers took hours of loud pounding to beat out one bar. In 1783, Cort patented water-driven grooved cylinders beside the River Meon—later adopted by steam-powered ironworks across Britain. Like a giant mangle, his grooved rollers gripped white-hot metal and shaped uniform bars fifteen-fold faster than forge hammering.</p>\n<p class=\"prose-p\">Crushing roller pressure squeezed out slag impurities—glassy waste rock later stacked into Funtley’s dark roadside wall. Every rolled iron bar emerged at an exact naval thickness and strength. Wagons carried those Hampshire bars a few miles south to the shipwrights of Portsmouth Dockyard.</p>"
+              "body": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> Shaping clean iron remained slow because heavy water-powered trip-hammers took hours of loud pounding to beat out one bar. In 1783, Cort patented water-driven grooved cylinders beside the River Meon—later adopted by steam-powered ironworks across Britain. Like a giant mangle, his grooved rollers gripped white-hot metal and shaped uniform bars fifteen-fold faster than forge hammering.</p>\n<p class=\"prose-p\">Crushing roller pressure squeezed out slag impurities—glassy waste rock later stacked into Funtley’s dark roadside wall. Every rolled iron bar emerged at an exact naval thickness and strength. Wagons carried those Hampshire bars a few miles south to the shipwrights of Portsmouth Dockyard.</p>",
+              "plate_tabs": [
+                {
+                  "label": "Rolling Mill",
+                  "image": "/images/ks3_ind/ind_l1_b3_iron_grooved_rolling_mill_pass.jpg",
+                  "image_alt": "Hand-coloured Regency technical engraving by J. Pass titled ROLLING MILL: Machines for rolling bars and plates of Iron (1826) showing six elevations of heavy geared flat and grooved iron rolling cylinders",
+                  "caption": "J. Pass, Rolling Mill — Machines for Rolling Bars and Plates of Iron (Encyclopaedia Londinensis, 1826, Wellcome Collection V0024519): Geared collared and grooved iron cylinders (Figs. 5–6) of the type patented by Henry Cort at Funtley in 1783–1784 to squeeze out glassy slag and shape wrought-iron bars fifteen times faster than forge hammers."
+                },
+                {
+                  "label": "Iron Token",
+                  "image": "/images/industrialisation_and_empire/museum_01_wilkinson_ironmaster_token_1793.jpg",
+                  "image_alt": "Both faces of a worn 1793 copper halfpenny token beside a centimetre scale bar: a right-facing profile portrait inscribed WILKINSON IRON MASTER on the left, and a seated blacksmith hammering over an anvil on the right.",
+                  "caption": "John Wilkinson “Iron Master” Copper Halfpenny Token (1793): An ironmaster’s own face on copper halfpennies—when factories minted pocket money for wages."
+                }
+              ]
             },
             {
               "act": 5,
@@ -819019,7 +819061,21 @@
               "caption": "Bayeux Tapestry Scene 52 (c. 1070s, Musée de la Tapisserie de Bayeux): Mail-clad Norman cavalry knights charge uphill with lances and kite shields into King Harold’s tightly locked Anglo-Saxon shield wall and two-handed battleaxes on Senlac Hill (14 October 1066).",
               "isReversed": true,
               "sources": [],
-              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> Without resting his exhausted troops in London, Harold force-marched his mud-splattered army 250 miles south to Sussex. On the morning of 14 October 1066, he formed a dense, interlocking **shield wall** across **Senlac Hill** near Hastings. Foot soldiers locked their round wooden shields shoulder to shoulder along the steep ridge.</p><p class=\"prose-p\">Elite bodyguards called **housecarls** swung heavy two-handed battleaxes in the front rank alongside peasant fighters of the **fyrd**. For five grim hours the Saxon line held firm. Norman horsemen lost speed charging uphill, and overlapping wooden shields blocked volleys of arrows.</p>"
+              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> Without resting his exhausted troops in London, Harold force-marched his mud-splattered army 250 miles south to Sussex. On the morning of 14 October 1066, he formed a dense, interlocking **shield wall** across **Senlac Hill** near Hastings. Foot soldiers locked their round wooden shields shoulder to shoulder along the steep ridge.</p><p class=\"prose-p\">Elite bodyguards called **housecarls** swung heavy two-handed battleaxes in the front rank alongside peasant fighters of the **fyrd**. For five grim hours the Saxon line held firm. Norman horsemen lost speed charging uphill, and overlapping wooden shields blocked volleys of arrows.</p>",
+              "plate_tabs": [
+                {
+                  "label": "Bayeux Cavalry",
+                  "image": "/images/ks3_med7/med7_l1_b3_bayeux_norman_cavalry_shield_wall.jpg",
+                  "image_alt": "Bayeux Tapestry Scene 52 embroidery showing Norman mail-clad cavalry knights on warhorses charging with couched lances and kite shields against the tightly locked Anglo-Saxon shield wall and battleaxe housecarls",
+                  "caption": "Bayeux Tapestry Scene 52 (c. 1070s, Musée de la Tapisserie de Bayeux): Mail-clad Norman cavalry knights charge uphill with lances and kite shields into King Harold’s tightly locked Anglo-Saxon shield wall and two-handed battleaxes on Senlac Hill (14 October 1066)."
+                },
+                {
+                  "label": "Cut Halfpenny",
+                  "image": "/images/medieval_england/museum_01_cut_silver_halfpenny.jpg",
+                  "image_alt": "Two sides of a deliberately halved silver Anglo-Saxon penny of Edward the Confessor photographed beside a millimetre scale.",
+                  "caption": "Cut Silver Halfpenny of Edward the Confessor (AD 1044–1046): One silver penny snipped straight down the middle to buy bread or ale."
+                }
+              ]
             },
             {
               "act": 5,
@@ -822834,7 +822890,21 @@
                   "story_bridge": "Showing the surge of pilgrim devotion behind Henry’s 1174 penance in Stage 5, Canterbury monks recorded St Thomas appearing in dreams to poor outcasts like Gimpe."
                 }
               ],
-              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Becket’s **martyrdom** inside his own cathedral horrified Christian Europe. Sick pilgrims soon reported healing miracles at his bloodstained tomb, and **Pope Alexander III** **canonised** him as a saint just three years later.</p><p class=\"prose-p\">Facing rebellions and threats of a papal **interdict**, King Henry II walked barefoot in rough wool through Canterbury in **July 1174**. Kneeling beside Becket’s shrine, he let **eighty monks** scourge his bare back with birch rods. Humble penance saved Henry’s throne, yet Church courts kept their privileges intact for nearly four centuries.</p>"
+              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Becket’s **martyrdom** inside his own cathedral horrified Christian Europe. Sick pilgrims soon reported healing miracles at his bloodstained tomb, and **Pope Alexander III** **canonised** him as a saint just three years later.</p><p class=\"prose-p\">Facing rebellions and threats of a papal **interdict**, King Henry II walked barefoot in rough wool through Canterbury in **July 1174**. Kneeling beside Becket’s shrine, he let **eighty monks** scourge his bare back with birch rods. Humble penance saved Henry’s throne, yet Church courts kept their privileges intact for nearly four centuries.</p>",
+              "plate_tabs": [
+                {
+                  "label": "Royal Penance",
+                  "image": "/images/medieval_england/plate_3_2_henry_ii_penance_becket.jpg",
+                  "image_alt": "Nineteenth-century engraving showing bare-backed, barefoot King Henry II kneeling in repentance before Thomas Becket’s stone tomb in Canterbury Cathedral as monks raise birch scourges",
+                  "caption": "King Henry II’s barefoot public penance at Canterbury Cathedral (12 July 1174): Stripped to a woollen penitent’s tunic, Henry knelt at Thomas Becket’s shrine to be whipped by eighty Canterbury monks, forcing the Crown to abandon trials of criminous clerks."
+                },
+                {
+                  "label": "Pilgrim Flask",
+                  "image": "/images/medieval_england/museum_03_pilgrim_ampulla.jpg",
+                  "image_alt": "Two views of a flattened cast lead medieval pilgrim ampulla beside a centimetre scale, showing a crushed open top rim, side suspension loops, a diagonal crack, and a cross-hatched heart motif on the belly.",
+                  "caption": "Crushed Lead Pilgrim Ampulla (c. AD 1350–1538): A thumb-sized pilgrim flask bitten or sliced open over medieval farmland."
+                }
+              ]
             }
           ],
           "tasks": [
@@ -824506,7 +824576,21 @@
               "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> John’s plan to recapture **Normandy** collapsed in July 1214 when French royal troops crushed his allies at the **Battle of Bouvines** in Flanders. Returning to England broke and defeated, John still demanded **scutage** from barons who had stayed home. They resented paying that heavy ‘shield money’ military tax.</p><p class=\"prose-p\">Furious at endless taxes for lost foreign wars, northern and eastern lords rebelled openly. Led by **Robert Fitzwalter**, styled \"Marshal of the Army of God\", rebel barons renounced their loyalty oaths and captured **London** in May 1215.</p>",
               "image": "/images/ks3_med7/med7_l4_b2_battle_of_bouvines_1214.jpg",
               "image_alt": "Horace Vernet oil painting of the Battle of Bouvines on 27 July 1214 showing French King Philip II Augustus in fleur-de-lis surcoat beside a crown-topped altar rallying armoured knights on horseback",
-              "caption": "Horace Vernet, The Battle of Bouvines, 27 July 1214 (1827, Palace of Versailles): King Philip II Augustus’s crushing victory in Flanders destroyed King John’s expensive mercenary coalition, ending hopes of regaining Normandy and sparking the 1215 baronial revolt."
+              "caption": "Horace Vernet, The Battle of Bouvines, 27 July 1214 (1827, Palace of Versailles): King Philip II Augustus’s crushing victory in Flanders destroyed King John’s expensive mercenary coalition, ending hopes of regaining Normandy and sparking the 1215 baronial revolt.",
+              "plate_tabs": [
+                {
+                  "label": "Bouvines 1214",
+                  "image": "/images/ks3_med7/med7_l4_b2_battle_of_bouvines_1214.jpg",
+                  "image_alt": "Horace Vernet oil painting of the Battle of Bouvines on 27 July 1214 showing French King Philip II Augustus in fleur-de-lis surcoat beside a crown-topped altar rallying armoured knights on horseback",
+                  "caption": "Horace Vernet, The Battle of Bouvines, 27 July 1214 (1827, Palace of Versailles): King Philip II Augustus’s crushing victory in Flanders destroyed King John’s expensive mercenary coalition, ending hopes of regaining Normandy and sparking the 1215 baronial revolt."
+                },
+                {
+                  "label": "Merchant Seal",
+                  "image": "/images/medieval_england/museum_04_personal_seal_matrix.jpg",
+                  "image_alt": "Four side views and two stamp faces of a dark copper-alloy double-ended seal matrix beside a centimetre scale and a red wax test impression, showing a central waist hole, a tiny incised star on the foot, and mirror-engraved Gothic lettering.",
+                  "caption": "Merchant’s Double-Ended Personal Seal Matrix (c. AD 1350–1500): A thimble-sized bronze stamp carried on a cord to seal contracts in hot wax."
+                }
+              ]
             },
             {
               "act": 4,
@@ -826365,7 +826449,21 @@
                 }
               ],
               "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Wiping out **between 35% and 50%** of England’s population transformed daily village life for survivors across every shire. Golden wheat rotted unharvested in manor fields because a **severe labour shortage** meant landlords were desperate for workers to harvest crops.</p><p class=\"prose-p\">Rival lords quietly offered higher pay to attract scarce farmhands, giving ordinary peasants real bargaining power. Unfree tied peasants, called **villeins**, demanded **double pay** and walked off harsh estates. Their defiance weakened **serfdom**, the old feudal law tying farm families to their lord’s land.</p>",
-              "image": "/images/ks3_med7/med7_l5_b1_tournai_black_death_coffins_1349.jpg"
+              "image": "/images/ks3_med7/med7_l5_b1_tournai_black_death_coffins_1349.jpg",
+              "plate_tabs": [
+                {
+                  "label": "Tournai 1349",
+                  "image": "/images/ks3_med7/med7_l5_b1_tournai_black_death_coffins_1349.jpg",
+                  "image_alt": "Contemporary 1349 medieval manuscript illumination by Pierart dou Tielt showing grieving citizens of Tournai carrying wooden plague coffins on their shoulders and digging crowded burial pits with spades",
+                  "caption": "Citizens of Tournai Burying Victims of the Black Death (illuminated by Pierart dou Tielt in Gilles Li Muisis’s Annales, 1349, Bibliothèque royale de Belgique MS 13076–77, f. 24v): Catastrophic 1348–1350 plague mortality emptied villages and created an acute shortage of surviving farm labourers."
+                },
+                {
+                  "label": "Poulaine Shoe",
+                  "image": "/images/medieval_england/museum_05_poulaine_shoe.jpg",
+                  "image_alt": "Side profile of a dark stitched calfskin medieval poulaine shoe fitted on a wooden form on a red museum display shelf, with side leather-thong lacing and an elongated tapering pointed toe.",
+                  "caption": "Long-Toed Leather Shoe (Poulaine) (15th Century): Why elongated pointed leather toes sparked medieval dress bans and class panic."
+                }
+              ]
             },
             {
               "id": "block_3",
@@ -826470,7 +826568,21 @@
                   "story_bridge": "Once the Brentwood tax clash in Stage 4 sparked open revolt, Kentish rebels freed priest John Ball, pictured here rallying armed peasants under banners."
                 }
               ],
-              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Thirty years of resentment boiled over when the costly **Hundred Years’ War** in France emptied the royal treasury. Between 1377 and 1381, the government collected three unfair **Poll Taxes**. Each flat head-tax charged every adult over fifteen **twelve pence (one shilling)**, whether rich duke or poor farmhand.</p><p class=\"prose-p\">Thousands of poor families hid from royal tax collectors across southern England. On 30 May 1381, official John Bampton rode into **Brentwood** in Essex to arrest evaders. Angry villagers chased him out with bows and pitchforks, sparking open revolt.</p>"
+              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Thirty years of resentment boiled over when the costly **Hundred Years’ War** in France emptied the royal treasury. Between 1377 and 1381, the government collected three unfair **Poll Taxes**. Each flat head-tax charged every adult over fifteen **twelve pence (one shilling)**, whether rich duke or poor farmhand.</p><p class=\"prose-p\">Thousands of poor families hid from royal tax collectors across southern England. On 30 May 1381, official John Bampton rode into **Brentwood** in Essex to arrest evaders. Angry villagers chased him out with bows and pitchforks, sparking open revolt.</p>",
+              "plate_tabs": [
+                {
+                  "label": "Froissart MS",
+                  "image": "/images/upgraded/ks3-early/med_l5_b3_froissart_peasants_revolt_f172.jpg",
+                  "image_alt": "Fifteenth-century illuminated manuscript miniature from Jean Froissart’s Chroniques (BnF MS Fr. 2644 f. 172r) showing armed rebels with drawn swords seizing royal church and tax officials during the June 1381 Peasants’ Revolt",
+                  "caption": "Jean Froissart, Chroniques (15th century, Bibliothèque nationale de France MS Fr. 2644, f. 172r): Armed rebels confront royal ministers after the hated 1381 Poll Tax of twelve pence per head sparked uprising across Essex and Kent."
+                },
+                {
+                  "label": "Spindle Whorl",
+                  "image": "/images/medieval_england/museum_06_spindle_whorl.jpg",
+                  "image_alt": "Two face views and a biconvex side profile of a grey patinated cast lead spindle whorl beside millimetre scale bars, showing a rough central hole for a wooden shaft.",
+                  "caption": "Lead Spindle Whorl from Haxey (c. AD 1450–1550): A 10-gram lead flywheel found across English fields—marking women’s hidden wool labour."
+                }
+              ]
             },
             {
               "id": "block_5",
@@ -1008910,6 +1009022,20 @@
                   "evidential_move": "Evidences Firepower Behind Rapid Conquest",
                   "story_bridge": "Photographed beside inventor Hiram Maxim, this belt-fed automatic gun shows the lethal mechanical firepower that let small European columns shatter massed African armies at Omdurman."
                 }
+              ],
+              "plate_tabs": [
+                {
+                  "label": "Omdurman 1898",
+                  "image": "/images/ks3_sbe/sbe_l4_b2_battle_of_omdurman_1898.jpg",
+                  "image_alt": "1898 colour chromolithograph by A. Sutherland titled OMDURMAN — THE FIRST BATTLE — 6.30 a.m. SEPTEMBER 2nd, 1898 showing ranks of British, Sudanese, and Egyptian infantry and Maxim machine-gun batteries firing across open desert against thousands of charging Mahdist warriors",
+                  "caption": "'Omdurman — The First Battle, 2 September 1898' (A. Sutherland chromolithograph, Wellcome Collection V0041182): Numbered key 20–21 marks General Kitchener’s belt-fed Maxim machine-gun batteries, whose devastating firepower left over 10,000 Mahdist fighters dead."
+                },
+                {
+                  "label": "Quinine Bottle",
+                  "image": "/images/second_british_empire/museum_04_quinine_bottle_wellcome.jpg",
+                  "image_alt": "Clear cylindrical glass apothecary bottle with a cork stopper filled with tan powder, wearing a worn buff paper label printed SULPHATE OF QUININE, Prepared by HOWARDS & SONS, Stratford, LONDON, with handwritten ink annotations layered over it.",
+                  "caption": "Glass Apothecary Bottle of Sulphate of Quinine (Howards & Sons, Stratford, London) (1860–1910): Bitter tan powder bottled in East London that helped European armies survive inland Africa."
+                }
               ]
             },
             {
@@ -1010345,7 +1010471,21 @@
               "image": "/images/great_exhibition_1851.jpg",
               "caption": "'The Crystal Palace in Hyde Park for Grand International Exhibition of 1851' (Read & Co., London, 1851): Visited by six million people, the Great Exhibition showcased British steam machinery alongside colonial treasures including the confiscated Koh-i-Noor diamond.",
               "image_alt": "Hand-coloured 1851 engraving titled THE CRYSTAL PALACE IN HYDE PARK FOR GRAND INTERNATIONAL EXHIBITION OF 1851 showing Joseph Paxton’s vast glass-and-iron exhibition hall flying flags behind carriages and visitors in Hyde Park",
-              "pair_bridge": "Rising national wage data vs matchgirls’ sweatshop letter"
+              "pair_bridge": "Rising national wage data vs matchgirls’ sweatshop letter",
+              "plate_tabs": [
+                {
+                  "label": "Crystal Palace",
+                  "image": "/images/great_exhibition_1851.jpg",
+                  "image_alt": "Hand-coloured 1851 engraving titled THE CRYSTAL PALACE IN HYDE PARK FOR GRAND INTERNATIONAL EXHIBITION OF 1851 showing Joseph Paxton’s vast glass-and-iron exhibition hall flying flags behind carriages and visitors in Hyde Park",
+                  "caption": "'The Crystal Palace in Hyde Park for Grand International Exhibition of 1851' (Read & Co., London, 1851): Visited by six million people, the Great Exhibition showcased British steam machinery alongside colonial treasures including the confiscated Koh-i-Noor diamond."
+                },
+                {
+                  "label": "1851 Kerchief",
+                  "image": "/images/second_british_empire/museum_06_great_exhibition_handkerchief_1851.jpg",
+                  "image_alt": "Square Turkey-red cotton handkerchief printed in dark sepia and cream with THE GREAT INDUSTRIAL PALACE, Queen Victoria above, Prince Albert below, crowds before the glass Crystal Palace, and four corner ribbons reading EUROPE, ASIA, AFRICA, and AMERICA.",
+                  "caption": "“The Great Industrial Palace” Printed Turkey-Red Souvenir Handkerchief (1851): Four corners of the globe printed onto Turkey-red cotton around London’s 1851 Crystal Palace."
+                }
+              ]
             },
             {
               "theme_heading": "Colonial Infrastructure: Railways, Canals & Telegraphs (1853–1900)",
@@ -1010378,7 +1010518,21 @@
               "body": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Indian scholar <strong>Dadabhai Naoroji</strong> turned Britain’s own tax records against the Raj. From 1867 onward, the Bombay teacher proved his <strong>Drain of Wealth</strong> thesis in books and speeches. He showed that Britain shifted millions of pounds in Indian taxes to London each year without fair return.</p>\n<p class=\"prose-p\">Peasant taxes even paid for British imperial wars and pensions spent by retired officials in England. That steady drain starved India of money for schools and local trade. In 1892, Finsbury voters in London elected Naoroji as Britain’s first Indian MP.</p>",
               "image": "/images/dadabhai_naoroji.jpg",
               "caption": "Portrait of Dadabhai Naoroji (1892, National Portrait Gallery): Britain’s first Indian MP used official colonial tax records to prove how the 'Drain of Wealth' siphoned millions of pounds annually from India to London.",
-              "image_alt": "1892 studio portrait photograph of Dadabhai Naoroji, Britain’s first Indian MP, wearing dark Parsi headgear, round spectacles, a white beard, and a high-collared dark coat"
+              "image_alt": "1892 studio portrait photograph of Dadabhai Naoroji, Britain’s first Indian MP, wearing dark Parsi headgear, round spectacles, a white beard, and a high-collared dark coat",
+              "plate_tabs": [
+                {
+                  "label": "D. Naoroji",
+                  "image": "/images/dadabhai_naoroji.jpg",
+                  "image_alt": "1892 studio portrait photograph of Dadabhai Naoroji, Britain’s first Indian MP, wearing dark Parsi headgear, round spectacles, a white beard, and a high-collared dark coat",
+                  "caption": "Portrait of Dadabhai Naoroji (1892, National Portrait Gallery): Britain’s first Indian MP used official colonial tax records to prove how the 'Drain of Wealth' siphoned millions of pounds annually from India to London."
+                },
+                {
+                  "label": "Matchboxes",
+                  "image": "/images/second_british_empire/museum_05_bryant_may_matchbox_wellcome.jpg",
+                  "image_alt": "Four Bryant & May matchboxes arranged on a vivid royal-blue backdrop, including an open red-and-green striped Pearl Matches tray with pink match tips and a cream Special Safety Match box printed IS NOT POISONOUS.",
+                  "caption": "Bryant & May Safety Matchboxes (“Special Safety Match — Is Not Poisonous”) (1890–1910): A cheap Bow matchbox stamped “IS NOT POISONOUS” after women workers struck in 1888."
+                }
+              ]
             },
             {
               "theme_heading": "The 1911 Delhi Durbar and Swadeshi Resistance (1905–1914)",
