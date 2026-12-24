@@ -392,7 +392,7 @@ async function main() {
     // 14 + 15: Stand 6 Brandenburg Gate 1978 clean + Epilogue Reunited Germany fade
     await jumpStand(page, 6);
     const hitGate78 = await stepUntil(page, () =>
-      (document.querySelector('.si-photo-buf.is-active .si-photo-img')?.getAttribute('src') || '').includes('gate_1978_aligned.jpg'),
+      (document.querySelector('.si-photo-buf.is-active .si-photo-img')?.getAttribute('src') || '').includes('gate_1978_aligned_v2.jpg'),
     );
     if (!hitGate78) throw new Error('Did not reach Brandenburg Gate 1978');
     await snap(page, '14_s06_b2_gate_1978_clean.png', { settleMs: 900, requireStatic: true, checkNoSlideBtn: true });

@@ -251,7 +251,7 @@ export const STEP_INTO_CATALOG = [
     stageProfile: 'ks3_gcse',
     standCount: 6,
     audioClipCount: 28,
-    heroImage: '/images/step_into/divided_berlin/gate_today_aligned.jpg',
+    heroImage: '/images/step_into/divided_berlin/gate_today_aligned_v2.jpg',
     heroAlt: 'Sunlit reunited Brandenburg Gate seen from Platz des 18. März looking east with pedestrians walking freely through the open archway',
     shortHook:
       'Trace Berlin from May 1945 ruins and the 1948–49 Airlift to the 1961 Wall, Checkpoint Charlie, ghost stations, and the night the barrier fell.',
@@ -259,10 +259,10 @@ export const STEP_INTO_CATALOG = [
       'Built for total beginners: start in May 1945 with pixel-locked German zone-and-sector maps, fly the 1948–49 Airlift with zero anachronisms, and walk six real Cold War landmarks with smooth Then & Now cross-fades, full-screen eyewitness quotes, and a reunited-Germany pull-back.',
     comparePair: {
       title: 'Brandenburg Gate (Feb 1978 Berlin Wall ↔ Today Reunited)',
-      thenSrc: '/images/step_into/divided_berlin/gate_1978_aligned.jpg',
+      thenSrc: '/images/step_into/divided_berlin/gate_1978_aligned_v2.jpg',
       thenLabel: 'Feb 1978 · Berlin Wall',
       thenAlt: 'Wide winter view from West Berlin looking east across the concrete Berlin Wall, snow barrier, and ACHTUNG West-Berlin warning sign toward the sealed Brandenburg Gate',
-      nowSrc: '/images/step_into/divided_berlin/gate_today_aligned.jpg',
+      nowSrc: '/images/step_into/divided_berlin/gate_today_aligned_v2.jpg',
       nowLabel: 'Today · Open Border',
       nowAlt: 'Wide sunlit view from Platz des 18. März looking east through the open Brandenburg Gate with pedestrians walking freely where the Berlin Wall once stood',
       aspect: '1500 / 992',

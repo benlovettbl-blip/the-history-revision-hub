@@ -1,5 +1,5 @@
-const CACHE_NAME = 'history-hub-cache-v29-mobile-webp-maps';
-const DYNAMIC_CACHE = 'history-hub-dynamic-v29-mobile-webp-maps';
+const CACHE_NAME = 'history-hub-cache-v30-step-into-berlin-v2';
+const DYNAMIC_CACHE = 'history-hub-dynamic-v30-step-into-berlin-v2';
 
 const CORE_ASSETS = [
   '/',

@@ -131156,7 +131156,7 @@
           "lesson_num": 6,
           "lesson_title": "Site 6: Brandenburg Gate (Full Circle)",
           "source_id": "gate_1978_aligned",
-          "artifact_title": "Zero-pad landmark-registered crop (1500×992) pixel-locked to gate_1989_aligned.jpg and gate_today_aligned.jpg; Brandenburg Gate sealed behind the Wall with 'ACHTUNG: Sie verlassen jetzt West-Berlin' sign",
+          "artifact_title": "Zero-pad landmark-registered crop (1500×992) pixel-locked to gate_1989_aligned_v2.jpg and gate_today_aligned_v2.jpg; Brandenburg Gate sealed behind the Wall with 'ACHTUNG: Sie verlassen jetzt West-Berlin' sign",
           "date": "1978-02",
           "creator": "Rüdiger Stehn",
           "repository": "Wikimedia Commons / Holding Archive",
@@ -131164,13 +131164,13 @@
           "rights_status": "CC BY-SA 2.0 (Commercial Use Permitted)",
           "commercial_use_permitted": true,
           "source_url": "https://commons.wikimedia.org/wiki/File:20_Berlin-Klassenfahrt_1979-_Brandenburger_Tor_(18338213411).jpg",
-          "asset_path": "/images/step_into/divided_berlin/gate_1978_aligned.jpg"
+          "asset_path": "/images/step_into/divided_berlin/gate_1978_aligned_v2.jpg"
         },
         {
           "lesson_num": 6,
           "lesson_title": "Site 6: Brandenburg Gate (Full Circle)",
           "source_id": "gate_1989_aligned",
-          "artifact_title": "Zero-pad landmark-registered crop (1500×992) pixel-locked to gate_1978_aligned.jpg and gate_today_aligned.jpg; crowds and crane opening the Brandenburg Gate border crossing, Nov–Dec 1989",
+          "artifact_title": "Zero-pad landmark-registered crop (1500×992) pixel-locked to gate_1978_aligned_v2.jpg and gate_today_aligned_v2.jpg; crowds and crane opening the Brandenburg Gate border crossing, Nov–Dec 1989",
           "date": "1989-12",
           "creator": "Raphaël Thiémard",
           "repository": "Wikimedia Commons / Holding Archive",
@@ -131178,13 +131178,13 @@
           "rights_status": "CC BY-SA 2.0 (Commercial Use Permitted)",
           "commercial_use_permitted": true,
           "source_url": "https://commons.wikimedia.org/wiki/File:Berlin_1989,_Fall_der_Mauer,_Chute_du_mur_20.jpg",
-          "asset_path": "/images/step_into/divided_berlin/gate_1989_aligned.jpg"
+          "asset_path": "/images/step_into/divided_berlin/gate_1989_aligned_v2.jpg"
         },
         {
           "lesson_num": 6,
           "lesson_title": "Site 6: Brandenburg Gate (Full Circle)",
           "source_id": "gate_today_aligned",
-          "artifact_title": "Wide zero-pad West-to-East landmark-registered crop (1500×992) from Platz des 18. März looking east, pixel-locked to gate_1978_aligned.jpg and gate_1989_aligned.jpg; sunlit reunited Brandenburg Gate with pedestrians walking freely and double-cobblestone Wall line",
+          "artifact_title": "Wide zero-pad West-to-East landmark-registered crop (1500×992) from Platz des 18. März looking east, pixel-locked to gate_1978_aligned_v2.jpg and gate_1989_aligned_v2.jpg; sunlit reunited Brandenburg Gate with pedestrians walking freely and double-cobblestone Wall line",
           "date": "2022-06-14",
           "creator": "Kora27",
           "repository": "Wikimedia Commons / Holding Archive",
@@ -131192,7 +131192,7 @@
           "rights_status": "CC BY-SA 4.0 (Commercial Use Permitted)",
           "commercial_use_permitted": true,
           "source_url": "https://commons.wikimedia.org/wiki/File:Berlin-Mitte,_Platz_des_18._M%C3%A4rz,_Brandenburger_Tor_2H1A1116WI.jpg",
-          "asset_path": "/images/step_into/divided_berlin/gate_today_aligned.jpg"
+          "asset_path": "/images/step_into/divided_berlin/gate_today_aligned_v2.jpg"
         },
         {
           "lesson_num": 0,

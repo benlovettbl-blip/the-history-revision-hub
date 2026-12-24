@@ -151,25 +151,25 @@ async function run() {
       .jpeg({ quality: 88, mozjpeg: true })
       .toFile(path.join(OUT, outName));
   };
-  await gateCrop(path.join(CAND, 'f2_20_Berlin_Klassenfahrt_1979_Brandenburger_Tor_18.jpg'), 'gate_1978_aligned.jpg', {
+  await gateCrop(path.join(CAND, 'f2_20_Berlin_Klassenfahrt_1979_Brandenburger_Tor_18.jpg'), 'gate_1978_aligned_v2.jpg', {
     cx: 917, cyTop: 400, scale: 1.005,
   });
-  await gateCrop(path.join(CAND, 'gate_1989_nov.jpg'), 'gate_1989_aligned.jpg', {
+  await gateCrop(path.join(CAND, 'gate_1989_nov.jpg'), 'gate_1989_aligned_v2.jpg', {
     cx: 880, cyTop: 575, scale: 1.36,
   });
-  await gateCrop(path.join(CAND, 'f2_Brandenburger_Tor_abends_jpg.jpg'), 'gate_today_aligned.jpg', {
+  await gateCrop(path.join(CAND, 'f2_Brandenburger_Tor_abends_jpg.jpg'), 'gate_today_aligned_v2.jpg', {
     cx: 962, cyTop: 446, scale: 0.66,
   });
   await makeBlend(
-    path.join(OUT, 'gate_1978_aligned.jpg'),
-    path.join(OUT, 'gate_today_aligned.jpg'),
+    path.join(OUT, 'gate_1978_aligned_v2.jpg'),
+    path.join(OUT, 'gate_today_aligned_v2.jpg'),
     path.join(BLEND, 'verify_blend_gate_78_today.jpg'),
     960,
     635,
   );
   await makeBlend(
-    path.join(OUT, 'gate_1978_aligned.jpg'),
-    path.join(OUT, 'gate_1989_aligned.jpg'),
+    path.join(OUT, 'gate_1978_aligned_v2.jpg'),
+    path.join(OUT, 'gate_1989_aligned_v2.jpg'),
     path.join(BLEND, 'verify_blend_gate_78_89.jpg'),
     960,
     635,
