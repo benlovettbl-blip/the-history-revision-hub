@@ -114,5 +114,105 @@
         }
       ]
     }
+  ],
+  "cme_new": [
+    {
+      "id": "kdp_book_unseen_1",
+      "title": "HistoryStep Revision Book: Unseen Practice Paper 2A (p. 62)",
+      "bookPages": "p. 62",
+      "selfMarkPage": "p. 75",
+      "questions": [
+        {
+          "slotId": "p2p_q1a",
+          "slotGroup": "p2p_q1",
+          "stem": "Explain one consequence of the Yom Kippur War (1973).",
+          "lockedLessonId": "lesson_8"
+        },
+        {
+          "slotId": "p2p_q1b",
+          "slotGroup": "p2p_q1",
+          "stem": "Explain one consequence of the Yom Kippur War (1973) for superpower involvement in the Middle East.",
+          "lockedLessonId": "lesson_8"
+        },
+        {
+          "slotId": "p2p_q2",
+          "slotGroup": "p2p_q2",
+          "stem": "Write a narrative account analysing the key events in the end of the British Mandate and the creation of Israel, 1945–48.",
+          "stimulusHint": "King David Hotel bombing 1946 UN Resolution 181 1947 civil war May 1948 declaration",
+          "lockedKtId": "key-topic-1",
+          "lockedLessonIds": ["lesson_1", "lesson_2"]
+        },
+        {
+          "slotId": "p2p_q3",
+          "slotGroup": "p2p_q3",
+          "stem": "Explain the importance of the Black September conflict and the Munich Olympics (1970–72) for international attitudes towards the Palestine issue.",
+          "lockedKtId": "key-topic-2",
+          "lockedLessonIds": ["lesson_7"]
+        },
+        {
+          "slotId": "p2p_q3",
+          "slotGroup": "p2p_q3",
+          "stem": "Explain the importance of President Sadat’s visit to Israel (1977) for attempts to reach peace between Egypt and Israel.",
+          "lockedKtId": "key-topic-3",
+          "lockedLessonIds": ["lesson_9"]
+        },
+        {
+          "slotId": "p2p_q3",
+          "slotGroup": "p2p_q3",
+          "stem": "Explain the importance of the First Palestinian Intifada (1987–93) for efforts to resolve the conflict.",
+          "lockedKtId": "key-topic-3",
+          "lockedLessonIds": ["lesson_11"]
+        }
+      ]
+    },
+    {
+      "id": "kdp_book_unseen_2",
+      "title": "HistoryStep Revision Book: Unseen Practice Paper 2B (p. 76)",
+      "bookPages": "p. 76",
+      "selfMarkPage": "p. 89",
+      "questions": [
+        {
+          "slotId": "p2p_q1a",
+          "slotGroup": "p2p_q1",
+          "stem": "Explain one consequence of Israel’s invasion of Lebanon (1982) for the PLO.",
+          "lockedLessonId": "lesson_10"
+        },
+        {
+          "slotId": "p2p_q1b",
+          "slotGroup": "p2p_q1",
+          "stem": "Explain one consequence of Israel’s invasion of Lebanon (1982) for international attitudes towards Israel.",
+          "lockedLessonId": "lesson_10"
+        },
+        {
+          "slotId": "p2p_q2",
+          "slotGroup": "p2p_q2",
+          "stem": "Write a narrative account analysing the key events in the peace process from 1988 to 1995.",
+          "stimulusHint": "Arafat UN speech 1988 Madrid Conference 1991 Oslo Accords 1993 Israel-Jordan treaty 1994 Oslo II 1995",
+          "lockedKtId": "key-topic-3",
+          "lockedLessonIds": ["lesson_11", "lesson_12"]
+        },
+        {
+          "slotId": "p2p_q3",
+          "slotGroup": "p2p_q3",
+          "stem": "Explain the importance of the bombing of the King David Hotel (1946) for the end of the British Mandate in Palestine.",
+          "lockedKtId": "key-topic-1",
+          "lockedLessonIds": ["lesson_1"]
+        },
+        {
+          "slotId": "p2p_q3",
+          "slotGroup": "p2p_q3",
+          "stem": "Explain the importance of the Cairo Conference (1964) and the growth of Fatah and the PLO for the escalation of conflict between 1964 and 1970.",
+          "lockedKtId": "key-topic-2",
+          "lockedLessonIds": ["lesson_4", "lesson_7"]
+        },
+        {
+          "slotId": "p2p_q3",
+          "slotGroup": "p2p_q3",
+          "stem": "Explain the importance of UN Security Council Resolution 242 (1967) for attempts to negotiate peace in the Middle East.",
+          "lockedKtId": "key-topic-2",
+          "lockedLessonIds": ["lesson_6"]
+        }
+      ]
+    }
   ]
 }

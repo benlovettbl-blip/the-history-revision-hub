@@ -53,6 +53,40 @@ import {
   renderWeimarPracticeSelfMarkPage,
   buildWeimarListingSheetMd,
 } from './lib/kdp_book_weimar.mjs';
+import {
+  CME_META,
+  buildCmePageMap,
+  prepareCmeAtlasImages,
+  buildCmeQuizSections,
+  CME_WHOS_WHO_P1,
+  CME_WHOS_WHO_P2,
+  CME_ANCHOR_DATES,
+  renderCmeRoadmapPage,
+  renderCmeBigPicturePage,
+  renderCmeAtlasPage,
+  renderCmeTerminologyPage,
+  renderCmeExamTechniquePage,
+  renderCmeCapsGlossaryPage,
+  renderCmeModelsPage1,
+  renderCmeModelsPage2,
+  renderCmeModelsPage3,
+  renderCmeModelsPage4,
+  renderCmePracticeAPrompt,
+  renderCmePracticeAWriting,
+  renderCmePracticeAModels1,
+  renderCmePracticeAModels2,
+  renderCmePracticeAModels3,
+  renderCmePracticeAModels4,
+  renderCmePracticeASelfMark,
+  renderCmePracticeBPrompt,
+  renderCmePracticeBWriting,
+  renderCmePracticeBModels1,
+  renderCmePracticeBModels2,
+  renderCmePracticeBModels3,
+  renderCmePracticeBModels4,
+  renderCmePracticeBSelfMark,
+  buildCmeListingSheetMd,
+} from './lib/kdp_book_cme.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -154,6 +188,7 @@ const BOOK_META = {
     ],
   },
   weimar_nazi_germany: WEIMAR_META,
+  cme_new: CME_META,
 };
 
 function parseArgs(argv) {
@@ -839,7 +874,7 @@ function renderTitlePage({ meta, monoUri, pm, totalPages, lessonCount, totalFact
       <div class="tp-stats tp-stats-4">
         <div class="tp-stat"><b>${lessonCount}</b><span>Facing Spreads</span></div>
         <div class="tp-stat"><b>120 Qs</b><span>Quiz + Full Key</span></div>
-        <div class="tp-stat"><b>Full Mock</b><span>+ Writing Pages</span></div>
+        <div class="tp-stat"><b>${esc(meta.titleStat3Big || 'Full Mock')}</b><span>${esc(meta.titleStat3Lbl || '+ Writing Pages')}</span></div>
         <div class="tp-stat"><b>Free QR</b><span>Studio Audio</span></div>
       </div>
     </div>
@@ -1033,7 +1068,7 @@ function renderContentsPage({ data, meta, pm, totalPages }) {
     .join('');
 
   return `
-  <section class="page verso info-page contents-page${data.lessons.length <= 24 ? ' ct-compact-23' : ''}" data-page="4" data-kind="contents">
+  <section class="page verso info-page contents-page${data.lessons.length <= 24 ? ' ct-compact-23' : ''}${data.lessons.length <= 16 ? ' cme-ct-16' : ''}" data-page="4" data-kind="contents">
     <header class="mini-bar">
       <div class="brand">HistoryStep &middot; Contents &amp; Recall Tracker</div>
       <div class="mini-right">${esc(meta.shortTitle)}</div>
@@ -1061,7 +1096,9 @@ function renderContentsPage({ data, meta, pm, totalPages }) {
     <div class="ct-backmatter">
       <div class="ct-bm-title">Back-of-Book Quizzes, Exam Toolkit &amp; Mock Paper</div>
       <div class="ct-bm-grid">
-        <div><b>p. ${pm.bigPicture}</b> &mdash; Connecting the ${meta.ktCountLabel || '5'} Key Topics</div>
+        ${
+          meta.contentsBackmatterHtml ||
+          `<div><b>p. ${pm.bigPicture}</b> &mdash; Connecting the ${meta.ktCountLabel || '5'} Key Topics</div>
         <div><b>p. ${pm.retest}</b> &mdash; My Re-Test List (25 Rows)</div>
         <div><b>pp. ${pm.whosWho1}&ndash;${pm.whosWho2}</b> &mdash; Who&rsquo;s Who &amp; 15 Anchor Dates</div>
         <div><b>pp. ${pm.quizStart}&ndash;${pm.quizEnd}</b> &mdash; 120 Quick-Fire Quiz Questions</div>
@@ -1072,7 +1109,8 @@ function renderContentsPage({ data, meta, pm, totalPages }) {
         <div><b>pp. ${pm.practiceModelsStart}&ndash;${pm.practiceModelsEnd}</b> &mdash; Unseen Paper Grade 9 Answers</div>
         <div><b>p. ${pm.selfMark}</b> &mdash; Self-Marking Guide &amp; Feedback QR</div>
         <div><b>pp. ${pm.quizAnsStart}&ndash;${pm.quizAnsEnd}</b> &mdash; Complete Quiz Answer Key (Q1&ndash;120)</div>
-        <div><b>p. ${pm.backInside}</b> &mdash; Free Audio Hub &amp; Series Guide</div>
+        <div><b>p. ${pm.backInside}</b> &mdash; Free Audio Hub &amp; Series Guide</div>`
+        }
       </div>
     </div>
 
@@ -2901,18 +2939,23 @@ function renderBackInsidePage({ meta, lessonCount, pageNo, totalPages }) {
   </section>`;
 }
 
-function buildInteriorHtml({ data, meta, pm, quizSections, backMap, monoUri, sourceAUri, practiceSourceAUri }) {
+function buildInteriorHtml({ data, meta, pm, quizSections, backMap, monoUri, sourceAUri, practiceSourceAUri, atlasUris }) {
   const n = data.lessons.length;
   const totalPages = pm.totalPages;
   const totalFacts = n * 9;
   const isWeimar = meta.unitId === 'weimar_nazi_germany';
+  const isCme = meta.unitId === 'cme_new';
 
   const pages = [
     renderTitlePage({ meta, monoUri, pm, totalPages, lessonCount: n, totalFacts }),
     renderCopyrightPage({ meta, pm, totalPages }),
     renderHowToUsePage({ meta, pm, totalPages }),
     renderContentsPage({ data, meta, pm, totalPages }),
-    isWeimar ? renderWeimarRoadmapPage({ meta, totalPages }) : renderRoadmapPage({ meta, totalPages }),
+    isCme
+      ? renderCmeRoadmapPage({ meta, totalPages })
+      : isWeimar
+        ? renderWeimarRoadmapPage({ meta, totalPages })
+        : renderRoadmapPage({ meta, totalPages }),
   ];
 
   data.lessons.forEach((lesson, index) => {
@@ -2925,7 +2968,14 @@ function buildInteriorHtml({ data, meta, pm, quizSections, backMap, monoUri, sou
     pages.push(renderBlurtRightPage({ data, meta, lesson, index, totalPages }));
   });
 
-  if (isWeimar) {
+  if (isCme) {
+    pages.push(renderCmeBigPicturePage({ meta, pageNo: pm.bigPicture, totalPages }));
+    pages.push(renderRetestPage({ meta, pageNo: pm.retest, totalPages }));
+    pages.push(renderWhosWhoPage({ meta, items: CME_WHOS_WHO_P1, pageNo: pm.whosWho1, totalPages, isPart2: false }));
+    pages.push(renderWhosWhoPage({ meta, items: CME_WHOS_WHO_P2, pageNo: pm.whosWho2, totalPages, isPart2: true, anchorDates: CME_ANCHOR_DATES }));
+    pages.push(renderCmeAtlasPage({ meta, atlasUris, pageNo: pm.atlasPage, totalPages }));
+    pages.push(renderCmeTerminologyPage({ meta, pageNo: pm.termsPage, totalPages }));
+  } else if (isWeimar) {
     pages.push(renderWeimarBigPicturePage({ meta, pageNo: pm.bigPicture, totalPages }));
     pages.push(renderRetestPage({ meta, pageNo: pm.retest, totalPages }));
     pages.push(renderWhosWhoPage({ meta, items: WEIMAR_WHOS_WHO_P1, pageNo: pm.whosWho1, totalPages, isPart2: false }));
@@ -2944,7 +2994,28 @@ function buildInteriorHtml({ data, meta, pm, quizSections, backMap, monoUri, sou
     pages.push(renderQuizBankPage({ meta, section: sec, halfIndex: 1, pageNo: pm.quizStart + sIdx * 2 + 1, totalPages, ansPageNo, ansRange }));
   });
 
-  if (isWeimar) {
+  if (isCme) {
+    pages.push(renderCmeExamTechniquePage({ meta, pageNo: pm.examTech, totalPages }));
+    pages.push(renderCmeCapsGlossaryPage({ meta, pageNo: pm.capsGloss, totalPages }));
+    pages.push(renderCmeModelsPage1({ meta, pageNo: pm.modelsStart, totalPages }));
+    pages.push(renderCmeModelsPage2({ meta, pageNo: pm.modelsStart + 1, totalPages }));
+    pages.push(renderCmeModelsPage3({ meta, pageNo: pm.modelsStart + 2, totalPages }));
+    pages.push(renderCmeModelsPage4({ meta, pageNo: pm.modelsStart + 3, totalPages }));
+    pages.push(renderCmePracticeAPrompt({ pm, totalPages }));
+    pages.push(...renderCmePracticeAWriting({ pm, totalPages }));
+    pages.push(renderCmePracticeAModels1({ pm, pageNo: pm.practiceAModelsStart, totalPages }));
+    pages.push(renderCmePracticeAModels2({ pm, pageNo: pm.practiceAModelsStart + 1, totalPages }));
+    pages.push(renderCmePracticeAModels3({ pm, pageNo: pm.practiceAModelsStart + 2, totalPages }));
+    pages.push(renderCmePracticeAModels4({ pm, pageNo: pm.practiceAModelsStart + 3, totalPages }));
+    pages.push(renderCmePracticeASelfMark({ meta, pm, qrSvg, pageNo: pm.practiceASelfMark, totalPages }));
+    pages.push(renderCmePracticeBPrompt({ pm, totalPages }));
+    pages.push(...renderCmePracticeBWriting({ pm, totalPages }));
+    pages.push(renderCmePracticeBModels1({ pm, pageNo: pm.practiceBModelsStart, totalPages }));
+    pages.push(renderCmePracticeBModels2({ pm, pageNo: pm.practiceBModelsStart + 1, totalPages }));
+    pages.push(renderCmePracticeBModels3({ pm, pageNo: pm.practiceBModelsStart + 2, totalPages }));
+    pages.push(renderCmePracticeBModels4({ pm, pageNo: pm.practiceBModelsStart + 3, totalPages }));
+    pages.push(renderCmePracticeBSelfMark({ meta, pm, qrSvg, pageNo: pm.practiceBSelfMark, totalPages }));
+  } else if (isWeimar) {
     pages.push(renderWeimarExamTechniquePage({ meta, pageNo: pm.examTech, totalPages }));
     pages.push(renderWeimarCapsGlossaryPage({ meta, pageNo: pm.capsGloss, totalPages }));
     pages.push(renderWeimarModelsPage1({ meta, pageNo: pm.modelsStart, totalPages }));
@@ -4956,6 +5027,220 @@ function buildInteriorHtml({ data, meta, pm, quizSections, backMap, monoUri, sou
       color: #1f2937;
     }
     .weimar-phrase-grid b { color: #000000; }
+
+    /* ============================================================
+       CME PAPER 2P (OPTION P5) SCOPED LAYOUT HELPERS (ZERO IMPACT ON MEDICINE/WEIMAR)
+       ============================================================ */
+    .cme-ct-16 .ct-table td { padding: 2.35mm 2.2mm; font-size: 8.15pt; }
+    .cme-ct-16 .ct-table th { padding: 2mm 2.2mm; }
+    .cme-ct-16 .ct-backmatter { margin-top: auto; padding: 3.4mm 3.8mm; margin-bottom: 2.4mm; }
+    .cme-ct-16 .ct-bm-grid { gap: 1.9mm 4mm; font-size: 7.7pt; }
+
+    .cme-3kt .rm-list { flex: 1; gap: 4.5mm; margin-bottom: 5mm; }
+    .cme-3kt .rm-row { flex: 1; }
+    .cme-3kt .rm-content { padding: 4.2mm 4.5mm; display: flex; flex-direction: column; justify-content: center; }
+    .cme-3kt .rm-content h3 { font-size: 11.4pt; margin-bottom: 2.4mm; padding-bottom: 1.4mm; }
+    .cme-3kt .rm-cols p { font-size: 8.8pt; line-height: 1.5; }
+    .cme-3kt .rm-bottom-grid { margin-top: auto; margin-bottom: 2.5mm; }
+    .cme-3kt .rm-box { padding: 4mm 4.2mm; }
+    .cme-3kt .rm-chip-list { gap: 2.8mm; }
+    .cme-3kt .rm-item b { font-size: 8.4pt; }
+    .cme-3kt .rm-item span { font-size: 7.75pt; line-height: 1.4; }
+
+    .cme-bp-grid { flex: 1; display: flex; flex-direction: column; gap: 4mm; margin-bottom: 2.4mm; }
+    .cme-bp-grid .bp-box { flex: 1; display: flex; flex-direction: column; justify-content: space-between; padding: 3.4mm 4mm; }
+    .cme-bp-grid .bp-box .line { height: 8.5mm; }
+
+    /* 4-Map Territorial Atlas (p. 42) */
+    .cme-map-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      grid-template-rows: minmax(0, 1fr) minmax(0, 1fr);
+      gap: 3mm;
+      flex: 1;
+      min-height: 0;
+      margin-bottom: 2.2mm;
+    }
+    .cme-map-card {
+      border: 1pt solid #000000;
+      border-radius: 1.2mm;
+      padding: 1.8mm;
+      background: #ffffff;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 0;
+      overflow: hidden;
+    }
+    .cme-map-img {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #f8fafc;
+      border: 0.6pt solid #cbd5e1;
+      overflow: hidden;
+      min-height: 0;
+    }
+    .cme-map-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+    .cme-map-card figcaption {
+      padding-top: 1.6mm;
+      font-size: 6.95pt;
+      line-height: 1.3;
+      color: #1f2937;
+      flex-shrink: 0;
+    }
+    .cme-map-card figcaption b {
+      display: block;
+      font-size: 7.7pt;
+      color: #000000;
+      margin-bottom: 0.4mm;
+    }
+    .cme-atlas-foot {
+      border: 1pt solid #000000;
+      border-left: 3.2pt solid #000000;
+      background: #f8fafc;
+      padding: 2.2mm 3mm;
+      font-size: 7.5pt;
+      line-height: 1.38;
+      margin-bottom: 2.2mm;
+      flex-shrink: 0;
+    }
+
+    /* Resolutions & Contested Terms Reference (p. 43) */
+    .cme-ref-tbl {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 7.35pt;
+      line-height: 1.34;
+    }
+    .cme-ref-tbl th {
+      background: #000000;
+      color: #ffffff;
+      font-size: 6.8pt;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      text-align: left;
+      padding: 1.5mm 2mm;
+      border: 0.6pt solid #000000;
+    }
+    .cme-ref-tbl td {
+      padding: 1.85mm 2mm;
+      border: 0.6pt solid #9ca3af;
+      vertical-align: top;
+      color: #111827;
+    }
+    .cme-ref-tbl tr:nth-child(even) td { background: #f9fafb; }
+    .cme-term-tbl { font-size: 7.05pt; line-height: 1.32; }
+    .cme-term-tbl td { padding: 1.8mm 1.8mm; }
+
+    /* Paper 2P Exam Technique (p. 56) */
+    .cme-ex-cards {
+      display: flex;
+      flex-direction: column;
+      gap: 4.5mm;
+      flex: 1;
+      margin-top: 2mm;
+    }
+    .cme-ex-card {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 4.2mm 4.6mm;
+    }
+    .cme-ex-card .ex-stem { font-size: 9.8pt; margin: 2mm 0 2.4mm; }
+    .cme-ex-card .ex-steps li { font-size: 8.6pt; line-height: 1.46; margin-bottom: 1.6mm; }
+    .cme-ao-mini {
+      margin-top: auto;
+      margin-bottom: 2.2mm;
+      border: 1pt solid #000000;
+      border-radius: 1.2mm;
+      padding: 2.8mm 3.4mm;
+      background: #f8fafc;
+    }
+    .cme-ao-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 3mm;
+      font-size: 7.6pt;
+      line-height: 1.38;
+      color: #1f2937;
+    }
+
+    /* Models & Practice Paper Helpers */
+    .cme-model-fill .md-block { flex: 0 0 auto; padding: 3.1mm 3.8mm; gap: 2mm; margin-bottom: 3mm; }
+    .cme-model-fill .cme-answer-tall p { font-size: 9.6pt; line-height: 1.68; margin-bottom: 4.2mm; }
+    .cme-model-fill .md-why-p67 { margin-top: auto; padding: 3mm 3.6mm; margin-bottom: 2.4mm; }
+    .cme-model-fill .md-cap-standalone { padding: 2.2mm 3mm; margin-bottom: 2.4mm; }
+    .cme-model-fill .md-compare-card { margin-top: auto; margin-bottom: 2.6mm; padding: 2.8mm 3.4mm; }
+    .cme-model-fill .md-check-box { margin-top: auto; margin-bottom: 2.4mm; padding: 2.3mm 3.2mm; }
+    .cme-dual-blocks .md-block { flex: 1; justify-content: flex-start; padding: 4mm 4.2mm; gap: 3.2mm; margin-bottom: 3.4mm; }
+    .cme-dual-blocks .md-answer { flex: 1; display: flex; flex-direction: column; justify-content: center; }
+    .cme-dual-blocks .md-answer p { font-size: 9.45pt; line-height: 1.59; margin-bottom: 3.8mm; }
+    .cme-dual-blocks .md-answer p:last-child { margin-bottom: 0; }
+
+    .cme-q3-opts {
+      display: flex;
+      flex-direction: column;
+      gap: 2.4mm;
+      margin: 2.4mm 0 1.4mm 7mm;
+      font-size: 8.6pt;
+      line-height: 1.38;
+    }
+    .cme-q3-opt {
+      display: flex;
+      align-items: flex-start;
+      gap: 2.2mm;
+    }
+    .cme-q3-opt .chk-sq { margin-top: 0.5mm; flex-shrink: 0; }
+    .cme-prompt-page .pr-q-card { padding: 3.8mm 4.2mm; }
+    .cme-prompt-page .pr-qtxt { font-size: 9.3pt; line-height: 1.46; }
+    .cme-plan-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2.4mm;
+      margin: 1.8mm 0 2.6mm;
+    }
+    .cme-plan-strip div {
+      border: 0.9pt solid #000000;
+      border-radius: 1mm;
+      padding: 1.8mm 2.2mm;
+      height: 29mm;
+      font-size: 7.4pt;
+      background: #fafafa;
+    }
+    .cme-phrase-bank {
+      border: 1pt solid #000000;
+      border-radius: 1.2mm;
+      padding: 2.8mm 3.4mm;
+      background: #f8fafc;
+      margin-top: auto;
+      margin-bottom: 2.4mm;
+    }
+    .cme-phrase-h {
+      font-size: 6.9pt;
+      font-weight: 800;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      border-bottom: 0.8pt solid #000000;
+      padding-bottom: 1mm;
+      margin-bottom: 1.8mm;
+    }
+    .cme-phrase-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.8mm 3.8mm;
+      font-size: 7.9pt;
+      line-height: 1.38;
+      color: #1f2937;
+    }
+    .cme-phrase-grid b { color: #000000; }
   `;
 
   return `<!DOCTYPE html>
@@ -5292,7 +5577,7 @@ function buildWrapCoverHtml({ data, meta, colorUri, totalPages }) {
       writing-mode: vertical-rl;
       text-orientation: mixed;
       font-family: 'Inter', sans-serif;
-      font-size: ${totalPages < 100 ? '5.9pt' : '6.6pt'};
+      font-size: ${meta.spineFontPt || (totalPages < 100 ? '5.9pt' : '6.6pt')};
       font-weight: 800;
       letter-spacing: 0.11em;
       line-height: 1;
@@ -5885,26 +6170,31 @@ async function compileBook(args) {
   fs.mkdirSync(outDir, { recursive: true });
   if (args.previewDir) fs.mkdirSync(args.previewDir, { recursive: true });
 
-  console.log(`[KDP] Preparing 300-DPI cover, monochrome title & Source A images...`);
+  console.log(`[KDP] Preparing 300-DPI cover, monochrome title & interior graphics...`);
+  const isCme = meta.unitId === 'cme_new';
   const { colorUri, monoUri } = await prepareCoverImages(meta.coverImage);
-  const sourceAUri = await prepareMonoPlate(meta.sourceAImage);
-  const practiceSourceAUri = await prepareMonoPlate(meta.practiceSourceAImage, {
-    cropBottomPx: meta.practiceSourceACropBottomPx || 0,
-  });
+  const sourceAUri = meta.sourceAImage ? await prepareMonoPlate(meta.sourceAImage) : '';
+  const practiceSourceAUri = meta.practiceSourceAImage
+    ? await prepareMonoPlate(meta.practiceSourceAImage, {
+        cropBottomPx: meta.practiceSourceACropBottomPx || 0,
+      })
+    : '';
+  const atlasUris = isCme ? await prepareCmeAtlasImages(ROOT) : null;
 
-  const pm = buildPageMap(data.lessons.length);
+  const pm = isCme ? buildCmePageMap(data.lessons.length) : buildPageMap(data.lessons.length);
   const totalPages = pm.totalPages;
   if (totalPages > 110) {
     throw new Error(`Total pages ${totalPages} exceeds UK KDP £2.15 flat-rate ceiling (110p)!`);
   }
-  const quizSections =
-    meta.unitId === 'weimar_nazi_germany'
+  const quizSections = isCme
+    ? buildCmeQuizSections(ROOT, selectLessonRetrievalQuestions, getQuizPip)
+    : meta.unitId === 'weimar_nazi_germany'
       ? buildWeimarQuizSections(ROOT, selectLessonRetrievalQuestions, getQuizPip)
       : buildMedicineQuizSections();
   const totalQuizCount = quizSections.reduce((s, sec) => s + sec.questions.length, 0);
   console.log(`[KDP] Built ${quizSections.length} quiz sections (${totalQuizCount} unique questions) · Target: ${totalPages}p`);
 
-  const interiorHtml = buildInteriorHtml({ data, meta, pm, quizSections, backMap, monoUri, sourceAUri, practiceSourceAUri });
+  const interiorHtml = buildInteriorHtml({ data, meta, pm, quizSections, backMap, monoUri, sourceAUri, practiceSourceAUri, atlasUris });
   const { html: coverHtml, dimensions: dims } = buildWrapCoverHtml({ data, meta, colorUri, totalPages });
 
   const tmpDir = path.join(ROOT, 'temp_backups', `kdp_tmp_${meta.unitId}`);
@@ -6055,6 +6345,12 @@ async function compileBook(args) {
         [pm.retest, `p${pm.retest}_retest.png`],
         [pm.whosWho1, `p${pm.whosWho1}_whos_who_1.png`],
         [pm.whosWho2, `p${pm.whosWho2}_whos_who_2.png`],
+        ...(isCme
+          ? [
+              [pm.atlasPage, `p${pm.atlasPage}_atlas.png`],
+              [pm.termsPage, `p${pm.termsPage}_terms.png`],
+            ]
+          : []),
         [pm.quizStart, `p${pm.quizStart}_quiz_kt1_1.png`],
         [pm.quizStart + 10, `p${pm.quizStart + 10}_quiz_synoptic_1.png`],
         [pm.examTech, `p${pm.examTech}_exam_technique.png`],
@@ -6074,7 +6370,13 @@ async function compileBook(args) {
         [pm.practiceModelsStart + 1, `p${pm.practiceModelsStart + 1}_practice_models_2.png`],
         [pm.practiceModelsStart + 2, `p${pm.practiceModelsStart + 2}_practice_models_3.png`],
         [pm.practiceModelsStart + 3, `p${pm.practiceModelsStart + 3}_practice_models_4.png`],
-        [pm.practiceModelsEnd, `p${pm.practiceModelsEnd}_practice_models_5.png`],
+        ...(isCme
+          ? [
+              [pm.practiceBModelsStart, `p${pm.practiceBModelsStart}_practiceB_models_1.png`],
+              [pm.practiceBModelsEnd, `p${pm.practiceBModelsEnd}_practiceB_models_4.png`],
+              [pm.practiceBSelfMark, `p${pm.practiceBSelfMark}_practiceB_selfmark.png`],
+            ]
+          : [[pm.practiceModelsEnd, `p${pm.practiceModelsEnd}_practice_models_5.png`]]),
         [pm.selfMark, `p${pm.selfMark}_practice_selfmark.png`],
         [pm.quizAnsStart, `p${pm.quizAnsStart}_quiz_answers_1.png`],
         [pm.quizAnsEnd, `p${pm.quizAnsEnd}_quiz_answers_6.png`],
@@ -6207,8 +6509,9 @@ async function compileBook(args) {
   }
 
   // 4. WRITE KDP UPLOAD LISTING SHEET
-  const listingMd =
-    meta.unitId === 'weimar_nazi_germany'
+  const listingMd = isCme
+    ? buildCmeListingSheetMd({ meta, data, dims, interiorFile, coverFile })
+    : meta.unitId === 'weimar_nazi_germany'
       ? buildWeimarListingSheetMd({ meta, data, dims, interiorFile, coverFile })
       : buildListingSheetMd({ meta, data, dims, interiorFile, coverFile });
   fs.writeFileSync(listingMdPath, listingMd, 'utf8');
