@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-24T17:01:28.962Z",
+  "updatedAt": "2026-12-24T21:06:15.510Z",
   "files": {
     "pdfs/american_west_pupil_workbook_KT1_markscheme.pdf": {
       "sha256": "2d80d98d06d9cd5074986f80a8ab15f8c1754dce3055cee7963fb6b5b1fbbfab",
@@ -17553,32 +17553,32 @@
       "uploadedAt": "2026-12-24T15:31:36.153Z"
     },
     "pdfs/british_america_pupil_workbook_KT1_markscheme.pdf": {
-      "sha256": "39ace5696630bc95af79aa54c2316a94888cc888c555eb9767e26176ac00a88b",
-      "md5": "0e7b1b9841e20aa60fa3a96755eb4373",
-      "bytes": 318987,
-      "mtimeMs": 1798131418176,
-      "uploadedAt": "2026-12-24T16:58:10.951Z"
+      "sha256": "50845ec7cc9e3402692ca2fb821fb55185d1fb3290e21db1daf0ea07d9f1cbd2",
+      "md5": "bb7a44c04387e740efa8adf18d3144bd",
+      "bytes": 318239,
+      "mtimeMs": 1798146308180,
+      "uploadedAt": "2026-12-24T21:06:14.598Z"
     },
     "pdfs/british_america_pupil_workbook_KT3_markscheme.pdf": {
-      "sha256": "f5464c9a8244398af86879e583679dcd0dbc68f8bc0d280e245711218a37644e",
-      "md5": "825944a2e78aff9a3424aea2e5447cfc",
-      "bytes": 324594,
-      "mtimeMs": 1798131420330,
-      "uploadedAt": "2026-12-24T16:58:10.973Z"
+      "sha256": "b2a549d6a7277af858f072df969bd2bfc4e3b52121f9c15561452f332288b4c9",
+      "md5": "10603ae38b039f9d42e6ff4eeeea0c8e",
+      "bytes": 321331,
+      "mtimeMs": 1798146310319,
+      "uploadedAt": "2026-12-24T21:06:14.648Z"
     },
     "pdfs/british_america_pupil_workbook_KT2_markscheme.pdf": {
-      "sha256": "6da022be3770261849b23592aa76d018a651975f5b40b68c52056e37027a3ce6",
-      "md5": "782970997c73bd6953bedc7f388a62c2",
-      "bytes": 363218,
-      "mtimeMs": 1798131419078,
-      "uploadedAt": "2026-12-24T16:58:10.932Z"
+      "sha256": "898a8559ecde1241bcb266d9a8bd79478776eb55d1918a6f8e149c1e6d1ef1dd",
+      "md5": "f3f67717e743b86fd50a34683a77fee1",
+      "bytes": 362263,
+      "mtimeMs": 1798146309096,
+      "uploadedAt": "2026-12-24T21:06:14.542Z"
     },
     "pdfs/british_america_pupil_workbook_master_markscheme.pdf": {
-      "sha256": "7ab36dfef185162d4e1265df8c0cb2a2c709c46cbbed59c0dca6a74bd2964365",
-      "md5": "48e13b69859f97f654651ce151156ba7",
-      "bytes": 777957,
-      "mtimeMs": 1798131421773,
-      "uploadedAt": "2026-12-24T16:58:11.013Z"
+      "sha256": "8f977171ba3191486ea6f597dc61f1ee5047edbde7e5a1e2a926591fbdc3d3de",
+      "md5": "884ed4bc2455a5e345236174b388c2aa",
+      "bytes": 772641,
+      "mtimeMs": 1798146311661,
+      "uploadedAt": "2026-12-24T21:06:14.633Z"
     },
     "pdfs/british_america_retrieval_answer_key.pdf": {
       "sha256": "2f89251ea0a7c019aabca396437abf3d6c689a0bd88e1913885beb65bbdf81fd",
@@ -17588,25 +17588,25 @@
       "uploadedAt": "2026-12-24T15:31:36.502Z"
     },
     "pdfs/british_america_pupil_workbook_KT1.pdf": {
-      "sha256": "6f8c7b1f336b3c2880decf07b3acb160c70a6d9defde74cc6a293de3e6be6fe1",
-      "md5": "2dbe35989dbd821cd7c02a4e58ab2255",
+      "sha256": "d35c99d99919aeb4ffe09d803f05fdab646ffcf3d8b446079e09d5181ce8d6b0",
+      "md5": "7de4c36ffb1c487e18dd7a6e25bd60cd",
       "bytes": 1877715,
-      "mtimeMs": 1798131652181,
-      "uploadedAt": "2026-12-24T17:01:27.245Z"
+      "mtimeMs": 1798146289617,
+      "uploadedAt": "2026-12-24T21:06:14.722Z"
     },
     "pdfs/british_america_pupil_workbook_KT2.pdf": {
-      "sha256": "387df442f10c88f016890744ea61995c047337fd3ab90823466778279d38a485",
-      "md5": "adbf414f615c3c4a031925294b7e35b5",
+      "sha256": "fe00e69a74e99e030559cd1e085f0da6b2263fbb3e793dcd6c5b0eed9300921b",
+      "md5": "e7e20ca84054c4b17aefedea0804736b",
       "bytes": 2471440,
-      "mtimeMs": 1798131657090,
-      "uploadedAt": "2026-12-24T17:01:27.322Z"
+      "mtimeMs": 1798146294730,
+      "uploadedAt": "2026-12-24T21:06:14.765Z"
     },
     "pdfs/british_america_pupil_workbook_KT3.pdf": {
-      "sha256": "ff319f9d4574eaa7346535b62251d69e1de81b9f96fda9841d5bcd7ad12b0bd2",
-      "md5": "1a8ce163aa6c49d4fc552c57787f365f",
+      "sha256": "981ef9e3d0a7b300326dfc0eb140de29488a80c1f6f25d5ed58d6747291dfdbb",
+      "md5": "671e5be8ede07d00f8f9fe0df436b1bc",
       "bytes": 2329801,
-      "mtimeMs": 1798131662310,
-      "uploadedAt": "2026-12-24T17:01:27.302Z"
+      "mtimeMs": 1798146298574,
+      "uploadedAt": "2026-12-24T21:06:14.784Z"
     },
     "pdfs/british_america_retrieval_companion.pdf": {
       "sha256": "b8b59ef76b465d35d6b5242d4b90fd31a4aa1aa05cabaac5369d3d1c6490691c",
@@ -17623,11 +17623,11 @@
       "uploadedAt": "2026-12-24T16:59:19.378Z"
     },
     "pdfs/british_america/british_america_lesson_01_workbook.pdf": {
-      "sha256": "f8f169fea5ff527198408b47e559d8e82e8fbe9acdc3650673db5ae01b739e97",
-      "md5": "96d564d95dbcdd35f6bda0d4cc5594b1",
+      "sha256": "57c89bd9aa608c085c6d54e1fd30747e3dd4c6e20435d0cbb4444c4e2808d374",
+      "md5": "0c09a906d5923b2df694978f893bf0ff",
       "bytes": 368331,
-      "mtimeMs": 1798131423310,
-      "uploadedAt": "2026-12-24T16:58:11.766Z"
+      "mtimeMs": 1798146313031,
+      "uploadedAt": "2026-12-24T21:06:15.106Z"
     },
     "pdfs/british_america_scheme_of_work.pdf": {
       "sha256": "abcdd9f0e0e3c5b1ca6d5da1ee4607695b830196a5df2fc37fb9d96d5754dd87",
@@ -17644,11 +17644,11 @@
       "uploadedAt": "2026-12-24T16:59:19.441Z"
     },
     "pdfs/british_america/british_america_lesson_02_workbook.pdf": {
-      "sha256": "6cb0e123d75bd8e56a76ce4cdfc20ff38de9064144dad2eb97932e5bddcae538",
-      "md5": "ba04756988325e4d5e67944a35b3b031",
+      "sha256": "e337d7719bc169e44f85575c82517bb694c1ea36d72570f32ce149e85e72eefe",
+      "md5": "8b9049e12070bb933e1458277ff36c7b",
       "bytes": 359544,
-      "mtimeMs": 1798131423733,
-      "uploadedAt": "2026-12-24T16:58:11.790Z"
+      "mtimeMs": 1798146313436,
+      "uploadedAt": "2026-12-24T21:06:15.074Z"
     },
     "pdfs/british_america_textbook_KT3.pdf": {
       "sha256": "a9da85f52b6338a19bca69530cfc1f93be0274c1ea5ba76a2df83185b381255f",
@@ -17658,123 +17658,123 @@
       "uploadedAt": "2026-12-24T16:59:19.636Z"
     },
     "pdfs/british_america_textbook.pdf": {
-      "sha256": "bb58123de0ea45ae837699f6c27e49dfbb8dfceca3729be81825bd60a0684428",
-      "md5": "ea121f09b436556f5b54e2f45a97d60a",
-      "bytes": 2167955,
-      "mtimeMs": 1798131530855,
-      "uploadedAt": "2026-12-24T16:59:19.600Z"
+      "sha256": "7ba9c60017a3f4b0d42f20d0bb03ab83fa67bdc8663a38468001a51bcc2e336f",
+      "md5": "b38722b38f8442b717f141a58e2d97ce",
+      "bytes": 2187710,
+      "mtimeMs": 1798146271617,
+      "uploadedAt": "2026-12-24T21:06:15.083Z"
     },
     "pdfs/british_america/british_america_lesson_03_workbook.pdf": {
-      "sha256": "834f3783ee102ae92c4207f11c38d7d40d92293f20c83c34c79526ac80413bae",
-      "md5": "a838d6b874527c506489a0d8e92105a8",
+      "sha256": "399bf9c41d9945cc15b1db01521938e87eac745664b5e7edf0a7ce8aadb8c6ee",
+      "md5": "aac034cce968d387d0a417d30a21ecca",
       "bytes": 329500,
-      "mtimeMs": 1798131423998,
-      "uploadedAt": "2026-12-24T16:58:11.875Z"
+      "mtimeMs": 1798146313809,
+      "uploadedAt": "2026-12-24T21:06:15.175Z"
     },
     "pdfs/british_america/british_america_lesson_04_workbook.pdf": {
-      "sha256": "cc7140679992f215d51c23136a403018fbf5a2bcf97f150fc818d9cd6d1104d6",
-      "md5": "4600f99bb73d2f35e23c97c68fb6eac8",
+      "sha256": "990eb3c7bb4cb9e6b275e1e03d9c067519c119f5e1b3c8ff46d0125703b78154",
+      "md5": "0eaec95a0fa6ab93d9a04fc04cce50b7",
       "bytes": 364468,
-      "mtimeMs": 1798131424433,
-      "uploadedAt": "2026-12-24T16:58:11.915Z"
+      "mtimeMs": 1798146314120,
+      "uploadedAt": "2026-12-24T21:06:15.202Z"
     },
     "pdfs/british_america/british_america_lesson_05_workbook.pdf": {
-      "sha256": "9ab2276da181fc26e65eaf12b07cc3e02f09227d679186b314e3f810aeeedfd5",
-      "md5": "629398ab844ff71f1c9e62609e2e1402",
-      "bytes": 329421,
-      "mtimeMs": 1798131424822,
-      "uploadedAt": "2026-12-24T16:58:11.928Z"
+      "sha256": "a8714860cfd2f68afca89b3bf5334de2536b627b4ac8cf3cc3ab43915cdd76af",
+      "md5": "6e17817a6e383897a20a3502ca3d9b32",
+      "bytes": 329422,
+      "mtimeMs": 1798146314493,
+      "uploadedAt": "2026-12-24T21:06:15.235Z"
     },
     "pdfs/british_america_pupil_workbook.pdf": {
-      "sha256": "d3da1e9d78c0580d7b605fc67854ef63ef02b7b621bfc5b028985fc984b00319",
-      "md5": "b57c4a18ed047daffaedaccd4c98b0af",
+      "sha256": "5453f1b1a9a5dd523b7de540fdb0e0d960797b1d87f4e4b8a571272df4db4985",
+      "md5": "dbf811bbd787c358cbc255e7d8eace70",
       "bytes": 5627370,
-      "mtimeMs": 1798131668747,
-      "uploadedAt": "2026-12-24T17:01:28.225Z"
+      "mtimeMs": 1798146305010,
+      "uploadedAt": "2026-12-24T21:06:15.246Z"
     },
     "pdfs/british_america/british_america_lesson_06_workbook.pdf": {
-      "sha256": "ddfb3dc64fbee5a9eec8536f9e334ab3a21f6cafcb1f63b72a66715535b2fd31",
-      "md5": "e1b35bf8ad201459a2928f9853b5eb8b",
+      "sha256": "b01898bb446c416349b300e7d2ae6fe72630c9e9b9f29d9f3f3a9ae399ff7107",
+      "md5": "6d561f22f7363dfceb340508c04c68c3",
       "bytes": 400646,
-      "mtimeMs": 1798131425789,
-      "uploadedAt": "2026-12-24T16:58:11.979Z"
+      "mtimeMs": 1798146315426,
+      "uploadedAt": "2026-12-24T21:06:15.250Z"
     },
     "pdfs/british_america/british_america_lesson_07_workbook.pdf": {
-      "sha256": "fd9c8fcc7198b22196c2896183597eb1debbb4c79c686af58a6a0e5690cb9512",
-      "md5": "e402bfc6aeba0ab7d08c5ae0f1f2cd73",
+      "sha256": "ce33743ab74e8dae00ffa2a68d6b7fdb5f0eb2d355b9a007740e00a646e534ad",
+      "md5": "8aa40dcbe4722e64caa3479759743136",
       "bytes": 368251,
-      "mtimeMs": 1798131426127,
-      "uploadedAt": "2026-12-24T16:58:11.961Z"
+      "mtimeMs": 1798146315808,
+      "uploadedAt": "2026-12-24T21:06:15.330Z"
     },
     "pdfs/british_america/british_america_lesson_08_workbook.pdf": {
-      "sha256": "5589bfd873061ad6b258e0c44fa059dc9cb69069dd64b3e3304600e178d2fbfa",
-      "md5": "e837237447bcc5bf02c59e3992b74e25",
+      "sha256": "e96de7c1810ab394bff08dcf1be6adfbc3d0403008d923cbe7eec3acaf9a50cc",
+      "md5": "976d9da93ebc4c96f8e6f04b905fbf29",
       "bytes": 359948,
-      "mtimeMs": 1798131426499,
-      "uploadedAt": "2026-12-24T16:58:12.040Z"
+      "mtimeMs": 1798146316197,
+      "uploadedAt": "2026-12-24T21:06:15.286Z"
     },
     "pdfs/british_america/british_america_lesson_09_workbook.pdf": {
-      "sha256": "e0e0593f5b9dc2166cb57cb0e52fe0eb877166dd560e5db71af9fce80c7f747a",
-      "md5": "bb1cb70271711591a3420c09be19d44a",
-      "bytes": 368568,
-      "mtimeMs": 1798131426870,
-      "uploadedAt": "2026-12-24T16:58:12.068Z"
+      "sha256": "85e3c60d71d01ac736801d9fdffdd14f882b81d4f5f08fe35b5b65ce7564224c",
+      "md5": "28d012becb8c126727a4d7c44e8b8fad",
+      "bytes": 368570,
+      "mtimeMs": 1798146316571,
+      "uploadedAt": "2026-12-24T21:06:15.455Z"
     },
     "pdfs/british_america/british_america_lesson_11_workbook.pdf": {
-      "sha256": "69a67afbb44b718562de5ed1c7bcd6b08d30d7f29c4a33807fb53f64392bb87d",
-      "md5": "f7be30c274adcc015748c51f0fc40df9",
+      "sha256": "e48b4f4dd22875964a5db359e1a307dcaba5838af2d3c8f7c4dc0beafa004a6c",
+      "md5": "e31c12ba440d35d72687e5c3fa43a945",
       "bytes": 400900,
-      "mtimeMs": 1798131427681,
-      "uploadedAt": "2026-12-24T16:58:12.518Z"
+      "mtimeMs": 1798146317404,
+      "uploadedAt": "2026-12-24T21:06:15.411Z"
     },
     "pdfs/british_america/british_america_lesson_10_workbook.pdf": {
-      "sha256": "9af4d521d891aa95e4025a0299de054615e3c4447391b7cc08a43a3f2c7f5722",
-      "md5": "8f5ae28c65ae3b827dc7438d93756207",
+      "sha256": "eef7fb601b9f7dfc2c7e292005ce057be9eeeb26c2bc654412ac80f35704c86b",
+      "md5": "a6b7e90b0b5ebe17f69d26a50cbc85e0",
       "bytes": 401225,
-      "mtimeMs": 1798131427271,
-      "uploadedAt": "2026-12-24T16:58:12.519Z"
+      "mtimeMs": 1798146316992,
+      "uploadedAt": "2026-12-24T21:06:15.312Z"
     },
     "pdfs/british_america_pupil_workbook_master.pdf": {
-      "sha256": "d3da1e9d78c0580d7b605fc67854ef63ef02b7b621bfc5b028985fc984b00319",
-      "md5": "b57c4a18ed047daffaedaccd4c98b0af",
+      "sha256": "5453f1b1a9a5dd523b7de540fdb0e0d960797b1d87f4e4b8a571272df4db4985",
+      "md5": "dbf811bbd787c358cbc255e7d8eace70",
       "bytes": 5627370,
-      "mtimeMs": 1798131668744,
-      "uploadedAt": "2026-12-24T17:01:28.120Z"
+      "mtimeMs": 1798146305008,
+      "uploadedAt": "2026-12-24T21:06:15.125Z"
     },
     "pdfs/british_america/british_america_lesson_15_workbook.pdf": {
-      "sha256": "f0fe0e0aee2b4b67d43f6d073c27bdb285247ae659dc95d73066785fb2ef87ef",
-      "md5": "d97eed55de9251493f48bedcf73752ee",
+      "sha256": "a20a60e835c5d70293dc66b8f842c0d62507ead8797655c3062795597af26070",
+      "md5": "1873778fec34b57652d5bbdd15841f13",
       "bytes": 357989,
-      "mtimeMs": 1798131429711,
-      "uploadedAt": "2026-12-24T16:58:12.519Z"
+      "mtimeMs": 1798146319361,
+      "uploadedAt": "2026-12-24T21:06:15.427Z"
     },
     "pdfs/british_america/british_america_lesson_16_workbook.pdf": {
-      "sha256": "c2ad3b86adc2299cacdd635a8685f5d4dd6cc7cf4620f2ccda67570d36c2a05e",
-      "md5": "11c711cb310652433b365c973ed07f87",
+      "sha256": "26f0f1774169178713826f4a93ea5f545ddcfabecc741ded93ea7dba2e012612",
+      "md5": "d863526bec371f8e4192c49f70cb2e89",
       "bytes": 345849,
-      "mtimeMs": 1798131430106,
-      "uploadedAt": "2026-12-24T16:58:12.520Z"
+      "mtimeMs": 1798146319718,
+      "uploadedAt": "2026-12-24T21:06:15.510Z"
     },
     "pdfs/british_america/british_america_lesson_14_workbook.pdf": {
-      "sha256": "2efff051aa684be73948090a0c60f8863f9dbee3e27cd23544aa47442fd641ca",
-      "md5": "75973219069b2a670bcb05509b66e76d",
-      "bytes": 357637,
-      "mtimeMs": 1798131429334,
-      "uploadedAt": "2026-12-24T16:58:12.531Z"
+      "sha256": "d1172932f09003ee81f6f76f9aa432ccdfe341693096a2d41f770a05a13baf2d",
+      "md5": "c3f9010ea539aa37f4c26070112bba77",
+      "bytes": 357639,
+      "mtimeMs": 1798146318971,
+      "uploadedAt": "2026-12-24T21:06:15.450Z"
     },
     "pdfs/british_america/british_america_lesson_12_workbook.pdf": {
-      "sha256": "b1f55279c4535de36207c57e9149708218102390f9670807f4a8acd4e3d962a7",
-      "md5": "9ed72ccb4bb55b2ed94b68ac11208880",
+      "sha256": "05b2e080fd74d6cf7adf8651d7fcf310847ea17354dd08cceddeffd30701cf4c",
+      "md5": "3826ed1eddc8c44561551468c1fad6fc",
       "bytes": 387116,
-      "mtimeMs": 1798131428575,
-      "uploadedAt": "2026-12-24T16:58:12.519Z"
+      "mtimeMs": 1798146318219,
+      "uploadedAt": "2026-12-24T21:06:15.490Z"
     },
     "pdfs/british_america/british_america_lesson_13_workbook.pdf": {
-      "sha256": "e3de5e86fa12872ffb3a3971ff0a8ea1439205a3967e552d5cc125671e211a97",
-      "md5": "a6613b22fb2d33e4e79b16e4a6f11227",
+      "sha256": "1bcbe57654fabc427e63f8a1f957b18df49c4842c8ffaabbcf2ffa91fa674cb6",
+      "md5": "7782b35603860c10319dbe0071a3ded6",
       "bytes": 358197,
-      "mtimeMs": 1798131428952,
-      "uploadedAt": "2026-12-24T16:58:12.519Z"
+      "mtimeMs": 1798146318582,
+      "uploadedAt": "2026-12-24T21:06:15.409Z"
     },
     "pdfs/british_america/british_america_source_bibliography.pdf": {
       "sha256": "e64ba7f8f2a990ea73fb33324c8b7a2a9a5ac3e145b037f708381cc31f5b1083",
@@ -17854,32 +17854,32 @@
       "uploadedAt": "2026-12-24T16:10:41.858Z"
     },
     "pdfs/british_america_textbook_KT1_PUBLISHER.pdf": {
-      "sha256": "c54e024afe486041874410a53d9d277507a39b16e0759800213243b32ee7a8eb",
-      "md5": "ab1087e717567eb0f21d2ea80d8ce4cd",
-      "bytes": 1489275,
-      "mtimeMs": 1798131377169,
-      "uploadedAt": "2026-12-24T16:58:11.239Z"
+      "sha256": "569f82b8de611e913326fbe15044031cb6d576351a4634665046121ada82b81d",
+      "md5": "959a4b18cab0d12ec2453b8af80a7b0a",
+      "bytes": 1565537,
+      "mtimeMs": 1798146273048,
+      "uploadedAt": "2026-12-24T21:06:14.916Z"
     },
     "pdfs/british_america_textbook_KT2_PUBLISHER.pdf": {
-      "sha256": "ef3b6bb93a302bccf189b5d6f4a8de486330c088d6460e5e8761452f2f0003b3",
-      "md5": "146519e430be6a50be6a6b030cb3bff0",
-      "bytes": 2100916,
-      "mtimeMs": 1798131378579,
-      "uploadedAt": "2026-12-24T16:58:11.584Z"
+      "sha256": "255140762a6a939f6871977d75479f1c9c72bf607f8bfae5c91c105f26ba79d0",
+      "md5": "51d239512ae97c11992327e97b489d03",
+      "bytes": 2170553,
+      "mtimeMs": 1798146274260,
+      "uploadedAt": "2026-12-24T21:06:15.010Z"
     },
     "pdfs/british_america_textbook_KT3_PUBLISHER.pdf": {
-      "sha256": "9689f596108f481ae656223499ed44e3c8472ada8c815f39ac97bb1a88e62a31",
-      "md5": "457a872f989b073ab64204c9022ca38c",
-      "bytes": 2004094,
-      "mtimeMs": 1798131380178,
-      "uploadedAt": "2026-12-24T16:58:11.610Z"
+      "sha256": "2ee2d2f4eaefdb90997210918a2866db91f74c50822c17d72d75e48a5d7b678e",
+      "md5": "0d59da4544ee19720582ef740e238748",
+      "bytes": 2078367,
+      "mtimeMs": 1798146275534,
+      "uploadedAt": "2026-12-24T21:06:15.019Z"
     },
     "pdfs/british_america_textbook_UNIFIED.pdf": {
-      "sha256": "692f36f2e22c486a7574d9ca5df539498677bfc1809b126b85aec11f0f144092",
-      "md5": "d5e1b64038c7c4fe2cfac61c59acb96b",
-      "bytes": 2257557,
-      "mtimeMs": 1798131382086,
-      "uploadedAt": "2026-12-24T16:58:11.774Z"
+      "sha256": "d11aab57e28acbd72169b5b74cf2c1698e7157cd39d017dd046302c4a8032560",
+      "md5": "01141a3d0ae95309be3daa1f8f5234bc",
+      "bytes": 2187710,
+      "mtimeMs": 1798146276709,
+      "uploadedAt": "2026-12-24T21:06:15.115Z"
     }
   }
 }

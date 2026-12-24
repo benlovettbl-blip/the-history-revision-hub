@@ -11773,6 +11773,7 @@
             "too_sweeping"
           ],
           "validSourceUids": [
+            "british_america::3::B",
             "british_america::3::D",
             "british_america::3::E"
           ],
@@ -11904,7 +11905,7 @@
           "expectedTag": "missing_voice",
           "acceptedTags": [
             "missing_voice",
-            "fact_slip"
+            "too_sweeping"
           ],
           "validSourceUids": [
             "british_america::11::B"
@@ -12006,7 +12007,7 @@
             "british_america::15::E"
           ],
           "historianNote": "Overstated! Source E shows Pennsylvania’s own 1780 step was gradual and state-level; northern abolition did not end plantation slavery in the southern states.",
-          "correctedSentence": "Pennsylvania’s 1780 Gradual Abolition Act signalled shifting northern attitudes linked to revolutionary rhetoric, yet slavery persisted widely across southern states after 1783."
+          "correctedSentence": "Pennsylvania’s 1780 Gradual Abolition Act signalled shifting northern attitudes linked to revolutionary rhetoric, yet plantation slavery persisted widely across southern states after the War of Independence."
         }
       ]
     }

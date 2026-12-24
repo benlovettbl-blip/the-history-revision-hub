@@ -467,18 +467,6 @@
           ],
           "text": "<p>In <strong>1713</strong>, the Treaty of Utrecht reshaped the pattern of settlement across North America. Along the Atlantic stretched twelve British colonies, joined by Georgia in 1733 to form <strong>the thirteen colonies</strong>. Around 360,000 people lived there, mostly hugging tidal rivers within fifty miles of the sea.</p><p>Geography shaped three distinct regions. <strong>New England</strong> built ships, felled timber, and fished northern waters. The <strong>Middle Colonies</strong>, including New York and Pennsylvania, exported grain via Philadelphia. Further south, Virginia, Maryland, and the Carolinas turned coastal plains into tobacco and rice estates supplying Britain.</p>",
           "content": "<p>In <strong>1713</strong>, the Treaty of Utrecht reshaped the pattern of settlement across North America. Along the Atlantic stretched twelve British colonies, joined by Georgia in 1733 to form <strong>the thirteen colonies</strong>. Around 360,000 people lived there, mostly hugging tidal rivers within fifty miles of the sea.</p><p>Geography shaped three distinct regions. <strong>New England</strong> built ships, felled timber, and fished northern waters. The <strong>Middle Colonies</strong>, including New York and Pennsylvania, exported grain via Philadelphia. Further south, Virginia, Maryland, and the Carolinas turned coastal plains into tobacco and rice estates supplying Britain.</p>",
-          "plate_tabs": [
-            {
-              "label": "Migration & Stono Map",
-              "image": "/images/british_america/maps/ba_map_04_stono_florida_ny.svg",
-              "caption": "Map of the Stono Rebellion (1739), Spanish Florida sanctuary, and New York (1741)."
-            },
-            {
-              "label": "Spanish St. Augustine Fort",
-              "image": "/images/british_america/plate_fort_mose.jpg",
-              "caption": "Castillo de San Marcos stone fortress in St. Augustine, Spanish Florida, just south of Fort Mose."
-            }
-          ],
           "is_map": true
         },
         {
@@ -1648,18 +1636,6 @@
           ],
           "text": "<p>Peace in 1713 left thousands of British and American privateers unemployed and angry at harsh navy pay. Many turned to <strong>piracy</strong>, basing themselves at Nassau in the Bahamas where no royal governor ruled. Merchant shipping along the American coast faced rising insurance costs, delayed supplies, and sudden raids in busy shipping lanes.</p><p>Two captains captured public imagination. <strong>‘Black Sam’ Bellamy</strong> seized over fifty vessels, including the enslaved-carrying ship <em>Whydah</em>, before a Cape Cod storm sank his flagship in April 1717. Meanwhile, <strong>Edward Teach (‘Blackbeard’)</strong> terrorised colonial waters with smoking fuses tucked in his hat, even blockading Charleston harbour in May 1718 until the town handed over a chest of medicine.</p>",
           "content": "<p>Peace in 1713 left thousands of British and American privateers unemployed and angry at harsh navy pay. Many turned to <strong>piracy</strong>, basing themselves at Nassau in the Bahamas where no royal governor ruled. Merchant shipping along the American coast faced rising insurance costs, delayed supplies, and sudden raids in busy shipping lanes.</p><p>Two captains captured public imagination. <strong>‘Black Sam’ Bellamy</strong> seized over fifty vessels, including the enslaved-carrying ship <em>Whydah</em>, before a Cape Cod storm sank his flagship in April 1717. Meanwhile, <strong>Edward Teach (‘Blackbeard’)</strong> terrorised colonial waters with smoking fuses tucked in his hat, even blockading Charleston harbour in May 1718 until the town handed over a chest of medicine.</p>",
-          "plate_tabs": [
-            {
-              "label": "Migration & Stono Map",
-              "image": "/images/british_america/maps/ba_map_04_stono_florida_ny.svg",
-              "caption": "Map of the Stono Rebellion (1739), Spanish Florida sanctuary, and New York (1741)."
-            },
-            {
-              "label": "Spanish St. Augustine Fort",
-              "image": "/images/british_america/plate_fort_mose.jpg",
-              "caption": "Castillo de San Marcos stone fortress in St. Augustine, Spanish Florida, just south of Fort Mose."
-            }
-          ],
           "is_map": true
         },
         {
@@ -2774,18 +2750,6 @@
           ],
           "text": "<p>The <strong>transatlantic slave trade</strong> powered eighteenth-century colonial growth through what historians call the <strong>‘Atlantic trade triangle’</strong>. On the first leg, ships sailed from Bristol and Liverpool carrying cloth, iron bars, copper, and guns to West Africa. Merchants traded these goods for kidnapped men, women, and children, later forcing them onto plantations across America.</p><p>On the second leg—the horrific <strong>Middle Passage</strong>—captives were chained tightly below deck for six to ten weeks across the Atlantic. Roughly one in seven died from disease, thirst, or despair. Survivors were sold in the West Indies or mainland ports, while ships loaded sugar, molasses, tobacco, and rice for the profitable voyage back to Britain.</p>",
           "content": "<p>The <strong>transatlantic slave trade</strong> powered eighteenth-century colonial growth through what historians call the <strong>‘Atlantic trade triangle’</strong>. On the first leg, ships sailed from Bristol and Liverpool carrying cloth, iron bars, copper, and guns to West Africa. Merchants traded these goods for kidnapped men, women, and children, later forcing them onto plantations across America.</p><p>On the second leg—the horrific <strong>Middle Passage</strong>—captives were chained tightly below deck for six to ten weeks across the Atlantic. Roughly one in seven died from disease, thirst, or despair. Survivors were sold in the West Indies or mainland ports, while ships loaded sugar, molasses, tobacco, and rice for the profitable voyage back to Britain.</p>",
-          "plate_tabs": [
-            {
-              "label": "Migration & Stono Map",
-              "image": "/images/british_america/maps/ba_map_04_stono_florida_ny.svg",
-              "caption": "Map of the Stono Rebellion (1739), Spanish Florida sanctuary, and New York (1741)."
-            },
-            {
-              "label": "Spanish St. Augustine Fort",
-              "image": "/images/british_america/plate_fort_mose.jpg",
-              "caption": "Castillo de San Marcos stone fortress in St. Augustine, Spanish Florida, just south of Fort Mose."
-            }
-          ],
           "is_map": true
         },
         {
@@ -4253,7 +4217,7 @@
           "title": "Testimony of Mary Burton at the New York Trials (1741)",
           "text": "“Hughson swore them all to burn the Fort and the town, and kill the white men when the moon rose. I dared not speak sooner, for Hughson threatened to poison me if I breathed a word.”",
           "content": "“Hughson swore them all to burn the Fort and the town, and kill the white men when the moon rose. I dared not speak sooner, for Hughson threatened to poison me if I breathed a word.”",
-          "provenance": "Recorded in Judge Daniel Horsmanden’s Journal of the Proceedings in the Detection of the Conspiracy (1744).",
+          "provenance": "1741 court testimony, published in 1744 in Judge Daniel Horsmanden’s Journal of the Proceedings in the Detection of the Conspiracy.",
           "citation": "New York Historical Society.",
           "question_badge": "How Useful Is This?",
           "question_type": "utility",
@@ -4269,7 +4233,7 @@
           "evidential_move": "Supports Stage 4: How Useful Is This?",
           "story_bridge": "Source D illuminates Testimony of Mary Burton at the New York Trials (1741).",
           "studio_voice_label": "Testimony of Mary Burton at the…",
-          "image_caption": "Recorded in Judge Daniel Horsmanden’s Journal of the Proceedings in the Detection of the Conspiracy (1744).",
+          "image_caption": "1741 court testimony, published in 1744 in Judge Daniel Horsmanden’s Journal of the Proceedings in the Detection of the Conspiracy.",
           "studio_audio": "/audio/sources/british_america/lesson_4_sD.mp3"
         },
         {
@@ -17742,7 +17706,7 @@
           "title": "Boston King’s Memoir of Reaching Birchtown (1783)",
           "text": "“When we landed in Nova Scotia, the cold bit deeper than winter in New York. The white Loyalists got the richest meadows while we broke stones for tiny wages; yet for the first time, no master could sell my wife.”",
           "content": "“When we landed in Nova Scotia, the cold bit deeper than winter in New York. The white Loyalists got the richest meadows while we broke stones for tiny wages; yet for the first time, no master could sell my wife.”",
-          "provenance": "Adapted from Memoirs of the Life of Boston King, a Black Preacher (1798).",
+          "provenance": "1783 arrival memoir, published in 1798 in Memoirs of the Life of Boston King, a Black Preacher.",
           "citation": "British Library.",
           "question_badge": "Whose Voice Is This?",
           "question_type": "perspective",
@@ -17758,7 +17722,7 @@
           "evidential_move": "Supports Stage 2: Whose Voice Is This?",
           "story_bridge": "Source B illuminates Boston King’s Memoir of Reaching Birchtown (1783).",
           "studio_voice_label": "Boston King’s Memoir of Reaching…",
-          "image_caption": "Adapted from Memoirs of the Life of Boston King, a Black Preacher (1798).",
+          "image_caption": "1783 arrival memoir, published in 1798 in Memoirs of the Life of Boston King, a Black Preacher.",
           "studio_audio": "/audio/sources/british_america/lesson_16_sB.mp3"
         },
         {

@@ -6330,6 +6330,14 @@ export const UNIT_RESOURCES_CATALOG = {
         lessonRange: [15, 15],
       },
     ],
+    sourceBibliography: {
+      title: 'British America Archival Source Bibliography & Provenance Register',
+      label: 'Source Bibliography',
+      pages: 'Archive Register',
+      desc: 'Complete provenance, archival attribution, and public-domain / Creative Commons licensing register for all historical plates, portraits, and maps across Key Topics 1–3.',
+      pdfUrl: '/pdfs/british_america/british_america_source_bibliography.pdf',
+      downloadName: 'GCSE_British_America_Source_Bibliography.pdf',
+    },
   },
 
   american_west: {

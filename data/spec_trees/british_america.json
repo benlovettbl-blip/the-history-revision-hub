@@ -1,144 +1,720 @@
 {
   "unitId": "british_america",
-  "optionCode": "P2",
-  "paperLabel": "Paper 2 Option P2 (1HI0/P2)",
+  "optionCode": "1HI0/P2",
+  "paperLabel": "Paper 2 · Booklet P (Period Study)",
   "courseTitle": "British America, 1713–83: empire and revolution",
-  "examDateBoundary": "1713–1783",
-  "disclaimer": "Aligned to Pearson Edexcel GCSE (9–1) History (1HI0) — Independent educational resource, not endorsed by Pearson.",
-  "nonExaminedContextNote": "",
+  "examDateBoundary": "1713–83",
+  "disclaimer": "Aligned to Pearson Edexcel GCSE (9–1) History (1HI0). Independent educational resource — not endorsed by Pearson.",
+  "nonExaminedContextNote": {
+    "badge": "Date Boundary: 1713–83 (Option P2)",
+    "summary": "Pre-1713 settlement and post-1783 constitutional debates provide background context only; Edexcel Option P2 exam questions strictly examine events from 1713 to 1783."
+  },
   "rescueTop10": [
-    "Piracy Act (1717) & Governor Spotswood vs. Blackbeard (1718)",
-    "Atlantic trade triangle, SC rice cultivation & Georgia’s 1735 ban",
-    "Fort Mose, Stono Rebellion (1739), Negro Act (1740) & NY Conspiracy (1741)",
-    "Molasses Act (1733), smuggling & fur trade diplomacy",
-    "Great Awakening (Whitefield) vs. Enlightenment (Benjamin Franklin)",
-    "Louisbourg (1745), Quebec (Wolfe 1759) & Treaty of Paris (1763)",
-    "Pontiac’s Rebellion (1763–64), Proclamation Act & Paxton Boys",
-    "British war debt, Sugar Act (1764) & Boston merchants",
-    "Stamp Act (1765), Townshend (1767), Boston Massacre (1770) & Tea Party (1773)",
-    "Saratoga (1777), British mistakes, Yorktown (1781), Paris (1783) & Loyalist exile"
+    {
+      "year": "1717–18",
+      "event": "King George I’s Proclamation, Piracy Act & Blackbeard’s Death",
+      "significance": "Combined royal pardons with non-jury vice-admiralty courts and Governor Spotswood’s hunt at Ocracoke Inlet, clearing piracy from Atlantic trade lanes."
+    },
+    {
+      "year": "1733",
+      "event": "Molasses Act & Smuggling Crisis",
+      "significance": "Imposed a 6d duty on foreign molasses during salutary neglect; merchants smuggled widely and customs offices cost £7,000 a year while collecting £2,000."
+    },
+    {
+      "year": "1739–41",
+      "event": "Stono Rebellion, Negro Act (1740) & New York Conspiracy (1741)",
+      "significance": "Armed Carolina march toward Spanish Fort Mose triggered the harsh Negro Act, while 1741 fire panic exposed deep colonial fear and pressured testimony."
+    },
+    {
+      "year": "1739–54",
+      "event": "Great Awakening, Enlightenment & Benjamin Franklin",
+      "significance": "George Whitefield’s outdoor revivals weakened deference across all 13 colonies, while Franklin spread print, lending libraries, science, and the 1754 Albany Plan."
+    },
+    {
+      "year": "1754–59",
+      "event": "French & Indian War, Pitt & Capture of Quebec",
+      "significance": "After Braddock’s defeat and Fort William Henry, William Pitt funded colonial troops, signed the Treaty of Easton (1758), and Wolfe took Quebec in 1759."
+    },
+    {
+      "year": "1763–64",
+      "event": "Treaty of Paris, Pontiac’s Rebellion, Proclamation Act & Paxton Boys",
+      "significance": "Britain won Canada and Florida yet faced £130m debt, pan-tribal frontier sieges, settler anger at the Appalachian line, and vigilante killings in Pennsylvania."
+    },
+    {
+      "year": "1764–70",
+      "event": "Sugar Act, Stamp Act, Townshend Duties & Boston Massacre",
+      "significance": "Grenville’s direct taxes and Halifax courts provoked Sons and Daughters of Liberty boycotts, 4,000 troops in Boston, and five deaths exploited by Revere’s print."
+    },
+    {
+      "year": "1773–75",
+      "event": "Boston Tea Party, Intolerable Acts, Congresses & Lexington",
+      "significance": "Destroying 342 tea chests brought Coercive Acts shutting Boston Harbour, uniting 12 colonies at Philadelphia before fighting erupted at Lexington and Concord."
+    },
+    {
+      "year": "1776–78",
+      "event": "Common Sense, Declaration of Independence, Saratoga & France",
+      "significance": "Paine’s pamphlet and Jefferson’s Declaration framed separation; Washington saved the army while Saratoga (1777) won the decisive 1778 French alliance."
+    },
+    {
+      "year": "1781–83",
+      "event": "Yorktown, Peace of Paris & Loyalist Exile",
+      "significance": "De Grasse, Rochambeau, and Washington trapped Cornwallis; the 1783 Peace created the USA to the Mississippi, ignored Indigenous allies, and scattered 60,000–80,000 Loyalists."
+    }
   ],
   "keyTopics": [
     {
-      "keyTopicNumber": 1,
+      "id": "kt1",
+      "number": 1,
       "title": "Key topic 1: British settlement in North America, 1713–41",
-      "color": "#0369a1",
-      "lessons": [
-        "lesson_1",
-        "lesson_2",
-        "lesson_3",
-        "lesson_4",
-        "lesson_5"
-      ],
-      "topics": [
+      "dateFence": "1713–41",
+      "outsideFenceWarning": "Keep strictly inside 1713–41: do NOT include the French & Indian War (1754–63) or Stamp Act (1765).",
+      "subTopics": [
         {
-          "number": 1,
-          "title": "1. Developments in colonial society",
-          "points": [
-            "Impact of expansion & immigration on society: the pattern of settlement & tensions among social groups",
-            "Economic developments: trade with Britain & with the West Indies, tobacco, the impact of piracy (incl. the activities of ‘Black Sam’ Bellamy & Edward Teach (‘Blackbeard’))",
-            "Suppression of piracy in American waters: King George I’s Proclamation & the Piracy Act (1717), the work of Governor Spotswood"
+          "id": "kt1_1",
+          "code": "1.1",
+          "title": "Developments in colonial society",
+          "dateFence": "1713–41",
+          "outsideFenceTrap": "Outside 1713–41: Great Awakening peak tours & French and Indian War",
+          "linkedLessonIndices": [0, 1],
+          "anchors": [
+            {
+              "id": "kt1_1_a1",
+              "title": "Impact of expansion & immigration on society: the pattern of settlement & tensions among social groups",
+              "dateTag": "1713–41",
+              "lessonIndex": 0,
+              "questionSearchTerm": "backcountry",
+              "recallPrompt": "How did rapid expansion and Scots-Irish/German immigration create tensions across colonial society between 1713 and 1741?",
+              "facts": [
+                "Twelve colonies grew to thirteen with Georgia (1733); population more than doubled from ~360,000 to over 900,000 by 1741.",
+                "Expensive coastal land pushed Ulster Scots-Irish and Rhineland German families down the Great Wagon Road into Appalachian backcountry.",
+                "Poor frontier settlers resented eastern assemblies taxing farms without building roads, courts, or forts, while entering Cherokee and Haudenosaunee hunting grounds."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 Period Study",
+                "points": [
+                  { "label": "Q1 Consequence (4m)", "text": "Expansion strained colonial unity: eastern gentleman elites clashed with backcountry Presbyterians and Indigenous borderlands." },
+                  { "label": "Q2 Analytical Narrative (8m)", "text": "Link rising migration (1713–41) → inland backcountry settlement → disputes over taxes, representation, and frontier security." }
+                ]
+              }
+            },
+            {
+              "id": "kt1_1_a2",
+              "title": "Economic developments: trade with Britain & with the West Indies, tobacco, the impact of piracy (incl. ‘Black Sam’ Bellamy & Edward Teach (‘Blackbeard’))",
+              "dateTag": "1713–18",
+              "lessonIndex": 1,
+              "questionSearchTerm": "Blackbeard",
+              "recallPrompt": "Why did colonial prosperity depend on safe sea lanes, and how severely did Bellamy and Blackbeard disrupt Atlantic trade?",
+              "facts": [
+                "Colonial ports shipped tobacco, rice, and timber to Britain, and salted fish, flour, and staves to West Indies sugar islands for sugar, molasses, and rum.",
+                "Peace in 1713 left thousands of privateers jobless; many operated from lawless Nassau in the Bahamas.",
+                "‘Black Sam’ Bellamy seized over 50 ships including Whydah (wrecked 1717); Edward Teach (‘Blackbeard’) blockaded Charleston harbour in May 1718."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 Period Study",
+                "points": [
+                  { "label": "Q1 Consequence (4m)", "text": "Piracy drove up marine insurance, delayed vital tobacco and sugar cargoes, and forced merchants to demand Crown naval intervention." },
+                  { "label": "Q3 Importance (8m)", "text": "Explain how piracy threatened both London tax revenue and colonial livelihoods across the Atlantic network." }
+                ]
+              }
+            },
+            {
+              "id": "kt1_1_a3",
+              "title": "Suppression of piracy in American waters: King George I’s Proclamation & the Piracy Act (1717), the work of Governor Spotswood",
+              "dateTag": "1717–25",
+              "lessonIndex": 1,
+              "questionSearchTerm": "Spotswood",
+              "recallPrompt": "How did King George I’s Proclamation, the Piracy Act (1717), and Governor Spotswood clear piracy from American waters?",
+              "facts": [
+                "King George I’s September 1717 Proclamation offered royal pardons to pirates surrendering before September 1718 (~400 accepted at Nassau under Woodes Rogers).",
+                "The Piracy Act (1717) authorised colonial non-jury vice-admiralty courts and offered heavy capture bounties instead of slow trials in London.",
+                "Virginia Governor Spotswood privately hired two sloops and Lieutenant Robert Maynard, killing Blackbeard at Ocracoke Inlet on 22 November 1718."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 Period Study",
+                "points": [
+                  { "label": "Q1 Consequence (4m)", "text": "Public hangings and frigate patrols cleared major fleets by the mid-1720s, lowering freight insurance and expanding Atlantic trade." },
+                  { "label": "Q3 Importance (8m)", "text": "The Piracy Act proved London would deploy non-jury royal courts and force whenever colonial trade faced danger." }
+                ]
+              }
+            }
           ]
         },
         {
-          "number": 2,
-          "title": "2. Slavery in North America",
-          "points": [
-            "Transatlantic slave trade & ‘Atlantic trade triangle’",
-            "Impact of slavery on the development of tobacco & rice plantations",
-            "Impact of slavery on colonial society; the position of enslaved people within society & the treatment of fugitives within the colonies"
+          "id": "kt1_2",
+          "code": "1.2",
+          "title": "Slavery in North America",
+          "dateFence": "1713–41",
+          "outsideFenceTrap": "Outside 1713–41: Lord Dunmore’s Proclamation (1775) & gradual northern abolition (1780)",
+          "linkedLessonIndices": [2],
+          "anchors": [
+            {
+              "id": "kt1_2_a1",
+              "title": "Transatlantic slave trade & ‘Atlantic trade triangle’",
+              "dateTag": "1713–41",
+              "lessonIndex": 2,
+              "questionSearchTerm": "Middle Passage",
+              "recallPrompt": "How did the three legs of the ‘Atlantic trade triangle’ link Britain, West Africa, and colonial America?",
+              "facts": [
+                "Ships sailed from Bristol and Liverpool carrying cloth, iron bars, copper, and guns to West Africa to buy kidnapped people.",
+                "During the horrific 6–10 week Middle Passage, captives lay chained below deck and roughly 1 in 7 died of disease, thirst, or despair.",
+                "Survivors were sold in the West Indies or mainland ports; homebound ships loaded sugar, molasses, tobacco, and rice."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 Period Study",
+                "points": [
+                  { "label": "Q1 Consequence (4m)", "text": "Enriched British port cities and southern planters while inflicting mass mortality and lifelong captivity across generations." },
+                  { "label": "Q3 Importance (8m)", "text": "Show how all three legs interlocked to sustain Britain’s expanding eighteenth-century Atlantic economy." }
+                ]
+              }
+            },
+            {
+              "id": "kt1_2_a2",
+              "title": "Impact of slavery on the development of tobacco & rice plantations",
+              "dateTag": "1700–41",
+              "lessonIndex": 2,
+              "questionSearchTerm": "rice",
+              "recallPrompt": "Why did Virginia tobacco and South Carolina rice plantations expand so rapidly on enslaved labour after 1700?",
+              "facts": [
+                "Rising English wages cut indentured servant arrivals after 1700; Virginia planters shifted to lifelong chattel slavery (~40% of population by 1740).",
+                "South Carolina deliberately bought captives from West Africa’s ‘Rice Coast’ (Sierra Leone/Senegal) for tidal-dam and milling expertise.",
+                "Under Carolina’s harsh task system in malarial swamps, deaths exceeded births; enslaved Africans outnumbered whites nearly 2:1 by 1720."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 Period Study",
+                "points": [
+                  { "label": "Q1 Consequence (4m)", "text": "Tobacco and rice built British America’s richest planter elites while creating a fearful white minority in South Carolina." },
+                  { "label": "Q2 Analytical Narrative (8m)", "text": "Contrast declining indentured servitude with the intentional exploitation of West African Rice Coast knowledge." }
+                ]
+              }
+            },
+            {
+              "id": "kt1_2_a3",
+              "title": "Impact of slavery on colonial society; the position of enslaved people within society & the treatment of fugitives within the colonies",
+              "dateTag": "1713–51",
+              "lessonIndex": 2,
+              "questionSearchTerm": "fugitives",
+              "recallPrompt": "How did colonial slave codes define enslaved status, punish fugitives, and overcome Georgia’s 1735 ban?",
+              "facts": [
+                "Slave codes barred enslaved people from marrying legally, owning land, learning to read, or testifying against whites in court.",
+                "Runaway notices, bloodhounds, and night patrols hunted fugitives; punishment included whipping, branding, iron collars, or sale to West Indies sugar mills.",
+                "James Oglethorpe banned slavery in Georgia (1735) as a buffer near Spain, but protesting ‘Malcontents’ forced repeal in 1751."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 Period Study",
+                "points": [
+                  { "label": "Q1 Consequence (4m)", "text": "Harsh laws entrenched racial hierarchy across every colony yet failed to stop thousands risking escape each year." },
+                  { "label": "Q3 Importance (8m)", "text": "Georgia’s failed 1735 ban demonstrates how plantation profit overwhelmed moral and border-security objections." }
+                ]
+              }
+            }
           ]
         },
         {
-          "number": 3,
-          "title": "3. Problems within the colonies",
-          "points": [
-            "Slave revolts in the Carolinas: the Stono Rebellion (1739); Spain’s decision to protect runaways in Florida",
-            "The New York Conspiracy (1741)",
-            "Smuggling, attempts to collect customs revenue & to control the fur trade"
+          "id": "kt1_3",
+          "code": "1.3",
+          "title": "Problems within the colonies",
+          "dateFence": "1713–41",
+          "outsideFenceTrap": "Outside 1713–41: Sugar Act (1764) & Stamp Act (1765)",
+          "linkedLessonIndices": [3, 4],
+          "anchors": [
+            {
+              "id": "kt1_3_a1",
+              "title": "Slave revolts in the Carolinas: the Stono Rebellion (1739); Spain’s decision to protect runaways in Florida",
+              "dateTag": "1738–40",
+              "lessonIndex": 3,
+              "questionSearchTerm": "Stono",
+              "recallPrompt": "Why did Spanish sanctuary at Fort Mose spark the Stono Rebellion (1739), and what followed under the Negro Act (1740)?",
+              "facts": [
+                "Spain offered freedom and land to runaways converting to Catholicism; Fort Mose (1738) was commanded by formerly enslaved Francisco Menéndez.",
+                "On 9 September 1739, Kongolese leader Jemmy led 80–100 enslaved fighters south shouting ‘Liberty!’ before mounted militia killed dozens and hanged survivors.",
+                "South Carolina passed the sweeping Negro Act (1740), banning literacy, drums, gardens, earnings, and gatherings, plus a 10-year tax on African imports."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 Period Study",
+                "points": [
+                  { "label": "Q1 Consequence (4m)", "text": "The 1740 Negro Act shaped harsh southern slave surveillance for over a century after more than 20 whites and 40 rebels died." },
+                  { "label": "Q2 Analytical Narrative (8m)", "text": "Link Fort Mose sanctuary (1738) → Stono’s armed march (Sept 1739) → strict Negro Act controls (1740)." }
+                ]
+              }
+            },
+            {
+              "id": "kt1_3_a2",
+              "title": "The New York Conspiracy (1741)",
+              "dateTag": "Mar–Aug 1741",
+              "lessonIndex": 3,
+              "questionSearchTerm": "Mary Burton",
+              "recallPrompt": "Why did ten fires spark panic in New York City in 1741, and why did Judge Horsmanden’s trials collapse in August?",
+              "facts": [
+                "Enslaved Africans formed nearly one-fifth of New York City; ten fires hit in spring 1741 including Fort George after stolen silver surfaced at Hughson’s tavern.",
+                "Sixteen-year-old servant Mary Burton, promised freedom and £100, accused enslaved Africans, John Hughson, and teacher John Ury as a Spanish spy.",
+                "Judge Daniel Horsmanden executed 30 Black men and 4 whites and banished 70 before halting trials in August 1741 once Burton named wealthy elites."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 Period Study",
+                "points": [
+                  { "label": "Q1 Consequence (4m)", "text": "Exposed deep colonial terror and anti-Catholic paranoia; coerced testimony destroyed lives despite historians doubting a grand plot." },
+                  { "label": "Q3 Importance (8m)", "text": "Contrast Stono (real armed march) with New York (fire-panic courtroom trials driven by reward incentives)." }
+                ]
+              }
+            },
+            {
+              "id": "kt1_3_a3",
+              "title": "Smuggling, attempts to collect customs revenue & to control the fur trade",
+              "dateTag": "1733–41",
+              "lessonIndex": 4,
+              "questionSearchTerm": "Molasses",
+              "recallPrompt": "Why did British efforts to enforce the Molasses Act (1733), collect customs revenue, and police the fur trade fail?",
+              "facts": [
+                "Under mercantilism and Walpole’s salutary neglect, Parliament passed the 1733 Molasses Act (6d/gallon foreign duty) to shield British sugar planters.",
+                "New England merchants smuggled French molasses, forged papers, and bribed deputies; local juries rarely convicted neighbours. London collected ~£2,000 while spending £7,000.",
+                "Unlicensed traders used rum to trap Indigenous hunters in debt, while French coureurs de bois offered better goods and diplomacy to Haudenosaunee and Cherokee."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 Period Study",
+                "points": [
+                  { "label": "Q1 Consequence (4m)", "text": "Chronic £5,000 yearly customs losses primed British ministers to impose far stricter taxation after 1763." },
+                  { "label": "Q3 Importance (8m)", "text": "Show how frontier fur competition turned trade straight into Anglo-French imperial rivalry in the Ohio Valley." }
+                ]
+              }
+            }
           ]
         }
       ]
     },
     {
-      "keyTopicNumber": 2,
+      "id": "kt2",
+      "number": 2,
       "title": "Key topic 2: A disrupted society, 1742–64",
-      "color": "#b45309",
-      "lessons": [
-        "lesson_6",
-        "lesson_7",
-        "lesson_8",
-        "lesson_9",
-        "lesson_10",
-        "lesson_11"
-      ],
-      "topics": [
+      "dateFence": "1742–64",
+      "outsideFenceWarning": "Keep strictly inside 1742–64: do NOT include the Stamp Act (1765) or Boston Massacre (1770).",
+      "subTopics": [
         {
-          "number": 1,
-          "title": "1. The impact of cultural developments",
-          "points": [
-            "Religious revivals (incl. the Great Awakening & revivalist preachers)",
-            "The Enlightenment: the emphasis on education; the growth of newspapers & public libraries",
-            "Significance: Benjamin Franklin as a writer, philanthropist & intellectual"
+          "id": "kt2_1",
+          "code": "2.1",
+          "title": "The impact of cultural developments",
+          "dateFence": "1742–64",
+          "outsideFenceTrap": "Outside 1742–64: Common Sense (1776) & Declaration of Independence",
+          "linkedLessonIndices": [5, 6],
+          "anchors": [
+            {
+              "id": "kt2_1_a1",
+              "title": "Religious revivals (incl. the Great Awakening & revivalist preachers)",
+              "dateTag": "1734–45",
+              "lessonIndex": 5,
+              "questionSearchTerm": "Whitefield",
+              "recallPrompt": "How did Jonathan Edwards, George Whitefield, and revivalist preachers disrupt colonial churches and deference?",
+              "facts": [
+                "Jonathan Edwards sparked emotional ‘new birth’ conversions (Sinners in the Hands of an Angry God, 1741) against stiff official sermons.",
+                "English evangelist George Whitefield preached outdoors to crowds of 20,000 across seven tours, inspiring travelling preachers across all 13 colonies.",
+                "Old Lights split from New Lights; Baptists and Methodists grew while Princeton, Brown, Rutgers, and Dartmouth opened."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 Period Study",
+                "points": [
+                  { "label": "Q1 Consequence (4m)", "text": "Created British America’s first shared cultural experience from Georgia to Maine and weakened blind deference to elites." },
+                  { "label": "Q3 Importance (8m)", "text": "Questioning religious authority in the 1740s made challenging distant political authority easier twenty years later." }
+                ]
+              }
+            },
+            {
+              "id": "kt2_1_a2",
+              "title": "The Enlightenment: the emphasis on education; the growth of newspapers & public libraries",
+              "dateTag": "1704–63",
+              "lessonIndex": 6,
+              "questionSearchTerm": "Enlightenment",
+              "recallPrompt": "How did Enlightenment ideas spread through colonial colleges, newspapers, and subscription lending libraries?",
+              "facts": [
+                "Thinkers like John Locke and Isaac Newton taught natural laws uncovered by reason, claiming governments existed to protect life, liberty, and property.",
+                "New England topped world literacy; nine colonial colleges operated by 1763, educating leaders such as Thomas Jefferson and John Adams.",
+                "Newspapers exploded from 1 (1704) to over 25 (1763), while subscription lending libraries let tradesmen borrow expensive books."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 Period Study",
+                "points": [
+                  { "label": "Q1 Consequence (4m)", "text": "Rapid print circulation turned local disputes into colony-wide political debates grounded in natural rights." },
+                  { "label": "Q3 Importance (8m)", "text": "Both the Awakening and the Enlightenment eroded unquestioned obedience to distant kings and clergy." }
+                ]
+              }
+            },
+            {
+              "id": "kt2_1_a3",
+              "title": "Significance: Benjamin Franklin as a writer, philanthropist & intellectual",
+              "dateTag": "1723–54",
+              "lessonIndex": 6,
+              "questionSearchTerm": "Franklin",
+              "recallPrompt": "Why was Benjamin Franklin so significant as a writer, civic philanthropist, and Enlightenment scientist?",
+              "facts": [
+                "Writer: built the Pennsylvania Gazette and Poor Richard’s Almanack (1732, selling 10,000 copies yearly) praising thrift and self-improvement.",
+                "Philanthropist: founded Library Company of Philadelphia (1731), volunteer fire company (1736), Academy of Philadelphia (1749–51), and Pennsylvania Hospital (1751).",
+                "Intellectual: 1752 kite experiment proved lightning was electricity; invented lightning rod and stove without patents; drew Join, or Die for the 1754 Albany Plan."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 Period Study",
+                "points": [
+                  { "label": "Q3 Importance (8m)", "text": "Structure answers cleanly across all three spec roles: writer, philanthropist, and intellectual/scientist." },
+                  { "label": "Q1 Consequence (4m)", "text": "Proved colonists could solve civic problems without London and gifted revolutionaries the Join, or Die emblem." }
+                ]
+              }
+            }
           ]
         },
         {
-          "number": 2,
-          "title": "2. War in the colonies",
-          "points": [
-            "Relations with the French & with Indigenous peoples during & after King George’s War (1744–48)",
-            "The French & Indian War (1754–63) in North America & Wolfe in Canada",
-            "Significance: Treaty of Paris (1763) & the Proclamation Act (1763)"
+          "id": "kt2_2",
+          "code": "2.2",
+          "title": "War in the colonies",
+          "dateFence": "1742–64",
+          "outsideFenceTrap": "Outside 1742–64: Peace of Paris (1783) — never confuse with Treaty of Paris (1763)",
+          "linkedLessonIndices": [7, 8],
+          "anchors": [
+            {
+              "id": "kt2_2_a1",
+              "title": "Relations with the French & with Indigenous peoples during & after King George’s War (1744–48)",
+              "dateTag": "1744–48",
+              "lessonIndex": 7,
+              "questionSearchTerm": "Louisbourg",
+              "recallPrompt": "Why did returning Fortress Louisbourg in 1748 anger New Englanders, and why did most Ohio nations back France?",
+              "facts": [
+                "During King George’s War (1744–48), French troops and Wabanaki allies raided New England frontier towns.",
+                "Colonial volunteers stunned Europe by capturing Louisbourg (June 1745), yet Britain swapped it back for India forts in 1748.",
+                "After 1748, France built Fort Duquesne and gave generous diplomatic gifts, keeping most Ohio Valley nations wary of land-hungry British farmers."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 Period Study",
+                "points": [
+                  { "label": "Q1 Consequence (4m)", "text": "New Englanders felt betrayed by London’s global priorities, sowing early mistrust between colonies and Crown." },
+                  { "label": "Q2 Analytical Narrative (8m)", "text": "Link Louisbourg’s 1748 return → fragile peace → Ohio Valley fort race." }
+                ]
+              }
+            },
+            {
+              "id": "kt2_2_a2",
+              "title": "The French & Indian War (1754–63) in North America & Wolfe in Canada",
+              "dateTag": "1754–59",
+              "lessonIndex": 8,
+              "questionSearchTerm": "Wolfe",
+              "recallPrompt": "How did Britain recover from Fort Necessity (1754) and Braddock’s defeat (1755) to capture Quebec (1759)?",
+              "facts": [
+                "Early disasters: Washington surrendered Fort Necessity (July 1754), Braddock lost 900+ troops (1755), and Fort William Henry fell (August 1757).",
+                "William Pitt reversed the war: funded colonial assemblies directly, blockaded French ports, and signed the Treaty of Easton (1758) promising no western farms.",
+                "On 13 September 1759, James Wolfe’s troops climbed Quebec’s cliffs and defeated Montcalm on the Plains of Abraham; both generals died, Montreal fell in 1760."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 Period Study",
+                "points": [
+                  { "label": "Q2 Analytical Narrative (8m)", "text": "Show the decisive flip: early blunders (1754–57) → Pitt’s cash, navy & Easton (1758) → Wolfe’s victory at Quebec (1759)." },
+                  { "label": "Q3 Importance (8m)", "text": "Credit BOTH Wolfe’s daring assault AND Pitt’s funding/blockade strategy." }
+                ]
+              }
+            },
+            {
+              "id": "kt2_2_a3",
+              "title": "Significance: Treaty of Paris (1763) & the Proclamation Act (1763)",
+              "dateTag": "Feb–Oct 1763",
+              "lessonIndex": 8,
+              "questionSearchTerm": "Proclamation",
+              "recallPrompt": "Why did total victory in the Treaty of Paris (1763) and the Proclamation Act (1763) immediately spark fresh tension?",
+              "facts": [
+                "Treaty of Paris (Feb 1763) handed Britain all of Canada, French lands east of the Mississippi, and Florida from Spain—yet buried London under ~£130m debt.",
+                "With France gone, colonists needed fewer British troops while Indigenous nations lost a rival empire to balance British trade.",
+                "October 1763 Proclamation Act banned settlement west of the Appalachians to halt expensive wars, infuriating veterans and speculators like Washington."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 Period Study",
+                "points": [
+                  { "label": "Q1 Consequence (4m)", "text": "Peace created three explosive fuses: £130m debt, reduced fear of France, and broken western land promises." },
+                  { "label": "Q3 Importance (8m)", "text": "Always keep 1763 Treaty of Paris distinct from the 1783 Peace of Paris." }
+                ]
+              }
+            }
           ]
         },
         {
-          "number": 3,
-          "title": "3. The aftermath of the French and Indian war",
-          "points": [
-            "Impact of the war on American colonists’ relations with Britain",
-            "Opposition to the Sugar Act (1764)",
-            "Relations with Indigenous peoples (incl. Pontiac’s Rebellion (1763–64); The Paxton Boys: their actions & impact"
+          "id": "kt2_3",
+          "code": "2.3",
+          "title": "The aftermath of the French and Indian war",
+          "dateFence": "1742–64",
+          "outsideFenceTrap": "Outside 1742–64: Stamp Act (1765) & Townshend Duties (1767)",
+          "linkedLessonIndices": [9, 10],
+          "anchors": [
+            {
+              "id": "kt2_3_a1",
+              "title": "Impact of the war on American colonists’ relations with Britain",
+              "dateTag": "1763–64",
+              "lessonIndex": 10,
+              "questionSearchTerm": "Grenville",
+              "recallPrompt": "Why did the French and Indian War end salutary neglect and deepen mistrust between Britain and the colonies?",
+              "facts": [
+                "British officers scorned colonial militia as amateurs while colonists resented arrogant redcoats and harsh discipline.",
+                "Britain’s war debt doubled past £130m as Britons rioted over land and cider taxes; PM George Grenville demanded America share defence costs.",
+                "London stationed a peacetime standing army of 10,000 redcoats costing £350,000/year—sparking colonial fears of tyranny with France gone."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 Period Study",
+                "points": [
+                  { "label": "Q1 Consequence (4m)", "text": "Ended decades of salutary neglect permanently, turning grateful imperial partners into suspicious rivals." },
+                  { "label": "Q3 Importance (8m)", "text": "Balance London’s genuine debt fairness argument with deep colonial fear of peacetime standing armies." }
+                ]
+              }
+            },
+            {
+              "id": "kt2_3_a2",
+              "title": "Opposition to the Sugar Act (1764)",
+              "dateTag": "Apr 1764",
+              "lessonIndex": 10,
+              "questionSearchTerm": "Sugar Act",
+              "recallPrompt": "How did Grenville’s Sugar Act (1764) differ from the Molasses Act, and why did Boston merchants resist it?",
+              "facts": [
+                "April 1764 Sugar Act halved the molasses duty (6d to 3d) yet taxed wine, coffee, and silk explicitly to raise revenue during a postwar slump.",
+                "Paired with the 1764 Currency Act draining paper money, smugglers were sent to a non-jury vice-admiralty court in Halifax where judges kept 5% of seizures.",
+                "Boston merchants boycotted British luxuries, 9 assemblies protested, and James Otis coined ‘taxation without representation is tyranny.’"
+              ],
+              "examLens": {
+                "lensType": "Paper 2 Period Study",
+                "points": [
+                  { "label": "Q1 Consequence (4m)", "text": "Built the exact protest blueprint—boycotts, petitions, and rights slogans—used far more fiercely against the Stamp Act." },
+                  { "label": "Q3 Importance (8m)", "text": "Emphasise that revenue-raising intent and Halifax courts triggered far more fury than the 3d rate." }
+                ]
+              }
+            },
+            {
+              "id": "kt2_3_a3",
+              "title": "Relations with Indigenous peoples (incl. Pontiac’s Rebellion (1763–64); The Paxton Boys: their actions & impact",
+              "dateTag": "1763–64",
+              "lessonIndex": 9,
+              "questionSearchTerm": "Pontiac",
+              "recallPrompt": "How did Pontiac’s Rebellion (1763–64) and the Paxton Boys expose fragile frontier control?",
+              "facts": [
+                "General Amherst cut gunpowder and cloth gifts; Lenape prophet Neolin inspired Odawa leader Pontiac’s pan-tribal alliance to seize 8 of 12 smaller forts (May 1763).",
+                "Pontiac besieged Detroit and Fort Pitt; Amherst suggested smallpox blankets before London recalled him, restored gifts, and issued the Proclamation Act.",
+                "In Pennsylvania, angry Scots-Irish Paxton Boys murdered 20 peaceful Conestoga people (Dec 1763) and marched 250 strong on Philadelphia (Feb 1764); Franklin turned them back with zero convictions."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 Period Study",
+                "points": [
+                  { "label": "Q1 Consequence (4m)", "text": "Proved Britain could not cheaply police the interior by force alone and exposed bitter east-west racial splits inside colonies." },
+                  { "label": "Q2 Analytical Narrative (8m)", "text": "Chain Amherst’s cuts → Neolin & Pontiac’s sieges → Proclamation Act (Oct 1763) → Paxton vigilante killings." }
+                ]
+              }
+            }
           ]
         }
       ]
     },
     {
-      "keyTopicNumber": 3,
+      "id": "kt3",
+      "number": 3,
       "title": "Key topic 3: The loss of an empire, 1765–83",
-      "color": "#991b1b",
-      "lessons": [
-        "lesson_12",
-        "lesson_13",
-        "lesson_14",
-        "lesson_15",
-        "lesson_16"
-      ],
-      "topics": [
+      "dateFence": "1765–83",
+      "outsideFenceWarning": "Keep strictly inside 1765–83: treat post-1783 Sierra Leone (1792) only as brief aftermath context.",
+      "subTopics": [
         {
-          "number": 1,
-          "title": "1. American colonist relations with Britain: growing opposition, 1765-75",
-          "points": [
-            "Opposition to British policies: the Stamp Act, the Sons of Liberty & the Boston Massacre (1770)",
-            "British & American relations: the Boston Tea Party (1773) & the Intolerable Acts (1774)",
-            "Significance: First & Second Continental Congresses, 1774–75"
+          "id": "kt3_1",
+          "code": "3.1",
+          "title": "American colonist relations with Britain: growing opposition, 1765-75",
+          "dateFence": "1765–75",
+          "outsideFenceTrap": "Outside 1765–75: Declaration of Independence (July 1776) & Saratoga (1777)",
+          "linkedLessonIndices": [11, 12],
+          "anchors": [
+            {
+              "id": "kt3_1_a1",
+              "title": "Opposition to British policies: the Stamp Act, the Sons of Liberty & the Boston Massacre (1770)",
+              "dateTag": "1765–70",
+              "lessonIndex": 11,
+              "questionSearchTerm": "Boston Massacre",
+              "recallPrompt": "How did protests escalate from the Stamp Act (1765) and Townshend Duties (1767) to the Boston Massacre (1770)?",
+              "facts": [
+                "Stamp Act (1765) was the first direct internal tax; Sons of Liberty intimidated agents while Daughters of Liberty wove homespun cloth, forcing 1766 repeal alongside the Declaratory Act.",
+                "Townshend Duties (1767) tried taxing imports to pay governors directly; boycotts halved imports in Boston/New York, and 4,000 redcoats entered Boston in 1768.",
+                "On 5 March 1770, panicked soldiers killed 5 civilians led by Crispus Attucks. John Adams won mostly acquittals, yet Paul Revere’s engraving poisoned trust nationwide."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 Period Study",
+                "points": [
+                  { "label": "Q2 Analytical Narrative (8m)", "text": "Trace escalation: Stamp Act & repeal/Declaratory Act → Townshend Duties → 1768 troops → 1770 Massacre & propaganda." },
+                  { "label": "Q3 Importance (8m)", "text": "Explain why Revere’s print damaged British authority far more than Parliament’s partial repeal could repair." }
+                ]
+              }
+            },
+            {
+              "id": "kt3_1_a2",
+              "title": "British & American relations: the Boston Tea Party (1773) & the Intolerable Acts (1774)",
+              "dateTag": "1773–74",
+              "lessonIndex": 12,
+              "questionSearchTerm": "Intolerable Acts",
+              "recallPrompt": "Why did Patriots reject cheap tea in 1773, and how did the Intolerable Acts backfire on Britain?",
+              "facts": [
+                "Lord North’s Tea Act (May 1773) kept the 3d tea tax to prove Parliament’s right to tax; on 16 December 1773 Sons of Liberty dumped 342 chests worth £10,000.",
+                "Parliament passed four Coercive (‘Intolerable’) Acts in spring 1774 shutting Boston Harbour, curbing town meetings, moving trials to Britain, and quartering troops.",
+                "The Quebec Act (1774) extended Catholic French Canada into Ohio lands, alarming Protestant colonists far outside Massachusetts."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 Period Study",
+                "points": [
+                  { "label": "Q1 Consequence (4m)", "text": "Instead of isolating Boston, harsh punishment terrified rival colonies that their own charters stood next." },
+                  { "label": "Q3 Importance (8m)", "text": "Clearly pair the principle of taxation (not tea price) with colony-wide backlash against the Intolerable Acts." }
+                ]
+              }
+            },
+            {
+              "id": "kt3_1_a3",
+              "title": "Significance: First & Second Continental Congresses, 1774–75",
+              "dateTag": "1774–75",
+              "lessonIndex": 12,
+              "questionSearchTerm": "Continental Congress",
+              "recallPrompt": "How did the First (1774) and Second (1775) Continental Congresses carry America from protest into open war?",
+              "facts": [
+                "First Congress (Sept 1774): 56 delegates from 12 colonies (all except Georgia) demanded repeal, launched a total boycott, and advised towns to drill militia.",
+                "Lexington and Concord (19 April 1775): dawn British raid on gunpowder triggered fighting with 273 British casualties on the retreat.",
+                "Second Congress (May 1775): built the Continental Army, named George Washington commander, yet sent the Olive Branch Petition—refused unread by George III."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 Period Study",
+                "points": [
+                  { "label": "Q1 Consequence (4m)", "text": "Turned twelve separate colonies into an emergency joint government preparing for war." },
+                  { "label": "Q2 Analytical Narrative (8m)", "text": "Contrast First Congress (repeal/boycott) with Second Congress (army/Washington + rejected peace plea)." }
+                ]
+              }
+            }
           ]
         },
         {
-          "number": 2,
-          "title": "2. The War of Independence 1775-83",
-          "points": [
-            "Influence of Thomas Paine's 'Common Sense'; Declaration of Independence; Thomas Jefferson",
-            "Key American victories: Saratoga (1777) & Yorktown (1781); Washington’s role, British mistakes & French & Spanish involvement in the war",
-            "The Peace of Paris (1783) (incl. Franklin)"
+          "id": "kt3_2",
+          "code": "3.2",
+          "title": "The War of Independence 1775-83",
+          "dateFence": "1775–83",
+          "outsideFenceTrap": "Outside 1775–83: 1787 US Constitution & 1792 Sierra Leone voyage",
+          "linkedLessonIndices": [13, 14],
+          "anchors": [
+            {
+              "id": "kt3_2_a1",
+              "title": "Influence of Thomas Paine’s ‘Common Sense’; Declaration of Independence; Thomas Jefferson",
+              "dateTag": "Jan–July 1776",
+              "lessonIndex": 13,
+              "questionSearchTerm": "Declaration",
+              "recallPrompt": "How did Common Sense and Jefferson’s Declaration push opinion to separation—and what contradiction remained?",
+              "facts": [
+                "English-born radical Thomas Paine sold 120,000+ copies of Common Sense (Jan 1776), attacking monarchy in plain language as a ‘Royal Brute.’",
+                "On 4 July 1776 Congress adopted Thomas Jefferson’s Declaration echoing Locke’s natural rights and listing 27 grievances against George III.",
+                "To keep southern delegates united, Jefferson removed a clause condemning the slave trade—leaving freedom unfinished from day one."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 Period Study",
+                "points": [
+                  { "label": "Q1 Consequence (4m)", "text": "Severed remaining loyalty to the King and framed independence openly to win foreign allies." },
+                  { "label": "Q3 Importance (8m)", "text": "Pair Paine’s mass persuasion with Jefferson’s Enlightenment charter and slavery omission." }
+                ]
+              }
+            },
+            {
+              "id": "kt3_2_a2",
+              "title": "Key American victories: Saratoga (1777) & Yorktown (1781); Washington’s role, British mistakes & French & Spanish involvement in the war",
+              "dateTag": "1776–81",
+              "lessonIndex": 14,
+              "questionSearchTerm": "Yorktown",
+              "recallPrompt": "Why did Saratoga (1777) and Yorktown (1781) defeat Britain despite superior British wealth and troops?",
+              "facts": [
+                "Washington saved the army via Trenton (Dec 1776) and Valley Forge (1777–78, drilled by von Steuben); Howe’s Philadelphia detour left Burgoyne trapped at Saratoga (6,000 surrendered, Oct 1777).",
+                "Saratoga unlocked French alliance (Feb 1778: Rochambeau, Lafayette, ships, loans) and Spanish entry (1779: Gulf Coast, Gibraltar), creating a global war.",
+                "At Yorktown (19 Oct 1781), Admiral de Grasse sealed the Chesapeake while 17,000 allied soldiers forced Cornwallis’s 8,000 redcoats to surrender."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 Period Study",
+                "points": [
+                  { "label": "Q2 Analytical Narrative (8m)", "text": "Link Washington’s survival → British mistakes & Saratoga (1777) → French/Spanish entry → Yorktown trap (1781)." },
+                  { "label": "Q3 Importance (8m)", "text": "Balance allied naval power, 3,000-mile logistics, split British command, and Patriot persistence." }
+                ]
+              }
+            },
+            {
+              "id": "kt3_2_a3",
+              "title": "The Peace of Paris (1783) (incl. Franklin)",
+              "dateTag": "Sep 1783",
+              "lessonIndex": 14,
+              "questionSearchTerm": "Peace of Paris",
+              "recallPrompt": "How did Benjamin Franklin win generous terms in Paris, and who was ignored in September 1783?",
+              "facts": [
+                "Yorktown shattered Lord North’s government; exhausted taxpayers forced Parliament to halt offensive war and open Paris negotiations.",
+                "Benjamin Franklin, John Adams, and John Jay played Britain against wary French allies to secure US territory west to the Mississippi River.",
+                "Signed 3 September 1783: Florida returned to Spain, Loyalist refund pledges were widely ignored, and Indigenous allies had zero seat at the table."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 Period Study",
+                "points": [
+                  { "label": "Q1 Consequence (4m)", "text": "Recognised US sovereignty to the Mississippi while triggering mass Loyalist exile and Indigenous dispossession." },
+                  { "label": "Q3 Importance (8m)", "text": "Highlight Franklin’s diplomatic split-negotiation skill alongside the glaring exclusion of Indigenous allies." }
+                ]
+              }
+            }
           ]
         },
         {
-          "number": 3,
-          "title": "3. Consequences of the war in America",
-          "points": [
-            "Significance: American independence for slavery",
-            "Consequences of the war for Indigenous peoples",
-            "Impact of the war on Loyalists (incl. their resettlement in Nova Scotia & Niagara)"
+          "id": "kt3_3",
+          "code": "3.3",
+          "title": "Consequences of the war in America",
+          "dateFence": "1765–83",
+          "outsideFenceTrap": "Keep focus on 1775–83 impact; mention 1784 New Brunswick / 1792 Sierra Leone briefly as aftermath",
+          "linkedLessonIndices": [15],
+          "anchors": [
+            {
+              "id": "kt3_3_a1",
+              "title": "Significance: American independence for slavery",
+              "dateTag": "1775–83",
+              "lessonIndex": 15,
+              "questionSearchTerm": "Book of Negroes",
+              "recallPrompt": "Why did American independence push slavery in sharply opposite directions in the North and South?",
+              "facts": [
+                "Lord Dunmore’s Proclamation (Nov 1775) freed rebel-owned enslaved people joining Britain; Sir Guy Carleton logged 3,000+ in the Book of Negroes (1783).",
+                "Northern states began gradual abolition (Pennsylvania 1780, Massachusetts court rulings) pressured by Quaker activists and liberty rhetoric.",
+                "Southern plantations rebuilt intact with ~700,000 people enslaved; 1,500 Black Loyalists built Birchtown amid Nova Scotia bias before ~1,200 left for Sierra Leone (1792)."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 Period Study",
+                "points": [
+                  { "label": "Q1 Consequence (4m)", "text": "Deepened the north-south slavery divide while giving thousands of Black Loyalists bittersweet legal freedom." },
+                  { "label": "Q3 Importance (8m)", "text": "Contrast northern gradual abolition with southern survival and Boston King’s Birchtown evidence." }
+                ]
+              }
+            },
+            {
+              "id": "kt3_3_a2",
+              "title": "Consequences of the war for Indigenous peoples",
+              "dateTag": "1775–83",
+              "lessonIndex": 15,
+              "questionSearchTerm": "Joseph Brant",
+              "recallPrompt": "Why was the War of Independence and the 1783 Peace devastating for Indigenous peoples?",
+              "facts": [
+                "Four Haudenosaunee nations backed Britain under Thayendanegea (Joseph Brant); Oneida and Tuscarora backed Patriots, splitting the confederacy.",
+                "Washington’s Sullivan Expedition (1779) burned 40 Iroquois towns and winter crops to starve resistance.",
+                "In 1783 Britain surrendered all land east of the Mississippi without consulting allies, unleashing settler floods into Ohio and Kentucky."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 Period Study",
+                "points": [
+                  { "label": "Q1 Consequence (4m)", "text": "Destroyed the 1763 Proclamation Line forever and shattered centuries-old Haudenosaunee unity." },
+                  { "label": "Q3 Importance (8m)", "text": "Show how abandonment at Paris turned a war for white liberty into generational Indigenous dispossession." }
+                ]
+              }
+            },
+            {
+              "id": "kt3_3_a3",
+              "title": "Impact of the war on Loyalists (incl. their resettlement in Nova Scotia & Niagara)",
+              "dateTag": "1775–84",
+              "lessonIndex": 15,
+              "questionSearchTerm": "Nova Scotia",
+              "recallPrompt": "Why did 60,000–80,000 Loyalists flee the United States, and how did resettlement reshape Nova Scotia and Niagara?",
+              "facts": [
+                "Roughly 1 in 5 white colonists stayed loyal; Patriots seized farms, stripped votes, barred courts, and tarred and feathered neighbours.",
+                "Angry states ignored the 1783 Paris refund pledge; 60,000–80,000 fled to Britain, the Caribbean, and northern Canada.",
+                "Nearly 35,000 landed in Nova Scotia (New Brunswick split off 1784); others trekked past Niagara to Upper Canada alongside Brant’s Mohawk Grand River reserve."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 Period Study",
+                "points": [
+                  { "label": "Q1 Consequence (4m)", "text": "Forged loyal northern Canada while draining skills, families, and trade networks from the new United States." },
+                  { "label": "Q3 Importance (8m)", "text": "Include BOTH white and Black Loyalists plus Brant’s Mohawk community when evaluating resettlement." }
+                ]
+              }
+            }
           ]
         }
       ]
