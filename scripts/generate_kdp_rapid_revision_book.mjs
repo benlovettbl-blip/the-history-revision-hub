@@ -826,6 +826,7 @@ function renderTitlePage({ meta, monoUri, pm, totalPages, lessonCount, totalFact
 
 function renderCopyrightPage({ meta, pm, totalPages }) {
   const hubUrl = `https://historystep.co.uk/${meta.slug}/?recap=1`;
+  const logoSvgUri = `data:image/svg+xml;base64,${fs.readFileSync(path.join(ROOT, 'public', 'icon-512.svg')).toString('base64')}`;
   return `
   <section class="page verso info-page" data-page="2" data-kind="copyright">
     <header class="mini-bar">
@@ -867,7 +868,7 @@ function renderCopyrightPage({ meta, pm, totalPages }) {
       </div>
 
       <div class="cp-note">
-        <b>Tip for Parents, Tutors &amp; Students:</b> Every Knowledge Sheet and Blurt Sheet is designed to work <b>100% offline with pen and paper</b>. The QR codes simply add free audio read-aloud and interactive checking whenever you want them.
+        <b>Digital Bonus &amp; Offline Guarantee:</b> Free online audio recaps and Mock Review tools are provided as a complimentary digital bonus at <b>historystep.co.uk</b> while maintained. Every spread, quiz, and practice paper in this book is designed to work <b>100% offline with pen and paper</b>.
       </div>
     </div>
 
@@ -963,7 +964,7 @@ function renderHowToUsePage({ meta, pm, totalPages }) {
       <ul>
         <li><b>Short bursts beat marathon cramming:</b> One spread takes 10–12 minutes. Do two spreads a week rather than ten the night before a mock.</li>
         <li><b>Always link back to the question:</b> In exams, bare dates earn few marks. Every <b>&rarr;</b> link box trains you to explain <i>why it mattered</i>.</li>
-        <li><b>Check Who&rsquo;s Who, Quizzes, Exam Models &amp; Unseen Paper at the back:</b> Once a Key Topic feels solid, turn to <b>pages ${pm.whosWho1}&ndash;${pm.quizAnsEnd}</b> for named key figures, <b>120 Quick-Fire Quiz Questions &amp; Answers</b> (ideal for parent testing), Paper 1 technique, 6 Grade 9 worked models, and a full <b>Unseen Practice Paper 1</b> with 8 ruled exam writing pages.</li>
+        <li><b>Check Who&rsquo;s Who, Quizzes, Exam Models &amp; Unseen Paper at the back:</b> Once a Key Topic feels solid, turn to <b>pages ${pm.whosWho1}&ndash;${pm.quizAnsEnd}</b> for named key figures, <b>120 Quick-Fire Retrieval Quiz Questions &amp; Answers</b>, Paper 1 technique, 6 Grade 9 worked models, and a full <b>Unseen Practice Paper 1</b> with 8 ruled exam writing pages.</li>
       </ul>
     </div>
 
@@ -1364,20 +1365,24 @@ function renderQuizBankPage({ meta, section, halfIndex, pageNo, totalPages, ansP
   const isSynoptic = section.key === 'synoptic';
 
   const itemsHtml = slice
-    .map(
-      (item) => `
+    .map((item) => {
+      const lineCount = item.level >= 2 ? 2 : 1;
+      const linesHtml = Array.from({ length: lineCount }, () => '<div class="qz-line"></div>').join('');
+      return `
       <div class="qz-item">
         <div class="qz-top">
           <div class="qz-num-col">
             <span class="qz-num">Q${item.num}</span>
             <span class="qz-pip">${item.pips}</span>
           </div>
-          <div class="qz-q">${isSynoptic ? `<span class="qz-era-tag">${esc(item.ktTag)}</span> ` : ''}${esc(item.q)}</div>
-          <div class="qz-chk-col"><span class="chk-sq"></span></div>
+          <div class="qz-main">
+            <div class="qz-q">${isSynoptic ? `<span class="qz-era-tag">${esc(item.ktTag)}</span> ` : ''}${esc(item.q)}</div>
+            <div class="qz-lines">${linesHtml}</div>
+          </div>
+          <div class="qz-chk-col"><span class="qz-tick-box"></span></div>
         </div>
-        <div class="qz-line"></div>
-      </div>`,
-    )
+      </div>`;
+    })
     .join('');
 
   return `
@@ -1388,7 +1393,7 @@ function renderQuizBankPage({ meta, section, halfIndex, pageNo, totalPages, ansP
     </header>
     <div class="qz-head">
       <div>
-        <div class="qz-kicker">${esc(section.badge)} &middot; PARENT &amp; SELF-TEST RETRIEVAL &middot; PART ${halfIndex + 1} OF 2</div>
+        <div class="qz-kicker">${esc(section.badge)} &middot; QUICK-FIRE RETRIEVAL QUIZ &middot; PART ${halfIndex + 1} OF 2</div>
         <h1>${esc(section.title)}</h1>
         <p>${esc(section.subtitle)}</p>
       </div>
@@ -1398,10 +1403,15 @@ function renderQuizBankPage({ meta, section, halfIndex, pageNo, totalPages, ansP
       </div>
     </div>
     <div class="qz-legend">
-      <span><b>&#x25B8;</b> Fact recall</span>
-      <span><b>&#x25B8;&#x25B8;</b> Linked detail</span>
-      <span><b>&#x25B8;&#x25B8;&#x25B8;</b> Deep challenge</span>
-      <span class="qz-leg-tip">Parent tip: read aloud while covering pp. ${ansRange} &mdash; tick correct answers on the right.</span>
+      <span><b>&#x25B8;</b> Recall (1 line)</span>
+      <span><b>&#x25B8;&#x25B8;</b> Detail (2 lines)</span>
+      <span><b>&#x25B8;&#x25B8;&#x25B8;</b> Challenge (2 lines)</span>
+      <span class="qz-leg-tip">Tick each right answer (&check;) &mdash; Answers on p. ${ansPageNo}</span>
+    </div>
+    <div class="qz-col-bar">
+      <span>Q#</span>
+      <span>QUESTION &amp; ANSWER SPACE</span>
+      <span class="qz-col-tick">TICK &check;</span>
     </div>
     <div class="qz-list">
       ${itemsHtml}
@@ -2797,6 +2807,7 @@ function renderPracticeSelfMarkPage({ meta, pm, pageNo, totalPages }) {
 
 function renderBackInsidePage({ meta, pageNo, totalPages }) {
   const hubUrl = `https://historystep.co.uk/${meta.slug}/?recap=1`;
+  const logoSvgUri = `data:image/svg+xml;base64,${fs.readFileSync(path.join(ROOT, 'public', 'icon-512.svg')).toString('base64')}`;
   const seriesHtml = meta.seriesOthers
     .map(
       (s) => `
@@ -4458,93 +4469,133 @@ function buildInteriorHtml({ data, meta, pm, quizSections, backMap, monoUri, sou
     .whoswho-page .ww-grid-compact { margin-bottom: 0; }
 
     /* ============================================================
-       QUICK-FIRE PARENT & SELF-TEST QUIZ BANK (pp. 64–75)
+       QUICK-FIRE RETRIEVAL QUIZ BANK (pp. 64–75)
        ============================================================ */
     .qz-head {
       display: flex;
       justify-content: space-between;
       align-items: center;
       gap: 4mm;
-      margin: 0.6mm 0 2mm;
+      margin: 0.4mm 0 1.8mm;
       flex-shrink: 0;
     }
     .qz-kicker {
-      font-size: 6.6pt;
+      font-size: 6.7pt;
       font-weight: 800;
       letter-spacing: 0.09em;
       text-transform: uppercase;
       color: #4b5563;
-      margin-bottom: 0.5mm;
+      margin-bottom: 0.4mm;
     }
-    .qz-head h1 { font-family: 'Lora', Georgia, serif; font-size: 16pt; line-height: 1.12; margin-bottom: 0.6mm; }
-    .qz-head p { font-size: 7.8pt; color: #374151; }
+    .qz-head h1 { font-family: 'Lora', Georgia, serif; font-size: 16pt; line-height: 1.12; margin-bottom: 0.5mm; }
+    .qz-head p { font-size: 8pt; color: #374151; }
     .qz-score-box {
       border: 1.2pt solid #000000;
       border-radius: 1.2mm;
-      padding: 1.6mm 3.4mm;
+      padding: 1.5mm 3.4mm;
       text-align: center;
       background: #f8fafc;
       flex-shrink: 0;
     }
     .qz-score-box span { display: block; font-size: 6.5pt; font-weight: 800; letter-spacing: 0.08em; color: #4b5563; }
-    .qz-score-box b { display: block; font-size: 11.5pt; font-weight: 800; color: #000000; margin-top: 0.4mm; white-space: nowrap; }
+    .qz-score-box b { display: block; font-size: 11.5pt; font-weight: 800; color: #000000; margin-top: 0.3mm; white-space: nowrap; }
     .qz-legend {
       display: flex;
       align-items: center;
-      gap: 3.5mm;
-      border: 0.8pt solid #000000;
+      gap: 3mm;
+      border: 0.85pt solid #000000;
       background: #f3f4f6;
       border-radius: 0.9mm;
-      padding: 1.2mm 2.4mm;
-      font-size: 6.9pt;
-      margin-bottom: 2.2mm;
+      padding: 1.1mm 2.4mm;
+      font-size: 7pt;
+      margin-bottom: 1.4mm;
       flex-shrink: 0;
     }
-    .qz-leg-tip { margin-left: auto; font-style: italic; color: #374151; font-weight: 600; }
+    .qz-legend > span { white-space: nowrap; }
+    .qz-leg-tip { margin-left: auto; font-style: italic; color: #1f2937; font-weight: 600; }
+    .qz-col-bar {
+      display: grid;
+      grid-template-columns: 14mm 1fr 12mm;
+      gap: 2.5mm;
+      align-items: center;
+      border-bottom: 1.1pt solid #000000;
+      padding: 0.8mm 0 1mm;
+      margin-bottom: 1mm;
+      font-size: 6.6pt;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #374151;
+      flex-shrink: 0;
+    }
+    .qz-col-tick { text-align: center; color: #000000; }
     .qz-list {
       flex: 1;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      margin-bottom: 2.4mm;
+      margin-bottom: 2.2mm;
     }
     .qz-item {
-      border-bottom: 0.4pt solid #e5e7eb;
-      padding: 1.2mm 0 1.4mm;
+      padding: 0.65mm 0;
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
-      flex: 1;
+      justify-content: center;
     }
-    .qz-item:last-child { border-bottom: none; }
     .qz-top {
       display: grid;
-      grid-template-columns: 14mm 1fr 6mm;
-      gap: 2mm;
+      grid-template-columns: 14mm 1fr 12mm;
+      gap: 2.5mm;
       align-items: flex-start;
     }
-    .qz-num-col { display: flex; flex-direction: column; line-height: 1.05; }
-    .qz-num { font-size: 8.6pt; font-weight: 800; color: #000000; }
-    .qz-pip { font-size: 7.4pt; font-weight: 800; letter-spacing: 0.05em; color: #111827; margin-top: 0.3mm; }
-    .qz-q { font-size: 8.3pt; font-weight: 600; line-height: 1.28; color: #111827; }
+    .qz-num-col {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      line-height: 1.05;
+      padding-top: 0.3mm;
+    }
+    .qz-num {
+      display: inline-block;
+      background: #111827;
+      color: #ffffff;
+      font-size: 7.8pt;
+      font-weight: 800;
+      padding: 0.45mm 1.5mm;
+      border-radius: 0.6mm;
+      letter-spacing: 0.02em;
+    }
+    .qz-pip { font-size: 7.4pt; font-weight: 800; letter-spacing: 0.05em; color: #111827; margin-top: 0.7mm; }
+    .qz-main { display: flex; flex-direction: column; }
+    .qz-q { font-size: 9.4pt; font-weight: 600; line-height: 1.28; color: #000000; }
     .qz-era-tag {
       display: inline-block;
       background: #000000;
       color: #ffffff;
-      font-size: 6.5pt;
+      font-size: 6.8pt;
       font-weight: 800;
-      padding: 0.15mm 1.2mm;
+      padding: 0.2mm 1.4mm;
       border-radius: 0.5mm;
-      margin-right: 0.8mm;
-      vertical-align: 0.4pt;
+      margin-right: 1mm;
+      vertical-align: 0.5pt;
     }
-    .qz-chk-col { text-align: right; padding-top: 0.3mm; }
+    .qz-lines { display: flex; flex-direction: column; margin-top: 0.4mm; }
     .qz-line {
-      height: 8.5mm;
+      height: 6.7mm;
       border-bottom: 0.65pt solid #6b7280;
-      margin-left: 16mm;
-      margin-right: 8mm;
-      margin-top: auto;
+    }
+    .qz-chk-col {
+      display: flex;
+      justify-content: center;
+      padding-top: 0.6mm;
+    }
+    .qz-tick-box {
+      display: inline-block;
+      width: 4.6mm;
+      height: 4.6mm;
+      border: 1.1pt solid #000000;
+      border-radius: 0.7mm;
+      background: #ffffff;
     }
 
     /* ============================================================
@@ -4696,11 +4747,11 @@ function buildInteriorHtml({ data, meta, pm, quizSections, backMap, monoUri, sou
       justify-content: center;
     }
     .qa-item:last-child { border-bottom: none; }
-    .qa-head { display: flex; align-items: center; gap: 1.6mm; margin-bottom: 0.4mm; }
-    .qa-num { font-size: 7.8pt; font-weight: 800; color: #000000; }
-    .qa-pip { font-size: 6.9pt; font-weight: 800; color: #374151; }
-    .qa-q { font-size: 6.85pt; line-height: 1.22; color: #4b5563; margin-bottom: 0.45mm; }
-    .qa-a { font-size: 7.85pt; font-weight: 600; line-height: 1.28; color: #000000; }
+    .qa-head { display: flex; align-items: center; gap: 1.6mm; margin-bottom: 0.35mm; }
+    .qa-num { font-size: 8.2pt; font-weight: 800; color: #000000; }
+    .qa-pip { font-size: 7pt; font-weight: 800; color: #374151; }
+    .qa-q { font-size: 7.3pt; line-height: 1.22; color: #4b5563; margin-bottom: 0.45mm; }
+    .qa-a { font-size: 8.45pt; font-weight: 600; line-height: 1.28; color: #000000; }
 
     /* ============================================================
        PAGE 68: BACK INSIDE COMPANION & SERIES
@@ -4784,6 +4835,7 @@ function buildWrapCoverHtml({ data, meta, colorUri, totalPages }) {
   const coverHmm = coverHIn * MM_PER_IN;
 
   const hubUrl = `https://historystep.co.uk/${meta.slug}/?recap=1`;
+  const logoSvgUri = `data:image/svg+xml;base64,${fs.readFileSync(path.join(ROOT, 'public', 'icon-512.svg')).toString('base64')}`;
 
   const css = `
     ${fontFacesCss()}
@@ -4805,7 +4857,7 @@ function buildWrapCoverHtml({ data, meta, colorUri, totalPages }) {
       height: ${coverHmm.toFixed(3)}mm;
     }
 
-    /* ---------------- BACK COVER (LEFT PANEL) ---------------- */
+    /* ---------------- BACK COVER V3.1 (SCANNABLE, ZERO WALL OF TEXT) ---------------- */
     .back-panel {
       display: flex;
       flex-direction: column;
@@ -4817,137 +4869,251 @@ function buildWrapCoverHtml({ data, meta, colorUri, totalPages }) {
     .bk-mast {
       background: ${meta.accentNavy};
       color: #ffffff;
-      height: ${(19 + bleedMm).toFixed(3)}mm;
-      padding: ${(bleedMm + 2).toFixed(3)}mm 12.7mm 2mm 12.7mm;
+      height: ${(22 + bleedMm).toFixed(3)}mm;
+      padding: ${(bleedMm + 2).toFixed(3)}mm 11mm 2mm 11mm;
       margin-left: -${bleedMm.toFixed(3)}mm;
-      padding-left: ${(bleedMm + 12.7).toFixed(3)}mm;
+      padding-left: ${(bleedMm + 11).toFixed(3)}mm;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      border-bottom: 1.6mm solid ${meta.accentGold};
+      border-bottom: 1.8mm solid ${meta.accentGold};
     }
-    .bk-mast-brand { font-size: 11.5pt; font-weight: 800; letter-spacing: 0.16em; }
-    .bk-mast-series { font-size: 7.8pt; font-weight: 700; letter-spacing: 0.12em; color: ${meta.accentGold}; }
+    .bk-mast-series {
+      font-size: 9pt;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      color: ${meta.accentGold};
+      white-space: nowrap;
+    }
     .bk-inner {
       flex: 1;
       display: flex;
       flex-direction: column;
-      padding: 8mm 11mm 8.5mm 12.7mm;
+      padding: 8.5mm 11mm 8.5mm 12.5mm;
     }
     .bk-hook {
       font-family: 'Lora', Georgia, serif;
-      font-size: 20.5pt;
+      font-size: 23pt;
       font-weight: 700;
-      line-height: 1.14;
+      line-height: 1.1;
       color: ${meta.accentNavy};
-      margin-bottom: 3.2mm;
+      margin-bottom: 2.8mm;
     }
     .bk-lead {
-      font-size: 9.8pt;
-      line-height: 1.46;
+      font-size: 10pt;
+      line-height: 1.44;
       color: #1f2937;
-      margin-bottom: 5.5mm;
+      margin-bottom: 6mm;
     }
-    .bk-steps-lbl {
-      font-size: 7.4pt;
+    .bk-sec-lbl {
+      font-size: 7.8pt;
       font-weight: 800;
-      letter-spacing: 0.12em;
+      letter-spacing: 0.11em;
       text-transform: uppercase;
       color: ${meta.accentNavy};
-      border-bottom: 1pt solid ${meta.accentGold};
+      border-bottom: 1.2pt solid ${meta.accentGold};
       padding-bottom: 1.2mm;
-      margin-bottom: 3mm;
+      margin-bottom: 3.4mm;
     }
-    .bk-steps {
+    /* Visual Open-Book Facing Spread Schematic */
+    .bk-spread-wrap {
+      background: #ffffff;
+      border: 1.1pt solid ${meta.accentNavy};
+      border-radius: 1.8mm;
+      padding: 3.4mm;
+      margin-bottom: 6mm;
+      box-shadow: 0 1.2mm 3mm rgba(15, 36, 62, 0.08);
+    }
+    .bk-spread-book {
+      display: grid;
+      grid-template-columns: 1fr 2.2mm 1fr;
+      align-items: stretch;
+    }
+    .bk-pg {
+      border: 0.85pt solid #94a3b8;
+      border-radius: 1mm;
+      padding: 3mm 3.4mm;
+      background: #ffffff;
+      display: flex;
+      flex-direction: column;
+      gap: 2mm;
+    }
+    .bk-pg-r { background: #fafaf9; }
+    .bk-pg-gutter {
+      background: linear-gradient(90deg, rgba(15,36,62,0.08), rgba(15,36,62,0.22), rgba(15,36,62,0.08));
+    }
+    .bk-pg-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.2pt solid ${meta.accentNavy};
+      padding-bottom: 1.2mm;
+    }
+    .bk-pg-tag {
+      font-size: 7.3pt;
+      font-weight: 800;
+      letter-spacing: 0.07em;
+      color: ${meta.accentNavy};
+      text-transform: uppercase;
+    }
+    .bk-pg-badge {
+      background: ${meta.accentGold};
+      color: ${meta.accentNavy};
+      font-size: 6.5pt;
+      font-weight: 800;
+      padding: 0.5mm 1.8mm;
+      border-radius: 0.6mm;
+    }
+    .bk-pg-badge-dark {
+      background: ${meta.accentNavy};
+      color: #ffffff;
+    }
+    .bk-mini-pillars {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 3.5mm;
-      margin-bottom: 5.5mm;
+      gap: 1.4mm;
     }
-    .bk-step {
-      background: #ffffff;
-      border: 0.9pt solid #cbd5e1;
-      border-top: 2.4pt solid ${meta.accentNavy};
-      border-radius: 1.5mm;
-      padding: 3.2mm 3.2mm;
+    .bk-mini-p {
+      border: 0.65pt solid #cbd5e1;
+      border-top: 1.6pt solid ${meta.accentNavy};
+      border-radius: 0.7mm;
+      padding: 1.4mm 1.5mm;
+      background: #f8fafc;
     }
-    .bk-step b { display: block; font-size: 8.8pt; color: ${meta.accentNavy}; margin-bottom: 1.1mm; }
-    .bk-step span { font-size: 7.7pt; line-height: 1.34; color: #334155; }
-    .bk-list {
-      background: #ffffff;
-      border: 0.9pt solid #cbd5e1;
-      border-radius: 1.8mm;
-      padding: 4mm 5.2mm;
-      margin-bottom: 5mm;
-    }
-    .bk-list ul { padding-left: 4.2mm; }
-    .bk-list li {
-      font-size: 8.55pt;
-      line-height: 1.4;
+    .bk-mini-p b { display: block; font-size: 6.7pt; color: ${meta.accentNavy}; margin-bottom: 0.5mm; }
+    .bk-mini-p span { display: block; font-size: 6.2pt; line-height: 1.22; color: #475569; }
+    .bk-mini-verdict {
+      border-left: 2pt solid ${meta.accentGold};
+      background: ${meta.accentCream};
+      padding: 1.3mm 2mm;
+      font-size: 6.6pt;
+      line-height: 1.25;
       color: #1e293b;
-      margin-bottom: 1.85mm;
     }
-    .bk-list li:last-child { margin-bottom: 0; }
+    .bk-mini-lines {
+      display: flex;
+      flex-direction: column;
+      gap: 2.3mm;
+      padding: 0.8mm 0;
+    }
+    .bk-mini-ln {
+      height: 2.2mm;
+      border-bottom: 0.65pt solid #94a3b8;
+      font-size: 6.3pt;
+      color: #475569;
+      line-height: 1;
+    }
+    .bk-spread-steps {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2.5mm;
+      margin-top: 2.8mm;
+      padding-top: 2.4mm;
+      border-top: 0.7pt dashed #cbd5e1;
+    }
+    .bk-st {
+      font-size: 7.4pt;
+      line-height: 1.28;
+      color: #334155;
+    }
+    .bk-st b { color: ${meta.accentNavy}; }
+
+    /* 2x2 Feature Card Grid (Replaces Dense Bullet Wall) */
+    .bk-feat-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3.4mm;
+      margin-bottom: 6mm;
+    }
+    .bk-fcard {
+      background: #ffffff;
+      border: 0.95pt solid #cbd5e1;
+      border-top: 2.6pt solid ${meta.accentNavy};
+      border-radius: 1.5mm;
+      padding: 3.6mm 4mm;
+    }
+    .bk-fcard-gold { border-top-color: ${meta.accentGold}; }
+    .bk-fcard-kicker {
+      font-size: 6.7pt;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #b45309;
+      margin-bottom: 0.9mm;
+    }
+    .bk-fcard h3 {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 10.6pt;
+      font-weight: 700;
+      line-height: 1.18;
+      color: ${meta.accentNavy};
+      margin-bottom: 1.3mm;
+    }
+    .bk-fcard p {
+      font-size: 8.1pt;
+      line-height: 1.38;
+      color: #334155;
+    }
+
     .bk-kts-grid {
       display: grid;
       grid-template-columns: repeat(5, 1fr);
       gap: 2.2mm;
-      margin-bottom: 4.8mm;
+      margin-bottom: 5.5mm;
     }
     .bk-kt-pill {
       background: #ffffff;
-      border: 0.85pt solid ${meta.accentNavy};
+      border: 0.9pt solid ${meta.accentNavy};
       border-radius: 1.2mm;
-      padding: 2.1mm 2mm;
+      padding: 2.3mm 1.8mm;
       text-align: center;
     }
-    .bk-kt-pill b { display: block; font-size: 8pt; font-weight: 800; color: ${meta.accentNavy}; }
-    .bk-kt-pill span { display: block; font-size: 6.5pt; line-height: 1.22; color: #475569; margin-top: 0.6mm; }
-    .bk-zero-ai {
-      display: inline-flex;
-      align-items: center;
-      gap: 2.5mm;
-      align-self: flex-start;
-      background: ${meta.accentNavy};
-      color: #ffffff;
-      font-size: 7.4pt;
-      font-weight: 800;
-      letter-spacing: 0.09em;
-      padding: 2mm 4.2mm;
-      border-radius: 1mm;
-      border-left: 2.6pt solid ${meta.accentGold};
-      margin-bottom: 3.8mm;
-    }
-    /* Bottom Back-Cover Row: QR + Disclaimer (left) | Pure White Barcode Zone (right) */
+    .bk-kt-pill b { display: block; font-size: 8.1pt; font-weight: 800; color: ${meta.accentNavy}; }
+    .bk-kt-pill span { display: block; font-size: 6.6pt; line-height: 1.22; color: #475569; margin-top: 0.6mm; }
+
+    /* Bottom Back-Cover Row: Try-Audio QR Card + Disclaimer (left) | Pure White Barcode Zone (right) */
     .bk-bottom {
       margin-top: auto;
       display: flex;
       justify-content: space-between;
       align-items: flex-end;
-      gap: 6mm;
+      gap: 5.5mm;
     }
     .bk-qr-meta {
       display: flex;
       flex-direction: column;
       gap: 2.8mm;
-      max-width: 118mm;
+      max-width: 119mm;
     }
-    .bk-qr-row {
+    .bk-qr-card {
       display: flex;
       align-items: center;
-      gap: 3.5mm;
+      gap: 3.4mm;
+      background: #ffffff;
+      border: 1.1pt solid ${meta.accentNavy};
+      border-left: 3.2pt solid ${meta.accentGold};
+      border-radius: 1.4mm;
+      padding: 2.5mm 3mm;
     }
     .bk-qr {
-      width: 22mm;
-      height: 22mm;
-      padding: 1mm;
+      width: 21mm;
+      height: 21mm;
+      padding: 0.9mm;
       background: #ffffff;
-      border: 0.9pt solid ${meta.accentNavy};
+      border: 0.85pt solid ${meta.accentNavy};
       flex-shrink: 0;
     }
     .bk-qr svg { width: 100%; height: 100%; display: block; }
-    .bk-qr-txt b { display: block; font-size: 8pt; color: ${meta.accentNavy}; margin-bottom: 0.7mm; }
-    .bk-qr-txt span { font-size: 7.2pt; line-height: 1.32; color: #334155; }
+    .bk-qr-kicker {
+      font-size: 6.5pt;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #b45309;
+      margin-bottom: 0.5mm;
+    }
+    .bk-qr-txt b { display: block; font-size: 8.6pt; color: ${meta.accentNavy}; margin-bottom: 0.6mm; line-height: 1.18; }
+    .bk-qr-txt span { font-size: 7.3pt; line-height: 1.3; color: #334155; display: block; }
     .bk-disclaim { font-size: 6.5pt; line-height: 1.32; color: #475569; }
     /* KDP MANDATORY PURE SOLID WHITE BARCODE RESERVE (56 × 34 mm, >=6.35mm from spine & bottom trim) */
     .kdp-barcode-reserve {
@@ -4985,7 +5151,7 @@ function buildWrapCoverHtml({ data, meta, colorUri, totalPages }) {
     .spine-sep { color: rgba(255,255,255,0.55); margin: 2mm 0; }
     .spine-sub { color: #e2e8f0; font-weight: 700; }
 
-    /* ---------------- FRONT COVER (RIGHT PANEL) ---------------- */
+    /* ---------------- FRONT COVER V2 (MOBILE THUMBNAIL OPTIMIZED) ---------------- */
     .front-panel {
       display: flex;
       flex-direction: column;
@@ -4993,27 +5159,69 @@ function buildWrapCoverHtml({ data, meta, colorUri, totalPages }) {
       padding-right: ${bleedMm.toFixed(3)}mm;
       position: relative;
     }
+    /* Official HistoryStep Brand Lockup */
+    .hs-brand-lockup {
+      display: inline-flex;
+      align-items: center;
+      gap: 2.6mm;
+      flex-shrink: 0;
+    }
+    .hs-brand-icon {
+      display: block;
+      width: 12.5mm;
+      height: 12.5mm;
+      border-radius: 2.6mm;
+      border: 0.9pt solid ${meta.accentGold};
+      background: #0b132b;
+      flex-shrink: 0;
+    }
+    .hs-brand-icon-sm {
+      width: 9.5mm;
+      height: 9.5mm;
+      border-radius: 2mm;
+      border: 0.75pt solid ${meta.accentGold};
+    }
+    .hs-brand-word {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 17pt;
+      font-weight: 700;
+      line-height: 1;
+      letter-spacing: 0.01em;
+      color: #ffffff;
+      white-space: nowrap;
+    }
+    .hs-brand-word b { color: ${meta.accentGold}; font-weight: 700; }
+    .hs-brand-word-sm { font-size: 13.5pt; }
+
     .fr-mast {
       background: ${meta.accentNavy};
       color: #ffffff;
-      height: ${(19 + bleedMm).toFixed(3)}mm;
-      padding: ${(bleedMm + 2).toFixed(3)}mm ${(bleedMm + 11.5).toFixed(3)}mm 2mm 11.5mm;
+      height: ${(22 + bleedMm).toFixed(3)}mm;
+      padding: ${(bleedMm + 2).toFixed(3)}mm ${(bleedMm + 11).toFixed(3)}mm 2mm 11mm;
       margin-right: -${bleedMm.toFixed(3)}mm;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      border-bottom: 1.6mm solid ${meta.accentGold};
+      gap: 3mm;
+      border-bottom: 1.8mm solid ${meta.accentGold};
     }
-    .fr-brand { font-size: 13pt; font-weight: 800; letter-spacing: 0.17em; }
+    .fr-mast-exam {
+      font-size: 13.8pt;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      white-space: nowrap;
+      color: #ffffff;
+    }
     .fr-pill {
       background: ${meta.accentGold};
       color: ${meta.accentNavy};
-      font-size: 7.4pt;
+      font-size: 10.8pt;
       font-weight: 800;
-      letter-spacing: 0.08em;
-      padding: 1.6mm 3.4mm;
-      border-radius: 0.9mm;
+      letter-spacing: 0.05em;
+      padding: 2mm 4.4mm;
+      border-radius: 1mm;
       white-space: nowrap;
+      flex-shrink: 0;
     }
     .fr-body {
       flex: 1;
@@ -5021,58 +5229,81 @@ function buildWrapCoverHtml({ data, meta, colorUri, totalPages }) {
       flex-direction: column;
       align-items: center;
       text-align: center;
-      padding: 10mm 11.5mm 6mm 11.5mm;
+      padding: 7mm 10.5mm 6mm 10.5mm;
       position: relative;
     }
     .fr-inner-frame {
       flex: 1;
       width: 100%;
-      border: 0.8pt solid ${meta.accentGold};
-      outline: 0.6pt solid ${meta.accentNavy};
+      border: 0.9pt solid ${meta.accentGold};
+      outline: 0.7pt solid ${meta.accentNavy};
       outline-offset: -1.8mm;
-      padding: 9mm 8mm 6.5mm;
+      padding: 6.5mm 7.5mm 5.5mm;
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: space-between;
       background: #ffffff;
     }
-    .fr-eyebrow {
-      font-size: 8.4pt;
+    .fr-top-block { width: 100%; }
+    .fr-exam-bar {
+      width: 100%;
+      font-size: 14pt;
       font-weight: 800;
-      letter-spacing: 0.16em;
+      letter-spacing: 0.045em;
       text-transform: uppercase;
       color: ${meta.accentNavy};
-      margin-bottom: 2.5mm;
+      border-bottom: 1.8pt solid ${meta.accentGold};
+      padding-bottom: 2.2mm;
+      margin-bottom: 2.6mm;
+      white-space: nowrap;
     }
     .fr-title {
       font-family: 'Lora', Georgia, serif;
-      font-size: 38pt;
+      font-size: 40.5pt;
       font-weight: 700;
-      line-height: 1.04;
+      line-height: 1.02;
       color: ${meta.accentNavy};
-      margin-bottom: 3.2mm;
+      margin-bottom: 2.2mm;
+      white-space: nowrap;
     }
     .fr-sub {
-      font-size: 11.4pt;
+      font-size: 12.4pt;
       font-weight: 600;
-      line-height: 1.32;
+      line-height: 1.24;
       color: #334155;
-      max-width: 152mm;
-      margin: 0 auto 4.2mm;
+      max-width: 164mm;
+      margin: 0 auto 3.6mm;
     }
     .fr-strap {
-      display: inline-block;
+      display: block;
+      width: 100%;
       background: ${meta.accentNavy};
       color: #ffffff;
-      border: 1pt solid ${meta.accentGold};
-      font-size: 8.4pt;
-      font-weight: 800;
-      letter-spacing: 0.1em;
-      padding: 2.1mm 5.2mm;
-      border-radius: 0.9mm;
+      border: 1.5pt solid ${meta.accentGold};
+      padding: 3.1mm 3mm 2.7mm;
+      border-radius: 1.1mm;
     }
-    .fr-plate { width: 100%; margin: 5mm 0 2mm; }
+    .fr-strap-main {
+      display: block;
+      font-size: 15.4pt;
+      font-weight: 800;
+      letter-spacing: 0.09em;
+      line-height: 1.06;
+      color: #ffffff;
+      white-space: nowrap;
+    }
+    .fr-strap-dot { color: ${meta.accentGold}; margin: 0 2.2mm; }
+    .fr-strap-sub {
+      display: block;
+      font-size: 8.6pt;
+      font-weight: 700;
+      letter-spacing: 0.095em;
+      color: #fde68a;
+      margin-top: 1.2mm;
+      white-space: nowrap;
+    }
+    .fr-plate { width: 100%; margin: 2.5mm 0 1.5mm; position: relative; }
     .fr-img-mat {
       border: 1.5pt solid ${meta.accentNavy};
       padding: 2.2mm;
@@ -5080,48 +5311,114 @@ function buildWrapCoverHtml({ data, meta, colorUri, totalPages }) {
     }
     .fr-img-mat img {
       width: 100%;
-      height: 105mm;
+      height: 108mm;
       object-fit: cover;
+      object-position: center 48%;
       display: block;
     }
+    .fr-audio-badge {
+      position: absolute;
+      top: -6mm;
+      right: -4.5mm;
+      width: 45mm;
+      height: 45mm;
+      border-radius: 50%;
+      background: ${meta.accentGold};
+      border: 2.2pt solid ${meta.accentNavy};
+      box-shadow: 0 2.2mm 5.5mm rgba(15, 36, 62, 0.36), inset 0 0 0 1.4mm ${meta.accentGold}, inset 0 0 0 2pt rgba(15, 36, 62, 0.45);
+      transform: rotate(-6deg);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 2.2mm;
+      z-index: 4;
+    }
+    .fr-ab-ico { width: 8.2mm; height: 8.2mm; margin-bottom: 0.7mm; display: block; }
+    .fr-ab-big { font-size: 12.6pt; font-weight: 800; line-height: 1; color: ${meta.accentNavy}; letter-spacing: 0.02em; white-space: nowrap; }
+    .fr-ab-top { font-size: 7.7pt; font-weight: 800; line-height: 1.08; color: ${meta.accentNavy}; letter-spacing: 0.03em; margin-top: 0.5mm; white-space: nowrap; }
+    .fr-ab-pill {
+      display: inline-block;
+      background: ${meta.accentNavy};
+      color: #ffffff;
+      font-size: 6.5pt;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      padding: 0.85mm 2.2mm;
+      border-radius: 99px;
+      margin: 1.2mm 0 0.7mm;
+      white-space: nowrap;
+    }
+    .fr-ab-sub { font-size: 6.7pt; font-weight: 800; color: ${meta.accentNavy}; letter-spacing: 0.08em; white-space: nowrap; }
     .fr-plate figcaption {
       font-family: 'Lora', Georgia, serif;
       font-style: italic;
       font-size: 7.4pt;
       color: #475569;
-      margin-top: 2.2mm;
+      margin-top: 1.8mm;
     }
-    .fr-seal {
-      display: inline-block;
-      font-size: 7pt;
-      font-weight: 800;
-      letter-spacing: 0.12em;
+    .fr-usp-list {
+      width: 100%;
+      background: ${meta.accentCream};
+      border: 1.2pt solid ${meta.accentNavy};
+      border-left: 4pt solid ${meta.accentGold};
+      border-radius: 1.2mm;
+      padding: 4.3mm 5mm;
+      text-align: left;
+      display: flex;
+      flex-direction: column;
+      gap: 2.8mm;
+    }
+    .fr-usp-row {
+      display: flex;
+      align-items: center;
+      font-size: 11pt;
+      font-weight: 700;
+      line-height: 1.26;
       color: ${meta.accentNavy};
-      border-top: 0.8pt solid ${meta.accentGold};
-      border-bottom: 0.8pt solid ${meta.accentGold};
-      padding: 1.4mm 4.5mm;
-      margin-top: 2mm;
+      white-space: nowrap;
+    }
+    .fr-chk {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 5.1mm;
+      height: 5.1mm;
+      background: ${meta.accentNavy};
+      color: ${meta.accentGold};
+      border-radius: 50%;
+      font-size: 8.8pt;
+      font-weight: 800;
+      margin-right: 2.5mm;
+      flex-shrink: 0;
     }
     .fr-foot {
       background: ${meta.accentNavy};
       color: #ffffff;
-      height: ${(19 + bleedMm).toFixed(3)}mm;
+      height: ${(17 + bleedMm).toFixed(3)}mm;
       margin-right: -${bleedMm.toFixed(3)}mm;
-      padding: 0 ${(bleedMm + 11.5).toFixed(3)}mm ${bleedMm.toFixed(3)}mm 11.5mm;
+      padding: 0 ${(bleedMm + 9.5).toFixed(3)}mm ${bleedMm.toFixed(3)}mm 9.5mm;
       border-top: 1.6mm solid ${meta.accentGold};
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
+      grid-template-columns: repeat(3, 1fr);
       align-items: center;
       text-align: center;
-      gap: 2mm;
+      gap: 1.5mm;
     }
     .fr-feat {
-      border-right: 0.6pt solid rgba(255,255,255,0.28);
+      border-right: 0.7pt solid rgba(255,255,255,0.32);
       padding: 0 2mm;
     }
     .fr-feat:last-child { border-right: none; }
-    .fr-feat b { display: block; font-size: 8.6pt; font-weight: 800; letter-spacing: 0.04em; color: ${meta.accentGold}; }
-    .fr-feat span { font-size: 6.5pt; font-weight: 600; letter-spacing: 0.05em; color: #f1f5f9; }
+    .fr-feat b {
+      display: block;
+      font-size: 9.6pt;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      color: ${meta.accentGold};
+      white-space: nowrap;
+    }
   `;
 
   const html = `<!DOCTYPE html>
@@ -5133,37 +5430,80 @@ function buildWrapCoverHtml({ data, meta, colorUri, totalPages }) {
 </head>
 <body>
   <div class="wrap">
-    <!-- BACK COVER -->
+    <!-- BACK COVER V3.1 -->
     <div class="back-panel">
       <div class="bk-mast">
-        <span class="bk-mast-brand">HISTORYSTEP</span>
-        <span class="bk-mast-series">GCSE REVISION SERIES</span>
+        <span class="hs-brand-lockup">
+          <img class="hs-brand-icon hs-brand-icon-sm" src="${logoSvgUri}" alt="HistoryStep">
+          <span class="hs-brand-word hs-brand-word-sm">History<b>Step</b></span>
+        </span>
+        <span class="bk-mast-series">EDEXCEL GCSE (9&ndash;1) &middot; PAPER 1</span>
       </div>
       <div class="bk-inner">
-        <h2 class="bk-hook">Stop re-reading.<br>Start locking facts into long-term memory.</h2>
-        <p class="bk-lead">Most revision guides make you read pages of notes and hope they stick. <b>HistoryStep</b> puts every explained topic on the left page and a calm, structured recall blurt sheet right beside it on the right — so you test yourself honestly, fix gaps in green pen, and walk into Paper 1 ready.</p>
+        <h2 class="bk-hook">Stop highlighting.<br>Start remembering.</h2>
+        <p class="bk-lead">Everything you need for <b>Edexcel Paper 1 (Option 11)</b> in one calm 104-page workbook &mdash; updated for 2026+ exams, combining clear notes, blurt sheets, quick-fire quizzes, a full unseen mock, and free audio.</p>
 
-        <div class="bk-steps-lbl">How Every Facing Spread Works</div>
-        <div class="bk-steps">
-          <div class="bk-step"><b>1. Read or Listen</b><span>Study 9 bolded facts, &rarr; links &amp; Verdict &mdash; or scan the QR for 1-min audio.</span></div>
-          <div class="bk-step"><b>2. Cover &amp; Blurt</b><span>Cover the left page and write what you remember on 8.5&thinsp;mm ruled lines.</span></div>
-          <div class="bk-step"><b>3. Green-Pen Fix</b><span>Uncover straight away, tick wins, and fill every gap in green pen.</span></div>
+        <div class="bk-sec-lbl">How Every 2-Page Facing Spread Works</div>
+        <div class="bk-spread-wrap">
+          <div class="bk-spread-book">
+            <div class="bk-pg">
+              <div class="bk-pg-head">
+                <span class="bk-pg-tag">Left Page &middot; Notes</span>
+                <span class="bk-pg-badge">QR AUDIO</span>
+              </div>
+              <div class="bk-mini-pillars">
+                <div class="bk-mini-p"><b>Pillar 1</b><span>3 bolded dates &amp; &rarr; link</span></div>
+                <div class="bk-mini-p"><b>Pillar 2</b><span>3 bolded names &amp; &rarr; link</span></div>
+                <div class="bk-mini-p"><b>Pillar 3</b><span>3 bolded facts &amp; &rarr; link</span></div>
+              </div>
+              <div class="bk-mini-verdict"><b>Verdict + Or Argue:</b> Grade 7&ndash;9 judgement + 2 offline <i>Going Deeper</i> stretch clues.</div>
+            </div>
+            <div class="bk-pg-gutter"></div>
+            <div class="bk-pg bk-pg-r">
+              <div class="bk-pg-head">
+                <span class="bk-pg-tag">Right Page &middot; Blurt</span>
+                <span class="bk-pg-badge bk-pg-badge-dark">8.5mm LINES</span>
+              </div>
+              <div class="bk-mini-lines">
+                <div class="bk-mini-ln">Cover Left Page &amp; write facts from memory&hellip;</div>
+                <div class="bk-mini-ln">Explain why each factor mattered&hellip;</div>
+                <div class="bk-mini-ln">Tick your verdict &amp; write a counter-point&hellip;</div>
+              </div>
+              <div class="bk-mini-verdict"><b>Green-Pen Fix:</b> Lift the cover sheet straight away &amp; fix every gap immediately.</div>
+            </div>
+          </div>
+          <div class="bk-spread-steps">
+            <div class="bk-st"><b>1. Read or Listen:</b> Study the Left Page &mdash; or scan the QR for 1-min audio.</div>
+            <div class="bk-st"><b>2. Cover &amp; Blurt:</b> Hide the Left Page and recall from memory on the Right.</div>
+            <div class="bk-st"><b>3. Fix in Green:</b> Uncover immediately, tick wins, and lock weak facts in.</div>
+          </div>
         </div>
 
-        <div class="bk-steps-lbl">What&rsquo;s Inside This ${totalPages}-Page A4 Revision Book</div>
-        <div class="bk-list">
-          <ul>
-            <li><b>All 5 Key Topics covered completely:</b> Medieval (c1250&ndash;c1500), Renaissance (c1500&ndash;c1700), 18th &amp; 19th Century (c1700&ndash;c1900), Modern Medicine (c1900&ndash;present), and the British Sector of the Western Front (1914&ndash;18).</li>
-            <li><b>${data.lessons.length} facing Knowledge + Blurt spreads</b> (${data.lessons.length * 9} explained specifics with causal links, verdicts, counter-arguments &amp; offline Going Deeper clues).</li>
-            <li><b>Who&rsquo;s Who Dossier &amp; 15 Anchor Dates</b> &mdash; 20 key figures, dates &amp; essay takeaways at a glance.</li>
-            <li><b>120 Quick-Fire Parent &amp; Self-Test Quiz Questions</b> (tiered &times;3 difficulty) with a <b>complete Answer Key at the back</b> so parents can test across the kitchen table.</li>
-            <li><b>2026+ Paper 1 Exam Technique Cheat Sheet</b>, Top 8 Mark Caps, Glossary &amp; <b>6 Annotated Grade 9 Worked Model Answers</b> (authentic Edexcel-style sources).</li>
-            <li><b>Full Unseen Exam-Style Practice Paper 1 (52 marks) + 8 Ruled Timed Exam Writing Pages</b>, complete Grade 9 answers (Q1&ndash;Q6, incl. both essays +4 SPaG), Self-Marking Guide &amp; <b>free QR Mock Feedback Generator</b>.</li>
-            <li><b>Spaced-Recall Tracker, 800-Year Roadmap, 25-Row Re-Test List &amp; Free British Studio Audio QR codes</b> (zero logins, zero subscriptions).</li>
-          </ul>
+        <div class="bk-sec-lbl">What&rsquo;s Inside This ${totalPages}-Page A4 Revision Book</div>
+        <div class="bk-feat-grid">
+          <div class="bk-fcard">
+            <div class="bk-fcard-kicker">Active Recall Core</div>
+            <h3>${data.lessons.length} Facing Blurt Spreads</h3>
+            <p>All 5 Key Topics (${data.lessons.length * 9} explained specifics), Who&rsquo;s Who Dossier, 15 Anchor Dates, Spaced-Recall Tracker &amp; 25-Row Re-Test List.</p>
+          </div>
+          <div class="bk-fcard bk-fcard-gold">
+            <div class="bk-fcard-kicker">Zero Apps &middot; Zero Logins</div>
+            <h3>Free Audio on Every Topic</h3>
+            <p>Scan any spread QR on a phone for narrated British Studio 1-Min Audio Recaps &amp; Interactive Hide &amp; Blurt &mdash; also works 100% offline.</p>
+          </div>
+          <div class="bk-fcard bk-fcard-gold">
+            <div class="bk-fcard-kicker">Beat the Forgetting Curve</div>
+            <h3>120 Quick-Fire Quiz Qs + Key</h3>
+            <p>Tiered recall questions across every era with a full Answer Key at the back &mdash; ideal for solo checking or quick-fire testing with family or friends.</p>
+          </div>
+          <div class="bk-fcard">
+            <div class="bk-fcard-kicker">2026+ Exam Ready</div>
+            <h3>Unseen Paper 1 + Grade 9 Models</h3>
+            <p>Exam Technique Cheat Sheet, 6 Annotated Models, full 52-mark Unseen Paper + 8 Ruled Writing Pages, Grade 9 Answers &amp; Instant Feedback QR.</p>
+          </div>
         </div>
 
-        <div class="bk-steps-lbl">All 5 Key Topics Included</div>
+        <div class="bk-sec-lbl">All 5 Edexcel Option 11 Key Topics Covered (2026 Onwards)</div>
         <div class="bk-kts-grid">
           <div class="bk-kt-pill"><b>KT 1</b><span>Medieval<br>c1250–1500</span></div>
           <div class="bk-kt-pill"><b>KT 2</b><span>Renaissance<br>c1500–1700</span></div>
@@ -5172,18 +5512,17 @@ function buildWrapCoverHtml({ data, meta, colorUri, totalPages }) {
           <div class="bk-kt-pill"><b>KT 5</b><span>Western Front<br>1914–1918</span></div>
         </div>
 
-        <div class="bk-zero-ai">100% VERIFIED MUSEUM ARCHIVES &middot; ZERO AI ART &middot; UK SPECIFICATION ALIGNED</div>
-
         <div class="bk-bottom">
           <div class="bk-qr-meta">
-            <div class="bk-qr-row">
+            <div class="bk-qr-card">
               <div class="bk-qr">${qrSvg(hubUrl)}</div>
               <div class="bk-qr-txt">
-                <b>Free Digital Companion Included</b>
-                <span>Scan for all ${data.lessons.length} British Studio 1-Min Audio Recaps, interactive Hide &amp; Blurt, and mock papers at <b style="white-space:nowrap;">historystep.co.uk</b></span>
+                <div class="bk-qr-kicker">Try It Right Now &middot; Zero Logins</div>
+                <b>Scan to Hear a Free 1-Min Audio Recap</b>
+                <span>Point your phone camera here to test our British Studio audio &amp; interactive Hide &amp; Blurt at <b style="display:inline;font-size:7.3pt;white-space:nowrap;">historystep.co.uk</b></span>
               </div>
             </div>
-            <div class="bk-disclaim">Aligned to the Pearson Edexcel GCSE (9&ndash;1) History Paper 1 specification (Option 11, 2026 onwards). Independent publication by HistoryStep &mdash; not endorsed by or affiliated with Pearson Education Ltd or Edexcel. Cover image: William Simpson (1856), Public Domain.</div>
+            <div class="bk-disclaim">Independent study guide aligned to Pearson Edexcel GCSE (9&ndash;1) History Paper 1 (Option 11, 2026 onwards); not endorsed by or affiliated with Pearson Education Ltd or Edexcel. 100% genuine museum archives &mdash; cover: William Simpson (1856), Public Domain.</div>
           </div>
           <div class="kdp-barcode-reserve" aria-label="KDP barcode reserve zone"></div>
         </div>
@@ -5193,36 +5532,56 @@ function buildWrapCoverHtml({ data, meta, colorUri, totalPages }) {
     <!-- SPINE (PRINTED TEXT UNLOCKED AT >=79 PAGES) -->
     <div class="spine-panel">${totalPages >= 79 ? `<div class="spine-text"><span class="spine-brand">HISTORYSTEP</span><span class="spine-sep">&middot;</span>${esc(meta.displayTitle.toUpperCase())}<span class="spine-sep">&middot;</span><span class="spine-sub">GCSE BLURT BOOK</span></div>` : ''}</div>
 
-    <!-- FRONT COVER -->
+    <!-- FRONT COVER V3 -->
     <div class="front-panel">
       <div class="fr-mast">
-        <span class="fr-brand">HISTORYSTEP</span>
-        <span class="fr-pill">${esc(meta.coverTag)}</span>
+        <span class="hs-brand-lockup">
+          <img class="hs-brand-icon" src="${logoSvgUri}" alt="HistoryStep">
+          <span class="hs-brand-word">History<b>Step</b></span>
+        </span>
+        <span class="fr-pill">EDEXCEL &middot; PAPER 1</span>
       </div>
       <div class="fr-body">
         <div class="fr-inner-frame">
-          <div>
-            <div class="fr-eyebrow">GCSE HISTORY &middot; PAPER 1 &middot; ${esc(meta.specCode)}</div>
+          <div class="fr-top-block">
+            <div class="fr-exam-bar">GCSE (9&ndash;1) HISTORY &middot; 2026+ EDITION</div>
             <h1 class="fr-title">${esc(meta.displayTitle)}</h1>
-            <p class="fr-sub">${esc(meta.subtitle)}</p>
-            <div class="fr-strap">${esc(meta.bookStrap)}</div>
+            <p class="fr-sub">c1250&ndash;present &amp; The Western Front, 1914&ndash;18</p>
+            <div class="fr-strap">
+              <span class="fr-strap-main">ACTIVE RECALL<span class="fr-strap-dot">&middot;</span>BLURT<span class="fr-strap-dot">&middot;</span>AUDIO</span>
+              <span class="fr-strap-sub">${esc(meta.bookStrap)}</span>
+            </div>
           </div>
 
           <figure class="fr-plate">
+            <div class="fr-audio-badge">
+              <svg class="fr-ab-ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#0f243e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 18v-6a9 9 0 0 1 18 0v6"/>
+                <path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3z"/>
+                <path d="M3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/>
+              </svg>
+              <span class="fr-ab-big">FREE AUDIO</span>
+              <span class="fr-ab-top">ON EVERY TOPIC</span>
+              <span class="fr-ab-pill">SCAN QR TO LISTEN</span>
+              <span class="fr-ab-sub">ZERO LOGINS</span>
+            </div>
             <div class="fr-img-mat">
               <img src="${colorUri}" alt="${esc(meta.coverCaption)}">
             </div>
             <figcaption>${esc(meta.coverCaption)}</figcaption>
           </figure>
 
-          <div class="fr-seal">100% MUSEUM ARCHIVES &middot; ZERO AI ART</div>
+          <div class="fr-usp-list">
+            <div class="fr-usp-row"><span class="fr-chk">&#x2713;</span><span>${data.lessons.length} Facing Blurt Spreads &mdash; Notes Left, Recall Right</span></div>
+            <div class="fr-usp-row"><span class="fr-chk">&#x2713;</span><span>120 Quick-Fire Retrieval Quiz Qs + Complete Answer Key</span></div>
+            <div class="fr-usp-row"><span class="fr-chk">&#x2713;</span><span>Unseen Paper 1, Writing Pages &amp; Grade 9 Models</span></div>
+          </div>
         </div>
       </div>
       <div class="fr-foot">
-        <div class="fr-feat"><b>${data.lessons.length} SPREADS</b><span>EXPLAINED + BLURT</span></div>
-        <div class="fr-feat"><b>120 QUIZ Qs</b><span>+ FULL ANSWERS</span></div>
-        <div class="fr-feat"><b>UNSEEN PAPER 1</b><span>+ WRITING PAGES</span></div>
-        <div class="fr-feat"><b>QR AUDIO</b><span>+ MOCK FEEDBACK</span></div>
+        <div class="fr-feat"><b>${data.lessons.length} BLURT SPREADS</b></div>
+        <div class="fr-feat"><b>120 QUIZ Qs + KEY</b></div>
+        <div class="fr-feat"><b>UNSEEN MOCK + GRADE 9</b></div>
       </div>
     </div>
   </div>
@@ -5290,7 +5649,7 @@ ${meta.kdpKeywords.map((k, i) => `${i + 1}. \`${k}\``).join('\n')}
   <li>All <b>5 Key Topics</b>: Medieval (c1250–c1500), Medical Renaissance (c1500–c1700), 18th &amp; 19th Century (c1700–c1900), Modern Medicine (c1900–present), and the British Sector of the Western Front (1914–18).</li>
   <li><b>${data.lessons.length} facing spreads</b> (${data.lessons.length * 9} explained facts + causal links).</li>
   <li><b>Contents &amp; Spaced-Recall Tracker</b> (D1 / D3 / D7 mastery ticks), <b>800-Year Thematic Roadmap</b>, <b>25-row Re-Test List</b> &amp; <b>Who&rsquo;s Who Dossier + 15 Anchor Dates</b>.</li>
-  <li><b>120 Quick-Fire Parent &amp; Self-Test Quiz Questions</b> (tiered across all 5 Key Topics + Mixed-Era Challenge) with a <b>complete Answer Key at the back</b>.</li>
+  <li><b>120 Quick-Fire Retrieval Quiz Questions</b> (tiered across all 5 Key Topics + Mixed-Era Challenge) with a <b>complete Answer Key at the back</b> &mdash; ideal for solo testing or quick-fire practice with family or friends.</li>
   <li><b>2026+ Paper 1 Exam Technique Cheat Sheet</b>, Top 8 Examiner Mark Caps, 10-Term Command-Word Glossary &amp; <b>6 Annotated Grade 9 Worked Model Answers</b> (covering Q1a/b, Q2a with authentic Western Front sources, Q2b, Q3, Q4 &amp; Q5/Q6 + 4 SPaG).</li>
   <li><b>Full Unseen Exam-Style Practice Paper 1 (52 marks) + 8 Ruled Timed Exam Writing Pages</b>, complete Grade 9 worked answers for every question (Q1&ndash;Q4 plus BOTH Q5 &amp; Q6 + 4 SPaG), a Self-Marking Guide &amp; a <b>free QR Mock Feedback Generator</b> (zero logins, 100% browser-private).</li>
   <li><b>Free QR Digital Companion:</b> Scan any spread QR for British Studio 1-Min Audio Recaps, interactive Hide &amp; Blurt mode, and extra mock papers at historystep.co.uk (zero logins).</li>
