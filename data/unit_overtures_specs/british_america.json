@@ -1,0 +1,307 @@
+{
+  "unitId": "british_america",
+  "id": "british_america_unit_cover",
+  "mode": "unit_cover_intro",
+  "isOverture": true,
+  "ctaLabel": "Unit Trailer · The Big Story",
+  "matchSourceIds": [
+    "british_america_unit_cover"
+  ],
+  "title": "British America, 1713–83 — The Big Story",
+  "eyebrow": "EDEXCEL GCSE PAPER 2 • 1713–1783",
+  "image": "/images/british_america/cover_british_america.jpg",
+  "credit": "Archival plates, engravings, maps & museum objects: Wikimedia Commons Public Domain / CC0 / CC BY-SA (Peter Gordon 1734, John Trumbull 1819, Mexico City Mint 1739, Abby Aldrich Rockefeller Folk Art Museum, William Burgis, Benjamin Franklin 1754, Benjamin West 1770, Hervey Smyth 1759, Royal Proclamation 1763, Peabody Essex Museum 1766, Paul Revere 1770, W. D. Cooper 1789, Sebastian Bauman 1781, Birch Certificate 1783)",
+  "coldOpenSec": 2.6,
+  "actSwellSec": 0.95,
+  "turnPauseSec": 0.22,
+  "finalLingerSec": 3.8,
+  "openingTitle": {
+    "eyebrow": "EDEXCEL GCSE PAPER 2 • 1713–1783",
+    "title": "British America, 1713–83",
+    "subtitle": "From booming Atlantic ports and slave codes to Yorktown and exile: How did thirteen loyal colonies break Britain’s empire in seventy years?"
+  },
+  "closingTitle": {
+    "eyebrow": "BRITISH AMERICA • 1713–1783",
+    "title": "What broke Britain’s empire—imperial mistakes, colonial ideas, French power, or the struggle over liberty?",
+    "tagline": "Three Key Topics • 1713–1783 • You Decide"
+  },
+  "scorePrompt": "Create a 108-second strictly instrumental eighteenth-century Atlantic Baroque and colonial documentary trailer score tracing British America from 1713 settlement and piracy through plantation slavery, Quebec, revolution, and Yorktown (1713–83). Strictly NO vocals, NO singing, NO humming, NO choir, NO harsh modern synth braaams. Three-act dynamic arc in D minor: Act 1 (0:00–0:24) opens spacious and reflective at 72 BPM with crisp harpsichord arpeggios, warm bowed solo cello, and soft airy wooden fife harmonics evoking Atlantic harbours; Act 2 (0:24–1:16) builds urgent historical momentum across imperial war, protest, and revolution with taut snare and frame-drum pulses, rhythmic low strings, and driving Baroque counterpoint rising to 96 BPM; Act 3 (1:16–1:48) drops percussion cleanly to near-silence before a solemn, mournful solo viola and sustained cello settle onto a stark open-fifth final chord. Mixed gently with warm low-mid clarity for voiceover.",
+  "endDilemma": {
+    "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
+    "question": "Before we open Key Topic 1: What really shattered British America between 1713 and 1783—Britain’s own taxes and military mistakes, booming colonial confidence and print culture, French naval power after Saratoga, or deep clashes over slavery and land?",
+    "tip": "Pick one moment you just saw—Fort Mose, Join or Die, Quebec in 1759, Revere’s engraving, or Cato Ramsay’s 1783 pass—and share your 60-second instinct.",
+    "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer and test how your verdict changed.",
+    "keyTopics": [
+      {
+        "index": 0,
+        "num": "KT1",
+        "title": "British Settlement in North America, 1713–41"
+      },
+      {
+        "index": 5,
+        "num": "KT2",
+        "title": "A Disrupted Society, 1742–64"
+      },
+      {
+        "index": 11,
+        "num": "KT3",
+        "title": "The Loss of an Empire, 1765–83"
+      }
+    ]
+  },
+  "beats": [
+    {
+      "id": "b1",
+      "label": "1. Savannah, 1734",
+      "eraBadge": "ATLANTIC COLONIES • 1713–34",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "intrigued, unhurried British documentary narrator leaning in with quiet curiosity, steady warm broadcast volume, zero whispering",
+      "image": "/images/british_america/plate_georgia_savannah_1734.jpg",
+      "objectPosition": "50% 48%",
+      "startScale": 1.92,
+      "scale": 1.56,
+      "originX": 48,
+      "originY": 46,
+      "pauseAfterSec": 0.08,
+      "text": "North America, 1713. Twelve coastal colonies cling beside pine forests and tidal rivers—proudly cheering British kings while Scots-Irish and German migrants pour inland down the frontier.",
+      "ttsText": "North America, seventeen thirteen. Twelve coastal colonies cling beside pine forests and tidal rivers—proudly cheering British kings while Scots-Irish and German migrants pour inland down the frontier."
+    },
+    {
+      "id": "b2",
+      "label": "2. Silver & Pirates",
+      "eraBadge": "ATLANTIC TRADE • 1713–22",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "warm, sharp British female archivist jumping in with lively conviction, clear steady broadcast volume, zero whispering",
+      "image": "/images/british_america/cover_british_america.jpg",
+      "compareImages": [
+        {
+          "image": "/images/british_america/museum_01_piece_of_eight.jpg",
+          "label": "Spanish Silver • 1739",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/british_america/l02_banner_blackbeard_battle.jpg",
+          "label": "Armed Merchant Lanes",
+          "objectPosition": "50% 50%"
+        }
+      ],
+      "cutMode": "crossfade",
+      "pauseAfterSec": 0.14,
+      "text": "Spanish silver filled colonial pockets while raiders like Blackbeard haunted Charleston and Cape Cod. Royal pardons and Virginia’s deadly raid cleared the sea lanes—yet wealth carried a brutal price."
+    },
+    {
+      "id": "b3",
+      "label": "3. Slavery & Stono",
+      "eraBadge": "PLANTATIONS & FORT MOSE • 1738–40",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "calm, hushed, intensely solemn British documentary narrator slowing down over near-silence with quiet dignity, clear steady broadcast volume, zero whispering",
+      "image": "/images/british_america/plate_rice_plantation_sc.jpg",
+      "compareImages": [
+        {
+          "image": "/images/british_america/plate_rice_plantation_sc.jpg",
+          "label": "The Old Plantation • Culture & Survival",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/british_america/plate_fort_mose.jpg",
+          "label": "Spanish Florida • Sanctuary",
+          "objectPosition": "50% 50%"
+        }
+      ],
+      "cutMode": "dip-black",
+      "scoreDrop": true,
+      "pauseAfterSec": 0.72,
+      "text": "Tobacco and rice ran on enslaved African labour—and harsh slave codes. When Spain opened free Black Fort Mose in 1738, armed marchers struck along the Stono River shouting for liberty.",
+      "ttsText": "Tobacco and rice ran on enslaved African labour—and harsh slave codes. When Spain opened free Black Fort Mose in seventeen thirty-eight, armed marchers struck along the Stono River shouting for liberty."
+    },
+    {
+      "id": "b4",
+      "label": "4. Panic & Smuggling",
+      "eraBadge": "NEW YORK & CUSTOMS • 1733–41",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "crisp, incisive British female archivist tracing colonial fear and trade evasion at a brisk engaging pace, steady normal broadcast volume, zero whispering",
+      "image": "/images/british_america/plate_new_york_fort_george_1741.jpg",
+      "compareImages": [
+        {
+          "image": "/images/british_america/plate_new_york_fort_george_1741.jpg",
+          "label": "Fort George, New York • 1741",
+          "objectPosition": "50% 50%"
+        },
+        {
+          "image": "/images/british_america/plate_customs_revenue_quay.jpg",
+          "label": "Custom House, London",
+          "objectPosition": "50% 50%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "Two years later, ten suspicious fires terrified New York into executing thirty-four people—while merchants quietly dodged London’s sugar duties under decades of loose enforcement."
+    },
+    {
+      "id": "b5",
+      "label": "5. Pulpits & Print",
+      "eraBadge": "AWAKENING & FRANKLIN • 1740–54",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "engaged, vivid British documentary narrator widening the cultural canvas, steady warm broadcast volume, zero whispering",
+      "image": "/images/british_america/l06_banner_whitefield_preaching.jpg",
+      "compareImages": [
+        {
+          "image": "/images/british_america/l06_banner_whitefield_preaching.jpg",
+          "label": "Great Awakening Revivals",
+          "objectPosition": "50% 45%"
+        },
+        {
+          "image": "/images/british_america/plate_join_or_die.jpg",
+          "label": "Franklin’s Join, or Die • 1754",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "Then ideas shook obedience. George Whitefield drew roaring revival crowds while Benjamin Franklin’s presses spread science, libraries, and one unforgettable warning: Join, or Die."
+    },
+    {
+      "id": "b6",
+      "label": "6. Victory at Quebec",
+      "eraBadge": "FRENCH & INDIAN WAR • 1754–59",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "urgent, commanding British female archivist narrating river cliffs and imperial conquest, steady normal broadcast volume, zero whispering",
+      "image": "/images/british_america/l09_banner_quebec_1759.jpg",
+      "compareImages": [
+        {
+          "image": "/images/british_america/plate_quebec_taking_1759.jpg",
+          "label": "Scaling Quebec • 1759",
+          "objectPosition": "50% 50%"
+        },
+        {
+          "image": "/images/british_america/l09_banner_quebec_1759.jpg",
+          "label": "Fall of General Wolfe",
+          "objectPosition": "52% 48%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.12,
+      "text": "War with France turned deadly on the Ohio frontier—until William Pitt’s fleet and James Wolfe’s climb onto the Plains of Abraham broke New France permanently in 1759.",
+      "ttsText": "War with France turned deadly on the Ohio frontier—until William Pitt’s fleet and James Wolfe’s climb onto the Plains of Abraham broke New France permanently in seventeen fifty-nine."
+    },
+    {
+      "id": "b7",
+      "label": "7. Frontier Backlash",
+      "eraBadge": "PONTIAC & SUGAR ACT • 1763–64",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "focused, tense British documentary narrator tracing postwar crisis and rising debt, steady normal broadcast volume, zero whispering",
+      "image": "/images/british_america/l10_banner_pontiac_council.jpg",
+      "compareImages": [
+        {
+          "image": "/images/british_america/l10_banner_pontiac_council.jpg",
+          "label": "Pontiac’s War • 1763",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/british_america/plate_proclamation_1763.jpg",
+          "label": "Royal Proclamation • 1763",
+          "objectPosition": "50% 35%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "Total victory unleashed immediate crisis. Pontiac’s fighters captured eight frontier forts, Britain closed western lands, the Paxton Boys attacked peaceful neighbours, and war debt pushed London to tax America."
+    },
+    {
+      "id": "b8",
+      "label": "8. Boycotts & Blood",
+      "eraBadge": "STAMP ACT TO BOSTON • 1765–70",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "sharp, incisive British female archivist capturing boycott power and propaganda fury, steady normal broadcast volume, zero whispering",
+      "image": "/images/british_america/plate_boston_massacre_revere.jpg",
+      "compareImages": [
+        {
+          "image": "/images/british_america/plate_stamp_act_teapot.jpg",
+          "label": "Stamp Act Repeal’d • 1766",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/british_america/plate_boston_massacre_revere.jpg",
+          "label": "Paul Revere • March 1770",
+          "objectPosition": "50% 45%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "crossfade",
+      "pauseAfterSec": 0.12,
+      "text": "Colonial boycotts forced Britain to repeal the Stamp Act—yet redcoats occupied Boston, and five civilian deaths on King Street turned into blistering continental outrage."
+    },
+    {
+      "id": "b9",
+      "label": "9. Saratoga to Yorktown",
+      "eraBadge": "REVOLUTION & ALLIES • 1773–81",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "commanding, incisive British documentary narrator building dramatic momentum toward Yorktown, steady energetic broadcast volume, zero whispering",
+      "image": "/images/british_america/plate_yorktown_siege_plan_1781.jpg",
+      "compareImages": [
+        {
+          "image": "/images/british_america/plate_boston_tea_party_cooper.jpg",
+          "label": "Boston Tea Party • 1773",
+          "objectPosition": "50% 50%"
+        },
+        {
+          "image": "/images/british_america/plate_yorktown_siege_plan_1781.jpg",
+          "label": "Yorktown Siege Plan • 1781",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "crossfade",
+      "pauseAfterSec": 0.22,
+      "text": "Tea sank in Boston, Thomas Paine attacked monarchy, and victory at Saratoga won French and Spanish fleets—trapping eight thousand redcoats on the Yorktown peninsula in 1781.",
+      "ttsText": "Tea sank in Boston, Thomas Paine attacked monarchy, and victory at Saratoga won French and Spanish fleets—trapping eight thousand redcoats on the Yorktown peninsula in seventeen eighty-one."
+    },
+    {
+      "id": "b10",
+      "label": "10. Who Won Liberty?",
+      "eraBadge": "1713–1783 • YOU DECIDE",
+      "speaker": "The Big Enquiry",
+      "voiceKey": "female_historian",
+      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "image": "/images/british_america/cover_british_america.jpg",
+      "compareImages": [
+        {
+          "image": "/images/british_america/plate_book_of_negroes.jpg",
+          "label": "Birch Certificate • 1783",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/british_america/l16_banner_loyalists_nova_scotia.jpg",
+          "label": "Halifax Exile • Nova Scotia",
+          "objectPosition": "50% 50%"
+        }
+      ],
+      "objectPosition": "50% 48%",
+      "startScale": 1.48,
+      "scale": 1,
+      "originX": 50,
+      "originY": 48,
+      "cutMode": "crossfade",
+      "scoreGain": 0.14,
+      "isPullBack": true,
+      "text": "Peace in 1783 birthed the United States and loyal Canada—while leaving slavery intact, Indigenous lands exposed, and thousands sailing north. What truly broke British America? You decide.",
+      "ttsText": "Peace in seventeen eighty-three birthed the United States and loyal Canada—while leaving slavery intact, Indigenous lands exposed, and thousands sailing north. What truly broke British America? You decide."
+    }
+  ]
+}

@@ -3,47 +3,6 @@
   "preserveExisting": false,
   "tours": [
     {
-      "id": "ba_unit_cover",
-      "mode": "unit_overture",
-      "voiceKey": "male_historian",
-      "tone": "standard",
-      "ctaLabel": "Open Unit Trailer",
-      "matchSourceIds": [
-        "ba_unit_cover"
-      ],
-      "title": "British America, 1713–83: Empire and Revolution",
-      "eyebrow": "UNIT OVERTURE • PHILADELPHIA, JULY 1776",
-      "image": "/images/british_america/cover_british_america.jpg",
-      "credit": "John Trumbull, Declaration of Independence (1819) • Wikimedia Commons (Public Domain)",
-      "styleSuffix": "speaking with sweeping BBC documentary poise and measured anticipation",
-      "beats": [
-        {
-          "id": "b1",
-          "label": "1. Five Men at the Table",
-          "scale": 1.9,
-          "originX": 55,
-          "originY": 46,
-          "text": "Five delegates step calmly toward the desk in Philadelphia, presenting a single sheet of parchment to a crowded hall. Across the walls hang captured British colours beneath quiet crimson drapes."
-        },
-        {
-          "id": "b2",
-          "label": "2. Seventy Years Before 1776",
-          "scale": 1.55,
-          "originX": 25,
-          "originY": 48,
-          "text": "Yet sixty years earlier, almost every colonial port cheered British kings, bought London cloth, and fought beside redcoats against France. What shattered that empire so completely in a single lifetime?"
-        },
-        {
-          "id": "b3",
-          "label": "3. Liberty, Slavery & Exile",
-          "scale": 1.08,
-          "originX": 50,
-          "originY": 50,
-          "text": "From pirates off Charleston and resistance at Stono to Quebec, Boston, Yorktown, and Loyalist exile, follow how thirteen colonies built both a new republic and a loyal northern Canada."
-        }
-      ]
-    },
-    {
       "id": "ba_l1_banner",
       "mode": "banner_intro",
       "voiceKey": "female_historian",
@@ -1274,6 +1233,174 @@
           "originX": 50,
           "originY": 50,
           "text": "Reproduced across port newspapers, stark black woodcuts taught ordinary readers instantaneously that distant taxes threatened every colonial freedom."
+        }
+      ]
+    },
+    {
+      "id": "ba_l1_src_note",
+      "mode": "written_utility_note",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Historian’s Note",
+      "matchSourceIds": [
+        "ba_l1_src_a"
+      ],
+      "title": "German Immigrant Letter (1724) — Historian’s Margin Note",
+      "eyebrow": "HISTORIAN’S MARGIN NOTE • WRITTEN SOURCE",
+      "credit": "Adapted Rhineland migrant letter from Pennsylvania, 1724",
+      "styleSuffix": "speaking concisely with calm archival clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Pull Factors vs. Frontier Cost",
+          "text": "Read both halves of this migrant’s letter side by side: freedom from taxes and soldiers explains why families crossed the Atlantic, while steep Philadelphia land prices prove why newcomers had to push days inland onto Indigenous frontier valleys."
+        }
+      ]
+    },
+    {
+      "id": "ba_l3_src_note",
+      "mode": "written_utility_note",
+      "voiceKey": "female_historian",
+      "tone": "solemn",
+      "ctaLabel": "Historian’s Note",
+      "matchSourceIds": [
+        "ba_l3_src_a"
+      ],
+      "title": "Olaudah Equiano on the Middle Passage (1789) — Historian’s Margin Note",
+      "eyebrow": "HISTORIAN’S MARGIN NOTE • WRITTEN SOURCE",
+      "credit": "The Interesting Narrative of the Life of Olaudah Equiano, published 1789",
+      "styleSuffix": "speaking quietly, clearly, and with solemn historical respect",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Witness & Abolitionist Purpose",
+          "text": "Equiano preserves the suffocating terror of the Middle Passage with rare eyewitness power. Remember its date too: published in 1789 to sway British MPs against the slave trade, historians pair his memoir alongside ship logs and mortality ledgers."
+        }
+      ]
+    },
+    {
+      "id": "ba_l4_src_note",
+      "mode": "written_utility_note",
+      "voiceKey": "male_historian",
+      "tone": "solemn",
+      "ctaLabel": "Historian’s Note",
+      "matchSourceIds": [
+        "ba_l4_src_a"
+      ],
+      "title": "Francisco Menéndez & Fort Mose Petition (1738) — Historian’s Margin Note",
+      "eyebrow": "HISTORIAN’S MARGIN NOTE • WRITTEN SOURCE",
+      "credit": "Petition of the Fort Mose free Black militia to King Philip V of Spain, c.1738",
+      "styleSuffix": "speaking solemnly with crisp historical respect",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Agency & Imperial Rivalry",
+          "text": "Unlike planters’ trial records, this petition gives free Black defenders their own voice. Writing directly to Spain’s king, Menéndez frames survival around military loyalty—explaining immediately why Carolina planters feared Fort Mose sitting just across their border."
+        }
+      ]
+    },
+    {
+      "id": "ba_l6_src_note",
+      "mode": "written_utility_note",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Historian’s Note",
+      "matchSourceIds": [
+        "ba_l6_src_a"
+      ],
+      "title": "Nathan Cole’s Diary (1740) — Historian’s Margin Note",
+      "eyebrow": "HISTORIAN’S MARGIN NOTE • WRITTEN SOURCE",
+      "credit": "Diary of Connecticut farmer Nathan Cole, October 1740",
+      "styleSuffix": "speaking warmly with sharp analytical balance",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Ordinary Crowd Excitement",
+          "text": "Watch a working farmer drop his tools and ride straight toward Middletown. Cole proves the Great Awakening reached far beyond polite city churches—yet because he wrote later to testify to spiritual conversion, historians compare his awe against critical Old Light accounts."
+        }
+      ]
+    },
+    {
+      "id": "ba_l10_src_note",
+      "mode": "written_utility_note",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Historian’s Note",
+      "matchSourceIds": [
+        "ba_l10_src_a"
+      ],
+      "title": "Speech Attributed to Pontiac (May 1763) — Historian’s Margin Note",
+      "eyebrow": "HISTORIAN’S MARGIN NOTE • WRITTEN SOURCE",
+      "credit": "Recorded by French observer Robert Navarre, Journal of Pontiac’s Conspiracy (1763)",
+      "styleSuffix": "speaking carefully with balanced documentary poise",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Notice Who Wrote It Down",
+          "text": "Pontiac’s urgent warning captures genuine fury over British gift cuts after France withdrew from Canada. Always check the scribe, though: a French colonist, Robert Navarre, recorded this speech—reminding us to read Indigenous words carefully for translation and bias."
+        }
+      ]
+    },
+    {
+      "id": "ba_l12_src_note",
+      "mode": "written_utility_note",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Historian’s Note",
+      "matchSourceIds": [
+        "ba_l12_src_a"
+      ],
+      "title": "Stamp Act Congress Resolution (1765) — Historian’s Margin Note",
+      "eyebrow": "HISTORIAN’S MARGIN NOTE • WRITTEN SOURCE",
+      "credit": "Declaration of Rights and Grievances, New York, October 1765",
+      "styleSuffix": "speaking with crisp legal clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Rights, Not Independence Yet",
+          "text": "Catch the crucial phrase: delegates demand the undoubted right of Englishmen, not separation from Britain. In October 1765, colonial elites still felt deeply loyal to King George—they insisted Parliament had simply broken old rules over taxation without consent."
+        }
+      ]
+    },
+    {
+      "id": "ba_l14_src_note",
+      "mode": "written_utility_note",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Historian’s Note",
+      "matchSourceIds": [
+        "ba_l14_src_a"
+      ],
+      "title": "Thomas Paine, Common Sense (1776) — Historian’s Margin Note",
+      "eyebrow": "HISTORIAN’S MARGIN NOTE • WRITTEN SOURCE",
+      "credit": "Thomas Paine, Common Sense, Philadelphia, January 1776",
+      "styleSuffix": "speaking briskly with rhetorical punch and clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Plain-English Persuasion",
+          "text": "Forget polite legal petitions: Paine mocks kings using blunt everyday logic any farmer or dockworker grasped instantly. As radical propaganda rather than neutral reporting, its value lies in showing how language flipped ordinary colonists toward full independence."
+        }
+      ]
+    },
+    {
+      "id": "ba_l16_src_note",
+      "mode": "written_utility_note",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Historian’s Note",
+      "matchSourceIds": [
+        "ba_l16_src_a"
+      ],
+      "title": "Lord Dunmore’s Proclamation (1775) — Historian’s Margin Note",
+      "eyebrow": "HISTORIAN’S MARGIN NOTE • WRITTEN SOURCE",
+      "credit": "Printed aboard HMS William off Norfolk, Virginia, 7 November 1775",
+      "styleSuffix": "speaking incisively with measured documentary fairness",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. War Tactic, Not Abolition",
+          "text": "Read the tiny word hidden inside Dunmore’s offer: freedom went strictly to enslaved people owned by rebels willing to fight for Britain. Designed to wreck Patriot estates, it was a shrewd military weapon—yet thousands risked everything to seize it."
         }
       ]
     }

@@ -22,6 +22,7 @@ const PAPER2_UNITS = [
   'gcse_cold_war',
   'american_west',
   'spain_new_world',
+  'british_america',
   'eee',
   'anglo_saxon_norman',
   'henry_viii_ministers',
