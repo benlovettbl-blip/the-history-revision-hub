@@ -9,31 +9,31 @@ export const BRITISH_AMERICA_CURATED = {
     wing: 'Trade & Money',
     era: 'early_modern',
     eraLabel: 'Early Modern',
-    sortYear: 1717,
+    sortYear: 1739,
     keyStage: 'GCSE',
     lightBackdrop: false,
     isDocumentaryPhoto: false,
     institutionType: 'museum',
     tone: 'standard',
-    scale: 'Scale ship model · illustrating an 18th-century armed merchant deck',
-    alt: 'Detailed wooden scale model of an eighteenth-century three-masted armed merchant ship showing planked deck, tiny broadside cannons, rope rigging, and cargo grates.',
-    hook: 'Armed merchant ships like this carried Atlantic trade goods—and became deadly targets for pirates.',
-    journeySummary: 'Atlantic shipping lanes · Maritime gallery context',
-    location: { place: 'Cape Cod & Charleston shipping lanes', coords: [-69.9821, 41.9301] },
+    scale: 'Struck silver coin (eight reales) · Mexico City Mint, 1739',
+    alt: 'Obverse and reverse of a 1739 Spanish silver eight-reales coin (“Piece of Eight”) showing twin crowned globes between the Pillars of Hercules inscribed VTRAQUE VNUM and 1739 on one side, and King Philip V’s crowned royal crest and denomination 8 on the other.',
+    hook: 'Why did British colonists and pirates alike trade using Spain’s silver coins?',
+    journeySummary: 'Mexico City Mint → Caribbean → British Atlantic ports · 1739',
+    location: { place: 'Atlantic ports & Caribbean trade lanes', coords: [-75.1652, 39.9526] },
     hideLabelPrompt:
-      'Count the small black cannons lining this wooden deck and notice the tight cargo grates between the masts. Why did eighteenth-century ocean vessels crossing between Britain, West Africa, and America carry heavy guns?',
+      'Study the twin globes stamped between two pillars and the date 1739 on the left, then the number 8 beside Spain’s royal crest on the right. Why would this foreign coin turn up inside everyday British American pockets and pirate chests?',
     wallLabel:
-      'This museum scale model recreates an eighteenth-century armed merchant ship from the era of the Whydah—a slave ship captured by Samuel “Black Sam” Bellamy in 1717 before wrecking off Cape Cod. Tightly rigged decks balanced heavy cargo space against rows of broadside cannons, showing how vulnerable colonial tobacco, sugar, and human trafficking routes remained until Britain crushed piracy after 1718.',
+      'Struck in Mexico City in 1739 under King Philip V, this Spanish silver eight-reales coin—called a “Piece of Eight” or Pillar Dollar—circulated far beyond Spain’s empire. Because Britain banned colonial mints and drained coin to London, American merchants, smugglers, and Atlantic pirates relied on Spanish silver to pay crews, buy goods, and dodge British trade duties.',
     chapters: [
       {
-        heading: 'Built for Profit and Survival',
+        heading: 'Mercantilism Created a Coin Shortage',
         body:
-          'Merchant ships crossing the Atlantic carried prized cargoes including Chesapeake tobacco, Carolina rice, and manufactured British tools. Heavy cannons deterred casual raiders yet made captured vessels like the Whydah tempting pirate flagships.',
+          'Under Britain’s Navigation Acts, colonial buyers paid London more for finished goods than they earned from raw crops—leaving ports short of British shillings. Trusted Spanish silver filled that gap from Boston down to Charleston.',
       },
       {
-        heading: 'Why Piracy Threatened Britain’s Empire',
+        heading: 'Pirate Gold, Smuggler Credit & 1764 Clashes',
         body:
-          'When Blackbeard blockaded Charleston in May 1718 and crews raided shipping lanes from Jamaica to Cape Cod, insurance rates spiked. Governor Spotswood’s hunt at Ocracoke Inlet and Parliament’s 1718 Piracy Act secured safer commerce by 1722.',
+          'Global silver drew pirate raiders off Charleston and Cape Cod until Spotswood and the Piracy Act cleared the sea lanes by 1722. Decades later, Britain’s 1764 Currency Act squeezed colonial money again—fuelling bitter anger before the Revolution.',
       },
     ],
     journey: null,

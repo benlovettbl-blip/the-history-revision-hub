@@ -6114,6 +6114,7 @@ export function renderLesson(lesson) {
         'cold_war',
         'crime_punishment',
         'edexcel_medicine',
+        'british_america',
       ].includes(window.currentUnitId || unitId) || String(window.currentUnitId || unitId || '').startsWith('aqa_');
 
       // Option B2 Editorial Stage Card: Light Title-Top Header + Docked Bottom Stage Question Bar

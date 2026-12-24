@@ -17947,8 +17947,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
     ]
   },
   "ba_01": {
-    "audio": "/audio/museum_tours/ba_01.mp3?v=59d799b4",
-    "durationSec": 51.18,
+    "audio": "/audio/museum_tours/ba_01.mp3?v=94511f8f",
+    "durationSec": 51.02,
     "voiceLabel": "British Male Historian",
     "engine": "gemini_studio",
     "tone": "standard",
@@ -17956,36 +17956,36 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
     "beats": [
       {
         "id": "b1",
-        "label": "Cannons Lining Both Sides",
+        "label": "Twin Globes & 1739",
         "startSec": 0,
-        "endSec": 14.53,
-        "scale": 1.9,
-        "originX": 48,
-        "originY": 74,
+        "endSec": 17.93,
+        "scale": 1.85,
+        "originX": 26,
+        "originY": 52,
         "spotlight": null,
-        "text": "Run your eye along the dark hull where rows of small broadside cannons poke out above the wooden waterline. Merchant captains crossing the Atlantic carried heavy guns even in peacetime after 1713."
+        "text": "Look closely at the left coin face: two crowned globes sit between the Pillars of Hercules above ocean waves, dated seventeen thirty-nine. Struck at Mexico City, its Latin motto boasts that old and new worlds are one."
       },
       {
         "id": "b2",
-        "label": "Cramped Grated Cargo Hold",
-        "startSec": 15.23,
-        "endSec": 32.23,
+        "label": "King Philip V & Number 8",
+        "startSec": 18.63,
+        "endSec": 32.75,
         "scale": 1.85,
-        "originX": 54,
-        "originY": 82,
+        "originX": 74,
+        "originY": 50,
         "spotlight": null,
-        "text": "Right behind those cannons sit tight wooden hatch grates sealing the dark lower hold. Ships like the slave vessel Whydah hauled sugar, tobacco, and human captives—making them deadly targets for idle ex-navy raiders."
+        "text": "Now cross to the right side bearing King Philip the Fifth’s royal arms and a bold figure eight for eight reales. This silver disc was known across the Atlantic world as a Piece of Eight."
       },
       {
         "id": "b3",
-        "label": "Rigging Built for Ocean Gales",
-        "startSec": 32.93,
-        "endSec": 50.46,
-        "scale": 1.15,
+        "label": "Everyday Money & Pirate Prize",
+        "startSec": 33.45,
+        "endSec": 50.3,
+        "scale": 1.12,
         "originX": 50,
-        "originY": 48,
+        "originY": 50,
         "spotlight": null,
-        "text": "High masts and tangled ropes carried fortunes eastward toward Britain—yet slow merchant hulls struggled against swift shallow-draft pirate sloops until Governor Spotswood and the Piracy Act cleared coastal waters by 1722."
+        "text": "Because Britain banned colonial mints and pulled shillings back to London, British American merchants, smugglers, and pirates alike depended on Spanish silver—connecting piracy suppression directly to colonial trade friction."
       }
     ]
   },

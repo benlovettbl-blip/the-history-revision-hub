@@ -78,8 +78,9 @@ function renderStandardFrontCover({
   const isGcseColdWar = unitId === 'gcse_cold_war';
   const isAmericanWest = unitId === 'american_west';
   const isSpainNewWorld = unitId === 'spain_new_world';
+  const isBritishAmerica = unitId === 'british_america';
 
-  if (isCME || isEee || isGcseColdWar || isAmericanWest || isSpainNewWorld) {
+  if (isCME || isEee || isGcseColdWar || isAmericanWest || isSpainNewWorld || isBritishAmerica) {
     let canonicalSpec = specBox;
     if (UNIT_SPEC_MAP[unitId]) {
       try {
@@ -127,6 +128,14 @@ function renderStandardFrontCover({
                     ? 'lesson_10'
                     : 'lesson_1'
               }`
+          : isBritishAmerica
+            ? `https://historystep.co.uk/?view=lessons&unit=british_america&lesson=${
+                keyTopicNum === 2
+                  ? 'lesson_6'
+                  : keyTopicNum === 3
+                    ? 'lesson_12'
+                    : 'lesson_1'
+              }`
           : `https://historystep.co.uk/?view=lessons&unit=cme_new&lesson=${
             keyTopicNum === 2
               ? 'kt2.1-water-wars'
@@ -154,6 +163,8 @@ function renderStandardFrontCover({
             ? 'What does this source reveal about how migration, technology, and federal policy transformed the Great Plains?'
             : isSpainNewWorld
               ? 'What does this source reveal about how conquest, resistance, and empire reshaped Spain and the Americas?'
+              : isBritishAmerica
+                ? 'What does this source reveal about how trade, slavery, ideas, and war fractured Britain’s North American empire?'
               : 'Why did this moment become a defining turning point in the Middle East conflict?');
 
     // Flatten official Pearson Edexcel subtopics + points into a crisp Personal Learning Checklist
@@ -164,7 +175,7 @@ function renderStandardFrontCover({
       0,
     );
     const totalTableRows = allSubtopics.length + totalSpecRows;
-    const isVeryDensePlc = (isGcseColdWar || isAmericanWest || isSpainNewWorld) && totalSpecChars >= 800;
+    const isVeryDensePlc = (isGcseColdWar || isAmericanWest || isSpainNewWorld || isBritishAmerica) && totalSpecChars >= 800;
     const isDensePlc = totalSpecRows >= 10 || totalTableRows >= 14;
     const plcRowPad = isVeryDensePlc ? '1.3px 6px' : isEee && isDensePlc ? '1.8px 7px' : isDensePlc ? '2.2px 7px' : '3.2px 9px';
     const plcFont = isVeryDensePlc ? '7.55pt' : isDensePlc ? '7.85pt' : '9.0pt';
@@ -215,6 +226,8 @@ function renderStandardFrontCover({
           ? 'For Edexcel GCSE (9–1) History &bull; Paper 2: The American West, c1835–c1895'
           : isSpainNewWorld
             ? 'For Edexcel GCSE (9–1) History &bull; Paper 2: Spain and the ‘New World’, c1490–c1555'
+            : isBritishAmerica
+              ? 'For Edexcel GCSE (9–1) History &bull; Paper 2: British America, 1713–83: empire and revolution'
             : 'For Edexcel GCSE (9–1) History &bull; Paper 2: Conflict in the Middle East, 1945–95';
     const paperHeaderRight = isEee
       ? 'Option B4 (1HI0/B4)'
@@ -224,10 +237,14 @@ function renderStandardFrontCover({
           ? 'Option P3 (1HI0/P3)'
           : isSpainNewWorld
             ? 'Option P1 (1HI0/P1)'
+            : isBritishAmerica
+              ? 'Option P2 (1HI0/P2)'
             : 'Option P5 (1HI0/P5)';
-    const detailsHeading = isEee
-      ? '3 Details to Spot in This Source:'
-      : '3 Details to Spot in This Photograph:';
+    const detailsHeading =
+      heroImage.detailsHeading ||
+      (isEee
+        ? '3 Details to Spot in This Source:'
+        : '3 Details to Spot in This Photograph:');
 
     const questionGuideStripHtml = isEee
       ? `
@@ -1261,9 +1278,10 @@ function renderStandardBackCover({
   const isGcseColdWar = unitId === 'gcse_cold_war';
   const isAmericanWest = unitId === 'american_west';
   const isSpainNewWorld = unitId === 'spain_new_world';
+  const isBritishAmerica = unitId === 'british_america';
   const isColdWar = unitId === 'cold_war';
 
-  if (isCME || isEEE || isGcseColdWar || isAmericanWest || isSpainNewWorld) {
+  if (isCME || isEEE || isGcseColdWar || isAmericanWest || isSpainNewWorld || isBritishAmerica) {
     const parentQuizCount = isCME ? 10 : 20;
     const parentQuizHeaderTitle = isCME
       ? 'Lesson Focus, Parent 10-Question Quiz &amp; Teacher Comments'

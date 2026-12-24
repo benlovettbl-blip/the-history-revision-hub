@@ -365,7 +365,7 @@ export const MUSEUM_SPOTLIGHT_META = {
     "hook": "Potosí-stamped silver ‘piece of eight’—the world’s first truly global trading coin."
   },
   "ba_01": {
-    "hook": "Armed merchant ships like this carried Atlantic trade goods—and became deadly targets for pirates."
+    "hook": "Why did British colonists and pirates alike trade using Spain’s silver coins?"
   },
   "ba_02": {
     "hook": "A rare surviving glimpse of enslaved African music, dress, and community outside plantation quarters."

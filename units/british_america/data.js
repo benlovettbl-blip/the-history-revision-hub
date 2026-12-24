@@ -540,9 +540,9 @@ export default {
           "title": "Tensions Among Social Groups",
           "theme_heading": "ACT 3 • COASTAL ELITES VS. FRONTIER",
           "act_title": "Tensions Among Social Groups",
-          "image": "/images/british_america/plate_treaty_paris_1763_map.jpg",
-          "image_alt": "Early engraving of Savannah, Georgia, showing planned colonial streets and cleared forest plots in 1734",
-          "caption": "Planned coastal towns stood in sharp contrast to rough frontier clearings west of the fall line.",
+          "image": "/images/british_america/plate_philadelphia_east_prospect_1755.jpg",
+          "image_alt": "Nicholas Scull and George Heap East Prospect of Philadelphia (1755) showing the crowded waterfront, neat street grid, and State House",
+          "caption": "Scull and Heap’s 1755 prospect of Philadelphia captures the booming port city—contrasting sharply with rough backcountry clearings inland.",
           "paragraphs": [
             "Rapid growth deepened **tensions among social groups** across every region. Wealthy coastal planters, merchants, and lawyers dominated towns such as Boston, Williamsburg, and Charleston. They bought imported silk, tea, and silver, modelled themselves on British gentlemen, and looked down on poorer backcountry farmers who spoke different dialects or worshipped outside established churches.",
             "Backcountry settlers felt equally angry in return. They complained that eastern assemblies taxed their farms heavily while refusing to build roads, courts, or forts against border raids. In Pennsylvania, Scots-Irish Presbyterians clashed with pacifist Quaker leaders in Philadelphia, while poor white labourers competed awkwardly alongside **indentured servants** and a growing enslaved workforce."
@@ -555,9 +555,9 @@ export default {
           "title": "How the Colonies Were Governed",
           "theme_heading": "ACT 4 • GOVERNORS & ASSEMBLIES",
           "act_title": "How the Colonies Were Governed",
-          "image": "/images/british_america/plate_proclamation_1763.jpg",
-          "image_alt": "Eighteenth-century British royal proclamation print representing Crown authority over colonial administration",
-          "caption": "This later 1763 royal proclamation illustrates the Crown authority linking colonies to London, though local assemblies controlled daily taxes.",
+          "image": "/images/british_america/plate_williamsburg_capitol_colonial.jpg",
+          "image_alt": "Reconstructed brick Colonial Capitol building in Williamsburg, Virginia where the House of Burgesses met",
+          "caption": "Virginia’s Capitol at Williamsburg hosted the elected House of Burgesses, representing wealthy planters alongside the British governor.",
           "paragraphs": [
             "Britain governed North America lightly in the early eighteenth century. King George I and George II appointed a **governor** in most colonies to enforce trade laws and command local militia. However, the **Board of Trade** sat three thousand miles away in London, so orders took six weeks or more to cross the Atlantic.",
             "Real daily power often stayed inside elected colonial **assemblies**, such as Virginia’s House of Burgesses. White male property owners voted for representatives who controlled taxes and even paid the governor’s salary. That local habit of self-rule trained wealthy colonists to expect consent before paying taxes—a habit Britain would later struggle to reverse."
@@ -570,9 +570,9 @@ export default {
           "title": "Frontier Encounters & Colonial Identity",
           "theme_heading": "ACT 5 • AN UNEASY PATCHWORK",
           "act_title": "Frontier Encounters & Colonial Identity",
-          "image": "/images/british_america/plate_virginia_tobacco_ad.jpg",
-          "image_alt": "Eighteenth-century map of British territories in North America illustrating colonial boundaries and inland terrain",
-          "caption": "By 1741, British America was wealthier and larger than ever, yet divided by region, class, and borderland fear.",
+          "image": "/images/british_america/plate_penns_treaty_frontier.jpg",
+          "image_alt": "Benjamin West painting depicting William Penn negotiating with Lenape leaders beside colonial buildings and the river",
+          "caption": "Benjamin West’s 1771 painting shows a famous Pennsylvania treaty scene—though frontier expansion increasingly strained Indigenous diplomacy across British America.",
           "paragraphs": [
             "Expansion never unfolded on empty land. Beyond the Appalachian ridge stood powerful Indigenous nations who traded furs with both British and French agents. Scots-Irish settlers pushing westward triggered frequent disputes over grazing land and deer herds, leaving colonial borderlands far less peaceful than British pamphlets claimed back in London.",
             "By 1741, the thirteen colonies had doubled in size, absorbed tens of thousands of migrants, and developed confident local assemblies. Yet they were still proud British subjects divided by geography, faith, and class. Nobody yet called them a single nation, and every region still looked eastward across the Atlantic for trade, law, and protection."
@@ -1724,9 +1724,9 @@ export default {
           "title": "Safer Waters & Stronger Imperial Trade",
           "theme_heading": "ACT 5 • AFTERMATH BY 1722",
           "act_title": "Safer Waters & Stronger Imperial Trade",
-          "image": "/images/british_america/plate_whydah_bell.jpg",
-          "image_alt": "Museum scale model of an eighteenth-century armed merchant ship similar to Blackbeard’s and Bellamy’s vessels",
-          "caption": "By the early 1720s, public executions and Royal Navy patrols ended the Golden Age of Piracy along American coasts.",
+          "image": "/images/british_america/museum_01_piece_of_eight.jpg",
+          "image_alt": "1739 Spanish silver eight-reales coin (Piece of Eight) struck at Mexico City Mint under Philip V",
+          "caption": "Spanish silver “Pieces of Eight” circulated across British America’s trade ports—making Atlantic sea lanes vital to protect once piracy was crushed by 1722.",
           "paragraphs": [
             "Public trials and hangings followed swiftly across Boston, Williamsburg, and Charleston. Displaying pirate bodies in iron chains along busy harbours proved that royal authority could reach American waters. Woodes Rogers rebuilt forts in the Bahamas, while Royal Navy frigates began regular patrols along shipping lanes stretching from New England down to Jamaica.",
             "By the mid-1720s, the suppression of piracy cleared large fleets from American waters. Freight insurance dropped, Chesapeake tobacco ships sailed safely in steady convoys, and trade with Britain and the West Indies boomed. Yet the crackdown also taught colonists a sharper lesson: when British trade faced danger, London was willing to act firmly using non-jury courts and royal force."
@@ -2823,9 +2823,9 @@ export default {
           "title": "Enslaved Status & Treatment of Fugitives",
           "theme_heading": "ACT 4 • LAW, FEAR & RESISTANCE",
           "act_title": "Enslaved Status & Treatment of Fugitives",
-          "image": "/images/british_america/plate_treaty_paris_1763_map.jpg",
-          "image_alt": "Eighteenth-century British Virginia tobacco shipping advertisement illustrating colonial plantation commerce",
-          "caption": "Colonial laws defined enslaved men, women, and children as property with zero legal rights to protect families.",
+          "image": "/images/british_america/plate_fugitive_sc_gazette_1739.jpg",
+          "image_alt": "Front page of the South-Carolina Gazette dated Thursday 4 January 1739",
+          "caption": "The South-Carolina Gazette (January 1739) circulated across Charleston—the same colonial press that advertised enslaved sales and printed notices tracking runaways.",
           "paragraphs": [
             "Every colony wrote harsh **slave codes** defining the legal **position of enslaved people** within society. Enslaved Africans could not legally marry, own land, learn to read, or testify against white people in court. Families were torn apart at public auctions whenever a planter fell into debt or died.",
             "Escape was fiercely punished. The **treatment of fugitives** grew harsher as plantations expanded: runaway notices promised cash rewards, bloodhounds hunted escapees through swamps, and white patrols guarded every road at night. Captured fugitives faced whipping, iron collars, branding, or sale south to brutal West Indies sugar mills—yet thousands still risked fleeing every year."
@@ -3938,9 +3938,9 @@ export default {
           "title": "The Negro Act (1740) & Tighter Control",
           "theme_heading": "ACT 3 • CRACKDOWN IN CAROLINA",
           "act_title": "The Negro Act (1740) & Tighter Control",
-          "image": "/images/british_america/plate_brookes_ship.jpg",
-          "image_alt": "Historical diagram reflecting the transatlantic slave system expanded and defended by colonial slave codes",
-          "caption": "Panicked South Carolina lawmakers answered Stono by passing the harsh Negro Act of 1740.",
+          "image": "/images/british_america/plate_charleston_harbor_1780.jpg",
+          "image_alt": "Detailed eighteenth-century British survey map of Charles Town (Charleston) Harbor, Stono River, and Johns Island",
+          "caption": "Charles Town’s coastal waterways and the Stono River (left) show the tightly patrolled plantation geography tightened further under the 1740 Negro Act.",
           "paragraphs": [
             "The **Stono Rebellion (1739)** left more than twenty white colonists and roughly forty enslaved fighters dead, shattering planters’ illusion of safety. South Carolina’s assembly immediately passed the sweeping **Negro Act (1740)**, becoming a harsh model across the southern colonies for more than a century.",
             "The Act banned enslaved people from growing their own food, assembling in groups, earning money, using drums, or learning to read and write. Planters faced fines if they failed to watch their workforce closely. The law also put a heavy ten-year tax on importing Africans to slow the Black majority, yet never ended slavery itself."
@@ -3953,9 +3953,9 @@ export default {
           "title": "The New York Conspiracy (1741)",
           "theme_heading": "ACT 4 • FIRES, PANIC & MARY BURTON",
           "act_title": "The New York Conspiracy (1741)",
-          "image": "/images/british_america/plate_boston_18c_vertical.jpg",
-          "image_alt": "Historical eighteenth-century view of an Atlantic colonial port town, reflecting the crowded docks and taverns of New York and Boston",
-          "caption": "A bitterly cold winter, a tavern burglary, and ten sudden fires struck New York City in 1741.",
+          "image": "/images/british_america/plate_new_york_fort_george_1741.jpg",
+          "image_alt": "Eighteenth-century engraving showing Fort George and the skyline of New York City from the south-west with British warship",
+          "caption": "Fort George overlooking New York harbour stood at the heart of the March–April 1741 fires that triggered the New York Conspiracy panic.",
           "paragraphs": [
             "Enslaved Africans formed nearly one-fifth of New York City’s population, working on docks and inside homes. After a harsh winter of food shortages, ten sudden fires struck in March and April 1741. One burned the governor’s house at **Fort George**, right after stolen silver turned up at John Hughson’s tavern.",
             "Magistrates feared a Stono-style revolt. Their star witness was **Mary Burton**, a sixteen-year-old white indentured servant threatened with jail. Promised freedom and £100, Burton accused Hughson, poor whites, and **enslaved Africans**—including Caesar and Prince—of plotting to burn New York and murder white men."
@@ -3968,9 +3968,9 @@ export default {
           "title": "Trials, Executions & Fragile Security",
           "theme_heading": "ACT 5 • FEAR ACROSS THE COLONIES",
           "act_title": "Trials, Executions & Fragile Security",
-          "image": "/images/british_america/plate_proclamation_1763.jpg",
-          "image_alt": "Official eighteenth-century printed document symbolising colonial magistrates and legal repression",
-          "caption": "Judge Daniel Horsmanden’s special court fuelled accusations until Burton began naming wealthy citizens.",
+          "image": "/images/british_america/plate_horsmanden_trials_1744.jpg",
+          "image_alt": "Portrait of Justice Daniel Horsmanden, magistrate who oversaw the 1741 New York Conspiracy trials",
+          "caption": "Judge Daniel Horsmanden led the special court in New York (1741), recording executions driven by Mary Burton’s shifting claims until wealthy citizens were named.",
           "paragraphs": [
             "When Burton hinted Catholic spies backed the fires, prosecutors arrested teacher **John Ury** as a suspected Spanish priest. Judge Daniel Horsmanden pushed the **New York Conspiracy (1741)** trials ahead swiftly. Terrified juries accepted forced confessions: thirty Black men and four whites were executed, and seventy were banished.",
             "Once Burton started naming wealthy citizens, magistrates abruptly ended the trials in August 1741. Historians still debate whether any grand plot existed beyond theft and arson. Stono and New York exposed one stark truth: colonial wealth depended on nervous surveillance and harsh terror."
@@ -5043,9 +5043,9 @@ export default {
           "title": "Mercantilism & the Navigation Acts",
           "theme_heading": "ACT 1 • BRITAIN’S TRADE RULEBOOK",
           "act_title": "Mercantilism & the Navigation Acts",
-          "image": "/images/british_america/plate_treaty_paris_1763_map.jpg",
-          "image_alt": "Eighteenth-century British Empire in America map showing Atlantic ports, colonies, and French interior claims",
-          "caption": "London designed its colonies under mercantilism—buying British goods and shipping crops strictly in British hulls.",
+          "image": "/images/british_america/plate_mercantilism_east_indiaman.jpg",
+          "image_alt": "Robert Dodd painting (1787) showing the British merchant ship East Indiaman Delaford under full sail",
+          "caption": "Under mercantilism and the Navigation Acts, armed British merchant ships carried colonial crops and manufactured trade goods across the Atlantic.",
           "paragraphs": [
             "Britain viewed its colonies through the economic theory of **mercantilism**: colonies existed to enrich the mother country. Older **Navigation Acts** ordered prized exports like tobacco and sugar onto British ships bound for British ports. In turn, colonists had to buy manufactured cloth, glass, and tools straight from Britain.",
             "In practice, Prime Minister Robert Walpole followed an unwritten policy historians call **salutary neglect**. As long as trade profits kept flowing and colonies defended themselves cheaply, London quietly ignored minor law-breaking. That light touch let colonial merchants grow rich—and taught them to treat strict enforcement as an outrage."
@@ -5073,9 +5073,9 @@ export default {
           "title": "Attempts to Collect Customs Revenue",
           "theme_heading": "ACT 3 • BRIBES & HOSTILE JURIES",
           "act_title": "Attempts to Collect Customs Revenue",
-          "image": "/images/british_america/plate_proclamation_1763.jpg",
-          "image_alt": "Printed British royal regulations illustrating imperial efforts to collect customs duties",
-          "caption": "Customs collection often cost London far more in salaries than officers actually sent back to the Treasury.",
+          "image": "/images/british_america/plate_customs_revenue_quay.jpg",
+          "image_alt": "Thomas Rowlandson and Augustus Pugin aquatint of London’s Custom House quay beside busy Thames shipping",
+          "caption": "London’s Custom House supervised trade revenue across the empire—yet in America, collection costs often exceeded the duties deputies managed to gather.",
           "paragraphs": [
             "British officials repeatedly made **attempts to collect customs revenue** across colonial harbours, yet the system leaked badly. Collectors earned modest pay far from London’s eyes, so bribing an officer for a fraction of the tax became routine business. Worse still, many appointed officials stayed comfortably in England and hired cheap deputies to collect taxes in Boston or New York.",
             "Even honest customs officers faced furious crowds and protective local courts. Smuggling ran deep among respected merchant families, including men who sat on colonial assemblies. As a result, London collected roughly £2,000 a year while paying £7,000 just to run customs offices. That frustrating gap later pushed Britain toward harsher taxes in the 1760s."
@@ -5088,9 +5088,9 @@ export default {
           "title": "Controlling the Fur & Deerskin Trade",
           "theme_heading": "ACT 4 • RIVALRY IN THE INTERIOR",
           "act_title": "Controlling the Fur & Deerskin Trade",
-          "image": "/images/british_america/plate_virginia_tobacco_ad.jpg",
-          "image_alt": "Historical colonial map showing Great Lakes, Appalachian ridge, and competing British and French trade zones",
-          "caption": "From Albany to Charleston, control of the fur and deerskin trade shaped alliances with Indigenous nations.",
+          "image": "/images/british_america/plate_fur_trade_beaver_1715.jpg",
+          "image_alt": "Herman Moll 1715 Beaver Map of British dominions in North America with inset engraving of beavers",
+          "caption": "Herman Moll’s 1715 “Beaver Map” highlighted how lucrative fur and deerskin networks shaped alliances stretching from Albany deep into the Great Lakes.",
           "paragraphs": [
             "Inland wealth centred on the **fur trade** in the north and deerskins in the south. Beaver pelts supplied London’s booming hat industry, while southern traders shipped hundreds of thousands of deerskins from Charleston. Britain tried to license traders, fix fair exchange rates, and stop sellers using cheap rum to cheat Indigenous hunters.",
             "Yet Britain struggled to **control the fur trade** effectively. Dishonest colonial traders routinely crossed licensing rules, pushing Indigenous hunters deeper into debt and sparking bitter frontier clashes. Meanwhile, rival French coureurs de bois lived among Great Lakes nations, offering better metal tools, marriages into local clans, and diplomatic gifts—turning trade straight into imperial rivalry."
@@ -5103,9 +5103,9 @@ export default {
           "title": "Indigenous Diplomacy & Rising Friction",
           "theme_heading": "ACT 5 • BETWEEN TWO EMPIRES",
           "act_title": "Indigenous Diplomacy & Rising Friction",
-          "image": "/images/british_america/plate_georgia_savannah_1734.jpg",
-          "image_alt": "Map illustrating competing British and French claims across eastern North America",
-          "caption": "By 1741, Haudenosaunee and Cherokee diplomats skillfully balanced Britain against France to protect their lands.",
+          "image": "/images/british_america/plate_indigenous_diplomacy_mohawk.jpg",
+          "image_alt": "John Verelst 1710 portraits of four Haudenosaunee and Mahican diplomatic leaders who visited Queen Anne in London",
+          "caption": "John Verelst’s 1710 portraits record Haudenosaunee and Mahican diplomats engaging Britain directly—balancing imperial rivals to defend their nations’ lands.",
           "paragraphs": [
             "Indigenous nations were never passive bystanders in Atlantic commerce. The powerful **Haudenosaunee (Iroquois Confederacy)** in New York and the **Cherokee** in the south played Britain against France. Both nations traded furs only where guns, blankets, and respect stayed highest. Keeping both empires competing protected their independence.",
             "By 1741, British America’s first phase looked booming on paper yet frayed at the edges. Coastal merchants treated smuggling as normal, customs officers lost money, and Britain and France edged closer to war over Ohio Valley furs. Peace was running out—and society was about to be shaken from within."
@@ -6166,9 +6166,9 @@ export default {
           "title": "Colonial Churches Before the Revival",
           "theme_heading": "ACT 1 • OLD HABITS FADE",
           "act_title": "Colonial Churches Before the Revival",
-          "image": "/images/british_america/plate_treaty_paris_1763_map.jpg",
-          "image_alt": "Eighteenth-century engraving of Arch Street and the Second Presbyterian Church in Philadelphia",
-          "caption": "By the 1730s, many colonists felt older established churches had grown cold, wealth-obsessed, and distant.",
+          "image": "/images/british_america/plate_colonial_church_meetinghouse.jpg",
+          "image_alt": "Old Ship Church meetinghouse in Hingham, Massachusetts representing established New England colonial churches",
+          "caption": "Simple wooden meetinghouses like Old Ship Church anchored established parish authority before travelling Great Awakening revivalists drew crowds outdoors.",
           "paragraphs": [
             "In the early 1700s, most colonies supported an official church—Congregationalists in New England and Anglicans in the South. Sermons were often read calmly from written notes for wealthy pew-holders sitting at the front. As trade boomed and ports filled with newcomers, older ministers worried colonists cared more about profit than faith.",
             "Frontier settlers in the backcountry felt left behind entirely. Travelling twenty miles over muddy tracks to reach a stiff formal service seemed pointless to Scots-Irish and German families. Ordinary colonists hungered for warm, personal **religious revivals** speaking plainly to their everyday fears and hopes."
@@ -6259,9 +6259,9 @@ export default {
           "title": "Challenging Authority Across Colonies",
           "theme_heading": "ACT 5 • SEEDS OF INDEPENDENCE",
           "act_title": "Challenging Authority Across Colonies",
-          "image": "/images/british_america/plate_proclamation_1763.jpg",
-          "image_alt": "Historical view of Philadelphia street and Presbyterian church reflecting colonial religious diversity",
-          "caption": "By teaching ordinary people to question traditional ministers, the Great Awakening quietly weakened deference to authority.",
+          "image": "/images/british_america/plate_colonial_colleges_harvard_1726.jpg",
+          "image_alt": "William Burgis 1726 engraving of Harvard College buildings and courtyard in Cambridge, Massachusetts",
+          "caption": "Old established colonial colleges such as Harvard faced fierce competition as New Lights founded new seminaries—weakening deference to traditional elites.",
           "paragraphs": [
             "The Great Awakening reshaped far more than Sunday worship. By urging ordinary people to judge their own ministers and reject distant church leaders, revivals weakened blind obedience to traditional elites. Some preachers even challenged slavery directly, while many enslaved Africans blended Christian faith with African song and spirit.",
             "Even more remarkably, George Whitefield’s seven tours created British America’s first shared cultural experience from Georgia to Maine. Colonists reading newspapers about the same preacher felt connected across colonial borders. Questioning religious authority in the 1740s made questioning political authority far easier twenty years later."
@@ -7296,9 +7296,9 @@ export default {
           "title": "The Enlightenment Reaches America",
           "theme_heading": "ACT 1 • REASON OVER BLIND FAITH",
           "act_title": "The Enlightenment Reaches America",
-          "image": "/images/british_america/plate_treaty_paris_1763_map.jpg",
-          "image_alt": "Historical artwork depicting Benjamin Franklin working a wooden colonial printing press",
-          "caption": "While the Great Awakening fired emotion, the Enlightenment championed science, reason, and questioning rulers.",
+          "image": "/images/british_america/plate_john_locke_enlightenment.jpg",
+          "image_alt": "Godfrey Kneller 1697 portrait of English Enlightenment philosopher John Locke",
+          "caption": "John Locke’s Enlightenment arguments on reason, natural rights, and government by consent travelled swiftly across Atlantic print networks into colonial debates.",
           "paragraphs": [
             "Alongside religious revivals, a cooler intellectual movement crossed the Atlantic from Europe: **the Enlightenment**. Thinkers such as John Locke and Isaac Newton argued that the universe obeyed natural laws discovered through observation, experiment, and human reason rather than blind superstition or royal decree.",
             "Educated colonists loved Locke’s bold political claim that governments held power only to protect people’s natural rights—life, liberty, and property. If a king or Parliament broke that contract, citizens had a right to resist. Those ideas quietly trained a new generation of colonial lawyers, printers, and planters."
@@ -8413,9 +8413,9 @@ export default {
           "title": "King George’s War & Louisbourg (1744–48)",
           "theme_heading": "ACT 1 • COLONIAL VICTORY, BRITISH BETRAYAL",
           "act_title": "King George’s War & Louisbourg (1744–48)",
-          "image": "/images/british_america/plate_treaty_paris_1763_map.jpg",
-          "image_alt": "Historical painting of colonial New England forces hauling cannon during the 1745 Siege of Louisbourg",
-          "caption": "New England militiamen captured France’s mighty fortress of Louisbourg in 1745—only for London to return it in 1748.",
+          "image": "/images/british_america/plate_louisbourg_siege_1745.jpg",
+          "image_alt": "1745 engraved plan of the town and harbour of Louisbourg captured by New Englanders and the Royal Navy",
+          "caption": "A contemporary 1745 plan of Louisbourg’s fortifications—captured by New England militiamen, then controversially handed back to France in 1748.",
           "paragraphs": [
             "From 1744 to 1748, Britain and France clashed across North America during **King George’s War**, part of a wider European struggle. Frontier towns in New England suffered fierce raids by French troops and Wabanaki allies. In response, colonial volunteer forces sailed north and stunned Europe by capturing France’s massive stone fortress of **Louisbourg** in June 1745.",
             "Colonists celebrated wildly—yet joy turned sour in 1748. In the peace Treaty of Aix-la-Chapelle, Britain handed Louisbourg straight back to France in exchange for trading forts in India. New Englanders felt deeply betrayed, realising London valued global empire deals over colonial sacrifices."
@@ -8444,9 +8444,9 @@ export default {
           "title": "Washington & Fort Necessity (1754)",
           "theme_heading": "ACT 3 • SPARK OF A WORLD WAR",
           "act_title": "Washington & Fort Necessity (1754)",
-          "image": "/images/british_america/plate_braddock_defeat.jpg",
-          "image_alt": "Historical route map of General Braddock’s disastrous 1755 march from Alexandria toward Fort Duquesne",
-          "caption": "The clash in the Ohio Valley between Virginia militia and French troops sparked the global Seven Years’ War.",
+          "image": "/images/british_america/plate_fort_necessity_1754.jpg",
+          "image_alt": "Reconstructed timber palisade of Fort Necessity in the Great Meadows of Pennsylvania",
+          "caption": "George Washington’s hasty wooden stockade at Fort Necessity (1754) stood exposed inside low meadowland, forcing his surrender in the opening clash of war.",
           "paragraphs": [
             "In 1754, Virginia’s governor sent twenty-two-year-old militia officer **George Washington** west to warn France away from the Ohio Valley. Washington’s patrol ambushed a French diplomatic scouting party, killing its commander, before hastily throwing up a flimsy log ring named Fort Necessity in a flooded meadow.",
             "Outnumbered French and Indigenous fighters forced Washington to surrender on 4 July 1754. Ironically, Britain’s first spark of the **French and Indian War (1754–63)** began inside an American forest—and quickly widened into Europe’s massive Seven Years’ War."
@@ -8459,9 +8459,9 @@ export default {
           "title": "Braddock’s Disaster (1755)",
           "theme_heading": "ACT 4 • REDCOATS IN THE WOODS",
           "act_title": "Braddock’s Disaster (1755)",
-          "image": "/images/british_america/plate_proclamation_1763.jpg",
-          "image_alt": "Detailed route diagram tracing Braddock’s march ending in ambush near Fort Duquesne in July 1755",
-          "caption": "British General Braddock refused Indigenous allies and marched in European formation straight into ambush.",
+          "image": "/images/british_america/plate_braddock_defeat.jpg",
+          "image_alt": "Historical depiction of General Braddock’s 1755 ambush and defeat near the Monongahela River",
+          "caption": "General Braddock’s redcoats marched in European column straight into forest ambush near Fort Duquesne in July 1755, shattering British military prestige.",
           "paragraphs": [
             "Alarmed by Washington’s defeat, London dispatched **General Edward Braddock** and regular British redcoats to seize Fort Duquesne in 1755. Arrogantly dismissing colonial advice and insulting potential Indigenous allies, Braddock insisted on cutting a wide road and marching straight ahead in tight European columns.",
             "Near the Monongahela River, French troops and Indigenous warriors attacked from dense trees along both flanks. Redcoats panicked, firing blindly into smoke and hitting comrades. Over 900 British soldiers were killed or wounded—including Braddock himself—while young George Washington survived with four bullet holes in his coat, shocking colonial faith in British generals."
@@ -8474,9 +8474,9 @@ export default {
           "title": "Early Defeats & Fort William Henry (1757)",
           "theme_heading": "ACT 5 • BRITAIN ON THE BRINK",
           "act_title": "Early Defeats & Fort William Henry (1757)",
-          "image": "/images/british_america/plate_join_or_die.jpg",
-          "image_alt": "Franklin’s 1754 warning cartoon illustrating why disunited colonies struggled against French raids",
-          "caption": "By 1757, colonial division and weak British leadership left the frontier exposed from Maine to Virginia.",
+          "image": "/images/british_america/plate_fort_william_henry_1757.jpg",
+          "image_alt": "Captain John Montresor 1757 manuscript map of the siege of Fort William Henry at Lake George",
+          "caption": "John Montresor’s 1757 siege map records French batteries closing around Fort William Henry—marking Britain’s darkest frontier year before William Pitt stepped in.",
           "paragraphs": [
             "Between 1755 and 1757, the French and Indian War went disastrously for Britain. Colonial assemblies argued bitterly over paying for troops, leaving frontier towns terrified of sudden raids. British generals lost key forts across New York, culminating in the surrender of **Fort William Henry** in August 1757.",
             "After the surrender, France’s Indigenous allies—angered by broken promises of plunder—attacked retreating British prisoners, causing over a hundred deaths and fuelling savage colonial propaganda. By late 1757, Britain looked dangerously close to losing North America unless bold new leadership arrived from London."
@@ -9576,9 +9576,9 @@ export default {
           "title": "Wolfe & the Capture of Quebec (1759)",
           "theme_heading": "ACT 3 • PLAINS OF ABRAHAM",
           "act_title": "Wolfe & the Capture of Quebec (1759)",
-          "image": "/images/british_america/plate_treaty_paris_1763_map.jpg",
-          "image_alt": "Benjamin West’s 1770 painting The Death of General Wolfe depicting the Battle of the Plains of Abraham outside Quebec",
-          "caption": "Benjamin West’s iconic painting dramatises General Wolfe’s fatal moment as Quebec fell in September 1759.",
+          "image": "/images/british_america/plate_quebec_taking_1759.jpg",
+          "image_alt": "Hervey Smyth 1759 engraving A View of the Taking of Quebec showing landing boats below the steep cliffs",
+          "caption": "Hervey Smyth’s 1759 engraving shows Wolfe’s troops ferrying beneath the steep river cliffs before climbing onto the Plains of Abraham.",
           "paragraphs": [
             "France’s final stronghold was high-walled **Quebec**, perched above sheer cliffs along the St. Lawrence River. In June 1759, bold thirty-two-year-old Major-General **James Wolfe** arrived with 8,500 British troops aboard a massive Royal Navy fleet. After months of failed assaults, Wolfe gambled everything on a daring night landing.",
             "Before dawn on 13 September 1759, redcoats climbed a steep hidden footpath to form battle lines on the **Plains of Abraham** right outside the city walls. Caught off guard, French commander Montcalm rushed out without waiting for reinforcements. In fifteen ferocious minutes of volley fire, Britain broke the French army. Both Wolfe and Montcalm died—and Quebec surrendered five days later."
@@ -9591,9 +9591,9 @@ export default {
           "title": "Fall of Montreal & Treaty of Paris (1763)",
           "theme_heading": "ACT 4 • FRANCE LEAVES NORTH AMERICA",
           "act_title": "Fall of Montreal & Treaty of Paris (1763)",
-          "image": "/images/british_america/plate_proclamation_1763.jpg",
-          "image_alt": "Eighteenth-century map of British dominions in North America following the 1763 Treaty of Paris",
-          "caption": "The Treaty of Paris redrew the entire map of North America, removing France as a mainland rival.",
+          "image": "/images/british_america/plate_treaty_paris_1763_map.jpg",
+          "image_alt": "Period map illustrating the territorial boundaries of North America after the 1763 Treaty of Paris",
+          "caption": "The Treaty of Paris (February 1763) redrew North America’s map, ending French rule in Canada and leaving Britain with huge new territories east of the Mississippi.",
           "paragraphs": [
             "With Quebec gone and the Royal Navy sealing off French reinforcements, Britain converged three armies on **Montreal**, forcing New France’s final surrender in September 1760. Fighting dragged on elsewhere across the Caribbean, India, and Europe until the **Treaty of Paris (1763)** finally ended the global Seven Years’ War.",
             "Britain gained all of Canada and French land east of the Mississippi River, plus Florida from Spain. Overnight, the thirteen colonies doubled their safe western horizon—yet France’s departure removed the very enemy that had kept colonists leaning on British redcoats for protection."
@@ -10667,9 +10667,9 @@ export default {
           "title": "General Amherst & Neolin’s Prophecy",
           "theme_heading": "ACT 1 • DISRESPECT ON THE FRONTIER",
           "act_title": "General Amherst & Neolin’s Prophecy",
-          "image": "/images/british_america/plate_treaty_paris_1763_map.jpg",
-          "image_alt": "Historical map illustrating Indigenous forts captured and besieged across the Great Lakes during Pontiac’s War (1763)",
-          "caption": "When General Amherst abruptly halted French diplomatic gifts, outrage spread fast across Great Lakes nations.",
+          "image": "/images/british_america/plate_amherst_portrait_1765.jpg",
+          "image_alt": "Sir Joshua Reynolds portrait of British General Jeffery Amherst in red coat holding orders dated 1759",
+          "caption": "General Jeffery Amherst halted traditional diplomatic gifts and restricted powder trade after 1760—sparking fury that fused with Neolin’s prophecy.",
           "paragraphs": [
             "The ink on the 1763 Treaty of Paris was barely dry when British policy ignited a massive frontier war. To save money, commander-in-chief **General Jeffery Amherst** ended traditional gifts of cloth, rum, and gunpowder to Great Lakes nations. He treated proud allies as defeated subjects just as settlers poured west.",
             "Without gunpowder, hunters could not feed their families through winter. Across the region, a Lenape (Delaware) spiritual prophet named **Neolin** urged Indigenous peoples to reject European goods, end alcohol, and drive British redcoats out together. His call gave military anger a unifying spiritual purpose."
@@ -11829,9 +11829,9 @@ export default {
           "title": "George Grenville’s Sugar Act (1764)",
           "theme_heading": "ACT 3 • REVENUE, NOT JUST TRADE",
           "act_title": "George Grenville’s Sugar Act (1764)",
-          "image": "/images/british_america/plate_treaty_paris_1763_map.jpg",
-          "image_alt": "1763–72 map of British dominions in North America showing the expanded empire Grenville sought to tax and govern",
-          "caption": "Unlike older trade rules, the 1764 Sugar Act boldly declared its goal was raising revenue directly across British America.",
+          "image": "/images/british_america/plate_sugar_plantation_west_indies.jpg",
+          "image_alt": "William Clark 1823 colour plate of enslaved workers harvesting and grinding sugarcane at a stone windmill in Antigua",
+          "caption": "West Indian sugar estates drove Britain’s Sugar Act (1764) duties—replacing loose enforcement with strict 3d revenue taxes across colonial ports.",
           "paragraphs": [
             "In April 1764, Parliament passed the **Sugar Act (1764)**. Cleverly, Grenville actually *cut* the old 1733 Molasses Act duty in half—from sixpence per gallon down to threepence—hoping merchants would pay honestly instead of smuggling. Yet it also taxed foreign sugar, wine, coffee, and silk for the first time.",
             "More explosively, the Act declared its real aim: raising revenue directly in America. Paired with the 1764 Currency Act, which drained scarce paper money, it struck colonial trade during a sharp postwar slump."
@@ -14063,9 +14063,9 @@ export default {
           "title": "The Tea Act & Boston Tea Party (1773)",
           "theme_heading": "ACT 1 • 342 CHESTS IN THE HARBOUR",
           "act_title": "The Tea Act & Boston Tea Party (1773)",
-          "image": "/images/british_america/plate_treaty_paris_1763_map.jpg",
-          "image_alt": "1846 lithograph depicting the Boston Tea Party of December 1773 with chests thrown into Boston Harbour",
-          "caption": "Angered by Britain’s tea monopoly, Boston protesters dumped 342 chests of East India tea into the sea.",
+          "image": "/images/british_america/plate_boston_tea_party_cooper.jpg",
+          "image_alt": "W. D. Cooper 1789 hand-coloured engraving showing Boston protesters throwing tea chests from merchant ships",
+          "caption": "W. D. Cooper’s 1789 engraving depicts Boston protesters tipping 342 East India tea chests overboard—triggering Parliament’s harsh Intolerable Acts.",
           "paragraphs": [
             "After three calmer years, Prime Minister Lord North triggered a fresh crisis with the Tea Act of May 1773. To rescue the East India Company, Parliament let it ship tea straight to America below smuggled prices. Crucially, London kept the threepence tea tax to prove its right to tax colonists.",
             "Patriots rejected cheap tea instantly as a trick to accept Parliamentary taxation. On the cold night of 16 December 1773, dozens of Sons of Liberty loosely disguised themselves and boarded three ships in **the Boston Tea Party (1773)**. In three quiet hours, they smashed and dumped 342 chests worth roughly £10,000 into the tide."
@@ -15228,9 +15228,9 @@ export default {
           "title": "The Turning Point at Saratoga (October 1777)",
           "theme_heading": "ACT 4 • BRITISH PLAN COLLAPSES",
           "act_title": "The Turning Point at Saratoga (October 1777)",
-          "image": "/images/british_america/plate_treaty_paris_1763_map.jpg",
-          "image_alt": "Engraving after John Trumbull showing British General John Burgoyne surrendering at Saratoga in October 1777",
-          "caption": "General Burgoyne’s surrender at Saratoga proved America could defeat an entire British army in the field.",
+          "image": "/images/british_america/plate_saratoga_battle_plan_1777.jpg",
+          "image_alt": "1777 military survey plan showing General Burgoyne’s fortified position at Saratoga beside the Hudson River",
+          "caption": "A contemporary 1777 survey shows Burgoyne’s army pinned beside the Hudson at Saratoga—where American victory turned a rebellion into a global war.",
           "paragraphs": [
             "In autumn 1777, Britain attempted a bold pincer plan to split New England off along the Hudson River. General John Burgoyne marched south from Canada expecting General William Howe to push north from New York. Instead, Howe sailed south on his own to capture Philadelphia—leaving Burgoyne stranded deep in American forests short of food.",
             "Surrounded by swelling American militia and regulars under Gates and Arnold, Burgoyne surrendered nearly 6,000 British soldiers at **Saratoga (1777)** on 17 October. Saratoga proved key American victories could capture a full royal army."
@@ -15244,8 +15244,8 @@ export default {
           "theme_heading": "ACT 5 • A LOCAL REVOLT GOES GLOBAL",
           "act_title": "French & Spanish Involvement (1778–79)",
           "image": "/images/british_america/maps/ba_map_07_war_of_independence_1776_81.svg",
-          "image_alt": "Map tracing Burgoyne’s 1777 Saratoga campaign, Valley Forge, Washington’s march south, and De Grasse’s French fleet",
-          "caption": "Saratoga unlocked French alliance in 1778 and Spanish entry in 1779, stretching Britain across the globe.",
+          "image_alt": "Map of the War of Independence showing Saratoga (1777), French naval intervention, and Yorktown (1781)",
+          "caption": "Victory at Saratoga unlocked French (1778) and Spanish (1779) entry into the War of Independence, stretching British forces worldwide.",
           "paragraphs": [
             "Saratoga unlocked the decisive prize Benjamin Franklin had chased in Paris: foreign allies eager to avenge Britain’s 1763 triumph. In February 1778, **France** formally allied with the United States, sending troops under Rochambeau, young volunteer Lafayette, warships, gunpowder, and massive loans.",
             "In 1779, Spanish involvement expanded the war as Spain attacked British forts along the Gulf Coast and besieged Gibraltar. Later the Dutch Republic joined too. Overnight, Britain’s quiet colonial rebellion exploded into a global naval war stretching from India to Jamaica—forcing London to fight everywhere at once."
@@ -16322,9 +16322,9 @@ export default {
           "title": "The Southern War & Brutal Frontier",
           "theme_heading": "ACT 2 • ATTRITION & LOYALIST ILLUSION",
           "act_title": "The Southern War & Brutal Frontier",
-          "image": "/images/british_america/plate_valley_forge_1777.jpg",
-          "image_alt": "Historical painting reflecting harsh woodland winter fighting and dispersed colonial campaigning",
-          "caption": "Britain’s Southern Strategy counted on thousands of Loyalists who proved far weaker inland than London hoped.",
+          "image": "/images/british_america/plate_southern_war_charleston_1780.jpg",
+          "image_alt": "1780 French plan of the Siege of Charleston showing British encirclement lines in the Southern War",
+          "caption": "Britain captured Charleston in May 1780, yet the Southern War bogged down inland where Loyalist support proved weaker than London predicted.",
           "paragraphs": [
             "After France entered in 1778, Britain launched its Southern Strategy to rally **Loyalists** in Georgia and the Carolinas. Initially redcoats captured Savannah and Charleston (1780), yet General **Charles Cornwallis** discovered Loyalists were badly outnumbered by fierce backcountry Patriot guerrillas who ambushed supply wagons relentlessly.",
             "Along the western frontier, British-allied Indigenous nations fought hard to defend their homelands from encroaching American settlements. Brutal scorched-earth raids ravaged both sides. Exhausted and bleeding supplies, Cornwallis marched north into Virginia in 1781—unknowingly stepping straight onto a coastal peninsula trap."
@@ -16337,9 +16337,9 @@ export default {
           "title": "The Siege of Yorktown (October 1781)",
           "theme_heading": "ACT 3 • SEALED BY LAND AND SEA",
           "act_title": "The Siege of Yorktown (October 1781)",
-          "image": "/images/british_america/plate_treaty_paris_1763_map.jpg",
-          "image_alt": "John Trumbull’s painting Surrender of Lord Cornwallis at Yorktown in October 1781",
-          "caption": "At Yorktown in October 1781, Washington’s troops and a French fleet trapped Cornwallis completely.",
+          "image": "/images/british_america/plate_yorktown_siege_plan_1781.jpg",
+          "image_alt": "Major Sebastian Bauman 1781 Rochambeau Collection plan of the Siege of Yorktown showing allied trenches and French ships",
+          "caption": "Sebastian Bauman’s 1781 survey maps the Franco-American siege trenches and French naval blockade that trapped Cornwallis’s army at Yorktown.",
           "paragraphs": [
             "Cornwallis fortified **Yorktown** on the Chesapeake peninsula expecting Royal Navy ships to resupply or rescue his 8,000 men. That autumn, allied coordination clicked brilliantly. French Admiral de Grasse defeated Britain’s fleet off the Chesapeake capes, sealing the sea exit while **Washington** and French General Rochambeau marched rapidly south with 17,000 allied soldiers.",
             "Surrounded by heavy French siege cannons and running out of food and powder, Cornwallis had no escape. On 19 October 1781, British bands played “The World Turned Upside Down” as 8,000 redcoats laid down arms. Fighting nearly ceased immediately—Britain had lost its will to pay for America."
@@ -17491,9 +17491,9 @@ export default {
           "title": "Persecution & Flight of the Loyalists",
           "theme_heading": "ACT 4 • EXILES OF THE REVOLUTION",
           "act_title": "Persecution & Flight of the Loyalists",
-          "image": "/images/british_america/plate_treaty_paris_1763_map.jpg",
-          "image_alt": "Eighteenth-century view of Halifax Harbour in Nova Scotia where thousands of Loyalist ships arrived after 1783",
-          "caption": "Roughly 60,000 to 80,000 Loyalists left the new United States rather than face confiscation and hostility.",
+          "image": "/images/british_america/plate_loyalist_persecution_1774.jpg",
+          "image_alt": "Philip Dawe 1774 mezzotint showing crowds tarring and feathering a British excise officer beneath the Liberty Tree",
+          "caption": "British prints like Philip Dawe’s 1774 tarring-and-feathering scene captured the fierce intimidation driving 60,000–80,000 Loyalists into exile.",
           "paragraphs": [
             "Around one in five white colonists stayed **Loyalists** during the war—merchants, farmers, Anglican clergy, and ordinary labourers who stayed true to the Crown. Patriots seized Loyalist homes, stripped voting rights, banned them from courts, and occasionally tarred and feathered outspoken neighbours.",
             "Despite Britain’s 1783 Paris pledge encouraging fair treatment, angry states ignored refunds for lost farms. Fearing revenge across the United States, **60,000 to 80,000 Loyalists** sailed from New York, Charleston, and Savannah into exile. Most headed to Britain, the Caribbean, or north into Canada."

@@ -57,7 +57,8 @@ const KT_METADATA = {
     runningFooterRight: 'Edexcel GCSE Option P2 (1HI0/P2)',
     cover: {
       imgRel: '/images/british_america/plate_georgia_savannah_1734.jpg', mime: 'image/jpeg', cmeHeroHeightMm: 60,
-      alt: 'Peter Gordon 1734 View of Savannah, Georgia', photographer: 'Peter Gordon (1734)', date: '1734',
+      alt: 'Peter Gordon 1734 View of Savannah, Georgia', photographer: 'Peter Gordon', date: '1734',
+      detailsHeading: '3 Details to Spot in This Source:',
       repository: 'Wikimedia Commons (PD)', title: 'Savannah, Georgia (1734)',
       caption: 'Planned streets on Britain’s southern frontier beside Spanish Florida and enslaved Carolina rice plantations.',
       clues: ['Cleared forest plots pushing onto Indigenous lands', 'Southern border buffer with Spain in Florida', 'Economic tensions around Georgia’s 1735 slavery ban'],
@@ -108,7 +109,7 @@ const KT_METADATA = {
       title: 'Key Topic 1 Closed-Book Mini-Mock: British Settlement (1713–41)',
       q1a: { stem: 'Explain one consequence of expansion and immigration for the pattern of settlement in 1713–41. [4 marks]' },
       q1b: { stem: 'Explain one consequence of the Stono Rebellion (1739) for the treatment of enslaved people. [4 marks]' },
-      extended: { questionNum: '2', tariff: 'Question 2 • Analytical Narrative Account', type: 'narrative_8', stem: 'Write a narrative account analysing slave revolts and colonial fear in the years 1738–41. [8 marks]', stimulus: ['the Stono Rebellion (1739)', 'the New York Conspiracy (1741)'] },
+      extended: { questionNum: '2', tariff: 'Question 2 • Analytical Narrative Account', type: 'narrative_8', stem: 'Write a narrative account analysing the key events of the Stono Rebellion (1739). [8 marks]', stimulus: ['Fort Mose in Spanish Florida (1738)', 'the Negro Act (1740)'] },
     },
   },
   KT2: {
@@ -120,7 +121,8 @@ const KT_METADATA = {
     runningFooterRight: 'Edexcel GCSE Option P2 (1HI0/P2)',
     cover: {
       imgRel: '/images/british_america/l09_banner_quebec_1759.jpg', mime: 'image/jpeg', cmeHeroHeightMm: 60,
-      alt: 'Benjamin West The Death of General Wolfe at Quebec 1759', photographer: 'Benjamin West (1770)', date: '1759 / 1770',
+      alt: 'Benjamin West The Death of General Wolfe at Quebec 1759', photographer: 'Benjamin West', date: '1759 / 1770',
+      detailsHeading: '3 Details to Spot in This Source:',
       repository: 'Wikimedia Commons (PD)', title: 'Capture of Quebec (1759)',
       caption: 'Britain’s victory over France reshaped North America—and immediately unleashed debt, Pontiac’s War, and tax clashes.',
       clues: ['Wolfe’s victory sealing New France’s collapse', 'Britain’s £130m debt driving postwar policy changes', 'End of the French threat shifting colonial confidence'],
@@ -183,7 +185,8 @@ const KT_METADATA = {
     runningFooterRight: 'Edexcel GCSE Option P2 (1HI0/P2)',
     cover: {
       imgRel: '/images/british_america/l15_banner_yorktown_1781.jpg', mime: 'image/jpeg', cmeHeroHeightMm: 60,
-      alt: 'John Trumbull Surrender of Lord Cornwallis at Yorktown 1781', photographer: 'John Trumbull (1820)', date: '1781 / 1820',
+      alt: 'John Trumbull Surrender of Lord Cornwallis at Yorktown 1781', photographer: 'John Trumbull', date: '1781 / 1820',
+      detailsHeading: '3 Details to Spot in This Source:',
       repository: 'Wikimedia Commons (PD)', title: 'Surrender at Yorktown (1781)',
       caption: 'Combined Franco-American forces trapped 8,000 redcoats on the Chesapeake peninsula, ending Britain’s war effort.',
       clues: ['French naval control cutting off Royal Navy rescue', 'American and French allies forcing Cornwallis’s surrender', 'Uneven peace outcomes for enslaved, Indigenous & Loyalist groups'],

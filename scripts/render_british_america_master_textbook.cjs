@@ -182,7 +182,7 @@ function loadSpec() {
 }
 
 function buildQuizCards(lessons, isUnified) {
-  const perLesson = isUnified ? 3 : 4;
+  const perLesson = isUnified ? 3 : 5;
   const cards = [];
   for (let i = 0; i < lessons.length; i += 2) {
     const lA = lessons[i], lB = lessons[i + 1];
@@ -199,7 +199,7 @@ function buildQuizCards(lessons, isUnified) {
       cards.push({
         title: `${lA.prefix} Retrieval`,
         sub: lA.title.replace(/^KT \d+\.\d+:\s*/, '').replace(/\s*\([^)]*\)\s*$/, '').trim(),
-        qs: (lA.quiz || []).slice(0, Math.min(8, perLesson * 2)).map((q) => String(q.question || q.q || '').trim()),
+        qs: (lA.quiz || []).slice(0, Math.min(10, perLesson * 2)).map((q) => String(q.question || q.q || '').trim()),
       });
     }
   }
@@ -229,28 +229,41 @@ function baseCss() {
     .nar-p { font-size: 11.4pt; line-height: 1.56; text-align: left; margin-bottom: 2.4mm; color: #1e293b; }
     .cov-top { background: var(--accent-dark); color: #fff; padding: 4mm 12mm; font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 800; letter-spacing: 0.8px; display: flex; justify-content: space-between; border-bottom: 3px solid var(--gold); }
     .cov-body { flex: 1; padding: 5.5mm 12mm 4.5mm; display: flex; flex-direction: column; min-height: 0; }
-    .cov-hero { background: #0f172a; padding: 2.5mm; border-radius: 4px; text-align: center; margin: 2.5mm 0 1.5mm; }
-    .cov-hero img { width: 100%; height: 60mm; object-fit: contain; display: block; margin: 0 auto; }
-    .cov-hero.is-unified img { height: 54mm; }
-    .cov-cap { font-size: 7.8pt; font-style: italic; color: #475569; text-align: center; margin-bottom: 2.6mm; }
-    .cov-syn-body { background: var(--accent-tint); border: 1px solid #bae6fd; border-left: 4px solid var(--accent); padding: 2.6mm 4mm; margin-bottom: 2.6mm; }
-    .cov-syn-body p { font-size: 8.8pt; line-height: 1.38; margin-bottom: 1.4mm; }
-    .cov-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.8mm 2.2mm; flex: 1; align-content: start; }
-    .cov-card { border: 0.8px solid #cbd5e1; border-left: 3px solid var(--accent); border-radius: 3px; padding: 1.6mm 2.5mm; background: #fff; }
-    .cov-card-t { font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 800; color: var(--accent-dark); display: flex; justify-content: space-between; line-height: 1.18; }
-    .cov-card-q { font-size: 7.6pt; color: #334155; line-height: 1.18; margin-top: 0.6mm; }
-    .cov-foot { background: #f1f5f9; border-top: 1.5px solid var(--accent-dark); padding: 2.4mm 12mm; font-family: 'Inter', sans-serif; font-size: 7.6pt; font-weight: 700; color: #334155; display: flex; justify-content: space-between; }
+    .cov-hero { background: #0f172a; padding: 2.6mm; border-radius: 5px; text-align: center; margin: 3mm 0 1.8mm; }
+    .cov-hero img { width: 100%; height: 78mm; object-fit: contain; display: block; margin: 0 auto; }
+    .cov-hero.is-unified img { height: 70mm; }
+    .cov-cap { font-size: 8.2pt; font-style: italic; color: #475569; text-align: center; margin-bottom: 3.2mm; }
+    .cov-syn-body { background: var(--accent-tint); border: 1px solid #bae6fd; border-left: 4px solid var(--accent); padding: 3.2mm 4.4mm; margin-bottom: 3.2mm; border-radius: 3px; }
+    .cov-syn-body p { font-size: 9.2pt; line-height: 1.44; margin-bottom: 1.6mm; }
+    .cov-syn-body p:last-child { margin-bottom: 0; }
+    .cov-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2.2mm 2.8mm; align-content: start; }
+    .cov-card { border: 0.9px solid #cbd5e1; border-left: 3.5px solid var(--accent); border-radius: 3px; padding: 2.2mm 3mm; background: #fff; }
+    .cov-card-t { font-family: 'Inter', sans-serif; font-size: 8.2pt; font-weight: 800; color: var(--accent-dark); display: flex; justify-content: space-between; line-height: 1.22; }
+    .cov-card-q { font-size: 8.0pt; color: #334155; line-height: 1.28; margin-top: 1.0mm; }
+    .cov-strip { margin-top: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-top: 3px solid var(--accent-dark); border-radius: 4px; padding: 2.8mm 3.6mm; }
+    .cov-strip-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3mm; }
+    .cov-strip-grid.is-kt { grid-template-columns: repeat(4, 1fr); gap: 2.2mm; }
+    .cov-strip-box { border-right: 0.7px solid #cbd5e1; padding-right: 2.6mm; font-family: 'Inter', sans-serif; font-size: 7.7pt; line-height: 1.32; color: #334155; }
+    .cov-strip-box:last-child { border-right: none; padding-right: 0; }
+    .cov-strip-box strong { display: block; color: var(--accent-dark); font-size: 7.9pt; margin-bottom: 0.6mm; }
+    .cov-foot { background: #f1f5f9; border-top: 1.5px solid var(--accent-dark); padding: 2.6mm 12mm; font-family: 'Inter', sans-serif; font-size: 7.7pt; font-weight: 700; color: #334155; display: flex; justify-content: space-between; }
     .spine-item { display: flex; gap: 3mm; align-items: flex-start; padding: 1.2mm 0; border-bottom: 0.5px dotted #cbd5e1; }
     .spine-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--accent); margin-top: 4px; flex-shrink: 0; }
     .spine-date { font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; color: var(--accent-dark); width: 22mm; flex-shrink: 0; }
     .spec-kt { margin-bottom: 3mm; border: 0.8px solid #cbd5e1; border-radius: 4px; overflow: hidden; }
     .spec-kt-h { background: var(--accent-dark); color: #fff; font-family: 'Inter', sans-serif; font-size: 8pt; font-weight: 800; padding: 1.6mm 3mm; }
     .spec-kt-b { padding: 1.8mm 3mm; font-size: 7.6pt; line-height: 1.32; }
-    .quiz-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2mm 2.4mm; flex: 1; align-content: start; min-height: 0; }
-    .quiz-card { border: 0.8px solid #94a3b8; border-radius: 3px; padding: 1.8mm 2.4mm; background: #f8fafc; }
-    .quiz-card h4 { font-family: 'Inter', sans-serif; font-size: 7.6pt; font-weight: 800; color: var(--accent-dark); border-bottom: 0.8px solid #cbd5e1; padding-bottom: 0.7mm; margin-bottom: 1mm; }
-    .quiz-card ol { margin-left: 4mm; font-size: 7.5pt; line-height: 1.22; }
-    .quiz-card li { margin-bottom: 0.65mm; }
+    .quiz-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.9mm 2.6mm; align-content: start; min-height: 0; }
+    .quiz-card { border: 0.9px solid #94a3b8; border-top: 2.5px solid var(--accent-dark); border-radius: 3px; padding: 1.8mm 2.5mm; background: #f8fafc; }
+    .quiz-card h4 { font-family: 'Inter', sans-serif; font-size: 7.9pt; font-weight: 800; color: var(--accent-dark); border-bottom: 0.8px solid #cbd5e1; padding-bottom: 0.7mm; margin-bottom: 1.0mm; }
+    .quiz-card ol { margin-left: 4.2mm; font-size: 7.6pt; line-height: 1.24; }
+    .quiz-card li { margin-bottom: 0.58mm; }
+    .quiz-grid.is-kt { gap: 2.6mm 3mm; }
+    .quiz-grid.is-kt .quiz-card { padding: 2.3mm 2.9mm; }
+    .quiz-grid.is-kt .quiz-card h4 { font-size: 8.1pt; padding-bottom: 0.9mm; margin-bottom: 1.3mm; }
+    .quiz-grid.is-kt .quiz-card ol { font-size: 8.3pt; line-height: 1.36; }
+    .quiz-grid.is-kt .quiz-card li { margin-bottom: 1.2mm; }
+    .quiz-protocol { margin-top: auto; background: var(--accent-tint); border: 1px solid #bae6fd; border-left: 4px solid var(--accent-dark); border-radius: 4px; padding: 2.4mm 3.8mm; font-family: 'Inter', sans-serif; font-size: 7.7pt; line-height: 1.34; color: #1e293b; }
     .ref-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2.5mm; margin-bottom: 4mm; }
     .ref-card { border: 0.8px solid #cbd5e1; border-left: 3.5px solid var(--accent); padding: 2.5mm 3mm; border-radius: 3px; }
     .note-line { border-bottom: 0.6px solid #94a3b8; height: 8.5mm; }
@@ -349,47 +362,109 @@ function renderQuizBackCover(lessons, pNum, totalPages, bookLabel, heading) {
   const isUnified = lessons.length > 8;
   const rawCards = buildQuizCards(lessons, isUnified);
   const cards = rawCards.map((c) => `<div class="quiz-card"><h4>${esc(c.title)} <span style="font-weight:500; color:#475569;">• ${esc(c.sub)}</span></h4><ol>${c.qs.map((q) => `<li>${esc(q)}</li>`).join('')}</ol></div>`).join('');
-  const balanceCard = rawCards.length % 2 === 1
-    ? `<div class="quiz-card" style="background:var(--accent-tint); border-top:2.5px solid var(--accent-dark); display:flex; flex-direction:column; justify-content:flex-start; gap:2mm;">
-        <h4>How to Revise With This Quiz • 8 Anchor Dates</h4>
-        <p style="font-family:'Lora',Georgia,serif; font-size:7.6pt; line-height:1.35; color:#1e293b;"><strong>1.</strong> Cover the spreads and quiz a partner on one card for 3 minutes.<br/><strong>2.</strong> Circle any missed question and re-read its exact spread in this booklet.<br/><strong>3.</strong> Retest 48 hours later to lock dates, names, and causes into memory.</p>
-        <div style="border-top:0.8px solid #bae6fd; padding-top:1.5mm; font-family:'Inter',sans-serif; font-size:7.6pt; line-height:1.42; color:var(--accent-dark);">
-          <strong>1713</strong> Treaty of Utrecht &bull; <strong>1718</strong> Blackbeard Raid<br/>
-          <strong>1739</strong> Stono Rebellion &bull; <strong>1740</strong> Negro Act<br/>
-          <strong>1759</strong> Plains of Abraham &bull; <strong>1763</strong> Proclamation Act<br/>
-          <strong>1776</strong> Independence &bull; <strong>1781</strong> Yorktown
+  const ktNumBack = isUnified ? null : (lessons[0]?.prefix?.match(/KT\s*(\d)/)?.[1] || '1');
+  const ktMetaBack = ktNumBack ? KT_META[ktNumBack] : null;
+  const balanceCard = rawCards.length % 2 === 1 && ktMetaBack
+    ? `<div class="quiz-card" style="background:var(--accent-tint); border-top:2.5px solid var(--accent-dark); display:flex; flex-direction:column; justify-content:flex-start; gap:2.4mm;">
+        <div>
+          <h4>How to Revise With This Quiz</h4>
+          <p style="font-family:'Lora',Georgia,serif; font-size:8.0pt; line-height:1.36; color:#1e293b;"><strong>1.</strong> Close your workbook and quiz a partner on one card for 3 minutes.<br/><strong>2.</strong> Circle every missed question and re-read its exact spread inside this booklet.<br/><strong>3.</strong> Retest 48 hours later to lock names, dates, and causes into long-term memory.</p>
         </div>
-        <p style="border-top:0.8px dashed #cbd5e1; padding-top:1.4mm; font-family:'Lora',Georgia,serif; font-size:7.6pt; line-height:1.3; color:#334155;"><strong>Tip:</strong> Trace each event as a chain — how did one decision, revolt, or tax trigger the next?</p>
+        <div style="border-top:0.8px solid #bae6fd; padding-top:2mm;">
+          <h4 style="border-bottom:none; padding-bottom:0; margin-bottom:1.1mm; font-size:7.9pt;">${esc(`Key Topic ${ktNumBack} Anchor Dates (${ktMetaBack.dateRange})`)}</h4>
+          <div style="font-family:'Inter',sans-serif; font-size:7.7pt; line-height:1.45; color:#1e293b;">
+            ${(KT_COVER_DATES[ktNumBack] || []).map((x) => `<strong>${esc(x.d)}</strong> ${esc(x.t)} — ${esc(x.s)}`).join('<br/>')}
+          </div>
+        </div>
+        <div style="border-top:0.8px solid #bae6fd; padding-top:2mm;">
+          <h4 style="border-bottom:none; padding-bottom:0; margin-bottom:1.1mm; font-size:7.9pt;">Key Figures to Name in Answers</h4>
+          <div style="font-family:'Lora',Georgia,serif; font-size:7.8pt; line-height:1.38; color:#1e293b;">
+            ${ktMetaBack.figures.map((f) => `<strong>${esc(f.name)}</strong> (${esc(f.role)})`).join(' &bull; ')}
+          </div>
+        </div>
+        <div style="border-top:0.8px dashed #94a3b8; padding-top:1.6mm; font-family:'Inter',sans-serif; font-size:7.6pt; line-height:1.35; color:var(--accent-dark);">
+          <strong>Exam Tip:</strong> Always explain <em>consequence</em> and <em>causation</em> — link each event forward to the next turning point.
+        </div>
       </div>`
     : '';
+  const protocolBar = isUnified
+    ? `<div class="quiz-protocol">
+        <div style="display:flex; justify-content:space-between; gap:4mm; align-items:center;">
+          <div style="flex:1;"><strong style="color:var(--accent-dark); text-transform:uppercase; font-size:7.6pt; letter-spacing:0.4px;">3-Step Partner Recall Protocol</strong><br/><strong>1.</strong> Cover the spreads &bull; quiz a partner for 3 mins per card. <strong>2.</strong> Re-read missed dates &amp; causes immediately. <strong>3.</strong> Re-test 48 hours later.</div>
+          <div style="flex:1.1; border-left:1px solid #bae6fd; padding-left:4mm; font-size:7.7pt;"><strong>8 Anchor Dates:</strong> <strong>1713</strong> Utrecht &bull; <strong>1718</strong> Blackbeard &bull; <strong>1739</strong> Stono &bull; <strong>1740</strong> Negro Act &bull; <strong>1759</strong> Quebec &bull; <strong>1763</strong> Proclamation &bull; <strong>1776</strong> Independence &bull; <strong>1781</strong> Yorktown</div>
+        </div>
+      </div>`
+    : `<div class="quiz-protocol">
+        <strong style="color:var(--accent-dark); text-transform:uppercase; font-size:7.6pt; letter-spacing:0.4px;">Active Recall Routine:</strong> Work in pairs without opening your notes. Score out of ${rawCards.reduce((n, c) => n + c.qs.length, 0)} questions, re-read any weak spread in this Key Topic booklet, then complete the matching Retrieval Companion check and closed-book Mini-Mock inside your Pupil Workbook.
+      </div>`;
   return `<div class="a4-page" id="page-${pNum}"><div class="interior-pad">
     <div class="run-head"><span>${esc(bookLabel)}</span><span>Back Cover Retrieval Challenge</span></div>
-    <h2 style="font-family:'Cinzel',serif; font-size:13.5pt; color:var(--accent-dark); margin-bottom:1mm;">${esc(heading)}</h2>
-    <p style="font-family:'Inter',sans-serif; font-size:7.6pt; color:#475569; margin-bottom:2.2mm;">Partner quiz or solo recall — zero answers printed. Use your lesson spreads to verify every answer after closing your notebook.</p>
-    <div class="quiz-grid" style="overflow:hidden;">${cards}${balanceCard}</div>
-    <div class="run-foot"><span>HistoryStep • Independent Classroom Resource • Not endorsed by Pearson Education Ltd</span><span>Page ${pNum} of ${totalPages}</span></div>
+    <h2 style="font-family:'Cinzel',serif; font-size:14pt; color:var(--accent-dark); margin-bottom:1.2mm;">${esc(heading)}</h2>
+    <p style="font-family:'Inter',sans-serif; font-size:7.9pt; color:#475569; margin-bottom:2.8mm;">Partner quiz or solo recall — zero answers printed. Verify every answer inside your lesson spreads after closing your notebook.</p>
+    <div class="quiz-grid${isUnified ? '' : ' is-kt'}">${cards}${balanceCard}</div>
+    ${protocolBar}
+    <div class="run-foot" style="margin-top:2.8mm;"><span>HistoryStep • Independent Classroom Resource • Not endorsed by Pearson Education Ltd</span><span>Page ${pNum} of ${totalPages}</span></div>
   </div></div>`;
 }
 
+const KT_COVER_DATES = {
+  1: [
+    { d: '1713–41', t: 'Great Wagon Road', s: 'Population rises 360k→900k' },
+    { d: '1717–18', t: 'Piracy Crushed', s: 'Piracy Act & Blackbeard raid' },
+    { d: '1738–39', t: 'Fort Mose & Stono', s: 'Sanctuary sparks armed march' },
+    { d: '1740–41', t: 'Negro Act & NY', s: 'Slave codes & trial panic' },
+  ],
+  2: [
+    { d: '1734–45', t: 'Great Awakening', s: 'Whitefield draws 20k crowds' },
+    { d: '1754', t: 'Albany Plan', s: 'Franklin’s Join, or Die plea' },
+    { d: '1759–60', t: 'Quebec & Montreal', s: 'Wolfe breaks New France' },
+    { d: '1763–64', t: 'Pontiac & Sugar Act', s: 'Proclamation & £130m debt' },
+  ],
+  3: [
+    { d: '1765–70', t: 'Stamp & Massacre', s: 'Boycotts & King Street clash' },
+    { d: '1773–75', t: 'Tea & Lexington', s: 'Intolerable Acts unite 12' },
+    { d: '1776–77', t: 'Paine & Saratoga', s: 'Declaration wins French ally' },
+    { d: '1781–83', t: 'Yorktown & Exile', s: 'Peace leaves uneven liberty' },
+  ],
+};
+
 function buildCover(title, subtitle, dateRange, heroImg, heroCap, synParas, lessons, startIdx, totalPages, editionLabel) {
   const isUnified = lessons.length > 8;
+  const ktNum = isUnified ? null : (lessons[0]?.prefix?.match(/KT\s*(\d)/)?.[1] || '1');
   const cards = lessons.map((l, i) => {
     const pL = 4 + i * 2;
     const sub = isUnified ? '' : `<div class="cov-card-q">${esc(l.enquiry)}</div>`;
     return `<div class="cov-card"><div class="cov-card-t"><span>${esc(l.prefix)}: ${esc(l.title.replace(/^KT \d+\.\d+:\s*/, '').replace(/\s*\([^)]*\)\s*$/, ''))}</span><span style="white-space:nowrap; margin-left:4px;">pp. ${pL}–${pL + 1}</span></div>${sub}</div>`;
   }).join('');
+  const stripHtml = isUnified
+    ? `<div class="cov-strip">
+        <div style="font-family:'Inter',sans-serif; font-size:7.6pt; font-weight:800; letter-spacing:0.7px; color:var(--gold); text-transform:uppercase; margin-bottom:1.6mm;">Course Arc &amp; Key Turning Points Across Three Key Topics</div>
+        <div class="cov-strip-grid">
+          <div class="cov-strip-box"><strong>KT 1 · 1713–41 (pp. 4–13)</strong>Settlement, piracy suppression (1718), slavery, Fort Mose &amp; Stono (1739), Negro Act (1740), smuggling &amp; fur trade.</div>
+          <div class="cov-strip-box"><strong>KT 2 · 1742–64 (pp. 14–25)</strong>Great Awakening, Franklin &amp; Albany Plan (1754), Quebec (1759), Pontiac &amp; Proclamation (1763), Paxton Boys &amp; Sugar Act (1764).</div>
+          <div class="cov-strip-box"><strong>KT 3 · 1765–83 (pp. 26–35)</strong>Stamp Act (1765), Boston Massacre (1770), Tea Party (1773), Independence (1776), Saratoga (1777), Yorktown (1781) &amp; exile.</div>
+        </div>
+      </div>`
+    : `<div class="cov-strip">
+        <div style="font-family:'Inter',sans-serif; font-size:7.6pt; font-weight:800; letter-spacing:0.7px; color:var(--gold); text-transform:uppercase; margin-bottom:1.6mm;">Key Topic ${ktNum} Anchor Dates &amp; Reading Companion Guide</div>
+        <div class="cov-strip-grid is-kt">
+          ${(KT_COVER_DATES[ktNum] || KT_COVER_DATES[1]).map((x) => `<div class="cov-strip-box"><strong>${esc(x.d)} · ${esc(x.t)}</strong>${esc(x.s)}</div>`).join('')}
+        </div>
+        <div style="border-top:0.7px solid #cbd5e1; margin-top:2mm; padding-top:1.5mm; font-family:'Lora',Georgia,serif; font-size:7.9pt; color:#334155;"><strong>How to Read:</strong> Pure narrative spreads pair side-by-side with your <em>Pupil Workbook</em> — read each numbered block carefully before writing concise Cornell answers and tackling the back-cover recall quiz.</div>
+      </div>`;
   return `<div class="a4-page" id="page-1">
     <div class="cov-top"><span>HISTORYSTEP • MASTER CURRICULUM SERIES</span><span>${esc(editionLabel)}</span></div>
     <div class="cov-body">
       <div style="text-align:center;">
-        <div style="font-family:'Inter',sans-serif; font-size:7.8pt; font-weight:800; color:var(--gold); letter-spacing:1.2px; text-transform:uppercase;">${esc(dateRange)} • PEARSON EDEXCEL GCSE (9–1) 1HI0/P2</div>
-        <h1 style="font-family:'Cinzel',serif; font-size:21pt; font-weight:900; color:var(--accent-dark); line-height:1.12; margin:1.5mm 0;">${esc(title)}</h1>
-        <div style="font-size:10.5pt; font-style:italic; color:#334155;">${esc(subtitle)}</div>
+        <div style="font-family:'Inter',sans-serif; font-size:7.9pt; font-weight:800; color:var(--gold); letter-spacing:1.2px; text-transform:uppercase;">${esc(dateRange)} • PEARSON EDEXCEL GCSE (9–1) 1HI0/P2</div>
+        <h1 style="font-family:'Cinzel',serif; font-size:22pt; font-weight:900; color:var(--accent-dark); line-height:1.12; margin:1.8mm 0;">${esc(title)}</h1>
+        <div style="font-size:10.8pt; font-style:italic; color:#334155;">${esc(subtitle)}</div>
       </div>
       <div class="cov-hero${isUnified ? ' is-unified' : ''}"><img src="${getBase64Image(heroImg)}" alt="${esc(title)}"></div>
       <div class="cov-cap">${esc(heroCap)}</div>
-      <div class="cov-syn-body"><div style="font-family:'Inter',sans-serif; font-size:7.6pt; font-weight:800; letter-spacing:0.8px; color:var(--accent-dark); text-transform:uppercase; margin-bottom:1mm;">Historical Overview • ${esc(dateRange)}</div>${synParas.map((p) => `<p>${esc(p)}</p>`).join('')}</div>
+      <div class="cov-syn-body"><div style="font-family:'Inter',sans-serif; font-size:7.7pt; font-weight:800; letter-spacing:0.8px; color:var(--accent-dark); text-transform:uppercase; margin-bottom:1.1mm;">Historical Overview • ${esc(dateRange)}</div>${synParas.map((p) => `<p>${esc(p)}</p>`).join('')}</div>
       <div class="cov-grid">${cards}</div>
+      ${stripHtml}
     </div>
     <div class="cov-foot"><span>${totalPages}-Page Saddle-Stitch Classroom Edition</span><span>Independent Resource • Not endorsed by Pearson</span></div>
   </div>`;
@@ -401,12 +476,24 @@ function autoFitScript() {
       const p1 = document.getElementById('page-1');
       if (p1 && p1.scrollHeight > p1.clientHeight + 1) {
         const heroImg = p1.querySelector('.cov-hero img');
-        for (const h of [52, 46, 42, 38, 34]) {
+        for (const h of [66, 62, 58, 54, 50, 44]) {
           if (heroImg) heroImg.style.height = h + 'mm';
           if (p1.scrollHeight <= p1.clientHeight + 1) break;
         }
-        p1.querySelectorAll('.cov-card').forEach(c => { c.style.padding = '1.2mm 2.2mm'; });
+        p1.querySelectorAll('.cov-card').forEach(c => { c.style.padding = '1.5mm 2.3mm'; });
       }
+      document.querySelectorAll('[id^="page-"]').forEach(pg => {
+        if (pg.id === 'page-1') return;
+        const grid = pg.querySelector('.quiz-grid');
+        if (grid && pg.scrollHeight > pg.clientHeight + 1) {
+          for (const fs of [7.9, 7.7, 7.5]) {
+            grid.querySelectorAll('ol').forEach(ol => { ol.style.fontSize = fs + 'pt'; ol.style.lineHeight = '1.22'; });
+            grid.querySelectorAll('li').forEach(li => { li.style.marginBottom = '0.55mm'; });
+            grid.querySelectorAll('.quiz-card').forEach(c => { c.style.padding = '1.7mm 2.3mm'; });
+            if (pg.scrollHeight <= pg.clientHeight + 1) break;
+          }
+        }
+      });
       document.querySelectorAll('[data-spread-cols]').forEach(col => {
         let fs = 11.4, lh = 1.54;
         const apply = () => col.querySelectorAll('.nar-p').forEach(p => { p.style.fontSize = fs.toFixed(2) + 'pt'; p.style.lineHeight = lh.toFixed(2); });
