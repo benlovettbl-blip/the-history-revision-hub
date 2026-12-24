@@ -2,6 +2,355 @@
   "unitId": "crime_punishment",
   "version": 1,
   "tours": {
+    "crime_punishment_unit_cover": {
+      "mode": "unit_cover_intro",
+      "isOverture": true,
+      "voice": "Two-Voice Documentary Overture",
+      "ctaLabel": "Unit Trailer · The Big Story (2:25)",
+      "matchSourceIds": [
+        "crime_punishment_unit_cover"
+      ],
+      "title": "Crime & Punishment in Britain & Whitechapel — The Big Story (c1000–present)",
+      "eyebrow": "EDEXCEL GCSE PAPER 1 • c1000–PRESENT",
+      "image": "/images/crime_punishment/kt3_tyburn_public_execution_hogarth.jpg",
+      "audio": "/audio/source_tours/crime_punishment_unit_cover_voice.mp3",
+      "scoreAudio": "/audio/source_tours/crime_punishment_unit_cover_score.mp3",
+      "credit": "Archival plates & museum artefacts: Wellcome Collection / Hogarth (Tyburn 1747, CC BY 4.0 / PD), Musée de la Tapisserie de Bayeux (PD), Ashmolean Museum (Fawkes Lantern, PD), Bodleian Libraries (Elizabeth Fry, CC BY 4.0), Imperial War Museums (1916 Tribunal Poster, PD), The National Archives (Whitechapel Handbill 1888, PD) & Wikimedia Commons (West Stow CC BY 3.0, Durham Knocker CC BY 2.0, Police Truncheons CC BY-SA 3.0, Old Bailey CC BY-SA 3.0, Visscher 1606 / Hopkins 1647 / Stagecoach / Pentonville / Spitalfields PD)",
+      "durationSec": 144.8,
+      "openingTitle": {
+        "eyebrow": "EDEXCEL GCSE PAPER 1 • c1000–PRESENT",
+        "title": "Crime & Punishment in Britain",
+        "subtitle": "From Saxon tithings to Whitechapel and DNA: What really drove British justice?"
+      },
+      "closingTitle": {
+        "eyebrow": "CRIME & PUNISHMENT • c1000–PRESENT",
+        "title": "What reshaped British justice most—rulers tightening control, or public conscience and science?",
+        "tagline": "Five Key Topics • c1000–Present • You Decide"
+      },
+      "endDilemma": {
+        "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
+        "question": "Before we open Key Topic 1: What reshaped British justice most across a thousand years—rulers tightening state control, or public conscience, new policing, and science?",
+        "tip": "Pick one scene or artefact you just glimpsed—the Durham Sanctuary Knocker, Fawkes’s iron lantern, Peel’s wooden truncheons, or the 1888 Whitechapel notice—and share your 60-second instinct across all five Key Topics.",
+        "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer and test how your verdict changed.",
+        "keyTopics": [
+          {
+            "index": 0,
+            "num": "KT1",
+            "title": "Medieval England (c1000–c1500)"
+          },
+          {
+            "index": 4,
+            "num": "KT2",
+            "title": "Early Modern England (c1500–c1700)"
+          },
+          {
+            "index": 8,
+            "num": "KT3",
+            "title": "18th & 19th Century (c1700–c1900)"
+          },
+          {
+            "index": 12,
+            "num": "KT4",
+            "title": "Modern Britain (c1900–present)"
+          },
+          {
+            "index": 16,
+            "num": "HE",
+            "title": "Whitechapel (c1870–c1900)"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Myth",
+          "eraBadge": "c1000–PRESENT",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/crime_punishment/kt3_tyburn_public_execution_hogarth.jpg",
+          "pauseAfterSec": 0.08,
+          "objectPosition": "35% 40%",
+          "startScale": 2.08,
+          "startSec": 0,
+          "speechStartSec": 2.6,
+          "speechEndSec": 11.31,
+          "durSec": 11.31,
+          "isPullBack": false,
+          "scale": 1.76,
+          "originX": 35,
+          "originY": 40,
+          "subtitle": "Imagine an eighteenth-century London hanging. Crowds silenced in terror as the law struck—surely?"
+        },
+        {
+          "id": "b2",
+          "label": "2. Tyburn, 1747",
+          "eraBadge": "LONDON • 1747",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/crime_punishment/kt3_tyburn_public_execution_hogarth.jpg",
+          "pauseAfterSec": 0.14,
+          "objectPosition": "52% 48%",
+          "startSec": 11.39,
+          "speechStartSec": 11.39,
+          "speechEndSec": 22.93,
+          "durSec": 11.54,
+          "isPullBack": true,
+          "scale": 1.04,
+          "originX": 52,
+          "originY": 48,
+          "subtitle": "Look again at Tyburn in 1747. Hawkers sold broadsides beneath packed grandstands while pickpockets worked the crowd—because fierce laws never guaranteed control."
+        },
+        {
+          "id": "b3",
+          "label": "3. Ten Centuries",
+          "eraBadge": "MEDIEVAL TO MODERN • c1000–PRESENT",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/units/ks2_crime_and_punishment/assets/banner_l2_winchester_anglo_saxon.jpg",
+          "cutMode": "crossfade",
+          "pauseAfterSec": 0.72,
+          "objectPosition": "50% 56%",
+          "startScale": 1.06,
+          "startSec": 22.93,
+          "speechStartSec": 23.07,
+          "speechEndSec": 35.07,
+          "durSec": 12.14,
+          "isPullBack": false,
+          "scale": 1.24,
+          "originX": 50,
+          "originY": 56,
+          "subtitle": "Across ten centuries—from thatched Saxon villages around 1000 to modern courtrooms—defining crime and keeping order never moved in one straight line."
+        },
+        {
+          "id": "b4",
+          "label": "4. Crown & Sanctuary",
+          "eraBadge": "MEDIEVAL • 1066–1500",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/units/ks2_crime_and_punishment/assets/durham_cathedral_sanctuary_knocker.jpg",
+          "compareImages": [
+            {
+              "image": "/images/crime_punishment/kt1_bayeux_william_normans.jpg",
+              "label": "Norman Rule • 1066",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            },
+            {
+              "image": "/units/ks2_crime_and_punishment/assets/durham_cathedral_sanctuary_knocker.jpg",
+              "label": "Durham Sanctuary Knocker",
+              "objectPosition": "50% 48%"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.1,
+          "startSec": 35.73,
+          "speechStartSec": 35.79,
+          "speechEndSec": 48.2,
+          "durSec": 12.47,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "After 1066, Norman kings turned Saxon community peace into royal authority—yet bronze church knockers still offered forty days’ sanctuary from the King’s gallows."
+        },
+        {
+          "id": "b5",
+          "label": "5. Theatre of Treason",
+          "eraBadge": "EARLY MODERN • 1606",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/crime_punishment/kt2_gunpowder_plot_execution_1606.jpg",
+          "cutMode": "hard",
+          "pauseAfterSec": 0.08,
+          "objectPosition": "42% 48%",
+          "startScale": 1.06,
+          "startSec": 48.24,
+          "speechStartSec": 48.3,
+          "speechEndSec": 60.57,
+          "durSec": 12.33,
+          "isPullBack": false,
+          "scale": 1.24,
+          "originX": 42,
+          "originY": 48,
+          "subtitle": "Tudor and Stuart rulers forged heresy and treason into lethal street theatre. In 1606, Londoners watched Gunpowder Plotters dragged on hurdles to deter every subject."
+        },
+        {
+          "id": "b6",
+          "label": "6. Lantern & Witch-Hunt",
+          "eraBadge": "EARLY MODERN • 1605–1647",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/units/ks2_crime_and_punishment/assets/guy_fawkes_lantern_ashmolean.jpg",
+          "compareImages": [
+            {
+              "image": "/units/ks2_crime_and_punishment/assets/guy_fawkes_lantern_ashmolean.jpg",
+              "label": "Fawkes’s Lantern • 1605",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            },
+            {
+              "image": "/units/ks2_crime_and_punishment/assets/matthew_hopkins_witches_1647_woodcut.jpg",
+              "label": "Matthew Hopkins • 1647",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.12,
+          "startSec": 60.59,
+          "speechStartSec": 60.65,
+          "speechEndSec": 70.28,
+          "durSec": 9.69,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Beneath Parliament, an iron lantern betrayed a Catholic plot—while civil war fear let Matthew Hopkins hunt accused witches across East Anglia."
+        },
+        {
+          "id": "b7",
+          "label": "7. Highwaymen & Peelers",
+          "eraBadge": "18th & 19th CENTURY • c1700–1850",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/units/ks2_crime_and_punishment/assets/victorian_police_rattle_truncheon.jpg",
+          "compareImages": [
+            {
+              "image": "/units/ks2_crime_and_punishment/assets/eighteenth_century_mail_stagecoach.jpg",
+              "label": "Royal Mail Stagecoach",
+              "objectPosition": "54% 55%"
+            },
+            {
+              "image": "/units/ks2_crime_and_punishment/assets/victorian_police_rattle_truncheon.jpg",
+              "label": "Police Rattle & Truncheons",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.1,
+          "startSec": 70.34,
+          "speechStartSec": 70.4,
+          "speechEndSec": 81.39,
+          "durSec": 11.05,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "When armed highwaymen haunted lonely heaths, the old parish watch failed. From 1829, Robert Peel’s constables walked city beats armed only with wooden truncheons."
+        },
+        {
+          "id": "b8",
+          "label": "8. Reform & Silence",
+          "eraBadge": "PRISON REFORM • 1817–1842",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/units/ks2_crime_and_punishment/assets/pentonville_prison_interior_1842.jpg",
+          "compareImages": [
+            {
+              "image": "/images/crime_punishment/kt3_elizabeth_fry_reading_newgate.jpg",
+              "label": "Elizabeth Fry at Newgate",
+              "objectPosition": "44% 42%"
+            },
+            {
+              "image": "/units/ks2_crime_and_punishment/assets/pentonville_prison_interior_1842.jpg",
+              "label": "Pentonville Cell • 1842",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.14,
+          "startSec": 81.43,
+          "speechStartSec": 81.49,
+          "speechEndSec": 92.18,
+          "durSec": 10.75,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Britain also traded public gallows for prison walls. While Elizabeth Fry brought schooling into Newgate, Pentonville locked inmates in total silence."
+        },
+        {
+          "id": "b9",
+          "label": "9. Whitechapel, 1888",
+          "eraBadge": "WHITECHAPEL • c1870–1900",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/crime_punishment/kt5_dorset_street_spitalfields_1900.jpg",
+          "compareImages": [
+            {
+              "image": "/images/crime_punishment/kt5_dorset_street_spitalfields_1900.jpg",
+              "label": "Spitalfields Alley • c1900",
+              "objectPosition": "38% 55%"
+            },
+            {
+              "image": "/images/crime_punishment/kt5_whitechapel_police_notice_handbill_1888.jpg",
+              "label": "Police Handbill • Sept 1888",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.8,
+          "startSec": 92.26,
+          "speechStartSec": 92.32,
+          "speechEndSec": 106.02,
+          "durSec": 13.76,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "In Victorian Whitechapel, beat policing met its sharpest test. Crowded rookeries, bitter poverty, and five autumn murders in 1888 pushed Scotland Yard CID to the limit."
+        },
+        {
+          "id": "b10",
+          "label": "10. Conscience on Trial",
+          "eraBadge": "MODERN BRITAIN • 1916–PRESENT",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/crime_punishment/kt4_white_feather_recruitment_ww1.jpg",
+          "cutMode": "dip-black",
+          "scoreDrop": true,
+          "pauseAfterSec": 0.85,
+          "objectPosition": "50% 50%",
+          "fit": "contain",
+          "startScale": 0.94,
+          "startSec": 106.5,
+          "speechStartSec": 106.82,
+          "speechEndSec": 121.32,
+          "durSec": 14.82,
+          "isPullBack": false,
+          "scale": 1.03,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "In the twentieth century, even conscience went on trial—from wartime refusal in 1916 to bitter verdicts that finally ended hanging."
+        },
+        {
+          "id": "b11",
+          "label": "11. The Big Question",
+          "eraBadge": "c1000–PRESENT • YOU DECIDE",
+          "speaker": "The Big Enquiry",
+          "voiceKey": "male_historian",
+          "image": "/units/ks2_crime_and_punishment/assets/banner_unit_hero.jpg",
+          "cutMode": "crossfade",
+          "scoreGain": 0.14,
+          "objectPosition": "28% 40%",
+          "startScale": 1.72,
+          "startSec": 121.62,
+          "speechStartSec": 122.17,
+          "speechEndSec": 140.96,
+          "durSec": 19.34,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 24,
+          "originY": 36,
+          "subtitle": "From Saxon tithings and Tyburn’s crowds to Whitechapel’s alleys and forensic DNA—what reshaped British justice most: rulers tightening control, or public conscience and science? You decide."
+        }
+      ],
+      "audioHash": "ce7edaf68998",
+      "scoreHash": "07b15a86dfef"
+    },
     "cp_l1_1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",

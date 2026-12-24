@@ -2,6 +2,348 @@
   "unitId": "usa",
   "version": 1,
   "tours": {
+    "usa_unit_cover": {
+      "mode": "unit_cover_intro",
+      "isOverture": true,
+      "voice": "Two-Voice Documentary Overture",
+      "ctaLabel": "Unit Trailer · The Big Story (2:22)",
+      "matchSourceIds": [
+        "usa_unit_cover"
+      ],
+      "title": "The USA, 1954–75: Conflict at Home and Abroad — The Big Story",
+      "eyebrow": "EDEXCEL GCSE PAPER 3 • 1954–1975",
+      "image": "/images/usa/kt1/usa_l02_101st_airborne_little_rock_1957.jpg",
+      "audio": "/audio/source_tours/usa_unit_cover_voice.mp3",
+      "scoreAudio": "/audio/source_tours/usa_unit_cover_score.mp3",
+      "credit": "Archival plates & documents: Library of Congress / FSA (Oklahoma City 1939; Washington Protest), US National Archives NARA (Little Rock 1957; LBJ 1964, 1968; Marines Da Nang 1965; Cu Chi 1967; Pentagon Papers 1971; Saigon 1975), US Dept. of Justice (Selma 1965), The Henry Ford (Montgomery Bus 2857), Birmingham News / AP (1961) & Kent State Archives (1970) • Public Domain / Educational Archive",
+      "durationSec": 141.8,
+      "openingTitle": {
+        "eyebrow": "EDEXCEL GCSE PAPER 3 • 1954–1975",
+        "title": "Conflict at Home & Abroad",
+        "subtitle": "From Little Rock and Selma to the Mekong Delta: What tested American democracy most?"
+      },
+      "closingTitle": {
+        "eyebrow": "THE USA, 1954–75 • CONFLICT AT HOME AND ABROAD",
+        "title": "What tested the United States more deeply—the struggle over civil rights at home, or an unwinnable war abroad?",
+        "tagline": "Four Key Topics • 1954–1975 • You Decide"
+      },
+      "endDilemma": {
+        "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
+        "question": "Before we open Key Topic 1: What reshaped the United States more deeply between 1954 and 1975—grassroots protest forcing civil rights laws at home, or the Vietnam War fracturing trust in government?",
+        "tip": "Choose one scene from the trailer—the 101st Airborne in Little Rock, Montgomery Bus 2857, Selma’s bridge, or helicopters off Saigon—and share your 60-second instinct.",
+        "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer and test how your verdict changed.",
+        "keyTopics": [
+          {
+            "index": 0,
+            "num": "KT1",
+            "title": "Civil Rights Opposition (1954–60)"
+          },
+          {
+            "index": 4,
+            "num": "KT2",
+            "title": "Progress & Radicalism (1960–75)"
+          },
+          {
+            "index": 8,
+            "num": "KT3",
+            "title": "US Involvement in Vietnam (1954–75)"
+          },
+          {
+            "index": 12,
+            "num": "KT4",
+            "title": "Reactions & End of the War (1964–75)"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Soldiers in Suburbia",
+          "eraBadge": "1954–1975",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/usa/kt1/usa_l02_101st_airborne_little_rock_1957.jpg",
+          "pauseAfterSec": 0.08,
+          "objectPosition": "22% 45%",
+          "startScale": 2.04,
+          "startSec": 0,
+          "speechStartSec": 2.6,
+          "speechEndSec": 13.52,
+          "durSec": 13.52,
+          "isPullBack": false,
+          "scale": 1.72,
+          "originX": 22,
+          "originY": 45,
+          "subtitle": "Combat soldiers in steel helmets, an army jeep, and strict orders—not overseas, but on an American street in autumn."
+        },
+        {
+          "id": "b2",
+          "label": "2. Little Rock, 1957",
+          "eraBadge": "ARKANSAS • SEPT 1957",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/usa/kt1/usa_l02_101st_airborne_little_rock_1957.jpg",
+          "pauseAfterSec": 0.14,
+          "objectPosition": "50% 45%",
+          "startSec": 13.6,
+          "speechStartSec": 13.6,
+          "speechEndSec": 24.36,
+          "durSec": 10.76,
+          "isPullBack": true,
+          "scale": 1.04,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Step back to Little Rock in September 1957. Federal paratroopers were escorting Black teenagers into Central High School because Arkansas defied the Supreme Court."
+        },
+        {
+          "id": "b3",
+          "label": "3. Jim Crow & Terror",
+          "eraBadge": "THE SOUTH • 1954–1955",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/usa/kt1/usa_l01_b1_colored_water_cooler_oklahoma_1939.jpg",
+          "cutMode": "crossfade",
+          "pauseAfterSec": 0.72,
+          "objectPosition": "52% 42%",
+          "startScale": 1.05,
+          "startSec": 24.36,
+          "speechStartSec": 24.5,
+          "speechEndSec": 36.61,
+          "durSec": 12.25,
+          "isPullBack": false,
+          "scale": 1.22,
+          "originX": 52,
+          "originY": 42,
+          "subtitle": "Across seventeen Southern states, Jim Crow laws split schools, buses, and even drinking fountains—while Emmett Till’s 1955 lynching exposed racial terror."
+        },
+        {
+          "id": "b4",
+          "label": "4. Courts & Boycotts",
+          "eraBadge": "MONTGOMERY • 1954–1956",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/upgraded/gcse-p3/usa_l03_b2_montgomery_bus_2857_exterior.jpg",
+          "compareImages": [
+            {
+              "image": "/images/usa/kt1/usa_l01_b3_naacp_leaders_poster_1956.jpg",
+              "label": "NAACP Legal Campaign • 1956",
+              "objectPosition": "50% 35%",
+              "fit": "contain"
+            },
+            {
+              "image": "/images/upgraded/gcse-p3/usa_l03_b2_montgomery_bus_2857_exterior.jpg",
+              "label": "Montgomery Bus 2857 • 1955–56",
+              "objectPosition": "52% 52%"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.1,
+          "startSec": 37.27,
+          "speechStartSec": 37.33,
+          "speechEndSec": 51.19,
+          "durSec": 13.92,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Legal breakthroughs like Brown versus Topeka met Massive Resistance. So ordinary Black commuters emptied Montgomery buses for 381 days to break segregation."
+        },
+        {
+          "id": "b5",
+          "label": "5. Sit-Ins & Freedom Rides",
+          "eraBadge": "DIRECT ACTION • 1960–1961",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/usa/kt2/usa_l2_1_b3_freedom_riders_attacked_1961.jpg",
+          "compareImages": [
+            {
+              "image": "/images/usa/kt2/usa_l2_1_b3_freedom_riders_attacked_1961.jpg",
+              "label": "Birmingham Mob • May 1961",
+              "objectPosition": "54% 44%"
+            },
+            {
+              "image": "/images/usa/kt2/usa_l2_1_s2_anniston_bus_birmingham_news_1961.jpg",
+              "label": "Birmingham News • 15 May 1961",
+              "objectPosition": "50% 42%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.08,
+          "startSec": 51.23,
+          "speechStartSec": 51.29,
+          "speechEndSec": 61.28,
+          "durSec": 10.05,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "In the early 1960s, students sat at segregated counters and rode interstate buses into mob ambushes—forcing federal marshals to intervene."
+        },
+        {
+          "id": "b6",
+          "label": "6. Selma & Federal Law",
+          "eraBadge": "CIVIL RIGHTS LAWS • 1963–1965",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/units/usa/assets/sources/lbj-mlk-signing-1964.jpg",
+          "compareImages": [
+            {
+              "image": "/images/usa/kt2/usa_l2_2_s3_bloody_sunday_troopers_doj_1965.jpg",
+              "label": "Selma Bridge • March 1965",
+              "objectPosition": "46% 48%"
+            },
+            {
+              "image": "/units/usa/assets/sources/lbj-mlk-signing-1964.jpg",
+              "label": "Civil Rights Act • July 1964",
+              "objectPosition": "48% 42%"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.12,
+          "startSec": 61.3,
+          "speechStartSec": 61.36,
+          "speechEndSec": 69.92,
+          "durSec": 8.62,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Televised brutality in Birmingham and on Selma’s bridge turned local courage into landmark Civil Rights and Voting Rights Acts."
+        },
+        {
+          "id": "b7",
+          "label": "7. Radicalism & 1968",
+          "eraBadge": "NORTHERN CITIES • 1965–1968",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/upgraded/gcse-p3/usa_l08_banner_washington_riots_troops_apr1968.jpg",
+          "cutMode": "hard",
+          "pauseAfterSec": 0.1,
+          "objectPosition": "45% 45%",
+          "startScale": 1.05,
+          "startSec": 69.98,
+          "speechStartSec": 70.04,
+          "speechEndSec": 82.72,
+          "durSec": 12.74,
+          "isPullBack": false,
+          "scale": 1.22,
+          "originX": 45,
+          "originY": 45,
+          "subtitle": "Yet laws could not cure northern poverty. Voices like Malcolm X and the Black Panthers surged—and after Martin Luther King’s 1968 murder, cities burned."
+        },
+        {
+          "id": "b8",
+          "label": "8. Vietnam Escalation",
+          "eraBadge": "VIETNAM • 1964–1965",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/usa/kt3/usa_l10_b4_marines_red_beach_danang_8mar1965.jpg",
+          "compareImages": [
+            {
+              "image": "/images/usa/kt3/usa_l10_b2_lbj_signing_tonkin_resolution_1964.jpg",
+              "label": "Tonkin Resolution • Aug 1964",
+              "objectPosition": "50% 44%",
+              "fit": "contain"
+            },
+            {
+              "image": "/images/usa/kt3/usa_l10_b4_marines_red_beach_danang_8mar1965.jpg",
+              "label": "Marines at Da Nang • Mar 1965",
+              "objectPosition": "50% 48%"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.14,
+          "startSec": 82.76,
+          "speechStartSec": 82.82,
+          "speechEndSec": 94.76,
+          "durSec": 12,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Meanwhile, fears of Asian communism pulled Washington deeper into Vietnam. After the 1964 Tonkin Resolution, Johnson committed ground troops and sustained bombing."
+        },
+        {
+          "id": "b9",
+          "label": "9. Asymmetric War",
+          "eraBadge": "GUERRILLA WAR • 1965–1968",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/usa/kt3/usa_l11_b3_ranch_hand_c123_agent_orange_run.jpg",
+          "compareImages": [
+            {
+              "image": "/images/usa/kt3/usa_l11_b1_cu_chi_tunnel_entrance_cedar_falls_1967.jpg",
+              "label": "Cu Chi Tunnels • 1967",
+              "objectPosition": "50% 46%",
+              "fit": "contain"
+            },
+            {
+              "image": "/images/usa/kt3/usa_l11_b3_ranch_hand_c123_agent_orange_run.jpg",
+              "label": "Agent Orange Spraying",
+              "objectPosition": "50% 50%"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.8,
+          "startSec": 94.84,
+          "speechStartSec": 94.9,
+          "speechEndSec": 106.21,
+          "durSec": 11.37,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Inside hidden jungle tunnels and along the Ho Chi Minh Trail, Vietcong guerrillas outlasted chemical defoliants, heavy bombing, and search-and-destroy sweeps."
+        },
+        {
+          "id": "b10",
+          "label": "10. Fractured Trust",
+          "eraBadge": "BACKLASH & SECRETS • 1968–1972",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/usa/kt4/usa_kt4_l13_b4_pentagon_papers_cover_1971.jpg",
+          "cutMode": "dip-black",
+          "scoreDrop": true,
+          "pauseAfterSec": 0.85,
+          "objectPosition": "50% 50%",
+          "fit": "contain",
+          "startScale": 0.94,
+          "startSec": 106.69,
+          "speechStartSec": 107.01,
+          "speechEndSec": 121.33,
+          "durSec": 14.64,
+          "isPullBack": false,
+          "scale": 1.03,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Tet, My Lai, four dead at Kent State, and these leaked Pentagon Papers fractured public trust—even as Nixon’s Silent Majority demanded peace with honour."
+        },
+        {
+          "id": "b11",
+          "label": "11. The Big Question",
+          "eraBadge": "1954–1975 • YOU DECIDE",
+          "speaker": "The Big Enquiry",
+          "voiceKey": "male_historian",
+          "image": "/images/upgraded/gcse-p3/usa_l15_banner_frequent_wind_uh1_overboard_1975.jpg",
+          "cutMode": "crossfade",
+          "scoreGain": 0.14,
+          "objectPosition": "52% 46%",
+          "startScale": 1.62,
+          "startSec": 121.63,
+          "speechStartSec": 122.18,
+          "speechEndSec": 137.98,
+          "durSec": 16.35,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 52,
+          "originY": 46,
+          "subtitle": "From Little Rock’s classroom steps to helicopters pushed off decks in April 1975—what tested American democracy deeper: civil rights at home, or war in Vietnam? You decide."
+        }
+      ],
+      "audioHash": "b161e20cb2b7",
+      "scoreHash": "281584814eaa"
+    },
     "usa_l01_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",

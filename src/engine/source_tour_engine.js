@@ -151,6 +151,7 @@ export const UNITS_WITH_OVERTURES = new Set([
   'cold_war',
   'weimar_nazi_germany',
   'cme_new',
+  'usa',
   'ks2_stone_to_iron_age',
   'ks2_ancient_egypt',
   'ks2_ancient_greece',

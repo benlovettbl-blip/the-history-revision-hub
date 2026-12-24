@@ -2,6 +2,326 @@
   "unitId": "cme_new",
   "version": 1,
   "tours": {
+    "cme_new_unit_cover": {
+      "mode": "unit_cover_intro",
+      "isOverture": true,
+      "voice": "Two-Voice Documentary Overture",
+      "ctaLabel": "Unit Trailer · The Big Story (2:26)",
+      "matchSourceIds": [
+        "cme_new_unit_cover"
+      ],
+      "title": "Conflict in the Middle East — The Big Story (1945–1995)",
+      "eyebrow": "EDEXCEL GCSE PAPER 2 (1HI0/P5) • 1945–1995",
+      "image": "/images/cme_new/kt1/cme_l0_banner_damascus_gate_jerusalem.jpg",
+      "audio": "/audio/source_tours/cme_new_unit_cover_voice.mp3",
+      "audioHash": "f771176d79ec",
+      "scoreAudio": "/audio/source_tours/cme_new_unit_cover_score.mp3",
+      "scoreHash": "13f6f380fde9",
+      "credit": "Archival plates & museum artefacts: American Colony / Library of Congress (Damascus Gate, PD), Warren K. Leffler / Library of Congress (1974 Rationing Coupons, PD), Fred Csasznik (1948 Refugees, PD), Israel GPO (Tel Aviv 1948, Suez 1973, PD), Yehezkel Rahamim (Sinai 1967, CC0), Egyptian Press Archive (Cairo 1956, PD), Anglo-Palestine Bank Issue (PD), Simon Villeneuve / Musée de la Défense aérienne (UNEF Badge, CC BY-SA 4.0), Efi Sharir / Dan Hadani Archive (Gaza 1987, CC BY 4.0), Ma’moun Othman / Palestinian Cultural Heritage Collection (CC BY-SA 4.0), Clinton Presidential Library (Oslo 1993, PD) & Andrew Shiva (Jerusalem, CC BY-SA 4.0)",
+      "durationSec": 146.4,
+      "openingTitle": {
+        "eyebrow": "EDEXCEL GCSE PAPER 2 • 1945–1995",
+        "title": "Conflict in the Middle East",
+        "subtitle": "Why did peace prove so hard to build between 1945 and 1995?"
+      },
+      "closingTitle": {
+        "eyebrow": "CONFLICT IN THE MIDDLE EAST • 1945–1995",
+        "title": "Why has peace proved so difficult to achieve in the Middle East?",
+        "tagline": "Three Key Topics • 1945–1995 • You Decide"
+      },
+      "endDilemma": {
+        "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
+        "question": "Before we open Key Topic 1: What really drove conflict and peacemaking between 1945 and 1995—great-power diplomacy and formal treaties from above, or local survival, economic leverage, and grassroots identity from below?",
+        "tip": "Pick one archival scene or historical artefact you just glimpsed in the trailer and tell your partner your 60-second instinct. Keep testing your verdict across all three Key Topics.",
+        "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer and test how your verdict changed.",
+        "museumCta": {
+          "unitId": "cme_new",
+          "label": "Bonus: Unit Museum"
+        },
+        "keyTopics": [
+          {
+            "index": 0,
+            "num": "KT1",
+            "title": "The Birth of the State of Israel (1945–63)"
+          },
+          {
+            "index": 4,
+            "num": "KT2",
+            "title": "The Escalating Conflict (1964–73)"
+          },
+          {
+            "index": 9,
+            "num": "KT3",
+            "title": "Attempts at a Solution (1974–95)"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Myth",
+          "eraBadge": "1945–1995",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/cme_new/kt1/cme_l0_banner_damascus_gate_jerusalem.jpg",
+          "pauseAfterSec": 0.08,
+          "objectPosition": "50% 54%",
+          "startScale": 2.05,
+          "startSec": 0,
+          "speechStartSec": 2.6,
+          "speechEndSec": 10.75,
+          "durSec": 10.75,
+          "isPullBack": false,
+          "scale": 1.76,
+          "originX": 50,
+          "originY": 66,
+          "subtitle": "Too many people dismiss the Middle East conflict as an ancient quarrel that outside powers merely watched from afar."
+        },
+        {
+          "id": "b2",
+          "label": "2. Mandate Crossroads",
+          "eraBadge": "MANDATE PALESTINE • PRE-1945",
+          "speaker": "Curator Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/cme_new/kt1/cme_l0_banner_damascus_gate_jerusalem.jpg",
+          "pauseAfterSec": 0.14,
+          "objectPosition": "50% 54%",
+          "startSec": 10.83,
+          "speechStartSec": 10.83,
+          "speechEndSec": 23.01,
+          "durSec": 12.18,
+          "isPullBack": true,
+          "scale": 1.04,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Pull back above Mandate Jerusalem. Britain governed Palestine on clashing wartime pledges—leaving both Arab and Jewish communities fearing betrayal before 1945."
+        },
+        {
+          "id": "b3",
+          "label": "3. Statehood & Displacement",
+          "eraBadge": "1948–1949",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/cme_palestinian_refugees_1948.jpg",
+          "cutMode": "crossfade",
+          "pauseAfterSec": 0.72,
+          "objectPosition": "52% 58%",
+          "startScale": 1.06,
+          "startSec": 23.01,
+          "speechStartSec": 23.15,
+          "speechEndSec": 34.92,
+          "durSec": 11.91,
+          "isPullBack": false,
+          "scale": 1.22,
+          "originX": 52,
+          "originY": 58,
+          "subtitle": "When Britain withdrew in 1948, UN partition collapsed into war—establishing the State of Israel, while displacing over seven hundred thousand Palestinians."
+        },
+        {
+          "id": "b4",
+          "label": "4. The 1948 Banknote",
+          "eraBadge": "STATEHOOD • AUGUST 1948",
+          "speaker": "Curator Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/cme_new/museum/cme_museum_02_anglo_palestine_500_mils_1948.jpg",
+          "compareImages": [
+            {
+              "image": "/images/cme_bengurion_declaration_1948.jpg",
+              "label": "Tel Aviv • May 1948",
+              "objectPosition": "48% 44%"
+            },
+            {
+              "image": "/images/cme_new/museum/cme_museum_02_anglo_palestine_500_mils_1948.jpg",
+              "label": "Tel Aviv Banknote • Aug 1948",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.1,
+          "startSec": 35.58,
+          "speechStartSec": 35.64,
+          "speechEndSec": 45.99,
+          "durSec": 10.41,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Statehood meant more than speeches. Look closely at this August 1948 Tel Aviv banknote—nowhere does it print ‘State of Israel’. Why?"
+        },
+        {
+          "id": "b5",
+          "label": "5. Nasser & Suez, 1956",
+          "eraBadge": "SUEZ CRISIS • 1956",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/cme_new/kt1/cme_l3_iconic_nasser_cairo_1956.jpg",
+          "cutMode": "hard",
+          "pauseAfterSec": 0.08,
+          "objectPosition": "56% 42%",
+          "startScale": 1.06,
+          "startSec": 46.03,
+          "speechStartSec": 46.09,
+          "speechEndSec": 57.99,
+          "durSec": 11.96,
+          "isPullBack": false,
+          "scale": 1.24,
+          "originX": 56,
+          "originY": 42,
+          "subtitle": "Across the Arab world, Egypt’s Gamal Abdel Nasser defied Western power—nationalising the Suez Canal in 1956 as Britain, France, Israel, and superpowers intervened."
+        },
+        {
+          "id": "b6",
+          "label": "6. UN Peacekeepers",
+          "eraBadge": "SINAI & GAZA • 1956–67",
+          "speaker": "Curator Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/cme_new/museum/cme_museum_03_unef_peacekeeping_badge_1956.jpg",
+          "cutMode": "hard",
+          "pauseAfterSec": 0.12,
+          "objectPosition": "50% 50%",
+          "fit": "contain",
+          "startScale": 0.94,
+          "startSec": 58.01,
+          "speechStartSec": 58.07,
+          "speechEndSec": 69.97,
+          "durSec": 11.96,
+          "isPullBack": false,
+          "scale": 1.03,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "For ten years, soldiers wore this brass UN Emergency Force badge between Sinai and Gaza. How did this peacekeeping force spark the 1967 crisis?"
+        },
+        {
+          "id": "b7",
+          "label": "7. Six-Day War, 1967",
+          "eraBadge": "SIX-DAY WAR • JUNE 1967",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/cme_six_day_war_airfield_1967.jpg",
+          "cutMode": "hard",
+          "pauseAfterSec": 0.1,
+          "objectPosition": "44% 48%",
+          "startScale": 1.06,
+          "startSec": 70.03,
+          "speechStartSec": 70.09,
+          "speechEndSec": 82.72,
+          "durSec": 12.69,
+          "isPullBack": false,
+          "scale": 1.24,
+          "originX": 44,
+          "originY": 48,
+          "subtitle": "In six days of June 1967, Israel captured Sinai, Gaza, the Golan Heights, the West Bank, and East Jerusalem—placing over a million Palestinians under occupation."
+        },
+        {
+          "id": "b8",
+          "label": "8. 1973 & Oil Shock",
+          "eraBadge": "YOM KIPPUR WAR • 1973–74",
+          "speaker": "Curator Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/cme_new/museum/cme_museum_04_us_gas_rationing_stamps_1974.jpg",
+          "compareImages": [
+            {
+              "image": "/images/upgraded/gcse-cw-cme/cme_l8_yom_kippur_suez_pontoon_bridge_1973.jpg",
+              "label": "Suez Crossing • 1973",
+              "objectPosition": "24% 52%"
+            },
+            {
+              "image": "/images/cme_new/museum/cme_museum_04_us_gas_rationing_stamps_1974.jpg",
+              "label": "US Petrol Coupon • Jan 1974",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.14,
+          "startSec": 82.76,
+          "speechStartSec": 82.82,
+          "speechEndSec": 95.5,
+          "durSec": 12.74,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "When Egypt and Syria struck Sinai and Golan in 1973—and Israel counter-crossed Suez—Washington printed emergency petrol coupons. How did war reach American pumps?"
+        },
+        {
+          "id": "b9",
+          "label": "9. Uprising & Identity",
+          "eraBadge": "CAMP DAVID TO INTIFADA • 1978–87",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/cme_new/museum/cme_museum_06_palestinian_intifada_thobe_1980s.jpg",
+          "compareImages": [
+            {
+              "image": "/images/cme_new/kt3/cme_l10_b3_gaza_first_intifada_dec_1987.jpg",
+              "label": "First Intifada • 1987",
+              "objectPosition": "46% 42%"
+            },
+            {
+              "image": "/images/cme_new/museum/cme_museum_06_palestinian_intifada_thobe_1980s.jpg",
+              "label": "Embroidered Thobe • 1980s",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.8,
+          "startSec": 95.58,
+          "speechStartSec": 95.64,
+          "speechEndSec": 110.4,
+          "durSec": 14.82,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Camp David brought Egypt–Israel peace, yet Lebanon saw war and Gaza erupted in 1987. Why stitch maps and triangles onto this 1980s embroidered dress?"
+        },
+        {
+          "id": "b10",
+          "label": "10. Fragile Peace, 1993–95",
+          "eraBadge": "OSLO ACCORDS • 1993–1995",
+          "speaker": "Curator Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/cme_oslo_handshake_1993.jpg",
+          "cutMode": "dip-black",
+          "scoreDrop": true,
+          "pauseAfterSec": 0.85,
+          "objectPosition": "50% 36%",
+          "startScale": 1.05,
+          "startSec": 110.88,
+          "speechStartSec": 111.2,
+          "speechEndSec": 128.66,
+          "durSec": 17.78,
+          "isPullBack": false,
+          "scale": 1.16,
+          "originX": 50,
+          "originY": 44,
+          "subtitle": "Even Oslo’s 1993 handshake faltered by 1995. From emergency banknotes to ration coupons and stitched fabric, the evidence refuses any one-sided answer."
+        },
+        {
+          "id": "b11",
+          "label": "11. The Big Question",
+          "eraBadge": "1945–1995 • YOU DECIDE",
+          "speaker": "The Big Enquiry",
+          "voiceKey": "male_historian",
+          "image": "/images/cme_new/kt2/cme_l6_banner_east_jerusalem_temple_mount.jpg",
+          "cutMode": "crossfade",
+          "scoreGain": 0.14,
+          "objectPosition": "50% 48%",
+          "startScale": 1.65,
+          "startSec": 128.96,
+          "speechStartSec": 129.51,
+          "speechEndSec": 142.59,
+          "durSec": 13.63,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "So did great-power diplomacy shape the Middle East—or did local survival and identity force every turn? Three Key Topics—you decide."
+        }
+      ]
+    },
     "cme_l0_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
