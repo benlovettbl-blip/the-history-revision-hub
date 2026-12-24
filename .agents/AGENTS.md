@@ -35,8 +35,8 @@ STRICT RULE: NEVER use the user's school name ("Meoncross", "Meoncross School") 
 - **Exam Spec Word-Lock:** `exam-specification-word-lock-engine/SKILL.md`
 - **Workbooks, Retrieval & Literary Companions:** `pupil-workbook-engine/SKILL.md`, `retrieval-companion-engine/SKILL.md`, `literary-companion-engine/SKILL.md`
 - **Source, Cinema & Atlas Tours:** `guided-source-tour-engine/SKILL.md`, `cinema-quick-story-engine/SKILL.md`, `ocr-ancient-atlas-tour-engine/SKILL.md`
-- **1-Min Revision Trio (Recaps, Packs & A5 Cards):** `rapid-revision-trio-engine/SKILL.md`
-- **YouTube (`"YouTube"`/`"YouTube update"`):** `youtube-channel-director/SKILL.md`
+- **1-Min Trio & KDP:** `rapid-revision-trio-engine/SKILL.md`, `kdp-revision-book-engine/SKILL.md`
+- **YouTube:** `youtube-channel-director/SKILL.md`
 - **Quiz/Vocab & Release Gate:** `auto-quiz-generator/SKILL.md`, `auto-vocab-generator/SKILL.md`, `production-release-gate/SKILL.md`
 
 ---

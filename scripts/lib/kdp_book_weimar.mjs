@@ -50,9 +50,9 @@ export const WEIMAR_META = {
   optionShort: 'Option 31',
   spineCode: 'P3 · 31',
   archiveStampRef: 'CATALOGUE REF: HS-31-1918',
-  archiveStampNote: '100% REAL ARCHIVES · 0% SUSPICIOUS AI PHOTOS.',
+  archiveStampNote: '100% REAL ARCHIVES · 0% AI-GENERATED PHOTOS.',
   ownerLostLine:
-    'If found, return to the owner above immediately — no Enabling Act required.',
+    'If found, please return to the owner above promptly before their next mock.',
   retestCuratorNote:
     'Curator’s note: Even historians double-check whether the Dawes Plan was 1924 and the Young Plan was 1929. Write your tricky ones here.',
   examinerWarning:
@@ -617,13 +617,13 @@ export function renderWeimarExamTechniquePage({ meta, pageNo, totalPages }) {
       ],
     },
     {
-      qNum: 'Q2',
-      sec: 'Section A · Explain Why',
+      qNum: 'Q2(a) or Q2(b)',
+      sec: 'Section A · Explain Why (Choose ONE)',
       marks: '12 marks · 18 mins',
-      stem: 'Explain why… (2 stimulus bullet points provided)',
+      stem: 'EITHER 2(a) Explain why… OR 2(b) Explain why… (2 bullets each)',
       steps: [
-        'Causation only — NO intro needed, NO ranking of causes, NO evaluative conclusion.',
-        'Write 3 developed PEEL paragraphs covering 3 distinct aspects (fewer than 3 aspects caps strong answers at 8/12).',
+        '2025/2026+ choice: answer EITHER Q2(a) OR Q2(b) — never both! Pick the topic where you know 3 strong causes.',
+        'Causation only — NO intro needed, NO ranking of causes, NO evaluative conclusion. Write 3 developed PEEL paragraphs covering 3 distinct aspects.',
         'Echo the exact question words in your opening Point and end-of-paragraph “Therefore…” Link.',
       ],
     },
@@ -688,7 +688,7 @@ export function renderWeimarExamTechniquePage({ meta, pageNo, totalPages }) {
     </div>
 
     <div class="ex-timing-strip">
-      <div class="ex-tbox"><b>Section A &middot; Q1 &amp; Q2</b><span>Inference (4m) + Explain Why (12m) &middot; <b>16m &middot; 24 mins</b></span></div>
+      <div class="ex-tbox"><b>Section A &middot; Q1 &amp; Q2(a)/(b)</b><span>Inference (4m) + Explain Why (12m) &middot; <b>16m &middot; 24 mins</b></span></div>
       <div class="ex-tbox"><b>Section B &middot; Q3(a)&ndash;(d)</b><span>Utility, Diff, Why &amp; Verdict (+4 SPaG) &middot; <b>36m &middot; 58 mins</b></span></div>
       <div class="ex-tbox"><b>Reading &amp; Proofread</b><span>Read sources &amp; SPaG check<br><b>8 mins</b></span></div>
     </div>
@@ -715,7 +715,7 @@ export function renderWeimarExamTechniquePage({ meta, pageNo, totalPages }) {
     </div>
 
     <div class="ex-check-strip">
-      <b>2026+ SPEC UPDATE &amp; EXAM-DAY TIP:</b> From June 2026, Pearson&rsquo;s Issue 6 Erratum places the <b>Concordat &amp; Reich Church</b> in <b>KT 3.3</b> (Controlling Attitudes). Always check the front of Q2 on your paper in case two optional 12-mark prompts are offered &mdash; pick <b>one</b> only &mdash; and leave 3 minutes to check key spellings (<i>Stresemann, Hindenburg, Reichstag, Goebbels, Gestapo, Kristallnacht</i>).
+      <b>2026+ SPEC UPDATE &amp; EXAM-DAY TIP:</b> From Summer 2025+, Paper 3 Question 2 offers a choice: answer <b>EITHER Q2(a) OR Q2(b)</b> (never both!). From June 2026, Pearson&rsquo;s Issue 6 Erratum also places the <b>Concordat &amp; Reich Church</b> in <b>KT 3.3</b>. Leave 3 minutes to check spellings (<i>Stresemann, Hindenburg, Reichstag, Goebbels, Gestapo, Kristallnacht</i>).
     </div>
 
     <footer class="footer">
@@ -1058,12 +1058,12 @@ export function renderWeimarPracticePaperSecA({ meta, pm, pageNo, totalPages }) 
     </div>
 
     <div class="pr-sec-bar">
-      <span>SECTION A: Inference &amp; Causation</span>
+      <span>SECTION A: Inference &amp; Causation &mdash; Answer Q1 and EITHER Q2(a) OR Q2(b)</span>
       <span>16 marks &middot; Recommended time: 24 mins</span>
     </div>
 
     <div class="pr-sources-h">Source for use with Question 1</div>
-    <div class="md-source-box pr-src-text-box" style="margin-bottom:4mm;">
+    <div class="md-source-box pr-src-text-box" style="margin-bottom:2.8mm;">
       <div class="md-src-prov"><b>Source A:</b> Adapted from the Law for the Encouragement of Marriage, issued on 1 June 1933 and published in the Reich Law Gazette.</div>
       <p>&ldquo;Section 1: German citizens of Aryan descent who marry after this law takes force may apply for an interest-free marriage loan of up to 1,000 Reichsmarks.<br>
       Section 2: The loan is issued as vouchers to buy furniture and household goods.<br>
@@ -1071,7 +1071,7 @@ export function renderWeimarPracticePaperSecA({ meta, pm, pageNo, totalPages }) 
       Section 5: For each living child born to the marriage, twenty-five per cent of the original loan sum will be cancelled.&rdquo;</p>
     </div>
 
-    <div class="pr-q-list">
+    <div class="pr-q-list" style="gap:2.5mm;">
       <div class="pr-q-card pr-secB-card">
         <div class="pr-q-row">
           <span class="pr-qnum">1</span>
@@ -1081,42 +1081,46 @@ export function renderWeimarPracticePaperSecA({ meta, pm, pageNo, totalPages }) 
         <div class="pr-q-total">(Total for Question 1 = 4 marks &middot; Recommended: 6 mins &mdash; zero own knowledge needed)</div>
       </div>
 
-      <div class="pr-q-card pr-secB-card" style="margin-top:3mm;">
+      <div class="pr-q-card pr-secB-card" style="padding:2.6mm 3.2mm;">
+        <div style="font-size:7pt;font-weight:800;letter-spacing:0.06em;text-transform:uppercase;color:#111827;margin-bottom:1.8mm;border-bottom:0.8pt solid #000000;padding-bottom:1mm;">Answer EITHER Question 2(a) OR Question 2(b) &mdash; Tick ONE box only (never both!)</div>
         <div class="pr-q-row">
-          <span class="pr-qnum">2</span>
+          <span class="pr-qnum" style="min-width:10.5mm;">2 (a)</span>
           <span class="pr-qtxt">Explain why <b>Hitler was able to establish a dictatorship in Germany in the years 1933&ndash;34</b>.</span>
           <span class="pr-qmk">[12]</span>
         </div>
-        <div class="pr-stim-box">
+        <div class="pr-stim-box" style="margin-top:1.4mm;margin-bottom:1.6mm;padding:1.6mm 2.8mm;">
           <div class="pr-stim-h">You may use the following in your answer:</div>
-          <ul>
+          <ul style="margin:0.5mm 0 0.5mm 4mm;">
             <li>The Reichstag Fire (February 1933)</li>
             <li>The Night of the Long Knives (June 1934)</li>
           </ul>
           <div class="pr-stim-f">You <b>must</b> also use information of your own.</div>
         </div>
-        <div class="pr-q-total">(Total for Question 2 = 12 marks &middot; Recommended: 18 mins &mdash; 3 separate causation paragraphs; no intro or ranking conclusion)</div>
-      </div>
-    </div>
 
-    <div class="md-block md-block-padded" style="margin-top:6mm;background:#fafaf9;">
-      <div class="md-bhead" style="margin-bottom:1.8mm;">
-        <div><span class="ex-qnum">EXAM TIP</span><span class="md-btitle">Section A Quick Checks Before You Start Writing</span></div>
-        <span class="ex-marks">16 marks &middot; 24 mins</span>
-      </div>
-      <div class="md-why md-why-lg" style="margin-top:0;border:none;padding:0;background:transparent;">
-        <div class="md-why-grid md-why-grid-lg" style="gap:2.5mm;">
-          <div><b>Q1 (6 mins) &mdash; Stay inside Source A:</b> Make 2 genuine deductions in your own words and quote a matching phrase from the decree for each. Keep own knowledge for Q2.</div>
-          <div><b>Q2 (18 mins) &mdash; Plan 3 distinct causes:</b> Spend 2 minutes jotting down 3 separate factors (the 2 bullet points plus 1 factor of your own), then echo the question words at the end of every paragraph.</div>
+        <div style="text-align:center;font-weight:800;font-size:7.6pt;letter-spacing:0.14em;color:#000000;margin:1.8mm 0;">&mdash;&mdash;&mdash; &nbsp; OR &nbsp; &mdash;&mdash;&mdash;</div>
+
+        <div class="pr-q-row">
+          <span class="pr-qnum" style="min-width:10.5mm;">2 (b)</span>
+          <span class="pr-qtxt">Explain why <b>the Weimar Republic faced major challenges in the years 1919&ndash;23</b>.</span>
+          <span class="pr-qmk">[12]</span>
         </div>
+        <div class="pr-stim-box" style="margin-top:1.4mm;margin-bottom:1.2mm;padding:1.6mm 2.8mm;">
+          <div class="pr-stim-h">You may use the following in your answer:</div>
+          <ul style="margin:0.5mm 0 0.5mm 4mm;">
+            <li>The Treaty of Versailles (1919)</li>
+            <li>The French occupation of the Ruhr (1923)</li>
+          </ul>
+          <div class="pr-stim-f">You <b>must</b> also use information of your own.</div>
+        </div>
+        <div class="pr-q-total">(Total for Question 2 = 12 marks &middot; Answer EITHER 2(a) OR 2(b) &mdash; never both! &middot; Recommended: 18 mins &middot; 3 separate causation paragraphs)</div>
       </div>
     </div>
 
-    <div class="pr-score-wrap" style="margin-top:auto;margin-bottom:3mm;">
-      <div class="pr-score-h">TIMING CHECKLIST FOR PAPER 3 <span>(90 minutes total)</span></div>
+    <div class="pr-score-wrap" style="margin-top:auto;margin-bottom:2.8mm;">
+      <div class="pr-score-h">TIMING CHECKLIST FOR PAPER 3 <span>(90 minutes total &middot; 2025/2026+ Format)</span></div>
       <table class="pr-score-tbl">
         <thead>
-          <tr><th>Section A</th><th>Q1 (4m)</th><th>Q2 (12m)</th><th>Q3(a) (8m)</th><th>Q3(b) (4m)</th><th>Q3(c) (4m)</th><th>Q3(d) (16+4)</th><th>Check</th></tr>
+          <tr><th>Section A</th><th>Q1 (4m)</th><th>Q2(a)/(b) (12m)</th><th>Q3(a) (8m)</th><th>Q3(b) (4m)</th><th>Q3(c) (4m)</th><th>Q3(d) (16+4)</th><th>Check</th></tr>
         </thead>
         <tbody>
           <tr><td><b>Minutes</b></td><td>6 mins</td><td>18 mins</td><td>14 mins</td><td>6 mins</td><td>8 mins</td><td>30 mins</td><td>8 mins</td></tr>
@@ -1124,7 +1128,7 @@ export function renderWeimarPracticePaperSecA({ meta, pm, pageNo, totalPages }) 
       </table>
     </div>
 
-    <div class="pr-turn-note" style="margin-top:4mm;">
+    <div class="pr-turn-note" style="margin-top:2.4mm;">
       <b>NEXT &rarr;</b> Continue directly to <b>Section B (Sources B &amp; C, Interpretations 1 &amp; 2, and Question 3(a)&ndash;(d))</b> on page ${pm.practiceSecB}.
     </div>
 
@@ -1183,14 +1187,14 @@ export function renderWeimarPracticePaperSecB({ meta, pm, practiceSourceAUri, pa
       <div class="pr-q-card">
         <div class="pr-q-row">
           <span class="pr-qnum">3 (b)</span>
-          <span class="pr-qtxt">Study Interpretations 1 and 2. What is the <b>main difference</b> between these views? <i>Explain using details from both interpretations.</i></span>
+          <span class="pr-qtxt">Study Interpretations 1 and 2. They give different views about <b>the persecution of Jewish people in Nazi Germany in the years 1933&ndash;39</b>. What is the <b>main difference</b> between these views? <i>Explain using details from both interpretations.</i></span>
           <span class="pr-qmk">[4]</span>
         </div>
       </div>
       <div class="pr-q-card">
         <div class="pr-q-row">
           <span class="pr-qnum">3 (c)</span>
-          <span class="pr-qtxt">Suggest <b>one reason why</b> Interpretations 1 and 2 give different views about the persecution of Jewish people in 1933&ndash;39. <i>You may use Sources B and C to help.</i></span>
+          <span class="pr-qtxt">Suggest <b>one reason why</b> Interpretations 1 and 2 give different views about the persecution of Jewish people in Nazi Germany in the years 1933&ndash;39. <i>You may use Sources B and C to help.</i></span>
           <span class="pr-qmk">[4]</span>
         </div>
       </div>
@@ -1207,7 +1211,7 @@ export function renderWeimarPracticePaperSecB({ meta, pm, practiceSourceAUri, pa
       <div class="pr-score-h">MY TIMED PAPER 3 SCORE RECORD <span>(Fill in after checking pp. ${pm.practiceModelsStart}&ndash;${pm.selfMark})</span></div>
       <table class="pr-score-tbl">
         <thead>
-          <tr><th>Q1</th><th>Q2</th><th>Q3(a)</th><th>Q3(b)</th><th>Q3(c)</th><th>Q3(d)</th><th>SPaG</th><th>TOTAL</th></tr>
+          <tr><th>Q1</th><th>Q2(a)/(b)</th><th>Q3(a)</th><th>Q3(b)</th><th>Q3(c)</th><th>Q3(d)</th><th>SPaG</th><th>TOTAL</th></tr>
         </thead>
         <tbody>
           <tr><td>&nbsp;&nbsp;/ 4</td><td>&nbsp;&nbsp;/ 12</td><td>&nbsp;&nbsp;/ 8</td><td>&nbsp;&nbsp;/ 4</td><td>&nbsp;&nbsp;/ 4</td><td>&nbsp;&nbsp;/ 16</td><td>&nbsp;&nbsp;/ 4</td><td><b>&nbsp;&nbsp;/ 52</b></td></tr>
@@ -1261,10 +1265,10 @@ export function renderWeimarExamWritingPages({ pm, totalPages }) {
     </div>
 
     <div class="exw-qhead" style="margin-top:4mm;">
-      <div><span class="exw-qnum">Q2</span><span class="exw-qtitle">Explain why Hitler was able to establish a dictatorship in Germany in 1933&ndash;34.</span></div>
+      <div><span class="exw-qnum">Q2(a)/(b)</span><span class="exw-qtitle">Tick ONE: <span class="chk-sq"></span> 2(a) Dictatorship 1933&ndash;34 &nbsp; <span class="chk-sq"></span> 2(b) Weimar Challenges 1919&ndash;23</span></div>
       <div class="exw-meta"><span>18 mins</span><b>___ / 12</b></div>
     </div>
-    <div class="exw-tip">3 separate causes + exact dates + end each paragraph linking back to &ldquo;establish a dictatorship&rdquo; (continues on p. ${p + 1}).</div>
+    <div class="exw-tip">3 separate causes + exact dates + end each paragraph linking back to your chosen question (continues on p. ${p + 1}).</div>
     <div class="exw-lines exw-lines-margin">${renderExamLines(15)}</div>
     <footer class="footer">
       <span>HistoryStep &middot; Write your timed mock here &middot; Answers on pp. ${pm.practiceModelsStart}&ndash;${pm.practiceModelsEnd}</span>
@@ -1276,15 +1280,15 @@ export function renderWeimarExamWritingPages({ pm, totalPages }) {
   <section class="page recto info-page exw-page" data-page="${p + 1}" data-kind="exam-write">
     <header class="mini-bar">
       <div class="brand">HistoryStep &middot; Timed Paper 3 Writing Booklet (2 of 8)</div>
-      <div class="mini-right">Section A &middot; Q2 (continued)</div>
+      <div class="mini-right">Section A &middot; Q2(a)/(b) (continued)</div>
     </header>
     <div class="exw-qhead">
-      <div><span class="exw-qnum">Q2 (cont.)</span><span class="exw-qtitle">Explain why Hitler was able to establish a dictatorship, 1933&ndash;34</span></div>
+      <div><span class="exw-qnum">Q2 (cont.)</span><span class="exw-qtitle">Chosen Question 2(a) or 2(b) (continued)</span></div>
       <div class="exw-meta"><span>Causation only</span></div>
     </div>
     <div class="exw-tip">Remember: <b>zero ranking conclusion</b> needed on Q2 &mdash; 3 explained causes + tight &ldquo;Therefore&hellip;&rdquo; links earn 12/12.</div>
     <div class="exw-lines exw-lines-margin">${renderExamLines(28)}</div>
-    <div class="exw-mini-bar"><b>Q2 QUICK CHECK:</b> <span class="chk-sq"></span> 3 separate causes &nbsp; <span class="chk-sq"></span> Exact 1933&ndash;34 dates &nbsp; <span class="chk-sq"></span> Question words echoed in every wrap-up link</div>
+    <div class="exw-mini-bar"><b>Q2 QUICK CHECK:</b> <span class="chk-sq"></span> 3 separate causes &nbsp; <span class="chk-sq"></span> Exact dates (1933&ndash;34 or 1919&ndash;23) &nbsp; <span class="chk-sq"></span> Question words echoed in every wrap-up link</div>
     <footer class="footer">
       <span>HistoryStep &middot; Next: Section B Q3(a) Source Utility on p. ${p + 2}</span>
       <span>Page ${p + 1} of ${totalPages}</span>
@@ -1439,8 +1443,8 @@ export function renderWeimarPracticeModelsPage1({ pm, pageNo, totalPages }) {
     </header>
 
     <div class="md-intro" style="margin-bottom:2mm;">
-      <h1>Unseen Paper 3 Answers: Q1 Inference &amp; Q2 Explain Why</h1>
-      <p>Calibrated full-mark answers for Section A of your unseen paper on page ${pm.practiceSecA}. Short, precise, and built to copy under exam timing.</p>
+      <h1>Unseen Paper 3 Answers: Q1 Inference &amp; Q2(a) Explain Why</h1>
+      <p>Calibrated full-mark answers for Q1 and <b>Q2(a)</b> from page ${pm.practiceSecA}. Full Grade 9 model for <b>Q2(b)</b> is printed on page ${pm.practiceModelsEnd}.</p>
     </div>
 
     <div class="md-block md-block-padded">
@@ -1466,7 +1470,7 @@ export function renderWeimarPracticeModelsPage1({ pm, pageNo, totalPages }) {
 
     <div class="md-block md-block-padded">
       <div class="md-bhead">
-        <div><span class="ex-qnum">Q2</span><span class="md-btitle">Explain Why Hitler Established a Dictatorship, 1933&ndash;34</span></div>
+        <div><span class="ex-qnum">Q2 (a)</span><span class="md-btitle">Explain Why Hitler Established a Dictatorship, 1933&ndash;34</span></div>
         <span class="ex-marks">12 marks &middot; 18 mins</span>
       </div>
       <div class="md-stem md-stem-lg">Explain why <b>Hitler was able to establish a dictatorship in Germany in the years 1933&ndash;34</b>. <span>[12 marks]</span></div>
@@ -1695,54 +1699,55 @@ export function renderWeimarPracticeModelsPage4({ pm, pageNo, totalPages }) {
 
 export function renderWeimarPracticeModelsPage5({ pm, pageNo, totalPages }) {
   return `
-  <section class="page verso info-page models-page weimar-model-fill" data-page="${pageNo}" data-kind="practice-models-5">
+  <section class="page verso info-page models-page weimar-model-fill weimar-p88-compact" data-page="${pageNo}" data-kind="practice-models-5">
     <header class="mini-bar">
       <div class="brand">HistoryStep &middot; Practice Paper Grade 9 Answers (5 of 5)</div>
-      <div class="mini-right">Q3(d) Alternative Verdict &amp; AO4 Toolkit</div>
+      <div class="mini-right">Q2(b) Model &middot; Q3(d) Alt Verdict &amp; SPaG</div>
     </header>
 
-    <div class="md-intro" style="margin-bottom:2.4mm;">
-      <h1>Q3(d) Alternative Line: Disagreeing With Interpretation 2</h1>
-      <p>Edexcel never forces one &ldquo;correct&rdquo; side on Q3(d) &mdash; you can reach <b>Level 4 (13&ndash;16/16 + Top-Band SPaG)</b> by arguing <b>against</b> Interpretation 2, provided you evaluate both views with evidence.</p>
+    <div class="md-intro" style="margin-bottom:1.8mm;">
+      <h1>Unseen Paper 3: Q2(b) Model Answer, Alt Verdict &amp; +4 SPaG</h1>
+      <p>Full 12/12 model for <b>Question 2(b)</b> on page ${pm.practiceSecA}, plus an alternative &ldquo;Disagree&rdquo; opening/verdict for Q3(d) and 15 must-check spellings.</p>
     </div>
 
-    <div class="md-block md-block-padded">
+    <div class="md-block md-block-padded" style="padding:2.8mm 3.4mm;gap:1.5mm;margin-bottom:2.8mm;">
       <div class="md-bhead">
-        <div><span class="ex-qnum">ALT VERDICT</span><span class="md-btitle">How a Top-Band &ldquo;Disagree&rdquo; Opening &amp; Conclusion Read</span></div>
-        <span class="ex-marks">Same 16 + 4 SPaG credit!</span>
+        <div><span class="ex-qnum">Q2 (b)</span><span class="md-btitle">Explain Why the Weimar Republic Faced Major Challenges, 1919&ndash;23</span></div>
+        <span class="ex-marks">12 marks &middot; 18 mins</span>
       </div>
-      <div class="md-answer md-answer-p66">
-        <p><span class="md-tag-inline">ALT INTRO</span> <b>I disagree that November 1938 was the main turning point</b>, because five years of legal isolation between 1933 and 1937 made <i>Kristallnacht</i> possible. Interpretation 1&rsquo;s calmer focus on &ldquo;steady, legal pressure&rdquo; better explains how Jewish citizens were stripped of rights long before party gangs burned synagogues.</p>
-        <p><span class="md-tag-inline">ALT PROOF</span> Between 1933 and 1937, over four hundred anti-Jewish decrees cut off income, schools, and citizenship &mdash; including the 1935 Nuremberg Laws and mandatory registration of Jewish property in April 1938. Without those legal steps isolating Jews from ordinary neighbours and removing legal protection, the police could never have stood aside so easily in November 1938.</p>
-        <p><span class="md-tag-inline">ALT CONCLUSION</span> Overall, while Interpretation 2 vividly captures the horror of <i>Kristallnacht</i>, I disagree that one night outweighed the systematic exclusion built steadily from 1933 onwards. Legal persecution destroyed livelihoods and citizenship first; 1938 violently accelerated a catastrophe already well underway.</p>
+      <div class="md-stem md-stem-lg" style="font-size:8.2pt;padding:1.5mm 2.3mm;">Explain why <b>the Weimar Republic faced major challenges in the years 1919&ndash;23</b>. <span>[12 marks]</span></div>
+      <div class="md-stim md-stim-lg" style="font-size:7.4pt;padding:1.1mm 2.3mm;">Bullets: &bull; The Treaty of Versailles (1919) &bull; The French occupation of the Ruhr (1923) &mdash; <i>Plus own information.</i></div>
+      <div class="md-answer md-answer-p66" style="padding:0;">
+        <p style="font-size:8.45pt;line-height:1.45;margin-bottom:1.8mm;">One major reason the Weimar Republic faced challenges in 1919&ndash;23 was the <b>Treaty of Versailles signed in June 1919</b>. Forced upon Germany as a Diktat with no debate, Article 231 pinned war guilt entirely on Germany alongside reparations of &pound;6.6 billion, loss of Alsace-Lorraine and overseas colonies, and an army cut to 100,000 men. Right-wing nationalists labelled Weimar politicians the November Criminals and spread the stab-in-the-back myth, turning public anger directly onto the new democracy. <b>Therefore, the Treaty of Versailles caused major challenges for the Weimar Republic because it destroyed trust in the government from its first year.</b></p>
+        <p style="font-size:8.45pt;line-height:1.45;margin-bottom:1.8mm;">A second reason was <b>violent uprisings from both Left and Right combined with weak constitutional rules</b>. In January 1919 Communist Spartacists seized Berlin newspapers until President Ebert paid right-wing Freikorps units to crush them. Yet in March 1920 those same Freikorps backed Wolfgang Kapp&rsquo;s putsch to topple democracy while army commanders refused to fire on former comrades. Proportional Representation also produced fragile coalition governments, making crisis leadership slow and divisive. <b>Therefore, armed revolts and constitutional weakness caused major challenges because the Republic could not rely on loyalty from soldiers or stable majorities.</b></p>
+        <p style="font-size:8.45pt;line-height:1.45;margin-bottom:0;">A third reason was the <b>French and Belgian occupation of the Ruhr in January 1923</b>. After Germany missed reparations payments in coal and timber, sixty thousand troops occupied Germany&rsquo;s industrial heartland. When the Weimar government ordered passive resistance and paid striking workers by printing unbacked paper money, prices spiralled into hyperinflation. By November 1923 a loaf of bread cost 200 billion marks and middle-class savings vanished overnight, fuelling extremism such as Hitler&rsquo;s Munich Putsch. <b>Consequently, the Ruhr occupation caused major challenges in 1919&ndash;23 by wrecking living standards and faith in Weimar competence.</b></p>
+      </div>
+      <div class="md-why md-why-lg" style="margin-top:1.1mm;padding:1.6mm 2.3mm;">
+        <div class="md-why-h">WHY THIS REACHES LEVEL 4 (10&ndash;12/12)</div>
+        <ul>
+          <li style="font-size:7.55pt;line-height:1.34;"><b>3 distinct aspects + own knowledge:</b> Versailles, Spartacists/Kapp Putsch/PR (own knowledge), and Ruhr/hyperinflation &mdash; zero parens, tight PEEL Bookends, no ranking conclusion.</li>
+        </ul>
       </div>
     </div>
 
-    <div class="md-cap-strip md-cap-standalone">
-      <b>COMMON CAP TO AVOID:</b> Sitting on the fence with &ldquo;I somewhat agree with both sides&rdquo; without stating which interpretation is stronger caps your verdict at <b>Level 2&ndash;3</b>.
+    <div class="md-block md-block-padded" style="padding:2.5mm 3.2mm;gap:1.3mm;margin-bottom:2.8mm;">
+      <div class="md-bhead">
+        <div><span class="ex-qnum">Q3(d) ALT</span><span class="md-btitle">Alternative &ldquo;Disagree&rdquo; Opening &amp; Verdict (Same 16+4 Credit!)</span></div>
+        <span class="ex-marks">Level 4 Strategy</span>
+      </div>
+      <div class="md-answer md-answer-p66" style="padding:0;">
+        <p style="font-size:8.2pt;line-height:1.4;margin-bottom:1.3mm;"><b>Intro:</b> I disagree that November 1938 was the main turning point, because five years of legal isolation between 1933 and 1937 made <i>Kristallnacht</i> possible. Interpretation 1&rsquo;s calmer focus on &ldquo;steady, legal pressure&rdquo; better explains how Jewish citizens were stripped of rights long before party gangs burned synagogues.</p>
+        <p style="font-size:8.2pt;line-height:1.4;margin-bottom:0;"><b>Verdict:</b> Over four hundred anti-Jewish decrees &mdash; including the 1935 Nuremberg Laws and April 1938 property registration &mdash; cut off income and protection first. While Interpretation 2 vividly captures the horror of <i>Kristallnacht</i>, 1938 violently accelerated a catastrophe already well underway.</p>
+      </div>
     </div>
 
-    <div class="md-compare-card">
-      <div class="md-compare-h">AO4 BAND LADDER: HOW TO SPOT A LEVEL 4 ANSWER (13&ndash;16 / 16)</div>
-      <table class="md-diag-tbl">
-        <thead>
-          <tr><th>Level &amp; Marks</th><th>What It Looks Like</th><th>How to Step Up One Level</th></tr>
-        </thead>
-        <tbody>
-          <tr><td><b>Level 2 (5&ndash;8m)</b></td><td>Agrees/disagrees broadly using quotes from one view and light general knowledge.</td><td>Evaluate <b>both</b> Interpretation 2 and Interpretation 1 with exact dated facts.</td></tr>
-          <tr><td><b>Level 3 (9&ndash;12m)</b></td><td>Tests both views with strong 1933&ndash;39 facts, yet treats conclusions briefly at the end.</td><td>Add 1&ndash;2 sentences per paragraph on <b>HOW</b> tone/emphasis conveys each view.</td></tr>
-          <tr><td><b>Level 4 (13&ndash;16m)</b></td><td>Sustained verdict, both interpretations balanced, tone/wording analysed, exact facts.</td><td>Double-check <b>+4 SPaG</b>: capitals, paragraphs, and specialist spelling!</td></tr>
-        </tbody>
-      </table>
-    </div>
-
-    <div class="md-block md-block-padded" style="margin-top:2.2mm;padding:2.3mm 3.2mm;gap:1.5mm;">
+    <div class="md-block md-block-padded" style="margin-top:0;padding:2.4mm 3.1mm;gap:1.2mm;margin-bottom:2.8mm;">
       <div class="md-bhead">
         <div><span class="ex-qnum">+4 SPaG</span><span class="md-btitle">15 High-Value Spellings to Lock In for Paper 3</span></div>
         <span class="ex-marks">Worth 1 whole grade boundary!</span>
       </div>
-      <div class="md-why md-why-lg" style="margin-top:0.8mm;padding:1.8mm 2.4mm;">
-        <div class="md-why-grid md-why-grid-lg" style="grid-template-columns:repeat(5, 1fr);gap:1.8mm 1.8mm;text-align:center;">
+      <div class="md-why md-why-lg" style="margin-top:0.6mm;padding:1.8mm 2.3mm;">
+        <div class="md-why-grid md-why-grid-lg" style="grid-template-columns:repeat(5, 1fr);gap:1.8mm 1.8mm;text-align:center;font-size:7.45pt;line-height:1.28;">
           <div><b>Stresemann</b><br><span>(double n)</span></div>
           <div><b>Hindenburg</b><br><span>(-burg)</span></div>
           <div><b>Reichstag</b><br><span>(-ei-, -stag)</span></div>
@@ -1762,25 +1767,16 @@ export function renderWeimarPracticeModelsPage5({ pm, pageNo, totalPages }) {
       </div>
     </div>
 
-    <div class="weimar-phrase-bank" style="margin-top:2.4mm;margin-bottom:2.2mm;padding:2.2mm 3mm;">
+    <div class="weimar-phrase-bank" style="margin-top:auto;margin-bottom:2.4mm;padding:2.3mm 3.1mm;">
       <div class="weimar-phrase-h">3-STEP 30-MINUTE PACE PLAN FOR ANY PAPER 3 Q3(d) ESSAY</div>
-      <div class="weimar-phrase-grid" style="grid-template-columns:repeat(3, 1fr);gap:2.5mm;">
-        <div><b>Mins 1&ndash;4 &middot; Plan:</b> Pick your verdict (agree/partly/disagree), underline 2 tone quotes in each view, and jot 4 exact dates.</div>
-        <div><b>Mins 5&ndash;27 &middot; Write:</b> Short intro &rarr; test Interpretation 2 deeply &rarr; test Interpretation 1 deeply &rarr; clear final judgement.</div>
-        <div><b>Mins 28&ndash;30 &middot; SPaG:</b> Check capitals on proper nouns, paragraph breaks, full stops &amp; all German terms above.</div>
+      <div class="weimar-phrase-grid" style="grid-template-columns:repeat(3, 1fr);gap:2.4mm;font-size:7.35pt;">
+        <div><b>Mins 1&ndash;4 &middot; Plan:</b> Pick verdict, underline 2 tone quotes per view &amp; jot 4 exact dates.</div>
+        <div><b>Mins 5&ndash;27 &middot; Write:</b> Intro &rarr; test Int 2 &rarr; test Int 1 &rarr; sustained verdict.</div>
+        <div><b>Mins 28&ndash;30 &middot; SPaG:</b> Check capitals, paragraphs, punctuation &amp; 15 terms above.</div>
       </div>
     </div>
 
-    <div class="md-check-box" style="margin-top:auto;">
-      <b>FINAL CHECK &mdash; TICK IF YOU HIT ALL 3 Q3(d) TARGETS:</b>
-      <div class="md-check-row">
-        <span><span class="chk-sq"></span> Int 2 + Int 1 both tested</span>
-        <span><span class="chk-sq"></span> Tone / emphasis analysed</span>
-        <span><span class="chk-sq"></span> Dated 1933&ndash;39 facts + verdict</span>
-      </div>
-    </div>
-
-    <footer class="footer">
+    <footer class="footer" style="margin-top:0;">
       <span>HistoryStep &middot; Practice Paper Grade 9 Answers &middot; historystep.co.uk</span>
       <span>Page ${pageNo} of ${totalPages}</span>
     </footer>
@@ -1794,7 +1790,7 @@ export function renderWeimarPracticeModelsPage5({ pm, pageNo, totalPages }) {
 export function renderWeimarPracticeSelfMarkPage({ meta, pm, qrSvg, pageNo, totalPages }) {
   const rows = [
     ['Q1', '/ 4', '2 distinct inferences in own words + 2 exact Source A details (zero own knowledge).', 'KT 4.1a–b (pp. 40–43)'],
-    ['Q2', '/ 12', '3 separate causes of 1933–34 dictatorship + exact dates + wrap-up question links.', 'KT 3.1a–b (pp. 30–33)'],
+    ['Q2(a)/(b)', '/ 12', '3 separate causes (2a: 1933–34 dictatorship OR 2b: 1919–23 challenges) + dates + links.', 'KT 3.1 / KT 1.2'],
     ['Q3(a)', '/ 8', 'Sources B & C judged separately: content + exact persecution knowledge + NOP.', 'KT 4.4a (pp. 48–49)'],
     ['Q3(b)', '/ 4', 'Overall clash of view stated + short quote from BOTH Interpretations (no own knowledge).', 'KT 4.4a (pp. 48–49)'],
     ['Q3(c)', '/ 4', 'Pairs concrete clues from Sources B & C directly with Interpretations 1 & 2.', 'Technique (p. 68)'],
@@ -1930,7 +1926,7 @@ ${meta.kdpKeywords.map((k, i) => `${i + 1}. \`${k}\``).join('\n')}
   <li><b>Contents &amp; Spaced-Recall Tracker</b> (Blurt / Re-test / Ready mastery ticks), <b>21-Year Big Picture Roadmap</b>, <b>25-row Re-Test List</b> &amp; <b>Who&rsquo;s Who Dossier + 15 Anchor Dates</b>.</li>
   <li><b>120 Quick-Fire Retrieval Quiz Questions</b> (tiered across KT 1–KT 4 + two Mixed-KT Challenges) with a <b>complete Answer Key at the back</b> &mdash; ideal for solo checking or quick-fire practice with family or friends.</li>
   <li><b>2026+ Paper 3 Exam Technique Cheat Sheet</b> (1h 30m, 52 marks), Top 8 Examiner Mark Caps, 10-Term Glossary &amp; <b>6 Annotated Grade 9 Worked Model Answers</b> (covering Q1, Q2, Q3a with real VE 301 radio &amp; decree sources, Q3b, Q3c &amp; Q3d + 4 SPaG).</li>
-  <li><b>Full Unseen Exam-Style Practice Paper 3 (52 marks) + 8 Ruled Timed Exam Writing Pages</b>, complete Grade 9 worked answers for every question (plus an alternative Q3d verdict strategy!), a Self-Marking Guide &amp; a <b>free QR Mock Feedback Generator</b> (zero logins, 100% browser-private).</li>
+  <li><b>Full Unseen Exam-Style Practice Paper 3 (52 marks, 2025/2026+ Q2a/Q2b choice) + 8 Ruled Timed Exam Writing Pages</b>, complete Grade 9 worked answers for every question (including BOTH Q2a &amp; Q2b plus an alternative Q3d verdict!), a Self-Marking Guide &amp; a <b>free QR Mock Feedback Generator</b> (zero logins, 100% browser-private).</li>
   <li><b>Free QR Digital Companion:</b> Scan any spread QR for British Studio 1-Min Audio Recaps, interactive Hide &amp; Blurt mode, and extra mock papers at historystep.co.uk (zero logins).</li>
 </ul>
 <p><b>100% genuine museum archives — zero AI-generated artwork.</b> Independent publication by HistoryStep; not endorsed by or affiliated with Pearson Education Ltd or Edexcel.</p>

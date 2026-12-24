@@ -1215,8 +1215,9 @@ const PAPER_QUESTIONS = {
     {
       id: 'p3_q2',
       slotGroup: 'p3_q2',
-      label: 'Q2 Explain why…',
-      hint: 'Causation in Modern Depth Study (3 paragraphs)',
+      label: 'Q2(a) or Q2(b) Explain why…',
+      hint: 'Pick ONE causation prompt (3 paragraphs · 2025/2026+ Paper 3)',
+      choiceOptions: ['Q2(a)', 'Q2(b)'],
       maxMarks: 12,
       ktMode: 'all',
       skillKey: 'explain_why_12',
@@ -3820,7 +3821,7 @@ function renderQuestionRowHTML(qDef, opt, specJson, unitMockIndex, resp = {}, se
               .join('')}
           </div>`;
       }
-    } else if ((qDef.id === 'p1_q56' || qDef.id === 'p2b_q34') && Array.isArray(selectedMockPaperObj.slots[qDef.id])) {
+    } else if ((qDef.id === 'p1_q56' || qDef.id === 'p2b_q34' || qDef.id === 'p3_q2') && Array.isArray(selectedMockPaperObj.slots[qDef.id])) {
       const essayOpts = selectedMockPaperObj.slots[qDef.id]
         .map((qid, idx) => ({
           obj: findQuestionInUnitIndex(unitMockIndex, qDef.slotGroup, qid),
@@ -3828,9 +3829,10 @@ function renderQuestionRowHTML(qDef, opt, specJson, unitMockIndex, resp = {}, se
         }))
         .filter((x) => x.obj);
       if (essayOpts.length > 0) {
+        const pickLabel = qDef.id === 'p3_q2' ? 'Pick Q2 option you answered:' : 'Pick essay you answered:';
         presetChoicePillsHtml = `
           <div class="mrs-mock-choice-pills">
-            <span class="mrs-q-picker-label">Pick essay you answered:</span>
+            <span class="mrs-q-picker-label">${pickLabel}</span>
             ${essayOpts
               .map(({ obj, choiceTag }) => {
                 const isActive = resp.questionId === obj.id;
@@ -4166,7 +4168,7 @@ function applyMockPaperPresetToSlot(st, slot, presetId) {
       const val = mp.slots[qDef.id];
       if (Array.isArray(val)) {
         const curChoice = st.responses[qDef.id]?.choice || '';
-        const idx = curChoice === 'Q6' || curChoice === 'Q4' ? 1 : 0;
+        const idx = curChoice === 'Q6' || curChoice === 'Q4' || curChoice === 'Q2(b)' ? 1 : 0;
         targetQId = val[idx] || val[0] || '';
       } else {
         targetQId = val;

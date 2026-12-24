@@ -28,6 +28,7 @@ const QRCode = require('qrcode');
 const sharp = require('sharp');
 const { PDFDocument } = require('pdf-lib');
 const { selectLessonRetrievalQuestions } = require('./lib/retrieval_selector.cjs');
+const { auditKdpInteriorHtml } = require('./audit_kdp_exam_authenticity.cjs');
 import {
   WEIMAR_META,
   buildWeimarQuizSections,
@@ -7144,6 +7145,16 @@ async function compileBook(args) {
   console.log(`[KDP] Built ${quizSections.length} quiz sections (${totalQuizCount} unique questions) · Target: ${totalPages}p`);
 
   const interiorHtml = buildInteriorHtml({ data, meta, pm, quizSections, backMap, monoUri, sourceAUri, practiceSourceAUri, atlasUris, mobileMonoUri });
+
+  // HARD EXAM-AUTHENTICITY GATE — refuses to compile PDFs with stale/duplicated/broken exam stems
+  const examAuth = auditKdpInteriorHtml({ unitId: meta.unitId, html: interiorHtml });
+  if (!examAuth.ok) {
+    throw new Error(
+      `KDP EXAM-AUTHENTICITY GATE FAILED for ${meta.unitId} (${examAuth.errors.length} error(s)):\n- ${examAuth.errors.join('\n- ')}`,
+    );
+  }
+  console.log(`[KDP] ✅ Exam-authenticity gate PASSED (${examAuth.paper}, ${examAuth.practiceCount} mock(s), ${examAuth.modelSectionCount} model section(s))`);
+
   const { html: coverHtml, dimensions: dims } = buildWrapCoverHtml({ data, meta, colorUri, totalPages });
 
   const tmpDir = path.join(ROOT, 'temp_backups', `kdp_tmp_${meta.unitId}`);

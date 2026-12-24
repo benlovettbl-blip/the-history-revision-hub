@@ -846,7 +846,7 @@ async function main() {
 
           if (ex.slotId === 'p2p_q3') {
             q3Options.push(item);
-          } else if (ex.slotId === 'p1_q56' || ex.slotId === 'p2b_q34') {
+          } else if (ex.slotId === 'p1_q56' || ex.slotId === 'p2b_q34' || ex.slotId === 'p3_q2') {
             paperSlots[ex.slotId] = paperSlots[ex.slotId] || [];
             paperSlots[ex.slotId].push(item);
           } else if (!paperSlots[ex.slotId]) {
@@ -887,7 +887,7 @@ async function main() {
         if (!item) continue;
         if (q.slotId === 'p2p_q3') {
           q3Options.push(item);
-        } else if (q.slotId === 'p1_q56' || q.slotId === 'p2b_q34') {
+        } else if (q.slotId === 'p1_q56' || q.slotId === 'p2b_q34' || q.slotId === 'p3_q2') {
           paperSlots[q.slotId] = paperSlots[q.slotId] || [];
           paperSlots[q.slotId].push(item);
         } else if (!paperSlots[q.slotId]) {
@@ -941,7 +941,7 @@ async function main() {
       const slotsOut = {};
       for (const [k, v] of Object.entries(mp.paperSlots)) {
         if (Array.isArray(v)) {
-          slotsOut[k] = v.map((x) => x.id);
+          slotsOut[k] = k === 'p3_q2' && v.length === 1 ? v[0].id : v.map((x) => x.id);
         } else if (v && v.id) {
           slotsOut[k] = v.id;
         }

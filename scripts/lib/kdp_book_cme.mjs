@@ -1173,34 +1173,18 @@ export function renderCmeModelsPage1({ meta, pageNo, totalPages }) {
 
     <div class="md-intro" style="margin-bottom:2.4mm;">
       <h1>Worked Model Q1: Split Consequences (8 marks = 4 + 4m)</h1>
-      <p>Notice how concise real 4/4 Year 11 answers are: roughly <b>55&ndash;70 words each</b>, strictly focused on what changed <i>after</i> the war, with balanced Israeli and Palestinian outcomes.</p>
+      <p>Notice how concise real 4/4 Year 11 answers are: roughly <b>55&ndash;70 words each</b>, testing <b>two completely different events</b> and strictly what changed <i>after</i> each war.</p>
     </div>
 
-    <div class="md-stem md-stem-lg" style="margin-bottom:3mm;"><b>Question 1(a) &amp; 1(b):</b> Explain one territorial consequence <b>[4]</b> and one human consequence <b>[4]</b> of the <b>Arab-Israeli War of 1948&ndash;49</b>. <span>[8 marks &middot; 12 mins]</span></div>
+    <div class="md-stem md-stem-lg" style="margin-bottom:3mm;"><b>Question 1(a):</b> Explain one consequence of <b>the Arab-Israeli War of 1948&ndash;49</b>. <b>[4]</b> &nbsp; <b>1(b):</b> Explain one consequence of <b>the Six-Day War (1967)</b>. <b>[4]</b> <span>[8 marks &middot; 12 mins]</span></div>
 
     <div class="md-block md-block-padded">
       <div class="md-bhead">
-        <div><span class="ex-qnum">Q1 (a)</span><span class="md-btitle">Territorial Expansion &amp; the 1949 Green Line</span></div>
+        <div><span class="ex-qnum">Q1 (a)</span><span class="md-btitle">1948&ndash;49 War &mdash; Palestinian Refugee Crisis (al-Nakba)</span></div>
         <span class="ex-marks">4 / 4 marks</span>
       </div>
       <div class="md-answer md-answer-p66">
-        <p>One consequence of the 1948&ndash;49 war was that Israel secured far more land than the UN had proposed in 1947. Through the 1949 Rhodes Armistice Agreements, Israel controlled roughly 78 per cent of former Mandate Palestine instead of 56 per cent, while Jordan held the West Bank and East Jerusalem and Egypt administered Gaza. This meant no independent Palestinian state emerged and temporary ceasefire lines hardened into bitterly contested borders.</p>
-      </div>
-      <div class="md-why md-why-lg">
-        <div class="md-why-h">WHY THIS SCORES 4/4</div>
-        <ul>
-          <li><b>Clear post-1949 result + exact numbers:</b> 78% vs 56%, Rhodes Armistices, Jordan in West Bank, Egypt in Gaza, explicit &ldquo;This meant&hellip;&rdquo; link.</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="md-block md-block-padded">
-      <div class="md-bhead">
-        <div><span class="ex-qnum">Q1 (b)</span><span class="md-btitle">The Palestinian Refugee Crisis (al-Nakba)</span></div>
-        <span class="ex-marks">4 / 4 marks</span>
-      </div>
-      <div class="md-answer md-answer-p66">
-        <p>A second consequence was the mass displacement of Palestinian Arabs, known as al-Nakba or the catastrophe. Between 700,000 and 750,000 Palestinians fled or were expelled during the fighting, settling into crowded camps across Gaza, the West Bank, Jordan, Syria, and Lebanon. Because Israel barred them from returning and the UN set up UNRWA in 1949, this created a permanent refugee crisis that drove future conflict for decades.</p>
+        <p>One consequence of the 1948&ndash;49 Arab-Israeli War was the mass displacement of Palestinian Arabs, known as al-Nakba or the catastrophe. Between 700,000 and 750,000 Palestinians fled or were expelled during the fighting, settling into crowded camps across Gaza, the West Bank, Jordan, Syria, and Lebanon. Because Israel barred them from returning and the UN set up UNRWA in 1949, this created a permanent refugee crisis that drove future conflict for decades.</p>
       </div>
       <div class="md-why md-why-lg">
         <div class="md-why-h">WHY THIS SCORES 4/4</div>
@@ -1210,27 +1194,43 @@ export function renderCmeModelsPage1({ meta, pageNo, totalPages }) {
       </div>
     </div>
 
+    <div class="md-block md-block-padded">
+      <div class="md-bhead">
+        <div><span class="ex-qnum">Q1 (b)</span><span class="md-btitle">Six-Day War (1967) &mdash; Occupied Territories &amp; UN Res 242</span></div>
+        <span class="ex-marks">4 / 4 marks</span>
+      </div>
+      <div class="md-answer md-answer-p66">
+        <p>One consequence of the Six-Day War of June 1967 was that Israel captured vast territories from neighbouring Arab states. In six days Israel seized the Sinai Peninsula, Gaza Strip, West Bank, East Jerusalem, and Golan Heights, placing over one million Palestinians under Israeli military rule and displacing roughly 300,000 more refugees. This led to UN Security Council Resolution 242 and early Israeli settlements, making future peace negotiations far more difficult.</p>
+      </div>
+      <div class="md-why md-why-lg">
+        <div class="md-why-h">WHY THIS SCORES 4/4</div>
+        <ul>
+          <li><b>Exact post-June 1967 outcome:</b> Lists all 5 captured areas, over 1 million under military rule, ~300,000 displaced, UN Res 242, and clear aftermath link.</li>
+        </ul>
+      </div>
+    </div>
+
     <div class="md-compare-card">
       <div class="md-compare-h">QUICK DIAGNOSTIC: WHY A MID-TIER ANSWER DROPS TO 2/4</div>
       <table class="md-diag-tbl">
         <thead><tr><th style="width:46%;">Mid-Tier (2/4)</th><th style="width:54%;">Top-Tier (4/4)</th></tr></thead>
         <tbody>
-          <tr><td>&ldquo;After 1948 lots of Palestinians left their homes and went to refugee camps. Israel also won more land because Arab armies were weak.&rdquo;</td><td>Adds <b>exact figures &amp; treaties</b> (78%, Rhodes, 700,000&ndash;750,000, UNRWA 1949), cuts causes (&ldquo;weak armies&rdquo;), and ends with a clear aftermath link.</td></tr>
+          <tr><td>&ldquo;After 1948 lots of Palestinians left their homes and after 1967 Israel captured land from Arab countries.&rdquo;</td><td>Adds <b>exact figures &amp; treaties</b> (700,000&ndash;750,000, UNRWA 1949; all 5 1967 territories, ~300,000 displaced, UN Res 242), zero causes, clear aftermath links.</td></tr>
         </tbody>
       </table>
     </div>
 
     <div class="cme-upgrade-box">
-      <div class="cme-up-h">GRADE 5 &rarr; GRADE 9 UPGRADE LAB: AVOIDING THE &ldquo;CAUSES INSTEAD OF CONSEQUENCES&rdquo; TRAP</div>
-      <div class="cme-up-weak">&ldquo;War broke out in May 1948 because the Irgun bombed the King David Hotel in July 1946, Britain could not control Palestine, and Arab leaders rejected UN Resolution 181 partition.&rdquo;</div>
+      <div class="cme-up-h">GRADE 5 &rarr; GRADE 9 UPGRADE LAB: AVOIDING THE &ldquo;CAUSES OR WRONG WAR&rdquo; TRAP</div>
+      <div class="cme-up-weak">&ldquo;War broke out in May 1948 after the Irgun bombed the King David Hotel and Israel captured the Golan Heights and Sinai Peninsula in 1949.&rdquo;</div>
       <ul>
-        <li><b>Why this scores 0/4 on Q1:</b> Every single fact happened <i>before</i> the 1948&ndash;49 war &mdash; it explains the <b>causes</b> of fighting, not its <b>post-1949 consequences</b>.</li>
-        <li><b>The 4/4 fix (above):</b> Start straight at the aftermath: <b>78% vs 56%, Rhodes Armistice Green Line, Jordan in West Bank, Egypt in Gaza, 700,000&ndash;750,000 refugees &amp; UNRWA 1949</b>.</li>
+        <li><b>Why this scores 0/4 on Q1:</b> Blends a <b>cause before 1948</b> with <b>1967 territories wrongly placed in 1949</b> &mdash; examiners penalise war conflation immediately.</li>
+        <li><b>The 4/4 fix (above):</b> Keep wars cleanly separated: <b>1948&ndash;49 = 700,000&ndash;750,000 refugees &amp; UNRWA 1949</b>; <b>June 1967 = Sinai, Gaza, West Bank, East Jerusalem &amp; Golan Heights + Res 242</b>.</li>
       </ul>
     </div>
 
     <div class="md-cap-strip md-cap-standalone">
-      <b>COMMON CAP TO AVOID:</b> Writing about <b>why</b> war broke out in May 1948 (like UN Res 181 rejection or the King David Hotel bombing) earns <b>0 marks</b> on Q1!
+      <b>COMMON CAP TO AVOID:</b> Never mix 1948&ndash;49 with 1967 territories &mdash; Sinai, Golan Heights, West Bank, Gaza &amp; East Jerusalem were captured in <b>June 1967</b>, not 1949!
     </div>
 
     <footer class="footer">
@@ -1542,7 +1542,7 @@ function renderPaper2PWritingBooklet({ label, promptPage, startPage, modelsRange
       <div><span class="exw-qnum">Q1 (b)</span><span class="exw-qtitle">${esc(q1b)}</span></div>
       <div class="exw-meta"><span>6 mins</span><b>___ / 4</b></div>
     </div>
-    <div class="exw-tip">Pick a DIFFERENT angle from (a) &mdash; zero overlap!</div>
+    <div class="exw-tip">Completely separate event from (a)! Consequence strictly AFTER the event + exact fact + &ldquo;This meant&hellip;&rdquo; link.</div>
     <div class="exw-lines exw-lines-margin">${renderExamLines(12)}</div>
 
     <div class="exw-mini-bar"><b>Q1 CHECK:</b> <span class="chk-sq"></span> Zero causes from before the event &nbsp; <span class="chk-sq"></span> Two distinct outcomes &nbsp; <span class="chk-sq"></span> Clear &ldquo;this led to&rdquo; link</div>
@@ -1702,14 +1702,14 @@ export function renderCmePracticeAPrompt({ pm, totalPages }) {
   return renderPaper2PPromptSheet({
     label: 'Unseen Practice Paper 2A',
     subTitle: 'Conflict in the Middle East, 1945–95',
-    focusNote: 'Spans KT 1, KT 2, and KT 3 (Yom Kippur, Mandate exit, Munich, Sadat & Intifada).',
-    q1a: 'Explain one consequence of the Yom Kippur War of 1973.',
-    q1b: 'Explain one consequence of the Yom Kippur War of 1973 for superpower involvement in the Middle East.',
-    q2Stem: 'Write a narrative account analysing the key events in the end of the British Mandate and the creation of Israel, 1945–48.',
+    focusNote: 'Spans KT 1, KT 2, and KT 3 (Yom Kippur, Law of Return, creation of Israel, Munich, Sadat & Intifada).',
+    q1a: 'Explain one consequence of the Yom Kippur War (1973).',
+    q1b: 'Explain one consequence of the Law of Return (1950).',
+    q2Stem: 'Write a narrative account analysing the key events leading to the creation of the state of Israel in the years 1945–48.',
     q2Stim1: 'The bombing of the King David Hotel (July 1946)',
     q2Stim2: 'UN Resolution 181 (November 1947)',
     q3Opts: [
-      'Explain the importance of Black September and the Munich Olympics (1970–72) for international attitudes towards the Palestine issue.',
+      'Explain the importance of the Munich Olympics attack (1972) for international attitudes towards the Palestine issue.',
       'Explain the importance of President Sadat’s visit to Israel (1977) for attempts to reach peace between Egypt and Israel.',
       'Explain the importance of the First Palestinian Intifada (1987–93) for efforts to resolve the conflict.',
     ],
@@ -1728,9 +1728,9 @@ export function renderCmePracticeAWriting({ pm, totalPages }) {
     promptPage: pm.practiceASec,
     startPage: pm.practiceAWriteStart,
     modelsRange: `${pm.practiceAModelsStart}&ndash;${pm.practiceAModelsEnd}`,
-    q1a: 'Explain one consequence of the Yom Kippur War of 1973.',
-    q1b: 'Explain one consequence of the Yom Kippur War of 1973 for superpower involvement.',
-    q2Short: 'End of the British Mandate & creation of Israel, 1945–48',
+    q1a: 'Explain one consequence of the Yom Kippur War (1973).',
+    q1b: 'Explain one consequence of the Law of Return (1950).',
+    q2Short: 'Key events leading to the creation of the state of Israel, 1945–48',
     q3Hint: 'Write 2–3 tight paragraphs explaining WHAT DIFFERENCE your chosen event made for the second half of the question.',
     totalPages,
   });
@@ -1764,24 +1764,24 @@ export function renderCmePracticeAModels1({ pm, pageNo, totalPages }) {
 
     <div class="md-block md-block-padded">
       <div class="md-bhead">
-        <div><span class="ex-qnum">Q1 (b)</span><span class="md-btitle">Superpower Involvement After October 1973</span></div>
+        <div><span class="ex-qnum">Q1 (b)</span><span class="md-btitle">Law of Return (1950) &mdash; Population Surge &amp; US Aid</span></div>
         <span class="ex-marks">4 / 4 marks</span>
       </div>
       <div class="md-answer md-answer-p66">
-        <p>A second consequence was far deeper US diplomatic leadership at the expense of the Soviet Union. After the war triggered OPEC&rsquo;s oil embargo and quadrupled fuel prices, US Secretary of State Henry Kissinger launched shuttle diplomacy in 1974 and 1975 to arrange Sinai I and Sinai II pullbacks. Because Sadat believed only Washington could move Israel, Moscow lost influence over Cairo as the USA dominated peace mediation.</p>
+        <p>One consequence of the Law of Return of 1950 was massive Jewish immigration that rapidly transformed Israel&rsquo;s population. By guaranteeing automatic Israeli citizenship to Jewish immigrants worldwide, the law roughly doubled Israel&rsquo;s Jewish population within three years as Holocaust survivors and Jewish communities from Arab states arrived. This sudden growth strained housing and food into strict austerity, increasing Israel&rsquo;s reliance on vital US financial aid.</p>
       </div>
       <div class="md-why md-why-lg">
         <div class="md-why-h">FULL-MARK CHECKLIST</div>
-        <ul><li>Names OPEC embargo, Kissinger shuttle diplomacy, Sinai I &amp; II, and direct US-vs-USSR balance shift.</li></ul>
+        <ul><li>Automatic citizenship, population doubled in 3 years, housing/food austerity, and increased reliance on US financial aid.</li></ul>
       </div>
     </div>
 
     <div class="cme-upgrade-box">
-      <div class="cme-up-h">GRADE 5 &rarr; GRADE 9 UPGRADE LAB: PAPER 2A Q1 POST-WAR PRECISION</div>
-      <div class="cme-up-weak">&ldquo;On Yom Kippur in October 1973 Egypt crossed the Suez Canal using water cannons to break through the Bar-Lev Line, and Syria attacked the Golan Heights with Soviet tanks.&rdquo;</div>
+      <div class="cme-up-h">GRADE 5 &rarr; GRADE 9 UPGRADE LAB: PAPER 2A Q1 POST-EVENT PRECISION</div>
+      <div class="cme-up-weak">&ldquo;On Yom Kippur in October 1973 Egypt crossed the Suez Canal using water cannons, and in 1950 Israel passed a law letting Jews move to Israel.&rdquo;</div>
       <ul>
-        <li><b>Why this scores 0&ndash;1/4:</b> Describes <i>how the war started</i> rather than a single <b>consequence</b> after October 1973.</li>
-        <li><b>The 4/4 fix (above):</b> Jump straight past the fighting: <b>2,500&ndash;2,800 killed, 100+ jets lost, Meir&rsquo;s 1974 resignation</b>; and <b>OPEC embargo, Kissinger shuttle diplomacy, Sinai I &amp; II</b>.</li>
+        <li><b>Why this scores 0&ndash;1/4:</b> Q1(a) describes <i>how the war started</i> instead of what followed; Q1(b) only defines the law without explaining its <b>impact</b>.</li>
+        <li><b>The 4/4 fix (above):</b> Focus strictly on consequences: <b>Meir&rsquo;s 1974 resignation &amp; land-for-peace shift</b>; and <b>population doubled, austerity &amp; growing US financial aid</b>.</li>
       </ul>
     </div>
 
@@ -1790,7 +1790,7 @@ export function renderCmePracticeAModels1({ pm, pageNo, totalPages }) {
       <table class="md-diag-tbl">
         <thead><tr><th style="width:46%;">Typical Level 1 (2/4)</th><th style="width:54%;">Full-Mark Upgrade (4/4)</th></tr></thead>
         <tbody>
-          <tr><td>&ldquo;After 1973 Israel was shocked by losing lots of soldiers and America got more involved in the Middle East.&rdquo;</td><td>Replaces vague claims with <b>dated post-war facts</b>: <b>Meir&rsquo;s 1974 resignation</b>, <b>land-for-peace shift</b>, <b>OPEC 4&times; oil shock</b>, <b>Sinai I &amp; II (1974&ndash;75)</b> &amp; Moscow&rsquo;s loss of leverage.</td></tr>
+          <tr><td>&ldquo;After 1973 Israel was shocked by losing lots of soldiers, and the 1950 Law of Return brought more people to Israel.&rdquo;</td><td>Replaces vague claims with <b>dated post-event facts</b>: <b>2,500&ndash;2,800 killed, Meir&rsquo;s 1974 resignation</b>; <b>population doubled in 3 yrs, austerity &amp; US aid</b>.</td></tr>
         </tbody>
       </table>
     </div>
@@ -1798,9 +1798,9 @@ export function renderCmePracticeAModels1({ pm, pageNo, totalPages }) {
     <div class="md-check-box" style="margin-top:0;">
       <b>TICK YOUR Q1 GREEN-PEN CHECK:</b>
       <div class="md-check-row">
-        <span><span class="chk-sq"></span> Two distinct consequences</span>
-        <span><span class="chk-sq"></span> Dated post-Oct 1973 facts</span>
-        <span><span class="chk-sq"></span> &ldquo;This meant&rdquo; aftermath links</span>
+        <span><span class="chk-sq"></span> Two separate events (1973 &amp; 1950)</span>
+        <span><span class="chk-sq"></span> Exact post-event figures</span>
+        <span><span class="chk-sq"></span> &ldquo;This meant / increased&rdquo; links</span>
       </div>
     </div>
 
@@ -1824,7 +1824,7 @@ export function renderCmePracticeAModels2({ pm, pageNo, totalPages }) {
     </div>
 
     <div class="md-bhead md-bhead-top">
-      <div><span class="ex-qnum">Q2</span><span class="md-btitle">End of the British Mandate &amp; Creation of Israel, 1945&ndash;48</span></div>
+      <div><span class="ex-qnum">Q2</span><span class="md-btitle">Key Events Leading to the Creation of the State of Israel, 1945&ndash;48</span></div>
       <span class="ex-marks">8 / 8 marks</span>
     </div>
 
@@ -1887,12 +1887,12 @@ export function renderCmePracticeAModels3({ pm, pageNo, totalPages }) {
 
     <div class="md-block md-block-padded">
       <div class="md-bhead">
-        <div><span class="ex-qnum">Q3 OPT 1</span><span class="md-btitle">Black September &amp; Munich (1970&ndash;72) &rarr; International Attitudes</span></div>
+        <div><span class="ex-qnum">Q3 OPT 1</span><span class="md-btitle">Munich Olympics Attack (1972) &rarr; International Attitudes</span></div>
         <span class="ex-marks">8 / 8 marks</span>
       </div>
       <div class="md-answer md-answer-p66">
-        <p>Black September and the 1972 Munich Olympics were major turning points because they forced the world to notice Palestinian grievances while simultaneously damaging sympathy for militant tactics. In September 1970, PFLP hijackings of Western airliners to Dawson&rsquo;s Field provoked King Hussein to crush the PLO inside Jordan and expel it to Lebanon. Televised images of burning jets shocked European and American viewers, making many governments see Palestinian factions as a threat to civil aviation rather than stateless refugees, while Jordan&rsquo;s bloody crackdown exposed deep divisions inside the Arab world itself.</p>
-        <p>That negative shift deepened sharply in September 1972 when Black September gunmen seized and murdered eleven Israeli athletes during the Munich Olympics. Broadcast live to roughly 900 million people, the attack led Western leaders to back tougher counter-terrorism laws and Israeli military reprisals, hardening hostility toward Palestinian armed groups across North America and Europe. Yet paradoxically, the global spectacle also convinced some foreign observers that the Palestine issue could no longer be ignored diplomatically, helping set up Arafat&rsquo;s 1974 UN address. Therefore, 1970&ndash;72 mattered greatly for international attitudes because it combined widespread condemnation of terrorism with inescapable global awareness of Palestinian statelessness.</p>
+        <p>The September 1972 Munich Olympics attack was a decisive turning point because it provoked widespread condemnation of militant tactics across the Western world. During the Games, eight gunmen from the Black September group seized the Israeli team dormitory and killed eleven Israeli athletes and coaches while roughly 900 million people watched live on television. Shocked European and North American governments responded by introducing tougher counter-terrorism laws, improving airport security, and strengthening diplomatic backing for Israeli military reprisals against suspected bases abroad. Consequently, the attack severely damaged Western sympathy for Palestinian armed groups and shaped hostile international attitudes towards militant tactics in the Palestine issue.</p>
+        <p>Yet paradoxically, the global broadcast also forced foreign governments to accept that the unresolved Palestine issue could no longer be ignored diplomatically. Before 1972, many Western voters treated Palestinian refugees as a distant humanitarian question rather than a central political dispute. By turning the Olympics into a worldwide news story, Munich pushed newspapers, commentators, and diplomats across Europe and the United Nations to debate why stateless Palestinians demanded self-determination. That unavoidable publicity helped build momentum for Yasser Arafat&rsquo;s invitation to address the UN General Assembly in November 1974. Therefore, the Munich Olympics attack mattered greatly for international attitudes towards the Palestine issue because it combined sharp condemnation of terrorism with inescapable global awareness of Palestinian statelessness.</p>
       </div>
     </div>
 
@@ -1986,7 +1986,7 @@ export function renderCmePracticeAModels4({ pm, pageNo, totalPages }) {
 export function renderCmePracticeASelfMark({ meta, pm, qrSvg, pageNo, totalPages }) {
   const rows = [
     ['Q1(a)', '/ 4', 'Post-Oct 1973 consequence (shock/resignation) + exact fact + link.', 'KT 2.5b (pp. 28–29)'],
-    ['Q1(b)', '/ 4', 'Superpower shift (oil/Kissinger/US vs USSR) — distinct from (a).', 'KT 2.5b–3.1 (pp. 28–31)'],
+    ['Q1(b)', '/ 4', 'Law of Return 1950 (population doubled, austerity, US aid).', 'KT 1.2 (pp. 10–11)'],
     ['Q2', '/ 8', '3–4 linked phases (1945–48), 3+ aspects, stops cleanly at May 1948.', 'KT 1.1–1.2a (pp. 8–11)'],
     ['Q3 #1', '/ 8', '2–3 points tied straight to Y (attitude / peace / resolution).', 'KT 2.4, 3.1, 3.3'],
     ['Q3 #2', '/ 8', '2–3 points tied straight to Y (zero flat Q2 storytelling).', 'KT 2.4, 3.1, 3.3'],
@@ -2051,15 +2051,15 @@ export function renderCmePracticeBPrompt({ pm, totalPages }) {
   return renderPaper2PPromptSheet({
     label: 'Unseen Practice Paper 2B',
     subTitle: 'Conflict in the Middle East, 1945–95',
-    focusNote: 'Second full unseen mock (1982 Lebanon, 1988–95 peace talks, King David, Cairo/PLO & Res 242).',
-    q1a: 'Explain one consequence of Israel’s invasion of Lebanon (1982) for the PLO.',
-    q1b: 'Explain one consequence of Israel’s invasion of Lebanon (1982) for international attitudes towards Israel.',
+    focusNote: 'Second full unseen mock (1982 Lebanon, Camp David 1978, 1988–95 talks, King David, Cairo 1964 & Res 242).',
+    q1a: 'Explain one consequence of Israel’s invasion of Lebanon (1982).',
+    q1b: 'Explain one consequence of the Camp David Accords (1978).',
     q2Stem: 'Write a narrative account analysing the key events in the peace process from 1988 to 1995.',
     q2Stim1: 'Arafat’s UN speech (December 1988)',
     q2Stim2: 'The Oslo Accords (September 1993)',
     q3Opts: [
       'Explain the importance of the bombing of the King David Hotel (1946) for the end of the British Mandate in Palestine.',
-      'Explain the importance of the Cairo Conference (1964) and the growth of Fatah and the PLO for the escalation of conflict between 1964 and 1970.',
+      'Explain the importance of the Cairo Conference (1964) for the escalation of conflict in the Middle East in the years 1964–67.',
       'Explain the importance of UN Security Council Resolution 242 (1967) for attempts to negotiate peace in the Middle East.',
     ],
     writeRange: `${pm.practiceBWriteStart}&ndash;${pm.practiceBWriteEnd}`,
@@ -2077,8 +2077,8 @@ export function renderCmePracticeBWriting({ pm, totalPages }) {
     promptPage: pm.practiceBSec,
     startPage: pm.practiceBWriteStart,
     modelsRange: `${pm.practiceBModelsStart}&ndash;${pm.practiceBModelsEnd}`,
-    q1a: 'Explain one consequence of Israel’s invasion of Lebanon (1982) for the PLO.',
-    q1b: 'Explain one consequence of Israel’s invasion of Lebanon (1982) for international attitudes.',
+    q1a: 'Explain one consequence of Israel’s invasion of Lebanon (1982).',
+    q1b: 'Explain one consequence of the Camp David Accords (1978).',
     q2Short: 'The peace process from 1988 to 1995',
     q3Hint: 'Write 2–3 tight paragraphs explaining WHAT DIFFERENCE your chosen event made for the second half of the question.',
     totalPages,
@@ -2113,24 +2113,24 @@ export function renderCmePracticeBModels1({ pm, pageNo, totalPages }) {
 
     <div class="md-block md-block-padded">
       <div class="md-bhead">
-        <div><span class="ex-qnum">Q1 (b)</span><span class="md-btitle">International Attitudes &amp; Domestic Division</span></div>
+        <div><span class="ex-qnum">Q1 (b)</span><span class="md-btitle">Camp David Accords (1978) &mdash; Peace Treaty &amp; Isolation</span></div>
         <span class="ex-marks">4 / 4 marks</span>
       </div>
       <div class="md-answer md-answer-p66">
-        <p>A second consequence was severe damage to Israel&rsquo;s international image. Heavy bombing of civilian districts in West Beirut and the September 1982 Sabra and Shatila massacres, carried out by Phalangist militias inside Israeli-controlled zones, drew widespread condemnation at the UN and from the USA. Israel&rsquo;s own Kahan Commission found Defence Minister Ariel Sharon indirectly responsible in 1983, deepening protests inside Israel and sympathy for Palestinians abroad.</p>
+        <p>One consequence of the Camp David Accords of September 1978 was the first formal peace treaty between Israel and an Arab state. The framework led directly to the March 1979 Treaty of Washington, in which Israel agreed to withdraw from Sinai in return for full Egyptian diplomatic recognition. However, this separate peace outraged neighbouring Arab governments, resulting in Egypt&rsquo;s suspension from the Arab League and leaving Sadat isolated regionally.</p>
       </div>
       <div class="md-why md-why-lg">
         <div class="md-why-h">FULL-MARK CHECKLIST</div>
-        <ul><li>Accurate attribution (Phalangist militias + Kahan Commission 1983), UN/US criticism, and clear impact link.</li></ul>
+        <ul><li>March 1979 Treaty of Washington, Sinai withdrawal for recognition, Egypt suspended from the Arab League, regional isolation.</li></ul>
       </div>
     </div>
 
     <div class="cme-upgrade-box">
       <div class="cme-up-h">GRADE 5 &rarr; GRADE 9 UPGRADE LAB: PAPER 2B Q1 CAUSES VS CONSEQUENCES</div>
-      <div class="cme-up-weak">&ldquo;Israel invaded Lebanon in June 1982 because Abu Nidal gunmen shot the Israeli ambassador in London and PLO fighters fired rockets across the northern border into Galilee towns.&rdquo;</div>
+      <div class="cme-up-weak">&ldquo;Israel invaded Lebanon in June 1982 because of PLO rockets in Galilee, and President Sadat flew to Jerusalem in 1977 because he wanted peace with Israel.&rdquo;</div>
       <ul>
-        <li><b>Why this scores 0/4:</b> Every fact explains <i>why</i> Israel invaded in June 1982 (<b>causes</b>), not a single <b>consequence</b> after the invasion!</li>
-        <li><b>The 4/4 fix (above):</b> Start straight after June 1982: <b>~14,000 PLO evacuated to Tunis</b>; <b>Sabra &amp; Shatila</b> accurately attributed to Phalangist militias + <b>Kahan Commission (1983)</b>.</li>
+        <li><b>Why this scores 0/4:</b> Every fact happened <i>before</i> June 1982 or September 1978 (<b>causes</b>), not a single <b>consequence</b> after either event!</li>
+        <li><b>The 4/4 fix (above):</b> Start straight after each event: <b>~14,000 PLO evacuated to Tunis</b>; <b>1979 Treaty of Washington, Sinai return &amp; Egypt&rsquo;s Arab League suspension</b>.</li>
       </ul>
     </div>
 
@@ -2139,7 +2139,7 @@ export function renderCmePracticeBModels1({ pm, pageNo, totalPages }) {
       <table class="md-diag-tbl">
         <thead><tr><th style="width:46%;">Typical Level 1 (2/4)</th><th style="width:54%;">Full-Mark Upgrade (4/4)</th></tr></thead>
         <tbody>
-          <tr><td>&ldquo;The PLO had to leave Lebanon and lots of countries were angry with Israel about the fighting in Beirut.&rdquo;</td><td>Adds <b>exact scale, location &amp; attribution</b>: <b>~14,000 to Tunis</b>, <b>Phalangist militias at Sabra &amp; Shatila (Sept 1982)</b>, UN/US criticism &amp; <b>1983 Kahan Commission</b>.</td></tr>
+          <tr><td>&ldquo;The PLO had to leave Lebanon and Egypt and Israel agreed to be friends after Camp David.&rdquo;</td><td>Adds <b>exact dates, treaties &amp; fallout</b>: <b>~14,000 to Tunis (1982)</b>; <b>Treaty of Washington (Mar 1979), Sinai withdrawal &amp; Arab League suspension</b>.</td></tr>
         </tbody>
       </table>
     </div>
@@ -2147,9 +2147,9 @@ export function renderCmePracticeBModels1({ pm, pageNo, totalPages }) {
     <div class="md-check-box" style="margin-top:0;">
       <b>TICK YOUR Q1 GREEN-PEN CHECK:</b>
       <div class="md-check-row">
-        <span><span class="chk-sq"></span> PLO impact separate from world image</span>
-        <span><span class="chk-sq"></span> Accurate Sabra &amp; Shatila attribution</span>
-        <span><span class="chk-sq"></span> Post-1982 consequences only</span>
+        <span><span class="chk-sq"></span> Two separate events (1982 &amp; 1978)</span>
+        <span><span class="chk-sq"></span> Named treaty &amp; Arab League link</span>
+        <span><span class="chk-sq"></span> Zero pre-event causes</span>
       </div>
     </div>
 
@@ -2247,12 +2247,12 @@ export function renderCmePracticeBModels3({ pm, pageNo, totalPages }) {
 
     <div class="md-block md-block-padded">
       <div class="md-bhead">
-        <div><span class="ex-qnum">Q3 OPT 2</span><span class="md-btitle">Cairo Conference (1964) &amp; Fatah/PLO &rarr; Escalation 1964&ndash;70</span></div>
+        <div><span class="ex-qnum">Q3 OPT 2</span><span class="md-btitle">Cairo Conference (1964) &rarr; Escalation of Conflict, 1964&ndash;67</span></div>
         <span class="ex-marks">8 / 8 marks</span>
       </div>
       <div class="md-answer md-answer-p66">
-        <p>The 1964 Cairo Conference and growth of Fatah and the PLO mattered greatly because they shifted the conflict from state-to-state rivalry into cross-border guerrilla escalation. Arab leaders founded the PLO under Ahmad Shukeiri in 1964 to channel Palestinian nationalism, while Yasser Arafat&rsquo;s rival Fatah group launched armed raids into Israel from January 1965. Fatah aimed to provoke Israeli reprisals and drag reluctant Arab armies into war, contributing to rising border clashes including the November 1966 Israeli raid on Samu in Jordan and the April 1967 Syrian air battle that helped spark the Six-Day War.</p>
-        <p>After regular Arab armies suffered rapid defeat in June 1967, independent Palestinian resistance surged further and broke free from Arab state control. Following the March 1968 Battle of Karameh, thousands of recruits joined Fatah, allowing Arafat to take over the PLO in 1969 as chairman. Armed operations and PFLP hijackings launched from Jordan then provoked Israeli cross-border strikes and King Hussein&rsquo;s September 1970 Black September crackdown. Consequently, these organisations mattered crucially for escalating conflict between 1964 and 1970 because they added a determined, autonomous actor beyond Arab governments&rsquo; direct control.</p>
+        <p>The January 1964 Cairo Conference was deeply important because it turned separate Arab complaints into coordinated political and military pressure against Israel. Hosted by Egyptian President Gamal Abdel Nasser, Arab League leaders agreed to create the Palestine Liberation Organization under Ahmad Shukeiri and establish a Unified Arab Command to coordinate armies across neighbouring borders. Even though Arab governments remained divided in practice, uniting behind these new bodies raised rhetoric across the region and alarmed Israeli defence planners, who feared facing a more organised coalition. This meant the conference directly sharpened regional suspicion and helped drive the escalation of conflict in the Middle East in the years 1964&ndash;67.</p>
+        <p>Even more immediately, delegates at Cairo approved plans to divert the headwaters of the River Jordan away from Israel&rsquo;s newly built National Water Carrier. Water was vital for Israeli farming and expanding towns, so Israel treated Arab diversion works along the Syrian frontier as a serious threat to survival. Israeli artillery and air strikes destroyed Syrian engineering sites between 1964 and 1966, triggering tit-for-tat clashes, Syria&rsquo;s growing backing for cross-border raids, and the April 1967 air battle that swept away restraint. Therefore, the Cairo Conference mattered hugely for the escalation of conflict in the Middle East in the years 1964&ndash;67 because its military plans and water-diversion scheme sparked border fighting that built directly toward the Six-Day War.</p>
       </div>
     </div>
 
@@ -2350,7 +2350,7 @@ export function renderCmePracticeBModels4({ pm, pageNo, totalPages }) {
 export function renderCmePracticeBSelfMark({ meta, pm, qrSvg, pageNo, totalPages }) {
   const rows = [
     ['Q1(a)', '/ 4', 'PLO Tunis evacuation (~14k), lost border base, diplomatic shift.', 'KT 3.2 (pp. 32–33)'],
-    ['Q1(b)', '/ 4', 'World reaction, Sabra/Shatila attribution, Kahan 1983, UN/US.', 'KT 3.2 (pp. 32–33)'],
+    ['Q1(b)', '/ 4', 'Camp David 1978 → Treaty of Washington 1979, Sinai & Arab League.', 'KT 3.1 (pp. 30–31)'],
     ['Q2', '/ 8', '1988 UN &rarr; Gulf War/Madrid &rarr; Oslo I &rarr; Jordan &rarr; Oslo II/1995.', 'KT 3.3–3.4 (pp. 34–37)'],
     ['Q3 #1', '/ 8', '2–3 points tied straight to Y (Mandate / escalation / peace).', 'KT 1.1 / 2.1, 2.4 / 2.3'],
     ['Q3 #2', '/ 8', '2–3 points tied straight to Y (zero flat storytelling).', 'KT 1.1 / 2.1, 2.4 / 2.3'],

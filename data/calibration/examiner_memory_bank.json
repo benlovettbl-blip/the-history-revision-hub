@@ -166,7 +166,7 @@
     },
     "edexcel_12m_explain": {
       "status": "LOCKED",
-      "applies_to": ["Edexcel Paper 1 Q4 (12m)", "Edexcel Paper 2B Q2 (12m)", "Edexcel Paper 3 Q2 (12m)"],
+      "applies_to": ["Edexcel Paper 1 Q4 (12m)", "Edexcel Paper 2B Q2 (12m)", "Edexcel Paper 3 Q2(a) or Q2(b) (12m, choose ONE — Summer 2025+)"],
       "timed_exam_minutes": 18,
       "marking_mode": "Level of Response best-fit (AO2 before AO1; 3 aspects ceiling at 8/12)",
       "word_budget": {
@@ -175,6 +175,7 @@
         "low_tier": { "min": 55, "max": 95, "note": "4-5/12 (L1/L2): descriptive or simple unsupported points." }
       },
       "examiner_rules": [
+        "From Summer 2025+, Paper 3 Question 2 offers EITHER Q2(a) OR Q2(b) (12m each, pick ONE only — never both; 52m total in 1 hr 30 mins).",
         "Strictly 3 developed PEEL paragraphs covering 3 distinct aspects of content—no separate 4th conclusion and no prioritising of causes.",
         "PEEL Bookend Technique: mirror the exact words of the question at the start of each paragraph (Point) AND in an unmistakable wrap-up Link/mini-judgement at the end ('Therefore, this caused [question words] because...'), giving ~6 question echoes across the answer.",
         "Fewer than 3 aspects of content caps even analytical responses at 8/12."

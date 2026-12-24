@@ -87,6 +87,14 @@
           "lockedLessonIds": ["lesson_3_1"]
         },
         {
+          "slotId": "p3_q2",
+          "slotGroup": "p3_q2",
+          "stem": "Explain why the Weimar Republic faced major challenges in the years 1919–23.",
+          "stimulusHint": "The Treaty of Versailles 1919 French occupation of the Ruhr 1923 Spartacists Kapp Putsch hyperinflation",
+          "lockedKtId": "key-topic-1",
+          "lockedLessonIds": ["lesson_1_2"]
+        },
+        {
           "slotId": "p3_q3a",
           "slotGroup": "p3_q3a",
           "stem": "How useful are Sources B and C for an enquiry into the persecution of Jewish people in Nazi Germany in the years 1933–39?",
@@ -131,13 +139,13 @@
         {
           "slotId": "p2p_q1b",
           "slotGroup": "p2p_q1",
-          "stem": "Explain one consequence of the Yom Kippur War (1973) for superpower involvement in the Middle East.",
-          "lockedLessonId": "lesson_8"
+          "stem": "Explain one consequence of the Law of Return (1950).",
+          "lockedLessonId": "lesson_2"
         },
         {
           "slotId": "p2p_q2",
           "slotGroup": "p2p_q2",
-          "stem": "Write a narrative account analysing the key events in the end of the British Mandate and the creation of Israel, 1945–48.",
+          "stem": "Write a narrative account analysing the key events leading to the creation of the state of Israel in the years 1945–48.",
           "stimulusHint": "King David Hotel bombing 1946 UN Resolution 181 1947 civil war May 1948 declaration",
           "lockedKtId": "key-topic-1",
           "lockedLessonIds": ["lesson_1", "lesson_2"]
@@ -145,7 +153,7 @@
         {
           "slotId": "p2p_q3",
           "slotGroup": "p2p_q3",
-          "stem": "Explain the importance of the Black September conflict and the Munich Olympics (1970–72) for international attitudes towards the Palestine issue.",
+          "stem": "Explain the importance of the Munich Olympics attack (1972) for international attitudes towards the Palestine issue.",
           "lockedKtId": "key-topic-2",
           "lockedLessonIds": ["lesson_7"]
         },
@@ -174,14 +182,14 @@
         {
           "slotId": "p2p_q1a",
           "slotGroup": "p2p_q1",
-          "stem": "Explain one consequence of Israel’s invasion of Lebanon (1982) for the PLO.",
+          "stem": "Explain one consequence of Israel’s invasion of Lebanon (1982).",
           "lockedLessonId": "lesson_10"
         },
         {
           "slotId": "p2p_q1b",
           "slotGroup": "p2p_q1",
-          "stem": "Explain one consequence of Israel’s invasion of Lebanon (1982) for international attitudes towards Israel.",
-          "lockedLessonId": "lesson_10"
+          "stem": "Explain one consequence of the Camp David Accords (1978).",
+          "lockedLessonId": "lesson_9"
         },
         {
           "slotId": "p2p_q2",
@@ -201,9 +209,9 @@
         {
           "slotId": "p2p_q3",
           "slotGroup": "p2p_q3",
-          "stem": "Explain the importance of the Cairo Conference (1964) and the growth of Fatah and the PLO for the escalation of conflict between 1964 and 1970.",
+          "stem": "Explain the importance of the Cairo Conference (1964) for the escalation of conflict in the Middle East in the years 1964–67.",
           "lockedKtId": "key-topic-2",
-          "lockedLessonIds": ["lesson_4", "lesson_7"]
+          "lockedLessonIds": ["lesson_4"]
         },
         {
           "slotId": "p2p_q3",

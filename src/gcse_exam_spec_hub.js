@@ -635,7 +635,7 @@ const PAPER_BLUEPRINTS = {
     pairedUnitId: null,
     pairedLabel: '',
     choiceAlert:
-      'No Optional Questions: Answer ALL 6 parts (Q1 to Q3d). Protect 34 mins at the end for Q3(d) (16m + 4 SPaG = 20 marks)!',
+      'Q2 Choice Rule (2025/2026+): Answer EITHER Q2(a) OR Q2(b) (never both — 12 marks). Answer ALL parts in Section B, protecting 30–34 mins for Q3(d) (16m + 4 SPaG = 20 marks)!',
     slots: [
       {
         id: 'rsu_q1',
@@ -647,7 +647,7 @@ const PAPER_BLUEPRINTS = {
       },
       {
         id: 'rsu_q2',
-        qNum: 'Q2',
+        qNum: 'Q2(a) or Q2(b)',
         marksLabel: '12m · 18m',
         stem: 'Explain why…',
         formula: '3 PEEL paragraphs (2 stimulus + 1 own factor; max 8/12 without). No 4th conclusion — finish EVERY paragraph with a mini-judgement back to the exact question.',
@@ -697,7 +697,7 @@ const PAPER_BLUEPRINTS = {
     pairedUnitId: null,
     pairedLabel: '',
     choiceAlert:
-      'No Optional Questions: Answer ALL 6 parts (Q1 to Q3d). Protect 35 mins at the end for Q3(d) (16m + 4 SPaG = 20 marks)!',
+      'Q2 Choice Rule (2025/2026+): Answer EITHER Q2(a) OR Q2(b) (never both — 12 marks). Answer ALL parts in Section B, protecting 30–34 mins for Q3(d) (16m + 4 SPaG = 20 marks)!',
     slots: [
       {
         id: 'mc_q1',
@@ -709,7 +709,7 @@ const PAPER_BLUEPRINTS = {
       },
       {
         id: 'mc_q2',
-        qNum: 'Q2',
+        qNum: 'Q2(a) or Q2(b)',
         marksLabel: '12m · 18m',
         stem: 'Explain why…',
         formula: '3 PEEL paragraphs (2 stimulus + 1 own factor; max 8/12 without). No 4th conclusion — finish EVERY paragraph with a mini-judgement back to the exact question.',
@@ -759,7 +759,7 @@ const PAPER_BLUEPRINTS = {
     pairedUnitId: null,
     pairedLabel: '',
     choiceAlert:
-      'No Optional Questions: Answer ALL 6 parts (Q1 to Q3d). Protect 34 mins at the end for Q3(d) (16m + 4 SPaG = 20 marks)!',
+      'Q2 Choice Rule (2025/2026+): Answer EITHER Q2(a) OR Q2(b) (never both — 12 marks). Answer ALL parts in Section B, protecting 30–34 mins for Q3(d) (16m + 4 SPaG = 20 marks)!',
     slots: [
       {
         id: 'wng_q1',
@@ -771,7 +771,7 @@ const PAPER_BLUEPRINTS = {
       },
       {
         id: 'wng_q2',
-        qNum: 'Q2',
+        qNum: 'Q2(a) or Q2(b)',
         marksLabel: '12m · 18m',
         stem: 'Explain why…',
         formula: '3 PEEL paragraphs (2 stimulus + 1 own factor; max 8/12 without). No 4th conclusion — finish EVERY paragraph with a mini-judgement back to the exact question.',
@@ -821,7 +821,7 @@ const PAPER_BLUEPRINTS = {
     pairedUnitId: null,
     pairedLabel: '',
     choiceAlert:
-      'No Optional Questions: Answer ALL 6 parts (Q1 to Q3d). Protect 34 mins at the end for Q3(d) (16m + 4 SPaG = 20 marks)!',
+      'Q2 Choice Rule (2025/2026+): Answer EITHER Q2(a) OR Q2(b) (never both — 12 marks). Answer ALL parts in Section B, protecting 30–34 mins for Q3(d) (16m + 4 SPaG = 20 marks)!',
     slots: [
       {
         id: 'usa_q1',
@@ -833,7 +833,7 @@ const PAPER_BLUEPRINTS = {
       },
       {
         id: 'usa_q2',
-        qNum: 'Q2',
+        qNum: 'Q2(a) or Q2(b)',
         marksLabel: '12m · 18m',
         stem: 'Explain why…',
         formula: '3 PEEL paragraphs (2 stimulus + 1 own factor; max 8/12 without). No 4th conclusion — finish EVERY paragraph with a mini-judgement back to the exact question.',
