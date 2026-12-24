@@ -76,6 +76,115 @@ const UNITS = {
     },
     altPrefix: 'Edexcel GCSE History Weimar and Nazi Germany 1918-39 1-Min Knowledge and Blurt Revision Book',
   },
+  cme_new: {
+    unitId: 'cme_new',
+    slug: 'conflict-in-the-middle-east',
+    paperPill: 'EDEXCEL GCSE (9–1) · PAPER 2P',
+    shortTitle: 'Conflict in the Middle East',
+    subtitle: '1945–1995 · Option P5 (1HI0/P5) · Updated for 2026+ Exams',
+    pages: 96,
+    spreads: 16,
+    ktSpan: 'KT 1–KT 3',
+    previewDir: path.join(ROOT, 'temp_backups', 'kdp_tmp_cme_new', 'previews'),
+    otherPreviewDir: path.join(ROOT, 'temp_backups', 'kdp_previews_eee'),
+    otherTitle: 'Early Elizabethan England (Paper 2B)',
+    otherMeta: '96p · 12 Spreads · 4 Maps · 2 Unseen Mocks',
+    shots: {
+      leftSpread: 'p06_spread01_knowledge.png',
+      rightSpread: 'p07_spread01_blurt.png',
+      card1: 'p42_atlas.png',
+      card2: 'p44_quiz_kt1_1.png',
+      card3: 'p62_practice_secA.png',
+      card4: 'p58_models_1.png',
+      cover: 'cover_front.png',
+    },
+    module3Headline: '4-Map Atlas, 120 Quizzes, 2 Unseen Mocks & Grade 9 Models',
+    module3Cards: [
+      { tag: '4-MAP TERRITORIAL ATLAS', title: '1947–1995 Maps & Terms', sub: 'Original Natural Earth maps (1947, 1949, 1967, 1995 Oslo II) plus balanced terminology & UN resolutions.' },
+      { tag: '120 QUICK-FIRE Qs + KEY', title: 'Tiered Retrieval Quizzes', sub: '1-line & 2-line recall across KT 1–KT 3 + three Mixed-KT Challenges + complete Answer Key.' },
+      { tag: '2 UNSEEN MOCKS · 16 WRITING PP.', title: 'Two Full Paper 2P Mocks', sub: 'TWO 32-mark 2026+ unseen papers (55 mins each) with 16 ruled writing pages & Feedback QRs.' },
+      { tag: 'LEVEL 3 / GRADE 9 MODELS', title: 'Annotated Answers & Labs', sub: 'Calibrated Q1(a)/(b), Q2 & Q3 answers with Grade 5→9 Upgrade Labs, Plans & traps to avoid.' },
+    ],
+    mockFeatureRow: 'TWO Full Unseen Practice Papers + 16 ruled exam writing pages',
+    modelFeatureRow: 'Annotated Level 3 / Grade 9 models + Grade 5→9 Labs & Feedback QRs',
+    archiveFeatureRow: '100% genuine museum archives & Natural Earth maps (zero AI art)',
+    seriesNote: '<b>Complete Your Edexcel Course:</b> Medicine Through Time (P1), Weimar &amp; Nazi Germany (P3), Cold War (P2P), Early Elizabethan England (P2B) &amp; Conflict in the Middle East (P2P) — Crime &amp; Punishment next.',
+    altPrefix: 'Edexcel GCSE Middle East 1945-95 1-Min Knowledge & Blurt Book',
+    module3Alt: '4-Map Middle East atlas, 120 quiz questions, 2 unseen Paper 2P mocks and Grade 9 models',
+  },
+  gcse_cold_war: {
+    unitId: 'gcse_cold_war',
+    slug: 'superpower-relations-and-the-cold-war',
+    paperPill: 'EDEXCEL GCSE (9–1) · PAPER 2P',
+    pillTitle: 'Cold War (1941–91)',
+    shortTitle: 'Superpower Relations & the Cold War',
+    subtitle: '1941–1991 · Option P4 (1HI0/P4) · Updated for 2026+ Exams',
+    pages: 96,
+    spreads: 12,
+    ktSpan: 'KT 1–KT 3',
+    previewDir: path.join(ROOT, 'temp_backups', 'kdp_preview_gcse_cold_war'),
+    otherPreviewDir: path.join(ROOT, 'temp_backups', 'kdp_previews_eee'),
+    otherTitle: 'Early Elizabethan England (Paper 2B)',
+    otherMeta: '96p · 12 Spreads · 4 Maps · 2 Unseen Mocks',
+    shots: {
+      leftSpread: 'p06_spread01_knowledge.png',
+      rightSpread: 'p07_spread01_blurt.png',
+      card1: 'p34_atlas_1.png',
+      card2: 'p42_quiz_kt1_1.png',
+      card3: 'p60_practice_secA.png',
+      card4: 'p56_models_1.png',
+      cover: 'cover_front.png',
+    },
+    module3Headline: '6-Map Atlas, 120 Quizzes, 2 Unseen Mocks & Grade 9 Models',
+    module3Cards: [
+      { tag: '6-MAP ATLAS & TRAP BUSTER', title: 'Cold War Maps & Summits', sub: '6 original Natural Earth maps (1945–91), Summits & Leaders wave plus Examiner Trap Buster.' },
+      { tag: '120 QUICK-FIRE Qs + KEY', title: 'Tiered Retrieval Quizzes', sub: '1-line & 2-line recall across KT 1–KT 3 + three Mixed-KT Challenges + complete Answer Key.' },
+      { tag: '2 UNSEEN MOCKS · 16 WRITING PP.', title: 'Two Full Paper 2P Mocks', sub: 'TWO 32-mark 2026+ unseen papers (55 mins each) with 16 ruled writing pages & Feedback QRs.' },
+      { tag: 'LEVEL 3 / GRADE 9 MODELS', title: 'Annotated Answers & Labs', sub: 'Calibrated Q1(a)/(b), Q2 & Q3 answers with Grade 5→9 Upgrade Labs & live Feedback QRs.' },
+    ],
+    mockFeatureRow: 'TWO Full Unseen Practice Papers + 16 ruled exam writing pages',
+    modelFeatureRow: 'Annotated Level 3 / Grade 9 models + Grade 5→9 Labs & Feedback QRs',
+    archiveFeatureRow: '100% genuine museum archives & Natural Earth maps (zero AI art)',
+    seriesNote: '<b>Complete Your Edexcel Course:</b> Pair Cold War (P2P) with Early Elizabethan England (P2B), Medicine Through Time (P1), Weimar &amp; Nazi Germany (P3) &amp; Conflict in the Middle East (P2P).',
+    altPrefix: 'Edexcel GCSE Cold War 1941-91 1-Min Knowledge & Blurt Book',
+    module3Alt: '6-Map Cold War atlas, 120 quiz questions, 2 unseen Paper 2P mocks and Grade 9 models',
+  },
+  eee: {
+    unitId: 'eee',
+    slug: 'early-elizabethan-england',
+    paperPill: 'EDEXCEL GCSE (9–1) · PAPER 2B',
+    shortTitle: 'Early Elizabethan England',
+    subtitle: '1558–1588 · Option B4 (1HI0/B4) · Updated for 2026+ Exams',
+    pages: 96,
+    spreads: 12,
+    ktSpan: 'KT 1–KT 3',
+    previewDir: path.join(ROOT, 'temp_backups', 'kdp_previews_eee'),
+    otherPreviewDir: path.join(ROOT, 'temp_backups', 'kdp_preview_gcse_cold_war'),
+    otherTitle: 'Superpower Relations & the Cold War (Paper 2P)',
+    otherMeta: '96p · 12 Spreads · 6 Maps · 2 Unseen Mocks',
+    shots: {
+      leftSpread: 'p06_spread01_knowledge.png',
+      rightSpread: 'p07_spread01_blurt.png',
+      card1: 'p34_atlas_1.png',
+      card2: 'p40_quiz_kt1_1.png',
+      card3: 'p60_practice_secA.png',
+      card4: 'p54_models_1.png',
+      cover: 'cover_front.png',
+    },
+    module3Headline: '4-Map Atlas, Plot Matrices, 2 Unseen Mocks & Grade 9 Models',
+    module3Cards: [
+      { tag: '4-MAP ATLAS & MATRICES', title: 'Armada, Plots & Essay Lab', sub: '4 original Natural Earth maps (Armada, Drake, Roanoke), 4-Plot Matrix & 12-Topic Essay Lab.' },
+      { tag: '120 QUICK-FIRE Qs + KEY', title: 'Tiered Retrieval Quizzes', sub: '1-line & 2-line recall across KT 1–KT 3 + three Mixed-KT Challenges + complete Answer Key.' },
+      { tag: '2 UNSEEN MOCKS · 16 WRITING PP.', title: 'Two Full Paper 2B Mocks', sub: 'TWO 32-mark 2026+ unseen papers (55 mins each) with 16 ruled writing pages & Feedback QRs.' },
+      { tag: 'LEVEL 4 / GRADE 9 MODELS', title: 'Annotated Answers & Labs', sub: 'Calibrated Q1(a)/(b), Q2 (12m) & Q3/4 (16m) models teaching the 2024+ 3-Aspect rule & QRs.' },
+    ],
+    mockFeatureRow: 'TWO Full Unseen Practice Papers + 16 ruled exam writing pages',
+    modelFeatureRow: 'Annotated Level 4 / Grade 9 models + 3-Aspect Labs & Feedback QRs',
+    archiveFeatureRow: '100% genuine museum archives & Natural Earth maps (zero AI art)',
+    seriesNote: '<b>Complete Your Edexcel Course:</b> Pair Early Elizabethan England (P2B) with Cold War (P2P) or Middle East (P2P), plus Medicine Through Time (P1) &amp; Weimar &amp; Nazi Germany (P3).',
+    altPrefix: 'Edexcel GCSE Early Elizabethan England 1-Min Knowledge & Blurt',
+    module3Alt: '4-Map Elizabethan atlas, 120 quiz questions, 2 unseen Paper 2B mocks and Grade 9 models',
+  },
 };
 
 function esc(s) {
@@ -248,7 +357,7 @@ function htmlModule1({ cfg, logoUri, leftUri, rightUri }) {
   <div class="canvas">
     <header class="mast">
       <div class="brand"><img src="${logoUri}"><div class="brand-word">History<span>Step</span></div></div>
-      <div class="pill">${esc(cfg.paperPill)} &middot; ${esc(cfg.shortTitle)}</div>
+      <div class="pill">${esc(cfg.paperPill)} &middot; ${esc(cfg.pillTitle || cfg.shortTitle)}</div>
     </header>
     <div class="hero">
       <div class="kicker">STOP HIGHLIGHTING &middot; START REMEMBERING</div>
@@ -431,17 +540,18 @@ function htmlModule2({ cfg, logoUri, mobileColorUri }) {
 }
 
 // MODULE 3 (970x600): Inside the Exam Toolkit (4 Real Interior Page Snapshots)
-function htmlModule3({ cfg, logoUri, quizUri, whosWhoUri, mockUri, modelUri }) {
-  const cards = [
-    { img: quizUri, tag: '120 QUICK-FIRE Qs + KEY', title: 'Tiered Retrieval Quizzes', sub: '1-line & 2-line recall across every Key Topic + Mixed-Topic Challenges + full Answer Key.' },
-    { img: whosWhoUri, tag: '20 FIGURES + 15 DATES', title: 'Who’s Who & Anchor Dates', sub: 'Exact names, dates, breakthroughs & examiner takeaways built to cover and self-test.' },
-    { img: mockUri, tag: '52 MARKS + 8 WRITING PAGES', title: 'Full Unseen Practice Paper', sub: 'Authentic 2026+ exam paper with genuine museum sources + 8 pre-labelled ruled exam pages.' },
-    { img: modelUri, tag: 'LEVEL 4 / GRADE 9 MODELS', title: 'Annotated Worked Answers', sub: 'Calibrated top-band answers showing WHY they score, traps to avoid & live Feedback QR.' },
+function htmlModule3({ cfg, logoUri, cardUris }) {
+  const defaultCards = [
+    { tag: '120 QUICK-FIRE Qs + KEY', title: 'Tiered Retrieval Quizzes', sub: '1-line & 2-line recall across every Key Topic + Mixed-Topic Challenges + full Answer Key.' },
+    { tag: '20 FIGURES + 15 DATES', title: 'Who’s Who & Anchor Dates', sub: 'Exact names, dates, breakthroughs & examiner takeaways built to cover and self-test.' },
+    { tag: '52 MARKS + 8 WRITING PAGES', title: 'Full Unseen Practice Paper', sub: 'Authentic 2026+ exam paper with genuine museum sources + 8 pre-labelled ruled exam pages.' },
+    { tag: 'LEVEL 4 / GRADE 9 MODELS', title: 'Annotated Worked Answers', sub: 'Calibrated top-band answers showing WHY they score, traps to avoid & live Feedback QR.' },
   ];
+  const cards = (cfg.module3Cards || defaultCards).map((c, idx) => ({ ...c, img: cardUris[idx] }));
   return `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><style>
     ${baseCss()}
     .hero { text-align: center; padding: 14px 30px 10px; }
-    .hero h1 { font-family: 'Lora', Georgia, serif; font-size: 26px; line-height: 1.12; color: #0f243e; margin-bottom: 4px; }
+    .hero h1 { font-family: 'Lora', Georgia, serif; font-size: 25px; line-height: 1.12; color: #0f243e; margin-bottom: 4px; }
     .hero p { font-size: 12.8px; color: #334155; }
     .grid {
       flex: 1;
@@ -491,7 +601,7 @@ function htmlModule3({ cfg, logoUri, quizUri, whosWhoUri, mockUri, modelUri }) {
       <div class="pill">REAL INTERIOR PAGES &middot; ${cfg.pages} PAGES (A4)</div>
     </header>
     <div class="hero">
-      <h1>More Than Notes: Quizzes, Who’s Who, Unseen Mock &amp; Grade 9 Models</h1>
+      <h1>${esc(cfg.module3Headline || 'More Than Notes: Quizzes, Who’s Who, Unseen Mock & Grade 9 Models')}</h1>
       <p>Everything needed for ${esc(cfg.shortTitle)} (${esc(cfg.ktSpan)}) inside one structured, non-overwhelming workbook:</p>
     </div>
     <div class="grid">
@@ -522,9 +632,9 @@ function htmlModule4({ cfg, logoUri, coverUri, otherCoverUri }) {
     ['Free 1-Min British Studio Audio QR on every topic (zero logins)', true, false],
     ['Interactive mobile Hide & Blurt mode + live captions', true, false],
     ['120 tiered Quick-Fire Quiz questions + complete Answer Key', true, 'Partial'],
-    ['Full Unseen Practice Paper + 8 ruled exam writing pages', true, 'Sold separately'],
-    ['Annotated Level 4 / Grade 9 models + instant Mock Feedback QR', true, false],
-    ['100% genuine museum archives (zero AI-generated artwork)', true, 'Varies'],
+    [cfg.mockFeatureRow || 'Full Unseen Practice Paper + 8 ruled exam writing pages', true, 'Sold separately'],
+    [cfg.modelFeatureRow || 'Annotated Level 4 / Grade 9 models + instant Mock Feedback QR', true, false],
+    [cfg.archiveFeatureRow || '100% genuine museum archives (zero AI-generated artwork)', true, 'Varies'],
   ];
   return `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><style>
     ${baseCss()}
@@ -641,7 +751,7 @@ function htmlModule4({ cfg, logoUri, coverUri, otherCoverUri }) {
           </div>
         </div>
         <div class="series-note">
-          <b>Expanding Across All Edexcel Units:</b> Conflict in the Middle East, Early Elizabethan England, Superpower Relations &amp; the Cold War, and Crime &amp; Punishment joining the series.
+          ${cfg.seriesNote || '<b>Expanding Across All Edexcel Units:</b> Conflict in the Middle East, Early Elizabethan England, Superpower Relations &amp; the Cold War, and Crime &amp; Punishment joining the series.'}
         </div>
       </div>
     </div>
@@ -666,17 +776,20 @@ async function buildUnitAPlus(unitId) {
   const mobileColorUri = await toDataUri(path.join(ROOT, 'scripts', 'assets', 'kdp', `mobile_recap_${unitId}.png`), 700);
   const leftUri = await toDataUri(path.join(cfg.previewDir, cfg.shots.leftSpread), 700);
   const rightUri = await toDataUri(path.join(cfg.previewDir, cfg.shots.rightSpread), 700);
-  const whosWhoUri = await toDataUri(path.join(cfg.previewDir, cfg.shots.whosWho), 600);
-  const quizUri = await toDataUri(path.join(cfg.previewDir, cfg.shots.quiz), 600);
-  const mockUri = await toDataUri(path.join(cfg.previewDir, cfg.shots.mock), 600);
-  const modelUri = await toDataUri(path.join(cfg.previewDir, cfg.shots.model), 600);
+  const cardFiles = cfg.shots.card1
+    ? [cfg.shots.card1, cfg.shots.card2, cfg.shots.card3, cfg.shots.card4]
+    : [cfg.shots.quiz, cfg.shots.whosWho, cfg.shots.mock, cfg.shots.model];
+  const cardUris = [];
+  for (const f of cardFiles) {
+    cardUris.push(await toDataUri(path.join(cfg.previewDir, f), 600));
+  }
   const coverUri = await toDataUri(path.join(cfg.previewDir, cfg.shots.cover), 600);
   const otherCoverUri = await toDataUri(path.join(cfg.otherPreviewDir, 'cover_front.png'), 600);
 
   const modules = [
     { file: '01_aplus_facing_spread_970x600.png', html: htmlModule1({ cfg, logoUri, leftUri, rightUri }) },
     { file: '02_aplus_qr_audio_app_970x600.png', html: htmlModule2({ cfg, logoUri, mobileColorUri }) },
-    { file: '03_aplus_inside_pages_970x600.png', html: htmlModule3({ cfg, logoUri, quizUri, whosWhoUri, mockUri, modelUri }) },
+    { file: '03_aplus_inside_pages_970x600.png', html: htmlModule3({ cfg, logoUri, cardUris }) },
     { file: '04_aplus_comparison_series_970x600.png', html: htmlModule4({ cfg, logoUri, coverUri, otherCoverUri }) },
   ];
 
@@ -749,7 +862,7 @@ Click **Add Module** → choose **Standard Image Header With Text** (uses \`970 
 | :---: | :--- | :--- |
 | **Module 1** | \`01_aplus_facing_spread_970x600.png\` | \`${cfg.altPrefix} facing notes and blank blurt spread\` |
 | **Module 2** | \`02_aplus_qr_audio_app_970x600.png\` | \`Free QR 1-minute British Studio audio and interactive Hide and Blurt app\` |
-| **Module 3** | \`03_aplus_inside_pages_970x600.png\` | \`120 GCSE History quiz questions, Who's Who, unseen mock paper and Grade 9 models\` |
+| **Module 3** | \`03_aplus_inside_pages_970x600.png\` | \`${cfg.module3Alt || "120 GCSE History quiz questions, Who's Who, unseen mock paper and Grade 9 models"}\` |
 | **Module 4** | \`04_aplus_comparison_series_970x600.png\` | \`HistoryStep GCSE Edexcel History revision series comparison chart\` |
 
 1. Click **Next: Apply ASINs** → paste your book's **ASIN** (shown on your KDP Bookshelf as soon as it changes from *In review* to *Live*).
