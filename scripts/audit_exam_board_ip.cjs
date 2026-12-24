@@ -215,6 +215,7 @@ async function main() {
   );
   const mockGenScripts = [
     'generate_american_west_mastery_pack.cjs',
+    'generate_british_america_mastery_pack.cjs',
     'generate_anglo_saxon_norman_mastery_pack.cjs',
     'generate_aqa_america_opportunity_mastery_pack.cjs',
     'generate_aqa_cold_war_mastery_pack.cjs',
@@ -275,6 +276,7 @@ async function main() {
   const mockPdfSamples = [
     'public/pdfs/mocks/edexcel_medicine/mock_a_2026_predict.pdf',
     'public/pdfs/mocks/american_west/american_west_mock_a.pdf',
+    'public/pdfs/mocks/british_america/british_america_mock_a.pdf',
     'public/pdfs/mocks/cme_new/cme_mock_a.pdf',
     'public/pdfs/mocks/weimar_nazi_germany/mock_notebook_1.pdf',
     'public/pdfs/mocks/usa/usa_mock_1.pdf',

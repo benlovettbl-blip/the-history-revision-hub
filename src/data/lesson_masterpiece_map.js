@@ -33,6 +33,7 @@ export const UNIT_SHORT_LABELS = {
   aqa_migration_empires: 'AQA Migration & Empire',
   second_british_empire: 'KS3 Second British Empire',
   first_british_empire: 'KS3 First British Empire',
+  british_america: 'Edexcel British America',
   ocr_persian_empire: 'OCR Persian Empire',
   cme_new: 'Edexcel Conflict in Middle East',
   gcse_cold_war: 'Edexcel Cold War',
@@ -455,6 +456,23 @@ export const LESSON_MASTERPIECE_MAP = {
       kind: 'artefact',
       shortTitle: 'The Cyrus Cylinder',
       duration: '1:10',
+    },
+  },
+  british_america: {
+    lesson_3: {
+      id: 'brookes_slave_ship_broadside',
+      shortTitle: 'Slave Ship Brookes',
+      duration: '2:08',
+    },
+    lesson_12: {
+      id: 'revere_boston_massacre',
+      shortTitle: 'The Boston Massacre',
+      duration: '2:03',
+    },
+    lesson_14: {
+      id: 'trumbull_declaration_independence',
+      shortTitle: 'Declaration of 1776',
+      duration: '2:00',
     },
   },
   first_british_empire: {
@@ -1169,6 +1187,20 @@ export const MASTERPIECE_IMAGE_INDEX = {
     kind: 'painting',
     ks2Safe: false,
     exactOnly: true,
+  },
+  plate_brookes_ship: {
+    id: 'brookes_slave_ship_broadside',
+    shortTitle: 'Slave Ship Brookes',
+    duration: '2:08',
+    kind: 'artefact',
+    ks2Safe: false,
+  },
+  plate_boston_massacre_revere: {
+    id: 'revere_boston_massacre',
+    shortTitle: 'The Boston Massacre',
+    duration: '2:03',
+    kind: 'painting',
+    ks2Safe: false,
   },
   l07_b1_boston_massacre_revere: {
     id: 'revere_boston_massacre',
