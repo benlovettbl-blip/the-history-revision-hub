@@ -859,6 +859,15 @@
                         "lessonIndex": 5,
                         "stageIndex": 3,
                         "gloss": "70–90yo age gap Priscus to Regillus"
+                      },
+                      {
+                        "id": "kt2_3_polybius_3_22",
+                        "tier": 5,
+                        "badge": "Source / Fact",
+                        "label": "Polybius 3.22 (509 BC Treaty)",
+                        "gloss": "Early Roman-Carthaginian treaty read by Polybius proving archaic Republic diplomacy beside the Pyrgi Gold Tablets.",
+                        "lessonIndex": 5,
+                        "stageIndex": 4
                       }
                     ]
                   },
@@ -1739,6 +1748,15 @@
                         "lessonIndex": 11,
                         "stageIndex": 3,
                         "gloss": "445 marriage; 444 Consular Tribunes"
+                      },
+                      {
+                        "id": "kt4_3_twelve_tables_4_rights",
+                        "tier": 5,
+                        "badge": "Source / Fact",
+                        "label": "4 Plebeian Twelve Tables Rights",
+                        "gloss": "Published bronze law, 30-day debt grace, 15-lb fetter cap, and assembly appeal in capital cases.",
+                        "lessonIndex": 11,
+                        "stageIndex": 3
                       }
                     ]
                   },

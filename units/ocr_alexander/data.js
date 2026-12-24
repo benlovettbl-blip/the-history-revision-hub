@@ -577,14 +577,14 @@ export default {
             "eyebrow": "Succession Crisis • 336 BC",
             "title": "From Exile Recall to the Macedonian Crown",
             "placement": "stage",
-            "prose_hash": "ced6e26f737e"
+            "prose_hash": "8efea524d31b"
           },
           "paragraphs": [
             "<span class=\"para-ref\">[5.1]</span> Old family friend **Demaratus of Corinth** soon persuaded **Philip II** to recall Alexander from exile in Illyria. Still, royal trust stayed fragile in 336 BC when Alexander secretly offered to marry the daughter of the Carian ruler **Pixodarus**. Seeking unity before invading Persia, Philip staged a grand royal wedding at the ancient Macedonian capital of Aegae in October 336 BC.",
             "<span class=\"para-ref\">[5.2]</span> To display his confidence before Greek envoys, Philip walked unarmed into Aegae’s crowded theatre ahead of his guards. Suddenly, his own bodyguard **Pausanias** rushed forward, stabbed Philip dead, and tripped over a vine root while fleeing. Senior general **Antipater** swiftly presented twenty-year-old Alexander to the army, who hailed him king. Securing the crown, **Alexander III** moved decisively to eliminate dangerous rivals, including Attalus."
           ],
-          "text": "<span class=\"para-ref\">[5.1]</span> Old family friend **Demaratus of Corinth** soon persuaded **Philip II** to recall Alexander from exile in Illyria. Still, royal trust stayed fragile in 336 BC when Alexander secretly offered to marry the daughter of the Carian ruler Pixodarus. Seeking unity before invading Persia, Philip staged a grand royal wedding at the ancient Macedonian capital of Aegae in October 336 BC.\n\n<span class=\"para-ref\">[5.2]</span> To display his confidence before Greek envoys, Philip walked unarmed into Aegae’s crowded theatre ahead of his guards. Suddenly, his own bodyguard **Pausanias** rushed forward, stabbed Philip dead, and tripped over a vine root while fleeing. Senior general **Antipater** swiftly presented twenty-year-old Alexander to the army, who hailed him king. Securing the crown—later symbolised on the prescribed **Silver tetradrachm minted by Lysimachus** showing Alexander with ram’s horns—Alexander swiftly eliminated rivals like Attalus.",
-          "content": "<span class=\"para-ref\">[5.1]</span> Old family friend **Demaratus of Corinth** soon persuaded **Philip II** to recall Alexander from exile in Illyria. Still, royal trust stayed fragile in 336 BC when Alexander secretly offered to marry the daughter of the Carian ruler Pixodarus. Seeking unity before invading Persia, Philip staged a grand royal wedding at the ancient Macedonian capital of Aegae in October 336 BC.\n\n<span class=\"para-ref\">[5.2]</span> To display his confidence before Greek envoys, Philip walked unarmed into Aegae’s crowded theatre ahead of his guards. Suddenly, his own bodyguard **Pausanias** rushed forward, stabbed Philip dead, and tripped over a vine root while fleeing. Senior general **Antipater** swiftly presented twenty-year-old Alexander to the army, who hailed him king. Securing the crown—later symbolised on the prescribed **Silver tetradrachm minted by Lysimachus** showing Alexander with ram’s horns—Alexander swiftly eliminated rivals like Attalus."
+          "text": "<span class=\"para-ref\">[5.1]</span> Old family friend **Demaratus of Corinth** soon persuaded **Philip II** to recall Alexander from exile. Still, royal trust stayed fragile in 336 BC when Alexander offered to marry the daughter of Carian ruler Pixodarus. Seeking unity before invading Persia, Philip staged a grand wedding at Aegae in October 336 BC.\n\n<span class=\"para-ref\">[5.2]</span> Walking unarmed ahead of his guards, Philip entered the crowded theatre, where bodyguard **Pausanias** stabbed him dead and tripped while fleeing. General **Antipater** swiftly presented twenty-year-old Alexander to the army, who hailed him king. Alexander eliminated rivals like Attalus—later honoured on the prescribed **Silver tetradrachm minted by Lysimachus**, bearing Zeus Ammon’s ram’s horns and Athena holding Victory on the reverse.",
+          "content": "<span class=\"para-ref\">[5.1]</span> Old family friend **Demaratus of Corinth** soon persuaded **Philip II** to recall Alexander from exile. Still, royal trust stayed fragile in 336 BC when Alexander offered to marry the daughter of Carian ruler Pixodarus. Seeking unity before invading Persia, Philip staged a grand wedding at Aegae in October 336 BC.\n\n<span class=\"para-ref\">[5.2]</span> Walking unarmed ahead of his guards, Philip entered the crowded theatre, where bodyguard **Pausanias** stabbed him dead and tripped while fleeing. General **Antipater** swiftly presented twenty-year-old Alexander to the army, who hailed him king. Alexander eliminated rivals like Attalus—later honoured on the prescribed **Silver tetradrachm minted by Lysimachus**, bearing Zeus Ammon’s ram’s horns and Athena holding Victory on the reverse."
         }
       ],
       "workbook_stages": [
@@ -642,7 +642,7 @@ export default {
           "summary": "When Philip II’s bodyguard Pausanias stabbed him dead at Aegae’s theatre in October 336 BC, Antipater and the army swiftly hailed twenty-year-old Alexander as king, allowing him to crush rivals like Attalus.",
           "step": 5,
           "heading": "How did Philip II’s murder at Aegae bring Alexander to the throne in 336 BC?",
-          "prose_hash": "6325a1a53d"
+          "prose_hash": "4a0dc232be"
         }
       ],
       "causal_domino_spine": {
@@ -691,7 +691,7 @@ export default {
             "question": "How did Philip II’s murder at Aegae bring Alexander to the throne in 336 BC?",
             "answer": "After Pausanias assassinated Philip II at Aegae in October 336 BC, Antipater rallied the Macedonian army to proclaim twenty-year-old Alexander king before eliminating rivals such as Attalus.",
             "step": 5,
-            "prose_hash": "6325a1a53d"
+            "prose_hash": "4a0dc232be"
           }
         ]
       },
@@ -925,7 +925,7 @@ export default {
             "html": "Recalled by Demaratus, twenty-year-old Alexander saw <strong>Philip II</strong> stabbed by bodyguard <strong>Pausanias</strong> at Aegae (336 BC), before <strong>Antipater</strong> hailed him king.",
             "spoken": "Months after reconciliation, Pausanias assassinated Philip at Aegae in 336 BC, clearing twenty-year-old Alexander's path to the throne.",
             "connective": "Then one sudden murder altered Macedonia overnight.",
-            "paired_prose_hash": "6325a1a53d"
+            "paired_prose_hash": "4a0dc232be"
           },
           {
             "badge": "⚡ Outcome",
@@ -2101,7 +2101,7 @@ export default {
           "prescribed_ref": "OCR Appendix 5f Set Text • Diodorus Siculus, Library of History 16.91–94",
           "badge": "OCR PRESCRIBED SET SOURCE",
           "title": "Set Source A: Diodorus Siculus, Library of History 16.91–94 (Aegae Festival, 13th Statue & Pausanias’ Revenge)",
-          "provenance": "Diodorus Siculus (c. 60–30 BC), Universal History written ~270 years after Philip’s death, drawing on Cleitarchus and Aristotle. Hub Classroom Classics™ modern-English translation.",
+          "provenance": "Diodorus Siculus (c. 60–30 BC), Universal History written ~270 years after Philip’s death, drawing chiefly on the lost dramatic Vulgate historian Cleitarchus (c. 310 BC) and Aristotle. Hub Classroom Classics™ modern-English translation.",
           "extract": "Philip sent inquiries to Delphi asking whether he would conquer the King of the Persians, and received the oracle: \"Wreathed is the bull; the end is near; the sacrificer is ready.\" Philip took this unambiguously to mean the Persian king would be slaughtered like a sacrificial victim—when in truth it foretold his own death at a festival! Celebrating the wedding of his daughter Cleopatra to Alexander of Epirus at Aegae, Philip included in the grand procession finely crafted statues of the twelve gods, and alongside them paraded a thirteenth god-fit statue of himself, displaying himself enthroned with the gods. When the theatre was packed, Philip entered wearing a white cloak after ordering his bodyguards to follow far behind, wanting to show everyone he was guarded by the goodwill of all the Greeks... Seeing the king alone, Pausanias—nursing furious resentment because Attalus’ men had abused him and Philip refused to punish Attalus—sprinted forward, drove a Celtic dagger straight through Philip’s ribs, and dashed for horses waiting at the gates, only to catch his boot on a vine and get speared by Perdiccas, Leonnatus, and Attalus’ men.",
           "golden_quotes": [
             "Wreathed is the bull; the end is near",
@@ -2128,7 +2128,7 @@ export default {
           ],
           "question": "Which elements of Diodorus’ account of Philip II’s assassination in Set Source A rest on solid Macedonian evidence, and which reflect later Greek dramatic moralising?",
           "model_answer": "Pausanias’ personal grudge against Philip for shielding Attalus after a banquet insult is independently backed by Aristotle’s Politics, making the court motive highly credible. By contrast, the theatrical \"Wreathed is the bull\" oracle and Philip’s \"thirteenth god-fit statue\" reflect later Greek storytelling designed to frame Philip’s murder as punishment for hubris.",
-          "source_context": "Corroboration Tip: Even Alexander’s old tutor Aristotle mentioned Pausanias killing Philip over Attalus’ insult in his Politics (5.1311b), proving Diodorus did NOT invent the personal feud! Class Discussion: Why was it so suspicious to contemporaries that Perdiccas and Leonnatus speared Pausanias dead instantly instead of capturing him alive for questioning?",
+          "source_context": "Historiography Key (June 2019 Q20*): Diodorus belongs to the \"Vulgate\" tradition derived from the lost eyewitness-era writer Cleitarchus—often more dramatic and critical than Arrian’s official line from Ptolemy and Aristobulus! Corroboration Tip: Even Alexander’s old tutor Aristotle mentioned Pausanias killing Philip over Attalus’ insult in his Politics (5.1311b), proving Diodorus did NOT invent the personal feud! Class Discussion: Why was it so suspicious to contemporaries that Perdiccas and Leonnatus speared Pausanias dead instantly instead of capturing him alive for questioning?",
           "studio_audio": "/audio/sources/ocr_alexander/lesson_1_2_sA.mp3",
           "studio_voice_label": "Set Source A",
           "question_badge": "Reliability & Provenance",
@@ -3542,6 +3542,29 @@ export default {
           "target_stage": 2,
           "evidential_move": "Tests Arrian's Admiration Against Royal Flaws",
           "story_bridge": "Arrian balances Alexander's frontline courage and generosity against warnings about his fierce temper, heavy drinking, and hunger for praise."
+        },
+        {
+          "id": "src_alex_1_3_polybius_phalanx",
+          "letter": "C",
+          "is_prescribed": false,
+          "prescribed_ref": "Supporting Ancient Witness • Polybius, Histories 18.29–30",
+          "badge": "SUPPORTING ANCIENT WITNESS",
+          "title": "Source C: Polybius, Histories 18.29–30 (Why the Macedonian Sarissa Phalanx Was Unstoppable Front-On)",
+          "provenance": "Polybius of Megalopolis (c. 150 BC), Greek military historian comparing Macedonian phalanx warfare with Roman legions. Hub Classroom Classics™ modern-English summary.",
+          "extract": "So long as the Macedonian phalanx preserves its tight formation on level ground, nothing can resist its frontal charge. Each soldier stands tightly packed gripping a sixteen-cubit pike [the sarissa] with both hands, projecting the iron points of the first five ranks right out ahead of the front line while rear ranks angle their pikes upward to break enemy missiles. Yet because each phalangite needs both hands and heavy discipline to stay in step, broken terrain, ditches, or flanking attacks instantly expose the phalanx’s vulnerable sides and rear.",
+          "golden_quotes": [
+            "nothing can resist its frontal charge",
+            "iron points of the first five ranks",
+            "broken terrain, ditches, or flanking attacks instantly expose"
+          ],
+          "question": "What does Source C reveal about both the greatest strength and the main weakness of the Macedonian phalanx?",
+          "model_answer": "Front-on across flat ground, five projecting rows of sarissa pikes formed an almost impenetrable wall of iron while rear pikes deflected arrows. However, because men held the pike with both hands in tight formation, rough ground or uncovered flanks left the phalanx dangerously exposed—explaining why Alexander always paired it with hypaspists, Agrianes, and Companion cavalry.",
+          "source_context": "Pair Polybius’ technical breakdown with Arrian’s battle narratives! Every major victory (Granicus, Issus, Gaugamela) turned on Alexander keeping his phalanx intact across uneven ground while using combined arms to protect its flanks. Class Discussion: Why does Polybius’ later comparison with Roman legions make him reliable on weapons yet cautious to apply blindly to 334 BC?",
+          "studio_voice_label": "Polybius, Histories 18.29–30",
+          "question_badge": "Change & Continuity",
+          "target_stage": 3,
+          "evidential_move": "Explains Combined-Arms Vulnerability Behind Phalanx Pikes",
+          "story_bridge": "Polybius explains the tactical geometry of five projecting sarissa ranks—and why Alexander needed specialist troops and cavalry guarding both flanks."
         }
       ],
       "visual_story_sheet": {
@@ -4877,6 +4900,29 @@ export default {
           "target_stage": 5,
           "evidential_move": "Compares Popular Sword Myth With Aristobulus",
           "story_bridge": "Arrian contrasts the dramatic sword-cutting story at Gordium with Aristobulus' sober account of pulling out the wooden yoke pin."
+        },
+        {
+          "id": "src_alex_2_1_diodorus_granicus",
+          "letter": "C",
+          "is_prescribed": false,
+          "prescribed_ref": "Supporting Ancient Witness • Diodorus Siculus, Library of History 17.19–21",
+          "badge": "SUPPORTING ANCIENT WITNESS",
+          "title": "Source C: Diodorus Siculus 17.19–21 (A Rival Vulgate Account of the Granicus Crossing)",
+          "provenance": "Diodorus Siculus (c. 60–30 BC), drawing on the lost dramatic Vulgate historian Cleitarchus—offering a rival timing of the crossing compared with Arrian (who follows Ptolemy and Aristobulus).",
+          "extract": "Alexander took Parmenio’s advice to rest overnight, led the Macedonian army across the River Granicus at dawn before the Persians could stop them, and arrayed his troops calmly on the opposite bank. Once the clash erupted, Persian nobles rushed straight at Alexander; Spithridates and Rhoesaces nearly killed him until Cleitus severed Spithridates’ arm. After breaking the horsemen, Alexander surrounded the Greek mercenaries on a hill and cut them down while sparing two thousand captives.",
+          "golden_quotes": [
+            "took Parmenio’s advice to rest overnight",
+            "crossed the River Granicus at dawn",
+            "surrounded the Greek mercenaries on a hill"
+          ],
+          "question": "Why does Source C disagree sharply with Arrian’s account of when and how Alexander crossed the Granicus?",
+          "model_answer": "Diodorus—drawing on Cleitarchus’ Vulgate tradition—claims Alexander followed Parmenio’s caution and crossed unopposed at dawn, whereas Arrian (via Ptolemy and Aristobulus) insists Alexander defied Parmenio to charge boldly across mid-afternoon. Both agree on Cleitus saving Alexander and the mercenary slaughter, showing core facts held steady while dramatic crossing details diverged.",
+          "source_context": "Exam Gold Dust for Q20*! This is the clearest contrast between Arrian’s pro-Alexander eyewitness line (Ptolemy/Aristobulus) and Diodorus’ dramatic Vulgate source (Cleitarchus). Class Discussion: Which crossing story makes Alexander look more reckless, and which makes him look more heroic—and why might Ptolemy prefer the mid-afternoon charge?",
+          "studio_voice_label": "Diodorus Siculus 17.19–21",
+          "question_badge": "Source Accuracy",
+          "target_stage": 1,
+          "evidential_move": "Contrasts Vulgate Dawn Crossing With Arrian’s Afternoon Charge",
+          "story_bridge": "Diodorus preserves a rival dawn-crossing account drawn from Cleitarchus, allowing students to test Arrian’s heroic mid-afternoon charge."
         }
       ],
       "visual_story_sheet": {
@@ -9001,6 +9047,29 @@ export default {
           "target_stage": 5,
           "evidential_move": "Exposes Eyewitness Blame-Shifting Over Cleitus",
           "story_bridge": "Follow how Arrian relies on Ptolemy and Aristobulus to soften Alexander's guilt while condemning philosopher Anaxarchus' toxic flattery."
+        },
+        {
+          "id": "src_alex_3_1_curtius_philotas",
+          "letter": "C",
+          "is_prescribed": false,
+          "prescribed_ref": "Supporting Ancient Witness • Arrian 3.26 & Quintus Curtius 6.9–11",
+          "badge": "SUPPORTING ANCIENT WITNESS",
+          "title": "Source C: Arrian 3.26 & Curtius 6.11 (The Philotas Trial and Murder of Parmenio, 330 BC)",
+          "provenance": "Comparing Arrian’s brief military summary (via Ptolemy) with Roman historian Quintus Curtius Rufus (1st century AD, Vulgate tradition) on Philotas’ torture and Parmenio’s killing.",
+          "extract": "Arrian records briefly that Philotas kept silent for two days about Dimnus’ plot, was condemned before the Macedonian assembly, and was executed by javelins before royal agents raced to kill Parmenio at Ecbatana lest he rebel in vengeance. Curtius adds darker detail: rivals including Craterus and Hephaestion tortured Philotas through the night until he cried out desperate confessions, while Parmenio died reading a forged friendly letter from Alexander himself—unaware he stood accused of treason.",
+          "golden_quotes": [
+            "kept silent for two days about Dimnus’ plot",
+            "lest he rebel in vengeance",
+            "tortured Philotas through the night"
+          ],
+          "question": "What do these two accounts suggest about why Alexander ordered Parmenio’s assassination in 330 BC?",
+          "model_answer": "Both accounts show that Parmenio was killed primarily as a ruthless political precaution rather than on proven guilt: after executing Philotas, Alexander feared a seventy-year-old veteran holding massive troops and treasure at Ecbatana might avenge his son. Curtius’ torture and forged-letter details expose growing paranoia and court rivalry inside the Macedonian high command.",
+          "source_context": "Notice how tightly Arrian (Ptolemy) glides past torture in one crisp paragraph while Curtius (Vulgate tradition) lingers on cruelty and court factions! Class Discussion: Why might Ptolemy—who later replaced Philotas in Alexander’s inner circle—want to downplay how brutally Philotas and Parmenio were eliminated?",
+          "studio_voice_label": "Arrian 3.26 & Curtius 6.11",
+          "question_badge": "Interpretations",
+          "target_stage": 2,
+          "evidential_move": "Exposes Political Precaution Behind Parmenio’s Killing",
+          "story_bridge": "Comparing Arrian and Curtius reveals how Ptolemy brushed over torture while confirming Parmenio died out of political fear."
         }
       ],
       "visual_story_sheet": {
@@ -10377,6 +10446,29 @@ export default {
           "target_stage": 4,
           "evidential_move": "Checks Eyewitness Court Ritual Against Resistance",
           "story_bridge": "Chamberlain Chares' eyewitness account reveals how Macedonians openly mocked proskynesis while Callisthenes tested Alexander over the golden goblet."
+        },
+        {
+          "id": "src_alex_3_2_plutarch_dress",
+          "letter": "C",
+          "is_prescribed": false,
+          "prescribed_ref": "Supporting Ancient Witness • Plutarch, Life of Alexander 45 & 54",
+          "badge": "SUPPORTING ANCIENT WITNESS",
+          "title": "Source C: Plutarch, Life of Alexander 45 & 54 (Why Alexander Chose Hybrid Persian Dress)",
+          "provenance": "Plutarch of Chaeronea (c. AD 100–115), explaining Alexander’s careful blend of Macedonian and Iranian clothing alongside Chares’ account of Callisthenes.",
+          "extract": "Alexander did not adopt the full barbaric dress of the Medes—he shunned baggy trousers, long-sleeved coats, and the tall pointed tiara. Instead, he chose a shrewd middle fashion between Persian and Macedonian clothing: modest beside Persian kings yet grander than Macedonian robes, pairing the white-striped royal tunic with a Persian sash. First he wore it only among Asians; later he wore it in public rides, grieving Macedonians who admired his courage yet hated the royal change.",
+          "golden_quotes": [
+            "shunned baggy trousers, long-sleeved coats, and the tall pointed tiara",
+            "shrewd middle fashion between Persian and Macedonian clothing",
+            "admired his courage yet hated the royal change"
+          ],
+          "question": "How does Source C challenge the view that Alexander adopted Persian customs out of pure vanity?",
+          "model_answer": "Plutarch proves Alexander deliberately rejected extreme Median symbols like trousers and the tiara, choosing a hybrid tunic and sash to look dignified to millions of Iranian subjects without completely abandoning Macedonian style. That measured compromise shows shrewd political statecraft—even though proud veteran Macedonians still resented seeing their king change.",
+          "source_context": "Pair this moderate Plutarch portrait with Arrian’s proskynesis debate in Source A! Notice both authors agree Alexander wore hybrid clothing, yet weigh whether his aim was practical empire-building or arrogant eastern luxury. Class Discussion: Why was hybrid clothing easier for Macedonians to swallow than bowing flat in proskynesis?",
+          "studio_voice_label": "Plutarch, Alexander 45 & 54",
+          "question_badge": "Source Accuracy",
+          "target_stage": 2,
+          "evidential_move": "Reframes Persian Dress as Calculated Hybrid Statecraft",
+          "story_bridge": "Plutarch stresses Alexander avoided baggy trousers and the tiara, balancing Iranian kingship against Macedonian pride."
         }
       ],
       "visual_story_sheet": {
@@ -11761,6 +11853,29 @@ export default {
           "target_stage": 3,
           "evidential_move": "Decodes Elephant Scalp On Successor Coinage",
           "story_bridge": "Minted in Alexandria years after Porus' defeat, Ptolemy's silver tetradrachm pairs Indian war-elephant spoils with Alexander's divine patronage."
+        },
+        {
+          "id": "src_alex_3_3_arrian_coenus",
+          "letter": "C",
+          "is_prescribed": false,
+          "prescribed_ref": "Supporting Ancient Witness • Arrian, Campaigns of Alexander 5.27",
+          "badge": "SUPPORTING ANCIENT WITNESS",
+          "title": "Source C: Arrian, Campaigns of Alexander 5.27 (Coenus Speaks for the Exhausted Veterans at the Hyphasis)",
+          "provenance": "Arrian of Nicomedia (c. AD 130–145), reconstructing veteran officer Coenus’ speech answering Alexander’s demand to cross the Hyphasis River in 326 BC.",
+          "extract": "Standing before Alexander when no other officer dared break the weeping silence, Coenus spoke for the scarred survivors: \"Many Macedonians and Greeks have fallen; the wounded and sick sit scattered across colonies in Asia; the few who remain have tattered cloaks, blunt weapons, and weary bodies longing to see mothers, wives, and children once more. Sire, know when to stop in good fortune—moderation in success is the noblest mark of a great leader.\"",
+          "golden_quotes": [
+            "no other officer dared break the weeping silence",
+            "tattered cloaks, blunt weapons, and weary bodies",
+            "moderation in success is the noblest mark of a great leader"
+          ],
+          "question": "What does Source C show about both Alexander’s army and how officers still challenged him in 326 BC?",
+          "model_answer": "Coenus’ speech reveals a physically exhausted army—outnumbered, scarred, wearing worn gear, and desperate for home after eight years of campaigning. Yet the fact that Coenus could urge \"moderation\" respectfully without execution shows Macedonians still prized plain-speaking freedom when united behind their veterans.",
+          "source_context": "Ancient historians often polished set-piece speeches to dramatise moral themes—Arrian likely sharpened Coenus’ rhetoric, yet the core complaint (weariness, monsoon rot, fear of Ganges elephants) is fully confirmed by the mutiny itself. Class Discussion: Why did Alexander accept retreat gracefully after blaming river sacrifices instead of punishing Coenus like Cleitus?",
+          "studio_voice_label": "Arrian, Campaigns 5.27",
+          "question_badge": "Cause & Consequence",
+          "target_stage": 4,
+          "evidential_move": "Humanises Army Exhaustion Behind the Hyphasis Mutiny",
+          "story_bridge": "Arrian’s speech for Coenus shows how plain-speaking veterans forced Alexander to halt his eastern march."
         }
       ],
       "visual_story_sheet": {
@@ -13083,6 +13198,29 @@ export default {
           "target_stage": 5,
           "evidential_move": "Explains Royal Leverage Over Veteran Mutiny",
           "story_bridge": "Arrian's account of Opis shows how forming Persian units broke veteran defiance where Alexander had failed at the Hyphasis."
+        },
+        {
+          "id": "src_alex_4_1_arrian_gedrosia",
+          "letter": "C",
+          "is_prescribed": false,
+          "prescribed_ref": "Supporting Ancient Witness • Arrian, Campaigns of Alexander 6.26",
+          "badge": "SUPPORTING ANCIENT WITNESS",
+          "title": "Source C: Arrian, Campaigns of Alexander 6.26 (Pouring the Helmet of Water in the Gedrosian Desert)",
+          "provenance": "Arrian of Nicomedia (c. AD 130–145), recounting the most celebrated leadership moment during the scorching 60-day Gedrosian Desert march (325 BC).",
+          "extract": "While the army gasped beneath burning sandstorms, a few light-armed scouts found a trickle of water in a rocky hollow and brought barely enough back in a helmet to Alexander. Thanking the men warmly, Alexander took the helmet and poured the precious water straight out onto the sand before the whole army’s eyes—so encouraging them that every soldier felt as refreshed as if he had drunk the water himself.",
+          "golden_quotes": [
+            "barely enough back in a helmet",
+            "poured the precious water straight out onto the sand",
+            "every soldier felt as refreshed as if he had drunk"
+          ],
+          "question": "Why does Source C contrast sharply with the resentment Alexander faced months later at Susa and Opis?",
+          "model_answer": "In the desert, Alexander visibly shared his soldiers’ suffering as one equal Macedonian comrade, reviving intense loyalty and endurance. Months later at Susa and Opis, introducing Persian epigoni and mass marriages threatened to replace those very veterans—showing how swiftly trust shifted from devotion to anger.",
+          "source_context": "Notice Arrian admires this scene wholeheartedly as proof of Alexander’s heroic command, though modern historians ask whether marching through Gedrosia at all—trying to outdo Cyrus and supply Nearchus—was an avoidable disaster! Class Discussion: Does pouring out one helmet of water excuse sixty days of fatal thirst, or prove why his army still loved him?",
+          "studio_voice_label": "Arrian, Campaigns 6.26",
+          "question_badge": "Source Accuracy",
+          "target_stage": 2,
+          "evidential_move": "Highlights Equal-Hardship Leadership Amid Desert Disaster",
+          "story_bridge": "Arrian’s famous helmet anecdote explains why soldiers still worshipped Alexander in the desert even before Susa and Opis divided them."
         }
       ],
       "visual_story_sheet": {
@@ -14433,6 +14571,29 @@ export default {
           "target_stage": 5,
           "evidential_move": "Uncovers Political Void Behind Sacred Mourning",
           "story_bridge": "Plutarch reveals why losing loyal Hephaestion shattered Alexander's court balance while inspiring Persian sacred-fire rites and the Cossaean raid."
+        },
+        {
+          "id": "src_alex_4_2_diodorus_pyre",
+          "letter": "C",
+          "is_prescribed": false,
+          "prescribed_ref": "Supporting Ancient Witness • Diodorus Siculus 17.114–115",
+          "badge": "SUPPORTING ANCIENT WITNESS",
+          "title": "Source C: Diodorus Siculus 17.114–115 (The Ten-Thousand-Talent Pyre Planned for Hephaestion)",
+          "provenance": "Diodorus Siculus (c. 60–30 BC), drawing on Vulgate sources to describe the monumental scale of Alexander’s planned Babylon funeral pyre for Hephaestion (324–323 BC).",
+          "extract": "Determined to surpass every past royal funeral, Alexander ordered architects to tear down part of Babylon’s city wall and raise a towering stepped pyre costing over ten thousand talents—more than twelve thousand according to some. Tiers of gilded ship-prows, crimson banners, sculpted lions, eagles, centaurs, and golden Sirens hollowed to hold hidden choirs honoured Hephaestion as a divine Hero sanctioned by Zeus Ammon’s oracle.",
+          "golden_quotes": [
+            "costing over ten thousand talents",
+            "tear down part of Babylon’s city wall",
+            "sanctioned by Zeus Ammon’s oracle"
+          ],
+          "question": "What does Source C reveal about Alexander’s grief, wealth, and changing attitude to divine honours by 323 BC?",
+          "model_answer": "Spending over ten thousand talents—more than entire state treasuries—and knocking down Babylon’s wall reveals grief bordering on obsession after losing his closest confidant. Seeking Zeus Ammon’s approval to worship Hephaestion as a divine Hero also shows how comfortably Alexander blurred human loyalty with divine kingship in his final year.",
+          "source_context": "Note the enormous scale: ten thousand talents was roughly half the entire annual cost of the Persian campaign—though Diodorus relies on Vulgate sources that love dazzling numbers! Class Discussion: Would ordinary Macedonian soldiers view this ten-thousand-talent monument as noble Homeric honour or wasteful eastern excess?",
+          "studio_voice_label": "Diodorus Siculus 17.114–115",
+          "question_badge": "Significance",
+          "target_stage": 5,
+          "evidential_move": "Quantifies Monumental Grief & Hero-Cult Ambition",
+          "story_bridge": "Diodorus captures the ten-thousand-talent extravagance planned for Hephaestion’s Babylon pyre after Siwah granted Hero status."
         }
       ],
       "visual_story_sheet": {
@@ -15753,7 +15914,7 @@ export default {
           ],
           "question": "Why does Plutarch’s handling of the Royal Journals and poison rumours in Chapters 75–77 carry greater weight than his omen-heavy build-up in Chapters 73–74?",
           "model_answer": "In Chapters 75–77, Plutarch cross-checks official Royal Journals and Aristobulus to trace a twelve-day fever, dismisses the \"cup of Heracles\" shriek as melodrama, and dates the mule-hoof poison rumour to Olympias’ vengeance five years later. By contrast, Chapters 73–74 pack in fighting ravens and liver portents partly to match Alexander’s Parallel Lives pair, Julius Caesar.",
-          "source_context": "Superb Parallel Lives Connection! Remember from Bloomsbury why Plutarch packed Chapters 73–74 with fighting ravens, liver lobes, and throne portents: in Plutarch’s Parallel Lives, Alexander was paired directly with JULIUS CAESAR (famous for Ides of March omens)! Class Discussion: Why was the Styx-water-in-a-mule’s-hoof poison story politically useful to Olympias during the Successor Wars?",
+          "source_context": "Source-Tradition Check: Distinguish Arrian’s sober line (Ptolemy, Aristobulus, Royal Journals) from the sensational \"Vulgate\" tradition stemming from lost writer Cleitarchus (echoed in Diodorus, Curtius, and poison rumours). Superb Parallel Lives Connection! Remember from Bloomsbury why Plutarch packed Chapters 73–74 with fighting ravens, liver lobes, and throne portents: in Plutarch’s Parallel Lives, Alexander was paired directly with JULIUS CAESAR (famous for Ides of March omens)! Class Discussion: Why was the Styx-water-in-a-mule’s-hoof poison story politically useful to Olympias during the Successor Wars?",
           "studio_audio": "/audio/sources/ocr_alexander/lesson_4_3_sA.mp3",
           "studio_voice_label": "Set Source A",
           "question_badge": "Reliability & Provenance",
@@ -16265,7 +16426,7 @@ export default {
             "type": "ocr_depth_essay_20",
             "marks": 20,
             "question": "‘Alexander’s death in 323 BC was caused by natural illness rather than poison or assassination.’ How far do you agree with this view? You must use ancient sources you have studied in your answer. [20 marks]",
-            "examiner_tip": "Cross-reference Plutarch 73–77 AND Arrian 7.24–26 (Royal Journals + Aristobulus/Ptolemy), weighing Antipater’s real motive in Plutarch 74! J198/01 Section D carries 0 SPaG and NO essay choice. Failing to integrate AO3 prescribed set sources caps Q20* at Level 2 (max 8/20); save 25+ minutes.",
+            "examiner_tip": "Cross-reference Plutarch 73–77 AND Arrian 7.24–26 (Royal Journals + Aristobulus/Ptolemy), weighing Antipater’s real motive in Plutarch 74! J198/01 Section D carries 0 SPaG and NO essay choice. Failing to integrate AO3 prescribed set sources caps Q20* at Level 2 (max 8/20); save 25+ minutes. For top-band AO3 on lost contemporary sources, distinguish Ptolemy/Aristobulus/Royal Journals (used by Arrian) from Cleitarchus’ dramatic Vulgate tradition (used by Diodorus).",
             "model_answer": "<p>Natural infectious fever—aggravated by India wounds, Hephaestion’s loss, and heavy drinking—is overwhelmingly the most credible cause of Alexander’s death in June 323 BC, though genuine fear inside Antipater’s family explains why poison suspicions lingered despite the implausible mule-hoof legend.</p><p>Near-contemporary court records powerfully support natural illness. Independently quoting the official <mark class=\"ocr-quote-green\">Royal Journals</mark> alongside eyewitnesses Ptolemy and Aristobulus, <mark class=\"ocr-quote-green\">Plutarch</mark> and <mark class=\"ocr-quote-green\">Arrian</mark> trace a gradual twelve-day Mesopotamian fever after Medius of Larissa’s feast: daily baths, litter sacrifices, Arabian fleet briefings to Nearchus, consulting Serapis’ temple, and speechless farewells <mark class=\"ocr-quote-green\">\"signing with his eyes\"</mark>. While soldiers feared bodyguards hid his death, according to <mark class=\"ocr-quote-green\">Arrian</mark>—showing official diaries could be spun—both Plutarch’s biography and Arrian’s military history converge on slow medical decline.</p><p>Conversely, ancient assassination stories fail strict source scrutiny. <mark class=\"ocr-quote-green\">Plutarch</mark> dismisses the dramatic \"cup of Heracles\" spear-shriek as <mark class=\"ocr-quote-green\">\"invented for a dramatic finale\"</mark>, and <mark class=\"ocr-quote-green\">Plutarch</mark> exposes the Styx-water <mark class=\"ocr-quote-green\">\"ass’s hoof\"</mark> plot because <mark class=\"ocr-quote-green\">\"nobody suspected poison at the time\"</mark> until Olympias weaponised it <mark class=\"ocr-quote-green\">\"five years later\"</mark> against Antipater and Aristotle. Even though Plutarch’s claim of a <mark class=\"ocr-quote-green\">\"pure, fresh, and uncorrupted\"</mark> corpse reflects romantic folklore, <mark class=\"ocr-quote-green\">Arrian</mark> likewise treats poison as malicious rumour.</p><p>Saying poison is \"completely unthinkable\", however, overlooks real court peril in 323 BC. <mark class=\"ocr-quote-green\">Plutarch</mark> shows Craterus ordered to replace Antipater and Alexander slamming Cassander’s head against a wall while Antipater’s son Iolaus served as royal cup-bearer—plausible danger given Parmenio’s assassination and Callisthenes’ arrest, noted by <mark class=\"ocr-quote-green\">Arrian</mark>. Yet no 4th-century BC poison mimicked a twelve-day intermittent fever.</p><p>Overall, Antipater’s family had real motive and palace opportunity, which explains why later Successor propaganda sounded believable to contemporaries after 323 BC. Nevertheless, independent agreement between Plutarch, Arrian, and the Royal Journals—paired with the delayed, theatrical nature of poison rumours—confirms natural illness, worsened by relentless campaigning and wine, remains the only historically credible explanation.</p>",
             "model_tiers": {
               "tier_6m": {

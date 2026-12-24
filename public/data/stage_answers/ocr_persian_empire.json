@@ -367,8 +367,8 @@
       },
       {
         "stage": 4,
-        "prose_hash": "a4eafd763c",
-        "prose_fp": "474f7b75",
+        "prose_hash": "d30eee78e4",
+        "prose_fp": "79394fe8",
         "question_hash": "56dffc44f8",
         "passage": [
           {
@@ -504,8 +504,8 @@
       },
       {
         "stage": 2,
-        "prose_hash": "241629d438",
-        "prose_fp": "cd9ced28",
+        "prose_hash": "62f690b46e",
+        "prose_fp": "745b5667",
         "question_hash": "da37a86c5a",
         "passage": [
           {
@@ -549,8 +549,8 @@
       },
       {
         "stage": 3,
-        "prose_hash": "6a6d0ec862",
-        "prose_fp": "78bb8699",
+        "prose_hash": "af888e915c",
+        "prose_fp": "9261c9b1",
         "question_hash": "adad61f4ce",
         "passage": [
           {
@@ -594,8 +594,8 @@
       },
       {
         "stage": 4,
-        "prose_hash": "ba4249aed8",
-        "prose_fp": "89adfe2e",
+        "prose_hash": "e3d868eb67",
+        "prose_fp": "81481e00",
         "question_hash": "ac9416cebb",
         "passage": [
           {
@@ -1048,8 +1048,8 @@
       },
       {
         "stage": 4,
-        "prose_hash": "c0aa449b2d",
-        "prose_fp": "3d5d37d3",
+        "prose_hash": "c185bf2ed2",
+        "prose_fp": "b5f9d889",
         "question_hash": "7e083de4de",
         "passage": [
           {
@@ -1230,8 +1230,8 @@
       },
       {
         "stage": 3,
-        "prose_hash": "962448288c",
-        "prose_fp": "591a762b",
+        "prose_hash": "ff2d4b3936",
+        "prose_fp": "7a930f51",
         "question_hash": "ad186cf315",
         "passage": [
           {
@@ -1239,8 +1239,8 @@
             "bullet": "Ruling from March to September 522 BC, Bardiya cut taxes and army service for three years → won wide support"
           },
           {
-            "hint": "Magian impostor claim",
-            "bullet": "Darius claimed the king was Gaumata, an earless Median priest → Phaidyme supposedly felt his head in bed"
+            "hint": "Magi duties and impostor",
+            "bullet": "Magi performed sacrifices, read dreams, and kept purity → Darius called the king Gaumata an earless Magian impostor"
           },
           {
             "hint": "Fortress palace coup",
@@ -1320,13 +1320,13 @@
       },
       {
         "stage": 5,
-        "prose_hash": "980a972b24",
-        "prose_fp": "33654292",
+        "prose_hash": "56695674c4",
+        "prose_fp": "20c274a7",
         "question_hash": "7866c39eeb",
         "passage": [
           {
             "hint": "Cliff above Media road",
-            "bullet": "Three hundred feet up at Bisitun, carvings show Darius crushing Gaumata → winged Ahuramazda floats above"
+            "bullet": "Three hundred feet up at Bisitun, also called Behistun, Darius carved his win → showed Gaumata underfoot"
           },
           {
             "hint": "Three cuneiform scripts",
@@ -1367,8 +1367,8 @@
     "lesson_3_1": [
       {
         "stage": 1,
-        "prose_hash": "2ebf7bd95c",
-        "prose_fp": "7716afeb",
+        "prose_hash": "163ebeb202",
+        "prose_fp": "c0de264e",
         "question_hash": "5973ec3110",
         "passage": [
           {
@@ -1381,7 +1381,7 @@
           },
           {
             "hint": "Second Babylon revolt",
-            "bullet": "When Arakha rebelled in 521 BC → general Intaphernes retook Babylon, though Herodotus credited Zopyrus' trick"
+            "bullet": "Intaphernes crushed Arakha in 521 BC → Herodotus credited Zopyrus and claimed levelled walls plus three thousand impaled nobles"
           }
         ],
         "context": [
@@ -2048,8 +2048,8 @@
     "lesson_4_1": [
       {
         "stage": 1,
-        "prose_hash": "6b6d1ec7bf",
-        "prose_fp": "312c2185",
+        "prose_hash": "16c514bc1c",
+        "prose_fp": "56389bf4",
         "question_hash": "0c03922cb7",
         "passage": [
           {
@@ -2058,7 +2058,7 @@
           },
           {
             "hint": "Demaratus' legal tip",
-            "bullet": "Exiled Spartan king Demaratus advised Xerxes to cite Spartan custom → reigning-king birth outranked an older brother"
+            "bullet": "Exiled Spartan king Demaratus advised Darius and then Xerxes → backed Xerxes over elder half-brother Artobazanes"
           },
           {
             "hint": "Cyrus' bloodline kept",

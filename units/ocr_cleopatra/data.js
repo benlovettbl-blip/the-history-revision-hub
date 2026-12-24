@@ -603,14 +603,14 @@ export default {
             "<span class=\"para-ref\">[3.1]</span> Because no memoir by Cleopatra survives, her character as depicted in the sources comes mainly from later Greek and Roman men alongside her coins. Yet **Plutarch** insists her **charm** rested not on incomparable beauty, but on sparkling intelligence and sweet conversation. Roman writers sometimes exaggerated this charm to excuse why Roman generals backed a foreign woman.",
             "<span class=\"para-ref\">[3.2]</span> Plutarch also highlights her **humour**, describing dice games and disguised street strolls in Alexandria. On one fishing trip, her divers attached a salted fish onto Mark Antony’s hook before she joked he should hunt kingdoms instead. Above all, both Plutarch and the Roman poet **Horace** praise her **courage** from youth right until her royal death."
           ],
-          "text": "<span class=\"para-ref\">[3.1]</span> Because no memoir by Cleopatra survives, her character as depicted in the sources comes mainly from later Greek and Roman men alongside her coins. Yet **Plutarch** insists her **charm** rested not on incomparable beauty, but on sparkling intelligence and sweet conversation. Roman writers sometimes exaggerated this charm to excuse why Roman generals backed a foreign woman.\n\n<span class=\"para-ref\">[3.2]</span> Plutarch also highlights her **humour**, describing dice games and disguised street strolls in Alexandria. On one fishing trip, her divers attached a salted fish onto Mark Antony’s hook before she joked he should hunt kingdoms instead. Above all, both Plutarch and the Roman poet **Horace** praise her **courage** from youth right until her royal death.",
-          "content": "<span class=\"para-ref\">[3.1]</span> Because no memoir by Cleopatra survives, her character as depicted in the sources comes mainly from later Greek and Roman men alongside her coins. Yet **Plutarch** insists her **charm** rested not on incomparable beauty, but on sparkling intelligence and sweet conversation. Roman writers sometimes exaggerated this charm to excuse why Roman generals backed a foreign woman.\n\n<span class=\"para-ref\">[3.2]</span> Plutarch also highlights her **humour**, describing dice games and disguised street strolls in Alexandria. On one fishing trip, her divers attached a salted fish onto Mark Antony’s hook before she joked he should hunt kingdoms instead. Above all, both Plutarch and the Roman poet **Horace** praise her **courage** from youth right until her royal death.",
+          "text": "<span class=\"para-ref\">[3.1]</span> Because no memoir by Cleopatra survives, her character as depicted in the sources comes mainly from later writers. Alongside her coins stands the British Museum **portrait head** of her as a young woman. Writing as a Greek moral biographer around **140 years later**, **Plutarch** insists her **charm** rested on sparkling intelligence and sweet conversation, not beauty alone.\n\n<span class=\"para-ref\">[3.2]</span> Plutarch also highlights her **humour**, describing disguised street strolls and a famous fishing prank. Divers hooked a salted fish onto Mark Antony’s line, and she joked he should hunt kingdoms instead. Above all, both Plutarch and the Roman poet **Horace** praise her **courage** right until her royal death.",
+          "content": "<span class=\"para-ref\">[3.1]</span> Because no memoir by Cleopatra survives, her character as depicted in the sources comes mainly from later writers. Alongside her coins stands the British Museum **portrait head** of her as a young woman. Writing as a Greek moral biographer around **140 years later**, **Plutarch** insists her **charm** rested on sparkling intelligence and sweet conversation, not beauty alone.\n\n<span class=\"para-ref\">[3.2]</span> Plutarch also highlights her **humour**, describing disguised street strolls and a famous fishing prank. Divers hooked a salted fish onto Mark Antony’s line, and she joked he should hunt kingdoms instead. Above all, both Plutarch and the Roman poet **Horace** praise her **courage** right until her royal death.",
           "concept_widget": {
             "cards": [
               {
                 "badge": "Evidence",
-                "summary": "With no memoir surviving, later Greek and Roman men sometimes exaggerated her charm to excuse Roman generals.",
-                "title": "Later Male Writers"
+                "summary": "Alongside coins and the British Museum portrait head, Plutarch wrote as a Greek moral biographer around 140 years later.",
+                "title": "Portrait Head & Later Writers"
               },
               {
                 "badge": "Trait 1",
@@ -633,7 +633,7 @@ export default {
             "eyebrow": "Ancient Sources • KT 1.1",
             "title": "Charm, Humour and Courage in Roman Accounts",
             "placement": "stage",
-            "prose_hash": "711eadeb15e8"
+            "prose_hash": "5c5d8e2e6733"
           },
           "inlineSourceIds": [
             "src_cleo_1_1_bm_head",
@@ -805,7 +805,7 @@ export default {
               "clue": "Fearless resolve shown both when sneaking in to meet Caesar and when facing death in Horace"
             }
           ],
-          "prose_hash": "ca52f53e13"
+          "prose_hash": "0d99fe62d5"
         },
         {
           "stage": 4,
@@ -900,7 +900,7 @@ export default {
             "connective": "Plutarch and Horace highlight her intellectual charm, playful humour, and royal courage.",
             "question": "Which three character traits of Cleopatra stand out across ancient sources?",
             "answer": "Ancient sources emphasise her captivating charm in conversation, playful humour in Alexandria, and fearless royal courage under danger.",
-            "prose_hash": "ca52f53e13"
+            "prose_hash": "0d99fe62d5"
           },
           {
             "stage": 4,
@@ -1111,7 +1111,7 @@ export default {
             "stat": "Voice Over Glamour",
             "html": "<strong>Plutarch</strong> stressed sparkling conversation and her <strong>salted-fish</strong> prank over beauty, while <strong>Horace</strong> praised her royal courage.",
             "spoken": "Plutarch stressed sparkling conversation and her salted-fish prank over beauty, while Horace praised her royal courage.",
-            "paired_prose_hash": "ca52f53e13"
+            "paired_prose_hash": "0d99fe62d5"
           },
           {
             "badge": "Stage 4",
@@ -1335,7 +1335,7 @@ export default {
               }
             ],
             "question": "Using details from Passage A, evaluate how accurate you think Plutarch’s presentation of Cleopatra is. [5 marks]",
-            "examiner_tip": "Corroborate Passage A against Cleopatra’s coins/portraits AND evaluate Plutarch’s moral-biography purpose (~140 years later). On coins, analyse royal diadem/titles and political authority rather than modern ideas of physical beauty; evaluate Augustan writers seriously instead of dismissing them as mere \"propaganda\".",
+            "examiner_tip": "Corroborate Passage A against Cleopatra’s Ascalon hooked-nose coin and British Museum portrait head of Cleopatra as a young woman AND evaluate Plutarch’s moral-biography purpose (~140 years later). On coins, analyse royal diadem/titles and political authority rather than modern ideas of physical beauty; evaluate Augustan writers seriously instead of dismissing them as mere \"propaganda\".",
             "model_answer": "<p>Plutarch’s claim that Cleopatra’s beauty was <mark class=\"ocr-quote-green\">\"not in itself altogether incomparable\"</mark> is corroborated by her Ascalon silver coinage, which shows a stern face and hooked Ptolemaic nose projecting authority rather than glamour, while her Mouseion upbringing makes her command of <mark class=\"ocr-quote-green\">\"the Egyptian tongue\"</mark> and foreign languages credible.</p><p>However, writing moral biography ~140 years later without Egyptian archives, Plutarch frames her <mark class=\"ocr-quote-green\">\"inescapable charm\"</mark> as leaving a <mark class=\"ocr-quote-green\">\"deep sting\"</mark>—echoing Roman tropes that an eastern woman ensnared Antony. Overall, his factual details are reliable, though his framing overplays personal seduction.</p>",
             "model_tiers": {
               "tier_1m": {
@@ -3978,7 +3978,7 @@ export default {
           ],
           "question": "What makes Suetonius’ account of Caesarion’s paternity in Set Source C so valuable to historians?",
           "model_answer": "Rather than stating one dogmatic opinion, Suetonius preserves both rival propaganda camps after 44 BC: Mark Antony telling the Senate Caesar acknowledged Caesarion (undermining Octavian’s adoptive claim) versus Caesar’s friend Gaius Oppius publishing a book denying paternity—proving the claim was taken seriously enough in Rome to demand an official rebuttal.",
-          "source_context": "Examiner Gold Dust: Think about Gaius Oppius’ motive! After 44 BC, Oppius backed nineteen-year-old Octavian as Caesar’s adopted son—so Oppius HAD to publish a book denying that Cleopatra’s biological son Caesarion was truly Caesar’s! Class Discussion: Why was Helvius Cinna’s rumoured polygamy law explosive in Republican Rome?",
+          "source_context": "Suetonius Note (June 2022 Passage B): Later in this same chapter, Suetonius quotes harsh political jokes such as Curio’s and Naso’s insults about Caesar’s eastern affairs—showing how hostile Republican wit attacked Caesar even before Actium! Examiner Gold Dust: Think about Gaius Oppius’ motive! After 44 BC, Oppius backed nineteen-year-old Octavian as Caesar’s adopted son—so Oppius HAD to publish a book denying that Cleopatra’s biological son Caesarion was truly Caesar’s! Class Discussion: Why was Helvius Cinna’s rumoured polygamy law explosive in Republican Rome?",
           "studio_audio": "/audio/sources/ocr_cleopatra/lesson_1_3_sC.mp3",
           "studio_voice_label": "Set Source C",
           "question_badge": "Cross-Referencing",
@@ -5050,7 +5050,7 @@ export default {
             "outcome": "Hybrid basalt statues bridged both audiences, pairing Egyptian cobras with a Greek cornucopia of Nile abundance.",
             "title": "Greek Coin Realism vs Egyptian Temple Majesty",
             "placement": "post_stage_5",
-            "prose_hash": "e62c374ecb79"
+            "prose_hash": "aca375f71291"
           },
           "inlineSourceIds": [
             "src_cleo_2_1_ascalon_coin"
@@ -5129,8 +5129,8 @@ export default {
             "<span class=\"para-ref\">[5.1]</span> In Upper Egypt, her temple programme reached monumental scale on the south wall of the **Temple of Hathor at Dendera**. Because Egyptian theology required a reigning male pharaoh in front to uphold cosmic order, Cleopatra placed young **Ptolemy XV Caesarion** ahead of her. Carved larger, Caesarion wears the **Double Crown** of Upper and Lower Egypt.",
             "<span class=\"para-ref\">[5.2]</span> While Caesarion offers sacred incense toward Hathor and Horus, Cleopatra stands directly behind him in traditional Egyptian dress. Crowned with Isis-Hathor’s cow-horns and solar disc, she raises the sacred **sistrum** rattle in worship. Together, mother and son Visually assured Egyptian priests that ancient pharaonic piety endured."
           ],
-          "text": "<span class=\"para-ref\">[5.1]</span> In Upper Egypt, her temple programme reached monumental scale on the south wall of the **Temple of Hathor at Dendera**. Because Egyptian theology required a reigning male pharaoh in front to uphold cosmic order, Cleopatra placed young **Ptolemy XV Caesarion** ahead of her. Carved larger, Caesarion wears the **Double Crown** of Upper and Lower Egypt.\n\n<span class=\"para-ref\">[5.2]</span> While Caesarion offers sacred incense toward Hathor and Horus, Cleopatra stands directly behind him in traditional Egyptian dress. Crowned with Isis-Hathor’s cow-horns and solar disc, she raises the sacred **sistrum** rattle in worship. Together, mother and son Visually assured Egyptian priests that ancient pharaonic piety endured.",
-          "content": "<span class=\"para-ref\">[5.1]</span> In Upper Egypt, her temple programme reached monumental scale on the south wall of the **Temple of Hathor at Dendera**. Because Egyptian theology required a reigning male pharaoh in front to uphold cosmic order, Cleopatra placed young **Ptolemy XV Caesarion** ahead of her. Carved larger, Caesarion wears the **Double Crown** of Upper and Lower Egypt.\n\n<span class=\"para-ref\">[5.2]</span> While Caesarion offers sacred incense toward Hathor and Horus, Cleopatra stands directly behind him in traditional Egyptian dress. Crowned with Isis-Hathor’s cow-horns and solar disc, she raises the sacred **sistrum** rattle in worship. Together, mother and son Visually assured Egyptian priests that ancient pharaonic piety endured.",
+          "text": "<span class=\"para-ref\">[5.1]</span> In Upper Egypt, her temple programme reached monumental scale on the south wall of the **Temple of Hathor at Dendera**. Because Egyptian theology required a reigning male pharaoh in front to uphold cosmic order, Cleopatra placed young **Ptolemy XV Caesarion** ahead of her. Carved larger, Caesarion wears the **Double Crown** of Upper and Lower Egypt.\n\n<span class=\"para-ref\">[5.2]</span> While Caesarion offers sacred incense toward Hathor and Horus, Cleopatra stands directly behind him in traditional Egyptian dress. Crowned with Isis-Hathor’s cow-horns and solar disc, she raises the sacred **sistrum** rattle in worship. Together, mother and son visually assured Egyptian priests that ancient pharaonic piety endured.",
+          "content": "<span class=\"para-ref\">[5.1]</span> In Upper Egypt, her temple programme reached monumental scale on the south wall of the **Temple of Hathor at Dendera**. Because Egyptian theology required a reigning male pharaoh in front to uphold cosmic order, Cleopatra placed young **Ptolemy XV Caesarion** ahead of her. Carved larger, Caesarion wears the **Double Crown** of Upper and Lower Egypt.\n\n<span class=\"para-ref\">[5.2]</span> While Caesarion offers sacred incense toward Hathor and Horus, Cleopatra stands directly behind him in traditional Egyptian dress. Crowned with Isis-Hathor’s cow-horns and solar disc, she raises the sacred **sistrum** rattle in worship. Together, mother and son visually assured Egyptian priests that ancient pharaonic piety endured.",
           "inlineSourceIds": [
             "src_cleo_2_1_dendera"
           ],
@@ -5277,7 +5277,7 @@ export default {
               "clue": "Sacred Isis-Hathor rattle raised by Cleopatra wearing cow-horns and solar disc behind her son"
             }
           ],
-          "prose_hash": "b9e84dae50"
+          "prose_hash": "3005dfe75e"
         }
       ],
       "causal_domino_spine": {
@@ -5342,7 +5342,7 @@ export default {
             "connective": "At Dendera, Cleopatra placed Double-Crowned Caesarion ahead while standing behind as Isis with a sistrum.",
             "question": "How did the Dendera temple relief present Caesarion and Cleopatra?",
             "answer": "At Dendera, Ptolemy XV Caesarion stands larger in front wearing the pharaonic Double Crown while Cleopatra stands behind wearing Isis-Hathor horns and holding a sistrum.",
-            "prose_hash": "b9e84dae50"
+            "prose_hash": "3005dfe75e"
           }
         ]
       },
@@ -5575,7 +5575,7 @@ export default {
             "stat": "“Of Queen Cleopatra”",
             "html": "The reverse stamps a <strong>double cornucopia</strong> beside Greek “Of Queen Cleopatra” alone—erasing co-ruler <strong>Ptolemy XIV</strong>.",
             "spoken": "The reverse stamps a double cornucopia beside Greek Of Queen Cleopatra alone, erasing co-ruler Ptolemy the Fourteenth.",
-            "paired_prose_hash": "b9e84dae50"
+            "paired_prose_hash": "3005dfe75e"
           },
           {
             "badge": "⚡ Outcome",
@@ -6623,7 +6623,7 @@ export default {
             "title": "Rebuilding Egyptian Territory via Roman Allies",
             "placement": "post_stage_5",
             "continuity_anchor": "Rather than fighting Rome head-on, Cleopatra consistently used Roman alliances and launched a 'Year 1' coin era.",
-            "prose_hash": "a02e27524e95"
+            "prose_hash": "46f9fb2262e8"
           },
           "inlineSourceIds": [
             "src_cleo_2_2_plut_36"
@@ -6641,8 +6641,8 @@ export default {
             "<span class=\"para-ref\">[5.1]</span> Every recovered territory solved a vital strategic or economic shortage for Ptolemaic Egypt. Although the Nile valley grew rich wheat, Egypt lacked tall forest trees for building hulls and masts. Gaining **Rough Cilicia** gave Cleopatra tall cedar and pine **ship-timber** for warships—the exact forests that built her **200 warships** before Actium.",
             "<span class=\"para-ref\">[5.2]</span> Equally profitable were **Jericho’s** prized balsam and date-palm groves, which she shrewdly leased back to **King Herod of Judaea** for 200 talents yearly. Part of the **34 BC Donations of Alexandria** lands like Parthia had not even been conquered, making the 37 BC timber and port grants far more valuable."
           ],
-          "text": "<span class=\"para-ref\">[5.1]</span> Every recovered territory solved a vital strategic or economic shortage for Ptolemaic Egypt. Although the Nile valley grew rich wheat, Egypt lacked tall forest trees for building hulls and masts. Gaining **Rough Cilicia** gave Cleopatra tall cedar and pine **ship-timber** for warships—the exact forests that built her **200 warships** before Actium.\n\n<span class=\"para-ref\">[5.2]</span> Equally profitable were Jericho’s prized balsam and date-palm groves, which she shrewdly leased back to **King Herod of Judaea** for 200 talents yearly. Part of the **34 BC Donations of Alexandria** lands like Parthia had not even been conquered, making the 37 BC timber and port grants far more valuable.",
-          "content": "<span class=\"para-ref\">[5.1]</span> Every recovered territory solved a vital strategic or economic shortage for Ptolemaic Egypt. Although the Nile valley grew rich wheat, Egypt lacked tall forest trees for building hulls and masts. Gaining **Rough Cilicia** gave Cleopatra tall cedar and pine **ship-timber** for warships—the exact forests that built her **200 warships** before Actium.\n\n<span class=\"para-ref\">[5.2]</span> Equally profitable were Jericho’s prized balsam and date-palm groves, which she shrewdly leased back to **King Herod of Judaea** for 200 talents yearly. Part of the **34 BC Donations of Alexandria** lands like Parthia had not even been conquered, making the 37 BC timber and port grants far more valuable.",
+          "text": "<span class=\"para-ref\">[5.1]</span> Every recovered territory solved a vital strategic or economic shortage for Ptolemaic Egypt. Although the Nile valley grew rich wheat, Egypt lacked tall forest trees for building hulls and masts. Gaining **Rough Cilicia** gave Cleopatra tall cedar and pine **ship-timber** for warships—the exact forests that built her **200 warships** before Actium.\n\n<span class=\"para-ref\">[5.2]</span> Equally profitable were Jericho’s prized balsam and date-palm groves, which she shrewdly leased back to **King Herod of Judaea** for 200 talents yearly. In the **34 BC Donations of Alexandria**, lands such as Parthia had not even been conquered, making the 37 BC timber and port grants far more valuable.",
+          "content": "<span class=\"para-ref\">[5.1]</span> Every recovered territory solved a vital strategic or economic shortage for Ptolemaic Egypt. Although the Nile valley grew rich wheat, Egypt lacked tall forest trees for building hulls and masts. Gaining **Rough Cilicia** gave Cleopatra tall cedar and pine **ship-timber** for warships—the exact forests that built her **200 warships** before Actium.\n\n<span class=\"para-ref\">[5.2]</span> Equally profitable were Jericho’s prized balsam and date-palm groves, which she shrewdly leased back to **King Herod of Judaea** for 200 talents yearly. In the **34 BC Donations of Alexandria**, lands such as Parthia had not even been conquered, making the 37 BC timber and port grants far more valuable.",
           "myth_vs_spade": {
             "title": "Extravagant Love-Gifts vs Smart Eastern Resource Strategy",
             "literary_label": "Plutarch, Life of Antony 36",
@@ -6781,7 +6781,7 @@ export default {
               "clue": "Provided skilled shipwrights and eastern Mediterranean maritime trade revenue"
             }
           ],
-          "prose_hash": "8f9c5ab41f"
+          "prose_hash": "2d37040870"
         }
       ],
       "causal_domino_spine": {
@@ -6841,7 +6841,7 @@ export default {
             "connective": "Cilician forests built 200 warships while Jericho balsam leases brought 200 talents yearly from Herod.",
             "question": "Why were Rough Cilicia and Jericho economically vital to Egypt?",
             "answer": "Rough Cilicia supplied tall cedar and pine ship-timber for Egypt’s 200 warships, while leasing Jericho’s balsam groves to Herod paid 200 talents yearly.",
-            "prose_hash": "8f9c5ab41f"
+            "prose_hash": "2d37040870"
           }
         ]
       },
@@ -6935,7 +6935,7 @@ export default {
           "ao3_agenda": "Notice Plutarch’s crucial admission mid-passage: Antony appointed client kings across the whole East (like Herod!), proving Cleopatra’s grants fitted sensible Roman client strategy even though Plutarch frames them around passion.",
           "question": "Looking at the specific regions Plutarch lists in Antony 36—including Phoenicia, Coele-Syria, Cyprus, 'a large part of Cilicia', and Judaea’s 'balsam-producing region'—why did these 37 BC grants strengthen Egypt economically while provoking fierce backlash in Rome?",
           "model_answer": "Recovering traditional Ptolemaic ports, Cilician ship-timber, and Judaea’s lucrative balsam groves restored Egypt’s Mediterranean naval and commercial power. Yet Plutarch notes that Roman prejudice resented Antony entrusting such strategic and wealthy eastern provinces to a foreign queen.",
-          "source_context": "Read Plutarch’s second sentence carefully! Even Plutarch admits Antony reorganised lots of eastern client rulers—yet Roman prejudice hated seeing rich territories entrusted to an Egyptian queen. Class Discussion: Why did treeless Egypt prize 'a large part of Cilicia' above almost every other gift?",
+          "source_context": "Plutarch Antony 36 Territory Checklist (June 2023 Q12–13): Besides Phoenicia, Coele-Syria, Cyprus, Rough Cilicia, Jericho/Judaea, and Nabataean borderlands, check whether the printed passage also lists Crete, Cyrene, or wider client rearrangements. Read Plutarch’s second sentence carefully! Even Plutarch admits Antony reorganised lots of eastern client rulers—yet Roman prejudice hated seeing rich territories entrusted to an Egyptian queen. Class Discussion: Why did treeless Egypt prize 'a large part of Cilicia' above almost every other gift?",
           "studio_audio": "/audio/sources/ocr_cleopatra/lesson_2_2_sC.mp3",
           "studio_voice_label": "Set Source C",
           "question_badge": "Cause & Consequence",
@@ -7020,7 +7020,7 @@ export default {
             "stat": "Plutarch Antony 36",
             "html": "At <strong>Antioch</strong>, Mark Antony granted Phoenicia, <strong>Coele-Syria</strong>, and <strong>Rough Cilicia</strong>, launching a Year 1 coin era.",
             "spoken": "At Antioch, Mark Antony granted Phoenicia, Coele-Syria, and Rough Cilicia, launching a Year One coin era.",
-            "paired_prose_hash": "8f9c5ab41f"
+            "paired_prose_hash": "2d37040870"
           },
           {
             "badge": "⚡ Outcome",
@@ -11606,7 +11606,7 @@ export default {
               }
             ],
             "question": "Using details from Passage A, evaluate how accurate you think Plutarch’s account of why Antony rejected Octavia in 35 BC is. [5 marks]",
-            "examiner_tip": "Praise Plutarch’s insight into Octavian’s political trap, then challenge how could Plutarch know Cleopatra’s private bedroom tears + highlight Antony’s military need for Egyptian wealth! On coins, analyse royal diadem/titles and political authority rather than modern ideas of physical beauty; evaluate Augustan writers seriously instead of dismissing them as mere \"propaganda\".",
+            "examiner_tip": "Plutarch wrote as a Greek moral biographer ~140 years later (c. AD 110), pairing Mark Antony with Demetrius to teach lessons on weakness and passion. Praise Plutarch’s insight into Octavian’s political trap, then challenge how could Plutarch know Cleopatra’s private bedroom tears + highlight Antony’s military need for Egyptian wealth! On coins, analyse royal diadem/titles and political authority rather than modern ideas of physical beauty; evaluate Augustan writers seriously instead of dismissing them as mere \"propaganda\".",
             "model_answer": "<p>Plutarch’s insight into Octavian’s trap—letting Octavia sail so an insult handed him <mark class=\"ocr-quote-green\">\"a plausible ground for war\"</mark>—is historically sharp and corroborated by Octavian sending only 2,000 soldiers rather than the 20,000 promised at Tarentum after taking Antony’s 120 ships.</p><p>However, claiming Cleopatra <mark class=\"ocr-quote-green\">\"feigned lovesick wasting\"</mark> and <mark class=\"ocr-quote-green\">\"unmanned Antony\"</mark> repeats hostile Roman gossip impossible to verify: after losing over 20,000 men in Parthia (corroborated by Velleius), Antony chose Alexandria because Egypt’s treasury—not 2,000 troops—could rebuild his army. Overall, Plutarch captures Octavian’s politics well while overstating Cleopatra’s emotional manipulation.</p>",
             "model_tiers": {
               "tier_1m": {
@@ -12431,8 +12431,8 @@ export default {
             "<span class=\"para-ref\">[4.1]</span> Even in early **32 BC**, around **300 senators** and both consuls fled Octavian’s armed intimidation in Italy to join Antony at Ephesus. Senior Roman nobles begged Antony to send Cleopatra home to Egypt. Yet **Cleopatra**—supplying 200 ships and 20,000 talents—bribed officer **Canidius** to keep her in camp.",
             "<span class=\"para-ref\">[4.2]</span> Resenting her influence at headquarters, senior senators **Munatius Plancus** and **Marcus Titius** defected and told Octavian about Antony’s secret will stored with Rome’s **Vestal Virgins**. Breaking sacred custom, **Octavian** seized and read out the will, confirming Caesarion’s paternity and massive gifts to Cleopatra’s children."
           ],
-          "text": "<span class=\"para-ref\">[4.1]</span> Even in early **32 BC**, around **300 senators** and both consuls fled Octavian’s armed intimidation in Italy to join Antony at Ephesus. Senior Roman nobles begged Antony to send Cleopatra home to Egypt. Yet **Cleopatra**—supplying 200 ships and 20,000 talents—bribed officer Canidius to keep her in camp.\n\n<span class=\"para-ref\">[4.2]</span> Resenting her influence at headquarters, senior senators Munatius Plancus and Marcus Titius defected and told Octavian about Antony’s secret will stored with Rome’s **Vestal Virgins**. Breaking sacred custom, **Octavian** seized and read out the will, confirming Caesarion’s paternity and massive gifts to Cleopatra’s children.",
-          "content": "<span class=\"para-ref\">[4.1]</span> Even in early **32 BC**, around **300 senators** and both consuls fled Octavian’s armed intimidation in Italy to join Antony at Ephesus. Senior Roman nobles begged Antony to send Cleopatra home to Egypt. Yet **Cleopatra**—supplying 200 ships and 20,000 talents—bribed officer Canidius to keep her in camp.\n\n<span class=\"para-ref\">[4.2]</span> Resenting her influence at headquarters, senior senators Munatius Plancus and Marcus Titius defected and told Octavian about Antony’s secret will stored with Rome’s **Vestal Virgins**. Breaking sacred custom, **Octavian** seized and read out the will, confirming Caesarion’s paternity and massive gifts to Cleopatra’s children.",
+          "text": "<span class=\"para-ref\">[4.1]</span> Even in early **32 BC**, roughly **300 senators** and both consuls fled Octavian’s armed intimidation in Italy to join Antony at Ephesus. Senior Roman nobles urged Antony to send Cleopatra home to Egypt so Octavian could not brand it a foreign war. Yet **Cleopatra**, supplying 200 warships and 20,000 talents of silver, bribed officer Canidius to keep her inside headquarters.\n\n<span class=\"para-ref\">[4.2]</span> Deeply resentful of her influence at camp, senior senators Munatius Plancus and Marcus Titius defected and revealed Antony’s secret will stored with Rome’s **Vestal Virgins**. Breaking sacred tradition, **Octavian** seized and read out the will, exposing Caesarion’s paternity and huge eastern gifts.",
+          "content": "<span class=\"para-ref\">[4.1]</span> Even in early **32 BC**, roughly **300 senators** and both consuls fled Octavian’s armed intimidation in Italy to join Antony at Ephesus. Senior Roman nobles urged Antony to send Cleopatra home to Egypt so Octavian could not brand it a foreign war. Yet **Cleopatra**, supplying 200 warships and 20,000 talents of silver, bribed officer Canidius to keep her inside headquarters.\n\n<span class=\"para-ref\">[4.2]</span> Deeply resentful of her influence at camp, senior senators Munatius Plancus and Marcus Titius defected and revealed Antony’s secret will stored with Rome’s **Vestal Virgins**. Breaking sacred tradition, **Octavian** seized and read out the will, exposing Caesarion’s paternity and huge eastern gifts.",
           "inlineSourceIds": [
             "src_cleo_3_3_plut_58_59"
           ],
@@ -12483,7 +12483,7 @@ export default {
             "outcome": "Triumviral ambition made war likely, yet Cleopatra’s actions handed Octavian total propaganda victory.",
             "title": "Cleopatra as Catalyst vs Rival Triumviral Ambition",
             "placement": "post_stage_5",
-            "prose_hash": "8d46b215207d"
+            "prose_hash": "edf91444812e"
           }
         }
       ],
@@ -12590,7 +12590,7 @@ export default {
               "clue": "Sacred priestesses from whom Octavian illegally seized Antony’s will requesting burial beside Cleopatra"
             }
           ],
-          "prose_hash": "394d6db4b7"
+          "prose_hash": "ad924a688e"
         },
         {
           "stage": 5,
@@ -12665,7 +12665,7 @@ export default {
             "connective": "Octavian illegally seized Antony’s will from the Vestal Virgins and read out his Alexandrian burial wish.",
             "question": "How did Munatius Plancus help Octavian turn Rome against Antony?",
             "answer": "Defector Munatius Plancus tipped Octavian off to seize Antony’s will from the Vestal Virgins, exposing Antony’s wish to be buried beside Cleopatra in Alexandria.",
-            "prose_hash": "394d6db4b7"
+            "prose_hash": "ad924a688e"
           },
           {
             "stage": 5,
@@ -12887,7 +12887,7 @@ export default {
             "stat": "Plancus & Titius Flee",
             "html": "When Cleopatra bribed <strong>Canidius</strong> to keep her in camp, <strong>Plancus and Titius</strong> defected and betrayed Antony’s will.",
             "spoken": "When Cleopatra bribed Canidius to keep her in camp, Plancus and Titius defected and betrayed Antony’s will.",
-            "paired_prose_hash": "394d6db4b7"
+            "paired_prose_hash": "ad924a688e"
           },
           {
             "badge": "Stage 5",
@@ -13926,8 +13926,8 @@ export default {
             "<span class=\"para-ref\">[4.1]</span> In early spring **31 BC**, Admiral **Marcus Agrippa** wrecked Antony’s defensive timetable across western Greece. Sailing swiftly south instead of north, Agrippa stormed **Methone** in the Peloponnese and cut off grain ships from Egypt. Antony’s huge fleet now lay bottled up inside the **Ambracian Gulf** behind Actium.",
             "<span class=\"para-ref\">[4.2]</span> Crossing to Epirus, **Octavian** smartly stayed inside his fortified high camp and refused Antony’s offers of land battle. Meanwhile, **Velleius Paterculus** 2.84 records Agrippa capturing Leucas, Patrae, and **Corinth** in quick succession. Severed from sea and overland supplies alike, Antony’s camp began to starve."
           ],
-          "text": "<span class=\"para-ref\">[4.1]</span> In early spring **31 BC**, Admiral **Marcus Agrippa** wrecked Antony’s defensive timetable across western Greece. Sailing swiftly south instead of north, Agrippa stormed **Methone** in the Peloponnese and cut off grain ships from Egypt. Antony’s huge fleet now lay bottled up inside the Ambracian Gulf behind Actium.\n\n<span class=\"para-ref\">[4.2]</span> Crossing to Epirus, **Octavian** smartly stayed inside his fortified high camp and refused Antony’s offers of land battle. Meanwhile, **Velleius Paterculus** 2.84 records Agrippa capturing Leucas, Patrae, and **Corinth** in quick succession. Severed from sea and overland supplies alike, Antony’s camp began to starve.",
-          "content": "<span class=\"para-ref\">[4.1]</span> In early spring **31 BC**, Admiral **Marcus Agrippa** wrecked Antony’s defensive timetable across western Greece. Sailing swiftly south instead of north, Agrippa stormed **Methone** in the Peloponnese and cut off grain ships from Egypt. Antony’s huge fleet now lay bottled up inside the Ambracian Gulf behind Actium.\n\n<span class=\"para-ref\">[4.2]</span> Crossing to Epirus, **Octavian** smartly stayed inside his fortified high camp and refused Antony’s offers of land battle. Meanwhile, **Velleius Paterculus** 2.84 records Agrippa capturing Leucas, Patrae, and **Corinth** in quick succession. Severed from sea and overland supplies alike, Antony’s camp began to starve.",
+          "text": "<span class=\"para-ref\">[4.1]</span> In early spring **31 BC**, Admiral **Marcus Agrippa** shattered Antony’s defensive timetable across western Greece. Sailing swiftly south instead of north, Agrippa stormed the strategic harbour fortress of **Methone** in the Peloponnese, cutting off vital grain ships arriving from Egypt. Antony’s giant fleet now lay bottled up inside the Ambracian Gulf behind Actium.\n\n<span class=\"para-ref\">[4.2]</span> Crossing to Epirus, **Octavian** cautiously held his fortified high camp and refused every offer of a land battle. Meanwhile, **Velleius Paterculus** 2.84 records Agrippa capturing Leucas, Patrae, and **Corinth** in quick succession. Cut off from sea and overland supplies alike, Antony’s trapped camp rapidly began to starve.",
+          "content": "<span class=\"para-ref\">[4.1]</span> In early spring **31 BC**, Admiral **Marcus Agrippa** shattered Antony’s defensive timetable across western Greece. Sailing swiftly south instead of north, Agrippa stormed the strategic harbour fortress of **Methone** in the Peloponnese, cutting off vital grain ships arriving from Egypt. Antony’s giant fleet now lay bottled up inside the Ambracian Gulf behind Actium.\n\n<span class=\"para-ref\">[4.2]</span> Crossing to Epirus, **Octavian** cautiously held his fortified high camp and refused every offer of a land battle. Meanwhile, **Velleius Paterculus** 2.84 records Agrippa capturing Leucas, Patrae, and **Corinth** in quick succession. Cut off from sea and overland supplies alike, Antony’s trapped camp rapidly began to starve.",
           "image": "/images/ocr_ancient/cleo_agrippa_bust.jpg",
           "image_alt": "Louvre Gabii marble portrait bust of Admiral Marcus Vipsanius Agrippa in stern left profile",
           "caption": "Marcus Vipsanius Agrippa (Gabii Louvre marble portrait): Octavian’s brilliant admiral whose surprise spring 31 BC strike against Methone, Leucas, Patrae, and Corinth won the Actium campaign strategically before 2 September.",
@@ -14064,7 +14064,7 @@ export default {
               "clue": "Bay behind Actium where Antony’s main fleet sat bottled up across summer 31 BC"
             }
           ],
-          "prose_hash": "5fa3d77d7e"
+          "prose_hash": "3c254e1eb3"
         },
         {
           "stage": 5,
@@ -14139,7 +14139,7 @@ export default {
             "connective": "Seizing Leucas, Patrae, and Corinth cut Egyptian grain ships and bottled Antony inside Actium.",
             "question": "How did Admiral Agrippa trap Antony’s forces in spring 31 BC?",
             "answer": "Agrippa stormed southern Methone to cut Egyptian supply convoys, then captured Leucas, Patrae, and Corinth to blockade Actium by sea and land.",
-            "prose_hash": "5fa3d77d7e"
+            "prose_hash": "3c254e1eb3"
           },
           {
             "stage": 5,
@@ -14316,7 +14316,7 @@ export default {
             "stat": "Grain Convoys Cut",
             "html": "<strong>Marcus Agrippa</strong> seized <strong>Methone & Corinth</strong> while Octavian refused land battle, cutting off Egyptian wheat ships.",
             "spoken": "Marcus Agrippa seized Methone and Corinth while Octavian refused land battle, cutting off Egyptian wheat ships.",
-            "paired_prose_hash": "5fa3d77d7e"
+            "paired_prose_hash": "3c254e1eb3"
           },
           {
             "badge": "Stage 5",
@@ -16143,7 +16143,7 @@ export default {
             "type": "ocr_depth_essay_20",
             "marks": 20,
             "question": "‘The ancient sources greatly exaggerate both the scale of the fighting at Actium and Cleopatra’s cowardice during the battle.’ How far do you agree with this view? You must use ancient sources you have studied in your answer. [20 marks]",
-            "examiner_tip": "Address BOTH parts of the prompt ('scale of fighting' + 'Cleopatra’s cowardice') across ALL THREE Actium authors: Virgil Aeneid 8, Velleius 2.84–86, and Plutarch 64–68! Section C carries 0 SPaG (only Section A has SPaG) and no essay choice; omitting AO3 prescribed set sources caps Q15* at Level 2 (max 8/20).",
+            "examiner_tip": "Address BOTH parts of the prompt ('scale of fighting' + 'Cleopatra’s cowardice') across ALL THREE Actium authors: Virgil Aeneid 8, Velleius 2.84–86, and Plutarch 64–68! Section C carries 0 SPaG (only Section A has SPaG) and no essay choice; omitting AO3 prescribed set sources caps Q15* at Level 2 (max 8/20). Remember to weigh each author’s purpose: Virgil wrote Augustan epic myth, Velleius wrote Tiberian loyalist praise, and Plutarch wrote moral biography ~140 years after Actium.",
             "model_answer": "<p><span class=\"ocr-ao2-span\">Poets and loyalist historians under Augustus and Tiberius certainly turned Actium into an apocalyptic triumph and slandered Cleopatra’s escape as female panic, yet cross-examining Virgil and Velleius against Plutarch and Cassius Dio reveals why the battle was a modest blockade-breakout whose political result remained colossal.</span></p><p><span class=\"ocr-ao2-span\">First, Augustan and Tiberian writers heavily inflated the scale of the sea fighting.</span> Composing Rome’s national epic via Maecenas, <mark class=\"ocr-quote-green\">Virgil’s Aeneid</mark> places Actium at the heart of Aeneas’ shield as <mark class=\"ocr-quote-green\">\"Actian Apollo\"</mark> scattering <mark class=\"ocr-quote-green\">\"barking Anubis\"</mark>, while Tiberian loyalist <mark class=\"ocr-quote-green\">Velleius Paterculus</mark> hails a struggle <mark class=\"ocr-quote-green\">\"to save the world\"</mark>. Yet <mark class=\"ocr-quote-green\">Plutarch’s Life of Antony</mark>—citing Octavian’s own Memoirs—proves fighting lasted only from midday until 4 p.m. with <mark class=\"ocr-quote-green\">\"no more than five thousand\"</mark> dead, because Agrippa’s Methone and Corinth blockade, recorded by <mark class=\"ocr-quote-green\">Velleius</mark>, had already gutted Antony’s crews beforehand.</p><p><span class=\"ocr-ao2-span\">Second, hostile Roman sources distort Cleopatra’s planned breakout as cowardly betrayal.</span> <mark class=\"ocr-quote-green\">Virgil</mark> imagines her <mark class=\"ocr-quote-green\">\"pale at approaching death\"</mark>, <mark class=\"ocr-quote-green\">Velleius</mark> sneers she <mark class=\"ocr-quote-green\">\"took the initiative in flight\"</mark>, and <mark class=\"ocr-quote-green\">Plutarch</mark> moralises that Antony followed like a lovesick soul. Yet <mark class=\"ocr-quote-green\">Plutarch</mark> preserves crucial counter-evidence corroborated by <mark class=\"ocr-quote-green\">Cassius Dio</mark>: Antony burned spare hulls down to 170 Roman ships plus 60 Egyptian vessels and <mark class=\"ocr-quote-green\">\"compelled them to put the sails on board\"</mark> beforehand—proving Cleopatra’s dash through the centre gap on the afternoon wind was a planned breakout saving Egypt’s gold, not sudden panic.</p><p><span class=\"ocr-ao2-span\">Third, sources do not exaggerate Actium’s decisive political outcome across the entire Mediterranean world.</span> Even if <mark class=\"ocr-quote-green\">Horace’s Odes</mark> celebrates victory triumphantly and <mark class=\"ocr-quote-green\">Velleius</mark> flatters Octavian’s clemency toward defeated Romans, <mark class=\"ocr-quote-green\">Plutarch</mark> and <mark class=\"ocr-quote-green\">Cassius Dio</mark> confirm nineteen undefeated legions surrendered after seven days without their leader, handing sole mastery to Octavian.</p><p><span class=\"ocr-ao2-span\">Overall, ancient writers greatly exaggerate Actium’s sea fighting and Cleopatra’s cowardice to glorify Augustus’ regime, yet they accurately reflect Actium’s decisive transfer of Mediterranean power.</span></p>",
             "model_tiers": {
               "tier_6m": {

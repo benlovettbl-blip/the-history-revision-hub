@@ -135,6 +135,15 @@
                         "lessonIndex": 0,
                         "stageIndex": 2,
                         "gloss": "Aristotle’s Iliad & Sacred Band"
+                      },
+                      {
+                        "id": "kt1_1_lysimachus_athena_nike",
+                        "tier": 5,
+                        "badge": "Source / Fact",
+                        "label": "Athena Holding Victory Reverse",
+                        "gloss": "Reverse of Lysimachus’ silver tetradrachm pairing Alexander’s Zeus Ammon ram’s horns with Athena and Nike.",
+                        "lessonIndex": 0,
+                        "stageIndex": 3
                       }
                     ]
                   },
@@ -212,6 +221,15 @@
                         "lessonIndex": 1,
                         "stageIndex": 0,
                         "gloss": "Diodorus 16.94: Celtic rib dagger"
+                      },
+                      {
+                        "id": "kt1_2_cleitarchus_vulgate",
+                        "tier": 5,
+                        "badge": "Source / Fact",
+                        "label": "Cleitarchus & Vulgate Tradition",
+                        "gloss": "Lost contemporary account behind Diodorus Siculus and Curtius Rufus—more dramatic than Arrian’s Ptolemy/Aristobulus tradition.",
+                        "lessonIndex": 1,
+                        "stageIndex": 0
                       }
                     ]
                   },

@@ -686,8 +686,8 @@
     "lesson_2_1": [
       {
         "stage": 1,
-        "prose_hash": "04062ba853",
-        "prose_fp": "9e93657f",
+        "prose_hash": "4a5aa19689",
+        "prose_fp": "c6fda210",
         "question_hash": "aeaebee1b1",
         "passage": [
           {
@@ -731,8 +731,8 @@
       },
       {
         "stage": 2,
-        "prose_hash": "e3df3eb00a",
-        "prose_fp": "0a71ea09",
+        "prose_hash": "ecca9408cc",
+        "prose_fp": "0c95211c",
         "question_hash": "1af8f43a6f",
         "passage": [
           {
@@ -1320,13 +1320,13 @@
       },
       {
         "stage": 5,
-        "prose_hash": "01105fa64d",
-        "prose_fp": "3092cc7a",
+        "prose_hash": "f6bed2038c",
+        "prose_fp": "40c83e48",
         "question_hash": "809c9452ab",
         "passage": [
           {
             "hint": "Greek tyrant stories borrowed",
-            "bullet": "Livy and Dionysius borrowed Greek tyrant tales like Herodotus' corn-ears → coloured Roman kings with familiar Greek villains"
+            "bullet": "Dionysius checked the Gabii shield treaty and Polybius read Rome’s 509 BC Carthage treaty → confirms real diplomacy"
           },
           {
             "hint": "Oxhide treaty and shrines",
@@ -1594,8 +1594,8 @@
     "lesson_3_2": [
       {
         "stage": 1,
-        "prose_hash": "a3e04f2c27",
-        "prose_fp": "fd967ffb",
+        "prose_hash": "292544a11b",
+        "prose_fp": "84c7fdae",
         "question_hash": "085d72982b",
         "passage": [
           {
@@ -1821,8 +1821,8 @@
     "lesson_3_3": [
       {
         "stage": 1,
-        "prose_hash": "601cd177fd",
-        "prose_fp": "5480a01e",
+        "prose_hash": "a17b5d4baf",
+        "prose_fp": "4d9e1797",
         "question_hash": "39bcdf0baf",
         "passage": [
           {
@@ -2682,13 +2682,13 @@
       },
       {
         "stage": 5,
-        "prose_hash": "4e5704c2de",
-        "prose_fp": "4e4cc45f",
+        "prose_hash": "f0de57838a",
+        "prose_fp": "14d5fe6c",
         "question_hash": "b8e7fa1204",
         "passage": [
           {
             "hint": "Schoolboys memorised real laws",
-            "bullet": "Although the 390 BC Gallic fire melted the bronzes → Cicero's generation still memorised harsh fifth-century Twelve Tables clauses"
+            "bullet": "Twelve Tables secured published law, thirty-day debt grace, fifteen-pound fetter cap, and assembly appeal → curbed arbitrary rulers"
           },
           {
             "hint": "Drama copies 509 BC",

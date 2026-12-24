@@ -135,6 +135,24 @@
                         "lessonIndex": 0,
                         "stageIndex": 3,
                         "gloss": "Senators feared rival annexing Egypt"
+                      },
+                      {
+                        "id": "kt1_1_bm_portrait_head",
+                        "tier": 5,
+                        "badge": "Source / Fact",
+                        "label": "BM Portrait Head (Young Woman)",
+                        "gloss": "British Museum marble head showing Cleopatra with royal diadem and hooked nose alongside coin portraits.",
+                        "lessonIndex": 0,
+                        "stageIndex": 3
+                      },
+                      {
+                        "id": "kt1_1_plutarch_140_yr",
+                        "tier": 5,
+                        "badge": "Source / Fact",
+                        "label": "Plutarch (~140-Yr Moral Bio)",
+                        "gloss": "Greek moral biographer writing around 140 years after Cleopatra’s death, shaping stories of charm and wit.",
+                        "lessonIndex": 0,
+                        "stageIndex": 3
                       }
                     ]
                   },

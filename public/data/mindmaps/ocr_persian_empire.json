@@ -767,6 +767,24 @@
                         "lessonIndex": 5,
                         "stageIndex": 4,
                         "gloss": "Wed Atossa; Bisitun alibi (c. 520–519 BC)"
+                      },
+                      {
+                        "id": "kt2_3_magi_duties",
+                        "tier": 5,
+                        "badge": "Source / Fact",
+                        "label": "Magi Duties (Sacrifice, Omens, Purity)",
+                        "gloss": "Median priests performing royal sacrifices, interpreting dreams and omens, chanting hymns, and guarding earth purity.",
+                        "lessonIndex": 5,
+                        "stageIndex": 2
+                      },
+                      {
+                        "id": "kt2_3_behistun_alias",
+                        "tier": 5,
+                        "badge": "Source / Fact",
+                        "label": "Bisitun / Behistun Alias",
+                        "gloss": "Trilingual cliff inscription also spelled Behistun in OCR exam papers.",
+                        "lessonIndex": 5,
+                        "stageIndex": 2
                       }
                     ]
                   }
@@ -831,6 +849,15 @@
                         "lessonIndex": 6,
                         "stageIndex": 0,
                         "gloss": "Defeated Nidintu-Bel & Arakha in Babylon"
+                      },
+                      {
+                        "id": "kt3_1_hdt_3_159",
+                        "tier": 5,
+                        "badge": "Source / Fact",
+                        "label": "Babylon: Walls & 3,000 Nobles",
+                        "gloss": "Herodotus claims Darius levelled Babylon’s walls and gates and impaled 3,000 nobles after suppressing revolt.",
+                        "lessonIndex": 6,
+                        "stageIndex": 0
                       }
                     ]
                   }
@@ -1304,6 +1331,15 @@
                         "lessonIndex": 9,
                         "stageIndex": 0,
                         "gloss": "Peaceful handover confirmed on XPf"
+                      },
+                      {
+                        "id": "kt4_1_demaratus_darius",
+                        "tier": 5,
+                        "badge": "Source / Fact",
+                        "label": "Demaratus Advised Darius & Xerxes",
+                        "gloss": "Exiled Spartan king received asylum and advised Darius before backing Xerxes in 486 BC.",
+                        "lessonIndex": 9,
+                        "stageIndex": 0
                       }
                     ]
                   },
