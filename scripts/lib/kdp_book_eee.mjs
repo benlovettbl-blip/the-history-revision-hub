@@ -2455,14 +2455,14 @@ export function renderEeePracticeBPrompt({ pm, totalPages }) {
   return renderPaper2BPromptSheet({
     label: 'Unseen Practice Paper 2B — Mock 2',
     subTitle: 'Early Elizabethan England, 1558–88',
-    focusNote: 'Second full unseen mock covering Northern Earls, Vestments 1566, Mary Queen of Scots (1568–69), outbreak of war (1585–88) & education/leisure.',
+    focusNote: 'Second full unseen mock covering Northern Earls, Puritan challenge, Mary Queen of Scots (1568–69), English involvement in the Netherlands (1585–88) & education/leisure.',
     q1a: 'Describe one feature of the Revolt of the Northern Earls (1569–70).',
-    q1b: 'Describe one feature of the Vestments Controversy (1566).',
+    q1b: 'Describe one feature of the Puritan challenge to the Religious Settlement.',
     q2Stem: 'Explain why Mary, Queen of Scots was a problem for Elizabeth in the years 1568–69.',
     q2Stim1: 'Her claim to the English throne',
-    q2Stim2: 'The Casket Letters inquiry (1568–69)',
-    q3Stem: '‘The Treaty of Nonsuch (1585) was the main reason why open war broke out between England and Spain by 1588.’ How far do you agree? Explain your answer.',
-    q3Stim1: 'Robert Dudley’s campaign in the Netherlands',
+    q2Stim2: 'Her arrival in England in 1568',
+    q3Stem: '‘English direct involvement in the Netherlands (1585–88) was the main reason why open war broke out between England and Spain by 1588.’ How far do you agree? Explain your answer.',
+    q3Stim1: 'The Treaty of Nonsuch (1585) and Robert Dudley',
     q3Stim2: 'Drake’s raid on Cadiz (1587)',
     q4Stem: '‘Education and leisure changed significantly for most people in early Elizabethan England, 1558–88.’ How far do you agree? Explain your answer.',
     q4Stim1: 'Grammar schools',
@@ -2483,7 +2483,7 @@ export function renderEeePracticeBWriting({ pm, totalPages }) {
     startPage: pm.practiceBWriteStart,
     modelsRange: `${pm.practiceBModelsStart}&ndash;${pm.practiceBModelsEnd}`,
     q1a: 'Describe one feature of the Revolt of the Northern Earls (1569–70).',
-    q1b: 'Describe one feature of the Vestments Controversy (1566).',
+    q1b: 'Describe one feature of the Puritan challenge to the Religious Settlement.',
     q2Short: 'Why Mary, Queen of Scots was a problem for Elizabeth, 1568–69',
     totalPages,
   });
@@ -2517,15 +2517,15 @@ export function renderEeePracticeBModels1({ pm, pageNo, totalPages }) {
 
     <div class="md-block md-block-padded">
       <div class="md-bhead">
-        <div><span class="ex-qnum">Q1 (b)</span><span class="md-btitle">Vestments Controversy (1566) &mdash; Surplices &amp; Lambeth Suspensions</span></div>
+        <div><span class="ex-qnum">Q1 (b)</span><span class="md-btitle">Puritan Challenge &mdash; Vestments &amp; Lambeth Suspensions</span></div>
         <span class="ex-marks">2 / 2 marks</span>
       </div>
       <div class="md-answer md-answer-p66">
-        <p>One feature of the 1566 Vestments Controversy was Puritan clergy refusing to wear plain white linen surplices, mocking them as popish rags. When Archbishop Matthew Parker enforced his rules at Lambeth Palace, 37 of 110 London ministers refused and lost their posts.</p>
+        <p>One feature of the Puritan challenge to the Religious Settlement was clergy refusing to wear plain white linen surplices, mocking them as popish rags. When Archbishop Matthew Parker enforced his 1566 rules at Lambeth Palace, 37 of 110 London ministers refused and lost their posts.</p>
       </div>
       <div class="md-why md-why-lg">
         <div class="md-why-h">FULL-MARK CHECKLIST (OTHER VALID FEATURES ACCEPTED)</div>
-        <ul><li>Also valid: Archbishop Parker&rsquo;s 1566 rulebook setting clerical dress rules, returning Geneva exiles opposing fine church robes, or losing preaching licences.</li></ul>
+        <ul><li>Also valid: the 1560s Crucifix Controversy over Elizabeth&rsquo;s royal chapel crucifix, returning Geneva exiles attacking statues and church robes, or Puritan bishops threatening resignation.</li></ul>
       </div>
     </div>
 
@@ -2547,7 +2547,7 @@ export function renderEeePracticeBModels1({ pm, pageNo, totalPages }) {
         <thead><tr><th style="width:48%;">Slip to Cut</th><th style="width:52%;">Grade 9 Correction</th></tr></thead>
         <tbody>
           <tr><td>&ldquo;Spanish ships landed at Hartlepool to help the Earls.&rdquo;</td><td>Alba sent <b>no Spanish troops</b> &mdash; seizing Hartlepool failed to bring foreign help.</td></tr>
-          <tr><td>&ldquo;Puritans tried to overthrow Elizabeth during the Vestments Controversy.&rdquo;</td><td>Puritans stayed loyal &mdash; <b>37 London clergy</b> lost posts peacefully rather than rebelling.</td></tr>
+          <tr><td>&ldquo;Puritans tried to overthrow Elizabeth over the Religious Settlement.&rdquo;</td><td>Puritans stayed loyal &mdash; <b>37 London clergy</b> lost posts peacefully rather than rebelling.</td></tr>
         </tbody>
       </table>
     </div>
@@ -2556,7 +2556,7 @@ export function renderEeePracticeBModels1({ pm, pageNo, totalPages }) {
       <b>TICK YOUR Q1 GREEN-PEN CHECK:</b>
       <div class="md-check-row">
         <span><span class="chk-sq"></span> Named northern earls / Durham</span>
-        <span><span class="chk-sq"></span> Exact 1566 vestments / Parker fact</span>
+        <span><span class="chk-sq"></span> Exact Puritan fact (vestments / crucifix)</span>
         <span><span class="chk-sq"></span> 25&ndash;40 words per feature</span>
       </div>
       <div class="eee-gp-sub">Upgrade your weaker Q1 feature below in 1 crisp sentence:</div>
@@ -2635,16 +2635,16 @@ export function renderEeePracticeBModels3({ pm, pageNo, totalPages }) {
     </div>
 
     <div class="md-bhead md-bhead-top">
-      <div><span class="ex-qnum">Q3</span><span class="md-btitle">&lsquo;The Treaty of Nonsuch (1585) was the main reason open war broke out.&rsquo;</span></div>
+      <div><span class="ex-qnum">Q3</span><span class="md-btitle">&lsquo;English direct involvement in the Netherlands was the main reason for war.&rsquo;</span></div>
       <span class="ex-marks">16 / 16 marks</span>
     </div>
 
     <div class="md-answer eee-q16-prose">
-      <p><span class="md-tag-inline">THESIS</span> I largely agree that the August 1585 Treaty of Nonsuch was the main turning point that caused open war between England and Spain by 1588. While Mary&rsquo;s execution and Drake&rsquo;s Cadiz raid hardened Philip II&rsquo;s resolve in 1587, Nonsuch crossed the point of no return by putting English soldiers directly against Spanish troops.</p>
-      <p><span class="md-tag-inline">ASPECT 1 &middot; NONSUCH &amp; DUDLEY</span> First, the Treaty of Nonsuch ended years of cautious shadow rivalry and triggered formal military hostilities. After Parma captured Antwerp in 1585, Elizabeth agreed to finance 7,400 English soldiers in the Netherlands under Robert Dudley, Earl of Leicester. Philip II treated Nonsuch as a direct declaration of war, immediately seizing English merchant ships in Spanish harbours and ordering invasion plans to begin. Dudley worsened mistrust further in early 1586 by accepting the Dutch title Governor-General without Elizabeth&rsquo;s consent, implying she claimed authority over Philip&rsquo;s territory. Even though poor funding limited Dudley&rsquo;s battles, holding Ostend kept Spain fighting England directly. Therefore, Nonsuch was decisive because it turned proxy aid into open state warfare.</p>
+      <p><span class="md-tag-inline">THESIS</span> I largely agree that English direct involvement in the Netherlands from 1585 to 1588 was the main turning point that caused open war between England and Spain by 1588. While Mary&rsquo;s execution and Drake&rsquo;s Cadiz raid hardened Philip II&rsquo;s resolve in 1587, sending English troops into Flanders crossed the point of no return by putting English soldiers directly against Spanish forces.</p>
+      <p><span class="md-tag-inline">ASPECT 1 &middot; NETHERLANDS &amp; DUDLEY</span> First, English direct involvement under the August 1585 Treaty of Nonsuch ended years of cautious shadow rivalry and triggered formal military hostilities. After Parma captured Antwerp in 1585, Elizabeth agreed to finance 7,400 English soldiers in the Netherlands under Robert Dudley, Earl of Leicester. Philip II treated this intervention as a direct declaration of war, immediately seizing English merchant ships in Spanish harbours and ordering invasion plans to begin. Dudley worsened mistrust further in early 1586 by accepting the Dutch title Governor-General without Elizabeth&rsquo;s consent, implying she claimed authority over Philip&rsquo;s territory. Even though poor funding limited Dudley&rsquo;s battles, holding Ostend kept Spain fighting England directly. Therefore, direct involvement in the Netherlands was decisive because it turned proxy aid into open state warfare.</p>
       <p><span class="md-tag-inline">ASPECT 2 &middot; CADIZ 1587</span> However, Drake&rsquo;s daring raid on Cadiz in spring 1587 deeply humiliated Philip II and locked both crowns onto total naval war. Bursting into Spain&rsquo;s fortified home harbour, Drake sank around 30 warships over three days, burned seasoned oak barrel wood, and captured treasure ships returning from the Americas. Known as singeing the King of Spain&rsquo;s beard, the strike delayed Spain&rsquo;s Armada by one crucial year while destroying any faint hope of negotiated peace. Consequently, Cadiz accelerated preparations for all-out invasion even though Philip had already ordered an Armada after 1585.</p>
       <p><span class="md-tag-inline">ASPECT 3 &middot; MARY&rsquo;S EXECUTION</span> Finally, the execution of Mary, Queen of Scots at Fotheringhay on 8 February 1587 removed Philip II&rsquo;s last political hesitation. Previously, Philip feared invading England might simply place French-allied Mary on the throne, strengthening rival France. When Mary left her Catholic claim to England directly to Philip in her will, Pope Sixtus V backed a Catholic crusade and Philip committed his full imperial fleet to overthrowing Elizabeth. Therefore, Mary&rsquo;s death gave Spain both a religious cause and a dynastic prize.</p>
-      <p><span class="md-tag-inline">VERDICT</span> Overall, I largely agree with the statement. Mary&rsquo;s 1587 execution and the Cadiz raid guaranteed that invasion would be massive and unstoppable, yet the 1585 Treaty of Nonsuch was the primary trigger that formally broke peace and launched Philip&rsquo;s Armada plans in the first place.</p>
+      <p><span class="md-tag-inline">VERDICT</span> Overall, I largely agree with the statement. Mary&rsquo;s 1587 execution and the Cadiz raid guaranteed that invasion would be massive and unstoppable, yet English direct involvement in the Netherlands from 1585 was the primary trigger that formally broke peace and launched Philip&rsquo;s Armada plans in the first place.</p>
     </div>
 
     <div class="md-why md-why-p67" style="padding:2.3mm 3.2mm;">
@@ -2729,7 +2729,7 @@ export function renderEeePracticeBModels4({ pm, pageNo, totalPages }) {
 export function renderEeePracticeBSelfMark({ meta, pm, qrSvg, pageNo, totalPages }) {
   const rows = [
     ['Q1(a)', '/ 2', 'Northern Earls feature (Durham Latin Mass / Hartlepool / 450 hanged) + detail.', 'KT 2.1 (pp. 14–15)'],
-    ['Q1(b)', '/ 2', 'Vestments Controversy 1566 (white surplices, Parker, 37 London clergy cut) + detail.', 'KT 1.3 (pp. 10–11)'],
+    ['Q1(b)', '/ 2', 'Puritan challenge feature (vestments/surplices, 37 clergy, or crucifixes) + detail.', 'KT 1.3 (pp. 10–11)'],
     ['Q2', '/ 12', '3 PEELs inside 1568–69 (Tudor/Catholic claim, Casket Letters dilemma, Norfolk/1569 plot).', 'KT 1.4 (pp. 12–13)'],
     ['Q3 / Q4', '/ 16', 'Thesis + 3 separate aspects + sustained criteria verdict (0 SPaG; <=1588!).', 'KT 2.3 or KT 3.1'],
   ];

@@ -2482,7 +2482,7 @@ export function renderColdWarPracticeBPrompt({ pm, totalPages }) {
   return renderColdWarPromptSheet({
     label: 'Unseen Practice Paper 2B',
     subTitle: 'Superpower Relations & the Cold War, 1941–91',
-    focusNote: 'Second full unseen mock (1946 Telegrams, Helsinki 1975, Berlin Crisis 1958–61, NATO 1949, Cuban Revolution 1959 & 1985–88 Summits).',
+    focusNote: 'Second full unseen mock (1946 Telegrams, Helsinki 1975, Berlin Crisis 1958–61, NATO 1949, Cuban Revolution 1959 & Reagan–Gorbachev).',
     q1a: 'Explain one consequence of the Long and Novikov telegrams (1946).',
     q1b: 'Explain one consequence of the Helsinki Accords (1975).',
     q2Stem: 'Write a narrative account analysing the key events of the Berlin Crisis, 1958–61.',
@@ -2491,7 +2491,7 @@ export function renderColdWarPracticeBPrompt({ pm, totalPages }) {
     q3Opts: [
       'Explain the importance of the formation of NATO (1949) for the development of the Cold War.',
       'Explain the importance of the Cuban Revolution (1959) for relations between the USA and the Soviet Union.',
-      'Explain the importance of the Reagan–Gorbachev summit meetings (1985–88) for reducing superpower tensions.',
+      'Explain the importance of Reagan and Gorbachev’s changing attitudes (1985–88) for reducing superpower tensions.',
     ],
     writeRange: `${pm.practiceBWriteStart}&ndash;${pm.practiceBWriteEnd}`,
     modelsRange: `${pm.practiceBModelsStart}&ndash;${pm.practiceBModelsEnd}`,
@@ -2708,17 +2708,17 @@ export function renderColdWarPracticeBModels4({ pm, pageNo, totalPages }) {
 
     <div class="md-block md-block-padded">
       <div class="md-bhead">
-        <div><span class="ex-qnum">Q3 OPT 3</span><span class="md-btitle">Reagan&ndash;Gorbachev Summits (1985&ndash;88) &rarr; Reducing Tensions</span></div>
+        <div><span class="ex-qnum">Q3 OPT 3</span><span class="md-btitle">Reagan &amp; Gorbachev&rsquo;s Changing Attitudes (1985&ndash;88) &rarr; Reducing Tensions</span></div>
         <span class="ex-marks">8 / 8 marks</span>
       </div>
       <div class="md-answer md-answer-p66">
-        <p>The Reagan and Gorbachev summits between 1985 and 1988 were vital for reducing superpower tensions because face-to-face diplomacy replaced Second Cold War suspicion with genuine personal trust. At Geneva in November 1985, both leaders stepped away from advisers for fireside talks and signed a joint pledge that nuclear war could never be won and must never be fought. Even though Reykjavik in October 1986 stalled over Reagan&rsquo;s refusal to scrap SDI, both men saw sweeping nuclear reductions were possible, shifting superpower relations away from angry speeches toward practical compromise.</p>
-        <p>That personal trust soon delivered unprecedented, verifiable arms destruction and public warmth. At Washington in December 1987, Reagan and Gorbachev signed the INF Treaty, banning all land-based missiles spanning 500 to 5,500 kilometres and destroying over 2,600 SS-20, Pershing II, and Cruise missiles while rival inspectors watched. Five months later at the May 1988 Moscow Summit, Reagan strolled across Red Square declaring his old Evil Empire phrase belonged to another era. Consequently, these summits mattered hugely for reducing superpower tensions because they ended nuclear deadlock and built the confidence that soon allowed peaceful change across Eastern Europe.</p>
+        <p>Reagan and Gorbachev&rsquo;s changing attitudes between 1985 and 1988 were vital for reducing superpower tensions because both leaders chose face-to-face diplomacy to replace Second Cold War suspicion with genuine personal trust. At Geneva in November 1985, both men stepped away from advisers for fireside talks and signed a joint pledge that nuclear war could never be won and must never be fought. Even though Reykjavik in October 1986 stalled over Reagan&rsquo;s refusal to scrap SDI, both saw sweeping nuclear reductions were possible, shifting superpower relations away from angry speeches toward practical compromise.</p>
+        <p>That willingness to compromise soon delivered unprecedented, verifiable arms destruction and public warmth. At Washington in December 1987, Reagan and Gorbachev signed the INF Treaty, banning all land-based missiles spanning 500 to 5,500 kilometres and destroying over 2,600 SS-20, Pershing II, and Cruise missiles while rival inspectors watched. Five months later at the May 1988 Moscow Summit, Reagan strolled across Red Square declaring his old Evil Empire phrase belonged to another era. Consequently, Reagan and Gorbachev&rsquo;s changing attitudes mattered hugely for reducing superpower tensions because they ended nuclear deadlock and built the confidence that soon allowed peaceful change across Eastern Europe.</p>
       </div>
     </div>
 
     <div class="cw-plan-bar">
-      <div class="cw-pb-h">2-SHIFT EXAM PLAN (Q3 OPT 3: 1985&ndash;88 SUMMITS &rarr; REDUCING TENSIONS)</div>
+      <div class="cw-pb-h">2-SHIFT EXAM PLAN (Q3 OPT 3: CHANGING ATTITUDES 1985&ndash;88 &rarr; REDUCING TENSIONS)</div>
       <div class="cw-pb-grid">
         <div><b>Shift 1 (Trust Built):</b> Geneva fireside pledge (1985) &amp; Reykjavik scope (1986).</div>
         <div><b>Shift 2 (Real Cuts):</b> Washington INF Treaty (Dec 1987) destroyed 2,600+ missiles.</div>

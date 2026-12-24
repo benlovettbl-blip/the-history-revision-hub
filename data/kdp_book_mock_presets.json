@@ -316,7 +316,7 @@
         {
           "slotId": "p2p_q3",
           "slotGroup": "p2p_q3",
-          "stem": "Explain the importance of the Reagan–Gorbachev summit meetings (1985–88) for reducing superpower tensions.",
+          "stem": "Explain the importance of Reagan and Gorbachev’s changing attitudes (1985–88) for reducing superpower tensions.",
           "lockedKtId": "key-topic-3",
           "lockedLessonIds": ["lesson_11"]
         }
@@ -383,22 +383,22 @@
         {
           "slotId": "p2b_q1b",
           "slotGroup": "p2b_q1",
-          "stem": "Describe one feature of the Vestments Controversy (1566).",
+          "stem": "Describe one feature of the Puritan challenge to the Religious Settlement.",
           "lockedLessonId": "lesson_1_3"
         },
         {
           "slotId": "p2b_q2",
           "slotGroup": "p2b_q2",
           "stem": "Explain why Mary, Queen of Scots was a problem for Elizabeth in the years 1568–69.",
-          "stimulusHint": "Margaret Tudor claim Catholic legitimacy Prince James 1566 Darnley Casket Letters York Westminster Jan 1569 no verdict Duke of Norfolk",
+          "stimulusHint": "Margaret Tudor claim Catholic legitimacy Prince James 1566 arrival Cumbria May 1568 Darnley Casket Letters York Westminster Jan 1569 no verdict Duke of Norfolk",
           "lockedKtId": "key-topic-1",
           "lockedLessonIds": ["lesson_1_4"]
         },
         {
           "slotId": "p2b_q34",
           "slotGroup": "p2b_q34",
-          "stem": "‘The Treaty of Nonsuch (1585) was the main reason why open war broke out between England and Spain by 1588.’ How far do you agree? Explain your answer.",
-          "stimulusHint": "Robert Dudley Netherlands Cadiz 1587 Mary Queen of Scots execution 1587",
+          "stem": "‘English direct involvement in the Netherlands (1585–88) was the main reason why open war broke out between England and Spain by 1588.’ How far do you agree? Explain your answer.",
+          "stimulusHint": "Treaty of Nonsuch 1585 Robert Dudley Netherlands Cadiz 1587 Mary Queen of Scots execution 1587",
           "lockedKtId": "key-topic-2",
           "lockedLessonIds": ["lesson_2_3", "lesson_2_1"]
         },
