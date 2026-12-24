@@ -73,7 +73,7 @@ export const CANONICAL_COURSES = [
   { id: 'igcse_edexcel_germany', title: 'Germany, 1918–45 (4HI1 Opt 3)', group: 'gcse', badge: 'Edexcel 4HI1' },
   { id: 'igcse_edexcel_cold_war', title: 'Cold War, 1943–72 (4HI1 Opt 6)', group: 'gcse', badge: 'Edexcel 4HI1' },
   { id: 'igcse_edexcel_ussr', title: 'The USSR, 1924–53 (4HI1 Opt 5)', group: 'gcse', badge: 'Edexcel 4HI1' },
-  { id: 'igcse_edexcel_usa', title: 'The USA, 1918–41 (4HI1 Opt A4)', group: 'gcse', badge: 'Edexcel 4HI1' },
+  { id: 'igcse_edexcel_usa', title: 'The USA, 1918–41 (4HI1 Opt A3)', group: 'gcse', badge: 'Edexcel 4HI1' },
   { id: 'igcse_edexcel_medicine', title: 'Medicine, c1848–c1948 (4HI1 Opt B2)', group: 'gcse', badge: 'Edexcel 4HI1' },
   { id: 'igcse_edexcel_ww1', title: 'First World War, 1905–18 (4HI1 Opt A1)', group: 'gcse', badge: 'Edexcel 4HI1' },
 

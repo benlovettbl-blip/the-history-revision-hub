@@ -157,6 +157,16 @@
                     "gloss": "On 12 March 1947 , President Truman addressed Congress to unveil the Truman Doctrine . (Truman Doctrine, Marshall Plan, Berlin Blockade, Airlift, and NATO)"
                   }
                 ]
+              },
+              {
+                "id": "igcse_edexcel_cold_war_add_novikov_telegram",
+                "tier": 3,
+                "label": "Novikov Telegram",
+                "dateChip": "Sep 1946",
+                "lessonIndex": 3,
+                "stageIndex": 0,
+                "searchTerm": "Novikov Telegram",
+                "gloss": "Soviet ambassador warning that Washington pursued global dominance."
               }
             ]
           }

@@ -361,7 +361,7 @@ export function renderDashboard() {
     igcse_edexcel_germany: { paper: '4HI1/01', stage: 'igcse-edexcel', paperBadge: '4HI1/01 • Opt 3', stageLabel: 'Edexcel IGCSE' },
     igcse_edexcel_cold_war: { paper: '4HI1/01', stage: 'igcse-edexcel', paperBadge: '4HI1/01 • Opt 6', stageLabel: 'Edexcel IGCSE' },
     igcse_edexcel_ussr: { paper: '4HI1/01', stage: 'igcse-edexcel', paperBadge: '4HI1/01 • Opt 5', stageLabel: 'Edexcel IGCSE' },
-    igcse_edexcel_usa: { paper: '4HI1/02', stage: 'igcse-edexcel', paperBadge: '4HI1/02 • Opt A4', stageLabel: 'Edexcel IGCSE' },
+    igcse_edexcel_usa: { paper: '4HI1/02', stage: 'igcse-edexcel', paperBadge: '4HI1/02 • Opt A3', stageLabel: 'Edexcel IGCSE' },
     igcse_edexcel_medicine: { paper: '4HI1/02', stage: 'igcse-edexcel', paperBadge: '4HI1/02 • Opt B2', stageLabel: 'Edexcel IGCSE' },
     igcse_edexcel_ww1: { paper: '4HI1/02', stage: 'igcse-edexcel', paperBadge: '4HI1/02 • Opt A1', stageLabel: 'Edexcel IGCSE' },
   };
@@ -4051,7 +4051,7 @@ function renderOfficialPastPapers(container, unitId) {
       igcse_edexcel_germany: { code: '4HI1/01 Opt 3', name: 'Paper 1 Depth Study Option 3: Germany: development of dictatorship, 1918–45', hint: 'Assessed in Paper 1 (90 mins, 2 options × 30m): (a) 6m Extract impression, (b) 8m Explain two effects, (c) 16m Essay. Zero SPaG marks.' },
       igcse_edexcel_cold_war: { code: '4HI1/01 Opt 6', name: 'Paper 1 Depth Study Option 6: A world divided: superpower relations, 1943–72', hint: 'Assessed in Paper 1 (90 mins, 2 options × 30m): (a) 6m Extract impression, (b) 8m Explain two effects, (c) 16m Essay. Zero SPaG marks.' },
       igcse_edexcel_ussr: { code: '4HI1/01 Opt 5', name: 'Paper 1 Depth Study Option 5: Dictatorship and conflict in the USSR, 1924–53', hint: 'Assessed in Paper 1 (90 mins, 2 options × 30m): (a) 6m Extract impression, (b) 8m Explain two effects, (c) 16m Essay. Zero SPaG marks.' },
-      igcse_edexcel_usa: { code: '4HI1/02 Opt A4', name: 'Paper 2 Investigation Option A4: The USA, 1918–41', hint: 'Assessed in Paper 2 Section A (30m): (a) 6m Describe two features, (b) 8m Cross-reference support, (c) 16m Evaluate interpretation. Zero SPaG marks.' },
+      igcse_edexcel_usa: { code: '4HI1/02 Opt A3', name: 'Paper 2 Investigation Option A3: The USA, 1918–41', hint: 'Assessed in Paper 2 Section A (30m): (a) 6m Describe two features, (b) 8m Cross-reference support, (c) 16m Evaluate interpretation. Zero SPaG marks.' },
       igcse_edexcel_medicine: { code: '4HI1/02 Opt B2', name: 'Paper 2 Breadth Study Option B2: Changes in medicine, c1848–c1948', hint: 'Assessed in Paper 2 Section B (30m): (a) 6m Compare two periods, (b) 8m Explain two causes, (c) 16m Essay. Zero SPaG marks.' },
       igcse_edexcel_ww1: { code: '4HI1/02 Opt A1', name: 'Paper 2 Investigation Option A1: The origins and course of the First World War, 1905–18', hint: 'Assessed in Paper 2 Section A (30m): (a) 6m Describe two features, (b) 8m Cross-reference support, (c) 16m Evaluate interpretation. Zero SPaG marks.' },
     };
@@ -4433,7 +4433,7 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
       igcse_edexcel_germany: 'Pearson Edexcel 4HI1/01 Option 3 — Germany: development of dictatorship, 1918–45',
       igcse_edexcel_cold_war: 'Pearson Edexcel 4HI1/01 Option 6 — A world divided: superpower relations, 1943–72',
       igcse_edexcel_ussr: 'Pearson Edexcel 4HI1/01 Option 5 — Dictatorship and conflict in the USSR, 1924–53',
-      igcse_edexcel_usa: 'Pearson Edexcel 4HI1/02 Option A4 — The USA, 1918–41',
+      igcse_edexcel_usa: 'Pearson Edexcel 4HI1/02 Option A3 — The USA, 1918–41',
       igcse_edexcel_medicine: 'Pearson Edexcel 4HI1/02 Option B2 — Changes in medicine, c1848–c1948',
       igcse_edexcel_ww1: 'Pearson Edexcel 4HI1/02 Option A1 — First World War, 1905–18',
     };

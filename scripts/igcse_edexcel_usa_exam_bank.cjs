@@ -1,10 +1,10 @@
 /**
  * scripts/igcse_edexcel_usa_exam_bank.cjs
- * 36 Bespoke, Examiner-Calibrated Pearson Edexcel International GCSE (4HI1/02 Opt A4) Questions
+ * 36 Bespoke, Examiner-Calibrated Pearson Edexcel International GCSE (4HI1/02 Opt A3) Questions
  */
 const EXAM_BANK_4HI1_USA = [
   {
-    "tariff_summary": "4HI1/02 Opt A4: 6m Features • 8m Cross-Ref • 16m Interpretation (0 SPaG)",
+    "tariff_summary": "4HI1/02 Opt A3: 6m Features • 8m Cross-Ref • 16m Interpretation (0 SPaG)",
     "questions": [
       {
         "type": "igcse_edexcel_features_6",
@@ -110,7 +110,7 @@ const EXAM_BANK_4HI1_USA = [
     ]
   },
   {
-    "tariff_summary": "4HI1/02 Opt A4: 6m Features • 8m Cross-Ref • 16m Interpretation (0 SPaG)",
+    "tariff_summary": "4HI1/02 Opt A3: 6m Features • 8m Cross-Ref • 16m Interpretation (0 SPaG)",
     "questions": [
       {
         "type": "igcse_edexcel_features_6",
@@ -216,7 +216,7 @@ const EXAM_BANK_4HI1_USA = [
     ]
   },
   {
-    "tariff_summary": "4HI1/02 Opt A4: 6m Features • 8m Cross-Ref • 16m Interpretation (0 SPaG)",
+    "tariff_summary": "4HI1/02 Opt A3: 6m Features • 8m Cross-Ref • 16m Interpretation (0 SPaG)",
     "questions": [
       {
         "type": "igcse_edexcel_features_6",
@@ -322,7 +322,7 @@ const EXAM_BANK_4HI1_USA = [
     ]
   },
   {
-    "tariff_summary": "4HI1/02 Opt A4: 6m Features • 8m Cross-Ref • 16m Interpretation (0 SPaG)",
+    "tariff_summary": "4HI1/02 Opt A3: 6m Features • 8m Cross-Ref • 16m Interpretation (0 SPaG)",
     "questions": [
       {
         "type": "igcse_edexcel_features_6",
@@ -428,7 +428,7 @@ const EXAM_BANK_4HI1_USA = [
     ]
   },
   {
-    "tariff_summary": "4HI1/02 Opt A4: 6m Features • 8m Cross-Ref • 16m Interpretation (0 SPaG)",
+    "tariff_summary": "4HI1/02 Opt A3: 6m Features • 8m Cross-Ref • 16m Interpretation (0 SPaG)",
     "questions": [
       {
         "type": "igcse_edexcel_features_6",
@@ -534,7 +534,7 @@ const EXAM_BANK_4HI1_USA = [
     ]
   },
   {
-    "tariff_summary": "4HI1/02 Opt A4: 6m Features • 8m Cross-Ref • 16m Interpretation (0 SPaG)",
+    "tariff_summary": "4HI1/02 Opt A3: 6m Features • 8m Cross-Ref • 16m Interpretation (0 SPaG)",
     "questions": [
       {
         "type": "igcse_edexcel_features_6",
@@ -640,7 +640,7 @@ const EXAM_BANK_4HI1_USA = [
     ]
   },
   {
-    "tariff_summary": "4HI1/02 Opt A4: 6m Features • 8m Cross-Ref • 16m Interpretation (0 SPaG)",
+    "tariff_summary": "4HI1/02 Opt A3: 6m Features • 8m Cross-Ref • 16m Interpretation (0 SPaG)",
     "questions": [
       {
         "type": "igcse_edexcel_features_6",
@@ -746,7 +746,7 @@ const EXAM_BANK_4HI1_USA = [
     ]
   },
   {
-    "tariff_summary": "4HI1/02 Opt A4: 6m Features • 8m Cross-Ref • 16m Interpretation (0 SPaG)",
+    "tariff_summary": "4HI1/02 Opt A3: 6m Features • 8m Cross-Ref • 16m Interpretation (0 SPaG)",
     "questions": [
       {
         "type": "igcse_edexcel_features_6",
@@ -852,7 +852,7 @@ const EXAM_BANK_4HI1_USA = [
     ]
   },
   {
-    "tariff_summary": "4HI1/02 Opt A4: 6m Features • 8m Cross-Ref • 16m Interpretation (0 SPaG)",
+    "tariff_summary": "4HI1/02 Opt A3: 6m Features • 8m Cross-Ref • 16m Interpretation (0 SPaG)",
     "questions": [
       {
         "type": "igcse_edexcel_features_6",
@@ -958,7 +958,7 @@ const EXAM_BANK_4HI1_USA = [
     ]
   },
   {
-    "tariff_summary": "4HI1/02 Opt A4: 6m Features • 8m Cross-Ref • 16m Interpretation (0 SPaG)",
+    "tariff_summary": "4HI1/02 Opt A3: 6m Features • 8m Cross-Ref • 16m Interpretation (0 SPaG)",
     "questions": [
       {
         "type": "igcse_edexcel_features_6",
@@ -1064,7 +1064,7 @@ const EXAM_BANK_4HI1_USA = [
     ]
   },
   {
-    "tariff_summary": "4HI1/02 Opt A4: 6m Features • 8m Cross-Ref • 16m Interpretation (0 SPaG)",
+    "tariff_summary": "4HI1/02 Opt A3: 6m Features • 8m Cross-Ref • 16m Interpretation (0 SPaG)",
     "questions": [
       {
         "type": "igcse_edexcel_features_6",
@@ -1170,7 +1170,7 @@ const EXAM_BANK_4HI1_USA = [
     ]
   },
   {
-    "tariff_summary": "4HI1/02 Opt A4: 6m Features • 8m Cross-Ref • 16m Interpretation (0 SPaG)",
+    "tariff_summary": "4HI1/02 Opt A3: 6m Features • 8m Cross-Ref • 16m Interpretation (0 SPaG)",
     "questions": [
       {
         "type": "igcse_edexcel_features_6",

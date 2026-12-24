@@ -1031,6 +1031,16 @@
                     "gloss": "German women filled munitions lines while over seven million enslaved foreign labourers powered war farms and mines. (Allied area bombing (Hamburg, Dresden), final defeat, and collapse in May 1945)"
                   }
                 ]
+              },
+              {
+                "id": "cie_germany_add_hjalmar_schacht",
+                "tier": 3,
+                "label": "Hjalmar Schacht",
+                "dateChip": "1934–1936",
+                "lessonIndex": 10,
+                "stageIndex": 1,
+                "searchTerm": "Hjalmar Schacht",
+                "gloss": "New Plan controlling imports and Mefo bills funding early Nazi rearmament."
               }
             ]
           }

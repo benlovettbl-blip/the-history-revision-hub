@@ -3841,7 +3841,7 @@ export default {
       ],
       "exam_practice": {
         "board": "Cambridge IGCSE History (0470/0977) — Depth Study C: Russia, 1905–41",
-        "tariff_summary": "Paper 1 Sec B: (a) 4m Recall • (b) 6m Explain • (c) 10m Judgement (Zero SPaG)",
+        "tariff_summary": "Paper 1 Sec B: (a) 4m Recall • (b) 6m Explain • (c) 10m Judgement | Paper 4: (a) 15m Account • (b) 25m Discuss (Zero SPaG)",
         "questions": [
           {
             "id": "cie_russia_l3_q1",
@@ -3924,170 +3924,160 @@ export default {
             "workbook_badge": "In Printed Workbook • Page 7"
           },
           {
-            "id": "cie_russia_l3_q2",
-            "type": "cie_p1_explain_6",
-            "question_type": "Cambridge Paper 1 (b): Explain Why (6m)",
-            "marks": 6,
+            "id": "cie_russia_lesson_3_q2",
+            "type": "cie_p4_account_15",
+            "question_type": "Cambridge Paper 4 (a): Write an Account (15m • AO1)",
+            "marks": 15,
             "spag_marks": 0,
-            "time_minutes": 10,
-            "question": "Why did Rasputin’s influence damage the Tsarist regime so badly during the First World War? [6 marks]",
+            "time_minutes": 20,
+            "question": "Write an account of the March 1917 Revolution and the abdication of Tsar Nicholas II. [15 marks]",
             "model_tiers": {
               "tier_1": {
-                "title": "Level 1 (1–2/6)",
-                "score": "2/6",
-                "text": "People hated Rasputin because he had too much power over the Tsarina and helped pick bad ministers during the war. Anti-monarchist cartoons mocked the royal couple as puppets, turning nobles and ordinary people against the crown before 1917."
+                "title": "Level 1 (2–5/15)",
+                "score": "4/15",
+                "text": "In March 1917 Russia was starving and tired of the First World War. On 8 March women textile workers went on strike for bread and peace, and soon over 200,000 workers joined them in Petrograd. The Tsar ordered soldiers to shoot crowds, yet on 12 March the Petrograd garrison mutinied and joined the workers. Generals and Duma leaders told Nicholas II he had no support left, so he abdicated on 15 March 1917."
               },
               "tier_2": {
-                "title": "Level 2 (3–4/6)",
-                "score": "4/6",
-                "text": "When Nicholas left for the front in 1915, German-born Tsarina Alexandra relied on Rasputin to advise her. Together they sacked capable ministers in “ministerial leapfrog”, turning nobles, Duma deputies, and ordinary Russians against the royal family. Russians already distrusted German-born Alexandra during wartime, while scandalous rumours painted the royal couple as Rasputin’s helpless puppets. Outraged conservative nobles murdered Rasputin in December 1916 trying to save the crown, yet public faith was shattered forever."
+                "title": "Level 2 (7–10/15)",
+                "score": "9/15",
+                "text": "<p>Severe wartime hardship set off the March 1917 crisis. Bitter minus-twenty frost, coal shortages, failed transport, and hours-long bread queues left Petrograd angry and exhausted. On 8 March 1917, women textile workers marked International Women’s Day by walking out of mills demanding bread, fuel, and peace. Within two days, over 200,000 strikers including Putilov metalworkers filled Nevsky Prospekt calling for an end to the Tsar and the war.</p><p>From army headquarters, Nicholas II ordered troops to restore order by force. Although some units fired on 11 March, the Petrograd garrison consisted mostly of peasant recruits who hated the war. Overnight the Volynsky regiment refused orders, and by 12 March soldiers mutinied across barracks, handing rifles to workers and burning police stations while politicians formed a temporary Duma committee and the Petrograd Soviet revived.</p><p>When Nicholas tried to return by train, rebellious railway workers blocked the line at Pskov. Senior generals and Duma ministers warned no loyal force remained to defend the crown. Abandoned everywhere, Nicholas II abdicated on 15 March 1917, and when Grand Duke Michael refused the throne, three centuries of Romanov rule collapsed.</p>"
               },
               "tier_3": {
-                "title": "Level 3 Full (6/6)",
-                "score": "6/6",
-                "text": "<p>First, Rasputin ruined the competence of Russia’s wartime government. Once Nicholas II left to command the front in August 1915, Tsarina Alexandra trusted Rasputin because he seemed to soothe her son’s haemophilia. Under his sway, ministers were sacked and replaced repeatedly in “ministerial leapfrog”, deepening food and transport chaos.</p>\n<p>Second, scandal destroyed elite and public loyalty to the crown. Russians already suspected German-born Alexandra of disloyalty, and anti-monarchist cartoons portrayed the royal couple as Rasputin’s puppets. Even conservative aristocrats were so horrified that they murdered Rasputin in December 1916—leaving the monarchy utterly isolated when revolution hit months later. Paired with military defeats and bread queues, Rasputin turned royal prestige into bitter mockery across Petrograd streets and army trenches alike.</p>"
+                "title": "Level 3 Full (13–15/15)",
+                "score": "14/15",
+                "text": "<p>By early 1917, three years of First World War strain had turned Petrograd into a powder keg. Minus-twenty winter frost froze railways, silent factories ran out of coal, fierce inflation destroyed wages, and exhausted citizens stood hours in empty bread queues. On 8 March 1917, International Women’s Day sparked the decisive explosion when angry textile workers abandoned mills demanding bread, fuel, and peace. Within forty-eight hours, over 200,000 demonstrators including Putilov metalworkers swarmed Nevsky Prospekt carrying banners condemning both the war and Tsarist autocracy.</p><p>Misreading the scale of anger from distant army headquarters, Tsar Nicholas II telegraphed orders commanding troops to shoot protesters. On 11 March some detachments fired into crowds, killing dozens in the snow. That gamble broke the final pillar of Tsarist power. Composed largely of fresh peasant recruits who sympathised with starving neighbours, soldiers of the Volynsky regiment refused to fire again. On 12 March the Petrograd garrison mutiny swept through barracks as troops seized arsenals, armed factory workers, freed political prisoners, and torched police stations.</p><p>That exact day political authority fractured permanently as Duma deputies formed a temporary committee while workers and troops revived the Petrograd Soviet. Attempting to rush home by train, Nicholas II found rebellious railwaymen blocking his route at Pskov. Unlike 1905, senior army commanders now urged him to step down to protect the war effort, while Duma leaders confirmed nobody remained willing to fight for the Romanovs. Completely abandoned by workers, garrison, liberals, and generals, Nicholas II abdicated on 15 March 1917 for himself and his ill son. When his brother Grand Duke Michael declined the crown too, three hundred years of autocracy ended without a single battle fought in its defence.</p>"
               }
             },
-            "model": "<p>First, Rasputin ruined the competence of Russia’s wartime government. Once Nicholas II left to command the front in August 1915, Tsarina Alexandra trusted Rasputin because he seemed to soothe her son’s haemophilia. Under his sway, ministers were sacked and replaced repeatedly in “ministerial leapfrog”, deepening food and transport chaos.</p>\n<p>Second, scandal destroyed elite and public loyalty to the crown. Russians already suspected German-born Alexandra of disloyalty, and anti-monarchist cartoons portrayed the royal couple as Rasputin’s puppets. Even conservative aristocrats were so horrified that they murdered Rasputin in December 1916—leaving the monarchy utterly isolated when revolution hit months later. Paired with military defeats and bread queues, Rasputin turned royal prestige into bitter mockery across Petrograd streets and army trenches alike.</p>",
-            "examiner_tip": "Cambridge 0470 Paper 1 (b) [6m • 10 mins]: Explain TWO distinct reasons in two separate paragraphs, linking each directly back to the question on The First World War, Rasputin & the March 1917 Revolution (1914–1917). Pure narrative caps at 3/6; zero SPaG marks.",
+            "model": "<p>By early 1917, three years of First World War strain had turned Petrograd into a powder keg. Minus-twenty winter frost froze railways, silent factories ran out of coal, fierce inflation destroyed wages, and exhausted citizens stood hours in empty bread queues. On 8 March 1917, International Women’s Day sparked the decisive explosion when angry textile workers abandoned mills demanding bread, fuel, and peace. Within forty-eight hours, over 200,000 demonstrators including Putilov metalworkers swarmed Nevsky Prospekt carrying banners condemning both the war and Tsarist autocracy.</p><p>Misreading the scale of anger from distant army headquarters, Tsar Nicholas II telegraphed orders commanding troops to shoot protesters. On 11 March some detachments fired into crowds, killing dozens in the snow. That gamble broke the final pillar of Tsarist power. Composed largely of fresh peasant recruits who sympathised with starving neighbours, soldiers of the Volynsky regiment refused to fire again. On 12 March the Petrograd garrison mutiny swept through barracks as troops seized arsenals, armed factory workers, freed political prisoners, and torched police stations.</p><p>That exact day political authority fractured permanently as Duma deputies formed a temporary committee while workers and troops revived the Petrograd Soviet. Attempting to rush home by train, Nicholas II found rebellious railwaymen blocking his route at Pskov. Unlike 1905, senior army commanders now urged him to step down to protect the war effort, while Duma leaders confirmed nobody remained willing to fight for the Romanovs. Completely abandoned by workers, garrison, liberals, and generals, Nicholas II abdicated on 15 March 1917 for himself and his ill son. When his brother Grand Duke Michael declined the crown too, three hundred years of autocracy ended without a single battle fought in its defence.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 4 (a) [15m • 20 mins]: Write a sequenced, factually rich AO1 account of Collapse of the Tsarist Regime, 1905–1917. Link phases causally with dates and named figures; zero SPaG.",
             "scaffolding": {
-              "acronym": "2 Distinct Explained Reasons • Causal Link to Question • 10 mins • Zero SPaG",
+              "acronym": "Chronological Account (3–4 Linked Steps) • 20 mins",
               "button_label": "Starters & Connectives",
               "steps": [
                 {
-                  "letter": "R1",
-                  "name": "Reason 1 — Point, Evidence & Causal Link",
-                  "prompt": "State your first clear cause from The First World War, Rasputin & the March 1917 Revolution (1914–1917), prove it with exact names/dates, and explicitly show HOW it produced the outcome in the question.",
-                  "starter": "One major reason was..., which meant that..."
+                  "letter": "1",
+                  "name": "Trigger & Opening Phase",
+                  "prompt": "Begin cleanly with how Collapse of the Tsarist Regime, 1905–1917 opened, naming key dates, leaders, and immediate pressures.",
+                  "starter": "The sequence began in..."
                 },
                 {
-                  "letter": "R2",
-                  "name": "Reason 2 — Second Separate Paragraph",
-                  "prompt": "Develop a second distinct reason with equal factual precision and an explicit closing link back to the question stem.",
-                  "starter": "A second important reason was..., leading directly to..."
+                  "letter": "2",
+                  "name": "Key Turning Points",
+                  "prompt": "Link two or three decisive developments chronologically, explaining how each drove the next stage.",
+                  "starter": "This directly escalated into..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Outcome & Immediate Impact",
+                  "prompt": "Close with the concrete result, scale of impact, and lasting consequence.",
+                  "starter": "By the end of this phase, the outcome was..."
                 }
               ],
               "sentence_starters": [
-                "One major reason why this happened was...",
-                "This was significant because it meant that...",
-                "A second distinct reason was..., which directly caused..."
+                "The episode opened when...",
+                "As pressure mounted, this triggered...",
+                "Ultimately, these connected developments produced..."
               ],
-              "connectives_label": "Causal Connectives",
+              "connectives_label": "Account Connectives",
               "connectives_bank": [
-                "Because",
-                "This meant that",
-                "As a direct result",
+                "Initially",
                 "Consequently",
-                "Furthermore"
+                "Shortly afterwards",
+                "As a direct result",
+                "By the end of"
               ],
-              "vocab_bank": [
-                "Shell shortages",
-                "Transport breakdown",
-                "Inflation",
-                "Tsarina Alexandra",
-                "Grigori Rasputin",
-                "Ministerial leapfrog",
-                "International Women’s Day",
-                "Abdication"
-              ],
+              "vocab_bank": [],
               "red_flags": [
-                "Storytelling without explaining WHY (pure narrative) is capped at Level 2 (3/6) on Cambridge Paper 1 (b).",
-                "Developing only one reason limits marks — always write two clear, separate paragraphs for 6/6."
+                "Avoid skipping straight to a judgement; Paper 4 (a) rewards accurate, sequenced AO1 narrative.",
+                "Link every paragraph causally instead of writing a disconnected list of dates."
               ],
               "checklist": [
-                "Wrote TWO separate paragraphs covering two distinct reasons.",
-                "Supported each reason with exact historical detail (dates, people, policies).",
-                "Explicitly linked each paragraph back to the outcome named in the question."
-              ]
-            },
-            "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
-          },
-          {
-            "id": "cie_russia_l3_q3",
-            "type": "cie_p1_agree_10",
-            "question_type": "Cambridge Paper 1 (c): Evaluation — How Far? (10m)",
-            "marks": 10,
-            "spag_marks": 0,
-            "time_minutes": 14,
-            "question": "‘The Petrograd garrison mutiny was the main reason Nicholas II lost his throne in March 1917.’ How far do you agree? [10 marks]",
-            "model_tiers": {
-              "tier_1": {
-                "title": "Level 2 (2–4/10)",
-                "score": "3/10",
-                "text": "When soldiers refused to shoot protesters in March 1917, the Tsar had no army left to defend him. However, long war defeats, starvation, and Rasputin made everyone want him gone first. Inflation, transport collapse, shell shortages, and freezing winter bread queues sparked 200,000 strikers on International Women’s Day. Meanwhile, Nicholas’s personal army command and Rasputin’s scandals alienated nobles and generals alike before troops refused orders."
-              },
-              "tier_2": {
-                "title": "Level 4 (7–8/10)",
-                "score": "7/10",
-                "text": "<p>The mutiny was certainly the decisive tipping point. Unlike 1905, when soldiers mostly stayed loyal, Petrograd’s fresh peasant recruits joined protesters on 12 March 1917, handed rifles to workers, and left the Tsar defenseless inside his capital.</p>\n<p>Yet the mutiny would never have happened without the First World War. Shell shortages, huge defeats, transport breakdown, runaway inflation, and freezing bread queues angered soldiers and civilians alike. Meanwhile, Rasputin and Tsarina Alexandra discredited the crown even among loyal nobles and generals.</p>\n<p>Overall, the mutiny delivered the final knockout blow, though war misery and royal mistakes made it possible. Nicholas II also worsened his own danger by taking personal command of the army in 1915, linking himself to every retreat. Abandoned by workers, Duma politicians, and generals at Pskov alike, he had zero remaining support when soldiers switched sides.</p>"
-              },
-              "tier_3": {
-                "title": "Level 5 Full (10/10)",
-                "score": "10/10",
-                "text": "<p>On the one hand, the Petrograd garrison mutiny on 12 March 1917 was the decisive immediate cause of abdication. In 1905, Nicholas II survived precisely because troops stayed loyal enough to crush strikes and mutinies. By contrast, in March 1917 fresh peasant recruits refused orders to shoot hungry neighbours, stormed arsenals, and handed rifles to striking workers. Without loyal soldiers—or backing from generals at Pskov—autocracy collapsed immediately.</p>\n<p>On the other hand, soldiers only mutinied because deeper failures had wrecked the empire. The First World War brought devastating defeats, shell shortages, transport breakdown, severe inflation, and freezing bread queues that pushed International Women’s Day into a 200,000-strong strike. Meanwhile, Nicholas’s fatal choice to take personal command tied every defeat to him, while Alexandra and Rasputin alienated elites through “ministerial leapfrog”.</p>\n<p>Overall, I partly agree with the statement. The garrison mutiny was the decisive trigger that physically removed Nicholas II’s power, yet it was the crushing impact of the First World War—combined with Rasputin’s scandals—that destroyed the loyalty of both civilians and troops beforehand. Without those years of total-war devastation and court scandal, fresh recruits inside the Volynsky regiment would never have refused orders to fire on neighbours. Both long-term collapse and the March mutiny worked together to end Romanov rule. Both long-term wartime exhaustion and the sudden garrison mutiny combined decisively to topple Romanov autocracy in March 1917.</p>"
-              }
-            },
-            "model": "<p>On the one hand, the Petrograd garrison mutiny on 12 March 1917 was the decisive immediate cause of abdication. In 1905, Nicholas II survived precisely because troops stayed loyal enough to crush strikes and mutinies. By contrast, in March 1917 fresh peasant recruits refused orders to shoot hungry neighbours, stormed arsenals, and handed rifles to striking workers. Without loyal soldiers—or backing from generals at Pskov—autocracy collapsed immediately.</p>\n<p>On the other hand, soldiers only mutinied because deeper failures had wrecked the empire. The First World War brought devastating defeats, shell shortages, transport breakdown, severe inflation, and freezing bread queues that pushed International Women’s Day into a 200,000-strong strike. Meanwhile, Nicholas’s fatal choice to take personal command tied every defeat to him, while Alexandra and Rasputin alienated elites through “ministerial leapfrog”.</p>\n<p>Overall, I partly agree with the statement. The garrison mutiny was the decisive trigger that physically removed Nicholas II’s power, yet it was the crushing impact of the First World War—combined with Rasputin’s scandals—that destroyed the loyalty of both civilians and troops beforehand. Without those years of total-war devastation and court scandal, fresh recruits inside the Volynsky regiment would never have refused orders to fire on neighbours. Both long-term collapse and the March mutiny worked together to end Romanov rule. Both long-term wartime exhaustion and the sudden garrison mutiny combined decisively to topple Romanov autocracy in March 1917.</p>",
-            "examiner_tip": "Cambridge 0470 Paper 1 (c) [10m • 14 mins]: Explain BOTH sides (for and against “The Petrograd garrison mutiny was the main reason Nicholas II lost his throne in March 1917”) and finish with a direct “how far” judgement weighing relative importance. One-sided answers cap at 6/10; zero SPaG.",
-            "scaffolding": {
-              "acronym": "Case For Statement + Counter-Argument + Direct “How Far” Verdict • 14 mins",
-              "button_label": "Starters & Connectives",
-              "steps": [
-                {
-                  "letter": "For",
-                  "name": "Paragraph 1 — Argue FOR the Statement",
-                  "prompt": "Explain why “The Petrograd garrison mutiny was the main reason Nicholas II lost his throne in March 1917” is persuasive, using precise names, dates, and events from The First World War, Rasputin & the March 1917 Revolution (1914–1917) and linking directly to the claim.",
-                  "starter": "There is strong evidence to support this statement because..."
-                },
-                {
-                  "letter": "Ag.",
-                  "name": "Paragraph 2 — Argue AGAINST / Rival Factors",
-                  "prompt": "Develop 1–2 strong counter-arguments or rival causes in a new paragraph with equally sharp historical detail.",
-                  "starter": "On the other hand, this view is limited because other factors played a decisive role, such as..."
-                },
-                {
-                  "letter": "V",
-                  "name": "Paragraph 3 — Direct Substantiated Judgement",
-                  "prompt": "State clearly HOW FAR you agree and explain WHY one side outweighed the other — do not merely repeat earlier points.",
-                  "starter": "Overall, I largely/partially agree with the statement because..., even though..."
-                }
-              ],
-              "sentence_starters": [
-                "On the one hand, there is clear evidence supporting this statement because...",
-                "On the other hand, rival factors challenged this view significantly, seen when...",
-                "Overall, I agree only up to a point / to a large extent because..."
-              ],
-              "connectives_label": "Balanced Evaluation Connectives",
-              "connectives_bank": [
-                "On the one hand",
-                "On the other hand",
-                "However",
-                "More decisively",
-                "Overall"
-              ],
-              "vocab_bank": [
-                "Shell shortages",
-                "Transport breakdown",
-                "Inflation",
-                "Tsarina Alexandra",
-                "Grigori Rasputin",
-                "Ministerial leapfrog",
-                "International Women’s Day",
-                "Abdication"
-              ],
-              "red_flags": [
-                "A one-sided essay is strictly capped at 6/10 on Cambridge Paper 1 (c) — always explain both sides.",
-                "A closing line that simply repeats earlier facts without weighing “how far” will miss Level 5 (9–10/10)."
-              ],
-              "checklist": [
-                "Explained arguments FOR the statement with precise historical evidence.",
-                "Explained counter-arguments or rival factors in a separate paragraph.",
-                "Finished with a direct, reasoned judgement answering “How far do you agree?”."
+                "Sequenced events chronologically across three to four linked paragraphs.",
+                "Named exact individuals, dates, places, and key figures.",
+                "Explained how each phase led directly into the next outcome."
               ]
             },
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 7"
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook",
+            "model_answer": ""
+          },
+          {
+            "id": "cie_russia_lesson_3_q3",
+            "type": "cie_p4_discuss_25",
+            "question_type": "Cambridge Paper 4 (b): Discuss the Extent / Impact (25m • AO2)",
+            "marks": 25,
+            "spag_marks": 0,
+            "time_minutes": 35,
+            "question": "Discuss how important the First World War was in causing the collapse of Tsarist autocracy in 1917. [25 marks]",
+            "model_tiers": {
+              "tier_1": {
+                "title": "Level 2 (6–10/25)",
+                "score": "8/25",
+                "text": "The First World War was very important in ending Tsarist rule in 1917. Russia suffered huge defeats at Tannenberg and the Masurian Lakes, soldiers lacked rifles and boots, railways broke down, and food prices soared across Petrograd. Nicholas II made things worse by taking army command at the front and leaving Tsarina Alexandra and Rasputin unpopular at home. However, long-term problems existed before 1914 too: poor peasants wanted land, workers hated low pay and long hours, Bloody Sunday hurt trust in 1905, and the Dumas lacked real power. Overall, the war pushed a weak system over the edge. Strong answers link wartime strain directly to older Tsarist problems before 1914."
+              },
+              "tier_2": {
+                "title": "Level 3 (12–16/25)",
+                "score": "14/25",
+                "text": "<p>The First World War acted as the fatal catalyst destroying Tsarism. Massive defeats at Tannenberg and the Masurian Lakes, shell shortages, and over 1.7 million dead shattered army morale. Drafting millions of peasants stripped farms of labour and horses while military trains blocked grain deliveries, causing severe inflation and freezing bread queues in Petrograd by early 1917.</p><p>War also magnified Nicholas II’s personal failures. Taking army command in August 1915 tied the Tsar directly to every retreat. Leaving his German-born wife Alexandra and Siberian healer Rasputin in charge fuelled scandals and chaotic ministerial leapfrog, alienating even loyal nobles before March 1917 strikes and the Petrograd garrison mutiny toppled him.</p><p>Yet deep structural weaknesses existed long before 1914. Peasants faced land hunger and redemption debts inside mir communes, while city workers endured eleven-hour shifts and violent repression. Ethnic minorities resented Russification and pogroms. Although the 1905 Revolution, Bloody Sunday, and the October Manifesto briefly raised hopes, the 1906 Fundamental Laws gutted Duma power, Stolypin’s necktie crushed dissent, and the 1912 Lena Goldfields massacre restarted mass strikes.</p><p>Overall, long-term grievances made Russia unstable and resentful before 1914, yet the crushing strain of total war combined with Nicholas II’s wartime blunders directly broke elite and army loyalty in March 1917.</p>"
+              },
+              "tier_3": {
+                "title": "Level 5 Full (22–25/25)",
+                "score": "24/25",
+                "text": "<p>The First World War was the decisive trigger that shattered Tsarist autocracy in March 1917, exposing every crack inside an outdated empire under unbearable total-war pressure. Militarily, defeats at Tannenberg and the Masurian Lakes destroyed hundreds of thousands of troops within weeks, while acute shell shortages, missing winter boots, and over 1.7 million dead wrecked soldier morale. Economically, drafting millions of peasants stripped villages of horses and labour, while military priority crippled railways and triggered total transport breakdown. Grain rotted at rural stations as Petrograd starved under soaring inflation and bitter minus-twenty winter queues.</p><p>Crucially, war amplified Nicholas II’s own catastrophic leadership errors. By assuming personal command of the army in August 1915, he took direct blame for every retreat and casualty list. Leaving Petrograd in the hands of his distrusted German-born Tsarina Alexandra and the unpopular mystic Rasputin wrecked elite loyalty. Rapid ministerial leapfrog destroyed competent administration, turning even conservative nobles, Duma deputies, and senior generals against the crown until they abandoned Nicholas at Pskov in March 1917.</p><p>However, the war did not strike a healthy, popular state. Long before August 1914, deep social and political fault lines kept Russia fragile. Four-fifths of subjects were impoverished peasants juggling land hunger and redemption taxes inside cramped mir communes, while urban factory workers endured eleven-hour shifts, damp barracks, and banned unions. Over half the empire’s peoples faced harsh Russification or violent pogroms. Revolutionaries including SRs, Mensheviks, Bolsheviks, and Liberals demanded change.</p><p>Equally, Tsarism had already squandered its best chance to reform after 1905. Defeat by Japan and Bloody Sunday sparked nationwide strikes and the St Petersburg Soviet. Although the October Manifesto promised an elected Duma, the April 1906 Fundamental Laws clawed back supreme power. Stolypin’s limited land reforms ended with his 1911 murder, and the 1912 Lena Goldfields massacre sparked over two million strike days by 1914.</p><p>Weighing underlying causes against immediate breakdown, pre-1914 injustices and missed political reforms explain why workers, peasants, and liberals resented autocracy so deeply. Yet Tsarism survived 1905 because the army stayed loyal. Only the First World War broke the peasant garrison, wrecked urban food supply, and destroyed noble confidence in Nicholas II simultaneously—making the war the most critical immediate cause of Tsarist collapse in March 1917.</p>"
+              }
+            },
+            "model": "<p>The First World War was the decisive trigger that shattered Tsarist autocracy in March 1917, exposing every crack inside an outdated empire under unbearable total-war pressure. Militarily, defeats at Tannenberg and the Masurian Lakes destroyed hundreds of thousands of troops within weeks, while acute shell shortages, missing winter boots, and over 1.7 million dead wrecked soldier morale. Economically, drafting millions of peasants stripped villages of horses and labour, while military priority crippled railways and triggered total transport breakdown. Grain rotted at rural stations as Petrograd starved under soaring inflation and bitter minus-twenty winter queues.</p><p>Crucially, war amplified Nicholas II’s own catastrophic leadership errors. By assuming personal command of the army in August 1915, he took direct blame for every retreat and casualty list. Leaving Petrograd in the hands of his distrusted German-born Tsarina Alexandra and the unpopular mystic Rasputin wrecked elite loyalty. Rapid ministerial leapfrog destroyed competent administration, turning even conservative nobles, Duma deputies, and senior generals against the crown until they abandoned Nicholas at Pskov in March 1917.</p><p>However, the war did not strike a healthy, popular state. Long before August 1914, deep social and political fault lines kept Russia fragile. Four-fifths of subjects were impoverished peasants juggling land hunger and redemption taxes inside cramped mir communes, while urban factory workers endured eleven-hour shifts, damp barracks, and banned unions. Over half the empire’s peoples faced harsh Russification or violent pogroms. Revolutionaries including SRs, Mensheviks, Bolsheviks, and Liberals demanded change.</p><p>Equally, Tsarism had already squandered its best chance to reform after 1905. Defeat by Japan and Bloody Sunday sparked nationwide strikes and the St Petersburg Soviet. Although the October Manifesto promised an elected Duma, the April 1906 Fundamental Laws clawed back supreme power. Stolypin’s limited land reforms ended with his 1911 murder, and the 1912 Lena Goldfields massacre sparked over two million strike days by 1914.</p><p>Weighing underlying causes against immediate breakdown, pre-1914 injustices and missed political reforms explain why workers, peasants, and liberals resented autocracy so deeply. Yet Tsarism survived 1905 because the army stayed loyal. Only the First World War broke the peasant garrison, wrecked urban food supply, and destroyed noble confidence in Nicholas II simultaneously—making the war the most critical immediate cause of Tsarist collapse in March 1917.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 4 (b) [25m • 35 mins]: Multi-facet AO2 analysis is essential — weigh 3–4 distinct dimensions on Collapse of the Tsarist Regime, 1905–1917 and conclude with a sustained comparative verdict. Zero SPaG.",
+            "scaffolding": {
+              "acronym": "Multi-Facet Analysis (3–4 Facets) + Sustained Comparative Verdict • 35 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Facet 1 — Strongest Case for Extent / Impact",
+                  "prompt": "Analyse the primary dimension named in the prompt on Collapse of the Tsarist Regime, 1905–1917 with rich factual precision and clear causal reasoning.",
+                  "starter": "In one major respect, the impact was substantial because..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Facets 2 & 3 — Contrasting Dimensions & Rival Factors",
+                  "prompt": "Explore two or more contrasting facets in separate developed paragraphs.",
+                  "starter": "However, examining a different facet reveals clear limits or rival causes, shown by..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Sustained Judgement",
+                  "prompt": "Weigh your facets against clear criteria such as scale, duration, or who was affected to reach a decisive verdict.",
+                  "starter": "Weighing these facets together, the overall extent was..., because..."
+                }
+              ],
+              "sentence_starters": [
+                "There is strong evidence to support a major impact in terms of...",
+                "Yet a second crucial facet reveals significant limits or alternative drivers, because...",
+                "Weighing these dimensions together, the most convincing judgement is that..."
+              ],
+              "connectives_label": "Extended Essay Connectives",
+              "connectives_bank": [
+                "In one respect",
+                "However, when examining",
+                "By contrast",
+                "More decisively",
+                "In conclusion"
+              ],
+              "vocab_bank": [],
+              "red_flags": [
+                "Single-facet essays are capped at Level 3 on Cambridge Paper 4 (b) — always analyse multiple dimensions.",
+                "Avoid narrative retelling; every paragraph must weigh impact, importance, or extent directly."
+              ],
+              "checklist": [
+                "Analysed at least three distinct facets or contrasting angles in developed paragraphs.",
+                "Backed every argument with precise dates, figures, policies, and named examples.",
+                "Delivered a sustained, criteria-led judgement rather than a summary."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 7",
+            "model_answer": ""
           }
         ]
       },
@@ -7852,7 +7842,7 @@ export default {
       ],
       "exam_practice": {
         "board": "Cambridge IGCSE History (0470/0977) — Depth Study C: Russia, 1905–41",
-        "tariff_summary": "Paper 1 Sec B: (a) 4m Recall • (b) 6m Explain • (c) 10m Judgement (Zero SPaG)",
+        "tariff_summary": "Paper 1 Sec B: (a) 4m Recall • (b) 6m Explain • (c) 10m Judgement | Paper 4: (a) 15m Account • (b) 25m Discuss (Zero SPaG)",
         "questions": [
           {
             "id": "cie_russia_l6_q1",
@@ -7935,170 +7925,160 @@ export default {
             "workbook_badge": "In Printed Workbook • Page 13"
           },
           {
-            "id": "cie_russia_l6_q2",
-            "type": "cie_p1_explain_6",
-            "question_type": "Cambridge Paper 1 (b): Explain Why (6m)",
-            "marks": 6,
+            "id": "cie_russia_lesson_6_q2",
+            "type": "cie_p4_account_15",
+            "question_type": "Cambridge Paper 4 (a): Write an Account (15m • AO1)",
+            "marks": 15,
             "spag_marks": 0,
-            "time_minutes": 10,
-            "question": "Why did Lenin replace War Communism with the NEP in 1921? [6 marks]",
+            "time_minutes": 20,
+            "question": "Write an account of how the Bolsheviks won the Russian Civil War and moved from War Communism to the New Economic Policy. [15 marks]",
             "model_tiers": {
               "tier_1": {
-                "title": "Level 1 (1–2/6)",
-                "score": "2/6",
-                "text": "Lenin ended War Communism because people were starving in the 1921 famine and sailors at Kronstadt rebelled against him. Peasant anger, industrial collapse, and fear of losing power forced Lenin into a tactical compromise using fixed taxes and small markets."
+                "title": "Level 1 (2–5/15)",
+                "score": "4/15",
+                "text": "After seizing power, the Bolshevik Reds fought White armies, peasant Greens, and foreign intervention troops in the Civil War. Trotsky built a disciplined Red Army while the Cheka ran the Red Terror. To feed troops, Lenin used War Communism and took grain from peasants, causing terrible famine and the 1921 Kronstadt mutiny. After crushing Kronstadt, Lenin replaced War Communism with the New Economic Policy so peasants could sell spare grain."
               },
               "tier_2": {
-                "title": "Level 2 (3–4/6)",
-                "score": "4/6",
-                "text": "Forced grain requisitioning led peasants to stop growing extra food, worsening the 1921 Volga famine that killed roughly five million people. When loyal sailors at Kronstadt mutinied demanding freer Soviets and an end to grain squads, Lenin realised War Communism risked destroying Bolshevik rule. Industrial output had plunged far below pre-war levels, sparking peasant uprisings like Tambov. Calling the NEP “one step backwards to take two steps forwards”, Lenin allowed private grain sales and Nepmen shops to restore food supplies while keeping one-party rule intact."
+                "title": "Level 2 (7–10/15)",
+                "score": "9/15",
+                "text": "<p>From mid-1918, anti-Bolshevik White commanders Kolchak, Denikin, and Yudenich attacked from outer fringes, joined by foreign troops from Britain, France, the USA, and Japan plus independent peasant Green bands. The Reds won because they held the central industrial heartland, railways, and population around Moscow and Petrograd, whereas Whites fought divided across huge distances and alienated peasants.</p><p>Leadership and force proved crucial. Leon Trotsky built a five-million-strong Red Army from his armoured train, using ex-Tsarist officers watched by political commissars. Behind the lines, the Cheka imposed the Red Terror, executing thousands and shooting Nicholas II’s family in July 1918.</p><p>To supply victory, Lenin enforced War Communism, nationalising industry, banning trade, and using armed squads for forced grain requisitioning. Peasants planted less, helping trigger the devastating 1921 Volga famine killing roughly five million people and uprisings across Tambov. When loyal Kronstadt sailors mutinied in March 1921 demanding freedom and an end to requisitioning, Trotsky crushed them across frozen ice. Realising survival hung by a thread, Lenin launched the New Economic Policy in 1921, replacing requisitioning with a fixed tax and allowing private shops and Nepmen before forming the USSR in 1922.</p>"
               },
               "tier_3": {
-                "title": "Level 3 Full (6/6)",
-                "score": "6/6",
-                "text": "<p>First, War Communism had wrecked Russia’s economy by 1921. Forced grain requisitioning destroyed peasant incentives to grow surplus crops, factories stalled for lack of fuel, and terrible drought worsened the Volga famine that killed around five million people. Continuing requisitioning risked permanent collapse and wider peasant revolts like Tambov.</p>\n<p>Second, the March 1921 Kronstadt mutiny delivered a devastating political warning. When naval sailors—once hailed as heroes of 1917—demanded secret Soviet elections, free speech, and an end to grain squads, Lenin crushed them by force yet admitted the regime had lost trust. The NEP bought economic recovery and peasant calm while keeping one-party rule intact. This pragmatic retreat saved Bolshevik rule from economic ruin while keeping heavy industry, banks, and political authority tightly controlled.</p>"
+                "title": "Level 3 Full (13–15/15)",
+                "score": "14/15",
+                "text": "<p>Victory in the Russian Civil War emerged from geography, ruthless organisation, and enemy disunity. From mid-1918, White generals Kolchak, Denikin, and Yudenich launched uncoordinated attacks alongside foreign troops from Britain, France, the USA, and Japan, while peasant Green armies resisted both sides. Controlling the central heartland linking Moscow and Petrograd gave the Reds most factories, manpower, and railway hubs. Meanwhile, Whites quarrelled bitterly, mistreated peasants, and appeared to ordinary Russians as foreign puppets. Commanding from his armoured train, Leon Trotsky turned the Red Army into a disciplined force of five million men using former Tsarist officers supervised by commissars, while the Cheka launched the Red Terror after August 1918 and shot the ex-Tsar’s family at Ekaterinburg.</p><p>Securing supplies pushed Lenin into harsh War Communism between 1918 and 1921. The state seized large factories, outlawed private trade, imposed rigid discipline, and dispatched armed Cheka squads to requisition grain by force from peasant barns. Furious villagers refused to sow surplus crops. Combined with drought and ruined railways, industrial output collapsed and the catastrophic 1921 Volga famine killed roughly five million citizens, igniting rural rebellions such as Tambov.</p><p>The crisis peaked in March 1921 when sailors at the Kronstadt naval fortress—once celebrated as heroes of 1917—mutinied for free Soviet elections, free speech, and an end to grain requisitioning. Trotsky ordered Red Army troops across the frozen Gulf of Finland to crush the rebellion bloodily, yet Lenin recognised a stark warning: if Kronstadt turned hostile, War Communism threatened Bolshevik survival itself.</p><p>Immediately at the March 1921 Party Congress, Lenin introduced the New Economic Policy as a tactical retreat. Requisitioning ended in favour of a fixed tax, allowing peasants to sell surplus grain for profit and private traders called Nepmen to reopen workshops, while the state retained heavy industry, banks, and railways. Food returned quickly, partial recovery took hold, rival party factions were banned simultaneously, and in December 1922 the Bolsheviks formally established the USSR.</p>"
               }
             },
-            "model": "<p>First, War Communism had wrecked Russia’s economy by 1921. Forced grain requisitioning destroyed peasant incentives to grow surplus crops, factories stalled for lack of fuel, and terrible drought worsened the Volga famine that killed around five million people. Continuing requisitioning risked permanent collapse and wider peasant revolts like Tambov.</p>\n<p>Second, the March 1921 Kronstadt mutiny delivered a devastating political warning. When naval sailors—once hailed as heroes of 1917—demanded secret Soviet elections, free speech, and an end to grain squads, Lenin crushed them by force yet admitted the regime had lost trust. The NEP bought economic recovery and peasant calm while keeping one-party rule intact. This pragmatic retreat saved Bolshevik rule from economic ruin while keeping heavy industry, banks, and political authority tightly controlled.</p>",
-            "examiner_tip": "Cambridge 0470 Paper 1 (b) [6m • 10 mins]: Explain TWO distinct reasons in two separate paragraphs, linking each directly back to the question on Russian Civil War, War Communism, Kronstadt & NEP (1918–1924). Pure narrative caps at 3/6; zero SPaG marks.",
+            "model": "<p>Victory in the Russian Civil War emerged from geography, ruthless organisation, and enemy disunity. From mid-1918, White generals Kolchak, Denikin, and Yudenich launched uncoordinated attacks alongside foreign troops from Britain, France, the USA, and Japan, while peasant Green armies resisted both sides. Controlling the central heartland linking Moscow and Petrograd gave the Reds most factories, manpower, and railway hubs. Meanwhile, Whites quarrelled bitterly, mistreated peasants, and appeared to ordinary Russians as foreign puppets. Commanding from his armoured train, Leon Trotsky turned the Red Army into a disciplined force of five million men using former Tsarist officers supervised by commissars, while the Cheka launched the Red Terror after August 1918 and shot the ex-Tsar’s family at Ekaterinburg.</p><p>Securing supplies pushed Lenin into harsh War Communism between 1918 and 1921. The state seized large factories, outlawed private trade, imposed rigid discipline, and dispatched armed Cheka squads to requisition grain by force from peasant barns. Furious villagers refused to sow surplus crops. Combined with drought and ruined railways, industrial output collapsed and the catastrophic 1921 Volga famine killed roughly five million citizens, igniting rural rebellions such as Tambov.</p><p>The crisis peaked in March 1921 when sailors at the Kronstadt naval fortress—once celebrated as heroes of 1917—mutinied for free Soviet elections, free speech, and an end to grain requisitioning. Trotsky ordered Red Army troops across the frozen Gulf of Finland to crush the rebellion bloodily, yet Lenin recognised a stark warning: if Kronstadt turned hostile, War Communism threatened Bolshevik survival itself.</p><p>Immediately at the March 1921 Party Congress, Lenin introduced the New Economic Policy as a tactical retreat. Requisitioning ended in favour of a fixed tax, allowing peasants to sell surplus grain for profit and private traders called Nepmen to reopen workshops, while the state retained heavy industry, banks, and railways. Food returned quickly, partial recovery took hold, rival party factions were banned simultaneously, and in December 1922 the Bolsheviks formally established the USSR.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 4 (a) [15m • 20 mins]: Write a sequenced, factually rich AO1 account of Bolshevik Consolidation of Power, 1917–1924. Link phases causally with dates and named figures; zero SPaG.",
             "scaffolding": {
-              "acronym": "2 Distinct Explained Reasons • Causal Link to Question • 10 mins • Zero SPaG",
+              "acronym": "Chronological Account (3–4 Linked Steps) • 20 mins",
               "button_label": "Starters & Connectives",
               "steps": [
                 {
-                  "letter": "R1",
-                  "name": "Reason 1 — Point, Evidence & Causal Link",
-                  "prompt": "State your first clear cause from Russian Civil War, War Communism, Kronstadt & NEP (1918–1924), prove it with exact names/dates, and explicitly show HOW it produced the outcome in the question.",
-                  "starter": "One major reason was..., which meant that..."
+                  "letter": "1",
+                  "name": "Trigger & Opening Phase",
+                  "prompt": "Begin cleanly with how Bolshevik Consolidation of Power, 1917–1924 opened, naming key dates, leaders, and immediate pressures.",
+                  "starter": "The sequence began in..."
                 },
                 {
-                  "letter": "R2",
-                  "name": "Reason 2 — Second Separate Paragraph",
-                  "prompt": "Develop a second distinct reason with equal factual precision and an explicit closing link back to the question stem.",
-                  "starter": "A second important reason was..., leading directly to..."
+                  "letter": "2",
+                  "name": "Key Turning Points",
+                  "prompt": "Link two or three decisive developments chronologically, explaining how each drove the next stage.",
+                  "starter": "This directly escalated into..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Outcome & Immediate Impact",
+                  "prompt": "Close with the concrete result, scale of impact, and lasting consequence.",
+                  "starter": "By the end of this phase, the outcome was..."
                 }
               ],
               "sentence_starters": [
-                "One major reason why this happened was...",
-                "This was significant because it meant that...",
-                "A second distinct reason was..., which directly caused..."
+                "The episode opened when...",
+                "As pressure mounted, this triggered...",
+                "Ultimately, these connected developments produced..."
               ],
-              "connectives_label": "Causal Connectives",
+              "connectives_label": "Account Connectives",
               "connectives_bank": [
-                "Because",
-                "This meant that",
-                "As a direct result",
+                "Initially",
                 "Consequently",
-                "Furthermore"
+                "Shortly afterwards",
+                "As a direct result",
+                "By the end of"
               ],
-              "vocab_bank": [
-                "Whites and Greens",
-                "Foreign intervention",
-                "Red Terror",
-                "War Communism",
-                "Grain requisitioning",
-                "Kronstadt mutiny",
-                "New Economic Policy",
-                "Nepmen"
-              ],
+              "vocab_bank": [],
               "red_flags": [
-                "Storytelling without explaining WHY (pure narrative) is capped at Level 2 (3/6) on Cambridge Paper 1 (b).",
-                "Developing only one reason limits marks — always write two clear, separate paragraphs for 6/6."
+                "Avoid skipping straight to a judgement; Paper 4 (a) rewards accurate, sequenced AO1 narrative.",
+                "Link every paragraph causally instead of writing a disconnected list of dates."
               ],
               "checklist": [
-                "Wrote TWO separate paragraphs covering two distinct reasons.",
-                "Supported each reason with exact historical detail (dates, people, policies).",
-                "Explicitly linked each paragraph back to the outcome named in the question."
-              ]
-            },
-            "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
-          },
-          {
-            "id": "cie_russia_l6_q3",
-            "type": "cie_p1_agree_10",
-            "question_type": "Cambridge Paper 1 (c): Evaluation — How Far? (10m)",
-            "marks": 10,
-            "spag_marks": 0,
-            "time_minutes": 14,
-            "question": "‘Trotsky’s leadership of the Red Army was the main reason the Bolsheviks won the Russian Civil War.’ How far do you agree? [10 marks]",
-            "model_tiers": {
-              "tier_1": {
-                "title": "Level 2 (2–4/10)",
-                "score": "3/10",
-                "text": "Trotsky built a huge Red Army and travelled around on an armoured train to encourage fighters. However, the Reds also had central railways and factories, while the White generals refused to work together. Cheka Red Terror also silenced internal plots, and War Communism prioritised food and weapons for soldiers fighting across divided fronts during 1918–20. Reds also enjoyed shorter supply lines across central Russia."
-              },
-              "tier_2": {
-                "title": "Level 4 (7–8/10)",
-                "score": "7/10",
-                "text": "<p>Trotsky was vital to Red victory. Travelling aboard his armoured train, he forged a five-million-strong Red Army, reused skilled Tsarist officers watched by commissars, and imposed fierce discipline that held threatened fronts together.</p>\n<p>Still, structural advantages and White mistakes were just as important. The Reds held the Russian heartland around Moscow and Petrograd, controlling major railways and factories. Meanwhile, White generals fought separately across distant borders, mistreated peasants, carried out pogroms, and looked like puppets of foreign invaders.</p>\n<p>Overall, Trotsky turned potential into victory, yet geography and White disunity handed the Reds a massive head start. Bolshevik agitprop posters like Dmitry Moor’s recruitment drive also rallied workers far better than White messages tainted by antisemitism and foreign aid. Unity inside Moscow’s heartland magnified every command decision Trotsky made. Divided White generals doomed their own cause across distant borders.</p>"
-              },
-              "tier_3": {
-                "title": "Level 5 Full (10/10)",
-                "score": "10/10",
-                "text": "<p>On the one hand, Trotsky’s military leadership proved decisive in combat. Racing from front to front on his armoured train, he built a disciplined Red Army of five million soldiers. Pragmatically hiring former Tsarist officers—supervised by political commissars with families held hostage—supplied professional strategy, while harsh punishments curbed desertion. Combined with Cheka Red Terror silencing rear-area plots and War Communism supplying soldiers, Bolshevik forces fought with relentless unity.</p>\n<p>On the other hand, huge geographic advantages and White weaknesses handicapped the enemy from day one. The Reds occupied the central heartland containing Moscow, Petrograd, dense population, weapons factories, and radiating railway hubs. By contrast, White generals—Kolchak, Denikin, and Yudenich—attacked separately across vast fringes, mistrusted one another’s aims, alienated peasants through cruelty, and allowed Bolshevik posters to paint them as tools of unpopular foreign intervention.</p>\n<p>Overall, I only partly agree. Without Trotsky’s iron organisation, the Reds might easily have collapsed during 1919’s critical offensives. Yet Trotsky worked from a far stronger geographic base against fatally divided enemies—making Red heartland control and White disunity just as fundamental to victory. Trotsky forged a five-million-strong fighting machine that won crucial battles, yet Reds versus Whites was ultimately decided by central railways, factories, unity, and the self-inflicted failures of divided White generals. In short, Red victory reflected Trotsky’s iron organisation amplified by central geography and fatal White disunity.</p>"
-              }
-            },
-            "model": "<p>On the one hand, Trotsky’s military leadership proved decisive in combat. Racing from front to front on his armoured train, he built a disciplined Red Army of five million soldiers. Pragmatically hiring former Tsarist officers—supervised by political commissars with families held hostage—supplied professional strategy, while harsh punishments curbed desertion. Combined with Cheka Red Terror silencing rear-area plots and War Communism supplying soldiers, Bolshevik forces fought with relentless unity.</p>\n<p>On the other hand, huge geographic advantages and White weaknesses handicapped the enemy from day one. The Reds occupied the central heartland containing Moscow, Petrograd, dense population, weapons factories, and radiating railway hubs. By contrast, White generals—Kolchak, Denikin, and Yudenich—attacked separately across vast fringes, mistrusted one another’s aims, alienated peasants through cruelty, and allowed Bolshevik posters to paint them as tools of unpopular foreign intervention.</p>\n<p>Overall, I only partly agree. Without Trotsky’s iron organisation, the Reds might easily have collapsed during 1919’s critical offensives. Yet Trotsky worked from a far stronger geographic base against fatally divided enemies—making Red heartland control and White disunity just as fundamental to victory. Trotsky forged a five-million-strong fighting machine that won crucial battles, yet Reds versus Whites was ultimately decided by central railways, factories, unity, and the self-inflicted failures of divided White generals. In short, Red victory reflected Trotsky’s iron organisation amplified by central geography and fatal White disunity.</p>",
-            "examiner_tip": "Cambridge 0470 Paper 1 (c) [10m • 14 mins]: Explain BOTH sides (for and against the stated view on Russian Civil War, War Communism, Kronstadt & NEP (1918–1924)) and finish with a direct “how far” judgement weighing relative importance. One-sided answers cap at 6/10; zero SPaG.",
-            "scaffolding": {
-              "acronym": "Case For Statement + Counter-Argument + Direct “How Far” Verdict • 14 mins",
-              "button_label": "Starters & Connectives",
-              "steps": [
-                {
-                  "letter": "For",
-                  "name": "Paragraph 1 — Argue FOR the Statement",
-                  "prompt": "Explain why the stated view on Russian Civil War, War Communism, Kronstadt & NEP (1918–1924) is persuasive, using precise names, dates, and events from Russian Civil War, War Communism, Kronstadt & NEP (1918–1924) and linking directly to the claim.",
-                  "starter": "There is strong evidence to support this statement because..."
-                },
-                {
-                  "letter": "Ag.",
-                  "name": "Paragraph 2 — Argue AGAINST / Rival Factors",
-                  "prompt": "Develop 1–2 strong counter-arguments or rival causes in a new paragraph with equally sharp historical detail.",
-                  "starter": "On the other hand, this view is limited because other factors played a decisive role, such as..."
-                },
-                {
-                  "letter": "V",
-                  "name": "Paragraph 3 — Direct Substantiated Judgement",
-                  "prompt": "State clearly HOW FAR you agree and explain WHY one side outweighed the other — do not merely repeat earlier points.",
-                  "starter": "Overall, I largely/partially agree with the statement because..., even though..."
-                }
-              ],
-              "sentence_starters": [
-                "On the one hand, there is clear evidence supporting this statement because...",
-                "On the other hand, rival factors challenged this view significantly, seen when...",
-                "Overall, I agree only up to a point / to a large extent because..."
-              ],
-              "connectives_label": "Balanced Evaluation Connectives",
-              "connectives_bank": [
-                "On the one hand",
-                "On the other hand",
-                "However",
-                "More decisively",
-                "Overall"
-              ],
-              "vocab_bank": [
-                "Whites and Greens",
-                "Foreign intervention",
-                "Red Terror",
-                "War Communism",
-                "Grain requisitioning",
-                "Kronstadt mutiny",
-                "New Economic Policy",
-                "Nepmen"
-              ],
-              "red_flags": [
-                "A one-sided essay is strictly capped at 6/10 on Cambridge Paper 1 (c) — always explain both sides.",
-                "A closing line that simply repeats earlier facts without weighing “how far” will miss Level 5 (9–10/10)."
-              ],
-              "checklist": [
-                "Explained arguments FOR the statement with precise historical evidence.",
-                "Explained counter-arguments or rival factors in a separate paragraph.",
-                "Finished with a direct, reasoned judgement answering “How far do you agree?”."
+                "Sequenced events chronologically across three to four linked paragraphs.",
+                "Named exact individuals, dates, places, and key figures.",
+                "Explained how each phase led directly into the next outcome."
               ]
             },
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 13"
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook",
+            "model_answer": ""
+          },
+          {
+            "id": "cie_russia_lesson_6_q3",
+            "type": "cie_p4_discuss_25",
+            "question_type": "Cambridge Paper 4 (b): Discuss the Extent / Impact (25m • AO2)",
+            "marks": 25,
+            "spag_marks": 0,
+            "time_minutes": 35,
+            "question": "Discuss how far terror was the main reason the Bolsheviks kept power between 1917 and 1924. [25 marks]",
+            "model_tiers": {
+              "tier_1": {
+                "title": "Level 2 (6–10/25)",
+                "score": "8/25",
+                "text": "Terror was very important in keeping the Bolsheviks in power between 1917 and 1924. From December 1917, the Cheka arrested and shot enemies during the Red Terror, while Trotsky punished army deserters harshly during the Civil War. The Bolsheviks also closed the elected Constituent Assembly in January 1918 and crushed the 1921 Kronstadt mutiny by force. However, other factors mattered greatly too, including popular early promises of Peace, Bread, and Land, Trotsky’s disciplined Red Army, divided White generals, and Lenin’s switch to the New Economic Policy in 1921 to calm angry peasants and feed starving cities. Good essays compare Cheka force against leadership, geography, and the NEP."
+              },
+              "tier_2": {
+                "title": "Level 3 (12–16/25)",
+                "score": "14/25",
+                "text": "<p>Coercion and terror clearly shielded Bolshevik rule from collapse. As early as December 1917, Lenin founded the Cheka under Felix Dzerzhinsky to crush opposition newspapers and rivals. In January 1918, armed sailors locked out the elected Constituent Assembly after SRs won a clear majority. During the Civil War, the Red Terror shot tens of thousands, executed the Romanovs, and enforced harsh Red Army discipline, before Trotsky bloodily crushed the 1921 Kronstadt mutiny.</p><p>Yet military organisation and White weaknesses decided the Civil War just as strongly. Trotsky built a disciplined five-million-strong Red Army from his armoured train and leveraged ex-Tsarist officers safely under commissars. Holding Russia’s central heartland, factories, and railway hubs let Reds supply fronts rapidly, while Kolchak, Denikin, and Yudenich fought separately, alienated peasants, and suffered from resentment against foreign intervention.</p><p>Crucially, political pragmatism and economic compromise secured vital survival when terror alone failed. Early decrees on Peace and Land won peasant and soldier sympathy, and signing the harsh Treaty of Brest-Litovsk fulfilled peace promises despite angering patriots. Most decisively, after War Communism sparked famine and Kronstadt, Lenin switched to the 1921 New Economic Policy, restoring grain sales and market recovery to calm widespread anger.</p><p>Overall, terror stopped immediate overthrow and silenced rivals, yet Bolshevik survival ultimately relied on combining force with central control, Trotsky’s military skill, weak opponents, and timely economic retreat under the NEP.</p>"
+              },
+              "tier_3": {
+                "title": "Level 5 Full (22–25/25)",
+                "score": "24/25",
+                "text": "<p>Terror served as an essential shield enabling Bolshevik survival between 1917 and 1924, deployed from the earliest weeks of Sovnarkom rule. In December 1917, Lenin created the Cheka secret police under Felix Dzerzhinsky, closing opposition presses and arresting rivals swiftly. Weeks later in January 1918, armed Red Guards shut down Russia’s democratically elected Constituent Assembly after the Social Revolutionaries won 370 seats against 175 for the Bolsheviks. During the Civil War, an August 1918 attempt on Lenin’s life triggered the Red Terror: tens of thousands of suspected opponents died without trial, forced labour camps expanded, and Nicholas II’s family were shot at Ekaterinburg. Force again rescued the party in March 1921 when Red troops stormed frozen Kronstadt to silence demanding sailors.</p><p>However, terror alone could not have defeated massive armies across a shattered empire. Equally decisive was Bolshevik strategic positioning and White disunity. Holding central Russia around Moscow and Petrograd gave the Reds superior railways, factories, and population density. Leon Trotsky transformed raw recruits into a disciplined five-million-strong Red Army from his armoured train, reusing skilled Tsarist officers watched by commissars. By contrast, White generals Kolchak, Denikin, and Yudenich operated thousands of miles apart, mistreated villagers, and let Red propaganda brand them tools of British, French, American, and Japanese invaders.</p><p>Moreover, political promises and ruthless pragmatism won crucial breathing space that terror could never buy. In November 1917, the Decree on Land legalised peasant seizures while the Decree on Peace answered exhausted troops’ prayers. Accepting the punishing Treaty of Brest-Litovsk in March 1918 traded Ukraine and Baltic lands for immediate survival. Most tellingly of all, when ruthless War Communism grain squads sparked the 1921 Volga famine, Tambov uprisings, and Kronstadt mutiny, Lenin realised force had hit its ceiling. Launching the New Economic Policy ended requisitioning, reopened markets to Nepmen, revived food output, and defused nationwide revolt—all while banning internal party factions to protect one-party control inside the new USSR of December 1922.</p><p>Weighing every dimension, terror acted as the iron backbone that eliminated rival parties, forced discipline, and kept enemies off balance. Yet pure brutality nearly broke the regime in early 1921. Ultimately, the Bolsheviks stayed in power through a ruthless blend of Cheka force, Trotsky’s military efficiency, divided opponents, and Lenin’s sharp willingness to compromise economically whenever terror risked destroying the state.</p>"
+              }
+            },
+            "model": "<p>Terror served as an essential shield enabling Bolshevik survival between 1917 and 1924, deployed from the earliest weeks of Sovnarkom rule. In December 1917, Lenin created the Cheka secret police under Felix Dzerzhinsky, closing opposition presses and arresting rivals swiftly. Weeks later in January 1918, armed Red Guards shut down Russia’s democratically elected Constituent Assembly after the Social Revolutionaries won 370 seats against 175 for the Bolsheviks. During the Civil War, an August 1918 attempt on Lenin’s life triggered the Red Terror: tens of thousands of suspected opponents died without trial, forced labour camps expanded, and Nicholas II’s family were shot at Ekaterinburg. Force again rescued the party in March 1921 when Red troops stormed frozen Kronstadt to silence demanding sailors.</p><p>However, terror alone could not have defeated massive armies across a shattered empire. Equally decisive was Bolshevik strategic positioning and White disunity. Holding central Russia around Moscow and Petrograd gave the Reds superior railways, factories, and population density. Leon Trotsky transformed raw recruits into a disciplined five-million-strong Red Army from his armoured train, reusing skilled Tsarist officers watched by commissars. By contrast, White generals Kolchak, Denikin, and Yudenich operated thousands of miles apart, mistreated villagers, and let Red propaganda brand them tools of British, French, American, and Japanese invaders.</p><p>Moreover, political promises and ruthless pragmatism won crucial breathing space that terror could never buy. In November 1917, the Decree on Land legalised peasant seizures while the Decree on Peace answered exhausted troops’ prayers. Accepting the punishing Treaty of Brest-Litovsk in March 1918 traded Ukraine and Baltic lands for immediate survival. Most tellingly of all, when ruthless War Communism grain squads sparked the 1921 Volga famine, Tambov uprisings, and Kronstadt mutiny, Lenin realised force had hit its ceiling. Launching the New Economic Policy ended requisitioning, reopened markets to Nepmen, revived food output, and defused nationwide revolt—all while banning internal party factions to protect one-party control inside the new USSR of December 1922.</p><p>Weighing every dimension, terror acted as the iron backbone that eliminated rival parties, forced discipline, and kept enemies off balance. Yet pure brutality nearly broke the regime in early 1921. Ultimately, the Bolsheviks stayed in power through a ruthless blend of Cheka force, Trotsky’s military efficiency, divided opponents, and Lenin’s sharp willingness to compromise economically whenever terror risked destroying the state.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 4 (b) [25m • 35 mins]: Multi-facet AO2 analysis is essential — weigh 3–4 distinct dimensions on Bolshevik Consolidation of Power, 1917–1924 and conclude with a sustained comparative verdict. Zero SPaG.",
+            "scaffolding": {
+              "acronym": "Multi-Facet Analysis (3–4 Facets) + Sustained Comparative Verdict • 35 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Facet 1 — Strongest Case for Extent / Impact",
+                  "prompt": "Analyse the primary dimension named in the prompt on Bolshevik Consolidation of Power, 1917–1924 with rich factual precision and clear causal reasoning.",
+                  "starter": "In one major respect, the impact was substantial because..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Facets 2 & 3 — Contrasting Dimensions & Rival Factors",
+                  "prompt": "Explore two or more contrasting facets in separate developed paragraphs.",
+                  "starter": "However, examining a different facet reveals clear limits or rival causes, shown by..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Sustained Judgement",
+                  "prompt": "Weigh your facets against clear criteria such as scale, duration, or who was affected to reach a decisive verdict.",
+                  "starter": "Weighing these facets together, the overall extent was..., because..."
+                }
+              ],
+              "sentence_starters": [
+                "There is strong evidence to support a major impact in terms of...",
+                "Yet a second crucial facet reveals significant limits or alternative drivers, because...",
+                "Weighing these dimensions together, the most convincing judgement is that..."
+              ],
+              "connectives_label": "Extended Essay Connectives",
+              "connectives_bank": [
+                "In one respect",
+                "However, when examining",
+                "By contrast",
+                "More decisively",
+                "In conclusion"
+              ],
+              "vocab_bank": [],
+              "red_flags": [
+                "Single-facet essays are capped at Level 3 on Cambridge Paper 4 (b) — always analyse multiple dimensions.",
+                "Avoid narrative retelling; every paragraph must weigh impact, importance, or extent directly."
+              ],
+              "checklist": [
+                "Analysed at least three distinct facets or contrasting angles in developed paragraphs.",
+                "Backed every argument with precise dates, figures, policies, and named examples.",
+                "Delivered a sustained, criteria-led judgement rather than a summary."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 13",
+            "model_answer": ""
           }
         ]
       },
@@ -11870,7 +11850,7 @@ export default {
       ],
       "exam_practice": {
         "board": "Cambridge IGCSE History (0470/0977) — Depth Study C: Russia, 1905–41",
-        "tariff_summary": "Paper 1 Sec B: (a) 4m Recall • (b) 6m Explain • (c) 10m Judgement (Zero SPaG)",
+        "tariff_summary": "Paper 1 Sec B: (a) 4m Recall • (b) 6m Explain • (c) 10m Judgement | Paper 4: (a) 15m Account • (b) 25m Discuss (Zero SPaG)",
         "questions": [
           {
             "id": "cie_russia_l9_q1",
@@ -11953,170 +11933,160 @@ export default {
             "workbook_badge": "In Printed Workbook • Page 19"
           },
           {
-            "id": "cie_russia_l9_q2",
-            "type": "cie_p1_explain_6",
-            "question_type": "Cambridge Paper 1 (b): Explain Why (6m)",
-            "marks": 6,
+            "id": "cie_russia_lesson_9_q2",
+            "type": "cie_p4_account_15",
+            "question_type": "Cambridge Paper 4 (a): Write an Account (15m • AO1)",
+            "marks": 15,
             "spag_marks": 0,
-            "time_minutes": 10,
-            "question": "Why did Stalin introduce the 1936 Soviet Constitution despite keeping a dictatorship? [6 marks]",
+            "time_minutes": 20,
+            "question": "Write an account of the Great Purges, the Moscow Show Trials, and the Gulag system under Stalin in the 1930s. [15 marks]",
             "model_tiers": {
               "tier_1": {
-                "title": "Level 1 (1–2/6)",
-                "score": "2/6",
-                "text": "He wanted the USSR to look like a free, fair democracy to other countries even though only the Communist Party ruled. Promising jobs, healthcare, and rest also boosted Soviet pride while hiding mass NKVD arrests."
+                "title": "Level 1 (2–5/15)",
+                "score": "4/15",
+                "text": "After Sergei Kirov was murdered in December 1934, Stalin began the Great Purges to remove enemies. Between 1936 and 1938 he held three Moscow Show Trials where old Bolsheviks like Zinoviev, Kamenev, and Bukharin confessed falsely and were executed. He also purged around 35,000 Red Army officers including Marshal Tukhachevsky. Under NKVD chief Yezhov over 700,000 people were shot, and millions more were sent to work in freezing Gulag camps in Siberia."
               },
               "tier_2": {
-                "title": "Level 2 (3–4/6)",
-                "score": "4/6",
-                "text": "Stalin wanted to impress Western democracies like Britain and France facing Nazi Germany by promising free speech, rights, and secret votes on paper. At home, the constitution rewarded loyalty while keeping one-party control because only Communist candidates could stand. Promising free speech, equal rights for women and republics, and guaranteed work and healthcare boosted loyalty at home. Yet reality mocked every promise: rival parties stayed banned, elections offered one name, and peak Great Purges silenced every critic."
+                "title": "Level 2 (7–10/15)",
+                "score": "9/15",
+                "text": "<p>The Great Purges accelerated sharply after popular Leningrad boss Sergei Kirov was assassinated on 1 December 1934. Exploiting the murder to claim a vast Trotskyite conspiracy, Stalin issued emergency decrees allowing swift arrests, secret trials, and immediate executions without appeal.</p><p>Between 1936 and 1938, three staged Moscow Show Trials destroyed Lenin’s remaining Old Bolshevik comrades. Zinoviev, Kamenev, and Bukharin faced foreign reporters and confessed to fictional plots of treason, sabotage, and spying after sleepless beatings and threats against their families. Soon after, paranoia hit the military in 1937–38: Marshal Tukhachevsky, three of five Marshals, and roughly 35,000 Red Army officers were arrested, imprisoned, or shot, weakening defence badly ahead of 1941.</p><p>Under ruthless NKVD chief Nikolai Yezhov, mass terror struck ordinary citizens through fixed regional arrest quotas. Families kept packed suitcases by their beds while torture forced suspects to denounce neighbours and colleagues. Over 700,000 executions occurred in 1937–38 alone before Stalin scapegoated and executed Yezhov, appointing Beria. Millions more vanished into freezing Siberian and Arctic Gulag camps, mining gold and digging canals under starvation rations to silence fear and supply forced industrial labour.</p>"
               },
               "tier_3": {
-                "title": "Level 3 Full (6/6)",
-                "score": "6/6",
-                "text": "<p>First, the 1936 Constitution was aimed heavily at foreign propaganda. With Nazi Germany growing aggressive, Stalin wanted Britain, France, and the USA to view the USSR as a modern, respectable ally rather than a brutal police state—advertising secret ballots, free speech, and women’s equality as the “most democratic constitution in the world”.</p>\n<p>Second, it strengthened domestic legitimacy without risking real power. Promising guaranteed jobs, rest, and healthcare appealed to proud citizens rebuilding Russia. Yet in practice only Communist Party candidates could appear on ballots, and NKVD arrests peaked simultaneously—letting Stalin mask total dictatorship behind glowing democratic language. The 1936 Constitution therefore functioned as a glossy showcase—reassuring outsiders and flattering citizens without surrendering a fraction of Stalin’s one-party dictatorship.</p>"
+                "title": "Level 3 Full (13–15/15)",
+                "score": "14/15",
+                "text": "<p>Stalin transformed party suspicion into nationwide terror after the Seventeenth Party Congress of 1934, where Leningrad leader Sergei Kirov reportedly gained more approval votes than Stalin. On 1 December 1934, a gunman shot Kirov dead. Historians still debate Stalin’s direct involvement, yet he exploited the killing instantly—blaming a sprawling Trotskyite conspiracy and authorising rapid arrests, secret hearings, and immediate executions with no right of appeal.</p><p>Between 1936 and 1938, Stalin eliminated the entire revolutionary generation through three choreographed Moscow Show Trials. Former rivals Zinoviev, Kamenev, and Bukharin stood before foreign journalists confessing to absurd tales of wrecking, espionage, and plotting with Trotsky or Nazi Germany. Broken by sleep deprivation, torture, and threats against spouses and children, they begged for death—leaving Stalin unchallenged as Lenin’s sole surviving heir. Simultaneously, fear of a military coup drove the 1937–38 Red Army purge. Marshal Tukhachevsky was tortured into confessing, three of five Marshals perished, and roughly 35,000 officers were arrested, imprisoned, or shot, replacing battle-hardened leaders with timid loyalists who suffered devastating setbacks against Finland and Germany.</p><p>Terror soon engulfed ordinary society under NKVD chief Nikolai Yezhov. Enforcing regional arrest quotas, NKVD officers swept up engineers, clerks, teachers, and factory workers over careless jokes or foreign contacts. Tortured prisoners named innocent friends and relatives, poisoning daily trust while terrified families burned letters and slept beside packed suitcases. Over 700,000 people were executed during 1937–38 alone before Stalin deflected blame by replacing Yezhov with Beria and executing Yezhov himself.</p><p>Survivors sentenced to ten or twenty years entered the vast Gulag network sprawling across freezing Siberia, Kolyma, and the Arctic north. Guarded by barbed wire and extreme frost, inmates hacked coal, felled timber, and dug canals like Belomor with crude tools on starvation diets—serving Stalin’s twin goals of terrorising society into obedience while extracting expendable forced labour for heavy industry.</p>"
               }
             },
-            "model": "<p>First, the 1936 Constitution was aimed heavily at foreign propaganda. With Nazi Germany growing aggressive, Stalin wanted Britain, France, and the USA to view the USSR as a modern, respectable ally rather than a brutal police state—advertising secret ballots, free speech, and women’s equality as the “most democratic constitution in the world”.</p>\n<p>Second, it strengthened domestic legitimacy without risking real power. Promising guaranteed jobs, rest, and healthcare appealed to proud citizens rebuilding Russia. Yet in practice only Communist Party candidates could appear on ballots, and NKVD arrests peaked simultaneously—letting Stalin mask total dictatorship behind glowing democratic language. The 1936 Constitution therefore functioned as a glossy showcase—reassuring outsiders and flattering citizens without surrendering a fraction of Stalin’s one-party dictatorship.</p>",
-            "examiner_tip": "Cambridge 0470 Paper 1 (b) [6m • 10 mins]: Explain TWO distinct reasons in two separate paragraphs, linking each directly back to the question on Propaganda, Censorship, Cult of Personality & 1936 Constitution (1929–1941). Pure narrative caps at 3/6; zero SPaG marks.",
+            "model": "<p>Stalin transformed party suspicion into nationwide terror after the Seventeenth Party Congress of 1934, where Leningrad leader Sergei Kirov reportedly gained more approval votes than Stalin. On 1 December 1934, a gunman shot Kirov dead. Historians still debate Stalin’s direct involvement, yet he exploited the killing instantly—blaming a sprawling Trotskyite conspiracy and authorising rapid arrests, secret hearings, and immediate executions with no right of appeal.</p><p>Between 1936 and 1938, Stalin eliminated the entire revolutionary generation through three choreographed Moscow Show Trials. Former rivals Zinoviev, Kamenev, and Bukharin stood before foreign journalists confessing to absurd tales of wrecking, espionage, and plotting with Trotsky or Nazi Germany. Broken by sleep deprivation, torture, and threats against spouses and children, they begged for death—leaving Stalin unchallenged as Lenin’s sole surviving heir. Simultaneously, fear of a military coup drove the 1937–38 Red Army purge. Marshal Tukhachevsky was tortured into confessing, three of five Marshals perished, and roughly 35,000 officers were arrested, imprisoned, or shot, replacing battle-hardened leaders with timid loyalists who suffered devastating setbacks against Finland and Germany.</p><p>Terror soon engulfed ordinary society under NKVD chief Nikolai Yezhov. Enforcing regional arrest quotas, NKVD officers swept up engineers, clerks, teachers, and factory workers over careless jokes or foreign contacts. Tortured prisoners named innocent friends and relatives, poisoning daily trust while terrified families burned letters and slept beside packed suitcases. Over 700,000 people were executed during 1937–38 alone before Stalin deflected blame by replacing Yezhov with Beria and executing Yezhov himself.</p><p>Survivors sentenced to ten or twenty years entered the vast Gulag network sprawling across freezing Siberia, Kolyma, and the Arctic north. Guarded by barbed wire and extreme frost, inmates hacked coal, felled timber, and dug canals like Belomor with crude tools on starvation diets—serving Stalin’s twin goals of terrorising society into obedience while extracting expendable forced labour for heavy industry.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 4 (a) [15m • 20 mins]: Write a sequenced, factually rich AO1 account of Stalin’s Terror, Propaganda and Cult of Personality, 1929–1941. Link phases causally with dates and named figures; zero SPaG.",
             "scaffolding": {
-              "acronym": "2 Distinct Explained Reasons • Causal Link to Question • 10 mins • Zero SPaG",
+              "acronym": "Chronological Account (3–4 Linked Steps) • 20 mins",
               "button_label": "Starters & Connectives",
               "steps": [
                 {
-                  "letter": "R1",
-                  "name": "Reason 1 — Point, Evidence & Causal Link",
-                  "prompt": "State your first clear cause from Propaganda, Censorship, Cult of Personality & 1936 Constitution (1929–1941), prove it with exact names/dates, and explicitly show HOW it produced the outcome in the question.",
-                  "starter": "One major reason was..., which meant that..."
+                  "letter": "1",
+                  "name": "Trigger & Opening Phase",
+                  "prompt": "Begin cleanly with how Stalin’s Terror, Propaganda and Cult of Personality, 1929–1941 opened, naming key dates, leaders, and immediate pressures.",
+                  "starter": "The sequence began in..."
                 },
                 {
-                  "letter": "R2",
-                  "name": "Reason 2 — Second Separate Paragraph",
-                  "prompt": "Develop a second distinct reason with equal factual precision and an explicit closing link back to the question stem.",
-                  "starter": "A second important reason was..., leading directly to..."
+                  "letter": "2",
+                  "name": "Key Turning Points",
+                  "prompt": "Link two or three decisive developments chronologically, explaining how each drove the next stage.",
+                  "starter": "This directly escalated into..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Outcome & Immediate Impact",
+                  "prompt": "Close with the concrete result, scale of impact, and lasting consequence.",
+                  "starter": "By the end of this phase, the outcome was..."
                 }
               ],
               "sentence_starters": [
-                "One major reason why this happened was...",
-                "This was significant because it meant that...",
-                "A second distinct reason was..., which directly caused..."
+                "The episode opened when...",
+                "As pressure mounted, this triggered...",
+                "Ultimately, these connected developments produced..."
               ],
-              "connectives_label": "Causal Connectives",
+              "connectives_label": "Account Connectives",
               "connectives_bank": [
-                "Because",
-                "This meant that",
-                "As a direct result",
+                "Initially",
                 "Consequently",
-                "Furthermore"
+                "Shortly afterwards",
+                "As a direct result",
+                "By the end of"
               ],
-              "vocab_bank": [
-                "Cult of personality",
-                "Rewriting history",
-                "Socialist Realism",
-                "Glavlit",
-                "Young Pioneers",
-                "Komsomol",
-                "League of the Militant Godless",
-                "1936 Soviet Constitution"
-              ],
+              "vocab_bank": [],
               "red_flags": [
-                "Storytelling without explaining WHY (pure narrative) is capped at Level 2 (3/6) on Cambridge Paper 1 (b).",
-                "Developing only one reason limits marks — always write two clear, separate paragraphs for 6/6."
+                "Avoid skipping straight to a judgement; Paper 4 (a) rewards accurate, sequenced AO1 narrative.",
+                "Link every paragraph causally instead of writing a disconnected list of dates."
               ],
               "checklist": [
-                "Wrote TWO separate paragraphs covering two distinct reasons.",
-                "Supported each reason with exact historical detail (dates, people, policies).",
-                "Explicitly linked each paragraph back to the outcome named in the question."
-              ]
-            },
-            "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
-          },
-          {
-            "id": "cie_russia_l9_q3",
-            "type": "cie_p1_agree_10",
-            "question_type": "Cambridge Paper 1 (c): Evaluation — How Far? (10m)",
-            "marks": 10,
-            "spag_marks": 0,
-            "time_minutes": 14,
-            "question": "‘Propaganda and the cult of personality were more effective than NKVD terror in keeping Stalin in power.’ How far do you agree? [10 marks]",
-            "model_tiers": {
-              "tier_1": {
-                "title": "Level 2 (2–4/10)",
-                "score": "3/10",
-                "text": "Propaganda made lots of people admire Stalin through posters, films, and schools. However, the NKVD scared everyone into obeying because critics were shot or sent to Gulags. Young Pioneers, Komsomol, soaring literacy, and Socialist Realism won real youthful energy. Yet rewriting history, erasing photos, banning rival parties under the 1936 Constitution, and NKVD arrests silenced anyone who doubted the regime."
-              },
-              "tier_2": {
-                "title": "Level 4 (7–8/10)",
-                "score": "7/10",
-                "text": "<p>Propaganda clearly built genuine enthusiasm among many young Russians. Socialist Realism films, May Day parades, Young Pioneers camps, soaring literacy, and Stalin’s fatherly cult convinced millions they were building a proud, heroic future.</p>\n<p>Even so, propaganda had limits: over half of citizens stayed religious in 1937 despite church demolitions. NKVD terror—shooting over 700,000 in 1937–38 and filling Siberian Gulags—stopped anyone from expressing doubts openly.</p>\n<p>Overall, propaganda won hearts where it could, while terror enforced silence whenever persuasion failed. Stalin even targeted the Russian Orthodox Church, dynamiting Moscow’s Cathedral of Christ the Saviour in 1931 and jailing priests, though quiet private belief survived. Censorship via Glavlit ensured artists like Shostakovich and poets like Akhmatova worked under constant fear. Together, positive propaganda persuaded hopeful citizens while NKVD terror and strict censorship guaranteed silent compliance from everyone else across Soviet society.</p>"
-              },
-              "tier_3": {
-                "title": "Level 5 Full (10/10)",
-                "score": "10/10",
-                "text": "<p>On the one hand, propaganda and the cult of personality created real consent rather than mere fear. Glavlit censorship, Socialist Realism art like <em>Worker and Kolkhoz Woman</em>, May Day spectacles, and rewritten textbooks painted Stalin as an infallible “Father of Nations”. Expanding literacy plus rewarding youth groups like the Young Pioneers and Komsomol turned millions of energetic young citizens into proud believers supporting Soviet modernisation.</p>\n<p>On the other hand, propaganda alone could not erase suffering or private disbelief. The 1937 census proved over half of respondents still held religious faith despite the dynamiting of Moscow’s Cathedral of Christ the Saviour. Whenever hardship broke the illusion, NKVD terror stepped in—executing Old Bolsheviks at Show Trials, shooting over 700,000 citizens in 1937–38, and burying critics inside Arctic Gulags so nobody dared challenge the party line.</p>\n<p>Overall, I only partly agree. Propaganda and terror worked as two halves of the same machine: propaganda persuaded the willing and blinded the young, while NKVD terror guaranteed obedience from everyone else—making terror the ultimate safety net behind Stalin’s cult. Positive persuasion drew genuine admiration from some citizens lifted by schooling and youth clubs, yet pervasive Glavlit censorship and NKVD terror formed the hard steel frame holding the totalitarian state together. Propaganda built loyalty among the young, yet NKVD terror and Glavlit censorship formed the essential backbone securing Stalin’s absolute totalitarian control.</p>"
-              }
-            },
-            "model": "<p>On the one hand, propaganda and the cult of personality created real consent rather than mere fear. Glavlit censorship, Socialist Realism art like <em>Worker and Kolkhoz Woman</em>, May Day spectacles, and rewritten textbooks painted Stalin as an infallible “Father of Nations”. Expanding literacy plus rewarding youth groups like the Young Pioneers and Komsomol turned millions of energetic young citizens into proud believers supporting Soviet modernisation.</p>\n<p>On the other hand, propaganda alone could not erase suffering or private disbelief. The 1937 census proved over half of respondents still held religious faith despite the dynamiting of Moscow’s Cathedral of Christ the Saviour. Whenever hardship broke the illusion, NKVD terror stepped in—executing Old Bolsheviks at Show Trials, shooting over 700,000 citizens in 1937–38, and burying critics inside Arctic Gulags so nobody dared challenge the party line.</p>\n<p>Overall, I only partly agree. Propaganda and terror worked as two halves of the same machine: propaganda persuaded the willing and blinded the young, while NKVD terror guaranteed obedience from everyone else—making terror the ultimate safety net behind Stalin’s cult. Positive persuasion drew genuine admiration from some citizens lifted by schooling and youth clubs, yet pervasive Glavlit censorship and NKVD terror formed the hard steel frame holding the totalitarian state together. Propaganda built loyalty among the young, yet NKVD terror and Glavlit censorship formed the essential backbone securing Stalin’s absolute totalitarian control.</p>",
-            "examiner_tip": "Cambridge 0470 Paper 1 (c) [10m • 14 mins]: Explain BOTH sides (for and against “Propaganda and the cult of personality were more effective than NKVD terror in keeping Stalin in power”) and finish with a direct “how far” judgement weighing relative importance. One-sided answers cap at 6/10; zero SPaG.",
-            "scaffolding": {
-              "acronym": "Case For Statement + Counter-Argument + Direct “How Far” Verdict • 14 mins",
-              "button_label": "Starters & Connectives",
-              "steps": [
-                {
-                  "letter": "For",
-                  "name": "Paragraph 1 — Argue FOR the Statement",
-                  "prompt": "Explain why “Propaganda and the cult of personality were more effective than NKVD terror in keeping Stalin in power” is persuasive, using precise names, dates, and events from Propaganda, Censorship, Cult of Personality & 1936 Constitution (1929–1941) and linking directly to the claim.",
-                  "starter": "There is strong evidence to support this statement because..."
-                },
-                {
-                  "letter": "Ag.",
-                  "name": "Paragraph 2 — Argue AGAINST / Rival Factors",
-                  "prompt": "Develop 1–2 strong counter-arguments or rival causes in a new paragraph with equally sharp historical detail.",
-                  "starter": "On the other hand, this view is limited because other factors played a decisive role, such as..."
-                },
-                {
-                  "letter": "V",
-                  "name": "Paragraph 3 — Direct Substantiated Judgement",
-                  "prompt": "State clearly HOW FAR you agree and explain WHY one side outweighed the other — do not merely repeat earlier points.",
-                  "starter": "Overall, I largely/partially agree with the statement because..., even though..."
-                }
-              ],
-              "sentence_starters": [
-                "On the one hand, there is clear evidence supporting this statement because...",
-                "On the other hand, rival factors challenged this view significantly, seen when...",
-                "Overall, I agree only up to a point / to a large extent because..."
-              ],
-              "connectives_label": "Balanced Evaluation Connectives",
-              "connectives_bank": [
-                "On the one hand",
-                "On the other hand",
-                "However",
-                "More decisively",
-                "Overall"
-              ],
-              "vocab_bank": [
-                "Cult of personality",
-                "Rewriting history",
-                "Socialist Realism",
-                "Glavlit",
-                "Young Pioneers",
-                "Komsomol",
-                "League of the Militant Godless",
-                "1936 Soviet Constitution"
-              ],
-              "red_flags": [
-                "A one-sided essay is strictly capped at 6/10 on Cambridge Paper 1 (c) — always explain both sides.",
-                "A closing line that simply repeats earlier facts without weighing “how far” will miss Level 5 (9–10/10)."
-              ],
-              "checklist": [
-                "Explained arguments FOR the statement with precise historical evidence.",
-                "Explained counter-arguments or rival factors in a separate paragraph.",
-                "Finished with a direct, reasoned judgement answering “How far do you agree?”."
+                "Sequenced events chronologically across three to four linked paragraphs.",
+                "Named exact individuals, dates, places, and key figures.",
+                "Explained how each phase led directly into the next outcome."
               ]
             },
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 19"
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook",
+            "model_answer": ""
+          },
+          {
+            "id": "cie_russia_lesson_9_q3",
+            "type": "cie_p4_discuss_25",
+            "question_type": "Cambridge Paper 4 (b): Discuss the Extent / Impact (25m • AO2)",
+            "marks": 25,
+            "spag_marks": 0,
+            "time_minutes": 35,
+            "question": "Discuss how far propaganda and censorship were more important than terror in keeping Stalin in control of the USSR between 1929 and 1941. [25 marks]",
+            "model_tiers": {
+              "tier_1": {
+                "title": "Level 2 (6–10/25)",
+                "score": "8/25",
+                "text": "Propaganda and censorship played a major role in keeping Stalin in control during the 1930s. The Cult of Personality turned him into a hero, history books and photographs erased rivals like Trotsky, Socialist Realism shaped art and films, and Young Pioneers taught children loyalty early. Even the 1936 Constitution gave a friendly image abroad. However, terror was even more decisive in silencing critics. After Kirov’s murder in 1934, the Great Purges and Moscow Show Trials removed Old Bolsheviks and army officers, the NKVD shot hundreds of thousands, and millions worked inside Arctic Gulag camps. Both methods worked together closely. Strong essays judge whether propaganda or NKVD terror mattered more overall."
+              },
+              "tier_2": {
+                "title": "Level 3 (12–16/25)",
+                "score": "14/25",
+                "text": "<p>Propaganda and censorship powerfully shaped minds without needing a guard on every street. State censors at Glavlit checked every book, play, film, and broadcast, imposing cheerful Socialist Realism while silencing artists like Shostakovich and Akhmatova. The Cult of Personality portrayed Stalin as the infallible Father of Nations, renaming cities like Stalingrad while rewriting history books and airbrushing disgraced rivals such as Trotsky and Yezhov out of old photographs. Schools restored strict exams, lifting literacy past eighty per cent while Young Pioneers and Komsomol trained loyal youths.</p><p>Even the 1936 Soviet Constitution served propaganda goals, promising free speech, secret ballots, and religious freedom on paper to impress foreign critics while hiding rigid one-party control. Attacks on the Russian Orthodox Church, dynamiting Moscow’s giant cathedral in 1931, sought to replace faith with Stalinism—though the 1937 census showed over half of citizens stayed believers.</p><p>Nevertheless, terror provided the decisive steel underneath persuasion. Kirov’s 1934 murder launched the Great Purges, Moscow Show Trials removed Old Bolsheviks, 35,000 Red Army officers were purged, over 700,000 died in 1937–38 executions, and millions suffered inside Arctic Gulags. Fear of midnight NKVD knocks prevented dissent whenever propaganda failed to convince.</p><p>Weighing both pillars, propaganda nurtured sincere loyalty among younger generations and masked brutal reality—yet terror was ultimately more decisive because it crushed rivals instantly and guaranteed total silence whenever private doubts surfaced.</p>"
+              },
+              "tier_3": {
+                "title": "Level 5 Full (22–25/25)",
+                "score": "24/25",
+                "text": "<p>Persuasion and censorship worked relentlessly to manufacture consent across Stalin’s USSR between 1929 and 1941. Through the Cult of Personality, Stalin appeared daily as the infallible Sun of Humanity and Great Architect, honoured in renamed cities like Stalingrad and timed bursts of applause where nobody dared stop clapping first. Simultaneously, systematic rewriting of history shrank Trotsky’s 1917 contribution while inventing Stalin at Lenin’s side, aided by airbrushed photographs erasing Yezhov and fallen leaders completely. Censors at Glavlit policed every newspaper, radio broadcast, and book, enforcing upbeat Socialist Realism depicting smiling workers while threatening non-conformists like Shostakovich and Akhmatova. Youth organisations reinforced obedience early: strict classrooms drove literacy past eighty per cent, red-scarfed Young Pioneers trained ten-to-fifteen-year-olds, and Komsomol rewarded party loyalty with university places and careers.</p><p>Yet propaganda met clear real-world limits. Despite anti-religious campaigns by the League of the Militant Godless and dynamiting Moscow’s Cathedral of Christ the Saviour in December 1931, over half of respondents in the 1937 census still bravely declared religious faith. Likewise, the glossy 1936 Soviet Constitution—boasting secret ballots and civil rights—fooled few hungry workers queuing for one-name Communist ballots while purges raged outside.</p><p>Where persuasion stumbled, NKVD terror slammed the door shut. Exploiting Sergei Kirov’s December 1934 murder, Stalin dismantled every potential rival centre. Three Moscow Show Trials broke and executed Lenin’s Old Bolshevik comrades Zinoviev, Kamenev, and Bukharin. Purging 35,000 Red Army officers eliminated military coup risk at enormous defence cost. Under Nikolai Yezhov’s regional quotas, midnight arrests swept innocent families into torture chambers, shooting over 700,000 citizens in 1937–38 alone and driving millions into freezing Siberian and Arctic Gulag camps. Mutual suspicion poisoned kitchens and workplaces, making even a quiet political joke potentially fatal.</p><p>Comparing both mechanisms by reach and ultimate guarantee, propaganda achieved remarkable depth over time—shaping how literate Soviet youths viewed history, defence, and their leader without daily violence. Still, terror was the more decisive pillar of absolute control. Propaganda hid failures and built enthusiasm, yet only the NKVD and Gulag stopped workers, generals, and believers from turning private frustration into open opposition when rationing, repression, and lost freedoms bit hardest.</p>"
+              }
+            },
+            "model": "<p>Persuasion and censorship worked relentlessly to manufacture consent across Stalin’s USSR between 1929 and 1941. Through the Cult of Personality, Stalin appeared daily as the infallible Sun of Humanity and Great Architect, honoured in renamed cities like Stalingrad and timed bursts of applause where nobody dared stop clapping first. Simultaneously, systematic rewriting of history shrank Trotsky’s 1917 contribution while inventing Stalin at Lenin’s side, aided by airbrushed photographs erasing Yezhov and fallen leaders completely. Censors at Glavlit policed every newspaper, radio broadcast, and book, enforcing upbeat Socialist Realism depicting smiling workers while threatening non-conformists like Shostakovich and Akhmatova. Youth organisations reinforced obedience early: strict classrooms drove literacy past eighty per cent, red-scarfed Young Pioneers trained ten-to-fifteen-year-olds, and Komsomol rewarded party loyalty with university places and careers.</p><p>Yet propaganda met clear real-world limits. Despite anti-religious campaigns by the League of the Militant Godless and dynamiting Moscow’s Cathedral of Christ the Saviour in December 1931, over half of respondents in the 1937 census still bravely declared religious faith. Likewise, the glossy 1936 Soviet Constitution—boasting secret ballots and civil rights—fooled few hungry workers queuing for one-name Communist ballots while purges raged outside.</p><p>Where persuasion stumbled, NKVD terror slammed the door shut. Exploiting Sergei Kirov’s December 1934 murder, Stalin dismantled every potential rival centre. Three Moscow Show Trials broke and executed Lenin’s Old Bolshevik comrades Zinoviev, Kamenev, and Bukharin. Purging 35,000 Red Army officers eliminated military coup risk at enormous defence cost. Under Nikolai Yezhov’s regional quotas, midnight arrests swept innocent families into torture chambers, shooting over 700,000 citizens in 1937–38 alone and driving millions into freezing Siberian and Arctic Gulag camps. Mutual suspicion poisoned kitchens and workplaces, making even a quiet political joke potentially fatal.</p><p>Comparing both mechanisms by reach and ultimate guarantee, propaganda achieved remarkable depth over time—shaping how literate Soviet youths viewed history, defence, and their leader without daily violence. Still, terror was the more decisive pillar of absolute control. Propaganda hid failures and built enthusiasm, yet only the NKVD and Gulag stopped workers, generals, and believers from turning private frustration into open opposition when rationing, repression, and lost freedoms bit hardest.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 4 (b) [25m • 35 mins]: Multi-facet AO2 analysis is essential — weigh 3–4 distinct dimensions on Stalin’s Terror, Propaganda and Cult of Personality, 1929–1941 and conclude with a sustained comparative verdict. Zero SPaG.",
+            "scaffolding": {
+              "acronym": "Multi-Facet Analysis (3–4 Facets) + Sustained Comparative Verdict • 35 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Facet 1 — Strongest Case for Extent / Impact",
+                  "prompt": "Analyse the primary dimension named in the prompt on Stalin’s Terror, Propaganda and Cult of Personality, 1929–1941 with rich factual precision and clear causal reasoning.",
+                  "starter": "In one major respect, the impact was substantial because..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Facets 2 & 3 — Contrasting Dimensions & Rival Factors",
+                  "prompt": "Explore two or more contrasting facets in separate developed paragraphs.",
+                  "starter": "However, examining a different facet reveals clear limits or rival causes, shown by..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Sustained Judgement",
+                  "prompt": "Weigh your facets against clear criteria such as scale, duration, or who was affected to reach a decisive verdict.",
+                  "starter": "Weighing these facets together, the overall extent was..., because..."
+                }
+              ],
+              "sentence_starters": [
+                "There is strong evidence to support a major impact in terms of...",
+                "Yet a second crucial facet reveals significant limits or alternative drivers, because...",
+                "Weighing these dimensions together, the most convincing judgement is that..."
+              ],
+              "connectives_label": "Extended Essay Connectives",
+              "connectives_bank": [
+                "In one respect",
+                "However, when examining",
+                "By contrast",
+                "More decisively",
+                "In conclusion"
+              ],
+              "vocab_bank": [],
+              "red_flags": [
+                "Single-facet essays are capped at Level 3 on Cambridge Paper 4 (b) — always analyse multiple dimensions.",
+                "Avoid narrative retelling; every paragraph must weigh impact, importance, or extent directly."
+              ],
+              "checklist": [
+                "Analysed at least three distinct facets or contrasting angles in developed paragraphs.",
+                "Backed every argument with precise dates, figures, policies, and named examples.",
+                "Delivered a sustained, criteria-led judgement rather than a summary."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 19",
+            "model_answer": ""
           }
         ]
       },
@@ -15877,7 +15847,7 @@ export default {
       ],
       "exam_practice": {
         "board": "Cambridge IGCSE History (0470/0977) — Depth Study C: Russia, 1905–41",
-        "tariff_summary": "Paper 1 Sec B: (a) 4m Recall • (b) 6m Explain • (c) 10m Judgement (Zero SPaG)",
+        "tariff_summary": "Paper 1 Sec B: (a) 4m Recall • (b) 6m Explain • (c) 10m Judgement | Paper 4: (a) 15m Account • (b) 25m Discuss (Zero SPaG)",
         "questions": [
           {
             "id": "cie_russia_l12_q1",
@@ -15960,170 +15930,160 @@ export default {
             "workbook_badge": "In Printed Workbook • Page 25"
           },
           {
-            "id": "cie_russia_l12_q2",
-            "type": "cie_p1_explain_6",
-            "question_type": "Cambridge Paper 1 (b): Explain Why (6m)",
-            "marks": 6,
+            "id": "cie_russia_lesson_12_q2",
+            "type": "cie_p4_account_15",
+            "question_type": "Cambridge Paper 4 (a): Write an Account (15m • AO1)",
+            "marks": 15,
             "spag_marks": 0,
-            "time_minutes": 10,
-            "question": "Why did Stalin introduce strict internal passports and labour laws in the 1930s? [6 marks]",
+            "time_minutes": 20,
+            "question": "Write an account of collectivisation, dekulakisation, and the Soviet famine between 1928 and 1934. [15 marks]",
             "model_tiers": {
               "tier_1": {
-                "title": "Level 1 (1–2/6)",
-                "score": "2/6",
-                "text": "He wanted to stop workers leaving awful factory jobs and make sure peasants stayed working on collective farms. Trade unions also stopped defending workers and focused purely on raising factory output targets."
+                "title": "Level 1 (2–5/15)",
+                "score": "4/15",
+                "text": "In 1929 Stalin began collectivisation to join tiny farms into big kolkhoz collective farms so cities could get grain and Russia could buy foreign machines. Rich peasants called kulaks were attacked in dekulakisation, with land taken and families sent to Siberia. Angry peasants killed their animals instead of giving them up. Poor harvests and strict grain quotas caused the terrible 1932–33 famine, including the Holodomor in Ukraine, killing millions of people."
               },
               "tier_2": {
-                "title": "Level 2 (3–4/6)",
-                "score": "4/6",
-                "text": "Rapid growth led unhappy workers to quit harsh factories constantly, disrupting Five-Year Plan targets. Internal passports (1932) restricted moving towns and trapped peasants without passports in villages, while 1940 laws jailed lateness or quitting. Denying internal passports to kolkhoz peasants effectively trapped rural families inside villages like modern serfs. By 1940, harsh wartime rules jailed lateness or quitting jobs while compliant trade unions pushed output relentlessly instead of defending wages."
+                "title": "Level 2 (7–10/15)",
+                "score": "9/15",
+                "text": "<p>Facing the 1927–28 grain crises and fearing hungry cities would stall industrialisation, Stalin forced rapid collectivisation from 1929. Combining small peasant strips into state-run kolkhoz farms promised modern tractor output, reliable grain exports to buy foreign machinery, and ideological defeat of capitalist smallholders.</p><p>In December 1929, Stalin vowed to liquidate the kulaks as a class. Armed urban squads and OGPU police confiscated land, tools, and homes from anyone accused of wealth, deporting hundreds of thousands in freezing cattle trains to Siberia and northern forests where vast numbers perished.</p><p>Furious villagers launched fierce resistance, including women-led protests, and slaughtered livestock rather than hand it over; Soviet cattle and horse herds nearly halved by 1933. Despite chaos and weak harvests, Stalin kept brutal grain quotas unchanged. Armed brigades seized even seed grain and sealed Ukrainian borders, triggering the catastrophic 1932–33 famine—remembered in Ukraine as the Holodomor—and devastating Kazakhstan and southern Russia with roughly four to seven million dead. By 1939 over 95 per cent of farmland stood collectivised, bought at immense human cost.</p>"
               },
               "tier_3": {
-                "title": "Level 3 Full (6/6)",
-                "score": "6/6",
-                "text": "<p>First, Stalin needed to halt chaotic labour turnover harming Five-Year Plan quotas. Exhausted by cramped barracks, rationing, and dangerous shifts, workers frequently drifted between factories hunting better conditions. December 1932 internal passports restricted city residence and stamped job changes, while denying passports to peasants stopped starving villagers flooding into towns.</p>\n<p>Second, growing danger of European war pushed total state discipline. By 1940, strict decrees punished twenty minutes’ lateness with pay cuts or prison and turned quitting without permission into a crime. With compliant trade unions focused purely on production, Stalin kept Soviet mines and tank plants running at ruthless wartime speed. Strict movement and labour laws turned economic modernisation into tight police control over workers’ and peasants’ daily lives.</p>"
+                "title": "Level 3 Full (13–15/15)",
+                "score": "14/15",
+                "text": "<p>By 1927–28, sharp grain procurement crises convinced Stalin that the New Economic Policy had failed his industrial ambitions. Peasants withheld crops over low state prices, threatening to starve booming cities and block grain exports needed to buy foreign steel and factory machinery. Determined both to feed workers and to crush capitalist attitudes in the countryside, Stalin forced rapid collectivisation in 1929, merging tiny peasant plots into vast, state-controlled kolkhoz collective farms supplied by tractors and freeing surplus villagers for factory labour.</p><p>Resistance was anticipated and met with brutality. In December 1929, Stalin vowed to destroy the kulaks as a class. Armed squads of urban workers and OGPU police descended on villages to enforce dekulakisation, stripping property from anyone owning even two cows or hiring help. Targeted families were shot, imprisoned, or packed onto freezing cattle trains deported to barren Siberian and northern settlements, eliminating Russia’s most experienced farmers right when output mattered most.</p><p>Forced onto kolkhoz farms for pitiful workday shares while Motor Tractor Stations demanded steep fees, angry peasants launched bitter resistance including women’s protests. Rather than surrender animals, families slaughtered livestock on a staggering scale; by 1933 Soviet cattle and horse numbers fell by nearly half, crippling ploughing for a decade.</p><p>Chaos and bad weather slashed harvests, yet Stalin refused to reduce state grain quotas. Armed brigades searched huts with iron rods, confiscating even seed grain and hidden crumbs. As grain kept leaving Soviet ports for export, devastating famine swept southern Russia, the Volga, Kazakhstan where over a third of people perished, and Ukraine—remembered as the Holodomor or death by hunger, with borders sealed against fleeing villagers. Roughly four to seven million citizens died across 1932–33. By 1939, over 95 per cent of farmland sat under party control and state grain procurement had doubled, yet harvests barely surpassed 1913 levels—leaving survival dependent on tiny private garden plots.</p>"
               }
             },
-            "model": "<p>First, Stalin needed to halt chaotic labour turnover harming Five-Year Plan quotas. Exhausted by cramped barracks, rationing, and dangerous shifts, workers frequently drifted between factories hunting better conditions. December 1932 internal passports restricted city residence and stamped job changes, while denying passports to peasants stopped starving villagers flooding into towns.</p>\n<p>Second, growing danger of European war pushed total state discipline. By 1940, strict decrees punished twenty minutes’ lateness with pay cuts or prison and turned quitting without permission into a crime. With compliant trade unions focused purely on production, Stalin kept Soviet mines and tank plants running at ruthless wartime speed. Strict movement and labour laws turned economic modernisation into tight police control over workers’ and peasants’ daily lives.</p>",
-            "examiner_tip": "Cambridge 0470 Paper 1 (b) [6m • 10 mins]: Explain TWO distinct reasons in two separate paragraphs, linking each directly back to the question on Daily Life Under Stalin: Workers, Peasants, Women & Minorities (1928–1941). Pure narrative caps at 3/6; zero SPaG marks.",
+            "model": "<p>By 1927–28, sharp grain procurement crises convinced Stalin that the New Economic Policy had failed his industrial ambitions. Peasants withheld crops over low state prices, threatening to starve booming cities and block grain exports needed to buy foreign steel and factory machinery. Determined both to feed workers and to crush capitalist attitudes in the countryside, Stalin forced rapid collectivisation in 1929, merging tiny peasant plots into vast, state-controlled kolkhoz collective farms supplied by tractors and freeing surplus villagers for factory labour.</p><p>Resistance was anticipated and met with brutality. In December 1929, Stalin vowed to destroy the kulaks as a class. Armed squads of urban workers and OGPU police descended on villages to enforce dekulakisation, stripping property from anyone owning even two cows or hiring help. Targeted families were shot, imprisoned, or packed onto freezing cattle trains deported to barren Siberian and northern settlements, eliminating Russia’s most experienced farmers right when output mattered most.</p><p>Forced onto kolkhoz farms for pitiful workday shares while Motor Tractor Stations demanded steep fees, angry peasants launched bitter resistance including women’s protests. Rather than surrender animals, families slaughtered livestock on a staggering scale; by 1933 Soviet cattle and horse numbers fell by nearly half, crippling ploughing for a decade.</p><p>Chaos and bad weather slashed harvests, yet Stalin refused to reduce state grain quotas. Armed brigades searched huts with iron rods, confiscating even seed grain and hidden crumbs. As grain kept leaving Soviet ports for export, devastating famine swept southern Russia, the Volga, Kazakhstan where over a third of people perished, and Ukraine—remembered as the Holodomor or death by hunger, with borders sealed against fleeing villagers. Roughly four to seven million citizens died across 1932–33. By 1939, over 95 per cent of farmland sat under party control and state grain procurement had doubled, yet harvests barely surpassed 1913 levels—leaving survival dependent on tiny private garden plots.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 4 (a) [15m • 20 mins]: Write a sequenced, factually rich AO1 account of Stalin’s Economic Policies and Daily Life, 1928–1941. Link phases causally with dates and named figures; zero SPaG.",
             "scaffolding": {
-              "acronym": "2 Distinct Explained Reasons • Causal Link to Question • 10 mins • Zero SPaG",
+              "acronym": "Chronological Account (3–4 Linked Steps) • 20 mins",
               "button_label": "Starters & Connectives",
               "steps": [
                 {
-                  "letter": "R1",
-                  "name": "Reason 1 — Point, Evidence & Causal Link",
-                  "prompt": "State your first clear cause from Daily Life Under Stalin: Workers, Peasants, Women & Minorities (1928–1941), prove it with exact names/dates, and explicitly show HOW it produced the outcome in the question.",
-                  "starter": "One major reason was..., which meant that..."
+                  "letter": "1",
+                  "name": "Trigger & Opening Phase",
+                  "prompt": "Begin cleanly with how Stalin’s Economic Policies and Daily Life, 1928–1941 opened, naming key dates, leaders, and immediate pressures.",
+                  "starter": "The sequence began in..."
                 },
                 {
-                  "letter": "R2",
-                  "name": "Reason 2 — Second Separate Paragraph",
-                  "prompt": "Develop a second distinct reason with equal factual precision and an explicit closing link back to the question stem.",
-                  "starter": "A second important reason was..., leading directly to..."
+                  "letter": "2",
+                  "name": "Key Turning Points",
+                  "prompt": "Link two or three decisive developments chronologically, explaining how each drove the next stage.",
+                  "starter": "This directly escalated into..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Outcome & Immediate Impact",
+                  "prompt": "Close with the concrete result, scale of impact, and lasting consequence.",
+                  "starter": "By the end of this phase, the outcome was..."
                 }
               ],
               "sentence_starters": [
-                "One major reason why this happened was...",
-                "This was significant because it meant that...",
-                "A second distinct reason was..., which directly caused..."
+                "The episode opened when...",
+                "As pressure mounted, this triggered...",
+                "Ultimately, these connected developments produced..."
               ],
-              "connectives_label": "Causal Connectives",
+              "connectives_label": "Account Connectives",
               "connectives_bank": [
-                "Because",
-                "This meant that",
-                "As a direct result",
+                "Initially",
                 "Consequently",
-                "Furthermore"
+                "Shortly afterwards",
+                "As a direct result",
+                "By the end of"
               ],
-              "vocab_bank": [
-                "Kommunalka",
-                "Rationing",
-                "Moscow Metro",
-                "Internal passports",
-                "Great Retreat",
-                "Double shift",
-                "Russification",
-                "Forced deportations"
-              ],
+              "vocab_bank": [],
               "red_flags": [
-                "Storytelling without explaining WHY (pure narrative) is capped at Level 2 (3/6) on Cambridge Paper 1 (b).",
-                "Developing only one reason limits marks — always write two clear, separate paragraphs for 6/6."
+                "Avoid skipping straight to a judgement; Paper 4 (a) rewards accurate, sequenced AO1 narrative.",
+                "Link every paragraph causally instead of writing a disconnected list of dates."
               ],
               "checklist": [
-                "Wrote TWO separate paragraphs covering two distinct reasons.",
-                "Supported each reason with exact historical detail (dates, people, policies).",
-                "Explicitly linked each paragraph back to the outcome named in the question."
-              ]
-            },
-            "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
-          },
-          {
-            "id": "cie_russia_l12_q3",
-            "type": "cie_p1_agree_10",
-            "question_type": "Cambridge Paper 1 (c): Evaluation — How Far? (10m)",
-            "marks": 10,
-            "spag_marks": 0,
-            "time_minutes": 14,
-            "question": "‘Daily life improved for most people in the Soviet Union under Stalin during the 1930s.’ How far do you agree? [10 marks]",
-            "model_tiers": {
-              "tier_1": {
-                "title": "Level 2 (2–4/10)",
-                "score": "3/10",
-                "text": "Some things got better, like free schools, jobs, and the Moscow Metro. However, flats were very crowded, food was rationed, and ethnic minorities were deported. Urban literacy soared past eighty per cent and women entered medicine and engineering, yet rural peasants suffered famine without passports while Soviet Koreans faced brutal 1937 deportations to Central Asia. Cramped shared flats and strict rationing kept daily urban life difficult throughout."
-              },
-              "tier_2": {
-                "title": "Level 4 (7–8/10)",
-                "score": "7/10",
-                "text": "<p>Some genuine improvements did occur in urban life. Unemployment disappeared, literacy soared past 80 per cent, healthcare expanded, women gained professional careers as doctors and engineers, and showpieces like the Moscow Metro and workers’ clubs fostered real pride.</p>\n<p>Yet daily hardship and repression weighed far heavier for most. Families crammed into kommunalka flats under rationing, internal passports curbed freedom, women faced the Great Retreat and double shift, millions starved during collectivisation, and minorities like 172,000 Koreans were forcibly deported in 1937.</p>\n<p>Overall, opportunities opened for loyal urban workers, yet everyday life remained harshly restricted and grim for the majority. Comparing 1905 with 1941 shows remarkable gains in industry, schools, and women’s jobs alongside harsher continuities: Tsarist autocracy, secret police, exile, and Russification had returned on a vastly deadlier scale under Stalin’s dictatorship and Arctic Gulags.</p>"
-              },
-              "tier_3": {
-                "title": "Level 5 Full (10/10)",
-                "score": "10/10",
-                "text": "<p>On the one hand, Stalinist modernisation delivered visible gains for certain groups—especially young urban workers. Official unemployment vanished, literacy surged past eighty per cent, free healthcare and subsidised canteens spread, and grand public landmarks like the impressive 1935 Moscow Metro and workers’ clubs built genuine pride. Meanwhile, millions of women broke into heavy industry, tractor driving, engineering, and medicine backed by state nurseries.</p>\n<p>On the other hand, everyday life worsened sharply in comfort, equality, and freedom for the majority. Urban families crammed into shared kommunalka flats or barracks under strict food rationing until 1935, while 1932 internal passports and harsh 1940 lateness laws curtailed freedom. Women endured unequal pay alongside the Great Retreat’s 1936 abortion ban and exhausting double shifts. Crucially, rural peasants faced catastrophic famine and virtual serfdom without passports, while ethnic minorities endured compulsory Russification and brutal 1937 deportations of 172,000 Soviet Koreans.</p>\n<p>Overall, I largely disagree with the statement. While Stalin brought literacy, jobs, and proud public monuments, chronic shortages, destroyed freedoms, famine, and terror meant life remained extraordinarily harsh for most Soviet citizens. A minority of loyal urban workers and skilled professionals gained real pride and mobility under Stalin. For most citizens—trapped by shortages, discipline, famine, terror, or forced deportation—everyday life stayed extraordinarily hard. On balance, genuine literacy and industrial pride cannot outweigh severe shortages, repression, famine, and terror experienced by most Soviet citizens.</p>"
-              }
-            },
-            "model": "<p>On the one hand, Stalinist modernisation delivered visible gains for certain groups—especially young urban workers. Official unemployment vanished, literacy surged past eighty per cent, free healthcare and subsidised canteens spread, and grand public landmarks like the impressive 1935 Moscow Metro and workers’ clubs built genuine pride. Meanwhile, millions of women broke into heavy industry, tractor driving, engineering, and medicine backed by state nurseries.</p>\n<p>On the other hand, everyday life worsened sharply in comfort, equality, and freedom for the majority. Urban families crammed into shared kommunalka flats or barracks under strict food rationing until 1935, while 1932 internal passports and harsh 1940 lateness laws curtailed freedom. Women endured unequal pay alongside the Great Retreat’s 1936 abortion ban and exhausting double shifts. Crucially, rural peasants faced catastrophic famine and virtual serfdom without passports, while ethnic minorities endured compulsory Russification and brutal 1937 deportations of 172,000 Soviet Koreans.</p>\n<p>Overall, I largely disagree with the statement. While Stalin brought literacy, jobs, and proud public monuments, chronic shortages, destroyed freedoms, famine, and terror meant life remained extraordinarily harsh for most Soviet citizens. A minority of loyal urban workers and skilled professionals gained real pride and mobility under Stalin. For most citizens—trapped by shortages, discipline, famine, terror, or forced deportation—everyday life stayed extraordinarily hard. On balance, genuine literacy and industrial pride cannot outweigh severe shortages, repression, famine, and terror experienced by most Soviet citizens.</p>",
-            "examiner_tip": "Cambridge 0470 Paper 1 (c) [10m • 14 mins]: Explain BOTH sides (for and against “Daily life improved for most people in the Soviet Union under Stalin during the 1930s”) and finish with a direct “how far” judgement weighing relative importance. One-sided answers cap at 6/10; zero SPaG.",
-            "scaffolding": {
-              "acronym": "Case For Statement + Counter-Argument + Direct “How Far” Verdict • 14 mins",
-              "button_label": "Starters & Connectives",
-              "steps": [
-                {
-                  "letter": "For",
-                  "name": "Paragraph 1 — Argue FOR the Statement",
-                  "prompt": "Explain why “Daily life improved for most people in the Soviet Union under Stalin during the 1930s” is persuasive, using precise names, dates, and events from Daily Life Under Stalin: Workers, Peasants, Women & Minorities (1928–1941) and linking directly to the claim.",
-                  "starter": "There is strong evidence to support this statement because..."
-                },
-                {
-                  "letter": "Ag.",
-                  "name": "Paragraph 2 — Argue AGAINST / Rival Factors",
-                  "prompt": "Develop 1–2 strong counter-arguments or rival causes in a new paragraph with equally sharp historical detail.",
-                  "starter": "On the other hand, this view is limited because other factors played a decisive role, such as..."
-                },
-                {
-                  "letter": "V",
-                  "name": "Paragraph 3 — Direct Substantiated Judgement",
-                  "prompt": "State clearly HOW FAR you agree and explain WHY one side outweighed the other — do not merely repeat earlier points.",
-                  "starter": "Overall, I largely/partially agree with the statement because..., even though..."
-                }
-              ],
-              "sentence_starters": [
-                "On the one hand, there is clear evidence supporting this statement because...",
-                "On the other hand, rival factors challenged this view significantly, seen when...",
-                "Overall, I agree only up to a point / to a large extent because..."
-              ],
-              "connectives_label": "Balanced Evaluation Connectives",
-              "connectives_bank": [
-                "On the one hand",
-                "On the other hand",
-                "However",
-                "More decisively",
-                "Overall"
-              ],
-              "vocab_bank": [
-                "Kommunalka",
-                "Rationing",
-                "Moscow Metro",
-                "Internal passports",
-                "Great Retreat",
-                "Double shift",
-                "Russification",
-                "Forced deportations"
-              ],
-              "red_flags": [
-                "A one-sided essay is strictly capped at 6/10 on Cambridge Paper 1 (c) — always explain both sides.",
-                "A closing line that simply repeats earlier facts without weighing “how far” will miss Level 5 (9–10/10)."
-              ],
-              "checklist": [
-                "Explained arguments FOR the statement with precise historical evidence.",
-                "Explained counter-arguments or rival factors in a separate paragraph.",
-                "Finished with a direct, reasoned judgement answering “How far do you agree?”."
+                "Sequenced events chronologically across three to four linked paragraphs.",
+                "Named exact individuals, dates, places, and key figures.",
+                "Explained how each phase led directly into the next outcome."
               ]
             },
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 25"
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook",
+            "model_answer": ""
+          },
+          {
+            "id": "cie_russia_lesson_12_q3",
+            "type": "cie_p4_discuss_25",
+            "question_type": "Cambridge Paper 4 (b): Discuss the Extent / Impact (25m • AO2)",
+            "marks": 25,
+            "spag_marks": 0,
+            "time_minutes": 35,
+            "question": "Discuss how successful Stalin’s economic and social policies were for the USSR and its people between 1928 and 1941. [25 marks]",
+            "model_tiers": {
+              "tier_1": {
+                "title": "Level 2 (6–10/25)",
+                "score": "8/25",
+                "text": "Stalin’s Five-Year Plans achieved big successes in heavy industry between 1928 and 1941. Under Gosplan, Russia mined far more coal, steel, and oil, built giant cities like Magnitogorsk and the Dnieproges dam, and produced tanks to resist Nazi invasion in 1941. Literacy jumped and millions of women entered factories and medicine. However, the human cost was terrible: collectivisation destroyed livestock and triggered the devastating 1932–33 famine in Ukraine and Kazakhstan. Workers lived in crowded kommunalka flats under strict internal passports, consumer goods stayed scarce, and ethnic minorities faced deportation. Heavy industry grew dramatically while ordinary lives stayed very harsh. Good answers compare industrial growth directly against rural and human suffering."
+              },
+              "tier_2": {
+                "title": "Level 3 (12–16/25)",
+                "score": "14/25",
+                "text": "<p>In heavy industry and national defence, Stalin’s Five-Year Plans achieved dramatic growth. Guided by Gosplan, coal surged from 35 million to 166 million tonnes between 1928 and 1940, steel topped 18 million tonnes, oil tripled, and electricity grew tenfold. Flagship projects like Magnitogorsk behind the Urals, the Dnieproges dam, and Turksib railway gave the USSR the tanks and steel needed to survive Nazi invasion in June 1941.</p><p>Yet industrial success carried severe inefficiencies and human waste. Chasing raw quotas produced shoddy tractors and falsified figures, while the Belomor Canal cost 12,000–25,000 Gulag inmate deaths yet proved too shallow for warships. Stakhanovite target-raising pushed exhausted workers harder, while urban newcomers lived in cramped kommunalka flats under strict rationing, internal passports from 1932, and harsh 1940 labour laws criminalising lateness.</p><p>In agriculture, collectivisation delivered reliable state grain yet devastated rural life, halving livestock herds and triggering the catastrophic 1932–33 Holodomor famine. Socially, gains mixed sharply with control: literacy surpassed eighty per cent, women made up over two-fifths of factory workers, and Moscow’s marble Metro symbolised pride. Yet unequal pay persisted, the 1936 Great Retreat banned abortion, and 172,000 Soviet Koreans suffered forced deportation in 1937.</p><p>Overall, Stalin’s policies succeeded remarkably in transforming a rural nation into a defensive industrial power, yet failed to deliver comfort, freedom, or dignity—purchasing modernisation through immense suffering.</p>"
+              },
+              "tier_3": {
+                "title": "Level 5 Full (22–25/25)",
+                "score": "24/25",
+                "text": "<p>Assessing Stalin’s economic and social transformation between 1928 and 1941 reveals an extraordinary paradox: staggering industrial power forged beside brutal human suffering. Evaluated strictly on state power and military defence, the Five-Year Plans under Gosplan achieved remarkable success. Between 1928 and 1940, coal output leaped from 35 million to 166 million tonnes, steel topped 18 million tonnes, oil tripled, and electricity jumped tenfold—all while capitalist nations sank in the Great Depression. Remote Ural and Siberian complexes like Magnitogorsk, alongside Europe’s largest hydroelectric dam at Dnieproges and the Turksib railway, built the T-34 tanks and aircraft vital to resisting Nazi invasion in June 1941.</p><p>Evaluating economic efficiency and consumer welfare yields a far darker verdict. Managers terrified of arrest as wreckers chased weight over quality, flooding sites with shoddy tractors, brittle steel, and false records. Propaganda stars like Alexei Stakhanov triggered frantic quota rises resented by exhausted crews, while consumer goods like shoes and coats remained scarce. Showpiece forced-labour sites exposed grim waste: the Belomor Canal claimed 12,000 to 25,000 Gulag lives yet proved too shallow for modern ships.</p><p>Agriculture fared worst of all as an economic system. While collectivisation doubled state grain procurement and secured party control over 95 per cent of farmland by 1939, dekulakisation removed skilled farmers, peasant resistance halved livestock numbers, and rigid quotas drove the devastating 1932–33 famine across Ukraine, Kazakhstan, and southern Russia, killing roughly four to seven million people. Harvests barely surpassed 1913 levels until the late 1930s.</p><p>Daily social experiences mirrored this sharp divide. City workers applauded free healthcare, subsidised canteens, near-universal literacy, and the grand marble Moscow Metro opened in 1935. Millions of women entered factories, medicine, and engineering—reaching over two-fifths of factory staff by 1939. Yet families packed into cramped kommunalka flats, enduring rationing until 1935, internal passports trapping passport-less peasants like serfs, and harsh 1940 rules jailing workers arriving twenty minutes late. Women carried a crushing double shift after the 1936 Great Retreat outlawed abortion and raised divorce costs, while Russification and the 1937 deportation of 172,000 Soviet Koreans crushed minority cultures.</p><p>Weighing state survival against human cost, Stalin’s policies succeeded brilliantly in turning a wooden-plough empire into an industrial giant capable of defeating fascism. Yet judged by living standards, agricultural output, and human freedom, they failed ordinary citizens deeply—building modern steel atop famine, forced labour, and renewed autocracy far deadlier than Tsarist rule in 1905.</p>"
+              }
+            },
+            "model": "<p>Assessing Stalin’s economic and social transformation between 1928 and 1941 reveals an extraordinary paradox: staggering industrial power forged beside brutal human suffering. Evaluated strictly on state power and military defence, the Five-Year Plans under Gosplan achieved remarkable success. Between 1928 and 1940, coal output leaped from 35 million to 166 million tonnes, steel topped 18 million tonnes, oil tripled, and electricity jumped tenfold—all while capitalist nations sank in the Great Depression. Remote Ural and Siberian complexes like Magnitogorsk, alongside Europe’s largest hydroelectric dam at Dnieproges and the Turksib railway, built the T-34 tanks and aircraft vital to resisting Nazi invasion in June 1941.</p><p>Evaluating economic efficiency and consumer welfare yields a far darker verdict. Managers terrified of arrest as wreckers chased weight over quality, flooding sites with shoddy tractors, brittle steel, and false records. Propaganda stars like Alexei Stakhanov triggered frantic quota rises resented by exhausted crews, while consumer goods like shoes and coats remained scarce. Showpiece forced-labour sites exposed grim waste: the Belomor Canal claimed 12,000 to 25,000 Gulag lives yet proved too shallow for modern ships.</p><p>Agriculture fared worst of all as an economic system. While collectivisation doubled state grain procurement and secured party control over 95 per cent of farmland by 1939, dekulakisation removed skilled farmers, peasant resistance halved livestock numbers, and rigid quotas drove the devastating 1932–33 famine across Ukraine, Kazakhstan, and southern Russia, killing roughly four to seven million people. Harvests barely surpassed 1913 levels until the late 1930s.</p><p>Daily social experiences mirrored this sharp divide. City workers applauded free healthcare, subsidised canteens, near-universal literacy, and the grand marble Moscow Metro opened in 1935. Millions of women entered factories, medicine, and engineering—reaching over two-fifths of factory staff by 1939. Yet families packed into cramped kommunalka flats, enduring rationing until 1935, internal passports trapping passport-less peasants like serfs, and harsh 1940 rules jailing workers arriving twenty minutes late. Women carried a crushing double shift after the 1936 Great Retreat outlawed abortion and raised divorce costs, while Russification and the 1937 deportation of 172,000 Soviet Koreans crushed minority cultures.</p><p>Weighing state survival against human cost, Stalin’s policies succeeded brilliantly in turning a wooden-plough empire into an industrial giant capable of defeating fascism. Yet judged by living standards, agricultural output, and human freedom, they failed ordinary citizens deeply—building modern steel atop famine, forced labour, and renewed autocracy far deadlier than Tsarist rule in 1905.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 4 (b) [25m • 35 mins]: Multi-facet AO2 analysis is essential — weigh 3–4 distinct dimensions on Stalin’s Economic Policies and Daily Life, 1928–1941 and conclude with a sustained comparative verdict. Zero SPaG.",
+            "scaffolding": {
+              "acronym": "Multi-Facet Analysis (3–4 Facets) + Sustained Comparative Verdict • 35 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Facet 1 — Strongest Case for Extent / Impact",
+                  "prompt": "Analyse the primary dimension named in the prompt on Stalin’s Economic Policies and Daily Life, 1928–1941 with rich factual precision and clear causal reasoning.",
+                  "starter": "In one major respect, the impact was substantial because..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Facets 2 & 3 — Contrasting Dimensions & Rival Factors",
+                  "prompt": "Explore two or more contrasting facets in separate developed paragraphs.",
+                  "starter": "However, examining a different facet reveals clear limits or rival causes, shown by..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Sustained Judgement",
+                  "prompt": "Weigh your facets against clear criteria such as scale, duration, or who was affected to reach a decisive verdict.",
+                  "starter": "Weighing these facets together, the overall extent was..., because..."
+                }
+              ],
+              "sentence_starters": [
+                "There is strong evidence to support a major impact in terms of...",
+                "Yet a second crucial facet reveals significant limits or alternative drivers, because...",
+                "Weighing these dimensions together, the most convincing judgement is that..."
+              ],
+              "connectives_label": "Extended Essay Connectives",
+              "connectives_bank": [
+                "In one respect",
+                "However, when examining",
+                "By contrast",
+                "More decisively",
+                "In conclusion"
+              ],
+              "vocab_bank": [],
+              "red_flags": [
+                "Single-facet essays are capped at Level 3 on Cambridge Paper 4 (b) — always analyse multiple dimensions.",
+                "Avoid narrative retelling; every paragraph must weigh impact, importance, or extent directly."
+              ],
+              "checklist": [
+                "Analysed at least three distinct facets or contrasting angles in developed paragraphs.",
+                "Backed every argument with precise dates, figures, policies, and named examples.",
+                "Delivered a sustained, criteria-led judgement rather than a summary."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 25",
+            "model_answer": ""
           }
         ]
       },

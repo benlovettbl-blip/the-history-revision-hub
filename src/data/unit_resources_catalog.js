@@ -4244,7 +4244,7 @@ export const UNIT_RESOURCES_CATALOG = {
 
   igcse_edexcel_usa: {
     unitTitle: 'The USA, 1918–41',
-    specSubtitle: 'Pearson Edexcel International GCSE History (4HI1/02) • Option A4 (2027–2029)',
+    specSubtitle: 'Pearson Edexcel International GCSE History (4HI1/02) • Option A3',
     stage: 'gcse',
     keyTopics: [
       { id: 'KT1', shortLabel: 'Booklet 1', label: 'Roaring Twenties & Uneven Boom (1918–1929)' },
@@ -4255,7 +4255,7 @@ export const UNIT_RESOURCES_CATALOG = {
       title: 'Pearson Edexcel 4HI1 The USA, 1918–41 Classroom Textbook (28p Master + 3 × 12p Booklets)',
       label: 'Classroom Textbook',
       pages: '28 Pages Master / 12p Booklet',
-      desc: 'Pure unbroken historical narrative anthology across all 12 Option A4 enquiries (KT1–KT5, 1918–1941). Zero writing lines.',
+      desc: 'Pure unbroken historical narrative anthology across all 12 Option A3 enquiries (KT1–KT5, 1918–1941). Zero writing lines.',
       htmlUrl: '/units/igcse_edexcel_usa/textbook.html',
       pdfUrl: '/pdfs/igcse_edexcel_usa_textbook.pdf',
       downloadName: 'Edexcel_4HI1_USA_1918_1941_Master_Textbook.pdf',
@@ -4306,7 +4306,7 @@ export const UNIT_RESOURCES_CATALOG = {
       title: 'Walk-In IGCSE Teacher Guide & 12-Lesson Scheme of Work',
       label: 'Teacher Guide & SOW',
       pages: '13 Pages',
-      desc: 'Complete Pearson Edexcel 4HI1/02 Option A4 staff scheme of work with 1-page walk-in cribs, zero-SPaG guidance, and 6m/8m/16m Paper 2A keys.',
+      desc: 'Complete Pearson Edexcel 4HI1/02 Option A3 staff scheme of work with 1-page walk-in cribs, zero-SPaG guidance, and 6m/8m/16m Paper 2A keys.',
       htmlUrl: '/units/igcse_edexcel_usa/igcse_edexcel_usa_scheme_of_work.html',
       pdfUrl: '/pdfs/igcse_edexcel_usa_scheme_of_work.pdf',
       downloadName: 'Edexcel_4HI1_USA_1918_1941_Teacher_Guide_and_SOW.pdf',

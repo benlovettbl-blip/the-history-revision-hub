@@ -531,8 +531,8 @@
           }
         ],
         "watch_out": "Brest-Litovsk shows Germany imposed harsh peace terms when winning—always distinguish comparing Versailles with 1918 standards from blaming ordinary Germans for 1939.",
-        "prose_hash": "44a24f22b3",
-        "prose_fp": "6d9dac73",
+        "prose_hash": "948be90f3e",
+        "prose_fp": "18315032",
         "question_hash": "1f68bc5046"
       }
     ],
@@ -639,8 +639,8 @@
           }
         ],
         "watch_out": "The Aaland Islands were not handed to Sweden despite its large Swedish-speaking population—Finland got sovereignty alongside strict cultural protections and demilitarisation.",
-        "prose_hash": "c77748da42",
-        "prose_fp": "1f1890c4",
+        "prose_hash": "c1f1976a28",
+        "prose_fp": "ce7b60e5",
         "question_hash": "83bdb99d42"
       },
       {
@@ -718,16 +718,16 @@
         ],
         "context": [
           {
-            "hint": "Locarno optimism year",
-            "bullet": "In October 1925 the Locarno Treaties eased border tensions → warmer ties helped Britain and France act together"
+            "hint": "Dawes and Locarno",
+            "bullet": "America’s 1924 Dawes Plan and 1925 Locarno Pact eased tensions → warmer ties helped Britain and France act together"
+          },
+          {
+            "hint": "Kellogg-Briand and Young",
+            "bullet": "The 1928 Kellogg-Briand Pact condemned war and the 1929 Young Plan eased debts → brief optimism before the depression struck"
           },
           {
             "hint": "Small power test",
             "bullet": "Neither Britain nor France risked much by punishing Greece → collective security worked when great powers agreed"
-          },
-          {
-            "hint": "Rising League prestige",
-            "bullet": "Supporters hailed Bulgaria as a League triumph → yet critics spotted double standards between big and small states"
           }
         ],
         "stems": [
@@ -745,8 +745,8 @@
           }
         ],
         "watch_out": "Bulgaria did not defeat Greece on the battlefield—strict restraint and an urgent appeal to the League brought unanimous great-power pressure on Athens.",
-        "prose_hash": "71ad331f62",
-        "prose_fp": "bbc0f411",
+        "prose_hash": "512ae97aa8",
+        "prose_fp": "2266db7b",
         "question_hash": "e8c4564557"
       },
       {
@@ -853,8 +853,8 @@
           }
         ],
         "watch_out": "The Great Depression did not only hurt Germany—it also weakened Britain’s and France’s willingness to impose sanctions or fight.",
-        "prose_hash": "f141418a3f",
-        "prose_fp": "c523b8ad",
+        "prose_hash": "58c1b6c888",
+        "prose_fp": "1beb0af7",
         "question_hash": "5a10423b1d"
       },
       {
@@ -1493,8 +1493,8 @@
           }
         ],
         "watch_out": "Appeasement ended in March 1939 over Czechoslovakia, not in September 1939—the Polish guarantee was written specifically because Prague proved Hitler would break promises.",
-        "prose_hash": "088610482c",
-        "prose_fp": "beb65b0a",
+        "prose_hash": "59df337437",
+        "prose_fp": "c97c5205",
         "question_hash": "f3a212f255"
       },
       {
@@ -1654,8 +1654,8 @@
           }
         ],
         "watch_out": "Yalta did not end the alliance—the Big Three still agreed on Germany and the UN, though Poland exposed real tension.",
-        "prose_hash": "91bf5369df",
-        "prose_fp": "b1ebc7e0",
+        "prose_hash": "1ac7b37d2b",
+        "prose_fp": "f5951d38",
         "question_hash": "2c9bbed556"
       },
       {
@@ -1760,8 +1760,8 @@
           }
         ],
         "watch_out": "Eastern European countries did not become communist overnight in 1945—Stalin used coalition fronts and rigged elections over three years to slice away rivals gradually.",
-        "prose_hash": "49578c2263",
-        "prose_fp": "501aaefa",
+        "prose_hash": "1b11c8a15f",
+        "prose_fp": "b17efb79",
         "question_hash": "43a866fa8a"
       },
       {
@@ -1866,8 +1866,8 @@
           }
         ],
         "watch_out": "Yugoslavia did not become a Western capitalist democracy after breaking with Stalin—Marshal Tito kept a communist dictatorship, just independent of Moscow.",
-        "prose_hash": "0caae859f4",
-        "prose_fp": "91589f71",
+        "prose_hash": "ed5c9e332a",
+        "prose_fp": "d4a7c829",
         "question_hash": "b9ff8bb488"
       }
     ],
@@ -1974,8 +1974,8 @@
           }
         ],
         "watch_out": "Stalin did not block Western flights—he cut roads, rail, canals, and power, betting airlifts could never feed West Berlin.",
-        "prose_hash": "6fc4ee96f7",
-        "prose_fp": "759463e4",
+        "prose_hash": "e55482c4b8",
+        "prose_fp": "8b44f633",
         "question_hash": "22c986a91a"
       },
       {
@@ -2133,8 +2133,8 @@
           }
         ],
         "watch_out": "Strong exam answers avoid blaming only Stalin or only Truman—show how legitimate security fears and provocative actions fed a spiral on both sides.",
-        "prose_hash": "a80cd99770",
-        "prose_fp": "284af1ba",
+        "prose_hash": "54f4d895e9",
+        "prose_fp": "b8337981",
         "question_hash": "32d4ce5611"
       }
     ],
@@ -2400,8 +2400,8 @@
           }
         ],
         "watch_out": "Khrushchev’s removal was not instant—he kept power for two more years until 1964, when economic failures and Cuba together ended his leadership.",
-        "prose_hash": "595b18bb9d",
-        "prose_fp": "8fc15aad",
+        "prose_hash": "f9b55bddf6",
+        "prose_fp": "4914c4c0",
         "question_hash": "c9e0a31c7a"
       }
     ],
@@ -2667,8 +2667,8 @@
           }
         ],
         "watch_out": "America left in 1973 after the Paris Accords—Saigon fell in 1975 when South Vietnam fought largely alone.",
-        "prose_hash": "0f2afdac82",
-        "prose_fp": "f2e0e1d9",
+        "prose_hash": "b2f5e1068f",
+        "prose_fp": "3a2a4071",
         "question_hash": "c17e4f61d4"
       }
     ],
@@ -2722,8 +2722,8 @@
           }
         ],
         "watch_out": "Western nations never promised military rescue to Hungary—their protests were purely verbal because armed intervention risked nuclear war inside Moscow’s accepted sphere.",
-        "prose_hash": "a4797f9085",
-        "prose_fp": "94a815a8",
+        "prose_hash": "24ce44be70",
+        "prose_fp": "80fd312f",
         "question_hash": "03366e28ce"
       },
       {
@@ -2775,8 +2775,8 @@
           }
         ],
         "watch_out": "The Berlin Wall ringed West Berlin to stop East Germans leaving—not to block Westerners or split all of Germany directly.",
-        "prose_hash": "0bccfe96ae",
-        "prose_fp": "da9ef1aa",
+        "prose_hash": "d59d38e50d",
+        "prose_fp": "62557d85",
         "question_hash": "f1a4608bd3"
       },
       {
@@ -2828,8 +2828,8 @@
           }
         ],
         "watch_out": "Dubček never tried ending communism or leaving the Warsaw Pact—he wanted gentler reforms that ordinary people would support.",
-        "prose_hash": "63c372b6f4",
-        "prose_fp": "ac78f0f8",
+        "prose_hash": "82319550f2",
+        "prose_fp": "95da9b7d",
         "question_hash": "51ddb32a84"
       },
       {
@@ -2881,8 +2881,8 @@
           }
         ],
         "watch_out": "The Brezhnev Doctrine did not invent Soviet force—it wrote down what tanks had already done in East Germany and Hungary.",
-        "prose_hash": "98115326cf",
-        "prose_fp": "2432806b",
+        "prose_hash": "764761be56",
+        "prose_fp": "f7a39dcc",
         "question_hash": "e09fc135c7"
       },
       {
@@ -3042,8 +3042,8 @@
           }
         ],
         "watch_out": "Gorbachev never set out to dismantle the Soviet Union or end communism—he introduced Perestroika and Glasnost specifically to revive and save the system.",
-        "prose_hash": "a045a18363",
-        "prose_fp": "07e3333c",
+        "prose_hash": "6d4ffb1b00",
+        "prose_fp": "99c9cca2",
         "question_hash": "d4a1fcf0d3"
       },
       {
@@ -3095,8 +3095,8 @@
           }
         ],
         "watch_out": "The Sinatra Doctrine did not immediately dissolve the Warsaw Pact—it publicly promised Moscow would no longer send tanks to rescue unpopular communist regimes.",
-        "prose_hash": "69c7dddc3e",
-        "prose_fp": "472a7ebb",
+        "prose_hash": "1b2e426ec3",
+        "prose_fp": "af06c177",
         "question_hash": "25bf9be628"
       },
       {
@@ -3148,8 +3148,8 @@
           }
         ],
         "watch_out": "The Berlin Wall did not fall because Gorbachev officially ordered its demolition on 9 November—an East German press-conference mistake triggered crowds to overwhelm guards.",
-        "prose_hash": "607b98580a",
-        "prose_fp": "b2b84d35",
+        "prose_hash": "ab06540dc8",
+        "prose_fp": "578c345e",
         "question_hash": "9658aa3a33"
       },
       {
@@ -3201,8 +3201,8 @@
           }
         ],
         "watch_out": "Do not credit Gorbachev alone for 1989—economic decay, Afghanistan, Reagan’s arms race, and brave protesters also toppled the bloc.",
-        "prose_hash": "e4d3cdaa31",
-        "prose_fp": "5824ad2e",
+        "prose_hash": "21e83942da",
+        "prose_fp": "14a52fdb",
         "question_hash": "2f61c94231"
       }
     ]

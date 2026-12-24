@@ -781,7 +781,7 @@ const UNIT_HEALTH_DATA = [
     year: 'IGCSE (9–1)',
     ks: 'Edexcel 4HI1',
     uid: 'igcse_edexcel_usa',
-    name: 'The USA, 1918–41 (Opt A4)',
+    name: 'The USA, 1918–41 (Opt A3)',
     enquiries: '12 Lessons',
     hours: '24 Hours',
     workbookText: '32p Golden-Template Workbook + Mark Scheme',

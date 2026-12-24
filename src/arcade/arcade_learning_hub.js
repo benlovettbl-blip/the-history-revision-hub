@@ -67,7 +67,7 @@ export const ARCADE_COURSE_DIRECTORY = [
   { id: 'igcse_edexcel_germany', title: 'Edexcel 4HI1: Germany, 1918–45 (Opt 3)', group: 'GCSE', track: 'igcse_edexcel' },
   { id: 'igcse_edexcel_cold_war', title: 'Edexcel 4HI1: Cold War, 1943–72 (Opt 6)', group: 'GCSE', track: 'igcse_edexcel' },
   { id: 'igcse_edexcel_ussr', title: 'Edexcel 4HI1: The USSR, 1924–53 (Opt 5)', group: 'GCSE', track: 'igcse_edexcel' },
-  { id: 'igcse_edexcel_usa', title: 'Edexcel 4HI1: The USA, 1918–41 (Opt A4)', group: 'GCSE', track: 'igcse_edexcel' },
+  { id: 'igcse_edexcel_usa', title: 'Edexcel 4HI1: The USA, 1918–41 (Opt A3)', group: 'GCSE', track: 'igcse_edexcel' },
   { id: 'igcse_edexcel_medicine', title: 'Edexcel 4HI1: Medicine, c1848–c1948 (Opt B2)', group: 'GCSE', track: 'igcse_edexcel' },
   { id: 'igcse_edexcel_ww1', title: 'Edexcel 4HI1: First World War, 1905–18 (Opt A1)', group: 'GCSE', track: 'igcse_edexcel' },
   // KS3 Chronological Track

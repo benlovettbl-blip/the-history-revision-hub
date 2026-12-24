@@ -92,6 +92,47 @@ export const MOCK_BANK_CIE_GERMANY = {
     ],
     "lesson_3": [
       {
+        "id": "cie_germany_lesson_3_p4_15",
+        "mockId": "cie_germany_mock_3",
+        "qCode": "(a) 15m",
+        "mockTitle": "Cambridge IGCSE (0470/0977 Depth Study B) Practice Bank",
+        "paperCode": "Paper 4 (0470/41–43)",
+        "type": "cie_p4_account_15",
+        "marks": 15,
+        "spag_marks": 0,
+        "targetMins": 20,
+        "questionText": "Write an account of how Gustav Stresemann restored Germany’s economy and foreign relations between 1923 and 1929. [15 marks]",
+        "stimulus": [],
+        "sourceExtract": "",
+        "modelAnswer": "<p>Gustav Stresemann took office in August 1923 as hyperinflation and the Ruhr occupation pushed Weimar to the brink of collapse. His first decisive move was calling off passive resistance in September, accepting short-term unpopularity to reassure the Allies and restart German industry. Two months later, he replaced the shattered mark with the Rentenmark, strictly limiting supply and backing it against German land and industrial wealth. That bold step restored confidence in prices and halted runaway inflation almost overnight.</p>\n<p>Once the currency stabilised, Stresemann turned to sustainable funding through the 1924 Dawes Plan. Although total reparations stayed at £6.6 billion, annual payments were scaled down to realistic levels while US banks injected 800 million gold marks in loans. Factories, roads, and housing projects reopened, industrial output climbed back towards 1913 levels by 1928, and French and Belgian troops evacuated the Ruhr.</p>\n<p>At the same time, Stresemann used patient diplomacy as Foreign Minister to end Germany’s isolation after Versailles. In October 1925 he signed the Locarno Pact, freely guaranteeing Germany’s western borders with France and Belgium and winning international goodwill. That directly cleared the path to League of Nations membership in September 1926, complete with a permanent Council seat alongside Britain and France. Two years later, Germany joined sixty-two nations in signing the Kellogg-Briand Pact, promising never to use war to settle disputes.</p>\n<p>His final achievement in 1929 was the Young Plan, which lowered total reparations by 20 per cent, stretched repayment until 1988, and secured early Allied withdrawal from the Rhineland. Yet Stresemann never hid the fragility underneath: shortly before his death on 3 October 1929, he warned that prosperity built on short-term foreign loans meant Germany was “dancing on a volcano.”</p>",
+        "model_tiers": {
+          "tier_low": {
+            "title": "Level 1 (2–5/15)",
+            "score": "4/15",
+            "level": "Low Band",
+            "text": "Gustav Stresemann became Chancellor in 1923 when German money was worthless. He introduced a brand-new currency called the Rentenmark to stop hyperinflation. Then he negotiated huge loans from America under the 1924 Dawes Plan so German factories and jobs could restart. Later he signed peace deals including the 1925 Locarno Pact and helped Germany join the League of Nations in 1926. By 1929 life looked calmer and stronger for many Germans, though they still owed a lot of short-term money to American banks.",
+            "verdict": "Basic narrative points; add chronological links and precise dates/figures."
+          },
+          "tier_mid": {
+            "title": "Level 2 (7–10/15)",
+            "score": "9/15",
+            "level": "Mid Band",
+            "text": "<p>Stresemann began by ending the desperate Ruhr crisis of 1923. In September he called off passive resistance, promising to restart reparations payments. In November 1923 he scrapped worthless paper marks and launched the Rentenmark, backed by German land and industry. Stopping excessive printing restored public trust and brought hyperinflation under control within weeks.</p>\n<p>In 1924 Stresemann secured the Dawes Plan with American bankers. This reduced yearly reparations instalments and poured 800 million gold marks of US loans into German industry, allowing French and Belgian troops to leave the Ruhr. With stability returning, he repaired Germany’s reputation abroad. Under the 1925 Locarno Pact, Germany freely accepted its western borders with France and Belgium. That paved the way for League of Nations membership in 1926, giving Germany a respected seat on the Council.</p>\n<p>Finally, in 1928 Germany signed the Kellogg-Briand Pact rejecting war as policy, and in 1929 the Young Plan cut total reparations by 20 per cent. By the time Stresemann died in October 1929, trade and respect had rebounded, though Germany depended heavily on short-term American credit.</p>",
+            "verdict": "Clear sequence with accurate facts; deepen causal transitions across the account."
+          },
+          "tier_top": {
+            "title": "Level 3 Full (13–15/15)",
+            "score": "14/15",
+            "level": "Top Band Benchmark",
+            "text": "<p>Gustav Stresemann took office in August 1923 as hyperinflation and the Ruhr occupation pushed Weimar to the brink of collapse. His first decisive move was calling off passive resistance in September, accepting short-term unpopularity to reassure the Allies and restart German industry. Two months later, he replaced the shattered mark with the Rentenmark, strictly limiting supply and backing it against German land and industrial wealth. That bold step restored confidence in prices and halted runaway inflation almost overnight.</p>\n<p>Once the currency stabilised, Stresemann turned to sustainable funding through the 1924 Dawes Plan. Although total reparations stayed at £6.6 billion, annual payments were scaled down to realistic levels while US banks injected 800 million gold marks in loans. Factories, roads, and housing projects reopened, industrial output climbed back towards 1913 levels by 1928, and French and Belgian troops evacuated the Ruhr.</p>\n<p>At the same time, Stresemann used patient diplomacy as Foreign Minister to end Germany’s isolation after Versailles. In October 1925 he signed the Locarno Pact, freely guaranteeing Germany’s western borders with France and Belgium and winning international goodwill. That directly cleared the path to League of Nations membership in September 1926, complete with a permanent Council seat alongside Britain and France. Two years later, Germany joined sixty-two nations in signing the Kellogg-Briand Pact, promising never to use war to settle disputes.</p>\n<p>His final achievement in 1929 was the Young Plan, which lowered total reparations by 20 per cent, stretched repayment until 1988, and secured early Allied withdrawal from the Rhineland. Yet Stresemann never hid the fragility underneath: shortly before his death on 3 October 1929, he warned that prosperity built on short-term foreign loans meant Germany was “dancing on a volcano.”</p>",
+            "verdict": "Full top-band Cambridge Paper 4 (a) account benchmark (Zero SPaG marks)."
+          }
+        },
+        "pdfUrl": "/pdfs/mocks/cie_germany/cie_germany_mock_3_paper.pdf",
+        "mockUrl": "/pdfs/mocks/cie_germany/cie_germany_mock_3_paper.pdf",
+        "examiner_tip": "Cambridge 0470 Paper 4 (a) [15m • 20 mins]: Write a tightly focused, logically sequenced AO1 narrative account of Stresemann’s Recovery, Foreign Policy & Weimar Culture (1923–1929) with rich, accurate dates, names, and developments. Zero SPaG marks."
+      },
+      {
         "id": "cie_germany_lesson_3_mock_practice",
         "mockId": "cie_germany_mock_3",
         "qCode": "(b) 25m",
@@ -220,6 +261,47 @@ export const MOCK_BANK_CIE_GERMANY = {
       }
     ],
     "lesson_6": [
+      {
+        "id": "cie_germany_lesson_6_p4_15",
+        "mockId": "cie_germany_mock_3",
+        "qCode": "(a) 15m",
+        "mockTitle": "Cambridge IGCSE (0470/0977 Depth Study B) Practice Bank",
+        "paperCode": "Paper 4 (0470/41–43)",
+        "type": "cie_p4_account_15",
+        "marks": 15,
+        "spag_marks": 0,
+        "targetMins": 20,
+        "questionText": "Write an account of how Hitler consolidated his dictatorship between February 1933 and August 1934. [15 marks]",
+        "stimulus": [],
+        "sourceExtract": "",
+        "modelAnswer": "<p>On 30 January 1933, Hitler led only three Nazis inside a conservative cabinet, still checked by the Reichstag and President Hindenburg. Just four weeks later, the Reichstag Fire of 27 February handed him his breakthrough. Pointing to Dutch communist Marinus van der Lubbe, Hitler warned of a Red revolution and persuaded Hindenburg to sign the emergency decree next day. That order suspended civil liberties, censored opposition newspapers, and let police arrest 4,000 communists ahead of the March election. Even with intimidation, the Nazis fell short of an outright majority at 43.9 per cent.</p>\n<p>Hitler then moved to kill parliamentary democracy legally. On 23 March 1933, surrounded by shouting SA Brownshirts inside the Kroll Opera House, deputies voted 444 to 94 for the Enabling Act. With communists barred and Catholic Centre members reassured, only 94 Social Democrats opposed it. Hitler could now enact laws alone for four years without consulting the Reichstag or President.</p>\n<p>Using Gleichschaltung, Hitler systematically dismantled every rival centre of power. In May 1933 he smashed trade unions, replacing them with the Nazi Labour Front and banning strikes. Between June and July 1933 all rival political parties were banned or dissolved, making Germany a one-party state while early opponents entered Dachau concentration camp. By early 1934, local state parliaments were abolished too.</p>\n<p>Only two threats remained: the three-million-strong SA and the army’s loyalty. On 30 June 1934, during the Night of the Long Knives, Himmler’s SS murdered Ernst Röhm, SA commanders, and old rivals like von Schleicher, pleasing frightened generals. Five weeks later, Hindenburg died on 2 August. Within hours Hitler combined Chancellor and President into Führer and required every soldier to swear personal obedience to him alone, completing total dictatorship.</p>",
+        "model_tiers": {
+          "tier_low": {
+            "title": "Level 1 (2–5/15)",
+            "score": "4/15",
+            "level": "Low Band",
+            "text": "In February 1933, a fire burned down the Reichstag building in Berlin. Hitler blamed communists straight away and got President Hindenburg to sign a decree letting police arrest rivals. Then in March 1933, parliament passed the Enabling Act so Hitler could make laws alone without asking anyone. Next he banned trade unions and every other political party. In June 1934, Hitler killed Ernst Röhm and other SA leaders during the Night of the Long Knives, and when Hindenburg died in August he made himself Führer.",
+            "verdict": "Basic narrative points; add chronological links and precise dates/figures."
+          },
+          "tier_mid": {
+            "title": "Level 2 (7–10/15)",
+            "score": "9/15",
+            "level": "Mid Band",
+            "text": "<p>When Hitler became Chancellor on 30 January 1933, his power was still limited. On 27 February the Reichstag Fire burned Berlin’s parliament. Blaming communists, Hitler persuaded Hindenburg to sign an emergency decree cancelling free speech and allowing arrests without trial. Four thousand communists were jailed before the March election, though the Nazis still only won 43.9 per cent.</p>\n<p>On 23 March, with SA guards surrounding the Kroll Opera House, deputies passed the Enabling Act by 444 votes to 94, giving Hitler law-making powers without parliament. He quickly used Gleichschaltung to ban trade unions in May 1933, ban rival political parties by July, and dissolve local parliaments by early 1934.</p>\n<p>Finally, in June 1934 the Night of the Long Knives removed Ernst Röhm and unruly SA leaders, winning support from Germany’s army. When Hindenburg died on 2 August 1934, Hitler merged President and Chancellor to become Führer and made every soldier swear a personal oath to him.</p>",
+            "verdict": "Clear sequence with accurate facts; deepen causal transitions across the account."
+          },
+          "tier_top": {
+            "title": "Level 3 Full (13–15/15)",
+            "score": "14/15",
+            "level": "Top Band Benchmark",
+            "text": "<p>On 30 January 1933, Hitler led only three Nazis inside a conservative cabinet, still checked by the Reichstag and President Hindenburg. Just four weeks later, the Reichstag Fire of 27 February handed him his breakthrough. Pointing to Dutch communist Marinus van der Lubbe, Hitler warned of a Red revolution and persuaded Hindenburg to sign the emergency decree next day. That order suspended civil liberties, censored opposition newspapers, and let police arrest 4,000 communists ahead of the March election. Even with intimidation, the Nazis fell short of an outright majority at 43.9 per cent.</p>\n<p>Hitler then moved to kill parliamentary democracy legally. On 23 March 1933, surrounded by shouting SA Brownshirts inside the Kroll Opera House, deputies voted 444 to 94 for the Enabling Act. With communists barred and Catholic Centre members reassured, only 94 Social Democrats opposed it. Hitler could now enact laws alone for four years without consulting the Reichstag or President.</p>\n<p>Using Gleichschaltung, Hitler systematically dismantled every rival centre of power. In May 1933 he smashed trade unions, replacing them with the Nazi Labour Front and banning strikes. Between June and July 1933 all rival political parties were banned or dissolved, making Germany a one-party state while early opponents entered Dachau concentration camp. By early 1934, local state parliaments were abolished too.</p>\n<p>Only two threats remained: the three-million-strong SA and the army’s loyalty. On 30 June 1934, during the Night of the Long Knives, Himmler’s SS murdered Ernst Röhm, SA commanders, and old rivals like von Schleicher, pleasing frightened generals. Five weeks later, Hindenburg died on 2 August. Within hours Hitler combined Chancellor and President into Führer and required every soldier to swear personal obedience to him alone, completing total dictatorship.</p>",
+            "verdict": "Full top-band Cambridge Paper 4 (a) account benchmark (Zero SPaG marks)."
+          }
+        },
+        "pdfUrl": "/pdfs/mocks/cie_germany/cie_germany_mock_3_paper.pdf",
+        "mockUrl": "/pdfs/mocks/cie_germany/cie_germany_mock_3_paper.pdf",
+        "examiner_tip": "Cambridge 0470 Paper 4 (a) [15m • 20 mins]: Write a tightly focused, logically sequenced AO1 narrative account of Consolidation of Dictatorship (1933–1934) with rich, accurate dates, names, and developments. Zero SPaG marks."
+      },
       {
         "id": "cie_germany_lesson_6_mock_practice",
         "mockId": "cie_germany_mock_3",
@@ -350,6 +432,47 @@ export const MOCK_BANK_CIE_GERMANY = {
     ],
     "lesson_9": [
       {
+        "id": "cie_germany_lesson_9_p4_15",
+        "mockId": "cie_germany_mock_3",
+        "qCode": "(a) 15m",
+        "mockTitle": "Cambridge IGCSE (0470/0977 Depth Study B) Practice Bank",
+        "paperCode": "Paper 4 (0470/41–43)",
+        "type": "cie_p4_account_15",
+        "marks": 15,
+        "spag_marks": 0,
+        "targetMins": 20,
+        "questionText": "Write an account of how opposition and resistance developed inside Nazi Germany between 1933 and 1945. [15 marks]",
+        "stimulus": [],
+        "sourceExtract": "",
+        "modelAnswer": "<p>Between 1933 and 1945, opposition inside Nazi Germany shifted as police terror ended normal politics. In 1933, Hitler banned the SPD and KPD, sending thousands to Dachau and driving party critics into exile such as Prague’s <em>Neuer Vorwärts</em> press. With ballots gone, early resistance came mainly from faith and everyday non-conformity. Protestant pastors led by Martin Niemöller formed the Confessional Church against the Reich Church, while Catholic priests read Pope Pius XI’s 1937 encyclical from pulpits. Middle-class Swing Youth danced to banned American jazz, while working-class Edelweiss Pirates defied Hitler Youth patrols.</p>\n<p>The outbreak of war in 1939 deepened both horror and courage. In August 1941, Münster’s Catholic Bishop Galen gave fearless public sermons exposing the secret T4 murder of disabled people; fearing wartime unrest among loyal Catholics, Hitler ordered the official programme halted. Meanwhile, Pastor Dietrich Bonhoeffer went beyond preaching and joined secret intelligence conspirators aiming to remove Hitler, resulting in his arrest in 1943 and execution in April 1945.</p>\n<p>As Allied pressure and Eastern Front losses mounted, student resistance flared in Munich. In 1942–1943, Sophie Scholl, her brother Hans, and friends in the White Rose printed six secret leaflets exposing Nazi war crimes and urging sabotage. Caught on 18 February 1943 tossing leaflets in the university atrium, they faced Roland Freisler’s People’s Court and were guillotined four days later. In Cologne, Edelweiss Pirates escalated to sheltering deserters before several youths were hanged in 1944.</p>\n<p>The closest threat to Hitler arrived from the army elite. While the Kreisau Circle planned a democratic post-war Germany, Colonel Claus von Stauffenberg struck on 20 July 1944. His briefcase bomb exploded inside the Wolf’s Lair briefing hut, yet a heavy oak table leg saved Hitler’s life. Within hours, Hitler broadcast over radio, Operation Valkyrie collapsed, and Gestapo reprisals executed roughly 5,000 suspected resisters.</p>",
+        "model_tiers": {
+          "tier_low": {
+            "title": "Level 1 (2–5/15)",
+            "score": "4/15",
+            "level": "Low Band",
+            "text": "Some brave Germans opposed Hitler even though living inside a police state was very dangerous. Teenagers joined the Edelweiss Pirates or listened to jazz as Swing Youth. Catholic Bishop Galen preached openly against murdering disabled citizens. In Munich, Sophie Scholl and the White Rose handed out secret anti-Nazi leaflets until the Gestapo caught and executed them in 1943. Later in July 1944, Colonel Claus von Stauffenberg tried to kill Hitler with a briefcase bomb, but failed completely.",
+            "verdict": "Basic narrative points; add chronological links and precise dates/figures."
+          },
+          "tier_mid": {
+            "title": "Level 2 (7–10/15)",
+            "score": "9/15",
+            "level": "Mid Band",
+            "text": "<p>Opposition changed shape across twelve years of Nazi dictatorship. During the 1930s, open political parties like the SPD and KPD were crushed, forcing critics underground or into exile. Dissent mainly took the form of church protests, such as Martin Niemöller’s Confessional Church, and youth non-conformity. Working-class Edelweiss Pirates mocked Hitler Youth patrols, while middle-class Swing Youth played banned American jazz.</p>\n<p>During the Second World War, opposition turned more moral and daring as crimes and losses grew. In August 1941, Catholic Bishop Galen openly condemned the T4 murder of disabled people, pushing Hitler to pause the official programme. Pastor Dietrich Bonhoeffer joined plots against Hitler before his arrest in 1943. In Munich, Sophie and Hans Scholl’s White Rose distributed six leaflets exposing atrocities before their execution by guillotine in February 1943.</p>\n<p>Finally, resistance reached the German military elite. While the Kreisau Circle planned a democratic post-war state, Colonel Claus von Stauffenberg planted a bomb at the Wolf’s Lair on 20 July 1944. An oak table leg shielded Hitler, the coup collapsed, and Nazi reprisals executed around 5,000 suspects.</p>",
+            "verdict": "Clear sequence with accurate facts; deepen causal transitions across the account."
+          },
+          "tier_top": {
+            "title": "Level 3 Full (13–15/15)",
+            "score": "14/15",
+            "level": "Top Band Benchmark",
+            "text": "<p>Between 1933 and 1945, opposition inside Nazi Germany shifted as police terror ended normal politics. In 1933, Hitler banned the SPD and KPD, sending thousands to Dachau and driving party critics into exile such as Prague’s <em>Neuer Vorwärts</em> press. With ballots gone, early resistance came mainly from faith and everyday non-conformity. Protestant pastors led by Martin Niemöller formed the Confessional Church against the Reich Church, while Catholic priests read Pope Pius XI’s 1937 encyclical from pulpits. Middle-class Swing Youth danced to banned American jazz, while working-class Edelweiss Pirates defied Hitler Youth patrols.</p>\n<p>The outbreak of war in 1939 deepened both horror and courage. In August 1941, Münster’s Catholic Bishop Galen gave fearless public sermons exposing the secret T4 murder of disabled people; fearing wartime unrest among loyal Catholics, Hitler ordered the official programme halted. Meanwhile, Pastor Dietrich Bonhoeffer went beyond preaching and joined secret intelligence conspirators aiming to remove Hitler, resulting in his arrest in 1943 and execution in April 1945.</p>\n<p>As Allied pressure and Eastern Front losses mounted, student resistance flared in Munich. In 1942–1943, Sophie Scholl, her brother Hans, and friends in the White Rose printed six secret leaflets exposing Nazi war crimes and urging sabotage. Caught on 18 February 1943 tossing leaflets in the university atrium, they faced Roland Freisler’s People’s Court and were guillotined four days later. In Cologne, Edelweiss Pirates escalated to sheltering deserters before several youths were hanged in 1944.</p>\n<p>The closest threat to Hitler arrived from the army elite. While the Kreisau Circle planned a democratic post-war Germany, Colonel Claus von Stauffenberg struck on 20 July 1944. His briefcase bomb exploded inside the Wolf’s Lair briefing hut, yet a heavy oak table leg saved Hitler’s life. Within hours, Hitler broadcast over radio, Operation Valkyrie collapsed, and Gestapo reprisals executed roughly 5,000 suspected resisters.</p>",
+            "verdict": "Full top-band Cambridge Paper 4 (a) account benchmark (Zero SPaG marks)."
+          }
+        },
+        "pdfUrl": "/pdfs/mocks/cie_germany/cie_germany_mock_3_paper.pdf",
+        "mockUrl": "/pdfs/mocks/cie_germany/cie_germany_mock_3_paper.pdf",
+        "examiner_tip": "Cambridge 0470 Paper 4 (a) [15m • 20 mins]: Write a tightly focused, logically sequenced AO1 narrative account of Opposition, Non-Conformity & Resistance (1933–1945) with rich, accurate dates, names, and developments. Zero SPaG marks."
+      },
+      {
         "id": "cie_germany_lesson_9_mock_practice",
         "mockId": "cie_germany_mock_3",
         "qCode": "(b) 25m",
@@ -478,6 +601,47 @@ export const MOCK_BANK_CIE_GERMANY = {
       }
     ],
     "lesson_12": [
+      {
+        "id": "cie_germany_lesson_12_p4_15",
+        "mockId": "cie_germany_mock_3",
+        "qCode": "(a) 15m",
+        "mockTitle": "Cambridge IGCSE (0470/0977 Depth Study B) Practice Bank",
+        "paperCode": "Paper 4 (0470/41–43)",
+        "type": "cie_p4_account_15",
+        "marks": 15,
+        "spag_marks": 0,
+        "targetMins": 20,
+        "questionText": "Write an account of how the Second World War transformed life on the German home front between 1939 and May 1945. [15 marks]",
+        "stimulus": [],
+        "sourceExtract": "",
+        "modelAnswer": "<p>The Second World War rapidly shattered the relative stability of pre-war Nazi Germany. Days before invading Poland in September 1939, the regime imposed strict rationing cards covering bread, meat, clothes, and soap. Early victories in Western Europe briefly boosted morale and brought plundered luxuries home, yet lengthening winters and food shortages quickly emptied shelves. Desperate families turned to an illegal black market bartering butter, coffee, and coats, while mass evacuations sent urban children away from bombing targets to uneasy rural hosts.</p>\n<p>The turning point came after catastrophic defeat at Stalingrad in January 1943. At Berlin’s Sportpalast, Goebbels demanded “Total War”. Armaments Minister Albert Speer shut cafés, luxury shops, theatres, and non-essential workshops to channel steel and fuel straight into munitions. Extending working weeks towards 60 hours, Speer amazingly tripled German arms output by mid-1944. To fill labour gaps left by millions of dead soldiers, Hitler abandoned earlier bans and put women aged 17–45 into war factories. Simultaneously, the regime enslaved over seven million forced foreign labourers from Poland, the Soviet Union, and Western Europe inside German mines, farms, and plants under brutal SS starvation regimes.</p>\n<p>Between 1943 and 1945, Allied area bombing turned German cities into blazing ruins. In July 1943, firestorms swept Hamburg, killing around 40,000 and leaving one million homeless. In February 1945, waves of Allied bombers devastated historic Dresden, killing around 25,000 residents and refugees. Over half a million civilians died in raids, forcing exhausted families into dark basements without water, heat, or electricity.</p>\n<p>By April 1945, Nazi authority collapsed completely. Fanatical SS squads hanged deserters while untrained old men and Hitler Youth boys were thrown into the doomed <em>Volkssturm</em>. Trapped inside his bunker as Soviet armies stormed Berlin, Hitler killed himself on 30 April 1945. Eight days later, unconditional surrender sealed final defeat, leaving Germany shattered and forced to face the full horrors of its crimes.</p>",
+        "model_tiers": {
+          "tier_low": {
+            "title": "Level 1 (2–5/15)",
+            "score": "4/15",
+            "level": "Low Band",
+            "text": "When war started in September 1939, Germans had to use strict ration cards for food, meat, soap, and clothes. Millions of children were sent to villages to stay safe from bombs. After defeat at Stalingrad in 1943, Albert Speer closed luxury shops so factories could make more weapons, and women entered war work alongside forced foreign labourers. Cities like Hamburg and Dresden were bombed heavily before Hitler killed himself and Germany surrendered in May 1945.",
+            "verdict": "Basic narrative points; add chronological links and precise dates/figures."
+          },
+          "tier_mid": {
+            "title": "Level 2 (7–10/15)",
+            "score": "9/15",
+            "level": "Mid Band",
+            "text": "<p>Life changed sharply from the outbreak of war in September 1939. The regime introduced immediate rationing of bread, meat, soap, and clothing. Early victories briefly lifted spirits, yet winter shortages soon emptied shelves and pushed families onto the illegal black market. Children were also evacuated from industrial cities into rural villages.</p>\n<p>After defeat at Stalingrad in January 1943, Goebbels demanded Total War. Minister Albert Speer shut cafés, theatres, and luxury shops, pushing working hours up to 60 a week and tripling weapons production by 1944. Women aged 17–45 registered for war factories, while over seven million forced foreign labourers from occupied Europe powered German farms and mines.</p>\n<p>From 1943, Allied area bombing flattened Hamburg, killing 40,000, and Dresden, killing 25,000, destroying morale as families lived in cellars. In spring 1945, boys and old men fought in the Volkssturm until Hitler killed himself on 30 April and Germany surrendered on 8 May 1945.</p>",
+            "verdict": "Clear sequence with accurate facts; deepen causal transitions across the account."
+          },
+          "tier_top": {
+            "title": "Level 3 Full (13–15/15)",
+            "score": "14/15",
+            "level": "Top Band Benchmark",
+            "text": "<p>The Second World War rapidly shattered the relative stability of pre-war Nazi Germany. Days before invading Poland in September 1939, the regime imposed strict rationing cards covering bread, meat, clothes, and soap. Early victories in Western Europe briefly boosted morale and brought plundered luxuries home, yet lengthening winters and food shortages quickly emptied shelves. Desperate families turned to an illegal black market bartering butter, coffee, and coats, while mass evacuations sent urban children away from bombing targets to uneasy rural hosts.</p>\n<p>The turning point came after catastrophic defeat at Stalingrad in January 1943. At Berlin’s Sportpalast, Goebbels demanded “Total War”. Armaments Minister Albert Speer shut cafés, luxury shops, theatres, and non-essential workshops to channel steel and fuel straight into munitions. Extending working weeks towards 60 hours, Speer amazingly tripled German arms output by mid-1944. To fill labour gaps left by millions of dead soldiers, Hitler abandoned earlier bans and put women aged 17–45 into war factories. Simultaneously, the regime enslaved over seven million forced foreign labourers from Poland, the Soviet Union, and Western Europe inside German mines, farms, and plants under brutal SS starvation regimes.</p>\n<p>Between 1943 and 1945, Allied area bombing turned German cities into blazing ruins. In July 1943, firestorms swept Hamburg, killing around 40,000 and leaving one million homeless. In February 1945, waves of Allied bombers devastated historic Dresden, killing around 25,000 residents and refugees. Over half a million civilians died in raids, forcing exhausted families into dark basements without water, heat, or electricity.</p>\n<p>By April 1945, Nazi authority collapsed completely. Fanatical SS squads hanged deserters while untrained old men and Hitler Youth boys were thrown into the doomed <em>Volkssturm</em>. Trapped inside his bunker as Soviet armies stormed Berlin, Hitler killed himself on 30 April 1945. Eight days later, unconditional surrender sealed final defeat, leaving Germany shattered and forced to face the full horrors of its crimes.</p>",
+            "verdict": "Full top-band Cambridge Paper 4 (a) account benchmark (Zero SPaG marks)."
+          }
+        },
+        "pdfUrl": "/pdfs/mocks/cie_germany/cie_germany_mock_3_paper.pdf",
+        "mockUrl": "/pdfs/mocks/cie_germany/cie_germany_mock_3_paper.pdf",
+        "examiner_tip": "Cambridge 0470 Paper 4 (a) [15m • 20 mins]: Write a tightly focused, logically sequenced AO1 narrative account of Impact of the Second World War (1939–1945) with rich, accurate dates, names, and developments. Zero SPaG marks."
+      },
       {
         "id": "cie_germany_lesson_12_mock_practice",
         "mockId": "cie_germany_mock_3",

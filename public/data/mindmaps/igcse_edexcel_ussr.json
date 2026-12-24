@@ -376,6 +376,16 @@
                     "gloss": "Women and youths ran Ural factories under harsh rationing, outbuilding Germany in tanks and planes. (Post-war reconstruction and control to Stalin’s death)"
                   }
                 ]
+              },
+              {
+                "id": "igcse_edexcel_ussr_add_order_no_227",
+                "tier": 3,
+                "label": "Order No. 227",
+                "dateChip": "Jul 1942",
+                "lessonIndex": 10,
+                "stageIndex": 0,
+                "searchTerm": "Order No. 227",
+                "gloss": "Stalin’s “Not one step back!” decree halting retreats before Stalingrad."
               }
             ]
           }

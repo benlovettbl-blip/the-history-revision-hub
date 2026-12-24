@@ -105,20 +105,12 @@
         "stage": 3,
         "passage": [
           {
-            "hint": "Pasteur inspires Lister",
-            "bullet": "Glasgow surgeon Joseph Lister read Pasteur’s 1861 Germ Theory → realised invisible microbes rotted amputation wounds like spoiling beer"
+            "hint": "Black Period of Surgery",
+            "bullet": "Asleep patients let surgeons cut deeper with unwashed hands and dirty tools → pushed death rates near fifty per cent"
           },
           {
-            "hint": "Sewage carbolic clue",
-            "bullet": "Towns sprayed carbolic acid onto foul sewage → prompted Lister to test it against wound gangrene"
-          },
-          {
-            "hint": "Jamie Greenlees recovery",
-            "bullet": "Lister dressed eleven-year-old Jamie Greenlees’s compound fracture with carbolic lint in August 1865 → boy walked out healed six weeks later"
-          },
-          {
-            "hint": "Sharp mortality drop",
-            "bullet": "Hand-washing, clean catgut ties, and carbolic mist in The Lancet → cut ward deaths from 46% to 15%"
+            "hint": "Blood-caked frock coats",
+            "bullet": "Surgeons rejected invisible microbes and kept dirty coats as experience badges → introduced fatal gangrene and sepsis"
           }
         ],
         "context": [
@@ -146,28 +138,20 @@
           }
         ],
         "watch_out": "Lister did not invent carbolic acid or discover germs—his breakthrough was connecting Pasteur’s Germ Theory to sewage disinfectants to stop surgical gangrene.",
-        "prose_hash": "a4ffffff43",
-        "prose_fp": "af5e7a96",
+        "prose_hash": "ee5a931707",
+        "prose_fp": "8a432b08",
         "question_hash": "7819a80dc5"
       },
       {
         "stage": 4,
         "passage": [
           {
-            "hint": "Painful working conditions",
-            "bullet": "Carbolic acid smelled foul, cracked surgeons’ hands, stung eyes, and made steel knives slippery → sparked immediate practical complaints"
+            "hint": "Miasma and weak lenses",
+            "bullet": "Physicians blamed foul smells rather than unseen germs → weak microscopes obscured tiny bacteria"
           },
           {
-            "hint": "Disrupted theatre routines",
-            "bullet": "Nurses hated soaking heavy piles of bandages while proud senior surgeons resented slower operations → resisted adopting Lister’s routine"
-          },
-          {
-            "hint": "Changing spray tools",
-            "bullet": "Quiet Lister repeatedly adjusted his carbolic spray equipment → rivals attacked his methods as unreliable and inconsistent"
-          },
-          {
-            "hint": "Rejecting invisible germs",
-            "bullet": "Top doctors including Simpson rejected invisible germs → resistance broke only after Koch’s 1878 sepsis proof"
+            "hint": "Laissez-faire attitudes",
+            "bullet": "Taxpayers refused funds for sewers or hospitals → conservative senior surgeons dismissed challengers using statistics"
           }
         ],
         "context": [
@@ -195,28 +179,20 @@
           }
         ],
         "watch_out": "Surgeons did not oppose Lister purely from ignorance—carbolic acid burned skin, slowed urgent work, and lacked wound-germ proof until 1878.",
-        "prose_hash": "88c9f58be0",
-        "prose_fp": "c6b780b2",
+        "prose_hash": "f99591532d",
+        "prose_fp": "b746cfeb",
         "question_hash": "4cc6765da4"
       },
       {
         "stage": 5,
         "passage": [
           {
-            "hint": "Blocking germs beforehand",
-            "bullet": "By the 1880s antiseptic chemical sprays evolved into aseptic surgery → kept every microbe out before surgeons made the first cut"
+            "hint": "Garrett Anderson breakthrough",
+            "bullet": "Earned Society of Apothecaries licence in 1865 → became Britain’s first qualified female doctor"
           },
           {
-            "hint": "Bergmann steam sterilisers",
-            "bullet": "German surgeon Ernst von Bergmann introduced steam sterilisers in 1886 → boiled metal instruments and dressings completely germ-free"
-          },
-          {
-            "hint": "Halsted rubber gloves",
-            "bullet": "American surgeon William Halsted ordered thin rubber gloves for nurse Caroline Hampton’s carbolic-burned hands in 1889 → established global glove hygiene"
-          },
-          {
-            "hint": "White-tiled modern theatres",
-            "bullet": "Spotless white-tiled rooms, boiled gowns, caps, gauze masks, and 1901 blood groups → allowed safe appendix and heart operations"
+            "hint": "Edinburgh Seven lobby",
+            "bullet": "Sophia Jex-Blake fought hostile universities → won Parliament’s 1876 Medical Act permitting women to qualify"
           }
         ],
         "context": [
@@ -244,8 +220,8 @@
           }
         ],
         "watch_out": "Do not confuse antiseptic with aseptic surgery—antiseptic kills germs already present with chemicals like carbolic acid, whereas aseptic prevents germs from entering at all.",
-        "prose_hash": "04e96ac5ac",
-        "prose_fp": "12bc51bd",
+        "prose_hash": "040de67e66",
+        "prose_fp": "ba0831d0",
         "question_hash": "6c7cdcf531"
       }
     ],
@@ -491,8 +467,8 @@
           }
         ],
         "watch_out": "The lesson title names Mary Seacole, yet Stage 5 focuses on Nightingale’s 1860 St Thomas’ school—keep answers grounded there.",
-        "prose_hash": "22d93bdee0",
-        "prose_fp": "c51d5d15",
+        "prose_hash": "63fa88edca",
+        "prose_fp": "839583e5",
         "question_hash": "5c08916d4c"
       }
     ],
@@ -995,20 +971,12 @@
         "stage": 1,
         "passage": [
           {
-            "hint": "Awake agony ordeal",
-            "bullet": "Patients felt every scalpel cut while strong helpers pinned them down before 1846 → forced surgeons to race the clock"
+            "hint": "Speed and ether limits",
+            "bullet": "Conscious surgery brought agony and shock → 1846 ether caused vomiting and risked explosions near gas lamps"
           },
           {
-            "hint": "Liston amputation speed",
-            "bullet": "London surgeon Robert Liston sawed off legs in under thirty seconds → limited operations strictly to quick surface cuts and amputations"
-          },
-          {
-            "hint": "Fatal surgical shock",
-            "bullet": "Agonising pain and heavy bleeding triggered lethal shock on wooden tables → killed patients before wounds could even be dressed"
-          },
-          {
-            "hint": "Flawed ether debut",
-            "bullet": "Liston ran Britain’s first major ether operation in December 1846 → worked, yet burned throats, caused vomiting, and risked gas-lamp explosions"
+            "hint": "Simpson’s chloroform",
+            "bullet": "1847 discovery spread after John Snow’s inhaler and Queen Victoria’s approval → deeper dirty cuts fuelled infection"
           }
         ],
         "context": [
@@ -1036,8 +1004,8 @@
           }
         ],
         "watch_out": "Rapid amputation speed before 1846 was a desperate effort to reduce agony and shock—not proof that Victorian surgeons possessed delicate, accurate technique.",
-        "prose_hash": "78b73ab685",
-        "prose_fp": "163fa077",
+        "prose_hash": "b0d4f76407",
+        "prose_fp": "598e285d",
         "question_hash": "483862eac9"
       },
       {
@@ -1093,20 +1061,12 @@
         "stage": 3,
         "passage": [
           {
-            "hint": "Black Period paradox",
-            "bullet": "Conquering pain inaugurated the Black Period of Surgery between 1847 and 1865 → unconscious patients enabled longer, deeper internal operations"
+            "hint": "Unwashed deep operations",
+            "bullet": "Pain relief encouraged longer cuts inside bodies without hand-washing → blood-caked coats carried invisible microbes deep inside wounds"
           },
           {
-            "hint": "Prolonged germ exposure",
-            "bullet": "Unwashed surgical tools opened delicate organs to dirty ward air for longer periods → increased deep contamination during operations"
-          },
-          {
-            "hint": "Blood-caked pride coats",
-            "bullet": "Rejecting Germ Theory, senior surgeons wore stiff blood-caked coats as badges of skill → worked bare-handed with dirty knives and rags"
-          },
-          {
-            "hint": "Soaring gangrene deaths",
-            "bullet": "Hospital gangrene and blood poisoning surged through surgical wards → killed up to half of all operated patients"
+            "hint": "Fifty per cent deaths",
+            "bullet": "Gangrene and blood poisoning soared across wards → showed pain relief alone could not make surgery safe"
           }
         ],
         "context": [
@@ -1134,8 +1094,8 @@
           }
         ],
         "watch_out": "The Black Period stemmed from pain relief enabling longer, dirtier operations—not from chloroform poisoning patients on every table.",
-        "prose_hash": "6b7559ee6a",
-        "prose_fp": "a722ef13",
+        "prose_hash": "c102417ad1",
+        "prose_fp": "70e750f8",
         "question_hash": "5b782aef06"
       },
       {
@@ -1183,8 +1143,8 @@
           }
         ],
         "watch_out": "Lister’s carbolic spray tackled infection, not bleeding or pain—safe modern surgery only emerged when chloroform, antiseptics, and blood-loss control worked alongside each other.",
-        "prose_hash": "6db51443c7",
-        "prose_fp": "75bdd7df",
+        "prose_hash": "ad5bf1f476",
+        "prose_fp": "ae97bab3",
         "question_hash": "6512133b1f"
       },
       {
@@ -1242,20 +1202,12 @@
         "stage": 1,
         "passage": [
           {
-            "hint": "Old decay myths",
-            "bullet": "In 1860 most British doctors blamed sickness on miasma or spontaneous generation → wrongly thought rotting food magically created germs"
+            "hint": "Weakened germ vaccines",
+            "bullet": "Charles Chamberland’s chicken cholera clue inspired Pasteur’s anthrax and rabies vaccines → saved nine-year-old Joseph Meister"
           },
           {
-            "hint": "French brewing crisis",
-            "bullet": "Brewers asked chemist Louis Pasteur why wine and beer vats soured → stronger microscopes revealed living microorganisms multiplying inside spoiled liquid"
-          },
-          {
-            "hint": "Curved swan-neck flasks",
-            "bullet": "Curved flasks let air in while trapping dust → Pasteur’s 1861 boiled broth stayed clear when sealed"
-          },
-          {
-            "hint": "Snapped neck verdict",
-            "bullet": "Snapping a flask neck let airborne germs spoil broth → Pasteur published Germ Theory in 1861"
+            "hint": "Almroth Wright typhoid",
+            "bullet": "British army scientist developed 1896 typhoid vaccine → protected thousands of soldiers fighting abroad"
           }
         ],
         "context": [
@@ -1283,28 +1235,20 @@
           }
         ],
         "watch_out": "Pasteur did not discover specific human diseases like TB or cholera in 1861—his swan-neck flasks proved living airborne microbes caused fermentation and decay.",
-        "prose_hash": "965750dd28",
-        "prose_fp": "9e954342",
+        "prose_hash": "e3c612e393",
+        "prose_fp": "396474c0",
         "question_hash": "d3e85d7a04"
       },
       {
         "stage": 2,
         "passage": [
           {
-            "hint": "National rivalry funding",
-            "bullet": "Rivalry with France after 1870–71 and state grants spurred Koch → funded top German germ labs"
+            "hint": "Röntgen X-rays 1895",
+            "bullet": "Photographed bones inside living flesh without cutting skin → located bullets and fractures before surgery"
           },
           {
-            "hint": "Solid agar cultures",
-            "bullet": "Koch grew pure bacteria on potato slices and solid agar jelly inside Petri dishes → isolated single species from mixed fluids"
-          },
-          {
-            "hint": "Dyes and photography",
-            "bullet": "Industrial chemical dyes stained invisible bacteria purple or blue for microscope photos → delivered objective visual proof of distinct shapes"
-          },
-          {
-            "hint": "Four killer pathogens",
-            "bullet": "Koch found anthrax, sepsis, TB, and cholera from 1876–83 → sparked global typhoid and diphtheria finds"
+            "hint": "Landsteiner ABO groups",
+            "bullet": "1901 discovery of A, B, AB, and O blood groups → unlocked safe matched transfusions inside theatres"
           }
         ],
         "context": [
@@ -1332,8 +1276,8 @@
           }
         ],
         "watch_out": "Remember Koch’s innovation was method as much as discovery—solid agar jelly, chemical dyes, and micro-photography empowered scientists worldwide to hunt new pathogens.",
-        "prose_hash": "28954739f7",
-        "prose_fp": "09fb5f96",
+        "prose_hash": "2fa01446be",
+        "prose_fp": "3223f123",
         "question_hash": "300f1d2817"
       },
       {
@@ -2171,8 +2115,8 @@
           }
         ],
         "watch_out": "X-rays were not invented during World War One—Wilhelm Röntgen discovered them in 1895, and the RAMC adapted them onto mobile trucks for battlefield speed.",
-        "prose_hash": "7c3902dacc",
-        "prose_fp": "32a62fca",
+        "prose_hash": "976e3e5ed6",
+        "prose_fp": "ae713ca5",
         "question_hash": "0c663721e3"
       },
       {
@@ -2714,8 +2658,8 @@
           }
         ],
         "watch_out": "Penicillin’s wartime success belonged to a chain of scientists and factories—not Fleming alone—and Fleming himself warned early against antibiotic resistance.",
-        "prose_hash": "a6f02173a7",
-        "prose_fp": "08962047",
+        "prose_hash": "a804354b7f",
+        "prose_fp": "b2e3384f",
         "question_hash": "4503c5a571"
       }
     ],
@@ -2724,20 +2668,12 @@
         "stage": 1,
         "passage": [
           {
-            "hint": "Targeted dye inspiration",
-            "bullet": "Following Koch’s germ-staining work, German scientist Paul Ehrlich hunted magic bullets → sought man-made drugs targeting one germ without harming flesh"
+            "hint": "McIndoe Guinea Pig Club",
+            "bullet": "Saline baths and skin grafts healed burned RAF pilots at East Grinstead → rebuilt surgical and emotional confidence"
           },
           {
-            "hint": "Hundreds of arsenic trials",
-            "bullet": "Partnering with Japanese scientist Sahachiro Hata, Ehrlich tested hundreds of arsenic mixtures → faced repeated dead ends seeking safe doses"
-          },
-          {
-            "hint": "Hata confirms number 606",
-            "bullet": "Re-checking their 606th compound in 1909, Hata proved it worked reliably → overturned an earlier flawed negative test"
-          },
-          {
-            "hint": "First chemical cure",
-            "bullet": "Sold worldwide as Salvarsan 606, it safely killed syphilis germs inside blood → became medicine’s first synthetic chemical cure"
+            "hint": "Freeze-dried plasma",
+            "bullet": "National Blood Transfusion Service stored plasma needing zero refrigeration → rescued shocked casualties across Normandy and deserts"
           }
         ],
         "context": [
@@ -2765,8 +2701,8 @@
           }
         ],
         "watch_out": "Salvarsan 606 was a synthetic arsenic chemical compound, not an antibiotic grown from living mould like penicillin.",
-        "prose_hash": "dfd1cfb4a8",
-        "prose_fp": "c8821850",
+        "prose_hash": "a2b8a149df",
+        "prose_fp": "a4173f69",
         "question_hash": "e905f76402"
       },
       {
@@ -2814,28 +2750,20 @@
           }
         ],
         "watch_out": "Prontosil was not a natural fungus-based antibiotic—it was the second synthetic magic bullet derived from chemical dyes before penicillin took over.",
-        "prose_hash": "64f0462254",
-        "prose_fp": "c0bc5e54",
+        "prose_hash": "40408ee085",
+        "prose_fp": "2d06c101",
         "question_hash": "c80dcae024"
       },
       {
         "stage": 3,
         "passage": [
           {
-            "hint": "Pre-1948 unequal access",
-            "bullet": "1911 Insurance covered paying male workers only → left wives, children, and elders facing big GP bills"
+            "hint": "1918–19 health acts",
+            "bullet": "Maternity Act trained midwives and Health Visitors → 1919 Ministry of Health coordinated hospitals and prevention"
           },
           {
-            "hint": "Debt-ridden local hospitals",
-            "bullet": "Many voluntary town hospitals struggled under crushing debts → relied on shaky charity donations rather than stable national funding"
-          },
-          {
-            "hint": "Wartime EMS integration",
-            "bullet": "Second World War Emergency Medical Service united charity and council hospitals to treat war casualties free → proved coordinated care worked"
-          },
-          {
-            "hint": "Beveridge fuels demand",
-            "bullet": "Child evacuation exposed deep poverty while the 1942 Beveridge Report fired public demand → built unstoppable backing for tax-funded universal care"
+            "hint": "Addison Act housing",
+            "bullet": "Council homes and 1930s slum clearance improved cities → uneven 1911 insurance still left families facing bills"
           }
         ],
         "context": [
@@ -2863,8 +2791,8 @@
           }
         ],
         "watch_out": "Scientific breakthroughs before 1948 did not mean fair healthcare—poverty and steep GP fees still denied modern medicines to uninsured women and children.",
-        "prose_hash": "1c15668672",
-        "prose_fp": "64b7bc13",
+        "prose_hash": "4a074e9d30",
+        "prose_fp": "0ca109d8",
         "question_hash": "896360fa12"
       },
       {
@@ -2912,8 +2840,8 @@
           }
         ],
         "watch_out": "Doctors did not simply accept the NHS out of enthusiasm in 1946—Bevan secured their agreement through tough financial compromises including private pay beds.",
-        "prose_hash": "0ac4109ac2",
-        "prose_fp": "29d77c1e",
+        "prose_hash": "4b7e8bdd70",
+        "prose_fp": "48bf255c",
         "question_hash": "638e277b28"
       },
       {
@@ -2961,8 +2889,8 @@
           }
         ],
         "watch_out": "The 1948 transformation did not come from hospital medicine alone—clean water, free milk, antibiotics, and diphtheria immunisation worked together to slash childhood deaths.",
-        "prose_hash": "fd8d57a9cf",
-        "prose_fp": "387f7c30",
+        "prose_hash": "1f9043c9e6",
+        "prose_fp": "e476c109",
         "question_hash": "9ae7b0e382"
       }
     ]

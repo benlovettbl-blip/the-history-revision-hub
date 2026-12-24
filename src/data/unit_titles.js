@@ -489,7 +489,7 @@ export const UNIT_TITLE_REGISTRY = {
     board: 'Edexcel IGCSE',
   },
   igcse_edexcel_usa: {
-    paperPrefix: 'Paper 2 · Opt A4',
+    paperPrefix: 'Paper 2 · Opt A3',
     title: 'The USA (1918–1941)',
     shortTitle: 'The USA (1918–1941)',
     stage: 'edexcel-igcse',

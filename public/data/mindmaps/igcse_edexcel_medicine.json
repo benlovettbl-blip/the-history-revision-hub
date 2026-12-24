@@ -84,6 +84,16 @@
                     "gloss": "Pressure to reform hospital care grew after Britain entered the Crimean War in 1854 and press reports exposed filthy army wards at Scutari. (Florence Nightingale, Edwin Chadwick, 1848 Public Health Act, and John Snow)"
                   }
                 ]
+              },
+              {
+                "id": "igcse_edexcel_medicine_add_mary_seacole",
+                "tier": 3,
+                "label": "Mary Seacole",
+                "dateChip": "1854–1856",
+                "lessonIndex": 1,
+                "stageIndex": 4,
+                "searchTerm": "Mary Seacole",
+                "gloss": "Jamaican-Scottish nurse who funded her own British Hotel near Balaclava caring for Crimean soldiers."
               }
             ]
           }
@@ -376,6 +386,16 @@
                     "gloss": "Because Salvarsan 606 could not cure everyday blood poisoning, German doctor Gerhard Domagk tested hundreds of bright leather dyes at Bayer labs. (Immunisation campaigns and founding of the NHS (1948))"
                   }
                 ]
+              },
+              {
+                "id": "igcse_edexcel_medicine_add_archibald_mcindoe",
+                "tier": 3,
+                "label": "Archibald McIndoe",
+                "dateChip": "1939–1945",
+                "lessonIndex": 11,
+                "stageIndex": 0,
+                "searchTerm": "Archibald McIndoe",
+                "gloss": "Treated burned RAF pilots at East Grinstead with saline baths, skin grafts, and the Guinea Pig Club."
               }
             ]
           }

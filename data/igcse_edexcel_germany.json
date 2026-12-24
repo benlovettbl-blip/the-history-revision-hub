@@ -480,7 +480,7 @@
           "heading": "Nov 1918: The Kiel Mutiny & German Revolution",
           "question": "How did the Kiel Mutiny trigger the abdication of Kaiser Wilhelm II?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p><span class=\"para-ref\">[2.1]</span> Late in October 1918, naval commanders ordered a desperate final battle against the Royal Navy. Sailors refused to sail into pointless death. The <strong>Kiel Mutiny</strong> sparked strikes and armed workers’ and soldiers’ councils across ports and industrial cities from Hamburg to Munich. Ordinary citizens demanded peace, food, and the end of imperial rule.</p>\n<p><span class=\"para-ref\">[2.2]</span> Facing nationwide revolt and pressure from his own generals, <strong>Kaiser Wilhelm II</strong> accepted forced <strong>abdication</strong> on 9 November 1918 and fled to the Netherlands. That same afternoon, Social Democrats proclaimed a German republic from the Reichstag balcony in Berlin.</p>",
+          "text": "<p>[2.1] Late in October 1918, naval commanders ordered a desperate final battle against the Royal Navy. Sailors refused to sail into pointless death. The <strong>Kiel Mutiny</strong> sparked strikes and armed workers’ and soldiers’ councils across ports and industrial cities from Hamburg to Munich, demanding peace and food.</p><p>[2.2] Facing nationwide revolt and pressure from his own generals, Kaiser Wilhelm II abdicated on 9 November 1918 and fled to the Netherlands. That same afternoon, Social Democrat leader <strong>Philipp Scheidemann</strong> proclaimed a German republic from the Reichstag balcony before cheering Berlin crowds.</p>",
           "image": "/images/aqa_germany/l02_b2_kiel_mutiny_1918.jpg",
           "image_alt": "Mutinous German sailors holding signs supporting a socialist republic at Kiel in November 1918",
           "caption": "German sailors during the Kiel Mutiny of November 1918 displaying a banner supporting the socialist republic (Public Domain).",
@@ -490,7 +490,7 @@
           "desc": "Sailors’ revolt spread across Germany, forcing Kaiser Wilhelm II to abdicate on 9 November 1918.",
           "connective": "The new government faced an immediate, painful duty.",
           "prose_hash": "2c628011f3",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Late in October 1918, naval commanders ordered a desperate final battle against the Royal Navy. Sailors refused to sail into pointless death. The <strong>Kiel Mutiny</strong> sparked strikes and armed workers’ and soldiers’ councils across ports and industrial cities from Hamburg to Munich. Ordinary citizens demanded peace, food, and the end of imperial rule.</p>\n<p><span class=\"para-ref\">[2.2]</span> Facing nationwide revolt and pressure from his own generals, <strong>Kaiser Wilhelm II</strong> accepted forced <strong>abdication</strong> on 9 November 1918 and fled to the Netherlands. That same afternoon, Social Democrats proclaimed a German republic from the Reichstag balcony in Berlin.</p>"
+          "content": "<p>[2.1] Late in October 1918, naval commanders ordered a desperate final battle against the Royal Navy. Sailors refused to sail into pointless death. The <strong>Kiel Mutiny</strong> sparked strikes and armed workers’ and soldiers’ councils across ports and industrial cities from Hamburg to Munich, demanding peace and food.</p><p>[2.2] Facing nationwide revolt and pressure from his own generals, Kaiser Wilhelm II abdicated on 9 November 1918 and fled to the Netherlands. That same afternoon, Social Democrat leader <strong>Philipp Scheidemann</strong> proclaimed a German republic from the Reichstag balcony before cheering Berlin crowds.</p>"
         },
         {
           "id": "igcse_edexcel_germany_l1_b3",
@@ -603,7 +603,7 @@
           "para_ref": "[2.1–2.2]",
           "step": 2,
           "heading": "How did the Kiel Mutiny trigger the abdication of Kaiser Wilhelm II?",
-          "prose_hash": "2c628011f3"
+          "prose_hash": "68b9a923d1"
         },
         {
           "stage_num": 3,
@@ -665,7 +665,7 @@
             "desc": "Late in October 1918, naval commanders ordered a desperate final battle against the Royal Navy.",
             "connective": "The new government faced an immediate, painful duty.",
             "step": 2,
-            "prose_hash": "2c628011f3"
+            "prose_hash": "68b9a923d1"
           },
           {
             "stage": 3,
@@ -4514,7 +4514,7 @@
           "heading": "8–9 Nov 1923: The November 1923 Munich Putsch",
           "question": "Why did the Munich Putsch fail so quickly in November 1923?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Believing Stresemann’s ending of passive resistance betrayed Germany, Hitler burst into a Munich beer hall on 8 November 1923. Backed by war hero General Ludendorff and the SA, he forced Bavarian leaders to support his <strong>Munich Putsch</strong> and announced a national revolution. His plan depended on local troops joining him.</p>\n<p><span class=\"para-ref\">[3.2]</span> Overnight, Bavarian officials withdrew support and alerted armed police. Next morning, 2,000 Nazis marched into central Munich, only to be met by gunfire near the Feldherrnhalle. Sixteen Nazis and four police died. Hitler fled with a dislocated shoulder and was arrested days later.</p>",
+          "text": "<p>[3.1] Believing Stresemann’s ending of passive resistance betrayed Germany, Hitler burst into a Munich beer hall on 8 November 1923. Backed by General Ludendorff and the SA, he forced Bavarian leaders <strong>Gustav von Kahr</strong> and <strong>Otto von Lossow</strong> to back his <strong>Munich Putsch</strong> and declared national revolution.</p><p>[3.2] Overnight, Kahr and Lossow withdrew support and alerted armed police. Next morning, 2,000 Nazis marched into central Munich, meeting gunfire near the Feldherrnhalle. Sixteen Nazis and four police died. Hitler fled with a dislocated shoulder and was arrested days later.</p>",
           "image": "/images/weimar_nazi_germany/kt2/wng_l2_2_b0_munich_putsch_barricade_1923.jpg",
           "image_alt": "Armed putschists manning a barbed-wire street barricade in Munich during the Beer Hall Putsch",
           "caption": "Armed putschists behind a barbed-wire street barricade in Munich, November 1923 (Public Domain).",
@@ -4524,7 +4524,7 @@
           "desc": "Police opened fire on 9 November 1923, crushing the putsch after Bavarian leaders betrayed Hitler.",
           "connective": "Yet Hitler turned his courtroom trial into a massive propaganda win.",
           "prose_hash": "19b38167da",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Believing Stresemann’s ending of passive resistance betrayed Germany, Hitler burst into a Munich beer hall on 8 November 1923. Backed by war hero General Ludendorff and the SA, he forced Bavarian leaders to support his <strong>Munich Putsch</strong> and announced a national revolution. His plan depended on local troops joining him.</p>\n<p><span class=\"para-ref\">[3.2]</span> Overnight, Bavarian officials withdrew support and alerted armed police. Next morning, 2,000 Nazis marched into central Munich, only to be met by gunfire near the Feldherrnhalle. Sixteen Nazis and four police died. Hitler fled with a dislocated shoulder and was arrested days later.</p>"
+          "content": "<p>[3.1] Believing Stresemann’s ending of passive resistance betrayed Germany, Hitler burst into a Munich beer hall on 8 November 1923. Backed by General Ludendorff and the SA, he forced Bavarian leaders <strong>Gustav von Kahr</strong> and <strong>Otto von Lossow</strong> to back his <strong>Munich Putsch</strong> and declared national revolution.</p><p>[3.2] Overnight, Kahr and Lossow withdrew support and alerted armed police. Next morning, 2,000 Nazis marched into central Munich, meeting gunfire near the Feldherrnhalle. Sixteen Nazis and four police died. Hitler fled with a dislocated shoulder and was arrested days later.</p>"
         },
         {
           "id": "igcse_edexcel_germany_l4_b4",
@@ -4628,7 +4628,7 @@
           "para_ref": "[3.1–3.2]",
           "step": 3,
           "heading": "Why did the Munich Putsch fail so quickly in November 1923?",
-          "prose_hash": "19b38167da"
+          "prose_hash": "49c30509a1"
         },
         {
           "stage_num": 4,
@@ -4691,7 +4691,7 @@
             "desc": "Believing Stresemann’s ending of passive resistance betrayed Germany, Hitler burst into a Munich beer hall on 8 November 1923.",
             "connective": "Yet Hitler turned his courtroom trial into a massive propaganda win.",
             "step": 3,
-            "prose_hash": "19b38167da"
+            "prose_hash": "49c30509a1"
           },
           {
             "stage": 4,
@@ -7176,7 +7176,7 @@
           "heading": "23 Mar 1933: The Enabling Act Kills Democracy",
           "question": "Why did the Enabling Act end democracy in March 1933?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p><span class=\"para-ref\">[2.1]</span> On 23 March 1933, deputies gathered inside Berlin’s Kroll Opera House to vote on the <strong>Enabling Act</strong>, which let Hitler pass laws without the Reichstag or President for four years. Changing the constitution required a two-thirds majority. SA men lined the aisles chanting threats outside and inside the hall.</p>\n<p><span class=\"para-ref\">[2.2]</span> Communists were banned, Catholic Centre deputies backed Hitler after vague church promises, and only 94 brave Social Democrats led by Otto Wels voted against. The Enabling Act passed by 444 votes to 94. Parliament had effectively voted itself out of existence.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> On 23 March 1933, deputies gathered inside Berlin’s Kroll Opera House to vote on the <strong>Enabling Act</strong>, letting Hitler pass laws without Parliament or President for four years. Changing the constitution required a two-thirds majority. SA men lined the aisles chanting threats outside and inside the hall.</p>\n<p><span class=\"para-ref\">[2.2]</span> Communists were banned, Catholic Centre deputies backed Hitler after vague church promises, and only 94 brave Social Democrats led by Otto Wels voted against. The Enabling Act passed by 444 votes to 94. Parliament had effectively voted itself out of existence.</p>",
           "image": "/images/aqa_germany/l08_b2_kroll_opera_enabling_act_1933.jpg",
           "image_alt": "Reichstag deputies inside the Kroll Opera House voting on the Enabling Act on 23 March 1933",
           "caption": "Deputies voting on the Enabling Act inside the Kroll Opera House beneath a giant swastika, 23 March 1933 (Public Domain).",
@@ -7186,7 +7186,7 @@
           "desc": "Passed under SA intimidation, the Enabling Act gave Hitler legal power to make laws without parliament.",
           "connective": "Hitler immediately used that law to crush every rival institution.",
           "prose_hash": "d283cc9f6b",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> On 23 March 1933, deputies gathered inside Berlin’s Kroll Opera House to vote on the <strong>Enabling Act</strong>, which let Hitler pass laws without the Reichstag or President for four years. Changing the constitution required a two-thirds majority. SA men lined the aisles chanting threats outside and inside the hall.</p>\n<p><span class=\"para-ref\">[2.2]</span> Communists were banned, Catholic Centre deputies backed Hitler after vague church promises, and only 94 brave Social Democrats led by Otto Wels voted against. The Enabling Act passed by 444 votes to 94. Parliament had effectively voted itself out of existence.</p>"
+          "content": "<p><span class=\"para-ref\">[2.1]</span> On 23 March 1933, deputies gathered inside Berlin’s Kroll Opera House to vote on the <strong>Enabling Act</strong>, letting Hitler pass laws without Parliament or President for four years. Changing the constitution required a two-thirds majority. SA men lined the aisles chanting threats outside and inside the hall.</p>\n<p><span class=\"para-ref\">[2.2]</span> Communists were banned, Catholic Centre deputies backed Hitler after vague church promises, and only 94 brave Social Democrats led by Otto Wels voted against. The Enabling Act passed by 444 votes to 94. Parliament had effectively voted itself out of existence.</p>"
         },
         {
           "id": "igcse_edexcel_germany_l6_b3",
@@ -7299,7 +7299,7 @@
           "para_ref": "[2.1–2.2]",
           "step": 2,
           "heading": "Why did the Enabling Act end democracy in March 1933?",
-          "prose_hash": "ce7a83e431"
+          "prose_hash": "6e11aff617"
         },
         {
           "stage_num": 3,
@@ -7361,7 +7361,7 @@
             "desc": "On 23 March 1933, deputies gathered inside Berlin’s Kroll Opera House to vote on the Enabling Act, which let Hitler pass laws without the Reichstag or President for four years.",
             "connective": "Hitler immediately used that law to crush every rival institution.",
             "step": 2,
-            "prose_hash": "ce7a83e431"
+            "prose_hash": "6e11aff617"
           },
           {
             "stage": 3,
@@ -9838,7 +9838,7 @@
           "heading": "1933–1939: Goebbels, Rallies, Radio, Press & Book Burnings",
           "question": "How did Goebbels’s Ministry control everything Germans read, heard, and saw?",
           "para_ref": "[1.1–1.2]",
-          "text": "<p><span class=\"para-ref\">[1.1]</span> In March 1933, Hitler appointed <strong>Joseph Goebbels</strong> to lead the <strong>Ministry of Enlightenment and Propaganda</strong>. Strict censorship swept Germany’s <strong>press</strong>: opposition newspapers shut down, and editors received daily instructions on approved headlines. On 10 May 1933, Nazi students staged dramatic <strong>book burnings</strong>, destroying works by Jewish, socialist, and anti-war authors.</p>\n<p><span class=\"para-ref\">[1.2]</span> To win hearts positively, Goebbels staged vast Nuremberg <strong>rallies</strong> lit by Albert Speer’s towering searchlights. Millions of households bought cheap <strong>radio</strong> sets (Volksempfänger) built to block foreign stations, piping Hitler’s speeches into around 70 per cent of homes by 1939. Secret diarists like Victor Klemperer recorded how daily propaganda poisoned neighbourly life.</p>",
+          "text": "<p>[1.1] In March 1933, Hitler appointed Joseph Goebbels to lead the <strong>Ministry of Enlightenment and Propaganda</strong>. Strict censorship swept the press alongside Goebbels’s <strong>Reich Chamber of Culture</strong> controlling art, music, and books. On 10 May 1933, Nazi students staged dramatic book burnings destroying Jewish, socialist, and anti-war works.</p><p>[1.2] Positive propaganda thrived through Speer-lit Nuremberg rallies, filmmaker <strong>Leni Riefenstahl</strong>’s <em>Triumph of the Will</em>, and cheap state radios reaching 70 per cent of homes by 1939. Secret diarists like Victor Klemperer recorded how daily propaganda steadily poisoned neighbourly life.</p>",
           "image": "/images/aqa_germany/cinema/l12_berlin_book_burning_1933.jpg",
           "image_alt": "Nazi students and crowds burning banned books on Berlin Opernplatz on 10 May 1933",
           "caption": "Nazi book burning on Berlin’s Opernplatz, 10 May 1933, destroying thousands of banned volumes (Public Domain).",
@@ -9848,7 +9848,7 @@
           "desc": "Goebbels controlled newspapers, banned books, staged huge rallies, and filled homes with cheap state radios.",
           "connective": "At the same time, propaganda fuelled escalating attacks on Jewish citizens.",
           "prose_hash": "370ab057b9",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> In March 1933, Hitler appointed <strong>Joseph Goebbels</strong> to lead the <strong>Ministry of Enlightenment and Propaganda</strong>. Strict censorship swept Germany’s <strong>press</strong>: opposition newspapers shut down, and editors received daily instructions on approved headlines. On 10 May 1933, Nazi students staged dramatic <strong>book burnings</strong>, destroying works by Jewish, socialist, and anti-war authors.</p>\n<p><span class=\"para-ref\">[1.2]</span> To win hearts positively, Goebbels staged vast Nuremberg <strong>rallies</strong> lit by Albert Speer’s towering searchlights. Millions of households bought cheap <strong>radio</strong> sets (Volksempfänger) built to block foreign stations, piping Hitler’s speeches into around 70 per cent of homes by 1939. Secret diarists like Victor Klemperer recorded how daily propaganda poisoned neighbourly life.</p>"
+          "content": "<p>[1.1] In March 1933, Hitler appointed Joseph Goebbels to lead the <strong>Ministry of Enlightenment and Propaganda</strong>. Strict censorship swept the press alongside Goebbels’s <strong>Reich Chamber of Culture</strong> controlling art, music, and books. On 10 May 1933, Nazi students staged dramatic book burnings destroying Jewish, socialist, and anti-war works.</p><p>[1.2] Positive propaganda thrived through Speer-lit Nuremberg rallies, filmmaker <strong>Leni Riefenstahl</strong>’s <em>Triumph of the Will</em>, and cheap state radios reaching 70 per cent of homes by 1939. Secret diarists like Victor Klemperer recorded how daily propaganda steadily poisoned neighbourly life.</p>"
         },
         {
           "id": "igcse_edexcel_germany_l8_b2",
@@ -9858,7 +9858,7 @@
           "heading": "1933–1935: The 1933 Boycott & 1935 Nuremberg Laws",
           "question": "How did Nazi antisemitism turn from street boycotts into racial laws by 1935?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p><span class=\"para-ref\">[2.1]</span> From early 1933, Nazi leaders launched an <strong>escalation</strong> of <strong>antisemitism</strong>. On 1 April 1933, SA pickets stood outside Jewish-owned shops during a nationwide <strong>1933 boycott</strong>, painting slogans across windows and intimidating shoppers. Soon laws banned Jewish civil servants, lawyers, doctors, and university teachers from working.</p>\n<p><span class=\"para-ref\">[2.2]</span> In September 1935, the <strong>1935 Nuremberg Laws</strong> stripped Jews of German citizenship, voting rights, and equal protection before the courts. Marriages and relationships between Jews and non-Jewish Germans were forbidden. Overnight, lifelong German citizens were legally turned into outcasts in their own homeland.</p>",
+          "text": "<p>[2.1] From early 1933, Nazi leaders launched an <strong>escalation of antisemitism</strong>. On 1 April 1933, SA pickets stood outside Jewish-owned shops during a nationwide boycott, intimidating shoppers. Subsequent laws barred Jewish civil servants, lawyers, doctors, and university teachers from earning a living across Germany.</p><p>[2.2] In September 1935, the <strong>Nuremberg Laws</strong> stripped Jews of citizenship, voting rights, and legal protection. Comprising the Reich Citizenship Law and the <strong>Law for the Protection of German Blood and Honour</strong>, they also forbade mixed marriages. Overnight, lifelong citizens became legally outcast inside their own homeland.</p>",
           "image": "/images/aqa_germany/l11_b2_sa_boycott_shop_1933.jpg",
           "image_alt": "SA stormtroopers pasting anti-Jewish boycott posters on a Berlin shop window on 1 April 1933",
           "caption": "SA stormtroopers enforcing the anti-Jewish boycott outside a Berlin storefront, 1 April 1933 (NARA / CC BY-SA 4.0).",
@@ -9868,7 +9868,7 @@
           "desc": "The escalation of antisemitism ran from the 1933 boycott to the 1935 Nuremberg Laws.",
           "connective": "Three years later, discrimination exploded into nationwide violence.",
           "prose_hash": "e42f6bb449",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> From early 1933, Nazi leaders launched an <strong>escalation</strong> of <strong>antisemitism</strong>. On 1 April 1933, SA pickets stood outside Jewish-owned shops during a nationwide <strong>1933 boycott</strong>, painting slogans across windows and intimidating shoppers. Soon laws banned Jewish civil servants, lawyers, doctors, and university teachers from working.</p>\n<p><span class=\"para-ref\">[2.2]</span> In September 1935, the <strong>1935 Nuremberg Laws</strong> stripped Jews of German citizenship, voting rights, and equal protection before the courts. Marriages and relationships between Jews and non-Jewish Germans were forbidden. Overnight, lifelong German citizens were legally turned into outcasts in their own homeland.</p>"
+          "content": "<p>[2.1] From early 1933, Nazi leaders launched an <strong>escalation of antisemitism</strong>. On 1 April 1933, SA pickets stood outside Jewish-owned shops during a nationwide boycott, intimidating shoppers. Subsequent laws barred Jewish civil servants, lawyers, doctors, and university teachers from earning a living across Germany.</p><p>[2.2] In September 1935, the <strong>Nuremberg Laws</strong> stripped Jews of citizenship, voting rights, and legal protection. Comprising the Reich Citizenship Law and the <strong>Law for the Protection of German Blood and Honour</strong>, they also forbade mixed marriages. Overnight, lifelong citizens became legally outcast inside their own homeland.</p>"
         },
         {
           "id": "igcse_edexcel_germany_l8_b3",
@@ -9970,7 +9970,7 @@
           "para_ref": "[1.1–1.2]",
           "step": 1,
           "heading": "How did Goebbels’s Ministry control everything Germans read, heard, and saw?",
-          "prose_hash": "5638fabf10"
+          "prose_hash": "23b55db1e7"
         },
         {
           "stage_num": 2,
@@ -9981,7 +9981,7 @@
           "para_ref": "[2.1–2.2]",
           "step": 2,
           "heading": "How did Nazi antisemitism turn from street boycotts into racial laws by 1935?",
-          "prose_hash": "0d91f225a8"
+          "prose_hash": "4cc7b62ede"
         },
         {
           "stage_num": 3,
@@ -10031,7 +10031,7 @@
             "desc": "In March 1933, Hitler appointed Joseph Goebbels to lead the Ministry of Enlightenment and Propaganda.",
             "connective": "At the same time, propaganda fuelled escalating attacks on Jewish citizens.",
             "step": 1,
-            "prose_hash": "5638fabf10"
+            "prose_hash": "23b55db1e7"
           },
           {
             "stage": 2,
@@ -10043,7 +10043,7 @@
             "desc": "From early 1933, Nazi leaders launched an escalation of antisemitism.",
             "connective": "Three years later, discrimination exploded into nationwide violence.",
             "step": 2,
-            "prose_hash": "0d91f225a8"
+            "prose_hash": "4cc7b62ede"
           },
           {
             "stage": 3,
@@ -10342,10 +10342,10 @@
             "Reichstag receivers",
             "Concordat radios",
             "Blitz broadcasts",
-            "Volksempfänger"
+            "Cheap state radios"
           ],
           "correct": 3,
-          "answer": "Volksempfänger",
+          "answer": "Cheap state radios",
           "explanation": "Known as People’s Receivers, they piped Hitler’s speeches into homes and blocked foreign stations."
         },
         {
@@ -12540,7 +12540,7 @@
           "heading": "1933–1939: Reducing Unemployment: RAD, Autobahns & Rearmament",
           "question": "How did public works and rearmament slash official unemployment by 1939?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p><span class=\"para-ref\">[2.1]</span> Across the Nazi economy, official unemployment tumbled from six million (1932) to under half a million by 1939. All men aged 18–25 served six months inside the <strong>RAD</strong> (National Labour Service), digging ditches and draining marshes for tiny pocket money. Huge public schemes built 3,500 km of sleek <strong>autobahns</strong>, hospitals, and schools.</p>\n<p><span class=\"para-ref\">[2.2]</span> Even more decisive was illegal military spending. From 1935, <strong>conscription</strong> pulled over a million young men into the army. Meanwhile, massive <strong>rearmament</strong> poured billions into steelworks, tanks, and aircraft, driving Germany towards war.</p>",
+          "text": "<p>[2.1] Across the <strong>Nazi economy</strong>, official unemployment fell from six million in 1932 to under half a million by 1939. Men aged 18–25 served six months inside the <strong>RAD</strong> digging ditches, while public schemes built 3,500 km of autobahns, hospitals, and schools nationwide.</p><p>[2.2] Finance minister <strong>Hjalmar Schacht</strong> directed early recovery using his 1934 <strong>New Plan</strong> controlling imports and secret <strong>Mefo bills</strong> funding covert rearmament. From 1935, conscription absorbed over one million young men, while massive arms orders drove steelworks and aircraft lines relentlessly towards war.</p>",
           "image": "/images/aqa_germany/l09_b2_autobahn_construction_1939.jpg",
           "image_alt": "Workers excavating a cutting along the Reichsautobahn near Berlin in 1939",
           "caption": "Construction along the Reichsautobahn at Berlin-Nikolassee, 1939 (Landesarchiv Baden-Württemberg / CC BY 4.0).",
@@ -12550,7 +12550,7 @@
           "desc": "RAD, autobahns, 1935 conscription, and massive rearmament slashed official unemployment below 500,000.",
           "connective": "Yet official statistics deliberately left millions off the jobless register.",
           "prose_hash": "b9e643ac5c",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Across the Nazi economy, official unemployment tumbled from six million (1932) to under half a million by 1939. All men aged 18–25 served six months inside the <strong>RAD</strong> (National Labour Service), digging ditches and draining marshes for tiny pocket money. Huge public schemes built 3,500 km of sleek <strong>autobahns</strong>, hospitals, and schools.</p>\n<p><span class=\"para-ref\">[2.2]</span> Even more decisive was illegal military spending. From 1935, <strong>conscription</strong> pulled over a million young men into the army. Meanwhile, massive <strong>rearmament</strong> poured billions into steelworks, tanks, and aircraft, driving Germany towards war.</p>"
+          "content": "<p>[2.1] Across the <strong>Nazi economy</strong>, official unemployment fell from six million in 1932 to under half a million by 1939. Men aged 18–25 served six months inside the <strong>RAD</strong> digging ditches, while public schemes built 3,500 km of autobahns, hospitals, and schools nationwide.</p><p>[2.2] Finance minister <strong>Hjalmar Schacht</strong> directed early recovery using his 1934 <strong>New Plan</strong> controlling imports and secret <strong>Mefo bills</strong> funding covert rearmament. From 1935, conscription absorbed over one million young men, while massive arms orders drove steelworks and aircraft lines relentlessly towards war.</p>"
         },
         {
           "id": "igcse_edexcel_germany_l10_b3",
@@ -12580,7 +12580,7 @@
           "heading": "1933–1939: DAF, Strength Through Joy (KdF) & Beauty of Labour",
           "question": "How did the DAF, KdF, and Beauty of Labour mix control with perks for workers?",
           "para_ref": "[4.1–4.2]",
-          "text": "<p><span class=\"para-ref\">[4.1]</span> After banning trade unions in 1933, Robert Ley’s <strong>German Labour Front (DAF)</strong> tightly controlled every worker. Strikes were illegal, wages stayed capped, and workers needed permission to change jobs. Average weekly working hours climbed from 43 in 1933 to 47 by 1939.</p>\n<p><span class=\"para-ref\">[4.2]</span> To soften lost freedom, the DAF ran <strong>Strength Through Joy (KdF)</strong>, offering cheap concerts, hikes, and cruises. Zero civilian buyers received the promised “People’s Car” (Volkswagen) before war began. Meanwhile, <strong>Beauty of Labour</strong> improved factory canteens, lighting, washrooms, and safety, often using unpaid after-hours labour. Hermann Göring drove war preparation through the 1936 Four-Year Plan.</p>",
+          "text": "<p>[4.1] After banning unions in 1933, Robert Ley’s <strong>German Labour Front (DAF)</strong> controlled every worker. Strikes stayed illegal, wages stayed capped, permission was needed to change jobs, and weekly hours rose from 43 to 47. <strong>Strength Through Joy (KdF)</strong> offered cheap concerts and cruises—yet zero buyers received the promised Volkswagen before war.</p><p>[4.2] Meanwhile, <strong>Beauty of Labour</strong> upgraded factory canteens and washrooms using unpaid after-hours shifts. In 1936, Hermann Göring replaced Schacht to drive aggressive <strong>autarky</strong> (self-sufficiency) and rapid war preparation under his sweeping <strong>Four-Year Plan</strong>.</p>",
           "image": "/images/aqa_germany/cinema/l09_daf_rally_1934.jpg",
           "image_alt": "Aerial view of German Labour Front (DAF) May Day mass rally on Tempelhof Field, Berlin",
           "caption": "German Labour Front (DAF) May Day mass rally on Tempelhof Field, Berlin, 1934 (Bundesarchiv / CC BY-SA 3.0 DE).",
@@ -12590,7 +12590,7 @@
           "desc": "DAF banned strikes and raised hours while KdF cruises and cleaner canteens sweetened lost trade-union rights.",
           "connective": "When families shopped for groceries, reality looked tighter still.",
           "prose_hash": "9619b2620e",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> After banning trade unions in 1933, Robert Ley’s <strong>German Labour Front (DAF)</strong> tightly controlled every worker. Strikes were illegal, wages stayed capped, and workers needed permission to change jobs. Average weekly working hours climbed from 43 in 1933 to 47 by 1939.</p>\n<p><span class=\"para-ref\">[4.2]</span> To soften lost freedom, the DAF ran <strong>Strength Through Joy (KdF)</strong>, offering cheap concerts, hikes, and cruises. Zero civilian buyers received the promised “People’s Car” (Volkswagen) before war began. Meanwhile, <strong>Beauty of Labour</strong> improved factory canteens, lighting, washrooms, and safety, often using unpaid after-hours labour. Hermann Göring drove war preparation through the 1936 Four-Year Plan.</p>"
+          "content": "<p>[4.1] After banning unions in 1933, Robert Ley’s <strong>German Labour Front (DAF)</strong> controlled every worker. Strikes stayed illegal, wages stayed capped, permission was needed to change jobs, and weekly hours rose from 43 to 47. <strong>Strength Through Joy (KdF)</strong> offered cheap concerts and cruises—yet zero buyers received the promised Volkswagen before war.</p><p>[4.2] Meanwhile, <strong>Beauty of Labour</strong> upgraded factory canteens and washrooms using unpaid after-hours shifts. In 1936, Hermann Göring replaced Schacht to drive aggressive <strong>autarky</strong> (self-sufficiency) and rapid war preparation under his sweeping <strong>Four-Year Plan</strong>.</p>"
         },
         {
           "id": "igcse_edexcel_germany_l10_b5",
@@ -12663,7 +12663,7 @@
           "para_ref": "[2.1–2.2]",
           "step": 2,
           "heading": "How did public works and rearmament slash official unemployment by 1939?",
-          "prose_hash": "02bdf8748c"
+          "prose_hash": "43163f1cb7"
         },
         {
           "stage_num": 3,
@@ -12685,7 +12685,7 @@
           "para_ref": "[4.1–4.2]",
           "step": 4,
           "heading": "How did the DAF, KdF, and Beauty of Labour mix control with perks for workers?",
-          "prose_hash": "c1fdac2ab6"
+          "prose_hash": "54a3fba89b"
         },
         {
           "stage_num": 5,
@@ -12725,7 +12725,7 @@
             "desc": "Across the Nazi economy, official unemployment tumbled from six million (1932) to under half a million by 1939.",
             "connective": "Yet official statistics deliberately left millions off the jobless register.",
             "step": 2,
-            "prose_hash": "02bdf8748c"
+            "prose_hash": "43163f1cb7"
           },
           {
             "stage": 3,
@@ -12749,7 +12749,7 @@
             "desc": "After banning trade unions in 1933, Robert Ley’s German Labour Front (DAF) tightly controlled every worker.",
             "connective": "When families shopped for groceries, reality looked tighter still.",
             "step": 4,
-            "prose_hash": "c1fdac2ab6"
+            "prose_hash": "54a3fba89b"
           },
           {
             "stage": 5,
@@ -13047,15 +13047,15 @@
         {
           "id": "igcse_edexcel_germany_l10_mcq_5",
           "stage": 2,
-          "question": "What did RAD stand for?",
+          "question": "What did men aged 18–25 do for six months inside the RAD?",
           "options": [
-            "National Labour Service",
+            "Digging ditches",
             "Regional Arts Directorate",
             "Royal Army Division",
             "Reichsbank Assistance Department"
           ],
           "correct": 0,
-          "answer": "National Labour Service",
+          "answer": "Digging ditches",
           "explanation": "In German Reichsarbeitsdienst, young men served six months doing public works."
         },
         {
@@ -13120,12 +13120,12 @@
           "question": "What did the Strength Through Joy (KdF) programme offer workers?",
           "options": [
             "Independent trade-union branches inside every plant",
-            "Cheap concerts, hikes, cruises, and car-savings schemes",
+            "Cheap concerts and cruises",
             "Free Reichstag voting rights for factory committees",
             "Higher weekly overtime rates and shorter hours"
           ],
           "correct": 1,
-          "answer": "Cheap concerts, hikes, cruises, and car-savings schemes",
+          "answer": "Cheap concerts and cruises",
           "explanation": "Perks softened lost trade-union freedoms."
         },
         {
@@ -13136,10 +13136,10 @@
             "They received full cash refunds in 1940",
             "They were exported to Britain",
             "Every worker got one in 1938",
-            "Zero civilian buyers received a car before war began"
+            "Zero buyers received the promised Volkswagen before war"
           ],
           "correct": 3,
-          "answer": "Zero civilian buyers received a car before war began",
+          "answer": "Zero buyers received the promised Volkswagen before war",
           "explanation": "Factories pivoted straight to wartime military vehicles."
         },
         {
@@ -14274,8 +14274,8 @@
           },
           {
             "stage": 2,
-            "question": "What did RAD stand for?",
-            "answer": "National Labour Service",
+            "question": "What did men aged 18–25 do for six months inside the RAD?",
+            "answer": "Digging ditches",
             "explanation": "In German Reichsarbeitsdienst, young men served six months doing public works."
           },
           {
@@ -14305,7 +14305,7 @@
           {
             "stage": 4,
             "question": "What did the Strength Through Joy (KdF) programme offer workers?",
-            "answer": "Cheap concerts, hikes, cruises, and car-savings schemes",
+            "answer": "Cheap concerts and cruises",
             "explanation": "Perks softened lost trade-union freedoms."
           },
           {
@@ -15239,10 +15239,10 @@
           "stage_num": 3,
           "date": "1942–1945",
           "title": "Women in War Factories & Forced Foreign Labour",
-          "heading": "1942–1945: Women in War Factories & Forced Foreign Labour",
+          "heading": "1939–1945: Occupied Territories, Forced Labour & the Final Solution",
           "question": "Who kept Germany’s wartime factories and mines running by 1943–1944?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> With millions of German men fighting across occupied territories, Hitler reluctantly ordered women to work in <strong>war factories</strong> and munitions plants, registering women aged 17–45 from 1943. Though far more women worked than in 1933, mothers juggling rations, queues, and air-raid shelters faced crushing strain.</p>\n<p><span class=\"para-ref\">[3.2]</span> Even larger was brutal <strong>forced foreign labour</strong>. By 1944, over seven million enslaved civilians from Poland, the Soviet Union, and France worked inside German mines and factories. Across occupied territories, Nazi terror also escalated into the Final Solution—coordinated at the 1942 Wannsee Conference to murder six million Jews.</p>",
+          "text": "<p>[3.1] Across <strong>occupied territories</strong> in Europe, Nazi rule brought ruthless exploitation. In western countries like France, Vichy officials practised partial collaboration alongside daring Resistance sabotage. In eastern Europe, Germany ruled Poland through the brutal <strong>General Government</strong>, stripping food, enslaving over seven million <strong>forced foreign labourers</strong>, and murdering millions inside ghettos and shooting squads.</p><p>[3.2] From January 1942’s Wannsee Conference, SS officers launched the systematic <strong>Final Solution</strong>. Across camps like Auschwitz-Birkenau, Treblinka, and Sobibór, they murdered six million European Jews plus millions of Roma, Poles, and Soviet prisoners.</p>",
           "image": "/images/cie_germany/atlas/cie_germany_era_3_nazi_germany_war_1933_1945.svg",
           "image_alt": "Reference map of Nazi Germany at war, 1933–1945, showing terror, deportation, bombing, and resistance sites",
           "caption": "Reference map showing terror, deportation, Allied bombing, and resistance centres across Nazi Germany and occupied Europe, 1933–1945 (HistoryStep Cartography).",
@@ -15252,7 +15252,7 @@
           "desc": "German women filled munitions lines while over seven million enslaved foreign labourers powered war farms and mines.",
           "connective": "Above German cities, Allied bombers began burning whole districts to ash.",
           "prose_hash": "c9de8bc6c5",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> With millions of German men fighting across occupied territories, Hitler reluctantly ordered women to work in <strong>war factories</strong> and munitions plants, registering women aged 17–45 from 1943. Though far more women worked than in 1933, mothers juggling rations, queues, and air-raid shelters faced crushing strain.</p>\n<p><span class=\"para-ref\">[3.2]</span> Even larger was brutal <strong>forced foreign labour</strong>. By 1944, over seven million enslaved civilians from Poland, the Soviet Union, and France worked inside German mines and factories. Across occupied territories, Nazi terror also escalated into the Final Solution—coordinated at the 1942 Wannsee Conference to murder six million Jews.</p>"
+          "content": "<p>[3.1] Across <strong>occupied territories</strong> in Europe, Nazi rule brought ruthless exploitation. In western countries like France, Vichy officials practised partial collaboration alongside daring Resistance sabotage. In eastern Europe, Germany ruled Poland through the brutal <strong>General Government</strong>, stripping food, enslaving over seven million <strong>forced foreign labourers</strong>, and murdering millions inside ghettos and shooting squads.</p><p>[3.2] From January 1942’s Wannsee Conference, SS officers launched the systematic <strong>Final Solution</strong>. Across camps like Auschwitz-Birkenau, Treblinka, and Sobibór, they murdered six million European Jews plus millions of Roma, Poles, and Soviet prisoners.</p>"
         },
         {
           "id": "igcse_edexcel_germany_l12_b4",
@@ -15356,7 +15356,7 @@
           "para_ref": "[3.1–3.2]",
           "step": 3,
           "heading": "Who kept Germany’s wartime factories and mines running by 1943–1944?",
-          "prose_hash": "7ddbd74116"
+          "prose_hash": "6a3bdca7be"
         },
         {
           "stage_num": 4,
@@ -15419,7 +15419,7 @@
             "desc": "With millions of German men fighting across occupied territories, Hitler reluctantly ordered women to work in war factories and munitions plants, registering women aged 17–45 from 1943.",
             "connective": "Above German cities, Allied bombers began burning whole districts to ash.",
             "step": 3,
-            "prose_hash": "7ddbd74116"
+            "prose_hash": "6a3bdca7be"
           },
           {
             "stage": 4,
@@ -15757,15 +15757,15 @@
         {
           "id": "igcse_edexcel_germany_l12_mcq_7",
           "stage": 3,
-          "question": "What happened to Nazi rules banning women from factories in 1943?",
+          "question": "What did Nazi rule force over seven million people in eastern Europe to become?",
           "options": [
             "All married women were ordered to remain strictly at home",
             "Women were barred from working on rural family farms",
-            "Hitler dropped them and registered women aged 17–45 for war work",
+            "Forced foreign labourers",
             "Only unmarried women under 18 could enter factories"
           ],
           "correct": 2,
-          "answer": "Hitler dropped them and registered women aged 17–45 for war work",
+          "answer": "Forced foreign labourers",
           "explanation": "War dead forced a total reversal of earlier slogans."
         },
         {
@@ -15896,16 +15896,16 @@
         },
         {
           "id": "igcse_edexcel_germany_l12_mcq_17",
-          "stage": 3,
+          "stage": 5,
           "question": "Which Allied army stormed Berlin in April 1945?",
           "options": [
             "US naval marines alone",
             "Spanish brigades",
             "Only French troops",
-            "The Soviet Red Army"
+            "Soviet armies"
           ],
           "correct": 3,
-          "answer": "The Soviet Red Army",
+          "answer": "Soviet armies",
           "explanation": "British and US troops closed in from the west simultaneously."
         },
         {
@@ -15938,16 +15938,16 @@
         },
         {
           "id": "igcse_edexcel_germany_l12_mcq_20",
-          "stage": 5,
-          "question": "How long did Hitler’s promised \"Thousand-Year Reich\" actually last?",
+          "stage": 3,
+          "question": "Through which brutal regime did Germany rule occupied Poland during the war?",
           "options": [
-            "Twelve years",
-            "Twenty-five years",
-            "One hundred years",
-            "Five years"
+            "General Government",
+            "Weimar Republic",
+            "Dawes Commission",
+            "Volkssturm council"
           ],
           "correct": 0,
-          "answer": "Twelve years",
+          "answer": "General Government",
           "explanation": "Lasting from 1933 to May 1945, it ended in total defeat, division, and ruin."
         }
       ],

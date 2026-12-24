@@ -1,4 +1,4 @@
-/** Auto-assembled KT3–KT5 (4HI1/02 Opt A4) data module for igcse_edexcel_usa */
+/** Auto-assembled KT3–KT5 (4HI1/02 Opt A3) data module for igcse_edexcel_usa */
 const KT45_LESSONS = [
   {
     "id": "lesson_7",

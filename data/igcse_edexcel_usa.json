@@ -1,12 +1,12 @@
 {
   "id": "igcse_edexcel_usa",
   "title": "The USA, 1918–41",
-  "subtitle": "Pearson Edexcel International GCSE History (4HI1/02) • Option A4 (2027–2029)",
+  "subtitle": "Pearson Edexcel International GCSE History (4HI1/02) • Option A3",
   "enquiry": "How did the United States move from 1920s boom and sharp social tensions to the Great Depression and New Deal by 1941?",
   "enquiry_question": "How did the United States move from 1920s boom and sharp social tensions to the Great Depression and New Deal by 1941?",
   "period": "1918–1941",
   "edition": "2026 Gold Standard Edition",
-  "category": "IGCSE History • Pearson Edexcel 4HI1/02 Option A4",
+  "category": "IGCSE History • Pearson Edexcel 4HI1/02 Option A3",
   "keyStage": "KS4",
   "key_stage": "GCSE",
   "yearGroup": "Years 10–11",
@@ -14,7 +14,7 @@
   "exam_board": "Pearson Edexcel International GCSE History (4HI1)",
   "specification_file": "edexcel_4hi1_usa.json",
   "non_endorsement_notice": "Pearson Edexcel IGCSE is a registered trademark of Pearson Education Limited. Independent educational resource aligned to Pearson Edexcel International GCSE History (4HI1) — not endorsed by Pearson.",
-  "desc": "All five Key Topics of Pearson Edexcel International GCSE Option A4: The Roaring Twenties, Increased social tensions in the 1920s, Depression (1929–33), Roosevelt and the New Deal (1933–41), and Opposition to the New Deal.",
+  "desc": "All five Key Topics of Pearson Edexcel International GCSE Option A3: The Roaring Twenties, Increased social tensions in the 1920s, Depression (1929–33), Roosevelt and the New Deal (1933–41), and Opposition to the New Deal.",
   "icon": "fa-flag-usa",
   "color": "#b45309",
   "bg": "linear-gradient(135deg, #0f172a 0%, #78350f 52%, #b45309 100%)",
@@ -121,24 +121,24 @@
   "mock_exams": [
     {
       "id": "igcse_edexcel_usa_mastery_full",
-      "title": "Mastery Exam Pack (3 × Full Edexcel 4HI1/02 Opt A4 Mocks + Mark Schemes & Exemplars)",
+      "title": "Mastery Exam Pack (3 × Full Edexcel 4HI1/02 Opt A3 Mocks + Mark Schemes & Exemplars)",
       "url": "/pdfs/igcse_edexcel_usa_mastery_pack_FULL.pdf"
     },
     {
       "id": "igcse_edexcel_usa_mock_1",
-      "title": "Edexcel 4HI1/02 Opt A4 Mock 1 (30 Marks • Zero SPaG)",
+      "title": "Edexcel 4HI1/02 Opt A3 Mock 1 (30 Marks • Zero SPaG)",
       "url": "/pdfs/mocks/igcse_edexcel_usa/igcse_edexcel_usa_mock_1_paper.pdf",
       "markscheme_url": "/pdfs/mocks/igcse_edexcel_usa/igcse_edexcel_usa_mock_1_markscheme.pdf"
     },
     {
       "id": "igcse_edexcel_usa_mock_2",
-      "title": "Edexcel 4HI1/02 Opt A4 Mock 2 (30 Marks • Zero SPaG)",
+      "title": "Edexcel 4HI1/02 Opt A3 Mock 2 (30 Marks • Zero SPaG)",
       "url": "/pdfs/mocks/igcse_edexcel_usa/igcse_edexcel_usa_mock_2_paper.pdf",
       "markscheme_url": "/pdfs/mocks/igcse_edexcel_usa/igcse_edexcel_usa_mock_2_markscheme.pdf"
     },
     {
       "id": "igcse_edexcel_usa_mock_3",
-      "title": "Edexcel 4HI1/02 Opt A4 Mock 3 (30 Marks • Zero SPaG)",
+      "title": "Edexcel 4HI1/02 Opt A3 Mock 3 (30 Marks • Zero SPaG)",
       "url": "/pdfs/mocks/igcse_edexcel_usa/igcse_edexcel_usa_mock_3_paper.pdf",
       "markscheme_url": "/pdfs/mocks/igcse_edexcel_usa/igcse_edexcel_usa_mock_3_markscheme.pdf"
     }
@@ -480,7 +480,7 @@
           "heading": "1921–1929: Republican Laissez-Faire & Tariffs",
           "question": "How did Republican laissez-faire policies and tariffs encourage growth?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p><span class=\"para-ref\">[2.1]</span> Throughout the 1920s, <strong>Republican</strong> presidents Harding, Coolidge, and Hoover practised <strong>laissez-faire</strong> policies—leaving business free from government rules. Calvin Coolidge famously declared that the chief business of the American people was business itself.</p>\n<p><span class=\"para-ref\">[2.2]</span> They slashed income <strong>tax cuts</strong> so wealthy owners invested more money inside factories. Meanwhile, the 1922 <strong>Fordney-McCumber tariff</strong> placed high taxes on foreign goods, protecting American firms from outside competition.</p>",
+          "text": "<p>[2.1] Throughout the 1920s, Republican presidents Harding, Coolidge, and Hoover practised <strong>laissez-faire</strong> policies—leaving business largely free from federal regulation. Calvin Coolidge famously declared that the chief business of the American people was business itself, reassuring investors and factory owners across every booming industrial city.</p><p>[2.2] Republicans slashed <strong>income tax rates</strong> so wealthy owners invested spare capital directly into new factories, machines, and mines. Meanwhile, the 1922 <strong>Fordney-McCumber tariff</strong> placed steep duties on foreign imports, shielding American manufacturers and domestic profits from cheaper European competition throughout the decade.</p>",
           "image": "/images/aqa_america_opportunity/ki_herbert_hoover.jpg",
           "image_alt": "Official portrait of Republican leader Herbert Hoover",
           "caption": "Herbert Hoover, Commerce Secretary through the 1920s and later President, championed business-led growth (Public Domain).",
@@ -490,7 +490,7 @@
           "desc": "Throughout the 1920s, Republican presidents Harding, Coolidge, and Hoover practised laissez-faire policies—leaving business free from government.",
           "connective": "Ministers preached one core belief about personal effort.",
           "prose_hash": "24926d408e",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Throughout the 1920s, <strong>Republican</strong> presidents Harding, Coolidge, and Hoover practised <strong>laissez-faire</strong> policies—leaving business free from government rules. Calvin Coolidge famously declared that the chief business of the American people was business itself.</p>\n<p><span class=\"para-ref\">[2.2]</span> They slashed income <strong>tax cuts</strong> so wealthy owners invested more money inside factories. Meanwhile, the 1922 <strong>Fordney-McCumber tariff</strong> placed high taxes on foreign goods, protecting American firms from outside competition.</p>"
+          "content": "<p>[2.1] Throughout the 1920s, Republican presidents Harding, Coolidge, and Hoover practised <strong>laissez-faire</strong> policies—leaving business largely free from federal regulation. Calvin Coolidge famously declared that the chief business of the American people was business itself, reassuring investors and factory owners across every booming industrial city.</p><p>[2.2] Republicans slashed <strong>income tax rates</strong> so wealthy owners invested spare capital directly into new factories, machines, and mines. Meanwhile, the 1922 <strong>Fordney-McCumber tariff</strong> placed steep duties on foreign imports, shielding American manufacturers and domestic profits from cheaper European competition throughout the decade.</p>"
         },
         {
           "id": "igcse_edexcel_usa_l1_b3",
@@ -500,7 +500,7 @@
           "heading": "1921–1929: Rugged Individualism & Big Business Confidence",
           "question": "Why did rugged individualism boost big business confidence?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Republicans championed <strong>rugged individualism</strong>—the belief people should succeed through hard work without government handouts. Strong <strong>big business confidence</strong> grew because owners trusted ministers would not raise taxes, break trusts, or favour trade unions.</p>\n<p><span class=\"para-ref\">[3.2]</span> New electric appliances such as fridges, radios, and vacuum cleaners flooded city shops. Rising wages for skilled factory workers left spare cash to spend on modern home comforts.</p>",
+          "text": "<p>[3.1] Republicans strongly championed <strong>rugged individualism</strong>—the belief citizens should prosper through hard work and thrift rather than government handouts. Strong <strong>big business confidence</strong> grew rapidly because owners trusted federal officials would never raise corporate taxes sharply, break up powerful trusts, or intervene to favour trade unions.</p><p>[3.2] Expanding electricity networks delivered exciting modern appliances—fridges, radios, and vacuum cleaners—into middle-class city shops nationwide. Rising wages for skilled industrial workers left spare cash to purchase home comforts, fuelling steady urban prosperity during the early and mid-1920s.</p>",
           "image": "/images/igcse_edexcel_usa/atlas/igcse_edexcel_usa_era_1_boom_1918_1929.svg",
           "image_alt": "Reference map of the 1920s US economic boom, industrial belt, and Great Migration routes",
           "caption": "Reference Map: Northern industrial boom hubs contrasted with struggling farms and the Jim Crow South, 1919–1929 (HistoryStep GIS).",
@@ -510,7 +510,7 @@
           "desc": "Republicans championed rugged individualism —the belief people should succeed through hard work without government handouts.",
           "connective": "Selling millions of goods needed smart new ways to tempt buyers.",
           "prose_hash": "a642990a3c",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Republicans championed <strong>rugged individualism</strong>—the belief people should succeed through hard work without government handouts. Strong <strong>big business confidence</strong> grew because owners trusted ministers would not raise taxes, break trusts, or favour trade unions.</p>\n<p><span class=\"para-ref\">[3.2]</span> New electric appliances such as fridges, radios, and vacuum cleaners flooded city shops. Rising wages for skilled factory workers left spare cash to spend on modern home comforts.</p>"
+          "content": "<p>[3.1] Republicans strongly championed <strong>rugged individualism</strong>—the belief citizens should prosper through hard work and thrift rather than government handouts. Strong <strong>big business confidence</strong> grew rapidly because owners trusted federal officials would never raise corporate taxes sharply, break up powerful trusts, or intervene to favour trade unions.</p><p>[3.2] Expanding electricity networks delivered exciting modern appliances—fridges, radios, and vacuum cleaners—into middle-class city shops nationwide. Rising wages for skilled industrial workers left spare cash to purchase home comforts, fuelling steady urban prosperity during the early and mid-1920s.</p>"
         },
         {
           "id": "igcse_edexcel_usa_l1_b4",
@@ -579,7 +579,7 @@
               }
             ],
             "discussion_prompt": "Which single pillar did most to power the 1920s boom, and why did hire purchase also create danger?",
-            "prose_hash": "7adeb06ec174"
+            "prose_hash": "15d500292b67"
           }
         }
       ],
@@ -604,7 +604,7 @@
           "para_ref": "[2.1–2.2]",
           "step": 2,
           "heading": "How did Republican laissez-faire policies and tariffs encourage growth?",
-          "prose_hash": "24926d408e"
+          "prose_hash": "ab1085d64c"
         },
         {
           "stage_num": 3,
@@ -615,7 +615,7 @@
           "para_ref": "[3.1–3.2]",
           "step": 3,
           "heading": "Why did rugged individualism boost big business confidence?",
-          "prose_hash": "a642990a3c"
+          "prose_hash": "294d7ec1fc"
         },
         {
           "stage_num": 4,
@@ -666,7 +666,7 @@
             "desc": "Throughout the 1920s, Republican presidents Harding, Coolidge, and Hoover practised laissez-faire policies—leaving business free from government rules.",
             "connective": "Ministers preached one core belief about personal effort.",
             "step": 2,
-            "prose_hash": "24926d408e"
+            "prose_hash": "ab1085d64c"
           },
           {
             "stage": 3,
@@ -678,7 +678,7 @@
             "desc": "Republicans championed rugged individualism —the belief people should succeed through hard work without government handouts.",
             "connective": "Selling millions of goods needed smart new ways to tempt buyers.",
             "step": 3,
-            "prose_hash": "a642990a3c"
+            "prose_hash": "294d7ec1fc"
           },
           {
             "stage": 4,
@@ -1212,7 +1212,7 @@
         }
       ],
       "exam_practice": {
-        "tariff_summary": "4HI1/02 Opt A4: 6m Features • 8m Cross-Ref • 16m Interpretation (0 SPaG)",
+        "tariff_summary": "4HI1/02 Opt A3: 6m Features • 8m Cross-Ref • 16m Interpretation (0 SPaG)",
         "questions": [
           {
             "type": "igcse_edexcel_features_6",
@@ -2555,7 +2555,7 @@
         }
       ],
       "exam_practice": {
-        "tariff_summary": "4HI1/02 Opt A4: 6m Features • 8m Cross-Ref • 16m Interpretation (0 SPaG)",
+        "tariff_summary": "4HI1/02 Opt A3: 6m Features • 8m Cross-Ref • 16m Interpretation (0 SPaG)",
         "questions": [
           {
             "type": "igcse_edexcel_features_6",
@@ -3202,7 +3202,7 @@
           "heading": "1920–1929: Women’s Vote, Jobs & Modern Appliances",
           "question": "How did the 1920 vote, jobs, and appliances open new freedom for women?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> In 1920, the Nineteenth Amendment won <strong>women’s vote</strong> nationwide. Expanding offices, shops, and telephone exchanges opened millions of paid <strong>jobs</strong>, giving young single women their own wages and independence before marriage.</p>\n<p><span class=\"para-ref\">[3.2]</span> Inside middle-class homes, <strong>modern household appliances</strong>—electric irons, washers, and vacuum cleaners—cut hours of heavy chores. Easier divorce laws also let some women escape unhappy marriages more freely than before 1919.</p>",
+          "text": "<p>[3.1] In 1920, the <strong>Nineteenth Amendment</strong> finally secured the <strong>women’s vote</strong> nationwide. Expanding offices, department stores, and telephone exchanges opened millions of paid jobs, giving single women independent pay. Meanwhile, activist <strong>Margaret Sanger</strong> campaigned for birth-control access to help control family size.</p><p>[3.2] Inside wealthier urban homes, <strong>modern household appliances</strong> such as electric irons, washing machines, and vacuum cleaners dramatically cut hours of heavy housework. Easier divorce laws also let some women escape unhappy marriages more freely than before 1919.</p>",
           "image": "/images/aqa_america_opportunity/l02_src_c_women_typists_1920s.jpg",
           "image_alt": "Row of female telephone switchboard operators working in April 1927",
           "caption": "Female telephone switchboard operators, April 1927—office and switchboard jobs expanded paid work for single women (Public Domain).",
@@ -3212,7 +3212,7 @@
           "desc": "In 1920, the Nineteenth Amendment won women’s vote nationwide.",
           "connective": "Bold young women soon shocked parents with a daring new style.",
           "prose_hash": "c51bd29ab0",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> In 1920, the Nineteenth Amendment won <strong>women’s vote</strong> nationwide. Expanding offices, shops, and telephone exchanges opened millions of paid <strong>jobs</strong>, giving young single women their own wages and independence before marriage.</p>\n<p><span class=\"para-ref\">[3.2]</span> Inside middle-class homes, <strong>modern household appliances</strong>—electric irons, washers, and vacuum cleaners—cut hours of heavy chores. Easier divorce laws also let some women escape unhappy marriages more freely than before 1919.</p>"
+          "content": "<p>[3.1] In 1920, the <strong>Nineteenth Amendment</strong> finally secured the <strong>women’s vote</strong> nationwide. Expanding offices, department stores, and telephone exchanges opened millions of paid jobs, giving single women independent pay. Meanwhile, activist <strong>Margaret Sanger</strong> campaigned for birth-control access to help control family size.</p><p>[3.2] Inside wealthier urban homes, <strong>modern household appliances</strong> such as electric irons, washing machines, and vacuum cleaners dramatically cut hours of heavy housework. Easier divorce laws also let some women escape unhappy marriages more freely than before 1919.</p>"
         },
         {
           "id": "igcse_edexcel_usa_l3_b4",
@@ -3286,7 +3286,7 @@
             ],
             "outcome": "Flappers dominated magazines, yet 1920s freedom reached mainly young, white, wealthier city women rather than rural families.",
             "discussion_prompt": "Why did flappers capture 1920s headlines even though most American women still faced traditional rural or workplace limits?",
-            "prose_hash": "dd3f397c028d"
+            "prose_hash": "c034155f2285"
           }
         }
       ],
@@ -3322,7 +3322,7 @@
           "para_ref": "[3.1–3.2]",
           "step": 3,
           "heading": "How did the 1920 vote, jobs, and appliances open new freedom for women?",
-          "prose_hash": "e0f9c27a64"
+          "prose_hash": "13481d45eb"
         },
         {
           "stage_num": 4,
@@ -3385,7 +3385,7 @@
             "desc": "In 1920, the Nineteenth Amendment won women’s vote nationwide.",
             "connective": "Bold young women soon shocked parents with a daring new style.",
             "step": 3,
-            "prose_hash": "e0f9c27a64"
+            "prose_hash": "13481d45eb"
           },
           {
             "stage": 4,
@@ -3760,10 +3760,10 @@
             "High court benches",
             "Heavy blast furnaces",
             "Deep coal mines",
-            "Offices, shops, switchboards"
+            "Offices, department stores, and telephone exchanges"
           ],
           "correct": 3,
-          "answer": "Offices, shops, switchboards",
+          "answer": "Offices, department stores, and telephone exchanges",
           "explanation": "Independent pay boosted single women’s freedom."
         },
         {
@@ -3908,7 +3908,7 @@
         }
       ],
       "exam_practice": {
-        "tariff_summary": "4HI1/02 Opt A4: 6m Features • 8m Cross-Ref • 16m Interpretation (0 SPaG)",
+        "tariff_summary": "4HI1/02 Opt A3: 6m Features • 8m Cross-Ref • 16m Interpretation (0 SPaG)",
         "questions": [
           {
             "type": "igcse_edexcel_features_6",
@@ -4575,7 +4575,7 @@
           "heading": "1920–1929: Unequal Wealth & Excluded Workers",
           "question": "How did unequal wealth keep Black Americans and immigrants poor?",
           "para_ref": "[4.1–4.2]",
-          "text": "<p><span class=\"para-ref\">[4.1]</span> Beneath shiny adverts lay stark <strong>unequal wealth</strong>: the richest five per cent took one-third of all national income, while two-fifths of families lived near poverty with barely $2,000 a year.</p>\n<p><span class=\"para-ref\">[4.2]</span> Racism and language barriers locked <strong>Black Americans</strong> and recent <strong>immigrants</strong> into the lowest-paid, dirtiest jobs as sweepers, domestics, or casual labourers. They were first fired when sales dipped and shut out of boom suburbs.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Beneath shiny adverts lay stark <strong>unequal wealth</strong>: the richest five per cent took one-third of national income. Two-fifths of families lived near poverty on barely $2,000 yearly.</p>\n<p><span class=\"para-ref\">[4.2]</span> Racism and language barriers locked <strong>Black Americans</strong> and recent <strong>immigrants</strong> into the lowest-paid, dirtiest jobs as sweepers, domestics, or casual labourers. They were first fired when sales dipped and shut out of boom suburbs.</p>",
           "image": "/images/aqa_america_opportunity/l04_cameo_great_migration_family.jpg",
           "image_alt": "Segregated northern housing area designated for African American families",
           "caption": "Segregated urban housing—Black Americans migrating north escaped rural poverty only to face low pay and discrimination (Public Domain).",
@@ -4585,7 +4585,7 @@
           "desc": "Beneath shiny adverts lay stark unequal wealth : the richest five per cent took one-third of all national income, while two-fifths of families.",
           "connective": "One other group faced centuries of forced poverty on reservations.",
           "prose_hash": "bdb1024a7c",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Beneath shiny adverts lay stark <strong>unequal wealth</strong>: the richest five per cent took one-third of all national income, while two-fifths of families lived near poverty with barely $2,000 a year.</p>\n<p><span class=\"para-ref\">[4.2]</span> Racism and language barriers locked <strong>Black Americans</strong> and recent <strong>immigrants</strong> into the lowest-paid, dirtiest jobs as sweepers, domestics, or casual labourers. They were first fired when sales dipped and shut out of boom suburbs.</p>"
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Beneath shiny adverts lay stark <strong>unequal wealth</strong>: the richest five per cent took one-third of national income. Two-fifths of families lived near poverty on barely $2,000 yearly.</p>\n<p><span class=\"para-ref\">[4.2]</span> Racism and language barriers locked <strong>Black Americans</strong> and recent <strong>immigrants</strong> into the lowest-paid, dirtiest jobs as sweepers, domestics, or casual labourers. They were first fired when sales dipped and shut out of boom suburbs.</p>"
         },
         {
           "id": "igcse_edexcel_usa_l4_b5",
@@ -4640,7 +4640,7 @@
               }
             ],
             "discussion_prompt": "How does the experience of farmers, old industries, and minority communities challenge the myth of the Roaring Twenties?",
-            "prose_hash": "9ca99421f896"
+            "prose_hash": "00309748496a"
           }
         }
       ],
@@ -4687,7 +4687,7 @@
           "para_ref": "[4.1–4.2]",
           "step": 4,
           "heading": "How did unequal wealth keep Black Americans and immigrants poor?",
-          "prose_hash": "c3f1d6023e"
+          "prose_hash": "a2cea8ff11"
         },
         {
           "stage_num": 5,
@@ -4751,7 +4751,7 @@
             "desc": "Beneath shiny adverts lay stark unequal wealth: the richest five per cent took one-third of all national income, while two-fifths of families lived near poverty with barely $2,000 a.",
             "connective": "One other group faced centuries of forced poverty on reservations.",
             "step": 4,
-            "prose_hash": "c3f1d6023e"
+            "prose_hash": "a2cea8ff11"
           },
           {
             "stage": 5,
@@ -4956,7 +4956,7 @@
           {
             "stage": 3,
             "question": "Where did millions of new women’s jobs open?",
-            "answer": "Offices, shops, switchboards",
+            "answer": "Offices, department stores, and telephone exchanges",
             "explanation": "Independent pay boosted single women’s freedom."
           },
           {
@@ -5262,7 +5262,7 @@
         }
       ],
       "exam_practice": {
-        "tariff_summary": "4HI1/02 Opt A4: 6m Features • 8m Cross-Ref • 16m Interpretation (0 SPaG)",
+        "tariff_summary": "4HI1/02 Opt A3: 6m Features • 8m Cross-Ref • 16m Interpretation (0 SPaG)",
         "questions": [
           {
             "type": "igcse_edexcel_features_6",
@@ -5869,7 +5869,7 @@
           "heading": "1917–1920: Eighteenth Amendment & Volstead Act",
           "question": "Why did temperance groups introduce the 1920 alcohol ban?",
           "para_ref": "[1.1–1.2]",
-          "text": "<p><span class=\"para-ref\">[1.1]</span> Powerful religious <strong>temperance groups</strong> like the Anti-Saloon League blamed alcohol for poverty, crime, and broken homes. During WWI, <strong>wartime anti-German feeling</strong> turned drinkers against German-named brewers, while grain saving felt patriotic.</p>\n<p><span class=\"para-ref\">[1.2]</span> In 1919, the <strong>Eighteenth Amendment</strong> banned making, selling, and transporting intoxicating liquor. Passed alongside it, the <strong>Volstead Act</strong> enforced the dry ban from January 1920—hailed optimistically as the “Noble Experiment”.</p>",
+          "text": "<p>[1.1] Powerful religious <strong>temperance groups</strong>—led by the Anti-Saloon League and the Women’s Christian Temperance Union, or <strong>WCTU</strong>—blamed alcohol for poverty, street violence, and broken families. During the First World War, wartime anti-German feeling turned citizens against German-named brewers while saving grain felt deeply patriotic.</p><p>[1.2] Momentum culminated in 1919 with the <strong>Eighteenth Amendment</strong>, outlawing the manufacture, sale, and transport of intoxicating liquor nationwide. Passed alongside it, the <strong>Volstead Act</strong> enforced the dry ban from January 1920—optimistically hailed across dry rural America as the “Noble Experiment”.</p>",
           "image": "/images/aqa_america_opportunity/l03_src_a_temperance_cartoon.jpg",
           "image_alt": "Early Anti-Saloon League temperance campaign graphic opposing alcohol",
           "caption": "Anti-Saloon League campaign material—powerful temperance groups pressed Congress for a nationwide ban (Public Domain).",
@@ -5879,7 +5879,7 @@
           "desc": "Powerful religious temperance groups like the Anti-Saloon League blamed alcohol for poverty, crime, and broken homes.",
           "connective": "Turning millions of drinkers sober overnight proved impossible.",
           "prose_hash": "287e4a9570",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> Powerful religious <strong>temperance groups</strong> like the Anti-Saloon League blamed alcohol for poverty, crime, and broken homes. During WWI, <strong>wartime anti-German feeling</strong> turned drinkers against German-named brewers, while grain saving felt patriotic.</p>\n<p><span class=\"para-ref\">[1.2]</span> In 1919, the <strong>Eighteenth Amendment</strong> banned making, selling, and transporting intoxicating liquor. Passed alongside it, the <strong>Volstead Act</strong> enforced the dry ban from January 1920—hailed optimistically as the “Noble Experiment”.</p>"
+          "content": "<p>[1.1] Powerful religious <strong>temperance groups</strong>—led by the Anti-Saloon League and the Women’s Christian Temperance Union, or <strong>WCTU</strong>—blamed alcohol for poverty, street violence, and broken families. During the First World War, wartime anti-German feeling turned citizens against German-named brewers while saving grain felt deeply patriotic.</p><p>[1.2] Momentum culminated in 1919 with the <strong>Eighteenth Amendment</strong>, outlawing the manufacture, sale, and transport of intoxicating liquor nationwide. Passed alongside it, the <strong>Volstead Act</strong> enforced the dry ban from January 1920—optimistically hailed across dry rural America as the “Noble Experiment”.</p>"
         },
         {
           "id": "igcse_edexcel_usa_l5_b2",
@@ -5909,7 +5909,7 @@
           "heading": "1920–1929: Corrupt Police & Failure of Agents",
           "question": "Why did corrupt police and Prohibition agents fail to enforce the ban?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> The government hired barely 1,500–3,000 poorly paid <strong>Prohibition agents</strong> to patrol 18,000 miles of borders and millions of thirsty citizens. Smugglers outran old police boats using faster cars and speedboats.</p>\n<p><span class=\"para-ref\">[3.2]</span> Huge illegal profits bought massive bribery. <strong>Corrupt police</strong>, judges, and mayors took cash to ignore speakeasies or warn gang bosses before raids—causing a sharp <strong>failure of Prohibition agents</strong> across major cities.</p>",
+          "text": "<p>[3.1] Washington hired barely 1,500 to 3,000 poorly paid <strong>Prohibition agents</strong> to patrol 18,000 miles of borders, lakes, and coastlines against millions of thirsty drinkers. Bootleggers easily outran ageing patrol boats using faster cars and sleek speedboats packed with Canadian whisky.</p><p>[3.2] Staggering illegal profits funded relentless bribery. Corrupt police officers, judges, and city mayors took cash to ignore speakeasies or warn gang bosses before raids—causing widespread <strong>failure of Prohibition agents</strong> across major cities. Honest federal teams like <strong>Eliot Ness</strong> and his “Untouchables” stayed rare exceptions against massive gang power.</p>",
           "image": "/images/aqa_america_opportunity/l03_b1_dry_agents_barrels.jpg",
           "image_alt": "Dry agent smashing barrels of seized illegal liquor with an axe in the street, July 1921",
           "caption": "Dry agent smashing seized liquor barrels, 1921—rare public raids barely dented vast illegal supplies (Public Domain).",
@@ -5919,7 +5919,7 @@
           "desc": "The government hired barely 1,500–3,000 poorly paid Prohibition agents to patrol 18,000 miles of borders and millions of thirsty citizens.",
           "connective": "Ruthless gang bosses stepped in to rule this billion-dollar trade.",
           "prose_hash": "023c317bac",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> The government hired barely 1,500–3,000 poorly paid <strong>Prohibition agents</strong> to patrol 18,000 miles of borders and millions of thirsty citizens. Smugglers outran old police boats using faster cars and speedboats.</p>\n<p><span class=\"para-ref\">[3.2]</span> Huge illegal profits bought massive bribery. <strong>Corrupt police</strong>, judges, and mayors took cash to ignore speakeasies or warn gang bosses before raids—causing a sharp <strong>failure of Prohibition agents</strong> across major cities.</p>"
+          "content": "<p>[3.1] Washington hired barely 1,500 to 3,000 poorly paid <strong>Prohibition agents</strong> to patrol 18,000 miles of borders, lakes, and coastlines against millions of thirsty drinkers. Bootleggers easily outran ageing patrol boats using faster cars and sleek speedboats packed with Canadian whisky.</p><p>[3.2] Staggering illegal profits funded relentless bribery. Corrupt police officers, judges, and city mayors took cash to ignore speakeasies or warn gang bosses before raids—causing widespread <strong>failure of Prohibition agents</strong> across major cities. Honest federal teams like <strong>Eliot Ness</strong> and his “Untouchables” stayed rare exceptions against massive gang power.</p>"
         },
         {
           "id": "igcse_edexcel_usa_l5_b4",
@@ -5983,7 +5983,7 @@
               }
             ],
             "discussion_prompt": "Was Prohibition doomed mainly by widespread public demand for alcohol or by underfunded, corrupt law enforcement?",
-            "prose_hash": "bada0dc88d13"
+            "prose_hash": "d77025f7583e"
           }
         }
       ],
@@ -5997,7 +5997,7 @@
           "para_ref": "[1.1–1.2]",
           "step": 1,
           "heading": "Why did temperance groups introduce the 1920 alcohol ban?",
-          "prose_hash": "287e4a9570"
+          "prose_hash": "3c7ef5165e"
         },
         {
           "stage_num": 2,
@@ -6019,7 +6019,7 @@
           "para_ref": "[3.1–3.2]",
           "step": 3,
           "heading": "Why did corrupt police and Prohibition agents fail to enforce the ban?",
-          "prose_hash": "b47bec5679"
+          "prose_hash": "ca86ea288f"
         },
         {
           "stage_num": 4,
@@ -6058,7 +6058,7 @@
             "desc": "Powerful religious temperance groups like the Anti-Saloon League blamed alcohol for poverty, crime, and broken homes.",
             "connective": "Turning millions of drinkers sober overnight proved impossible.",
             "step": 1,
-            "prose_hash": "287e4a9570"
+            "prose_hash": "3c7ef5165e"
           },
           {
             "stage": 2,
@@ -6082,7 +6082,7 @@
             "desc": "The government hired barely 1,500–3,000 poorly paid Prohibition agents to patrol 18,000 miles of borders and millions of thirsty citizens.",
             "connective": "Ruthless gang bosses stepped in to rule this billion-dollar trade.",
             "step": 3,
-            "prose_hash": "b47bec5679"
+            "prose_hash": "ca86ea288f"
           },
           {
             "stage": 4,
@@ -6605,7 +6605,7 @@
         }
       ],
       "exam_practice": {
-        "tariff_summary": "4HI1/02 Opt A4: 6m Features • 8m Cross-Ref • 16m Interpretation (0 SPaG)",
+        "tariff_summary": "4HI1/02 Opt A3: 6m Features • 8m Cross-Ref • 16m Interpretation (0 SPaG)",
         "questions": [
           {
             "type": "igcse_edexcel_features_6",
@@ -7252,7 +7252,7 @@
           "heading": "1920–1925: Ku Klux Klan Revival",
           "question": "Why did the Ku Klux Klan revive to five million members by 1925?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Reborn in 1915, the <strong>Ku Klux Klan revival</strong> surged past four to five million members by 1925. Klan crowds even marched openly down Pennsylvania Avenue in Washington D.C. They attacked Black Americans, Catholics, Jews, immigrants, and anyone breaking strict Protestant rules.</p>\n<p><span class=\"para-ref\">[3.2]</span> Local police, mayors, and judges often joined or shielded Klan terror, making fair trials rare. Membership collapsed sharply only after a 1925 Indiana Klan leader was convicted of brutal murder.</p>",
+          "text": "<p>[3.1] Glorified by the hit 1915 film <strong>The Birth of a Nation</strong>, the <strong>Ku Klux Klan revival</strong> exploded across small-town America. It swelled past four million members by 1925. Klan crowds marched openly down Washington’s Pennsylvania Avenue, terrorising Black Americans, Catholics, Jews, and recent immigrants alike.</p><p>[3.2] Sympathetic local police, mayors, and judges often joined or shielded Klan violence, making fair trials almost impossible. Membership collapsed sharply only after 1925 when Indiana Klan leader <strong>D. C. Stephenson</strong> was convicted of a brutal murder, shattering the Klan’s moral disguise.</p>",
           "image": "/images/aqa_america_opportunity/l04_b4_kkk_march_washington_1925.jpg",
           "image_alt": "Ku Klux Klan riders marching along Pennsylvania Avenue in Washington D.C., 1925",
           "caption": "Ku Klux Klan parade along Pennsylvania Avenue, 1925—exposing how deeply intolerance reached mainstream politics (Public Domain).",
@@ -7262,7 +7262,7 @@
           "desc": "Reborn in 1915, the Ku Klux Klan revival surged past four to five million members by 1925.",
           "connective": "Across the South, laws enforced brutal everyday inequality.",
           "prose_hash": "75dfea40b4",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Reborn in 1915, the <strong>Ku Klux Klan revival</strong> surged past four to five million members by 1925. Klan crowds even marched openly down Pennsylvania Avenue in Washington D.C. They attacked Black Americans, Catholics, Jews, immigrants, and anyone breaking strict Protestant rules.</p>\n<p><span class=\"para-ref\">[3.2]</span> Local police, mayors, and judges often joined or shielded Klan terror, making fair trials rare. Membership collapsed sharply only after a 1925 Indiana Klan leader was convicted of brutal murder.</p>"
+          "content": "<p>[3.1] Glorified by the hit 1915 film <strong>The Birth of a Nation</strong>, the <strong>Ku Klux Klan revival</strong> exploded across small-town America. It swelled past four million members by 1925. Klan crowds marched openly down Washington’s Pennsylvania Avenue, terrorising Black Americans, Catholics, Jews, and recent immigrants alike.</p><p>[3.2] Sympathetic local police, mayors, and judges often joined or shielded Klan violence, making fair trials almost impossible. Membership collapsed sharply only after 1925 when Indiana Klan leader <strong>D. C. Stephenson</strong> was convicted of a brutal murder, shattering the Klan’s moral disguise.</p>"
         },
         {
           "id": "igcse_edexcel_usa_l6_b4",
@@ -7272,7 +7272,7 @@
           "heading": "1919–1929: Jim Crow, Lynching & the Great Migration North",
           "question": "Why did Jim Crow and lynching push the Great Migration north?",
           "para_ref": "[4.1–4.2]",
-          "text": "<p><span class=\"para-ref\">[4.1]</span> Southern states enforced <strong>Jim Crow segregation</strong>, forcing Black families into separate, poorly funded schools, buses, cafes, and waiting rooms while blocking voting rights. Horrific mob murders known as <strong>lynching</strong> killed hundreds during the decade while white courts rarely punished killers.</p>\n<p><span class=\"para-ref\">[4.2]</span> Escaping violence and low-paid sharecropping, over a million Black Americans joined the <strong>Great Migration north</strong> to Chicago, Detroit, and Harlem. Northern cities brought better wages and votes—yet still imposed housing segregation and fierce competition for jobs.</p>",
+          "text": "<p>[4.1] Southern states enforced ruthless <strong>Jim Crow segregation</strong>, trapping Black families in underfunded schools, separate buses, and barred voting booths while mob <strong>lynchings</strong> killed hundreds unpunished. Over one million Black Americans fled along the <strong>Great Migration north</strong> to Chicago, Detroit, and New York seeking safety and industrial wages.</p><p>[4.2] Northern cities sparked dazzling Black cultural pride during the <strong>Harlem Renaissance</strong> alongside campaigning by the <strong>NAACP</strong> against lynching and <strong>Marcus Garvey</strong>’s <strong>UNIA</strong> movement for Black self-reliance. Still, northern ghettos imposed fierce housing discrimination and bitter job rivalry.</p>",
           "image": "/images/igcse_edexcel_usa/atlas/igcse_edexcel_usa_era_1_boom_1918_1929.svg",
           "image_alt": "Reference Map: Immigration, Great Migration & Social Tensions, 1918–29 (HistoryStep Cartography).",
           "caption": "Reference Map: Immigration, Great Migration & Social Tensions, 1918–29 (HistoryStep Cartography).",
@@ -7282,7 +7282,7 @@
           "desc": "Southern states enforced Jim Crow segregation , forcing Black families into separate, poorly funded schools, buses, cafes, and waiting rooms while.",
           "connective": "Faith and modern science collided sharply in one small southern town.",
           "prose_hash": "0d7e90453b",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Southern states enforced <strong>Jim Crow segregation</strong>, forcing Black families into separate, poorly funded schools, buses, cafes, and waiting rooms while blocking voting rights. Horrific mob murders known as <strong>lynching</strong> killed hundreds during the decade while white courts rarely punished killers.</p>\n<p><span class=\"para-ref\">[4.2]</span> Escaping violence and low-paid sharecropping, over a million Black Americans joined the <strong>Great Migration north</strong> to Chicago, Detroit, and Harlem. Northern cities brought better wages and votes—yet still imposed housing segregation and fierce competition for jobs.</p>"
+          "content": "<p>[4.1] Southern states enforced ruthless <strong>Jim Crow segregation</strong>, trapping Black families in underfunded schools, separate buses, and barred voting booths while mob <strong>lynchings</strong> killed hundreds unpunished. Over one million Black Americans fled along the <strong>Great Migration north</strong> to Chicago, Detroit, and New York seeking safety and industrial wages.</p><p>[4.2] Northern cities sparked dazzling Black cultural pride during the <strong>Harlem Renaissance</strong> alongside campaigning by the <strong>NAACP</strong> against lynching and <strong>Marcus Garvey</strong>’s <strong>UNIA</strong> movement for Black self-reliance. Still, northern ghettos imposed fierce housing discrimination and bitter job rivalry.</p>"
         },
         {
           "id": "igcse_edexcel_usa_l6_b5",
@@ -7292,7 +7292,7 @@
           "heading": "Jul 1925: The Monkey Trial (Scopes 1925)",
           "question": "Why did the 1925 Monkey Trial divide religion versus science?",
           "para_ref": "[5.1–5.2]",
-          "text": "<p><span class=\"para-ref\">[5.1]</span> Tennessee banned teaching Darwin’s evolution because Christian fundamentalists read the Bible word for word. In the famous <strong>Monkey Trial</strong> (<strong>Scopes 1925</strong>), teacher John Scopes broke the law to test freedom of teaching, sparking a heated radio-broadcast clash of <strong>traditional religion versus modern science</strong>.</p>\n<p><span class=\"para-ref\">[5.2]</span> Famous lawyer Clarence Darrow humiliated William Jennings Bryan under questioning—yet the jury still fined Scopes $100. The trial exposed America’s deep split between modern cities and conservative rural belief.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Tennessee banned teaching Darwin’s evolution because Christian fundamentalists read the Bible word for word. In the famous <strong>Monkey Trial</strong> (<strong>Scopes 1925</strong>), teacher John Scopes broke the law to test freedom of teaching, sparking a radio-broadcast clash of <strong>traditional religion versus modern science</strong>.</p>\n<p><span class=\"para-ref\">[5.2]</span> Famous lawyer Clarence Darrow humiliated William Jennings Bryan under questioning—yet the jury still fined Scopes $100. The trial exposed America’s deep split between modern cities and conservative rural belief.</p>",
           "image": "/images/aqa_america_opportunity/l04_src_e_naacp_harlem_1920s.jpg",
           "image_alt": "Silent Protest Parade marching in New York City organised by the NAACP",
           "caption": "NAACP Silent Parade in New York—Black Americans actively resisted lynching, injustice, and racism throughout the era (Public Domain).",
@@ -7302,7 +7302,7 @@
           "desc": "Tennessee banned teaching Darwin’s evolution because Christian fundamentalists read the Bible word for word.",
           "connective": "In October 1929, roaring prosperity crashed into sudden ruin.",
           "prose_hash": "0c68d81b66",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Tennessee banned teaching Darwin’s evolution because Christian fundamentalists read the Bible word for word. In the famous <strong>Monkey Trial</strong> (<strong>Scopes 1925</strong>), teacher John Scopes broke the law to test freedom of teaching, sparking a heated radio-broadcast clash of <strong>traditional religion versus modern science</strong>.</p>\n<p><span class=\"para-ref\">[5.2]</span> Famous lawyer Clarence Darrow humiliated William Jennings Bryan under questioning—yet the jury still fined Scopes $100. The trial exposed America’s deep split between modern cities and conservative rural belief.</p>",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Tennessee banned teaching Darwin’s evolution because Christian fundamentalists read the Bible word for word. In the famous <strong>Monkey Trial</strong> (<strong>Scopes 1925</strong>), teacher John Scopes broke the law to test freedom of teaching, sparking a radio-broadcast clash of <strong>traditional religion versus modern science</strong>.</p>\n<p><span class=\"para-ref\">[5.2]</span> Famous lawyer Clarence Darrow humiliated William Jennings Bryan under questioning—yet the jury still fined Scopes $100. The trial exposed America’s deep split between modern cities and conservative rural belief.</p>",
           "concept_widget": {
             "layout": "matrix",
             "placement": "post_stage_5",
@@ -7331,7 +7331,7 @@
               }
             ],
             "discussion_prompt": "What common fears linked the Red Scare, immigration quotas, the Ku Klux Klan, and the Monkey Trial in the 1920s?",
-            "prose_hash": "dec26a6ade8a"
+            "prose_hash": "c30f075e5a0b"
           }
         }
       ],
@@ -7367,7 +7367,7 @@
           "para_ref": "[3.1–3.2]",
           "step": 3,
           "heading": "Why did the Ku Klux Klan revive to five million members by 1925?",
-          "prose_hash": "75dfea40b4"
+          "prose_hash": "459a1f4f1e"
         },
         {
           "stage_num": 4,
@@ -7378,7 +7378,7 @@
           "para_ref": "[4.1–4.2]",
           "step": 4,
           "heading": "Why did Jim Crow and lynching push the Great Migration north?",
-          "prose_hash": "27f06f09d0"
+          "prose_hash": "afc56d30fd"
         },
         {
           "stage_num": 5,
@@ -7389,7 +7389,7 @@
           "para_ref": "[5.1–5.2]",
           "step": 5,
           "heading": "Why did the 1925 Monkey Trial divide religion versus science?",
-          "prose_hash": "53eda10ac2"
+          "prose_hash": "0563692596"
         }
       ],
       "causal_domino_spine": {
@@ -7430,7 +7430,7 @@
             "desc": "Reborn in 1915, the Ku Klux Klan revival surged past four to five million members by 1925.",
             "connective": "Across the South, laws enforced brutal everyday inequality.",
             "step": 3,
-            "prose_hash": "75dfea40b4"
+            "prose_hash": "459a1f4f1e"
           },
           {
             "stage": 4,
@@ -7442,7 +7442,7 @@
             "desc": "Southern states enforced Jim Crow segregation, forcing Black families into separate, poorly funded schools, buses, cafes, and waiting rooms while blocking voting rights.",
             "connective": "Faith and modern science collided sharply in one small southern town.",
             "step": 4,
-            "prose_hash": "27f06f09d0"
+            "prose_hash": "afc56d30fd"
           },
           {
             "stage": 5,
@@ -7454,7 +7454,7 @@
             "desc": "Tennessee banned teaching Darwin’s evolution because Christian fundamentalists read the Bible word for word.",
             "connective": "In October 1929, roaring prosperity crashed into sudden ruin.",
             "step": 5,
-            "prose_hash": "53eda10ac2"
+            "prose_hash": "0563692596"
           }
         ]
       },
@@ -7953,7 +7953,7 @@
         }
       ],
       "exam_practice": {
-        "tariff_summary": "4HI1/02 Opt A4: 6m Features • 8m Cross-Ref • 16m Interpretation (0 SPaG)",
+        "tariff_summary": "4HI1/02 Opt A3: 6m Features • 8m Cross-Ref • 16m Interpretation (0 SPaG)",
         "questions": [
           {
             "type": "igcse_edexcel_features_6",
@@ -9306,7 +9306,7 @@
         }
       ],
       "exam_practice": {
-        "tariff_summary": "4HI1/02 Opt A4: 6m Features • 8m Cross-Ref • 16m Interpretation (0 SPaG)",
+        "tariff_summary": "4HI1/02 Opt A3: 6m Features • 8m Cross-Ref • 16m Interpretation (0 SPaG)",
         "questions": [
           {
             "type": "igcse_edexcel_features_6",
@@ -9993,7 +9993,7 @@
           "heading": "1934–1939: Okie Migration to California",
           "question": "Why did Okie migration to California bring disappointment for many?",
           "para_ref": "[5.1–5.2]",
-          "text": "<p><span class=\"para-ref\">[5.1]</span> Nearly three million desperate residents abandoned the Plains—many from Oklahoma, earning the nickname “Okies.” This <strong>Okie migration to California</strong> jammed Route 66 with rattling trucks piled high with mattresses, pots, and hungry children.</p>\n<p><span class=\"para-ref\">[5.2]</span> Flyers promised sunny orchard work, yet overcrowded camps met newcomers with hostility and starvation wages. Instead of easy recovery, migrant families lived in leaky tents chasing brief fruit-picking seasons—captured vividly by photographer Dorothea Lange.</p>",
+          "text": "<p>[5.1] Nearly three million ruined residents abandoned the parched Plains—many from Oklahoma, earning the nickname “Okies”. This massive <strong>Okie migration to California</strong> jammed Route 66 with rattling trucks piled high with mattresses, pots, and hungry children seeking advertised orchard jobs.</p><p>[5.2] Instead of easy recovery, crowded migrant camps met newcomers with hostile police and starvation wages. Families endured leaky tents chasing brief fruit-picking seasons—immortalised in haunting photographs by <strong>Dorothea Lange</strong> and later captured vividly inside <strong>John Steinbeck</strong>’s classic novel <em>The Grapes of Wrath</em>.</p>",
           "image": "/images/aqa_america_opportunity/l05_ex_dust_bowl_farm_abandoned.jpg",
           "image_alt": "Young child wearing a cap standing alone amid blowing Dust Bowl sand and fence posts",
           "caption": "Child standing alone amid blowing Dust Bowl sand—families fled parched Plains counties seeking work west (Public Domain, FSA).",
@@ -10003,7 +10003,7 @@
           "desc": "Nearly three million desperate residents abandoned the Plains—many from Oklahoma, earning the nickname “Okies.” This Okie migration to California.",
           "connective": "Millions now looked to Washington for help that refused to arrive.",
           "prose_hash": "cd58e6f03b",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Nearly three million desperate residents abandoned the Plains—many from Oklahoma, earning the nickname “Okies.” This <strong>Okie migration to California</strong> jammed Route 66 with rattling trucks piled high with mattresses, pots, and hungry children.</p>\n<p><span class=\"para-ref\">[5.2]</span> Flyers promised sunny orchard work, yet overcrowded camps met newcomers with hostility and starvation wages. Instead of easy recovery, migrant families lived in leaky tents chasing brief fruit-picking seasons—captured vividly by photographer Dorothea Lange.</p>",
+          "content": "<p>[5.1] Nearly three million ruined residents abandoned the parched Plains—many from Oklahoma, earning the nickname “Okies”. This massive <strong>Okie migration to California</strong> jammed Route 66 with rattling trucks piled high with mattresses, pots, and hungry children seeking advertised orchard jobs.</p><p>[5.2] Instead of easy recovery, crowded migrant camps met newcomers with hostile police and starvation wages. Families endured leaky tents chasing brief fruit-picking seasons—immortalised in haunting photographs by <strong>Dorothea Lange</strong> and later captured vividly inside <strong>John Steinbeck</strong>’s classic novel <em>The Grapes of Wrath</em>.</p>",
           "concept_widget": {
             "layout": "scale",
             "placement": "post_stage_5",
@@ -10030,7 +10030,7 @@
               }
             ],
             "discussion_prompt": "Why did unemployment and Dust Bowl displacement hit Black workers, women, and Plains farmers even harder than other Americans?",
-            "prose_hash": "87b6f6136696"
+            "prose_hash": "7d0a57a5e02e"
           }
         }
       ],
@@ -10088,7 +10088,7 @@
           "para_ref": "[5.1–5.2]",
           "step": 5,
           "heading": "Why did Okie migration to California bring disappointment for many?",
-          "prose_hash": "cd58e6f03b"
+          "prose_hash": "b3bea93cbe"
         }
       ],
       "causal_domino_spine": {
@@ -10153,7 +10153,7 @@
             "desc": "Nearly three million desperate residents abandoned the Plains—many from Oklahoma, earning the nickname “Okies.” This Okie migration to California jammed Route 66 with rattling.",
             "connective": "Millions now looked to Washington for help that refused to arrive.",
             "step": 5,
-            "prose_hash": "cd58e6f03b"
+            "prose_hash": "b3bea93cbe"
           }
         ]
       },
@@ -10652,7 +10652,7 @@
         }
       ],
       "exam_practice": {
-        "tariff_summary": "4HI1/02 Opt A4: 6m Features • 8m Cross-Ref • 16m Interpretation (0 SPaG)",
+        "tariff_summary": "4HI1/02 Opt A3: 6m Features • 8m Cross-Ref • 16m Interpretation (0 SPaG)",
         "questions": [
           {
             "type": "igcse_edexcel_features_6",
@@ -12005,7 +12005,7 @@
         }
       ],
       "exam_practice": {
-        "tariff_summary": "4HI1/02 Opt A4: 6m Features • 8m Cross-Ref • 16m Interpretation (0 SPaG)",
+        "tariff_summary": "4HI1/02 Opt A3: 6m Features • 8m Cross-Ref • 16m Interpretation (0 SPaG)",
         "questions": [
           {
             "type": "igcse_edexcel_features_6",
@@ -12612,7 +12612,7 @@
           "heading": "March 1933: Fireside Chats & Emergency Banking Act",
           "question": "How did FDR’s fireside chats and Bank Holiday restore trust?",
           "para_ref": "[1.1–1.2]",
-          "text": "<p><span class=\"para-ref\">[1.1]</span> Telling worried crowds they had nothing to fear but fear itself, <strong>Franklin D. Roosevelt</strong> immediately closed all US banks for a four-day <strong>Bank Holiday</strong>. Congress rushed through the <strong>Emergency Banking Act</strong> so inspectors checked vaults, reopening only sound banks backed by federal loans.</p>\n<p><span class=\"para-ref\">[1.2]</span> On Sunday evenings, <strong>FDR’s fireside chats</strong> spoke calmly over family radios in plain English, explaining why cash stayed safe inside reopened banks. It worked miracles: <strong>restored trust</strong> returned over a billion dollars into deposits within weeks.</p>",
+          "text": "<p>[1.1] Telling fearful Americans they had nothing to fear but fear itself, <strong>Franklin D. Roosevelt</strong> immediately closed every US bank for a four-day <strong>Bank Holiday</strong>. Congress rushed through the Emergency Banking Act so inspectors reopened only sound banks backed by federal loans, calming panicked queues swiftly.</p><p>[1.2] Calm Sunday <strong>fireside chats</strong> on family radios rebuilt public trust, returning over a billion dollars in deposits within weeks. Months later, the <strong>Glass-Steagall Act</strong> separated reckless gambling from ordinary savings and launched the <strong>FDIC</strong> guaranteeing bank deposits—paired with the <strong>SEC</strong> policing Wall Street shares.</p>",
           "image": "/images/aqa_america_opportunity/l06_b1_fdr_fireside_chat.jpg",
           "image_alt": "Portrait photograph of President Franklin D. Roosevelt",
           "caption": "President Franklin D. Roosevelt—his calm radio fireside chats rebuilt public trust in America’s banking system (Public Domain).",
@@ -12622,7 +12622,7 @@
           "desc": "Telling worried crowds they had nothing to fear but fear itself, Franklin D.",
           "connective": "Next, fifteen bold laws flew through Congress in one hundred days.",
           "prose_hash": "737a0c2172",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> Telling worried crowds they had nothing to fear but fear itself, <strong>Franklin D. Roosevelt</strong> immediately closed all US banks for a four-day <strong>Bank Holiday</strong>. Congress rushed through the <strong>Emergency Banking Act</strong> so inspectors checked vaults, reopening only sound banks backed by federal loans.</p>\n<p><span class=\"para-ref\">[1.2]</span> On Sunday evenings, <strong>FDR’s fireside chats</strong> spoke calmly over family radios in plain English, explaining why cash stayed safe inside reopened banks. It worked miracles: <strong>restored trust</strong> returned over a billion dollars into deposits within weeks.</p>"
+          "content": "<p>[1.1] Telling fearful Americans they had nothing to fear but fear itself, <strong>Franklin D. Roosevelt</strong> immediately closed every US bank for a four-day <strong>Bank Holiday</strong>. Congress rushed through the Emergency Banking Act so inspectors reopened only sound banks backed by federal loans, calming panicked queues swiftly.</p><p>[1.2] Calm Sunday <strong>fireside chats</strong> on family radios rebuilt public trust, returning over a billion dollars in deposits within weeks. Months later, the <strong>Glass-Steagall Act</strong> separated reckless gambling from ordinary savings and launched the <strong>FDIC</strong> guaranteeing bank deposits—paired with the <strong>SEC</strong> policing Wall Street shares.</p>"
         },
         {
           "id": "igcse_edexcel_usa_l10_b2",
@@ -12652,7 +12652,7 @@
           "heading": "1933–1935: NRA Codes & PWA Public Building",
           "question": "How did the NRA and PWA aim to revive industry and construction?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> The National Recovery Administration (<strong>NRA</strong>) set fair prices, maximum hours, minimum wages, and banned child labour. Firms obeying the codes proudly hung a bright Blue Eagle window badge under the slogan “We Do Our Part.” Over two million employers joined.</p>\n<p><span class=\"para-ref\">[3.2]</span> Beside it, the Public Works Administration (<strong>PWA</strong>) spent billions funding skilled building crews to construct schools, hospitals, bridges, and aircraft carriers. Steady construction wages flowed directly back into local shops and steel mills.</p>",
+          "text": "<p>[3.1] The <strong>National Recovery Administration (NRA)</strong> set fair prices, maximum hours, minimum wages, and outlawed child labour. Over two million firms obeying its codes proudly displayed a bright <strong>Blue Eagle</strong> emblem under the slogan “We Do Our Part” to win loyal shoppers.</p><p>[3.2] Simultaneously, relief agencies attacked desperation directly. <strong>FERA</strong> sent urgent grants to states for soup kitchens and jobs, while <strong>HOLC</strong> refinanced mortgages saving threatened family homes. Meanwhile, the <strong>PWA</strong> funded skilled crews building schools, hospitals, bridges, and ships.</p>",
           "image": "/images/aqa_america_opportunity/l06_ex_wpa_road_workers.jpg",
           "image_alt": "Workers clearing land beside a steel fire-lookout tower during New Deal conservation work",
           "caption": "New Deal crew clearing land beside a steel lookout tower—public projects created lasting rural infrastructure (Public Domain).",
@@ -12662,7 +12662,7 @@
           "desc": "The National Recovery Administration ( NRA ) set fair prices, maximum hours, minimum wages, and banned child labour.",
           "connective": "One bold regional scheme transformed America’s poorest river valley.",
           "prose_hash": "c96e5cdd9a",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> The National Recovery Administration (<strong>NRA</strong>) set fair prices, maximum hours, minimum wages, and banned child labour. Firms obeying the codes proudly hung a bright Blue Eagle window badge under the slogan “We Do Our Part.” Over two million employers joined.</p>\n<p><span class=\"para-ref\">[3.2]</span> Beside it, the Public Works Administration (<strong>PWA</strong>) spent billions funding skilled building crews to construct schools, hospitals, bridges, and aircraft carriers. Steady construction wages flowed directly back into local shops and steel mills.</p>"
+          "content": "<p>[3.1] The <strong>National Recovery Administration (NRA)</strong> set fair prices, maximum hours, minimum wages, and outlawed child labour. Over two million firms obeying its codes proudly displayed a bright <strong>Blue Eagle</strong> emblem under the slogan “We Do Our Part” to win loyal shoppers.</p><p>[3.2] Simultaneously, relief agencies attacked desperation directly. <strong>FERA</strong> sent urgent grants to states for soup kitchens and jobs, while <strong>HOLC</strong> refinanced mortgages saving threatened family homes. Meanwhile, the <strong>PWA</strong> funded skilled crews building schools, hospitals, bridges, and ships.</p>"
         },
         {
           "id": "igcse_edexcel_usa_l10_b4",
@@ -12745,7 +12745,7 @@
           "para_ref": "[1.1–1.2]",
           "step": 1,
           "heading": "How did FDR’s fireside chats and Bank Holiday restore trust?",
-          "prose_hash": "9da749507b"
+          "prose_hash": "c6da54da78"
         },
         {
           "stage_num": 2,
@@ -12767,7 +12767,7 @@
           "para_ref": "[3.1–3.2]",
           "step": 3,
           "heading": "How did the NRA and PWA aim to revive industry and construction?",
-          "prose_hash": "640ecb5857"
+          "prose_hash": "abaacf4c70"
         },
         {
           "stage_num": 4,
@@ -12806,7 +12806,7 @@
             "desc": "Telling worried crowds they had nothing to fear but fear itself, Franklin D.",
             "connective": "Next, fifteen bold laws flew through Congress in one hundred days.",
             "step": 1,
-            "prose_hash": "9da749507b"
+            "prose_hash": "c6da54da78"
           },
           {
             "stage": 2,
@@ -12830,7 +12830,7 @@
             "desc": "The National Recovery Administration (NRA) set fair prices, maximum hours, minimum wages, and banned child labour.",
             "connective": "One bold regional scheme transformed America’s poorest river valley.",
             "step": 3,
-            "prose_hash": "640ecb5857"
+            "prose_hash": "abaacf4c70"
           },
           {
             "stage": 4,
@@ -13312,15 +13312,15 @@
         {
           "id": "igcse_edexcel_usa_l10_mcq_18",
           "stage": 3,
-          "question": "Who complained NRA codes favoured big business?",
+          "question": "What emblem did firms obeying NRA codes display?",
           "options": [
-            "Small employers",
+            "Bright Blue Eagle",
             "Radio networks",
             "Blue Eagle buyers",
             "TVA engineers"
           ],
           "correct": 0,
-          "answer": "Small employers",
+          "answer": "Bright Blue Eagle",
           "explanation": "Smaller shops struggled with fixed costs."
         },
         {
@@ -13353,7 +13353,7 @@
         }
       ],
       "exam_practice": {
-        "tariff_summary": "4HI1/02 Opt A4: 6m Features • 8m Cross-Ref • 16m Interpretation (0 SPaG)",
+        "tariff_summary": "4HI1/02 Opt A3: 6m Features • 8m Cross-Ref • 16m Interpretation (0 SPaG)",
         "questions": [
           {
             "type": "igcse_edexcel_features_6",
@@ -13929,7 +13929,7 @@
       "grouping_id": "kt4",
       "prefix": "KT 4.2",
       "thematic_strand": "usa_nd",
-      "title": "KT 4.2: Second New Deal, WPA, Social Security & Recovery (1935–41)",
+      "title": "KT 4.2: Second New Deal, Unions, 1937 Recession & WWII (1935–41)",
       "enquiry": "How far did the WPA, Social Security Act, and Second New Deal end the Great Depression?",
       "enquiryQuestion": "How far did the WPA, Social Security Act, and Second New Deal end the Great Depression?",
       "enquiry_question": "How far did the WPA, Social Security Act, and Second New Deal end the Great Depression?",
@@ -13957,10 +13957,10 @@
           "stage_num": 1,
           "date": "1933–1939",
           "title": "Job Gains vs 1937 Recession & Slow Farms",
-          "heading": "1933–1939: Job Gains vs 1937 Recession & Slow Farms",
+          "heading": "1935–1937: Second New Deal: WPA, NYA, Wagner Act & Social Security",
           "question": "Why did the 1937 recession and slow farm recovery limit job gains?",
           "para_ref": "[1.1–1.2]",
-          "text": "<p><span class=\"para-ref\">[1.1]</span> Pushing further left in 1935, Roosevelt’s Second New Deal launched the <strong>WPA</strong> (Works Progress Administration) hiring eight million workers. It also passed the landmark <strong>Social Security Act</strong> creating federal pensions and unemployment insurance.</p>\n<p><span class=\"para-ref\">[1.2]</span> Still, measuring job gains exposes clear limits: unemployment fell from twelve million in 1933 to seven million in 1937. When Roosevelt cut spending in 1937, a sharp recession struck again, while poor sharecroppers remained trapped by slow farm recovery.</p>",
+          "text": "<p>[1.1] Launching the 1935 <strong>Second New Deal</strong>, Roosevelt created the WPA hiring eight million workers on roads, schools, and arts—plus the NYA funding student jobs keeping youths in school. The <strong>Wagner Act</strong> protected trade unions, while the <strong>Social Security Act</strong> introduced America’s first federal pensions and unemployment pay.</p><p>[1.2] Backed by the Wagner Act, union membership surged past eight million by 1938 after the peaceful 44-day <strong>Flint sit-down strike</strong> forced General Motors to recognise workers. Still, unemployment only fell from twelve million in 1933 to seven million by early 1937.</p>",
           "image": "/images/aqa_america_opportunity/l07_src_b_sharecroppers_1936.jpg",
           "image_alt": "Sharecropper mother and three barefoot children standing in the doorway of a weathered cabin, 1936",
           "caption": "Sharecropper family doorway, 1936—rural poverty and slow farm recovery persisted well after First New Deal reforms (Public Domain, FSA).",
@@ -13970,17 +13970,17 @@
           "desc": "Measuring job gains versus ongoing unemployment exposes clear limits.",
           "connective": "Social groups experienced equally mixed gains across the 1930s.",
           "prose_hash": "a56b088b95",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> Pushing further left in 1935, Roosevelt’s Second New Deal launched the <strong>WPA</strong> (Works Progress Administration) hiring eight million workers. It also passed the landmark <strong>Social Security Act</strong> creating federal pensions and unemployment insurance.</p>\n<p><span class=\"para-ref\">[1.2]</span> Still, measuring job gains exposes clear limits: unemployment fell from twelve million in 1933 to seven million in 1937. When Roosevelt cut spending in 1937, a sharp recession struck again, while poor sharecroppers remained trapped by slow farm recovery.</p>"
+          "content": "<p>[1.1] Launching the 1935 <strong>Second New Deal</strong>, Roosevelt created the WPA hiring eight million workers on roads, schools, and arts—plus the NYA funding student jobs keeping youths in school. The <strong>Wagner Act</strong> protected trade unions, while the <strong>Social Security Act</strong> introduced America’s first federal pensions and unemployment pay.</p><p>[1.2] Backed by the Wagner Act, union membership surged past eight million by 1938 after the peaceful 44-day <strong>Flint sit-down strike</strong> forced General Motors to recognise workers. Still, unemployment only fell from twelve million in 1933 to seven million by early 1937.</p>"
         },
         {
           "id": "igcse_edexcel_usa_l11_b2",
           "stage_num": 2,
           "date": "1933–1940",
           "title": "Women & African Americans: Mixed Impact",
-          "heading": "1933–1940: Women & African Americans: Mixed Impact",
+          "heading": "1933–1940: Women, Black Cabinet & African American Impact",
           "question": "What mixed impact did the New Deal have on women and African Americans?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p><span class=\"para-ref\">[2.1]</span> For <strong>women</strong>, breakthroughs stood beside stubborn barriers. Frances Perkins became the first female Cabinet minister, and Eleanor Roosevelt championed equal dignity nationwide. Yet New Deal agencies mostly hired men first, paid women less under NRA codes, and often excluded wives whose husbands already worked.</p>\n<p><span class=\"para-ref\">[2.2]</span> For <strong>African Americans</strong>, 200,000 gained jobs in CCC and WPA schemes—yet Roosevelt feared losing white southern Democrats in Congress. He refused to pass an anti-lynching law, kept many CCC camps segregated, and left Black domestic and farm workers outside early Social Security.</p>",
+          "text": "<p>[2.1] For <strong>women</strong>, breakthroughs stood beside stubborn barriers. <strong>Frances Perkins</strong> became America’s first female Cabinet minister and Eleanor Roosevelt championed equal dignity, yet relief agencies hired men first and NRA codes often paid women lower wages than men.</p><p>[2.2] For <strong>African Americans</strong>, 200,000 gained CCC and WPA jobs, and advisor <strong>Mary McLeod Bethune</strong> led the “Black Cabinet” expanding youth support. Even so, fearing white southern Democrats in Congress, FDR refused anti-lynching laws, kept camps segregated, and excluded domestic and farm workers from initial Social Security.</p>",
           "image": "/images/aqa_america_opportunity/l07_b1_nya_black_youths.jpg",
           "image_alt": "Smiling African American woman welder wearing protective helmet and leather gloves in an American shipyard",
           "caption": "African American woman welder (OWI wartime photo, 1942–43, illustrating rapid factory expansion begun in 1941)—heavy industry opened wider only as rearmament replaced 1930s limits (Public Domain).",
@@ -13990,17 +13990,17 @@
           "desc": "For women , breakthroughs stood beside stubborn barriers.",
           "connective": "Meanwhile, federal policy towards Native Americans shifted sharply.",
           "prose_hash": "1d10e7ba08",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> For <strong>women</strong>, breakthroughs stood beside stubborn barriers. Frances Perkins became the first female Cabinet minister, and Eleanor Roosevelt championed equal dignity nationwide. Yet New Deal agencies mostly hired men first, paid women less under NRA codes, and often excluded wives whose husbands already worked.</p>\n<p><span class=\"para-ref\">[2.2]</span> For <strong>African Americans</strong>, 200,000 gained jobs in CCC and WPA schemes—yet Roosevelt feared losing white southern Democrats in Congress. He refused to pass an anti-lynching law, kept many CCC camps segregated, and left Black domestic and farm workers outside early Social Security.</p>"
+          "content": "<p>[2.1] For <strong>women</strong>, breakthroughs stood beside stubborn barriers. <strong>Frances Perkins</strong> became America’s first female Cabinet minister and Eleanor Roosevelt championed equal dignity, yet relief agencies hired men first and NRA codes often paid women lower wages than men.</p><p>[2.2] For <strong>African Americans</strong>, 200,000 gained CCC and WPA jobs, and advisor <strong>Mary McLeod Bethune</strong> led the “Black Cabinet” expanding youth support. Even so, fearing white southern Democrats in Congress, FDR refused anti-lynching laws, kept camps segregated, and excluded domestic and farm workers from initial Social Security.</p>"
         },
         {
           "id": "igcse_edexcel_usa_l11_b3",
           "stage_num": 3,
           "date": "1934–1940",
           "title": "Native Americans & Industrial Unions",
-          "heading": "1934–1940: Native Americans & Industrial Unions",
+          "heading": "1934–1938: Native Americans & the 1937 Recession Setback",
           "question": "How did the New Deal affect Native Americans and industrial unions?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Commissioner John Collier’s 1934 Indian Reorganization Act ended forced land allotment and encouraged <strong>Native Americans</strong> to revive tribal councils, languages, and schools—the “Indian New Deal.” Still, poverty stayed acute on reservations, and federal control never vanished fully.</p>\n<p><span class=\"para-ref\">[3.2]</span> By contrast, <strong>industrial unions</strong> won sweeping gains. Protected by the Wagner Act and Flint sit-down strikes, union rolls climbed past eight million. Workers won higher wages, safer shifts, and stronger bargaining across steel, rubber, and car factories.</p>",
+          "text": "<p>[3.1] Commissioner John Collier’s 1934 <strong>Indian Reorganization Act</strong> ended forced allotment and encouraged Native Americans to revive tribal councils, languages, and schools—widely called the “Indian New Deal”. Yet acute reservation poverty endured and federal oversight never fully vanished.</p><p>[3.2] Economic recovery suffered a severe jolt too. When Roosevelt slashed federal spending in 1937 hoping to balance the budget, the sharp <strong>1937 recession</strong> immediately threw two million workers back onto breadlines. As late as 1939, nine million Americans remained unemployed despite six years of New Deal agencies.</p>",
           "image": "/images/aqa_america_opportunity/l07_b3_indigenous_new_deal.jpg",
           "image_alt": "Cover of July 1940 Indians at Work federal bulletin featuring a Native American rider",
           "caption": "Federal New Deal bulletin “Indians at Work,” July 1940—documenting tribal work projects alongside ongoing poverty (Public Domain).",
@@ -14010,7 +14010,7 @@
           "desc": "Commissioner John Collier’s 1934 Indian Reorganization Act ended forced land allotment and encouraged Native Americans to revive tribal councils,.",
           "connective": "Ultimately, foreign war—not peacetime policy—finished the Great Depression.",
           "prose_hash": "baa6130263",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Commissioner John Collier’s 1934 Indian Reorganization Act ended forced land allotment and encouraged <strong>Native Americans</strong> to revive tribal councils, languages, and schools—the “Indian New Deal.” Still, poverty stayed acute on reservations, and federal control never vanished fully.</p>\n<p><span class=\"para-ref\">[3.2]</span> By contrast, <strong>industrial unions</strong> won sweeping gains. Protected by the Wagner Act and Flint sit-down strikes, union rolls climbed past eight million. Workers won higher wages, safer shifts, and stronger bargaining across steel, rubber, and car factories.</p>"
+          "content": "<p>[3.1] Commissioner John Collier’s 1934 <strong>Indian Reorganization Act</strong> ended forced allotment and encouraged Native Americans to revive tribal councils, languages, and schools—widely called the “Indian New Deal”. Yet acute reservation poverty endured and federal oversight never fully vanished.</p><p>[3.2] Economic recovery suffered a severe jolt too. When Roosevelt slashed federal spending in 1937 hoping to balance the budget, the sharp <strong>1937 recession</strong> immediately threw two million workers back onto breadlines. As late as 1939, nine million Americans remained unemployed despite six years of New Deal agencies.</p>"
         },
         {
           "id": "igcse_edexcel_usa_l11_b4",
@@ -14080,43 +14080,43 @@
             ],
             "continuity_anchor": "Segregated camps, lower pay for women, excluded domestic workers, and reservation poverty persisted throughout New Deal reforms.",
             "discussion_prompt": "If the Second World War finally ended unemployment, why do historians still treat the New Deal as a permanent turning point?",
-            "prose_hash": "7e63c059efad"
+            "prose_hash": "02dba5a30512"
           }
         }
       ],
       "workbook_stages": [
         {
           "stage_num": 1,
-          "title": "Job Gains vs 1937 Recession & Slow Farms",
+          "title": "Second New Deal: WPA, NYA, Wagner & Social Security",
           "date": "1933–1939",
           "question": "Why did the 1937 recession and slow farm recovery limit job gains?",
           "questionHeading": "Why did the 1937 recession and slow farm recovery limit job gains?",
           "para_ref": "[1.1–1.2]",
           "step": 1,
           "heading": "Why did the 1937 recession and slow farm recovery limit job gains?",
-          "prose_hash": "a56b088b95"
+          "prose_hash": "b22bfb7d9d"
         },
         {
           "stage_num": 2,
-          "title": "Women & African Americans: Mixed Impact",
+          "title": "Women, Black Cabinet & African American Impact",
           "date": "1933–1940",
           "question": "What mixed impact did the New Deal have on women and African Americans?",
           "questionHeading": "What mixed impact did the New Deal have on women and African Americans?",
           "para_ref": "[2.1–2.2]",
           "step": 2,
           "heading": "What mixed impact did the New Deal have on women and African Americans?",
-          "prose_hash": "feda2de2f0"
+          "prose_hash": "b5001bc8dc"
         },
         {
           "stage_num": 3,
-          "title": "Native Americans & Industrial Unions",
+          "title": "Native Americans & the 1937 Recession Setback",
           "date": "1934–1940",
           "question": "How did the New Deal affect Native Americans and industrial unions?",
           "questionHeading": "How did the New Deal affect Native Americans and industrial unions?",
           "para_ref": "[3.1–3.2]",
           "step": 3,
           "heading": "How did the New Deal affect Native Americans and industrial unions?",
-          "prose_hash": "baa6130263"
+          "prose_hash": "1432555745"
         },
         {
           "stage_num": 4,
@@ -14155,7 +14155,7 @@
             "desc": "Pushing further left in 1935, Roosevelt’s Second New Deal launched the WPA (Works Progress Administration) hiring eight million workers.",
             "connective": "Social groups experienced equally mixed gains across the 1930s.",
             "step": 1,
-            "prose_hash": "a56b088b95"
+            "prose_hash": "b22bfb7d9d"
           },
           {
             "stage": 2,
@@ -14167,7 +14167,7 @@
             "desc": "For women, breakthroughs stood beside stubborn barriers.",
             "connective": "Meanwhile, federal policy towards Native Americans shifted sharply.",
             "step": 2,
-            "prose_hash": "feda2de2f0"
+            "prose_hash": "b5001bc8dc"
           },
           {
             "stage": 3,
@@ -14179,7 +14179,7 @@
             "desc": "Commissioner John Collier’s 1934 Indian Reorganization Act ended forced land allotment and encouraged Native Americans to revive tribal councils, languages, and schools—the “Indian.",
             "connective": "Ultimately, foreign war—not peacetime policy—finished the Great Depression.",
             "step": 3,
-            "prose_hash": "baa6130263"
+            "prose_hash": "1432555745"
           },
           {
             "stage": 4,
@@ -14436,44 +14436,44 @@
         },
         {
           "id": "igcse_edexcel_usa_l11_mcq_2",
-          "stage": 1,
+          "stage": 3,
           "question": "What triggered the sharp 1937 recession?",
           "options": [
             "New Hoover tariff",
             "Pearl Harbor attack",
-            "Roosevelt cut spending",
+            "Roosevelt slashed federal spending",
             "Dust Bowl return"
           ],
           "correct": 2,
-          "answer": "Roosevelt cut spending",
+          "answer": "Roosevelt slashed federal spending",
           "explanation": "Two million lost jobs again quickly."
         },
         {
           "id": "igcse_edexcel_usa_l11_mcq_3",
-          "stage": 4,
-          "question": "How many Americans stayed unemployed in 1939?",
+          "stage": 1,
+          "question": "How many workers did the WPA hire on roads, schools, and arts?",
           "options": [
-            "About 2 million",
-            "About 9 million",
-            "Under 500,000",
-            "Over 25 million"
+            "Eight million workers",
+            "One million workers",
+            "Three million workers",
+            "Twenty million workers"
           ],
           "correct": 1,
-          "answer": "About 9 million",
+          "answer": "Eight million workers",
           "explanation": "Full recovery remained unfinished before war."
         },
         {
           "id": "igcse_edexcel_usa_l11_mcq_4",
-          "stage": 1,
-          "question": "Who stayed trapped by slow farm recovery?",
+          "stage": 3,
+          "question": "How many Americans remained unemployed as late as 1939?",
           "options": [
-            "Poor sharecroppers",
+            "Nine million",
             "Wall Street bankers",
             "Car factory bosses",
             "City mayors"
           ],
           "correct": 0,
-          "answer": "Poor sharecroppers",
+          "answer": "Nine million",
           "explanation": "AAA cheques mainly helped bigger landowners."
         },
         {
@@ -14702,7 +14702,7 @@
         }
       ],
       "exam_practice": {
-        "tariff_summary": "4HI1/02 Opt A4: 6m Features • 8m Cross-Ref • 16m Interpretation (0 SPaG)",
+        "tariff_summary": "4HI1/02 Opt A3: 6m Features • 8m Cross-Ref • 16m Interpretation (0 SPaG)",
         "questions": [
           {
             "type": "igcse_edexcel_features_6",
@@ -15278,7 +15278,7 @@
       "grouping_id": "kt5",
       "prefix": "KT 5.1",
       "thematic_strand": "usa_opp",
-      "title": "KT 5.1: Critics & Limits: Supreme Court, Long, Coughlin & Townsend",
+      "title": "KT 5.1: Opposition & Limits: Critics & Supreme Court (1934–37)",
       "enquiry": "Who posed the biggest threat to Roosevelt’s New Deal between 1934 and 1937?",
       "enquiryQuestion": "Who posed the biggest threat to Roosevelt’s New Deal between 1934 and 1937?",
       "enquiry_question": "Who posed the biggest threat to Roosevelt’s New Deal between 1934 and 1937?",
@@ -15306,10 +15306,10 @@
           "stage_num": 1,
           "date": "1935–1936",
           "title": "WPA Jobs, Wagner Act & Social Security",
-          "heading": "1935–1936: WPA Jobs, Wagner Act & Social Security",
+          "heading": "1934–1936: Conservative Critics: Republicans & Liberty League",
           "question": "How did the WPA, Wagner Act, and 1935 Social Security Act help workers?",
           "para_ref": "[1.1–1.2]",
-          "text": "<p><span class=\"para-ref\">[1.1]</span> Pushing further left in 1935, the Works Progress Administration (<strong>WPA</strong>) hired eight million people building roads, schools, and airports. It also paid artists, writers, and actors for murals and oral histories. Critics sneered at “boondoggling,” yet families won pay and pride.</p>\n<p><span class=\"para-ref\">[1.2]</span> Two landmark laws reshaped working life permanently. The <strong>Wagner Act</strong> protected <strong>trade-union rights</strong> to bargain collectively and strike without boss retaliation. Meanwhile, the <strong>1935 Social Security Act</strong> created America’s first federal old-age <strong>pensions</strong> and unemployment insurance—though early rules excluded farmhands and domestic maids.</p>",
+          "text": "<p>[1.1] Powerful right-wing critics fiercely opposed Roosevelt’s sweeping federal expansion. Conservative Republicans and wealthy industrialists inside the <strong>American Liberty League</strong> condemned higher taxes on corporations and rich earners, warning Alphabet Agencies built crushing national debt while destroying self-reliance.</p><p>[1.2] Business leaders mocked New Deal jobs as wasteful “boondoggling”, and branded FDR a “traitor to his class”. They warned America risked drifting toward European dictatorship. Despite heavy business campaign spending attacking Roosevelt relentlessly, American voters rejected their message decisively in the massive 1936 landslide election.</p>",
           "image": "/images/aqa_america_opportunity/l06_src_e_social_security_poster.jpg",
           "image_alt": "President Roosevelt signing the 1935 Social Security Act with US Labour Secretary Frances Perkins standing behind him",
           "caption": "FDR signing the 1935 Social Security Act, flanked by US Labour Secretary Frances Perkins—birth of US federal pensions (Public Domain).",
@@ -15319,17 +15319,17 @@
           "desc": "Pushing further left in 1935, the Works Progress Administration ( WPA ) hired eight million people building roads, schools, and airports.",
           "connective": "Energised workers soon tested those brand-new union powers inside factories.",
           "prose_hash": "d41dcd8a26",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> Pushing further left in 1935, the Works Progress Administration (<strong>WPA</strong>) hired eight million people building roads, schools, and airports. It also paid artists, writers, and actors for murals and oral histories. Critics sneered at “boondoggling,” yet families won pay and pride.</p>\n<p><span class=\"para-ref\">[1.2]</span> Two landmark laws reshaped working life permanently. The <strong>Wagner Act</strong> protected <strong>trade-union rights</strong> to bargain collectively and strike without boss retaliation. Meanwhile, the <strong>1935 Social Security Act</strong> created America’s first federal old-age <strong>pensions</strong> and unemployment insurance—though early rules excluded farmhands and domestic maids.</p>"
+          "content": "<p>[1.1] Powerful right-wing critics fiercely opposed Roosevelt’s sweeping federal expansion. Conservative Republicans and wealthy industrialists inside the <strong>American Liberty League</strong> condemned higher taxes on corporations and rich earners, warning Alphabet Agencies built crushing national debt while destroying self-reliance.</p><p>[1.2] Business leaders mocked New Deal jobs as wasteful “boondoggling”, and branded FDR a “traitor to his class”. They warned America risked drifting toward European dictatorship. Despite heavy business campaign spending attacking Roosevelt relentlessly, American voters rejected their message decisively in the massive 1936 landslide election.</p>"
         },
         {
           "id": "igcse_edexcel_usa_l12_b2",
           "stage_num": 2,
           "date": "1936–1937",
           "title": "Trade Unions & the Flint Sit-Down Strike",
-          "heading": "1936–1937: Trade Unions & the Flint Sit-Down Strike",
+          "heading": "1934–1935: Radical Left Critics: Huey Long’s Share Our Wealth",
           "question": "How did the Wagner Act encourage unions and spark resistance?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p><span class=\"para-ref\">[2.1]</span> Backed by the Wagner Act, union membership surged past eight million by 1938. At General Motors in Flint, Michigan, car workers pioneered the <strong>sit-down strike</strong>—occupying assembly halls peacefully so bosses could not sneak in strikebreakers.</p>\n<p><span class=\"para-ref\">[2.2]</span> After forty-four days, giant GM surrendered and recognised the union. Still, harsh <strong>opposition from big business</strong> persisted: wealthy factory owners accused Roosevelt of trampling property rights and encouraging socialist unrest.</p>",
+          "text": "<p>[2.1] From the opposite side, radical critics argued the New Deal did far too little for starving families. Flamboyant Louisiana Senator <strong>Huey Long</strong> launched <strong>“Share Our Wealth”</strong>, promising to cap huge fortunes through taxes to give every American family a $5,000 grant and $2,000 yearly income.</p><p>[2.2] Millions joined local Long clubs nationwide, alarming White House advisers who feared a third-party challenge slicing votes in 1936. Long’s threat ended abruptly when an assassin shot him dead in September 1935—yet his fierce pressure pushed Roosevelt sharply toward bolder Second New Deal reforms.</p>",
           "image": "/images/aqa_america_opportunity/l07_cameo_flint_sit_down_strike.jpg",
           "image_alt": "Strikers sitting peacefully on car seats inside Fisher Body plant in Flint, Michigan, 1937",
           "caption": "Sit-down strikers occupying the Fisher Body plant in Flint, Michigan, 1937—testing new Wagner Act union rights (Public Domain).",
@@ -15339,17 +15339,17 @@
           "desc": "Backed by the Wagner Act, union membership surged past eight million by 1938.",
           "connective": "Wealthy opponents were only one side attacking the White House.",
           "prose_hash": "326d5b9df2",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Backed by the Wagner Act, union membership surged past eight million by 1938. At General Motors in Flint, Michigan, car workers pioneered the <strong>sit-down strike</strong>—occupying assembly halls peacefully so bosses could not sneak in strikebreakers.</p>\n<p><span class=\"para-ref\">[2.2]</span> After forty-four days, giant GM surrendered and recognised the union. Still, harsh <strong>opposition from big business</strong> persisted: wealthy factory owners accused Roosevelt of trampling property rights and encouraging socialist unrest.</p>"
+          "content": "<p>[2.1] From the opposite side, radical critics argued the New Deal did far too little for starving families. Flamboyant Louisiana Senator <strong>Huey Long</strong> launched <strong>“Share Our Wealth”</strong>, promising to cap huge fortunes through taxes to give every American family a $5,000 grant and $2,000 yearly income.</p><p>[2.2] Millions joined local Long clubs nationwide, alarming White House advisers who feared a third-party challenge slicing votes in 1936. Long’s threat ended abruptly when an assassin shot him dead in September 1935—yet his fierce pressure pushed Roosevelt sharply toward bolder Second New Deal reforms.</p>"
         },
         {
           "id": "igcse_edexcel_usa_l12_b3",
           "stage_num": 3,
           "date": "1934–1936",
           "title": "Opposition from Republicans & Big Business",
-          "heading": "1934–1936: Opposition from Republicans & Big Business",
+          "heading": "1934–1936: Father Coughlin & Dr Francis Townsend",
           "question": "Why did Republicans and big business attack Roosevelt’s spending and taxes?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Conservative <strong>Republicans</strong> and the wealthy American Liberty League fiercely condemned higher taxes on high earners and corporations. They argued Alphabet Agencies wasted taxpayer money, built crushing national debt, and destroyed rugged self-reliance.</p>\n<p><span class=\"para-ref\">[3.2]</span> Many business leaders branded FDR a “traitor to his class” and warned America was drifting toward European dictatorship. Despite lavish campaign spending, Republicans suffered an even bigger landslide loss to Roosevelt in 1936.</p>",
+          "text": "<p>[3.1] Equally forceful radio opposition came from Catholic priest <strong>Father Coughlin</strong>, broadcasting fiery weekly sermons to thirty million anxious listeners. Initially backing Roosevelt in 1933, Coughlin turned sharply hostile, blaming bankers and drifting steadily into bitter, dangerous antisemitism through his National Union for Social Justice.</p><p>[3.2] Meanwhile, <strong>Dr Francis Townsend</strong> rallied older voters behind <strong>$200 monthly</strong> pensions for citizens over sixty who spent it swiftly. His pressure helped force Roosevelt’s landmark 1935 Social Security Act.</p>",
           "image": "/images/aqa_america_opportunity/l08_cameo_wpa_theatre_poster.jpg",
           "image_alt": "WPA Federal Theatre Project poster advertising Bassa Moona African dance drama in Brooklyn",
           "caption": "WPA Federal Theatre Project poster—critics mocked arts funding as waste while supporters hailed cultural jobs (Public Domain).",
@@ -15359,17 +15359,17 @@
           "desc": "Conservative Republicans and the wealthy American Liberty League fiercely condemned higher taxes on high earners and corporations.",
           "connective": "Meanwhile, louder populist voices attacked FDR for doing far too little.",
           "prose_hash": "d126e1f0b7",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Conservative <strong>Republicans</strong> and the wealthy American Liberty League fiercely condemned higher taxes on high earners and corporations. They argued Alphabet Agencies wasted taxpayer money, built crushing national debt, and destroyed rugged self-reliance.</p>\n<p><span class=\"para-ref\">[3.2]</span> Many business leaders branded FDR a “traitor to his class” and warned America was drifting toward European dictatorship. Despite lavish campaign spending, Republicans suffered an even bigger landslide loss to Roosevelt in 1936.</p>"
+          "content": "<p>[3.1] Equally forceful radio opposition came from Catholic priest <strong>Father Coughlin</strong>, broadcasting fiery weekly sermons to thirty million anxious listeners. Initially backing Roosevelt in 1933, Coughlin turned sharply hostile, blaming bankers and drifting steadily into bitter, dangerous antisemitism through his National Union for Social Justice.</p><p>[3.2] Meanwhile, <strong>Dr Francis Townsend</strong> rallied older voters behind <strong>$200 monthly</strong> pensions for citizens over sixty who spent it swiftly. His pressure helped force Roosevelt’s landmark 1935 Social Security Act.</p>"
         },
         {
           "id": "igcse_edexcel_usa_l12_b4",
           "stage_num": 4,
           "date": "1934–1936",
           "title": "Huey Long & Father Coughlin",
-          "heading": "1934–1936: Huey Long & Father Coughlin",
+          "heading": "1935–1937: Supreme Court Clashes & Schechter Case",
           "question": "Why did Huey Long and Father Coughlin draw huge crowds demanding more?",
           "para_ref": "[4.1–4.2]",
-          "text": "<p><span class=\"para-ref\">[4.1]</span> From the radical left, Louisiana Senator <strong>Huey Long</strong> launched “Share Our Wealth,” demanding taxes cap vast fortunes to fund $5,000 grants and $2,000 annual incomes for every family. Millions cheered until an assassin shot Long dead in September 1935.</p>\n<p><span class=\"para-ref\">[4.2]</span> Equally fierce, Catholic priest <strong>Father Coughlin</strong> broadcast fiery weekly sermons to thirty million radio listeners. Turning sharply against FDR, Coughlin blamed bankers and drifted into ugly antisemitism—pushing Roosevelt to win back ordinary voters through Social Security. Alongside them, Dr <strong>Francis Townsend</strong> demanded $200 monthly pensions for over-sixties—forcing Roosevelt toward the 1935 Social Security Act.</p>",
+          "text": "<p>[4.1] Roosevelt’s sharpest institutional opposition came from nine conservative justices atop the <strong>Supreme Court</strong>. In May 1935’s famous <strong>Schechter case</strong> (the “Sick Chicken” case), justices unanimously ruled the NRA unconstitutional because federal business codes overstepped individual states’ constitutional authority.</p><p>[4.2] Months later the Court struck down the AAA farm programme too, placing the entire New Deal in sudden legal peril. Furious that unelected older judges blocked elected laws, Roosevelt prepared a dramatic constitutional gamble immediately after winning re-election across forty-six states in November 1936.</p>",
           "image": "/images/aqa_america_opportunity/l07_src_d_huey_long_speaking.jpg",
           "image_alt": "Louisiana Senator Huey Long raising his fist while delivering a speech at a microphone",
           "caption": "Senator Huey Long speaking at a microphone—his “Share Our Wealth” drive pushed FDR further left (Public Domain).",
@@ -15379,17 +15379,17 @@
           "desc": "From the radical left, Louisiana Senator Huey Long launched “Share Our Wealth,” demanding taxes cap vast fortunes to fund $5,000 grants and $2,000.",
           "connective": "Yet Roosevelt’s toughest constitutional battle came inside one marble building.",
           "prose_hash": "b5948ee5cc",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> From the radical left, Louisiana Senator <strong>Huey Long</strong> launched “Share Our Wealth,” demanding taxes cap vast fortunes to fund $5,000 grants and $2,000 annual incomes for every family. Millions cheered until an assassin shot Long dead in September 1935.</p>\n<p><span class=\"para-ref\">[4.2]</span> Equally fierce, Catholic priest <strong>Father Coughlin</strong> broadcast fiery weekly sermons to thirty million radio listeners. Turning sharply against FDR, Coughlin blamed bankers and drifted into ugly antisemitism—pushing Roosevelt to win back ordinary voters through Social Security. Alongside them, Dr <strong>Francis Townsend</strong> demanded $200 monthly pensions for over-sixties—forcing Roosevelt toward the 1935 Social Security Act.</p>"
+          "content": "<p>[4.1] Roosevelt’s sharpest institutional opposition came from nine conservative justices atop the <strong>Supreme Court</strong>. In May 1935’s famous <strong>Schechter case</strong> (the “Sick Chicken” case), justices unanimously ruled the NRA unconstitutional because federal business codes overstepped individual states’ constitutional authority.</p><p>[4.2] Months later the Court struck down the AAA farm programme too, placing the entire New Deal in sudden legal peril. Furious that unelected older judges blocked elected laws, Roosevelt prepared a dramatic constitutional gamble immediately after winning re-election across forty-six states in November 1936.</p>"
         },
         {
           "id": "igcse_edexcel_usa_l12_b5",
           "stage_num": 5,
           "date": "1935–1937",
           "title": "Supreme Court & Court-Packing Plan",
-          "heading": "1935–1937: Supreme Court & Court-Packing Plan",
+          "heading": "1937: The Failed Court-Packing Plan & Limits of Opposition",
           "question": "Why did the Schechter case spark FDR’s failed court-packing plan?",
           "para_ref": "[5.1–5.2]",
-          "text": "<p><span class=\"para-ref\">[5.1]</span> In May 1935’s <strong>Schechter case</strong> (the “Sick Chicken” case), conservative judges ruled the NRA unconstitutional because federal rules overstepped states’ rights. <strong>Supreme Court clashes</strong> soon struck down the AAA too, threatening the entire New Deal.</p>\n<p><span class=\"para-ref\">[5.2]</span> Furious, FDR floated his <strong>failed court-packing plan</strong> in 1937 to add up to six younger judges over age seventy. Congress and voters strongly rejected tampering with the Constitution—yet the frightened Court stopped striking down Social Security and Wagner laws anyway.</p>",
+          "text": "<p>[5.1] In February 1937, Roosevelt floated his controversial <strong>court-packing plan</strong>, asking Congress to add one new younger judge for every Supreme Court justice over age seventy—up to six seats. Even loyal Democrats and ordinary voters recoiled, condemning the scheme as dangerous tampering with America’s checks and balances.</p><p>[5.2] Congress defeated Roosevelt’s bill decisively, handing critics their biggest political victory. Ironically, however, the frightened Court immediately stopped striking down New Deal statutes—upholding both the Wagner Act and Social Security—protecting core reforms even while opposition slowed further bold laws.</p>",
           "image": "/images/igcse_edexcel_usa/atlas/igcse_edexcel_usa_era_3_new_deal_1933_1941.svg",
           "image_alt": "Reference Map: New Deal Agencies, Courts & Opposition Across the USA, 1933–41 (HistoryStep Cartography).",
           "caption": "Reference Map: New Deal Agencies, Courts & Opposition Across the USA, 1933–41 (HistoryStep Cartography).",
@@ -15399,7 +15399,7 @@
           "desc": "In May 1935’s Schechter case (the “Sick Chicken” case), conservative judges ruled the NRA unconstitutional because federal rules overstepped.",
           "connective": "By 1938, Americans began judging how far the whole New Deal had truly succeeded.",
           "prose_hash": "0decaeb5df",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> In May 1935’s <strong>Schechter case</strong> (the “Sick Chicken” case), conservative judges ruled the NRA unconstitutional because federal rules overstepped states’ rights. <strong>Supreme Court clashes</strong> soon struck down the AAA too, threatening the entire New Deal.</p>\n<p><span class=\"para-ref\">[5.2]</span> Furious, FDR floated his <strong>failed court-packing plan</strong> in 1937 to add up to six younger judges over age seventy. Congress and voters strongly rejected tampering with the Constitution—yet the frightened Court stopped striking down Social Security and Wagner laws anyway.</p>",
+          "content": "<p>[5.1] In February 1937, Roosevelt floated his controversial <strong>court-packing plan</strong>, asking Congress to add one new younger judge for every Supreme Court justice over age seventy—up to six seats. Even loyal Democrats and ordinary voters recoiled, condemning the scheme as dangerous tampering with America’s checks and balances.</p><p>[5.2] Congress defeated Roosevelt’s bill decisively, handing critics their biggest political victory. Ironically, however, the frightened Court immediately stopped striking down New Deal statutes—upholding both the Wagner Act and Social Security—protecting core reforms even while opposition slowed further bold laws.</p>",
           "concept_widget": {
             "layout": "pyramid",
             "placement": "post_stage_5",
@@ -15428,65 +15428,65 @@
               }
             ],
             "discussion_prompt": "Why could conservative judges stop New Deal laws more effectively than wealthy Republicans or radical radio critics?",
-            "prose_hash": "f34ea83b524a"
+            "prose_hash": "c80cca3b8704"
           }
         }
       ],
       "workbook_stages": [
         {
           "stage_num": 1,
-          "title": "WPA Jobs, Wagner Act & Social Security",
+          "title": "Conservative Critics: Republicans & Liberty League",
           "date": "1935–1936",
           "question": "How did the WPA, Wagner Act, and 1935 Social Security Act help workers?",
           "questionHeading": "How did the WPA, Wagner Act, and 1935 Social Security Act help workers?",
           "para_ref": "[1.1–1.2]",
           "step": 1,
           "heading": "How did the WPA, Wagner Act, and 1935 Social Security Act help workers?",
-          "prose_hash": "6cacd060be"
+          "prose_hash": "fe7af4f08f"
         },
         {
           "stage_num": 2,
-          "title": "Trade Unions & the Flint Sit-Down Strike",
+          "title": "Radical Left Critics: Huey Long’s Share Our Wealth",
           "date": "1936–1937",
           "question": "How did the Wagner Act encourage unions and spark resistance?",
           "questionHeading": "How did the Wagner Act encourage unions and spark resistance?",
           "para_ref": "[2.1–2.2]",
           "step": 2,
           "heading": "How did the Wagner Act encourage unions and spark resistance?",
-          "prose_hash": "326d5b9df2"
+          "prose_hash": "7a8ce623f6"
         },
         {
           "stage_num": 3,
-          "title": "Opposition from Republicans & Big Business",
+          "title": "Father Coughlin & Dr Francis Townsend",
           "date": "1934–1936",
           "question": "Why did Republicans and big business attack Roosevelt’s spending and taxes?",
           "questionHeading": "Why did Republicans and big business attack Roosevelt’s spending and taxes?",
           "para_ref": "[3.1–3.2]",
           "step": 3,
           "heading": "Why did Republicans and big business attack Roosevelt’s spending and taxes?",
-          "prose_hash": "d126e1f0b7"
+          "prose_hash": "93ff49fffc"
         },
         {
           "stage_num": 4,
-          "title": "Huey Long & Father Coughlin",
+          "title": "Supreme Court Clashes & Schechter Case",
           "date": "1934–1936",
           "question": "Why did Huey Long and Father Coughlin draw huge crowds demanding more?",
           "questionHeading": "Why did Huey Long and Father Coughlin draw huge crowds demanding more?",
           "para_ref": "[4.1–4.2]",
           "step": 4,
           "heading": "Why did Huey Long and Father Coughlin draw huge crowds demanding more?",
-          "prose_hash": "b5948ee5cc"
+          "prose_hash": "23399f5e55"
         },
         {
           "stage_num": 5,
-          "title": "Supreme Court & Court-Packing Plan",
+          "title": "The Failed Court-Packing Plan & Limits of Opposition",
           "date": "1935–1937",
           "question": "Why did the Schechter case spark FDR’s failed court-packing plan?",
           "questionHeading": "Why did the Schechter case spark FDR’s failed court-packing plan?",
           "para_ref": "[5.1–5.2]",
           "step": 5,
           "heading": "Why did the Schechter case spark FDR’s failed court-packing plan?",
-          "prose_hash": "0decaeb5df"
+          "prose_hash": "79333977bf"
         }
       ],
       "causal_domino_spine": {
@@ -15503,7 +15503,7 @@
             "desc": "Pushing further left in 1935, the Works Progress Administration (WPA) hired eight million people building roads, schools, and airports.",
             "connective": "Energised workers soon tested those brand-new union powers inside factories.",
             "step": 1,
-            "prose_hash": "6cacd060be"
+            "prose_hash": "fe7af4f08f"
           },
           {
             "stage": 2,
@@ -15515,7 +15515,7 @@
             "desc": "Backed by the Wagner Act, union membership surged past eight million by 1938.",
             "connective": "Wealthy opponents were only one side attacking the White House.",
             "step": 2,
-            "prose_hash": "326d5b9df2"
+            "prose_hash": "7a8ce623f6"
           },
           {
             "stage": 3,
@@ -15527,7 +15527,7 @@
             "desc": "Conservative Republicans and the wealthy American Liberty League fiercely condemned higher taxes on high earners and corporations.",
             "connective": "Meanwhile, louder populist voices attacked FDR for doing far too little.",
             "step": 3,
-            "prose_hash": "d126e1f0b7"
+            "prose_hash": "93ff49fffc"
           },
           {
             "stage": 4,
@@ -15539,7 +15539,7 @@
             "desc": "From the radical left, Louisiana Senator Huey Long launched “Share Our Wealth,” demanding taxes cap vast fortunes to fund $5,000 grants and $2,000 annual incomes for every family.",
             "connective": "Yet Roosevelt’s toughest constitutional battle came inside one marble building.",
             "step": 4,
-            "prose_hash": "b5948ee5cc"
+            "prose_hash": "23399f5e55"
           },
           {
             "stage": 5,
@@ -15551,7 +15551,7 @@
             "desc": "In May 1935’s Schechter case (the “Sick Chicken” case), conservative judges ruled the NRA unconstitutional because federal rules overstepped states’ rights.",
             "connective": "By 1938, Americans began judging how far the whole New Deal had truly succeeded.",
             "step": 5,
-            "prose_hash": "0decaeb5df"
+            "prose_hash": "79333977bf"
           }
         ]
       },
@@ -15712,6 +15712,12 @@
             "explanation": "New Deal agencies cut joblessness noticeably."
           },
           {
+            "stage": 1,
+            "question": "How many workers did the WPA hire on roads, schools, and arts?",
+            "answer": "Eight million workers",
+            "explanation": "Full recovery remained unfinished before war."
+          },
+          {
             "stage": 2,
             "question": "Who became the first female US Cabinet minister?",
             "answer": "Frances Perkins",
@@ -15725,27 +15731,21 @@
           },
           {
             "stage": 3,
-            "question": "Who championed the 1934 Indian New Deal?",
-            "answer": "John Collier",
-            "explanation": "He directed the Bureau of Indian Affairs."
-          },
-          {
-            "stage": 3,
-            "question": "What did the 1934 Indian Reorganization Act stop?",
-            "answer": "Forced land allotment",
-            "explanation": "It revived tribal councils and cultural pride."
-          },
-          {
-            "stage": 4,
-            "question": "How many Americans stayed unemployed in 1939?",
-            "answer": "About 9 million",
-            "explanation": "Full recovery remained unfinished before war."
+            "question": "How many Americans remained unemployed as late as 1939?",
+            "answer": "Nine million",
+            "explanation": "AAA cheques mainly helped bigger landowners."
           },
           {
             "stage": 4,
             "question": "When did British war orders reopen idle US steel mills?",
             "answer": "1939",
             "explanation": "European rearmament ignited industrial hiring."
+          },
+          {
+            "stage": 4,
+            "question": "When did Congress pass the Lend-Lease Act?",
+            "answer": "March 1941",
+            "explanation": "It sent billions in arms and food to Allies."
           },
           {
             "stage": 5,
@@ -15760,9 +15760,9 @@
             "explanation": "Wartime demand wiped out idle capacity."
           },
           {
-            "stage": 1,
+            "stage": 3,
             "question": "What triggered the sharp 1937 recession?",
-            "answer": "Roosevelt cut spending",
+            "answer": "Roosevelt slashed federal spending",
             "explanation": "Two million lost jobs again quickly."
           }
         ]
@@ -15770,91 +15770,91 @@
       "quiz": [
         {
           "id": "igcse_edexcel_usa_l12_mcq_1",
-          "stage": 2,
-          "question": "How many Americans did the WPA employ overall?",
+          "stage": 1,
+          "question": "Which wealthy group warned Alphabet Agencies built crushing national debt?",
           "options": [
-            "Eight million",
-            "Two hundred thousand",
-            "Twenty million",
-            "One million"
+            "American Liberty League",
+            "National Union for Social Justice",
+            "Share Our Wealth clubs",
+            "Supreme Court justices"
           ],
           "correct": 0,
-          "answer": "Eight million",
+          "answer": "American Liberty League",
           "explanation": "Workers built roads, schools, and airports."
         },
         {
           "id": "igcse_edexcel_usa_l12_mcq_2",
           "stage": 1,
-          "question": "Which unusual group did the WPA also pay?",
+          "question": "What did business leaders mock New Deal jobs as?",
           "options": [
             "Wall Street brokers",
             "Foreign ship captains",
             "Army generals",
-            "Artists, writers, actors"
+            "Wasteful boondoggling"
           ],
           "correct": 3,
-          "answer": "Artists, writers, actors",
+          "answer": "Wasteful boondoggling",
           "explanation": "Critics mocked projects as “boondoggling.”"
         },
         {
           "id": "igcse_edexcel_usa_l12_mcq_3",
-          "stage": 2,
-          "question": "What did the 1935 Wagner Act guarantee workers?",
+          "stage": 4,
+          "question": "How many conservative justices sat atop the Supreme Court opposing Roosevelt?",
           "options": [
-            "Trade-union rights",
-            "Lower import tariffs",
-            "Free college fees",
-            "Fixed home rents"
+            "Nine conservative justices",
+            "Five liberal justices",
+            "Twelve elected senators",
+            "Six new younger judges"
           ],
           "correct": 0,
-          "answer": "Trade-union rights",
+          "answer": "Nine conservative justices",
           "explanation": "Employers could not punish union organising."
         },
         {
           "id": "igcse_edexcel_usa_l12_mcq_4",
-          "stage": 2,
-          "question": "What famous 1937 strike hit General Motors?",
+          "stage": 4,
+          "question": "Across how many states did Roosevelt win re-election in November 1936?",
           "options": [
-            "Bonus Army march",
-            "Scopes Monkey Trial",
-            "Flint sit-down strike",
-            "Palmer Raid"
+            "Forty-six states",
+            "Thirty-two states",
+            "Twenty-five states",
+            "Forty-eight states"
           ],
           "correct": 2,
-          "answer": "Flint sit-down strike",
+          "answer": "Forty-six states",
           "explanation": "Workers peacefully occupied factory floors."
         },
         {
           "id": "igcse_edexcel_usa_l12_mcq_5",
-          "stage": 1,
-          "question": "What did the 1935 Social Security Act introduce?",
+          "stage": 3,
+          "question": "What plan did Dr Francis Townsend demand for citizens over sixty?",
           "options": [
-            "Federal pensions & aid",
+            "200 monthly",
             "Alcohol bans",
             "High import duties",
             "Free cars & radios"
           ],
           "correct": 0,
-          "answer": "Federal pensions & aid",
+          "answer": "200 monthly",
           "explanation": "It launched old-age and jobless support."
         },
         {
           "id": "igcse_edexcel_usa_l12_mcq_6",
           "stage": 1,
-          "question": "Which groups were excluded from early Social Security?",
+          "question": "What harsh insult did business leaders brand FDR for backing New Deal taxes?",
           "options": [
-            "Bank managers",
-            "Railroad clerks",
-            "Steel mill bosses",
-            "Farmhands and maids"
+            "Traitor to his class",
+            "Kingfish of Louisiana",
+            "Friend of big steel",
+            "Enemy of the banks"
           ],
           "correct": 3,
-          "answer": "Farmhands and maids",
+          "answer": "Traitor to his class",
           "explanation": "Southern Democrats insisted on exemptions."
         },
         {
           "id": "igcse_edexcel_usa_l12_mcq_7",
-          "stage": 3,
+          "stage": 1,
           "question": "Which wealthy group attacked FDR over taxes and debt?",
           "options": [
             "Civilian Corps",
@@ -15868,7 +15868,7 @@
         },
         {
           "id": "igcse_edexcel_usa_l12_mcq_8",
-          "stage": 4,
+          "stage": 2,
           "question": "What was Huey Long’s famous slogan?",
           "options": [
             "Rugged Individualism",
@@ -15882,21 +15882,21 @@
         },
         {
           "id": "igcse_edexcel_usa_l12_mcq_9",
-          "stage": 4,
+          "stage": 2,
           "question": "How did Huey Long’s challenge end in September 1935?",
           "options": [
-            "Shot dead by assassin",
+            "Assassin shot him dead",
             "Lost court election",
             "Moved abroad",
             "Joined FDR’s cabinet"
           ],
           "correct": 0,
-          "answer": "Shot dead by assassin",
+          "answer": "Assassin shot him dead",
           "explanation": "His club briefly threatened 1936 votes."
         },
         {
           "id": "igcse_edexcel_usa_l12_mcq_10",
-          "stage": 4,
+          "stage": 3,
           "question": "How many radio listeners tuned in to Father Coughlin?",
           "options": [
             "Two million",
@@ -15910,7 +15910,7 @@
         },
         {
           "id": "igcse_edexcel_usa_l12_mcq_11",
-          "stage": 5,
+          "stage": 4,
           "question": "Which 1935 court ruling struck down the NRA?",
           "options": [
             "Scopes case",
@@ -15938,7 +15938,7 @@
         },
         {
           "id": "igcse_edexcel_usa_l12_mcq_13",
-          "stage": 5,
+          "stage": 4,
           "question": "Which second major agency did the Court overturn?",
           "options": [
             "The TVA",
@@ -15970,12 +15970,12 @@
           "question": "How did Congress react to FDR’s court-packing plan?",
           "options": [
             "Fired all nine judges",
-            "Firmly rejected it",
+            "Defeated Roosevelt’s bill decisively",
             "Passed it in one day",
             "Resigned in protest"
           ],
           "correct": 1,
-          "answer": "Firmly rejected it",
+          "answer": "Defeated Roosevelt’s bill decisively",
           "explanation": "Even loyal Democrats feared lost checks."
         },
         {
@@ -15994,49 +15994,49 @@
         },
         {
           "id": "igcse_edexcel_usa_l12_mcq_17",
-          "stage": 3,
-          "question": "Who won the 1936 presidential election?",
+          "stage": 1,
+          "question": "How did voters respond to business attacks on Roosevelt in the 1936 election?",
           "options": [
-            "Herbert Hoover",
-            "Republican nominee",
-            "Huey Long",
-            "FDR in bigger landslide"
+            "Rejected their message decisively",
+            "Elected a conservative Republican",
+            "Backed Huey Long instead",
+            "Split the Congress evenly"
           ],
           "correct": 3,
-          "answer": "FDR in bigger landslide",
+          "answer": "Rejected their message decisively",
           "explanation": "Democrats carried 46 of 48 states."
         },
         {
           "id": "igcse_edexcel_usa_l12_mcq_18",
-          "stage": 3,
-          "question": "What criticism did Republicans make of the WPA?",
+          "stage": 2,
+          "question": "How much yearly income did Huey Long promise every American family under Share Our Wealth?",
           "options": [
-            "Wasted cash and debt",
-            "Blocked city bridges",
-            "Supported big business",
-            "Cut taxes too fast"
+            "2,000 yearly income",
+            "200 monthly pension",
+            "50,000 business loan",
+            "500 tax rebate"
           ],
           "correct": 0,
-          "answer": "Wasted cash and debt",
+          "answer": "2,000 yearly income",
           "explanation": "Conservatives feared permanent welfare."
         },
         {
           "id": "igcse_edexcel_usa_l12_mcq_19",
-          "stage": 1,
-          "question": "What landmark 1935 law protected workers’ pensions?",
+          "stage": 3,
+          "question": "Which landmark 1935 law did Dr Francis Townsend’s pension campaign directly help force?",
           "options": [
-            "Volstead Act",
-            "Social Security Act",
-            "Emergency Quota Act",
-            "Fordney Tariff"
+            "1935 Social Security Act",
+            "Emergency Banking Act",
+            "Wagner Act",
+            "Lend-Lease Act"
           ],
           "correct": 1,
-          "answer": "Social Security Act",
+          "answer": "1935 Social Security Act",
           "explanation": "It created old-age and jobless benefits."
         },
         {
           "id": "igcse_edexcel_usa_l12_mcq_20",
-          "stage": 4,
+          "stage": 3,
           "question": "Which doctor campaigned for $200 monthly pensions for Americans over 60?",
           "options": [
             "Father Coughlin",
@@ -16050,7 +16050,7 @@
         }
       ],
       "exam_practice": {
-        "tariff_summary": "4HI1/02 Opt A4: 6m Features • 8m Cross-Ref • 16m Interpretation (0 SPaG)",
+        "tariff_summary": "4HI1/02 Opt A3: 6m Features • 8m Cross-Ref • 16m Interpretation (0 SPaG)",
         "questions": [
           {
             "type": "igcse_edexcel_features_6",

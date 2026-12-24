@@ -1,18 +1,18 @@
 {
   "unitId": "igcse_edexcel_usa",
   "schemaVersion": 2,
-  "optionCode": "4HI1/02 Opt A4",
+  "optionCode": "4HI1/02 Opt A3",
   "paperType": "Pearson Edexcel 4HI1 Historical Investigation",
-  "paperLabel": "Paper 2A Opt A4 (30m: 6m features, 8m cross-ref, 16m interpretation) • Zero SPaG",
+  "paperLabel": "Paper 2A Opt A3 (30m: 6m features, 8m cross-ref, 16m interpretation) • Zero SPaG",
   "courseTitle": "The USA, 1918–41",
   "examDateBoundary": "1918–1941 (Syllabus 2027–2029)",
   "disclaimer": "Independent educational resource aligned to Pearson Edexcel International GCSE History (4HI1) — not endorsed by Pearson.",
-  "contextBoundaryNote": "Option A4 covers 1918–1941 strictly across KT1–KT5 (stop at December 1941 — no post-1941 WWII campaigns or Civil Rights Act 1964). Zero SPaG marks apply.",
+  "contextBoundaryNote": "Option A3 covers 1918–1941 strictly across KT1–KT5 (stop at December 1941 — no post-1941 WWII campaigns or Civil Rights Act 1964). Zero SPaG marks apply.",
   "root": {
     "id": "igcse_edexcel_usa",
     "tier": 0,
     "label": "The USA, 1918–41",
-    "subLabel": "Edexcel 4HI1/02 Opt A4",
+    "subLabel": "Edexcel 4HI1/02 Opt A3",
     "dateChip": "1918–1941",
     "gloss": "How did the United States move from 1920s boom and sharp social tensions to the Great Depression and New Deal by 1941?",
     "children": [
@@ -303,6 +303,16 @@
                     "gloss": "For women , breakthroughs stood beside stubborn barriers. (WPA, Social Security Act, and impact on recovery)"
                   }
                 ]
+              },
+              {
+                "id": "igcse_edexcel_usa_add_fdic_glass_steagall",
+                "tier": 3,
+                "label": "FDIC & Glass-Steagall",
+                "dateChip": "1933",
+                "lessonIndex": 9,
+                "stageIndex": 0,
+                "searchTerm": "FDIC & Glass-Steagall",
+                "gloss": "Guaranteed ordinary bank deposits and separated savings from Wall Street speculation."
               }
             ]
           }

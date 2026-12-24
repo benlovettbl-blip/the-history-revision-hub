@@ -1852,7 +1852,7 @@
           "heading": "1919: Arguments That Versailles Was Justified",
           "question": "Why did supporters believe the Treaty of Versailles was justified at the time?",
           "para_ref": "[5.1–5.2]",
-          "text": "<p><p><span class=\"para-ref\">[5.1]</span> Supporters countered that Versailles could be <strong>justified</strong> in 1919. They pointed to the brutal Treaty of Brest-Litovsk that Germany had forced on Russia in March 1918, seizing a third of Russia’s population and vast farmland. Compared with Germany’s own peace terms, Allied rules looked far milder.</p></p>\n<p><p><span class=\"para-ref\">[5.2]</span> Furthermore, Germany’s factories and farms remained physically intact, whereas France and Belgium lay in ruins. Reparations aimed to repair real Allied damage, and Allied emotions ran raw after ten million deaths. Whether Versailles was truly fair—or tragically flawed—remains one of the sharpest debates of the twentieth century.</p></p>",
+          "text": "<p>[5.1] Supporters argued over whether the Treaty of Versailles <strong>could be justified</strong> in 1919. They pointed to Germany’s harsh Treaty of Brest-Litovsk imposed on Russia in 1918, while Germany’s factories survived intact compared with ruined France and Belgium. Reparations aimed to repair real Allied devastation after ten million deaths.</p><p>[5.2] Parallel peace treaties also redrew Central Europe and the Middle East: <strong>Saint-Germain</strong> broke up Austria, Neuilly shrank Bulgaria, and Trianon cost Hungary two-thirds of its land. After Ottoman resistance overturned 1920’s harsh <strong>Sèvres</strong> treaty, the 1923 <strong>Treaty of Lausanne</strong> recognised modern Turkey.</p>",
           "image": "/images/aqa_conflict_interwar/l03_b4_masaryk_czechoslovakia_1918.jpg",
           "image_alt": "Tomáš Masaryk addressing crowds supporting Czechoslovak independence in 1918",
           "caption": "President Tomáš Masaryk of newly independent Czechoslovakia—for new nations freed from old empires, the 1919 settlement delivered hope (Public Domain).",
@@ -1862,7 +1862,7 @@
           "desc": "Supporters countered that Versailles could be justified in 1919.",
           "connective": "Next, see how the League of Nations tried to keep this fragile peace.",
           "prose_hash": "a77383805f",
-          "content": "<p><p><span class=\"para-ref\">[5.1]</span> Supporters countered that Versailles could be <strong>justified</strong> in 1919. They pointed to the brutal Treaty of Brest-Litovsk that Germany had forced on Russia in March 1918, seizing a third of Russia’s population and vast farmland. Compared with Germany’s own peace terms, Allied rules looked far milder.</p></p>\n<p><p><span class=\"para-ref\">[5.2]</span> Furthermore, Germany’s factories and farms remained physically intact, whereas France and Belgium lay in ruins. Reparations aimed to repair real Allied damage, and Allied emotions ran raw after ten million deaths. Whether Versailles was truly fair—or tragically flawed—remains one of the sharpest debates of the twentieth century.</p></p>",
+          "content": "<p>[5.1] Supporters argued over whether the Treaty of Versailles <strong>could be justified</strong> in 1919. They pointed to Germany’s harsh Treaty of Brest-Litovsk imposed on Russia in 1918, while Germany’s factories survived intact compared with ruined France and Belgium. Reparations aimed to repair real Allied devastation after ten million deaths.</p><p>[5.2] Parallel peace treaties also redrew Central Europe and the Middle East: <strong>Saint-Germain</strong> broke up Austria, Neuilly shrank Bulgaria, and Trianon cost Hungary two-thirds of its land. After Ottoman resistance overturned 1920’s harsh <strong>Sèvres</strong> treaty, the 1923 <strong>Treaty of Lausanne</strong> recognised modern Turkey.</p>",
           "concept_widget": {
             "layout": "clash",
             "placement": "post_stage_5",
@@ -1896,7 +1896,7 @@
             ],
             "outcome": "Versailles answered Allied grievances on paper yet bred deep German bitterness that shook Weimar democracy until 1923.",
             "discussion_prompt": "Does comparing Versailles with the 1918 Treaty of Brest-Litovsk make the Allied peace terms seem fair?",
-            "prose_hash": "44991510cc36"
+            "prose_hash": "b39a7ba3e12d"
           }
         }
       ],
@@ -1954,7 +1954,7 @@
           "para_ref": "[5.1–5.2]",
           "step": 5,
           "heading": "Why did supporters believe the Treaty of Versailles was justified at the time?",
-          "prose_hash": "a77383805f"
+          "prose_hash": "86f63c345b"
         }
       ],
       "causal_domino_spine": {
@@ -2019,7 +2019,7 @@
             "desc": "Supporters countered that Versailles could be justified in 1919.",
             "connective": "Next, see how the League of Nations tried to keep this fragile peace.",
             "step": 5,
-            "prose_hash": "a77383805f"
+            "prose_hash": "86f63c345b"
           }
         ]
       },
@@ -3135,7 +3135,7 @@
           "heading": "1920–1921: Vilna & the Aaland Islands",
           "question": "Why did the League succeed in the Aaland Islands yet fail in Vilna?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p><p><span class=\"para-ref\">[2.1]</span> Early <strong>peacekeeping</strong> showed sharp contrast. In 1920, Polish troops seized <strong>Vilna</strong>, the capital of Lithuania. When Lithuania appealed, the League protested—yet France backed Poland as a barrier against Germany and Russia, while Britain refused to send troops. Poland kept Vilna, exposing great-power self-interest.</p></p>\n<p><p><span class=\"para-ref\">[2.2]</span> By contrast, in the <strong>Aaland Islands</strong> (1920–21), Sweden and Finland both claimed the Baltic archipelago. Both small nations agreed to accept League mediation. The League awarded the islands to Finland while guaranteeing Swedish cultural rights and banning forts. Both sides obeyed peacefully.</p></p>",
+          "text": "<p>[2.1] Early peacekeeping showed sharp contrasts. In 1920, Polish troops seized <strong>Vilna</strong>, Lithuania’s capital; France backed Poland and Britain refused action, exposing great-power self-interest. By contrast, Sweden and Finland obeyed League mediation over the <strong>Aaland Islands</strong>, granting Finland sovereignty with guaranteed Swedish rights.</p><p>[2.2] In 1921, the League tackled disputed industrial <strong>Upper Silesia</strong> between Germany and Poland. Following a close plebiscite, Geneva partitioned the region fairly along local voting lines while protecting minority schools and coal shipments—delivering one of the League’s strongest early peacekeeping successes.</p>",
           "image": "/images/aqa_conflict_interwar/l05_b3_peace_palace_hague.jpg",
           "image_alt": "The Peace Palace at The Hague, home of the Permanent Court of International Justice",
           "caption": "The Peace Palace at The Hague, housing the Permanent Court of International Justice (Public Domain).",
@@ -3145,7 +3145,7 @@
           "desc": "Early peacekeeping showed sharp contrast.",
           "connective": "Soon Italy tested the League even more bluntly.",
           "prose_hash": "0d2bd3657e",
-          "content": "<p><p><span class=\"para-ref\">[2.1]</span> Early <strong>peacekeeping</strong> showed sharp contrast. In 1920, Polish troops seized <strong>Vilna</strong>, the capital of Lithuania. When Lithuania appealed, the League protested—yet France backed Poland as a barrier against Germany and Russia, while Britain refused to send troops. Poland kept Vilna, exposing great-power self-interest.</p></p>\n<p><p><span class=\"para-ref\">[2.2]</span> By contrast, in the <strong>Aaland Islands</strong> (1920–21), Sweden and Finland both claimed the Baltic archipelago. Both small nations agreed to accept League mediation. The League awarded the islands to Finland while guaranteeing Swedish cultural rights and banning forts. Both sides obeyed peacefully.</p></p>"
+          "content": "<p>[2.1] Early peacekeeping showed sharp contrasts. In 1920, Polish troops seized <strong>Vilna</strong>, Lithuania’s capital; France backed Poland and Britain refused action, exposing great-power self-interest. By contrast, Sweden and Finland obeyed League mediation over the <strong>Aaland Islands</strong>, granting Finland sovereignty with guaranteed Swedish rights.</p><p>[2.2] In 1921, the League tackled disputed industrial <strong>Upper Silesia</strong> between Germany and Poland. Following a close plebiscite, Geneva partitioned the region fairly along local voting lines while protecting minority schools and coal shipments—delivering one of the League’s strongest early peacekeeping successes.</p>"
         },
         {
           "id": "cie_20c_core_l3_b3",
@@ -3175,7 +3175,7 @@
           "heading": "1925: The Bulgarian Crisis",
           "question": "Why did the League succeed in Bulgaria in 1925?",
           "para_ref": "[4.1–4.2]",
-          "text": "<p><p><span class=\"para-ref\">[4.1]</span> In October 1925, Greek soldiers invaded <strong>Bulgaria</strong> after a deadly border shootout between sentries. Bulgaria obeyed the League Covenant: it did not fight back and immediately telegraphed Geneva for help.</p></p>\n<p><p><span class=\"para-ref\">[4.2]</span> This time the League moved rapidly. The Council ordered Greece to withdraw and sent observers to inspect the frontier. Condemned unanimously by the great powers, Greece pulled out and paid £45,000 in compensation. Bulgaria praised the League—yet Greeks noted a clear double standard: strong Italy went unpunished at Corfu, whereas smaller Greece was fined promptly.</p></p>",
+          "text": "<p>[4.1] In October 1925, Greek soldiers invaded <strong>Bulgaria</strong> after a deadly border shootout. Bulgaria obeyed the Covenant by refusing to fight back and telegraphing the League in Geneva immediately. Unanimously condemned by great powers, Greece withdrew and paid £45,000 compensation—though Greeks resented a clear double standard compared with Italy at Corfu.</p><p>[4.2] Wider diplomacy also briefly eased European tension outside Geneva. America’s 1924 <strong>Dawes Plan</strong> stabilised German reparations, and the 1925 <strong>Locarno Pact</strong> guaranteed western borders. Later, 1928’s <strong>Kellogg-Briand Pact</strong> condemned war and the 1929 <strong>Young Plan</strong> eased debts before depression struck.</p>",
           "image": "/images/aqa_conflict_interwar/ki_aristide_briand.jpg",
           "image_alt": "Portrait of French Foreign Minister Aristide Briand",
           "caption": "French Foreign Minister Aristide Briand, who chaired the League Council response to the 1925 Bulgaria crisis (Public Domain).",
@@ -3185,7 +3185,7 @@
           "desc": "In October 1925, Greek soldiers invaded Bulgaria after a deadly border shootout between sentries.",
           "connective": "Away from borders, the League quietly changed millions of lives.",
           "prose_hash": "bb6c0c9d15",
-          "content": "<p><p><span class=\"para-ref\">[4.1]</span> In October 1925, Greek soldiers invaded <strong>Bulgaria</strong> after a deadly border shootout between sentries. Bulgaria obeyed the League Covenant: it did not fight back and immediately telegraphed Geneva for help.</p></p>\n<p><p><span class=\"para-ref\">[4.2]</span> This time the League moved rapidly. The Council ordered Greece to withdraw and sent observers to inspect the frontier. Condemned unanimously by the great powers, Greece pulled out and paid £45,000 in compensation. Bulgaria praised the League—yet Greeks noted a clear double standard: strong Italy went unpunished at Corfu, whereas smaller Greece was fined promptly.</p></p>"
+          "content": "<p>[4.1] In October 1925, Greek soldiers invaded <strong>Bulgaria</strong> after a deadly border shootout. Bulgaria obeyed the Covenant by refusing to fight back and telegraphing the League in Geneva immediately. Unanimously condemned by great powers, Greece withdrew and paid £45,000 compensation—though Greeks resented a clear double standard compared with Italy at Corfu.</p><p>[4.2] Wider diplomacy also briefly eased European tension outside Geneva. America’s 1924 <strong>Dawes Plan</strong> stabilised German reparations, and the 1925 <strong>Locarno Pact</strong> guaranteed western borders. Later, 1928’s <strong>Kellogg-Briand Pact</strong> condemned war and the 1929 <strong>Young Plan</strong> eased debts before depression struck.</p>"
         },
         {
           "id": "cie_20c_core_l3_b5",
@@ -3240,7 +3240,7 @@
               }
             ],
             "discussion_prompt": "Why did the League succeed in humanitarian work and the Aaland Islands yet fail over Vilna and Corfu?",
-            "prose_hash": "f687d29e64ae"
+            "prose_hash": "0c614a5ee6b1"
           }
         }
       ],
@@ -3265,7 +3265,7 @@
           "para_ref": "[2.1–2.2]",
           "step": 2,
           "heading": "Why did the League succeed in the Aaland Islands yet fail in Vilna?",
-          "prose_hash": "0d2bd3657e"
+          "prose_hash": "f6bdcd575b"
         },
         {
           "stage_num": 3,
@@ -3287,7 +3287,7 @@
           "para_ref": "[4.1–4.2]",
           "step": 4,
           "heading": "Why did the League succeed in Bulgaria in 1925?",
-          "prose_hash": "bb6c0c9d15"
+          "prose_hash": "9b31f68f45"
         },
         {
           "stage_num": 5,
@@ -3327,7 +3327,7 @@
             "desc": "Early peacekeeping showed sharp contrast.",
             "connective": "Soon Italy tested the League even more bluntly.",
             "step": 2,
-            "prose_hash": "0d2bd3657e"
+            "prose_hash": "f6bdcd575b"
           },
           {
             "stage": 3,
@@ -3351,7 +3351,7 @@
             "desc": "In October 1925, Greek soldiers invaded Bulgaria after a deadly border shootout between sentries.",
             "connective": "Away from borders, the League quietly changed millions of lives.",
             "step": 4,
-            "prose_hash": "bb6c0c9d15"
+            "prose_hash": "9b31f68f45"
           },
           {
             "stage": 5,
@@ -3763,13 +3763,13 @@
           "stage": 4,
           "question": "Why did Greeks call the 1925 Bulgaria ruling unfair?",
           "options": [
-            "Big Italy escaped punishment at Corfu while small Greece was fined",
+            "Clear double standard compared with Italy at Corfu",
             "Greece had not crossed any border",
             "Bulgaria was not in Europe",
             "The League rewarded Greece with land"
           ],
           "correct": 0,
-          "answer": "Big Italy escaped punishment at Corfu while small Greece was fined",
+          "answer": "Clear double standard compared with Italy at Corfu",
           "explanation": "Comparing Corfu and Bulgaria highlighted double standards."
         },
         {
@@ -3863,11 +3863,11 @@
           "options": [
             "Failed in both without mediation",
             "Handed both territories to Germany",
-            "Settled the Aaland Islands peacefully yet failed over Vilna",
+            "Swedes and Finns obeyed mediation, whereas Polish troops seized Vilna",
             "Sent troops to crush Poland in 1920"
           ],
           "correct": 2,
-          "answer": "Settled the Aaland Islands peacefully yet failed over Vilna",
+          "answer": "Swedes and Finns obeyed mediation, whereas Polish troops seized Vilna",
           "explanation": "Early peacekeeping succeeded with smaller willing states but failed when major powers took sides."
         }
       ],
@@ -4460,7 +4460,7 @@
           "heading": "1929–1931: Impact of the Great Depression",
           "question": "How did the Great Depression make the League’s work far harder?",
           "para_ref": "[1.1–1.2]",
-          "text": "<p><p><span class=\"para-ref\">[1.1]</span> In October 1929, the Wall Street Crash triggered the <strong>Great Depression</strong> across the 1930s. Factories closed, banks collapsed, and millions lost jobs across America, Europe, and Asia. Nations stopped cooperating and rushed to protect their own trade with high tariffs.</p></p>\n<p><p><span class=\"para-ref\">[1.2]</span> The crisis damaged the <strong>League of Nations</strong> in two ways. First, Britain and France refused to cut lucrative exports by imposing trade sanctions on aggressors. Second, voters turned to fierce nationalists in Germany, Italy, and Japan who promised jobs and glory through foreign conquest.</p></p>",
+          "text": "<p>[1.1] In October 1929, the Wall Street Crash triggered the <strong>Great Depression</strong> across the 1930s. Factories closed, banks collapsed, and high tariffs shattered world trade. Britain and France refused to cut precious exports by imposing trade sanctions on aggressors, while voters turned toward fierce nationalists promising jobs through foreign conquest.</p><p>[1.2] Global failure deepened during the League’s 1932–33 <strong>World Disarmament Conference</strong>. Nations refused to disarm while fearing neighbours; when Britain and France rejected German equality in weapons, Adolf Hitler stormed out in October 1933—killing disarmament hopes permanently.</p>",
           "image": "/images/aqa_conflict_interwar/l07_b4_wall_street_crash_1929.jpg",
           "image_alt": "Anxious crowds outside the New York Stock Exchange during the Wall Street Crash of October 1929",
           "caption": "Crowds outside Wall Street in October 1929. Economic collapse killed the spirit of international cooperation (Public Domain).",
@@ -4470,7 +4470,7 @@
           "desc": "In October 1929, the Wall Street Crash triggered the Great Depression across the 1930s.",
           "connective": "Japan launched the first shattering test in 1931.",
           "prose_hash": "94f9dac5fa",
-          "content": "<p><p><span class=\"para-ref\">[1.1]</span> In October 1929, the Wall Street Crash triggered the <strong>Great Depression</strong> across the 1930s. Factories closed, banks collapsed, and millions lost jobs across America, Europe, and Asia. Nations stopped cooperating and rushed to protect their own trade with high tariffs.</p></p>\n<p><p><span class=\"para-ref\">[1.2]</span> The crisis damaged the <strong>League of Nations</strong> in two ways. First, Britain and France refused to cut lucrative exports by imposing trade sanctions on aggressors. Second, voters turned to fierce nationalists in Germany, Italy, and Japan who promised jobs and glory through foreign conquest.</p></p>"
+          "content": "<p>[1.1] In October 1929, the Wall Street Crash triggered the <strong>Great Depression</strong> across the 1930s. Factories closed, banks collapsed, and high tariffs shattered world trade. Britain and France refused to cut precious exports by imposing trade sanctions on aggressors, while voters turned toward fierce nationalists promising jobs through foreign conquest.</p><p>[1.2] Global failure deepened during the League’s 1932–33 <strong>World Disarmament Conference</strong>. Nations refused to disarm while fearing neighbours; when Britain and France rejected German equality in weapons, Adolf Hitler stormed out in October 1933—killing disarmament hopes permanently.</p>"
         },
         {
           "id": "cie_20c_core_l4_b2",
@@ -4584,7 +4584,7 @@
               }
             ],
             "discussion_prompt": "Did the Manchurian Crisis or the Abyssinian Crisis do more to destroy faith in the League of Nations?",
-            "prose_hash": "b544d6a06a8f"
+            "prose_hash": "f171d2df580b"
           }
         }
       ],
@@ -4598,7 +4598,7 @@
           "para_ref": "[1.1–1.2]",
           "step": 1,
           "heading": "How did the Great Depression make the League’s work far harder?",
-          "prose_hash": "94f9dac5fa"
+          "prose_hash": "7f6381e93d"
         },
         {
           "stage_num": 2,
@@ -4659,7 +4659,7 @@
             "desc": "In October 1929, the Wall Street Crash triggered the Great Depression across the 1930s.",
             "connective": "Japan launched the first shattering test in 1931.",
             "step": 1,
-            "prose_hash": "94f9dac5fa"
+            "prose_hash": "7f6381e93d"
           },
           {
             "stage": 2,
@@ -4956,10 +4956,10 @@
             "All tariffs were abolished",
             "The League banned all ships",
             "Countries had too much surplus cash",
-            "Nations rushed to protect their own economies"
+            "Britain and France refused to cut precious exports"
           ],
           "correct": 3,
-          "answer": "Nations rushed to protect their own economies",
+          "answer": "Britain and France refused to cut precious exports",
           "explanation": "Economic hardship made governments deeply reluctant to boycott aggressors."
         },
         {
@@ -6261,7 +6261,7 @@
           {
             "stage": 1,
             "question": "Why did the Depression hurt League economic sanctions?",
-            "answer": "Nations rushed to protect their own economies",
+            "answer": "Britain and France refused to cut precious exports",
             "explanation": "Economic hardship made governments deeply reluctant to boycott aggressors."
           },
           {
@@ -7176,7 +7176,7 @@
           "heading": "Mar 1939: Invasion of Czechoslovakia & End of Appeasement",
           "question": "Why did the March 1939 invasion of Czechoslovakia end appeasement?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p><p><span class=\"para-ref\">[3.1]</span> On 15 March 1939, German troops rolled into Prague and seized the rest of <strong>Czechoslovakia</strong>. This invasion crossed a decisive moral line. Unlike Austria or the Sudetenland, most Czechs were not German-speaking, shattering Hitler’s claim that he only wanted to unite Germans.</p></p>\n<p><p><span class=\"para-ref\">[3.2]</span> Chamberlain immediately realised appeasement had failed and Hitler could not be trusted. Britain and France accelerated rearmament and issued a firm military guarantee to protect Poland’s independence if Germany attacked next.</p></p>",
+          "text": "<p>[3.1] On 15 March 1939, German troops rolled into Prague and seized the rest of <strong>Czechoslovakia</strong>. This invasion crossed a decisive moral line: unlike Austria or the Sudetenland, most Czechs were not German-speaking, shattering Hitler’s claim that he merely sought to unite Germans peacefully.</p><p>[3.2] Chamberlain realised appeasement had completely failed and Hitler could never be trusted. Britain and France accelerated rearmament rapidly and issued a firm military guarantee defending Poland’s independence. Meanwhile, Germany and Italy sealed their military alliance in May 1939 with the <strong>Pact of Steel</strong>.</p>",
           "image": "/images/aqa_conflict_interwar/l11_b5_german_troops_prague_1939.jpg",
           "image_alt": "German soldiers marching into Prague in March 1939",
           "caption": "German troops occupying Prague on 15 March 1939—the moment appeasement collapsed (Public Domain).",
@@ -7186,7 +7186,7 @@
           "desc": "On 15 March 1939, German troops rolled into Prague and seized the rest of Czechoslovakia .",
           "connective": "Now both sides raced to win Stalin’s Soviet Union.",
           "prose_hash": "9873d124af",
-          "content": "<p><p><span class=\"para-ref\">[3.1]</span> On 15 March 1939, German troops rolled into Prague and seized the rest of <strong>Czechoslovakia</strong>. This invasion crossed a decisive moral line. Unlike Austria or the Sudetenland, most Czechs were not German-speaking, shattering Hitler’s claim that he only wanted to unite Germans.</p></p>\n<p><p><span class=\"para-ref\">[3.2]</span> Chamberlain immediately realised appeasement had failed and Hitler could not be trusted. Britain and France accelerated rearmament and issued a firm military guarantee to protect Poland’s independence if Germany attacked next.</p></p>"
+          "content": "<p>[3.1] On 15 March 1939, German troops rolled into Prague and seized the rest of <strong>Czechoslovakia</strong>. This invasion crossed a decisive moral line: unlike Austria or the Sudetenland, most Czechs were not German-speaking, shattering Hitler’s claim that he merely sought to unite Germans peacefully.</p><p>[3.2] Chamberlain realised appeasement had completely failed and Hitler could never be trusted. Britain and France accelerated rearmament rapidly and issued a firm military guarantee defending Poland’s independence. Meanwhile, Germany and Italy sealed their military alliance in May 1939 with the <strong>Pact of Steel</strong>.</p>"
         },
         {
           "id": "cie_20c_core_l6_b4",
@@ -7250,7 +7250,7 @@
               }
             ],
             "discussion_prompt": "Did the Munich Agreement buy Britain essential time to rearm, or make the Nazi–Soviet Pact and war inevitable?",
-            "prose_hash": "47765a829c20"
+            "prose_hash": "122d9fca73bc"
           }
         }
       ],
@@ -7286,7 +7286,7 @@
           "para_ref": "[3.1–3.2]",
           "step": 3,
           "heading": "Why did the March 1939 invasion of Czechoslovakia end appeasement?",
-          "prose_hash": "9873d124af"
+          "prose_hash": "4912c08b76"
         },
         {
           "stage_num": 4,
@@ -7349,7 +7349,7 @@
             "desc": "On 15 March 1939, German troops rolled into Prague and seized the rest of Czechoslovakia .",
             "connective": "Now both sides raced to win Stalin’s Soviet Union.",
             "step": 3,
-            "prose_hash": "9873d124af"
+            "prose_hash": "4912c08b76"
           },
           {
             "stage": 4,
@@ -8469,7 +8469,7 @@
           "heading": "1943–Feb 1945: Ideology & the Tehran and Yalta Conferences",
           "question": "Why were tensions already growing at Tehran and Yalta?",
           "para_ref": "[1.1–1.2]",
-          "text": "<p><p><span class=\"para-ref\">[1.1]</span> America’s capitalist democracy and the Soviet Union’s communist dictatorship were united only by hating Hitler. At the <strong>Tehran</strong> conference (November 1943), Stalin urged Britain and the USA to open a second front in France quickly, angered by heavy Soviet losses.</p></p>\n<p><p><span class=\"para-ref\">[1.2]</span> By the <strong>Yalta</strong> conference (February 1945), Allied victory looked near. Roosevelt, Churchill, and Stalin agreed to split Germany into four zones and form the United Nations. Yet they clashed sharply over Poland’s future borders and Stalin’s vague promise of \"free elections\" in Eastern Europe.</p></p>",
+          "text": "<p>[1.1] America’s capitalist democracy and the Soviet Union’s communist dictatorship united solely by hating Hitler. At the <strong>Tehran conference</strong> in November 1943, Stalin angrily pressed Britain and the USA to open a French second front quickly, relieving devastating Soviet battlefield losses.</p><p>[1.2] By the <strong>Yalta conference</strong> in February 1945, victory seemed near. Roosevelt, Churchill, and Stalin agreed to split Germany into four zones and launch the United Nations. Yet bitter arguments flared over Poland: Churchill backed the exiled <strong>London Poles</strong>, while Stalin backed the pro-Soviet <strong>Lublin Poles</strong> behind vague promises of free elections.</p>",
           "image": "/images/aqa_cold_war/l01_b2_yalta_big_three_1945.jpg",
           "image_alt": "Churchill, Roosevelt, and Stalin seated together at Yalta in February 1945",
           "caption": "The Grand Alliance leaders at Yalta, February 1945. Hidden beneath the smiles lay deep clashes over Poland (US Signal Corps, Public Domain).",
@@ -8479,7 +8479,7 @@
           "desc": "America’s capitalist democracy and the Soviet Union’s communist dictatorship were united only by hating Hitler.",
           "connective": "Five months later, Potsdam exposed a far sharper split.",
           "prose_hash": "350ff06a35",
-          "content": "<p><p><span class=\"para-ref\">[1.1]</span> America’s capitalist democracy and the Soviet Union’s communist dictatorship were united only by hating Hitler. At the <strong>Tehran</strong> conference (November 1943), Stalin urged Britain and the USA to open a second front in France quickly, angered by heavy Soviet losses.</p></p>\n<p><p><span class=\"para-ref\">[1.2]</span> By the <strong>Yalta</strong> conference (February 1945), Allied victory looked near. Roosevelt, Churchill, and Stalin agreed to split Germany into four zones and form the United Nations. Yet they clashed sharply over Poland’s future borders and Stalin’s vague promise of \"free elections\" in Eastern Europe.</p></p>"
+          "content": "<p>[1.1] America’s capitalist democracy and the Soviet Union’s communist dictatorship united solely by hating Hitler. At the <strong>Tehran conference</strong> in November 1943, Stalin angrily pressed Britain and the USA to open a French second front quickly, relieving devastating Soviet battlefield losses.</p><p>[1.2] By the <strong>Yalta conference</strong> in February 1945, victory seemed near. Roosevelt, Churchill, and Stalin agreed to split Germany into four zones and launch the United Nations. Yet bitter arguments flared over Poland: Churchill backed the exiled <strong>London Poles</strong>, while Stalin backed the pro-Soviet <strong>Lublin Poles</strong> behind vague promises of free elections.</p>"
         },
         {
           "id": "cie_20c_core_l7_b2",
@@ -8509,7 +8509,7 @@
           "heading": "1945–1948: Creating Soviet Satellite States",
           "question": "How did the USSR gain control of Eastern Europe by 1948?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p><p><span class=\"para-ref\">[3.1]</span> Having lost 27 million citizens fighting Germany, Stalin demanded friendly buffer states on Russia’s western border. Wherever the Red Army stayed across Eastern Europe after 1945, USSR-backed communists dismantled rival parties step by step—a tactic later dubbed salami tactics.</p></p>\n<p><p><span class=\"para-ref\">[3.2]</span> Rigged elections, secret police arrests, and forced mergers produced loyal <strong>satellite states</strong> across Poland, Romania, Bulgaria, Hungary, and East Germany. In February 1948, communists seized power in democratic Czechoslovakia too, ending the last independent multi-party government inside the Soviet sphere.</p></p>",
+          "text": "<p>[3.1] Having lost 27 million citizens defeating Nazi Germany, Stalin demanded loyal buffer states across Eastern Europe for the USSR. Wherever Red Army units remained, Soviet-backed communists dismantled rival parties step by step—a ruthless method Hungarian boss Mátyás Rákosi dubbed “salami tactics”.</p><p>[3.2] Rigged elections, secret police arrests, and forced mergers produced obedient <strong>satellite states</strong> across Poland, Romania, Bulgaria, Hungary, and East Germany. In February 1948, communists seized democratic Czechoslovakia too; popular foreign minister <strong>Jan Masaryk</strong> plunged fatally from a ministry window, extinguishing the last independent multi-party government behind Stalin’s shield.</p>",
           "image": "/images/aqa_cold_war/l02_b3_gottwald_prague_1948.jpg",
           "image_alt": "Klement Gottwald addressing crowds during the 1948 communist takeover in Prague",
           "caption": "Communist leader Klement Gottwald addressing Prague crowds in February 1948, completing Moscow’s Eastern bloc (Public Domain).",
@@ -8519,7 +8519,7 @@
           "desc": "Having lost 27 million citizens fighting Germany, Stalin demanded friendly buffer states on Russia’s western border.",
           "connective": "Winston Churchill gave this sudden division its unforgettable name.",
           "prose_hash": "7ecbc2f148",
-          "content": "<p><p><span class=\"para-ref\">[3.1]</span> Having lost 27 million citizens fighting Germany, Stalin demanded friendly buffer states on Russia’s western border. Wherever the Red Army stayed across Eastern Europe after 1945, USSR-backed communists dismantled rival parties step by step—a tactic later dubbed salami tactics.</p></p>\n<p><p><span class=\"para-ref\">[3.2]</span> Rigged elections, secret police arrests, and forced mergers produced loyal <strong>satellite states</strong> across Poland, Romania, Bulgaria, Hungary, and East Germany. In February 1948, communists seized power in democratic Czechoslovakia too, ending the last independent multi-party government inside the Soviet sphere.</p></p>"
+          "content": "<p>[3.1] Having lost 27 million citizens defeating Nazi Germany, Stalin demanded loyal buffer states across Eastern Europe for the USSR. Wherever Red Army units remained, Soviet-backed communists dismantled rival parties step by step—a ruthless method Hungarian boss Mátyás Rákosi dubbed “salami tactics”.</p><p>[3.2] Rigged elections, secret police arrests, and forced mergers produced obedient <strong>satellite states</strong> across Poland, Romania, Bulgaria, Hungary, and East Germany. In February 1948, communists seized democratic Czechoslovakia too; popular foreign minister <strong>Jan Masaryk</strong> plunged fatally from a ministry window, extinguishing the last independent multi-party government behind Stalin’s shield.</p>"
         },
         {
           "id": "cie_20c_core_l7_b4",
@@ -8549,7 +8549,7 @@
           "heading": "1948: Two Europes & Yugoslavia’s Exception",
           "question": "How complete was Soviet control over Eastern Europe by 1948?",
           "para_ref": "[5.1–5.2]",
-          "text": "<p><p><span class=\"para-ref\">[5.1]</span> By 1948, Europe stood starkly split. Behind the Iron Curtain, secret police crushed dissent and Moscow founded Cominform (1947) to discipline foreign communist parties.</p></p>\n<p><p><span class=\"para-ref\">[5.2]</span> Only Marshal Tito’s Yugoslavia resisted Stalin’s orders. Because Yugoslav partisans had freed their own country without relying on the Red Army, Tito steered an independent communist path and was expelled from Cominform in 1948. Everywhere else inside Moscow’s reach, Stalin’s grip held tightly—prompting Washington’s decisive reaction.</p></p>",
+          "text": "<p>[5.1] By 1948, Europe stood starkly split down the middle. Behind the Iron Curtain, secret police crushed dissent while Moscow created <strong>Cominform</strong> in 1947 to discipline foreign communist parties and enforce strict Kremlin loyalty against Western trade or aid.</p><p>[5.2] Only Marshal Tito’s Yugoslavia successfully defied Moscow. Because Yugoslav partisans liberated their own homeland without Red Army help, Tito steered an independent communist path and suffered expulsion from Cominform in 1948. Everywhere else across Eastern Europe, Stalin’s grip stayed tight—prompting Washington’s dramatic containment response.</p>",
           "image": "/images/aqa_cold_war/l02_b5_tito_yugoslavia_1948.jpg",
           "image_alt": "Portrait of Yugoslav leader Marshal Josip Broz Tito",
           "caption": "Marshal Josip Broz Tito of Yugoslavia, the one communist leader in Eastern Europe who defied Stalin in 1948 (Public Domain).",
@@ -8559,7 +8559,7 @@
           "desc": "By 1948, Europe stood starkly split.",
           "connective": "Next, see how US containment and Berlin pushed Europe to the brink.",
           "prose_hash": "7cf30024a5",
-          "content": "<p><p><span class=\"para-ref\">[5.1]</span> By 1948, Europe stood starkly split. Behind the Iron Curtain, secret police crushed dissent and Moscow founded Cominform (1947) to discipline foreign communist parties.</p></p>\n<p><p><span class=\"para-ref\">[5.2]</span> Only Marshal Tito’s Yugoslavia resisted Stalin’s orders. Because Yugoslav partisans had freed their own country without relying on the Red Army, Tito steered an independent communist path and was expelled from Cominform in 1948. Everywhere else inside Moscow’s reach, Stalin’s grip held tightly—prompting Washington’s decisive reaction.</p></p>",
+          "content": "<p>[5.1] By 1948, Europe stood starkly split down the middle. Behind the Iron Curtain, secret police crushed dissent while Moscow created <strong>Cominform</strong> in 1947 to discipline foreign communist parties and enforce strict Kremlin loyalty against Western trade or aid.</p><p>[5.2] Only Marshal Tito’s Yugoslavia successfully defied Moscow. Because Yugoslav partisans liberated their own homeland without Red Army help, Tito steered an independent communist path and suffered expulsion from Cominform in 1948. Everywhere else across Eastern Europe, Stalin’s grip stayed tight—prompting Washington’s dramatic containment response.</p>",
           "concept_widget": {
             "layout": "continuity",
             "placement": "post_stage_5",
@@ -8589,7 +8589,7 @@
             ],
             "continuity_anchor": "Deep ideological rivalry between American capitalism and Soviet communism never disappeared, resurfacing fiercely once Nazi Germany collapsed.",
             "discussion_prompt": "Was the breakdown of the Grand Alliance caused more by Truman’s atomic bomb secrecy or Stalin’s control of Eastern Europe?",
-            "prose_hash": "07157ea66ad7"
+            "prose_hash": "902527e254fe"
           }
         }
       ],
@@ -8603,7 +8603,7 @@
           "para_ref": "[1.1–1.2]",
           "step": 1,
           "heading": "Why were tensions already growing at Tehran and Yalta?",
-          "prose_hash": "350ff06a35"
+          "prose_hash": "5a54307b4c"
         },
         {
           "stage_num": 2,
@@ -8625,7 +8625,7 @@
           "para_ref": "[3.1–3.2]",
           "step": 3,
           "heading": "How did the USSR gain control of Eastern Europe by 1948?",
-          "prose_hash": "7ecbc2f148"
+          "prose_hash": "0c505f2436"
         },
         {
           "stage_num": 4,
@@ -8647,7 +8647,7 @@
           "para_ref": "[5.1–5.2]",
           "step": 5,
           "heading": "How complete was Soviet control over Eastern Europe by 1948?",
-          "prose_hash": "7cf30024a5"
+          "prose_hash": "81df28e0d4"
         }
       ],
       "causal_domino_spine": {
@@ -8664,7 +8664,7 @@
             "desc": "America’s capitalist democracy and the Soviet Union’s communist dictatorship were united only by hating Hitler.",
             "connective": "Five months later, Potsdam exposed a far sharper split.",
             "step": 1,
-            "prose_hash": "350ff06a35"
+            "prose_hash": "5a54307b4c"
           },
           {
             "stage": 2,
@@ -8688,7 +8688,7 @@
             "desc": "Having lost 27 million citizens fighting Germany, Stalin demanded friendly buffer states on Russia’s western border.",
             "connective": "Winston Churchill gave this sudden division its unforgettable name.",
             "step": 3,
-            "prose_hash": "7ecbc2f148"
+            "prose_hash": "0c505f2436"
           },
           {
             "stage": 4,
@@ -8712,7 +8712,7 @@
             "desc": "By 1948, Europe stood starkly split.",
             "connective": "Next, see how US containment and Berlin pushed Europe to the brink.",
             "step": 5,
-            "prose_hash": "7cf30024a5"
+            "prose_hash": "81df28e0d4"
           }
         ]
       },
@@ -8958,13 +8958,13 @@
           "stage": 1,
           "question": "Which four-zone plan was agreed at Yalta in February 1945?",
           "options": [
-            "Dividing Germany and Berlin into four Allied zones",
+            "Split Germany into four zones",
             "Giving Berlin to Japan",
             "Ending all borders",
             "Splitting France in half"
           ],
           "correct": 0,
-          "answer": "Dividing Germany and Berlin into four Allied zones",
+          "answer": "Split Germany into four zones",
           "explanation": "USA, Britain, France, and the USSR each administered one zone."
         },
         {
@@ -8988,11 +8988,11 @@
           "options": [
             "Disbanding the US Navy",
             "Banning all trade",
-            "Holding free elections in Eastern Europe",
+            "Vague promises of free elections",
             "Rebuilding Hitler’s army"
           ],
           "correct": 2,
-          "answer": "Holding free elections in Eastern Europe",
+          "answer": "Vague promises of free elections",
           "explanation": "Stalin interpreted \"free\" very differently from Western democracies."
         },
         {
@@ -9194,15 +9194,15 @@
         {
           "id": "cie_20c_core_l7_mcq_19",
           "stage": 1,
-          "question": "Which two issues caused the fiercest clashes between Allies at Yalta and Potsdam?",
+          "question": "Which country caused bitter arguments between Churchill and Stalin at Yalta?",
           "options": [
-            "Germany’s future and Poland’s borders",
+            "Poland",
             "Japan joining NATO",
             "Control of the Suez Canal",
             "Ownership of Australia and Canada"
           ],
           "correct": 0,
-          "answer": "Germany’s future and Poland’s borders",
+          "answer": "Poland",
           "explanation": "Trust fractured sharply over reparations, German zones, and free elections in Poland."
         },
         {
@@ -9822,7 +9822,7 @@
           "heading": "Jun 1948: The Berlin Blockade",
           "question": "Why did Stalin blockade West Berlin in June 1948?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p><p><span class=\"para-ref\">[2.1]</span> Western-run West Berlin sat deep inside the Soviet zone like a glowing capitalist showcase. When Britain, France, and the USA merged their German zones and introduced a new currency—the Deutschmark—in June 1948, Stalin reacted furiously without asking Moscow.</p></p>\n<p><p><span class=\"para-ref\">[2.2]</span> On 24 June 1948, Stalin launched the <strong>Berlin Blockade</strong>, cutting all roads, railways, and canals into West Berlin and shutting off electricity. He gambled that starving 2.2 million civilians would force Western Allies out of the city—or spark retreat.</p></p>",
+          "text": "<p>[2.1] Western-run West Berlin sat deep inside the Soviet zone like a glowing capitalist showcase. In June 1948, Britain, France, and the USA merged their German zones and introduced a new currency—the <strong>Deutschmark</strong>—without consulting Moscow, infuriating Joseph Stalin.</p><p>[2.2] Viewing economic revival as a dangerous threat, Stalin launched the <strong>Berlin Blockade</strong> on 24 June 1948, severing every road, railway, and canal crossing into West Berlin and cutting electricity. He gambled that starving 2.2 million civilians would force the Western Allies to abandon the city forever.</p>",
           "image": "/images/aqa_cold_war/l04_b1_deutschmark_essen_1948.jpg",
           "image_alt": "Crowds queuing in Essen to exchange old banknotes for the new Deutschmark in June 1948",
           "caption": "Germans queuing for the new Deutschmark in June 1948—the spark for Stalin’s Berlin Blockade (Bundesarchiv, CC BY-SA).",
@@ -9832,7 +9832,7 @@
           "desc": "Western-run West Berlin sat deep inside the Soviet zone like a glowing capitalist showcase.",
           "connective": "Instead of retreating—or shooting—Allied pilots took to the skies.",
           "prose_hash": "8de0d25bd3",
-          "content": "<p><p><span class=\"para-ref\">[2.1]</span> Western-run West Berlin sat deep inside the Soviet zone like a glowing capitalist showcase. When Britain, France, and the USA merged their German zones and introduced a new currency—the Deutschmark—in June 1948, Stalin reacted furiously without asking Moscow.</p></p>\n<p><p><span class=\"para-ref\">[2.2]</span> On 24 June 1948, Stalin launched the <strong>Berlin Blockade</strong>, cutting all roads, railways, and canals into West Berlin and shutting off electricity. He gambled that starving 2.2 million civilians would force Western Allies out of the city—or spark retreat.</p></p>"
+          "content": "<p>[2.1] Western-run West Berlin sat deep inside the Soviet zone like a glowing capitalist showcase. In June 1948, Britain, France, and the USA merged their German zones and introduced a new currency—the <strong>Deutschmark</strong>—without consulting Moscow, infuriating Joseph Stalin.</p><p>[2.2] Viewing economic revival as a dangerous threat, Stalin launched the <strong>Berlin Blockade</strong> on 24 June 1948, severing every road, railway, and canal crossing into West Berlin and cutting electricity. He gambled that starving 2.2 million civilians would force the Western Allies to abandon the city forever.</p>"
         },
         {
           "id": "cie_20c_core_l8_b3",
@@ -9882,7 +9882,7 @@
           "heading": "1945–1949: Assessing Cold War Responsibility",
           "question": "How do historians weigh US versus Soviet blame for starting the Cold War?",
           "para_ref": "[5.1–5.2]",
-          "text": "<p><p><span class=\"para-ref\">[5.1]</span> Early Western writers blamed Stalin: rigged elections, satellite states, and the Berlin Blockade looked like relentless communist expansion breaking Yalta’s promises.</p></p>\n<p><p><span class=\"para-ref\">[5.2]</span> Later scholars argued the USA shared heavy blame. Truman’s atomic bomb secrecy, harsh tone, Marshall Plan pressure, and unilateral Deutschmark threatened a recovering USSR that had lost 27 million citizens. Ultimately, both superpowers reacted out of deep fear and misread the other’s moves as aggressive—locking the world into Cold War.</p></p>",
+          "text": "<p>[5.1] Early Western historians blamed Stalin squarely: rigged elections, Communist satellite states, and the brutal Berlin Blockade looked like relentless expansion breaking Yalta’s free-election pledges. To Truman and Churchill, tough containment seemed vital to stop a second Munich.</p><p>[5.2] Later scholars argued the USA shared heavy responsibility. Truman’s atomic secrecy at Potsdam, harsh rhetoric, Marshall Aid leverage, and unilateral Deutschmark deeply alarmed a battered USSR rebuilding after 27 million dead. Ultimately, both superpowers acted from intense fear, misreading defensive moves as open aggression and locking Europe into Cold War.</p>",
           "image": "/images/aqa_cold_war/l04_b4_gdr_founding_1949.jpg",
           "image_alt": "Leaders proclaiming the founding of the German Democratic Republic (East Germany) in October 1949",
           "caption": "Proclamation of East Germany (GDR) in October 1949, sealing the Cold War division of Germany for forty years (Bundesarchiv, CC BY-SA).",
@@ -9892,7 +9892,7 @@
           "desc": "Early Western writers blamed Stalin: rigged elections, satellite states, and the Berlin Blockade looked like relentless communist expansion breaking Yalta’s promises.",
           "connective": "Next, containment turned hot across Korea, Cuba, and Vietnam.",
           "prose_hash": "39681e6ed0",
-          "content": "<p><p><span class=\"para-ref\">[5.1]</span> Early Western writers blamed Stalin: rigged elections, satellite states, and the Berlin Blockade looked like relentless communist expansion breaking Yalta’s promises.</p></p>\n<p><p><span class=\"para-ref\">[5.2]</span> Later scholars argued the USA shared heavy blame. Truman’s atomic bomb secrecy, harsh tone, Marshall Plan pressure, and unilateral Deutschmark threatened a recovering USSR that had lost 27 million citizens. Ultimately, both superpowers reacted out of deep fear and misread the other’s moves as aggressive—locking the world into Cold War.</p></p>",
+          "content": "<p>[5.1] Early Western historians blamed Stalin squarely: rigged elections, Communist satellite states, and the brutal Berlin Blockade looked like relentless expansion breaking Yalta’s free-election pledges. To Truman and Churchill, tough containment seemed vital to stop a second Munich.</p><p>[5.2] Later scholars argued the USA shared heavy responsibility. Truman’s atomic secrecy at Potsdam, harsh rhetoric, Marshall Aid leverage, and unilateral Deutschmark deeply alarmed a battered USSR rebuilding after 27 million dead. Ultimately, both superpowers acted from intense fear, misreading defensive moves as open aggression and locking Europe into Cold War.</p>",
           "concept_widget": {
             "layout": "clash",
             "placement": "post_stage_5",
@@ -9921,7 +9921,7 @@
             ],
             "outcome": "Both superpowers acted from deep security fears and misread each other’s moves, locking Europe into Cold War.",
             "discussion_prompt": "Was Stalin’s Berlin Blockade an act of aggressive expansion or a desperate reaction to Western actions in Germany?",
-            "prose_hash": "f5b5a568d973"
+            "prose_hash": "c6f0bea5a7d1"
           }
         }
       ],
@@ -9946,7 +9946,7 @@
           "para_ref": "[2.1–2.2]",
           "step": 2,
           "heading": "Why did Stalin blockade West Berlin in June 1948?",
-          "prose_hash": "8de0d25bd3"
+          "prose_hash": "cd337214fa"
         },
         {
           "stage_num": 3,
@@ -9979,7 +9979,7 @@
           "para_ref": "[5.1–5.2]",
           "step": 5,
           "heading": "How do historians weigh US versus Soviet blame for starting the Cold War?",
-          "prose_hash": "39681e6ed0"
+          "prose_hash": "42558235e5"
         }
       ],
       "causal_domino_spine": {
@@ -10008,7 +10008,7 @@
             "desc": "Western-run West Berlin sat deep inside the Soviet zone like a glowing capitalist showcase.",
             "connective": "Instead of retreating—or shooting—Allied pilots took to the skies.",
             "step": 2,
-            "prose_hash": "8de0d25bd3"
+            "prose_hash": "cd337214fa"
           },
           {
             "stage": 3,
@@ -10044,7 +10044,7 @@
             "desc": "Early Western writers blamed Stalin: rigged elections, satellite states, and the Berlin Blockade looked like relentless communist expansion breaking Yalta’s promises.",
             "connective": "Next, containment turned hot across Korea, Cuba, and Vietnam.",
             "step": 5,
-            "prose_hash": "39681e6ed0"
+            "prose_hash": "42558235e5"
           }
         ]
       },
@@ -10217,7 +10217,7 @@
           {
             "stage": 1,
             "question": "Which four-zone plan was agreed at Yalta in February 1945?",
-            "answer": "Dividing Germany and Berlin into four Allied zones",
+            "answer": "Split Germany into four zones",
             "explanation": "USA, Britain, France, and the USSR each administered one zone."
           },
           {
@@ -11220,7 +11220,7 @@
           "heading": "1962–1963: Aftermath of Cuba & Comparing Containment",
           "question": "What was the aftermath of the Cuban Missile Crisis for both superpowers?",
           "para_ref": "[5.1–5.2]",
-          "text": "<p><p><span class=\"para-ref\">[5.1]</span> The Cuban Missile Crisis <strong>aftermath</strong> shook both capitals. Publicly, Kennedy looked victorious while Khrushchev appeared humiliated—contributing to his removal in 1964—yet Cuba remained communist permanently. Both leaders installed a direct Moscow–Washington hotline and signed the 1963 Limited Test Ban Treaty banning open-air nuclear blasts.</p></p>\n<p><p><span class=\"para-ref\">[5.2]</span> Containment worked partially in Korea (saving the South) and bravely in Cuba (removing missiles without war), though it never rolled back existing communist regimes.</p></p>",
+          "text": "<p>[5.1] The <strong>Cuban Missile Crisis aftermath</strong> transformed superpower diplomacy overnight. Publicly, Kennedy appeared triumphant while Khrushchev looked humiliated—helping trigger Khrushchev’s removal by rivals in 1964—yet Cuba remained permanently communist just ninety miles from Florida.</p><p>[5.2] Shaken by coming close to nuclear war, leaders installed a direct Moscow–Washington hotline and signed the 1963 <strong>Limited Test Ban Treaty</strong> prohibiting open-air atomic tests. Comparing containment overall, US policy succeeded partly in Korea by preserving the South and bravely in Cuba by removing missiles without war, though it never rolled back communism.</p>",
           "image": "/images/aqa_cold_war/l10_b5_test_ban_treaty_1963.jpg",
           "image_alt": "President Kennedy signing the Limited Test Ban Treaty in 1963",
           "caption": "President Kennedy signing the 1963 Limited Test Ban Treaty—one direct legacy of the Cuban Missile Crisis (NARA, Public Domain).",
@@ -11230,7 +11230,7 @@
           "desc": "The Cuban Missile Crisis aftermath shook both capitals.",
           "connective": "Next, containment met its hardest failure inside Vietnam.",
           "prose_hash": "71cc6d5cb1",
-          "content": "<p><p><span class=\"para-ref\">[5.1]</span> The Cuban Missile Crisis <strong>aftermath</strong> shook both capitals. Publicly, Kennedy looked victorious while Khrushchev appeared humiliated—contributing to his removal in 1964—yet Cuba remained communist permanently. Both leaders installed a direct Moscow–Washington hotline and signed the 1963 Limited Test Ban Treaty banning open-air nuclear blasts.</p></p>\n<p><p><span class=\"para-ref\">[5.2]</span> Containment worked partially in Korea (saving the South) and bravely in Cuba (removing missiles without war), though it never rolled back existing communist regimes.</p></p>",
+          "content": "<p>[5.1] The <strong>Cuban Missile Crisis aftermath</strong> transformed superpower diplomacy overnight. Publicly, Kennedy appeared triumphant while Khrushchev looked humiliated—helping trigger Khrushchev’s removal by rivals in 1964—yet Cuba remained permanently communist just ninety miles from Florida.</p><p>[5.2] Shaken by coming close to nuclear war, leaders installed a direct Moscow–Washington hotline and signed the 1963 <strong>Limited Test Ban Treaty</strong> prohibiting open-air atomic tests. Comparing containment overall, US policy succeeded partly in Korea by preserving the South and bravely in Cuba by removing missiles without war, though it never rolled back communism.</p>",
           "concept_widget": {
             "layout": "matrix",
             "placement": "post_stage_5",
@@ -11259,7 +11259,7 @@
               }
             ],
             "discussion_prompt": "Was US containment more successful in Korea or in Cuba, given that communism survived in both places?",
-            "prose_hash": "ef85ab814b2e"
+            "prose_hash": "a3649be80faa"
           }
         }
       ],
@@ -11317,7 +11317,7 @@
           "para_ref": "[5.1–5.2]",
           "step": 5,
           "heading": "What was the aftermath of the Cuban Missile Crisis for both superpowers?",
-          "prose_hash": "71cc6d5cb1"
+          "prose_hash": "3b72591f66"
         }
       ],
       "causal_domino_spine": {
@@ -11382,7 +11382,7 @@
             "desc": "The Cuban Missile Crisis aftermath shook both capitals.",
             "connective": "Next, containment met its hardest failure inside Vietnam.",
             "step": 5,
-            "prose_hash": "71cc6d5cb1"
+            "prose_hash": "3b72591f66"
           }
         ]
       },
@@ -11810,13 +11810,13 @@
           "stage": 5,
           "question": "How did the Cuban crisis affect Khrushchev’s political career?",
           "options": [
-            "It humiliated him and contributed to his ousting in 1964",
+            "Looked humiliated, helping trigger his removal in 1964",
             "Made him US President",
             "Kept him in power until 1995",
             "Won him a Nobel Prize"
           ],
           "correct": 0,
-          "answer": "It humiliated him and contributed to his ousting in 1964",
+          "answer": "Looked humiliated, helping trigger his removal in 1964",
           "explanation": "Soviet hardliners viewed the missile pullback as weak."
         },
         {
@@ -12558,7 +12558,7 @@
           "heading": "1969–1975: Withdrawal, Fall of Saigon & Reasons for Defeat",
           "question": "Why did the USA withdraw and fail to contain communism in Vietnam?",
           "para_ref": "[5.1–5.2]",
-          "text": "<p><p><span class=\"para-ref\">[5.1]</span> President Richard Nixon introduced Vietnamisation—gradually pulling US troops out while training South Vietnamese forces—backed by heavy bombing and talks with China and the USSR. In January 1973, the Paris Peace Accords sealed the USA’s <strong>withdrawal</strong>.</p></p>\n<p><p><span class=\"para-ref\">[5.2]</span> Two years later, in April 1975, North Vietnamese tanks rolled into Saigon, uniting Vietnam under communism. US failure came from combined causes: unbeatable local determination, effective guerrilla warfare, alienated civilians, relentless media scrutiny, and exhausted political will at home.</p></p>",
+          "text": "<p>[5.1] President Richard Nixon launched <strong>Vietnamisation</strong>—gradually withdrawing American troops while arming South Vietnamese forces—paired with heavy bombing plus new diplomacy with China and the USSR. In January 1973, the Paris Peace Accords finally sealed formal USA <strong>withdrawal</strong> from Vietnam.</p><p>[5.2] Two years later in April 1975, North Vietnamese tanks crashed through Saigon’s palace gates, uniting Vietnam under communist rule. US failure reflected overlapping causes: unbeatable local determination, clever Vietcong guerrilla tactics, alienated rural villagers, relentless televised scrutiny, soaring costs, and exhausted political will at home.</p>",
           "image": "/images/aqa_conflict_asia/l12_b4_saigon_evacuation_1975.jpg",
           "image_alt": "Civilians crowding a rooftop ladder to board a US evacuation helicopter in Saigon in April 1975",
           "caption": "Final helicopter evacuation from Saigon in April 1975—dramatically marking the collapse of US containment in Vietnam (Public Domain).",
@@ -12568,7 +12568,7 @@
           "desc": "President Richard Nixon introduced Vietnamisation—gradually pulling US troops out while training South Vietnamese forces—backed by heavy bombing and talks with China and the USSR.",
           "connective": "Meanwhile, across Eastern Europe, Moscow struggled to keep its own grip.",
           "prose_hash": "26e9b565fe",
-          "content": "<p><p><span class=\"para-ref\">[5.1]</span> President Richard Nixon introduced Vietnamisation—gradually pulling US troops out while training South Vietnamese forces—backed by heavy bombing and talks with China and the USSR. In January 1973, the Paris Peace Accords sealed the USA’s <strong>withdrawal</strong>.</p></p>\n<p><p><span class=\"para-ref\">[5.2]</span> Two years later, in April 1975, North Vietnamese tanks rolled into Saigon, uniting Vietnam under communism. US failure came from combined causes: unbeatable local determination, effective guerrilla warfare, alienated civilians, relentless media scrutiny, and exhausted political will at home.</p></p>",
+          "content": "<p>[5.1] President Richard Nixon launched <strong>Vietnamisation</strong>—gradually withdrawing American troops while arming South Vietnamese forces—paired with heavy bombing plus new diplomacy with China and the USSR. In January 1973, the Paris Peace Accords finally sealed formal USA <strong>withdrawal</strong> from Vietnam.</p><p>[5.2] Two years later in April 1975, North Vietnamese tanks crashed through Saigon’s palace gates, uniting Vietnam under communist rule. US failure reflected overlapping causes: unbeatable local determination, clever Vietcong guerrilla tactics, alienated rural villagers, relentless televised scrutiny, soaring costs, and exhausted political will at home.</p>",
           "concept_widget": {
             "layout": "clash",
             "placement": "post_stage_5",
@@ -12597,7 +12597,7 @@
             ],
             "outcome": "Nixon’s Vietnamisation and the 1973 Paris Peace Accords preceded North Vietnamese tanks uniting Saigon under communism in 1975.",
             "discussion_prompt": "Was America defeated in Vietnam mainly by Vietcong guerrilla tactics or by collapsing political support at home?",
-            "prose_hash": "f57dd866d05e"
+            "prose_hash": "f7752846ea1f"
           }
         }
       ],
@@ -12655,7 +12655,7 @@
           "para_ref": "[5.1–5.2]",
           "step": 5,
           "heading": "Why did the USA withdraw and fail to contain communism in Vietnam?",
-          "prose_hash": "26e9b565fe"
+          "prose_hash": "59eab18620"
         }
       ],
       "causal_domino_spine": {
@@ -12720,7 +12720,7 @@
             "desc": "President Richard Nixon introduced Vietnamisation—gradually pulling US troops out while training South Vietnamese forces—backed by heavy bombing and talks with China and the USSR.",
             "connective": "Meanwhile, across Eastern Europe, Moscow struggled to keep its own grip.",
             "step": 5,
-            "prose_hash": "26e9b565fe"
+            "prose_hash": "59eab18620"
           }
         ]
       },
@@ -13816,7 +13816,7 @@
           "heading": "Oct–Nov 1956: Opposition in Hungary & Imre Nagy",
           "question": "Why did the Hungarian Uprising erupt in 1956 and how did Moscow react?",
           "para_ref": "[1.1–1.2]",
-          "text": "<p><p><span class=\"para-ref\">[1.1]</span> By 1956, the Hungarian Uprising began as <strong>opposition</strong> raged inside <strong>Hungary</strong> against low wages, censorship, Soviet troops, and secret police brutality. Inspired by Khrushchev’s criticism of Stalin, Budapest students toppled Stalin’s giant statue in October. Reformist leader <strong>Imre Nagy</strong> took charge, promising free elections and multi-party rule.</p></p>\n<p><p><span class=\"para-ref\">[1.2]</span> Nagy crossed Moscow’s red line by announcing Hungary would leave the Warsaw Pact. On 4 November 1956, Khrushchev ordered a brutal <strong>Soviet invasion</strong>: 1,000 tanks crushed Budapest fighters, killing around 2,500 Hungarians. Western nations condemned Moscow yet refused military help, distracted by Suez and nuclear fear.</p></p>",
+          "text": "<p>[1.1] By autumn 1956, anger boiled into the <strong>Hungarian Uprising</strong> against harsh Stalinist leader <strong>Mátyás Rákosi</strong>, low wages, censorship, and secret police terror. Inspired by Khrushchev’s denunciation of Stalin, Budapest students toppled Stalin’s statue. Reformer <strong>Imre Nagy</strong> promised free elections before crossing Moscow’s red line by withdrawing Hungary from the Warsaw Pact.</p><p>[1.2] On 4 November 1956, Khrushchev sent 1,000 tanks to crush Budapest, killing around 2,500 Hungarians and installing loyalist <strong>János Kádár</strong>. Distracted by the Suez Crisis and nuclear fear, Western powers condemned Moscow verbally without sending troops.</p>",
           "image": "/images/gcse_cold_war/kt1/cw_l4_b0_toppled_stalin_statue_budapest_1956.jpg",
           "image_alt": "Toppled statue of Joseph Stalin lying on a Budapest street during the 1956 uprising",
           "caption": "Stalin’s toppled statue in Budapest, October 1956—days before Soviet tanks crushed Nagy’s reforms (Fortepan, CC BY-SA).",
@@ -13826,7 +13826,7 @@
           "desc": "By 1956, the Hungarian Uprising began as opposition raged inside Hungary against low wages, censorship, Soviet troops, and secret police brutality.",
           "connective": "Five years later, Berlin’s bleeding border forced another drastic move.",
           "prose_hash": "5664fddcb7",
-          "content": "<p><p><span class=\"para-ref\">[1.1]</span> By 1956, the Hungarian Uprising began as <strong>opposition</strong> raged inside <strong>Hungary</strong> against low wages, censorship, Soviet troops, and secret police brutality. Inspired by Khrushchev’s criticism of Stalin, Budapest students toppled Stalin’s giant statue in October. Reformist leader <strong>Imre Nagy</strong> took charge, promising free elections and multi-party rule.</p></p>\n<p><p><span class=\"para-ref\">[1.2]</span> Nagy crossed Moscow’s red line by announcing Hungary would leave the Warsaw Pact. On 4 November 1956, Khrushchev ordered a brutal <strong>Soviet invasion</strong>: 1,000 tanks crushed Budapest fighters, killing around 2,500 Hungarians. Western nations condemned Moscow yet refused military help, distracted by Suez and nuclear fear.</p></p>"
+          "content": "<p>[1.1] By autumn 1956, anger boiled into the <strong>Hungarian Uprising</strong> against harsh Stalinist leader <strong>Mátyás Rákosi</strong>, low wages, censorship, and secret police terror. Inspired by Khrushchev’s denunciation of Stalin, Budapest students toppled Stalin’s statue. Reformer <strong>Imre Nagy</strong> promised free elections before crossing Moscow’s red line by withdrawing Hungary from the Warsaw Pact.</p><p>[1.2] On 4 November 1956, Khrushchev sent 1,000 tanks to crush Budapest, killing around 2,500 Hungarians and installing loyalist <strong>János Kádár</strong>. Distracted by the Suez Crisis and nuclear fear, Western powers condemned Moscow verbally without sending troops.</p>"
         },
         {
           "id": "cie_20c_core_l11_b2",
@@ -13836,7 +13836,7 @@
           "heading": "1958–1961: The Refugee Crisis & Construction of the Berlin Wall",
           "question": "Why did Khrushchev approve building the Berlin Wall in August 1961?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p><p><span class=\"para-ref\">[2.1]</span> Through the 1950s, West Berlin shone as a wealthy, free island inside communist East Germany. Facing poor living standards and strict controls, around 2.7 million East Germans fled west through open city streets. This massive <strong>refugee crisis</strong> drained East Germany’s doctors, engineers, and skilled workers, pushing Soviet leader Khrushchev to approve sealing Berlin.</p></p>\n<p><p><span class=\"para-ref\">[2.2]</span> On 13 August 1961, East German troops unrolled barbed wire overnight, soon replaced by the concrete <strong>Berlin Wall</strong> with watchtowers and armed guards. While sealing the escape hatch stabilised East Germany, it stood as a devastating propaganda confession that communism had to wall its people in.</p></p>",
+          "text": "<p>[2.1] Throughout the 1950s, wealthy West Berlin shone inside communist East Germany led by hardliner <strong>Walter Ulbricht</strong>. Facing low living standards and strict police controls, roughly 2.7 million East Germans fled west through open city streets. This crippling “brain drain” robbed factories of doctors, teachers, and skilled engineers.</p><p>[2.2] Desperate to halt the collapse, Khrushchev approved sealing the border overnight on 13 August 1961. East German troops unrolled barbed wire, quickly replaced by the concrete <strong>Berlin Wall</strong> with watchtowers and armed guards. Stopping the escape stabilised East Germany yet stood as a devastating propaganda defeat worldwide.</p>",
           "image": "/images/aqa_cold_war/l09_b3_berlin_barbed_wire_1961.jpg",
           "image_alt": "East German guards laying barbed wire across Berlin on 13 August 1961",
           "caption": "Guards installing barbed wire in Berlin on 13 August 1961 to halt the mass refugee drain (Bundesarchiv, CC BY-SA).",
@@ -13846,7 +13846,7 @@
           "desc": "Through the 1950s, West Berlin shone as a wealthy, free island inside communist East Germany.",
           "connective": "Seven years later, reform erupted openly in Czechoslovakia.",
           "prose_hash": "4da9309078",
-          "content": "<p><p><span class=\"para-ref\">[2.1]</span> Through the 1950s, West Berlin shone as a wealthy, free island inside communist East Germany. Facing poor living standards and strict controls, around 2.7 million East Germans fled west through open city streets. This massive <strong>refugee crisis</strong> drained East Germany’s doctors, engineers, and skilled workers, pushing Soviet leader Khrushchev to approve sealing Berlin.</p></p>\n<p><p><span class=\"para-ref\">[2.2]</span> On 13 August 1961, East German troops unrolled barbed wire overnight, soon replaced by the concrete <strong>Berlin Wall</strong> with watchtowers and armed guards. While sealing the escape hatch stabilised East Germany, it stood as a devastating propaganda confession that communism had to wall its people in.</p></p>"
+          "content": "<p>[2.1] Throughout the 1950s, wealthy West Berlin shone inside communist East Germany led by hardliner <strong>Walter Ulbricht</strong>. Facing low living standards and strict police controls, roughly 2.7 million East Germans fled west through open city streets. This crippling “brain drain” robbed factories of doctors, teachers, and skilled engineers.</p><p>[2.2] Desperate to halt the collapse, Khrushchev approved sealing the border overnight on 13 August 1961. East German troops unrolled barbed wire, quickly replaced by the concrete <strong>Berlin Wall</strong> with watchtowers and armed guards. Stopping the escape stabilised East Germany yet stood as a devastating propaganda defeat worldwide.</p>"
         },
         {
           "id": "cie_20c_core_l11_b3",
@@ -13856,7 +13856,7 @@
           "heading": "Jan–Aug 1968: Alexander Dubček & the Prague Spring",
           "question": "What reforms did Alexander Dubček launch during the 1968 Prague Spring?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p><p><span class=\"para-ref\">[3.1]</span> In January 1968, reformer <strong>Alexander Dubček</strong> (Dubcek) became leader of Czechoslovakia. Dismantling rigid stagnation, he launched the <strong>Prague Spring</strong>—calling it \"socialism with a human face.\" Censorship eased, citizens spoke freely, travel restrictions loosened, and businesses gained limited freedom.</p></p>\n<p><p><span class=\"para-ref\">[3.2]</span> Crucially, Dubček learned from Hungary’s fate in 1956: he repeatedly promised loyalty to communism and kept Czechoslovakia inside the Warsaw Pact. Even so, Soviet leader Leonid Brezhnev panicked that free speech might spill rapidly across Poland and East Germany.</p></p>",
+          "text": "<p>[3.1] In January 1968, Slovak reformer <strong>Alexander Dubček</strong> (Dubcek) replaced Novotný in Czechoslovakia, launching the <strong>Prague Spring</strong>—calling it “socialism with a human face”. Censorship lifted, travel restrictions eased, small businesses opened, and writers backed Ludvík Vaculík’s bold <strong>Two Thousand Words</strong> manifesto demanding faster democratic change.</p><p>[3.2] Carefully remembering Hungary’s fate in 1956, Dubček repeatedly promised loyalty to communism and pledged to stay firmly inside the Warsaw Pact. Even so, Soviet leader Leonid Brezhnev feared free speech would spread rapidly across Poland and East Germany, threatening Moscow’s entire eastern empire.</p>",
           "image": "/images/aqa_cold_war/l11_b1_alexander_dubcek_1968.jpg",
           "image_alt": "Portrait of Czechoslovak reformer Alexander Dubcek in 1968",
           "caption": "Alexander Dubček, architect of the 1968 Prague Spring reforms promising \"socialism with a human face\" (Public Domain).",
@@ -13866,7 +13866,7 @@
           "desc": "In January 1968, reformer Alexander Dubček (Dubcek) became leader of Czechoslovakia.",
           "connective": "Promises of loyalty were not enough to stop Soviet tanks.",
           "prose_hash": "8d047a5793",
-          "content": "<p><p><span class=\"para-ref\">[3.1]</span> In January 1968, reformer <strong>Alexander Dubček</strong> (Dubcek) became leader of Czechoslovakia. Dismantling rigid stagnation, he launched the <strong>Prague Spring</strong>—calling it \"socialism with a human face.\" Censorship eased, citizens spoke freely, travel restrictions loosened, and businesses gained limited freedom.</p></p>\n<p><p><span class=\"para-ref\">[3.2]</span> Crucially, Dubček learned from Hungary’s fate in 1956: he repeatedly promised loyalty to communism and kept Czechoslovakia inside the Warsaw Pact. Even so, Soviet leader Leonid Brezhnev panicked that free speech might spill rapidly across Poland and East Germany.</p></p>"
+          "content": "<p>[3.1] In January 1968, Slovak reformer <strong>Alexander Dubček</strong> (Dubcek) replaced Novotný in Czechoslovakia, launching the <strong>Prague Spring</strong>—calling it “socialism with a human face”. Censorship lifted, travel restrictions eased, small businesses opened, and writers backed Ludvík Vaculík’s bold <strong>Two Thousand Words</strong> manifesto demanding faster democratic change.</p><p>[3.2] Carefully remembering Hungary’s fate in 1956, Dubček repeatedly promised loyalty to communism and pledged to stay firmly inside the Warsaw Pact. Even so, Soviet leader Leonid Brezhnev feared free speech would spread rapidly across Poland and East Germany, threatening Moscow’s entire eastern empire.</p>"
         },
         {
           "id": "cie_20c_core_l11_b4",
@@ -13876,7 +13876,7 @@
           "heading": "Aug 1968: Warsaw Pact Invasion & Brezhnev Doctrine",
           "question": "How did the Brezhnev Doctrine justify invading Czechoslovakia in August 1968?",
           "para_ref": "[4.1–4.2]",
-          "text": "<p><p><span class=\"para-ref\">[4.1]</span> On 20 August 1968, around 500,000 troops mounted a massive <strong>Warsaw Pact invasion</strong> of Czechoslovakia. Unlike Hungary’s armed street battles, Czechs met tanks largely with peaceful resistance—painting slogans, moving street signs, and refusing violence. Dubček was flown to Moscow and replaced by hardliner Gustáv Husák.</p></p>\n<p><p><span class=\"para-ref\">[4.2]</span> To justify invading an ally, Moscow issued the <strong>Brezhnev Doctrine</strong>: if any communist state threatened to weaken single-party rule, Warsaw Pact neighbours held the right to intervene by force. The message chilled reformers across Europe for nearly twenty years.</p></p>",
+          "text": "<p>[4.1] On 20 August 1968, roughly 500,000 troops mounted a massive <strong>Warsaw Pact invasion</strong> of Czechoslovakia. Unlike Hungary’s armed street fighting, unarmed Czechs met tanks with peaceful resistance—painting slogans, shifting street signs, and broadcasting pirate radio. Student <strong>Jan Palach</strong> later sacrificed himself protesting Moscow’s crackdown.</p><p>[4.2] Flown forcibly to Moscow, Dubček was replaced by hardliner <strong>Gustáv Husák</strong>. To justify invading an ally, Moscow proclaimed the <strong>Brezhnev Doctrine</strong>. Under this rule, Warsaw Pact neighbours claimed the right to intervene by force wherever single-party control weakened, freezing reform for two decades.</p>",
           "image": "/images/aqa_cold_war/l11_b3_soviet_tanks_prague_1968.jpg",
           "image_alt": "Soviet tanks parked in Prague streets surrounded by protesting citizens in August 1968",
           "caption": "Soviet tanks entering Prague in August 1968 to crush the Prague Spring under the Brezhnev Doctrine (CIA/Public Domain).",
@@ -13886,7 +13886,7 @@
           "desc": "On 20 August 1968, around 500,000 troops mounted a massive Warsaw Pact invasion of Czechoslovakia.",
           "connective": "Comparing 1956 and 1968 reveals both similarities and sharp shifts.",
           "prose_hash": "147d0d7658",
-          "content": "<p><p><span class=\"para-ref\">[4.1]</span> On 20 August 1968, around 500,000 troops mounted a massive <strong>Warsaw Pact invasion</strong> of Czechoslovakia. Unlike Hungary’s armed street battles, Czechs met tanks largely with peaceful resistance—painting slogans, moving street signs, and refusing violence. Dubček was flown to Moscow and replaced by hardliner Gustáv Husák.</p></p>\n<p><p><span class=\"para-ref\">[4.2]</span> To justify invading an ally, Moscow issued the <strong>Brezhnev Doctrine</strong>: if any communist state threatened to weaken single-party rule, Warsaw Pact neighbours held the right to intervene by force. The message chilled reformers across Europe for nearly twenty years.</p></p>"
+          "content": "<p>[4.1] On 20 August 1968, roughly 500,000 troops mounted a massive <strong>Warsaw Pact invasion</strong> of Czechoslovakia. Unlike Hungary’s armed street fighting, unarmed Czechs met tanks with peaceful resistance—painting slogans, shifting street signs, and broadcasting pirate radio. Student <strong>Jan Palach</strong> later sacrificed himself protesting Moscow’s crackdown.</p><p>[4.2] Flown forcibly to Moscow, Dubček was replaced by hardliner <strong>Gustáv Husák</strong>. To justify invading an ally, Moscow proclaimed the <strong>Brezhnev Doctrine</strong>. Under this rule, Warsaw Pact neighbours claimed the right to intervene by force wherever single-party control weakened, freezing reform for two decades.</p>"
         },
         {
           "id": "cie_20c_core_l11_b5",
@@ -13931,7 +13931,7 @@
             ],
             "continuity_anchor": "Across 1956–1968, Soviet control rested on tanks rather than consent, while Western powers consistently refused military intervention.",
             "discussion_prompt": "Why did Moscow still invade Czechoslovakia in 1968 even though Dubček promised to stay inside the Warsaw Pact?",
-            "prose_hash": "78cac5ed6430"
+            "prose_hash": "e4b10454847b"
           }
         }
       ],
@@ -13945,7 +13945,7 @@
           "para_ref": "[1.1–1.2]",
           "step": 1,
           "heading": "Why did the Hungarian Uprising erupt in 1956 and how did Moscow react?",
-          "prose_hash": "5664fddcb7"
+          "prose_hash": "cca55a0a51"
         },
         {
           "stage_num": 2,
@@ -13956,7 +13956,7 @@
           "para_ref": "[2.1–2.2]",
           "step": 2,
           "heading": "Why did Khrushchev approve building the Berlin Wall in August 1961?",
-          "prose_hash": "4da9309078"
+          "prose_hash": "24bf943ee3"
         },
         {
           "stage_num": 3,
@@ -13967,7 +13967,7 @@
           "para_ref": "[3.1–3.2]",
           "step": 3,
           "heading": "What reforms did Alexander Dubček launch during the 1968 Prague Spring?",
-          "prose_hash": "8d047a5793"
+          "prose_hash": "06dcb07755"
         },
         {
           "stage_num": 4,
@@ -13978,7 +13978,7 @@
           "para_ref": "[4.1–4.2]",
           "step": 4,
           "heading": "How did the Brezhnev Doctrine justify invading Czechoslovakia in August 1968?",
-          "prose_hash": "147d0d7658"
+          "prose_hash": "a232ef1f8b"
         },
         {
           "stage_num": 5,
@@ -14006,7 +14006,7 @@
             "desc": "By 1956, the Hungarian Uprising began as opposition raged inside Hungary against low wages, censorship, Soviet troops, and secret police brutality.",
             "connective": "Five years later, Berlin’s bleeding border forced another drastic move.",
             "step": 1,
-            "prose_hash": "5664fddcb7"
+            "prose_hash": "cca55a0a51"
           },
           {
             "stage": 2,
@@ -14018,7 +14018,7 @@
             "desc": "Through the 1950s, West Berlin shone as a wealthy, free island inside communist East Germany.",
             "connective": "Seven years later, reform erupted openly in Czechoslovakia.",
             "step": 2,
-            "prose_hash": "4da9309078"
+            "prose_hash": "24bf943ee3"
           },
           {
             "stage": 3,
@@ -14030,7 +14030,7 @@
             "desc": "In January 1968, reformer Alexander Dubček (Dubcek) became leader of Czechoslovakia.",
             "connective": "Promises of loyalty were not enough to stop Soviet tanks.",
             "step": 3,
-            "prose_hash": "8d047a5793"
+            "prose_hash": "06dcb07755"
           },
           {
             "stage": 4,
@@ -14042,7 +14042,7 @@
             "desc": "On 20 August 1968, around 500,000 troops mounted a massive Warsaw Pact invasion of Czechoslovakia.",
             "connective": "Comparing 1956 and 1968 reveals both similarities and sharp shifts.",
             "step": 4,
-            "prose_hash": "147d0d7658"
+            "prose_hash": "a232ef1f8b"
           },
           {
             "stage": 5,
@@ -14479,16 +14479,16 @@
         },
         {
           "id": "cie_20c_core_l11_mcq_15",
-          "stage": 1,
+          "stage": 5,
           "question": "What happened to Imre Nagy after the 1956 uprising?",
           "options": [
             "Became Soviet Premier",
             "Survived as Prague mayor",
-            "Executed after the Soviet invasion crushed Budapest",
+            "His later execution",
             "Moved to Florida"
           ],
           "correct": 2,
-          "answer": "Executed after the Soviet invasion crushed Budapest",
+          "answer": "His later execution",
           "explanation": "By contrast, Dubček survived in minor jobs."
         },
         {
@@ -14496,13 +14496,13 @@
           "stage": 2,
           "question": "Why did the Berlin Wall damage Soviet propaganda so badly?",
           "options": [
-            "Communism had to wall its own people in",
+            "Devastating propaganda defeat worldwide",
             "It fell down after one week",
             "West Berliners rushed east",
             "It had zero guards"
           ],
           "correct": 0,
-          "answer": "Communism had to wall its own people in",
+          "answer": "Devastating propaganda defeat worldwide",
           "explanation": "Kennedy visited West Berlin in 1963 turning it into a Cold War symbol."
         },
         {
@@ -15164,7 +15164,7 @@
           "heading": "1985–1988: Gorbachev: Glasnost & Perestroika",
           "question": "Why did Mikhail Gorbachev launch Glasnost and Perestroika in 1985?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p><p><span class=\"para-ref\">[2.1]</span> Taking power in March 1985, <strong>Mikhail Gorbachev</strong> inherited a stagnant Soviet economy crippled by inefficient central planning, costly Afghanistan war losses, and a soaring arms race with President Reagan. He launched two bold reforms to save—not destroy—communism.</p></p>\n<p><p><span class=\"para-ref\">[2.2]</span> <strong>Perestroika</strong> (economic restructuring) introduced small private businesses and competition. <strong>Glasnost</strong> (political openness) relaxed censorship so citizens could criticise waste and corruption. Instead of strengthening the party, openness unleashed long-buried anger at poor goods and Soviet history.</p></p>",
+          "text": "<p>[2.1] Taking power in March 1985, Mikhail Gorbachev inherited a stagnant Soviet economy crippled by rigid central planning, costly losses in Afghanistan, and Reagan’s soaring arms race. Hoping to save rather than destroy communism, he launched two dramatic domestic reforms reshaping the entire bloc.</p><p>[2.2] <strong>Perestroika</strong> introduced small private businesses, competition, and realistic pricing inside state industry. Simultaneously, <strong>Glasnost</strong> loosened censorship so citizens could criticise waste, corruption, and hidden history openly. Rather than boosting faith in the Communist Party, honesty unleashed decades of buried anger across empty shops and satellite capitals.</p>",
           "image": "/images/gcse_cold_war/kt3/cw_l11_b1_gorbachev_1987_portrait.jpg",
           "image_alt": "Portrait of Soviet leader Mikhail Gorbachev in 1987",
           "caption": "Soviet leader Mikhail Gorbachev in 1987, whose Glasnost and Perestroika reforms unleashed sweeping change (Public Domain).",
@@ -15174,7 +15174,7 @@
           "desc": "Taking power in March 1985, Mikhail Gorbachev inherited a stagnant Soviet economy crippled by inefficient central planning, costly Afghanistan war losses, and a soaring arms race.",
           "connective": "His boldest decision stripped Eastern Europe of Soviet tanks.",
           "prose_hash": "becfc46493",
-          "content": "<p><p><span class=\"para-ref\">[2.1]</span> Taking power in March 1985, <strong>Mikhail Gorbachev</strong> inherited a stagnant Soviet economy crippled by inefficient central planning, costly Afghanistan war losses, and a soaring arms race with President Reagan. He launched two bold reforms to save—not destroy—communism.</p></p>\n<p><p><span class=\"para-ref\">[2.2]</span> <strong>Perestroika</strong> (economic restructuring) introduced small private businesses and competition. <strong>Glasnost</strong> (political openness) relaxed censorship so citizens could criticise waste and corruption. Instead of strengthening the party, openness unleashed long-buried anger at poor goods and Soviet history.</p></p>"
+          "content": "<p>[2.1] Taking power in March 1985, Mikhail Gorbachev inherited a stagnant Soviet economy crippled by rigid central planning, costly losses in Afghanistan, and Reagan’s soaring arms race. Hoping to save rather than destroy communism, he launched two dramatic domestic reforms reshaping the entire bloc.</p><p>[2.2] <strong>Perestroika</strong> introduced small private businesses, competition, and realistic pricing inside state industry. Simultaneously, <strong>Glasnost</strong> loosened censorship so citizens could criticise waste, corruption, and hidden history openly. Rather than boosting faith in the Communist Party, honesty unleashed decades of buried anger across empty shops and satellite capitals.</p>"
         },
         {
           "id": "cie_20c_core_l12_b3",
@@ -15184,7 +15184,7 @@
           "heading": "1988–1989: Ending the Brezhnev Doctrine & Solidarity’s Resurgence",
           "question": "How did ending the Brezhnev Doctrine transform Eastern Europe in 1989?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p><p><span class=\"para-ref\">[3.1]</span> Facing bankruptcy, Gorbachev could no longer afford to prop up unpopular allies by force. He declared <strong>ending the Brezhnev Doctrine</strong>—jokingly called the \"Sinatra Doctrine,\" letting states go \"their own way.\" Suddenly, Soviet tanks would not rescue failing communist bosses.</p></p>\n<p><p><span class=\"para-ref\">[3.2]</span> In Poland, Solidarity enjoyed triumphant <strong>resurgence</strong>. Talks opened in early 1989, and in June’s semi-free elections Solidarity won nearly every contested seat. By August, Poland formed Eastern Europe’s first non-communist government since 1948, inspiring rapid domino-style change next door.</p></p>",
+          "text": "<p>[3.1] Facing virtual bankruptcy, Gorbachev could no longer afford to rescue unpopular allied regimes with Soviet tanks. He announced <strong>ending the Brezhnev Doctrine</strong>—jokingly nicknamed the “Sinatra Doctrine” because satellite nations could finally go “their own way” without Moscow crushing protests by force.</p><p>[3.2] Sensing freedom instantly, Poland’s banned <strong>Solidarity</strong> union achieved triumphant resurgence. Roundtable talks opened early in 1989, and in June’s semi-free elections Solidarity swept nearly every contested seat. By August, Poland installed Eastern Europe’s first non-communist government since 1948, inspiring breathtaking domino change across neighbouring states.</p>",
           "image": "/images/gcse_cold_war/kt3/cw_l11_b2_reagan_gorbachev_hofdi_steps_1986.jpg",
           "image_alt": "Ronald Reagan and Mikhail Gorbachev walking together during the Reykjavik summit in 1986",
           "caption": "Reagan and Gorbachev at Reykjavik, October 1986. Ending the arms race freed Gorbachev from propping up satellites (Public Domain).",
@@ -15194,7 +15194,7 @@
           "desc": "Facing bankruptcy, Gorbachev could no longer afford to prop up unpopular allies by force.",
           "connective": "Within months, the Berlin Wall itself opened to crowds.",
           "prose_hash": "45e2cd4842",
-          "content": "<p><p><span class=\"para-ref\">[3.1]</span> Facing bankruptcy, Gorbachev could no longer afford to prop up unpopular allies by force. He declared <strong>ending the Brezhnev Doctrine</strong>—jokingly called the \"Sinatra Doctrine,\" letting states go \"their own way.\" Suddenly, Soviet tanks would not rescue failing communist bosses.</p></p>\n<p><p><span class=\"para-ref\">[3.2]</span> In Poland, Solidarity enjoyed triumphant <strong>resurgence</strong>. Talks opened in early 1989, and in June’s semi-free elections Solidarity won nearly every contested seat. By August, Poland formed Eastern Europe’s first non-communist government since 1948, inspiring rapid domino-style change next door.</p></p>"
+          "content": "<p>[3.1] Facing virtual bankruptcy, Gorbachev could no longer afford to rescue unpopular allied regimes with Soviet tanks. He announced <strong>ending the Brezhnev Doctrine</strong>—jokingly nicknamed the “Sinatra Doctrine” because satellite nations could finally go “their own way” without Moscow crushing protests by force.</p><p>[3.2] Sensing freedom instantly, Poland’s banned <strong>Solidarity</strong> union achieved triumphant resurgence. Roundtable talks opened early in 1989, and in June’s semi-free elections Solidarity swept nearly every contested seat. By August, Poland installed Eastern Europe’s first non-communist government since 1948, inspiring breathtaking domino change across neighbouring states.</p>"
         },
         {
           "id": "cie_20c_core_l12_b4",
@@ -15204,7 +15204,7 @@
           "heading": "Nov–Dec 1989: Fall of the Berlin Wall & Collapse of Soviet Control",
           "question": "How did the Berlin Wall fall and Soviet control collapse in late 1989?",
           "para_ref": "[4.1–4.2]",
-          "text": "<p><p><span class=\"para-ref\">[4.1]</span> Hungary opened its Austrian border in May 1989, letting thousands of East Germans escape west. Mass Monday rallies filled Leipzig and Berlin demanding reform. On 9 November 1989, East German spokesman Günter Schabowski mistakenly announced immediate border openings. Crowds overwhelmed checkpoints, bringing the dramatic <strong>fall of the Berlin Wall</strong>.</p></p>\n<p><p><span class=\"para-ref\">[4.2]</span> Weeks later, peaceful revolutions swept Czechoslovakia (\"Velvet Revolution\"), Bulgaria, and violently Romania. Within a single year, Moscow’s forty-year <strong>collapse of Soviet control</strong> across Eastern Europe stood complete.</p></p>",
+          "text": "<p>[4.1] When Hungary snipped open its Austrian border fence in May 1989, thousands of East German holidaymakers poured west into freedom. Giant peaceful Monday rallies soon filled Leipzig and Berlin demanding reform. On 9 November 1989, spokesman Günter Schabowski mistakenly announced immediate border openings live on television.</p><p>[4.2] Joyful crowds overwhelmed checkpoints, triggering the historic <strong>fall of the Berlin Wall</strong>. Within weeks, Czechoslovakia’s peaceful Velvet Revolution and Bulgaria’s transition swept away hardliners, while Romania’s dictator fell violently. In one stunning year, forty years of Soviet control across Eastern Europe vanished completely.</p>",
           "image": "/images/cold_war/berlin_wall_fall_1989.jpg",
           "image_alt": "Crowds standing joyfully atop the Berlin Wall in front of the Brandenburg Gate in November 1989",
           "caption": "Crowds cheering atop the Berlin Wall before the Brandenburg Gate, November 1989 (Public Domain).",
@@ -15214,7 +15214,7 @@
           "desc": "Hungary opened its Austrian border in May 1989, letting thousands of East Germans escape west.",
           "connective": "Finally, weigh Gorbachev’s personal role against deeper pressures.",
           "prose_hash": "90f2e12f06",
-          "content": "<p><p><span class=\"para-ref\">[4.1]</span> Hungary opened its Austrian border in May 1989, letting thousands of East Germans escape west. Mass Monday rallies filled Leipzig and Berlin demanding reform. On 9 November 1989, East German spokesman Günter Schabowski mistakenly announced immediate border openings. Crowds overwhelmed checkpoints, bringing the dramatic <strong>fall of the Berlin Wall</strong>.</p></p>\n<p><p><span class=\"para-ref\">[4.2]</span> Weeks later, peaceful revolutions swept Czechoslovakia (\"Velvet Revolution\"), Bulgaria, and violently Romania. Within a single year, Moscow’s forty-year <strong>collapse of Soviet control</strong> across Eastern Europe stood complete.</p></p>"
+          "content": "<p>[4.1] When Hungary snipped open its Austrian border fence in May 1989, thousands of East German holidaymakers poured west into freedom. Giant peaceful Monday rallies soon filled Leipzig and Berlin demanding reform. On 9 November 1989, spokesman Günter Schabowski mistakenly announced immediate border openings live on television.</p><p>[4.2] Joyful crowds overwhelmed checkpoints, triggering the historic <strong>fall of the Berlin Wall</strong>. Within weeks, Czechoslovakia’s peaceful Velvet Revolution and Bulgaria’s transition swept away hardliners, while Romania’s dictator fell violently. In one stunning year, forty years of Soviet control across Eastern Europe vanished completely.</p>"
         },
         {
           "id": "cie_20c_core_l12_b5",
@@ -15224,7 +15224,7 @@
           "heading": "1989: Gorbachev’s Role in the 1989 Collapse",
           "question": "How far was Gorbachev personally responsible for the collapse of Soviet control?",
           "para_ref": "[5.1–5.2]",
-          "text": "<p><p><span class=\"para-ref\">[5.1]</span> Gorbachev played an enormous personal role: without Glasnost, Perestroika, and refusing to send tanks in 1989, regimes would likely have crushed protesters as in 1956 and 1968.</p></p>\n<p><p><span class=\"para-ref\">[5.2]</span> Yet deeper forces drove the collapse of Soviet control. Decades of economic rot, Reagan’s expensive arms race and SDI, the draining Afghanistan war, and fearless ordinary people—especially Solidarity’s ten million Polish workers—had already hollowed out the system. Gorbachev opened the door, yet people across Eastern Europe pushed it flat.</p></p>",
+          "text": "<p>[5.1] Mikhail Gorbachev undeniably played a decisive personal role in 1989. Without <strong>Glasnost</strong>, <strong>Perestroika</strong>, and his refusal to send Soviet tanks, threatened communist leaders would likely have crushed protesters. Moscow had already proved that ruthlessness in Hungary in 1956 and Czechoslovakia in 1968.</p><p>[5.2] Yet far deeper pressures had already hollowed the bloc out completely. Decades of economic stagnation, Reagan’s expensive arms race and SDI shield, the draining Afghanistan war, and fearless ordinary citizens—led by Solidarity’s ten million Polish workers—collapsed Moscow’s empire together. Gorbachev unlocked the door; Eastern Europe pushed it open.</p>",
           "image": "/images/gcse_cold_war/kt3/cw_l12_b4_belavezha_accords_cis_1991.jpg",
           "image_alt": "Leaders signing the Belavezha Accords dissolving the Soviet Union in December 1991",
           "caption": "By December 1991, the collapse of Soviet control in Eastern Europe paved the way for the dissolution of the USSR itself (Public Domain).",
@@ -15234,7 +15234,7 @@
           "desc": "Gorbachev played an enormous personal role: without Glasnost, Perestroika, and refusing to send tanks in 1989, regimes would likely have crushed protesters as in 1956 and 1968.",
           "connective": "You have completed Core Content Option B: 1919–1989!",
           "prose_hash": "a9b0b1580a",
-          "content": "<p><p><span class=\"para-ref\">[5.1]</span> Gorbachev played an enormous personal role: without Glasnost, Perestroika, and refusing to send tanks in 1989, regimes would likely have crushed protesters as in 1956 and 1968.</p></p>\n<p><p><span class=\"para-ref\">[5.2]</span> Yet deeper forces drove the collapse of Soviet control. Decades of economic rot, Reagan’s expensive arms race and SDI, the draining Afghanistan war, and fearless ordinary people—especially Solidarity’s ten million Polish workers—had already hollowed out the system. Gorbachev opened the door, yet people across Eastern Europe pushed it flat.</p></p>",
+          "content": "<p>[5.1] Mikhail Gorbachev undeniably played a decisive personal role in 1989. Without <strong>Glasnost</strong>, <strong>Perestroika</strong>, and his refusal to send Soviet tanks, threatened communist leaders would likely have crushed protesters. Moscow had already proved that ruthlessness in Hungary in 1956 and Czechoslovakia in 1968.</p><p>[5.2] Yet far deeper pressures had already hollowed the bloc out completely. Decades of economic stagnation, Reagan’s expensive arms race and SDI shield, the draining Afghanistan war, and fearless ordinary citizens—led by Solidarity’s ten million Polish workers—collapsed Moscow’s empire together. Gorbachev unlocked the door; Eastern Europe pushed it open.</p>",
           "concept_widget": {
             "layout": "ripple",
             "placement": "post_stage_5",
@@ -15258,7 +15258,7 @@
               }
             ],
             "discussion_prompt": "Did Gorbachev bring down Soviet control in Eastern Europe, or did Solidarity and economic rot make collapse unavoidable?",
-            "prose_hash": "bb80f7d07117"
+            "prose_hash": "c0b3c04bb39f"
           }
         }
       ],
@@ -15283,7 +15283,7 @@
           "para_ref": "[2.1–2.2]",
           "step": 2,
           "heading": "Why did Mikhail Gorbachev launch Glasnost and Perestroika in 1985?",
-          "prose_hash": "becfc46493"
+          "prose_hash": "2511862ff5"
         },
         {
           "stage_num": 3,
@@ -15294,7 +15294,7 @@
           "para_ref": "[3.1–3.2]",
           "step": 3,
           "heading": "How did ending the Brezhnev Doctrine transform Eastern Europe in 1989?",
-          "prose_hash": "45e2cd4842"
+          "prose_hash": "ebca2dd825"
         },
         {
           "stage_num": 4,
@@ -15305,7 +15305,7 @@
           "para_ref": "[4.1–4.2]",
           "step": 4,
           "heading": "How did the Berlin Wall fall and Soviet control collapse in late 1989?",
-          "prose_hash": "90f2e12f06"
+          "prose_hash": "aa70c4e000"
         },
         {
           "stage_num": 5,
@@ -15316,7 +15316,7 @@
           "para_ref": "[5.1–5.2]",
           "step": 5,
           "heading": "How far was Gorbachev personally responsible for the collapse of Soviet control?",
-          "prose_hash": "a9b0b1580a"
+          "prose_hash": "3515b860f8"
         }
       ],
       "causal_domino_spine": {
@@ -15345,7 +15345,7 @@
             "desc": "Taking power in March 1985, Mikhail Gorbachev inherited a stagnant Soviet economy crippled by inefficient central planning, costly Afghanistan war losses, and a soaring arms race.",
             "connective": "His boldest decision stripped Eastern Europe of Soviet tanks.",
             "step": 2,
-            "prose_hash": "becfc46493"
+            "prose_hash": "2511862ff5"
           },
           {
             "stage": 3,
@@ -15357,7 +15357,7 @@
             "desc": "Facing bankruptcy, Gorbachev could no longer afford to prop up unpopular allies by force.",
             "connective": "Within months, the Berlin Wall itself opened to crowds.",
             "step": 3,
-            "prose_hash": "45e2cd4842"
+            "prose_hash": "ebca2dd825"
           },
           {
             "stage": 4,
@@ -15369,7 +15369,7 @@
             "desc": "Hungary opened its Austrian border in May 1989, letting thousands of East Germans escape west.",
             "connective": "Finally, weigh Gorbachev’s personal role against deeper pressures.",
             "step": 4,
-            "prose_hash": "90f2e12f06"
+            "prose_hash": "aa70c4e000"
           },
           {
             "stage": 5,
@@ -15381,7 +15381,7 @@
             "desc": "Gorbachev played an enormous personal role: without Glasnost, Perestroika, and refusing to send tanks in 1989, regimes would likely have crushed protesters as in 1956 and 1968.",
             "connective": "You have completed Core Content Option B: 1919–1989!",
             "step": 5,
-            "prose_hash": "a9b0b1580a"
+            "prose_hash": "3515b860f8"
           }
         ]
       },
@@ -15582,12 +15582,6 @@
             "explanation": "It claimed Warsaw Pact states could force allies to stay communist."
           },
           {
-            "stage": 5,
-            "question": "What shared cause sparked both Hungary (1956) and Prague (1968)?",
-            "answer": "Economic hardship and hatred of censorship",
-            "explanation": "Living standards lagged far behind Western Europe."
-          },
-          {
             "stage": 1,
             "question": "Why did Western powers fail to help Hungary militarily in 1956?",
             "answer": "Nuclear war fear and distraction by the Suez Crisis",
@@ -15598,6 +15592,12 @@
             "question": "Why did East Germany face a severe brain drain before August 1961?",
             "answer": "Skilled doctors and engineers fled west through Berlin",
             "explanation": "Around 2.7 million citizens escaped west, pushing Khrushchev to approve the Wall."
+          },
+          {
+            "stage": 3,
+            "question": "How did Dubček try to avoid Hungary’s 1956 fate?",
+            "answer": "Promised loyalty to communism and stayed in the Warsaw Pact",
+            "explanation": "Even loyalty did not reassure nervous Soviet leaders."
           },
           {
             "stage": 5,
@@ -15700,10 +15700,10 @@
             "Open press censorship",
             "Nuclear testing",
             "Military invasion",
-            "Economic restructuring"
+            "Small private businesses, competition, and realistic pricing"
           ],
           "correct": 3,
-          "answer": "Economic restructuring",
+          "answer": "Small private businesses, competition, and realistic pricing",
           "explanation": "It allowed small private firms to fix sluggish state planning."
         },
         {

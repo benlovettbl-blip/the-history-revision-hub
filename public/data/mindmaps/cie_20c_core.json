@@ -164,6 +164,16 @@
                     "gloss": "By late 1922, Germany struggled with heavy reparations payments. (Contemporary reactions and arguments over whether the Treaty of Versailles could be justified)"
                   }
                 ]
+              },
+              {
+                "id": "cie_20c_core_add_saint_germain_lausanne",
+                "tier": 3,
+                "label": "Saint-Germain & Lausanne",
+                "dateChip": "1919–1923",
+                "lessonIndex": 1,
+                "stageIndex": 4,
+                "searchTerm": "Saint-Germain & Lausanne",
+                "gloss": "Post-war peace treaties redrawing Austria, Bulgaria, Hungary, and Turkey."
               }
             ]
           }
@@ -317,6 +327,16 @@
                     "gloss": "The Depression devastated Japan’s silk exports and left millions hungry. (Causes, events, and consequences of the Manchurian crisis (1931–33) and the Abyssinian crisis (1935–36), including the Hoare-Laval Pact)"
                   }
                 ]
+              },
+              {
+                "id": "cie_20c_core_add_upper_silesia",
+                "tier": 3,
+                "label": "Upper Silesia",
+                "dateChip": "1921",
+                "lessonIndex": 2,
+                "stageIndex": 1,
+                "searchTerm": "Upper Silesia",
+                "gloss": "Successful League plebiscite partitioning industrial territory between Germany and Poland."
               }
             ]
           }
@@ -601,6 +621,16 @@
                     "gloss": "Western-run West Berlin sat deep inside the Soviet zone like a glowing capitalist showcase. (Berlin Blockade and Airlift (1948–49), division of Germany, NATO, and the Warsaw Pact)"
                   }
                 ]
+              },
+              {
+                "id": "cie_20c_core_add_novikov_telegram",
+                "tier": 3,
+                "label": "Novikov Telegram",
+                "dateChip": "Sep 1946",
+                "lessonIndex": 6,
+                "stageIndex": 3,
+                "searchTerm": "Novikov Telegram",
+                "gloss": "Soviet ambassador warning that America sought global dominance."
               }
             ]
           }

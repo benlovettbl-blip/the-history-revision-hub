@@ -3119,7 +3119,7 @@
           "heading": "1916–1917: Price of Attrition & Remembering the Dead",
           "question": "What did 1916–1917 attrition achieve for either alliance?",
           "para_ref": "[5.1–5.2]",
-          "text": "<p><span class=\"para-ref\">[5.1]</span> Across 1916 and 1917, neither Verdun, the Somme, nor Passchendaele broke the trench deadlock openly. Yet grinding <strong>attrition</strong> hollowed out Germany’s experienced officer corps while forcing fresh imperial regiments—including African, Indian, ANZAC, Canadian, and West Indian troops—onto European fronts.</p>\n<p><span class=\"para-ref\">[5.2]</span> By late 1917, French morale trembled after mutinies, Britain lay exhausted, and Germany faced growing hunger at home. Great stone memorials later rose across France and Flanders so families could mourn sons whose graves were never found.</p>",
+          "text": "<p>[5.1] Across 1916 and 1917, neither Verdun, the Somme, nor Passchendaele broke the trench deadlock openly. Yet relentless attrition hollowed out Germany’s experienced officer corps. Meanwhile, fresh imperial regiments—African, Indian, ANZAC, Canadian, and West Indian—paid an immense price across battered European fronts.</p><p>[5.2] By late 1917, endurance neared breaking point. Following France’s disastrous Nivelle Offensive in spring 1917, thousands of exhausted French troops joined widespread army <strong>mutinies</strong> refusing suicidal attacks until Pétain restored trust. Vast stone memorials later rose across France and Flanders honouring missing sons whose graves were never found.</p>",
           "image": "/images/aqa_conflict_ww1/l07_b5_bwir_somme_1916.jpg",
           "image_alt": "Soldiers of the British West Indies Regiment stacked with shells in camp during the Somme campaign, 1916",
           "caption": "Men of the British West Indies Regiment stacking artillery shells during the Somme campaign, September 1916 (Public Domain).",
@@ -3129,7 +3129,7 @@
           "desc": "Attrition broke neither line cleanly yet hollowed Germany’s veteran army and drew global imperial soldiers into immense sacrifice.",
           "connective": "Meanwhile, far to the east, a totally different kind of war tore empires apart.",
           "prose_hash": "25449df158",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Across 1916 and 1917, neither Verdun, the Somme, nor Passchendaele broke the trench deadlock openly. Yet grinding <strong>attrition</strong> hollowed out Germany’s experienced officer corps while forcing fresh imperial regiments—including African, Indian, ANZAC, Canadian, and West Indian troops—onto European fronts.</p>\n<p><span class=\"para-ref\">[5.2]</span> By late 1917, French morale trembled after mutinies, Britain lay exhausted, and Germany faced growing hunger at home. Great stone memorials later rose across France and Flanders so families could mourn sons whose graves were never found.</p>"
+          "content": "<p>[5.1] Across 1916 and 1917, neither Verdun, the Somme, nor Passchendaele broke the trench deadlock openly. Yet relentless attrition hollowed out Germany’s experienced officer corps. Meanwhile, fresh imperial regiments—African, Indian, ANZAC, Canadian, and West Indian—paid an immense price across battered European fronts.</p><p>[5.2] By late 1917, endurance neared breaking point. Following France’s disastrous Nivelle Offensive in spring 1917, thousands of exhausted French troops joined widespread army <strong>mutinies</strong> refusing suicidal attacks until Pétain restored trust. Vast stone memorials later rose across France and Flanders honouring missing sons whose graves were never found.</p>"
         }
       ],
       "workbook_stages": [
@@ -3186,7 +3186,7 @@
           "para_ref": "[5.1–5.2]",
           "step": 5,
           "heading": "What did 1916–1917 attrition achieve for either alliance?",
-          "prose_hash": "25449df158"
+          "prose_hash": "b7c5723b6c"
         }
       ],
       "causal_domino_spine": {
@@ -3251,7 +3251,7 @@
             "desc": "Across 1916 and 1917, neither Verdun, the Somme, nor Passchendaele broke the trench deadlock openly.",
             "connective": "Meanwhile, far to the east, a totally different kind of war tore empires apart.",
             "step": 5,
-            "prose_hash": "25449df158"
+            "prose_hash": "b7c5723b6c"
           }
         ]
       },
@@ -3751,7 +3751,7 @@
       ],
       "exam_practice": {
         "board": "Cambridge IGCSE History (0470/0977) — Depth Study A: The First World War, 1914–18",
-        "tariff_summary": "Paper 1 Sec B: (a) 4m Recall • (b) 6m Explain • (c) 10m Judgement (Zero SPaG)",
+        "tariff_summary": "Paper 1 Sec B: (a) 4m Recall • (b) 6m Explain • (c) 10m Judgement | Paper 4: (a) 15m Account • (b) 25m Discuss (Zero SPaG)",
         "questions": [
           {
             "id": "cie_ww1_l3_q1",
@@ -3834,170 +3834,160 @@
             "workbook_badge": "In Printed Workbook • Page 7"
           },
           {
-            "id": "cie_ww1_l3_q2",
-            "type": "cie_p1_explain_6",
-            "question_type": "Cambridge Paper 1 (b): Explain Why (6m)",
-            "marks": 6,
+            "id": "cie_ww1_lesson_3_q2",
+            "type": "cie_p4_account_15",
+            "question_type": "Cambridge Paper 4 (a): Write an Account (15m • AO1)",
+            "marks": 15,
             "spag_marks": 0,
-            "time_minutes": 10,
-            "question": "Why did British forces suffer such heavy casualties on the first day of the Somme in 1916? [6 marks]",
+            "time_minutes": 20,
+            "question": "Write an account of how the Battle of Verdun, the Somme, and Passchendaele became battles of attrition in 1916–1917. [15 marks]",
             "model_tiers": {
               "tier_1": {
-                "title": "Level 1 (1–2/6)",
-                "score": "2/6",
-                "text": "British shelling failed to cut all the German barbed wire or destroy deep underground shelters. When soldiers walked slowly across no-man’s-land carrying heavy packs, German machine guns shot down tens of thousands of men immediately on the first morning of the Somme."
+                "title": "Level 1 (2–5/15)",
+                "score": "4/15",
+                "text": "In 1916 Germany attacked the fortress of Verdun to bleed France white. Hundreds of thousands of soldiers died over ten months. In July 1916 Britain launched the Battle of the Somme to help France, losing 57,470 men on the first day. Later in 1917 Britain fought at Passchendaele in terrible rain and flooded mud. None of these huge battles achieved a clear breakthrough on the Western Front."
               },
               "tier_2": {
-                "title": "Level 2 (3–4/6)",
-                "score": "4/6",
-                "text": "First, the preliminary week-long bombardment firing 1.5 million shells failed badly across much of the front: many shells proved duds leaving thick barbed wire uncut, while Germans sheltered safely inside deep chalk dugouts underground. Second, shelling continuously for seven full days destroyed any surprise completely, giving machine-gunners clear time to race upstairs once firing lifted and shoot straight into slow, heavily laden British volunteers walking steadily across exposed open ground."
+                "title": "Level 2 (7–10/15)",
+                "score": "9/15",
+                "text": "<p>In February 1916, German commander Erich von Falkenhayn attacked Verdun intending to bleed France white by forcing French armies to defend a prized fortress under relentless shellfire. General Pétain kept supply lorries rolling along the Sacred Way, turning Verdun into ten months of mutual slaughter costing over 700,000 combined casualties.</p><p>To relieve pressure on Verdun, Sir Douglas Haig opened the Battle of the Somme on 1 July 1916. A week-long bombardment failed to smash deep German dugouts or wire, and machine guns struck down 57,470 British troops on the first morning, including 19,240 dead. By November, over one million casualties produced only seven miles gained, though Haig introduced creeping barrages and armoured tanks.</p><p>In July 1917, Haig struck again at Passchendaele aiming to seize Belgian U-boat ports. Heavy shells smashed drainage pipes before record rain flooded the ground into deep mud. Canadian troops took the ridge in November after over half a million casualties left both armies exhausted.</p>"
               },
               "tier_3": {
-                "title": "Level 3 Full (6/6)",
-                "score": "6/6",
-                "text": "<p>First, the preliminary seven-day bombardment of 1.5 million shells failed to achieve its main goals. A high proportion of shells failed to explode or lacked the explosive power to snap thick twisted barbed wire, leaving tangled barriers intact. Meanwhile, deep German chalk dugouts shielded enemy soldiers completely from shrapnel, meaning defences stayed largely unbroken.</p>\n<p>Second, firing shells nonstop for an entire week ruined surprise completely. The moment British artillery lifted on 1 July, German machine-gunners scrambled rapidly up dugout stairs and set up weapons overlooking no-man’s-land. Ordering inexperienced volunteers loaded down with heavy packs to walk steadily across open ground—rather than advancing behind a tight creeping barrage—exposed them directly to sweeping gunfire, inflicting 57,470 British casualties including 19,240 killed before nightfall.</p>"
+                "title": "Level 3 Full (13–15/15)",
+                "score": "14/15",
+                "text": "<p>The shift into industrial attrition began in February 1916 when German commander Erich von Falkenhayn launched the assault on Verdun. Rather than seeking rapid advance, Falkenhayn calculated that proud French leaders would pour divisions into the historic fortress city until artillery bled France white. General Pétain answered by keeping the Sacred Way open night and day with lorries and fresh men. Ten months of mutual pounding caused over 700,000 combined casualties, exhausting German divisions nearly as badly as French defenders.</p><p>Directly to pull German guns away from Verdun, British commander Sir Douglas Haig opened the Battle of the Somme on 1 July 1916. A seven-day bombardment of 1.5 million shells failed to destroy deep chalk dugouts or cut barbed wire cleanly. When heavily loaded infantry walked slowly across no-man’s-land, German machine guns inflicted 57,470 British casualties in a single morning, including 19,240 dead. Adapting painfully through summer and autumn, Allied gunners adopted the creeping barrage and debuted armoured tanks in September. When snow halted fighting in November, total losses topped one million men for roughly seven miles of ruined chalk.</p><p>Grinding attrition peaked in July 1917 with the Third Battle of Ypres, remembered as Passchendaele. Haig hoped to capture Belgian U-boat ports along the coast, yet preliminary shelling shattered underground drainage pipes right before weeks of torrential rain turned the battlefield into treacherous mud. Men, horses, and artillery vanished off narrow duckboards. Canadian corps finally captured the ridge in November, winning five miles after half a million combined casualties pushed both sides towards exhaustion.</p><p>Across 1916 and 1917, each offensive flowed from the failures and pressures of the last, leaving France shaken by mutinies, Britain depleted, and Germany’s experienced officer corps hollowed out.</p>"
               }
             },
-            "model": "<p>First, the preliminary seven-day bombardment of 1.5 million shells failed to achieve its main goals. A high proportion of shells failed to explode or lacked the explosive power to snap thick twisted barbed wire, leaving tangled barriers intact. Meanwhile, deep German chalk dugouts shielded enemy soldiers completely from shrapnel, meaning defences stayed largely unbroken.</p>\n<p>Second, firing shells nonstop for an entire week ruined surprise completely. The moment British artillery lifted on 1 July, German machine-gunners scrambled rapidly up dugout stairs and set up weapons overlooking no-man’s-land. Ordering inexperienced volunteers loaded down with heavy packs to walk steadily across open ground—rather than advancing behind a tight creeping barrage—exposed them directly to sweeping gunfire, inflicting 57,470 British casualties including 19,240 killed before nightfall.</p>",
-            "examiner_tip": "Cambridge 0470 Paper 1 (b) [6m • 10 mins]: Explain TWO distinct reasons in two separate paragraphs, linking each directly back to the question on Battles of Attrition: Verdun, the Somme & Passchendaele (1916–1917). Pure narrative caps at 3/6; zero SPaG marks.",
+            "model": "<p>The shift into industrial attrition began in February 1916 when German commander Erich von Falkenhayn launched the assault on Verdun. Rather than seeking rapid advance, Falkenhayn calculated that proud French leaders would pour divisions into the historic fortress city until artillery bled France white. General Pétain answered by keeping the Sacred Way open night and day with lorries and fresh men. Ten months of mutual pounding caused over 700,000 combined casualties, exhausting German divisions nearly as badly as French defenders.</p><p>Directly to pull German guns away from Verdun, British commander Sir Douglas Haig opened the Battle of the Somme on 1 July 1916. A seven-day bombardment of 1.5 million shells failed to destroy deep chalk dugouts or cut barbed wire cleanly. When heavily loaded infantry walked slowly across no-man’s-land, German machine guns inflicted 57,470 British casualties in a single morning, including 19,240 dead. Adapting painfully through summer and autumn, Allied gunners adopted the creeping barrage and debuted armoured tanks in September. When snow halted fighting in November, total losses topped one million men for roughly seven miles of ruined chalk.</p><p>Grinding attrition peaked in July 1917 with the Third Battle of Ypres, remembered as Passchendaele. Haig hoped to capture Belgian U-boat ports along the coast, yet preliminary shelling shattered underground drainage pipes right before weeks of torrential rain turned the battlefield into treacherous mud. Men, horses, and artillery vanished off narrow duckboards. Canadian corps finally captured the ridge in November, winning five miles after half a million combined casualties pushed both sides towards exhaustion.</p><p>Across 1916 and 1917, each offensive flowed from the failures and pressures of the last, leaving France shaken by mutinies, Britain depleted, and Germany’s experienced officer corps hollowed out.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 4 (a) [15m • 20 mins]: Write a sequenced, factually rich AO1 account of Battles of Attrition on the Western Front, 1916–1917. Link phases causally with dates and named figures; zero SPaG.",
             "scaffolding": {
-              "acronym": "2 Distinct Explained Reasons • Causal Link to Question • 10 mins • Zero SPaG",
+              "acronym": "Chronological Account (3–4 Linked Steps) • 20 mins",
               "button_label": "Starters & Connectives",
               "steps": [
                 {
-                  "letter": "R1",
-                  "name": "Reason 1 — Point, Evidence & Causal Link",
-                  "prompt": "State your first clear cause from Battles of Attrition: Verdun, the Somme & Passchendaele (1916–1917), prove it with exact names/dates, and explicitly show HOW it produced the outcome in the question.",
-                  "starter": "One major reason was..., which meant that..."
+                  "letter": "1",
+                  "name": "Trigger & Opening Phase",
+                  "prompt": "Begin cleanly with how Battles of Attrition on the Western Front, 1916–1917 opened, naming key dates, leaders, and immediate pressures.",
+                  "starter": "The sequence began in..."
                 },
                 {
-                  "letter": "R2",
-                  "name": "Reason 2 — Second Separate Paragraph",
-                  "prompt": "Develop a second distinct reason with equal factual precision and an explicit closing link back to the question stem.",
-                  "starter": "A second important reason was..., leading directly to..."
+                  "letter": "2",
+                  "name": "Key Turning Points",
+                  "prompt": "Link two or three decisive developments chronologically, explaining how each drove the next stage.",
+                  "starter": "This directly escalated into..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Outcome & Immediate Impact",
+                  "prompt": "Close with the concrete result, scale of impact, and lasting consequence.",
+                  "starter": "By the end of this phase, the outcome was..."
                 }
               ],
               "sentence_starters": [
-                "One major reason why this happened was...",
-                "This was significant because it meant that...",
-                "A second distinct reason was..., which directly caused..."
+                "The episode opened when...",
+                "As pressure mounted, this triggered...",
+                "Ultimately, these connected developments produced..."
               ],
-              "connectives_label": "Causal Connectives",
+              "connectives_label": "Account Connectives",
               "connectives_bank": [
-                "Because",
-                "This meant that",
-                "As a direct result",
+                "Initially",
                 "Consequently",
-                "Furthermore"
+                "Shortly afterwards",
+                "As a direct result",
+                "By the end of"
               ],
-              "vocab_bank": [
-                "Attrition",
-                "Verdun",
-                "Erich von Falkenhayn",
-                "Sir Douglas Haig",
-                "Battle of the Somme",
-                "Creeping barrage",
-                "Passchendaele",
-                "Mass casualties"
-              ],
+              "vocab_bank": [],
               "red_flags": [
-                "Storytelling without explaining WHY (pure narrative) is capped at Level 2 (3/6) on Cambridge Paper 1 (b).",
-                "Developing only one reason limits marks — always write two clear, separate paragraphs for 6/6."
+                "Avoid skipping straight to a judgement; Paper 4 (a) rewards accurate, sequenced AO1 narrative.",
+                "Link every paragraph causally instead of writing a disconnected list of dates."
               ],
               "checklist": [
-                "Wrote TWO separate paragraphs covering two distinct reasons.",
-                "Supported each reason with exact historical detail (dates, people, policies).",
-                "Explicitly linked each paragraph back to the outcome named in the question."
-              ]
-            },
-            "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
-          },
-          {
-            "id": "cie_ww1_l3_q3",
-            "type": "cie_p1_agree_10",
-            "question_type": "Cambridge Paper 1 (c): Evaluation — How Far? (10m)",
-            "marks": 10,
-            "spag_marks": 0,
-            "time_minutes": 14,
-            "question": "‘The Battle of the Somme achieved nothing worthwhile for Britain and France.’ How far do you agree? [10 marks]",
-            "model_tiers": {
-              "tier_1": {
-                "title": "Level 2 (2–4/10)",
-                "score": "3/10",
-                "text": "In many ways the Somme achieved very little for its terrible cost. Over one million men died or were wounded from both sides, including 57,470 British casualties on the first day alone, for only seven miles of shattered mud. On the other hand, it did relieve pressure on bleeding French troops at Verdun, introduced tanks and creeping barrages, and wore down experienced German soldiers who proved very hard to replace."
-              },
-              "tier_2": {
-                "title": "Level 4 (7–8/10)",
-                "score": "7/10",
-                "text": "<p>Judging by map gains alone, the Somme appears a tragic failure. Between July and November 1916, over one million casualties across both alliances produced roughly seven miles of ruined chalk ground. Opening day losses of 57,470—with 19,240 British dead—shattered hometown volunteer Pals battalions without achieving the breakthrough promised by commanders.</p>\n<p>Yet strategically, the battle achieved crucial results for the Allied war effort. First, it forced Germany to divert troops and shells away from Verdun, rescuing bleeding France from potential collapse. Second, heavy attrition hollowed out Germany’s irreplaceable veteran officer corps over five gruelling months. Third, Allied armies mastered vital new tactics including the creeping barrage and debuted armoured tanks—lessons that directly helped win the war in 1918.</p>\n<p>Overall, I only partly agree: the human price was appalling, yet saving Verdun and wearing down Germany proved far from worthless.</p>"
-              },
-              "tier_3": {
-                "title": "Level 5 Full (10/10)",
-                "score": "10/10",
-                "text": "<p>On the one hand, judging by immediate territory and horrific loss of life, it is easy to argue the Somme achieved appallingly little. On 1 July 1916 alone, Haig’s armies suffered 57,470 casualties, including 19,240 dead, after a week-long barrage failed to snap barbed wire or smash deep dugouts. By November, when snow closed the campaign, combined Allied and German casualties exceeded one million men—yet the front line crept forward barely seven miles without achieving the breakthrough promised by commanders.</p>\n<p>On the other hand, claiming the Somme achieved nothing ignores major strategic and tactical outcomes. First and foremost, launching the offensive rescued France at Verdun: Falkenhayn was forced to halt bleeding France white and shift exhausted divisions and artillery north to stem Allied pressure. Second, attrition gravely damaged Germany itself, destroying seasoned officers and veteran troops that Berlin struggled to replace. Third, Britain’s citizen army passed through a brutal learning curve, developing tighter creeping barrages, better shell fuses, and debuting armoured tanks—all vital building blocks for the winning Allied Hundred Days counter-offensive of 1918.</p>\n<p>Overall, I disagree with saying the Somme achieved nothing worthwhile. Its staggering human toll remains tragically real and exposed early command mistakes. Even so, keeping France fighting, weakening Germany’s veteran core, and mastering modern combined tactics gave the Allies vital long-term gains essential to eventual victory.</p>"
-              }
-            },
-            "model": "<p>On the one hand, judging by immediate territory and horrific loss of life, it is easy to argue the Somme achieved appallingly little. On 1 July 1916 alone, Haig’s armies suffered 57,470 casualties, including 19,240 dead, after a week-long barrage failed to snap barbed wire or smash deep dugouts. By November, when snow closed the campaign, combined Allied and German casualties exceeded one million men—yet the front line crept forward barely seven miles without achieving the breakthrough promised by commanders.</p>\n<p>On the other hand, claiming the Somme achieved nothing ignores major strategic and tactical outcomes. First and foremost, launching the offensive rescued France at Verdun: Falkenhayn was forced to halt bleeding France white and shift exhausted divisions and artillery north to stem Allied pressure. Second, attrition gravely damaged Germany itself, destroying seasoned officers and veteran troops that Berlin struggled to replace. Third, Britain’s citizen army passed through a brutal learning curve, developing tighter creeping barrages, better shell fuses, and debuting armoured tanks—all vital building blocks for the winning Allied Hundred Days counter-offensive of 1918.</p>\n<p>Overall, I disagree with saying the Somme achieved nothing worthwhile. Its staggering human toll remains tragically real and exposed early command mistakes. Even so, keeping France fighting, weakening Germany’s veteran core, and mastering modern combined tactics gave the Allies vital long-term gains essential to eventual victory.</p>",
-            "examiner_tip": "Cambridge 0470 Paper 1 (c) [10m • 14 mins]: Explain BOTH sides (for and against “The Battle of the Somme achieved nothing worthwhile for Britain and France”) and finish with a direct “how far” judgement weighing relative importance. One-sided answers cap at 6/10; zero SPaG.",
-            "scaffolding": {
-              "acronym": "Case For Statement + Counter-Argument + Direct “How Far” Verdict • 14 mins",
-              "button_label": "Starters & Connectives",
-              "steps": [
-                {
-                  "letter": "For",
-                  "name": "Paragraph 1 — Argue FOR the Statement",
-                  "prompt": "Explain why “The Battle of the Somme achieved nothing worthwhile for Britain and France” is persuasive, using precise names, dates, and events from Battles of Attrition: Verdun, the Somme & Passchendaele (1916–1917) and linking directly to the claim.",
-                  "starter": "There is strong evidence to support this statement because..."
-                },
-                {
-                  "letter": "Ag.",
-                  "name": "Paragraph 2 — Argue AGAINST / Rival Factors",
-                  "prompt": "Develop 1–2 strong counter-arguments or rival causes in a new paragraph with equally sharp historical detail.",
-                  "starter": "On the other hand, this view is limited because other factors played a decisive role, such as..."
-                },
-                {
-                  "letter": "V",
-                  "name": "Paragraph 3 — Direct Substantiated Judgement",
-                  "prompt": "State clearly HOW FAR you agree and explain WHY one side outweighed the other — do not merely repeat earlier points.",
-                  "starter": "Overall, I largely/partially agree with the statement because..., even though..."
-                }
-              ],
-              "sentence_starters": [
-                "On the one hand, there is clear evidence supporting this statement because...",
-                "On the other hand, rival factors challenged this view significantly, seen when...",
-                "Overall, I agree only up to a point / to a large extent because..."
-              ],
-              "connectives_label": "Balanced Evaluation Connectives",
-              "connectives_bank": [
-                "On the one hand",
-                "On the other hand",
-                "However",
-                "More decisively",
-                "Overall"
-              ],
-              "vocab_bank": [
-                "Attrition",
-                "Verdun",
-                "Erich von Falkenhayn",
-                "Sir Douglas Haig",
-                "Battle of the Somme",
-                "Creeping barrage",
-                "Passchendaele",
-                "Mass casualties"
-              ],
-              "red_flags": [
-                "A one-sided essay is strictly capped at 6/10 on Cambridge Paper 1 (c) — always explain both sides.",
-                "A closing line that simply repeats earlier facts without weighing “how far” will miss Level 5 (9–10/10)."
-              ],
-              "checklist": [
-                "Explained arguments FOR the statement with precise historical evidence.",
-                "Explained counter-arguments or rival factors in a separate paragraph.",
-                "Finished with a direct, reasoned judgement answering “How far do you agree?”."
+                "Sequenced events chronologically across three to four linked paragraphs.",
+                "Named exact individuals, dates, places, and key figures.",
+                "Explained how each phase led directly into the next outcome."
               ]
             },
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 7"
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook",
+            "model_answer": ""
+          },
+          {
+            "id": "cie_ww1_lesson_3_q3",
+            "type": "cie_p4_discuss_25",
+            "question_type": "Cambridge Paper 4 (b): Discuss the Extent / Impact (25m • AO2)",
+            "marks": 25,
+            "spag_marks": 0,
+            "time_minutes": 35,
+            "question": "Discuss the extent to which new weapons caused the stalemate on the Western Front between 1914 and 1917. [25 marks]",
+            "model_tiers": {
+              "tier_1": {
+                "title": "Level 2 (6–10/25)",
+                "score": "8/25",
+                "text": "New weapons like machine guns, barbed wire, and heavy artillery helped cause the stalemate because attackers walking across no-man’s-land could easily be shot down. Poison gas was first used at Ypres in 1915, and tanks appeared on the Somme in 1916, yet early models broke down often and sank in deep mud. However, weapons were not the only cause. Germany’s Schlieffen Plan failed in 1914, both armies dug strong trenches during the Race to the Sea, and slow tactics by generals led to huge losses at Verdun, the Somme, and Passchendaele. Overall, weapons mattered greatly alongside failed plans and tactics."
+              },
+              "tier_2": {
+                "title": "Level 3 (12–16/25)",
+                "score": "14/25",
+                "text": "<p>Modern defensive weapons were central to creating and prolonging deadlock. A single water-cooled machine gun fired 500 rounds per minute, scything down advancing infantry before they crossed barbed wire. Heavy artillery killed far more soldiers than rifles while churning farmland into mud craters that ruined surprise attacks and trapped supply wagons.</p><p>Offensive innovations failed to break that imbalance before 1918. Germany unleashed chlorine, phosgene, and mustard gas at Ypres from 1915, yet shifting winds and gas masks blunted their shock. Early armoured tanks debuted on the Somme in 1916, yet broke down constantly, sank in mud, and crawled slower than walking pace. Lightweight aircraft scouted trenches yet lacked reliable radios or heavy bomb loads.</p><p>However, military strategy, terrain, and human error mattered greatly too. Germany’s Schlieffen Plan failed at the Marne in September 1914, forcing German engineers onto high chalk ridges along the Aisne and triggering the Race to the Sea. Rigid trench-warfare tactics persisted long after weapons favoured defence. Commanders sent heavily loaded troops marching in slow lines across flooded Flanders lowlands at Passchendaele in 1917.</p><p>Weighing these facets together, defensive weapons set the iron rules of the battlefield, while failed war plans, harsh weather, and slow tactical adaptation kept both sides trapped inside trenches until combined-arms warfare matured in 1918.</p>"
+              },
+              "tier_3": {
+                "title": "Level 5 Full (22–25/25)",
+                "score": "24/25",
+                "text": "<p>In one decisive respect, industrial defensive weapons forged the stalemate on the Western Front between 1914 and 1917. Water-cooled machine guns fired up to 500 bullets each minute, creating sweeping killing zones backed by thick coils of barbed wire. Heavy artillery smashed trenches from miles behind the front and inflicted far more casualties than rifles. Yet bombardments simultaneously destroyed drainage pipes, churned soil into flooded craters, and alerted enemies to the exact site of an assault, destroying surprise. Defence therefore held a commanding advantage over open infantry attacks.</p><p>Equally, early offensive technologies failed to restore mobility during these years. From April 1915 at Ypres, Germany introduced chlorine, phosgene, and mustard gas, yet unpredictable winds blew clouds back onto attackers and issued gas masks quickly dulled their shock. Close-range flamethrowers terrified bunkers while leaving slow carriers highly vulnerable. Britain’s armoured tanks debuted on the Somme in September 1916, yet early machines broke down mechanically, choked crews with fumes, and bogged down in mud. Fragile biplanes transformed scouting and artillery spotting, yet poor radios and light payloads prevented decisive air breakthroughs.</p><p>Nevertheless, blaming weapons alone overlooks strategic failures that locked Europe into trench warfare in 1914. Germany’s Schlieffen Plan collapsed under Belgian resistance at Liège, rapid Russian mobilisation, and the Anglo-French counter-attack at the Battle of the Marne. Retreating to the high Aisne ridge, German engineers constructed deep concrete dugouts while both armies marched north during the Race to the Sea until trenches stretched unbroken from the Swiss border to the North Sea. Geography and weather amplified deadlock further, especially when torrential autumn rain turned Passchendaele into impassable mud in 1917.</p><p>Finally, command culture and slow learning slowed breakthroughs. Commanders relied initially on rigid linear tactics, as seen during the 1 July 1916 bombardment and slow walk on the Somme, before gradually developing creeping barrages and coordinated combined-arms methods only by late 1917 and 1918.</p><p>Weighing scale and causal priority, defensive weapons created the physical trap that made movement so deadly across three years. Yet weapons alone did not dictate defeat or deadlock: strategic miscalculations in 1914 formed the trench belt, terrain and rain magnified attrition, and outdated tactics delayed recovery until tanks, aircraft, and artillery finally acted together during the Hundred Days of 1918.</p>"
+              }
+            },
+            "model": "<p>In one decisive respect, industrial defensive weapons forged the stalemate on the Western Front between 1914 and 1917. Water-cooled machine guns fired up to 500 bullets each minute, creating sweeping killing zones backed by thick coils of barbed wire. Heavy artillery smashed trenches from miles behind the front and inflicted far more casualties than rifles. Yet bombardments simultaneously destroyed drainage pipes, churned soil into flooded craters, and alerted enemies to the exact site of an assault, destroying surprise. Defence therefore held a commanding advantage over open infantry attacks.</p><p>Equally, early offensive technologies failed to restore mobility during these years. From April 1915 at Ypres, Germany introduced chlorine, phosgene, and mustard gas, yet unpredictable winds blew clouds back onto attackers and issued gas masks quickly dulled their shock. Close-range flamethrowers terrified bunkers while leaving slow carriers highly vulnerable. Britain’s armoured tanks debuted on the Somme in September 1916, yet early machines broke down mechanically, choked crews with fumes, and bogged down in mud. Fragile biplanes transformed scouting and artillery spotting, yet poor radios and light payloads prevented decisive air breakthroughs.</p><p>Nevertheless, blaming weapons alone overlooks strategic failures that locked Europe into trench warfare in 1914. Germany’s Schlieffen Plan collapsed under Belgian resistance at Liège, rapid Russian mobilisation, and the Anglo-French counter-attack at the Battle of the Marne. Retreating to the high Aisne ridge, German engineers constructed deep concrete dugouts while both armies marched north during the Race to the Sea until trenches stretched unbroken from the Swiss border to the North Sea. Geography and weather amplified deadlock further, especially when torrential autumn rain turned Passchendaele into impassable mud in 1917.</p><p>Finally, command culture and slow learning slowed breakthroughs. Commanders relied initially on rigid linear tactics, as seen during the 1 July 1916 bombardment and slow walk on the Somme, before gradually developing creeping barrages and coordinated combined-arms methods only by late 1917 and 1918.</p><p>Weighing scale and causal priority, defensive weapons created the physical trap that made movement so deadly across three years. Yet weapons alone did not dictate defeat or deadlock: strategic miscalculations in 1914 formed the trench belt, terrain and rain magnified attrition, and outdated tactics delayed recovery until tanks, aircraft, and artillery finally acted together during the Hundred Days of 1918.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 4 (b) [25m • 35 mins]: Multi-facet AO2 analysis is essential — weigh 3–4 distinct dimensions on Battles of Attrition on the Western Front, 1916–1917 and conclude with a sustained comparative verdict. Zero SPaG.",
+            "scaffolding": {
+              "acronym": "Multi-Facet Analysis (3–4 Facets) + Sustained Comparative Verdict • 35 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Facet 1 — Strongest Case for Extent / Impact",
+                  "prompt": "Analyse the primary dimension named in the prompt on Battles of Attrition on the Western Front, 1916–1917 with rich factual precision and clear causal reasoning.",
+                  "starter": "In one major respect, the impact was substantial because..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Facets 2 & 3 — Contrasting Dimensions & Rival Factors",
+                  "prompt": "Explore two or more contrasting facets in separate developed paragraphs.",
+                  "starter": "However, examining a different facet reveals clear limits or rival causes, shown by..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Sustained Judgement",
+                  "prompt": "Weigh your facets against clear criteria such as scale, duration, or who was affected to reach a decisive verdict.",
+                  "starter": "Weighing these facets together, the overall extent was..., because..."
+                }
+              ],
+              "sentence_starters": [
+                "There is strong evidence to support a major impact in terms of...",
+                "Yet a second crucial facet reveals significant limits or alternative drivers, because...",
+                "Weighing these dimensions together, the most convincing judgement is that..."
+              ],
+              "connectives_label": "Extended Essay Connectives",
+              "connectives_bank": [
+                "In one respect",
+                "However, when examining",
+                "By contrast",
+                "More decisively",
+                "In conclusion"
+              ],
+              "vocab_bank": [],
+              "red_flags": [
+                "Single-facet essays are capped at Level 3 on Cambridge Paper 4 (b) — always analyse multiple dimensions.",
+                "Avoid narrative retelling; every paragraph must weigh impact, importance, or extent directly."
+              ],
+              "checklist": [
+                "Analysed at least three distinct facets or contrasting angles in developed paragraphs.",
+                "Backed every argument with precise dates, figures, policies, and named examples.",
+                "Delivered a sustained, criteria-led judgement rather than a summary."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 7",
+            "model_answer": ""
           }
         ]
       },
@@ -4355,7 +4345,7 @@
           "heading": "1915–1916: Supply Collapse & the Brusilov Offensive",
           "question": "How did the Brusilov Offensive and supply collapse weaken Russia?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p><span class=\"para-ref\">[2.1]</span> Millions of Russian conscripts lacked rifles, winter boots, and basic shells, forcing unarmed replacements to pick up weapons from fallen comrades. By 1915, grim <strong>supply collapse</strong> stalled trains carrying bread and coal to freezing cities back home.</p>\n<p><span class=\"para-ref\">[2.2]</span> Yet in June 1916, General Aleksei Brusilov surprised Austria-Hungary with the bold <strong>Brusilov Offensive</strong>, smashing deeply through enemy lines using shock teams and tight shellfire. Even that brilliant success cost Russia roughly one million casualties, draining its last veteran strength.</p>",
+          "text": "<p>[2.1] Millions of Russian conscripts lacked rifles, winter boots, and basic shells, forcing unarmed men to seize weapons from fallen comrades. By 1915, grim supply breakdown stalled trains carrying bread and coal to freezing cities. Yet in June 1916, General Aleksei Brusilov’s bold <strong>Brusilov Offensive</strong> smashed Austro-Hungarian lines using tight shellfire and shock teams.</p><p>[2.2] Even that victory cost roughly one million Russian casualties. Meanwhile, on the distant <strong>Italian Front</strong>, Austro-German forces smashed Italy at the October 1917 Battle of <strong>Caporetto</strong>—proving Allied fronts everywhere staggered badly under grinding industrial war.</p>",
           "image": "/images/russia_soviet_union/ki_nicholas_ii.jpg",
           "image_alt": "Official portrait of Tsar Nicholas II of Russia in military uniform",
           "caption": "Tsar Nicholas II personally took command of Russia’s armies in 1915, tying every defeat directly to the throne (Public Domain).",
@@ -4365,7 +4355,7 @@
           "desc": "Despite the bold 1916 Brusilov Offensive, severe supply collapse and taking personal command ruined Tsar Nicholas II’s standing.",
           "connective": "Hungry cities and exhausted regiments soon lost all faith in the Tsar.",
           "prose_hash": "d1e295aadf",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Millions of Russian conscripts lacked rifles, winter boots, and basic shells, forcing unarmed replacements to pick up weapons from fallen comrades. By 1915, grim <strong>supply collapse</strong> stalled trains carrying bread and coal to freezing cities back home.</p>\n<p><span class=\"para-ref\">[2.2]</span> Yet in June 1916, General Aleksei Brusilov surprised Austria-Hungary with the bold <strong>Brusilov Offensive</strong>, smashing deeply through enemy lines using shock teams and tight shellfire. Even that brilliant success cost Russia roughly one million casualties, draining its last veteran strength.</p>"
+          "content": "<p>[2.1] Millions of Russian conscripts lacked rifles, winter boots, and basic shells, forcing unarmed men to seize weapons from fallen comrades. By 1915, grim supply breakdown stalled trains carrying bread and coal to freezing cities. Yet in June 1916, General Aleksei Brusilov’s bold <strong>Brusilov Offensive</strong> smashed Austro-Hungarian lines using tight shellfire and shock teams.</p><p>[2.2] Even that victory cost roughly one million Russian casualties. Meanwhile, on the distant <strong>Italian Front</strong>, Austro-German forces smashed Italy at the October 1917 Battle of <strong>Caporetto</strong>—proving Allied fronts everywhere staggered badly under grinding industrial war.</p>"
         },
         {
           "id": "cie_ww1_l4_b3",
@@ -4459,7 +4449,7 @@
               }
             ],
             "discussion_prompt": "Was Russia’s 1917 collapse caused more by battlefield disasters or by Tsar Nicholas II’s political failures at home?",
-            "prose_hash": "c44ff49cf347"
+            "prose_hash": "40430a1567ba"
           }
         }
       ],
@@ -4484,7 +4474,7 @@
           "para_ref": "[2.1–2.2]",
           "step": 2,
           "heading": "How did the Brusilov Offensive and supply collapse weaken Russia?",
-          "prose_hash": "da3c60686b"
+          "prose_hash": "bf884aa802"
         },
         {
           "stage_num": 3,
@@ -4546,7 +4536,7 @@
             "desc": "Millions of Russian conscripts lacked rifles, winter boots, and basic shells, forcing unarmed replacements to pick up weapons from fallen comrades.",
             "connective": "Hungry cities and exhausted regiments soon lost all faith in the Tsar.",
             "step": 2,
-            "prose_hash": "da3c60686b"
+            "prose_hash": "bf884aa802"
           },
           {
             "stage": 3,
@@ -5686,7 +5676,7 @@
           "heading": "1915–Jan 1916: Ottoman Defence & Evacuation",
           "question": "How did Ottoman defence defeat the Gallipoli landings?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p><span class=\"para-ref\">[2.1]</span> At Gallipoli, Mustafa Kemal rallied <strong>Ottoman defence</strong>, ordering soldiers not to retreat a step and sealing Allied troops near the shoreline. Blazing heat, swarming flies, dysentery, and freezing winter storms tormented cramped dugouts just yards from enemy rifles.</p>\n<p><span class=\"para-ref\">[2.2]</span> Unable to climb the cliffs, Britain quietly evacuated everyone by January 1916—its cleanest operation of the whole campaign. Over 250,000 Allied and similar Ottoman casualties fell, forging enduring national pride across Australia, New Zealand, and Turkey.</p>",
+          "text": "<p>[2.1] At Gallipoli, determined Ottoman commander <strong>Mustafa Kemal</strong> rallied defenders along steep cliffs, ordering troops not to retreat a single step. Fresh British landings at <strong>Suvla Bay</strong> in August 1915 stalled through hesitant leadership, blazing heat, swarming flies, and dysentery—trapping both armies inside cramped coastal trenches yards apart.</p><p>[2.2] Unable to storm Ottoman ridges as freezing winter gales battered dugouts, Britain quietly completed a skilful <strong>evacuation</strong> by January 1916, the cleanest phase of the campaign. Over 250,000 Allied and similar Ottoman casualties fell, forging enduring national pride across Australia, New Zealand, and Turkey.</p>",
           "image": "/images/great_war_part2/gw2_l3_b4_memorial_plaque_dead_mans_penny.jpg",
           "image_alt": "Bronze First World War Memorial Plaque reading He Died for Freedom and Honour",
           "caption": "Next-of-Kin bronze Memorial Plaque issued to families of fallen British and Empire soldiers across the globe (Public Domain).",
@@ -5696,7 +5686,7 @@
           "desc": "Strong Ottoman defence, disease, and heat trapped invaders, forcing Allied evacuation by January 1916 after massive losses.",
           "connective": "Elsewhere in the Ottoman Empire, British forces backed an Arab uprising.",
           "prose_hash": "b957402b44",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> At Gallipoli, Mustafa Kemal rallied <strong>Ottoman defence</strong>, ordering soldiers not to retreat a step and sealing Allied troops near the shoreline. Blazing heat, swarming flies, dysentery, and freezing winter storms tormented cramped dugouts just yards from enemy rifles.</p>\n<p><span class=\"para-ref\">[2.2]</span> Unable to climb the cliffs, Britain quietly evacuated everyone by January 1916—its cleanest operation of the whole campaign. Over 250,000 Allied and similar Ottoman casualties fell, forging enduring national pride across Australia, New Zealand, and Turkey.</p>"
+          "content": "<p>[2.1] At Gallipoli, determined Ottoman commander <strong>Mustafa Kemal</strong> rallied defenders along steep cliffs, ordering troops not to retreat a single step. Fresh British landings at <strong>Suvla Bay</strong> in August 1915 stalled through hesitant leadership, blazing heat, swarming flies, and dysentery—trapping both armies inside cramped coastal trenches yards apart.</p><p>[2.2] Unable to storm Ottoman ridges as freezing winter gales battered dugouts, Britain quietly completed a skilful <strong>evacuation</strong> by January 1916, the cleanest phase of the campaign. Over 250,000 Allied and similar Ottoman casualties fell, forging enduring national pride across Australia, New Zealand, and Turkey.</p>"
         },
         {
           "id": "cie_ww1_l5_b3",
@@ -5706,7 +5696,7 @@
           "heading": "1916–1918: Middle East, Arab Revolt & T. E. Lawrence",
           "question": "How did the Arab Revolt and T. E. Lawrence weaken Ottoman rule?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Across the <strong>Middle East</strong>, British and Indian armies fought Ottoman forces defending Palestine and Mesopotamia. Britain also encouraged the 1916 <strong>Arab Revolt</strong>, promising Arab leaders independence if they rebelled against Ottoman rule.</p>\n<p><span class=\"para-ref\">[3.2]</span> Working alongside Emir Faisal, British officer <strong>T. E. Lawrence</strong> helped Arab fighters wage fast camel-back raids blowing up the Hejaz railway, tying down thousands of Ottoman troops. Allied armies captured Jerusalem in 1917 and Damascus in 1918, ending Ottoman power.</p>",
+          "text": "<p>[3.1] Across the Middle East, British and Indian armies fought Ottoman forces defending Palestine and Mesopotamia—suffering a humiliating 1916 surrender at the Siege of <strong>Kut</strong> before regrouping. Britain also encouraged the 1916 <strong>Arab Revolt</strong>, promising Arab leaders independence if they rebelled against Ottoman rule.</p><p>[3.2] Fighting beside Emir Faisal, British officer <strong>T. E. Lawrence</strong> guided fast camel-back raids destroying the Hejaz railway and tying down thousands of Ottoman defenders. Revived Allied columns captured Jerusalem in 1917 and Damascus in 1918, dismantling Ottoman power across the entire Middle East decisively.</p>",
           "image": "/images/aqa_conflict_ww1/ki_khudadad_khan.jpg",
           "image_alt": "Daily Mirror front page from January 1915 honouring Sepoy Khudadad Khan VC",
           "caption": "Contemporary 1915 newspaper page honouring Sepoy Khudadad Khan, the first South Asian soldier awarded the Victoria Cross (Public Domain).",
@@ -5716,7 +5706,7 @@
           "desc": "The Arab Revolt, T. E. Lawrence, and Allied armies dismantled Ottoman control across the Middle East by late 1918.",
           "connective": "Meanwhile, fierce campaigns raged across Germany’s distant African and Pacific colonies.",
           "prose_hash": "36220f7372",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Across the <strong>Middle East</strong>, British and Indian armies fought Ottoman forces defending Palestine and Mesopotamia. Britain also encouraged the 1916 <strong>Arab Revolt</strong>, promising Arab leaders independence if they rebelled against Ottoman rule.</p>\n<p><span class=\"para-ref\">[3.2]</span> Working alongside Emir Faisal, British officer <strong>T. E. Lawrence</strong> helped Arab fighters wage fast camel-back raids blowing up the Hejaz railway, tying down thousands of Ottoman troops. Allied armies captured Jerusalem in 1917 and Damascus in 1918, ending Ottoman power.</p>"
+          "content": "<p>[3.1] Across the Middle East, British and Indian armies fought Ottoman forces defending Palestine and Mesopotamia—suffering a humiliating 1916 surrender at the Siege of <strong>Kut</strong> before regrouping. Britain also encouraged the 1916 <strong>Arab Revolt</strong>, promising Arab leaders independence if they rebelled against Ottoman rule.</p><p>[3.2] Fighting beside Emir Faisal, British officer <strong>T. E. Lawrence</strong> guided fast camel-back raids destroying the Hejaz railway and tying down thousands of Ottoman defenders. Revived Allied columns captured Jerusalem in 1917 and Damascus in 1918, dismantling Ottoman power across the entire Middle East decisively.</p>"
         },
         {
           "id": "cie_ww1_l5_b4",
@@ -5785,7 +5775,7 @@
               }
             ],
             "discussion_prompt": "Why does studying Gallipoli, East Africa, and imperial labour challenge the idea that this was purely a European war?",
-            "prose_hash": "b0e9fa59a116"
+            "prose_hash": "c882ed67cdac"
           }
         }
       ],
@@ -5810,7 +5800,7 @@
           "para_ref": "[2.1–2.2]",
           "step": 2,
           "heading": "How did Ottoman defence defeat the Gallipoli landings?",
-          "prose_hash": "0e4e2282bc"
+          "prose_hash": "9a76231063"
         },
         {
           "stage_num": 3,
@@ -5821,7 +5811,7 @@
           "para_ref": "[3.1–3.2]",
           "step": 3,
           "heading": "How did the Arab Revolt and T. E. Lawrence weaken Ottoman rule?",
-          "prose_hash": "29784a2da6"
+          "prose_hash": "3ae90e4bd8"
         },
         {
           "stage_num": 4,
@@ -5872,7 +5862,7 @@
             "desc": "At Gallipoli, Mustafa Kemal rallied Ottoman defence, ordering soldiers not to retreat a step and sealing Allied troops near the shoreline.",
             "connective": "Elsewhere in the Ottoman Empire, British forces backed an Arab uprising.",
             "step": 2,
-            "prose_hash": "0e4e2282bc"
+            "prose_hash": "9a76231063"
           },
           {
             "stage": 3,
@@ -5884,7 +5874,7 @@
             "desc": "Across the Middle East, British and Indian armies fought Ottoman forces defending Palestine and Mesopotamia.",
             "connective": "Meanwhile, fierce campaigns raged across Germany’s distant African and Pacific colonies.",
             "step": 3,
-            "prose_hash": "29784a2da6"
+            "prose_hash": "3ae90e4bd8"
           },
           {
             "stage": 4,
@@ -7012,7 +7002,7 @@
           "heading": "May–June 1916: Battle of Jutland: Tactical Draw vs Strategic Control",
           "question": "Why did the Battle of Jutland leave Britain with strategic sea control?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p><span class=\"para-ref\">[2.1]</span> On 31 May 1916, rival Dreadnought fleets clashed in the war’s only major battleship duel: the <strong>Battle of Jutland</strong>. Britain lost more ships and sailors (14 ships, 6,094 men versus Germany’s 11 ships, 2,551 men), letting Berlin boast of a scoreboard win.</p>\n<p><span class=\"para-ref\">[2.2]</span> Yet Jutland was a tactical draw versus <strong>strategic sea control</strong>. Germany’s High Seas Fleet fled safely back to harbour and never sailed out to fight again. Britain kept complete mastery over the North Sea, maintaining the blockade unbroken until 1918.</p>",
+          "text": "<p>[2.1] On 31 May 1916, Admiral <strong>John Jellicoe</strong>’s Grand Fleet met Admiral <strong>Reinhard Scheer</strong>’s High Seas Fleet. This <strong>Battle of Jutland</strong> became the war’s only major battleship duel. Britain lost fourteen ships and 6,094 sailors against Germany’s eleven ships and 2,551 men, letting Berlin boast of a scoreboard win.</p><p>[2.2] Yet in that tactical draw versus strategic British sea control, Jutland delivered victory for Britain. After Admiral Beatty’s battlecruisers drew Scheer into Jellicoe’s trap, Germany’s fleet fled safely back to harbour and never sailed out again. Britain kept complete mastery of the North Sea, preserving its unbroken blockade until 1918.</p>",
           "image": "/images/aqa_conflict_ww1/ki_alfred_von_tirpitz.jpg",
           "image_alt": "Portrait of German Grand Admiral Alfred von Tirpitz with forked beard",
           "caption": "Grand Admiral Alfred von Tirpitz—builder of Germany’s High Seas Fleet and champion of aggressive U-boat warfare (Public Domain).",
@@ -7022,7 +7012,7 @@
           "desc": "Despite losing more ships in a tactical draw, Britain kept Germany’s fleet trapped in port—preserving strategic sea control.",
           "connective": "Unable to beat battleships above water, Germany bet everything beneath the waves.",
           "prose_hash": "77a8b84890",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> On 31 May 1916, rival Dreadnought fleets clashed in the war’s only major battleship duel: the <strong>Battle of Jutland</strong>. Britain lost more ships and sailors (14 ships, 6,094 men versus Germany’s 11 ships, 2,551 men), letting Berlin boast of a scoreboard win.</p>\n<p><span class=\"para-ref\">[2.2]</span> Yet Jutland was a tactical draw versus <strong>strategic sea control</strong>. Germany’s High Seas Fleet fled safely back to harbour and never sailed out to fight again. Britain kept complete mastery over the North Sea, maintaining the blockade unbroken until 1918.</p>"
+          "content": "<p>[2.1] On 31 May 1916, Admiral <strong>John Jellicoe</strong>’s Grand Fleet met Admiral <strong>Reinhard Scheer</strong>’s High Seas Fleet. This <strong>Battle of Jutland</strong> became the war’s only major battleship duel. Britain lost fourteen ships and 6,094 sailors against Germany’s eleven ships and 2,551 men, letting Berlin boast of a scoreboard win.</p><p>[2.2] Yet in that tactical draw versus strategic British sea control, Jutland delivered victory for Britain. After Admiral Beatty’s battlecruisers drew Scheer into Jellicoe’s trap, Germany’s fleet fled safely back to harbour and never sailed out again. Britain kept complete mastery of the North Sea, preserving its unbroken blockade until 1918.</p>"
         },
         {
           "id": "cie_ww1_l6_b3",
@@ -7116,7 +7106,7 @@
             ],
             "outcome": "Maintaining the silent blockade and adopting guarded convoys mattered far more than tactical ship losses at Jutland.",
             "discussion_prompt": "Why did Germany’s February 1917 return to unrestricted submarine warfare prove to be a strategic disaster for Berlin?",
-            "prose_hash": "9981fceb25af"
+            "prose_hash": "a0904d7d92f9"
           }
         }
       ],
@@ -7141,7 +7131,7 @@
           "para_ref": "[2.1–2.2]",
           "step": 2,
           "heading": "Why did the Battle of Jutland leave Britain with strategic sea control?",
-          "prose_hash": "39870056a4"
+          "prose_hash": "e1dfa08023"
         },
         {
           "stage_num": 3,
@@ -7203,7 +7193,7 @@
             "desc": "On 31 May 1916, rival Dreadnought fleets clashed in the war’s only major battleship duel: the Battle of Jutland.",
             "connective": "Unable to beat battleships above water, Germany bet everything beneath the waves.",
             "step": 2,
-            "prose_hash": "39870056a4"
+            "prose_hash": "e1dfa08023"
           },
           {
             "stage": 3,
@@ -7739,7 +7729,7 @@
       ],
       "exam_practice": {
         "board": "Cambridge IGCSE History (0470/0977) — Depth Study A: The First World War, 1914–18",
-        "tariff_summary": "Paper 1 Sec B: (a) 4m Recall • (b) 6m Explain • (c) 10m Judgement (Zero SPaG)",
+        "tariff_summary": "Paper 1 Sec B: (a) 4m Recall • (b) 6m Explain • (c) 10m Judgement | Paper 4: (a) 15m Account • (b) 25m Discuss (Zero SPaG)",
         "questions": [
           {
             "id": "cie_ww1_l6_q1",
@@ -7822,170 +7812,160 @@
             "workbook_badge": "In Printed Workbook • Page 13"
           },
           {
-            "id": "cie_ww1_l6_q2",
-            "type": "cie_p1_explain_6",
-            "question_type": "Cambridge Paper 1 (b): Explain Why (6m)",
-            "marks": 6,
+            "id": "cie_ww1_lesson_6_q2",
+            "type": "cie_p4_account_15",
+            "question_type": "Cambridge Paper 4 (a): Write an Account (15m • AO1)",
+            "marks": 15,
             "spag_marks": 0,
-            "time_minutes": 10,
-            "question": "Why was the British naval blockade so damaging to Germany? [6 marks]",
+            "time_minutes": 20,
+            "question": "Write an account of the war at sea, including the British blockade, the Battle of Jutland, and the U-boat campaign. [15 marks]",
             "model_tiers": {
               "tier_1": {
-                "title": "Level 1 (1–2/6)",
-                "score": "2/6",
-                "text": "Britain used its powerful navy to stop ships entering German ports with food, fuel, and materials. Because Germany could not import wheat or fertiliser, ordinary people went hungry and factories ran out of supplies needed for the war effort."
+                "title": "Level 1 (2–5/15)",
+                "score": "4/15",
+                "text": "Britain used its Royal Navy to blockade German ports so food and raw materials ran out. In May 1916 the British and German fleets fought the Battle of Jutland, where Britain lost more ships yet Germany stayed in port afterwards. Germany also used U-boat submarines to sink Allied merchant ships, including the passenger liner Lusitania in 1915. From 1917 Britain started the convoy system to guard supply ships."
               },
               "tier_2": {
-                "title": "Level 2 (3–4/6)",
-                "score": "4/6",
-                "text": "First, Royal Navy cruisers controlling North Sea exits stopped both enemy and neutral ships from carrying grain, meat, nitrates, rubber, and cotton into German harbours throughout the war. Second, lacking chemical nitrates ruined agricultural fertiliser so domestic harvests plunged sharply. Freezing cities were forced onto grim turnip rations while factories ran short of raw materials for shells and uniforms, gradually breaking German health, morale, and loyalty to Kaiser Wilhelm II."
+                "title": "Level 2 (7–10/15)",
+                "score": "9/15",
+                "text": "<p>From August 1914, Britain’s Grand Fleet sealed North Sea exits to enforce a strict naval blockade. Cruisers stopped neutral merchant ships carrying wheat, fats, rubber, and fertiliser nitrates, slowly draining German food and industrial raw materials.</p><p>On 31 May 1916, rival Dreadnought fleets met in the Battle of Jutland, the war’s only major battleship duel. Britain lost fourteen ships and 6,094 sailors compared with Germany’s eleven ships and 2,551 men, allowing Berlin to claim a tactical success. Strategically, however, Jutland confirmed British sea control because Germany’s High Seas Fleet returned to harbour and never sailed out to challenge the blockade again.</p><p>Unable to defeat Britain on the surface, Germany turned to stealthy U-boats. In May 1915, U-20 torpedoed the passenger liner Lusitania, killing 1,198 civilians including 128 Americans and prompting temporary limits. In February 1917 Berlin resumed unrestricted warfare, sinking over 860,000 tons in April and leaving Britain barely six weeks of grain. Adopting guarded merchant convoys in May 1917 slashed shipping losses and carried vital American troops safely to France.</p>"
               },
               "tier_3": {
-                "title": "Level 3 Full (6/6)",
-                "score": "6/6",
-                "text": "<p>First, Royal Navy control over North Sea exits enabled Britain to choke off vital overseas trade completely. British cruisers intercepted even neutral vessels heading toward Germany, halting imports of wheat, meat, rubber, cotton, and chemical nitrates. Without nitrates to make agricultural fertiliser—compounded by farm horses and labourers being conscripted—German harvests fell dramatically across every war year.</p>\n<p>Second, shortages struck both military industry and civilian morale relentlessly. Factories struggled to keep soldiers supplied with sturdy boots, cloth uniforms, and explosives as raw materials dried up. At home, severe hunger peaked during the brutal Turnip Winter of 1916–1917, spreading disease, resentment, and growing strikes. Unlike brief trench battles, the silent blockade tightened continuously until Germany collapsed economically in late 1918.</p>"
+                "title": "Level 3 Full (13–15/15)",
+                "score": "14/15",
+                "text": "<p>The war at sea opened immediately in 1914 as Britain’s superior Grand Fleet closed the North Sea exits to enforce a silent naval blockade. Royal Navy cruisers intercepted even neutral vessels heading towards Germany, seizing wheat, meat, cotton, rubber, and fertiliser nitrates. Deprived of crucial imports, German harvests shrank while civilians slid towards hunger and cold—turning naval power into a slow economic stranglehold that tightened every month of the conflict.</p><p>Germany attempted to ease that pressure on 31 May 1916, triggering the Battle of Jutland, the war’s sole full-scale Dreadnought clash. German gunnery inflicted heavier surface losses: Britain lost fourteen ships and 6,094 sailors against Germany’s eleven ships and 2,551 men. Berlin boasted loudly of a scoreboard triumph, yet strategic reality belonged entirely to London. Germany’s High Seas Fleet retreated into home harbours and never risked another fleet action, leaving the Royal Navy in complete command of the North Sea and keeping the blockade unbroken until November 1918.</p><p>Blocked on the surface, Germany gambled on underwater warfare through U-boats. Early raids stunned Britain when submarine U-20 sank the liner Lusitania off Ireland in May 1915, drowning 1,198 civilians including 128 Americans. Fearing immediate American entry, Berlin temporarily restricted attacks on passenger vessels. By February 1917, however, desperation led Germany to launch unrestricted submarine warfare against all shipping around Britain. Sinkings soared past 860,000 tons in April 1917, leaving Britain barely six weeks of stored grain.</p><p>In response, Prime Minister David Lloyd George pressed admirals to adopt the Allied convoy system in May 1917. Clusters of twenty or more merchant ships sailed under escort by destroyers, depth charges, and aircraft. Sinkings plunged swiftly while U-boat losses mounted, allowing food, munitions, and eventually two million fresh American soldiers to cross the Atlantic safely—turning Germany’s desperate sea gamble into decisive defeat.</p>"
               }
             },
-            "model": "<p>First, Royal Navy control over North Sea exits enabled Britain to choke off vital overseas trade completely. British cruisers intercepted even neutral vessels heading toward Germany, halting imports of wheat, meat, rubber, cotton, and chemical nitrates. Without nitrates to make agricultural fertiliser—compounded by farm horses and labourers being conscripted—German harvests fell dramatically across every war year.</p>\n<p>Second, shortages struck both military industry and civilian morale relentlessly. Factories struggled to keep soldiers supplied with sturdy boots, cloth uniforms, and explosives as raw materials dried up. At home, severe hunger peaked during the brutal Turnip Winter of 1916–1917, spreading disease, resentment, and growing strikes. Unlike brief trench battles, the silent blockade tightened continuously until Germany collapsed economically in late 1918.</p>",
-            "examiner_tip": "Cambridge 0470 Paper 1 (b) [6m • 10 mins]: Explain TWO distinct reasons in two separate paragraphs, linking each directly back to the question on War at Sea: Jutland, Blockade & U-Boat Campaign (1914–1918). Pure narrative caps at 3/6; zero SPaG marks.",
+            "model": "<p>The war at sea opened immediately in 1914 as Britain’s superior Grand Fleet closed the North Sea exits to enforce a silent naval blockade. Royal Navy cruisers intercepted even neutral vessels heading towards Germany, seizing wheat, meat, cotton, rubber, and fertiliser nitrates. Deprived of crucial imports, German harvests shrank while civilians slid towards hunger and cold—turning naval power into a slow economic stranglehold that tightened every month of the conflict.</p><p>Germany attempted to ease that pressure on 31 May 1916, triggering the Battle of Jutland, the war’s sole full-scale Dreadnought clash. German gunnery inflicted heavier surface losses: Britain lost fourteen ships and 6,094 sailors against Germany’s eleven ships and 2,551 men. Berlin boasted loudly of a scoreboard triumph, yet strategic reality belonged entirely to London. Germany’s High Seas Fleet retreated into home harbours and never risked another fleet action, leaving the Royal Navy in complete command of the North Sea and keeping the blockade unbroken until November 1918.</p><p>Blocked on the surface, Germany gambled on underwater warfare through U-boats. Early raids stunned Britain when submarine U-20 sank the liner Lusitania off Ireland in May 1915, drowning 1,198 civilians including 128 Americans. Fearing immediate American entry, Berlin temporarily restricted attacks on passenger vessels. By February 1917, however, desperation led Germany to launch unrestricted submarine warfare against all shipping around Britain. Sinkings soared past 860,000 tons in April 1917, leaving Britain barely six weeks of stored grain.</p><p>In response, Prime Minister David Lloyd George pressed admirals to adopt the Allied convoy system in May 1917. Clusters of twenty or more merchant ships sailed under escort by destroyers, depth charges, and aircraft. Sinkings plunged swiftly while U-boat losses mounted, allowing food, munitions, and eventually two million fresh American soldiers to cross the Atlantic safely—turning Germany’s desperate sea gamble into decisive defeat.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 4 (a) [15m • 20 mins]: Write a sequenced, factually rich AO1 account of Other Fronts and the War at Sea, 1915–1918. Link phases causally with dates and named figures; zero SPaG.",
             "scaffolding": {
-              "acronym": "2 Distinct Explained Reasons • Causal Link to Question • 10 mins • Zero SPaG",
+              "acronym": "Chronological Account (3–4 Linked Steps) • 20 mins",
               "button_label": "Starters & Connectives",
               "steps": [
                 {
-                  "letter": "R1",
-                  "name": "Reason 1 — Point, Evidence & Causal Link",
-                  "prompt": "State your first clear cause from War at Sea: Jutland, Blockade & U-Boat Campaign (1914–1918), prove it with exact names/dates, and explicitly show HOW it produced the outcome in the question.",
-                  "starter": "One major reason was..., which meant that..."
+                  "letter": "1",
+                  "name": "Trigger & Opening Phase",
+                  "prompt": "Begin cleanly with how Other Fronts and the War at Sea, 1915–1918 opened, naming key dates, leaders, and immediate pressures.",
+                  "starter": "The sequence began in..."
                 },
                 {
-                  "letter": "R2",
-                  "name": "Reason 2 — Second Separate Paragraph",
-                  "prompt": "Develop a second distinct reason with equal factual precision and an explicit closing link back to the question stem.",
-                  "starter": "A second important reason was..., leading directly to..."
+                  "letter": "2",
+                  "name": "Key Turning Points",
+                  "prompt": "Link two or three decisive developments chronologically, explaining how each drove the next stage.",
+                  "starter": "This directly escalated into..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Outcome & Immediate Impact",
+                  "prompt": "Close with the concrete result, scale of impact, and lasting consequence.",
+                  "starter": "By the end of this phase, the outcome was..."
                 }
               ],
               "sentence_starters": [
-                "One major reason why this happened was...",
-                "This was significant because it meant that...",
-                "A second distinct reason was..., which directly caused..."
+                "The episode opened when...",
+                "As pressure mounted, this triggered...",
+                "Ultimately, these connected developments produced..."
               ],
-              "connectives_label": "Causal Connectives",
+              "connectives_label": "Account Connectives",
               "connectives_bank": [
-                "Because",
-                "This meant that",
-                "As a direct result",
+                "Initially",
                 "Consequently",
-                "Furthermore"
+                "Shortly afterwards",
+                "As a direct result",
+                "By the end of"
               ],
-              "vocab_bank": [
-                "British naval blockade",
-                "Battle of Jutland",
-                "Strategic sea control",
-                "German U-boats",
-                "Lusitania",
-                "Unrestricted warfare",
-                "Allied convoy system",
-                "Depth charges"
-              ],
+              "vocab_bank": [],
               "red_flags": [
-                "Storytelling without explaining WHY (pure narrative) is capped at Level 2 (3/6) on Cambridge Paper 1 (b).",
-                "Developing only one reason limits marks — always write two clear, separate paragraphs for 6/6."
+                "Avoid skipping straight to a judgement; Paper 4 (a) rewards accurate, sequenced AO1 narrative.",
+                "Link every paragraph causally instead of writing a disconnected list of dates."
               ],
               "checklist": [
-                "Wrote TWO separate paragraphs covering two distinct reasons.",
-                "Supported each reason with exact historical detail (dates, people, policies).",
-                "Explicitly linked each paragraph back to the outcome named in the question."
-              ]
-            },
-            "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
-          },
-          {
-            "id": "cie_ww1_l6_q3",
-            "type": "cie_p1_agree_10",
-            "question_type": "Cambridge Paper 1 (c): Evaluation — How Far? (10m)",
-            "marks": 10,
-            "spag_marks": 0,
-            "time_minutes": 14,
-            "question": "‘Germany won the Battle of Jutland.’ How far do you agree? [10 marks]",
-            "model_tiers": {
-              "tier_1": {
-                "title": "Level 2 (2–4/10)",
-                "score": "3/10",
-                "text": "On paper Germany looked like the winner after Jutland because it sank 14 British ships and killed 6,094 sailors while losing only 11 ships itself. However, Britain kept complete control of the North Sea trade lanes afterwards. Germany’s High Seas Fleet fled safely back and stayed trapped in harbour for the rest of the war while the British blockade kept starving German cities."
-              },
-              "tier_2": {
-                "title": "Level 4 (7–8/10)",
-                "score": "7/10",
-                "text": "<p>Tactically, Germany could claim an impressive scoreboard advantage from the May 1916 Battle of Jutland. Better German gunnery, shell design, and ship armour protection sank 14 British vessels including three large battlecruisers, killing 6,094 British sailors compared with only 11 German ships and 2,551 men lost during the night clash.</p>\n<p>Strategically, however, Jutland belonged decisively to Britain’s Royal Navy. Germany’s battered High Seas Fleet slipped back into harbour and never dared sail out to challenge the Grand Fleet in major battle again before mutinying at Kiel in late 1918. Britain preserved unbroken mastery over North Sea trade lanes, keeping its devastating naval blockade tight around starving Germany right until the November 1918 Armistice while protecting Allied transatlantic convoys safely.</p>\n<p>Overall, Germany shaded the tactical exchange of gunfire, yet Britain clearly won the strategic war at sea.</p>"
-              },
-              "tier_3": {
-                "title": "Level 5 Full (10/10)",
-                "score": "10/10",
-                "text": "<p>On the one hand, Germany held a strong case claiming a tactical victory on the scoreboard of 31 May–1 June 1916. Better shell design, armour protection, and magazine flash-door safety allowed the German High Seas Fleet to destroy 14 British vessels—including three massive battlecruisers—costing Britain 6,094 sailors dead. Germany lost only 11 ships and 2,551 men, giving Berlin’s tightly censored newspapers a dramatic short-term propaganda boast claiming mastery over the Royal Navy.</p>\n<p>On the other hand, measuring the Battle of Jutland purely by sunken ships completely misses the deeper strategic reality of total naval warfare. Germany sailed out hoping to shatter Britain’s Grand Fleet, break the North Sea seal, and lift the crippling blockade starving its civilians; instead, battered German battleships fled safely back to port and never dared sail out for another major fleet clash before mutinying at Kiel in late 1918. Meanwhile, Britain’s Grand Fleet returned to sea ready immediately, preserving unbroken control across North Sea trade lanes. That strategic sea control let Britain keep starving German homes of wheat, fats, and fertiliser nitrates while protecting Allied Atlantic convoys delivering vital food, oil, and two million fresh American troops safely to France.</p>\n<p>Overall, I strongly disagree that Germany won the Battle of Jutland. Berlin won a narrow tactical draw in gunfire and ship losses, yet Britain achieved the decisive strategic victory—keeping Germany’s fleet jailed in harbour and the deadly blockade locked tight until the November 1918 Armistice.</p>"
-              }
-            },
-            "model": "<p>On the one hand, Germany held a strong case claiming a tactical victory on the scoreboard of 31 May–1 June 1916. Better shell design, armour protection, and magazine flash-door safety allowed the German High Seas Fleet to destroy 14 British vessels—including three massive battlecruisers—costing Britain 6,094 sailors dead. Germany lost only 11 ships and 2,551 men, giving Berlin’s tightly censored newspapers a dramatic short-term propaganda boast claiming mastery over the Royal Navy.</p>\n<p>On the other hand, measuring the Battle of Jutland purely by sunken ships completely misses the deeper strategic reality of total naval warfare. Germany sailed out hoping to shatter Britain’s Grand Fleet, break the North Sea seal, and lift the crippling blockade starving its civilians; instead, battered German battleships fled safely back to port and never dared sail out for another major fleet clash before mutinying at Kiel in late 1918. Meanwhile, Britain’s Grand Fleet returned to sea ready immediately, preserving unbroken control across North Sea trade lanes. That strategic sea control let Britain keep starving German homes of wheat, fats, and fertiliser nitrates while protecting Allied Atlantic convoys delivering vital food, oil, and two million fresh American troops safely to France.</p>\n<p>Overall, I strongly disagree that Germany won the Battle of Jutland. Berlin won a narrow tactical draw in gunfire and ship losses, yet Britain achieved the decisive strategic victory—keeping Germany’s fleet jailed in harbour and the deadly blockade locked tight until the November 1918 Armistice.</p>",
-            "examiner_tip": "Cambridge 0470 Paper 1 (c) [10m • 14 mins]: Explain BOTH sides (for and against “Germany won the Battle of Jutland”) and finish with a direct “how far” judgement weighing relative importance. One-sided answers cap at 6/10; zero SPaG.",
-            "scaffolding": {
-              "acronym": "Case For Statement + Counter-Argument + Direct “How Far” Verdict • 14 mins",
-              "button_label": "Starters & Connectives",
-              "steps": [
-                {
-                  "letter": "For",
-                  "name": "Paragraph 1 — Argue FOR the Statement",
-                  "prompt": "Explain why “Germany won the Battle of Jutland” is persuasive, using precise names, dates, and events from War at Sea: Jutland, Blockade & U-Boat Campaign (1914–1918) and linking directly to the claim.",
-                  "starter": "There is strong evidence to support this statement because..."
-                },
-                {
-                  "letter": "Ag.",
-                  "name": "Paragraph 2 — Argue AGAINST / Rival Factors",
-                  "prompt": "Develop 1–2 strong counter-arguments or rival causes in a new paragraph with equally sharp historical detail.",
-                  "starter": "On the other hand, this view is limited because other factors played a decisive role, such as..."
-                },
-                {
-                  "letter": "V",
-                  "name": "Paragraph 3 — Direct Substantiated Judgement",
-                  "prompt": "State clearly HOW FAR you agree and explain WHY one side outweighed the other — do not merely repeat earlier points.",
-                  "starter": "Overall, I largely/partially agree with the statement because..., even though..."
-                }
-              ],
-              "sentence_starters": [
-                "On the one hand, there is clear evidence supporting this statement because...",
-                "On the other hand, rival factors challenged this view significantly, seen when...",
-                "Overall, I agree only up to a point / to a large extent because..."
-              ],
-              "connectives_label": "Balanced Evaluation Connectives",
-              "connectives_bank": [
-                "On the one hand",
-                "On the other hand",
-                "However",
-                "More decisively",
-                "Overall"
-              ],
-              "vocab_bank": [
-                "British naval blockade",
-                "Battle of Jutland",
-                "Strategic sea control",
-                "German U-boats",
-                "Lusitania",
-                "Unrestricted warfare",
-                "Allied convoy system",
-                "Depth charges"
-              ],
-              "red_flags": [
-                "A one-sided essay is strictly capped at 6/10 on Cambridge Paper 1 (c) — always explain both sides.",
-                "A closing line that simply repeats earlier facts without weighing “how far” will miss Level 5 (9–10/10)."
-              ],
-              "checklist": [
-                "Explained arguments FOR the statement with precise historical evidence.",
-                "Explained counter-arguments or rival factors in a separate paragraph.",
-                "Finished with a direct, reasoned judgement answering “How far do you agree?”."
+                "Sequenced events chronologically across three to four linked paragraphs.",
+                "Named exact individuals, dates, places, and key figures.",
+                "Explained how each phase led directly into the next outcome."
               ]
             },
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 13"
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook",
+            "model_answer": ""
+          },
+          {
+            "id": "cie_ww1_lesson_6_q3",
+            "type": "cie_p4_discuss_25",
+            "question_type": "Cambridge Paper 4 (b): Discuss the Extent / Impact (25m • AO2)",
+            "marks": 25,
+            "spag_marks": 0,
+            "time_minutes": 35,
+            "question": "Discuss how important fronts outside the Western Front were in determining the outcome of the First World War. [25 marks]",
+            "model_tiers": {
+              "tier_1": {
+                "title": "Level 2 (6–10/25)",
+                "score": "8/25",
+                "text": "Campaigns outside the Western Front mattered greatly during the First World War. At sea, the British naval blockade slowly starved Germany of food, fuel, and raw materials, causing severe civilian hardship by 1917. Meanwhile, the Allied convoy system stopped German U-boats from starving Britain and let two million Americans cross safely. On the Eastern Front, Russia suffered heavy defeats and signed Brest-Litovsk in March 1918, freeing German troops to move west. Fighting at Gallipoli and in the Middle East also drained the Ottoman Empire. Even so, the final military victory was still decided on the Western Front in 1918. A clear answer should compare naval, eastern, and colonial fronts directly."
+              },
+              "tier_2": {
+                "title": "Level 3 (12–16/25)",
+                "score": "14/25",
+                "text": "<p>The war at sea was arguably the most decisive arena outside France. Britain’s blockade denied Germany fertiliser, fuel, and food, causing severe shortages, the Turnip Winter of 1916–17, and hundreds of thousands of excess civilian deaths that shattered morale by 1918. Conversely, defeating unrestricted U-boats via the 1917 convoy system preserved British food supplies and enabled two million American soldiers to reach Europe.</p><p>On the Eastern Front, events reshaped the strategic clock dramatically. Early Russian disasters at Tannenberg and the Masurian Lakes, supply collapse, and the costly 1916 Brusilov Offensive fuelled the 1917 Russian Revolution. Signing the Treaty of Brest-Litovsk in March 1918 freed nearly one million German troops for Ludendorff’s Spring Offensive—creating Germany’s final realistic chance to win before American armies arrived.</p><p>Gallipoli, the Middle East, and colonial theatres drained Central Powers reserves while mobilising global empire support. Although Gallipoli ended in evacuation by January 1916 after over 250,000 Allied casualties, Mustafa Kemal’s Ottoman defence tied down troops. Later, the Arab Revolt alongside T. E. Lawrence and British-Indian victories in Jerusalem and Damascus forced the Ottoman Empire out by October 1918, speeding the domino collapse of Germany’s allies.</p><p>Overall, the decisive military blow fell during the Allied Hundred Days on the Western Front in 1918. Yet outside fronts set the winning conditions by starving Germany, keeping Britain fed, and stripping Berlin of every wartime partner.</p>"
+              },
+              "tier_3": {
+                "title": "Level 5 Full (22–25/25)",
+                "score": "24/25",
+                "text": "<p>Evaluating campaigns outside France and Flanders reveals that global fronts shaped every condition for final victory, even though the last battle ended on the Western Front. Most decisively of all, the war at sea acted as the quiet engine of Allied triumph. Following Jutland in May 1916, Britain’s unbroken North Sea blockade starved Germany of grain, fats, fuel, and nitrates, driving the Turnip Winter of 1916–17, coal crises, and between 420,000 and 760,000 excess civilian deaths. At the same time, Germany’s 1917 unrestricted U-boat gamble backfired catastrophically: it pushed the United States into war while Britain’s May 1917 convoy system guarded vital grain shipments and escorted two million American soldiers across the Atlantic.</p><p>The Eastern Front exerted massive strategic leverage across both halves of the war. In 1914, rapid Russian mobilisation forced Moltke to pull 100,000 troops east away from Paris, contributing directly to Germany’s defeat on the Marne. Even though Russia suffered crushing disasters at Tannenberg, Masurian Lakes, and supply breakdown, the 1916 Brusilov Offensive pinned huge Austro-Hungarian forces down. When the 1917 revolution and March 1918 Treaty of Brest-Litovsk pulled Russia out, Germany gained roughly one million eastern troops for the Spring Offensive—briefly reviving Berlin’s hope before exhausted supplies halted the push.</p><p>Peripheral campaigns against the Ottoman Empire and German colonies produced mixed direct success yet heavy cumulative impact. The 1915 Gallipoli campaign failed disastrously in the Dardanelles and on Anzac Cove ridges, forcing evacuation by January 1916 after massive Allied and Ottoman losses. However, Britain’s Middle East offensive—backed by the 1916 Arab Revolt under Emir Faisal and T. E. Lawrence—captured Jerusalem in 1917 and Damascus in 1918. Meanwhile, Indian, African, Canadian, ANZAC, and Caribbean troops and over one million African porters captured German colonies and sustained global logistics.</p><p>Crucially, by September and October 1918, peripheral defeats knocked out Bulgaria, the Ottoman Empire, and Austria-Hungary in rapid succession, leaving Germany militarily isolated and exposing its southern border.</p><p>Weighing scale against decisive timing, the Western Front remained the primary battlefield where Germany’s army was finally broken during the Allied Hundred Days. Yet without the naval blockade destroying German endurance, convoys transporting American troops, and secondary fronts collapsing Germany’s coalition, the 1918 Western victory could neither have arrived so swiftly nor held so completely.</p>"
+              }
+            },
+            "model": "<p>Evaluating campaigns outside France and Flanders reveals that global fronts shaped every condition for final victory, even though the last battle ended on the Western Front. Most decisively of all, the war at sea acted as the quiet engine of Allied triumph. Following Jutland in May 1916, Britain’s unbroken North Sea blockade starved Germany of grain, fats, fuel, and nitrates, driving the Turnip Winter of 1916–17, coal crises, and between 420,000 and 760,000 excess civilian deaths. At the same time, Germany’s 1917 unrestricted U-boat gamble backfired catastrophically: it pushed the United States into war while Britain’s May 1917 convoy system guarded vital grain shipments and escorted two million American soldiers across the Atlantic.</p><p>The Eastern Front exerted massive strategic leverage across both halves of the war. In 1914, rapid Russian mobilisation forced Moltke to pull 100,000 troops east away from Paris, contributing directly to Germany’s defeat on the Marne. Even though Russia suffered crushing disasters at Tannenberg, Masurian Lakes, and supply breakdown, the 1916 Brusilov Offensive pinned huge Austro-Hungarian forces down. When the 1917 revolution and March 1918 Treaty of Brest-Litovsk pulled Russia out, Germany gained roughly one million eastern troops for the Spring Offensive—briefly reviving Berlin’s hope before exhausted supplies halted the push.</p><p>Peripheral campaigns against the Ottoman Empire and German colonies produced mixed direct success yet heavy cumulative impact. The 1915 Gallipoli campaign failed disastrously in the Dardanelles and on Anzac Cove ridges, forcing evacuation by January 1916 after massive Allied and Ottoman losses. However, Britain’s Middle East offensive—backed by the 1916 Arab Revolt under Emir Faisal and T. E. Lawrence—captured Jerusalem in 1917 and Damascus in 1918. Meanwhile, Indian, African, Canadian, ANZAC, and Caribbean troops and over one million African porters captured German colonies and sustained global logistics.</p><p>Crucially, by September and October 1918, peripheral defeats knocked out Bulgaria, the Ottoman Empire, and Austria-Hungary in rapid succession, leaving Germany militarily isolated and exposing its southern border.</p><p>Weighing scale against decisive timing, the Western Front remained the primary battlefield where Germany’s army was finally broken during the Allied Hundred Days. Yet without the naval blockade destroying German endurance, convoys transporting American troops, and secondary fronts collapsing Germany’s coalition, the 1918 Western victory could neither have arrived so swiftly nor held so completely.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 4 (b) [25m • 35 mins]: Multi-facet AO2 analysis is essential — weigh 3–4 distinct dimensions on Other Fronts and the War at Sea, 1915–1918 and conclude with a sustained comparative verdict. Zero SPaG.",
+            "scaffolding": {
+              "acronym": "Multi-Facet Analysis (3–4 Facets) + Sustained Comparative Verdict • 35 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Facet 1 — Strongest Case for Extent / Impact",
+                  "prompt": "Analyse the primary dimension named in the prompt on Other Fronts and the War at Sea, 1915–1918 with rich factual precision and clear causal reasoning.",
+                  "starter": "In one major respect, the impact was substantial because..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Facets 2 & 3 — Contrasting Dimensions & Rival Factors",
+                  "prompt": "Explore two or more contrasting facets in separate developed paragraphs.",
+                  "starter": "However, examining a different facet reveals clear limits or rival causes, shown by..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Sustained Judgement",
+                  "prompt": "Weigh your facets against clear criteria such as scale, duration, or who was affected to reach a decisive verdict.",
+                  "starter": "Weighing these facets together, the overall extent was..., because..."
+                }
+              ],
+              "sentence_starters": [
+                "There is strong evidence to support a major impact in terms of...",
+                "Yet a second crucial facet reveals significant limits or alternative drivers, because...",
+                "Weighing these dimensions together, the most convincing judgement is that..."
+              ],
+              "connectives_label": "Extended Essay Connectives",
+              "connectives_bank": [
+                "In one respect",
+                "However, when examining",
+                "By contrast",
+                "More decisively",
+                "In conclusion"
+              ],
+              "vocab_bank": [],
+              "red_flags": [
+                "Single-facet essays are capped at Level 3 on Cambridge Paper 4 (b) — always analyse multiple dimensions.",
+                "Avoid narrative retelling; every paragraph must weigh impact, importance, or extent directly."
+              ],
+              "checklist": [
+                "Analysed at least three distinct facets or contrasting angles in developed paragraphs.",
+                "Backed every argument with precise dates, figures, policies, and named examples.",
+                "Delivered a sustained, criteria-led judgement rather than a summary."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 13",
+            "model_answer": ""
           }
         ]
       },
@@ -9650,7 +9630,7 @@
           "heading": "1914–1918: Allied Naval Blockade & Severe Civilian Hunger",
           "question": "Why did the Allied naval blockade hit German civilians so brutally?",
           "para_ref": "[1.1–1.2]",
-          "text": "<p><span class=\"para-ref\">[1.1]</span> Before 1914, Germany imported roughly one-third of its food and most fertiliser nitrates by sea. Once Britain’s <strong>Allied naval blockade</strong> sealed North Sea lanes, cutting imports of grain, fats, coffee, and raw materials crippled Germany rapidly.</p>\n<p><span class=\"para-ref\">[1.2]</span> Because generals claimed first share of meat and flour for front-line trenches, causing severe civilian hunger across ordinary German towns. Rationing failed badly without enough food to share; black markets flourished for the wealthy while working families grew skeletal and exhausted.</p>",
+          "text": "<p>[1.1] Before 1914, Germany imported roughly one-third of its food and most fertiliser nitrates by sea. Once Britain’s <strong>Allied naval blockade</strong> sealed North Sea lanes, cutting imports of grain, fats, coffee, and raw materials crippled industrial production and farming across every German province rapidly.</p><p>[1.2] Because generals claimed first share of remaining meat and flour for front-line trenches, ordinary towns lacked food, causing <strong>severe civilian hunger</strong>. Official rationing collapsed without enough food left to distribute fairly; expensive black markets flourished for the wealthy while exhausted working families grew skeletal and bitter outside empty shops.</p>",
           "image": "/images/aqa_conflict_ww1/ki_kaiser_wilhelm_ii.jpg",
           "image_alt": "Portrait photograph of German Emperor Kaiser Wilhelm II in military uniform",
           "caption": "Kaiser Wilhelm II—whose wartime promises of quick triumph rang hollow as hunger gripped German cities (Public Domain).",
@@ -9660,7 +9640,7 @@
           "desc": "The Allied naval blockade cut imports of food and fertiliser, causing severe civilian hunger and thriving black markets.",
           "connective": "One freezing harvest failure made bad shortages catastrophic.",
           "prose_hash": "a39d998e49",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> Before 1914, Germany imported roughly one-third of its food and most fertiliser nitrates by sea. Once Britain’s <strong>Allied naval blockade</strong> sealed North Sea lanes, cutting imports of grain, fats, coffee, and raw materials crippled Germany rapidly.</p>\n<p><span class=\"para-ref\">[1.2]</span> Because generals claimed first share of meat and flour for front-line trenches, causing severe civilian hunger across ordinary German towns. Rationing failed badly without enough food to share; black markets flourished for the wealthy while working families grew skeletal and exhausted.</p>"
+          "content": "<p>[1.1] Before 1914, Germany imported roughly one-third of its food and most fertiliser nitrates by sea. Once Britain’s <strong>Allied naval blockade</strong> sealed North Sea lanes, cutting imports of grain, fats, coffee, and raw materials crippled industrial production and farming across every German province rapidly.</p><p>[1.2] Because generals claimed first share of remaining meat and flour for front-line trenches, ordinary towns lacked food, causing <strong>severe civilian hunger</strong>. Official rationing collapsed without enough food left to distribute fairly; expensive black markets flourished for the wealthy while exhausted working families grew skeletal and bitter outside empty shops.</p>"
         },
         {
           "id": "cie_ww1_l8_b2",
@@ -9775,7 +9755,7 @@
               }
             ],
             "discussion_prompt": "Why did unfair black markets and military food priority destroy trust in Kaiser Wilhelm II as powerfully as hunger itself?",
-            "prose_hash": "43033d537161"
+            "prose_hash": "d731d9f67ea9"
           }
         }
       ],
@@ -9789,7 +9769,7 @@
           "para_ref": "[1.1–1.2]",
           "step": 1,
           "heading": "Why did the Allied naval blockade hit German civilians so brutally?",
-          "prose_hash": "a39d998e49"
+          "prose_hash": "d181731e32"
         },
         {
           "stage_num": 2,
@@ -9850,7 +9830,7 @@
             "desc": "Before 1914, Germany imported roughly one-third of its food and most fertiliser nitrates by sea.",
             "connective": "One freezing harvest failure made bad shortages catastrophic.",
             "step": 1,
-            "prose_hash": "a39d998e49"
+            "prose_hash": "d181731e32"
           },
           {
             "stage": 2,
@@ -10982,7 +10962,7 @@
           "heading": "1914–1918: Posters, Newspapers & Official War Films",
           "question": "How did propaganda win public support across wartime Britain?",
           "para_ref": "[1.1–1.2]",
-          "text": "<p><span class=\"para-ref\">[1.1]</span> Before radio or television, colourful <strong>posters</strong> delivered powerful messages on every street corner, shaming men to enlist and demonising Germany after Belgium’s invasion. Patriotism also filled daily <strong>newspapers</strong> printing stories of Allied bravery alongside exaggerated enemy atrocities.</p>\n<p><span class=\"para-ref\">[1.2]</span> Cinema transformed wartime messaging completely. <strong>Official war films</strong> like <em>The Battle of the Somme</em> (1916) drew twenty million British viewers. They mixed grim real footage with staged trench scenes to rally public support.</p>",
+          "text": "<p>[1.1] Before radio or television, colourful <strong>propaganda</strong> posters carried powerful messages across every street corner, shaming men to enlist and demonising Germany after Belgium’s invasion. Patriotism also filled daily newspapers printing stories of Allied bravery alongside exaggerated enemy atrocities to rally nervous civilians.</p><p>[1.2] Cinema transformed wartime persuasion dramatically. Official war films like <strong>The Battle of the Somme</strong> in 1916 drew twenty million British viewers into packed halls. Mixing real battlefield footage with staged trench scenes, it strengthened public pride and wartime resolve.</p>",
           "image": "/images/great_war_part2/gw2_l1_b1_louvain_library_ruins_1914.jpg",
           "image_alt": "Burned stone arches of Leuven University Library destroyed by German troops in August 1914",
           "caption": "Photographs of Leuven’s ruined library fuelled Allied propaganda portraying Germany as a ruthless enemy (Public Domain).",
@@ -10992,7 +10972,7 @@
           "desc": "Posters, newspapers, and official war films rallied patriotism and demonised Germany to sustain public support.",
           "connective": "Showing heroic moments went hand in hand with hiding brutal defeats.",
           "prose_hash": "ca34769af9",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> Before radio or television, colourful <strong>posters</strong> delivered powerful messages on every street corner, shaming men to enlist and demonising Germany after Belgium’s invasion. Patriotism also filled daily <strong>newspapers</strong> printing stories of Allied bravery alongside exaggerated enemy atrocities.</p>\n<p><span class=\"para-ref\">[1.2]</span> Cinema transformed wartime messaging completely. <strong>Official war films</strong> like <em>The Battle of the Somme</em> (1916) drew twenty million British viewers. They mixed grim real footage with staged trench scenes to rally public support.</p>"
+          "content": "<p>[1.1] Before radio or television, colourful <strong>propaganda</strong> posters carried powerful messages across every street corner, shaming men to enlist and demonising Germany after Belgium’s invasion. Patriotism also filled daily newspapers printing stories of Allied bravery alongside exaggerated enemy atrocities to rally nervous civilians.</p><p>[1.2] Cinema transformed wartime persuasion dramatically. Official war films like <strong>The Battle of the Somme</strong> in 1916 drew twenty million British viewers into packed halls. Mixing real battlefield footage with staged trench scenes, it strengthened public pride and wartime resolve.</p>"
         },
         {
           "id": "cie_ww1_l9_b2",
@@ -11101,7 +11081,7 @@
               }
             ],
             "discussion_prompt": "Was government censorship or neighbourhood social pressure more powerful in silencing criticism of the war inside Britain?",
-            "prose_hash": "edb19a8a4077"
+            "prose_hash": "0da8abac5ed5"
           }
         }
       ],
@@ -11115,7 +11095,7 @@
           "para_ref": "[1.1–1.2]",
           "step": 1,
           "heading": "How did propaganda win public support across wartime Britain?",
-          "prose_hash": "ca34769af9"
+          "prose_hash": "5ff7b20623"
         },
         {
           "stage_num": 2,
@@ -11176,7 +11156,7 @@
             "desc": "Before radio or television, colourful posters delivered powerful messages on every street corner, shaming men to enlist and demonising Germany after Belgium’s invasion.",
             "connective": "Showing heroic moments went hand in hand with hiding brutal defeats.",
             "step": 1,
-            "prose_hash": "ca34769af9"
+            "prose_hash": "5ff7b20623"
           },
           {
             "stage": 2,
@@ -11724,7 +11704,7 @@
       ],
       "exam_practice": {
         "board": "Cambridge IGCSE History (0470/0977) — Depth Study A: The First World War, 1914–18",
-        "tariff_summary": "Paper 1 Sec B: (a) 4m Recall • (b) 6m Explain • (c) 10m Judgement (Zero SPaG)",
+        "tariff_summary": "Paper 1 Sec B: (a) 4m Recall • (b) 6m Explain • (c) 10m Judgement | Paper 4: (a) 15m Account • (b) 25m Discuss (Zero SPaG)",
         "questions": [
           {
             "id": "cie_ww1_l9_q1",
@@ -11807,170 +11787,160 @@
             "workbook_badge": "In Printed Workbook • Page 19"
           },
           {
-            "id": "cie_ww1_l9_q2",
-            "type": "cie_p1_explain_6",
-            "question_type": "Cambridge Paper 1 (b): Explain Why (6m)",
-            "marks": 6,
+            "id": "cie_ww1_lesson_9_q2",
+            "type": "cie_p4_account_15",
+            "question_type": "Cambridge Paper 4 (a): Write an Account (15m • AO1)",
+            "marks": 15,
             "spag_marks": 0,
-            "time_minutes": 10,
-            "question": "Why did governments rely so heavily on propaganda and censorship during the First World War? [6 marks]",
+            "time_minutes": 20,
+            "question": "Write an account of how propaganda, censorship, and conscientious objection operated on the British home front during the First World War. [15 marks]",
             "model_tiers": {
               "tier_1": {
-                "title": "Level 1 (1–2/6)",
-                "score": "2/6",
-                "text": "Governments wanted ordinary people to stay patriotic, keep working in factories, and enlist willingly. Censoring bad news hid massive casualty numbers so families would not lose hope or demand an early end to fighting."
+                "title": "Level 1 (2–5/15)",
+                "score": "4/15",
+                "text": "During the First World War Britain used posters, newspapers, and official war films like The Battle of the Somme to encourage patriotism and hatred of Germany. Under DORA, the government censored casualty lists and soldiers’ letters so defeats stayed hidden. Some women gave white feathers to young men out of uniform. About 16,000 men refused to fight as conscientious objectors, facing strict tribunals and sometimes harsh prison terms."
               },
               "tier_2": {
-                "title": "Level 2 (3–4/6)",
-                "score": "4/6",
-                "text": "First, fighting a total industrial war demanded millions of eager volunteers, taxpayers, and exhausted factory workers staying loyal year after year. Colourful posters, patriotic newspapers, and official war films rallied national pride while painting Germany as a cruel invader after Belgium. Second, strict censorship hid defeats, weapon faults, and terrible casualty lists from families so fragile civilian morale would not collapse into strikes or demands for early surrender."
+                "title": "Level 2 (7–10/15)",
+                "score": "9/15",
+                "text": "<p>From August 1914, the British government mobilised public opinion heavily through posters, patriotic newspapers, and cinema. Colourful posters urged enlistment and highlighted Belgian suffering, while the 1916 official film The Battle of the Somme drew twenty million viewers by mixing grim real footage with staged trench scenes.</p><p>Alongside persuasion ran strict censorship under the Defence of the Realm Act, or DORA. Officials delayed terrible casualty lists, hid major battlefield setbacks, blurred photographs of corpses, and read soldiers’ letters home—blacking out locations and complaints. Nevertheless, wounded veterans returning on leave and mourning families gradually revealed the war’s true toll.</p><p>Intense social pressure enforced loyalty across neighbourhoods. Some women handed out white feathers to accuse men out of uniform of cowardice, and mobs attacked German-named shops. Facing this hostility, roughly 16,000 men registered as conscientious objectors on religious, moral, or political grounds. Tribunals frequently mocked them: alternativists undertook ambulance or farm work, while absolutists refused all war service. Over 6,000 went to prison, and thirty-five including the Richmond Sixteen received death sentences later cut to ten years’ hard labour.</p>"
               },
               "tier_3": {
-                "title": "Level 3 Full (6/6)",
-                "score": "6/6",
-                "text": "<p>First, fighting a total industrial war required unwavering support across every home front year after year. Colourful recruiting posters, patriotic newspapers, and official war films like <em>The Battle of the Somme</em>—seen by twenty million Britons—stirred national pride, urged young men to enlist, promoted saving bonds, and demonised enemy atrocities such as the burning of Leuven library in August 1914.</p>\n<p>Second, wartime leaders feared that brutal truth would shatter fragile civilian morale during years of mass slaughter. Under DORA, official censors deleted battlefield defeats, weapon defects, and grim casualty counts while carefully checking every letter posted from France. Suppressing dissent—including silencing decorated veteran critics like Siegfried Sassoon—kept home populations working in factories, paying taxes, and supporting victory rather than staging strikes or demanding premature peace.</p>"
+                "title": "Level 3 Full (13–15/15)",
+                "score": "14/15",
+                "text": "<p>As total war demanded unbroken public backing from August 1914, Britain launched an unprecedented campaign of persuasion and information control. Street-corner posters shamed reluctant men to enlist and demonised German troops after Belgium’s invasion, while daily newspapers paired heroic Allied tales with exaggerated enemy atrocities. Cinema pushed this reach even further: in 1916, the official war film The Battle of the Somme attracted roughly twenty million British viewers, blending stark genuine scenes with staged sequences to sustain morale and fundraising at home.</p><p>Shaping belief required controlling painful facts at the same time. Using sweeping powers under the Defence of the Realm Act, or DORA, ministers enforced strict censorship over press reports and private mail. War offices delayed bleak casualty lists, banned photographs of British corpses, and ordered officers to ink out place names, weapon faults, and complaints from soldiers’ letters. Even so, censorship never sealed reality completely, because returning wounded veterans, local hospital wards, and mourning ribbons carried grim truths straight down quiet hometown streets.</p><p>Social pressure swiftly reinforced official messaging. Campaigners handed white feathers representing cowardice to young men out of uniform in parks and stations, mistakenly shaming munitions workers or wounded soldiers on leave. Anti-German hostility exploded into wrecked bakeries, internment of innocent residents, and the royal family adopting the surname Windsor in 1917.</p><p>Standing directly against this wave, roughly 16,000 British men registered after 1916 conscription as conscientious objectors, refusing to kill on Quaker religious, moral, or political principles. Local tribunals grilled applicants harshly. While alternativists drove ambulances or worked farms, absolutists rejected any contribution to warfare. Over 6,000 suffered brutal prison cells and hard labour; thirty-five objectors, including the Richmond Sixteen, were shipped to France and condemned to death before last-minute reprieves commuted their penalty to ten years’ hard labour, marking one of the harshest conscience struggles of the home front.</p>"
               }
             },
-            "model": "<p>First, fighting a total industrial war required unwavering support across every home front year after year. Colourful recruiting posters, patriotic newspapers, and official war films like <em>The Battle of the Somme</em>—seen by twenty million Britons—stirred national pride, urged young men to enlist, promoted saving bonds, and demonised enemy atrocities such as the burning of Leuven library in August 1914.</p>\n<p>Second, wartime leaders feared that brutal truth would shatter fragile civilian morale during years of mass slaughter. Under DORA, official censors deleted battlefield defeats, weapon defects, and grim casualty counts while carefully checking every letter posted from France. Suppressing dissent—including silencing decorated veteran critics like Siegfried Sassoon—kept home populations working in factories, paying taxes, and supporting victory rather than staging strikes or demanding premature peace.</p>",
-            "examiner_tip": "Cambridge 0470 Paper 1 (b) [6m • 10 mins]: Explain TWO distinct reasons in two separate paragraphs, linking each directly back to the question on Propaganda, Censorship & Conscientious Objectors. Pure narrative caps at 3/6; zero SPaG marks.",
+            "model": "<p>As total war demanded unbroken public backing from August 1914, Britain launched an unprecedented campaign of persuasion and information control. Street-corner posters shamed reluctant men to enlist and demonised German troops after Belgium’s invasion, while daily newspapers paired heroic Allied tales with exaggerated enemy atrocities. Cinema pushed this reach even further: in 1916, the official war film The Battle of the Somme attracted roughly twenty million British viewers, blending stark genuine scenes with staged sequences to sustain morale and fundraising at home.</p><p>Shaping belief required controlling painful facts at the same time. Using sweeping powers under the Defence of the Realm Act, or DORA, ministers enforced strict censorship over press reports and private mail. War offices delayed bleak casualty lists, banned photographs of British corpses, and ordered officers to ink out place names, weapon faults, and complaints from soldiers’ letters. Even so, censorship never sealed reality completely, because returning wounded veterans, local hospital wards, and mourning ribbons carried grim truths straight down quiet hometown streets.</p><p>Social pressure swiftly reinforced official messaging. Campaigners handed white feathers representing cowardice to young men out of uniform in parks and stations, mistakenly shaming munitions workers or wounded soldiers on leave. Anti-German hostility exploded into wrecked bakeries, internment of innocent residents, and the royal family adopting the surname Windsor in 1917.</p><p>Standing directly against this wave, roughly 16,000 British men registered after 1916 conscription as conscientious objectors, refusing to kill on Quaker religious, moral, or political principles. Local tribunals grilled applicants harshly. While alternativists drove ambulances or worked farms, absolutists rejected any contribution to warfare. Over 6,000 suffered brutal prison cells and hard labour; thirty-five objectors, including the Richmond Sixteen, were shipped to France and condemned to death before last-minute reprieves commuted their penalty to ten years’ hard labour, marking one of the harshest conscience struggles of the home front.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 4 (a) [15m • 20 mins]: Write a sequenced, factually rich AO1 account of Home Fronts, Propaganda and Dissent, 1914–1918. Link phases causally with dates and named figures; zero SPaG.",
             "scaffolding": {
-              "acronym": "2 Distinct Explained Reasons • Causal Link to Question • 10 mins • Zero SPaG",
+              "acronym": "Chronological Account (3–4 Linked Steps) • 20 mins",
               "button_label": "Starters & Connectives",
               "steps": [
                 {
-                  "letter": "R1",
-                  "name": "Reason 1 — Point, Evidence & Causal Link",
-                  "prompt": "State your first clear cause from Propaganda, Censorship & Conscientious Objectors, prove it with exact names/dates, and explicitly show HOW it produced the outcome in the question.",
-                  "starter": "One major reason was..., which meant that..."
+                  "letter": "1",
+                  "name": "Trigger & Opening Phase",
+                  "prompt": "Begin cleanly with how Home Fronts, Propaganda and Dissent, 1914–1918 opened, naming key dates, leaders, and immediate pressures.",
+                  "starter": "The sequence began in..."
                 },
                 {
-                  "letter": "R2",
-                  "name": "Reason 2 — Second Separate Paragraph",
-                  "prompt": "Develop a second distinct reason with equal factual precision and an explicit closing link back to the question stem.",
-                  "starter": "A second important reason was..., leading directly to..."
+                  "letter": "2",
+                  "name": "Key Turning Points",
+                  "prompt": "Link two or three decisive developments chronologically, explaining how each drove the next stage.",
+                  "starter": "This directly escalated into..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Outcome & Immediate Impact",
+                  "prompt": "Close with the concrete result, scale of impact, and lasting consequence.",
+                  "starter": "By the end of this phase, the outcome was..."
                 }
               ],
               "sentence_starters": [
-                "One major reason why this happened was...",
-                "This was significant because it meant that...",
-                "A second distinct reason was..., which directly caused..."
+                "The episode opened when...",
+                "As pressure mounted, this triggered...",
+                "Ultimately, these connected developments produced..."
               ],
-              "connectives_label": "Causal Connectives",
+              "connectives_label": "Account Connectives",
               "connectives_bank": [
-                "Because",
-                "This meant that",
-                "As a direct result",
+                "Initially",
                 "Consequently",
-                "Furthermore"
+                "Shortly afterwards",
+                "As a direct result",
+                "By the end of"
               ],
-              "vocab_bank": [
-                "Propaganda",
-                "Official war films",
-                "Battlefield casualties",
-                "White feathers",
-                "Anti-German hostility",
-                "Conscientious objectors",
-                "Tribunals",
-                "Absolutists"
-              ],
+              "vocab_bank": [],
               "red_flags": [
-                "Storytelling without explaining WHY (pure narrative) is capped at Level 2 (3/6) on Cambridge Paper 1 (b).",
-                "Developing only one reason limits marks — always write two clear, separate paragraphs for 6/6."
+                "Avoid skipping straight to a judgement; Paper 4 (a) rewards accurate, sequenced AO1 narrative.",
+                "Link every paragraph causally instead of writing a disconnected list of dates."
               ],
               "checklist": [
-                "Wrote TWO separate paragraphs covering two distinct reasons.",
-                "Supported each reason with exact historical detail (dates, people, policies).",
-                "Explicitly linked each paragraph back to the outcome named in the question."
-              ]
-            },
-            "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
-          },
-          {
-            "id": "cie_ww1_l9_q3",
-            "type": "cie_p1_agree_10",
-            "question_type": "Cambridge Paper 1 (c): Evaluation — How Far? (10m)",
-            "marks": 10,
-            "spag_marks": 0,
-            "time_minutes": 14,
-            "question": "‘Government propaganda was completely successful in controlling British public opinion during the war.’ How far do you agree? [10 marks]",
-            "model_tiers": {
-              "tier_1": {
-                "title": "Level 2 (2–4/10)",
-                "score": "3/10",
-                "text": "Propaganda worked strongly across wartime Britain: colourful posters recruited hundreds of thousands of men, official films drew twenty million viewers, and anger against Germany ran dangerously high. However, it was not completely successful: returning wounded veterans and whispered grief revealed real horror, decorated officer Siegfried Sassoon protested publicly in 1917, and 16,000 conscientious objectors bravely refused to fight despite intense public pressure and harsh prison sentences."
-              },
-              "tier_2": {
-                "title": "Level 4 (7–8/10)",
-                "score": "7/10",
-                "text": "<p>In many major respects, British propaganda proved strikingly effective across four hard years. Iconic street posters, patriotic newspapers reporting Leuven’s destruction, and 1916’s official Somme film watched by twenty million viewers sustained fierce public support, encouraged huge volunteering, and sparked intense anti-German hostility plus white-feather shaming on city streets.</p>\n<p>Yet official control was never complete. Returning wounded soldiers and whispered family grief spread realistic accounts of trench mud and massive loss, bypassing DORA letter checks. Roughly 16,000 conscientious objectors defied hostile tribunals and brutal silent prisons rather than kill, while decorated officer Siegfried Sassoon spoke out publicly in 1917 accusing leaders of prolonging slaughter unnecessarily.</p>\n<p>Overall, I only partly agree with the statement: British propaganda broadly held majority loyalty intact until victory, yet never erased doubt, grief, or courageous individual dissent.</p>"
-              },
-              "tier_3": {
-                "title": "Level 5 Full (10/10)",
-                "score": "10/10",
-                "text": "<p>On the one hand, British propaganda and censorship enjoyed remarkable success in holding majority morale steady through four terrible years of industrial war. Vibrant street posters, emotional appeals like “Women of Britain Say— Go!”, patriotic newspapers spotlighting Leuven’s burning library, and official war films seen by twenty million viewers sustained overwhelming public backing for continuing the fight. Social pressure reinforced official messages powerfully on every pavement, driving neighbours to hand out white feathers as symbols of cowardice and unleashing ugly anti-German riots that even pressured Britain’s royal family to abandon Saxe-Coburg-Gotha and adopt the name Windsor in 1917.</p>\n<p>On the other hand, calling propaganda completely successful ignores clear, brave cracks in public unity. Strict letter censorship under DORA could never stop returning wounded veterans, grieving mothers wearing black ribbons, and whispered casualty rumours from reaching hometown streets. Even more strikingly, moral opposition refused to vanish: roughly 16,000 conscientious objectors stood firm before hostile local tribunals, with over 6,000 absolutists enduring brutal silent hard-labour prisons—and the Richmond Sixteen even facing military death sentences in France before reprieves. Voices from inside the front lines also challenged official boasts directly, notably decorated officer Siegfried Sassoon’s shocking 1917 Soldier’s Declaration condemning prolonged slaughter.</p>\n<p>Overall, I only partly agree with the statement. Propaganda successfully kept Britain united enough to endure immense sacrifice and outlast starving Germany. Yet persistent dissent, returning trauma, and courageous individual protest prove official control never silenced every doubting voice across Britain.</p>"
-              }
-            },
-            "model": "<p>On the one hand, British propaganda and censorship enjoyed remarkable success in holding majority morale steady through four terrible years of industrial war. Vibrant street posters, emotional appeals like “Women of Britain Say— Go!”, patriotic newspapers spotlighting Leuven’s burning library, and official war films seen by twenty million viewers sustained overwhelming public backing for continuing the fight. Social pressure reinforced official messages powerfully on every pavement, driving neighbours to hand out white feathers as symbols of cowardice and unleashing ugly anti-German riots that even pressured Britain’s royal family to abandon Saxe-Coburg-Gotha and adopt the name Windsor in 1917.</p>\n<p>On the other hand, calling propaganda completely successful ignores clear, brave cracks in public unity. Strict letter censorship under DORA could never stop returning wounded veterans, grieving mothers wearing black ribbons, and whispered casualty rumours from reaching hometown streets. Even more strikingly, moral opposition refused to vanish: roughly 16,000 conscientious objectors stood firm before hostile local tribunals, with over 6,000 absolutists enduring brutal silent hard-labour prisons—and the Richmond Sixteen even facing military death sentences in France before reprieves. Voices from inside the front lines also challenged official boasts directly, notably decorated officer Siegfried Sassoon’s shocking 1917 Soldier’s Declaration condemning prolonged slaughter.</p>\n<p>Overall, I only partly agree with the statement. Propaganda successfully kept Britain united enough to endure immense sacrifice and outlast starving Germany. Yet persistent dissent, returning trauma, and courageous individual protest prove official control never silenced every doubting voice across Britain.</p>",
-            "examiner_tip": "Cambridge 0470 Paper 1 (c) [10m • 14 mins]: Explain BOTH sides (for and against “Government propaganda was completely successful in controlling British public opinion during the war”) and finish with a direct “how far” judgement weighing relative importance. One-sided answers cap at 6/10; zero SPaG.",
-            "scaffolding": {
-              "acronym": "Case For Statement + Counter-Argument + Direct “How Far” Verdict • 14 mins",
-              "button_label": "Starters & Connectives",
-              "steps": [
-                {
-                  "letter": "For",
-                  "name": "Paragraph 1 — Argue FOR the Statement",
-                  "prompt": "Explain why “Government propaganda was completely successful in controlling British public opinion during the war” is persuasive, using precise names, dates, and events from Propaganda, Censorship & Conscientious Objectors and linking directly to the claim.",
-                  "starter": "There is strong evidence to support this statement because..."
-                },
-                {
-                  "letter": "Ag.",
-                  "name": "Paragraph 2 — Argue AGAINST / Rival Factors",
-                  "prompt": "Develop 1–2 strong counter-arguments or rival causes in a new paragraph with equally sharp historical detail.",
-                  "starter": "On the other hand, this view is limited because other factors played a decisive role, such as..."
-                },
-                {
-                  "letter": "V",
-                  "name": "Paragraph 3 — Direct Substantiated Judgement",
-                  "prompt": "State clearly HOW FAR you agree and explain WHY one side outweighed the other — do not merely repeat earlier points.",
-                  "starter": "Overall, I largely/partially agree with the statement because..., even though..."
-                }
-              ],
-              "sentence_starters": [
-                "On the one hand, there is clear evidence supporting this statement because...",
-                "On the other hand, rival factors challenged this view significantly, seen when...",
-                "Overall, I agree only up to a point / to a large extent because..."
-              ],
-              "connectives_label": "Balanced Evaluation Connectives",
-              "connectives_bank": [
-                "On the one hand",
-                "On the other hand",
-                "However",
-                "More decisively",
-                "Overall"
-              ],
-              "vocab_bank": [
-                "Propaganda",
-                "Official war films",
-                "Battlefield casualties",
-                "White feathers",
-                "Anti-German hostility",
-                "Conscientious objectors",
-                "Tribunals",
-                "Absolutists"
-              ],
-              "red_flags": [
-                "A one-sided essay is strictly capped at 6/10 on Cambridge Paper 1 (c) — always explain both sides.",
-                "A closing line that simply repeats earlier facts without weighing “how far” will miss Level 5 (9–10/10)."
-              ],
-              "checklist": [
-                "Explained arguments FOR the statement with precise historical evidence.",
-                "Explained counter-arguments or rival factors in a separate paragraph.",
-                "Finished with a direct, reasoned judgement answering “How far do you agree?”."
+                "Sequenced events chronologically across three to four linked paragraphs.",
+                "Named exact individuals, dates, places, and key figures.",
+                "Explained how each phase led directly into the next outcome."
               ]
             },
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 19"
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook",
+            "model_answer": ""
+          },
+          {
+            "id": "cie_ww1_lesson_9_q3",
+            "type": "cie_p4_discuss_25",
+            "question_type": "Cambridge Paper 4 (b): Discuss the Extent / Impact (25m • AO2)",
+            "marks": 25,
+            "spag_marks": 0,
+            "time_minutes": 35,
+            "question": "Discuss how important the British and German home fronts were in deciding the outcome of the First World War. [25 marks]",
+            "model_tiers": {
+              "tier_1": {
+                "title": "Level 2 (6–10/25)",
+                "score": "8/25",
+                "text": "Both home fronts were very important in deciding the First World War. In Britain, DORA controls, shell factories staffed by nearly one million women, 1916 conscription, and fair rationing in 1918 kept the army supplied so families did not starve. In Germany, the Allied naval blockade caused severe hunger, the Turnip Winter of 1916–17, coal shortages, rising civilian deaths, and huge strikes in January 1918. Censored headlines lost trust as soldiers wrote home honestly. While battlefield fighting remained vital, Germany’s starving home front weakened morale badly and pushed the nation closer to revolution and surrender by late 1918. Top answers weigh British resilience against German hunger and military collapse."
+              },
+              "tier_2": {
+                "title": "Level 3 (12–16/25)",
+                "score": "14/25",
+                "text": "<p>On the British home front, effective organisation kept fighting strength intact despite serious strains. After the 1915 shell crisis, David Lloyd George built state munitions plants where nearly one million women worked dangerously with TNT to keep artillery supplied. Under DORA, ministers controlled factories, censored losses, and introduced 1916 conscription when volunteer ranks thinned. Crucial fair rationing in early 1918 prevented deadly starvation despite U-boat sinkings and Zeppelin raids.</p><p>By contrast, Germany’s home front collapsed under the Allied naval blockade. Before 1914 Germany imported one-third of its food and fertiliser nitrates; sealing sea lanes slashed grain harvests and caused urban rations near 1,000 calories daily. The 1916–17 Turnip Winter forced families onto ersatz substitutes while coal shortages froze apartments, driving between 420,000 and 760,000 excess civilian deaths. Censorship lost credibility as letters exposed reality, triggering January 1918 strikes by one million workers and crumbling trust in Kaiser Wilhelm II.</p><p>Nevertheless, home fronts operated alongside decisive military pressures. US entry in April 1917 poured loans, ships, and two million fresh troops onto the Western Front, smashing German hopes of outlasting the Allies. Once the Ludendorff Spring Offensive stalled and the Hundred Days breached the Hindenburg Line, military collapse ignited the Kiel Mutiny at home.</p><p>Overall, Britain’s resilient home front prevented defeat while Germany’s starving home front destroyed endurance—accelerating surrender once battlefield losses turned irreversible in autumn 1918.</p>"
+              },
+              "tier_3": {
+                "title": "Level 5 Full (22–25/25)",
+                "score": "24/25",
+                "text": "<p>Comparing the British and German home fronts shows that industrial endurance and civilian morale became decisive weapons during a total war of attrition. On the British home front, state coordination adapted successfully under heavy pressure. Following the 1915 shell crisis, David Lloyd George oversaw giant state workshops staffed by nearly one million women handling hazardous TNT, while others drove trams, farmed with the Women’s Land Army, and nursed casualties—earning the February 1918 vote for women aged thirty and over. Sweeping DORA controls managed factories, censored defeats, and backed the January 1916 Military Service Act when voluntary Pals recruitment declined. Crucially, fair compulsory rationing in early 1918 protected working families from starvation during peak U-boat sinkings, holding public trust firm despite Zeppelin raids killing over 1,400 civilians and sharp conscience clashes.</p><p>Germany’s home front suffered catastrophic breakdown by contrast. Dependent before 1914 on imported food and nitrates, Germany faced relentless strangulation from Britain’s naval blockade. Generals prioritised front-line rations, pushing city families onto black markets and barely 1,000 calories daily. When potato blight struck in the 1916–17 Turnip Winter, civilians ate cattle turnips, sawdust bread, and acorn coffee while coal shortages silenced heaters and schools. Between 420,000 and 760,000 excess civilian deaths followed, sharpened by summer 1918 Spanish flu. As empty kitchens contradicted censored victory headlines, one million workers struck in January 1918, eroding trust in Kaiser Wilhelm II and Hindenburg’s military rule.</p><p>Yet home-front collapse did not act in isolation from battlefield defeat. America’s entry in April 1917 brought emergency loans and two million fresh Doughboys that Germany could never match. It was the failure of Ludendorff’s Spring Offensive, the shattering Allied Hundred Days at Amiens, breaching the Hindenburg Line, and the autumn collapse of Bulgaria, the Ottomans, and Austria-Hungary that convinced generals victory was impossible. Only then did sailors at Kiel mutiny and trigger nationwide revolution in early November 1918.</p><p>Weighing both fronts together, Britain’s organised home front supplied and fed an army capable of victory, whereas Germany’s starving home front drained civilian resistance to breaking point. Home fronts did not win the war alone, yet without Germany’s internal exhaustion meeting Allied battlefield breakthroughs in 1918, the war would have dragged far longer and ended far less decisively.</p>"
+              }
+            },
+            "model": "<p>Comparing the British and German home fronts shows that industrial endurance and civilian morale became decisive weapons during a total war of attrition. On the British home front, state coordination adapted successfully under heavy pressure. Following the 1915 shell crisis, David Lloyd George oversaw giant state workshops staffed by nearly one million women handling hazardous TNT, while others drove trams, farmed with the Women’s Land Army, and nursed casualties—earning the February 1918 vote for women aged thirty and over. Sweeping DORA controls managed factories, censored defeats, and backed the January 1916 Military Service Act when voluntary Pals recruitment declined. Crucially, fair compulsory rationing in early 1918 protected working families from starvation during peak U-boat sinkings, holding public trust firm despite Zeppelin raids killing over 1,400 civilians and sharp conscience clashes.</p><p>Germany’s home front suffered catastrophic breakdown by contrast. Dependent before 1914 on imported food and nitrates, Germany faced relentless strangulation from Britain’s naval blockade. Generals prioritised front-line rations, pushing city families onto black markets and barely 1,000 calories daily. When potato blight struck in the 1916–17 Turnip Winter, civilians ate cattle turnips, sawdust bread, and acorn coffee while coal shortages silenced heaters and schools. Between 420,000 and 760,000 excess civilian deaths followed, sharpened by summer 1918 Spanish flu. As empty kitchens contradicted censored victory headlines, one million workers struck in January 1918, eroding trust in Kaiser Wilhelm II and Hindenburg’s military rule.</p><p>Yet home-front collapse did not act in isolation from battlefield defeat. America’s entry in April 1917 brought emergency loans and two million fresh Doughboys that Germany could never match. It was the failure of Ludendorff’s Spring Offensive, the shattering Allied Hundred Days at Amiens, breaching the Hindenburg Line, and the autumn collapse of Bulgaria, the Ottomans, and Austria-Hungary that convinced generals victory was impossible. Only then did sailors at Kiel mutiny and trigger nationwide revolution in early November 1918.</p><p>Weighing both fronts together, Britain’s organised home front supplied and fed an army capable of victory, whereas Germany’s starving home front drained civilian resistance to breaking point. Home fronts did not win the war alone, yet without Germany’s internal exhaustion meeting Allied battlefield breakthroughs in 1918, the war would have dragged far longer and ended far less decisively.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 4 (b) [25m • 35 mins]: Multi-facet AO2 analysis is essential — weigh 3–4 distinct dimensions on Home Fronts, Propaganda and Dissent, 1914–1918 and conclude with a sustained comparative verdict. Zero SPaG.",
+            "scaffolding": {
+              "acronym": "Multi-Facet Analysis (3–4 Facets) + Sustained Comparative Verdict • 35 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Facet 1 — Strongest Case for Extent / Impact",
+                  "prompt": "Analyse the primary dimension named in the prompt on Home Fronts, Propaganda and Dissent, 1914–1918 with rich factual precision and clear causal reasoning.",
+                  "starter": "In one major respect, the impact was substantial because..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Facets 2 & 3 — Contrasting Dimensions & Rival Factors",
+                  "prompt": "Explore two or more contrasting facets in separate developed paragraphs.",
+                  "starter": "However, examining a different facet reveals clear limits or rival causes, shown by..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Sustained Judgement",
+                  "prompt": "Weigh your facets against clear criteria such as scale, duration, or who was affected to reach a decisive verdict.",
+                  "starter": "Weighing these facets together, the overall extent was..., because..."
+                }
+              ],
+              "sentence_starters": [
+                "There is strong evidence to support a major impact in terms of...",
+                "Yet a second crucial facet reveals significant limits or alternative drivers, because...",
+                "Weighing these dimensions together, the most convincing judgement is that..."
+              ],
+              "connectives_label": "Extended Essay Connectives",
+              "connectives_bank": [
+                "In one respect",
+                "However, when examining",
+                "By contrast",
+                "More decisively",
+                "In conclusion"
+              ],
+              "vocab_bank": [],
+              "red_flags": [
+                "Single-facet essays are capped at Level 3 on Cambridge Paper 4 (b) — always analyse multiple dimensions.",
+                "Avoid narrative retelling; every paragraph must weigh impact, importance, or extent directly."
+              ],
+              "checklist": [
+                "Analysed at least three distinct facets or contrasting angles in developed paragraphs.",
+                "Backed every argument with precise dates, figures, policies, and named examples.",
+                "Delivered a sustained, criteria-led judgement rather than a summary."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 19",
+            "model_answer": ""
           }
         ]
       },
@@ -12348,7 +12318,7 @@
           "heading": "Jan–March 1917: The Zimmermann Telegram",
           "question": "Why did the Zimmermann Telegram outrage the American public?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> In January 1917, German Foreign Minister Arthur Zimmermann sent a coded message to Mexico. British intelligence decoded the secret <strong>Zimmermann Telegram</strong> and handed it straight to Wilson, who published it nationwide in March.</p>\n<p><span class=\"para-ref\">[3.2]</span> The telegram came urging <strong>Mexico to attack the United States</strong> if America joined the war—promising Mexico back lost land across Texas, New Mexico, and Arizona. Outraged citizens from New York to California demanded immediate action against Berlin.</p>",
+          "text": "<p>[3.1] In January 1917, German Foreign Minister Arthur Zimmermann dispatched a secret coded telegram to Mexico. British naval intelligence swiftly decoded the <strong>Zimmermann Telegram</strong> and passed it directly to President Wilson, who released its explosive text to American newspapers in March 1917.</p><p>[3.2] Berlin’s message was caught urging Mexico to attack the United States if America entered the war, promising Mexico back lost territories across Texas, New Mexico, and Arizona. Furious citizens from New York to California condemned German treachery, swinging undecided public opinion firmly behind declaring war on Germany.</p>",
           "image": "/images/aqa_conflict_ww1/l09_b3_zimmermann_telegram_1917.jpg",
           "image_alt": "Historical copy of the encrypted Zimmermann Telegram intercepted by British intelligence in 1917",
           "caption": "Original encrypted text of the Zimmermann Telegram, decoded by British naval intelligence in Room 40, early 1917 (Public Domain).",
@@ -12358,7 +12328,7 @@
           "desc": "The Zimmermann Telegram urged Mexico to attack the United States for lost land, turning hesitant Americans furious.",
           "connective": "On 2 April 1917, President Wilson walked into Congress to ask for war.",
           "prose_hash": "9847bb1748",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> In January 1917, German Foreign Minister Arthur Zimmermann sent a coded message to Mexico. British intelligence decoded the secret <strong>Zimmermann Telegram</strong> and handed it straight to Wilson, who published it nationwide in March.</p>\n<p><span class=\"para-ref\">[3.2]</span> The telegram came urging <strong>Mexico to attack the United States</strong> if America joined the war—promising Mexico back lost land across Texas, New Mexico, and Arizona. Outraged citizens from New York to California demanded immediate action against Berlin.</p>",
+          "content": "<p>[3.1] In January 1917, German Foreign Minister Arthur Zimmermann dispatched a secret coded telegram to Mexico. British naval intelligence swiftly decoded the <strong>Zimmermann Telegram</strong> and passed it directly to President Wilson, who released its explosive text to American newspapers in March 1917.</p><p>[3.2] Berlin’s message was caught urging Mexico to attack the United States if America entered the war, promising Mexico back lost territories across Texas, New Mexico, and Arizona. Furious citizens from New York to California condemned German treachery, swinging undecided public opinion firmly behind declaring war on Germany.</p>",
           "concept_widget": {
             "layout": "domino",
             "placement": "stage",
@@ -12387,7 +12357,7 @@
               }
             ],
             "discussion_prompt": "Which single factor made American entry inevitable by April 1917: financial ties, U-boat sinkings, or the Zimmermann Telegram?",
-            "prose_hash": "9847bb17480e"
+            "prose_hash": "bbbd8eaf6bfb"
           }
         },
         {
@@ -12463,7 +12433,7 @@
           "para_ref": "[3.1–3.2]",
           "step": 3,
           "heading": "Why did the Zimmermann Telegram outrage the American public?",
-          "prose_hash": "9847bb1748"
+          "prose_hash": "bbbd8eaf6b"
         },
         {
           "stage_num": 4,
@@ -12526,7 +12496,7 @@
             "desc": "In January 1917, German Foreign Minister Arthur Zimmermann sent a coded message to Mexico.",
             "connective": "On 2 April 1917, President Wilson walked into Congress to ask for war.",
             "step": 3,
-            "prose_hash": "9847bb1748"
+            "prose_hash": "bbbd8eaf6b"
           },
           {
             "stage": 4,
@@ -13674,7 +13644,7 @@
           "heading": "June–July 1918: Exhausted Supplies & American Reinforcements",
           "question": "What halted Germany’s Spring Offensive by July 1918?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Hungry soldiers overran captured Allied depots filled with wine, chocolate, and crisp boots, stopping to loot instead of chasing retreating foes. Total German <strong>exhausted supplies</strong> and elite losses fatally drained momentum during the Spring Offensive by July 1918.</p>\n<p><span class=\"para-ref\">[3.2]</span> Meanwhile, unified under French General Ferdinand Foch, Allies poured <strong>American reinforcements</strong> into the Second Battle of the Marne. Fresh US troops halted Germany’s final push dead—turning the entire war firmly around.</p>",
+          "text": "<p>[3.1] Starving German soldiers overran captured Allied depots packed with wine, chocolate, tinned food, and sturdy boots, halting to loot instead of chasing retreating foes. By July 1918, <strong>exhausted supplies</strong> and heavy elite stormtrooper losses fatally drained momentum from Germany’s Spring Offensive.</p><p>[3.2] Meanwhile, unified under French General Ferdinand Foch, Allies poured fresh <strong>American reinforcements</strong> into the Second Battle of the Marne. Well-fed US divisions halted Germany’s final desperate gamble dead, turning strategic momentum permanently toward Britain, France, and the United States for the remainder of 1918.</p>",
           "image": "/images/aqa_conflict_ww1/l10_b4_second_marne_1918.jpg",
           "image_alt": "English battle map of the Second Battle of the Marne counter-attack near Soissons, July–August 1918",
           "caption": "Map of the Second Battle of the Marne counter-attack, July–August 1918, halting Germany’s final western drive (Public Domain).",
@@ -13684,7 +13654,7 @@
           "desc": "Exhausted supplies, elite losses, and fresh American reinforcements halted Germany at the Second Battle of the Marne.",
           "connective": "Now, the Allies unleashed a relentless modern counter-offensive of their own.",
           "prose_hash": "9a2959a8b5",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Hungry soldiers overran captured Allied depots filled with wine, chocolate, and crisp boots, stopping to loot instead of chasing retreating foes. Total German <strong>exhausted supplies</strong> and elite losses fatally drained momentum during the Spring Offensive by July 1918.</p>\n<p><span class=\"para-ref\">[3.2]</span> Meanwhile, unified under French General Ferdinand Foch, Allies poured <strong>American reinforcements</strong> into the Second Battle of the Marne. Fresh US troops halted Germany’s final push dead—turning the entire war firmly around.</p>"
+          "content": "<p>[3.1] Starving German soldiers overran captured Allied depots packed with wine, chocolate, tinned food, and sturdy boots, halting to loot instead of chasing retreating foes. By July 1918, <strong>exhausted supplies</strong> and heavy elite stormtrooper losses fatally drained momentum from Germany’s Spring Offensive.</p><p>[3.2] Meanwhile, unified under French General Ferdinand Foch, Allies poured fresh <strong>American reinforcements</strong> into the Second Battle of the Marne. Well-fed US divisions halted Germany’s final desperate gamble dead, turning strategic momentum permanently toward Britain, France, and the United States for the remainder of 1918.</p>"
         },
         {
           "id": "cie_ww1_l11_b4",
@@ -13758,7 +13728,7 @@
             ],
             "outcome": "Germany’s last gamble repeated 1914’s overstretch, letting Allied tanks, aircraft, and artillery break German resistance by autumn 1918.",
             "discussion_prompt": "Did Allied combined-arms tactics or Germany’s own supply exhaustion do more to swing the war in 1918?",
-            "prose_hash": "ccdb23cbfa4f"
+            "prose_hash": "5541a0dbcbf1"
           }
         }
       ],
@@ -13794,7 +13764,7 @@
           "para_ref": "[3.1–3.2]",
           "step": 3,
           "heading": "What halted Germany’s Spring Offensive by July 1918?",
-          "prose_hash": "9a2959a8b5"
+          "prose_hash": "0d529ba1ef"
         },
         {
           "stage_num": 4,
@@ -13857,7 +13827,7 @@
             "desc": "Hungry soldiers overran captured Allied depots filled with wine, chocolate, and crisp boots, stopping to loot instead of chasing retreating foes.",
             "connective": "Now, the Allies unleashed a relentless modern counter-offensive of their own.",
             "step": 3,
-            "prose_hash": "9a2959a8b5"
+            "prose_hash": "0d529ba1ef"
           },
           {
             "stage": 4,
@@ -15045,7 +15015,7 @@
           "heading": "November 1918: Silence, Grief & the End of the First World War",
           "question": "What immediate legacy did the end of the First World War leave behind?",
           "para_ref": "[5.1–5.2]",
-          "text": "<p><span class=\"para-ref\">[5.1]</span> Church bells rang joyfully across London, Paris, and New York while stunned soldiers climbed slowly out of shattered trenches without dodging shells. Yet celebrations stood beside quiet grief: roughly ten million troops and millions of civilians perished across the First World War since August 1914.</p>\n<p><span class=\"para-ref\">[5.2]</span> Four ancient empires lay smashed in ruins: German, Austro-Hungarian, Russian, and Ottoman. Ending the First World War on foreign soil let dangerous myths later claim politicians betrayed undefeated soldiers.</p>",
+          "text": "<p>[5.1] Church bells peeled joyfully across London, Paris, and New York while stunned soldiers climbed slowly out of shattered trenches without dodging shells. Yet celebrations stood beside quiet grief: roughly ten million troops and millions of civilians perished across the <strong>First World War</strong> since August 1914.</p><p>[5.2] Four ancient empires lay smashed in ruins: German, Austro-Hungarian, Russian, and Ottoman. Crucially, ending the war while German forces stood on foreign soil let nationalists later spread the toxic <strong>stab-in-the-back myth</strong>—falsely claiming politicians betrayed undefeated soldiers and poisoning German democracy afterwards.</p>",
           "image": "/images/aqa_conflict_ww1/ki_ferdinand_foch.jpg",
           "image_alt": "Portrait photograph of French Marshal Ferdinand Foch",
           "caption": "Marshal Ferdinand Foch—who led Allied armies to victory and received Germany’s surrender inside Compiègne forest (Public Domain).",
@@ -15055,7 +15025,7 @@
           "desc": "Ten million troops lay dead and four empires collapsed, ending the First World War amid relief, grief, and fragile peace.",
           "connective": "The First World War ended on 11 November 1918—shaping the entire twentieth century.",
           "prose_hash": "c57c261e4e",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Church bells rang joyfully across London, Paris, and New York while stunned soldiers climbed slowly out of shattered trenches without dodging shells. Yet celebrations stood beside quiet grief: roughly ten million troops and millions of civilians perished across the First World War since August 1914.</p>\n<p><span class=\"para-ref\">[5.2]</span> Four ancient empires lay smashed in ruins: German, Austro-Hungarian, Russian, and Ottoman. Ending the First World War on foreign soil let dangerous myths later claim politicians betrayed undefeated soldiers.</p>",
+          "content": "<p>[5.1] Church bells peeled joyfully across London, Paris, and New York while stunned soldiers climbed slowly out of shattered trenches without dodging shells. Yet celebrations stood beside quiet grief: roughly ten million troops and millions of civilians perished across the <strong>First World War</strong> since August 1914.</p><p>[5.2] Four ancient empires lay smashed in ruins: German, Austro-Hungarian, Russian, and Ottoman. Crucially, ending the war while German forces stood on foreign soil let nationalists later spread the toxic <strong>stab-in-the-back myth</strong>—falsely claiming politicians betrayed undefeated soldiers and poisoning German democracy afterwards.</p>",
           "concept_widget": {
             "layout": "ripple",
             "placement": "post_stage_5",
@@ -15079,7 +15049,7 @@
               }
             ],
             "discussion_prompt": "Why did civilian ministers signing the Armistice while German armies still stood on foreign soil prove so dangerous later?",
-            "prose_hash": "6f5a83c041d8"
+            "prose_hash": "df3b7fa6ce76"
           }
         }
       ],
@@ -15137,7 +15107,7 @@
           "para_ref": "[5.1–5.2]",
           "step": 5,
           "heading": "What immediate legacy did the end of the First World War leave behind?",
-          "prose_hash": "c57c261e4e"
+          "prose_hash": "b8308f5435"
         }
       ],
       "causal_domino_spine": {
@@ -15202,7 +15172,7 @@
             "desc": "Church bells rang joyfully across London, Paris, and New York while stunned soldiers climbed slowly out of shattered trenches without dodging shells.",
             "connective": "The First World War ended on 11 November 1918—shaping the entire twentieth century.",
             "step": 5,
-            "prose_hash": "c57c261e4e"
+            "prose_hash": "b8308f5435"
           }
         ]
       },
@@ -15702,7 +15672,7 @@
       ],
       "exam_practice": {
         "board": "Cambridge IGCSE History (0470/0977) — Depth Study A: The First World War, 1914–18",
-        "tariff_summary": "Paper 1 Sec B: (a) 4m Recall • (b) 6m Explain • (c) 10m Judgement (Zero SPaG)",
+        "tariff_summary": "Paper 1 Sec B: (a) 4m Recall • (b) 6m Explain • (c) 10m Judgement | Paper 4: (a) 15m Account • (b) 25m Discuss (Zero SPaG)",
         "questions": [
           {
             "id": "cie_ww1_l12_q1",
@@ -15785,170 +15755,160 @@
             "workbook_badge": "In Printed Workbook • Page 25"
           },
           {
-            "id": "cie_ww1_l12_q2",
-            "type": "cie_p1_explain_6",
-            "question_type": "Cambridge Paper 1 (b): Explain Why (6m)",
-            "marks": 6,
+            "id": "cie_ww1_lesson_12_q2",
+            "type": "cie_p4_account_15",
+            "question_type": "Cambridge Paper 4 (a): Write an Account (15m • AO1)",
+            "marks": 15,
             "spag_marks": 0,
-            "time_minutes": 10,
-            "question": "Why did Germany ask for an armistice in November 1918? [6 marks]",
+            "time_minutes": 20,
+            "question": "Write an account of the collapse of Germany and the signing of the Armistice between March and November 1918. [15 marks]",
             "model_tiers": {
               "tier_1": {
-                "title": "Level 1 (1–2/6)",
-                "score": "2/6",
-                "text": "Allied armies broke through the Hindenburg Line while Germany’s allies quit the war. Starving civilians and mutinying sailors at Kiel sparked revolution across Germany, forcing Kaiser Wilhelm II to abdicate before politicians signed peace."
+                "title": "Level 1 (2–5/15)",
+                "score": "4/15",
+                "text": "In March 1918 Germany launched its big Spring Offensive using troops moved from Russia. At first it advanced far, yet German soldiers ran out of food and energy while fresh Americans arrived. In August 1918 the Allies started the Hundred Days attack using tanks, planes, and artillery to break the Hindenburg Line. Germany’s allies surrendered, sailors mutinied at Kiel, the Kaiser abdicated on 9 November, and Germany signed the Armistice on 11 November 1918."
               },
               "tier_2": {
-                "title": "Level 2 (3–4/6)",
-                "score": "4/6",
-                "text": "First, military defeat struck irreversibly across autumn 1918: the Allied Hundred Days shattered German lines at Amiens and breached the mighty Hindenburg Line while Bulgaria, Ottoman Turkey, and Austria-Hungary all surrendered, leaving Germany completely alone. Second, severe blockade hunger, lethal Spanish flu, and the Kiel Mutiny sparked nationwide revolution forcing Kaiser Wilhelm II to abdicate on 9 November, compelling new civilian ministers to sign the 11 November Armistice."
+                "title": "Level 2 (7–10/15)",
+                "score": "9/15",
+                "text": "<p>Following the Treaty of Brest-Litovsk in March 1918, General Ludendorff transferred nearly one million German troops west to launch Operation Michael before fresh American millions arrived. Stormtroopers initially drove forty miles forward, yet overstretched bulges outran heavy guns and food while hungry soldiers stopped to loot captured depots. By July 1918, American reinforcements helped halt the final push at the Second Battle of the Marne.</p><p>On 8 August 1918, the Allies launched the Hundred Days counter-offensive at Amiens—called the Black Day of the German Army by Ludendorff. Tight teamwork between surprise artillery, faster tanks, and aircraft broke through the concrete Hindenburg Line by late September, prompting mass German surrenders.</p><p>Disaster accelerated across Europe. Bulgaria surrendered in late September, the Ottoman Empire signed an armistice on 30 October, and Austria-Hungary quit on 3 November. Inside Germany, sailors at Wilhelmshaven and Kiel refused a final suicide sortie, sparking nationwide revolution. Kaiser Wilhelm II abdicated on 9 November as Philipp Scheidemann proclaimed a republic. Two days later, civilian delegates signed the Compiègne Armistice, silencing the guns at 11 a.m. on 11 November 1918.</p>"
               },
               "tier_3": {
-                "title": "Level 3 Full (6/6)",
-                "score": "6/6",
-                "text": "<p>First, total military collapse left Germany with no viable route to continue fighting. After Ludendorff’s failed Spring Offensive drained elite troops, the Allied Hundred Days combined tanks, aircraft, and artillery to shatter enemy lines at Amiens and breach the mighty Hindenburg Line, triggering mass surrenders. Simultaneously, Bulgaria, the Ottoman Empire, and Austria-Hungary all surrendered by 3 November 1918, leaving Berlin totally isolated against fresh American millions.</p>\n<p>Second, Germany’s home front exploded simultaneously. Years of Allied blockade hunger, 420,000+ civilian deaths, coal shortages, and lethal Spanish flu destroyed public loyalty. When admirals ordered a suicide fleet battle, the Kiel Mutiny unleashed nationwide revolution forcing Kaiser Wilhelm II to abdicate on 9 November 1918—handing desperate civilian leaders no choice except signing the Compiègne Armistice two days later.</p>"
+                "title": "Level 3 Full (13–15/15)",
+                "score": "14/15",
+                "text": "<p>Germany’s final collapse unfolded rapidly between March and November 1918, beginning with Ludendorff’s desperate Spring Offensive. Freed by Russia’s exit under the Treaty of Brest-Litovsk, nearly one million eastern German troops rushed west by train to strike before American armies reached full size. On 21 March 1918, Operation Michael smashed through Allied lines using stormtroopers and brief shock barrages, driving up to forty miles deep. Yet German troops again outran artillery, water, and food supply wagons, stopping to loot captured depots. By July, unified under Marshal Foch and backed by fresh US soldiers at the Second Battle of the Marne, the Allies halted Germany’s last gamble permanently.</p><p>Initiative flipped permanently on 8 August 1918, dubbed the Black Day of the German Army by Ludendorff. Launching the Hundred Days offensive at Amiens, British, Canadian, ANZAC, French, and American forces combined precision artillery, massed faster tanks, and ground-attack aircraft seamlessly. By late September, Allied armies breached the formidable Hindenburg Line, forcing tens of thousands of exhausted German troops to surrender rather than die for a lost cause.</p><p>Simultaneously, Germany’s wartime coalition shattered like dominoes. Bulgaria surrendered in late September, the Ottoman Empire signed an armistice on 30 October, and splintering Austria-Hungary exited on 3 November, leaving Berlin alone and vulnerable from the south. At home, admirals ordered a reckless final battle against the Royal Navy, sparking the Kiel Mutiny at Wilhelmshaven and Kiel in early November. Workers’ and soldiers’ councils swept Hamburg, Munich, and Berlin.</p><p>With generals admitting troops would no longer obey him, Kaiser Wilhelm II abdicated on 9 November 1918 and fled to the Netherlands while Philipp Scheidemann proclaimed a republic. Inside Foch’s railway carriage at Compiègne, civilian delegates signed strict armistice terms early on 11 November, silencing the guns at 11 a.m. while armies still stood on foreign soil—feeding bitter post-war myths that politicians had betrayed an undefeated force.</p>"
               }
             },
-            "model": "<p>First, total military collapse left Germany with no viable route to continue fighting. After Ludendorff’s failed Spring Offensive drained elite troops, the Allied Hundred Days combined tanks, aircraft, and artillery to shatter enemy lines at Amiens and breach the mighty Hindenburg Line, triggering mass surrenders. Simultaneously, Bulgaria, the Ottoman Empire, and Austria-Hungary all surrendered by 3 November 1918, leaving Berlin totally isolated against fresh American millions.</p>\n<p>Second, Germany’s home front exploded simultaneously. Years of Allied blockade hunger, 420,000+ civilian deaths, coal shortages, and lethal Spanish flu destroyed public loyalty. When admirals ordered a suicide fleet battle, the Kiel Mutiny unleashed nationwide revolution forcing Kaiser Wilhelm II to abdicate on 9 November 1918—handing desperate civilian leaders no choice except signing the Compiègne Armistice two days later.</p>",
-            "examiner_tip": "Cambridge 0470 Paper 1 (b) [6m • 10 mins]: Explain TWO distinct reasons in two separate paragraphs, linking each directly back to the question on German Collapse, Kiel Mutiny & November Armistice (1918). Pure narrative caps at 3/6; zero SPaG marks.",
+            "model": "<p>Germany’s final collapse unfolded rapidly between March and November 1918, beginning with Ludendorff’s desperate Spring Offensive. Freed by Russia’s exit under the Treaty of Brest-Litovsk, nearly one million eastern German troops rushed west by train to strike before American armies reached full size. On 21 March 1918, Operation Michael smashed through Allied lines using stormtroopers and brief shock barrages, driving up to forty miles deep. Yet German troops again outran artillery, water, and food supply wagons, stopping to loot captured depots. By July, unified under Marshal Foch and backed by fresh US soldiers at the Second Battle of the Marne, the Allies halted Germany’s last gamble permanently.</p><p>Initiative flipped permanently on 8 August 1918, dubbed the Black Day of the German Army by Ludendorff. Launching the Hundred Days offensive at Amiens, British, Canadian, ANZAC, French, and American forces combined precision artillery, massed faster tanks, and ground-attack aircraft seamlessly. By late September, Allied armies breached the formidable Hindenburg Line, forcing tens of thousands of exhausted German troops to surrender rather than die for a lost cause.</p><p>Simultaneously, Germany’s wartime coalition shattered like dominoes. Bulgaria surrendered in late September, the Ottoman Empire signed an armistice on 30 October, and splintering Austria-Hungary exited on 3 November, leaving Berlin alone and vulnerable from the south. At home, admirals ordered a reckless final battle against the Royal Navy, sparking the Kiel Mutiny at Wilhelmshaven and Kiel in early November. Workers’ and soldiers’ councils swept Hamburg, Munich, and Berlin.</p><p>With generals admitting troops would no longer obey him, Kaiser Wilhelm II abdicated on 9 November 1918 and fled to the Netherlands while Philipp Scheidemann proclaimed a republic. Inside Foch’s railway carriage at Compiègne, civilian delegates signed strict armistice terms early on 11 November, silencing the guns at 11 a.m. while armies still stood on foreign soil—feeding bitter post-war myths that politicians had betrayed an undefeated force.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 4 (a) [15m • 20 mins]: Write a sequenced, factually rich AO1 account of Germany’s Defeat and the November 1918 Armistice. Link phases causally with dates and named figures; zero SPaG.",
             "scaffolding": {
-              "acronym": "2 Distinct Explained Reasons • Causal Link to Question • 10 mins • Zero SPaG",
+              "acronym": "Chronological Account (3–4 Linked Steps) • 20 mins",
               "button_label": "Starters & Connectives",
               "steps": [
                 {
-                  "letter": "R1",
-                  "name": "Reason 1 — Point, Evidence & Causal Link",
-                  "prompt": "State your first clear cause from German Collapse, Kiel Mutiny & November Armistice (1918), prove it with exact names/dates, and explicitly show HOW it produced the outcome in the question.",
-                  "starter": "One major reason was..., which meant that..."
+                  "letter": "1",
+                  "name": "Trigger & Opening Phase",
+                  "prompt": "Begin cleanly with how Germany’s Defeat and the November 1918 Armistice opened, naming key dates, leaders, and immediate pressures.",
+                  "starter": "The sequence began in..."
                 },
                 {
-                  "letter": "R2",
-                  "name": "Reason 2 — Second Separate Paragraph",
-                  "prompt": "Develop a second distinct reason with equal factual precision and an explicit closing link back to the question stem.",
-                  "starter": "A second important reason was..., leading directly to..."
+                  "letter": "2",
+                  "name": "Key Turning Points",
+                  "prompt": "Link two or three decisive developments chronologically, explaining how each drove the next stage.",
+                  "starter": "This directly escalated into..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Outcome & Immediate Impact",
+                  "prompt": "Close with the concrete result, scale of impact, and lasting consequence.",
+                  "starter": "By the end of this phase, the outcome was..."
                 }
               ],
               "sentence_starters": [
-                "One major reason why this happened was...",
-                "This was significant because it meant that...",
-                "A second distinct reason was..., which directly caused..."
+                "The episode opened when...",
+                "As pressure mounted, this triggered...",
+                "Ultimately, these connected developments produced..."
               ],
-              "connectives_label": "Causal Connectives",
+              "connectives_label": "Account Connectives",
               "connectives_bank": [
-                "Because",
-                "This meant that",
-                "As a direct result",
+                "Initially",
                 "Consequently",
-                "Furthermore"
+                "Shortly afterwards",
+                "As a direct result",
+                "By the end of"
               ],
-              "vocab_bank": [
-                "Bulgaria & Ottoman collapse",
-                "Austria-Hungary",
-                "Kiel Mutiny",
-                "Nationwide revolution",
-                "Abdication",
-                "Philipp Scheidemann",
-                "Compiègne",
-                "Armistice"
-              ],
+              "vocab_bank": [],
               "red_flags": [
-                "Storytelling without explaining WHY (pure narrative) is capped at Level 2 (3/6) on Cambridge Paper 1 (b).",
-                "Developing only one reason limits marks — always write two clear, separate paragraphs for 6/6."
+                "Avoid skipping straight to a judgement; Paper 4 (a) rewards accurate, sequenced AO1 narrative.",
+                "Link every paragraph causally instead of writing a disconnected list of dates."
               ],
               "checklist": [
-                "Wrote TWO separate paragraphs covering two distinct reasons.",
-                "Supported each reason with exact historical detail (dates, people, policies).",
-                "Explicitly linked each paragraph back to the outcome named in the question."
-              ]
-            },
-            "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
-          },
-          {
-            "id": "cie_ww1_l12_q3",
-            "type": "cie_p1_agree_10",
-            "question_type": "Cambridge Paper 1 (c): Evaluation — How Far? (10m)",
-            "marks": 10,
-            "spag_marks": 0,
-            "time_minutes": 14,
-            "question": "‘Nationwide revolution was the main reason Germany signed the Armistice in November 1918.’ How far do you agree? [10 marks]",
-            "model_tiers": {
-              "tier_1": {
-                "title": "Level 2 (2–4/10)",
-                "score": "3/10",
-                "text": "Internal revolution definitely helped finish imperial Germany off: starving citizens backed the Kiel Mutiny, red flags spread swiftly through Berlin, and Kaiser Wilhelm II abdicated on 9 November. However, Germany was already defeated on the battlefield first. The Allied Hundred Days smashed the Hindenburg Line, fresh Americans poured in, and Bulgaria, Ottoman Turkey, and Austria-Hungary all quit before Kiel even finished."
-              },
-              "tier_2": {
-                "title": "Level 4 (7–8/10)",
-                "score": "7/10",
-                "text": "<p>On the one hand, domestic revolution forced Germany’s final sudden collapse into surrender. Years of bitter anger sharpened by blockade hunger, Turnip Winter suffering, coal shortages, and lethal Spanish flu erupted at Kiel into nationwide workers’ and soldiers’ councils, paralysing major cities and forcing Kaiser Wilhelm II into Dutch exile on 9 November 1918.</p>\n<p>On the other hand, military defeat clearly arrived first and triggered Berlin’s panic. General Ludendorff had already urged asking for an armistice back in late September—weeks before the Kiel Mutiny—after Allied combined-arms broke the Hindenburg Line amid mass surrenders and two million fresh Americans arrived. Meanwhile Bulgaria, Ottoman Turkey, and Austria-Hungary all collapsed sequentially by 3 November, leaving Berlin totally isolated against invading armies.</p>\n<p>Overall, I strongly disagree: battlefield defeat and allied collapse forced surrender first; internal revolution finished the monarchy and sped up signing.</p>"
-              },
-              "tier_3": {
-                "title": "Level 5 Full (10/10)",
-                "score": "10/10",
-                "text": "<p>On the one hand, internal revolution unmistakably pushed Germany directly across the finishing line into peace. Driven past breaking point by Britain’s naval blockade, over 420,000 civilian deaths, freezing coal shortages, and lethal Spanish flu, German patience snapped completely when admirals ordered a hopeless suicide sea battle. The resulting Kiel Mutiny ignited nationwide workers’ and soldiers’ councils within seventy-two hours, paralysing Berlin, forcing Kaiser Wilhelm II to abdicate on 9 November 1918, and handing new civilian ministers urgent pressure to stop bloodshed immediately.</p>\n<p>On the other hand, claiming revolution alone caused Germany’s defeat repeats the false post-war myth that politicians betrayed an undefeated army. In reality, General Ludendorff had already urged seeking an armistice back in late September 1918—more than a month before the Kiel Mutiny. After Germany’s Spring Offensive exhausted elite stormtroopers, the Allied Hundred Days combined tanks, aircraft, and pinpoint artillery to smash lines at Amiens and breach the concrete Hindenburg Line amid mass surrenders. Over two million fresh American troops eliminated any hope of holding out, while Bulgaria, the Ottoman Empire, and Austria-Hungary all surrendered sequentially by 3 November, exposing Germany’s borders completely.</p>\n<p>Overall, I strongly disagree with the statement. Military defeat on the Western Front, US reinforcement, and the collapse of Germany’s allies broke the empire first. Internal revolution—fuelled by the Allied blockade—simply removed the Kaiser and accelerated signing the 11 November 1918 Armistice.</p>"
-              }
-            },
-            "model": "<p>On the one hand, internal revolution unmistakably pushed Germany directly across the finishing line into peace. Driven past breaking point by Britain’s naval blockade, over 420,000 civilian deaths, freezing coal shortages, and lethal Spanish flu, German patience snapped completely when admirals ordered a hopeless suicide sea battle. The resulting Kiel Mutiny ignited nationwide workers’ and soldiers’ councils within seventy-two hours, paralysing Berlin, forcing Kaiser Wilhelm II to abdicate on 9 November 1918, and handing new civilian ministers urgent pressure to stop bloodshed immediately.</p>\n<p>On the other hand, claiming revolution alone caused Germany’s defeat repeats the false post-war myth that politicians betrayed an undefeated army. In reality, General Ludendorff had already urged seeking an armistice back in late September 1918—more than a month before the Kiel Mutiny. After Germany’s Spring Offensive exhausted elite stormtroopers, the Allied Hundred Days combined tanks, aircraft, and pinpoint artillery to smash lines at Amiens and breach the concrete Hindenburg Line amid mass surrenders. Over two million fresh American troops eliminated any hope of holding out, while Bulgaria, the Ottoman Empire, and Austria-Hungary all surrendered sequentially by 3 November, exposing Germany’s borders completely.</p>\n<p>Overall, I strongly disagree with the statement. Military defeat on the Western Front, US reinforcement, and the collapse of Germany’s allies broke the empire first. Internal revolution—fuelled by the Allied blockade—simply removed the Kaiser and accelerated signing the 11 November 1918 Armistice.</p>",
-            "examiner_tip": "Cambridge 0470 Paper 1 (c) [10m • 14 mins]: Explain BOTH sides (for and against “Nationwide revolution was the main reason Germany signed the Armistice in November 1918”) and finish with a direct “how far” judgement weighing relative importance. One-sided answers cap at 6/10; zero SPaG.",
-            "scaffolding": {
-              "acronym": "Case For Statement + Counter-Argument + Direct “How Far” Verdict • 14 mins",
-              "button_label": "Starters & Connectives",
-              "steps": [
-                {
-                  "letter": "For",
-                  "name": "Paragraph 1 — Argue FOR the Statement",
-                  "prompt": "Explain why “Nationwide revolution was the main reason Germany signed the Armistice in November 1918” is persuasive, using precise names, dates, and events from German Collapse, Kiel Mutiny & November Armistice (1918) and linking directly to the claim.",
-                  "starter": "There is strong evidence to support this statement because..."
-                },
-                {
-                  "letter": "Ag.",
-                  "name": "Paragraph 2 — Argue AGAINST / Rival Factors",
-                  "prompt": "Develop 1–2 strong counter-arguments or rival causes in a new paragraph with equally sharp historical detail.",
-                  "starter": "On the other hand, this view is limited because other factors played a decisive role, such as..."
-                },
-                {
-                  "letter": "V",
-                  "name": "Paragraph 3 — Direct Substantiated Judgement",
-                  "prompt": "State clearly HOW FAR you agree and explain WHY one side outweighed the other — do not merely repeat earlier points.",
-                  "starter": "Overall, I largely/partially agree with the statement because..., even though..."
-                }
-              ],
-              "sentence_starters": [
-                "On the one hand, there is clear evidence supporting this statement because...",
-                "On the other hand, rival factors challenged this view significantly, seen when...",
-                "Overall, I agree only up to a point / to a large extent because..."
-              ],
-              "connectives_label": "Balanced Evaluation Connectives",
-              "connectives_bank": [
-                "On the one hand",
-                "On the other hand",
-                "However",
-                "More decisively",
-                "Overall"
-              ],
-              "vocab_bank": [
-                "Bulgaria & Ottoman collapse",
-                "Austria-Hungary",
-                "Kiel Mutiny",
-                "Nationwide revolution",
-                "Abdication",
-                "Philipp Scheidemann",
-                "Compiègne",
-                "Armistice"
-              ],
-              "red_flags": [
-                "A one-sided essay is strictly capped at 6/10 on Cambridge Paper 1 (c) — always explain both sides.",
-                "A closing line that simply repeats earlier facts without weighing “how far” will miss Level 5 (9–10/10)."
-              ],
-              "checklist": [
-                "Explained arguments FOR the statement with precise historical evidence.",
-                "Explained counter-arguments or rival factors in a separate paragraph.",
-                "Finished with a direct, reasoned judgement answering “How far do you agree?”."
+                "Sequenced events chronologically across three to four linked paragraphs.",
+                "Named exact individuals, dates, places, and key figures.",
+                "Explained how each phase led directly into the next outcome."
               ]
             },
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 25"
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook",
+            "model_answer": ""
+          },
+          {
+            "id": "cie_ww1_lesson_12_q3",
+            "type": "cie_p4_discuss_25",
+            "question_type": "Cambridge Paper 4 (b): Discuss the Extent / Impact (25m • AO2)",
+            "marks": 25,
+            "spag_marks": 0,
+            "time_minutes": 35,
+            "question": "Discuss the extent to which the entry of the United States in 1917 was the main reason Germany asked for an armistice in November 1918. [25 marks]",
+            "model_tiers": {
+              "tier_1": {
+                "title": "Level 2 (6–10/25)",
+                "score": "8/25",
+                "text": "American entry in April 1917 was a very important reason Germany lost the war. The United States brought massive emergency loans, escort destroyers, supplies, and two million fresh Doughboys, boosting Allied morale right after Russia left the war. However, other major causes also forced Germany to ask for an armistice. Britain’s naval blockade had starved German civilians for four years. Ludendorff’s 1918 Spring Offensive exhausted elite German troops, the Allied Hundred Days broke the Hindenburg Line, Germany’s allies collapsed, and the Kiel Mutiny sparked revolution. Overall, US entry was vital alongside blockade exhaustion and Allied victories. Strong answers explain how American resources worked alongside British and Allied victories."
+              },
+              "tier_2": {
+                "title": "Level 3 (12–16/25)",
+                "score": "14/25",
+                "text": "<p>United States entry on 6 April 1917—triggered by unrestricted U-boat warfare and the decoded Zimmermann Telegram—transformed the balance of power. Even before mass armies arrived, US loans rescued bankrupt Britain and France while American destroyers helped guard Atlantic convoys. By autumn 1918, two million fresh Doughboys were arriving at 250,000 per month, crushing German hopes of winning a war of attrition and halting the final German push at the Second Battle of the Marne.</p><p>However, Germany’s own military mistakes and Allied tactical improvements were equally decisive on the battlefield. Ludendorff’s Spring Offensive outran supplies and wasted elite reserves, repeating 1914’s Schlieffen flaw. During the Hundred Days from 8 August 1918, British, Canadian, ANZAC, French, and US forces mastered combined-arms teamwork with tanks, aircraft, and precision artillery, breaching the Hindenburg Line and driving mass surrenders.</p><p>Long-term exhaustion also tore Germany apart from within. Britain’s naval blockade inflicted severe hunger, the Turnip Winter, and over 420,000 excess civilian deaths. Meanwhile, autumn 1918 saw Bulgaria, the Ottoman Empire, and Austria-Hungary collapse, isolating Berlin. Facing inevitable defeat, the Kiel Mutiny and November revolution swept away the Kaiser and compelled civilian leaders to sign the Compiègne Armistice.</p><p>Weighing these causes, US entry tipped the decisive long-term resource race and guaranteed Germany could not win—yet blockade exhaustion, Allied combined-arms breakthroughs, and collapsing allies forced Germany to surrender in November 1918 rather than 1919.</p>"
+              },
+              "tier_3": {
+                "title": "Level 5 Full (22–25/25)",
+                "score": "24/25",
+                "text": "<p>American entry on 6 April 1917—provoked by Berlin’s return to unrestricted U-boat warfare and the secret Zimmermann Telegram—undoubtedly transformed the strategic balance of the First World War. Crucially, US power hit long before massive infantry battles began. Emergency American loans rescued exhausted Britain and France from financial bankruptcy, while US steel, grain, oil, and escort destroyers kept Atlantic convoys running safely. By autumn 1918, over two million healthy, well-fed Doughboys stood in France, arriving at 250,000 troops each month. Coming directly after Russia’s exit and French mutinies, American arrival electrified Allied morale, halted Germany at the Second Battle of the Marne, and destroyed Berlin’s last hope of surviving a long war of attrition.</p><p>Yet treating US entry as the sole decisive factor overlooks vital Allied battlefield mastery built over four brutal years. British, Canadian, ANZAC, and French armies did the bulk of fighting during the decisive Hundred Days beginning at Amiens on 8 August 1918. Combining short surprise artillery barrages, faster tanks, aircraft, and behind-the-lines labour including the Chinese Labour Corps, they shattered the mighty Hindenburg Line. Equally, Ludendorff’s own Spring Offensive gamble accelerated collapse by carving unsustainable bulges, exhausting scarce supplies, and burning up Germany’s finest stormtroopers.</p><p>Furthermore, Germany’s internal collapse stemmed largely from four years of British naval blockade rather than American firepower alone. Strangled of food, fats, coal, and nitrates, civilians endured the Turnip Winter, rising deaths, Spanish flu, and one million workers striking in January 1918. Once Bulgaria, the Ottoman Empire, and Austria-Hungary surrendered across September to early November 1918, Berlin stood entirely alone. The Kiel Mutiny against a hopeless final naval battle then sparked nationwide revolution, toppling Kaiser Wilhelm II on 9 November and compelling civilian ministers to sign the Armistice at Compiègne.</p><p>Weighing duration against immediate trigger, US entry was the vital long-term tipping point that made Allied defeat impossible and forced Germany into its fatal 1918 gamble. However, America did not defeat Germany alone: the naval blockade broke German endurance from 1914 onward, Allied combined-arms armies crushed German defences in 1918, and collapsing allies turned military retreat into sudden political surrender on 11 November 1918.</p>"
+              }
+            },
+            "model": "<p>American entry on 6 April 1917—provoked by Berlin’s return to unrestricted U-boat warfare and the secret Zimmermann Telegram—undoubtedly transformed the strategic balance of the First World War. Crucially, US power hit long before massive infantry battles began. Emergency American loans rescued exhausted Britain and France from financial bankruptcy, while US steel, grain, oil, and escort destroyers kept Atlantic convoys running safely. By autumn 1918, over two million healthy, well-fed Doughboys stood in France, arriving at 250,000 troops each month. Coming directly after Russia’s exit and French mutinies, American arrival electrified Allied morale, halted Germany at the Second Battle of the Marne, and destroyed Berlin’s last hope of surviving a long war of attrition.</p><p>Yet treating US entry as the sole decisive factor overlooks vital Allied battlefield mastery built over four brutal years. British, Canadian, ANZAC, and French armies did the bulk of fighting during the decisive Hundred Days beginning at Amiens on 8 August 1918. Combining short surprise artillery barrages, faster tanks, aircraft, and behind-the-lines labour including the Chinese Labour Corps, they shattered the mighty Hindenburg Line. Equally, Ludendorff’s own Spring Offensive gamble accelerated collapse by carving unsustainable bulges, exhausting scarce supplies, and burning up Germany’s finest stormtroopers.</p><p>Furthermore, Germany’s internal collapse stemmed largely from four years of British naval blockade rather than American firepower alone. Strangled of food, fats, coal, and nitrates, civilians endured the Turnip Winter, rising deaths, Spanish flu, and one million workers striking in January 1918. Once Bulgaria, the Ottoman Empire, and Austria-Hungary surrendered across September to early November 1918, Berlin stood entirely alone. The Kiel Mutiny against a hopeless final naval battle then sparked nationwide revolution, toppling Kaiser Wilhelm II on 9 November and compelling civilian ministers to sign the Armistice at Compiègne.</p><p>Weighing duration against immediate trigger, US entry was the vital long-term tipping point that made Allied defeat impossible and forced Germany into its fatal 1918 gamble. However, America did not defeat Germany alone: the naval blockade broke German endurance from 1914 onward, Allied combined-arms armies crushed German defences in 1918, and collapsing allies turned military retreat into sudden political surrender on 11 November 1918.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 4 (b) [25m • 35 mins]: Multi-facet AO2 analysis is essential — weigh 3–4 distinct dimensions on Germany’s Defeat and the November 1918 Armistice and conclude with a sustained comparative verdict. Zero SPaG.",
+            "scaffolding": {
+              "acronym": "Multi-Facet Analysis (3–4 Facets) + Sustained Comparative Verdict • 35 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Facet 1 — Strongest Case for Extent / Impact",
+                  "prompt": "Analyse the primary dimension named in the prompt on Germany’s Defeat and the November 1918 Armistice with rich factual precision and clear causal reasoning.",
+                  "starter": "In one major respect, the impact was substantial because..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Facets 2 & 3 — Contrasting Dimensions & Rival Factors",
+                  "prompt": "Explore two or more contrasting facets in separate developed paragraphs.",
+                  "starter": "However, examining a different facet reveals clear limits or rival causes, shown by..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Sustained Judgement",
+                  "prompt": "Weigh your facets against clear criteria such as scale, duration, or who was affected to reach a decisive verdict.",
+                  "starter": "Weighing these facets together, the overall extent was..., because..."
+                }
+              ],
+              "sentence_starters": [
+                "There is strong evidence to support a major impact in terms of...",
+                "Yet a second crucial facet reveals significant limits or alternative drivers, because...",
+                "Weighing these dimensions together, the most convincing judgement is that..."
+              ],
+              "connectives_label": "Extended Essay Connectives",
+              "connectives_bank": [
+                "In one respect",
+                "However, when examining",
+                "By contrast",
+                "More decisively",
+                "In conclusion"
+              ],
+              "vocab_bank": [],
+              "red_flags": [
+                "Single-facet essays are capped at Level 3 on Cambridge Paper 4 (b) — always analyse multiple dimensions.",
+                "Avoid narrative retelling; every paragraph must weigh impact, importance, or extent directly."
+              ],
+              "checklist": [
+                "Analysed at least three distinct facets or contrasting angles in developed paragraphs.",
+                "Backed every argument with precise dates, figures, policies, and named examples.",
+                "Delivered a sustained, criteria-led judgement rather than a summary."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 25",
+            "model_answer": ""
           }
         ]
       },

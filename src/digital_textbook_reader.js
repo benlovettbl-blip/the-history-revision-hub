@@ -1052,8 +1052,8 @@ export const TEXTBOOK_CATALOG = {
 
   igcse_edexcel_usa: {
     unitTitle: 'The USA, 1918–41',
-    shortTitle: '4HI1 The USA, 1918–41 (Opt A4)',
-    unitCode: 'Pearson Edexcel International GCSE (4HI1/02 Option A4)',
+    shortTitle: '4HI1 The USA, 1918–41 (Opt A3)',
+    unitCode: 'Pearson Edexcel International GCSE (4HI1/02 Option A3)',
     badgeColor: '#b45309',
     lessonPageType: 'gcse_kt_4',
     keyTopics: {

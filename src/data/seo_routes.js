@@ -152,12 +152,12 @@ export const SEO_UNIT_ROUTES = [
     slug: 'edexcel-igcse-usa-1918-1941',
     aliases: ['4hi1-usa', 'edexcel-4hi1-usa-1918-41', 'igcse-usa-1918-41'],
     keyStage: 'IGCSE / GCSE (9–1)',
-    examBoard: 'Pearson Edexcel International GCSE History (4HI1/02 • Option A4)',
+    examBoard: 'Pearson Edexcel International GCSE History (4HI1/02 • Option A3)',
     heading: 'The USA, 1918–41',
     seoTitle:
       'Pearson Edexcel International GCSE (4HI1) History: The USA 1918–41 | HistoryStep',
     metaDescription:
-      'Complete Pearson Edexcel International GCSE History (4HI1/02 Option A4) revision and classroom lessons covering 1918–41: Roaring Twenties boom, flappers, Prohibition, KKK, Wall Street Crash, Dust Bowl, First and Second New Deals, and New Deal opposition. Zero SPaG marks.',
+      'Complete Pearson Edexcel International GCSE History (4HI1/02 Option A3) revision and classroom lessons covering 1918–41: Roaring Twenties boom, flappers, Prohibition, KKK, Wall Street Crash, Dust Bowl, First and Second New Deals, and New Deal opposition. Zero SPaG marks.',
     priority: '0.9',
   },
   {

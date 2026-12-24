@@ -91,7 +91,7 @@ export const OCR_RETRIEVAL_UNITS = [
   { id: 'igcse_edexcel_germany', label: '4HI1 Germany 1918–45', title: 'Pearson Edexcel 4HI1/01 Opt 3: Germany, 1918–45', bg: '#eff6ff', border: '#93c5fd', text: '#1d4ed8' },
   { id: 'igcse_edexcel_cold_war', label: '4HI1 Cold War 1943–72', title: 'Pearson Edexcel 4HI1/01 Opt 6: Superpower Relations, 1943–72', bg: '#eff6ff', border: '#93c5fd', text: '#1d4ed8' },
   { id: 'igcse_edexcel_ussr', label: '4HI1 USSR 1924–53', title: 'Pearson Edexcel 4HI1/01 Opt 5: Dictatorship & Conflict in the USSR, 1924–53', bg: '#fef2f2', border: '#fca5a5', text: '#991b1b' },
-  { id: 'igcse_edexcel_usa', label: '4HI1 USA 1918–41', title: 'Pearson Edexcel 4HI1/02 Opt A4: The USA, 1918–41', bg: '#fffbeb', border: '#fde68a', text: '#b45309' },
+  { id: 'igcse_edexcel_usa', label: '4HI1 USA 1918–41', title: 'Pearson Edexcel 4HI1/02 Opt A3: The USA, 1918–41', bg: '#fffbeb', border: '#fde68a', text: '#b45309' },
   { id: 'igcse_edexcel_medicine', label: '4HI1 Medicine 1848–1948', title: 'Pearson Edexcel 4HI1/02 Opt B2: Changes in medicine, c1848–c1948', bg: '#ecfdf5', border: '#a7f3d0', text: '#047857' },
   { id: 'igcse_edexcel_ww1', label: '4HI1 WW1 1905–18', title: 'Pearson Edexcel 4HI1/02 Opt A1: First World War, 1905–18', bg: '#f1f5f9', border: '#cbd5e1', text: '#334155' },
 ];

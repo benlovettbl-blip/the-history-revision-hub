@@ -1031,6 +1031,26 @@
                     "gloss": "Native Americans gained tribal self-rule under the 1934 Act while industrial unions surged past eight million members. (Lend-Lease, war production, and Second World War finally ending the Depression)"
                   }
                 ]
+              },
+              {
+                "id": "cie_usa_add_francis_townsend",
+                "tier": 3,
+                "label": "Francis Townsend",
+                "dateChip": "1934–1935",
+                "lessonIndex": 10,
+                "stageIndex": 3,
+                "searchTerm": "Francis Townsend",
+                "gloss": "Old-Age Revolving Pension Plan demanding $200 monthly, pushing Social Security."
+              },
+              {
+                "id": "cie_usa_add_fdic_glass_steagall",
+                "tier": 3,
+                "label": "FDIC & Glass-Steagall",
+                "dateChip": "1933",
+                "lessonIndex": 9,
+                "stageIndex": 0,
+                "searchTerm": "FDIC & Glass-Steagall",
+                "gloss": "Guaranteed ordinary bank deposits and separated savings from Wall Street speculation."
               }
             ]
           }

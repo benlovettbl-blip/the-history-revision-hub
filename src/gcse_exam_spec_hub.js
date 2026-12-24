@@ -1316,12 +1316,12 @@ const PAPER_BLUEPRINTS = {
     ],
   },
   igcse_edexcel_usa: {
-    code: '4HI1/02 Opt A4',
-    paperTitle: 'Pearson Edexcel International GCSE Paper 2A Opt A4: The USA, 1918–41',
-    duration: '45 Mins (Option A4) / 90 Mins (Full Paper 2)',
-    marks: '30m (Option A4: 6m + 8m + 16m) · 0 SPaG',
+    code: '4HI1/02 Opt A3',
+    paperTitle: 'Pearson Edexcel International GCSE Paper 2A Opt A3: The USA, 1918–41',
+    duration: '45 Mins (Option A3) / 90 Mins (Full Paper 2)',
+    marks: '30m (Option A3: 6m + 8m + 16m) · 0 SPaG',
     sittingAlert:
-      'Pearson Edexcel International GCSE History (4HI1/02 Option A4) covers 1918–1941 strictly across KT1–KT5. Question (a) 6m Describe two features (AO1); (b) 8m Cross-reference extent of support requiring BOTH agreement and difference; (c) 16m Evaluate interpretation using Extract C, Sources A & B, and own knowledge. Zero SPaG marks apply.',
+      'Pearson Edexcel International GCSE History (4HI1/02 Option A3) covers 1918–1941 strictly across KT1–KT5. Question (a) 6m Describe two features (AO1); (b) 8m Cross-reference extent of support requiring BOTH agreement and difference; (c) 16m Evaluate interpretation using Extract C, Sources A & B, and own knowledge. Zero SPaG marks apply.',
     pairedUnitId: 'igcse_edexcel_usa',
     pairedLabel: '2027–2029 Syllabus Aligned',
     slots: [

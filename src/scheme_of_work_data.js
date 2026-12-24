@@ -13716,7 +13716,7 @@ export const SCHEMES_OF_WORK_DATA = {
     "yearGroup": "IGCSE (Years 10–11)",
     "keyStage": "IGCSE",
     "title": "The USA (1918–1941)",
-    "subtitle": "Pearson Edexcel International GCSE History (4HI1/02 • Option A4)",
+    "subtitle": "Pearson Edexcel International GCSE History (4HI1/02 • Option A3)",
     "overarchingEnquiry": "How did the United States move from 1920s boom and sharp social tensions to the Great Depression and New Deal by 1941?",
     "textbookPdf": "/pdfs/igcse_edexcel_usa_textbook.pdf",
     "workbookPdf": "/pdfs/igcse_edexcel_usa_pupil_workbook.pdf",

@@ -1,13 +1,13 @@
 {
   "unit_id": "igcse_edexcel_usa",
   "unit_overview": {
-    "curriculum_focus": "Full Pearson Edexcel IGCSE History (4HI1/02 Opt A4) coverage across all five Key Topics (1918–1941) for 2027–2029.",
+    "curriculum_focus": "Full Pearson Edexcel IGCSE History (4HI1/02 Opt A3) coverage across all five Key Topics (1918–1941) for 2027–2029.",
     "disciplinary_threads": "Cause & consequence, narrative sequencing (Paper 1b/2B 8m), multi-facet evaluation (16m essay/interpretation evaluation), and critical primary source analysis.",
     "non_specialist_summary": "Twelve structured 2-session lessons calibrated against Pearson Edexcel 4HI1 Papers 1 and 2 tariffs with strictly zero SPaG marks."
   },
   "lessons": {
     "lesson_1": {
-      "curriculum_link": "KT1: Mass production, car industry, credit, and consumer boom. (Pearson Edexcel IGCSE 4HI1/02 Opt A4 — Zero SPaG marks)",
+      "curriculum_link": "KT1: Mass production, car industry, credit, and consumer boom. (Pearson Edexcel IGCSE 4HI1/02 Opt A3 — Zero SPaG marks)",
       "discussion_question": "Why did the United States experience a booming consumer economy during the 1920s?",
       "discussion_guidance": "Explain how Republican policies, electricity, advertising, and easy credit fuelled the 1920s consumer boom. Spec Anchor: KT1: Mass production, car industry, credit, and consumer boom.",
       "misconceptions": [
@@ -32,7 +32,7 @@
       }
     },
     "lesson_2": {
-      "curriculum_link": "KT1: Mass production, car industry, credit, and consumer boom. (Pearson Edexcel IGCSE 4HI1/02 Opt A4 — Zero SPaG marks)",
+      "curriculum_link": "KT1: Mass production, car industry, credit, and consumer boom. (Pearson Edexcel IGCSE 4HI1/02 Opt A3 — Zero SPaG marks)",
       "discussion_question": "How did Henry Ford’s moving assembly line transform American manufacturing and daily life?",
       "discussion_guidance": "Assess the mechanics and ripple effects of mass production and the car industry across the 1920s. Spec Anchor: KT1: Mass production, car industry, credit, and consumer boom.",
       "misconceptions": [
@@ -57,7 +57,7 @@
       }
     },
     "lesson_3": {
-      "curriculum_link": "KT1: Changing role of women, flappers, and cinema. (Pearson Edexcel IGCSE 4HI1/02 Opt A4 — Zero SPaG marks)",
+      "curriculum_link": "KT1: Changing role of women, flappers, and cinema. (Pearson Edexcel IGCSE 4HI1/02 Opt A3 — Zero SPaG marks)",
       "discussion_question": "How far did flappers, jazz, and Hollywood cinema transform women’s lives in the 1920s?",
       "discussion_guidance": "Evaluate urban freedoms for flappers alongside rural continuity and wage limits for women. Spec Anchor: KT1: Changing role of women, flappers, and cinema.",
       "misconceptions": [
@@ -82,7 +82,7 @@
       }
     },
     "lesson_4": {
-      "curriculum_link": "KT2: Farmers, Black Americans, Red Scare, Ku Klux Klan, and immigration quotas. (Pearson Edexcel IGCSE 4HI1/02 Opt A4 — Zero SPaG marks)",
+      "curriculum_link": "KT2: Farmers, Black Americans, Red Scare, Ku Klux Klan, and immigration quotas. (Pearson Edexcel IGCSE 4HI1/02 Opt A3 — Zero SPaG marks)",
       "discussion_question": "Why did farmers, older industries, and Black Americans miss out on 1920s prosperity?",
       "discussion_guidance": "Explain agricultural overproduction, declining old industries, and racial barriers facing Black Americans. Spec Anchor: KT2: Farmers, Black Americans, Red Scare, Ku Klux Klan, and immigration quotas.",
       "misconceptions": [
@@ -107,7 +107,7 @@
       }
     },
     "lesson_5": {
-      "curriculum_link": "KT2: Prohibition, speakeasies, and organised crime. (Pearson Edexcel IGCSE 4HI1/02 Opt A4 — Zero SPaG marks)",
+      "curriculum_link": "KT2: Prohibition, speakeasies, and organised crime. (Pearson Edexcel IGCSE 4HI1/02 Opt A3 — Zero SPaG marks)",
       "discussion_question": "Why did Prohibition fail to stop drinking and end up fuelling organised crime?",
       "discussion_guidance": "Evaluate the motives, evasion through speakeasies, and violent rise of Al Capone and organised crime. Spec Anchor: KT2: Prohibition, speakeasies, and organised crime.",
       "misconceptions": [
@@ -132,7 +132,7 @@
       }
     },
     "lesson_6": {
-      "curriculum_link": "KT2: Farmers, Black Americans, Red Scare, Ku Klux Klan, and immigration quotas. (Pearson Edexcel IGCSE 4HI1/02 Opt A4 — Zero SPaG marks)",
+      "curriculum_link": "KT2: Farmers, Black Americans, Red Scare, Ku Klux Klan, and immigration quotas. (Pearson Edexcel IGCSE 4HI1/02 Opt A3 — Zero SPaG marks)",
       "discussion_question": "What caused fierce intolerance toward immigrants, radicals, and Black Americans in the 1920s?",
       "discussion_guidance": "Analyse the Red Scare, Palmer Raids, Sacco–Vanzetti, revived KKK, and Immigration Quota Acts. Spec Anchor: KT2: Farmers, Black Americans, Red Scare, Ku Klux Klan, and immigration quotas.",
       "misconceptions": [
@@ -157,7 +157,7 @@
       }
     },
     "lesson_7": {
-      "curriculum_link": "KT3: Wall Street Crash causes and immediate effects. (Pearson Edexcel IGCSE 4HI1/02 Opt A4 — Zero SPaG marks)",
+      "curriculum_link": "KT3: Wall Street Crash causes and immediate effects. (Pearson Edexcel IGCSE 4HI1/02 Opt A3 — Zero SPaG marks)",
       "discussion_question": "What caused the Wall Street Crash of October 1929, and why did it wreck banks so fast?",
       "discussion_guidance": "Explain margin speculation, overproduction, Black Tuesday, and immediate banking collapse. Spec Anchor: KT3: Wall Street Crash causes and immediate effects.",
       "misconceptions": [
@@ -182,7 +182,7 @@
       }
     },
     "lesson_8": {
-      "curriculum_link": "KT3: Unemployment, Hoovervilles, Bonus Marchers, and 1932 election. (Pearson Edexcel IGCSE 4HI1/02 Opt A4 — Zero SPaG marks)",
+      "curriculum_link": "KT3: Unemployment, Hoovervilles, Bonus Marchers, and 1932 election. (Pearson Edexcel IGCSE 4HI1/02 Opt A3 — Zero SPaG marks)",
       "discussion_question": "How did mass unemployment, Hoovervilles, and the Dust Bowl devastate ordinary Americans?",
       "discussion_guidance": "Evaluate urban joblessness, Hoovervilles, failing charities, and Dust Bowl migration. Spec Anchor: KT3: Unemployment, Hoovervilles, Bonus Marchers, and 1932 election.",
       "misconceptions": [
@@ -207,7 +207,7 @@
       }
     },
     "lesson_9": {
-      "curriculum_link": "KT3: Unemployment, Hoovervilles, Bonus Marchers, and 1932 election. (Pearson Edexcel IGCSE 4HI1/02 Opt A4 — Zero SPaG marks)",
+      "curriculum_link": "KT3: Unemployment, Hoovervilles, Bonus Marchers, and 1932 election. (Pearson Edexcel IGCSE 4HI1/02 Opt A3 — Zero SPaG marks)",
       "discussion_question": "Why did Franklin D. Roosevelt defeat Herbert Hoover so decisively in November 1932?",
       "discussion_guidance": "Assess Hoover’s rugged individualism, the 1932 Bonus Marchers clash, and FDR’s election landslide. Spec Anchor: KT3: Unemployment, Hoovervilles, Bonus Marchers, and 1932 election.",
       "misconceptions": [
@@ -232,7 +232,7 @@
       }
     },
     "lesson_10": {
-      "curriculum_link": "KT4: Hundred Days, AAA, CCC, NRA, and TVA. (Pearson Edexcel IGCSE 4HI1/02 Opt A4 — Zero SPaG marks)",
+      "curriculum_link": "KT4: Hundred Days, AAA, CCC, NRA, and TVA. (Pearson Edexcel IGCSE 4HI1/02 Opt A3 — Zero SPaG marks)",
       "discussion_question": "How did Roosevelt’s Hundred Days and alphabet agencies restore hope in 1933–34?",
       "discussion_guidance": "Explain the Emergency Banking Act, Fireside Chats, AAA, CCC, NRA, and TVA. Spec Anchor: KT4: Hundred Days, AAA, CCC, NRA, and TVA.",
       "misconceptions": [
@@ -257,7 +257,7 @@
       }
     },
     "lesson_11": {
-      "curriculum_link": "KT4: WPA, Social Security Act, and impact on recovery. (Pearson Edexcel IGCSE 4HI1/02 Opt A4 — Zero SPaG marks)",
+      "curriculum_link": "KT4: WPA, Social Security Act, and impact on recovery. (Pearson Edexcel IGCSE 4HI1/02 Opt A3 — Zero SPaG marks)",
       "discussion_question": "How far did the WPA, Social Security Act, and Second New Deal end the Great Depression?",
       "discussion_guidance": "Evaluate WPA jobs, the Social Security Act, 1937 recession, and 1941 wartime recovery. Spec Anchor: KT4: WPA, Social Security Act, and impact on recovery.",
       "misconceptions": [
@@ -282,7 +282,7 @@
       }
     },
     "lesson_12": {
-      "curriculum_link": "KT5: Supreme Court, Liberty League, Huey Long, Father Coughlin, and Francis Townsend. (Pearson Edexcel IGCSE 4HI1/02 Opt A4 — Zero SPaG marks)",
+      "curriculum_link": "KT5: Supreme Court, Liberty League, Huey Long, Father Coughlin, and Francis Townsend. (Pearson Edexcel IGCSE 4HI1/02 Opt A3 — Zero SPaG marks)",
       "discussion_question": "Who posed the biggest threat to Roosevelt’s New Deal between 1934 and 1937?",
       "discussion_guidance": "Compare opposition from the Supreme Court, Liberty League, Huey Long, Father Coughlin, and Francis Townsend. Spec Anchor: KT5: Supreme Court, Liberty League, Huey Long, Father Coughlin, and Francis Townsend.",
       "misconceptions": [

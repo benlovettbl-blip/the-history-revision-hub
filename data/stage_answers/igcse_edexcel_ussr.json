@@ -44,8 +44,8 @@
           }
         ],
         "watch_out": "Lenin’s Testament did not name Trotsky as sole heir; it criticised every top rival, so they jointly hid it.",
-        "prose_hash": "b853837b5a",
-        "prose_fp": "75607201",
+        "prose_hash": "37107d3d48",
+        "prose_fp": "ad1587e0",
         "question_hash": "ac3ef68c31"
       },
       {
@@ -89,24 +89,24 @@
           }
         ],
         "watch_out": "Avoid assuming Stalin won solely through better debating skills or popular charm; institutional patronage over jobs, rations, and congress delegates mattered far more than eloquence.",
-        "prose_hash": "9a037334d5",
-        "prose_fp": "d27f1166",
+        "prose_hash": "d71e92c51f",
+        "prose_fp": "a618f74a",
         "question_hash": "527006efcc"
       },
       {
         "stage": 3,
         "passage": [
           {
-            "hint": "Fear of endless war",
-            "bullet": "Trotsky urged Permanent Revolution across Europe → weary citizens feared endless foreign fighting after civil war."
+            "hint": "General Secretary patronage",
+            "bullet": "Controlled hiring, promoting, transferring, and expelling officials → delegates owed desks and rations directly to Stalin"
           },
           {
-            "hint": "Self-sufficient patriotic vision",
-            "bullet": "Stalin backed Socialism in One Country → he promised safety and growth without waiting for foreign revolts."
+            "hint": "1924 Lenin Enrolment",
+            "bullet": "Recruited half a million young industrial workers → grateful newcomers backed Stalin against intellectual rivals"
           },
           {
-            "hint": "Party popularity shift",
-            "bullet": "Patriotic pride boosted Stalin’s slogan → delegates backed rebuilding at home and cast Trotsky as reckless."
+            "hint": "Lenin’s funeral optics",
+            "bullet": "Stalin posed as chief mourner while Trotsky missed it → painted Trotsky as disrespectful and aloof"
           }
         ],
         "context": [
@@ -134,24 +134,20 @@
           }
         ],
         "watch_out": "Students often confuse Permanent Revolution with keeping Stalin in power forever; it actually meant exporting Communist revolution across Europe rather than defending one leader’s post.",
-        "prose_hash": "c9413a54a8",
-        "prose_fp": "7bdaafd9",
+        "prose_hash": "0617e430cd",
+        "prose_fp": "044d09c7",
         "question_hash": "e82f303ca1"
       },
       {
         "stage": 4,
         "passage": [
           {
-            "hint": "Left alliance trap",
-            "bullet": "Stalin joined Kamenev and Zinoviev to attack Trotsky → Trotsky lost his War Commissar post in 1925."
+            "hint": "Trotsky’s Permanent Revolution",
+            "bullet": "Argued backward Russia needed revolutions across Germany and Britain → exhausted citizens dreaded endless foreign conflict"
           },
           {
-            "hint": "Switch to Bukharin",
-            "bullet": "Next, Stalin dropped Left allies to join Bukharin → backing the NEP painted them as troublemakers."
-          },
-          {
-            "hint": "Factionalism expulsion weapon",
-            "bullet": "When rivals formed the United Opposition, Stalin cried factionalism → all three were expelled by 1927."
+            "hint": "Socialism in One Country",
+            "bullet": "Stalin promised Russia could build socialism independently → comforted weary party members and flattered patriotic pride"
           }
         ],
         "context": [
@@ -179,24 +175,20 @@
           }
         ],
         "watch_out": "Stalin did not beat all three rivals at once; he allied with Kamenev and Zinoviev first, then used Bukharin against them.",
-        "prose_hash": "98c50db0a2",
-        "prose_fp": "82733d33",
+        "prose_hash": "c17f37249f",
+        "prose_fp": "bc6673bb",
         "question_hash": "73b1df029f"
       },
       {
         "stage": 5,
         "passage": [
           {
-            "hint": "Sharp 1928 policy flip",
-            "bullet": "In 1928 Stalin pointed to low grain supplies and war fears → he dropped NEP for collectivisation."
+            "hint": "1921 Ban on Factions",
+            "bullet": "Lenin banned grouping against party congress decisions after Kronstadt unrest → breaking it meant immediate expulsion"
           },
           {
-            "hint": "Right protest crushed",
-            "bullet": "Bukharin warned forced collectivisation would crush peasants → Stalin’s loyal congress branded him a traitor."
-          },
-          {
-            "hint": "Exile and dominance",
-            "bullet": "In 1929 Stalin ousted Bukharin from the Politburo and Pravda → Trotsky went into exile; Stalin ruled alone."
+            "hint": "Congress majority trap",
+            "bullet": "Stacked congresses turned debate into treason → challenging Stalin looked like splitting Lenin’s sacred party unity"
           }
         ],
         "context": [
@@ -224,8 +216,8 @@
           }
         ],
         "watch_out": "Bukharin was not shot in 1929; he lost his Politburo and Pravda posts then, and died after the 1938 Show Trial.",
-        "prose_hash": "33eb2237d2",
-        "prose_fp": "c8a186ac",
+        "prose_hash": "e08b7db0e0",
+        "prose_fp": "352cb563",
         "question_hash": "a46d9f39c8"
       }
     ],
@@ -451,8 +443,8 @@
           }
         ],
         "watch_out": "Stalin was not always an enemy of NEP; he defended it in 1925–27 and dropped it once doing so removed Bukharin.",
-        "prose_hash": "a57ffc4dff",
-        "prose_fp": "ec2cedc4",
+        "prose_hash": "c91b8f923e",
+        "prose_fp": "1ba6ac94",
         "question_hash": "ab2f9eeece"
       }
     ],
@@ -588,8 +580,8 @@
           }
         ],
         "watch_out": "Avoid writing that peasants stayed passive victims; many fought back fiercely through bab’i bunty protests and mass livestock slaughter, even though defiance crippled future harvests.",
-        "prose_hash": "b80672ae6f",
-        "prose_fp": "eb8626d5",
+        "prose_hash": "6dd1805e7b",
+        "prose_fp": "9e8e0d32",
         "question_hash": "91f580ce5c"
       },
       {
@@ -678,8 +670,8 @@
           }
         ],
         "watch_out": "Do not call collectivisation a total success or failure; it met political and supply aims yet caused terrible farming loss.",
-        "prose_hash": "093b5291e0",
-        "prose_fp": "d16e317c",
+        "prose_hash": "de1842216d",
+        "prose_fp": "a1166d6b",
         "question_hash": "3eafe7fd35"
       }
     ],
@@ -1087,8 +1079,8 @@
           }
         ],
         "watch_out": "The Great Terror did not hit only Moscow leaders; fixed quotas killed over 700,000 ordinary citizens across the USSR.",
-        "prose_hash": "adfa2c48ae",
-        "prose_fp": "517cc9ed",
+        "prose_hash": "20d86e1a3f",
+        "prose_fp": "fbfdf3a5",
         "question_hash": "b3d628e4a8"
       },
       {
@@ -1995,8 +1987,8 @@
           }
         ],
         "watch_out": "Ethnic policy changed from Lenin to Stalin; Lenin backed local languages, while Stalin pushed Russian and Cyrillic scripts.",
-        "prose_hash": "df5274d270",
-        "prose_fp": "1a8178db",
+        "prose_hash": "f6b4290ed1",
+        "prose_fp": "ab909cca",
         "question_hash": "7e357b638b"
       },
       {
@@ -2040,8 +2032,8 @@
           }
         ],
         "watch_out": "Deportations began before 1941; the 1937 exile of 172,000 Koreans and sweeps against Poles and Finns occurred earlier.",
-        "prose_hash": "bae53ab54b",
-        "prose_fp": "c0837fb3",
+        "prose_hash": "b85267d445",
+        "prose_fp": "f40ab06a",
         "question_hash": "8da37243c7"
       }
     ],
@@ -2087,8 +2079,8 @@
           }
         ],
         "watch_out": "Stalin did not expect lasting peace from the 1939 pact; he hoped to delay war, but misjudged Hitler’s speed.",
-        "prose_hash": "df599ae72f",
-        "prose_fp": "68e0767a",
+        "prose_hash": "6ce98a0092",
+        "prose_fp": "53f17191",
         "question_hash": "8411211ad8"
       },
       {
@@ -2132,8 +2124,8 @@
           }
         ],
         "watch_out": "Do not mix up Leningrad with Moscow or Stalingrad; Leningrad survived an 872-day northern siege without falling.",
-        "prose_hash": "edaf808ba9",
-        "prose_fp": "59f1fe58",
+        "prose_hash": "849e4cda75",
+        "prose_fp": "e347cc62",
         "question_hash": "a9a401dd55"
       },
       {
@@ -2177,8 +2169,8 @@
           }
         ],
         "watch_out": "Factories were not moved after 1943; evacuation started in summer 1941 while German armies still swept east.",
-        "prose_hash": "b07ce1e15a",
-        "prose_fp": "c7558dba",
+        "prose_hash": "2ca4c763ef",
+        "prose_fp": "c89bafbc",
         "question_hash": "2c6b693cc4"
       },
       {
@@ -2222,8 +2214,8 @@
           }
         ],
         "watch_out": "Avoid crediting General Winter alone for saving Moscow; Hitler’s Kyiv diversion, frozen logistics, and Zhukov’s fresh Siberian counter-attack divisions worked together to halt Germany.",
-        "prose_hash": "29806c7451",
-        "prose_fp": "3d651203",
+        "prose_hash": "81fb3823db",
+        "prose_fp": "ad7c60ae",
         "question_hash": "643a4aba50"
       },
       {
@@ -2267,8 +2259,8 @@
           }
         ],
         "watch_out": "Soldiers did not fight only from NKVD fear or party faith; patriotism and Nazi crimes drove fierce resistance.",
-        "prose_hash": "b4afe3e048",
-        "prose_fp": "cdf38528",
+        "prose_hash": "baa6905ab0",
+        "prose_fp": "d3cf7080",
         "question_hash": "fdb035a16f"
       }
     ],
@@ -2314,8 +2306,8 @@
           }
         ],
         "watch_out": "Pupils sometimes confuse Stalingrad with Leningrad; Leningrad suffered an 872-day siege starting in 1941, whereas Stalingrad was a 1942–43 counter-encirclement destroying Germany’s Sixth Army.",
-        "prose_hash": "8c2e1584ea",
-        "prose_fp": "e16fa012",
+        "prose_hash": "a447eb4e17",
+        "prose_fp": "fa39d6af",
         "question_hash": "6d41a32d97"
       },
       {
@@ -2359,8 +2351,8 @@
           }
         ],
         "watch_out": "Avoid attributing Soviet victory solely to large manpower numbers; women’s factory labour and simpler, mass-produced T-34 tanks in the Urals decisively outbuilt Germany’s wartime economy.",
-        "prose_hash": "ee88791381",
-        "prose_fp": "6648f841",
+        "prose_hash": "cf7243264d",
+        "prose_fp": "504536a7",
         "question_hash": "c662e65bb8"
       },
       {
@@ -2404,8 +2396,8 @@
           }
         ],
         "watch_out": "Lend-Lease neither won alone nor meant nothing; Soviet troops paid most blood, while aid, bombing, and D-Day sped collapse.",
-        "prose_hash": "e4b553002e",
-        "prose_fp": "daeadb79",
+        "prose_hash": "f3c0eee60f",
+        "prose_fp": "ad50c27e",
         "question_hash": "9c799299fd"
       },
       {
@@ -2449,8 +2441,8 @@
           }
         ],
         "watch_out": "Do not confuse Kursk with Stalingrad: Stalingrad stopped the 1942–43 push; July 1943 Kursk gave permanent initiative.",
-        "prose_hash": "3b18c81f97",
-        "prose_fp": "d6e8153e",
+        "prose_hash": "5ffc543e86",
+        "prose_fp": "285d5e4a",
         "question_hash": "0c826f5c31"
       },
       {
@@ -2494,8 +2486,8 @@
           }
         ],
         "watch_out": "Do not overlook why Stalin grabbed Eastern Europe after 1945; losing 27 million drove deep security fears too.",
-        "prose_hash": "410610e92e",
-        "prose_fp": "2e5a5ef4",
+        "prose_hash": "90567d71af",
+        "prose_fp": "665c430d",
         "question_hash": "c5595dbce4"
       }
     ],
@@ -2541,8 +2533,8 @@
           }
         ],
         "watch_out": "Peace in 1945 did not bring comfort or full shops; tight quotas helped cause a 1946–47 famine killing a million.",
-        "prose_hash": "1c8773c2c4",
-        "prose_fp": "1ef968bc",
+        "prose_hash": "b2186a19ad",
+        "prose_fp": "0c6d4184",
         "question_hash": "51b51c0ff8"
       },
       {
@@ -2586,24 +2578,20 @@
           }
         ],
         "watch_out": "The Soviet bomb was not built purely from spying; huge funding, uranium labour, and Kurchatov’s team made it work.",
-        "prose_hash": "ca355bb0d9",
-        "prose_fp": "62243ca1",
+        "prose_hash": "57b0824a5c",
+        "prose_fp": "dc1b748a",
         "question_hash": "197c7f5d2d"
       },
       {
         "stage": 3,
         "passage": [
           {
-            "hint": "Paranoia over returned POWs",
-            "bullet": "Returning POWs expected thanks after Nazi camps → paranoid Stalin distrusted anyone who saw Western life."
+            "hint": "Returning prisoners distrusted",
+            "bullet": "Stalin treated freed Soviet POWs as potential traitors → NKVD screening camps checked anyone who saw Western standards"
           },
           {
-            "hint": "Filtration camps and exile",
-            "bullet": "Secret police screened returned troops and sent many to Siberia → capture made citizens suspect."
-          },
-          {
-            "hint": "Peak post-war camp size",
-            "bullet": "By 1950 Gulag numbers topped 1930s peaks → repression built heavy works and crushed hope."
+            "hint": "Expanding post-war Gulags",
+            "bullet": "Hundreds of thousands sent to Siberian camps → forced-labour totals topped 2.5 million, exceeding 1930s Great Purge peaks"
           }
         ],
         "context": [
@@ -2631,8 +2619,8 @@
           }
         ],
         "watch_out": "Gulags did not close after Hitler fell; camp totals peaked above 1930s levels by 1950, swelled by returned POWs.",
-        "prose_hash": "f82149df1c",
-        "prose_fp": "f8b85cc8",
+        "prose_hash": "4da50a03e2",
+        "prose_fp": "826f51ce",
         "question_hash": "607a9c4032"
       },
       {
@@ -2676,8 +2664,8 @@
           }
         ],
         "watch_out": "Avoid writing that Stalin’s purges permanently ended in 1938; late-Stalin fear returned sharply via Zhdanovshchina, the 1949–50 Leningrad Affair, and the fabricated 1953 Doctors’ Plot.",
-        "prose_hash": "4ff1cba065",
-        "prose_fp": "abcccda0",
+        "prose_hash": "ed5f4c1219",
+        "prose_fp": "020acc64",
         "question_hash": "ff9e951e5c"
       },
       {
@@ -2721,8 +2709,8 @@
           }
         ],
         "watch_out": "Ordinary citizens did not celebrate Stalin’s death openly; propaganda and fear left millions weeping and anxious.",
-        "prose_hash": "841909ad85",
-        "prose_fp": "63dea5a3",
+        "prose_hash": "e4a35767b0",
+        "prose_fp": "91bd8ac6",
         "question_hash": "11c400a006"
       }
     ]

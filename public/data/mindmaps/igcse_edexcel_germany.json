@@ -347,6 +347,16 @@
                     "gloss": "Synagogues burned, shops were wrecked, nearly 100 murdered, and 30,000 Jewish men jailed in concentration camps. (Persecution of Jews, Nuremberg Laws, and Kristallnacht)"
                   }
                 ]
+              },
+              {
+                "id": "igcse_edexcel_germany_add_hjalmar_schacht",
+                "tier": 3,
+                "label": "Hjalmar Schacht",
+                "dateChip": "1934–1936",
+                "lessonIndex": 9,
+                "stageIndex": 1,
+                "searchTerm": "Hjalmar Schacht",
+                "gloss": "New Plan controlling imports and Mefo bills funding early Nazi rearmament."
               }
             ]
           }

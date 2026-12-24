@@ -281,7 +281,7 @@
     },
     "igcse_edexcel_usa": {
       "examBoard": "Pearson Edexcel International GCSE History (4HI1)",
-      "code": "4HI1/02 Opt A4",
+      "code": "4HI1/02 Opt A3",
       "specFile": "edexcel_4hi1_usa.json",
       "skipLesson0": false
     },

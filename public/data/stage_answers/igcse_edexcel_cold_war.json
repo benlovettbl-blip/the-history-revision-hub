@@ -781,8 +781,8 @@
           }
         ],
         "watch_out": "Do not confuse George Kennan with George Marshall—Kennan wrote the 1946 Long Telegram shaping containment ideas, while Marshall designed the 1947 economic aid plan.",
-        "prose_hash": "d896d10d74",
-        "prose_fp": "fe3d663c",
+        "prose_hash": "ae38b114c2",
+        "prose_fp": "83dea8c2",
         "question_hash": "c6c0d03b43"
       },
       {
@@ -1159,8 +1159,8 @@
           }
         ],
         "watch_out": "Check the order—FRG is democratic West Germany formed in May 1949, while GDR is communist East Germany formed in October.",
-        "prose_hash": "048a2f1f2d",
-        "prose_fp": "ab203cf4",
+        "prose_hash": "8ed7028d52",
+        "prose_fp": "56c91737",
         "question_hash": "238e2cd0ac"
       },
       {
@@ -1312,20 +1312,16 @@
         "stage": 3,
         "passage": [
           {
-            "hint": "Thirty-minute warning",
-            "bullet": "In August 1957 Russia tested the first ICBM crossing the globe in thirty minutes → slashed warning times"
+            "hint": "Peaceful coexistence",
+            "bullet": "Khrushchev argued rival systems could compete economically without suicidal nuclear war"
           },
           {
-            "hint": "Minuteman and Polaris",
-            "bullet": "Washington fielded Minuteman land rockets alongside Polaris missiles fired from submerged nuclear submarines in 1960 → hid retaliatory weapons underwater"
+            "hint": "1955 thaw summits",
+            "bullet": "Austrian State Treaty and Geneva Summit brought first Big Four talks since Potsdam"
           },
           {
-            "hint": "Second-strike safety",
-            "bullet": "Hidden submarines guaranteed retaliation even after a surprise first attack → ended any hope of winning a nuclear war safely"
-          },
-          {
-            "hint": "MAD deterrence balance",
-            "bullet": "Mutually Assured Destruction meant neither superpower could strike first without guaranteeing total ruin on both sides → froze direct superpower combat"
+            "hint": "New Look deterrence",
+            "bullet": "Eisenhower and Dulles backed Massive Retaliation using nuclear threats over huge armies"
           }
         ],
         "context": [
@@ -1353,8 +1349,8 @@
           }
         ],
         "watch_out": "Do not describe MAD as a signed treaty—it was a strategic stalemate created when both sides possessed survivable second-strike weapons.",
-        "prose_hash": "995d5ff8eb",
-        "prose_fp": "9fe75f5a",
+        "prose_hash": "b15475a890",
+        "prose_fp": "341b9f68",
         "question_hash": "e98180ecf5"
       },
       {
@@ -1402,28 +1398,20 @@
           }
         ],
         "watch_out": "Pupils often think Americans feared Sputnik carried weapons—Sputnik only sent radio beeps, yet its launcher proved Soviet rockets could reach American cities.",
-        "prose_hash": "3a838650f9",
-        "prose_fp": "776a6384",
+        "prose_hash": "22c58a37fb",
+        "prose_fp": "6fb3614a",
         "question_hash": "fe9862b47c"
       },
       {
         "stage": 5,
         "passage": [
           {
-            "hint": "Kennedy lunar pledge",
-            "bullet": "Stung by Gagarin and the Bay of Pigs, Kennedy vowed in May 1961 to reach the Moon → sparked Apollo"
+            "hint": "Ongoing competition",
+            "bullet": "Friendly Geneva smiles never halted arms spending → both powers drained housing and consumer budgets on bombs and spy planes"
           },
           {
-            "hint": "Apollo funding surge",
-            "bullet": "Congress poured twenty-five billion dollars into NASA’s Apollo programme aided by mathematicians like Katherine Johnson → harnessed vast wealth and talent"
-          },
-          {
-            "hint": "Korolev setback 1966",
-            "bullet": "Both sides endured tragic losses including the 1966 death of chief Soviet designer Korolev → stalled Moscow’s own Moon rocket efforts"
-          },
-          {
-            "hint": "Apollo 11 triumph",
-            "bullet": "Armstrong and Aldrin walked on the Moon on 20 July 1969 → restored US pride at huge cost"
+            "hint": "1956 Secret Speech",
+            "bullet": "Khrushchev denounced Stalin and sparked reform hopes → Poland and Hungary tested Moscow’s limits later that year"
           }
         ],
         "context": [
@@ -1451,8 +1439,8 @@
           }
         ],
         "watch_out": "Never say the USSR won every milestone—while Moscow led early from 1957 to 1963, Apollo 11 decisively reversed the prestige race in July 1969.",
-        "prose_hash": "fb77005ca4",
-        "prose_fp": "e35dd87f",
+        "prose_hash": "fad86cbf23",
+        "prose_fp": "0306ea5a",
         "question_hash": "0af83befce"
       }
     ],
@@ -1847,8 +1835,8 @@
           }
         ],
         "watch_out": "Do not think Kennedy caved in at Vienna—although privately shaken, he publicly boosted troop strength and committed firmly to defending West Berlin.",
-        "prose_hash": "95d0edec07",
-        "prose_fp": "260f64aa",
+        "prose_hash": "1dc87ae6c0",
+        "prose_fp": "59202e46",
         "question_hash": "af6b9123b1"
       },
       {
@@ -2486,8 +2474,8 @@
           }
         ],
         "watch_out": "Do not confuse the 1963 Test Ban Treaty with full nuclear disarmament—neither side destroyed a single bomb and underground testing carried straight on.",
-        "prose_hash": "89587cea91",
-        "prose_fp": "112398cf",
+        "prose_hash": "d874fcec77",
+        "prose_fp": "76f067ed",
         "question_hash": "07b9023d45"
       },
       {
@@ -2531,28 +2519,20 @@
           }
         ],
         "watch_out": "Remember the Non-Proliferation Treaty aimed to stop weapons spreading to new countries rather than forcing the USA and USSR to disarm immediately.",
-        "prose_hash": "f1d3822d3f",
-        "prose_fp": "3293f47b",
+        "prose_hash": "47ca9de053",
+        "prose_fp": "f8076877",
         "question_hash": "003680408a"
       },
       {
         "stage": 3,
         "passage": [
           {
-            "hint": "Vietnam drains America",
-            "bullet": "Vietnam drained US money and unity → Nixon and Kissinger sought Soviet help to exit the war"
+            "hint": "Rough nuclear parity",
+            "bullet": "Neither superpower could wipe out the other safely → proposed anti-ballistic missile shields threatened a ruinous spending spiral"
           },
           {
-            "hint": "Soviet economy stalls",
-            "bullet": "Arms spending starved Soviet farms and shops → Brezhnev needed US grain and Western tech"
-          },
-          {
-            "hint": "China visit surprises",
-            "bullet": "Nixon met Mao Zedong in Beijing in February 1972 → worried Brezhnev about a US–China pact"
-          },
-          {
-            "hint": "Moscow summit opened",
-            "bullet": "Fearing isolation between China and America, Brezhnev eagerly invited Nixon to Moscow → unlocked Détente diplomacy directly"
+            "hint": "Apollo 8 Earthrise",
+            "bullet": "December 1968 photo showed Earth as a fragile blue marble → strengthened public demand for negotiated arms caps"
           }
         ],
         "context": [
@@ -2580,28 +2560,20 @@
           }
         ],
         "watch_out": "Do not treat Détente as sudden superpower friendship—both sides chased practical relief from Vietnam, failing farms, and fears of rival alliances.",
-        "prose_hash": "06af58f730",
-        "prose_fp": "92954aa8",
+        "prose_hash": "cc8d326568",
+        "prose_fp": "00ab8d79",
         "question_hash": "b42e9694b7"
       },
       {
         "stage": 4,
         "passage": [
           {
-            "hint": "Brandt Eastern Policy",
-            "bullet": "From 1969 Willy Brandt signed treaties accepting post-1945 borders → cooled tensions across Central Europe"
+            "hint": "US Vietnam strain",
+            "bullet": "War cost $150 billion and 58,000 lives → Nixon and Kissinger hoped Moscow would press Hanoi to speed withdrawal"
           },
           {
-            "hint": "Four-Power Berlin deal",
-            "bullet": "The September 1971 Four-Power Berlin Agreement secured Western access into West Berlin → turned the city from flashpoint to calm settlement"
-          },
-          {
-            "hint": "Shared fragile planet",
-            "bullet": "Apollo 8’s 1968 photograph of a fragile blue Earth reminded leaders of shared vulnerability → strengthened public pressure for restraint"
-          },
-          {
-            "hint": "Nuclear parity logic",
-            "bullet": "Equal strength meant costly anti-ballistic missile shields threatened a ruinous new race → made mutual caps attractive by 1972"
+            "hint": "Soviet economic trouble",
+            "bullet": "Defence bills starved farms and shops → poor harvests forced Moscow to buy American wheat and Western technology"
           }
         ],
         "context": [
@@ -2629,28 +2601,20 @@
           }
         ],
         "watch_out": "Do not assume Washington created Détente alone—Willy Brandt’s Ostpolitik smoothed German border disputes before Nixon ever landed in Moscow.",
-        "prose_hash": "0086e17393",
-        "prose_fp": "c642aef8",
+        "prose_hash": "0066ccc2e3",
+        "prose_fp": "a0913ed2",
         "question_hash": "92f4f2e98e"
       },
       {
         "stage": 5,
         "passage": [
           {
-            "hint": "First president in Moscow",
-            "bullet": "In May 1972 Nixon visited Moscow and signed SALT I with Brezhnev → transformed East–West ties"
+            "hint": "Sino-Soviet split",
+            "bullet": "Border clashes split USSR and China → Moscow feared hostile American and Chinese armies on two giant fronts"
           },
           {
-            "hint": "Launchers capped five years",
-            "bullet": "The Interim Agreement froze land-based ICBMs and submarine launchers for five years → slowed sheer expansion of missile tubes"
-          },
-          {
-            "hint": "ABM shield limit",
-            "bullet": "The ABM Treaty limited each power to just two defensive missile sites → protected mutual deterrence logic"
-          },
-          {
-            "hint": "Loopholes still wide",
-            "bullet": "Bombers, cruise missiles, and multiple-warhead MIRVs stayed uncapped while Soviet human rights abuses persisted → left deep limits beneath the calm"
+            "hint": "Triangular diplomacy",
+            "bullet": "Nixon and Kissinger opened secret China talks via Pakistan → shifted Cold War strategy toward calculated Détente"
           }
         ],
         "context": [
@@ -2678,8 +2642,8 @@
           }
         ],
         "watch_out": "Never write that SALT I cut total nuclear warheads—it froze missile launchers while leaving MIRV multiple-warhead rockets untouched.",
-        "prose_hash": "caae04e1e9",
-        "prose_fp": "a17df0f7",
+        "prose_hash": "9d1f86b9f0",
+        "prose_fp": "f8b1321c",
         "question_hash": "b068387292"
       }
     ],
@@ -2688,20 +2652,12 @@
         "stage": 1,
         "passage": [
           {
-            "hint": "Vietnam price tag",
-            "bullet": "By 1970 Vietnam cost $150 billion and 58,000 US lives → pushed Nixon and Kissinger towards talks"
+            "hint": "Brandt’s Ostpolitik",
+            "bullet": "1970 treaties with Moscow and Warsaw accepted post-1945 frontiers → lowered sudden war fears across Germany"
           },
           {
-            "hint": "Dread of MAD war",
-            "bullet": "Both superpowers dreaded Mutually Assured Destruction → practical survival pushed steady attempts to reduce tensions in the 1970s"
-          },
-          {
-            "hint": "Empty Soviet shelves",
-            "bullet": "Brezhnev faced empty shops and bleak farms badly needing Western grain and industrial tools → turned Moscow towards trade talks"
-          },
-          {
-            "hint": "China split pressure",
-            "bullet": "Having split with China, Moscow feared standing alone after Nixon visited Beijing in February 1972 → accelerated Brezhnev’s eagerness to talk"
+            "hint": "Berlin and Basic Treaty",
+            "bullet": "1971 Four-Power deal secured West Berlin access → 1972 Basic Treaty brought official mutual recognition"
           }
         ],
         "context": [
@@ -2729,28 +2685,20 @@
           }
         ],
         "watch_out": "Do not confuse détente with ending the Cold War—both superpowers still competed globally, but chose talks to cut costs and avoid catastrophe.",
-        "prose_hash": "e69e0acd77",
-        "prose_fp": "ddceae0a",
+        "prose_hash": "6a1e58d2cb",
+        "prose_fp": "c23eddfc",
         "question_hash": "bd351eabf1"
       },
       {
         "stage": 2,
         "passage": [
           {
-            "hint": "First nuclear cap",
-            "bullet": "In May 1972 Nixon and Brezhnev signed SALT 1 in Moscow → agreed their first nuclear arms cap"
+            "hint": "Nixon visits Beijing",
+            "bullet": "February 1972 trip ended twenty-two years of hostility → Shanghai Communiqué pledged peaceful ties and trade"
           },
           {
-            "hint": "ABM shield restriction",
-            "bullet": "The ABM Treaty allowed just two missile shields guarding one city and one base → stopped costly defensive arms races"
-          },
-          {
-            "hint": "Launcher freeze signed",
-            "bullet": "A five-year deal froze land and submarine missile launchers alongside the Basic Principles pledge → signalled calmer crisis management"
-          },
-          {
-            "hint": "MIRV warhead loophole",
-            "bullet": "SALT 1 capped launchers, not warheads or MIRVs → total nuclear warheads kept climbing during the 1970s"
+            "hint": "Pressure on Moscow",
+            "bullet": "Fear of a US–China alignment alarmed Brezhnev → rushed to host Nixon in Moscow three months later"
           }
         ],
         "context": [
@@ -2778,24 +2726,20 @@
           }
         ],
         "watch_out": "Always separate launchers from warheads—one MIRV missile tube could carry ten warheads, so capping tubes never stopped nuclear stockpiles growing.",
-        "prose_hash": "2aa6d318cd",
-        "prose_fp": "205a6ebd",
+        "prose_hash": "07eec80f20",
+        "prose_fp": "1da9bb0f",
         "question_hash": "d2d678bbd3"
       },
       {
         "stage": 3,
         "passage": [
           {
-            "hint": "Brandt Eastern policy",
-            "bullet": "From 1969 West German Chancellor Willy Brandt launched Ostpolitik to improve ties with communist neighbours → eased Central European friction"
+            "hint": "SALT 1 Interim freeze",
+            "bullet": "May 1972 Kremlin deal froze land ICBM and submarine launchers for five years → locked in rough parity"
           },
           {
-            "hint": "Post-war borders accepted",
-            "bullet": "Treaties with the USSR and Poland in 1970 accepted post-war borders → reduced fears of sudden European conflict"
-          },
-          {
-            "hint": "Two Germanies recognised",
-            "bullet": "In late 1972 West and East Germany signed the Basic Treaty recognising each other’s governments → opened limited travel and trade"
+            "hint": "ABM Treaty limits",
+            "bullet": "Capped each superpower at two defensive missile sites → eased fears of a destabilising shield race"
           }
         ],
         "context": [
@@ -2823,24 +2767,20 @@
           }
         ],
         "watch_out": "Do not think the Basic Treaty tore down the Berlin Wall—it accepted two separate German states so travel and trade could safely expand.",
-        "prose_hash": "d64f5afaf1",
-        "prose_fp": "ec059ab4",
+        "prose_hash": "ec42ae1749",
+        "prose_fp": "39527dd6",
         "question_hash": "7bea6433ec"
       },
       {
         "stage": 4,
         "passage": [
           {
-            "hint": "Split exploited cleanly",
-            "bullet": "Using the Sino-Soviet split, Nixon visited China in February 1972 → reshaped Cold War alliances"
+            "hint": "Basic Principles deal",
+            "bullet": "29 May 1972 pledge to negotiate disputes calmly → treated rivals as equal partners avoiding nuclear war"
           },
           {
-            "hint": "Twenty-two year freeze ends",
-            "bullet": "Meeting Mao ended a 22-year freeze and opened trade via Shanghai → boosted US diplomatic power"
-          },
-          {
-            "hint": "Brezhnev fears encirclement",
-            "bullet": "Fearing a US–China tie along its border, Brezhnev rushed into arms talks → sped up Détente"
+            "hint": "Practical cooperation",
+            "bullet": "US grain shipments and Apollo–Soyuz docking plans → calmest superpower relations since 1945"
           }
         ],
         "context": [
@@ -2868,24 +2808,20 @@
           }
         ],
         "watch_out": "Do not assume Nixon’s China trip turned Beijing into a close US ally—both sides remained ideologically opposed yet united against Soviet power.",
-        "prose_hash": "6e486ef8e2",
-        "prose_fp": "0aa274ab",
+        "prose_hash": "2ab229db54",
+        "prose_fp": "5e03416f",
         "question_hash": "b739a36854"
       },
       {
         "stage": 5,
         "passage": [
           {
-            "hint": "Warheads kept climbing",
-            "bullet": "Even after SALT 1 froze launchers, uncapped MIRVs expanded nuclear arsenals → limited real disarmament"
+            "hint": "MIRVs left uncapped",
+            "bullet": "SALT 1 froze launcher tubes rather than warheads → MIRVs, bombers, and cruise missiles kept stockpiles growing"
           },
           {
-            "hint": "Rivalry never vanished",
-            "bullet": "Neither superpower gave up ideological rivalry or proxy conflicts such as Vietnam → kept global distrust alive beneath summit smiles"
-          },
-          {
-            "hint": "Brinkmanship replaced briefly",
-            "bullet": "Pragmatic summits briefly replaced open nuclear brinkmanship by late 1972 → gave the world its calmest Cold War pause so far"
+            "hint": "Simmering rivalry",
+            "bullet": "Vietnam bombing continued and Soviet police silenced Aleksandr Solzhenitsyn → Détente lowered risk without ending Cold War competition"
           }
         ],
         "context": [
@@ -2913,8 +2849,8 @@
           }
         ],
         "watch_out": "Never describe Détente in 1972 as permanent peace—it paused nuclear brinkmanship while proxy wars and warhead production continued unabated.",
-        "prose_hash": "3b6fbd9259",
-        "prose_fp": "1da46368",
+        "prose_hash": "4271ed540e",
+        "prose_fp": "8b62a4d7",
         "question_hash": "23391202a6"
       }
     ]

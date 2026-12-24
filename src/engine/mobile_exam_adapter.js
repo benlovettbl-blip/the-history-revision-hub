@@ -358,7 +358,7 @@ export const GCSE_EXAM_COURSES = [
     pillLabel: 'USA 1918–41 (4HI1)',
     shortTitle: 'The USA, 1918–41',
     fullTitle: 'The USA, 1918–41',
-    paperLabel: 'Edexcel 4HI1/02 · Paper 2A Investigation (Opt A4)',
+    paperLabel: 'Edexcel 4HI1/02 · Paper 2A Investigation (Opt A3)',
     optionCode: '30m (0 SPaG · 45 mins)',
     examBoard: 'EDEXCEL_4HI1',
   },

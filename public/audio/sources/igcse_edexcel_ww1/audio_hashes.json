@@ -3,591 +3,591 @@
   "clips": {
     "lesson_1_sA": {
       "hash": "c6aeca43d84f0ff0",
-      "bytes": 75308,
+      "bytes": 75693,
       "voiceKey": "female_historian",
       "badge": "Jean-Jacques Henner",
-      "updatedAt": "2026-12-19T18:30:06.812Z"
+      "updatedAt": "2026-12-24T03:27:57.198Z"
     },
     "lesson_1_sC": {
       "hash": "ca5cdeef64af7e29",
-      "bytes": 84044,
+      "bytes": 87309,
       "voiceKey": "female_historian",
       "badge": "Terms of the Franco-Russian Mili…",
-      "updatedAt": "2026-12-19T18:30:07.154Z"
+      "updatedAt": "2026-12-24T03:27:57.448Z"
     },
     "lesson_1_ep2_sB": {
       "hash": "67efb8cc1ab2084b",
-      "bytes": 49100,
+      "bytes": 48717,
       "voiceKey": "female_historian",
       "badge": "British newspaper editorial",
-      "updatedAt": "2026-12-19T18:30:07.438Z"
+      "updatedAt": "2026-12-24T03:27:57.639Z"
     },
     "lesson_2_sA": {
       "hash": "c61264b6ec3672d0",
-      "bytes": 75596,
+      "bytes": 78765,
       "voiceKey": "female_historian",
       "badge": "Kaiser Wilhelm II Demands \"A Pla…",
-      "updatedAt": "2026-12-19T18:30:08.093Z"
+      "updatedAt": "2026-12-24T03:27:58.120Z"
     },
     "lesson_2_sC": {
       "hash": "0bbb1515ff3ecf8f",
-      "bytes": 70796,
+      "bytes": 67437,
       "voiceKey": "female_historian",
       "badge": "Admiral Tirpitz Defends the Germ…",
-      "updatedAt": "2026-12-19T18:30:08.402Z"
+      "updatedAt": "2026-12-24T03:27:58.341Z"
     },
     "lesson_2_sE": {
       "hash": "a8683847109ee34b",
-      "bytes": 57932,
+      "bytes": 53901,
       "voiceKey": "female_historian",
       "badge": "Louis M. Glackens",
-      "updatedAt": "2026-12-19T18:30:08.691Z"
+      "updatedAt": "2026-12-24T03:27:58.530Z"
     },
     "lesson_4_sC": {
       "hash": "d589fcb07ea66535",
-      "bytes": 56588,
+      "bytes": 56589,
       "voiceKey": "female_historian",
       "badge": "F. H. Townsend",
-      "updatedAt": "2026-12-19T18:30:09.554Z"
+      "updatedAt": "2026-12-24T03:27:59.148Z"
     },
     "lesson_4_sE": {
       "hash": "6c557a04552e0ca5",
-      "bytes": 58892,
+      "bytes": 60237,
       "voiceKey": "female_historian",
       "badge": "Diary of a German Student in Ber…",
-      "updatedAt": "2026-12-19T18:30:09.839Z"
+      "updatedAt": "2026-12-24T03:27:59.351Z"
     },
     "lesson_4_ep2_sB": {
       "hash": "fc1e07b37b3584c6",
-      "bytes": 41228,
+      "bytes": 42957,
       "voiceKey": "female_historian",
       "badge": "British ambassador dispatch",
-      "updatedAt": "2026-12-19T18:30:10.112Z"
+      "updatedAt": "2026-12-24T03:27:59.553Z"
     },
     "lesson_5_sA": {
       "hash": "978d08f65e8a45d9",
-      "bytes": 43340,
+      "bytes": 39597,
       "voiceKey": "female_historian",
       "badge": "Ruin of Leuven University Librar…",
-      "updatedAt": "2026-12-19T18:30:10.801Z"
+      "updatedAt": "2026-12-24T03:27:59.983Z"
     },
     "lesson_5_sC": {
       "hash": "93032866aad64fda",
-      "bytes": 51788,
+      "bytes": 54381,
       "voiceKey": "female_historian",
       "badge": "Belgian Nurse’s Letter From Lièg…",
-      "updatedAt": "2026-12-19T18:30:11.106Z"
+      "updatedAt": "2026-12-24T03:28:00.191Z"
     },
     "lesson_5_sE": {
       "hash": "10be259748ce7452",
-      "bytes": 61004,
+      "bytes": 49677,
       "voiceKey": "female_historian",
       "badge": "French Infantryman’s Diary on th…",
-      "updatedAt": "2026-12-19T18:30:11.436Z"
+      "updatedAt": "2026-12-24T03:28:00.411Z"
     },
     "lesson_5_ep2_sB": {
       "hash": "8c7ba4e8e6b6fa5c",
-      "bytes": 45452,
+      "bytes": 45453,
       "voiceKey": "female_historian",
       "badge": "German officer letter",
-      "updatedAt": "2026-12-19T18:30:11.740Z"
+      "updatedAt": "2026-12-24T03:28:00.606Z"
     },
     "lesson_7_ep2_sB": {
       "hash": "eb499ed429e77bf6",
-      "bytes": 51596,
+      "bytes": 49197,
       "voiceKey": "female_historian",
       "badge": "Living Archive · Primary Record",
-      "updatedAt": "2026-12-19T18:30:13.282Z"
+      "updatedAt": "2026-12-24T03:27:53.263Z"
     },
     "lesson_8_ep2_sB": {
       "hash": "470a6b4ef65f82b7",
-      "bytes": 48716,
+      "bytes": 49869,
       "voiceKey": "female_historian",
       "badge": "British naval historian summary",
-      "updatedAt": "2026-12-19T18:30:14.959Z"
+      "updatedAt": "2026-12-24T03:27:54.322Z"
     },
     "lesson_6_ep2_sB": {
       "hash": "ee4b53ec48961a84",
-      "bytes": 53036,
+      "bytes": 54477,
       "voiceKey": "female_historian",
       "badge": "Anti-war soldier’s poem",
-      "updatedAt": "2026-12-19T18:30:17.519Z"
+      "updatedAt": "2026-12-24T03:27:49.043Z"
     },
     "lesson_12_ep2_sB": {
       "hash": "52d4e6e1fb3426e5",
-      "bytes": 50348,
+      "bytes": 43917,
       "voiceKey": "female_historian",
       "badge": "German High Command briefing",
-      "updatedAt": "2026-12-19T18:30:19.647Z"
+      "updatedAt": "2026-12-24T03:27:55.604Z"
     },
     "lesson_10_ep2_sB": {
       "hash": "c965cc24513de6fd",
-      "bytes": 51020,
+      "bytes": 50925,
       "voiceKey": "female_historian",
       "badge": "German general’s private memo",
-      "updatedAt": "2026-12-19T18:30:20.836Z"
+      "updatedAt": "2026-12-24T03:27:43.435Z"
     },
     "lesson_11_ep2_sB": {
       "hash": "ea6b160ec9a83cc3",
-      "bytes": 56300,
+      "bytes": 56109,
       "voiceKey": "female_historian",
       "badge": "Canadian tank crew report",
-      "updatedAt": "2026-12-19T18:30:22.461Z"
+      "updatedAt": "2026-12-24T03:27:44.522Z"
     },
     "lesson_2_ep2_sB": {
       "hash": "d6b3a42e9bd6c784",
-      "bytes": 50156,
+      "bytes": 46317,
       "voiceKey": "female_historian",
       "badge": "British parliamentary speech",
-      "updatedAt": "2026-12-19T18:30:23.435Z"
+      "updatedAt": "2026-12-24T03:28:00.837Z"
     },
     "lesson_3_sA": {
       "hash": "24e6eb3d3e5a12e7",
-      "bytes": 70028,
+      "bytes": 61581,
       "voiceKey": "female_historian",
       "badge": "French Diplomat Watches the 1906…",
-      "updatedAt": "2026-12-19T18:30:24.047Z"
+      "updatedAt": "2026-12-24T03:28:01.264Z"
     },
     "lesson_3_sC": {
       "hash": "5b5647bc821f3364",
-      "bytes": 61196,
+      "bytes": 61869,
       "voiceKey": "female_historian",
       "badge": "Serbian Prime Minister Nikola Pa…",
-      "updatedAt": "2026-12-19T18:30:24.336Z"
+      "updatedAt": "2026-12-24T03:28:01.459Z"
     },
     "lesson_3_sE": {
       "hash": "816d377e4506f90e",
-      "bytes": 73388,
+      "bytes": 77997,
       "voiceKey": "female_historian",
       "badge": "Austrian Foreign Minister Count…",
-      "updatedAt": "2026-12-19T18:30:24.634Z"
+      "updatedAt": "2026-12-24T03:28:01.680Z"
     },
     "lesson_3_ep2_sB": {
       "hash": "4dc0eb51dfc38e8c",
-      "bytes": 52652,
+      "bytes": 49581,
       "voiceKey": "female_historian",
       "badge": "Russian press commentary",
-      "updatedAt": "2026-12-19T18:30:24.902Z"
+      "updatedAt": "2026-12-24T03:28:01.866Z"
     },
     "lesson_4_sA": {
       "hash": "7d5b0b9c542693c9",
-      "bytes": 87116,
+      "bytes": 90669,
       "voiceKey": "female_historian",
       "badge": "The Black Hand Constitution & Oa…",
-      "updatedAt": "2026-12-19T18:30:25.542Z"
+      "updatedAt": "2026-12-24T03:28:02.307Z"
     },
     "lesson_9_ep2_sB": {
       "hash": "6d1a5671a06631cd",
-      "bytes": 51884,
+      "bytes": 47949,
       "voiceKey": "female_historian",
       "badge": "Berlin mother’s diary",
-      "updatedAt": "2026-12-19T18:30:26.815Z"
+      "updatedAt": "2026-12-24T03:27:51.718Z"
     },
     "lesson_10_sA": {
       "hash": "0e4165143f754a58",
-      "bytes": 79628,
+      "bytes": 70893,
       "voiceKey": "female_historian",
       "badge": "Lenin’s Bolshevik Decree on Peac…",
-      "updatedAt": "2026-12-19T18:30:27.536Z"
+      "updatedAt": "2026-12-24T03:27:52.207Z"
     },
     "lesson_10_sC": {
       "hash": "573a9746883d9b59",
-      "bytes": 111020,
+      "bytes": 115437,
       "voiceKey": "female_historian",
       "badge": "Text of the Zimmermann Telegram…",
-      "updatedAt": "2026-12-19T18:30:27.999Z"
+      "updatedAt": "2026-12-24T03:27:52.489Z"
     },
     "lesson_10_sE": {
       "hash": "5c6ed1cab54f718b",
-      "bytes": 69836,
+      "bytes": 71277,
       "voiceKey": "female_historian",
       "badge": "American Doughboy Letter After A…",
-      "updatedAt": "2026-12-19T18:30:28.336Z"
+      "updatedAt": "2026-12-24T03:27:52.708Z"
     },
     "lesson_1_sB": {
       "hash": "375db618411059a1",
-      "bytes": 81452,
+      "bytes": 77709,
       "voiceKey": "male_historian",
       "badge": "Sir Eyre Crowe’s Foreign Office…",
-      "updatedAt": "2026-12-19T18:31:33.979Z"
+      "updatedAt": "2026-12-24T03:29:10.184Z"
     },
     "lesson_1_sD": {
       "hash": "fae47a32313745cc",
-      "bytes": 74060,
+      "bytes": 71469,
       "voiceKey": "male_historian",
       "badge": "Kaiser Wilhelm II Complains of E…",
-      "updatedAt": "2026-12-19T18:31:34.286Z"
+      "updatedAt": "2026-12-24T03:29:10.406Z"
     },
     "lesson_1_sE": {
       "hash": "5b5000f01bb7bd36",
-      "bytes": 76268,
+      "bytes": 70989,
       "voiceKey": "male_historian",
       "badge": "British Foreign Secretary Sir Ed…",
-      "updatedAt": "2026-12-19T18:31:34.583Z"
+      "updatedAt": "2026-12-24T03:29:10.642Z"
     },
     "lesson_1_ep2_sA": {
       "hash": "343765085f28b6c4",
-      "bytes": 41516,
+      "bytes": 46221,
       "voiceKey": "male_historian",
       "badge": "German diplomat speech",
-      "updatedAt": "2026-12-19T18:31:34.822Z"
+      "updatedAt": "2026-12-24T03:29:10.835Z"
     },
     "lesson_2_sB": {
       "hash": "8dd2d9cb7193daa1",
-      "bytes": 44492,
+      "bytes": 47277,
       "voiceKey": "male_historian",
       "badge": "Bismarck Presiding Over the Berl…",
-      "updatedAt": "2026-12-19T18:31:35.080Z"
+      "updatedAt": "2026-12-24T03:29:11.036Z"
     },
     "lesson_2_sD": {
       "hash": "81f22ae82996db69",
-      "bytes": 78188,
+      "bytes": 72429,
       "voiceKey": "male_historian",
       "badge": "British Admiralty Argument for E…",
-      "updatedAt": "2026-12-19T18:31:35.379Z"
+      "updatedAt": "2026-12-24T03:29:11.255Z"
     },
     "lesson_2_ep2_sA": {
       "hash": "d325a84d11db8e29",
-      "bytes": 47756,
+      "bytes": 49485,
       "voiceKey": "male_historian",
       "badge": "German Navy League pamphlet",
-      "updatedAt": "2026-12-19T18:31:35.624Z"
+      "updatedAt": "2026-12-24T03:29:11.434Z"
     },
     "lesson_3_sB": {
       "hash": "768bbd185c568575",
-      "bytes": 96140,
+      "bytes": 92397,
       "voiceKey": "male_historian",
       "badge": "David Lloyd George’s Mansion Hou…",
-      "updatedAt": "2026-12-19T18:31:35.965Z"
+      "updatedAt": "2026-12-24T03:29:11.664Z"
     },
     "lesson_3_sD": {
       "hash": "e1301b762aade1e1",
-      "bytes": 60332,
+      "bytes": 56013,
       "voiceKey": "male_historian",
       "badge": "Leonard Raven-Hill",
-      "updatedAt": "2026-12-19T18:32:04.926Z"
+      "updatedAt": "2026-12-24T03:29:08.465Z"
     },
     "lesson_3_ep2_sA": {
       "hash": "8136a6d459efd390",
-      "bytes": 43148,
+      "bytes": 39693,
       "voiceKey": "male_historian",
       "badge": "Living Archive · Primary Record",
-      "updatedAt": "2026-12-19T18:32:05.207Z"
+      "updatedAt": "2026-12-24T03:29:08.630Z"
     },
     "lesson_4_sB": {
       "hash": "9e2f4bec8758ccec",
-      "bytes": 77708,
+      "bytes": 78765,
       "voiceKey": "male_historian",
       "badge": "Serbia’s Official Reply to the A…",
-      "updatedAt": "2026-12-19T18:32:05.499Z"
+      "updatedAt": "2026-12-24T03:29:08.844Z"
     },
     "lesson_4_sD": {
       "hash": "7b4425d74fcf8fa3",
-      "bytes": 52748,
+      "bytes": 51789,
       "voiceKey": "male_historian",
       "badge": "German Chancellor Bethmann-Hollw…",
-      "updatedAt": "2026-12-19T18:32:05.755Z"
+      "updatedAt": "2026-12-24T03:29:09.022Z"
     },
     "lesson_4_ep2_sA": {
       "hash": "55b498ca80c44c43",
-      "bytes": 46796,
+      "bytes": 44301,
       "voiceKey": "male_historian",
       "badge": "Vienna official declaration",
-      "updatedAt": "2026-12-19T18:32:06.001Z"
+      "updatedAt": "2026-12-24T03:29:09.188Z"
     },
     "lesson_5_sB": {
       "hash": "97f51c9e9171df8b",
-      "bytes": 33260,
+      "bytes": 33261,
       "voiceKey": "male_historian",
       "badge": "British Volunteers Enlisting at…",
-      "updatedAt": "2026-12-19T18:32:06.221Z"
+      "updatedAt": "2026-12-24T03:29:09.366Z"
     },
     "lesson_5_sD": {
       "hash": "ba50977eb436dea5",
-      "bytes": 48044,
+      "bytes": 48429,
       "voiceKey": "male_historian",
       "badge": "Helmuth von Moltke’s Message to…",
-      "updatedAt": "2026-12-19T18:32:06.473Z"
+      "updatedAt": "2026-12-24T03:29:09.560Z"
     },
     "lesson_5_ep2_sA": {
       "hash": "f38b0ecb4f796843",
-      "bytes": 41612,
+      "bytes": 39789,
       "voiceKey": "male_historian",
       "badge": "Belgian eyewitness account",
-      "updatedAt": "2026-12-19T18:32:06.705Z"
+      "updatedAt": "2026-12-24T03:29:09.754Z"
     },
     "lesson_6_ep2_sA": {
       "hash": "99da4318b6f74e91",
-      "bytes": 54284,
+      "bytes": 61677,
       "voiceKey": "male_historian",
       "badge": "British private’s diary",
-      "updatedAt": "2026-12-19T18:32:07.639Z"
+      "updatedAt": "2026-12-24T03:29:06.242Z"
     },
     "lesson_7_ep2_sA": {
       "hash": "f12c2dac4036c331",
-      "bytes": 50924,
+      "bytes": 47853,
       "voiceKey": "male_historian",
       "badge": "Official British GHQ report",
-      "updatedAt": "2026-12-19T18:32:08.598Z"
+      "updatedAt": "2026-12-24T03:29:06.990Z"
     },
     "lesson_11_ep2_sA": {
       "hash": "c0646386ca707493",
-      "bytes": 52556,
+      "bytes": 52461,
       "voiceKey": "male_historian",
       "badge": "German infantry diary",
-      "updatedAt": "2026-12-19T18:32:11.331Z"
+      "updatedAt": "2026-12-24T03:29:02.539Z"
     },
     "lesson_12_ep2_sA": {
       "hash": "36ce202d67c46c1f",
-      "bytes": 44204,
+      "bytes": 45933,
       "voiceKey": "male_historian",
       "badge": "Kiel sailors’ leaflet",
-      "updatedAt": "2026-12-19T18:32:12.119Z"
+      "updatedAt": "2026-12-24T03:29:03.101Z"
     },
     "lesson_8_ep2_sA": {
       "hash": "44e502024aada715",
-      "bytes": 52748,
+      "bytes": 50541,
       "voiceKey": "male_historian",
       "badge": "German Admiralty communiqué",
-      "updatedAt": "2026-12-19T18:32:12.841Z"
+      "updatedAt": "2026-12-24T03:29:04.426Z"
     },
     "lesson_9_ep2_sA": {
       "hash": "dd1f904be6d2b874",
-      "bytes": 48332,
+      "bytes": 49869,
       "voiceKey": "male_historian",
       "badge": "Imperial Press Office article",
-      "updatedAt": "2026-12-19T18:32:13.634Z"
+      "updatedAt": "2026-12-24T03:29:04.875Z"
     },
     "lesson_10_sB": {
       "hash": "26da6d63f505fdb6",
-      "bytes": 62252,
+      "bytes": 57261,
       "voiceKey": "male_historian",
       "badge": "British War Cabinet Memo on US F…",
-      "updatedAt": "2026-12-19T18:32:14.008Z"
+      "updatedAt": "2026-12-24T03:29:05.088Z"
     },
     "lesson_10_sD": {
       "hash": "140d3ab863450a23",
-      "bytes": 55724,
+      "bytes": 51789,
       "voiceKey": "male_historian",
       "badge": "President Woodrow Wilson Asking…",
-      "updatedAt": "2026-12-19T18:32:14.286Z"
+      "updatedAt": "2026-12-24T03:29:05.283Z"
     },
     "lesson_10_ep2_sA": {
       "hash": "4648daf4ba783794",
-      "bytes": 49196,
+      "bytes": 44589,
       "voiceKey": "male_historian",
       "badge": "President Woodrow Wilson",
-      "updatedAt": "2026-12-19T18:32:14.563Z"
+      "updatedAt": "2026-12-24T03:29:05.486Z"
     },
     "lesson_6_sA": {
       "hash": "d14f2be87d9989d5",
-      "bytes": 48332,
+      "bytes": 55821,
       "voiceKey": "female_historian",
       "badge": "Private’s Letter on Rats and Tre…",
-      "updatedAt": "2026-12-19T18:30:16.237Z"
+      "updatedAt": "2026-12-24T03:27:48.426Z"
     },
     "lesson_6_sB": {
-      "hash": "e0b5fa7843dc91ef",
-      "bytes": 53228,
-      "voiceKey": "female_historian",
+      "hash": "62708cb080b55fac",
+      "bytes": 50733,
+      "voiceKey": "male_historian",
       "badge": "British War Office Order on Barb…",
-      "updatedAt": "2026-12-19T18:30:16.881Z"
+      "updatedAt": "2026-12-24T03:29:05.878Z"
     },
     "lesson_6_sC": {
       "hash": "f7ade3190a1c6f91",
-      "bytes": 59468,
+      "bytes": 56973,
       "voiceKey": "female_historian",
       "badge": "Nurse’s Account of Mustard Gas V…",
-      "updatedAt": "2026-12-19T18:30:16.550Z"
+      "updatedAt": "2026-12-24T03:27:48.623Z"
     },
     "lesson_6_sD": {
-      "hash": "f2aa866281faf7fd",
-      "bytes": 52748,
-      "voiceKey": "female_historian",
+      "hash": "6f2f074d2830e8ee",
+      "bytes": 49773,
+      "voiceKey": "male_historian",
       "badge": "German Soldier’s Warning on Pois…",
-      "updatedAt": "2026-12-19T18:30:17.203Z"
+      "updatedAt": "2026-12-24T03:29:06.056Z"
     },
     "lesson_6_sE": {
-      "hash": "2ae928b61c5ceb37",
-      "bytes": 52364,
-      "voiceKey": "male_historian",
+      "hash": "b208cc7c75d5daf2",
+      "bytes": 53997,
+      "voiceKey": "female_historian",
       "badge": "Tank Commander’s Report From the…",
-      "updatedAt": "2026-12-19T18:32:07.375Z"
+      "updatedAt": "2026-12-24T03:27:48.836Z"
     },
     "lesson_7_sA": {
       "hash": "3382c5026e3b4fd0",
-      "bytes": 57740,
+      "bytes": 59853,
       "voiceKey": "female_historian",
       "badge": "French Soldier’s Account of the…",
-      "updatedAt": "2026-12-19T18:30:18.228Z"
+      "updatedAt": "2026-12-24T03:27:49.581Z"
     },
     "lesson_7_sB": {
-      "hash": "86b0a78b8223e68c",
-      "bytes": 47084,
-      "voiceKey": "female_historian",
+      "hash": "c78505c13579fe88",
+      "bytes": 56301,
+      "voiceKey": "male_historian",
       "badge": "Private’s Diary From the First D…",
-      "updatedAt": "2026-12-19T18:30:12.944Z"
+      "updatedAt": "2026-12-24T03:29:06.426Z"
     },
     "lesson_7_sC": {
       "hash": "893f83368f56ba8e",
-      "bytes": 45548,
+      "bytes": 47277,
       "voiceKey": "male_historian",
       "badge": "Field Marshal Haig’s Diary Defen…",
-      "updatedAt": "2026-12-19T18:32:08.125Z"
+      "updatedAt": "2026-12-24T03:29:06.610Z"
     },
     "lesson_7_sD": {
       "hash": "d1255a5a1ced2ac8",
-      "bytes": 40460,
+      "bytes": 43053,
       "voiceKey": "male_historian",
       "badge": "British Artillerymen Hauling a G…",
-      "updatedAt": "2026-12-19T18:32:07.877Z"
+      "updatedAt": "2026-12-24T03:29:06.795Z"
     },
     "lesson_7_sE": {
-      "hash": "5947db7b58bee0a8",
-      "bytes": 32972,
-      "voiceKey": "male_historian",
+      "hash": "3c17758cf7f1990d",
+      "bytes": 34029,
+      "voiceKey": "female_historian",
       "badge": "Thiepval Memorial to the Missing…",
-      "updatedAt": "2026-12-19T18:32:08.354Z"
+      "updatedAt": "2026-12-24T03:27:49.859Z"
     },
     "lesson_8_sA": {
       "hash": "cbf6f45936cee7e8",
-      "bytes": 62348,
+      "bytes": 54285,
       "voiceKey": "female_historian",
       "badge": "Royal Navy Seaman’s Account of J…",
-      "updatedAt": "2026-12-19T18:30:14.013Z"
+      "updatedAt": "2026-12-24T03:27:53.697Z"
     },
     "lesson_8_sB": {
       "hash": "864b585772f6c3ee",
-      "bytes": 44396,
+      "bytes": 47085,
       "voiceKey": "male_historian",
       "badge": "British Newspaper Headline vs Re…",
-      "updatedAt": "2026-12-19T18:32:08.842Z"
+      "updatedAt": "2026-12-24T03:29:07.185Z"
     },
     "lesson_8_sC": {
       "hash": "4a2f1e6e7203ea7e",
-      "bytes": 53036,
+      "bytes": 53229,
       "voiceKey": "female_historian",
       "badge": "Lusitania Survivor’s Testimony (…",
-      "updatedAt": "2026-12-19T18:30:14.340Z"
+      "updatedAt": "2026-12-24T03:27:53.881Z"
     },
     "lesson_8_sD": {
-      "hash": "f40705978f30e7b3",
-      "bytes": 51116,
-      "voiceKey": "female_historian",
+      "hash": "96786ea97d4b7d99",
+      "bytes": 45933,
+      "voiceKey": "male_historian",
       "badge": "German Admiral’s Argument for U-…",
-      "updatedAt": "2026-12-19T18:30:14.659Z"
+      "updatedAt": "2026-12-24T03:29:04.198Z"
     },
     "lesson_8_sE": {
-      "hash": "4edd65bb46b35e8a",
-      "bytes": 80012,
-      "voiceKey": "male_historian",
+      "hash": "a087ab0eacec03d3",
+      "bytes": 79245,
+      "voiceKey": "female_historian",
       "badge": "Merchant Ship Losses Table (1917)",
-      "updatedAt": "2026-12-19T18:32:09.131Z"
+      "updatedAt": "2026-12-24T03:27:54.103Z"
     },
     "lesson_9_sA": {
       "hash": "d72e4d397ddbe858",
-      "bytes": 70412,
+      "bytes": 62157,
       "voiceKey": "female_historian",
       "badge": "German Weekly Urban Food Rations…",
-      "updatedAt": "2026-12-19T18:30:26.514Z"
+      "updatedAt": "2026-12-24T03:27:54.838Z"
     },
     "lesson_9_sB": {
       "hash": "9408e4182177fb50",
-      "bytes": 59948,
+      "bytes": 57069,
       "voiceKey": "female_historian",
       "badge": "Berlin Mother’s Diary During the…",
-      "updatedAt": "2026-12-19T18:30:25.884Z"
+      "updatedAt": "2026-12-24T03:27:51.077Z"
     },
     "lesson_9_sC": {
-      "hash": "774966f4741d2a41",
-      "bytes": 57356,
-      "voiceKey": "male_historian",
+      "hash": "7a7a64fba5f41c03",
+      "bytes": 56013,
+      "voiceKey": "female_historian",
       "badge": "German Medical Officer’s Report…",
-      "updatedAt": "2026-12-19T18:32:13.117Z"
+      "updatedAt": "2026-12-24T03:27:51.276Z"
     },
     "lesson_9_sD": {
-      "hash": "afcbca44dbebba6e",
-      "bytes": 59948,
-      "voiceKey": "female_historian",
+      "hash": "8ea7c1ce4d49835d",
+      "bytes": 60429,
+      "voiceKey": "male_historian",
       "badge": "Berlin Munitions Striker’s Leafl…",
-      "updatedAt": "2026-12-19T18:30:26.200Z"
+      "updatedAt": "2026-12-24T03:29:04.666Z"
     },
     "lesson_9_sE": {
-      "hash": "f27ce4762e663528",
-      "bytes": 50444,
-      "voiceKey": "male_historian",
+      "hash": "31bf6abbd627b28e",
+      "bytes": 50733,
+      "voiceKey": "female_historian",
       "badge": "Soldiers’ Letter Contrasting Cen…",
-      "updatedAt": "2026-12-19T18:32:13.385Z"
+      "updatedAt": "2026-12-24T03:27:51.504Z"
     },
     "lesson_11_sA": {
-      "hash": "f999151eeb46061e",
-      "bytes": 57836,
-      "voiceKey": "male_historian",
+      "hash": "75de7e3a30ff14ce",
+      "bytes": 61197,
+      "voiceKey": "female_historian",
       "badge": "German Infantryman Looting a Cap…",
-      "updatedAt": "2026-12-19T18:32:14.837Z"
+      "updatedAt": "2026-12-24T03:27:43.901Z"
     },
     "lesson_11_sB": {
-      "hash": "391552f6bb763508",
-      "bytes": 54284,
-      "voiceKey": "female_historian",
+      "hash": "d23d723462c5f7fb",
+      "bytes": 43629,
+      "voiceKey": "male_historian",
       "badge": "Ludendorff on the “Black Day” at…",
-      "updatedAt": "2026-12-19T18:30:21.555Z"
+      "updatedAt": "2026-12-24T03:29:05.660Z"
     },
     "lesson_11_sC": {
-      "hash": "157c542638d677f4",
-      "bytes": 45836,
-      "voiceKey": "male_historian",
+      "hash": "bbf0cfff918e489b",
+      "bytes": 47757,
+      "voiceKey": "female_historian",
       "badge": "Marshal Ferdinand Foch’s Combine…",
-      "updatedAt": "2026-12-19T18:32:11.067Z"
+      "updatedAt": "2026-12-24T03:27:44.105Z"
     },
     "lesson_11_sD": {
-      "hash": "7ab04824413f6f75",
-      "bytes": 44684,
-      "voiceKey": "female_historian",
+      "hash": "92b1675c38d02fce",
+      "bytes": 43437,
+      "voiceKey": "male_historian",
       "badge": "British Tank Crew Log at Amiens…",
-      "updatedAt": "2026-12-19T18:30:22.145Z"
+      "updatedAt": "2026-12-24T03:29:02.338Z"
     },
     "lesson_11_sE": {
       "hash": "b647996b2a93c601",
-      "bytes": 46028,
+      "bytes": 48141,
       "voiceKey": "female_historian",
       "badge": "Chinese Labour Corps Worker Near…",
-      "updatedAt": "2026-12-19T18:30:21.857Z"
+      "updatedAt": "2026-12-24T03:27:44.316Z"
     },
     "lesson_12_sA": {
-      "hash": "13ea5dae43dbb975",
-      "bytes": 58604,
-      "voiceKey": "male_historian",
+      "hash": "638e4e661f8148dc",
+      "bytes": 53613,
+      "voiceKey": "female_historian",
       "badge": "German Sailor’s Account of the K…",
-      "updatedAt": "2026-12-19T18:32:11.606Z"
+      "updatedAt": "2026-12-24T03:27:44.961Z"
     },
     "lesson_12_sB": {
-      "hash": "9424b2fe2fe987bd",
-      "bytes": 42956,
-      "voiceKey": "female_historian",
+      "hash": "31d2dac2c41a10d0",
+      "bytes": 38829,
+      "voiceKey": "male_historian",
       "badge": "Official Abdication Notice in Be…",
-      "updatedAt": "2026-12-19T18:30:23.081Z"
+      "updatedAt": "2026-12-24T03:29:02.725Z"
     },
     "lesson_12_sC": {
-      "hash": "257d1fbcb66481f9",
-      "bytes": 69644,
-      "voiceKey": "male_historian",
+      "hash": "4d4364a8e8df58a6",
+      "bytes": 77997,
+      "voiceKey": "female_historian",
       "badge": "Main Military Terms of the Compi…",
-      "updatedAt": "2026-12-19T18:32:11.881Z"
+      "updatedAt": "2026-12-24T03:27:55.197Z"
     },
     "lesson_12_sD": {
-      "hash": "19f6b8cab7b8814b",
-      "bytes": 57932,
-      "voiceKey": "female_historian",
+      "hash": "9e59d2a5a3889748",
+      "bytes": 55149,
+      "voiceKey": "male_historian",
       "badge": "Allied Soldier Remembering 11 a.…",
-      "updatedAt": "2026-12-19T18:30:19.023Z"
+      "updatedAt": "2026-12-24T03:29:02.915Z"
     },
     "lesson_12_sE": {
       "hash": "bc41151c8f3a267a",
-      "bytes": 57644,
+      "bytes": 55725,
       "voiceKey": "female_historian",
       "badge": "German Civilian’s Reaction to Ex…",
-      "updatedAt": "2026-12-19T18:30:19.336Z"
+      "updatedAt": "2026-12-24T03:27:55.415Z"
     }
   }
 }

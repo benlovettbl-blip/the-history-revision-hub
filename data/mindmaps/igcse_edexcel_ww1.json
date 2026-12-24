@@ -237,6 +237,28 @@
                     "gloss": "On 1 July 1916, British commander Sir Douglas Haig opened the Battle of the Somme to relieve pressure on Verdun. (Battle of Jutland, U-boat campaign, and convoy system)"
                   }
                 ]
+              },
+              {
+                "id": "kt4_t1_p3",
+                "tier": 3,
+                "label": "Gallipoli",
+                "dateChip": "1915–1916",
+                "lessonIndex": 7,
+                "stageIndex": 3,
+                "searchTerm": "Gallipoli",
+                "gloss": "1915–16 Dardanelles campaign: Anzac Cove, Mustafa Kemal, Suvla Bay, and January 1916 evacuation.",
+                "children": [
+                  {
+                    "id": "kt4_t1_p3_ev",
+                    "tier": 4,
+                    "label": "Dardanelles, Anzac Cove & Suvla Bay",
+                    "dateChip": "Apr 1915–Jan 1916",
+                    "lessonIndex": 7,
+                    "stageIndex": 3,
+                    "searchTerm": "Mustafa Kemal",
+                    "gloss": "Churchill aimed to force the Dardanelles to supply Russia; Ottoman cliff defences and Mustafa Kemal forced evacuation by January 1916."
+                  }
+                ]
               }
             ]
           }

@@ -62,7 +62,7 @@ const META = {
   },
   igcse_edexcel_usa: {
     prefix: 'ed4us',
-    optionCode: '4HI1/02 • Option A4',
+    optionCode: '4HI1/02 • Option A3',
     title: 'The USA, 1918–41',
     shortTitle: 'The USA, 1918–41',
     period: '1918–1941',

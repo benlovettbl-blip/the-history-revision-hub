@@ -1,7 +1,7 @@
 /**
  * scripts/assemble_igcse_edexcel_usa.cjs
  * Deterministic assembler creating scripts/igcse_edexcel_usa_data_kt123.cjs & kt45.cjs
- * from verified commercial-cleared cie_usa lessons mapped to Pearson Edexcel 4HI1/02 Opt A4 (1918–41).
+ * from verified commercial-cleared cie_usa lessons mapped to Pearson Edexcel 4HI1/02 Opt A3 (1918–41).
  */
 const fs = require('fs');
 const path = require('path');
@@ -497,7 +497,7 @@ if (!allLessons[11].quiz_specs.some((q) => /Townsend/i.test(q[0] + ' ' + q[1])))
 const kt123 = allLessons.slice(0, 6);
 const kt45 = allLessons.slice(6, 12);
 
-const header = (label, arrName, sliceExpr) => `/** Auto-assembled ${label} (4HI1/02 Opt A4) data module for igcse_edexcel_usa */\nconst ${arrName} = ${JSON.stringify(label.includes('KT1') ? kt123 : kt45, null, 2)};\nconst { EXAM_BANK_4HI1_USA } = require('./igcse_edexcel_usa_exam_bank.cjs');\n${arrName}.forEach((lesson, idx) => {\n  if (EXAM_BANK_4HI1_USA[${sliceExpr}]) lesson.exam_practice = EXAM_BANK_4HI1_USA[${sliceExpr}];\n});\nmodule.exports = { ${arrName} };\n`;
+const header = (label, arrName, sliceExpr) => `/** Auto-assembled ${label} (4HI1/02 Opt A3) data module for igcse_edexcel_usa */\nconst ${arrName} = ${JSON.stringify(label.includes('KT1') ? kt123 : kt45, null, 2)};\nconst { EXAM_BANK_4HI1_USA } = require('./igcse_edexcel_usa_exam_bank.cjs');\n${arrName}.forEach((lesson, idx) => {\n  if (EXAM_BANK_4HI1_USA[${sliceExpr}]) lesson.exam_practice = EXAM_BANK_4HI1_USA[${sliceExpr}];\n});\nmodule.exports = { ${arrName} };\n`;
 
 fs.writeFileSync(path.join(ROOT, 'scripts/igcse_edexcel_usa_data_kt123.cjs'), header('KT1–KT2', 'KT123_LESSONS', 'idx'), 'utf8');
 fs.writeFileSync(path.join(ROOT, 'scripts/igcse_edexcel_usa_data_kt45.cjs'), header('KT3–KT5', 'KT45_LESSONS', 'idx + 6'), 'utf8');

@@ -440,7 +440,7 @@ export const unitSynopses = {
     ],
   },
   igcse_edexcel_usa: {
-    period: '1918 – 1941 (Pearson Edexcel International GCSE 4HI1/02 Option A4)',
+    period: '1918 – 1941 (Pearson Edexcel International GCSE 4HI1/02 Option A3)',
     synopsis:
       'Investigate America’s turbulent interwar decades from the Roaring Twenties boom, flappers, and cinema through farmers, Black Americans, Prohibition, the KKK, and immigration quotas, into the 1929 Wall Street Crash, Dust Bowl, Hoovervilles, Roosevelt’s First and Second New Deals, and fierce critics including the Supreme Court, Huey Long, Father Coughlin, and Francis Townsend.',
     tags: [

@@ -781,8 +781,8 @@
           }
         ],
         "watch_out": "Do not confuse George Kennan with George Marshall—Kennan wrote the 1946 Long Telegram shaping containment ideas, while Marshall designed the 1947 economic aid plan.",
-        "prose_hash": "d896d10d74",
-        "prose_fp": "fe3d663c",
+        "prose_hash": "ae38b114c2",
+        "prose_fp": "83dea8c2",
         "question_hash": "c6c0d03b43"
       },
       {
@@ -1159,8 +1159,8 @@
           }
         ],
         "watch_out": "Check the order—FRG is democratic West Germany formed in May 1949, while GDR is communist East Germany formed in October.",
-        "prose_hash": "048a2f1f2d",
-        "prose_fp": "ab203cf4",
+        "prose_hash": "8ed7028d52",
+        "prose_fp": "56c91737",
         "question_hash": "238e2cd0ac"
       },
       {
@@ -1312,20 +1312,16 @@
         "stage": 3,
         "passage": [
           {
-            "hint": "Thirty-minute warning",
-            "bullet": "In August 1957 Russia tested the first ICBM crossing the globe in thirty minutes → slashed warning times"
+            "hint": "Peaceful coexistence",
+            "bullet": "Khrushchev argued rival systems could compete economically without suicidal nuclear war"
           },
           {
-            "hint": "Minuteman and Polaris",
-            "bullet": "Washington fielded Minuteman land rockets alongside Polaris missiles fired from submerged nuclear submarines in 1960 → hid retaliatory weapons underwater"
+            "hint": "1955 thaw summits",
+            "bullet": "Austrian State Treaty and Geneva Summit brought first Big Four talks since Potsdam"
           },
           {
-            "hint": "Second-strike safety",
-            "bullet": "Hidden submarines guaranteed retaliation even after a surprise first attack → ended any hope of winning a nuclear war safely"
-          },
-          {
-            "hint": "MAD deterrence balance",
-            "bullet": "Mutually Assured Destruction meant neither superpower could strike first without guaranteeing total ruin on both sides → froze direct superpower combat"
+            "hint": "New Look deterrence",
+            "bullet": "Eisenhower and Dulles backed Massive Retaliation using nuclear threats over huge armies"
           }
         ],
         "context": [
@@ -1353,8 +1349,8 @@
           }
         ],
         "watch_out": "Do not describe MAD as a signed treaty—it was a strategic stalemate created when both sides possessed survivable second-strike weapons.",
-        "prose_hash": "995d5ff8eb",
-        "prose_fp": "9fe75f5a",
+        "prose_hash": "b15475a890",
+        "prose_fp": "341b9f68",
         "question_hash": "e98180ecf5"
       },
       {
@@ -1402,8 +1398,8 @@
           }
         ],
         "watch_out": "Pupils often think Americans feared Sputnik carried weapons—Sputnik only sent radio beeps, yet its launcher proved Soviet rockets could reach American cities.",
-        "prose_hash": "3a838650f9",
-        "prose_fp": "776a6384",
+        "prose_hash": "22c58a37fb",
+        "prose_fp": "6fb3614a",
         "question_hash": "fe9862b47c"
       },
       {
@@ -1847,8 +1843,8 @@
           }
         ],
         "watch_out": "Do not think Kennedy caved in at Vienna—although privately shaken, he publicly boosted troop strength and committed firmly to defending West Berlin.",
-        "prose_hash": "95d0edec07",
-        "prose_fp": "260f64aa",
+        "prose_hash": "1dc87ae6c0",
+        "prose_fp": "59202e46",
         "question_hash": "af6b9123b1"
       },
       {
@@ -2486,8 +2482,8 @@
           }
         ],
         "watch_out": "Do not confuse the 1963 Test Ban Treaty with full nuclear disarmament—neither side destroyed a single bomb and underground testing carried straight on.",
-        "prose_hash": "89587cea91",
-        "prose_fp": "112398cf",
+        "prose_hash": "d874fcec77",
+        "prose_fp": "76f067ed",
         "question_hash": "07b9023d45"
       },
       {
@@ -2531,8 +2527,8 @@
           }
         ],
         "watch_out": "Remember the Non-Proliferation Treaty aimed to stop weapons spreading to new countries rather than forcing the USA and USSR to disarm immediately.",
-        "prose_hash": "f1d3822d3f",
-        "prose_fp": "3293f47b",
+        "prose_hash": "47ca9de053",
+        "prose_fp": "f8076877",
         "question_hash": "003680408a"
       },
       {

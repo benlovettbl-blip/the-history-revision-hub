@@ -476,7 +476,7 @@ export default {
           "heading": "Nov 1918: The Kiel Mutiny & German Revolution",
           "question": "How did the Kiel Mutiny trigger the abdication of Kaiser Wilhelm II?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p><span class=\"para-ref\">[2.1]</span> Late in October 1918, naval commanders ordered a desperate final battle against the Royal Navy. Sailors refused to sail into pointless death. The <strong>Kiel Mutiny</strong> sparked strikes and armed workers’ and soldiers’ councils across ports and industrial cities from Hamburg to Munich. Ordinary citizens demanded peace, food, and the end of imperial rule.</p>\n<p><span class=\"para-ref\">[2.2]</span> Facing nationwide revolt and pressure from his own generals, <strong>Kaiser Wilhelm II</strong> accepted forced <strong>abdication</strong> on 9 November 1918 and fled to the Netherlands. That same afternoon, Social Democrats proclaimed a German republic from the Reichstag balcony in Berlin.</p>",
+          "text": "<p>[2.1] Late in October 1918, naval commanders ordered a desperate final battle against the Royal Navy. Sailors refused to sail into pointless death. The <strong>Kiel Mutiny</strong> sparked strikes and armed workers’ and soldiers’ councils across ports and industrial cities from Hamburg to Munich, demanding peace and food.</p><p>[2.2] Facing nationwide revolt and pressure from his own generals, the <strong>abdication</strong> of Kaiser Wilhelm II on 9 November 1918 sent him into exile in the Netherlands. That same afternoon, Social Democrat leader <strong>Philipp Scheidemann</strong> proclaimed a German republic from the Reichstag balcony before cheering Berlin crowds.</p>",
           "image": "/images/aqa_germany/l02_b2_kiel_mutiny_1918.jpg",
           "image_alt": "Mutinous German sailors holding signs supporting a socialist republic at Kiel in November 1918",
           "caption": "German sailors during the Kiel Mutiny of November 1918 displaying a banner supporting the socialist republic (Public Domain).",
@@ -486,7 +486,7 @@ export default {
           "desc": "Sailors’ revolt spread across Germany, forcing Kaiser Wilhelm II to abdicate on 9 November 1918.",
           "connective": "The new government faced an immediate, painful duty.",
           "prose_hash": "2c628011f3",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Late in October 1918, naval commanders ordered a desperate final battle against the Royal Navy. Sailors refused to sail into pointless death. The <strong>Kiel Mutiny</strong> sparked strikes and armed workers’ and soldiers’ councils across ports and industrial cities from Hamburg to Munich. Ordinary citizens demanded peace, food, and the end of imperial rule.</p>\n<p><span class=\"para-ref\">[2.2]</span> Facing nationwide revolt and pressure from his own generals, <strong>Kaiser Wilhelm II</strong> accepted forced <strong>abdication</strong> on 9 November 1918 and fled to the Netherlands. That same afternoon, Social Democrats proclaimed a German republic from the Reichstag balcony in Berlin.</p>"
+          "content": "<p>[2.1] Late in October 1918, naval commanders ordered a desperate final battle against the Royal Navy. Sailors refused to sail into pointless death. The <strong>Kiel Mutiny</strong> sparked strikes and armed workers’ and soldiers’ councils across ports and industrial cities from Hamburg to Munich, demanding peace and food.</p><p>[2.2] Facing nationwide revolt and pressure from his own generals, the <strong>abdication</strong> of Kaiser Wilhelm II on 9 November 1918 sent him into exile in the Netherlands. That same afternoon, Social Democrat leader <strong>Philipp Scheidemann</strong> proclaimed a German republic from the Reichstag balcony before cheering Berlin crowds.</p>"
         },
         {
           "id": "cie_germany_l1_b3",
@@ -599,7 +599,7 @@ export default {
           "para_ref": "[2.1–2.2]",
           "step": 2,
           "heading": "How did the Kiel Mutiny trigger the abdication of Kaiser Wilhelm II?",
-          "prose_hash": "2c628011f3"
+          "prose_hash": "802a54d069"
         },
         {
           "stage_num": 3,
@@ -661,7 +661,7 @@ export default {
             "desc": "Late in October 1918, naval commanders ordered a desperate final battle against the Royal Navy.",
             "connective": "The new government faced an immediate, painful duty.",
             "step": 2,
-            "prose_hash": "2c628011f3"
+            "prose_hash": "802a54d069"
           },
           {
             "stage": 3,
@@ -3137,7 +3137,7 @@ export default {
           "heading": "1924–1929: Golden Twenties Weimar Culture",
           "question": "What made Weimar culture and nightlife so pioneering during the Golden Twenties?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Free from the Kaiser’s strict censorship, <strong>Golden Twenties</strong> <strong>Weimar culture</strong> dazzled Europe. Architects in the <strong>Bauhaus</strong> movement, led by Walter Gropius, designed bold glass-and-steel buildings, furniture, and public housing. Artists such as Otto Dix and George Grosz painted raw, honest scenes criticising war and greed.</p>\n<p><span class=\"para-ref\">[3.2]</span> German <strong>cinema</strong> boomed with visionary silent films like Fritz Lang’s <em>Metropolis</em> and <em>The Cabinet of Dr Caligari</em>. Berlin’s glittering <strong>nightlife</strong> welcomed jazz bands, cabaret theatres, and newfound freedom for modern women. Yet many traditional Germans viewed this urban modernism as shocking moral decay.</p>",
+          "text": "<p>[3.1] Free from the Kaiser’s strict censorship, Golden Twenties <strong>Weimar culture</strong> dazzled Europe. Architects in the <strong>Bauhaus</strong> movement under Walter Gropius designed bold glass-and-steel buildings and public housing, while Otto Dix and George Grosz painted raw, honest scenes attacking war and greed.</p><p>[3.2] German cinema boomed with Fritz Lang’s <em>Metropolis</em>, <em>The Cabinet of Dr Caligari</em>, and international star <strong>Marlene Dietrich</strong>. Berlin’s sparkling nightlife welcomed jazz bands, cabaret theatres, and newfound freedom for modern women—though traditional rural Germans bitterly condemned this urban modernism as shocking moral decay.</p>",
           "image": "/images/aqa_germany/l04_b4_bauhaus_dessau_gropius.jpg",
           "image_alt": "Walter Gropius Bauhaus building in Dessau showing glass curtain walls and clean geometric lines",
           "caption": "Walter Gropius’s Bauhaus building in Dessau (1925–1926), flagship of modernist Weimar design (Public Domain).",
@@ -3147,7 +3147,7 @@ export default {
           "desc": "Free expression fuelled Bauhaus architecture, bold cinema like Metropolis, and lively Berlin nightlife.",
           "connective": "Beneath the neon lights, serious cracks remained.",
           "prose_hash": "d59c1fbe9b",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Free from the Kaiser’s strict censorship, <strong>Golden Twenties</strong> <strong>Weimar culture</strong> dazzled Europe. Architects in the <strong>Bauhaus</strong> movement, led by Walter Gropius, designed bold glass-and-steel buildings, furniture, and public housing. Artists such as Otto Dix and George Grosz painted raw, honest scenes criticising war and greed.</p>\n<p><span class=\"para-ref\">[3.2]</span> German <strong>cinema</strong> boomed with visionary silent films like Fritz Lang’s <em>Metropolis</em> and <em>The Cabinet of Dr Caligari</em>. Berlin’s glittering <strong>nightlife</strong> welcomed jazz bands, cabaret theatres, and newfound freedom for modern women. Yet many traditional Germans viewed this urban modernism as shocking moral decay.</p>"
+          "content": "<p>[3.1] Free from the Kaiser’s strict censorship, Golden Twenties <strong>Weimar culture</strong> dazzled Europe. Architects in the <strong>Bauhaus</strong> movement under Walter Gropius designed bold glass-and-steel buildings and public housing, while Otto Dix and George Grosz painted raw, honest scenes attacking war and greed.</p><p>[3.2] German cinema boomed with Fritz Lang’s <em>Metropolis</em>, <em>The Cabinet of Dr Caligari</em>, and international star <strong>Marlene Dietrich</strong>. Berlin’s sparkling nightlife welcomed jazz bands, cabaret theatres, and newfound freedom for modern women—though traditional rural Germans bitterly condemned this urban modernism as shocking moral decay.</p>"
         },
         {
           "id": "cie_germany_l3_b4",
@@ -3251,7 +3251,7 @@ export default {
           "para_ref": "[3.1–3.2]",
           "step": 3,
           "heading": "What made Weimar culture and nightlife so pioneering during the Golden Twenties?",
-          "prose_hash": "d141bc18e3"
+          "prose_hash": "dedd5e582e"
         },
         {
           "stage_num": 4,
@@ -3314,7 +3314,7 @@ export default {
             "desc": "Free from the Kaiser’s strict censorship, Golden Twenties Weimar culture dazzled Europe.",
             "connective": "Beneath the neon lights, serious cracks remained.",
             "step": 3,
-            "prose_hash": "d141bc18e3"
+            "prose_hash": "dedd5e582e"
           },
           {
             "stage": 4,
@@ -4448,7 +4448,7 @@ export default {
           "heading": "1921–1923: Formation of the SA (Brownshirts)",
           "question": "Why did Hitler create the SA and how did it boost early Nazi power?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p><span class=\"para-ref\">[2.1]</span> In 1921, Hitler organised the <strong>SA</strong> (Sturmabteilung, or Brownshirts), led by Ernst Röhm. Drawn heavily from unemployed ex-soldiers and Freikorps veterans, these uniformed stormtroopers guarded Nazi beer-hall rallies. Just as importantly, they violently disrupted communist and Social Democrat meetings.</p>\n<p><span class=\"para-ref\">[2.2]</span> Marching bands, swastika banners, and street discipline projected tough order amidst post-war chaos. Membership surged during the 1923 hyperinflation crisis, reaching around 55,000 in Bavaria. Encouraged by Mussolini’s 1922 march on Rome, Hitler plotted to seize power by force.</p>",
+          "text": "<p>[2.1] In 1921, Hitler organised the <strong>SA</strong> (Sturmabteilung, or Brownshirts), led first by <strong>Johann Ulrich Klintzsch</strong> and later by Hermann Göring during the 1923 Munich Putsch. These uniformed ex-soldiers guarded Nazi beer-hall rallies and violently disrupted communist meetings. Ernst Röhm helped recruit fighters before becoming SA chief in 1931.</p><p>[2.2] Marching bands, swastika banners, and street discipline projected tough order amid post-war chaos. NSDAP party membership surged during the 1923 hyperinflation crisis, reaching around 55,000 in Bavaria. Encouraged by Mussolini’s 1922 March on Rome, Hitler plotted to seize power by force.</p>",
           "image": "/images/weimar_nazi_germany/kt2/wng_l2_1_b2_nsdap_thierschstrasse_hq_munich.jpg",
           "image_alt": "Early NSDAP headquarters and Völkischer Beobachter office on Thierschstraße in Munich",
           "caption": "Early NSDAP headquarters and newspaper office on Thierschstraße, Munich, in the 1920s (Public Domain).",
@@ -4458,7 +4458,7 @@ export default {
           "desc": "Ex-soldiers in the SA protected Nazi rallies, attacked rivals, and swelled membership during 1923.",
           "connective": "In November 1923, Hitler gambled everything on a Munich coup.",
           "prose_hash": "1c417069ce",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> In 1921, Hitler organised the <strong>SA</strong> (Sturmabteilung, or Brownshirts), led by Ernst Röhm. Drawn heavily from unemployed ex-soldiers and Freikorps veterans, these uniformed stormtroopers guarded Nazi beer-hall rallies. Just as importantly, they violently disrupted communist and Social Democrat meetings.</p>\n<p><span class=\"para-ref\">[2.2]</span> Marching bands, swastika banners, and street discipline projected tough order amidst post-war chaos. Membership surged during the 1923 hyperinflation crisis, reaching around 55,000 in Bavaria. Encouraged by Mussolini’s 1922 march on Rome, Hitler plotted to seize power by force.</p>"
+          "content": "<p>[2.1] In 1921, Hitler organised the <strong>SA</strong> (Sturmabteilung, or Brownshirts), led first by <strong>Johann Ulrich Klintzsch</strong> and later by Hermann Göring during the 1923 Munich Putsch. These uniformed ex-soldiers guarded Nazi beer-hall rallies and violently disrupted communist meetings. Ernst Röhm helped recruit fighters before becoming SA chief in 1931.</p><p>[2.2] Marching bands, swastika banners, and street discipline projected tough order amid post-war chaos. NSDAP party membership surged during the 1923 hyperinflation crisis, reaching around 55,000 in Bavaria. Encouraged by Mussolini’s 1922 March on Rome, Hitler plotted to seize power by force.</p>"
         },
         {
           "id": "cie_germany_l4_b3",
@@ -4468,7 +4468,7 @@ export default {
           "heading": "8–9 Nov 1923: The November 1923 Munich Putsch",
           "question": "Why did the Munich Putsch fail so quickly in November 1923?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Believing Stresemann’s ending of passive resistance betrayed Germany, Hitler burst into a Munich beer hall on 8 November 1923. Backed by war hero General Ludendorff and the SA, he forced Bavarian leaders to support his <strong>Munich Putsch</strong> and announced a national revolution. His plan depended on local troops joining him.</p>\n<p><span class=\"para-ref\">[3.2]</span> Overnight, Bavarian officials withdrew support and alerted armed police. Next morning, 2,000 Nazis marched into central Munich, only to be met by gunfire near the Feldherrnhalle. Sixteen Nazis and four police died. Hitler fled with a dislocated shoulder and was arrested days later.</p>",
+          "text": "<p>[3.1] Believing Stresemann’s ending of passive resistance betrayed Germany, Hitler burst into a Munich beer hall on 8 November 1923. Backed by General Ludendorff and the SA, he forced Bavarian leaders <strong>Gustav von Kahr</strong> and <strong>Otto von Lossow</strong> to back his <strong>Munich Putsch</strong> and declared national revolution.</p><p>[3.2] Overnight, Kahr and Lossow withdrew support and alerted armed police. Next morning, 2,000 Nazis marched into central Munich, meeting gunfire near the Feldherrnhalle. Sixteen Nazis and four police died. Hitler fled with a dislocated shoulder and was arrested days later.</p>",
           "image": "/images/weimar_nazi_germany/kt2/wng_l2_2_b0_munich_putsch_barricade_1923.jpg",
           "image_alt": "Armed putschists manning a barbed-wire street barricade in Munich during the Beer Hall Putsch",
           "caption": "Armed putschists behind a barbed-wire street barricade in Munich, November 1923 (Public Domain).",
@@ -4478,7 +4478,7 @@ export default {
           "desc": "Police opened fire on 9 November 1923, crushing the putsch after Bavarian leaders betrayed Hitler.",
           "connective": "Yet Hitler turned his courtroom trial into a massive propaganda win.",
           "prose_hash": "19b38167da",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Believing Stresemann’s ending of passive resistance betrayed Germany, Hitler burst into a Munich beer hall on 8 November 1923. Backed by war hero General Ludendorff and the SA, he forced Bavarian leaders to support his <strong>Munich Putsch</strong> and announced a national revolution. His plan depended on local troops joining him.</p>\n<p><span class=\"para-ref\">[3.2]</span> Overnight, Bavarian officials withdrew support and alerted armed police. Next morning, 2,000 Nazis marched into central Munich, only to be met by gunfire near the Feldherrnhalle. Sixteen Nazis and four police died. Hitler fled with a dislocated shoulder and was arrested days later.</p>"
+          "content": "<p>[3.1] Believing Stresemann’s ending of passive resistance betrayed Germany, Hitler burst into a Munich beer hall on 8 November 1923. Backed by General Ludendorff and the SA, he forced Bavarian leaders <strong>Gustav von Kahr</strong> and <strong>Otto von Lossow</strong> to back his <strong>Munich Putsch</strong> and declared national revolution.</p><p>[3.2] Overnight, Kahr and Lossow withdrew support and alerted armed police. Next morning, 2,000 Nazis marched into central Munich, meeting gunfire near the Feldherrnhalle. Sixteen Nazis and four police died. Hitler fled with a dislocated shoulder and was arrested days later.</p>"
         },
         {
           "id": "cie_germany_l4_b4",
@@ -4571,7 +4571,7 @@ export default {
           "para_ref": "[2.1–2.2]",
           "step": 2,
           "heading": "Why did Hitler create the SA and how did it boost early Nazi power?",
-          "prose_hash": "1c417069ce"
+          "prose_hash": "6f1a458387"
         },
         {
           "stage_num": 3,
@@ -4582,7 +4582,7 @@ export default {
           "para_ref": "[3.1–3.2]",
           "step": 3,
           "heading": "Why did the Munich Putsch fail so quickly in November 1923?",
-          "prose_hash": "19b38167da"
+          "prose_hash": "49c30509a1"
         },
         {
           "stage_num": 4,
@@ -4633,7 +4633,7 @@ export default {
             "desc": "In 1921, Hitler organised the SA (Sturmabteilung, or Brownshirts), led by Ernst Röhm.",
             "connective": "In November 1923, Hitler gambled everything on a Munich coup.",
             "step": 2,
-            "prose_hash": "1c417069ce"
+            "prose_hash": "6f1a458387"
           },
           {
             "stage": 3,
@@ -4645,7 +4645,7 @@ export default {
             "desc": "Believing Stresemann’s ending of passive resistance betrayed Germany, Hitler burst into a Munich beer hall on 8 November 1923.",
             "connective": "Yet Hitler turned his courtroom trial into a massive propaganda win.",
             "step": 3,
-            "prose_hash": "19b38167da"
+            "prose_hash": "49c30509a1"
           },
           {
             "stage": 4,
@@ -9734,7 +9734,7 @@ export default {
           "heading": "1933–1939: Goebbels, Rallies, Radio, Press & Book Burnings",
           "question": "How did Goebbels’s Ministry control everything Germans read, heard, and saw?",
           "para_ref": "[1.1–1.2]",
-          "text": "<p><span class=\"para-ref\">[1.1]</span> In March 1933, Hitler appointed <strong>Joseph Goebbels</strong> to lead the <strong>Ministry of Enlightenment and Propaganda</strong>. Strict censorship swept Germany’s <strong>press</strong>: opposition newspapers shut down, and editors received daily instructions on approved headlines. On 10 May 1933, Nazi students staged dramatic <strong>book burnings</strong>, destroying works by Jewish, socialist, and anti-war authors.</p>\n<p><span class=\"para-ref\">[1.2]</span> To win hearts positively, Goebbels staged vast Nuremberg <strong>rallies</strong> lit by Albert Speer’s towering searchlights. Millions of households bought cheap <strong>radio</strong> sets (Volksempfänger) built to block foreign stations, piping Hitler’s speeches into around 70 per cent of homes by 1939. Secret diarists like Victor Klemperer recorded how daily propaganda poisoned neighbourly life.</p>",
+          "text": "<p>[1.1] In March 1933, Hitler appointed Joseph Goebbels to lead the <strong>Ministry of Enlightenment and Propaganda</strong>. Strict censorship swept the press alongside Goebbels’s <strong>Reich Chamber of Culture</strong> controlling art, music, and books. On 10 May 1933, Nazi students staged dramatic book burnings destroying Jewish, socialist, and anti-war works.</p><p>[1.2] Positive propaganda thrived through Speer-lit Nuremberg rallies, filmmaker <strong>Leni Riefenstahl</strong>’s <em>Triumph of the Will</em>, and cheap state radios reaching 70 per cent of homes by 1939. Secret diarists like Victor Klemperer recorded how daily propaganda controlling what ordinary Germans read, heard, and saw steadily poisoned neighbourly life.</p>",
           "image": "/images/aqa_germany/cinema/l12_berlin_book_burning_1933.jpg",
           "image_alt": "Nazi students and crowds burning banned books on Berlin Opernplatz on 10 May 1933",
           "caption": "Nazi book burning on Berlin’s Opernplatz, 10 May 1933, destroying thousands of banned volumes (Public Domain).",
@@ -9744,7 +9744,7 @@ export default {
           "desc": "Goebbels controlled newspapers, banned books, staged huge rallies, and filled homes with cheap state radios.",
           "connective": "At the same time, propaganda fuelled escalating attacks on Jewish citizens.",
           "prose_hash": "370ab057b9",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> In March 1933, Hitler appointed <strong>Joseph Goebbels</strong> to lead the <strong>Ministry of Enlightenment and Propaganda</strong>. Strict censorship swept Germany’s <strong>press</strong>: opposition newspapers shut down, and editors received daily instructions on approved headlines. On 10 May 1933, Nazi students staged dramatic <strong>book burnings</strong>, destroying works by Jewish, socialist, and anti-war authors.</p>\n<p><span class=\"para-ref\">[1.2]</span> To win hearts positively, Goebbels staged vast Nuremberg <strong>rallies</strong> lit by Albert Speer’s towering searchlights. Millions of households bought cheap <strong>radio</strong> sets (Volksempfänger) built to block foreign stations, piping Hitler’s speeches into around 70 per cent of homes by 1939. Secret diarists like Victor Klemperer recorded how daily propaganda poisoned neighbourly life.</p>"
+          "content": "<p>[1.1] In March 1933, Hitler appointed Joseph Goebbels to lead the <strong>Ministry of Enlightenment and Propaganda</strong>. Strict censorship swept the press alongside Goebbels’s <strong>Reich Chamber of Culture</strong> controlling art, music, and books. On 10 May 1933, Nazi students staged dramatic book burnings destroying Jewish, socialist, and anti-war works.</p><p>[1.2] Positive propaganda thrived through Speer-lit Nuremberg rallies, filmmaker <strong>Leni Riefenstahl</strong>’s <em>Triumph of the Will</em>, and cheap state radios reaching 70 per cent of homes by 1939. Secret diarists like Victor Klemperer recorded how daily propaganda controlling what ordinary Germans read, heard, and saw steadily poisoned neighbourly life.</p>"
         },
         {
           "id": "cie_germany_l8_b2",
@@ -9754,7 +9754,7 @@ export default {
           "heading": "1933–1935: The 1933 Boycott & 1935 Nuremberg Laws",
           "question": "How did Nazi antisemitism turn from street boycotts into racial laws by 1935?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p><span class=\"para-ref\">[2.1]</span> From early 1933, Nazi leaders launched an <strong>escalation</strong> of <strong>antisemitism</strong>. On 1 April 1933, SA pickets stood outside Jewish-owned shops during a nationwide <strong>1933 boycott</strong>, painting slogans across windows and intimidating shoppers. Soon laws banned Jewish civil servants, lawyers, doctors, and university teachers from working.</p>\n<p><span class=\"para-ref\">[2.2]</span> In September 1935, the <strong>1935 Nuremberg Laws</strong> stripped Jews of German citizenship, voting rights, and equal protection before the courts. Marriages and relationships between Jews and non-Jewish Germans were forbidden. Overnight, lifelong German citizens were legally turned into outcasts in their own homeland.</p>",
+          "text": "<p>[2.1] From early 1933, Nazi leaders launched an <strong>escalation of antisemitism</strong>. On 1 April 1933, SA pickets stood outside Jewish-owned shops during a nationwide boycott, intimidating shoppers. Subsequent laws barred Jewish civil servants, lawyers, doctors, and university teachers from earning a living across Germany.</p><p>[2.2] In September 1935, the <strong>Nuremberg Laws</strong> stripped Jews of citizenship, voting rights, and legal protection. Comprising the Reich Citizenship Law and the <strong>Law for the Protection of German Blood and Honour</strong>, they also forbade mixed marriages. Overnight, lifelong citizens became legally outcast inside their own homeland.</p>",
           "image": "/images/aqa_germany/l11_b2_sa_boycott_shop_1933.jpg",
           "image_alt": "SA stormtroopers pasting anti-Jewish boycott posters on a Berlin shop window on 1 April 1933",
           "caption": "SA stormtroopers enforcing the anti-Jewish boycott outside a Berlin storefront, 1 April 1933 (NARA / CC BY-SA 4.0).",
@@ -9764,7 +9764,7 @@ export default {
           "desc": "The escalation of antisemitism ran from the 1933 boycott to the 1935 Nuremberg Laws.",
           "connective": "Three years later, discrimination exploded into nationwide violence.",
           "prose_hash": "e42f6bb449",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> From early 1933, Nazi leaders launched an <strong>escalation</strong> of <strong>antisemitism</strong>. On 1 April 1933, SA pickets stood outside Jewish-owned shops during a nationwide <strong>1933 boycott</strong>, painting slogans across windows and intimidating shoppers. Soon laws banned Jewish civil servants, lawyers, doctors, and university teachers from working.</p>\n<p><span class=\"para-ref\">[2.2]</span> In September 1935, the <strong>1935 Nuremberg Laws</strong> stripped Jews of German citizenship, voting rights, and equal protection before the courts. Marriages and relationships between Jews and non-Jewish Germans were forbidden. Overnight, lifelong German citizens were legally turned into outcasts in their own homeland.</p>"
+          "content": "<p>[2.1] From early 1933, Nazi leaders launched an <strong>escalation of antisemitism</strong>. On 1 April 1933, SA pickets stood outside Jewish-owned shops during a nationwide boycott, intimidating shoppers. Subsequent laws barred Jewish civil servants, lawyers, doctors, and university teachers from earning a living across Germany.</p><p>[2.2] In September 1935, the <strong>Nuremberg Laws</strong> stripped Jews of citizenship, voting rights, and legal protection. Comprising the Reich Citizenship Law and the <strong>Law for the Protection of German Blood and Honour</strong>, they also forbade mixed marriages. Overnight, lifelong citizens became legally outcast inside their own homeland.</p>"
         },
         {
           "id": "cie_germany_l8_b3",
@@ -9866,7 +9866,7 @@ export default {
           "para_ref": "[1.1–1.2]",
           "step": 1,
           "heading": "How did Goebbels’s Ministry control everything Germans read, heard, and saw?",
-          "prose_hash": "5638fabf10"
+          "prose_hash": "f8ecfa514e"
         },
         {
           "stage_num": 2,
@@ -9877,7 +9877,7 @@ export default {
           "para_ref": "[2.1–2.2]",
           "step": 2,
           "heading": "How did Nazi antisemitism turn from street boycotts into racial laws by 1935?",
-          "prose_hash": "0d91f225a8"
+          "prose_hash": "4cc7b62ede"
         },
         {
           "stage_num": 3,
@@ -9927,7 +9927,7 @@ export default {
             "desc": "In March 1933, Hitler appointed Joseph Goebbels to lead the Ministry of Enlightenment and Propaganda.",
             "connective": "At the same time, propaganda fuelled escalating attacks on Jewish citizens.",
             "step": 1,
-            "prose_hash": "5638fabf10"
+            "prose_hash": "f8ecfa514e"
           },
           {
             "stage": 2,
@@ -9939,7 +9939,7 @@ export default {
             "desc": "From early 1933, Nazi leaders launched an escalation of antisemitism.",
             "connective": "Three years later, discrimination exploded into nationwide violence.",
             "step": 2,
-            "prose_hash": "0d91f225a8"
+            "prose_hash": "4cc7b62ede"
           },
           {
             "stage": 3,
@@ -10225,13 +10225,13 @@ export default {
           "stage": 1,
           "question": "What were cheap Nazi-promoted household radios called?",
           "options": [
-            "Volksempfänger",
+            "Cheap state radios",
             "Reichstag receivers",
             "Concordat radios",
             "Blitz broadcasts"
           ],
           "correct": 0,
-          "answer": "Volksempfänger",
+          "answer": "Cheap state radios",
           "explanation": "Known as People’s Receivers, they piped Hitler’s speeches into homes and blocked foreign stations."
         },
         {
@@ -11119,7 +11119,7 @@ export default {
           "heading": "1940–1944: The Kreisau Circle & Military Doubts",
           "question": "Why did conservative elites inside the Kreisau Circle plan a post-Hitler Germany?",
           "para_ref": "[4.1–4.2]",
-          "text": "<p><span class=\"para-ref\">[4.1]</span> As catastrophic defeats mounted after 1942, small groups of diplomats, lawyers, and churchmen formed the <strong>Kreisau Circle</strong>, led by Helmuth James von Moltke. Rather than using bombs, they met secretly on his estate to draft plans for a peaceful, democratic post-war Germany.</p>\n<p><span class=\"para-ref\">[4.2]</span> Meanwhile, several senior army officers feared Hitler was dragging Germany towards total ruin. Torn between anger at war crimes and their 1934 personal oath, a determined group chose direct assassination to end the war before Allied armies flattened Germany.</p>",
+          "text": "<p>[4.1] As defeats mounted after 1942, diplomats, lawyers, and churchmen formed the <strong>Kreisau Circle</strong>. Led by Helmuth James von Moltke, they drafted plans for a peaceful democratic Germany. Left-wing civil servants also risked execution inside the underground <strong>Red Orchestra</strong> spying and leafleting against Hitler.</p><p>[4.2] Meanwhile, senior army officers feared Hitler was dragging Germany towards total destruction. Torn between horror at Nazi war crimes and their 1934 personal oath, a determined group chose direct assassination to halt the war before Allied armies flattened every city.</p>",
           "image": "/images/weimar_nazi_germany/kt3/wng_l12_b1_sopade_neuer_vorwaerts_1934.jpg",
           "image_alt": "Exiled SPD newspaper cartoon from Neuer Vorwärts mocking Nazi economic policy in 1934",
           "caption": "Exiled German Social Democrat newspaper <em>Neuer Vorwärts</em> published in Prague, 1934 (Public Domain).",
@@ -11129,7 +11129,7 @@ export default {
           "desc": "Lawyers, clergy, and officers debated a democratic post-war Germany while army plotters planned direct action.",
           "connective": "Their final chance exploded inside a wooden briefing hut in July 1944.",
           "prose_hash": "5c4f967a97",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> As catastrophic defeats mounted after 1942, small groups of diplomats, lawyers, and churchmen formed the <strong>Kreisau Circle</strong>, led by Helmuth James von Moltke. Rather than using bombs, they met secretly on his estate to draft plans for a peaceful, democratic post-war Germany.</p>\n<p><span class=\"para-ref\">[4.2]</span> Meanwhile, several senior army officers feared Hitler was dragging Germany towards total ruin. Torn between anger at war crimes and their 1934 personal oath, a determined group chose direct assassination to end the war before Allied armies flattened Germany.</p>"
+          "content": "<p>[4.1] As defeats mounted after 1942, diplomats, lawyers, and churchmen formed the <strong>Kreisau Circle</strong>. Led by Helmuth James von Moltke, they drafted plans for a peaceful democratic Germany. Left-wing civil servants also risked execution inside the underground <strong>Red Orchestra</strong> spying and leafleting against Hitler.</p><p>[4.2] Meanwhile, senior army officers feared Hitler was dragging Germany towards total destruction. Torn between horror at Nazi war crimes and their 1934 personal oath, a determined group chose direct assassination to halt the war before Allied armies flattened every city.</p>"
         },
         {
           "id": "cie_germany_l9_b5",
@@ -11224,7 +11224,7 @@ export default {
           "para_ref": "[4.1–4.2]",
           "step": 4,
           "heading": "Why did conservative elites inside the Kreisau Circle plan a post-Hitler Germany?",
-          "prose_hash": "af07ee7a93"
+          "prose_hash": "c1911d24a5"
         },
         {
           "stage_num": 5,
@@ -11288,7 +11288,7 @@ export default {
             "desc": "As catastrophic defeats mounted after 1942, small groups of diplomats, lawyers, and churchmen formed the Kreisau Circle, led by Helmuth James von Moltke.",
             "connective": "Their final chance exploded inside a wooden briefing hut in July 1944.",
             "step": 4,
-            "prose_hash": "af07ee7a93"
+            "prose_hash": "c1911d24a5"
           },
           {
             "stage": 5,
@@ -11607,12 +11607,12 @@ export default {
           "question": "What was the Kreisau Circle?",
           "options": [
             "A special SS unit policing wartime munitions plants",
-            "Secret elite group planning a democratic post-war Germany",
+            "Drafting plans for a peaceful democratic Germany",
             "A covert student society printing anti-war leaflets",
             "A banned Weimar trade union operating from Prague"
           ],
           "correct": 1,
-          "answer": "Secret elite group planning a democratic post-war Germany",
+          "answer": "Drafting plans for a peaceful democratic Germany",
           "explanation": "Members debated legal and moral reconstruction after Hitler."
         },
         {
@@ -12818,7 +12818,7 @@ export default {
           {
             "stage": 4,
             "question": "What was the Kreisau Circle?",
-            "answer": "Secret elite group planning a democratic post-war Germany",
+            "answer": "Drafting plans for a peaceful democratic Germany",
             "explanation": "Members debated legal and moral reconstruction after Hitler."
           },
           {
@@ -13715,7 +13715,7 @@ export default {
           "heading": "1933–1939: Women: Kinder, Küche, Kirche & Marriage Loans",
           "question": "How did Nazi policies towards women clash with economic labour shortages by 1939?",
           "para_ref": "[1.1–1.2]",
-          "text": "<p><span class=\"para-ref\">[1.1]</span> Nazi propaganda restricted women to <strong>Kinder, Küche, Kirche</strong> (Children, Kitchen, Church). Female doctors, lawyers, and civil servants were pushed out of jobs to raise Germany’s birth rate. Newlyweds received <strong>marriage loans</strong> (cancelled by a quarter for each child born), while mothers of four, six, or eight children earned bronze, silver, or gold <strong>Mother’s Cross</strong> medals.</p>\n<p><span class=\"para-ref\">[1.2]</span> Yet rearmament soon caused severe <strong>labour shortages</strong>. By 1937–1939, Hitler had to U-turn, quietly urging women back into factories and offices—often earning less than men while still expected to raise large families.</p>",
+          "text": "<p>[1.1] Nazi propaganda restricted women to <strong>Kinder, Küche, Kirche</strong> (Children, Kitchen, Church). Female doctors, lawyers, and civil servants lost jobs to lift birth rates, supported by marriage loans, Mother’s Cross medals, and SS <strong>Lebensborn</strong> maternity homes rewarding racially selected births.</p><p>[1.2] Yet rapid rearmament soon caused severe <strong>labour shortages</strong> across factories and farms. Between 1937 and 1939, Hitler quietly reversed course, urging women back into workshops and offices. They earned lower wages than men while still expected to raise large “Aryan” families.</p>",
           "image": "/images/aqa_germany/l10_b1_mothers_cross_award.jpg",
           "image_alt": "First-Class Gold Mother’s Cross medal awarded to mothers of eight or more children",
           "caption": "Gold Cross of Honour of the German Mother (<em>Mutterkreuz</em>), awarded for raising eight or more children (CC BY-SA 3.0).",
@@ -13725,7 +13725,7 @@ export default {
           "desc": "Loans and Mother’s Cross medals rewarded motherhood, yet 1937–39 labour shortages pulled women back into work.",
           "connective": "For millions of men, jobs returned fast—though not all numbers told the full truth.",
           "prose_hash": "9d2377ad39",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> Nazi propaganda restricted women to <strong>Kinder, Küche, Kirche</strong> (Children, Kitchen, Church). Female doctors, lawyers, and civil servants were pushed out of jobs to raise Germany’s birth rate. Newlyweds received <strong>marriage loans</strong> (cancelled by a quarter for each child born), while mothers of four, six, or eight children earned bronze, silver, or gold <strong>Mother’s Cross</strong> medals.</p>\n<p><span class=\"para-ref\">[1.2]</span> Yet rearmament soon caused severe <strong>labour shortages</strong>. By 1937–1939, Hitler had to U-turn, quietly urging women back into factories and offices—often earning less than men while still expected to raise large families.</p>"
+          "content": "<p>[1.1] Nazi propaganda restricted women to <strong>Kinder, Küche, Kirche</strong> (Children, Kitchen, Church). Female doctors, lawyers, and civil servants lost jobs to lift birth rates, supported by marriage loans, Mother’s Cross medals, and SS <strong>Lebensborn</strong> maternity homes rewarding racially selected births.</p><p>[1.2] Yet rapid rearmament soon caused severe <strong>labour shortages</strong> across factories and farms. Between 1937 and 1939, Hitler quietly reversed course, urging women back into workshops and offices. They earned lower wages than men while still expected to raise large “Aryan” families.</p>"
         },
         {
           "id": "cie_germany_l11_b2",
@@ -13735,7 +13735,7 @@ export default {
           "heading": "1933–1939: Reducing Unemployment: RAD, Autobahns & Rearmament",
           "question": "How did public works and rearmament slash official unemployment by 1939?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p><span class=\"para-ref\">[2.1]</span> Official unemployment tumbled from six million (1932) to under half a million by 1939. All men aged 18–25 served six months inside the <strong>RAD</strong> (National Labour Service), digging ditches and draining marshes for tiny pocket money. Huge public schemes built 3,500 km of sleek <strong>autobahns</strong>, hospitals, and schools.</p>\n<p><span class=\"para-ref\">[2.2]</span> Even more decisive was illegal military spending. From 1935, <strong>conscription</strong> pulled over a million young men into the army. Meanwhile, massive <strong>rearmament</strong> poured billions into steelworks, tanks, and aircraft, driving Germany towards war.</p>",
+          "text": "<p>[2.1] Official unemployment fell from six million in 1932 to under half a million by 1939. All men aged 18–25 served six months inside the <strong>RAD</strong> digging ditches, while huge public schemes built 3,500 km of autobahns, hospitals, and schools across Germany.</p><p>[2.2] Finance minister <strong>Hjalmar Schacht</strong> directed early recovery using his 1934 <strong>New Plan</strong> controlling imports and secret <strong>Mefo bills</strong> funding covert rearmament. From 1935, military conscription absorbed over one million young men, while massive arms orders drove steelworks and aircraft lines relentlessly towards war.</p>",
           "image": "/images/aqa_germany/l09_b2_autobahn_construction_1939.jpg",
           "image_alt": "Workers excavating a cutting along the Reichsautobahn near Berlin in 1939",
           "caption": "Construction along the Reichsautobahn at Berlin-Nikolassee, 1939 (Landesarchiv Baden-Württemberg / CC BY 4.0).",
@@ -13745,7 +13745,7 @@ export default {
           "desc": "RAD, autobahns, 1935 conscription, and massive rearmament slashed official unemployment below 500,000.",
           "connective": "Yet official statistics deliberately left millions off the jobless register.",
           "prose_hash": "a62417dfdd",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Official unemployment tumbled from six million (1932) to under half a million by 1939. All men aged 18–25 served six months inside the <strong>RAD</strong> (National Labour Service), digging ditches and draining marshes for tiny pocket money. Huge public schemes built 3,500 km of sleek <strong>autobahns</strong>, hospitals, and schools.</p>\n<p><span class=\"para-ref\">[2.2]</span> Even more decisive was illegal military spending. From 1935, <strong>conscription</strong> pulled over a million young men into the army. Meanwhile, massive <strong>rearmament</strong> poured billions into steelworks, tanks, and aircraft, driving Germany towards war.</p>"
+          "content": "<p>[2.1] Official unemployment fell from six million in 1932 to under half a million by 1939. All men aged 18–25 served six months inside the <strong>RAD</strong> digging ditches, while huge public schemes built 3,500 km of autobahns, hospitals, and schools across Germany.</p><p>[2.2] Finance minister <strong>Hjalmar Schacht</strong> directed early recovery using his 1934 <strong>New Plan</strong> controlling imports and secret <strong>Mefo bills</strong> funding covert rearmament. From 1935, military conscription absorbed over one million young men, while massive arms orders drove steelworks and aircraft lines relentlessly towards war.</p>"
         },
         {
           "id": "cie_germany_l11_b3",
@@ -13775,7 +13775,7 @@ export default {
           "heading": "1933–1939: DAF, Strength Through Joy (KdF) & Beauty of Labour",
           "question": "How did the DAF, KdF, and Beauty of Labour mix control with perks for workers?",
           "para_ref": "[4.1–4.2]",
-          "text": "<p><span class=\"para-ref\">[4.1]</span> After banning trade unions in 1933, Robert Ley’s <strong>German Labour Front (DAF)</strong> tightly controlled every worker. Strikes were illegal, wages stayed capped, and workers needed permission to change jobs. Average weekly working hours climbed from 43 in 1933 to 47 by 1939.</p>\n<p><span class=\"para-ref\">[4.2]</span> To soften lost freedom, the DAF ran <strong>Strength Through Joy (KdF)</strong>, offering cheap concerts, hikes, and cruises. Zero civilian buyers received the promised “People’s Car” (Volkswagen) before war began. Meanwhile, <strong>Beauty of Labour</strong> improved factory canteens, lighting, washrooms, and safety, often using unpaid after-hours labour. Hermann Göring drove war preparation through the 1936 Four-Year Plan.</p>",
+          "text": "<p>[4.1] After banning unions in 1933, Robert Ley’s <strong>German Labour Front (DAF)</strong> controlled every worker. Strikes stayed illegal, wages stayed capped, permission was needed to change jobs, and weekly hours rose from 43 to 47. <strong>Strength Through Joy (KdF)</strong> offered cheap concerts and cruises—yet zero buyers received the promised Volkswagen before war.</p><p>[4.2] Meanwhile, <strong>Beauty of Labour</strong> upgraded factory canteens and washrooms using unpaid after-hours shifts. In 1936, Hermann Göring replaced Schacht to drive aggressive <strong>autarky</strong> (self-sufficiency) and rapid war preparation under his sweeping <strong>Four-Year Plan</strong>.</p>",
           "image": "/images/aqa_germany/cinema/l09_daf_rally_1934.jpg",
           "image_alt": "Aerial view of German Labour Front (DAF) May Day mass rally on Tempelhof Field, Berlin",
           "caption": "German Labour Front (DAF) May Day mass rally on Tempelhof Field, Berlin, 1934 (Bundesarchiv / CC BY-SA 3.0 DE).",
@@ -13785,7 +13785,7 @@ export default {
           "desc": "DAF banned strikes and raised hours while KdF cruises and cleaner canteens sweetened lost trade-union rights.",
           "connective": "When families shopped for groceries, reality looked tighter still.",
           "prose_hash": "9619b2620e",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> After banning trade unions in 1933, Robert Ley’s <strong>German Labour Front (DAF)</strong> tightly controlled every worker. Strikes were illegal, wages stayed capped, and workers needed permission to change jobs. Average weekly working hours climbed from 43 in 1933 to 47 by 1939.</p>\n<p><span class=\"para-ref\">[4.2]</span> To soften lost freedom, the DAF ran <strong>Strength Through Joy (KdF)</strong>, offering cheap concerts, hikes, and cruises. Zero civilian buyers received the promised “People’s Car” (Volkswagen) before war began. Meanwhile, <strong>Beauty of Labour</strong> improved factory canteens, lighting, washrooms, and safety, often using unpaid after-hours labour. Hermann Göring drove war preparation through the 1936 Four-Year Plan.</p>"
+          "content": "<p>[4.1] After banning unions in 1933, Robert Ley’s <strong>German Labour Front (DAF)</strong> controlled every worker. Strikes stayed illegal, wages stayed capped, permission was needed to change jobs, and weekly hours rose from 43 to 47. <strong>Strength Through Joy (KdF)</strong> offered cheap concerts and cruises—yet zero buyers received the promised Volkswagen before war.</p><p>[4.2] Meanwhile, <strong>Beauty of Labour</strong> upgraded factory canteens and washrooms using unpaid after-hours shifts. In 1936, Hermann Göring replaced Schacht to drive aggressive <strong>autarky</strong> (self-sufficiency) and rapid war preparation under his sweeping <strong>Four-Year Plan</strong>.</p>"
         },
         {
           "id": "cie_germany_l11_b5",
@@ -13847,7 +13847,7 @@ export default {
           "para_ref": "[1.1–1.2]",
           "step": 1,
           "heading": "How did Nazi policies towards women clash with economic labour shortages by 1939?",
-          "prose_hash": "46f97cef1c"
+          "prose_hash": "2fea1e7906"
         },
         {
           "stage_num": 2,
@@ -13858,7 +13858,7 @@ export default {
           "para_ref": "[2.1–2.2]",
           "step": 2,
           "heading": "How did public works and rearmament slash official unemployment by 1939?",
-          "prose_hash": "f3e3622618"
+          "prose_hash": "9016f456d5"
         },
         {
           "stage_num": 3,
@@ -13880,7 +13880,7 @@ export default {
           "para_ref": "[4.1–4.2]",
           "step": 4,
           "heading": "How did the DAF, KdF, and Beauty of Labour mix control with perks for workers?",
-          "prose_hash": "c1fdac2ab6"
+          "prose_hash": "54a3fba89b"
         },
         {
           "stage_num": 5,
@@ -13908,7 +13908,7 @@ export default {
             "desc": "Nazi propaganda restricted women to Kinder, Küche, Kirche (Children, Kitchen, Church).",
             "connective": "For millions of men, jobs returned fast—though not all numbers told the full truth.",
             "step": 1,
-            "prose_hash": "46f97cef1c"
+            "prose_hash": "2fea1e7906"
           },
           {
             "stage": 2,
@@ -13920,7 +13920,7 @@ export default {
             "desc": "Official unemployment tumbled from six million (1932) to under half a million by 1939.",
             "connective": "Yet official statistics deliberately left millions off the jobless register.",
             "step": 2,
-            "prose_hash": "f3e3622618"
+            "prose_hash": "9016f456d5"
           },
           {
             "stage": 3,
@@ -13944,7 +13944,7 @@ export default {
             "desc": "After banning trade unions in 1933, Robert Ley’s German Labour Front (DAF) tightly controlled every worker.",
             "connective": "When families shopped for groceries, reality looked tighter still.",
             "step": 4,
-            "prose_hash": "c1fdac2ab6"
+            "prose_hash": "54a3fba89b"
           },
           {
             "stage": 5,
@@ -14190,15 +14190,15 @@ export default {
         {
           "id": "cie_germany_l11_mcq_2",
           "stage": 1,
-          "question": "How did marriage loans encourage larger German families?",
+          "question": "What SS maternity homes rewarded racially selected births?",
           "options": [
             "Interest rates applied only to families with three children",
-            "One-quarter of the loan was cancelled for each child born",
+            "SS Lebensborn maternity homes",
             "Couples received larger cash loans if they remained childless",
             "Repayments doubled whenever a family moved to a city"
           ],
           "correct": 1,
-          "answer": "One-quarter of the loan was cancelled for each child born",
+          "answer": "SS Lebensborn maternity homes",
           "explanation": "Couples had to leave female paid employment to qualify initially."
         },
         {
@@ -14232,15 +14232,15 @@ export default {
         {
           "id": "cie_germany_l11_mcq_5",
           "stage": 2,
-          "question": "What did RAD stand for?",
+          "question": "What did men aged 18–25 do for six months inside the RAD?",
           "options": [
             "Regional Arts Directorate",
             "Royal Army Division",
-            "National Labour Service",
+            "Digging ditches",
             "Reichsbank Assistance Department"
           ],
           "correct": 2,
-          "answer": "National Labour Service",
+          "answer": "Digging ditches",
           "explanation": "In German Reichsarbeitsdienst, young men served six months doing public works."
         },
         {
@@ -14305,12 +14305,12 @@ export default {
           "question": "What did the Strength Through Joy (KdF) programme offer workers?",
           "options": [
             "Independent trade-union branches inside every plant",
-            "Cheap concerts, hikes, cruises, and car-savings schemes",
+            "Cheap concerts and cruises",
             "Free Reichstag voting rights for factory committees",
             "Higher weekly overtime rates and shorter hours"
           ],
           "correct": 1,
-          "answer": "Cheap concerts, hikes, cruises, and car-savings schemes",
+          "answer": "Cheap concerts and cruises",
           "explanation": "Perks softened lost trade-union freedoms."
         },
         {
@@ -14321,10 +14321,10 @@ export default {
             "They received full cash refunds in 1940",
             "They were exported to Britain",
             "Every worker got one in 1938",
-            "Zero civilian buyers received a car before war began"
+            "Zero buyers received the promised Volkswagen before war"
           ],
           "correct": 3,
-          "answer": "Zero civilian buyers received a car before war began",
+          "answer": "Zero buyers received the promised Volkswagen before war",
           "explanation": "Factories pivoted straight to wartime military vehicles."
         },
         {
@@ -15442,9 +15442,15 @@ export default {
             "explanation": "It restricted women’s ideal roles to homemaking and motherhood."
           },
           {
+            "stage": 1,
+            "question": "What SS maternity homes rewarded racially selected births?",
+            "answer": "SS Lebensborn maternity homes",
+            "explanation": "Couples had to leave female paid employment to qualify initially."
+          },
+          {
             "stage": 2,
-            "question": "What did RAD stand for?",
-            "answer": "National Labour Service",
+            "question": "What did men aged 18–25 do for six months inside the RAD?",
+            "answer": "Digging ditches",
             "explanation": "In German Reichsarbeitsdienst, young men served six months doing public works."
           },
           {
@@ -15474,7 +15480,7 @@ export default {
           {
             "stage": 4,
             "question": "What did the Strength Through Joy (KdF) programme offer workers?",
-            "answer": "Cheap concerts, hikes, cruises, and car-savings schemes",
+            "answer": "Cheap concerts and cruises",
             "explanation": "Perks softened lost trade-union freedoms."
           },
           {
@@ -15488,12 +15494,6 @@ export default {
             "question": "Which phrase summed up prioritising rearmament over consumer groceries?",
             "answer": "Guns before butter",
             "explanation": "Arms factories took raw materials ahead of household food."
-          },
-          {
-            "stage": 1,
-            "question": "How did marriage loans encourage larger German families?",
-            "answer": "One-quarter of the loan was cancelled for each child born",
-            "explanation": "Couples had to leave female paid employment to qualify initially."
           }
         ]
       },
