@@ -386,7 +386,7 @@
                     "lessonIndex": 2,
                     "stageIndex": 0,
                     "searchTerm": "Seljuk",
-                    "gloss": "Seljuks fought Fatimids across Levant; Nov 1095: Clermont promised remission",
+                    "gloss": "Seljuks fought Fatimids across Levant; Nov 1095: Clermont promised forgiveness of sins",
                     "children": [
                       {
                         "id": "mwc_l3_s1_c1_t1",
@@ -400,11 +400,11 @@
                       {
                         "id": "mwc_l3_s1_c1_t2",
                         "tier": 5,
-                        "label": "Nov 1095: Clermont promised remission",
+                        "label": "Nov 1095: Clermont promised forgiveness of sins",
                         "lessonIndex": 2,
                         "stageIndex": 0,
                         "searchTerm": "Seljuk",
-                        "gloss": "Nov 1095: Clermont promised remission"
+                        "gloss": "Nov 1095: Clermont promised forgiveness of sins"
                       }
                     ]
                   },

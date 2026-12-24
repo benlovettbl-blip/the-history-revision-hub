@@ -8,7 +8,7 @@
         "passage": [
           {
             "hint": "Post-war Italian unrest",
-            "bullet": "War debts, food shortages, and northern factory strikes divided Italy → angry veterans felt cheated of land and lost faith in elected councils."
+            "bullet": "Debts, food shortages, and strikes split Italy → veterans lost faith in elected councils."
           },
           {
             "hint": "Blackshirt street violence",
@@ -22,11 +22,11 @@
         "context": [
           {
             "hint": "Mutilated Victory anger",
-            "bullet": "Italian nationalists felt betrayed by the 1919 peace treaties that denied Italy promised Adriatic lands → Mussolini turned wounded pride into fascist support."
+            "bullet": "Treaty anger over missing Adriatic lands → Mussolini turned wounded pride into fascist votes."
           },
           {
             "hint": "Model for dictators",
-            "bullet": "Mussolini banned rival parties by 1925 after taking office legally → future leaders like Hitler copied this blend of street threat and elite consent."
+            "bullet": "Mussolini banned rivals by 1925 after legal entry → Hitler copied his blend of threat."
           }
         ],
         "stems": [
@@ -43,7 +43,7 @@
             "stem": "In October 1922, King Victor Emmanuel III appointed Mussolini rather than risk"
           }
         ],
-        "watch_out": "Mussolini did not seize Rome in a battle against the Italian army; the King invited him to form a government because he feared civil war and trusted the fascists to block socialism.",
+        "watch_out": "Mussolini did not win Rome in battle — Italy’s King invited him to block civil war and socialism.",
         "curated": true,
         "prose_hash": "65420e3c44",
         "prose_fp": "92ca82fc",
@@ -54,7 +54,7 @@
         "passage": [
           {
             "hint": "US loans recalled",
-            "bullet": "When the October 1929 Wall Street Crash smashed New York share prices, US banks called back loans from Berlin and Vienna → European mills shut their gates and world trade collapsed."
+            "bullet": "1929’s Wall Street Crash recalled US loans → European mills closed and world trade collapsed."
           },
           {
             "hint": "Mass unemployment crisis",
@@ -108,17 +108,17 @@
           },
           {
             "hint": "Terror and propaganda",
-            "bullet": "During the 1930s Great Terror, secret police arrested suspects, rigged trials shot rivals, and millions entered Siberian Gulag camps → fear silenced dissent while state posters praised Stalin as a wise father."
+            "bullet": "In the 1930s Great Terror, rigged trials shot rivals → millions filled Siberian Gulag camps."
           }
         ],
         "context": [
           {
             "hint": "Red Army purge",
-            "bullet": "The Great Terror executed thousands of experienced Soviet officers before 1939 → the Red Army entered the Second World War dangerously short of trained commanders."
+            "bullet": "Purges killed thousands of Soviet officers before 1939 → left the Red Army short-handed."
           },
           {
             "hint": "Cult of personality",
-            "bullet": "Schools, newspapers, and art rewrote Soviet history around Stalin’s genius → loyal citizens learned to inform on neighbours and worship the leader."
+            "bullet": "Schools and art praised Stalin’s genius → citizens learned to spy on neighbours."
           }
         ],
         "stems": [
@@ -135,7 +135,7 @@
             "stem": "Alongside the secret police and Gulag camps, state posters kept Stalin secure by"
           }
         ],
-        "watch_out": "Do not confuse Stalin’s USSR with Mussolini’s Italy or Hitler’s Germany: Stalin built a communist dictatorship that abolished private land and business, whereas fascist dictators protected big business owners.",
+        "watch_out": "Stalin abolished private land and business, unlike Mussolini and Hitler, who protected big business owners.",
         "curated": true,
         "prose_hash": "d1cb7494fe",
         "prose_fp": "ead29366",
@@ -146,25 +146,25 @@
         "passage": [
           {
             "hint": "Blame and promises",
-            "bullet": "Adolf Hitler blamed the 1919 Treaty of Versailles, elected leaders, and Jewish citizens for defeat and slump → voters were offered clear scapegoats and national pride."
+            "bullet": "Hitler blamed Versailles, elected leaders, and Jews for slump → offered scapegoats and pride."
           },
           {
             "hint": "Goebbels media rallies",
-            "bullet": "Josef Goebbels flooded towns with radio talks, films, and torchlit rallies → modern propaganda made the Nazi Party look energetic and unstoppable."
+            "bullet": "Goebbels used radio, film, and torchlit rallies → made Nazis look strong and unstoppable."
           },
           {
             "hint": "Street force funding",
-            "bullet": "SA Stormtroopers fought communists in the streets while rich business owners funded Hitler’s drives → by July 1932, the Nazi Party became the largest group in parliament."
+            "bullet": "SA thugs fought communists while rich bosses funded campaigns → Nazis led parliament, July 1932."
           }
         ],
         "context": [
           {
             "hint": "Broad voter appeal",
-            "bullet": "Nazi campaigns tailored different messages to farmers, shopkeepers, and unemployed youths → support crossed class lines far more widely than rival parties."
+            "bullet": "Nazis tailored pitches to farmers, shops, and youths → drew wider support than rivals."
           },
           {
             "hint": "Anti-communist fear",
-            "bullet": "Seeing Stalin’s forced collectivisation and purges in the USSR alarmed conservative Germans → Hitler looked to elites like a tough shield against revolution."
+            "bullet": "Stalin’s purges alarmed German elites → Hitler looked like a shield against revolution."
           }
         ],
         "stems": [
@@ -192,11 +192,11 @@
         "passage": [
           {
             "hint": "Conservative miscalculation",
-            "bullet": "Right-wing leaders urged President Hindenburg to name Hitler Chancellor on 30 January 1933 → they boasted they could box him in, giving him legal power without a free majority."
+            "bullet": "Elites urged Hindenburg to appoint Hitler on 30 January 1933 → thought they could control him."
           },
           {
             "hint": "Reichstag fire decree",
-            "bullet": "When fire gutted the Reichstag hall four weeks later, Hitler blamed communists and used crisis rules → rivals were jailed and free papers closed."
+            "bullet": "After the Reichstag fire, Hitler blamed communists → crisis rules jailed rivals and shut papers."
           },
           {
             "hint": "The Enabling Act",
@@ -206,11 +206,11 @@
         "context": [
           {
             "hint": "Article 48 loophole",
-            "bullet": "Germany’s constitution already allowed the president to rule by decree in emergencies → Hitler used those existing legal powers to destroy democracy from inside."
+            "bullet": "Emergency decree rules already sat in the constitution → Hitler ended democracy legally from inside."
           },
           {
             "hint": "Night of Knives",
-            "bullet": "Once parliament was sidelined, Hitler purged even his own SA leadership in June 1934 → Germany’s army swore personal loyalty to him alone."
+            "bullet": "Hitler purged SA chiefs in June 1934 → Germany’s army swore loyalty to him."
           }
         ],
         "stems": [
@@ -227,7 +227,7 @@
             "stem": "The March 1933 Enabling Act completed Germany’s shift to dictatorship because"
           }
         ],
-        "watch_out": "Hitler did not win an absolute majority in a democratic election; right-wing politicians persuaded President Hindenburg to appoint him, and Hitler then used emergency laws and SA intimidation to end democracy.",
+        "watch_out": "Hitler never won an election majority — Hindenburg appointed him, then emergency laws ended democracy.",
         "curated": true,
         "prose_hash": "cc356e9692",
         "prose_fp": "9e0f687c",
@@ -240,25 +240,25 @@
         "passage": [
           {
             "hint": "Abyssinia oil refusal",
-            "bullet": "When Mussolini attacked Abyssinia in 1935 with tanks and mustard gas, Britain and France refused to cut off Italian oil → the League of Nations failed to punish aggression."
+            "bullet": "Italy attacked Abyssinia in 1935 with gas → Britain and France kept Italian oil flowing."
           },
           {
             "hint": "Haile Selassie warning",
-            "bullet": "Emperor Haile Selassie warned the League that ignoring aggression would doom Europe → small nations saw collective security could not protect them."
+            "bullet": "Haile Selassie warned the League → small states saw collective security could not protect them."
           },
           {
             "hint": "Rhineland unopposed",
-            "bullet": "In March 1936, Hitler marched twenty thousand troops into the demilitarised Rhineland, breaking Versailles → France held back and Britain stayed calm, proving dictators could gamble safely."
+            "bullet": "In March 1936 Hitler remilitarised the Rhineland → France held back, rewarding his gamble."
           }
         ],
         "context": [
           {
             "hint": "Hoare-Laval scandal",
-            "bullet": "British and French ministers secretly offered Mussolini most of Abyssinia behind the League’s back → when leaked, the deal destroyed public trust in peaceful sanctions."
+            "bullet": "Ministers secretly offered Mussolini most of Abyssinia → leaked deal ruined trust in sanctions."
           },
           {
             "hint": "Suez Canal open",
-            "bullet": "Britain left the Suez Canal open to Italian troop ships during the war → keeping Mussolini as a potential ally against Hitler outweighed saving Abyssinia."
+            "bullet": "Britain kept Suez open to Italian ships → valued Mussolini as a rival to Hitler."
           }
         ],
         "stems": [
@@ -275,7 +275,7 @@
             "stem": "Hitler’s 1936 march into the Rhineland further shattered faith in peace treaties when"
           }
         ],
-        "watch_out": "Do not assume the German army was already unbeatable in March 1936: German generals actually held orders to retreat if France fired, so early firmness could have stopped Hitler.",
+        "watch_out": "Germany’s army was weak in March 1936 — generals held orders to retreat if France fired.",
         "curated": true,
         "prose_hash": "e442d71f4e",
         "prose_fp": "e36aa0ea",
@@ -286,11 +286,11 @@
         "passage": [
           {
             "hint": "Bombing of Guernica",
-            "bullet": "In April 1937, German bombers fighting for General Franco flattened Guernica → British voters feared London would burn next and Chamberlain saw Britain’s air force as too weak."
+            "bullet": "German bombers flattened Guernica, April 1937 → voters feared London burning while RAF lagged."
           },
           {
             "hint": "Austrian Anschluss",
-            "bullet": "In March 1938, Nazi troops entered Vienna to force the Anschluss, uniting Austria with Germany → Hitler tore up another ban in the Treaty of Versailles without resistance."
+            "bullet": "Nazi troops entered Vienna, March 1938, forcing Anschluss → tore up Versailles without resistance."
           },
           {
             "hint": "Czechoslovakia surrounded",
@@ -332,25 +332,25 @@
         "passage": [
           {
             "hint": "Munich Agreement terms",
-            "bullet": "On 29 September 1938, Chamberlain, Daladier, Mussolini, and Hitler signed the Munich Agreement → Germany received Czechoslovakia’s Sudetenland without Czech leaders even being invited."
+            "bullet": "Munich, 29 September 1938, gave Germany the Sudetenland → Czech leaders were not invited."
           },
           {
             "hint": "Case for delay",
-            "bullet": "Britain, France, and the Dominions dreaded another 1914 war while British radar stations and Spitfire squadrons were unfinished → Chamberlain waved his pledge promising “peace for our time”."
+            "bullet": "Dreading 1914 with radar unfinished, Chamberlain waved his pledge for “peace for our time”."
           },
           {
             "hint": "Critics condemn deal",
-            "bullet": "Czechoslovakia lost strong border forts and thirty-five army divisions ready to fight → critics like Winston Churchill condemned Munich as a “total defeat”."
+            "bullet": "Czechoslovakia lost border forts and 35 divisions → Churchill called Munich a “total defeat”."
           }
         ],
         "context": [
           {
             "hint": "Skoda arms works",
-            "bullet": "Losing the Sudetenland stripped Czechoslovakia of border defences and exposed its Skoda factories → Germany later seized huge stocks of Czech tanks and guns."
+            "bullet": "Losing Sudetenland exposed Skoda works → Germany later seized huge Czech tank stocks."
           },
           {
             "hint": "Dominion reluctance",
-            "bullet": "Leaders in Canada and Australia warned Britain in 1938 they would not back a war over central European borders → Chamberlain felt Britain could not fight alone."
+            "bullet": "Canada and Australia opposed war over Europe → Chamberlain feared fighting alone."
           }
         ],
         "stems": [
@@ -367,7 +367,7 @@
             "stem": "Winston Churchill and other critics attacked the Munich Agreement as a defeat since"
           }
         ],
-        "watch_out": "Chamberlain did not give away the whole of Czechoslovakia at Munich—only the German-speaking Sudetenland—though doing so destroyed the border forts that protected the rest of the country.",
+        "watch_out": "Munich only ceded the Sudetenland — yet losing those border forts left all Czechoslovakia defenceless.",
         "curated": true,
         "prose_hash": "65730e7708",
         "prose_fp": "5517054f",
@@ -382,21 +382,21 @@
           },
           {
             "hint": "Polish defence pledge",
-            "bullet": "Britain and France immediately promised to defend Poland next → any German attack on Poland now meant direct war with Britain and France."
+            "bullet": "Britain and France pledged to defend Poland → any attack now triggered European war."
           },
           {
             "hint": "Nazi-Soviet Pact",
-            "bullet": "Stalin doubted Britain would truly fight and signed the 23 August 1939 Nazi–Soviet Pact → Hitler avoided a two-front war while Germany and the USSR secretly planned to carve Poland in half."
+            "bullet": "Stalin signed the 23 August 1939 Nazi–Soviet Pact → both plotted to split Poland."
           }
         ],
         "context": [
           {
             "hint": "End of appeasement",
-            "bullet": "Unlike Austria or the Sudetenland, Prague held non-German Czech citizens → Hitler could no longer pretend he was merely uniting German speakers."
+            "bullet": "Prague held non-German Czechs → Hitler could not claim he only united Germans."
           },
           {
             "hint": "Buying Soviet time",
-            "bullet": "Stalin knew his purged Red Army was unready to fight Germany in 1939 → the Pact bought the USSR nearly two years to rearm while gaining eastern Polish territory."
+            "bullet": "Stalin’s purged army was unready → the Pact bought two years and eastern Poland."
           }
         ],
         "stems": [
@@ -424,25 +424,25 @@
         "passage": [
           {
             "hint": "Invasion of Poland",
-            "bullet": "At dawn on 1 September 1939, German tanks and bombers stormed into Poland → Britain’s pledge to defend Poland was put to the immediate test."
+            "bullet": "On 1 September 1939 German tanks stormed Poland → tested Britain’s pledge at once."
           },
           {
             "hint": "Two-day wait",
-            "bullet": "Chamberlain waited two tense days hoping Mussolini might broker talks while MPs in Westminster demanded action → Parliament’s pressure forced the government to honour its word."
+            "bullet": "Chamberlain waited two days for talks → angry MPs forced Britain to honour its word."
           },
           {
             "hint": "Declaration of war",
-            "bullet": "On Sunday 3 September 1939, Chamberlain’s quiet radio broadcast told families Britain was at war → appeasement ended and the Second World War in Europe began."
+            "bullet": "On 3 September 1939 Chamberlain broadcast war → appeasement ended across Europe."
           }
         ],
         "context": [
           {
             "hint": "Guilty Men debate",
-            "bullet": "Critics in 1940 branded appeasers “Guilty Men” who abandoned allies and emboldened Hitler → they argued earlier firmness could have saved Europe."
+            "bullet": "1940 critics called appeasers “Guilty Men” → argued early firmness could have stopped Hitler."
           },
           {
             "hint": "1940 survival defence",
-            "bullet": "Later historians stressed Britain’s empty factories, slow Dominions, and finished radar chain by 1940 → delay arguably bought vital time to survive the Battle of Britain."
+            "bullet": "Later historians note radar finished by 1940 → delay bought vital survival time."
           }
         ],
         "stems": [
@@ -472,25 +472,25 @@
         "passage": [
           {
             "hint": "Blitzkrieg coastal trap",
-            "bullet": "In May 1940, German tank columns punched through the Ardennes forest and trapped Allied armies on the coast → France surrendered in June while Churchill vowed Britain would “never surrender”."
+            "bullet": "In May 1940 German tanks trapped Allies on the coast → France fell; Churchill refused surrender."
           },
           {
             "hint": "Operation Dynamo rescue",
-            "bullet": "Royal Navy destroyers and civilian Little Ships crossed shell-swept waters off Dunkirk under Luftwaffe attack → crews evacuated soldiers directly from beaches and harbour walls."
+            "bullet": "Destroyers and Little Ships crossed shelled Dunkirk waters → rescued troops off beaches and walls."
           },
           {
             "hint": "Core army saved",
-            "bullet": "Crews rescued 338,000 British and French soldiers, even though heavy guns and trucks were left behind → Britain’s core trained army survived to fight on."
+            "bullet": "338,000 British and French troops escaped → heavy guns stayed, yet the core army survived."
           }
         ],
         "context": [
           {
             "hint": "Royal Navy bulk",
-            "bullet": "Although civilian Little Ships ferried thousands from shallow beaches, Royal Navy destroyers carried the largest share of troops → Dunkirk relied on disciplined naval planning as much as volunteer courage."
+            "bullet": "Little Ships helped shallow beaches, yet destroyers carried most troops → relied on naval planning."
           },
           {
             "hint": "Defeat not victory",
-            "bullet": "Churchill reminded Parliament that wars are not won by evacuations → saving the troops prevented surrender, yet Britain still lost most of its artillery and tanks."
+            "bullet": "Churchill warned evacuations don’t win wars → saved men, lost tanks and artillery."
           }
         ],
         "stems": [
@@ -507,7 +507,7 @@
             "stem": "Although heavy equipment was abandoned on the beaches, Dunkirk saved Britain’s war effort because"
           }
         ],
-        "watch_out": "Dunkirk was a military defeat and retreat, not a battlefield victory; it mattered because rescuing 338,000 trained soldiers stopped Britain from being forced into peace talks.",
+        "watch_out": "Dunkirk was a retreat, not a victory — rescuing 338,000 trained soldiers stopped Britain negotiating peace.",
         "curated": true,
         "prose_hash": "8f82d9c6bd",
         "prose_fp": "e4211a47",
@@ -518,11 +518,11 @@
         "passage": [
           {
             "hint": "The Dowding System",
-            "bullet": "Coastal Chain Home radar spotted raids far out at sea while WAAF operators mapped enemy paths live → Spitfire and Hurricane crews rose straight to meet raids instead of wasting fuel on blind patrols."
+            "bullet": "Chain Home radar and WAAF plotters spotted raids → directed Spitfires and Hurricanes straight there."
           },
           {
             "hint": "Allied pilot teamwork",
-            "bullet": "Pilots from Britain, Poland’s No. 303 Squadron, Canada, and the Caribbean flew side by side → international crews replaced exhausted flyers and kept squadrons airborne."
+            "bullet": "British, Polish 303, Canadian, and Caribbean pilots flew together → kept RAF squadrons airborne."
           },
           {
             "hint": "Switch to London",
@@ -532,11 +532,11 @@
         "context": [
           {
             "hint": "Fighter production edge",
-            "bullet": "Under Lord Beaverbrook, British factories built Hurricanes and Spitfires faster than Germany replaced lost fighters → the RAF held enough planes even at the peak of battle."
+            "bullet": "Lord Beaverbrook’s factories outbuilt German fighter losses → kept RAF aircraft stocked."
           },
           {
             "hint": "Home airspace advantage",
-            "bullet": "British pilots who bailed out over Kent or Sussex could return to fly again → shot-down German aircrew were captured as prisoners."
+            "bullet": "Downed British pilots over Kent flew again → captured German aircrew left the fight."
           }
         ],
         "stems": [
@@ -553,7 +553,7 @@
             "stem": "When Hitler shifted Luftwaffe attacks from RAF airfields onto London in September 1940,"
           }
         ],
-        "watch_out": "Do not credit victory solely to Spitfires or British pilots alone: Hurricane squadrons shot down more bombers, radar coordination guided every interception, and roughly one in five RAF pilots came from overseas allies.",
+        "watch_out": "Not just Spitfires or Britons won — Hurricanes downed more bombers, radar led them, and 1 in 5 pilots were overseas allies.",
         "curated": true,
         "prose_hash": "5e014a5e7b",
         "prose_fp": "d394f378",
@@ -564,25 +564,25 @@
         "passage": [
           {
             "hint": "Propaganda versus death",
-            "bullet": "Ministry of Information posters showed smiling Londoners, even as Blitz raids on London, Coventry, Belfast, and Clydebank killed over forty thousand civilians → official art hid severe daily suffering."
+            "bullet": "Posters showed smiling Londoners → yet Blitz raids on four cities killed 40,000+ civilians."
           },
           {
             "hint": "Unequal shelter conditions",
-            "bullet": "Rich guests slept in dry West End hotel cellars while East End dockers packed damp railway arches lacking toilets → bombing exposed sharp class divides in safety and comfort."
+            "bullet": "Rich guests used hotel cellars while dockers packed damp arches → bombing exposed class divides."
           },
           {
             "hint": "Private diary anger",
-            "bullet": "Private Mass Observation diaries recorded exhaustion, anger at high black-market prices, and quiet fear → morale survived alongside real distress and resentment."
+            "bullet": "Mass Observation diaries noted fatigue, black-market anger, and fear → morale hid real stress."
           }
         ],
         "context": [
           {
             "hint": "Underground Tube push",
-            "bullet": "At first the government locked London Underground stations to stop crowds sheltering there → working-class Londoners bought cheap tickets and camped on platforms anyway, forcing officials to give way."
+            "bullet": "Officials locked Underground stations at first → workers bought cheap tickets until rules changed."
           },
           {
             "hint": "Nationwide Blitz targets",
-            "bullet": "Industrial ports like Clydebank and Belfast suffered devastating raids outside London → the Blitz strained shipbuilding and factory towns across the whole United Kingdom."
+            "bullet": "Clydebank and Belfast suffered heavy raids → Blitz struck factories across the whole UK."
           }
         ],
         "stems": [
@@ -610,21 +610,21 @@
         "passage": [
           {
             "hint": "Fair food rationing",
-            "bullet": "Parliament rationed butter, meat, sugar, and petrol while citizens dug allotments on bomb sites and gave scrap iron → scarce supplies were shared fairly and vital war metal was saved."
+            "bullet": "Rationing, allotments, and scrap drives shared scarce food fairly → saved vital war metal."
           },
           {
             "hint": "Women in munitions",
-            "bullet": "Millions of women filled shells at Woolwich, farmed in the Women’s Land Army, and guided guns with ATS crews → factories and air defences stayed staffed as men fought overseas."
+            "bullet": "Women filled shells, farmed, and ran gun crews → kept factories and defences running."
           },
           {
             "hint": "Unequal wartime pay",
-            "bullet": "Women’s pay still trailed men’s wages, yet their labour kept war works open → Britain sustained total war production despite heavy bombing."
+            "bullet": "Women earned less than men → yet their work kept total war industry alive."
           }
         ],
         "context": [
           {
             "hint": "Conscription of women",
-            "bullet": "From December 1941, Britain became the only Allied nation outside the USSR to conscript unmarried women into war work → labour shortages left Parliament no alternative."
+            "bullet": "From December 1941 Britain conscripted unmarried women → labour shortages forced the step."
           },
           {
             "hint": "Working-class diet",
@@ -656,7 +656,7 @@
         "passage": [
           {
             "hint": "Cracking daily Enigma",
-            "bullet": "Alan Turing and Joan Clarke led teams cracking German Enigma codes that reset every dawn → skilled Wrens ran Bombe and Colossus machines round the clock to read secret signals."
+            "bullet": "Alan Turing and Joan Clarke cracked Enigma → Wrens ran Bombe and Colossus machines nonstop."
           },
           {
             "hint": "Ultra convoy warnings",
@@ -664,17 +664,17 @@
           },
           {
             "hint": "Thirty-year secrecy",
-            "bullet": "Bletchley kept its work hidden for thirty years while helping carry Britain past 1940 → Germany never realised its codes were broken."
+            "bullet": "Bletchley stayed secret thirty years → Germany never realised its codes were broken."
           }
         ],
         "context": [
           {
             "hint": "Polish Enigma pioneers",
-            "bullet": "Polish mathematicians Marian Rejewski and colleagues shared early Enigma breakthroughs with Britain and France in 1939 → Bletchley built directly on Polish codebreaking genius."
+            "bullet": "Polish codebreaker Rejewski shared early Enigma breaks in 1939 → Bletchley built on Polish work."
           },
           {
             "hint": "Protecting the secret",
-            "bullet": "Commanders had to invent spy-plane sightings before attacking U-boats found via Ultra → acting without cover risked alerting Germany to change its cipher system."
+            "bullet": "Commanders faked spy-plane sightings before attacking → hid Ultra so Germany kept its ciphers."
           }
         ],
         "stems": [
@@ -704,25 +704,25 @@
         "passage": [
           {
             "hint": "Operation Barbarossa scale",
-            "bullet": "On 22 June 1941, Hitler broke his Soviet pact and sent three million Axis troops into the Soviet Union → the war expanded into a vast clash while mobile SS squads murdered Jewish towns behind the front."
+            "bullet": "On 22 June 1941 three million Axis troops invaded the USSR → SS squads murdered Jews."
           },
           {
             "hint": "Factories behind Urals",
-            "bullet": "As icy mud froze German engines near Moscow, Soviet workers moved tank plants east behind the Urals → the USSR survived the shock and out-produced Germany."
+            "bullet": "As mud froze German engines, Soviet workers moved plants east → out-produced Germany."
           },
           {
             "hint": "Grand Alliance formed",
-            "bullet": "After Japan bombed Pearl Harbor in December 1941, Hitler declared war on the United States → British, Soviet, and US industrial and military power united against Germany."
+            "bullet": "After Pearl Harbor, Hitler declared war on the USA → three powers united."
           }
         ],
         "context": [
           {
             "hint": "War of annihilation",
-            "bullet": "Hitler treated the Eastern Front as a racial war for land and slave labour, not a normal campaign → Soviet resistance became a fight for national survival."
+            "bullet": "Hitler fought a racial war for land and slave labour → Soviets fought for survival."
           },
           {
             "hint": "Lend-Lease lifelines",
-            "bullet": "Once America entered the war, US trucks, boots, aviation fuel, and tinned food flowed to both Britain and the USSR → Soviet armies gained vital mobility."
+            "bullet": "US trucks, fuel, and food supplied Britain and the USSR → boosted Soviet mobility."
           }
         ],
         "stems": [
@@ -750,25 +750,25 @@
         "passage": [
           {
             "hint": "Suez Canal lifeline",
-            "bullet": "General Erwin Rommel’s tanks drove east toward Egypt’s Suez Canal → losing Suez would cut Britain’s sea lifeline to India, Australia, and Middle Eastern oilfields."
+            "bullet": "Rommel pushed toward Suez → losing it cut Britain’s lifeline to India, Australia, and oil."
           },
           {
             "hint": "Commonwealth Eighth Army",
-            "bullet": "In October 1942, General Bernard Montgomery united British, Australian, New Zealand, Indian, and South African troops at El Alamein → Empire forces worked together with American Sherman tanks and RAF strikes."
+            "bullet": "In October 1942 Montgomery led five Empire armies at El Alamein with US Shermans."
           },
           {
             "hint": "First land victory",
-            "bullet": "Allied guns broke Rommel’s line at El Alamein → Britain won its first great land victory and ended Axis hopes of seizing Egypt."
+            "bullet": "Allied guns broke Rommel at El Alamein → Britain’s first big land win, saving Egypt."
           }
         ],
         "context": [
           {
             "hint": "Bells rung again",
-            "bullet": "Church bells across Britain rang out after El Alamein for the first time since 1940 → news of a decisive land win lifted morale after years of retreat."
+            "bullet": "Church bells rang out for the first time since 1940 → lifted British morale."
           },
           {
             "hint": "Torch pincer movement",
-            "bullet": "Two weeks later, US and British forces landed in Morocco and Algeria in Operation Torch → Rommel’s surviving Afrika Korps were trapped from both sides."
+            "bullet": "Two weeks later, Operation Torch landed in North Africa → trapped Rommel both sides."
           }
         ],
         "stems": [
@@ -796,21 +796,21 @@
         "passage": [
           {
             "hint": "Atlantic supply threat",
-            "bullet": "German U-boat wolfpacks hunted convoys hauling wheat, steel, and oil from Canada and the USA → starving Britain had to secure the sea before any invasion of France could sail."
+            "bullet": "U-boat packs hunted wheat, steel, and oil convoys → sea lanes had to hold."
           },
           {
             "hint": "Closing air gap",
-            "bullet": "By spring 1943, escort aircraft carriers, long-range Liberator planes, sharp radar, and Bletchley Park intelligence worked together → Allied forces closed the deadly mid-Atlantic “air gap”."
+            "bullet": "By spring 1943 carriers, Liberators, radar, and Bletchley closed the Atlantic “air gap”."
           },
           {
             "hint": "May 1943 withdrawal",
-            "bullet": "Germany lost forty-one U-boats in May 1943 and pulled its packs back → Britain’s ocean bridge was secured for troops and supplies."
+            "bullet": "Germany lost 41 U-boats in May 1943 → Britain’s ocean bridge stayed open."
           }
         ],
         "context": [
           {
             "hint": "Merchant Navy sacrifice",
-            "bullet": "Civilian merchant sailors faced higher death rates than many frontline armed services → without their courage, Britain would have run out of fuel and food."
+            "bullet": "Merchant sailors suffered steep death rates → kept Britain fed and fuelled."
           },
           {
             "hint": "Liberty ship output",
@@ -842,21 +842,21 @@
         "passage": [
           {
             "hint": "Room-by-room defence",
-            "bullet": "Even after German bombs smashed Stalingrad to rubble, Soviet soldiers and factory workers fought room by room through ruined steelworks → German tanks lost their speed advantage in street ruins."
+            "bullet": "In ruined Stalingrad, Soviets fought room by room → German tanks lost speed."
           },
           {
             "hint": "Sixth Army encircled",
-            "bullet": "In November 1942, Soviet armies trapped the German Sixth Army inside a freezing ring → ninety-one thousand starving troops surrendered on 2 February 1943."
+            "bullet": "In November 1942 Soviets encircled Germany’s Sixth Army → 91,000 surrendered, 2 February 1943."
           },
           {
             "hint": "Eastern Front losses",
-            "bullet": "Roughly four-fifths of German army losses fell on the Eastern Front → after Stalingrad, Berlin never regained the military lead in Europe."
+            "bullet": "Four-fifths of German losses fell in the east → Berlin lost Europe’s lead."
           }
         ],
         "context": [
           {
             "hint": "No-retreat order",
-            "bullet": "Hitler forbade General Paulus from breaking out of Stalingrad and relied on failing Luftwaffe airlifts → stubborn leadership doomed an entire German army."
+            "bullet": "Hitler barred breakout and trusted weak airlifts → doomed Germany’s Sixth Army."
           },
           {
             "hint": "Shattered Nazi myth",
@@ -877,7 +877,7 @@
             "stem": "Historians view Stalingrad as Europe’s decisive turning point because roughly four-fifths of"
           }
         ],
-        "watch_out": "Although El Alamein was Britain’s vital breakthrough, the Eastern Front absorbed roughly four-fifths of German military losses, making Stalingrad the largest turning point of the European war.",
+        "watch_out": "El Alamein mattered to Britain, yet the Eastern Front took four-fifths of German losses — making Stalingrad Europe’s biggest turn.",
         "curated": true,
         "prose_hash": "48bd1ef695",
         "prose_fp": "9f24c5d0",
@@ -888,25 +888,25 @@
         "passage": [
           {
             "hint": "D-Day Normandy landings",
-            "bullet": "On 6 June 1944, seven thousand ships carried 156,000 British, US, and Canadian troops onto Normandy beaches while French Resistance teams cut railways → the Western Allies reopened a second front in France."
+            "bullet": "On 6 June 1944, 156,000 Allies hit Normandy → French Resistance cut German railways."
           },
           {
             "hint": "Mulberry supply harbours",
-            "bullet": "Despite fierce losses at Omaha Beach and Caen, floating Mulberry ports drove supplies inland → Allied armies broke out across France and crossed the Rhine."
+            "bullet": "Floating Mulberry ports poured supplies past Omaha and Caen → Allies crossed the Rhine."
           },
           {
             "hint": "Two-front collapse",
-            "bullet": "As Western armies crossed the Rhine, Red Army troops stormed Berlin in April 1945 → Hitler died and Germany surrendered on 8 May 1945, VE Day."
+            "bullet": "Red Army troops took Berlin in April 1945 → Germany surrendered, 8 May VE Day."
           }
         ],
         "context": [
           {
             "hint": "Deception at Calais",
-            "bullet": "Allied intelligence used dummy tanks and radio traffic to fool Hitler into expecting landings at Calais → German armoured reserves stayed pinned away from Normandy."
+            "bullet": "Dummy tanks tricked Hitler into expecting Calais → pinned German armour away."
           },
           {
             "hint": "Operation Bagration",
-            "bullet": "Two weeks after D-Day, a massive Red Army offensive shattered German forces in Belarus → Germany could no longer shift troops between east and west."
+            "bullet": "Two weeks after D-Day, Soviet attacks broke Belarus → stopped German troop shifts."
           }
         ],
         "stems": [
@@ -936,25 +936,25 @@
         "passage": [
           {
             "hint": "Largest volunteer army",
-            "bullet": "Between 1939 and 1945, 2.5 million Indian volunteers formed the largest volunteer army in world history → Britain never truly fought “alone”."
+            "bullet": "2.5 million Indian volunteers formed history’s largest volunteer army → Britain never fought “alone”."
           },
           {
             "hint": "Africa and Italy",
-            "bullet": "Hindu, Muslim, Sikh, and Gurkha troops fought beside British units at El Alamein in Africa and Monte Cassino in Italy → Indian regiments were vital across Mediterranean and Middle Eastern fronts."
+            "bullet": "Hindu, Muslim, Sikh, and Gurkha troops fought at El Alamein and Monte Cassino."
           },
           {
             "hint": "Kohima and Imphal",
-            "bullet": "In 1944, General Slim’s Fourteenth Army united Indian, African, and British troops to halt Japan at Kohima and Imphal → soldiers like Subedar Lalbahadur Thapa VC pushed Japanese forces back across Burma."
+            "bullet": "General Slim’s Fourteenth Army stopped Japan at Kohima and Imphal, 1944 → retook Burma."
           }
         ],
         "context": [
           {
             "hint": "Victoria Cross bravery",
-            "bullet": "Indian and Gurkha soldiers won dozens of Victoria Crosses across North Africa, Italy, and Burma → their frontline sacrifice earned respect far beyond Britain."
+            "bullet": "Indian and Gurkha troops won dozens of Victoria Crosses → earned global respect."
           },
           {
             "hint": "Diverse motivations",
-            "bullet": "Indian volunteers joined for steady pay, family military honour, and pride in defending their homeland from fascism → service coexisted with rising desire for self-rule."
+            "bullet": "Soldiers joined for pay, honour, and anti-fascism → while backing Indian self-rule."
           }
         ],
         "stems": [
@@ -971,7 +971,7 @@
             "stem": "In 1944, General Slim’s Fourteenth Army turned the tide against Japan in Asia by"
           }
         ],
-        "watch_out": "The myth that Britain stood alone in 1940–1941 hides the reality that Britain’s Empire and Commonwealth supplied millions of troops, ships, and raw materials from the very start of the war.",
+        "watch_out": "Britain never stood alone in 1940–1941 — Empire and Commonwealth supplied millions of troops, ships, and materials.",
         "curated": true,
         "prose_hash": "52e6fc5d38",
         "prose_fp": "ee2570a9",
@@ -982,25 +982,25 @@
         "passage": [
           {
             "hint": "Liberating Ethiopia",
-            "bullet": "Over half a million troops from Nigeria, Ghana, Kenya, Uganda, and Sierra Leone joined the West African Frontier Force and King’s African Rifles → in 1941, they fought beside Indian troops to drive Italy out of Ethiopia and restore Emperor Haile Selassie."
+            "bullet": "500,000+ West and East African troops fought Italy in Ethiopia, 1941 → freed Haile Selassie."
           },
           {
             "hint": "Burma jungle campaigns",
-            "bullet": "From 1943, the 81st West African and 11th East African Divisions sailed to Burma → they hauled heavy mortars up steep tracks and crossed the Chindwin River to push back Japanese forces."
+            "bullet": "From 1943, African divisions hauled mortars into Burma → pushed Japan past the Chindwin."
           },
           {
             "hint": "Home front resources",
-            "bullet": "Local miners across African colonies dug vital copper, tin, and rubber → African labour supplied raw materials essential for Allied tanks, radios, and tyres."
+            "bullet": "African miners dug vital copper, tin, and rubber → supplied Allied tanks and tyres."
           }
         ],
         "context": [
           {
             "hint": "Conscription and pressure",
-            "bullet": "While many African soldiers volunteered, colonial officials also used chiefs and quotas to press men into labour and military service → wartime contributions came with heavy local burdens."
+            "bullet": "Officials also used chiefs and quotas to draft men → imposed heavy local burdens."
           },
           {
             "hint": "Unequal pay barrier",
-            "bullet": "African troops often received lower pay than white soldiers and faced barriers to officer rank → frustration after service helped fuel independence movements."
+            "bullet": "Lower pay and rank bars angered African troops → fuelled independence drives."
           }
         ],
         "stems": [
@@ -1028,7 +1028,7 @@
         "passage": [
           {
             "hint": "Caribbean RAF volunteers",
-            "bullet": "Ten thousand Caribbean volunteers joined the RAF, British war works, and Scottish timber camps → Trinidad’s Ulric Cross flew eighty raids over Germany while Lilian Bader worked as a trailblazing Black WAAF instrument fixer."
+            "bullet": "10,000 Caribbean volunteers served → Ulric Cross flew 80 raids; Lilian Bader fixed aircraft gear."
           },
           {
             "hint": "Canadian D-Day role",
@@ -1036,17 +1036,17 @@
           },
           {
             "hint": "ANZAC global fronts",
-            "bullet": "Australian and New Zealand troops held Tobruk in Libya, fought at El Alamein, and battled Japan across New Guinea → Dominion forces fought simultaneously in North Africa and the Pacific."
+            "bullet": "Australian and New Zealand troops fought at Tobruk, El Alamein, and New Guinea at once."
           }
         ],
         "context": [
           {
             "hint": "Ending colour bar",
-            "bullet": "At the start of the war, British rules restricted non-white recruits from officer commissions → desperate pilot shortages forced the RAF to drop the colour bar and train Caribbean aircrew."
+            "bullet": "Early rules barred non-white officers → pilot shortages ended the RAF colour bar."
           },
           {
             "hint": "Commonwealth air training",
-            "bullet": "Canada hosted the British Commonwealth Air Training Plan far from German bombs → over 130,000 Allied aircrew trained safely on Canadian airfields."
+            "bullet": "Canada’s Air Training Plan trained 130,000+ Allied aircrew safely away from bombs."
           }
         ],
         "stems": [
@@ -1074,25 +1074,25 @@
         "passage": [
           {
             "hint": "Quit India arrests",
-            "bullet": "When Mahatma Gandhi led the August 1942 Quit India Movement urging freedom first, British rulers jailed over sixty thousand peaceful Indian protesters → political tension deepened across wartime India."
+            "bullet": "During Gandhi’s 1942 Quit India Movement, Britain jailed 60,000+ protesters → deepened tension."
           },
           {
             "hint": "Bengal Famine toll",
-            "bullet": "In 1943, the Bengal Famine killed up to three million people → starvation struck cities and villages while Allied priorities focused on military fronts."
+            "bullet": "In 1943 the Bengal Famine killed up to three million → Allied ships focused elsewhere."
           },
           {
             "hint": "Wartime food disruption",
-            "bullet": "Japan’s capture of Burma cut off rice imports, cyclones wrecked crops, and British officials seized river boats for army use → vital food transport collapsed and starving villages paid a bitter price."
+            "bullet": "Burma’s fall, cyclones, and seized river boats broke food transport → villages starved."
           }
         ],
         "context": [
           {
             "hint": "Refused grain imports",
-            "bullet": "London war planners prioritised shipping space for European armies and stockpiles over emergency grain for Bengal → British policy worsened an already severe regional shortage."
+            "bullet": "London put ships for European armies ahead of Bengal grain → worsened severe shortage."
           },
           {
             "hint": "Collapsed imperial trust",
-            "bullet": "Seeing millions starve under British rule convinced many Indians that London could not be trusted to govern India fairly → demands for immediate independence became unstoppable after 1945."
+            "bullet": "Watching millions starve convinced Indians British rule must end after 1945."
           }
         ],
         "stems": [
@@ -1109,7 +1109,7 @@
             "stem": "British military decisions directly worsened food shortages in Bengal when officials"
           }
         ],
-        "watch_out": "Do not blame the 1943 Bengal Famine on bad weather alone: cyclones and Japan’s capture of Burma mattered, yet British policies—such as seizing river boats and delaying grain imports—turned shortages into mass starvation.",
+        "watch_out": "Weather alone didn’t cause Bengal’s famine — seized boats and delayed grain imports turned shortages into mass starvation.",
         "curated": true,
         "prose_hash": "e572fc8be3",
         "prose_fp": "6b9abee7",
@@ -1120,25 +1120,25 @@
         "passage": [
           {
             "hint": "Exhausted debtor Britain",
-            "bullet": "Victory in 1945 left Britain deep in debt → London lacked the money and troops needed to hold rebellious colonies by force."
+            "bullet": "1945 left Britain deep in debt → lacked cash or troops to hold colonies."
           },
           {
             "hint": "Veterans demand votes",
-            "bullet": "Indian, Nigerian, and Kenyan veterans asked why they risked death to free Europe while denied votes at home → India and Pakistan won freedom in August 1947, followed by Burma, Ghana, and Caribbean states."
+            "bullet": "Veterans demanded votes at home → India and Pakistan freed, 1947; Ghana followed."
           },
           {
             "hint": "Empire Windrush arrival",
-            "bullet": "In June 1948, Caribbean RAF veterans like Sam King sailed to Tilbury aboard HMT Empire Windrush → colonial service helped rebuild post-war Britain and reshape its society."
+            "bullet": "In June 1948 Caribbean veterans like Sam King arrived aboard HMT Empire Windrush."
           }
         ],
         "context": [
           {
             "hint": "British Nationality Act",
-            "bullet": "The 1948 British Nationality Act recognised Commonwealth people as British citizens with the right to settle and work in Britain → post-war hospitals and transport relied on Caribbean workers."
+            "bullet": "The 1948 Nationality Act let Commonwealth citizens settle → rebuilt hospitals and transport."
           },
           {
             "hint": "Atlantic Charter promise",
-            "bullet": "In 1941, Churchill and Roosevelt signed the Atlantic Charter backing people’s right to choose their own government → anti-colonial leaders used Britain’s own wartime words to claim independence."
+            "bullet": "1941’s Atlantic Charter backed self-rule → colonies used Britain’s words to seek freedom."
           }
         ],
         "stems": [
@@ -1168,11 +1168,11 @@
         "passage": [
           {
             "hint": "Pearl Harbor attack",
-            "bullet": "Seeking oil and rubber blocked by US trade bans, Japanese planes bombed Pearl Harbor on 7 December 1941 → Japan launched rapid sweeps across Malaya, Hong Kong, the Philippines, and Burma."
+            "bullet": "After US trade bans, Japan bombed Pearl Harbor, 7 December 1941 → swept Asia."
           },
           {
             "hint": "Fall of Singapore",
-            "bullet": "Britain’s naval base at Singapore fell on 15 February 1942, sending eighty thousand British, Australian, and Indian troops into brutal prison camps → Churchill called it Britain’s worst defeat."
+            "bullet": "Singapore fell, 15 February 1942 → 80,000 Allied troops entered brutal prison camps."
           },
           {
             "hint": "Imperial myth broken",
@@ -1182,11 +1182,11 @@
         "context": [
           {
             "hint": "Guns pointed seaward",
-            "bullet": "Singapore’s coastal defences were built to stop ships from the sea, yet Japanese soldiers marched swiftly down the Malayan jungle → poor planning left the base vulnerable."
+            "bullet": "Singapore’s guns faced seawards → Japan attacked swiftly down the Malayan jungle."
           },
           {
             "hint": "USA enters war",
-            "bullet": "Bombing Pearl Harbor brought the massive US industrial economy directly into the Pacific and European wars → Japan gained short-term speed against an enemy that could outbuild it long-term."
+            "bullet": "Pearl Harbor pulled giant US industry into war → outbuilt Japan long-term."
           }
         ],
         "stems": [
@@ -1214,25 +1214,25 @@
         "passage": [
           {
             "hint": "Midway naval victory",
-            "bullet": "At Midway in June 1942, US Navy carriers sank four Japanese warships and began island-hopping → Allied planes seized airstrips closer to Tokyo while skipping strong bases."
+            "bullet": "At Midway, June 1942, US carriers sank four warships → began island-hopping toward Tokyo."
           },
           {
             "hint": "Okinawa casualty shock",
-            "bullet": "At Okinawa in spring 1945, twelve thousand US troops and over one hundred thousand Japanese soldiers and civilians died amid kamikaze strikes → fighting grew deadlier closer to Japan’s home islands."
+            "bullet": "Okinawa, spring 1945, killed 12,000 US troops and 100,000+ Japanese amid kamikaze attacks."
           },
           {
             "hint": "Truman invasion warnings",
-            "bullet": "Advisers warned President Harry Truman that invading mainland Japan could cost massive Allied and Japanese lives → heavy Okinawa losses shaped his search for a faster way to force surrender."
+            "bullet": "Advisers warned invasion would cost vast lives → shaped Truman’s push for quick surrender."
           }
         ],
         "context": [
           {
             "hint": "Codebreakers at Midway",
-            "bullet": "US Navy intelligence had cracked key Japanese naval codes before Midway → American carriers ambushed the Japanese fleet instead of walking into a trap."
+            "bullet": "Cracked naval codes helped US carriers ambush Japan’s fleet at Midway."
           },
           {
             "hint": "Firebombing of Tokyo",
-            "bullet": "Before August 1945, US bombers had already burned huge parts of Tokyo and other Japanese cities with incendiary bombs → mainland Japan was already suffering immense destruction."
+            "bullet": "US firebombing had already burned huge parts of Tokyo before August 1945."
           }
         ],
         "stems": [
@@ -1245,7 +1245,7 @@
             "stem": "The spring 1945 battle for Okinawa alarmed Washington because kamikaze attacks and fierce defence showed"
           },
           {
-            "badge": "TRUMAN’S DILEMMA",
+            "badge": "TRUMAN’S CHOICE",
             "stem": "Projected losses from a mainland invasion pushed President Truman in 1945 to consider"
           }
         ],
@@ -1260,25 +1260,25 @@
         "passage": [
           {
             "hint": "Manhattan Project decision",
-            "bullet": "British, Canadian, and US teams on the secret Manhattan Project built the first atomic bombs → turning down a harmless warning blast, President Truman ordered nuclear strikes to force rapid surrender."
+            "bullet": "Allied teams built the bomb under the Manhattan Project → Truman ordered nuclear strikes."
           },
           {
             "hint": "Hiroshima and Nagasaki",
-            "bullet": "At 8:15 am on 6 August 1945, an atomic bomb flattened Hiroshima and killed eighty thousand people in blinding heat and blast waves → three days later, a second bomb struck Nagasaki."
+            "bullet": "On 6 August 1945 Hiroshima lost 80,000; three days later Nagasaki was bombed."
           },
           {
             "hint": "Year-end death toll",
-            "bullet": "Over two hundred thousand people died by year’s end while Hibakusha survivors bore lifelong sickness → radiation left lasting wounds long after the explosions."
+            "bullet": "200,000+ died by year’s end → Hibakusha survivors bore lifelong radiation illness."
           }
         ],
         "context": [
           {
             "hint": "British Tube Alloys",
-            "bullet": "British scientists and refugees from Europe launched early atomic calculations under Tube Alloys before joining US teams → the bomb was an Allied scientific project, though Washington controlled its use."
+            "bullet": "British Tube Alloys scientists started early work before joining US Manhattan teams."
           },
           {
             "hint": "Invisible radiation sickness",
-            "bullet": "Even people who survived the initial flash later suffered burns, hair loss, and leukaemia → doctors in 1945 had never treated atomic radiation sickness before."
+            "bullet": "Flash survivors later faced burns, hair loss, and leukaemia → new atomic sickness."
           }
         ],
         "stems": [
@@ -1306,25 +1306,25 @@
         "passage": [
           {
             "hint": "Saving invasion lives",
-            "bullet": "Defenders of Truman’s choice argue the atomic bombs forced Emperor Hirohito’s 15 August surrender broadcast → they claim nuclear shock spared troops from a bloody 1946 mainland invasion."
+            "bullet": "Defenders claim atomic bombs forced 15 August surrender → spared a 1946 invasion."
           },
           {
             "hint": "Soviet Manchuria shock",
-            "bullet": "Later historians highlight 8 August 1945, when Stalin’s Red Army smashed into Manchuria → Soviet attack ended Japan’s last hope for negotiated peace talks."
+            "bullet": "Others stress 8 August 1945 → Stalin’s Red Army smashed into Manchuria."
           },
           {
             "hint": "Signalling to Moscow",
-            "bullet": "Other historians argue Washington wanted to end the war fast before Soviet gains grew and show nuclear strength to Moscow → Japan surrendered formally aboard USS Missouri on 2 September under twin pressures."
+            "bullet": "Some say Truman also warned Moscow → Japan surrendered aboard USS Missouri, 2 September."
           }
         ],
         "context": [
           {
             "hint": "Keeping the Emperor",
-            "bullet": "Japanese leaders delayed surrender partly out of fear that the Allies would remove Emperor Hirohito → Allied hints that he might stay helped clear the final hurdle."
+            "bullet": "Japan feared losing Emperor Hirohito → Allied hints he might stay helped end war."
           },
           {
             "hint": "Access to archives",
-            "bullet": "Once Soviet and Japanese records opened decades later, historians could compare Tokyo’s reaction to Hiroshima with its panic over the Soviet invasion → scholarship shifted beyond a single-cause story."
+            "bullet": "Opened Soviet and Japanese records shifted debate beyond one simple cause."
           }
         ],
         "stems": [
@@ -1341,7 +1341,7 @@
             "stem": "Revisionist writers also question Washington’s motives, suggesting the bombings aimed to"
           }
         ],
-        "watch_out": "Do not treat Hiroshima and Nagasaki as the sole unchallenged cause of Japan’s surrender: historians fiercely debate how much weight belonged to the 8 August Soviet invasion of Manchuria and US hopes to impress Stalin.",
+        "watch_out": "Debate continues on Hiroshima and Nagasaki — historians weigh the 8 August Soviet attack and US signals to Moscow.",
         "curated": true,
         "prose_hash": "f3954069b9",
         "prose_fp": "ee3b23fa",
@@ -1352,25 +1352,25 @@
         "passage": [
           {
             "hint": "Broken Yalta pledge",
-            "bullet": "At Yalta in February 1945, leaders agreed to split Germany and hold “free votes” across Eastern Europe → Stalin soon broke that pledge in Poland, shattering Allied trust once Germany fell."
+            "bullet": "Yalta, February 1945, promised free Eastern European votes → Stalin broke that in Poland."
           },
           {
             "hint": "New Potsdam leaders",
-            "bullet": "By the Potsdam Conference in July 1945, Truman replaced Roosevelt and Clement Attlee replaced Churchill midway → tougher anti-communist leadership clashed directly with Stalin."
+            "bullet": "At Potsdam, July 1945, Truman and Attlee replaced Roosevelt and Churchill → clashed with Stalin."
           },
           {
             "hint": "Atomic secret rivalry",
-            "bullet": "At Potsdam, Truman told Stalin America held a “new weapon of unusual force” → atomic fear and Stalin’s grip on Eastern Europe ended one global war only to launch the Cold War."
+            "bullet": "Truman mentioned a “new weapon” → atomic fear and Europe’s split launched the Cold War."
           }
         ],
         "context": [
           {
             "hint": "Wartime marriage convenience",
-            "bullet": "Britain, the USA, and the USSR had only united to defeat Nazi Germany → once Hitler died in May 1945, deep clashes over communism and capitalism returned immediately."
+            "bullet": "Allies united only to beat Hitler → May 1945 revived capitalist-communist rivalry."
           },
           {
             "hint": "Stalin’s atomic spies",
-            "bullet": "Unknown to Truman at Potsdam, Soviet spies inside the Manhattan Project had already passed atomic secrets to Moscow → Stalin acted calm while rushing to build a Soviet bomb."
+            "bullet": "Soviet spies passed Manhattan secrets → Stalin acted calm while rushing his own bomb."
           }
         ],
         "stems": [

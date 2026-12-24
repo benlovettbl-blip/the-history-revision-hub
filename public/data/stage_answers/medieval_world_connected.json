@@ -8,7 +8,7 @@
         "passage": [
           {
             "hint": "Buyid army takeover",
-            "bullet": "Distant governors kept tax silver after 900 and Buyid commanders seized army power in 945 → Abbasid caliphs lost political and military reach"
+            "bullet": "Governors kept tax silver after 900; Buyids seized Baghdad in 945 → caliphs lost power"
           },
           {
             "hint": "Rival court funding",
@@ -54,7 +54,7 @@
         "passage": [
           {
             "hint": "Cairo founded 969",
-            "bullet": "Fatimid conquerors from North Africa built walled Cairo in 969 and raised Al-Azhar → Egypt gained a grand political and religious college"
+            "bullet": "Fatimids built walled Cairo in 969 and raised Al-Azhar → gained a grand college"
           },
           {
             "hint": "Two-sea Nile link",
@@ -104,11 +104,11 @@
           },
           {
             "hint": "929 royal library",
-            "bullet": "Al-Andalus rulers turned Córdoba into a rival to Baghdad in 929 and Caliph al-Hakam II bought rare books from Baghdad and Cairo → western Iberia matched eastern capitals"
+            "bullet": "Córdoba rivalled Baghdad by 929 → Caliph al-Hakam II bought rare eastern books"
           },
           {
             "hint": "Lubna of Córdoba",
-            "bullet": "Freed woman Lubna of Córdoba worked on al-Hakam II’s staff until around 984 → Arabic records praised women scholars in writing, poetry, and maths"
+            "bullet": "Freed woman Lubna worked on al-Hakam’s staff → praised in writing, poetry, and maths"
           }
         ],
         "context": [
@@ -132,7 +132,7 @@
           },
           {
             "badge": "SCHOLARLY STAFF",
-            "stem": "The career of freed woman Lubna of Córdoba demonstrates how Umayyad courts valued..."
+            "stem": "The career of freed woman Lubna of Córdoba shows how Umayyad courts valued..."
           }
         ],
         "watch_out": "",
@@ -150,11 +150,11 @@
           },
           {
             "hint": "Replacing costly parchment",
-            "bullet": "Pressed from worn linen scraps rather than costly sheep-skin parchment, paper let workshops copy medicine and star guides fast → books became far cheaper to produce"
+            "bullet": "Made from linen scraps, paper undercut parchment → medical and star guides grew cheaper"
           },
           {
             "hint": "Al-Biruni in India",
-            "bullet": "Around 1030, Persian scientist Al-Biruni learnt Sanskrit astronomy in northern India and used a brass astrolabe → he worked out the size of the Earth cleanly"
+            "bullet": "Around 1030, Al-Biruni learnt Sanskrit astronomy in India → measured Earth with an astrolabe"
           }
         ],
         "context": [
@@ -192,7 +192,7 @@
         "passage": [
           {
             "hint": "Sealed Genizah room",
-            "bullet": "Jewish families tucked worn letters bearing God’s name into a sealed Cairo synagogue room called the Cairo Genizah → everyday ink letters survived for centuries"
+            "bullet": "Families placed letters bearing God’s name in Cairo’s Genizah → ink records lasted centuries"
           },
           {
             "hint": "1060 merchant letters",
@@ -200,7 +200,7 @@
           },
           {
             "hint": "Cross-faith shipping trust",
-            "bullet": "Letters show Jewish, Muslim, and Christian partners lending money and sharing Muslim ships across Dar al-Islam → commercial trust crossed religious borders"
+            "bullet": "Jewish, Muslim, and Christian traders shared loans and ships → trust crossed faith lines"
           }
         ],
         "context": [
@@ -227,7 +227,7 @@
             "stem": "Even though rival thrones split the map, Baghdad, Cairo, and Córdoba stayed joined through..."
           }
         ],
-        "watch_out": "The Cairo Genizah was a sacred storage room in a synagogue, not a bank—letters survived there only because traders wrote God’s name at the top and could not throw them away.",
+        "watch_out": "The Cairo Genizah was a sacred synagogue store, not a bank — letters stayed because they carried God’s name.",
         "curated": true,
         "prose_hash": "800481b4db",
         "prose_fp": "377a62a3",
@@ -244,17 +244,17 @@
           },
           {
             "hint": "1877 German label",
-            "bullet": "A German writer coined the name The Silk Road centuries later in 1877 → medieval traders never used one single road or one modern label"
+            "bullet": "A German writer coined Silk Road in 1877 → medieval traders never used that name"
           },
           {
             "hint": "Cash silk and goods",
-            "bullet": "Oasis letters show white silk bolts worked like cash alongside war horses, jade, spices, paper, and captives → silk was only one cargo among many"
+            "bullet": "Oasis letters show silk bolts acted as cash beside horses, jade, spices, and captives"
           }
         ],
         "context": [
           {
             "hint": "Turfan silk currency",
-            "bullet": "Desert oasis digs at Turfan uncovered tax receipts paid in plain silk bolts → silk functioned as everyday money when bronze coins ran short"
+            "bullet": "Turfan tax receipts paid in silk bolts → silk worked as money without coins"
           },
           {
             "hint": "Caravanserai resting inns",
@@ -286,15 +286,15 @@
         "passage": [
           {
             "hint": "Cheap heavy cargo",
-            "bullet": "Wooden ships hauled tons of heavy cargo cheaply while mountain passes slowed camels → sea routes carried bulk goods far more efficiently"
+            "bullet": "Ships carried heavy cargo cheaply while passes slowed camels → sea trade beat land"
           },
           {
             "hint": "Monsoon sea network",
-            "bullet": "Steady monsoon winds carried Arab dhows and Chinese junks between African ivory ports, Indian pepper towns, and Chinese harbours → regular voyages connected continents"
+            "bullet": "Monsoon winds drove dhows and junks between African, Indian, and Chinese ports regularly"
           },
           {
             "hint": "Al-Idrisi and Zhao Rugua",
-            "bullet": "Andalusi scholar Muhammad al-Idrisi drew his 1154 world map for King Roger II of Sicily, and Song official Zhao Rugua listed African pearls and frankincense in 1225 → Mediterranean and Chinese records tracked the same sea links"
+            "bullet": "Al-Idrisi’s 1154 map and Zhao Rugua’s 1225 list tracked the same sea links"
           }
         ],
         "context": [
@@ -332,15 +332,15 @@
         "passage": [
           {
             "hint": "1258 Baghdad sack",
-            "bullet": "Mongol armies under Hulagu Khan smashed Baghdad’s gates in 1258, killing tens of thousands and drying canals → conquest brought catastrophic urban ruin"
+            "bullet": "Hulagu Khan’s Mongols smashed Baghdad in 1258 → killed thousands and ruined canals"
           },
           {
             "hint": "Pax Mongolica safety",
-            "bullet": "Under the calm of the Pax Mongolica, Mongol rulers guarded riders and caravans from Korea to the Black Sea → single-empire peace cut banditry and border tolls"
+            "bullet": "Under Pax Mongolica, rulers guarded caravans from Korea to the Black Sea → cut tolls"
           },
           {
             "hint": "Paiza relay passes",
-            "bullet": "Carrying a metal paiza tablet brought messengers fresh horses, food, and safety → state relay posts sped news and trade across Eurasia"
+            "bullet": "A metal paiza tablet won fresh horses and safety → sped messages across Eurasia"
           }
         ],
         "context": [
@@ -367,7 +367,7 @@
             "stem": "By issuing metal paiza tablets to messengers and travellers, Mongol rulers ensured that..."
           }
         ],
-        "watch_out": "Do not treat Mongol impact as purely destructive or purely peaceful—the same empire caused the 1258 ruin of Baghdad and later policed the safest roads from Korea to the Black Sea.",
+        "watch_out": "Mongols were not only cruel or peaceful — they ruined Baghdad in 1258, then policed Asia’s safest trade roads.",
         "curated": true,
         "prose_hash": "4fc3637ea6",
         "prose_fp": "920afc7c",
@@ -378,21 +378,21 @@
         "passage": [
           {
             "hint": "Reverse East-West journey",
-            "bullet": "While Marco Polo visited Kublai Khan in the 1270s, Uyghur Turk monk Rabban Bar Sauma rode west from near Beijing around 1287 → travel ran in both directions"
+            "bullet": "As Polo visited Kublai Khan, Uyghur monk Bar Sauma rode west around 1287"
           },
           {
             "hint": "Mongol envoy in Europe",
-            "bullet": "Bar Sauma met the Pope in Rome, Philip IV in Paris, and England’s King Edward I in Bordeaux in 1288 → Asian rulers sent diplomats deep into Western Europe"
+            "bullet": "Bar Sauma met the Pope, Philip IV, and Edward I in 1288 → Asian diplomacy"
           },
           {
             "hint": "Questioning Polo’s tale",
-            "bullet": "Scholars still debate how much Marco Polo truly saw himself, whereas Bar Sauma’s European meetings are clearly recorded → Asian travellers actively shaped East-West diplomacy"
+            "bullet": "Polo’s exact route faces debate, yet Bar Sauma’s European meetings are clearly recorded"
           }
         ],
         "context": [
           {
             "hint": "Church of the East",
-            "bullet": "Bar Sauma belonged to the Church of the East → Christian communities thrived across Central Asia and China long before European missions"
+            "bullet": "Bar Sauma followed the Church of the East → Christianity spanned Central Asia and China"
           },
           {
             "hint": "Seeking Mongol alliance",
@@ -406,7 +406,7 @@
           },
           {
             "badge": "EUROPEAN MEETINGS",
-            "stem": "Acting as a Mongol envoy in 1288, Bar Sauma demonstrated Asian diplomatic reach when he met..."
+            "stem": "Acting as a Mongol envoy in 1288, Bar Sauma showed Asian diplomatic reach when he met..."
           },
           {
             "badge": "BALANCED STORY",
@@ -424,15 +424,15 @@
         "passage": [
           {
             "hint": "Ideas moving west",
-            "bullet": "Baghdad scribes copied Greek plant cures by Dioscorides in 1224 while Chinese gunpowder, printing, and magnetic compasses drifted west → trade carried useful inventions across Europe"
+            "bullet": "Baghdad copied Greek plant cures in 1224 → Chinese printing, gunpowder, and compasses moved west"
           },
           {
             "hint": "1340s plague routes",
-            "bullet": "In the 1340s, plague swept out of Central Asia along Mongol caravan routes and Genoese grain ships → fast transport carried deadly cargo beside food"
+            "bullet": "In the 1340s plague rode Mongol roads and Genoese grain ships → spread fast"
           },
           {
             "hint": "Cairo to England 1348",
-            "bullet": "Reaching Cairo, Paris, and England by 1348, those close links carried peril alongside wealth → deep connection spread the Black Death across three continents"
+            "bullet": "Hitting Cairo, Paris, and England by 1348 → trade links carried the Black Death"
           }
         ],
         "context": [
@@ -472,7 +472,7 @@
         "passage": [
           {
             "hint": "Fractured eastern rivals",
-            "bullet": "Seljuk Turks held Anatolia and Jerusalem yet fought bitter wars against Fatimid Egypt and rival lords in Syria → three rival powers split the eastern Mediterranean in 1095"
+            "bullet": "Seljuk Turks fought Fatimid Egypt and Syrian rivals → three powers split the region, 1095"
           },
           {
             "hint": "Byzantine fear 1095",
@@ -480,7 +480,7 @@
           },
           {
             "hint": "Small hired force",
-            "bullet": "Alexios asked Pope Urban II for a small force of Western knights under his command → he wanted hired troops, never expecting vast armies"
+            "bullet": "Alexios asked Urban II for a few hired knights → never expected giant armies"
           }
         ],
         "context": [
@@ -507,7 +507,7 @@
             "stem": "Meanwhile, the Seljuk Turks faced their own rivals in 1095, fighting against..."
           }
         ],
-        "watch_out": "Emperor Alexios did not ask Pope Urban II to launch a giant holy conquest of Jerusalem—he expected a manageable troop of hired Western knights to help defend Anatolia.",
+        "watch_out": "Emperor Alexios did not request a conquest of Jerusalem — he asked for hired knights to defend Anatolia.",
         "curated": true,
         "prose_hash": "460dbc45a0",
         "prose_fp": "f0a69006",
@@ -518,7 +518,7 @@
         "passage": [
           {
             "hint": "Forgiveness of sins",
-            "bullet": "At Clermont in November 1095, Pope Urban II promised warriors total forgiveness of sins if they died on the march → easing fear of Hell drew pious knights east"
+            "bullet": "At Clermont, November 1095, Urban II promised forgiveness of sins → drew pious knights east"
           },
           {
             "hint": "Stopping home violence",
@@ -526,7 +526,7 @@
           },
           {
             "hint": "Farms, fame and loot",
-            "bullet": "Families mortgaged whole farms for horses and armour while younger noble sons chased fame, land, and loot → spiritual sacrifice mixed with worldly ambition"
+            "bullet": "Families mortgaged farms while younger sons chased land and loot → faith mixed with gain"
           }
         ],
         "context": [
@@ -564,11 +564,11 @@
         "passage": [
           {
             "hint": "Emicho’s May 1096 mobs",
-            "bullet": "In May 1096, rowdy mobs led by Count Emicho twisted holy war into an excuse to murder peaceful Jewish neighbours → crusading zeal fuelled deadly attacks at home"
+            "bullet": "In May 1096, Count Emicho’s mobs murdered Jewish neighbours → zeal sparked attacks at home"
           },
           {
             "hint": "Speyer, Worms and Mainz",
-            "bullet": "Local bishops tried hiding families at Speyer and Worms while Kalonymos ben Meshullam armed defenders at Mainz → mobs broke church and city protection"
+            "bullet": "Bishops hid families at Speyer and Worms; Kalonymos defended Mainz → mobs broke protection"
           },
           {
             "hint": "Henry IV’s later ruling",
@@ -610,7 +610,7 @@
         "passage": [
           {
             "hint": "Shock at vast hosts",
-            "bullet": "Vast hosts of Western Franks camped beneath Constantinople’s walls in 1097 while princess Anna Komnene watched in shock → Byzantines feared armed crowds near their capital"
+            "bullet": "Frankish hosts camped by Constantinople in 1097 → princess Anna Komnene watched in shock"
           },
           {
             "hint": "Oaths to return cities",
@@ -618,7 +618,7 @@
           },
           {
             "hint": "Bohemond kept Antioch",
-            "bullet": "After famine and siege at Antioch in 1098, Norman duke Bohemond broke his sworn oath and kept the city → Byzantine trust broke forever"
+            "bullet": "After Antioch’s 1098 siege, Norman Bohemond broke his oath → kept it, ending trust"
           }
         ],
         "context": [
@@ -660,11 +660,11 @@
           },
           {
             "hint": "Clashing chronicler numbers",
-            "bullet": "Latin tales claimed blood reached horses’ knees while Ibn al-Athir repeated over 70,000 dead in al-Aqsa Mosque → later writers used dramatic symbolic tolls"
+            "bullet": "Latin tales claimed knee-deep blood; Ibn al-Athir listed 70,000 dead → symbolic tolls"
           },
           {
             "hint": "Genizah ransom proof",
-            "bullet": "A real 1100 Cairo Genizah letter proves Jewish captives were ransomed at Ascalon while al-Sulami urged jihad in Damascus → survivors lived, and Muslim counter-calls began"
+            "bullet": "A 1100 Genizah letter shows ransomed captives; al-Sulami urged Damascus to fight back"
           }
         ],
         "context": [
@@ -704,15 +704,15 @@
         "passage": [
           {
             "hint": "Reliant on local residents",
-            "bullet": "Too few European knights stayed in Outremer after 1099 to plough fields or fill towns → local Muslim, Jewish, and Eastern Christian residents kept farms and markets alive"
+            "bullet": "Few knights stayed after 1099 → local Muslims, Jews, and Christians ran farms and markets"
           },
           {
             "hint": "Queen Melisende 1131–1153",
-            "bullet": "Half Frankish and half Armenian, Queen Melisende ruled Jerusalem wisely from 1131 to 1153 → mixed heritage suited governing a diverse frontier state"
+            "bullet": "Half-Frankish, half-Armenian Queen Melisende ruled Jerusalem, 1131–1153 → suited a mixed state"
           },
           {
             "hint": "Melisende Psalter blend",
-            "bullet": "Her Melisende Psalter blended Latin script, bright Greek icons, and carved Islamic ivory → court culture visibly combined Western, Byzantine, and Islamic arts"
+            "bullet": "Her Psalter blended Latin script, Greek icons, and Islamic ivory → shared court art"
           }
         ],
         "context": [
@@ -750,11 +750,11 @@
         "passage": [
           {
             "hint": "Usama’s shared friendships",
-            "bullet": "Syrian noble Usama ibn Munqidh battled Frankish knights yet hunted beside Christian friends and praised a Frankish vinegar cure → wartime enemies shared neighbourly life"
+            "bullet": "Usama ibn Munqidh fought Franks yet hunted with Christian friends → enemies shared life"
           },
           {
             "hint": "Ibn Jubayr 1184 witness",
-            "bullet": "In 1184, Muslim traveller Ibn Jubayr hated Frankish rule yet saw Muslim caravans cross Acre and Tyre safely → hostile eyewitnesses confirmed steady peace and trade"
+            "bullet": "In 1184 Ibn Jubayr disliked Frankish rule yet saw Muslim caravans cross safely"
           },
           {
             "hint": "Arabic port accounts",
@@ -796,15 +796,15 @@
         "passage": [
           {
             "hint": "Fifteen years uniting",
-            "bullet": "Taking power in Egypt in 1169, Kurdish general Saladin spent fifteen years fighting rival Muslim governors in Syria and Iraq → uniting Muslim lands came before invading Outremer"
+            "bullet": "Taking Egypt in 1169, Saladin spent fifteen years uniting Muslim Syria and Iraq first"
           },
           {
             "hint": "Hattin victory 1187",
-            "bullet": "On 4 July 1187, Saladin cut Frankish knights off from water and crushed them at Hattin → Jerusalem was left open to capture"
+            "bullet": "At Hattin, 4 July 1187, Saladin cut off water → left Jerusalem open"
           },
           {
             "hint": "Ransom without massacre",
-            "bullet": "Jerusalem surrendered on 2 October 1187 with fixed ransoms and no massacre, though unpaid poor citizens were enslaved → mercy stood beside harsh medieval norms"
+            "bullet": "Jerusalem surrendered 2 October 1187 with ransoms and no massacre → unpaid poor enslaved"
           }
         ],
         "context": [
@@ -846,7 +846,7 @@
           },
           {
             "hint": "Acre violence and gifts",
-            "bullet": "Richard killed roughly 2,700 Muslim prisoners at Acre in August 1191, yet Saladin sent cool mountain snow and fresh fruit when fever shook Richard’s tent → brutal war sat beside polite talks"
+            "bullet": "Richard killed 2,700 prisoners at Acre, 1191 → yet Saladin sent snow for Richard’s fever"
           },
           {
             "hint": "1192 Jaffa hudna truce",
@@ -856,7 +856,7 @@
         "context": [
           {
             "hint": "Luttrell Psalter myth",
-            "bullet": "The famous Luttrell Psalter painting of Richard jousting Saladin was drawn in England over 130 years later → medieval artists invented a duel that never happened"
+            "bullet": "The Luttrell Psalter duel was drawn 130 years later → showed a duel never fought"
           },
           {
             "hint": "Negotiating through Al-Adil",
@@ -888,21 +888,21 @@
         "passage": [
           {
             "hint": "Secretly commanding Egypt",
-            "bullet": "When Cairo’s Sultan lay dying as French King Louis IX invaded in 1250, widow Shajar al-Durr hid his death and sent secret orders → she prevented panic in Cairo"
+            "bullet": "As Egypt’s Sultan died during Louis IX’s 1250 invasion, widow Shajar al-Durr hid it"
           },
           {
             "hint": "Queen of the Muslims",
-            "bullet": "Shajar al-Durr rallied freed Mamluk horse troops to defeat and ransom Louis IX, while gold coins named her Queen of the Muslims → a formerly enslaved woman led Egypt to victory"
+            "bullet": "She rallied Mamluks to beat Louis IX → gold coins named her Queen of Muslims"
           },
           {
             "hint": "1291 fall of Acre",
-            "bullet": "Her strong Mamluk state later halted Mongol armies and stormed Acre in 1291 → nearly two centuries of Outremer rule ended while coastal ports stayed busy"
+            "bullet": "Her Mamluk state halted Mongols and took Acre, 1291 → ended Outremer’s rule"
           }
         ],
         "context": [
           {
             "hint": "Who Mamluks were",
-            "bullet": "Mamluks were elite soldiers enslaved in youth, trained in Cairo, and freed to govern → they formed Egypt’s ruling warrior class for over 250 years"
+            "bullet": "Enslaved youth trained in Cairo became freed Mamluks → ruled Egypt 250+ years"
           },
           {
             "hint": "Trade outlasted Outremer",
@@ -915,7 +915,7 @@
             "stem": "In 1250, Shajar al-Durr stopped Egypt from collapsing against King Louis IX’s invasion by..."
           },
           {
-            "badge": "FEMALE SOVEREIGNTY",
+            "badge": "WOMAN ON THRONE",
             "stem": "Gold coins naming Shajar al-Durr Queen of the Muslims show that..."
           },
           {
@@ -936,7 +936,7 @@
         "passage": [
           {
             "hint": "1235 Manden coalition",
-            "bullet": "Around 1235, prince Sundiata Keita united farming clans in the Manden homeland beside the upper Niger River → joint force overthrew rival Susu lords"
+            "bullet": "Around 1235, Sundiata Keita united Manden clans by the Niger → beat Susu lords"
           },
           {
             "hint": "Shared village power",
@@ -950,7 +950,7 @@
         "context": [
           {
             "hint": "Century before Musa",
-            "bullet": "Mali operated as an organised federation nearly a century before Mansa Musa rode to Cairo → Musa inherited an already rich empire"
+            "bullet": "Mali thrived nearly a century before Musa’s Hajj → he inherited rich lands"
           },
           {
             "hint": "Living oral archives",
@@ -982,21 +982,21 @@
         "passage": [
           {
             "hint": "Nuggets and caravan taxes",
-            "bullet": "Emperors claimed pure gold nuggets for court, left gold dust to miners, and taxed every caravan entering Bilad al-Sudan → Mali raised steady wealth without policing every pit"
+            "bullet": "Kings claimed gold nuggets, left dust to miners, and taxed caravans → steady wealth"
           },
           {
             "hint": "Taghaza salt and copper",
-            "bullet": "Wide grey slabs of Saharan salt from Taghaza and copper bars from Takedda mattered just as much as gold → everyday essentials powered trans-Saharan trade"
+            "bullet": "Taghaza salt slabs and Takedda copper mattered as much as gold across the Sahara"
           },
           {
             "hint": "Ibn Battuta 1352–53",
-            "bullet": "Visiting in 1352–1353, North African judge Ibn Battuta praised Mali’s complete security along desert roads → strong law kept trade flowing safely"
+            "bullet": "In 1352–1353, judge Ibn Battuta praised Mali’s safe desert roads → strong law"
           }
         ],
         "context": [
           {
             "hint": "Why salt matched gold",
-            "bullet": "Saharan rock salt preserved food and replaced lost salt in hot climates → forest peoples willingly traded gold dust for salt slabs"
+            "bullet": "Salt preserved food and health → forest towns traded gold dust for salt"
           },
           {
             "hint": "Hands-off gold mining",
@@ -1028,15 +1028,15 @@
         "passage": [
           {
             "hint": "1324–25 Cairo Hajj",
-            "bullet": "Mansa Musa, king from roughly 1312 to 1337, reached Cairo on his 1324–1325 Hajj and pushed silver prices down with gifts → his generosity reshaped Egypt’s market"
+            "bullet": "On his 1324–1325 Hajj, Mansa Musa’s gold gifts dropped Cairo’s prices → shook markets"
           },
           {
             "hint": "Proud royal equality",
-            "bullet": "Writer al-Umari recorded Musa refusing to kiss the ground before Cairo’s Sultan, stating I came for the Pilgrimage → Musa behaved as an independent equal"
+            "bullet": "Al-Umari noted Musa refused to kiss Cairo’s floor → acted as a proud equal"
           },
           {
             "hint": "Loans and wealth myths",
-            "bullet": "Modern dollar guesses lack tax records behind them, and Musa borrowed silver from Cairo lenders for his trip home → viral cash claims exaggerate his spare cash"
+            "bullet": "No tax books back dollar guesses → Musa borrowed silver for his trip home"
           }
         ],
         "context": [
@@ -1063,7 +1063,7 @@
             "stem": "Historians reject modern dollar estimates of Mansa Musa’s wealth because..."
           }
         ],
-        "watch_out": "Beware viral claims calling Mansa Musa worth 400 billion dollars—no medieval tax register backs that number, and al-Umari notes he had to borrow silver for his trip home.",
+        "watch_out": "No medieval record backs viral 400-billion-dollar claims — al-Umari says Musa borrowed silver to travel home.",
         "curated": true,
         "prose_hash": "7200918b9c",
         "prose_fp": "7307fdc9",
@@ -1074,21 +1074,21 @@
         "passage": [
           {
             "hint": "Local banco clay skill",
-            "bullet": "Modern digs prove West Africans built sturdy banco clay walls long before Spanish poet Abu Ishaq al-Saheli visited → earthen architecture was homegrown"
+            "bullet": "Digs prove banco clay walls stood long before poet al-Saheli visited → homegrown craft"
           },
           {
             "hint": "Djinguereber Mosque 1325–27",
-            "bullet": "Timbuktu masons raised the grand Djinguereber Mosque around 1325–1327 from earth and timber while al-Saheli ran only one royal hall → local builders led Mali’s monuments"
+            "bullet": "Local masons built Djinguereber Mosque, 1325–1327 → al-Saheli ran only one royal hall"
           },
           {
             "hint": "11th-century family libraries",
-            "bullet": "Town families kept libraries of books and scrolls on law and stars dating from the 11th century → manuscript scholarship predated Mansa Musa’s reign"
+            "bullet": "Family libraries held 11th-century law and star books → existed before Mansa Musa"
           }
         ],
         "context": [
           {
             "hint": "Correcting outsider myths",
-            "bullet": "Outside myths once claimed an Andalusi visitor taught West Africans to build mosques → excavations confirm local banco traditions were centuries older"
+            "bullet": "Myths claimed al-Saheli taught mosque building → digs prove local craft was older"
           },
           {
             "hint": "Shared yearly upkeep",
@@ -1120,25 +1120,25 @@
         "passage": [
           {
             "hint": "Djenné clay riders",
-            "bullet": "Fired clay riders dug from Djenné and the Niger River show local rituals and faiths thriving beside Muslim courts → rural Mali kept diverse beliefs"
+            "bullet": "Djenné clay riders show local faiths thrived beside Mali’s Muslim royal courts"
           },
           {
             "hint": "1375 Catalan Atlas",
-            "bullet": "Around 1375, Majorcan mapmaker Abraham Cresques painted Mansa Musa holding a gold orb on the Catalan Atlas → Europe recognised Musa as a grand king"
+            "bullet": "Around 1375 Abraham Cresques painted Musa on the Catalan Atlas → famed across Europe"
           },
           {
             "hint": "Gold linking continents",
-            "bullet": "Europe’s gold coins relied heavily on Malian trade while Cresques called Musa the richest and most noble king → desert caravans joined Niger villages to Europe"
+            "bullet": "Europe’s gold coins relied on Malian trade → Cresques called Musa noblest king"
           }
         ],
         "context": [
           {
             "hint": "Inside and outside views",
-            "bullet": "Pairing Djenné clay figures with the Majorcan Catalan Atlas reveals Mali from inside and outside → local religious diversity sat beside global fame"
+            "bullet": "Pairing Djenné clay and Catalan Atlas shows Mali inside and out → mixed beliefs"
           },
           {
             "hint": "Respectful royal portrait",
-            "bullet": "Cresques painted Musa wearing a crown and holding a gold orb like European monarchs → 14th-century mapmakers treated Mali’s ruler with respect"
+            "bullet": "Cresques gave Musa a crown and orb → treated Mali’s king with respect"
           }
         ],
         "stems": [
@@ -1152,7 +1152,7 @@
           },
           {
             "badge": "CONTINENTAL LINKS",
-            "stem": "Together, Djenné figures and European gold coins demonstrate how desert trade..."
+            "stem": "Together, Djenné figures and European gold coins show how desert trade..."
           }
         ],
         "watch_out": "",
@@ -1168,7 +1168,7 @@
         "passage": [
           {
             "hint": "Mortarless stone city",
-            "bullet": "Shona masons shaped nearly a million granite blocks without mortar into curving eleven-metre walls housing 10,000 to 18,000 people → Great Zimbabwe was a major southern African city"
+            "bullet": "Shona masons laid nearly a million granite blocks without mortar → housed 10,000–18,000 people"
           },
           {
             "hint": "Cattle and gold trade",
@@ -1176,7 +1176,7 @@
           },
           {
             "hint": "Chirikure’s post-1450 finding",
-            "bullet": "Archaeologist Shadreck Chirikure proves Great Zimbabwe did not vanish mysteriously after 1450 → power and trade shifted as new Shona kingdoms rose nearby"
+            "bullet": "Shadreck Chirikure shows Great Zimbabwe didn’t vanish → power shifted to new Shona kingdoms"
           }
         ],
         "context": [
@@ -1214,15 +1214,15 @@
         "passage": [
           {
             "hint": "Monsoon island port",
-            "bullet": "Catching seasonal monsoon winds, wooden dhows crowded Tanzania’s coral-stone island port of Kilwa Kisiwani → Kilwa connected inland gold trails to ocean ships"
+            "bullet": "Monsoon dhows filled coral-stone Kilwa Kisiwani → linked inland gold to ocean ships"
           },
           {
             "hint": "Husuni Kubwa and coins",
-            "bullet": "Between 1310 and 1333, Sultan al-Hasan ibn Sulaiman built Husuni Kubwa palace and struck gold and copper coins → Swahili rulers held wealthy independent power"
+            "bullet": "Sultan al-Hasan built Husuni Kubwa, 1310–1333, striking coins → wealthy independent Swahili rule"
           },
           {
             "hint": "Gold for celadon bowls",
-            "bullet": "Kilwa merchants swapped ivory and Zimbabwe gold for Indian glass beads and green Chinese celadon bowls → East Africa traded across Asian seas before European ships arrived"
+            "bullet": "Kilwa swapped ivory and gold for Indian beads and Chinese celadon → global trade"
           }
         ],
         "context": [
@@ -1232,7 +1232,7 @@
           },
           {
             "hint": "Swahili coastal network",
-            "bullet": "More than thirty stone ports along East Africa shared Kiswahili and Islamic trade customs → the Swahili coast faced outward across the Indian Ocean"
+            "bullet": "Thirty+ East African ports shared Kiswahili and Islamic customs → faced the Indian Ocean"
           }
         ],
         "stems": [
@@ -1260,15 +1260,15 @@
         "passage": [
           {
             "hint": "Sonni Ali’s river navy",
-            "bullet": "From 1464, Sonni Ali turned dugout canoes into a Niger River navy, seizing Timbuktu in 1468 and Djenné in 1475 → rapid river transport built the Songhai Empire"
+            "bullet": "Sonni Ali’s Niger canoe navy seized Timbuktu, 1468, and Djenné, 1475 → built Songhai"
           },
           {
             "hint": "Askia’s weights and scholars",
-            "bullet": "Taking power in 1493, Askia Muhammad I set honest market weights and funded Muslim scholars → fair trade rules and learning anchored Songhai rule"
+            "bullet": "From 1493, Askia Muhammad I set honest weights and funded Muslim scholars"
           },
           {
             "hint": "Tarikh al-Sudan Hajj",
-            "bullet": "Later chronicles in the Tarikh al-Sudan tell how Askia rode to Mecca with 500 horsemen and 300,000 gold coins → Songhai matched Mali’s international fame"
+            "bullet": "Tarikh al-Sudan says Askia rode to Mecca with 500 horsemen and 300,000 gold coins"
           }
         ],
         "context": [
@@ -1306,21 +1306,21 @@
         "passage": [
           {
             "hint": "Walls and early brass",
-            "bullet": "Between 1440 and 1473, Oba Ewuare widened Benin City’s earth walls while royal casters forged thin-walled brass heads before bulk European copper arrived → Benin stood strong before contact"
+            "bullet": "Oba Ewuare widened Benin’s walls, 1440–1473 → casters forged brass before bulk European copper"
           },
           {
             "hint": "Kings set port fees",
-            "bullet": "When Portuguese ships anchored around 1485, African kings set port fees and traded cowrie shells, cloth, copper, and gold dust → Europeans came as traders, not rulers"
+            "bullet": "When Portugal arrived around 1485, kings set fees → Europeans came strictly as traders"
           },
           {
             "hint": "1485 Gwato to Lisbon",
-            "bullet": "Oba Ozolua sent an envoy from Gwato to Lisbon in 1485, which historian Toby Green calls a trade of equals → Benin bargained on equal diplomatic terms"
+            "bullet": "Oba Ozolua sent an envoy to Lisbon, 1485 → Toby Green calls it equal trade"
           }
         ],
         "context": [
           {
             "hint": "Avoiding colonial hindsight",
-            "bullet": "Historian Toby Green coins trade of equals to warn students against projecting 19th-century European conquest back into 1485 → early contact remained balanced"
+            "bullet": "Toby Green’s phrase warns against reading 19th-century conquest back into 1485"
           },
           {
             "hint": "Portuguese soldiers in brass",
@@ -1352,15 +1352,15 @@
         "passage": [
           {
             "hint": "Fra Mauro’s 1450s map",
-            "bullet": "In the 1450s, Venetian monk Fra Mauro drew a South-up map showing open sea curving round Africa toward Asian spices → Europeans looked outward toward richer eastern markets"
+            "bullet": "In the 1450s, Fra Mauro’s south-up map showed sea curving round Africa to Asia"
           },
           {
             "hint": "Richer non-European hubs",
-            "bullet": "Europeans knew richer hubs thrived in Baghdad, China, Mali, Songhai, Benin, and Great Zimbabwe while Western Europe sat on the outer edge in 1485 → global wealth centred on Asia and Africa"
+            "bullet": "Richer hubs thrived in Baghdad, China, Mali, Songhai, Benin, and Zimbabwe → Europe sat outside"
           },
           {
             "hint": "Post-1492 power shift",
-            "bullet": "Only after 1492 voyages to the Americas and Vasco da Gama’s 1498 voyage did silver and slavery tilt power → treating Europe as the medieval centre is Eurocentrism and Orientalism"
+            "bullet": "Only after 1492 and 1498 did power tilt → centring medieval Europe is Eurocentrism"
           }
         ],
         "context": [
@@ -1370,7 +1370,7 @@
           },
           {
             "hint": "South-up map tradition",
-            "bullet": "Fra Mauro followed Arabic mapmakers like al-Idrisi by placing South at the top → north-up maps are a modern habit, not a natural rule"
+            "bullet": "Fra Mauro placed south on top like al-Idrisi → north-up maps are modern habits"
           }
         ],
         "stems": [
