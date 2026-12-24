@@ -2180,6 +2180,75 @@ export const ICONIC_LESSON_VISUALS = {
     },
   },
   // =========================================================================
+  // Paper 2 P2: british_america (British America, 1713–83)
+  // =========================================================================
+  british_america: {
+    lesson_1: {
+      cardImage: "/images/british_america/plate_georgia_savannah_1734.jpg",
+      cardPosition: "center 28%",
+    },
+    lesson_2: {
+      cardImage: "/images/british_america/l02_banner_blackbeard_battle.jpg",
+      cardPosition: "center 28%",
+    },
+    lesson_3: {
+      cardImage: "/images/british_america/plate_virginia_tobacco_ad.jpg",
+      cardPosition: "center 28%",
+    },
+    lesson_4: {
+      cardImage: "/images/british_america/plate_fort_mose.jpg",
+      cardPosition: "center 28%",
+    },
+    lesson_5: {
+      cardImage: "/images/british_america/l05_banner_fur_trade.jpg",
+      cardPosition: "center 28%",
+    },
+    lesson_6: {
+      cardImage: "/images/british_america/l06_banner_whitefield_preaching.jpg",
+      cardPosition: "center 28%",
+    },
+    lesson_7: {
+      cardImage: "/images/british_america/l07_banner_franklin_printing.jpg",
+      cardPosition: "center 28%",
+    },
+    lesson_8: {
+      cardImage: "/images/british_america/l08_banner_louisbourg_1745.jpg",
+      cardPosition: "center 28%",
+    },
+    lesson_9: {
+      cardImage: "/images/british_america/l09_banner_quebec_1759.jpg",
+      cardPosition: "center 28%",
+    },
+    lesson_10: {
+      cardImage: "/images/british_america/l10_banner_pontiac_council.jpg",
+      cardPosition: "center 28%",
+    },
+    lesson_11: {
+      cardImage: "/images/british_america/plate_proclamation_1763.jpg",
+      cardPosition: "center 28%",
+    },
+    lesson_12: {
+      cardImage: "/images/british_america/l12_banner_boston_massacre.jpg",
+      cardPosition: "center 28%",
+    },
+    lesson_13: {
+      cardImage: "/images/british_america/l13_banner_boston_tea_party.jpg",
+      cardPosition: "center 28%",
+    },
+    lesson_14: {
+      cardImage: "/images/british_america/l14_banner_saratoga_1777.jpg",
+      cardPosition: "center 28%",
+    },
+    lesson_15: {
+      cardImage: "/images/british_america/l15_banner_yorktown_1781.jpg",
+      cardPosition: "center 28%",
+    },
+    lesson_16: {
+      cardImage: "/images/british_america/l16_banner_loyalists_nova_scotia.jpg",
+      cardPosition: "center 28%",
+    },
+  },
+  // =========================================================================
   // Queue #09: crime_punishment
   // =========================================================================
   crime_punishment: {

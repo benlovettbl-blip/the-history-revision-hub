@@ -1,0 +1,561 @@
+{
+  "unitId": "british_america",
+  "schemaVersion": "v2-living-timeline",
+  "courseTitle": "British America, 1713–83: empire and revolution",
+  "eyebrow": "Edexcel GCSE Paper 2 Option P2 • 1713–1783",
+  "beatLabels": {
+    "trigger": "Catalyst",
+    "turn": "Turning Point",
+    "legacy": "Consequence"
+  },
+  "streamFilters": [
+    {
+      "id": "all",
+      "label": "All Events"
+    },
+    {
+      "id": "society_economy",
+      "label": "Settlement & Trade"
+    },
+    {
+      "id": "slavery_resistance",
+      "label": "Slavery & Aftermath"
+    },
+    {
+      "id": "culture_ideas",
+      "label": "Faith & Enlightenment"
+    },
+    {
+      "id": "war_revolution",
+      "label": "Wars & Revolution"
+    }
+  ],
+  "eras": [
+    {
+      "id": "kt1",
+      "label": "KT 1: Settlement (1713–41)",
+      "span": "1713–1741"
+    },
+    {
+      "id": "kt2",
+      "label": "KT 2: Disrupted Society (1742–64)",
+      "span": "1742–1764"
+    },
+    {
+      "id": "kt3",
+      "label": "KT 3: Loss of an Empire (1765–83)",
+      "span": "1765–1783"
+    }
+  ],
+  "milestones": [
+    {
+      "id": "ba_m_1",
+      "year": 1713,
+      "dateLabel": "1713–33",
+      "title": "The Thirteen Colonies After 1713",
+      "era": "kt1",
+      "stream": "society_economy",
+      "lessonIndex": 0,
+      "stageIndex": 0,
+      "summary": "In 1713 , the Treaty of Utrecht opened decades of peace in North America. Along the Atlantic stretched twelve British colonies, joined by Ge",
+      "keyTerms": [
+        "thirteen colonies",
+        "New England",
+        "Middle Colonies"
+      ]
+    },
+    {
+      "id": "ba_m_2",
+      "year": 1741,
+      "dateLabel": "1741",
+      "title": "Frontier Encounters & Colonial Identity",
+      "era": "kt1",
+      "stream": "society_economy",
+      "lessonIndex": 0,
+      "stageIndex": 4,
+      "summary": "Expansion never unfolded on empty land. Beyond the Appalachian ridge stood powerful Indigenous nations who traded furs with both British and",
+      "keyTerms": [
+        "Appalachian",
+        "Indigenous peoples",
+        "assemblies"
+      ]
+    },
+    {
+      "id": "ba_m_3",
+      "year": 1713,
+      "dateLabel": "1713–41",
+      "title": "Atlantic Trade & Colonial Tobacco",
+      "era": "kt1",
+      "stream": "society_economy",
+      "lessonIndex": 1,
+      "stageIndex": 0,
+      "summary": "After 1713, colonial prosperity depended on safe sea lanes. Under British trade laws, trade with Britain moved colonial raw goods east—espec",
+      "keyTerms": [
+        "trade with Britain",
+        "West Indies",
+        "tobacco"
+      ]
+    },
+    {
+      "id": "ba_m_4",
+      "year": 1718,
+      "dateLabel": "1718–22",
+      "title": "Safer Waters & Stronger Imperial Trade",
+      "era": "kt1",
+      "stream": "society_economy",
+      "lessonIndex": 1,
+      "stageIndex": 4,
+      "summary": "Public trials and hangings followed swiftly across Boston, Williamsburg, and Charleston. Displaying pirate bodies in iron chains along busy ",
+      "keyTerms": [
+        "suppression of piracy",
+        "Royal Navy",
+        "convoy"
+      ]
+    },
+    {
+      "id": "ba_m_5",
+      "year": 1713,
+      "dateLabel": "1713–41",
+      "title": "The ‘Atlantic Trade Triangle’",
+      "era": "kt1",
+      "stream": "slavery_resistance",
+      "lessonIndex": 2,
+      "stageIndex": 0,
+      "summary": "The transatlantic slave trade powered eighteenth-century colonial growth through what historians call the ‘Atlantic trade triangle’ . On the",
+      "keyTerms": [
+        "transatlantic slave trade",
+        "Atlantic trade triangle",
+        "Middle Passage"
+      ]
+    },
+    {
+      "id": "ba_m_6",
+      "year": 1735,
+      "dateLabel": "1735–51",
+      "title": "Georgia’s 1735 Ban & Colonial Contrasts",
+      "era": "kt1",
+      "stream": "slavery_resistance",
+      "lessonIndex": 2,
+      "stageIndex": 4,
+      "summary": "Not every southern colony embraced slavery from day one. When James Oglethorpe founded Georgia in 1733 as a buffer against Spanish Florida a",
+      "keyTerms": [
+        "Georgia",
+        "ban on slavery",
+        "Malcontents"
+      ]
+    },
+    {
+      "id": "ba_m_7",
+      "year": 1739,
+      "dateLabel": "1738–39",
+      "title": "Spanish Florida & Fort Mose Sanctuary",
+      "era": "kt1",
+      "stream": "slavery_resistance",
+      "lessonIndex": 3,
+      "stageIndex": 0,
+      "summary": "Resistance took many forms, from slowing work to breaking tools, yet Britain’s rival Spain gave fugitives an explosive goal. Seeking to weak",
+      "keyTerms": [
+        "Spain",
+        "Florida",
+        "Fort Mose"
+      ]
+    },
+    {
+      "id": "ba_m_8",
+      "year": 1741,
+      "dateLabel": "1741",
+      "title": "Trials, Executions & Fragile Security",
+      "era": "kt1",
+      "stream": "slavery_resistance",
+      "lessonIndex": 3,
+      "stageIndex": 4,
+      "summary": "When Burton hinted Catholic spies backed the fires, prosecutors arrested teacher John Ury as a suspected Spanish priest. Judge Daniel Horsma",
+      "keyTerms": [
+        "John Ury",
+        "Horsmanden",
+        "executions"
+      ]
+    },
+    {
+      "id": "ba_m_9",
+      "year": 1713,
+      "dateLabel": "1713–41",
+      "title": "Mercantilism & the Navigation Acts",
+      "era": "kt1",
+      "stream": "society_economy",
+      "lessonIndex": 4,
+      "stageIndex": 0,
+      "summary": "Britain viewed its colonies through the economic theory of mercantilism : colonies existed to enrich the mother country. Older Navigation Ac",
+      "keyTerms": [
+        "mercantilism",
+        "Navigation Acts",
+        "salutary neglect"
+      ]
+    },
+    {
+      "id": "ba_m_10",
+      "year": 1741,
+      "dateLabel": "1741",
+      "title": "Indigenous Diplomacy & Rising Friction",
+      "era": "kt1",
+      "stream": "society_economy",
+      "lessonIndex": 4,
+      "stageIndex": 4,
+      "summary": "Indigenous nations were never passive bystanders in Atlantic commerce. The powerful Haudenosaunee (Iroquois Confederacy) in New York and the",
+      "keyTerms": [
+        "Haudenosaunee",
+        "Cherokee",
+        "diplomacy"
+      ]
+    },
+    {
+      "id": "ba_m_11",
+      "year": 1730,
+      "dateLabel": "1713–34",
+      "title": "Colonial Churches Before the Revival",
+      "era": "kt2",
+      "stream": "culture_ideas",
+      "lessonIndex": 5,
+      "stageIndex": 0,
+      "summary": "In the early 1700s, most colonies supported an official church—Congregationalists in New England and Anglicans in the South. Sermons were of",
+      "keyTerms": [
+        "established churches",
+        "religious revivals"
+      ]
+    },
+    {
+      "id": "ba_m_12",
+      "year": 1740,
+      "dateLabel": "1740s–60s",
+      "title": "Challenging Authority Across Colonies",
+      "era": "kt2",
+      "stream": "culture_ideas",
+      "lessonIndex": 5,
+      "stageIndex": 4,
+      "summary": "The Great Awakening reshaped far more than Sunday worship. By urging ordinary people to judge their own ministers and reject distant church ",
+      "keyTerms": [
+        "authority",
+        "shared cultural experience"
+      ]
+    },
+    {
+      "id": "ba_m_13",
+      "year": 1742,
+      "dateLabel": "1740s",
+      "title": "The Enlightenment Reaches America",
+      "era": "kt2",
+      "stream": "culture_ideas",
+      "lessonIndex": 6,
+      "stageIndex": 0,
+      "summary": "Alongside religious revivals, a cooler intellectual movement crossed the Atlantic from Europe: the Enlightenment . Thinkers such as John Loc",
+      "keyTerms": [
+        "Enlightenment",
+        "John Locke",
+        "natural rights"
+      ]
+    },
+    {
+      "id": "ba_m_14",
+      "year": 1752,
+      "dateLabel": "1752–54",
+      "title": "Franklin the Intellectual & Statesman",
+      "era": "kt2",
+      "stream": "culture_ideas",
+      "lessonIndex": 6,
+      "stageIndex": 4,
+      "summary": "As an intellectual and scientist, Franklin won worldwide fame. His 1752 kite experiment proved lightning was electricity, leading him to inv",
+      "keyTerms": [
+        "intellectual",
+        "lightning rod",
+        "Join, or Die"
+      ]
+    },
+    {
+      "id": "ba_m_15",
+      "year": 1744,
+      "dateLabel": "1744–48",
+      "title": "King George’s War & Louisbourg",
+      "era": "kt2",
+      "stream": "war_revolution",
+      "lessonIndex": 7,
+      "stageIndex": 0,
+      "summary": "From 1744 to 1748, Britain and France clashed across North America during King George’s War , part of a wider European struggle. Frontier to",
+      "keyTerms": [
+        "King George’s War",
+        "Louisbourg"
+      ]
+    },
+    {
+      "id": "ba_m_16",
+      "year": 1755,
+      "dateLabel": "1755–57",
+      "title": "Early Defeats & Fort William Henry",
+      "era": "kt2",
+      "stream": "war_revolution",
+      "lessonIndex": 7,
+      "stageIndex": 4,
+      "summary": "Between 1755 and 1757, the French and Indian War went disastrously for Britain. Colonial assemblies argued bitterly over paying for troops, ",
+      "keyTerms": [
+        "Fort William Henry",
+        "1757",
+        "assemblies"
+      ]
+    },
+    {
+      "id": "ba_m_17",
+      "year": 1759,
+      "dateLabel": "1757–58",
+      "title": "William Pitt Transforms Strategy",
+      "era": "kt2",
+      "stream": "war_revolution",
+      "lessonIndex": 8,
+      "stageIndex": 0,
+      "summary": "In late 1757, decisive minister William Pitt seized control of Britain’s war strategy. While rivals fought mostly in Europe, Pitt gambled Br",
+      "keyTerms": [
+        "William Pitt",
+        "Royal Navy",
+        "blockade"
+      ]
+    },
+    {
+      "id": "ba_m_18",
+      "year": 1763,
+      "dateLabel": "1763",
+      "title": "A Victory Pregnant With Crisis",
+      "era": "kt2",
+      "stream": "war_revolution",
+      "lessonIndex": 8,
+      "stageIndex": 4,
+      "summary": "Across British America in 1763, bells rang and bonfires burned to celebrate King George III’s triumph. Yet inside victory hid three dangerou",
+      "keyTerms": [
+        "war debt",
+        "monopoly",
+        "Indigenous"
+      ]
+    },
+    {
+      "id": "ba_m_19",
+      "year": 1763,
+      "dateLabel": "1763",
+      "title": "General Amherst & Neolin’s Prophecy",
+      "era": "kt2",
+      "stream": "war_revolution",
+      "lessonIndex": 9,
+      "stageIndex": 0,
+      "summary": "The ink on the 1763 Treaty of Paris was barely dry when British policy ignited a massive frontier war. To save money, commander-in-chief Gen",
+      "keyTerms": [
+        "Amherst",
+        "Neolin",
+        "diplomatic gifts"
+      ]
+    },
+    {
+      "id": "ba_m_20",
+      "year": 1764,
+      "dateLabel": "Feb 1764",
+      "title": "March on Philadelphia & Crisis",
+      "era": "kt2",
+      "stream": "war_revolution",
+      "lessonIndex": 9,
+      "stageIndex": 4,
+      "summary": "Emboldened by silence, roughly 250 armed Paxton Boys began a dramatic march on Philadelphia in February 1764, threatening to kill protected ",
+      "keyTerms": [
+        "march on Philadelphia",
+        "Franklin",
+        "Quaker"
+      ]
+    },
+    {
+      "id": "ba_m_21",
+      "year": 1763,
+      "dateLabel": "1763",
+      "title": "The Impact of War on British Relations",
+      "era": "kt2",
+      "stream": "war_revolution",
+      "lessonIndex": 10,
+      "stageIndex": 0,
+      "summary": "The French and Indian War radically reshaped impact of the war on American colonists’ relations with Britain . During the fighting, British ",
+      "keyTerms": [
+        "relations with Britain",
+        "British war debt",
+        "Grenville"
+      ]
+    },
+    {
+      "id": "ba_m_22",
+      "year": 1764,
+      "dateLabel": "1764",
+      "title": "Opposition Grows: Rights vs. Authority",
+      "era": "kt2",
+      "stream": "war_revolution",
+      "lessonIndex": 10,
+      "stageIndex": 4,
+      "summary": "Opposition to the Sugar Act (1764) began quietly yet set the blueprint for revolution. Boston merchants signed agreements stopping luxury im",
+      "keyTerms": [
+        "opposition to the Sugar Act",
+        "James Otis",
+        "boycotts"
+      ]
+    },
+    {
+      "id": "ba_m_23",
+      "year": 1765,
+      "dateLabel": "1765",
+      "title": "The Stamp Act Crisis",
+      "era": "kt3",
+      "stream": "war_revolution",
+      "lessonIndex": 11,
+      "stageIndex": 0,
+      "summary": "In March 1765, Prime Minister George Grenville pushed through the Stamp Act (1765) , Britain’s first direct internal tax on British America.",
+      "keyTerms": [
+        "Stamp Act",
+        "internal tax",
+        "Stamp Act Congress"
+      ]
+    },
+    {
+      "id": "ba_m_24",
+      "year": 1770,
+      "dateLabel": "Mar 1770",
+      "title": "The Boston Massacre",
+      "era": "kt3",
+      "stream": "war_revolution",
+      "lessonIndex": 11,
+      "stageIndex": 4,
+      "summary": "On the freezing night of 5 March 1770, an angry crowd pelted redcoat sentries outside Boston’s Customs House with snowballs, ice chunks, and",
+      "keyTerms": [
+        "Boston Massacre",
+        "Crispus Attucks",
+        "Paul Revere"
+      ]
+    },
+    {
+      "id": "ba_m_25",
+      "year": 1773,
+      "dateLabel": "Dec 1773",
+      "title": "The Tea Act & Boston Tea Party",
+      "era": "kt3",
+      "stream": "war_revolution",
+      "lessonIndex": 12,
+      "stageIndex": 0,
+      "summary": "After three calmer years, Prime Minister Lord North triggered a fresh crisis with the Tea Act of May 1773. To rescue the struggling East Ind",
+      "keyTerms": [
+        "Boston Tea Party",
+        "Tea Act",
+        "342 chests"
+      ]
+    },
+    {
+      "id": "ba_m_26",
+      "year": 1775,
+      "dateLabel": "May 1775",
+      "title": "Second Continental Congress",
+      "era": "kt3",
+      "stream": "war_revolution",
+      "lessonIndex": 12,
+      "stageIndex": 4,
+      "summary": "Weeks after Lexington and Concord, delegates reconvened in Philadelphia for the Second Continental Congress (1775) . Acting as an emergency ",
+      "keyTerms": [
+        "Second Continental Congress",
+        "George Washington",
+        "Olive Branch"
+      ]
+    },
+    {
+      "id": "ba_m_27",
+      "year": 1776,
+      "dateLabel": "Jan 1776",
+      "title": "Thomas Paine’s ‘Common Sense’",
+      "era": "kt3",
+      "stream": "war_revolution",
+      "lessonIndex": 13,
+      "stageIndex": 0,
+      "summary": "Even as bullets flew in 1775, many colonists still blamed Parliament while clinging loyally to King George III. One newcomer shattered that ",
+      "keyTerms": [
+        "Common Sense",
+        "Thomas Paine",
+        "monarchy"
+      ]
+    },
+    {
+      "id": "ba_m_28",
+      "year": 1778,
+      "dateLabel": "1778–79",
+      "title": "French & Spanish Involvement",
+      "era": "kt3",
+      "stream": "war_revolution",
+      "lessonIndex": 13,
+      "stageIndex": 4,
+      "summary": "Saratoga unlocked the decisive prize Benjamin Franklin had chased in Paris: foreign allies eager to avenge Britain’s 1763 triumph. In Februa",
+      "keyTerms": [
+        "France",
+        "Spain",
+        "alliance"
+      ]
+    },
+    {
+      "id": "ba_m_29",
+      "year": 1778,
+      "dateLabel": "1775–81",
+      "title": "British Strategic & Tactical Mistakes",
+      "era": "kt3",
+      "stream": "war_revolution",
+      "lessonIndex": 14,
+      "stageIndex": 0,
+      "summary": "Britain entered the war richer and stronger, yet crippling British mistakes steadily threw away its lead. Every musket, boot, and biscuit ha",
+      "keyTerms": [
+        "British mistakes",
+        "supply lines",
+        "divided command"
+      ]
+    },
+    {
+      "id": "ba_m_30",
+      "year": 1783,
+      "dateLabel": "Sep 1783",
+      "title": "The Peace of Paris (1783)",
+      "era": "kt3",
+      "stream": "war_revolution",
+      "lessonIndex": 14,
+      "stageIndex": 4,
+      "summary": "Signed on 3 September 1783, the Peace of Paris (1783) formally recognised the United States as a free sovereign nation. Britain surrendered ",
+      "keyTerms": [
+        "Peace of Paris",
+        "1783",
+        "Indigenous allies"
+      ]
+    },
+    {
+      "id": "ba_m_31",
+      "year": 1775,
+      "dateLabel": "1775–83",
+      "title": "Independence & Slavery: North vs. South",
+      "era": "kt3",
+      "stream": "slavery_resistance",
+      "lessonIndex": 15,
+      "stageIndex": 0,
+      "summary": "The War of Independence reshaped American independence for slavery in sharply opposite directions. During fighting, Virginia’s royal governo",
+      "keyTerms": [
+        "slavery",
+        "Lord Dunmore",
+        "emancipation"
+      ]
+    },
+    {
+      "id": "ba_m_32",
+      "year": 1783,
+      "dateLabel": "1783–84",
+      "title": "Resettlement in Nova Scotia & Niagara",
+      "era": "kt3",
+      "stream": "slavery_resistance",
+      "lessonIndex": 15,
+      "stageIndex": 4,
+      "summary": "The largest wave—nearly 35,000 Loyalists—landed in cold, rocky Nova Scotia (part of which split off as New Brunswick in 1784). Many arrived ",
+      "keyTerms": [
+        "Nova Scotia",
+        "Niagara",
+        "Grand River"
+      ]
+    }
+  ]
+}

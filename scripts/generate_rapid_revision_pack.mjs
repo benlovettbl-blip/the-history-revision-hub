@@ -122,6 +122,19 @@ const UNIT_PACK_META = {
       'KT 3': 'The Spanish Empire, c1528–\u2060c1555',
     },
   },
+  british_america: {
+    slug: 'gcse-british-america-1713-1783',
+    shortTitle: 'British America, 1713–83',
+    coverImage: '/images/british_america/cover_british_america.jpg',
+    coverCaption: 'Declaration of Independence (1819) by John Trumbull — Continental Congress, July 1776 (Wikimedia Commons, Public Domain)',
+    accentHex: '#0c4a6e',
+    expectedPages: 20,
+    ktNames: {
+      'KT 1': 'British Settlement, 1713–\u206041',
+      'KT 2': 'A Disrupted Society, 1742–\u206064',
+      'KT 3': 'Loss of an Empire, 1765–\u206083',
+    },
+  },
   anglo_saxon_norman: {
     slug: 'anglo-saxon-norman-england',
     shortTitle: 'Anglo-Saxon & Norman England',

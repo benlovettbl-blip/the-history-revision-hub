@@ -8402,5 +8402,151 @@
       "unitId": "igcse_edexcel_ww1",
       "lessonIndex": 11
     }
+  },
+  "british_america": {
+    "lesson_1": {
+      "page": 2,
+      "endPage": 3,
+      "spread": "pp. 2–3",
+      "booklet": "Key Topic 1 Booklet (20p)",
+      "unitId": "british_america",
+      "lessonIndex": 0,
+      "lessonPdf": "/pdfs/british_america/british_america_lesson_01_workbook.pdf"
+    },
+    "lesson_2": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Key Topic 1 Booklet (20p)",
+      "unitId": "british_america",
+      "lessonIndex": 1,
+      "lessonPdf": "/pdfs/british_america/british_america_lesson_02_workbook.pdf"
+    },
+    "lesson_3": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Key Topic 1 Booklet (20p)",
+      "unitId": "british_america",
+      "lessonIndex": 2,
+      "lessonPdf": "/pdfs/british_america/british_america_lesson_03_workbook.pdf"
+    },
+    "lesson_4": {
+      "page": 8,
+      "endPage": 9,
+      "spread": "pp. 8–9",
+      "booklet": "Key Topic 1 Booklet (20p)",
+      "unitId": "british_america",
+      "lessonIndex": 3,
+      "lessonPdf": "/pdfs/british_america/british_america_lesson_04_workbook.pdf"
+    },
+    "lesson_5": {
+      "page": 12,
+      "endPage": 13,
+      "spread": "pp. 12–13",
+      "booklet": "Key Topic 1 Booklet (20p)",
+      "unitId": "british_america",
+      "lessonIndex": 4,
+      "lessonPdf": "/pdfs/british_america/british_america_lesson_05_workbook.pdf"
+    },
+    "lesson_6": {
+      "page": 2,
+      "endPage": 3,
+      "spread": "pp. 2–3",
+      "booklet": "Key Topic 2 Booklet (24p)",
+      "unitId": "british_america",
+      "lessonIndex": 5,
+      "lessonPdf": "/pdfs/british_america/british_america_lesson_06_workbook.pdf"
+    },
+    "lesson_7": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Key Topic 2 Booklet (24p)",
+      "unitId": "british_america",
+      "lessonIndex": 6,
+      "lessonPdf": "/pdfs/british_america/british_america_lesson_07_workbook.pdf"
+    },
+    "lesson_8": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Key Topic 2 Booklet (24p)",
+      "unitId": "british_america",
+      "lessonIndex": 7,
+      "lessonPdf": "/pdfs/british_america/british_america_lesson_08_workbook.pdf"
+    },
+    "lesson_9": {
+      "page": 8,
+      "endPage": 9,
+      "spread": "pp. 8–9",
+      "booklet": "Key Topic 2 Booklet (24p)",
+      "unitId": "british_america",
+      "lessonIndex": 8,
+      "lessonPdf": "/pdfs/british_america/british_america_lesson_09_workbook.pdf"
+    },
+    "lesson_10": {
+      "page": 12,
+      "endPage": 13,
+      "spread": "pp. 12–13",
+      "booklet": "Key Topic 2 Booklet (24p)",
+      "unitId": "british_america",
+      "lessonIndex": 9,
+      "lessonPdf": "/pdfs/british_america/british_america_lesson_10_workbook.pdf"
+    },
+    "lesson_11": {
+      "page": 14,
+      "endPage": 15,
+      "spread": "pp. 14–15",
+      "booklet": "Key Topic 2 Booklet (24p)",
+      "unitId": "british_america",
+      "lessonIndex": 10,
+      "lessonPdf": "/pdfs/british_america/british_america_lesson_11_workbook.pdf"
+    },
+    "lesson_12": {
+      "page": 2,
+      "endPage": 3,
+      "spread": "pp. 2–3",
+      "booklet": "Key Topic 3 Booklet (20p)",
+      "unitId": "british_america",
+      "lessonIndex": 11,
+      "lessonPdf": "/pdfs/british_america/british_america_lesson_12_workbook.pdf"
+    },
+    "lesson_13": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Key Topic 3 Booklet (20p)",
+      "unitId": "british_america",
+      "lessonIndex": 12,
+      "lessonPdf": "/pdfs/british_america/british_america_lesson_13_workbook.pdf"
+    },
+    "lesson_14": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Key Topic 3 Booklet (20p)",
+      "unitId": "british_america",
+      "lessonIndex": 13,
+      "lessonPdf": "/pdfs/british_america/british_america_lesson_14_workbook.pdf"
+    },
+    "lesson_15": {
+      "page": 8,
+      "endPage": 9,
+      "spread": "pp. 8–9",
+      "booklet": "Key Topic 3 Booklet (20p)",
+      "unitId": "british_america",
+      "lessonIndex": 14,
+      "lessonPdf": "/pdfs/british_america/british_america_lesson_15_workbook.pdf"
+    },
+    "lesson_16": {
+      "page": 12,
+      "endPage": 13,
+      "spread": "pp. 12–13",
+      "booklet": "Key Topic 3 Booklet (20p)",
+      "unitId": "british_america",
+      "lessonIndex": 15,
+      "lessonPdf": "/pdfs/british_america/british_america_lesson_16_workbook.pdf"
+    }
   }
 }

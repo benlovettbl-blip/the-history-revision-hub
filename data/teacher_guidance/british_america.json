@@ -1,0 +1,358 @@
+{
+  "unit_id": "british_america",
+  "unit_overview": "Pearson Edexcel GCSE (9–1) Paper 2 Option P2: British America, 1713–83 (16 lessons, 5+6+5 structure, post-June 2025 split Q1a/Q1b format). Balanced multi-perspective coverage with 10/18 diverse Key Individuals and >=2/5 varied primary voices per lesson.",
+  "lessons": {
+    "lesson_1": {
+      "title": "KT 1.1: Colonial Society, Expansion & Immigration (1713–41)",
+      "primer": "Opens the entire 1713–83 arc by establishing why thirteen diverse colonies thrived lightly under Britain yet already showed coastal-versus-frontier fault lines. Grounded in Nov 2020 Q3(a) and June 2023 Q3(a).",
+      "objectives": [
+        {
+          "objective": "Describe the three colonial regions after 1713.",
+          "primer": "Use Map 1 to contrast New England shipping, Middle grain, and Southern plantations.",
+          "question": "Why did geography push each region into a different economy?"
+        },
+        {
+          "objective": "Explain why Scots-Irish and German migrants filled the backcountry.",
+          "primer": "Connect Ulster rents and Rhineland wars with Philadelphia land prices.",
+          "question": "Why did migrants travel inland instead of staying near the coast?"
+        },
+        {
+          "objective": "Analyse tensions between coastal elites, backcountry settlers, and Indigenous nations.",
+          "primer": "Highlight Sources B and C side by side to avoid presenting the frontier as empty land.",
+          "question": "Why did colonial assemblies feel confident resisting royal governors?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each)"
+    },
+    "lesson_2": {
+      "title": "KT 1.2: Atlantic Trade, Piracy & Governor Spotswood (1713–22)",
+      "primer": "Links Atlantic commerce directly to imperial power: clearing piracy proved London could enforce maritime order using non-jury courts and proactive governors. Targets SAM Q2 and June 2025 Q3(a).",
+      "objectives": [
+        {
+          "objective": "Explain why piracy grew and disrupted colonial trade after 1713.",
+          "primer": "Use Map 2 and Source C to show real freight-insurance pain.",
+          "question": "Why did unemployed privateers become such a threat?"
+        },
+        {
+          "objective": "Evaluate the carrot-and-stick strategy of 1717.",
+          "primer": "Compare Source A (pardon) with the Piracy Act vice-admiralty courts.",
+          "question": "Why did London avoid local juries for pirates?"
+        },
+        {
+          "objective": "Sequence Governor Spotswood’s defeat of Blackbeard.",
+          "primer": "Highlight crossing colonial borders to Ocracoke Inlet.",
+          "question": "Was law or naval force more important in ending piracy?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each)"
+    },
+    "lesson_3": {
+      "title": "KT 1.3: Transatlantic Slavery, Plantations & Colonial Society (1713–41)",
+      "primer": "Must be taught with solemn historical respect—no roleplay, foregrounding Equiano’s testimony and African agricultural skill. Directly addresses Nov 2020 Q3(b), June 2018 Q3(a), June 2022 Q1, and June 2023 Q3(b).",
+      "objectives": [
+        {
+          "objective": "Trace the three legs of the Atlantic trade triangle.",
+          "primer": "Pair Map 3 with Equiano’s Source A testimony.",
+          "question": "How did British consumers in London benefit from the Middle Passage?"
+        },
+        {
+          "objective": "Compare Chesapeake tobacco with Carolina rice plantations.",
+          "primer": "Highlight West African Rice Coast expertise—not passive labour.",
+          "question": "Why did death rates differ between Virginia and South Carolina?"
+        },
+        {
+          "objective": "Analyse Georgia’s 1735 ban and its collapse.",
+          "primer": "Contrast Sources D and E using the Clash organiser.",
+          "question": "Why did profit fears defeat security worries by 1751?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each)"
+    },
+    "lesson_4": {
+      "title": "KT 1.4: Resistance & Fear: Stono (1739) & New York (1741)",
+      "primer": "Solemn, evidence-grounded lesson covering three huge past-paper targets: June 2025 Q1(a) Spanish Florida, June 2024 Q2 Stono Rebellion, and June 2019 Q1 Negro Act & Q2 New York Conspiracy (Mary Burton).",
+      "objectives": [
+        {
+          "objective": "Explain why Fort Mose turned runaways into an imperial flashpoint.",
+          "primer": "Centre Francisco Menéndez alongside Map 4.",
+          "question": "Why did Spain want a free Black fort north of St. Augustine?"
+        },
+        {
+          "objective": "Sequence the Stono Rebellion and Negro Act (1740).",
+          "primer": "Link each Negro Act ban directly back to a Stono tactic.",
+          "question": "Why did lawmakers ban both writing and drums?"
+        },
+        {
+          "objective": "Evaluate Mary Burton’s reliability in the 1741 New York trials.",
+          "primer": "Compare Sources D and E to distinguish panic from proven plot.",
+          "question": "Why did the trials collapse the moment Burton named wealthy elites?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each)"
+    },
+    "lesson_5": {
+      "title": "KT 1.5: Smuggling, Customs Revenue & the Fur Trade (1713–41)",
+      "primer": "Closes Key Topic 1 by connecting economic smuggling and fur-trade rivalry directly to the 1760s imperial crisis. Targets June 2022 Q3(a) Molasses Act.",
+      "objectives": [
+        {
+          "objective": "Explain mercantilism, salutary neglect, and the Molasses Act (1733).",
+          "primer": "Compare Sources A and B to highlight British West Indies lobbying vs New England rum.",
+          "question": "Why did London let salutary neglect continue for decades?"
+        },
+        {
+          "objective": "Diagnose why customs revenue failed.",
+          "primer": "Share the £2,000 collected vs £7,000 spent figure with Source C.",
+          "question": "Why were local juries reluctant to convict smugglers?"
+        },
+        {
+          "objective": "Analyse Indigenous leverage inside the fur trade.",
+          "primer": "Use Canasatego (Source D) beside the French agent (Source E).",
+          "question": "Why did French traders often win stronger alliances than British ones?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each)"
+    },
+    "lesson_6": {
+      "title": "KT 2.1: Religious Revivals & the Great Awakening (1730s–40s)",
+      "primer": "Directly prepares pupils for June 2025 Q2 (religious revivals) and June 2022 Q3(b) (George Whitefield). Highlight contradictions respectfully (e.g., Whitefield inspiring Phillis Wheatley yet backing Georgia slavery).",
+      "objectives": [
+        {
+          "objective": "Explain why colonists responded to Edwards and Whitefield.",
+          "primer": "Pair Nathan Cole (Source A) with sceptical Franklin (Source B).",
+          "question": "Why did open fields matter as much as sermons?"
+        },
+        {
+          "objective": "Analyse the Old Light vs New Light split.",
+          "primer": "Use the Clash organiser alongside Source C (Chauncy).",
+          "question": "Why did traditional ministers feel so threatened?"
+        },
+        {
+          "objective": "Link religious revivals to wider authority challenges.",
+          "primer": "Discuss Wheatley (Source D) and the Virginia planter (Source E).",
+          "question": "How can a religious movement prepare people for political revolution?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each)"
+    },
+    "lesson_7": {
+      "title": "KT 2.2: The Enlightenment & Benjamin Franklin (1742–64)",
+      "primer": "Covers June 2023 Q1 (Enlightenment) and June 2018 Q3(b) (Franklin & education). Use Wheatley (Source C) and Abigail Adams (Source D) to interrogate Enlightenment exclusions honestly.",
+      "objectives": [
+        {
+          "objective": "Explain Enlightenment ideas and print culture growth.",
+          "primer": "Contrast emotion (L6 Great Awakening) with reason (L7 Enlightenment).",
+          "question": "Why did lending libraries matter for non-elite tradesmen?"
+        },
+        {
+          "objective": "Categorise Franklin as writer, philanthropist, and intellectual.",
+          "primer": "Use the Pyramid organiser to anchor all three Edexcel spec labels.",
+          "question": "Which of Franklin’s three roles changed daily colonial life fastest?"
+        },
+        {
+          "objective": "Interrogate who was excluded from Enlightenment liberty.",
+          "primer": "Read Wheatley (Source C) and Abigail Adams (Source D).",
+          "question": "Did Enlightenment thinkers apply natural rights equally to everyone?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each)"
+    },
+    "lesson_8": {
+      "title": "KT 2.3: King George’s War & Outbreak of the French & Indian War (1744–57)",
+      "primer": "Splitting 1744–63 into L8 (1744–57) and L9 (1758–63) prevents cramming! L8 gives King George’s War, Indigenous alliances, Washington, and Braddock generous room without rushing Quebec 1759.",
+      "objectives": [
+        {
+          "objective": "Explain why returning Louisbourg in 1748 soured colonial trust.",
+          "primer": "Read Source A aloud as colonial reaction.",
+          "question": "Why does a global empire make deals that anger one colony?"
+        },
+        {
+          "objective": "Contrast French and British Indigenous diplomacy.",
+          "primer": "Use Source B to centre Indigenous sovereignty.",
+          "question": "Why did France hold an advantage in the Ohio Valley?"
+        },
+        {
+          "objective": "Analyse early war failures through Braddock and Fort William Henry.",
+          "primer": "Pair Braddock’s map with Washington’s Source C.",
+          "question": "What changed in Washington’s view of redcoats in 1755?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each)"
+    },
+    "lesson_9": {
+      "title": "KT 2.4: Pitt, Wolfe at Quebec (1759) & the Treaty of Paris (1763)",
+      "primer": "Directly delivers June 2019 Q3(a) (capture of Quebec 1759) AND June 2024 Q3(a) (Treaty of Paris 1763 & Indigenous relations). Use Benjamin West (Source D) to teach visual interpretation critically.",
+      "objectives": [
+        {
+          "objective": "Explain Pitt’s turnaround via funding, Navy, and Treaty of Easton.",
+          "primer": "Contrast Source A (Pitt) with L8 Source E (1757 squabbles).",
+          "question": "Why was Easton as important as cannons in 1758?"
+        },
+        {
+          "objective": "Analyse Wolfe’s gamble at Quebec.",
+          "primer": "Compare eyewitness Source C with West’s heroic 1770 painting (Source D).",
+          "question": "Why do paintings made years later alter historical truth?"
+        },
+        {
+          "objective": "Assess the hidden crises inside 1763 victory.",
+          "primer": "Highlight Minavavana (Source E) before introducing Pontiac in L10.",
+          "question": "Why did removing France make British America LESS stable?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each)"
+    },
+    "lesson_10": {
+      "title": "KT 2.5: Pontiac’s Rebellion, Proclamation Act & Paxton Boys (1763–64)",
+      "primer": "Essential triple past-paper lesson: June 2025 Q1(b) Proclamation Act, June 2019 Q3(b) Pontiac’s Rebellion, SAM Q3(a) & June 2018 Q2 & June 2024 Q3(b) Paxton Boys. Use sober, non-sensational language.",
+      "objectives": [
+        {
+          "objective": "Explain why Amherst’s policies sparked Pontiac’s Rebellion.",
+          "primer": "Pair Source E (Amherst) with Source A (Pontiac) and Neolin.",
+          "question": "Why was ending gunpowder gifts treated as an act of hostility?"
+        },
+        {
+          "objective": "Assess the Proclamation Act’s double failure.",
+          "primer": "Examine Source B beside Map 5.",
+          "question": "Why did the Proclamation anger colonists while failing Indigenous nations?"
+        },
+        {
+          "objective": "Analyse the Paxton Boys crisis in Pennsylvania.",
+          "primer": "Contrast Franklin’s condemnation (Source C) with the Germantown petition (Source D).",
+          "question": "Why was nobody convicted for murdering twenty innocent people?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each)"
+    },
+    "lesson_11": {
+      "title": "KT 2.6: Postwar Relations, War Debt & the Sugar Act (1763–64)",
+      "primer": "Closes Key Topic 2 right on the threshold of revolution! Directly answers June 2018 Opt 22 Q2 (Sugar Act 1763–64), Nov 2020 Q1, and June 2023 Q3(c).",
+      "objectives": [
+        {
+          "objective": "Explain Britain’s 1763 debt and decision to end salutary neglect.",
+          "primer": "Read Grenville (Source A) fairly before student verdict.",
+          "question": "Was Grenville unreasonable from London’s perspective?"
+        },
+        {
+          "objective": "Compare the 1733 Molasses Act with the 1764 Sugar Act.",
+          "primer": "Use the Continuity drawer alongside Source B.",
+          "question": "Why did cutting a tax in half somehow trigger MORE anger?"
+        },
+        {
+          "objective": "Analyse Boston merchants, Halifax courts, and early boycotts.",
+          "primer": "Pair Sources C, D, and E to include women’s domestic boycotts.",
+          "question": "Why did boycotting British lace matter politically?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each)"
+    },
+    "lesson_12": {
+      "title": "KT 3.1: Stamp Act, Townshend Duties & Boston Massacre (1765–70)",
+      "primer": "Directly addresses June 2022 Q2 (1767–70 tension), June 2025 Q3(b) (Boston Massacre), and Stamp Act / Sons of Liberty core spec.",
+      "objectives": [
+        {
+          "objective": "Explain why the Stamp Act provoked wider protest than the Sugar Act.",
+          "primer": "Show original stamp mark and repeater teapot side by side.",
+          "question": "Why did the Declaratory Act undo half the joy of 1766 repeal?"
+        },
+        {
+          "objective": "Trace Townshend Duties → 1768 occupation → daily Boston friction.",
+          "primer": "Read Source C (apprentice diary) alongside Mercy Otis Warren (Source B).",
+          "question": "Why does stationing troops inside a town escalate protest?"
+        },
+        {
+          "objective": "Separate facts from propaganda at the Boston Massacre.",
+          "primer": "Compare John Adams’s courtroom speech (Source D) with Revere’s print (Source E).",
+          "question": "Why do people remember Revere’s picture better than Adams’s trial verdict?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each)"
+    },
+    "lesson_13": {
+      "title": "KT 3.2: Tea Party, Intolerable Acts & Continental Congresses (1773–75)",
+      "primer": "Directly delivers SAM Q3(b) (Tea Party), June 2018 Q3(c) (Intolerable Acts), and Nov 2020 Q2 (1770–75 breakdown). Contrast Hewes (working-class Tea Party participant) with Lord North’s miscalculation.",
+      "objectives": [
+        {
+          "objective": "Explain why patriots destroyed £10,000 of cheap tea.",
+          "primer": "Read Hewes (Source A) alongside Lord North (Source B).",
+          "question": "Why did Parliament think cheap tea would end protest?"
+        },
+        {
+          "objective": "Assess why the Intolerable Acts backfired.",
+          "primer": "Link Map 6 solidarity routes with Patrick Henry (Source C).",
+          "question": "What made Virginia care about Boston Harbour?"
+        },
+        {
+          "objective": "Track the leap from Lexington to the Second Congress.",
+          "primer": "Pair Doolittle (Source D) with the Olive Branch Petition (Source E).",
+          "question": "Why were moderates still begging for peace in July 1775?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each)"
+    },
+    "lesson_14": {
+      "title": "KT 3.3: Common Sense, Independence & Saratoga (1776–78)",
+      "primer": "Powers three repeat Edexcel Q3 giants: Common Sense (June 2022), Washington’s leadership (Nov 2020), and Saratoga (SAM, June 2019, June 2024). Use Source B to address Jefferson’s slavery contradiction squarely.",
+      "objectives": [
+        {
+          "objective": "Explain Common Sense and the Declaration’s core ideas.",
+          "primer": "Read Paine (Source A) beside Jefferson (Source B).",
+          "question": "Why did removing the anti-slavery clause expose hypocrisy at birth?"
+        },
+        {
+          "objective": "Assess George Washington’s leadership under hardship.",
+          "primer": "Use soldier Martin’s Valley Forge account (Source C).",
+          "question": "How did Washington win loyalty without winning every battle?"
+        },
+        {
+          "objective": "Link Saratoga directly to global European alliances.",
+          "primer": "Connect Map 7 with Sources D and E.",
+          "question": "Could the United States have defeated Britain without France and Spain?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each)"
+    },
+    "lesson_15": {
+      "title": "KT 3.4: British Mistakes, Yorktown & the Peace of Paris (1778–83)",
+      "primer": "Directly delivers June 2025 Q3(c) (British mistakes), June 2023 Q2 (Yorktown finale), and Peace of Paris (1783) incl. Franklin & Indigenous exclusion.",
+      "objectives": [
+        {
+          "objective": "Analyse why British advantages failed across 3,000 miles.",
+          "primer": "Pair Sources A and B to contrast logistics vs guerrilla warfare.",
+          "question": "Why was taking cities not enough to beat America?"
+        },
+        {
+          "objective": "Sequence the combined land-sea trap at Yorktown.",
+          "primer": "Use Map 7 with Cornwallis’s Source C dispatch.",
+          "question": "Could Washington have won Yorktown without de Grasse’s French fleet?"
+        },
+        {
+          "objective": "Evaluate the terms and exclusions of the Peace of Paris.",
+          "primer": "Show Benjamin West’s unfinished painting (Source D) beside Source E (Haudenosaunee protest).",
+          "question": "Why did the 1783 treaty trigger decades of western conflict?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each)"
+    },
+    "lesson_16": {
+      "title": "KT 3.5: Aftermath: Slavery, Indigenous Peoples & Loyalists (1775–83+)",
+      "primer": "Powerful closing enquiry uniting all three course strands (liberty, slavery, Indigenous sovereignty, Loyalist exile). Directly covers June 2018 Q1, June 2024 Q1, and KT 3.3 spec bullets.",
+      "objectives": [
+        {
+          "objective": "Contrast northern gradual abolition, southern entrenchment, and Black Loyalists.",
+          "primer": "Centre Cato Ramsay’s Birch Certificate alongside Boston King (Source B) and PA 1780 (Source E).",
+          "question": "Why did freedom mean different things depending on where someone lived in 1783?"
+        },
+        {
+          "objective": "Analyse Indigenous devastation and the broken Iroquois Confederacy.",
+          "primer": "Use Joseph Brant’s portrait and Source C.",
+          "question": "Was neutrality possible for the Haudenosaunee during 1776–83?"
+        },
+        {
+          "objective": "Evaluate Loyalist exile to Nova Scotia and Niagara.",
+          "primer": "Use Map 8 alongside Source D.",
+          "question": "How did the American Revolution accidentally build modern Canada?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each)"
+    }
+  }
+}

@@ -1,0 +1,150 @@
+/**
+ * Paper 2 Option P2 (1HI0/P2): British America, 1713–83: empire and revolution
+ * Unseen Additional Practice Question Bank across Lessons 1–16.
+ *
+ * Strictly calibrated to:
+ *  - Verbatim Pearson Edexcel 1HI0/P2 Specification Wording (0 off-spec stems)
+ *  - Locked examiner_memory_bank.json Paper 2P word budgets (zero parentheses in >=8m essays)
+ */
+export const MOCK_BANK_BRITISH_AMERICA = {
+  british_america: {
+    lesson_1: [
+      {
+        id: 'ba_l1_extra_q1',
+        mockId: 'ba_p2_practice',
+        qCode: '1(a)',
+        mockTitle: 'Edexcel-Style Option P2 Practice Station',
+        paperCode: 'Option P2 (1HI0/P2)',
+        type: '4-Mark Consequence',
+        marks: 4,
+        targetMins: 5,
+        questionText: 'Explain one consequence of expansion and immigration for tensions among social groups in 1713–41.',
+        stimulus: [],
+        sourceExtract: '',
+        modelAnswer: 'One consequence of rapid expansion and immigration was growing friction between wealthy coastal elites and poorer backcountry farmers. As thousands of Scots-Irish and German migrants filled Pennsylvania and Virginia frontier valleys, eastern assemblies kept charging taxes without building enough forts or courts. Consequently, angry western communities felt unfairly ignored by coastal leaders long before 1741.',
+        model_tiers: {
+          tier_1m: { title: '1/4 Assertion', score: '1 / 4 Marks', level: 'Level 1 Bottom', text: 'One consequence was that rich people on the coast argued with poorer settlers living further inland on frontier farms.', verdict: 'Simple statement lacking named migrant groups or tax grievances.' },
+          tier_2m: { title: '2/4 Basic Knowledge', score: '2 / 4 Marks', level: 'Level 1 Top', text: 'One consequence was that Scots-Irish and German migrants moved inland and grew angry because eastern assemblies taxed them without building enough roads or forts.', verdict: 'Sound detail; sharpen the causal link to widening social divisions.' },
+          tier_4m: { title: '4/4 Grade 9 Exam', score: '4 / 4 Marks', level: 'Level 2 Top', text: 'One consequence of rapid expansion and immigration was growing friction between wealthy coastal elites and poorer backcountry farmers. As thousands of Scots-Irish and German migrants filled Pennsylvania and Virginia frontier valleys, eastern assemblies kept charging taxes without building enough forts or courts. Consequently, angry western communities felt unfairly ignored by coastal leaders long before 1741.', verdict: 'AO2 Level 2: 2m • AO1 Level 2: 2m.' },
+        },
+        pdfUrl: '',
+        mockUrl: '',
+      },
+    ],
+    lesson_2: [
+      {
+        id: 'ba_l2_extra_q1',
+        mockId: 'ba_p2_practice',
+        qCode: '1(b)',
+        mockTitle: 'Edexcel-Style Option P2 Practice Station',
+        paperCode: 'Option P2 (1HI0/P2)',
+        type: '4-Mark Consequence',
+        marks: 4,
+        targetMins: 5,
+        questionText: 'Explain one consequence of the suppression of piracy in American waters by the early 1720s.',
+        stimulus: [],
+        sourceExtract: '',
+        modelAnswer: 'One consequence of the suppression of piracy was safer Atlantic shipping and faster growth in trade with Britain. After King George I offered pardons in 1717 and Governor Spotswood funded the attack that killed Blackbeard in November 1718, large pirate fleets vanished. Consequently, Chesapeake tobacco convoys sailed with lower insurance costs and greater royal confidence.',
+        model_tiers: {
+          tier_1m: { title: '1/4 Assertion', score: '1 / 4 Marks', level: 'Level 1 Bottom', text: 'One consequence of ending piracy was that merchant ships felt much safer sailing along the coast of North America.', verdict: 'General assertion; add 1717 pardon, Spotswood, or insurance costs.' },
+          tier_2m: { title: '2/4 Basic Knowledge', score: '2 / 4 Marks', level: 'Level 1 Top', text: 'One consequence was that after Governor Spotswood killed Blackbeard in 1718, fewer pirates attacked tobacco ships sailing between Virginia and British ports.', verdict: 'Good facts; link directly to economic trade growth and lower insurance.' },
+          tier_4m: { title: '4/4 Grade 9 Exam', score: '4 / 4 Marks', level: 'Level 2 Top', text: 'One consequence of the suppression of piracy was safer Atlantic shipping and faster growth in trade with Britain. After King George I offered pardons in 1717 and Governor Spotswood funded the attack that killed Blackbeard in November 1718, large pirate fleets vanished. Consequently, Chesapeake tobacco convoys sailed with lower insurance costs and greater royal confidence.', verdict: 'AO2 Level 2: 2m • AO1 Level 2: 2m.' },
+        },
+        pdfUrl: '',
+        mockUrl: '',
+      },
+    ],
+    lesson_4: [
+      {
+        id: 'ba_l4_extra_q3',
+        mockId: 'ba_p2_practice',
+        qCode: '3',
+        mockTitle: 'Edexcel-Style Option P2 Practice Station',
+        paperCode: 'Option P2 (1HI0/P2)',
+        type: '8-Mark Importance',
+        marks: 8,
+        targetMins: 12,
+        questionText: 'Explain the importance of the Stono Rebellion (1739) for the treatment of enslaved people in the Carolinas.',
+        stimulus: [],
+        sourceExtract: '',
+        modelAnswer: 'First, the Stono Rebellion of September 1739 was crucial because it shattered white planters’ illusion of complete control and provoked harsh legal repression. When literate Kongolese fighters led by Jemmy raided guns near Charleston and marched south toward Spain’s free sanctuary at Fort Mose, over twenty colonists and roughly forty enslaved people died before militia crushed them. Terrified South Carolina lawmakers answered swiftly with the sweeping Negro Act of 1740, which banned enslaved people from reading, growing food, assembling in groups, or using drums. That repressive code shaped plantation law across the southern colonies for generations.\n\nSecond, Stono proved the deep fear created by rival Spanish Florida sitting just across the border. Because Spain offered freedom and land to runaways who served St. Augustine, every escape looked like a military threat as well as a financial loss. Consequently, lawmakers also placed a heavy ten-year duty on importing new Africans to slow the Black majority without ever ending slavery itself. Therefore, Stono hardened both daily surveillance and imperial paranoia throughout British America.',
+        model_tiers: {
+          tier_2m: { title: '2/8 Simple Statement', score: '2 / 8 Marks', level: 'Level 1', text: 'The Stono Rebellion was important because enslaved people marched toward Florida looking for freedom and fought local militia. After the fighting stopped, lawmakers passed stricter laws to watch plantations more closely and stop future rebellions across South Carolina.', verdict: 'Basic outline without Negro Act 1740, Jemmy, or Fort Mose.' },
+          tier_4m: { title: '5/8 Partial Importance', score: '5 / 8 Marks', level: 'Level 2', text: 'In September 1739 enslaved fighters led by Jemmy raided a store along the Stono River and marched south toward Spanish Florida shouting for liberty. Around eighty to one hundred rebels joined before mounted colonial militia caught and defeated them by nightfall. The rebellion frightened white planters across South Carolina because enslaved workers outnumbered them along coastal rice plantations. In response, the assembly passed the Negro Act of 1740 banning drums, literacy, earning money, and group meetings while tightening night patrols.', verdict: 'Sound narrative and facts; sharpen two explicit analytical reasons for importance.' },
+          tier_8m: { title: '8/8 Grade 9 Exam', score: '8 / 8 Marks', level: 'Level 3 Top', text: 'First, the Stono Rebellion of September 1739 was crucial because it shattered white planters’ illusion of complete control and provoked harsh legal repression. When literate Kongolese fighters led by Jemmy raided guns near Charleston and marched south toward Spain’s free sanctuary at Fort Mose, over twenty colonists and roughly forty enslaved people died before militia crushed them. Terrified South Carolina lawmakers answered swiftly with the sweeping Negro Act of 1740, which banned enslaved people from reading, growing food, assembling in groups, or using drums. That repressive code shaped plantation law across the southern colonies for generations.\n\nSecond, Stono proved the deep fear created by rival Spanish Florida sitting just across the border. Because Spain offered freedom and land to runaways who served St. Augustine, every escape looked like a military threat as well as a financial loss. Consequently, lawmakers also placed a heavy ten-year duty on importing new Africans to slow the Black majority without ever ending slavery itself. Therefore, Stono hardened both daily surveillance and imperial paranoia throughout British America.', verdict: 'AO1 Level 3 + AO2 Level 3.' },
+        },
+        pdfUrl: '',
+        mockUrl: '',
+      },
+    ],
+    lesson_6: [
+      {
+        id: 'ba_l6_extra_q1',
+        mockId: 'ba_p2_practice',
+        qCode: '1(a)',
+        mockTitle: 'Edexcel-Style Option P2 Practice Station',
+        paperCode: 'Option P2 (1HI0/P2)',
+        type: '4-Mark Consequence',
+        marks: 4,
+        targetMins: 5,
+        questionText: 'Explain one consequence of the Great Awakening for colonial society in the 1740s.',
+        stimulus: [],
+        sourceExtract: '',
+        modelAnswer: 'One consequence of the Great Awakening was a major weakening of traditional deference toward established ministers and elites. George Whitefield preached outdoors to crowds of up to 20,000, urging ordinary listeners to judge sermons for themselves and seek personal faith. Consequently, congregations split between Old Lights and New Lights, training colonists to question authority long before political protests erupted.',
+        model_tiers: {
+          tier_1m: { title: '1/4 Assertion', score: '1 / 4 Marks', level: 'Level 1 Bottom', text: 'One consequence of the Great Awakening was that many colonists started going to outdoor sermons instead of old churches.', verdict: 'Identifies change without Whitefield, Old/New Lights, or questioning authority.' },
+          tier_2m: { title: '2/4 Basic Knowledge', score: '2 / 4 Marks', level: 'Level 1 Top', text: 'One consequence was that preachers like George Whitefield drew huge outdoor crowds, splitting colonial churches into Old Lights and New Lights across New England and the South.', verdict: 'Good facts; explain the link to weaker deference toward elites.' },
+          tier_4m: { title: '4/4 Grade 9 Exam', score: '4 / 4 Marks', level: 'Level 2 Top', text: 'One consequence of the Great Awakening was a major weakening of traditional deference toward established ministers and elites. George Whitefield preached outdoors to crowds of up to 20,000, urging ordinary listeners to judge sermons for themselves and seek personal faith. Consequently, congregations split between Old Lights and New Lights, training colonists to question authority long before political protests erupted.', verdict: 'AO2 Level 2: 2m • AO1 Level 2: 2m.' },
+        },
+        pdfUrl: '',
+        mockUrl: '',
+      },
+    ],
+    lesson_12: [
+      {
+        id: 'ba_l12_extra_q1',
+        mockId: 'ba_p2_practice',
+        qCode: '1(a)',
+        mockTitle: 'Edexcel-Style Option P2 Practice Station',
+        paperCode: 'Option P2 (1HI0/P2)',
+        type: '4-Mark Consequence',
+        marks: 4,
+        targetMins: 5,
+        questionText: 'Explain one consequence of the Stamp Act (1765) for colonial opposition to British policies.',
+        stimulus: [],
+        sourceExtract: '',
+        modelAnswer: 'One consequence of the Stamp Act was united intercolonial protest led by the Sons of Liberty and the Stamp Act Congress. Because the tax hit newspapers, legal deeds, and playing cards everywhere, nine colonies coordinated objections while boycotts squeezed British factories. Consequently, Parliament repealed the Act in 1766, teaching colonists that organised economic pressure could defeat London laws.',
+        model_tiers: {
+          tier_1m: { title: '1/4 Assertion', score: '1 / 4 Marks', level: 'Level 1 Bottom', text: 'One consequence of the Stamp Act was that angry colonists stopped buying British paper and marched in busy streets.', verdict: 'Simple assertion without Stamp Act Congress, Sons of Liberty, or 1766 repeal.' },
+          tier_2m: { title: '2/4 Basic Knowledge', score: '2 / 4 Marks', level: 'Level 1 Top', text: 'One consequence was that nine colonies sent delegates to the Stamp Act Congress and the Sons of Liberty frightened stamp sellers until Britain repealed the tax.', verdict: 'Good evidence; highlight the lasting lesson about boycotts.' },
+          tier_4m: { title: '4/4 Grade 9 Exam', score: '4 / 4 Marks', level: 'Level 2 Top', text: 'One consequence of the Stamp Act was united intercolonial protest led by the Sons of Liberty and the Stamp Act Congress. Because the tax hit newspapers, legal deeds, and playing cards everywhere, nine colonies coordinated objections while boycotts squeezed British factories. Consequently, Parliament repealed the Act in 1766, teaching colonists that organised economic pressure could defeat London laws.', verdict: 'AO2 Level 2: 2m • AO1 Level 2: 2m.' },
+        },
+        pdfUrl: '',
+        mockUrl: '',
+      },
+    ],
+    lesson_15: [
+      {
+        id: 'ba_l15_extra_q3',
+        mockId: 'ba_p2_practice',
+        qCode: '3',
+        mockTitle: 'Edexcel-Style Option P2 Practice Station',
+        paperCode: 'Option P2 (1HI0/P2)',
+        type: '8-Mark Importance',
+        marks: 8,
+        targetMins: 12,
+        questionText: 'Explain the importance of the defeat at Yorktown (1781) for the outcome of the War of Independence.',
+        stimulus: [],
+        sourceExtract: '',
+        modelAnswer: 'First, Yorktown mattered enormously because it proved Britain could no longer win military victory once French sea power joined American land forces. In autumn 1781, Admiral de Grasse defeated Britain’s fleet off the Chesapeake capes, blocking naval rescue while Washington and French General Rochambeau bombarded Cornwallis with 17,000 allied soldiers. When 8,000 redcoats surrendered on 19 October 1781, Britain lost its largest remaining southern field army and control over Virginia permanently.\n\nSecond, defeat at Yorktown shattered British political will to keep funding a global war. Exhausted taxpayers in Britain already faced heavy debts fighting France, Spain, and the Dutch across Gibraltar, the Gulf Coast, and the Caribbean. Hearing news of Cornwallis’s surrender, Prime Minister Lord North exclaimed that everything was over, and Parliament voted to halt offensive campaigns in North America. As a result, Franklin, Adams, and Jay opened negotiations in Paris that ended with Britain recognising full American independence in 1783.',
+        model_tiers: {
+          tier_2m: { title: '2/8 Simple Statement', score: '2 / 8 Marks', level: 'Level 1', text: 'Yorktown was important because American and French soldiers surrounded the British army and forced them to surrender in 1781. After this huge defeat, Britain decided to stop fighting in America and agreed to make peace in Paris.', verdict: 'General outline lacking de Grasse, Rochambeau, 8,000 troops, or Parliament.' },
+          tier_4m: { title: '5/8 Partial Importance', score: '5 / 8 Marks', level: 'Level 2', text: 'In autumn 1781 General Cornwallis marched onto the Yorktown peninsula expecting British ships to rescue his army. However, French Admiral de Grasse sealed Chesapeake Bay while Washington and Rochambeau moved south with 17,000 allied troops and heavy siege guns. Cornwallis surrendered 8,000 redcoats on 19 October 1781. Fighting almost stopped straight after Yorktown, and British politicians opened peace talks in Paris recognising American independence.', verdict: 'Strong factual sequence; develop separate political and military importance paragraphs.' },
+          tier_8m: { title: '8/8 Grade 9 Exam', score: '8 / 8 Marks', level: 'Level 3 Top', text: 'First, Yorktown mattered enormously because it proved Britain could no longer win military victory once French sea power joined American land forces. In autumn 1781, Admiral de Grasse defeated Britain’s fleet off the Chesapeake capes, blocking naval rescue while Washington and French General Rochambeau bombarded Cornwallis with 17,000 allied soldiers. When 8,000 redcoats surrendered on 19 October 1781, Britain lost its largest remaining southern field army and control over Virginia permanently.\n\nSecond, defeat at Yorktown shattered British political will to keep funding a global war. Exhausted taxpayers in Britain already faced heavy debts fighting France, Spain, and the Dutch across Gibraltar, the Gulf Coast, and the Caribbean. Hearing news of Cornwallis’s surrender, Prime Minister Lord North exclaimed that everything was over, and Parliament voted to halt offensive campaigns in North America. As a result, Franklin, Adams, and Jay opened negotiations in Paris that ended with Britain recognising full American independence in 1783.', verdict: 'AO1 Level 3 + AO2 Level 3.' },
+        },
+        pdfUrl: '',
+        mockUrl: '',
+      },
+    ],
+  },
+};

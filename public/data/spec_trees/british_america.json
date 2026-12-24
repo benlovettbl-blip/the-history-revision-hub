@@ -1,0 +1,147 @@
+{
+  "unitId": "british_america",
+  "optionCode": "P2",
+  "paperLabel": "Paper 2 Option P2 (1HI0/P2)",
+  "courseTitle": "British America, 1713–83: empire and revolution",
+  "examDateBoundary": "1713–1783",
+  "disclaimer": "Aligned to Pearson Edexcel GCSE (9–1) History (1HI0) — Independent educational resource, not endorsed by Pearson.",
+  "nonExaminedContextNote": "",
+  "rescueTop10": [
+    "Piracy Act (1717) & Governor Spotswood vs. Blackbeard (1718)",
+    "Atlantic trade triangle, SC rice cultivation & Georgia’s 1735 ban",
+    "Fort Mose, Stono Rebellion (1739), Negro Act (1740) & NY Conspiracy (1741)",
+    "Molasses Act (1733), smuggling & fur trade diplomacy",
+    "Great Awakening (Whitefield) vs. Enlightenment (Benjamin Franklin)",
+    "Louisbourg (1745), Quebec (Wolfe 1759) & Treaty of Paris (1763)",
+    "Pontiac’s Rebellion (1763–64), Proclamation Act & Paxton Boys",
+    "British war debt, Sugar Act (1764) & Boston merchants",
+    "Stamp Act (1765), Townshend (1767), Boston Massacre (1770) & Tea Party (1773)",
+    "Saratoga (1777), British mistakes, Yorktown (1781), Paris (1783) & Loyalist exile"
+  ],
+  "keyTopics": [
+    {
+      "keyTopicNumber": 1,
+      "title": "Key topic 1: British settlement in North America, 1713–41",
+      "color": "#0369a1",
+      "lessons": [
+        "lesson_1",
+        "lesson_2",
+        "lesson_3",
+        "lesson_4",
+        "lesson_5"
+      ],
+      "topics": [
+        {
+          "number": 1,
+          "title": "1. Developments in colonial society",
+          "points": [
+            "Impact of expansion & immigration on society: the pattern of settlement & tensions among social groups",
+            "Economic developments: trade with Britain & with the West Indies, tobacco, the impact of piracy (incl. the activities of ‘Black Sam’ Bellamy & Edward Teach (‘Blackbeard’))",
+            "Suppression of piracy in American waters: King George I’s Proclamation & the Piracy Act (1717), the work of Governor Spotswood"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "2. Slavery in North America",
+          "points": [
+            "Transatlantic slave trade & ‘Atlantic trade triangle’",
+            "Impact of slavery on the development of tobacco & rice plantations",
+            "Impact of slavery on colonial society; the position of enslaved people within society & the treatment of fugitives within the colonies"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "3. Problems within the colonies",
+          "points": [
+            "Slave revolts in the Carolinas: the Stono Rebellion (1739); Spain’s decision to protect runaways in Florida",
+            "The New York Conspiracy (1741)",
+            "Smuggling, attempts to collect customs revenue & to control the fur trade"
+          ]
+        }
+      ]
+    },
+    {
+      "keyTopicNumber": 2,
+      "title": "Key topic 2: A disrupted society, 1742–64",
+      "color": "#b45309",
+      "lessons": [
+        "lesson_6",
+        "lesson_7",
+        "lesson_8",
+        "lesson_9",
+        "lesson_10",
+        "lesson_11"
+      ],
+      "topics": [
+        {
+          "number": 1,
+          "title": "1. The impact of cultural developments",
+          "points": [
+            "Religious revivals (incl. the Great Awakening & revivalist preachers)",
+            "The Enlightenment: the emphasis on education; the growth of newspapers & public libraries",
+            "Significance: Benjamin Franklin as a writer, philanthropist & intellectual"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "2. War in the colonies",
+          "points": [
+            "Relations with the French & with Indigenous peoples during & after King George’s War (1744–48)",
+            "The French & Indian War (1754–63) in North America & Wolfe in Canada",
+            "Significance: Treaty of Paris (1763) & the Proclamation Act (1763)"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "3. The aftermath of the French and Indian war",
+          "points": [
+            "Impact of the war on American colonists’ relations with Britain",
+            "Opposition to the Sugar Act (1764)",
+            "Relations with Indigenous peoples (incl. Pontiac’s Rebellion (1763–64); The Paxton Boys: their actions & impact"
+          ]
+        }
+      ]
+    },
+    {
+      "keyTopicNumber": 3,
+      "title": "Key topic 3: The loss of an empire, 1765–83",
+      "color": "#991b1b",
+      "lessons": [
+        "lesson_12",
+        "lesson_13",
+        "lesson_14",
+        "lesson_15",
+        "lesson_16"
+      ],
+      "topics": [
+        {
+          "number": 1,
+          "title": "1. American colonist relations with Britain: growing opposition, 1765-75",
+          "points": [
+            "Opposition to British policies: the Stamp Act, the Sons of Liberty & the Boston Massacre (1770)",
+            "British & American relations: the Boston Tea Party (1773) & the Intolerable Acts (1774)",
+            "Significance: First & Second Continental Congresses, 1774–75"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "2. The War of Independence 1775-83",
+          "points": [
+            "Influence of Thomas Paine's 'Common Sense'; Declaration of Independence; Thomas Jefferson",
+            "Key American victories: Saratoga (1777) & Yorktown (1781); Washington’s role, British mistakes & French & Spanish involvement in the war",
+            "The Peace of Paris (1783) (incl. Franklin)"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "3. Consequences of the war in America",
+          "points": [
+            "Significance: American independence for slavery",
+            "Consequences of the war for Indigenous peoples",
+            "Impact of the war on Loyalists (incl. their resettlement in Nova Scotia & Niagara)"
+          ]
+        }
+      ]
+    }
+  ]
+}

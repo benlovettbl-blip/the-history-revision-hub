@@ -3560,6 +3560,168 @@ export const WORKBOOK_TIMELINE_DATA = {
       "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for William I’s Personality, Robert Curthose & the 1087–88 Succession."
     }
   ],
+  "british_america": [
+        {
+              "lessonIndex": 0,
+              "lessonId": "lesson_1",
+              "milestoneBadge": "KT 1.1 (1713–41)",
+              "date": "1713–41",
+              "title": "Colonial Society, Expansion & Immigration",
+              "pageRef": "KT1 Workbook • pp. 2–3",
+              "desc": "How did expansion and immigration transform colonial society between 1713 and 1741?",
+              "sketchPrompt": "Branch out Causes, Key Actors & Consequences linking Colonial Society, Expansion & Immigration to the next turning point."
+        },
+        {
+              "lessonIndex": 1,
+              "lessonId": "lesson_2",
+              "milestoneBadge": "KT 1.2 (1713–22)",
+              "date": "1713–22",
+              "title": "Atlantic Trade, Piracy & Governor Spotswood",
+              "pageRef": "KT1 Workbook • pp. 4–5",
+              "desc": "How did Britain suppress piracy and secure American trade between 1713 and 1722?",
+              "sketchPrompt": "Branch out Causes, Key Actors & Consequences linking Atlantic Trade, Piracy & Governor Spotswood to the next turning point."
+        },
+        {
+              "lessonIndex": 2,
+              "lessonId": "lesson_3",
+              "milestoneBadge": "KT 1.3 (1713–41)",
+              "date": "1713–41",
+              "title": "Transatlantic Slavery, Plantations & Colonial Society",
+              "pageRef": "KT1 Workbook • pp. 6–7",
+              "desc": "How did transatlantic slavery shape the colonial economy and society between 1713 and 1741?",
+              "sketchPrompt": "Branch out Causes, Key Actors & Consequences linking Transatlantic Slavery, Plantations & Colonial  to the next turning point."
+        },
+        {
+              "lessonIndex": 3,
+              "lessonId": "lesson_4",
+              "milestoneBadge": "KT 1.4 (1739)",
+              "date": "1739",
+              "title": "Resistance & Fear: Stono (1739) & New York",
+              "pageRef": "KT1 Workbook • pp. 8–9",
+              "desc": "How did the Stono Rebellion and New York Conspiracy reshape colonial control between 1739 and 1741?",
+              "sketchPrompt": "Branch out Causes, Key Actors & Consequences linking Resistance & Fear: Stono (1739) & New York to the next turning point."
+        },
+        {
+              "lessonIndex": 4,
+              "lessonId": "lesson_5",
+              "milestoneBadge": "KT 1.5 (1713–41)",
+              "date": "1713–41",
+              "title": "Smuggling, Customs Revenue & the Fur Trade",
+              "pageRef": "KT1 Workbook • pp. 12–13",
+              "desc": "Why did Britain struggle to control colonial smuggling, customs revenue, and the fur trade by 1741?",
+              "sketchPrompt": "Branch out Causes, Key Actors & Consequences linking Smuggling, Customs Revenue & the Fur Trade to the next turning point."
+        },
+        {
+              "lessonIndex": 5,
+              "lessonId": "lesson_6",
+              "milestoneBadge": "KT 2.1 (1730s–40s)",
+              "date": "1730s–40s",
+              "title": "Religious Revivals & the Great Awakening",
+              "pageRef": "KT2 Workbook • pp. 2–3",
+              "desc": "How did the Great Awakening and revivalist preachers disrupt colonial society in the 1730s–40s?",
+              "sketchPrompt": "Branch out Causes, Key Actors & Consequences linking Religious Revivals & the Great Awakening to the next turning point."
+        },
+        {
+              "lessonIndex": 6,
+              "lessonId": "lesson_7",
+              "milestoneBadge": "KT 2.2 (1742–64)",
+              "date": "1742–64",
+              "title": "The Enlightenment & Benjamin Franklin",
+              "pageRef": "KT2 Workbook • pp. 4–5",
+              "desc": "How significant were the Enlightenment and Benjamin Franklin for colonial society?",
+              "sketchPrompt": "Branch out Causes, Key Actors & Consequences linking The Enlightenment & Benjamin Franklin to the next turning point."
+        },
+        {
+              "lessonIndex": 7,
+              "lessonId": "lesson_8",
+              "milestoneBadge": "KT 2.3 (1744–57)",
+              "date": "1744–57",
+              "title": "King George’s War & Outbreak of the French & Indian War",
+              "pageRef": "KT2 Workbook • pp. 6–7",
+              "desc": "Why did imperial conflict erupt in North America and nearly defeat Britain by 1757?",
+              "sketchPrompt": "Branch out Causes, Key Actors & Consequences linking King George’s War & Outbreak of the French & I to the next turning point."
+        },
+        {
+              "lessonIndex": 8,
+              "lessonId": "lesson_9",
+              "milestoneBadge": "KT 2.4 (1759)",
+              "date": "1759",
+              "title": "Pitt, Wolfe at Quebec (1759) & the Treaty of Paris",
+              "pageRef": "KT2 Workbook • pp. 8–9",
+              "desc": "How did Britain conquer Canada, and why did the Treaty of Paris (1763) create new crises?",
+              "sketchPrompt": "Branch out Causes, Key Actors & Consequences linking Pitt, Wolfe at Quebec (1759) & the Treaty of P to the next turning point."
+        },
+        {
+              "lessonIndex": 9,
+              "lessonId": "lesson_10",
+              "milestoneBadge": "KT 2.5 (1763–64)",
+              "date": "1763–64",
+              "title": "Pontiac’s Rebellion, Proclamation Act & Paxton Boys",
+              "pageRef": "KT2 Workbook • pp. 12–13",
+              "desc": "How did Pontiac’s Rebellion, the Proclamation Act, and the Paxton Boys shatter frontier peace in 1763–64?",
+              "sketchPrompt": "Branch out Causes, Key Actors & Consequences linking Pontiac’s Rebellion, Proclamation Act & Paxton to the next turning point."
+        },
+        {
+              "lessonIndex": 10,
+              "lessonId": "lesson_11",
+              "milestoneBadge": "KT 2.6 (1763–64)",
+              "date": "1763–64",
+              "title": "Postwar Relations, War Debt & the Sugar Act",
+              "pageRef": "KT2 Workbook • pp. 14–15",
+              "desc": "Why did the Sugar Act (1764) shatter postwar goodwill between Britain and the colonies?",
+              "sketchPrompt": "Branch out Causes, Key Actors & Consequences linking Postwar Relations, War Debt & the Sugar Act to the next turning point."
+        },
+        {
+              "lessonIndex": 11,
+              "lessonId": "lesson_12",
+              "milestoneBadge": "KT 3.1 (1765–70)",
+              "date": "1765–70",
+              "title": "Stamp Act, Townshend Duties & Boston Massacre",
+              "pageRef": "KT3 Workbook • pp. 2–3",
+              "desc": "Why did British tax policies spiral into the Boston Massacre between 1765 and 1770?",
+              "sketchPrompt": "Branch out Causes, Key Actors & Consequences linking Stamp Act, Townshend Duties & Boston Massacre to the next turning point."
+        },
+        {
+              "lessonIndex": 12,
+              "lessonId": "lesson_13",
+              "milestoneBadge": "KT 3.2 (1773–75)",
+              "date": "1773–75",
+              "title": "Tea Party, Intolerable Acts & Continental Congresses",
+              "pageRef": "KT3 Workbook • pp. 4–5",
+              "desc": "How did the Boston Tea Party and Intolerable Acts drive the colonies from protest to war?",
+              "sketchPrompt": "Branch out Causes, Key Actors & Consequences linking Tea Party, Intolerable Acts & Continental Cong to the next turning point."
+        },
+        {
+              "lessonIndex": 13,
+              "lessonId": "lesson_14",
+              "milestoneBadge": "KT 3.3 (1776–78)",
+              "date": "1776–78",
+              "title": "Common Sense, Independence & Saratoga",
+              "pageRef": "KT3 Workbook • pp. 6–7",
+              "desc": "How did Common Sense, Washington’s leadership, and Saratoga transform the War of Independence?",
+              "sketchPrompt": "Branch out Causes, Key Actors & Consequences linking Common Sense, Independence & Saratoga to the next turning point."
+        },
+        {
+              "lessonIndex": 14,
+              "lessonId": "lesson_15",
+              "milestoneBadge": "KT 3.4 (1778–83)",
+              "date": "1778–83",
+              "title": "British Mistakes, Yorktown & the Peace of Paris",
+              "pageRef": "KT3 Workbook • pp. 8–9",
+              "desc": "Why did Britain lose the War of Independence and what did the Peace of Paris (1783) decide?",
+              "sketchPrompt": "Branch out Causes, Key Actors & Consequences linking British Mistakes, Yorktown & the Peace of Pari to the next turning point."
+        },
+        {
+              "lessonIndex": 15,
+              "lessonId": "lesson_16",
+              "milestoneBadge": "KT 3.5 (1775–83+)",
+              "date": "1775–83+",
+              "title": "Aftermath: Slavery, Indigenous Peoples & Loyalists",
+              "pageRef": "KT3 Workbook • pp. 12–13",
+              "desc": "Who gained and who lost most from American independence after 1783?",
+              "sketchPrompt": "Branch out Causes, Key Actors & Consequences linking Aftermath: Slavery, Indigenous Peoples & Loyal to the next turning point."
+        }
+  ],
   "spain_new_world": [
       {
           "lessonIndex": 0,

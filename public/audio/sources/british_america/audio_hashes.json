@@ -1,0 +1,565 @@
+{
+  "version": 1,
+  "clips": {
+    "lesson_7_sA": {
+      "hash": "ac27fc4936e03f44",
+      "bytes": 64941,
+      "voiceKey": "male_historian",
+      "badge": "Franklin’s Rules for the Library…",
+      "updatedAt": "2026-12-24T15:25:39.494Z"
+    },
+    "lesson_7_sE": {
+      "hash": "a553f5800a4aeade",
+      "bytes": 53325,
+      "voiceKey": "male_historian",
+      "badge": "Benjamin Franklin Explaining the…",
+      "updatedAt": "2026-12-24T15:25:39.726Z"
+    },
+    "lesson_8_sA": {
+      "hash": "83da1ed35293319a",
+      "bytes": 58509,
+      "voiceKey": "male_historian",
+      "badge": "Massachusetts Anger Over Returni…",
+      "updatedAt": "2026-12-24T15:25:40.278Z"
+    },
+    "lesson_8_sC": {
+      "hash": "c399c15572dbc37b",
+      "bytes": 65229,
+      "voiceKey": "male_historian",
+      "badge": "George Washington’s Letter After…",
+      "updatedAt": "2026-12-24T15:25:40.534Z"
+    },
+    "lesson_8_sE": {
+      "hash": "9221eac71f836c80",
+      "bytes": 67149,
+      "voiceKey": "male_historian",
+      "badge": "Diary of a Captured Colonist at…",
+      "updatedAt": "2026-12-24T15:25:40.739Z"
+    },
+    "lesson_9_sA": {
+      "hash": "a343fb727aee97d0",
+      "bytes": 53325,
+      "voiceKey": "male_historian",
+      "badge": "William Pitt’s Promise to Coloni…",
+      "updatedAt": "2026-12-24T15:25:42.561Z"
+    },
+    "lesson_9_sC": {
+      "hash": "33df6e9073418ac9",
+      "bytes": 54669,
+      "voiceKey": "male_historian",
+      "badge": "Officer’s Eyewitness Note on the…",
+      "updatedAt": "2026-12-24T15:25:42.763Z"
+    },
+    "lesson_9_sE": {
+      "hash": "71e360695e024763",
+      "bytes": 53901,
+      "voiceKey": "male_historian",
+      "badge": "Ojibwe Leader Minavavana Warning…",
+      "updatedAt": "2026-12-24T15:25:42.951Z"
+    },
+    "lesson_10_sA": {
+      "hash": "7bd341c97e96112e",
+      "bytes": 64461,
+      "voiceKey": "male_historian",
+      "badge": "Speech Attributed to Pontiac Out…",
+      "updatedAt": "2026-12-24T15:25:43.391Z"
+    },
+    "lesson_10_sB": {
+      "hash": "5e55ae418a48340d",
+      "bytes": 63213,
+      "voiceKey": "male_historian",
+      "badge": "Royal Proclamation of October 17…",
+      "updatedAt": "2026-12-24T15:25:43.587Z"
+    },
+    "lesson_10_sC": {
+      "hash": "d5e32a8a7c90e03f",
+      "bytes": 68013,
+      "voiceKey": "male_historian",
+      "badge": "Benjamin Franklin Condemning the…",
+      "updatedAt": "2026-12-24T15:25:43.797Z"
+    },
+    "lesson_10_sE": {
+      "hash": "16f6e5c95103414a",
+      "bytes": 38541,
+      "voiceKey": "male_historian",
+      "badge": "General Amherst’s Cost-Cutting L…",
+      "updatedAt": "2026-12-24T15:25:43.970Z"
+    },
+    "lesson_13_sA": {
+      "hash": "c3e9e078ea1debdb",
+      "bytes": 72333,
+      "voiceKey": "male_historian",
+      "badge": "Shoemaker George Hewes on the Te…",
+      "updatedAt": "2026-12-24T15:25:44.604Z"
+    },
+    "lesson_13_sB": {
+      "hash": "61e5e5e24262c994",
+      "bytes": 76173,
+      "voiceKey": "male_historian",
+      "badge": "Lord North Justifying the Coerci…",
+      "updatedAt": "2026-12-24T15:25:44.819Z"
+    },
+    "lesson_13_sC": {
+      "hash": "eab61f5751450a4b",
+      "bytes": 46509,
+      "voiceKey": "male_historian",
+      "badge": "Patrick Henry at the First Conti…",
+      "updatedAt": "2026-12-24T15:25:44.992Z"
+    },
+    "lesson_13_sE": {
+      "hash": "7288598efbd80fe7",
+      "bytes": 63597,
+      "voiceKey": "male_historian",
+      "badge": "Olive Branch Petition to King Ge…",
+      "updatedAt": "2026-12-24T15:25:45.217Z"
+    },
+    "lesson_14_sA": {
+      "hash": "81d3179e5f0d9567",
+      "bytes": 72909,
+      "voiceKey": "male_historian",
+      "badge": "Thomas Paine",
+      "updatedAt": "2026-12-24T15:25:45.711Z"
+    },
+    "lesson_14_sC": {
+      "hash": "c7b1f2257bee433b",
+      "bytes": 65901,
+      "voiceKey": "male_historian",
+      "badge": "Soldier Joseph Plumb Martin at V…",
+      "updatedAt": "2026-12-24T15:25:45.909Z"
+    },
+    "lesson_14_sE": {
+      "hash": "32dc9fb374ffa8bf",
+      "bytes": 62253,
+      "voiceKey": "male_historian",
+      "badge": "Treaty of Alliance Between Franc…",
+      "updatedAt": "2026-12-24T15:25:46.105Z"
+    },
+    "lesson_11_sA": {
+      "hash": "08fde0cd12d00b65",
+      "bytes": 65901,
+      "voiceKey": "male_historian",
+      "badge": "George Grenville Defending Colon…",
+      "updatedAt": "2026-12-24T15:25:46.657Z"
+    },
+    "lesson_11_sC": {
+      "hash": "c99b9e5e409ab713",
+      "bytes": 74253,
+      "voiceKey": "male_historian",
+      "badge": "Boston Merchants’ Protest Commit…",
+      "updatedAt": "2026-12-24T15:25:46.869Z"
+    },
+    "lesson_12_sA": {
+      "hash": "727425dca44f8097",
+      "bytes": 61389,
+      "voiceKey": "male_historian",
+      "badge": "Resolution of the Stamp Act Cong…",
+      "updatedAt": "2026-12-24T15:25:47.300Z"
+    },
+    "lesson_12_sC": {
+      "hash": "3f62d824b58802ef",
+      "bytes": 60237,
+      "voiceKey": "male_historian",
+      "badge": "Diary of a Boston Apprentice on…",
+      "updatedAt": "2026-12-24T15:25:47.516Z"
+    },
+    "lesson_12_sE": {
+      "hash": "b9812cdc0427b090",
+      "bytes": 67341,
+      "voiceKey": "male_historian",
+      "badge": "Note on Paul Revere’s “Bloody Ma…",
+      "updatedAt": "2026-12-24T15:25:47.719Z"
+    },
+    "lesson_1_sA": {
+      "hash": "a2e5ba82fef45fa3",
+      "bytes": 90573,
+      "voiceKey": "male_historian",
+      "badge": "Letter from a German Immigrant i…",
+      "updatedAt": "2026-12-24T15:25:49.154Z"
+    },
+    "lesson_1_sC": {
+      "hash": "502cc4311a4b39b6",
+      "bytes": 70989,
+      "voiceKey": "male_historian",
+      "badge": "Petition from Cherokee Leaders t…",
+      "updatedAt": "2026-12-24T15:25:49.359Z"
+    },
+    "lesson_1_sE": {
+      "hash": "d402da38acc602f6",
+      "bytes": 67821,
+      "voiceKey": "male_historian",
+      "badge": "Massachusetts Assembly Address t…",
+      "updatedAt": "2026-12-24T15:25:49.561Z"
+    },
+    "lesson_2_sA": {
+      "hash": "176222f42e8533d7",
+      "bytes": 72237,
+      "voiceKey": "male_historian",
+      "badge": "King George I’s Proclamation of…",
+      "updatedAt": "2026-12-24T15:25:49.993Z"
+    },
+    "lesson_2_sC": {
+      "hash": "d2670825fda2b32c",
+      "bytes": 70797,
+      "voiceKey": "male_historian",
+      "badge": "Petition of Virginia Tobacco Pla…",
+      "updatedAt": "2026-12-24T15:25:50.223Z"
+    },
+    "lesson_2_sE": {
+      "hash": "d76a7ad382e8a15e",
+      "bytes": 64365,
+      "voiceKey": "male_historian",
+      "badge": "Deposition of a Freed Cabin Boy…",
+      "updatedAt": "2026-12-24T15:25:50.439Z"
+    },
+    "lesson_15_sA": {
+      "hash": "f5ce32809e56ae79",
+      "bytes": 54093,
+      "voiceKey": "male_historian",
+      "badge": "Letter of a British Supply Offic…",
+      "updatedAt": "2026-12-24T15:25:51.135Z"
+    },
+    "lesson_15_sC": {
+      "hash": "02e76125fd011a07",
+      "bytes": 55917,
+      "voiceKey": "male_historian",
+      "badge": "Cornwallis’s Surrender Dispatch…",
+      "updatedAt": "2026-12-24T15:25:51.319Z"
+    },
+    "lesson_15_sE": {
+      "hash": "389bcc6b36a25b6b",
+      "bytes": 62349,
+      "voiceKey": "male_historian",
+      "badge": "Haudenosaunee Protest on Exclusi…",
+      "updatedAt": "2026-12-24T15:25:51.519Z"
+    },
+    "lesson_16_sA": {
+      "hash": "87a459b074ce3341",
+      "bytes": 64557,
+      "voiceKey": "male_historian",
+      "badge": "Lord Dunmore’s Proclamation",
+      "updatedAt": "2026-12-24T15:25:51.970Z"
+    },
+    "lesson_16_sC": {
+      "hash": "3b93cdf5bf6a7582",
+      "bytes": 51501,
+      "voiceKey": "male_historian",
+      "badge": "Joseph Brant Explaining Mohawk L…",
+      "updatedAt": "2026-12-24T15:25:52.189Z"
+    },
+    "lesson_16_sE": {
+      "hash": "b65f9bf20d3a664f",
+      "bytes": 56877,
+      "voiceKey": "male_historian",
+      "badge": "Pennsylvania Gradual Abolition A…",
+      "updatedAt": "2026-12-24T15:25:52.375Z"
+    },
+    "lesson_5_sA": {
+      "hash": "252359ccc76fbdf6",
+      "bytes": 57261,
+      "voiceKey": "male_historian",
+      "badge": "Preamble to the Molasses Act (1733)",
+      "updatedAt": "2026-12-24T15:25:53.437Z"
+    },
+    "lesson_5_sC": {
+      "hash": "53db4a8b2dd13cf8",
+      "bytes": 76365,
+      "voiceKey": "male_historian",
+      "badge": "Customs Inspector’s Report to th…",
+      "updatedAt": "2026-12-24T15:25:53.651Z"
+    },
+    "lesson_5_sE": {
+      "hash": "d719a33d2b4217f2",
+      "bytes": 62541,
+      "voiceKey": "male_historian",
+      "badge": "Account of a French Trader in th…",
+      "updatedAt": "2026-12-24T15:25:53.848Z"
+    },
+    "lesson_6_sA": {
+      "hash": "19e25966b65c6699",
+      "bytes": 49197,
+      "voiceKey": "male_historian",
+      "badge": "Nathan Cole’s Race to Hear White…",
+      "updatedAt": "2026-12-24T15:25:54.268Z"
+    },
+    "lesson_6_sC": {
+      "hash": "83cd24ad4ffafcc4",
+      "bytes": 62445,
+      "voiceKey": "male_historian",
+      "badge": "Old Light Critique by Charles Ch…",
+      "updatedAt": "2026-12-24T15:25:54.466Z"
+    },
+    "lesson_6_sE": {
+      "hash": "9100877fc8c3422d",
+      "bytes": 51693,
+      "voiceKey": "male_historian",
+      "badge": "Virginia Planter’s Complaint Abo…",
+      "updatedAt": "2026-12-24T15:25:54.650Z"
+    },
+    "lesson_3_sA": {
+      "hash": "0d3e55b63e4d91a0",
+      "bytes": 74541,
+      "voiceKey": "male_historian",
+      "badge": "Olaudah Equiano’s Memory of the…",
+      "updatedAt": "2026-12-24T15:25:55.525Z"
+    },
+    "lesson_3_sC": {
+      "hash": "bfd76c8c45d23da1",
+      "bytes": 88749,
+      "voiceKey": "male_historian",
+      "badge": "South Carolina Slave Code Provis…",
+      "updatedAt": "2026-12-24T15:25:55.757Z"
+    },
+    "lesson_3_sE": {
+      "hash": "c590d704d01feb36",
+      "bytes": 72909,
+      "voiceKey": "male_historian",
+      "badge": "Petition from Georgia “Malconten…",
+      "updatedAt": "2026-12-24T15:25:55.970Z"
+    },
+    "lesson_4_sA": {
+      "hash": "82324febac9d8a1d",
+      "bytes": 64749,
+      "voiceKey": "male_historian",
+      "badge": "Letter from Francisco Menéndez &…",
+      "updatedAt": "2026-12-24T15:25:56.412Z"
+    },
+    "lesson_4_sC": {
+      "hash": "ed2e79e6c33c0554",
+      "bytes": 67821,
+      "voiceKey": "male_historian",
+      "badge": "Extracts from the South Carolina…",
+      "updatedAt": "2026-12-24T15:25:56.622Z"
+    },
+    "lesson_4_sE": {
+      "hash": "2b7296b52eeab7af",
+      "bytes": 74541,
+      "voiceKey": "male_historian",
+      "badge": "John Ury’s Final Speech Before E…",
+      "updatedAt": "2026-12-24T15:25:56.835Z"
+    },
+    "lesson_8_sD": {
+      "hash": "9957f48d34f0a4d1",
+      "bytes": 70701,
+      "voiceKey": "female_historian",
+      "badge": "French Commander’s Note on Fort…",
+      "updatedAt": "2026-12-24T15:27:41.078Z"
+    },
+    "lesson_9_sB": {
+      "hash": "db9f9109df2eb3c1",
+      "bytes": 63789,
+      "voiceKey": "female_historian",
+      "badge": "Treaty of Easton Agreement Note…",
+      "updatedAt": "2026-12-24T15:27:41.308Z"
+    },
+    "lesson_9_sD": {
+      "hash": "3c171e27875f61e6",
+      "bytes": 64173,
+      "voiceKey": "female_historian",
+      "badge": "Benjamin West’s Painting The Dea…",
+      "updatedAt": "2026-12-24T15:27:41.531Z"
+    },
+    "lesson_10_sD": {
+      "hash": "ba0daa3d06cad6c3",
+      "bytes": 68493,
+      "voiceKey": "female_historian",
+      "badge": "Paxton Boys’ Remonstrance at Ger…",
+      "updatedAt": "2026-12-24T15:27:41.757Z"
+    },
+    "lesson_11_sB": {
+      "hash": "fb16e96185ebdb07",
+      "bytes": 65709,
+      "voiceKey": "female_historian",
+      "badge": "Preamble to the Sugar Act",
+      "updatedAt": "2026-12-24T15:27:41.986Z"
+    },
+    "lesson_11_sD": {
+      "hash": "c7b2c34c5c00a812",
+      "bytes": 72909,
+      "voiceKey": "female_historian",
+      "badge": "James Otis (1764)",
+      "updatedAt": "2026-12-24T15:27:42.221Z"
+    },
+    "lesson_11_sE": {
+      "hash": "0d749ef79ba6a090",
+      "bytes": 64365,
+      "voiceKey": "female_historian",
+      "badge": "Letter from a Colonial Wife Supp…",
+      "updatedAt": "2026-12-24T15:27:42.438Z"
+    },
+    "lesson_12_sB": {
+      "hash": "bbc0bf06980e778a",
+      "bytes": 69069,
+      "voiceKey": "female_historian",
+      "badge": "Mercy Otis Warren on Boycotts &…",
+      "updatedAt": "2026-12-24T15:27:42.687Z"
+    },
+    "lesson_12_sD": {
+      "hash": "3de4c13343d0e5eb",
+      "bytes": 73773,
+      "voiceKey": "female_historian",
+      "badge": "John Adams Defending Captain Pre…",
+      "updatedAt": "2026-12-24T15:27:45.097Z"
+    },
+    "lesson_13_sD": {
+      "hash": "c9f4a011f31992d7",
+      "bytes": 58893,
+      "voiceKey": "female_historian",
+      "badge": "Amos Doolittle’s Engraving of Le…",
+      "updatedAt": "2026-12-24T15:27:45.365Z"
+    },
+    "lesson_14_sB": {
+      "hash": "39a1ad66b5558c08",
+      "bytes": 64749,
+      "voiceKey": "female_historian",
+      "badge": "Opening of the Declaration of In…",
+      "updatedAt": "2026-12-24T15:27:45.623Z"
+    },
+    "lesson_14_sD": {
+      "hash": "e5e3487c301df15f",
+      "bytes": 66477,
+      "voiceKey": "female_historian",
+      "badge": "Note on General Burgoyne’s Defea…",
+      "updatedAt": "2026-12-24T15:27:45.871Z"
+    },
+    "lesson_15_sB": {
+      "hash": "dd4dad8ee28836d6",
+      "bytes": 56301,
+      "voiceKey": "female_historian",
+      "badge": "British Officer’s Note on Patrio…",
+      "updatedAt": "2026-12-24T15:27:46.098Z"
+    },
+    "lesson_15_sD": {
+      "hash": "91eff5533e7847ae",
+      "bytes": 59757,
+      "voiceKey": "female_historian",
+      "badge": "Benjamin West’s Unfinished Treat…",
+      "updatedAt": "2026-12-24T15:27:46.356Z"
+    },
+    "lesson_16_sB": {
+      "hash": "ad5b5a7d7860c661",
+      "bytes": 73485,
+      "voiceKey": "female_historian",
+      "badge": "Boston King’s Memoir of Reaching…",
+      "updatedAt": "2026-12-24T15:27:46.621Z"
+    },
+    "lesson_16_sD": {
+      "hash": "7fae3612f4060493",
+      "bytes": 68685,
+      "voiceKey": "female_historian",
+      "badge": "White Loyalist Refugee Petition…",
+      "updatedAt": "2026-12-24T15:27:46.865Z"
+    },
+    "lesson_1_sB": {
+      "hash": "c804e562efdb3a6f",
+      "bytes": 82797,
+      "voiceKey": "female_historian",
+      "badge": "Account of Scots-Irish Arrival o…",
+      "updatedAt": "2026-12-24T15:27:51.260Z"
+    },
+    "lesson_1_sD": {
+      "hash": "c7ccfb8193e00f2b",
+      "bytes": 93069,
+      "voiceKey": "female_historian",
+      "badge": "Indenture Contract for a Young F…",
+      "updatedAt": "2026-12-24T15:27:51.534Z"
+    },
+    "lesson_2_sB": {
+      "hash": "20ab30acf027f322",
+      "bytes": 58989,
+      "voiceKey": "female_historian",
+      "badge": "Account of ‘Black Sam’ Bellamy’s…",
+      "updatedAt": "2026-12-24T15:27:51.757Z"
+    },
+    "lesson_2_sD": {
+      "hash": "798ac76128b92d49",
+      "bytes": 67053,
+      "voiceKey": "female_historian",
+      "badge": "Governor Spotswood’s Letter Expl…",
+      "updatedAt": "2026-12-24T15:27:51.981Z"
+    },
+    "lesson_3_sB": {
+      "hash": "e324f1e9d8e80357",
+      "bytes": 80109,
+      "voiceKey": "female_historian",
+      "badge": "Runaway Advertisement in the Vir…",
+      "updatedAt": "2026-12-24T15:27:52.223Z"
+    },
+    "lesson_3_sD": {
+      "hash": "085d643b0906cd69",
+      "bytes": 66861,
+      "voiceKey": "female_historian",
+      "badge": "Georgia Trustees’ Petition Defen…",
+      "updatedAt": "2026-12-24T15:27:52.449Z"
+    },
+    "lesson_4_sB": {
+      "hash": "e81499799be12f15",
+      "bytes": 67629,
+      "voiceKey": "female_historian",
+      "badge": "Eyewitness Account of the Stono…",
+      "updatedAt": "2026-12-24T15:27:52.683Z"
+    },
+    "lesson_4_sD": {
+      "hash": "5d456c52d8710162",
+      "bytes": 52941,
+      "voiceKey": "female_historian",
+      "badge": "Testimony of Mary Burton at the…",
+      "updatedAt": "2026-12-24T15:27:52.897Z"
+    },
+    "lesson_5_sB": {
+      "hash": "52d3b6889485c677",
+      "bytes": 62541,
+      "voiceKey": "female_historian",
+      "badge": "Complaint of a Rhode Island Merc…",
+      "updatedAt": "2026-12-24T15:27:53.208Z"
+    },
+    "lesson_5_sD": {
+      "hash": "7baddb3f033c38e0",
+      "bytes": 59565,
+      "voiceKey": "female_historian",
+      "badge": "Address by Haudenosaunee Spokesm…",
+      "updatedAt": "2026-12-24T15:27:53.418Z"
+    },
+    "lesson_6_sB": {
+      "hash": "e17f61496b02506c",
+      "bytes": 74829,
+      "voiceKey": "female_historian",
+      "badge": "Benjamin Franklin Listening to W…",
+      "updatedAt": "2026-12-24T15:27:53.656Z"
+    },
+    "lesson_6_sD": {
+      "hash": "69d73dc2076e71db",
+      "bytes": 68877,
+      "voiceKey": "female_historian",
+      "badge": "Phillis Wheatley’s Elegy on Geor…",
+      "updatedAt": "2026-12-24T15:27:53.893Z"
+    },
+    "lesson_7_sB": {
+      "hash": "78667cfb2a408b1c",
+      "bytes": 53133,
+      "voiceKey": "female_historian",
+      "badge": "Sayings from Poor Richard’s Alma…",
+      "updatedAt": "2026-12-24T15:27:54.102Z"
+    },
+    "lesson_7_sC": {
+      "hash": "8b389d05008d8672",
+      "bytes": 70797,
+      "voiceKey": "female_historian",
+      "badge": "Phillis Wheatley’s Letter on Rea…",
+      "updatedAt": "2026-12-24T15:27:54.337Z"
+    },
+    "lesson_7_sD": {
+      "hash": "220f7ca99ac20d46",
+      "bytes": 104685,
+      "voiceKey": "female_historian",
+      "badge": "Abigail Adams’s Letter Urging Gi…",
+      "updatedAt": "2026-12-24T15:27:54.614Z"
+    },
+    "lesson_8_sB": {
+      "hash": "6e2d0c8f507bacfe",
+      "bytes": 63789,
+      "voiceKey": "female_historian",
+      "badge": "Ottawa Chief’s Warning on Britis…",
+      "updatedAt": "2026-12-24T15:27:54.824Z"
+    }
+  }
+}

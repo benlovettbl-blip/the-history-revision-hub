@@ -1,0 +1,877 @@
+{
+  "unitId": "british_america",
+  "schemaVersion": "v2-5ring-grade-ladder",
+  "optionCode": "P2",
+  "paperType": "Period Study",
+  "paperLabel": "Paper 2 Option P2 (1HI0/P2)",
+  "courseTitle": "British America, 1713–83",
+  "examDateBoundary": "1713–1783",
+  "disclaimer": "Independent educational resource aligned to Edexcel 1HI0/P2.",
+  "contextBoundaryNote": "Covers all 3 Key Topics and 27 official specification bullet clauses.",
+  "root": {
+    "id": "ba_root",
+    "label": "British America, 1713–83",
+    "sublabel": "Empire & Revolution",
+    "children": [
+      {
+        "id": "kt_1",
+        "keyTopicNumber": 1,
+        "label": "KT1: British settlement in North America, 1713–41",
+        "color": "#0369a1",
+        "specRef": "Impact of expansion & immigration on society: the pattern of settlement & tensions among social groups • Economic developments: trade with Britain & with the West Indies, tobacco, the impact of piracy (incl. the activities of ‘Black Sam’ Bellamy & Edward Teach (‘Blackbeard’)) • Suppression of piracy in American waters: King George I’s Proclamation & the Piracy Act (1717), the work of Governor Spotswood • Transatlantic slave trade & ‘Atlantic trade triangle’ • Impact of slavery on the development of tobacco & rice plantations • Impact of slavery on colonial society; the position of enslaved people within society & the treatment of fugitives within the colonies • Slave revolts in the Carolinas: the Stono Rebellion (1739); Spain’s decision to protect runaways in Florida • The New York Conspiracy (1741) • Smuggling, attempts to collect customs revenue & to control the fur trade",
+        "children": [
+          {
+            "id": "lesson_1",
+            "label": "Colonial Society, Expansion & Immigration (1713–41)",
+            "lessonIndex": 0,
+            "children": [
+              {
+                "id": "lesson_1_s1",
+                "label": "The Thirteen Colonies After 1713",
+                "fact": "New England, Middle, South, coastal plains",
+                "gloss": "1713–33 — thirteen colonies, New England, Middle Colonies, Southern Colonies",
+                "lessonIndex": 0,
+                "stageIndex": 0,
+                "tier": "foundation"
+              },
+              {
+                "id": "lesson_1_s2",
+                "label": "Growth, Immigration & the Backcountry",
+                "fact": "Ulster, Rhineland, land prices, Great Wagon Road",
+                "gloss": "1713–41 — immigration, Scots-Irish, German, backcountry",
+                "lessonIndex": 0,
+                "stageIndex": 1,
+                "tier": "foundation"
+              },
+              {
+                "id": "lesson_1_s3",
+                "label": "Tensions Among Social Groups",
+                "fact": "coastal elites, taxes, Quaker leaders, raids",
+                "gloss": "1720s–41 — tensions among social groups, indentured servants, Quaker",
+                "lessonIndex": 0,
+                "stageIndex": 2,
+                "tier": "secure"
+              },
+              {
+                "id": "lesson_1_s4",
+                "label": "How the Colonies Were Governed",
+                "fact": "Board of Trade, distance, governors, taxes",
+                "gloss": "1713–41 — governor, Board of Trade, assemblies, House of Burgesses",
+                "lessonIndex": 0,
+                "stageIndex": 3,
+                "tier": "secure"
+              },
+              {
+                "id": "lesson_1_s5",
+                "label": "Frontier Encounters & Colonial Identity",
+                "fact": "Indigenous borders, regional pride, British subjects",
+                "gloss": "1741 — Appalachian, Indigenous peoples, assemblies",
+                "lessonIndex": 0,
+                "stageIndex": 4,
+                "tier": "mastery"
+              }
+            ]
+          },
+          {
+            "id": "lesson_2",
+            "label": "Atlantic Trade, Piracy & Governor Spotswood (1713–22)",
+            "lessonIndex": 1,
+            "children": [
+              {
+                "id": "lesson_2_s1",
+                "label": "Atlantic Trade & Colonial Tobacco",
+                "fact": "tobacco, timber, molasses, rum, profits",
+                "gloss": "1713–41 — trade with Britain, West Indies, tobacco",
+                "lessonIndex": 1,
+                "stageIndex": 0,
+                "tier": "foundation"
+              },
+              {
+                "id": "lesson_2_s2",
+                "label": "Pirates on the American Coast",
+                "fact": "unemployed sailors, Nassau, Bellamy, Blackbeard",
+                "gloss": "1713–18 — piracy, Black Sam, Bellamy, Blackbeard",
+                "lessonIndex": 1,
+                "stageIndex": 1,
+                "tier": "foundation"
+              },
+              {
+                "id": "lesson_2_s3",
+                "label": "George I’s Proclamation & Piracy Act",
+                "fact": "royal pardon, vice-admiralty courts, rewards",
+                "gloss": "1717 — Proclamation, Piracy Act, Woodes Rogers",
+                "lessonIndex": 1,
+                "stageIndex": 2,
+                "tier": "secure"
+              },
+              {
+                "id": "lesson_2_s4",
+                "label": "Governor Spotswood Hunts Blackbeard",
+                "fact": "private funds, £100 bounty, Lt. Maynard",
+                "gloss": "1718 — Governor Spotswood, Ocracoke, Maynard",
+                "lessonIndex": 1,
+                "stageIndex": 3,
+                "tier": "secure"
+              },
+              {
+                "id": "lesson_2_s5",
+                "label": "Safer Waters & Stronger Imperial Trade",
+                "fact": "executions, Navy patrols, lower insurance, trade boom",
+                "gloss": "1718–22 — suppression of piracy, Royal Navy, convoy",
+                "lessonIndex": 1,
+                "stageIndex": 4,
+                "tier": "mastery"
+              }
+            ]
+          },
+          {
+            "id": "lesson_3",
+            "label": "Transatlantic Slavery, Plantations & Colonial Society (1713–41)",
+            "lessonIndex": 2,
+            "children": [
+              {
+                "id": "lesson_3_s1",
+                "label": "The ‘Atlantic Trade Triangle’",
+                "fact": "manufactured goods, Middle Passage, sugar, tobacco",
+                "gloss": "1713–41 — transatlantic slave trade, Atlantic trade triangle, Middle Passage",
+                "lessonIndex": 2,
+                "stageIndex": 0,
+                "tier": "foundation"
+              },
+              {
+                "id": "lesson_3_s2",
+                "label": "Tobacco Plantations in the Chesapeake",
+                "fact": "fewer servants, lifelong property, 40% population",
+                "gloss": "1700–41 — tobacco, chattel slavery, Virginia",
+                "lessonIndex": 2,
+                "stageIndex": 1,
+                "tier": "foundation"
+              },
+              {
+                "id": "lesson_3_s3",
+                "label": "Rice Plantations in South Carolina",
+                "fact": "African Rice Coast expertise, swamps, task system",
+                "gloss": "1713–41 — rice plantations, task system, South Carolina",
+                "lessonIndex": 2,
+                "stageIndex": 2,
+                "tier": "secure"
+              },
+              {
+                "id": "lesson_3_s4",
+                "label": "Enslaved Status & Treatment of Fugitives",
+                "fact": "property law, family separation, patrols, whips",
+                "gloss": "1713–41 — position of enslaved people, fugitives, slave codes",
+                "lessonIndex": 2,
+                "stageIndex": 3,
+                "tier": "secure"
+              },
+              {
+                "id": "lesson_3_s5",
+                "label": "Georgia’s 1735 Ban & Colonial Contrasts",
+                "fact": "buffer vs. Spain, family farms, Malcontents, 1751",
+                "gloss": "1735–51 — Georgia, ban on slavery, Malcontents",
+                "lessonIndex": 2,
+                "stageIndex": 4,
+                "tier": "mastery"
+              }
+            ]
+          },
+          {
+            "id": "lesson_4",
+            "label": "Resistance & Fear: Stono (1739) & New York (1741)",
+            "lessonIndex": 3,
+            "children": [
+              {
+                "id": "lesson_4_s1",
+                "label": "Spanish Florida & Fort Mose Sanctuary",
+                "fact": "freedom, Catholicism, Fort Mose, Francisco Menéndez",
+                "gloss": "1738–39 — Spain, Florida, Fort Mose, runaways",
+                "lessonIndex": 3,
+                "stageIndex": 0,
+                "tier": "foundation"
+              },
+              {
+                "id": "lesson_4_s2",
+                "label": "The Stono Rebellion",
+                "fact": "Jemmy, Hutchinson’s store, Lt Gov Bull, militia",
+                "gloss": "Sep 1739 — Stono Rebellion, Jemmy, White colonial militia",
+                "lessonIndex": 3,
+                "stageIndex": 1,
+                "tier": "foundation"
+              },
+              {
+                "id": "lesson_4_s3",
+                "label": "The Negro Act (1740)",
+                "fact": "bans literacy, drums, food plots, import tax",
+                "gloss": "1740 — Negro Act, slave codes, South Carolina",
+                "lessonIndex": 3,
+                "stageIndex": 2,
+                "tier": "secure"
+              },
+              {
+                "id": "lesson_4_s4",
+                "label": "The New York Conspiracy",
+                "fact": "Fort George fires, Hughson’s tavern, Mary Burton",
+                "gloss": "1741 — New York Conspiracy, Mary Burton, enslaved Africans",
+                "lessonIndex": 3,
+                "stageIndex": 3,
+                "tier": "secure"
+              },
+              {
+                "id": "lesson_4_s5",
+                "label": "Trials, Executions & Fragile Security",
+                "fact": "John Ury, 34 executed, 70 banished, rich accused",
+                "gloss": "1741 — John Ury, Horsmanden, executions",
+                "lessonIndex": 3,
+                "stageIndex": 4,
+                "tier": "mastery"
+              }
+            ]
+          },
+          {
+            "id": "lesson_5",
+            "label": "Smuggling, Customs Revenue & the Fur Trade (1713–41)",
+            "lessonIndex": 4,
+            "children": [
+              {
+                "id": "lesson_5_s1",
+                "label": "Mercantilism & the Navigation Acts",
+                "fact": "British ships, raw goods, Walpole, light touch",
+                "gloss": "1713–41 — mercantilism, Navigation Acts, salutary neglect",
+                "lessonIndex": 4,
+                "stageIndex": 0,
+                "tier": "foundation"
+              },
+              {
+                "id": "lesson_5_s2",
+                "label": "The Molasses Act (1733) & Smuggling",
+                "fact": "6d/gallon, cheap French molasses, rum, night coves",
+                "gloss": "1733 — Molasses Act, smuggling, rum",
+                "lessonIndex": 4,
+                "stageIndex": 1,
+                "tier": "foundation"
+              },
+              {
+                "id": "lesson_5_s3",
+                "label": "Attempts to Collect Customs Revenue",
+                "fact": "bribes, absentee officers, £2k vs £7k, juries",
+                "gloss": "1713–41 — customs revenue, bribes, juries",
+                "lessonIndex": 4,
+                "stageIndex": 2,
+                "tier": "secure"
+              },
+              {
+                "id": "lesson_5_s4",
+                "label": "Controlling the Fur & Deerskin Trade",
+                "fact": "beaver pelts, rum abuses, French traders, gifts",
+                "gloss": "1713–41 — fur trade, deerskins, French",
+                "lessonIndex": 4,
+                "stageIndex": 3,
+                "tier": "secure"
+              },
+              {
+                "id": "lesson_5_s5",
+                "label": "Indigenous Diplomacy & Rising Friction",
+                "fact": "Haudenosaunee, Cherokee, gifts, independence",
+                "gloss": "1741 — Haudenosaunee, Cherokee, diplomacy",
+                "lessonIndex": 4,
+                "stageIndex": 4,
+                "tier": "mastery"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt_2",
+        "keyTopicNumber": 2,
+        "label": "KT2: A disrupted society, 1742–64",
+        "color": "#b45309",
+        "specRef": "Religious revivals (incl. the Great Awakening & revivalist preachers) • The Enlightenment: the emphasis on education; the growth of newspapers & public libraries • Significance: Benjamin Franklin as a writer, philanthropist & intellectual • Relations with the French & with Indigenous peoples during & after King George’s War (1744–48) • The French & Indian War (1754–63) in North America & Wolfe in Canada • Significance: Treaty of Paris (1763) & the Proclamation Act (1763) • Impact of the war on American colonists’ relations with Britain • Opposition to the Sugar Act (1764) • Relations with Indigenous peoples (incl. Pontiac’s Rebellion (1763–64); The Paxton Boys: their actions & impact",
+        "children": [
+          {
+            "id": "lesson_6",
+            "label": "Religious Revivals & the Great Awakening (1730s–40s)",
+            "lessonIndex": 5,
+            "children": [
+              {
+                "id": "lesson_6_s1",
+                "label": "Colonial Churches Before the Revival",
+                "fact": "formal sermons, wealthy pews, frontier distance",
+                "gloss": "1713–34 — established churches, religious revivals",
+                "lessonIndex": 5,
+                "stageIndex": 0,
+                "tier": "foundation"
+              },
+              {
+                "id": "lesson_6_s2",
+                "label": "Jonathan Edwards & the First Sparks",
+                "fact": "emotional warnings, new birth, Massachusetts",
+                "gloss": "1734–41 — Jonathan Edwards, Sinners in the Hands",
+                "lessonIndex": 5,
+                "stageIndex": 1,
+                "tier": "foundation"
+              },
+              {
+                "id": "lesson_6_s3",
+                "label": "George Whitefield & Travelling Preachers",
+                "fact": "open-air crowds, 20,000 listeners, travelling preachers",
+                "gloss": "1739–40s — Great Awakening, George Whitefield, revivalist preachers",
+                "lessonIndex": 5,
+                "stageIndex": 2,
+                "tier": "secure"
+              },
+              {
+                "id": "lesson_6_s4",
+                "label": "Old Lights vs. New Lights",
+                "fact": "Old Lights, New Lights, Baptists, new colleges",
+                "gloss": "1740s — Old Lights, New Lights, Princeton",
+                "lessonIndex": 5,
+                "stageIndex": 3,
+                "tier": "secure"
+              },
+              {
+                "id": "lesson_6_s5",
+                "label": "Challenging Authority Across Colonies",
+                "fact": "questioned elites, shared culture, enslaved listeners",
+                "gloss": "1740s–60s — authority, shared cultural experience",
+                "lessonIndex": 5,
+                "stageIndex": 4,
+                "tier": "mastery"
+              }
+            ]
+          },
+          {
+            "id": "lesson_7",
+            "label": "The Enlightenment & Benjamin Franklin (1742–64)",
+            "lessonIndex": 6,
+            "children": [
+              {
+                "id": "lesson_7_s1",
+                "label": "The Enlightenment Reaches America",
+                "fact": "reason, experiment, Locke, natural rights",
+                "gloss": "1740s — Enlightenment, John Locke, natural rights",
+                "lessonIndex": 6,
+                "stageIndex": 0,
+                "tier": "foundation"
+              },
+              {
+                "id": "lesson_7_s2",
+                "label": "Education, Newspapers & Public Libraries",
+                "fact": "high literacy, 25+ papers, lending books",
+                "gloss": "1731–63 — education, newspapers, public libraries",
+                "lessonIndex": 6,
+                "stageIndex": 1,
+                "tier": "foundation"
+              },
+              {
+                "id": "lesson_7_s3",
+                "label": "Benjamin Franklin: Writer & Printer",
+                "fact": "Pennsylvania Gazette, Poor Richard’s Almanack",
+                "gloss": "1723–48 — Benjamin Franklin, writer, Poor Richard",
+                "lessonIndex": 6,
+                "stageIndex": 2,
+                "tier": "secure"
+              },
+              {
+                "id": "lesson_7_s4",
+                "label": "Franklin the Philanthropist",
+                "fact": "Library Company, fire company, hospital, Academy",
+                "gloss": "1731–51 — philanthropist, Library Company, Pennsylvania Hospital",
+                "lessonIndex": 6,
+                "stageIndex": 3,
+                "tier": "secure"
+              },
+              {
+                "id": "lesson_7_s5",
+                "label": "Franklin the Intellectual & Statesman",
+                "fact": "lightning rod, no patent, Albany Plan 1754",
+                "gloss": "1752–54 — intellectual, lightning rod, Join, or Die",
+                "lessonIndex": 6,
+                "stageIndex": 4,
+                "tier": "mastery"
+              }
+            ]
+          },
+          {
+            "id": "lesson_8",
+            "label": "King George’s War & Outbreak of the French & Indian War (1744–57)",
+            "lessonIndex": 7,
+            "children": [
+              {
+                "id": "lesson_8_s1",
+                "label": "King George’s War & Louisbourg",
+                "fact": "Louisbourg 1745, traded back 1748, India forts",
+                "gloss": "1744–48 — King George’s War, Louisbourg",
+                "lessonIndex": 7,
+                "stageIndex": 0,
+                "tier": "foundation"
+              },
+              {
+                "id": "lesson_8_s2",
+                "label": "Relations With France & Indigenous Peoples",
+                "fact": "land companies, Fort Duquesne, gifts vs farms",
+                "gloss": "1748–54 — Ohio River Valley, Indigenous peoples, France",
+                "lessonIndex": 7,
+                "stageIndex": 1,
+                "tier": "foundation"
+              },
+              {
+                "id": "lesson_8_s3",
+                "label": "Washington & Fort Necessity",
+                "fact": "George Washington, ambush, July 1754 surrender",
+                "gloss": "1754 — George Washington, Fort Necessity, French and Indian War",
+                "lessonIndex": 7,
+                "stageIndex": 2,
+                "tier": "secure"
+              },
+              {
+                "id": "lesson_8_s4",
+                "label": "Braddock’s Disaster",
+                "fact": "refused allies, European columns, Monongahela ambush",
+                "gloss": "1755 — Braddock, Fort Duquesne, ambush",
+                "lessonIndex": 7,
+                "stageIndex": 3,
+                "tier": "secure"
+              },
+              {
+                "id": "lesson_8_s5",
+                "label": "Early Defeats & Fort William Henry",
+                "fact": "divided assemblies, lost forts, William Henry",
+                "gloss": "1755–57 — Fort William Henry, 1757, assemblies",
+                "lessonIndex": 7,
+                "stageIndex": 4,
+                "tier": "mastery"
+              }
+            ]
+          },
+          {
+            "id": "lesson_9",
+            "label": "Pitt, Wolfe at Quebec (1759) & the Treaty of Paris (1763)",
+            "lessonIndex": 8,
+            "children": [
+              {
+                "id": "lesson_9_s1",
+                "label": "William Pitt Transforms Strategy",
+                "fact": "borrowing, paid colonies, Royal Navy blockade",
+                "gloss": "1757–58 — William Pitt, Royal Navy, blockade",
+                "lessonIndex": 8,
+                "stageIndex": 0,
+                "tier": "foundation"
+              },
+              {
+                "id": "lesson_9_s2",
+                "label": "Treaty of Easton & Turning Tide",
+                "fact": "13 nations, stop western farms, Louisbourg",
+                "gloss": "1758 — Treaty of Easton, Fort Pitt, Louisbourg",
+                "lessonIndex": 8,
+                "stageIndex": 1,
+                "tier": "foundation"
+              },
+              {
+                "id": "lesson_9_s3",
+                "label": "Wolfe & the Capture of Quebec",
+                "fact": "cliff climb, Plains of Abraham, 15 minutes, Montcalm",
+                "gloss": "Sep 1759 — James Wolfe, Quebec, Plains of Abraham",
+                "lessonIndex": 8,
+                "stageIndex": 2,
+                "tier": "secure"
+              },
+              {
+                "id": "lesson_9_s4",
+                "label": "Montreal & the Treaty of Paris (1763)",
+                "fact": "Montreal 1760, Canada, Mississippi, Florida",
+                "gloss": "1760–63 — Montreal, Treaty of Paris, 1763",
+                "lessonIndex": 8,
+                "stageIndex": 3,
+                "tier": "secure"
+              },
+              {
+                "id": "lesson_9_s5",
+                "label": "A Victory Pregnant With Crisis",
+                "fact": "£130m debt, less fear of France, Easton broken",
+                "gloss": "1763 — war debt, monopoly, Indigenous",
+                "lessonIndex": 8,
+                "stageIndex": 4,
+                "tier": "mastery"
+              }
+            ]
+          },
+          {
+            "id": "lesson_10",
+            "label": "Pontiac’s Rebellion, Proclamation Act & Paxton Boys (1763–64)",
+            "lessonIndex": 9,
+            "children": [
+              {
+                "id": "lesson_10_s1",
+                "label": "General Amherst & Neolin’s Prophecy",
+                "fact": "cut gifts, gunpowder, settlers, Neolin",
+                "gloss": "1763 — Amherst, Neolin, diplomatic gifts",
+                "lessonIndex": 9,
+                "stageIndex": 0,
+                "tier": "foundation"
+              },
+              {
+                "id": "lesson_10_s2",
+                "label": "Pontiac’s Rebellion",
+                "fact": "allied nations, 8 forts captured, Detroit, Fort Pitt",
+                "gloss": "1763–64 — Pontiac’s Rebellion, Fort Detroit, Fort Pitt",
+                "lessonIndex": 9,
+                "stageIndex": 1,
+                "tier": "foundation"
+              },
+              {
+                "id": "lesson_10_s3",
+                "label": "The Proclamation Act (1763)",
+                "fact": "Appalachian line, Indian Country, veterans betrayed",
+                "gloss": "Oct 1763 — Proclamation Act, Appalachian, colonists",
+                "lessonIndex": 9,
+                "stageIndex": 2,
+                "tier": "secure"
+              },
+              {
+                "id": "lesson_10_s4",
+                "label": "The Paxton Boys & Conestoga Killings",
+                "fact": "Quaker Assembly anger, Lancaster workhouse, 20 killed",
+                "gloss": "Dec 1763 — Paxton Boys, Conestoga, Lancaster",
+                "lessonIndex": 9,
+                "stageIndex": 3,
+                "tier": "secure"
+              },
+              {
+                "id": "lesson_10_s5",
+                "label": "March on Philadelphia & Crisis",
+                "fact": "250 armed men, Franklin, Germantown, weak law",
+                "gloss": "Feb 1764 — march on Philadelphia, Franklin, Quaker",
+                "lessonIndex": 9,
+                "stageIndex": 4,
+                "tier": "mastery"
+              }
+            ]
+          },
+          {
+            "id": "lesson_11",
+            "label": "Postwar Relations, War Debt & the Sugar Act (1763–64)",
+            "lessonIndex": 10,
+            "children": [
+              {
+                "id": "lesson_11_s1",
+                "label": "The Impact of War on British Relations",
+                "fact": "mutual scorn, £130m debt, Grenville, fair share",
+                "gloss": "1763 — relations with Britain, British war debt, Grenville",
+                "lessonIndex": 10,
+                "stageIndex": 0,
+                "tier": "foundation"
+              },
+              {
+                "id": "lesson_11_s2",
+                "label": "The Standing Army & Mutual Suspicion",
+                "fact": "£350k cost, France gone, threat to liberty",
+                "gloss": "1763–64 — standing army, ten thousand, liberties",
+                "lessonIndex": 10,
+                "stageIndex": 1,
+                "tier": "foundation"
+              },
+              {
+                "id": "lesson_11_s3",
+                "label": "George Grenville’s Sugar Act (1764)",
+                "fact": "cut 6d to 3d, raising revenue, Currency Act slump",
+                "gloss": "Apr 1764 — Sugar Act, revenue, Currency Act",
+                "lessonIndex": 10,
+                "stageIndex": 2,
+                "tier": "secure"
+              },
+              {
+                "id": "lesson_11_s4",
+                "label": "Vice-Admiralty Courts & Boston Merchants",
+                "fact": "no jury, 5% judge cut, Royal Navy, economic slump",
+                "gloss": "1764 — vice-admiralty court, Boston merchants, Halifax",
+                "lessonIndex": 10,
+                "stageIndex": 3,
+                "tier": "secure"
+              },
+              {
+                "id": "lesson_11_s5",
+                "label": "Opposition Grows: Rights vs. Authority",
+                "fact": "boycotts, 9 petitions, James Otis, no taxation",
+                "gloss": "1764 — opposition to the Sugar Act, James Otis, boycotts",
+                "lessonIndex": 10,
+                "stageIndex": 4,
+                "tier": "mastery"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt_3",
+        "keyTopicNumber": 3,
+        "label": "KT3: The loss of an empire, 1765–83",
+        "color": "#991b1b",
+        "specRef": "Opposition to British policies: the Stamp Act, the Sons of Liberty & the Boston Massacre (1770) • British & American relations: the Boston Tea Party (1773) & the Intolerable Acts (1774) • Significance: First & Second Continental Congresses, 1774–75 • Influence of Thomas Paine's 'Common Sense'; Declaration of Independence; Thomas Jefferson • Key American victories: Saratoga (1777) & Yorktown (1781); Washington’s role, British mistakes & French & Spanish involvement in the war • The Peace of Paris (1783) (incl. Franklin) • Significance: American independence for slavery • Consequences of the war for Indigenous peoples • Impact of the war on Loyalists (incl. their resettlement in Nova Scotia & Niagara)",
+        "children": [
+          {
+            "id": "lesson_12",
+            "label": "Stamp Act, Townshend Duties & Boston Massacre (1765–70)",
+            "lessonIndex": 11,
+            "children": [
+              {
+                "id": "lesson_12_s1",
+                "label": "The Stamp Act Crisis",
+                "fact": "direct internal tax, paper, silver, Congress",
+                "gloss": "1765 — Stamp Act, internal tax, Stamp Act Congress",
+                "lessonIndex": 11,
+                "stageIndex": 0,
+                "tier": "foundation"
+              },
+              {
+                "id": "lesson_12_s2",
+                "label": "Sons of Liberty & Repeal",
+                "fact": "boycotts, Daughters of Liberty, Declaratory Act",
+                "gloss": "1765–66 — Sons of Liberty, repeal, Declaratory Act",
+                "lessonIndex": 11,
+                "stageIndex": 1,
+                "tier": "foundation"
+              },
+              {
+                "id": "lesson_12_s3",
+                "label": "Townshend Duties & Boycotts",
+                "fact": "tea, glass, lead, governors’ salaries, boycotts",
+                "gloss": "1767 — Townshend Duties, non-importation, salaries",
+                "lessonIndex": 11,
+                "stageIndex": 2,
+                "tier": "secure"
+              },
+              {
+                "id": "lesson_12_s4",
+                "label": "British Troops Occupy Boston",
+                "fact": "4,000 redcoats, Liberty sloop, jobs, bayonets",
+                "gloss": "1768 — British troops in Boston, 1768, jobs",
+                "lessonIndex": 11,
+                "stageIndex": 3,
+                "tier": "secure"
+              },
+              {
+                "id": "lesson_12_s5",
+                "label": "The Boston Massacre",
+                "fact": "snowballs, 5 killed, Crispus Attucks, Revere print",
+                "gloss": "Mar 1770 — Boston Massacre, Crispus Attucks, Paul Revere",
+                "lessonIndex": 11,
+                "stageIndex": 4,
+                "tier": "mastery"
+              }
+            ]
+          },
+          {
+            "id": "lesson_13",
+            "label": "Tea Party, Intolerable Acts & Continental Congresses (1773–75)",
+            "lessonIndex": 12,
+            "children": [
+              {
+                "id": "lesson_13_s1",
+                "label": "The Tea Act & Boston Tea Party",
+                "fact": "cheap tea trick, tax right, 342 chests, £10,000",
+                "gloss": "Dec 1773 — Boston Tea Party, Tea Act, 342 chests",
+                "lessonIndex": 12,
+                "stageIndex": 0,
+                "tier": "foundation"
+              },
+              {
+                "id": "lesson_13_s2",
+                "label": "The Intolerable Acts (1774)",
+                "fact": "closed harbour, town meetings, trials, Quebec Act",
+                "gloss": "Spring 1774 — Intolerable Acts, Boston Harbour, Quebec Act",
+                "lessonIndex": 12,
+                "stageIndex": 1,
+                "tier": "foundation"
+              },
+              {
+                "id": "lesson_13_s3",
+                "label": "First Continental Congress",
+                "fact": "12 colonies, food relief, boycott, drill militia",
+                "gloss": "Sep 1774 — First Continental Congress, colonial unity",
+                "lessonIndex": 12,
+                "stageIndex": 2,
+                "tier": "secure"
+              },
+              {
+                "id": "lesson_13_s4",
+                "label": "Lexington & Concord",
+                "fact": "Gage, gunpowder, Revere, 273 British casualties",
+                "gloss": "Apr 1775 — Lexington, Concord, minutemen",
+                "lessonIndex": 12,
+                "stageIndex": 3,
+                "tier": "secure"
+              },
+              {
+                "id": "lesson_13_s5",
+                "label": "Second Continental Congress",
+                "fact": "Continental Army, Washington, Olive Branch, Bunker Hill",
+                "gloss": "May 1775 — Second Continental Congress, George Washington, Olive Branch",
+                "lessonIndex": 12,
+                "stageIndex": 4,
+                "tier": "mastery"
+              }
+            ]
+          },
+          {
+            "id": "lesson_14",
+            "label": "Common Sense, Independence & Saratoga (1776–78)",
+            "lessonIndex": 13,
+            "children": [
+              {
+                "id": "lesson_14_s1",
+                "label": "Thomas Paine’s ‘Common Sense’",
+                "fact": "plain English, Royal Brute, 120,000 copies",
+                "gloss": "Jan 1776 — Common Sense, Thomas Paine, monarchy",
+                "lessonIndex": 13,
+                "stageIndex": 0,
+                "tier": "foundation"
+              },
+              {
+                "id": "lesson_14_s2",
+                "label": "Declaration of Independence",
+                "fact": "Locke, equal rights, 27 grievances, slavery cut",
+                "gloss": "Jul 1776 — Declaration of Independence, Thomas Jefferson, slavery",
+                "lessonIndex": 13,
+                "stageIndex": 1,
+                "tier": "foundation"
+              },
+              {
+                "id": "lesson_14_s3",
+                "label": "Washington: Trenton & Valley Forge",
+                "fact": "Delaware crossing, Trenton, Valley Forge, Steuben",
+                "gloss": "1776–78 — George Washington, Trenton, Valley Forge",
+                "lessonIndex": 13,
+                "stageIndex": 2,
+                "tier": "secure"
+              },
+              {
+                "id": "lesson_14_s4",
+                "label": "The Turning Point at Saratoga",
+                "fact": "Howe went to Philadelphia, forest trap, 6,000 men",
+                "gloss": "Oct 1777 — Saratoga, Burgoyne, Howe",
+                "lessonIndex": 13,
+                "stageIndex": 3,
+                "tier": "secure"
+              },
+              {
+                "id": "lesson_14_s5",
+                "label": "French & Spanish Involvement",
+                "fact": "1778 alliance, loans, navy, 1779 Spain global war",
+                "gloss": "1778–79 — France, Spain, alliance",
+                "lessonIndex": 13,
+                "stageIndex": 4,
+                "tier": "mastery"
+              }
+            ]
+          },
+          {
+            "id": "lesson_15",
+            "label": "British Mistakes, Yorktown & the Peace of Paris (1778–83)",
+            "lessonIndex": 14,
+            "children": [
+              {
+                "id": "lesson_15_s1",
+                "label": "British Strategic & Tactical Mistakes",
+                "fact": "3,000-mile supply, divided command, Hessians",
+                "gloss": "1775–81 — British mistakes, supply lines, divided command",
+                "lessonIndex": 14,
+                "stageIndex": 0,
+                "tier": "foundation"
+              },
+              {
+                "id": "lesson_15_s2",
+                "label": "The Southern War & Frontier",
+                "fact": "fewer Loyalists, guerrillas, frontier, Virginia",
+                "gloss": "1778–81 — Cornwallis, Southern, Loyalists",
+                "lessonIndex": 14,
+                "stageIndex": 1,
+                "tier": "foundation"
+              },
+              {
+                "id": "lesson_15_s3",
+                "label": "The Siege of Yorktown (1781)",
+                "fact": "de Grasse, Rochambeau, 17,000 allies, surrender",
+                "gloss": "Oct 1781 — Yorktown, de Grasse, Rochambeau",
+                "lessonIndex": 14,
+                "stageIndex": 2,
+                "tier": "secure"
+              },
+              {
+                "id": "lesson_15_s4",
+                "label": "Collapse in London & Paris Talks",
+                "fact": "Lord North falls, tax fatigue, Mississippi border",
+                "gloss": "1782–83 — Benjamin Franklin, Lord North, Paris",
+                "lessonIndex": 14,
+                "stageIndex": 3,
+                "tier": "secure"
+              },
+              {
+                "id": "lesson_15_s5",
+                "label": "The Peace of Paris (1783)",
+                "fact": "independence, Mississippi, Florida, Indigenous left out",
+                "gloss": "Sep 1783 — Peace of Paris, 1783, Indigenous allies",
+                "lessonIndex": 14,
+                "stageIndex": 4,
+                "tier": "mastery"
+              }
+            ]
+          },
+          {
+            "id": "lesson_16",
+            "label": "Aftermath: Slavery, Indigenous Peoples & Loyalists (1775–83+)",
+            "lessonIndex": 15,
+            "children": [
+              {
+                "id": "lesson_16_s1",
+                "label": "Independence & Slavery: North vs. South",
+                "fact": "Dunmore 1775, PA 1780, 700k South",
+                "gloss": "1775–83 — slavery, Lord Dunmore, emancipation",
+                "lessonIndex": 15,
+                "stageIndex": 0,
+                "tier": "foundation"
+              },
+              {
+                "id": "lesson_16_s2",
+                "label": "Book of Negroes & Black Loyalists",
+                "fact": "Carleton, Book of Negroes, Boston King, Birchtown",
+                "gloss": "1783–92 — Book of Negroes, Boston King, Birchtown",
+                "lessonIndex": 15,
+                "stageIndex": 1,
+                "tier": "foundation"
+              },
+              {
+                "id": "lesson_16_s3",
+                "label": "Consequences for Indigenous Peoples",
+                "fact": "Iroquois split, Brant, Sullivan 1779, land flood",
+                "gloss": "1779–83 — Indigenous peoples, Joseph Brant, Sullivan",
+                "lessonIndex": 15,
+                "stageIndex": 2,
+                "tier": "secure"
+              },
+              {
+                "id": "lesson_16_s4",
+                "label": "Persecution & Flight of the Loyalists",
+                "fact": "confiscation, tarring, Paris ignored, exile",
+                "gloss": "1775–83 — Loyalists, confiscated, exile",
+                "lessonIndex": 15,
+                "stageIndex": 3,
+                "tier": "secure"
+              },
+              {
+                "id": "lesson_16_s5",
+                "label": "Resettlement in Nova Scotia & Niagara",
+                "fact": "35k Nova Scotia, New Brunswick, Grand River",
+                "gloss": "1783–84 — Nova Scotia, Niagara, Grand River",
+                "lessonIndex": 15,
+                "stageIndex": 4,
+                "tier": "mastery"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

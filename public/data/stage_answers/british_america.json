@@ -1,0 +1,3558 @@
+{
+  "unit_id": "british_america",
+  "plain_english_verified": true,
+  "lessons": {
+    "lesson_1": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "The Thirteen Colonies",
+            "bullet": "In 1713 , the Treaty of Utrecht reshaped the pattern of settlement across North America."
+          },
+          {
+            "hint": "thirteen colonies",
+            "bullet": "Along the Atlantic stretched twelve British colonies, joined by Georgia in 1733 to form the thirteen colonies ."
+          },
+          {
+            "hint": "New Engl",
+            "bullet": "Further south, Virginia, Maryland, and the Carolinas turned coastal plains into tobacco and rice estates supplying Britain."
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1713 33",
+            "bullet": "Date anchor: 1713–33 places The Thirteen Colonies After 1713 in sequence."
+          },
+          {
+            "hint": "Middle Colonies",
+            "bullet": "Link thirteen colonies to New England rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACTOR",
+            "stem": "In 1713 ____________ the Treaty of ____________ reshaped the pattern of settlement across"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Along the ____________ stretched twelve British ____________ joined by Georgia in 1733 to"
+          },
+          {
+            "badge": "MAIN OUTCOME",
+            "stem": "Further south, ____________ Maryland, and the ____________ turned coastal plains into tobacco and"
+          }
+        ],
+        "watch_out": "Keep the thirteen colonies after 1713 anchored on thirteen colonies and New England in 1713–33.",
+        "prose_hash": "b1fc8970b0",
+        "question_hash": "8db3f62077"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Growth, Immigrati",
+            "bullet": "Between 1713 and 1741, the colonial population more than doubled to over 900,000."
+          },
+          {
+            "hint": "immigrati",
+            "bullet": "Large families, lower death rates than in Britain, and heavy immigration fuelled rapid expansion ."
+          },
+          {
+            "hint": "Scots-Irish",
+            "bullet": "Many cleared rocky forest plots without legal deeds, entering hunting grounds claimed by Indigenous peoples , including the…"
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1713 41",
+            "bullet": "Date anchor: 1713–41 places Growth, Immigration & the Backcountry in sequence."
+          },
+          {
+            "hint": "Germ",
+            "bullet": "Link immigration to Scots-Irish rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TURNING POINT",
+            "stem": "Between 1713 ____________ 1741, the colonial ____________ more than doubled to over 900,000."
+          },
+          {
+            "badge": "MAIN OUTCOME",
+            "stem": "Large families, ____________ death rates than ____________ Britain, and heavy immigration fuelled rapid"
+          },
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "Many cleared ____________ forest plots without ____________ deeds, entering hunting grounds claimed by"
+          }
+        ],
+        "watch_out": "Keep growth, immigration & the backcountry anchored on immigration and Scots-Irish in 1713–41.",
+        "prose_hash": "d92fa9149d",
+        "question_hash": "0ed28516cd"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Tensions Among Social",
+            "bullet": "Rapid growth deepened tensions among social groups across every region."
+          },
+          {
+            "hint": "tensions among social",
+            "bullet": "Wealthy coastal planters, merchants, and lawyers dominated towns such as Boston, Williamsburg, and Charleston."
+          },
+          {
+            "hint": "indentured servants",
+            "bullet": "In Pennsylvania, Scots-Irish Presbyterians clashed with pacifist Quaker leaders in Philadelphia, while poor white labourers competed awkwardly alongside…"
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1720s 41",
+            "bullet": "Date anchor: 1720s–41 places Tensions Among Social Groups in sequence."
+          },
+          {
+            "hint": "Quaker",
+            "bullet": "Link tensions among social groups to indentured servants rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "MAIN OUTCOME",
+            "stem": "Rapid growth deepened ____________ among social groups across every region."
+          },
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "Wealthy coastal ____________ merchants, and lawyers ____________ towns such as Boston, Williamsburg, and"
+          },
+          {
+            "badge": "CAUSAL LINK",
+            "stem": "In Pennsylvania, Scots-Irish Presbyterians clashed with pacifist ____________ leaders in Philadelphia, while poor white"
+          }
+        ],
+        "watch_out": "Keep tensions among social groups anchored on tensions among social groups and indentured servants in 1720s–41.",
+        "prose_hash": "1e21f29228",
+        "question_hash": "b9829d4823"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "How the Colonies Were",
+            "bullet": "Britain governed North America lightly in the early eighteenth century."
+          },
+          {
+            "hint": "governor",
+            "bullet": "King George I and George II appointed a governor in most colonies to enforce trade laws and command…"
+          },
+          {
+            "hint": "Board of Trade",
+            "bullet": "That local habit of self-rule trained wealthy colonists to expect consent before paying taxes—a habit Britain would later…"
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1713 41",
+            "bullet": "Date anchor: 1713–41 places How the Colonies Were Governed in sequence."
+          },
+          {
+            "hint": "assemblies",
+            "bullet": "Link governor to Board of Trade rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "Britain governed ____________ America lightly in ____________ early eighteenth century."
+          },
+          {
+            "badge": "CAUSAL LINK",
+            "stem": "King George ____________ and George II ____________ a governor in most colonies to"
+          },
+          {
+            "badge": "KEY FACTOR",
+            "stem": "That local ____________ of self-rule trained ____________ colonists to expect consent before paying"
+          }
+        ],
+        "watch_out": "Keep how the colonies were governed anchored on governor and Board of Trade in 1713–41.",
+        "prose_hash": "2a120e9bcc",
+        "question_hash": "5a17058a40"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Frontier Encounters",
+            "bullet": "Expansion never unfolded on empty land."
+          },
+          {
+            "hint": "Appalachi",
+            "bullet": "Beyond the Appalachian ridge stood powerful Indigenous nations who traded furs with both British and French agents."
+          },
+          {
+            "hint": "Indigenous peoples",
+            "bullet": "Nobody yet called them a single nation, and every region still looked eastward across the Atlantic for trade…"
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1741",
+            "bullet": "Date anchor: 1741 places Frontier Encounters & Colonial Identity in sequence."
+          },
+          {
+            "hint": "assemblies",
+            "bullet": "Link Appalachian to Indigenous peoples rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL LINK",
+            "stem": "Expansion never ____________ on empty land."
+          },
+          {
+            "badge": "KEY FACTOR",
+            "stem": "Beyond the Appalachian ridge stood powerful ____________ nations who traded furs with both British"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Nobody yet ____________ them a single ____________ and every region still looked eastward"
+          }
+        ],
+        "watch_out": "Keep frontier encounters & colonial identity anchored on Appalachian and Indigenous peoples in 1741.",
+        "prose_hash": "842f8f1566",
+        "question_hash": "3ea2cad4b6"
+      }
+    ],
+    "lesson_2": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Atlantic Trade & Colonial",
+            "bullet": "After 1713, colonial prosperity depended on safe sea lanes."
+          },
+          {
+            "hint": "trade with Brit",
+            "bullet": "Under British laws, trade with Britain moved colonial raw goods east, led by Chesapeake tobacco , Carolina rice…"
+          },
+          {
+            "hint": "West Indies",
+            "bullet": "Every merchant knew that one captured ship could wipe out a year’s profit across the colonies."
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1713 41",
+            "bullet": "Date anchor: 1713–41 places Atlantic Trade & Colonial Tobacco in sequence."
+          },
+          {
+            "hint": "tobacco",
+            "bullet": "Link trade with Britain to West Indies rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACTOR",
+            "stem": "After 1713, ____________ prosperity depended on ____________ sea lanes."
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Under British ____________ trade with Britain ____________ colonial raw goods east, led by"
+          },
+          {
+            "badge": "MAIN OUTCOME",
+            "stem": "Every merchant ____________ that one captured ____________ could wipe out a year’s profit"
+          }
+        ],
+        "watch_out": "Keep atlantic trade & colonial tobacco anchored on trade with Britain and West Indies in 1713–41.",
+        "prose_hash": "61c79253e5",
+        "question_hash": "a417463d84"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Pirates on the Americ",
+            "bullet": "Peace in 1713 left thousands of British and American privateers unemployed and angry at harsh navy pay."
+          },
+          {
+            "hint": "piracy",
+            "bullet": "Many turned to piracy , basing themselves at Nassau in the Bahamas where no royal governor ruled."
+          },
+          {
+            "hint": "Black Sam",
+            "bullet": "Meanwhile, Edward Teach terrorised colonial waters with smoking fuses tucked in his hat, even blockading Charleston harbour in…"
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1713 18",
+            "bullet": "Date anchor: 1713–18 places Pirates on the American Coast in sequence."
+          },
+          {
+            "hint": "Bellamy",
+            "bullet": "Link piracy to Black Sam rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TURNING POINT",
+            "stem": "Peace in ____________ left thousands of ____________ and American privateers unemployed and angry"
+          },
+          {
+            "badge": "MAIN OUTCOME",
+            "stem": "Many turned ____________ piracy , basing ____________ at Nassau in the Bahamas where"
+          },
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "Meanwhile, Edward ____________ terrorised colonial waters ____________ smoking fuses tucked in his hat,"
+          }
+        ],
+        "watch_out": "Keep pirates on the american coast anchored on piracy and Black Sam in 1713–18.",
+        "prose_hash": "da662e5b7b",
+        "question_hash": "2b9c019090"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "George I’s Proclamati",
+            "bullet": "By 1717, merchants in London and the colonies begged the Crown to protect Atlantic trade."
+          },
+          {
+            "hint": "Proclamati",
+            "bullet": "Britain answered with both a carrot and a stick."
+          },
+          {
+            "hint": "Piracy Act",
+            "bullet": "The new law allowed colonial vice-admiralty courts to try pirates swiftly without local juries—and granted heavy rewards for…"
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1717",
+            "bullet": "Date anchor: 1717 places George I’s Proclamation & Piracy Act in sequence."
+          },
+          {
+            "hint": "Woodes Rogers",
+            "bullet": "Link Proclamation to Piracy Act rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "MAIN OUTCOME",
+            "stem": "By 1717, ____________ in London and ____________ colonies begged the Crown to protect"
+          },
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "Britain answered ____________ both a carrot ____________ a stick."
+          },
+          {
+            "badge": "CAUSAL LINK",
+            "stem": "The new ____________ allowed colonial vice-admiralty ____________ to try pirates swiftly without local"
+          }
+        ],
+        "watch_out": "Keep george i’s proclamation & piracy act anchored on Proclamation and Piracy Act in 1717.",
+        "prose_hash": "c176d0bc6b",
+        "question_hash": "502a1814f7"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Governor Spotswood Hunts",
+            "bullet": "Several pirates—including Blackbeard—accepted the pardon only to return quickly to raiding."
+          },
+          {
+            "hint": "Governor Spotswood",
+            "bullet": "Virginia’s tough Governor Spotswood believed piracy was wrecking Chesapeake tobacco exports and suspected neighbouring North Carolina’s governor was…"
+          },
+          {
+            "hint": "Ocracoke",
+            "bullet": "After fierce hand-to-hand fighting on deck, Blackbeard was killed and his severed head hung from the bowsprit as…"
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1718",
+            "bullet": "Date anchor: 1718 places Governor Spotswood Hunts Blackbeard in sequence."
+          },
+          {
+            "hint": "Maynard",
+            "bullet": "Link Governor Spotswood to Ocracoke rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "Several pirates—including ____________ the pardon only ____________ return quickly to raiding."
+          },
+          {
+            "badge": "CAUSAL LINK",
+            "stem": "Virginia’s tough ____________ Spotswood believed piracy ____________ wrecking Chesapeake tobacco exports and suspected"
+          },
+          {
+            "badge": "KEY FACTOR",
+            "stem": "After fierce ____________ fighting on deck, ____________ was killed and his severed head"
+          }
+        ],
+        "watch_out": "Keep governor spotswood hunts blackbeard anchored on Governor Spotswood and Ocracoke in 1718.",
+        "prose_hash": "bee6bf2729",
+        "question_hash": "81e97ab773"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Safer Waters & Stronger",
+            "bullet": "Public trials and hangings followed swiftly across Boston, Williamsburg, and Charleston."
+          },
+          {
+            "hint": "suppression of piracy",
+            "bullet": "Displaying pirate bodies in iron chains along busy harbours proved that royal authority could reach American waters."
+          },
+          {
+            "hint": "Royal Navy",
+            "bullet": "Yet the crackdown also taught colonists a sharper lesson: when British trade faced danger, London was willing to…"
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1718 22",
+            "bullet": "Date anchor: 1718–22 places Safer Waters & Stronger Imperial Trade in sequence."
+          },
+          {
+            "hint": "convoy",
+            "bullet": "Link suppression of piracy to Royal Navy rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL LINK",
+            "stem": "Public trials ____________ hangings followed swiftly ____________ Boston, Williamsburg, and Charleston."
+          },
+          {
+            "badge": "KEY FACTOR",
+            "stem": "Displaying pirate bodies in iron chains along busy harbours proved that ____________ authority could"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Yet the ____________ also taught colonists ____________ sharper lesson: when British trade faced"
+          }
+        ],
+        "watch_out": "Keep safer waters & stronger imperial trade anchored on suppression of piracy and Royal Navy in 1718–22.",
+        "prose_hash": "5c46c4bc5e",
+        "question_hash": "ebe4edd7d1"
+      }
+    ],
+    "lesson_3": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "The ‘Atlantic Trade",
+            "bullet": "The transatlantic slave trade powered eighteenth-century colonial growth through what historians call the ‘Atlantic trade triangle’ ."
+          },
+          {
+            "hint": "transatlantic slave trade",
+            "bullet": "On the first leg, ships sailed from Bristol and Liverpool carrying cloth, iron bars, copper, and guns to…"
+          },
+          {
+            "hint": "Atlantic trade triangle",
+            "bullet": "Survivors were sold in the West Indies or mainland ports, while ships loaded sugar, molasses, tobacco, and rice…"
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1713 41",
+            "bullet": "Date anchor: 1713–41 places The ‘Atlantic Trade Triangle’ in sequence."
+          },
+          {
+            "hint": "Middle Passage",
+            "bullet": "Link transatlantic slave trade to Atlantic trade triangle rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACTOR",
+            "stem": "The ____________ slave trade powered eighteenth-century colonial growth through what historians call the ‘Atlantic"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "On the ____________ leg, ships sailed ____________ Bristol and Liverpool carrying cloth, iron"
+          },
+          {
+            "badge": "MAIN OUTCOME",
+            "stem": "Survivors were ____________ in the West ____________ or mainland ports, while ships loaded"
+          }
+        ],
+        "watch_out": "Keep the ‘atlantic trade triangle’ anchored on transatlantic slave trade and Atlantic trade triangle in 1713–41.",
+        "prose_hash": "16c68dbcf4",
+        "question_hash": "90cd66d991"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Tobacco Plantations",
+            "bullet": "During the 1600s, Virginia and Maryland planters relied mostly on English indentured servants to grow tobacco ."
+          },
+          {
+            "hint": "tobacco",
+            "bullet": "After 1700, rising wages in England reduced migrant numbers, and landowners feared angry freed servants demanding land."
+          },
+          {
+            "hint": "chattel slavery",
+            "bullet": "By 1740, enslaved people formed nearly forty per cent of Virginia’s population, turning Chesapeake planter families into British…"
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1700 41",
+            "bullet": "Date anchor: 1700–41 places Tobacco Plantations in the Chesapeake in sequence."
+          },
+          {
+            "hint": "Virgini",
+            "bullet": "Link tobacco to chattel slavery rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TURNING POINT",
+            "stem": "During the ____________ Virginia and Maryland ____________ relied mostly on English indentured servants"
+          },
+          {
+            "badge": "MAIN OUTCOME",
+            "stem": "After 1700, ____________ wages in England ____________ migrant numbers, and landowners feared angry"
+          },
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "By 1740, enslaved people formed nearly forty per cent of ____________’s population, turning Chesapeake"
+          }
+        ],
+        "watch_out": "Keep tobacco plantations in the chesapeake anchored on tobacco and chattel slavery in 1700–41.",
+        "prose_hash": "1cabe9a724",
+        "question_hash": "19f8f3ac74"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Rice Plantations in South",
+            "bullet": "South Carolina developed an even deadlier plantation system built around rice plantations ."
+          },
+          {
+            "hint": "rice plantations",
+            "bullet": "White English settlers had little idea how to farm wet coastal swamps."
+          },
+          {
+            "hint": "task system",
+            "bullet": "By 1720, enslaved Africans outnumbered white colonists in South Carolina by nearly two to one, feeding deep white…"
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1713 41",
+            "bullet": "Date anchor: 1713–41 places Rice Plantations in South Carolina in sequence."
+          },
+          {
+            "hint": "South Carol",
+            "bullet": "Link rice plantations to task system rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "MAIN OUTCOME",
+            "stem": "South Carolina developed an even deadlier plantation system built around ____________ plantations ."
+          },
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "White English ____________ had little idea ____________ to farm wet coastal swamps."
+          },
+          {
+            "badge": "CAUSAL LINK",
+            "stem": "By 1720, enslaved Africans outnumbered white colonists in ____________ Carolina by nearly two to"
+          }
+        ],
+        "watch_out": "Keep rice plantations in south carolina anchored on rice plantations and task system in 1713–41.",
+        "prose_hash": "14b90253e2",
+        "question_hash": "606f20887d"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Enslaved Status",
+            "bullet": "Every colony wrote harsh slave codes defining the legal position of enslaved people within society."
+          },
+          {
+            "hint": "position of enslaved",
+            "bullet": "Enslaved Africans could not legally marry, own land, learn to read, or testify against white people in court."
+          },
+          {
+            "hint": "fugitives",
+            "bullet": "Captured fugitives faced whipping, iron collars, branding, or sale south to brutal West Indies sugar mills—yet thousands still…"
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1713 41",
+            "bullet": "Date anchor: 1713–41 places Enslaved Status & Treatment of Fugitives in sequence."
+          },
+          {
+            "hint": "slave codes",
+            "bullet": "Link position of enslaved people to fugitives rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "Every colony wrote harsh slave codes defining the legal ____________ of enslaved people within"
+          },
+          {
+            "badge": "CAUSAL LINK",
+            "stem": "Enslaved Africans ____________ not legally marry, ____________ land, learn to read, or testify"
+          },
+          {
+            "badge": "KEY FACTOR",
+            "stem": "Captured fugitives ____________ whipping, iron collars, ____________ or sale south to brutal West"
+          }
+        ],
+        "watch_out": "Keep enslaved status & treatment of fugitives anchored on position of enslaved people and fugitives in 1713–41.",
+        "prose_hash": "b717a19606",
+        "question_hash": "0b963e101f"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Georgia’s 1735 B",
+            "bullet": "Not every southern colony embraced slavery from day one."
+          },
+          {
+            "hint": "Georgi",
+            "bullet": "When James Oglethorpe founded Georgia in 1733 as a buffer against Spanish Florida and a fresh start for…"
+          },
+          {
+            "hint": "ban on slavery",
+            "bullet": "By mid-century, slavery underpinned every single colony."
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1735 51",
+            "bullet": "Date anchor: 1735–51 places Georgia’s 1735 Ban & Colonial Contrasts in sequence."
+          },
+          {
+            "hint": "Malcontents",
+            "bullet": "Link Georgia to ban on slavery rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL LINK",
+            "stem": "Not every ____________ colony embraced slavery ____________ day one."
+          },
+          {
+            "badge": "KEY FACTOR",
+            "stem": "When James ____________ founded Georgia in ____________ as a buffer against Spanish Florida"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "By mid-century, ____________ underpinned every single colony."
+          }
+        ],
+        "watch_out": "Keep georgia’s 1735 ban & colonial contrasts anchored on Georgia and ban on slavery in 1735–51.",
+        "prose_hash": "60ded83f65",
+        "question_hash": "4bf24c0ab7"
+      }
+    ],
+    "lesson_4": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Spanish Florida & Fort",
+            "bullet": "Resistance took many forms, from slowing work to breaking tools, yet Britain’s rival Spain gave fugitives an explosive…"
+          },
+          {
+            "hint": "Sp",
+            "bullet": "Seeking to weaken South Carolina’s economy, Spain’s decision to protect runaways in Florida offered freedom and land to…"
+          },
+          {
+            "hint": "Florid",
+            "bullet": "News spread quietly along Carolina rivers: freedom lay less than two hundred miles away if runaways could cross…"
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1738 39",
+            "bullet": "Date anchor: 1738–39 places Spanish Florida & Fort Mose Sanctuary in sequence."
+          },
+          {
+            "hint": "Fort Mose",
+            "bullet": "Link Spain to Florida rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACTOR",
+            "stem": "Resistance took many forms, from slowing work to breaking tools, yet Britain’s rival ____________"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Seeking to weaken South Carolina’s economy, Spain’s decision to protect runaways in ____________ offered"
+          },
+          {
+            "badge": "MAIN OUTCOME",
+            "stem": "News spread ____________ along Carolina rivers: ____________ lay less than two hundred miles"
+          }
+        ],
+        "watch_out": "Keep spanish florida & fort mose sanctuary anchored on Spain and Florida in 1738–39.",
+        "prose_hash": "965cd4e083",
+        "question_hash": "e83f768b52"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "The Stono Rebelli",
+            "bullet": "On Sunday, 9 September 1739, while planters attended church, roughly twenty enslaved men led by Jemmy met beside…"
+          },
+          {
+            "hint": "Stono Rebelli",
+            "bullet": "Many were trained fighters captured in the Kingdom of Kongo who knew weapons and war drums."
+          },
+          {
+            "hint": "Jemmy",
+            "bullet": "By nightfall, riders surrounded the rebels, killing dozens and hanging survivors."
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: Sep 1739",
+            "bullet": "Date anchor: Sep 1739 places The Stono Rebellion in sequence."
+          },
+          {
+            "hint": "White colonial militi",
+            "bullet": "Link Stono Rebellion to Jemmy rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TURNING POINT",
+            "stem": "On Sunday, ____________ September 1739, while ____________ attended church, roughly twenty enslaved men"
+          },
+          {
+            "badge": "MAIN OUTCOME",
+            "stem": "Many were ____________ fighters captured in ____________ Kingdom of Kongo who knew weapons"
+          },
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "By nightfall, ____________ surrounded the rebels, ____________ dozens and hanging survivors."
+          }
+        ],
+        "watch_out": "Keep the stono rebellion anchored on Stono Rebellion and Jemmy in Sep 1739.",
+        "prose_hash": "93adb66814",
+        "question_hash": "a80ed1fe1d"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "The Negro Act",
+            "bullet": "The Stono Rebellion left more than twenty white colonists and roughly forty enslaved fighters dead, shattering planters’ illusion…"
+          },
+          {
+            "hint": "Negro Act",
+            "bullet": "South Carolina’s assembly immediately passed the sweeping Negro Act , becoming a harsh model across the southern colonies…"
+          },
+          {
+            "hint": "slave codes",
+            "bullet": "The law also put a heavy ten-year tax on importing Africans to slow the Black majority, yet never…"
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1740",
+            "bullet": "Date anchor: 1740 places The Negro Act in sequence."
+          },
+          {
+            "hint": "South Carol",
+            "bullet": "Link Negro Act to slave codes rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "MAIN OUTCOME",
+            "stem": "The Stono ____________ left more than ____________ white colonists and roughly forty enslaved"
+          },
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "South Carolina’s ____________ immediately passed the ____________ Negro Act , becoming a harsh"
+          },
+          {
+            "badge": "CAUSAL LINK",
+            "stem": "The law ____________ put a heavy ____________ tax on importing Africans to slow"
+          }
+        ],
+        "watch_out": "Keep the negro act anchored on Negro Act and slave codes in 1740.",
+        "prose_hash": "6524e07a58",
+        "question_hash": "d165e9ded1"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "The New York Conspiracy",
+            "bullet": "Enslaved Africans formed nearly one-fifth of New York City’s population, working on docks and inside homes."
+          },
+          {
+            "hint": "New York Conspiracy",
+            "bullet": "After a harsh winter of food shortages, ten sudden fires struck in March and April 1741."
+          },
+          {
+            "hint": "Mary Burt",
+            "bullet": "Promised freedom and £100, Burton accused Hughson, poor whites, and enslaved Africans —including Caesar and Prince—of plotting to…"
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1741",
+            "bullet": "Date anchor: 1741 places The New York Conspiracy in sequence."
+          },
+          {
+            "hint": "enslaved Africans",
+            "bullet": "Link New York Conspiracy to Mary Burton rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "Enslaved Africans ____________ nearly one-fifth of ____________ York City’s population, working on docks"
+          },
+          {
+            "badge": "CAUSAL LINK",
+            "stem": "After a ____________ winter of food ____________ ten sudden fires struck in March"
+          },
+          {
+            "badge": "KEY FACTOR",
+            "stem": "Promised freedom and £100, Burton accused Hughson, poor whites, and ____________ Africans —including Caesar"
+          }
+        ],
+        "watch_out": "Keep the new york conspiracy anchored on New York Conspiracy and Mary Burton in 1741.",
+        "prose_hash": "5157765774",
+        "question_hash": "0b1dc95c3a"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Trials, Executions",
+            "bullet": "When Burton hinted Catholic spies backed the fires, prosecutors arrested teacher John Ury as a suspected Spanish priest."
+          },
+          {
+            "hint": "John Ury",
+            "bullet": "Judge Daniel Horsmanden pushed the New York Conspiracy trials ahead swiftly."
+          },
+          {
+            "hint": "Horsmanden",
+            "bullet": "Stono and New York exposed one stark truth: colonial wealth depended on nervous surveillance and harsh terror."
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1741",
+            "bullet": "Date anchor: 1741 places Trials, Executions & Fragile Security in sequence."
+          },
+          {
+            "hint": "executions",
+            "bullet": "Link John Ury to Horsmanden rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL LINK",
+            "stem": "When Burton hinted Catholic spies backed the fires, prosecutors arrested teacher ____________ Ury as"
+          },
+          {
+            "badge": "KEY FACTOR",
+            "stem": "Judge Daniel ____________ pushed the New York Conspiracy trials ahead swiftly."
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Stono and ____________ York exposed one ____________ truth: colonial wealth depended on nervous"
+          }
+        ],
+        "watch_out": "Keep trials, executions & fragile security anchored on John Ury and Horsmanden in 1741.",
+        "prose_hash": "bbfaf9d424",
+        "question_hash": "04234185e0"
+      }
+    ],
+    "lesson_5": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Mercantilism",
+            "bullet": "Britain viewed its colonies through the economic theory of mercantilism : colonies existed to enrich the mother country."
+          },
+          {
+            "hint": "mercantilism",
+            "bullet": "Older Navigation Acts ordered prized exports like tobacco and sugar onto British ships bound for British ports."
+          },
+          {
+            "hint": "Navigation Acts",
+            "bullet": "That light touch let colonial merchants grow rich—and taught them to treat strict enforcement as an outrage."
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1713 41",
+            "bullet": "Date anchor: 1713–41 places Mercantilism & the Navigation Acts in sequence."
+          },
+          {
+            "hint": "salutary neglect",
+            "bullet": "Link mercantilism to Navigation Acts rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACTOR",
+            "stem": "Britain viewed its colonies through the economic theory of ____________ : colonies existed to"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Older ____________ Acts ordered prized exports like tobacco and sugar onto British ships bound"
+          },
+          {
+            "badge": "MAIN OUTCOME",
+            "stem": "That light ____________ let colonial merchants ____________ rich—and taught them to treat strict"
+          }
+        ],
+        "watch_out": "Keep mercantilism & the navigation acts anchored on mercantilism and Navigation Acts in 1713–41.",
+        "prose_hash": "d664ac20e5",
+        "question_hash": "f41b7b7742"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "The Molasses Act",
+            "bullet": "New England’s economy relied heavily on distilling cheap molasses into rum for fishing crews and Atlantic trade."
+          },
+          {
+            "hint": "Molasses Act",
+            "bullet": "When British West Indies sugar planters complained that French islands sold molasses cheaper, Parliament passed the Molasses Act…"
+          },
+          {
+            "hint": "smuggling",
+            "bullet": "Colonial juries almost never convicted neighbours for dodging taxes, turning the Molasses Act into a dead letter that…"
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1733",
+            "bullet": "Date anchor: 1733 places The Molasses Act & Smuggling in sequence."
+          },
+          {
+            "hint": "rum",
+            "bullet": "Link Molasses Act to smuggling rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TURNING POINT",
+            "stem": "New England’s economy relied heavily on distilling cheap ____________ into rum for fishing crews"
+          },
+          {
+            "badge": "MAIN OUTCOME",
+            "stem": "When British ____________ Indies sugar planters ____________ that French islands sold molasses cheaper,"
+          },
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "Colonial juries ____________ never convicted neighbours ____________ dodging taxes, turning the Molasses Act"
+          }
+        ],
+        "watch_out": "Keep the molasses act & smuggling anchored on Molasses Act and smuggling in 1733.",
+        "prose_hash": "b386fa122d",
+        "question_hash": "88c76088ec"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Attempts to Collect",
+            "bullet": "British officials repeatedly made attempts to collect customs revenue across colonial harbours, yet the system leaked badly."
+          },
+          {
+            "hint": "customs revenue",
+            "bullet": "Collectors earned modest pay far from London’s eyes, so bribing an officer for a fraction of the tax…"
+          },
+          {
+            "hint": "bribes",
+            "bullet": "That frustrating gap later pushed Britain toward harsher taxes in the 1760s."
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1713 41",
+            "bullet": "Date anchor: 1713–41 places Attempts to Collect Customs Revenue in sequence."
+          },
+          {
+            "hint": "juries",
+            "bullet": "Link customs revenue to bribes rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "MAIN OUTCOME",
+            "stem": "British officials repeatedly made attempts to collect ____________ revenue across colonial harbours, yet the"
+          },
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "Collectors earned ____________ pay far from ____________ eyes, so bribing an officer for"
+          },
+          {
+            "badge": "CAUSAL LINK",
+            "stem": "That frustrating ____________ later pushed Britain ____________ harsher taxes in the 1760s."
+          }
+        ],
+        "watch_out": "Keep attempts to collect customs revenue anchored on customs revenue and bribes in 1713–41.",
+        "prose_hash": "e5c4faa618",
+        "question_hash": "c63cc1da84"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Controlling the Fur",
+            "bullet": "Inland wealth centred on the fur trade in the north and deerskins in the south."
+          },
+          {
+            "hint": "fur trade",
+            "bullet": "Beaver pelts supplied London’s booming hat industry, while southern traders shipped hundreds of thousands of deerskins from Charleston."
+          },
+          {
+            "hint": "deerskins",
+            "bullet": "Meanwhile, rival French coureurs de bois lived among Great Lakes nations, offering better metal tools, marriages into local…"
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1713 41",
+            "bullet": "Date anchor: 1713–41 places Controlling the Fur & Deerskin Trade in sequence."
+          },
+          {
+            "hint": "French",
+            "bullet": "Link fur trade to deerskins rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "Inland wealth ____________ on the fur ____________ in the north and deerskins in"
+          },
+          {
+            "badge": "CAUSAL LINK",
+            "stem": "Beaver pelts ____________ London’s booming hat ____________ while southern traders shipped hundreds of"
+          },
+          {
+            "badge": "KEY FACTOR",
+            "stem": "Meanwhile, rival ____________ coureurs de bois lived among Great Lakes nations, offering better metal"
+          }
+        ],
+        "watch_out": "Keep controlling the fur & deerskin trade anchored on fur trade and deerskins in 1713–41.",
+        "prose_hash": "151685e1cc",
+        "question_hash": "44b3ee4169"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Indigenous Diplomacy",
+            "bullet": "Indigenous nations were never passive bystanders in Atlantic commerce."
+          },
+          {
+            "hint": "Haudenosaunee",
+            "bullet": "The powerful Haudenosaunee in New York and the Cherokee in the south played Britain against France."
+          },
+          {
+            "hint": "Cherokee",
+            "bullet": "Peace was running out—and society was about to be shaken from within."
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1741",
+            "bullet": "Date anchor: 1741 places Indigenous Diplomacy & Rising Friction in sequence."
+          },
+          {
+            "hint": "diplomacy",
+            "bullet": "Link Haudenosaunee to Cherokee rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL LINK",
+            "stem": "Indigenous nations ____________ never passive bystanders ____________ Atlantic commerce."
+          },
+          {
+            "badge": "KEY FACTOR",
+            "stem": "The powerful Haudenosaunee in New York and the ____________ in the south played Britain"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Peace was ____________ out—and society was ____________ to be shaken from within."
+          }
+        ],
+        "watch_out": "Keep indigenous diplomacy & rising friction anchored on Haudenosaunee and Cherokee in 1741.",
+        "prose_hash": "da9ec5f590",
+        "question_hash": "f6c23a7141"
+      }
+    ],
+    "lesson_6": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Colonial Churches Before",
+            "bullet": "In the early 1700s, most colonies supported an official church—Congregationalists in New England and Anglicans in the South."
+          },
+          {
+            "hint": "established churches",
+            "bullet": "Sermons were often read calmly from written notes for wealthy pew-holders sitting at the front."
+          },
+          {
+            "hint": "religious revivals",
+            "bullet": "Ordinary colonists hungered for warm, personal religious revivals speaking plainly to their everyday fears and hopes."
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1713 34",
+            "bullet": "Date anchor: 1713–34 places Colonial Churches Before the Revival in sequence."
+          },
+          {
+            "hint": "colonial change",
+            "bullet": "Link established churches to religious revivals rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACTOR",
+            "stem": "In the ____________ 1700s, most colonies ____________ an official church—Congregationalists in New England"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Sermons were ____________ read calmly from ____________ notes for wealthy pew-holders sitting at"
+          },
+          {
+            "badge": "MAIN OUTCOME",
+            "stem": "Ordinary colonists ____________ for warm, personal ____________ revivals speaking plainly to their everyday"
+          }
+        ],
+        "watch_out": "Keep colonial churches before the revival anchored on established churches and religious revivals in 1713–34.",
+        "prose_hash": "8998fd3684",
+        "question_hash": "9c6aa69783"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Jonathan Edwards",
+            "bullet": "In 1734, a Northampton minister named Jonathan Edwards sparked dramatic conversions in western Massachusetts."
+          },
+          {
+            "hint": "Jonathan Edwards",
+            "bullet": "Instead of soothing lectures, Edwards warned listeners that sin hung over humanity like a fragile thread over hellfire."
+          },
+          {
+            "hint": "Sinners in the Hands",
+            "bullet": "News of these emotional gatherings spread through letters and printed pamphlets, preparing the ground for a much larger…"
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1734 41",
+            "bullet": "Date anchor: 1734–41 places Jonathan Edwards & the First Sparks in sequence."
+          },
+          {
+            "hint": "colonial change",
+            "bullet": "Link Jonathan Edwards to Sinners in the Hands rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TURNING POINT",
+            "stem": "In 1734, a Northampton minister named ____________ Edwards sparked dramatic conversions in western Massachusetts."
+          },
+          {
+            "badge": "MAIN OUTCOME",
+            "stem": "Instead of ____________ lectures, Edwards warned ____________ that sin hung over humanity like"
+          },
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "News of ____________ emotional gatherings spread ____________ letters and printed pamphlets, preparing the"
+          }
+        ],
+        "watch_out": "Keep jonathan edwards & the first sparks anchored on Jonathan Edwards and Sinners in the Hands in 1734–41.",
+        "prose_hash": "e731974e16",
+        "question_hash": "35a585c902"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "George Whitefield",
+            "bullet": "The movement exploded into the Great Awakening when English evangelist George Whitefield arrived in 1739."
+          },
+          {
+            "hint": "Great Awakening",
+            "bullet": "A brilliant speaker with a booming voice, Whitefield ignored small parish walls and preached outdoors in open fields."
+          },
+          {
+            "hint": "George Whitefield",
+            "bullet": "For the first time, colonists across all thirteen colonies followed the same dramatic movement at the same time."
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1739 40s",
+            "bullet": "Date anchor: 1739–40s places George Whitefield & Travelling Preachers in sequence."
+          },
+          {
+            "hint": "revivalist preachers",
+            "bullet": "Link Great Awakening to George Whitefield rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "MAIN OUTCOME",
+            "stem": "The movement exploded into the ____________ Awakening when English evangelist George Whitefield arrived in"
+          },
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "A brilliant ____________ with a booming ____________ Whitefield ignored small parish walls and"
+          },
+          {
+            "badge": "CAUSAL LINK",
+            "stem": "For the ____________ time, colonists across ____________ thirteen colonies followed the same dramatic"
+          }
+        ],
+        "watch_out": "Keep george whitefield & travelling preachers anchored on Great Awakening and George Whitefield in 1739–40s.",
+        "prose_hash": "8ac2ca73df",
+        "question_hash": "0d3b115519"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Old Lights vs. New",
+            "bullet": "The Great Awakening split colonial churches sharply, and established ministers reacted furiously."
+          },
+          {
+            "hint": "Old Lights",
+            "bullet": "Traditional “ Old Lights ” accused revivalists of stirring hysteria, ruining church order, and letting untrained preachers steal…"
+          },
+          {
+            "hint": "New Lights",
+            "bullet": "To train fresh New Light ministers, revivalists founded new colleges—including Princeton, Brown, Rutgers, and Dartmouth—expanding higher education far…"
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1740s",
+            "bullet": "Date anchor: 1740s places Old Lights vs. New Lights in sequence."
+          },
+          {
+            "hint": "Princet",
+            "bullet": "Link Old Lights to New Lights rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "The Great ____________ split colonial churches ____________ and established ministers reacted furiously."
+          },
+          {
+            "badge": "CAUSAL LINK",
+            "stem": "Traditional Old ____________ accused revivalists of ____________ hysteria, ruining church order, and letting"
+          },
+          {
+            "badge": "KEY FACTOR",
+            "stem": "To train fresh New Light ministers, revivalists founded new colleges—including ____________, Brown, Rutgers, and"
+          }
+        ],
+        "watch_out": "Keep old lights vs. new lights anchored on Old Lights and New Lights in 1740s.",
+        "prose_hash": "3d368b2af6",
+        "question_hash": "4aa90d9ecc"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Challenging Authority",
+            "bullet": "The Great Awakening reshaped far more than Sunday worship."
+          },
+          {
+            "hint": "authority",
+            "bullet": "By urging ordinary people to judge their own ministers and reject distant church leaders, revivals weakened blind obedience…"
+          },
+          {
+            "hint": "shared cultural experience",
+            "bullet": "Questioning religious authority in the 1740s made questioning political authority far easier twenty years later."
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1740s 60s",
+            "bullet": "Date anchor: 1740s–60s places Challenging Authority Across Colonies in sequence."
+          },
+          {
+            "hint": "colonial change",
+            "bullet": "Link authority to shared cultural experience rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL LINK",
+            "stem": "The Great ____________ reshaped far more ____________ Sunday worship."
+          },
+          {
+            "badge": "KEY FACTOR",
+            "stem": "By urging ____________ people to judge ____________ own ministers and reject distant church"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Questioning religious ____________ in the 1740s ____________ questioning political authority far easier twenty"
+          }
+        ],
+        "watch_out": "Keep challenging authority across colonies anchored on authority and shared cultural experience in 1740s–60s.",
+        "prose_hash": "30e1d7b7a1",
+        "question_hash": "2ec85a5c4f"
+      }
+    ],
+    "lesson_7": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "The Enlightenment Reaches",
+            "bullet": "Alongside religious revivals, a cooler intellectual movement crossed the Atlantic from Europe: the Enlightenment ."
+          },
+          {
+            "hint": "Enlightenment",
+            "bullet": "Thinkers such as John Locke and Isaac Newton argued that the universe obeyed natural laws discovered through observation…"
+          },
+          {
+            "hint": "John Locke",
+            "bullet": "Those ideas quietly trained a new generation of colonial lawyers, printers, and planters."
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1740s",
+            "bullet": "Date anchor: 1740s places The Enlightenment Reaches America in sequence."
+          },
+          {
+            "hint": "natural rights",
+            "bullet": "Link Enlightenment to John Locke rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACTOR",
+            "stem": "Alongside religious revivals, a cooler intellectual movement crossed the Atlantic from Europe: the ____________"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Thinkers such as ____________ Locke and Isaac Newton argued that the universe obeyed natural"
+          },
+          {
+            "badge": "MAIN OUTCOME",
+            "stem": "Those ideas ____________ trained a new ____________ of colonial lawyers, printers, and planters."
+          }
+        ],
+        "watch_out": "Keep the enlightenment reaches america anchored on Enlightenment and John Locke in 1740s.",
+        "prose_hash": "d368568ec0",
+        "question_hash": "0e1aaeeb59"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Education, Newspapers",
+            "bullet": "Enlightenment thinkers placed huge emphasis on education and practical learning."
+          },
+          {
+            "hint": "educati",
+            "bullet": "Literacy rates in British America—especially New England—stood among the highest in the world."
+          },
+          {
+            "hint": "newspapers",
+            "bullet": "Meanwhile, public libraries —starting with subscription lending libraries—let ordinary tradesmen borrow expensive history and science books for pennies…"
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1731 63",
+            "bullet": "Date anchor: 1731–63 places Education, Newspapers & Public Libraries in sequence."
+          },
+          {
+            "hint": "public libraries",
+            "bullet": "Link education to newspapers rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TURNING POINT",
+            "stem": "Enlightenment thinkers placed huge emphasis on ____________ and practical learning."
+          },
+          {
+            "badge": "MAIN OUTCOME",
+            "stem": "Literacy rates ____________ British America—especially New ____________ among the highest in the world."
+          },
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "Meanwhile, ____________ libraries —starting with subscription lending libraries—let ordinary tradesmen borrow expensive history and"
+          }
+        ],
+        "watch_out": "Keep education, newspapers & public libraries anchored on education and newspapers in 1731–63.",
+        "prose_hash": "3e444fe9de",
+        "question_hash": "a94964364d"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Benjamin Franklin: Writer",
+            "bullet": "No individual captured the American Enlightenment better than Benjamin Franklin ."
+          },
+          {
+            "hint": "Benjamin Frankl",
+            "bullet": "Arriving in Philadelphia as a teenage runaway printer in 1723, he built a thriving printing empire."
+          },
+          {
+            "hint": "writer",
+            "bullet": "Writing under catchy nicknames, Franklin mocked lazy aristocrats and taught ordinary readers to value self-improvement, curiosity, and plain…"
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1723 48",
+            "bullet": "Date anchor: 1723–48 places Benjamin Franklin: Writer & Printer in sequence."
+          },
+          {
+            "hint": "Poor Richard",
+            "bullet": "Link Benjamin Franklin to writer rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "MAIN OUTCOME",
+            "stem": "No individual captured the American Enlightenment better than ____________ Franklin ."
+          },
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "Arriving in ____________ as a teenage ____________ printer in 1723, he built a"
+          },
+          {
+            "badge": "CAUSAL LINK",
+            "stem": "Writing under ____________ nicknames, Franklin mocked ____________ aristocrats and taught ordinary readers to"
+          }
+        ],
+        "watch_out": "Keep benjamin franklin: writer & printer anchored on Benjamin Franklin and writer in 1723–48.",
+        "prose_hash": "53c45a78e2",
+        "question_hash": "bdd84fae5f"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Frankl",
+            "bullet": "Franklin believed knowledge meant nothing unless it helped neighbours."
+          },
+          {
+            "hint": "philanthropist",
+            "bullet": "As a tireless philanthropist , he organised Philadelphia’s first volunteer fire company and paved muddy streets."
+          },
+          {
+            "hint": "Library Company",
+            "bullet": "Every project proved colonists could solve real civic problems together without waiting for London."
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1731 51",
+            "bullet": "Date anchor: 1731–51 places Franklin the Philanthropist in sequence."
+          },
+          {
+            "hint": "Pennsylvania Hospital",
+            "bullet": "Link philanthropist to Library Company rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "Franklin believed ____________ meant nothing unless ____________ helped neighbours."
+          },
+          {
+            "badge": "CAUSAL LINK",
+            "stem": "As a ____________ philanthropist , he ____________ Philadelphia’s first volunteer fire company and"
+          },
+          {
+            "badge": "KEY FACTOR",
+            "stem": "Every project ____________ colonists could solve ____________ civic problems together without waiting for"
+          }
+        ],
+        "watch_out": "Keep franklin the philanthropist anchored on philanthropist and Library Company in 1731–51.",
+        "prose_hash": "3a9b48f850",
+        "question_hash": "15988d841c"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Franklin the Intellectual",
+            "bullet": "As an intellectual and scientist, Franklin won worldwide fame."
+          },
+          {
+            "hint": "intellectual",
+            "bullet": "His 1752 kite experiment proved lightning was electricity, leading him to invent the protective lightning rod—plus bifocal spectacles…"
+          },
+          {
+            "hint": "lightning rod",
+            "bullet": "Assemblies rejected the plan as too bold—yet the divided snake symbol waited ready for reuse eleven years later."
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1752 54",
+            "bullet": "Date anchor: 1752–54 places Franklin the Intellectual & Statesman in sequence."
+          },
+          {
+            "hint": "Join, or Die",
+            "bullet": "Link intellectual to lightning rod rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL LINK",
+            "stem": "As an ____________ and scientist, Franklin won worldwide fame."
+          },
+          {
+            "badge": "KEY FACTOR",
+            "stem": "His 1752 kite experiment proved ____________ was electricity, leading him to invent the protective"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Assemblies rejected ____________ plan as too ____________ the divided snake symbol waited ready"
+          }
+        ],
+        "watch_out": "Keep franklin the intellectual & statesman anchored on intellectual and lightning rod in 1752–54.",
+        "prose_hash": "d5302506f1",
+        "question_hash": "53dfb61d00"
+      }
+    ],
+    "lesson_8": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "King George’s War",
+            "bullet": "From 1744 to 1748, Britain and France clashed across North America during King George’s War , part of…"
+          },
+          {
+            "hint": "King George’s War",
+            "bullet": "Frontier towns in New England suffered fierce raids by French troops and Wabanaki allies."
+          },
+          {
+            "hint": "Louisbourg",
+            "bullet": "New Englanders felt deeply betrayed, realising London valued global empire deals over colonial sacrifices."
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1744 48",
+            "bullet": "Date anchor: 1744–48 places King George’s War & Louisbourg in sequence."
+          },
+          {
+            "hint": "colonial change",
+            "bullet": "Link King George’s War to Louisbourg rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACTOR",
+            "stem": "From 1744 to 1748, Britain and France clashed across North America during ____________ George’s"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Frontier towns ____________ New England suffered ____________ raids by French troops and Wabanaki"
+          },
+          {
+            "badge": "MAIN OUTCOME",
+            "stem": "New Englanders felt deeply betrayed, realising London valued global empire deals over ____________ sacrifices."
+          }
+        ],
+        "watch_out": "Keep king george’s war & louisbourg anchored on King George’s War and Louisbourg in 1744–48.",
+        "prose_hash": "53c4fd42c1",
+        "question_hash": "ce39478b1b"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Relations With France",
+            "bullet": "After 1748, peace barely lasted."
+          },
+          {
+            "hint": "Ohio River Valley",
+            "bullet": "Colonial land companies eyed the fertile Ohio River Valley west of the Appalachians, eager to sell plots to…"
+          },
+          {
+            "hint": "Indigenous peoples",
+            "bullet": "Most Ohio Valley nations initially allied with France, fearing British farmers would steal their land permanently once British…"
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1748 54",
+            "bullet": "Date anchor: 1748–54 places Relations With France & Indigenous Peoples in sequence."
+          },
+          {
+            "hint": "France",
+            "bullet": "Link Ohio River Valley to Indigenous peoples rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TURNING POINT",
+            "stem": "Ohio mattered because ____________ changed ____________."
+          },
+          {
+            "badge": "MAIN OUTCOME",
+            "stem": "Colonial land ____________ eyed the fertile ____________ River Valley west of the Appalachians,"
+          },
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "Most Ohio Valley nations initially allied with ____________, fearing British farmers would steal their"
+          }
+        ],
+        "watch_out": "Keep relations with france & indigenous peoples anchored on Ohio River Valley and Indigenous peoples in 1748–54.",
+        "prose_hash": "06f60db9a6",
+        "question_hash": "a3de4478aa"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Washington & Fort",
+            "bullet": "In 1754, Virginia’s governor sent twenty-two-year-old militia officer George Washington west to warn France away from the Ohio…"
+          },
+          {
+            "hint": "George Washingt",
+            "bullet": "Washington’s patrol ambushed a French diplomatic scouting party, killing its commander, before hastily throwing up a flimsy log…"
+          },
+          {
+            "hint": "Fort Necessity",
+            "bullet": "Ironically, Britain’s first spark of the French and Indian War began inside an American forest—and quickly widened into…"
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1754",
+            "bullet": "Date anchor: 1754 places Washington & Fort Necessity in sequence."
+          },
+          {
+            "hint": "French and Indian War",
+            "bullet": "Link George Washington to Fort Necessity rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "MAIN OUTCOME",
+            "stem": "In 1754, Virginia’s governor sent twenty-two-year-old militia officer ____________ Washington west to warn France"
+          },
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "Washington’s patrol ____________ a French diplomatic ____________ party, killing its commander, before hastily"
+          },
+          {
+            "badge": "CAUSAL LINK",
+            "stem": "Ironically, Britain’s first spark of the ____________ and Indian War began inside an American"
+          }
+        ],
+        "watch_out": "Keep washington & fort necessity anchored on George Washington and Fort Necessity in 1754.",
+        "prose_hash": "eefe1ccc9e",
+        "question_hash": "f68de24c5b"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Braddock’s Disaster",
+            "bullet": "Alarmed by Washington’s defeat, London dispatched General Edward Braddock and regular British redcoats to seize Fort Duquesne in…"
+          },
+          {
+            "hint": "Braddock",
+            "bullet": "Arrogantly dismissing colonial advice and insulting potential Indigenous allies, Braddock insisted on cutting a wide road and marching…"
+          },
+          {
+            "hint": "Fort Duquesne",
+            "bullet": "Over 900 British soldiers were killed or wounded—including Braddock himself—while young George Washington survived with four bullet holes…"
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1755",
+            "bullet": "Date anchor: 1755 places Braddock’s Disaster in sequence."
+          },
+          {
+            "hint": "ambush",
+            "bullet": "Link Braddock to Fort Duquesne rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "Alarmed by Washington’s defeat, London dispatched General Edward ____________ and regular British redcoats to"
+          },
+          {
+            "badge": "CAUSAL LINK",
+            "stem": "Arrogantly dismissing ____________ advice and insulting ____________ Indigenous allies, Braddock insisted on cutting"
+          },
+          {
+            "badge": "KEY FACTOR",
+            "stem": "Over 900 ____________ soldiers were killed ____________ wounded—including Braddock himself—while young George Washington"
+          }
+        ],
+        "watch_out": "Keep braddock’s disaster anchored on Braddock and Fort Duquesne in 1755.",
+        "prose_hash": "6a96404966",
+        "question_hash": "c3f42a6cf0"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Early Defeats & Fort",
+            "bullet": "Between 1755 and 1757, the French and Indian War went disastrously for Britain."
+          },
+          {
+            "hint": "Fort William Henry",
+            "bullet": "Colonial assemblies argued bitterly over paying for troops, leaving frontier towns terrified of sudden raids."
+          },
+          {
+            "hint": "Key Event 1757",
+            "bullet": "By late 1757, Britain looked dangerously close to losing North America unless bold new leadership arrived from London."
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1755 57",
+            "bullet": "Date anchor: 1755–57 places Early Defeats & Fort William Henry in sequence."
+          },
+          {
+            "hint": "assemblies",
+            "bullet": "Link Fort William Henry to 1757 rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL LINK",
+            "stem": "Between 1755 ____________ 1757, the French ____________ Indian War went disastrously for Britain."
+          },
+          {
+            "badge": "KEY FACTOR",
+            "stem": "Colonial assemblies ____________ bitterly over paying ____________ troops, leaving frontier towns terrified of"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "By late ____________ Britain looked dangerously ____________ to losing North America unless bold"
+          }
+        ],
+        "watch_out": "Keep early defeats & fort william henry anchored on Fort William Henry and 1757 in 1755–57.",
+        "prose_hash": "12544a7df1",
+        "question_hash": "95f8e9f87c"
+      }
+    ],
+    "lesson_9": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "William Pitt Transforms",
+            "bullet": "In late 1757 and through 1758, decisive minister William Pitt seized control of Britain’s war strategy."
+          },
+          {
+            "hint": "William Pitt",
+            "bullet": "While rivals fought mostly in Europe, Pitt gambled Britain’s future on winning North America."
+          },
+          {
+            "hint": "Royal Navy",
+            "bullet": "Cut off from fresh soldiers, gunpowder, and food, New France began starving while British and colonial armies surged…"
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1757 58",
+            "bullet": "Date anchor: 1757–58 places William Pitt Transforms Strategy in sequence."
+          },
+          {
+            "hint": "blockade",
+            "bullet": "Link William Pitt to Royal Navy rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACTOR",
+            "stem": "In late 1757 and through 1758, decisive minister ____________ Pitt seized control of Britain’s"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "While rivals ____________ mostly in Europe, ____________ gambled Britain’s future on winning North"
+          },
+          {
+            "badge": "MAIN OUTCOME",
+            "stem": "Cut off ____________ fresh soldiers, gunpowder, ____________ food, New France began starving while"
+          }
+        ],
+        "watch_out": "Keep william pitt transforms strategy anchored on William Pitt and Royal Navy in 1757–58.",
+        "prose_hash": "b1655b350a",
+        "question_hash": "8afead553d"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Treaty of East",
+            "bullet": "Crucially, Pitt repaired broken frontier diplomacy."
+          },
+          {
+            "hint": "Treaty of East",
+            "bullet": "In October 1758, British officials signed the Treaty of Easton with thirteen Indigenous nations, including the Haudenosaunee, Delaware…"
+          },
+          {
+            "hint": "Fort Pitt",
+            "bullet": "Backed by fresh troops, ships, and colonial supplies, Britain flipped wartime momentum completely within twelve months."
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1758",
+            "bullet": "Date anchor: 1758 places Treaty of Easton & Turning Tide in sequence."
+          },
+          {
+            "hint": "Louisbourg",
+            "bullet": "Link Treaty of Easton to Fort Pitt rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TURNING POINT",
+            "stem": "Crucially, Pitt ____________ broken frontier diplomacy."
+          },
+          {
+            "badge": "MAIN OUTCOME",
+            "stem": "In October ____________ British officials signed ____________ Treaty of Easton with thirteen Indigenous"
+          },
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "Backed by ____________ troops, ships, and ____________ supplies, Britain flipped wartime momentum completely"
+          }
+        ],
+        "watch_out": "Keep treaty of easton & turning tide anchored on Treaty of Easton and Fort Pitt in 1758.",
+        "prose_hash": "402da3d2a9",
+        "question_hash": "30397968fc"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Wolfe & the Capture",
+            "bullet": "France’s final stronghold was high-walled Quebec , perched above sheer cliffs along the St."
+          },
+          {
+            "hint": "James Wolfe",
+            "bullet": "Lawrence River."
+          },
+          {
+            "hint": "Quebec",
+            "bullet": "Both Wolfe and Montcalm died—and Quebec surrendered five days later."
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: Sep 1759",
+            "bullet": "Date anchor: Sep 1759 places Wolfe & the Capture of Quebec in sequence."
+          },
+          {
+            "hint": "Plains of Abraham",
+            "bullet": "Link James Wolfe to Quebec rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "MAIN OUTCOME",
+            "stem": "France’s final ____________ was high-walled Quebec ____________ perched above sheer cliffs along the"
+          },
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "Quebec mattered because ____________ changed ____________."
+          },
+          {
+            "badge": "CAUSAL LINK",
+            "stem": "Both Wolfe ____________ Montcalm died—and Quebec ____________ five days later."
+          }
+        ],
+        "watch_out": "Keep wolfe & the capture of quebec anchored on James Wolfe and Quebec in Sep 1759.",
+        "prose_hash": "a162130d7a",
+        "question_hash": "cb3ef66cfc"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Montreal & the Treaty",
+            "bullet": "With Quebec gone and the Royal Navy sealing off French reinforcements, Britain converged three armies on Montreal…"
+          },
+          {
+            "hint": "Montreal",
+            "bullet": "Fighting dragged on elsewhere across the Caribbean, India, and Europe until the Treaty of Paris finally ended the…"
+          },
+          {
+            "hint": "Treaty of Paris",
+            "bullet": "Overnight, the thirteen colonies doubled their safe western horizon—yet France’s departure removed the very enemy that had kept…"
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1760 63",
+            "bullet": "Date anchor: 1760–63 places Montreal & the Treaty of Paris in sequence."
+          },
+          {
+            "hint": "Key Event 1763",
+            "bullet": "Link Montreal to Treaty of Paris rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "With Quebec ____________ and the Royal ____________ sealing off French reinforcements, Britain converged"
+          },
+          {
+            "badge": "CAUSAL LINK",
+            "stem": "Fighting dragged on elsewhere across the Caribbean, India, and Europe until the ____________ of"
+          },
+          {
+            "badge": "KEY FACTOR",
+            "stem": "Overnight, the ____________ colonies doubled their ____________ western horizon—yet France’s departure removed the"
+          }
+        ],
+        "watch_out": "Keep montreal & the treaty of paris anchored on Montreal and Treaty of Paris in 1760–63.",
+        "prose_hash": "b0fe569d89",
+        "question_hash": "3644400c46"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "A Victory Pregnant",
+            "bullet": "Across British America in 1763, bells rang and bonfires burned to celebrate King George III’s triumph."
+          },
+          {
+            "hint": "war debt",
+            "bullet": "Yet inside victory hid three dangerous problems."
+          },
+          {
+            "hint": "monopoly",
+            "bullet": "Peace in 1763 did not settle North America; it ignited the fuse for rebellion."
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1763",
+            "bullet": "Date anchor: 1763 places A Victory Pregnant With Crisis in sequence."
+          },
+          {
+            "hint": "Indigenous",
+            "bullet": "Link war debt to monopoly rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL LINK",
+            "stem": "Across British ____________ in 1763, bells ____________ and bonfires burned to celebrate King"
+          },
+          {
+            "badge": "KEY FACTOR",
+            "stem": "Yet inside ____________ hid three dangerous problems."
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Peace in ____________ did not settle ____________ America; it ignited the fuse for"
+          }
+        ],
+        "watch_out": "Keep a victory pregnant with crisis anchored on war debt and monopoly in 1763.",
+        "prose_hash": "f0c3acdcb1",
+        "question_hash": "3bd598464f"
+      }
+    ],
+    "lesson_10": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "General Amherst & Neolin’s",
+            "bullet": "The ink on the 1763 Treaty of Paris was barely dry when British policy ignited a massive frontier…"
+          },
+          {
+            "hint": "Amherst",
+            "bullet": "To save money, commander-in-chief General Jeffery Amherst ended traditional gifts of cloth, rum, and gunpowder to Great Lakes…"
+          },
+          {
+            "hint": "Neol",
+            "bullet": "His call gave military anger a unifying spiritual purpose."
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1763",
+            "bullet": "Date anchor: 1763 places General Amherst & Neolin’s Prophecy in sequence."
+          },
+          {
+            "hint": "diplomatic gifts",
+            "bullet": "Link Amherst to Neolin rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACTOR",
+            "stem": "The ink ____________ the 1763 Treaty ____________ Paris was barely dry when British"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "To save ____________ commander-in-chief General Jeffery ____________ ended traditional gifts of cloth, rum,"
+          },
+          {
+            "badge": "MAIN OUTCOME",
+            "stem": "His call ____________ military anger a ____________ spiritual purpose."
+          }
+        ],
+        "watch_out": "Keep general amherst & neolin’s prophecy anchored on Amherst and Neolin in 1763.",
+        "prose_hash": "5da311bc61",
+        "question_hash": "9f91dcdba4"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Pontiac’s Rebelli",
+            "bullet": "Inspired by Neolin, Odawa war leader Pontiac built a rare alliance uniting Odawa, Potawatomi, Ojibwe, Seneca, Delaware, and…"
+          },
+          {
+            "hint": "Pontiac’s Rebelli",
+            "bullet": "In May 1763, Pontiac’s Rebellion struck swiftly across the frontier."
+          },
+          {
+            "hint": "Fort Detroit",
+            "bullet": "Britain eventually restored diplomatic gifts and replaced Amherst—proving redcoats could not police the vast interior cheaply by force…"
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1763 64",
+            "bullet": "Date anchor: 1763–64 places Pontiac’s Rebellion in sequence."
+          },
+          {
+            "hint": "Fort Pitt",
+            "bullet": "Link Pontiac’s Rebellion to Fort Detroit rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TURNING POINT",
+            "stem": "Inspired by ____________ Odawa war leader ____________ built a rare alliance uniting Odawa,"
+          },
+          {
+            "badge": "MAIN OUTCOME",
+            "stem": "In May ____________ Pontiac’s Rebellion struck ____________ across the frontier."
+          },
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "Britain eventually ____________ diplomatic gifts and ____________ Amherst—proving redcoats could not police the"
+          }
+        ],
+        "watch_out": "Keep pontiac’s rebellion anchored on Pontiac’s Rebellion and Fort Detroit in 1763–64.",
+        "prose_hash": "76d3e961e4",
+        "question_hash": "5934f5a8bb"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "The Proclamation Act",
+            "bullet": "Terrified of paying for endless frontier wars, King George III issued the Proclamation Act in October."
+          },
+          {
+            "hint": "Proclamation Act",
+            "bullet": "It drew a bold boundary along the Appalachian Mountains, forbidding colonial settlers from farming west of the ridge…"
+          },
+          {
+            "hint": "Appalachi",
+            "bullet": "They had fought France for seven years expecting open Ohio Valley farms, only to find London slamming the…"
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: Oct 1763",
+            "bullet": "Date anchor: Oct 1763 places The Proclamation Act in sequence."
+          },
+          {
+            "hint": "colonists",
+            "bullet": "Link Proclamation Act to Appalachian rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "MAIN OUTCOME",
+            "stem": "Terrified of paying for endless frontier wars, King George III issued the ____________ Act"
+          },
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "It drew a bold boundary along the ____________ Mountains, forbidding colonial settlers from farming"
+          },
+          {
+            "badge": "CAUSAL LINK",
+            "stem": "They had ____________ France for seven ____________ expecting open Ohio Valley farms, only"
+          }
+        ],
+        "watch_out": "Keep the proclamation act anchored on Proclamation Act and Appalachian in Oct 1763.",
+        "prose_hash": "ad6d807588",
+        "question_hash": "047cd7beb3"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "The Paxton Boys",
+            "bullet": "In Pennsylvania, fear turned into savage vigilante crime."
+          },
+          {
+            "hint": "Paxton Boys",
+            "bullet": "Angry Scots-Irish frontiersmen—calling themselves the Paxton Boys —blamed Philadelphia’s pacifist Quaker Assembly for failing to send forts or…"
+          },
+          {
+            "hint": "Conestog",
+            "bullet": "Not one member of the Paxton Boys was ever convicted in colonial courts."
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: Dec 1763",
+            "bullet": "Date anchor: Dec 1763 places The Paxton Boys & Conestoga Killings in sequence."
+          },
+          {
+            "hint": "Lancaster",
+            "bullet": "Link Paxton Boys to Conestoga rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "In Pennsylvania, ____________ turned into savage vigilante crime."
+          },
+          {
+            "badge": "CAUSAL LINK",
+            "stem": "Angry Scots-Irish ____________ themselves the Paxton ____________ —blamed Philadelphia’s pacifist Quaker Assembly for"
+          },
+          {
+            "badge": "KEY FACTOR",
+            "stem": "Not one ____________ of the Paxton ____________ was ever convicted in colonial courts."
+          }
+        ],
+        "watch_out": "Keep the paxton boys & conestoga killings anchored on Paxton Boys and Conestoga in Dec 1763.",
+        "prose_hash": "65bd75bcef",
+        "question_hash": "3d605c5b4a"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "March on Philadelphi",
+            "bullet": "Emboldened by silence, roughly 250 armed Paxton Boys began a dramatic march on Philadelphia in February 1764, threatening…"
+          },
+          {
+            "hint": "march on Philadelphi",
+            "bullet": "Terrified Quaker leaders armed citizens hastily while Benjamin Franklin rode out to Germantown to meet the rioters face…"
+          },
+          {
+            "hint": "Frankl",
+            "bullet": "It also proved Pennsylvania’s government could barely enforce the law across angry western counties."
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: Feb 1764",
+            "bullet": "Date anchor: Feb 1764 places March on Philadelphia & Crisis in sequence."
+          },
+          {
+            "hint": "Quaker",
+            "bullet": "Link march on Philadelphia to Franklin rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL LINK",
+            "stem": "Emboldened by silence, roughly 250 armed Paxton Boys began a dramatic ____________ on Philadelphia"
+          },
+          {
+            "badge": "KEY FACTOR",
+            "stem": "Terrified Quaker leaders armed citizens hastily while Benjamin ____________ rode out to Germantown to"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "It also ____________ Pennsylvania’s government could ____________ enforce the law across angry western"
+          }
+        ],
+        "watch_out": "Keep march on philadelphia & crisis anchored on march on Philadelphia and Franklin in Feb 1764.",
+        "prose_hash": "a1f99addeb",
+        "question_hash": "0273b6bb72"
+      }
+    ],
+    "lesson_11": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "The Impact of War",
+            "bullet": "The French and Indian War radically reshaped impact of the war on American colonists’ relations with Britain."
+          },
+          {
+            "hint": "relations with Brit",
+            "bullet": "During the fighting, British officers had looked down on colonial militia as sloppy amateurs, while colonists resented arrogant…"
+          },
+          {
+            "hint": "British war debt",
+            "bullet": "New Prime Minister George Grenville saw booming colonial ports escaping cheaply and ended salutary neglect permanently—insisting America pay…"
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1763",
+            "bullet": "Date anchor: 1763 places The Impact of War on British Relations in sequence."
+          },
+          {
+            "hint": "Grenville",
+            "bullet": "Link relations with Britain to British war debt rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACTOR",
+            "stem": "The French ____________ Indian War radically ____________ impact of the war on American"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "During the fighting, ____________ officers had looked down on colonial militia as sloppy amateurs,"
+          },
+          {
+            "badge": "MAIN OUTCOME",
+            "stem": "New Prime Minister George ____________ saw booming colonial ports escaping cheaply and ended salutary"
+          }
+        ],
+        "watch_out": "Keep the impact of war on british relations anchored on relations with Britain and British war debt in…",
+        "prose_hash": "b34e00be62",
+        "question_hash": "7e5c62b5a0"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "The Standing Army",
+            "bullet": "After Pontiac’s Rebellion shook the frontier in 1763, London stationed a permanent peacetime standing army of roughly ten…"
+          },
+          {
+            "hint": "standing army",
+            "bullet": "Officials insisted the troops guarded the Proclamation Line and prevented future French or Spanish attacks."
+          },
+          {
+            "hint": "ten thous",
+            "bullet": "In British tradition, peacetime standing armies threatened free citizens’ liberties—deepening mistrust even before a single new tax arrived."
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1763 64",
+            "bullet": "Date anchor: 1763–64 places The Standing Army & Mutual Suspicion in sequence."
+          },
+          {
+            "hint": "liberties",
+            "bullet": "Link standing army to ten thousand rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TURNING POINT",
+            "stem": "After Pontiac’s Rebellion shook the frontier in 1763, London stationed a permanent peacetime ____________"
+          },
+          {
+            "badge": "MAIN OUTCOME",
+            "stem": "Officials insisted ____________ troops guarded the ____________ Line and prevented future French or"
+          },
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "In British tradition, peacetime standing armies threatened free citizens’ ____________—deepening mistrust even before a"
+          }
+        ],
+        "watch_out": "Keep the standing army & mutual suspicion anchored on standing army and ten thousand in 1763–64.",
+        "prose_hash": "ff812dff04",
+        "question_hash": "93ce3c7f1c"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "George Grenville’s Sugar",
+            "bullet": "In April 1764, Parliament passed the Sugar Act ."
+          },
+          {
+            "hint": "Sugar Act",
+            "bullet": "Cleverly, Grenville actually cut the old 1733 Molasses Act duty in half—from sixpence per gallon down to threepence—hoping…"
+          },
+          {
+            "hint": "revenue",
+            "bullet": "Paired with the 1764 Currency Act, which drained scarce paper money, it struck colonial trade during a sharp…"
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: Apr 1764",
+            "bullet": "Date anchor: Apr 1764 places George Grenville’s Sugar Act in sequence."
+          },
+          {
+            "hint": "Currency Act",
+            "bullet": "Link Sugar Act to revenue rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "MAIN OUTCOME",
+            "stem": "In April 1764, Parliament passed the ____________ Act ."
+          },
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "Cleverly, Grenville ____________ cut the old ____________ Molasses Act duty in half—from sixpence"
+          },
+          {
+            "badge": "CAUSAL LINK",
+            "stem": "Paired with the 1764 ____________ Act, which drained scarce paper money, it struck colonial"
+          }
+        ],
+        "watch_out": "Keep george grenville’s sugar act anchored on Sugar Act and revenue in Apr 1764.",
+        "prose_hash": "47c8c17d6d",
+        "question_hash": "78bc72dbf6"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Vice-Admiralty Courts",
+            "bullet": "Grenville meant every word of enforcement."
+          },
+          {
+            "hint": "vice-admiralty court",
+            "bullet": "Royal Navy ships patrolled colonial coves hunting smugglers, while accused captains were dragged to a brand-new vice-admiralty court…"
+          },
+          {
+            "hint": "Boston merchants",
+            "bullet": "James Otis and Samuel Adams warned town meetings that taxing colonists without elected MPs violated sacred rights: if…"
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1764",
+            "bullet": "Date anchor: 1764 places Vice-Admiralty Courts & Boston Merchants in sequence."
+          },
+          {
+            "hint": "Halifax",
+            "bullet": "Link vice-admiralty court to Boston merchants rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "Grenville meant ____________ word of enforcement."
+          },
+          {
+            "badge": "CAUSAL LINK",
+            "stem": "Royal Navy ____________ patrolled colonial coves ____________ smugglers, while accused captains were dragged"
+          },
+          {
+            "badge": "KEY FACTOR",
+            "stem": "James Otis ____________ Samuel Adams warned ____________ meetings that taxing colonists without elected"
+          }
+        ],
+        "watch_out": "Keep vice-admiralty courts & boston merchants anchored on vice-admiralty court and Boston merchants in 1764.",
+        "prose_hash": "1121e52b46",
+        "question_hash": "2c979ab41b"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Opposition Grows: Rights",
+            "bullet": "Opposition to the Sugar Act began quietly yet set the blueprint for revolution."
+          },
+          {
+            "hint": "opposition to the Sugar",
+            "bullet": "Boston merchants signed agreements stopping luxury imports of British lace and gloves, while nine colonial assemblies sent formal…"
+          },
+          {
+            "hint": "James Otis",
+            "bullet": "Key Topic 2 closed with British America no longer merely prosperous and divided—it stood on the edge of…"
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1764",
+            "bullet": "Date anchor: 1764 places Opposition Grows: Rights vs. Authority in sequence."
+          },
+          {
+            "hint": "boycotts",
+            "bullet": "Link opposition to the Sugar Act to James Otis rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL LINK",
+            "stem": "____________ to the Sugar Act began quietly yet set the blueprint for revolution."
+          },
+          {
+            "badge": "KEY FACTOR",
+            "stem": "Boston merchants ____________ agreements stopping luxury ____________ of British lace and gloves, while"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Key Topic ____________ closed with British ____________ no longer merely prosperous and divided—it"
+          }
+        ],
+        "watch_out": "Keep opposition grows: rights vs. authority anchored on opposition to the Sugar Act and James Otis in 1764.",
+        "prose_hash": "5d1af31175",
+        "question_hash": "2467b37375"
+      }
+    ],
+    "lesson_12": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "The Stamp Act Crisis",
+            "bullet": "In March 1765, Prime Minister George Grenville pushed through the Stamp Act , Britain’s first direct internal tax…"
+          },
+          {
+            "hint": "Stamp Act",
+            "bullet": "Every newspaper, almanac, legal deed, marriage licence, and pack of playing cards needed an embossed royal stamp paid…"
+          },
+          {
+            "hint": "internal tax",
+            "bullet": "Delegates declared that only elected colonial assemblies, never London MPs, could levy direct taxes inside America."
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1765",
+            "bullet": "Date anchor: 1765 places The Stamp Act Crisis in sequence."
+          },
+          {
+            "hint": "Stamp Act Congress",
+            "bullet": "Link Stamp Act to internal tax rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACTOR",
+            "stem": "In March 1765, Prime Minister George Grenville pushed through the ____________ Act , Britain’s"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Every newspaper, ____________ legal deed, marriage ____________ and pack of playing cards needed"
+          },
+          {
+            "badge": "MAIN OUTCOME",
+            "stem": "Delegates declared ____________ only elected colonial ____________ never London MPs, could levy direct"
+          }
+        ],
+        "watch_out": "Keep the stamp act crisis anchored on Stamp Act and internal tax in 1765.",
+        "prose_hash": "e943415290",
+        "question_hash": "e7380b0218"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Sons of Liberty",
+            "bullet": "Street activists calling themselves the Sons of Liberty —led in Boston by Samuel Adams—turned legal protests into fierce…"
+          },
+          {
+            "hint": "Sons of Liberty",
+            "bullet": "Crowds hanged dummy tax collectors from Liberty Trees, marched past officials’ homes, and intimidated stamp distributors into resigning…"
+          },
+          {
+            "hint": "repeal",
+            "bullet": "Colonists celebrated, missing London’s warning."
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1765 66",
+            "bullet": "Date anchor: 1765–66 places Sons of Liberty & Repeal in sequence."
+          },
+          {
+            "hint": "Declaratory Act",
+            "bullet": "Link Sons of Liberty to repeal rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TURNING POINT",
+            "stem": "Street activists calling themselves the ____________ of Liberty —led in Boston by Samuel Adams—turned"
+          },
+          {
+            "badge": "MAIN OUTCOME",
+            "stem": "Crowds hanged ____________ tax collectors from ____________ Trees, marched past officials’ homes, and"
+          },
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "Declaratory mattered because ____________ changed ____________."
+          }
+        ],
+        "watch_out": "Keep sons of liberty & repeal anchored on Sons of Liberty and repeal in 1765–66.",
+        "prose_hash": "0270cd5382",
+        "question_hash": "14844ef96e"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Townshend Duties",
+            "bullet": "In 1767, Chancellor Charles Townshend tried again with the Townshend Duties , taxing imported tea, glass, lead, paint…"
+          },
+          {
+            "hint": "Townshend Duties",
+            "bullet": "Cleverly, Britain hoped port duties would dodge colonial anger over internal taxes—and planned to pay royal governors’ salaries…"
+          },
+          {
+            "hint": "non-importati",
+            "bullet": "Parliament quickly saw tax collectors intimidated all over again."
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1767",
+            "bullet": "Date anchor: 1767 places Townshend Duties & Boycotts in sequence."
+          },
+          {
+            "hint": "salaries",
+            "bullet": "Link Townshend Duties to non-importation rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "MAIN OUTCOME",
+            "stem": "In 1767, Chancellor Charles ____________ tried again with the Townshend Duties , taxing imported"
+          },
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "Cleverly, Britain ____________ port duties would ____________ colonial anger over internal taxes—and planned"
+          },
+          {
+            "badge": "CAUSAL LINK",
+            "stem": "Parliament quickly ____________ tax collectors intimidated ____________ over again."
+          }
+        ],
+        "watch_out": "Keep townshend duties & boycotts anchored on Townshend Duties and non-importation in 1767.",
+        "prose_hash": "8d7a2f7d42",
+        "question_hash": "5322924c8c"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "British Troops Occupy",
+            "bullet": "When furious crowds attacked customs officers seizing John Hancock’s sloop Liberty in 1768, Britain sent roughly four thousand…"
+          },
+          {
+            "hint": "British troops in Bost",
+            "bullet": "The British troops in Boston turned a constitutional argument into a bitter daily standoff."
+          },
+          {
+            "hint": "Key Event 1768",
+            "bullet": "With sparks flying across narrow snowy lanes, serious violence felt only one careless night away."
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1768",
+            "bullet": "Date anchor: 1768 places British Troops Occupy Boston in sequence."
+          },
+          {
+            "hint": "jobs",
+            "bullet": "Link British troops in Boston to 1768 rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "When furious ____________ attacked customs officers ____________ John Hancock’s sloop Liberty in 1768,"
+          },
+          {
+            "badge": "CAUSAL LINK",
+            "stem": "The British ____________ in Boston turned ____________ constitutional argument into a bitter daily"
+          },
+          {
+            "badge": "KEY FACTOR",
+            "stem": "With sparks ____________ across narrow snowy ____________ serious violence felt only one careless"
+          }
+        ],
+        "watch_out": "Keep british troops occupy boston anchored on British troops in Boston and 1768 in 1768.",
+        "prose_hash": "40f716d658",
+        "question_hash": "3fcd252303"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "The Boston Massacre",
+            "bullet": "On the freezing night of 5 March 1770, an angry crowd pelted redcoat sentries outside Boston’s Customs House…"
+          },
+          {
+            "hint": "Boston Massacre",
+            "bullet": "Amid shouts of “Fire!” Captain Preston’s cornered soldiers panicked and fired into the dark street."
+          },
+          {
+            "hint": "Crispus Attucks",
+            "bullet": "Yet Paul Revere’s famous engraving labelled it the Boston Massacre , turning five deaths into unforgettable propaganda poisoning…"
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: Mar 1770",
+            "bullet": "Date anchor: Mar 1770 places The Boston Massacre in sequence."
+          },
+          {
+            "hint": "Paul Revere",
+            "bullet": "Link Boston Massacre to Crispus Attucks rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL LINK",
+            "stem": "On the ____________ night of 5 ____________ 1770, an angry crowd pelted redcoat"
+          },
+          {
+            "badge": "KEY FACTOR",
+            "stem": "Amid shouts ____________ Fire! Captain Preston’s ____________ soldiers panicked and fired into the"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Yet ____________ Revere’s famous engraving labelled it the Boston Massacre , turning five deaths"
+          }
+        ],
+        "watch_out": "Keep the boston massacre anchored on Boston Massacre and Crispus Attucks in Mar 1770.",
+        "prose_hash": "a631602c64",
+        "question_hash": "05cafc19d8"
+      }
+    ],
+    "lesson_13": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "The Tea Act",
+            "bullet": "After three calmer years, Prime Minister Lord North triggered a fresh crisis with the Tea Act of May…"
+          },
+          {
+            "hint": "Boston Tea Party",
+            "bullet": "To rescue the East India Company, Parliament let it ship tea straight to America below smuggled prices."
+          },
+          {
+            "hint": "Tea Act",
+            "bullet": "In three quiet hours, they smashed and dumped 342 chests worth roughly £10,000 into the tide."
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: Dec 1773",
+            "bullet": "Date anchor: Dec 1773 places The Tea Act & Boston Tea Party in sequence."
+          },
+          {
+            "hint": "342 chests",
+            "bullet": "Link Boston Tea Party to Tea Act rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACTOR",
+            "stem": "After three ____________ years, Prime Minister ____________ North triggered a fresh crisis with"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "To rescue ____________ East India Company, ____________ let it ship tea straight to"
+          },
+          {
+            "badge": "MAIN OUTCOME",
+            "stem": "In three ____________ hours, they smashed ____________ dumped 342 chests worth roughly £10,000"
+          }
+        ],
+        "watch_out": "Keep the tea act & boston tea party anchored on Boston Tea Party and Tea Act in Dec…",
+        "prose_hash": "c953b087c8",
+        "question_hash": "5e5babcc54"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "The Intolerable Acts",
+            "bullet": "King George III and Parliament exploded with fury over destroyed private property."
+          },
+          {
+            "hint": "Intolerable Acts",
+            "bullet": "Determined to isolate and crush Massachusetts, London passed four harsh Coercive Acts in spring 1774—which outraged Americans immediately…"
+          },
+          {
+            "hint": "Boston Harbour",
+            "bullet": "Alongside them came the Quebec Act extending Catholic French Canada down into Ohio lands, terrifying Protestant colonists everywhere."
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: Spring 1774",
+            "bullet": "Date anchor: Spring 1774 places The Intolerable Acts in sequence."
+          },
+          {
+            "hint": "Quebec Act",
+            "bullet": "Link Intolerable Acts to Boston Harbour rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TURNING POINT",
+            "stem": "King George ____________ and Parliament exploded ____________ fury over destroyed private property."
+          },
+          {
+            "badge": "MAIN OUTCOME",
+            "stem": "Determined to ____________ and crush Massachusetts, ____________ passed four harsh Coercive Acts in"
+          },
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "Alongside them came the ____________ Act extending Catholic French Canada down into Ohio lands,"
+          }
+        ],
+        "watch_out": "Keep the intolerable acts anchored on Intolerable Acts and Boston Harbour in Spring 1774.",
+        "prose_hash": "48a4e1f303",
+        "question_hash": "58f0dd4d27"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "First Continental Congress",
+            "bullet": "Britain’s plan backfired completely."
+          },
+          {
+            "hint": "First Continental Congress",
+            "bullet": "Fearing London could revoke any colony’s charter next, food carts poured into starving Boston from Virginia and South…"
+          },
+          {
+            "hint": "colonial unity",
+            "bullet": "The divided thirteen colonies were learning to stand shoulder to shoulder."
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: Sep 1774",
+            "bullet": "Date anchor: Sep 1774 places First Continental Congress in sequence."
+          },
+          {
+            "hint": "colonial change",
+            "bullet": "Link First Continental Congress to colonial unity rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "MAIN OUTCOME",
+            "stem": "First mattered because ____________ changed ____________."
+          },
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "Fearing London ____________ revoke any colony’s ____________ next, food carts poured into starving"
+          },
+          {
+            "badge": "CAUSAL LINK",
+            "stem": "The divided ____________ colonies were learning ____________ stand shoulder to shoulder."
+          }
+        ],
+        "watch_out": "Keep first continental congress anchored on First Continental Congress and colonial unity in Sep 1774.",
+        "prose_hash": "c6b3c4e9a2",
+        "question_hash": "5cc9f2aadf"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Lexington & Concord",
+            "bullet": "By spring 1775, Massachusetts stored gunpowder secretly outside Boston."
+          },
+          {
+            "hint": "Lexingt",
+            "bullet": "Before dawn on 19 April, General Thomas Gage sent 700 redcoats marching to seize supplies at Concord."
+          },
+          {
+            "hint": "Concord",
+            "bullet": "Protest had exploded into open war."
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: Apr 1775",
+            "bullet": "Date anchor: Apr 1775 places Lexington & Concord in sequence."
+          },
+          {
+            "hint": "minutemen",
+            "bullet": "Link Lexington to Concord rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "By spring ____________ Massachusetts stored gunpowder ____________ outside Boston."
+          },
+          {
+            "badge": "CAUSAL LINK",
+            "stem": "Before dawn ____________ 19 April, General ____________ Gage sent 700 redcoats marching to"
+          },
+          {
+            "badge": "KEY FACTOR",
+            "stem": "Protest had ____________ into open war."
+          }
+        ],
+        "watch_out": "Keep lexington & concord anchored on Lexington and Concord in Apr 1775.",
+        "prose_hash": "96f14fa8e0",
+        "question_hash": "a4d9fc085f"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Second Continental",
+            "bullet": "Weeks after Lexington and Concord, delegates reconvened in Philadelphia for the Second Continental Congress ."
+          },
+          {
+            "hint": "Second Continental",
+            "bullet": "Acting as an emergency government, Congress created the Continental Army and printed paper money."
+          },
+          {
+            "hint": "George Washingt",
+            "bullet": "The door to compromise slammed shut for good."
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: May 1775",
+            "bullet": "Date anchor: May 1775 places Second Continental Congress in sequence."
+          },
+          {
+            "hint": "Olive Branch",
+            "bullet": "Link Second Continental Congress to George Washington rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL LINK",
+            "stem": "Weeks after Lexington and Concord, delegates reconvened in Philadelphia for the ____________ Continental Congress"
+          },
+          {
+            "badge": "KEY FACTOR",
+            "stem": "Acting as ____________ emergency government, Congress ____________ the Continental Army and printed paper"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "The door ____________ compromise slammed shut for good."
+          }
+        ],
+        "watch_out": "Keep second continental congress anchored on Second Continental Congress and George Washington in May 1775.",
+        "prose_hash": "fc9ab4bacf",
+        "question_hash": "6a3172a1a6"
+      }
+    ],
+    "lesson_14": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Thomas Paine’s ‘Comm",
+            "bullet": "Even as bullets flew in 1775, many colonists still blamed Parliament while clinging loyally to King George III."
+          },
+          {
+            "hint": "Common Sense",
+            "bullet": "One newcomer shattered that spell overnight."
+          },
+          {
+            "hint": "Thomas Paine",
+            "bullet": "Selling over 120,000 copies, Common Sense swung public opinion swiftly toward total separation."
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: Jan 1776",
+            "bullet": "Date anchor: Jan 1776 places Thomas Paine’s ‘Common Sense’ in sequence."
+          },
+          {
+            "hint": "monarchy",
+            "bullet": "Link Common Sense to Thomas Paine rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACTOR",
+            "stem": "Even as ____________ flew in 1775, ____________ colonists still blamed Parliament while clinging"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "One newcomer ____________ that spell overnight."
+          },
+          {
+            "badge": "MAIN OUTCOME",
+            "stem": "Selling over ____________ copies, Common Sense ____________ public opinion swiftly toward total separation."
+          }
+        ],
+        "watch_out": "Keep thomas paine’s ‘common sense’ anchored on Common Sense and Thomas Paine in Jan 1776.",
+        "prose_hash": "e67f0a1b98",
+        "question_hash": "0741cbfd27"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Declarati",
+            "bullet": "On 4 July 1776, Congress voted to adopt the Declaration of Independence , drafted chiefly by Virginian lawyer…"
+          },
+          {
+            "hint": "Declarati",
+            "bullet": "Drawing straight from John Locke’s Enlightenment ideas, it declared “all men are created equal” with unalienable rights to…"
+          },
+          {
+            "hint": "Thomas Jeffers",
+            "bullet": "Yet it carried a stark contradiction: Jefferson—himself an enslaver—removed a clause condemning the slave trade to keep southern…"
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: Jul 1776",
+            "bullet": "Date anchor: Jul 1776 places Declaration of Independence in sequence."
+          },
+          {
+            "hint": "slavery",
+            "bullet": "Link Declaration of Independence to Thomas Jefferson rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TURNING POINT",
+            "stem": "On 4 July 1776, Congress voted to adopt the ____________ of Independence , drafted"
+          },
+          {
+            "badge": "MAIN OUTCOME",
+            "stem": "Drawing straight ____________ John Locke’s Enlightenment ____________ it declared all men are created"
+          },
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "Yet it ____________ a stark contradiction: ____________ an enslaver—removed a clause condemning the"
+          }
+        ],
+        "watch_out": "Keep declaration of independence anchored on Declaration of Independence and Thomas Jefferson in Jul 1776.",
+        "prose_hash": "aafb72f0b4",
+        "question_hash": "205f3043dc"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Washington: Trent",
+            "bullet": "Independence sounded grand on paper, yet 1776 nearly ended the rebellion in disaster."
+          },
+          {
+            "hint": "George Washingt",
+            "bullet": "Britain’s massive fleet captured New York City, chasing George Washington’s ragged army across New Jersey in freezing snow…"
+          },
+          {
+            "hint": "Trent",
+            "bullet": "Next winter at Valley Forge , Baron von Steuben drilled starved recruits into disciplined soldiers, proving Washington excelled…"
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1776 78",
+            "bullet": "Date anchor: 1776–78 places Washington: Trenton & Valley Forge in sequence."
+          },
+          {
+            "hint": "Valley Forge",
+            "bullet": "Link George Washington to Trenton rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "MAIN OUTCOME",
+            "stem": "Independence sounded ____________ on paper, yet ____________ nearly ended the rebellion in disaster."
+          },
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "Britain’s massive ____________ captured New York ____________ chasing George Washington’s ragged army across"
+          },
+          {
+            "badge": "CAUSAL LINK",
+            "stem": "Next winter at ____________ Forge , Baron von Steuben drilled starved recruits into disciplined"
+          }
+        ],
+        "watch_out": "Keep washington: trenton & valley forge anchored on George Washington and Trenton in 1776–78.",
+        "prose_hash": "536b4afe5a",
+        "question_hash": "19ab219813"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "The Turning Point at",
+            "bullet": "In autumn 1777, Britain attempted a bold pincer plan to split New England off along the Hudson River."
+          },
+          {
+            "hint": "Saratog",
+            "bullet": "General John Burgoyne marched south from Canada expecting General William Howe to push north from New York."
+          },
+          {
+            "hint": "Burgoyne",
+            "bullet": "Saratoga proved key American victories could capture a full royal army."
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: Oct 1777",
+            "bullet": "Date anchor: Oct 1777 places The Turning Point at Saratoga in sequence."
+          },
+          {
+            "hint": "Howe",
+            "bullet": "Link Saratoga to Burgoyne rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "In autumn ____________ Britain attempted a ____________ pincer plan to split New England"
+          },
+          {
+            "badge": "CAUSAL LINK",
+            "stem": "General John ____________ marched south from Canada expecting General William Howe to push north"
+          },
+          {
+            "badge": "KEY FACTOR",
+            "stem": "Saratoga proved ____________ American victories could ____________ a full royal army."
+          }
+        ],
+        "watch_out": "Keep the turning point at saratoga anchored on Saratoga and Burgoyne in Oct 1777.",
+        "prose_hash": "c986a1be5a",
+        "question_hash": "f1f146aa7e"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "French & Spanish",
+            "bullet": "Saratoga unlocked the decisive prize Benjamin Franklin had chased in Paris: foreign allies eager to avenge Britain’s 1763…"
+          },
+          {
+            "hint": "France",
+            "bullet": "In February 1778, France formally allied with the United States, sending troops under Rochambeau, young volunteer Lafayette, warships…"
+          },
+          {
+            "hint": "Sp",
+            "bullet": "Overnight, Britain’s quiet colonial rebellion exploded into a global naval war stretching from India to Jamaica—forcing London to…"
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1778 79",
+            "bullet": "Date anchor: 1778–79 places French & Spanish Involvement in sequence."
+          },
+          {
+            "hint": "alliance",
+            "bullet": "Link France to Spain rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL LINK",
+            "stem": "Saratoga unlocked ____________ decisive prize Benjamin ____________ had chased in Paris: foreign allies"
+          },
+          {
+            "badge": "KEY FACTOR",
+            "stem": "In February ____________ France formally allied ____________ the United States, sending troops under"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Overnight, Britain’s ____________ colonial rebellion exploded ____________ a global naval war stretching from"
+          }
+        ],
+        "watch_out": "Keep french & spanish involvement anchored on France and Spain in 1778–79.",
+        "prose_hash": "7b60b5d5d9",
+        "question_hash": "753e76a408"
+      }
+    ],
+    "lesson_15": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "British Strategic",
+            "bullet": "Britain entered the war richer and stronger, yet crippling British mistakes steadily threw away its lead."
+          },
+          {
+            "hint": "British mistakes",
+            "bullet": "Every musket, boot, and biscuit had to cross three thousand miles of ocean taking up to three months."
+          },
+          {
+            "hint": "supply lines",
+            "bullet": "Burning farms and hiring German Hessian mercenaries only turned undecided neighbours into angry Patriots."
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1775 81",
+            "bullet": "Date anchor: 1775–81 places British Strategic & Tactical Mistakes in sequence."
+          },
+          {
+            "hint": "divided comm",
+            "bullet": "Link British mistakes to supply lines rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACTOR",
+            "stem": "Britain entered the war richer and stronger, yet crippling ____________ mistakes steadily threw away"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Every musket, ____________ and biscuit had ____________ cross three thousand miles of ocean"
+          },
+          {
+            "badge": "MAIN OUTCOME",
+            "stem": "Burning farms ____________ hiring German Hessian ____________ only turned undecided neighbours into angry"
+          }
+        ],
+        "watch_out": "Keep british strategic & tactical mistakes anchored on British mistakes and supply lines in 1775–81.",
+        "prose_hash": "b6c5120a17",
+        "question_hash": "b844c7fe5d"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "The Southern War",
+            "bullet": "After France entered in 1778, Britain launched its Southern Strategy to rally Loyalists in Georgia and the Carolinas."
+          },
+          {
+            "hint": "Cornwallis",
+            "bullet": "Initially redcoats captured Savannah and Charleston , yet General Charles Cornwallis discovered Loyalists were badly outnumbered by fierce…"
+          },
+          {
+            "hint": "Southern",
+            "bullet": "Exhausted and bleeding supplies, Cornwallis marched north into Virginia in 1781—unknowingly stepping straight onto a coastal peninsula trap."
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1778 81",
+            "bullet": "Date anchor: 1778–81 places The Southern War & Frontier in sequence."
+          },
+          {
+            "hint": "Loyalists",
+            "bullet": "Link Cornwallis to Southern rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TURNING POINT",
+            "stem": "After France ____________ in 1778, Britain ____________ its Southern Strategy to rally Loyalists"
+          },
+          {
+            "badge": "MAIN OUTCOME",
+            "stem": "Initially redcoats ____________ Savannah and Charleston ____________ yet General Charles Cornwallis discovered Loyalists"
+          },
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "Exhausted and ____________ supplies, Cornwallis marched ____________ into Virginia in 1781—unknowingly stepping straight"
+          }
+        ],
+        "watch_out": "Keep the southern war & frontier anchored on Cornwallis and Southern in 1778–81.",
+        "prose_hash": "b0c54e3b54",
+        "question_hash": "f7d1db00f9"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "The Siege of Yorktown",
+            "bullet": "Cornwallis fortified Yorktown on the Chesapeake peninsula expecting Royal Navy ships to resupply or rescue his 8,000 men."
+          },
+          {
+            "hint": "Yorktown",
+            "bullet": "That autumn, allied coordination clicked brilliantly."
+          },
+          {
+            "hint": "de Grasse",
+            "bullet": "Fighting nearly ceased immediately—Britain had lost its will to pay for America."
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: Oct 1781",
+            "bullet": "Date anchor: Oct 1781 places The Siege of Yorktown in sequence."
+          },
+          {
+            "hint": "Rochambeau",
+            "bullet": "Link Yorktown to de Grasse rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "MAIN OUTCOME",
+            "stem": "Cornwallis fortified ____________ on the Chesapeake peninsula expecting Royal Navy ships to resupply or"
+          },
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "That autumn, ____________ coordination clicked brilliantly."
+          },
+          {
+            "badge": "CAUSAL LINK",
+            "stem": "Fighting nearly ____________ immediately—Britain had lost ____________ will to pay for America."
+          }
+        ],
+        "watch_out": "Keep the siege of yorktown anchored on Yorktown and de Grasse in Oct 1781.",
+        "prose_hash": "d761298041",
+        "question_hash": "de2572b621"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Collapse in Lond",
+            "bullet": "News of Yorktown shattered Lord North’s government in London."
+          },
+          {
+            "hint": "Benjamin Frankl",
+            "bullet": "Exhausted British taxpayers—facing global debts and war against France, Spain, and the Dutch—exclaimed “Oh God, it is all…"
+          },
+          {
+            "hint": "Lord North",
+            "bullet": "Negotiating in Paris to split America from France, Franklin won generous terms extending the United States west to…"
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1782 83",
+            "bullet": "Date anchor: 1782–83 places Collapse in London & Paris Talks in sequence."
+          },
+          {
+            "hint": "Paris",
+            "bullet": "Link Benjamin Franklin to Lord North rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "News of ____________ shattered Lord North’s ____________ in London."
+          },
+          {
+            "badge": "CAUSAL LINK",
+            "stem": "Exhausted British ____________ global debts and ____________ against France, Spain, and the Dutch—exclaimed"
+          },
+          {
+            "badge": "KEY FACTOR",
+            "stem": "Negotiating in ____________ to split America from France, Franklin won generous terms extending the"
+          }
+        ],
+        "watch_out": "Keep collapse in london & paris talks anchored on Benjamin Franklin and Lord North in 1782–83.",
+        "prose_hash": "14f2603361",
+        "question_hash": "eecb254993"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "The Peace of Paris",
+            "bullet": "Signed on 3 September 1783, the Peace of Paris formally recognised the United States as a free sovereign…"
+          },
+          {
+            "hint": "Peace of Paris",
+            "bullet": "Britain surrendered all land east of the Mississippi, returned Florida to Spain, and promised to evacuate forts."
+          },
+          {
+            "hint": "Key Event 1783",
+            "bullet": "Independence won liberty for white citizens, yet set off bitter displacement and upheaval across the entire continent."
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: Sep 1783",
+            "bullet": "Date anchor: Sep 1783 places The Peace of Paris in sequence."
+          },
+          {
+            "hint": "Indigenous allies",
+            "bullet": "Link Peace of Paris to 1783 rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL LINK",
+            "stem": "Signed on 3 September 1783, the ____________ of Paris formally recognised the United States"
+          },
+          {
+            "badge": "KEY FACTOR",
+            "stem": "Britain surrendered ____________ land east of ____________ Mississippi, returned Florida to Spain, and"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Independence won ____________ for white citizens, ____________ set off bitter displacement and upheaval"
+          }
+        ],
+        "watch_out": "Keep the peace of paris anchored on Peace of Paris and 1783 in Sep 1783.",
+        "prose_hash": "5463ed6c8a",
+        "question_hash": "ecf21f1b8c"
+      }
+    ],
+    "lesson_16": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Independence & Slavery:",
+            "bullet": "The War of Independence reshaped American independence for slavery in sharply opposite directions."
+          },
+          {
+            "hint": "slavery",
+            "bullet": "In November 1775, Virginia’s governor issued Lord Dunmore’s Proclamation ."
+          },
+          {
+            "hint": "Lord Dunmore",
+            "bullet": "Planters rebuilt tobacco and rice estates rapidly, leaving roughly 700,000 people still enslaved inside a republic boasting of…"
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1775 83",
+            "bullet": "Date anchor: 1775–83 places Independence & Slavery: North vs. South in sequence."
+          },
+          {
+            "hint": "emancipati",
+            "bullet": "Link slavery to Lord Dunmore rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACTOR",
+            "stem": "The War of Independence reshaped American independence for ____________ in sharply opposite directions."
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "In November 1775, Virginia’s governor issued ____________ Dunmore’s Proclamation ."
+          },
+          {
+            "badge": "MAIN OUTCOME",
+            "stem": "Planters rebuilt ____________ and rice estates ____________ leaving roughly 700,000 people still enslaved"
+          }
+        ],
+        "watch_out": "Keep independence & slavery: north vs. south anchored on slavery and Lord Dunmore in 1775–83.",
+        "prose_hash": "cf72922c94",
+        "question_hash": "cc0d0d1b59"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Book of Negroes",
+            "bullet": "As Britain prepared to evacuate New York City in 1783, George Washington demanded the return of escaped enslaved…"
+          },
+          {
+            "hint": "Book of Negroes",
+            "bullet": "British Commander Sir Guy Carleton refused to return anyone who joined Britain before peace."
+          },
+          {
+            "hint": "Boston King",
+            "bullet": "Yet they received far smaller, rockier plots than white Loyalists, pushing roughly 1,200 to sail for Sierra Leone…"
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1783 92",
+            "bullet": "Date anchor: 1783–92 places Book of Negroes & Black Loyalists in sequence."
+          },
+          {
+            "hint": "Birchtown",
+            "bullet": "Link Book of Negroes to Boston King rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TURNING POINT",
+            "stem": "As Britain ____________ to evacuate New ____________ City in 1783, George Washington demanded"
+          },
+          {
+            "badge": "MAIN OUTCOME",
+            "stem": "British Commander ____________ Guy Carleton refused ____________ return anyone who joined Britain before"
+          },
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "Yet they ____________ far smaller, rockier ____________ than white Loyalists, pushing roughly 1,200"
+          }
+        ],
+        "watch_out": "Keep book of negroes & black loyalists anchored on Book of Negroes and Boston King in 1783–92.",
+        "prose_hash": "d6a61a34cc",
+        "question_hash": "18ce45a275"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Consequences",
+            "bullet": "For Indigenous peoples , the consequences of the war proved devastating."
+          },
+          {
+            "hint": "Indigenous peoples",
+            "bullet": "Four of six Haudenosaunee nations backed Britain under Mohawk diplomat Thayendanegea ."
+          },
+          {
+            "hint": "Joseph Brant",
+            "bullet": "Floods of white settlers surged straight into Ohio and Kentucky, triggering bitter dispossession lasting generations."
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1779 83",
+            "bullet": "Date anchor: 1779–83 places Consequences for Indigenous Peoples in sequence."
+          },
+          {
+            "hint": "Sulliv",
+            "bullet": "Link Indigenous peoples to Joseph Brant rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "MAIN OUTCOME",
+            "stem": "For ____________ peoples , the consequences of the war proved devastating."
+          },
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "Four of ____________ Haudenosaunee nations backed ____________ under Mohawk diplomat Thayendanegea ."
+          },
+          {
+            "badge": "CAUSAL LINK",
+            "stem": "Floods of ____________ settlers surged straight ____________ Ohio and Kentucky, triggering bitter dispossession"
+          }
+        ],
+        "watch_out": "Keep consequences for indigenous peoples anchored on Indigenous peoples and Joseph Brant in 1779–83.",
+        "prose_hash": "22202cd8d5",
+        "question_hash": "12d4a6bca3"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Persecution & Flight",
+            "bullet": "Around one in five white colonists stayed Loyalists during the war—merchants, farmers, Anglican clergy, and ordinary labourers who…"
+          },
+          {
+            "hint": "Loyalists",
+            "bullet": "Patriots seized Loyalist homes, stripped voting rights, banned them from courts, and occasionally tarred and feathered outspoken neighbours."
+          },
+          {
+            "hint": "confiscated",
+            "bullet": "Most headed to Britain, the Caribbean, or north into Canada."
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1775 83",
+            "bullet": "Date anchor: 1775–83 places Persecution & Flight of the Loyalists in sequence."
+          },
+          {
+            "hint": "exile",
+            "bullet": "Link Loyalists to confiscated rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE EVIDENCE",
+            "stem": "Around one in five white colonists stayed ____________ during the war—merchants, farmers, Anglican clergy,"
+          },
+          {
+            "badge": "CAUSAL LINK",
+            "stem": "Patriots seized ____________ homes, stripped voting ____________ banned them from courts, and occasionally"
+          },
+          {
+            "badge": "KEY FACTOR",
+            "stem": "Most headed ____________ Britain, the Caribbean, ____________ north into Canada."
+          }
+        ],
+        "watch_out": "Keep persecution & flight of the loyalists anchored on Loyalists and confiscated in 1775–83.",
+        "prose_hash": "8f9b92d349",
+        "question_hash": "6469ae55e8"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Resettlement in Nov",
+            "bullet": "The largest wave—nearly 35,000 Loyalists—landed in cold, rocky Nova Scotia ."
+          },
+          {
+            "hint": "Nova Scoti",
+            "bullet": "Many arrived exhausted without winter shelter, enduring harsh hunger before building towns, ports, and farms."
+          },
+          {
+            "hint": "Niagar",
+            "bullet": "Yet those unfinished promises of equality would echo straight into the next century."
+          }
+        ],
+        "context": [
+          {
+            "hint": "When: 1783 84",
+            "bullet": "Date anchor: 1783–84 places Resettlement in Nova Scotia & Niagara in sequence."
+          },
+          {
+            "hint": "Grand River",
+            "bullet": "Link Nova Scotia to Niagara rather than listing facts alone."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL LINK",
+            "stem": "The largest wave—nearly 35,000 Loyalists—landed in cold, rocky ____________ Scotia ."
+          },
+          {
+            "badge": "KEY FACTOR",
+            "stem": "Many arrived ____________ without winter shelter, ____________ harsh hunger before building towns, ports,"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Yet those ____________ promises of equality ____________ echo straight into the next century."
+          }
+        ],
+        "watch_out": "Keep resettlement in nova scotia & niagara anchored on Nova Scotia and Niagara in 1783–84.",
+        "prose_hash": "13a607aa82",
+        "question_hash": "269563cf87"
+      }
+    ]
+  }
+}

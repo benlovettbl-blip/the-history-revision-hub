@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-24T15:07:03.627Z",
+  "updatedAt": "2026-12-24T15:31:33.974Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -277699,6 +277699,2036 @@
       "bytes": 227037,
       "mtimeMs": 1798123192661,
       "uploadedAt": "2026-12-24T14:54:20.592Z"
+    },
+    "audio/lessons/british_america/lesson_10_b3.mp3": {
+      "sha256": "cd1246e4e39d9b074daab609e4b1a665799e7c14150b2615a38723b2fa12c954",
+      "md5": "07f7636af5c791241150fbfe046cbe01",
+      "bytes": 203085,
+      "mtimeMs": 1798125642575,
+      "uploadedAt": "2026-12-24T15:31:31.210Z"
+    },
+    "audio/lessons/british_america/lesson_10_b2.mp3": {
+      "sha256": "a550db4e6bd6c8ae194466d6897298df8d5154ad1e8c0bafae542e037e086c25",
+      "md5": "6e9271d9f9e45a82fcaaa4465cef6dd6",
+      "bytes": 221133,
+      "mtimeMs": 1798125642210,
+      "uploadedAt": "2026-12-24T15:31:31.219Z"
+    },
+    "audio/lessons/british_america/lesson_1_prologue.mp3": {
+      "sha256": "5a8caf1e1f48f0ccaf743934a9328ffaad7a200b030557f699faee0c4bc8bd17",
+      "md5": "c135d45ac9756c0be721d4b0f0ff2527",
+      "bytes": 87597,
+      "mtimeMs": 1798125948920,
+      "uploadedAt": "2026-12-24T15:31:31.231Z"
+    },
+    "audio/lessons/british_america/lesson_11_b4.mp3": {
+      "sha256": "461abac186e4c35049e4c69ad940fadd2e60c32f5c49fc84854b37fb22a6c048",
+      "md5": "785e334ccb427b4d243fda2e5376416c",
+      "bytes": 186189,
+      "mtimeMs": 1798125692327,
+      "uploadedAt": "2026-12-24T15:31:31.248Z"
+    },
+    "audio/lessons/british_america/lesson_1_b2.mp3": {
+      "sha256": "adec645ebfb5b16994353a83e7ae19c2ef529db69d92d74d1cb325cbf5441058",
+      "md5": "b890a5022285251de290621aea995da6",
+      "bytes": 224109,
+      "mtimeMs": 1798125570333,
+      "uploadedAt": "2026-12-24T15:31:31.254Z"
+    },
+    "audio/lessons/british_america/lesson_11_b1.mp3": {
+      "sha256": "3457a22f40fcba3eb47bf47927e3018322903466dd044362aae57f86ea72846e",
+      "md5": "00882728091f1e235ed8f95acefc20ab",
+      "bytes": 180429,
+      "mtimeMs": 1798125643614,
+      "uploadedAt": "2026-12-24T15:31:31.256Z"
+    },
+    "audio/lessons/british_america/lesson_10_b4.mp3": {
+      "sha256": "7308bdf260d06e98deb96ef880102bdda6ca34241646eaadd818136ecc33189e",
+      "md5": "5ea2140601d49b1ba47ff3e7e06368a1",
+      "bytes": 186669,
+      "mtimeMs": 1798125642918,
+      "uploadedAt": "2026-12-24T15:31:31.258Z"
+    },
+    "audio/lessons/british_america/lesson_10_b1.mp3": {
+      "sha256": "866bc24199fa9f9bf65ca646d69910deb63b4bddb75a3ce5a78319a0ec7911ca",
+      "md5": "b63334cbce979fe9ce3e7dd68ede7ced",
+      "bytes": 197229,
+      "mtimeMs": 1798125641824,
+      "uploadedAt": "2026-12-24T15:31:31.267Z"
+    },
+    "audio/lessons/british_america/lesson_11_b2.mp3": {
+      "sha256": "0d466d6f4f5f491565c4d1e31a41391b234749f949c8937b9cae15f90339fc83",
+      "md5": "d21f13492bc456fb08949cf90a243835",
+      "bytes": 187245,
+      "mtimeMs": 1798125643962,
+      "uploadedAt": "2026-12-24T15:31:31.269Z"
+    },
+    "audio/lessons/british_america/lesson_11_b3.mp3": {
+      "sha256": "8000d66830b33ba53c843b605e22036c2fd6d6cb630b1c4b1eb9b24d29289086",
+      "md5": "66d8025061607d534386662b0f408961",
+      "bytes": 165549,
+      "mtimeMs": 1798125644282,
+      "uploadedAt": "2026-12-24T15:31:31.272Z"
+    },
+    "audio/lessons/british_america/lesson_10_prologue.mp3": {
+      "sha256": "54051da8f3355bdc3128c61d68a211c3f592b81eb4bc8169cacad6b6ced1c86e",
+      "md5": "746499baaf6dd6a4c916b191046171f0",
+      "bytes": 92109,
+      "mtimeMs": 1798125943180,
+      "uploadedAt": "2026-12-24T15:31:31.291Z"
+    },
+    "audio/lessons/british_america/lesson_10_b5.mp3": {
+      "sha256": "ee7c4bcdb57c008033404d4376f8c5b335ea5018b2f8c1c67a1d8976fcb3d31e",
+      "md5": "ae7146947fd288ae07fdc4365fbf3f77",
+      "bytes": 184461,
+      "mtimeMs": 1798125643275,
+      "uploadedAt": "2026-12-24T15:31:31.304Z"
+    },
+    "audio/lessons/british_america/lesson_1_b1.mp3": {
+      "sha256": "a55bba99ebc327976fc5a5e80279a5215626e893534fb7819713c3c7caac94e3",
+      "md5": "979096f237061ea21d36c5b823d2fb18",
+      "bytes": 184749,
+      "mtimeMs": 1798125569802,
+      "uploadedAt": "2026-12-24T15:31:31.315Z"
+    },
+    "audio/lessons/british_america/lesson_1_b3.mp3": {
+      "sha256": "c00af6751247b116153a8b3bc919d93790da20e68d47e3a08345a1c4674ae386",
+      "md5": "5a4193eee11de7c5c892d92dbfd47405",
+      "bytes": 220173,
+      "mtimeMs": 1798125570847,
+      "uploadedAt": "2026-12-24T15:31:31.322Z"
+    },
+    "audio/lessons/british_america/lesson_11_prologue.mp3": {
+      "sha256": "be430b4673a78259741e6da9b701226d4162c6426058d634bb902c059b44f0e0",
+      "md5": "f4d7c7107112f598bb381b5d3b528e06",
+      "bytes": 87021,
+      "mtimeMs": 1798125946447,
+      "uploadedAt": "2026-12-24T15:31:31.327Z"
+    },
+    "audio/lessons/british_america/lesson_1_b5.mp3": {
+      "sha256": "5b656f11cb7f5324171ceccfbeceef10efdbdaaa3fe52feec8238317c5dbd1cc",
+      "md5": "7c0c3c69ddf148b725af367d7ce4657d",
+      "bytes": 211053,
+      "mtimeMs": 1798125571669,
+      "uploadedAt": "2026-12-24T15:31:31.339Z"
+    },
+    "audio/lessons/british_america/lesson_12_b1.mp3": {
+      "sha256": "0829af1e95d4bd97c847867fe86fe0ccc734b035ba3e98ed17def45330c870c1",
+      "md5": "e9f5a4244cbe9937601fddd217fe1a9e",
+      "bytes": 190317,
+      "mtimeMs": 1798125693030,
+      "uploadedAt": "2026-12-24T15:31:31.391Z"
+    },
+    "audio/lessons/british_america/lesson_12_b4.mp3": {
+      "sha256": "75e6dc5443770cfeb3954734b7aa02440ca186f7d96fb2e9a34c6520597a1a0e",
+      "md5": "ed6f989e506736b32bd2ff0f891e0c73",
+      "bytes": 177741,
+      "mtimeMs": 1798125694078,
+      "uploadedAt": "2026-12-24T15:31:31.393Z"
+    },
+    "audio/lessons/british_america/lesson_11_b5.mp3": {
+      "sha256": "073aaaabe928179523a3397570c01138531a608683ae72aac89b04e2e858d261",
+      "md5": "3f2be4e141e95f37915bdaffd3cd6fc1",
+      "bytes": 194349,
+      "mtimeMs": 1798125692680,
+      "uploadedAt": "2026-12-24T15:31:31.410Z"
+    },
+    "audio/lessons/british_america/lesson_13_b1.mp3": {
+      "sha256": "fad8bfeae091f54b2618a9c856198b9d50694155c7d2e832725c601958a686b5",
+      "md5": "a745b90ebd7daced1d16af398ec5fb9c",
+      "bytes": 211821,
+      "mtimeMs": 1798125694831,
+      "uploadedAt": "2026-12-24T15:31:31.413Z"
+    },
+    "audio/lessons/british_america/lesson_12_b3.mp3": {
+      "sha256": "2bb596377d36f7c4c1e369999eb093c3dc308580607173f85ca932e09b14e621",
+      "md5": "9b8aed35d4e325e61cbc462e1caea472",
+      "bytes": 198477,
+      "mtimeMs": 1798125693741,
+      "uploadedAt": "2026-12-24T15:31:31.415Z"
+    },
+    "audio/lessons/british_america/lesson_12_b5.mp3": {
+      "sha256": "9c39c85dd7510b5a5c409f02d35495ca6475fa68ec63d41a406e0bbb6ddf4fb2",
+      "md5": "c8549812c21297d60d798f0de00ff0aa",
+      "bytes": 202125,
+      "mtimeMs": 1798125694454,
+      "uploadedAt": "2026-12-24T15:31:31.417Z"
+    },
+    "audio/lessons/british_america/lesson_1_b4.mp3": {
+      "sha256": "f159bbc102a7623580821df67e838d85a4ca806048f2d6bf1855c20e302ac60c",
+      "md5": "6452f892f1d6e35e0b3fe2c68798effe",
+      "bytes": 196845,
+      "mtimeMs": 1798125571228,
+      "uploadedAt": "2026-12-24T15:31:31.430Z"
+    },
+    "audio/lessons/british_america/lesson_13_b4.mp3": {
+      "sha256": "bee3cf74455fdcbfe8722121a04dc5013c3e165801808dd154987e7c5d3cf57d",
+      "md5": "7233950c0aad492e2adbb61da00d022d",
+      "bytes": 191085,
+      "mtimeMs": 1798125695922,
+      "uploadedAt": "2026-12-24T15:31:31.469Z"
+    },
+    "audio/lessons/british_america/lesson_12_b2.mp3": {
+      "sha256": "5fde9e5ffeafe52d6bf0ab8de4b6a8ddc25e46d86b5d192e8bbf75ea376341c7",
+      "md5": "20ebc2e9b11a4e910a08067d2c1d2365",
+      "bytes": 186669,
+      "mtimeMs": 1798125693376,
+      "uploadedAt": "2026-12-24T15:31:31.472Z"
+    },
+    "audio/lessons/british_america/lesson_12_prologue.mp3": {
+      "sha256": "5407dd04c6c94f9ce7d6b88cae1ead23914b76cde3ea7e0bd851d26ec2876b06",
+      "md5": "ef3cd3098616c8061f0e362cfd882a44",
+      "bytes": 89901,
+      "mtimeMs": 1798125947094,
+      "uploadedAt": "2026-12-24T15:31:31.480Z"
+    },
+    "audio/lessons/british_america/lesson_13_b5.mp3": {
+      "sha256": "286aac685281adfa4a194961b2fd0b2dbab2bba5aaa582c994deaf1db9136b48",
+      "md5": "d847d143815e12c4a90cb84ef42209c7",
+      "bytes": 179085,
+      "mtimeMs": 1798125696254,
+      "uploadedAt": "2026-12-24T15:31:31.486Z"
+    },
+    "audio/lessons/british_america/lesson_13_prologue.mp3": {
+      "sha256": "22f0d042532e3b7b87a7706c8a731d0472e000960bdd193720dca1c06324886a",
+      "md5": "038f5e404fbb415cc499fd393967f413",
+      "bytes": 88653,
+      "mtimeMs": 1798125947945,
+      "uploadedAt": "2026-12-24T15:31:31.488Z"
+    },
+    "audio/lessons/british_america/lesson_13_b3.mp3": {
+      "sha256": "a141eb0f01d2f9d0c74cd179c29a221957e2971836d24688cfb77bacfab16850",
+      "md5": "343c8734aaf7087b0cda474be71e0b28",
+      "bytes": 181293,
+      "mtimeMs": 1798125695570,
+      "uploadedAt": "2026-12-24T15:31:31.491Z"
+    },
+    "audio/lessons/british_america/lesson_13_b2.mp3": {
+      "sha256": "f0ab1cd295b11b89c78b6291a8ad4b4715af2984feade5938f347f3581aa0f88",
+      "md5": "888cb0ce02f7e747fddb1ccb4213cb2f",
+      "bytes": 181485,
+      "mtimeMs": 1798125695197,
+      "uploadedAt": "2026-12-24T15:31:31.495Z"
+    },
+    "audio/lessons/british_america/lesson_14_b4.mp3": {
+      "sha256": "22d246025df0a955da297a6b72112990fdd5377338506486882d2c8caaabd178",
+      "md5": "aa3ddadff6d4db7f6b384b7a167221d8",
+      "bytes": 170445,
+      "mtimeMs": 1798125810462,
+      "uploadedAt": "2026-12-24T15:31:31.516Z"
+    },
+    "audio/lessons/british_america/lesson_14_prologue.mp3": {
+      "sha256": "47504d8c1eecdad9f3d1378ec67ff3d1401e879df53eb39242ad97171ce5a4ab",
+      "md5": "0072dfdbd4a6983c0b5dc2c6c6488c8f",
+      "bytes": 105741,
+      "mtimeMs": 1798125945482,
+      "uploadedAt": "2026-12-24T15:31:31.545Z"
+    },
+    "audio/lessons/british_america/lesson_14_b1.mp3": {
+      "sha256": "a20b9df1447fb90095001d388fbd3a0bbbe6b286d4d26a3af4e6812bab97ac31",
+      "md5": "d18f885de3c6405913e6c64ccc8cc156",
+      "bytes": 196461,
+      "mtimeMs": 1798125696617,
+      "uploadedAt": "2026-12-24T15:31:31.547Z"
+    },
+    "audio/lessons/british_america/lesson_15_b2.mp3": {
+      "sha256": "52b5bd86e3d74fe5ca9ce4dbdf7ce15f164ec380fd8bd976a903b29a3ac92554",
+      "md5": "3a6c8e44e7d2e111fe36b07934086ec5",
+      "bytes": 186669,
+      "mtimeMs": 1798125812020,
+      "uploadedAt": "2026-12-24T15:31:31.563Z"
+    },
+    "audio/lessons/british_america/lesson_14_b2.mp3": {
+      "sha256": "1033acf66e8168c957961b95e22044f8a76bd2ef9f6975054bf1a6ccb24ebc4f",
+      "md5": "55d3e9ae67fd1b849bd73c9f22d7b80c",
+      "bytes": 185037,
+      "mtimeMs": 1798125696968,
+      "uploadedAt": "2026-12-24T15:31:31.604Z"
+    },
+    "audio/lessons/british_america/lesson_15_b4.mp3": {
+      "sha256": "a104fcbf655a4b3635bea6cd8e152746ac76c3d65ce3dc5b36fe5e029fcccff5",
+      "md5": "79e99b3c7c46a6f1dc55cb703da45880",
+      "bytes": 161037,
+      "mtimeMs": 1798125812914,
+      "uploadedAt": "2026-12-24T15:31:31.613Z"
+    },
+    "audio/lessons/british_america/lesson_14_b5.mp3": {
+      "sha256": "b211f26c5f5ad4f989e4817a4524b8b2826f465453be8980f10a44e30689ffb5",
+      "md5": "e8be221c2b195d5a78732e8231164659",
+      "bytes": 191277,
+      "mtimeMs": 1798125810872,
+      "uploadedAt": "2026-12-24T15:31:31.618Z"
+    },
+    "audio/lessons/british_america/lesson_15_b5.mp3": {
+      "sha256": "467fffcdbc3085be435e53889e7de48b5ea72fcc27daed5a280fa30c5d39491c",
+      "md5": "283f15d8d5a7085fb99767b4fae80b66",
+      "bytes": 185613,
+      "mtimeMs": 1798125813390,
+      "uploadedAt": "2026-12-24T15:31:31.621Z"
+    },
+    "audio/lessons/british_america/lesson_14_b3.mp3": {
+      "sha256": "aa6477d96ce52c3ab17c9f2a66b7e6263dfff20d5aa3242a6a87a49e3bb1c4d9",
+      "md5": "be7b45e465ff130f4975c4a33e667c79",
+      "bytes": 200685,
+      "mtimeMs": 1798125697329,
+      "uploadedAt": "2026-12-24T15:31:31.626Z"
+    },
+    "audio/lessons/british_america/lesson_16_b2.mp3": {
+      "sha256": "6c2aec95326e35d1bae7688ccf29fd1f3be4d69401be93fa7aaf6b79e288833b",
+      "md5": "720c4d6f3bf570b36ce3cdd1ebab0d3c",
+      "bytes": 205869,
+      "mtimeMs": 1798125814523,
+      "uploadedAt": "2026-12-24T15:31:31.628Z"
+    },
+    "audio/lessons/british_america/lesson_15_prologue.mp3": {
+      "sha256": "7de98ba355302eaa953c3082e1cf35e1c127a2edb044be36497ffa48300c6c93",
+      "md5": "ab0885eca7530c14907af0e9bdb00bef",
+      "bytes": 94989,
+      "mtimeMs": 1798125950941,
+      "uploadedAt": "2026-12-24T15:31:31.632Z"
+    },
+    "audio/lessons/british_america/lesson_16_b1.mp3": {
+      "sha256": "c04befe9bc6f430a3475c77cd700db71dc0de1e2f64cbd603823589861eedf69",
+      "md5": "5751344078e821c12470470478eeecaf",
+      "bytes": 207117,
+      "mtimeMs": 1798125814030,
+      "uploadedAt": "2026-12-24T15:31:31.640Z"
+    },
+    "audio/lessons/british_america/lesson_15_b1.mp3": {
+      "sha256": "0c9c0702eff1cdd6569ba0097a2dc9832b5ed8f5b8a89a2e8f1e1da6c4151f36",
+      "md5": "61f1d2aa342537cbed00d0545bcd7126",
+      "bytes": 190029,
+      "mtimeMs": 1798125811344,
+      "uploadedAt": "2026-12-24T15:31:31.646Z"
+    },
+    "audio/lessons/british_america/lesson_16_b5.mp3": {
+      "sha256": "b4e61b7819f80db0d3b43b6531dfd779c78d4b6beaec5857e5a0df8de093aa52",
+      "md5": "836123bb3184aac248365c5e4d48df66",
+      "bytes": 213357,
+      "mtimeMs": 1798125816045,
+      "uploadedAt": "2026-12-24T15:31:31.654Z"
+    },
+    "audio/lessons/british_america/lesson_15_b3.mp3": {
+      "sha256": "c2d74eb3a9069bb85833e9a69da248b2809a23b9d74828fda3663b043c5e1e88",
+      "md5": "a522bd384b6cc40d2891b32c6884a023",
+      "bytes": 215277,
+      "mtimeMs": 1798125812513,
+      "uploadedAt": "2026-12-24T15:31:31.676Z"
+    },
+    "audio/lessons/british_america/lesson_16_prologue.mp3": {
+      "sha256": "7fb6e58efbb32206c213e41daa9b039b10641126cc6405f62ec218fd128814bc",
+      "md5": "f37ec4ae8c13cb3d30445d6332b6c362",
+      "bytes": 107373,
+      "mtimeMs": 1798125951765,
+      "uploadedAt": "2026-12-24T15:31:31.725Z"
+    },
+    "audio/lessons/british_america/lesson_2_b1.mp3": {
+      "sha256": "0e6b6dd625ff8a26c935564638d29269a56638b14a87cb41179336a95e45c933",
+      "md5": "fc14c1a57d9d371765a7a8b3d8e0f8d8",
+      "bytes": 183309,
+      "mtimeMs": 1798125572069,
+      "uploadedAt": "2026-12-24T15:31:31.728Z"
+    },
+    "audio/lessons/british_america/lesson_16_b3.mp3": {
+      "sha256": "422a040e6562bce76da9e3a12dc92679127f8b8b17c44abacac03402aed5ad1e",
+      "md5": "eadcf6ba587da140b173553e550f0f13",
+      "bytes": 199917,
+      "mtimeMs": 1798125814997,
+      "uploadedAt": "2026-12-24T15:31:31.741Z"
+    },
+    "audio/lessons/british_america/lesson_2_b3.mp3": {
+      "sha256": "21b8249e19d8c0c7419ac8f51873a625798b8df9a8ff85d7ea9603b7e4fd4d42",
+      "md5": "ecf386ad1941b39f9e7a50f1d2be1e40",
+      "bytes": 216717,
+      "mtimeMs": 1798125573263,
+      "uploadedAt": "2026-12-24T15:31:31.743Z"
+    },
+    "audio/lessons/british_america/lesson_16_b4.mp3": {
+      "sha256": "629edc9b486e1b4638ebf2365259ad1ef42eddddbfe3ff744994fcf9ba066605",
+      "md5": "b756a10849cc81ea2565ab9bb9e6485a",
+      "bytes": 189645,
+      "mtimeMs": 1798125815539,
+      "uploadedAt": "2026-12-24T15:31:31.756Z"
+    },
+    "audio/lessons/british_america/lesson_3_b1.mp3": {
+      "sha256": "910c237a024c5be2a04c3b845b0ebdc70ced8863b6502e9d799dde8c046eebd7",
+      "md5": "1ac2e44a539f0cbe0ce55cbe6b61d394",
+      "bytes": 197901,
+      "mtimeMs": 1798125656369,
+      "uploadedAt": "2026-12-24T15:31:31.762Z"
+    },
+    "audio/lessons/british_america/lesson_2_b2.mp3": {
+      "sha256": "36799f28facd329eb8a3be61e7737949797e3a1f7a3e1954f83665ca9b6377f3",
+      "md5": "c26a18d342e3686aa3b79dc0cdb7b631",
+      "bytes": 228237,
+      "mtimeMs": 1798125572816,
+      "uploadedAt": "2026-12-24T15:31:31.764Z"
+    },
+    "audio/lessons/british_america/lesson_2_b4.mp3": {
+      "sha256": "5cb6effc70acf281ccfe0b9e6b3b9bf3192930033fb08c36e276de48d12e1d89",
+      "md5": "3f5ee3fc05241b69e15a766822311f09",
+      "bytes": 224301,
+      "mtimeMs": 1798125655408,
+      "uploadedAt": "2026-12-24T15:31:31.774Z"
+    },
+    "audio/lessons/british_america/lesson_2_prologue.mp3": {
+      "sha256": "fe45f156c67e76b8403d95cf14f2bce9d4dcecda2613f97e108f26cb40001d5d",
+      "md5": "5b0fbd00c06bbb597b14f6a16b0254e7",
+      "bytes": 83757,
+      "mtimeMs": 1798125949782,
+      "uploadedAt": "2026-12-24T15:31:31.776Z"
+    },
+    "audio/lessons/british_america/lesson_2_b5.mp3": {
+      "sha256": "52de2e4f952e051a46be0bdde8218777e75b34106384538193f0ca20a6ff6129",
+      "md5": "d515be868720ee195acbd82748200d3d",
+      "bytes": 211629,
+      "mtimeMs": 1798125655918,
+      "uploadedAt": "2026-12-24T15:31:31.793Z"
+    },
+    "audio/lessons/british_america/lesson_3_b5.mp3": {
+      "sha256": "80d4329354efffe4cebb49306b4b2be927b0a6a107a390b62dbcb3505d8f6ac8",
+      "md5": "e92c168792dbaf44643a14ad0d596428",
+      "bytes": 222765,
+      "mtimeMs": 1798125657989,
+      "uploadedAt": "2026-12-24T15:31:31.795Z"
+    },
+    "audio/lessons/british_america/lesson_3_b3.mp3": {
+      "sha256": "8f625ede37576daa820817a43453efd2483aa0dcaba43fd28a6ef656d17069ab",
+      "md5": "10d99d55f5957bc086299d475fc69b7c",
+      "bytes": 224397,
+      "mtimeMs": 1798125657237,
+      "uploadedAt": "2026-12-24T15:31:31.797Z"
+    },
+    "audio/lessons/british_america/lesson_3_prologue.mp3": {
+      "sha256": "1e1d788568026e0358280d1a7d791dfad65a5090f0523eb579eab489b686fa86",
+      "md5": "437f938c0595554d4cb05683f759afea",
+      "bytes": 93837,
+      "mtimeMs": 1798125955292,
+      "uploadedAt": "2026-12-24T15:31:31.829Z"
+    },
+    "audio/lessons/british_america/lesson_3_b4.mp3": {
+      "sha256": "066b5e7e3959a3b0c915c9249c506cdcfb015568e89eb33b04ffe185bd12768f",
+      "md5": "6f56b50c8497e52123f80c932190050e",
+      "bytes": 200109,
+      "mtimeMs": 1798125657602,
+      "uploadedAt": "2026-12-24T15:31:31.843Z"
+    },
+    "audio/lessons/british_america/lesson_3_b2.mp3": {
+      "sha256": "505e45512e691a1210bd150fa233009be3d118efa4728d8986d973339ca750bf",
+      "md5": "a6238ec6705abb5e059c89bfffb6120c",
+      "bytes": 211149,
+      "mtimeMs": 1798125656824,
+      "uploadedAt": "2026-12-24T15:31:31.846Z"
+    },
+    "audio/lessons/british_america/lesson_4_b3.mp3": {
+      "sha256": "d39953ee7b028e490a8f921adfe5c027d95a522325e05d09b5207bcfbf9dfc60",
+      "md5": "04dc488c251468e2cc70a74289350758",
+      "bytes": 183117,
+      "mtimeMs": 1798125659033,
+      "uploadedAt": "2026-12-24T15:31:31.850Z"
+    },
+    "audio/lessons/british_america/lesson_4_prologue.mp3": {
+      "sha256": "6d63d816a025ba9c26f2c7c9897d60a690986d98db55362780ad4178b03b0120",
+      "md5": "f3da54efabc84b42f137f88ea2d97967",
+      "bytes": 101517,
+      "mtimeMs": 1798125956204,
+      "uploadedAt": "2026-12-24T15:31:31.909Z"
+    },
+    "audio/lessons/british_america/lesson_5_b2.mp3": {
+      "sha256": "20ea90a5f8388aa09c51de27f2cc54d3e8330d6e47c4313cb246e4e00afa39c1",
+      "md5": "8bc033e0b044a2ea90415ba42fcf9967",
+      "bytes": 180909,
+      "mtimeMs": 1798125660485,
+      "uploadedAt": "2026-12-24T15:31:31.919Z"
+    },
+    "audio/lessons/british_america/lesson_5_b4.mp3": {
+      "sha256": "cd661abdcef2000dffada126ab61b4d90f44d83964f293085e6d675ed392475c",
+      "md5": "47acd03da22da465e9c2fb92524e310e",
+      "bytes": 198477,
+      "mtimeMs": 1798125699550,
+      "uploadedAt": "2026-12-24T15:31:31.921Z"
+    },
+    "audio/lessons/british_america/lesson_4_b2.mp3": {
+      "sha256": "111e1b5198c6934db095ad60a4cb4c7cb2fcc93d50e682a11c352b0ca32d292e",
+      "md5": "64d2178be291ce0ee5f352ec7be16c37",
+      "bytes": 171789,
+      "mtimeMs": 1798125658690,
+      "uploadedAt": "2026-12-24T15:31:31.924Z"
+    },
+    "audio/lessons/british_america/lesson_4_b4.mp3": {
+      "sha256": "06d1ae1a90151c4db57387d375407f26ee39d3e202a207891ba7928800cee2a6",
+      "md5": "9ddf4e62da4b5495e47f84304b62b5e5",
+      "bytes": 182445,
+      "mtimeMs": 1798125659380,
+      "uploadedAt": "2026-12-24T15:31:31.926Z"
+    },
+    "audio/lessons/british_america/lesson_4_b5.mp3": {
+      "sha256": "23e7f9b8886d132e8c02a30f00722bd0b0928cc9a1873bf93c4f56c8b2f554d9",
+      "md5": "7da804119935eda10fb90f6f79e6228d",
+      "bytes": 193005,
+      "mtimeMs": 1798125659732,
+      "uploadedAt": "2026-12-24T15:31:31.934Z"
+    },
+    "audio/lessons/british_america/lesson_5_prologue.mp3": {
+      "sha256": "fd5b835394a4fcf57e5ac1d1c9c3032993243488e8059a365aae8397bc19483b",
+      "md5": "bfd9b8e0781892640f07091958a4bc32",
+      "bytes": 84429,
+      "mtimeMs": 1798125953242,
+      "uploadedAt": "2026-12-24T15:31:31.940Z"
+    },
+    "audio/lessons/british_america/lesson_6_b1.mp3": {
+      "sha256": "65bfe57595e54693c67ad73cac9f778f6715d55b35ccd959307edc62e6fd7896",
+      "md5": "a8e3e5acf5dc39eb517ed9657ad37eaf",
+      "bytes": 184749,
+      "mtimeMs": 1798125700263,
+      "uploadedAt": "2026-12-24T15:31:31.942Z"
+    },
+    "audio/lessons/british_america/lesson_5_b1.mp3": {
+      "sha256": "9d5155d6bbec4687df70cbccb06a3177ed824fc382e44e90b5d55889abcf4434",
+      "md5": "1c2704009bd4a3986e8e7bf29810315a",
+      "bytes": 193389,
+      "mtimeMs": 1798125660112,
+      "uploadedAt": "2026-12-24T15:31:31.945Z"
+    },
+    "audio/lessons/british_america/lesson_5_b5.mp3": {
+      "sha256": "b79def6f291d594e18ca94c96d17bfe0ac5756bb3f62a0fab79c92ee8918fb95",
+      "md5": "f86739ba9f441ce57442f113f0bceb9f",
+      "bytes": 181485,
+      "mtimeMs": 1798125699893,
+      "uploadedAt": "2026-12-24T15:31:31.960Z"
+    },
+    "audio/lessons/british_america/lesson_4_b1.mp3": {
+      "sha256": "e044c7f2a6df7f948ed5fcc03b5c33a284b5adb466d1d43a4e0a240cdf2b62ee",
+      "md5": "9d17e7f05d7585e83c9abb537b688678",
+      "bytes": 209997,
+      "mtimeMs": 1798125658362,
+      "uploadedAt": "2026-12-24T15:31:31.970Z"
+    },
+    "audio/lessons/british_america/lesson_6_b4.mp3": {
+      "sha256": "ac9194922f0ab863e384ea17c5baee1a1e3e06262547d7c1793fe73413eb15aa",
+      "md5": "a99c078c9ef069f2a455757dafab2b31",
+      "bytes": 196557,
+      "mtimeMs": 1798125701371,
+      "uploadedAt": "2026-12-24T15:31:31.993Z"
+    },
+    "audio/lessons/british_america/lesson_5_b3.mp3": {
+      "sha256": "6065e83a5b8d4e8ff4aebc3a2dd4dff3ce089c47f4bcd2282668222133926975",
+      "md5": "dbc5db15f02a0453d4adfe016697be58",
+      "bytes": 218253,
+      "mtimeMs": 1798125660866,
+      "uploadedAt": "2026-12-24T15:31:32.005Z"
+    },
+    "audio/lessons/british_america/lesson_6_b3.mp3": {
+      "sha256": "e15082e15d476ac75b77c97b36ed1e607a7d3b3881ba7a192bb0bf846752b275",
+      "md5": "1607629e8506d8056a0eb9518bed8e33",
+      "bytes": 212781,
+      "mtimeMs": 1798125701010,
+      "uploadedAt": "2026-12-24T15:31:32.026Z"
+    },
+    "audio/lessons/british_america/lesson_7_b3.mp3": {
+      "sha256": "a40938924bc1fd7b0712b11ff64d3a1a88e4b375ed31a4d6aba967900203be71",
+      "md5": "b626429159cbb470f49e4856fc5baf74",
+      "bytes": 187149,
+      "mtimeMs": 1798125702785,
+      "uploadedAt": "2026-12-24T15:31:32.044Z"
+    },
+    "audio/lessons/british_america/lesson_6_b2.mp3": {
+      "sha256": "c19c4b1be98243f474d88864a5f61c7c9f144188a6aa94e00cd16cabe1a70ec9",
+      "md5": "f7eaa579a7ecc9160b5318abb1af0065",
+      "bytes": 195309,
+      "mtimeMs": 1798125700636,
+      "uploadedAt": "2026-12-24T15:31:32.051Z"
+    },
+    "audio/lessons/british_america/lesson_6_prologue.mp3": {
+      "sha256": "88dee80b15784347177aa7ea7e1199408016dbeffa034658d05a0c020a49b4cf",
+      "md5": "426791ea5daef6c1fda231930d778d5a",
+      "bytes": 90477,
+      "mtimeMs": 1798125954074,
+      "uploadedAt": "2026-12-24T15:31:32.055Z"
+    },
+    "audio/lessons/british_america/lesson_7_b2.mp3": {
+      "sha256": "5e39efaa1602bd9827f93d333dfd65975a7136fa20535064cb119190629f3cbd",
+      "md5": "4d2c92969707509046c451d580186f22",
+      "bytes": 197421,
+      "mtimeMs": 1798125702442,
+      "uploadedAt": "2026-12-24T15:31:32.074Z"
+    },
+    "audio/lessons/british_america/lesson_7_prologue.mp3": {
+      "sha256": "3869a861bad74f1e4f4a6dcae443913f40a3ea4ae3e4a39077bde75a72a97165",
+      "md5": "20d8b45009a3b5a132ee431f17397242",
+      "bytes": 93645,
+      "mtimeMs": 1798125938978,
+      "uploadedAt": "2026-12-24T15:31:32.077Z"
+    },
+    "audio/lessons/british_america/lesson_7_b4.mp3": {
+      "sha256": "fdf33aa19e6d78f09dd5680f479c69ed2204f9bac585c0f727d6386bb9ce58c8",
+      "md5": "c2ea883d48d151dbd0ed848d9dfd4bde",
+      "bytes": 183309,
+      "mtimeMs": 1798125703121,
+      "uploadedAt": "2026-12-24T15:31:32.080Z"
+    },
+    "audio/lessons/british_america/lesson_8_b2.mp3": {
+      "sha256": "9e19b4cbf573c655bb4b6e5377daa8fc136604a2729fa0341b4e8478e7547109",
+      "md5": "06405acbae0f2f9c8f41ffb774a81b35",
+      "bytes": 171501,
+      "mtimeMs": 1798125704153,
+      "uploadedAt": "2026-12-24T15:31:32.088Z"
+    },
+    "audio/lessons/british_america/lesson_6_b5.mp3": {
+      "sha256": "c3bb59fdb7bb12b72f9ef3448bc0e50fe6c47e1634d78511869f43fad21ee08a",
+      "md5": "5ec60bb656c84e7a5c781d85e8fe21c7",
+      "bytes": 191757,
+      "mtimeMs": 1798125701726,
+      "uploadedAt": "2026-12-24T15:31:32.092Z"
+    },
+    "audio/lessons/british_america/lesson_8_b4.mp3": {
+      "sha256": "3c6a9fdb360374a14450cfbee138824d7ec5ed36646a57595c3edbb3a92f9399",
+      "md5": "da8c697741995bebadf7ee7439fe0d59",
+      "bytes": 187917,
+      "mtimeMs": 1798125639279,
+      "uploadedAt": "2026-12-24T15:31:32.104Z"
+    },
+    "audio/lessons/british_america/lesson_7_b1.mp3": {
+      "sha256": "c8069013b336ebc0f06be2d5fe4b2cba7ae8494b9931dfcce89b130ad0a9aa63",
+      "md5": "b3ec09805605ae1c2f04895789485afc",
+      "bytes": 191469,
+      "mtimeMs": 1798125702077,
+      "uploadedAt": "2026-12-24T15:31:32.105Z"
+    },
+    "audio/lessons/british_america/lesson_8_b3.mp3": {
+      "sha256": "3ce911f48e8bb1f032e73fb4b5029674b7a8a07621b9fee4ff53dbe71c45225c",
+      "md5": "61172120d1e8b2a4757e5ed2f1224ae8",
+      "bytes": 175053,
+      "mtimeMs": 1798125704487,
+      "uploadedAt": "2026-12-24T15:31:32.150Z"
+    },
+    "audio/lessons/british_america/lesson_8_prologue.mp3": {
+      "sha256": "21fe020fa5248fab0ecb05a66535253eae6b52217db9dfc24cd300603cb0d587",
+      "md5": "9cfd87cf7d406347632c33a668482630",
+      "bytes": 93069,
+      "mtimeMs": 1798125940015,
+      "uploadedAt": "2026-12-24T15:31:32.161Z"
+    },
+    "audio/lessons/british_america/lesson_8_b1.mp3": {
+      "sha256": "3a1ee6853e2515d3f3919f7dc3761e0ad014101059946e911ae857cb79f0dc3a",
+      "md5": "7d5ee786a0674bc14b4d65aa8ccd3e4b",
+      "bytes": 206157,
+      "mtimeMs": 1798125703833,
+      "uploadedAt": "2026-12-24T15:31:32.163Z"
+    },
+    "audio/lessons/british_america/lesson_9_b1.mp3": {
+      "sha256": "14192604b06cafd15343df8aab5c21f484a469336bff8c16fa9a751c77b6eef0",
+      "md5": "5df25235d77c8218c718f320b1823bd8",
+      "bytes": 186285,
+      "mtimeMs": 1798125639963,
+      "uploadedAt": "2026-12-24T15:31:32.168Z"
+    },
+    "audio/lessons/british_america/lesson_7_b5.mp3": {
+      "sha256": "ed23c86c355151e6fe20fef7daa24fa0634722a3267e72065dcedc6cbb19fc70",
+      "md5": "a1a4dec334fe865e7c7d4d674954f773",
+      "bytes": 187437,
+      "mtimeMs": 1798125703463,
+      "uploadedAt": "2026-12-24T15:31:32.186Z"
+    },
+    "audio/lessons/british_america/lesson_9_b3.mp3": {
+      "sha256": "dac8d465c2808a593b4142175291631e5978a25cbddc5ea008e7c80a8cfab957",
+      "md5": "e32e1c4f59a10fc5b2d6284a7afef9be",
+      "bytes": 211437,
+      "mtimeMs": 1798125640745,
+      "uploadedAt": "2026-12-24T15:31:32.189Z"
+    },
+    "audio/lessons/british_america/lesson_9_b4.mp3": {
+      "sha256": "90cb3bac03108364d4c3d65b2e5e6aa67b7876daef4164a1461ce20fc2ecc7b4",
+      "md5": "87bc40cb7456df13107baa12510fe44f",
+      "bytes": 184269,
+      "mtimeMs": 1798125641086,
+      "uploadedAt": "2026-12-24T15:31:32.204Z"
+    },
+    "audio/sources/british_america/lesson_1_sB.mp3": {
+      "sha256": "93b748dbbde5f95c812b7c2e6f6208139c7e6b0a043e70d8001949e3a2702bb2",
+      "md5": "9dd8c5b58d79fdfa16fbdd6c8db6785e",
+      "bytes": 82797,
+      "mtimeMs": 1798126071254,
+      "uploadedAt": "2026-12-24T15:31:32.210Z"
+    },
+    "audio/lessons/british_america/lesson_9_prologue.mp3": {
+      "sha256": "8bf9899c72032996eeb6ebee80923c6d6d9071e7efd7a077d6a270e3d8475042",
+      "md5": "b45c49d576497e6519a794936ed69511",
+      "bytes": 94797,
+      "mtimeMs": 1798125940973,
+      "uploadedAt": "2026-12-24T15:31:32.215Z"
+    },
+    "audio/sources/british_america/lesson_1_sD.mp3": {
+      "sha256": "0f7b67fb42b3e128fda9a328ff6e1ed94edba4ab6fc5963cce48abd9bb4fa110",
+      "md5": "fac06370acf2b27fb8d7ffe734212772",
+      "bytes": 93069,
+      "mtimeMs": 1798126071528,
+      "uploadedAt": "2026-12-24T15:31:32.231Z"
+    },
+    "audio/lessons/british_america/lesson_8_b5.mp3": {
+      "sha256": "81341d6b55fb8172fb9aa165c5cc10fc32ee531cde7c0bb28e1926af8fdcf807",
+      "md5": "c81ff208b38616e9e26983b6bdb98e1c",
+      "bytes": 177837,
+      "mtimeMs": 1798125639617,
+      "uploadedAt": "2026-12-24T15:31:32.240Z"
+    },
+    "audio/sources/british_america/lesson_1_sC.mp3": {
+      "sha256": "0cc37ae91406d952ae5152ec2fce39d05d5caafe7787d551813358b9eee06155",
+      "md5": "ada83b9390eeb5601816cd2fce8aae71",
+      "bytes": 70989,
+      "mtimeMs": 1798125949351,
+      "uploadedAt": "2026-12-24T15:31:32.245Z"
+    },
+    "audio/lessons/british_america/timings.json": {
+      "sha256": "b5809b936a00f690e0825a2aed1b564d361326438fb39ff15f963b3f4036bbde",
+      "md5": "73e4c7a4f5caa699fab5e606b0330fd3",
+      "bytes": 28856,
+      "mtimeMs": 1798126076143,
+      "uploadedAt": "2026-12-24T15:31:32.247Z"
+    },
+    "audio/lessons/british_america/lesson_9_b2.mp3": {
+      "sha256": "24bebe0cdb706c26dfea41218b3571f44a7439142b285a7e8860fa9e1ef5552b",
+      "md5": "5c721054889488d01e1cad36cd7d2afd",
+      "bytes": 186669,
+      "mtimeMs": 1798125640360,
+      "uploadedAt": "2026-12-24T15:31:32.267Z"
+    },
+    "audio/sources/british_america/lesson_1_sA.mp3": {
+      "sha256": "01dcf91bf7783b7f39909818b45553ca60071b0d5a7aca7e0785dbef04e41be1",
+      "md5": "d644fafe18347aa6076633a73a3521f8",
+      "bytes": 90573,
+      "mtimeMs": 1798125949148,
+      "uploadedAt": "2026-12-24T15:31:32.276Z"
+    },
+    "audio/sources/british_america/lesson_10_sB.mp3": {
+      "sha256": "c1e8160ea2db238cda13d8b2c77623ba4949aafc4d3e2fefe6dfc8b35385739c",
+      "md5": "362520966bdeadfaf11a74559fdfbb14",
+      "bytes": 63213,
+      "mtimeMs": 1798125943579,
+      "uploadedAt": "2026-12-24T15:31:32.285Z"
+    },
+    "audio/sources/british_america/lesson_1_sE.mp3": {
+      "sha256": "2765fc4e651ce15dca2205f49faad54930e40edfa920874517b82a92191d81ac",
+      "md5": "a8c94665fe75eff369eec0aa703a7630",
+      "bytes": 67821,
+      "mtimeMs": 1798125949555,
+      "uploadedAt": "2026-12-24T15:31:32.298Z"
+    },
+    "audio/sources/british_america/lesson_10_sC.mp3": {
+      "sha256": "440671fd0c240be6a99b3e2259a42f19857b90bab83dbd20395fedb1b87e552f",
+      "md5": "d0c8ed4989d5ab36e316de247da0cdc4",
+      "bytes": 68013,
+      "mtimeMs": 1798125943791,
+      "uploadedAt": "2026-12-24T15:31:32.300Z"
+    },
+    "audio/sources/british_america/lesson_10_sD.mp3": {
+      "sha256": "ab11cd2c9e79cc97d4b89ad38c9d04ea007ecca944e54d8ac6e08fb4ef1a2503",
+      "md5": "263a6021418aafb0634c1d67efd8496c",
+      "bytes": 68493,
+      "mtimeMs": 1798126061751,
+      "uploadedAt": "2026-12-24T15:31:32.304Z"
+    },
+    "audio/lessons/british_america/lesson_9_b5.mp3": {
+      "sha256": "cfd1f185541442cd281c08ea172b632249c6de49adf11d328ac70b06eba5e2f7",
+      "md5": "18d8ccded0103c5943927c9159c9a85c",
+      "bytes": 208653,
+      "mtimeMs": 1798125641464,
+      "uploadedAt": "2026-12-24T15:31:32.306Z"
+    },
+    "audio/sources/british_america/lesson_11_sA.mp3": {
+      "sha256": "6c7cead29ccb60e28f7ba8dcb27d925f0fa4bec5af545cc05f6320e2b660ea1b",
+      "md5": "ba64b4ca34ede0d811d7400525ab580e",
+      "bytes": 65901,
+      "mtimeMs": 1798125946650,
+      "uploadedAt": "2026-12-24T15:31:32.307Z"
+    },
+    "audio/sources/british_america/lesson_10_sA.mp3": {
+      "sha256": "c1d4a89ff95a1e46fb22dfbcc00026a125456cbd2531d1c5330f563f5101c23e",
+      "md5": "2472b7946045e5d46cdc9c1db4fe8d61",
+      "bytes": 64461,
+      "mtimeMs": 1798125943385,
+      "uploadedAt": "2026-12-24T15:31:32.315Z"
+    },
+    "audio/sources/british_america/lesson_11_sC.mp3": {
+      "sha256": "442ecfcf093263f004f7874eb38facfcffa88cef6b5cab895468208ecbdc24ab",
+      "md5": "7b740799faa7018244baaced78b4463d",
+      "bytes": 74253,
+      "mtimeMs": 1798125946863,
+      "uploadedAt": "2026-12-24T15:31:32.345Z"
+    },
+    "audio/sources/british_america/lesson_10_sE.mp3": {
+      "sha256": "b02bc5550d87e072b66b9b211e524757f2dbe0c9cceaae30ab6d6b2a27da1ce8",
+      "md5": "c650a98e5b4b10f4941ebaa65cafd729",
+      "bytes": 38541,
+      "mtimeMs": 1798125943962,
+      "uploadedAt": "2026-12-24T15:31:32.354Z"
+    },
+    "audio/sources/british_america/lesson_11_sE.mp3": {
+      "sha256": "8916423af2a1b26efd8f2439f11126a65308e16de1deb11c222e2768c22a795c",
+      "md5": "d17e5b2cff9693758f3d53f03e4f8999",
+      "bytes": 64365,
+      "mtimeMs": 1798126062430,
+      "uploadedAt": "2026-12-24T15:31:32.355Z"
+    },
+    "audio/sources/british_america/lesson_11_sD.mp3": {
+      "sha256": "6e387860ab3b0e00a2c3b5b4b1aab89c4b44b579782a3328ef8645ab1c4134c6",
+      "md5": "176e9256630ec3356d2dd9c095442b5f",
+      "bytes": 72909,
+      "mtimeMs": 1798126062210,
+      "uploadedAt": "2026-12-24T15:31:32.356Z"
+    },
+    "audio/sources/british_america/lesson_11_sB.mp3": {
+      "sha256": "febca8f4a3222c7dbe6a64197fbcd04a538d09ade7d87f70c058bd9d7b31f2b0",
+      "md5": "c83c7b5c2959e5b541e618f24ebf65f6",
+      "bytes": 65709,
+      "mtimeMs": 1798126061976,
+      "uploadedAt": "2026-12-24T15:31:32.372Z"
+    },
+    "audio/sources/british_america/lesson_12_sB.mp3": {
+      "sha256": "379412fa3435791806c9f17a1a5a07aa8b896d40450c18cd8859b144ec5d2eed",
+      "md5": "8fbab870477048b3a0b12fe239d461e0",
+      "bytes": 69069,
+      "mtimeMs": 1798126062678,
+      "uploadedAt": "2026-12-24T15:31:32.379Z"
+    },
+    "audio/sources/british_america/lesson_13_sE.mp3": {
+      "sha256": "4e5d07d9b23eac6ae05a3beb56eaceb080c473247e6fad4be2af3f1e13ae20fe",
+      "md5": "7851e3b265a5e7d7be84a47269d500af",
+      "bytes": 63597,
+      "mtimeMs": 1798125945210,
+      "uploadedAt": "2026-12-24T15:31:32.410Z"
+    },
+    "audio/sources/british_america/lesson_12_sC.mp3": {
+      "sha256": "47475da5db6cf69799bcb2ca7831b2e3bae7b2771076dadaf4ecf9b65ac44f35",
+      "md5": "0543c7f1d18e74594df58aa34ff575c3",
+      "bytes": 60237,
+      "mtimeMs": 1798125947510,
+      "uploadedAt": "2026-12-24T15:31:32.413Z"
+    },
+    "audio/sources/british_america/lesson_13_sC.mp3": {
+      "sha256": "8e8cd93da99bbe236dcd62d7659d323533a5691e28261ab6a1e3270a0c49639c",
+      "md5": "36b4ac79d6fb8170f759025ef4eb8716",
+      "bytes": 46509,
+      "mtimeMs": 1798125944986,
+      "uploadedAt": "2026-12-24T15:31:32.416Z"
+    },
+    "audio/sources/british_america/lesson_13_sB.mp3": {
+      "sha256": "e683a70e54ac3f5a8d0a1ab31f91c0e3fb23c4867d621cfff43852f1e6143ce3",
+      "md5": "2040b8cd906ccc718d9b9877e3c63af9",
+      "bytes": 76173,
+      "mtimeMs": 1798125944812,
+      "uploadedAt": "2026-12-24T15:31:32.427Z"
+    },
+    "audio/sources/british_america/lesson_12_sD.mp3": {
+      "sha256": "3446c5262f5910c5f960ff05cbd36132f222a0f68db8763a477c1f0ca06ee546",
+      "md5": "816a9408290136e378962fd6d6f671c3",
+      "bytes": 73773,
+      "mtimeMs": 1798126065087,
+      "uploadedAt": "2026-12-24T15:31:32.429Z"
+    },
+    "audio/sources/british_america/lesson_12_sE.mp3": {
+      "sha256": "89f57a42616cb756469e44327c5444e955f0706b44709a0b81c07b1c52c5497c",
+      "md5": "1751185f680ab00b7ea0f020ab6319b4",
+      "bytes": 67341,
+      "mtimeMs": 1798125947713,
+      "uploadedAt": "2026-12-24T15:31:32.456Z"
+    },
+    "audio/sources/british_america/lesson_14_sA.mp3": {
+      "sha256": "2a4c0f34ce379cad265d64b10068aa9c96e318688e4fe280791872d755ee883b",
+      "md5": "f6c80181956336fb8c99995cb5ce35a0",
+      "bytes": 72909,
+      "mtimeMs": 1798125945706,
+      "uploadedAt": "2026-12-24T15:31:32.463Z"
+    },
+    "audio/sources/british_america/lesson_14_sD.mp3": {
+      "sha256": "0e4400b77de502ce26d00376888746048aa5753bb59f15bb818955878ac53d5e",
+      "md5": "2532c930164cb1471b218dfe176a40ea",
+      "bytes": 66477,
+      "mtimeMs": 1798126065863,
+      "uploadedAt": "2026-12-24T15:31:32.468Z"
+    },
+    "audio/sources/british_america/lesson_13_sD.mp3": {
+      "sha256": "965080e218c0f4ac334790dd26ce86d11625c2f7bed230c6cfcef34e8ddce68a",
+      "md5": "7a162bdda0845f4979555fe3cfaacc70",
+      "bytes": 58893,
+      "mtimeMs": 1798126065356,
+      "uploadedAt": "2026-12-24T15:31:32.469Z"
+    },
+    "audio/sources/british_america/lesson_12_sA.mp3": {
+      "sha256": "c69947b9c0fd9d94c277566149f6d08a96af3450937d1f463a85f15697c170d0",
+      "md5": "f321ed58048c124c2429c656ad606a0f",
+      "bytes": 61389,
+      "mtimeMs": 1798125947295,
+      "uploadedAt": "2026-12-24T15:31:32.471Z"
+    },
+    "audio/sources/british_america/lesson_14_sC.mp3": {
+      "sha256": "34331195dac1ff7d90f0acb5d89b3a7feb40f466bb3299a924ff97d4e8560067",
+      "md5": "2165e10ea1233d24a59195dec9894b55",
+      "bytes": 65901,
+      "mtimeMs": 1798125945903,
+      "uploadedAt": "2026-12-24T15:31:32.474Z"
+    },
+    "audio/sources/british_america/lesson_14_sB.mp3": {
+      "sha256": "9c2271ef89bc62203c8b87ad3df22626eb15bce6b94aebe76f1f3fa1565449ac",
+      "md5": "4771434a4f180b901d698a3f7ca33d6a",
+      "bytes": 64749,
+      "mtimeMs": 1798126065615,
+      "uploadedAt": "2026-12-24T15:31:32.481Z"
+    },
+    "audio/sources/british_america/lesson_15_sB.mp3": {
+      "sha256": "c5f4f4816fb2e8c620a70fc03119f0573bfc0736b4012a4939aff8d1a3e3860c",
+      "md5": "2296057806730d73170c24f5a6dcdcd8",
+      "bytes": 56301,
+      "mtimeMs": 1798126066088,
+      "uploadedAt": "2026-12-24T15:31:32.485Z"
+    },
+    "audio/sources/british_america/lesson_15_sA.mp3": {
+      "sha256": "892b40798881e0fa585ca103c9bc6ae552557e60129019f16f0214a869e6fbb9",
+      "md5": "92064753c4bfb94040088f79f634d2fa",
+      "bytes": 54093,
+      "mtimeMs": 1798125951129,
+      "uploadedAt": "2026-12-24T15:31:32.496Z"
+    },
+    "audio/sources/british_america/lesson_14_sE.mp3": {
+      "sha256": "5a048cef32028088d2cbcbe92078a99726f3ad538ef018342b9deb1dbe8a1e03",
+      "md5": "dcf560602320b5587a24e7fd201d16e3",
+      "bytes": 62253,
+      "mtimeMs": 1798125946100,
+      "uploadedAt": "2026-12-24T15:31:32.527Z"
+    },
+    "audio/sources/british_america/lesson_13_sA.mp3": {
+      "sha256": "5efb867bb444e39ffe767d15561a93dedca2a977051925bd2273a1e873531277",
+      "md5": "8dd414338226142f8cd7a1e04b3bd322",
+      "bytes": 72333,
+      "mtimeMs": 1798125944598,
+      "uploadedAt": "2026-12-24T15:31:32.546Z"
+    },
+    "audio/sources/british_america/lesson_16_sA.mp3": {
+      "sha256": "4d27d9842145a8be7cb26164c015af43b9d0f3d1a81dd44d8f455f0e08b5959c",
+      "md5": "b90de4a433b413c9dc815e4f0cff138c",
+      "bytes": 64557,
+      "mtimeMs": 1798125951966,
+      "uploadedAt": "2026-12-24T15:31:32.566Z"
+    },
+    "audio/sources/british_america/lesson_16_sD.mp3": {
+      "sha256": "be79c5db131045bc973196ee36921cca700ed79cd45cdbbeac6d2bb13a11684d",
+      "md5": "fbfeed73865d2ea4435f0350b7f90fea",
+      "bytes": 68685,
+      "mtimeMs": 1798126066856,
+      "uploadedAt": "2026-12-24T15:31:32.570Z"
+    },
+    "audio/sources/british_america/lesson_15_sC.mp3": {
+      "sha256": "13602b23f98fdee7d7400693cf6017f282ffd0a8d15567635e60eb852b5137f0",
+      "md5": "78926b0e028ef70dfc342312256e07c7",
+      "bytes": 55917,
+      "mtimeMs": 1798125951314,
+      "uploadedAt": "2026-12-24T15:31:32.574Z"
+    },
+    "audio/sources/british_america/lesson_15_sE.mp3": {
+      "sha256": "fd96983497e05c9235eef83028aadcac175362705e33955d6d00d43b666bd6f6",
+      "md5": "74affdeabaeadb9df7bfd856315de350",
+      "bytes": 62349,
+      "mtimeMs": 1798125951512,
+      "uploadedAt": "2026-12-24T15:31:32.575Z"
+    },
+    "audio/sources/british_america/lesson_16_sE.mp3": {
+      "sha256": "1c033f4ed00be1c2ed79788d7af9a3f08ab320fc70ec9f9a08ddbb79d332bfd6",
+      "md5": "d100a9658c02ffb308097730000080a7",
+      "bytes": 56877,
+      "mtimeMs": 1798125952370,
+      "uploadedAt": "2026-12-24T15:31:32.586Z"
+    },
+    "audio/sources/british_america/lesson_16_sB.mp3": {
+      "sha256": "88e7216695cf42a25708e9f6b70dffc6b97abb28a7fce194d9f51921428c22e2",
+      "md5": "b9dfa88c9751d9a3ffa9bc6e62be2a30",
+      "bytes": 73485,
+      "mtimeMs": 1798126066615,
+      "uploadedAt": "2026-12-24T15:31:32.601Z"
+    },
+    "audio/sources/british_america/lesson_2_sB.mp3": {
+      "sha256": "4d28237b4b33c7a92b35c6c5b61e7e6a1b44404f3cd3fca8bdfdfbc221de5a40",
+      "md5": "09f38c28ad83e0ac754354d4789a7458",
+      "bytes": 58989,
+      "mtimeMs": 1798126071751,
+      "uploadedAt": "2026-12-24T15:31:32.603Z"
+    },
+    "audio/sources/british_america/lesson_16_sC.mp3": {
+      "sha256": "380a1ee2ecb5bfaa675ea01ada7cf865599c32b9b920a1d08a98880a1f33359d",
+      "md5": "81805f12b6e313232ad99a1d6c6ad23f",
+      "bytes": 51501,
+      "mtimeMs": 1798125952183,
+      "uploadedAt": "2026-12-24T15:31:32.608Z"
+    },
+    "audio/sources/british_america/lesson_2_sD.mp3": {
+      "sha256": "a9c34a3664d12d81686c3681fce39f9e07b6a6692cecb77d871492f4c3ee2694",
+      "md5": "a6a4e1ea0fb4eaad42598bea658c4385",
+      "bytes": 67053,
+      "mtimeMs": 1798126071975,
+      "uploadedAt": "2026-12-24T15:31:32.639Z"
+    },
+    "audio/sources/british_america/lesson_3_sB.mp3": {
+      "sha256": "9933f604ff2d16758389811da12455222cd988091463b7eaab149c86abd4eb98",
+      "md5": "7bf694f2e03b99fd4a004b09ba30e64d",
+      "bytes": 80109,
+      "mtimeMs": 1798126072215,
+      "uploadedAt": "2026-12-24T15:31:32.641Z"
+    },
+    "audio/sources/british_america/lesson_2_sA.mp3": {
+      "sha256": "0e5c7af62de7121a251bcc447486750735c803321b9a9d13600f33f6a1cecf17",
+      "md5": "fac46fc2eace42bc5574015dc3b6800f",
+      "bytes": 72237,
+      "mtimeMs": 1798125949986,
+      "uploadedAt": "2026-12-24T15:31:32.647Z"
+    },
+    "audio/sources/british_america/lesson_3_sC.mp3": {
+      "sha256": "7d2c327e9dac1056cd08a0eb431a260d6a1cd2fcec84a0842bb449e4f7c3fbce",
+      "md5": "0c86ace170c5dd4230150c984cb90652",
+      "bytes": 88749,
+      "mtimeMs": 1798125955752,
+      "uploadedAt": "2026-12-24T15:31:32.656Z"
+    },
+    "audio/sources/british_america/lesson_2_sC.mp3": {
+      "sha256": "5a2cf00a0858c764f3a996686c65ab2b044cff094f003ede00245ff49e4a87fe",
+      "md5": "1a3097d2a1c6e64ceac53f28eb9e2e9e",
+      "bytes": 70797,
+      "mtimeMs": 1798125950217,
+      "uploadedAt": "2026-12-24T15:31:32.662Z"
+    },
+    "audio/sources/british_america/lesson_15_sD.mp3": {
+      "sha256": "1813cbae7556145b367f5c1ad4bd3fe7b4634011feccfd3cd62f9279495953ae",
+      "md5": "2768bf096cad0c9e3e355dcd1f02520d",
+      "bytes": 59757,
+      "mtimeMs": 1798126066347,
+      "uploadedAt": "2026-12-24T15:31:32.679Z"
+    },
+    "audio/sources/british_america/lesson_3_sD.mp3": {
+      "sha256": "dad2cb6622b3141bc6f597e5ae4efd23393c9b682a3edcd23ae1498ea6ffee06",
+      "md5": "7ca916c50fed7135d57834f341ed4764",
+      "bytes": 66861,
+      "mtimeMs": 1798126072440,
+      "uploadedAt": "2026-12-24T15:31:32.698Z"
+    },
+    "audio/sources/british_america/lesson_4_sA.mp3": {
+      "sha256": "0a8331100f7eab76667abdb7f719e398fde21bc2fcb91f34cc186d72b24ac093",
+      "md5": "b83544a1347de501c6b28d427ef23833",
+      "bytes": 64749,
+      "mtimeMs": 1798125956407,
+      "uploadedAt": "2026-12-24T15:31:32.700Z"
+    },
+    "audio/sources/british_america/lesson_3_sE.mp3": {
+      "sha256": "b88f8c5a47e2b6f0ee996172866354fa0412af96645c2db77f6ffaeeb7696b4d",
+      "md5": "a1f6cc5e8ab6798175f67c2c09d14d0e",
+      "bytes": 72909,
+      "mtimeMs": 1798125955964,
+      "uploadedAt": "2026-12-24T15:31:32.709Z"
+    },
+    "audio/sources/british_america/lesson_4_sB.mp3": {
+      "sha256": "3480b21b7db77d683084cf17139a44f585643b979a54f944ee52b2f1b7f932f9",
+      "md5": "d97e3139315766f334860469ff6ed8fe",
+      "bytes": 67629,
+      "mtimeMs": 1798126072677,
+      "uploadedAt": "2026-12-24T15:31:32.710Z"
+    },
+    "audio/sources/british_america/lesson_4_sC.mp3": {
+      "sha256": "eb624714054b1027326e7e5aba1f6e8f2c61d34f8ef4008c4734d6a115044127",
+      "md5": "cbb3f0b321204f838745fa40e364494e",
+      "bytes": 67821,
+      "mtimeMs": 1798125956616,
+      "uploadedAt": "2026-12-24T15:31:32.713Z"
+    },
+    "audio/sources/british_america/lesson_4_sD.mp3": {
+      "sha256": "213c5b10678dc3ffea14bcbb81586cea825e70d8c7966d77488f7598f3cb0cfe",
+      "md5": "ea19d3c32f3077ac5ee32cd57036e67f",
+      "bytes": 52941,
+      "mtimeMs": 1798126072890,
+      "uploadedAt": "2026-12-24T15:31:32.727Z"
+    },
+    "audio/sources/british_america/lesson_3_sA.mp3": {
+      "sha256": "ed8ecca36ceaf2cfa272a2eae204b74d2dfe0da17d3f4746dfafc6a96f0433b2",
+      "md5": "6f2d43c185521c9ecd560b5520bb478b",
+      "bytes": 74541,
+      "mtimeMs": 1798125955519,
+      "uploadedAt": "2026-12-24T15:31:32.734Z"
+    },
+    "audio/sources/british_america/lesson_2_sE.mp3": {
+      "sha256": "e2a6839b85f422ca065a8e4ac3f81183d38cf64a05b0d884ae2f7be35287fbd5",
+      "md5": "8274f515509ea9913b24b87c66faa947",
+      "bytes": 64365,
+      "mtimeMs": 1798125950433,
+      "uploadedAt": "2026-12-24T15:31:32.736Z"
+    },
+    "audio/sources/british_america/lesson_5_sA.mp3": {
+      "sha256": "5da7b20d0404f1b5a12da8d5405bed6177ddb4c1fc837d33bba322338b0c1ed1",
+      "md5": "95e69d725111795448e0b5b65203d38a",
+      "bytes": 57261,
+      "mtimeMs": 1798125953429,
+      "uploadedAt": "2026-12-24T15:31:32.762Z"
+    },
+    "audio/sources/british_america/lesson_5_sC.mp3": {
+      "sha256": "fc8065523aedcde3c31ee04b0a70ae2de3151a9600b7dccdf08c2f648aa0bd08",
+      "md5": "bd97666643eba921bd78ce311afa6a9b",
+      "bytes": 76365,
+      "mtimeMs": 1798125953645,
+      "uploadedAt": "2026-12-24T15:31:32.763Z"
+    },
+    "audio/sources/british_america/lesson_5_sD.mp3": {
+      "sha256": "3760e122a0703f1f618877ad667a26877b71049c06e76b679914ee1ee1e844e3",
+      "md5": "390158cc4ae75e57b54b991287939d70",
+      "bytes": 59565,
+      "mtimeMs": 1798126073412,
+      "uploadedAt": "2026-12-24T15:31:32.770Z"
+    },
+    "audio/sources/british_america/lesson_6_sA.mp3": {
+      "sha256": "c80d3c823fd5279a87043c8e19cb6a9d8ce872c36feea3b5966a1cc6eec16ae7",
+      "md5": "7e99f569398757af29b3bbe52b593c2d",
+      "bytes": 49197,
+      "mtimeMs": 1798125954262,
+      "uploadedAt": "2026-12-24T15:31:32.773Z"
+    },
+    "audio/sources/british_america/lesson_4_sE.mp3": {
+      "sha256": "05969efea35e804bab66c3cb17dc935be089111adb3db9b4c61f3710c4c1d0b3",
+      "md5": "7a6c0100f610f6211227f1a860c9c996",
+      "bytes": 74541,
+      "mtimeMs": 1798125956828,
+      "uploadedAt": "2026-12-24T15:31:32.774Z"
+    },
+    "audio/sources/british_america/lesson_5_sE.mp3": {
+      "sha256": "f0b618d31e39ec5fa7a2cb2389931d81dd74b1b66b7cf70d86bcd99148364ff3",
+      "md5": "2bce6530b73997cd94f18a5192d116a7",
+      "bytes": 62541,
+      "mtimeMs": 1798125953843,
+      "uploadedAt": "2026-12-24T15:31:32.793Z"
+    },
+    "audio/sources/british_america/lesson_5_sB.mp3": {
+      "sha256": "d2cd12a49c274613439aa34f98fdc0982bdc6540f86f0f8ae3faf45f6a3f3af6",
+      "md5": "4bd65ba0faed1b1cbefdc718f5024307",
+      "bytes": 62541,
+      "mtimeMs": 1798126073202,
+      "uploadedAt": "2026-12-24T15:31:32.802Z"
+    },
+    "audio/sources/british_america/lesson_6_sC.mp3": {
+      "sha256": "89152665eb7e7e4a9de6a1de89e950d336bf5633fbbe4f02f4392f7566d94c32",
+      "md5": "5c4aac48c507e05dfbce3f5a89e441f9",
+      "bytes": 62445,
+      "mtimeMs": 1798125954461,
+      "uploadedAt": "2026-12-24T15:31:32.815Z"
+    },
+    "audio/sources/british_america/lesson_7_sA.mp3": {
+      "sha256": "24e721fa4d9d2473f8b05a86234e5214e23ca36efb7c489ac367321f515a8506",
+      "md5": "ceb073a53dd68404e9b86dd2a113ac4f",
+      "bytes": 64941,
+      "mtimeMs": 1798125939484,
+      "uploadedAt": "2026-12-24T15:31:32.839Z"
+    },
+    "audio/sources/british_america/lesson_6_sB.mp3": {
+      "sha256": "c5bd86815a018426396dc5f5f8c01eb24afd4964d9e4564e71a3b57e65dc5924",
+      "md5": "6b32bc9a02458bb13ecbffa6fa400ea0",
+      "bytes": 74829,
+      "mtimeMs": 1798126073650,
+      "uploadedAt": "2026-12-24T15:31:32.858Z"
+    },
+    "audio/sources/british_america/lesson_6_sD.mp3": {
+      "sha256": "0a126744eaccc962c488e1d5914064d6b604ee7b6ed9804ac01aef119500f484",
+      "md5": "a06425c8ca2a2d97dd72e9006573a953",
+      "bytes": 68877,
+      "mtimeMs": 1798126073885,
+      "uploadedAt": "2026-12-24T15:31:32.859Z"
+    },
+    "audio/sources/british_america/lesson_7_sD.mp3": {
+      "sha256": "effdca4d0563e438e4373d23f18cb5246a7c08f043037cfe46941a45f4fc585a",
+      "md5": "ade64fb1ed3d58d2a0241ca6e2d2afd7",
+      "bytes": 104685,
+      "mtimeMs": 1798126074608,
+      "uploadedAt": "2026-12-24T15:31:32.860Z"
+    },
+    "audio/sources/british_america/lesson_7_sB.mp3": {
+      "sha256": "47d955205dcfd465b292aa66e9c38fc41a328b833a3e84449ea1d5b1741640e7",
+      "md5": "70e615c0caee2f0588259e2a52563214",
+      "bytes": 53133,
+      "mtimeMs": 1798126074095,
+      "uploadedAt": "2026-12-24T15:31:32.864Z"
+    },
+    "audio/sources/british_america/lesson_6_sE.mp3": {
+      "sha256": "7c9b405b994d90f92a4ea63e7d5d51a0bab3f26185fa84bbada9ef1d619ab26f",
+      "md5": "244d1ab67e4e0c6fd8771679689635f8",
+      "bytes": 51693,
+      "mtimeMs": 1798125954645,
+      "uploadedAt": "2026-12-24T15:31:32.881Z"
+    },
+    "audio/sources/british_america/lesson_7_sE.mp3": {
+      "sha256": "c1e756cc2fee37ba944b5b46c07a440c9850f67d520d774b6a6c9fb86617fb24",
+      "md5": "abd1d8d2bfbca317c15a22381447563d",
+      "bytes": 53325,
+      "mtimeMs": 1798125939717,
+      "uploadedAt": "2026-12-24T15:31:32.886Z"
+    },
+    "audio/sources/british_america/lesson_8_sD.mp3": {
+      "sha256": "2f2305d92955a451768e076602881520d36cf6740d09d50eb3f5e6b09b4d2756",
+      "md5": "e064b27f256057e6872d2b2c25958903",
+      "bytes": 70701,
+      "mtimeMs": 1798126061070,
+      "uploadedAt": "2026-12-24T15:31:32.889Z"
+    },
+    "audio/sources/british_america/lesson_8_sE.mp3": {
+      "sha256": "b27475d71811be11c4ebc571d76920cea2599c651a0c27ecab25973ce83a1d18",
+      "md5": "5f08177855f4fbf5d5241bd742689930",
+      "bytes": 67149,
+      "mtimeMs": 1798125940733,
+      "uploadedAt": "2026-12-24T15:31:32.892Z"
+    },
+    "audio/sources/british_america/lesson_8_sB.mp3": {
+      "sha256": "e5f2fc7996234f76416877314882a9d3820946cdb336a5ab09460c40db09a51e",
+      "md5": "85677d6ade68a976c283c45948375a14",
+      "bytes": 63789,
+      "mtimeMs": 1798126074818,
+      "uploadedAt": "2026-12-24T15:31:32.896Z"
+    },
+    "audio/sources/british_america/lesson_8_sA.mp3": {
+      "sha256": "563dc8b225f5784e42f573d13615a7dff81a0b985701d1ba9cc9f967ef237c9c",
+      "md5": "2833331f4580ad79a40e4773b97949d8",
+      "bytes": 58509,
+      "mtimeMs": 1798125940270,
+      "uploadedAt": "2026-12-24T15:31:32.900Z"
+    },
+    "audio/sources/british_america/lesson_9_sA.mp3": {
+      "sha256": "b7eaacb9615fa0ff71503459d032153d5eb1b95b6e7c050048421090b053aaa9",
+      "md5": "fccfc89ad3e96428bd8aaa05399516a9",
+      "bytes": 53325,
+      "mtimeMs": 1798125942554,
+      "uploadedAt": "2026-12-24T15:31:32.906Z"
+    },
+    "audio/sources/british_america/lesson_7_sC.mp3": {
+      "sha256": "1729c33e93a33b18f183b2f84fafeaafa69f56b9cce768e67f6d9064bce867c9",
+      "md5": "2fa3c4521844f6448d0edbf2f617757d",
+      "bytes": 70797,
+      "mtimeMs": 1798126074331,
+      "uploadedAt": "2026-12-24T15:31:32.929Z"
+    },
+    "audio/sources/british_america/lesson_8_sC.mp3": {
+      "sha256": "c32a9f3f7c9fb684869a8de9817f1794a82e1dc60781931e1681e9b31c334e1f",
+      "md5": "b9da5f1ec67905f3fc925cd7d9483edd",
+      "bytes": 65229,
+      "mtimeMs": 1798125940526,
+      "uploadedAt": "2026-12-24T15:31:32.930Z"
+    },
+    "audio/sources/british_america/lesson_9_sD.mp3": {
+      "sha256": "fb00cfda30d51c8481efb82853c307d19e1d61a1673c49e18afecf20620f612a",
+      "md5": "b6345b52e73863846d096959c4429f58",
+      "bytes": 64173,
+      "mtimeMs": 1798126061524,
+      "uploadedAt": "2026-12-24T15:31:32.959Z"
+    },
+    "audio/sources/british_america/lesson_9_sB.mp3": {
+      "sha256": "86761f29fe360a6fa9d839f36e2fe4ae7bbc4972b76fdb303322500f5261cceb",
+      "md5": "91313d47b9d5e094891a5f5301cd83e8",
+      "bytes": 63789,
+      "mtimeMs": 1798126061301,
+      "uploadedAt": "2026-12-24T15:31:32.960Z"
+    },
+    "audio/sources/british_america/lesson_9_sC.mp3": {
+      "sha256": "004e487ebf52da8d57abe1bc47cce81e93e6148cfa1a40dcbcea73928a3cbd4d",
+      "md5": "9306143df31bdb78a8c3f1a69f15895c",
+      "bytes": 54669,
+      "mtimeMs": 1798125942757,
+      "uploadedAt": "2026-12-24T15:31:32.994Z"
+    },
+    "audio/sources/british_america/lesson_9_sE.mp3": {
+      "sha256": "28ed844d75d4b59ecb451a9aa222e8bc121b854a6d2caabefd9271532ec4bd58",
+      "md5": "e3e1f5731603d8bf628716a0b7538083",
+      "bytes": 53901,
+      "mtimeMs": 1798125942945,
+      "uploadedAt": "2026-12-24T15:31:33.005Z"
+    },
+    "audio/visual_sheets/british_america/l01_s1.mp3": {
+      "sha256": "d09a742a85dc4de99034f3c4b358bd07fc8db67f5debe96794a4f2b3ad9184f5",
+      "md5": "4069e9b87ba2e699931435b947bd2776",
+      "bytes": 52077,
+      "mtimeMs": 1798125410210,
+      "uploadedAt": "2026-12-24T15:31:33.020Z"
+    },
+    "audio/visual_sheets/british_america/l01_s4.mp3": {
+      "sha256": "dbfd6e7bc11877cbd8ae33ee8af0bce18b4f99b19764e3c002df6ea91c8fdb8d",
+      "md5": "e63f5681a5f7ca8b640ccb04c61b9d50",
+      "bytes": 33741,
+      "mtimeMs": 1798125410715,
+      "uploadedAt": "2026-12-24T15:31:33.022Z"
+    },
+    "audio/visual_sheets/british_america/l01_s6.mp3": {
+      "sha256": "95e468358ff95580631bb90a1b002966b3114791c7a4d33ae91a120ff5105045",
+      "md5": "f25bb42d2077daa9bbf14eb71675676e",
+      "bytes": 29229,
+      "mtimeMs": 1798125411024,
+      "uploadedAt": "2026-12-24T15:31:33.023Z"
+    },
+    "audio/visual_sheets/british_america/l01_s2.mp3": {
+      "sha256": "58b71fa6cf2e5400700f41e270c325297cf77ddc7ad4e6b0d0e3aba65e66bd04",
+      "md5": "f54c462f81b00d4f705acde4dddd5c7e",
+      "bytes": 25389,
+      "mtimeMs": 1798125410376,
+      "uploadedAt": "2026-12-24T15:31:33.025Z"
+    },
+    "audio/visual_sheets/british_america/l02_s2.mp3": {
+      "sha256": "5ac5fb87a1838a6a280ced20193e1a039132ae7fb5be9e718a87ccf856dc08c7",
+      "md5": "9c91e8cfc1b3a7ac5b448e4d701554bd",
+      "bytes": 29325,
+      "mtimeMs": 1798125411585,
+      "uploadedAt": "2026-12-24T15:31:33.029Z"
+    },
+    "audio/visual_sheets/british_america/l01_takeaway.mp3": {
+      "sha256": "174c58d54e05d36c1f866bacbd6e42df587b7874c46d4bb21b1f2cdfbce65fd8",
+      "md5": "f97e8953adf569c39d2b54016197e407",
+      "bytes": 75309,
+      "mtimeMs": 1798125411241,
+      "uploadedAt": "2026-12-24T15:31:33.039Z"
+    },
+    "audio/visual_sheets/british_america/l01_s3.mp3": {
+      "sha256": "a1975a77c9aa4f3aa13f3baed4ec52665ba7415c3a24575691d4f78e3f9b56d0",
+      "md5": "dfe2e5f19968732477df9fcce03829e4",
+      "bytes": 34509,
+      "mtimeMs": 1798125410551,
+      "uploadedAt": "2026-12-24T15:31:33.042Z"
+    },
+    "audio/sources/british_america/timings.json": {
+      "sha256": "356fa57bd6973ac1e425487c043ac2a960fa0163e33ff26483f6d4a94517793c",
+      "md5": "6474e2177c3a3277e37465e6facd8005",
+      "bytes": 11503,
+      "mtimeMs": 1798126081631,
+      "uploadedAt": "2026-12-24T15:31:33.045Z"
+    },
+    "audio/visual_sheets/british_america/l01_s5.mp3": {
+      "sha256": "35d0e892775c7ba41207ba93c7bdb06336408e4e9916338c9dc6ff4563f58d1f",
+      "md5": "84ab35f299049bf09fc593bb71e0b9be",
+      "bytes": 22509,
+      "mtimeMs": 1798125410865,
+      "uploadedAt": "2026-12-24T15:31:33.073Z"
+    },
+    "audio/visual_sheets/british_america/l02_s3.mp3": {
+      "sha256": "6d0f775f95242cdfe866d9bfca80ef53fe00747ce42ca0f9031b299b3334f0fc",
+      "md5": "36daee114ce1a7f34af8f32ecb757364",
+      "bytes": 36909,
+      "mtimeMs": 1798125411750,
+      "uploadedAt": "2026-12-24T15:31:33.076Z"
+    },
+    "audio/visual_sheets/british_america/l02_s4.mp3": {
+      "sha256": "9e6f222a564248848c8b03a85317e687101e4a723a286dcaac72de3ee7291e5b",
+      "md5": "b1b8b29fc87c3c0beed9d5b5981d85dc",
+      "bytes": 23565,
+      "mtimeMs": 1798125411902,
+      "uploadedAt": "2026-12-24T15:31:33.077Z"
+    },
+    "audio/visual_sheets/british_america/l02_s5.mp3": {
+      "sha256": "e56a2f3ff327a0d8b4ccb164d42ecef009980c27b6950709810408943616e005",
+      "md5": "e93ada906e00d7c31157b906b0e65caa",
+      "bytes": 28941,
+      "mtimeMs": 1798125412059,
+      "uploadedAt": "2026-12-24T15:31:33.095Z"
+    },
+    "audio/visual_sheets/british_america/l02_s6.mp3": {
+      "sha256": "739a48c069973c526753a5288fad1b795a56fb2ecb00fe475c98f83b58e4130c",
+      "md5": "33c0fca0ae2705116ea135d7124f66b6",
+      "bytes": 30669,
+      "mtimeMs": 1798125412224,
+      "uploadedAt": "2026-12-24T15:31:33.109Z"
+    },
+    "audio/visual_sheets/british_america/l03_s5.mp3": {
+      "sha256": "a1fbd362476a8f2f861f99427f31f9cca2a2ab069807e13f1d8d6d43ae9d01e7",
+      "md5": "81f97da25dd6c0fda68b5e16fb3f2699",
+      "bytes": 37581,
+      "mtimeMs": 1798125413579,
+      "uploadedAt": "2026-12-24T15:31:33.122Z"
+    },
+    "audio/visual_sheets/british_america/l03_s4.mp3": {
+      "sha256": "bf92557e88b29b5492dd0ffa0a569ca79bd285146e9f14364b91e44ea6da770b",
+      "md5": "0347329b1b864e46a4a3d2f3472a9c5c",
+      "bytes": 29709,
+      "mtimeMs": 1798125413407,
+      "uploadedAt": "2026-12-24T15:31:33.139Z"
+    },
+    "audio/visual_sheets/british_america/l03_s3.mp3": {
+      "sha256": "8c8d9d9decb887ea7b0650528f6f6747098f143c699104b3ede9757d879fc229",
+      "md5": "197409a064009c46eb5033e5557221c9",
+      "bytes": 30093,
+      "mtimeMs": 1798125413248,
+      "uploadedAt": "2026-12-24T15:31:33.147Z"
+    },
+    "audio/visual_sheets/british_america/l04_s2.mp3": {
+      "sha256": "6814127be6bd705aa7e38214ba4e2ea0a41c4b0b62b2d62f41cc52b95858cb0c",
+      "md5": "c38c12413e3b282c36a1a9229c2bad46",
+      "bytes": 28365,
+      "mtimeMs": 1798125414291,
+      "uploadedAt": "2026-12-24T15:31:33.166Z"
+    },
+    "audio/visual_sheets/british_america/l03_s2.mp3": {
+      "sha256": "e9dd1491675e1d7ccbc07eae36a691ac39f8da8b76cd6e727c6a9546d8371b9e",
+      "md5": "def0867d57bcf545bfb45c5dc12bd549",
+      "bytes": 29229,
+      "mtimeMs": 1798125413086,
+      "uploadedAt": "2026-12-24T15:31:33.167Z"
+    },
+    "audio/visual_sheets/british_america/l03_s6.mp3": {
+      "sha256": "0e7c50ade0bceba99292a3855cacb044b2da421995f81c9215ba1ad43768f803",
+      "md5": "db915feb5792865f20626cc022ab57bd",
+      "bytes": 30765,
+      "mtimeMs": 1798125413738,
+      "uploadedAt": "2026-12-24T15:31:33.183Z"
+    },
+    "audio/visual_sheets/british_america/l02_takeaway.mp3": {
+      "sha256": "3ad76b5925f48fe544ad45ea5f7cbc81c83d82efc91333966cc374e20a4e3235",
+      "md5": "57821d04a1f8ae88e509af0c99ae6070",
+      "bytes": 76461,
+      "mtimeMs": 1798125412438,
+      "uploadedAt": "2026-12-24T15:31:33.190Z"
+    },
+    "audio/visual_sheets/british_america/l03_s1.mp3": {
+      "sha256": "b2bed66bc540f83fe33c5d79c94e0ebd1e3fa9225c7ab18f0cfefc047b789306",
+      "md5": "aee9b402a7ede3247097729eea6d7c88",
+      "bytes": 52557,
+      "mtimeMs": 1798125412630,
+      "uploadedAt": "2026-12-24T15:31:33.204Z"
+    },
+    "audio/visual_sheets/british_america/l04_s5.mp3": {
+      "sha256": "e94afde8790e73a94b44fd1ed29a3855a1b609747a99842b8cba946aa8482c11",
+      "md5": "5fa850a543da921e49207cd751af6a29",
+      "bytes": 28173,
+      "mtimeMs": 1798125414773,
+      "uploadedAt": "2026-12-24T15:31:33.210Z"
+    },
+    "audio/visual_sheets/british_america/l04_s1.mp3": {
+      "sha256": "9f75a6586fb20eff6073c6a65a2988946d901e4347a030dd9b5a2cfbd2ec8cf6",
+      "md5": "6108adfdff8ca1b6fbfaf775efcb20d3",
+      "bytes": 48237,
+      "mtimeMs": 1798125414137,
+      "uploadedAt": "2026-12-24T15:31:33.219Z"
+    },
+    "audio/visual_sheets/british_america/l04_takeaway.mp3": {
+      "sha256": "d9d1edd100219c9b0f727c93a4757ef0e689ba1c3744eb0b964441a146deb5d3",
+      "md5": "22a3a49cc7e47dcc551e8c719d4f8218",
+      "bytes": 75117,
+      "mtimeMs": 1798125415153,
+      "uploadedAt": "2026-12-24T15:31:33.220Z"
+    },
+    "audio/visual_sheets/british_america/l04_s3.mp3": {
+      "sha256": "29952c9be6b6515d1d47afeae07e978041d99c16fdc7d2a03122078265d9065e",
+      "md5": "1cdbb0eec086f1263b4e6f3abf2189a9",
+      "bytes": 30285,
+      "mtimeMs": 1798125414454,
+      "uploadedAt": "2026-12-24T15:31:33.225Z"
+    },
+    "audio/visual_sheets/british_america/l03_takeaway.mp3": {
+      "sha256": "2362b35ef9e5cad351fd21c0b20e21bd8a7deb6607b14c6d31d4757bff8862c4",
+      "md5": "50e1fd451d7ef14a14b80f4a24c65f51",
+      "bytes": 77997,
+      "mtimeMs": 1798125413955,
+      "uploadedAt": "2026-12-24T15:31:33.235Z"
+    },
+    "audio/visual_sheets/british_america/l04_s4.mp3": {
+      "sha256": "9b4a384f73d09e696e4041141772cde8c0ee19e9c1cb34fc25f33e5f34aa64ba",
+      "md5": "f6b7eb7d410edf00229ab6eb6ee3b604",
+      "bytes": 29805,
+      "mtimeMs": 1798125414618,
+      "uploadedAt": "2026-12-24T15:31:33.237Z"
+    },
+    "audio/visual_sheets/british_america/l05_s2.mp3": {
+      "sha256": "78d15b89791d54f3b07d60be5fac7f09d7f903e9e4c6adeee29b2bc3b1f3e2b0",
+      "md5": "c2eafedde4d72561d33d6d65c5dc7091",
+      "bytes": 36333,
+      "mtimeMs": 1798125415538,
+      "uploadedAt": "2026-12-24T15:31:33.249Z"
+    },
+    "audio/visual_sheets/british_america/l05_s1.mp3": {
+      "sha256": "75d7272205bcc281ad3771a51673a9c18511bdae678ab2b7da4e598844aff7fb",
+      "md5": "fdbc1b7b3717877baa5aca5f8ea29bce",
+      "bytes": 52077,
+      "mtimeMs": 1798125415360,
+      "uploadedAt": "2026-12-24T15:31:33.265Z"
+    },
+    "audio/visual_sheets/british_america/l05_s3.mp3": {
+      "sha256": "66f6503170083c4c615261efd0a2823adc6b06e379e63ac8d90eb855c06ec1ad",
+      "md5": "130341d75e61c77264518decf347aecb",
+      "bytes": 31821,
+      "mtimeMs": 1798125415934,
+      "uploadedAt": "2026-12-24T15:31:33.266Z"
+    },
+    "audio/visual_sheets/british_america/l04_s6.mp3": {
+      "sha256": "1ad3fffb90ff61ff8668a07d33d98a8a8b4b9cfcdffad0a7c16b1dafbaea5504",
+      "md5": "020386dd0347bb49bd5e7b4002b32697",
+      "bytes": 25101,
+      "mtimeMs": 1798125414924,
+      "uploadedAt": "2026-12-24T15:31:33.286Z"
+    },
+    "audio/visual_sheets/british_america/l05_s5.mp3": {
+      "sha256": "f00c54d8973994eb090eebf9a7307e538dd48bd07c0e3c2d67231bb71ff7e5a4",
+      "md5": "54c446018f7b8a45039c3085e309b291",
+      "bytes": 27309,
+      "mtimeMs": 1798125416250,
+      "uploadedAt": "2026-12-24T15:31:33.290Z"
+    },
+    "audio/visual_sheets/british_america/l05_s4.mp3": {
+      "sha256": "7728742efa1c4af4b204e86d1c0e8a413588733de80973b579e42691dba322e2",
+      "md5": "1d0f5e48f4e64c92a307e9088b579d81",
+      "bytes": 25293,
+      "mtimeMs": 1798125416090,
+      "uploadedAt": "2026-12-24T15:31:33.297Z"
+    },
+    "audio/visual_sheets/british_america/l05_s6.mp3": {
+      "sha256": "63a2c2943924d3c4900075607900cbe89ab15bce33d778180f1c9e10d07c63a3",
+      "md5": "c14ffc31af60315893f5357c6df550e2",
+      "bytes": 29517,
+      "mtimeMs": 1798125416407,
+      "uploadedAt": "2026-12-24T15:31:33.301Z"
+    },
+    "audio/visual_sheets/british_america/l05_takeaway.mp3": {
+      "sha256": "1e3193f76a3580e97a4b67f0a1cf90fd0a6183df47067f469c3484cdbc030f6f",
+      "md5": "ca6e13efcfe4a64e40576fc9c037a8f7",
+      "bytes": 48237,
+      "mtimeMs": 1798125416592,
+      "uploadedAt": "2026-12-24T15:31:33.322Z"
+    },
+    "audio/visual_sheets/british_america/l02_s1.mp3": {
+      "sha256": "0c24c6fdd2c389312e0f9fa020b89d702af014ace4de18f7c470ffa6c13adb2d",
+      "md5": "ce9e03ea5b868405b0eddf979e344f1c",
+      "bytes": 49773,
+      "mtimeMs": 1798125411421,
+      "uploadedAt": "2026-12-24T15:31:33.323Z"
+    },
+    "audio/visual_sheets/british_america/l06_s3.mp3": {
+      "sha256": "6d3adc5f41647ae1833b2653771115435ac49d7a6b407cf15fb1211ab5aa46d6",
+      "md5": "dd83607b9188d3b4cb9881970e39e49d",
+      "bytes": 28269,
+      "mtimeMs": 1798125417090,
+      "uploadedAt": "2026-12-24T15:31:33.327Z"
+    },
+    "audio/visual_sheets/british_america/l06_s5.mp3": {
+      "sha256": "d37d197150523b163c278cc7559f905d1e0eb493d0499906f6a57be2cdec01b6",
+      "md5": "9501b5c774eef9410dc964053972d62c",
+      "bytes": 25389,
+      "mtimeMs": 1798125417412,
+      "uploadedAt": "2026-12-24T15:31:33.345Z"
+    },
+    "audio/visual_sheets/british_america/l06_s2.mp3": {
+      "sha256": "bfeeb26772ad915a45c00debd00e51f20af00cee45e03dc3f7192e94e039dbf1",
+      "md5": "abd17388e85e934b4040cf4f1db88746",
+      "bytes": 27501,
+      "mtimeMs": 1798125416931,
+      "uploadedAt": "2026-12-24T15:31:33.351Z"
+    },
+    "audio/visual_sheets/british_america/l06_s4.mp3": {
+      "sha256": "79acc81c215c1f29e2ae3c7e980bd15fea5adc552671cee2fb7f818b575b3113",
+      "md5": "d9f4c3212a6ada3c5a95f30af2131a2a",
+      "bytes": 33453,
+      "mtimeMs": 1798125417257,
+      "uploadedAt": "2026-12-24T15:31:33.359Z"
+    },
+    "audio/visual_sheets/british_america/l06_takeaway.mp3": {
+      "sha256": "5260330241868965efbf23c91d461a9af0af72cd87de91abc8650a7ef3bb3679",
+      "md5": "219b4a6b83f597b37133152dc8e1fb8e",
+      "bytes": 72717,
+      "mtimeMs": 1798125417780,
+      "uploadedAt": "2026-12-24T15:31:33.367Z"
+    },
+    "audio/visual_sheets/british_america/l06_s6.mp3": {
+      "sha256": "98b79e00a133e7d2da344eeb0e0e8b3e002bdc9d971266a4f1395ffca8f453a2",
+      "md5": "9285e516c1847a48a033cc51f42d79c1",
+      "bytes": 31341,
+      "mtimeMs": 1798125417573,
+      "uploadedAt": "2026-12-24T15:31:33.375Z"
+    },
+    "audio/visual_sheets/british_america/l07_s3.mp3": {
+      "sha256": "e300373e2734261b237bf60f6f8866ed5c3fa80851ae8f338b3bd89c4a35cf63",
+      "md5": "09e9bb2ad1abf28b67813e22567d836c",
+      "bytes": 25197,
+      "mtimeMs": 1798125418277,
+      "uploadedAt": "2026-12-24T15:31:33.390Z"
+    },
+    "audio/visual_sheets/british_america/l07_s2.mp3": {
+      "sha256": "31f15c391bf41c83031641624126ef38c79ebe575efa10817835de1d471e5afe",
+      "md5": "85a76618220b08c7c11018a02dd65cc7",
+      "bytes": 29037,
+      "mtimeMs": 1798125418118,
+      "uploadedAt": "2026-12-24T15:31:33.404Z"
+    },
+    "audio/visual_sheets/british_america/l07_s4.mp3": {
+      "sha256": "605d3c7f5d0f4dc78bbe45e61425267508eb0935d6f6155c94a47eeb3a6e797a",
+      "md5": "41a3d98b000e1ae142863b7ee759134b",
+      "bytes": 27789,
+      "mtimeMs": 1798125419548,
+      "uploadedAt": "2026-12-24T15:31:33.407Z"
+    },
+    "audio/visual_sheets/british_america/l07_takeaway.mp3": {
+      "sha256": "14572970b3f6903c9244eb6e3598e66444944655f527174e1a24f562aac59f18",
+      "md5": "bf31e2c7057abe10b4e0480f4385c61e",
+      "bytes": 76269,
+      "mtimeMs": 1798125420097,
+      "uploadedAt": "2026-12-24T15:31:33.408Z"
+    },
+    "audio/visual_sheets/british_america/l06_s1.mp3": {
+      "sha256": "de6b51ec8b8ecd21a52965e3d3532d994a17857fd61d7486bdcc9f04dfb6ef5e",
+      "md5": "2ba9f85b107b76b879a5523cc78cb87f",
+      "bytes": 52557,
+      "mtimeMs": 1798125416775,
+      "uploadedAt": "2026-12-24T15:31:33.413Z"
+    },
+    "audio/visual_sheets/british_america/l07_s6.mp3": {
+      "sha256": "9704d7df9ded64693ab3f1e94acdb4ae7ec89712a5644af348685b06e1a2dc37",
+      "md5": "8da80e40a0c5f68b5dd20a998b3919c0",
+      "bytes": 29229,
+      "mtimeMs": 1798125419862,
+      "uploadedAt": "2026-12-24T15:31:33.423Z"
+    },
+    "audio/visual_sheets/british_america/l07_s1.mp3": {
+      "sha256": "595e7c349246261bdd3ed36494cef2f9febf18040df7fa157e4e84058e52688f",
+      "md5": "d726b8d0ce0175d40e72ae1d78b57979",
+      "bytes": 45837,
+      "mtimeMs": 1798125417954,
+      "uploadedAt": "2026-12-24T15:31:33.425Z"
+    },
+    "audio/visual_sheets/british_america/l08_s1.mp3": {
+      "sha256": "6a0cc2fe7fe2c95404830f6049573c00afff5123cab55202ed0955ed34c10af9",
+      "md5": "d6d344da75eebfd697d3fa3cdc51d6a1",
+      "bytes": 53709,
+      "mtimeMs": 1798125420314,
+      "uploadedAt": "2026-12-24T15:31:33.443Z"
+    },
+    "audio/visual_sheets/british_america/l07_s5.mp3": {
+      "sha256": "78f81ea9bfd7926824f7354ee6c8cc61fa027e25294bc966aa5abf3fe41334d1",
+      "md5": "27c2cc5e77e92f6b11a0b976d8f91ef4",
+      "bytes": 27885,
+      "mtimeMs": 1798125419704,
+      "uploadedAt": "2026-12-24T15:31:33.451Z"
+    },
+    "audio/visual_sheets/british_america/l08_s3.mp3": {
+      "sha256": "7aecd1e63cc9d1dcdeea393dd5b9a08d6bfb4fd46e71391f54f914158f2f665d",
+      "md5": "fdbaff726219215b3037ff09429c47e1",
+      "bytes": 28845,
+      "mtimeMs": 1798125420643,
+      "uploadedAt": "2026-12-24T15:31:33.462Z"
+    },
+    "audio/visual_sheets/british_america/l08_s5.mp3": {
+      "sha256": "c5ec4868ce992eaa80ac8baaa947d6afc238f36a457c69c8a865502eec01c833",
+      "md5": "4980dca20dc1e050698781ff91ff7e8f",
+      "bytes": 23085,
+      "mtimeMs": 1798125420941,
+      "uploadedAt": "2026-12-24T15:31:33.493Z"
+    },
+    "audio/visual_sheets/british_america/l08_s4.mp3": {
+      "sha256": "11ca08f5ce6d5ef469797011e2ace13bf899dc7c1494055a5dcde7767a55a8e1",
+      "md5": "2033b15e61b7ac8c83b52bd87056ea60",
+      "bytes": 20109,
+      "mtimeMs": 1798125420787,
+      "uploadedAt": "2026-12-24T15:31:33.494Z"
+    },
+    "audio/visual_sheets/british_america/l08_s2.mp3": {
+      "sha256": "25137fb7b354bb0e762770392a522daad0d6854117aa14763ee84d5659dff5fc",
+      "md5": "e1477354e4d994250296b756ccd17803",
+      "bytes": 29229,
+      "mtimeMs": 1798125420481,
+      "uploadedAt": "2026-12-24T15:31:33.495Z"
+    },
+    "audio/visual_sheets/british_america/l09_s1.mp3": {
+      "sha256": "35a0704997bc532665d92b9165aad924d0657a54dde778101fa48a657278af1a",
+      "md5": "2264ea9ae3306d2dcc9c6bc2947bc54b",
+      "bytes": 53229,
+      "mtimeMs": 1798125421600,
+      "uploadedAt": "2026-12-24T15:31:33.504Z"
+    },
+    "audio/visual_sheets/british_america/l09_s2.mp3": {
+      "sha256": "c4eeaf3f23daddf88357bfe4b65deaab76a976d1a41a4d56612ed11ed4cc67c4",
+      "md5": "b13021376462255a898c9c6f8d9b8c95",
+      "bytes": 25581,
+      "mtimeMs": 1798125421869,
+      "uploadedAt": "2026-12-24T15:31:33.513Z"
+    },
+    "audio/visual_sheets/british_america/l09_s6.mp3": {
+      "sha256": "e1b6cb1bc05d7a53bd8f2a168b6b428add7b863b9aeb51033950160959b44c23",
+      "md5": "e0911d46be0ab1e727747920100783a3",
+      "bytes": 30765,
+      "mtimeMs": 1798125545795,
+      "uploadedAt": "2026-12-24T15:31:33.515Z"
+    },
+    "audio/visual_sheets/british_america/l08_s6.mp3": {
+      "sha256": "dee6eb4260752f80a19aed817b7d38636a73aaa90e3205ed3151e8b11cc25123",
+      "md5": "d366c18d50a67837ba634a363d585616",
+      "bytes": 29805,
+      "mtimeMs": 1798125421128,
+      "uploadedAt": "2026-12-24T15:31:33.520Z"
+    },
+    "audio/visual_sheets/british_america/l09_s3.mp3": {
+      "sha256": "5367d24353dfe3e63f5b1503d68361617991f9215512a4a56710a48b3dff8810",
+      "md5": "93aec00c20e0ea5ebcd2bf78d23f4aed",
+      "bytes": 20589,
+      "mtimeMs": 1798125422093,
+      "uploadedAt": "2026-12-24T15:31:33.521Z"
+    },
+    "audio/visual_sheets/british_america/l09_s4.mp3": {
+      "sha256": "28727c6dcf36c1bc78ac674904b17e8b7a88987507476a8bcc889540febcb0bd",
+      "md5": "3b609afa025538ae29e898fb57deaf86",
+      "bytes": 28749,
+      "mtimeMs": 1798125422319,
+      "uploadedAt": "2026-12-24T15:31:33.527Z"
+    },
+    "audio/visual_sheets/british_america/l09_s5.mp3": {
+      "sha256": "fb20d70aaaac6e2bedd5324a1295fc23421d80129e716c2507f522dc65ffe98d",
+      "md5": "62a71b0546d153ee12c940a00e0b570e",
+      "bytes": 30861,
+      "mtimeMs": 1798125545623,
+      "uploadedAt": "2026-12-24T15:31:33.547Z"
+    },
+    "audio/visual_sheets/british_america/l10_s1.mp3": {
+      "sha256": "6af72374a07e8a14db98a24f06845b47b95e9f97b9a64dc423402df5dd26f446",
+      "md5": "cbae9c02ad85f3bb932db25973c68d22",
+      "bytes": 54285,
+      "mtimeMs": 1798125546179,
+      "uploadedAt": "2026-12-24T15:31:33.551Z"
+    },
+    "audio/visual_sheets/british_america/l09_takeaway.mp3": {
+      "sha256": "78f46a9e37db410b29a9bf4eb397741d4869375fddc2911101ef913fd8334b90",
+      "md5": "2464320c77ca055a3842a2375240517e",
+      "bytes": 62925,
+      "mtimeMs": 1798125545994,
+      "uploadedAt": "2026-12-24T15:31:33.583Z"
+    },
+    "audio/visual_sheets/british_america/l10_s3.mp3": {
+      "sha256": "c7748df1d669d0a5290a1b314533eb8ff906284bbbdc5e009b74a09d976dfbcd",
+      "md5": "2ce4ffc43a978382325aaca2522cb23e",
+      "bytes": 31917,
+      "mtimeMs": 1798125546500,
+      "uploadedAt": "2026-12-24T15:31:33.584Z"
+    },
+    "audio/visual_sheets/british_america/l10_s2.mp3": {
+      "sha256": "70f3c29726a65806b57990030918abaceb72fd34d43c04eebe92902291d5289a",
+      "md5": "c277d3499c1141873e2f7162b87eed1f",
+      "bytes": 29229,
+      "mtimeMs": 1798125546339,
+      "uploadedAt": "2026-12-24T15:31:33.589Z"
+    },
+    "audio/visual_sheets/british_america/l10_s4.mp3": {
+      "sha256": "1e3e898c5b7652ce890b80d70b76a7436151bae521681628fb4f9726aba0306b",
+      "md5": "dc847a9f674895cb7450aed70520b63b",
+      "bytes": 25773,
+      "mtimeMs": 1798125546655,
+      "uploadedAt": "2026-12-24T15:31:33.591Z"
+    },
+    "audio/visual_sheets/british_america/l10_takeaway.mp3": {
+      "sha256": "5c1fb3dec0763ad71c995ed7526a3a71ace151b66bcc9c586264d9614da60a9a",
+      "md5": "9074dde50067ca3e51790169c105f836",
+      "bytes": 53517,
+      "mtimeMs": 1798125547245,
+      "uploadedAt": "2026-12-24T15:31:33.618Z"
+    },
+    "audio/visual_sheets/british_america/l11_s4.mp3": {
+      "sha256": "f5f2cce3c2205da4fa5801928d646fdbbd41633682da75f7e7082e8a75f8d441",
+      "md5": "8eb6bd3a3c9856c832a861dad8a7cc4a",
+      "bytes": 30669,
+      "mtimeMs": 1798125548004,
+      "uploadedAt": "2026-12-24T15:31:33.623Z"
+    },
+    "audio/visual_sheets/british_america/l08_takeaway.mp3": {
+      "sha256": "8fa831e9a24ade6f2bb26be6f6a4120846705b9a814f45e8d29823879c0e55f2",
+      "md5": "7535e82f3eec319415468094a8b4f8f3",
+      "bytes": 48909,
+      "mtimeMs": 1798125421359,
+      "uploadedAt": "2026-12-24T15:31:33.631Z"
+    },
+    "audio/visual_sheets/british_america/l10_s5.mp3": {
+      "sha256": "eada7ee53bda78a4511ce395d5fb465250110b418b52f648e7b5348addbbe923",
+      "md5": "42521bba66e88c895e157966f7795893",
+      "bytes": 29325,
+      "mtimeMs": 1798125546816,
+      "uploadedAt": "2026-12-24T15:31:33.637Z"
+    },
+    "audio/visual_sheets/british_america/l11_s1.mp3": {
+      "sha256": "6acc82c7b7ebdff42d8f8d0ab35bfe03b650c678f8bef4668b2c8cf098649239",
+      "md5": "f289008110d5e6c1e1a78edce53e2264",
+      "bytes": 46125,
+      "mtimeMs": 1798125547467,
+      "uploadedAt": "2026-12-24T15:31:33.638Z"
+    },
+    "audio/visual_sheets/british_america/l11_s3.mp3": {
+      "sha256": "98463195c4c1cce50460c40f3391eea8080103f35530fd32ed7f24f5ef251c37",
+      "md5": "f97555bd4c15880ef49442e77db296bb",
+      "bytes": 26061,
+      "mtimeMs": 1798125547832,
+      "uploadedAt": "2026-12-24T15:31:33.658Z"
+    },
+    "audio/visual_sheets/british_america/l10_s6.mp3": {
+      "sha256": "3508fcf5d0abde3c4b22c738704ad286b1e4ead9e4bec7d0bf40fac3fa01d2ae",
+      "md5": "53a2200f1940448a588c055852b7441d",
+      "bytes": 26925,
+      "mtimeMs": 1798125547008,
+      "uploadedAt": "2026-12-24T15:31:33.665Z"
+    },
+    "audio/visual_sheets/british_america/l11_takeaway.mp3": {
+      "sha256": "01cc7aa115e78cf3dd4a14a41f0fef50e1f044d8028b5f352bff395392667dbf",
+      "md5": "11f405b880e2e20da6fc5d422dbd010c",
+      "bytes": 83469,
+      "mtimeMs": 1798125550226,
+      "uploadedAt": "2026-12-24T15:31:33.666Z"
+    },
+    "audio/visual_sheets/british_america/l11_s2.mp3": {
+      "sha256": "4554c32eec0ab53d0865c50b5365ce69128dd6e855e7d64a77b14a487b5e16e0",
+      "md5": "43307b38622879f64add6cc6ff3f8303",
+      "bytes": 29229,
+      "mtimeMs": 1798125547653,
+      "uploadedAt": "2026-12-24T15:31:33.667Z"
+    },
+    "audio/visual_sheets/british_america/l11_s5.mp3": {
+      "sha256": "aa629a5c55a6e109f735ea431c6ca2f20f396bd4051cce5ee5463538be31f474",
+      "md5": "fabb43d9d8a86b2c964ca02bcf7e1ee9",
+      "bytes": 35469,
+      "mtimeMs": 1798125548174,
+      "uploadedAt": "2026-12-24T15:31:33.668Z"
+    },
+    "audio/visual_sheets/british_america/l12_s1.mp3": {
+      "sha256": "cb7e5d73e3e9a6e4047415cb432e0f6002b29e7a6dfada0f9b9537ad7422f701",
+      "md5": "34b299c2be4f12e6d7aa9a9824e65d4d",
+      "bytes": 49773,
+      "mtimeMs": 1798125550424,
+      "uploadedAt": "2026-12-24T15:31:33.675Z"
+    },
+    "audio/visual_sheets/british_america/l12_s2.mp3": {
+      "sha256": "abe8b5df72449713f4ab633d12a26ce661ffb8a2d0d1893fec1615a500495132",
+      "md5": "be2e2727ed3cfb1c78c63a04cc26d63f",
+      "bytes": 31245,
+      "mtimeMs": 1798125550593,
+      "uploadedAt": "2026-12-24T15:31:33.687Z"
+    },
+    "audio/visual_sheets/british_america/l11_s6.mp3": {
+      "sha256": "d792d7beb865a534a10ceee72915403ded1f57c7609bdb2bab076929861fa7c7",
+      "md5": "6257cdaa564bd878dadbf91b53a6735a",
+      "bytes": 24717,
+      "mtimeMs": 1798125549969,
+      "uploadedAt": "2026-12-24T15:31:33.697Z"
+    },
+    "audio/visual_sheets/british_america/l12_s4.mp3": {
+      "sha256": "00f532888032a76d72b4eab7bef9deb3446c4239484e6260eff5ed4baeac04f2",
+      "md5": "a0dbc39d031f228c8ded4d06de3665a9",
+      "bytes": 32877,
+      "mtimeMs": 1798125550918,
+      "uploadedAt": "2026-12-24T15:31:33.707Z"
+    },
+    "audio/visual_sheets/british_america/l12_s3.mp3": {
+      "sha256": "7f9144294410874c02c62ee955e4f0137d0babe522c2f684b435438c7a3e8129",
+      "md5": "3fa8bab1f0d556a93601c1aef2899368",
+      "bytes": 32109,
+      "mtimeMs": 1798125550759,
+      "uploadedAt": "2026-12-24T15:31:33.723Z"
+    },
+    "audio/visual_sheets/british_america/l13_s1.mp3": {
+      "sha256": "22901e0afee65546847bf66787894e6494e92310a62ced8105f64e132dbe41ac",
+      "md5": "a522138166d251a1ab67e18bd78ab0b9",
+      "bytes": 53133,
+      "mtimeMs": 1798125551660,
+      "uploadedAt": "2026-12-24T15:31:33.745Z"
+    },
+    "audio/visual_sheets/british_america/l12_s5.mp3": {
+      "sha256": "6effd95d465bddff8f9a57c2de05a6c916968b4c39da02932efd41f4356af8c8",
+      "md5": "c050d08a750f08c7726fdf9623e83dda",
+      "bytes": 27213,
+      "mtimeMs": 1798125551080,
+      "uploadedAt": "2026-12-24T15:31:33.746Z"
+    },
+    "audio/visual_sheets/british_america/l13_s2.mp3": {
+      "sha256": "d15bf452490b05efe8a36ec990bc1c4fbc3dad191764c589954fc3426dc98cc0",
+      "md5": "d5cfff7f8500c26e50f4232d640044d8",
+      "bytes": 22797,
+      "mtimeMs": 1798125551810,
+      "uploadedAt": "2026-12-24T15:31:33.762Z"
+    },
+    "audio/visual_sheets/british_america/l12_takeaway.mp3": {
+      "sha256": "87f3464442defb829933eed081e178a7bc0613173e675009214d5f8c2d8ac1f4",
+      "md5": "c3d5f98a494db4bbb2b5328b1953e251",
+      "bytes": 85773,
+      "mtimeMs": 1798125551465,
+      "uploadedAt": "2026-12-24T15:31:33.763Z"
+    },
+    "audio/visual_sheets/british_america/l13_s3.mp3": {
+      "sha256": "8a2dd11903eba7c2191daf7b8acd912923cc37db943742053c6bacc3db4dd4a9",
+      "md5": "c77812dd9253132a1db9cc1dc2a6939b",
+      "bytes": 24813,
+      "mtimeMs": 1798125551961,
+      "uploadedAt": "2026-12-24T15:31:33.777Z"
+    },
+    "audio/visual_sheets/british_america/l13_s5.mp3": {
+      "sha256": "7ddeccb97ed171a0879c6e6366c1659991e8987f3a7bc36649d55eb75c762030",
+      "md5": "868e544dfc0d7be89e262c5d8ede3893",
+      "bytes": 27597,
+      "mtimeMs": 1798125552291,
+      "uploadedAt": "2026-12-24T15:31:33.790Z"
+    },
+    "audio/visual_sheets/british_america/l13_s6.mp3": {
+      "sha256": "aa8e10c56e687e04f3315e8d80bce28f943b3b850233d19d90bd344772657e12",
+      "md5": "ab89780b5b7a69a9d5f48b2f8ad6ccd9",
+      "bytes": 24909,
+      "mtimeMs": 1798125552446,
+      "uploadedAt": "2026-12-24T15:31:33.794Z"
+    },
+    "audio/visual_sheets/british_america/l13_s4.mp3": {
+      "sha256": "09273215e086c6a8e0b4a1c9e3844231693ec64f86cf51334028b5b2e95d8f8f",
+      "md5": "e90e94cba191f02bd8b788823c2d0e2a",
+      "bytes": 33069,
+      "mtimeMs": 1798125552134,
+      "uploadedAt": "2026-12-24T15:31:33.795Z"
+    },
+    "audio/visual_sheets/british_america/l14_s2.mp3": {
+      "sha256": "a1b28f0e242ae65c0cadc740b3834a5095d208481ceec01e90ec65a62fa175c3",
+      "md5": "2bd344ee419b00e2efd526e03b984085",
+      "bytes": 25965,
+      "mtimeMs": 1798125554433,
+      "uploadedAt": "2026-12-24T15:31:33.799Z"
+    },
+    "audio/visual_sheets/british_america/l13_takeaway.mp3": {
+      "sha256": "0289283f284ef564eb1e0d114c570c4419e53f1754f2c6877e56bd0edf5e111a",
+      "md5": "4936d0621510daf9fe84183ef935fa97",
+      "bytes": 51885,
+      "mtimeMs": 1798125554075,
+      "uploadedAt": "2026-12-24T15:31:33.800Z"
+    },
+    "audio/visual_sheets/british_america/l14_s1.mp3": {
+      "sha256": "f5f4bcd7ac0b4ff42450d0154c972514bcf504e33177a86fa41589d4c3311184",
+      "md5": "3c2f29908934d41da81d73eca1faaf30",
+      "bytes": 61485,
+      "mtimeMs": 1798125554276,
+      "uploadedAt": "2026-12-24T15:31:33.810Z"
+    },
+    "audio/visual_sheets/british_america/l12_s6.mp3": {
+      "sha256": "aaa3057c831095a832fe158971eb79e9212d743c2b2fc93aaeeeebabc4ddc30a",
+      "md5": "c939a83d0a0acf7b08e88994a1a0b29c",
+      "bytes": 27309,
+      "mtimeMs": 1798125551239,
+      "uploadedAt": "2026-12-24T15:31:33.816Z"
+    },
+    "audio/visual_sheets/british_america/l14_s3.mp3": {
+      "sha256": "a095b2ee6b6be87be8bc923448eec7c223dbfb3c7dc8eb04721103c46b6b495b",
+      "md5": "883ddbaa09b5674144aaedd68f8c4862",
+      "bytes": 27693,
+      "mtimeMs": 1798125554592,
+      "uploadedAt": "2026-12-24T15:31:33.818Z"
+    },
+    "audio/visual_sheets/british_america/l14_s4.mp3": {
+      "sha256": "9a0a15375e19af65244c85ce746af1c3e7ab612cae1a691b7dacc6c920cf6f1f",
+      "md5": "383cdf2ee4ef4e65c09f41ba4f463008",
+      "bytes": 27885,
+      "mtimeMs": 1798125554750,
+      "uploadedAt": "2026-12-24T15:31:33.833Z"
+    },
+    "audio/visual_sheets/british_america/l14_s6.mp3": {
+      "sha256": "7b8a5af81ea0e1ff41d5a53443ba2d656e07c88e4f5da1fd2744b38f115e837d",
+      "md5": "fa06b199edb027d0f1aa839e0d6e9875",
+      "bytes": 31149,
+      "mtimeMs": 1798125555084,
+      "uploadedAt": "2026-12-24T15:31:33.842Z"
+    },
+    "audio/visual_sheets/british_america/l14_s5.mp3": {
+      "sha256": "3dce98ddc447ad33caa95fff8e92a2ff04bd73055d3e0d17b6ceef9c54119d37",
+      "md5": "f3a9c1baa9ab65064bac7a4417a87b67",
+      "bytes": 34701,
+      "mtimeMs": 1798125554914,
+      "uploadedAt": "2026-12-24T15:31:33.850Z"
+    },
+    "audio/visual_sheets/british_america/l15_s1.mp3": {
+      "sha256": "b58aaa34ced3c3d373d1e01262135a5a6e2ed071e17bc88cc45d38a3a6d849a8",
+      "md5": "79f5f5257437d75c80e7ea96ce51cd8c",
+      "bytes": 57261,
+      "mtimeMs": 1798125555675,
+      "uploadedAt": "2026-12-24T15:31:33.874Z"
+    },
+    "audio/visual_sheets/british_america/l15_s6.mp3": {
+      "sha256": "b4cd44dfa0dcc8cee606e17c9fa49c0b1f444ec16331aeda630ceb7e7cbaf322",
+      "md5": "d0c9096869f1552edb9a38f36f248e7b",
+      "bytes": 24717,
+      "mtimeMs": 1798125556515,
+      "uploadedAt": "2026-12-24T15:31:33.909Z"
+    },
+    "audio/visual_sheets/british_america/l15_s2.mp3": {
+      "sha256": "a23ffb6ad811df80afec7f903cb58274bddb4859b4964016693c957ff69727d3",
+      "md5": "5c80036fb7cb7199826de9f9345b167d",
+      "bytes": 25773,
+      "mtimeMs": 1798125555834,
+      "uploadedAt": "2026-12-24T15:31:33.917Z"
+    },
+    "audio/visual_sheets/british_america/l16_s4.mp3": {
+      "sha256": "578f9ba368d6e176f66c8bdbb976f69072316a4cbba94813b1c530319a8c5844",
+      "md5": "e6ad8bd4ce0f25d371f7728522d7ef1f",
+      "bytes": 31245,
+      "mtimeMs": 1798125568837,
+      "uploadedAt": "2026-12-24T15:31:33.921Z"
+    },
+    "audio/visual_sheets/british_america/l15_s4.mp3": {
+      "sha256": "6ce4793dea0c0c2a5db3548f33fb5887c9eb1e69c5a79ec0429b593029ebe643",
+      "md5": "e030e88d1bf3acc65c11adaa07d0c7a5",
+      "bytes": 26061,
+      "mtimeMs": 1798125556171,
+      "uploadedAt": "2026-12-24T15:31:33.936Z"
+    },
+    "audio/visual_sheets/british_america/l16_s3.mp3": {
+      "sha256": "c35ab9311bd94da353432abc978f9f5ef2181625f478222462daecdd06fe80d1",
+      "md5": "1efc8c25f831115e3dd1959b38074058",
+      "bytes": 31917,
+      "mtimeMs": 1798125568631,
+      "uploadedAt": "2026-12-24T15:31:33.936Z"
+    },
+    "audio/visual_sheets/british_america/l15_s5.mp3": {
+      "sha256": "aa5773fffd6efa9f4705dac92c45db22b9d6e2aea72fe2196e50cef081728fda",
+      "md5": "c4779c2c5b0d4afc78f355ee7417ab26",
+      "bytes": 27693,
+      "mtimeMs": 1798125556357,
+      "uploadedAt": "2026-12-24T15:31:33.937Z"
+    },
+    "audio/visual_sheets/british_america/l16_s2.mp3": {
+      "sha256": "3ceb00ae4741d583f0c8a03b2e06d9bef0c465aca0e80c6bdaa1ad7832c92a7f",
+      "md5": "239c22fe7990256b91ec37577cb8208d",
+      "bytes": 27693,
+      "mtimeMs": 1798125568431,
+      "uploadedAt": "2026-12-24T15:31:33.943Z"
+    },
+    "audio/visual_sheets/british_america/l16_s5.mp3": {
+      "sha256": "9be84bf0f6feadd085460319405aea8d7f2d2504633107fe246d2328d6d76f66",
+      "md5": "fc9cd8d8fab52f2c748390f8f10a8031",
+      "bytes": 25197,
+      "mtimeMs": 1798125569002,
+      "uploadedAt": "2026-12-24T15:31:33.943Z"
+    },
+    "audio/visual_sheets/british_america/l14_takeaway.mp3": {
+      "sha256": "deefc3b1d2a035cddbc7542133b28b7d8fde8e1a8fc07ce15538643fa50d5a36",
+      "md5": "d88dd5636834c4fe724037ba4e858df4",
+      "bytes": 85197,
+      "mtimeMs": 1798125555435,
+      "uploadedAt": "2026-12-24T15:31:33.954Z"
+    },
+    "audio/visual_sheets/british_america/l16_s6.mp3": {
+      "sha256": "d4e5e9a8827cb8fdf676fc0e5a5a040828e0c6b73bc596012149922000759467",
+      "md5": "f4644699fedd440adeb4fcc7e368ef84",
+      "bytes": 33741,
+      "mtimeMs": 1798125569185,
+      "uploadedAt": "2026-12-24T15:31:33.956Z"
+    },
+    "audio/visual_sheets/british_america/l15_takeaway.mp3": {
+      "sha256": "4a33aefcd2f1b31b79371fec7eaac72129a09126da90886b55aafa4216437963",
+      "md5": "f4e97bf816a6d01bcee9da95b1797320",
+      "bytes": 51117,
+      "mtimeMs": 1798125556700,
+      "uploadedAt": "2026-12-24T15:31:33.956Z"
+    },
+    "audio/visual_sheets/british_america/l16_takeaway.mp3": {
+      "sha256": "502ab229330c463a09ccc6949d58b71cd2bdd78eac4582cc8cd97306c44a0521",
+      "md5": "06bbc10e17654a0e3b4975640882a12c",
+      "bytes": 58989,
+      "mtimeMs": 1798125569412,
+      "uploadedAt": "2026-12-24T15:31:33.957Z"
+    },
+    "audio/visual_sheets/british_america/l16_s1.mp3": {
+      "sha256": "c71a63693cb037a9d6e45d85a094baf64fb3871a00f888b4b47b3740b326214f",
+      "md5": "318e764c05c82235de0970837c5c6e74",
+      "bytes": 58221,
+      "mtimeMs": 1798125568099,
+      "uploadedAt": "2026-12-24T15:31:33.973Z"
+    },
+    "audio/visual_sheets/british_america/l15_s3.mp3": {
+      "sha256": "d0306924637ef648dfaf9c672338fb4c63d5b045694d9e816608077b68045b29",
+      "md5": "b2d7c136b55f1730d2181c9ab06ddbfd",
+      "bytes": 27597,
+      "mtimeMs": 1798125556016,
+      "uploadedAt": "2026-12-24T15:31:33.974Z"
     }
   }
 }

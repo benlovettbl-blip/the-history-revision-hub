@@ -58,7 +58,8 @@
       "igcse_edexcel_medicine",
       "igcse_edexcel_usa",
       "igcse_edexcel_ussr",
-      "igcse_edexcel_ww1"
+      "igcse_edexcel_ww1",
+      "british_america"
     ],
     "error_tags": {
       "fact_slip": {
@@ -11720,6 +11721,292 @@
           ],
           "historianNote": "Beyond the Archive! Official statistics (Source A) and medical notes (Source C) quantify deficiency, whereas the Berlin mother’s diary (Source B) brings turnip soup, acorn coffee, and frozen glass to life.",
           "correctedSentence": "Ration figures measure scarcity scientifically, so personal diaries from mothers and workers are vital to convey lived hardship."
+        }
+      ]
+    },
+    {
+      "id": "ba_kt1_stono_ny_resistance",
+      "unitId": "british_america",
+      "keyStage": "GCSE",
+      "isSolemn": true,
+      "unitLabel": "GCSE British America",
+      "lessonIndex": 3,
+      "lessonId": "lesson_4",
+      "lessonLabel": "KT1.4: Resistance & Fear: Stono (1739) & New York (1741)",
+      "title": "Were the Stono Rebellion and New York Conspiracy the Exact Same Kind of Uprising?",
+      "examLink": "Paper 2 (P2): Stono Rebellion (1739), Negro Act (1740) & New York Conspiracy (1741)",
+      "missingVoicesPrompt": "Compare Francisco Menéndez’s free Black militia letter, the Stono eyewitness report, and John Ury’s final speech to see how fear and silenced voices shaped punishments.",
+      "sourceUids": [
+        "british_america::3::A",
+        "british_america::3::B",
+        "british_america::3::C",
+        "british_america::3::D",
+        "british_america::3::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Spain’s sanctuary fort at St. Augustine gave enslaved people escaping Carolina genuine military shelter and freedom, encouraging armed resistance along the Stono River in 1739.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "british_america::3::A",
+            "british_america::3::B"
+          ],
+          "historianNote": "Supported! Francisco Menéndez’s 1738 letter (Source A) records free Black soldiers defending Fort Mose for Spain, and the 1739 report (Source B) shows Stono marchers heading south."
+        },
+        {
+          "id": "s2",
+          "text": "After Stono, South Carolina’s Negro Act of 1740 banned enslaved people from keeping drums, horns, or learning to write in order to stop future organised rebellions.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "british_america::3::C"
+          ],
+          "historianNote": "Supported! Source C explicitly bans teaching enslaved people to write and forbids drums, horns, or loud instruments used to signal gatherings."
+        },
+        {
+          "id": "s3",
+          "text": "The 1741 New York Conspiracy trials proved beyond doubt that enslaved Africans and Spanish priests launched a carefully planned city-wide revolt just like Stono.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "acceptedTags": [
+            "fact_slip",
+            "too_sweeping"
+          ],
+          "validSourceUids": [
+            "british_america::3::D",
+            "british_america::3::E"
+          ],
+          "historianNote": "Contradicted! Unlike Stono’s armed march (Source B), New York’s trials rested on Mary Burton’s pressured testimony (Source D), while executed teacher John Ury denied any plot or priesthood (Source E).",
+          "correctedSentence": "Unlike the armed Stono march of 1739, the 1741 New York trials were driven by fire panic and Mary Burton’s pressured testimony rather than clear proof of an organised Spanish-backed uprising."
+        },
+        {
+          "id": "s4",
+          "text": "Mary Burton’s court testimony gives historians an unbiased, complete record of what enslaved New Yorkers truly wanted in 1741.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "acceptedTags": [
+            "missing_voice",
+            "too_sweeping"
+          ],
+          "validSourceUids": [
+            "british_america::3::D",
+            "british_america::3::E"
+          ],
+          "historianNote": "Beyond the archive! Mary Burton was a sixteen-year-old indentured servant testifying under fear and reward pressure (Source D). Enslaved defendants’ own genuine voices barely survived the court transcripts.",
+          "correctedSentence": "Mary Burton’s testimony reflects intense courtroom pressure and elite fear in 1741, leaving the real motives of most accused enslaved New Yorkers largely unheard in surviving records."
+        }
+      ]
+    },
+    {
+      "id": "ba_kt2_seven_years_pontiac",
+      "unitId": "british_america",
+      "keyStage": "GCSE",
+      "isSolemn": false,
+      "unitLabel": "GCSE British America",
+      "lessonIndex": 8,
+      "lessonId": "lesson_9",
+      "lessonLabel": "KT2.4: Pitt, Wolfe at Quebec (1759) & the Treaty of Paris (1763)",
+      "title": "Did Winning Quebec in 1759 Automatically Give Britain Control of North America?",
+      "examLink": "Paper 2 (P2): Pitt, Wolfe at Quebec (1759), Treaty of Easton & 1763 Victory",
+      "missingVoicesPrompt": "Read Ojibwe leader Minavavana’s 1761 warning alongside Benjamin West’s famous painting to see what European victory portraits erase.",
+      "sourceUids": [
+        "british_america::8::A",
+        "british_america::8::B",
+        "british_america::8::C",
+        "british_america::8::D",
+        "british_america::8::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "William Pitt encouraged colonial assemblies to raise provincial soldiers by promising to recommend that Parliament repay their wartime expenses.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "british_america::8::A"
+          ],
+          "historianNote": "Supported! Pitt’s December 1757 letter (Source A) explicitly pledges parliamentary reimbursement to colonies raising troops."
+        },
+        {
+          "id": "s2",
+          "text": "The Treaty of Easton in October 1758 promised that white settlers would not build farms west of the Allegheny mountains.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "british_america::8::B"
+          ],
+          "historianNote": "Supported! Source B records Britain’s formal pledge protecting hunting grounds west of the Alleghenies."
+        },
+        {
+          "id": "s3",
+          "text": "Once Britain defeated France at Quebec in 1759, Great Lakes Indigenous nations accepted that Britain had conquered them and surrendered their lands peacefully.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "acceptedTags": [
+            "fact_slip",
+            "too_sweeping"
+          ],
+          "validSourceUids": [
+            "british_america::8::E"
+          ],
+          "historianNote": "Contradicted! In 1761, Ojibwe leader Minavavana told a British trader (Source E): “although you have conquered the French, you have not yet conquered us.”",
+          "correctedSentence": "Even after France surrendered Canada, Indigenous leaders such as Minavavana rejected British claims of conquest over Great Lakes woods, lakes, and homelands."
+        },
+        {
+          "id": "s4",
+          "text": "Benjamin West’s 1770 painting The Death of General Wolfe is a photographic eyewitness record taken during the 1759 battle.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "acceptedTags": [
+            "fact_slip",
+            "too_sweeping"
+          ],
+          "validSourceUids": [
+            "british_america::8::D",
+            "british_america::8::C"
+          ],
+          "historianNote": "Contradicted! West painted the scene eleven years later in London (Source D), carefully posing figures like a kneeling Indigenous ally to turn a brutal battle into heroic theatre.",
+          "correctedSentence": "West painted The Death of General Wolfe in 1770—eleven years after Quebec—arranging figures artfully to shape British memory rather than recording the battle literally."
+        }
+      ]
+    },
+    {
+      "id": "ba_kt3_stamp_boston_massacre",
+      "unitId": "british_america",
+      "keyStage": "GCSE",
+      "isSolemn": false,
+      "unitLabel": "GCSE British America",
+      "lessonIndex": 11,
+      "lessonId": "lesson_12",
+      "lessonLabel": "KT3.1: Stamp Act, Townshend Duties & Boston Massacre (1765–70)",
+      "title": "Was Paul Revere’s Famous Print the Whole Truth About the Boston Massacre?",
+      "examLink": "Paper 2 (P2): Stamp Act, Women’s Boycotts & Boston Massacre (1770)",
+      "missingVoicesPrompt": "Balance Patriot engravings and Congress resolutions against apprentice diaries and courtroom defence speeches.",
+      "sourceUids": [
+        "british_america::11::A",
+        "british_america::11::B",
+        "british_america::11::C",
+        "british_america::11::D",
+        "british_america::11::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Delegates at the 1765 Stamp Act Congress argued that Englishmen could not legitimately be taxed except by their own elected representatives.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "british_america::11::A"
+          ],
+          "historianNote": "Supported! Source A states directly that no taxes may be imposed without colonial consent through elected assemblies."
+        },
+        {
+          "id": "s2",
+          "text": "Only wealthy male merchants resisted British taxes; colonial women played no meaningful part in the 1760s boycotts.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "acceptedTags": [
+            "missing_voice",
+            "fact_slip"
+          ],
+          "validSourceUids": [
+            "british_america::11::B"
+          ],
+          "historianNote": "Beyond the archive! Mercy Otis Warren (Source B) shows spinning wheels and homespun cloth turned household boycotts of English tea into powerful daily resistance.",
+          "correctedSentence": "Colonial resistance relied heavily on women’s everyday boycotts—spinning homespun cloth and refusing British tea—alongside merchant non-importation agreements."
+        },
+        {
+          "id": "s3",
+          "text": "Tensions in Boston boiled over partly because off-duty redcoats competed directly with local labourers for spare-time dock and shoe-mending wages.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "british_america::11::C"
+          ],
+          "historianNote": "Supported! The 1768 apprentice diary (Source C) documents soldiers offering to mend shoes for half a labourer’s wage."
+        },
+        {
+          "id": "s4",
+          "text": "Paul Revere’s “Bloody Massacre” engraving proves redcoats fired coldly on a silent, peaceful crowd with zero provocation.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ],
+          "validSourceUids": [
+            "british_america::11::D",
+            "british_america::11::E"
+          ],
+          "historianNote": "Overstated! Revere’s print (Source E) is sharp propaganda under a “Butcher’s Hall” sign, while John Adams’s courtroom defence (Source D) highlights contested facts during a tense King Street clash.",
+          "correctedSentence": "Paul Revere’s copper engraving was deliberately staged as Patriot propaganda to unite colonies against troops, simplifying a confused and angry clash on King Street."
+        }
+      ]
+    },
+    {
+      "id": "ba_kt3_yorktown_paris_loyalists",
+      "unitId": "british_america",
+      "keyStage": "GCSE",
+      "isSolemn": true,
+      "unitLabel": "GCSE British America",
+      "lessonIndex": 15,
+      "lessonId": "lesson_16",
+      "lessonLabel": "KT3.5: Aftermath: Slavery, Indigenous Peoples & Loyalists (1775–83+)",
+      "title": "Did the 1783 Peace of Paris Deliver Equal Freedom and Fair Land to Everyone?",
+      "examLink": "Paper 2 (P2): Slavery, Black Loyalists, Haudenosaunee & Loyalist Exile (1775–83+)",
+      "missingVoicesPrompt": "Notice how white Loyalist petitions, Boston King’s memoir, and Joseph Brant’s words reveal sharp inequalities hidden behind the word “liberty”.",
+      "sourceUids": [
+        "british_america::15::A",
+        "british_america::15::B",
+        "british_america::15::C",
+        "british_america::15::D",
+        "british_america::15::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Lord Dunmore’s Proclamation of November 1775 offered freedom to enslaved people owned by Patriots who were able and willing to join British forces.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "british_america::15::A"
+          ],
+          "historianNote": "Supported! Source A explicitly declares enslaved workers belonging to rebels free if they bear arms for Britain."
+        },
+        {
+          "id": "s2",
+          "text": "Black and white Loyalists resettled in Nova Scotia received identical fertile farmland and equal support after leaving New York in 1783.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "acceptedTags": [
+            "fact_slip",
+            "too_sweeping"
+          ],
+          "validSourceUids": [
+            "british_america::15::B",
+            "british_america::15::D"
+          ],
+          "historianNote": "Contradicted! Boston King’s memoir (Source B) recalls white Loyalists receiving the richest meadows while Black Loyalists broke stony land at Birchtown.",
+          "correctedSentence": "Although white Loyalists also suffered exile hardships (Source D), Boston King testifies that Black Loyalists received far smaller, rockier plots in Nova Scotia than white settlers."
+        },
+        {
+          "id": "s3",
+          "text": "Mohawk leader Joseph Brant backed Britain mainly because he feared victorious Patriot settlers would destroy Haudenosaunee farms and homelands.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "british_america::15::C"
+          ],
+          "historianNote": "Supported! Source C quotes Brant warning that rebel victory would sweep away Mohawk fields in a single summer."
+        },
+        {
+          "id": "s4",
+          "text": "Because Pennsylvania passed a Gradual Abolition Act in March 1780, slavery ended immediately across the entire new United States.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ],
+          "validSourceUids": [
+            "british_america::15::E"
+          ],
+          "historianNote": "Overstated! Source E shows Pennsylvania’s own 1780 step was gradual and state-level; northern abolition did not end plantation slavery in the southern states.",
+          "correctedSentence": "Pennsylvania’s 1780 Gradual Abolition Act signalled shifting northern attitudes linked to revolutionary rhetoric, yet slavery persisted widely across southern states after 1783."
         }
       ]
     }

@@ -66,6 +66,7 @@ const ALL_SECONDARY_UNITS = [
   // GCSE Units
   'american_west',
   'spain_new_world',
+  'british_america',
   'anglo_saxon_norman',
   'henry_viii_ministers',
   'migrants_britain',
@@ -411,6 +412,22 @@ const UNIT_META = {
       'Structures fourteen balanced canonical enquiries (KT1: 4 | KT2: 5 | KT3: 5) spanning Granada, Columbus, Tainos & Caribs, Tordesillas (1494), Santo Domingo, Laws of Burgos, Cuba & Hatuey, Balboa, Magellan & Philippines, Cortés, Malintzin & Tlaxcala, Catholic symbols & Tenochtitlan, New Spain & Panama, Inca civil war, Cajamarca, Siege of Cuzco, Viceroys, Las Casas & New Laws (1542), Potosí & Zacatecas, La Paz (1548), inflation, slavery, and imperial government.',
     safeguardingDefault:
       'Multi-Perspective Balance & Dignity: Foreground Indigenous voices and chronicles (Taino, Carib, Tlaxcalan Lienzo de Tlaxcala, Florentine Codex, Anales de Tlatelolco, Guaman Poma) alongside Spanish accounts. Separate Mexico (Cortés / Aztecs) from Peru (Pizarro / Incas) explicitly, and teach colonial massacres, smallpox, forced labour, and transatlantic slavery with solemn historical accuracy.',
+  },
+  british_america: {
+    stage: 'GCSE',
+    cohortBadge: 'Pearson Edexcel GCSE (9–1) • Paper 2 Period Study Option P2 (1HI0/P2)',
+    accent: '#0c4a6e',
+    accentDark: '#082f49',
+    accentSoft: '#f0f9ff',
+    accentBorder: '#7dd3fc',
+    curriculumFocus:
+      'Pearson Edexcel GCSE (9–1) History Paper 2 Option P2: British America, 1713–83: empire and revolution (KT1 British settlement 1713–41; KT2 A disrupted society 1742–64; KT3 The loss of an empire 1765–83).',
+    disciplinaryThreads:
+      'Paper 2 Period Study Tariffs (post-June 2025): Split Q1(a)/(b) Two Consequences (2×4m = 8m), Q2 Analytical Narrative Account (8m), and Q3 Explain the Importance of X for Y (2×8m = 16m).',
+    summaryFallback:
+      'Structures sixteen balanced enquiries (KT1: 5 | KT2: 6 | KT3: 5) spanning immigration, piracy, transatlantic slavery, Stono (1739), the New York Conspiracy (1741), smuggling, the Great Awakening, Enlightenment, the French and Indian War, Pontiac’s Rebellion, Paxton Boys, Sugar and Stamp Acts, Boston Massacre, Tea Crisis, Declaration of Independence, Saratoga, Yorktown, Peace of Paris, Loyalists, Black Loyalists, and Haudenosaunee nations.',
+    safeguardingDefault:
+      'Multi-Perspective Balance & Dignity: Foreground enslaved African, Indigenous (Haudenosaunee, Cherokee, Odawa, Lenape), female, Loyalist, and Patriot voices (10/18 diverse Key Individuals). Teach the Middle Passage, Stono Rebellion, New York Conspiracy trials, and Paxton Boys massacres with solemn historical dignity and zero classroom roleplay.',
   },
   cme_new: {
     stage: 'GCSE',

@@ -718,5 +718,41 @@
       "House of Trade",
       "Council of the Indies"
     ]
+  },
+  "units": {
+    "british_america": {
+      "verified_date": "2026-12-24",
+      "spec_code": "1HI0/P2",
+      "key_dates": {
+        "treaty_of_utrecht": "1713",
+        "piracy_act": "1717",
+        "blackbeard_killed": "22 November 1718",
+        "molasses_act": "1733",
+        "georgia_slavery_ban": "1735 (repealed 1751)",
+        "fort_mose": "1738",
+        "stono_rebellion": "9 September 1739",
+        "negro_act": "1740",
+        "ny_conspiracy": "1741",
+        "king_georges_war": "1744–48",
+        "french_indian_war": "1754–63",
+        "quebec_plains_of_abraham": "13 September 1759",
+        "treaty_of_paris_1763": "1763",
+        "proclamation_act": "October 1763",
+        "paxton_boys_conestoga": "December 1763",
+        "sugar_act": "April 1764",
+        "stamp_act": "March 1765",
+        "townshend_duties": "1767",
+        "boston_massacre": "5 March 1770",
+        "boston_tea_party": "16 December 1773",
+        "intolerable_acts": "1774",
+        "lexington_concord": "19 April 1775",
+        "common_sense": "January 1776",
+        "declaration_of_independence": "4 July 1776",
+        "saratoga": "17 October 1777",
+        "french_alliance": "February 1778",
+        "yorktown": "19 October 1781",
+        "peace_of_paris_1783": "3 September 1783"
+      }
+    }
   }
 }

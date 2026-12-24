@@ -5874,6 +5874,356 @@ export const SCHEMES_OF_WORK_DATA = {
       }
     ]
   },
+  "british_america": {
+      "unitId": "british_america",
+      "yearGroup": "GCSE (9–1)",
+      "keyStage": "GCSE",
+      "title": "Edexcel Paper 2 (Option P2): British America, 1713–83: empire and revolution",
+      "subtitle": "Settlement, Piracy, Slavery, Great Awakening, French & Indian War, Revolution & Loyalists (1HI0/P2)",
+      "overarchingEnquiry": "How did thirteen thriving British colonies transform into an independent nation and a loyal Canada between 1713 and 1783?",
+      "textbookPdf": "/pdfs/british_america_textbook.pdf",
+      "workbookPdf": "/pdfs/british_america_pupil_workbook.pdf",
+      "deliveryRoutes": {
+          "routeA": {
+              "label": "Route A: Chronological Specification Spine (KT1 → KT2 → KT3)",
+              "sequence": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15,
+                  16
+              ],
+              "rationale": "Recommended default for post-June 2025 Paper 2 Option P2 coherence across 1713–41, 1742–64, and 1765–83."
+          },
+          "routeB": {
+              "label": "Route B: 4-Strand Thematic Delivery Sequence",
+              "strands": [
+                  {
+                      "strand": "Strand 1: Settlement, Trade & Maritime Order",
+                      "lessons": [
+                          1,
+                          2,
+                          5
+                      ]
+                  },
+                  {
+                      "strand": "Strand 2: Slavery, Resistance & Aftermath",
+                      "lessons": [
+                          3,
+                          4,
+                          16
+                      ]
+                  },
+                  {
+                      "strand": "Strand 3: Faith, Reason & Print Culture",
+                      "lessons": [
+                          6,
+                          7
+                      ]
+                  },
+                  {
+                      "strand": "Strand 4: Imperial Wars & Revolution",
+                      "lessons": [
+                          8,
+                          9,
+                          10,
+                          11,
+                          12,
+                          13,
+                          14,
+                          15
+                      ]
+                  }
+              ],
+              "rationale": "Ideal for departments tracing thematic causation across trade, slavery, ideas, and revolution before locking KT date-fences."
+          }
+      },
+      "enquiries": [
+          {
+              "num": 1,
+              "title": "KT 1.1: Colonial Society, Expansion & Immigration (1713–41)",
+              "enquiryQuestion": "How did expansion and immigration transform colonial society between 1713 and 1741?",
+              "disciplinaryFocus": "Paper 2 Option P2 (Split Q1a/b 2×4m Consequence, Q2 8m Narrative, Q3 2×8m Importance)",
+              "sources": "Letter from a German Immigrant in Pennsylvania (1724); Account of Scots-Irish Arrival on the Frontier (1730); Petition from Cherokee Leaders to South Carolina (1730)",
+              "keyFigure": "Alexander Spotswood & Frontier Settlers",
+              "figureRole": "Virginia Governor & Migrant Families",
+              "vocabulary": [
+                  "Thirteen Colonies",
+                  "Backcountry",
+                  "Scots-Irish",
+                  "Indentured servant",
+                  "Colonial assembly",
+                  "Board of Trade"
+              ]
+          },
+          {
+              "num": 2,
+              "title": "KT 1.2: Atlantic Trade, Piracy & Governor Spotswood (1713–22)",
+              "enquiryQuestion": "How did Britain suppress piracy and secure American trade between 1713 and 1722?",
+              "disciplinaryFocus": "Paper 2 Option P2 (Split Q1a/b 2×4m Consequence, Q2 8m Narrative, Q3 2×8m Importance)",
+              "sources": "King George I’s Proclamation of Pardon (September 1717); Account of ‘Black Sam’ Bellamy’s Speech (1717); Petition of Virginia Tobacco Planters (1717)",
+              "keyFigure": "Edward Teach (‘Blackbeard’) & Gov. Spotswood",
+              "figureRole": "Pirate Captain & Virginia Governor",
+              "vocabulary": [
+                  "Tobacco",
+                  "Piracy",
+                  "Privateer",
+                  "Vice-admiralty court",
+                  "Pardon",
+                  "Bounty"
+              ]
+          },
+          {
+              "num": 3,
+              "title": "KT 1.3: Transatlantic Slavery, Plantations & Colonial Society (1713–41)",
+              "enquiryQuestion": "How did transatlantic slavery shape the colonial economy and society between 1713 and 1741?",
+              "disciplinaryFocus": "Paper 2 Option P2 (Split Q1a/b 2×4m Consequence, Q2 8m Narrative, Q3 2×8m Importance)",
+              "sources": "Olaudah Equiano’s Memory of the Middle Passage (published 1789); Runaway Advertisement in the Virginia Gazette (1737); South Carolina Slave Code Provision (1712 / revised 1735)",
+              "keyFigure": "Enslaved Africans & James Oglethorpe",
+              "figureRole": "Plantation Labourers & Georgia Founder",
+              "vocabulary": [
+                  "Atlantic trade triangle",
+                  "Middle Passage",
+                  "Chattel slavery",
+                  "Task system",
+                  "Slave codes",
+                  "Fugitive"
+              ]
+          },
+          {
+              "num": 4,
+              "title": "KT 1.4: Resistance & Fear: Stono (1739) & New York (1741)",
+              "enquiryQuestion": "How did the Stono Rebellion and New York Conspiracy reshape colonial control between 1739 and 1741?",
+              "disciplinaryFocus": "Paper 2 Option P2 (Split Q1a/b 2×4m Consequence, Q2 8m Narrative, Q3 2×8m Importance)",
+              "sources": "Letter from Francisco Menéndez & Fort Mose Militia (1738); Eyewitness Account of the Stono March (1739); Extracts from the South Carolina Negro Act (May 1740)",
+              "keyFigure": "Jemmy (Cato), Francisco Menéndez & Mary Burton",
+              "figureRole": "Stono Leader, Fort Mose Commander & Witness",
+              "vocabulary": [
+                  "Fort Mose",
+                  "Stono Rebellion",
+                  "White colonial militia",
+                  "Negro Act (1740)",
+                  "New York Conspiracy",
+                  "Mary Burton"
+              ]
+          },
+          {
+              "num": 5,
+              "title": "KT 1.5: Smuggling, Customs Revenue & the Fur Trade (1713–41)",
+              "enquiryQuestion": "Why did Britain struggle to control colonial smuggling, customs revenue, and the fur trade by 1741?",
+              "disciplinaryFocus": "Paper 2 Option P2 (Split Q1a/b 2×4m Consequence, Q2 8m Narrative, Q3 2×8m Importance)",
+              "sources": "Preamble to the Molasses Act (1733); Complaint of a Rhode Island Merchant (1734); Customs Inspector’s Report to the Treasury (1738)",
+              "keyFigure": "Haudenosaunee & Cherokee Fur Diplomats",
+              "figureRole": "Indigenous Nations & Trade Negotiators",
+              "vocabulary": [
+                  "Mercantilism",
+                  "Salutary neglect",
+                  "Navigation Acts",
+                  "Molasses Act (1733)",
+                  "Smuggling",
+                  "Customs revenue"
+              ]
+          },
+          {
+              "num": 6,
+              "title": "KT 2.1: Religious Revivals & the Great Awakening (1730s–40s)",
+              "enquiryQuestion": "How did the Great Awakening and revivalist preachers disrupt colonial society in the 1730s–40s?",
+              "disciplinaryFocus": "Paper 2 Option P2 (Split Q1a/b 2×4m Consequence, Q2 8m Narrative, Q3 2×8m Importance)",
+              "sources": "Nathan Cole’s Race to Hear Whitefield (1740); Benjamin Franklin Listening to Whitefield (1739); Old Light Critique by Charles Chauncy (1743)",
+              "keyFigure": "George Whitefield & Phillis Wheatley",
+              "figureRole": "Revivalist Preacher & Enslaved Poet",
+              "vocabulary": [
+                  "Great Awakening",
+                  "Revivalist preachers",
+                  "George Whitefield",
+                  "Jonathan Edwards",
+                  "Old Lights",
+                  "New Lights"
+              ]
+          },
+          {
+              "num": 7,
+              "title": "KT 2.2: The Enlightenment & Benjamin Franklin (1742–64)",
+              "enquiryQuestion": "How significant were the Enlightenment and Benjamin Franklin for colonial society?",
+              "disciplinaryFocus": "Paper 2 Option P2 (Split Q1a/b 2×4m Consequence, Q2 8m Narrative, Q3 2×8m Importance)",
+              "sources": "Franklin’s Rules for the Library Company (1731); Sayings from Poor Richard’s Almanack (1733–58); Phillis Wheatley’s Letter on Reason & Freedom (1774)",
+              "keyFigure": "Benjamin Franklin",
+              "figureRole": "Printer, Scientist & Philanthropist",
+              "vocabulary": [
+                  "The Enlightenment",
+                  "John Locke",
+                  "Public libraries",
+                  "Philanthropist",
+                  "Pennsylvania Gazette",
+                  "Poor Richard’s Almanack"
+              ]
+          },
+          {
+              "num": 8,
+              "title": "KT 2.3: King George’s War & Outbreak of the French & Indian War (1744–57)",
+              "enquiryQuestion": "Why did imperial conflict erupt in North America and nearly defeat Britain by 1757?",
+              "disciplinaryFocus": "Paper 2 Option P2 (Split Q1a/b 2×4m Consequence, Q2 8m Narrative, Q3 2×8m Importance)",
+              "sources": "Massachusetts Anger Over Returning Louisbourg (1748); Ottawa Chief’s Warning on British Expansion (1754); George Washington’s Letter After Braddock’s Defeat (1755)",
+              "keyFigure": "George Washington & Edward Braddock",
+              "figureRole": "Colonial Militia & British General",
+              "vocabulary": [
+                  "King George’s War",
+                  "Louisbourg",
+                  "Ohio River Valley",
+                  "Fort Necessity",
+                  "Braddock’s defeat",
+                  "Fort William Henry"
+              ]
+          },
+          {
+              "num": 9,
+              "title": "KT 2.4: Pitt, Wolfe at Quebec (1759) & the Treaty of Paris (1763)",
+              "enquiryQuestion": "How did Britain conquer Canada, and why did the Treaty of Paris (1763) create new crises?",
+              "disciplinaryFocus": "Paper 2 Option P2 (Split Q1a/b 2×4m Consequence, Q2 8m Narrative, Q3 2×8m Importance)",
+              "sources": "William Pitt’s Promise to Colonial Assemblies (December 1757); Treaty of Easton Agreement Note (October 1758); Officer’s Eyewitness Note on the Plains of Abraham (1759)",
+              "keyFigure": "William Pitt & Major-General James Wolfe",
+              "figureRole": "War Minister & Commander at Quebec",
+              "vocabulary": [
+                  "William Pitt",
+                  "Treaty of Easton (1758)",
+                  "James Wolfe",
+                  "Plains of Abraham",
+                  "Treaty of Paris (1763)",
+                  "Fort Pitt"
+              ]
+          },
+          {
+              "num": 10,
+              "title": "KT 2.5: Pontiac’s Rebellion, Proclamation Act & Paxton Boys (1763–64)",
+              "enquiryQuestion": "How did Pontiac’s Rebellion, the Proclamation Act, and the Paxton Boys shatter frontier peace in 1763–64?",
+              "disciplinaryFocus": "Paper 2 Option P2 (Split Q1a/b 2×4m Consequence, Q2 8m Narrative, Q3 2×8m Importance)",
+              "sources": "Speech Attributed to Pontiac Outside Detroit (May 1763); Royal Proclamation of October 1763 (Extract); Benjamin Franklin Condemning the Paxton Boys (January 1764)",
+              "keyFigure": "Neolin, Chief Pontiac & Conestoga Victims",
+              "figureRole": "Lenape Prophet & Odawa War Leader",
+              "vocabulary": [
+                  "Jeffery Amherst",
+                  "Neolin",
+                  "Pontiac’s Rebellion",
+                  "Proclamation Act (1763)",
+                  "Paxton Boys",
+                  "Conestoga"
+              ]
+          },
+          {
+              "num": 11,
+              "title": "KT 2.6: Postwar Relations, War Debt & the Sugar Act (1763–64)",
+              "enquiryQuestion": "Why did the Sugar Act (1764) shatter postwar goodwill between Britain and the colonies?",
+              "disciplinaryFocus": "Paper 2 Option P2 (Split Q1a/b 2×4m Consequence, Q2 8m Narrative, Q3 2×8m Importance)",
+              "sources": "George Grenville Defending Colonial Taxes (1764); Preamble to the Sugar Act (April 1764); Boston Merchants’ Protest Committee (1764)",
+              "keyFigure": "George Grenville & James Otis",
+              "figureRole": "British Prime Minister & Boston Lawyer",
+              "vocabulary": [
+                  "George Grenville",
+                  "British war debt",
+                  "Standing army",
+                  "Sugar Act (1764)",
+                  "Currency Act (1764)",
+                  "Boston merchants"
+              ]
+          },
+          {
+              "num": 12,
+              "title": "KT 3.1: Stamp Act, Townshend Duties & Boston Massacre (1765–70)",
+              "enquiryQuestion": "Why did British tax policies spiral into the Boston Massacre between 1765 and 1770?",
+              "disciplinaryFocus": "Paper 2 Option P2 (Split Q1a/b 2×4m Consequence, Q2 8m Narrative, Q3 2×8m Importance)",
+              "sources": "Resolution of the Stamp Act Congress (October 1765); Mercy Otis Warren on Boycotts & Liberty (c1770); Diary of a Boston Apprentice on Troops (1768)",
+              "keyFigure": "Crispus Attucks, Mercy Otis Warren & John Adams",
+              "figureRole": "Sailor, Writer & Defence Lawyer",
+              "vocabulary": [
+                  "Stamp Act (1765)",
+                  "Sons of Liberty",
+                  "Daughters of Liberty",
+                  "Declaratory Act (1766)",
+                  "Townshend Duties (1767)",
+                  "Boston Massacre (1770)"
+              ]
+          },
+          {
+              "num": 13,
+              "title": "KT 3.2: Tea Party, Intolerable Acts & Continental Congresses (1773–75)",
+              "enquiryQuestion": "How did the Boston Tea Party and Intolerable Acts drive the colonies from protest to war?",
+              "disciplinaryFocus": "Paper 2 Option P2 (Split Q1a/b 2×4m Consequence, Q2 8m Narrative, Q3 2×8m Importance)",
+              "sources": "Shoemaker George Hewes on the Tea Party (1773); Lord North Justifying the Coercive Acts (1774); Patrick Henry at the First Continental Congress (1774)",
+              "keyFigure": "Sam Adams & Continental Congress Delegates",
+              "figureRole": "Patriot Organiser & Colonial Leaders",
+              "vocabulary": [
+                  "Boston Tea Party (1773)",
+                  "Intolerable Acts (1774)",
+                  "Quebec Act (1774)",
+                  "First Continental Congress",
+                  "Lexington and Concord",
+                  "Second Continental Congress"
+              ]
+          },
+          {
+              "num": 14,
+              "title": "KT 3.3: Common Sense, Independence & Saratoga (1776–78)",
+              "enquiryQuestion": "How did Common Sense, Washington’s leadership, and Saratoga transform the War of Independence?",
+              "disciplinaryFocus": "Paper 2 Option P2 (Split Q1a/b 2×4m Consequence, Q2 8m Narrative, Q3 2×8m Importance)",
+              "sources": "Thomas Paine, Common Sense (January 1776); Opening of the Declaration of Independence (4 July 1776); Soldier Joseph Plumb Martin at Valley Forge (Winter 1777–78)",
+              "keyFigure": "Thomas Paine, Thomas Jefferson & George Washington",
+              "figureRole": "Pamphleteer, Drafter & Commander",
+              "vocabulary": [
+                  "Common Sense",
+                  "Declaration of Independence",
+                  "Valley Forge",
+                  "Trenton",
+                  "Saratoga (1777)",
+                  "Baron von Steuben"
+              ]
+          },
+          {
+              "num": 15,
+              "title": "KT 3.4: British Mistakes, Yorktown & the Peace of Paris (1778–83)",
+              "enquiryQuestion": "Why did Britain lose the War of Independence and what did the Peace of Paris (1783) decide?",
+              "disciplinaryFocus": "Paper 2 Option P2 (Split Q1a/b 2×4m Consequence, Q2 8m Narrative, Q3 2×8m Importance)",
+              "sources": "Letter of a British Supply Officer in New York (1778); British Officer’s Note on Patriot Guerrillas in Carolina (1780); Cornwallis’s Surrender Dispatch From Yorktown (October 1781)",
+              "keyFigure": "Lord Cornwallis, Rochambeau & Benjamin Franklin",
+              "figureRole": "British General, French Ally & Diplomat",
+              "vocabulary": [
+                  "British mistakes",
+                  "Charles Cornwallis",
+                  "Yorktown (1781)",
+                  "Admiral de Grasse",
+                  "Rochambeau",
+                  "Lord North"
+              ]
+          },
+          {
+              "num": 16,
+              "title": "KT 3.5: Aftermath: Slavery, Indigenous Peoples & Loyalists (1775–83+)",
+              "enquiryQuestion": "Who gained and who lost most from American independence after 1783?",
+              "disciplinaryFocus": "Paper 2 Option P2 (Split Q1a/b 2×4m Consequence, Q2 8m Narrative, Q3 2×8m Importance)",
+              "sources": "Lord Dunmore’s Proclamation (November 1775); Boston King’s Memoir of Reaching Birchtown (1783); Joseph Brant Explaining Mohawk Loyalty to Britain (1776)",
+              "keyFigure": "Boston King & Thayendanegea (Joseph Brant)",
+              "figureRole": "Black Loyalist & Mohawk Diplomat",
+              "vocabulary": [
+                  "Lord Dunmore’s Proclamation",
+                  "Book of Negroes",
+                  "Birchtown",
+                  "Thayendanegea (Joseph Brant)",
+                  "Sullivan Expedition (1779)",
+                  "Loyalists"
+              ]
+          }
+      ]
+  },
   "american_west": {
     "unitId": "american_west",
     "yearGroup": "GCSE (9–1)",

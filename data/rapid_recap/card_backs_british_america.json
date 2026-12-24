@@ -1,0 +1,854 @@
+{
+  "unitId": "british_america",
+  "schemaVersion": "v1-card-backs-1to1",
+  "lessons": {
+    "lesson_1": [
+      [
+        {
+          "title": "Population hit ~900,000",
+          "detail": "Peace after **1713** and young marriages drove rapid growth across thirteen colonies, pushing total numbers from roughly **360,000** toward 900,000 by 1741.",
+          "link": "Fast growth created urgent demand for new inland farmland and trade."
+        },
+        {
+          "title": "Scots-Irish & Germans",
+          "detail": "Fleeing high rents and hardship, **Scots-Irish** and **German** families arrived through Philadelphia after 1717, widening colonial faiths and frontier cultures.",
+          "link": "Diverse migration broke purely English patterns of settlement across America."
+        },
+        {
+          "title": "Great Wagon Road west",
+          "detail": "Because rich coastal acres cost too much, newcomers pushed south-west along the **Great Wagon Road**, clearing **Appalachian backcountry** farms.",
+          "link": "Westward movement directly sparked land friction with neighbouring Indigenous nations."
+        }
+      ],
+      [
+        {
+          "title": "Coastal planter elites",
+          "detail": "Wealthy **merchants** and **Chesapeake planters** controlled trade and assembly seats, concentrating political influence along the older Atlantic coastline.",
+          "link": "Coastal dominance left inland communities feeling taxed without fair representation."
+        },
+        {
+          "title": "Frontier lacked courts",
+          "detail": "Backcountry settlers paid colonial taxes yet lived days from **county courts**, sheriffs, and defensive **frontier forts** during border disputes.",
+          "link": "Weak protection fuelled deep east-versus-west resentment across southern colonies."
+        },
+        {
+          "title": "Poor waged labourers",
+          "detail": "Landless **white labourers** in southern ports competed alongside unpaid **enslaved workers**, shrinking wages and widening colonial class gaps.",
+          "link": "Economic strain hardened divides between wealthy landowners and poorer colonists."
+        }
+      ],
+      [
+        {
+          "title": "Royal governors ruled",
+          "detail": "The **British Crown** appointed royal governors in most colonies to enforce imperial laws, command **local militia**, and protect trade.",
+          "link": "Distant royal authority often clashed with everyday colonial priorities."
+        },
+        {
+          "title": "Assemblies held purse",
+          "detail": "Elected **colonial assemblies** controlled local budgets and even governors’ **annual salaries**, giving voters leverage over royal officials directly.",
+          "link": "Control over taxation built strong habits of colonial self-government."
+        },
+        {
+          "title": "Appalachian borderland",
+          "detail": "West of the **Appalachian ridge**, powerful **Indigenous nations** governed trade routes and blocked unchecked British farming expansion directly.",
+          "link": "Imperial rivalry along this frontier set up decades of border conflict."
+        }
+      ]
+    ],
+    "lesson_2": [
+      [
+        {
+          "title": "Tobacco trade at risk",
+          "detail": "Chesapeake **tobacco**, Carolina rice, and ship timber crossed east to **Britain**, returning cloth, tea, and iron tools across vulnerable shipping lanes.",
+          "link": "Unchecked pirate attacks threatened Britain’s richest colonial profits and taxes."
+        },
+        {
+          "title": "Blackbeard in Charleston",
+          "detail": "In **May 1718**, Edward Teach (**Blackbeard**) blockaded Charleston harbour for a week, seizing vessels and demanding a medicine chest.",
+          "link": "Blockading a major American port turned piracy into an imperial crisis."
+        },
+        {
+          "title": "Bellamy sank on Whydah",
+          "detail": "**Black Sam Bellamy** captured the heavily armed ship **Whydah** in 1717 before a Cape Cod storm wrecked her with stolen cargo.",
+          "link": "High-profile captures showed pirates struck even wealthy transatlantic trade routes."
+        }
+      ],
+      [
+        {
+          "title": "1717 Royal Proclamation",
+          "detail": "King **George I** offered a free **royal pardon** in September 1717 to pirates surrendering peacefully before a September 1718 deadline.",
+          "link": "The offer split wavering crews before harsher naval hunting began."
+        },
+        {
+          "title": "1718 Piracy Act passed",
+          "detail": "Parliament’s **1718 Piracy Act** created tougher penalties and bounties to break the **sheltering networks** supporting Atlantic raiders directly.",
+          "link": "Formal imperial law backed naval force across distant American colonies."
+        },
+        {
+          "title": "No colonial jury needed",
+          "detail": "Special **vice-admiralty courts** judged pirates overseas without **sympathetic local juries**, ending easy acquittals inside smuggling ports in practice.",
+          "link": "Removing jury shields made execution a real threat for raiders."
+        }
+      ],
+      [
+        {
+          "title": "Spotswood funded sloops",
+          "detail": "Virginia’s **Governor Spotswood** spent his own money and posted a **£100 bounty** to hire two shallow sloops against Blackbeard.",
+          "link": "Fast private action overcame slow communication with London ministries."
+        },
+        {
+          "title": "Ocracoke kill (Nov 1718)",
+          "detail": "On **22 November 1718**, Lieutenant **Robert Maynard** cornered and killed Blackbeard inside shallow waters at Ocracoke Inlet directly.",
+          "link": "Killing Britain’s most feared pirate shattered raider morale along the coast."
+        },
+        {
+          "title": "Shipping stayed safer",
+          "detail": "By **1722**, large pirate fleets vanished from American waters, lowering **freight insurance** and protecting expanding tobacco convoys directly.",
+          "link": "Suppression of piracy secured the booming trade with Britain."
+        }
+      ]
+    ],
+    "lesson_3": [
+      [
+        {
+          "title": "Cloth & guns to Africa",
+          "detail": "Merchant ships sailed from **Bristol** and **Liverpool** carrying manufactured cloth, iron bars, copper, and guns to buy captives on the West African coast.",
+          "link": "British industrial goods directly financed the transatlantic slave trade."
+        },
+        {
+          "title": "Middle Passage horrors",
+          "detail": "Kidnapped Africans endured **six to twelve weeks** chained tightly below deck on overcrowded ships, suffering **disease, thirst, and** high death rates.",
+          "link": "Brutal transport dehumanised captives before plantation work even began."
+        },
+        {
+          "title": "Rum, tobacco & rice",
+          "detail": "On the final leg back east, ships carried **slave-grown tobacco**, **Carolina rice**, and Caribbean sugar straight into prosperous British ports.",
+          "link": "Colonial exports enriched London merchants and funded imperial taxes."
+        }
+      ],
+      [
+        {
+          "title": "Chesapeake tobacco grew",
+          "detail": "**Virginia** and **Maryland** replaced short-term white servants with lifelong enslaved labour working sprawling tobacco plantations along tidal rivers.",
+          "link": "Permanent forced labour built powerful southern planter dynasties quickly."
+        },
+        {
+          "title": "Carolina rice skills",
+          "detail": "South Carolina planters deliberately bought captives from **West African rice regions** whose **irrigation expertise** mastered humid coastal swamps.",
+          "link": "Stolen African farming skill generated vast colonial wealth quickly."
+        },
+        {
+          "title": "Black majority in SC",
+          "detail": "By the **1730s**, enslaved Africans outnumbered white colonists in **South Carolina**, creating sharp anxiety across isolated plantation parishes.",
+          "link": "Demographic imbalance pushed nervous white rulers toward tighter surveillance."
+        }
+      ],
+      [
+        {
+          "title": "Slave codes: no rights",
+          "detail": "Colonial **slave codes** defined enslaved people as **property**, outlawing legal marriage, land ownership, writing, and court testimony against white owners.",
+          "link": "Written laws locked the position of enslaved people permanently beneath society."
+        },
+        {
+          "title": "Harsh fugitive tracking",
+          "detail": "Runaway notices, **cash bounties**, mounted patrols, and brutal **corporal punishments** targeted enslaved people fleeing harsh plantations in practice.",
+          "link": "Severe treatment of fugitives deterred escape yet never broke resistance."
+        },
+        {
+          "title": "Georgia ban (1735–51)",
+          "detail": "**James Oglethorpe** banned slavery in **Georgia (1735)** to settle Britain’s poor and buffer Spanish Florida, before planters repealed it in 1751.",
+          "link": "Repealing the ban proved plantation profits overwhelmed early reform ideals."
+        }
+      ]
+    ],
+    "lesson_4": [
+      [
+        {
+          "title": "Spain backed Fort Mose",
+          "detail": "In **1738**, Spain established **Fort Mose** north of St. Augustine under free Black commander Francisco Menéndez, promising freedom to Carolina runaways.",
+          "link": "Spain’s decision turned escape south into an achievable freedom goal."
+        },
+        {
+          "title": "Jemmy led Stono (1739)",
+          "detail": "On **9 September 1739**, literate Kongolese fighter **Jemmy (Cato)** led roughly twenty enslaved men to raid Hutchinson’s store for muskets.",
+          "link": "Trained African fighters turned everyday resistance into armed rebellion."
+        },
+        {
+          "title": "80–100 marched south",
+          "detail": "Shouting **“Liberty!”** behind drums and banners, numbers swelled near **80 to 100 rebels** before mounted colonial militia killed dozens by dusk.",
+          "link": "The largest mainland uprising stunned white planters across British America."
+        }
+      ],
+      [
+        {
+          "title": "Banned drums & writing",
+          "detail": "South Carolina’s **Negro Act (May 1740)** outlawed **drums, horns, and** writing lessons, punishing anyone helping enslaved people communicate across parishes.",
+          "link": "Restricting language and rhythm aimed to stop future organised rebellions."
+        },
+        {
+          "title": "Stopped free movement",
+          "detail": "Enslaved workers could no longer **travel freely**, earn wages, or **gather in groups**, while planters faced fines for weak supervision.",
+          "link": "Harsh rules reshaped everyday survival into tight armed surveillance."
+        },
+        {
+          "title": "10-year import duty",
+          "detail": "Lawmakers imposed a steep **ten-year tax** on newly imported Africans to slow South Carolina’s **Black majority**, without ending slavery itself.",
+          "link": "Fear of revolt forced brief checks on planter expansion."
+        }
+      ],
+      [
+        {
+          "title": "10 fires hit Fort George",
+          "detail": "After a harsh hungry winter, **ten fires** struck New York in spring **1741**, burning the governor’s house inside Fort George.",
+          "link": "Wartime rumours of Spain turned arson into city-wide terror."
+        },
+        {
+          "title": "Mary Burton testified",
+          "detail": "Threatened with jail and promised **£100**, sixteen-year-old servant **Mary Burton** accused Hughson’s tavern, enslaved men, and teacher John Ury.",
+          "link": "Incentives and panic warped court evidence far beyond verified facts."
+        },
+        {
+          "title": "30 Black men executed",
+          "detail": "Courts executed **30 Black men** and **four whites**, deported over seventy more, and halted trials only when wealthy elites were named.",
+          "link": "Mass executions proved colonial control relied heavily on terror."
+        }
+      ]
+    ],
+    "lesson_5": [
+      [
+        {
+          "title": "Exports on British ships",
+          "detail": "Older **Navigation Acts** forced prized colonial tobacco and sugar onto **British ships**, while requiring colonists to buy British-made cloth and tools.",
+          "link": "Mercantilism placed London’s profits ahead of cheaper colonial trade."
+        },
+        {
+          "title": "1733 Molasses Act (6d)",
+          "detail": "Parliament’s **1733 Molasses Act** slapped a steep **sixpence-per-gallon duty** on cheap French Caribbean sugar to protect British island planters.",
+          "link": "Punitive taxes threatened New England’s profitable rum-distilling towns quickly."
+        },
+        {
+          "title": "Smuggling stayed routine",
+          "detail": "Rather than pay ruinous foreign tariffs, respected merchant families **smuggled French molasses** quietly into New England coves under **salutary neglect**.",
+          "link": "Routine evasion taught colonists that distant British laws could be ignored."
+        }
+      ],
+      [
+        {
+          "title": "£2k in vs. £7k cost",
+          "detail": "British customs offices across America gathered roughly **£2,000 a year** yet cost **£7,000 annually** to run across huge unguarded coastlines.",
+          "link": "Losing £5,000 yearly convinced later ministers to overhaul colonial taxes."
+        },
+        {
+          "title": "Deputies took bribes",
+          "detail": "Wealthy officials stayed home in **Britain**, leasing posts to poorly paid **deputies** who gladly took merchant bribes to overlook illegal cargoes.",
+          "link": "Corrupt staffing crippled London’s trade enforcement from within quickly."
+        },
+        {
+          "title": "Local juries acquitted",
+          "detail": "Smugglers often sat inside **colonial assemblies**, and sympathetic **local juries** routinely refused to convict neighbours breaking distant customs laws.",
+          "link": "Legal immunity forced Britain toward controversial admiralty courts after 1763."
+        }
+      ],
+      [
+        {
+          "title": "Inland beaver & deerskin",
+          "detail": "Profitable **beaver pelts** from New York and southern **deerskins** exported through Charleston bound colonial wealth directly to Indigenous hunters.",
+          "link": "Britain needed stable interior partnerships to keep valuable trade flowing."
+        },
+        {
+          "title": "French fur post rivalry",
+          "detail": "**French traders** built alliance posts along the **Great Lakes** and Mississippi, competing fiercely with British merchants for loyal partners.",
+          "link": "Imperial competition stopped British colonies from imposing monopoly prices."
+        },
+        {
+          "title": "Played Britain & France",
+          "detail": "The **Haudenosaunee** and **Cherokee** traded furs where guns, blankets, and respect stayed highest, playing Britain sharply against France.",
+          "link": "Indigenous diplomacy limited British control across the entire inland frontier."
+        }
+      ]
+    ],
+    "lesson_6": [
+      [
+        {
+          "title": "Edwards warned sinners",
+          "detail": "Massachusetts pastor **Jonathan Edwards** sparked local revivals in **1734**, warning congregations vividly that personal conversion mattered more than dry inherited church rules.",
+          "link": "His sermons lit the earliest sparks before travelling preachers arrived."
+        },
+        {
+          "title": "Whitefield drew 20,000",
+          "detail": "British evangelist **George Whitefield** used a booming theatrical voice to reach outdoor crowds of **20,000 listeners** across Philadelphia, Boston, and Charleston.",
+          "link": "Mass appeal turned scattered local sermons into one colonial phenomenon."
+        },
+        {
+          "title": "Open-air revival tours",
+          "detail": "By preaching in open fields outside small **parish walls**, Whitefield linked **thirteen colonies** across seven tours during the 1730s and 1740s.",
+          "link": "Shared religious excitement formed British America’s first common culture."
+        }
+      ],
+      [
+        {
+          "title": "Established clergy angry",
+          "detail": "**Old Light** ministers attacked revivalists for stirring hysteria, ruining **parish order**, and drawing away church donations and loyal families.",
+          "link": "Fierce clerical conflict fractured traditional colonial religious monopolies quickly."
+        },
+        {
+          "title": "New Light colleges built",
+          "detail": "**New Light** supporters broke away to train enthusiastic preachers, opening colleges like **Princeton (1746)** outside older Harvard and Yale control.",
+          "link": "Independent schools widened colonial education and public debate quickly."
+        },
+        {
+          "title": "Baptists & Methodists",
+          "detail": "Ordinary and **backcountry families** flocked to lively **Baptist and Methodist** congregations that welcomed humble believers without elite wealth.",
+          "link": "Choosing one’s own church encouraged questioning established rulers quickly."
+        }
+      ],
+      [
+        {
+          "title": "Less blind obedience",
+          "detail": "Preaching that rich and poor stood equal before God **weakened deference** toward distant **church leaders** and wealthy royal officials.",
+          "link": "Bolder attitudes prepared ordinary colonists to challenge British taxes later."
+        },
+        {
+          "title": "Black hymns & equality",
+          "detail": "Enslaved listeners embraced messages of **spiritual equality**, blending Christian sermons with **African song**, hope, and quiet community dignity.",
+          "link": "Shared faith sustained enslaved communities under brutal colonial codes."
+        },
+        {
+          "title": "Whitefield kept slavery",
+          "detail": "Despite inspiring enslaved poet **Phillis Wheatley**, Whitefield lobbied to repeal **Georgia’s slavery ban** to fund his colonial orphanage.",
+          "link": "Revival rhetoric stopped sharply short of ending forced labour."
+        }
+      ]
+    ],
+    "lesson_7": [
+      [
+        {
+          "title": "Locke’s natural rights",
+          "detail": "English thinker **John Locke** argued governments existed to protect **life, liberty, and property**, inspiring educated colonial lawyers and merchants.",
+          "link": "Natural-rights ideas powered later arguments against unfair London taxes."
+        },
+        {
+          "title": "9 colleges by 1763",
+          "detail": "By **1763**, **nine colonial colleges** taught maths, law, and science alongside religion, though women and enslaved people remained excluded.",
+          "link": "Local universities trained a confident new generation of American thinkers."
+        },
+        {
+          "title": "Subscription libraries",
+          "detail": "Shared **lending libraries** pooled neighbour cash to import pricey London books, putting **science and history** within craftsmen’s reach.",
+          "link": "Affordable print spread Enlightenment emphasis on education and reason."
+        }
+      ],
+      [
+        {
+          "title": "Poor Richard’s Almanack",
+          "detail": "Franklin’s witty yearly **Almanack** mixed forecasts, advice, and thrift tips, selling roughly **10,000 copies** across farms and Atlantic towns.",
+          "link": "Widely read print built shared colonial habits of practical self-improvement."
+        },
+        {
+          "title": "First lending library",
+          "detail": "In **1731**, Franklin launched Philadelphia’s **Library Company**, America’s first shared subscription library built by local artisans in practice.",
+          "link": "Civic teamwork showed colonists could improve cities without London orders."
+        },
+        {
+          "title": "Hospital & fire brigade",
+          "detail": "Franklin organised a **volunteer fire company (1736)**, paved streets, and **Pennsylvania Hospital (1751)** to treat Philadelphia’s poor citizens.",
+          "link": "Philanthropy turned Enlightenment reason into visible everyday public relief."
+        }
+      ],
+      [
+        {
+          "title": "1752 kite experiment",
+          "detail": "Benjamin Franklin’s famous **1752 kite experiment** proved **lightning was electricity**, earning global scientific respect in London and Paris.",
+          "link": "International fame shattered British stereotypes of ignorant colonial backwaters."
+        },
+        {
+          "title": "Join, or Die cartoon",
+          "detail": "In **1754**, Franklin printed the chopped snake **Join, or Die** warning divided colonies risked defeat by French and Indigenous rivals.",
+          "link": "One sharp image planted the enduring idea of colonial unity."
+        },
+        {
+          "title": "Albany Plan failed 1754",
+          "detail": "Franklin’s **Albany Plan** sought a joint council for frontier defence, yet **colonial assemblies** rejected it fearing loss of tax power.",
+          "link": "Local jealousy kept colonies divided right before major imperial war."
+        }
+      ]
+    ],
+    "lesson_8": [
+      [
+        {
+          "title": "Louisbourg lost (1748)",
+          "detail": "New England troops bled to capture **Louisbourg (1745)**, yet London handed it back to France in **1748**, angering proud American colonists.",
+          "link": "Trading colonial victories for European peace sowed early distrust."
+        },
+        {
+          "title": "French Ohio River forts",
+          "detail": "After **1748**, France built a chain of timber forts across the **Ohio River Valley**, crowned by strategic Fort Duquesne.",
+          "link": "Competing Ohio claims pushed British Virginia straight toward war."
+        },
+        {
+          "title": "Sparse French settlers",
+          "detail": "With far fewer colonists than Britain, **French traders** sought respectful **fur alliances** with Indigenous nations rather than huge settler towns.",
+          "link": "Strong alliances gave France agile woodland fighters in 1754."
+        }
+      ],
+      [
+        {
+          "title": "Fort Necessity (1754)",
+          "detail": "In **1754**, young **George Washington** marched into the Ohio Valley, clashed with French scouts, and surrendered tiny Fort Necessity.",
+          "link": "One small frontier clash ignited a worldwide imperial conflict."
+        },
+        {
+          "title": "Braddock ambushed (1755)",
+          "detail": "In **July 1755**, General **Edward Braddock** marched tight redcoat lines near Fort Duquesne, falling into a devastating French–Indigenous ambush.",
+          "link": "Shock defeat killed Braddock and shattered British military prestige."
+        },
+        {
+          "title": "Forest ambush won 1755",
+          "detail": "Hidden marksmen fired from **dense trees** against bright British ranks, proving rigid **European battlefield drill** failed inside North American woods.",
+          "link": "Britain had to rethink strategy completely to avoid collapse."
+        }
+      ],
+      [
+        {
+          "title": "Assemblies fought taxes",
+          "detail": "Between **1755 and 1757**, divided **colonial assemblies** argued bitterly over funding troops, refusing shared command across endangered borders.",
+          "link": "Political disunity multiplied Britain’s early battlefield defeats across the colonies."
+        },
+        {
+          "title": "Frontier raids surged",
+          "detail": "With British forts falling, **French-allied raiders** struck undefended **western settlements**, driving terrified migrant families back east in practice.",
+          "link": "Unprotected borders deepened colonial anger toward weak leadership quickly."
+        },
+        {
+          "title": "William Henry fell 1757",
+          "detail": "Britain surrendered **Fort William Henry** in **August 1757**, leaving its North American empire standing on the brink of defeat.",
+          "link": "Grim losses forced London to appoint bold leader William Pitt."
+        }
+      ]
+    ],
+    "lesson_9": [
+      [
+        {
+          "title": "Pitt borrowed heavily",
+          "detail": "War minister **William Pitt** borrowed massively from **1757 to 1758**, promising to repay colonial assemblies for raising provincial soldiers.",
+          "link": "Bold spending turned losing British morale into swift momentum."
+        },
+        {
+          "title": "Easton Treaty (Oct 1758)",
+          "detail": "In **October 1758**, Britain promised **thirteen Indigenous nations** it would halt colonial settlements west of the Appalachians after France fell.",
+          "link": "Diplomacy peeled away French allies—yet later betrayal ignited war."
+        },
+        {
+          "title": "Navy starved New France",
+          "detail": "The **Royal Navy** choked **St. Lawrence shipping**, starving French forts of gunpowder, reinforcements, and vital Indigenous trade gifts.",
+          "link": "Sea dominance cut New France off from European help."
+        }
+      ],
+      [
+        {
+          "title": "Cliffs scaled at night",
+          "detail": "General **James Wolfe** led troops overnight up hidden **Quebec cliff paths**, surprising French commander Montcalm before dawn on 13 September.",
+          "link": "Audacious tactics forced France outside its impregnable stone fortress."
+        },
+        {
+          "title": "Plains of Abraham (1759)",
+          "detail": "British infantry unleashed **two disciplined volleys** at forty paces, breaking Montcalm’s line in **15 minutes** as both generals fell fatally wounded.",
+          "link": "Capturing Quebec unlocked Britain’s conquest of French Canada quickly."
+        },
+        {
+          "title": "Montreal fell (Sep 1760)",
+          "detail": "Isolated without fleets or supplies, **New France** surrendered formally at **Montreal** in September 1760, sealing mainland military defeat.",
+          "link": "French military elimination removed colonists’ old fear of invasion."
+        }
+      ],
+      [
+        {
+          "title": "France lost mainland NA",
+          "detail": "The **Treaty of Paris (1763)** ended **French control** across Canada and lands east of the Mississippi River, expanding Britain’s empire vastly.",
+          "link": "Removing France transformed colonial needs and Indigenous trade leverage."
+        },
+        {
+          "title": "£130m national debt",
+          "detail": "Pitt’s victories left Britain buried under roughly **£130 million** of wartime debt, pushing ministers desperately toward **new colonial taxes**.",
+          "link": "Financial exhaustion directly fuelled the Sugar and Stamp Act clashes."
+        },
+        {
+          "title": "Alarmed western nations",
+          "detail": "Unconsulted Great Lakes nations like the **Ojibwe** rejected British claims of conquest, warning Britain held **no mastery** over their lands.",
+          "link": "Postwar arrogance triggered Pontiac’s fierce frontier uprising months later."
+        }
+      ]
+    ],
+    "lesson_10": [
+      [
+        {
+          "title": "Amherst cut vital gifts",
+          "detail": "To save money, General **Jeffery Amherst** ended traditional diplomatic gifts of **cloth, rum, and gunpowder**, treating proud allies as defeated subjects.",
+          "link": "Cutting vital diplomacy ignited deep anger across Great Lakes nations."
+        },
+        {
+          "title": "Neolin urged unity",
+          "detail": "Lenape prophet **Neolin** urged **Indigenous nations** to reject European goods and unite to defend ancestral lands from creeping settlers.",
+          "link": "Spiritual revival prepared warriors for coordinated frontier resistance quickly."
+        },
+        {
+          "title": "8 of 12 forts seized",
+          "detail": "In **May 1763**, Odawa leader **Pontiac** united allied fighters, capturing eight of twelve smaller forts and besieging Detroit and Fort Pitt.",
+          "link": "Swift victories forced London to recall Amherst and restore gifts."
+        }
+      ],
+      [
+        {
+          "title": "No farms past mountains",
+          "detail": "Issued in **October 1763**, King George III’s **Proclamation Act** drew a boundary along the Appalachians, halting colonial expansion westwards.",
+          "link": "Britain tried to keep frontier peace without costly new wars."
+        },
+        {
+          "title": "Guarded Indigenous land",
+          "detail": "On paper, the Crown reserved **western hunting grounds** for Indigenous nations and banned **private land sales** by greedy colonists.",
+          "link": "Temporary protection eased Pontiac’s war yet angered land-hungry Americans."
+        },
+        {
+          "title": "Angered land speculators",
+          "detail": "Colonists and wealthy investors who fought for the **Ohio Valley** felt cheated out of victory spoils, sparking **widespread illegal crossing**.",
+          "link": "First major postwar crack opened between London and American ambitions."
+        }
+      ],
+      [
+        {
+          "title": "Conestoga murders (1763)",
+          "detail": "In **December 1763**, angry Scots-Irish **Paxton Boys** attacked peaceful Conestoga neighbours near Lancaster, murdering six unarmed men, women, and children.",
+          "link": "Frontier fear erupted into brutal violence against innocent neighbours."
+        },
+        {
+          "title": "14 killed in workhouse",
+          "detail": "When magistrates sheltered **fourteen survivors** inside the **Lancaster workhouse**, fifty armed riders broke in two weeks later and killed them all.",
+          "link": "Total failure to protect captives horrified eastern colonial leaders."
+        },
+        {
+          "title": "March on Philadelphia",
+          "detail": "In **1764**, armed riders marched on **Philadelphia** until Benjamin Franklin mediated—yet zero killers were ever convicted by colonial courts.",
+          "link": "Unpunished violence proved Pennsylvania could barely enforce western law."
+        }
+      ]
+    ],
+    "lesson_11": [
+      [
+        {
+          "title": "Debt hit ~£130 million",
+          "detail": "Victory in **1763** buried Britain under **£130 million** of debt, leaving UK taxpayers paying far higher taxes than American colonists.",
+          "link": "Financial strain drove London ministers to seek colonial revenue."
+        },
+        {
+          "title": "10,000 redcoats stayed",
+          "detail": "Britain kept **10,000 soldiers** permanently in North America after **1763** to guard borders, stirring deep colonial fears of a standing army.",
+          "link": "Peacetime troops damaged goodwill once France had left Canada."
+        },
+        {
+          "title": "Cost £350,000 yearly",
+          "detail": "Stationing redcoats across vast frontiers cost Britain roughly **£350,000 every year**, convincing **George Grenville** to end salutary neglect.",
+          "link": "Tighter spending rules reshaped relations between London and America."
+        }
+      ],
+      [
+        {
+          "title": "Cut duty from 6d to 3d",
+          "detail": "April **1764’s Sugar Act** halved the 1733 molasses tax from **sixpence down to threepence**, yet enforced payment strictly using warships.",
+          "link": "Stricter collection squeezed rum makers during a sharp slump."
+        },
+        {
+          "title": "Currency Act cut cash",
+          "detail": "The **1764 Currency Act** restricted scarce **colonial paper money**, deepening postwar debt just as new customs taxes arrived in ports.",
+          "link": "Combined economic pressure turned annoyance into serious urban anger."
+        },
+        {
+          "title": "Aimed to raise revenue",
+          "detail": "Unlike older trade rules, the **Sugar Act** openly declared its aim: **raising revenue directly** inside America without assembly consent.",
+          "link": "Crossing that line alarmed colonists about future Parliament taxes."
+        }
+      ],
+      [
+        {
+          "title": "Juryless Halifax court",
+          "detail": "Accused smugglers lost **local jury trials**, facing royal **vice-admiralty judges** in distant Halifax without traditional English legal protections.",
+          "link": "Removing juries convinced Americans their basic rights faced danger."
+        },
+        {
+          "title": "Boston boycotts began",
+          "detail": "In **1764**, Boston merchants launched early **boycotts** refusing luxury imports of British lace and gloves to pressure London.",
+          "link": "Economic boycotts pioneered the protest tactic used throughout the 1760s."
+        },
+        {
+          "title": "No tax without votes",
+          "detail": "Boston lawyer **James Otis** famously argued **“taxation without representation** is tyranny”, framing trade clashes as a constitutional crisis.",
+          "link": "His slogan powered every major protest leading toward 1776."
+        }
+      ]
+    ],
+    "lesson_12": [
+      [
+        {
+          "title": "Taxed paper & cards",
+          "detail": "Parliament’s **1765 Stamp Act** taxed legal documents, **newspapers, diplomas, and** playing cards directly inside America without assembly approval.",
+          "link": "Taxing lawyers and printers sparked instant vocal opposition across colonies."
+        },
+        {
+          "title": "Sons of Liberty protests",
+          "detail": "Nine colonies met at the **Stamp Act Congress**, while **Sons of Liberty** crowds scared off collectors and backed non-importation boycotts.",
+          "link": "Coordinated resistance forced Britain to retreat inside a year."
+        },
+        {
+          "title": "Declaratory Act (1766)",
+          "detail": "Repealing the Stamp Act in **March 1766**, London quietly passed the **Declaratory Act**, claiming power to legislate “in all cases whatsoever.”",
+          "link": "Unresolved constitutional power set up fresh conflict immediately quickly."
+        }
+      ],
+      [
+        {
+          "title": "Taxed tea, glass & lead",
+          "detail": "**Townshend Duties (1767)** placed new port taxes on imported **tea, glass, paper,** and lead, reopening fierce colonial arguments against London taxation.",
+          "link": "Disguising taxes as port duties failed to fool alert colonists."
+        },
+        {
+          "title": "Paid governors’ salaries",
+          "detail": "Townshend earmarked tax cash to pay **royal governors’ wages**, stripping **elected assemblies** of their traditional power over official budgets.",
+          "link": "Direct salary funding threatened the core of local self-government."
+        },
+        {
+          "title": "Women spun homespun",
+          "detail": "Encouraged by **Mercy Otis Warren**, **Daughters of Liberty** brewed local herbs and spun homespun cloth to boycott taxed British goods.",
+          "link": "Women’s household resistance brought defiance into every colonial home."
+        }
+      ],
+      [
+        {
+          "title": "Soldiers took dock jobs",
+          "detail": "**4,000 redcoats** occupied Boston’s **16,000 residents** from 1768, competing off-duty for scarce dock and shoe-mending wages in practice.",
+          "link": "Daily job friction turned political anger personal on Boston streets."
+        },
+        {
+          "title": "Crispus Attucks killed",
+          "detail": "On **5 March 1770**, cornered troops fired on **King Street**, killing five civilians led by African–Wampanoag sailor Crispus Attucks.",
+          "link": "Bloodshed shattered fragile trust even though John Adams won acquittals."
+        },
+        {
+          "title": "Revere print spread rage",
+          "detail": "**Paul Revere’s** vivid **“Bloody Massacre” engraving** showed troops firing on innocent citizens, spreading furious Patriot propaganda across colonies.",
+          "link": "Shared outrage lingered despite repeal of most Townshend duties."
+        }
+      ]
+    ],
+    "lesson_13": [
+      [
+        {
+          "title": "£10,000 tea dumped",
+          "detail": "On **16 December 1773**, Sons of Liberty disguised themselves and tipped **342 chests** of East India tea worth £10,000 into Boston Harbour.",
+          "link": "Destroying private property pushed London from compromise toward harsh punishment."
+        },
+        {
+          "title": "Boston Harbour shut",
+          "detail": "The **1774 Intolerable Acts** closed **Boston’s port**, curtailed town meetings, and moved accused British officials’ trials away from Massachusetts juries.",
+          "link": "Severe coercion united angry colonies in sympathy behind Boston."
+        },
+        {
+          "title": "Quebec Act alarmed Ohio",
+          "detail": "Parliament’s **1774 Quebec Act** expanded **Catholic French Canada** into the Ohio Valley, blocking Protestant colonial hopes for western land.",
+          "link": "Added frontier threat drove southern and northern colonies together."
+        }
+      ],
+      [
+        {
+          "title": "12 colonies met (1774)",
+          "detail": "In **September 1774**, twelve colonies joined the **First Continental Congress**, launching strict trade boycotts and preparing local militia supplies.",
+          "link": "Coordinated political leadership replaced scattered regional protests across the colonies."
+        },
+        {
+          "title": "Shot heard round world",
+          "detail": "On **19 April 1775**, redcoats hunting weapons clashed with **minutemen on Lexington Green**, leaving eight colonists dead at dawn.",
+          "link": "Months of political tension crossed abruptly into open gunfire."
+        },
+        {
+          "title": "Redcoats bled retreating",
+          "detail": "After skirmishing at **Concord Bridge**, rural militia ambushed retiring redcoats behind **stone walls**, inflicting 273 British casualties back to Boston.",
+          "link": "Colonists proved they could bleed Britain’s professional army quickly."
+        }
+      ],
+      [
+        {
+          "title": "Continental Army formed",
+          "detail": "Meeting in **May 1775**, the **Second Continental Congress** acted as a wartime government—creating the Continental Army and printing paper money.",
+          "link": "America built coordinated military power before declaring independence quickly."
+        },
+        {
+          "title": "Washington named chief",
+          "detail": "Congress picked Virginian veteran **George Washington** as commander-in-chief, tying **southern colonies** directly into New England’s war in practice.",
+          "link": "Shared command prevented Britain from dividing and conquering regions."
+        },
+        {
+          "title": "Olive Branch rejected",
+          "detail": "Congress sent one last **Olive Branch Petition** in **July 1775**, yet King George III dismissed it and declared America in open rebellion.",
+          "link": "Closing the door on peace drove moderates toward independence."
+        }
+      ]
+    ],
+    "lesson_14": [
+      [
+        {
+          "title": "120,000 copies sold",
+          "detail": "In **January 1776**, **Thomas Paine’s** plain-English pamphlet Common Sense sold over 120,000 copies, mocking monarchy and demanding total independence.",
+          "link": "Accessible writing persuaded ordinary colonists to back a break."
+        },
+        {
+          "title": "4 July 1776 Declaration",
+          "detail": "Adopted on **4 July 1776**, **Thomas Jefferson’s Declaration** adapted John Locke’s rights into life, liberty, and happiness for thirteen free states.",
+          "link": "Formal independence unlocked vital alliances with foreign European powers."
+        },
+        {
+          "title": "Slavery line deleted",
+          "detail": "Under **southern pressure**, Congress cut Jefferson’s anti-slave-trade passage—highlighting America’s glaring gap between **liberty ideals** and plantation slavery directly.",
+          "link": "Independence postponed slavery’s crisis rather than resolving it quickly."
+        }
+      ],
+      [
+        {
+          "title": "Trenton (Dec 1776)",
+          "detail": "Crossing the icy **Delaware River** on **Christmas night 1776**, George Washington surprised Hessian troops at Trenton, rescuing failing morale.",
+          "link": "Key early victories kept expiring soldiers from abandoning the army."
+        },
+        {
+          "title": "Valley Forge winter",
+          "detail": "During **1777–78**, starved troops endured brutal cold and disease at **Valley Forge**, losing over 2,000 men yet refusing to surrender.",
+          "link": "Endurance kept the Continental Army alive until foreign allies arrived."
+        },
+        {
+          "title": "Von Steuben drill 1778",
+          "detail": "Prussian veteran **Baron von Steuben** drilled ragged recruits into **disciplined infantry**, teaching rapid musket loading and coordinated bayonet charges.",
+          "link": "Professional training let American troops face redcoats equally quickly."
+        }
+      ],
+      [
+        {
+          "title": "Burgoyne trapped (1777)",
+          "detail": "On **17 October 1777**, American forces captured **General Burgoyne’s** army at Saratoga, proving rebels could defeat a full British field army.",
+          "link": "Saratoga convinced rival Europe that backing America could pay off."
+        },
+        {
+          "title": "France joined (Feb 1778)",
+          "detail": "Seeking revenge for **1763**, **France** signed an alliance in February 1778, sending warships, troops, gunpowder, and vital cash.",
+          "link": "French naval strength stripped Britain of command over American coasts."
+        },
+        {
+          "title": "Spain entered (1779)",
+          "detail": "**Spanish involvement** from **1779** attacked British Gulf Coast forts and besieged Gibraltar, later joined by the Dutch Republic.",
+          "link": "Global fighting forced Britain to scatter troops away from America."
+        }
+      ]
+    ],
+    "lesson_15": [
+      [
+        {
+          "title": "3,000-mile supply gap",
+          "detail": "Every British musket, order, and biscuit crossed **3,000 Atlantic miles**, while rival generals **Howe, Clinton, and Burgoyne** rarely agreed on one plan.",
+          "link": "Long lags and divided command crippled Britain’s field operations."
+        },
+        {
+          "title": "Hessians angered locals",
+          "detail": "Hiring roughly **30,000 German Hessian mercenaries** outraged hesitant colonists who saw **foreign soldiers** hired against fellow British subjects.",
+          "link": "Mercenaries drove undecided neighbours straight into Patriot ranks quickly."
+        },
+        {
+          "title": "Southern Strategy failed",
+          "detail": "After **1778**, Britain’s **Southern Strategy** expected strong Loyalist risings, yet Patriot guerrillas wore redcoats down inland across Georgia and Carolinas.",
+          "link": "Winning coastal battles never restored control over the countryside."
+        }
+      ],
+      [
+        {
+          "title": "De Grasse blocked sea",
+          "detail": "In **September 1781**, French Admiral **de Grasse** defeated the Royal Navy off Chesapeake Bay, blocking rescue ships from Cornwallis’s peninsula.",
+          "link": "Losing sea control locked the British army inside a deadly trap."
+        },
+        {
+          "title": "Rochambeau joined land",
+          "detail": "**George Washington** and French General **Rochambeau** marched swiftly south, pounding Yorktown trenches with allied siege artillery in practice.",
+          "link": "French troops and guns made the American victory decisive."
+        },
+        {
+          "title": "8,000 redcoats yielded",
+          "detail": "On **19 October 1781**, trapped Lord **Cornwallis** surrendered 8,000 redcoats, shattering British confidence back inside Parliament in practice.",
+          "link": "One stunning defeat ended London’s willingness to keep fighting."
+        }
+      ],
+      [
+        {
+          "title": "Lord North fell (1782)",
+          "detail": "Shocked by Yorktown and mounting **global war debt**, MPs ousted Prime Minister **Lord North** in March 1782 to open peace talks.",
+          "link": "Collapse in London political will sealed American independence quickly."
+        },
+        {
+          "title": "US border to Mississippi",
+          "detail": "Playing Britain against **France**, **Benjamin Franklin** won generous terms extending the new United States west to the Mississippi River.",
+          "link": "Diplomacy doubled America’s territory across the entire interior quickly."
+        },
+        {
+          "title": "Allies left unconsulted",
+          "detail": "The **3 September 1783** treaty handed away interior territory **without consulting Indigenous allies**, while Spain regained Florida directly.",
+          "link": "Peace created lasting betrayal for Britain’s wartime Indigenous partners."
+        }
+      ]
+    ],
+    "lesson_16": [
+      [
+        {
+          "title": "North began slow end",
+          "detail": "Sparked by **Quaker activists** and equality words, **Pennsylvania’s 1780 Act** began gradual abolition—while southern states expanded plantation slavery.",
+          "link": "Independence split America’s future sharply between free and slave regions."
+        },
+        {
+          "title": "Book of Negroes (3,000+)",
+          "detail": "Refusing to return wartime refugees, British commander **Sir Guy Carleton** logged over **3,000 freed Black Loyalists** in 1783’s Book of Negroes.",
+          "link": "British exile brought hard-won legal freedom despite tough obstacles."
+        },
+        {
+          "title": "Birchtown rocky plots",
+          "detail": "Around **1,500 Black Loyalists** built **Birchtown** on far smaller rocky plots than whites; 1,200 later sailed onward to Sierra Leone (1792).",
+          "link": "Memoirist Boston King revealed unequal freedom inside British exile."
+        }
+      ],
+      [
+        {
+          "title": "4 nations backed Britain",
+          "detail": "Led by Mohawk diplomat **Thayendanegea (Joseph Brant)**, **four Haudenosaunee nations** backed Britain to protect the Proclamation Line from settlers.",
+          "link": "Indigenous nations chose sides strategically to defend ancestral lands."
+        },
+        {
+          "title": "40 Iroquois towns burned",
+          "detail": "In **1779**, Washington’s **Sullivan Expedition** burned 40 Haudenosaunee towns and winter crops to starve resistance across upstate New York.",
+          "link": "Brutal scorched-earth raids wrecked centuries-old Indigenous communities across the colonies."
+        },
+        {
+          "title": "Grand River relocation",
+          "detail": "Betrayed by the **1783 Peace of Paris**, followers of Brant moved to **Grand River** while white settlers surged straight into Ohio and Kentucky.",
+          "link": "American independence triggered lasting loss of Indigenous territory quickly."
+        }
+      ],
+      [
+        {
+          "title": "1 in 5 stayed Loyalist",
+          "detail": "Roughly **one in five** white colonists remained loyal to **King George III**, facing sharp hatred inside deeply divided Patriot towns.",
+          "link": "The War of Independence doubled as a bitter American civil war."
+        },
+        {
+          "title": "Homes seized & lost",
+          "detail": "States confiscated **Loyalist farms and shops**; despite **1783 treaty promises**, angry American assemblies largely ignored calls to refund losses.",
+          "link": "Financial ruin pushed tens of thousands permanently overseas quickly."
+        },
+        {
+          "title": "Nova Scotia built Canada",
+          "detail": "**60,000 to 80,000 Loyalists** sailed to **Nova Scotia**, New Brunswick, and Niagara—building English-speaking loyal British Canada beside the US.",
+          "link": "One revolution reshaped North America into two lasting nations."
+        }
+      ]
+    ]
+  }
+}

@@ -1,0 +1,2273 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paper 2: British America, 1713–83: empire and revolution • Walk-In Teacher Guide &amp; Scheme of Work (17 Pages) | HistoryStep</title>
+  <style>
+    @import url('/fonts/editorial-fonts.css');
+    :root {
+      --accent: #0c4a6e;
+      --accent-dark: #082f49;
+      --accent-soft: #f0f9ff;
+      --accent-border: #7dd3fc;
+      --brass: #b45309;
+      --brass-light: #c89b3c;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    @page {
+      size: 210mm 297mm;
+      margin: 0;
+    }
+    body {
+      background: #cbd5e1;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      color: #0f172a;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .screen-toolbar {
+      width: 100%;
+      background: #0f172a;
+      color: #ffffff;
+      padding: 9px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 2px solid #f59e0b;
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+    .screen-toolbar-actions a,
+    .screen-toolbar-actions button {
+      background: var(--accent-dark);
+      color: #ffffff;
+      border: 1px solid #fbbf24;
+      padding: 5px 12px;
+      border-radius: 5px;
+      font-size: 8.5pt;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      margin-left: 6px;
+    }
+    .page.sow-page {
+      width: 210mm;
+      height: 297mm;
+      max-height: 297mm;
+      background: #ffffff;
+      margin: 7mm auto;
+      padding: 8mm 10.5mm;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow: hidden;
+      page-break-after: always;
+      break-after: page;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.16);
+    }
+    .page-inner {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 2.1mm;
+      min-height: 0;
+    }
+    .sow-masthead,
+    .sow-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-top: 1.5px solid var(--accent-dark);
+      border-bottom: 1px solid #c89b3c;
+      padding: 0.7mm 0;
+      font-size: 8.2pt;
+      font-weight: 800;
+      color: var(--accent-dark);
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+    .sow-foot {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-top: 1px solid var(--accent-dark);
+      padding-top: 1.1mm;
+      margin-top: 1.4mm;
+      font-size: 8.2pt;
+      color: #475569;
+      font-weight: 600;
+      flex-shrink: 0;
+    }
+    .sow-pill {
+      background: var(--accent-dark);
+      color: #ffffff;
+      padding: 1px 8px;
+      border-radius: 3px;
+      font-weight: 800;
+      font-size: 8.2pt;
+    }
+    .hero-banner {
+      background: linear-gradient(135deg, #0f172a 0%, var(--accent-dark) 100%);
+      color: #ffffff;
+      border-radius: 4px;
+      padding: 2.9mm 4.0mm;
+      border-bottom: 2.5px solid #c89b3c;
+    }
+    .hero-kicker {
+      font-size: 8.2pt;
+      font-weight: 800;
+      color: #fde68a;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .hero-pill {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(253, 230, 138, 0.55);
+      color: #fef3c7;
+      padding: 0.5mm 2.2mm;
+      border-radius: 3px;
+      font-size: 8.2pt;
+      font-weight: 700;
+    }
+    .hero-title {
+      font-family: 'Cinzel', Georgia, serif;
+      font-size: 13.2pt;
+      line-height: 1.16;
+      margin-top: 0.8mm;
+      color: #ffffff;
+    }
+    .matrix-bar {
+      background: var(--accent-dark);
+      color: #ffffff;
+      padding: 1.1mm 2.4mm;
+      border-radius: 4px 4px 0 0;
+      display: flex;
+      justify-content: space-between;
+      font-size: 8.2pt;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+    }
+    .enquiry-banner {
+      background: var(--accent-soft);
+      border: 1.2px solid var(--accent-border);
+      border-left: 4.5px solid var(--accent);
+      border-radius: 5px;
+      padding: 2.0mm 3.0mm;
+    }
+    .enquiry-title-row {
+      display: flex;
+      align-items: center;
+      gap: 2mm;
+    }
+    .enquiry-code-pill {
+      background: var(--accent-dark);
+      color: #ffffff;
+      font-size: 8.2pt;
+      font-weight: 800;
+      padding: 0.5mm 2.0mm;
+      border-radius: 3px;
+      white-space: nowrap;
+    }
+    .enquiry-h2 {
+      font-size: 11.2pt;
+      font-weight: 800;
+      color: #0f172a;
+      line-height: 1.18;
+    }
+    .enquiry-eq-line {
+      font-family: 'Lora', Georgia, serif;
+      font-style: italic;
+      font-size: 9.0pt;
+      font-weight: 600;
+      color: var(--accent-dark);
+      margin-top: 0.7mm;
+    }
+    .two-col-grid {
+      display: grid;
+      gap: 2.2mm;
+    }
+    .crib-card {
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid var(--accent);
+      border-radius: 4px;
+      padding: 1.8mm 2.6mm;
+      background: #ffffff;
+    }
+    .card-heading {
+      font-size: 8.6pt;
+      font-weight: 800;
+      color: var(--accent-dark);
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+      margin-bottom: 0.8mm;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 0.5mm;
+    }
+    .body-copy {
+      font-size: 8.5pt;
+      line-height: 1.25;
+      color: #1e293b;
+    }
+    .sow-matrix-table thead th {
+      color: #ffffff !important;
+      background: #0f2440 !important;
+      border-bottom: 1.5px solid #c89b3c !important;
+    }
+    .crib-ul {
+      padding-left: 4.2mm;
+      display: flex;
+      flex-direction: column;
+      gap: 0.7mm;
+    }
+    .phase-row {
+      margin-bottom: 0.7mm;
+    }
+    .phase-row:last-child {
+      margin-bottom: 0;
+    }
+    .time-chip {
+      display: inline-block;
+      background: #e2e8f0;
+      color: #0f172a;
+      font-weight: 800;
+      font-size: 8.2pt;
+      padding: 0 1.3mm;
+      border-radius: 2px;
+      margin-right: 0.6mm;
+    }
+    @media print {
+      body {
+        background: #ffffff;
+      }
+      .screen-toolbar {
+        display: none !important;
+      }
+      .page.sow-page {
+        margin: 0 !important;
+        box-shadow: none !important;
+      }
+      .page.sow-page:last-of-type {
+        page-break-after: avoid !important;
+        break-after: avoid !important;
+      }
+      .crib-card,
+      .enquiry-banner,
+      .hero-banner,
+      tr {
+        page-break-inside: avoid;
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="screen-toolbar">
+    <div>
+      <strong style="font-size:9.2pt;">Paper 2: British America, 1713–83: empire and revolution &bull; Walk-In Teacher Guide &amp; SOW</strong>
+      <span style="margin-left:8px;font-size:8pt;color:#fde68a;font-weight:700;">Staff Planning Pack &bull; 17 Pages (A4 Portrait &bull; Corner Staple)</span>
+    </div>
+    <div class="screen-toolbar-actions">
+      <a href="/?view=lessons&amp;unit=british_america">&larr; Back to Unit Hub</a>
+      <a href="/pdfs/british_america_scheme_of_work.pdf" download>&darr; Download PDF (17p)</a>
+      <button type="button" onclick="window.print()">&#128424; Print Teacher Guide</button>
+    </div>
+  </div>
+
+  
+  <section class="page sow-page" data-page="1" data-page-kind="overview">
+    <div class="page-inner">
+      <div class="sow-masthead">
+        <span>HISTORYSTEP &bull; WALK-IN TEACHER GUIDE &amp; SCHEME OF WORK</span>
+        <span class="school-brand-target" data-department-name="The History Department">The History Department</span>
+      </div>
+
+      <div class="hero-banner">
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:2mm; flex-wrap:wrap;">
+          <span class="hero-kicker">Pearson Edexcel GCSE (9–1) • Paper 2 Period Study Option P2 (1HI0/P2)</span>
+          <span class="hero-pill">Staff Guide &bull; 16 Enquiries &bull; 17 Pages A4</span>
+        </div>
+        <h1 class="hero-title">Paper 2: British America, 1713–83: empire and revolution</h1>
+        <div class="body-copy" style="color:#f1f5f9; margin-top:0.7mm;">
+          <strong>Curriculum Specification:</strong> Pearson Edexcel GCSE (9–1) History Paper 2 Option P2: British America, 1713–83: empire and revolution (KT1 British settlement 1713–41; KT2 A disrupted…
+        </div>
+      </div>
+
+      <div class="two-col-grid" style="grid-template-columns: 1.22fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Non-Specialist Executive Summary &amp; Core Threads</div>
+          <p class="body-copy" style="margin-bottom:1mm;">From piracy off Charleston and the horror of Stono to the Great Awakening, Quebec (1759), Boston’s tea crisis, Yorktown, and Loyalist exile—the complete 16-lesson Edexcel Option P2 course.</p>
+          <div class="body-copy" style="padding-top:0.8mm; border-top:1px dashed #cbd5e1;">
+            <strong style="color:var(--accent-dark);">Disciplinary Threads:</strong> Paper 2 Period Study Tariffs (post-June 2025): Split Q1(a)/(b) Two Consequences (2×4m = 8m), Q2 Analytical Narrative Account (8m), and Q3…
+          </div>
+        </div>
+        <div class="crib-card" style="background:var(--accent-soft); border-left-color:var(--accent);">
+          <div class="card-heading">Curricular Pillar Reprographics Map</div>
+          <div class="body-copy" style="margin-bottom:0.8mm;"><strong style="color:var(--accent-dark);">Digital Studio Suite:</strong> 16 Interactive Enquiries • Audio, Sources A–E &amp; Visual Sheets</div>
+        </div>
+      </div>
+
+      
+    <div class="crib-card safeguarding-box" style="border-left:4px solid #b45309; background:#faf8f5; padding:1.6mm 2.6mm;">
+      <div class="body-copy" style="color:#78350f;">
+        <strong style="color:#92400e; text-transform:uppercase;">Safeguarding &amp; Statutory Impartiality Guidance:</strong>
+        Multi-Perspective Balance &amp; Dignity: Foreground enslaved African, Indigenous (Haudenosaunee, Cherokee, Odawa, Lenape), female, Loyalist, and Patriot voices (10/18 diverse Key Individuals).
+      </div>
+    </div>
+
+      <div style="flex:1; display:flex; flex-direction:column; justify-content:flex-start;">
+        <div class="matrix-bar">
+          <span>SCHEME OF WORK OVERVIEW MATRIX (ALL 16 ENQUIRIES)</span>
+          <span>2 &times; 50 MIN DELIVERY SEQUENCE PER ENQUIRY</span>
+        </div>
+        
+    <table class="sow-matrix-table" style="width:100%; border-collapse:collapse; border:1px solid #94a3b8;">
+      <thead>
+        <tr style="background:#0f2440; color:#ffffff;">
+          <th class="body-copy" style="padding:1.2mm 1.5mm; text-align:left; width:13mm; font-weight:800; color:#ffffff; background:#0f2440;">Enq #</th>
+          <th class="body-copy" style="padding:1.2mm 1.5mm; text-align:left; width:86mm; font-weight:800; color:#ffffff; background:#0f2440;">Title &amp; Key Enquiry Question</th>
+          <th class="body-copy" style="padding:1.2mm 1.5mm; text-align:left; width:52mm; font-weight:800; color:#ffffff; background:#0f2440;">Core Concepts / Spec Focus</th>
+          <th class="body-copy" style="padding:1.2mm 1.5mm; text-align:left; width:38mm; font-weight:800; color:#ffffff; background:#0f2440;">Assessment / Exam Tariff</th>
+        </tr>
+      </thead>
+      <tbody>
+        
+      <tr style="background:#ffffff; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 1.1</td>
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; vertical-align:top;">
+          <strong style="color:#0f172a;">Colonial Society, Expansion &amp; Immigration (1713–41)</strong>
+          <span style="color:#475569; font-style:italic;"> — How did expansion and immigration transform colonial society between 1713…</span>
+        </td>
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; color:#1e293b; vertical-align:top;">KT 1.1: Impact of expansion &amp; immigration on society: the pattern of…</td>
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; font-weight:700; color:#0f172a; vertical-align:top;">4 marks + 4 marks + 8 marks</td>
+      </tr>
+      <tr style="background:#f8fafc; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 1.2</td>
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; vertical-align:top;">
+          <strong style="color:#0f172a;">Atlantic Trade, Piracy &amp; Governor Spotswood (1713–22)</strong>
+          <span style="color:#475569; font-style:italic;"> — How did Britain suppress piracy and secure American trade between 1713 and…</span>
+        </td>
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; color:#1e293b; vertical-align:top;">KT 1.1: Economic developments: trade with Britain &amp; West Indies, tobacco…</td>
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; font-weight:700; color:#0f172a; vertical-align:top;">4 marks + 4 marks + 8 marks</td>
+      </tr>
+      <tr style="background:#ffffff; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 1.3</td>
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; vertical-align:top;">
+          <strong style="color:#0f172a;">Transatlantic Slavery, Plantations &amp; Colonial Society…</strong>
+          <span style="color:#475569; font-style:italic;"> — How did transatlantic slavery shape the colonial economy and society…</span>
+        </td>
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; color:#1e293b; vertical-align:top;">KT 1.2: Transatlantic slave trade &amp; Atlantic trade triangle; tobacco &amp;…</td>
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; font-weight:700; color:#0f172a; vertical-align:top;">4 marks + 4 marks + 8 marks</td>
+      </tr>
+      <tr style="background:#f8fafc; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 1.4</td>
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; vertical-align:top;">
+          <strong style="color:#0f172a;">Resistance &amp; Fear: Stono (1739) &amp; New York (1741)</strong>
+          <span style="color:#475569; font-style:italic;"> — How did the Stono Rebellion and New York Conspiracy reshape colonial…</span>
+        </td>
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; color:#1e293b; vertical-align:top;">KT 1.3: Slave revolts in the Carolinas: Stono Rebellion (1739); Spain’s…</td>
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; font-weight:700; color:#0f172a; vertical-align:top;">4 marks + 4 marks + 8 marks</td>
+      </tr>
+      <tr style="background:#ffffff; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 1.5</td>
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; vertical-align:top;">
+          <strong style="color:#0f172a;">Smuggling, Customs Revenue &amp; the Fur Trade (1713–41)</strong>
+          <span style="color:#475569; font-style:italic;"> — Why did Britain struggle to control colonial smuggling, customs revenue…</span>
+        </td>
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; color:#1e293b; vertical-align:top;">KT 1.3: Smuggling, attempts to collect customs revenue &amp; to control the…</td>
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; font-weight:700; color:#0f172a; vertical-align:top;">4 marks + 4 marks + 8 marks</td>
+      </tr>
+      <tr style="background:#f8fafc; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 2.1</td>
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; vertical-align:top;">
+          <strong style="color:#0f172a;">Religious Revivals &amp; the Great Awakening (1730s–40s)</strong>
+          <span style="color:#475569; font-style:italic;"> — How did the Great Awakening and revivalist preachers disrupt colonial…</span>
+        </td>
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; color:#1e293b; vertical-align:top;">KT 2.1: Religious revivals (incl. the Great Awakening &amp; revivalist…</td>
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; font-weight:700; color:#0f172a; vertical-align:top;">4 marks + 4 marks + 8 marks</td>
+      </tr>
+      <tr style="background:#ffffff; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 2.2</td>
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; vertical-align:top;">
+          <strong style="color:#0f172a;">The Enlightenment &amp; Benjamin Franklin (1742–64)</strong>
+          <span style="color:#475569; font-style:italic;"> — How significant were the Enlightenment and Benjamin Franklin for colonial…</span>
+        </td>
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; color:#1e293b; vertical-align:top;">KT 2.1: The Enlightenment: emphasis on education; growth of newspapers &amp;…</td>
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; font-weight:700; color:#0f172a; vertical-align:top;">4 marks + 4 marks + 8 marks</td>
+      </tr>
+      <tr style="background:#f8fafc; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 2.3</td>
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; vertical-align:top;">
+          <strong style="color:#0f172a;">King George’s War &amp; Outbreak of the French &amp; Indian War…</strong>
+          <span style="color:#475569; font-style:italic;"> — Why did imperial conflict erupt in North America and nearly defeat Britain…</span>
+        </td>
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; color:#1e293b; vertical-align:top;">KT 2.2: Relations with the French &amp; Indigenous peoples during &amp; after…</td>
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; font-weight:700; color:#0f172a; vertical-align:top;">4 marks + 4 marks + 8 marks</td>
+      </tr>
+      <tr style="background:#ffffff; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 2.4</td>
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; vertical-align:top;">
+          <strong style="color:#0f172a;">Pitt, Wolfe at Quebec (1759) &amp; the Treaty of Paris…</strong>
+          <span style="color:#475569; font-style:italic;"> — How did Britain conquer Canada, and why did the Treaty of Paris (1763)…</span>
+        </td>
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; color:#1e293b; vertical-align:top;">KT 2.2: The French &amp; Indian War (1754–63) in North America &amp; Wolfe in…</td>
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; font-weight:700; color:#0f172a; vertical-align:top;">4 marks + 4 marks + 8 marks</td>
+      </tr>
+      <tr style="background:#f8fafc; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 2.5</td>
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; vertical-align:top;">
+          <strong style="color:#0f172a;">Pontiac’s Rebellion, Proclamation Act &amp; Paxton Boys…</strong>
+          <span style="color:#475569; font-style:italic;"> — How did Pontiac’s Rebellion, the Proclamation Act, and the Paxton Boys…</span>
+        </td>
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; color:#1e293b; vertical-align:top;">KT 2.2–2.3: Proclamation Act (1763); Pontiac’s Rebellion (1763–64); The…</td>
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; font-weight:700; color:#0f172a; vertical-align:top;">4 marks + 4 marks + 8 marks</td>
+      </tr>
+      <tr style="background:#ffffff; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 2.6</td>
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; vertical-align:top;">
+          <strong style="color:#0f172a;">Postwar Relations, War Debt &amp; the Sugar Act (1763–64)</strong>
+          <span style="color:#475569; font-style:italic;"> — Why did the Sugar Act (1764) shatter postwar goodwill between Britain and…</span>
+        </td>
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; color:#1e293b; vertical-align:top;">KT 2.3: Impact of the war on American colonists’ relations with Britain…</td>
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; font-weight:700; color:#0f172a; vertical-align:top;">4 marks + 4 marks + 8 marks</td>
+      </tr>
+      <tr style="background:#f8fafc; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 3.1</td>
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; vertical-align:top;">
+          <strong style="color:#0f172a;">Stamp Act, Townshend Duties &amp; Boston Massacre (1765–70)</strong>
+          <span style="color:#475569; font-style:italic;"> — Why did British tax policies spiral into the Boston Massacre between 1765…</span>
+        </td>
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; color:#1e293b; vertical-align:top;">KT 3.1: Opposition to British policies: the Stamp Act, the Sons of…</td>
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; font-weight:700; color:#0f172a; vertical-align:top;">4 marks + 4 marks + 8 marks</td>
+      </tr>
+      <tr style="background:#ffffff; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 3.2</td>
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; vertical-align:top;">
+          <strong style="color:#0f172a;">Tea Party, Intolerable Acts &amp; Continental Congresses…</strong>
+          <span style="color:#475569; font-style:italic;"> — How did the Boston Tea Party and Intolerable Acts drive the colonies from…</span>
+        </td>
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; color:#1e293b; vertical-align:top;">KT 3.1: British &amp; American relations: Boston Tea Party (1773) &amp;…</td>
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; font-weight:700; color:#0f172a; vertical-align:top;">4 marks + 4 marks + 8 marks</td>
+      </tr>
+      <tr style="background:#f8fafc; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 3.3</td>
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; vertical-align:top;">
+          <strong style="color:#0f172a;">Common Sense, Independence &amp; Saratoga (1776–78)</strong>
+          <span style="color:#475569; font-style:italic;"> — How did Common Sense, Washington’s leadership, and Saratoga transform the…</span>
+        </td>
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; color:#1e293b; vertical-align:top;">KT 3.2: Thomas Paine’s Common Sense; Declaration of Independence; Thomas…</td>
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; font-weight:700; color:#0f172a; vertical-align:top;">4 marks + 4 marks + 8 marks</td>
+      </tr>
+      <tr style="background:#ffffff; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 3.4</td>
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; vertical-align:top;">
+          <strong style="color:#0f172a;">British Mistakes, Yorktown &amp; the Peace of Paris…</strong>
+          <span style="color:#475569; font-style:italic;"> — Why did Britain lose the War of Independence and what did the Peace of…</span>
+        </td>
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; color:#1e293b; vertical-align:top;">KT 3.2: Yorktown (1781); Washington’s role, British mistakes &amp;…</td>
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; font-weight:700; color:#0f172a; vertical-align:top;">4 marks + 4 marks + 8 marks</td>
+      </tr>
+      <tr style="background:#f8fafc; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 3.5</td>
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; vertical-align:top;">
+          <strong style="color:#0f172a;">Aftermath: Slavery, Indigenous Peoples &amp; Loyalists…</strong>
+          <span style="color:#475569; font-style:italic;"> — Who gained and who lost most from American independence after 1783?</span>
+        </td>
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; color:#1e293b; vertical-align:top;">KT 3.3: Significance: American independence for slavery; Consequences for…</td>
+        <td class="body-copy" style="padding:0.58mm 1.3mm; line-height:1.14; font-weight:700; color:#0f172a; vertical-align:top;">4 marks + 4 marks + 8 marks</td>
+      </tr>
+      </tbody>
+    </table>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>HistoryStep &bull; Walk-In Teacher Guide &amp; SOW (GCSE)</span>
+      <span class="sow-pill">Page 1 of 17</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="2" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 1 OF 16</span>
+        <span>Paper 2: British America, 1713–83: empire and revolution</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 1.1</span>
+            <h2 class="enquiry-h2">Colonial Society, Expansion &amp; Immigration (1713–41)</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: How did expansion and immigration transform colonial society between 1713 and 1741?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> KT 1.1: Impact of expansion &amp; immigration on society: the pattern of settlement &amp; tensions among social groups
+        </div>
+      </div>
+
+      
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">Opens the entire 1713–83 arc by establishing why thirteen diverse colonies thrived lightly under Britain yet already showed coastal-versus-frontier fault lines. Grounded in Nov 2020 Q3(a) and June 2023 Q3(a).</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">Describe the three colonial regions after 1713.</li><li class="body-copy">Explain why Scots-Irish and German migrants filled the backcountry.</li><li class="body-copy">Analyse tensions between coastal elites, backcountry settlers, and Indigenous nations.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Context, Shared Reading &amp; Stages 1–3 (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–08m</span> <strong>Spaced Retrieval:</strong> Complete 5-question Do Now retrieving prior lesson &amp; unit knowledge.</div><div class="body-copy phase-row"><span class="time-chip">08–26m</span> <strong>Narrative &amp; Spine 1–3:</strong> Read Blocks 1–3 aloud and complete Verso Chronology Spine Stages 1–3.</div><div class="body-copy phase-row"><span class="time-chip">26–42m</span> <strong>Source Scrutiny:</strong> Examine Sources A–C in pairs and model concise 1–2 sentence inferences.</div><div class="body-copy phase-row"><span class="time-chip">42–50m</span> <strong>Quick Check:</strong> Run whole-class diagnostic Class Discussion check before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Stages 4–5, Sources D–E &amp; Extended Writing (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–06m</span> <strong>Oral Recap:</strong> Cold-call Stage 1–3 causal links and key vocabulary terms.</div><div class="body-copy phase-row"><span class="time-chip">06–20m</span> <strong>Narrative &amp; Spine 4–5:</strong> Read Blocks 4–5 and complete Verso Chronology Spine Stages 4–5.</div><div class="body-copy phase-row"><span class="time-chip">20–30m</span> <strong>Sources D–E &amp; Plan:</strong> Interrogate Sources D–E and model paragraph structure on board.</div><div class="body-copy phase-row"><span class="time-chip">30–50m</span> <strong>Independent Writing:</strong> Complete Recto Workbook / GCSE task and self-assess against WAGOLL.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> Confusion on: What treaty ended major European warfare in 1713 and opened peace for colonial expansion?</div>
+        <div><strong style="color:#166534;">Correction:</strong> The 1713 Treaty of Utrecht opened nearly thirty years of peace.</div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> Confusion on: Which colony was founded last in 1733 to complete the thirteen colonies?</div>
+        <div><strong style="color:#166534;">Correction:</strong> Georgia was founded in 1733 between South Carolina and Spanish Florida.</div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 3:</strong> Confusion on: Approximately how many people lived in the British North American colonies in 1713?</div>
+        <div><strong style="color:#166534;">Correction:</strong> Around 360,000 people lived there in 1713, doubling past 900,000 by 1741.</div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Diagnostic Class Discussion / Quick Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;Why did geography push each region into a different economy?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Use Map 1 to contrast New England shipping, Middle grain, and Southern plantations.</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Project the 1-page Visual Story Sheet or play Studio Audio alongside shared reading; pre-teach key terms (Thirteen Colonies, Backcountry), and chunk the Verso 5-Stage…</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Why did colonial assemblies feel confident resisting royal governors?</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: Atlantic Ocean • Q2: Jamestown, Virginia • Q3: Pilgrims / Puritans • Q4: A territory controlled by another distant… • Q5: France and Spain
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> It shows immigrants sought freedom from European taxes and armies, yet struggled with high…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Logan presents the Scots-Irish as disobedient squatters ignoring legal rents, revealing…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> They warn that settler cabins and roaming cattle are invading Cherokee farmland and…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> It is very useful because it reveals the exact bargain many poor Britons made—trading four…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Controlling pay let elected assemblies check the royal governor’s power and defend the…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[4 marks + 4 marks + 8 marks]</strong>
+          <em>3. Explain the importance of immigration for the development of colonial society in the years 1713–41. [8 marks]</em>
+          &rarr; <strong>Core Model Argument:</strong> Immigration was crucial for the development of colonial society because it transformed a small coastal outpost into a crowded, diverse society.
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>HistoryStep &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 2 of 17</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="3" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 2 OF 16</span>
+        <span>Paper 2: British America, 1713–83: empire and revolution</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 1.2</span>
+            <h2 class="enquiry-h2">Atlantic Trade, Piracy &amp; Governor Spotswood (1713–22)</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: How did Britain suppress piracy and secure American trade between 1713 and 1722?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> KT 1.1: Economic developments: trade with Britain &amp; West Indies, tobacco, piracy (Bellamy, Blackbeard), George I’s Proclamation, Piracy Act (1717), Governor…
+        </div>
+      </div>
+
+      
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">Links Atlantic commerce directly to imperial power: clearing piracy proved London could enforce maritime order using non-jury courts and proactive governors. Targets SAM Q2 and June 2025 Q3(a).</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">Explain why piracy grew and disrupted colonial trade after 1713.</li><li class="body-copy">Evaluate the carrot-and-stick strategy of 1717.</li><li class="body-copy">Sequence Governor Spotswood’s defeat of Blackbeard.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Context, Shared Reading &amp; Stages 1–3 (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–08m</span> <strong>Spaced Retrieval:</strong> Complete 5-question Do Now retrieving prior lesson &amp; unit knowledge.</div><div class="body-copy phase-row"><span class="time-chip">08–26m</span> <strong>Narrative &amp; Spine 1–3:</strong> Read Blocks 1–3 aloud and complete Verso Chronology Spine Stages 1–3.</div><div class="body-copy phase-row"><span class="time-chip">26–42m</span> <strong>Source Scrutiny:</strong> Examine Sources A–C in pairs and model concise 1–2 sentence inferences.</div><div class="body-copy phase-row"><span class="time-chip">42–50m</span> <strong>Quick Check:</strong> Run whole-class diagnostic Class Discussion check before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Stages 4–5, Sources D–E &amp; Extended Writing (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–06m</span> <strong>Oral Recap:</strong> Cold-call Stage 1–3 causal links and key vocabulary terms.</div><div class="body-copy phase-row"><span class="time-chip">06–20m</span> <strong>Narrative &amp; Spine 4–5:</strong> Read Blocks 4–5 and complete Verso Chronology Spine Stages 4–5.</div><div class="body-copy phase-row"><span class="time-chip">20–30m</span> <strong>Sources D–E &amp; Plan:</strong> Interrogate Sources D–E and model paragraph structure on board.</div><div class="body-copy phase-row"><span class="time-chip">30–50m</span> <strong>Independent Writing:</strong> Complete Recto Workbook / GCSE task and self-assess against WAGOLL.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> Confusion on: Which cash crop formed the backbone of Virginia’s trade with Britain?</div>
+        <div><strong style="color:#166534;">Correction:</strong> Chesapeake plantations exported huge casks of tobacco to Britain.</div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> Confusion on: What key goods did Northern colonies ship to the British West Indies?</div>
+        <div><strong style="color:#166534;">Correction:</strong> New England and Middle Colonies supplied food and timber to sugar islands.</div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 3:</strong> Confusion on: Which West Indies goods sailed north to British America?</div>
+        <div><strong style="color:#166534;">Correction:</strong> Sugar islands exported molasses and rum in return for provisions.</div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Diagnostic Class Discussion / Quick Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;Why did unemployed privateers become such a threat?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Use Map 2 and Source C to show real freight-insurance pain.</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Project the 1-page Visual Story Sheet or play Studio Audio alongside shared reading; pre-teach key terms (Tobacco, Piracy), and chunk the Verso 5-Stage Chronological Spine…</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Was law or naval force more important in ending piracy?</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: Treaty of Utrecht • Q2: Georgia • Q3: Over 900,000 • Q4: Scots-Irish and Germans • Q5: Wealthy coastal elites
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Offering pardons aimed to split pirate gangs cheaply by persuading ordinary sailors to…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> He claimed rich merchants and lawmakers robbed poor sailors legally through low pay and…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Pirates captured tobacco ships directly off the coast and forced sailors to leave, which…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> It shows colonial governors took decisive, privately funded action even across colony…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Harsh violence and brutal discipline on legal merchant ships made pirate crews look fairer…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[4 marks + 4 marks + 8 marks]</strong>
+          <em>2. Write a narrative account analysing the ways in which piracy was suppressed in American waters in the years 1717–c1720.</em>
+          &rarr; <strong>Core Model Argument:</strong> British suppression of piracy began in 1717 when rising attacks by captains such as Blackbeard and Black Sam Bellamy threatened tobacco and West Indies trade.
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>HistoryStep &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 3 of 17</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="4" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 3 OF 16</span>
+        <span>Paper 2: British America, 1713–83: empire and revolution</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 1.3</span>
+            <h2 class="enquiry-h2">Transatlantic Slavery, Plantations &amp; Colonial Society (1713–41)</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: How did transatlantic slavery shape the colonial economy and society between 1713 and 1741?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> KT 1.2: Transatlantic slave trade &amp; Atlantic trade triangle; tobacco &amp; rice plantations; position of enslaved people &amp; treatment of fugitives (incl.
+        </div>
+      </div>
+
+      
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">Must be taught with solemn historical respect—no roleplay, foregrounding Equiano’s testimony and African agricultural skill. Directly addresses Nov 2020 Q3(b), June 2018 Q3(a), June 2022 Q1, and June 2023 Q3(b).</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">Trace the three legs of the Atlantic trade triangle.</li><li class="body-copy">Compare Chesapeake tobacco with Carolina rice plantations.</li><li class="body-copy">Analyse Georgia’s 1735 ban and its collapse.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Context, Shared Reading &amp; Stages 1–3 (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–08m</span> <strong>Spaced Retrieval:</strong> Complete 5-question Do Now retrieving prior lesson &amp; unit knowledge.</div><div class="body-copy phase-row"><span class="time-chip">08–26m</span> <strong>Narrative &amp; Spine 1–3:</strong> Read Blocks 1–3 aloud and complete Verso Chronology Spine Stages 1–3.</div><div class="body-copy phase-row"><span class="time-chip">26–42m</span> <strong>Source Scrutiny:</strong> Examine Sources A–C in pairs and model concise 1–2 sentence inferences.</div><div class="body-copy phase-row"><span class="time-chip">42–50m</span> <strong>Quick Check:</strong> Run whole-class diagnostic Class Discussion check before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Stages 4–5, Sources D–E &amp; Extended Writing (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–06m</span> <strong>Oral Recap:</strong> Cold-call Stage 1–3 causal links and key vocabulary terms.</div><div class="body-copy phase-row"><span class="time-chip">06–20m</span> <strong>Narrative &amp; Spine 4–5:</strong> Read Blocks 4–5 and complete Verso Chronology Spine Stages 4–5.</div><div class="body-copy phase-row"><span class="time-chip">20–30m</span> <strong>Sources D–E &amp; Plan:</strong> Interrogate Sources D–E and model paragraph structure on board.</div><div class="body-copy phase-row"><span class="time-chip">30–50m</span> <strong>Independent Writing:</strong> Complete Recto Workbook / GCSE task and self-assess against WAGOLL.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> Confusion on: What did British ships carry on the first leg of the Atlantic trade triangle?</div>
+        <div><strong style="color:#166534;">Correction:</strong> Manufactured goods left Bristol and Liverpool for West Africa.</div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> Confusion on: What was the Middle Passage?</div>
+        <div><strong style="color:#166534;">Correction:</strong> Around one in seven captives died during the Middle Passage.</div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 3:</strong> Confusion on: Roughly what share of captives died during the Middle Passage crossing?</div>
+        <div><strong style="color:#166534;">Correction:</strong> Disease, overcrowding, and brutal treatment killed roughly 14%.</div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Diagnostic Class Discussion / Quick Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;How did British consumers in London benefit from the Middle Passage?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Pair Map 3 with Equiano’s Source A testimony.</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Project the 1-page Visual Story Sheet or play Studio Audio alongside shared reading; pre-teach key terms (Atlantic trade triangle, Middle Passage), and chunk the Verso…</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Why did profit fears defeat security worries by 1751?</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: Tobacco • Q2: Fish, flour, and timber • Q3: Peace left thousands of privateers unemployed • Q4: Nassau • Q5: A royal pardon for pirates who surrendered
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> He describes suffocating heat, extreme overcrowding, sickness, and widespread terror…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> It shows enslaved people risked everything to escape while planters paid neighbours cash…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> By declaring slavery hereditary and requiring written passes to leave plantations, the law…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> They feared enslaved people would ally with Spanish Florida or rebel internally, and…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> They argue small family farms cannot compete economically with Carolina rice plantations…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[4 marks + 4 marks + 8 marks]</strong>
+          <em>3. Explain the importance of rice cultivation for the growth of slavery in South Carolina in the years 1713–41. [8 marks]</em>
+          &rarr; <strong>Core Model Argument:</strong> Rice cultivation was vital for the growth of slavery in South Carolina because planters lacked the skills needed to farm wet coastal swamps.
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>HistoryStep &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 4 of 17</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="5" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 4 OF 16</span>
+        <span>Paper 2: British America, 1713–83: empire and revolution</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 1.4</span>
+            <h2 class="enquiry-h2">Resistance &amp; Fear: Stono (1739) &amp; New York (1741)</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: How did the Stono Rebellion and New York Conspiracy reshape colonial control between 1739 and 1741?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> KT 1.3: Slave revolts in the Carolinas: Stono Rebellion (1739); Spain’s decision to protect runaways in Florida; New York Conspiracy (1741)
+        </div>
+      </div>
+
+      
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">Solemn, evidence-grounded lesson covering three huge past-paper targets: June 2025 Q1(a) Spanish Florida, June 2024 Q2 Stono Rebellion, and June 2019 Q1 Negro Act &amp; Q2 New York Conspiracy (Mary Burton).</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">Explain why Fort Mose turned runaways into an imperial flashpoint.</li><li class="body-copy">Sequence the Stono Rebellion and Negro Act (1740).</li><li class="body-copy">Evaluate Mary Burton’s reliability in the 1741 New York trials.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Context, Shared Reading &amp; Stages 1–3 (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–08m</span> <strong>Spaced Retrieval:</strong> Complete 5-question Do Now retrieving prior lesson &amp; unit knowledge.</div><div class="body-copy phase-row"><span class="time-chip">08–26m</span> <strong>Narrative &amp; Spine 1–3:</strong> Read Blocks 1–3 aloud and complete Verso Chronology Spine Stages 1–3.</div><div class="body-copy phase-row"><span class="time-chip">26–42m</span> <strong>Source Scrutiny:</strong> Examine Sources A–C in pairs and model concise 1–2 sentence inferences.</div><div class="body-copy phase-row"><span class="time-chip">42–50m</span> <strong>Quick Check:</strong> Run whole-class diagnostic Class Discussion check before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Stages 4–5, Sources D–E &amp; Extended Writing (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–06m</span> <strong>Oral Recap:</strong> Cold-call Stage 1–3 causal links and key vocabulary terms.</div><div class="body-copy phase-row"><span class="time-chip">06–20m</span> <strong>Narrative &amp; Spine 4–5:</strong> Read Blocks 4–5 and complete Verso Chronology Spine Stages 4–5.</div><div class="body-copy phase-row"><span class="time-chip">20–30m</span> <strong>Sources D–E &amp; Plan:</strong> Interrogate Sources D–E and model paragraph structure on board.</div><div class="body-copy phase-row"><span class="time-chip">30–50m</span> <strong>Independent Writing:</strong> Complete Recto Workbook / GCSE task and self-assess against WAGOLL.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> Confusion on: Why did Spain promise freedom to enslaved runaways escaping to Florida?</div>
+        <div><strong style="color:#166534;">Correction:</strong> Spain used sanctuary at Fort Mose to hurt rival British colonies.</div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> Confusion on: What was Fort Mose (established 1738)?</div>
+        <div><strong style="color:#166534;">Correction:</strong> Located north of St. Augustine, it housed free Black defenders.</div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 3:</strong> Confusion on: Who commanded the free Black militia at Fort Mose?</div>
+        <div><strong style="color:#166534;">Correction:</strong> Menéndez had escaped enslavement himself.</div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Diagnostic Class Discussion / Quick Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;Why did Spain want a free Black fort north of St. Augustine?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Centre Francisco Menéndez alongside Map 4.</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Project the 1-page Visual Story Sheet or play Studio Audio alongside shared reading; pre-teach key terms (Fort Mose, Stono Rebellion), and chunk the Verso 5-Stage…</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Why did the trials collapse the moment Burton named wealthy elites?</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: Cloth, iron goods, and firearms • Q2: The forced crossing of enslaved Africans across… • Q3: Fewer English servants migrated and enslaved… • Q4: Tobacco • Q5: They possessed expert knowledge of tidal rice…
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> For Spain it supplied loyal defenders on the frontier; for enslaved Carolinians it proved…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> They seized weapons first, marched under a banner with beating drums, and deliberately…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Banning writing stopped forged travel passes and secret messages; banning drums ended…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Burton was a teenage servant threatened with jail and offered freedom plus £100 to name…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> He blames wartime anti-Spanish and anti-Catholic panic combined with reward money that…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[4 marks + 4 marks + 8 marks]</strong>
+          <em>2. Write a narrative account analysing the key events of the Stono Rebellion (1739). [8 marks]</em>
+          &rarr; <strong>Core Model Argument:</strong> The Stono Rebellion began with the hope created by Spain’s promise of freedom in Spanish Florida. After Spain opened the free Black town of Fort Mose in 1738, news spread north that escape meant liberty.
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>HistoryStep &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 5 of 17</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="6" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 5 OF 16</span>
+        <span>Paper 2: British America, 1713–83: empire and revolution</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 1.5</span>
+            <h2 class="enquiry-h2">Smuggling, Customs Revenue &amp; the Fur Trade (1713–41)</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: Why did Britain struggle to control colonial smuggling, customs revenue, and the fur trade by 1741?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> KT 1.3: Smuggling, attempts to collect customs revenue &amp; to control the fur trade (incl. Molasses Act 1733)
+        </div>
+      </div>
+
+      
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">Closes Key Topic 1 by connecting economic smuggling and fur-trade rivalry directly to the 1760s imperial crisis. Targets June 2022 Q3(a) Molasses Act.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">Explain mercantilism, salutary neglect, and the Molasses Act (1733).</li><li class="body-copy">Diagnose why customs revenue failed.</li><li class="body-copy">Analyse Indigenous leverage inside the fur trade.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Context, Shared Reading &amp; Stages 1–3 (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–08m</span> <strong>Spaced Retrieval:</strong> Complete 5-question Do Now retrieving prior lesson &amp; unit knowledge.</div><div class="body-copy phase-row"><span class="time-chip">08–26m</span> <strong>Narrative &amp; Spine 1–3:</strong> Read Blocks 1–3 aloud and complete Verso Chronology Spine Stages 1–3.</div><div class="body-copy phase-row"><span class="time-chip">26–42m</span> <strong>Source Scrutiny:</strong> Examine Sources A–C in pairs and model concise 1–2 sentence inferences.</div><div class="body-copy phase-row"><span class="time-chip">42–50m</span> <strong>Quick Check:</strong> Run whole-class diagnostic Class Discussion check before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Stages 4–5, Sources D–E &amp; Extended Writing (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–06m</span> <strong>Oral Recap:</strong> Cold-call Stage 1–3 causal links and key vocabulary terms.</div><div class="body-copy phase-row"><span class="time-chip">06–20m</span> <strong>Narrative &amp; Spine 4–5:</strong> Read Blocks 4–5 and complete Verso Chronology Spine Stages 4–5.</div><div class="body-copy phase-row"><span class="time-chip">20–30m</span> <strong>Sources D–E &amp; Plan:</strong> Interrogate Sources D–E and model paragraph structure on board.</div><div class="body-copy phase-row"><span class="time-chip">30–50m</span> <strong>Independent Writing:</strong> Complete Recto Workbook / GCSE task and self-assess against WAGOLL.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> Confusion on: What economic idea taught that colonies existed to enrich the mother country?</div>
+        <div><strong style="color:#166534;">Correction:</strong> Mercantilism justified British control of colonial shipping.</div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> Confusion on: What did the Navigation Acts require?</div>
+        <div><strong style="color:#166534;">Correction:</strong> The Acts tried to keep profits inside the British Empire.</div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 3:</strong> Confusion on: What policy describes Britain’s light early enforcement of trade laws?</div>
+        <div><strong style="color:#166534;">Correction:</strong> Robert Walpole ignored minor smuggling while trade stayed profitable.</div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Diagnostic Class Discussion / Quick Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;Why did London let salutary neglect continue for decades?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Compare Sources A and B to highlight British West Indies lobbying vs New England rum.</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Project the 1-page Visual Story Sheet or play Studio Audio alongside shared reading; pre-teach key terms (Mercantilism, Salutary neglect), and chunk the Verso 5-Stage…</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Why did French traders often win stronger alliances than British ones?</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: To weaken South Carolina and gain frontier… • Q2: The first legal free Black town in North America • Q3: September 1739 • Q4: Jemmy (also called Cato) • Q5: The Negro Act (1740)
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> It aimed to protect wealthy British West Indies sugar planters against cheaper French sugar…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> He argues the British West Indies could not supply enough molasses and that paying the…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Senior collectors stayed in England leaving underpaid clerks open to bribery, and local…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> He warns British officials that unless they stop abusive traders and unfair rum deals, the…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> French agents sought furs and alliances rather than clearing permanent farms, offering gift…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[4 marks + 4 marks + 8 marks]</strong>
+          <em>3. Explain the importance of smuggling and customs revenue for colonial relations with Britain in 1713–41. [8 marks]</em>
+          &rarr; <strong>Core Model Argument:</strong> The Molasses Act of 1733 was important for colonial trade because it exposed a sharp clash between British imperial rules and New England’s economy.
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>HistoryStep &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 6 of 17</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="7" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 6 OF 16</span>
+        <span>Paper 2: British America, 1713–83: empire and revolution</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 2.1</span>
+            <h2 class="enquiry-h2">Religious Revivals &amp; the Great Awakening (1730s–40s)</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: How did the Great Awakening and revivalist preachers disrupt colonial society in the 1730s–40s?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> KT 2.1: Religious revivals (incl. the Great Awakening &amp; revivalist preachers, George Whitefield)
+        </div>
+      </div>
+
+      
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">Directly prepares pupils for June 2025 Q2 (religious revivals) and June 2022 Q3(b) (George Whitefield). Highlight contradictions respectfully (e.g., Whitefield inspiring Phillis Wheatley yet backing Georgia slavery).</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">Explain why colonists responded to Edwards and Whitefield.</li><li class="body-copy">Analyse the Old Light vs New Light split.</li><li class="body-copy">Link religious revivals to wider authority challenges.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Context, Shared Reading &amp; Stages 1–3 (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–08m</span> <strong>Spaced Retrieval:</strong> Complete 5-question Do Now retrieving prior lesson &amp; unit knowledge.</div><div class="body-copy phase-row"><span class="time-chip">08–26m</span> <strong>Narrative &amp; Spine 1–3:</strong> Read Blocks 1–3 aloud and complete Verso Chronology Spine Stages 1–3.</div><div class="body-copy phase-row"><span class="time-chip">26–42m</span> <strong>Source Scrutiny:</strong> Examine Sources A–C in pairs and model concise 1–2 sentence inferences.</div><div class="body-copy phase-row"><span class="time-chip">42–50m</span> <strong>Quick Check:</strong> Run whole-class diagnostic Class Discussion check before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Stages 4–5, Sources D–E &amp; Extended Writing (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–06m</span> <strong>Oral Recap:</strong> Cold-call Stage 1–3 causal links and key vocabulary terms.</div><div class="body-copy phase-row"><span class="time-chip">06–20m</span> <strong>Narrative &amp; Spine 4–5:</strong> Read Blocks 4–5 and complete Verso Chronology Spine Stages 4–5.</div><div class="body-copy phase-row"><span class="time-chip">20–30m</span> <strong>Sources D–E &amp; Plan:</strong> Interrogate Sources D–E and model paragraph structure on board.</div><div class="body-copy phase-row"><span class="time-chip">30–50m</span> <strong>Independent Writing:</strong> Complete Recto Workbook / GCSE task and self-assess against WAGOLL.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> Confusion on: Which official church dominated New England before the Great Awakening?</div>
+        <div><strong style="color:#166534;">Correction:</strong> Congregationalist ministers held deep local influence in New England.</div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> Confusion on: Which official church dominated the Southern colonies?</div>
+        <div><strong style="color:#166534;">Correction:</strong> Wealthy planter elites held front pews in Anglican churches.</div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 3:</strong> Confusion on: Why did backcountry settlers feel alienated from older coastal churches?</div>
+        <div><strong style="color:#166534;">Correction:</strong> Frontier families hungered for plain, emotional preaching.</div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Diagnostic Class Discussion / Quick Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;Why did open fields matter as much as sermons?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Pair Nathan Cole (Source A) with sceptical Franklin (Source B).</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Project the 1-page Visual Story Sheet or play Studio Audio alongside shared reading; pre-teach key terms (Great Awakening, Revivalist preachers), and chunk the Verso 5-Stage…</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> How can a religious movement prepare people for political revolution?</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: Mercantilism • Q2: Prized goods had to travel on British ships via… • Q3: 1733 • Q4: Sixpence • Q5: Low pay far from London oversight
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Ordinary farmers dropped urgent harvest work to travel miles just to hear Whitefield…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Franklin was a sceptical Enlightenment thinker who disliked donating, yet Whitefield’s…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> They feared emotional chaos destroying church discipline, and feared uneducated outsiders…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Wheatley celebrated the revivalist message that God offered salvation equally to Africans…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Preachers teaching spiritual equality threatened the social hierarchy that kept poor whites…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[4 marks + 4 marks + 8 marks]</strong>
+          <em>2. Write a narrative account analysing the development of religious revivals in the colonies. [8 marks]</em>
+          &rarr; <strong>Core Model Argument:</strong> Religious revivals began in the early 1730s because many colonists felt older Congregationalist and Anglican churches had grown cold and distant from ordinary life.
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>HistoryStep &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 7 of 17</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="8" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 7 OF 16</span>
+        <span>Paper 2: British America, 1713–83: empire and revolution</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 2.2</span>
+            <h2 class="enquiry-h2">The Enlightenment &amp; Benjamin Franklin (1742–64)</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: How significant were the Enlightenment and Benjamin Franklin for colonial society?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> KT 2.1: The Enlightenment: emphasis on education; growth of newspapers &amp; public libraries; Significance: Benjamin Franklin as writer, philanthropist &amp; intellectual
+        </div>
+      </div>
+
+      
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">Covers June 2023 Q1 (Enlightenment) and June 2018 Q3(b) (Franklin &amp; education). Use Wheatley (Source C) and Abigail Adams (Source D) to interrogate Enlightenment exclusions honestly.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">Explain Enlightenment ideas and print culture growth.</li><li class="body-copy">Categorise Franklin as writer, philanthropist, and intellectual.</li><li class="body-copy">Interrogate who was excluded from Enlightenment liberty.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Context, Shared Reading &amp; Stages 1–3 (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–08m</span> <strong>Spaced Retrieval:</strong> Complete 5-question Do Now retrieving prior lesson &amp; unit knowledge.</div><div class="body-copy phase-row"><span class="time-chip">08–26m</span> <strong>Narrative &amp; Spine 1–3:</strong> Read Blocks 1–3 aloud and complete Verso Chronology Spine Stages 1–3.</div><div class="body-copy phase-row"><span class="time-chip">26–42m</span> <strong>Source Scrutiny:</strong> Examine Sources A–C in pairs and model concise 1–2 sentence inferences.</div><div class="body-copy phase-row"><span class="time-chip">42–50m</span> <strong>Quick Check:</strong> Run whole-class diagnostic Class Discussion check before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Stages 4–5, Sources D–E &amp; Extended Writing (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–06m</span> <strong>Oral Recap:</strong> Cold-call Stage 1–3 causal links and key vocabulary terms.</div><div class="body-copy phase-row"><span class="time-chip">06–20m</span> <strong>Narrative &amp; Spine 4–5:</strong> Read Blocks 4–5 and complete Verso Chronology Spine Stages 4–5.</div><div class="body-copy phase-row"><span class="time-chip">20–30m</span> <strong>Sources D–E &amp; Plan:</strong> Interrogate Sources D–E and model paragraph structure on board.</div><div class="body-copy phase-row"><span class="time-chip">30–50m</span> <strong>Independent Writing:</strong> Complete Recto Workbook / GCSE task and self-assess against WAGOLL.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> Confusion on: What did the Enlightenment encourage people to trust above blind superstition?</div>
+        <div><strong style="color:#166534;">Correction:</strong> Thinkers tested ideas through observation and logical proof.</div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> Confusion on: Which English philosopher argued governments must protect life, liberty, and property?</div>
+        <div><strong style="color:#166534;">Correction:</strong> Lockean contract theory shaped colonial political debate.</div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 3:</strong> Confusion on: What did Locke say citizens could do if rulers broke the social contract?</div>
+        <div><strong style="color:#166534;">Correction:</strong> This idea later echoed inside the 1776 Declaration of Independence.</div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Diagnostic Class Discussion / Quick Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;Why did lending libraries matter for non-elite tradesmen?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Contrast emotion (L6 Great Awakening) with reason (L7 Enlightenment).</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Project the 1-page Visual Story Sheet or play Studio Audio alongside shared reading; pre-teach key terms (The Enlightenment, John Locke), and chunk the Verso 5-Stage…</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Did Enlightenment thinkers apply natural rights equally to everyone?</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: Congregationalist • Q2: Anglican • Q3: Jonathan Edwards • Q4: Sinners in the Hands of an Angry God • Q5: 1739
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> By pooling small sums, ordinary craftsmen gained access to science and history books once…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> It promoted hard work, practical self-reliance, steady persistence, and improvement through…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> She uses the universal language of natural rights and liberty to expose how white colonists…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Although colonial colleges and literacy expanded rapidly, formal higher education remained…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> It shows he treated scientific discovery as a public gift meant to protect homes and…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[4 marks + 4 marks + 8 marks]</strong>
+          <em>3. Explain the importance of Benjamin Franklin for education and learning in the colonies. [8 marks]</em>
+          &rarr; <strong>Core Model Argument:</strong> Benjamin Franklin was hugely important for education and learning because he opened knowledge up to ordinary colonists, not just wealthy gentlemen.
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>HistoryStep &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 8 of 17</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="9" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 8 OF 16</span>
+        <span>Paper 2: British America, 1713–83: empire and revolution</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 2.3</span>
+            <h2 class="enquiry-h2">King George’s War &amp; Outbreak of the French &amp; Indian War (1744–57)</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: Why did imperial conflict erupt in North America and nearly defeat Britain by 1757?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> KT 2.2: Relations with the French &amp; Indigenous peoples during &amp; after King George’s War (1744–48); French &amp; Indian War (1754–57)
+        </div>
+      </div>
+
+      
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">Splitting 1744–63 into L8 (1744–57) and L9 (1758–63) prevents cramming! L8 gives King George’s War, Indigenous alliances, Washington, and Braddock generous room without rushing Quebec 1759.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">Explain why returning Louisbourg in 1748 soured colonial trust.</li><li class="body-copy">Contrast French and British Indigenous diplomacy.</li><li class="body-copy">Analyse early war failures through Braddock and Fort William Henry.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Context, Shared Reading &amp; Stages 1–3 (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–08m</span> <strong>Spaced Retrieval:</strong> Complete 5-question Do Now retrieving prior lesson &amp; unit knowledge.</div><div class="body-copy phase-row"><span class="time-chip">08–26m</span> <strong>Narrative &amp; Spine 1–3:</strong> Read Blocks 1–3 aloud and complete Verso Chronology Spine Stages 1–3.</div><div class="body-copy phase-row"><span class="time-chip">26–42m</span> <strong>Source Scrutiny:</strong> Examine Sources A–C in pairs and model concise 1–2 sentence inferences.</div><div class="body-copy phase-row"><span class="time-chip">42–50m</span> <strong>Quick Check:</strong> Run whole-class diagnostic Class Discussion check before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Stages 4–5, Sources D–E &amp; Extended Writing (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–06m</span> <strong>Oral Recap:</strong> Cold-call Stage 1–3 causal links and key vocabulary terms.</div><div class="body-copy phase-row"><span class="time-chip">06–20m</span> <strong>Narrative &amp; Spine 4–5:</strong> Read Blocks 4–5 and complete Verso Chronology Spine Stages 4–5.</div><div class="body-copy phase-row"><span class="time-chip">20–30m</span> <strong>Sources D–E &amp; Plan:</strong> Interrogate Sources D–E and model paragraph structure on board.</div><div class="body-copy phase-row"><span class="time-chip">30–50m</span> <strong>Independent Writing:</strong> Complete Recto Workbook / GCSE task and self-assess against WAGOLL.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> Confusion on: When was King George’s War fought in North America?</div>
+        <div><strong style="color:#166534;">Correction:</strong> It was the North American part of the War of the Austrian Succession.</div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> Confusion on: Which massive French fortress did New England volunteers capture in 1745?</div>
+        <div><strong style="color:#166534;">Correction:</strong> Louisbourg guarded the approach to the St. Lawrence River.</div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 3:</strong> Confusion on: Why did New Englanders feel betrayed after the 1748 peace treaty?</div>
+        <div><strong style="color:#166534;">Correction:</strong> Colonists felt their sacrifices counted for little in London.</div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Diagnostic Class Discussion / Quick Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;Why does a global empire make deals that anger one colony?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Read Source A aloud as colonial reaction.</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Project the 1-page Visual Story Sheet or play Studio Audio alongside shared reading; pre-teach key terms (King George’s War, Louisbourg), and chunk the Verso 5-Stage…</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> What changed in Washington’s view of redcoats in 1755?</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: Reason, science, and experiment • Q2: John Locke • Q3: One in 1704 vs. over twenty-five by 1763 • Q4: Nine • Q5: Philadelphia
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> New Englanders felt their real wartime deaths were treated cheaply by London politicians…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> He points out that Britain and France were fighting over land that belonged to Indigenous…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Seeing proud British regulars panic while colonial militia adapted to forest fighting…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> He built the fort poorly in low wet ground overlooked by enemy trees, and heavy rain soaked…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Refusal among colonial assemblies to coordinate taxes and supplies starved frontier…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[4 marks + 4 marks + 8 marks]</strong>
+          <em>3. Explain the importance of relations with Indigenous peoples during King George’s War and the early French and Indian War…</em>
+          &rarr; <strong>Core Model Argument:</strong> Relations with Indigenous peoples were decisive during King George’s War and the early French and Indian War because European armies could not fight effectively in dense North American forests alone.
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>HistoryStep &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 9 of 17</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="10" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 9 OF 16</span>
+        <span>Paper 2: British America, 1713–83: empire and revolution</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 2.4</span>
+            <h2 class="enquiry-h2">Pitt, Wolfe at Quebec (1759) &amp; the Treaty of Paris (1763)</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: How did Britain conquer Canada, and why did the Treaty of Paris (1763) create new crises?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> KT 2.2: The French &amp; Indian War (1754–63) in North America &amp; Wolfe in Canada; Significance: Treaty of Paris (1763)
+        </div>
+      </div>
+
+      
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">Directly delivers June 2019 Q3(a) (capture of Quebec 1759) AND June 2024 Q3(a) (Treaty of Paris 1763 &amp; Indigenous relations). Use Benjamin West (Source D) to teach visual interpretation critically.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">Explain Pitt’s turnaround via funding, Navy, and Treaty of Easton.</li><li class="body-copy">Analyse Wolfe’s gamble at Quebec.</li><li class="body-copy">Assess the hidden crises inside 1763 victory.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Context, Shared Reading &amp; Stages 1–3 (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–08m</span> <strong>Spaced Retrieval:</strong> Complete 5-question Do Now retrieving prior lesson &amp; unit knowledge.</div><div class="body-copy phase-row"><span class="time-chip">08–26m</span> <strong>Narrative &amp; Spine 1–3:</strong> Read Blocks 1–3 aloud and complete Verso Chronology Spine Stages 1–3.</div><div class="body-copy phase-row"><span class="time-chip">26–42m</span> <strong>Source Scrutiny:</strong> Examine Sources A–C in pairs and model concise 1–2 sentence inferences.</div><div class="body-copy phase-row"><span class="time-chip">42–50m</span> <strong>Quick Check:</strong> Run whole-class diagnostic Class Discussion check before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Stages 4–5, Sources D–E &amp; Extended Writing (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–06m</span> <strong>Oral Recap:</strong> Cold-call Stage 1–3 causal links and key vocabulary terms.</div><div class="body-copy phase-row"><span class="time-chip">06–20m</span> <strong>Narrative &amp; Spine 4–5:</strong> Read Blocks 4–5 and complete Verso Chronology Spine Stages 4–5.</div><div class="body-copy phase-row"><span class="time-chip">20–30m</span> <strong>Sources D–E &amp; Plan:</strong> Interrogate Sources D–E and model paragraph structure on board.</div><div class="body-copy phase-row"><span class="time-chip">30–50m</span> <strong>Independent Writing:</strong> Complete Recto Workbook / GCSE task and self-assess against WAGOLL.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> Confusion on: Which British minister took charge of war strategy in late 1757?</div>
+        <div><strong style="color:#166534;">Correction:</strong> Pitt focused Britain’s money and navy straight on North America.</div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> Confusion on: How did Pitt win enthusiastic support from colonial assemblies?</div>
+        <div><strong style="color:#166534;">Correction:</strong> Paying colonies broke the 1755–57 cooperation deadlock.</div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 3:</strong> Confusion on: What role did the Royal Navy play in Pitt’s 1758 plan?</div>
+        <div><strong style="color:#166534;">Correction:</strong> Blockading France crippled French garrisons in Canada.</div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Diagnostic Class Discussion / Quick Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;Why was Easton as important as cannons in 1758?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Contrast Source A (Pitt) with L8 Source E (1757 squabbles).</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Project the 1-page Visual Story Sheet or play Studio Audio alongside shared reading; pre-teach key terms (William Pitt, Treaty of Easton (1758)), and chunk the Verso 5-Stage…</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Why did removing France make British America LESS stable?</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: 1744–48 • Q2: Louisbourg • Q3: Ohio River Valley • Q4: Fort Duquesne • Q5: George Washington
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> By reimbursing colonies for troops and supplies rather than demanding money rudely, Pitt…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> As soon as France surrendered, hungry colonial speculators and thousands of backcountry…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> It highlights disciplined British musket volleys fired simultaneously at close range…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> West painted it eleven years later to celebrate British heroism, including people who were…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Britain acted as though France had handed over ownership of Indigenous lands, whereas…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[4 marks + 4 marks + 8 marks]</strong>
+          <em>3. Explain the importance of British victory in the French and Indian War (1754–63) for North America. [8 marks]</em>
+          &rarr; <strong>Core Model Argument:</strong> The capture of Quebec in September 1759 was decisive for British success because it shattered New France’s main military stronghold and opened the heart of Canada.
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>HistoryStep &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 10 of 17</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="11" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 10 OF 16</span>
+        <span>Paper 2: British America, 1713–83: empire and revolution</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 2.5</span>
+            <h2 class="enquiry-h2">Pontiac’s Rebellion, Proclamation Act &amp; Paxton Boys (1763–64)</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: How did Pontiac’s Rebellion, the Proclamation Act, and the Paxton Boys shatter frontier peace in 1763–64?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> KT 2.2–2.3: Proclamation Act (1763); Pontiac’s Rebellion (1763–64); The Paxton Boys: their actions &amp; impact
+        </div>
+      </div>
+
+      
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">Essential triple past-paper lesson: June 2025 Q1(b) Proclamation Act, June 2019 Q3(b) Pontiac’s Rebellion, SAM Q3(a) &amp; June 2018 Q2 &amp; June 2024 Q3(b) Paxton Boys. Use sober, non-sensational language.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">Explain why Amherst’s policies sparked Pontiac’s Rebellion.</li><li class="body-copy">Assess the Proclamation Act’s double failure.</li><li class="body-copy">Analyse the Paxton Boys crisis in Pennsylvania.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Context, Shared Reading &amp; Stages 1–3 (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–08m</span> <strong>Spaced Retrieval:</strong> Complete 5-question Do Now retrieving prior lesson &amp; unit knowledge.</div><div class="body-copy phase-row"><span class="time-chip">08–26m</span> <strong>Narrative &amp; Spine 1–3:</strong> Read Blocks 1–3 aloud and complete Verso Chronology Spine Stages 1–3.</div><div class="body-copy phase-row"><span class="time-chip">26–42m</span> <strong>Source Scrutiny:</strong> Examine Sources A–C in pairs and model concise 1–2 sentence inferences.</div><div class="body-copy phase-row"><span class="time-chip">42–50m</span> <strong>Quick Check:</strong> Run whole-class diagnostic Class Discussion check before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Stages 4–5, Sources D–E &amp; Extended Writing (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–06m</span> <strong>Oral Recap:</strong> Cold-call Stage 1–3 causal links and key vocabulary terms.</div><div class="body-copy phase-row"><span class="time-chip">06–20m</span> <strong>Narrative &amp; Spine 4–5:</strong> Read Blocks 4–5 and complete Verso Chronology Spine Stages 4–5.</div><div class="body-copy phase-row"><span class="time-chip">20–30m</span> <strong>Sources D–E &amp; Plan:</strong> Interrogate Sources D–E and model paragraph structure on board.</div><div class="body-copy phase-row"><span class="time-chip">30–50m</span> <strong>Independent Writing:</strong> Complete Recto Workbook / GCSE task and self-assess against WAGOLL.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> Confusion on: Why did General Jeffery Amherst stop giving gifts to Indigenous nations in 1761–63?</div>
+        <div><strong style="color:#166534;">Correction:</strong> Ending gunpowder gifts caused hardship and deep insult.</div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> Confusion on: Who was the Lenape spiritual prophet inspiring Indigenous unity in 1763?</div>
+        <div><strong style="color:#166534;">Correction:</strong> Neolin urged rejection of European goods and alcohol.</div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 3:</strong> Confusion on: What essential supply stopped flowing when Amherst cut diplomatic gifts?</div>
+        <div><strong style="color:#166534;">Correction:</strong> Cutting powder threatened winter survival for hunting communities.</div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Diagnostic Class Discussion / Quick Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;Why was ending gunpowder gifts treated as an act of hostility?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Pair Source E (Amherst) with Source A (Pontiac) and Neolin.</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Project the 1-page Visual Story Sheet or play Studio Audio alongside shared reading; pre-teach key terms (Jeffery Amherst, Neolin), and chunk the Verso 5-Stage Chronological…</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Why was nobody convicted for murdering twenty innocent people?</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: William Pitt • Q2: Promising Parliament would repay colonial troop… • Q3: To stop colonial settlements west of the Appalac… • Q4: Louisbourg • Q5: Major-General James Wolfe
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Loss of generous French trade supplies and genuine fear that British settlers intended to…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> By drawing a permanent royal ban west of the Appalachian ridge, the King blocked war…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> He condemns the murders outright as racially motivated atrocity against innocent, peaceful…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Western backcountry counties really were badly under-represented in Pennsylvania’s…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> It reveals deep arrogance: treating gift diplomacy as wasted bribery cut off vital hunting…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[4 marks + 4 marks + 8 marks]</strong>
+          <em>2. Write a narrative account analysing the actions of the Paxton Boys in the years 1763–64. [8 marks]</em>
+          &rarr; <strong>Core Model Argument:</strong> The actions of the Paxton Boys began in late 1763 amidst terror caused by Pontiac’s Rebellion along the Pennsylvania frontier. Scots-Irish backcountry settlers felt abandoned by Philadelphia’s pacifist Quaker Assembly…
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>HistoryStep &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 11 of 17</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="12" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 11 OF 16</span>
+        <span>Paper 2: British America, 1713–83: empire and revolution</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 2.6</span>
+            <h2 class="enquiry-h2">Postwar Relations, War Debt &amp; the Sugar Act (1763–64)</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: Why did the Sugar Act (1764) shatter postwar goodwill between Britain and the colonies?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> KT 2.3: Impact of the war on American colonists’ relations with Britain; Opposition to the Sugar Act (1764)
+        </div>
+      </div>
+
+      
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">Closes Key Topic 2 right on the threshold of revolution! Directly answers June 2018 Opt 22 Q2 (Sugar Act 1763–64), Nov 2020 Q1, and June 2023 Q3(c).</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">Explain Britain’s 1763 debt and decision to end salutary neglect.</li><li class="body-copy">Compare the 1733 Molasses Act with the 1764 Sugar Act.</li><li class="body-copy">Analyse Boston merchants, Halifax courts, and early boycotts.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Context, Shared Reading &amp; Stages 1–3 (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–08m</span> <strong>Spaced Retrieval:</strong> Complete 5-question Do Now retrieving prior lesson &amp; unit knowledge.</div><div class="body-copy phase-row"><span class="time-chip">08–26m</span> <strong>Narrative &amp; Spine 1–3:</strong> Read Blocks 1–3 aloud and complete Verso Chronology Spine Stages 1–3.</div><div class="body-copy phase-row"><span class="time-chip">26–42m</span> <strong>Source Scrutiny:</strong> Examine Sources A–C in pairs and model concise 1–2 sentence inferences.</div><div class="body-copy phase-row"><span class="time-chip">42–50m</span> <strong>Quick Check:</strong> Run whole-class diagnostic Class Discussion check before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Stages 4–5, Sources D–E &amp; Extended Writing (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–06m</span> <strong>Oral Recap:</strong> Cold-call Stage 1–3 causal links and key vocabulary terms.</div><div class="body-copy phase-row"><span class="time-chip">06–20m</span> <strong>Narrative &amp; Spine 4–5:</strong> Read Blocks 4–5 and complete Verso Chronology Spine Stages 4–5.</div><div class="body-copy phase-row"><span class="time-chip">20–30m</span> <strong>Sources D–E &amp; Plan:</strong> Interrogate Sources D–E and model paragraph structure on board.</div><div class="body-copy phase-row"><span class="time-chip">30–50m</span> <strong>Independent Writing:</strong> Complete Recto Workbook / GCSE task and self-assess against WAGOLL.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> Confusion on: Which Prime Minister pushed Britain to tax the colonies directly in 1764?</div>
+        <div><strong style="color:#166534;">Correction:</strong> Grenville insisted wealthy colonies share Britain’s debt burden.</div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> Confusion on: Why did Britain feel urgent financial pressure after 1763?</div>
+        <div><strong style="color:#166534;">Correction:</strong> British domestic taxpayers were already rioting at home.</div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 3:</strong> Confusion on: How did British officers and colonial militia view each other by 1763?</div>
+        <div><strong style="color:#166534;">Correction:</strong> Wartime friction deepened postwar estrangement.</div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Diagnostic Class Discussion / Quick Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;Was Grenville unreasonable from London’s perspective?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Read Grenville (Source A) fairly before student verdict.</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Project the 1-page Visual Story Sheet or play Studio Audio alongside shared reading; pre-teach key terms (George Grenville, British war debt), and chunk the Verso 5-Stage…</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Why did boycotting British lace matter politically?</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: To save money after the war, viewing allies as… • Q2: Neolin • Q3: Pontiac • Q4: Eight • Q5: October 1763
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Britain had spent huge sums winning Canada and still paid £350,000 yearly for frontier…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> The words “that a revenue be raised” openly announced Britain was taxing colonists directly…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> It denied accused smugglers a fair trial by local jury, and judges held a greedy personal…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Otis uses Enlightenment ideas of consent to argue Parliament had no legal right to tax…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Women ran daily household spending—choosing homespun cloth and local goods cut British…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[4 marks + 4 marks + 8 marks]</strong>
+          <em>2. Write a narrative account analysing the key developments that led to colonial opposition to the Sugar Act in the years…</em>
+          &rarr; <strong>Core Model Argument:</strong> Colonial opposition to the Sugar Act began with the crushing British war debt left by the Seven Years’ War in 1763. Because Britain owed roughly £130 million and still faced a £350,000 yearly bill keeping ten thousand…
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>HistoryStep &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 12 of 17</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="13" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 12 OF 16</span>
+        <span>Paper 2: British America, 1713–83: empire and revolution</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 3.1</span>
+            <h2 class="enquiry-h2">Stamp Act, Townshend Duties &amp; Boston Massacre (1765–70)</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: Why did British tax policies spiral into the Boston Massacre between 1765 and 1770?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> KT 3.1: Opposition to British policies: the Stamp Act, the Sons of Liberty &amp; the Boston Massacre (1770) (incl. Townshend Duties 1767 &amp; troops in Boston 1768)
+        </div>
+      </div>
+
+      
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">Directly addresses June 2022 Q2 (1767–70 tension), June 2025 Q3(b) (Boston Massacre), and Stamp Act / Sons of Liberty core spec.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">Explain why the Stamp Act provoked wider protest than the Sugar Act.</li><li class="body-copy">Trace Townshend Duties → 1768 occupation → daily Boston friction.</li><li class="body-copy">Separate facts from propaganda at the Boston Massacre.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Context, Shared Reading &amp; Stages 1–3 (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–08m</span> <strong>Spaced Retrieval:</strong> Complete 5-question Do Now retrieving prior lesson &amp; unit knowledge.</div><div class="body-copy phase-row"><span class="time-chip">08–26m</span> <strong>Narrative &amp; Spine 1–3:</strong> Read Blocks 1–3 aloud and complete Verso Chronology Spine Stages 1–3.</div><div class="body-copy phase-row"><span class="time-chip">26–42m</span> <strong>Source Scrutiny:</strong> Examine Sources A–C in pairs and model concise 1–2 sentence inferences.</div><div class="body-copy phase-row"><span class="time-chip">42–50m</span> <strong>Quick Check:</strong> Run whole-class diagnostic Class Discussion check before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Stages 4–5, Sources D–E &amp; Extended Writing (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–06m</span> <strong>Oral Recap:</strong> Cold-call Stage 1–3 causal links and key vocabulary terms.</div><div class="body-copy phase-row"><span class="time-chip">06–20m</span> <strong>Narrative &amp; Spine 4–5:</strong> Read Blocks 4–5 and complete Verso Chronology Spine Stages 4–5.</div><div class="body-copy phase-row"><span class="time-chip">20–30m</span> <strong>Sources D–E &amp; Plan:</strong> Interrogate Sources D–E and model paragraph structure on board.</div><div class="body-copy phase-row"><span class="time-chip">30–50m</span> <strong>Independent Writing:</strong> Complete Recto Workbook / GCSE task and self-assess against WAGOLL.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> Confusion on: Why was the Stamp Act (1765) different from earlier colonial port duties?</div>
+        <div><strong style="color:#166534;">Correction:</strong> Newspapers, deeds, and playing cards all needed royal stamps.</div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> Confusion on: In what currency did Stamp Act stamps have to be bought?</div>
+        <div><strong style="color:#166534;">Correction:</strong> Silver was already short after the Currency Act.</div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 3:</strong> Confusion on: How many colonies attended the Stamp Act Congress in October 1765?</div>
+        <div><strong style="color:#166534;">Correction:</strong> Delegates agreed only elected assemblies could levy direct taxes.</div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Diagnostic Class Discussion / Quick Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;Why did the Declaratory Act undo half the joy of 1766 repeal?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Show original stamp mark and repeater teapot side by side.</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Project the 1-page Visual Story Sheet or play Studio Audio alongside shared reading; pre-teach key terms (Stamp Act (1765), Sons of Liberty), and chunk the Verso 5-Stage…</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Why do people remember Revere’s picture better than Adams’s trial verdict?</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: George Grenville • Q2: National debt doubled past £130 million • Q3: About 10,000 • Q4: With France gone, colonists feared troops… • Q5: April 1764
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> They framed resistance as loyal Englishmen demanding consent over taxes—making it harder…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> By organising homespun cloth production and refusing imported goods, women turned everyday…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Off-duty soldiers undercut local wages for scarce jobs, and treated proud Bostonians…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Even after furious outrage, a Boston jury heard evidence calmly and acquitted Captain…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> It accurately captures how patriots sold the event to unite outraged colonies, yet…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[4 marks + 4 marks + 8 marks]</strong>
+          <em>2. Write a narrative account analysing the growth of tension between Britain and the colonists in the years 1767–70. [8 marks]</em>
+          &rarr; <strong>Core Model Argument:</strong> Rising tension between 1767 and 1770 began when Parliament passed the Townshend Duties in 1767, taxing imported tea, glass, lead, paint, and paper.
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>HistoryStep &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 13 of 17</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="14" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 13 OF 16</span>
+        <span>Paper 2: British America, 1713–83: empire and revolution</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 3.2</span>
+            <h2 class="enquiry-h2">Tea Party, Intolerable Acts &amp; Continental Congresses (1773–75)</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: How did the Boston Tea Party and Intolerable Acts drive the colonies from protest to war?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> KT 3.1: British &amp; American relations: Boston Tea Party (1773) &amp; Intolerable Acts (1774); Significance: First &amp; Second Continental Congresses, 1774–75
+        </div>
+      </div>
+
+      
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">Directly delivers SAM Q3(b) (Tea Party), June 2018 Q3(c) (Intolerable Acts), and Nov 2020 Q2 (1770–75 breakdown). Contrast Hewes (working-class Tea Party participant) with Lord North’s miscalculation.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">Explain why patriots destroyed £10,000 of cheap tea.</li><li class="body-copy">Assess why the Intolerable Acts backfired.</li><li class="body-copy">Track the leap from Lexington to the Second Congress.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Context, Shared Reading &amp; Stages 1–3 (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–08m</span> <strong>Spaced Retrieval:</strong> Complete 5-question Do Now retrieving prior lesson &amp; unit knowledge.</div><div class="body-copy phase-row"><span class="time-chip">08–26m</span> <strong>Narrative &amp; Spine 1–3:</strong> Read Blocks 1–3 aloud and complete Verso Chronology Spine Stages 1–3.</div><div class="body-copy phase-row"><span class="time-chip">26–42m</span> <strong>Source Scrutiny:</strong> Examine Sources A–C in pairs and model concise 1–2 sentence inferences.</div><div class="body-copy phase-row"><span class="time-chip">42–50m</span> <strong>Quick Check:</strong> Run whole-class diagnostic Class Discussion check before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Stages 4–5, Sources D–E &amp; Extended Writing (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–06m</span> <strong>Oral Recap:</strong> Cold-call Stage 1–3 causal links and key vocabulary terms.</div><div class="body-copy phase-row"><span class="time-chip">06–20m</span> <strong>Narrative &amp; Spine 4–5:</strong> Read Blocks 4–5 and complete Verso Chronology Spine Stages 4–5.</div><div class="body-copy phase-row"><span class="time-chip">20–30m</span> <strong>Sources D–E &amp; Plan:</strong> Interrogate Sources D–E and model paragraph structure on board.</div><div class="body-copy phase-row"><span class="time-chip">30–50m</span> <strong>Independent Writing:</strong> Complete Recto Workbook / GCSE task and self-assess against WAGOLL.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> Confusion on: Why did patriots reject cheaper tea under the May 1773 Tea Act?</div>
+        <div><strong style="color:#166534;">Correction:</strong> Accepting cheap taxed tea meant accepting Parliamentary taxation.</div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> Confusion on: How many chests of East India tea were dumped at the Boston Tea Party?</div>
+        <div><strong style="color:#166534;">Correction:</strong> Protesters refused to steal even an ounce for themselves.</div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 3:</strong> Confusion on: When did the Boston Tea Party take place?</div>
+        <div><strong style="color:#166534;">Correction:</strong> It triggered Britain’s fierce 1774 crackdown.</div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Diagnostic Class Discussion / Quick Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;Why did Parliament think cheap tea would end protest?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Read Hewes (Source A) alongside Lord North (Source B).</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Project the 1-page Visual Story Sheet or play Studio Audio alongside shared reading; pre-teach key terms (Boston Tea Party (1773), Intolerable Acts (1774)), and chunk the…</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Why were moderates still begging for peace in July 1775?</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: It was the first direct internal tax inside all… • Q2: Scarce silver coin • Q3: Samuel Adams • Q4: Weaving homespun cloth and boycotting British… • Q5: Tea, glass, lead, paint, and paper
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Protesters kept strict discipline against stealing so nobody could dismiss the Tea Party as…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> North wrongly assumed punishing Boston harshly would scare other colonies into obedience…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> In 1741 colonies viewed themselves as rivals loyal to Britain; by 1774 British punishment…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> It was drawn quickly from real eyewitness interviews showing exact town buildings, yet…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Even after Lexington and Bunker Hill, many moderate delegates still begged King George III…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[4 marks + 4 marks + 8 marks]</strong>
+          <em>3. Explain the importance of the Intolerable Acts (1774) for colonial unity. [8 marks]</em>
+          &rarr; <strong>Core Model Argument:</strong> The Intolerable Acts of 1774 were vital for colonial unity because Parliament’s attempt to isolate Boston backfired completely. By closing Boston Harbour, suspending Massachusetts town meetings, and expanding French…
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>HistoryStep &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 14 of 17</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="15" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 14 OF 16</span>
+        <span>Paper 2: British America, 1713–83: empire and revolution</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 3.3</span>
+            <h2 class="enquiry-h2">Common Sense, Independence &amp; Saratoga (1776–78)</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: How did Common Sense, Washington’s leadership, and Saratoga transform the War of Independence?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> KT 3.2: Thomas Paine’s Common Sense; Declaration of Independence; Thomas Jefferson; Washington’s role; Saratoga (1777); French &amp; Spanish involvement
+        </div>
+      </div>
+
+      
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">Powers three repeat Edexcel Q3 giants: Common Sense (June 2022), Washington’s leadership (Nov 2020), and Saratoga (SAM, June 2019, June 2024). Use Source B to address Jefferson’s slavery contradiction squarely.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">Explain Common Sense and the Declaration’s core ideas.</li><li class="body-copy">Assess George Washington’s leadership under hardship.</li><li class="body-copy">Link Saratoga directly to global European alliances.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Context, Shared Reading &amp; Stages 1–3 (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–08m</span> <strong>Spaced Retrieval:</strong> Complete 5-question Do Now retrieving prior lesson &amp; unit knowledge.</div><div class="body-copy phase-row"><span class="time-chip">08–26m</span> <strong>Narrative &amp; Spine 1–3:</strong> Read Blocks 1–3 aloud and complete Verso Chronology Spine Stages 1–3.</div><div class="body-copy phase-row"><span class="time-chip">26–42m</span> <strong>Source Scrutiny:</strong> Examine Sources A–C in pairs and model concise 1–2 sentence inferences.</div><div class="body-copy phase-row"><span class="time-chip">42–50m</span> <strong>Quick Check:</strong> Run whole-class diagnostic Class Discussion check before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Stages 4–5, Sources D–E &amp; Extended Writing (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–06m</span> <strong>Oral Recap:</strong> Cold-call Stage 1–3 causal links and key vocabulary terms.</div><div class="body-copy phase-row"><span class="time-chip">06–20m</span> <strong>Narrative &amp; Spine 4–5:</strong> Read Blocks 4–5 and complete Verso Chronology Spine Stages 4–5.</div><div class="body-copy phase-row"><span class="time-chip">20–30m</span> <strong>Sources D–E &amp; Plan:</strong> Interrogate Sources D–E and model paragraph structure on board.</div><div class="body-copy phase-row"><span class="time-chip">30–50m</span> <strong>Independent Writing:</strong> Complete Recto Workbook / GCSE task and self-assess against WAGOLL.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> Confusion on: When did Thomas Paine publish Common Sense?</div>
+        <div><strong style="color:#166534;">Correction:</strong> Its 120,000 copies swiftly swung colonists toward independence.</div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> Confusion on: Who did Paine call a “Royal Brute” inside Common Sense?</div>
+        <div><strong style="color:#166534;">Correction:</strong> Attacking monarchy directly broke lingering royal loyalty.</div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 3:</strong> Confusion on: How many copies did Thomas Paine’s Common Sense sell in 1776?</div>
+        <div><strong style="color:#166534;">Correction:</strong> Farmers, artisans, and sailors all debated it aloud.</div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Diagnostic Class Discussion / Quick Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;Why did removing the anti-slavery clause expose hypocrisy at birth?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Read Paine (Source A) beside Jefferson (Source B).</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Project the 1-page Visual Story Sheet or play Studio Audio alongside shared reading; pre-teach key terms (Common Sense, Declaration of Independence), and chunk the Verso…</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Could the United States have defeated Britain without France and Spain?</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: It kept the tiny tea tax to prove Parliament’s… • Q2: 342 chests worth ~£10,000 • Q3: The Coercive Acts • Q4: Closing Boston Harbour until tea was paid for • Q5: Twelve (all except Georgia)
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Paine used vivid, everyday comparisons—like a giant continent ruled by a tiny island—so…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> His rights echoed Enlightenment thinker John Locke, yet in practice women, Indigenous…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> It proves starvation and disease were terrible, yet highlights how disciplined training…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Burgoyne crawled slowly through dense forest weighed down by excessive baggage, while…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> France was eager for revenge after losing Canada in 1763 and saw American independence as…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[4 marks + 4 marks + 8 marks]</strong>
+          <em>3. Explain the importance of Saratoga (1777) for the War of Independence. [8 marks]</em>
+          &rarr; <strong>Core Model Argument:</strong> The American victory at Saratoga in October 1777 was vital for the Patriot cause because it revived morale and wrecked Britain’s main northern strategy.
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>HistoryStep &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 15 of 17</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="16" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 15 OF 16</span>
+        <span>Paper 2: British America, 1713–83: empire and revolution</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 3.4</span>
+            <h2 class="enquiry-h2">British Mistakes, Yorktown &amp; the Peace of Paris (1778–83)</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: Why did Britain lose the War of Independence and what did the Peace of Paris (1783) decide?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> KT 3.2: Yorktown (1781); Washington’s role, British mistakes &amp; French/Spanish involvement; The Peace of Paris (1783) (incl. Franklin)
+        </div>
+      </div>
+
+      
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">Directly delivers June 2025 Q3(c) (British mistakes), June 2023 Q2 (Yorktown finale), and Peace of Paris (1783) incl. Franklin &amp; Indigenous exclusion.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">Analyse why British advantages failed across 3,000 miles.</li><li class="body-copy">Sequence the combined land-sea trap at Yorktown.</li><li class="body-copy">Evaluate the terms and exclusions of the Peace of Paris.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Context, Shared Reading &amp; Stages 1–3 (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–08m</span> <strong>Spaced Retrieval:</strong> Complete 5-question Do Now retrieving prior lesson &amp; unit knowledge.</div><div class="body-copy phase-row"><span class="time-chip">08–26m</span> <strong>Narrative &amp; Spine 1–3:</strong> Read Blocks 1–3 aloud and complete Verso Chronology Spine Stages 1–3.</div><div class="body-copy phase-row"><span class="time-chip">26–42m</span> <strong>Source Scrutiny:</strong> Examine Sources A–C in pairs and model concise 1–2 sentence inferences.</div><div class="body-copy phase-row"><span class="time-chip">42–50m</span> <strong>Quick Check:</strong> Run whole-class diagnostic Class Discussion check before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Stages 4–5, Sources D–E &amp; Extended Writing (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–06m</span> <strong>Oral Recap:</strong> Cold-call Stage 1–3 causal links and key vocabulary terms.</div><div class="body-copy phase-row"><span class="time-chip">06–20m</span> <strong>Narrative &amp; Spine 4–5:</strong> Read Blocks 4–5 and complete Verso Chronology Spine Stages 4–5.</div><div class="body-copy phase-row"><span class="time-chip">20–30m</span> <strong>Sources D–E &amp; Plan:</strong> Interrogate Sources D–E and model paragraph structure on board.</div><div class="body-copy phase-row"><span class="time-chip">30–50m</span> <strong>Independent Writing:</strong> Complete Recto Workbook / GCSE task and self-assess against WAGOLL.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> Confusion on: How long did British supply voyages often take crossing the Atlantic?</div>
+        <div><strong style="color:#166534;">Correction:</strong> Delayed rotten provisions hampered redcoats constantly.</div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> Confusion on: Which three British generals famously failed to coordinate plans smoothly?</div>
+        <div><strong style="color:#166534;">Correction:</strong> Divided command ruined the 1777 Hudson pincer plan.</div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 3:</strong> Confusion on: What effect did hiring German Hessian mercenaries have on neutral neighbours?</div>
+        <div><strong style="color:#166534;">Correction:</strong> Harsh conduct turned waverers into Patriots.</div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Diagnostic Class Discussion / Quick Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;Why was taking cities not enough to beat America?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Pair Sources A and B to contrast logistics vs guerrilla warfare.</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Project the 1-page Visual Story Sheet or play Studio Audio alongside shared reading; pre-teach key terms (British mistakes, Charles Cornwallis), and chunk the Verso 5-Stage…</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Why did the 1783 treaty trigger decades of western conflict?</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: January 1776 • Q2: King George III • Q3: Thomas Jefferson • Q4: 4 July 1776 • Q5: Delaware River
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Crossing 3,000 miles of ocean caused massive delays, spoiled food, and huge costs, whereas…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Britain overestimated Loyalist strength and could not hold vast countryside areas against…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> French sea power sealing off rescue alongside heavy French siege artillery—proving allied…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> It captures deep British humiliation and bitterness at losing thirteen wealthy colonies to…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Britain gave the United States total sovereignty over ancestral lands east of the…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[4 marks + 4 marks + 8 marks]</strong>
+          <em>3. Explain the importance of British mistakes for the American victory in the War of Independence. [8 marks]</em>
+          &rarr; <strong>Core Model Argument:</strong> British mistakes were central to American victory because they threw away a huge advantage in wealth, warships, and trained soldiers. Over three thousand miles of ocean delayed food and orders by months, while rival…
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>HistoryStep &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 16 of 17</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="17" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 16 OF 16</span>
+        <span>Paper 2: British America, 1713–83: empire and revolution</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 3.5</span>
+            <h2 class="enquiry-h2">Aftermath: Slavery, Indigenous Peoples &amp; Loyalists (1775–83+)</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: Who gained and who lost most from American independence after 1783?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> KT 3.3: Significance: American independence for slavery; Consequences for Indigenous peoples; Impact on Loyalists (incl. resettlement in Nova Scotia &amp; Niagara)
+        </div>
+      </div>
+
+      
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">Powerful closing enquiry uniting all three course strands (liberty, slavery, Indigenous sovereignty, Loyalist exile). Directly covers June 2018 Q1, June 2024 Q1, and KT 3.3 spec bullets.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">Contrast northern gradual abolition, southern entrenchment, and Black Loyalists.</li><li class="body-copy">Analyse Indigenous devastation and the broken Iroquois Confederacy.</li><li class="body-copy">Evaluate Loyalist exile to Nova Scotia and Niagara.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Context, Shared Reading &amp; Stages 1–3 (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–08m</span> <strong>Spaced Retrieval:</strong> Complete 5-question Do Now retrieving prior lesson &amp; unit knowledge.</div><div class="body-copy phase-row"><span class="time-chip">08–26m</span> <strong>Narrative &amp; Spine 1–3:</strong> Read Blocks 1–3 aloud and complete Verso Chronology Spine Stages 1–3.</div><div class="body-copy phase-row"><span class="time-chip">26–42m</span> <strong>Source Scrutiny:</strong> Examine Sources A–C in pairs and model concise 1–2 sentence inferences.</div><div class="body-copy phase-row"><span class="time-chip">42–50m</span> <strong>Quick Check:</strong> Run whole-class diagnostic Class Discussion check before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Stages 4–5, Sources D–E &amp; Extended Writing (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–06m</span> <strong>Oral Recap:</strong> Cold-call Stage 1–3 causal links and key vocabulary terms.</div><div class="body-copy phase-row"><span class="time-chip">06–20m</span> <strong>Narrative &amp; Spine 4–5:</strong> Read Blocks 4–5 and complete Verso Chronology Spine Stages 4–5.</div><div class="body-copy phase-row"><span class="time-chip">20–30m</span> <strong>Sources D–E &amp; Plan:</strong> Interrogate Sources D–E and model paragraph structure on board.</div><div class="body-copy phase-row"><span class="time-chip">30–50m</span> <strong>Independent Writing:</strong> Complete Recto Workbook / GCSE task and self-assess against WAGOLL.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> Confusion on: What did Lord Dunmore’s Proclamation (November 1775) offer?</div>
+        <div><strong style="color:#166534;">Correction:</strong> Dunmore acted as a wartime strategist targeting rebel plantations.</div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> Confusion on: Which northern state passed America’s first gradual abolition law in 1780?</div>
+        <div><strong style="color:#166534;">Correction:</strong> Yet freedom applied only to future children turning twenty-eight.</div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 3:</strong> Confusion on: Roughly how many people remained enslaved across the United States after 1783?</div>
+        <div><strong style="color:#166534;">Correction:</strong> Southern plantation slavery survived intact and deepened.</div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Diagnostic Class Discussion / Quick Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;Why did freedom mean different things depending on where someone lived in 1783?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Centre Cato Ramsay’s Birch Certificate alongside Boston King (Source B) and PA 1780 (Source E).</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Project the 1-page Visual Story Sheet or play Studio Audio alongside shared reading; pre-teach key terms (Lord Dunmore’s Proclamation, Book of Negroes), and chunk the Verso…</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> How did the American Revolution accidentally build modern Canada?</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: Up to three months • Q2: Howe, Clinton, and Burgoyne • Q3: Lord Charles Cornwallis • Q4: Assuming far more Loyalists would rise up… • Q5: 19 October 1781
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> He acted as a practical wartime strategist trying to cripple Patriot plantations and gain…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Black Loyalists faced fierce poverty, bitter cold, and unfair racial treatment over land…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Brant saw expanding American settlers as an immediate threat to Mohawk survival and hoped a…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Loss of established wealth, businesses, and homes—replaced by raw, cold wilderness plots…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> It was the first legislative emancipation law in the new US, inspired directly by…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[4 marks + 4 marks + 8 marks]</strong>
+          <em>3. Explain the importance of the War of Independence for Indigenous peoples. [8 marks]</em>
+          &rarr; <strong>Core Model Argument:</strong> The War of Independence was devastating for Indigenous peoples because it shattered powerful alliances and brought total destruction to neutral and British-allied towns alike.
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>HistoryStep &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 17 of 17</span>
+    </div>
+  </section>
+
+  
+  <script>
+    (function () {
+      // 1. Commercial School Cover Customizer (?school=School+Name)
+      try {
+        var params = new URLSearchParams(window.location.search);
+        var customSchool = (params.get('school') || '').trim();
+        if (customSchool) {
+          var targets = document.querySelectorAll('.school-brand-target');
+          for (var i = 0; i < targets.length; i++) {
+            targets[i].textContent = customSchool;
+          }
+        }
+      } catch (e) {}
+
+      // 2. Zero-Overflow A4 Portrait Auto-Fit Engine (Strictly preserves body prose >= 8.2pt!)
+      window.autoFitPages = function () {
+        var pages = document.querySelectorAll('.page');
+        for (var p = 0; p < pages.length; p++) {
+          var page = pages[p];
+          var inner = page.querySelector('.page-inner');
+          var bodyEls = page.querySelectorAll('.body-copy');
+          var cards = page.querySelectorAll('.crib-card, .enquiry-banner, .hero-banner');
+          var grids = page.querySelectorAll('.two-col-grid');
+          var cells = page.querySelectorAll('.sow-matrix-table td, .sow-matrix-table th');
+          var headings = page.querySelectorAll('.card-heading');
+
+          var bodyPt = 8.5;
+          var bodyLh = 1.25;
+          var gapMm = 2.1;
+          var padY = 8.0;
+          var guard = 0;
+
+          while ((page.scrollHeight > page.clientHeight || (inner && inner.scrollHeight > inner.clientHeight)) && guard < 46) {
+            guard++;
+            if (guard <= 14) {
+              // Phase 1: Tighten vertical gaps & card/table padding first (0pt font loss)
+              gapMm = Math.max(0.85, gapMm - 0.12);
+              if (inner) inner.style.gap = gapMm.toFixed(2) + 'mm';
+              for (var g = 0; g < grids.length; g++) {
+                grids[g].style.gap = Math.max(1.0, gapMm).toFixed(2) + 'mm';
+              }
+              var cardPadY = Math.max(0.85, 1.8 - guard * 0.08);
+              for (var c = 0; c < cards.length; c++) {
+                cards[c].style.paddingTop = cardPadY.toFixed(2) + 'mm';
+                cards[c].style.paddingBottom = cardPadY.toFixed(2) + 'mm';
+              }
+              var cellPadY = Math.max(0.42, 0.9 - guard * 0.045);
+              for (var td = 0; td < cells.length; td++) {
+                cells[td].style.paddingTop = cellPadY.toFixed(2) + 'mm';
+                cells[td].style.paddingBottom = cellPadY.toFixed(2) + 'mm';
+              }
+            } else if (guard <= 26) {
+              // Phase 2: Step body copy gently from 8.5pt toward 8.20pt floor & tighter line-height
+              bodyPt = Math.max(8.2, bodyPt - 0.03);
+              bodyLh = Math.max(1.13, bodyLh - 0.01);
+              for (var b = 0; b < bodyEls.length; b++) {
+                bodyEls[b].style.fontSize = bodyPt.toFixed(2) + 'pt';
+                bodyEls[b].style.lineHeight = bodyLh.toFixed(2);
+              }
+            } else {
+              // Phase 3: Tighten outer page vertical margin & heading margins while locking bodyPt >= 8.2pt!
+              padY = Math.max(5.0, padY - 0.2);
+              page.style.paddingTop = padY.toFixed(2) + 'mm';
+              page.style.paddingBottom = padY.toFixed(2) + 'mm';
+              bodyLh = Math.max(1.10, bodyLh - 0.004);
+              for (var b2 = 0; b2 < bodyEls.length; b2++) {
+                bodyEls[b2].style.lineHeight = bodyLh.toFixed(2);
+              }
+              for (var h = 0; h < headings.length; h++) {
+                headings[h].style.fontSize = '8.25pt';
+                headings[h].style.marginBottom = '0.4mm';
+                headings[h].style.paddingBottom = '0.3mm';
+              }
+              var foot = page.querySelector('.sow-foot');
+              if (foot) {
+                foot.style.marginTop = '0.6mm';
+                foot.style.paddingTop = '0.6mm';
+              }
+            }
+          }
+        }
+      };
+
+      if (document.readyState === 'complete') {
+        window.autoFitPages();
+      } else {
+        window.addEventListener('load', window.autoFitPages);
+      }
+      if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(window.autoFitPages);
+      }
+    })();
+  </script>
+</body>
+</html>
