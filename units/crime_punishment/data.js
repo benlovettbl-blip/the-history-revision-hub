@@ -504,7 +504,8 @@ window.unitData = {
         "Sentenced to seven years’ transportation to Australia, sparking a 100,000-strong Copenhagen Fields march and 800,000-signature petition that won full royal pardons in March 1836."
       ],
       "significance": "Demonstrates how both definitions of crime and public opinion shifted in the 1830s: authorities weaponised old laws to deter working-class unions, yet mass peaceful protest forced a government U-turn.",
-      "exam_distinction": "Note that trade unions themselves were legal after 1824–25; the six men were convicted specifically under the 1797 Act against administering secret oaths."
+      "exam_distinction": "Note that trade unions themselves were legal after 1824–25; the six men were convicted specifically under the 1797 Act against administering secret oaths.",
+      "monogram": "GL"
     },
     {
       "id": "fielding_brothers",
@@ -6566,7 +6567,7 @@ window.unitData = {
             }
           ],
           "model_sentence": "After Henry VIII’s Break with Rome in <strong>1534</strong>, religious <strong>heresy</strong> fused closely with political <strong>treason</strong> among crimes against authority.",
-          "prose_hash": "de2a88d908"
+          "prose_hash": "71dd27271c"
         },
         {
           "step": 2,
@@ -6688,7 +6689,7 @@ window.unitData = {
             "connective": "Across the next three reigns, sudden swings in royal faith trapped ordinary believers...",
             "exam_link": "Verbatim Spec Terms: \"crimes against the person, property and authority (incl. heresy and treason)\".",
             "question": "Why did Henry VIII’s Break with Rome fuse heresy and treason?",
-            "prose_hash": "de2a88d908"
+            "prose_hash": "71dd27271c"
           },
           {
             "step": 2,
@@ -25167,7 +25168,7 @@ window.unitData = {
             }
           ],
           "model_sentence": "Sweatshop rivalry, Saturday <strong>Sabbath</strong> differences, and fear of <strong>Arbeter Fraint</strong> radicals fuelled ugly <strong>attacks on Jewish people</strong>.",
-          "prose_hash": "8cce3bf517"
+          "prose_hash": "eea5319340"
         }
       ],
       "causal_domino_spine": {
@@ -25241,7 +25242,7 @@ window.unitData = {
             "connective": "Managing all these social, ethnic, and political flashpoints fell onto the stretched shoulders of H Division...",
             "exam_link": "Connects KT5.2 migration directly to KT5.3 \"violent demonstrations and attacks on Jewish people\" + radicalism.",
             "question": "In what ways did migration and sweatshops spark street tensions?",
-            "prose_hash": "8cce3bf517"
+            "prose_hash": "eea5319340"
           }
         ]
       },

@@ -1,6 +1,6 @@
 {
   "unitId": "maos_china",
-  "schemaVersion": 2,
+  "schemaVersion": "v1-curated-living-timeline",
   "courseTitle": "Mao's China, 1945–76",
   "eyebrow": "Edexcel GCSE Paper 3 Option 32 • Living Chronology (1945–76)",
   "beatLabels": {
@@ -37,7 +37,7 @@
       "id": "kt3",
       "code": "KT 3",
       "badge": "KEY TOPIC 3",
-      "pillLabel": "KT 3: Cultural Revolution (1966–76)",
+      "pillLabel": "KT 3: Cultural Rev. (1966–76)",
       "title": "Key Topic 3: The Cultural Revolution and Aftermath, 1966–76",
       "color": "#7c2d12",
       "accent": "#c2410c",
@@ -48,7 +48,7 @@
       "id": "kt4",
       "code": "KT 4",
       "badge": "KEY TOPIC 4",
-      "pillLabel": "KT 4: Life in Mao’s China (1949–76)",
+      "pillLabel": "KT 4: Life in China (1949–76)",
       "title": "Key Topic 4: Life in Mao’s China, 1949–76",
       "color": "#065f46",
       "accent": "#059669",
@@ -82,10 +82,22 @@
         "Lin Biao & the PLA"
       ],
       "keyTerms": [
-        "Guomindang",
-        "People’s Liberation Army",
-        "Yan’an",
-        "Huaihai Campaign"
+        {
+          "term": "Guomindang",
+          "definition": "Chinese Nationalist Party led by Chiang Kai-shek that governed China’s cities until defeated in 1949."
+        },
+        {
+          "term": "People’s Liberation Army",
+          "definition": "Armed forces of the Chinese Communist Party formed from guerrilla units into conventional field armies by 1948."
+        },
+        {
+          "term": "Yan’an",
+          "definition": "Remote northern Shaanxi mountain base where Mao led CCP forces until evacuating cleanly in 1947."
+        },
+        {
+          "term": "Huaihai Campaign",
+          "definition": "Decisive sixty-five-day encirclement battle (Nov 1948–Jan 1949) destroying over half a million Nationalist troops."
+        }
       ]
     },
     {
@@ -113,10 +125,22 @@
         "CPPCC & Politburo"
       ],
       "keyTerms": [
-        "CPPCC",
-        "Zhou Enlai",
-        "Politburo",
-        "Danwei"
+        {
+          "term": "CPPCC",
+          "definition": "Chinese People’s Political Consultative Conference (Sept 1949) that adopted the Common Programme alongside non-Communist allies."
+        },
+        {
+          "term": "Zhou Enlai",
+          "definition": "Pragmatic Premier of the PRC from 1949 to 1976 who managed state ministries and foreign diplomacy under Mao."
+        },
+        {
+          "term": "Politburo",
+          "definition": "Small supreme executive committee of senior Communist Party leaders directing every major Chinese policy."
+        },
+        {
+          "term": "Danwei",
+          "definition": "Urban workplace unit through which the CCP allocated wages, housing, ration coupons, and marriage permission."
+        }
       ]
     },
     {
@@ -144,10 +168,22 @@
         "Party Officials & Bureaucrats"
       ],
       "keyTerms": [
-        "Counter-Revolutionaries",
-        "Mass Accusation Rallies",
-        "Three Antis",
-        "Five Antis"
+        {
+          "term": "Counter-Revolutionaries",
+          "definition": "Broad legal label used by the CCP in 1951 to arrest and execute former Nationalist officials, bandits, and critics."
+        },
+        {
+          "term": "Mass Accusation Rallies",
+          "definition": "Public stadium trials where crowds shouted charges before immediate executions to instil fear in onlookers."
+        },
+        {
+          "term": "Three Antis",
+          "definition": "1951–52 purge targeting corruption, waste, and bureaucracy inside CCP offices and ministries."
+        },
+        {
+          "term": "Five Antis",
+          "definition": "1952 urban campaign against private business owners accused of bribery, tax evasion, fraud, and theft."
+        }
       ]
     },
     {
@@ -175,10 +211,22 @@
         "Critics & Chairman Mao"
       ],
       "keyTerms": [
-        "Hundred Flowers Campaign",
-        "Hungarian Uprising",
-        "Dazibao",
-        "Anti-Rightist Purge"
+        {
+          "term": "Hundred Flowers Campaign",
+          "definition": "1956–57 drive inviting intellectuals to criticise CCP mistakes before Mao abruptly crushed dissent."
+        },
+        {
+          "term": "Hungarian Uprising",
+          "definition": "1956 anti-Soviet revolt in Europe that alarmed Mao into worrying about public anger against bureaucrats."
+        },
+        {
+          "term": "Dazibao",
+          "definition": "Handwritten big-character wall posters pasted onto university and factory walls to air protests or accusations."
+        },
+        {
+          "term": "Anti-Rightist Purge",
+          "definition": "1957 counter-attack directed by Deng Xiaoping branding 500,000 critics as bourgeois Rightists and exiling them."
+        }
       ]
     },
     {
@@ -206,10 +254,22 @@
         "Peasant Households"
       ],
       "keyTerms": [
-        "Agrarian Reform Law",
-        "Landlordism",
-        "Speak Bitterness",
-        "Mutual Aid Teams"
+        {
+          "term": "Agrarian Reform Law",
+          "definition": "June 1950 CCP statute ordering the confiscation of landlord estates and redistribution to poor rural families."
+        },
+        {
+          "term": "Landlordism",
+          "definition": "Pre-1949 rural system where wealthy elites owned vast farmland and charged peasants punishing rents and debts."
+        },
+        {
+          "term": "Speak Bitterness",
+          "definition": "Emotional village struggle rallies where peasants publicly denounced landlords’ past cruelty before dividing land."
+        },
+        {
+          "term": "Mutual Aid Teams",
+          "definition": "Early 1951 voluntary groups of six to ten households sharing oxen, tools, and harvest labour."
+        }
       ]
     },
     {
@@ -237,10 +297,22 @@
         "Central Planners"
       ],
       "keyTerms": [
-        "First Five-Year Plan",
-        "Sino-Soviet Treaty",
-        "Anshan Steel",
-        "Wuhan Yangtze River Bridge"
+        {
+          "term": "First Five-Year Plan",
+          "definition": "Centralised 1953–57 economic programme prioritising heavy steel, coal, railways, and Soviet-style factories."
+        },
+        {
+          "term": "Sino-Soviet Treaty",
+          "definition": "1950 alliance between Mao and Stalin bringing $300m in loans and 10,000+ Soviet technicians to China."
+        },
+        {
+          "term": "Anshan Steel",
+          "definition": "Flagship Manchurian iron and steel complex rebuilt with Soviet expertise during the First Five-Year Plan."
+        },
+        {
+          "term": "Wuhan Yangtze River Bridge",
+          "definition": "Double-deck rail and road bridge opened in 1957 uniting northern and southern China across the Yangtze."
+        }
       ]
     },
     {
@@ -268,10 +340,22 @@
         "Backyard Furnaces & Cadres"
       ],
       "keyTerms": [
-        "Great Leap Forward",
-        "People’s Communes",
-        "Lysenkoism",
-        "Backyard Furnaces"
+        {
+          "term": "Great Leap Forward",
+          "definition": "Mao’s radical 1958–62 second Five-Year Plan aiming to surpass Britain’s steel output through mass labour."
+        },
+        {
+          "term": "People’s Communes",
+          "definition": "Giant rural units of up to 25,000 people merging farms, schools, militias, and communal canteens."
+        },
+        {
+          "term": "Lysenkoism",
+          "definition": "Flawed Soviet farming theory forcing deep ploughing and extreme close planting that choked young crops."
+        },
+        {
+          "term": "Backyard Furnaces",
+          "definition": "Primitive clay chimneys built across China in 1958 where villagers smelted tools into useless pig iron."
+        }
       ]
     },
     {
@@ -299,10 +383,22 @@
         "Production Teams & Households"
       ],
       "keyTerms": [
-        "Liu Shaoqi",
-        "Deng Xiaoping",
-        "Seven Thousand Cadres Conference",
-        "Production Teams"
+        {
+          "term": "Liu Shaoqi",
+          "definition": "Head of State of the PRC who blamed man-made errors for the Great Famine and led 1962–65 recovery."
+        },
+        {
+          "term": "Deng Xiaoping",
+          "definition": "CCP General Secretary who championed pragmatic incentives (\"black cat or white cat\") to revive farming."
+        },
+        {
+          "term": "Seven Thousand Cadres Conference",
+          "definition": "January 1962 emergency Party summit where Liu Shaoqi openly criticised Great Leap failures."
+        },
+        {
+          "term": "Production Teams",
+          "definition": "Small groups of roughly thirty neighbouring rural households taking over daily farming from giant communes."
+        }
       ]
     },
     {
@@ -330,10 +426,22 @@
         "Lin Biao & Jiang Qing"
       ],
       "keyTerms": [
-        "Socialist Education Movement",
-        "Lin Biao",
-        "Jiang Qing",
-        "Wu Han"
+        {
+          "term": "Socialist Education Movement",
+          "definition": "1962–65 drive initiated by Mao to purify rural Party cadres and renew revolutionary commitment."
+        },
+        {
+          "term": "Lin Biao",
+          "definition": "Defence Minister who replaced Peng Dehuai in 1959 and built army loyalty around Mao’s Little Red Book."
+        },
+        {
+          "term": "Jiang Qing",
+          "definition": "Mao’s fourth wife, a former Shanghai actress who spearheaded radical attacks on old literature and art."
+        },
+        {
+          "term": "Wu Han",
+          "definition": "Historian and Beijing deputy mayor whose play Hai Rui Dismissed from Office triggered Mao’s 1965–66 purge."
+        }
       ]
     },
     {
@@ -361,10 +469,22 @@
         "Jiang Qing & Rebel Workers"
       ],
       "keyTerms": [
-        "Red Guards",
-        "Four Olds",
-        "Song Binbin",
-        "January Storm"
+        {
+          "term": "Red Guards",
+          "definition": "Militant teenage school and university student bands mobilised by Mao in 1966 to smash old culture and Party rivals."
+        },
+        {
+          "term": "Four Olds",
+          "definition": "Old ideas, old culture, old customs, and old habits targeted for destruction by Red Guards in August 1966."
+        },
+        {
+          "term": "Song Binbin",
+          "definition": "Beijing schoolgirl leader who pinned a Red Guard armband onto Mao at Tiananmen in August 1966."
+        },
+        {
+          "term": "January Storm",
+          "definition": "January 1967 radical takeover in Shanghai inspiring armed seizures of provincial CCP offices nationwide."
+        }
       ]
     },
     {
@@ -392,10 +512,22 @@
         "Students, Families & Teachers"
       ],
       "keyTerms": [
-        "Revolutionary Committees",
-        "Ninth Party Congress",
-        "Project 571",
-        "Lost Generation"
+        {
+          "term": "Revolutionary Committees",
+          "definition": "Three-way provincial bodies led by PLA officers, rebel workers, and loyal cadres replacing purged CCP offices."
+        },
+        {
+          "term": "Ninth Party Congress",
+          "definition": "April 1969 CCP Congress that officially named Marshal Lin Biao as Mao’s constitutional successor."
+        },
+        {
+          "term": "Project 571",
+          "definition": "Alleged 1971 military coup plot against Mao attributed to Lin Biao’s inner circle before his plane crash."
+        },
+        {
+          "term": "Lost Generation",
+          "definition": "Millions of Chinese youths whose schooling and university exams were halted during 1966–76."
+        }
       ]
     },
     {
@@ -423,10 +555,22 @@
         "Zhou Enlai & Deng Xiaoping"
       ],
       "keyTerms": [
-        "Down to the Countryside",
-        "Zhiqing",
-        "Richard Nixon",
-        "Four Modernisations"
+        {
+          "term": "Down to the Countryside",
+          "definition": "Post-1968 campaign (\"Up to the mountains & down to the villages\") sending 17 million urban youths to rural farms."
+        },
+        {
+          "term": "Zhiqing",
+          "definition": "Urban secondary pupils sent away from cities to live and labour on frontier farms after 1968."
+        },
+        {
+          "term": "Richard Nixon",
+          "definition": "US President whose historic February 1972 visit to Beijing broke China’s diplomatic isolation under Zhou Enlai."
+        },
+        {
+          "term": "Four Modernisations",
+          "definition": "Pragmatic programme backed by Zhou and Deng in 1975 to modernise farming, industry, defence, and science."
+        }
       ]
     },
     {
@@ -454,10 +598,22 @@
         "Lin Biao & Citizens"
       ],
       "keyTerms": [
-        "Cult of Mao",
-        "Censorship",
-        "Thought Control",
-        "Dang’an"
+        {
+          "term": "Cult of Mao",
+          "definition": "State-built personality worship treating Chairman Mao as infallible through the Little Red Book, badges, and daily bows."
+        },
+        {
+          "term": "Censorship",
+          "definition": "State control blocking private presses, jamming foreign radio, and banning independent books or critical speech."
+        },
+        {
+          "term": "Thought Control",
+          "definition": "Intensive Party re-education forcing citizens to confess political doubts during criticism and self-criticism sessions."
+        },
+        {
+          "term": "Dang’an",
+          "definition": "Secret personal political dossier recording class background and loyalty from school onward, kept by every danwei."
+        }
       ]
     },
     {
@@ -485,10 +641,22 @@
         "Peasant Households"
       ],
       "keyTerms": [
-        "Marriage Law (1950)",
-        "Foot Binding",
-        "Women’s Federation",
-        "Iron Girls"
+        {
+          "term": "Marriage Law (1950)",
+          "definition": "Landmark May 1950 statute banning arranged marriages, child brides, and concubines while granting equal divorce rights."
+        },
+        {
+          "term": "Foot Binding",
+          "definition": "Painful traditional practice tightening young girls’ feet with cloth strips, outlawed nationwide after 1949."
+        },
+        {
+          "term": "Women’s Federation",
+          "definition": "Mass Party-led women’s organisation formed in 1949 to publicise the Marriage Law and factory childcare."
+        },
+        {
+          "term": "Iron Girls",
+          "definition": "Cultural Revolution propaganda ideal praising young women performing heavy electrical, dam, or farm work."
+        }
       ]
     },
     {
@@ -516,10 +684,22 @@
         "Mao, Red Guards & Universities"
       ],
       "keyTerms": [
-        "Hanyu Pinyin",
-        "Simplified Characters",
-        "Patriotic Hygiene",
-        "Barefoot Doctors"
+        {
+          "term": "Hanyu Pinyin",
+          "definition": "Romanised phonetic alphabet introduced in 1958 so Chinese learners could read and sound out words quickly."
+        },
+        {
+          "term": "Simplified Characters",
+          "definition": "Shorter versions of complex Chinese written characters adopted from 1956 to speed mass adult literacy."
+        },
+        {
+          "term": "Patriotic Hygiene",
+          "definition": "Early 1950s mass sanitation drives clearing stagnant water, flies, and rats while vaccinating citizens."
+        },
+        {
+          "term": "Barefoot Doctors",
+          "definition": "Over one million young peasants trained for 3–6 months to deliver basic hygiene, drugs, and acupuncture on communes."
+        }
       ]
     },
     {
@@ -547,10 +727,22 @@
         "State Police & Red Guards"
       ],
       "keyTerms": [
-        "Eight Model Operas",
-        "Three-Self Patriotic",
-        "Ancestor Worship",
-        "Confucianism"
+        {
+          "term": "Eight Model Operas",
+          "definition": "The strict handful of revolutionary stage plays and ballets permitted nationwide by Jiang Qing after 1966."
+        },
+        {
+          "term": "Three-Self Patriotic",
+          "definition": "State-controlled Protestant and Catholic church committees forced to cut foreign ties in the 1950s."
+        },
+        {
+          "term": "Ancestor Worship",
+          "definition": "Traditional Chinese household reverence for deceased family elders using wooden spirit tablets and incense."
+        },
+        {
+          "term": "Confucianism",
+          "definition": "Ancient Chinese philosophy stressing respect for elders, social order, and hierarchy—attacked fiercely by Maoists."
+        }
       ]
     }
   ]

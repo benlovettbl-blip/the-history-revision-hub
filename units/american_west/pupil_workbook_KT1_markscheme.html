@@ -5,7 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Teacher Mark Scheme & WAGOLLs — The American West KT1 Pupil Workbook</title>
   <style>
-    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
     * { box-sizing: border-box; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
     body { margin: 0 auto; padding: 24px; background: #f8fafc; color: #0f172a; max-width: 940px; }
     .banner { background: linear-gradient(135deg, #065f46 0%, #047857 100%); color: #ffffff; padding: 22px 26px; border-radius: 10px; margin-bottom: 20px; }
@@ -211,12 +210,12 @@
           
       <div class="wagoll-para" style="border-left-color: #047857;">
         <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Key Point &amp; Evidence</div>
-        <p>First, Indigenous beliefs about land and nature were important for relations with white settlers because they made private land ownership and treaty cessions fundamentally incompatible. Revering Wakan Tanka (the Great Spirit) and viewing Mother Earth as a sacred circle to which humans belonged, Lakota and Cheyenne bands believed no individual or chief had the right to fence, plough, or sell soil for profit. Consequently, when white migrants demanded 160-acre fenced farms and Washington expected signed treaties to extinguish Indigenous title permanently, mutual incomprehension permanently strained relations between Indigenous nations and white settlers.</p>
+        <p>First, Indigenous beliefs about land and nature were important for relations with white settlers because they made private land ownership and treaty cessions fundamentally incompatible. Revering Wakan Tanka, the Great Spirit, and viewing Mother Earth as a sacred circle to which humans belonged, Lakota and Cheyenne bands believed no individual or chief had the right to fence, plough, or sell soil for profit. Consequently, when white migrants demanded 160-acre fenced farms and Washington expected signed treaties to extinguish Indigenous title permanently, mutual incomprehension permanently strained relations between Indigenous nations and white settlers.</p>
       </div>
 
       <div class="wagoll-para" style="border-left-color: #047857;">
         <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Deeper Analysis / Judgement</div>
-        <p>Second, these spiritual beliefs were also important because white resource extraction desecrated sacred landscapes and spiritual balance, turning economic competition into armed resistance. Sites such as Pahá Sápa (the Black Hills) were revered by the Lakota as the sacred heart of creation, while hunters left the buffalo heart on the plain to renew the herd rather than slaughtering animals wastefully. Therefore, when white prospectors tore open the Black Hills for gold and commercial hide-hunters slaughtered millions of buffalo, Indigenous warriors fought fiercely to defend their sacred homeland, locking relations with white settlers into bitter armed conflict.</p>
+        <p>Second, these spiritual beliefs were also important because white resource extraction desecrated sacred landscapes and spiritual balance, turning economic competition into armed resistance. Sites such as Pahá Sápa, the Black Hills, were revered by the Lakota as the sacred heart of creation, while hunters left the buffalo heart on the plain to renew the herd rather than slaughtering animals wastefully. Therefore, when white prospectors tore open the Black Hills for gold and commercial hide-hunters slaughtered millions of buffalo, Indigenous warriors fought fiercely to defend their sacred homeland, locking relations with white settlers into bitter armed conflict.</p>
       </div>
         </div>
       </div>
@@ -784,9 +783,10 @@
       for (var i = 0; i < wraps.length; i++) {
         var wrap = wraps[i];
         var chosen = 0.72;
+        var maxH = Number(wrap.getAttribute('data-p1-max-h')) || 995;
         for (var s = 1.12; s >= 0.72; s -= 0.015) {
           wrap.style.setProperty('--p1-s', s.toFixed(3));
-          if (wrap.getBoundingClientRect().height <= 995) {
+          if (wrap.getBoundingClientRect().height <= maxH) {
             chosen = s;
             break;
           }

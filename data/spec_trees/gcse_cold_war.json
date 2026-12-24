@@ -5,7 +5,10 @@
   "courseTitle": "Superpower Relations and the Cold War, 1941–91",
   "examDateBoundary": "1941–1991",
   "disclaimer": "Aligned to Pearson Edexcel GCSE (9–1) History (1HI0). Independent educational resource — not endorsed by Pearson.",
-  "nonExaminedContextNote": null,
+  "nonExaminedContextNote": {
+    "badge": "Date Boundary: 1941–1991 (Option P4)",
+    "summary": "Interwar ideology before 1941 and post-1991 post-Soviet conflicts sit outside Edexcel Option P4; exam questions strictly examine Superpower Relations and the Cold War from 1941 to 1991."
+  },
   "rescueTop10": [
     {
       "year": "1945 (July–August)",

@@ -5,7 +5,10 @@
   "courseTitle": "Henry VIII and his Ministers, 1509–40",
   "examDateBoundary": "1509–1540",
   "disclaimer": "Aligned to Pearson Edexcel GCSE (9–1) History (1HI0/B3). Independent educational resource — not endorsed by Pearson.",
-  "nonExaminedContextNote": "Events before April 1509 (Henry VII’s reign) or after July 1540 (Catherine Howard’s 1542 execution, Edward VI, Mary I, Elizabeth I) provide background context only.",
+  "nonExaminedContextNote": {
+    "badge": "Date Boundary: 1509–1540 (Option B3)",
+    "summary": "Events before April 1509 (Henry VII’s reign) or after July 1540 (Catherine Howard’s 1542 execution, Edward VI, Mary I, Elizabeth I) provide background context only; Edexcel Option B3 strictly examines 1509–1540."
+  },
   "rescueTop10": [
     {
       "year": "1509–14",

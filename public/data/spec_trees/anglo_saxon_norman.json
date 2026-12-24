@@ -5,7 +5,10 @@
   "courseTitle": "Anglo-Saxon and Norman England, c1060–88",
   "examDateBoundary": "c1060–1088",
   "disclaimer": "Aligned to Pearson Edexcel GCSE (9–1) History (1HI0/B1). Independent educational resource — not endorsed by Pearson.",
-  "nonExaminedContextNote": "Events before c1060 (such as King Cnut’s reign) or after 1088 (such as William Rufus’s death in 1100) provide background context only.",
+  "nonExaminedContextNote": {
+    "badge": "Date Boundary: c1060–1088 (Option B1)",
+    "summary": "Events before c1060 (such as King Cnut’s reign) or after 1088 (such as William Rufus’s death in 1100) provide background context only; Edexcel Option B1 strictly examines c1060–1088."
+  },
   "rescueTop10": [
     {
       "year": "c1060–65",

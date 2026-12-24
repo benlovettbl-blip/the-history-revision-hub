@@ -299,7 +299,6 @@ function wrapMarkSchemeHtml(docTitle, innerBodyHtml, backHref = '/?unit=cme_new&
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>${docTitle}</title>
   <style>
-    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
     * { box-sizing: border-box; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
     body { margin: 0 auto; padding: 24px; background: #f8fafc; color: #0f172a; max-width: 940px; }
     .banner { background: linear-gradient(135deg, #065f46 0%, #047857 100%); color: #ffffff; padding: 22px 26px; border-radius: 10px; margin-bottom: 20px; }
@@ -354,7 +353,6 @@ function buildStandaloneMiniMockQpHtml(booklet) {
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>${mm.title} — Printed Workbook Pages ${mmLeft}–${mmRight}</title>
   <style>
-    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Playfair+Display:wght@700;800;900&display=swap');
     * { box-sizing: border-box; }
     body { margin: 0 auto; padding: 24px; background: #f1f5f9; color: #000000; max-width: 900px; font-family: 'Inter', sans-serif; }
     .sheet { background: #ffffff; border: 2px solid #000000; border-radius: 6px; padding: 24px 28px; margin-bottom: 20px; box-shadow: 0 4px 14px rgba(15,23,42,0.08); }

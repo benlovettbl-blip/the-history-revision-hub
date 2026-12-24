@@ -3034,6 +3034,14 @@ export const UNIT_RESOURCES_CATALOG = {
         lessonRange: [23, 25],
       },
     ],
+    sourceBibliography: {
+      title: 'Medicine in Britain & The Western Front Archival Source Bibliography',
+      label: 'Source Bibliography',
+      pages: 'Archive Register',
+      desc: 'Complete provenance, archival attribution, and public-domain / Creative Commons licensing register for all historical manuscripts, portraits, medical instruments, photographs, and maps across Key Topics 1–5.',
+      pdfUrl: '/pdfs/edexcel_medicine/edexcel_medicine_source_bibliography.pdf',
+      downloadName: 'GCSE_Medicine_in_Britain_Source_Bibliography.pdf',
+    },
   },
 
   crime_punishment: {
@@ -3147,7 +3155,14 @@ export const UNIT_RESOURCES_CATALOG = {
         { id: 'BIBLIOGRAPHY', label: 'Visual Source Provenance & Rights Bibliography', pages: 'Archive Register', htmlUrl: '/master_rights_register.html', pdfUrl: '/pdfs/crime_punishment/crime_punishment_source_bibliography.pdf', downloadName: 'GCSE_Crime_and_Punishment_Source_Bibliography.pdf' },
       ],
     },
-    bibliographyPdfUrl: '/pdfs/crime_punishment/crime_punishment_source_bibliography.pdf',
+    sourceBibliography: {
+      title: 'Crime & Punishment and Whitechapel Archival Source Bibliography',
+      label: 'Source Bibliography',
+      pages: 'Archive Register',
+      desc: 'Complete provenance, archival attribution, and public-domain / Creative Commons licensing register for all historical woodcuts, broadsides, police records, portraits, and Whitechapel maps across Key Topics 1–5.',
+      pdfUrl: '/pdfs/crime_punishment/crime_punishment_source_bibliography.pdf',
+      downloadName: 'GCSE_Crime_and_Punishment_Source_Bibliography.pdf',
+    },
   },
 
   eee: {
@@ -3244,6 +3259,14 @@ export const UNIT_RESOURCES_CATALOG = {
       downloadName: 'GCSE_Elizabethan_England_Teacher_Guide_and_SOW.pdf',
       printSpec: PRINT_SPEC_A4,
       staffOnly: true,
+    },
+    sourceBibliography: {
+      title: 'Early Elizabethan England Archival Source Bibliography & Provenance Register',
+      label: 'Source Bibliography',
+      pages: 'Archive Register',
+      desc: 'Complete provenance, archival attribution, and public-domain / Creative Commons licensing register for all Tudor portraits, Armada charts, engravings, and archival plates across Key Topics 1–3.',
+      pdfUrl: '/pdfs/eee/eee_source_bibliography.pdf',
+      downloadName: 'GCSE_Early_Elizabethan_England_Source_Bibliography.pdf',
     },
   },
 
@@ -5528,6 +5551,14 @@ export const UNIT_RESOURCES_CATALOG = {
       downloadName: 'GCSE_Migrants_in_Britain_1Min_Revision_Cards.pdf',
       printSpec: PRINT_SPEC_A5_CARDS,
     },
+    sourceBibliography: {
+      title: 'Migrants in Britain & Notting Hill Archival Source Bibliography',
+      label: 'Source Bibliography',
+      pages: 'Archive Register',
+      desc: 'Complete provenance, archival attribution, and public-domain / Creative Commons licensing register for all archival plates, census records, photographs, portraits, and maps across Key Topics 1–5.',
+      pdfUrl: '/pdfs/migrants_britain/migrants_britain_source_bibliography.pdf',
+      downloadName: 'GCSE_Migrants_in_Britain_Source_Bibliography.pdf',
+    },
   },
 
   warfare_british_society: {
@@ -5663,6 +5694,14 @@ export const UNIT_RESOURCES_CATALOG = {
       downloadName: 'GCSE_Warfare_and_British_Society_1Min_Revision_Cards.pdf',
       printSpec: PRINT_SPEC_A5_CARDS,
     },
+    sourceBibliography: {
+      title: 'Warfare & British Society and London WWII Archival Source Bibliography',
+      label: 'Source Bibliography',
+      pages: 'Archive Register',
+      desc: 'Complete provenance, archival attribution, and public-domain / Creative Commons licensing register for all battlefield plates, Blitz photographs, weapons illustrations, and maps across Key Topics 1–5.',
+      pdfUrl: '/pdfs/warfare_british_society/warfare_british_society_source_bibliography.pdf',
+      downloadName: 'GCSE_Warfare_and_British_Society_Source_Bibliography.pdf',
+    },
   },
 
   henry_viii_ministers: {
@@ -5782,6 +5821,14 @@ export const UNIT_RESOURCES_CATALOG = {
         svgUrl: '/images/henry_viii_ministers/atlas/h8_atlas_era_3_monasteries_pilgrimage_1536_40.svg',
       },
     ],
+    sourceBibliography: {
+      title: 'Henry VIII and His Ministers Archival Source Bibliography & Provenance Register',
+      label: 'Source Bibliography',
+      pages: 'Archive Register',
+      desc: 'Complete provenance, archival attribution, and public-domain / Creative Commons licensing register for all Holbein portraits, Tudor manuscripts, architectural plates, and Era Atlases across Key Topics 1–3.',
+      pdfUrl: '/pdfs/henry_viii_ministers/henry_viii_ministers_source_bibliography.pdf',
+      downloadName: 'GCSE_Henry_VIII_and_His_Ministers_Source_Bibliography.pdf',
+    },
   },
 
   richard_and_john: {
@@ -5901,6 +5948,14 @@ export const UNIT_RESOURCES_CATALOG = {
         svgUrl: '/images/richard_and_john/atlas/rj_atlas_era_3_interdict_barons_war_1205_16.svg',
       },
     ],
+    sourceBibliography: {
+      title: 'King Richard I and King John Archival Source Bibliography & Provenance Register',
+      label: 'Source Bibliography',
+      pages: 'Archive Register',
+      desc: 'Complete provenance, archival attribution, and public-domain / Creative Commons licensing register for all Angevin manuscripts, seals, Magna Carta plates, castle views, and Era Atlases across Key Topics 1–3.',
+      pdfUrl: '/pdfs/richard_and_john/richard_and_john_source_bibliography.pdf',
+      downloadName: 'GCSE_Richard_and_John_Source_Bibliography.pdf',
+    },
   },
 
   anglo_saxon_norman: {
@@ -6020,6 +6075,14 @@ export const UNIT_RESOURCES_CATALOG = {
         svgUrl: '/images/anglo_saxon_norman/atlas/asn_atlas_era_3_castles_cathedrals_domesday_1066_88.svg',
       },
     ],
+    sourceBibliography: {
+      title: 'Anglo-Saxon & Norman England Archival Source Bibliography & Provenance Register',
+      label: 'Source Bibliography',
+      pages: 'Archive Register',
+      desc: 'Complete provenance, archival attribution, and public-domain / Creative Commons licensing register for all Bayeux Tapestry plates, Domesday folios, castle photographs, coins, and Era Atlases across Key Topics 1–3.',
+      pdfUrl: '/pdfs/anglo_saxon_norman/anglo_saxon_norman_source_bibliography.pdf',
+      downloadName: 'GCSE_Anglo_Saxon_and_Norman_England_Source_Bibliography.pdf',
+    },
   },
 
   spain_new_world: {
@@ -6077,6 +6140,16 @@ export const UNIT_RESOURCES_CATALOG = {
       printSpec: PRINT_SPEC_A3,
       markSchemeHtmlUrl: '/units/spain_new_world/retrieval_answers.html',
       markSchemePdfUrl: '/pdfs/spain_new_world_retrieval_answer_key.pdf',
+    },
+    quickStoryPack: {
+      title: 'Spain & the New World Guided Quick Story Pack (20p)',
+      label: 'Guided Quick Story Pack',
+      pages: '20 Pages',
+      desc: 'Saddle-stitch Listen & Fill-In revision pack across all 14 lessons (Columbus, Cortés, Pizarro & Potosí Silver) with clean dual-coding word diagrams, first-letter blanks, Answer Key & 3-Step Checklist.',
+      htmlUrl: '/pdfs/spain_new_world/spain_new_world_Guided_Quick_Story_Pack.pdf',
+      pdfUrl: '/pdfs/spain_new_world/spain_new_world_Guided_Quick_Story_Pack.pdf',
+      downloadName: 'GCSE_Spain_and_the_New_World_Guided_Quick_Story_Pack.pdf',
+      printSpec: PRINT_SPEC_A3,
     },
     rapidRevisionPack: {
       title: 'Spain and the ‘New World’ 1-Min Revision Pack (20p)',
@@ -6240,6 +6313,16 @@ export const UNIT_RESOURCES_CATALOG = {
       printSpec: PRINT_SPEC_A3,
       markSchemeHtmlUrl: '/units/british_america/retrieval_answers.html',
       markSchemePdfUrl: '/pdfs/british_america_retrieval_answer_key.pdf',
+    },
+    quickStoryPack: {
+      title: 'British America Guided Quick Story Pack (20p)',
+      label: 'Guided Quick Story Pack',
+      pages: '20 Pages',
+      desc: 'Saddle-stitch Listen & Fill-In revision pack across all 16 lessons (Colonies, Piracy, Slavery, Seven Years’ War & Independence) with clean dual-coding word diagrams, first-letter blanks, Answer Key & 3-Step Checklist.',
+      htmlUrl: '/pdfs/british_america/british_america_Guided_Quick_Story_Pack.pdf',
+      pdfUrl: '/pdfs/british_america/british_america_Guided_Quick_Story_Pack.pdf',
+      downloadName: 'GCSE_British_America_Guided_Quick_Story_Pack.pdf',
+      printSpec: PRINT_SPEC_A3,
     },
     rapidRevisionPack: {
       title: 'British America, 1713–83 1-Min Revision Pack (20p)',
@@ -6445,6 +6528,14 @@ export const UNIT_RESOURCES_CATALOG = {
       printSpec: PRINT_SPEC_A4,
       staffOnly: true,
     },
+    sourceBibliography: {
+      title: 'The American West Archival Source Bibliography & Provenance Register',
+      label: 'Source Bibliography',
+      pages: 'Archive Register',
+      desc: 'Complete provenance, archival attribution, and public-domain / Creative Commons licensing register for all Library of Congress photographs, Indigenous records, trail maps, and frontier plates across Key Topics 1–3.',
+      pdfUrl: '/pdfs/american_west/american_west_source_bibliography.pdf',
+      downloadName: 'GCSE_American_West_Source_Bibliography.pdf',
+    },
   },
 
   gcse_cold_war: {
@@ -6542,6 +6633,14 @@ export const UNIT_RESOURCES_CATALOG = {
       downloadName: 'GCSE_Cold_War_Teacher_Guide_and_SOW.pdf',
       printSpec: PRINT_SPEC_A4,
       staffOnly: true,
+    },
+    sourceBibliography: {
+      title: 'Superpower Relations & the Cold War Archival Source Bibliography',
+      label: 'Source Bibliography',
+      pages: 'Archive Register',
+      desc: 'Complete provenance, archival attribution, and public-domain / Creative Commons licensing register for all archival photographs, reconnaissance imagery, summit records, and maps across Key Topics 1–3.',
+      pdfUrl: '/pdfs/gcse_cold_war/gcse_cold_war_source_bibliography.pdf',
+      downloadName: 'GCSE_Cold_War_Source_Bibliography.pdf',
     },
   },
 
@@ -6649,6 +6748,14 @@ export const UNIT_RESOURCES_CATALOG = {
       downloadName: 'GCSE_Middle_East_Teacher_Guide_and_SOW.pdf',
       printSpec: PRINT_SPEC_A4,
       staffOnly: true,
+    },
+    sourceBibliography: {
+      title: 'Conflict in the Middle East Archival Source Bibliography & Provenance Register',
+      label: 'Source Bibliography',
+      pages: 'Archive Register',
+      desc: 'Complete provenance, archival attribution, and public-domain / Creative Commons licensing register for all archival photographs, diplomatic documents, portraits, and regional maps across Key Topics 1–3.',
+      pdfUrl: '/pdfs/cme_new/cme_new_source_bibliography.pdf',
+      downloadName: 'GCSE_Conflict_in_the_Middle_East_Source_Bibliography.pdf',
     },
   },
 
@@ -7069,6 +7176,14 @@ export const UNIT_RESOURCES_CATALOG = {
         lessonRange: [13, 15],
       },
     ],
+    sourceBibliography: {
+      title: 'Weimar & Nazi Germany Archival Source Bibliography & Provenance Register',
+      label: 'Source Bibliography',
+      pages: 'Archive Register',
+      desc: 'Complete provenance, archival attribution, and public-domain / Creative Commons licensing register for all Bundesarchiv photographs, propaganda posters, archival plates, and Era Atlases across Key Topics 1–4.',
+      pdfUrl: '/pdfs/weimar_nazi_germany/weimar_nazi_germany_source_bibliography.pdf',
+      downloadName: 'GCSE_Weimar_and_Nazi_Germany_Source_Bibliography.pdf',
+    },
   },
 
   usa: {
@@ -7219,6 +7334,14 @@ export const UNIT_RESOURCES_CATALOG = {
         lessonRange: [14, 15],
       },
     ],
+    sourceBibliography: {
+      title: 'The USA, 1954–75 Archival Source Bibliography & Provenance Register',
+      label: 'Source Bibliography',
+      pages: 'Archive Register',
+      desc: 'Complete provenance, archival attribution, and public-domain / Creative Commons licensing register for all Library of Congress, NARA, and Civil Rights / Vietnam photographs, portraits, and Era Atlases across Key Topics 1–4.',
+      pdfUrl: '/pdfs/usa/usa_source_bibliography.pdf',
+      downloadName: 'GCSE_USA_1954_75_Source_Bibliography.pdf',
+    },
   },
 
   // ============================================================================

@@ -5,7 +5,10 @@
   "courseTitle": "The USA, 1954–75: Conflict at Home and Abroad",
   "examDateBoundary": "1954–1975",
   "disclaimer": "Aligned to Pearson Edexcel GCSE (9–1) History (1HI0). Independent educational resource — not endorsed by Pearson.",
-  "nonExaminedContextNote": "Earlier precedents such as Plessy v. Ferguson (1896) and Truman's Executive Order 9981 (1948) explain the position of Black Americans in the early 1950s; examined date boundaries span 1954–1975.",
+  "nonExaminedContextNote": {
+    "badge": "Date Boundary: 1954–1975 (Option 33)",
+    "summary": "Earlier precedents such as Plessy v. Ferguson (1896) and Truman’s Executive Order 9981 (1948) explain the early 1950s context, while Edexcel Option 33 exam questions strictly examine 1954–1975."
+  },
   "rescueTop10": [
     {
       "year": "1954 (May)",

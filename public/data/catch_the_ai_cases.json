@@ -471,11 +471,11 @@
           "isFlawed": true,
           "expectedTag": "too_sweeping",
           "validSourceUids": [
-            "weimar_nazi_germany::7::C",
+            "weimar_nazi_germany::7::B",
             "weimar_nazi_germany::7::D",
             "weimar_nazi_germany::7::E"
           ],
-          "historianNote": "Overstated! Von Papen's boast (Source C), the Punch 'Temporary Triangle' cartoon (Source D), and the 30 January 1933 cabinet photo (Source E) prove Hindenburg and von Papen lifted Hitler into office thinking they could control him.",
+          "historianNote": "Overstated! Von Papen's boast (Source B), the 30 January 1933 cabinet photo (Source D), and the Punch 'Temporary Triangle' cartoon (Source E) prove Hindenburg and von Papen lifted Hitler into office thinking they could control him.",
           "correctedSentence": "Hitler was lifted into the Chancellorship on 30 January 1933 through a backroom deal with Hindenburg and Franz von Papen, who mistakenly believed they could 'box Hitler in'.",
           "acceptedTags": [
             "too_sweeping",
@@ -487,9 +487,9 @@
           "text": "General Kurt von Schleicher's brief chancellorship collapsed in January 1933 after failing to split the Nazi Party.",
           "isFlawed": false,
           "validSourceUids": [
-            "weimar_nazi_germany::7::B"
+            "weimar_nazi_germany::7::C"
           ],
-          "historianNote": "Supported! Source B confirms von Schleicher's 57-day chancellorship collapsed in January 1933 after failing to split the Nazi Party."
+          "historianNote": "Supported! Source C confirms General von Schleicher's brief chancellorship collapsed in January 1933 after failing to split the Nazi Party."
         },
         {
           "id": "s4",
@@ -595,10 +595,10 @@
       "examLink": "Paper 3: Living Standards & Persecution (1933–39)",
       "missingVoicesPrompt": "Nazi employment statistics and Strength Through Joy emblems erase the people who were pushed out of jobs, stripped of union rights, or targeted by racial persecution.",
       "sourceUids": [
+        "weimar_nazi_germany::14::A",
         "weimar_nazi_germany::14::C",
-        "weimar_nazi_germany::14::D",
         "weimar_nazi_germany::14::E",
-        "weimar_nazi_germany::15::B",
+        "weimar_nazi_germany::15::A",
         "weimar_nazi_germany::15::C",
         "weimar_nazi_germany::15::D"
       ],
@@ -619,9 +619,9 @@
           "expectedTag": "fact_slip",
           "validSourceUids": [
             "weimar_nazi_germany::14::C",
-            "weimar_nazi_germany::14::D"
+            "weimar_nazi_germany::14::A"
           ],
-          "historianNote": "Contradicted! Source C reveals 'invisible unemployment' (Jews, married women, and camp prisoners were deleted from the count), and Robert Ley dissolved independent trade unions on 2 May 1933 (Source D).",
+          "historianNote": "Contradicted! Source C reveals 'invisible unemployment' (Jews, married women, and camp prisoners were deleted from the count), and Robert Ley dissolved independent trade unions on 2 May 1933 (Source A).",
           "correctedSentence": "Official figures hid 'invisible unemployment' by excluding Jews and many women, while independent trade unions were abolished on 2 May 1933.",
           "acceptedTags": [
             "fact_slip"
@@ -633,10 +633,10 @@
           "isFlawed": true,
           "expectedTag": "fact_slip",
           "validSourceUids": [
-            "weimar_nazi_germany::15::B",
+            "weimar_nazi_germany::15::A",
             "weimar_nazi_germany::15::C"
           ],
-          "historianNote": "Contradicted! Persecution began immediately in 1933 with the nationwide SA boycott of Jewish shops on 1 April 1933 (Source B) and escalated through the September 1935 Nuremberg Laws stripping Jews of citizenship (Source C).",
+          "historianNote": "Contradicted! Persecution began immediately in 1933 with the nationwide SA boycott of Jewish shops on 1 April 1933 (Source A) and escalated through the September 1935 Nuremberg Laws stripping Jews of citizenship (Source C).",
           "correctedSentence": "State-backed persecution started in April 1933 with the SA shop boycott and stripped Jewish Germans of citizenship under the 1935 Nuremberg Laws, years before Kristallnacht.",
           "acceptedTags": [
             "fact_slip",
@@ -2574,10 +2574,10 @@
       "missingVoicesPrompt": "Notice how state treaties, cipher notes, and admirals' reports focus on monarchs and commanders rather than ordinary seamen and dockworkers.",
       "sourceUids": [
         "eee::4::E",
-        "eee::6::B",
-        "eee::6::D",
+        "eee::6::A",
+        "eee::6::E",
         "eee::7::A",
-        "eee::7::D"
+        "eee::7::B"
       ],
       "sentences": [
         {
@@ -2585,10 +2585,10 @@
           "text": "England committed troops directly to the Dutch Revolt under the August 1585 Treaty of Nonsuch, and in April 1587 Drake's raid on Cadiz disrupted Spanish invasion preparations.",
           "isFlawed": false,
           "validSourceUids": [
-            "eee::6::B",
-            "eee::6::D"
+            "eee::6::A",
+            "eee::6::E"
           ],
-          "historianNote": "Supported! Both the 10 August 1585 Treaty of Nonsuch (Source B, L7) and Drake's 27 April 1587 dispatch from Cadiz (Source D, L7) confirm direct English intervention and pre-emptive disruption."
+          "historianNote": "Supported! Both the 10 August 1585 Treaty of Nonsuch (Source A, L7) and Drake's 27 April 1587 dispatch from Cadiz (Source E, L7) confirm direct English intervention and pre-emptive disruption."
         },
         {
           "id": "s2",
@@ -2607,10 +2607,10 @@
           "isFlawed": true,
           "expectedTag": "too_sweeping",
           "validSourceUids": [
-            "eee::7::D",
+            "eee::7::B",
             "eee::7::A"
           ],
-          "historianNote": "Overstated! While English fireships and gunnery at Gravelines scattered the fleet (Source A, L8), Medina Sidonia's report to Philip II describes spoiled provisions, leaking water casks, and captains forced to cut their cables off Calais (Source D, L8).",
+          "historianNote": "Overstated! While English fireships and gunnery at Gravelines scattered the fleet (Source A, L8), Medina Sidonia's report to Philip II describes spoiled provisions, leaking water casks, and captains forced to cut their cables off Calais (Source B, L8).",
           "correctedSentence": "English fireships and close-range gunnery at Gravelines combined with Spanish spoiled provisions, leaking water casks, and disrupted anchorages to defeat the Armada.",
           "acceptedTags": [
             "too_sweeping",
@@ -2623,11 +2623,11 @@
           "isFlawed": true,
           "expectedTag": "missing_voice",
           "validSourceUids": [
-            "eee::6::D",
-            "eee::7::D",
-            "eee::6::B"
+            "eee::6::E",
+            "eee::7::B",
+            "eee::6::A"
           ],
-          "historianNote": "Beyond the Archive! Treaties (Source B, L7), Drake's dispatch (Source D, L7), and Medina Sidonia's letter (Source D, L8) speak from captains and dukes — ordinary crews on the decks do not write directly here.",
+          "historianNote": "Beyond the Archive! Treaties (Source A, L7), Drake's dispatch (Source E, L7), and Medina Sidonia's letter (Source B, L8) speak from captains and dukes — ordinary crews on the decks do not write directly here.",
           "correctedSentence": "Diplomacy and commanders' dispatches tell the 1588 campaign from above, leaving the firsthand experiences of ordinary sailors largely silent."
         }
       ]
@@ -3007,10 +3007,10 @@
       "missingVoicesPrompt": "Notice how summit ultimatums, U-2 intelligence, and party declarations overlook ordinary families separated in Berlin or occupied in Prague.",
       "sourceUids": [
         "gcse_cold_war::4::A",
-        "gcse_cold_war::5::B",
+        "gcse_cold_war::5::C",
         "gcse_cold_war::5::E",
-        "gcse_cold_war::7::C",
-        "gcse_cold_war::7::E"
+        "gcse_cold_war::7::B",
+        "gcse_cold_war::7::D"
       ],
       "sentences": [
         {
@@ -3019,10 +3019,10 @@
           "isFlawed": false,
           "validSourceUids": [
             "gcse_cold_war::4::A",
-            "gcse_cold_war::5::B",
+            "gcse_cold_war::5::C",
             "gcse_cold_war::5::E"
           ],
-          "historianNote": "Supported! Khrushchev's 27 November 1958 ultimatum (Source A, L5), the 14 October 1962 San Cristóbal U-2 reconnaissance photo (Source B, L6), and the 5 August 1963 Limited Test Ban Treaty (Source E, L6) confirm all three events."
+          "historianNote": "Supported! Khrushchev's 27 November 1958 ultimatum (Source A, L5), the 14 October 1962 San Cristóbal U-2 reconnaissance photo (Source C, L6), and the 5 August 1963 Limited Test Ban Treaty (Source E, L6) confirm all three events."
         },
         {
           "id": "s2",
@@ -3030,9 +3030,9 @@
           "isFlawed": true,
           "expectedTag": "fact_slip",
           "validSourceUids": [
-            "gcse_cold_war::7::C"
+            "gcse_cold_war::7::B"
           ],
-          "historianNote": "Contradicted! In his 12 November 1968 speech (Source C, L8), Brezhnev insisted that turning any socialist state toward capitalism was a threat to all socialist states — justifying military intervention.",
+          "historianNote": "Contradicted! In his 12 November 1968 speech (Source B, L8), Brezhnev insisted that turning any socialist state toward capitalism was a threat to all socialist states — justifying military intervention.",
           "correctedSentence": "The November 1968 Brezhnev Doctrine declared the USSR's right to intervene militarily in any Eastern Bloc state where socialism appeared threatened."
         },
         {
@@ -3041,10 +3041,10 @@
           "isFlawed": true,
           "expectedTag": "too_sweeping",
           "validSourceUids": [
-            "gcse_cold_war::7::E",
-            "gcse_cold_war::7::C"
+            "gcse_cold_war::7::D",
+            "gcse_cold_war::7::B"
           ],
-          "historianNote": "Overstated! On 21 August 1968 both the French and Italian Communist Parties issued public declarations condemning the Soviet-led military intervention in Czechoslovakia (Source E, L8).",
+          "historianNote": "Overstated! On 21 August 1968 both the French and Italian Communist Parties issued public declarations condemning the Soviet-led military intervention in Czechoslovakia (Source D, L8).",
           "correctedSentence": "While Leonid Brezhnev defended intervention in Warsaw, major Western European communist parties such as those in France and Italy publicly condemned the August 1968 invasion."
         },
         {
@@ -3054,10 +3054,10 @@
           "expectedTag": "missing_voice",
           "validSourceUids": [
             "gcse_cold_war::4::A",
-            "gcse_cold_war::7::C",
-            "gcse_cold_war::5::B"
+            "gcse_cold_war::7::B",
+            "gcse_cold_war::5::C"
           ],
-          "historianNote": "Beyond the Archive! Khrushchev's note (Source A, L5), Brezhnev's doctrine (Source C, L8), and US military aerial intelligence (Source B, L6) represent state leaders and intelligence agencies — ordinary residents' voices are absent.",
+          "historianNote": "Beyond the Archive! Khrushchev's note (Source A, L5), Brezhnev's doctrine (Source B, L8), and US military aerial intelligence (Source C, L6) represent state leaders and intelligence agencies — ordinary residents' voices are absent.",
           "correctedSentence": "Official ultimatums, Kremlin doctrines, and aerial reconnaissance document crisis decisions rather than the lived feelings of ordinary families in Berlin and Prague."
         }
       ]
@@ -3362,11 +3362,11 @@
       "examLink": "Paper 1 (Option 10): Medieval & Early Modern Law & Witchcraft",
       "missingVoicesPrompt": "Notice how royal law codes, Hopkins's pamphlet, and clergymen's tracts leave accused elderly village women unheard in their own words.",
       "sourceUids": [
-        "crime_punishment::1::B",
-        "crime_punishment::3::B",
+        "crime_punishment::1::D",
+        "crime_punishment::3::E",
         "crime_punishment::7::A",
-        "crime_punishment::7::B",
-        "crime_punishment::7::C"
+        "crime_punishment::7::C",
+        "crime_punishment::7::E"
       ],
       "sentences": [
         {
@@ -3374,10 +3374,10 @@
           "text": "William the Conqueror introduced harsh Forest Laws punishing deer-poachers with blinding, and in November 1215 Canon 18 of the Fourth Lateran Council banned clergy from participating in trial by ordeal.",
           "isFlawed": false,
           "validSourceUids": [
-            "crime_punishment::1::B",
-            "crime_punishment::3::B"
+            "crime_punishment::1::D",
+            "crime_punishment::3::E"
           ],
-          "historianNote": "Supported! Both the Peterborough Chronicle on William I's Forest Laws (Source B, L2) and Canon 18 of the 1215 Fourth Lateran Council (Source B, L4) verify these developments."
+          "historianNote": "Supported! Both the Peterborough Chronicle on William I's Forest Laws (Source D, L2) and Canon 18 of the 1215 Fourth Lateran Council (Source E, L4) verify these developments."
         },
         {
           "id": "s2",
@@ -3385,9 +3385,9 @@
           "isFlawed": true,
           "expectedTag": "fact_slip",
           "validSourceUids": [
-            "crime_punishment::3::B"
+            "crime_punishment::3::E"
           ],
-          "historianNote": "Contradicted! Trial by ordeal by boiling or cold water or glowing hot iron continued until Canon 18 of the Fourth Lateran Council barred clergy from blessing it in November 1215 (Source B, L4).",
+          "historianNote": "Contradicted! Trial by ordeal by boiling or cold water or glowing hot iron continued until Canon 18 of the Fourth Lateran Council barred clergy from blessing it in November 1215 (Source E, L4).",
           "correctedSentence": "Trial by ordeal remained in use through the Norman period until Canon 18 of the Fourth Lateran Council ended clerical participation in 1215."
         },
         {
@@ -3396,10 +3396,10 @@
           "isFlawed": true,
           "expectedTag": "too_sweeping",
           "validSourceUids": [
-            "crime_punishment::7::C",
-            "crime_punishment::7::B"
+            "crime_punishment::7::E",
+            "crime_punishment::7::C"
           ],
-          "historianNote": "Overstated! Even in 1646 Puritan vicar John Gaule openly condemned Hopkins's witchfinders for suspecting any poor, elderly woman with a wrinkled face or scolding tongue (Source C, L8).",
+          "historianNote": "Overstated! Even in 1646 Puritan vicar John Gaule openly condemned Hopkins's witchfinders for suspecting any poor, elderly woman with a wrinkled face or scolding tongue (Source E, L8).",
           "correctedSentence": "Although witchfinders like Matthew Hopkins won temporary backing in 1645–47, critics such as Vicar John Gaule denounced their abuses."
         },
         {
@@ -3409,10 +3409,10 @@
           "expectedTag": "missing_voice",
           "validSourceUids": [
             "crime_punishment::7::A",
-            "crime_punishment::7::B",
-            "crime_punishment::7::C"
+            "crime_punishment::7::C",
+            "crime_punishment::7::E"
           ],
-          "historianNote": "Beyond the Archive! Daemonologie (Source A, L8), Hopkins's Discovery of Witches (Source B, L8), and John Gaule's treatise (Source C, L8) were all written by kings, witchfinders, or clergy — accused village women do not tell their own stories directly.",
+          "historianNote": "Beyond the Archive! Daemonologie (Source A, L8), Hopkins's Discovery of Witches (Source C, L8), and John Gaule's treatise (Source E, L8) were all written by kings, witchfinders, or clergy — accused village women do not tell their own stories directly.",
           "correctedSentence": "Witchcraft pamphlets and treatises were authored by monarchs, witchfinders, and clergy, leaving accused women's own direct words largely absent."
         }
       ]
@@ -3581,10 +3581,10 @@
       "examLink": "Paper 1 (Option 13): Medieval & Early Modern Migration",
       "missingVoicesPrompt": "Notice how pairing royal writs of expulsion with letters from Jan Govertsen and Jacques Fontaine balances state decrees with migrants' lived experiences.",
       "sourceUids": [
-        "migrants_britain::2::E",
+        "migrants_britain::2::A",
         "migrants_britain::4::A",
-        "migrants_britain::4::E",
-        "migrants_britain::6::D",
+        "migrants_britain::4::D",
+        "migrants_britain::6::B",
         "migrants_britain::7::C"
       ],
       "sentences": [
@@ -3594,10 +3594,10 @@
           "isFlawed": false,
           "validSourceUids": [
             "migrants_britain::4::A",
-            "migrants_britain::6::D",
+            "migrants_britain::6::B",
             "migrants_britain::7::C"
           ],
-          "historianNote": "Supported! The 1511 Westminster Tournament Roll (Source A, L5), Jan Govertsen's 1567 Sandwich letter (Source D, L7), and Jacques Fontaine's 1685 Barnstaple memoir (Source C, L8) confirm all three experiences."
+          "historianNote": "Supported! The 1511 Westminster Tournament Roll (Source A, L5), Jan Govertsen's 1567 Sandwich letter (Source B, L7), and Jacques Fontaine's 1685 Barnstaple memoir (Source C, L8) confirm all three experiences."
         },
         {
           "id": "s2",
@@ -3605,10 +3605,10 @@
           "isFlawed": true,
           "expectedTag": "too_sweeping",
           "validSourceUids": [
-            "migrants_britain::2::E",
-            "migrants_britain::4::E"
+            "migrants_britain::2::A",
+            "migrants_britain::4::D"
           ],
-          "historianNote": "Overstated! King Edward I issued the July 1290 writ expelling all Jews from England (Source E, L3), and Henry VIII's 1530 Egyptians Act outlawed Romani travellers ('calling themselves Egyptians') (Source E, L5).",
+          "historianNote": "Overstated! King Edward I issued the July 1290 writ expelling all Jews from England (Source A, L3), and Henry VIII's 1530 Egyptians Act outlawed Romani travellers ('calling themselves Egyptians') (Source D, L5).",
           "correctedSentence": "While skilled weavers and Protestant refugees were often welcomed, groups such as England's Jews in 1290 and Romani travellers in 1530 faced royal expulsion laws."
         },
         {
@@ -3628,12 +3628,12 @@
           "isFlawed": true,
           "expectedTag": "too_sweeping",
           "validSourceUids": [
-            "migrants_britain::6::D",
+            "migrants_britain::6::B",
             "migrants_britain::7::C",
-            "migrants_britain::2::E",
-            "migrants_britain::4::E"
+            "migrants_britain::2::A",
+            "migrants_britain::4::D"
           ],
-          "historianNote": "Overstated! Crown writs (Source E, L3) and parliamentary statutes (Source E, L5) show state hostility from above — personal letters like Jan Govertsen's (Source D, L7) and Jacques Fontaine's memoir (Source C, L8) reveal refugees' own hopes and relief.",
+          "historianNote": "Overstated! Crown writs (Source A, L3) and parliamentary statutes (Source D, L5) show state hostility from above — personal letters like Jan Govertsen's (Source B, L7) and Jacques Fontaine's memoir (Source C, L8) reveal refugees' own hopes and relief.",
           "correctedSentence": "Royal edicts and statutes explain official policy rather than newcomers' feelings, making refugee letters and memoirs vital evidence.",
           "acceptedTags": [
             "too_sweeping",
@@ -3727,11 +3727,11 @@
       "examLink": "Paper 1 (Option 13): Notting Hill Historic Environment (c1948–c1970)",
       "missingVoicesPrompt": "Notice how placing the 1959 police statement beside Caribbean tenants, 'pardner' savers, Claudia Jones, and Black Panther leaflets reveals community resilience.",
       "sourceUids": [
-        "migrants_britain::16::D",
+        "migrants_britain::16::C",
         "migrants_britain::17::A",
-        "migrants_britain::18::C",
-        "migrants_britain::19::B",
-        "migrants_britain::19::C"
+        "migrants_britain::18::A",
+        "migrants_britain::19::A",
+        "migrants_britain::19::B"
       ],
       "sentences": [
         {
@@ -3739,12 +3739,12 @@
           "text": "Facing 'No Coloureds' housing discrimination and bank refusals, Caribbean residents in Notting Hill relied on mutual 'pardner' savings schemes and launched community activism such as Claudia Jones's 1959 Caribbean Carnival and the 1971 Mangrove Nine defence.",
           "isFlawed": false,
           "validSourceUids": [
-            "migrants_britain::16::D",
+            "migrants_britain::16::C",
             "migrants_britain::17::A",
-            "migrants_britain::19::C",
-            "migrants_britain::19::B"
+            "migrants_britain::19::B",
+            "migrants_britain::19::A"
           ],
-          "historianNote": "Supported! All four sources (Source D L17, Source A L18, Sources B & C L20) document housing barriers, mutual 'pardner' saving, Claudia Jones's 1959 Carnival, and Black Panther support for the Mangrove Nine."
+          "historianNote": "Supported! All four sources (Source C L17, Source A L18, Sources A & B L20) document housing barriers, mutual 'pardner' saving, Claudia Jones's 1959 Carnival, and Black Panther support for the Mangrove Nine."
         },
         {
           "id": "s2",
@@ -3752,9 +3752,9 @@
           "isFlawed": true,
           "expectedTag": "fact_slip",
           "validSourceUids": [
-            "migrants_britain::18::C"
+            "migrants_britain::18::A"
           ],
-          "historianNote": "Contradicted! The internal 18 May 1959 police statement claimed Kelso Cochrane's killing was simply 'an attempt at robbery by a group of youths and had nothing whatever to do with racial animosity' — directly clashing with the West Indian Gazette (Source C, L19).",
+          "historianNote": "Contradicted! The internal 18 May 1959 police statement claimed Kelso Cochrane's killing was simply 'an attempt at robbery by a group of youths and had nothing whatever to do with racial animosity' — directly clashing with the West Indian Gazette (Source A, L19).",
           "correctedSentence": "After Kelso Cochrane's murder in May 1959, the police publicly denied racial motives, provoking outrage from the West Indian Gazette and local campaigners."
         },
         {
@@ -3764,10 +3764,10 @@
           "expectedTag": "too_sweeping",
           "validSourceUids": [
             "migrants_britain::17::A",
-            "migrants_britain::19::B",
-            "migrants_britain::19::C"
+            "migrants_britain::19::A",
+            "migrants_britain::19::B"
           ],
-          "historianNote": "Overstated! Residents organised mutual 'pardner' banking clubs (Source A, L18), Claudia Jones launched the 1959 Caribbean Carnival (Source C, L20), and activists mobilised behind the Mangrove Nine in 1971 (Source B, L20).",
+          "historianNote": "Overstated! Residents organised mutual 'pardner' banking clubs (Source A, L18), Claudia Jones launched the 1959 Caribbean Carnival (Source B, L20), and activists mobilised behind the Mangrove Nine in 1971 (Source A, L20).",
           "correctedSentence": "Alongside battling slum exploitation and racism, Notting Hill's Caribbean residents created mutual 'pardner' savings schemes, Carnival culture, and organised resistance.",
           "acceptedTags": [
             "too_sweeping",
@@ -3780,11 +3780,11 @@
           "isFlawed": true,
           "expectedTag": "too_sweeping",
           "validSourceUids": [
-            "migrants_britain::16::D",
-            "migrants_britain::18::C",
-            "migrants_britain::19::B"
+            "migrants_britain::16::C",
+            "migrants_britain::18::A",
+            "migrants_britain::19::A"
           ],
-          "historianNote": "Overstated! Relying solely on the May 1959 police statement (Source C, L19) hides experiences captured by Trinidadian tenants' housing memories (Source D, L17), the West Indian Gazette (Source C, L19), and the Autumn 1971 Black Panther leaflet outside the Old Bailey (Source B, L20).",
+          "historianNote": "Overstated! Relying solely on the May 1959 police statement (Source A, L19) hides experiences captured by Trinidadian tenants' housing memories (Source C, L17), the West Indian Gazette (Source A, L19), and the December 1971 Black Panther leaflet outside the Old Bailey (Source A, L20).",
           "correctedSentence": "Official police assessments must be checked against tenants' testimonies, community newspapers, and Black Panther leaflets from residents on the ground.",
           "acceptedTags": [
             "too_sweeping",
@@ -3880,10 +3880,10 @@
       "examLink": "Paper 2 (P3): Plains Wars, Little Bighorn & Wounded Knee (1864–90)",
       "missingVoicesPrompt": "Notice how placing Captain Soule, Red Cloud, Moving Robe Woman, and Chief American Horse together exposes military violence against unarmed families.",
       "sourceUids": [
+        "american_west::7::B",
         "american_west::7::C",
-        "american_west::7::D",
-        "american_west::10::B",
-        "american_west::10::C",
+        "american_west::10::A",
+        "american_west::10::D",
         "american_west::10::E"
       ],
       "sentences": [
@@ -3892,10 +3892,10 @@
           "text": "Captain Silas Soule condemned the late 1864 Sand Creek killings of women and children in a December 1864 letter, and Chief Red Cloud travelled to New York in July 1870 to challenge US treaty terms publicly.",
           "isFlawed": false,
           "validSourceUids": [
-            "american_west::7::C",
-            "american_west::7::D"
+            "american_west::7::B",
+            "american_west::7::C"
           ],
-          "historianNote": "Supported! Soule's 14 December 1864 letter refusing to fire on women and children (Source C, L8) and Red Cloud's 16 July 1870 Cooper Union speech (Source D, L8) confirm both records."
+          "historianNote": "Supported! Soule's 14 December 1864 letter refusing to fire on women and children (Source B, L8) and Red Cloud's 16 July 1870 Cooper Union speech (Source C, L8) confirm both records."
         },
         {
           "id": "s2",
@@ -3903,9 +3903,9 @@
           "isFlawed": true,
           "expectedTag": "fact_slip",
           "validSourceUids": [
-            "american_west::10::C"
+            "american_west::10::D"
           ],
-          "historianNote": "Contradicted! Wovoka's 1890 Messiah Letter explicitly taught peace, urging followers: 'you must not hurt anybody', 'You must not fight', and 'Do right always' (Source C, L11).",
+          "historianNote": "Contradicted! Wovoka's 1890 Messiah Letter explicitly taught peace, urging followers: 'you must not hurt anybody', 'You must not fight', and 'Do right always' (Source D, L11).",
           "correctedSentence": "Wovoka's 1890 Ghost Dance message was a peaceful spiritual teaching telling followers not to fight or harm anyone."
         },
         {
@@ -3914,10 +3914,10 @@
           "isFlawed": true,
           "expectedTag": "too_sweeping",
           "validSourceUids": [
-            "american_west::7::C",
+            "american_west::7::B",
             "american_west::10::E"
           ],
-          "historianNote": "Overstated! Captain Soule recorded hundreds of women and children begging for mercy at Sand Creek in 1864 (Source C, L8), and Chief American Horse testified on 11 February 1891 that women, mothers, and infants were shot down near the flag of truce at Wounded Knee (Source E, L11).",
+          "historianNote": "Overstated! Captain Soule recorded hundreds of women and children begging for mercy at Sand Creek in 1864 (Source B, L8), and Chief American Horse testified on 11 February 1891 that women, mothers, and infants were shot down near the flag of truce at Wounded Knee (Source E, L11).",
           "correctedSentence": "Both Sand Creek (1864) and Wounded Knee (recorded in 1891 testimony) involved US soldiers slaughtering large numbers of unarmed Indigenous women and children."
         },
         {
@@ -3926,10 +3926,10 @@
           "isFlawed": true,
           "expectedTag": "too_sweeping",
           "validSourceUids": [
-            "american_west::10::B",
+            "american_west::10::A",
             "american_west::10::E"
           ],
-          "historianNote": "Overstated! Moving Robe Woman (Tashenamani) describing women chopping wild turnips when soldiers fired into tipis at Greasy Grass (Source B, L11) and Chief American Horse testifying after Wounded Knee (Source E, L11) preserve vital Lakota eyewitness truth.",
+          "historianNote": "Overstated! Moving Robe Woman (Tashenamani) describing women chopping wild turnips when soldiers fired into tipis at Greasy Grass (Source A, L11) and Chief American Horse testifying after Wounded Knee (Source E, L11) preserve vital Lakota eyewitness truth.",
           "correctedSentence": "Military dispatches leave out Indigenous experiences of defence and survival, making testimonies by Moving Robe Woman and Chief American Horse essential.",
           "acceptedTags": [
             "too_sweeping",
@@ -3951,7 +3951,7 @@
       "examLink": "Paper 2 (P3): Destruction of Plains Culture, Boarding Schools & Dawes Act",
       "missingVoicesPrompt": "Notice how pairing the 1887 Dawes Act and Carlisle's staged propaganda portraits with Zitkála-Šá's childhood testimony exposes forced cultural erasure.",
       "sourceUids": [
-        "american_west::8::B",
+        "american_west::8::C",
         "american_west::11::A",
         "american_west::11::C",
         "american_west::11::D",
@@ -3985,11 +3985,11 @@
           "isFlawed": true,
           "expectedTag": "too_sweeping",
           "validSourceUids": [
-            "american_west::11::C",
-            "american_west::8::B",
-            "american_west::11::D"
+            "american_west::11::D",
+            "american_west::8::C",
+            "american_west::11::C"
           ],
-          "historianNote": "Overstated! Yankton Dakota writer Zitkála-Šá remembered crying aloud as cold scissors cut off her braids at boarding school (Source C, L12), and Pap Singleton testified in 1880 that Black Exodusters fled the South seeking land and safety from white violence (Source B, L9).",
+          "historianNote": "Overstated! Yankton Dakota writer Zitkála-Šá remembered crying aloud as cold scissors cut off her braids at boarding school (Source D, L12), and Pap Singleton testified in 1880 that Black Exodusters fled the South seeking land and safety from white violence (Source C, L9).",
           "correctedSentence": "Many Indigenous children suffered trauma and forced assimilation in boarding schools, while Black Exodusters migrated to Kansas seeking land ownership and escape from racial terror."
         },
         {
@@ -3998,11 +3998,11 @@
           "isFlawed": true,
           "expectedTag": "too_sweeping",
           "validSourceUids": [
-            "american_west::11::C",
             "american_west::11::D",
+            "american_west::11::C",
             "american_west::11::E"
           ],
-          "historianNote": "Overstated! Carlisle's staged photographs of Tom Torlino (Source D, L12) and the 1887 Dawes Act (Source E, L12) reflect government assimilation propaganda — Zitkála-Šá's memoir (Source C, L12) exposes the emotional trauma inflicted on Indigenous children.",
+          "historianNote": "Overstated! Carlisle's staged photographs of Tom Torlino (Source C, L12) and the 1887 Dawes Act (Source E, L12) reflect government assimilation propaganda — Zitkála-Šá's memoir (Source D, L12) exposes the emotional trauma inflicted on Indigenous children.",
           "correctedSentence": "Government laws and staged school propaganda conceal the emotional trauma recorded firsthand by Indigenous survivors such as Zitkála-Šá.",
           "acceptedTags": [
             "too_sweeping",
@@ -4168,10 +4168,10 @@
       "missingVoicesPrompt": "Notice how royal writs, church ordinances, and Domesday figures reflect William's barons and sheriffs while Cambridgeshire sokemen remain silent.",
       "sourceUids": [
         "anglo_saxon_norman::8::A",
-        "anglo_saxon_norman::8::E",
+        "anglo_saxon_norman::8::B",
         "anglo_saxon_norman::9::C",
-        "anglo_saxon_norman::9::E",
-        "anglo_saxon_norman::10::B"
+        "anglo_saxon_norman::9::D",
+        "anglo_saxon_norman::10::C"
       ],
       "sentences": [
         {
@@ -4180,10 +4180,10 @@
           "isFlawed": false,
           "validSourceUids": [
             "anglo_saxon_norman::8::A",
-            "anglo_saxon_norman::9::C",
-            "anglo_saxon_norman::10::B"
+            "anglo_saxon_norman::9::D",
+            "anglo_saxon_norman::10::C"
           ],
-          "historianNote": "Supported! All three sources (Source A L9, Source C L10, Source B L11) confirm knight service writs, separate Church courts, and the 1085 Gloucester decision for Domesday."
+          "historianNote": "Supported! All three sources (Source A L9, Source D L10, Source C L11) confirm knight service writs, separate Church courts, and the 1085 Gloucester decision for Domesday."
         },
         {
           "id": "s2",
@@ -4191,9 +4191,9 @@
           "isFlawed": true,
           "expectedTag": "fact_slip",
           "validSourceUids": [
-            "anglo_saxon_norman::9::E"
+            "anglo_saxon_norman::9::C"
           ],
-          "historianNote": "Contradicted! In his 1080 letter to Pope Gregory VII (Source E, L10), King William firmly refused fealty ('I refused to do fealty, nor will I do it'), agreeing only to the money his predecessors traditionally sent to Rome.",
+          "historianNote": "Contradicted! In his 1080 letter to Pope Gregory VII (Source C, L10), King William firmly refused fealty ('I refused to do fealty, nor will I do it'), agreeing only to the money his predecessors traditionally sent to Rome.",
           "correctedSentence": "In 1080 William I politely but firmly refused Pope Gregory VII's demand to swear fealty, defending his independent royal authority."
         },
         {
@@ -4202,9 +4202,9 @@
           "isFlawed": true,
           "expectedTag": "too_sweeping",
           "validSourceUids": [
-            "anglo_saxon_norman::8::E"
+            "anglo_saxon_norman::8::B"
           ],
-          "historianNote": "Overstated! Domesday comparisons for Cambridgeshire (Source E, L9) show free sokemen plunging dramatically between 1066 and 1086 as many peasants fell into unfree villeinage.",
+          "historianNote": "Overstated! Domesday comparisons for Cambridgeshire (Source B, L9) show free sokemen plunging dramatically between 1066 and 1086 as many peasants fell into unfree villeinage.",
           "correctedSentence": "Domesday evidence shows that large numbers of once-free English sokemen and ceorls lost their legal freedom under Norman lordship by 1086."
         },
         {
@@ -4214,11 +4214,11 @@
           "expectedTag": "missing_voice",
           "validSourceUids": [
             "anglo_saxon_norman::8::A",
+            "anglo_saxon_norman::9::D",
             "anglo_saxon_norman::9::C",
-            "anglo_saxon_norman::9::E",
-            "anglo_saxon_norman::8::E"
+            "anglo_saxon_norman::8::B"
           ],
-          "historianNote": "Beyond the Archive! Crown writs (Source A, L9), Church laws (Source C, L10), and William's papal letter (Source E, L10) reflect the king and clergy — even Domesday statistics (Source E, L9) only count sokemen without recording their own words.",
+          "historianNote": "Beyond the Archive! Crown writs (Source A, L9), Church laws (Source D, L10), and William's papal letter (Source C, L10) reflect the king and clergy — even Domesday statistics (Source B, L9) only count sokemen without recording their own words.",
           "correctedSentence": "Crown writs and statistical surveys track peasant status from above without preserving the firsthand voices of English sokemen."
         }
       ]
@@ -4236,9 +4236,9 @@
       "missingVoicesPrompt": "Notice how placing ambassadorial dispatches beside Lavenham clothworkers, widow Joan Warde, and London women supporting Catherine changes our picture of Tudor politics.",
       "sourceUids": [
         "henry_viii_ministers::1::C",
-        "henry_viii_ministers::1::D",
-        "henry_viii_ministers::2::C",
-        "henry_viii_ministers::3::A",
+        "henry_viii_ministers::1::E",
+        "henry_viii_ministers::2::B",
+        "henry_viii_ministers::3::B",
         "henry_viii_ministers::3::C"
       ],
       "sentences": [
@@ -4247,10 +4247,10 @@
           "text": "Venetian ambassador Sebastian Giustinian credited Wolsey with orchestrating the 1518 Treaty of London, while widow Joan Warde petitioned Star Chamber against illegal gentry enclosures.",
           "isFlawed": false,
           "validSourceUids": [
-            "henry_viii_ministers::2::C",
-            "henry_viii_ministers::1::D"
+            "henry_viii_ministers::2::B",
+            "henry_viii_ministers::1::C"
           ],
-          "historianNote": "Supported! Both Giustinian's October 1518 dispatch (Source C, L3) and Joan Warde's Star Chamber petition (Source D, L2) confirm Wolsey's European diplomacy and use of royal courts by ordinary petitioners."
+          "historianNote": "Supported! Both Giustinian's October 1518 dispatch (Source B, L3) and the village widow's Star Chamber petition (Source C, L2) confirm Wolsey's European diplomacy and use of royal courts by ordinary petitioners."
         },
         {
           "id": "s2",
@@ -4258,10 +4258,10 @@
           "isFlawed": true,
           "expectedTag": "too_sweeping",
           "validSourceUids": [
-            "henry_viii_ministers::1::C",
-            "henry_viii_ministers::3::C"
+            "henry_viii_ministers::1::E",
+            "henry_viii_ministers::3::B"
           ],
-          "historianNote": "Overstated! Four thousand poor clothworkers confronted the Duke of Norfolk at Lavenham in May 1525 declaring Poverty and Necessity brought them to protest (Source C, L2), while ordinary London women cheered Catherine of Aragon and jeered Anne Boleyn in 1529–30 (Source C, L4).",
+          "historianNote": "Overstated! Four thousand poor clothworkers confronted the Duke of Norfolk at Lavenham in May 1525 declaring Poverty and Necessity brought them to protest (Source E, L2), while ordinary London women cheered Catherine of Aragon and jeered Anne Boleyn in 1529–30 (Source B, L4).",
           "correctedSentence": "Both 1525 popular unrest and Henry VIII's annulment met open anger, from Suffolk clothworkers protesting at Lavenham to London women rallying behind Catherine of Aragon."
         },
         {
@@ -4270,9 +4270,9 @@
           "isFlawed": true,
           "expectedTag": "fact_slip",
           "validSourceUids": [
-            "henry_viii_ministers::3::A"
+            "henry_viii_ministers::3::C"
           ],
-          "historianNote": "Contradicted! On 21 June 1529 at Blackfriars, Queen Catherine knelt publicly before Henry VIII and delivered a powerful speech demanding justice and testifying to her twenty years as his true wife (Source A, L4).",
+          "historianNote": "Contradicted! On 21 June 1529 at Blackfriars, Queen Catherine knelt publicly before Henry VIII and delivered a powerful speech demanding justice and testifying to her twenty years as his true wife (Source C, L4).",
           "correctedSentence": "At Blackfriars in June 1529 Catherine of Aragon dramatically knelt and appealed publicly to Henry VIII for justice rather than consenting."
         },
         {
@@ -4281,12 +4281,12 @@
           "isFlawed": true,
           "expectedTag": "too_sweeping",
           "validSourceUids": [
+            "henry_viii_ministers::1::E",
             "henry_viii_ministers::1::C",
-            "henry_viii_ministers::1::D",
-            "henry_viii_ministers::3::C",
-            "henry_viii_ministers::2::C"
+            "henry_viii_ministers::3::B",
+            "henry_viii_ministers::2::B"
           ],
-          "historianNote": "Overstated! Ambassadors like Giustinian (Source C, L3) observed royal court pageantry — testimonies of Lavenham clothworkers (Source C, L2), Joan Warde (Source D, L2), and London's streets (Source C, L4) reveal how working men and women shaped political outcomes.",
+          "historianNote": "Overstated! Ambassadors like Giustinian (Source B, L3) observed royal court pageantry — testimonies of Lavenham clothworkers (Source E, L2), Star Chamber petitioners (Source C, L2), and London's streets (Source B, L4) reveal how working men and women shaped political outcomes.",
           "correctedSentence": "Foreign ambassadors focused on court diplomacy, making petitioners' pleas and popular street voices essential to see how ordinary subjects shaped Tudor politics.",
           "acceptedTags": [
             "too_sweeping",
@@ -4374,9 +4374,9 @@
       "examLink": "Paper 2 (B3): English Reformation, Dissolution & Pilgrimage of Grace",
       "missingVoicesPrompt": "Notice how pairing Crown Supremacy and Treason statutes with Lacock gentry pleas, London's hospital petition, and the Pontefract Articles exposes mixed motives and social loss.",
       "sourceUids": [
-        "henry_viii_ministers::8::B",
+        "henry_viii_ministers::8::C",
         "henry_viii_ministers::8::D",
-        "henry_viii_ministers::10::B",
+        "henry_viii_ministers::10::C",
         "henry_viii_ministers::10::E",
         "henry_viii_ministers::11::C"
       ],
@@ -4386,10 +4386,10 @@
           "text": "In November 1534 Parliament passed both the Act of Supremacy naming Henry Supreme Head of the Church of England and Cromwell's Treason Act making even spoken words against the King's title treason.",
           "isFlawed": false,
           "validSourceUids": [
-            "henry_viii_ministers::8::B",
+            "henry_viii_ministers::8::C",
             "henry_viii_ministers::8::D"
           ],
-          "historianNote": "Supported! Verbatim clauses from the November 1534 Act of Supremacy (Source B, L9) and Treason Act (Source D, L9) confirm both royal supremacy and criminalising treasonable words."
+          "historianNote": "Supported! Verbatim clauses from the November 1534 Act of Supremacy (Source C, L9) and Treason Act (Source D, L9) confirm both royal supremacy and criminalising treasonable words."
         },
         {
           "id": "s2",
@@ -4397,10 +4397,10 @@
           "isFlawed": true,
           "expectedTag": "too_sweeping",
           "validSourceUids": [
-            "henry_viii_ministers::10::B",
+            "henry_viii_ministers::10::C",
             "henry_viii_ministers::10::E"
           ],
-          "historianNote": "Overstated! County gentry commissioners in 1536 found 'no manner of slander or evil fame' at Lacock nunnery (Source B, L11), and in 1538 London's Mayor and citizens petitioned Henry VIII warning that poor, sick people were left lying in the streets after monastic hospitals closed (Source E, L11).",
+          "historianNote": "Overstated! County gentry commissioners in 1536 found 'no manner of slander or evil fame' at Lacock nunnery (Source C, L11), and in 1538 London's Mayor and citizens petitioned Henry VIII warning that poor, sick people were left lying in the streets after monastic hospitals closed (Source E, L11).",
           "correctedSentence": "While visitors hunted scandals in some abbeys, local commissioners praised well-run houses like Lacock and Londoners petitioned Henry VIII over lost monastic hospital care.",
           "acceptedTags": [
             "too_sweeping",
@@ -4428,13 +4428,13 @@
           "isFlawed": true,
           "expectedTag": "too_sweeping",
           "validSourceUids": [
-            "henry_viii_ministers::10::B",
+            "henry_viii_ministers::10::C",
             "henry_viii_ministers::10::E",
             "henry_viii_ministers::11::C",
-            "henry_viii_ministers::8::B",
+            "henry_viii_ministers::8::C",
             "henry_viii_ministers::8::D"
           ],
-          "historianNote": "Overstated! Crown laws (Sources B & D, L9) reflect Westminster authority — Lacock's local defence (Source B, L11), London's 1538 hospital petition (Source E, L11), and the 1536 Pontefract Articles (Source C, L12) show communities defending faith, charity, and northern grievances.",
+          "historianNote": "Overstated! Crown laws (Sources C & D, L9) reflect Westminster authority — Lacock's local defence (Source C, L11), London's 1538 hospital petition (Source E, L11), and the 1536 Pontefract Articles (Source C, L12) show communities defending faith, charity, and northern grievances.",
           "correctedSentence": "Tudor statutes explain royal power from above, so petitions from London citizens, gentry reports, and the rebels' Pontefract Articles are vital to understand popular reactions.",
           "acceptedTags": [
             "too_sweeping",
@@ -5553,9 +5553,9 @@
           "text": "State prosecutor Andrei Vyshinsky publicly denounced Kamenev, Zinoviev, and fourteen co-defendants at the August 1936 Moscow Show Trial as traitors deserving execution.",
           "isFlawed": false,
           "validSourceUids": [
-            "russia_soviet_union::9::D"
+            "russia_soviet_union::9::B"
           ],
-          "historianNote": "Supported! Vyshinsky’s 1936 courtroom speech (Source D) aggressively demanded death sentences against defendants accused of treason and wrecking."
+          "historianNote": "Supported! Vyshinsky’s 1936 courtroom speech (Source B) aggressively demanded death sentences against defendants accused of treason and wrecking."
         },
         {
           "id": "s2",
@@ -5563,11 +5563,11 @@
           "isFlawed": true,
           "expectedTag": "too_sweeping",
           "validSourceUids": [
-            "russia_soviet_union::9::B",
             "russia_soviet_union::9::C",
-            "russia_soviet_union::9::E"
+            "russia_soviet_union::9::A",
+            "russia_soviet_union::9::D"
           ],
-          "historianNote": "Overstated! Secret NKVD troika death warrants (Source B), queues of mothers and wives outside Leningrad prisons recalled by Anna Akhmatova (Source C), and millions sent to Arctic camps (Source E) prove mass society was engulfed.",
+          "historianNote": "Overstated! Secret NKVD troika death warrants (Source C), queues of mothers and wives outside Leningrad prisons recalled by Anna Akhmatova (Source A), and Kolyma camp testimony (Source D) prove mass society was engulfed.",
           "correctedSentence": "Alongside the high-profile Moscow Show Trials, secret NKVD troikas executed hundreds of thousands and sent millions of ordinary citizens to the Gulag."
         },
         {
@@ -5576,9 +5576,9 @@
           "isFlawed": true,
           "expectedTag": "fact_slip",
           "validSourceUids": [
-            "russia_soviet_union::9::E"
+            "russia_soviet_union::9::D"
           ],
-          "historianNote": "Contradicted! Survivor Varlam Shalamov (Source E) testifies that freezing Arctic conditions and bread penalties for missed mining norms turned healthy zeks into shadows within weeks.",
+          "historianNote": "Contradicted! Survivor Varlam Shalamov (Source D) testifies that freezing Arctic conditions and bread penalties for missed mining norms turned healthy zeks into shadows within weeks.",
           "correctedSentence": "Kolyma and other Gulag camps inflicted extreme cold, punishing work quotas, and starvation ration cuts on forced labourers."
         },
         {
@@ -5587,12 +5587,12 @@
           "isFlawed": true,
           "expectedTag": "too_sweeping",
           "validSourceUids": [
-            "russia_soviet_union::9::A",
-            "russia_soviet_union::9::C",
             "russia_soviet_union::9::E",
-            "russia_soviet_union::9::D"
+            "russia_soviet_union::9::A",
+            "russia_soviet_union::9::D",
+            "russia_soviet_union::9::B"
           ],
-          "historianNote": "Overstated! Official prosecution rhetoric (Source D) and stage-managed publicity photos later doctored when Yezhov fell (Source A) erase waiting families (Source C) and camp prisoners (Source E).",
+          "historianNote": "Overstated! Official prosecution rhetoric (Source B) and stage-managed publicity photos later doctored when Yezhov fell (Source E) erase waiting families (Source A) and camp prisoners (Source D).",
           "correctedSentence": "State propaganda photos and courtroom speeches reveal official narratives, while eyewitness poetry and camp testimonies expose quiet daily terror.",
           "acceptedTags": [
             "too_sweeping",
@@ -7861,11 +7861,11 @@
       "examLink": "Edexcel Paper 2B: King Richard I and King John, 1189–1216",
       "missingVoicesPrompt": "Royal tax ordinances and clerks’ chronicles record how much silver, wool, and knightly dues the Crown demanded, leaving ordinary English parishioners and sheep-tenders absent from official records.",
       "sourceUids": [
-        "richard_and_john::4::D",
+        "richard_and_john::4::C",
         "richard_and_john::5::C",
-        "richard_and_john::5::E",
-        "richard_and_john::6::C",
-        "richard_and_john::7::C"
+        "richard_and_john::5::D",
+        "richard_and_john::6::D",
+        "richard_and_john::7::B"
       ],
       "sentences": [
         {
@@ -7878,9 +7878,9 @@
             "fact_slip"
           ],
           "validSourceUids": [
-            "richard_and_john::7::C"
+            "richard_and_john::7::B"
           ],
-          "historianNote": "Overstated! While the Canterbury chronicle (Lesson 8 · Source C) accuses John of lingering and feasting at Rouen in 1203, surviving Pipe Rolls show he did try assembling funds and relief boats before mistrusting Norman barons.",
+          "historianNote": "Overstated! While the Canterbury chronicle (Lesson 8 · Source B) accuses John of lingering and feasting at Rouen in 1203, surviving Pipe Rolls show he did try assembling funds and relief boats before mistrusting Norman barons.",
           "correctedSentence": "Although Canterbury chroniclers accused John of idling at Rouen in 1203, Pipe Rolls show he did try assembling funds and relief boats, though he mistrusted too many Norman barons to risk battle."
         },
         {
@@ -7892,10 +7892,10 @@
             "missing_voice"
           ],
           "validSourceUids": [
-            "richard_and_john::4::D",
-            "richard_and_john::6::C"
+            "richard_and_john::4::C",
+            "richard_and_john::6::D"
           ],
-          "historianNote": "Beyond the Archive! The 1188 Saladin Tithe ordinance (Lesson 5 · Source D) and former royal clerk Roger of Howden’s c1194–1201 account of the 1193 ransom (Lesson 7 · Source C) record Crown taxes from above—leaving ordinary parishioners’ own reactions unrecorded.",
+          "historianNote": "Beyond the Archive! The 1188 Saladin Tithe ordinance (Lesson 5 · Source C) and former royal clerk Roger of Howden’s c1194–1201 account of the 1193 ransom (Lesson 7 · Source D) record Crown taxes from above—leaving ordinary parishioners’ own reactions unrecorded.",
           "correctedSentence": "Royal ordinances from 1188 and clerkly chronicles covering the 1193 ransom detail what the Crown demanded, while ordinary taxpayers’ and villagers’ firsthand voices are absent from those records."
         },
         {
@@ -7916,9 +7916,9 @@
             "fact_slip"
           ],
           "validSourceUids": [
-            "richard_and_john::5::E"
+            "richard_and_john::5::D"
           ],
-          "historianNote": "Contradicted! Ambroise’s account of the 1192 Beit Nuba council (Lesson 6 · Source E) shows Templars, Hospitallers, and local barons warning Richard against summer drought, five-mile water hauls, and guarding the city after pilgrims sailed home.",
+          "historianNote": "Contradicted! Ambroise’s account of the 1192 Beit Nuba council (Lesson 6 · Source D) shows Templars, Hospitallers, and local barons warning Richard against summer drought, five-mile water hauls, and guarding the city after pilgrims sailed home.",
           "correctedSentence": "At the 1192 Beit Nuba council, Templars, Hospitallers, and local barons advised Richard against besieging Jerusalem because of summer drought, five-mile water hauls, and a lack of defenders once pilgrims sailed home."
         }
       ]
@@ -8012,8 +8012,8 @@
       "sourceUids": [
         "warfare_british_society::0::B",
         "warfare_british_society::1::B",
-        "warfare_british_society::4::B",
-        "warfare_british_society::4::E",
+        "warfare_british_society::4::A",
+        "warfare_british_society::4::C",
         "warfare_british_society::6::C"
       ],
       "sentences": [
@@ -8035,9 +8035,9 @@
             "fact_slip"
           ],
           "validSourceUids": [
-            "warfare_british_society::4::B"
+            "warfare_british_society::4::A"
           ],
-          "historianNote": "Contradicted! In 1594, Captain Humfrey Barwick (Lesson 5 · Source B) argued the reverse: a novice could learn to shoot a musket straight in twenty days, whereas weak, hungry, or cold archers could not draw their bows.",
+          "historianNote": "Contradicted! In 1594, Captain Humfrey Barwick (Lesson 5 · Source A) argued the reverse: a novice could learn to shoot a musket straight in twenty days, whereas weak, hungry, or cold archers could not draw their bows.",
           "correctedSentence": "In 1594, Captain Humfrey Barwick argued that an untrained soldier could shoot a musket straight after twenty days’ practice, whereas weak, hungry, or cold archers struggled to draw a longbow."
         },
         {
@@ -8065,9 +8065,9 @@
           ],
           "validSourceUids": [
             "warfare_british_society::1::B",
-            "warfare_british_society::4::E"
+            "warfare_british_society::4::C"
           ],
-          "historianNote": "Beyond the Archive! Edward III’s 1363 proclamation (Lesson 2 · Source B) and War Office regulations from 1699 (Lesson 5 · Source E) issue orders from above, omitting the firsthand voices of ordinary village archers and common foot soldiers.",
+          "historianNote": "Beyond the Archive! Edward III’s 1363 proclamation (Lesson 2 · Source B) and War Office regulations from 1699 (Lesson 5 · Source C) issue orders from above, omitting the firsthand voices of ordinary village archers and common foot soldiers.",
           "correctedSentence": "Royal proclamations from 1363 and War Office regulations from 1699 record state demands from above while leaving ordinary villagers’ and common foot soldiers’ own voices unrecorded."
         }
       ]
@@ -8161,10 +8161,10 @@
       "isSolemn": true,
       "missingVoicesPrompt": "Local council shelter minutes and London County Council bomb-damage statistics quantify physical wreckage and flooding while omitting the personal grief and daily endurance of ordinary Londoners.",
       "sourceUids": [
-        "warfare_british_society::16::C",
-        "warfare_british_society::17::C",
-        "warfare_british_society::17::E",
-        "warfare_british_society::19::C",
+        "warfare_british_society::16::B",
+        "warfare_british_society::17::B",
+        "warfare_british_society::17::D",
+        "warfare_british_society::19::E",
         "warfare_british_society::21::C"
       ],
       "sentences": [
@@ -8178,10 +8178,10 @@
             "fact_slip"
           ],
           "validSourceUids": [
-            "warfare_british_society::19::C",
-            "warfare_british_society::16::C"
+            "warfare_british_society::19::E",
+            "warfare_british_society::16::B"
           ],
-          "historianNote": "Overstated! While Home Intelligence (Lesson 20 · Source C) noted stoic morale in Stepney and Poplar, it also reported sharp resentment over uneven West End hotel shelters and looting, and Poplar Council (Lesson 17 · Source C) logged 300 flooded Anderson shelters in August 1940.",
+          "historianNote": "Overstated! While Home Intelligence (Lesson 20 · Source E) noted stoic morale in Stepney and Poplar, it also reported sharp resentment over uneven West End hotel shelters and looting, and Poplar Council (Lesson 17 · Source B) logged 300 flooded Anderson shelters in August 1940.",
           "correctedSentence": "Although Home Intelligence noted stoic morale in Stepney and Poplar, officials also recorded resentment over West End hotel shelters and looting, while Poplar Council reported 300 flooded Anderson shelters and crumbling surface shelters in August 1940."
         },
         {
@@ -8193,10 +8193,10 @@
             "missing_voice"
           ],
           "validSourceUids": [
-            "warfare_british_society::16::C",
-            "warfare_british_society::17::E"
+            "warfare_british_society::16::B",
+            "warfare_british_society::17::B"
           ],
-          "historianNote": "Beyond the Archive! Poplar Council’s August 1940 minutes (Lesson 17 · Source C) and the 1945 LCC bomb-damage statistics (Lesson 18 · Source E) quantify flooded shelters and demolished houses without capturing ordinary families’ personal voices.",
+          "historianNote": "Beyond the Archive! Poplar Council’s August 1940 minutes (Lesson 17 · Source B) and the 1945 LCC bomb-damage statistics (Lesson 18 · Source B) quantify flooded shelters and demolished houses without capturing ordinary families’ personal voices.",
           "correctedSentence": "Council shelter minutes from 1940 and 1945 bomb-damage statistics record physical destruction and shelter defects, leaving ordinary Londoners’ personal fears and grief unrecorded."
         },
         {
@@ -8218,9 +8218,9 @@
           "text": "On 25 November 1944, a V2 rocket struck Deptford without any siren warning, reducing Woolworths walls to rubble and killing 168 people in the war’s deadliest single V2 incident.",
           "isFlawed": false,
           "validSourceUids": [
-            "warfare_british_society::17::C"
+            "warfare_british_society::17::D"
           ],
-          "historianNote": "Supported! Thirteen-year-old resident June Gaida (Lesson 18 · Source C) recalls no siren sounding before the awful crack near Woolworths on 25 November 1944, where 168 died in the deadliest single V2 incident."
+          "historianNote": "Supported! Thirteen-year-old resident June Gaida (Lesson 18 · Source D) recalls no siren sounding before the awful crack near Woolworths on 25 November 1944, where 168 died in the deadliest single V2 incident."
         }
       ]
     },

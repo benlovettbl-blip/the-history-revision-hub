@@ -1,6 +1,6 @@
 {
   "unitId": "russia_soviet_union",
-  "schemaVersion": 2,
+  "schemaVersion": "v1-curated-living-timeline",
   "courseTitle": "Russia and the Soviet Union, 1917–41",
   "eyebrow": "Edexcel GCSE Paper 3 Option 30 • Living Chronology (1917–41)",
   "beatLabels": {
@@ -63,7 +63,7 @@
       "era": "kt1",
       "date": "1914–FEBRUARY 1917",
       "shortDate": "1914",
-      "shortTitle": "Growth of Opposition to the Tsar in Early 1917",
+      "shortTitle": "Opposition to the Tsar (1914–17)",
       "title": "Growth of Opposition to the Tsar in Early 1917",
       "specTag": "KT 1.1 • 1.1 Opposition to Tsarism",
       "enquiryQuestion": "Why was Tsarist Russia close to collapse by February 1917?",
@@ -82,10 +82,22 @@
         "Town Workers in Petrograd & Moscow"
       ],
       "keyTerms": [
-        "Autocracy",
-        "Commander-in-Chief",
-        "State Duma",
-        "Inflation"
+        {
+          "term": "Autocracy",
+          "definition": "A system of government in which one absolute monarch (the Tsar) holds unlimited personal power without legal limits."
+        },
+        {
+          "term": "Commander-in-Chief",
+          "definition": "Supreme military leader of all armed forces; Tsar Nicholas II assumed this title at Mogilev in August 1915."
+        },
+        {
+          "term": "State Duma",
+          "definition": "The elected national Russian parliament created after the 1905 Revolution, whose powers the Tsar heavily restricted."
+        },
+        {
+          "term": "Inflation",
+          "definition": "A rapid rise in food and fuel prices that slashed the real value of printed paper roubles by 1917."
+        }
       ]
     },
     {
@@ -94,7 +106,7 @@
       "era": "kt1",
       "date": "23 FEB–3 MAR 1917",
       "shortDate": "23 FEB",
-      "shortTitle": "The February Revolution, 1917",
+      "shortTitle": "The February Revolution (1917)",
       "title": "The February Revolution, 1917",
       "specTag": "KT 1.2 • 1.2 February Revolution",
       "enquiryQuestion": "How did eight days of street protests topple three centuries of Romanov rule?",
@@ -113,10 +125,22 @@
         "Pavlovsky & Volynsky Regiments of the Petrograd Garrison"
       ],
       "keyTerms": [
-        "International Women’s Day",
-        "Putilov",
-        "Petrograd Garrison",
-        "Mutiny"
+        {
+          "term": "International Women’s Day",
+          "definition": "Annual socialist women’s demonstration held on 23 February (8 March), which triggered mass strikes in Petrograd in 1917."
+        },
+        {
+          "term": "Putilov",
+          "definition": "Petrograd’s largest steel and armaments factory, whose 30,000 locked-out workers joined February 1917 street protests."
+        },
+        {
+          "term": "Petrograd Garrison",
+          "definition": "Roughly 170,000 soldiers stationed in Petrograd barracks, mostly peasant recruits reluctant to fire on civilians."
+        },
+        {
+          "term": "Mutiny",
+          "definition": "Open rebellion by soldiers or sailors refusing officers’ orders, decisively carried out by the Volynsky Regiment on 27 February 1917."
+        }
       ]
     },
     {
@@ -125,7 +149,7 @@
       "era": "kt1",
       "date": "MAR–SEP 1917",
       "shortDate": "MAR",
-      "shortTitle": "The Provisional Government, Dual Control & Kornilov",
+      "shortTitle": "Provisional Govt & Kornilov",
       "title": "The Provisional Government, Dual Control & Kornilov",
       "specTag": "KT 1.3 • 1.3 Provisional Govt & Kornilov",
       "enquiryQuestion": "Why did the Provisional Government fail to keep control between March and September 1917?",
@@ -144,10 +168,22 @@
         "Provisional Government Ministers & Rural Peasants"
       ],
       "keyTerms": [
-        "Provisional Government",
-        "Dual Control",
-        "Soviet Order Number 1",
-        "Alexander Kerensky"
+        {
+          "term": "Provisional Government",
+          "definition": "Temporary government set up by twelve former Duma deputies after Nicholas II abdicated in March 1917."
+        },
+        {
+          "term": "Dual Control",
+          "definition": "The awkward power-sharing system from March to October 1917 between the Provisional Government and the Petrograd Soviet."
+        },
+        {
+          "term": "Soviet Order Number 1",
+          "definition": "The 1 March 1917 decree ordering soldiers to obey Provisional Government commands only when approved by the Petrograd Soviet."
+        },
+        {
+          "term": "Alexander Kerensky",
+          "definition": "Moderate socialist lawyer who served as Justice Minister, War Minister, and Prime Minister (July–October 1917)."
+        }
       ]
     },
     {
@@ -156,7 +192,7 @@
       "era": "kt1",
       "date": "APR–OCT 1917",
       "shortDate": "APR",
-      "shortTitle": "Lenin’s Return & the Bolshevik Seizure of Power",
+      "shortTitle": "Lenin & October Seizure (1917)",
       "title": "Lenin’s Return & the Bolshevik Seizure of Power",
       "specTag": "KT 1.4 • 1.4 October Bolshevik Revolution",
       "enquiryQuestion": "How did the Bolsheviks seize power so swiftly in October 1917?",
@@ -175,10 +211,22 @@
         "Vladimir Lenin & Leon Trotsky"
       ],
       "keyTerms": [
-        "April Theses",
-        "July Days",
-        "Leon Trotsky",
-        "Military Revolutionary Committee"
+        {
+          "term": "April Theses",
+          "definition": "Lenin’s radical April 1917 programme ending cooperation with the Provisional Government and demanding “Peace, Bread and Land”."
+        },
+        {
+          "term": "July Days",
+          "definition": "Chaotic armed protests in Petrograd (3–6 July 1917) crushed by loyal troops, briefly driving Lenin into hiding in Finland."
+        },
+        {
+          "term": "Leon Trotsky",
+          "definition": "Brilliant orator who joined the Bolsheviks in 1917, chaired the Petrograd Soviet, and led the Military Revolutionary Committee in October."
+        },
+        {
+          "term": "Military Revolutionary Committee",
+          "definition": "The armed coordinating body (MRC) created by the Petrograd Soviet on 9 October 1917 under Trotsky to organise the seizure of power."
+        }
       ]
     },
     {
@@ -187,7 +235,7 @@
       "era": "kt2",
       "date": "Oct 1917 – Mar 1918",
       "shortDate": "Oct 1917",
-      "shortTitle": "Early Bolshevik Rule & Brest-Litovsk",
+      "shortTitle": "Early Rule & Brest-Litovsk",
       "title": "Early Bolshevik Rule & Brest-Litovsk",
       "specTag": "KT 2.1 • Early Decrees, Assembly & Brest-Litovsk",
       "enquiryQuestion": "How did Lenin secure Bolshevik power and end Russia’s First World War?",
@@ -206,10 +254,22 @@
         "Red Guards & Lenin"
       ],
       "keyTerms": [
-        "Sovnarkom",
-        "decrees",
-        "Constituent Assembly",
-        "Cheka"
+        {
+          "term": "Sovnarkom",
+          "definition": "The Council of People’s Commissars—the new Bolshevik government cabinet headed by Vladimir Lenin from October 1917."
+        },
+        {
+          "term": "decrees",
+          "definition": "Immediate executive laws issued by Sovnarkom without waiting for parliamentary debate, such as on peace and land."
+        },
+        {
+          "term": "Constituent Assembly",
+          "definition": "Russia’s democratically elected parliament of November 1917, shut down by Lenin after sitting for just one day."
+        },
+        {
+          "term": "Cheka",
+          "definition": "The Bolshevik secret political police created in December 1917 under Felix Dzerzhinsky to crush counter-revolution."
+        }
       ]
     },
     {
@@ -218,7 +278,7 @@
       "era": "kt2",
       "date": "1918 – 1921",
       "shortDate": "1918",
-      "shortTitle": "The Civil War & Bolshevik Victory",
+      "shortTitle": "Civil War & Red Victory",
       "title": "The Civil War & Bolshevik Victory",
       "specTag": "KT 2.2 • Civil War, Trotsky & Foreign Intervention",
       "enquiryQuestion": "Why did the Reds win the Russian Civil War against the Whites and foreign powers?",
@@ -237,10 +297,22 @@
         "Leon Trotsky"
       ],
       "keyTerms": [
-        "Civil War",
-        "Whites",
-        "foreign intervention",
-        "Red Army"
+        {
+          "term": "Civil War",
+          "definition": "The bloody 1918–21 conflict between Lenin’s Reds and their divided White, Green and national rivals."
+        },
+        {
+          "term": "Whites",
+          "definition": "A loose anti-Bolshevik coalition including monarchists, former tsarist generals, liberals and moderate socialists."
+        },
+        {
+          "term": "foreign intervention",
+          "definition": "Troops, weapons and funds sent by Britain, France, Japan and the USA to aid White forces in 1918–20."
+        },
+        {
+          "term": "Red Army",
+          "definition": "The five-million-strong revolutionary military force created and disciplined by Leon Trotsky."
+        }
       ]
     },
     {
@@ -249,7 +321,7 @@
       "era": "kt2",
       "date": "1918 – 1922",
       "shortDate": "1918",
-      "shortTitle": "Red Terror, War Communism & Kronstadt",
+      "shortTitle": "Red Terror & Kronstadt (1921)",
       "title": "Red Terror, War Communism & Kronstadt",
       "specTag": "KT 2.3 • Red Terror, USSR Centralisation & War Communism",
       "enquiryQuestion": "How did terror, War Communism and the Kronstadt Mutiny transform Soviet government by 1921?",
@@ -268,10 +340,22 @@
         "Peasants & Urban Workers"
       ],
       "keyTerms": [
-        "Red Terror",
-        "War Communism",
-        "unpopularity",
-        "Kronstadt Mutiny"
+        {
+          "term": "Red Terror",
+          "definition": "Mass arrests, hostage-taking and summary executions carried out by the Cheka from 1918 to crush opposition."
+        },
+        {
+          "term": "War Communism",
+          "definition": "Lenin’s 1918–21 economic policy featuring state nationalisation, trade bans and armed peasant grain requisitioning."
+        },
+        {
+          "term": "unpopularity",
+          "definition": "Deep hostility among peasants and workers toward grain seizures, rationing and banned strikes."
+        },
+        {
+          "term": "Kronstadt Mutiny",
+          "definition": "The March 1921 revolt of loyal Baltic sailors demanding free Soviets and an end to grain seizures."
+        }
       ]
     },
     {
@@ -280,7 +364,7 @@
       "era": "kt2",
       "date": "1921 – 1924",
       "shortDate": "1921",
-      "shortTitle": "The NEP & Bolshevik Social Change",
+      "shortTitle": "NEP & Bolshevik Social Change",
       "title": "The NEP & Bolshevik Social Change",
       "specTag": "KT 2.4 • NEP & Women, Education and Culture",
       "enquiryQuestion": "Did Lenin’s New Economic Policy and social reforms transform or betray the revolution?",
@@ -299,10 +383,22 @@
         "Aleksandra Kollontai & Zhenotdel"
       ],
       "keyTerms": [
-        "New Economic Policy",
-        "Nepmen",
-        "Scissors Crisis",
-        "social changes"
+        {
+          "term": "New Economic Policy",
+          "definition": "Lenin’s March 1921 economic retreat replacing grain seizures with a fixed tax and permitting small private trade."
+        },
+        {
+          "term": "Nepmen",
+          "definition": "Private traders, shopkeepers and middlemen who profited rapidly from legal retail trade under the NEP."
+        },
+        {
+          "term": "Scissors Crisis",
+          "definition": "The 1923 economic imbalance when high industrial prices and falling farm prices threatened peasant grain sales."
+        },
+        {
+          "term": "social changes",
+          "definition": "Transformations in Soviet marriage, women’s rights, literacy, youth clubs and everyday culture after 1917."
+        }
       ]
     },
     {
@@ -311,7 +407,7 @@
       "era": "kt3",
       "date": "1924 – 1929",
       "shortDate": "1924",
-      "shortTitle": "The Struggle for Power & Stalin’s Rise",
+      "shortTitle": "Power Struggle & Stalin’s Rise",
       "title": "The Struggle for Power & Stalin’s Rise",
       "specTag": "KT 3.1 • Lenin’s Death, Rivals & Stalin’s Rise",
       "enquiryQuestion": "Why did Joseph Stalin outmanoeuvre all his rivals to win power by 1929?",
@@ -330,10 +426,22 @@
         "Stalin, Zinoviev & Kamenev"
       ],
       "keyTerms": [
-        "struggle for power",
-        "General Secretary",
-        "Lenin’s Testament",
-        "Socialism in One Country"
+        {
+          "term": "struggle for power",
+          "definition": "The fierce 1924–29 Politburo contest to replace Vladimir Lenin between Stalin, Trotsky, Zinoviev, Kamenev and Bukharin."
+        },
+        {
+          "term": "General Secretary",
+          "definition": "Stalin’s powerful administrative post controlling Party promotions, regional bosses and Congress delegate lists."
+        },
+        {
+          "term": "Lenin’s Testament",
+          "definition": "Lenin’s secret 1922–23 letter warning comrades to remove rude Stalin and questioning Trotsky’s arrogance."
+        },
+        {
+          "term": "Socialism in One Country",
+          "definition": "Stalin’s popular 1924 slogan arguing the USSR could build socialism alone without waiting for world revolution."
+        }
       ]
     },
     {
@@ -342,7 +450,7 @@
       "era": "kt3",
       "date": "1934 – 1939",
       "shortDate": "1934",
-      "shortTitle": "Purges, Show Trials & the NKVD Police State",
+      "shortTitle": "Purges, Show Trials & NKVD",
       "title": "Purges, Show Trials & the NKVD Police State",
       "specTag": "KT 3.2 • Purges, NKVD, Gulag & Show Trials",
       "enquiryQuestion": "Why did Stalin unleash the Great Terror, and how did the NKVD enforce a police state?",
@@ -361,10 +469,22 @@
         "Nikolai Yezhov & NKVD"
       ],
       "keyTerms": [
-        "purges",
-        "NKVD",
-        "police state",
-        "show trials"
+        {
+          "term": "purges",
+          "definition": "Waves of arrests, expulsions and executions launched by Stalin in 1934–39 to wipe out real or imagined opposition."
+        },
+        {
+          "term": "NKVD",
+          "definition": "The expanded Soviet secret political police directing arrests, torture, executions and Gulag camps in the 1930s."
+        },
+        {
+          "term": "police state",
+          "definition": "A system where citizens lived under constant NKVD surveillance, fear of midnight arrest and neighborly denunciation."
+        },
+        {
+          "term": "show trials",
+          "definition": "Three staged Moscow courtroom trials (1936–38) where Kamenev, Zinoviev and Bukharin gave coerced confessions."
+        }
       ]
     },
     {
@@ -373,7 +493,7 @@
       "era": "kt3",
       "date": "1929 – 1941",
       "shortDate": "1929",
-      "shortTitle": "Propaganda, Official Culture & the 1936 Constitution",
+      "shortTitle": "Propaganda & 1936 Constitution",
       "title": "Propaganda, Official Culture & the 1936 Constitution",
       "specTag": "KT 3.3 • Propaganda, Censorship, Culture & 1936 Constitution",
       "enquiryQuestion": "How did Stalin use propaganda, socialist realism, anti-religious persecution and the 1936 Constitution to control hearts and minds?",
@@ -392,10 +512,22 @@
         "League of the Militant Godless"
       ],
       "keyTerms": [
-        "propaganda",
-        "censorship",
-        "official culture",
-        "socialist realism"
+        {
+          "term": "propaganda",
+          "definition": "One-sided state posters, radio, films and press rallies designed to rally obedience and celebrate Stalinism."
+        },
+        {
+          "term": "censorship",
+          "definition": "Strict state vetting by Glavlit suppressing unhappy news, foreign media and critical manuscripts."
+        },
+        {
+          "term": "official culture",
+          "definition": "State-approved music, literature, architecture and art permitted only through official Communist creative unions."
+        },
+        {
+          "term": "socialist realism",
+          "definition": "The compulsory 1930s Soviet artistic style demanding heroic, optimistic portrayals of workers and Party triumph."
+        }
       ]
     },
     {
@@ -404,7 +536,7 @@
       "era": "kt3",
       "date": "1931 – 1941",
       "shortDate": "1931",
-      "shortTitle": "Education, Youth & Rewriting the Past",
+      "shortTitle": "Education, Youth & Rewriting",
       "title": "Education, Youth & Rewriting the Past",
       "specTag": "KT 3.4 • Youth Control, Censorship & Consolidating Dictatorship",
       "enquiryQuestion": "How did Stalin’s dictatorship reshape schools, youth movements and Soviet history itself by 1941?",
@@ -423,10 +555,22 @@
         "Stalin & State Historians"
       ],
       "keyTerms": [
-        "Young Pioneers",
-        "Komsomol",
-        "Pavlik Morozov",
-        "Short Course"
+        {
+          "term": "Young Pioneers",
+          "definition": "Mass Soviet youth organisation for ages 10–15 wearing red neckerchiefs to blend camping with socialist loyalty."
+        },
+        {
+          "term": "Komsomol",
+          "definition": "The Communist Youth League (ages 14–28), training ideological activists and shock workers for future Party roles."
+        },
+        {
+          "term": "Pavlik Morozov",
+          "definition": "A peasant boy glorified by Stalin’s press as a hero for allegedly denouncing his father to the secret police."
+        },
+        {
+          "term": "Short Course",
+          "definition": "The compulsory 1938 Party history textbook edited by Stalin that deleted purged rivals and elevated Stalin beside Lenin."
+        }
       ]
     },
     {
@@ -435,7 +579,7 @@
       "era": "kt4",
       "date": "1928 – 1934",
       "shortDate": "1928",
-      "shortTitle": "Collectivisation, Kulaks & the Famine in Ukraine",
+      "shortTitle": "Collectivisation & Famine",
       "title": "Collectivisation, Kulaks & the Famine in Ukraine",
       "specTag": "KT 4.1 • Collectivisation, Mechanisation & Ukrainian Famine",
       "enquiryQuestion": "Why did Stalin destroy private peasant farming, and at what human cost?",
@@ -454,10 +598,22 @@
         "OGPU Police & Rural Activists"
       ],
       "keyTerms": [
-        "NEP",
-        "collectivisation",
-        "mechanisation",
-        "kulaks"
+        {
+          "term": "NEP",
+          "definition": "Lenin’s mixed New Economic Policy ended abruptly by Stalin in 1928–29 in favour of state planning."
+        },
+        {
+          "term": "collectivisation",
+          "definition": "Stalin’s 1929–37 policy forcing private peasant plots, livestock and tools into giant state-controlled kolkhoz farms."
+        },
+        {
+          "term": "mechanisation",
+          "definition": "Introducing shared tractors and combine harvesters via state Machine Tractor Stations to modernise collective farming."
+        },
+        {
+          "term": "kulaks",
+          "definition": "Allegedly wealthy peasants targeted for \"liquidation as a class\", stripped of land and deported to Siberia or camps."
+        }
       ]
     },
     {
@@ -466,7 +622,7 @@
       "era": "kt4",
       "date": "1928 – 1941",
       "shortDate": "1928",
-      "shortTitle": "Industrialisation, Five-Year Plans & Stakhanovites",
+      "shortTitle": "Five-Year Plans & Stakhanovites",
       "title": "Industrialisation, Five-Year Plans & Stakhanovites",
       "specTag": "KT 4.2 • Gosplan, Five-Year Plans & Stakhanovites",
       "enquiryQuestion": "How far did Stalin’s Five-Year Plans transform the USSR into an industrial superpower by 1941?",
@@ -485,10 +641,22 @@
         "Shock Workers & Engineers"
       ],
       "keyTerms": [
-        "industrialisation",
-        "Gosplan",
-        "Five-Year Plans",
-        "successes and failures"
+        {
+          "term": "industrialisation",
+          "definition": "Stalin’s massive 1928–41 state drive to convert the USSR rapidly from a peasant economy into an industrial giant."
+        },
+        {
+          "term": "Gosplan",
+          "definition": "The State Planning Commission setting compulsory production quotas, prices and supplies for all Soviet industry."
+        },
+        {
+          "term": "Five-Year Plans",
+          "definition": "Three sequential central economic blueprints (1928–32, 1933–37, 1938–41) targeting steel, power and arms."
+        },
+        {
+          "term": "successes and failures",
+          "definition": "Quadrupled steel/coal and new Ural cities contrasted with shoddy consumer goods, lies and Gulag casualties."
+        }
       ]
     },
     {
@@ -497,7 +665,7 @@
       "era": "kt4",
       "date": "1928 – 1941",
       "shortDate": "1928",
-      "shortTitle": "Living & Working Conditions: Towns vs Countryside",
+      "shortTitle": "Town vs Countryside Conditions",
       "title": "Living & Working Conditions: Towns vs Countryside",
       "specTag": "KT 4.3 • Living & Working Conditions in Towns & Countryside",
       "enquiryQuestion": "Did living and working conditions improve or worsen for different social groups between 1928 and 1941?",
@@ -516,10 +684,22 @@
         "Kolkhoz Villagers"
       ],
       "keyTerms": [
-        "living",
-        "working conditions",
-        "towns",
-        "countryside"
+        {
+          "term": "living",
+          "definition": "Everyday housing, food queues, public healthcare and leisure standards experienced across Soviet towns and villages."
+        },
+        {
+          "term": "working conditions",
+          "definition": "Factory shifts, strict piecework quotas, safety hazards and tough 1938–40 penalties for lateness or job-changing."
+        },
+        {
+          "term": "towns",
+          "definition": "Overcrowded urban centres whose populations doubled during 1926–39, breeding shared kommunalka rooms alongside metro palaces."
+        },
+        {
+          "term": "countryside",
+          "definition": "Collectivised rural areas deprived of internal passports, regular cash wages, tarmac roads and electricity."
+        }
       ]
     },
     {
@@ -528,7 +708,7 @@
       "era": "kt4",
       "date": "1928 – 1941",
       "shortDate": "1928",
-      "shortTitle": "Women, Family Life & Ethnic Persecution",
+      "shortTitle": "Women, Family & Minorities",
       "title": "Women, Family Life & Ethnic Persecution",
       "specTag": "KT 4.4 • Family Life, Women & Ethnic Minorities",
       "enquiryQuestion": "Why did Stalin retreat to traditional family life while expanding women’s work and persecuting ethnic minorities by 1941?",
@@ -547,10 +727,22 @@
         "Women Delegates & Politburo"
       ],
       "keyTerms": [
-        "family life",
-        "employment",
-        "political position of women",
-        "persecution of ethnic minorities"
+        {
+          "term": "family life",
+          "definition": "Soviet marriage and child-rearing policies, shifting sharply from easy 1920s divorce to Stalin’s 1936 conservative Family Code."
+        },
+        {
+          "term": "employment",
+          "definition": "Rapid entry of over 13 million women into Soviet factories, tractor teams and medicine by 1940 alongside double housework."
+        },
+        {
+          "term": "political position of women",
+          "definition": "Women’s uneven civic role—19% in ceremonial Soviets, ~14% in Party ranks, yet zero women in Stalin’s Politburo."
+        },
+        {
+          "term": "persecution of ethnic minorities",
+          "definition": "Cultural purges, 1938 forced Russian schooling, NKVD national shootings and mass borderland deportations (1932–41)."
+        }
       ]
     }
   ]

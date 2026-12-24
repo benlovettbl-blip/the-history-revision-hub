@@ -83,10 +83,20 @@
       "turningPoint": "Twelve colonies grew into thirteen when Georgia was founded in 1733, splitting into shipbuilding New England, grain-exporting Middle Colonies, and plantation Southern Colonies.",
       "impact": "Distinct regional economies tied every port to Britain and the West Indies while elected colonial assemblies built strong habits of local self-rule.",
       "bridgeToNext": "Cheap land on the coast soon vanished, driving tens of thousands of migrants inland...",
-      "keyAgents": ["King George I", "Board of Trade", "Colonial assemblies"],
+      "keyAgents": [
+        "King George I",
+        "Board of Trade",
+        "Colonial assemblies"
+      ],
       "keyTerms": [
-        { "term": "Thirteen Colonies", "definition": "The twelve British colonies along the Atlantic coast in 1713, joined by Georgia in 1733." },
-        { "term": "Colonial assembly", "definition": "An elected local legislature controlled by white male property owners that voted taxes and governors’ salaries." }
+        {
+          "term": "Thirteen Colonies",
+          "definition": "The twelve British colonies along the Atlantic coast in 1713, joined by Georgia in 1733."
+        },
+        {
+          "term": "Colonial assembly",
+          "definition": "An elected local legislature controlled by white male property owners that voted taxes and governors’ salaries."
+        }
       ]
     },
     {
@@ -109,10 +119,20 @@
       "turningPoint": "Ulster Scots-Irish and Rhineland German families landed in Philadelphia and moved down the Great Wagon Road to clear rocky plots beside the Appalachian Mountains.",
       "impact": "Frontier settlers clashed with Cherokee and Haudenosaunee nations while resenting eastern Quaker and planter assemblies that taxed them without building forts or roads.",
       "bridgeToNext": "While settlers pressed inland, booming Atlantic trade lanes drew a very different threat at sea...",
-      "keyAgents": ["Scots-Irish settlers", "German migrants", "Quaker leaders"],
+      "keyAgents": [
+        "Scots-Irish settlers",
+        "German migrants",
+        "Quaker leaders"
+      ],
       "keyTerms": [
-        { "term": "Backcountry", "definition": "The rugged western frontier beside the Appalachian Mountains settled by newcomers seeking affordable land." },
-        { "term": "Scots-Irish", "definition": "Presbyterian migrants from Ulster who fled high rents and religious restrictions for colonial frontiers." }
+        {
+          "term": "Backcountry",
+          "definition": "The rugged western frontier beside the Appalachian Mountains settled by newcomers seeking affordable land."
+        },
+        {
+          "term": "Scots-Irish",
+          "definition": "Presbyterian migrants from Ulster who fled high rents and religious restrictions for colonial frontiers."
+        }
       ]
     },
     {
@@ -135,10 +155,19 @@
       "turningPoint": "‘Black Sam’ Bellamy seized over fifty ships including the Whydah before wrecking off Cape Cod in April 1717, while Blackbeard blockaded Charleston harbour in May 1718.",
       "impact": "Spiking insurance rates, stolen cargoes, and delayed tobacco and West Indies trade forced colonial merchants to beg London for swift military protection.",
       "bridgeToNext": "Britain answered the pirate crisis with both a royal pardon and tougher naval courts...",
-      "keyAgents": ["‘Black Sam’ Bellamy", "Edward Teach (‘Blackbeard’)"],
+      "keyAgents": [
+        "‘Black Sam’ Bellamy",
+        "Edward Teach (‘Blackbeard’)"
+      ],
       "keyTerms": [
-        { "term": "Privateer", "definition": "A licensed private sailor authorised by the Crown to attack enemy shipping in wartime." },
-        { "term": "Nassau", "definition": "The Bahamian harbour serving as the main base for Atlantic pirates until royal governors returned." }
+        {
+          "term": "Privateer",
+          "definition": "A licensed private sailor authorised by the Crown to attack enemy shipping in wartime."
+        },
+        {
+          "term": "Nassau",
+          "definition": "The Bahamian harbour serving as the main base for Atlantic pirates until royal governors returned."
+        }
       ]
     },
     {
@@ -161,10 +190,20 @@
       "turningPoint": "King George I’s 1717 Proclamation offered pardons alongside non-jury vice-admiralty courts under the Piracy Act; in November 1718, Governor Spotswood sent Lieutenant Maynard to kill Blackbeard at Ocracoke Inlet.",
       "impact": "Public hangings and Royal Navy patrols cleared major pirate fleets by the mid-1720s, lowering freight insurance and demonstrating London’s willingness to use non-jury courts.",
       "bridgeToNext": "Safer sea lanes accelerated a far darker Atlantic commerce built on captive human labour...",
-      "keyAgents": ["King George I", "Governor Spotswood", "Lieutenant Robert Maynard"],
+      "keyAgents": [
+        "King George I",
+        "Governor Spotswood",
+        "Lieutenant Robert Maynard"
+      ],
       "keyTerms": [
-        { "term": "Vice-admiralty court", "definition": "A royal maritime court in the colonies that tried piracy and smuggling cases without a local jury." },
-        { "term": "Pardon", "definition": "King George I’s 1717 royal forgiveness offered to pirates who surrendered before September 1718." }
+        {
+          "term": "Vice-admiralty court",
+          "definition": "A royal maritime court in the colonies that tried piracy and smuggling cases without a local jury."
+        },
+        {
+          "term": "Pardon",
+          "definition": "King George I’s 1717 royal forgiveness offered to pirates who surrendered before September 1718."
+        }
       ]
     },
     {
@@ -187,10 +226,20 @@
       "turningPoint": "Ships sailed from Bristol and Liverpool carrying cloth and guns to West Africa, forced captives across the horrific Middle Passage, and hauled plantation crops back to Britain.",
       "impact": "Roughly one in seven captives died at sea while survivors built the wealth of British ports and southern planter families.",
       "bridgeToNext": "In Virginia and South Carolina, enslaved labour completely remade plantation agriculture...",
-      "keyAgents": ["British slave merchants", "Chesapeake planters", "Enslaved Africans"],
+      "keyAgents": [
+        "British slave merchants",
+        "Chesapeake planters",
+        "Enslaved Africans"
+      ],
       "keyTerms": [
-        { "term": "Atlantic trade triangle", "definition": "The three-leg Atlantic voyage linking British manufactured goods, West African captives, and American plantation crops." },
-        { "term": "Middle Passage", "definition": "The brutal six-to-ten-week forced sea crossing of enslaved Africans across the Atlantic to the Americas." }
+        {
+          "term": "Atlantic trade triangle",
+          "definition": "The three-leg Atlantic voyage linking British manufactured goods, West African captives, and American plantation crops."
+        },
+        {
+          "term": "Middle Passage",
+          "definition": "The brutal six-to-ten-week forced sea crossing of enslaved Africans across the Atlantic to the Americas."
+        }
       ]
     },
     {
@@ -212,11 +261,23 @@
       "turningPoint": "By 1720, enslaved Africans outnumbered white colonists nearly two to one in South Carolina; every colony enforced harsh slave codes barring marriage, literacy, and legal testimony.",
       "impact": "Armed night patrols, bloodhounds, and cash bounties hunted fugitives relentlessly, yet thousands still resisted or escaped every year.",
       "bridgeToNext": "In 1733, Georgia briefly tried a different path on the Spanish border...",
-      "keyAgents": ["Virginia tobacco planters", "South Carolina rice planters", "Enslaved workers"],
+      "keyAgents": [
+        "Virginia tobacco planters",
+        "South Carolina rice planters",
+        "Enslaved workers"
+      ],
       "keyTerms": [
-        { "term": "Chattel slavery", "definition": "A system treating enslaved people as permanent legal property whose children inherited enslaved status." },
-        { "term": "Task system", "definition": "South Carolina’s daily quota system forcing enslaved people to finish set swamp jobs in deadly heat." }
-      ]
+        {
+          "term": "Chattel slavery",
+          "definition": "A system treating enslaved people as permanent legal property whose children inherited enslaved status."
+        },
+        {
+          "term": "Task system",
+          "definition": "South Carolina’s daily quota system forcing enslaved people to finish set swamp jobs in deadly heat."
+        }
+      ],
+      "mapUrl": "/images/british_america/maps/ba_map_03_atlantic_trade_triangle.svg",
+      "mapCaption": "Atlantic trade triangle feeding Chesapeake tobacco and South Carolina rice plantations."
     },
     {
       "num": 7,
@@ -237,11 +298,22 @@
       "turningPoint": "Trustees banned slavery in 1735 to keep small family farms safe near Spain’s border, but complaining ‘Malcontents’ illegally hired enslaved labour and lobbied London fiercely.",
       "impact": "Parliament overturned Georgia’s ban in 1751, locking enslaved plantation labour across every single southern colony by mid-century.",
       "bridgeToNext": "Right across Georgia’s southern border, Spain built a beacon of sanctuary for runaways...",
-      "keyAgents": ["James Oglethorpe", "Georgia Malcontents"],
+      "keyAgents": [
+        "James Oglethorpe",
+        "Georgia Malcontents"
+      ],
       "keyTerms": [
-        { "term": "Malcontents", "definition": "Wealthy Georgia settlers who lobbied Parliament to repeal the 1735 slavery ban so they could copy Carolina rice profits." },
-        { "term": "Slave codes", "definition": "Colonial laws stripping enslaved people of legal rights and imposing harsh punishments on fugitives." }
-      ]
+        {
+          "term": "Malcontents",
+          "definition": "Wealthy Georgia settlers who lobbied Parliament to repeal the 1735 slavery ban so they could copy Carolina rice profits."
+        },
+        {
+          "term": "Slave codes",
+          "definition": "Colonial laws stripping enslaved people of legal rights and imposing harsh punishments on fugitives."
+        }
+      ],
+      "mapUrl": "/images/british_america/maps/ba_map_04_stono_florida_ny.svg",
+      "mapCaption": "Georgia’s 1735 slavery ban along the southern border between South Carolina and Spanish Florida."
     },
     {
       "num": 8,
@@ -263,10 +335,20 @@
       "turningPoint": "On 9 September 1739, Kongolese leader Jemmy led 80–100 enslaved fighters south from the Stono River shouting ‘Liberty!’ before mounted militia crushed the march.",
       "impact": "More than twenty whites and forty rebels died, driving South Carolina’s sweeping Negro Act of 1740 that banned drums, literacy, gardens, and group gatherings.",
       "bridgeToNext": "Planter panic over Stono quickly echoed northward when mysterious fires swept New York City...",
-      "keyAgents": ["Francisco Menéndez", "Jemmy (Cato)", "Lieutenant Governor William Bull"],
+      "keyAgents": [
+        "Francisco Menéndez",
+        "Jemmy (Cato)",
+        "Lieutenant Governor William Bull"
+      ],
       "keyTerms": [
-        { "term": "Fort Mose", "definition": "The free Black town and militia fort established by Spain near St. Augustine in 1738 for Carolina runaways." },
-        { "term": "Negro Act (1740)", "definition": "South Carolina’s strict slave code passed after Stono banning literacy, drums, earnings, and enslaved assemblies." }
+        {
+          "term": "Fort Mose",
+          "definition": "The free Black town and militia fort established by Spain near St. Augustine in 1738 for Carolina runaways."
+        },
+        {
+          "term": "Negro Act (1740)",
+          "definition": "South Carolina’s strict slave code passed after Stono banning literacy, drums, earnings, and enslaved assemblies."
+        }
       ]
     },
     {
@@ -289,10 +371,20 @@
       "turningPoint": "Pressured servant Mary Burton was promised freedom and £100 to name conspirators, accusing enslaved Africans, poor whites, and teacher John Ury as a Spanish spy.",
       "impact": "Thirty Black men and four whites were executed and seventy banished before magistrates abruptly halted trials in August 1741 once Burton accused wealthy elites.",
       "bridgeToNext": "Alongside fear of rebellion, colonial merchants routinely defied British customs officials...",
-      "keyAgents": ["Mary Burton", "Judge Daniel Horsmanden", "John Ury"],
+      "keyAgents": [
+        "Mary Burton",
+        "Judge Daniel Horsmanden",
+        "John Ury"
+      ],
       "keyTerms": [
-        { "term": "New York Conspiracy", "definition": "The 1741 fire-panic trials in New York City driven by coerced testimony rather than clear proof of revolt." },
-        { "term": "Mary Burton", "definition": "Sixteen-year-old indentured servant whose shifting accusations fuelled executions during the 1741 trials." }
+        {
+          "term": "New York Conspiracy",
+          "definition": "The 1741 fire-panic trials in New York City driven by coerced testimony rather than clear proof of revolt."
+        },
+        {
+          "term": "Mary Burton",
+          "definition": "Sixteen-year-old indentured servant whose shifting accusations fuelled executions during the 1741 trials."
+        }
       ]
     },
     {
@@ -314,11 +406,23 @@
       "turningPoint": "Merchants bribed underpaid guards, forged papers, and smuggled French molasses openly while Britain lost control of frontier fur licenses against French coureurs de bois.",
       "impact": "London collected roughly £2,000 a year while paying £7,000 to run customs offices, building deep frustration that later sparked harsh 1760s taxes.",
       "bridgeToNext": "While trade slipped past customs guards, a wave of fiery preachers swept across all thirteen colonies...",
-      "keyAgents": ["Robert Walpole", "New England merchants", "Haudenosaunee traders"],
+      "keyAgents": [
+        "Robert Walpole",
+        "New England merchants",
+        "Haudenosaunee traders"
+      ],
       "keyTerms": [
-        { "term": "Salutary neglect", "definition": "Britain’s unwritten early policy of lightly enforcing trade laws so long as colonial profits flowed." },
-        { "term": "Molasses Act (1733)", "definition": "Parliament’s sixpence tax on foreign molasses, widely ignored by northern smuggling rings." }
-      ]
+        {
+          "term": "Salutary neglect",
+          "definition": "Britain’s unwritten early policy of lightly enforcing trade laws so long as colonial profits flowed."
+        },
+        {
+          "term": "Molasses Act (1733)",
+          "definition": "Parliament’s sixpence tax on foreign molasses, widely ignored by northern smuggling rings."
+        }
+      ],
+      "mapUrl": "/images/british_america/maps/ba_map_03_atlantic_trade_triangle.svg",
+      "mapCaption": "Caribbean molasses routes, colonial ports, and North American fur-trade networks (1733–41)."
     },
     {
       "num": 11,
@@ -339,10 +443,20 @@
       "turningPoint": "Jonathan Edwards’s emotional sermons prepared the ground before George Whitefield arrived in 1739, preaching outdoors to crowds of 20,000 across all thirteen colonies.",
       "impact": "Old Lights split from New Lights, new colleges such as Princeton and Dartmouth opened, and ordinary colonists learned to question traditional authority.",
       "bridgeToNext": "Right alongside heartfelt faith came a cooler wave of European science, print, and reason...",
-      "keyAgents": ["George Whitefield", "Jonathan Edwards", "New Light preachers"],
+      "keyAgents": [
+        "George Whitefield",
+        "Jonathan Edwards",
+        "New Light preachers"
+      ],
       "keyTerms": [
-        { "term": "Great Awakening", "definition": "The dramatic 1730s–40s religious revival urging personal ‘new birth’ across every colony." },
-        { "term": "Deference", "definition": "The traditional habit of obeying wealthy elites, clergy, and social superiors without question." }
+        {
+          "term": "Great Awakening",
+          "definition": "The dramatic 1730s–40s religious revival urging personal ‘new birth’ across every colony."
+        },
+        {
+          "term": "Deference",
+          "definition": "The traditional habit of obeying wealthy elites, clergy, and social superiors without question."
+        }
       ]
     },
     {
@@ -364,10 +478,20 @@
       "turningPoint": "Colonial print exploded from one newspaper in 1704 to over twenty-five by 1763, backed by nine colleges and subscription lending libraries open to tradesmen.",
       "impact": "Rising literacy trained lawyers, printers, and planters to debate politics boldly and challenge kings who broke the social contract.",
       "bridgeToNext": "No colonist embodied Enlightenment print, science, and civic action better than Benjamin Franklin...",
-      "keyAgents": ["John Locke", "Isaac Newton", "Colonial printers"],
+      "keyAgents": [
+        "John Locke",
+        "Isaac Newton",
+        "Colonial printers"
+      ],
       "keyTerms": [
-        { "term": "The Enlightenment", "definition": "The eighteenth-century intellectual movement valuing reason, science, education, and natural rights." },
-        { "term": "Public libraries", "definition": "Subscription lending libraries letting ordinary colonists borrow costly science and history books." }
+        {
+          "term": "The Enlightenment",
+          "definition": "The eighteenth-century intellectual movement valuing reason, science, education, and natural rights."
+        },
+        {
+          "term": "Public libraries",
+          "definition": "Subscription lending libraries letting ordinary colonists borrow costly science and history books."
+        }
       ]
     },
     {
@@ -389,11 +513,22 @@
       "turningPoint": "After proving lightning was electricity (1752) and founding the Library Company and Pennsylvania Hospital, Franklin proposed a united defence council at Albany in 1754.",
       "impact": "Assemblies rejected the Albany Plan, yet Franklin’s divided snake emblem waited ready to unite colonists eleven years later.",
       "bridgeToNext": "The very year Franklin drew Join, or Die, French and British rivalry exploded into war...",
-      "keyAgents": ["Benjamin Franklin", "Albany Congress delegates"],
+      "keyAgents": [
+        "Benjamin Franklin",
+        "Albany Congress delegates"
+      ],
       "keyTerms": [
-        { "term": "Philanthropist", "definition": "Someone who funds civic improvements such as hospitals, libraries, and fire companies for public good." },
-        { "term": "Albany Plan (1754)", "definition": "Franklin’s rejected proposal for an inter-colonial council to coordinate defence against France." }
-      ]
+        {
+          "term": "Philanthropist",
+          "definition": "Someone who funds civic improvements such as hospitals, libraries, and fire companies for public good."
+        },
+        {
+          "term": "Albany Plan (1754)",
+          "definition": "Franklin’s rejected proposal for an inter-colonial council to coordinate defence against France."
+        }
+      ],
+      "mapUrl": "/images/british_america/maps/ba_map_01_thirteen_colonies_1713.svg",
+      "mapCaption": "Thirteen Atlantic colonies invited to Benjamin Franklin’s 1754 Albany Congress."
     },
     {
       "num": 14,
@@ -414,11 +549,23 @@
       "turningPoint": "Colonial volunteers stunned Europe by capturing France’s stone fortress of Louisbourg in June 1745, only for Britain to hand it back in the 1748 peace deal.",
       "impact": "New Englanders felt deeply betrayed, realising London gladly traded colonial sacrifices for British forts in India.",
       "bridgeToNext": "Barely six years later, rival claims to the Ohio River Valley sparked a far bigger conflict...",
-      "keyAgents": ["New England volunteers", "French garrison", "Wabanaki allies"],
+      "keyAgents": [
+        "New England volunteers",
+        "French garrison",
+        "Wabanaki allies"
+      ],
       "keyTerms": [
-        { "term": "King George’s War", "definition": "The 1744–48 colonial war between Britain and France featuring the capture and return of Louisbourg." },
-        { "term": "Louisbourg", "definition": "France’s massive stone fortress guarding the mouth of the St. Lawrence River." }
-      ]
+        {
+          "term": "King George’s War",
+          "definition": "The 1744–48 colonial war between Britain and France featuring the capture and return of Louisbourg."
+        },
+        {
+          "term": "Louisbourg",
+          "definition": "France’s massive stone fortress guarding the mouth of the St. Lawrence River."
+        }
+      ],
+      "mapUrl": "/images/british_america/maps/ba_map_05_french_indian_war_1763.svg",
+      "mapCaption": "New England, Louisbourg, and frontier flashpoints during King George’s War (1744–48)."
     },
     {
       "num": 15,
@@ -440,10 +587,20 @@
       "turningPoint": "George Washington surrendered Fort Necessity in July 1754, Braddock’s column suffered over 900 casualties in 1755, and Fort William Henry fell in August 1757.",
       "impact": "Early disasters shattered colonial faith in British generals and left Britain dangerously close to losing North America.",
       "bridgeToNext": "Only a ruthless new minister in London saved Britain’s crumbling American campaign...",
-      "keyAgents": ["George Washington", "General Edward Braddock", "Ohio Valley nations"],
+      "keyAgents": [
+        "George Washington",
+        "General Edward Braddock",
+        "Ohio Valley nations"
+      ],
       "keyTerms": [
-        { "term": "Fort Necessity", "definition": "George Washington’s hasty log fort surrendered to French and Indigenous forces on 4 July 1754." },
-        { "term": "Braddock’s defeat", "definition": "The catastrophic 1755 ambush of rigid British redcoat columns near Fort Duquesne." }
+        {
+          "term": "Fort Necessity",
+          "definition": "George Washington’s hasty log fort surrendered to French and Indigenous forces on 4 July 1754."
+        },
+        {
+          "term": "Braddock’s defeat",
+          "definition": "The catastrophic 1755 ambush of rigid British redcoat columns near Fort Duquesne."
+        }
       ]
     },
     {
@@ -466,10 +623,20 @@
       "turningPoint": "On 13 September 1759, James Wolfe’s troops climbed Quebec’s steep cliffs at night and routed Montcalm on the Plains of Abraham in fifteen minutes.",
       "impact": "Both commanders died, Quebec surrendered five days later, and Montreal followed in 1760—handing Britain complete victory over New France.",
       "bridgeToNext": "The peace treaty signed in Paris redrew an entire continent, yet hid three explosive traps...",
-      "keyAgents": ["William Pitt", "Major-General James Wolfe", "Marquis de Montcalm"],
+      "keyAgents": [
+        "William Pitt",
+        "Major-General James Wolfe",
+        "Marquis de Montcalm"
+      ],
       "keyTerms": [
-        { "term": "Treaty of Easton (1758)", "definition": "British agreement with thirteen Indigenous nations promising to halt settlement west of the Appalachians." },
-        { "term": "Plains of Abraham", "definition": "The plateau outside Quebec where Wolfe’s decisive fifteen-minute volley broke the French army." }
+        {
+          "term": "Treaty of Easton (1758)",
+          "definition": "British agreement with thirteen Indigenous nations promising to halt settlement west of the Appalachians."
+        },
+        {
+          "term": "Plains of Abraham",
+          "definition": "The plateau outside Quebec where Wolfe’s decisive fifteen-minute volley broke the French army."
+        }
       ]
     },
     {
@@ -491,11 +658,23 @@
       "turningPoint": "Britain won all of Canada, French lands east of the Mississippi River, and Florida from Spain, removing France from mainland North America.",
       "impact": "Victory buried Britain under roughly £130 million debt, freed colonists from fearing French raids, and left Indigenous nations facing Britain alone.",
       "bridgeToNext": "Within weeks, cuts to frontier diplomatic gifts lit a devastating pan-tribal war...",
-      "keyAgents": ["King George III", "British Parliament", "French Crown"],
+      "keyAgents": [
+        "King George III",
+        "British Parliament",
+        "French Crown"
+      ],
       "keyTerms": [
-        { "term": "Treaty of Paris (1763)", "definition": "The peace ending the Seven Years’ War and handing Canada, Florida, and the Ohio Valley to Britain." },
-        { "term": "British war debt", "definition": "The massive ~£130 million national debt left by Pitt’s global war spending." }
-      ]
+        {
+          "term": "Treaty of Paris (1763)",
+          "definition": "The peace ending the Seven Years’ War and handing Canada, Florida, and the Ohio Valley to Britain."
+        },
+        {
+          "term": "British war debt",
+          "definition": "The massive ~£130 million national debt left by Pitt’s global war spending."
+        }
+      ],
+      "mapUrl": "/images/british_america/maps/ba_map_05_french_indian_war_1763.svg",
+      "mapCaption": "North American territorial realignment after the Treaty of Paris (February 1763)."
     },
     {
       "num": 18,
@@ -517,10 +696,20 @@
       "turningPoint": "Odawa leader Pontiac’s alliance seized eight of twelve smaller British forts; terrified of endless war bills, King George III issued the October 1763 Proclamation Act banning settlement west of the Appalachians.",
       "impact": "Squatters ignored the line, Indigenous nations remained wary, and war veterans and speculators like George Washington felt betrayed by London.",
       "bridgeToNext": "Backcountry panic over Pontiac’s raids boiled into brutal vigilante violence in Pennsylvania...",
-      "keyAgents": ["Chief Pontiac", "Neolin", "General Jeffery Amherst"],
+      "keyAgents": [
+        "Chief Pontiac",
+        "Neolin",
+        "General Jeffery Amherst"
+      ],
       "keyTerms": [
-        { "term": "Pontiac’s Rebellion", "definition": "The 1763–64 pan-tribal confederacy war against British forts across the Great Lakes and Ohio frontier." },
-        { "term": "Proclamation Act (1763)", "definition": "King George III’s October 1763 order forbidding colonial farming west of the Appalachian Mountains." }
+        {
+          "term": "Pontiac’s Rebellion",
+          "definition": "The 1763–64 pan-tribal confederacy war against British forts across the Great Lakes and Ohio frontier."
+        },
+        {
+          "term": "Proclamation Act (1763)",
+          "definition": "King George III’s October 1763 order forbidding colonial farming west of the Appalachian Mountains."
+        }
       ]
     },
     {
@@ -542,11 +731,23 @@
       "turningPoint": "In December 1763, armed Paxton Boys murdered twenty peaceful Conestoga people in Lancaster County; in February 1764, roughly 250 marched toward Philadelphia.",
       "impact": "Benjamin Franklin talked them home at Germantown, yet zero killers faced conviction—exposing deep east-versus-west splits and weak colonial authority.",
       "bridgeToNext": "Meanwhile, London prepared its first wave of peacetime troops and direct revenue taxes...",
-      "keyAgents": ["Paxton Boys", "Conestoga community", "Benjamin Franklin"],
+      "keyAgents": [
+        "Paxton Boys",
+        "Conestoga community",
+        "Benjamin Franklin"
+      ],
       "keyTerms": [
-        { "term": "Paxton Boys", "definition": "Scots-Irish vigilantes who murdered Conestoga people in 1763 and marched armed on Philadelphia in 1764." },
-        { "term": "Conestoga", "definition": "A peaceful Christian Indigenous community in Lancaster County targeted by frontier vigilantes." }
-      ]
+        {
+          "term": "Paxton Boys",
+          "definition": "Scots-Irish vigilantes who murdered Conestoga people in 1763 and marched armed on Philadelphia in 1764."
+        },
+        {
+          "term": "Conestoga",
+          "definition": "A peaceful Christian Indigenous community in Lancaster County targeted by frontier vigilantes."
+        }
+      ],
+      "mapUrl": "/images/british_america/maps/ba_map_05_french_indian_war_1763.svg",
+      "mapCaption": "Pennsylvania frontier tensions and the 1763–64 Paxton Boys march on Philadelphia."
     },
     {
       "num": 20,
@@ -567,11 +768,23 @@
       "turningPoint": "The April 1764 Sugar Act cut the molasses duty to threepence yet expressly aimed to raise revenue, enforced by non-jury vice-admiralty courts in Halifax.",
       "impact": "James Otis coined ‘taxation without representation is tyranny’ as Boston merchants boycotted British luxuries, setting the protest blueprint for 1765.",
       "bridgeToNext": "Ignoring 1764 warnings, Grenville pushed straight ahead with an internal tax touching every colony...",
-      "keyAgents": ["George Grenville", "James Otis", "Boston merchants"],
+      "keyAgents": [
+        "George Grenville",
+        "James Otis",
+        "Boston merchants"
+      ],
       "keyTerms": [
-        { "term": "Sugar Act (1764)", "definition": "Parliament’s 1764 revenue law lowering molasses tax to 3d while taxing sugar, wine, and silk via Halifax courts." },
-        { "term": "Standing army", "definition": "The permanent force of 10,000 British redcoats stationed in North America after 1763." }
-      ]
+        {
+          "term": "Sugar Act (1764)",
+          "definition": "Parliament’s 1764 revenue law lowering molasses tax to 3d while taxing sugar, wine, and silk via Halifax courts."
+        },
+        {
+          "term": "Standing army",
+          "definition": "The permanent force of 10,000 British redcoats stationed in North America after 1763."
+        }
+      ],
+      "mapUrl": "/images/british_america/maps/ba_map_06_boston_philadelphia_1775.svg",
+      "mapCaption": "Boston and northern port towns struck by Grenville’s 1764 Sugar Act and Halifax courts."
     },
     {
       "num": 21,
@@ -592,11 +805,24 @@
       "turningPoint": "Nine colonies met at the Stamp Act Congress; Sons of Liberty intimidated distributors while Daughters of Liberty spun homespun cloth, forcing repeal in March 1766 alongside the Declaratory Act.",
       "impact": "When Charles Townshend tried port duties in 1767, boycotts slashed British imports nearly in half across Boston and New York.",
       "bridgeToNext": "Furious at resistance, London dispatched 4,000 soldiers straight into crowded Boston...",
-      "keyAgents": ["Samuel Adams", "Sons of Liberty", "Daughters of Liberty", "Charles Townshend"],
+      "keyAgents": [
+        "Samuel Adams",
+        "Sons of Liberty",
+        "Daughters of Liberty",
+        "Charles Townshend"
+      ],
       "keyTerms": [
-        { "term": "Stamp Act (1765)", "definition": "Britain’s first direct internal tax on paper goods, deeds, newspapers, and playing cards in America." },
-        { "term": "Declaratory Act (1766)", "definition": "Parliament’s warning passed upon repealing the Stamp Act asserting power to bind America in all cases." }
-      ]
+        {
+          "term": "Stamp Act (1765)",
+          "definition": "Britain’s first direct internal tax on paper goods, deeds, newspapers, and playing cards in America."
+        },
+        {
+          "term": "Declaratory Act (1766)",
+          "definition": "Parliament’s warning passed upon repealing the Stamp Act asserting power to bind America in all cases."
+        }
+      ],
+      "mapUrl": "/images/british_america/maps/ba_map_06_boston_philadelphia_1775.svg",
+      "mapCaption": "Colonial protest hubs from Boston to New York and Philadelphia during the Stamp Act Crisis (1765–67)."
     },
     {
       "num": 22,
@@ -618,10 +844,20 @@
       "turningPoint": "On 5 March 1770, cornered soldiers fired into a crowd hurling ice and shells, killing five civilians led by sailor Crispus Attucks.",
       "impact": "Even though John Adams won mostly acquittals and Parliament repealed every Townshend duty except tea, Paul Revere’s engraving poisoned trust across all thirteen colonies.",
       "bridgeToNext": "Three calmer years ended abruptly when Parliament passed the Tea Act of 1773...",
-      "keyAgents": ["Crispus Attucks", "Paul Revere", "John Adams"],
+      "keyAgents": [
+        "Crispus Attucks",
+        "Paul Revere",
+        "John Adams"
+      ],
       "keyTerms": [
-        { "term": "Boston Massacre (1770)", "definition": "The deadly 5 March 1770 clash in which panicked redcoats killed five civilians in King Street." },
-        { "term": "Crispus Attucks", "definition": "A dockworker of African and Wampanoag heritage who became the first victim killed on 5 March 1770." }
+        {
+          "term": "Boston Massacre (1770)",
+          "definition": "The deadly 5 March 1770 clash in which panicked redcoats killed five civilians in King Street."
+        },
+        {
+          "term": "Crispus Attucks",
+          "definition": "A dockworker of African and Wampanoag heritage who became the first victim killed on 5 March 1770."
+        }
       ]
     },
     {
@@ -644,10 +880,20 @@
       "turningPoint": "On 16 December 1773, Sons of Liberty dumped 342 tea chests worth £10,000; Parliament retaliated with four Coercive (‘Intolerable’) Acts shutting Boston Harbour alongside the Quebec Act.",
       "impact": "Instead of isolating Massachusetts, harsh punishment convinced rival colonies their own charters stood next in line.",
       "bridgeToNext": "Twelve colonies answered by assembling together for the first time in Philadelphia...",
-      "keyAgents": ["Lord North", "Sons of Liberty", "King George III"],
+      "keyAgents": [
+        "Lord North",
+        "Sons of Liberty",
+        "King George III"
+      ],
       "keyTerms": [
-        { "term": "Boston Tea Party (1773)", "definition": "The protest destruction of 342 East India Company tea chests in Boston Harbour on 16 December 1773." },
-        { "term": "Intolerable Acts (1774)", "definition": "Colonists’ nickname for the four Coercive Acts closing Boston Harbour and curbing local meetings." }
+        {
+          "term": "Boston Tea Party (1773)",
+          "definition": "The protest destruction of 342 East India Company tea chests in Boston Harbour on 16 December 1773."
+        },
+        {
+          "term": "Intolerable Acts (1774)",
+          "definition": "Colonists’ nickname for the four Coercive Acts closing Boston Harbour and curbing local meetings."
+        }
       ]
     },
     {
@@ -670,10 +916,20 @@
       "turningPoint": "On 19 April 1775, clashes at Lexington and Concord caused 273 British casualties; the Second Congress named George Washington commander while King George rejected the Olive Branch Petition.",
       "impact": "Protests had crossed the point of no return into open continental warfare.",
       "bridgeToNext": "Yet many colonists still hesitated to break from the King—until one pamphlet broke the spell...",
-      "keyAgents": ["First & Second Congresses", "General Thomas Gage", "George Washington"],
+      "keyAgents": [
+        "First & Second Congresses",
+        "General Thomas Gage",
+        "George Washington"
+      ],
       "keyTerms": [
-        { "term": "Lexington and Concord", "definition": "The opening armed battles of 19 April 1775 between Massachusetts minutemen and British troops." },
-        { "term": "Olive Branch Petition", "definition": "The Second Congress’s final 1775 peace plea, refused unread by King George III." }
+        {
+          "term": "Lexington and Concord",
+          "definition": "The opening armed battles of 19 April 1775 between Massachusetts minutemen and British troops."
+        },
+        {
+          "term": "Olive Branch Petition",
+          "definition": "The Second Congress’s final 1775 peace plea, refused unread by King George III."
+        }
       ]
     },
     {
@@ -695,11 +951,23 @@
       "turningPoint": "On 4 July 1776, Congress adopted Thomas Jefferson’s Declaration of Independence grounded in John Locke’s natural rights, listing twenty-seven grievances against King George III.",
       "impact": "The document framed the birth of a republic and appealed to foreign allies, yet Jefferson removed an anti-slavery clause to keep southern unity intact.",
       "bridgeToNext": "Declaring independence on paper was easy; surviving Britain’s massive army nearly failed...",
-      "keyAgents": ["Thomas Paine", "Thomas Jefferson", "John Adams"],
+      "keyAgents": [
+        "Thomas Paine",
+        "Thomas Jefferson",
+        "John Adams"
+      ],
       "keyTerms": [
-        { "term": "Common Sense", "definition": "Thomas Paine’s bestselling January 1776 pamphlet attacking monarchy and urging total independence." },
-        { "term": "Declaration of Independence", "definition": "The 4 July 1776 founding document proclaiming separation from Britain and natural human rights." }
-      ]
+        {
+          "term": "Common Sense",
+          "definition": "Thomas Paine’s bestselling January 1776 pamphlet attacking monarchy and urging total independence."
+        },
+        {
+          "term": "Declaration of Independence",
+          "definition": "The 4 July 1776 founding document proclaiming separation from Britain and natural human rights."
+        }
+      ],
+      "mapUrl": "/images/british_america/maps/ba_map_07_war_of_independence_1776_81.svg",
+      "mapCaption": "Philadelphia and the thirteen rebelling states declaring independence in July 1776."
     },
     {
       "num": 26,
@@ -721,10 +989,21 @@
       "turningPoint": "When General Howe marched on Philadelphia instead of aiding Burgoyne, American forces trapped and captured nearly 6,000 British soldiers at Saratoga on 17 October 1777.",
       "impact": "Saratoga unlocked France’s February 1778 alliance and Spain’s 1779 entry, transforming a colonial rebellion into a global naval war.",
       "bridgeToNext": "Crippled by divided generals and long supply lines, Britain gambled on a southern campaign...",
-      "keyAgents": ["George Washington", "John Burgoyne", "Baron von Steuben", "Benjamin Franklin"],
+      "keyAgents": [
+        "George Washington",
+        "John Burgoyne",
+        "Baron von Steuben",
+        "Benjamin Franklin"
+      ],
       "keyTerms": [
-        { "term": "Saratoga (1777)", "definition": "The October 1777 American victory forcing Burgoyne’s 6,000 troops to surrender and winning French aid." },
-        { "term": "Valley Forge", "definition": "The brutal 1777–78 winter camp where Baron von Steuben trained the Continental Army." }
+        {
+          "term": "Saratoga (1777)",
+          "definition": "The October 1777 American victory forcing Burgoyne’s 6,000 troops to surrender and winning French aid."
+        },
+        {
+          "term": "Valley Forge",
+          "definition": "The brutal 1777–78 winter camp where Baron von Steuben trained the Continental Army."
+        }
       ]
     },
     {
@@ -747,10 +1026,21 @@
       "turningPoint": "French Admiral de Grasse sealed the Chesapeake by sea while Washington and Rochambeau marched 17,000 allied soldiers overland to besiege 8,000 trapped redcoats.",
       "impact": "Cornwallis surrendered on 19 October 1781, shattering Lord North’s government and ending Britain’s will to keep fighting in America.",
       "bridgeToNext": "Exhausted British ministers quickly opened peace negotiations in Paris...",
-      "keyAgents": ["Charles Cornwallis", "Admiral de Grasse", "Rochambeau", "George Washington"],
+      "keyAgents": [
+        "Charles Cornwallis",
+        "Admiral de Grasse",
+        "Rochambeau",
+        "George Washington"
+      ],
       "keyTerms": [
-        { "term": "Yorktown (1781)", "definition": "The decisive October 1781 Franco-American siege forcing 8,000 British troops under Cornwallis to surrender." },
-        { "term": "British mistakes", "definition": "Overstretched Atlantic supply lines, rival generals, and misjudging Patriot resilience." }
+        {
+          "term": "Yorktown (1781)",
+          "definition": "The decisive October 1781 Franco-American siege forcing 8,000 British troops under Cornwallis to surrender."
+        },
+        {
+          "term": "British mistakes",
+          "definition": "Overstretched Atlantic supply lines, rival generals, and misjudging Patriot resilience."
+        }
       ]
     },
     {
@@ -773,10 +1063,21 @@
       "turningPoint": "Diplomats Benjamin Franklin, John Adams, and John Jay played Britain cleverly against wary French allies, signing the Peace of Paris on 3 September 1783.",
       "impact": "Britain recognised US independence to the Mississippi and returned Florida to Spain—yet left Indigenous allies entirely absent from the negotiating table.",
       "bridgeToNext": "Victory reshaped life unequally for enslaved people, Indigenous nations, and Loyalists...",
-      "keyAgents": ["Benjamin Franklin", "John Adams", "John Jay", "Lord North"],
+      "keyAgents": [
+        "Benjamin Franklin",
+        "John Adams",
+        "John Jay",
+        "Lord North"
+      ],
       "keyTerms": [
-        { "term": "Peace of Paris (1783)", "definition": "The September 1783 treaty formally recognising United States independence west to the Mississippi River." },
-        { "term": "Lord North", "definition": "British Prime Minister whose government collapsed after news of Yorktown reached London." }
+        {
+          "term": "Peace of Paris (1783)",
+          "definition": "The September 1783 treaty formally recognising United States independence west to the Mississippi River."
+        },
+        {
+          "term": "Lord North",
+          "definition": "British Prime Minister whose government collapsed after news of Yorktown reached London."
+        }
       ]
     },
     {
@@ -799,10 +1100,20 @@
       "turningPoint": "Over 3,000 evacuated inside the Book of Negroes to build Birchtown in Nova Scotia, while northern states began gradual abolition starting with Pennsylvania (1780).",
       "impact": "Southern plantations rebuilt intact with 700,000 people still enslaved, while discrimination in Nova Scotia pushed ~1,200 Black Loyalists toward Sierra Leone in 1792.",
       "bridgeToNext": "At the same time, Indigenous allies and white Loyalists faced bitter displacement and exile...",
-      "keyAgents": ["Lord Dunmore", "Sir Guy Carleton", "Boston King"],
+      "keyAgents": [
+        "Lord Dunmore",
+        "Sir Guy Carleton",
+        "Boston King"
+      ],
       "keyTerms": [
-        { "term": "Book of Negroes", "definition": "The 1783 British register logging over 3,000 Black Loyalists evacuated from New York to freedom." },
-        { "term": "Birchtown", "definition": "The Nova Scotia settlement that became the largest free Black town outside Africa." }
+        {
+          "term": "Book of Negroes",
+          "definition": "The 1783 British register logging over 3,000 Black Loyalists evacuated from New York to freedom."
+        },
+        {
+          "term": "Birchtown",
+          "definition": "The Nova Scotia settlement that became the largest free Black town outside Africa."
+        }
       ]
     },
     {
@@ -824,10 +1135,20 @@
       "catalyst": "The 1779 Sullivan Expedition destroyed forty Haudenosaunee towns while the 1783 Peace surrendered Indigenous homelands west of the Appalachians without consultation.",
       "turningPoint": "Facing seized farms and state hostility, 60,000–80,000 Loyalists fled America—nearly 35,000 sailing to Nova Scotia and others trekking past Niagara with Joseph Brant’s Mohawks.",
       "impact": "New Brunswick split from Nova Scotia in 1784 and Grand River reserve took shape, forging loyal northern Canada alongside a divided new republic.",
-      "keyAgents": ["Thayendanegea (Joseph Brant)", "White Loyalists", "Haudenosaunee Confederacy"],
+      "keyAgents": [
+        "Thayendanegea (Joseph Brant)",
+        "White Loyalists",
+        "Haudenosaunee Confederacy"
+      ],
       "keyTerms": [
-        { "term": "Loyalists", "definition": "Colonists who remained loyal to the British Crown and suffered persecution, confiscation, and exile." },
-        { "term": "Sullivan Expedition (1779)", "definition": "Washington’s brutal campaign burning forty Iroquois towns and winter stores to break resistance." }
+        {
+          "term": "Loyalists",
+          "definition": "Colonists who remained loyal to the British Crown and suffered persecution, confiscation, and exile."
+        },
+        {
+          "term": "Sullivan Expedition (1779)",
+          "definition": "Washington’s brutal campaign burning forty Iroquois towns and winter stores to break resistance."
+        }
       ]
     }
   ]

@@ -917,6 +917,7 @@ details.lesson-tasks-accordion[open] > summary .accordion-arrow {
 }
 
 .breadcrumb-unit-item {
+  display: block;
   max-width: none;
   flex-shrink: 1;
   min-width: 0;
@@ -926,11 +927,15 @@ details.lesson-tasks-accordion[open] > summary .accordion-arrow {
 }
 
 .breadcrumb-item.active {
+  display: block;
   color: var(--text-main, #0f172a);
   font-weight: 700;
   cursor: default;
   max-width: none;
-  flex-shrink: 0;
+  flex-shrink: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
   white-space: nowrap;
 }
 
@@ -2841,6 +2846,15 @@ img::after {
     -webkit-overflow-scrolling: touch !important;
     scrollbar-width: none !important;
     scroll-snap-type: x proximity !important;
+    padding-right: 24px !important;
+    -webkit-mask-image: linear-gradient(to right, #000 0, #000 calc(100% - 26px), transparent 100%);
+    mask-image: linear-gradient(to right, #000 0, #000 calc(100% - 26px), transparent 100%);
+  }
+
+  .hh-stage-rail {
+    padding-right: 22px !important;
+    -webkit-mask-image: linear-gradient(to right, #000 0, #000 calc(100% - 24px), transparent 100%);
+    mask-image: linear-gradient(to right, #000 0, #000 calc(100% - 24px), transparent 100%);
   }
 
   .launchpad-bar::-webkit-scrollbar {

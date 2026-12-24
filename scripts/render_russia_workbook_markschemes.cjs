@@ -354,7 +354,6 @@ function buildHtmlDocument(title, bodyHtml) {
 <meta charset="UTF-8">
 <title>${esc(title)} — Teacher Mark Scheme</title>
 <style>
-  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;0,800;1,700&display=swap');
   * { box-sizing: border-box; }
   body {
     font-family: 'Inter', -apple-system, sans-serif;

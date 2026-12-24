@@ -5,7 +5,10 @@
   "courseTitle": "Medicine in Britain, c1250–present & The British Sector of the Western Front, 1914–18",
   "examDateBoundary": "c1250–present (Western Front: 1914–1918)",
   "disclaimer": "Aligned to Pearson Edexcel GCSE (9–1) History (1HI0). Independent educational resource — not endorsed by Pearson.",
-  "nonExaminedContextNote": "Ancient Greek and Roman medicine (classical Greek theory and Galen) predates c1250 and is examined only through its enduring authority in medieval England and gradual overturning from c1500 onwards.",
+  "nonExaminedContextNote": {
+    "badge": "Date Boundary: c1250–present & Western Front 1914–18 (Option 11)",
+    "summary": "Ancient Greek and Roman medicine (classical Greek theory and Galen) predates c1250 and is examined only through its enduring authority in medieval England and gradual overturning from c1500 onwards; Section A examines only the British sector of the Western Front (1914–18)."
+  },
   "rescueTop10": [
     {
       "year": "1348–49",

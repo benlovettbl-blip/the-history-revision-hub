@@ -22,6 +22,8 @@ export const UNIT_SHORT_LABELS = {
   industrialisation_and_empire: 'KS3 Industrial Revolution',
   crime_punishment: 'Edexcel Crime & Punishment',
   migrants_britain: 'Edexcel Migrants',
+  warfare_british_society: 'Edexcel Warfare & British Society',
+  richard_and_john: 'Edexcel Richard I & King John',
   anglo_saxon_norman: 'Edexcel Anglo-Saxon & Norman',
   medieval_england: 'KS3 Medieval England',
   ks2_anglo_saxons_vikings: 'KS2 Anglo-Saxons & Vikings',
@@ -473,6 +475,36 @@ export const LESSON_MASTERPIECE_MAP = {
       id: 'trumbull_declaration_independence',
       shortTitle: 'Declaration of 1776',
       duration: '2:00',
+    },
+  },
+  richard_and_john: {
+    lesson_11: {
+      id: 'magna_carta_1215',
+      shortTitle: 'Magna Carta 1215',
+      duration: '1:59',
+    },
+  },
+  warfare_british_society: {
+    lesson_11: {
+      id: 'butler_scotland_for_ever_1881',
+      shortTitle: 'Scotland For Ever!',
+      duration: '1:28',
+    },
+    lesson_14: {
+      id: 'leete_kitchener_wants_you_1914',
+      shortTitle: 'Kitchener Wants You',
+      duration: '1:54',
+    },
+    lesson_15: {
+      id: 'sargent_gassed',
+      shortTitle: 'Gassed',
+      duration: '1:44',
+    },
+    lesson_17: {
+      id: 'waaf_operations_room_duxford_1940',
+      kind: 'artefact',
+      shortTitle: 'WAAF Duxford Ops Room',
+      duration: '1:40',
     },
   },
   first_british_empire: {

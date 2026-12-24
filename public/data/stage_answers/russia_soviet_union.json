@@ -7,7 +7,7 @@
         "passage": [
           {
             "hint": "military defeats",
-            "bullet": "[1.1] When the First World War began in August 1914, patriotic crowds cheered Tsar Nicholas II outside the Winter Palace."
+            "bullet": "When the First World War began in August 1914, patriotic crowds cheered Tsar Nicholas II outside the Winter Palace."
           },
           {
             "hint": "First World War",
@@ -19,7 +19,7 @@
           },
           {
             "hint": "military defeats",
-            "bullet": "[1.2] Supply failures deepened army bitterness."
+            "bullet": "Supply failures deepened army bitterness."
           }
         ],
         "context": [
@@ -56,7 +56,7 @@
         "passage": [
           {
             "hint": "growing discontent",
-            "bullet": "[2.1] War disrupted the countryside, home to four-fifths of Russia’s population."
+            "bullet": "War disrupted the countryside, home to four-fifths of Russia’s population."
           },
           {
             "hint": "peasants",
@@ -68,7 +68,7 @@
           },
           {
             "hint": "growing discontent",
-            "bullet": "[2.2] Economic chaos broke the food trade between countryside and towns."
+            "bullet": "Economic chaos broke the food trade between countryside and towns."
           }
         ],
         "context": [
@@ -105,7 +105,7 @@
         "passage": [
           {
             "hint": "town workers",
-            "bullet": "[3.1] Across Petrograd and Moscow, wartime crowding stretched housing and food supplies to breaking point."
+            "bullet": "Across Petrograd and Moscow, wartime crowding stretched housing and food supplies to breaking point."
           },
           {
             "hint": "economic & social effects",
@@ -117,7 +117,7 @@
           },
           {
             "hint": "town workers",
-            "bullet": "[3.2] The economic and social effects were severe."
+            "bullet": "The economic and social effects were severe."
           }
         ],
         "context": [
@@ -154,7 +154,7 @@
         "passage": [
           {
             "hint": "Tsar as commander-in-chief",
-            "bullet": "[4.1] In August 1915, against unanimous advice from cabinet ministers, Tsar Nicholas II dismissed Grand Duke Nikolai and named himself commander-in-chief at Mogilev headquarters."
+            "bullet": "In August 1915, against unanimous advice from cabinet ministers, Tsar Nicholas II dismissed Grand Duke Nikolai and named himself commander-in-chief at Mogilev headquarters."
           },
           {
             "hint": "Mogilev",
@@ -162,7 +162,7 @@
           },
           {
             "hint": "political blame",
-            "bullet": "[4.2] The political effects were immediate and fatal."
+            "bullet": "The political effects were immediate and fatal."
           },
           {
             "hint": "Tsar as commander-in-chief",
@@ -203,7 +203,7 @@
         "passage": [
           {
             "hint": "Rasputin",
-            "bullet": "[5.1] With Nicholas at Mogilev, German-born Tsarina Alexandra oversaw domestic affairs and leaned heavily on Rasputin, a Siberian mystic who eased her son Alexei’s painful haemophilia."
+            "bullet": "With Nicholas at Mogilev, German-born Tsarina Alexandra oversaw domestic affairs and leaned heavily on Rasputin, a Siberian mystic who eased her son Alexei’s painful haemophilia."
           },
           {
             "hint": "Tsarina Alexandra",
@@ -211,7 +211,7 @@
           },
           {
             "hint": "isolated monarchy",
-            "bullet": "[5.2] To save the dynasty, Prince Felix Yusupov and two nobles assassinated Rasputin in December 1916."
+            "bullet": "To save the dynasty, Prince Felix Yusupov and two nobles assassinated Rasputin in December 1916."
           },
           {
             "hint": "Rasputin",
@@ -254,7 +254,7 @@
         "passage": [
           {
             "hint": "events in Petrograd",
-            "bullet": "[1.1] Bitterly cold winter snow gripped Petrograd in February 1917, freezing locomotives and starving city bakeries of flour."
+            "bullet": "Bitterly cold winter snow gripped Petrograd in February 1917, freezing locomotives and starving city bakeries of flour."
           },
           {
             "hint": "February 1917",
@@ -262,7 +262,7 @@
           },
           {
             "hint": "strikes",
-            "bullet": "[1.2] Next morning, 23 February, city officials announced strict bread rationing."
+            "bullet": "Next morning, 23 February, city officials announced strict bread rationing."
           },
           {
             "hint": "events in Petrograd",
@@ -303,7 +303,7 @@
         "passage": [
           {
             "hint": "general strike",
-            "bullet": "[2.1] Across 24 and 25 February 1917, protests grew into a near-total general strike of over 200,000 workers."
+            "bullet": "Across 24 and 25 February 1917, protests grew into a near-total general strike of over 200,000 workers."
           },
           {
             "hint": "Cossacks waver",
@@ -315,7 +315,7 @@
           },
           {
             "hint": "general strike",
-            "bullet": "[2.2] Crucially, traditional Tsarist policing began faltering."
+            "bullet": "Crucially, traditional Tsarist policing began faltering."
           }
         ],
         "context": [
@@ -352,7 +352,7 @@
         "passage": [
           {
             "hint": "mutiny in the army",
-            "bullet": "[3.1] On Saturday night, 25 February, Nicholas II telegraphed Petrograd commander General Khabalov ordering him to crush disorder by rifle fire the next day."
+            "bullet": "On Saturday night, 25 February, Nicholas II telegraphed Petrograd commander General Khabalov ordering him to crush disorder by rifle fire the next day."
           },
           {
             "hint": "Petrograd Garrison",
@@ -360,7 +360,7 @@
           },
           {
             "hint": "arsenals",
-            "bullet": "[3.2] That night brought the decisive mutiny in the army inside the Petrograd Garrison."
+            "bullet": "That night brought the decisive mutiny in the army inside the Petrograd Garrison."
           },
           {
             "hint": "mutiny in the army",
@@ -401,7 +401,7 @@
         "passage": [
           {
             "hint": "Tsar’s absence",
-            "bullet": "[4.1] Throughout those crucial five days, the Tsar’s absence at Mogilev proved fatal to the monarchy."
+            "bullet": "Throughout those crucial five days, the Tsar’s absence at Mogilev proved fatal to the monarchy."
           },
           {
             "hint": "Tauride Palace",
@@ -413,7 +413,7 @@
           },
           {
             "hint": "Tsar’s absence",
-            "bullet": "[4.2] Simultaneously, factory workers and mutinous soldiers packed another wing of the same Tauride Palace, electing delegates to the revived Petrograd Soviet."
+            "bullet": "Simultaneously, factory workers and mutinous soldiers packed another wing of the same Tauride Palace, electing delegates to the revived Petrograd Soviet."
           }
         ],
         "context": [
@@ -450,7 +450,7 @@
         "passage": [
           {
             "hint": "abdication",
-            "bullet": "[5.1] Shunted into a railway siding at Pskov on 1 March, Nicholas met General Ruzsky and read telegrams from all senior front-line commanders."
+            "bullet": "Shunted into a railway siding at Pskov on 1 March, Nicholas met General Ruzsky and read telegrams from all senior front-line commanders."
           },
           {
             "hint": "Pskov railway carriage",
@@ -458,7 +458,7 @@
           },
           {
             "hint": "Romanov dynasty",
-            "bullet": "[5.2] On 2 March 1917, inside his green-draped train carriage, Nicholas signed his abdication, passing the throne to his brother Grand Duke Mikhail rather than his fragile son Alexei."
+            "bullet": "On 2 March 1917, inside his green-draped train carriage, Nicholas signed his abdication, passing the throne to his brother Grand Duke Mikhail rather than his fragile son Alexei."
           },
           {
             "hint": "abdication",
@@ -501,7 +501,7 @@
         "passage": [
           {
             "hint": "Provisional Government",
-            "bullet": "[1.1] Following Nicholas II’s abdication, twelve Duma deputies formed the Provisional Government on 2 March 1917—an establishment led by Prince Georgy Lvov alongside eloquent lawyer Alexander Kerensky."
+            "bullet": "Following Nicholas II’s abdication, twelve Duma deputies formed the Provisional Government on 2 March 1917—an establishment led by Prince Georgy Lvov alongside eloquent lawyer Alexander Kerensky."
           },
           {
             "hint": "Constituent Assembly",
@@ -509,7 +509,7 @@
           },
           {
             "hint": "early reforms",
-            "bullet": "[1.2] Initially, the cabinet passed popular liberal reforms: abolishing the Okhrana secret police, releasing political prisoners, granting free press and assembly, and ending religious discrimination."
+            "bullet": "Initially, the cabinet passed popular liberal reforms: abolishing the Okhrana secret police, releasing political prisoners, granting free press and assembly, and ending religious discrimination."
           },
           {
             "hint": "Provisional Government",
@@ -550,7 +550,7 @@
         "passage": [
           {
             "hint": "Dual Control",
-            "bullet": "[2.1] From day one, ministers did not rule alone: they operated in uneasy partnership with the Petrograd Soviet, an arrangement historians call Dual Control."
+            "bullet": "From day one, ministers did not rule alone: they operated in uneasy partnership with the Petrograd Soviet, an arrangement historians call Dual Control."
           },
           {
             "hint": "Soviet Order Number 1",
@@ -558,7 +558,7 @@
           },
           {
             "hint": "soldiers’ committees",
-            "bullet": "[2.2] On 1 March, the Soviet issued Soviet Order Number 1, which proved devastating to government authority."
+            "bullet": "On 1 March, the Soviet issued Soviet Order Number 1, which proved devastating to government authority."
           },
           {
             "hint": "Dual Control",
@@ -599,7 +599,7 @@
         "passage": [
           {
             "hint": "weaknesses and failures",
-            "bullet": "[3.1] Fatal weaknesses and failures rapidly alienated ordinary Russians from the Provisional Government."
+            "bullet": "Fatal weaknesses and failures rapidly alienated ordinary Russians from the Provisional Government."
           },
           {
             "hint": "First World War",
@@ -611,7 +611,7 @@
           },
           {
             "hint": "weaknesses and failures",
-            "bullet": "[3.2] Equally damaging was hesitation over land and food."
+            "bullet": "Equally damaging was hesitation over land and food."
           }
         ],
         "context": [
@@ -648,7 +648,7 @@
         "passage": [
           {
             "hint": "Kerensky",
-            "bullet": "[4.1] Seeking patriotic glory to silence critics, War Minister Alexander Kerensky toured front-line trenches in May 1917, delivering fiery speeches to persuade weary soldiers to attack once more."
+            "bullet": "Seeking patriotic glory to silence critics, War Minister Alexander Kerensky toured front-line trenches in May 1917, delivering fiery speeches to persuade weary soldiers to attack once more."
           },
           {
             "hint": "June Offensive",
@@ -656,7 +656,7 @@
           },
           {
             "hint": "mass desertion",
-            "bullet": "[4.2] After brief gains, German reinforcements smashed back through disintegrating Russian regiments."
+            "bullet": "After brief gains, German reinforcements smashed back through disintegrating Russian regiments."
           },
           {
             "hint": "Kerensky",
@@ -697,7 +697,7 @@
         "passage": [
           {
             "hint": "Kornilov Revolt",
-            "bullet": "[5.1] In July 1917, Kerensky appointed conservative General Lavr Kornilov as Commander-in-Chief to restore discipline."
+            "bullet": "In July 1917, Kerensky appointed conservative General Lavr Kornilov as Commander-in-Chief to restore discipline."
           },
           {
             "hint": "Bolshevik Red Guards",
@@ -709,7 +709,7 @@
           },
           {
             "hint": "Kornilov Revolt",
-            "bullet": "[5.2] Panicking, Kerensky begged the Petrograd Soviet for protection, freed jailed Bolshevik leaders, and handed 40,000 rifles to Red Guard workers."
+            "bullet": "Panicking, Kerensky begged the Petrograd Soviet for protection, freed jailed Bolshevik leaders, and handed 40,000 rifles to Red Guard workers."
           }
         ],
         "context": [
@@ -748,7 +748,7 @@
         "passage": [
           {
             "hint": "Lenin’s return",
-            "bullet": "[1.1] While the Bolshevik Party initially supported the Provisional Government cautiously, German officials gambled on sending exiled leader Vladimir Lenin home across Europe in a sealed train."
+            "bullet": "While the Bolshevik Party initially supported the Provisional Government cautiously, German officials gambled on sending exiled leader Vladimir Lenin home across Europe in a sealed train."
           },
           {
             "hint": "April Theses",
@@ -756,7 +756,7 @@
           },
           {
             "hint": "Peace Bread and Land",
-            "bullet": "[1.2] Next day Lenin stunned even loyal Bolsheviks with his April Theses."
+            "bullet": "Next day Lenin stunned even loyal Bolsheviks with his April Theses."
           },
           {
             "hint": "Lenin’s return",
@@ -797,7 +797,7 @@
         "passage": [
           {
             "hint": "July Days",
-            "bullet": "[2.1] After the failed June Offensive, 20,000 armed Kronstadt sailors, workers, and soldiers flooded Petrograd on 3–6 July 1917 demanding Soviet power."
+            "bullet": "After the failed June Offensive, 20,000 armed Kronstadt sailors, workers, and soldiers flooded Petrograd on 3–6 July 1917 demanding Soviet power."
           },
           {
             "hint": "growth in support",
@@ -809,7 +809,7 @@
           },
           {
             "hint": "July Days",
-            "bullet": "[2.2] Yet Provisional Government recovery proved brief."
+            "bullet": "Yet Provisional Government recovery proved brief."
           }
         ],
         "context": [
@@ -846,7 +846,7 @@
         "passage": [
           {
             "hint": "roles of Trotsky and Lenin",
-            "bullet": "[3.1] Understanding the roles of Trotsky and Lenin explains why October 1917 succeeded."
+            "bullet": "Understanding the roles of Trotsky and Lenin explains why October 1917 succeeded."
           },
           {
             "hint": "MRC",
@@ -858,7 +858,7 @@
           },
           {
             "hint": "roles of Trotsky and Lenin",
-            "bullet": "[3.2] While Lenin supplied relentless political will, Leon Trotsky directed the practical takeover."
+            "bullet": "While Lenin supplied relentless political will, Leon Trotsky directed the practical takeover."
           }
         ],
         "context": [
@@ -895,7 +895,7 @@
         "passage": [
           {
             "hint": "seizure of power",
-            "bullet": "[4.1] When Kerensky shut down Bolshevik presses on 24 October 1917, Trotsky seized the legal pretext to defend the Soviet."
+            "bullet": "When Kerensky shut down Bolshevik presses on 24 October 1917, Trotsky seized the legal pretext to defend the Soviet."
           },
           {
             "hint": "October 1917",
@@ -907,7 +907,7 @@
           },
           {
             "hint": "seizure of power",
-            "bullet": "[4.2] By dawn on 25 October, Kerensky fled in a borrowed American Embassy car seeking loyal troops."
+            "bullet": "By dawn on 25 October, Kerensky fled in a borrowed American Embassy car seeking loyal troops."
           }
         ],
         "context": [
@@ -944,7 +944,7 @@
         "passage": [
           {
             "hint": "reasons for success",
-            "bullet": "[5.1] Multiple reasons for their success converged inside Smolny Institute on 25 October 1917."
+            "bullet": "Multiple reasons for their success converged inside Smolny Institute on 25 October 1917."
           },
           {
             "hint": "Sovnarkom",
@@ -956,7 +956,7 @@
           },
           {
             "hint": "reasons for success",
-            "bullet": "[5.2] Third, Lenin’s timing and Trotsky’s Military Revolutionary Committee struck before opposition groups could unite."
+            "bullet": "Third, Lenin’s timing and Trotsky’s Military Revolutionary Committee struck before opposition groups could unite."
           }
         ],
         "context": [
@@ -995,7 +995,7 @@
         "passage": [
           {
             "hint": "Sovnarkom formed",
-            "bullet": "[5.1] On 26 October 1917, Lenin formed a new Bolshevik cabinet called Sovnarkom, the Council of People’s Commissars."
+            "bullet": "On 26 October 1917, Lenin formed a new Bolshevik cabinet called Sovnarkom, the Council of People’s Commissars."
           },
           {
             "hint": "Decrees on Land & Peace",
@@ -1007,7 +1007,7 @@
           },
           {
             "hint": "Sovnarkom formed",
-            "bullet": "[5.2] Simultaneously, the Decree on Land legalised peasant seizures of aristocratic, Crown and Church estates without compensation."
+            "bullet": "Simultaneously, the Decree on Land legalised peasant seizures of aristocratic, Crown and Church estates without compensation."
           }
         ],
         "context": [
@@ -1044,7 +1044,7 @@
         "passage": [
           {
             "hint": "Opposition papers closed",
-            "bullet": "[5.3] Popular decrees came paired with swift removal of political opposition."
+            "bullet": "Popular decrees came paired with swift removal of political opposition."
           },
           {
             "hint": "Kadets banned",
@@ -1056,7 +1056,7 @@
           },
           {
             "hint": "Opposition papers closed",
-            "bullet": "[5.4] On 7 December 1917, Lenin set up the Cheka, a secret political police force headed by Felix Dzerzhinsky."
+            "bullet": "On 7 December 1917, Lenin set up the Cheka, a secret political police force headed by Felix Dzerzhinsky."
           }
         ],
         "context": [
@@ -1093,7 +1093,7 @@
         "passage": [
           {
             "hint": "Nov 1917 free election",
-            "bullet": "[5.5] Having criticised Kerensky for delaying Russia’s democratic elections, Lenin allowed voting for the nationwide Constituent Assembly to go ahead in November 1917."
+            "bullet": "Having criticised Kerensky for delaying Russia’s democratic elections, Lenin allowed voting for the nationwide Constituent Assembly to go ahead in November 1917."
           },
           {
             "hint": "Bolsheviks 24%",
@@ -1105,7 +1105,7 @@
           },
           {
             "hint": "Nov 1917 free election",
-            "bullet": "[5.6] When the Constituent Assembly finally met at the Tauride Palace on 5 January 1918, delegates rejected Lenin’s demand to surrender power to Sovnarkom."
+            "bullet": "When the Constituent Assembly finally met at the Tauride Palace on 5 January 1918, delegates rejected Lenin’s demand to surrender power to Sovnarkom."
           }
         ],
         "context": [
@@ -1142,7 +1142,7 @@
         "passage": [
           {
             "hint": "Brest-Litovsk 3 Mar 1918",
-            "bullet": "[5.7] Lenin’s core reasons for seeking the Treaty of Brest-Litovsk were survival and keeping his promise of peace."
+            "bullet": "Lenin’s core reasons for seeking the Treaty of Brest-Litovsk were survival and keeping his promise of peace."
           },
           {
             "hint": "Lost 34% population",
@@ -1154,7 +1154,7 @@
           },
           {
             "hint": "Brest-Litovsk 3 Mar 1918",
-            "bullet": "[5.8] Signed on 3 March 1918, the terms stripped Russia of huge western lands: Poland, Finland, Ukraine and the Baltic states."
+            "bullet": "Signed on 3 March 1918, the terms stripped Russia of huge western lands: Poland, Finland, Ukraine and the Baltic states."
           }
         ],
         "context": [
@@ -1191,7 +1191,7 @@
         "passage": [
           {
             "hint": "Left SRs quit cabinet",
-            "bullet": "[5.9] Different reactions to the Treaty of Brest-Litovsk split opinion sharply at home and abroad."
+            "bullet": "Different reactions to the Treaty of Brest-Litovsk split opinion sharply at home and abroad."
           },
           {
             "hint": "Allies intervene",
@@ -1203,7 +1203,7 @@
           },
           {
             "hint": "Left SRs quit cabinet",
-            "bullet": "[5.10] Britain, France and other Western Allies condemned Russia’s exit for freeing German divisions for the Western Front."
+            "bullet": "Britain, France and other Western Allies condemned Russia’s exit for freeing German divisions for the Western Front."
           }
         ],
         "context": [
@@ -1242,7 +1242,7 @@
         "passage": [
           {
             "hint": "Whites unite loosely",
-            "bullet": "[6.1] The causes of the Russian Civil War grew out of anger over closing the Constituent Assembly, signing Brest-Litovsk and early grain seizures."
+            "bullet": "The causes of the Russian Civil War grew out of anger over closing the Constituent Assembly, signing Brest-Litovsk and early grain seizures."
           },
           {
             "hint": "Czech Legion seize rail",
@@ -1254,7 +1254,7 @@
           },
           {
             "hint": "Whites unite loosely",
-            "bullet": "[6.2] Alongside Reds and Whites stood regional peasant armies called the Greens, who fought both sides to stop men and grain being taken from villages."
+            "bullet": "Alongside Reds and Whites stood regional peasant armies called the Greens, who fought both sides to stop men and grain being taken from villages."
           }
         ],
         "context": [
@@ -1291,7 +1291,7 @@
         "passage": [
           {
             "hint": "Mobile rail front",
-            "bullet": "[6.3] Unlike First World War trench deadlock, the Civil War’s nature was brutal, fast-moving and fought along railway corridors by cavalry and armoured trains."
+            "bullet": "Unlike First World War trench deadlock, the Civil War’s nature was brutal, fast-moving and fought along railway corridors by cavalry and armoured trains."
           },
           {
             "hint": "Both sides commit atrocities",
@@ -1303,7 +1303,7 @@
           },
           {
             "hint": "Mobile rail front",
-            "bullet": "[6.4] Foreign intervention complicated the war as Britain, France, Japan and the United States sent troops, artillery and money to the Whites."
+            "bullet": "Foreign intervention complicated the war as Britain, France, Japan and the United States sent troops, artillery and money to the Whites."
           }
         ],
         "context": [
@@ -1340,7 +1340,7 @@
         "passage": [
           {
             "hint": "5m conscripts",
-            "bullet": "[6.5] Appointed Commissar for War in March 1918, Leon Trotsky rebuilt chaotic Red Guards into a five-million-strong conscript Red Army."
+            "bullet": "Appointed Commissar for War in March 1918, Leon Trotsky rebuilt chaotic Red Guards into a five-million-strong conscript Red Army."
           },
           {
             "hint": "Ex-tsarist officers",
@@ -1352,7 +1352,7 @@
           },
           {
             "hint": "Armoured train HQ",
-            "bullet": "[6.6] Trotsky restored traditional ranks, harsh discipline and execution for desertion—even ordering every tenth man shot in fleeing units."
+            "bullet": "Trotsky restored traditional ranks, harsh discipline and execution for desertion—even ordering every tenth man shot in fleeing units."
           }
         ],
         "context": [
@@ -1389,7 +1389,7 @@
         "passage": [
           {
             "hint": "Central rail hub",
-            "bullet": "[6.7] Geography and unity gave Lenin decisive reasons for Bolshevik victory."
+            "bullet": "Geography and unity gave Lenin decisive reasons for Bolshevik victory."
           },
           {
             "hint": "Industrial factories",
@@ -1401,7 +1401,7 @@
           },
           {
             "hint": "Peasant hostility",
-            "bullet": "[6.8] Conversely, White defeat flowed from bitter disunity and social blindness."
+            "bullet": "Conversely, White defeat flowed from bitter disunity and social blindness."
           }
         ],
         "context": [
@@ -1438,7 +1438,7 @@
         "passage": [
           {
             "hint": "Empire shattered",
-            "bullet": "[6.9] By November 1920, Baron Wrangel’s surviving White forces evacuated Crimea, sealing Communist survival across Russia by 1921."
+            "bullet": "By November 1920, Baron Wrangel’s surviving White forces evacuated Crimea, sealing Communist survival across Russia by 1921."
           },
           {
             "hint": "Economy ruined",
@@ -1450,7 +1450,7 @@
           },
           {
             "hint": "Militarised state",
-            "bullet": "[6.10] Politically, the Civil War transformed the Bolsheviks into a hardened military dictatorship accustomed to ruling by force and decree."
+            "bullet": "Politically, the Civil War transformed the Bolsheviks into a hardened military dictatorship accustomed to ruling by force and decree."
           }
         ],
         "context": [
@@ -1489,7 +1489,7 @@
         "passage": [
           {
             "hint": "Romanovs shot July 1918",
-            "bullet": "[7.1] As Czech Legion forces neared Yekaterinburg in July 1918, local Bolsheviks feared White rescue of a monarchist symbol."
+            "bullet": "As Czech Legion forces neared Yekaterinburg in July 1918, local Bolsheviks feared White rescue of a monarchist symbol."
           },
           {
             "hint": "Kaplan shoots Lenin",
@@ -1501,7 +1501,7 @@
           },
           {
             "hint": "Romanovs shot July 1918",
-            "bullet": "[7.2] Six weeks later, Socialist Revolutionary Fanny Kaplan shot and wounded Lenin in Moscow, while Petrograd Cheka chief Uritsky was murdered."
+            "bullet": "Six weeks later, Socialist Revolutionary Fanny Kaplan shot and wounded Lenin in Moscow, while Petrograd Cheka chief Uritsky was murdered."
           }
         ],
         "context": [
@@ -1538,7 +1538,7 @@
         "passage": [
           {
             "hint": "Grain requisitioning",
-            "bullet": "[7.3] By summer 1918, losing Ukraine at Brest-Litovsk and surging inflation threatened hunger in cities and the Red Army."
+            "bullet": "By summer 1918, losing Ukraine at Brest-Litovsk and surging inflation threatened hunger in cities and the Red Army."
           },
           {
             "hint": "Factories nationalised",
@@ -1550,7 +1550,7 @@
           },
           {
             "hint": "Rationing",
-            "bullet": "[7.4] Under War Communism, the state nationalised factories, banned strikes and forced labour brigades."
+            "bullet": "Under War Communism, the state nationalised factories, banned strikes and forced labour brigades."
           }
         ],
         "context": [
@@ -1587,7 +1587,7 @@
         "passage": [
           {
             "hint": "Peasants hid grain",
-            "bullet": "[7.5] Although War Communism fed Red soldiers, its effects and bitter unpopularity nearly toppled the Bolsheviks."
+            "bullet": "Although War Communism fed Red soldiers, its effects and bitter unpopularity nearly toppled the Bolsheviks."
           },
           {
             "hint": "1921 Volga famine",
@@ -1599,7 +1599,7 @@
           },
           {
             "hint": "Worker strikes",
-            "bullet": "[7.6] Severe drought then struck the Volga basin in 1921, cutting harvests below half of pre-war norms."
+            "bullet": "Severe drought then struck the Volga basin in 1921, cutting harvests below half of pre-war norms."
           }
         ],
         "context": [
@@ -1636,7 +1636,7 @@
         "passage": [
           {
             "hint": "\"Soviets without Bolsheviks\"",
-            "bullet": "[7.7] The sharpest shock struck in March 1921 at the island naval base of Kronstadt outside Petrograd."
+            "bullet": "The sharpest shock struck in March 1921 at the island naval base of Kronstadt outside Petrograd."
           },
           {
             "hint": "60,000 Reds storm ice",
@@ -1648,7 +1648,7 @@
           },
           {
             "hint": "\"Soviets without Bolsheviks\"",
-            "bullet": "[7.8] The Kronstadt Mutiny demanded secret Soviet elections, socialist free speech and an end to grain requisitioning—\"Soviets without Bolsheviks\"."
+            "bullet": "The Kronstadt Mutiny demanded secret Soviet elections, socialist free speech and an end to grain requisitioning—\"Soviets without Bolsheviks\"."
           }
         ],
         "context": [
@@ -1685,7 +1685,7 @@
         "passage": [
           {
             "hint": "Politburo inner cabinet",
-            "bullet": "[7.9] Beneath all crises lay growing centralisation of Soviet government."
+            "bullet": "Beneath all crises lay growing centralisation of Soviet government."
           },
           {
             "hint": "Ban on factions 1921",
@@ -1697,7 +1697,7 @@
           },
           {
             "hint": "Politburo inner cabinet",
-            "bullet": "[7.10] Central Party control absorbed former borderlands through the formal creation of the USSR —the Union of Soviet Socialist Republics—in December 1922."
+            "bullet": "Central Party control absorbed former borderlands through the formal creation of the USSR —the Union of Soviet Socialist Republics—in December 1922."
           }
         ],
         "context": [
@@ -1736,7 +1736,7 @@
         "passage": [
           {
             "hint": "Requisitions scrapped",
-            "bullet": "[8.1] Lenin’s core reasons for launching the New Economic Policy in March 1921 were stark survival after Tambov, Petrograd strikes and the Kronstadt Mutiny."
+            "bullet": "Lenin’s core reasons for launching the New Economic Policy in March 1921 were stark survival after Tambov, Petrograd strikes and the Kronstadt Mutiny."
           },
           {
             "hint": "Tax in kind",
@@ -1748,7 +1748,7 @@
           },
           {
             "hint": "State keeps heights",
-            "bullet": "[8.2] Under the NEP, armed grain requisitioning stopped immediately."
+            "bullet": "Under the NEP, armed grain requisitioning stopped immediately."
           }
         ],
         "context": [
@@ -1785,7 +1785,7 @@
         "passage": [
           {
             "hint": "Grain harvests recover",
-            "bullet": "[8.3] The NEP brought rapid effects on the economy."
+            "bullet": "The NEP brought rapid effects on the economy."
           },
           {
             "hint": "Nepmen traders",
@@ -1797,7 +1797,7 @@
           },
           {
             "hint": "Kulaks reappear",
-            "bullet": "[8.4] Different reactions divided Soviet cities and Party members."
+            "bullet": "Different reactions divided Soviet cities and Party members."
           }
         ],
         "context": [
@@ -1834,7 +1834,7 @@
         "passage": [
           {
             "hint": "Easy divorce",
-            "bullet": "[8.5] Early Bolshevik social changes brought dramatic legal gains for women."
+            "bullet": "Early Bolshevik social changes brought dramatic legal gains for women."
           },
           {
             "hint": "Abortion legalised",
@@ -1846,7 +1846,7 @@
           },
           {
             "hint": "Muslim Hujum clashes",
-            "bullet": "[8.6] Led by Aleksandra Kollontai and Inessa Armand, Zhenotdel trained female delegates and campaigned for equal rights up to 1924."
+            "bullet": "Led by Aleksandra Kollontai and Inessa Armand, Zhenotdel trained female delegates and campaigned for equal rights up to 1924."
           }
         ],
         "context": [
@@ -1883,7 +1883,7 @@
         "passage": [
           {
             "hint": "1919 Likbez decree",
-            "bullet": "[8.7] Education Commissar Anatoly Lunacharsky declared that citizens who could not read could not build socialism."
+            "bullet": "Education Commissar Anatoly Lunacharsky declared that citizens who could not read could not build socialism."
           },
           {
             "hint": "Free schools",
@@ -1895,7 +1895,7 @@
           },
           {
             "hint": "Young Pioneers 1922",
-            "bullet": "[8.8] In education, Sovnarkom scrapped fees, banned corporal punishment and introduced mixed co-educational schools."
+            "bullet": "In education, Sovnarkom scrapped fees, banned corporal punishment and introduced mixed co-educational schools."
           }
         ],
         "context": [
@@ -1932,7 +1932,7 @@
         "passage": [
           {
             "hint": "Lenin backed cinema",
-            "bullet": "[8.9] Early Bolshevik culture combined experimental art with persuasive propaganda called Agitprop."
+            "bullet": "Early Bolshevik culture combined experimental art with persuasive propaganda called Agitprop."
           },
           {
             "hint": "Agitprop trains",
@@ -1944,7 +1944,7 @@
           },
           {
             "hint": "1922 Glavlit censorship",
-            "bullet": "[8.10] Lunacharsky protected writers and theatres provided they did not attack Soviet rule."
+            "bullet": "Lunacharsky protected writers and theatres provided they did not attack Soviet rule."
           }
         ],
         "context": [
@@ -1983,7 +1983,7 @@
         "passage": [
           {
             "hint": "No clear heir",
-            "bullet": "[9.1] After suffering strokes from 1922, Vladimir Lenin died in January 1924 without a legal heir, sparking a fierce struggle for power."
+            "bullet": "After suffering strokes from 1922, Vladimir Lenin died in January 1924 without a legal heir, sparking a fierce struggle for power."
           },
           {
             "hint": "Testament attacks all rivals",
@@ -1995,7 +1995,7 @@
           },
           {
             "hint": "No clear heir",
-            "bullet": "[9.2] Yet Lenin’s Testament also criticised Trotsky’s overconfidence and recalled Kamenev and Zinoviev’s hesitation during October 1917."
+            "bullet": "Yet Lenin’s Testament also criticised Trotsky’s overconfidence and recalled Kamenev and Zinoviev’s hesitation during October 1917."
           }
         ],
         "context": [
@@ -2032,7 +2032,7 @@
         "passage": [
           {
             "hint": "Trotsky’s pride",
-            "bullet": "[9.3] Each Politburo rival brought sharp contrasts."
+            "bullet": "Each Politburo rival brought sharp contrasts."
           },
           {
             "hint": "Stalin’s Lenin Enrolment",
@@ -2081,7 +2081,7 @@
         "passage": [
           {
             "hint": "Triumvirate attacks Trotsky",
-            "bullet": "[9.5] To block Trotsky first, Stalin formed the \"Triumvirate\" with Kamenev and Zinoviev."
+            "bullet": "To block Trotsky first, Stalin formed the \"Triumvirate\" with Kamenev and Zinoviev."
           },
           {
             "hint": "Socialism in One Country",
@@ -2093,7 +2093,7 @@
           },
           {
             "hint": "Triumvirate attacks Trotsky",
-            "bullet": "[9.6] Stalin painted himself as Lenin’s modest pupil while exposing Trotsky’s earlier 1913 letters attacking Lenin."
+            "bullet": "Stalin painted himself as Lenin’s modest pupil while exposing Trotsky’s earlier 1913 letters attacking Lenin."
           }
         ],
         "context": [
@@ -2130,7 +2130,7 @@
         "passage": [
           {
             "hint": "Stalin allies with Bukharin",
-            "bullet": "[9.7] With Trotsky sidelined, Kamenev and Zinoviev grew alarmed by Stalin’s control over Moscow delegates."
+            "bullet": "With Trotsky sidelined, Kamenev and Zinoviev grew alarmed by Stalin’s control over Moscow delegates."
           },
           {
             "hint": "Left allies too late",
@@ -2142,7 +2142,7 @@
           },
           {
             "hint": "Stalin allies with Bukharin",
-            "bullet": "[9.8] Presenting himself as a moderate guardian of Lenin’s NEP, Stalin used Party branches and secret police pressure to block Opposition meetings."
+            "bullet": "Presenting himself as a moderate guardian of Lenin’s NEP, Stalin used Party branches and secret police pressure to block Opposition meetings."
           }
         ],
         "context": [
@@ -2179,7 +2179,7 @@
         "passage": [
           {
             "hint": "1928 grain crisis",
-            "bullet": "[9.9] In 1928, a serious grain procurement crisis struck as peasants hoarded harvests over low prices."
+            "bullet": "In 1928, a serious grain procurement crisis struck as peasants hoarded harvests over low prices."
           },
           {
             "hint": "Stalin adopts fast industry",
@@ -2191,7 +2191,7 @@
           },
           {
             "hint": "Dictatorship by Dec 1929",
-            "bullet": "[9.10] Backed by young Central Committee nominees from his Secretariat, Stalin expelled Bukharin, Rykov and Tomsky from the Politburo in 1929, sealing the removal of rivals for the leadership in 1924–28."
+            "bullet": "Backed by young Central Committee nominees from his Secretariat, Stalin expelled Bukharin, Rykov and Tomsky from the Politburo in 1929, sealing the removal of rivals for the leadership in 1924–28."
           }
         ],
         "context": [
@@ -2230,7 +2230,7 @@
         "passage": [
           {
             "hint": "1934 Congress votes",
-            "bullet": "[10.1] By 1934, Stalin’s harsh policies had caused deep hidden discontent."
+            "bullet": "By 1934, Stalin’s harsh policies had caused deep hidden discontent."
           },
           {
             "hint": "Kirov shot Dec 1934",
@@ -2242,7 +2242,7 @@
           },
           {
             "hint": "1934 Congress votes",
-            "bullet": "[10.2] Stalin’s reasons for launching the purges mixed paranoia, fear of Hitler’s Nazi Germany and blaming \"wreckers\" when factory targets failed."
+            "bullet": "Stalin’s reasons for launching the purges mixed paranoia, fear of Hitler’s Nazi Germany and blaming \"wreckers\" when factory targets failed."
           }
         ],
         "context": [
@@ -2279,7 +2279,7 @@
         "passage": [
           {
             "hint": "1936 Trial of 16",
-            "bullet": "[10.3] The most public theatre of the terror lay in three show trials in Moscow between August 1936 and March 1938."
+            "bullet": "The most public theatre of the terror lay in three show trials in Moscow between August 1936 and March 1938."
           },
           {
             "hint": "Torture & family threats",
@@ -2291,7 +2291,7 @@
           },
           {
             "hint": "Bukharin shot 1938",
-            "bullet": "[10.4] Subsequent trials destroyed senior managers in 1937 and Lenin’s close ally Nikolai Bukharin in 1938."
+            "bullet": "Subsequent trials destroyed senior managers in 1937 and Lenin’s close ally Nikolai Bukharin in 1938."
           }
         ],
         "context": [
@@ -2328,7 +2328,7 @@
         "passage": [
           {
             "hint": "Black Marias at night",
-            "bullet": "[10.5] Behind the courtroom theatre stood the apparatus of terror: the NKVD."
+            "bullet": "Behind the courtroom theatre stood the apparatus of terror: the NKVD."
           },
           {
             "hint": "Arrest quotas",
@@ -2340,7 +2340,7 @@
           },
           {
             "hint": "Neighbours inform",
-            "bullet": "[10.6] The USSR became an inescapable police state."
+            "bullet": "The USSR became an inescapable police state."
           }
         ],
         "context": [
@@ -2422,7 +2422,7 @@
         "passage": [
           {
             "hint": "Gulag slavery",
-            "bullet": "[10.9] Survivors of firing squads poured into brutal NKVD labour camps collectively known as the Gulag."
+            "bullet": "Survivors of firing squads poured into brutal NKVD labour camps collectively known as the Gulag."
           },
           {
             "hint": "Kolyma & Vorkuta",
@@ -2434,7 +2434,7 @@
           },
           {
             "hint": "Total conformity",
-            "bullet": "[10.10] By late 1938, terror threatened to wreck railways and defence, so Stalin made Yezhov his scapegoat and brought in Lavrentiy Beria."
+            "bullet": "By late 1938, terror threatened to wreck railways and defence, so Stalin made Yezhov his scapegoat and brought in Lavrentiy Beria."
           }
         ],
         "context": [
@@ -2473,7 +2473,7 @@
         "passage": [
           {
             "hint": "Pravda & Izvestia",
-            "bullet": "[11.1] Propaganda, strict censorship and total state control over the media formed the persuasive twin to NKVD terror across Soviet life."
+            "bullet": "Propaganda, strict censorship and total state control over the media formed the persuasive twin to NKVD terror across Soviet life."
           },
           {
             "hint": "Glavlit pre-censors",
@@ -2485,7 +2485,7 @@
           },
           {
             "hint": "Banned foreign radio",
-            "bullet": "[11.2] Across factory canteens, city squares and collective farms, wired loudspeakers broadcast stirring marches and official economic boasts."
+            "bullet": "Across factory canteens, city squares and collective farms, wired loudspeakers broadcast stirring marches and official economic boasts."
           }
         ],
         "context": [
@@ -2522,7 +2522,7 @@
         "passage": [
           {
             "hint": "1932 Unions",
-            "bullet": "[11.3] Stalin ended 1920s avant-garde experimentation in April 1932, forcing creators into state-controlled Soviet unions."
+            "bullet": "Stalin ended 1920s avant-garde experimentation in April 1932, forcing creators into state-controlled Soviet unions."
           },
           {
             "hint": "Socialist realism rule",
@@ -2534,7 +2534,7 @@
           },
           {
             "hint": "Dissident artists arrested",
-            "bullet": "[11.4] Maxim Gorky’s Writers’ Union praised novels about selfless steelworkers hitting targets."
+            "bullet": "Maxim Gorky’s Writers’ Union praised novels about selfless steelworkers hitting targets."
           }
         ],
         "context": [
@@ -2571,7 +2571,7 @@
         "passage": [
           {
             "hint": "League of Militant Godless",
-            "bullet": "[11.5] Stalin intensified Lenin’s drive against religion across the USSR, branding churches \"outposts of kulak opposition\"."
+            "bullet": "Stalin intensified Lenin’s drive against religion across the USSR, branding churches \"outposts of kulak opposition\"."
           },
           {
             "hint": "Bells melted",
@@ -2583,7 +2583,7 @@
           },
           {
             "hint": "Mosques shut",
-            "bullet": "[11.6] Persecution struck Orthodox Christians, Muslims and Jews alike across every region."
+            "bullet": "Persecution struck Orthodox Christians, Muslims and Jews alike across every region."
           }
         ],
         "context": [
@@ -2620,7 +2620,7 @@
         "passage": [
           {
             "hint": "Secret universal vote",
-            "bullet": "[11.7] Right as the Moscow Show Trials began in December 1936, Moscow unveiled the New Constitution of 1936 —nicknamed the \"Stalin Constitution\"."
+            "bullet": "Right as the Moscow Show Trials began in December 1936, Moscow unveiled the New Constitution of 1936 —nicknamed the \"Stalin Constitution\"."
           },
           {
             "hint": "Free speech guaranteed",
@@ -2632,7 +2632,7 @@
           },
           {
             "hint": "Purges raged on",
-            "bullet": "[11.8] In reality, the 1936 Constitution was careful showcase propaganda aimed at admiring Western anti-fascists."
+            "bullet": "In reality, the 1936 Constitution was careful showcase propaganda aimed at admiring Western anti-fascists."
           }
         ],
         "context": [
@@ -2669,7 +2669,7 @@
         "passage": [
           {
             "hint": "“Great Leader & Teacher”",
-            "bullet": "[11.9] The true meaning of the Cult of Stalin lay in turning one dictator into an infallible father figure—hailed as \"Great Leader\" and \"Best Friend of Children\"."
+            "bullet": "The true meaning of the Cult of Stalin lay in turning one dictator into an infallible father figure—hailed as \"Great Leader\" and \"Best Friend of Children\"."
           },
           {
             "hint": "Towns named Stalingrad",
@@ -2677,7 +2677,7 @@
           },
           {
             "hint": "Giant banners",
-            "bullet": "[11.10] How the Cult of Stalin was achieved blended censorship with older traditions of revering a protective \"Little Father Tsar\"."
+            "bullet": "How the Cult of Stalin was achieved blended censorship with older traditions of revering a protective \"Little Father Tsar\"."
           },
           {
             "hint": "Genuine gratitude",
@@ -2720,7 +2720,7 @@
         "passage": [
           {
             "hint": "1932 curricula return",
-            "bullet": "[12.1] Stalin sharply overhauled Soviet education, reversing 1920s permissive classrooms to train reliable engineers and loyal citizens."
+            "bullet": "Stalin sharply overhauled Soviet education, reversing 1920s permissive classrooms to train reliable engineers and loyal citizens."
           },
           {
             "hint": "School uniforms & exams",
@@ -2732,7 +2732,7 @@
           },
           {
             "hint": "“Thank you Stalin”",
-            "bullet": "[12.2] Yet every subject carried heavy ideological weight and strict censorship."
+            "bullet": "Yet every subject carried heavy ideological weight and strict censorship."
           }
         ],
         "context": [
@@ -2769,7 +2769,7 @@
         "passage": [
           {
             "hint": "10m+ Pioneers",
-            "bullet": "[12.3] Outside school, children aged 10–15 wore red scarves inside the Young Pioneers."
+            "bullet": "Outside school, children aged 10–15 wore red scarves inside the Young Pioneers."
           },
           {
             "hint": "Komsomol shock brigades",
@@ -2781,7 +2781,7 @@
           },
           {
             "hint": "Watch elders",
-            "bullet": "[12.4] However, Komsomol brigades also acted as ideological shock troops under Stalinism—bullying priests and policing factories."
+            "bullet": "However, Komsomol brigades also acted as ideological shock troops under Stalinism—bullying priests and policing factories."
           }
         ],
         "context": [
@@ -2818,7 +2818,7 @@
         "passage": [
           {
             "hint": "1938 Short Course",
-            "bullet": "[12.5] Once Stalin arrested and shot most of Lenin’s 1917 Politburo, old schoolbooks and archival pictures suddenly looked embarrassing."
+            "bullet": "Once Stalin arrested and shot most of Lenin’s 1917 Politburo, old schoolbooks and archival pictures suddenly looked embarrassing."
           },
           {
             "hint": "Trotsky erased",
@@ -2830,7 +2830,7 @@
           },
           {
             "hint": "Library purges",
-            "bullet": "[12.6] In 1938, Moscow published Stalin’s personal textbook: History of the Communist Party, selling forty million copies."
+            "bullet": "In 1938, Moscow published Stalin’s personal textbook: History of the Communist Party, selling forty million copies."
           }
         ],
         "context": [
@@ -2867,7 +2867,7 @@
         "passage": [
           {
             "hint": "Self-censorship",
-            "bullet": "[12.7] Beneath roaring rallies, ordinary citizens learned careful self-censorship."
+            "bullet": "Beneath roaring rallies, ordinary citizens learned careful self-censorship."
           },
           {
             "hint": "Diary codes",
@@ -2879,7 +2879,7 @@
           },
           {
             "hint": "Surviving daily fears",
-            "bullet": "[12.8] Yet recently opened 1930s diaries reveal mixed mindsets rather than blind loyalty."
+            "bullet": "Yet recently opened 1930s diaries reveal mixed mindsets rather than blind loyalty."
           }
         ],
         "context": [
@@ -2916,7 +2916,7 @@
         "passage": [
           {
             "hint": "NKVD stick",
-            "bullet": "[12.9] By 1941, Stalin’s dictatorship stood unchallenged because fear, illusion and opportunity reinforced each other."
+            "bullet": "By 1941, Stalin’s dictatorship stood unchallenged because fear, illusion and opportunity reinforced each other."
           },
           {
             "hint": "Censorship filter",
@@ -2928,7 +2928,7 @@
           },
           {
             "hint": "Ready for 1941 shock",
-            "bullet": "[12.10] Simultaneously, Moscow offered loyal workers rapid upward mobility through literacy, technical colleges and vacated purged posts."
+            "bullet": "Simultaneously, Moscow offered loyal workers rapid upward mobility through literacy, technical colleges and vacated purged posts."
           }
         ],
         "context": [
@@ -3012,7 +3012,7 @@
         "passage": [
           {
             "hint": "Kolkhoz quotas first",
-            "bullet": "[13.3] The organisation of collectives relied on fierce coercion."
+            "bullet": "The organisation of collectives relied on fierce coercion."
           },
           {
             "hint": "25,000ers sent",
@@ -3024,7 +3024,7 @@
           },
           {
             "hint": "Internal passports",
-            "bullet": "[13.4] On a kolkhoz, state grain quotas always came first while families shared leftover workday pay."
+            "bullet": "On a kolkhoz, state grain quotas always came first while families shared leftover workday pay."
           }
         ],
         "context": [
@@ -3061,7 +3061,7 @@
         "passage": [
           {
             "hint": "Dekulakisation",
-            "bullet": "[13.5] To frighten hesitant villagers, Stalin launched a ruthless attack on the kulaks in December 1929, ordering them liquidated as a class."
+            "bullet": "To frighten hesitant villagers, Stalin launched a ruthless attack on the kulaks in December 1929, ordering them liquidated as a class."
           },
           {
             "hint": "1.8m+ deported",
@@ -3073,7 +3073,7 @@
           },
           {
             "hint": "Best farmers lost",
-            "bullet": "[13.6] OGPU squads smashed doors, stripped families of warm coats and shot resisters."
+            "bullet": "OGPU squads smashed doors, stripped families of warm coats and shot resisters."
           }
         ],
         "context": [
@@ -3110,7 +3110,7 @@
         "passage": [
           {
             "hint": "Bab’i Bunty riots",
-            "bullet": "[13.7] Collectivisation faced widespread opposition across Soviet villages."
+            "bullet": "Collectivisation faced widespread opposition across Soviet villages."
           },
           {
             "hint": "Livestock halved",
@@ -3122,7 +3122,7 @@
           },
           {
             "hint": "1930 pause",
-            "bullet": "[13.8] Most devastatingly, peasants butchered their animals rather than surrender them unpaid."
+            "bullet": "Most devastatingly, peasants butchered their animals rather than surrender them unpaid."
           }
         ],
         "context": [
@@ -3206,7 +3206,7 @@
         "passage": [
           {
             "hint": "War fear",
-            "bullet": "[14.1] Stalin’s urgent motives for rapid industrialisation blended military survival with the failings of the NEP."
+            "bullet": "Stalin’s urgent motives for rapid industrialisation blended military survival with the failings of the NEP."
           },
           {
             "hint": "Build socialism",
@@ -3214,7 +3214,7 @@
           },
           {
             "hint": "Catch West",
-            "bullet": "In 1931 Stalin warned: \"We are fifty or a hundred years behind advanced countries—catch up in ten years or they crush us.\" [14.2] Economically, \"Socialism in One Country\" needed steel, tractors and tanks made at home without capitalist loans."
+            "bullet": "In 1931 Stalin warned: \"We are fifty or a hundred years behind advanced countries—catch up in ten years or they crush us.\" Economically, \"Socialism in One Country\" needed steel, tractors and tanks made at home without capitalist loans."
           },
           {
             "hint": "End NEP dependence",
@@ -3255,7 +3255,7 @@
         "passage": [
           {
             "hint": "Gosplan targets",
-            "bullet": "[14.3] Rather than letting prices guide output, Moscow empowered central agency Gosplan to run three Five-Year Plans."
+            "bullet": "Rather than letting prices guide output, Moscow empowered central agency Gosplan to run three Five-Year Plans."
           },
           {
             "hint": "1st Plan 1928–32",
@@ -3267,7 +3267,7 @@
           },
           {
             "hint": "3rd Plan 1938–41 arms",
-            "bullet": "[14.4] The First Plan prioritised heavy foundations: coal, iron, steel and oil."
+            "bullet": "The First Plan prioritised heavy foundations: coal, iron, steel and oil."
           }
         ],
         "context": [
@@ -3304,7 +3304,7 @@
         "passage": [
           {
             "hint": "Steel & coal surge 4x",
-            "bullet": "[14.5] By crude output, the Five-Year Plans achieved remarkable successes."
+            "bullet": "By crude output, the Five-Year Plans achieved remarkable successes."
           },
           {
             "hint": "Magnitogorsk city",
@@ -3316,7 +3316,7 @@
           },
           {
             "hint": "Eastern war base",
-            "bullet": "[14.6] Iconic cities and dams sprang from bare steppe: Magnitogorsk steelworks in the Urals, Kuznetsk coal mines and the giant Dnieproges hydroelectric dam."
+            "bullet": "Iconic cities and dams sprang from bare steppe: Magnitogorsk steelworks in the Urals, Kuznetsk coal mines and the giant Dnieproges hydroelectric dam."
           }
         ],
         "context": [
@@ -3353,7 +3353,7 @@
         "passage": [
           {
             "hint": "Consumer scarcity",
-            "bullet": "[14.7] Yet behind booming Five-Year Plan totals lay major failures."
+            "bullet": "Yet behind booming Five-Year Plan totals lay major failures."
           },
           {
             "hint": "Shoddy goods",
@@ -3365,7 +3365,7 @@
           },
           {
             "hint": "Belomor & Gulag cost",
-            "bullet": "[14.8] Megaprojects also relied heavily on lethal Gulag forced labour."
+            "bullet": "Megaprojects also relied heavily on lethal Gulag forced labour."
           }
         ],
         "context": [
@@ -3402,7 +3402,7 @@
         "passage": [
           {
             "hint": "102 tonnes in one shift",
-            "bullet": "[14.9] In August 1935, Donbas miner Alexei Stakhanov allegedly cut 102 tonnes of coal in one six-hour shift—fourteen times his normal quota."
+            "bullet": "In August 1935, Donbas miner Alexei Stakhanov allegedly cut 102 tonnes of coal in one six-hour shift—fourteen times his normal quota."
           },
           {
             "hint": "Higher pay & flats",
@@ -3414,7 +3414,7 @@
           },
           {
             "hint": "Shopfloor anger",
-            "bullet": "[14.10] Privately, extra helpers cleared coal behind Stakhanov during a staged publicity shift."
+            "bullet": "Privately, extra helpers cleared coal behind Stakhanov during a staged publicity shift."
           }
         ],
         "context": [
@@ -3453,7 +3453,7 @@
         "passage": [
           {
             "hint": "Kommunalki rooms",
-            "bullet": "[15.1] Between 1926 and 1939, the USSR’s urban population doubled as twenty million peasants moved into expanding towns."
+            "bullet": "Between 1926 and 1939, the USSR’s urban population doubled as twenty million peasants moved into expanding towns."
           },
           {
             "hint": "Magnitogorsk mud huts",
@@ -3465,7 +3465,7 @@
           },
           {
             "hint": "Queue culture",
-            "bullet": "[15.2] In brand-new steel towns like Magnitogorsk, families endured freezing wooden tents and mud barracks without running water."
+            "bullet": "In brand-new steel towns like Magnitogorsk, families endured freezing wooden tents and mud barracks without running water."
           }
         ],
         "context": [
@@ -3502,7 +3502,7 @@
         "passage": [
           {
             "hint": "1932 internal passport",
-            "bullet": "[15.3] Early working conditions mixed full employment with exhausting hours and strict control."
+            "bullet": "Early working conditions mixed full employment with exhausting hours and strict control."
           },
           {
             "hint": "Work books 1938",
@@ -3514,7 +3514,7 @@
           },
           {
             "hint": "7-day shifts",
-            "bullet": "[15.4] Workplace penalties grew tougher as European war approached."
+            "bullet": "Workplace penalties grew tougher as European war approached."
           }
         ],
         "context": [
@@ -3551,7 +3551,7 @@
         "passage": [
           {
             "hint": "No passports for peasants",
-            "bullet": "[15.5] Harsh as towns felt, life in the countryside remained far worse, leaving peasants second-class citizens."
+            "bullet": "Harsh as towns felt, life in the countryside remained far worse, leaving peasants second-class citizens."
           },
           {
             "hint": "Workday tallies",
@@ -3559,7 +3559,7 @@
           },
           {
             "hint": "Mud roads",
-            "bullet": "[15.6] Villagers received no fixed wages—only leftover grain after state quotas and tractor fees."
+            "bullet": "Villagers received no fixed wages—only leftover grain after state quotas and tractor fees."
           },
           {
             "hint": "Private cottage plots",
@@ -3645,7 +3645,7 @@
         "passage": [
           {
             "hint": "1935 Moscow Metro",
-            "bullet": "[15.9] Balancing harsh shortages, Stalin’s regime delivered genuine public welfare gains in cities."
+            "bullet": "Balancing harsh shortages, Stalin’s regime delivered genuine public welfare gains in cities."
           },
           {
             "hint": "Doctors & clinics x3",
@@ -3657,7 +3657,7 @@
           },
           {
             "hint": "Parks & clubs",
-            "bullet": "[15.10] Everyday urban leisure expanded via factory sports halls, cheap cinema and subsidised Crimean health passes."
+            "bullet": "Everyday urban leisure expanded via factory sports halls, cheap cinema and subsidised Crimean health passes."
           }
         ],
         "context": [
@@ -3696,7 +3696,7 @@
         "passage": [
           {
             "hint": "1930 Zhenotdel closed",
-            "bullet": "[16.1] By the early 1930s, easy Bolshevik divorces, crowded flats and famine left homeless orphans roaming streets as birth rates plunged."
+            "bullet": "By the early 1930s, easy Bolshevik divorces, crowded flats and famine left homeless orphans roaming streets as birth rates plunged."
           },
           {
             "hint": "1936 abortion ban",
@@ -3708,7 +3708,7 @@
           },
           {
             "hint": "Motherhood medals",
-            "bullet": "[16.2] Unveiled in June 1936, Stalin’s Family Code outlawed abortion except for severe medical danger."
+            "bullet": "Unveiled in June 1936, Stalin’s Family Code outlawed abortion except for severe medical danger."
           }
         ],
         "context": [
@@ -3745,7 +3745,7 @@
         "passage": [
           {
             "hint": "13m women waged by 1940",
-            "bullet": "[16.3] Economically, Stalinism transformed women’s employment dramatically across every city."
+            "bullet": "Economically, Stalinism transformed women’s employment dramatically across every city."
           },
           {
             "hint": "43% workforce",
@@ -3757,7 +3757,7 @@
           },
           {
             "hint": "Double shift at home",
-            "bullet": "[16.4] Heroines like tractor driver Pasha Angelina became national stars, yet managers still paid women less in lower-grade textile or cleaning roles."
+            "bullet": "Heroines like tractor driver Pasha Angelina became national stars, yet managers still paid women less in lower-grade textile or cleaning roles."
           }
         ],
         "context": [
@@ -3839,7 +3839,7 @@
         "passage": [
           {
             "hint": "Korenizatsiya reversed",
-            "bullet": "[16.7] During the 1920s, Lenin’s Korenizatsiya encouraged minority languages and schools across republics."
+            "bullet": "During the 1920s, Lenin’s Korenizatsiya encouraged minority languages and schools across republics."
           },
           {
             "hint": "Ukrainian purge",
@@ -3847,7 +3847,7 @@
           },
           {
             "hint": "1938 Russian forced",
-            "bullet": "[16.8] Following the 1932–33 Ukrainian Holodomor, Moscow attacked minority pride as \"bourgeois nationalism\"."
+            "bullet": "Following the 1932–33 Ukrainian Holodomor, Moscow attacked minority pride as \"bourgeois nationalism\"."
           },
           {
             "hint": "Mosque & school cuts",
@@ -3888,7 +3888,7 @@
         "passage": [
           {
             "hint": "1937 Koreans deported",
-            "bullet": "[16.9] Between 1935 and 1941, Stalin widened terror to entire ethnic border communities."
+            "bullet": "Between 1935 and 1941, Stalin widened terror to entire ethnic border communities."
           },
           {
             "hint": "172,000 exiled",
@@ -3900,7 +3900,7 @@
           },
           {
             "hint": "1939–41 Baltic purges",
-            "bullet": "[16.10] Simultaneously, 1937–38 NKVD \"National Operations\" hunted Poles, Germans, Finns, Latvians and Estonians—shooting over 110,000 ethnic Poles simply by heritage."
+            "bullet": "Simultaneously, 1937–38 NKVD \"National Operations\" hunted Poles, Germans, Finns, Latvians and Estonians—shooting over 110,000 ethnic Poles simply by heritage."
           }
         ],
         "context": [
@@ -3933,5 +3933,6 @@
         "question_hash": "5641b7858e"
       }
     ]
-  }
+  },
+  "plain_english_verified": true
 }

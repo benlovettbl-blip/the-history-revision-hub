@@ -5,7 +5,10 @@
   "courseTitle": "The American West, c1835–c1895",
   "examDateBoundary": "c1835–c1895",
   "disclaimer": "Aligned to Pearson Edexcel GCSE (9–1) History (1HI0). Independent educational resource — not endorsed by Pearson.",
-  "nonExaminedContextNote": "Pre-1835 US Indian Removal Act (1830) provides background context only; Edexcel Option P3 strictly examines c1835–c1895.",
+  "nonExaminedContextNote": {
+    "badge": "Date Boundary: c1835–c1895 (Option P3)",
+    "summary": "Pre-1835 US Indian Removal Act (1830) and post-1895 twentieth-century US history provide background context only; Edexcel Option P3 strictly examines c1835–c1895."
+  },
   "rescueTop10": [
     {
       "year": "1836–49",

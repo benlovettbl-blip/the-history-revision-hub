@@ -5,7 +5,10 @@
   "courseTitle": "Migrants in Britain, c800–present and Notting Hill, c1948–c1970",
   "examDateBoundary": "c800–present & Notting Hill c1948–c1970",
   "disclaimer": "Aligned to Pearson Edexcel GCSE (9–1) History (1HI0/13). Independent educational resource — not endorsed by Pearson.",
-  "nonExaminedContextNote": "Roman and early Anglo-Saxon migration before c800 provide background context only; Edexcel Option 13 begins at c800.",
+  "nonExaminedContextNote": {
+    "badge": "Date Boundary: c800–present & Notting Hill c1948–c1970 (Option 13)",
+    "summary": "Roman and early Anglo-Saxon migration before c800 provide background context only; Edexcel Option 13 Section B begins at c800 and Section A examines Notting Hill strictly between c1948 and c1970."
+  },
   "rescueTop10": [
     {
       "year": "865–1086",

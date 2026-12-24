@@ -5,7 +5,10 @@
   "courseTitle": "Early Elizabethan England, 1558–88",
   "examDateBoundary": "1558–1588",
   "disclaimer": "Aligned to Pearson Edexcel GCSE (9–1) History (1HI0). Independent educational resource — not endorsed by Pearson.",
-  "nonExaminedContextNote": null,
+  "nonExaminedContextNote": {
+    "badge": "Date Boundary: 1558–1588 (Option B4)",
+    "summary": "Events before November 1558 (Edward VI and Mary I) or after the 1588 Armada (Essex’s Rebellion, 1601 Poor Law, James I) provide background context only; Edexcel Option B4 strictly examines 1558–1588."
+  },
   "rescueTop10": [
     {
       "year": "1558",
@@ -704,7 +707,16 @@
           "code": "2.4",
           "title": "The Armada (1588)",
           "dateFence": "1588",
-          "outsideFenceTrap": "Outside 1588 Armada: 1577–80 Circumnavigation & Post-1588 Naval Expeditions", "linkedLessonIndices": [7], "anchors": [ { "id": "kt2_4_a1", "title": "Spanish Invasion Plans, Leadership & Fatal Flaws (1588)", "dateTag": "1588", "lessonIndex": 7,
+          "outsideFenceTrap": "Outside 1588 Armada: 1577–80 Circumnavigation & Post-1588 Naval Expeditions",
+          "linkedLessonIndices": [
+            7
+          ],
+          "anchors": [
+            {
+              "id": "kt2_4_a1",
+              "title": "Spanish Invasion Plans, Leadership & Fatal Flaws (1588)",
+              "dateTag": "1588",
+              "lessonIndex": 7,
               "recallPrompt": "What was Philip II's plan for the 1588 Armada, and what logistical and command weaknesses undermined it before battle?",
               "facts": [
                 "Philip II ordered 130 ships carrying 30,000 men to sail up the Channel to Calais and Flanders, link with the Duke of Parma's 27,000 soldiers, and escort invasion barges to Kent.",

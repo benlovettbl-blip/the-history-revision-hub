@@ -5,7 +5,10 @@
   "courseTitle": "Mao's China, 1945–76",
   "examDateBoundary": "1945–1976",
   "disclaimer": "Aligned to Pearson Edexcel GCSE (9–1) History (1HI0). Independent educational resource — not endorsed by Pearson.",
-  "nonExaminedContextNote": "Chronology closes with the October 1976 arrest of the Gang of Four (post-1976 Deng Xiaoping Reform and Opening Up excluded).",
+  "nonExaminedContextNote": {
+    "badge": "Date Boundary: 1945–1976 (Option 32)",
+    "summary": "Events before 1945 (Long March, Yan’an origins) provide context only, and post-October 1976 Deng Xiaoping Reform and Opening Up sits outside Edexcel Option 32; exam questions strictly examine 1945–1976."
+  },
   "rescueTop10": [
     {
       "year": "1945–49",

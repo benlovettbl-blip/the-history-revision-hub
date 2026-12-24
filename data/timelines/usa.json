@@ -250,7 +250,9 @@
           "term": "1956 Elections Cancelled",
           "definition": "Diem's US-supported refusal to hold the nationwide reunification vote promised at Geneva lest Ho Chi Minh win peacefully."
         }
-      ]
+      ],
+      "mapUrl": "/images/usa/maps/usa_map_l10_divided_vietnam_tonkin_escalation_1954_65.svg",
+      "mapCaption": "Divided Vietnam along the 17th Parallel under Ngo Dinh Diem’s Saigon regime (1955–56)."
     },
     {
       "num": 6,
@@ -288,7 +290,9 @@
           "term": "SCLC (Jan 1957)",
           "definition": "Southern Christian Leadership Conference co-founded by Martin Luther King Jr. to coordinate church-led non-violent protests across the South."
         }
-      ]
+      ],
+      "mapUrl": "/images/usa/maps/usa_map_l1_jim_crow_segregation_1954.svg",
+      "mapCaption": "Jim Crow segregation across the American South at the start of the Montgomery Bus Boycott (1955–56)."
     },
     {
       "num": 7,
@@ -327,7 +331,9 @@
           "term": "Lost Year & Cooper v. Aaron",
           "definition": "Faubus's 1958–59 closure of all Little Rock high schools, struck down by the Supreme Court ordering integrated reopening."
         }
-      ]
+      ],
+      "mapUrl": "/images/usa/maps/usa_map_l1_jim_crow_segregation_1954.svg",
+      "mapCaption": "Segregated Southern states confronting federal desegregation at Little Rock, Arkansas (1957)."
     },
     {
       "num": 8,
@@ -471,7 +477,9 @@
           "term": "March on Washington (28 Aug 1963)",
           "definition": "Peaceful interracial rally of 250,000 at the Lincoln Memorial demanding jobs and JFK's Civil Rights Bill, climaxing in 'I Have a Dream'."
         }
-      ]
+      ],
+      "mapUrl": "/images/usa/maps/usa_map_l8_civil_rights_triumphs_urban_riots_1963_68.svg",
+      "mapCaption": "Key Civil Rights flashpoints from Birmingham to the 1963 March on Washington."
     },
     {
       "num": 12,
@@ -506,7 +514,9 @@
           "term": "Buddhist Crisis & Diem Coup (1963)",
           "definition": "Anti-Diem protests sparked by Thich Quang Duc's June 1963 self-immolation, ending in the CIA-tolerated November 1963 ARVN coup."
         }
-      ]
+      ],
+      "mapUrl": "/images/usa/maps/usa_map_l10_divided_vietnam_tonkin_escalation_1954_65.svg",
+      "mapCaption": "South Vietnam’s Strategic Hamlets programme and rising instability up to the Nov 1963 Saigon coup."
     },
     {
       "num": 13,
@@ -541,7 +551,9 @@
           "term": "Civil Rights Act (2 July 1964)",
           "definition": "Landmark federal statute abolishing legal Jim Crow segregation in public facilities and outlawing employment discrimination via the EEOC."
         }
-      ]
+      ],
+      "mapUrl": "/images/usa/maps/usa_map_l4_deep_south_voter_registration_1958.svg",
+      "mapCaption": "Deep South voter-registration barriers targeted by 1964 Freedom Summer activists in Mississippi."
     },
     {
       "num": 14,
@@ -643,7 +655,9 @@
           "term": "Da Nang Landing (8 March 1965)",
           "definition": "Arrival of 3,500 US combat Marines initially to guard airbases, marking America's entry into direct ground war in Vietnam."
         }
-      ]
+      ],
+      "mapUrl": "/images/usa/maps/usa_map_l10_divided_vietnam_tonkin_escalation_1954_65.svg",
+      "mapCaption": "Operation Rolling Thunder bombing targets and US Marine landings at Da Nang (March 1965)."
     },
     {
       "num": 17,
@@ -678,7 +692,9 @@
           "term": "Voting Rights Act (6 Aug 1965)",
           "definition": "Federal statute banning literacy tests and sending federal registrars into Southern counties to enforce 15th Amendment voting rights."
         }
-      ]
+      ],
+      "mapUrl": "/images/usa/maps/usa_map_l8_civil_rights_triumphs_urban_riots_1963_68.svg",
+      "mapCaption": "Selma-to-Montgomery marches and federal voting protection across the Deep South (1965)."
     },
     {
       "num": 18,
@@ -716,7 +732,9 @@
           "term": "Agent Orange & Napalm",
           "definition": "Toxic chemical defoliant stripping jungle cover and petroleum jelly burning at 1,000°C—inflicting horrific civilian harm."
         }
-      ]
+      ],
+      "mapUrl": "/images/usa/maps/usa_map_l10_divided_vietnam_tonkin_escalation_1954_65.svg",
+      "mapCaption": "Ho Chi Minh Trail supply network and US Search-and-Destroy zones across Vietnam (1965–67)."
     },
     {
       "num": 19,
@@ -751,7 +769,9 @@
           "term": "Black Panther Party (Oct 1966)",
           "definition": "Oakland revolutionary party founded by Huey Newton and Bobby Seale combining armed police monitoring with Free Breakfast and clinic survival programmes."
         }
-      ]
+      ],
+      "mapUrl": "/images/usa/maps/usa_map_l8_civil_rights_triumphs_urban_riots_1963_68.svg",
+      "mapCaption": "Northern and Western urban flashpoints alongside the rise of Black Power and the Black Panthers (1966–68)."
     },
     {
       "num": 20,
@@ -862,7 +882,9 @@
           "term": "Fair Housing Act (11 Apr 1968)",
           "definition": "Civil Rights Act of 1968 banning racial discrimination in housing sales, rentals, and mortgages."
         }
-      ]
+      ],
+      "mapUrl": "/images/usa/maps/usa_map_l8_civil_rights_triumphs_urban_riots_1963_68.svg",
+      "mapCaption": "Memphis assassination of Martin Luther King Jr. and nationwide urban unrest (April 1968)."
     },
     {
       "num": 23,
@@ -1047,7 +1069,9 @@
           "term": "War Powers Act & Watergate",
           "definition": "November 1973 law curbing presidential war powers alongside the Watergate scandal (Nixon resigned Aug 1974), preventing US re-intervention."
         }
-      ]
+      ],
+      "mapUrl": "/images/usa/maps/usa_map_l16_peace_accords_fall_of_saigon_1972_75.svg",
+      "mapCaption": "1973 Paris Peace Accords and US troop withdrawal from South Vietnam."
     },
     {
       "num": 28,

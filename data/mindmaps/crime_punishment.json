@@ -7,6 +7,7 @@
   "courseTitle": "Crime and Punishment in Britain & Whitechapel",
   "examDateBoundary": "c1000–present & c1870–c1900",
   "disclaimer": "Aligned to Pearson Edexcel GCSE (9–1) History (1HI0). Independent educational resource — not endorsed by Pearson.",
+  "contextBoundaryNote": "Section A examines ONLY Whitechapel, c1870–c1900: crime, policing and the inner city (Q1, Q2a, Q2b); Section B examines thematic change and continuity across c1000–present (Q3, Q4, Q5/Q6).",
   "root": {
     "id": "root",
     "tier": 0,

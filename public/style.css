@@ -917,6 +917,7 @@ details.lesson-tasks-accordion[open] > summary .accordion-arrow {
 }
 
 .breadcrumb-unit-item {
+  display: block;
   max-width: none;
   flex-shrink: 1;
   min-width: 0;
@@ -926,11 +927,15 @@ details.lesson-tasks-accordion[open] > summary .accordion-arrow {
 }
 
 .breadcrumb-item.active {
+  display: block;
   color: var(--text-main, #0f172a);
   font-weight: 700;
   cursor: default;
   max-width: none;
-  flex-shrink: 0;
+  flex-shrink: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
   white-space: nowrap;
 }
 
@@ -2841,6 +2846,15 @@ img::after {
     -webkit-overflow-scrolling: touch !important;
     scrollbar-width: none !important;
     scroll-snap-type: x proximity !important;
+    padding-right: 24px !important;
+    -webkit-mask-image: linear-gradient(to right, #000 0, #000 calc(100% - 26px), transparent 100%);
+    mask-image: linear-gradient(to right, #000 0, #000 calc(100% - 26px), transparent 100%);
+  }
+
+  .hh-stage-rail {
+    padding-right: 22px !important;
+    -webkit-mask-image: linear-gradient(to right, #000 0, #000 calc(100% - 24px), transparent 100%);
+    mask-image: linear-gradient(to right, #000 0, #000 calc(100% - 24px), transparent 100%);
   }
 
   .launchpad-bar::-webkit-scrollbar {
@@ -4087,8 +4101,10 @@ img::after {
   cursor: pointer;
   color: inherit;
   font-weight: inherit;
-  padding: 0 2px;
-  border-radius: 3px;
+  padding: 0 0 1px 0;
+  border-radius: 2px;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
   transition: all 0.2s ease;
 }
 
@@ -26732,4 +26748,715 @@ body.dark-mode .hh-lfc-status {
 :root[data-theme='space'] .hh-uss-link,
 body.dark-mode .hh-uss-link {
   color: #cbd5e1;
+}
+
+/* =========================================================================
+   KS1 & KS2 Primary Typography, Warm Chrome & Readability System
+   Strictly scoped to body.ks1-mode-active / body.ks2-mode-active.
+   Excludes KS3, GCSE, Global Museum, Print, and Dark/Space themes.
+   ========================================================================= */
+
+/* 1. Unified Single-Storey Lexend Typography for Primary Stages (all themes) */
+body:is(.ks1-mode-active, .ks2-mode-active) {
+  --font-display: 'Lexend', system-ui, -apple-system, sans-serif;
+  --font-body: 'Lexend', system-ui, -apple-system, sans-serif;
+  font-family: var(--font-body);
+}
+
+body:is(.ks1-mode-active, .ks2-mode-active)
+  :is(
+    .app-sidebar,
+    .sidebar-unit-title,
+    .sidebar-lesson-item,
+    .nav-item,
+    .lesson-hero,
+    .lesson-hero h2,
+    .lesson-hero-eyebrow,
+    .lesson-hero-enquiry-sub,
+    .lesson-hero-subtitle,
+    .launchpad-tab-btn,
+    .historical-editorial-lede,
+    .historical-editorial-lede-text,
+    .historical-editorial-lede .lede-eyebrow,
+    .stage-decimal-pill,
+    .stage-date-badge,
+    .stage-theme-badge,
+    .stage-banner-title,
+    .stage-source-jump-btn,
+    .stage-header-listen-bar .read-aloud-btn,
+    .stage-header-listen-bar .read-aloud-btn::after,
+    .narrative-text,
+    .narrative-plate-caption,
+    .stage-hook-mode-btn,
+    .archival-source-box,
+    .hh-sq-btn,
+    .hh-sq-question
+  ) {
+  font-family: 'Lexend', system-ui, -apple-system, sans-serif !important;
+}
+
+/* 2. Warm Primary Outer Canvas & Sidebar (KS1 + KS2, light themes only) */
+:root:not([data-theme='space']) body:is(.ks1-mode-active, .ks2-mode-active):not(.dark-mode):not(.hh-mobile-dark) {
+  --bg-app: #f8f4eb;
+  --bg-canvas-gradient: linear-gradient(180deg, #faf6ee 0%, #f5efe2 100%);
+  background-color: #f8f4eb;
+}
+
+:root:not([data-theme='space'])
+  body:is(.ks1-mode-active, .ks2-mode-active):not(.dark-mode):not(.hh-mobile-dark)
+  .app-sidebar {
+  background-color: #faf4e8 !important;
+  color: #1e293b !important;
+  border-right: 1px solid #e2d6c3 !important;
+  scrollbar-color: rgba(120, 113, 108, 0.35) transparent;
+}
+
+:root:not([data-theme='space'])
+  body:is(.ks1-mode-active, .ks2-mode-active):not(.dark-mode):not(.hh-mobile-dark)
+  .app-sidebar
+  .sidebar-logo
+  h2 {
+  color: #1e293b !important;
+}
+
+:root:not([data-theme='space'])
+  body:is(.ks1-mode-active, .ks2-mode-active):not(.dark-mode):not(.hh-mobile-dark)
+  .app-sidebar
+  .sidebar-logo
+  span {
+  color: #57534e !important;
+  opacity: 1;
+}
+
+:root:not([data-theme='space'])
+  body:is(.ks1-mode-active, .ks2-mode-active):not(.dark-mode):not(.hh-mobile-dark)
+  .app-sidebar
+  .sidebar-back-to-hub-btn {
+  background: #ffffff;
+  border: 1.5px solid #d6c7b2;
+  color: #1e293b;
+  border-radius: 10px;
+  min-block-size: 38px;
+}
+
+:root:not([data-theme='space'])
+  body:is(.ks1-mode-active, .ks2-mode-active):not(.dark-mode):not(.hh-mobile-dark)
+  .app-sidebar
+  .sidebar-back-to-hub-btn:hover {
+  background: #fffbeb;
+  border-color: #d97706;
+  color: #0f172a;
+}
+
+:root:not([data-theme='space'])
+  body:is(.ks1-mode-active, .ks2-mode-active):not(.dark-mode):not(.hh-mobile-dark)
+  .app-sidebar
+  .sidebar-unit-card {
+  background: #ffffff !important;
+  border: 1.5px solid #dfd2be !important;
+  border-left: 4px solid #0f766e !important;
+  box-shadow: 0 3px 10px rgba(120, 82, 36, 0.07) !important;
+  border-radius: 12px;
+}
+
+:root:not([data-theme='space'])
+  body.ks1-mode-active:not(.dark-mode):not(.hh-mobile-dark)
+  .app-sidebar
+  .sidebar-unit-card {
+  border-left-color: #c2410c !important;
+}
+
+:root:not([data-theme='space'])
+  body:is(.ks1-mode-active, .ks2-mode-active):not(.dark-mode):not(.hh-mobile-dark)
+  .app-sidebar
+  .sidebar-unit-card:hover {
+  background: #fffdf8 !important;
+  border-color: #0f766e !important;
+  box-shadow: 0 5px 14px rgba(15, 118, 110, 0.12) !important;
+}
+
+:root:not([data-theme='space'])
+  body.ks1-mode-active:not(.dark-mode):not(.hh-mobile-dark)
+  .app-sidebar
+  .sidebar-unit-card:hover {
+  border-color: #c2410c !important;
+}
+
+:root:not([data-theme='space'])
+  body:is(.ks1-mode-active, .ks2-mode-active):not(.dark-mode):not(.hh-mobile-dark)
+  .app-sidebar
+  .sidebar-unit-keystage {
+  background: #ccfbf1;
+  color: #115e59;
+  border: 1px solid #99f6e4;
+  border-radius: 6px;
+}
+
+:root:not([data-theme='space'])
+  body.ks1-mode-active:not(.dark-mode):not(.hh-mobile-dark)
+  .app-sidebar
+  .sidebar-unit-keystage {
+  background: #fef3c7;
+  color: #92400e;
+  border-color: #fcd34d;
+}
+
+:root:not([data-theme='space'])
+  body:is(.ks1-mode-active, .ks2-mode-active):not(.dark-mode):not(.hh-mobile-dark)
+  .app-sidebar
+  .sidebar-unit-title {
+  color: #0f172a !important;
+  font-size: 0.95rem;
+}
+
+:root:not([data-theme='space'])
+  body:is(.ks1-mode-active, .ks2-mode-active):not(.dark-mode):not(.hh-mobile-dark)
+  .app-sidebar
+  .sidebar-unit-save-btn {
+  background: #f8f5ee;
+  color: #334155;
+  border: 1px solid #d6c7b2;
+}
+
+:root:not([data-theme='space'])
+  body:is(.ks1-mode-active, .ks2-mode-active):not(.dark-mode):not(.hh-mobile-dark)
+  .app-sidebar
+  .sidebar-unit-save-btn:hover {
+  background: #fef3c7;
+  border-color: #d97706;
+  color: #78350f;
+}
+
+:root:not([data-theme='space'])
+  body:is(.ks1-mode-active, .ks2-mode-active):not(.dark-mode):not(.hh-mobile-dark)
+  .app-sidebar
+  :is(
+    .sidebar-unit-group-label,
+    .sidebar-nav-group-label,
+    .sidebar-explore-summary,
+    .sidebar-staff-summary,
+    .sidebar-accordion-toggle,
+    .theme-label
+  ) {
+  color: #6b5f50 !important;
+}
+
+:root:not([data-theme='space'])
+  body:is(.ks1-mode-active, .ks2-mode-active):not(.dark-mode):not(.hh-mobile-dark)
+  .app-sidebar
+  :is(.sidebar-explore-details, .sidebar-staff-details) {
+  border-top-color: #e2d6c3;
+}
+
+:root:not([data-theme='space'])
+  body:is(.ks1-mode-active, .ks2-mode-active):not(.dark-mode):not(.hh-mobile-dark)
+  .app-sidebar
+  .nav-item {
+  color: #292524 !important;
+  border-radius: 9px;
+}
+
+:root:not([data-theme='space'])
+  body:is(.ks1-mode-active, .ks2-mode-active):not(.dark-mode):not(.hh-mobile-dark)
+  .app-sidebar
+  .nav-item:hover {
+  background-color: #efe6d5 !important;
+  color: #0f172a !important;
+}
+
+:root:not([data-theme='space'])
+  body:is(.ks1-mode-active, .ks2-mode-active):not(.dark-mode):not(.hh-mobile-dark)
+  .app-sidebar
+  .nav-item.active,
+:root:not([data-theme='space'])
+  body:is(.ks1-mode-active, .ks2-mode-active):not(.dark-mode):not(.hh-mobile-dark)
+  .app-sidebar
+  .active-unit-tree-item {
+  background: #e6f4f1 !important;
+  border-left-color: #0f766e !important;
+  color: #115e59 !important;
+  box-shadow: none !important;
+}
+
+:root:not([data-theme='space'])
+  body.ks1-mode-active:not(.dark-mode):not(.hh-mobile-dark)
+  .app-sidebar
+  .nav-item.active,
+:root:not([data-theme='space'])
+  body.ks1-mode-active:not(.dark-mode):not(.hh-mobile-dark)
+  .app-sidebar
+  .active-unit-tree-item {
+  background: #ffedd5 !important;
+  border-left-color: #c2410c !important;
+  color: #7c2d12 !important;
+}
+
+:root:not([data-theme='space'])
+  body:is(.ks1-mode-active, .ks2-mode-active):not(.dark-mode):not(.hh-mobile-dark)
+  .app-sidebar
+  .unit-lesson-count-pill {
+  background: #efe6d5;
+  color: #44403c;
+  border-color: #d6c7b2;
+}
+
+:root:not([data-theme='space'])
+  body:is(.ks1-mode-active, .ks2-mode-active):not(.dark-mode):not(.hh-mobile-dark)
+  .app-sidebar
+  .sidebar-lessons-tree {
+  border-left-color: #d6c7b2;
+  max-height: min(44vh, 345px);
+  padding-bottom: 10px;
+  -webkit-mask-image: linear-gradient(to bottom, #000 92%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 92%, transparent 100%);
+  scrollbar-color: rgba(120, 113, 108, 0.35) transparent;
+}
+
+:root:not([data-theme='space'])
+  body:is(.ks1-mode-active, .ks2-mode-active):not(.dark-mode):not(.hh-mobile-dark)
+  .app-sidebar
+  .sidebar-lesson-item {
+  color: #334155;
+  padding: 6px 8px;
+  border-radius: 8px;
+}
+
+:root:not([data-theme='space'])
+  body:is(.ks1-mode-active, .ks2-mode-active):not(.dark-mode):not(.hh-mobile-dark)
+  .app-sidebar
+  .sidebar-lesson-title-text {
+  font-size: 0.8rem;
+  line-height: 1.38;
+}
+
+:root:not([data-theme='space'])
+  body:is(.ks1-mode-active, .ks2-mode-active):not(.dark-mode):not(.hh-mobile-dark)
+  .app-sidebar
+  .sidebar-lesson-item:hover {
+  background: #efe6d5;
+  color: #0f172a;
+}
+
+:root:not([data-theme='space'])
+  body:is(.ks1-mode-active, .ks2-mode-active):not(.dark-mode):not(.hh-mobile-dark)
+  .app-sidebar
+  .sidebar-lesson-item.active {
+  background: #dff3f0 !important;
+  color: #115e59 !important;
+  font-weight: 700;
+}
+
+:root:not([data-theme='space'])
+  body.ks1-mode-active:not(.dark-mode):not(.hh-mobile-dark)
+  .app-sidebar
+  .sidebar-lesson-item.active {
+  background: #ffedd5 !important;
+  color: #7c2d12 !important;
+}
+
+:root:not([data-theme='space'])
+  body:is(.ks1-mode-active, .ks2-mode-active):not(.dark-mode):not(.hh-mobile-dark)
+  .app-sidebar
+  .sidebar-lesson-badge {
+  background: #efe6d5;
+  color: #44403c;
+  min-width: 20px;
+  height: 20px;
+  border-radius: 6px;
+}
+
+:root:not([data-theme='space'])
+  body:is(.ks1-mode-active, .ks2-mode-active):not(.dark-mode):not(.hh-mobile-dark)
+  .app-sidebar
+  .sidebar-lesson-item.active
+  .sidebar-lesson-badge {
+  background: #0f766e;
+  color: #ffffff;
+}
+
+:root:not([data-theme='space'])
+  body.ks1-mode-active:not(.dark-mode):not(.hh-mobile-dark)
+  .app-sidebar
+  .sidebar-lesson-item.active
+  .sidebar-lesson-badge {
+  background: #c2410c;
+  color: #ffffff;
+}
+
+:root:not([data-theme='space'])
+  body:is(.ks1-mode-active, .ks2-mode-active):not(.dark-mode):not(.hh-mobile-dark)
+  .app-sidebar
+  .sidebar-close-btn {
+  color: #475569;
+}
+
+/* 3. KS2 Warm Heritage Hero Banner (softened slate-teal, upright enquiry, crisp eyebrow) */
+:root:not([data-theme='space'])
+  body.ks2-mode-active:not(.dark-mode):not(.hh-mobile-dark)
+  .lesson-hero.lesson-hero-split.ks2-hero {
+  background: linear-gradient(135deg, #134e4a 0%, #1c3b52 100%) !important;
+  border: 1px solid rgba(15, 118, 110, 0.25) !important;
+  border-radius: 16px !important;
+  min-height: 186px;
+  box-shadow: 0 6px 20px rgba(19, 78, 74, 0.14) !important;
+}
+
+:root:not([data-theme='space'])
+  body.ks2-mode-active:not(.dark-mode):not(.hh-mobile-dark)
+  .lesson-hero.lesson-hero-split.ks2-hero
+  .lesson-hero-media::before {
+  background: linear-gradient(
+    90deg,
+    #1a3f50 0%,
+    rgba(26, 63, 80, 0.56) 15%,
+    rgba(26, 63, 80, 0) 35%
+  );
+}
+
+body.ks2-mode-active .lesson-hero.ks2-hero .lesson-hero-eyebrow {
+  text-transform: none !important;
+  letter-spacing: 0.01em !important;
+  font-size: 0.82rem !important;
+  font-weight: 600 !important;
+  color: #ccfbf1 !important;
+}
+
+body.ks2-mode-active .lesson-hero.ks2-hero h2 {
+  font-size: clamp(1.32rem, 1.12rem + 0.65vw, 1.62rem) !important;
+  line-height: 1.24 !important;
+  text-wrap: balance;
+}
+
+body.ks2-mode-active .lesson-hero.ks2-hero .lesson-hero-enquiry-sub {
+  font-style: normal !important;
+  font-weight: 500 !important;
+  color: #fef08a !important;
+  font-size: 0.98rem !important;
+  line-height: 1.48 !important;
+}
+
+/* 4. KS2 Bright Warm Launchpad Toolbar (replaces second dark slab) */
+:root:not([data-theme='space'])
+  body.ks2-mode-active:not(.dark-mode):not(.hh-mobile-dark)
+  .lesson-launchpad-container {
+  border: 1.5px solid #e2d6c3;
+  border-radius: 14px;
+  box-shadow: 0 2px 10px rgba(120, 82, 36, 0.06);
+}
+
+:root:not([data-theme='space'])
+  body.ks2-mode-active:not(.dark-mode):not(.hh-mobile-dark)
+  .launchpad-bar {
+  background: #f5efe3;
+  border-bottom: 1px solid #e2d6c3;
+  padding: 8px 12px;
+  gap: 8px;
+}
+
+:root:not([data-theme='space'])
+  body.ks2-mode-active:not(.dark-mode):not(.hh-mobile-dark)
+  .launchpad-tab-btn {
+  background: #ffffff;
+  color: #1e293b;
+  border: 1.5px solid #d6c7b2;
+  border-radius: 10px;
+  padding: 7px 13px;
+  min-block-size: 38px;
+  font-size: 0.84rem;
+  font-weight: 700;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+}
+
+:root:not([data-theme='space'])
+  body.ks2-mode-active:not(.dark-mode):not(.hh-mobile-dark)
+  .launchpad-tab-btn:hover {
+  background: #fffdf7;
+  color: #0f766e;
+  border-color: #0f766e;
+}
+
+:root:not([data-theme='space'])
+  body.ks2-mode-active:not(.dark-mode):not(.hh-mobile-dark)
+  .launchpad-tab-btn.active {
+  background: #0f766e;
+  color: #ffffff;
+  border-color: #0f766e;
+  box-shadow: 0 2px 8px rgba(15, 118, 110, 0.24);
+}
+
+:root:not([data-theme='space'])
+  body.ks2-mode-active:not(.dark-mode):not(.hh-mobile-dark)
+  .launchpad-tab-btn:not(.active)
+  .icon-donow {
+  color: #0369a1;
+}
+
+:root:not([data-theme='space'])
+  body.ks2-mode-active:not(.dark-mode):not(.hh-mobile-dark)
+  .launchpad-tab-btn:not(.active)
+  .icon-vocab {
+  color: #b45309;
+}
+
+:root:not([data-theme='space'])
+  body.ks2-mode-active:not(.dark-mode):not(.hh-mobile-dark)
+  .launchpad-tab-btn:not(.active)
+  .icon-video {
+  color: #dc2626;
+}
+
+:root:not([data-theme='space'])
+  body.ks2-mode-active:not(.dark-mode):not(.hh-mobile-dark)
+  .launchpad-tab-btn:not(.active)
+  .icon-infographic {
+  color: #0f766e;
+}
+
+:root:not([data-theme='space'])
+  body.ks2-mode-active:not(.dark-mode):not(.hh-mobile-dark)
+  .launchpad-tab-btn.active
+  i {
+  color: #ffffff !important;
+}
+
+/* 5. KS2 "Setting the Scene" Box (upright Lexend + warm cream + clear Listen pill) */
+:root:not([data-theme='space'])
+  body.ks2-mode-active:not(.dark-mode):not(.hh-mobile-dark)
+  .historical-editorial-lede.is-ks2-lede {
+  background: linear-gradient(135deg, #fffdf7 0%, #faf3e4 100%);
+  border: 1.5px solid #e5dac6;
+  border-left: 4px solid #0f766e;
+  border-radius: 14px;
+  padding: 14px 20px;
+  box-shadow: 0 2px 8px rgba(120, 82, 36, 0.05);
+}
+
+body.ks2-mode-active .historical-editorial-lede.is-ks2-lede .lede-eyebrow {
+  color: #0f766e;
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  margin-bottom: 8px;
+}
+
+body.ks2-mode-active .historical-editorial-lede.is-ks2-lede .historical-editorial-lede-text {
+  font-size: 1.04rem;
+  line-height: 1.7;
+  color: #1e293b;
+  font-style: normal !important;
+  text-wrap: pretty;
+}
+
+body.ks2-mode-active .ks2-prologue-audio-bar .read-aloud-btn {
+  width: auto !important;
+  min-width: 0 !important;
+  max-width: none !important;
+  height: auto !important;
+  min-block-size: 34px !important;
+  padding: 6px 14px !important;
+  border-radius: 999px !important;
+  background: #0f766e !important;
+  border: 1px solid #0f766e !important;
+  color: #ffffff !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 7px !important;
+  font-family: 'Lexend', system-ui, sans-serif !important;
+  font-size: 0.8rem !important;
+  font-weight: 700 !important;
+  line-height: 1 !important;
+  text-transform: none !important;
+  letter-spacing: 0 !important;
+  box-shadow: 0 2px 6px rgba(15, 118, 110, 0.2) !important;
+}
+
+body.ks2-mode-active .ks2-prologue-audio-bar .read-aloud-btn:hover {
+  background: #115e59 !important;
+  border-color: #115e59 !important;
+}
+
+body.ks2-mode-active .ks2-prologue-audio-bar .read-aloud-btn::after {
+  content: 'Listen';
+  position: static !important;
+  inset: auto !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  font-family: 'Lexend', system-ui, sans-serif;
+  font-size: 0.8rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+body.ks2-mode-active .ks2-prologue-audio-bar .read-aloud-btn.reading-active {
+  background: #0284c7 !important;
+  border-color: #0284c7 !important;
+}
+
+body.ks2-mode-active .ks2-prologue-audio-bar .read-aloud-btn.reading-active::after {
+  content: 'Pause';
+}
+
+/* 6. KS2 Stage Cards: Heading Hierarchy, Soft Phonetics, Upright Captions & Clear Gallery Tabs */
+:root:not([data-theme='space'])
+  body.ks2-mode-active:not(.dark-mode):not(.hh-mobile-dark)
+  .standard-narrative-container.is-unified-stage-card {
+  border-color: #e2d6c3;
+  border-radius: 16px;
+  box-shadow: 0 3px 12px rgba(120, 82, 36, 0.06);
+}
+
+:root:not([data-theme='space'])
+  body.ks2-mode-active:not(.dark-mode):not(.hh-mobile-dark)
+  .standard-narrative-container.is-unified-stage-card
+  > .unified-stage-header-card {
+  background: #fdfaf3;
+  border-bottom-color: #ebe0ce;
+}
+
+body.ks2-mode-active .standard-narrative-container.is-unified-stage-card .stage-banner-title {
+  font-size: clamp(1.24rem, 1.08rem + 0.45vw, 1.44rem);
+  font-weight: 700;
+  line-height: 1.28;
+  color: #0f172a;
+  text-wrap: balance;
+  margin-top: 8px;
+}
+
+body.ks2-mode-active .standard-narrative-container.is-unified-stage-card .stage-header-listen-bar .read-aloud-btn {
+  background: #0f766e !important;
+  border-color: #0f766e !important;
+  min-block-size: 34px !important;
+  padding: 6px 14px !important;
+  font-size: 0.8rem !important;
+}
+
+body.ks2-mode-active .standard-narrative-container.is-unified-stage-card .stage-header-listen-bar .read-aloud-btn::after {
+  font-size: 0.8rem;
+}
+
+body.ks2-mode-active .standard-narrative-container.is-unified-stage-card .stage-header-listen-bar .read-aloud-btn:hover {
+  background: #115e59 !important;
+}
+
+body.ks2-mode-active .narrative-chunk .narrative-text {
+  font-size: 1.07rem;
+  line-height: 1.74;
+  color: #1e293b;
+  max-width: 66ch;
+}
+
+.hh-inline-phonetic {
+  display: inline;
+  font-size: 0.82em;
+  font-weight: 500;
+  color: #475569;
+  background: #f4efe4;
+  border: 1px solid #e2d6c3;
+  border-radius: 5px;
+  padding: 0.03em 0.28em;
+  white-space: nowrap;
+}
+
+:root[data-theme='space'] .hh-inline-phonetic,
+body.dark-mode .hh-inline-phonetic {
+  background: rgba(148, 163, 184, 0.16);
+  border-color: rgba(148, 163, 184, 0.32);
+  color: #cbd5e1;
+}
+
+:root:not([data-theme='space'])
+  body.ks2-mode-active:not(.dark-mode):not(.hh-mobile-dark)
+  .standard-narrative-container.is-unified-stage-card
+  > .narrative-visual-row
+  > .narrative-visual-plate,
+:root:not([data-theme='space'])
+  body.ks2-mode-active:not(.dark-mode):not(.hh-mobile-dark)
+  .standard-narrative-container.is-unified-stage-card
+  > .stage-hook-map-row
+  > .stage-hook-map-col {
+  background: #faf6ee;
+  border-left-color: #e5dac6 !important;
+}
+
+:root:not([data-theme='space'])
+  body.ks2-mode-active:not(.dark-mode):not(.hh-mobile-dark)
+  .standard-narrative-container.is-unified-stage-card
+  > .narrative-visual-row.row-reversed
+  > .narrative-visual-plate,
+:root:not([data-theme='space'])
+  body.ks2-mode-active:not(.dark-mode):not(.hh-mobile-dark)
+  .standard-narrative-container.is-unified-stage-card
+  > .stage-hook-map-row.row-reversed
+  > .stage-hook-map-col {
+  border-right-color: #e5dac6 !important;
+}
+
+:root:not([data-theme='space'])
+  body.ks2-mode-active:not(.dark-mode):not(.hh-mobile-dark)
+  .standard-narrative-container.is-unified-stage-card
+  .narrative-visual-plate
+  .archival-image {
+  border: 3px solid #ffffff !important;
+  outline: 1px solid #d6c7b2;
+  border-radius: 10px !important;
+  box-shadow: 0 4px 14px rgba(30, 41, 59, 0.14) !important;
+}
+
+:root:not([data-theme='space'])
+  body.ks2-mode-active:not(.dark-mode):not(.hh-mobile-dark)
+  .stage-hook-mode-bar {
+  background: #efe8da;
+  border: 1.5px solid #d6c7b2;
+  border-radius: 11px;
+  padding: 4px;
+  gap: 4px;
+}
+
+:root:not([data-theme='space'])
+  body.ks2-mode-active:not(.dark-mode):not(.hh-mobile-dark)
+  .stage-hook-mode-btn {
+  color: #334155;
+  font-size: 0.81rem;
+  font-weight: 700;
+  padding: 6px 12px;
+  min-block-size: 36px;
+  border-radius: 8px;
+}
+
+:root:not([data-theme='space'])
+  body.ks2-mode-active:not(.dark-mode):not(.hh-mobile-dark)
+  .stage-hook-mode-btn:hover {
+  background: #ffffff;
+  color: #0f766e;
+}
+
+:root:not([data-theme='space'])
+  body.ks2-mode-active:not(.dark-mode):not(.hh-mobile-dark)
+  .stage-hook-mode-btn.is-active {
+  background: #0f766e;
+  color: #ffffff;
+  box-shadow: 0 2px 6px rgba(15, 118, 110, 0.24);
+}
+
+body.ks2-mode-active .narrative-plate-caption {
+  font-style: normal !important;
+  font-size: 0.86rem !important;
+  line-height: 1.5 !important;
+  color: #334155 !important;
+  margin-top: 11px !important;
+  text-wrap: pretty;
+}
+
+/* 7. Forced Colors Mode compatibility for Primary chrome */
+@media (forced-colors: active) {
+  body:is(.ks1-mode-active, .ks2-mode-active)
+    :is(
+      .launchpad-tab-btn,
+      .stage-hook-mode-btn,
+      .sidebar-unit-card,
+      .historical-editorial-lede.is-ks2-lede,
+      .hh-inline-phonetic
+    ) {
+    border: 1px solid CanvasText !important;
+  }
 }

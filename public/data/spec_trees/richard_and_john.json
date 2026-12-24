@@ -5,7 +5,10 @@
   "courseTitle": "The reigns of King Richard I and King John, 1189–1216",
   "examDateBoundary": "1189–1216",
   "disclaimer": "Aligned to Pearson Edexcel GCSE (9–1) History (1HI0/B2). Independent educational resource — not endorsed by Pearson.",
-  "nonExaminedContextNote": "Events before July 1189 (Henry II and Thomas Becket) or after 1216–17 (adult reign of Henry III, Simon de Montfort) provide context only.",
+  "nonExaminedContextNote": {
+    "badge": "Date Boundary: 1189–1216 (Option B2)",
+    "summary": "Events before July 1189 (Henry II and Thomas Becket) or after 1216–17 (adult reign of Henry III, Simon de Montfort) provide background context only; Edexcel Option B2 strictly examines 1189–1216."
+  },
   "rescueTop10": [
     {
       "year": "1189–1216",

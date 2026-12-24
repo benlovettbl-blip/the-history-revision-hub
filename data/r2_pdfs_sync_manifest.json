@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-24T22:28:27.967Z",
+  "updatedAt": "2026-12-24T23:28:52.683Z",
   "files": {
     "pdfs/american_west_pupil_workbook_KT1_markscheme.pdf": {
       "sha256": "2d80d98d06d9cd5074986f80a8ab15f8c1754dce3055cee7963fb6b5b1fbbfab",
@@ -11897,39 +11897,39 @@
       "uploadedAt": "2026-12-24T16:59:21.052Z"
     },
     "pdfs/whole_school_curriculum_overview.pdf": {
-      "sha256": "dfaf97c4ab769f8d9d26a6a7cab853efb20b538f697c9ea3cf64637d5c8173bf",
-      "md5": "ae7626b372fccc656f06caeaf6f38d3e",
+      "sha256": "89549b7b0ca5fb6e14486104ed1b15501efa7e9c860fdcd8f1b6792e05f092c0",
+      "md5": "7c829dae9bcf03ccfdb92aac7503269e",
       "bytes": 339448,
-      "mtimeMs": 1798120762032,
-      "uploadedAt": "2026-12-24T14:03:24.978Z"
+      "mtimeMs": 1798146334785,
+      "uploadedAt": "2026-12-24T23:28:50.424Z"
     },
     "pdfs/year_10_sow.pdf": {
-      "sha256": "b05c213e790ce4276ed05606af9cc8388132d205007ad40d68448da304109271",
-      "md5": "d4e20a9ff5522e050ad9b9bdd1a32a5a",
+      "sha256": "4cde8e09b1ed5d62c5fdacd860f2bebe378a92f010cabbbc64c7e3619aedc4e6",
+      "md5": "f0682746e44236e2b87abd577d059591",
       "bytes": 1470027,
-      "mtimeMs": 1798120771887,
-      "uploadedAt": "2026-12-24T14:03:25.126Z"
+      "mtimeMs": 1798146343242,
+      "uploadedAt": "2026-12-24T23:28:50.601Z"
     },
     "pdfs/year_11_sow.pdf": {
-      "sha256": "55aab2e464f260438883f004e81f9f473eaad74fbfadeb875a490cc3f868f019",
-      "md5": "53d0d8557d105fb47d9db0e52aa7192b",
+      "sha256": "784a4dd8a651d6ed0dfd204cfc40f345649ec07646909fed89e766172bafac5d",
+      "md5": "9e567b4c1c4e55aabcb2a6822996d243",
       "bytes": 1682683,
-      "mtimeMs": 1798120774143,
-      "uploadedAt": "2026-12-24T14:03:25.184Z"
+      "mtimeMs": 1798146345483,
+      "uploadedAt": "2026-12-24T23:28:50.643Z"
     },
     "pdfs/year_7_sow.pdf": {
-      "sha256": "b9c75436417e74a0413967510997e897f890f0ed266809a25503f840e08634d0",
-      "md5": "135695f90b85694bd5fdee40e7a54fdd",
+      "sha256": "cbd47159e4f0a271293964ff9479d399b182f26942eed5a465f1e3bf6d246203",
+      "md5": "4c7cbb6f7c747b5f7c3c860e0ad8d3a3",
       "bytes": 1113899,
-      "mtimeMs": 1798120764154,
-      "uploadedAt": "2026-12-24T14:03:25.140Z"
+      "mtimeMs": 1798146336763,
+      "uploadedAt": "2026-12-24T23:28:50.569Z"
     },
     "pdfs/year_8_sow.pdf": {
-      "sha256": "c82d39ea9d0055dc918a3ce803ef892afce6732c24f6d4ed5a250f962f491c20",
-      "md5": "91c444038d722c02474daa7f841fdd6c",
+      "sha256": "4c438485a58051afe0a25bb22ad48143d36473c43dca4b61a64bce09026d787e",
+      "md5": "079253840bfb0ed507fcb888df07b16b",
       "bytes": 1319549,
-      "mtimeMs": 1798120767088,
-      "uploadedAt": "2026-12-24T14:03:25.155Z"
+      "mtimeMs": 1798146338641,
+      "uploadedAt": "2026-12-24T23:28:50.713Z"
     },
     "pdfs/year11_usa_overdue_booster.pdf": {
       "sha256": "ce69e5c59be33e680023d738c2e710d9477908fb33f59f626a6ddeed7b5ba5ee",
@@ -11946,11 +11946,11 @@
       "uploadedAt": "2026-12-09T23:56:01.411Z"
     },
     "pdfs/year_9_sow.pdf": {
-      "sha256": "1d322e52cf9ba08d332b4a1085e07c44847dbe082bdf58045b73af2521323e11",
-      "md5": "ec36544bdf97c81495ca65dd2ef34f48",
+      "sha256": "83e5715ee19c348d0186743a021b8c003cabd06e200b077b17f9a8d5bec2bc66",
+      "md5": "51ecaca93d87d3bd8a3ab924808e3099",
       "bytes": 1505934,
-      "mtimeMs": 1798120769570,
-      "uploadedAt": "2026-12-24T14:03:25.319Z"
+      "mtimeMs": 1798146341092,
+      "uploadedAt": "2026-12-24T23:28:50.751Z"
     },
     "pdfs/mocks/maos_china/maos_china_mock_kt3.pdf": {
       "sha256": "9cf075ab82883b89317fd301be7ffeedb84e8558515ba1f8ee4d71eb3e73dc5b",
@@ -17880,6 +17880,20 @@
       "bytes": 2187710,
       "mtimeMs": 1798146276709,
       "uploadedAt": "2026-12-24T21:06:15.115Z"
+    },
+    "pdfs/british_america/british_america_Guided_Quick_Story_Pack.pdf": {
+      "sha256": "dc57a0721e2e2b17907cc8dc987ff65233dd0afff66dd4dedd64685420c0b1f6",
+      "md5": "1a9fc36dbed3d63c70f2206a20b7fefe",
+      "bytes": 17060046,
+      "mtimeMs": 1798154796023,
+      "uploadedAt": "2026-12-24T23:28:52.530Z"
+    },
+    "pdfs/spain_new_world/spain_new_world_Guided_Quick_Story_Pack.pdf": {
+      "sha256": "6aec34d41b2c1a9faa8a162ec126aef7b40326fac39c74aa5eb3f5ccf440b9ce",
+      "md5": "13b9367dc39769ab83065895dfb28c34",
+      "bytes": 18974147,
+      "mtimeMs": 1798154789092,
+      "uploadedAt": "2026-12-24T23:28:52.683Z"
     }
   }
 }

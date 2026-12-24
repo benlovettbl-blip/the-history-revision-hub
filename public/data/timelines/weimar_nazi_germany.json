@@ -149,7 +149,9 @@
           "term": "Freikorps",
           "definition": "Fiercely nationalistic, anti-communist volunteer paramilitary units of demobilised ex-soldiers used by Ebert against left-wing risings."
         }
-      ]
+      ],
+      "mapUrl": "/images/weimar_nazi_germany/maps/wng_map_l1_german_revolution_weimar_1918_19.svg",
+      "mapCaption": "Revolutionary flashpoints from Kiel and Berlin to Weimar (1918–19)."
     },
     {
       "num": 3,
@@ -264,7 +266,9 @@
           "term": "Völkischer Beobachter",
           "definition": "Munich newspaper purchased by the NSDAP in December 1920 as the official print voice of Nazi propaganda."
         }
-      ]
+      ],
+      "mapUrl": "/images/weimar_nazi_germany/maps/wng_map_l6_munich_putsch_nsdap_gau_network_1923_28.svg",
+      "mapCaption": "Munich origins of the DAP/NSDAP and Bavaria’s right-wing political base."
     },
     {
       "num": 6,
@@ -299,7 +303,9 @@
           "term": "Organisation Consul",
           "definition": "Secret right-wing nationalist terrorist group that assassinated Weimar ministers Matthias Erzberger (1921) and Walther Rathenau (1922)."
         }
-      ]
+      ],
+      "mapUrl": "/images/weimar_nazi_germany/maps/wng_map_l2_versailles_losses_ruhr_1919_23.svg",
+      "mapCaption": "Treaty of Versailles territorial losses and political flashpoints across early Weimar Germany (1919–23)."
     },
     {
       "num": 7,
@@ -334,7 +340,9 @@
           "term": "SA (Sturmabteilung)",
           "definition": "Nazi paramilitary 'Brownshirts' established in August 1921 under Ernst Röhm to protect Nazi speakers and beat up left-wing opponents."
         }
-      ]
+      ],
+      "mapUrl": "/images/weimar_nazi_germany/maps/wng_map_l6_munich_putsch_nsdap_gau_network_1923_28.svg",
+      "mapCaption": "NSDAP early Munich headquarters and Gau network expansion."
     },
     {
       "num": 8,
@@ -445,7 +453,9 @@
           "term": "Dawes Plan (1924)",
           "definition": "US-brokered pact scaling annual reparations to German capacity and injecting 800 million gold marks in Wall Street loans."
         }
-      ]
+      ],
+      "mapUrl": "/images/weimar_nazi_germany/maps/wng_map_l3_stresemann_locarno_recovery_1924_29.svg",
+      "mapCaption": "Stresemann’s recovery: Rentenmark, Dawes Plan loans, and Western diplomacy (1924–29)."
     },
     {
       "num": 11,
@@ -480,7 +490,9 @@
           "term": "Lebensraum ('Living Space')",
           "definition": "Hitler's foreign-policy goal of conquering land in Eastern Europe and Russia to feed and settle an expanded Aryan population."
         }
-      ]
+      ],
+      "mapUrl": "/images/weimar_nazi_germany/maps/wng_map_l6_munich_putsch_nsdap_gau_network_1923_28.svg",
+      "mapCaption": "Munich trial, Landsberg Fortress imprisonment, and post-1925 national Gau organisation."
     },
     {
       "num": 12,
@@ -592,7 +604,9 @@
           "term": "Bauhaus & New Objectivity",
           "definition": "Gropius's functionalist architecture school and gritty realist art (Dix, Grosz) exposing wartime trauma and social inequality."
         }
-      ]
+      ],
+      "mapUrl": "/images/weimar_nazi_germany/maps/wng_map_l3_stresemann_locarno_recovery_1924_29.svg",
+      "mapCaption": "Weimar Germany’s Golden Twenties diplomatic and economic stabilisation (1924–29)."
     },
     {
       "num": 15,
@@ -739,7 +753,9 @@
           "term": "Gleichschaltung",
           "definition": "Nazi 'coordination' bringing regional states (Länder), trade unions, civil service, and political life under one-party control."
         }
-      ]
+      ],
+      "mapUrl": "/images/weimar_nazi_germany/maps/wng_map_l10_nazi_police_state_camps_1933_39.svg",
+      "mapCaption": "Consolidation of the Nazi police state and early concentration camps after March 1933."
     },
     {
       "num": 19,
@@ -818,7 +834,9 @@
           "term": "Confessing Church (May 1934)",
           "definition": "Breakaway Protestant church co-founded by Pastor Niemöller and Bonhoeffer rejecting Nazi interference in Christian doctrine."
         }
-      ]
+      ],
+      "mapUrl": "/images/weimar_nazi_germany/maps/wng_map_l10_nazi_police_state_camps_1933_39.svg",
+      "mapCaption": "State coordination of churches, courts, and surveillance across Nazi Germany (1933–39)."
     },
     {
       "num": 21,
@@ -854,7 +872,9 @@
           "term": "Führer & Army Oath (2 Aug 1934)",
           "definition": "Hitler's merger of President and Chancellor upon Hindenburg's death, backed by an unconditional personal military oath of loyalty."
         }
-      ]
+      ],
+      "mapUrl": "/images/weimar_nazi_germany/maps/wng_map_l10_nazi_police_state_camps_1933_39.svg",
+      "mapCaption": "SS supremacy and police-state apparatus after the Night of the Long Knives (1934)."
     },
     {
       "num": 22,
@@ -933,7 +953,9 @@
           "term": "Roma, Sinti & Paragraph 175",
           "definition": "Racial registration and municipal camp internment (e.g. Berlin-Marzahn 1936) of Roma/Sinti alongside camp arrest of gay men."
         }
-      ]
+      ],
+      "mapUrl": "/images/weimar_nazi_germany/maps/wng_map_l16_kristallnacht_persecution_emigration_1938_39.svg",
+      "mapCaption": "Escalating anti-Jewish persecution from the 1933 boycott and 1935 Nuremberg Laws to emigration."
     },
     {
       "num": 24,
@@ -1087,7 +1109,9 @@
           "term": "Swing Youth",
           "definition": "Affluent urban teenagers in Hamburg and Berlin who rejected Nazi militarism by wearing English fashion, welcoming Jews, and playing American swing."
         }
-      ]
+      ],
+      "mapUrl": "/images/weimar_nazi_germany/maps/wng_map_l10_nazi_police_state_camps_1933_39.svg",
+      "mapCaption": "Gestapo surveillance networks confronting church and youth opposition across Germany (1937–39)."
     },
     {
       "num": 28,

@@ -463,7 +463,6 @@ function wrapMarkSchemeHtml(docTitle, innerBodyHtml) {
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>${docTitle}</title>
   <style>
-    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
     * { box-sizing: border-box; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
     body { margin: 0 auto; padding: 24px; background: #f8fafc; color: #0f172a; max-width: 940px; }
     .banner { background: linear-gradient(135deg, #7f1d1d 0%, #b91c1c 100%); color: #ffffff; padding: 22px 26px; border-radius: 10px; margin-bottom: 20px; }

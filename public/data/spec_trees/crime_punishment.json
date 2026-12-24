@@ -5,7 +5,10 @@
   "courseTitle": "Crime and Punishment in Britain, c1000–present & Whitechapel, c1870–c1900",
   "examDateBoundary": "c1000–present (Whitechapel: c1870–c1900)",
   "disclaimer": "Aligned to Pearson Edexcel GCSE (9–1) History (1HI0). Independent educational resource — not endorsed by Pearson.",
-  "nonExaminedContextNote": "Roman Britain predates c1000 and sits outside Edexcel Option 10; Section B examines c1000–present across four thematic eras, while Section A examines Whitechapel strictly between c1870 and c1900.",
+  "nonExaminedContextNote": {
+    "badge": "Date Boundary: c1000–present & Whitechapel c1870–c1900 (Option 10)",
+    "summary": "Roman Britain predates c1000 and sits outside Edexcel Option 10; Section B examines c1000–present across four thematic eras, while Section A examines Whitechapel strictly between c1870 and c1900."
+  },
   "rescueTop10": [
     {
       "year": "1066–c1087",

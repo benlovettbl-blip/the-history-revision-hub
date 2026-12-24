@@ -5,7 +5,10 @@
   "courseTitle": "Warfare and British society, c1250–present and London and the Second World War, 1939–45",
   "examDateBoundary": "c1250–present & London 1939–45",
   "disclaimer": "Aligned to Pearson Edexcel GCSE (9–1) History (1HI0/12). Independent educational resource — not endorsed by Pearson.",
-  "nonExaminedContextNote": "Anglo-Saxon and early Norman campaigns before c1250 provide background context only; Edexcel Option 12 begins at c1250.",
+  "nonExaminedContextNote": {
+    "badge": "Date Boundary: c1250–present & London 1939–45 (Option 12)",
+    "summary": "Anglo-Saxon and early Norman campaigns before c1250 provide background context only; Edexcel Option 12 Section B begins at c1250 and Section A examines London and the Second World War strictly in 1939–45."
+  },
   "rescueTop10": [
     {
       "year": "1285–1453",

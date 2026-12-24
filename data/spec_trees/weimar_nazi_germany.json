@@ -5,7 +5,10 @@
   "courseTitle": "Weimar and Nazi Germany, 1918–39",
   "examDateBoundary": "1918–1939",
   "disclaimer": "Aligned to Pearson Edexcel GCSE (9–1) History (1HI0). Independent educational resource — not endorsed by Pearson.",
-  "nonExaminedContextNote": null,
+  "nonExaminedContextNote": {
+    "badge": "Date Boundary: 1918–1939 (Option 31)",
+    "summary": "Second World War events after September 1939 (the Final Solution, White Rose, Stauffenberg plot, wartime bombing) sit outside Edexcel Option 31; exam questions strictly examine 1918–1939."
+  },
   "rescueTop10": [
     {
       "year": "1918 (Nov)",

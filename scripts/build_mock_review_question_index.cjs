@@ -655,10 +655,11 @@ function parseSummativeMockHtml(filePath, unitMeta) {
         pushExtracted('p2p_q1a', line);
       } else if (/(?:1\s*\(b\)|^\(b\))\s*Explain one consequence of/i.test(line) || (seenLocal.has('p2p_q1a_seen') && /^Explain one consequence of/i.test(line))) {
         pushExtracted('p2p_q1b', line);
-      } else if (/^(?:2\s*)?Write a narrative account/i.test(line)) {
+      } else if (/^(?:2[.)]?\s*)?Write a narrative account/i.test(line)) {
         pushExtracted('p2p_q2', line);
-      } else if (/^(?:[•*-]\s*)?(?:Explain\s+)?[Tt]he importance of\b/i.test(line)) {
-        const cleanImp = line.startsWith('Explain') ? line : `Explain ${line.charAt(0).toLowerCase()}${line.slice(1)}`;
+      } else if (/^(?:[•*-]\s*)?(?:Option\s+[A-C]\s*:\s*)?(?:Explain\s+)?[Tt]he importance of\b/i.test(line)) {
+        const strippedOpt = line.replace(/^(?:[•*-]\s*)?Option\s+[A-C]\s*:\s*/i, '').trim();
+        const cleanImp = /^Explain\b/i.test(strippedOpt) ? strippedOpt : `Explain ${strippedOpt.charAt(0).toLowerCase()}${strippedOpt.slice(1)}`;
         pushExtracted('p2p_q3', cleanImp);
       } else if (/Explain the importance of\b/i.test(line) && nextLine) {
         pushExtracted('p2p_q3', line);

@@ -1,0 +1,3938 @@
+{
+  "unit_id": "russia_soviet_union",
+  "lessons": {
+    "lesson_1_1": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "military defeats",
+            "bullet": "When the First World War began in August 1914, patriotic crowds cheered Tsar Nicholas II outside the Winter Palace."
+          },
+          {
+            "hint": "First World War",
+            "bullet": "Within weeks, outdated training and poor railways produced catastrophic military defeats against modern German forces at Tannenberg and the Masurian Lakes."
+          },
+          {
+            "hint": "shell shortages",
+            "bullet": "By December 1916, Russia had lost over 5 million men dead, wounded, or captured."
+          },
+          {
+            "hint": "military defeats",
+            "bullet": "Supply failures deepened army bitterness."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Tannenberg & Masurian Lakes defeats, costing over 5 million casualties by 1916."
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "shattered soldier morale and convinced troops that imperial officers were incompetent."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL TRIGGER",
+            "stem": "In 1914–1916, __________ helped trigger __________."
+          },
+          {
+            "badge": "CORE MECHANISM",
+            "stem": "Authorities or rivals responded via __________ rather than __________."
+          },
+          {
+            "badge": "HISTORICAL SIGNIFICANCE",
+            "stem": "Ultimately, __________ altered Russia because __________."
+          }
+        ],
+        "watch_out": "Russian armies suffered crushing First World War defeats at Tannenberg and Masurian Lakes, leaving millions dead, wounded, or captured while soldiers lacked rifles, boots. Artillery shells.",
+        "prose_hash": "0d462b8a7b",
+        "prose_fp": "ce94fc21",
+        "question_hash": "05a19b5c93"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "growing discontent",
+            "bullet": "War disrupted the countryside, home to four-fifths of Russia’s population."
+          },
+          {
+            "hint": "peasants",
+            "bullet": "Between 1915 and early 1917, conscripting 15 million peasants and requisitioning over two million horses stripped villages of farm labour."
+          },
+          {
+            "hint": "conscription",
+            "bullet": "Growing discontent among peasants sharpened as casualty lists lengthened."
+          },
+          {
+            "hint": "growing discontent",
+            "bullet": "Economic chaos broke the food trade between countryside and towns."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Conscription of 15 million farm men and grain hoarding as paper money lost value."
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "reduced urban grain deliveries while turning exhausted villages sharply against tsarist officials."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY ACTOR MOVE",
+            "stem": "Peasants across Russian Provinces drove events forward by __________."
+          },
+          {
+            "badge": "PRESSURE POINT",
+            "stem": "Ordinary citizens reacted sharply when __________ threatened __________."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "By closing this stage, __________ left opponents __________."
+          }
+        ],
+        "watch_out": "Conscripting 15 million peasants and requisitioning horses hurt villages from 1915 to 1917. Treble inflation led peasants to hoard grain rather than sell for paper roubles.",
+        "prose_hash": "6e07682e49",
+        "prose_fp": "0bd0710b",
+        "question_hash": "8f254e17a0"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "town workers",
+            "bullet": "Across Petrograd and Moscow, wartime crowding stretched housing and food supplies to breaking point."
+          },
+          {
+            "hint": "economic & social effects",
+            "bullet": "Munitions growth brought tens of thousands of new town workers into slums where families shared freezing rooms."
+          },
+          {
+            "hint": "fuel shortages",
+            "bullet": "Meanwhile, army priority clogged single-track railways, cutting Petrograd’s daily coal and flour deliveries almost in half."
+          },
+          {
+            "hint": "town workers",
+            "bullet": "The economic and social effects were severe."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "300% inflation, frozen rail networks, and 12-hour shifts with falling living standards."
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "turned Petrograd and Moscow factories into centres of open political protest."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EVIDENCE CHECK",
+            "stem": "Concrete proof from this stage shows __________ reaching __________."
+          },
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Unlike earlier promises of __________, state actions enforced __________."
+          },
+          {
+            "badge": "NEXT LINK",
+            "stem": "As a result, tensions pushed Russia directly toward __________."
+          }
+        ],
+        "watch_out": "Town workers were not protesting only over wages—freezing overcrowded flats and halved coal and flour deliveries turned factories into political flashpoints.",
+        "prose_hash": "073c0f5047",
+        "prose_fp": "67fbb308",
+        "question_hash": "53d408f82e"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Tsar as commander-in-chief",
+            "bullet": "In August 1915, against unanimous advice from cabinet ministers, Tsar Nicholas II dismissed Grand Duke Nikolai and named himself commander-in-chief at Mogilev headquarters."
+          },
+          {
+            "hint": "Mogilev",
+            "bullet": "Nicholas lacked military training, yet believed a Romanov ruler must stand beside his soldiers during Russia’s darkest trial."
+          },
+          {
+            "hint": "political blame",
+            "bullet": "The political effects were immediate and fatal."
+          },
+          {
+            "hint": "Tsar as commander-in-chief",
+            "bullet": "Previously, anger fell upon incompetent generals and corrupt officials rather than the throne."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Nicholas II assumed personal army command in August 1915, leaving ministers behind."
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "tied every future defeat directly to the Tsar’s own name while destabilising Petrograd."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL TRIGGER",
+            "stem": "In AUG 1915–1916, __________ helped trigger __________."
+          },
+          {
+            "badge": "CORE MECHANISM",
+            "stem": "Authorities or rivals responded via __________ rather than __________."
+          },
+          {
+            "badge": "HISTORICAL SIGNIFICANCE",
+            "stem": "Ultimately, __________ altered Russia because __________."
+          }
+        ],
+        "watch_out": "Nicholas II did not strengthen morale by moving to Mogilev—personal command tied every military defeat directly to the Tsar while leaving Petrograd leaderless.",
+        "prose_hash": "f98f4f5c84",
+        "prose_fp": "09c8782f",
+        "question_hash": "115cd218b1"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Rasputin",
+            "bullet": "With Nicholas at Mogilev, German-born Tsarina Alexandra oversaw domestic affairs and leaned heavily on Rasputin, a Siberian mystic who eased her son Alexei’s painful haemophilia."
+          },
+          {
+            "hint": "Tsarina Alexandra",
+            "bullet": "Ordinary soldiers and nobles alike hated hearing rumours that a dirty, drunken peasant influenced cabinet appointments while Russians died fighting Germany."
+          },
+          {
+            "hint": "isolated monarchy",
+            "bullet": "To save the dynasty, Prince Felix Yusupov and two nobles assassinated Rasputin in December 1916."
+          },
+          {
+            "hint": "Rasputin",
+            "bullet": "Yet Nicholas still rejected State Duma calls for a responsible parliament, stubbornly defending complete autocracy even as bread queues froze outside palace gates."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "German-born Tsarina Alexandra relied on Siberian holy man Rasputin to appoint ministers."
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "left the Romanov dynasty with virtually no defenders left by January 1917."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY ACTOR MOVE",
+            "stem": "Tsarina Alexandra & Grigori Rasputin drove events forward by __________."
+          },
+          {
+            "badge": "PRESSURE POINT",
+            "stem": "Ordinary citizens reacted sharply when __________ threatened __________."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "By closing this stage, __________ left opponents __________."
+          }
+        ],
+        "watch_out": "Tsarina Alexandra’s German birth and reliance on the scandalous mystic Rasputin to dismiss capable ministers convinced nobles, Duma politicians. Ordinary citizens that the court was corrupt or treasonous.",
+        "prose_hash": "a1939aea52",
+        "prose_fp": "f2ad2ea0",
+        "question_hash": "6827bf6946"
+      }
+    ],
+    "lesson_1_2": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "events in Petrograd",
+            "bullet": "Bitterly cold winter snow gripped Petrograd in February 1917, freezing locomotives and starving city bakeries of flour."
+          },
+          {
+            "hint": "February 1917",
+            "bullet": "On 18 February, workers at the giant Putilov steelworks demanded higher wages; management locked out 30,000 employees on 22 February, pouring angry skilled craftsmen onto snowbound streets."
+          },
+          {
+            "hint": "strikes",
+            "bullet": "Next morning, 23 February, city officials announced strict bread rationing."
+          },
+          {
+            "hint": "events in Petrograd",
+            "bullet": "Furious women textile workers celebrating International Women’s Day marched out from the Vyborg district urging metalworkers to join them."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Bread rationing rumours plus a lockout of 30,000 Putilov steelworkers on 22 February."
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "brought tens of thousands of angry hungry citizens into Nevsky Prospekt simultaneously."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY ACTOR MOVE",
+            "stem": "Petrograd Female Textile Workers & Putilov Engineers drove events forward by __________."
+          },
+          {
+            "badge": "PRESSURE POINT",
+            "stem": "Ordinary citizens reacted sharply when __________ threatened __________."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "By closing this stage, __________ left opponents __________."
+          }
+        ],
+        "watch_out": "When Petrograd’s giant Putilov steelworks locked out 30,000 workers and authorities announced bread rationing. International Women’s Day marches on 23 February united women and factory strikers demanding bread, peace. An end to Tsarism.",
+        "prose_hash": "5e4f354f02",
+        "prose_fp": "209752f5",
+        "question_hash": "0dfc510c71"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "general strike",
+            "bullet": "Across 24 and 25 February 1917, protests grew into a near-total general strike of over 200,000 workers."
+          },
+          {
+            "hint": "Cossacks waver",
+            "bullet": "Trams froze mid-street, newspapers stopped printing, and red banners demanded \"Down with the Tsar!\"."
+          },
+          {
+            "hint": "Nevsky Prospekt",
+            "bullet": "Even middle-class students and clerks marched across frozen Neva bridges past police cordons."
+          },
+          {
+            "hint": "general strike",
+            "bullet": "Crucially, traditional Tsarist policing began faltering."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Across 24 and 25 February 1917, over 200,000 workers joined a general strike as trams froze and Cossack horsemen hesitated."
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Middle-class citizens crossed frozen Neva bridges while Tsar Nicholas II brushed off warnings as street hooliganism."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EVIDENCE CHECK",
+            "stem": "Concrete proof from this stage shows __________ reaching __________."
+          },
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Unlike earlier promises of __________, state actions enforced __________."
+          },
+          {
+            "badge": "NEXT LINK",
+            "stem": "As a result, tensions pushed Russia directly toward __________."
+          }
+        ],
+        "watch_out": "On 24 and 25 February 1917, over 200,000 strikers shut trams and newspapers in a general strike, middle-class citizens marched across Neva bridges. Cossack horsemen exchanged winks instead of charging protesters.",
+        "prose_hash": "c8a24218f8",
+        "prose_fp": "5bbb922b",
+        "question_hash": "a899787762"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "mutiny in the army",
+            "bullet": "On Saturday night, 25 February, Nicholas II telegraphed Petrograd commander General Khabalov ordering him to crush disorder by rifle fire the next day."
+          },
+          {
+            "hint": "Petrograd Garrison",
+            "bullet": "On Sunday 26 February, training detachments opened fire along Nevsky Prospekt, killing roughly forty unarmed demonstrators and turning shock into cold fury."
+          },
+          {
+            "hint": "arsenals",
+            "bullet": "That night brought the decisive mutiny in the army inside the Petrograd Garrison."
+          },
+          {
+            "hint": "mutiny in the army",
+            "bullet": "Sergeants in the Volynsky Regiment refused to shoot civilians; next morning they shot their officer and rallied other barracks."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Tsar ordered General Khabalov to suppress unrest by rifle fire; troops killed 40 on 26 Feb."
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "stripped Nicholas II of all loyal armed force inside his own capital."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL TRIGGER",
+            "stem": "In 26–27 FEB 1917, __________ helped trigger __________."
+          },
+          {
+            "badge": "CORE MECHANISM",
+            "stem": "Authorities or rivals responded via __________ rather than __________."
+          },
+          {
+            "badge": "HISTORICAL SIGNIFICANCE",
+            "stem": "Ultimately, __________ altered Russia because __________."
+          }
+        ],
+        "watch_out": "After troops reluctantly shot 40 unarmed demonstrators on 26 February, the Pavlovsky and Volynsky regiments refused further orders, shot their officers, armed workers. Joined the revolt across the city.",
+        "prose_hash": "253adff484",
+        "prose_fp": "9b97482a",
+        "question_hash": "acb31691c3"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Tsar’s absence",
+            "bullet": "Throughout those crucial five days, the Tsar’s absence at Mogilev proved fatal to the monarchy."
+          },
+          {
+            "hint": "Tauride Palace",
+            "bullet": "Relying on optimistic palace wires, Nicholas ordered the State Duma dissolved on 26 February."
+          },
+          {
+            "hint": "power vacuum",
+            "bullet": "Twelve prominent deputies refused to go home, staying inside Petrograd’s Tauride Palace to form a temporary executive committee."
+          },
+          {
+            "hint": "Tsar’s absence",
+            "bullet": "Simultaneously, factory workers and mutinous soldiers packed another wing of the same Tauride Palace, electing delegates to the revived Petrograd Soviet."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Nicholas dissolved the Duma by telegraph while stranded away from Petrograd."
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "forced Duma liberals and socialist councils to seize authority before Nicholas could return."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY ACTOR MOVE",
+            "stem": "State Duma Committee & Petrograd Soviet drove events forward by __________."
+          },
+          {
+            "badge": "PRESSURE POINT",
+            "stem": "Ordinary citizens reacted sharply when __________ threatened __________."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "By closing this stage, __________ left opponents __________."
+          }
+        ],
+        "watch_out": "Both rival bodies formed inside the same Tauride Palace—Duma deputies and the Petrograd Soviet filled the power vacuum together, creating fragile Dual Power.",
+        "prose_hash": "949a6073b1",
+        "prose_fp": "47103b23",
+        "question_hash": "910a682d14"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "abdication",
+            "bullet": "Shunted into a railway siding at Pskov on 1 March, Nicholas met General Ruzsky and read telegrams from all senior front-line commanders."
+          },
+          {
+            "hint": "Pskov railway carriage",
+            "bullet": "To his quiet shock, every leading general agreed with visiting Duma envoys Guchkov and Shulgin: the army could no longer fight unless Nicholas gave up the crown."
+          },
+          {
+            "hint": "Romanov dynasty",
+            "bullet": "On 2 March 1917, inside his green-draped train carriage, Nicholas signed his abdication, passing the throne to his brother Grand Duke Mikhail rather than his fragile son Alexei."
+          },
+          {
+            "hint": "abdication",
+            "bullet": "When Mikhail refused the crown next day without an elected assembly’s consent, three centuries of Romanov rule ended overnight."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Front-line commanders advised abdication; Grand Duke Mikhail refused the crown."
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "ended three centuries of Romanov autocracy without a single battle to save the Tsar."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EVIDENCE CHECK",
+            "stem": "Concrete proof from this stage shows __________ reaching __________."
+          },
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Unlike earlier promises of __________, state actions enforced __________."
+          },
+          {
+            "badge": "NEXT LINK",
+            "stem": "As a result, tensions pushed Russia directly toward __________."
+          }
+        ],
+        "watch_out": "Trapped inside his train at Pskov. Nicholas II signed his abdication on 2 March after senior army generals joined. Duma envoys in warning that only stepping down could prevent wider military collapse. His brother Mikhail refused the throne next day.",
+        "prose_hash": "dfc79a188a",
+        "prose_fp": "e160dea7",
+        "question_hash": "c028a731dd"
+      }
+    ],
+    "lesson_1_3": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Provisional Government",
+            "bullet": "Following Nicholas II’s abdication, twelve Duma deputies formed the Provisional Government on 2 March 1917—an establishment led by Prince Georgy Lvov alongside eloquent lawyer Alexander Kerensky."
+          },
+          {
+            "hint": "Constituent Assembly",
+            "bullet": "This establishment was meant as a temporary bridge until nationwide elections for a Constituent Assembly."
+          },
+          {
+            "hint": "early reforms",
+            "bullet": "Initially, the cabinet passed popular liberal reforms: abolishing the Okhrana secret police, releasing political prisoners, granting free press and assembly, and ending religious discrimination."
+          },
+          {
+            "hint": "Provisional Government",
+            "bullet": "Yet those very freedoms allowed angry opponents to organise openly, while the ministers remained unelected landlords and industrialists out of touch with workers."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Twelve Duma deputies formed a temporary cabinet pending national elections."
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "granted sweeping civil liberties yet lacked any democratic mandate from voters."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EVIDENCE CHECK",
+            "stem": "Concrete proof from this stage shows __________ reaching __________."
+          },
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Unlike earlier promises of __________, state actions enforced __________."
+          },
+          {
+            "badge": "NEXT LINK",
+            "stem": "As a result, tensions pushed Russia directly toward __________."
+          }
+        ],
+        "watch_out": "Formed by unelected upper- and middle-class Duma politicians under Prince Lvov and Justice Minister Kerensky. The Provisional Government granted wide democratic freedoms yet lacked public legitimacy until an elected Constituent Assembly could meet.",
+        "prose_hash": "fae5ef85f9",
+        "prose_fp": "d8aa74e7",
+        "question_hash": "b0b0432bdd"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Dual Control",
+            "bullet": "From day one, ministers did not rule alone: they operated in uneasy partnership with the Petrograd Soviet, an arrangement historians call Dual Control."
+          },
+          {
+            "hint": "Soviet Order Number 1",
+            "bullet": "Because workers and soldiers trusted elected Soviet deputies far more than privileged ministers, the Soviet held practical control over railways, postal offices, factories, and troops."
+          },
+          {
+            "hint": "soldiers’ committees",
+            "bullet": "On 1 March, the Soviet issued Soviet Order Number 1, which proved devastating to government authority."
+          },
+          {
+            "hint": "Dual Control",
+            "bullet": "It instructed regiments to elect soldier committees to guard all weapons."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Petrograd Soviet issued Order Number 1 giving elected soldier committees control over weapons."
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "ensured the Provisional Government had formal responsibility without real military control."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL TRIGGER",
+            "stem": "In 1 MAR–APR 1917, __________ helped trigger __________."
+          },
+          {
+            "badge": "CORE MECHANISM",
+            "stem": "Authorities or rivals responded via __________ rather than __________."
+          },
+          {
+            "badge": "HISTORICAL SIGNIFICANCE",
+            "stem": "Ultimately, __________ altered Russia because __________."
+          }
+        ],
+        "watch_out": "Under Dual Control, ministers had to share authority with the Petrograd Soviet. Whose Order Number 1 gave elected soldier committees control over weapons and restricted officers unless the Soviet agreed.",
+        "prose_hash": "518598bfd8",
+        "prose_fp": "b13e3390",
+        "question_hash": "dc36e7739d"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "weaknesses and failures",
+            "bullet": "Fatal weaknesses and failures rapidly alienated ordinary Russians from the Provisional Government."
+          },
+          {
+            "hint": "First World War",
+            "bullet": "Dependent on British and French financial loans, the cabinet insisted Russia must honour alliances and keep fighting Germany."
+          },
+          {
+            "hint": "land seizures",
+            "bullet": "When Foreign Minister Milyukov leaked his commitment to Allied victory in April, furious street protests forced his resignation."
+          },
+          {
+            "hint": "weaknesses and failures",
+            "bullet": "Equally damaging was hesitation over land and food."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Ministers honoured Allied war debts and delayed land reform until the Constituent Assembly."
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "drove hungry soldiers to desert and peasants to seize estates illegally."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY ACTOR MOVE",
+            "stem": "Provisional Government Ministers & Rural Peasants drove events forward by __________."
+          },
+          {
+            "badge": "PRESSURE POINT",
+            "stem": "Ordinary citizens reacted sharply when __________ threatened __________."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "By closing this stage, __________ left opponents __________."
+          }
+        ],
+        "watch_out": "Ministers continued the First World War to secure Western Allied loans and delayed land redistribution for legal reasons. Causing troops to desert and peasants to seize noble estates violently.",
+        "prose_hash": "f3052c7b5d",
+        "prose_fp": "fa0703ec",
+        "question_hash": "d6a004f5b2"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Kerensky",
+            "bullet": "Seeking patriotic glory to silence critics, War Minister Alexander Kerensky toured front-line trenches in May 1917, delivering fiery speeches to persuade weary soldiers to attack once more."
+          },
+          {
+            "hint": "June Offensive",
+            "bullet": "On 18 June, he launched a major offensive against Austro-Hungarian forces in Galicia, gambling everything on military triumph."
+          },
+          {
+            "hint": "mass desertion",
+            "bullet": "After brief gains, German reinforcements smashed back through disintegrating Russian regiments."
+          },
+          {
+            "hint": "Kerensky",
+            "bullet": "Around 400,000 Russian soldiers were killed, wounded, or captured while entire units shot officers and headed home."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Kerensky ordered a major summer offensive against Austria-Hungary on 18 June."
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "shattered remaining army discipline and prompted Kerensky to appoint conservative General Kornilov."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EVIDENCE CHECK",
+            "stem": "Concrete proof from this stage shows __________ reaching __________."
+          },
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Unlike earlier promises of __________, state actions enforced __________."
+          },
+          {
+            "badge": "NEXT LINK",
+            "stem": "As a result, tensions pushed Russia directly toward __________."
+          }
+        ],
+        "watch_out": "War Minister Kerensky launched a patriotic June Offensive hoping victory would unite Russia. But German-backed counter-attacks inflicted 400,000 casualties and triggered mass desertion and angry protests back in Petrograd.",
+        "prose_hash": "021c6f40e5",
+        "prose_fp": "7546f3de",
+        "question_hash": "d05de46cc7"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Kornilov Revolt",
+            "bullet": "In July 1917, Kerensky appointed conservative General Lavr Kornilov as Commander-in-Chief to restore discipline."
+          },
+          {
+            "hint": "Bolshevik Red Guards",
+            "bullet": "Fearing socialist anarchy, Kornilov ordered Cossack and Caucasian troops toward Petrograd on 27 August during the Kornilov Revolt."
+          },
+          {
+            "hint": "Kerensky humiliated",
+            "bullet": "His clear goal was shutting the Petrograd Soviet and imposing military rule."
+          },
+          {
+            "hint": "Kornilov Revolt",
+            "bullet": "Panicking, Kerensky begged the Petrograd Soviet for protection, freed jailed Bolshevik leaders, and handed 40,000 rifles to Red Guard workers."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Army chief Kornilov ordered troops toward Petrograd to crush the Soviet and restore order."
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "destroyed Kerensky’s credibility while leaving the Bolsheviks armed and hailed as saviours."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL TRIGGER",
+            "stem": "In AUG–SEP 1917, __________ helped trigger __________."
+          },
+          {
+            "badge": "CORE MECHANISM",
+            "stem": "Authorities or rivals responded via __________ rather than __________."
+          },
+          {
+            "badge": "HISTORICAL SIGNIFICANCE",
+            "stem": "Ultimately, __________ altered Russia because __________."
+          }
+        ],
+        "watch_out": "When General Kornilov marched troops toward Petrograd in August 1917, panicked Prime Minister Kerensky released jailed Bolsheviks and supplied 40. 000 rifles to Red Guards, wrecking his own prestige while leaving Bolsheviks armed and popular.",
+        "prose_hash": "2a9e6b1a84",
+        "prose_fp": "ff424cca",
+        "question_hash": "0db5681487"
+      }
+    ],
+    "lesson_1_4": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Lenin’s return",
+            "bullet": "While the Bolshevik Party initially supported the Provisional Government cautiously, German officials gambled on sending exiled leader Vladimir Lenin home across Europe in a sealed train."
+          },
+          {
+            "hint": "April Theses",
+            "bullet": "Steaming into Petrograd’s Finland Station on 3 April 1917, Lenin’s return electrified waiting Red Guards and sailors beneath glaring searchlights."
+          },
+          {
+            "hint": "Peace Bread and Land",
+            "bullet": "Next day Lenin stunned even loyal Bolsheviks with his April Theses."
+          },
+          {
+            "hint": "Lenin’s return",
+            "bullet": "He demanded an immediate halt to the First World War, land transfer to peasants, and zero cooperation with “capitalist” ministers."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Germany transported exiled Lenin across wartime borders in a sealed train to Petrograd."
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "gave the tiny Bolshevik Party bold, uncompromising slogans distinct from every rival."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL TRIGGER",
+            "stem": "In 3–4 APR 1917, __________ helped trigger __________."
+          },
+          {
+            "badge": "CORE MECHANISM",
+            "stem": "Authorities or rivals responded via __________ rather than __________."
+          },
+          {
+            "badge": "HISTORICAL SIGNIFICANCE",
+            "stem": "Ultimately, __________ altered Russia because __________."
+          }
+        ],
+        "watch_out": "Returning from Swiss exile on 3 April 1917, Lenin issued his April Theses ending Bolshevik cooperation with the Provisional Government and rallying workers, peasants. Soldiers behind two sharp slogans. “Peace, Bread and Land” and “All Power to the Soviets”.",
+        "prose_hash": "d792297fb8",
+        "prose_fp": "620a772c",
+        "question_hash": "02166fe331"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "July Days",
+            "bullet": "After the failed June Offensive, 20,000 armed Kronstadt sailors, workers, and soldiers flooded Petrograd on 3–6 July 1917 demanding Soviet power."
+          },
+          {
+            "hint": "growth in support",
+            "bullet": "Lenin judged this “July Days” uprising premature and offered lukewarm backing."
+          },
+          {
+            "hint": "Soviet majorities",
+            "bullet": "Loyal troops crushed the march, shut Pravda presses, arrested Leon Trotsky, and forced Lenin across the Finnish border."
+          },
+          {
+            "hint": "July Days",
+            "bullet": "Yet Provisional Government recovery proved brief."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Disorganised armed demonstrations on 3–6 July provoked a fierce government crackdown."
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "temporarily jailed Trotsky and drove Lenin into Finland, yet failed to stop autumn Bolshevik gains."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY ACTOR MOVE",
+            "stem": "Petrograd Soldiers, Kronstadt Sailors & Bolshevik Organisers drove events forward by __________."
+          },
+          {
+            "badge": "PRESSURE POINT",
+            "stem": "Ordinary citizens reacted sharply when __________ threatened __________."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "By closing this stage, __________ left opponents __________."
+          }
+        ],
+        "watch_out": "Although troops scattered uncoordinated July Days protests, arrested Trotsky. Forced Lenin into Finnish hiding, war fatigue and the Kornilov Revolt restored support so Bolsheviks won majorities in the Petrograd and Moscow Soviets by September.",
+        "prose_hash": "15e43d7849",
+        "prose_fp": "1bde003a",
+        "question_hash": "155018e333"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "roles of Trotsky and Lenin",
+            "bullet": "Understanding the roles of Trotsky and Lenin explains why October 1917 succeeded."
+          },
+          {
+            "hint": "MRC",
+            "bullet": "Slipping back into Petrograd in disguise, Lenin badgered his hesitant Central Committee on 10 October into voting 10–2 for armed seizure."
+          },
+          {
+            "hint": "Central Committee",
+            "bullet": "He rejected Zinoviev and Kamenev’s warnings and insisted on striking before the Soviet Congress opened."
+          },
+          {
+            "hint": "roles of Trotsky and Lenin",
+            "bullet": "While Lenin supplied relentless political will, Leon Trotsky directed the practical takeover."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Lenin secretly slipped back into Petrograd to persuade a divided Central Committee."
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "locked in exact dates and tactical control over every key Petrograd bridge and regiment."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EVIDENCE CHECK",
+            "stem": "Concrete proof from this stage shows __________ reaching __________."
+          },
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Unlike earlier promises of __________, state actions enforced __________."
+          },
+          {
+            "badge": "NEXT LINK",
+            "stem": "As a result, tensions pushed Russia directly toward __________."
+          }
+        ],
+        "watch_out": "Lenin secretly returned to bully doubting colleagues into voting for an immediate uprising before the All-Russian Congress of Soviets met. Trotsky organised the troops, weapons, and tactics cleanly through the Military Revolutionary Committee.",
+        "prose_hash": "854f57b4e1",
+        "prose_fp": "7f104aa2",
+        "question_hash": "50fa7f2a19"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "seizure of power",
+            "bullet": "When Kerensky shut down Bolshevik presses on 24 October 1917, Trotsky seized the legal pretext to defend the Soviet."
+          },
+          {
+            "hint": "October 1917",
+            "bullet": "Throughout that night, calm Red Guards and Kronstadt sailors seized bridges, telephone exchanges, railways, and state banks."
+          },
+          {
+            "hint": "Winter Palace",
+            "bullet": "Meanwhile, Petrograd cafés, trams, and theatres stayed open normally."
+          },
+          {
+            "hint": "seizure of power",
+            "bullet": "By dawn on 25 October, Kerensky fled in a borrowed American Embassy car seeking loyal troops."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Kerensky closed two Bolshevik newspapers on 24 October, giving Trotsky a defensive excuse."
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "handing Petrograd’s infrastructure to Trotsky’s forces almost without bloodshed."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL TRIGGER",
+            "stem": "In 24–25 OCT 1917, __________ helped trigger __________."
+          },
+          {
+            "badge": "CORE MECHANISM",
+            "stem": "Authorities or rivals responded via __________ rather than __________."
+          },
+          {
+            "badge": "HISTORICAL SIGNIFICANCE",
+            "stem": "Ultimately, __________ altered Russia because __________."
+          }
+        ],
+        "watch_out": "Between 24 and 25 October 1917, Trotsky’s MRC Red Guards and Kronstadt sailors smoothly seized bridges, railways. Telegraph offices, signalled by a blank shot from the cruiser Aurora before arresting ministers inside the weakly defended Winter Palace.",
+        "prose_hash": "e8db42fd88",
+        "prose_fp": "3c65252b",
+        "question_hash": "416f804847"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "reasons for success",
+            "bullet": "Multiple reasons for their success converged inside Smolny Institute on 25 October 1917."
+          },
+          {
+            "hint": "Sovnarkom",
+            "bullet": "First, the Provisional Government possessed almost no loyal troops willing to fight for it after the Kornilov crisis."
+          },
+          {
+            "hint": "Decrees on Peace & Land",
+            "bullet": "Second, Bolshevik slogans met immediate mass demands for land and peace far more crisply than rival coalition speeches."
+          },
+          {
+            "hint": "reasons for success",
+            "bullet": "Third, Lenin’s timing and Trotsky’s Military Revolutionary Committee struck before opposition groups could unite."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Menshevik and moderate SR delegates walked out in protest at the Soviet Congress."
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "left Lenin’s Bolsheviks unchallenged to form the new Soviet government at Smolny."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY ACTOR MOVE",
+            "stem": "Second All-Russian Congress of Soviets & Sovnarkom drove events forward by __________."
+          },
+          {
+            "badge": "PRESSURE POINT",
+            "stem": "Ordinary citizens reacted sharply when __________ threatened __________."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "By closing this stage, __________ left opponents __________."
+          }
+        ],
+        "watch_out": "Bolshevik success combined Provisional Government weakness, popular slogans matching peasant and soldier desires, Lenin’s decisive leadership, Trotsky’s smooth MRC coordination. Rivals’ tactical walkout from the Congress of Soviets.",
+        "prose_hash": "da32e4577d",
+        "prose_fp": "d077cdd2",
+        "question_hash": "c24e2eb731"
+      }
+    ],
+    "lesson_2_1": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Sovnarkom formed",
+            "bullet": "On 26 October 1917, Lenin formed a new Bolshevik cabinet called Sovnarkom, the Council of People’s Commissars."
+          },
+          {
+            "hint": "Decrees on Land & Peace",
+            "bullet": "Issuing early Bolshevik decrees of November–December 1917 brought urgent popularity across Russia."
+          },
+          {
+            "hint": "8-hour workday",
+            "bullet": "The Decree on Peace called for an immediate armistice without conquered territory, appealing to exhausted front-line soldiers."
+          },
+          {
+            "hint": "Sovnarkom formed",
+            "bullet": "Simultaneously, the Decree on Land legalised peasant seizures of aristocratic, Crown and Church estates without compensation."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Sovnarkom issued early Bolshevik decrees of November–December 1917 on peace and peasant land seizures."
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Factory workers gained an eight-hour day, unemployment insurance and workshop committees to win support across Russia."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY ACTOR MOVE",
+            "stem": "Lenin & Sovnarkom drove events forward by __________."
+          },
+          {
+            "badge": "PRESSURE POINT",
+            "stem": "Ordinary citizens reacted sharply when __________ threatened __________."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "By closing this stage, __________ left opponents __________."
+          }
+        ],
+        "watch_out": "Governing through Sovnarkom on 26 October 1917, Lenin issued rapid decrees on peace and land legalising peasant seizures of aristocratic and Church estates. Plus an eight-hour working day and unemployment insurance for workers.",
+        "prose_hash": "4b13158040",
+        "prose_fp": "72a0cb37",
+        "question_hash": "6e8d50c2be"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Opposition papers closed",
+            "bullet": "Popular decrees came paired with swift removal of political opposition."
+          },
+          {
+            "hint": "Kadets banned",
+            "bullet": "Within days of taking Petrograd, Sovnarkom shut down hostile newspapers and outlawed the liberal Constitutional Democratic Party, known as the Kadets."
+          },
+          {
+            "hint": "Cheka founded Dec 1917",
+            "bullet": "Only a handful of Left Socialist Revolutionaries briefly entered junior posts."
+          },
+          {
+            "hint": "Opposition papers closed",
+            "bullet": "On 7 December 1917, Lenin set up the Cheka, a secret political police force headed by Felix Dzerzhinsky."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Other socialist parties demanded a broad coalition government"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Silencing political rivals"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EVIDENCE CHECK",
+            "stem": "Concrete proof from this stage shows __________ reaching __________."
+          },
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Unlike earlier promises of __________, state actions enforced __________."
+          },
+          {
+            "badge": "NEXT LINK",
+            "stem": "As a result, tensions pushed Russia directly toward __________."
+          }
+        ],
+        "watch_out": "While offering popular concessions, Lenin crushed rival parties by banning opposition newspapers, outlawing the liberal Kadets, and creating the Cheka secret police under Felix Dzerzhinsky.",
+        "prose_hash": "b4786f8766",
+        "prose_fp": "ca8a7daf",
+        "question_hash": "e88035df86"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Nov 1917 free election",
+            "bullet": "Having criticised Kerensky for delaying Russia’s democratic elections, Lenin allowed voting for the nationwide Constituent Assembly to go ahead in November 1917."
+          },
+          {
+            "hint": "Bolsheviks 24%",
+            "bullet": "Over forty million citizens voted, making it the freest election in Russian history."
+          },
+          {
+            "hint": "Closed after 1 day",
+            "bullet": "However, peasant voters overwhelmingly backed the Socialist Revolutionaries, who won 370 seats compared to just 175 for the Bolsheviks."
+          },
+          {
+            "hint": "Nov 1917 free election",
+            "bullet": "When the Constituent Assembly finally met at the Tauride Palace on 5 January 1918, delegates rejected Lenin’s demand to surrender power to Sovnarkom."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Socialist Revolutionaries won twice as many seats as the Bolsheviks"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Rejecting parliamentary democracy"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL TRIGGER",
+            "stem": "In Jan 1918, __________ helped trigger __________."
+          },
+          {
+            "badge": "CORE MECHANISM",
+            "stem": "Authorities or rivals responded via __________ rather than __________."
+          },
+          {
+            "badge": "HISTORICAL SIGNIFICANCE",
+            "stem": "Ultimately, __________ altered Russia because __________."
+          }
+        ],
+        "watch_out": "When Russia’s November 1917 election gave the Socialist Revolutionaries 370 seats against 175 Bolshevik seats. Lenin rejected parliamentary democracy as bourgeois and sent Red Guards to close the Tauride Palace.",
+        "prose_hash": "9e6a942429",
+        "prose_fp": "90e7e331",
+        "question_hash": "4425a4e05e"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Brest-Litovsk 3 Mar 1918",
+            "bullet": "Lenin’s core reasons for seeking the Treaty of Brest-Litovsk were survival and keeping his promise of peace."
+          },
+          {
+            "hint": "Lost 34% population",
+            "bullet": "Russia’s army had melted away, and when Trotsky walked out of talks hoping German workers would revolt, German forces marched rapidly eastward in February 1918."
+          },
+          {
+            "hint": "3 bn roubles gold",
+            "bullet": "Lenin warned his divided party that refusing Germany’s ultimatum would destroy Bolshevik rule overnight."
+          },
+          {
+            "hint": "Brest-Litovsk 3 Mar 1918",
+            "bullet": "Signed on 3 March 1918, the terms stripped Russia of huge western lands: Poland, Finland, Ukraine and the Baltic states."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "German armies advanced almost unopposed toward Petrograd in February 1918"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Paying a brutal price for peace"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY ACTOR MOVE",
+            "stem": "Trotsky & German High Command drove events forward by __________."
+          },
+          {
+            "badge": "PRESSURE POINT",
+            "stem": "Ordinary citizens reacted sharply when __________ threatened __________."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "By closing this stage, __________ left opponents __________."
+          }
+        ],
+        "watch_out": "Russia’s army had collapsed and German troops were marching on Petrograd. Forcing Lenin to accept the March 1918 Treaty of Brest-Litovsk at the cost of a third of Russia’s population and half its industry.",
+        "prose_hash": "6934f99da7",
+        "prose_fp": "83a241af",
+        "question_hash": "2c226def0c"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Left SRs quit cabinet",
+            "bullet": "Different reactions to the Treaty of Brest-Litovsk split opinion sharply at home and abroad."
+          },
+          {
+            "hint": "Allies intervene",
+            "bullet": "Furious Left Socialist Revolutionaries resigned from Sovnarkom and later shot the German ambassador to restart war."
+          },
+          {
+            "hint": "White armies rally",
+            "bullet": "Russian officers saw handing away Ukraine as betrayal while cities faced fresh hunger."
+          },
+          {
+            "hint": "Left SRs quit cabinet",
+            "bullet": "Britain, France and other Western Allies condemned Russia’s exit for freeing German divisions for the Western Front."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Loss of Russia’s grain belt and exit from the Allied war effort"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Igniting internal and foreign opposition"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EVIDENCE CHECK",
+            "stem": "Concrete proof from this stage shows __________ reaching __________."
+          },
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Unlike earlier promises of __________, state actions enforced __________."
+          },
+          {
+            "badge": "NEXT LINK",
+            "stem": "As a result, tensions pushed Russia directly toward __________."
+          }
+        ],
+        "watch_out": "Brest-Litovsk bought the Bolsheviks survival and shifted the capital to Moscow. Angry Left SRs, Russian patriots and Western Allies reacted furiously, igniting foreign intervention and Civil War.",
+        "prose_hash": "c711b23d8c",
+        "prose_fp": "f2381e04",
+        "question_hash": "8ba247d35e"
+      }
+    ],
+    "lesson_2_2": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Whites unite loosely",
+            "bullet": "The causes of the Russian Civil War grew out of anger over closing the Constituent Assembly, signing Brest-Litovsk and early grain seizures."
+          },
+          {
+            "hint": "Czech Legion seize rail",
+            "bullet": "Fighting erupted in May 1918 when 40,000 armed Czech prisoners of war—known as the Czech Legion—seized the Trans-Siberian Railway after clashing with local Soviets."
+          },
+          {
+            "hint": "Greens defend villages",
+            "bullet": "Soon anti-Bolshevik forces known as the Whites assembled around tsarist generals Anton Denikin, Nikolai Yudenich and Alexander Kolchak."
+          },
+          {
+            "hint": "Whites unite loosely",
+            "bullet": "Alongside Reds and Whites stood regional peasant armies called the Greens, who fought both sides to stop men and grain being taken from villages."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Closure of Constituent Assembly, Brest-Litovsk and Czech Legion revolt"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Sparking multi-sided warfare"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EVIDENCE CHECK",
+            "stem": "Concrete proof from this stage shows __________ reaching __________."
+          },
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Unlike earlier promises of __________, state actions enforced __________."
+          },
+          {
+            "badge": "NEXT LINK",
+            "stem": "As a result, tensions pushed Russia directly toward __________."
+          }
+        ],
+        "watch_out": "Anger over Brest-Litovsk, closing the Constituent Assembly and grain seizures united monarchists and SRs into White armies. Sparked by the Czech Legion’s railway revolt in May 1918 while peasant Greens fought both sides.",
+        "prose_hash": "d8f7c833b6",
+        "prose_fp": "d785afc5",
+        "question_hash": "af6e610f54"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Mobile rail front",
+            "bullet": "Unlike First World War trench deadlock, the Civil War’s nature was brutal, fast-moving and fought along railway corridors by cavalry and armoured trains."
+          },
+          {
+            "hint": "Both sides commit atrocities",
+            "bullet": "Both Red and White troops tortured prisoners, burned rebellious villages and massacred Jewish communities in horrific pogroms across Ukraine."
+          },
+          {
+            "hint": "Half-hearted Allied aid",
+            "bullet": "Around ten million people perished, mostly from typhus, cold and starvation rather than bullets."
+          },
+          {
+            "hint": "Mobile rail front",
+            "bullet": "Foreign intervention complicated the war as Britain, France, Japan and the United States sent troops, artillery and money to the Whites."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Western Allies feared communism and German capture of war supplies"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Internationalising a bitter conflict"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL TRIGGER",
+            "stem": "In 1918 – 1920, __________ helped trigger __________."
+          },
+          {
+            "badge": "CORE MECHANISM",
+            "stem": "Authorities or rivals responded via __________ rather than __________."
+          },
+          {
+            "badge": "HISTORICAL SIGNIFICANCE",
+            "stem": "Ultimately, __________ altered Russia because __________."
+          }
+        ],
+        "watch_out": "Unlike First World War trenches, fighting surged along railway lines with atrocities by both sides. Half-hearted foreign intervention from Britain, France, Japan and the USA let Reds pose as patriots.",
+        "prose_hash": "ed8c085f01",
+        "prose_fp": "6cd9a8cb",
+        "question_hash": "1501a8ca52"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "5m conscripts",
+            "bullet": "Appointed Commissar for War in March 1918, Leon Trotsky rebuilt chaotic Red Guards into a five-million-strong conscript Red Army."
+          },
+          {
+            "hint": "Ex-tsarist officers",
+            "bullet": "Defying angry fellow Bolsheviks, Trotsky recruited around 50,000 experienced former tsarist officers to command troops effectively."
+          },
+          {
+            "hint": "Family hostages",
+            "bullet": "To stop betrayal, Bolshevik political commissars shadowed every commander, while officers’ families were held hostage in Moscow."
+          },
+          {
+            "hint": "Armoured train HQ",
+            "bullet": "Trotsky restored traditional ranks, harsh discipline and execution for desertion—even ordering every tenth man shot in fleeing units."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Early volunteer Red Guards proved chaotic against professional White forces"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Forging ruthless military discipline"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY ACTOR MOVE",
+            "stem": "Leon Trotsky drove events forward by __________."
+          },
+          {
+            "badge": "PRESSURE POINT",
+            "stem": "Ordinary citizens reacted sharply when __________ threatened __________."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "By closing this stage, __________ left opponents __________."
+          }
+        ],
+        "watch_out": "As War Commissar, Trotsky expanded the Red Army to five million conscripts, forced experienced ex-tsarist officers to serve under political commissars, restored the death penalty. Rallied troops from his armoured train.",
+        "prose_hash": "c00227b394",
+        "prose_fp": "7b121ff1",
+        "question_hash": "6de89fa8c9"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Central rail hub",
+            "bullet": "Geography and unity gave Lenin decisive reasons for Bolshevik victory."
+          },
+          {
+            "hint": "Industrial factories",
+            "bullet": "The Reds held Russia’s central heartland containing Moscow, Petrograd, main armaments factories and railway hubs."
+          },
+          {
+            "hint": "Divided Whites",
+            "bullet": "Operating on short internal rail lines, Red commanders shifted troops rapidly from Kolchak in the east to Denikin in the south and Yudenich outside Petrograd."
+          },
+          {
+            "hint": "Peasant hostility",
+            "bullet": "Conversely, White defeat flowed from bitter disunity and social blindness."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "The Reds controlled Moscow, Petrograd, armaments factories and internal rail lines to move troops fast."
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Divided White generals Kolchak, Denikin and Yudenich quarrelled, looted villages and returned land to former landlords."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EVIDENCE CHECK",
+            "stem": "Concrete proof from this stage shows __________ reaching __________."
+          },
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Unlike earlier promises of __________, state actions enforced __________."
+          },
+          {
+            "badge": "NEXT LINK",
+            "stem": "As a result, tensions pushed Russia directly toward __________."
+          }
+        ],
+        "watch_out": "The Reds controlled central factories around Moscow and Petrograd and shifted forces rapidly along internal rail lines. Whereas separated White generals Denikin, Kolchak and Yudenich quarrelled, let officers loot villages and restored landlords.",
+        "prose_hash": "c163ab1c21",
+        "prose_fp": "dfda4969",
+        "question_hash": "0bfcb92498"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Empire shattered",
+            "bullet": "By November 1920, Baron Wrangel’s surviving White forces evacuated Crimea, sealing Communist survival across Russia by 1921."
+          },
+          {
+            "hint": "Economy ruined",
+            "bullet": "Fighting in Central Asia and the Far East dragged into 1922."
+          },
+          {
+            "hint": "Polish defeat 1920",
+            "bullet": "Yet the consequences were devastating: industrial output fell to one-fifth of 1913 levels, railways lay broken, and coal and iron production collapsed."
+          },
+          {
+            "hint": "Militarised state",
+            "bullet": "Politically, the Civil War transformed the Bolsheviks into a hardened military dictatorship accustomed to ruling by force and decree."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Last main White armies evacuated Crimea in November 1920"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Measuring the cost of survival"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL TRIGGER",
+            "stem": "In 1920 – 1921, __________ helped trigger __________."
+          },
+          {
+            "badge": "CORE MECHANISM",
+            "stem": "Authorities or rivals responded via __________ rather than __________."
+          },
+          {
+            "badge": "HISTORICAL SIGNIFICANCE",
+            "stem": "Ultimately, __________ altered Russia because __________."
+          }
+        ],
+        "watch_out": "Although Wrangel’s defeat sealed Communist survival by 1921, war wrecked industry to one-fifth of 1913 output, ruined railways, halted European revolution in Poland. Forged a militarised dictatorship.",
+        "prose_hash": "676423228d",
+        "prose_fp": "f5f1b16c",
+        "question_hash": "41bde52f54"
+      }
+    ],
+    "lesson_2_3": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Romanovs shot July 1918",
+            "bullet": "As Czech Legion forces neared Yekaterinburg in July 1918, local Bolsheviks feared White rescue of a monarchist symbol."
+          },
+          {
+            "hint": "Kaplan shoots Lenin",
+            "bullet": "On 16–17 July, Moscow sanctioned the execution of Tsar Nicholas II and his family."
+          },
+          {
+            "hint": "Mass Cheka executions",
+            "bullet": "Empress Alexandra, five children and four servants died inside Ipatiev House cellar."
+          },
+          {
+            "hint": "Romanovs shot July 1918",
+            "bullet": "Six weeks later, Socialist Revolutionary Fanny Kaplan shot and wounded Lenin in Moscow, while Petrograd Cheka chief Uritsky was murdered."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "White advance toward Yekaterinburg and Dora Kaplan shooting Lenin"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Normalising terror as state policy"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL TRIGGER",
+            "stem": "In July–Sept 1918, __________ helped trigger __________."
+          },
+          {
+            "badge": "CORE MECHANISM",
+            "stem": "Authorities or rivals responded via __________ rather than __________."
+          },
+          {
+            "badge": "HISTORICAL SIGNIFICANCE",
+            "stem": "Ultimately, __________ altered Russia because __________."
+          }
+        ],
+        "watch_out": "Fearing Czech troops would rescue Tsar Nicholas II, Ural Bolsheviks executed the imperial family in July 1918. After Fanny Kaplan shot Lenin in August, Dzerzhinsky’s Cheka unleashed the Red Terror.",
+        "prose_hash": "e23dd307a6",
+        "prose_fp": "9a3880b8",
+        "question_hash": "bf27f9da95"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Grain requisitioning",
+            "bullet": "By summer 1918, losing Ukraine at Brest-Litovsk and surging inflation threatened hunger in cities and the Red Army."
+          },
+          {
+            "hint": "Factories nationalised",
+            "bullet": "Lenin launched War Communism from both military emergency and socialist zeal."
+          },
+          {
+            "hint": "Strikes banned",
+            "bullet": "The state took total control to push weapons and bread directly to soldiers."
+          },
+          {
+            "hint": "Rationing",
+            "bullet": "Under War Communism, the state nationalised factories, banned strikes and forced labour brigades."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Losing Ukraine at Brest-Litovsk and surging inflation threatened hunger in Moscow cities and the Red Army."
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "War Communism nationalised factories, banned strikes, outlawed private trade and sent armed grain requisitioning detachments into villages."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY ACTOR MOVE",
+            "stem": "Sovnarkom & Requisition Squads drove events forward by __________."
+          },
+          {
+            "badge": "PRESSURE POINT",
+            "stem": "Ordinary citizens reacted sharply when __________ threatened __________."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "By closing this stage, __________ left opponents __________."
+          }
+        ],
+        "watch_out": "Losing Ukraine and rising inflation threatened hunger in cities and the Red Army. Lenin launched War Communism to nationalise factories, ban strikes, outlaw private trade and use armed detachments for grain requisitioning.",
+        "prose_hash": "191261702c",
+        "prose_fp": "fcc4d687",
+        "question_hash": "9390ec82f5"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Peasants hid grain",
+            "bullet": "Although War Communism fed Red soldiers, its effects and bitter unpopularity nearly toppled the Bolsheviks."
+          },
+          {
+            "hint": "1921 Volga famine",
+            "bullet": "Furious at armed squads seizing even spring seed grain, peasants killed cattle and hid crops."
+          },
+          {
+            "hint": "5m starved",
+            "bullet": "Soon villagers sowed barely half as much food as before."
+          },
+          {
+            "hint": "Worker strikes",
+            "bullet": "Severe drought then struck the Volga basin in 1921, cutting harvests below half of pre-war norms."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Requisition squads seized seed grain needed for next year’s harvest"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Driving Russia to economic breaking point"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EVIDENCE CHECK",
+            "stem": "Concrete proof from this stage shows __________ reaching __________."
+          },
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Unlike earlier promises of __________, state actions enforced __________."
+          },
+          {
+            "badge": "NEXT LINK",
+            "stem": "As a result, tensions pushed Russia directly toward __________."
+          }
+        ],
+        "watch_out": "The 1921 famine was not caused by drought alone—armed squads seizing spring seed grain pushed peasants to kill cattle, hide crops, and cut sowing sharply.",
+        "prose_hash": "baae1ddf08",
+        "prose_fp": "31f77727",
+        "question_hash": "e1caa46aa8"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "\"Soviets without Bolsheviks\"",
+            "bullet": "The sharpest shock struck in March 1921 at the island naval base of Kronstadt outside Petrograd."
+          },
+          {
+            "hint": "60,000 Reds storm ice",
+            "bullet": "Once praised as the \"pride and glory of the Revolution\", 16,000 sailors mutinied after seeing Petrograd strikes."
+          },
+          {
+            "hint": "Brutally crushed",
+            "bullet": "Angry crews heard peasants’ outrage over forced grain seizures."
+          },
+          {
+            "hint": "\"Soviets without Bolsheviks\"",
+            "bullet": "The Kronstadt Mutiny demanded secret Soviet elections, socialist free speech and an end to grain requisitioning—\"Soviets without Bolsheviks\"."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Sailors saw starving Petrograd strikers and Cheka arrests"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Forcing Lenin to retreat economically"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL TRIGGER",
+            "stem": "In March 1921, __________ helped trigger __________."
+          },
+          {
+            "badge": "CORE MECHANISM",
+            "stem": "Authorities or rivals responded via __________ rather than __________."
+          },
+          {
+            "badge": "HISTORICAL SIGNIFICANCE",
+            "stem": "Ultimately, __________ altered Russia because __________."
+          }
+        ],
+        "watch_out": "When loyal Kronstadt sailors who had spearheaded 1917 mutinied demanding free elections and \"Soviets without Bolsheviks\", Trotsky crushed them across the ice. Lenin realised War Communism had to end immediately.",
+        "prose_hash": "13e1185f5a",
+        "prose_fp": "ac222dc6",
+        "question_hash": "0f02fb6614"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Politburo inner cabinet",
+            "bullet": "Beneath all crises lay growing centralisation of Soviet government."
+          },
+          {
+            "hint": "Ban on factions 1921",
+            "bullet": "Local Soviets became rubber stamps as real authority passed from Sovnarkom into the five-member Politburo —including Lenin, Trotsky and Stalin."
+          },
+          {
+            "hint": "USSR formed Dec 1922",
+            "bullet": "At the Tenth Party Congress in March 1921, Lenin also passed a \"Ban on Factions\", silencing public disagreement inside the Party."
+          },
+          {
+            "hint": "Politburo inner cabinet",
+            "bullet": "Central Party control absorbed former borderlands through the formal creation of the USSR —the Union of Soviet Socialist Republics—in December 1922."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Wartime emergencies shifted power from local Soviets to party bosses"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Locking in central party supremacy"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY ACTOR MOVE",
+            "stem": "Communist Party Leadership drove events forward by __________."
+          },
+          {
+            "badge": "PRESSURE POINT",
+            "stem": "Ordinary citizens reacted sharply when __________ threatened __________."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "By closing this stage, __________ left opponents __________."
+          }
+        ],
+        "watch_out": "Centralisation moved real decisions from local Soviets into the five-member Politburo and the 1921 Ban on Factions. Before Moscow absorbed Ukraine and neighbour republics into the USSR in December 1922.",
+        "prose_hash": "c1d0aa779f",
+        "prose_fp": "93f7d0a1",
+        "question_hash": "877569d646"
+      }
+    ],
+    "lesson_2_4": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Requisitions scrapped",
+            "bullet": "Lenin’s core reasons for launching the New Economic Policy in March 1921 were stark survival after Tambov, Petrograd strikes and the Kronstadt Mutiny."
+          },
+          {
+            "hint": "Tax in kind",
+            "bullet": "War Communism had wrecked output and turned peasants hostile."
+          },
+          {
+            "hint": "Small shops & markets legal",
+            "bullet": "Calling the move \"one step backward to take two steps forward\", Lenin needed immediate incentives to encourage farmers to sow grain again."
+          },
+          {
+            "hint": "State keeps heights",
+            "bullet": "Under the NEP, armed grain requisitioning stopped immediately."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Peasant rebellions, Volga famine and Kronstadt Mutiny threatened collapse"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Trading ideology for economic breathing space"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY ACTOR MOVE",
+            "stem": "Vladimir Lenin drove events forward by __________."
+          },
+          {
+            "badge": "PRESSURE POINT",
+            "stem": "Ordinary citizens reacted sharply when __________ threatened __________."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "By closing this stage, __________ left opponents __________."
+          }
+        ],
+        "watch_out": "Facing famine, peasant revolts and the Kronstadt Mutiny. Lenin introduced the NEP in March 1921 to restore food supplies by replacing grain. Seizures with a fixed tax and allowing peasants to sell surplus crops for profit.",
+        "prose_hash": "686da7946f",
+        "prose_fp": "cfa98677",
+        "question_hash": "78b429cb8b"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Grain harvests recover",
+            "bullet": "The NEP brought rapid effects on the economy."
+          },
+          {
+            "hint": "Nepmen traders",
+            "bullet": "Grain harvests recovered from 37 million tonnes in 1921 to over 72 million tonnes by 1925, ending urban starvation as cafés reopened."
+          },
+          {
+            "hint": "1923 Scissors Crisis",
+            "bullet": "Private middlemen known as Nepmen handled small trade, while richer peasants—often called kulaks —leased extra land."
+          },
+          {
+            "hint": "Kulaks reappear",
+            "bullet": "Different reactions divided Soviet cities and Party members."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Private trade revived markets far faster than state factories rebuilt"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Weighing rapid recovery against sharp tensions"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EVIDENCE CHECK",
+            "stem": "Concrete proof from this stage shows __________ reaching __________."
+          },
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Unlike earlier promises of __________, state actions enforced __________."
+          },
+          {
+            "badge": "NEXT LINK",
+            "stem": "As a result, tensions pushed Russia directly toward __________."
+          }
+        ],
+        "watch_out": "NEP recovery did not benefit every group equally—grain harvests doubled by 1925, yet rising anger over Nepmen profits and kulak wealth split the Bolshevik Party.",
+        "prose_hash": "8f118ffdc8",
+        "prose_fp": "fde23b72",
+        "question_hash": "1a9af3f1cd"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Easy divorce",
+            "bullet": "Early Bolshevik social changes brought dramatic legal gains for women."
+          },
+          {
+            "hint": "Abortion legalised",
+            "bullet": "New family codes introduced civil marriage, legalised easy divorce on either partner’s request, and promised equal pay."
+          },
+          {
+            "hint": "Zhenotdel drives",
+            "bullet": "In 1920, Soviet Russia became the first nation to legalise abortion on demand alongside planned public nurseries."
+          },
+          {
+            "hint": "Muslim Hujum clashes",
+            "bullet": "Led by Aleksandra Kollontai and Inessa Armand, Zhenotdel trained female delegates and campaigned for equal rights up to 1924."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Bolshevik ideology promised full liberation from traditional patriarchy"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Reshaping marriage, work and tradition"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL TRIGGER",
+            "stem": "In 1921 – 1924, __________ helped trigger __________."
+          },
+          {
+            "badge": "CORE MECHANISM",
+            "stem": "Authorities or rivals responded via __________ rather than __________."
+          },
+          {
+            "badge": "HISTORICAL SIGNIFICANCE",
+            "stem": "Ultimately, __________ altered Russia because __________."
+          }
+        ],
+        "watch_out": "Early Bolshevik laws gave women legal equality, easy divorce and abortion rights. Aleksandra Kollontai’s Zhenotdel built literacy and crèches, though rising divorce left many urban women raising children alone.",
+        "prose_hash": "7bc483bb4b",
+        "prose_fp": "ea7dd6ef",
+        "question_hash": "e4dfe43f78"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "1919 Likbez decree",
+            "bullet": "Education Commissar Anatoly Lunacharsky declared that citizens who could not read could not build socialism."
+          },
+          {
+            "hint": "Free schools",
+            "bullet": "In December 1919, Bolshevik leader Lenin launched Likbez —the Campaign to Liquidate Illiteracy."
+          },
+          {
+            "hint": "Rabfaks for workers",
+            "bullet": "Literate citizens were ordered to teach reading inside factory clubs, village huts and Red Army barracks."
+          },
+          {
+            "hint": "Young Pioneers 1922",
+            "bullet": "In education, Sovnarkom scrapped fees, banned corporal punishment and introduced mixed co-educational schools."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Over half of Russian adults could not read Communist posters or manuals"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Training a new Soviet generation"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY ACTOR MOVE",
+            "stem": "Anatoly Lunacharsky & Pioneers drove events forward by __________."
+          },
+          {
+            "badge": "PRESSURE POINT",
+            "stem": "Ordinary citizens reacted sharply when __________ threatened __________."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "By closing this stage, __________ left opponents __________."
+          }
+        ],
+        "watch_out": "Bolshevik reforms launched the 1919 Likbez literacy drive, free secular schools and worker Rabfaks. Founding Komsomol and Young Pioneers to teach Marxist loyalty and boost reading above 85% in barracks.",
+        "prose_hash": "7fef87765f",
+        "prose_fp": "3c916fb4",
+        "question_hash": "5f94b126ef"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Lenin backed cinema",
+            "bullet": "Early Bolshevik culture combined experimental art with persuasive propaganda called Agitprop."
+          },
+          {
+            "hint": "Agitprop trains",
+            "bullet": "Calling cinema \"the most important of all arts\", Lenin backed mobile film trucks screening Sergei Eisenstein’s dramas in villages."
+          },
+          {
+            "hint": "Constructivist clubs",
+            "bullet": "Poets like Mayakovsky and Constructivist architects designed bold street murals and geometric workers’ clubs."
+          },
+          {
+            "hint": "1922 Glavlit censorship",
+            "bullet": "Lunacharsky protected writers and theatres provided they did not attack Soviet rule."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Bolsheviks viewed art, film and architecture as tools to shape Soviet minds"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Bridging creative freedom and state control"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EVIDENCE CHECK",
+            "stem": "Concrete proof from this stage shows __________ reaching __________."
+          },
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Unlike earlier promises of __________, state actions enforced __________."
+          },
+          {
+            "badge": "NEXT LINK",
+            "stem": "As a result, tensions pushed Russia directly toward __________."
+          }
+        ],
+        "watch_out": "Under Anatoly Lunacharsky. The 1920s saw bold Soviet culture—from Eisenstein’s revolutionary films and Constructivist workers’ clubs. To Agitprop trains—even as the new Glavlit censorship board vetted books from 1922.",
+        "prose_hash": "a2794a3f6f",
+        "prose_fp": "24bbbf09",
+        "question_hash": "e6da6e5ac8"
+      }
+    ],
+    "lesson_3_1": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "No clear heir",
+            "bullet": "After suffering strokes from 1922, Vladimir Lenin died in January 1924 without a legal heir, sparking a fierce struggle for power."
+          },
+          {
+            "hint": "Testament attacks all rivals",
+            "bullet": "Earlier in his secret Political Testament, Lenin warned that Joseph Stalin held \"unlimited authority\" as Party General Secretary."
+          },
+          {
+            "hint": "Zinoviev & Kamenev hide letter",
+            "bullet": "He even advised comrades to remove Stalin for rudeness."
+          },
+          {
+            "hint": "No clear heir",
+            "bullet": "Yet Lenin’s Testament also criticised Trotsky’s overconfidence and recalled Kamenev and Zinoviev’s hesitation during October 1917."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Lenin suffered strokes from May 1922 and died on 21 January 1924"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Opening a bitter contest for leadership"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EVIDENCE CHECK",
+            "stem": "Concrete proof from this stage shows __________ reaching __________."
+          },
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Unlike earlier promises of __________, state actions enforced __________."
+          },
+          {
+            "badge": "NEXT LINK",
+            "stem": "As a result, tensions pushed Russia directly toward __________."
+          }
+        ],
+        "watch_out": "Lenin left no official successor. His private Testament criticised both Trotsky’s arrogance and Stalin’s rudeness. Kamenev and Zinoviev persuaded the Central Committee to suppress it out of fear of Trotsky.",
+        "prose_hash": "fb14844155",
+        "prose_fp": "ebd6bdff",
+        "question_hash": "fce08bf7ca"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Trotsky’s pride",
+            "bullet": "Each Politburo rival brought sharp contrasts."
+          },
+          {
+            "hint": "Stalin’s Lenin Enrolment",
+            "bullet": "Leon Trotsky was Russia’s finest speaker and Red Army hero, yet looked arrogant and joined the Bolsheviks only in 1917."
+          },
+          {
+            "hint": "Zinoviev & Kamenev",
+            "bullet": "Worse, Stalin gave him the wrong date for Lenin’s funeral."
+          },
+          {
+            "hint": "Popular Bukharin",
+            "bullet": "Meanwhile, Grigory Zinoviev ran Leningrad and Lev Kamenev chaired Moscow, though both had opposed October 1917."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Politburo rivals underestimated Stalin’s unglamorous administrative posts"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Weighing bureaucratic power against fame"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL TRIGGER",
+            "stem": "In 1924, __________ helped trigger __________."
+          },
+          {
+            "badge": "CORE MECHANISM",
+            "stem": "Authorities or rivals responded via __________ rather than __________."
+          },
+          {
+            "badge": "HISTORICAL SIGNIFICANCE",
+            "stem": "Ultimately, __________ altered Russia because __________."
+          }
+        ],
+        "watch_out": "Politburo rivals underestimated General Secretary Stalin, whose Lenin Enrolment recruited half a million loyal workers. Whereas Trotsky seemed arrogant, Zinoviev and Kamenev looked hesitant over 1917. Bukharin lacked Party organisation.",
+        "prose_hash": "de54ab8cb4",
+        "prose_fp": "e9cceb3d",
+        "question_hash": "5ce35b8cc5"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Triumvirate attacks Trotsky",
+            "bullet": "To block Trotsky first, Stalin formed the \"Triumvirate\" with Kamenev and Zinoviev."
+          },
+          {
+            "hint": "Socialism in One Country",
+            "bullet": "While Trotsky demanded \"Permanent Revolution\"—arguing Soviet Russia could only survive by sparking revolutions abroad—Stalin unveiled \"Socialism in One Country\" in late 1924."
+          },
+          {
+            "hint": "Loses War Ministry 1925",
+            "bullet": "This shrewd slogan flattered weary Communists that Russians could build a strong socialist homeland on their own without endless foreign wars."
+          },
+          {
+            "hint": "Triumvirate attacks Trotsky",
+            "bullet": "Stalin painted himself as Lenin’s modest pupil while exposing Trotsky’s earlier 1913 letters attacking Lenin."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Trotsky openly attacked Politburo bureaucracy and the slow NEP"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Defeating the most famous rival first"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY ACTOR MOVE",
+            "stem": "Stalin, Zinoviev & Kamenev drove events forward by __________."
+          },
+          {
+            "badge": "PRESSURE POINT",
+            "stem": "Ordinary citizens reacted sharply when __________ threatened __________."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "By closing this stage, __________ left opponents __________."
+          }
+        ],
+        "watch_out": "Teaming up with Kamenev and Zinoviev, Stalin painted Trotsky’s \"Permanent Revolution\" as reckless and appealed to Russian pride with \"Socialism in One Country\". Forcing Trotsky to resign as War Commissar in 1925.",
+        "prose_hash": "66e35c0a43",
+        "prose_fp": "301ae8e3",
+        "question_hash": "7f5d66399a"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Stalin allies with Bukharin",
+            "bullet": "With Trotsky sidelined, Kamenev and Zinoviev grew alarmed by Stalin’s control over Moscow delegates."
+          },
+          {
+            "hint": "Left allies too late",
+            "bullet": "Joining their bitter enemy Trotsky in 1926, they formed the \"United Opposition\" demanding faster industry."
+          },
+          {
+            "hint": "Expelled Nov 1927",
+            "bullet": "Stalin smoothly shifted right, teaming up with Bukharin, Rykov and Tomsky."
+          },
+          {
+            "hint": "Stalin allies with Bukharin",
+            "bullet": "Presenting himself as a moderate guardian of Lenin’s NEP, Stalin used Party branches and secret police pressure to block Opposition meetings."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Zinoviev and Kamenev belatedly realised Stalin’s growing personal dominance"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Eliminating old Bolshevik rivals step by step"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EVIDENCE CHECK",
+            "stem": "Concrete proof from this stage shows __________ reaching __________."
+          },
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Unlike earlier promises of __________, state actions enforced __________."
+          },
+          {
+            "badge": "NEXT LINK",
+            "stem": "As a result, tensions pushed Russia directly toward __________."
+          }
+        ],
+        "watch_out": "The United Opposition failed because it came too late—Trotsky, Kamenev, and Zinoviev united only after Stalin already controlled Party branches and delegates.",
+        "prose_hash": "906570bfc4",
+        "prose_fp": "e9263ccf",
+        "question_hash": "710d8276d8"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "1928 grain crisis",
+            "bullet": "In 1928, a serious grain procurement crisis struck as peasants hoarded harvests over low prices."
+          },
+          {
+            "hint": "Stalin adopts fast industry",
+            "bullet": "Seizing the crisis, Stalin abandoned the NEP and stole Trotsky’s rapid industrialisation and forced grain policies."
+          },
+          {
+            "hint": "Bukharin purged",
+            "bullet": "When Bukharin protested against peasant exploitation, Stalin attacked him as a soft \"Right Deviationist\"."
+          },
+          {
+            "hint": "Dictatorship by Dec 1929",
+            "bullet": "Backed by young Central Committee nominees from his Secretariat, Stalin expelled Bukharin, Rykov and Tomsky from the Politburo in 1929, sealing the removal of rivals for the leadership in 1924–28."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "In 1928, a serious peasant grain procurement crisis over low prices let Stalin abandon the NEP and attack Bukharin."
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Backers from Stalin’s Secretariat expelled Right Deviationist Bukharin from the Politburo in 1929, completing the removal of leadership rivals."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL TRIGGER",
+            "stem": "In 1928 – 1929, __________ helped trigger __________."
+          },
+          {
+            "badge": "CORE MECHANISM",
+            "stem": "Authorities or rivals responded via __________ rather than __________."
+          },
+          {
+            "badge": "HISTORICAL SIGNIFICANCE",
+            "stem": "Ultimately, __________ altered Russia because __________."
+          }
+        ],
+        "watch_out": "Stalin did not stick consistently to one ideology—he defended the NEP against Trotsky first, then adopted forced grain and fast industry in 1928 to crush Bukharin.",
+        "prose_hash": "a57ffc4dff",
+        "prose_fp": "ec2cedc4",
+        "question_hash": "a00e97032f"
+      }
+    ],
+    "lesson_3_2": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "1934 Congress votes",
+            "bullet": "By 1934, Stalin’s harsh policies had caused deep hidden discontent."
+          },
+          {
+            "hint": "Kirov shot Dec 1934",
+            "bullet": "At the Seventeenth Party Congress, Leningrad chief Sergei Kirov received fewer negative ballots than Stalin."
+          },
+          {
+            "hint": "Fear of war & scapegoats",
+            "bullet": "On 1 December 1934, a gunman shot Kirov dead—a murder historians strongly suspect Stalin himself arranged to remove a moderate rival."
+          },
+          {
+            "hint": "1934 Congress votes",
+            "bullet": "Stalin’s reasons for launching the purges mixed paranoia, fear of Hitler’s Nazi Germany and blaming \"wreckers\" when factory targets failed."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Leningrad boss Sergei Kirov received more Party Congress votes than Stalin in 1934"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Igniting nationwide suspicion and arrests"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL TRIGGER",
+            "stem": "In 1934 – 1936, __________ helped trigger __________."
+          },
+          {
+            "badge": "CORE MECHANISM",
+            "stem": "Authorities or rivals responded via __________ rather than __________."
+          },
+          {
+            "badge": "HISTORICAL SIGNIFICANCE",
+            "stem": "Ultimately, __________ altered Russia because __________."
+          }
+        ],
+        "watch_out": "Stalin feared popular rival Sergei Kirov, Nazi German invasion and economic chaos. Kirov’s suspicious December 1934 murder gave Stalin the pretext to hunt imaginary \"Trotskyite traitors\" and crush any remaining independent voices.",
+        "prose_hash": "5f236552d3",
+        "prose_fp": "822ba564",
+        "question_hash": "30be007841"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "1936 Trial of 16",
+            "bullet": "The most public theatre of the terror lay in three show trials in Moscow between August 1936 and March 1938."
+          },
+          {
+            "hint": "Torture & family threats",
+            "bullet": "In August 1936, Kamenev, Zinoviev and fourteen colleagues stood accused of murdering Kirov and plotting Stalin’s death with exiled Trotsky."
+          },
+          {
+            "hint": "Vyshinsky prosecutes",
+            "bullet": "Prosecuted by vicious Andrei Vyshinsky—who screamed \"shoot the mad dogs!\"—all sixteen were shot."
+          },
+          {
+            "hint": "Bukharin shot 1938",
+            "bullet": "Subsequent trials destroyed senior managers in 1937 and Lenin’s close ally Nikolai Bukharin in 1938."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Stalin aimed to destroy every surviving comrade from Lenin’s 1917 circle"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Publicly erasing revolutionary elders"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY ACTOR MOVE",
+            "stem": "Vyshinsky, Kamenev, Zinoviev & Bukharin drove events forward by __________."
+          },
+          {
+            "badge": "PRESSURE POINT",
+            "stem": "Ordinary citizens reacted sharply when __________ threatened __________."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "By closing this stage, __________ left opponents __________."
+          }
+        ],
+        "watch_out": "Filmed before foreign journalists, the three Moscow Show Trials forced Zinoviev. Kamenev and Bukharin through torture and family blackmail to confess wild plots with Trotsky and Germany before execution.",
+        "prose_hash": "e354dd350b",
+        "prose_fp": "4bc1a011",
+        "question_hash": "fbb423dcce"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Black Marias at night",
+            "bullet": "Behind the courtroom theatre stood the apparatus of terror: the NKVD."
+          },
+          {
+            "hint": "Arrest quotas",
+            "bullet": "Dissatisfied with slow arrests under Genrikh Yagoda, Stalin appointed diminutive fanatic Nikolai Yezhov in September 1936, ushering in the Yezhovshchina."
+          },
+          {
+            "hint": "Torture legalised",
+            "bullet": "NKVD Order 00447 even issued regional target quotas ordering cities to arrest and shoot fixed numbers of \"anti-Soviet elements\"."
+          },
+          {
+            "hint": "Neighbours inform",
+            "bullet": "The USSR became an inescapable police state."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Stalin replaced hesitant NKVD chief Yagoda with ruthless Yezhov in Sept 1936"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Turning fear into daily existence"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EVIDENCE CHECK",
+            "stem": "Concrete proof from this stage shows __________ reaching __________."
+          },
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Unlike earlier promises of __________, state actions enforced __________."
+          },
+          {
+            "badge": "NEXT LINK",
+            "stem": "As a result, tensions pushed Russia directly toward __________."
+          }
+        ],
+        "watch_out": "Under Nikolai Yezhov from 1936 to 1938, the NKVD operated with regional arrest and execution quotas. Midnight knocks, legalised torture and network informers—making the USSR a pervasive police state.",
+        "prose_hash": "8f916b620a",
+        "prose_fp": "38ab0b28",
+        "question_hash": "6cc08362aa"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "8c95f96b0d",
+        "question_hash": "33a72dc7e0",
+        "passage": [
+          {
+            "hint": "Senior Command Purged",
+            "bullet": "Stalin tortured and shot Marshal Tukhachevsky alongside seven senior generals in June 1937."
+          },
+          {
+            "hint": "Scale of Losses",
+            "bullet": "NKVD teams purged 35,000 officers including three of five Marshals and thirteen army commanders."
+          },
+          {
+            "hint": "Wartime Weakness",
+            "bullet": "Untrained junior captains and political commissars left the Red Army weakened before 1941."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Stalin feared independent generals could mount a coup as European war loomed"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Cripping military leadership on war’s eve"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PRACTICAL ENFORCEMENT",
+            "stem": "Enforcing ____________ across ____________ allowed authorities to..."
+          },
+          {
+            "badge": "SCALE OF IMPACT",
+            "stem": "As a result of ____________, ____________ shifted while limiting opposition."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Drawing on wider conditions such as ____________, this worked because..."
+          }
+        ],
+        "watch_out": "Name both the senior commanders killed and the impact of untrained captains before 1941.",
+        "prose_fp": "2ff37bdc"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Gulag slavery",
+            "bullet": "Survivors of firing squads poured into brutal NKVD labour camps collectively known as the Gulag."
+          },
+          {
+            "hint": "Kolyma & Vorkuta",
+            "bullet": "Conditions in freezing Kolyma gold mines, Vorkuta coal pits and the Belomor Canal were lethal."
+          },
+          {
+            "hint": "~700,000 shot 1937–38",
+            "bullet": "Millions of zeks hacked permafrost in thin rags on tiny rations, facing winter death rates up to twenty per cent."
+          },
+          {
+            "hint": "Total conformity",
+            "bullet": "By late 1938, terror threatened to wreck railways and defence, so Stalin made Yezhov his scapegoat and brought in Lavrentiy Beria."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "NKVD needed slave labour for Arctic gold mines, canals and timber projects"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Evaluating the human and political price"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY ACTOR MOVE",
+            "stem": "Gulag Prisoners & Beria drove events forward by __________."
+          },
+          {
+            "badge": "PRESSURE POINT",
+            "stem": "Ordinary citizens reacted sharply when __________ threatened __________."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "By closing this stage, __________ left opponents __________."
+          }
+        ],
+        "watch_out": "Millions of political prisoners and minor offenders were worked to exhaustion in freezing Gulag labour camps in Siberia and Kolyma. Overall, around 700,000 were shot in 1937–38 alone, leaving a silent, frightened state.",
+        "prose_hash": "1dac114f95",
+        "prose_fp": "31937cbb",
+        "question_hash": "e004f9d62f"
+      }
+    ],
+    "lesson_3_3": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Pravda & Izvestia",
+            "bullet": "Propaganda, strict censorship and total state control over the media formed the persuasive twin to NKVD terror across Soviet life."
+          },
+          {
+            "hint": "Glavlit pre-censors",
+            "bullet": "State newspapers Pravda and Izvestia followed Moscow’s line, while Glavlit inspected books, plays and radio scripts."
+          },
+          {
+            "hint": "Loudspeakers",
+            "bullet": "Listening to foreign broadcasts risked severe arrest."
+          },
+          {
+            "hint": "Banned foreign radio",
+            "bullet": "Across factory canteens, city squares and collective farms, wired loudspeakers broadcast stirring marches and official economic boasts."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "State industrialisation and terror required upbeat media hiding famine and arrests"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Replacing free news with one party voice"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY ACTOR MOVE",
+            "stem": "Glavlit & Pravda drove events forward by __________."
+          },
+          {
+            "badge": "PRESSURE POINT",
+            "stem": "Ordinary citizens reacted sharply when __________ threatened __________."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "By closing this stage, __________ left opponents __________."
+          }
+        ],
+        "watch_out": "Glavlit censored every book, play and broadcast before release. Hiding famines and purges while state newspapers like Pravda and street loudspeakers saturated daily life with upbeat Soviet propaganda.",
+        "prose_hash": "da12b76fb7",
+        "prose_fp": "b139d070",
+        "question_hash": "2950e9c588"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "1932 Unions",
+            "bullet": "Stalin ended 1920s avant-garde experimentation in April 1932, forcing creators into state-controlled Soviet unions."
+          },
+          {
+            "hint": "Socialist realism rule",
+            "bullet": "Official culture demanded strict obedience to socialist realism."
+          },
+          {
+            "hint": "Mukhina statue",
+            "bullet": "Artists and writers had to depict life in radiant \"revolutionary development\" to inspire workers rather than show grim struggles."
+          },
+          {
+            "hint": "Dissident artists arrested",
+            "bullet": "Maxim Gorky’s Writers’ Union praised novels about selfless steelworkers hitting targets."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Stalin banned independent 1920s artistic groups in 1932"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Turning every painting and novel into Party praise"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EVIDENCE CHECK",
+            "stem": "Concrete proof from this stage shows __________ reaching __________."
+          },
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Unlike earlier promises of __________, state actions enforced __________."
+          },
+          {
+            "badge": "NEXT LINK",
+            "stem": "As a result, tensions pushed Russia directly toward __________."
+          }
+        ],
+        "watch_out": "From 1932 Stalin disbanded experimental groups into state unions and imposed socialist realism—requiring optimistic. Easy-to-follow paintings, statues, novels and films praising noble workers and Soviet progress.",
+        "prose_hash": "4d38f19ecf",
+        "prose_fp": "e65faaf2",
+        "question_hash": "0ad9d37f8d"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "League of Militant Godless",
+            "bullet": "Stalin intensified Lenin’s drive against religion across the USSR, branding churches \"outposts of kulak opposition\"."
+          },
+          {
+            "hint": "Bells melted",
+            "bullet": "The League of the Militant Godless mocked Easter and turned churches into atheist museums."
+          },
+          {
+            "hint": "Cathedrals blown up",
+            "bullet": "In December 1931, engineers dynamited Moscow’s Cathedral of Christ the Saviour."
+          },
+          {
+            "hint": "Mosques shut",
+            "bullet": "Persecution struck Orthodox Christians, Muslims and Jews alike across every region."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Stalin saw churches and mosques as rival loyalties blocking collective farming"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Replacing faith with Communist devotion"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL TRIGGER",
+            "stem": "In 1928 – 1941, __________ helped trigger __________."
+          },
+          {
+            "badge": "CORE MECHANISM",
+            "stem": "Authorities or rivals responded via __________ rather than __________."
+          },
+          {
+            "badge": "HISTORICAL SIGNIFICANCE",
+            "stem": "Ultimately, __________ altered Russia because __________."
+          }
+        ],
+        "watch_out": "Backed by the League of the Militant Godless, Stalin demolished Moscow’s grand Cathedral. Arrested 80,000 priests and shut all but 500 Orthodox churches by 1939 alongside mosques. Over half of citizens still admitted religious faith in 1937.",
+        "prose_hash": "26e0298a5a",
+        "prose_fp": "e097c364",
+        "question_hash": "fa8caac0b0"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Secret universal vote",
+            "bullet": "Right as the Moscow Show Trials began in December 1936, Moscow unveiled the New Constitution of 1936 —nicknamed the \"Stalin Constitution\"."
+          },
+          {
+            "hint": "Free speech guaranteed",
+            "bullet": "Bukharin’s drafting committees promised universal suffrage and secret ballots for a new two-chamber Supreme Soviet."
+          },
+          {
+            "hint": "One-party clause",
+            "bullet": "Written clauses also guaranteed healthcare, pensions, free speech and religion."
+          },
+          {
+            "hint": "Purges raged on",
+            "bullet": "In reality, the 1936 Constitution was careful showcase propaganda aimed at admiring Western anti-fascists."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "In December 1936, Bukharin’s drafting committees wrote universal suffrage and secret ballots for the Supreme Soviet."
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Showcase propaganda impressed Western anti-fascists while Article 126 protected Communist Party monopoly during Moscow Show Trials."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY ACTOR MOVE",
+            "stem": "Stalin & Supreme Soviet drove events forward by __________."
+          },
+          {
+            "badge": "PRESSURE POINT",
+            "stem": "Ordinary citizens reacted sharply when __________ threatened __________."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "By closing this stage, __________ left opponents __________."
+          }
+        ],
+        "watch_out": "Unveiled in December 1936, Stalin’s Constitution promised universal suffrage and secret ballots to the Supreme Soviet plus free speech to impress Western anti-fascists. Article 126 protected Communist monopoly while arrests continued.",
+        "prose_hash": "3491e2cd10",
+        "prose_fp": "bb310cb9",
+        "question_hash": "e222987a22"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "“Great Leader & Teacher”",
+            "bullet": "The true meaning of the Cult of Stalin lay in turning one dictator into an infallible father figure—hailed as \"Great Leader\" and \"Best Friend of Children\"."
+          },
+          {
+            "hint": "Towns named Stalingrad",
+            "bullet": "Reasons for its introduction centred on unifying the nation: cities like Stalingrad bore his name while nobody dared stop applauding first."
+          },
+          {
+            "hint": "Giant banners",
+            "bullet": "How the Cult of Stalin was achieved blended censorship with older traditions of revering a protective \"Little Father Tsar\"."
+          },
+          {
+            "hint": "Genuine gratitude",
+            "bullet": "Sincere pride among newly promoted young workers reinforced state propaganda."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Stalin replaced traditional Russian Tsar and Orthodox icons with himself"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Turning fear into staged and real worship"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EVIDENCE CHECK",
+            "stem": "Concrete proof from this stage shows __________ reaching __________."
+          },
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Unlike earlier promises of __________, state actions enforced __________."
+          },
+          {
+            "badge": "NEXT LINK",
+            "stem": "As a result, tensions pushed Russia directly toward __________."
+          }
+        ],
+        "watch_out": "The Cult of Stalin was not purely forced obedience—censorship and giant rallies mixed with sincere pride among young workers who gained promotion and education.",
+        "prose_hash": "bfa087f70f",
+        "prose_fp": "fb8ac14f",
+        "question_hash": "8460b53865"
+      }
+    ],
+    "lesson_3_4": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "1932 curricula return",
+            "bullet": "Stalin sharply overhauled Soviet education, reversing 1920s permissive classrooms to train reliable engineers and loyal citizens."
+          },
+          {
+            "hint": "School uniforms & exams",
+            "bullet": "From 1931–35, decrees restored strict teacher authority, exams, school uniforms and homework."
+          },
+          {
+            "hint": "Literacy jumps",
+            "bullet": "Expanding primary schooling pushed adult literacy above 87 per cent by 1939."
+          },
+          {
+            "hint": "“Thank you Stalin”",
+            "bullet": "Yet every subject carried heavy ideological weight and strict censorship."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Stalin needed disciplined engineers and obedient patriots, not free-spirited youths"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Turning desks into engines of loyalty"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EVIDENCE CHECK",
+            "stem": "Concrete proof from this stage shows __________ reaching __________."
+          },
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Unlike earlier promises of __________, state actions enforced __________."
+          },
+          {
+            "badge": "NEXT LINK",
+            "stem": "As a result, tensions pushed Russia directly toward __________."
+          }
+        ],
+        "watch_out": "Reversing 1920s progressive freedom, Stalin restored school uniforms, strict discipline. Exams and core Russian, maths and science while saturating lessons with loyalty to the Cult of Stalin.",
+        "prose_hash": "ea55a6470e",
+        "prose_fp": "aa0eab87",
+        "question_hash": "7dccbf6839"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "10m+ Pioneers",
+            "bullet": "Outside school, children aged 10–15 wore red scarves inside the Young Pioneers."
+          },
+          {
+            "hint": "Komsomol shock brigades",
+            "bullet": "Older youths joined the Komsomol, exceeding ten million members by 1940."
+          },
+          {
+            "hint": "Pavlik Morozov legend",
+            "bullet": "Both clubs offered exciting sports camps alongside vital career entry into technical institutes."
+          },
+          {
+            "hint": "Watch elders",
+            "bullet": "However, Komsomol brigades also acted as ideological shock troops under Stalinism—bullying priests and policing factories."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "State sought enthusiastic young volunteers to enforce grain seizures and police elders"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Mobilising children against traditional family loyalty"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL TRIGGER",
+            "stem": "In 1930s, __________ helped trigger __________."
+          },
+          {
+            "badge": "CORE MECHANISM",
+            "stem": "Authorities or rivals responded via __________ rather than __________."
+          },
+          {
+            "badge": "HISTORICAL SIGNIFICANCE",
+            "stem": "Ultimately, __________ altered Russia because __________."
+          }
+        ],
+        "watch_out": "Millions joined the Young Pioneers and Komsomol for sports, camps and career chances. Moscow glorified boy martyr Pavlik Morozov to teach children that loyalty to Stalin ranked above parents.",
+        "prose_hash": "46b4a79246",
+        "prose_fp": "6e1b618c",
+        "question_hash": "4302b3edab"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "1938 Short Course",
+            "bullet": "Once Stalin arrested and shot most of Lenin’s 1917 Politburo, old schoolbooks and archival pictures suddenly looked embarrassing."
+          },
+          {
+            "hint": "Trotsky erased",
+            "bullet": "Librarians received secret instructions to slice out names or pages praising Trotsky, Zinoviev, Bukharin and Marshal Tukhachevsky."
+          },
+          {
+            "hint": "Fake heroes",
+            "bullet": "Skilled airbrush retouchers erased disgraced officials from historic photos so citizens grew up never knowing who had led the Red Army."
+          },
+          {
+            "hint": "Library purges",
+            "bullet": "In 1938, Moscow published Stalin’s personal textbook: History of the Communist Party, selling forty million copies."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Executing Lenin’s comrades required altering photographs, books and school history"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Controlling the past to dictate the present"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY ACTOR MOVE",
+            "stem": "Stalin & State Historians drove events forward by __________."
+          },
+          {
+            "badge": "PRESSURE POINT",
+            "stem": "Ordinary citizens reacted sharply when __________ threatened __________."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "By closing this stage, __________ left opponents __________."
+          }
+        ],
+        "watch_out": "By purging old photographs, withdrawing library books and issuing the compulsory 1938 Short Course textbook. Stalin deleted Trotsky and other purged rivals while inventing a glorious co-partnership between himself and Lenin.",
+        "prose_hash": "580dedc054",
+        "prose_fp": "55247fdb",
+        "question_hash": "636ca31896"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Self-censorship",
+            "bullet": "Beneath roaring rallies, ordinary citizens learned careful self-censorship."
+          },
+          {
+            "hint": "Diary codes",
+            "bullet": "Telling a political joke under Stalin risked ten years in the Gulag under Article 58."
+          },
+          {
+            "hint": "Jokes whispered",
+            "bullet": "Families lowered voices behind communal kitchen walls and kept quiet whenever colleagues vanished overnight."
+          },
+          {
+            "hint": "Surviving daily fears",
+            "bullet": "Yet recently opened 1930s diaries reveal mixed mindsets rather than blind loyalty."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Self-censorship and Article 58 Gulag threats for political jokes forced families to lower voices behind communal kitchen walls."
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Opening 1930s student diaries revealed mixed mindsets combining pride in dams and literacy with anger over bread shortages and innocent arrests."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EVIDENCE CHECK",
+            "stem": "Concrete proof from this stage shows __________ reaching __________."
+          },
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Unlike earlier promises of __________, state actions enforced __________."
+          },
+          {
+            "badge": "NEXT LINK",
+            "stem": "As a result, tensions pushed Russia directly toward __________."
+          }
+        ],
+        "watch_out": "Self-censorship and Article 58 punishments scared citizens into keeping silent behind communal kitchen walls. 1930s student diaries reveal mixed mindsets—combining pride in dams and mourning Kirov with anger over shortages and arrests.",
+        "prose_hash": "1648bc51de",
+        "prose_fp": "dd86d199",
+        "question_hash": "4fc0f2acb2"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "NKVD stick",
+            "bullet": "By 1941, Stalin’s dictatorship stood unchallenged because fear, illusion and opportunity reinforced each other."
+          },
+          {
+            "hint": "Censorship filter",
+            "bullet": "Critics faced the NKVD police state and Gulag."
+          },
+          {
+            "hint": "Career ladder",
+            "bullet": "Meanwhile, censorship, socialist realism and the Short Course ensured younger citizens knew no alternative story of Russia’s past."
+          },
+          {
+            "hint": "Ready for 1941 shock",
+            "bullet": "Simultaneously, Moscow offered loyal workers rapid upward mobility through literacy, technical colleges and vacated purged posts."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Combining terror, persuasion and real career rewards forged total control"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Linking fear, culture and opportunity into dictatorship"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL TRIGGER",
+            "stem": "In By 1941, __________ helped trigger __________."
+          },
+          {
+            "badge": "CORE MECHANISM",
+            "stem": "Authorities or rivals responded via __________ rather than __________."
+          },
+          {
+            "badge": "HISTORICAL SIGNIFICANCE",
+            "stem": "Ultimately, __________ altered Russia because __________."
+          }
+        ],
+        "watch_out": "Stalin’s dictatorship rested on three interlocking gears. NKVD terror and the Gulag crushed dissenters, Glavlit censorship, socialist realism and the Cult of Stalin shaped daily truth. Rapid education and promotion rewarded loyal conformists.",
+        "prose_hash": "abfb1c441b",
+        "prose_fp": "fb89dc06",
+        "question_hash": "bb526b3135"
+      }
+    ],
+    "lesson_4_1": [
+      {
+        "stage": 1,
+        "prose_hash": "4ba871496e",
+        "question_hash": "eadd3e0f64",
+        "passage": [
+          {
+            "hint": "1927–28 Grain Crisis",
+            "bullet": "Peasants hoarded wheat because state prices stayed too low and factory goods were scarce."
+          },
+          {
+            "hint": "Urban Bread & Exports",
+            "bullet": "Five-Year Plans needed cheap city bread plus wheat exports to buy Western machinery."
+          },
+          {
+            "hint": "Ideological Control",
+            "bullet": "Merging strips promised shared tractors and shattered capitalist independence in villages."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Between 1928 and 1929, Stalin ended Lenin’s NEP to transform Soviet agriculture and export surplus wheat for Western machinery."
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Merging family strips into collective farms promised tractor mechanisation while shattering private capitalist farms across the countryside."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "UNDERLYING MOTIVE",
+            "stem": "Seeking to secure ____________ without provoking ____________, ..."
+          },
+          {
+            "badge": "IMMEDIATE TRIGGER",
+            "stem": "Once ____________ occurred, ____________ became unavoidable because..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Given contemporary fears over ____________, this mattered because..."
+          }
+        ],
+        "watch_out": "Combine the economic grain crisis with Stalin’s ideological push against private farming.",
+        "prose_fp": "0c57dc8e"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Kolkhoz quotas first",
+            "bullet": "The organisation of collectives relied on fierce coercion."
+          },
+          {
+            "hint": "25,000ers sent",
+            "bullet": "In late 1929, Moscow sent 25,000 fanatical urban activists alongside OGPU police into villages."
+          },
+          {
+            "hint": "MTS controls tractors",
+            "bullet": "Peasants were forced to sign away strips, ploughs and horses into giant kolkhozes —covering over ninety per cent of farmland by 1937."
+          },
+          {
+            "hint": "Internal passports",
+            "bullet": "On a kolkhoz, state grain quotas always came first while families shared leftover workday pay."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Urban Party activists arrived in villages to force peasants into collective signatures"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Turning independent farmers into state labourers"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY ACTOR MOVE",
+            "stem": "Kolkhoz Managers & 25,000ers drove events forward by __________."
+          },
+          {
+            "badge": "PRESSURE POINT",
+            "stem": "Ordinary citizens reacted sharply when __________ threatened __________."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "By closing this stage, __________ left opponents __________."
+          }
+        ],
+        "watch_out": "Stalin sent 25,000 urban activists to herd peasants into kolkhoz farms where Moscow seized quotas first, paid workers in leftover grain days. Rationed tractors through political Machine Tractor Stations.",
+        "prose_hash": "2c110175eb",
+        "prose_fp": "83247e10",
+        "question_hash": "b5356c06a1"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Dekulakisation",
+            "bullet": "To frighten hesitant villagers, Stalin launched a ruthless attack on the kulaks in December 1929, ordering them liquidated as a class."
+          },
+          {
+            "hint": "1.8m+ deported",
+            "bullet": "Originally meaning wealthier farmers hiring labour, the label trapped anyone owning two cows or a tin roof."
+          },
+          {
+            "hint": "Siberia & Kazakhstan",
+            "bullet": "Jealous neighbours and Party quotas soon condemned ordinary hardworking families."
+          },
+          {
+            "hint": "Best farmers lost",
+            "bullet": "OGPU squads smashed doors, stripped families of warm coats and shot resisters."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Stalin declared rich peasants were hoarding food to sabotage socialism"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Destroying Russia’s most skilled farmers"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EVIDENCE CHECK",
+            "stem": "Concrete proof from this stage shows __________ reaching __________."
+          },
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Unlike earlier promises of __________, state actions enforced __________."
+          },
+          {
+            "badge": "NEXT LINK",
+            "stem": "As a result, tensions pushed Russia directly toward __________."
+          }
+        ],
+        "watch_out": "Branding any prosperous or reluctant peasant a greedy \"kulak\", Stalin ordered OGPU squads to strip farms, shoot leaders, and cram 1. 8 million families into cattle wagons bound for Siberian camps and barren settlements.",
+        "prose_hash": "9ca69b36c2",
+        "prose_fp": "3cb580a1",
+        "question_hash": "e6a2195a88"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Bab’i Bunty riots",
+            "bullet": "Collectivisation faced widespread opposition across Soviet villages."
+          },
+          {
+            "hint": "Livestock halved",
+            "bullet": "Women often led bab’i bunty surrounding officials with pitchforks because soldiers hesitated to shoot mothers."
+          },
+          {
+            "hint": "Stalin’s \"Dizzy with Success\"",
+            "bullet": "Elsewhere, angry villagers burned kolkhoz barns and murdered Party enforcers."
+          },
+          {
+            "hint": "1930 pause",
+            "bullet": "Most devastatingly, peasants butchered their animals rather than surrender them unpaid."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Peasants refused to surrender cattle and horses without pay to collective barns"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Triggering rural devastation across the USSR"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL TRIGGER",
+            "stem": "In 1930 – 1933, __________ helped trigger __________."
+          },
+          {
+            "badge": "CORE MECHANISM",
+            "stem": "Authorities or rivals responded via __________ rather than __________."
+          },
+          {
+            "badge": "HISTORICAL SIGNIFICANCE",
+            "stem": "Ultimately, __________ altered Russia because __________."
+          }
+        ],
+        "watch_out": "Rather than hand livestock to the kolkhoz, desperate peasants slaughtered half of Russia’s cattle. Sheep and horses and staged women’s riots, forcing Stalin into a brief March 1930 tactical pause before resuming.",
+        "prose_hash": "db7712910b",
+        "prose_fp": "e0981cf6",
+        "question_hash": "153540246d"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "de0f20b715",
+        "question_hash": "02fcededa2",
+        "passage": [
+          {
+            "hint": "Harvest Drop vs Quotas",
+            "bullet": "Harvests fell from 73 million to 68 million tonnes yet Moscow demanded impossible quotas."
+          },
+          {
+            "hint": "Repression & Exports",
+            "bullet": "Blacklisted villages faced the Law of Five Ears and railway cordons while grain was exported."
+          },
+          {
+            "hint": "Human Toll",
+            "bullet": "Up to seven million citizens starved—four million in Ukraine alone—as seizures doubled."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Moscow raised impossible grain targets in Ukraine despite falling harvests"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Exposing the deadliest cost of Stalin’s agrarian war"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "UNDERLYING MOTIVE",
+            "stem": "Seeking to secure ____________ without provoking ____________, ..."
+          },
+          {
+            "badge": "IMMEDIATE TRIGGER",
+            "stem": "Once ____________ occurred, ____________ became unavoidable because..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Given contemporary fears over ____________, this mattered because..."
+          }
+        ],
+        "watch_out": "Contrast falling grain harvests against surging exports and railway cordons trapping families.",
+        "prose_fp": "c739feb6"
+      }
+    ],
+    "lesson_4_2": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "War fear",
+            "bullet": "Stalin’s urgent motives for rapid industrialisation blended military survival with the failings of the NEP."
+          },
+          {
+            "hint": "Build socialism",
+            "bullet": "By 1928 Soviet iron and coal lagged far behind Britain, Germany and the USA."
+          },
+          {
+            "hint": "Catch West",
+            "bullet": "In 1931 Stalin warned: \"We are fifty or a hundred years behind advanced countries—catch up in ten years or they crush us.\" Economically, \"Socialism in One Country\" needed steel, tractors and tanks made at home without capitalist loans."
+          },
+          {
+            "hint": "End NEP dependence",
+            "bullet": "Replacing slow NEP workshops with giant blast furnaces also expanded the Soviet working class."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "War scare of 1927 and Stalin’s goal to build a self-sufficient socialist fortress"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Turning survival panic into industrial urgency"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY ACTOR MOVE",
+            "stem": "Joseph Stalin & Gosplan drove events forward by __________."
+          },
+          {
+            "badge": "PRESSURE POINT",
+            "stem": "Ordinary citizens reacted sharply when __________ threatened __________."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "By closing this stage, __________ left opponents __________."
+          }
+        ],
+        "watch_out": "Stalin’s motives mixed urgent defence against capitalist encirclement—warning Russia had ten years before. Being crushed—with socialist self-sufficiency and escaping the slow industrial failings of Lenin’s NEP.",
+        "prose_hash": "bbc33ccfc8",
+        "prose_fp": "ef0e24fa",
+        "question_hash": "fa4d6ec44c"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Gosplan targets",
+            "bullet": "Rather than letting prices guide output, Moscow empowered central agency Gosplan to run three Five-Year Plans."
+          },
+          {
+            "hint": "1st Plan 1928–32",
+            "bullet": "Gosplan drafted mammoth books setting binding tonnage quotas for every coal mine and mill."
+          },
+          {
+            "hint": "2nd Plan 1933–37",
+            "bullet": "Managers were even ordered to hit First Plan goals in four years."
+          },
+          {
+            "hint": "3rd Plan 1938–41 arms",
+            "bullet": "The First Plan prioritised heavy foundations: coal, iron, steel and oil."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Moscow replaced market supply and demand with central state quotas"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Directing every mine and turbine from Moscow"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EVIDENCE CHECK",
+            "stem": "Concrete proof from this stage shows __________ reaching __________."
+          },
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Unlike earlier promises of __________, state actions enforced __________."
+          },
+          {
+            "badge": "NEXT LINK",
+            "stem": "As a result, tensions pushed Russia directly toward __________."
+          }
+        ],
+        "watch_out": "Central planning agency Gosplan set binding production targets for every Soviet mine and factory. The First Plan pushed raw coal and steel, the Second expanded transport and power, and the Third pivoted heavily to weapons against Germany.",
+        "prose_hash": "ff6e629622",
+        "prose_fp": "4f88027f",
+        "question_hash": "4be6c6e63a"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Steel & coal surge 4x",
+            "bullet": "By crude output, the Five-Year Plans achieved remarkable successes."
+          },
+          {
+            "hint": "Magnitogorsk city",
+            "bullet": "Between 1928 and 1940, Soviet coal quadrupled from 35 million to 166 million tonnes while steel soared to 18 million tonnes."
+          },
+          {
+            "hint": "Dnieproges dam",
+            "bullet": "Electricity output grew nearly tenfold, lifting the USSR into Europe’s second-largest industrial giant."
+          },
+          {
+            "hint": "Eastern war base",
+            "bullet": "Iconic cities and dams sprang from bare steppe: Magnitogorsk steelworks in the Urals, Kuznetsk coal mines and the giant Dnieproges hydroelectric dam."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Between 1928 and 1940, coal quadrupled to 166 million tonnes, steel soared to 18 million tonnes and electricity output grew tenfold."
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Forging Magnitogorsk steelworks, Kuznetsk coal mines, Dnieproges hydroelectric dam and eastern factories saved war output after 1941."
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL TRIGGER",
+            "stem": "In 1928 – 1940, __________ helped trigger __________."
+          },
+          {
+            "badge": "CORE MECHANISM",
+            "stem": "Authorities or rivals responded via __________ rather than __________."
+          },
+          {
+            "badge": "HISTORICAL SIGNIFICANCE",
+            "stem": "Ultimately, __________ altered Russia because __________."
+          }
+        ],
+        "watch_out": "Between 1928 and 1940, coal quadrupled to 166 million tonnes, steel soared to 18 million tonnes and electricity jumped tenfold—forging Magnitogorsk steelworks. Kuznetsk mines, Dnieproges dam and eastern factories vital after 1941.",
+        "prose_hash": "bd78227323",
+        "prose_fp": "2bb025b5",
+        "question_hash": "e433ae9bb8"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Consumer scarcity",
+            "bullet": "Yet behind booming Five-Year Plan totals lay major failures."
+          },
+          {
+            "hint": "Shoddy goods",
+            "bullet": "Measuring output solely by weight encouraged brittle tractors and huge unusable metal bolts."
+          },
+          {
+            "hint": "Faked figures",
+            "bullet": "Managers faked output books to dodge arrest, while ordinary clothes, shoes and soap ran desperately short."
+          },
+          {
+            "hint": "Belomor & Gulag cost",
+            "bullet": "Megaprojects also relied heavily on lethal Gulag forced labour."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Impossible Gosplan deadlines invited corner-cutting, lies and forced prisoners"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Exposing the waste behind booming statistics"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY ACTOR MOVE",
+            "stem": "Plant Managers & Gulag Zeks drove events forward by __________."
+          },
+          {
+            "badge": "PRESSURE POINT",
+            "stem": "Ordinary citizens reacted sharply when __________ threatened __________."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "By closing this stage, __________ left opponents __________."
+          }
+        ],
+        "watch_out": "Alongside successes lay glaring failures. Chasing weight quotas meant factories wasted materials making brittle boots and faulty tractors, consumer clothes ran chronically short. Gulag slaves perished building prestige projects like the Belomor Canal.",
+        "prose_hash": "603a2058f4",
+        "prose_fp": "31a05e81",
+        "question_hash": "168af8ad3b"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "102 tonnes in one shift",
+            "bullet": "In August 1935, Donbas miner Alexei Stakhanov allegedly cut 102 tonnes of coal in one six-hour shift—fourteen times his normal quota."
+          },
+          {
+            "hint": "Higher pay & flats",
+            "bullet": "Seizing this feat, Stalin launched the Stakhanovite Movement."
+          },
+          {
+            "hint": "Norms hiked",
+            "bullet": "Record-breakers won medals, bonuses and scarce Moscow flats to inspire non-stop socialist effort."
+          },
+          {
+            "hint": "Shopfloor anger",
+            "bullet": "Privately, extra helpers cleared coal behind Stakhanov during a staged publicity shift."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Stalin wanted higher productivity without spending more on expensive machines"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Driving exhausted workers to hit ever-higher targets"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EVIDENCE CHECK",
+            "stem": "Concrete proof from this stage shows __________ reaching __________."
+          },
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Unlike earlier promises of __________, state actions enforced __________."
+          },
+          {
+            "badge": "NEXT LINK",
+            "stem": "As a result, tensions pushed Russia directly toward __________."
+          }
+        ],
+        "watch_out": "In 1935, Alexei Stakhanov hacked 102 tonnes of coal in a staged shift. Stalin rewarded Stakhanovites with scarce flats and bonuses while raising Gosplan production norms thirty per cent, angering ordinary shopfloors.",
+        "prose_hash": "8a862a7c1c",
+        "prose_fp": "115dd0e8",
+        "question_hash": "f734a9909e"
+      }
+    ],
+    "lesson_4_3": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Kommunalki rooms",
+            "bullet": "Between 1926 and 1939, the USSR’s urban population doubled as twenty million peasants moved into expanding towns."
+          },
+          {
+            "hint": "Magnitogorsk mud huts",
+            "bullet": "Yet Gosplan poured concrete into steel mills rather than flats."
+          },
+          {
+            "hint": "Ration cards 1929–35",
+            "bullet": "In Moscow and Leningrad, families squeezed into cramped kommunalki —sharing one stove, toilet and corridor between crowded single rooms."
+          },
+          {
+            "hint": "Queue culture",
+            "bullet": "In brand-new steel towns like Magnitogorsk, families endured freezing wooden tents and mud barracks without running water."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Twenty million peasants flooded into cities whose housing could not expand fast enough"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Coping with overcrowded cities and bare shelves"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EVIDENCE CHECK",
+            "stem": "Concrete proof from this stage shows __________ reaching __________."
+          },
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Unlike earlier promises of __________, state actions enforced __________."
+          },
+          {
+            "badge": "NEXT LINK",
+            "stem": "As a result, tensions pushed Russia directly toward __________."
+          }
+        ],
+        "watch_out": "Over twenty million rural migrants swelled Soviet towns far faster than flats were built. Packing whole families into single kommunalka rooms or muddy barracks alongside six years of bread rationing and endless queues.",
+        "prose_hash": "5c375f77f9",
+        "prose_fp": "e3adb407",
+        "question_hash": "28de26aaca"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "1932 internal passport",
+            "bullet": "Early working conditions mixed full employment with exhausting hours and strict control."
+          },
+          {
+            "hint": "Work books 1938",
+            "bullet": "High job-hopping alarmed planners, so Moscow imposed mandatory urban internal passports in December 1932."
+          },
+          {
+            "hint": "20-min late = prison",
+            "bullet": "From 1938, bosses held every worker’s labour book to prevent quitting without permission."
+          },
+          {
+            "hint": "7-day shifts",
+            "bullet": "Workplace penalties grew tougher as European war approached."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "High job-hopping by unhappy workers disrupted Gosplan production lines"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Locking industrial workers to their machines"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL TRIGGER",
+            "stem": "In 1932 – 1940, __________ helped trigger __________."
+          },
+          {
+            "badge": "CORE MECHANISM",
+            "stem": "Authorities or rivals responded via __________ rather than __________."
+          },
+          {
+            "badge": "HISTORICAL SIGNIFICANCE",
+            "stem": "Ultimately, __________ altered Russia because __________."
+          }
+        ],
+        "watch_out": "To curb workers quitting harsh plants, Moscow imposed 1932 internal passports and 1938 labour work-books restricting jobs. June 1940 decrees restored seven-day shifts and jailed workers arriving over twenty minutes late.",
+        "prose_hash": "a9e6d8f2c0",
+        "prose_fp": "c4babad1",
+        "question_hash": "12890fa3d5"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "No passports for peasants",
+            "bullet": "Harsh as towns felt, life in the countryside remained far worse, leaving peasants second-class citizens."
+          },
+          {
+            "hint": "Workday tallies",
+            "bullet": "Collective farmers were denied 1932 internal passports, tying families legally to their kolkhoz unless granted rare manager permits."
+          },
+          {
+            "hint": "Mud roads",
+            "bullet": "Villagers received no fixed wages—only leftover grain after state quotas and tractor fees."
+          },
+          {
+            "hint": "Private cottage plots",
+            "bullet": "Most rural districts lacked electricity, paved roads or hospitals even by 1940."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Moscow denied passports to collective farmers to stop villages emptying"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Revealing the deepest divide in Soviet life"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY ACTOR MOVE",
+            "stem": "Kolkhoz Villagers drove events forward by __________."
+          },
+          {
+            "badge": "PRESSURE POINT",
+            "stem": "Ordinary citizens reacted sharply when __________ threatened __________."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "By closing this stage, __________ left opponents __________."
+          }
+        ],
+        "watch_out": "Denied internal passports after 1932 so they could not legally leave the land, kolkhoz peasants worked gruelling seasonal shifts for meagre grain leftovers. Sparse electricity and minimal clinics, surviving via tiny cottage garden plots.",
+        "prose_hash": "5c64575ab4",
+        "prose_fp": "af3c82db",
+        "question_hash": "e7ee9816a6"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "f915596f19",
+        "question_hash": "50f966b389",
+        "passage": [
+          {
+            "hint": "End of Equal Pay",
+            "bullet": "In 1931 Stalin attacked equal pay, creating stark inequality despite the 1936 Constitution."
+          },
+          {
+            "hint": "Nomenklatura Perks",
+            "bullet": "Engineers, officers and top officials enjoyed cars, dachas, Kremlin clinics and closed stores."
+          },
+          {
+            "hint": "Bottom of Society",
+            "bullet": "Collective farmers, Gulag prisoners and ex-elites remained powerless with harsh living standards."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Stalin attacked wage equality in 1931 as “petty-bourgeois”"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Measuring winners and losers across classes"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC BALANCE",
+            "stem": "Combining ____________ with ____________ made it possible to..."
+          },
+          {
+            "badge": "OVERCOMING OBSTACLES",
+            "stem": "Despite resistance from ____________, ____________ succeeded in..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "In a society shaped by ____________, controlling ____________ mattered enormously."
+          }
+        ],
+        "watch_out": "Contrast the nomenklatura’s closed stores and dachas against powerless collective farmers.",
+        "prose_fp": "95f0325b"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "1935 Moscow Metro",
+            "bullet": "Balancing harsh shortages, Stalin’s regime delivered genuine public welfare gains in cities."
+          },
+          {
+            "hint": "Doctors & clinics x3",
+            "bullet": "Between 1928 and 1940, Soviet doctor numbers tripled and hospital beds doubled, sharply reducing typhus and cholera."
+          },
+          {
+            "hint": "Paid annual holidays",
+            "bullet": "Full employment also wiped out 1920s dole queues."
+          },
+          {
+            "hint": "Parks & clubs",
+            "bullet": "Everyday urban leisure expanded via factory sports halls, cheap cinema and subsidised Crimean health passes."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Stalin wanted proud public monuments compensating for cramped home flats"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Weighing public progress against private hardship"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL TRIGGER",
+            "stem": "In 1933 – 1941, __________ helped trigger __________."
+          },
+          {
+            "badge": "CORE MECHANISM",
+            "stem": "Authorities or rivals responded via __________ rather than __________."
+          },
+          {
+            "badge": "HISTORICAL SIGNIFICANCE",
+            "stem": "Ultimately, __________ altered Russia because __________."
+          }
+        ],
+        "watch_out": "Despite shortages, urban living improved as doctor numbers tripled by 1940, free clinics cut epidemics, factory clubs offered sports and cinema. Gleaming 1935 Moscow Metro stations created public pride.",
+        "prose_hash": "4957c8d089",
+        "prose_fp": "c2101ba1",
+        "question_hash": "7f96615bd7"
+      }
+    ],
+    "lesson_4_4": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "1930 Zhenotdel closed",
+            "bullet": "By the early 1930s, easy Bolshevik divorces, crowded flats and famine left homeless orphans roaming streets as birth rates plunged."
+          },
+          {
+            "hint": "1936 abortion ban",
+            "bullet": "Determined to build stable homes raising workers and soldiers, Stalin abolished Zhenotdel in 1930."
+          },
+          {
+            "hint": "Divorce fined",
+            "bullet": "Policy swung sharply back toward traditional family life."
+          },
+          {
+            "hint": "Motherhood medals",
+            "bullet": "Unveiled in June 1936, Stalin’s Family Code outlawed abortion except for severe medical danger."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Plunging urban birth rates, abandoned children and rising crime worried Moscow"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Restoring traditional marriage for population growth"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL TRIGGER",
+            "stem": "In 1930 – 1936, __________ helped trigger __________."
+          },
+          {
+            "badge": "CORE MECHANISM",
+            "stem": "Authorities or rivals responded via __________ rather than __________."
+          },
+          {
+            "badge": "HISTORICAL SIGNIFICANCE",
+            "stem": "Ultimately, __________ altered Russia because __________."
+          }
+        ],
+        "watch_out": "Worried by falling birth rates, teenage street gangs and broken homes needed to raise future workers and soldiers. Stalin abolished Zhenotdel in 1930 and passed the 1936 Family Code banning abortion and taxing divorce.",
+        "prose_hash": "101dbfa26b",
+        "prose_fp": "c99dfde2",
+        "question_hash": "6951fed9a2"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "13m women waged by 1940",
+            "bullet": "Economically, Stalinism transformed women’s employment dramatically across every city."
+          },
+          {
+            "hint": "43% workforce",
+            "bullet": "Five-Year Plan labour shortages swept women into formerly male trades, lifting female workers from under three million to over thirteen million by 1940."
+          },
+          {
+            "hint": "Doctors & welders",
+            "bullet": "Women filled 43 per cent of industrial roles and 79 per cent of doctors."
+          },
+          {
+            "hint": "Double shift at home",
+            "bullet": "Heroines like tractor driver Pasha Angelina became national stars, yet managers still paid women less in lower-grade textile or cleaning roles."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Five-Year Plans faced acute labour shortages across mines, trams and clinics"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Weighing huge career openings against household exhaustion"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY ACTOR MOVE",
+            "stem": "Female Workers & Engineers drove events forward by __________."
+          },
+          {
+            "badge": "PRESSURE POINT",
+            "stem": "Ordinary citizens reacted sharply when __________ threatened __________."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "By closing this stage, __________ left opponents __________."
+          }
+        ],
+        "watch_out": "Desperate for factory labour. Stalin drew ten million more women into paid employment—making up 43 per cent of industrial workers and 79 per. Cent of doctors by 1940—yet scarce nurseries left women carrying a punishing double shift at work and home.",
+        "prose_hash": "674b3c37e5",
+        "prose_fp": "fcb2d096",
+        "question_hash": "87b14e9c2b"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "f2c5df2ccf",
+        "question_hash": "fe23bf43cc",
+        "passage": [
+          {
+            "hint": "Workplace vs Party",
+            "bullet": "Women filled 43 per cent of industry and 79 per cent of doctors yet under 15 per cent of Party ranks."
+          },
+          {
+            "hint": "Ceremonial Roles Only",
+            "bullet": "Women held roughly 19 per cent of Supreme Soviet seats without real policy authority."
+          },
+          {
+            "hint": "Male Monopoly",
+            "bullet": "Zero women sat on Stalin’s Politburo, NKVD command or Red Army leadership."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Closing Zhenotdel removed women’s independent voice inside Communist leadership"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Exposing the gap between workplace visibility and real power"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "REGIONAL OR SOCIAL DIVIDE",
+            "stem": "While ____________ favoured ____________, rival groups demanded..."
+          },
+          {
+            "badge": "AVOIDING CRISIS",
+            "stem": "Without careful action over ____________, the threat of ____________ would have..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Combined with earlier challenges over ____________, this meant..."
+          }
+        ],
+        "watch_out": "Balance mass female employment in factories and medicine against total exclusion from the Politburo.",
+        "prose_fp": "06590d3f"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Korenizatsiya reversed",
+            "bullet": "During the 1920s, Lenin’s Korenizatsiya encouraged minority languages and schools across republics."
+          },
+          {
+            "hint": "Ukrainian purge",
+            "bullet": "Under Stalin, however, rapid centralisation reversed tolerance toward Russian dominance and fierce persecution of ethnic minorities."
+          },
+          {
+            "hint": "1938 Russian forced",
+            "bullet": "Following the 1932–33 Ukrainian Holodomor, Moscow attacked minority pride as \"bourgeois nationalism\"."
+          },
+          {
+            "hint": "Mosque & school cuts",
+            "bullet": "Police arrested thousands of Ukrainian writers, closed Yiddish schools and devastated nomadic Kazakhs during collectivisation."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Stalin feared minority republic pride weakened central war unity and grain quotas"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Erasing minority autonomy across the USSR"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL TRIGGER",
+            "stem": "In 1928 – 1938, __________ helped trigger __________."
+          },
+          {
+            "badge": "CORE MECHANISM",
+            "stem": "Authorities or rivals responded via __________ rather than __________."
+          },
+          {
+            "badge": "HISTORICAL SIGNIFICANCE",
+            "stem": "Ultimately, __________ altered Russia because __________."
+          }
+        ],
+        "watch_out": "Having encouraged local languages in the 1920s, Stalin feared regional nationalism threatened loyalty. From 1932 Moscow purged Ukrainian writers and priests, targeted minority cultures as \"bourgeois nationalists\", and made Russian compulsory in all schools in 1938.",
+        "prose_hash": "d4f689a960",
+        "prose_fp": "3dda2bcc",
+        "question_hash": "bfb81e34e1"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "1937 Koreans deported",
+            "bullet": "Between 1935 and 1941, Stalin widened terror to entire ethnic border communities."
+          },
+          {
+            "hint": "172,000 exiled",
+            "bullet": "Fearing Japanese spies in autumn 1937, NKVD trains deported 172,000 Soviet Koreans wholesale from the Far East into Kazakhstan and Uzbekistan."
+          },
+          {
+            "hint": "NKVD Polish Operation",
+            "bullet": "Thousands perished during their first freezing steppe winter."
+          },
+          {
+            "hint": "1939–41 Baltic purges",
+            "bullet": "Simultaneously, 1937–38 NKVD \"National Operations\" hunted Poles, Germans, Finns, Latvians and Estonians—shooting over 110,000 ethnic Poles simply by heritage."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Stalin branded nationalities near foreign borders potential enemy spies"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Expanding terror from class to ethnicity before war"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY ACTOR MOVE",
+            "stem": "NKVD & Borderland Minorities drove events forward by __________."
+          },
+          {
+            "badge": "PRESSURE POINT",
+            "stem": "Ordinary citizens reacted sharply when __________ threatened __________."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "By closing this stage, __________ left opponents __________."
+          }
+        ],
+        "watch_out": "Suspecting borderland communities of spying for Japan or Germany, Stalin deported 172. 000 Soviet Koreans to Kazakhstan in 1937, launched NKVD national executions killing over 110,000 ethnic Poles. Deported Baltic elites after 1939.",
+        "prose_hash": "a8cebee4e8",
+        "prose_fp": "db20a3f0",
+        "question_hash": "5641b7858e"
+      }
+    ]
+  },
+  "plain_english_verified": true
+}

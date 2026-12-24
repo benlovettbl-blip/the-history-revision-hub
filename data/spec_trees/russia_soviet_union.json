@@ -5,7 +5,10 @@
   "courseTitle": "Russia and the Soviet Union, 1917–41",
   "examDateBoundary": "1917–1941",
   "disclaimer": "Aligned to Pearson Edexcel GCSE (9–1) History (1HI0). Independent educational resource — not endorsed by Pearson.",
-  "nonExaminedContextNote": "Chronology ends in June 1941 (Operation Barbarossa and WWII military campaigns are excluded).",
+  "nonExaminedContextNote": {
+    "badge": "Date Boundary: 1917–1941 (Option 30)",
+    "summary": "Pre-1917 Tsarist reforms and post-June 1941 Second World War campaigns (Operation Barbarossa, Stalingrad, Cold War) sit outside Edexcel Option 30; exam questions strictly examine 1917–1941."
+  },
   "rescueTop10": [
     {
       "year": "Feb–Mar 1917",

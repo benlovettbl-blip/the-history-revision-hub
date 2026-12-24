@@ -193,6 +193,7 @@ async function main() {
     voiceMod,
     vpmMod,
     relicsMod,
+    museumBridgesMod,
     stepIntoMod,
     rapidMod,
     mockBankMod,
@@ -205,6 +206,7 @@ async function main() {
     importEsm('scripts/studio_voice_registry.mjs'),
     importEsm('src/verified_pdf_manifest.js'),
     importEsm('src/data/unit_relics.js'),
+    importEsm('src/data/museum_v2/cross_board_bridges.js'),
     importEsm('src/data/step_into_catalog.js'),
     importEsm('src/rapid_map_player.js'),
     importEsm('src/engine/mock_exam_bank_data.js'),
@@ -221,6 +223,7 @@ async function main() {
   const voiceMap = voiceMod.UNIT_VOICE_ASSIGNMENTS || {};
   const verifiedPdfs = vpmMod.VERIFIED_PDFS || new Set();
   const relicCollections = relicsMod.UNIT_RELIC_COLLECTIONS || {};
+  const museumBridges = museumBridgesMod.CROSS_BOARD_MUSEUM_BRIDGES || {};
   const stepIntoCatalog = stepIntoMod.STEP_INTO_CATALOG || [];
   const rapidMapUnits = rapidMod.RAPID_MAP_UNITS || new Set();
 
@@ -578,7 +581,7 @@ async function main() {
         /unit_cover|overture|trailer/i.test(String(k)) ||
         (t && typeof t === 'object' && (t.isUnitCover || t.type === 'unit_cover' || /unit_cover|overture|trailer/i.test(String(t.id || t.kind || t.targetType || '')))),
     );
-    const hasMuseum = museumV2UnitFiles.has(unitId) || Boolean(relicCollections[unitId]);
+    const hasMuseum = museumV2UnitFiles.has(unitId) || Boolean(museumBridges[unitId]) || Boolean(relicCollections[unitId]);
     const hasStepInto = stepIntoByUnit.has(unitId);
     const hasOcrAtlas = exists(`public/data/ocr_atlas_tours/${unitId}.json`);
     const hasMasterTbReg = textbookRegUnitIds.has(unitId);

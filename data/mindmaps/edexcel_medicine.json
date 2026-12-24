@@ -7,6 +7,7 @@
   "courseTitle": "Medicine in Britain & The Western Front",
   "examDateBoundary": "c1250–present & 1914–18",
   "disclaimer": "Aligned to Pearson Edexcel GCSE (9–1) History (1HI0). Independent educational resource — not endorsed by Pearson.",
+  "contextBoundaryNote": "Section A examines ONLY The British sector of the Western Front, 1914–18: injuries, treatment and the trenches (Q1, Q2a, Q2b); Section B examines thematic change and continuity across c1250–present (Q3, Q4, Q5/Q6).",
   "root": {
     "id": "root",
     "tier": 0,
