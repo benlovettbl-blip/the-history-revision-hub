@@ -15,6 +15,7 @@ description: Canonical Amazon KDP A4 Paperback GCSE 1-Min Knowledge & Blurt Revi
 1. **Every Exam Question Stem** (Worked Models + Unseen Mock 1 + Unseen Mock 2 if Paper 2), cross-checked against our existing vetted mocks in `public/data/mock_review_index/<unitId>.json` and `data/<unitId>.json` — **zero overlap** between Models and Unseen Mocks, **zero duplicated events** on Q1(a)/Q1(b).
 2. **All 6 HistoryStep Playful Branding Touches:** `spineCode`, `archiveStampRef`, `archiveStampNote`, `ownerLostLine`, `retestCuratorNote`, `examinerWarning` (plus shared back-inside `bi-signoff`).
 3. **Atlas / Feature Spread Plan** (monochrome Natural Earth `d3-geo` maps, Key Terms, Summits/Matrix, or Countdown pages) & target **exact page count** (`96p` or `104p`, strictly `<= 110p` for UK KDP £2.15 flat printing rate).
+4. **2018–2025 Past-Paper Recency & Overdue-Topic Gate:** Before selecting Unseen Practice Paper questions for Books 6–17, cross-check every proposed prompt against `audits/paper1_past_paper_depth_audit.md`, `audits/paper2_past_paper_depth_audit.md`, `audits/paper3_past_paper_depth_audit.md`, and the latest live Pearson Edexcel papers (June 2024–2026+). **Ban direct 2024–2025 live-paper repeats** on Unseen Practice Paper slots; prioritise genuinely overdue or unexamined 2018–2025 specification topics. (Worked Models may still teach technique on classic or recent topics so long as they never duplicate an Unseen Mock prompt.)
 
 ---
 

@@ -160,7 +160,7 @@
         {
           "slotId": "p2p_q3",
           "slotGroup": "p2p_q3",
-          "stem": "Explain the importance of President Sadat’s visit to Israel (1977) for attempts to reach peace between Egypt and Israel.",
+          "stem": "Explain the importance of Kissinger’s shuttle diplomacy (1973–75) for relations between Israel and Egypt.",
           "lockedKtId": "key-topic-3",
           "lockedLessonIds": ["lesson_9"]
         },
@@ -182,8 +182,8 @@
         {
           "slotId": "p2p_q1a",
           "slotGroup": "p2p_q1",
-          "stem": "Explain one consequence of Israel’s invasion of Lebanon (1982).",
-          "lockedLessonId": "lesson_10"
+          "stem": "Explain one consequence of the expulsion of the PLO from Jordan (1970).",
+          "lockedLessonId": "lesson_7"
         },
         {
           "slotId": "p2p_q1b",
@@ -216,9 +216,9 @@
         {
           "slotId": "p2p_q3",
           "slotGroup": "p2p_q3",
-          "stem": "Explain the importance of UN Security Council Resolution 242 (1967) for attempts to negotiate peace in the Middle East.",
-          "lockedKtId": "key-topic-2",
-          "lockedLessonIds": ["lesson_6"]
+          "stem": "Explain the importance of the Israeli attack on Gaza (1955) for relations between Israel and Egypt.",
+          "lockedKtId": "key-topic-1",
+          "lockedLessonIds": ["lesson_3"]
         }
       ]
     }
@@ -267,9 +267,9 @@
         {
           "slotId": "p2p_q3",
           "slotGroup": "p2p_q3",
-          "stem": "Explain the importance of the Strategic Defence Initiative (SDI, 1983) for the end of the Cold War.",
+          "stem": "Explain the importance of SALT 2 (1979) for relations between the USA and the Soviet Union.",
           "lockedKtId": "key-topic-3",
-          "lockedLessonIds": ["lesson_10", "lesson_11"]
+          "lockedLessonIds": ["lesson_9"]
         }
       ]
     },
@@ -294,10 +294,10 @@
         {
           "slotId": "p2p_q2",
           "slotGroup": "p2p_q2",
-          "stem": "Write a narrative account analysing the key events in the collapse of Soviet control in Eastern Europe and the Soviet Union, 1989–91.",
-          "stimulusHint": "Fall of the Berlin Wall November 1989 August 1991 coup Sinatra Doctrine Solidarity Velvet Revolution German reunification Warsaw Pact Yeltsin CIS",
-          "lockedKtId": "key-topic-3",
-          "lockedLessonIds": ["lesson_12"]
+          "stem": "Write a narrative account analysing the key events of the Berlin Crisis, 1958–61.",
+          "stimulusHint": "Khrushchev Berlin ultimatum November 1958 refugee drain 1959 1961 summits U-2 Berlin Wall August 1961 Checkpoint Charlie",
+          "lockedKtId": "key-topic-2",
+          "lockedLessonIds": ["lesson_5"]
         },
         {
           "slotId": "p2p_q3",
@@ -309,9 +309,9 @@
         {
           "slotId": "p2p_q3",
           "slotGroup": "p2p_q3",
-          "stem": "Explain the importance of the Prague Spring (1968) for relations between the Soviet Union and Eastern Europe.",
+          "stem": "Explain the importance of the Cuban Revolution (1959) for relations between the USA and the Soviet Union.",
           "lockedKtId": "key-topic-2",
-          "lockedLessonIds": ["lesson_7", "lesson_8"]
+          "lockedLessonIds": ["lesson_6"]
         },
         {
           "slotId": "p2p_q3",
@@ -361,8 +361,8 @@
         {
           "slotId": "p2b_q34",
           "slotGroup": "p2b_q34",
-          "stem": "‘Population growth was the main reason why poverty and vagabondage increased in England in the years 1558–88.’ How far do you agree? Explain your answer.",
-          "stimulusHint": "Rising bread prices Enclosure sheep farming bad harvests Antwerp cloth trade 1572 1576",
+          "stem": "‘Elizabethan policies towards the poor were designed mainly to punish vagabonds rather than help those in need in the years 1558–88.’ How far do you agree? Explain your answer.",
+          "stimulusHint": "Vagabonds Act 1572 Poor Relief Act 1576 impotent idle poor ear burning weekly poor rate Houses of Correction Bridewells",
           "lockedKtId": "key-topic-3",
           "lockedLessonIds": ["lesson_3_2"]
         }
@@ -383,16 +383,16 @@
         {
           "slotId": "p2b_q1b",
           "slotGroup": "p2b_q1",
-          "stem": "Describe one feature of new technology on ships and sailing in the years 1558–88.",
-          "lockedLessonId": "lesson_3_3"
+          "stem": "Describe one feature of the Vestments Controversy (1566).",
+          "lockedLessonId": "lesson_1_3"
         },
         {
           "slotId": "p2b_q2",
           "slotGroup": "p2b_q2",
-          "stem": "Explain why relations between England and Spain deteriorated in the years 1569–85.",
-          "stimulusHint": "Sir Francis Drake privateering Spanish Netherlands Antwerp Sea Beggars Portugal 1580 Mendoza",
-          "lockedKtId": "key-topic-2",
-          "lockedLessonIds": ["lesson_2_2"]
+          "stem": "Explain why Mary, Queen of Scots was a problem for Elizabeth in the years 1568–69.",
+          "stimulusHint": "Margaret Tudor claim Catholic legitimacy Prince James 1566 Darnley Casket Letters York Westminster Jan 1569 no verdict Duke of Norfolk",
+          "lockedKtId": "key-topic-1",
+          "lockedLessonIds": ["lesson_1_4"]
         },
         {
           "slotId": "p2b_q34",

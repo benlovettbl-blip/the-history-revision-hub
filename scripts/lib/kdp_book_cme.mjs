@@ -1702,7 +1702,7 @@ export function renderCmePracticeAPrompt({ pm, totalPages }) {
   return renderPaper2PPromptSheet({
     label: 'Unseen Practice Paper 2A',
     subTitle: 'Conflict in the Middle East, 1945–95',
-    focusNote: 'Spans KT 1, KT 2, and KT 3 (Yom Kippur, Law of Return, creation of Israel, Munich, Sadat & Intifada).',
+    focusNote: 'Spans KT 1, KT 2, and KT 3 (Yom Kippur, Law of Return, creation of Israel, Munich, Kissinger & Intifada).',
     q1a: 'Explain one consequence of the Yom Kippur War (1973).',
     q1b: 'Explain one consequence of the Law of Return (1950).',
     q2Stem: 'Write a narrative account analysing the key events leading to the creation of the state of Israel in the years 1945–48.',
@@ -1710,7 +1710,7 @@ export function renderCmePracticeAPrompt({ pm, totalPages }) {
     q2Stim2: 'UN Resolution 181 (November 1947)',
     q3Opts: [
       'Explain the importance of the Munich Olympics attack (1972) for international attitudes towards the Palestine issue.',
-      'Explain the importance of President Sadat’s visit to Israel (1977) for attempts to reach peace between Egypt and Israel.',
+      'Explain the importance of Kissinger’s shuttle diplomacy (1973–75) for relations between Israel and Egypt.',
       'Explain the importance of the First Palestinian Intifada (1987–93) for efforts to resolve the conflict.',
     ],
     writeRange: `${pm.practiceAWriteStart}&ndash;${pm.practiceAWriteEnd}`,
@@ -1898,12 +1898,12 @@ export function renderCmePracticeAModels3({ pm, pageNo, totalPages }) {
 
     <div class="md-block md-block-padded">
       <div class="md-bhead">
-        <div><span class="ex-qnum">Q3 OPT 2</span><span class="md-btitle">Sadat&rsquo;s Visit to Israel (1977) &rarr; Egypt&ndash;Israel Peace</span></div>
+        <div><span class="ex-qnum">Q3 OPT 2</span><span class="md-btitle">Kissinger&rsquo;s Shuttle Diplomacy (1973&ndash;75) &rarr; Israel&ndash;Egypt Relations</span></div>
         <span class="ex-marks">8 / 8 marks</span>
       </div>
       <div class="md-answer md-answer-p66">
-        <p>Egyptian President Anwar Sadat&rsquo;s visit to Jerusalem in November 1977 was decisive because it broke a thirty-year taboo forbidding Arab leaders from recognising Israel directly. Addressing Israel&rsquo;s Knesset on live television, Sadat declared that he wanted peace and security for both peoples while insisting on full return of Sinai and fair treatment for Palestinians. This direct gesture bypassed slow UN conferences and proved to sceptical Israeli voters that Egypt&rsquo;s president was genuinely ready to negotiate rather than prepare another war, shifting Israeli public opinion sharply behind compromise.</p>
-        <p>The visit also forced Israeli Prime Minister Menachem Begin and US President Jimmy Carter to respond boldly. Begin returned the visit by travelling to Ismailia in December 1977, and Carter later built on Sadat&rsquo;s gamble by hosting thirteen days of intense talks at Camp David in September 1978, leading to the March 1979 Treaty of Washington. Without Sadat flying to Jerusalem first, neither side would have trusted the other enough to trade Sinai for full diplomatic relations and an end to war. Consequently, the visit mattered profoundly for Egypt&ndash;Israel peace because it unlocked the first treaty between Israel and an Arab state.</p>
+        <p>US Secretary of State Henry Kissinger&rsquo;s step-by-step shuttle diplomacy broke the stalemate after the 1973 Yom Kippur War by flying repeatedly between Jerusalem and Cairo instead of risking collapse at a grand Geneva conference. Through patient mediation, Kissinger secured the Sinai I disengagement deal in January 1974 and the Sinai II accord in September 1975, pulling Israeli troops back from the eastern bank of the Suez Canal and establishing UN buffer zones. This allowed President Anwar Sadat to reopen the Suez Canal in June 1975, restoring vital Egyptian toll revenue while showing sceptical Israeli leaders that Egypt would honour phased security agreements.</p>
+        <p>Shuttle diplomacy also reshaped strategic trust and superpower alignment across the region. By delivering tangible Israeli territorial withdrawals that Soviet weapons had failed to win, Kissinger drew Egypt decisively away from Moscow and convinced Sadat that only Washington held real leverage over Israel. Moreover, building direct diplomatic habits during Sinai I and II proved that practical compromise was possible after four wars, laying essential groundwork for Sadat&rsquo;s 1977 Jerusalem initiative and the 1978 Camp David Accords. Therefore, Kissinger&rsquo;s shuttle diplomacy mattered hugely for relations between Israel and Egypt because it replaced military deadlock with step-by-step trust and opened the road to formal peace.</p>
       </div>
     </div>
 
@@ -2051,8 +2051,8 @@ export function renderCmePracticeBPrompt({ pm, totalPages }) {
   return renderPaper2PPromptSheet({
     label: 'Unseen Practice Paper 2B',
     subTitle: 'Conflict in the Middle East, 1945–95',
-    focusNote: 'Second full unseen mock (1982 Lebanon, Camp David 1978, 1988–95 talks, King David, Cairo 1964 & Res 242).',
-    q1a: 'Explain one consequence of Israel’s invasion of Lebanon (1982).',
+    focusNote: 'Second full unseen mock (PLO expulsion 1970, Camp David 1978, 1988–95 talks, King David, Cairo 1964 & Gaza 1955).',
+    q1a: 'Explain one consequence of the expulsion of the PLO from Jordan (1970).',
     q1b: 'Explain one consequence of the Camp David Accords (1978).',
     q2Stem: 'Write a narrative account analysing the key events in the peace process from 1988 to 1995.',
     q2Stim1: 'Arafat’s UN speech (December 1988)',
@@ -2060,7 +2060,7 @@ export function renderCmePracticeBPrompt({ pm, totalPages }) {
     q3Opts: [
       'Explain the importance of the bombing of the King David Hotel (1946) for the end of the British Mandate in Palestine.',
       'Explain the importance of the Cairo Conference (1964) for the escalation of conflict in the Middle East in the years 1964–67.',
-      'Explain the importance of UN Security Council Resolution 242 (1967) for attempts to negotiate peace in the Middle East.',
+      'Explain the importance of the Israeli attack on Gaza (1955) for relations between Israel and Egypt.',
     ],
     writeRange: `${pm.practiceBWriteStart}&ndash;${pm.practiceBWriteEnd}`,
     modelsRange: `${pm.practiceBModelsStart}&ndash;${pm.practiceBModelsEnd}`,
@@ -2077,7 +2077,7 @@ export function renderCmePracticeBWriting({ pm, totalPages }) {
     promptPage: pm.practiceBSec,
     startPage: pm.practiceBWriteStart,
     modelsRange: `${pm.practiceBModelsStart}&ndash;${pm.practiceBModelsEnd}`,
-    q1a: 'Explain one consequence of Israel’s invasion of Lebanon (1982).',
+    q1a: 'Explain one consequence of the expulsion of the PLO from Jordan (1970).',
     q1b: 'Explain one consequence of the Camp David Accords (1978).',
     q2Short: 'The peace process from 1988 to 1995',
     q3Hint: 'Write 2–3 tight paragraphs explaining WHAT DIFFERENCE your chosen event made for the second half of the question.',
@@ -2094,20 +2094,20 @@ export function renderCmePracticeBModels1({ pm, pageNo, totalPages }) {
     </header>
     <div class="md-intro" style="margin-bottom:2.4mm;">
       <h1>Unseen Paper 2B Answers: Q1 Split Consequences (8 marks)</h1>
-      <p>Full 4/4 + 4/4 answers to Q1 from page ${pm.practiceBSec}. Check that you stayed strictly on results <i>after</i> June 1982!</p>
+      <p>Full 4/4 + 4/4 answers to Q1 from page ${pm.practiceBSec}. Check that you stayed strictly on results <i>after</i> September 1970 and September 1978!</p>
     </div>
 
     <div class="md-block md-block-padded">
       <div class="md-bhead">
-        <div><span class="ex-qnum">Q1 (a)</span><span class="md-btitle">1982 Lebanon Invasion &mdash; PLO Expelled to Tunis</span></div>
+        <div><span class="ex-qnum">Q1 (a)</span><span class="md-btitle">PLO Expulsion from Jordan (1970) &mdash; Relocation to Lebanon</span></div>
         <span class="ex-marks">4 / 4 marks</span>
       </div>
       <div class="md-answer md-answer-p66">
-        <p>One consequence for the PLO was losing its territorial base next to Israel. Following the siege of West Beirut in summer 1982, US-brokered deals forced roughly 14,000 PLO fighters and Yasser Arafat to evacuate by sea to Tunis, over a thousand miles away. Being cut off from northern borders weakened PLO military pressure and gradually nudged Arafat toward diplomatic strategies by 1988.</p>
+        <p>One consequence of the expulsion of the PLO from Jordan in 1970 was that Yasser Arafat relocated his headquarters and thousands of armed fighters into southern Lebanon by mid-1971. Setting up autonomous bases nicknamed Fatahland upset Lebanon&rsquo;s delicate Christian-Muslim balance, helping trigger the 1975 Lebanese Civil War while turning Israel&rsquo;s northern border into a new flashpoint for cross-border raids and Israeli military reprisals.</p>
       </div>
       <div class="md-why md-why-lg">
         <div class="md-why-h">FULL-MARK CHECKLIST</div>
-        <ul><li>Beirut siege, ~14,000 evacuated to Tunis, loss of border base, and shift toward diplomacy.</li></ul>
+        <ul><li>Relocation to southern Lebanon by mid-1971, Fatahland bases, 1975 Lebanese Civil War, and northern border raids/reprisals.</li></ul>
       </div>
     </div>
 
@@ -2127,10 +2127,10 @@ export function renderCmePracticeBModels1({ pm, pageNo, totalPages }) {
 
     <div class="cme-upgrade-box">
       <div class="cme-up-h">GRADE 5 &rarr; GRADE 9 UPGRADE LAB: PAPER 2B Q1 CAUSES VS CONSEQUENCES</div>
-      <div class="cme-up-weak">&ldquo;Israel invaded Lebanon in June 1982 because of PLO rockets in Galilee, and President Sadat flew to Jerusalem in 1977 because he wanted peace with Israel.&rdquo;</div>
+      <div class="cme-up-weak">&ldquo;The PFLP hijacked four planes to Dawson&rsquo;s Field in September 1970, and President Sadat flew to Jerusalem in 1977 because he wanted peace with Israel.&rdquo;</div>
       <ul>
-        <li><b>Why this scores 0/4:</b> Every fact happened <i>before</i> June 1982 or September 1978 (<b>causes</b>), not a single <b>consequence</b> after either event!</li>
-        <li><b>The 4/4 fix (above):</b> Start straight after each event: <b>~14,000 PLO evacuated to Tunis</b>; <b>1979 Treaty of Washington, Sinai return &amp; Egypt&rsquo;s Arab League suspension</b>.</li>
+        <li><b>Why this scores 0/4:</b> Every fact happened <i>before</i> the expulsion or September 1978 (<b>causes</b>), not a single <b>consequence</b> after either event!</li>
+        <li><b>The 4/4 fix (above):</b> Start straight after each event: <b>PLO relocated to Lebanon, Fatahland &amp; 1975 civil war</b>; <b>1979 Treaty of Washington, Sinai return &amp; Egypt&rsquo;s Arab League suspension</b>.</li>
       </ul>
     </div>
 
@@ -2139,7 +2139,7 @@ export function renderCmePracticeBModels1({ pm, pageNo, totalPages }) {
       <table class="md-diag-tbl">
         <thead><tr><th style="width:46%;">Typical Level 1 (2/4)</th><th style="width:54%;">Full-Mark Upgrade (4/4)</th></tr></thead>
         <tbody>
-          <tr><td>&ldquo;The PLO had to leave Lebanon and Egypt and Israel agreed to be friends after Camp David.&rdquo;</td><td>Adds <b>exact dates, treaties &amp; fallout</b>: <b>~14,000 to Tunis (1982)</b>; <b>Treaty of Washington (Mar 1979), Sinai withdrawal &amp; Arab League suspension</b>.</td></tr>
+          <tr><td>&ldquo;The PLO moved out of Jordan and Egypt and Israel agreed to be friends after Camp David.&rdquo;</td><td>Adds <b>exact dates, treaties &amp; fallout</b>: <b>mid-1971 Lebanon, Fatahland &amp; 1975 civil war</b>; <b>Treaty of Washington (Mar 1979), Sinai withdrawal &amp; Arab League suspension</b>.</td></tr>
         </tbody>
       </table>
     </div>
@@ -2147,7 +2147,7 @@ export function renderCmePracticeBModels1({ pm, pageNo, totalPages }) {
     <div class="md-check-box" style="margin-top:0;">
       <b>TICK YOUR Q1 GREEN-PEN CHECK:</b>
       <div class="md-check-row">
-        <span><span class="chk-sq"></span> Two separate events (1982 &amp; 1978)</span>
+        <span><span class="chk-sq"></span> Two separate events (1970 &amp; 1978)</span>
         <span><span class="chk-sq"></span> Named treaty &amp; Arab League link</span>
         <span><span class="chk-sq"></span> Zero pre-event causes</span>
       </div>
@@ -2277,30 +2277,30 @@ export function renderCmePracticeBModels4({ pm, pageNo, totalPages }) {
 
     <div class="md-block md-block-padded">
       <div class="md-bhead">
-        <div><span class="ex-qnum">Q3 OPT 3</span><span class="md-btitle">UN Resolution 242 (1967) &rarr; Peace Negotiations</span></div>
+        <div><span class="ex-qnum">Q3 OPT 3</span><span class="md-btitle">Israeli Attack on Gaza (1955) &rarr; Israel&ndash;Egypt Relations</span></div>
         <span class="ex-marks">8 / 8 marks</span>
       </div>
       <div class="md-answer md-answer-p66">
-        <p>UN Security Council Resolution 242 of November 1967 was vital because it established the land-for-peace formula that guided almost every later peace effort. Passed unanimously after the Six-Day War, it urged Israeli withdrawal in exchange for secure, recognised boundaries and an end to states of war. Resolution 338 in 1973, Camp David in 1978, Arafat&rsquo;s 1988 UN acceptance, and the 1993 Oslo process all used Resolution 242 as their starting legal framework, showing how lasting its influence was across three decades of Middle East diplomacy.</p>
-        <p>At the same time, its deliberate constructive ambiguity slowed real progress and caused fierce arguments. The English text drafted by British diplomat Lord Caradon asked for withdrawal from territories occupied rather than all the territories, whereas the French text read des territoires occup&eacute;s, letting Israeli and Arab governments claim opposite meanings for decades. Moreover, Resolution 242 mentioned only a refugee problem and ignored Palestinian political self-determination, leading the PLO to reject it until December 1988. Therefore, Resolution 242 mattered hugely for peace negotiations because it supplied the shared rulebook for talks even while leaving core territorial and refugee disputes unresolved.</p>
+        <p>Israel&rsquo;s February 1955 raid on Gaza shattered hopes of quiet border diplomacy and pushed Egypt rapidly toward a major arms build-up. Responding to cross-border guerrilla raids on 28 February 1955, Israeli paratroopers attacked Egyptian military posts in Gaza under Operation Black Arrow, killing 38 Egyptian soldiers. The stinging defeat publicly humiliated Gamal Abdel Nasser and exposed how poorly equipped Egypt&rsquo;s army was compared with Israeli forces. Determined to defend his leadership and modernise Egypt&rsquo;s military, Nasser turned away from reluctant Western suppliers and signed the September 1955 Czech Arms Deal, trading Egyptian cotton for 200 MiG-15 fighter jets and 300 heavy tanks.</p>
+        <p>This sudden arms shift broke the regional balance of power and put Israel and Egypt on a direct collision course toward war. Alarmed by Soviet-bloc weapons pouring into Cairo and Nasser&rsquo;s growing support for fedayeen border raids from Gaza, Prime Minister David Ben-Gurion concluded Egypt was preparing a major offensive and sought French arms and alliance in return. As hostilities spiralled through 1956, Nasser&rsquo;s nationalisation of the Suez Canal gave Israel the chance to join Britain and France in the secret S&egrave;vres plot and invade Sinai in October 1956. Therefore, the 1955 Gaza attack mattered decisively for relations between Israel and Egypt because it triggered an arms race and escalated border tension into the Suez Crisis.</p>
       </div>
     </div>
 
     <div class="cme-plan-bar">
-      <div class="cme-pb-h">2-SHIFT EXAM PLAN (Q3 OPT 3: UN RES 242 &rarr; PEACE NEGOTIATIONS)</div>
+      <div class="cme-pb-h">2-SHIFT EXAM PLAN (Q3 OPT 3: GAZA ATTACK 1955 &rarr; ISRAEL&ndash;EGYPT RELATIONS)</div>
       <div class="cme-pb-grid">
-        <div><b>Shift 1 (Shared Rulebook):</b> Land-for-peace anchored Res 338, Camp David, 1988 &amp; Oslo.</div>
-        <div><b>Shift 2 (Built-In Dispute):</b> English &ldquo;territories&rdquo; vs French &ldquo;des territoires&rdquo;; no statehood.</div>
-        <div><b>Link Back to Y:</b> Guided diplomacy for 30 years yet left borders &amp; refugees disputed.</div>
+        <div><b>Shift 1 (Arms Race):</b> 28 Feb 1955 raid killed 38 troops &rarr; Sept 1955 Czech Arms Deal.</div>
+        <div><b>Shift 2 (Road to War):</b> Alarmed Ben-Gurion, boosted fedayeen raids &rarr; S&egrave;vres &amp; Oct 1956 Sinai war.</div>
+        <div><b>Link Back to Y:</b> Turned local border clashes into an arms race and full Suez Crisis.</div>
       </div>
     </div>
 
     <div class="cme-upgrade-box">
-      <div class="cme-up-h">GRADE 5 &rarr; GRADE 9 UPGRADE LAB: &ldquo;UN TOLD ISRAEL TO LEAVE&rdquo; VS CONSTRUCTIVE AMBIGUITY</div>
-      <div class="cme-up-weak">&ldquo;After the 1967 war the UN passed Resolution 242 telling Israel to give back all the land it captured so Palestinians could have their own state.&rdquo;</div>
+      <div class="cme-up-h">GRADE 5 &rarr; GRADE 9 UPGRADE LAB: AVOIDING &ldquo;THE RAID WAS PART OF SUEZ&rdquo;</div>
+      <div class="cme-up-weak">&ldquo;In 1955 Israel attacked Gaza together with Britain and France because Nasser had just taken over the Suez Canal.&rdquo;</div>
       <ul>
-        <li><b>Why this caps at Level 1&ndash;2 (2&ndash;3/8):</b> Over-simplifies both flaws &mdash; English deliberately omitted &ldquo;all/the&rdquo;, and Res 242 never promised a Palestinian state (only a refugee problem)!</li>
-        <li><b>The 8/8 fix (above):</b> Quotes <b>Lord Caradon&rsquo;s English vs French wording clash</b>, refugee-only phrasing, PLO rejection until 1988, AND later reuse in <b>Res 338, Camp David &amp; Oslo</b>.</li>
+        <li><b>Why this caps at Level 1&ndash;2 (2&ndash;3/8):</b> Chronological mix-up &mdash; Feb 1955 Gaza came <b>17 months before</b> July 1956 nationalisation and Oct 1956 S&egrave;vres!</li>
+        <li><b>The 8/8 fix (above):</b> Tracks the exact chain: <b>28 Feb 1955 Operation Black Arrow / 38 dead &rarr; Sept 1955 Czech Arms Deal &rarr; fedayeen escalation &rarr; Oct 1956 Suez War</b>.</li>
       </ul>
     </div>
 
@@ -2349,11 +2349,11 @@ export function renderCmePracticeBModels4({ pm, pageNo, totalPages }) {
 
 export function renderCmePracticeBSelfMark({ meta, pm, qrSvg, pageNo, totalPages }) {
   const rows = [
-    ['Q1(a)', '/ 4', 'PLO Tunis evacuation (~14k), lost border base, diplomatic shift.', 'KT 3.2 (pp. 32–33)'],
+    ['Q1(a)', '/ 4', 'PLO relocated to Lebanon (mid-1971), Fatahland, 1975 civil war & raids.', 'KT 2.4 / 3.2 (pp. 24–25)'],
     ['Q1(b)', '/ 4', 'Camp David 1978 → Treaty of Washington 1979, Sinai & Arab League.', 'KT 3.1 (pp. 30–31)'],
     ['Q2', '/ 8', '1988 UN &rarr; Gulf War/Madrid &rarr; Oslo I &rarr; Jordan &rarr; Oslo II/1995.', 'KT 3.3–3.4 (pp. 34–37)'],
-    ['Q3 #1', '/ 8', '2–3 points tied straight to Y (Mandate / escalation / peace).', 'KT 1.1 / 2.1, 2.4 / 2.3'],
-    ['Q3 #2', '/ 8', '2–3 points tied straight to Y (zero flat storytelling).', 'KT 1.1 / 2.1, 2.4 / 2.3'],
+    ['Q3 #1', '/ 8', '2–3 points tied straight to Y (Mandate / escalation / Egypt–Israel).', 'KT 1.1 / 1.3 / 2.1'],
+    ['Q3 #2', '/ 8', '2–3 points tied straight to Y (zero flat storytelling).', 'KT 1.1 / 1.3 / 2.1'],
   ];
 
   return `

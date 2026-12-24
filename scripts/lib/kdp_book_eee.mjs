@@ -2116,7 +2116,7 @@ export function renderEeePracticeAPrompt({ pm, totalPages }) {
   return renderPaper2BPromptSheet({
     label: 'Unseen Practice Paper 2B — Mock 1',
     subTitle: 'Early Elizabethan England, 1558–88',
-    focusNote: 'First full unseen mock covering 1558 government, Walsingham’s spies, 1569–86 Catholic plots, 1558 financial problems & Elizabethan poverty.',
+    focusNote: 'First full unseen mock covering 1558 government, Walsingham’s spies, 1569–86 Catholic plots, 1558 financial problems & Elizabethan poor laws.',
     q1a: 'Describe one feature of Elizabethan government in 1558.',
     q1b: 'Describe one feature of Walsingham’s use of spies.',
     q2Stem: 'Explain why Catholic plots against Elizabeth increased in danger in the years 1569–86.',
@@ -2125,9 +2125,9 @@ export function renderEeePracticeAPrompt({ pm, totalPages }) {
     q3Stem: '‘Financial weaknesses were the main problem Elizabeth faced on becoming queen in 1558.’ How far do you agree? Explain your answer.',
     q3Stim1: '£300,000 Crown debt',
     q3Stim2: 'The French threat and Scotland',
-    q4Stem: '‘Population growth was the main reason why poverty and vagabondage increased in England in the years 1558–88.’ How far do you agree? Explain your answer.',
-    q4Stim1: 'Rising bread prices',
-    q4Stim2: 'Enclosure for sheep farming',
+    q4Stem: '‘Elizabethan policies towards the poor were designed mainly to punish vagabonds rather than help those in need in the years 1558–88.’ How far do you agree? Explain your answer.',
+    q4Stim1: 'The Vagabonds Act (1572)',
+    q4Stim2: 'The Poor Relief Act (1576)',
     writeRange: `${pm.practiceAWriteStart}&ndash;${pm.practiceAWriteEnd}`,
     modelsRange: `${pm.practiceAModelsStart}&ndash;${pm.practiceAModelsEnd}`,
     selfMarkP: pm.practiceASelfMark,
@@ -2344,38 +2344,38 @@ export function renderEeePracticeAModels4({ pm, pageNo, totalPages }) {
       <div class="mini-right">Q4 Essay &middot; 16 marks (0 SPaG)</div>
     </header>
     <div class="md-intro" style="margin-bottom:1.8mm;">
-      <h1>Unseen Mock 1 Answers: Q4 16-Mark Essay (Poverty, 1558&ndash;88)</h1>
-      <p>Full 16/16 Level 4 model (~365 words) for <b>Question 4</b> on page ${pm.practiceASec} &mdash; showing how population growth, enclosure, and harvests/trade shocks interacted across 1558&ndash;88.</p>
+      <h1>Unseen Mock 1 Answers: Q4 16-Mark Essay (Poor Laws, 1558&ndash;88)</h1>
+      <p>Full 16/16 Level 4 model (~365 words) for <b>Question 4</b> on page ${pm.practiceASec} &mdash; weighing brutal 1572 punishments against compulsory poor rates and 1576 work schemes strictly inside 1558&ndash;88.</p>
     </div>
 
     <div class="md-bhead md-bhead-top">
-      <div><span class="ex-qnum">Q4</span><span class="md-btitle">&lsquo;Population growth was the main reason poverty increased.&rsquo; How far?</span></div>
+      <div><span class="ex-qnum">Q4</span><span class="md-btitle">&lsquo;Elizabethan policies were designed mainly to punish vagabonds.&rsquo; How far?</span></div>
       <span class="ex-marks">16 / 16 marks</span>
     </div>
 
     <div class="md-answer eee-q16-prose">
-      <p><span class="md-tag-inline">THESIS</span> I largely agree that population growth was the main underlying reason why poverty and vagabondage increased between 1558 and 1588. While enclosure and trade slumps triggered acute local hardship, a million extra mouths squeezed food, wages, and land nationwide across all thirty years.</p>
-      <p><span class="md-tag-inline">ASPECT 1 &middot; POPULATION</span> First, rapid population growth placed relentless pressure on Tudor food supplies, rents, and wages. Between 1558 and 1588 England&rsquo;s population climbed from roughly 3 million to nearly 4 million people, especially inside fast-growing cities like London. Because grain output could not match demand, bread prices soared while the 1563 Statute of Artificers capped labourers&rsquo; wages. Meanwhile, greedy landlords used rack-renting to hike cottage rents sharply when land grew scarce. As real living standards plunged, thousands of working families fell below survival level even when healthy. Therefore, population growth was the most widespread long-term driver of Elizabethan poverty.</p>
-      <p><span class="md-tag-inline">ASPECT 2 &middot; ENCLOSURE</span> Second, changes in farming, especially enclosure for sheep, threw rural labourers directly onto the roads. Because woollen cloth formed over 80 per cent of English exports, wealthy landowners fenced off common strip-fields to graze profitable sheep flocks. Growing grain needed whole village workforces, whereas sheep farming required barely one tenth as many labourers. Displaced tenant farmers lost both wages and common grazing land, driving desperate families into towns where fearful magistrates branded them idle vagabonds. Consequently, enclosure turned rural unemployment into visible wandering poverty.</p>
-      <p><span class="md-tag-inline">ASPECT 3 &middot; HARVESTS &amp; TRADE</span> Third, bad harvests and cloth trade crises repeatedly pushed struggling families over the edge. Wet, failed harvests in the 1570s triggered sudden grain shortages on top of lingering Tudor coin debasement, while repeated clashes with Spain over the Netherlands shut the vital Antwerp cloth market after 1568. When exports halted, thousands of spinners and weavers lost work overnight with zero savings, prompting Parliament to pass the 1572 Vagabonds Act and 1576 Poor Relief Act. Therefore, harvest and trade shocks turned chronic strain into sudden mass destitution.</p>
-      <p><span class="md-tag-inline">VERDICT</span> Overall, I largely agree with the statement. Enclosure and Antwerp cloth slumps triggered severe regional crises, yet rapid population growth from 3 to 4 million was the overarching cause that kept bread dear, wages low, and families vulnerable nationwide throughout 1558&ndash;88.</p>
+      <p><span class="md-tag-inline">THESIS</span> I partially disagree that Elizabethan policies towards the poor were designed mainly to punish vagabonds between 1558 and 1588. While lawmakers kept ferocious penalties for fit beggars out of fear of social unrest, legislation shifted steadily toward organised parish relief and state-backed work for the genuinely needy.</p>
+      <p><span class="md-tag-inline">ASPECT 1 &middot; PUNISHMENT</span> On the one hand, harsh deterrence remained a striking feature of the 1572 Vagabonds Act. Tudor elites sorted sufferers into deserving impotent poor, such as the sick, elderly, and widows, and fit wanderers condemned as idle rogues. Popular pamphlets stoked deep fear of armed vagabond gangs threatening hierarchy and local peace across southern towns. Consequently, Parliament ordered unlicensed beggars aged over fourteen whipped publicly and burned through the right ear with hot iron, escalating to prison or execution as felons for repeat offences. Therefore, deterrence and punishment formed a brutal pillar of Elizabethan poor policy.</p>
+      <p><span class="md-tag-inline">ASPECT 2 &middot; PARISH RELIEF</span> However, the very same 1572 Vagabonds Act marked a landmark shift toward helping the deserving impotent poor systematically. Recognising that voluntary charity alone could no longer cope as England&rsquo;s population climbed from 3 to 4 million, the 1572 law forced Justices of the Peace to keep formal parish poor registers and collect a compulsory national weekly poor rate tax to support the helpless. Earlier local pioneers in towns such as Norwich had already trialled municipal surveys and poor rates, proving government increasingly accepted public responsibility for preventing starvation. Consequently, policy moved decisively beyond mere punishment.</p>
+      <p><span class="md-tag-inline">ASPECT 3 &middot; WORK SCHEMES</span> Most tellingly, Parliament&rsquo;s 1576 Poor Relief Act proved ministers realised unemployment often came from trade slumps and enclosure rather than laziness. Parishes were instructed to buy stocks of raw wool, hemp, flax, and iron so willing able-bodied poor could earn honest wages spinning or weaving instead of begging. Only persistent refusers entered county Houses of Correction, known as Bridewells, for hard labour rather than going straight to the gallows. Therefore, by 1576 Elizabethan policy combined strict deterrence with genuine welfare and rehabilitation schemes.</p>
+      <p><span class="md-tag-inline">VERDICT</span> Overall, I partially disagree with the statement. Brutal ear-burning and execution clauses in 1572 reflected deep elite fear of disorder, yet compulsory weekly poor rates, parish registers, and the 1576 parish work scheme prove Elizabethan governments increasingly aimed to relieve genuine poverty alongside punishing vagabonds.</p>
     </div>
 
     <div class="md-why md-why-p67" style="padding:2.3mm 3.2mm;">
       <div class="md-why-h">WHY THIS SCORES 16/16 (2024+ LEVEL 4)</div>
       <div class="md-why-grid md-why-grid-lg">
-        <div><b>1. 3 Clean Aspects:</b> Population 3m&rarr;4m / 1563 wages / rack-renting + enclosure/80% wool + 1570s harvests &amp; Antwerp slumps.</div>
-        <div><b>2. Zero 1601 Bleed:</b> Cites only 1563, 1572 &amp; 1576 laws inside Edexcel&rsquo;s strict 1558&ndash;88 window.</div>
+        <div><b>1. 3 Clean Aspects:</b> 1572 deterrence/ear-burning + 1572 registers/weekly poor rate + 1576 raw wool work &amp; Bridewells.</div>
+        <div><b>2. Zero 1601 Bleed:</b> Cites only 1572 &amp; 1576 laws inside Edexcel&rsquo;s strict 1558&ndash;88 window.</div>
       </div>
     </div>
 
     <div class="eee-q16-strip">
-      <div><b>COMMON 11/16 CAP:</b> Treating bread prices and enclosure alone misses <b>harvest failures &amp; Antwerp cloth slumps</b> &mdash; or leaks 1601 Poor Law!</div>
-      <div><b>EXAMINER SELF-CHECK:</b> <span class="chk-sq"></span> 3m &rarr; 4m population &nbsp; <span class="chk-sq"></span> 1563 / 1572 / 1576 laws &nbsp; <span class="chk-sq"></span> Zero mention of 1601!</div>
+      <div><b>COMMON 11/16 CAP:</b> Listing only ear-burning misses <b>1572 poor rates &amp; 1576 parish work</b> &mdash; or leaks the 1601 Poor Law!</div>
+      <div><b>EXAMINER SELF-CHECK:</b> <span class="chk-sq"></span> Impotent vs idle poor &nbsp; <span class="chk-sq"></span> 1572 / 1576 laws &nbsp; <span class="chk-sq"></span> Zero mention of 1601!</div>
     </div>
 
     <div class="eee-q2-greenpen eee-q16-gp">
-      <div class="eee-gp-h">GREEN-PEN VERDICT UPGRADE &mdash; REWRITE YOUR POVERTY CONCLUSION (LONG-TERM VS SHORT-TERM)</div>
+      <div class="eee-gp-h">GREEN-PEN VERDICT UPGRADE &mdash; REWRITE YOUR POOR-LAW CONCLUSION (PUNISHMENT VS RELIEF)</div>
       <div class="exw-line"></div>
       <div class="exw-line"></div>
       <div class="exw-line"></div>
@@ -2455,12 +2455,12 @@ export function renderEeePracticeBPrompt({ pm, totalPages }) {
   return renderPaper2BPromptSheet({
     label: 'Unseen Practice Paper 2B — Mock 2',
     subTitle: 'Early Elizabethan England, 1558–88',
-    focusNote: 'Second full unseen mock covering Northern Earls, sailing tech, 1569–85 Spanish rivalry, outbreak of war (1585–88) & education/leisure.',
+    focusNote: 'Second full unseen mock covering Northern Earls, Vestments 1566, Mary Queen of Scots (1568–69), outbreak of war (1585–88) & education/leisure.',
     q1a: 'Describe one feature of the Revolt of the Northern Earls (1569–70).',
-    q1b: 'Describe one feature of new technology on ships and sailing in the years 1558–88.',
-    q2Stem: 'Explain why relations between England and Spain deteriorated in the years 1569–85.',
-    q2Stim1: 'Sir Francis Drake’s privateering',
-    q2Stim2: 'The Spanish Netherlands',
+    q1b: 'Describe one feature of the Vestments Controversy (1566).',
+    q2Stem: 'Explain why Mary, Queen of Scots was a problem for Elizabeth in the years 1568–69.',
+    q2Stim1: 'Her claim to the English throne',
+    q2Stim2: 'The Casket Letters inquiry (1568–69)',
     q3Stem: '‘The Treaty of Nonsuch (1585) was the main reason why open war broke out between England and Spain by 1588.’ How far do you agree? Explain your answer.',
     q3Stim1: 'Robert Dudley’s campaign in the Netherlands',
     q3Stim2: 'Drake’s raid on Cadiz (1587)',
@@ -2483,8 +2483,8 @@ export function renderEeePracticeBWriting({ pm, totalPages }) {
     startPage: pm.practiceBWriteStart,
     modelsRange: `${pm.practiceBModelsStart}&ndash;${pm.practiceBModelsEnd}`,
     q1a: 'Describe one feature of the Revolt of the Northern Earls (1569–70).',
-    q1b: 'Describe one feature of new technology on ships and sailing, 1558–88.',
-    q2Short: 'Why relations between England and Spain deteriorated, 1569–85',
+    q1b: 'Describe one feature of the Vestments Controversy (1566).',
+    q2Short: 'Why Mary, Queen of Scots was a problem for Elizabeth, 1568–69',
     totalPages,
   });
 }
@@ -2517,15 +2517,15 @@ export function renderEeePracticeBModels1({ pm, pageNo, totalPages }) {
 
     <div class="md-block md-block-padded">
       <div class="md-bhead">
-        <div><span class="ex-qnum">Q1 (b)</span><span class="md-btitle">Ship &amp; Sailing Technology &mdash; Race-Built Galleons</span></div>
+        <div><span class="ex-qnum">Q1 (b)</span><span class="md-btitle">Vestments Controversy (1566) &mdash; Surplices &amp; Lambeth Suspensions</span></div>
         <span class="ex-marks">2 / 2 marks</span>
       </div>
       <div class="md-answer md-answer-p66">
-        <p>One feature of new ship technology was Sir John Hawkins&rsquo;s sleek race-built galleons from the 1570s. Lower forecastles, triangular lateen sails, and deeper holds made warships faster, easier to steer, and suited to ocean voyages.</p>
+        <p>One feature of the 1566 Vestments Controversy was Puritan clergy refusing to wear plain white linen surplices, mocking them as popish rags. When Archbishop Matthew Parker enforced his rules at Lambeth Palace, 37 of 110 London ministers refused and lost their posts.</p>
       </div>
       <div class="md-why md-why-lg">
         <div class="md-why-h">FULL-MARK CHECKLIST (OTHER VALID FEATURES ACCEPTED)</div>
-        <ul><li>Also valid: brass astrolabes and marine quadrants measuring latitude, Gerardus Mercator&rsquo;s 1569 straight-line world map, or knotted log-and-line speed ropes.</li></ul>
+        <ul><li>Also valid: Archbishop Parker&rsquo;s 1566 rulebook setting clerical dress rules, returning Geneva exiles opposing fine church robes, or losing preaching licences.</li></ul>
       </div>
     </div>
 
@@ -2547,7 +2547,7 @@ export function renderEeePracticeBModels1({ pm, pageNo, totalPages }) {
         <thead><tr><th style="width:48%;">Slip to Cut</th><th style="width:52%;">Grade 9 Correction</th></tr></thead>
         <tbody>
           <tr><td>&ldquo;Spanish ships landed at Hartlepool to help the Earls.&rdquo;</td><td>Alba sent <b>no Spanish troops</b> &mdash; seizing Hartlepool failed to bring foreign help.</td></tr>
-          <tr><td>&ldquo;Mercator invented the astrolabe for Drake.&rdquo;</td><td><b>Mercator</b> drew the 1569 flat map; <b>astrolabes/quadrants</b> measured noon sun latitude.</td></tr>
+          <tr><td>&ldquo;Puritans tried to overthrow Elizabeth during the Vestments Controversy.&rdquo;</td><td>Puritans stayed loyal &mdash; <b>37 London clergy</b> lost posts peacefully rather than rebelling.</td></tr>
         </tbody>
       </table>
     </div>
@@ -2556,7 +2556,7 @@ export function renderEeePracticeBModels1({ pm, pageNo, totalPages }) {
       <b>TICK YOUR Q1 GREEN-PEN CHECK:</b>
       <div class="md-check-row">
         <span><span class="chk-sq"></span> Named northern earls / Durham</span>
-        <span><span class="chk-sq"></span> Exact ship or nav tool named</span>
+        <span><span class="chk-sq"></span> Exact 1566 vestments / Parker fact</span>
         <span><span class="chk-sq"></span> 25&ndash;40 words per feature</span>
       </div>
       <div class="eee-gp-sub">Upgrade your weaker Q1 feature below in 1 crisp sentence:</div>
@@ -2579,37 +2579,37 @@ export function renderEeePracticeBModels2({ pm, pageNo, totalPages }) {
     </header>
     <div class="md-intro" style="margin-bottom:2mm;">
       <h1>Unseen Mock 2 Answers: Q2 Explain Why (12 marks)</h1>
-      <p>Full 12/12 Level 4 answer (~285 words) to Q2 from page ${pm.practiceBSec} &mdash; linking commercial privateering, the Spanish Netherlands, and 1580&ndash;85 diplomatic collapse cleanly inside 1569&ndash;85.</p>
+      <p>Full 12/12 Level 4 answer (~285 words) to Q2 from page ${pm.practiceBSec} &mdash; linking Mary&rsquo;s Tudor claim, the Casket Letters dilemma, and 1569 court plots cleanly inside 1568&ndash;69.</p>
     </div>
 
     <div class="md-bhead md-bhead-top">
-      <div><span class="ex-qnum">Q2</span><span class="md-btitle">Why Anglo-Spanish Relations Deteriorated, 1569&ndash;85</span></div>
+      <div><span class="ex-qnum">Q2</span><span class="md-btitle">Why Mary, Queen of Scots Was a Problem, 1568&ndash;69</span></div>
       <span class="ex-marks">12 / 12 marks</span>
     </div>
 
     <div class="md-answer md-answer-p67 eee-q2-prose">
-      <p><span class="md-tag-inline">PEEL 1 &middot; DRAKE</span> One major reason why relations between England and Spain deteriorated between 1569 and 1585 was commercial rivalry and Sir Francis Drake&rsquo;s privateering. Spain barred unlicensed English merchants from New World ports and ambushed Hawkins and Drake at San Juan de Ul&uacute;a in 1568. In response, English seamen raided Spanish silver convoys in Panama and, secretly backed by Elizabeth, Drake sailed the Golden Hind into Spain&rsquo;s Pacific, seizing the treasure ship Cacafuego in 1579 and returning with £400,000 in plunder. When Philip II demanded Drake&rsquo;s execution as a pirate, Elizabeth publicly knighted him aboard his flagship at Deptford in 1581. Therefore, Drake&rsquo;s privateering severely worsened relations with Spain because it drained Philip&rsquo;s silver and turned trade disputes into personal royal insult.</p>
-      <p><span class="md-tag-inline">PEEL 2 &middot; NETHERLANDS</span> A second reason why Anglo-Spanish relations deteriorated was political and religious tension in the Spanish Netherlands. Catholic Philip II ruled Flanders right across the narrow Channel and controlled Antwerp, England&rsquo;s vital woollen cloth market. Fearing a permanent Spanish army facing southern England, Elizabeth sent quiet cash loans to Dutch Protestant rebels and allowed English volunteers to fight beside them. Even when she expelled Dutch Sea Beggars from English harbours in 1572 to calm Madrid, they captured Dutch ports and widened the revolt. Consequently, clashes over the Netherlands wrecked trust between London and Madrid.</p>
-      <p><span class="md-tag-inline">PEEL 3 &middot; 1580&ndash;85 CRISIS</span> A final reason why relations deteriorated was the collapse of indirect diplomacy alongside Spanish backing for Catholic plots. Philip II seized Portugal in 1580, gaining Lisbon&rsquo;s deep harbour and ocean warships, while Spanish envoy Mendoza helped fund the 1583 Throckmorton Plot against Elizabeth before his expulsion. When Protestant leader William of Orange was murdered in 1584 and the Duke of Parma captured Antwerp in 1585, quiet diplomacy broke down completely. Therefore, Spain&rsquo;s growing naval power and plot backing destroyed any remaining peace by 1585.</p>
+      <p><span class="md-tag-inline">PEEL 1 &middot; ROYAL CLAIM</span> One major reason why Mary, Queen of Scots was a problem for Elizabeth in 1568 and 1569 was her strong dynastic and religious claim to the English throne. Fleeing to Cumbria in May 1568, Mary carried direct Tudor royal blood from Henry VIII&rsquo;s sister Margaret. Because strict Catholics rejected Henry VIII&rsquo;s marriage to Anne Boleyn, many viewed Elizabeth as illegitimate and recognised Catholic Mary as England&rsquo;s rightful monarch. Worse still, Mary had already borne a healthy heir, Prince James VI, in June 1566, whereas unmarried Elizabeth refused to name any successor. Therefore, Mary&rsquo;s arrival created an immediate rival focal point for Catholic hopes inside England.</p>
+      <p><span class="md-tag-inline">PEEL 2 &middot; CASKET LETTERS</span> A second reason why Mary was a serious problem was that every option at the 1568 and 1569 inquiry carried dangerous risks for Elizabeth. Scottish Protestant lords led by Regent Moray accused Mary of plotting Lord Darnley&rsquo;s murder at Kirk o&rsquo; Field in 1567 and produced the Casket Letters at York and Westminster as alleged proof, though Mary&rsquo;s lawyers dismissed them as rebel forgeries. Elizabeth could not execute a fellow anointed queen without weakening monarchy itself, yet helping Mary regain Scotland would put a Catholic ally of France on England&rsquo;s border, while letting her flee abroad risked foreign invasion. Forced to close the inquiry with no verdict in January 1569, William Cecil left Mary trapped under English house arrest, solving nothing permanently.</p>
+      <p><span class="md-tag-inline">PEEL 3 &middot; COURT PLOTS</span> A final reason why Mary became an acute problem in 1569 was that holding her in England quickly sparked dangerous domestic conspiracies. Confined inside English castles, Mary acted as a magnet for discontented northern nobles and courtiers. England&rsquo;s senior duke, Thomas Howard of Norfolk, secretly planned to marry Mary and restore northern Catholic favour, alarming Protestant councillors once Robert Dudley confessed the plot in September 1569. When Elizabeth jailed Norfolk in the Tower, panicked Catholic earls launched open rebellion in November 1569. Consequently, Mary&rsquo;s presence in England directly destabilised Elizabeth&rsquo;s court and kingdom across 1568 and 1569.</p>
     </div>
 
     <div class="eee-q2-upgrade">
-      <div class="eee-up-box"><b>6/12 DESCRIPTIVE TRAP</b> &ldquo;Drake raided Spanish ships, Philip was angry, and then Drake burned Cadiz in 1587.&rdquo; <i>(Wrong end-date + thin links!)</i></div>
-      <div class="eee-up-box eee-up-win"><b>12/12 PEEL BOOKEND</b> &ldquo;Knighting Drake in 1581 plus seizing Portugal and plotting with Mendoza <b>caused relations to deteriorate by 1585</b>.&rdquo;</div>
+      <div class="eee-up-box"><b>6/12 DATE-WINDOW TRAP</b> &ldquo;Mary approved the Babington Plot in beer barrels so Elizabeth executed her at Fotheringhay in 1587.&rdquo; <i>(18 years outside 1568&ndash;69!)</i></div>
+      <div class="eee-up-box eee-up-win"><b>12/12 PEEL BOOKEND</b> &ldquo;Her Tudor claim, the Jan 1569 no-verdict dilemma, and Norfolk&rsquo;s 1569 marriage plot <b>made Mary an acute problem in 1568&ndash;69</b>.&rdquo;</div>
     </div>
 
     <div class="md-why md-why-p67">
       <div class="md-why-h">WHY THIS SCORES 12/12 (LEVEL 4)</div>
       <div class="md-why-grid md-why-grid-lg">
-        <div><b>1. Stops Cleanly at 1585:</b> Respects the 1569&ndash;85 question dates without drifting into 1587 Cadiz or 1588 Armada.</div>
-        <div><b>2. Three Distinct Strands:</b> Commercial/Drake + Netherlands/religion + Portugal/Mendoza/Antwerp diplomatic collapse.</div>
-        <div><b>3. PEEL Bookends Hit 6 Times:</b> Every paragraph ties straight back to &ldquo;relations deteriorated&rdquo;.</div>
-        <div><b>4. Exact AO1 Detail:</b> San Juan de Ul&uacute;a (1568), Cacafuego (£400k), 1581 knighthood, 1572 Sea Beggars &amp; 1584 Orange.</div>
+        <div><b>1. Stops Cleanly at 1569:</b> Respects the 1568&ndash;69 question window without drifting into 1571 Ridolfi or 1586 Babington.</div>
+        <div><b>2. Three Distinct Strands:</b> Tudor/Catholic claim + Casket Letters no-verdict trap + Norfolk/1569 Northern Earls fallout.</div>
+        <div><b>3. PEEL Bookends Hit 6 Times:</b> Every paragraph ties straight back to &ldquo;why Mary was a problem&rdquo;.</div>
+        <div><b>4. Exact AO1 Detail:</b> Cumbria May 1568, Prince James VI 1566, Kirk o&rsquo; Field 1567, Jan 1569 no verdict &amp; Dudley Sept 1569.</div>
       </div>
     </div>
 
     <div class="eee-q2-greenpen">
-      <div class="eee-gp-h">GREEN-PEN Q2 PRACTICE &mdash; REWRITE YOUR WEAKEST 1569&ndash;85 SPAIN CAUSAL LINK</div>
+      <div class="eee-gp-h">GREEN-PEN Q2 PRACTICE &mdash; REWRITE YOUR WEAKEST 1568&ndash;69 MARY DILEMMA LINK</div>
       <div class="exw-line"></div>
       <div class="exw-line"></div>
       <div class="exw-line"></div>
@@ -2729,8 +2729,8 @@ export function renderEeePracticeBModels4({ pm, pageNo, totalPages }) {
 export function renderEeePracticeBSelfMark({ meta, pm, qrSvg, pageNo, totalPages }) {
   const rows = [
     ['Q1(a)', '/ 2', 'Northern Earls feature (Durham Latin Mass / Hartlepool / 450 hanged) + detail.', 'KT 2.1 (pp. 14–15)'],
-    ['Q1(b)', '/ 2', 'Ship/sailing tech (race-built galleons / astrolabe / Mercator 1569) + detail.', 'KT 3.3 (pp. 26–27)'],
-    ['Q2', '/ 12', '3 PEELs inside 1569–85 (Drake, Netherlands, Portugal/Mendoza/Antwerp).', 'KT 2.2 (pp. 16–17)'],
+    ['Q1(b)', '/ 2', 'Vestments Controversy 1566 (white surplices, Parker, 37 London clergy cut) + detail.', 'KT 1.3 (pp. 10–11)'],
+    ['Q2', '/ 12', '3 PEELs inside 1568–69 (Tudor/Catholic claim, Casket Letters dilemma, Norfolk/1569 plot).', 'KT 1.4 (pp. 12–13)'],
     ['Q3 / Q4', '/ 16', 'Thesis + 3 separate aspects + sustained criteria verdict (0 SPaG; <=1588!).', 'KT 2.3 or KT 3.1'],
   ];
 

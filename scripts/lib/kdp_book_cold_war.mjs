@@ -2133,7 +2133,7 @@ export function renderColdWarPracticeAPrompt({ pm, totalPages }) {
   return renderColdWarPromptSheet({
     label: 'Unseen Practice Paper 2A',
     subTitle: 'Superpower Relations & the Cold War, 1941–91',
-    focusNote: 'First full unseen mock (Potsdam 1945, Afghanistan 1979, Hungary 1956, Marshall Plan, Brezhnev Doctrine & SDI).',
+    focusNote: 'First full unseen mock (Potsdam 1945, Afghanistan 1979, Hungary 1956, Marshall Plan, Brezhnev Doctrine & SALT 2).',
     q1a: 'Explain one consequence of the Potsdam Conference (1945).',
     q1b: 'Explain one consequence of the Soviet invasion of Afghanistan (1979).',
     q2Stem: 'Write a narrative account analysing the key events of the Hungarian Uprising in 1956.',
@@ -2142,7 +2142,7 @@ export function renderColdWarPracticeAPrompt({ pm, totalPages }) {
     q3Opts: [
       'Explain the importance of the Marshall Plan (1947) for the development of the Cold War.',
       'Explain the importance of the Brezhnev Doctrine (1968) for Soviet control of Eastern Europe.',
-      'Explain the importance of the Strategic Defence Initiative (SDI, 1983) for the end of the Cold War.',
+      'Explain the importance of SALT 2 (1979) for relations between the USA and the Soviet Union.',
     ],
     writeRange: `${pm.practiceAWriteStart}&ndash;${pm.practiceAWriteEnd}`,
     modelsRange: `${pm.practiceAModelsStart}&ndash;${pm.practiceAModelsEnd}`,
@@ -2359,30 +2359,30 @@ export function renderColdWarPracticeAModels4({ pm, pageNo, totalPages }) {
 
     <div class="md-block md-block-padded">
       <div class="md-bhead">
-        <div><span class="ex-qnum">Q3 OPT 3</span><span class="md-btitle">Strategic Defence Initiative (1983) &rarr; End of the Cold War</span></div>
+        <div><span class="ex-qnum">Q3 OPT 3</span><span class="md-btitle">SALT 2 (1979) &rarr; US&ndash;Soviet Relations</span></div>
         <span class="ex-marks">8 / 8 marks</span>
       </div>
       <div class="md-answer md-answer-p66">
-        <p>Ronald Reagan&rsquo;s Strategic Defence Initiative, announced in March 1983 and nicknamed Star Wars, was hugely important for ending the Cold War because it exposed the Soviet Union&rsquo;s inability to win a high-technology arms race. By proposing orbital lasers to destroy incoming nuclear missiles, SDI bypassed the 1972 ABM Treaty and threatened to undermine Mutually Assured Destruction. Although space lasers never actually worked in practice, Soviet leaders took the threat seriously and realised their lagging microchip factories and strained economy, already drained by Afghanistan and spending 25 per cent of GDP on defence, could not match America&rsquo;s trillion-dollar military build-up.</p>
-        <p>As a result, SDI directly accelerated Mikhail Gorbachev&rsquo;s drive for genuine disarmament once he took office in March 1985. Even though Reykjavik stalled briefly in October 1986 when Reagan refused to scrap SDI, Gorbachev soon accepted that saving Soviet living standards required real arms cuts rather than endless rivalry. He unlinked missile talks from space defences, unlocking the historic December 1987 INF Treaty that destroyed over 2,600 medium-range nuclear missiles under live inspections. Consequently, SDI mattered greatly for the end of the Cold War because economic and technological pressure pushed Moscow decisively toward negotiation and reform.</p>
+        <p>Signing SALT 2 in Vienna in June 1979 represented the most ambitious nuclear arms-control agreement of 1970s D&eacute;tente, trying to fix major loopholes left open by SALT 1. President Jimmy Carter and Leonid Brezhnev agreed to cap each superpower at 2,400 strategic nuclear launchers and restrict multi-warhead MIRV missiles more strictly than before, while limiting new long-range missile programmes. Reaching agreement after seven years of hard talks briefly showed that both Washington and Moscow still wanted predictable limits to slow nuclear spending and lower the risk of accidental war.</p>
+        <p>However, the fierce struggle over ratifying SALT 2 exposed how fragile superpower trust had become and marked the collapse of D&eacute;tente. Critics in the US Senate already opposed the treaty because Moscow had deployed new SS-20 missiles aimed at Western Europe, backed Marxist forces in Africa, and clashed with Carter&rsquo;s public backing for Soviet dissidents like Andrei Sakharov. When Soviet troops invaded Afghanistan in December 1979, Carter withdrew SALT 2 from Senate consideration completely, leaving the treaty unratified and clearing the path for Ronald Reagan&rsquo;s Second Cold War rearmament. Therefore, SALT 2 mattered greatly for US&ndash;Soviet relations because its failure ended 1970s arms-control cooperation and signalled the return of open nuclear rivalry.</p>
       </div>
     </div>
 
     <div class="cw-plan-bar">
-      <div class="cw-pb-h">2-SHIFT EXAM PLAN (Q3 OPT 3: SDI &rarr; END OF THE COLD WAR)</div>
+      <div class="cw-pb-h">2-SHIFT EXAM PLAN (Q3 OPT 3: SALT 2 1979 &rarr; US&ndash;SOVIET RELATIONS)</div>
       <div class="cw-pb-grid">
-        <div><b>Shift 1 (Economic Shock):</b> SDI exposed Soviet tech lag + 25% GDP defence burden.</div>
-        <div><b>Shift 2 (Diplomacy Pivot):</b> Reykjavik stalled (86) &rarr; Gorbachev unlinked INF (Dec 87).</div>
-        <div><b>Link Back to Y:</b> Pushed Moscow from arms rivalry toward verifiable cuts &amp; reform.</div>
+        <div><b>Shift 1 (Peak of D&eacute;tente):</b> Vienna June 1979 capped launchers at 2,400 &amp; restricted MIRVs.</div>
+        <div><b>Shift 2 (Collapse of Trust):</b> SS-20 missiles, Africa &amp; Dec 1979 Kabul killed Senate ratification.</div>
+        <div><b>Link Back to Y:</b> Ended 1970s arms control and opened the Second Cold War arms build-up.</div>
       </div>
     </div>
 
     <div class="cw-upgrade-box">
-      <div class="cw-up-h">GRADE 5 &rarr; GRADE 9 UPGRADE LAB: AVOIDING THE &ldquo;WORKING LASERS&rdquo; MYTH</div>
-      <div class="cw-up-weak">&ldquo;Reagan built space lasers called Star Wars that shot down Russian nuclear missiles in space, so the Soviet Union surrendered and the Cold War ended straight away in 1983.&rdquo;</div>
+      <div class="cw-up-h">GRADE 5 &rarr; GRADE 9 UPGRADE LAB: DON&rsquo;T CLAIM SALT 2 BECAME LAW!</div>
+      <div class="cw-up-weak">&ldquo;In 1979 Carter and Brezhnev signed SALT 2 and destroyed thousands of nuclear missiles, which kept D&eacute;tente strong into the 1980s.&rdquo;</div>
       <ul>
-        <li><b>Why this caps at Level 1 (1&ndash;2/8):</b> SDI orbital lasers were <b>never built or operational</b>, and the Cold War ran for another eight years until 1991.</li>
-        <li><b>The 8/8 fix (above):</b> Shows how the <i>fear</i> of falling behind America&rsquo;s tech spend drove Gorbachev toward negotiation, unlocking Reykjavik (1986) and the real <b>Dec 1987 INF Treaty</b>.</li>
+        <li><b>Why this caps at Level 1 (1&ndash;2/8):</b> SALT 2 was <b>never ratified by the US Senate</b> and destroyed zero missiles &mdash; missile destruction happened under the <b>Dec 1987 INF Treaty</b>!</li>
+        <li><b>The 8/8 fix (above):</b> Pairs <b>Vienna June 1979, 2,400 launcher cap &amp; MIRV limits</b> with <b>SS-20s, Sakharov &amp; Dec 1979 Afghanistan withdrawal</b> ending D&eacute;tente.</li>
       </ul>
     </div>
 
@@ -2419,8 +2419,8 @@ export function renderColdWarPracticeASelfMark({ meta, pm, qrSvg, pageNo, totalP
     ['Q1(a)', '/ 4', 'Post-Potsdam consequence (atomic mistrust / arms race) + exact fact + link.', 'KT 1.1 (pp. 6–7)'],
     ['Q1(b)', '/ 4', 'Post-Dec 1979 consequence (SALT 2 / Carter Doctrine / boycotts) + link.', 'KT 3.2 (pp. 24–25)'],
     ['Q2', '/ 8', '3–4 linked phases (Hungary 1956), 3+ aspects, zero Prague mix-up.', 'KT 1.4 (pp. 12–13)'],
-    ['Q3 #1', '/ 8', '2–3 points tied straight to Y (Cold War / Eastern Europe / end).', 'KT 1.2 / 2.4 / 3.2'],
-    ['Q3 #2', '/ 8', '2–3 points tied straight to Y (zero flat Q2 storytelling).', 'KT 1.2 / 2.4 / 3.2'],
+    ['Q3 #1', '/ 8', '2–3 points tied straight to Y (Cold War / Eastern Europe / US–Soviet).', 'KT 1.2 / 2.4 / 3.1'],
+    ['Q3 #2', '/ 8', '2–3 points tied straight to Y (zero flat Q2 storytelling).', 'KT 1.2 / 2.4 / 3.1'],
   ];
 
   return `
@@ -2482,15 +2482,15 @@ export function renderColdWarPracticeBPrompt({ pm, totalPages }) {
   return renderColdWarPromptSheet({
     label: 'Unseen Practice Paper 2B',
     subTitle: 'Superpower Relations & the Cold War, 1941–91',
-    focusNote: 'Second full unseen mock (1946 Telegrams, Helsinki 1975, 1989–91 Collapse, NATO 1949, Prague Spring 1968 & 1985–88 Summits).',
+    focusNote: 'Second full unseen mock (1946 Telegrams, Helsinki 1975, Berlin Crisis 1958–61, NATO 1949, Cuban Revolution 1959 & 1985–88 Summits).',
     q1a: 'Explain one consequence of the Long and Novikov telegrams (1946).',
     q1b: 'Explain one consequence of the Helsinki Accords (1975).',
-    q2Stem: 'Write a narrative account analysing the key events in the collapse of Soviet control in Eastern Europe and the Soviet Union, 1989–91.',
-    q2Stim1: 'The fall of the Berlin Wall (November 1989)',
-    q2Stim2: 'The August 1991 coup',
+    q2Stem: 'Write a narrative account analysing the key events of the Berlin Crisis, 1958–61.',
+    q2Stim1: 'Khrushchev’s Berlin ultimatum (November 1958)',
+    q2Stim2: 'The construction of the Berlin Wall (August 1961)',
     q3Opts: [
       'Explain the importance of the formation of NATO (1949) for the development of the Cold War.',
-      'Explain the importance of the Prague Spring (1968) for relations between the Soviet Union and Eastern Europe.',
+      'Explain the importance of the Cuban Revolution (1959) for relations between the USA and the Soviet Union.',
       'Explain the importance of the Reagan–Gorbachev summit meetings (1985–88) for reducing superpower tensions.',
     ],
     writeRange: `${pm.practiceBWriteStart}&ndash;${pm.practiceBWriteEnd}`,
@@ -2510,7 +2510,7 @@ export function renderColdWarPracticeBWriting({ pm, totalPages }) {
     modelsRange: `${pm.practiceBModelsStart}&ndash;${pm.practiceBModelsEnd}`,
     q1a: 'Explain one consequence of the Long and Novikov telegrams (1946).',
     q1b: 'Explain one consequence of the Helsinki Accords (1975).',
-    q2Short: 'Collapse of Eastern Europe & the Soviet Union, 1989–91',
+    q2Short: 'The Berlin Crisis, 1958–61',
     q3Hint: 'Write 2–3 tight paragraphs explaining WHAT DIFFERENCE your chosen event made for the second half of the question.',
     totalPages,
   });
@@ -2600,50 +2600,50 @@ export function renderColdWarPracticeBModels2({ pm, pageNo, totalPages }) {
     </header>
     <div class="md-intro" style="margin-bottom:2.2mm;">
       <h1>Unseen Paper 2B Answers: Q2 Narrative Account (8 marks)</h1>
-      <p>Full 8/8 Level 3 answer (~255 words) linking May 1989 Hungary, June Poland, 9 Nov Berlin Wall, 1990 German Unity, July 1991 Warsaw Pact end, August Coup, and 25 Dec 1991.</p>
+      <p>Full 8/8 Level 3 answer (~258 words) linking the 1949&ndash;61 refugee drain, Khrushchev&rsquo;s Nov 1958 ultimatum, 1959&ndash;61 summits and U-2 incident, Aug 1961 Wall, and Checkpoint Charlie.</p>
     </div>
 
     <div class="md-bhead md-bhead-top">
-      <div><span class="ex-qnum">Q2</span><span class="md-btitle">Collapse of Eastern Europe &amp; the Soviet Union, 1989&ndash;91</span></div>
+      <div><span class="ex-qnum">Q2</span><span class="md-btitle">The Berlin Crisis, 1958&ndash;61</span></div>
       <span class="ex-marks">8 / 8 marks</span>
     </div>
 
     <div class="md-answer md-answer-p67 cme-answer-tall">
-      <p><span class="md-tag-inline">1 &middot; 1989 DOMINOES</span> The collapse accelerated in May 1989 when Hungary dismantled its barbed-wire fence with Austria and Solidarity swept 99 of 100 Senate seats in Poland during June without Soviet military interference under Gorbachev&rsquo;s Sinatra Doctrine. Thousands of East Germans fled west through Hungary while 70,000 marched in Leipzig, pressuring East Berlin to ease travel rules. On 9 November 1989, spokesman G&uuml;nter Schabowski fumbled his announcement, sending crowds surging through the Berlin Wall and shattering communism&rsquo;s greatest European barrier.</p>
-      <p><span class="md-tag-inline">2 &middot; BLOC &amp; PACT DISSOLVE</span> This momentum swept away neighbouring regimes within weeks: Prague&rsquo;s peaceful Velvet Revolution lifted V&aacute;clav Havel to power while Romania executed Nicolae Ceau&#x0219;escu on Christmas Day. With communism broken across Central Europe, East and West Germany reunited peacefully inside NATO on 3 October 1990, and freed Eastern allies formally dissolved the Warsaw Pact on 1 July 1991, stripping Moscow of its Cold War military alliance.</p>
-      <p><span class="md-tag-inline">3 &middot; COUP &amp; USSR END</span> Alarmed by Baltic independence moves and Gorbachev&rsquo;s New Union Treaty, Soviet hardliners staged the August 1991 coup and detained Gorbachev in Crimea. However, Russian President Boris Yeltsin climbed onto a tank outside Moscow&rsquo;s parliament and rallied crowds, crushing the coup within three days. Discredited completely, the Communist Party lost authority; Ukraine voted for independence, Russia formed the Commonwealth of Independent States, and Gorbachev resigned on 25 December 1991, ending the USSR permanently.</p>
+      <p><span class="md-tag-inline">1 &middot; REFUGEES &amp; ULTIMATUM</span> Between 1949 and 1961, over 2.7 million East Germans escaped through open West Berlin, draining skilled doctors, teachers, and engineers and threatening to bankrupt Walter Ulbricht&rsquo;s communist state. Determined to stop this brain drain and expose Western weakness, Soviet leader Nikita Khrushchev issued his Berlin Ultimatum in November 1958, demanding Western troops leave West Berlin within six months so it became a demilitarised free city. Refusing to surrender West Berlin yet hoping to avoid war, President Eisenhower agreed to open superpower summit talks.</p>
+      <p><span class="md-tag-inline">2 &middot; SUMMITS FAIL</span> Although the Geneva and Camp David summits in 1959 eased immediate pressure and paused Khrushchev&rsquo;s six-month deadline, diplomacy shattered in May 1960 when Soviet missiles shot down American U-2 pilot Gary Powers days before the Paris Summit. Furious after Eisenhower refused to apologise, Khrushchev stormed out of Paris. When young President John F. Kennedy met Khrushchev at Vienna in June 1961, Khrushchev judged him inexperienced and renewed his Berlin ultimatum. Expecting the border to slam shut, 40,000 East Germans fled west during the first twelve days of August 1961 alone.</p>
+      <p><span class="md-tag-inline">3 &middot; WALL &amp; STANDOFF</span> Faced with economic collapse, East German troops unrolled barbed wire past midnight on 13 August 1961 and rapidly built the concrete Berlin Wall, sealing families apart overnight. Tensions peaked on 27 October 1961 when American and Soviet tanks faced off just 100 metres apart at Checkpoint Charlie until secret back-channel talks pulled both sides back. Although the Wall became a hated symbol of oppression, stopping the refugee flood allowed Khrushchev to drop his ultimatum quietly while keeping West Berlin free and avoiding nuclear war.</p>
     </div>
 
     <div class="cw-plan-bar">
-      <div class="cw-pb-h">3-PHASE EXAM PLAN (FULL 1989&ndash;91 WINDOW &mdash; DON&rsquo;T STOP AT 1989!)</div>
+      <div class="cw-pb-h">3-PHASE EXAM PLAN (BERLIN 1958&ndash;61 &mdash; ZERO 1948 BLOCKADE MIX-UP!)</div>
       <div class="cw-pb-grid">
-        <div><b>1. 1989 Dominoes:</b> Hungary fence (May), Poland (Jun), Berlin Wall (9 Nov), Velvet Rev.</div>
-        <div><b>2. Bloc Ends (1990&ndash;91):</b> German Unity (3 Oct 90) &amp; Warsaw Pact dissolved (1 Jul 91).</div>
-        <div><b>3. USSR Ends (1991):</b> Aug 1991 Coup &rarr; Yeltsin/CIS &rarr; Gorbachev resigns (25 Dec 91).</div>
+        <div><b>1. 1958 Spark:</b> 2.7m+ refugee drain &rarr; Khrushchev&rsquo;s 6-month Berlin Ultimatum (Nov 58).</div>
+        <div><b>2. 1959&ndash;61 Summits:</b> Geneva/Camp David &rarr; May 60 U-2 Paris wreck &rarr; Vienna renewed threat.</div>
+        <div><b>3. Aug&ndash;Oct 1961:</b> 40,000 flee &rarr; Berlin Wall (13 Aug 61) &amp; Checkpoint Charlie standoff.</div>
       </div>
     </div>
 
     <div class="cw-upgrade-box">
-      <div class="cw-up-h">GRADE 5 &rarr; GRADE 9 UPGRADE LAB: STOPPING AT 1989 MISSES LEVEL 3!</div>
-      <div class="cw-up-weak">&ldquo;In November 1989 crowds knocked down the Berlin Wall because Gorbachev did not send tanks. After that the Cold War was completely over and Russia split up into different countries.&rdquo;</div>
+      <div class="cw-up-h">GRADE 5 &rarr; GRADE 9 UPGRADE LAB: 1948 BLOCKADE VS 1958&ndash;61 WALL TRAP!</div>
+      <div class="cw-up-weak">&ldquo;In 1958 Stalin blocked all roads into West Berlin because of the new Deutschmark, so Truman flew food in by airlift until Khrushchev built the Berlin Wall in 1961.&rdquo;</div>
       <ul>
-        <li><b>Why this caps at Level 2 (3&ndash;4/8):</b> Skips <b>1990 German reunification, July 1991 Warsaw Pact dissolution, and the August 1991 coup</b> &mdash; leaving the 1989&ndash;91 window half-empty.</li>
-        <li><b>The 8/8 fix (above):</b> Separates the 1989 Eastern Bloc exit from the 1991 Soviet republic break-up, naming <b>Schabowski, Havel, Ceau&#x0219;escu, Yeltsin, CIS &amp; 25 Dec 1991</b>.</li>
+        <li><b>Why this caps at Level 1&ndash;2 (2&ndash;3/8):</b> Blurs the <b>1948&ndash;49 Stalin Blockade &amp; Airlift</b> directly into the <b>1958&ndash;61 Khrushchev Ultimatum &amp; Wall</b> crisis!</li>
+        <li><b>The 8/8 fix (above):</b> Locks every leader onto 1958&ndash;61: <b>Ulbricht, Khrushchev, Eisenhower, Gary Powers U-2, JFK at Vienna, 13 Aug 1961 Wall &amp; Checkpoint Charlie</b>.</li>
       </ul>
     </div>
 
     <div class="md-why md-why-p67">
       <div class="md-why-h">WHY THIS SCORES 8/8 (LEVEL 3)</div>
       <div class="md-why-grid md-why-grid-lg">
-        <div><b>1. 5+ Aspects Covered:</b> Hungary/Poland, Berlin Wall, Velvet Revolution/Romania, German Unity/Warsaw Pact, August Coup &amp; CIS/25 Dec 1991.</div>
-        <div><b>2. Tight Causal Glue:</b> &ldquo;pressuring East Berlin&rdquo;, &ldquo;This momentum swept away&rdquo;, &ldquo;Alarmed by&rdquo;, &ldquo;Discredited completely&rdquo;.</div>
-        <div><b>3. Clear Bloc vs USSR Split:</b> Shows how Eastern Europe&rsquo;s 1989&ndash;90 exit triggered the 1991 Soviet breakup.</div>
-        <div><b>4. Exact Dates &amp; Names:</b> 9 Nov 1989, 3 Oct 1990, 1 Jul 1991, Aug 1991, 25 Dec 1991, Schabowski, Havel, Yeltsin.</div>
+        <div><b>1. 5+ Aspects Covered:</b> 2.7m refugees, Nov 1958 Ultimatum, Geneva/Camp David/Paris U-2, Vienna, 13 Aug Wall &amp; Checkpoint Charlie.</div>
+        <div><b>2. Tight Causal Glue:</b> &ldquo;Determined to stop&rdquo;, &ldquo;Although&rdquo;, &ldquo;Furious after&rdquo;, &ldquo;Expecting the border&rdquo;, &ldquo;Faced with economic collapse&rdquo;.</div>
+        <div><b>3. Zero 1948 Conflation:</b> Keeps Stalin, Deutschmark &amp; Airlift strictly separate from Khrushchev &amp; the Wall.</div>
+        <div><b>4. Exact Dates &amp; Names:</b> Nov 1958, May 1960, Jun 1961, 13 Aug 1961, 27 Oct 1961, Ulbricht, Gary Powers, JFK.</div>
       </div>
     </div>
 
     <div class="md-cap-strip md-cap-standalone">
-      <b>COMMON CAP TO AVOID:</b> Claiming the USSR collapsed <i>before</i> the Berlin Wall fell reverses the timeline &mdash; Eastern Bloc satellites left in <b>1989</b>, the USSR ended in <b>December 1991</b>!
+      <b>COMMON CAP TO AVOID:</b> Mixing Stalin&rsquo;s <b>1948&ndash;49 Blockade</b> with Khrushchev&rsquo;s <b>1958&ndash;61 Wall</b> drops your AO1 band sharply &mdash; keep Berlin&rsquo;s two crises ten years apart!
     </div>
 
     <footer class="footer">
@@ -2678,12 +2678,12 @@ export function renderColdWarPracticeBModels3({ pm, pageNo, totalPages }) {
 
     <div class="md-block md-block-padded">
       <div class="md-bhead">
-        <div><span class="ex-qnum">Q3 OPT 2</span><span class="md-btitle">Prague Spring (1968) &rarr; USSR &amp; Eastern Europe Relations</span></div>
+        <div><span class="ex-qnum">Q3 OPT 2</span><span class="md-btitle">Cuban Revolution (1959) &rarr; US&ndash;Soviet Relations</span></div>
         <span class="ex-marks">8 / 8 marks</span>
       </div>
       <div class="md-answer md-answer-p66">
-        <p>The Prague Spring was deeply important for Soviet relations with Eastern Europe because it proved Moscow would crush even loyal communist allies who loosened censorship and secret-police control. Unlike Imre Nagy in 1956, Alexander Dub&#x010D;ek vowed Czechoslovakia would stay inside the Warsaw Pact and Comecon while launching socialism with a human face. However, ending press bans allowed rival clubs like KAN and Ludv&iacute;k Vacul&iacute;k&rsquo;s Two Thousand Words manifesto to challenge one-party rule, panicking East Germany&rsquo;s Walter Ulbricht and Poland&rsquo;s W&#x0142;adys&#x0142;aw Gomu&#x0142;ka, who feared unrest spreading across their borders and pushed Leonid Brezhnev to invade with 500,000 Pact troops in August 1968.</p>
-        <p>In turn, crushing the Prague Spring reshaped bloc control through the September 1968 Brezhnev Doctrine while fracturing wider communist unity. Inside Prague, Gust&aacute;v Hus&aacute;k&rsquo;s normalisation purged 500,000 reformers, warning every satellite state that Moscow&rsquo;s survival outranked national freedom. Yet Romania&rsquo;s Nicolae Ceau&#x0219;escu refused to send troops and denounced Moscow alongside Tito&rsquo;s Yugoslavia, while Western Eurocommunists broke away. Therefore, the Prague Spring mattered greatly for Soviet-Eastern European relations because it enforced rigid obedience by force at the cost of deeper resentment and splits.</p>
+        <p>Fidel Castro&rsquo;s January 1959 revolution transformed superpower relations by placing a hostile nationalist regime just 90 miles from Florida and pushing Cuba directly into Moscow&rsquo;s orbit. After overthrowing US-backed dictator Fulgencio Batista, Castro seized American-owned sugar plantations and oil refineries. Furious at losing business control in its own sphere of influence, Washington refused to recognise Castro&rsquo;s government and imposed a strict trade embargo. Cut off from American markets, Castro welcomed Nikita Khrushchev&rsquo;s offer to buy Cuban sugar and supply vital Soviet oil, machinery, and weapons, handing the USSR an extraordinary strategic foothold in the Western Hemisphere.</p>
+        <p>Washington&rsquo;s failed attempt to reverse the revolution deepened superpower hostility further and led directly toward nuclear confrontation. In April 1961, President Kennedy backed 1,400 CIA-trained Cuban exiles landing at the Bay of Pigs without US air support, where Castro&rsquo;s forces crushed them within 72 hours. Humiliated internationally, Kennedy looked weak while Castro declared himself a Marxist-Leninist and requested direct Soviet military protection against a full US invasion. This opened the door for Khrushchev to ship nuclear missiles to Cuba in 1962. Therefore, the Cuban Revolution mattered hugely for US&ndash;Soviet relations because it brought Cold War rivalry directly into America&rsquo;s backyard and triggered the crisis that nearly caused nuclear war.</p>
       </div>
     </div>
 
@@ -2782,9 +2782,9 @@ export function renderColdWarPracticeBSelfMark({ meta, pm, qrSvg, pageNo, totalP
   const rows = [
     ['Q1(a)', '/ 4', 'Links 1946 telegrams straight to 1947 containment / satellite tightening.', 'KT 1.2 (pp. 8–9)'],
     ['Q1(b)', '/ 4', 'Links 1975 Basket 3 rights to Helsinki Watch / Charter 77 pressure.', 'KT 3.1 (pp. 22–23)'],
-    ['Q2', '/ 8', '1989 Hungary/Poland &rarr; Berlin Wall &rarr; 1990 Unity &rarr; Pact &rarr; Coup/CIS.', 'KT 3.4 (pp. 28–29)'],
-    ['Q3 #1', '/ 8', '2–3 points tied straight to Y (Cold War / Eastern Europe / tensions).', 'KT 1.3 / 2.3 / 3.3'],
-    ['Q3 #2', '/ 8', '2–3 points tied straight to Y (zero flat storytelling).', 'KT 1.3 / 2.3 / 3.3'],
+    ['Q2', '/ 8', 'Refugee drain &rarr; 1958 Ultimatum &rarr; 1959&ndash;61 Summits/U-2 &rarr; Aug 1961 Wall &amp; Checkpoint Charlie.', 'KT 2.1 (pp. 14–15)'],
+    ['Q3 #1', '/ 8', '2–3 points tied straight to Y (Cold War / US&ndash;Soviet / tensions).', 'KT 1.3 / 2.2 / 3.3'],
+    ['Q3 #2', '/ 8', '2–3 points tied straight to Y (zero flat storytelling).', 'KT 1.3 / 2.2 / 3.3'],
   ];
 
   return `
