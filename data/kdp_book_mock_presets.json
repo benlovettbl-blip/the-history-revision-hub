@@ -64,5 +64,55 @@
         }
       ]
     }
+  ],
+  "weimar_nazi_germany": [
+    {
+      "id": "kdp_book_unseen_1",
+      "title": "HistoryStep Revision Book: Unseen Practice Paper 3 (pp. 74–75)",
+      "bookPages": "pp. 74–75",
+      "selfMarkPage": "p. 89",
+      "questions": [
+        {
+          "slotId": "p3_q1",
+          "slotGroup": "p3_q1",
+          "stem": "Give two things you can infer from Source A about Nazi policies towards women in 1933.",
+          "lockedLessonId": "lesson_4_1"
+        },
+        {
+          "slotId": "p3_q2",
+          "slotGroup": "p3_q2",
+          "stem": "Explain why Hitler was able to establish a dictatorship in Germany in the years 1933–34.",
+          "stimulusHint": "The Reichstag Fire The Night of the Long Knives Enabling Act 1933 Hindenburg 1934",
+          "lockedKtId": "key-topic-3",
+          "lockedLessonIds": ["lesson_3_1"]
+        },
+        {
+          "slotId": "p3_q3a",
+          "slotGroup": "p3_q3a",
+          "stem": "How useful are Sources B and C for an enquiry into the persecution of Jewish people in Nazi Germany in the years 1933–39?",
+          "lockedLessonId": "lesson_4_4"
+        },
+        {
+          "slotId": "p3_q3b",
+          "slotGroup": "p3_q3b",
+          "stem": "Study Interpretations 1 and 2. They give different views about the persecution of Jewish people in Nazi Germany in the years 1933–39. What is the main difference between these views?",
+          "lockedLessonId": "lesson_4_4"
+        },
+        {
+          "slotId": "p3_q3c",
+          "slotGroup": "p3_q3c",
+          "stem": "Suggest one reason why Interpretations 1 and 2 give different views about the persecution of Jewish people in Nazi Germany in the years 1933–39.",
+          "lockedLessonId": "lesson_4_4"
+        },
+        {
+          "slotId": "p3_q3d",
+          "slotGroup": "p3_q3d",
+          "stem": "How far do you agree with Interpretation 2 about the persecution of Jewish people in Nazi Germany in the years 1933–39?",
+          "stimulusHint": "1933 boycott Nuremberg Laws 1935 Kristallnacht November 1938 Aryanisation",
+          "lockedKtId": "key-topic-4",
+          "lockedLessonIds": ["lesson_4_4"]
+        }
+      ]
+    }
   ]
 }
