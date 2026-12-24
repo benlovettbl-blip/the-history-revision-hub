@@ -5,7 +5,10 @@
   "courseTitle": "Germany: development of dictatorship, 1918–45",
   "examDateBoundary": "1918–1945 (Syllabus 2027–2029)",
   "disclaimer": "Independent educational resource aligned to Pearson Edexcel International GCSE History (4HI1) — not endorsed by Pearson.",
-  "nonExaminedContextNote": "Zero SPaG marks are awarded on Pearson Edexcel International GCSE History (4HI1) Papers 1 and 2.",
+  "nonExaminedContextNote": {
+    "badge": "Edexcel IGCSE Scope & Zero-SPaG Rule",
+    "summary": "Zero SPaG marks are awarded on Pearson Edexcel International GCSE History (4HI1) Papers 1 and 2."
+  },
   "rescueTop10": [
     {
       "year": "1918",
@@ -79,17 +82,95 @@
             {
               "id": "f1_1_a1",
               "title": "German Revolution, armistice, and Weimar Constitution",
-              "detail": "German Revolution, armistice, and Weimar Constitution"
+              "detail": "German Revolution, armistice, and Weimar Constitution",
+              "dateTag": "1918–1923",
+              "lessonIndex": 0,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"German Revolution, armistice, and Weimar Constitution\"?",
+              "facts": [
+                "The new Weimar Constitution gave every man and woman over twenty the vote, including pioneer Marie Juchacz, and guaranteed free speech, religion, and trade unions.",
+                "By 1918, the First World War had pushed Germany to collapse.",
+                "Specification focus: German Revolution, armistice, and Weimar Constitution"
+              ],
+              "examLens": {
+                "lensType": "Edexcel IGCSE 4HI1 Paper 1 Depth Study (4HI1/01 Opt 3 · Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Q(a) Impression (6m)",
+                    "text": "Identify the author’s impression on German Revolution supported by language/tone and content selection from the extract."
+                  },
+                  {
+                    "label": "Q(b) Explain Two Effects (8m)",
+                    "text": "Explain two distinct consequences of German Revolution with precise historical detail."
+                  },
+                  {
+                    "label": "Q(c) 16-Mark Judgement Essay",
+                    "text": "Analyse three factors (including both stimulus bullets plus one of your own) on German Revolution and reach a clear judgement (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "German Revolution"
             },
             {
               "id": "f1_1_a2",
-              "title": "Treaty of Versailles, stab-in-the-back myth, and early u",
-              "detail": "Treaty of Versailles, stab-in-the-back myth, and early uprisings"
+              "title": "Treaty of Versailles, stab-in-the-back myth, and early uprisings",
+              "detail": "Treaty of Versailles, stab-in-the-back myth, and early uprisings",
+              "dateTag": "1918–1923",
+              "lessonIndex": 0,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Treaty of Versailles, stab-in-the-back myth, and early uprisings\"?",
+              "facts": [
+                "Senior army generals and nationalists spread the stab-in-the-back myth (Dolchstoßlegende), blaming Ebert, socialists, and Jews for betraying undefeated troops.",
+                "By 1918, the First World War had pushed Germany to collapse.",
+                "Specification focus: Treaty of Versailles, stab-in-the-back myth, and early uprisings"
+              ],
+              "examLens": {
+                "lensType": "Edexcel IGCSE 4HI1 Paper 1 Depth Study (4HI1/01 Opt 3 · Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Q(a) Impression (6m)",
+                    "text": "Identify the author’s impression on Treaty Versailles supported by language/tone and content selection from the extract."
+                  },
+                  {
+                    "label": "Q(b) Explain Two Effects (8m)",
+                    "text": "Explain two distinct consequences of Treaty Versailles with precise historical detail."
+                  },
+                  {
+                    "label": "Q(c) 16-Mark Judgement Essay",
+                    "text": "Analyse three factors (including both stimulus bullets plus one of your own) on Treaty Versailles and reach a clear judgement (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Treaty Versailles"
             },
             {
               "id": "f1_1_a3",
               "title": "Ruhr crisis and hyperinflation (1923)",
-              "detail": "Ruhr crisis and hyperinflation (1923)"
+              "detail": "Ruhr crisis and hyperinflation (1923)",
+              "dateTag": "1918–1923",
+              "lessonIndex": 0,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Ruhr crisis and hyperinflation (1923)\"?",
+              "facts": [
+                "Crucially, Article 48 let the President suspend civil rights and rule by decree without the Reichstag in a crisis.",
+                "By 1918, the First World War had pushed Germany to collapse.",
+                "Specification focus: Ruhr crisis and hyperinflation (1923)"
+              ],
+              "examLens": {
+                "lensType": "Edexcel IGCSE 4HI1 Paper 1 Depth Study (4HI1/01 Opt 3 · Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Q(a) Impression (6m)",
+                    "text": "Identify the author’s impression on Ruhr crisis hyperinflation supported by language/tone and content selection from the extract."
+                  },
+                  {
+                    "label": "Q(b) Explain Two Effects (8m)",
+                    "text": "Explain two distinct consequences of Ruhr crisis hyperinflation with precise historical detail."
+                  },
+                  {
+                    "label": "Q(c) 16-Mark Judgement Essay",
+                    "text": "Analyse three factors (including both stimulus bullets plus one of your own) on Ruhr crisis hyperinflation and reach a clear judgement (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Ruhr crisis hyperinflation"
             }
           ]
         }
@@ -115,12 +196,64 @@
             {
               "id": "f2_1_a1",
               "title": "Dawes Plan, Young Plan, and economic recovery",
-              "detail": "Dawes Plan, Young Plan, and economic recovery"
+              "detail": "Dawes Plan, Young Plan, and economic recovery",
+              "dateTag": "1924–1929",
+              "lessonIndex": 2,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Dawes Plan, Young Plan, and economic recovery\"?",
+              "facts": [
+                "By 1929, the Young Plan backed economic recovery by slashing total reparations by 20 per cent and stretching payments to 1988, while Stresemann won early Allied departure from the Rhineland.",
+                "Next, Stresemann negotiated the 1924 Dawes Plan with American banker Charles Dawes.",
+                "Specification focus: Dawes Plan, Young Plan, and economic recovery"
+              ],
+              "examLens": {
+                "lensType": "Edexcel IGCSE 4HI1 Paper 1 Depth Study (4HI1/01 Opt 3 · Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Q(a) Impression (6m)",
+                    "text": "Identify the author’s impression on Dawes Plan supported by language/tone and content selection from the extract."
+                  },
+                  {
+                    "label": "Q(b) Explain Two Effects (8m)",
+                    "text": "Explain two distinct consequences of Dawes Plan with precise historical detail."
+                  },
+                  {
+                    "label": "Q(c) 16-Mark Judgement Essay",
+                    "text": "Analyse three factors (including both stimulus bullets plus one of your own) on Dawes Plan and reach a clear judgement (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Dawes Plan"
             },
             {
               "id": "f2_1_a2",
               "title": "Locarno Pact, League of Nations, and Weimar culture",
-              "detail": "Locarno Pact, League of Nations, and Weimar culture"
+              "detail": "Locarno Pact, League of Nations, and Weimar culture",
+              "dateTag": "1924–1929",
+              "lessonIndex": 2,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Locarno Pact, League of Nations, and Weimar culture\"?",
+              "facts": [
+                "In the 1925 Locarno Pact , Germany voluntarily accepted its western borders with France and Belgium, earning praise across Europe.",
+                "In 1926, Germany won League of Nations membership with a permanent Council seat, proving it was no longer an outcast.",
+                "Specification focus: Locarno Pact, League of Nations, and Weimar culture"
+              ],
+              "examLens": {
+                "lensType": "Edexcel IGCSE 4HI1 Paper 1 Depth Study (4HI1/01 Opt 3 · Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Q(a) Impression (6m)",
+                    "text": "Identify the author’s impression on Locarno Pact supported by language/tone and content selection from the extract."
+                  },
+                  {
+                    "label": "Q(b) Explain Two Effects (8m)",
+                    "text": "Explain two distinct consequences of Locarno Pact with precise historical detail."
+                  },
+                  {
+                    "label": "Q(c) 16-Mark Judgement Essay",
+                    "text": "Analyse three factors (including both stimulus bullets plus one of your own) on Locarno Pact and reach a clear judgement (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Locarno Pact"
             }
           ]
         }
@@ -146,12 +279,64 @@
             {
               "id": "f3_1_a1",
               "title": "Early Nazi Party, 25-Point Programme, and Munich Putsch",
-              "detail": "Early Nazi Party, 25-Point Programme, and Munich Putsch"
+              "detail": "Early Nazi Party, 25-Point Programme, and Munich Putsch",
+              "dateTag": "1919–1933",
+              "lessonIndex": 4,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Early Nazi Party, 25-Point Programme, and Munich Putsch\"?",
+              "facts": [
+                "Nazi seats actually fell from 230 (July 1932) to 196 in November 1932, leaving party finances nearly broke.",
+                "Nazi Reichstag seats leaped from 12 in 1928 to 230 in July 1932.",
+                "Specification focus: Early Nazi Party, 25-Point Programme, and Munich Putsch"
+              ],
+              "examLens": {
+                "lensType": "Edexcel IGCSE 4HI1 Paper 1 Depth Study (4HI1/01 Opt 3 · Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Q(a) Impression (6m)",
+                    "text": "Identify the author’s impression on Early Nazi Party supported by language/tone and content selection from the extract."
+                  },
+                  {
+                    "label": "Q(b) Explain Two Effects (8m)",
+                    "text": "Explain two distinct consequences of Early Nazi Party with precise historical detail."
+                  },
+                  {
+                    "label": "Q(c) 16-Mark Judgement Essay",
+                    "text": "Analyse three factors (including both stimulus bullets plus one of your own) on Early Nazi Party and reach a clear judgement (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Early Nazi Party"
             },
             {
               "id": "f3_1_a2",
-              "title": "Great Depression, unemployment, propaganda, and appointm",
-              "detail": "Great Depression, unemployment, propaganda, and appointment as Chancellor"
+              "title": "Great Depression, unemployment, propaganda, and appointment as Chancellor",
+              "detail": "Great Depression, unemployment, propaganda, and appointment as Chancellor",
+              "dateTag": "1919–1933",
+              "lessonIndex": 4,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Great Depression, unemployment, propaganda, and appointment as Chancellor\"?",
+              "facts": [
+                "Chancellor Heinrich Brüning slashed wages and unemployment pay, earning the nickname “Hunger Chancellor” before losing support in May 1932.",
+                "On 30 January 1933, Hindenburg handed Hitler his legal January 1933 appointment as Chancellor under the Weimar Constitution.",
+                "Specification focus: Great Depression, unemployment, propaganda, and appointment as Chancellor"
+              ],
+              "examLens": {
+                "lensType": "Edexcel IGCSE 4HI1 Paper 1 Depth Study (4HI1/01 Opt 3 · Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Q(a) Impression (6m)",
+                    "text": "Identify the author’s impression on Great Depression supported by language/tone and content selection from the extract."
+                  },
+                  {
+                    "label": "Q(b) Explain Two Effects (8m)",
+                    "text": "Explain two distinct consequences of Great Depression with precise historical detail."
+                  },
+                  {
+                    "label": "Q(c) 16-Mark Judgement Essay",
+                    "text": "Analyse three factors (including both stimulus bullets plus one of your own) on Great Depression and reach a clear judgement (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Great Depression"
             }
           ]
         }
@@ -176,18 +361,96 @@
           "anchors": [
             {
               "id": "f4_1_a1",
-              "title": "Reichstag Fire, Enabling Act, Night of the Long Knives, ",
-              "detail": "Reichstag Fire, Enabling Act, Night of the Long Knives, and police state"
+              "title": "Reichstag Fire, Enabling Act, Night of the Long Knives, and police state",
+              "detail": "Reichstag Fire, Enabling Act, Night of the Long Knives, and police state",
+              "dateTag": "1933–1939",
+              "lessonIndex": 7,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Reichstag Fire, Enabling Act, Night of the Long Knives, and police state\"?",
+              "facts": [
+                "Overnight, lifelong citizens became legally outcast inside their own homeland.",
+                "Positive propaganda thrived through Speer-lit Nuremberg rallies, filmmaker Leni Riefenstahl ’s Triumph of the Will , and cheap state radios reaching 70 per cent of homes by 1939.",
+                "Specification focus: Reichstag Fire, Enabling Act, Night of the Long Knives, and police state"
+              ],
+              "examLens": {
+                "lensType": "Edexcel IGCSE 4HI1 Paper 1 Depth Study (4HI1/01 Opt 3 · Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Q(a) Impression (6m)",
+                    "text": "Identify the author’s impression on Reichstag Fire supported by language/tone and content selection from the extract."
+                  },
+                  {
+                    "label": "Q(b) Explain Two Effects (8m)",
+                    "text": "Explain two distinct consequences of Reichstag Fire with precise historical detail."
+                  },
+                  {
+                    "label": "Q(c) 16-Mark Judgement Essay",
+                    "text": "Analyse three factors (including both stimulus bullets plus one of your own) on Reichstag Fire and reach a clear judgement (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Reichstag Fire"
             },
             {
               "id": "f4_1_a2",
-              "title": "Propaganda, churches, economy, women, youth groups, and ",
-              "detail": "Propaganda, churches, economy, women, youth groups, and workers"
+              "title": "Propaganda, churches, economy, women, youth groups, and workers",
+              "detail": "Propaganda, churches, economy, women, youth groups, and workers",
+              "dateTag": "1933–1939",
+              "lessonIndex": 7,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Propaganda, churches, economy, women, youth groups, and workers\"?",
+              "facts": [
+                "In March 1933, Hitler appointed Joseph Goebbels to lead the Ministry of Enlightenment and Propaganda .",
+                "Positive propaganda thrived through Speer-lit Nuremberg rallies, filmmaker Leni Riefenstahl ’s Triumph of the Will , and cheap state radios reaching 70 per cent of homes by 1939.",
+                "Specification focus: Propaganda, churches, economy, women, youth groups, and workers"
+              ],
+              "examLens": {
+                "lensType": "Edexcel IGCSE 4HI1 Paper 1 Depth Study (4HI1/01 Opt 3 · Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Q(a) Impression (6m)",
+                    "text": "Identify the author’s impression on Propaganda supported by language/tone and content selection from the extract."
+                  },
+                  {
+                    "label": "Q(b) Explain Two Effects (8m)",
+                    "text": "Explain two distinct consequences of Propaganda with precise historical detail."
+                  },
+                  {
+                    "label": "Q(c) 16-Mark Judgement Essay",
+                    "text": "Analyse three factors (including both stimulus bullets plus one of your own) on Propaganda and reach a clear judgement (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Propaganda"
             },
             {
               "id": "f4_1_a3",
               "title": "Persecution of Jews, Nuremberg Laws, and Kristallnacht",
-              "detail": "Persecution of Jews, Nuremberg Laws, and Kristallnacht"
+              "detail": "Persecution of Jews, Nuremberg Laws, and Kristallnacht",
+              "dateTag": "1933–1939",
+              "lessonIndex": 7,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Persecution of Jews, Nuremberg Laws, and Kristallnacht\"?",
+              "facts": [
+                "In September 1935, the Nuremberg Laws stripped Jews of citizenship, voting rights, and legal protection.",
+                "Positive propaganda thrived through Speer-lit Nuremberg rallies, filmmaker Leni Riefenstahl ’s Triumph of the Will , and cheap state radios reaching 70 per cent of homes by 1939.",
+                "Specification focus: Persecution of Jews, Nuremberg Laws, and Kristallnacht"
+              ],
+              "examLens": {
+                "lensType": "Edexcel IGCSE 4HI1 Paper 1 Depth Study (4HI1/01 Opt 3 · Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Q(a) Impression (6m)",
+                    "text": "Identify the author’s impression on Persecution Jews supported by language/tone and content selection from the extract."
+                  },
+                  {
+                    "label": "Q(b) Explain Two Effects (8m)",
+                    "text": "Explain two distinct consequences of Persecution Jews with precise historical detail."
+                  },
+                  {
+                    "label": "Q(c) 16-Mark Judgement Essay",
+                    "text": "Analyse three factors (including both stimulus bullets plus one of your own) on Persecution Jews and reach a clear judgement (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Persecution Jews"
             }
           ]
         }
@@ -213,17 +476,95 @@
             {
               "id": "f5_1_a1",
               "title": "Rationing, bombing, total war, and home front morale",
-              "detail": "Rationing, bombing, total war, and home front morale"
+              "detail": "Rationing, bombing, total war, and home front morale",
+              "dateTag": "1939–1945",
+              "lessonIndex": 9,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Rationing, bombing, total war, and home front morale\"?",
+              "facts": [
+                "After banning unions in 1933, Robert Ley’s German Labour Front (DAF) controlled every worker.",
+                "By 1937–1939, Hitler had to U-turn, quietly urging women back into factories and offices—often earning less than men while still expected to raise large families.",
+                "Specification focus: Rationing, bombing, total war, and home front morale"
+              ],
+              "examLens": {
+                "lensType": "Edexcel IGCSE 4HI1 Paper 1 Depth Study (4HI1/01 Opt 3 · Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Q(a) Impression (6m)",
+                    "text": "Identify the author’s impression on Rationing supported by language/tone and content selection from the extract."
+                  },
+                  {
+                    "label": "Q(b) Explain Two Effects (8m)",
+                    "text": "Explain two distinct consequences of Rationing with precise historical detail."
+                  },
+                  {
+                    "label": "Q(c) 16-Mark Judgement Essay",
+                    "text": "Analyse three factors (including both stimulus bullets plus one of your own) on Rationing and reach a clear judgement (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Rationing"
             },
             {
               "id": "f5_1_a2",
-              "title": "Opposition including White Rose, Edelweiss Pirates, and ",
-              "detail": "Opposition including White Rose, Edelweiss Pirates, and July Bomb Plot"
+              "title": "Opposition including White Rose, Edelweiss Pirates, and July Bomb Plot",
+              "detail": "Opposition including White Rose, Edelweiss Pirates, and July Bomb Plot",
+              "dateTag": "1939–1945",
+              "lessonIndex": 9,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Opposition including White Rose, Edelweiss Pirates, and July Bomb Plot\"?",
+              "facts": [
+                "Yet food prices rose roughly 20 per cent between 1933 and 1939 as imports were restricted for rearmament (“guns before butter”).",
+                "Strikes stayed illegal, wages stayed capped, permission was needed to change jobs, and weekly hours rose from 43 to 47.",
+                "Specification focus: Opposition including White Rose, Edelweiss Pirates, and July Bomb Plot"
+              ],
+              "examLens": {
+                "lensType": "Edexcel IGCSE 4HI1 Paper 1 Depth Study (4HI1/01 Opt 3 · Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Q(a) Impression (6m)",
+                    "text": "Identify the author’s impression on Opposition including White supported by language/tone and content selection from the extract."
+                  },
+                  {
+                    "label": "Q(b) Explain Two Effects (8m)",
+                    "text": "Explain two distinct consequences of Opposition including White with precise historical detail."
+                  },
+                  {
+                    "label": "Q(c) 16-Mark Judgement Essay",
+                    "text": "Analyse three factors (including both stimulus bullets plus one of your own) on Opposition including White and reach a clear judgement (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Opposition including White"
             },
             {
               "id": "f5_1_a3",
-              "title": "Occupied territories, forced labour, and the Final Solut",
-              "detail": "Occupied territories, forced labour, and the Final Solution"
+              "title": "Occupied territories, forced labour, and the Final Solution",
+              "detail": "Occupied territories, forced labour, and the Final Solution",
+              "dateTag": "1939–1945",
+              "lessonIndex": 9,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Occupied territories, forced labour, and the Final Solution\"?",
+              "facts": [
+                "After banning unions in 1933, Robert Ley’s German Labour Front (DAF) controlled every worker.",
+                "Yet rearmament soon caused severe labour shortages .",
+                "Specification focus: Occupied territories, forced labour, and the Final Solution"
+              ],
+              "examLens": {
+                "lensType": "Edexcel IGCSE 4HI1 Paper 1 Depth Study (4HI1/01 Opt 3 · Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Q(a) Impression (6m)",
+                    "text": "Identify the author’s impression on Occupied territories supported by language/tone and content selection from the extract."
+                  },
+                  {
+                    "label": "Q(b) Explain Two Effects (8m)",
+                    "text": "Explain two distinct consequences of Occupied territories with precise historical detail."
+                  },
+                  {
+                    "label": "Q(c) 16-Mark Judgement Essay",
+                    "text": "Analyse three factors (including both stimulus bullets plus one of your own) on Occupied territories and reach a clear judgement (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Occupied territories"
             }
           ]
         }

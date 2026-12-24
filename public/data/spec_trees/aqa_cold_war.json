@@ -5,7 +5,10 @@
   "courseTitle": "Conflict and Tension between East and West, 1945–1972",
   "examDateBoundary": "1945–1972",
   "disclaimer": "Aligned to AQA GCSE (9–1) History (8145/1B/C). Independent educational resource — not endorsed by AQA.",
-  "nonExaminedContextNote": "Cold War events from later decades after May 1972 sit strictly outside AQA Option 8145/1B/C.",
+  "nonExaminedContextNote": {
+    "badge": "Exam Scope & Date Boundary",
+    "summary": "Cold War events from later decades after May 1972 sit strictly outside AQA Option 8145/1B/C."
+  },
   "rescueTop10": [
     {
       "year": "Feb–Aug 1945",

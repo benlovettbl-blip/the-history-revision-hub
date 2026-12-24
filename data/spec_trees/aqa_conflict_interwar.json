@@ -5,7 +5,10 @@
   "courseTitle": "Conflict and Tension: The Inter-War Years, 1918–1939",
   "examDateBoundary": "1918–1939",
   "disclaimer": "Aligned to AQA GCSE (9–1) History (8145/1B/B). Independent educational resource — not endorsed by AQA.",
-  "nonExaminedContextNote": "First World War alliances (1914–18) provide essential baseline context; Second World War battles after 3 September 1939 lie outside AQA Option 1B/B.",
+  "nonExaminedContextNote": {
+    "badge": "Exam Scope & Date Boundary",
+    "summary": "First World War alliances (1914–18) provide essential baseline context; Second World War battles after 3 September 1939 lie outside AQA Option 1B/B."
+  },
   "rescueTop10": [
     {
       "year": "Nov 1918–Jun 1919",

@@ -5,7 +5,10 @@
   "courseTitle": "The United States, 1919–41",
   "examDateBoundary": "1919–1941 (Syllabus 2027–2029)",
   "disclaimer": "Independent educational resource aligned to Cambridge IGCSE History (0470/0977) — not endorsed by Cambridge International Education.",
-  "nonExaminedContextNote": "Zero SPaG marks are awarded on Cambridge IGCSE History (0470/0977) Papers 1, 2, or 4.",
+  "nonExaminedContextNote": {
+    "badge": "Cambridge IGCSE Scope & Zero-SPaG Rule",
+    "summary": "Zero SPaG marks are awarded on Cambridge IGCSE History (0470/0977) Papers 1, 2, or 4."
+  },
   "rescueTop10": [
     {
       "year": "1920–24",
@@ -78,18 +81,96 @@
           "anchors": [
             {
               "id": "f1_1_a1",
-              "title": "First World War boost, rich raw materials, tariffs, and ",
-              "detail": "First World War boost, rich raw materials, tariffs, and Republican laissez-faire policies"
+              "title": "First World War boost, rich raw materials, tariffs, and Republican laissez-faire policies",
+              "detail": "First World War boost, rich raw materials, tariffs, and Republican laissez-faire policies",
+              "dateTag": "1919–1929",
+              "lessonIndex": 0,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"First World War boost, rich raw materials, tariffs, and Republican laissez-faire policies\"?",
+              "facts": [
+                "Throughout the 1920s, Republican presidents Harding, Coolidge, and Hoover practised laissez-faire policies—leaving business largely free from federal regulation.",
+                "America emerged from the First World War without bombed towns or wrecked factories.",
+                "Specification focus: First World War boost, rich raw materials, tariffs, and Republican laissez-faire policies"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing First World War."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why First World War mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on First World War with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "First World War"
             },
             {
               "id": "f1_1_a2",
-              "title": "Tax cuts, Fordney-McCumber tariff, rugged individualism,",
-              "detail": "Tax cuts, Fordney-McCumber tariff, rugged individualism, and big business confidence"
+              "title": "Tax cuts, Fordney-McCumber tariff, rugged individualism, and big business confidence",
+              "detail": "Tax cuts, Fordney-McCumber tariff, rugged individualism, and big business confidence",
+              "dateTag": "1919–1929",
+              "lessonIndex": 0,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Tax cuts, Fordney-McCumber tariff, rugged individualism, and big business confidence\"?",
+              "facts": [
+                "Meanwhile, the 1922 Fordney-McCumber tariff placed steep duties on foreign imports, shielding American manufacturers and domestic profits from cheaper European competition throughout the decade.",
+                "Republicans strongly championed rugged individualism —the belief citizens should prosper through hard work and thrift rather than government handouts.",
+                "Specification focus: Tax cuts, Fordney-McCumber tariff, rugged individualism, and big business confidence"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Tax cuts."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Tax cuts mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Tax cuts with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Tax cuts"
             },
             {
               "id": "f1_1_a3",
-              "title": "Mass advertising, hire purchase credit, mail-order catal",
-              "detail": "Mass advertising, hire purchase credit, mail-order catalogues, and consumer spending"
+              "title": "Mass advertising, hire purchase credit, mail-order catalogues, and consumer spending",
+              "detail": "Mass advertising, hire purchase credit, mail-order catalogues, and consumer spending",
+              "dateTag": "1919–1929",
+              "lessonIndex": 0,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Mass advertising, hire purchase credit, mail-order catalogues, and consumer spending\"?",
+              "facts": [
+                "Hire purchase credit let families “buy now and pay later” in small monthly chunks—funding nearly three-quarters of all cars and radios sold by 1929.",
+                "Giant mail-order catalogues from firms like Sears, Roebuck shipped clothes, tools, and even flat-pack homes straight to rural doorsteps.",
+                "Specification focus: Mass advertising, hire purchase credit, mail-order catalogues, and consumer spending"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Mass advertising."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Mass advertising mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Mass advertising with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Mass advertising"
             }
           ]
         },
@@ -105,18 +186,96 @@
           "anchors": [
             {
               "id": "f1_2_a1",
-              "title": "Henry Ford, the Model T car, moving assembly line, and s",
-              "detail": "Henry Ford, the Model T car, moving assembly line, and standardisation"
+              "title": "Henry Ford, the Model T car, moving assembly line, and standardisation",
+              "detail": "Henry Ford, the Model T car, moving assembly line, and standardisation",
+              "dateTag": "1919–1929",
+              "lessonIndex": 1,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Henry Ford, the Model T car, moving assembly line, and standardisation\"?",
+              "facts": [
+                "Inside Highland Park, Michigan, Ford invented the moving assembly line .",
+                "Before Henry Ford , cars were expensive luxury toys handmade for millionaires.",
+                "Specification focus: Henry Ford, the Model T car, moving assembly line, and standardisation"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Henry Ford."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Henry Ford mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Henry Ford with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Henry Ford"
             },
             {
               "id": "f1_2_a2",
-              "title": "Spin-off boom in steel, rubber, glass, oil, road buildin",
-              "detail": "Spin-off boom in steel, rubber, glass, oil, road building, and suburbs"
+              "title": "Spin-off boom in steel, rubber, glass, oil, road building, and suburbs",
+              "detail": "Spin-off boom in steel, rubber, glass, oil, road building, and suburbs",
+              "dateTag": "1919–1929",
+              "lessonIndex": 1,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Spin-off boom in steel, rubber, glass, oil, road building, and suburbs\"?",
+              "facts": [
+                "Building millions of vehicles soaked up huge shares of national steel , rubber tyres, plate glass , leather, and paint—creating millions of linked factory jobs.",
+                "Mass car production sparked a massive spin-off boom across America.",
+                "Specification focus: Spin-off boom in steel, rubber, glass, oil, road building, and suburbs"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Spin-off boom steel."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Spin-off boom steel mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Spin-off boom steel with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Spin-off boom steel"
             },
             {
               "id": "f1_2_a3",
-              "title": "Five-dollar day wages versus repetitive work, strict rul",
-              "detail": "Five-dollar day wages versus repetitive work, strict rules, and anti-union control"
+              "title": "Five-dollar day wages versus repetitive work, strict rules, and anti-union control",
+              "detail": "Five-dollar day wages versus repetitive work, strict rules, and anti-union control",
+              "dateTag": "1919–1929",
+              "lessonIndex": 1,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Five-dollar day wages versus repetitive work, strict rules, and anti-union control\"?",
+              "facts": [
+                "Endless repetitive work wore bodies down, while strict rules banned talking, sitting, or smoking on shift.",
+                "In 1914, Ford shocked rivals by doubling pay to the famous five-dollar day —letting workers buy the very cars they built and slashing turnover.",
+                "Specification focus: Five-dollar day wages versus repetitive work, strict rules, and anti-union control"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Five-dollar day wages."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Five-dollar day wages mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Five-dollar day wages with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Five-dollar day wages"
             }
           ]
         },
@@ -132,18 +291,96 @@
           "anchors": [
             {
               "id": "f1_3_a1",
-              "title": "Overproduction, falling crop prices, European competitio",
-              "detail": "Overproduction, falling crop prices, European competition, and farm bankruptcies"
+              "title": "Overproduction, falling crop prices, European competition, and farm bankruptcies",
+              "detail": "Overproduction, falling crop prices, European competition, and farm bankruptcies",
+              "dateTag": "1919–1929",
+              "lessonIndex": 2,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Overproduction, falling crop prices, European competition, and farm bankruptcies\"?",
+              "facts": [
+                "Falling crop prices slashed farm incomes in half—leaving wheat rotting in barns while farm bills stayed high.",
+                "Once peace returned, European competition revived and high US tariffs caused foreign buyers to stop purchasing American wheat and cotton.",
+                "Specification focus: Overproduction, falling crop prices, European competition, and farm bankruptcies"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Overproduction."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Overproduction mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Overproduction with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Overproduction"
             },
             {
               "id": "f1_3_a2",
-              "title": "Decline of traditional coal, textiles, railways, and shi",
-              "detail": "Decline of traditional coal, textiles, railways, and shipbuilding industries"
+              "title": "Decline of traditional coal, textiles, railways, and shipbuilding industries",
+              "detail": "Decline of traditional coal, textiles, railways, and shipbuilding industries",
+              "dateTag": "1919–1929",
+              "lessonIndex": 2,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Decline of traditional coal, textiles, railways, and shipbuilding industries\"?",
+              "facts": [
+                "New fuels—oil, gas, and electricity—cut demand for traditional coal , throwing miners out of work and triggering bitter wage cuts and strikes.",
+                "Cars and lorries stole freight from railways , while shrinking peacetime trade hit shipbuilding ports hard.",
+                "Specification focus: Decline of traditional coal, textiles, railways, and shipbuilding industries"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Decline traditional coal."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Decline traditional coal mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Decline traditional coal with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Decline traditional coal"
             },
             {
               "id": "f1_3_a3",
-              "title": "Unequal wealth, low wages for Black Americans, immigrant",
-              "detail": "Unequal wealth, low wages for Black Americans, immigrants, and Native Americans"
+              "title": "Unequal wealth, low wages for Black Americans, immigrants, and Native Americans",
+              "detail": "Unequal wealth, low wages for Black Americans, immigrants, and Native Americans",
+              "dateTag": "1919–1929",
+              "lessonIndex": 2,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Unequal wealth, low wages for Black Americans, immigrants, and Native Americans\"?",
+              "facts": [
+                "Racism and language barriers locked Black Americans and recent immigrants into the lowest-paid, dirtiest jobs as sweepers, domestics, or casual labourers.",
+                "Beneath shiny adverts lay stark unequal wealth : the richest five per cent took one-third of national income.",
+                "Specification focus: Unequal wealth, low wages for Black Americans, immigrants, and Native Americans"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Unequal wealth."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Unequal wealth mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Unequal wealth with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Unequal wealth"
             }
           ]
         }
@@ -168,18 +405,96 @@
           "anchors": [
             {
               "id": "f2_1_a1",
-              "title": "Jazz Age, radio, Hollywood cinema, talkies, sport heroes",
-              "detail": "Jazz Age, radio, Hollywood cinema, talkies, sport heroes, and Babe Ruth"
+              "title": "Jazz Age, radio, Hollywood cinema, talkies, sport heroes, and Babe Ruth",
+              "detail": "Jazz Age, radio, Hollywood cinema, talkies, sport heroes, and Babe Ruth",
+              "dateTag": "1919–1929",
+              "lessonIndex": 3,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Jazz Age, radio, Hollywood cinema, talkies, sport heroes, and Babe Ruth\"?",
+              "facts": [
+                "Radio and cinema also turned sport heroes into household legends.",
+                "Silent stars like Charlie Chaplin and Clara Bow dazzled crowds before 1927’s The Jazz Singer launched sound talkies , transforming film into a giant industry.",
+                "Specification focus: Jazz Age, radio, Hollywood cinema, talkies, sport heroes, and Babe Ruth"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Jazz Age."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Jazz Age mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Jazz Age with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Jazz Age"
             },
             {
               "id": "f2_1_a2",
-              "title": "1920 women’s vote, flappers, jobs, freedom, and modern h",
-              "detail": "1920 women’s vote, flappers, jobs, freedom, and modern household appliances"
+              "title": "1920 women’s vote, flappers, jobs, freedom, and modern household appliances",
+              "detail": "1920 women’s vote, flappers, jobs, freedom, and modern household appliances",
+              "dateTag": "1919–1929",
+              "lessonIndex": 3,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"1920 women’s vote, flappers, jobs, freedom, and modern household appliances\"?",
+              "facts": [
+                "In 1920, the Nineteenth Amendment finally secured the women’s vote nationwide.",
+                "Inside wealthier urban homes, modern household appliances such as electric irons, washing machines, and vacuum cleaners dramatically cut hours of heavy housework.",
+                "Specification focus: 1920 women’s vote, flappers, jobs, freedom, and modern household appliances"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing 1920 women’s vote."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why 1920 women’s vote mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on 1920 women’s vote with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "1920 women’s vote"
             },
             {
               "id": "f2_1_a3",
-              "title": "Limits of change: traditional rural views and lower wage",
-              "detail": "Limits of change: traditional rural views and lower wages for working women"
+              "title": "Limits of change: traditional rural views and lower wages for working women",
+              "detail": "Limits of change: traditional rural views and lower wages for working women",
+              "dateTag": "1919–1929",
+              "lessonIndex": 3,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Limits of change: traditional rural views and lower wages for working women\"?",
+              "facts": [
+                "Even in cities, working women faced stark lower wages than men doing the same job, few top leadership posts, and pressure to quit upon marrying.",
+                "Millions outside big cities held firm traditional rural views , condemning jazz, short skirts, and late nights as sinful.",
+                "Specification focus: Limits of change: traditional rural views and lower wages for working women"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Limits change."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Limits change mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Limits change with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Limits change"
             }
           ]
         },
@@ -195,18 +510,96 @@
           "anchors": [
             {
               "id": "f2_2_a1",
-              "title": "Eighteenth Amendment, Volstead Act, temperance groups, a",
-              "detail": "Eighteenth Amendment, Volstead Act, temperance groups, and wartime anti-German feeling"
+              "title": "Eighteenth Amendment, Volstead Act, temperance groups, and wartime anti-German feeling",
+              "detail": "Eighteenth Amendment, Volstead Act, temperance groups, and wartime anti-German feeling",
+              "dateTag": "1919–1929",
+              "lessonIndex": 4,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Eighteenth Amendment, Volstead Act, temperance groups, and wartime anti-German feeling\"?",
+              "facts": [
+                "During the First World War, wartime anti-German feeling turned citizens against German-named brewers while saving grain felt deeply patriotic.",
+                "Powerful religious temperance groups —led by the Anti-Saloon League and the Women’s Christian Temperance Union, or WCTU —blamed alcohol for poverty, street violence, and broken families.",
+                "Specification focus: Eighteenth Amendment, Volstead Act, temperance groups, and wartime anti-German feeling"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Eighteenth Amendment."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Eighteenth Amendment mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Eighteenth Amendment with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Eighteenth Amendment"
             },
             {
               "id": "f2_2_a2",
-              "title": "Bootleggers, speakeasies, moonshine, corrupt police, and",
-              "detail": "Bootleggers, speakeasies, moonshine, corrupt police, and failure of Prohibition agents"
+              "title": "Bootleggers, speakeasies, moonshine, corrupt police, and failure of Prohibition agents",
+              "detail": "Bootleggers, speakeasies, moonshine, corrupt police, and failure of Prohibition agents",
+              "dateTag": "1919–1929",
+              "lessonIndex": 4,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Bootleggers, speakeasies, moonshine, corrupt police, and failure of Prohibition agents\"?",
+              "facts": [
+                "Corrupt police officers, judges, and city mayors took cash to ignore speakeasies or warn gang bosses before raids—causing widespread failure of Prohibition agents across major cities.",
+                "Smugglers called bootleggers hauled Canadian whisky across vast borders and coastlines, while secret illegal bars called speakeasies opened behind locked doors requiring passwords.",
+                "Specification focus: Bootleggers, speakeasies, moonshine, corrupt police, and failure of Prohibition agents"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Bootleggers."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Bootleggers mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Bootleggers with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Bootleggers"
             },
             {
               "id": "f2_2_a3",
-              "title": "Al Capone, gang warfare, St Valentine’s Day Massacre, an",
-              "detail": "Al Capone, gang warfare, St Valentine’s Day Massacre, and 1933 repeal"
+              "title": "Al Capone, gang warfare, St Valentine’s Day Massacre, and 1933 repeal",
+              "detail": "Al Capone, gang warfare, St Valentine’s Day Massacre, and 1933 repeal",
+              "dateTag": "1919–1929",
+              "lessonIndex": 4,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Al Capone, gang warfare, St Valentine’s Day Massacre, and 1933 repeal\"?",
+              "facts": [
+                "Horror peaked at the St Valentine’s Day Massacre in February 1929, when gunmen disguised as police shot dead seven unarmed rival gang members against a garage wall.",
+                "Roosevelt signed the Twenty-First Amendment, achieving 1933 repeal and ending the failed Noble Experiment.",
+                "Specification focus: Al Capone, gang warfare, St Valentine’s Day Massacre, and 1933 repeal"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Capone."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Capone mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Capone with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Capone"
             }
           ]
         },
@@ -222,18 +615,96 @@
           "anchors": [
             {
               "id": "f2_3_a1",
-              "title": "Red Scare, Palmer Raids, Sacco and Vanzetti trial, and 1",
-              "detail": "Red Scare, Palmer Raids, Sacco and Vanzetti trial, and 1921–24 immigration quotas"
+              "title": "Red Scare, Palmer Raids, Sacco and Vanzetti trial, and 1921–24 immigration quotas",
+              "detail": "Red Scare, Palmer Raids, Sacco and Vanzetti trial, and 1921–24 immigration quotas",
+              "dateTag": "1919–1929",
+              "lessonIndex": 5,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Red Scare, Palmer Raids, Sacco and Vanzetti trial, and 1921–24 immigration quotas\"?",
+              "facts": [
+                "Ending centuries of open entry, Congress passed strict 1921–24 immigration quotas .",
+                "Anti-immigrant fear peaked in the unfair Sacco and Vanzetti trial .",
+                "Specification focus: Red Scare, Palmer Raids, Sacco and Vanzetti trial, and 1921–24 immigration quotas"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Red Scare."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Red Scare mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Red Scare with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Red Scare"
             },
             {
               "id": "f2_3_a2",
-              "title": "Ku Klux Klan revival, Jim Crow segregation, lynching, an",
-              "detail": "Ku Klux Klan revival, Jim Crow segregation, lynching, and Great Migration north"
+              "title": "Ku Klux Klan revival, Jim Crow segregation, lynching, and Great Migration north",
+              "detail": "Ku Klux Klan revival, Jim Crow segregation, lynching, and Great Migration north",
+              "dateTag": "1919–1929",
+              "lessonIndex": 5,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Ku Klux Klan revival, Jim Crow segregation, lynching, and Great Migration north\"?",
+              "facts": [
+                "Glorified by the hit 1915 film The Birth of a Nation , the Ku Klux Klan revival exploded across small-town America.",
+                "Southern states enforced ruthless Jim Crow segregation , trapping Black families in underfunded schools, separate buses, and barred voting booths while mob lynchings killed hundreds unpunished.",
+                "Specification focus: Ku Klux Klan revival, Jim Crow segregation, lynching, and Great Migration north"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Klux Klan revival."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Klux Klan revival mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Klux Klan revival with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Klux Klan revival"
             },
             {
               "id": "f2_3_a3",
-              "title": "Monkey Trial (Scopes 1925): traditional religion versus ",
-              "detail": "Monkey Trial (Scopes 1925): traditional religion versus modern science"
+              "title": "Monkey Trial (Scopes 1925): traditional religion versus modern science",
+              "detail": "Monkey Trial (Scopes 1925): traditional religion versus modern science",
+              "dateTag": "1919–1929",
+              "lessonIndex": 5,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Monkey Trial (Scopes 1925): traditional religion versus modern science\"?",
+              "facts": [
+                "In the famous Monkey Trial ( Scopes 1925 ), teacher John Scopes broke the law to test freedom of teaching, sparking a heated radio-broadcast clash of traditional religion versus modern science .",
+                "The trial exposed America’s deep split between modern cities and conservative rural belief.",
+                "Specification focus: Monkey Trial (Scopes 1925): traditional religion versus modern science"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Monkey Trial."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Monkey Trial mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Monkey Trial with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Monkey Trial"
             }
           ]
         }
@@ -258,18 +729,96 @@
           "anchors": [
             {
               "id": "f3_1_a1",
-              "title": "Long-term weaknesses: overproduction, falling farm incom",
-              "detail": "Long-term weaknesses: overproduction, falling farm incomes, and European tariff walls"
+              "title": "Long-term weaknesses: overproduction, falling farm incomes, and European tariff walls",
+              "detail": "Long-term weaknesses: overproduction, falling farm incomes, and European tariff walls",
+              "dateTag": "1929–1933",
+              "lessonIndex": 6,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Long-term weaknesses: overproduction, falling farm incomes, and European tariff walls\"?",
+              "facts": [
+                "Overseas sales shrank because angry European tariff walls struck back against American import duties, stopping US factories and farms from selling spare goods abroad.",
+                "Long before October 1929, serious long-term weaknesses hid beneath America’s boom.",
+                "Specification focus: Long-term weaknesses: overproduction, falling farm incomes, and European tariff walls"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Long-term weaknesses."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Long-term weaknesses mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Long-term weaknesses with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Long-term weaknesses"
             },
             {
               "id": "f3_1_a2",
-              "title": "Speculation fever, buying on the margin, easy loans, and",
-              "detail": "Speculation fever, buying on the margin, easy loans, and inflated share prices"
+              "title": "Speculation fever, buying on the margin, easy loans, and inflated share prices",
+              "detail": "Speculation fever, buying on the margin, easy loans, and inflated share prices",
+              "dateTag": "1929–1933",
+              "lessonIndex": 6,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Speculation fever, buying on the margin, easy loans, and inflated share prices\"?",
+              "facts": [
+                "Millions of ordinary savers caught speculation fever —buying company shares purely to resell them quickly for easy profit.",
+                "Newspapers celebrated stories of clerks and barbers doubling their money within weeks, pushing inflated share prices far higher than true company earnings.",
+                "Specification focus: Speculation fever, buying on the margin, easy loans, and inflated share prices"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Speculation fever."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Speculation fever mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Speculation fever with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Speculation fever"
             },
             {
               "id": "f3_1_a3",
-              "title": "Black Thursday, Black Tuesday, panic selling, and instan",
-              "detail": "Black Thursday, Black Tuesday, panic selling, and instant collapse of fortunes"
+              "title": "Black Thursday, Black Tuesday, panic selling, and instant collapse of fortunes",
+              "detail": "Black Thursday, Black Tuesday, panic selling, and instant collapse of fortunes",
+              "dateTag": "1929–1933",
+              "lessonIndex": 6,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Black Thursday, Black Tuesday, panic selling, and instant collapse of fortunes\"?",
+              "facts": [
+                "On Black Tuesday , 29 October 1929, unstoppable panic selling swamped the exchange as sixteen million shares crashed in value.",
+                "The instant collapse of fortunes wiped out thirty billion dollars in market value within weeks.",
+                "Specification focus: Black Thursday, Black Tuesday, panic selling, and instant collapse of fortunes"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Black Thursday."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Black Thursday mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Black Thursday with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Black Thursday"
             }
           ]
         },
@@ -285,18 +834,96 @@
           "anchors": [
             {
               "id": "f3_2_a1",
-              "title": "Bank collapses, wiped-out savings, factory closures, and",
-              "detail": "Bank collapses, wiped-out savings, factory closures, and 12 million unemployed"
+              "title": "Bank collapses, wiped-out savings, factory closures, and 12 million unemployed",
+              "detail": "Bank collapses, wiped-out savings, factory closures, and 12 million unemployed",
+              "dateTag": "1929–1933",
+              "lessonIndex": 7,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Bank collapses, wiped-out savings, factory closures, and 12 million unemployed\"?",
+              "facts": [
+                "Between 1929 and 1933, over five thousand bank collapses swept America.",
+                "By early 1933, more than 12 million unemployed Americans—one worker in four—roamed streets searching for any shift, while pay for those still employed dropped sharply.",
+                "Specification focus: Bank collapses, wiped-out savings, factory closures, and 12 million unemployed"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Bank collapses."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Bank collapses mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Bank collapses with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Bank collapses"
             },
             {
               "id": "f3_2_a2",
-              "title": "Breadlines, shanty towns called Hoovervilles, hobos, and",
-              "detail": "Breadlines, shanty towns called Hoovervilles, hobos, and rising family poverty"
+              "title": "Breadlines, shanty towns called Hoovervilles, hobos, and rising family poverty",
+              "detail": "Breadlines, shanty towns called Hoovervilles, hobos, and rising family poverty",
+              "dateTag": "1929–1933",
+              "lessonIndex": 7,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Breadlines, shanty towns called Hoovervilles, hobos, and rising family poverty\"?",
+              "facts": [
+                "Thousands lost mortgaged homes and packed into scrap-wood shanty towns called Hoovervilles —mockingly named after President Hoover—where tin roofs and cardboard walls barely held back rain.",
+                "Deep rising family poverty forced children to skip school, split broken households, and left many too ashamed to ask neighbours for food.",
+                "Specification focus: Breadlines, shanty towns called Hoovervilles, hobos, and rising family poverty"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Breadlines."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Breadlines mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Breadlines with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Breadlines"
             },
             {
               "id": "f3_2_a3",
-              "title": "Dust Bowl drought across the Great Plains and Okie migra",
-              "detail": "Dust Bowl drought across the Great Plains and Okie migration to California"
+              "title": "Dust Bowl drought across the Great Plains and Okie migration to California",
+              "detail": "Dust Bowl drought across the Great Plains and Okie migration to California",
+              "dateTag": "1929–1933",
+              "lessonIndex": 7,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Dust Bowl drought across the Great Plains and Okie migration to California\"?",
+              "facts": [
+                "When severe Dust Bowl drought struck the Great Plains from 1931, blistering winds whipped dry earth into towering black clouds called “black blizzards.",
+                "This massive Okie migration to California jammed Route 66 with rattling trucks piled high with mattresses, pots, and hungry children seeking advertised orchard jobs.",
+                "Specification focus: Dust Bowl drought across the Great Plains and Okie migration to California"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Dust Bowl drought."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Dust Bowl drought mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Dust Bowl drought with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Dust Bowl drought"
             }
           ]
         },
@@ -312,18 +939,96 @@
           "anchors": [
             {
               "id": "f3_3_a1",
-              "title": "Hoover’s rugged individualism, voluntary relief, and too",
-              "detail": "Hoover’s rugged individualism, voluntary relief, and too-little-too-late actions"
+              "title": "Hoover’s rugged individualism, voluntary relief, and too-little-too-late actions",
+              "detail": "Hoover’s rugged individualism, voluntary relief, and too-little-too-late actions",
+              "dateTag": "1929–1933",
+              "lessonIndex": 8,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Hoover’s rugged individualism, voluntary relief, and too-little-too-late actions\"?",
+              "facts": [
+                "President Hoover’s rugged individualism argued that federal handouts destroyed self-reliance and weakened national character.",
+                "Critics attacked Hoover’s response as too-little-too-late actions , mocking empty slogans while families shivered inside Hoovervilles.",
+                "Specification focus: Hoover’s rugged individualism, voluntary relief, and too-little-too-late actions"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Hoover’s rugged individualism."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Hoover’s rugged individualism mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Hoover’s rugged individualism with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Hoover’s rugged individualism"
             },
             {
               "id": "f3_3_a2",
-              "title": "Reconstruction Finance Corporation, Hoover Dam, and Smoo",
-              "detail": "Reconstruction Finance Corporation, Hoover Dam, and Smoot-Hawley tariff backlash"
+              "title": "Reconstruction Finance Corporation, Hoover Dam, and Smoot-Hawley tariff backlash",
+              "detail": "Reconstruction Finance Corporation, Hoover Dam, and Smoot-Hawley tariff backlash",
+              "dateTag": "1929–1933",
+              "lessonIndex": 8,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Reconstruction Finance Corporation, Hoover Dam, and Smoot-Hawley tariff backlash\"?",
+              "facts": [
+                "In 1930, Hoover signed the Smoot-Hawley tariff , raising US taxes on foreign imports to record highs to protect domestic factories and farms.",
+                "The fierce Smoot-Hawley tariff backlash struck straight back.",
+                "Specification focus: Reconstruction Finance Corporation, Hoover Dam, and Smoot-Hawley tariff backlash"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Reconstruction Finance Corporation."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Reconstruction Finance Corporation mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Reconstruction Finance Corporation with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Reconstruction Finance Corporation"
             },
             {
               "id": "f3_3_a3",
-              "title": "Bonus Army march (1932), MacArthur crackdown, and FDR’s ",
-              "detail": "Bonus Army march (1932), MacArthur crackdown, and FDR’s landslide victory"
+              "title": "Bonus Army march (1932), MacArthur crackdown, and FDR’s landslide victory",
+              "detail": "Bonus Army march (1932), MacArthur crackdown, and FDR’s landslide victory",
+              "dateTag": "1929–1933",
+              "lessonIndex": 8,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Bonus Army march (1932), MacArthur crackdown, and FDR’s landslide victory\"?",
+              "facts": [
+                "In summer 1932, twenty thousand First World War veterans staged the Bonus Army march on Washington D.",
+                "Ordering General Douglas MacArthur to clear one street, Hoover watched in shock as the MacArthur crackdown sent tanks, cavalry, and tear gas burning the Anacostia camp.",
+                "Specification focus: Bonus Army march (1932), MacArthur crackdown, and FDR’s landslide victory"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Bonus Army march."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Bonus Army march mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Bonus Army march with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Bonus Army march"
             }
           ]
         }
@@ -348,18 +1053,96 @@
           "anchors": [
             {
               "id": "f4_1_a1",
-              "title": "FDR’s fireside chats, Bank Holiday, Emergency Banking Ac",
-              "detail": "FDR’s fireside chats, Bank Holiday, Emergency Banking Act, and restored trust"
+              "title": "FDR’s fireside chats, Bank Holiday, Emergency Banking Act, and restored trust",
+              "detail": "FDR’s fireside chats, Bank Holiday, Emergency Banking Act, and restored trust",
+              "dateTag": "1933–1941",
+              "lessonIndex": 9,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"FDR’s fireside chats, Bank Holiday, Emergency Banking Act, and restored trust\"?",
+              "facts": [
+                "FDR’s calm Sunday fireside chats on family radios restored trust, returning over a billion dollars in deposits within weeks.",
+                "Congress rushed through the Emergency Banking Act so inspectors reopened only sound banks backed by federal loans, calming panicked queues swiftly.",
+                "Specification focus: FDR’s fireside chats, Bank Holiday, Emergency Banking Act, and restored trust"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing FDR’s fireside chats."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why FDR’s fireside chats mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on FDR’s fireside chats with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "FDR’s fireside chats"
             },
             {
               "id": "f4_1_a2",
-              "title": "Alphabet Agencies: CCC, AAA, NRA, PWA, and Tennessee Val",
-              "detail": "Alphabet Agencies: CCC, AAA, NRA, PWA, and Tennessee Valley Authority (TVA)"
+              "title": "Alphabet Agencies: CCC, AAA, NRA, PWA, and Tennessee Valley Authority (TVA)",
+              "detail": "Alphabet Agencies: CCC, AAA, NRA, PWA, and Tennessee Valley Authority (TVA)",
+              "dateTag": "1933–1941",
+              "lessonIndex": 9,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Alphabet Agencies: CCC, AAA, NRA, PWA, and Tennessee Valley Authority (TVA)\"?",
+              "facts": [
+                "Covering seven poverty-stricken states ruined by floods and barren farms, the Tennessee Valley Authority (TVA) built twenty-one giant hydroelectric dams.",
+                "To combat mass despair, FDR launched famous Alphabet Agencies .",
+                "Specification focus: Alphabet Agencies: CCC, AAA, NRA, PWA, and Tennessee Valley Authority (TVA)"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Alphabet Agencies."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Alphabet Agencies mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Alphabet Agencies with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Alphabet Agencies"
             },
             {
               "id": "f4_1_a3",
-              "title": "Relief, recovery, and reform aims helping millions find ",
-              "detail": "Relief, recovery, and reform aims helping millions find temporary work"
+              "title": "Relief, recovery, and reform aims helping millions find temporary work",
+              "detail": "Relief, recovery, and reform aims helping millions find temporary work",
+              "dateTag": "1933–1941",
+              "lessonIndex": 9,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Relief, recovery, and reform aims helping millions find temporary work\"?",
+              "facts": [
+                "Urgent relief fed the hungry while helping millions find temporary work quickly.",
+                "Together, the Hundred Days balanced three aims: relief, recovery, and reform .",
+                "Specification focus: Relief, recovery, and reform aims helping millions find temporary work"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Relief."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Relief mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Relief with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Relief"
             }
           ]
         },
@@ -375,18 +1158,96 @@
           "anchors": [
             {
               "id": "f4_2_a1",
-              "title": "WPA, Wagner Act trade-union rights, and 1935 Social Secu",
-              "detail": "WPA, Wagner Act trade-union rights, and 1935 Social Security Act pensions"
+              "title": "WPA, Wagner Act trade-union rights, and 1935 Social Security Act pensions",
+              "detail": "WPA, Wagner Act trade-union rights, and 1935 Social Security Act pensions",
+              "dateTag": "1933–1941",
+              "lessonIndex": 10,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"WPA, Wagner Act trade-union rights, and 1935 Social Security Act pensions\"?",
+              "facts": [
+                "Meanwhile, the 1935 Social Security Act launched America’s first federal old-age pensions and unemployment insurance, though early exclusions left out farmhands and domestic maids.",
+                "The Wagner Act protected trade-union rights to bargain collectively without boss retaliation.",
+                "Specification focus: WPA, Wagner Act trade-union rights, and 1935 Social Security Act pensions"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing WPA."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why WPA mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on WPA with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "WPA"
             },
             {
               "id": "f4_2_a2",
-              "title": "Opposition from Republicans, big business, Huey Long, an",
-              "detail": "Opposition from Republicans, big business, Huey Long, and Father Coughlin"
+              "title": "Opposition from Republicans, big business, Huey Long, and Father Coughlin",
+              "detail": "Opposition from Republicans, big business, Huey Long, and Father Coughlin",
+              "dateTag": "1933–1941",
+              "lessonIndex": 10,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Opposition from Republicans, big business, Huey Long, and Father Coughlin\"?",
+              "facts": [
+                "Pressure from Long, Coughlin, and Townsend drove Roosevelt sharply leftwards to secure voters through the landmark 1935 Social Security Act.",
+                "Still, harsh opposition from big business persisted: wealthy factory owners accused Roosevelt of trampling property rights and encouraging socialist unrest.",
+                "Specification focus: Opposition from Republicans, big business, Huey Long, and Father Coughlin"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Opposition Republicans."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Opposition Republicans mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Opposition Republicans with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Opposition Republicans"
             },
             {
               "id": "f4_2_a3",
-              "title": "Supreme Court clashes, Schechter case, and FDR’s failed ",
-              "detail": "Supreme Court clashes, Schechter case, and FDR’s failed court-packing plan"
+              "title": "Supreme Court clashes, Schechter case, and FDR’s failed court-packing plan",
+              "detail": "Supreme Court clashes, Schechter case, and FDR’s failed court-packing plan",
+              "dateTag": "1933–1941",
+              "lessonIndex": 10,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Supreme Court clashes, Schechter case, and FDR’s failed court-packing plan\"?",
+              "facts": [
+                "Furious, FDR floated his failed court-packing plan in 1937 to add up to six younger judges over age seventy.",
+                "Supreme Court clashes soon struck down the AAA too, threatening the entire New Deal.",
+                "Specification focus: Supreme Court clashes, Schechter case, and FDR’s failed court-packing plan"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Supreme Court clashes."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Supreme Court clashes mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Supreme Court clashes with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Supreme Court clashes"
             }
           ]
         },
@@ -402,18 +1263,96 @@
           "anchors": [
             {
               "id": "f4_3_a1",
-              "title": "Job gains versus ongoing unemployment, 1937 recession, a",
-              "detail": "Job gains versus ongoing unemployment, 1937 recession, and slow farm recovery"
+              "title": "Job gains versus ongoing unemployment, 1937 recession, and slow farm recovery",
+              "detail": "Job gains versus ongoing unemployment, 1937 recession, and slow farm recovery",
+              "dateTag": "1933–1941",
+              "lessonIndex": 11,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Job gains versus ongoing unemployment, 1937 recession, and slow farm recovery\"?",
+              "facts": [
+                "Measuring job gains versus ongoing unemployment exposes clear limits.",
+                "Meanwhile, slow farm recovery meant small sharecroppers and Dust Bowl tenants stayed impoverished long after wealthier farm owners cashed AAA cheques.",
+                "Specification focus: Job gains versus ongoing unemployment, 1937 recession, and slow farm recovery"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Job gains versus."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Job gains versus mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Job gains versus with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Job gains versus"
             },
             {
               "id": "f4_3_a2",
-              "title": "Mixed impact on women, African Americans, Native America",
-              "detail": "Mixed impact on women, African Americans, Native Americans, and industrial unions"
+              "title": "Mixed impact on women, African Americans, Native Americans, and industrial unions",
+              "detail": "Mixed impact on women, African Americans, Native Americans, and industrial unions",
+              "dateTag": "1933–1941",
+              "lessonIndex": 11,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Mixed impact on women, African Americans, Native Americans, and industrial unions\"?",
+              "facts": [
+                "Commissioner John Collier’s 1934 Indian Reorganization Act ended forced land allotment and encouraged Native Americans to revive tribal councils, languages, and schools—the “Indian New Deal.",
+                "For African Americans , 200,000 gained CCC and WPA jobs, and advisor Mary McLeod Bethune led Roosevelt’s influential “Black Cabinet” promoting youth opportunities.",
+                "Specification focus: Mixed impact on women, African Americans, Native Americans, and industrial unions"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Mixed impact women."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Mixed impact women mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Mixed impact women with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Mixed impact women"
             },
             {
               "id": "f4_3_a3",
-              "title": "Lend-Lease, war production, and Second World War finally",
-              "detail": "Lend-Lease, war production, and Second World War finally ending the Depression"
+              "title": "Lend-Lease, war production, and Second World War finally ending the Depression",
+              "detail": "Lend-Lease, war production, and Second World War finally ending the Depression",
+              "dateTag": "1933–1941",
+              "lessonIndex": 11,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Lend-Lease, war production, and Second World War finally ending the Depression\"?",
+              "facts": [
+                "By March 1941, Roosevelt’s Lend-Lease Act sent billions in ships, tanks, and food to Allies fighting Nazi Germany.",
+                "On 7 December 1941, Japan bombed Pearl Harbor, pulling the United States directly into the Second World War .",
+                "Specification focus: Lend-Lease, war production, and Second World War finally ending the Depression"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Lend-Lease."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Lend-Lease mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Lend-Lease with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Lend-Lease"
             }
           ]
         }

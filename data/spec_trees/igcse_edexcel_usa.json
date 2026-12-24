@@ -5,7 +5,10 @@
   "courseTitle": "The USA, 1918–41",
   "examDateBoundary": "1918–1941 (Syllabus 2027–2029)",
   "disclaimer": "Independent educational resource aligned to Pearson Edexcel International GCSE History (4HI1) — not endorsed by Pearson.",
-  "nonExaminedContextNote": "Zero SPaG marks are awarded on Pearson Edexcel International GCSE History (4HI1) Papers 1 and 2.",
+  "nonExaminedContextNote": {
+    "badge": "Edexcel IGCSE Scope & Zero-SPaG Rule",
+    "summary": "Zero SPaG marks are awarded on Pearson Edexcel International GCSE History (4HI1) Papers 1 and 2."
+  },
   "rescueTop10": [
     {
       "year": "1920s",
@@ -79,12 +82,64 @@
             {
               "id": "f1_1_a1",
               "title": "Mass production, car industry, credit, and consumer boom",
-              "detail": "Mass production, car industry, credit, and consumer boom"
+              "detail": "Mass production, car industry, credit, and consumer boom",
+              "dateTag": "1918–1929",
+              "lessonIndex": 0,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Mass production, car industry, credit, and consumer boom\"?",
+              "facts": [
+                "Rising consumer spending powered factories to hire more staff, keeping the boom spinning upward.",
+                "Hire purchase credit let families “buy now and pay later” in small monthly chunks—funding nearly three-quarters of all cars and radios sold by 1929.",
+                "Specification focus: Mass production, car industry, credit, and consumer boom"
+              ],
+              "examLens": {
+                "lensType": "Edexcel IGCSE 4HI1 Paper 2 Investigation (4HI1/02 Opt A3 · Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Q(a) Describe Two Features (6m)",
+                    "text": "Give two distinct, well-supported features of Mass production with dates or named examples."
+                  },
+                  {
+                    "label": "Q(b) Cross-Referencing Sources (8m)",
+                    "text": "Compare how far two sources support a claim on Mass production, weighing content and provenance."
+                  },
+                  {
+                    "label": "Q(c) 16-Mark Source + Context Essay",
+                    "text": "Use sources alongside precise own knowledge to evaluate a historical judgement on Mass production (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Mass production"
             },
             {
               "id": "f1_1_a2",
               "title": "Changing role of women, flappers, and cinema",
-              "detail": "Changing role of women, flappers, and cinema"
+              "detail": "Changing role of women, flappers, and cinema",
+              "dateTag": "1918–1929",
+              "lessonIndex": 0,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Changing role of women, flappers, and cinema\"?",
+              "facts": [
+                "Meanwhile, the 1922 Fordney-McCumber tariff placed steep duties on foreign imports, shielding American manufacturers and domestic profits from cheaper European competition throughout the decade.",
+                "Hire purchase credit let families “buy now and pay later” in small monthly chunks—funding nearly three-quarters of all cars and radios sold by 1929.",
+                "Specification focus: Changing role of women, flappers, and cinema"
+              ],
+              "examLens": {
+                "lensType": "Edexcel IGCSE 4HI1 Paper 2 Investigation (4HI1/02 Opt A3 · Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Q(a) Describe Two Features (6m)",
+                    "text": "Give two distinct, well-supported features of Changing role women with dates or named examples."
+                  },
+                  {
+                    "label": "Q(b) Cross-Referencing Sources (8m)",
+                    "text": "Compare how far two sources support a claim on Changing role women, weighing content and provenance."
+                  },
+                  {
+                    "label": "Q(c) 16-Mark Source + Context Essay",
+                    "text": "Use sources alongside precise own knowledge to evaluate a historical judgement on Changing role women (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Changing role women"
             }
           ]
         }
@@ -109,13 +164,65 @@
           "anchors": [
             {
               "id": "f2_1_a1",
-              "title": "Farmers, Black Americans, Red Scare, Ku Klux Klan, and i",
-              "detail": "Farmers, Black Americans, Red Scare, Ku Klux Klan, and immigration quotas"
+              "title": "Farmers, Black Americans, Red Scare, Ku Klux Klan, and immigration quotas",
+              "detail": "Farmers, Black Americans, Red Scare, Ku Klux Klan, and immigration quotas",
+              "dateTag": "1918–1929",
+              "lessonIndex": 2,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Farmers, Black Americans, Red Scare, Ku Klux Klan, and immigration quotas\"?",
+              "facts": [
+                "Black musicians migrating north brought vibrant new music that named the decade the Jazz Age .",
+                "Families owning over ten million sets by 1929 listened together to jazz, comedies, boxing matches, news, and adverts—building America’s first shared national culture.",
+                "Specification focus: Farmers, Black Americans, Red Scare, Ku Klux Klan, and immigration quotas"
+              ],
+              "examLens": {
+                "lensType": "Edexcel IGCSE 4HI1 Paper 2 Investigation (4HI1/02 Opt A3 · Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Q(a) Describe Two Features (6m)",
+                    "text": "Give two distinct, well-supported features of Farmers with dates or named examples."
+                  },
+                  {
+                    "label": "Q(b) Cross-Referencing Sources (8m)",
+                    "text": "Compare how far two sources support a claim on Farmers, weighing content and provenance."
+                  },
+                  {
+                    "label": "Q(c) 16-Mark Source + Context Essay",
+                    "text": "Use sources alongside precise own knowledge to evaluate a historical judgement on Farmers (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Farmers"
             },
             {
               "id": "f2_1_a2",
               "title": "Prohibition, speakeasies, and organised crime",
-              "detail": "Prohibition, speakeasies, and organised crime"
+              "detail": "Prohibition, speakeasies, and organised crime",
+              "dateTag": "1918–1929",
+              "lessonIndex": 2,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Prohibition, speakeasies, and organised crime\"?",
+              "facts": [
+                "Families owning over ten million sets by 1929 listened together to jazz, comedies, boxing matches, news, and adverts—building America’s first shared national culture.",
+                "Silent stars like Charlie Chaplin and Clara Bow dazzled crowds before 1927’s The Jazz Singer launched sound talkies , transforming film into a giant industry.",
+                "Specification focus: Prohibition, speakeasies, and organised crime"
+              ],
+              "examLens": {
+                "lensType": "Edexcel IGCSE 4HI1 Paper 2 Investigation (4HI1/02 Opt A3 · Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Q(a) Describe Two Features (6m)",
+                    "text": "Give two distinct, well-supported features of Prohibition with dates or named examples."
+                  },
+                  {
+                    "label": "Q(b) Cross-Referencing Sources (8m)",
+                    "text": "Compare how far two sources support a claim on Prohibition, weighing content and provenance."
+                  },
+                  {
+                    "label": "Q(c) 16-Mark Source + Context Essay",
+                    "text": "Use sources alongside precise own knowledge to evaluate a historical judgement on Prohibition (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Prohibition"
             }
           ]
         }
@@ -141,12 +248,64 @@
             {
               "id": "f3_1_a1",
               "title": "Wall Street Crash causes and immediate effects",
-              "detail": "Wall Street Crash causes and immediate effects"
+              "detail": "Wall Street Crash causes and immediate effects",
+              "dateTag": "1929–1933",
+              "lessonIndex": 4,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Wall Street Crash causes and immediate effects\"?",
+              "facts": [
+                "Horror peaked at the St Valentine’s Day Massacre in February 1929, when gunmen disguised as police shot dead seven unarmed rival gang members against a garage wall.",
+                "Powerful religious temperance groups —led by the Anti-Saloon League and the Women’s Christian Temperance Union, or WCTU —blamed alcohol for poverty, street violence, and broken families.",
+                "Specification focus: Wall Street Crash causes and immediate effects"
+              ],
+              "examLens": {
+                "lensType": "Edexcel IGCSE 4HI1 Paper 2 Investigation (4HI1/02 Opt A3 · Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Q(a) Describe Two Features (6m)",
+                    "text": "Give two distinct, well-supported features of Wall Street Crash with dates or named examples."
+                  },
+                  {
+                    "label": "Q(b) Cross-Referencing Sources (8m)",
+                    "text": "Compare how far two sources support a claim on Wall Street Crash, weighing content and provenance."
+                  },
+                  {
+                    "label": "Q(c) 16-Mark Source + Context Essay",
+                    "text": "Use sources alongside precise own knowledge to evaluate a historical judgement on Wall Street Crash (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Wall Street Crash"
             },
             {
               "id": "f3_1_a2",
-              "title": "Unemployment, Hoovervilles, Bonus Marchers, and 1932 ele",
-              "detail": "Unemployment, Hoovervilles, Bonus Marchers, and 1932 election"
+              "title": "Unemployment, Hoovervilles, Bonus Marchers, and 1932 election",
+              "detail": "Unemployment, Hoovervilles, Bonus Marchers, and 1932 election",
+              "dateTag": "1929–1933",
+              "lessonIndex": 4,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Unemployment, Hoovervilles, Bonus Marchers, and 1932 election\"?",
+              "facts": [
+                "Momentum culminated in 1919 with the Eighteenth Amendment , outlawing the manufacture, sale, and transport of intoxicating liquor nationwide.",
+                "Passed alongside it, the Volstead Act enforced the dry ban from January 1920—optimistically hailed across dry rural America as the “Noble Experiment”.",
+                "Specification focus: Unemployment, Hoovervilles, Bonus Marchers, and 1932 election"
+              ],
+              "examLens": {
+                "lensType": "Edexcel IGCSE 4HI1 Paper 2 Investigation (4HI1/02 Opt A3 · Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Q(a) Describe Two Features (6m)",
+                    "text": "Give two distinct, well-supported features of Unemployment with dates or named examples."
+                  },
+                  {
+                    "label": "Q(b) Cross-Referencing Sources (8m)",
+                    "text": "Compare how far two sources support a claim on Unemployment, weighing content and provenance."
+                  },
+                  {
+                    "label": "Q(c) 16-Mark Source + Context Essay",
+                    "text": "Use sources alongside precise own knowledge to evaluate a historical judgement on Unemployment (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Unemployment"
             }
           ]
         }
@@ -172,12 +331,64 @@
             {
               "id": "f4_1_a1",
               "title": "Hundred Days, AAA, CCC, NRA, and TVA",
-              "detail": "Hundred Days, AAA, CCC, NRA, and TVA"
+              "detail": "Hundred Days, AAA, CCC, NRA, and TVA",
+              "dateTag": "1933–1941",
+              "lessonIndex": 7,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Hundred Days, AAA, CCC, NRA, and TVA\"?",
+              "facts": [
+                "Between 1929 and 1933, over five thousand bank collapses swept America.",
+                "By early 1933, more than 12 million unemployed Americans—one worker in four—roamed streets searching for any shift, while pay for those still employed dropped sharply.",
+                "Specification focus: Hundred Days, AAA, CCC, NRA, and TVA"
+              ],
+              "examLens": {
+                "lensType": "Edexcel IGCSE 4HI1 Paper 2 Investigation (4HI1/02 Opt A3 · Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Q(a) Describe Two Features (6m)",
+                    "text": "Give two distinct, well-supported features of Hundred Days with dates or named examples."
+                  },
+                  {
+                    "label": "Q(b) Cross-Referencing Sources (8m)",
+                    "text": "Compare how far two sources support a claim on Hundred Days, weighing content and provenance."
+                  },
+                  {
+                    "label": "Q(c) 16-Mark Source + Context Essay",
+                    "text": "Use sources alongside precise own knowledge to evaluate a historical judgement on Hundred Days (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Hundred Days"
             },
             {
               "id": "f4_1_a2",
               "title": "WPA, Social Security Act, and impact on recovery",
-              "detail": "WPA, Social Security Act, and impact on recovery"
+              "detail": "WPA, Social Security Act, and impact on recovery",
+              "dateTag": "1933–1941",
+              "lessonIndex": 7,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"WPA, Social Security Act, and impact on recovery\"?",
+              "facts": [
+                "Instead of easy recovery, crowded migrant camps met newcomers with hostile police and starvation wages.",
+                "Between 1929 and 1933, over five thousand bank collapses swept America.",
+                "Specification focus: WPA, Social Security Act, and impact on recovery"
+              ],
+              "examLens": {
+                "lensType": "Edexcel IGCSE 4HI1 Paper 2 Investigation (4HI1/02 Opt A3 · Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Q(a) Describe Two Features (6m)",
+                    "text": "Give two distinct, well-supported features of WPA with dates or named examples."
+                  },
+                  {
+                    "label": "Q(b) Cross-Referencing Sources (8m)",
+                    "text": "Compare how far two sources support a claim on WPA, weighing content and provenance."
+                  },
+                  {
+                    "label": "Q(c) 16-Mark Source + Context Essay",
+                    "text": "Use sources alongside precise own knowledge to evaluate a historical judgement on WPA (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "WPA"
             }
           ]
         }
@@ -202,8 +413,34 @@
           "anchors": [
             {
               "id": "f5_1_a1",
-              "title": "Supreme Court, Liberty League, Huey Long, Father Coughli",
-              "detail": "Supreme Court, Liberty League, Huey Long, Father Coughlin, and Francis Townsend"
+              "title": "Supreme Court, Liberty League, Huey Long, Father Coughlin, and Francis Townsend",
+              "detail": "Supreme Court, Liberty League, Huey Long, Father Coughlin, and Francis Townsend",
+              "dateTag": "1933–1941",
+              "lessonIndex": 9,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Supreme Court, Liberty League, Huey Long, Father Coughlin, and Francis Townsend\"?",
+              "facts": [
+                "Farm incomes doubled by 1937, yet critics slammed destroying food while hungry families queued outside soup kitchens.",
+                "By late 1934, millions found temporary work through federal grants, stopping despair from turning into revolution.",
+                "Specification focus: Supreme Court, Liberty League, Huey Long, Father Coughlin, and Francis Townsend"
+              ],
+              "examLens": {
+                "lensType": "Edexcel IGCSE 4HI1 Paper 2 Investigation (4HI1/02 Opt A3 · Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Q(a) Describe Two Features (6m)",
+                    "text": "Give two distinct, well-supported features of Supreme Court with dates or named examples."
+                  },
+                  {
+                    "label": "Q(b) Cross-Referencing Sources (8m)",
+                    "text": "Compare how far two sources support a claim on Supreme Court, weighing content and provenance."
+                  },
+                  {
+                    "label": "Q(c) 16-Mark Source + Context Essay",
+                    "text": "Use sources alongside precise own knowledge to evaluate a historical judgement on Supreme Court (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Supreme Court"
             }
           ]
         }

@@ -424,7 +424,8 @@
         "Championed Vietnamese self-determination internationally before later serving as Vice President of unified Vietnam."
       ],
       "significance": "Gave southern Vietnamese anti-war revolutionaries an articulate female diplomatic voice on the world stage.",
-      "exam_distinction": "Contrast Nguyễn Thị Bình’s insistence on sovereignty against Washington’s claim of “Peace with Honor”."
+      "exam_distinction": "Contrast Nguyễn Thị Bình’s insistence on sovereignty against Washington’s claim of “Peace with Honor”.",
+      "monogram": "NB"
     }
   ],
   "lessons": [
@@ -479,7 +480,9 @@
           "image": "/images/aqa_conflict_asia/atlas/era_1_korea_1950_1953.svg",
           "image_alt": "Reference Map of the Korean Peninsula showing the 38th parallel, Pyongyang, Seoul, Inchon, Pusan, Chosin Reservoir and Yalu River.",
           "caption": "Reference Map: Korea’s 1945 division along the 38th parallel and the main flashpoints of the 1950–1953 Korean War.",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "Partition at the 38th Parallel",
+          "act_title": "Partition at the 38th Parallel"
         },
         {
           "id": "aqa_conflict_asia_l1_s2",
@@ -499,7 +502,9 @@
           "image_alt": "Mao Zedong proclaiming the People’s Republic of China in Beijing on 1 October 1949.",
           "caption": "Mao Zedong proclaiming the People’s Republic of China (1 October 1949), reshaping power across East Asia.",
           "image_align": "left",
-          "pair_bridge": "US-backed Rhee rally vs Soviet-backed Kim portrait"
+          "pair_bridge": "US-backed Rhee rally vs Soviet-backed Kim portrait",
+          "theme_heading": "Kim Il Sung Versus Syngman Rhee",
+          "act_title": "Kim Il Sung Versus Syngman Rhee"
         },
         {
           "id": "aqa_conflict_asia_l1_s3",
@@ -548,7 +553,9 @@
             ],
             "placement": "stage",
             "prose_hash": "0ef092b366a1"
-          }
+          },
+          "theme_heading": "Chinese Revolution and Domino Theory",
+          "act_title": "Chinese Revolution and Domino Theory"
         },
         {
           "id": "aqa_conflict_asia_l1_s4",
@@ -567,7 +574,9 @@
           "image": "/images/aqa_conflict_asia/l01_b4_mao_stalin_moscow_1950.jpg",
           "image_alt": "Mao Zedong and Joseph Stalin together in Moscow during Sino-Soviet talks, 1949–1950.",
           "caption": "Mao Zedong and Joseph Stalin in Moscow (winter 1949–1950), sealing the Sino-Soviet pact that shaped East Asia.",
-          "image_align": "left"
+          "image_align": "left",
+          "theme_heading": "Stalin and Mao Back Kim’s Plan",
+          "act_title": "Stalin and Mao Back Kim’s Plan"
         },
         {
           "id": "aqa_conflict_asia_l1_s5",
@@ -612,7 +621,9 @@
             "outcome": "Seoul fell in three days, forcing President Truman to commit US air, sea and land forces.",
             "discussion_prompt": "Did local Korean nationalism or superpower Cold War rivalry play the bigger role in starting the war?",
             "prose_hash": "b57a5b99b344"
-          }
+          },
+          "theme_heading": "June 1950 Invasion Across the Line",
+          "act_title": "June 1950 Invasion Across the Line"
         }
       ],
       "workbook_stages": [
@@ -2005,7 +2016,9 @@
           "text": "<p><span class=\"para-ref\">[1.1]</span> News of the invasion reached President <strong>Harry S. Truman</strong> in June 1950 as Washington scrambled to respond. Remembering how failed appeasement of Hitler had sparked world war, Truman vowed South Korea would not fall to communism. At the United Nations, US ambassador Warren Austin immediately blamed Moscow for backing the surprise assault.</p><p><span class=\"para-ref\">[1.2]</span> Normally, the Soviet Union would have blocked any UN military action using its Security Council veto. However, the Soviet envoy was staging a <strong>boycott</strong> because the Council refused to seat Mao’s communist China. That fateful walkout allowed Washington to pass <strong>Resolution 83</strong> swiftly, condemning aggression and assembling troops from sixteen UN member states.</p>",
           "content": "<p><span class=\"para-ref\">[1.1]</span> News of the invasion reached President <strong>Harry S. Truman</strong> in June 1950 as Washington scrambled to respond. Remembering how failed appeasement of Hitler had sparked world war, Truman vowed South Korea would not fall to communism. At the United Nations, US ambassador Warren Austin immediately blamed Moscow for backing the surprise assault.</p><p><span class=\"para-ref\">[1.2]</span> Normally, the Soviet Union would have blocked any UN military action using its Security Council veto. However, the Soviet envoy was staging a <strong>boycott</strong> because the Council refused to seat Mao’s communist China. That fateful walkout allowed Washington to pass <strong>Resolution 83</strong> swiftly, condemning aggression and assembling troops from sixteen UN member states.</p>",
           "level_4": "Moscow’s UN boycott let Truman pass Resolution 83 in June 1950 for a 16-nation coalition.",
-          "prose_hash": "e1b67d0aba"
+          "prose_hash": "e1b67d0aba",
+          "theme_heading": "Truman and the Soviet UN Boycott",
+          "act_title": "Truman and the Soviet UN Boycott"
         },
         {
           "id": "aqa_conflict_asia_l2_s2",
@@ -2025,7 +2038,9 @@
           "image_alt": "US Ambassador Warren Austin holding up a captured Soviet submachine gun at the UN Security Council in 1950.",
           "caption": "US envoy Warren Austin showing a captured Soviet gun at the UN Security Council (1950) to argue Moscow armed Pyongyang.",
           "image_align": "left",
-          "pair_bridge": "Naktong river struggle vs UN coalition mandate"
+          "pair_bridge": "Naktong river struggle vs UN coalition mandate",
+          "theme_heading": "Holdout Behind the Pusan Perimeter",
+          "act_title": "Holdout Behind the Pusan Perimeter"
         },
         {
           "id": "aqa_conflict_asia_l2_s3",
@@ -2070,7 +2085,9 @@
             "discussion_prompt": "Why did Inchon’s success tempt Washington to abandon pure containment for rollback?",
             "placement": "stage",
             "prose_hash": "ab139858ac83"
-          }
+          },
+          "theme_heading": "MacArthur’s Gamble at Inchon",
+          "act_title": "MacArthur’s Gamble at Inchon"
         },
         {
           "id": "aqa_conflict_asia_l2_s4",
@@ -2089,7 +2106,9 @@
           "image": "/images/aqa_conflict_asia/l02_b4_korean_refugees_1951.jpg",
           "image_alt": "Long lines of Korean civilian refugees carrying belongings across snow in 1950–1951.",
           "caption": "Korean civilian refugees trudging southwards through snow with bundled goods as front lines swept across Korea.",
-          "image_align": "left"
+          "image_align": "left",
+          "theme_heading": "Civilian Hardship and Crossing North",
+          "act_title": "Civilian Hardship and Crossing North"
         },
         {
           "id": "aqa_conflict_asia_l2_s5",
@@ -2134,7 +2153,9 @@
             ],
             "discussion_prompt": "Was crossing the 38th parallel in October 1950 an avoidable blunder or an understandable gamble?",
             "prose_hash": "7408c8afd7ae"
-          }
+          },
+          "theme_heading": "Pushing North to the Yalu River",
+          "act_title": "Pushing North to the Yalu River"
         }
       ],
       "workbook_stages": [
@@ -3520,7 +3541,9 @@
           "text": "<p><span class=\"para-ref\">[1.1]</span> As UN columns approached the Yalu River in October 1950, <strong>Mao Zedong</strong> feared American bases would threaten Manchuria, China’s vital industrial belt. Fresh from victory in China’s civil war, Mao dreaded a hostile foreign army standing right on his border. Truman sending the US Seventh Fleet near Taiwan only deepened Beijing’s alarm.</p><p><span class=\"para-ref\">[1.2]</span> Determined to defend China’s frontier, Mao deployed the <strong>People’s Volunteer Army (PVA)</strong> under veteran marshal <strong>Peng Dehuai</strong>. Calling these soldiers volunteers helped Beijing avoid a formal declaration of war against the USA. Shielded overhead by fast Soviet MiG-15 jets, Peng’s disciplined armies slipped quietly into North Korea in October 1950.</p>",
           "content": "<p><span class=\"para-ref\">[1.1]</span> As UN columns approached the Yalu River in October 1950, <strong>Mao Zedong</strong> feared American bases would threaten Manchuria, China’s vital industrial belt. Fresh from victory in China’s civil war, Mao dreaded a hostile foreign army standing right on his border. Truman sending the US Seventh Fleet near Taiwan only deepened Beijing’s alarm.</p><p><span class=\"para-ref\">[1.2]</span> Determined to defend China’s frontier, Mao deployed the <strong>People’s Volunteer Army (PVA)</strong> under veteran marshal <strong>Peng Dehuai</strong>. Calling these soldiers volunteers helped Beijing avoid a formal declaration of war against the USA. Shielded overhead by fast Soviet MiG-15 jets, Peng’s disciplined armies slipped quietly into North Korea in October 1950.</p>",
           "level_4": "Mao Zedong sent Peng Dehuai’s PVA to Korea in 1950 to shield Manchuria’s industry and avoid formal war.",
-          "prose_hash": "a1ad7ae7b8"
+          "prose_hash": "a1ad7ae7b8",
+          "theme_heading": "Why Mao Sent China Into Korea",
+          "act_title": "Why Mao Sent China Into Korea"
         },
         {
           "id": "aqa_conflict_asia_l3_s2",
@@ -3539,7 +3562,9 @@
           "image": "/images/aqa_conflict_asia/l03_b2_chinese_pva_korea_1950.jpg",
           "image_alt": "Chinese People’s Volunteer Army troops advancing amidst smoke during Korean operations, c. 1951.",
           "caption": "Soldiers of China’s People’s Volunteer Army in Korea (c. 1951), whose night marches negated US air power.",
-          "image_align": "left"
+          "image_align": "left",
+          "theme_heading": "Bugles at Chosin and UN Retreat",
+          "act_title": "Bugles at Chosin and UN Retreat"
         },
         {
           "id": "aqa_conflict_asia_l3_s3",
@@ -3585,7 +3610,9 @@
             "placement": "stage",
             "prose_hash": "91645f9eac8e"
           },
-          "pair_bridge": "Five-star US prestige vs stealthy PVA ambush"
+          "pair_bridge": "Five-star US prestige vs stealthy PVA ambush",
+          "theme_heading": "Limited War Versus Total Escalation",
+          "act_title": "Limited War Versus Total Escalation"
         },
         {
           "id": "aqa_conflict_asia_l3_s4",
@@ -3617,7 +3644,9 @@
               "image": "/images/aqa_conflict_asia/l04_banner_panmunjom_armistice_1953.jpg",
               "caption": "Trilingual signature page of the 27 July 1953 Korean War Armistice signed at Panmunjom."
             }
-          ]
+          ],
+          "theme_heading": "MacArthur Goes Over Truman’s Head",
+          "act_title": "MacArthur Goes Over Truman’s Head"
         },
         {
           "id": "aqa_conflict_asia_l3_s5",
@@ -3662,7 +3691,9 @@
             ],
             "discussion_prompt": "Why is Truman’s dismissal of MacArthur judged much more favourably today than in April 1951?",
             "prose_hash": "0add713f3e55"
-          }
+          },
+          "theme_heading": "Truman Sacks MacArthur in April 1951",
+          "act_title": "Truman Sacks MacArthur in April 1951"
         }
       ],
       "workbook_stages": [
@@ -5052,7 +5083,9 @@
           "image_alt": "Ruined brick buildings and rubble in Pyongyang following heavy US aerial bombing in 1951.",
           "caption": "Ruined buildings in Pyongyang (1951) after heavy US aerial bombing flattened North Korean towns and factories.",
           "image_align": "right",
-          "pair_bridge": "Panmunjom ceasefire signatures vs flattened Korean cities"
+          "pair_bridge": "Panmunjom ceasefire signatures vs flattened Korean cities",
+          "theme_heading": "Grinding Stalemate and Air Devastation",
+          "act_title": "Grinding Stalemate and Air Devastation"
         },
         {
           "id": "aqa_conflict_asia_l4_s2",
@@ -5067,7 +5100,9 @@
           "text": "<p><span class=\"para-ref\">[2.1]</span> Armistice negotiations opened in July 1951 and soon moved into wooden huts and tents at <strong>Panmunjom</strong> near the front line. Envoys quickly accepted a ceasefire border close to existing trench lines. Despite that early step, <strong>peace talks</strong> stalled painfully for two bitter years while front-line soldiers kept dying nearby.</p><p><span class=\"para-ref\">[2.2]</span> The stubborn deadlock centred on fierce disputes over thousands of <strong>prisoners of war (POWs)</strong> held by both sides. Nearly half of northern and Chinese captives rejected returning home under communist rule. Truman demanded free choice through <strong>voluntary repatriation</strong>, while Beijing insisted every captive return, turning talks into global propaganda.</p>",
           "content": "<p><span class=\"para-ref\">[2.1]</span> Armistice negotiations opened in July 1951 and soon moved into wooden huts and tents at <strong>Panmunjom</strong> near the front line. Envoys quickly accepted a ceasefire border close to existing trench lines. Despite that early step, <strong>peace talks</strong> stalled painfully for two bitter years while front-line soldiers kept dying nearby.</p><p><span class=\"para-ref\">[2.2]</span> The stubborn deadlock centred on fierce disputes over thousands of <strong>prisoners of war (POWs)</strong> held by both sides. Nearly half of northern and Chinese captives rejected returning home under communist rule. Truman demanded free choice through <strong>voluntary repatriation</strong>, while Beijing insisted every captive return, turning talks into global propaganda.</p>",
           "level_4": "Panmunjom peace talks stalled for two years over disputes over prisoners of war and voluntary repatriation.",
-          "prose_hash": "778e0b048e"
+          "prose_hash": "778e0b048e",
+          "theme_heading": "Deadlock at Panmunjom Over POWs",
+          "act_title": "Deadlock at Panmunjom Over POWs"
         },
         {
           "id": "aqa_conflict_asia_l4_s3",
@@ -5086,7 +5121,9 @@
           "image": "/images/aqa_conflict_asia/l04_s2_korean_pow_exchange_1953.jpg",
           "image_alt": "Guard ships and military police at Inchon harbour during Korean War prisoner exchanges, 1953.",
           "caption": "Guard units overseeing Korean War prisoner of war exchanges near ships at Inchon harbour in 1953.",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "Eisenhower and the Death of Stalin",
+          "act_title": "Eisenhower and the Death of Stalin"
         },
         {
           "id": "aqa_conflict_asia_l4_s4",
@@ -5101,7 +5138,9 @@
           "text": "<p><span class=\"para-ref\">[4.1]</span> On <strong>27 July 1953</strong>, UN, North Korean and Chinese commanders signed the <strong>July 1953 Armistice</strong> inside the village of Panmunjom. Syngman Rhee furiously refused to sign because Korea remained bitterly divided along the front line. Under Operation Big Switch, neutral inspectors checked captives’ wishes, and most reluctant prisoners settled in Taiwan or South Korea.</p><p><span class=\"para-ref\">[4.2]</span> Heavy guns fell silent along a fortified four-kilometre <strong>Demilitarised Zone (DMZ)</strong> running close to the 38th parallel. Concrete watchtowers, barbed-wire fences and dense minefields separated both rival Korean states permanently. Because neither side signed a formal peace treaty afterwards, North and South Korea remained technically at war for decades.</p>",
           "content": "<p><span class=\"para-ref\">[4.1]</span> On <strong>27 July 1953</strong>, UN, North Korean and Chinese commanders signed the <strong>July 1953 Armistice</strong> inside the village of Panmunjom. Syngman Rhee furiously refused to sign because Korea remained bitterly divided along the front line. Under Operation Big Switch, neutral inspectors checked captives’ wishes, and most reluctant prisoners settled in Taiwan or South Korea.</p><p><span class=\"para-ref\">[4.2]</span> Heavy guns fell silent along a fortified four-kilometre <strong>Demilitarised Zone (DMZ)</strong> running close to the 38th parallel. Concrete watchtowers, barbed-wire fences and dense minefields separated both rival Korean states permanently. Because neither side signed a formal peace treaty afterwards, North and South Korea remained technically at war for decades.</p>",
           "level_4": "The 27 July 1953 Armistice stopped fighting along the DMZ without a formal peace treaty.",
-          "prose_hash": "d1c9606eee"
+          "prose_hash": "d1c9606eee",
+          "theme_heading": "The July 1953 Armistice at Panmunjom",
+          "act_title": "The July 1953 Armistice at Panmunjom"
         },
         {
           "id": "aqa_conflict_asia_l4_s5",
@@ -5142,7 +5181,9 @@
             "discussion_prompt": "Did the 1953 Armistice represent a victory for containment or a costly stalemate for all sides?",
             "prose_hash": "2c326f2e1734"
           },
-          "pair_bridge": "Divided family trauma vs Truman rearmament triumph"
+          "pair_bridge": "Divided family trauma vs Truman rearmament triumph",
+          "theme_heading": "Human Cost and Cold War Impact",
+          "act_title": "Human Cost and Cold War Impact"
         }
       ],
       "workbook_stages": [
@@ -6515,7 +6556,9 @@
           "image": "/images/aqa_conflict_asia/l05_b1_dien_bien_phu_1954.jpg",
           "image_alt": "Captured French Union troops marching into Viet Minh captivity after Dien Bien Phu, May 1954.",
           "caption": "Defeated French Union soldiers marching out of Dien Bien Phu under Viet Minh guard in May 1954.",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "French Defeat at Dien Bien Phu",
+          "act_title": "French Defeat at Dien Bien Phu"
         },
         {
           "id": "aqa_conflict_asia_l5_s2",
@@ -6566,7 +6609,9 @@
             "discussion_prompt": "Why did US financial support fail to make Ngo Dinh Diem popular with ordinary peasants?",
             "placement": "stage",
             "prose_hash": "18f86e7006cb"
-          }
+          },
+          "theme_heading": "The 1954 Geneva Conference Split",
+          "act_title": "The 1954 Geneva Conference Split"
         },
         {
           "id": "aqa_conflict_asia_l5_s3",
@@ -6586,7 +6631,9 @@
           "image_alt": "President Dwight D. Eisenhower welcoming South Vietnamese President Ngo Dinh Diem in May 1957.",
           "caption": "President Eisenhower greeting Ngo Dinh Diem in Washington (May 1957), cementing US financial and advisory aid.",
           "image_align": "right",
-          "pair_bridge": "US domino warning vs Geneva election promise"
+          "pair_bridge": "US domino warning vs Geneva election promise",
+          "theme_heading": "Domino Theory and Cancelled Elections",
+          "act_title": "Domino Theory and Cancelled Elections"
         },
         {
           "id": "aqa_conflict_asia_l5_s4",
@@ -6601,7 +6648,9 @@
           "text": "<p><span class=\"para-ref\">[4.1]</span> Supported by one billion dollars in US financial aid and nine hundred <strong>US military advisers</strong>, Diem built an unpopular regime in Saigon. His government relied on rigged votes, harsh censorship and brutal repression. His brother <strong>Ngo Dinh Nhu</strong> ran secret police who arrested and beat suspected opponents without fair trial.</p><p><span class=\"para-ref\">[4.2]</span> Religious favouritism deepened public anger across South Vietnam. Diem promoted fellow wealthy Catholics while banning traditional rites for the seventy per cent <strong>Buddhist</strong> majority. He also reversed Viet Minh land reforms, handing village farms back to rich landlords. Furious southern peasants began turning towards open armed revolt.</p>",
           "content": "<p><span class=\"para-ref\">[4.1]</span> Supported by one billion dollars in US financial aid and nine hundred <strong>US military advisers</strong>, Diem built an unpopular regime in Saigon. His government relied on rigged votes, harsh censorship and brutal repression. His brother <strong>Ngo Dinh Nhu</strong> ran secret police who arrested and beat suspected opponents without fair trial.</p><p><span class=\"para-ref\">[4.2]</span> Religious favouritism deepened public anger across South Vietnam. Diem promoted fellow wealthy Catholics while banning traditional rites for the seventy per cent <strong>Buddhist</strong> majority. He also reversed Viet Minh land reforms, handing village farms back to rich landlords. Furious southern peasants began turning towards open armed revolt.</p>",
           "level_4": "US financial aid and military advisers propped up Diem’s unpopular regime in South Vietnam as landlords angered peasants.",
-          "prose_hash": "32fed535bc"
+          "prose_hash": "32fed535bc",
+          "theme_heading": "Diem’s Unpopular Regime in the South",
+          "act_title": "Diem’s Unpopular Regime in the South"
         },
         {
           "id": "aqa_conflict_asia_l5_s5",
@@ -6650,7 +6699,9 @@
             ],
             "discussion_prompt": "Was the birth of the Vietcong mainly directed from North Vietnam or caused by Diem’s own misrule?",
             "prose_hash": "6dac9c6aba18"
-          }
+          },
+          "theme_heading": "Birth of the Vietcong in 1960",
+          "act_title": "Birth of the Vietcong in 1960"
         }
       ],
       "workbook_stages": [
@@ -8039,7 +8090,9 @@
           "text": "<p><span class=\"para-ref\">[1.1]</span> Young Cold War president <strong>John F. Kennedy</strong> feared looking weak after tense stand-offs over Berlin and Cuba. He ordered a steep expansion of <strong>US military advisers</strong> in South Vietnam, raising numbers from 900 to <strong>16,000</strong> by 1963. American crews flew helicopters and trained South Vietnamese units without declaring war. Kennedy vowed no more Asian nations would fall.</p><p><span class=\"para-ref\">[1.2]</span> In 1962, Kennedy backed the <strong>Strategic Hamlet Program</strong> to isolate Vietcong insurgents from rural villagers. Troops forced farming families into fenced, barbed-wire camps watched by Saigon guards, far from rebel patrols. Tearing peasants from ancestral village graves provoked fierce resentment and pushed fresh recruits into NLF ranks.</p>",
           "content": "<p><span class=\"para-ref\">[1.1]</span> Young Cold War president <strong>John F. Kennedy</strong> feared looking weak after tense stand-offs over Berlin and Cuba. He ordered a steep expansion of <strong>US military advisers</strong> in South Vietnam, raising numbers from 900 to <strong>16,000</strong> by 1963. American crews flew helicopters and trained South Vietnamese units without declaring war. Kennedy vowed no more Asian nations would fall.</p><p><span class=\"para-ref\">[1.2]</span> In 1962, Kennedy backed the <strong>Strategic Hamlet Program</strong> to isolate Vietcong insurgents from rural villagers. Troops forced farming families into fenced, barbed-wire camps watched by Saigon guards, far from rebel patrols. Tearing peasants from ancestral village graves provoked fierce resentment and pushed fresh recruits into NLF ranks.</p>",
           "level_4": "Kennedy led a 16,000-strong expansion of US advisers while Strategic Hamlets angered villagers.",
-          "prose_hash": "2edfa5e64e"
+          "prose_hash": "2edfa5e64e",
+          "theme_heading": "Kennedy’s Advisers and Strategic Hamlets",
+          "act_title": "Kennedy’s Advisers and Strategic Hamlets"
         },
         {
           "id": "aqa_conflict_asia_l6_s2",
@@ -8059,7 +8112,9 @@
           "image_alt": "South Vietnamese troops amidst smoke outside Viet Nam Quoc Tu pagoda during the 1963 Buddhist Crisis.",
           "caption": "Armed troops outside a Saigon pagoda during the 1963 Buddhist Crisis that destroyed Diem’s US support.",
           "image_align": "left",
-          "pair_bridge": "Hue Buddhist protest vs Cable 243 green light"
+          "pair_bridge": "Hue Buddhist protest vs Cable 243 green light",
+          "theme_heading": "The 1963 Buddhist Crisis and Diem’s Fall",
+          "act_title": "The 1963 Buddhist Crisis and Diem’s Fall"
         },
         {
           "id": "aqa_conflict_asia_l6_s3",
@@ -8108,7 +8163,9 @@
             "discussion_prompt": "Did Washington slide into Vietnam step by step, or did LBJ deliberately cross the line in 1964–1965?",
             "placement": "stage",
             "prose_hash": "322fab73fa63"
-          }
+          },
+          "theme_heading": "The August 1964 Gulf of Tonkin Incident",
+          "act_title": "The August 1964 Gulf of Tonkin Incident"
         },
         {
           "id": "aqa_conflict_asia_l6_s4",
@@ -8127,7 +8184,9 @@
           "image": "/images/aqa_conflict_asia/l06_b4_lbj_tonkin_resolution_1964.jpg",
           "image_alt": "President Lyndon B. Johnson signing the Gulf of Tonkin Resolution at the White House in August 1964.",
           "caption": "President Lyndon B. Johnson signing the Gulf of Tonkin Resolution (10 August 1964).",
-          "image_align": "left"
+          "image_align": "left",
+          "theme_heading": "The Gulf of Tonkin Resolution",
+          "act_title": "The Gulf of Tonkin Resolution"
         },
         {
           "id": "aqa_conflict_asia_l6_s5",
@@ -8180,7 +8239,9 @@
             ],
             "discussion_prompt": "Why did raising US troop numbers from 900 to 536,000 still fail to defeat the Vietcong by 1968?",
             "prose_hash": "d8dd462d34d5"
-          }
+          },
+          "theme_heading": "Rolling Thunder and Da Nang Marines",
+          "act_title": "Rolling Thunder and Da Nang Marines"
         }
       ],
       "workbook_stages": [
@@ -9578,7 +9639,9 @@
           "image": "/images/aqa_conflict_asia/l07_b1_cu_chi_tunnel_1967.jpg",
           "image_alt": "A US Army tunnel rat soldier peering down a narrow Vietcong tunnel shaft in 1967.",
           "caption": "An American soldier inspecting a narrow Vietcong tunnel shaft in the Cu Chi area during 1967 sweeps.",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "Vietcong Guerrilla Warfare and Tunnels",
+          "act_title": "Vietcong Guerrilla Warfare and Tunnels"
         },
         {
           "id": "aqa_conflict_asia_l7_s2",
@@ -9598,7 +9661,9 @@
           "image_alt": "North Vietnamese supply teams pushing heavily loaded bicycles along the Ho Chi Minh Trail.",
           "caption": "Transport teams pushing loaded bicycles along the Ho Chi Minh Trail past American bombs.",
           "image_align": "left",
-          "pair_bridge": "Night trail clinic diary vs Vietcong village code"
+          "pair_bridge": "Night trail clinic diary vs Vietcong village code",
+          "theme_heading": "Peasant Support and the Ho Chi Minh Trail",
+          "act_title": "Peasant Support and the Ho Chi Minh Trail"
         },
         {
           "id": "aqa_conflict_asia_l7_s3",
@@ -9666,7 +9731,9 @@
             "placement": "stage",
             "prose_hash": "8597098ddbcf"
           },
-          "pair_bridge": "Wounded patrol soldier vs Westmoreland attrition boast"
+          "pair_bridge": "Wounded patrol soldier vs Westmoreland attrition boast",
+          "theme_heading": "Search and Destroy and Zippo Raids",
+          "act_title": "Search and Destroy and Zippo Raids"
         },
         {
           "id": "aqa_conflict_asia_l7_s4",
@@ -9685,7 +9752,9 @@
           "image": "/images/aqa_conflict_asia/l07_b4_agent_orange_c123.jpg",
           "image_alt": "Four US C-123 planes spraying chemical defoliant over forest in Operation Ranch Hand.",
           "caption": "US aircraft spraying Agent Orange over forested valleys in South Vietnam.",
-          "image_align": "left"
+          "image_align": "left",
+          "theme_heading": "Rolling Thunder, Napalm and Agent Orange",
+          "act_title": "Rolling Thunder, Napalm and Agent Orange"
         },
         {
           "id": "aqa_conflict_asia_l7_s5",
@@ -9725,7 +9794,9 @@
             ],
             "discussion_prompt": "What could Dr Đặng Thùy Trâm’s wartime diary teach Westmoreland that body-count charts missed?",
             "prose_hash": "744b702d8059"
-          }
+          },
+          "theme_heading": "Dr Đặng Thùy Trâm and Lived Endurance",
+          "act_title": "Dr Đặng Thùy Trâm and Lived Endurance"
         }
       ],
       "workbook_stages": [
@@ -11093,7 +11164,9 @@
           "text": "<p><span class=\"para-ref\">[1.1]</span> Before dawn on <strong>31 January 1968</strong>, US optimism shattered across South Vietnam’s cities. Earlier, <strong>General Vo Nguyen Giap</strong> besieged remote <strong>Khe Sanh</strong> to draw American forces away from populated centres. Breaking the lunar New Year truce, 70,000 Vietcong and North Vietnamese troops attacked over one hundred towns and bases.</p><p><span class=\"para-ref\">[1.2]</span> This sudden <strong>Tet Offensive</strong> stunned Washington immediately. Nineteen fighters blasted into Saigon’s <strong>US Embassy</strong> compound while television cameras filmed fierce fighting live. Further north in ancient <strong>Hue</strong>, communist forces held the imperial citadel for twenty-five brutal days. They executed thousands before US Marines retook the ruined city.</p>",
           "content": "<p><span class=\"para-ref\">[1.1]</span> Before dawn on <strong>31 January 1968</strong>, US optimism shattered across South Vietnam’s cities. Earlier, <strong>General Vo Nguyen Giap</strong> besieged remote <strong>Khe Sanh</strong> to draw American forces away from populated centres. Breaking the lunar New Year truce, 70,000 Vietcong and North Vietnamese troops attacked over one hundred towns and bases.</p><p><span class=\"para-ref\">[1.2]</span> This sudden <strong>Tet Offensive</strong> stunned Washington immediately. Nineteen fighters blasted into Saigon’s <strong>US Embassy</strong> compound while television cameras filmed fierce fighting live. Further north in ancient <strong>Hue</strong>, communist forces held the imperial citadel for twenty-five brutal days. They executed thousands before US Marines retook the ruined city.</p>",
           "level_4": "On 31 January 1968 the Tet Offensive saw 70,000 fighters hit 100+ towns including Saigon’s US Embassy and Hue.",
-          "prose_hash": "7f54dec2c8"
+          "prose_hash": "7f54dec2c8",
+          "theme_heading": "Surprise Attacks Across South Vietnam",
+          "act_title": "Surprise Attacks Across South Vietnam"
         },
         {
           "id": "aqa_conflict_asia_l8_s2",
@@ -11112,7 +11185,9 @@
           "image": "/images/aqa_conflict_asia/l08_s1_tet_saigon_embassy_1968.jpg",
           "image_alt": "US Military Police and reporters outside the Saigon US Embassy after the 31 January 1968 attack.",
           "caption": "Guards and reporters outside the Saigon US Embassy following the 31 January 1968 Tet raid.",
-          "image_align": "left"
+          "image_align": "left",
+          "theme_heading": "Heavy Vietcong Losses Yet Media Shockwave",
+          "act_title": "Heavy Vietcong Losses Yet Media Shockwave"
         },
         {
           "id": "aqa_conflict_asia_l8_s3",
@@ -11165,7 +11240,9 @@
             "discussion_prompt": "Did television lose the Vietnam War for Washington, or did it simply reveal realities officials tried to hide?",
             "placement": "stage",
             "prose_hash": "0fa13ec67e97"
-          }
+          },
+          "theme_heading": "Walter Cronkite and Johnson Steps Down",
+          "act_title": "Walter Cronkite and Johnson Steps Down"
         },
         {
           "id": "aqa_conflict_asia_l8_s4",
@@ -11185,7 +11262,9 @@
           "image_alt": "President Lyndon B. Johnson speaking on TV on 31 March 1968 to withdraw from the race.",
           "caption": "President Lyndon B. Johnson on 31 March 1968 announcing partial bombing halts and his decision not to seek re-election.",
           "image_align": "left",
-          "pair_bridge": "Survivor ditch testimony vs Haeberle burning-hut photo"
+          "pair_bridge": "Survivor ditch testimony vs Haeberle burning-hut photo",
+          "theme_heading": "Tragedy at My Lai on 16 March 1968",
+          "act_title": "Tragedy at My Lai on 16 March 1968"
         },
         {
           "id": "aqa_conflict_asia_l8_s5",
@@ -11231,7 +11310,9 @@
             "discussion_prompt": "Why did My Lai shock Americans more deeply than bombing cities from 30,000 feet?",
             "prose_hash": "d39660107c12"
           },
-          "pair_bridge": "Hugh Thompson rescue vs Peers Inquiry aerial proof"
+          "pair_bridge": "Hugh Thompson rescue vs Peers Inquiry aerial proof",
+          "theme_heading": "Hugh Thompson’s Rescue and 1969 Exposure",
+          "act_title": "Hugh Thompson’s Rescue and 1969 Exposure"
         }
       ],
       "workbook_stages": [
@@ -12630,7 +12711,9 @@
               "image": "/images/aqa_conflict_asia/l10_s1_draft_lottery_1969.jpg",
               "caption": "Televised 1 December 1969 U.S. Selective Service draft lottery capsule drum."
             }
-          ]
+          ],
+          "theme_heading": "Nixon, Kissinger and Peace With Honour",
+          "act_title": "Nixon, Kissinger and Peace With Honour"
         },
         {
           "id": "aqa_conflict_asia_l9_s2",
@@ -12693,7 +12776,9 @@
             "discussion_prompt": "Did Vietnamisation truly move towards peace, or merely shift casualties onto Vietnamese and Cambodians?",
             "placement": "stage",
             "prose_hash": "278f97a2f250"
-          }
+          },
+          "theme_heading": "Vietnamisation: Drawdown and ARVN Buildup",
+          "act_title": "Vietnamisation: Drawdown and ARVN Buildup"
         },
         {
           "id": "aqa_conflict_asia_l9_s3",
@@ -12708,7 +12793,9 @@
           "text": "<p><span class=\"para-ref\">[3.1]</span> Even as Nixon brought US troops home, he ordered secret bombing to scare Hanoi and disrupt enemy supplies. Believing Vietcong bases hid inside neutral <strong>Cambodia</strong>, he approved <strong>Operation Menu</strong> in March 1969. Waves of B-52 bombers struck across the border to shatter communist shelters before ARVN fought alone.</p><p><span class=\"para-ref\">[3.2]</span> Officers faked flight logs so neither voters nor Congress learned about the secret raids. Altogether, 3,600 attacks dropped 110,000 tons of bombs across neutral Cambodian villages. Instead of sealing the border, heavy bombing devastated rural farms. Widespread anger drove frightened peasants straight towards Pol Pot’s brutal <strong>Khmer Rouge</strong> movement.</p>",
           "content": "<p><span class=\"para-ref\">[3.1]</span> Even as Nixon brought US troops home, he ordered secret bombing to scare Hanoi and disrupt enemy supplies. Believing Vietcong bases hid inside neutral <strong>Cambodia</strong>, he approved <strong>Operation Menu</strong> in March 1969. Waves of B-52 bombers struck across the border to shatter communist shelters before ARVN fought alone.</p><p><span class=\"para-ref\">[3.2]</span> Officers faked flight logs so neither voters nor Congress learned about the secret raids. Altogether, 3,600 attacks dropped 110,000 tons of bombs across neutral Cambodian villages. Instead of sealing the border, heavy bombing devastated rural farms. Widespread anger drove frightened peasants straight towards Pol Pot’s brutal <strong>Khmer Rouge</strong> movement.</p>",
           "level_4": "Secret 1969 Operation Menu bombing hit Cambodia with 110,000 tons and strengthened the Khmer Rouge.",
-          "prose_hash": "33e5dae19b"
+          "prose_hash": "33e5dae19b",
+          "theme_heading": "Secret Bombing of Cambodia",
+          "act_title": "Secret Bombing of Cambodia"
         },
         {
           "id": "aqa_conflict_asia_l9_s4",
@@ -12728,7 +12815,9 @@
           "image_alt": "US Air Force B-52 bombers taking off during Operation Linebacker II in December 1972.",
           "caption": "US Air Force B-52 bombers lifting off for Operation Linebacker II strikes (December 1972).",
           "image_align": "left",
-          "pair_bridge": "Cambodian bombing trauma vs Lam Son 719 retreat"
+          "pair_bridge": "Cambodian bombing trauma vs Lam Son 719 retreat",
+          "theme_heading": "Invasions of Cambodia and Laos",
+          "act_title": "Invasions of Cambodia and Laos"
         },
         {
           "id": "aqa_conflict_asia_l9_s5",
@@ -12791,7 +12880,9 @@
             ],
             "discussion_prompt": "Did Linebacker bombing or Beijing/Moscow diplomacy do more to bring North Vietnam back to the Paris table?",
             "prose_hash": "d4d0620747a5"
-          }
+          },
+          "theme_heading": "Madman Theory, China, USSR and Linebacker",
+          "act_title": "Madman Theory, China, USSR and Linebacker"
         }
       ],
       "workbook_stages": [
@@ -14180,7 +14271,9 @@
           "image": "/images/aqa_conflict_asia/l10_b1_vvaw_veterans_protest_1971.jpg",
           "image_alt": "Members of Vietnam Veterans Against the War speaking at a large rally in Washington, 1971.",
           "caption": "Veterans addressing large crowds in Washington (April 1971) during Vietnam Veterans Against the War marches.",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "Television and the Fulbright Hearings",
+          "act_title": "Television and the Fulbright Hearings"
         },
         {
           "id": "aqa_conflict_asia_l10_s2",
@@ -14199,7 +14292,9 @@
           "image": "/images/aqa_conflict_asia/l10_b2_draft_lottery_protest_1967.jpg",
           "image_alt": "Young US men checking selective service exemptions at a 1967 draft counselling centre.",
           "caption": "Youths reviewing conscription exemptions at a 1967 anti-draft centre.",
-          "image_align": "left"
+          "image_align": "left",
+          "theme_heading": "Draft Inequality, Civil Rights and Muhammad Ali",
+          "act_title": "Draft Inequality, Civil Rights and Muhammad Ali"
         },
         {
           "id": "aqa_conflict_asia_l10_s3",
@@ -14215,7 +14310,9 @@
           "content": "<p><span class=\"para-ref\">[3.1]</span> Angered by Nixon’s April 1970 Cambodia raid, student strikes closed four hundred colleges across the USA. After protesters torched the army training hut at Ohio’s <strong>Kent State University</strong>, the state governor deployed armed <strong>National Guard</strong> troops. Tense campus protests escalated quickly as frightened young soldiers faced shouting crowds.</p><p><span class=\"para-ref\">[3.2]</span> At noon on <strong>4 May 1970</strong>, Guardsmen suddenly turned and fired sixty-seven rifle rounds in thirteen seconds. The Kent State shootings left four unarmed students dead and nine wounded, shocking the whole country. Eleven days later, police shot dead two Black students at <strong>Jackson State</strong> College in Mississippi during fresh unrest.</p>",
           "level_4": "On 4 May 1970 the Kent State University shootings by National Guardsmen killed four unarmed students.",
           "prose_hash": "264e8a8f40",
-          "pair_bridge": "Hard-Hat worker rally vs May 4 student poster"
+          "pair_bridge": "Hard-Hat worker rally vs May 4 student poster",
+          "theme_heading": "Kent State University Shootings (May 1970)",
+          "act_title": "Kent State University Shootings (May 1970)"
         },
         {
           "id": "aqa_conflict_asia_l10_s4",
@@ -14259,7 +14356,9 @@
             ],
             "discussion_prompt": "Did Kent State and the Pentagon Papers force Nixon out of Vietnam, or did protests take years to stop the war?",
             "prose_hash": "af40b6310011"
-          }
+          },
+          "theme_heading": "The Pentagon Papers Expose Decades of Deceit",
+          "act_title": "The Pentagon Papers Expose Decades of Deceit"
         },
         {
           "id": "aqa_conflict_asia_l10_s5",
@@ -14305,7 +14404,9 @@
             "discussion_prompt": "Why could anti-war protesters lose the 1972 election yet still help win the battle to end US fighting?",
             "prose_hash": "ee0cc764602b"
           },
-          "pair_bridge": "Kent State inquiry map vs Silent Majority telegrams"
+          "pair_bridge": "Kent State inquiry map vs Silent Majority telegrams",
+          "theme_heading": "The Silent Majority Divide",
+          "act_title": "The Silent Majority Divide"
         }
       ],
       "workbook_stages": [
@@ -15670,7 +15771,9 @@
           "image": "/images/aqa_conflict_asia/l11_b1_paris_peace_talks_1973.jpg",
           "image_alt": "US and Vietnamese delegates meeting across the green table during 1973 Four-Party talks.",
           "caption": "Four-Party Commission delegates meeting to oversee the 1973 Paris Peace Accords.",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "Four-Party Peace Signing in Paris",
+          "act_title": "Four-Party Peace Signing in Paris"
         },
         {
           "id": "aqa_conflict_asia_l11_s2",
@@ -15685,7 +15788,9 @@
           "text": "<p><span class=\"para-ref\">[2.1]</span> Following the Paris treaty, American bases shut down quickly across the south. The final <strong>withdrawal of US forces</strong> finished on <strong>29 March 1973</strong>, when the last combat units boarded planes out of Saigon. Only a tiny squad of Marine guards stayed behind to protect the American embassy compound.</p><p><span class=\"para-ref\">[2.2]</span> Meanwhile, under <strong>Operation Homecoming</strong>, North Vietnam freed 591 US prisoners of war who returned to cheering crowds on airport tarmacs. Television showed joyful reunions after years of captivity and bitter national conflict. To most American families, Vietnam seemed finished at last, leaving <strong>ARVN</strong> completely alone to defend Saigon.</p>",
           "content": "<p><span class=\"para-ref\">[2.1]</span> Following the Paris treaty, American bases shut down quickly across the south. The final <strong>withdrawal of US forces</strong> finished on <strong>29 March 1973</strong>, when the last combat units boarded planes out of Saigon. Only a tiny squad of Marine guards stayed behind to protect the American embassy compound.</p><p><span class=\"para-ref\">[2.2]</span> Meanwhile, under <strong>Operation Homecoming</strong>, North Vietnam freed 591 US prisoners of war who returned to cheering crowds on airport tarmacs. Television showed joyful reunions after years of captivity and bitter national conflict. To most American families, Vietnam seemed finished at last, leaving <strong>ARVN</strong> completely alone to defend Saigon.</p>",
           "level_4": "The withdrawal of US forces ended on 29 March 1973 as Operation Homecoming freed 591 US prisoners of war.",
-          "prose_hash": "c83bd0d272"
+          "prose_hash": "c83bd0d272",
+          "theme_heading": "Withdrawal of US Forces and Homecoming",
+          "act_title": "Withdrawal of US Forces and Homecoming"
         },
         {
           "id": "aqa_conflict_asia_l11_s3",
@@ -15704,7 +15809,9 @@
           "image": "/images/aqa_conflict_asia/l11_b3_us_troops_leaving_1973.jpg",
           "image_alt": "US troops boarding a charter jet at Saigon airbase to return home in March 1973.",
           "caption": "US soldiers boarding their flight out of Saigon airbase during final withdrawal (March 1973).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "Watergate and Congress Cuts the Purse",
+          "act_title": "Watergate and Congress Cuts the Purse"
         },
         {
           "id": "aqa_conflict_asia_l11_s4",
@@ -15719,7 +15826,9 @@
           "text": "<p><span class=\"para-ref\">[4.1]</span> Testing Washington’s nerve after Nixon quit, North Vietnamese general <strong>Van Tien Dung</strong> seized Phuoc Long near Saigon in January 1975. Not a single US bomber flew in response. Seeing America would stay out, Hanoi launched its full <strong>1975 Spring Offensive</strong> in March, aiming to shatter southern resistance inside fifty-five days.</p><p><span class=\"para-ref\">[4.2]</span> Short of fuel, ammunition and spare parts, poorly led <strong>ARVN</strong> officers abandoned posts while President Thieu issued chaotic retreat orders. Northern tanks swept rapidly through the coastal cities of Hue and Da Nang. Terrified soldiers and civilian families clogged the highways southwards in a desperate scramble for safety.</p>",
           "content": "<p><span class=\"para-ref\">[4.1]</span> Testing Washington’s nerve after Nixon quit, North Vietnamese general <strong>Van Tien Dung</strong> seized Phuoc Long near Saigon in January 1975. Not a single US bomber flew in response. Seeing America would stay out, Hanoi launched its full <strong>1975 Spring Offensive</strong> in March, aiming to shatter southern resistance inside fifty-five days.</p><p><span class=\"para-ref\">[4.2]</span> Short of fuel, ammunition and spare parts, poorly led <strong>ARVN</strong> officers abandoned posts while President Thieu issued chaotic retreat orders. Northern tanks swept rapidly through the coastal cities of Hue and Da Nang. Terrified soldiers and civilian families clogged the highways southwards in a desperate scramble for safety.</p>",
           "level_4": "Seeing zero US strikes after Phuoc Long, Hanoi’s March 1975 Spring Offensive crushed ARVN in 55 days.",
-          "prose_hash": "5d4372c379"
+          "prose_hash": "5d4372c379",
+          "theme_heading": "The 1975 North Vietnamese Spring Offensive",
+          "act_title": "The 1975 North Vietnamese Spring Offensive"
         },
         {
           "id": "aqa_conflict_asia_l11_s5",
@@ -15768,7 +15877,9 @@
             ],
             "discussion_prompt": "Did the 1973 Paris Peace Accords seek real peace, or simply buy Nixon a decent interval before Saigon fell?",
             "prose_hash": "b0ca64f21561"
-          }
+          },
+          "theme_heading": "Operation Frequent Wind and Fall of Saigon",
+          "act_title": "Operation Frequent Wind and Fall of Saigon"
         }
       ],
       "workbook_stages": [
@@ -17157,7 +17268,9 @@
           "content": "<p><span class=\"para-ref\">[1.1]</span> Weighing the conflict, For Washington, Vietnam was a limited Cold War test of containment. For Ho Chi Minh, Giap and crews along the <strong>Ho Chi Minh Trail</strong>, fighting meant national survival. Deep <strong>nationalist commitment</strong> powered a thirty-year struggle for unity. While US troops served 12-month tours, Vietnamese fighters stayed for decades.</p><p><span class=\"para-ref\">[1.2]</span> North Vietnam never fought American firepower alone. Both the Soviet Union and <strong>Chinese supplies</strong> sent missiles, radar, artillery, rifles and vital rice down hidden jungle tracks into South Vietnam. That steady backing helped <strong>Vietcong guerrilla tactics</strong> recover from heavy bombing raids and bleed a superpower dry until US forces withdrew.</p>",
           "level_4": "Nationalist commitment, 30-year Vietcong guerrilla tactics and Chinese supplies fought against 12-month US tours.",
           "prose_hash": "09079caa64",
-          "pair_bridge": "Rolling Thunder air power vs McNamara nationalism admission"
+          "pair_bridge": "Rolling Thunder air power vs McNamara nationalism admission",
+          "theme_heading": "Vietcong Willpower and Communist Backing",
+          "act_title": "Vietcong Willpower and Communist Backing"
         },
         {
           "id": "aqa_conflict_asia_l12_s2",
@@ -17189,7 +17302,9 @@
               "image": "/images/aqa_conflict_asia/l10_s3_may4_student_strike_poster_1970.jpg",
               "caption": "May 4th 1970 student strike silkscreen poster: “Dare to Struggle, Dare to Win!”"
             }
-          ]
+          ],
+          "theme_heading": "Flawed US Tactics and Fragile Saigon Allies",
+          "act_title": "Flawed US Tactics and Fragile Saigon Allies"
         },
         {
           "id": "aqa_conflict_asia_l12_s3",
@@ -17204,7 +17319,9 @@
           "text": "<p><span class=\"para-ref\">[3.1]</span> Fighting Vietnam drained <strong>$168 billion</strong> from the US budget, fuelling inflation while starving vital social reforms at home. Unfair draft rules angered ordinary families, drawing fierce protests from civil rights leaders, Muhammad Ali and student crowds. Growing <strong>home-front opposition</strong> made every extra year harder for presidents to defend.</p><p><span class=\"para-ref\">[3.2]</span> Uncensored television scenes of Tet, <strong>Kent State</strong> and My Lai drove fierce <strong>US media opposition</strong> inside American living rooms. When Daniel Ellsberg leaked the <strong>Pentagon Papers</strong>, voters saw clear proof of official deceit spanning four presidents. By 1973, weary lawmakers stripped the White House war cheque and blocked fresh intervention.</p>",
           "content": "<p><span class=\"para-ref\">[3.1]</span> Fighting Vietnam drained <strong>$168 billion</strong> from the US budget, fuelling inflation while starving vital social reforms at home. Unfair draft rules angered ordinary families, drawing fierce protests from civil rights leaders, Muhammad Ali and student crowds. Growing <strong>home-front opposition</strong> made every extra year harder for presidents to defend.</p><p><span class=\"para-ref\">[3.2]</span> Uncensored television scenes of Tet, <strong>Kent State</strong> and My Lai drove fierce <strong>US media opposition</strong> inside American living rooms. When Daniel Ellsberg leaked the <strong>Pentagon Papers</strong>, voters saw clear proof of official deceit spanning four presidents. By 1973, weary lawmakers stripped the White House war cheque and blocked fresh intervention.</p>",
           "level_4": "Alongside US media opposition, $168 billion cost, Kent State and Pentagon Papers stripped Congress’s backing.",
-          "prose_hash": "a2b7ecce97"
+          "prose_hash": "a2b7ecce97",
+          "theme_heading": "Media Opposition, Protests and Economic Strain",
+          "act_title": "Media Opposition, Protests and Economic Strain"
         },
         {
           "id": "aqa_conflict_asia_l12_s4",
@@ -17278,7 +17395,9 @@
             "discussion_prompt": "If Washington had allowed the 1956 votes or avoided Search and Destroy, could America have succeeded?",
             "placement": "stage",
             "prose_hash": "367042d31d6d"
-          }
+          },
+          "theme_heading": "Weighing the Main Factors for Failure",
+          "act_title": "Weighing the Main Factors for Failure"
         },
         {
           "id": "aqa_conflict_asia_l12_s5",
@@ -17331,7 +17450,9 @@
             ],
             "discussion_prompt": "Comparing Korea (1950–53) and Vietnam (1954–75), why did containment “hold” in Korea yet fail in Vietnam?",
             "prose_hash": "5294014d6e2a"
-          }
+          },
+          "theme_heading": "Human Legacy and the Vietnam Syndrome",
+          "act_title": "Human Legacy and the Vietnam Syndrome"
         }
       ],
       "workbook_stages": [

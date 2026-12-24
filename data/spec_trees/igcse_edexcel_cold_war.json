@@ -5,7 +5,10 @@
   "courseTitle": "A world divided: superpower relations, 1943–72",
   "examDateBoundary": "1943–1972 (Syllabus 2027–2029)",
   "disclaimer": "Independent educational resource aligned to Pearson Edexcel International GCSE History (4HI1) — not endorsed by Pearson.",
-  "nonExaminedContextNote": "Zero SPaG marks are awarded on Pearson Edexcel International GCSE History (4HI1) Papers 1 and 2.",
+  "nonExaminedContextNote": {
+    "badge": "Edexcel IGCSE Scope & Zero-SPaG Rule",
+    "summary": "Zero SPaG marks are awarded on Pearson Edexcel International GCSE History (4HI1) Papers 1 and 2."
+  },
   "rescueTop10": [
     {
       "year": "1943",
@@ -79,12 +82,64 @@
             {
               "id": "f1_1_a1",
               "title": "Ideological differences between capitalism and communism",
-              "detail": "Ideological differences between capitalism and communism"
+              "detail": "Ideological differences between capitalism and communism",
+              "dateTag": "1943–1945",
+              "lessonIndex": 0,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Ideological differences between capitalism and communism\"?",
+              "facts": [
+                "Until then, deep ideological differences had split Britain and the USA from Moscow.",
+                "Western capitalism rested on free votes, private firms, and liberty.",
+                "Specification focus: Ideological differences between capitalism and communism"
+              ],
+              "examLens": {
+                "lensType": "Edexcel IGCSE 4HI1 Paper 1 Depth Study (4HI1/01 Opt 6 · Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Q(a) Impression (6m)",
+                    "text": "Identify the author’s impression on Ideological differences between supported by language/tone and content selection from the extract."
+                  },
+                  {
+                    "label": "Q(b) Explain Two Effects (8m)",
+                    "text": "Explain two distinct consequences of Ideological differences between with precise historical detail."
+                  },
+                  {
+                    "label": "Q(c) 16-Mark Judgement Essay",
+                    "text": "Analyse three factors (including both stimulus bullets plus one of your own) on Ideological differences between and reach a clear judgement (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Ideological differences between"
             },
             {
               "id": "f1_1_a2",
-              "title": "Tehran, Yalta, and Potsdam conferences and rival aims of",
-              "detail": "Tehran, Yalta, and Potsdam conferences and rival aims of Truman and Stalin"
+              "title": "Tehran, Yalta, and Potsdam conferences and rival aims of Truman and Stalin",
+              "detail": "Tehran, Yalta, and Potsdam conferences and rival aims of Truman and Stalin",
+              "dateTag": "1943–1945",
+              "lessonIndex": 0,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Tehran, Yalta, and Potsdam conferences and rival aims of Truman and Stalin\"?",
+              "facts": [
+                "Under heavy security in Iran in November 1943, Churchill, Roosevelt, and Stalin sat round one table for the first time at the Tehran Conference .",
+                "Mid-summit, Labour leader Clement Attlee beat Churchill in Britain’s election and sat beside Truman and Stalin.",
+                "Specification focus: Tehran, Yalta, and Potsdam conferences and rival aims of Truman and Stalin"
+              ],
+              "examLens": {
+                "lensType": "Edexcel IGCSE 4HI1 Paper 1 Depth Study (4HI1/01 Opt 6 · Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Q(a) Impression (6m)",
+                    "text": "Identify the author’s impression on Tehran supported by language/tone and content selection from the extract."
+                  },
+                  {
+                    "label": "Q(b) Explain Two Effects (8m)",
+                    "text": "Explain two distinct consequences of Tehran with precise historical detail."
+                  },
+                  {
+                    "label": "Q(c) 16-Mark Judgement Essay",
+                    "text": "Analyse three factors (including both stimulus bullets plus one of your own) on Tehran and reach a clear judgement (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Tehran"
             }
           ]
         }
@@ -109,13 +164,65 @@
           "anchors": [
             {
               "id": "f2_1_a1",
-              "title": "Soviet satellite states, Iron Curtain speech, Cominform,",
-              "detail": "Soviet satellite states, Iron Curtain speech, Cominform, and Comecon"
+              "title": "Soviet satellite states, Iron Curtain speech, Cominform, and Comecon",
+              "detail": "Soviet satellite states, Iron Curtain speech, Cominform, and Comecon",
+              "dateTag": "1945–1949",
+              "lessonIndex": 2,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Soviet satellite states, Iron Curtain speech, Cominform, and Comecon\"?",
+              "facts": [
+                "Speaking to forty thousand listeners and global radio audiences, Churchill’s Iron Curtain speech sounded an urgent warning.",
+                "Determined never again to let invaders cross Soviet borders, Stalin used the occupying Red Army to build a buffer zone of obedient satellite states.",
+                "Specification focus: Soviet satellite states, Iron Curtain speech, Cominform, and Comecon"
+              ],
+              "examLens": {
+                "lensType": "Edexcel IGCSE 4HI1 Paper 1 Depth Study (4HI1/01 Opt 6 · Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Q(a) Impression (6m)",
+                    "text": "Identify the author’s impression on Soviet satellite states supported by language/tone and content selection from the extract."
+                  },
+                  {
+                    "label": "Q(b) Explain Two Effects (8m)",
+                    "text": "Explain two distinct consequences of Soviet satellite states with precise historical detail."
+                  },
+                  {
+                    "label": "Q(c) 16-Mark Judgement Essay",
+                    "text": "Analyse three factors (including both stimulus bullets plus one of your own) on Soviet satellite states and reach a clear judgement (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Soviet satellite states"
             },
             {
               "id": "f2_1_a2",
-              "title": "Truman Doctrine, Marshall Plan, Berlin Blockade, Airlift",
-              "detail": "Truman Doctrine, Marshall Plan, Berlin Blockade, Airlift, and NATO"
+              "title": "Truman Doctrine, Marshall Plan, Berlin Blockade, Airlift, and NATO",
+              "detail": "Truman Doctrine, Marshall Plan, Berlin Blockade, Airlift, and NATO",
+              "dateTag": "1945–1949",
+              "lessonIndex": 2,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Truman Doctrine, Marshall Plan, Berlin Blockade, Airlift, and NATO\"?",
+              "facts": [
+                "On 5 March 1946 , former British Prime Minister Winston Churchill stepped onto a college stage in Fulton, Missouri, with President Truman sitting quietly behind him.",
+                "Churchill accused Moscow of installing police governments across ancient European capitals—Warsaw, Berlin, Prague, and Budapest—and urged an Anglo-American alliance to halt Soviet power.",
+                "Specification focus: Truman Doctrine, Marshall Plan, Berlin Blockade, Airlift, and NATO"
+              ],
+              "examLens": {
+                "lensType": "Edexcel IGCSE 4HI1 Paper 1 Depth Study (4HI1/01 Opt 6 · Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Q(a) Impression (6m)",
+                    "text": "Identify the author’s impression on Truman Doctrine supported by language/tone and content selection from the extract."
+                  },
+                  {
+                    "label": "Q(b) Explain Two Effects (8m)",
+                    "text": "Explain two distinct consequences of Truman Doctrine with precise historical detail."
+                  },
+                  {
+                    "label": "Q(c) 16-Mark Judgement Essay",
+                    "text": "Analyse three factors (including both stimulus bullets plus one of your own) on Truman Doctrine and reach a clear judgement (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Truman Doctrine"
             }
           ]
         }
@@ -141,12 +248,64 @@
             {
               "id": "f3_1_a1",
               "title": "Nuclear arms race, Khrushchev, and peaceful coexistence",
-              "detail": "Nuclear arms race, Khrushchev, and peaceful coexistence"
+              "detail": "Nuclear arms race, Khrushchev, and peaceful coexistence",
+              "dateTag": "1949–1956",
+              "lessonIndex": 4,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Nuclear arms race, Khrushchev, and peaceful coexistence\"?",
+              "facts": [
+                "Worse still for Moscow, Truman moved nuclear-capable B-29 bombers to Britain in July 1948.",
+                "Months later, in August 1949, the USSR detonated its first atomic bomb—ending America’s nuclear monopoly.",
+                "Specification focus: Nuclear arms race, Khrushchev, and peaceful coexistence"
+              ],
+              "examLens": {
+                "lensType": "Edexcel IGCSE 4HI1 Paper 1 Depth Study (4HI1/01 Opt 6 · Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Q(a) Impression (6m)",
+                    "text": "Identify the author’s impression on Nuclear arms race supported by language/tone and content selection from the extract."
+                  },
+                  {
+                    "label": "Q(b) Explain Two Effects (8m)",
+                    "text": "Explain two distinct consequences of Nuclear arms race with precise historical detail."
+                  },
+                  {
+                    "label": "Q(c) 16-Mark Judgement Essay",
+                    "text": "Analyse three factors (including both stimulus bullets plus one of your own) on Nuclear arms race and reach a clear judgement (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Nuclear arms race"
             },
             {
               "id": "f3_1_a2",
               "title": "Warsaw Pact and Hungarian Uprising (1956)",
-              "detail": "Warsaw Pact and Hungarian Uprising (1956)"
+              "detail": "Warsaw Pact and Hungarian Uprising (1956)",
+              "dateTag": "1949–1956",
+              "lessonIndex": 4,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Warsaw Pact and Hungarian Uprising (1956)\"?",
+              "facts": [
+                "NATO shattered America’s historic rule against peacetime European military pacts.",
+                "By early 1948, Allied plans to govern Germany together had completely collapsed.",
+                "Specification focus: Warsaw Pact and Hungarian Uprising (1956)"
+              ],
+              "examLens": {
+                "lensType": "Edexcel IGCSE 4HI1 Paper 1 Depth Study (4HI1/01 Opt 6 · Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Q(a) Impression (6m)",
+                    "text": "Identify the author’s impression on Warsaw Pact Hungarian supported by language/tone and content selection from the extract."
+                  },
+                  {
+                    "label": "Q(b) Explain Two Effects (8m)",
+                    "text": "Explain two distinct consequences of Warsaw Pact Hungarian with precise historical detail."
+                  },
+                  {
+                    "label": "Q(c) 16-Mark Judgement Essay",
+                    "text": "Analyse three factors (including both stimulus bullets plus one of your own) on Warsaw Pact Hungarian and reach a clear judgement (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Warsaw Pact Hungarian"
             }
           ]
         }
@@ -172,17 +331,95 @@
             {
               "id": "f4_1_a1",
               "title": "Berlin Ultimatum, Vienna Summit, and Berlin Wall (1961)",
-              "detail": "Berlin Ultimatum, Vienna Summit, and Berlin Wall (1961)"
+              "detail": "Berlin Ultimatum, Vienna Summit, and Berlin Wall (1961)",
+              "dateTag": "1958–1968",
+              "lessonIndex": 7,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Berlin Ultimatum, Vienna Summit, and Berlin Wall (1961)\"?",
+              "facts": [
+                "Guessing the young president would fold under pressure, Khrushchev shouted threats at the Vienna Summit , reviving his six-month Berlin Ultimatum.",
+                "Neither power wanted nuclear war over Berlin, opening two years of summit meetings from 1959 to 1961.",
+                "Specification focus: Berlin Ultimatum, Vienna Summit, and Berlin Wall (1961)"
+              ],
+              "examLens": {
+                "lensType": "Edexcel IGCSE 4HI1 Paper 1 Depth Study (4HI1/01 Opt 6 · Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Q(a) Impression (6m)",
+                    "text": "Identify the author’s impression on Berlin Ultimatum supported by language/tone and content selection from the extract."
+                  },
+                  {
+                    "label": "Q(b) Explain Two Effects (8m)",
+                    "text": "Explain two distinct consequences of Berlin Ultimatum with precise historical detail."
+                  },
+                  {
+                    "label": "Q(c) 16-Mark Judgement Essay",
+                    "text": "Analyse three factors (including both stimulus bullets plus one of your own) on Berlin Ultimatum and reach a clear judgement (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Berlin Ultimatum"
             },
             {
               "id": "f4_1_a2",
               "title": "Castro, Bay of Pigs, and Cuban Missile Crisis (1962)",
-              "detail": "Castro, Bay of Pigs, and Cuban Missile Crisis (1962)"
+              "detail": "Castro, Bay of Pigs, and Cuban Missile Crisis (1962)",
+              "dateTag": "1958–1968",
+              "lessonIndex": 7,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Castro, Bay of Pigs, and Cuban Missile Crisis (1962)\"?",
+              "facts": [
+                "High over the USSR on 1 May 1960, a Soviet missile downed an American U-2 spy plane flown by Francis Gary Powers.",
+                "Yet borders turned deadly: guards shot 18-year-old bricklayer Peter Fechter in August 1962, leaving him bleeding beside the wire.",
+                "Specification focus: Castro, Bay of Pigs, and Cuban Missile Crisis (1962)"
+              ],
+              "examLens": {
+                "lensType": "Edexcel IGCSE 4HI1 Paper 1 Depth Study (4HI1/01 Opt 6 · Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Q(a) Impression (6m)",
+                    "text": "Identify the author’s impression on Castro supported by language/tone and content selection from the extract."
+                  },
+                  {
+                    "label": "Q(b) Explain Two Effects (8m)",
+                    "text": "Explain two distinct consequences of Castro with precise historical detail."
+                  },
+                  {
+                    "label": "Q(c) 16-Mark Judgement Essay",
+                    "text": "Analyse three factors (including both stimulus bullets plus one of your own) on Castro and reach a clear judgement (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Castro"
             },
             {
               "id": "f4_1_a3",
-              "title": "Prague Spring (1968), Soviet invasion, and Brezhnev Doct",
-              "detail": "Prague Spring (1968), Soviet invasion, and Brezhnev Doctrine"
+              "title": "Prague Spring (1968), Soviet invasion, and Brezhnev Doctrine",
+              "detail": "Prague Spring (1968), Soviet invasion, and Brezhnev Doctrine",
+              "dateTag": "1958–1968",
+              "lessonIndex": 7,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Prague Spring (1968), Soviet invasion, and Brezhnev Doctrine\"?",
+              "facts": [
+                "High over the USSR on 1 May 1960, a Soviet missile downed an American U-2 spy plane flown by Francis Gary Powers.",
+                "On 27 October 1961 at Checkpoint Charlie, US and Soviet tanks glared 100 metres apart until quiet talks pulled them back.",
+                "Specification focus: Prague Spring (1968), Soviet invasion, and Brezhnev Doctrine"
+              ],
+              "examLens": {
+                "lensType": "Edexcel IGCSE 4HI1 Paper 1 Depth Study (4HI1/01 Opt 6 · Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Q(a) Impression (6m)",
+                    "text": "Identify the author’s impression on Prague Spring supported by language/tone and content selection from the extract."
+                  },
+                  {
+                    "label": "Q(b) Explain Two Effects (8m)",
+                    "text": "Explain two distinct consequences of Prague Spring with precise historical detail."
+                  },
+                  {
+                    "label": "Q(c) 16-Mark Judgement Essay",
+                    "text": "Analyse three factors (including both stimulus bullets plus one of your own) on Prague Spring and reach a clear judgement (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Prague Spring"
             }
           ]
         }
@@ -208,12 +445,64 @@
             {
               "id": "f5_1_a1",
               "title": "Hotline, Test Ban Treaty, and Non-Proliferation Treaty",
-              "detail": "Hotline, Test Ban Treaty, and Non-Proliferation Treaty"
+              "detail": "Hotline, Test Ban Treaty, and Non-Proliferation Treaty",
+              "dateTag": "1963–1972",
+              "lessonIndex": 9,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Hotline, Test Ban Treaty, and Non-Proliferation Treaty\"?",
+              "facts": [
+                "Wages stagnated, shops ran short of everyday goods, and students protesting darkness in Prague dormitories were beaten by police in October 1967.",
+                "Alarmed by spreading strikes, the Czechoslovak Communist Party removed Novotný in January 1968 and elected Slovak reformer Alexander Dubček .",
+                "Specification focus: Hotline, Test Ban Treaty, and Non-Proliferation Treaty"
+              ],
+              "examLens": {
+                "lensType": "Edexcel IGCSE 4HI1 Paper 1 Depth Study (4HI1/01 Opt 6 · Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Q(a) Impression (6m)",
+                    "text": "Identify the author’s impression on Hotline supported by language/tone and content selection from the extract."
+                  },
+                  {
+                    "label": "Q(b) Explain Two Effects (8m)",
+                    "text": "Explain two distinct consequences of Hotline with precise historical detail."
+                  },
+                  {
+                    "label": "Q(c) 16-Mark Judgement Essay",
+                    "text": "Analyse three factors (including both stimulus bullets plus one of your own) on Hotline and reach a clear judgement (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Hotline"
             },
             {
               "id": "f5_1_a2",
               "title": "SALT 1 (1972) and Nixon’s visit to China",
-              "detail": "SALT 1 (1972) and Nixon’s visit to China"
+              "detail": "SALT 1 (1972) and Nixon’s visit to China",
+              "dateTag": "1963–1972",
+              "lessonIndex": 9,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"SALT 1 (1972) and Nixon’s visit to China\"?",
+              "facts": [
+                "Most dramatically, Mao’s China—fearing Brezhnev might apply his invasion doctrine against Beijing—drew closer to Washington, reshaping global Cold War diplomacy by 1972.",
+                "Wages stagnated, shops ran short of everyday goods, and students protesting darkness in Prague dormitories were beaten by police in October 1967.",
+                "Specification focus: SALT 1 (1972) and Nixon’s visit to China"
+              ],
+              "examLens": {
+                "lensType": "Edexcel IGCSE 4HI1 Paper 1 Depth Study (4HI1/01 Opt 6 · Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Q(a) Impression (6m)",
+                    "text": "Identify the author’s impression on SALT Nixon’s visit supported by language/tone and content selection from the extract."
+                  },
+                  {
+                    "label": "Q(b) Explain Two Effects (8m)",
+                    "text": "Explain two distinct consequences of SALT Nixon’s visit with precise historical detail."
+                  },
+                  {
+                    "label": "Q(c) 16-Mark Judgement Essay",
+                    "text": "Analyse three factors (including both stimulus bullets plus one of your own) on SALT Nixon’s visit and reach a clear judgement (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "SALT Nixon’s visit"
             }
           ]
         }

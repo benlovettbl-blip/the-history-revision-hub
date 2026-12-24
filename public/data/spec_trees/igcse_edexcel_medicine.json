@@ -5,7 +5,10 @@
   "courseTitle": "Changes in medicine, c1848–c1948",
   "examDateBoundary": "c1848–c1948 (Syllabus 2027–2029)",
   "disclaimer": "Independent educational resource aligned to Pearson Edexcel International GCSE History (4HI1) — not endorsed by Pearson.",
-  "nonExaminedContextNote": "Zero SPaG marks are awarded on Pearson Edexcel International GCSE History (4HI1) Papers 1 and 2.",
+  "nonExaminedContextNote": {
+    "badge": "Edexcel IGCSE Scope & Zero-SPaG Rule",
+    "summary": "Zero SPaG marks are awarded on Pearson Edexcel International GCSE History (4HI1) Papers 1 and 2."
+  },
   "rescueTop10": [
     {
       "year": "1847–54",
@@ -78,13 +81,65 @@
           "anchors": [
             {
               "id": "f1_1_a1",
-              "title": "Barriers to progress, miasma, and James Simpson with chl",
-              "detail": "Barriers to progress, miasma, and James Simpson with chloroform"
+              "title": "Barriers to progress, miasma, and James Simpson with chloroform",
+              "detail": "Barriers to progress, miasma, and James Simpson with chloroform",
+              "dateTag": "1848–1860",
+              "lessonIndex": 0,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Barriers to progress, miasma, and James Simpson with chloroform\"?",
+              "facts": [
+                "In November 1847, Edinburgh professor James Simpson sniffed chemicals after dinner and woke under the table, discovering chloroform .",
+                "Overcoming these barriers required fearless individuals such as James Simpson, Florence Nightingale, and John Snow backed by statistical evidence.",
+                "Specification focus: Barriers to progress, miasma, and James Simpson with chloroform"
+              ],
+              "examLens": {
+                "lensType": "Edexcel IGCSE 4HI1 Paper 2 Breadth Study (4HI1/02 Opt B2 · Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Q(a) Similarity / Difference (6m)",
+                    "text": "Explain two clear ways Barriers progress stayed similar or changed across two time periods."
+                  },
+                  {
+                    "label": "Q(b) Explain Two Causes (8m)",
+                    "text": "Analyse two distinct causes of medical or public-health change linked to Barriers progress."
+                  },
+                  {
+                    "label": "Q(c) 16-Mark Change Essay",
+                    "text": "Weigh how far Barriers progress transformed medicine across 1848–1948 using both stimulus points plus a third factor (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Barriers progress"
             },
             {
               "id": "f1_1_a2",
-              "title": "Florence Nightingale, Edwin Chadwick, 1848 Public Health",
-              "detail": "Florence Nightingale, Edwin Chadwick, 1848 Public Health Act, and John Snow"
+              "title": "Florence Nightingale, Edwin Chadwick, 1848 Public Health Act, and John Snow",
+              "detail": "Florence Nightingale, Edwin Chadwick, 1848 Public Health Act, and John Snow",
+              "dateTag": "1848–1860",
+              "lessonIndex": 0,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Florence Nightingale, Edwin Chadwick, 1848 Public Health Act, and John Snow\"?",
+              "facts": [
+                "Overcoming these barriers required fearless individuals such as James Simpson, Florence Nightingale, and John Snow backed by statistical evidence.",
+                "London doctor John Snow invented a precise inhaler to regulate exact doses, and Queen Victoria praised chloroform during childbirth in 1853.",
+                "Specification focus: Florence Nightingale, Edwin Chadwick, 1848 Public Health Act, and John Snow"
+              ],
+              "examLens": {
+                "lensType": "Edexcel IGCSE 4HI1 Paper 2 Breadth Study (4HI1/02 Opt B2 · Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Q(a) Similarity / Difference (6m)",
+                    "text": "Explain two clear ways Florence Nightingale stayed similar or changed across two time periods."
+                  },
+                  {
+                    "label": "Q(b) Explain Two Causes (8m)",
+                    "text": "Analyse two distinct causes of medical or public-health change linked to Florence Nightingale."
+                  },
+                  {
+                    "label": "Q(c) 16-Mark Change Essay",
+                    "text": "Weigh how far Florence Nightingale transformed medicine across 1848–1948 using both stimulus points plus a third factor (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Florence Nightingale"
             }
           ]
         }
@@ -109,13 +164,65 @@
           "anchors": [
             {
               "id": "f2_1_a1",
-              "title": "Louis Pasteur’s Germ Theory and Robert Koch’s bacteriolo",
-              "detail": "Louis Pasteur’s Germ Theory and Robert Koch’s bacteriology"
+              "title": "Louis Pasteur’s Germ Theory and Robert Koch’s bacteriology",
+              "detail": "Louis Pasteur’s Germ Theory and Robert Koch’s bacteriology",
+              "dateTag": "1860–1875",
+              "lessonIndex": 2,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Louis Pasteur’s Germ Theory and Robert Koch’s bacteriology\"?",
+              "facts": [
+                "Still unable to show invisible germs under microscopes, officials clung to miasma until Pasteur and Koch.",
+                "Although Chadwick wrongly blamed miasma rather than germs, his clean-water remedy worked.",
+                "Specification focus: Louis Pasteur’s Germ Theory and Robert Koch’s bacteriology"
+              ],
+              "examLens": {
+                "lensType": "Edexcel IGCSE 4HI1 Paper 2 Breadth Study (4HI1/02 Opt B2 · Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Q(a) Similarity / Difference (6m)",
+                    "text": "Explain two clear ways Louis Pasteur’s Germ stayed similar or changed across two time periods."
+                  },
+                  {
+                    "label": "Q(b) Explain Two Causes (8m)",
+                    "text": "Analyse two distinct causes of medical or public-health change linked to Louis Pasteur’s Germ."
+                  },
+                  {
+                    "label": "Q(c) 16-Mark Change Essay",
+                    "text": "Weigh how far Louis Pasteur’s Germ transformed medicine across 1848–1948 using both stimulus points plus a third factor (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Louis Pasteur’s Germ"
             },
             {
               "id": "f2_1_a2",
               "title": "Joseph Lister and carbolic acid antiseptics",
-              "detail": "Joseph Lister and carbolic acid antiseptics"
+              "detail": "Joseph Lister and carbolic acid antiseptics",
+              "dateTag": "1860–1875",
+              "lessonIndex": 2,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Joseph Lister and carbolic acid antiseptics\"?",
+              "facts": [
+                "Between 1800 and 1850, Britain’s Industrial Revolution packed millions of rural workers into factory towns like Manchester, Leeds, Liverpool, and London.",
+                "In October 1831, a terrifying new killer landed at Sunderland and swept across Britain: cholera .",
+                "Specification focus: Joseph Lister and carbolic acid antiseptics"
+              ],
+              "examLens": {
+                "lensType": "Edexcel IGCSE 4HI1 Paper 2 Breadth Study (4HI1/02 Opt B2 · Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Q(a) Similarity / Difference (6m)",
+                    "text": "Explain two clear ways Joseph Lister carbolic stayed similar or changed across two time periods."
+                  },
+                  {
+                    "label": "Q(b) Explain Two Causes (8m)",
+                    "text": "Analyse two distinct causes of medical or public-health change linked to Joseph Lister carbolic."
+                  },
+                  {
+                    "label": "Q(c) 16-Mark Change Essay",
+                    "text": "Weigh how far Joseph Lister carbolic transformed medicine across 1848–1948 using both stimulus points plus a third factor (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Joseph Lister carbolic"
             }
           ]
         }
@@ -141,12 +248,64 @@
             {
               "id": "f3_1_a1",
               "title": "Vaccines, Paul Ehrlich, and magic bullets",
-              "detail": "Vaccines, Paul Ehrlich, and magic bullets"
+              "detail": "Vaccines, Paul Ehrlich, and magic bullets",
+              "dateTag": "1875–1905",
+              "lessonIndex": 4,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Vaccines, Paul Ehrlich, and magic bullets\"?",
+              "facts": [
+                "Before 1846, surgery remained a brutal race against agonising pain and fatal shock while strong assistants pinned conscious patients to stained tables.",
+                "Introducing ether in December 1846 proved unconscious surgery worked, yet harsh fumes caused vomiting and threatened deadly explosions beside open Victorian gas lamps.",
+                "Specification focus: Vaccines, Paul Ehrlich, and magic bullets"
+              ],
+              "examLens": {
+                "lensType": "Edexcel IGCSE 4HI1 Paper 2 Breadth Study (4HI1/02 Opt B2 · Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Q(a) Similarity / Difference (6m)",
+                    "text": "Explain two clear ways Vaccines stayed similar or changed across two time periods."
+                  },
+                  {
+                    "label": "Q(b) Explain Two Causes (8m)",
+                    "text": "Analyse two distinct causes of medical or public-health change linked to Vaccines."
+                  },
+                  {
+                    "label": "Q(c) 16-Mark Change Essay",
+                    "text": "Weigh how far Vaccines transformed medicine across 1848–1948 using both stimulus points plus a third factor (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Vaccines"
             },
             {
               "id": "f3_1_a2",
               "title": "1875 Public Health Act, clean water, and slum clearance",
-              "detail": "1875 Public Health Act, clean water, and slum clearance"
+              "detail": "1875 Public Health Act, clean water, and slum clearance",
+              "dateTag": "1875–1905",
+              "lessonIndex": 4,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"1875 Public Health Act, clean water, and slum clearance\"?",
+              "facts": [
+                "Wrapping eleven-year-old Jamie Greenlees’s crushed compound fracture in carbolic-soaked lint healed the boy cleanly without amputation, launching revolutionary carbolic acid antiseptics across surgical wards.",
+                "Clean tiled rooms boiled steel knives inside steam sterilisers at 140°C before every operation.",
+                "Specification focus: 1875 Public Health Act, clean water, and slum clearance"
+              ],
+              "examLens": {
+                "lensType": "Edexcel IGCSE 4HI1 Paper 2 Breadth Study (4HI1/02 Opt B2 · Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Q(a) Similarity / Difference (6m)",
+                    "text": "Explain two clear ways 1875 Public Health stayed similar or changed across two time periods."
+                  },
+                  {
+                    "label": "Q(b) Explain Two Causes (8m)",
+                    "text": "Analyse two distinct causes of medical or public-health change linked to 1875 Public Health."
+                  },
+                  {
+                    "label": "Q(c) 16-Mark Change Essay",
+                    "text": "Weigh how far 1875 Public Health transformed medicine across 1848–1948 using both stimulus points plus a third factor (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "1875 Public Health"
             }
           ]
         }
@@ -171,13 +330,65 @@
           "anchors": [
             {
               "id": "f4_1_a1",
-              "title": "Liberal social reforms (1906–14): school meals, pensions",
-              "detail": "Liberal social reforms (1906–14): school meals, pensions, and National Insurance"
+              "title": "Liberal social reforms (1906–14): school meals, pensions, and National Insurance",
+              "detail": "Liberal social reforms (1906–14): school meals, pensions, and National Insurance",
+              "dateTag": "1905–1920",
+              "lessonIndex": 7,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Liberal social reforms (1906–14): school meals, pensions, and National Insurance\"?",
+              "facts": [
+                "Winning a 1906 election landslide amid rising Labour pressure, New Liberals David Lloyd George and Winston Churchill passed the Liberal Social Reforms (1906–11) .",
+                "The 1906 Free School Meals Act let councils feed hungry pupils, serving 14 million meals yearly by 1914.",
+                "Specification focus: Liberal social reforms (1906–14): school meals, pensions, and National Insurance"
+              ],
+              "examLens": {
+                "lensType": "Edexcel IGCSE 4HI1 Paper 2 Breadth Study (4HI1/02 Opt B2 · Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Q(a) Similarity / Difference (6m)",
+                    "text": "Explain two clear ways Liberal social reforms stayed similar or changed across two time periods."
+                  },
+                  {
+                    "label": "Q(b) Explain Two Causes (8m)",
+                    "text": "Analyse two distinct causes of medical or public-health change linked to Liberal social reforms."
+                  },
+                  {
+                    "label": "Q(c) 16-Mark Change Essay",
+                    "text": "Weigh how far Liberal social reforms transformed medicine across 1848–1948 using both stimulus points plus a third factor (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Liberal social reforms"
             },
             {
               "id": "f4_1_a2",
-              "title": "WWI surgery: X-rays, blood transfusions, Thomas splint, ",
-              "detail": "WWI surgery: X-rays, blood transfusions, Thomas splint, and plastic surgery"
+              "title": "WWI surgery: X-rays, blood transfusions, Thomas splint, and plastic surgery",
+              "detail": "WWI surgery: X-rays, blood transfusions, Thomas splint, and plastic surgery",
+              "dateTag": "1905–1920",
+              "lessonIndex": 7,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"WWI surgery: X-rays, blood transfusions, Thomas splint, and plastic surgery\"?",
+              "facts": [
+                "By 1900, clean sewers had ended cholera, yet rich Britons still blamed poverty on laziness or drink.",
+                "From 1889 to 1903, shipowner Charles Booth colour-coded London maps, proving thirty per cent lived in dire poverty.",
+                "Specification focus: WWI surgery: X-rays, blood transfusions, Thomas splint, and plastic surgery"
+              ],
+              "examLens": {
+                "lensType": "Edexcel IGCSE 4HI1 Paper 2 Breadth Study (4HI1/02 Opt B2 · Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Q(a) Similarity / Difference (6m)",
+                    "text": "Explain two clear ways WWI surgery stayed similar or changed across two time periods."
+                  },
+                  {
+                    "label": "Q(b) Explain Two Causes (8m)",
+                    "text": "Analyse two distinct causes of medical or public-health change linked to WWI surgery."
+                  },
+                  {
+                    "label": "Q(c) 16-Mark Change Essay",
+                    "text": "Weigh how far WWI surgery transformed medicine across 1848–1948 using both stimulus points plus a third factor (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "WWI surgery"
             }
           ]
         }
@@ -202,13 +413,65 @@
           "anchors": [
             {
               "id": "f5_1_a1",
-              "title": "Penicillin (Fleming, Florey, Chain) and WWII mass produc",
-              "detail": "Penicillin (Fleming, Florey, Chain) and WWII mass production"
+              "title": "Penicillin (Fleming, Florey, Chain) and WWII mass production",
+              "detail": "Penicillin (Fleming, Florey, Chain) and WWII mass production",
+              "dateTag": "1920–1948",
+              "lessonIndex": 9,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Penicillin (Fleming, Florey, Chain) and WWII mass production\"?",
+              "facts": [
+                "In 1914 , early blood transfusions were rare because doctors used direct tubes linking a live donor beside the wounded man.",
+                "Lifesaving advances in the storage of blood began in 1915 .",
+                "Specification focus: Penicillin (Fleming, Florey, Chain) and WWII mass production"
+              ],
+              "examLens": {
+                "lensType": "Edexcel IGCSE 4HI1 Paper 2 Breadth Study (4HI1/02 Opt B2 · Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Q(a) Similarity / Difference (6m)",
+                    "text": "Explain two clear ways Penicillin WWII mass stayed similar or changed across two time periods."
+                  },
+                  {
+                    "label": "Q(b) Explain Two Causes (8m)",
+                    "text": "Analyse two distinct causes of medical or public-health change linked to Penicillin WWII mass."
+                  },
+                  {
+                    "label": "Q(c) 16-Mark Change Essay",
+                    "text": "Weigh how far Penicillin WWII mass transformed medicine across 1848–1948 using both stimulus points plus a third factor (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Penicillin WWII mass"
             },
             {
               "id": "f5_1_a2",
               "title": "Immunisation campaigns and founding of the NHS (1948)",
-              "detail": "Immunisation campaigns and founding of the NHS (1948)"
+              "detail": "Immunisation campaigns and founding of the NHS (1948)",
+              "dateTag": "1920–1948",
+              "lessonIndex": 9,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Immunisation campaigns and founding of the NHS (1948)\"?",
+              "facts": [
+                "In 1914 , early blood transfusions were rare because doctors used direct tubes linking a live donor beside the wounded man.",
+                "Lifesaving advances in the storage of blood began in 1915 .",
+                "Specification focus: Immunisation campaigns and founding of the NHS (1948)"
+              ],
+              "examLens": {
+                "lensType": "Edexcel IGCSE 4HI1 Paper 2 Breadth Study (4HI1/02 Opt B2 · Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Q(a) Similarity / Difference (6m)",
+                    "text": "Explain two clear ways Immunisation campaigns founding stayed similar or changed across two time periods."
+                  },
+                  {
+                    "label": "Q(b) Explain Two Causes (8m)",
+                    "text": "Analyse two distinct causes of medical or public-health change linked to Immunisation campaigns founding."
+                  },
+                  {
+                    "label": "Q(c) 16-Mark Change Essay",
+                    "text": "Weigh how far Immunisation campaigns founding transformed medicine across 1848–1948 using both stimulus points plus a third factor (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Immunisation campaigns founding"
             }
           ]
         }

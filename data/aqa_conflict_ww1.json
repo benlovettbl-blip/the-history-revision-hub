@@ -443,7 +443,9 @@
           "image": "/images/aqa_conflict_ww1/l01_b3_nine_sovereigns_1910.jpg",
           "image_alt": "Nine European monarchs photographed together at Windsor Castle in May 1910 including Kaiser Wilhelm II and King George V",
           "caption": "Nine European monarchs at Windsor in May 1910, showing the royal family ties that masked bitter national rivalries (Public Domain).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "The Triple Alliance & Franco-Russian Pact",
+          "act_title": "The Triple Alliance & Franco-Russian Pact"
         },
         {
           "id": "aqa_conflict_ww1_l1_s2",
@@ -462,7 +464,9 @@
           "image": "/images/aqa_conflict_ww1/l01_b2_entente_cordiale_1904.jpg",
           "image_alt": "1904 Punch political cartoon showing John Bull walking away with French Marianne while Kaiser Wilhelm II looks on angrily",
           "caption": "Bernard Partridge’s 1904 Punch cartoon celebrating the Entente Cordiale between Britain and France while Germany watches resentfully (Public Domain).",
-          "image_align": "left"
+          "image_align": "left",
+          "theme_heading": "Ending Splendid Isolation & the Entente Cordiale",
+          "act_title": "Ending Splendid Isolation & the Entente Cordiale"
         },
         {
           "id": "aqa_conflict_ww1_l1_s3",
@@ -504,7 +508,9 @@
             "title": "How Two Rival European Blocs Formed",
             "placement": "stage",
             "prose_hash": "5ccb6b3ae900"
-          }
+          },
+          "theme_heading": "The Anglo-Russian Agreement & Triple Entente",
+          "act_title": "The Anglo-Russian Agreement & Triple Entente"
         },
         {
           "id": "aqa_conflict_ww1_l1_s4",
@@ -523,7 +529,9 @@
           "image": "/images/aqa_conflict_ww1/atlas/aqa_conflict_ww1_era_1_alliances_balkans_1914.svg",
           "image_alt": "Reference map showing Europe divided between the Triple Alliance and the Triple Entente in 1914",
           "caption": "Reference Map: Europe divided into the Triple Alliance and Triple Entente, illustrating Germany’s fear of encirclement on two fronts.",
-          "image_align": "left"
+          "image_align": "left",
+          "theme_heading": "Fear of Encirclement & Mutual Suspicion",
+          "act_title": "Fear of Encirclement & Mutual Suspicion"
         },
         {
           "id": "aqa_conflict_ww1_l1_s5",
@@ -568,7 +576,9 @@
             "title": "Did Alliances Keep Peace or Cause War?",
             "placement": "post_stage_5",
             "prose_hash": "dacf2b7be735"
-          }
+          },
+          "theme_heading": "How Alliances Turned Local Crises Global",
+          "act_title": "How Alliances Turned Local Crises Global"
         }
       ],
       "workbook_stages": [
@@ -2003,7 +2013,9 @@
           "image": "/images/aqa_conflict_ww1/ki_kaiser_wilhelm_ii.jpg",
           "image_alt": "Formal studio portrait photograph of German Emperor Kaiser Wilhelm II in military uniform (1902)",
           "caption": "Kaiser Wilhelm II of Germany, whose ambitious Weltpolitik (\"World Policy\") demanded colonies and a mighty battle fleet (Public Domain).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "Kaiser Wilhelm II & Weltpolitik",
+          "act_title": "Kaiser Wilhelm II & Weltpolitik"
         },
         {
           "id": "aqa_conflict_ww1_l2_s2",
@@ -2022,7 +2034,9 @@
           "image": "/images/aqa_conflict_ww1/l02_b1_spithead_fleet_1897.jpg",
           "image_alt": "British Royal Navy pre-Dreadnought battleship HMS Majestic firing a salute at the 1897 Spithead Fleet Review",
           "caption": "Royal Navy warships assembled at the 1897 Spithead Fleet Review, displaying the global maritime supremacy Berlin sought to rival (Public Domain).",
-          "image_align": "left"
+          "image_align": "left",
+          "theme_heading": "Colonial Tensions & Imperial Competition",
+          "act_title": "Colonial Tensions & Imperial Competition"
         },
         {
           "id": "aqa_conflict_ww1_l2_s3",
@@ -2041,7 +2055,9 @@
           "image": "/images/aqa_conflict_ww1/l02_b3_sms_nassau_fleet.jpg",
           "image_alt": "Imperial German Navy battleship SMS Nassau steaming in line with the High Seas Fleet",
           "caption": "SMS Nassau, Germany’s first dreadnought battleship built under Admiral Tirpitz’s expanded Naval Laws (Public Domain).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "Admiral Tirpitz & the German Naval Laws",
+          "act_title": "Admiral Tirpitz & the German Naval Laws"
         },
         {
           "id": "aqa_conflict_ww1_l2_s4",
@@ -2075,7 +2091,9 @@
               "image_alt": "Grey-painted wooden toy battleship assembled from interlocking blocks with three black-and-red funnels, a tall mast, and miniature gun turrets, displayed on a yellow museum shelf beside a toy cannon and an illustrated box reading DREADNAUGHT BATTLESHIP BUILDER.",
               "caption": "Edwardian Painted Wooden “Dreadnaught” Toy Battleship (c. 1906–1913): A grey wooden nursery toy proving warship fever reached children’s carpets before 1914."
             }
-          ]
+          ],
+          "theme_heading": "HMS Dreadnought & the Anglo-German Naval Race",
+          "act_title": "HMS Dreadnought & the Anglo-German Naval Race"
         },
         {
           "id": "aqa_conflict_ww1_l2_s5",
@@ -2128,7 +2146,9 @@
               }
             ],
             "prose_hash": "8d3e852f898c"
-          }
+          },
+          "theme_heading": "European Rearmament on Land & Sea",
+          "act_title": "European Rearmament on Land & Sea"
         }
       ],
       "workbook_stages": [
@@ -3560,7 +3580,9 @@
           "image": "/images/aqa_conflict_ww1/l03_b1_wilhelm_tangier_1905.jpg",
           "image_alt": "1905 press photograph of Kaiser Wilhelm II riding a white horse through the streets of Tangier, Morocco",
           "caption": "Kaiser Wilhelm II riding into Tangier in March 1905 to declare support for Moroccan independence against France (Public Domain).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "First Moroccan Crisis: Tangier & Algeciras",
+          "act_title": "First Moroccan Crisis: Tangier & Algeciras"
         },
         {
           "id": "aqa_conflict_ww1_l3_s2",
@@ -3579,7 +3601,9 @@
           "image": "/images/aqa_conflict_ww1/l03_b2_sms_panther_agadir_1911.jpg",
           "image_alt": "Archival photograph of the Imperial German Navy gunboat SMS Panther steaming at sea",
           "caption": "The German gunboat SMS Panther, sent to the Atlantic port of Agadir in July 1911 during the Second Moroccan Crisis (Public Domain).",
-          "image_align": "left"
+          "image_align": "left",
+          "theme_heading": "Second Moroccan Crisis: The Agadir Gunboat",
+          "act_title": "Second Moroccan Crisis: The Agadir Gunboat"
         },
         {
           "id": "aqa_conflict_ww1_l3_s3",
@@ -3612,7 +3636,9 @@
               "image_alt": "Dark green perforated 30-heller Austro-Hungarian postage stamp reading BOSNIEN-HERZEGOWINA in German at the top, showing a man in a fez leading a pack-horse along a mountain road, with a curved circular postmark at upper right.",
               "caption": "Austro-Hungarian “Bosnien-Herzegowina” 30-Heller Stamp (1906): Two years before Vienna annexed Bosnia, imperial mail already stamped German across local letters."
             }
-          ]
+          ],
+          "theme_heading": "The Bosnian Crisis: Austria Annexes Bosnia",
+          "act_title": "The Bosnian Crisis: Austria Annexes Bosnia"
         },
         {
           "id": "aqa_conflict_ww1_l3_s4",
@@ -3632,7 +3658,9 @@
           "image_alt": "1912 archival photograph of Serbian infantry soldiers on a skirmish line during the First Balkan War",
           "caption": "Serbian infantrymen in action during the First Balkan War (1912), which doubled Serbia’s territory and alarmed Vienna (Public Domain).",
           "image_align": "left",
-          "pair_bridge": "Serbian post-war ambition vs Great Power fear"
+          "pair_bridge": "Serbian post-war ambition vs Great Power fear",
+          "theme_heading": "First & Second Balkan Wars",
+          "act_title": "First & Second Balkan Wars"
         },
         {
           "id": "aqa_conflict_ww1_l3_s5",
@@ -3677,7 +3705,9 @@
             "title": "Morocco vs the Balkans: Four Crises That Divided Europe",
             "placement": "post_stage_5",
             "prose_hash": "0ff31de46374"
-          }
+          },
+          "theme_heading": "Impact on International Relations by 1914",
+          "act_title": "Impact on International Relations by 1914"
         }
       ],
       "workbook_stages": [
@@ -5107,7 +5137,9 @@
               "image_alt": "Dark green open-top 1910 Gräf and Stift touring car with folded leather roof, spare tyre strapped to the side, and wooden steering wheel, roped off on cobblestones inside a museum gallery in front of a mural of Sarajevo street scenes.",
               "caption": "Open-Top Gräf & Stift Double Phaeton Touring Car (Built 1910 · Preserved 1914): An unarmoured open car roped off on cobblestones—where one wrong turn triggered the July Crisis."
             }
-          ]
+          ],
+          "theme_heading": "Sarajevo: Assassination of Franz Ferdinand",
+          "act_title": "Sarajevo: Assassination of Franz Ferdinand"
         },
         {
           "id": "aqa_conflict_ww1_l4_s2",
@@ -5126,7 +5158,9 @@
           "image": "/images/aqa_conflict_ww1/l04_b3_blank_cheque_allies.jpg",
           "image_alt": "German Kaiser Wilhelm II and Austro-Hungarian Emperor Franz Joseph I standing side by side in military uniform",
           "caption": "Kaiser Wilhelm II and Austro-Hungarian Emperor Franz Joseph I; Germany’s 5 July 1914 \"Blank Cheque\" promised unconditional backing against Serbia (Public Domain).",
-          "image_align": "left"
+          "image_align": "left",
+          "theme_heading": "The German Blank Cheque & Austrian Ultimatum",
+          "act_title": "The German Blank Cheque & Austrian Ultimatum"
         },
         {
           "id": "aqa_conflict_ww1_l4_s3",
@@ -5145,7 +5179,9 @@
           "image": "/images/aqa_conflict_ww1/l04_b4_mobilisation_trains_1914.jpg",
           "image_alt": "1914 press photograph of cheering French soldiers boarding mobilisation trains departing Paris in August 1914",
           "caption": "Soldiers boarding mobilisation trains in Paris in August 1914 as rigid railway timetables swept Europe into war (Public Domain).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "Mobilisation & Germany’s Two-Front Gamble",
+          "act_title": "Mobilisation & Germany’s Two-Front Gamble"
         },
         {
           "id": "aqa_conflict_ww1_l4_s4",
@@ -5188,7 +5224,9 @@
             "placement": "stage",
             "prose_hash": "a2dde3869eb1"
           },
-          "pair_bridge": "British cartoon chivalry vs German treaty dismissal"
+          "pair_bridge": "British cartoon chivalry vs German treaty dismissal",
+          "theme_heading": "The Schlieffen Plan & Neutral Belgium",
+          "act_title": "The Schlieffen Plan & Neutral Belgium"
         },
         {
           "id": "aqa_conflict_ww1_l4_s5",
@@ -5203,7 +5241,9 @@
           "text": "<p><span class=\"para-ref\">[5.1]</span> Within weeks of Sarajevo, five great powers and their global empires were locked in war. Historians still argue fiercely over blame. One school stresses German responsibility: issuing the Blank Cheque, declaring war on Russia and France, and invading Belgium under an inflexible Schlieffen Plan.</p>\n<p><span class=\"para-ref\">[5.2]</span> Other historians argue Europe \"sleepwalked\" into disaster together. Serbian intelligence officers armed the Black Hand; Austria-Hungary chose war on 28 July; Russia escalated first to general mobilisation; and British ambiguity failed to deter Berlin until too late. Across London, Paris, Berlin, and Vienna, cheering crowds greeted August—expecting victory by Christmas.</p>",
           "content": "<p><span class=\"para-ref\">[5.1]</span> Within weeks of Sarajevo, five great powers and their global empires were locked in war. Historians still argue fiercely over blame. One school stresses German responsibility: issuing the Blank Cheque, declaring war on Russia and France, and invading Belgium under an inflexible Schlieffen Plan.</p>\n<p><span class=\"para-ref\">[5.2]</span> Other historians argue Europe \"sleepwalked\" into disaster together. Serbian intelligence officers armed the Black Hand; Austria-Hungary chose war on 28 July; Russia escalated first to general mobilisation; and British ambiguity failed to deter Berlin until too late. Across London, Paris, Berlin, and Vienna, cheering crowds greeted August—expecting victory by Christmas.</p>",
           "level_4": "Some historians blame Germany’s Blank Cheque and Schlieffen timetable most, while others argue Austria-Hungary’s attack on Serbia, Russian mobilisation, and the Entente’s misjudgements mean all powers sleepwalked into war.",
-          "prose_hash": "bd38cd8813"
+          "prose_hash": "bd38cd8813",
+          "theme_heading": "Debate Over Responsibility for War",
+          "act_title": "Debate Over Responsibility for War"
         }
       ],
       "workbook_stages": [
@@ -6646,7 +6686,9 @@
           "image": "/images/aqa_conflict_ww1/l05_b1_schlieffen_plan_map.jpg",
           "image_alt": "Operational military map showing the German Schlieffen Plan sweeping through Belgium to encircle Paris in 1914",
           "caption": "Operational map of the Schlieffen Plan (1905) and French Plan XVII, showing Germany’s planned giant wheel through neutral Belgium (Public Domain).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "Why Germany Designed the Schlieffen Plan",
+          "act_title": "Why Germany Designed the Schlieffen Plan"
         },
         {
           "id": "aqa_conflict_ww1_l5_s2",
@@ -6665,7 +6707,9 @@
           "image": "/images/aqa_conflict_ww1/l05_b2_dicke_bertha_liege_1914.jpg",
           "image_alt": "German soldiers manning a giant Krupp 42 cm siege gun used to bombard Belgian forts at Liège in August 1914",
           "caption": "A German 42 cm \"Dicke Bertha\" siege howitzer deployed to smash Belgium’s concrete fortress ring around Liège in August 1914 (Public Domain).",
-          "image_align": "left"
+          "image_align": "left",
+          "theme_heading": "Moltke’s Changes & Belgian Resistance at Liège",
+          "act_title": "Moltke’s Changes & Belgian Resistance at Liège"
         },
         {
           "id": "aqa_conflict_ww1_l5_s3",
@@ -6684,7 +6728,9 @@
           "image": "/images/aqa_conflict_ww1/l05_b3_bef_mons_1914.jpg",
           "image_alt": "Archival 1914 photograph of British Expeditionary Force soldiers assembled along a street during the Mons campaign",
           "caption": "British Expeditionary Force infantrymen during the August 1914 Mons campaign, whose rapid rifle fire delayed Germany’s advancing columns (CC BY-SA 4.0).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "The BEF at Mons & Rapid Russian Mobilisation",
+          "act_title": "The BEF at Mons & Rapid Russian Mobilisation"
         },
         {
           "id": "aqa_conflict_ww1_l5_s4",
@@ -6729,7 +6775,9 @@
             "title": "Four Combined Pressures That Halted Germany",
             "placement": "stage",
             "prose_hash": "2f442751cc58"
-          }
+          },
+          "theme_heading": "The Battle of the Marne Halts Germany",
+          "act_title": "The Battle of the Marne Halts Germany"
         },
         {
           "id": "aqa_conflict_ww1_l5_s5",
@@ -6748,7 +6796,9 @@
           "image": "/images/aqa_conflict_ww1/l05_b5_baluchis_flanders_1914.jpg",
           "image_alt": "Indian Army troops of the 129th Baluchis advancing across muddy Flanders fields near Hollebeke in late 1914",
           "caption": "Infantrymen of the 129th Duke of Connaught’s Own Baluchis (Indian Expeditionary Force) in Flanders, autumn 1914, helping hold the Ypres line as stalemate set in (Public Domain).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "The Race to the Sea & Birth of Trench Stalemate",
+          "act_title": "The Race to the Sea & Birth of Trench Stalemate"
         }
       ],
       "workbook_stages": [
@@ -8149,7 +8199,9 @@
           "image": "/images/aqa_conflict_ww1/l06_b1_fire_trench_diagram_1914.jpg",
           "image_alt": "1914 British War Office engineering diagram showing a fire-trench cross-section with parapet, fire-step, and duckboards",
           "caption": "British War Office trench diagram (1914) showing the parapet, fire-step, sandbags, and deep zig-zag shelter design (Public Domain).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "Anatomy of a Trench System",
+          "act_title": "Anatomy of a Trench System"
         },
         {
           "id": "aqa_conflict_ww1_l6_s2",
@@ -8168,7 +8220,9 @@
           "image": "/images/aqa_conflict_ww1/l06_b2_german_trench_1915.jpg",
           "image_alt": "1915 photograph of German infantrymen wearing Pickelhaube helmets resting in a timber-lined Western Front trench",
           "caption": "German soldiers in a timber-shored Western Front trench (1915); troops on both sides endured dampness, rats, lice, and relentless shellfire (Public Domain).",
-          "image_align": "left"
+          "image_align": "left",
+          "theme_heading": "Living Conditions in the Trenches",
+          "act_title": "Living Conditions in the Trenches"
         },
         {
           "id": "aqa_conflict_ww1_l6_s3",
@@ -8216,7 +8270,9 @@
           },
           "image": "/images/great_war_part2/museum/gw2_museum_02_acme_trench_whistle.jpg",
           "image_alt": "Nickel-plated brass Acme trench whistle resting sideways on white, showing green verdigris corrosion, worn plating exposing golden brass, an embossed rose with stamped design number 576579, an open top sound slot, and a heavy rear split ring.",
-          "caption": "Acme “Rose” Nickel-Plated Brass Trench Whistle (1914–1918): A 52 mm Birmingham pea-whistle whose shrill blast ordered infantry out over Somme parapets."
+          "caption": "Acme “Rose” Nickel-Plated Brass Trench Whistle (1914–1918): A 52 mm Birmingham pea-whistle whose shrill blast ordered infantry out over Somme parapets.",
+          "theme_heading": "Why Defence Beat Attack: Barbed Wire & Machine Guns",
+          "act_title": "Why Defence Beat Attack: Barbed Wire & Machine Guns"
         },
         {
           "id": "aqa_conflict_ww1_l6_s4",
@@ -8236,7 +8292,9 @@
           "image_alt": "John Singer Sargent’s 1919 painting Gassed showing blinded British soldiers walking hand-on-shoulder toward a dressing station",
           "caption": "John Singer Sargent, \"Gassed\" (1919), depicting blinded soldiers led to a dressing station after a 1918 mustard gas attack (Public Domain).",
           "image_align": "left",
-          "pair_bridge": "Air-guided artillery precision vs wind-bound poison gas"
+          "pair_bridge": "Air-guided artillery precision vs wind-bound poison gas",
+          "theme_heading": "Heavy Artillery, Creeping Barrages & Poison Gas",
+          "act_title": "Heavy Artillery, Creeping Barrages & Poison Gas"
         },
         {
           "id": "aqa_conflict_ww1_l6_s5",
@@ -8255,7 +8313,9 @@
           "image": "/images/aqa_conflict_ww1/l06_b5_tank_western_front_1916.jpg",
           "image_alt": "British Mark I tank advancing with infantry across scarred ground during the Battle of Flers-Courcelette in September 1916",
           "caption": "A British Mark I tank at Flers-Courcelette (September 1916); though slow and prone to breakdown, tanks could crush barbed wire and cross trenches (Public Domain).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "Tanks & Aircraft Reconnaissance Transform Warfare",
+          "act_title": "Tanks & Aircraft Reconnaissance Transform Warfare"
         }
       ],
       "workbook_stages": [
@@ -9697,7 +9757,9 @@
           "image": "/images/aqa_conflict_ww1/l07_b1_verdun_fort_douaumont_1916.jpg",
           "image_alt": "Douaumont Ossuary and thousands of white crosses at the Verdun battlefield memorial in France",
           "caption": "Douaumont Ossuary and graves at Verdun, honouring over 300,000 French and German soldiers killed during the ten-month 1916 attrition battle (CC BY 2.0).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "Battle of Verdun: \"Bleed France White\"",
+          "act_title": "Battle of Verdun: \"Bleed France White\""
         },
         {
           "id": "aqa_conflict_ww1_l7_s2",
@@ -9717,7 +9779,9 @@
           "image_alt": "1 July 1916 photograph of the huge Hawthorn Ridge underground mine explosion at Beaumont Hamel on the first morning of the Somme",
           "caption": "Detonation of the Hawthorn Ridge mine at 7:20 a.m. on 1 July 1916, ten minutes before British troops went over the top at the Somme (Public Domain).",
           "image_align": "left",
-          "pair_bridge": "Stone memorial scale vs 1 July eyewitness"
+          "pair_bridge": "Stone memorial scale vs 1 July eyewitness",
+          "theme_heading": "Battle of the Somme: First Day Disaster",
+          "act_title": "Battle of the Somme: First Day Disaster"
         },
         {
           "id": "aqa_conflict_ww1_l7_s3",
@@ -9761,7 +9825,9 @@
             "title": "Was General Haig Inflexible or Adapting Under Pressure?",
             "placement": "post_stage_5",
             "prose_hash": "e7c8fecf3e4b"
-          }
+          },
+          "theme_heading": "Debates Over Haig & the Somme Campaign",
+          "act_title": "Debates Over Haig & the Somme Campaign"
         },
         {
           "id": "aqa_conflict_ww1_l7_s4",
@@ -9781,7 +9847,9 @@
           "image_alt": "1917 official photograph of a British soldier standing knee-deep in a flooded Ypres front-line trench",
           "caption": "A British soldier standing in a flooded Ypres front-line trench in 1917, illustrating the waterlogged mud that swallowed men and pack mules at Passchendaele (Public Domain).",
           "image_align": "left",
-          "pair_bridge": "Mud-bound gunners vs Haig’s post-war defence"
+          "pair_bridge": "Mud-bound gunners vs Haig’s post-war defence",
+          "theme_heading": "Passchendaele (Third Ypres): Drowning in Mud",
+          "act_title": "Passchendaele (Third Ypres): Drowning in Mud"
         },
         {
           "id": "aqa_conflict_ww1_l7_s5",
@@ -9800,7 +9868,9 @@
           "image": "/images/aqa_conflict_ww1/l07_b5_bwir_somme_1916.jpg",
           "image_alt": "1916 official photograph of soldiers of the British West Indies Regiment stacked in camp during the Battle of the Somme",
           "caption": "Soldiers of the British West Indies Regiment (BWIR) encamped on the Somme in 1916, where they hauled heavy shells up to frontline batteries (Public Domain).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "Imperial & Global Contributions on the Western Front",
+          "act_title": "Imperial & Global Contributions on the Western Front"
         }
       ],
       "workbook_stages": [
@@ -11219,7 +11289,9 @@
               "image_alt": "Circular tarnished silvered medallion with a fixed top suspension ring on off-white, depicting a soldier in profile wearing an upturned slouch hat pinned with a Rising Sun badge, bordered by HONOR TO THE A.I.F. and tiny S & S maker initials.",
               "caption": "1918 “Honor to the A.I.F.” Anzac Day Medallion (April 1918): A tiny Melbourne school-fundraiser pendant that turned Gallipoli’s defeat into Australian identity."
             }
-          ]
+          ],
+          "theme_heading": "The Gallipoli Campaign: Aims, ANZACs & Mustafa Kemal",
+          "act_title": "The Gallipoli Campaign: Aims, ANZACs & Mustafa Kemal"
         },
         {
           "id": "aqa_conflict_ww1_l8_s2",
@@ -11239,7 +11311,9 @@
           "image_alt": "1914 archival photograph of Russian troops marching along a street on the Eastern Front",
           "caption": "Russian infantry marching on the Eastern Front in 1914; vast distances kept eastern warfare mobile while tying down over a million German troops (Public Domain).",
           "image_align": "left",
-          "pair_bridge": "Indian imperial firepower vs Turkish battlefield resolve"
+          "pair_bridge": "Indian imperial firepower vs Turkish battlefield resolve",
+          "theme_heading": "The Eastern Front, Middle East & Africa",
+          "act_title": "The Eastern Front, Middle East & Africa"
         },
         {
           "id": "aqa_conflict_ww1_l8_s3",
@@ -11258,7 +11332,9 @@
           "image": "/images/aqa_conflict_ww1/l08_b4_battle_of_jutland_1916.jpg",
           "image_alt": "Contemporary oil painting of Royal Navy destroyer HMS Maenad dodging shell splashes during the Battle of Jutland, 1916",
           "caption": "HMS Maenad steaming under shellfire at the Battle of Jutland (31 May–1 June 1916); Germany’s surface fleet never risked a major battle again (Public Domain).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "The British Naval Blockade & Battle of Jutland",
+          "act_title": "The British Naval Blockade & Battle of Jutland"
         },
         {
           "id": "aqa_conflict_ww1_l8_s4",
@@ -11278,7 +11354,9 @@
           "image_alt": "1915 New York newspaper clipping printing the Cunard Lusitania sailing advertisement beside the Imperial German Embassy warning notice",
           "caption": "The 1915 Imperial German Embassy warning printed alongside the Cunard sailing notice for RMS Lusitania before a U-boat sank her off Ireland (Public Domain).",
           "image_align": "left",
-          "pair_bridge": "Submarine stealth diagram vs American civilian outrage"
+          "pair_bridge": "Submarine stealth diagram vs American civilian outrage",
+          "theme_heading": "German U-Boats, the Lusitania & Unrestricted Warfare",
+          "act_title": "German U-Boats, the Lusitania & Unrestricted Warfare"
         },
         {
           "id": "aqa_conflict_ww1_l8_s5",
@@ -11319,7 +11397,9 @@
             "placement": "stage",
             "continuity_anchor": "Throughout 1914–1917, Britain’s North Sea naval blockade stayed unbroken—starving Germany’s home front while convoys kept Britain fed.",
             "prose_hash": "2586e7fd5285"
-          }
+          },
+          "theme_heading": "How the Convoy System Defeated U-Boats",
+          "act_title": "How the Convoy System Defeated U-Boats"
         }
       ],
       "workbook_stages": [
@@ -12760,7 +12840,9 @@
           "image": "/images/aqa_conflict_ww1/l09_b1_petrograd_bolshevik_1917.jpg",
           "image_alt": "1917 archival photograph of armed Bolshevik Red Guards marching through Petrograd during the Russian Revolution",
           "caption": "Armed Bolshevik Red Guards in Petrograd in late 1917; Lenin’s takeover pulled exhausted Russia out of the First World War (Public Domain).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "Consequences of the Bolshevik Revolution",
+          "act_title": "Consequences of the Bolshevik Revolution"
         },
         {
           "id": "aqa_conflict_ww1_l9_s2",
@@ -12779,7 +12861,9 @@
           "image": "/images/aqa_conflict_ww1/l09_b2_brest_litovsk_1918.jpg",
           "image_alt": "1918 official map annexed to the Treaty of Brest-Litovsk showing the new frontier stripping Baltic and western lands from Russia",
           "caption": "Official 1918 boundary map annexed to the Treaty of Brest-Litovsk, marking the massive western territories Russia was forced to surrender (Public Domain).",
-          "image_align": "left"
+          "image_align": "left",
+          "theme_heading": "The Harsh Treaty of Brest-Litovsk",
+          "act_title": "The Harsh Treaty of Brest-Litovsk"
         },
         {
           "id": "aqa_conflict_ww1_l9_s3",
@@ -12799,7 +12883,9 @@
           "image_alt": "1917 archival Western Union coded telegram sheet of the Zimmermann Telegram intercepted by British intelligence",
           "caption": "Original coded Western Union sheet of the Zimmermann Telegram (January 1917), decoded by British naval intelligence to reveal Germany’s Mexico plot (Public Domain).",
           "image_align": "right",
-          "pair_bridge": "Decoded German plot vs Wilson’s Congress speech"
+          "pair_bridge": "Decoded German plot vs Wilson’s Congress speech",
+          "theme_heading": "Why the USA Entered the War: U-Boats & Zimmermann",
+          "act_title": "Why the USA Entered the War: U-Boats & Zimmermann"
         },
         {
           "id": "aqa_conflict_ww1_l9_s4",
@@ -12844,7 +12930,9 @@
               }
             ],
             "prose_hash": "778d256e0369"
-          }
+          },
+          "theme_heading": "Impact of US Entry: Finance, Supplies & Manpower",
+          "act_title": "Impact of US Entry: Finance, Supplies & Manpower"
         },
         {
           "id": "aqa_conflict_ww1_l9_s5",
@@ -12859,7 +12947,9 @@
           "text": "<p><span class=\"para-ref\">[5.1]</span> By January 1918, the war hung on a dramatic race against time. Russia’s collapse gave Germany a brief edge on the Western Front—about 192 German divisions facing 178 tired Allied divisions—before America’s main army arrived.</p>\n<p><span class=\"para-ref\">[5.2]</span> Inside Germany, meanwhile, US entry crushed civilian morale. Ordinary Germans enduring harsh blockade rationing realised their U-boat gamble had failed to starve Britain and had instead brought the world’s richest industrial giant into the fight. For German commanders Hindenburg and Ludendorff, only one desperate chance remained: smash the Allies in spring 1918 before American millions tilted the scales forever.</p>",
           "content": "<p><span class=\"para-ref\">[5.1]</span> By January 1918, the war hung on a dramatic race against time. Russia’s collapse gave Germany a brief edge on the Western Front—about 192 German divisions facing 178 tired Allied divisions—before America’s main army arrived.</p>\n<p><span class=\"para-ref\">[5.2]</span> Inside Germany, meanwhile, US entry crushed civilian morale. Ordinary Germans enduring harsh blockade rationing realised their U-boat gamble had failed to starve Britain and had instead brought the world’s richest industrial giant into the fight. For German commanders Hindenburg and Ludendorff, only one desperate chance remained: smash the Allies in spring 1918 before American millions tilted the scales forever.</p>",
           "level_4": "Russia’s exit gave Germany temporary troop superiority in spring 1918, yet German leaders knew two million fresh Americans arriving by summer would make defeat certain unless Germany won first.",
-          "prose_hash": "732a10c16f"
+          "prose_hash": "732a10c16f",
+          "theme_heading": "The Strategic Race Between East and West",
+          "act_title": "The Strategic Race Between East and West"
         }
       ],
       "workbook_stages": [
@@ -14265,7 +14355,9 @@
           "image": "/images/aqa_conflict_ww1/ki_erich_ludendorff.jpg",
           "image_alt": "1918 archival portrait of German Quartermaster-General Erich Ludendorff in spiked Pickelhaube helmet and medals",
           "caption": "General Erich Ludendorff (1918), architect of Germany’s desperate March–July 1918 Spring Offensive gamble (CC BY-SA 4.0).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "Ludendorff’s Gamble & Troops From the East",
+          "act_title": "Ludendorff’s Gamble & Troops From the East"
         },
         {
           "id": "aqa_conflict_ww1_l10_s2",
@@ -14284,7 +14376,9 @@
           "image": "/images/aqa_conflict_ww1/l10_b2_operation_michael_1918.jpg",
           "image_alt": "Historical campaign map showing the deep westward German bulge toward Amiens during Operation Michael in March–April 1918",
           "caption": "Map of Operation Michael (March–April 1918), showing the sweeping forty-mile German advance across the old Somme battlefield toward Amiens (Public Domain).",
-          "image_align": "left"
+          "image_align": "left",
+          "theme_heading": "Stormtrooper Tactics & Operation Michael’s Breakthrough",
+          "act_title": "Stormtrooper Tactics & Operation Michael’s Breakthrough"
         },
         {
           "id": "aqa_conflict_ww1_l10_s3",
@@ -14332,7 +14426,9 @@
             "title": "Why Ludendorff's Early Advance Stalled",
             "placement": "stage",
             "prose_hash": "c6704486a8b0"
-          }
+          },
+          "theme_heading": "Overstretched Supply Lines & Temptation of Allied Stores",
+          "act_title": "Overstretched Supply Lines & Temptation of Allied Stores"
         },
         {
           "id": "aqa_conflict_ww1_l10_s4",
@@ -14347,7 +14443,9 @@
           "text": "<p><span class=\"para-ref\">[4.1]</span> Fighting outside deep trenches proved terribly expensive for Germany. Because elite stormtroopers led every assault in the open, they absorbed the worst machine-gun and air-bombing losses. Between March and July 1918, Germany suffered roughly 800,000 <strong>heavy German casualties</strong>—wiping out its bravest veteran troops and leaving tired teenagers and elderly reservists to hold stretched new lines.</p>\n<p><span class=\"para-ref\">[4.2]</span> Meanwhile, the emergency shocked Britain and France into fixing their biggest weakness: divided command. On 26 March at Doullens, British, French, and US leaders appointed French Marshal Ferdinand Foch as Allied Supreme Commander. As Haig rallied British troops with his \"Backs to the Wall\" order, fresh American divisions arrived to reinforce French lines.</p>",
           "content": "<p><span class=\"para-ref\">[4.1]</span> Fighting outside deep trenches proved terribly expensive for Germany. Because elite stormtroopers led every assault in the open, they absorbed the worst machine-gun and air-bombing losses. Between March and July 1918, Germany suffered roughly 800,000 <strong>heavy German casualties</strong>—wiping out its bravest veteran troops and leaving tired teenagers and elderly reservists to hold stretched new lines.</p>\n<p><span class=\"para-ref\">[4.2]</span> Meanwhile, the emergency shocked Britain and France into fixing their biggest weakness: divided command. On 26 March at Doullens, British, French, and US leaders appointed French Marshal Ferdinand Foch as Allied Supreme Commander. As Haig rallied British troops with his \"Backs to the Wall\" order, fresh American divisions arrived to reinforce French lines.</p>",
           "level_4": "Germany suffered roughly 800,000 casualties—losing its finest trained stormtroopers and leaving raw teenage recruits behind—while Allied panic forced Britain, France, and the USA to unite under Marshal Foch.",
-          "prose_hash": "6bbb979c63"
+          "prose_hash": "6bbb979c63",
+          "theme_heading": "Heavy German Casualties & Allied Unity Under Foch",
+          "act_title": "Heavy German Casualties & Allied Unity Under Foch"
         },
         {
           "id": "aqa_conflict_ww1_l10_s5",
@@ -14366,7 +14464,9 @@
           "image": "/images/aqa_conflict_ww1/l10_b4_second_marne_1918.jpg",
           "image_alt": "Military operations map of the Franco-American counterattack at the Second Battle of the Marne, 18 July to 6 August 1918",
           "caption": "Campaign map of the Second Battle of the Marne (July–August 1918), where Foch’s Franco-American counter-attack broke Germany’s final offensive (Public Domain).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "Defeat at the Second Battle of the Marne",
+          "act_title": "Defeat at the Second Battle of the Marne"
         }
       ],
       "workbook_stages": [
@@ -15799,7 +15899,9 @@
           "image": "/images/aqa_conflict_ww1/ki_ferdinand_foch.jpg",
           "image_alt": "1918 archival portrait postcard of French Marshal Ferdinand Foch, Supreme Allied Commander",
           "caption": "Marshal Ferdinand Foch, Supreme Allied Commander from March 1918, who orchestrated staggered Allied blows across the Western Front (Public Domain).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "Battle of Amiens: \"The Black Day of the German Army\"",
+          "act_title": "Battle of Amiens: \"The Black Day of the German Army\""
         },
         {
           "id": "aqa_conflict_ww1_l11_s2",
@@ -15844,7 +15946,9 @@
             "title": "How Four Allied Arms Synchronised to Break Deadlock",
             "placement": "stage",
             "prose_hash": "5bfceaf23323"
-          }
+          },
+          "theme_heading": "Combined-Arms Technology & Tactics Win the Field",
+          "act_title": "Combined-Arms Technology & Tactics Win the Field"
         },
         {
           "id": "aqa_conflict_ww1_l11_s3",
@@ -15864,7 +15968,9 @@
           "image_alt": "1918 official British war painting of the St Quentin Canal crossing north of Bellenglise along the broken Hindenburg Line",
           "caption": "Temporary bridge across the St Quentin Canal at Bellenglise, painted in late 1918 after British 46th Division troops swam and bridged the deep Hindenburg Line barrier (Public Domain).",
           "image_align": "right",
-          "pair_bridge": "Foch’s rolling strategy vs canal breach action"
+          "pair_bridge": "Foch’s rolling strategy vs canal breach action",
+          "theme_heading": "The Hundred Days Offensive & Breaking the Hindenburg Line",
+          "act_title": "The Hundred Days Offensive & Breaking the Hindenburg Line"
         },
         {
           "id": "aqa_conflict_ww1_l11_s4",
@@ -15883,7 +15989,9 @@
           "image": "/images/aqa_conflict_ww1/l11_b3_chinese_labour_corps_1917.jpg",
           "image_alt": "Official 1917 photograph of Chinese Labour Corps men unloading heavy artillery shells for Allied supply lines in France",
           "caption": "Chinese Labour Corps personnel unloading heavy munitions in France; skilled logistics and imperial labour kept the 1918 Hundred Days supplied (Public Domain).",
-          "image_align": "left"
+          "image_align": "left",
+          "theme_heading": "Logistics, Imperial Labour & Industrial Muscle",
+          "act_title": "Logistics, Imperial Labour & Industrial Muscle"
         },
         {
           "id": "aqa_conflict_ww1_l11_s5",
@@ -15898,7 +16006,9 @@
           "text": "<p><span class=\"para-ref\">[5.1]</span> Even as the Hindenburg Line cracked, the <strong>collapse of Germany’s allies</strong> struck Berlin in rapid succession. On 29 September, British, French, Serbian, and Greek armies broke out of Salonika and forced Bulgaria to sign an armistice. This opened a direct Allied road toward Austria and Germany’s southern border.</p>\n<p><span class=\"para-ref\">[5.2]</span> Weeks later, British, Australian, Indian, and Arab forces under General Allenby routed Ottoman armies across Syria, forcing Turkey out on 30 October. On 3 November, shattered at Vittorio Veneto by Italian, British, and French forces while subject nationalities broke away, Austria-Hungary surrendered too. Germany stood utterly alone, facing invasion from north, west, and south.</p>",
           "content": "<p><span class=\"para-ref\">[5.1]</span> Even as the Hindenburg Line cracked, the <strong>collapse of Germany’s allies</strong> struck Berlin in rapid succession. On 29 September, British, French, Serbian, and Greek armies broke out of Salonika and forced Bulgaria to sign an armistice. This opened a direct Allied road toward Austria and Germany’s southern border.</p>\n<p><span class=\"para-ref\">[5.2]</span> Weeks later, British, Australian, Indian, and Arab forces under General Allenby routed Ottoman armies across Syria, forcing Turkey out on 30 October. On 3 November, shattered at Vittorio Veneto by Italian, British, and French forces while subject nationalities broke away, Austria-Hungary surrendered too. Germany stood utterly alone, facing invasion from north, west, and south.</p>",
           "level_4": "Between September and early November 1918, Allied victories forced Bulgaria, the Ottoman Empire, and Austria-Hungary to surrender, leaving Germany completely isolated with its southern border undefended.",
-          "prose_hash": "c642c93a34"
+          "prose_hash": "c642c93a34",
+          "theme_heading": "The Collapse of Germany’s Allies",
+          "act_title": "The Collapse of Germany’s Allies"
         }
       ],
       "workbook_stages": [
@@ -17314,7 +17424,9 @@
           "image": "/images/aqa_conflict_ww1/l12_b1_berlin_revolution_1918.jpg",
           "image_alt": "November 1918 archival photograph of mass crowds filling Berlin streets during the German Revolution",
           "caption": "Berlin streets packed with demonstrators during the November 1918 German Revolution after four years of blockade hunger and war weariness (Bundesarchiv / Public Domain).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "Impact of the British Naval Blockade on Germany",
+          "act_title": "Impact of the British Naval Blockade on Germany"
         },
         {
           "id": "aqa_conflict_ww1_l12_s2",
@@ -17333,7 +17445,9 @@
           "image": "/images/aqa_conflict_ww1/atlas/aqa_conflict_ww1_era_3_1918_offensives_armistice.svg",
           "image_alt": "Reference map showing the 1918 Spring Offensive, Hundred Days advance, Kiel Mutiny, Berlin Revolution, and Compiègne Armistice",
           "caption": "Reference Map: Part 3 turning points from the 1918 Spring Offensive and Allied Hundred Days to the Kiel Mutiny, Berlin Revolution, and Armistice.",
-          "image_align": "left"
+          "image_align": "left",
+          "theme_heading": "The Kiel Mutiny & German Revolution",
+          "act_title": "The Kiel Mutiny & German Revolution"
         },
         {
           "id": "aqa_conflict_ww1_l12_s3",
@@ -17352,7 +17466,9 @@
           "image": "/images/aqa_conflict_ww1/l12_b3_scheidemann_republic_1918.jpg",
           "image_alt": "9 November 1918 archival photograph of huge crowds outside the Reichstag building in Berlin as the German Republic was proclaimed",
           "caption": "Crowds gathered outside the Berlin Reichstag on 9 November 1918 as Philipp Scheidemann proclaimed the German Republic following Kaiser Wilhelm II’s abdication (Public Domain).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "Abdication of Kaiser Wilhelm II & Weimar Republic",
+          "act_title": "Abdication of Kaiser Wilhelm II & Weimar Republic"
         },
         {
           "id": "aqa_conflict_ww1_l12_s4",
@@ -17371,7 +17487,9 @@
           "image": "/images/aqa_conflict_ww1/l12_b5_compiegne_armistice_1918.jpg",
           "image_alt": "Historical depiction of German delegates signing the Armistice opposite Marshal Foch inside railway carriage 2419D at Compiègne on 11 November 1918",
           "caption": "Signing of the Armistice inside Marshal Foch’s railway carriage at Compiègne on 11 November 1918, bringing the First World War to an end at 11:00 a.m. (Public Domain).",
-          "image_align": "left"
+          "image_align": "left",
+          "theme_heading": "Signing of the Armistice in Compiègne Forest",
+          "act_title": "Signing of the Armistice in Compiègne Forest"
         },
         {
           "id": "aqa_conflict_ww1_l12_s5",
@@ -17420,7 +17538,9 @@
           "pair_bridge": "Hindenburg’s defeat plea vs Britain’s rationed endurance",
           "image": "/images/great_war_part2/museum/gw2_museum_06_silver_war_badge.jpg",
           "image_alt": "Circular open-work sterling silver brooch on white, featuring a pierced GRI royal cypher topped by an Imperial Crown, encircled by FOR KING AND EMPIRE and SERVICES RENDERED, with a horizontal rear pin visible behind.",
-          "caption": "1914–1918 Silver War Badge (“Services Rendered”) (1916–1920): A silver lapel brooch worn only on civilian coats by wounded, gassed, or shell-shocked survivors."
+          "caption": "1914–1918 Silver War Badge (“Services Rendered”) (1916–1920): A silver lapel brooch worn only on civilian coats by wounded, gassed, or shell-shocked survivors.",
+          "theme_heading": "Weighing the Main Reasons Why Germany Lost the War",
+          "act_title": "Weighing the Main Reasons Why Germany Lost the War"
         }
       ],
       "workbook_stages": [

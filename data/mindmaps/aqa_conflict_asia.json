@@ -64,20 +64,20 @@
                       {
                         "id": "kt1_1_s1_c1_t1",
                         "tier": 5,
-                        "label": "38th parallel: Japan’s defeat split Korea",
+                        "label": "38th parallel: Split Korea north and south",
                         "lessonIndex": 0,
                         "stageIndex": 0,
                         "searchTerm": "38th parallel",
-                        "gloss": "38th parallel: Japan’s defeat split Korea"
+                        "gloss": "38th parallel: Split Korea north and south"
                       },
                       {
                         "id": "kt1_1_s1_c1_t2",
                         "tier": 5,
-                        "label": "Pyongyang: How did Japan’s defeat split",
+                        "label": "Pyongyang: Northern capital under USSR",
                         "lessonIndex": 0,
                         "stageIndex": 0,
                         "searchTerm": "Pyongyang",
-                        "gloss": "Pyongyang: How did Japan’s defeat split"
+                        "gloss": "Pyongyang: Northern capital under USSR"
                       }
                     ]
                   },
@@ -94,20 +94,20 @@
                       {
                         "id": "kt1_1_s1_c2_t1",
                         "tier": 5,
-                        "label": "Kim Il Sung: Kim Il Sung and Syngman Rhee",
+                        "label": "Kim Il Sung: Communist ruler in the North",
                         "lessonIndex": 0,
                         "stageIndex": 1,
                         "searchTerm": "Kim Il Sung",
-                        "gloss": "Kim Il Sung: Kim Il Sung and Syngman Rhee"
+                        "gloss": "Kim Il Sung: Communist ruler in the North"
                       },
                       {
                         "id": "kt1_1_s1_c2_t2",
                         "tier": 5,
-                        "label": "Syngman Rhee: Why did Kim Il Sung and",
+                        "label": "Syngman Rhee: Anti-communist South leader",
                         "lessonIndex": 0,
                         "stageIndex": 1,
                         "searchTerm": "Syngman Rhee",
-                        "gloss": "Syngman Rhee: Why did Kim Il Sung and"
+                        "gloss": "Syngman Rhee: Anti-communist South leader"
                       }
                     ]
                   }
@@ -116,7 +116,7 @@
               {
                 "id": "kt1_1_s2",
                 "tier": 3,
-                "label": "Chinese Revolution and Domino Theory to",
+                "label": "Chinese Revolution & Domino Theory",
                 "dateChip": "1945–1950",
                 "lessonIndex": 0,
                 "stageIndex": 2,
@@ -136,20 +136,20 @@
                       {
                         "id": "kt1_1_s2_c1_t1",
                         "tier": 5,
-                        "label": "Mao Zedong: Mao’s 1949 victory in China and",
+                        "label": "Mao Zedong: 1949 PRC victory alarmed USA",
                         "lessonIndex": 0,
                         "stageIndex": 2,
                         "searchTerm": "Mao Zedong",
-                        "gloss": "Mao Zedong: Mao’s 1949 victory in China and"
+                        "gloss": "Mao Zedong: 1949 PRC victory alarmed USA"
                       },
                       {
                         "id": "kt1_1_s2_c1_t2",
                         "tier": 5,
-                        "label": "Domino Theory: How did 1949 events in China",
+                        "label": "Domino Theory: Feared Asia turning Red",
                         "lessonIndex": 0,
                         "stageIndex": 2,
                         "searchTerm": "Domino Theory",
-                        "gloss": "Domino Theory: How did 1949 events in China"
+                        "gloss": "Domino Theory: Feared Asia turning Red"
                       }
                     ]
                   },
@@ -166,20 +166,20 @@
                       {
                         "id": "kt1_1_s2_c2_t1",
                         "tier": 5,
-                        "label": "Joseph Stalin: Stalin sent T-34 tanks and",
+                        "label": "Joseph Stalin: Backed Kim with T-34 tanks",
                         "lessonIndex": 0,
                         "stageIndex": 3,
                         "searchTerm": "Joseph Stalin",
-                        "gloss": "Joseph Stalin: Stalin sent T-34 tanks and"
+                        "gloss": "Joseph Stalin: Backed Kim with T-34 tanks"
                       },
                       {
                         "id": "kt1_1_s2_c2_t2",
                         "tier": 5,
-                        "label": "T-34 tanks: Why did Stalin and Mao back Kim",
+                        "label": "T-34 tanks: Armed North Korea’s 1950 push",
                         "lessonIndex": 0,
                         "stageIndex": 3,
                         "searchTerm": "T-34 tanks",
-                        "gloss": "T-34 tanks: Why did Stalin and Mao back Kim"
+                        "gloss": "T-34 tanks: Armed North Korea’s 1950 push"
                       }
                     ]
                   },
@@ -196,20 +196,20 @@
                       {
                         "id": "kt1_1_s2_c3_t1",
                         "tier": 5,
-                        "label": "25 June 1950: 90,000 North Korean troops",
+                        "label": "25 June 1950: 90,000 KPA crossed border",
                         "lessonIndex": 0,
                         "stageIndex": 4,
                         "searchTerm": "25 June 1950",
-                        "gloss": "25 June 1950: 90,000 North Korean troops"
+                        "gloss": "25 June 1950: 90,000 KPA crossed border"
                       },
                       {
                         "id": "kt1_1_s2_c3_t2",
                         "tier": 5,
-                        "label": "Seoul: What happened when North Korea",
+                        "label": "Seoul: Captured within three days of attack",
                         "lessonIndex": 0,
                         "stageIndex": 4,
                         "searchTerm": "Seoul",
-                        "gloss": "Seoul: What happened when North Korea"
+                        "gloss": "Seoul: Captured within three days of attack"
                       }
                     ]
                   }
@@ -232,7 +232,7 @@
               {
                 "id": "kt1_2_s1",
                 "tier": 3,
-                "label": "Truman and the Soviet UN Boycott &",
+                "label": "Truman & the Soviet UN Boycott",
                 "dateChip": "Jun–Oct 1950",
                 "lessonIndex": 1,
                 "stageIndex": 0,
@@ -261,11 +261,11 @@
                       {
                         "id": "kt1_2_s1_c1_t2",
                         "tier": 5,
-                        "label": "boycotting: How did Truman send a UN force",
+                        "label": "Soviet boycott: Allowed UN military vote",
                         "lessonIndex": 1,
                         "stageIndex": 0,
                         "searchTerm": "boycotting",
-                        "gloss": "boycotting: How did Truman send a UN force"
+                        "gloss": "Soviet boycott: Allowed UN military vote"
                       }
                     ]
                   },
@@ -282,20 +282,20 @@
                       {
                         "id": "kt1_2_s1_c2_t1",
                         "tier": 5,
-                        "label": "Pusan: The US-led UN coalition held the",
+                        "label": "Pusan: Last southern port held by UN",
                         "lessonIndex": 1,
                         "stageIndex": 1,
                         "searchTerm": "Pusan",
-                        "gloss": "Pusan: The US-led UN coalition held the"
+                        "gloss": "Pusan: Last southern port held by UN"
                       },
                       {
                         "id": "kt1_2_s1_c2_t2",
                         "tier": 5,
-                        "label": "Pusan Perimeter: How did the US-led UN",
+                        "label": "Pusan Perimeter: UN held line in Aug 1950",
                         "lessonIndex": 1,
                         "stageIndex": 1,
                         "searchTerm": "Pusan Perimeter",
-                        "gloss": "Pusan Perimeter: How did the US-led UN"
+                        "gloss": "Pusan Perimeter: UN held line in Aug 1950"
                       }
                     ]
                   }
@@ -324,20 +324,20 @@
                       {
                         "id": "kt1_2_s2_c1_t1",
                         "tier": 5,
-                        "label": "General Douglas MacArthur: MacArthur’s",
+                        "label": "MacArthur: Led risky amphibious landings",
                         "lessonIndex": 1,
                         "stageIndex": 2,
                         "searchTerm": "General Douglas MacArthur",
-                        "gloss": "General Douglas MacArthur: MacArthur’s"
+                        "gloss": "MacArthur: Led risky amphibious landings"
                       },
                       {
                         "id": "kt1_2_s2_c1_t2",
                         "tier": 5,
-                        "label": "Inchon: Why was MacArthur’s landing at",
+                        "label": "Inchon: Sept 1950 landing cut KPA supply",
                         "lessonIndex": 1,
                         "stageIndex": 2,
                         "searchTerm": "Inchon",
-                        "gloss": "Inchon: Why was MacArthur’s landing at"
+                        "gloss": "Inchon: Sept 1950 landing cut KPA supply"
                       }
                     ]
                   },
@@ -354,20 +354,20 @@
                       {
                         "id": "kt1_2_s2_c2_t1",
                         "tier": 5,
-                        "label": "severe hardship: Shifting 1950 fronts",
+                        "label": "Civilian hardship: Mass killings & ruins",
                         "lessonIndex": 1,
                         "stageIndex": 3,
                         "searchTerm": "severe hardship",
-                        "gloss": "severe hardship: Shifting 1950 fronts"
+                        "gloss": "Civilian hardship: Mass killings & ruins"
                       },
                       {
                         "id": "kt1_2_s2_c2_t2",
                         "tier": 5,
-                        "label": "rollback: How did 1950 fighting bring",
+                        "label": "Rollback: UN crossed 38th parallel north",
                         "lessonIndex": 1,
                         "stageIndex": 3,
                         "searchTerm": "rollback",
-                        "gloss": "rollback: How did 1950 fighting bring"
+                        "gloss": "Rollback: UN crossed 38th parallel north"
                       }
                     ]
                   },
@@ -384,20 +384,20 @@
                       {
                         "id": "kt1_2_s2_c3_t1",
                         "tier": 5,
-                        "label": "Yalu River: Splitting UN columns while",
+                        "label": "Yalu River: UN split near China’s border",
                         "lessonIndex": 1,
                         "stageIndex": 4,
                         "searchTerm": "Yalu River",
-                        "gloss": "Yalu River: Splitting UN columns while"
+                        "gloss": "Yalu River: UN split near China’s border"
                       },
                       {
                         "id": "kt1_2_s2_c3_t2",
                         "tier": 5,
-                        "label": "Zhou Enlai: Why were UN troops exposed near",
+                        "label": "Zhou Enlai: Warned US not to cross north",
                         "lessonIndex": 1,
                         "stageIndex": 4,
                         "searchTerm": "Zhou Enlai",
-                        "gloss": "Zhou Enlai: Why were UN troops exposed near"
+                        "gloss": "Zhou Enlai: Warned US not to cross north"
                       }
                     ]
                   }
@@ -409,7 +409,7 @@
             "id": "kt1_3",
             "code": "1.3",
             "tier": 2,
-            "label": "3 China enters the war and the",
+            "label": "1.3 China Enters & MacArthur Sacked",
             "dateChip": "Oct 1950–Apr 1951",
             "lessonIndex": 2,
             "stageIndex": 0,
@@ -420,7 +420,7 @@
               {
                 "id": "kt1_3_s1",
                 "tier": 3,
-                "label": "Why Mao Sent China Into Korea & Bugles",
+                "label": "Why Mao Sent China into Korea",
                 "dateChip": "Oct 1950–Apr 1951",
                 "lessonIndex": 2,
                 "stageIndex": 0,
@@ -440,20 +440,20 @@
                       {
                         "id": "kt1_3_s1_c1_t1",
                         "tier": 5,
-                        "label": "Mao Zedong: Mao Zedong sent Peng Dehuai’s",
+                        "label": "Mao Zedong: Sent Peng Dehuai’s PVA south",
                         "lessonIndex": 2,
                         "stageIndex": 0,
                         "searchTerm": "Mao Zedong",
-                        "gloss": "Mao Zedong: Mao Zedong sent Peng Dehuai’s"
+                        "gloss": "Mao Zedong: Sent Peng Dehuai’s PVA south"
                       },
                       {
                         "id": "kt1_3_s1_c1_t2",
                         "tier": 5,
-                        "label": "People’s Volunteer Army: Why did Mao Zedong",
+                        "label": "People’s Volunteer Army: Shielded Manchuria",
                         "lessonIndex": 2,
                         "stageIndex": 0,
                         "searchTerm": "People’s Volunteer Army",
-                        "gloss": "People’s Volunteer Army: Why did Mao Zedong"
+                        "gloss": "People’s Volunteer Army: Shielded Manchuria"
                       }
                     ]
                   },
@@ -470,20 +470,20 @@
                       {
                         "id": "kt1_3_s1_c2_t1",
                         "tier": 5,
-                        "label": "Chosin Reservoir: 300,000 Chinese troops",
+                        "label": "Chosin Reservoir: 300k PVA hit UN forces",
                         "lessonIndex": 2,
                         "stageIndex": 1,
                         "searchTerm": "Chosin Reservoir",
-                        "gloss": "Chosin Reservoir: 300,000 Chinese troops"
+                        "gloss": "Chosin Reservoir: 300k PVA hit UN forces"
                       },
                       {
                         "id": "kt1_3_s1_c2_t2",
                         "tier": 5,
-                        "label": "Seoul: How did Chinese forces break UN",
+                        "label": "Seoul: Retaken by China in winter 1950–51",
                         "lessonIndex": 2,
                         "stageIndex": 1,
                         "searchTerm": "Seoul",
-                        "gloss": "Seoul: How did Chinese forces break UN"
+                        "gloss": "Seoul: Retaken by China in winter 1950–51"
                       }
                     ]
                   }
@@ -492,7 +492,7 @@
               {
                 "id": "kt1_3_s2",
                 "tier": 3,
-                "label": "Limited War Versus Total Escalation to",
+                "label": "Limited War vs Total Escalation",
                 "dateChip": "Oct 1950–Apr 1951",
                 "lessonIndex": 2,
                 "stageIndex": 2,
@@ -512,20 +512,20 @@
                       {
                         "id": "kt1_3_s2_c1_t1",
                         "tier": 5,
-                        "label": "disagreements: Sharp disagreements split",
+                        "label": "Limited war: Truman opposed wider Asia war",
                         "lessonIndex": 2,
                         "stageIndex": 2,
                         "searchTerm": "disagreements",
-                        "gloss": "disagreements: Sharp disagreements split"
+                        "gloss": "Limited war: Truman opposed wider Asia war"
                       },
                       {
                         "id": "kt1_3_s2_c1_t2",
                         "tier": 5,
-                        "label": "MacArthur: Why did Truman and MacArthur",
+                        "label": "MacArthur: Demanded bombing Chinese bases",
                         "lessonIndex": 2,
                         "stageIndex": 2,
                         "searchTerm": "MacArthur",
-                        "gloss": "MacArthur: Why did Truman and MacArthur"
+                        "gloss": "MacArthur: Demanded bombing Chinese bases"
                       }
                     ]
                   },
@@ -542,20 +542,20 @@
                       {
                         "id": "kt1_3_s2_c2_t1",
                         "tier": 5,
-                        "label": "Wake Island: MacArthur ignored orders and",
+                        "label": "Wake Island: MacArthur defied Truman orders",
                         "lessonIndex": 2,
                         "stageIndex": 3,
                         "searchTerm": "Wake Island",
-                        "gloss": "Wake Island: MacArthur ignored orders and"
+                        "gloss": "Wake Island: MacArthur defied Truman orders"
                       },
                       {
                         "id": "kt1_3_s2_c2_t2",
                         "tier": 5,
-                        "label": "victory: How did MacArthur’s public letters",
+                        "label": "Public letters: Challenged Truman’s policy",
                         "lessonIndex": 2,
                         "stageIndex": 3,
                         "searchTerm": "victory",
-                        "gloss": "victory: How did MacArthur’s public letters"
+                        "gloss": "Public letters: Challenged Truman’s policy"
                       }
                     ]
                   },
@@ -572,20 +572,20 @@
                       {
                         "id": "kt1_3_s2_c3_t1",
                         "tier": 5,
-                        "label": "11 April 1951: Truman sacked MacArthur on",
+                        "label": "11 April 1951: Truman sacked MacArthur",
                         "lessonIndex": 2,
                         "stageIndex": 4,
                         "searchTerm": "11 April 1951",
-                        "gloss": "11 April 1951: Truman sacked MacArthur on"
+                        "gloss": "11 April 1951: Truman sacked MacArthur"
                       },
                       {
                         "id": "kt1_3_s2_c3_t2",
                         "tier": 5,
-                        "label": "civilian supremacy: Why did President",
+                        "label": "Civilian supremacy: President leads army",
                         "lessonIndex": 2,
                         "stageIndex": 4,
                         "searchTerm": "civilian supremacy",
-                        "gloss": "civilian supremacy: Why did President"
+                        "gloss": "Civilian supremacy: President leads army"
                       }
                     ]
                   }
@@ -597,7 +597,7 @@
             "id": "kt1_4",
             "code": "1.4",
             "tier": 2,
-            "label": "4 Stalemate, peace talks, and the",
+            "label": "1.4 Stalemate, Peace Talks & Impact",
             "dateChip": "1951–1953",
             "lessonIndex": 3,
             "stageIndex": 0,
@@ -628,20 +628,20 @@
                       {
                         "id": "kt1_4_s1_c1_t1",
                         "tier": 5,
-                        "label": "38th parallel: From July 1951 both sides",
+                        "label": "38th parallel: Trench stalemate from 1951",
                         "lessonIndex": 3,
                         "stageIndex": 0,
                         "searchTerm": "38th parallel",
-                        "gloss": "38th parallel: From July 1951 both sides"
+                        "gloss": "38th parallel: Trench stalemate from 1951"
                       },
                       {
                         "id": "kt1_4_s1_c1_t2",
                         "tier": 5,
-                        "label": "heavy aerial bombing: Why did Korea freeze",
+                        "label": "Heavy aerial bombing: Flattened North towns",
                         "lessonIndex": 3,
                         "stageIndex": 0,
                         "searchTerm": "heavy aerial bombing",
-                        "gloss": "heavy aerial bombing: Why did Korea freeze"
+                        "gloss": "Heavy aerial bombing: Flattened North towns"
                       }
                     ]
                   },
@@ -658,20 +658,20 @@
                       {
                         "id": "kt1_4_s1_c2_t1",
                         "tier": 5,
-                        "label": "Panmunjom: Panmunjom peace talks stalled",
+                        "label": "Panmunjom: Talks stalled over POW return",
                         "lessonIndex": 3,
                         "stageIndex": 1,
                         "searchTerm": "Panmunjom",
-                        "gloss": "Panmunjom: Panmunjom peace talks stalled"
+                        "gloss": "Panmunjom: Talks stalled over POW return"
                       },
                       {
                         "id": "kt1_4_s1_c2_t2",
                         "tier": 5,
-                        "label": "peace talks: Why did peace talks at",
+                        "label": "Peace talks: Dragged two years over POWs",
                         "lessonIndex": 3,
                         "stageIndex": 1,
                         "searchTerm": "peace talks",
-                        "gloss": "peace talks: Why did peace talks at"
+                        "gloss": "Peace talks: Dragged two years over POWs"
                       }
                     ]
                   }
@@ -680,7 +680,7 @@
               {
                 "id": "kt1_4_s2",
                 "tier": 3,
-                "label": "Eisenhower and the Death of Stalin to",
+                "label": "Eisenhower & the Death of Stalin",
                 "dateChip": "1951–1953",
                 "lessonIndex": 3,
                 "stageIndex": 2,
@@ -691,7 +691,7 @@
                     "id": "kt1_4_s2_c1",
                     "tier": 4,
                     "tag": "Utility",
-                    "label": "Dwight D. Eisenhower → Eisenhower and the",
+                    "label": "Eisenhower & Stalin’s Death Break Deadlock",
                     "lessonIndex": 3,
                     "stageIndex": 2,
                     "searchTerm": "Dwight D. Eisenhower",
@@ -709,11 +709,11 @@
                       {
                         "id": "kt1_4_s2_c1_t2",
                         "tier": 5,
-                        "label": "5 March 1953: How did Eisenhower and",
+                        "label": "5 March 1953: Stalin’s death eased talks",
                         "lessonIndex": 3,
                         "stageIndex": 2,
                         "searchTerm": "5 March 1953",
-                        "gloss": "5 March 1953: How did Eisenhower and"
+                        "gloss": "5 March 1953: Stalin’s death eased talks"
                       }
                     ]
                   },
@@ -730,20 +730,20 @@
                       {
                         "id": "kt1_4_s2_c2_t1",
                         "tier": 5,
-                        "label": "27 July 1953: The 27 July 1953 Armistice",
+                        "label": "27 July 1953: Armistice signed at Panmunjom",
                         "lessonIndex": 3,
                         "stageIndex": 3,
                         "searchTerm": "27 July 1953",
-                        "gloss": "27 July 1953: The 27 July 1953 Armistice"
+                        "gloss": "27 July 1953: Armistice signed at Panmunjom"
                       },
                       {
                         "id": "kt1_4_s2_c2_t2",
                         "tier": 5,
-                        "label": "July 1953 Armistice: What did the July 1953",
+                        "label": "DMZ: Divided Korea along 38th parallel",
                         "lessonIndex": 3,
                         "stageIndex": 3,
                         "searchTerm": "July 1953 Armistice",
-                        "gloss": "July 1953 Armistice: What did the July 1953"
+                        "gloss": "DMZ: Divided Korea along 38th parallel"
                       }
                     ]
                   },
@@ -760,20 +760,20 @@
                       {
                         "id": "kt1_4_s2_c3_t1",
                         "tier": 5,
-                        "label": "three million: Roughly three million",
+                        "label": "Three million: Total Korean War deaths",
                         "lessonIndex": 3,
                         "stageIndex": 4,
                         "searchTerm": "three million",
-                        "gloss": "three million: Roughly three million"
+                        "gloss": "Three million: Total Korean War deaths"
                       },
                       {
                         "id": "kt1_4_s2_c3_t2",
                         "tier": 5,
-                        "label": "UN prestige: How did the Korean War affect",
+                        "label": "UN prestige: Boosted collective security",
                         "lessonIndex": 3,
                         "stageIndex": 4,
                         "searchTerm": "UN prestige",
-                        "gloss": "UN prestige: How did the Korean War affect"
+                        "gloss": "UN prestige: Boosted collective security"
                       }
                     ]
                   }
@@ -811,7 +811,7 @@
               {
                 "id": "kt2_1_s1",
                 "tier": 3,
-                "label": "French Defeat at Dien Bien Phu & The",
+                "label": "Dien Bien Phu & 1954 Geneva Accords",
                 "dateChip": "1954–1960",
                 "lessonIndex": 4,
                 "stageIndex": 0,
@@ -831,20 +831,20 @@
                       {
                         "id": "kt2_1_s1_c1_t1",
                         "tier": 5,
-                        "label": "Ho Chi Minh: Giap hauled cannon onto",
+                        "label": "Ho Chi Minh: Viet Minh fought French rule",
                         "lessonIndex": 4,
                         "stageIndex": 0,
                         "searchTerm": "Ho Chi Minh",
-                        "gloss": "Ho Chi Minh: Giap hauled cannon onto"
+                        "gloss": "Ho Chi Minh: Viet Minh fought French rule"
                       },
                       {
                         "id": "kt2_1_s1_c1_t2",
                         "tier": 5,
-                        "label": "Dien Bien Phu: How did the Viet Minh beat",
+                        "label": "Dien Bien Phu: Giap’s guns beat France (1954)",
                         "lessonIndex": 4,
                         "stageIndex": 0,
                         "searchTerm": "Dien Bien Phu",
-                        "gloss": "Dien Bien Phu: How did the Viet Minh beat"
+                        "gloss": "Dien Bien Phu: Giap’s guns beat France (1954)"
                       }
                     ]
                   },
@@ -861,20 +861,20 @@
                       {
                         "id": "kt2_1_s1_c2_t1",
                         "tier": 5,
-                        "label": "Geneva Conference: Geneva created a",
+                        "label": "Geneva Conference: Split Vietnam at 17th",
                         "lessonIndex": 4,
                         "stageIndex": 1,
                         "searchTerm": "Geneva Conference",
-                        "gloss": "Geneva Conference: Geneva created a"
+                        "gloss": "Geneva Conference: Split Vietnam at 17th"
                       },
                       {
                         "id": "kt2_1_s1_c2_t2",
                         "tier": 5,
-                        "label": "Geneva Accords: What did the 1954 Geneva",
+                        "label": "Geneva Accords: Promised 1956 unity vote",
                         "lessonIndex": 4,
                         "stageIndex": 1,
                         "searchTerm": "Geneva Accords",
-                        "gloss": "Geneva Accords: What did the 1954 Geneva"
+                        "gloss": "Geneva Accords: Promised 1956 unity vote"
                       }
                     ]
                   }
@@ -894,7 +894,7 @@
                     "id": "kt2_1_s2_c1",
                     "tier": 4,
                     "tag": "Account",
-                    "label": "Dwight D. Eisenhower → Domino Theory and",
+                    "label": "Eisenhower’s Domino Theory & Diem Aid",
                     "lessonIndex": 4,
                     "stageIndex": 2,
                     "searchTerm": "Dwight D. Eisenhower",
@@ -903,20 +903,20 @@
                       {
                         "id": "kt2_1_s2_c1_t1",
                         "tier": 5,
-                        "label": "Dwight D. Eisenhower: Guided by Domino",
+                        "label": "Eisenhower: Backed Diem to block elections",
                         "lessonIndex": 4,
                         "stageIndex": 2,
                         "searchTerm": "Dwight D. Eisenhower",
-                        "gloss": "Dwight D. Eisenhower: Guided by Domino"
+                        "gloss": "Eisenhower: Backed Diem to block elections"
                       },
                       {
                         "id": "kt2_1_s2_c1_t2",
                         "tier": 5,
-                        "label": "Domino Theory: Why did Eisenhower and Diem",
+                        "label": "Domino Theory: Feared Ho winning 1956 vote",
                         "lessonIndex": 4,
                         "stageIndex": 2,
                         "searchTerm": "Domino Theory",
-                        "gloss": "Domino Theory: Why did Eisenhower and Diem"
+                        "gloss": "Domino Theory: Feared Ho winning 1956 vote"
                       }
                     ]
                   },
@@ -933,20 +933,20 @@
                       {
                         "id": "kt2_1_s2_c2_t1",
                         "tier": 5,
-                        "label": "military advisers: US financial aid and",
+                        "label": "Military advisers: Sent US aid to Saigon",
                         "lessonIndex": 4,
                         "stageIndex": 3,
                         "searchTerm": "military advisers",
-                        "gloss": "military advisers: US financial aid and"
+                        "gloss": "Military advisers: Sent US aid to Saigon"
                       },
                       {
                         "id": "kt2_1_s2_c2_t2",
                         "tier": 5,
-                        "label": "Buddhist: Why was Ngo Dinh Diem’s rule",
+                        "label": "Buddhist repression: Diem alienated South",
                         "lessonIndex": 4,
                         "stageIndex": 3,
                         "searchTerm": "Buddhist",
-                        "gloss": "Buddhist: Why was Ngo Dinh Diem’s rule"
+                        "gloss": "Buddhist repression: Diem alienated South"
                       }
                     ]
                   },
@@ -963,20 +963,20 @@
                       {
                         "id": "kt2_1_s2_c3_t1",
                         "tier": 5,
-                        "label": "National Liberation Front: Diem’s police",
+                        "label": "National Liberation Front: Formed Dec 1960",
                         "lessonIndex": 4,
                         "stageIndex": 4,
                         "searchTerm": "National Liberation Front",
-                        "gloss": "National Liberation Front: Diem’s police"
+                        "gloss": "National Liberation Front: Formed Dec 1960"
                       },
                       {
                         "id": "kt2_1_s2_c3_t2",
                         "tier": 5,
-                        "label": "Vietcong: Why did southern resistance grow",
+                        "label": "Vietcong: Grew from anger at Diem’s rule",
                         "lessonIndex": 4,
                         "stageIndex": 4,
                         "searchTerm": "Vietcong",
-                        "gloss": "Vietcong: Why did southern resistance grow"
+                        "gloss": "Vietcong: Grew from anger at Diem’s rule"
                       }
                     ]
                   }
@@ -988,7 +988,7 @@
             "id": "kt2_2",
             "code": "2.2",
             "tier": 2,
-            "label": "2 Kennedy, Strategic Hamlets, and the",
+            "label": "2.2 Kennedy, Hamlets & Tonkin (1961–65)",
             "dateChip": "1961–1965",
             "lessonIndex": 5,
             "stageIndex": 0,
@@ -1010,7 +1010,7 @@
                     "id": "kt2_2_s1_c1",
                     "tier": 4,
                     "tag": "Utility",
-                    "label": "John F. Kennedy → Kennedy’s Advisers and",
+                    "label": "Kennedy’s 16,000 Advisers & Hamlets",
                     "lessonIndex": 5,
                     "stageIndex": 0,
                     "searchTerm": "John F. Kennedy",
@@ -1019,20 +1019,20 @@
                       {
                         "id": "kt2_2_s1_c1_t1",
                         "tier": 5,
-                        "label": "John F. Kennedy: Kennedy led a",
+                        "label": "John F. Kennedy: Expanded advisers to 16k",
                         "lessonIndex": 5,
                         "stageIndex": 0,
                         "searchTerm": "John F. Kennedy",
-                        "gloss": "John F. Kennedy: Kennedy led a"
+                        "gloss": "John F. Kennedy: Expanded advisers to 16k"
                       },
                       {
                         "id": "kt2_2_s1_c1_t2",
                         "tier": 5,
-                        "label": "expansion of US advisers: Why did Kennedy",
+                        "label": "Strategic Hamlets: Uprooted peasant homes",
                         "lessonIndex": 5,
                         "stageIndex": 0,
                         "searchTerm": "expansion of US advisers",
-                        "gloss": "expansion of US advisers: Why did Kennedy"
+                        "gloss": "Strategic Hamlets: Uprooted peasant homes"
                       }
                     ]
                   },
@@ -1049,20 +1049,20 @@
                       {
                         "id": "kt2_2_s1_c2_t1",
                         "tier": 5,
-                        "label": "1963 Buddhist Crisis: The 1963 Buddhist",
+                        "label": "1963 Buddhist Crisis: Exposed Diem’s decay",
                         "lessonIndex": 5,
                         "stageIndex": 1,
                         "searchTerm": "1963 Buddhist Crisis",
-                        "gloss": "1963 Buddhist Crisis: The 1963 Buddhist"
+                        "gloss": "1963 Buddhist Crisis: Exposed Diem’s decay"
                       },
                       {
                         "id": "kt2_2_s1_c2_t2",
                         "tier": 5,
-                        "label": "Thich Quang Duc: How did the 1963 Buddhist",
+                        "label": "Thich Quang Duc: 1963 protest shocked USA",
                         "lessonIndex": 5,
                         "stageIndex": 1,
                         "searchTerm": "Thich Quang Duc",
-                        "gloss": "Thich Quang Duc: How did the 1963 Buddhist"
+                        "gloss": "Thich Quang Duc: 1963 protest shocked USA"
                       }
                     ]
                   }
@@ -1082,7 +1082,7 @@
                     "id": "kt2_2_s2_c1",
                     "tier": 4,
                     "tag": "Essay",
-                    "label": "Lyndon B. Johnson → The August 1964 Gulf of",
+                    "label": "Johnson & August 1964 Gulf of Tonkin",
                     "lessonIndex": 5,
                     "stageIndex": 2,
                     "searchTerm": "Lyndon B. Johnson",
@@ -1100,11 +1100,11 @@
                       {
                         "id": "kt2_2_s2_c1_t2",
                         "tier": 5,
-                        "label": "USS Maddox: What happened in the Gulf of",
+                        "label": "USS Maddox: Aug 1964 Tonkin radar clash",
                         "lessonIndex": 5,
                         "stageIndex": 2,
                         "searchTerm": "USS Maddox",
-                        "gloss": "USS Maddox: What happened in the Gulf of"
+                        "gloss": "USS Maddox: Aug 1964 Tonkin radar clash"
                       }
                     ]
                   },
@@ -1121,20 +1121,20 @@
                       {
                         "id": "kt2_2_s2_c2_t1",
                         "tier": 5,
-                        "label": "7 August 1964: Passed 88–2 in the Senate",
+                        "label": "7 August 1964: Senate passed Tonkin 88–2",
                         "lessonIndex": 5,
                         "stageIndex": 3,
                         "searchTerm": "7 August 1964",
-                        "gloss": "7 August 1964: Passed 88–2 in the Senate"
+                        "gloss": "7 August 1964: Senate passed Tonkin 88–2"
                       },
                       {
                         "id": "kt2_2_s2_c2_t2",
                         "tier": 5,
-                        "label": "Gulf of Tonkin Resolution: Why was the 1964",
+                        "label": "Tonkin Resolution: Blank cheque for LBJ",
                         "lessonIndex": 5,
                         "stageIndex": 3,
                         "searchTerm": "Gulf of Tonkin Resolution",
-                        "gloss": "Gulf of Tonkin Resolution: Why was the 1964"
+                        "gloss": "Tonkin Resolution: Blank cheque for LBJ"
                       },
                       {
                         "id": "kt2_2_s2_c2_rem_hbya",
@@ -1157,20 +1157,20 @@
                       {
                         "id": "kt2_2_s2_c3_t1",
                         "tier": 5,
-                        "label": "Operation Rolling Thunder: March 1965 began",
+                        "label": "Rolling Thunder: Bombing began Mar 1965",
                         "lessonIndex": 5,
                         "stageIndex": 4,
                         "searchTerm": "Operation Rolling Thunder",
-                        "gloss": "Operation Rolling Thunder: March 1965 began"
+                        "gloss": "Rolling Thunder: Bombing began Mar 1965"
                       },
                       {
                         "id": "kt2_2_s2_c3_t2",
                         "tier": 5,
-                        "label": "8 March 1965: How did US forces escalate",
+                        "label": "8 March 1965: First US Marines at Da Nang",
                         "lessonIndex": 5,
                         "stageIndex": 4,
                         "searchTerm": "8 March 1965",
-                        "gloss": "8 March 1965: How did US forces escalate"
+                        "gloss": "8 March 1965: First US Marines at Da Nang"
                       }
                     ]
                   }
@@ -1182,7 +1182,7 @@
             "id": "kt2_3",
             "code": "2.3",
             "tier": 2,
-            "label": "3 Vietcong guerrilla tactics versus",
+            "label": "2.3 Vietcong Guerrillas vs US Firepower",
             "dateChip": "1965–1968",
             "lessonIndex": 6,
             "stageIndex": 0,
@@ -1204,7 +1204,7 @@
                     "id": "kt2_3_s1_c1",
                     "tier": 4,
                     "tag": "Account",
-                    "label": "Vietcong → Vietcong Guerrilla Warfare and",
+                    "label": "Vietcong Guerrillas & Cu Chi Tunnels",
                     "lessonIndex": 6,
                     "stageIndex": 0,
                     "searchTerm": "Vietcong",
@@ -1213,20 +1213,20 @@
                       {
                         "id": "kt2_3_s1_c1_t1",
                         "tier": 5,
-                        "label": "Vietcong: Vietcong guerrillas wore no",
+                        "label": "Vietcong: No uniforms, traps & Cu Chi",
                         "lessonIndex": 6,
                         "stageIndex": 0,
                         "searchTerm": "Vietcong",
-                        "gloss": "Vietcong: Vietcong guerrillas wore no"
+                        "gloss": "Vietcong: No uniforms, traps & Cu Chi"
                       },
                       {
                         "id": "kt2_3_s1_c1_t2",
                         "tier": 5,
-                        "label": "guerrilla war: How did Vietcong guerrillas",
+                        "label": "Guerrilla war: Dodged superior US firepower",
                         "lessonIndex": 6,
                         "stageIndex": 0,
                         "searchTerm": "guerrilla war",
-                        "gloss": "guerrilla war: How did Vietcong guerrillas"
+                        "gloss": "Guerrilla war: Dodged superior US firepower"
                       }
                     ]
                   },
@@ -1243,20 +1243,20 @@
                       {
                         "id": "kt2_3_s1_c2_t1",
                         "tier": 5,
-                        "label": "peasant support: Peasant support and",
+                        "label": "Peasant support: Hid & fed VC fighters",
                         "lessonIndex": 6,
                         "stageIndex": 1,
                         "searchTerm": "peasant support",
-                        "gloss": "peasant support: Peasant support and"
+                        "gloss": "Peasant support: Hid & fed VC fighters"
                       },
                       {
                         "id": "kt2_3_s1_c2_t2",
                         "tier": 5,
-                        "label": "Ho Chi Minh Trail: Why could US bombs never",
+                        "label": "Ho Chi Minh Trail: Resupplied VC via Laos",
                         "lessonIndex": 6,
                         "stageIndex": 1,
                         "searchTerm": "Ho Chi Minh Trail",
-                        "gloss": "Ho Chi Minh Trail: Why could US bombs never"
+                        "gloss": "Ho Chi Minh Trail: Resupplied VC via Laos"
                       }
                     ]
                   }
@@ -1265,7 +1265,7 @@
               {
                 "id": "kt2_3_s2",
                 "tier": 3,
-                "label": "Search and Destroy and Zippo Raids to",
+                "label": "Search & Destroy and Zippo Raids",
                 "dateChip": "1965–1968",
                 "lessonIndex": 6,
                 "stageIndex": 2,
@@ -1276,7 +1276,7 @@
                     "id": "kt2_3_s2_c1",
                     "tier": 4,
                     "tag": "Source",
-                    "label": "General William Westmoreland → Search and",
+                    "label": "Westmoreland: Search & Destroy Sweeps",
                     "lessonIndex": 6,
                     "stageIndex": 2,
                     "searchTerm": "General William Westmoreland",
@@ -1285,20 +1285,20 @@
                       {
                         "id": "kt2_3_s2_c1_t1",
                         "tier": 5,
-                        "label": "General William Westmoreland: Search and",
+                        "label": "Westmoreland: Measured war by body counts",
                         "lessonIndex": 6,
                         "stageIndex": 2,
                         "searchTerm": "General William Westmoreland",
-                        "gloss": "General William Westmoreland: Search and"
+                        "gloss": "Westmoreland: Measured war by body counts"
                       },
                       {
                         "id": "kt2_3_s2_c1_t2",
                         "tier": 5,
-                        "label": "body counts: Why did Search and Destroy",
+                        "label": "Zippo raids: Burned huts, lost local hearts",
                         "lessonIndex": 6,
                         "stageIndex": 2,
                         "searchTerm": "body counts",
-                        "gloss": "body counts: Why did Search and Destroy"
+                        "gloss": "Zippo raids: Burned huts, lost local hearts"
                       }
                     ]
                   },
@@ -1315,20 +1315,20 @@
                       {
                         "id": "kt2_3_s2_c2_t1",
                         "tier": 5,
-                        "label": "Operation Rolling Thunder: Operation",
+                        "label": "Rolling Thunder: Dropped 864k tons bombs",
                         "lessonIndex": 6,
                         "stageIndex": 3,
                         "searchTerm": "Operation Rolling Thunder",
-                        "gloss": "Operation Rolling Thunder: Operation"
+                        "gloss": "Rolling Thunder: Dropped 864k tons bombs"
                       },
                       {
                         "id": "kt2_3_s2_c2_t2",
                         "tier": 5,
-                        "label": "chemical weapons: Why did Rolling Thunder",
+                        "label": "Chemical weapons: Napalm & Agent Orange",
                         "lessonIndex": 6,
                         "stageIndex": 3,
                         "searchTerm": "chemical weapons",
-                        "gloss": "chemical weapons: Why did Rolling Thunder"
+                        "gloss": "Chemical weapons: Napalm & Agent Orange"
                       }
                     ]
                   },
@@ -1345,20 +1345,20 @@
                       {
                         "id": "kt2_3_s2_c3_t1",
                         "tier": 5,
-                        "label": "Dr Đặng Thùy Trâm: Dr Đặng Thùy Trâm’s",
+                        "label": "Dr Đặng Thùy Trâm: VC field surgeon’s diary",
                         "lessonIndex": 6,
                         "stageIndex": 4,
                         "searchTerm": "Dr Đặng Thùy Trâm",
-                        "gloss": "Dr Đặng Thùy Trâm: Dr Đặng Thùy Trâm’s"
+                        "gloss": "Dr Đặng Thùy Trâm: VC field surgeon’s diary"
                       },
                       {
                         "id": "kt2_3_s2_c3_t2",
                         "tier": 5,
-                        "label": "wartime field diary: What does Dr Đặng Thùy",
+                        "label": "Field diary: Showed VC resolve under fire",
                         "lessonIndex": 6,
                         "stageIndex": 4,
                         "searchTerm": "wartime field diary",
-                        "gloss": "wartime field diary: What does Dr Đặng Thùy"
+                        "gloss": "Field diary: Showed VC resolve under fire"
                       }
                     ]
                   }
@@ -1381,7 +1381,7 @@
               {
                 "id": "kt2_4_s1",
                 "tier": 3,
-                "label": "Surprise Attacks Across South Vietnam &",
+                "label": "1968 Tet Offensive Across South Vietnam",
                 "dateChip": "1968–1969",
                 "lessonIndex": 7,
                 "stageIndex": 0,
@@ -1392,7 +1392,7 @@
                     "id": "kt2_4_s1_c1",
                     "tier": 4,
                     "tag": "Essay",
-                    "label": "31 January 1968 → Surprise Attacks Across",
+                    "label": "31 Jan 1968: Tet Hits 100+ Towns",
                     "lessonIndex": 7,
                     "stageIndex": 0,
                     "searchTerm": "31 January 1968",
@@ -1401,20 +1401,20 @@
                       {
                         "id": "kt2_4_s1_c1_t1",
                         "tier": 5,
-                        "label": "31 January 1968: On 31 January 1968 the Tet",
+                        "label": "31 Jan 1968: 70k VC hit 100+ southern towns",
                         "lessonIndex": 7,
                         "stageIndex": 0,
                         "searchTerm": "31 January 1968",
-                        "gloss": "31 January 1968: On 31 January 1968 the Tet"
+                        "gloss": "31 Jan 1968: 70k VC hit 100+ southern towns"
                       },
                       {
                         "id": "kt2_4_s1_c1_t2",
                         "tier": 5,
-                        "label": "Tet Offensive: What happened when the Tet",
+                        "label": "Tet Offensive: Attacked US Embassy & Hue",
                         "lessonIndex": 7,
                         "stageIndex": 0,
                         "searchTerm": "Tet Offensive",
-                        "gloss": "Tet Offensive: What happened when the Tet"
+                        "gloss": "Tet Offensive: Attacked US Embassy & Hue"
                       }
                     ]
                   },
@@ -1431,20 +1431,20 @@
                       {
                         "id": "kt2_4_s1_c2_t1",
                         "tier": 5,
-                        "label": "Tet Offensive: Despite 40,000 heavy",
+                        "label": "Heavy VC losses: ~40,000 fighters killed",
                         "lessonIndex": 7,
                         "stageIndex": 1,
                         "searchTerm": "Tet Offensive",
-                        "gloss": "Tet Offensive: Despite 40,000 heavy"
+                        "gloss": "Heavy VC losses: ~40,000 fighters killed"
                       },
                       {
                         "id": "kt2_4_s1_c2_t2",
                         "tier": 5,
-                        "label": "Vietcong: Why did the Tet Offensive shock",
+                        "label": "Credibility gap: Shattered US win claims",
                         "lessonIndex": 7,
                         "stageIndex": 1,
                         "searchTerm": "Vietcong",
-                        "gloss": "Vietcong: Why did the Tet Offensive shock"
+                        "gloss": "Credibility gap: Shattered US win claims"
                       }
                     ]
                   }
@@ -1473,20 +1473,20 @@
                       {
                         "id": "kt2_4_s2_c1_t1",
                         "tier": 5,
-                        "label": "Walter Cronkite: Walter Cronkite called a",
+                        "label": "Walter Cronkite: Called war a stalemate",
                         "lessonIndex": 7,
                         "stageIndex": 2,
                         "searchTerm": "Walter Cronkite",
-                        "gloss": "Walter Cronkite: Walter Cronkite called a"
+                        "gloss": "Walter Cronkite: Called war a stalemate"
                       },
                       {
                         "id": "kt2_4_s2_c1_t2",
                         "tier": 5,
-                        "label": "31 March 1968: How did Walter Cronkite and",
+                        "label": "31 March 1968: LBJ declined re-election",
                         "lessonIndex": 7,
                         "stageIndex": 2,
                         "searchTerm": "31 March 1968",
-                        "gloss": "31 March 1968: How did Walter Cronkite and"
+                        "gloss": "31 March 1968: LBJ declined re-election"
                       }
                     ]
                   },
@@ -1503,20 +1503,20 @@
                       {
                         "id": "kt2_4_s2_c2_t1",
                         "tier": 5,
-                        "label": "16 March 1968: On 16 March 1968, Charlie",
+                        "label": "16 March 1968: Charlie Company at My Lai",
                         "lessonIndex": 7,
                         "stageIndex": 3,
                         "searchTerm": "16 March 1968",
-                        "gloss": "16 March 1968: On 16 March 1968, Charlie"
+                        "gloss": "16 March 1968: Charlie Company at My Lai"
                       },
                       {
                         "id": "kt2_4_s2_c2_t2",
                         "tier": 5,
-                        "label": "My Lai: What happened at the village of My",
+                        "label": "My Lai Massacre: 347–504 civilians killed",
                         "lessonIndex": 7,
                         "stageIndex": 3,
                         "searchTerm": "My Lai",
-                        "gloss": "My Lai: What happened at the village of My"
+                        "gloss": "My Lai Massacre: 347–504 civilians killed"
                       }
                     ]
                   },
@@ -1533,20 +1533,20 @@
                       {
                         "id": "kt2_4_s2_c3_t1",
                         "tier": 5,
-                        "label": "Warrant Officer Hugh Thompson: Warrant",
+                        "label": "Hugh Thompson: Landed chopper to halt fire",
                         "lessonIndex": 7,
                         "stageIndex": 4,
                         "searchTerm": "Warrant Officer Hugh Thompson",
-                        "gloss": "Warrant Officer Hugh Thompson: Warrant"
+                        "gloss": "Hugh Thompson: Landed chopper to halt fire"
                       },
                       {
                         "id": "kt2_4_s2_c3_t2",
                         "tier": 5,
-                        "label": "rescue: How did Hugh Thompson stop My Lai",
+                        "label": "My Lai rescue: Saved surviving villagers",
                         "lessonIndex": 7,
                         "stageIndex": 4,
                         "searchTerm": "rescue",
-                        "gloss": "rescue: How did Hugh Thompson stop My Lai"
+                        "gloss": "My Lai rescue: Saved surviving villagers"
                       }
                     ]
                   }
@@ -1573,7 +1573,7 @@
             "id": "kt3_1",
             "code": "3.1",
             "tier": 2,
-            "label": "1 Nixon’s Vietnamisation and",
+            "label": "3.1 Vietnamisation, Cambodia & Laos",
             "dateChip": "1969–1972",
             "lessonIndex": 8,
             "stageIndex": 0,
@@ -1604,20 +1604,20 @@
                       {
                         "id": "kt3_1_s1_c1_t1",
                         "tier": 5,
-                        "label": "Richard Nixon: Nixon and Kissinger sought",
+                        "label": "Richard Nixon: Promised \"Peace with Honour\"",
                         "lessonIndex": 8,
                         "stageIndex": 0,
                         "searchTerm": "Richard Nixon",
-                        "gloss": "Richard Nixon: Nixon and Kissinger sought"
+                        "gloss": "Richard Nixon: Promised \"Peace with Honour\""
                       },
                       {
                         "id": "kt3_1_s1_c1_t2",
                         "tier": 5,
-                        "label": "Henry Kissinger: What did Nixon and",
+                        "label": "Henry Kissinger: Led secret Paris talks",
                         "lessonIndex": 8,
                         "stageIndex": 0,
                         "searchTerm": "Henry Kissinger",
-                        "gloss": "Henry Kissinger: What did Nixon and"
+                        "gloss": "Henry Kissinger: Led secret Paris talks"
                       }
                     ]
                   },
@@ -1634,20 +1634,20 @@
                       {
                         "id": "kt3_1_s1_c2_t1",
                         "tier": 5,
-                        "label": "policy of Vietnamisation: The policy of",
+                        "label": "Vietnamisation: Cut US troops, trained ARVN",
                         "lessonIndex": 8,
                         "stageIndex": 1,
                         "searchTerm": "policy of Vietnamisation",
-                        "gloss": "policy of Vietnamisation: The policy of"
+                        "gloss": "Vietnamisation: Cut US troops, trained ARVN"
                       },
                       {
                         "id": "kt3_1_s1_c2_t2",
                         "tier": 5,
-                        "label": "ARVN: How did Vietnamisation change US",
+                        "label": "ARVN: Struggled without US air support",
                         "lessonIndex": 8,
                         "stageIndex": 1,
                         "searchTerm": "ARVN",
-                        "gloss": "ARVN: How did Vietnamisation change US"
+                        "gloss": "ARVN: Struggled without US air support"
                       },
                       {
                         "id": "kt3_1_s1_c2_rem_zopp",
@@ -1682,20 +1682,20 @@
                       {
                         "id": "kt3_1_s2_c1_t1",
                         "tier": 5,
-                        "label": "Cambodia: Secret 1969 Operation Menu",
+                        "label": "Cambodia: Secret 1969 Operation Menu raids",
                         "lessonIndex": 8,
                         "stageIndex": 2,
                         "searchTerm": "Cambodia",
-                        "gloss": "Cambodia: Secret 1969 Operation Menu"
+                        "gloss": "Cambodia: Secret 1969 Operation Menu raids"
                       },
                       {
                         "id": "kt3_1_s2_c1_t2",
                         "tier": 5,
-                        "label": "Operation Menu: Why did Nixon bomb Cambodia",
+                        "label": "Operation Menu: Hit Ho Chi Minh Trail bases",
                         "lessonIndex": 8,
                         "stageIndex": 2,
                         "searchTerm": "Operation Menu",
-                        "gloss": "Operation Menu: Why did Nixon bomb Cambodia"
+                        "gloss": "Operation Menu: Hit Ho Chi Minh Trail bases"
                       }
                     ]
                   },
@@ -1712,20 +1712,20 @@
                       {
                         "id": "kt3_1_s2_c2_t1",
                         "tier": 5,
-                        "label": "Cambodia: The 1970 Cambodia and 1971 Laos",
+                        "label": "1970–71 raids: Widened war to Cambodia/Laos",
                         "lessonIndex": 8,
                         "stageIndex": 3,
                         "searchTerm": "Cambodia",
-                        "gloss": "Cambodia: The 1970 Cambodia and 1971 Laos"
+                        "gloss": "1970–71 raids: Widened war to Cambodia/Laos"
                       },
                       {
                         "id": "kt3_1_s2_c2_t2",
                         "tier": 5,
-                        "label": "expanding the war into Laos: Why did the",
+                        "label": "Laos incursion: ARVN routed in Lam Son 719",
                         "lessonIndex": 8,
                         "stageIndex": 3,
                         "searchTerm": "expanding the war into Laos",
-                        "gloss": "expanding the war into Laos: Why did the"
+                        "gloss": "Laos incursion: ARVN routed in Lam Son 719"
                       }
                     ]
                   },
@@ -1742,20 +1742,20 @@
                       {
                         "id": "kt3_1_s2_c3_t1",
                         "tier": 5,
-                        "label": "Madman Theory: Diplomacy with China and the",
+                        "label": "Madman Theory: Nixon bluffed nuclear force",
                         "lessonIndex": 8,
                         "stageIndex": 4,
                         "searchTerm": "Madman Theory",
-                        "gloss": "Madman Theory: Diplomacy with China and the"
+                        "gloss": "Madman Theory: Nixon bluffed nuclear force"
                       },
                       {
                         "id": "kt3_1_s2_c3_t2",
                         "tier": 5,
-                        "label": "diplomacy with China: How did 1972",
+                        "label": "1972 diplomacy: Visited Beijing & Moscow",
                         "lessonIndex": 8,
                         "stageIndex": 4,
                         "searchTerm": "diplomacy with China",
-                        "gloss": "diplomacy with China: How did 1972"
+                        "gloss": "1972 diplomacy: Visited Beijing & Moscow"
                       }
                     ]
                   }
@@ -1778,7 +1778,7 @@
               {
                 "id": "kt3_2_s1",
                 "tier": 3,
-                "label": "Television and the Fulbright Hearings &",
+                "label": "TV Living-Room War & Fulbright Hearings",
                 "dateChip": "1965–1971",
                 "lessonIndex": 9,
                 "stageIndex": 0,
@@ -1798,20 +1798,20 @@
                       {
                         "id": "kt3_2_s1_c1_t1",
                         "tier": 5,
-                        "label": "television: Uncensored TV living-room war",
+                        "label": "Television: Uncensored living-room war news",
                         "lessonIndex": 9,
                         "stageIndex": 0,
                         "searchTerm": "television",
-                        "gloss": "television: Uncensored TV living-room war"
+                        "gloss": "Television: Uncensored living-room war news"
                       },
                       {
                         "id": "kt3_2_s1_c1_t2",
                         "tier": 5,
-                        "label": "living-room war: How did television and the",
+                        "label": "Fulbright Hearings: Questioned war aims",
                         "lessonIndex": 9,
                         "stageIndex": 0,
                         "searchTerm": "living-room war",
-                        "gloss": "living-room war: How did television and the"
+                        "gloss": "Fulbright Hearings: Questioned war aims"
                       }
                     ]
                   },
@@ -1828,20 +1828,20 @@
                       {
                         "id": "kt3_2_s1_c2_t1",
                         "tier": 5,
-                        "label": "draft inequality: Opposition to the war",
+                        "label": "Draft inequality: Hit working-class youth",
                         "lessonIndex": 9,
                         "stageIndex": 1,
                         "searchTerm": "draft inequality",
-                        "gloss": "draft inequality: Opposition to the war"
+                        "gloss": "Draft inequality: Hit working-class youth"
                       },
                       {
                         "id": "kt3_2_s1_c2_t2",
                         "tier": 5,
-                        "label": "Black youth: Why did the US draft spark",
+                        "label": "Black youth: Disproportionate combat losses",
                         "lessonIndex": 9,
                         "stageIndex": 1,
                         "searchTerm": "Black youth",
-                        "gloss": "Black youth: Why did the US draft spark"
+                        "gloss": "Black youth: Disproportionate combat losses"
                       }
                     ]
                   }
@@ -1850,7 +1850,7 @@
               {
                 "id": "kt3_2_s2",
                 "tier": 3,
-                "label": "Kent State University Shootings to The",
+                "label": "Kent State Shootings & Pentagon Papers",
                 "dateChip": "1965–1971",
                 "lessonIndex": 9,
                 "stageIndex": 2,
@@ -1870,20 +1870,20 @@
                       {
                         "id": "kt3_2_s2_c1_t1",
                         "tier": 5,
-                        "label": "Kent State University: On 4 May 1970 the",
+                        "label": "Kent State: National Guard shot 4 students",
                         "lessonIndex": 9,
                         "stageIndex": 2,
                         "searchTerm": "Kent State University",
-                        "gloss": "Kent State University: On 4 May 1970 the"
+                        "gloss": "Kent State: National Guard shot 4 students"
                       },
                       {
                         "id": "kt3_2_s2_c1_t2",
                         "tier": 5,
-                        "label": "National Guard: What happened at Kent State",
+                        "label": "4 May 1970: Sparked 400-campus strikes",
                         "lessonIndex": 9,
                         "stageIndex": 2,
                         "searchTerm": "National Guard",
-                        "gloss": "National Guard: What happened at Kent State"
+                        "gloss": "4 May 1970: Sparked 400-campus strikes"
                       },
                       {
                         "id": "kt3_2_s2_c1_rem_tayd",
@@ -1906,20 +1906,20 @@
                       {
                         "id": "kt3_2_s2_c2_t1",
                         "tier": 5,
-                        "label": "Daniel Ellsberg: Daniel Ellsberg’s 1971",
+                        "label": "Daniel Ellsberg: Leaked Pentagon Papers",
                         "lessonIndex": 9,
                         "stageIndex": 3,
                         "searchTerm": "Daniel Ellsberg",
-                        "gloss": "Daniel Ellsberg: Daniel Ellsberg’s 1971"
+                        "gloss": "Daniel Ellsberg: Leaked Pentagon Papers"
                       },
                       {
                         "id": "kt3_2_s2_c2_t2",
                         "tier": 5,
-                        "label": "Pentagon Papers: Why did the 1971 Pentagon",
+                        "label": "Pentagon Papers: Exposed official lies (1971)",
                         "lessonIndex": 9,
                         "stageIndex": 3,
                         "searchTerm": "Pentagon Papers",
-                        "gloss": "Pentagon Papers: Why did the 1971 Pentagon"
+                        "gloss": "Pentagon Papers: Exposed official lies (1971)"
                       }
                     ]
                   },
@@ -1936,20 +1936,20 @@
                       {
                         "id": "kt3_2_s2_c3_t1",
                         "tier": 5,
-                        "label": "Silent Majority: Nixon’s Silent Majority",
+                        "label": "Silent Majority: Nixon appealed to pro-war US",
                         "lessonIndex": 9,
                         "stageIndex": 4,
                         "searchTerm": "Silent Majority",
-                        "gloss": "Silent Majority: Nixon’s Silent Majority"
+                        "gloss": "Silent Majority: Nixon appealed to pro-war US"
                       },
                       {
                         "id": "kt3_2_s2_c3_t2",
                         "tier": 5,
-                        "label": "Hard Hat: How well did Nixon’s Silent",
+                        "label": "Hard Hat Riot: Clashed with NYC protesters",
                         "lessonIndex": 9,
                         "stageIndex": 4,
                         "searchTerm": "Hard Hat",
-                        "gloss": "Hard Hat: How well did Nixon’s Silent"
+                        "gloss": "Hard Hat Riot: Clashed with NYC protesters"
                       }
                     ]
                   }
@@ -1961,7 +1961,7 @@
             "id": "kt3_3",
             "code": "3.3",
             "tier": 2,
-            "label": "3 The Paris Peace Accords and the",
+            "label": "3.3 Paris Peace Accords & Fall of Saigon",
             "dateChip": "1973–1975",
             "lessonIndex": 10,
             "stageIndex": 0,
@@ -1972,7 +1972,7 @@
               {
                 "id": "kt3_3_s1",
                 "tier": 3,
-                "label": "Four-Party Peace Signing in Paris &",
+                "label": "1973 Paris Peace Accords Signed",
                 "dateChip": "1973–1975",
                 "lessonIndex": 10,
                 "stageIndex": 0,
@@ -1992,11 +1992,11 @@
                       {
                         "id": "kt3_3_s1_c1_t1",
                         "tier": 5,
-                        "label": "Le Duc Tho: Signed 27 Jan 1973 by",
+                        "label": "Le Duc Tho: Signed 27 Jan 1973 Peace Pact",
                         "lessonIndex": 10,
                         "stageIndex": 0,
                         "searchTerm": "Le Duc Tho",
-                        "gloss": "Le Duc Tho: Signed 27 Jan 1973 by"
+                        "gloss": "Le Duc Tho: Signed 27 Jan 1973 Peace Pact"
                       },
                       {
                         "id": "kt3_3_s1_c1_t2",
@@ -2028,20 +2028,20 @@
                       {
                         "id": "kt3_3_s1_c2_t1",
                         "tier": 5,
-                        "label": "withdrawal of US forces: The withdrawal of",
+                        "label": "US withdrawal: Completed 29 March 1973",
                         "lessonIndex": 10,
                         "stageIndex": 1,
                         "searchTerm": "withdrawal of US forces",
-                        "gloss": "withdrawal of US forces: The withdrawal of"
+                        "gloss": "US withdrawal: Completed 29 March 1973"
                       },
                       {
                         "id": "kt3_3_s1_c2_t2",
                         "tier": 5,
-                        "label": "29 March 1973: How did direct US combat",
+                        "label": "Homecoming: Freed 591 US prisoners of war",
                         "lessonIndex": 10,
                         "stageIndex": 1,
                         "searchTerm": "29 March 1973",
-                        "gloss": "29 March 1973: How did direct US combat"
+                        "gloss": "Homecoming: Freed 591 US prisoners of war"
                       }
                     ]
                   }
@@ -2070,20 +2070,20 @@
                       {
                         "id": "kt3_3_s2_c1_t1",
                         "tier": 5,
-                        "label": "Watergate scandal: Watergate toppled Nixon",
+                        "label": "Watergate scandal: Forced Nixon out (1974)",
                         "lessonIndex": 10,
                         "stageIndex": 2,
                         "searchTerm": "Watergate scandal",
-                        "gloss": "Watergate scandal: Watergate toppled Nixon"
+                        "gloss": "Watergate scandal: Forced Nixon out (1974)"
                       },
                       {
                         "id": "kt3_3_s2_c1_t2",
                         "tier": 5,
-                        "label": "Gerald Ford: Why could the US not rescue",
+                        "label": "Gerald Ford: Congress blocked Saigon aid",
                         "lessonIndex": 10,
                         "stageIndex": 2,
                         "searchTerm": "Gerald Ford",
-                        "gloss": "Gerald Ford: Why could the US not rescue"
+                        "gloss": "Gerald Ford: Congress blocked Saigon aid"
                       }
                     ]
                   },
@@ -2100,20 +2100,20 @@
                       {
                         "id": "kt3_3_s2_c2_t1",
                         "tier": 5,
-                        "label": "1975 Spring Offensive: Seeing zero US",
+                        "label": "1975 Spring Offensive: NVA swept south",
                         "lessonIndex": 10,
                         "stageIndex": 3,
                         "searchTerm": "1975 Spring Offensive",
-                        "gloss": "1975 Spring Offensive: Seeing zero US"
+                        "gloss": "1975 Spring Offensive: NVA swept south"
                       },
                       {
                         "id": "kt3_3_s2_c2_t2",
                         "tier": 5,
-                        "label": "Outcome: Why did ARVN collapse inside eight",
+                        "label": "ARVN collapse: Fell inside eight weeks",
                         "lessonIndex": 10,
                         "stageIndex": 3,
                         "searchTerm": "1975 Spring Offensive",
-                        "gloss": "Outcome: Why did ARVN collapse inside eight"
+                        "gloss": "ARVN collapse: Fell inside eight weeks"
                       }
                     ]
                   },
@@ -2130,20 +2130,20 @@
                       {
                         "id": "kt3_3_s2_c3_t1",
                         "tier": 5,
-                        "label": "Operation Frequent Wind: Operation Frequent",
+                        "label": "Frequent Wind: Chopper airlift off Saigon",
                         "lessonIndex": 10,
                         "stageIndex": 4,
                         "searchTerm": "Operation Frequent Wind",
-                        "gloss": "Operation Frequent Wind: Operation Frequent"
+                        "gloss": "Frequent Wind: Chopper airlift off Saigon"
                       },
                       {
                         "id": "kt3_3_s2_c3_t2",
                         "tier": 5,
-                        "label": "30 April 1975: What happened during the",
+                        "label": "30 April 1975: NVA tanks took Saigon",
                         "lessonIndex": 10,
                         "stageIndex": 4,
                         "searchTerm": "30 April 1975",
-                        "gloss": "30 April 1975: What happened during the"
+                        "gloss": "30 April 1975: NVA tanks took Saigon"
                       }
                     ]
                   }
@@ -2186,20 +2186,20 @@
                       {
                         "id": "kt3_4_s1_c1_t1",
                         "tier": 5,
-                        "label": "nationalist commitment: Nationalist",
+                        "label": "Nationalist commitment: Outlasted US will",
                         "lessonIndex": 11,
                         "stageIndex": 0,
                         "searchTerm": "nationalist commitment",
-                        "gloss": "nationalist commitment: Nationalist"
+                        "gloss": "Nationalist commitment: Outlasted US will"
                       },
                       {
                         "id": "kt3_4_s1_c1_t2",
                         "tier": 5,
-                        "label": "Chinese supplies: How did Vietnamese",
+                        "label": "Chinese & Soviet supplies: Armed Hanoi",
                         "lessonIndex": 11,
                         "stageIndex": 0,
                         "searchTerm": "Chinese supplies",
-                        "gloss": "Chinese supplies: How did Vietnamese"
+                        "gloss": "Chinese & Soviet supplies: Armed Hanoi"
                       }
                     ]
                   },
@@ -2216,20 +2216,20 @@
                       {
                         "id": "kt3_4_s1_c2_t1",
                         "tier": 5,
-                        "label": "Search and Destroy: US tactical weaknesses",
+                        "label": "Search & Destroy: Alienated rural villages",
                         "lessonIndex": 11,
                         "stageIndex": 1,
                         "searchTerm": "Search and Destroy",
-                        "gloss": "Search and Destroy: US tactical weaknesses"
+                        "gloss": "Search & Destroy: Alienated rural villages"
                       },
                       {
                         "id": "kt3_4_s1_c2_t2",
                         "tier": 5,
-                        "label": "napalm: How did US tactics and weak South",
+                        "label": "Napalm & bombing: Failed to break NVA",
                         "lessonIndex": 11,
                         "stageIndex": 1,
                         "searchTerm": "napalm",
-                        "gloss": "napalm: How did US tactics and weak South"
+                        "gloss": "Napalm & bombing: Failed to break NVA"
                       }
                     ]
                   }
@@ -2249,7 +2249,7 @@
                     "id": "kt3_4_s2_c1",
                     "tier": 4,
                     "tag": "Utility",
-                    "label": "$168 billion → Media Opposition, Protests and",
+                    "label": "$168bn Cost, TV & Protests Cut Backing",
                     "lessonIndex": 11,
                     "stageIndex": 2,
                     "searchTerm": "$168 billion",
@@ -2267,11 +2267,11 @@
                       {
                         "id": "kt3_4_s2_c1_t2",
                         "tier": 5,
-                        "label": "Kent State: How did US TV, protest and cost",
+                        "label": "Kent State & TV: Eroded US home support",
                         "lessonIndex": 11,
                         "stageIndex": 2,
                         "searchTerm": "Kent State",
-                        "gloss": "Kent State: How did US TV, protest and cost"
+                        "gloss": "Kent State & TV: Eroded US home support"
                       }
                     ]
                   },
@@ -2288,20 +2288,20 @@
                       {
                         "id": "kt3_4_s2_c2_t1",
                         "tier": 5,
-                        "label": "Vietnamese nationalist revolution: Weighing",
+                        "label": "Nationalist revolution: Core cause of win",
                         "lessonIndex": 11,
                         "stageIndex": 3,
                         "searchTerm": "Vietnamese nationalist revolution",
-                        "gloss": "Vietnamese nationalist revolution: Weighing"
+                        "gloss": "Nationalist revolution: Core cause of win"
                       },
                       {
                         "id": "kt3_4_s2_c2_t2",
                         "tier": 5,
-                        "label": "Outcome: Which factor best explains why US",
+                        "label": "Combined factors: VC + tactics + US home front",
                         "lessonIndex": 11,
                         "stageIndex": 3,
                         "searchTerm": "Vietnamese nationalist revolution",
-                        "gloss": "Outcome: Which factor best explains why US"
+                        "gloss": "Combined factors: VC + tactics + US home front"
                       }
                     ]
                   },
@@ -2318,20 +2318,20 @@
                       {
                         "id": "kt3_4_s2_c3_t1",
                         "tier": 5,
-                        "label": "2–3 million Indochinese: The human and",
+                        "label": "2–3m Indochinese deaths: Devastating toll",
                         "lessonIndex": 11,
                         "stageIndex": 4,
                         "searchTerm": "2–3 million Indochinese",
-                        "gloss": "2–3 million Indochinese: The human and"
+                        "gloss": "2–3m Indochinese deaths: Devastating toll"
                       },
                       {
                         "id": "kt3_4_s2_c3_t2",
                         "tier": 5,
-                        "label": "boat people: What lasting human and",
+                        "label": "Boat people: Fled post-1975 Indochina",
                         "lessonIndex": 11,
                         "stageIndex": 4,
                         "searchTerm": "boat people",
-                        "gloss": "boat people: What lasting human and"
+                        "gloss": "Boat people: Fled post-1975 Indochina"
                       }
                     ]
                   }

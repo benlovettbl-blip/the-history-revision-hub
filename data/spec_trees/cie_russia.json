@@ -5,7 +5,10 @@
   "courseTitle": "Russia, 1905–41",
   "examDateBoundary": "1905–1941 (Syllabus 2027–2029)",
   "disclaimer": "Independent educational resource aligned to Cambridge IGCSE History (0470/0977) — not endorsed by Cambridge International Education.",
-  "nonExaminedContextNote": "Zero SPaG marks are awarded on Cambridge IGCSE History (0470/0977) Papers 1, 2, or 4.",
+  "nonExaminedContextNote": {
+    "badge": "Cambridge IGCSE Scope & Zero-SPaG Rule",
+    "summary": "Zero SPaG marks are awarded on Cambridge IGCSE History (0470/0977) Papers 1, 2, or 4."
+  },
   "rescueTop10": [
     {
       "year": "1905",
@@ -78,18 +81,96 @@
           "anchors": [
             {
               "id": "f1_1_a1",
-              "title": "Nicholas II, Tsarist autocracy, the Okhrana, censorship,",
-              "detail": "Nicholas II, Tsarist autocracy, the Okhrana, censorship, and weaknesses of the Russian Empire"
+              "title": "Nicholas II, Tsarist autocracy, the Okhrana, censorship, and weaknesses of the Russian Empire",
+              "detail": "Nicholas II, Tsarist autocracy, the Okhrana, censorship, and weaknesses of the Russian Empire",
+              "dateTag": "1905–1917",
+              "lessonIndex": 0,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Nicholas II, Tsarist autocracy, the Okhrana, censorship, and weaknesses of the Russian…\"?",
+              "facts": [
+                "In 1905, Tsar Nicholas II enforced Tsarist autocracy across Russia without an elected parliament.",
+                "To crush dissent, the regime relied on the Okhrana secret police, Cossack troops, and strict censorship of books and newspapers.",
+                "Specification focus: Nicholas II, Tsarist autocracy, the Okhrana, censorship, and weaknesses of the Russian Empire"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Nicholas."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Nicholas mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Nicholas with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Nicholas"
             },
             {
               "id": "f1_1_a2",
-              "title": "Peasants, industrial workers, middle classes, and ethnic",
-              "detail": "Peasants, industrial workers, middle classes, and ethnic minorities across Russia"
+              "title": "Peasants, industrial workers, middle classes, and ethnic minorities across Russia",
+              "detail": "Peasants, industrial workers, middle classes, and ethnic minorities across Russia",
+              "dateTag": "1905–1917",
+              "lessonIndex": 0,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Peasants, industrial workers, middle classes, and ethnic minorities across Russia\"?",
+              "facts": [
+                "Russia’s small but rising middle classes (doctors, lawyers, teachers, and merchants) resented having no voice in law-making under Tsarist rule in 1905.",
+                "In 1905, Tsar Nicholas II enforced Tsarist autocracy across Russia without an elected parliament.",
+                "Specification focus: Peasants, industrial workers, middle classes, and ethnic minorities across Russia"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Peasants."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Peasants mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Peasants with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Peasants"
             },
             {
               "id": "f1_1_a3",
-              "title": "Opposition groups: Social Revolutionaries (SRs), Menshev",
-              "detail": "Opposition groups: Social Revolutionaries (SRs), Mensheviks, Bolsheviks, and Liberals"
+              "title": "Opposition groups: Social Revolutionaries (SRs), Mensheviks, Bolsheviks, and Liberals",
+              "detail": "Opposition groups: Social Revolutionaries (SRs), Mensheviks, Bolsheviks, and Liberals",
+              "dateTag": "1905–1917",
+              "lessonIndex": 0,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Opposition groups: Social Revolutionaries (SRs), Mensheviks, Bolsheviks, and Liberals\"?",
+              "facts": [
+                "By contrast, the Social Revolutionaries (SRs) looked to the countryside, demanding landlords’ estates be handed to peasants.",
+                "Bolsheviks , led by Vladimir Lenin, built a small, secretive band of professional revolutionaries ready to seize power.",
+                "Specification focus: Opposition groups: Social Revolutionaries (SRs), Mensheviks, Bolsheviks, and Liberals"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Opposition groups."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Opposition groups mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Opposition groups with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Opposition groups"
             }
           ]
         },
@@ -105,18 +186,96 @@
           "anchors": [
             {
               "id": "f1_2_a1",
-              "title": "Defeat in the Russo-Japanese War, Bloody Sunday (January",
-              "detail": "Defeat in the Russo-Japanese War, Bloody Sunday (January 1905), and the 1905 Revolution"
+              "title": "Defeat in the Russo-Japanese War, Bloody Sunday (January 1905), and the 1905 Revolution",
+              "detail": "Defeat in the Russo-Japanese War, Bloody Sunday (January 1905), and the 1905 Revolution",
+              "dateTag": "1905–1917",
+              "lessonIndex": 1,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Defeat in the Russo-Japanese War, Bloody Sunday (January 1905), and the 1905 Revolution\"?",
+              "facts": [
+                "On 22 January 1905 (9 January Old Style), Father Gapon led thousands of peaceful workers towards the Winter Palace carrying icons and a petition begging for fairer wages.",
+                "Bloody Sunday shattered trust in the Tsar as the “Little Father” of his people.",
+                "Specification focus: Defeat in the Russo-Japanese War, Bloody Sunday (January 1905), and the 1905 Revolution"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Defeat Russo-Japanese War."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Defeat Russo-Japanese War mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Defeat Russo-Japanese War with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Defeat Russo-Japanese War"
             },
             {
               "id": "f1_2_a2",
-              "title": "October Manifesto, Fundamental Laws, and limited power o",
-              "detail": "October Manifesto, Fundamental Laws, and limited power of the four Dumas"
+              "title": "October Manifesto, Fundamental Laws, and limited power of the four Dumas",
+              "detail": "October Manifesto, Fundamental Laws, and limited power of the four Dumas",
+              "dateTag": "1905–1917",
+              "lessonIndex": 1,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"October Manifesto, Fundamental Laws, and limited power of the four Dumas\"?",
+              "facts": [
+                "In April 1906, his Fundamental Laws clawed back real power.",
+                "Advised by Sergei Witte, Nicholas II signed the October Manifesto in October 1905.",
+                "Specification focus: October Manifesto, Fundamental Laws, and limited power of the four Dumas"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing October Manifesto."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why October Manifesto mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on October Manifesto with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "October Manifesto"
             },
             {
               "id": "f1_2_a3",
-              "title": "Stolypin’s reforms, land changes, suppression, and the L",
-              "detail": "Stolypin’s reforms, land changes, suppression, and the Lena Goldfields massacre (1912)"
+              "title": "Stolypin’s reforms, land changes, suppression, and the Lena Goldfields massacre (1912)",
+              "detail": "Stolypin’s reforms, land changes, suppression, and the Lena Goldfields massacre (1912)",
+              "dateTag": "1905–1917",
+              "lessonIndex": 1,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Stolypin’s reforms, land changes, suppression, and the Lena Goldfields massacre (1912)\"?",
+              "facts": [
+                "In April 1912, troops shot dead over 200 striking Siberian miners at the Lena Goldfields massacre .",
+                "Stolypin paired tough suppression with economic reform.",
+                "Specification focus: Stolypin’s reforms, land changes, suppression, and the Lena Goldfields massacre (1912)"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Stolypin’s reforms."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Stolypin’s reforms mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Stolypin’s reforms with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Stolypin’s reforms"
             }
           ]
         },
@@ -132,18 +291,96 @@
           "anchors": [
             {
               "id": "f1_3_a1",
-              "title": "Military defeats, shell shortages, transport breakdown, ",
-              "detail": "Military defeats, shell shortages, transport breakdown, inflation, and food queues"
+              "title": "Military defeats, shell shortages, transport breakdown, inflation, and food queues",
+              "detail": "Military defeats, shell shortages, transport breakdown, inflation, and food queues",
+              "dateTag": "1905–1917",
+              "lessonIndex": 2,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Military defeats, shell shortages, transport breakdown, inflation, and food queues\"?",
+              "facts": [
+                "Railways prioritised military trains, causing a total transport breakdown that left grain rotting at stations while cities starved.",
+                "By 1915, severe shell shortages and missing boots forced unarmed recruits to wait behind the line to pick up fallen comrades’ rifles.",
+                "Specification focus: Military defeats, shell shortages, transport breakdown, inflation, and food queues"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Military defeats."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Military defeats mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Military defeats with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Military defeats"
             },
             {
               "id": "f1_3_a2",
-              "title": "Nicholas II taking command at the front, Tsarina Alexand",
-              "detail": "Nicholas II taking command at the front, Tsarina Alexandra, and Rasputin’s influence"
+              "title": "Nicholas II taking command at the front, Tsarina Alexandra, and Rasputin’s influence",
+              "detail": "Nicholas II taking command at the front, Tsarina Alexandra, and Rasputin’s influence",
+              "dateTag": "1905–1917",
+              "lessonIndex": 2,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Nicholas II taking command at the front, Tsarina Alexandra, and Rasputin’s influence\"?",
+              "facts": [
+                "In August 1915, Nicholas II made a fatal mistake by taking personal command of the army at the front.",
+                "Meanwhile, he left governing Petrograd to his German-born wife, Tsarina Alexandra , whom suspicious Russians distrusted as a possible traitor.",
+                "Specification focus: Nicholas II taking command at the front, Tsarina Alexandra, and Rasputin’s influence"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Nicholas taking command."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Nicholas taking command mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Nicholas taking command with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Nicholas taking command"
             },
             {
               "id": "f1_3_a3",
-              "title": "International Women’s Day strikes, Petrograd garrison mu",
-              "detail": "International Women’s Day strikes, Petrograd garrison mutiny, and abdication of Nicholas II"
+              "title": "International Women’s Day strikes, Petrograd garrison mutiny, and abdication of Nicholas II",
+              "detail": "International Women’s Day strikes, Petrograd garrison mutiny, and abdication of Nicholas II",
+              "dateTag": "1905–1917",
+              "lessonIndex": 2,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"International Women’s Day strikes, Petrograd garrison mutiny, and abdication of…\"?",
+              "facts": [
+                "By 12 March, the Petrograd garrison mutiny swept across barracks.",
+                "On 8 March 1917 (23 February by Russia’s old calendar), angry textile workers marked International Women’s Day by walking out of mills and demanding bread, fuel, and peace.",
+                "Specification focus: International Women’s Day strikes, Petrograd garrison mutiny, and abdication of Nicholas II"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing International Women’s Day."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why International Women’s Day mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on International Women’s Day with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "International Women’s Day"
             }
           ]
         }
@@ -168,18 +405,96 @@
           "anchors": [
             {
               "id": "f2_1_a1",
-              "title": "Dual Power between the Provisional Government, Petrograd",
-              "detail": "Dual Power between the Provisional Government, Petrograd Soviet, and Order No. 1"
+              "title": "Dual Power between the Provisional Government, Petrograd Soviet, and Order No. 1",
+              "detail": "Dual Power between the Provisional Government, Petrograd Soviet, and Order No. 1",
+              "dateTag": "1917–1924",
+              "lessonIndex": 3,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Dual Power between the Provisional Government, Petrograd Soviet, and Order No. 1\"?",
+              "facts": [
+                "1 ordered troops to obey the Provisional Government only when orders matched Soviet decisions—stripping ministers of real command over the army.",
+                "In late August 1917, army commander General Kornilov marched troops toward Petrograd aiming to crush the Soviet and restore strict order.",
+                "Specification focus: Dual Power between the Provisional Government, Petrograd Soviet, and Order No. 1"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Dual Power between."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Dual Power between mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Dual Power between with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Dual Power between"
             },
             {
               "id": "f2_1_a2",
-              "title": "War continuation, land delays, Lenin’s April Theses, and",
-              "detail": "War continuation, land delays, Lenin’s April Theses, and Peace, Bread, Land"
+              "title": "War continuation, land delays, Lenin’s April Theses, and Peace, Bread, Land",
+              "detail": "War continuation, land delays, Lenin’s April Theses, and Peace, Bread, Land",
+              "dateTag": "1917–1924",
+              "lessonIndex": 3,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"War continuation, land delays, Lenin’s April Theses, and Peace, Bread, Land\"?",
+              "facts": [
+                "Arriving in Petrograd in April 1917, Lenin shocked even his own followers by publishing his radical April Theses .",
+                "His unforgettable slogan, “Peace, Bread, Land” , offered war-weary troops peace, starving cities bread, and impatient peasants instant land, setting the Bolsheviks starkly apart from every rival.",
+                "Specification focus: War continuation, land delays, Lenin’s April Theses, and Peace, Bread, Land"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing War continuation."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why War continuation mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on War continuation with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "War continuation"
             },
             {
               "id": "f2_1_a3",
-              "title": "July Days, the Kornilov Affair, and surging Bolshevik ar",
-              "detail": "July Days, the Kornilov Affair, and surging Bolshevik arming of Red Guards"
+              "title": "July Days, the Kornilov Affair, and surging Bolshevik arming of Red Guards",
+              "detail": "July Days, the Kornilov Affair, and surging Bolshevik arming of Red Guards",
+              "dateTag": "1917–1924",
+              "lessonIndex": 3,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"July Days, the Kornilov Affair, and surging Bolshevik arming of Red Guards\"?",
+              "facts": [
+                "By September, surging Bolshevik support and the arming of Red Guards won majorities in both Petrograd and Moscow Soviets.",
+                "The Kornilov Affair ruined Kerensky (looking weak) and made Bolsheviks saviours of the revolution.",
+                "Specification focus: July Days, the Kornilov Affair, and surging Bolshevik arming of Red Guards"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing July Days."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why July Days mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on July Days with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "July Days"
             }
           ]
         },
@@ -195,18 +510,96 @@
           "anchors": [
             {
               "id": "f2_2_a1",
-              "title": "Trotsky, the Military Revolutionary Committee (MRC), and",
-              "detail": "Trotsky, the Military Revolutionary Committee (MRC), and seizure of Petrograd"
+              "title": "Trotsky, the Military Revolutionary Committee (MRC), and seizure of Petrograd",
+              "detail": "Trotsky, the Military Revolutionary Committee (MRC), and seizure of Petrograd",
+              "dateTag": "1917–1924",
+              "lessonIndex": 4,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Trotsky, the Military Revolutionary Committee (MRC), and seizure of Petrograd\"?",
+              "facts": [
+                "Convinced the Provisional Government was weak, Lenin urged an immediate coup, while Leon Trotsky planned every detail as head of the Military Revolutionary Committee (MRC) .",
+                "On the night of 6–7 November 1917 (24–25 October Old Style), disciplined Red Guards quietly seized Petrograd’s bridges, railway stations, telephone exchanges, and State Bank.",
+                "Specification focus: Trotsky, the Military Revolutionary Committee (MRC), and seizure of Petrograd"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Trotsky."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Trotsky mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Trotsky with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Trotsky"
             },
             {
               "id": "f2_2_a2",
-              "title": "Sovnarkom, early Bolshevik decrees on land, peace, and w",
-              "detail": "Sovnarkom, early Bolshevik decrees on land, peace, and workers’ control, and Cheka terror"
+              "title": "Sovnarkom, early Bolshevik decrees on land, peace, and workers’ control, and Cheka terror",
+              "detail": "Sovnarkom, early Bolshevik decrees on land, peace, and workers’ control, and Cheka terror",
+              "dateTag": "1917–1924",
+              "lessonIndex": 4,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Sovnarkom, early Bolshevik decrees on land, peace, and workers’ control, and Cheka terror\"?",
+              "facts": [
+                "The Decree on Peace sought an immediate ceasefire ending Russia’s role in the war, alongside workers’ factory control and an eight-hour day.",
+                "Lenin formed a new Bolshevik cabinet called Sovnarkom , ruling by decree without waiting for elections.",
+                "Specification focus: Sovnarkom, early Bolshevik decrees on land, peace, and workers’ control, and Cheka terror"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Sovnarkom."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Sovnarkom mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Sovnarkom with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Sovnarkom"
             },
             {
               "id": "f2_2_a3",
-              "title": "Closure of the Constituent Assembly (January 1918) and t",
-              "detail": "Closure of the Constituent Assembly (January 1918) and the Treaty of Brest-Litovsk"
+              "title": "Closure of the Constituent Assembly (January 1918) and the Treaty of Brest-Litovsk",
+              "detail": "Closure of the Constituent Assembly (January 1918) and the Treaty of Brest-Litovsk",
+              "dateTag": "1917–1924",
+              "lessonIndex": 4,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Closure of the Constituent Assembly (January 1918) and the Treaty of Brest-Litovsk\"?",
+              "facts": [
+                "When German armies resumed advancing unchecked, Lenin forced his furious comrades to sign the Treaty of Brest-Litovsk on 3 March 1918.",
+                "When the assembly met on 18 January 1918 and refused to accept Sovnarkom’s authority, Lenin called it an outdated “bourgeois” talking shop.",
+                "Specification focus: Closure of the Constituent Assembly (January 1918) and the Treaty of Brest-Litovsk"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Closure Constituent Assembly."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Closure Constituent Assembly mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Closure Constituent Assembly with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Closure Constituent Assembly"
             }
           ]
         },
@@ -222,18 +615,96 @@
           "anchors": [
             {
               "id": "f2_3_a1",
-              "title": "Reds versus Whites and Greens, foreign intervention, Red",
-              "detail": "Reds versus Whites and Greens, foreign intervention, Red Army, Trotsky, and Red Terror"
+              "title": "Reds versus Whites and Greens, foreign intervention, Red Army, Trotsky, and Red Terror",
+              "detail": "Reds versus Whites and Greens, foreign intervention, Red Army, Trotsky, and Red Terror",
+              "dateTag": "1917–1924",
+              "lessonIndex": 5,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Reds versus Whites and Greens, foreign intervention, Red Army, Trotsky, and Red Terror\"?",
+              "facts": [
+                "In the Civil War of mid-1918, Reds versus Whites and Greens tore Russia apart.",
+                "Meanwhile, Britain, France, the USA, and Japan sent foreign intervention troops and weapons to help topple the Bolsheviks.",
+                "Specification focus: Reds versus Whites and Greens, foreign intervention, Red Army, Trotsky, and Red Terror"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Reds versus Whites."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Reds versus Whites mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Reds versus Whites with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Reds versus Whites"
             },
             {
               "id": "f2_3_a2",
-              "title": "War Communism, grain requisitioning, famine, and the 192",
-              "detail": "War Communism, grain requisitioning, famine, and the 1921 Kronstadt mutiny"
+              "title": "War Communism, grain requisitioning, famine, and the 1921 Kronstadt mutiny",
+              "detail": "War Communism, grain requisitioning, famine, and the 1921 Kronstadt mutiny",
+              "dateTag": "1917–1924",
+              "lessonIndex": 5,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"War Communism, grain requisitioning, famine, and the 1921 Kronstadt mutiny\"?",
+              "facts": [
+                "Combined with drought and railway collapse, terrible famine struck the Volga region in 1921, killing roughly five million people.",
+                "In March 1921, sailors at the island naval fortress of Kronstadt —once hailed as the “pride and glory” of the 1917 revolution—mutinied against Bolshevik dictatorship.",
+                "Specification focus: War Communism, grain requisitioning, famine, and the 1921 Kronstadt mutiny"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing War Communism."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why War Communism mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on War Communism with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "War Communism"
             },
             {
               "id": "f2_3_a3",
-              "title": "The New Economic Policy (NEP), nepmen, partial recovery,",
-              "detail": "The New Economic Policy (NEP), nepmen, partial recovery, and creation of the USSR (1922)"
+              "title": "The New Economic Policy (NEP), nepmen, partial recovery, and creation of the USSR (1922)",
+              "detail": "The New Economic Policy (NEP), nepmen, partial recovery, and creation of the USSR (1922)",
+              "dateTag": "1917–1924",
+              "lessonIndex": 5,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"The New Economic Policy (NEP), nepmen, partial recovery, and creation of the USSR (1922)\"?",
+              "facts": [
+                "At the March 1921 Party Congress, Lenin introduced the New Economic Policy (NEP) , describing it as “one step backwards to take two steps forwards”.",
+                "In December 1922, the Bolsheviks formed the USSR (Soviet Union), before Lenin died in January 1924.",
+                "Specification focus: The New Economic Policy (NEP), nepmen, partial recovery, and creation of the USSR (1922)"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing New Economic Policy."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why New Economic Policy mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on New Economic Policy with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "New Economic Policy"
             }
           ]
         }
@@ -258,18 +729,96 @@
           "anchors": [
             {
               "id": "f3_1_a1",
-              "title": "Lenin’s Testament, his funeral, and Stalin’s role as Gen",
-              "detail": "Lenin’s Testament, his funeral, and Stalin’s role as General Secretary of the Communist Party"
+              "title": "Lenin’s Testament, his funeral, and Stalin’s role as General Secretary of the Communist Party",
+              "detail": "Lenin’s Testament, his funeral, and Stalin’s role as General Secretary of the Communist Party",
+              "dateTag": "1924–1941",
+              "lessonIndex": 6,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Lenin’s Testament, his funeral, and Stalin’s role as General Secretary of the…\"?",
+              "facts": [
+                "Before his death in January 1924, Lenin wrote a private letter— Lenin’s Testament —warning that Stalin had gathered dangerous power and urging comrades to remove him as General Secretary.",
+                "Ambitious rivals mocked Stalin as a dull bureaucrat, overlooking his appointment in 1922 as General Secretary of the Communist Party.",
+                "Specification focus: Lenin’s Testament, his funeral, and Stalin’s role as General Secretary of the Communist Party"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Lenin’s Testament."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Lenin’s Testament mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Lenin’s Testament with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Lenin’s Testament"
             },
             {
               "id": "f3_1_a2",
-              "title": "Socialism in One Country versus Trotsky’s Permanent Revo",
-              "detail": "Socialism in One Country versus Trotsky’s Permanent Revolution"
+              "title": "Socialism in One Country versus Trotsky’s Permanent Revolution",
+              "detail": "Socialism in One Country versus Trotsky’s Permanent Revolution",
+              "dateTag": "1924–1941",
+              "lessonIndex": 6,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Socialism in One Country versus Trotsky’s Permanent Revolution\"?",
+              "facts": [
+                "Stalin offered a rival slogan—Socialism in One Country versus Permanent Revolution.",
+                "Trotsky championed Permanent Revolution , arguing the USSR could only survive if Communism spread quickly across wealthy industrial Europe.",
+                "Specification focus: Socialism in One Country versus Trotsky’s Permanent Revolution"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Socialism One Country."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Socialism One Country mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Socialism One Country with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Socialism One Country"
             },
             {
               "id": "f3_1_a3",
-              "title": "Outmanoeuvring Zinoviev, Kamenev, Trotsky, and Bukharin ",
-              "detail": "Outmanoeuvring Zinoviev, Kamenev, Trotsky, and Bukharin to dominate the Politburo"
+              "title": "Outmanoeuvring Zinoviev, Kamenev, Trotsky, and Bukharin to dominate the Politburo",
+              "detail": "Outmanoeuvring Zinoviev, Kamenev, Trotsky, and Bukharin to dominate the Politburo",
+              "dateTag": "1924–1941",
+              "lessonIndex": 6,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Outmanoeuvring Zinoviev, Kamenev, Trotsky, and Bukharin to dominate the Politburo\"?",
+              "facts": [
+                "Yet because the letter also criticised Trotsky, Zinoviev, Kamenev, and Bukharin, rival leaders agreed not to publish it, sparing Stalin’s career.",
+                "Once Trotsky was weakened, Stalin immediately switched sides to join Right leader Nikolai Bukharin —backing the NEP to isolate Zinoviev and Kamenev.",
+                "Specification focus: Outmanoeuvring Zinoviev, Kamenev, Trotsky, and Bukharin to dominate the Politburo"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Outmanoeuvring Zinoviev."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Outmanoeuvring Zinoviev mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Outmanoeuvring Zinoviev with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Outmanoeuvring Zinoviev"
             }
           ]
         },
@@ -285,18 +834,96 @@
           "anchors": [
             {
               "id": "f3_2_a1",
-              "title": "Assassination of Kirov (1934), Moscow Show Trials, and r",
-              "detail": "Assassination of Kirov (1934), Moscow Show Trials, and removal of Old Bolsheviks"
+              "title": "Assassination of Kirov (1934), Moscow Show Trials, and removal of Old Bolsheviks",
+              "detail": "Assassination of Kirov (1934), Moscow Show Trials, and removal of Old Bolsheviks",
+              "dateTag": "1924–1941",
+              "lessonIndex": 7,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Assassination of Kirov (1934), Moscow Show Trials, and removal of Old Bolsheviks\"?",
+              "facts": [
+                "Stalin staged three Moscow Show Trials in 1936, 1937, and 1938.",
+                "On 1 December 1934, a lone gunman shot Kirov dead outside his office.",
+                "Specification focus: Assassination of Kirov (1934), Moscow Show Trials, and removal of Old Bolsheviks"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Assassination Kirov."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Assassination Kirov mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Assassination Kirov with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Assassination Kirov"
             },
             {
               "id": "f3_2_a2",
-              "title": "Purge of the Red Army, Yezhov, NKVD arrests, mass execut",
-              "detail": "Purge of the Red Army, Yezhov, NKVD arrests, mass executions, and suspicion"
+              "title": "Purge of the Red Army, Yezhov, NKVD arrests, mass executions, and suspicion",
+              "detail": "Purge of the Red Army, Yezhov, NKVD arrests, mass executions, and suspicion",
+              "dateTag": "1924–1941",
+              "lessonIndex": 7,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Purge of the Red Army, Yezhov, NKVD arrests, mass executions, and suspicion\"?",
+              "facts": [
+                "Mass executions shot over 700,000 people in 1937–38 alone before Stalin scapegoated Yezhov, replacing him with Beria and executing Yezhov himself.",
+                "Blaming a vast “Trotskyite conspiracy”, Stalin passed emergency laws enabling swift arrests, secret trials, and immediate executions without appeal—turning party paranoia into the sweeping Great Purges .",
+                "Specification focus: Purge of the Red Army, Yezhov, NKVD arrests, mass executions, and suspicion"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Purge Red Army."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Purge Red Army mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Purge Red Army with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Purge Red Army"
             },
             {
               "id": "f3_2_a3",
-              "title": "Forced labour inside the Gulag camp system across Siberi",
-              "detail": "Forced labour inside the Gulag camp system across Siberia and the far north"
+              "title": "Forced labour inside the Gulag camp system across Siberia and the far north",
+              "detail": "Forced labour inside the Gulag camp system across Siberia and the far north",
+              "dateTag": "1924–1941",
+              "lessonIndex": 7,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Forced labour inside the Gulag camp system across Siberia and the far north\"?",
+              "facts": [
+                "Victims sentenced to ten or twenty years vanished into the Gulag —a vast network of forced-labour camps sprawling across freezing Siberia, Kolyma, and the Arctic north.",
+                "Yet the Gulag served two grim aims for Stalin: terrorising survivors into silence while supplying expendable forced labour to expand Soviet heavy industry.",
+                "Specification focus: Forced labour inside the Gulag camp system across Siberia and the far north"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Forced labour inside."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Forced labour inside mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Forced labour inside with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Forced labour inside"
             }
           ]
         },
@@ -312,18 +939,96 @@
           "anchors": [
             {
               "id": "f3_3_a1",
-              "title": "Cult of personality, rewriting history, erased photograp",
-              "detail": "Cult of personality, rewriting history, erased photographs, and Socialist Realism"
+              "title": "Cult of personality, rewriting history, erased photographs, and Socialist Realism",
+              "detail": "Cult of personality, rewriting history, erased photographs, and Socialist Realism",
+              "dateTag": "1924–1941",
+              "lessonIndex": 8,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Cult of personality, rewriting history, erased photographs, and Socialist Realism\"?",
+              "facts": [
+                "This deliberate cult of personality turned a cautious leader into an infallible hero.",
+                "Simultaneously, censors practised systematic rewriting of history .",
+                "Specification focus: Cult of personality, rewriting history, erased photographs, and Socialist Realism"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Cult personality."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Cult personality mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Cult personality with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Cult personality"
             },
             {
               "id": "f3_3_a2",
-              "title": "Control of schools, Young Pioneers, Komsomol, religion, ",
-              "detail": "Control of schools, Young Pioneers, Komsomol, religion, and the Russian Orthodox Church"
+              "title": "Control of schools, Young Pioneers, Komsomol, religion, and the Russian Orthodox Church",
+              "detail": "Control of schools, Young Pioneers, Komsomol, religion, and the Russian Orthodox Church",
+              "dateTag": "1924–1941",
+              "lessonIndex": 8,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Control of schools, Young Pioneers, Komsomol, religion, and the Russian Orthodox Church\"?",
+              "facts": [
+                "Communism rejected religion as an “opium” distracting workers from revolution, so Stalin launched brutal campaigns against the Russian Orthodox Church , mosques, and synagogues.",
+                "Outside class, children joined the Young Pioneers (ages 10–15) wearing red neckerchiefs for camping, sports, and singing patriotic songs.",
+                "Specification focus: Control of schools, Young Pioneers, Komsomol, religion, and the Russian Orthodox Church"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Control schools."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Control schools mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Control schools with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Control schools"
             },
             {
               "id": "f3_3_a3",
-              "title": "The 1936 Soviet Constitution: democratic promises versus",
-              "detail": "The 1936 Soviet Constitution: democratic promises versus one-party dictatorship"
+              "title": "The 1936 Soviet Constitution: democratic promises versus one-party dictatorship",
+              "detail": "The 1936 Soviet Constitution: democratic promises versus one-party dictatorship",
+              "dateTag": "1924–1941",
+              "lessonIndex": 8,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"The 1936 Soviet Constitution: democratic promises versus one-party dictatorship\"?",
+              "facts": [
+                "In December 1936, Stalin unveiled the 1936 Soviet Constitution , staging democratic promises versus a harsh one-party dictatorship .",
+                "In December 1931, engineers famously dynamited Moscow’s huge Cathedral of Christ the Saviour to make space for an enormous planned Palace of the Soviets—which was never built.",
+                "Specification focus: The 1936 Soviet Constitution: democratic promises versus one-party dictatorship"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing 1936 Soviet Constitution."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why 1936 Soviet Constitution mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on 1936 Soviet Constitution with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "1936 Soviet Constitution"
             }
           ]
         }
@@ -348,18 +1053,96 @@
           "anchors": [
             {
               "id": "f4_1_a1",
-              "title": "Reasons for collectivisation: grain crises, feeding citi",
-              "detail": "Reasons for collectivisation: grain crises, feeding cities, and funding machinery"
+              "title": "Reasons for collectivisation: grain crises, feeding cities, and funding machinery",
+              "detail": "Reasons for collectivisation: grain crises, feeding cities, and funding machinery",
+              "dateTag": "1928–1941",
+              "lessonIndex": 9,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Reasons for collectivisation: grain crises, feeding cities, and funding machinery\"?",
+              "facts": [
+                "State grain procurement doubled compared with 1928, feeding urban workers and funding foreign machinery—while millions of displaced villagers poured into new factory towns.",
+                "By 1927–28, sharp grain crises alarmed Stalin, pushing him into collectivisation by 1929.",
+                "Specification focus: Reasons for collectivisation: grain crises, feeding cities, and funding machinery"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Reasons collectivisation."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Reasons collectivisation mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Reasons collectivisation with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Reasons collectivisation"
             },
             {
               "id": "f4_1_a2",
-              "title": "Dekulakisation, kolkhoz collective farms, peasant resist",
-              "detail": "Dekulakisation, kolkhoz collective farms, peasant resistance, and destroyed livestock"
+              "title": "Dekulakisation, kolkhoz collective farms, peasant resistance, and destroyed livestock",
+              "detail": "Dekulakisation, kolkhoz collective farms, peasant resistance, and destroyed livestock",
+              "dateTag": "1928–1941",
+              "lessonIndex": 9,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Dekulakisation, kolkhoz collective farms, peasant resistance, and destroyed livestock\"?",
+              "facts": [
+                "Combining tiny strips into huge, state-controlled kolkhoz collective farms using modern tractors promised bigger harvests, easier grain collection, and millions of spare villagers freed to work inside new industrial factories.",
+                "Forced into huge kolkhoz farms, peasants lost control of their own land, horses, and harvest.",
+                "Specification focus: Dekulakisation, kolkhoz collective farms, peasant resistance, and destroyed livestock"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Dekulakisation."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Dekulakisation mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Dekulakisation with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Dekulakisation"
             },
             {
               "id": "f4_1_a3",
-              "title": "Catastrophic famine across Ukraine (Holodomor), Kazakhst",
-              "detail": "Catastrophic famine across Ukraine (Holodomor), Kazakhstan, and southern Russia"
+              "title": "Catastrophic famine across Ukraine (Holodomor), Kazakhstan, and southern Russia",
+              "detail": "Catastrophic famine across Ukraine (Holodomor), Kazakhstan, and southern Russia",
+              "dateTag": "1928–1941",
+              "lessonIndex": 9,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Catastrophic famine across Ukraine (Holodomor), Kazakhstan, and southern Russia\"?",
+              "facts": [
+                "A terrible famine swept southern Russia, the Volga, Kazakhstan (losing over a third of its population), and above all Ukraine .",
+                "Many historians estimate roughly four to seven million people died across the USSR during 1932–33.",
+                "Specification focus: Catastrophic famine across Ukraine (Holodomor), Kazakhstan, and southern Russia"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Catastrophic famine across."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Catastrophic famine across mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Catastrophic famine across with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Catastrophic famine across"
             }
           ]
         },
@@ -375,18 +1158,96 @@
           "anchors": [
             {
               "id": "f4_2_a1",
-              "title": "Gosplan, targets of the First, Second, and Third Five-Ye",
-              "detail": "Gosplan, targets of the First, Second, and Third Five-Year Plans for coal, steel, and oil"
+              "title": "Gosplan, targets of the First, Second, and Third Five-Year Plans for coal, steel, and oil",
+              "detail": "Gosplan, targets of the First, Second, and Third Five-Year Plans for coal, steel, and oil",
+              "dateTag": "1928–1941",
+              "lessonIndex": 10,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Gosplan, targets of the First, Second, and Third Five-Year Plans for coal, steel, and oil\"?",
+              "facts": [
+                "The First Five-Year Plan (1928–32) focused on coal, iron, steel, oil, and electricity.",
+                "Central planners at Gosplan set staggering five-year targets for every mine, railway, and factory—focusing first on heavy industry rather than consumer luxuries like shoes or coats.",
+                "Specification focus: Gosplan, targets of the First, Second, and Third Five-Year Plans for coal, steel, and oil"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Gosplan."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Gosplan mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Gosplan with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Gosplan"
             },
             {
               "id": "f4_2_a2",
-              "title": "Showpiece projects: Magnitogorsk, Dnieproges dam, Belomo",
-              "detail": "Showpiece projects: Magnitogorsk, Dnieproges dam, Belomor Canal, and Stakhanovites"
+              "title": "Showpiece projects: Magnitogorsk, Dnieproges dam, Belomor Canal, and Stakhanovites",
+              "detail": "Showpiece projects: Magnitogorsk, Dnieproges dam, Belomor Canal, and Stakhanovites",
+              "dateTag": "1928–1941",
+              "lessonIndex": 10,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Showpiece projects: Magnitogorsk, Dnieproges dam, Belomor Canal, and Stakhanovites\"?",
+              "facts": [
+                "Dug in just twenty months using picks, wheelbarrows, and bare hands, the Belomor Canal (White Sea–Baltic Canal) used tens of thousands of Gulag prisoners.",
+                "East of the Ural Mountains—safely distant from foreign borders—workers built Magnitogorsk from bare frozen steppe into a colossal steel city feeding future tank factories.",
+                "Specification focus: Showpiece projects: Magnitogorsk, Dnieproges dam, Belomor Canal, and Stakhanovites"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Showpiece projects."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Showpiece projects mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Showpiece projects with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Showpiece projects"
             },
             {
               "id": "f4_2_a3",
-              "title": "Achievements in output and defence versus waste, shoddy ",
-              "detail": "Achievements in output and defence versus waste, shoddy goods, and human cost"
+              "title": "Achievements in output and defence versus waste, shoddy goods, and human cost",
+              "detail": "Achievements in output and defence versus waste, shoddy goods, and human cost",
+              "dateTag": "1928–1941",
+              "lessonIndex": 10,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Achievements in output and defence versus waste, shoddy goods, and human cost\"?",
+              "facts": [
+                "Output and defence versus waste defined the plans.",
+                "Factories churned out shoddy goods —tractors breaking down on day one, fragile steel plates, leaky shoes, and oversized nails—while raw materials rotted outside uncoordinated sites.",
+                "Specification focus: Achievements in output and defence versus waste, shoddy goods, and human cost"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Achievements output defence."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Achievements output defence mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Achievements output defence with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Achievements output defence"
             }
           ]
         },
@@ -402,18 +1263,96 @@
           "anchors": [
             {
               "id": "f4_3_a1",
-              "title": "Workers’ housing, rationing, internal passports, strict ",
-              "detail": "Workers’ housing, rationing, internal passports, strict discipline, and Moscow Metro pride"
+              "title": "Workers’ housing, rationing, internal passports, strict discipline, and Moscow Metro pride",
+              "detail": "Workers’ housing, rationing, internal passports, strict discipline, and Moscow Metro pride",
+              "dateTag": "1928–1941",
+              "lessonIndex": 11,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Workers’ housing, rationing, internal passports, strict discipline, and Moscow Metro pride\"?",
+              "facts": [
+                "To stop exhausted workers drifting from harsh plants to better ones, Stalin introduced internal passports in December 1932.",
+                "Bread, meat, and butter faced strict rationing until 1935, leaving long queues for scarce everyday goods.",
+                "Specification focus: Workers’ housing, rationing, internal passports, strict discipline, and Moscow Metro pride"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Workers’ housing."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Workers’ housing mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Workers’ housing with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Workers’ housing"
             },
             {
               "id": "f4_3_a2",
-              "title": "Impact on women: factory work, childcare, Great Retreat,",
-              "detail": "Impact on women: factory work, childcare, Great Retreat, motherhood, and unequal pay"
+              "title": "Impact on women: factory work, childcare, Great Retreat, motherhood, and unequal pay",
+              "detail": "Impact on women: factory work, childcare, Great Retreat, motherhood, and unequal pay",
+              "dateTag": "1928–1941",
+              "lessonIndex": 11,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Impact on women: factory work, childcare, Great Retreat, motherhood, and unequal pay\"?",
+              "facts": [
+                "Millions of women flooded into heavy industry, driving tractors, laying bricks, and qualifying as engineers and doctors—by 1939 making up over two-fifths of factory workers.",
+                "Women shouldered a crushing “double shift”: full factory work plus cooking, queuing, and raising children.",
+                "Specification focus: Impact on women: factory work, childcare, Great Retreat, motherhood, and unequal pay"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Impact women."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Impact women mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Impact women with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Impact women"
             },
             {
               "id": "f4_3_a3",
-              "title": "Russification, repression, and forced deportation of eth",
-              "detail": "Russification, repression, and forced deportation of ethnic minorities across the USSR"
+              "title": "Russification, repression, and forced deportation of ethnic minorities across the USSR",
+              "detail": "Russification, repression, and forced deportation of ethnic minorities across the USSR",
+              "dateTag": "1928–1941",
+              "lessonIndex": 11,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Russification, repression, and forced deportation of ethnic minorities across the USSR\"?",
+              "facts": [
+                "Even more chillingly, Stalin unleashed forced deportations against entire borderland ethnic groups he distrusted.",
+                "Stalin reversed early Bolshevik policy with repression and Russification .",
+                "Specification focus: Russification, repression, and forced deportation of ethnic minorities across the USSR"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Russification."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Russification mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Russification with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Russification"
             }
           ]
         }

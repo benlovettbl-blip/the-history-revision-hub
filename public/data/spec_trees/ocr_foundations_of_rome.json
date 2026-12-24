@@ -913,5 +913,9 @@
         }
       ]
     }
-  ]
+  ],
+  "nonExaminedContextNote": {
+    "badge": "OCR J198/02 Sec A · Unseen Passages & Two-Era Rule",
+    "summary": "Stop strictly at 440 BC (exclude the 367 BC Licinian-Sextian Laws or later Punic Wars). Q3–Q4 test unseen ancient passages; Q5* (20m + 5 SPaG) must compare continuity and change across at least two eras."
+  }
 }

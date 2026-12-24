@@ -5,7 +5,10 @@
   "courseTitle": "Conflict and Tension: The First World War, 1894–1918",
   "examDateBoundary": "1894–1918",
   "disclaimer": "Aligned to AQA GCSE (9–1) History (8145/1B/A). Independent educational resource — not endorsed by AQA.",
-  "nonExaminedContextNote": "German unification (1871) and Bismarck’s 1879/1882 treaties explain the background to the 1894 Alliance System; the 1919 Treaty of Versailles lies outside Option 1B/A.",
+  "nonExaminedContextNote": {
+    "badge": "Exam Scope & Date Boundary",
+    "summary": "German unification (1871) and Bismarck’s 1879/1882 treaties explain the background to the 1894 Alliance System; the 1919 Treaty of Versailles lies outside Option 1B/A."
+  },
   "rescueTop10": [
     {
       "year": "1882–1907",

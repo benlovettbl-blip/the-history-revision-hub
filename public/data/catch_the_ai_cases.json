@@ -4700,9 +4700,9 @@
           "isFlawed": true,
           "expectedTag": "too_sweeping",
           "validSourceUids": [
-            "aqa_cold_war::4::E"
+            "aqa_cold_war::4::D"
           ],
-          "historianNote": "Overstated! Korean civilian survivor testimony from January 1951 (Source E, L5) describes families walking south on frozen roads with children strapped to their backs while artillery shells flashed and every town between Seoul and the river was bombed twice.",
+          "historianNote": "Overstated! Korean civilian survivor testimony from January 1951 (Source D, L5) describes families walking south on frozen roads with children strapped to their backs while artillery shells flashed and every town between Seoul and the river was bombed twice.",
           "correctedSentence": "Civilian testimony proves the Korean War bombed towns repeatedly and forced Korean families to flee south along frozen roads."
         },
         {
@@ -4711,11 +4711,11 @@
           "isFlawed": true,
           "expectedTag": "too_sweeping",
           "validSourceUids": [
-            "aqa_cold_war::4::D",
+            "aqa_cold_war::4::E",
             "aqa_cold_war::4::C",
-            "aqa_cold_war::4::E"
+            "aqa_cold_war::4::D"
           ],
-          "historianNote": "Overstated! NSC-68 (Source D, L5) and MacArthur’s command photograph (Source C, L5) show US strategic planning, whereas Korean survivor testimony (Source E, L5) exposes civilian suffering invisible in Washington files.",
+          "historianNote": "Overstated! NSC-68 (Source E, L5) and MacArthur’s command photograph (Source C, L5) show US strategic planning, whereas Korean survivor testimony (Source D, L5) exposes civilian suffering invisible in Washington files.",
           "correctedSentence": "Washington policy papers and command photographs leave out civilian trauma, making Korean eyewitness accounts vital to understanding the war.",
           "acceptedTags": [
             "too_sweeping",
@@ -4907,7 +4907,7 @@
             "aqa_america_opportunity::0::A",
             "aqa_america_opportunity::0::B"
           ],
-          "historianNote": "Supported! The 1922 Sears catalogue (Source A) and Henry Ford’s own description of timed assembly-line work (Source B) show how mass production expanded urban consumer buying."
+          "historianNote": "Supported! The 1922 Sears catalogue (Source B) and Henry Ford’s own description of timed assembly-line work (Source A) show how mass production expanded urban consumer buying."
         },
         {
           "id": "s2",
@@ -4919,7 +4919,7 @@
             "aqa_america_opportunity::0::D",
             "aqa_america_opportunity::0::E"
           ],
-          "historianNote": "Overstated! Lewis Hine’s West Virginia pit photographs (Source C), Knoxville cotton mill photographs (Source D), and a Kansas farmer’s 1927 letter (Source E) reveal falling prices, wage cuts, and child labour.",
+          "historianNote": "Overstated! Lewis Hine’s West Virginia pit photographs (Source E), Knoxville cotton mill photographs (Source D), and a Kansas farmer’s 1927 testimony (Source C) reveal falling prices, wage cuts, and child labour.",
           "correctedSentence": "While Ford’s assembly-line plants boomed, older coal mines, southern textile mills, and Midwest farms faced falling prices, wage cuts, and heavy debt."
         },
         {
@@ -4927,19 +4927,19 @@
           "text": "Once European fields recovered after 1919, tariffs blocking foreign buyers dropped American wheat prices from two dollars to ninety cents a bushel and left Kansas farmers struggling to pay bank interest.",
           "isFlawed": false,
           "validSourceUids": [
-            "aqa_america_opportunity::0::E"
+            "aqa_america_opportunity::0::C"
           ],
-          "historianNote": "Supported! The 1927 Kansas wheat farmer’s account (Source E) explains how wheat fell from two dollars to ninety cents a bushel."
+          "historianNote": "Supported! The 1927 Kansas wheat farmer’s account (Source C) explains how wheat fell from two dollars to ninety cents a bushel."
         },
         {
           "id": "s4",
           "text": "Documentary photographs from Knoxville mills and West Virginia coal pits confirm that older industries relied on low-paid families and child workers despite national prosperity.",
           "isFlawed": false,
           "validSourceUids": [
-            "aqa_america_opportunity::0::C",
-            "aqa_america_opportunity::0::D"
+            "aqa_america_opportunity::0::D",
+            "aqa_america_opportunity::0::E"
           ],
-          "historianNote": "Supported! Sources C and D capture child pit drivers and young cotton mill workers excluded from 1920s boom wages."
+          "historianNote": "Supported! Sources D and E capture Knoxville cotton mill workers and West Virginia child pit drivers excluded from 1920s boom wages."
         }
       ]
     },
@@ -5096,9 +5096,9 @@
           "expectedTag": "fact_slip",
           "validSourceUids": [
             "aqa_america_opportunity::9::A",
-            "aqa_america_opportunity::9::C"
+            "aqa_america_opportunity::9::E"
           ],
-          "historianNote": "Contradicted! Armed federal 101st Airborne troops had to escort the Little Rock Nine into Central High School in September 1957 (Source A), and Selma-to-Montgomery marchers demanded protection against southern voter barriers in March 1965 (Source C).",
+          "historianNote": "Contradicted! 101st Airborne troops escorted the Little Rock Nine in 1957 (Source A), and Selma marchers demanded voting protection in 1965 (Source E).",
           "correctedSentence": "Massive southern resistance forced federal intervention with 101st Airborne troops at Little Rock in 1957 and sustained voting marches such as Selma in 1965."
         },
         {
@@ -5156,9 +5156,9 @@
           "isFlawed": true,
           "expectedTag": "fact_slip",
           "validSourceUids": [
-            "aqa_norman_england::0::D"
+            "aqa_norman_england::0::B"
           ],
-          "historianNote": "Contradicted! Source D explains that the Witan judged fourteen-year-old Edgar too young to shield southern shires, choosing wealthy Earl Harold instead in 1066.",
+          "historianNote": "Contradicted! Source B explains that the Witan judged fourteen-year-old Edgar too young to shield southern shires, choosing wealthy Earl Harold instead in 1066.",
           "correctedSentence": "Although Edgar Ætheling held royal blood, the Witan chose experienced Earl Harold to defend England in 1066.",
           "acceptedTags": [
             "fact_slip",
@@ -5179,19 +5179,19 @@
           "text": "Bayeux Tapestry embroidery depicts Harold swearing a solemn oath to Duke William on sacred relics, which William’s chaplain used to brand Harold a perjurer.",
           "isFlawed": false,
           "validSourceUids": [
-            "aqa_norman_england::0::B",
+            "aqa_norman_england::0::D",
             "aqa_norman_england::0::E"
           ],
-          "historianNote": "Supported! Both Scene 23 of the Bayeux Tapestry (Source B) and William of Poitiers (Source E) turn Harold’s disputed 1064 oath into the centrepiece of Normandy’s legal case."
+          "historianNote": "Supported! Both Scene 23 of the Bayeux Tapestry (Source D) and William of Poitiers (Source E) turn Harold’s disputed 1064 oath into the centrepiece of Normandy’s legal case."
         },
         {
           "id": "s4",
           "text": "From an Anglo-Saxon viewpoint, choosing Harold Godwinson offered proven military strength and English protection when invasion threatened from abroad.",
           "isFlawed": false,
           "validSourceUids": [
-            "aqa_norman_england::0::D"
+            "aqa_norman_england::0::B"
           ],
-          "historianNote": "Supported! Source D highlights why English nobles saw Harold’s wealth and mail-coats as indispensable against external threats."
+          "historianNote": "Supported! Source B highlights why English nobles saw Harold’s wealth and mail-coats as indispensable against external threats."
         }
       ]
     },
@@ -5282,10 +5282,10 @@
           "isFlawed": true,
           "expectedTag": "fact_slip",
           "validSourceUids": [
-            "aqa_norman_england::5::D",
-            "aqa_norman_england::5::E"
+            "aqa_norman_england::5::C",
+            "aqa_norman_england::5::A"
           ],
-          "historianNote": "Contradicted! The Anglo-Saxon Chronicle reports deep shame at every ox, cow, and pig recorded in Domesday (Source D), and says both rich men complained and poor men murmured against blinding penalties for hunting royal deer (Source E).",
+          "historianNote": "Contradicted! The Anglo-Saxon Chronicle reports deep shame at every ox, cow, and pig recorded in Domesday (Source C), and says both rich men complained and poor men murmured against blinding penalties for hunting royal deer (Source A).",
           "correctedSentence": "Both rich landowners and poor villagers deeply resented the Domesday survey’s intrusive counting and the blinding punishments enforced under William’s Forest Laws.",
           "acceptedTags": [
             "fact_slip",
@@ -5297,31 +5297,31 @@
           "text": "Royal hunting reserves such as the New Forest were placed under strict royal Forest Law so only the king could authorise hunting deer and wild boar.",
           "isFlawed": false,
           "validSourceUids": [
-            "aqa_norman_england::5::A",
-            "aqa_norman_england::5::E"
+            "aqa_norman_england::5::B",
+            "aqa_norman_england::5::A"
           ],
-          "historianNote": "Supported! Woodland landscapes like the New Forest (Source A) came under special Forest Law enforced with severe mutilation penalties (Source E)."
+          "historianNote": "Supported! Woodland landscapes like the New Forest (Source B) came under special Forest Law enforced with severe blinding penalties (Source A)."
         },
         {
           "id": "s3",
           "text": "Commissioned at Gloucester at midwinter 1085, Domesday inquisitors systematically recorded landholdings, hides, plough teams, and values across England in red and black Latin script.",
           "isFlawed": false,
           "validSourceUids": [
-            "aqa_norman_england::5::B",
-            "aqa_norman_england::5::D"
+            "aqa_norman_england::5::D",
+            "aqa_norman_england::5::C"
           ],
-          "historianNote": "Supported! The surviving Warwickshire folio (Source B) and Chronicle account (Source D) confirm the survey’s thorough shire-by-shire fiscal audit."
+          "historianNote": "Supported! The surviving Warwickshire folio (Source D) and Chronicle account (Source C) confirm the survey’s thorough shire-by-shire fiscal audit."
         },
         {
           "id": "s4",
           "text": "Great Domesday and Little Domesday together form an enduring written baseline that confirmed Norman tenure and strengthened royal tax collection across the kingdom.",
           "isFlawed": false,
           "validSourceUids": [
-            "aqa_norman_england::5::C",
-            "aqa_norman_england::5::B",
-            "aqa_norman_england::5::D"
+            "aqa_norman_england::5::E",
+            "aqa_norman_england::5::D",
+            "aqa_norman_england::5::C"
           ],
-          "historianNote": "Supported! The twin bound volumes (Source C), the Warwickshire folio recording ploughs, villagers, and tax values (Source B), and the Gloucester Chronicle account (Source D) show how Domesday codified Norman landholding and royal revenue."
+          "historianNote": "Supported! The twin bound volumes (Source E), the Warwickshire folio recording ploughs, villagers, and tax values (Source D), and the Gloucester Chronicle account (Source C) show how Domesday codified Norman landholding and royal revenue."
         }
       ]
     },
@@ -5764,9 +5764,9 @@
       "sourceUids": [
         "aqa_conflict_interwar::4::A",
         "aqa_conflict_interwar::5::A",
-        "aqa_conflict_interwar::5::C",
-        "aqa_conflict_interwar::7::A",
-        "aqa_conflict_interwar::7::E"
+        "aqa_conflict_interwar::5::D",
+        "aqa_conflict_interwar::7::B",
+        "aqa_conflict_interwar::7::D"
       ],
       "sentences": [
         {
@@ -5779,9 +5779,9 @@
           ],
           "validSourceUids": [
             "aqa_conflict_interwar::5::A",
-            "aqa_conflict_interwar::5::C"
+            "aqa_conflict_interwar::5::D"
           ],
-          "historianNote": "Overstated! Lesson 6 · Source A records Fridtjof Nansen repatriating 400,000 prisoners of war and helping stateless refugees in 1922, and Lesson 6 · Source C shows Greece obeying the League over the 1925 Bulgarian border dispute.",
+          "historianNote": "Overstated! Lesson 6 · Source A records Fridtjof Nansen appealing for stateless refugees in 1922, and Lesson 6 · Source D shows Greece obeying the League over the 1925 Bulgarian border dispute.",
           "correctedSentence": "While the League struggled against Great Powers such as Italy at Corfu in 1923, it settled the 1925 Bulgarian border dispute and Fridtjof Nansen’s 1922 refugee work helped repatriate 400,000 prisoners of war."
         },
         {
@@ -5795,9 +5795,9 @@
           "validSourceUids": [
             "aqa_conflict_interwar::4::A",
             "aqa_conflict_interwar::5::A",
-            "aqa_conflict_interwar::7::E"
+            "aqa_conflict_interwar::7::D"
           ],
-          "historianNote": "Beyond the Archive! Lesson 5 · Source A, Lesson 6 · Source A, and Lesson 8 · Source E represent League articles, a High Commissioner, and a British minister; refugees and Ethiopian civilians are absent.",
+          "historianNote": "Beyond the Archive! Lesson 5 · Source A, Lesson 6 · Source A, and Lesson 8 · Source D represent League articles, a High Commissioner, and a British minister; refugees and Ethiopian civilians are absent.",
           "correctedSentence": "The League Covenant, Nansen’s Assembly appeal, and Hoare’s parliamentary speech reflect official international diplomacy, leaving stateless refugees’ and ordinary Ethiopian civilians’ own voices unrecorded."
         },
         {
@@ -5805,9 +5805,9 @@
           "text": "In October 1932, the League’s Lytton Report ruled that Japan’s actions in Manchuria on 18 September 1931 were not legitimate self-defence, yet Japan ignored the findings and left the League in March 1933.",
           "isFlawed": false,
           "validSourceUids": [
-            "aqa_conflict_interwar::7::A"
+            "aqa_conflict_interwar::7::B"
           ],
-          "historianNote": "Supported! Lesson 8 · Source A confirms the October 1932 Lytton Report rejected Japan’s self-defence claim for 18 September 1931 and that Japan left the League in March 1933."
+          "historianNote": "Supported! Lesson 8 · Source B confirms the October 1932 Lytton Report ruled Japan’s actions on 18 September 1931 were not legitimate self-defence and demanded withdrawal."
         },
         {
           "id": "s4",
@@ -5818,9 +5818,9 @@
             "fact_slip"
           ],
           "validSourceUids": [
-            "aqa_conflict_interwar::7::E"
+            "aqa_conflict_interwar::7::D"
           ],
-          "historianNote": "Contradicted! Lesson 8 · Source E records Hoare telling Parliament on 19 December 1935 that not a single ship, machine, or soldier had been moved by any other League member, leaving Britain fearful of facing Mussolini alone.",
+          "historianNote": "Contradicted! Lesson 8 · Source D records Hoare telling Parliament on 19 December 1935 that not a single ship, machine, or soldier had been moved by any other League member, leaving Britain fearful of facing Mussolini alone.",
           "correctedSentence": "In December 1935, Sir Samuel Hoare warned Parliament that no other League member had moved a ship, machine, or soldier, leaving Britain fearful of fighting Mussolini single-handed over an oil ban."
         }
       ]
@@ -5911,10 +5911,10 @@
       "examLink": "AQA Paper 1B: Conflict and Tension: The First World War, 1894–1918 · Alliances, Rivalry & the July Crisis",
       "missingVoicesPrompt": "All five sources come from military treaties, admirals, chancellors, and foreign ministries — ordinary Belgian civilians, Bosnian residents, and European workers are completely absent.",
       "sourceUids": [
-        "aqa_conflict_ww1::0::A",
-        "aqa_conflict_ww1::1::E",
-        "aqa_conflict_ww1::2::C",
-        "aqa_conflict_ww1::3::C",
+        "aqa_conflict_ww1::0::C",
+        "aqa_conflict_ww1::1::C",
+        "aqa_conflict_ww1::2::B",
+        "aqa_conflict_ww1::3::B",
         "aqa_conflict_ww1::3::D"
       ],
       "sentences": [
@@ -5927,9 +5927,9 @@
             "fact_slip"
           ],
           "validSourceUids": [
-            "aqa_conflict_ww1::3::C"
+            "aqa_conflict_ww1::3::B"
           ],
-          "historianNote": "Contradicted! Lesson 4 · Source C shows Serbia condemned anti-Austrian propaganda and pledged to arrest accomplices on 25 July 1914, refusing only to let Austro-Hungarian officials sit in Serbian courts.",
+          "historianNote": "Contradicted! Lesson 4 · Source B shows Serbia condemned anti-Austrian propaganda and pledged to arrest accomplices on 25 July 1914, refusing only to let Austro-Hungarian officials sit in Serbian courts.",
           "correctedSentence": "In its 25 July 1914 reply, the Serbian government condemned anti-Austrian propaganda and agreed to arrest accomplices, refusing only to let Austro-Hungarian officials sit inside Serbian courts."
         },
         {
@@ -5937,9 +5937,9 @@
           "text": "The Franco-Russian Military Convention, drafted in 1892 and ratified in 1894, committed Russia and France to attack Germany if either power was attacked by Germany, ending Bismarck’s policy of keeping France isolated.",
           "isFlawed": false,
           "validSourceUids": [
-            "aqa_conflict_ww1::0::A"
+            "aqa_conflict_ww1::0::C"
           ],
-          "historianNote": "Supported! Lesson 1 · Source A confirms the Franco-Russian Military Convention was drafted in 1892, ratified in 1894, bound both states to fight Germany if attacked, and ended Bismarck’s isolation of France."
+          "historianNote": "Supported! Lesson 1 · Source C confirms the Franco-Russian Military Convention was drafted in 1892, ratified in 1894, and bound both states to fight Germany if attacked."
         },
         {
           "id": "s3",
@@ -5950,10 +5950,10 @@
             "missing_voice"
           ],
           "validSourceUids": [
-            "aqa_conflict_ww1::2::C",
+            "aqa_conflict_ww1::2::B",
             "aqa_conflict_ww1::3::D"
           ],
-          "historianNote": "Beyond the Archive! Lesson 3 · Source C and Lesson 4 · Source D preserve ministerial speeches and ambassadorial dispatches; ordinary Belgian civilians and factory workers have no voice here.",
+          "historianNote": "Beyond the Archive! Lesson 3 · Source B and Lesson 4 · Source D preserve ministerial speeches and ambassadorial dispatches; ordinary Belgian civilians and factory workers have no voice here.",
           "correctedSentence": "Lloyd George’s 1911 speech and Bethmann-Hollweg’s 1914 exchange reflect high diplomatic brinkmanship, leaving ordinary Belgian civilians’ and workers’ views unrecorded."
         },
         {
@@ -5966,11 +5966,11 @@
             "fact_slip"
           ],
           "validSourceUids": [
-            "aqa_conflict_ww1::1::E",
+            "aqa_conflict_ww1::1::C",
             "aqa_conflict_ww1::3::D"
           ],
-          "historianNote": "Overstated! Lesson 2 · Source E notes Tirpitz’s fleet failed to intimidate Britain and pushed London into the 1904 and 1907 Ententes, and Lesson 4 · Source D shows Britain going to war over neutrality—dismissed as a \"scrap of paper\"—in August 1914.",
-          "correctedSentence": "Admiral Tirpitz’s fleet failed to intimidate Britain and instead drove London into the 1904 and 1907 Ententes, before Britain went to war over neutrality in August 1914."
+          "historianNote": "Overstated! Lesson 2 · Source C shows Tirpitz’s Risk Fleet failed to intimidate Britain, and Lesson 4 · Source D records Britain entering the war over Belgian neutrality—dismissed as a \"scrap of paper\"—in August 1914.",
+          "correctedSentence": "Admiral Tirpitz’s Risk Fleet failed to intimidate Britain into neutrality, and Britain declared war over Belgian neutrality in August 1914."
         }
       ]
     },
@@ -6062,11 +6062,11 @@
       "isSolemn": true,
       "missingVoicesPrompt": "All five sources are diplomatic telegrams, cabinet memos, generals’ memoirs, and directives — hungry German civilians, mutinous Kiel sailors, and ordinary infantrymen are absent.",
       "sourceUids": [
-        "aqa_conflict_ww1::8::B",
+        "aqa_conflict_ww1::8::C",
         "aqa_conflict_ww1::8::D",
         "aqa_conflict_ww1::10::A",
-        "aqa_conflict_ww1::10::C",
-        "aqa_conflict_ww1::11::E"
+        "aqa_conflict_ww1::10::B",
+        "aqa_conflict_ww1::11::D"
       ],
       "sentences": [
         {
@@ -6080,9 +6080,9 @@
           ],
           "validSourceUids": [
             "aqa_conflict_ww1::10::A",
-            "aqa_conflict_ww1::10::C"
+            "aqa_conflict_ww1::10::B"
           ],
-          "historianNote": "Overstated! Lesson 11 · Source C explains Monash’s combined-arms coordination of infantry, tanks, aeroplanes, and heavy guns, and Lesson 11 · Source A records whole German regiments surrendering to advancing tanks on 8 August 1918.",
+          "historianNote": "Overstated! Lesson 11 · Source B explains Monash’s combined-arms coordination of infantry, tanks, aeroplanes, and heavy guns, and Lesson 11 · Source A records whole German regiments surrendering to advancing tanks on 8 August 1918.",
           "correctedSentence": "In August 1918, combined-arms plans integrating infantry, tanks, aeroplanes, and heavy guns shattered German divisions at Amiens, where whole regiments surrendered to advancing tanks."
         },
         {
@@ -6090,9 +6090,9 @@
           "text": "In January 1917, the Zimmermann Telegram proposed a German alliance with Mexico to reconquer Texas, New Mexico, and Arizona if the United States entered the war, and British intelligence passed it to President Wilson in February 1917.",
           "isFlawed": false,
           "validSourceUids": [
-            "aqa_conflict_ww1::8::B"
+            "aqa_conflict_ww1::8::C"
           ],
-          "historianNote": "Supported! Lesson 9 · Source B confirms the 16 January 1917 Zimmermann Telegram’s offer to Mexico regarding Texas, New Mexico, and Arizona and its delivery to Wilson in February 1917."
+          "historianNote": "Supported! Lesson 9 · Source C confirms the 16 January 1917 Zimmermann Telegram’s offer to Mexico regarding Texas, New Mexico, and Arizona if the United States entered the war."
         },
         {
           "id": "s3",
@@ -6104,9 +6104,9 @@
           ],
           "validSourceUids": [
             "aqa_conflict_ww1::10::A",
-            "aqa_conflict_ww1::11::E"
+            "aqa_conflict_ww1::11::D"
           ],
-          "historianNote": "Beyond the Archive! Lesson 11 · Source A and Lesson 12 · Source E present Generals Ludendorff and Hindenburg; starving German civilians and rebellious sailors have no voice here.",
+          "historianNote": "Beyond the Archive! Lesson 11 · Source A and Lesson 12 · Source D present Generals Ludendorff and Hindenburg; starving German civilians and rebellious sailors have no voice here.",
           "correctedSentence": "Ludendorff’s memoirs and Hindenburg’s October 1918 letter capture senior military judgement, leaving hungry German civilians’ and sailors’ own voices unrecorded."
         },
         {
@@ -6118,9 +6118,9 @@
             "fact_slip"
           ],
           "validSourceUids": [
-            "aqa_conflict_ww1::11::E"
+            "aqa_conflict_ww1::11::D"
           ],
-          "historianNote": "Contradicted! Lesson 12 · Source E shows Hindenburg writing on 3 October 1918 that no prospect of forcing peace remained and urging an immediate armistice, though generals later blamed civilians as November Criminals.",
+          "historianNote": "Contradicted! Lesson 12 · Source D shows Hindenburg writing on 3 October 1918 that no prospect of forcing peace remained and urging an immediate armistice before the front broke.",
           "correctedSentence": "On 3 October 1918, Hindenburg wrote to Germany’s new civilian government warning that reserves could no longer be replaced and urging an immediate armistice."
         }
       ]
@@ -6137,11 +6137,11 @@
       "examLink": "AQA Paper 2B: Elizabethan England, c1568–1603 · Court, Parliament & Royal Authority",
       "missingVoicesPrompt": "These five records reflect the Queen, Privy Council decrees, MPs, and a courtier — ordinary rural cottagers, urban artisans, and women outside court circles have no voice.",
       "sourceUids": [
-        "aqa_elizabethan_england::0::A",
+        "aqa_elizabethan_england::0::E",
         "aqa_elizabethan_england::1::A",
-        "aqa_elizabethan_england::1::B",
-        "aqa_elizabethan_england::2::E",
-        "aqa_elizabethan_england::3::A"
+        "aqa_elizabethan_england::1::C",
+        "aqa_elizabethan_england::2::C",
+        "aqa_elizabethan_england::3::E"
       ],
       "sentences": [
         {
@@ -6149,9 +6149,9 @@
           "text": "In November 1601, MPs Robert Wroth and William Hakewill protested in the House of Commons against royal monopolies on goods such as tin, playing cards, sweet wines, and starch, asking why bread was not on the list.",
           "isFlawed": false,
           "validSourceUids": [
-            "aqa_elizabethan_england::1::B"
+            "aqa_elizabethan_england::1::C"
           ],
-          "historianNote": "Supported! Lesson 2 · Source B records MPs Wroth and Hakewill protesting monopolies in November 1601 and noting patents on tin, playing cards, sweet wines, and starch."
+          "historianNote": "Supported! Lesson 2 · Source C records MPs Wroth and Hakewill protesting royal monopolies in November 1601 and asking why bread was not on the list."
         },
         {
           "id": "s2",
@@ -6162,10 +6162,10 @@
             "missing_voice"
           ],
           "validSourceUids": [
-            "aqa_elizabethan_england::0::A",
-            "aqa_elizabethan_england::3::A"
+            "aqa_elizabethan_england::0::E",
+            "aqa_elizabethan_england::3::E"
           ],
-          "historianNote": "Beyond the Archive! Lesson 1 · Source A and Lesson 4 · Source A represent a courtier’s recollection and Elizabeth’s Whitehall speech; ordinary cottagers and tradesmen never speak here.",
+          "historianNote": "Beyond the Archive! Lesson 1 · Source E and Lesson 4 · Source E represent a courtier’s recollection and Elizabeth’s Whitehall speech; ordinary cottagers and tradesmen never speak here.",
           "correctedSentence": "Naunton’s courtier memoirs and Elizabeth’s 1601 Golden Speech show how the Crown managed elite image and MPs, leaving ordinary cottagers’ and tradesmen’s everyday grievances unrecorded."
         },
         {
@@ -6192,9 +6192,9 @@
             "fact_slip"
           ],
           "validSourceUids": [
-            "aqa_elizabethan_england::2::E"
+            "aqa_elizabethan_england::2::C"
           ],
-          "historianNote": "Overstated! Lesson 3 · Source E records a 1596 Privy Council decree ordering unapproved portraits seized and defaced so only approved patterns such as Nicholas Hilliard’s youthful Mask of Youth remained.",
+          "historianNote": "Overstated! Lesson 3 · Source C records a 1596 Privy Council decree ordering unapproved portraits seized and defaced so only approved patterns remained.",
           "correctedSentence": "In 1596, a Privy Council decree ordered all unauthorised likenesses of sixty-three-year-old Elizabeth seized and defaced so that only approved youthful patterns such as Nicholas Hilliard’s Mask of Youth remained on view."
         }
       ]
@@ -6213,8 +6213,8 @@
       "sourceUids": [
         "aqa_elizabethan_england::4::A",
         "aqa_elizabethan_england::4::C",
-        "aqa_elizabethan_england::5::B",
-        "aqa_elizabethan_england::6::A",
+        "aqa_elizabethan_england::5::D",
+        "aqa_elizabethan_england::6::C",
         "aqa_elizabethan_england::6::E"
       ],
       "sentences": [
@@ -6241,9 +6241,9 @@
             "too_sweeping"
           ],
           "validSourceUids": [
-            "aqa_elizabethan_england::5::B"
+            "aqa_elizabethan_england::5::D"
           ],
-          "historianNote": "Overstated! Lesson 6 · Source B shows Puritan writer Philip Stubbes denouncing every playhouse in 1583 as a sink of Satan that drew servants away from godly sermons.",
+          "historianNote": "Overstated! Lesson 6 · Source D shows Puritan writer Philip Stubbes denouncing every playhouse in 1583 as a sink of Satan that drew servants away from godly sermons.",
           "correctedSentence": "In his 1583 tract The Anatomie of Abuses, Puritan writer Philip Stubbes denounced every playhouse as a sink of Satan that drew servants away from their masters and godly sermons."
         },
         {
@@ -6264,10 +6264,10 @@
             "missing_voice"
           ],
           "validSourceUids": [
-            "aqa_elizabethan_england::6::A",
+            "aqa_elizabethan_england::6::C",
             "aqa_elizabethan_england::6::E"
           ],
-          "historianNote": "Beyond the Archive! Lesson 7 · Source A and Lesson 7 · Source E present a Kent magistrate’s pamphlet and parliamentary statute; impoverished labourers and beggars have no voice here.",
+          "historianNote": "Beyond the Archive! Lesson 7 · Source C and Lesson 7 · Source E present a Kent magistrate’s pamphlet and parliamentary statute; impoverished labourers and beggars have no voice here.",
           "correctedSentence": "Harman’s 1567 warning and the 1601 statute reveal elite fears of vagrancy and unrest, leaving impoverished labourers’ and beggars’ own accounts of hardship unrecorded."
         }
       ]
@@ -6358,9 +6358,9 @@
       "missingVoicesPrompt": "All five sources come from Reichstag deputies, press columns, constitutional articles, and foreign ministers — ordinary German housewives, pensioners, and factory families are missing.",
       "sourceUids": [
         "aqa_germany::0::C",
-        "aqa_germany::0::E",
-        "aqa_germany::1::D",
-        "aqa_germany::2::B",
+        "aqa_germany::0::D",
+        "aqa_germany::1::E",
+        "aqa_germany::2::A",
         "aqa_germany::3::A"
       ],
       "sentences": [
@@ -6373,10 +6373,10 @@
             "missing_voice"
           ],
           "validSourceUids": [
-            "aqa_germany::1::D",
+            "aqa_germany::1::E",
             "aqa_germany::3::A"
           ],
-          "historianNote": "Beyond the Archive! Lesson 2 · Source D and Lesson 4 · Source A are national speeches by SPD deputy Marie Juchacz and Foreign Minister Stresemann; working-class mothers and pensioners never speak here.",
+          "historianNote": "Beyond the Archive! Lesson 2 · Source E and Lesson 4 · Source A are national speeches by SPD deputy Marie Juchacz (1919) and Foreign Minister Stresemann (1929); working-class mothers and pensioners never speak here.",
           "correctedSentence": "Juchacz’s 1919 Assembly speech and Stresemann’s 1929 warning reflect national political perspectives, leaving working-class mothers’ and pensioners’ everyday household pressures unrecorded."
         },
         {
@@ -6388,9 +6388,9 @@
             "fact_slip"
           ],
           "validSourceUids": [
-            "aqa_germany::0::E"
+            "aqa_germany::0::D"
           ],
-          "historianNote": "Contradicted! Lesson 1 · Source E shows that although the Reichstag voted 293 to 54 against Bethmann-Hollweg in December 1913, he remained in office because the Chancellor answered only to the Kaiser.",
+          "historianNote": "Contradicted! Lesson 1 · Source D shows that although the Reichstag voted overwhelmingly against Bethmann-Hollweg in December 1913 over the Zabern Affair, he remained in office because the Chancellor answered only to the Kaiser.",
           "correctedSentence": "Although the Reichstag voted 293 to 54 against Chancellor Bethmann-Hollweg in December 1913 over the Zabern Affair, he stayed in office because he answered only to the Kaiser."
         },
         {
@@ -6398,9 +6398,9 @@
           "text": "Under Article 48 of the Weimar Constitution of 11 August 1919, the President could temporarily suspend fundamental civil rights during serious disturbances, a power President Ebert used over 130 times between 1919 and 1924.",
           "isFlawed": false,
           "validSourceUids": [
-            "aqa_germany::2::B"
+            "aqa_germany::2::A"
           ],
-          "historianNote": "Supported! Lesson 3 · Source B confirms Article 48 of 11 August 1919 allowed suspending civil rights and notes President Ebert used it over 130 times between 1919 and 1924."
+          "historianNote": "Supported! Lesson 3 · Source A confirms Article 48 of 11 August 1919 allowed the President to suspend fundamental civil rights during serious disturbances."
         },
         {
           "id": "s4",
@@ -6511,7 +6511,7 @@
         "aqa_germany::8::C",
         "aqa_germany::9::B",
         "aqa_germany::10::D",
-        "aqa_germany::11::E"
+        "aqa_germany::11::D"
       ],
       "sentences": [
         {
@@ -6562,9 +6562,9 @@
           "text": "In 1944, Colonel Claus von Stauffenberg stated that the monstrous crimes committed in the East had disgraced Germany’s honour and argued that the German resistance had to act even if the attempt failed.",
           "isFlawed": false,
           "validSourceUids": [
-            "aqa_germany::11::E"
+            "aqa_germany::11::D"
           ],
-          "historianNote": "Supported! Lesson 12 · Source E confirms Stauffenberg’s 1944 statement that crimes in the East disgraced Germany’s honour and that the resistance had to take the decisive step even if it failed."
+          "historianNote": "Supported! Lesson 12 · Source D confirms Stauffenberg’s 1944 statement that crimes in the East disgraced Germany’s honour and that the resistance had to act even if it failed."
         }
       ]
     },
@@ -6581,7 +6581,7 @@
       "missingVoicesPrompt": "Every source was written by educated poets, master surgeons, a king, an abbey canon, or university professors — ordinary peasants, sick patients, and village female healers never speak.",
       "sourceUids": [
         "aqa_health_people::0::E",
-        "aqa_health_people::1::C",
+        "aqa_health_people::1::D",
         "aqa_health_people::2::E",
         "aqa_health_people::3::B",
         "aqa_health_people::3::E"
@@ -6592,9 +6592,9 @@
           "text": "In October 1348, the medical professors of the University of Paris attributed the plague to a conjunction of three planets in Aquarius on 20 March 1345 that drew up evil vapours into a deadly miasma.",
           "isFlawed": false,
           "validSourceUids": [
-            "aqa_health_people::3::E"
+            "aqa_health_people::3::B"
           ],
-          "historianNote": "Supported! Lesson 4 · Source E confirms the October 1348 Paris Medical Faculty report blamed a 20 March 1345 planetary conjunction for drawing up evil vapours into a deadly miasma."
+          "historianNote": "Supported! Lesson 4 · Source B confirms the October 1348 Paris Medical Faculty report blamed a 20 March 1345 planetary conjunction for drawing up evil vapours into a deadly miasma."
         },
         {
           "id": "s2",
@@ -6620,9 +6620,9 @@
             "fact_slip"
           ],
           "validSourceUids": [
-            "aqa_health_people::1::C"
+            "aqa_health_people::1::D"
           ],
-          "historianNote": "Contradicted! Lesson 2 · Source C shows John of Arderne warning surgeons in 1376 never to boast falsely of impossible cures and to take a bold fee from rich lords while treating the poor gently.",
+          "historianNote": "Contradicted! Lesson 2 · Source D shows John of Arderne warning surgeons in 1376 never to boast falsely of impossible cures and to take a bold fee from rich lords while treating the poor gently.",
           "correctedSentence": "In his 1376 Practica, John of Arderne advised surgeons to keep clean hands, never boast falsely of impossible cures, charge rich lords a bold fee, and treat the poor gently."
         },
         {
@@ -6634,9 +6634,9 @@
             "missing_voice"
           ],
           "validSourceUids": [
-            "aqa_health_people::3::B"
+            "aqa_health_people::3::E"
           ],
-          "historianNote": "Beyond the Archive! Lesson 4 · Source B was written by a wealthy abbey landowner who disapproved of peasants’ wage demands; medieval labourers have no voice to explain their own hardship here.",
+          "historianNote": "Beyond the Archive! Lesson 4 · Source E was written by a wealthy abbey landowner who disapproved of peasants’ wage demands; medieval labourers have no voice to explain their own hardship here.",
           "correctedSentence": "Henry Knighton’s 1349 chronicle reflects a monastic landowner’s hostility toward rising wages, leaving medieval labourers’ own perspectives unrecorded."
         }
       ]
@@ -6653,11 +6653,11 @@
       "examLink": "AQA Paper 2A: Britain: Health and the People, c1000 to the Present Day · Renaissance Surgery, Plague & Inoculation",
       "missingVoicesPrompt": "These five texts reflect surgeons, a naval official, an aristocrat, and a protest rally — wounded soldiers, charity-hospital patients, Ottoman women practitioners, and working-class mothers are missing.",
       "sourceUids": [
-        "aqa_health_people::4::E",
+        "aqa_health_people::4::C",
         "aqa_health_people::5::B",
-        "aqa_health_people::6::C",
+        "aqa_health_people::6::B",
         "aqa_health_people::7::A",
-        "aqa_health_people::7::D"
+        "aqa_health_people::7::E"
       ],
       "sentences": [
         {
@@ -6683,10 +6683,10 @@
             "missing_voice"
           ],
           "validSourceUids": [
-            "aqa_health_people::4::E",
-            "aqa_health_people::6::C"
+            "aqa_health_people::4::C",
+            "aqa_health_people::6::B"
           ],
-          "historianNote": "Beyond the Archive! Lesson 5 · Source E and Lesson 7 · Source C were written by Paré and Hunter’s assistant; wounded soldiers at Turin and the St George’s coachman have no direct voice here.",
+          "historianNote": "Beyond the Archive! Lesson 5 · Source C and Lesson 7 · Source B were written by Paré (1536) and Hunter’s case reporter (1785); wounded soldiers at Turin and the St George’s coachman have no direct voice here.",
           "correctedSentence": "Paré’s 1536 account and Everard Home’s 1785 case report record surgical decisions from the practitioners’ side, leaving wounded soldiers’ and hospital patients’ own feelings unrecorded."
         },
         {
@@ -6694,9 +6694,9 @@
           "text": "In March 1885, over 100,000 protesters marched in Leicester against fines and prison sentences under the compulsory Vaccination Acts, eventually pushing Parliament to add a conscientious objector clause in 1898.",
           "isFlawed": false,
           "validSourceUids": [
-            "aqa_health_people::7::D"
+            "aqa_health_people::7::E"
           ],
-          "historianNote": "Supported! Lesson 8 · Source D confirms over 100,000 marched in Leicester in March 1885 against the Vaccination Acts and that Parliament added a conscientious objector clause in 1898."
+          "historianNote": "Supported! Lesson 8 · Source E records working parents in Leicester protesting fines and prison sentences under the compulsory Vaccination Acts in March 1885."
         },
         {
           "id": "s4",
@@ -6730,7 +6730,7 @@
         "aqa_health_people::8::B",
         "aqa_health_people::8::C",
         "aqa_health_people::9::D",
-        "aqa_health_people::10::B",
+        "aqa_health_people::10::C",
         "aqa_health_people::11::D"
       ],
       "sentences": [
@@ -6754,9 +6754,9 @@
           "text": "In his 1842 Sanitary Report compiled from Registrar-General figures, Edwin Chadwick found that a farm labourer in Rutland lived on average to 38 years compared with just 17 years for a factory labourer in Manchester.",
           "isFlawed": false,
           "validSourceUids": [
-            "aqa_health_people::10::B"
+            "aqa_health_people::10::C"
           ],
-          "historianNote": "Supported! Lesson 11 · Source B confirms Chadwick’s 1842 report compared a 38-year average life expectancy for Rutland farm labourers with just 17 years for Manchester factory labourers."
+          "historianNote": "Supported! Lesson 11 · Source C confirms Chadwick’s 1842 report compared a 38-year average life expectancy for Rutland farm labourers with just 17 years for Manchester factory labourers."
         },
         {
           "id": "s3",
@@ -6768,9 +6768,9 @@
           ],
           "validSourceUids": [
             "aqa_health_people::8::B",
-            "aqa_health_people::10::B"
+            "aqa_health_people::10::C"
           ],
-          "historianNote": "Beyond the Archive! Lesson 9 · Source B and Lesson 11 · Source B are a medical chief’s 1854 directive and Chadwick’s 1842 statistical report; wounded soldiers and factory labourers have no voice here.",
+          "historianNote": "Beyond the Archive! Lesson 9 · Source B and Lesson 11 · Source C are a medical chief’s 1854 directive and Chadwick’s 1842 statistical report; wounded soldiers and factory labourers have no voice here.",
           "correctedSentence": "Dr John Hall’s 1854 directive and Chadwick’s 1842 report capture official medical command and mortality statistics, leaving wounded soldiers’ and factory labourers’ own reactions unrecorded."
         },
         {
@@ -6805,7 +6805,7 @@
         "aqa_health_people::12::D",
         "aqa_health_people::14::A",
         "aqa_health_people::14::E",
-        "aqa_health_people::15::D"
+        "aqa_health_people::15::C"
       ],
       "sentences": [
         {
@@ -6841,9 +6841,9 @@
             "fact_slip"
           ],
           "validSourceUids": [
-            "aqa_health_people::15::D"
+            "aqa_health_people::15::C"
           ],
-          "historianNote": "Overstated! Lesson 16 · Source D notes that although BMA leaders attacked Bevan’s plan as bureaucratic dictatorship in February 1948, once Bevan assured GPs they would remain independent contractors, over 90% signed up by July 1948.",
+          "historianNote": "Overstated! Lesson 16 · Source C shows BMA leaders attacking Bevan’s plan as bureaucratic dictatorship in February 1948, yet once Bevan assured GPs they would remain independent contractors, over 90% signed up by July 1948.",
           "correctedSentence": "Although BMA leaders attacked Bevan’s NHS plan as bureaucratic dictatorship in February 1948, once Bevan assured GPs they would remain independent contractors, over 90% signed up by July 1948."
         },
         {
@@ -6856,9 +6856,9 @@
           ],
           "validSourceUids": [
             "aqa_health_people::14::A",
-            "aqa_health_people::15::D"
+            "aqa_health_people::15::C"
           ],
-          "historianNote": "Beyond the Archive! Lesson 15 · Source A and Lesson 16 · Source D come from Rowntree’s 1901 survey and a BMA campaign statement; working-class patients’ own views on the 1948 NHS are absent.",
+          "historianNote": "Beyond the Archive! Lesson 15 · Source A and Lesson 16 · Source C come from Rowntree’s 1901 survey and a BMA campaign statement; working-class patients’ own views on the 1948 NHS are absent.",
           "correctedSentence": "Rowntree’s 1901 York study and the BMA’s February 1948 statement capture a social researcher’s data and doctors’ professional concerns, leaving ordinary working-class patients’ own expectations of the NHS unrecorded."
         }
       ]
@@ -8402,10 +8402,10 @@
           "text": "HMT Empire Windrush docked at Tilbury Docks on 22 June 1948 carrying legal Commonwealth citizens invited to help rebuild post-war British hospitals, buses, and factories.",
           "isFlawed": false,
           "validSourceUids": [
-            "aqa_power_people::15::A",
-            "aqa_power_people::15::B"
+            "aqa_power_people::15::B",
+            "aqa_power_people::15::A"
           ],
-          "historianNote": "Supported! The official Board of Trade manifest (22 June 1948, Source A) and Claudia Jones’s 1958 editorial (Source B) confirm Caribbean citizens arrived legally to rebuild post-war British public services."
+          "historianNote": "Supported! The official Board of Trade manifest (22 June 1948, Source B) and Claudia Jones’s 1958 editorial (Source A) confirm Caribbean citizens arrived legally to rebuild post-war British public services."
         },
         {
           "id": "s2",
@@ -8417,11 +8417,11 @@
             "too_sweeping"
           ],
           "validSourceUids": [
-            "aqa_power_people::15::B",
-            "aqa_power_people::15::D",
+            "aqa_power_people::15::A",
+            "aqa_power_people::15::C",
             "aqa_power_people::15::E"
           ],
-          "historianNote": "Contradicted! Claudia Jones (1958, Source B) records Notting Hill violence and racist housing doors, while Mangrove flyers (1971, Source D) and Lord Scarman (1981, Source E) document heavy policing hostility.",
+          "historianNote": "Contradicted! Claudia Jones (1958, Source A) records Notting Hill violence and racist housing doors, while Mangrove flyers (1971, Source C) and Lord Scarman (1981, Source E) document heavy policing hostility.",
           "correctedSentence": "Despite holding legal British status from 1948, Caribbean and Black Britons faced racist violence and housing bars in 1958 Notting Hill, clashes around the Mangrove documented in 1971 flyers, and Operation Swamp ’81."
         },
         {
@@ -8447,11 +8447,11 @@
             "missing_voice"
           ],
           "validSourceUids": [
-            "aqa_power_people::15::A",
-            "aqa_power_people::15::C",
-            "aqa_power_people::15::B"
+            "aqa_power_people::15::B",
+            "aqa_power_people::15::D",
+            "aqa_power_people::15::A"
           ],
-          "historianNote": "Beyond the Archive! Ship lists (1948, Source A) and police court photos (1970, Source C) record state surveillance—only community voices like Claudia Jones’s 1958 editorial (Source B) share lived resilience.",
+          "historianNote": "Beyond the Archive! Ship lists (1948, Source B) and police court photos (1970, Source D) record state surveillance—only community voices like Claudia Jones’s 1958 editorial (Source A) share lived resilience.",
           "correctedSentence": "Board of Trade passenger lists and police trial photos capture state administration, making activist newspapers like Claudia Jones’s 1958 West Indian Gazette essential to hear migrant voices."
         }
       ]
@@ -8866,9 +8866,9 @@
           "text": "Former RAF serviceman Sam King remembered boarding HMT Empire Windrush in 1948 after reading advertisements in Jamaica seeking workers to rebuild Britain.",
           "isFlawed": false,
           "validSourceUids": [
-            "aqa_migration_empires::13::D"
+            "aqa_migration_empires::13::A"
           ],
-          "historianNote": "Supported! Source D (Sam King’s account) describes his wartime RAF service and responding directly to £28 10s fare adverts to help rebuild Britain."
+          "historianNote": "Supported! Source A (Sam King’s account) describes his wartime RAF service and responding directly to £28 10s fare adverts to help rebuild Britain."
         },
         {
           "id": "s2",
@@ -8880,12 +8880,12 @@
             "too_sweeping"
           ],
           "validSourceUids": [
-            "aqa_migration_empires::13::A",
             "aqa_migration_empires::13::B",
-            "aqa_migration_empires::13::C"
+            "aqa_migration_empires::13::C",
+            "aqa_migration_empires::13::E"
           ],
-          "historianNote": "Contradicted! Claudia Jones’s 1959 St Pancras Carnival (Sources A–B) and Jayaben Desai’s 1976–78 Grunwick picket line (Source C) campaigned boldly against racism.",
-          "correctedSentence": "Community action—including Claudia Jones’s West Indian Gazette and 1959 Carnival (Sources A–B) alongside Jayaben Desai’s 1976–78 Grunwick strike (Source C)—pressed Britain toward equality."
+          "historianNote": "Contradicted! Claudia Jones’s 1959 St Pancras Carnival (Sources B–C) and Jayaben Desai’s 1976–78 Grunwick picket line (Source E) campaigned boldly against racism.",
+          "correctedSentence": "Community action—including Claudia Jones’s West Indian Gazette and 1959 Carnival (Sources B–C) alongside Jayaben Desai’s 1976–78 Grunwick strike (Source E)—pressed Britain toward equality."
         },
         {
           "id": "s3",
@@ -8897,9 +8897,9 @@
             "fact_slip"
           ],
           "validSourceUids": [
-            "aqa_migration_empires::13::E"
+            "aqa_migration_empires::13::D"
           ],
-          "historianNote": "Overstated! General Idi Amin’s August 1972 decree (Source E) forced 80,000 South Asians to quit Uganda inside ninety days.",
+          "historianNote": "Overstated! General Idi Amin’s August 1972 decree (Source D) forced 80,000 South Asians to quit Uganda inside ninety days.",
           "correctedSentence": "Idi Amin’s August 1972 expulsion decree forced 80,000 South Asians out of Uganda inside just ninety days, causing sudden refugee displacement."
         },
         {
@@ -8911,10 +8911,10 @@
             "missing_voice"
           ],
           "validSourceUids": [
-            "aqa_migration_empires::13::C",
+            "aqa_migration_empires::13::D",
             "aqa_migration_empires::13::E"
           ],
-          "historianNote": "Beyond the Archive! State photos of Idi Amin (Source E) and commemorative murals like Grunwick (Source C) remember leaders rather than capturing every private household’s daily experience.",
+          "historianNote": "Beyond the Archive! State photos of Idi Amin (Source D) and commemorative murals like Grunwick (Source E) remember landmark figures rather than capturing every private household’s daily experience.",
           "correctedSentence": "Public murals and official leader photographs remember landmark figures while leaving countless ordinary migrant families’ everyday domestic struggles unrecorded."
         }
       ]
@@ -9147,237 +9147,6 @@
           ],
           "historianNote": "Beyond the Archive! State signing ceremonies (Source A) and US statutes (Source C) document law and diplomacy—requiring evacuee testimony (Source E) to hear ordinary civilians fleeing Saigon.",
           "correctedSentence": "Ceremonial treaty photographs and US statutes record formal legal turning points while relying on civilian witness accounts to express refugee terror in April 1975."
-        }
-      ]
-    },
-    {
-      "id": "aqa_me_danelaw_878",
-      "unitId": "aqa_migration_empires",
-      "keyStage": "GCSE",
-      "unitLabel": "AQA Migration, Empires & the People, c790–Present",
-      "lessonIndex": 0,
-      "lessonId": "lesson_1",
-      "lessonLabel": "KT 1.1: Invasion: Vikings, Danelaw & Alfred’s Wessex",
-      "title": "Were Vikings Purely Violent Monastery Looters After 793?",
-      "examLink": "AQA Paper 2A Q1/Q2/Q3: Viking Settlement, Danelaw Coexistence & Trade",
-      "missingVoicesPrompt": "Monastic stones, royal treaties, and Viking hoards highlight raiders, kings, and rich traders while ordinary peasant women and enslaved captives taken in coastal raids leave far fewer personal records.",
-      "sourceUids": [
-        "aqa_migration_empires::0::A",
-        "aqa_migration_empires::0::B",
-        "aqa_migration_empires::0::C",
-        "aqa_migration_empires::0::D",
-        "aqa_migration_empires::0::E"
-      ],
-      "sentences": [
-        {
-          "id": "s1",
-          "text": "The carved Lindisfarne Raider Stone commemorates armed Norse attackers wielding swords and axes beneath Christian symbols after the 793 coastal raid.",
-          "isFlawed": false,
-          "validSourceUids": [
-            "aqa_migration_empires::0::A"
-          ],
-          "historianNote": "Supported! Source A (the 9th-century Lindisfarne Raider Stone) shows seven armed warriors in formation beneath Christian carved imagery."
-        },
-        {
-          "id": "s2",
-          "text": "After the 793 attack on Lindisfarne, Scandinavians refused all peaceful farming or commerce across England and avoided setting legal rules with Anglo-Saxons.",
-          "isFlawed": true,
-          "expectedTag": "fact_slip",
-          "acceptedTags": [
-            "fact_slip",
-            "too_sweeping"
-          ],
-          "validSourceUids": [
-            "aqa_migration_empires::0::B",
-            "aqa_migration_empires::0::C",
-            "aqa_migration_empires::0::D"
-          ],
-          "historianNote": "Contradicted! The Treaty of Alfred and Guthrum (Source B) set equal legal value for English and Danish settlers, Ohthere’s account (Source C) details farming and trade, and the Cuerdale Hoard (Source D) proves huge silver commerce.",
-          "correctedSentence": "Following military treaties like Alfred and Guthrum’s c886 Watling Street agreement, Norse and English communities farmed and traded extensively across Jorvik and the Danelaw."
-        },
-        {
-          "id": "s3",
-          "text": "Because the 40 kg Cuerdale Hoard mixes Islamic silver dirhams with Alfred’s pennies, every Viking villager living inside the Danelaw must have owned vast fortunes of Baghdad gold.",
-          "isFlawed": true,
-          "expectedTag": "too_sweeping",
-          "acceptedTags": [
-            "too_sweeping"
-          ],
-          "validSourceUids": [
-            "aqa_migration_empires::0::D"
-          ],
-          "historianNote": "Overstated! The Cuerdale Hoard (Source D) reveals long-distance trade networks, yet a buried warlord or merchant hoard exaggerates ordinary rural farmers’ everyday wealth.",
-          "correctedSentence": "While the Cuerdale Hoard’s 8,600 silver pieces prove northern England plugged into Eurasian trade, such emergency hoards reflect rich leaders rather than ordinary village farmers."
-        },
-        {
-          "id": "s4",
-          "text": "Monastic chronicles, Bishop Asser’s court biography, and royal peace charters preserve the direct personal thoughts of captives enslaved in Viking raids.",
-          "isFlawed": true,
-          "expectedTag": "missing_voice",
-          "acceptedTags": [
-            "missing_voice"
-          ],
-          "validSourceUids": [
-            "aqa_migration_empires::0::A",
-            "aqa_migration_empires::0::B",
-            "aqa_migration_empires::0::E"
-          ],
-          "historianNote": "Beyond the Archive! Monastic stones (Source A), royal boundary charters (Source B), and Bishop Asser’s court writing (Source E) speak through elites rather than unnamed enslaved captives or village women.",
-          "correctedSentence": "Surviving treaties and court biographies speak largely through kings, merchants, and monks—leaving enslaved coastal captives’ own voices silent in written records."
-        }
-      ]
-    },
-    {
-      "id": "aqa_me_1857_india",
-      "unitId": "aqa_migration_empires",
-      "keyStage": "GCSE",
-      "unitLabel": "AQA Migration, Empires & the People, c790–Present",
-      "lessonIndex": 9,
-      "lessonId": "lesson_10",
-      "lessonLabel": "KT 3.2: The Indian Rebellion (1857): Causes, Impact & Raj",
-      "title": "Was the 1857 Uprising Just a Tiny Mutiny Over Rifle Cartridges?",
-      "examLink": "AQA Paper 2A Q1/Q2/Q3: Causes and Significance of the 1857 Rebellion",
-      "missingVoicesPrompt": "Official war photos, imperial railway maps, and printed proclamations centre military command and elite rebels while hiding many unnamed village weavers and low-caste labourers harmed by famines.",
-      "sourceUids": [
-        "aqa_migration_empires::9::A",
-        "aqa_migration_empires::9::B",
-        "aqa_migration_empires::9::C",
-        "aqa_migration_empires::9::D",
-        "aqa_migration_empires::9::E"
-      ],
-      "sentences": [
-        {
-          "id": "s1",
-          "text": "Felice Beato’s 1858 photograph of Delhi’s scarred Cashmere Gate records direct artillery destruction left after Britain stormed the rebel capital.",
-          "isFlawed": false,
-          "validSourceUids": [
-            "aqa_migration_empires::9::A"
-          ],
-          "historianNote": "Supported! Source A (Felice Beato’s 1858 photograph) captures shattered masonry at Cashmere Gate following heavy British siege fire."
-        },
-        {
-          "id": "s2",
-          "text": "The 1857 rising was purely a short, isolated religious quarrel among a few sepoys over greased Enfield rifle cartridges, with zero support from Indian rulers or civilians.",
-          "isFlawed": true,
-          "expectedTag": "fact_slip",
-          "acceptedTags": [
-            "fact_slip"
-          ],
-          "validSourceUids": [
-            "aqa_migration_empires::9::B",
-            "aqa_migration_empires::9::C"
-          ],
-          "historianNote": "Contradicted! Sita Ram Pande (Source B) shows deeper sepoy anger over seized Oudh and broken pay trust, while the Azamgarh Proclamation (Source C) unites landlords, merchants, weavers, and Hindu and Muslim communities.",
-          "correctedSentence": "Alongside the greased Enfield cartridge spark, the 1857 Rebellion united sepoys, deposed rulers like Rani Lakshmibai, landlords, and ruined weavers angered by land seizures and tariffs."
-        },
-        {
-          "id": "s3",
-          "text": "Once Queen Victoria placed India under Crown Raj rule and built 25,000 miles of railways, British rule ended deadly famines permanently and won total Indian support.",
-          "isFlawed": true,
-          "expectedTag": "too_sweeping",
-          "acceptedTags": [
-            "too_sweeping",
-            "fact_slip"
-          ],
-          "validSourceUids": [
-            "aqa_migration_empires::9::D",
-            "aqa_migration_empires::9::E"
-          ],
-          "historianNote": "Overstated! The 1877 Madras Famine photograph (Source D) exposes severe starvation even alongside new rail exports, while Dadabhai Naoroji’s work (Source E) shows economic drain that spurred nationalism.",
-          "correctedSentence": "While post-1858 railways connected India, exporting grain alongside high taxes still left millions starving in disasters like the 1877 Madras Famine, motivating critics like Dadabhai Naoroji."
-        },
-        {
-          "id": "s4",
-          "text": "General Delhi assault photos and printed royal proclamations let ordinary illiterate Bengal peasants describe famine and war in their own words.",
-          "isFlawed": true,
-          "expectedTag": "missing_voice",
-          "acceptedTags": [
-            "missing_voice"
-          ],
-          "validSourceUids": [
-            "aqa_migration_empires::9::A",
-            "aqa_migration_empires::9::C",
-            "aqa_migration_empires::9::D"
-          ],
-          "historianNote": "Beyond the Archive! Photographer Felice Beato (Source A), printed proclamations from rebel elites (Source C), and relief camp frames (Source D) rarely allow impoverished peasants or famine victims to speak directly.",
-          "correctedSentence": "Visual photography and printed proclamations capture battlefield damage and educated manifestos yet leave hungry peasants’ personal testimony largely unheard."
-        }
-      ]
-    },
-    {
-      "id": "aqa_me_windrush_1948",
-      "unitId": "aqa_migration_empires",
-      "keyStage": "GCSE",
-      "unitLabel": "AQA Migration, Empires & the People, c790–Present",
-      "lessonIndex": 13,
-      "lessonId": "lesson_14",
-      "lessonLabel": "KT 4.2: Legacy of Empire: Windrush, Claudia Jones & Asians from Africa",
-      "title": "Did Post-1948 Commonwealth Migrants Receive Easy Welcome Without Protesting?",
-      "examLink": "AQA Paper 2A Q1/Q2/Q3: Windrush, Colour Bar & Grassroots Civil Rights",
-      "missingVoicesPrompt": "Parliamentary laws and newspaper headlines often record politicians’ immigration curbs, whereas grassroots voices like Claudia Jones, Jayaben Desai, and ordinary migrant mothers fought hard on the streets.",
-      "sourceUids": [
-        "aqa_migration_empires::13::A",
-        "aqa_migration_empires::13::B",
-        "aqa_migration_empires::13::C",
-        "aqa_migration_empires::13::D",
-        "aqa_migration_empires::13::E"
-      ],
-      "sentences": [
-        {
-          "id": "s1",
-          "text": "Former RAF serviceman Sam King remembered boarding HMT Empire Windrush in 1948 after reading advertisements in Jamaica seeking workers to rebuild Britain.",
-          "isFlawed": false,
-          "validSourceUids": [
-            "aqa_migration_empires::13::D"
-          ],
-          "historianNote": "Supported! Source D (Sam King’s account) describes his wartime RAF service and responding directly to £28 10s fare adverts to help rebuild Britain."
-        },
-        {
-          "id": "s2",
-          "text": "British MPs improved racial equality in the 1960s and 1970s purely out of parliamentary goodwill, without any anti-racist journalism, community carnivals, or strikes.",
-          "isFlawed": true,
-          "expectedTag": "fact_slip",
-          "acceptedTags": [
-            "fact_slip",
-            "too_sweeping"
-          ],
-          "validSourceUids": [
-            "aqa_migration_empires::13::A",
-            "aqa_migration_empires::13::B",
-            "aqa_migration_empires::13::C"
-          ],
-          "historianNote": "Contradicted! Claudia Jones’s 1959 St Pancras Carnival (Sources A–B) and Jayaben Desai’s 1976–78 Grunwick picket line (Source C) campaigned boldly against racism.",
-          "correctedSentence": "Community action—including Claudia Jones’s West Indian Gazette and 1959 Carnival (Sources A–B) alongside Jayaben Desai’s 1976–78 Grunwick strike (Source C)—pressed Britain toward equality."
-        },
-        {
-          "id": "s3",
-          "text": "When General Idi Amin ordered 80,000 Asians out of Uganda in August 1972, South Asian UK passport holders suffered zero hardship or uprooting.",
-          "isFlawed": true,
-          "expectedTag": "too_sweeping",
-          "acceptedTags": [
-            "too_sweeping",
-            "fact_slip"
-          ],
-          "validSourceUids": [
-            "aqa_migration_empires::13::E"
-          ],
-          "historianNote": "Overstated! General Idi Amin’s August 1972 decree (Source E) forced 80,000 South Asians to quit Uganda inside ninety days.",
-          "correctedSentence": "Idi Amin’s August 1972 expulsion decree forced 80,000 South Asians out of Uganda inside just ninety days, causing sudden refugee displacement."
-        },
-        {
-          "id": "s4",
-          "text": "Official state photographs of military rulers and commemorative street murals capture every private family hardship faced by ordinary Caribbean nurses and Asian factory women.",
-          "isFlawed": true,
-          "expectedTag": "missing_voice",
-          "acceptedTags": [
-            "missing_voice"
-          ],
-          "validSourceUids": [
-            "aqa_migration_empires::13::C",
-            "aqa_migration_empires::13::E"
-          ],
-          "historianNote": "Beyond the Archive! State photos of Idi Amin (Source E) and commemorative murals like Grunwick (Source C) remember leaders rather than capturing every private household’s daily experience.",
-          "correctedSentence": "Public murals and official leader photographs remember landmark figures while leaving countless ordinary migrant families’ everyday domestic struggles unrecorded."
         }
       ]
     },

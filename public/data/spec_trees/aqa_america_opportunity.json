@@ -5,7 +5,10 @@
   "courseTitle": "America, 1920–1973: Opportunity and inequality",
   "examDateBoundary": "1920–1973",
   "disclaimer": "Aligned to AQA GCSE (9–1) History (8145/1A/D). Independent educational resource — not endorsed by AQA.",
-  "nonExaminedContextNote": "Focuses strictly on domestic Opportunity and Inequality in America (1920–1973). Exclude overseas Vietnam War battle tactics and post-1973 political scandals.",
+  "nonExaminedContextNote": {
+    "badge": "Exam Scope & Date Boundary",
+    "summary": "Focuses strictly on domestic Opportunity and Inequality in America (1920–1973). Exclude overseas Vietnam War battle tactics and post-1973 political scandals."
+  },
   "rescueTop10": [
     {
       "year": "1920–1929",

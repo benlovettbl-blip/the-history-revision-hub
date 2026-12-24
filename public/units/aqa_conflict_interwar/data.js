@@ -443,7 +443,9 @@ window.unitData = {
           "image": "/images/aqa_conflict_interwar/l01_b1_compiegne_armistice_1918.jpg",
           "image_alt": "Allied and German delegates standing outside Marshal Foch’s railway carriage at Compiègne on 11 November 1918",
           "caption": "Marshal Foch and Allied officers standing outside the Compiègne railway carriage where the November 1918 Armistice was signed (Public Domain).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "The Armistice & Devastated Europe",
+          "act_title": "The Armistice & Devastated Europe"
         },
         {
           "id": "aqa_conflict_interwar_l1_s2",
@@ -463,7 +465,9 @@ window.unitData = {
           "image_alt": "1919 archival photograph showing the shattered ruins of the medieval Cloth Hall in Ypres after four years of artillery bombardment",
           "caption": "The shattered Cloth Hall of Ypres in 1919, showing the European destruction that contrasted sharply with America’s untouched homeland (Public Domain).",
           "image_align": "left",
-          "pair_bridge": "Wilson’s idealistic speech vs British cartoon scepticism"
+          "pair_bridge": "Wilson’s idealistic speech vs British cartoon scepticism",
+          "theme_heading": "Woodrow Wilson & the Fourteen Points",
+          "act_title": "Woodrow Wilson & the Fourteen Points"
         },
         {
           "id": "aqa_conflict_interwar_l1_s3",
@@ -482,7 +486,9 @@ window.unitData = {
           "image": "/images/aqa_conflict_interwar/ki_georges_clemenceau.jpg",
           "image_alt": "Archival circa 1919 studio portrait of French Prime Minister Georges Clemenceau",
           "caption": "French Prime Minister Georges Clemenceau, nicknamed \"The Tiger\", who fought fiercely at Paris to strip Germany of military power (Public Domain).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "Georges Clemenceau & French Security",
+          "act_title": "Georges Clemenceau & French Security"
         },
         {
           "id": "aqa_conflict_interwar_l1_s4",
@@ -522,7 +528,9 @@ window.unitData = {
             "title": "Comparing the Aims of the Big Three",
             "placement": "stage",
             "prose_hash": "f445d97f42a5"
-          }
+          },
+          "theme_heading": "David Lloyd George & British Realism",
+          "act_title": "David Lloyd George & British Realism"
         },
         {
           "id": "aqa_conflict_interwar_l1_s5",
@@ -541,7 +549,9 @@ window.unitData = {
           "image": "/images/aqa_conflict_interwar/l04_banner_paris_conference_table_1919.jpg",
           "image_alt": "Detail of Sir William Orpen’s painting showing Allied leaders and delegates seated around the peace table at Versailles in 1919",
           "caption": "Detail of Sir William Orpen’s painting of the Paris peacemakers in the Hall of Mirrors, capturing the strained negotiations among the Allies (Public Domain).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "Clashes & Compromises in Paris",
+          "act_title": "Clashes & Compromises in Paris"
         }
       ],
       "workbook_stages": [
@@ -1953,7 +1963,9 @@ window.unitData = {
           "image": "/images/aqa_conflict_interwar/l02_b1_versailles_treaty_cover_1919.jpg",
           "image_alt": "Printed 1919 English title page of the Treaty of Peace Between the Allied and Associated Powers and Germany signed at Versailles",
           "caption": "Official 1919 printed cover of the Treaty of Versailles, containing 440 clauses imposed without German negotiation (Public Domain).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "The Diktat in the Hall of Mirrors",
+          "act_title": "The Diktat in the Hall of Mirrors"
         },
         {
           "id": "aqa_conflict_interwar_l2_s2",
@@ -1972,7 +1984,9 @@ window.unitData = {
           "image": "/images/aqa_conflict_interwar/l02_b2_orpen_versailles_1919.jpg",
           "image_alt": "Sir William Orpen’s 1919 oil painting of German delegates signing the Treaty of Versailles seated opposite the Big Three in the Hall of Mirrors",
           "caption": "Sir William Orpen, \"The Signing of Peace in the Hall of Mirrors\" (1919), showing German delegates seated opposite Wilson, Clemenceau, and Lloyd George (Public Domain).",
-          "image_align": "left"
+          "image_align": "left",
+          "theme_heading": "Article 231 War Guilt & £6.6bn Reparations",
+          "act_title": "Article 231 War Guilt & £6.6bn Reparations"
         },
         {
           "id": "aqa_conflict_interwar_l2_s3",
@@ -2025,7 +2039,9 @@ window.unitData = {
               }
             ],
             "prose_hash": "94086d3287f7"
-          }
+          },
+          "theme_heading": "European Territorial Losses & Ban on Anschluss",
+          "act_title": "European Territorial Losses & Ban on Anschluss"
         },
         {
           "id": "aqa_conflict_interwar_l2_s4",
@@ -2044,7 +2060,9 @@ window.unitData = {
           "image": "/images/aqa_conflict_interwar/l02_b4_german_weapons_destroyed_1919.jpg",
           "image_alt": "Archival 1919 photograph of a surrendered Imperial German U-boat submarine beached near Portsmouth after the Armistice",
           "caption": "A surrendered German submarine beached near Portsmouth in 1919, illustrating the strict disarmament clauses stripping Germany’s U-boat fleet (Public Domain).",
-          "image_align": "left"
+          "image_align": "left",
+          "theme_heading": "Severe Military Restrictions & Demilitarisation",
+          "act_title": "Severe Military Restrictions & Demilitarisation"
         },
         {
           "id": "aqa_conflict_interwar_l2_s5",
@@ -2063,7 +2081,9 @@ window.unitData = {
           "image": "/images/aqa_conflict_interwar/atlas/aqa_conflict_interwar_era_1_versailles_1919.svg",
           "image_alt": "Reference map showing 1919 Versailles territorial losses, the demilitarised Rhineland, the Polish Corridor, and successor states",
           "caption": "Reference Map: Treaty of Versailles territorial changes, the demilitarised Rhineland, the Polish Corridor, and the wider Paris settlement (Hub GIS Studio).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "The League Covenant & Double Standards",
+          "act_title": "The League Covenant & Double Standards"
         }
       ],
       "workbook_stages": [
@@ -3509,7 +3529,9 @@ window.unitData = {
           "image": "/images/aqa_conflict_interwar/l03_b1_german_protest_versailles_1919.jpg",
           "image_alt": "1919 archival photograph of a mass crowd demonstrating outside the Berlin Reichstag building in protest against the Treaty of Versailles",
           "caption": "Mass crowd gathering outside the Reichstag in Berlin in May 1919 to protest the harsh draft terms of the Treaty of Versailles (Public Domain).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "German Outrage & Blow to the Weimar Republic",
+          "act_title": "German Outrage & Blow to the Weimar Republic"
         },
         {
           "id": "aqa_conflict_interwar_l3_s2",
@@ -3528,7 +3550,9 @@ window.unitData = {
           "image": "/images/aqa_conflict_interwar/l03_b2_ruhr_occupation_1923.jpg",
           "image_alt": "1923 archival photograph of armed French troops occupying the German industrial city of Dortmund in the Ruhr valley",
           "caption": "French soldiers marching through the Ruhr industrial heartland in 1923 after Germany fell behind on Versailles reparations (Public Domain).",
-          "image_align": "left"
+          "image_align": "left",
+          "theme_heading": "Reparations Default, Ruhr Crisis & Hyperinflation",
+          "act_title": "Reparations Default, Ruhr Crisis & Hyperinflation"
         },
         {
           "id": "aqa_conflict_interwar_l3_s3",
@@ -3574,7 +3598,9 @@ window.unitData = {
             "placement": "stage",
             "prose_hash": "fea8af8e4724"
           },
-          "pair_bridge": "US Senate isolationism vs French security fears"
+          "pair_bridge": "US Senate isolationism vs French security fears",
+          "theme_heading": "Mixed Allied Reactions Among the Big Three",
+          "act_title": "Mixed Allied Reactions Among the Big Three"
         },
         {
           "id": "aqa_conflict_interwar_l3_s4",
@@ -3593,7 +3619,9 @@ window.unitData = {
           "image": "/images/aqa_conflict_interwar/l03_b4_masaryk_czechoslovakia_1918.jpg",
           "image_alt": "1918 Czech historical illustration showing crowds taking the National Oath in Prague for Czechoslovak independence",
           "caption": "Czech citizens proclaiming national independence in Prague (1918), symbolising the birth of new European states from the shattered Austro-Hungarian Empire (Public Domain).",
-          "image_align": "left"
+          "image_align": "left",
+          "theme_heading": "The Other Peace Treaties: Saint-Germain, Trianon, Neuilly & Sèvres",
+          "act_title": "The Other Peace Treaties: Saint-Germain, Trianon, Neuilly & Sèvres"
         },
         {
           "id": "aqa_conflict_interwar_l3_s5",
@@ -3612,7 +3640,9 @@ window.unitData = {
           "image": "/images/aqa_conflict_interwar/l04_b2_danzig_free_city_1920.jpg",
           "image_alt": "1920 archival postage stamp overprinted Danzig on a German Germania issue marking the new Free City of Danzig",
           "caption": "A 1920 postage stamp overprinted \"Danzig\" on a German stamp, symbolising the contested new post-war borders carved across central Europe (Public Domain).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "New European States & Unresolved Minority Flashpoints",
+          "act_title": "New European States & Unresolved Minority Flashpoints"
         }
       ],
       "workbook_stages": [
@@ -5027,7 +5057,9 @@ window.unitData = {
           "image": "/images/aqa_conflict_interwar/ki_john_maynard_keynes.jpg",
           "image_alt": "Archival studio portrait photograph of British economist John Maynard Keynes",
           "caption": "British Treasury adviser John Maynard Keynes, whose bestselling 1919 book branded the Treaty of Versailles economically disastrous (Public Domain).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "The Case Against Versailles: Keynes & Economic Ruin",
+          "act_title": "The Case Against Versailles: Keynes & Economic Ruin"
         },
         {
           "id": "aqa_conflict_interwar_l4_s2",
@@ -5046,7 +5078,9 @@ window.unitData = {
           "image": "/images/aqa_conflict_interwar/l01_b2_devastated_france_1918.jpg",
           "image_alt": "1919 archival photograph of devastated war-torn ruins in western Europe showing the destruction that Allied leaders faced",
           "caption": "War-torn European ruins in 1919: Allied defenders pointed to German wartime destruction and the brutal 1918 Treaty of Brest-Litovsk (Public Domain).",
-          "image_align": "left"
+          "image_align": "left",
+          "theme_heading": "The Brest-Litovsk Comparison (1918)",
+          "act_title": "The Brest-Litovsk Comparison (1918)"
         },
         {
           "id": "aqa_conflict_interwar_l4_s3",
@@ -5092,7 +5126,9 @@ window.unitData = {
             "placement": "stage",
             "prose_hash": "2eadd136e7c8"
           },
-          "pair_bridge": "British cartoon prophecy vs French wartime defence"
+          "pair_bridge": "British cartoon prophecy vs French wartime defence",
+          "theme_heading": "The Context of 1919: Impossible Pressures on the Peacemakers",
+          "act_title": "The Context of 1919: Impossible Pressures on the Peacemakers"
         },
         {
           "id": "aqa_conflict_interwar_l4_s4",
@@ -5111,7 +5147,9 @@ window.unitData = {
           "image": "/images/aqa_conflict_interwar/l07_b1_stresemann_league_1926.jpg",
           "image_alt": "Archival 1926 photograph of German Foreign Minister Gustav Stresemann addressing the League of Nations Assembly in Geneva",
           "caption": "German Foreign Minister Gustav Stresemann addressing the League of Nations in 1926, demonstrating that peaceful recovery under revised Versailles terms was possible (Public Domain).",
-          "image_align": "left"
+          "image_align": "left",
+          "theme_heading": "Was Versailles Workable? The 1920s Recovery Test",
+          "act_title": "Was Versailles Workable? The 1920s Recovery Test"
         },
         {
           "id": "aqa_conflict_interwar_l4_s5",
@@ -5130,7 +5168,9 @@ window.unitData = {
           "image": "/images/aqa_conflict_interwar/l02_b1_versailles_treaty_cover_1919.jpg",
           "image_alt": "Printed 1919 English cover of the Treaty of Versailles",
           "caption": "The printed Treaty of Versailles (1919): historians still weigh its flaws against the extraordinary challenges of ending the First World War (Public Domain).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "The Fatal Flaw: Too Harsh to Reconcile, Too Mild to Restrain",
+          "act_title": "The Fatal Flaw: Too Harsh to Reconcile, Too Mild to Restrain"
         }
       ],
       "workbook_stages": [
@@ -6570,7 +6610,9 @@ window.unitData = {
           "image_alt": "Archival exterior view of the Palais Wilson in Geneva beside Lake Geneva, the first headquarters of the League of Nations",
           "caption": "Palais Wilson on Lake Geneva, the original headquarters of the League of Nations named in honour of Woodrow Wilson (CC BY-SA 4.0).",
           "image_align": "right",
-          "pair_bridge": "Written Covenant pledge vs missing US keystone"
+          "pair_bridge": "Written Covenant pledge vs missing US keystone",
+          "theme_heading": "Birth of the League & the Covenant Aims",
+          "act_title": "Birth of the League & the Covenant Aims"
         },
         {
           "id": "aqa_conflict_interwar_l5_s2",
@@ -6589,7 +6631,9 @@ window.unitData = {
           "image": "/images/aqa_conflict_interwar/l05_b3_peace_palace_hague.jpg",
           "image_alt": "Photograph of the Peace Palace in The Hague, seat of the League’s Permanent Court of International Justice",
           "caption": "The Peace Palace in The Hague, home of the Permanent Court of International Justice established by the League of Nations (CC BY-SA 3.0).",
-          "image_align": "left"
+          "image_align": "left",
+          "theme_heading": "Assembly, Council, Court & Secretariat",
+          "act_title": "Assembly, Council, Court & Secretariat"
         },
         {
           "id": "aqa_conflict_interwar_l5_s3",
@@ -6640,7 +6684,9 @@ window.unitData = {
             "title": "How the League Deterred Aggression Without Its Own Army",
             "placement": "stage",
             "prose_hash": "74838fefa457"
-          }
+          },
+          "theme_heading": "Powers of Enforcement: Moral Pressure & Sanctions",
+          "act_title": "Powers of Enforcement: Moral Pressure & Sanctions"
         },
         {
           "id": "aqa_conflict_interwar_l5_s4",
@@ -6659,7 +6705,9 @@ window.unitData = {
           "image": "/images/aqa_conflict_interwar/ki_woodrow_wilson.jpg",
           "image_alt": "1919 studio portrait of US President Woodrow Wilson, architect of the League whose own Senate refused to join",
           "caption": "President Woodrow Wilson (1919): despite designing the League of Nations, he could not persuade the US Senate to let America join (Public Domain).",
-          "image_align": "left"
+          "image_align": "left",
+          "theme_heading": "Missing Great Powers: USA, USSR & Germany",
+          "act_title": "Missing Great Powers: USA, USSR & Germany"
         },
         {
           "id": "aqa_conflict_interwar_l5_s5",
@@ -6678,7 +6726,9 @@ window.unitData = {
           "image": "/images/aqa_conflict_interwar/atlas/aqa_conflict_interwar_era_2_league_crises_1920_1936.svg",
           "image_alt": "Reference map showing Geneva League headquarters alongside 1920s disputes and the 1930s Manchurian and Abyssinian crises",
           "caption": "Reference Map: Geneva headquarters and the global sweep of League disputes from Aaland and Corfu to Manchuria and Abyssinia (Hub GIS Studio).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "The Unanimity Rule & Paralysing Structural Weaknesses",
+          "act_title": "The Unanimity Rule & Paralysing Structural Weaknesses"
         }
       ],
       "workbook_stages": [
@@ -8092,7 +8142,9 @@ window.unitData = {
           "image": "/images/aqa_conflict_interwar/l05_b3_peace_palace_hague.jpg",
           "image_alt": "Archival view of the Peace Palace in The Hague representing League international arbitration",
           "caption": "International arbitration championed by the League helped resolve both the Aaland Islands and Upper Silesia disputes peacefully in 1921 (CC BY-SA 3.0).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "Border Successes: Aaland Islands & Upper Silesia",
+          "act_title": "Border Successes: Aaland Islands & Upper Silesia"
         },
         {
           "id": "aqa_conflict_interwar_l6_s2",
@@ -8137,7 +8189,9 @@ window.unitData = {
             "title": "Why Did Some 1920s Disputes Succeed While Others Failed?",
             "placement": "post_stage_5",
             "prose_hash": "1ab0e2b6ac3e"
-          }
+          },
+          "theme_heading": "First Failure: The Polish Seizure of Vilna",
+          "act_title": "First Failure: The Polish Seizure of Vilna"
         },
         {
           "id": "aqa_conflict_interwar_l6_s3",
@@ -8156,7 +8210,9 @@ window.unitData = {
           "image": "/images/aqa_conflict_interwar/l06_b3_corfu_italian_occupation_1923.jpg",
           "image_alt": "1923 Italian illustrated magazine cover by Achille Beltrame depicting Italian troops disembarking onto the Greek island of Corfu",
           "caption": "Achille Beltrame’s September 1923 Italian illustration depicting Italian troops landing on the Greek island of Corfu during Mussolini’s confrontation with the League (Public Domain).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "The Corfu Incident: Mussolini Bullies Geneva",
+          "act_title": "The Corfu Incident: Mussolini Bullies Geneva"
         },
         {
           "id": "aqa_conflict_interwar_l6_s4",
@@ -8175,7 +8231,9 @@ window.unitData = {
           "image": "/images/aqa_conflict_interwar/ki_aristide_briand.jpg",
           "image_alt": "Archival 1926 portrait photograph of French Foreign Minister Aristide Briand who chaired the League Council during the 1925 Bulgaria crisis",
           "caption": "French statesman Aristide Briand (1926), who helped steer the League Council’s rapid ceasefire intervention in Bulgaria in October 1925 (Public Domain).",
-          "image_align": "left"
+          "image_align": "left",
+          "theme_heading": "The Bulgarian Crisis: Swift Success—With Double Standards",
+          "act_title": "The Bulgarian Crisis: Swift Success—With Double Standards"
         },
         {
           "id": "aqa_conflict_interwar_l6_s5",
@@ -8194,7 +8252,9 @@ window.unitData = {
           "image": "/images/aqa_conflict_interwar/l06_b5_nansen_passport_refugees.jpg",
           "image_alt": "Archival specimen of an official League of Nations Nansen Passport issued to stateless inter-war refugees",
           "caption": "An official League of Nations \"Nansen Passport\", created by Fridtjof Nansen to allow hundreds of thousands of stateless refugees to travel and rebuild lives (Public Domain).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "Unsung Triumphs: Humanitarian Commissions & the ILO",
+          "act_title": "Unsung Triumphs: Humanitarian Commissions & the ILO"
         }
       ],
       "workbook_stages": [
@@ -9634,7 +9694,9 @@ window.unitData = {
           "image": "/images/aqa_conflict_interwar/l07_b1_stresemann_league_1926.jpg",
           "image_alt": "Archival 1926 photograph of German Foreign Minister Gustav Stresemann speaking before the League of Nations Assembly in Geneva",
           "caption": "Gustav Stresemann addressing the League Assembly in September 1926 after the Locarno Treaties welcomed Germany back into European diplomacy (Public Domain).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "The Locarno Treaties & the \"Spirit of Locarno\"",
+          "act_title": "The Locarno Treaties & the \"Spirit of Locarno\""
         },
         {
           "id": "aqa_conflict_interwar_l7_s2",
@@ -9653,7 +9715,9 @@ window.unitData = {
           "image": "/images/aqa_conflict_interwar/l07_b2_kellogg_briand_1928.jpg",
           "image_alt": "Archival August 1928 photograph showing foreign ministers gathered in Paris to sign the Kellogg-Briand Pact outlawing war",
           "caption": "Diplomats signing the Kellogg-Briand Pact in Paris in August 1928, promising to renounce war without creating any enforcement mechanism (Public Domain).",
-          "image_align": "left"
+          "image_align": "left",
+          "theme_heading": "The Kellogg-Briand Pact: Noble Promise, Zero Teeth",
+          "act_title": "The Kellogg-Briand Pact: Noble Promise, Zero Teeth"
         },
         {
           "id": "aqa_conflict_interwar_l7_s3",
@@ -9672,7 +9736,9 @@ window.unitData = {
           "image": "/images/aqa_conflict_interwar/l07_b4_wall_street_crash_1929.jpg",
           "image_alt": "Archival October 1929 photograph of anxious crowds gathering outside the New York Stock Exchange on Wall Street during the crash",
           "caption": "Anxious crowds packing Wall Street outside the New York Stock Exchange in October 1929 as the Great Depression began (Public Domain).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "The Wall Street Crash & Impact of the Great Depression",
+          "act_title": "The Wall Street Crash & Impact of the Great Depression"
         },
         {
           "id": "aqa_conflict_interwar_l7_s4",
@@ -9717,7 +9783,9 @@ window.unitData = {
             "title": "How Economic Slump Fuelled Aggressors and Paralysed Democracies",
             "placement": "stage",
             "prose_hash": "6e8bb05e5ab7"
-          }
+          },
+          "theme_heading": "Depression Drives Extremism & Military Aggression",
+          "act_title": "Depression Drives Extremism & Military Aggression"
         },
         {
           "id": "aqa_conflict_interwar_l7_s5",
@@ -9737,7 +9805,9 @@ window.unitData = {
           "image_alt": "League of Nations headquarters at Palais Wilson in Geneva where disarmament hopes collapsed in 1933",
           "caption": "Geneva’s Palais Wilson: by October 1933, Hitler’s walkout from the Disarmament Conference and the League shattered the Covenant’s disarmament dream (CC BY-SA 4.0).",
           "image_align": "right",
-          "pair_bridge": "Germany’s walkout excuse vs sixty-nation disarmament hopes"
+          "pair_bridge": "Germany’s walkout excuse vs sixty-nation disarmament hopes",
+          "theme_heading": "Failure of the World Disarmament Conference",
+          "act_title": "Failure of the World Disarmament Conference"
         }
       ],
       "workbook_stages": [
@@ -11128,7 +11198,9 @@ window.unitData = {
           "image": "/images/aqa_conflict_interwar/l08_b2_lytton_commission_manchuria_1932.jpg",
           "image_alt": "1932 Japanese propaganda poster celebrating the newly proclaimed puppet state of Manchukuo in occupied Chinese Manchuria",
           "caption": "A 1932 Japanese propaganda poster celebrating the puppet state of Manchukuo, established in defiance of China and the League of Nations (CC BY-SA 4.0).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "The Mukden Incident & Japanese Invasion of Manchuria",
+          "act_title": "The Mukden Incident & Japanese Invasion of Manchuria"
         },
         {
           "id": "aqa_conflict_interwar_l8_s2",
@@ -11148,7 +11220,9 @@ window.unitData = {
           "image_alt": "Archival February 1933 Tokyo newspaper photograph showing Japanese delegate Yosuke Matsuoka walking out of the League of Nations Assembly",
           "caption": "Japanese chief delegate Yosuke Matsuoka walking out of the League Assembly in 1933 after Geneva approved the Lytton Report (Public Domain).",
           "image_align": "left",
-          "pair_bridge": "Previewing Abyssinian defence vs Lytton’s Manchuria verdict"
+          "pair_bridge": "Previewing Abyssinian defence vs Lytton’s Manchuria verdict",
+          "theme_heading": "The Lytton Report & Japan Leaving the League",
+          "act_title": "The Lytton Report & Japan Leaving the League"
         },
         {
           "id": "aqa_conflict_interwar_l8_s3",
@@ -11167,7 +11241,9 @@ window.unitData = {
           "image": "/images/aqa_conflict_interwar/l08_b4_italian_troops_abyssinia_1935.jpg",
           "image_alt": "Archival 1935 photograph of Ethiopian defenders preparing to resist Benito Mussolini’s Italian invasion of Abyssinia",
           "caption": "Ethiopian defenders mobilising in 1935 to defend their independent nation against Mussolini’s mechanised invasion (CC BY 4.0).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "Mussolini’s Invasion of Abyssinia & Haile Selassie’s Appeal",
+          "act_title": "Mussolini’s Invasion of Abyssinia & Haile Selassie’s Appeal"
         },
         {
           "id": "aqa_conflict_interwar_l8_s4",
@@ -11215,7 +11291,9 @@ window.unitData = {
             "title": "How Abyssinia Destroyed the League and Forged the Axis",
             "placement": "stage",
             "prose_hash": "1bb2e4778078"
-          }
+          },
+          "theme_heading": "The Hoare-Laval Pact & Birth of the Rome-Berlin Axis",
+          "act_title": "The Hoare-Laval Pact & Birth of the Rome-Berlin Axis"
         },
         {
           "id": "aqa_conflict_interwar_l8_s5",
@@ -11234,7 +11312,9 @@ window.unitData = {
           "image": "/images/aqa_conflict_interwar/l05_banner_league_assembly_geneva_1920.jpg",
           "image_alt": "Archival Geneva League of Nations hall symbolising the institution whose peacekeeping authority collapsed after 1936",
           "caption": "After Manchuria and Abyssinia, the League of Nations ceased to function as a serious peacekeeping body as Europe turned to rearmament and Appeasement (Public Domain).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "Why the League Failed as a Peacekeeping Body",
+          "act_title": "Why the League Failed as a Peacekeeping Body"
         }
       ],
       "workbook_stages": [
@@ -12664,7 +12744,9 @@ window.unitData = {
           "image": "/images/aqa_conflict_interwar/ki_adolf_hitler.jpg",
           "image_alt": "Archival portrait photograph of Adolf Hitler after taking power as Chancellor of Germany",
           "caption": "Adolf Hitler in the 1930s: his four foreign policy aims had already been outlined openly in Mein Kampf years before 1933 (Public Domain).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "Hitler’s Foreign Policy Aims in Mein Kampf",
+          "act_title": "Hitler’s Foreign Policy Aims in Mein Kampf"
         },
         {
           "id": "aqa_conflict_interwar_l9_s2",
@@ -12682,7 +12764,9 @@ window.unitData = {
           "prose_hash": "c36f02ceeb",
           "image": "/images/aqa_conflict_interwar/cinema/l09_dollfuss_funeral_vienna_1934.png",
           "image_alt": "State funeral of assassinated Austrian Chancellor Engelbert Dollfuss in Vienna, July 1934, guarded by Austrian troops",
-          "caption": "State funeral of Austrian Chancellor Engelbert Dollfuss in Vienna (July 1934) after Austrian Nazis murdered him during a failed coup—showing Hitler’s early drive for Anschluss before Mussolini moved troops to the Brenner Pass."
+          "caption": "State funeral of Austrian Chancellor Engelbert Dollfuss in Vienna (July 1934) after Austrian Nazis murdered him during a failed coup—showing Hitler’s early drive for Anschluss before Mussolini moved troops to the Brenner Pass.",
+          "theme_heading": "Leaving Disarmament Talks & the Dollfuss Affair",
+          "act_title": "Leaving Disarmament Talks & the Dollfuss Affair"
         },
         {
           "id": "aqa_conflict_interwar_l9_s3",
@@ -12714,7 +12798,9 @@ window.unitData = {
               "image": "/images/aqa_conflict_interwar/q09_saar_plebiscite_stamp_1935.jpg",
               "caption": "1935 Saar Plebiscite 5-franc stamp overprinted “Volksabstimmung 1935”."
             }
-          ]
+          ],
+          "theme_heading": "The Saar Plebiscite & Open German Rearmament",
+          "act_title": "The Saar Plebiscite & Open German Rearmament"
         },
         {
           "id": "aqa_conflict_interwar_l9_s4",
@@ -12734,7 +12820,9 @@ window.unitData = {
           "image_alt": "1935 German Conscription Handbook (Wehrpflicht-Fibel) illustrating the new uniforms and insignia of the rearmed Heer, Kriegsmarine, and Luftwaffe",
           "caption": "A 1935 German Conscription Handbook (Wehrpflicht-Fibel) showcasing the newly expanded Army (Heer), Navy (Kriegsmarine), and banned Air Force (Luftwaffe) (CC BY-SA 4.0).",
           "image_align": "left",
-          "pair_bridge": "British Versailles guilt vs Hitler’s diplomatic charm"
+          "pair_bridge": "British Versailles guilt vs Hitler’s diplomatic charm",
+          "theme_heading": "The Anglo-German Naval Agreement: Splitting the Allies",
+          "act_title": "The Anglo-German Naval Agreement: Splitting the Allies"
         },
         {
           "id": "aqa_conflict_interwar_l9_s5",
@@ -12785,7 +12873,9 @@ window.unitData = {
             "continuity_anchor": "Throughout every shift, Hitler followed his Mein Kampf goals to destroy Versailles while Britain and France avoided war.",
             "prose_hash": "73e95c3fa738"
           },
-          "pair_bridge": "Hitler’s private bluff vs Flandin’s urgent warning"
+          "pair_bridge": "Hitler’s private bluff vs Flandin’s urgent warning",
+          "theme_heading": "Remilitarisation of the Rhineland & Allied Inaction",
+          "act_title": "Remilitarisation of the Rhineland & Allied Inaction"
         }
       ],
       "workbook_stages": [
@@ -14184,7 +14274,9 @@ window.unitData = {
           "image": "/images/aqa_conflict_interwar/l10_b1_guernica_ruins_1937.jpg",
           "image_alt": "1937 archival Bundesarchiv photograph of the gutted stone ruins of the Basque town of Guernica after German Condor Legion bombing",
           "caption": "The shattered ruins of Guernica after German Condor Legion bombers flattened the Spanish market town on 26 April 1937 (CC BY-SA 3.0 DE).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "The Spanish Civil War & the Bombing of Guernica",
+          "act_title": "The Spanish Civil War & the Bombing of Guernica"
         },
         {
           "id": "aqa_conflict_interwar_l10_s2",
@@ -14203,7 +14295,9 @@ window.unitData = {
           "image": "/images/aqa_conflict_interwar/l10_b2_hitler_mussolini_axis_1937.jpg",
           "image_alt": "September 1937 Bundesarchiv photograph of Adolf Hitler and Benito Mussolini inspecting German Wehrmacht military manoeuvres together",
           "caption": "Adolf Hitler and Benito Mussolini reviewing German army manoeuvres together in 1937 after forging the Rome-Berlin Axis (CC BY-SA 3.0 DE).",
-          "image_align": "left"
+          "image_align": "left",
+          "theme_heading": "The Rome-Berlin Axis & Anti-Comintern Pact",
+          "act_title": "The Rome-Berlin Axis & Anti-Comintern Pact"
         },
         {
           "id": "aqa_conflict_interwar_l10_s3",
@@ -14222,7 +14316,9 @@ window.unitData = {
           "image": "/images/aqa_conflict_interwar/ki_kurt_schuschnigg.jpg",
           "image_alt": "1936 archival portrait photograph of Austrian Chancellor Kurt Schuschnigg who tried to defend Austrian independence",
           "caption": "Austrian Chancellor Kurt Schuschnigg (1936), who appealed desperately to Britain, France, and Italy before Nazi threats forced his resignation in March 1938 (Public Domain).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "Pressure on Schuschnigg & the Rigged Plebiscite",
+          "act_title": "Pressure on Schuschnigg & the Rigged Plebiscite"
         },
         {
           "id": "aqa_conflict_interwar_l10_s4",
@@ -14263,7 +14359,9 @@ window.unitData = {
             ],
             "prose_hash": "c64744475705"
           },
-          "pair_bridge": "Rigged Nazi ballot vs Chamberlain’s cautious retreat"
+          "pair_bridge": "Rigged Nazi ballot vs Chamberlain’s cautious retreat",
+          "theme_heading": "Anschluss with Austria & British/French Reactions",
+          "act_title": "Anschluss with Austria & British/French Reactions"
         },
         {
           "id": "aqa_conflict_interwar_l10_s5",
@@ -14295,7 +14393,9 @@ window.unitData = {
               "image": "/images/aqa_conflict_interwar/cinema/l11_daily_mirror_chamberlain_1938.jpg",
               "caption": "Daily Mirror front page, 15 September 1938: “Chamberlain Flying to See Hitler To-Day”."
             }
-          ]
+          ],
+          "theme_heading": "Czechoslovakia Surrounded: Rise of the Sudetenland Crisis",
+          "act_title": "Czechoslovakia Surrounded: Rise of the Sudetenland Crisis"
         }
       ],
       "workbook_stages": [
@@ -15726,7 +15826,9 @@ window.unitData = {
               "image": "/images/aqa_conflict_interwar/l10_src_c_anschluss_ballot_1938.jpg",
               "caption": "Rigged 10 April 1938 Anschluss referendum ballot contrasting a giant “Ja” with a tiny “Nein”."
             }
-          ]
+          ],
+          "theme_heading": "Neville Chamberlain & Arguments For Appeasement",
+          "act_title": "Neville Chamberlain & Arguments For Appeasement"
         },
         {
           "id": "aqa_conflict_interwar_l11_s2",
@@ -15745,7 +15847,9 @@ window.unitData = {
           "image": "/images/aqa_conflict_interwar/ki_winston_churchill.jpg",
           "image_alt": "Archival portrait photograph of Winston Churchill, outspoken parliamentary critic of Appeasement in the 1930s",
           "caption": "Winston Churchill, who warned the House of Commons throughout the 1930s that Appeasement was feeding a crocodile hoping it would eat Britain last (Public Domain).",
-          "image_align": "left"
+          "image_align": "left",
+          "theme_heading": "Critics of Appeasement: Churchill, Rathbone & Moral Danger",
+          "act_title": "Critics of Appeasement: Churchill, Rathbone & Moral Danger"
         },
         {
           "id": "aqa_conflict_interwar_l11_s3",
@@ -15764,7 +15868,9 @@ window.unitData = {
           "image": "/images/aqa_conflict_interwar/l11_b2_chamberlain_heston_1938.jpg",
           "image_alt": "30 September 1938 archival photograph of Prime Minister Neville Chamberlain speaking to crowds and microphones at Heston Aerodrome holding the Munich declaration",
           "caption": "Neville Chamberlain at Heston Aerodrome on 30 September 1938 holding the Anglo-German peace paper—declaring \"peace for our time\" to cheering crowds (CC BY-SA 4.0).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "The Sudetenland Crisis & the Munich Conference",
+          "act_title": "The Sudetenland Crisis & the Munich Conference"
         },
         {
           "id": "aqa_conflict_interwar_l11_s4",
@@ -15804,7 +15910,9 @@ window.unitData = {
               }
             ],
             "prose_hash": "f50850313777"
-          }
+          },
+          "theme_heading": "Exclusion of Czechoslovakia & the USSR: Fateful Consequences",
+          "act_title": "Exclusion of Czechoslovakia & the USSR: Fateful Consequences"
         },
         {
           "id": "aqa_conflict_interwar_l11_s5",
@@ -15823,7 +15931,9 @@ window.unitData = {
           "image": "/images/aqa_conflict_interwar/l11_b5_german_troops_prague_1939.jpg",
           "image_alt": "15 March 1939 archival photograph of German Panzer II tanks rolling through snow-covered streets of Prague during the occupation of Czechoslovakia",
           "caption": "German Panzer tanks rolling into Prague on 15 March 1939, shattering the Munich Agreement and bringing Britain’s policy of Appeasement to an abrupt end (Public Domain).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "Occupation of Prague & the End of Appeasement",
+          "act_title": "Occupation of Prague & the End of Appeasement"
         }
       ],
       "workbook_stages": [
@@ -17228,7 +17338,9 @@ window.unitData = {
           "image": "/images/aqa_conflict_interwar/ki_joseph_stalin.jpg",
           "image_alt": "Archival 1930s portrait photograph of Soviet dictator Joseph Stalin who distrusted Britain and France after Munich",
           "caption": "Soviet leader Joseph Stalin (1932): excluded at Munich and frustrated by slow Western talks in summer 1939, he struck a cynical bargain with Hitler (Public Domain).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "The Polish Guarantee & Breakdown of Anglo-French-Soviet Talks",
+          "act_title": "The Polish Guarantee & Breakdown of Anglo-French-Soviet Talks"
         },
         {
           "id": "aqa_conflict_interwar_l12_s2",
@@ -17274,7 +17386,9 @@ window.unitData = {
             "placement": "stage",
             "prose_hash": "85d6674a4a48"
           },
-          "pair_bridge": "Secret Polish partition vs Stalin’s defensive excuse"
+          "pair_bridge": "Secret Polish partition vs Stalin’s defensive excuse",
+          "theme_heading": "The Nazi-Soviet Pact: Motives & Secret Polish Partition",
+          "act_title": "The Nazi-Soviet Pact: Motives & Secret Polish Partition"
         },
         {
           "id": "aqa_conflict_interwar_l12_s3",
@@ -17306,7 +17420,9 @@ window.unitData = {
               "image": "/images/aqa_conflict_interwar/cinema/l12_secret_protocol_poland_1939.jpg",
               "caption": "23 August 1939 Nazi–Soviet Secret Additional Protocol signed by Ribbentrop and Molotov."
             }
-          ]
+          ],
+          "theme_heading": "The Invasion of Poland Begins",
+          "act_title": "The Invasion of Poland Begins"
         },
         {
           "id": "aqa_conflict_interwar_l12_s4",
@@ -17325,7 +17441,9 @@ window.unitData = {
           "image": "/images/aqa_conflict_interwar/l12_b4_britain_declares_war_1939.jpg",
           "image_alt": "Archival 1939 photograph of Prime Minister Neville Chamberlain alongside Winston Churchill and Britain’s War Cabinet after war was declared",
           "caption": "Neville Chamberlain (seated centre) and Winston Churchill (newly recalled to the Admiralty) in Britain’s 1939 War Cabinet after declaring war on Germany (CC BY-SA 4.0).",
-          "image_align": "left"
+          "image_align": "left",
+          "theme_heading": "British & French Declarations of War",
+          "act_title": "British & French Declarations of War"
         },
         {
           "id": "aqa_conflict_interwar_l12_s5",
@@ -17344,7 +17462,9 @@ window.unitData = {
           "image": "/images/aqa_conflict_interwar/atlas/aqa_conflict_interwar_era_3_road_to_war_1935_1939.svg",
           "image_alt": "Reference map tracing Hitler’s expansion from 1935 to the invasion of Poland in September 1939",
           "caption": "Reference Map: From Versailles and Geneva’s collapse to Prague and Poland (1935–1939)—historians weigh multiple causes while placing Hitler’s aggression at the centre (Hub GIS Studio).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "Historical Responsibility for the Outbreak of War",
+          "act_title": "Historical Responsibility for the Outbreak of War"
         }
       ],
       "workbook_stages": [

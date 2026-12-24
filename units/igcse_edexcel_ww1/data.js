@@ -413,7 +413,8 @@ export default {
       ],
       "significance": "Russian collapse freed German troops for 1918’s final gamble.",
       "exam_distinction": "Keep focused on 1914–18 Eastern Front effects.",
-      "entity_type": "person"
+      "entity_type": "person",
+      "monogram": "NI"
     }
   ],
   "lessons": [
@@ -471,7 +472,9 @@ export default {
           "desc": "By the 1890s, Europe’s great powers were bound together by the Alliance System .",
           "connective": "Tensions pushed events closer to the next turning point.",
           "prose_hash": "d90c0aecc9",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> By the 1890s, Europe’s great powers were bound together by the <strong>Alliance System</strong>. In 1882, Germany, Austria-Hungary, and Italy had signed the defensive <strong>Triple Alliance</strong>. Germany’s leaders wanted to keep France isolated after taking French Alsace-Lorraine in 1871. However, Austria-Hungary and Russia competed fiercely for influence in south-eastern Europe, while France burned for revenge.</p>\n<p><span class=\"para-ref\">[1.2]</span> Everything shifted in <strong>1894</strong> when France and Russia signed the <strong>Franco-Russian Alliance</strong>. French banks poured loans into Russian railways and factories, while both armies promised to fight if Germany attacked either partner. For Berlin, this pact created an existential nightmare: the danger of fighting a <strong>two-front war</strong> against France in the west and Russia in the east.</p>"
+          "content": "<p><span class=\"para-ref\">[1.1]</span> By the 1890s, Europe’s great powers were bound together by the <strong>Alliance System</strong>. In 1882, Germany, Austria-Hungary, and Italy had signed the defensive <strong>Triple Alliance</strong>. Germany’s leaders wanted to keep France isolated after taking French Alsace-Lorraine in 1871. However, Austria-Hungary and Russia competed fiercely for influence in south-eastern Europe, while France burned for revenge.</p>\n<p><span class=\"para-ref\">[1.2]</span> Everything shifted in <strong>1894</strong> when France and Russia signed the <strong>Franco-Russian Alliance</strong>. French banks poured loans into Russian railways and factories, while both armies promised to fight if Germany attacked either partner. For Berlin, this pact created an existential nightmare: the danger of fighting a <strong>two-front war</strong> against France in the west and Russia in the east.</p>",
+          "theme_heading": "The Triple Alliance & Franco-Russian Pact",
+          "act_title": "The Triple Alliance & Franco-Russian Pact"
         },
         {
           "id": "igcse_edexcel_ww1_l1_b2",
@@ -491,7 +494,9 @@ export default {
           "desc": "Throughout the late nineteenth century, Britain had avoided European alliances under a policy called Splendid Isolation .",
           "connective": "Tensions pushed events closer to the next turning point.",
           "prose_hash": "ff291e0a47",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Throughout the late nineteenth century, Britain had avoided European alliances under a policy called <strong>Splendid Isolation</strong>. Protected by the Royal Navy and its vast empire, Britain focused on trade rather than continental quarrels. Yet the 1899–1902 Boer War in South Africa exposed how lonely and unpopular Britain had become across Europe.</p>\n<p><span class=\"para-ref\">[2.2]</span> Alarmed by Germany’s growing navy and sympathy for the Boers, Britain first allied with Japan in 1902, then approached France. In April <strong>1904</strong>, London and Paris signed the <strong>Entente Cordiale</strong>, meaning \"friendly agreement\". Britain recognised French interests in Morocco, while France accepted British control in Egypt. Although not a strict military treaty, it began regular Anglo-French army talks.</p>"
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Throughout the late nineteenth century, Britain had avoided European alliances under a policy called <strong>Splendid Isolation</strong>. Protected by the Royal Navy and its vast empire, Britain focused on trade rather than continental quarrels. Yet the 1899–1902 Boer War in South Africa exposed how lonely and unpopular Britain had become across Europe.</p>\n<p><span class=\"para-ref\">[2.2]</span> Alarmed by Germany’s growing navy and sympathy for the Boers, Britain first allied with Japan in 1902, then approached France. In April <strong>1904</strong>, London and Paris signed the <strong>Entente Cordiale</strong>, meaning \"friendly agreement\". Britain recognised French interests in Morocco, while France accepted British control in Egypt. Although not a strict military treaty, it began regular Anglo-French army talks.</p>",
+          "theme_heading": "Ending Splendid Isolation & the Entente Cordiale",
+          "act_title": "Ending Splendid Isolation & the Entente Cordiale"
         },
         {
           "id": "igcse_edexcel_ww1_l1_b3",
@@ -538,7 +543,9 @@ export default {
             "placement": "stage",
             "prose_hash": "5ccb6b3ae900"
           },
-          "content": "<p><span class=\"para-ref\">[3.1]</span> For decades, Britain and Russia had clashed over Central Asia, especially threats to British India. Yet Russia’s humiliating defeat by Japan in 1905 weakened Russian power and alarmed London about Germany’s rising influence in the Ottoman Empire. Encouraged by France, British and Russian diplomats met to settle old colonial quarrels.</p>\n<p><span class=\"para-ref\">[3.2]</span> In August <strong>1907</strong>, they signed the <strong>Anglo-Russian Agreement</strong>, dividing influence in Persia and promising respect for Afghanistan and Tibet. Together with the 1904 Entente Cordiale and the 1894 Franco-Russian Alliance, this pact created the <strong>Triple Entente</strong>. Relations between the <strong>Entente</strong> powers remained informal on paper, yet joint naval and military planning grew tighter each year.</p>"
+          "content": "<p><span class=\"para-ref\">[3.1]</span> For decades, Britain and Russia had clashed over Central Asia, especially threats to British India. Yet Russia’s humiliating defeat by Japan in 1905 weakened Russian power and alarmed London about Germany’s rising influence in the Ottoman Empire. Encouraged by France, British and Russian diplomats met to settle old colonial quarrels.</p>\n<p><span class=\"para-ref\">[3.2]</span> In August <strong>1907</strong>, they signed the <strong>Anglo-Russian Agreement</strong>, dividing influence in Persia and promising respect for Afghanistan and Tibet. Together with the 1904 Entente Cordiale and the 1894 Franco-Russian Alliance, this pact created the <strong>Triple Entente</strong>. Relations between the <strong>Entente</strong> powers remained informal on paper, yet joint naval and military planning grew tighter each year.</p>",
+          "theme_heading": "The Anglo-Russian Agreement & Triple Entente",
+          "act_title": "The Anglo-Russian Agreement & Triple Entente"
         },
         {
           "id": "igcse_edexcel_ww1_l1_b4",
@@ -558,7 +565,9 @@ export default {
           "desc": "While London and Paris claimed their agreements were purely defensive, Berlin saw a deliberate trap.",
           "connective": "Tensions pushed events closer to the next turning point.",
           "prose_hash": "88d6ab7229",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> While London and Paris claimed their agreements were purely defensive, Berlin saw a deliberate trap. From Kaiser Wilhelm II’s viewpoint, France, Russia, and Britain were tightening an iron ring around Germany—what Germans called <strong>fear of encirclement</strong>. With Italy’s loyalty doubtful, Germany felt increasingly reliant on a fragile Austria-Hungary.</p>\n<p><span class=\"para-ref\">[4.2]</span> This <strong>mutual suspicion</strong> poisoned every diplomatic meeting between 1907 and 1914. Because governments trusted treaties more than negotiation, generals drew up strict railway timetables for mobilisation. In Berlin, commanders believed any delay would allow France and Russia to crush Germany in a <strong>two-front war</strong>, turning future crises into hair-trigger emergencies.</p>"
+          "content": "<p><span class=\"para-ref\">[4.1]</span> While London and Paris claimed their agreements were purely defensive, Berlin saw a deliberate trap. From Kaiser Wilhelm II’s viewpoint, France, Russia, and Britain were tightening an iron ring around Germany—what Germans called <strong>fear of encirclement</strong>. With Italy’s loyalty doubtful, Germany felt increasingly reliant on a fragile Austria-Hungary.</p>\n<p><span class=\"para-ref\">[4.2]</span> This <strong>mutual suspicion</strong> poisoned every diplomatic meeting between 1907 and 1914. Because governments trusted treaties more than negotiation, generals drew up strict railway timetables for mobilisation. In Berlin, commanders believed any delay would allow France and Russia to crush Germany in a <strong>two-front war</strong>, turning future crises into hair-trigger emergencies.</p>",
+          "theme_heading": "Fear of Encirclement & Mutual Suspicion",
+          "act_title": "Fear of Encirclement & Mutual Suspicion"
         },
         {
           "id": "igcse_edexcel_ww1_l1_b5",
@@ -608,7 +617,9 @@ export default {
             "placement": "post_stage_5",
             "prose_hash": "218aef84162d"
           },
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Before 1914, many politicians claimed that two equal alliances deterred war through a balance of power. Yet in reality, alliances bred recklessness. Germany feared losing Austria-Hungary, its only reliable partner, while France feared losing Russian support against Germany’s huge army.</p>\n<p><span class=\"para-ref\">[5.2]</span> As a result, leaders often backed reckless allies instead of restraining them. Secret military pledges—such as Britain’s 1912 naval agreement guarding France’s Atlantic coast—created expectations of automatic support even without formal parliamentary votes. When a real spark struck in summer 1914, Europe’s rival alliances snapped shut like a steel trap.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Before 1914, many politicians claimed that two equal alliances deterred war through a balance of power. Yet in reality, alliances bred recklessness. Germany feared losing Austria-Hungary, its only reliable partner, while France feared losing Russian support against Germany’s huge army.</p>\n<p><span class=\"para-ref\">[5.2]</span> As a result, leaders often backed reckless allies instead of restraining them. Secret military pledges—such as Britain’s 1912 naval agreement guarding France’s Atlantic coast—created expectations of automatic support even without formal parliamentary votes. When a real spark struck in summer 1914, Europe’s rival alliances snapped shut like a steel trap.</p>",
+          "theme_heading": "How Alliances Turned Local Crises Global",
+          "act_title": "How Alliances Turned Local Crises Global"
         }
       ],
       "workbook_stages": [
@@ -1873,7 +1884,9 @@ export default {
           "desc": "Until 1890, Chancellor Otto von Bismarck kept Germany focused on European security rather than overseas expansion.",
           "connective": "Tensions pushed events closer to the next turning point.",
           "prose_hash": "83ca0cd4fc",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> Until 1890, Chancellor Otto von Bismarck kept Germany focused on European security rather than overseas expansion. That caution ended when young <strong>Kaiser Wilhelm II</strong> dismissed Bismarck and took personal charge. Proud, impulsive, and envious of his British cousins’ global empire, the Kaiser adopted <strong>Weltpolitik</strong>—\"World Policy\"—declaring that Germany deserved \"a place in the sun\".</p>\n<p><span class=\"para-ref\">[1.2]</span> Under <strong>Kaiser Wilhelm II’s foreign policy</strong>, Germany demanded colonial territory, overseas trade markets, and global respect equal to Britain. Wilhelm’s boastful speeches, including his 1896 telegram congratulating Boer rebels fighting British influence, convinced London that <strong>Splendid Isolation</strong> was no longer safe while an aggressive, unpredictable Germany sought world power.</p>"
+          "content": "<p><span class=\"para-ref\">[1.1]</span> Until 1890, Chancellor Otto von Bismarck kept Germany focused on European security rather than overseas expansion. That caution ended when young <strong>Kaiser Wilhelm II</strong> dismissed Bismarck and took personal charge. Proud, impulsive, and envious of his British cousins’ global empire, the Kaiser adopted <strong>Weltpolitik</strong>—\"World Policy\"—declaring that Germany deserved \"a place in the sun\".</p>\n<p><span class=\"para-ref\">[1.2]</span> Under <strong>Kaiser Wilhelm II’s foreign policy</strong>, Germany demanded colonial territory, overseas trade markets, and global respect equal to Britain. Wilhelm’s boastful speeches, including his 1896 telegram congratulating Boer rebels fighting British influence, convinced London that <strong>Splendid Isolation</strong> was no longer safe while an aggressive, unpredictable Germany sought world power.</p>",
+          "theme_heading": "Kaiser Wilhelm II & Weltpolitik",
+          "act_title": "Kaiser Wilhelm II & Weltpolitik"
         },
         {
           "id": "igcse_edexcel_ww1_l2_b2",
@@ -1893,7 +1906,9 @@ export default {
           "desc": "Because Germany unified only in 1871, it arrived late to Europe’s scramble for empires.",
           "connective": "Tensions pushed events closer to the next turning point.",
           "prose_hash": "3393176515",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Because Germany unified only in 1871, it arrived late to Europe’s scramble for empires. Britain and France already controlled vast, wealthy territories across Africa and Asia, leaving Germany with smaller, less profitable colonies in East Africa, South-West Africa, and the Pacific. Yet <strong>colonial tensions</strong> flared whenever Berlin pushed for more.</p>\n<p><span class=\"para-ref\">[2.2]</span> German diplomats meddled in southern Africa, contested Pacific islands, and championed a German-built Berlin-Baghdad Railway into the Ottoman Empire. London feared that German railways and naval bases could threaten Suez and routes to India. Instead of winning Britain’s friendship, Germany’s colonial probing drove Britain closer to France.</p>"
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Because Germany unified only in 1871, it arrived late to Europe’s scramble for empires. Britain and France already controlled vast, wealthy territories across Africa and Asia, leaving Germany with smaller, less profitable colonies in East Africa, South-West Africa, and the Pacific. Yet <strong>colonial tensions</strong> flared whenever Berlin pushed for more.</p>\n<p><span class=\"para-ref\">[2.2]</span> German diplomats meddled in southern Africa, contested Pacific islands, and championed a German-built Berlin-Baghdad Railway into the Ottoman Empire. London feared that German railways and naval bases could threaten Suez and routes to India. Instead of winning Britain’s friendship, Germany’s colonial probing drove Britain closer to France.</p>",
+          "theme_heading": "Colonial Tensions & Imperial Competition",
+          "act_title": "Colonial Tensions & Imperial Competition"
         },
         {
           "id": "igcse_edexcel_ww1_l2_b3",
@@ -1913,7 +1928,9 @@ export default {
           "desc": "Nothing alarmed Britain more than Germany’s decision to challenge the seas.",
           "connective": "Tensions pushed events closer to the next turning point.",
           "prose_hash": "9f1981f430",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Nothing alarmed Britain more than Germany’s decision to challenge the seas. In 1898 and 1900, <strong>Admiral Tirpitz</strong> persuaded the German Reichstag to pass the <strong>German Naval Laws</strong>, ordering dozens of modern battleships. Tirpitz argued that a strong fleet would force Britain to yield rather than risk battle.</p>\n<p><span class=\"para-ref\">[3.2]</span> To Britain, however, a German High Seas Fleet packed into the North Sea looked like a loaded pistol aimed straight at English ports. As an island importing most of its food and raw materials, Britain relied on the Royal Navy for survival. First Sea Lord Jackie Fisher moved squadrons home to guard against Germany.</p>"
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Nothing alarmed Britain more than Germany’s decision to challenge the seas. In 1898 and 1900, <strong>Admiral Tirpitz</strong> persuaded the German Reichstag to pass the <strong>German Naval Laws</strong>, ordering dozens of modern battleships. Tirpitz argued that a strong fleet would force Britain to yield rather than risk battle.</p>\n<p><span class=\"para-ref\">[3.2]</span> To Britain, however, a German High Seas Fleet packed into the North Sea looked like a loaded pistol aimed straight at English ports. As an island importing most of its food and raw materials, Britain relied on the Royal Navy for survival. First Sea Lord Jackie Fisher moved squadrons home to guard against Germany.</p>",
+          "theme_heading": "Admiral Tirpitz & the German Naval Laws",
+          "act_title": "Admiral Tirpitz & the German Naval Laws"
         },
         {
           "id": "igcse_edexcel_ww1_l2_b4",
@@ -1947,7 +1964,9 @@ export default {
               "image_alt": "Grey-painted wooden toy battleship assembled from interlocking blocks with three black-and-red funnels, a tall mast, and miniature gun turrets, displayed on a yellow museum shelf beside a toy cannon and an illustrated box reading DREADNAUGHT BATTLESHIP BUILDER.",
               "caption": "Edwardian Painted Wooden “Dreadnaught” Toy Battleship (c. 1906–1913): A grey wooden nursery toy proving warship fever reached children’s carpets before 1914."
             }
-          ]
+          ],
+          "theme_heading": "HMS Dreadnought & the Anglo-German Naval Race",
+          "act_title": "HMS Dreadnought & the Anglo-German Naval Race"
         },
         {
           "id": "igcse_edexcel_ww1_l2_b5",
@@ -2005,7 +2024,9 @@ export default {
             ],
             "prose_hash": "8d3e852f898c"
           },
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Alongside warships, <strong>European rearmament</strong> exploded across the continent on land. Between 1910 and 1914, military spending jumped by 73% in Germany and roughly 40% in Russia. France extended compulsory military service from two years to three in 1913 to match Germany’s larger population, while German Krupp factories forged heavy siege cannons.</p>\n<p><span class=\"para-ref\">[5.2]</span> Worst of all, Russia launched a \"Great Programme\" in 1913—financed by French loans—to build strategic railways and expand its army by 1917. German commanders warned the Kaiser that Germany’s advantage was shrinking fast. Rather than creating safety, rearmament bred a fatal \"now or never\" mindset in Berlin.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Alongside warships, <strong>European rearmament</strong> exploded across the continent on land. Between 1910 and 1914, military spending jumped by 73% in Germany and roughly 40% in Russia. France extended compulsory military service from two years to three in 1913 to match Germany’s larger population, while German Krupp factories forged heavy siege cannons.</p>\n<p><span class=\"para-ref\">[5.2]</span> Worst of all, Russia launched a \"Great Programme\" in 1913—financed by French loans—to build strategic railways and expand its army by 1917. German commanders warned the Kaiser that Germany’s advantage was shrinking fast. Rather than creating safety, rearmament bred a fatal \"now or never\" mindset in Berlin.</p>",
+          "theme_heading": "European Rearmament on Land & Sea",
+          "act_title": "European Rearmament on Land & Sea"
         }
       ],
       "workbook_stages": [
@@ -3259,7 +3280,9 @@ export default {
           "desc": "In 1905, Germany launched the first of two Moroccan Crises to test whether Britain would truly stand by France.",
           "connective": "Tensions pushed events closer to the next turning point.",
           "prose_hash": "b5de5ef71d",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> In 1905, Germany launched the first of two <strong>Moroccan Crises</strong> to test whether Britain would truly stand by France. Riding a white horse into the port of <strong>Tangier (1905)</strong>, Kaiser Wilhelm II declared Morocco an independent nation and demanded an international conference. Berlin hoped Britain would abandon France and shatter the year-old Entente Cordiale.</p>\n<p><span class=\"para-ref\">[1.2]</span> Instead, Germany’s bullying backfired at the <strong>Algeciras (1906)</strong> Conference. Britain, Russia, Spain, and even Italy backed French rights in Morocco; only Austria-Hungary stood firmly with Berlin. Humiliated and feeling encircled, Germany watched Britain and France begin secret army staff talks—turning a friendly colonial deal into a real military understanding.</p>"
+          "content": "<p><span class=\"para-ref\">[1.1]</span> In 1905, Germany launched the first of two <strong>Moroccan Crises</strong> to test whether Britain would truly stand by France. Riding a white horse into the port of <strong>Tangier (1905)</strong>, Kaiser Wilhelm II declared Morocco an independent nation and demanded an international conference. Berlin hoped Britain would abandon France and shatter the year-old Entente Cordiale.</p>\n<p><span class=\"para-ref\">[1.2]</span> Instead, Germany’s bullying backfired at the <strong>Algeciras (1906)</strong> Conference. Britain, Russia, Spain, and even Italy backed French rights in Morocco; only Austria-Hungary stood firmly with Berlin. Humiliated and feeling encircled, Germany watched Britain and France begin secret army staff talks—turning a friendly colonial deal into a real military understanding.</p>",
+          "theme_heading": "First Moroccan Crisis: Tangier & Algeciras",
+          "act_title": "First Moroccan Crisis: Tangier & Algeciras"
         },
         {
           "id": "igcse_edexcel_ww1_l3_b2",
@@ -3279,7 +3302,9 @@ export default {
           "desc": "Six years later, a revolt against Morocco’s Sultan saw French troops enter Fez.",
           "connective": "Tensions pushed events closer to the next turning point.",
           "prose_hash": "5e7e6bbf9c",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Six years later, a revolt against Morocco’s Sultan saw French troops enter Fez. Germany immediately sent the gunboat <em>SMS Panther</em> to the Moroccan Atlantic port of <strong>Agadir (1911)</strong>, demanding huge chunks of the French Congo in compensation. Berlin expected Britain to stay neutral over a dusty African harbour.</p>\n<p><span class=\"para-ref\">[2.2]</span> Instead, London panicked that Germany wanted an Atlantic naval base threatening British shipping lanes. Chancellor of the Exchequer David Lloyd George warned publicly in his Mansion House speech that Britain would fight rather than accept humiliation. Germany settled for tiny Congo swamps, while Britain and France sealed the 1912 naval pact to guard France’s northern coast.</p>"
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Six years later, a revolt against Morocco’s Sultan saw French troops enter Fez. Germany immediately sent the gunboat <em>SMS Panther</em> to the Moroccan Atlantic port of <strong>Agadir (1911)</strong>, demanding huge chunks of the French Congo in compensation. Berlin expected Britain to stay neutral over a dusty African harbour.</p>\n<p><span class=\"para-ref\">[2.2]</span> Instead, London panicked that Germany wanted an Atlantic naval base threatening British shipping lanes. Chancellor of the Exchequer David Lloyd George warned publicly in his Mansion House speech that Britain would fight rather than accept humiliation. Germany settled for tiny Congo swamps, while Britain and France sealed the 1912 naval pact to guard France’s northern coast.</p>",
+          "theme_heading": "Second Moroccan Crisis: The Agadir Gunboat",
+          "act_title": "Second Moroccan Crisis: The Agadir Gunboat"
         },
         {
           "id": "igcse_edexcel_ww1_l3_b3",
@@ -3313,7 +3338,9 @@ export default {
               "image_alt": "Dark green perforated 30-heller Austro-Hungarian postage stamp reading BOSNIEN-HERZEGOWINA in German at the top, showing a man in a fez leading a pack-horse along a mountain road, with a curved circular postmark at upper right.",
               "caption": "Austro-Hungarian “Bosnien-Herzegowina” 30-Heller Stamp (1906): Two years before Vienna annexed Bosnia, imperial mail already stamped German across local letters."
             }
-          ]
+          ],
+          "theme_heading": "The Bosnian Crisis: Austria Annexes Bosnia",
+          "act_title": "The Bosnian Crisis: Austria Annexes Bosnia"
         },
         {
           "id": "igcse_edexcel_ww1_l3_b4",
@@ -3333,7 +3360,9 @@ export default {
           "desc": "Chaos deepened during the First and Second Balkan Wars (1912–13) .",
           "connective": "Tensions pushed events closer to the next turning point.",
           "prose_hash": "5b2e4f4e81",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Chaos deepened during the <strong>First and Second Balkan Wars (1912–13)</strong>. First, Serbia, Greece, Bulgaria, and Montenegro formed the Balkan League and drove Ottoman forces from nearly all of Europe in 1912. Months later in 1913, the victors quarrelled over spoils, and Bulgaria lost territory to Serbia and Greece.</p>\n<p><span class=\"para-ref\">[4.2]</span> Serbia emerged as the big winner: its territory and population nearly doubled, and its army stood battle-hardened and proud. Yet Austria-Hungary blocked Serbia from winning an Adriatic seaport by backing a new state, Albania. Across Vienna, generals warned that triumphant Serbia would soon try to tear Bosnia away from the Habsburg Empire.</p>"
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Chaos deepened during the <strong>First and Second Balkan Wars (1912–13)</strong>. First, Serbia, Greece, Bulgaria, and Montenegro formed the Balkan League and drove Ottoman forces from nearly all of Europe in 1912. Months later in 1913, the victors quarrelled over spoils, and Bulgaria lost territory to Serbia and Greece.</p>\n<p><span class=\"para-ref\">[4.2]</span> Serbia emerged as the big winner: its territory and population nearly doubled, and its army stood battle-hardened and proud. Yet Austria-Hungary blocked Serbia from winning an Adriatic seaport by backing a new state, Albania. Across Vienna, generals warned that triumphant Serbia would soon try to tear Bosnia away from the Habsburg Empire.</p>",
+          "theme_heading": "First & Second Balkan Wars",
+          "act_title": "First & Second Balkan Wars"
         },
         {
           "id": "igcse_edexcel_ww1_l3_b5",
@@ -3383,7 +3412,9 @@ export default {
             "placement": "post_stage_5",
             "prose_hash": "0ff31de46374"
           },
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Looking back across 1905 to 1913, the <strong>impact on international relations</strong> was unmistakable. Germany’s Moroccan gambles failed to split Britain and France; instead, they accelerated joint British-French army and navy planning. Meanwhile, Berlin felt forced to stand ever closer behind Austria-Hungary, its sole remaining dependable ally.</p>\n<p><span class=\"para-ref\">[5.2]</span> In eastern Europe, the Balkan powder keg simmered dangerously. Serbia’s secret nationalist groups smuggled weapons across the Bosnian border, while Russia vowed never to endure another 1908 humiliation. By the end of 1913, diplomats across Europe openly wondered not whether war would come, but where the next fatal spark would fall.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Looking back across 1905 to 1913, the <strong>impact on international relations</strong> was unmistakable. Germany’s Moroccan gambles failed to split Britain and France; instead, they accelerated joint British-French army and navy planning. Meanwhile, Berlin felt forced to stand ever closer behind Austria-Hungary, its sole remaining dependable ally.</p>\n<p><span class=\"para-ref\">[5.2]</span> In eastern Europe, the Balkan powder keg simmered dangerously. Serbia’s secret nationalist groups smuggled weapons across the Bosnian border, while Russia vowed never to endure another 1908 humiliation. By the end of 1913, diplomats across Europe openly wondered not whether war would come, but where the next fatal spark would fall.</p>",
+          "theme_heading": "Impact on International Relations by 1914",
+          "act_title": "Impact on International Relations by 1914"
         }
       ],
       "workbook_stages": [
@@ -4651,7 +4682,9 @@ export default {
               "image_alt": "Dark green open-top 1910 Gräf and Stift touring car with folded leather roof, spare tyre strapped to the side, and wooden steering wheel, roped off on cobblestones inside a museum gallery in front of a mural of Sarajevo street scenes.",
               "caption": "Open-Top Gräf & Stift Double Phaeton Touring Car (Built 1910 · Preserved 1914): An unarmoured open car roped off on cobblestones—where one wrong turn triggered the July Crisis."
             }
-          ]
+          ],
+          "theme_heading": "Sarajevo: Assassination of Franz Ferdinand",
+          "act_title": "Sarajevo: Assassination of Franz Ferdinand"
         },
         {
           "id": "igcse_edexcel_ww1_l4_b2",
@@ -4671,7 +4704,9 @@ export default {
           "desc": "Shocked monarchs across Europe expected Austria-Hungary to punish the Black Hand.",
           "connective": "Tensions pushed events closer to the next turning point.",
           "prose_hash": "cc7d9ac48b",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Shocked monarchs across Europe expected Austria-Hungary to punish the Black Hand. Yet Vienna delayed for nearly a month to secure German backing first. On 5 July, Kaiser Wilhelm II issued the famous <strong>Blank Cheque</strong>, promising full German military support for whatever action Austria-Hungary took against Serbia—even if Russia intervened.</p>\n<p><span class=\"para-ref\">[2.2]</span> Emboldened during the <strong>July Crisis</strong>, Vienna delivered an intentionally humiliating 48-hour ultimatum to Belgrade on 23 July, demanding Austrian police operate inside Serbia. Desperate for peace, Serbia accepted nine of ten demands—yet Austria rejected the reply and declared war on 28 July, shelling Belgrade the next day.</p>"
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Shocked monarchs across Europe expected Austria-Hungary to punish the Black Hand. Yet Vienna delayed for nearly a month to secure German backing first. On 5 July, Kaiser Wilhelm II issued the famous <strong>Blank Cheque</strong>, promising full German military support for whatever action Austria-Hungary took against Serbia—even if Russia intervened.</p>\n<p><span class=\"para-ref\">[2.2]</span> Emboldened during the <strong>July Crisis</strong>, Vienna delivered an intentionally humiliating 48-hour ultimatum to Belgrade on 23 July, demanding Austrian police operate inside Serbia. Desperate for peace, Serbia accepted nine of ten demands—yet Austria rejected the reply and declared war on 28 July, shelling Belgrade the next day.</p>",
+          "theme_heading": "The German Blank Cheque & Austrian Ultimatum",
+          "act_title": "The German Blank Cheque & Austrian Ultimatum"
         },
         {
           "id": "igcse_edexcel_ww1_l4_b3",
@@ -4691,7 +4726,9 @@ export default {
           "desc": "Remembering its 1908 Bosnian humiliation, Russia refused to abandon Serbia.",
           "connective": "Tensions pushed events closer to the next turning point.",
           "prose_hash": "dc85db510e",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Remembering its 1908 Bosnian humiliation, Russia refused to abandon Serbia. On 30 July, Tsar Nicholas II ordered full Russian <strong>mobilisation</strong>—calling millions of reservists to railway stations. In Berlin, generals panicked: Germany’s entire strategy rested on striking France first while slow Russian railways were still gathering troops.</p>\n<p><span class=\"para-ref\">[3.2]</span> Because German commanders insisted mobilisation meant war, diplomacy collapsed within hours. Germany demanded Russia halt mobilisation, then issued rapid <strong>declarations of war</strong> against Russia on 1 August and France on 3 August. Now Berlin’s generals put their master war blueprint—the <strong>Schlieffen Plan</strong>—into immediate motion.</p>"
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Remembering its 1908 Bosnian humiliation, Russia refused to abandon Serbia. On 30 July, Tsar Nicholas II ordered full Russian <strong>mobilisation</strong>—calling millions of reservists to railway stations. In Berlin, generals panicked: Germany’s entire strategy rested on striking France first while slow Russian railways were still gathering troops.</p>\n<p><span class=\"para-ref\">[3.2]</span> Because German commanders insisted mobilisation meant war, diplomacy collapsed within hours. Germany demanded Russia halt mobilisation, then issued rapid <strong>declarations of war</strong> against Russia on 1 August and France on 3 August. Now Berlin’s generals put their master war blueprint—the <strong>Schlieffen Plan</strong>—into immediate motion.</p>",
+          "theme_heading": "Mobilisation & Germany’s Two-Front Gamble",
+          "act_title": "Mobilisation & Germany’s Two-Front Gamble"
         },
         {
           "id": "igcse_edexcel_ww1_l4_b4",
@@ -4738,7 +4775,9 @@ export default {
             "placement": "stage",
             "prose_hash": "a2dde3869eb1"
           },
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Under the <strong>Schlieffen Plan</strong>, Germany aimed to defeat France in six weeks by bypassing heavy French border forts through <strong>neutral Belgium</strong>. On 2 August, Berlin demanded free passage for German troops. Brave King Albert I of Belgium refused, declaring his country was \"a nation, not a road\".</p>\n<p><span class=\"para-ref\">[4.2]</span> Germany’s <strong>invasion</strong> of neutral Belgium on 4 August gave Britain its decisive legal and moral trigger. Under the <strong>1839 Treaty of London</strong>, Britain had sworn to defend Belgian neutrality. German Chancellor Bethmann-Hollweg furiously called the treaty a mere \"scrap of paper\", yet Britain sent an ultimatum—and declared war at 11 p.m. that night.</p>"
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Under the <strong>Schlieffen Plan</strong>, Germany aimed to defeat France in six weeks by bypassing heavy French border forts through <strong>neutral Belgium</strong>. On 2 August, Berlin demanded free passage for German troops. Brave King Albert I of Belgium refused, declaring his country was \"a nation, not a road\".</p>\n<p><span class=\"para-ref\">[4.2]</span> Germany’s <strong>invasion</strong> of neutral Belgium on 4 August gave Britain its decisive legal and moral trigger. Under the <strong>1839 Treaty of London</strong>, Britain had sworn to defend Belgian neutrality. German Chancellor Bethmann-Hollweg furiously called the treaty a mere \"scrap of paper\", yet Britain sent an ultimatum—and declared war at 11 p.m. that night.</p>",
+          "theme_heading": "The Schlieffen Plan & Neutral Belgium",
+          "act_title": "The Schlieffen Plan & Neutral Belgium"
         },
         {
           "id": "igcse_edexcel_ww1_l4_b5",
@@ -4758,7 +4797,9 @@ export default {
           "desc": "Within weeks of Sarajevo, five great powers and their global empires were locked in war.",
           "connective": "This turning point reshaped the conflict.",
           "prose_hash": "bd38cd8813",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Within weeks of Sarajevo, five great powers and their global empires were locked in war. Historians still argue fiercely over blame. One school stresses German responsibility: issuing the Blank Cheque, declaring war on Russia and France, and invading Belgium under an inflexible Schlieffen Plan.</p>\n<p><span class=\"para-ref\">[5.2]</span> Other historians argue Europe \"sleepwalked\" into disaster together. Serbian intelligence officers armed the Black Hand; Austria-Hungary chose war on 28 July; Russia escalated first to general mobilisation; and British ambiguity failed to deter Berlin until too late. Across London, Paris, Berlin, and Vienna, cheering crowds greeted August—expecting victory by Christmas.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Within weeks of Sarajevo, five great powers and their global empires were locked in war. Historians still argue fiercely over blame. One school stresses German responsibility: issuing the Blank Cheque, declaring war on Russia and France, and invading Belgium under an inflexible Schlieffen Plan.</p>\n<p><span class=\"para-ref\">[5.2]</span> Other historians argue Europe \"sleepwalked\" into disaster together. Serbian intelligence officers armed the Black Hand; Austria-Hungary chose war on 28 July; Russia escalated first to general mobilisation; and British ambiguity failed to deter Berlin until too late. Across London, Paris, Berlin, and Vienna, cheering crowds greeted August—expecting victory by Christmas.</p>",
+          "theme_heading": "Britain’s Entry & Responsibility for War (4 Aug 1914)",
+          "act_title": "Britain’s Entry & Responsibility for War (4 Aug 1914)"
         }
       ],
       "workbook_stages": [
@@ -6012,7 +6053,9 @@ export default {
           "desc": "Germany feared fighting a war on two fronts against France and Russia together.",
           "connective": "On 4 August 1914, invasion immediately ran into unexpected defiance.",
           "prose_hash": "b3d6c2405b",
-          "content": "<p>[1.1] Germany feared fighting a war on two fronts against France and Russia together. The <strong>Schlieffen Plan</strong> gambled on invading neutral Belgium to swing behind Paris, knocking France out in six weeks before rushing armies east. Berlin hoped speed would prevent prolonged siege warfare entirely.</p><p>[1.2] Yet those <strong>Schlieffen Plan assumptions</strong> rested on three fragile beliefs. Planners assumed Belgium would not resist and Britain would stay neutral despite its 1839 treaty promise. They also counted on Russia needing six slow weeks to mobilise. Every single assumption proved dangerously wrong inside August 1914, derailing Germany’s timetable immediately.</p>"
+          "content": "<p>[1.1] Germany feared fighting a war on two fronts against France and Russia together. The <strong>Schlieffen Plan</strong> gambled on invading neutral Belgium to swing behind Paris, knocking France out in six weeks before rushing armies east. Berlin hoped speed would prevent prolonged siege warfare entirely.</p><p>[1.2] Yet those <strong>Schlieffen Plan assumptions</strong> rested on three fragile beliefs. Planners assumed Belgium would not resist and Britain would stay neutral despite its 1839 treaty promise. They also counted on Russia needing six slow weeks to mobilise. Every single assumption proved dangerously wrong inside August 1914, derailing Germany’s timetable immediately.</p>",
+          "theme_heading": "Schlieffen Plan Assumptions",
+          "act_title": "Schlieffen Plan Assumptions"
         },
         {
           "id": "igcse_edexcel_ww1_l5_b2",
@@ -6032,7 +6075,9 @@ export default {
           "desc": "German troops expected a swift walk across Belgium, yet stubborn Belgian resistance at Liège delayed the timetable.",
           "connective": "Even worse news for Berlin arrived from the east.",
           "prose_hash": "974f9a14c9",
-          "content": "<p>[2.1] German generals expected an easy march across Belgium, yet stubborn <strong>Belgian resistance</strong> at Liège delayed the invasion schedule decisively. Heavy siege guns eventually smashed the concrete forts, yet Belgian defenders blew up bridges, blocked railways, and slowed vital supply wagons heading westwards toward France.</p><p>[2.2] Violating Belgium also triggered Britain’s treaty pledge, bringing the small yet fiercely trained <strong>British Expeditionary Force</strong>, or BEF, across the Channel. At Mons on 23 August, British riflemen fired accurately so fast that stunned German troops briefly mistook them for machine guns, buying precious extra days for French regrouping.</p>"
+          "content": "<p>[2.1] German generals expected an easy march across Belgium, yet stubborn <strong>Belgian resistance</strong> at Liège delayed the invasion schedule decisively. Heavy siege guns eventually smashed the concrete forts, yet Belgian defenders blew up bridges, blocked railways, and slowed vital supply wagons heading westwards toward France.</p><p>[2.2] Violating Belgium also triggered Britain’s treaty pledge, bringing the small yet fiercely trained <strong>British Expeditionary Force</strong>, or BEF, across the Channel. At Mons on 23 August, British riflemen fired accurately so fast that stunned German troops briefly mistook them for machine guns, buying precious extra days for French regrouping.</p>",
+          "theme_heading": "Belgian Resistance & the BEF",
+          "act_title": "Belgian Resistance & the BEF"
         },
         {
           "id": "igcse_edexcel_ww1_l5_b3",
@@ -6052,7 +6097,9 @@ export default {
           "desc": "Planners had counted on Russia needing six slow weeks to gather soldiers.",
           "connective": "Weakened and hungry, German forces reached the river Marne.",
           "prose_hash": "f9f3c5b9da",
-          "content": "<p>[3.1] German planners had counted on Russia needing six slow weeks to gather peasant conscripts across weak railways. Instead, <strong>Russian rapid mobilisation</strong> pushed two huge armies across East Prussia’s border within ten days, spreading panic among landowners fleeing west toward Berlin and shattering German complacency.</p><p>[3.2] Alarmed by East Prussian defeats, commander Helmuth von Moltke nervously pulled 100,000 troops away from Germany’s crucial right wing attacking Paris and rushed them east by train. Ironically, German forces won Tannenberg before those transfers arrived. Weakening the main knockout blow crippled Germany’s advance just as exhaustion struck inside France.</p>"
+          "content": "<p>[3.1] German planners had counted on Russia needing six slow weeks to gather peasant conscripts across weak railways. Instead, <strong>Russian rapid mobilisation</strong> pushed two huge armies across East Prussia’s border within ten days, spreading panic among landowners fleeing west toward Berlin and shattering German complacency.</p><p>[3.2] Alarmed by East Prussian defeats, commander Helmuth von Moltke nervously pulled 100,000 troops away from Germany’s crucial right wing attacking Paris and rushed them east by train. Ironically, German forces won Tannenberg before those transfers arrived. Weakening the main knockout blow crippled Germany’s advance just as exhaustion struck inside France.</p>",
+          "theme_heading": "Russian Rapid Mobilisation",
+          "act_title": "Russian Rapid Mobilisation"
         },
         {
           "id": "igcse_edexcel_ww1_l5_b4",
@@ -6072,7 +6119,9 @@ export default {
           "desc": "Marching in blistering heat left German troops outrunning food and horse wagons, opening a wide gap between two armies near Paris.",
           "connective": "Both armies then tried turning north toward the open sea.",
           "prose_hash": "b779369396",
-          "content": "<p>[4.1] Marching through blistering August heat left German soldiers outrunning food carts and horse wagons, opening a dangerous gap between two armies nearing Paris. In early September, French and British forces counter-attacked during the <strong>Battle of the Marne</strong>, rushing reserve infantry to the front in Parisian taxis.</p><p>[4.2] Halted barely thirty miles from Paris, Moltke ordered a German <strong>retreat to the Aisne</strong> river ridge. Holding high chalk slopes overlooking Allied attackers, German engineers dug deep trenches lined with barbed wire. Repeated Allied assaults collapsed under rifle fire, proving entrenched defenders could stop open charges cold.</p>"
+          "content": "<p>[4.1] Marching through blistering August heat left German soldiers outrunning food carts and horse wagons, opening a dangerous gap between two armies nearing Paris. In early September, French and British forces counter-attacked during the <strong>Battle of the Marne</strong>, rushing reserve infantry to the front in Parisian taxis.</p><p>[4.2] Halted barely thirty miles from Paris, Moltke ordered a German <strong>retreat to the Aisne</strong> river ridge. Holding high chalk slopes overlooking Allied attackers, German engineers dug deep trenches lined with barbed wire. Repeated Allied assaults collapsed under rifle fire, proving entrenched defenders could stop open charges cold.</p>",
+          "theme_heading": "Battle of the Marne & Retreat to the Aisne",
+          "act_title": "Battle of the Marne & Retreat to the Aisne"
         },
         {
           "id": "igcse_edexcel_ww1_l5_b5",
@@ -6127,7 +6176,9 @@ export default {
             ],
             "discussion_prompt": "Which broken German assumption did most to wreck the Schlieffen Plan before the Battle of the Marne?",
             "prose_hash": "43916183fb03"
-          }
+          },
+          "theme_heading": "Race to the Sea & Stalemate",
+          "act_title": "Race to the Sea & Stalemate"
         }
       ],
       "workbook_stages": [
@@ -7381,7 +7432,9 @@ export default {
           "desc": "Armies never dug straight lines because one blast could sweep an entire ditch.",
           "connective": "Living inside those damp ditches tested every soldier’s body and mind.",
           "prose_hash": "8944c71206",
-          "content": "<p>[1.1] Armies never dug straight trenches because one exploding shell could sweep an entire line. Instead, each <strong>trench system</strong> zig-zagged into front-line, support, and reserve rows connected by communication trenches. Sandbags reinforced parapets while wooden duckboards lifted boots above rainwater pooling in smashed clay floors.</p><p>[1.2] Between opposing lines stretched <strong>no-man’s-land</strong>, littered with shattered trees, flooded craters, and thick coils of rusted barbed wire. German trenches often ran deeper with dry concrete dugouts and electric light because Berlin planned to hold captured land. Allied ditches stayed shallower because commanders viewed them merely as temporary jumping-off points.</p>"
+          "content": "<p>[1.1] Armies never dug straight trenches because one exploding shell could sweep an entire line. Instead, each <strong>trench system</strong> zig-zagged into front-line, support, and reserve rows connected by communication trenches. Sandbags reinforced parapets while wooden duckboards lifted boots above rainwater pooling in smashed clay floors.</p><p>[1.2] Between opposing lines stretched <strong>no-man’s-land</strong>, littered with shattered trees, flooded craters, and thick coils of rusted barbed wire. German trenches often ran deeper with dry concrete dugouts and electric light because Berlin planned to hold captured land. Allied ditches stayed shallower because commanders viewed them merely as temporary jumping-off points.</p>",
+          "theme_heading": "Trench System Design & No-Man’s-Land",
+          "act_title": "Trench System Design & No-Man’s-Land"
         },
         {
           "id": "igcse_edexcel_ww1_l6_b2",
@@ -7415,7 +7468,9 @@ export default {
               "image_alt": "Nickel-plated brass Acme trench whistle resting sideways on white, showing green verdigris corrosion, worn plating exposing golden brass, an embossed rose with stamped design number 576579, an open top sound slot, and a heavy rear split ring.",
               "caption": "Acme “Rose” Nickel-Plated Brass Trench Whistle (1914–1918): A 52 mm Birmingham pea-whistle whose shrill blast ordered infantry out over Somme parapets."
             }
-          ]
+          ],
+          "theme_heading": "Mud, Rats, Lice & Trench Foot",
+          "act_title": "Mud, Rats, Lice & Trench Foot"
         },
         {
           "id": "igcse_edexcel_ww1_l6_b3",
@@ -7435,7 +7490,9 @@ export default {
           "desc": "Modern weapons tipped the balance firmly toward defence beating attack .",
           "connective": "Desperate commanders introduced terrifying new inventions to break the deadlock.",
           "prose_hash": "31d9bd2be5",
-          "content": "<p>[3.1] Industrial weapons tipped the tactical balance firmly toward defence beating attack. One water-cooled <strong>machine gun</strong> fired 500 bullets each minute, scything down advancing lines faster than infantry could cross open ground. Tangled coils of barbed wire trapped attackers directly inside sweeping crossfire lanes.</p><p>[3.2] Meanwhile, <strong>heavy artillery</strong> hurled high-explosive shells miles behind the lines, smashing bunkers and inflicting far more casualties than rifles or bayonets. Yet massive bombardments destroyed drainage, churned fields into muddy craters, and warned defenders precisely where an assault would fall, erasing surprise before troops even climbed ladders.</p>"
+          "content": "<p>[3.1] Industrial weapons tipped the tactical balance firmly toward defence beating attack. One water-cooled <strong>machine gun</strong> fired 500 bullets each minute, scything down advancing lines faster than infantry could cross open ground. Tangled coils of barbed wire trapped attackers directly inside sweeping crossfire lanes.</p><p>[3.2] Meanwhile, <strong>heavy artillery</strong> hurled high-explosive shells miles behind the lines, smashing bunkers and inflicting far more casualties than rifles or bayonets. Yet massive bombardments destroyed drainage, churned fields into muddy craters, and warned defenders precisely where an assault would fall, erasing surprise before troops even climbed ladders.</p>",
+          "theme_heading": "Machine Guns, Wire & Heavy Artillery",
+          "act_title": "Machine Guns, Wire & Heavy Artillery"
         },
         {
           "id": "igcse_edexcel_ww1_l6_b4",
@@ -7455,7 +7512,9 @@ export default {
           "desc": "In April 1915 at Ypres, Germany unleashed chlorine poison gas , choking unprepared troops with blistering green clouds.",
           "connective": "Engineers also sent armoured machines and canvas biplanes into battle.",
           "prose_hash": "e2c452bc8d",
-          "content": "<p>[4.1] In April 1915 at Ypres, Germany unleashed choking clouds of green chlorine <strong>poison gas</strong> against unprepared Allied troops. Deadlier phosgene and blistering mustard gas followed, burning eyes, skin, and lungs cruelly. Yet shifting winds blew gas back onto attackers, and improved gas masks quickly blunted its battlefield shock value.</p><p>[4.2] Close-range <strong>flamethrowers</strong> shot burning oil into concrete bunkers and dugouts, terrifying trapped defenders inside narrow spaces. Still, heavy strapped fuel tanks turned carriers into slow, obvious targets whose flaming streams reached only a short distance across swept no-man’s-land, preventing gas or fire from breaking deadlock.</p>"
+          "content": "<p>[4.1] In April 1915 at Ypres, Germany unleashed choking clouds of green chlorine <strong>poison gas</strong> against unprepared Allied troops. Deadlier phosgene and blistering mustard gas followed, burning eyes, skin, and lungs cruelly. Yet shifting winds blew gas back onto attackers, and improved gas masks quickly blunted its battlefield shock value.</p><p>[4.2] Close-range <strong>flamethrowers</strong> shot burning oil into concrete bunkers and dugouts, terrifying trapped defenders inside narrow spaces. Still, heavy strapped fuel tanks turned carriers into slow, obvious targets whose flaming streams reached only a short distance across swept no-man’s-land, preventing gas or fire from breaking deadlock.</p>",
+          "theme_heading": "Poison Gas & Flamethrowers",
+          "act_title": "Poison Gas & Flamethrowers"
         },
         {
           "id": "igcse_edexcel_ww1_l6_b5",
@@ -7505,7 +7564,9 @@ export default {
             ],
             "discussion_prompt": "Why did deadly new inventions like poison gas, flamethrowers, and early tanks fail to break trench stalemate before 1918?",
             "prose_hash": "0a0b2e851d6f"
-          }
+          },
+          "theme_heading": "Tanks, Aircraft & Limited Breakthroughs",
+          "act_title": "Tanks, Aircraft & Limited Breakthroughs"
         }
       ],
       "workbook_stages": [
@@ -8759,7 +8820,9 @@ export default {
           "desc": "In February 1916, German commander Erich von Falkenhayn targeted the historic fortress city of Verdun .",
           "connective": "To take pressure off bleeding France, Britain launched an enormous summer offensive.",
           "prose_hash": "3eff289a5c",
-          "content": "<p>[1.1] In February 1916, German commander Erich von Falkenhayn attacked the historic fortress city of <strong>Verdun</strong>. Rather than chasing rapid breakthrough, Falkenhayn’s plan to bleed France white aimed to force proud French leaders to pour endless divisions into a devastating artillery trap overlooking narrow valley ridges.</p><p>[1.2] Under General Philippe Pétain, determined <strong>French defence</strong> kept supply lorries rolling ceaselessly along the Sacred Way road, rotating units rapidly through shattered ruins. Ten months of relentless shelling inflicted over 700,000 combined casualties. Rather than knocking France out, Verdun exhausted German reserves nearly as severely as French defenders.</p>"
+          "content": "<p>[1.1] In February 1916, German commander Erich von Falkenhayn attacked the historic fortress city of <strong>Verdun</strong>. Rather than chasing rapid breakthrough, Falkenhayn’s plan to bleed France white aimed to force proud French leaders to pour endless divisions into a devastating artillery trap overlooking narrow valley ridges.</p><p>[1.2] Under General Philippe Pétain, determined <strong>French defence</strong> kept supply lorries rolling ceaselessly along the Sacred Way road, rotating units rapidly through shattered ruins. Ten months of relentless shelling inflicted over 700,000 combined casualties. Rather than knocking France out, Verdun exhausted German reserves nearly as severely as French defenders.</p>",
+          "theme_heading": "Verdun: Bleeding France White",
+          "act_title": "Verdun: Bleeding France White"
         },
         {
           "id": "igcse_edexcel_ww1_l7_b2",
@@ -8779,7 +8842,9 @@ export default {
           "desc": "On 1 July 1916, British commander Sir Douglas Haig opened the Battle of the Somme to relieve pressure on Verdun.",
           "connective": "Through autumn, British forces learned hard new battlefield methods.",
           "prose_hash": "c031ffbaa5",
-          "content": "<p>[2.1] On 1 July 1916, British commander Sir Douglas Haig opened the <strong>Battle of the Somme</strong> largely to draw German guns off hard-pressed Verdun. A week-long bombardment fired 1.5 million shells meant to shred thick barbed wire and crush German concrete bunkers before infantry attacked.</p><p>[2.2] Tragically, many faulty shells failed to explode while defenders survived safely inside deep chalk dugouts. Heavily laden British volunteers walked slowly across no-man’s-land at 7:30 a.m. into rising German machine guns. Britain suffered <strong>57,470 British casualties</strong> that morning—19,240 dead—devastating hometown Pals battalions.</p>"
+          "content": "<p>[2.1] On 1 July 1916, British commander Sir Douglas Haig opened the <strong>Battle of the Somme</strong> largely to draw German guns off hard-pressed Verdun. A week-long bombardment fired 1.5 million shells meant to shred thick barbed wire and crush German concrete bunkers before infantry attacked.</p><p>[2.2] Tragically, many faulty shells failed to explode while defenders survived safely inside deep chalk dugouts. Heavily laden British volunteers walked slowly across no-man’s-land at 7:30 a.m. into rising German machine guns. Britain suffered <strong>57,470 British casualties</strong> that morning—19,240 dead—devastating hometown Pals battalions.</p>",
+          "theme_heading": "The Battle of the Somme: Haig & First Day",
+          "act_title": "The Battle of the Somme: Haig & First Day"
         },
         {
           "id": "igcse_edexcel_ww1_l7_b3",
@@ -8799,7 +8864,9 @@ export default {
           "desc": "Learning painfully from July, Allied gunners adopted the creeping barrage —moving a curtain of shellfire slowly ahead of advancing infantry so.",
           "connective": "One year later, rain drowned another desperate Allied offensive in Flanders.",
           "prose_hash": "43c43844fe",
-          "content": "<p>[3.1] Learning painfully from July’s disaster, Allied gunners refined the <strong>creeping barrage</strong>—moving a timed curtain of shellfire steadily ahead of advancing infantry so German defenders stayed pinned underground. In September 1916, Britain also debuted armoured tanks on the Somme, briefly startling defenders before breakdowns stalled momentum.</p><p>[3.2] When November snow halted fighting, total casualties topped one million across both sides for roughly seven miles gained. Critics slammed Haig’s costly persistence, yet historians also note the Somme pulled German armies away from Verdun and inflicted crippling losses on veteran German officers whom Berlin struggled to replace.</p>"
+          "content": "<p>[3.1] Learning painfully from July’s disaster, Allied gunners refined the <strong>creeping barrage</strong>—moving a timed curtain of shellfire steadily ahead of advancing infantry so German defenders stayed pinned underground. In September 1916, Britain also debuted armoured tanks on the Somme, briefly startling defenders before breakdowns stalled momentum.</p><p>[3.2] When November snow halted fighting, total casualties topped one million across both sides for roughly seven miles gained. Critics slammed Haig’s costly persistence, yet historians also note the Somme pulled German armies away from Verdun and inflicted crippling losses on veteran German officers whom Berlin struggled to replace.</p>",
+          "theme_heading": "Creeping Barrage, Tanks & Somme Verdict",
+          "act_title": "Creeping Barrage, Tanks & Somme Verdict"
         },
         {
           "id": "igcse_edexcel_ww1_l7_b4",
@@ -8853,7 +8920,9 @@ export default {
             ],
             "discussion_prompt": "Given the enormous casualties for tiny territorial gains, can any of these attrition battles be viewed as a strategic success?",
             "prose_hash": "2a413373e00e"
-          }
+          },
+          "theme_heading": "Passchendaele: Third Ypres in Flooded Mud",
+          "act_title": "Passchendaele: Third Ypres in Flooded Mud"
         },
         {
           "id": "igcse_edexcel_ww1_l7_b5",
@@ -8873,7 +8942,9 @@ export default {
           "desc": "Across 1916 and 1917, neither Verdun, the Somme, nor Passchendaele broke the trench deadlock openly.",
           "connective": "Meanwhile, far to the east, a totally different kind of war tore empires apart.",
           "prose_hash": "25449df158",
-          "content": "<p>[5.1] Across 1916 and 1917, neither Verdun, the Somme, nor Passchendaele shattered the Western Front openly. Yet relentless attrition hollowed out Germany’s experienced officer corps. It forced fresh imperial regiments—including African, Indian, ANZAC, Canadian, and West Indian troops—onto Europe’s battered battlefields in immense global scale.</p><p>[5.2] By late 1917, strains looked unbearable. Following France’s disastrous Nivelle Offensive in spring 1917, thousands of French soldiers joined army <strong>mutinies</strong> refusing suicidal attacks until Pétain restored morale. Britain stood depleted, Germany grew hungry, and vast stone memorials later rose across Flanders honouring missing sons forever.</p>"
+          "content": "<p>[5.1] Across 1916 and 1917, neither Verdun, the Somme, nor Passchendaele shattered the Western Front openly. Yet relentless attrition hollowed out Germany’s experienced officer corps. It forced fresh imperial regiments—including African, Indian, ANZAC, Canadian, and West Indian troops—onto Europe’s battered battlefields in immense global scale.</p><p>[5.2] By late 1917, strains looked unbearable. Following France’s disastrous Nivelle Offensive in spring 1917, thousands of French soldiers joined army <strong>mutinies</strong> refusing suicidal attacks until Pétain restored morale. Britain stood depleted, Germany grew hungry, and vast stone memorials later rose across Flanders honouring missing sons forever.</p>",
+          "theme_heading": "Price of Attrition & Remembering the Dead",
+          "act_title": "Price of Attrition & Remembering the Dead"
         }
       ],
       "workbook_stages": [
@@ -10141,7 +10212,9 @@ export default {
               "image_alt": "Circular tarnished silvered medallion with a fixed top suspension ring on off-white, depicting a soldier in profile wearing an upturned slouch hat pinned with a Rising Sun badge, bordered by HONOR TO THE A.I.F. and tiny S & S maker initials.",
               "caption": "1918 “Honor to the A.I.F.” Anzac Day Medallion (April 1918): A tiny Melbourne school-fundraiser pendant that turned Gallipoli’s defeat into Australian identity."
             }
-          ]
+          ],
+          "theme_heading": "The British Naval Blockade",
+          "act_title": "The British Naval Blockade"
         },
         {
           "id": "igcse_edexcel_ww1_l8_b2",
@@ -10161,7 +10234,9 @@ export default {
           "desc": "On 31 May 1916, rival Dreadnought fleets clashed in the war’s only major battleship duel: the Battle of Jutland .",
           "connective": "Unable to beat battleships above water, Germany bet everything beneath the waves.",
           "prose_hash": "77a8b84890",
-          "content": "<p>[2.1] On 31 May 1916, Admiral Jellicoe’s Grand Fleet clashed with Admiral Scheer’s High Seas Fleet in the <strong>Battle of Jutland</strong>, the war’s only major Dreadnought duel. Germany sank fourteen British ships killing 6,094 sailors while losing eleven ships and 2,551 men, allowing Berlin to boast loudly of a scoreboard win.</p><p>[2.2] Yet Jutland delivered a strategic victory for Britain. Battered German warships fled home to harbour under darkness and never risked another fleet clash. Britain kept complete mastery over the North Sea, preserving the <strong>naval blockade</strong> unbroken until Germany surrendered in November 1918.</p>"
+          "content": "<p>[2.1] On 31 May 1916, Admiral Jellicoe’s Grand Fleet clashed with Admiral Scheer’s High Seas Fleet in the <strong>Battle of Jutland</strong>, the war’s only major Dreadnought duel. Germany sank fourteen British ships killing 6,094 sailors while losing eleven ships and 2,551 men, allowing Berlin to boast loudly of a scoreboard win.</p><p>[2.2] Yet Jutland delivered a strategic victory for Britain. Battered German warships fled home to harbour under darkness and never risked another fleet clash. Britain kept complete mastery over the North Sea, preserving the <strong>naval blockade</strong> unbroken until Germany surrendered in November 1918.</p>",
+          "theme_heading": "Battle of Jutland: Tactical Draw vs Strategic Control",
+          "act_title": "Battle of Jutland: Tactical Draw vs Strategic Control"
         },
         {
           "id": "igcse_edexcel_ww1_l8_b3",
@@ -10181,7 +10256,9 @@ export default {
           "desc": "Stealthy German U-boats hunted Allied merchant ships carrying wheat and munitions from North America.",
           "connective": "By early 1917, starvation inside Germany pushed admirals into a final desperate gamble.",
           "prose_hash": "89f61123d6",
-          "content": "<p>[3.1] Stealthy German <strong>U-boats</strong> hunted Allied merchant vessels carrying wheat and shells across the Atlantic. In May 1915, submarine U-20 torpedoed the passenger liner <strong>Lusitania</strong> off Ireland, killing 1,198 civilians including 128 Americans. Outrage in neutral America forced Berlin temporarily to restrict liner attacks.</p><p>[3.2] Desperate to starve Britain before US troops arrived, Germany launched <strong>unrestricted submarine warfare</strong> in February 1917, sinking over 860,000 tons in April alone and leaving barely six weeks of grain. Urged by Lloyd George, Britain adopted the escorted <strong>convoy system</strong> in May 1917, slashing losses and safely carrying two million American soldiers to France.</p>"
+          "content": "<p>[3.1] Stealthy German <strong>U-boats</strong> hunted Allied merchant vessels carrying wheat and shells across the Atlantic. In May 1915, submarine U-20 torpedoed the passenger liner <strong>Lusitania</strong> off Ireland, killing 1,198 civilians including 128 Americans. Outrage in neutral America forced Berlin temporarily to restrict liner attacks.</p><p>[3.2] Desperate to starve Britain before US troops arrived, Germany launched <strong>unrestricted submarine warfare</strong> in February 1917, sinking over 860,000 tons in April alone and leaving barely six weeks of grain. Urged by Lloyd George, Britain adopted the escorted <strong>convoy system</strong> in May 1917, slashing losses and safely carrying two million American soldiers to France.</p>",
+          "theme_heading": "German U-Boats & Sinking of the Lusitania",
+          "act_title": "German U-Boats & Sinking of the Lusitania"
         },
         {
           "id": "igcse_edexcel_ww1_l8_b4",
@@ -10201,7 +10278,9 @@ export default {
           "desc": "Desperate to knock Britain out through hunger before American armies could arrive, Germany declared unrestricted warfare in February 1917—sinking.",
           "connective": "Sailing merchant ships together under armed escort transformed the battle overnight.",
           "prose_hash": "e5195388ae",
-          "content": "<p>[4.1] Seeking to bypass Western Front deadlock, Winston Churchill launched the 1915 <strong>Gallipoli campaign</strong> against the Ottoman Empire. Allied planners aimed to force the narrow <strong>Dardanelles</strong> strait, knock Ottoman forces out of the war, and reopen vital Black Sea supply routes carrying weapons straight to struggling Russian armies.</p><p>[4.2] However, hidden sea mines and cliffside forts sank three Allied battleships during March’s failed naval assault. Switching to land invasion on 25 April 1915, Allied and <strong>Anzac</strong> troops stormed steep beaches including <strong>Anzac Cove</strong>. Intense fire pinned them beneath towering Ottoman-held ridges.</p>"
+          "content": "<p>[4.1] Seeking to bypass Western Front deadlock, Winston Churchill launched the 1915 <strong>Gallipoli campaign</strong> against the Ottoman Empire. Allied planners aimed to force the narrow <strong>Dardanelles</strong> strait, knock Ottoman forces out of the war, and reopen vital Black Sea supply routes carrying weapons straight to struggling Russian armies.</p><p>[4.2] However, hidden sea mines and cliffside forts sank three Allied battleships during March’s failed naval assault. Switching to land invasion on 25 April 1915, Allied and <strong>Anzac</strong> troops stormed steep beaches including <strong>Anzac Cove</strong>. Intense fire pinned them beneath towering Ottoman-held ridges.</p>",
+          "theme_heading": "Unrestricted Submarine Warfare",
+          "act_title": "Unrestricted Submarine Warfare"
         },
         {
           "id": "igcse_edexcel_ww1_l8_b5",
@@ -10252,7 +10331,9 @@ export default {
             "continuity_anchor": "From 1914 to 1918, Britain kept unbroken strategic control over the North Sea blockade despite heavy losses.",
             "discussion_prompt": "Which mattered more to the wider war: defeating U-boats with convoys or failing at Gallipoli?",
             "prose_hash": "14636bc5041e"
-          }
+          },
+          "theme_heading": "The Allied Convoy System",
+          "act_title": "The Allied Convoy System"
         }
       ],
       "workbook_stages": [
@@ -11510,7 +11591,9 @@ export default {
           "desc": "Before 1914, Germany imported roughly one-third of its food and most fertiliser nitrates by sea.",
           "connective": "One freezing harvest failure made bad shortages catastrophic.",
           "prose_hash": "a39d998e49",
-          "content": "<p>[1.1] Before 1914, Germany imported roughly one-third of its food and most fertiliser nitrates by sea. Once Britain’s <strong>Allied naval blockade</strong> sealed North Sea lanes, cutting imports of grain, fats, coffee, and raw materials crippled industrial output and agriculture across every German province rapidly.</p><p>[1.2] Because army generals claimed first share of remaining meat and flour for front-line trenches, ordinary towns suffered <strong>severe civilian hunger</strong>. Official rationing collapsed without enough food left to distribute fairly; expensive black markets flourished for wealthy buyers while exhausted working families grew skeletal and angry outside empty shops.</p>"
+          "content": "<p>[1.1] Before 1914, Germany imported roughly one-third of its food and most fertiliser nitrates by sea. Once Britain’s <strong>Allied naval blockade</strong> sealed North Sea lanes, cutting imports of grain, fats, coffee, and raw materials crippled industrial output and agriculture across every German province rapidly.</p><p>[1.2] Because army generals claimed first share of remaining meat and flour for front-line trenches, ordinary towns suffered <strong>severe civilian hunger</strong>. Official rationing collapsed without enough food left to distribute fairly; expensive black markets flourished for wealthy buyers while exhausted working families grew skeletal and angry outside empty shops.</p>",
+          "theme_heading": "Allied Naval Blockade & Severe Civilian Hunger",
+          "act_title": "Allied Naval Blockade & Severe Civilian Hunger"
         },
         {
           "id": "igcse_edexcel_ww1_l9_b2",
@@ -11530,7 +11613,9 @@ export default {
           "desc": "Wet blight wiped out Germany’s autumn 1916 potato crop right before freezing frost hit.",
           "connective": "Empty plates came paired with freezing homes and failing coal deliveries.",
           "prose_hash": "3b9a99b659",
-          "content": "<p>[2.1] Wet blight ruined Germany’s autumn 1916 potato harvest right before bitter winter frost locked fields solid. Across the infamous <strong>Turnip Winter</strong> of 1916–17, hungry families ate coarse cattle turnips boiled in thin soup, mashed as potatoes, baked into soggy bread, and roasted as bitter coffee.</p><p>[2.2] Shop shelves filled with grim <strong>ersatz food</strong> substitutes mixing sawdust into flour, roasted acorns into coffee, and stinging nettles into rough cloth. Average urban rations plunged near 1,000 calories daily—less than half what heavy factory workers required to survive hard industrial shifts without collapsing.</p>"
+          "content": "<p>[2.1] Wet blight ruined Germany’s autumn 1916 potato harvest right before bitter winter frost locked fields solid. Across the infamous <strong>Turnip Winter</strong> of 1916–17, hungry families ate coarse cattle turnips boiled in thin soup, mashed as potatoes, baked into soggy bread, and roasted as bitter coffee.</p><p>[2.2] Shop shelves filled with grim <strong>ersatz food</strong> substitutes mixing sawdust into flour, roasted acorns into coffee, and stinging nettles into rough cloth. Average urban rations plunged near 1,000 calories daily—less than half what heavy factory workers required to survive hard industrial shifts without collapsing.</p>",
+          "theme_heading": "The Turnip Winter & Ersatz Food",
+          "act_title": "The Turnip Winter & Ersatz Food"
         },
         {
           "id": "igcse_edexcel_ww1_l9_b3",
@@ -11550,7 +11635,9 @@ export default {
           "desc": "Conscripting miners and seizing trains for troops caused crippling coal shortages in freezing cities.",
           "connective": "Desperate workers finally stopped trusting generals and walked out of factories.",
           "prose_hash": "643a7a0820",
-          "content": "<p>[3.1] Conscripting skilled miners and seizing railway engines for army fronts caused crippling <strong>coal shortages</strong> across freezing German cities between 1916 and 1918. Apartments stayed unheated through sub-zero nights, gas lamps dimmed early, and schools closed simply to save fuel for steelworks forging shells and heavy guns.</p><p>[3.2] Severe malnutrition shattered civilian immune defences against pneumonia, rickets, and deadly tuberculosis. Historians estimate 420,000 to 760,000 excess German <strong>civilian deaths</strong> from blockade hunger and cold. Elderly citizens and young children became silent casualties behind the front lines.</p>"
+          "content": "<p>[3.1] Conscripting skilled miners and seizing railway engines for army fronts caused crippling <strong>coal shortages</strong> across freezing German cities between 1916 and 1918. Apartments stayed unheated through sub-zero nights, gas lamps dimmed early, and schools closed simply to save fuel for steelworks forging shells and heavy guns.</p><p>[3.2] Severe malnutrition shattered civilian immune defences against pneumonia, rickets, and deadly tuberculosis. Historians estimate 420,000 to 760,000 excess German <strong>civilian deaths</strong> from blockade hunger and cold. Elderly citizens and young children became silent casualties behind the front lines.</p>",
+          "theme_heading": "Coal Shortages & Rising Civilian Deaths",
+          "act_title": "Coal Shortages & Rising Civilian Deaths"
         },
         {
           "id": "igcse_edexcel_ww1_l9_b4",
@@ -11570,7 +11657,9 @@ export default {
           "desc": "Anger at hunger, black markets, and endless war exploded into massive wartime strikes .",
           "connective": "Even former loyalists stopped believing the Kaiser could win.",
           "prose_hash": "0327535d0b",
-          "content": "<p>[4.1] Growing fury at starvation, unfair black markets, and endless bloodshed exploded into massive <strong>wartime strikes</strong>. In January 1918, roughly one million German metal and munitions workers walked out across Berlin and industrial hubs demanding bread, fair voting rights, and immediate peace without greedy foreign conquests.</p><p>[4.2] Months later during summer 1918, the lethal <strong>Spanish flu</strong> pandemic swept rapidly across Europe, striking half-starved German civilians and exhausted front-line soldiers especially hard. Overcrowded workshops and weakened bodies turned ordinary coughs into fatal fevers within days, straining hospitals and morale past breaking point.</p>"
+          "content": "<p>[4.1] Growing fury at starvation, unfair black markets, and endless bloodshed exploded into massive <strong>wartime strikes</strong>. In January 1918, roughly one million German metal and munitions workers walked out across Berlin and industrial hubs demanding bread, fair voting rights, and immediate peace without greedy foreign conquests.</p><p>[4.2] Months later during summer 1918, the lethal <strong>Spanish flu</strong> pandemic swept rapidly across Europe, striking half-starved German civilians and exhausted front-line soldiers especially hard. Overcrowded workshops and weakened bodies turned ordinary coughs into fatal fevers within days, straining hospitals and morale past breaking point.</p>",
+          "theme_heading": "Wartime Strikes & Spanish Flu",
+          "act_title": "Wartime Strikes & Spanish Flu"
         },
         {
           "id": "igcse_edexcel_ww1_l9_b5",
@@ -11615,7 +11704,9 @@ export default {
             ],
             "discussion_prompt": "How did civilian hunger and coal shortages inside Germany help decide a war fought on battlefields far outside its borders?",
             "prose_hash": "64a72c5bfaa7"
-          }
+          },
+          "theme_heading": "Crumbling Trust in Kaiser Wilhelm II",
+          "act_title": "Crumbling Trust in Kaiser Wilhelm II"
         }
       ],
       "workbook_stages": [
@@ -12869,7 +12960,9 @@ export default {
           "desc": "Three years of staggering casualties, hunger, and frozen transport shattered Tsarist Russia.",
           "connective": "Tensions pushed events closer to the next turning point.",
           "prose_hash": "33a9815599",
-          "content": "<p>[1.1] Three years of staggering Eastern Front losses—including early disasters at <strong>Tannenberg</strong>, the 1916 Brusilov Offensive, hunger, and frozen transport—shattered Tsarist Russia. After Tsar Nicholas II abdicated in March 1917, the temporary government unwisely kept fighting, triggering mass army desertions across exhausted divisions.</p><p>[1.2] In the November 1917 <strong>Bolshevik Revolution</strong>, Vladimir Lenin seized power in Petrograd promising “Peace, Land, and Bread”. Lenin ordered an immediate ceasefire, beginning Russia’s withdrawal from the war. For the first time since 1914, Germany escaped a two-front war, freeing nearly one million veteran troops and heavy guns to race west.</p>"
+          "content": "<p>[1.1] Three years of staggering Eastern Front losses—including early disasters at <strong>Tannenberg</strong>, the 1916 Brusilov Offensive, hunger, and frozen transport—shattered Tsarist Russia. After Tsar Nicholas II abdicated in March 1917, the temporary government unwisely kept fighting, triggering mass army desertions across exhausted divisions.</p><p>[1.2] In the November 1917 <strong>Bolshevik Revolution</strong>, Vladimir Lenin seized power in Petrograd promising “Peace, Land, and Bread”. Lenin ordered an immediate ceasefire, beginning Russia’s withdrawal from the war. For the first time since 1914, Germany escaped a two-front war, freeing nearly one million veteran troops and heavy guns to race west.</p>",
+          "theme_heading": "Consequences of the Bolshevik Revolution",
+          "act_title": "Consequences of the Bolshevik Revolution"
         },
         {
           "id": "igcse_edexcel_ww1_l10_b2",
@@ -12889,7 +12982,9 @@ export default {
           "desc": "When Russian delegates stalled talks, German armies marched deeper into Russia, forcing Lenin to accept the punishing Treaty of Brest-Litovsk.",
           "connective": "Tensions pushed events closer to the next turning point.",
           "prose_hash": "4efe014b2d",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> When Russian delegates stalled talks, German armies marched deeper into Russia, forcing Lenin to accept the punishing <strong>Treaty of Brest-Litovsk (March 1918)</strong>. Under its terms, Russia lost Ukraine, Poland, Finland, and the Baltic states—around a third of Russia’s population, half its farmland, and most of its coal and iron mines.</p>\n<p><span class=\"para-ref\">[2.2]</span> Germany’s eastern triumph seemed terrifying in London and Paris. Over fifty German divisions boarded trains for the Western Front just in time for spring 1918. Yet Brest-Litovsk also hardened Allied determination: seeing how brutally Germany treated a beaten rival convinced Britain and France they must never accept a German peace.</p>"
+          "content": "<p><span class=\"para-ref\">[2.1]</span> When Russian delegates stalled talks, German armies marched deeper into Russia, forcing Lenin to accept the punishing <strong>Treaty of Brest-Litovsk (March 1918)</strong>. Under its terms, Russia lost Ukraine, Poland, Finland, and the Baltic states—around a third of Russia’s population, half its farmland, and most of its coal and iron mines.</p>\n<p><span class=\"para-ref\">[2.2]</span> Germany’s eastern triumph seemed terrifying in London and Paris. Over fifty German divisions boarded trains for the Western Front just in time for spring 1918. Yet Brest-Litovsk also hardened Allied determination: seeing how brutally Germany treated a beaten rival convinced Britain and France they must never accept a German peace.</p>",
+          "theme_heading": "The Harsh Treaty of Brest-Litovsk",
+          "act_title": "The Harsh Treaty of Brest-Litovsk"
         },
         {
           "id": "igcse_edexcel_ww1_l10_b3",
@@ -12909,7 +13004,9 @@ export default {
           "desc": "For nearly three years, President Woodrow Wilson kept the United States neutral—winning re-election in 1916 as the man who \"kept us out of war\".",
           "connective": "Tensions pushed events closer to the next turning point.",
           "prose_hash": "bfb03b3051",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> For nearly three years, President <strong>Woodrow Wilson</strong> kept the United States neutral—winning re-election in 1916 as the man who \"kept us out of war\". Yet two German actions in early 1917 destroyed American neutrality. First, in February 1917, Germany resumed <strong>unrestricted submarine warfare</strong>, torpedoing American merchant vessels sailing to Britain.</p>\n<p><span class=\"para-ref\">[3.2]</span> Second, British Room 40 codebreakers decoded Germany’s secret <strong>Zimmermann Telegram</strong>. Foreign Secretary Arthur Zimmermann offered Mexico German money to invade the United States and reclaim Texas, New Mexico, and Arizona. Outraged Americans backed Wilson as Congress declared war on 6 April 1917.</p>"
+          "content": "<p><span class=\"para-ref\">[3.1]</span> For nearly three years, President <strong>Woodrow Wilson</strong> kept the United States neutral—winning re-election in 1916 as the man who \"kept us out of war\". Yet two German actions in early 1917 destroyed American neutrality. First, in February 1917, Germany resumed <strong>unrestricted submarine warfare</strong>, torpedoing American merchant vessels sailing to Britain.</p>\n<p><span class=\"para-ref\">[3.2]</span> Second, British Room 40 codebreakers decoded Germany’s secret <strong>Zimmermann Telegram</strong>. Foreign Secretary Arthur Zimmermann offered Mexico German money to invade the United States and reclaim Texas, New Mexico, and Arizona. Outraged Americans backed Wilson as Congress declared war on 6 April 1917.</p>",
+          "theme_heading": "Why the USA Entered the War: U-Boats & Zimmermann",
+          "act_title": "Why the USA Entered the War: U-Boats & Zimmermann"
         },
         {
           "id": "igcse_edexcel_ww1_l10_b4",
@@ -12959,7 +13056,9 @@ export default {
             ],
             "prose_hash": "778d256e0369"
           },
-          "content": "<p><span class=\"para-ref\">[4.1]</span> America’s impact was felt in money and factories months before its troops reached France. By April 1917, Britain was running out of dollars to pay for American steel and shells. Immediately, Washington extended billions in Allied <strong>finance</strong> alongside huge <strong>industrial supplies</strong> of grain, oil, trucks, and destroyers to guard Atlantic convoys.</p>\n<p><span class=\"para-ref\">[4.2]</span> Raising and training a huge American army took time—only 200,000 US troops were in France by late 1917. Yet by summer 1918, fresh American <strong>manpower</strong> poured ashore at 10,000 well-fed \"doughboys\" every day, reaching two million by November. Combined with President <strong>Woodrow Wilson’s</strong> Fourteen Points ideal of a fair post-war world, US entry electrified <strong>Allied morale</strong>.</p>"
+          "content": "<p><span class=\"para-ref\">[4.1]</span> America’s impact was felt in money and factories months before its troops reached France. By April 1917, Britain was running out of dollars to pay for American steel and shells. Immediately, Washington extended billions in Allied <strong>finance</strong> alongside huge <strong>industrial supplies</strong> of grain, oil, trucks, and destroyers to guard Atlantic convoys.</p>\n<p><span class=\"para-ref\">[4.2]</span> Raising and training a huge American army took time—only 200,000 US troops were in France by late 1917. Yet by summer 1918, fresh American <strong>manpower</strong> poured ashore at 10,000 well-fed \"doughboys\" every day, reaching two million by November. Combined with President <strong>Woodrow Wilson’s</strong> Fourteen Points ideal of a fair post-war world, US entry electrified <strong>Allied morale</strong>.</p>",
+          "theme_heading": "Impact of US Entry: Finance, Supplies & Manpower",
+          "act_title": "Impact of US Entry: Finance, Supplies & Manpower"
         },
         {
           "id": "igcse_edexcel_ww1_l10_b5",
@@ -12979,7 +13078,9 @@ export default {
           "desc": "By January 1918, the war hung on a dramatic race against time.",
           "connective": "This turning point reshaped the conflict.",
           "prose_hash": "732a10c16f",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> By January 1918, the war hung on a dramatic race against time. Russia’s collapse gave Germany a brief edge on the Western Front—about 192 German divisions facing 178 tired Allied divisions—before America’s main army arrived.</p>\n<p><span class=\"para-ref\">[5.2]</span> Inside Germany, meanwhile, US entry crushed civilian morale. Ordinary Germans enduring harsh blockade rationing realised their U-boat gamble had failed to starve Britain and had instead brought the world’s richest industrial giant into the fight. For German commanders Hindenburg and Ludendorff, only one desperate chance remained: smash the Allies in spring 1918 before American millions tilted the scales forever.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> By January 1918, the war hung on a dramatic race against time. Russia’s collapse gave Germany a brief edge on the Western Front—about 192 German divisions facing 178 tired Allied divisions—before America’s main army arrived.</p>\n<p><span class=\"para-ref\">[5.2]</span> Inside Germany, meanwhile, US entry crushed civilian morale. Ordinary Germans enduring harsh blockade rationing realised their U-boat gamble had failed to starve Britain and had instead brought the world’s richest industrial giant into the fight. For German commanders Hindenburg and Ludendorff, only one desperate chance remained: smash the Allies in spring 1918 before American millions tilted the scales forever.</p>",
+          "theme_heading": "The Strategic Race Between East and West",
+          "act_title": "The Strategic Race Between East and West"
         }
       ],
       "workbook_stages": [
@@ -14233,7 +14334,9 @@ export default {
           "desc": "After Russia left the war, nearly one million eastern German troops raced west by train.",
           "connective": "For the first time since 1914, the trench line shattered wide open.",
           "prose_hash": "46cfe7ea2b",
-          "content": "<p>[1.1] Once Russia exited under Brest-Litovsk, nearly one million eastern German troops raced west by train. General Erich Ludendorff faced a brutal ticking clock: Germany had to shatter Britain and France before millions of fresh Americans arrived across the Atlantic to tilt the resource war permanently.</p><p>[1.2] On 21 March 1918, <strong>Operation Michael</strong> launched Germany’s desperate <strong>Spring Offensive</strong>. Lightly armed stormtroopers crept through thick fog behind short surprise barrages, bypassing strongpoints. Racing behind stunned Allied trenches, they revived mobile warfare for the first time since 1914.</p>"
+          "content": "<p>[1.1] Once Russia exited under Brest-Litovsk, nearly one million eastern German troops raced west by train. General Erich Ludendorff faced a brutal ticking clock: Germany had to shatter Britain and France before millions of fresh Americans arrived across the Atlantic to tilt the resource war permanently.</p><p>[1.2] On 21 March 1918, <strong>Operation Michael</strong> launched Germany’s desperate <strong>Spring Offensive</strong>. Lightly armed stormtroopers crept through thick fog behind short surprise barrages, bypassing strongpoints. Racing behind stunned Allied trenches, they revived mobile warfare for the first time since 1914.</p>",
+          "theme_heading": "Germany’s Gamble Using Eastern Troops",
+          "act_title": "Germany’s Gamble Using Eastern Troops"
         },
         {
           "id": "igcse_edexcel_ww1_l11_b2",
@@ -14253,7 +14356,9 @@ export default {
           "desc": "Allied armies reeled backwards as stormtroopers drove early breakthroughs up to forty miles deep.",
           "connective": "Shortages and fresh US divisions quickly slammed the door shut.",
           "prose_hash": "858e5c52bd",
-          "content": "<p>[2.1] Allied lines reeled backwards as German stormtroopers carved dramatic <strong>early breakthroughs</strong> up to forty miles deep across France. Troops reclaimed shattered Somme ground and bombarded Paris from afar with giant long-range cannons, spreading brief panic across London and Paris during spring 1918.</p><p>[2.2] Yet rapid advances carved huge curved bulges across ruined farmland lacking intact roads or railways. Infantry marched far ahead of heavy artillery, clean water, and food wagons. Repeating the exact logistical flaw that broke 1914’s Schlieffen Plan, advancing German divisions overstretched dangerously without reserves to finish victory.</p>"
+          "content": "<p>[2.1] Allied lines reeled backwards as German stormtroopers carved dramatic <strong>early breakthroughs</strong> up to forty miles deep across France. Troops reclaimed shattered Somme ground and bombarded Paris from afar with giant long-range cannons, spreading brief panic across London and Paris during spring 1918.</p><p>[2.2] Yet rapid advances carved huge curved bulges across ruined farmland lacking intact roads or railways. Infantry marched far ahead of heavy artillery, clean water, and food wagons. Repeating the exact logistical flaw that broke 1914’s Schlieffen Plan, advancing German divisions overstretched dangerously without reserves to finish victory.</p>",
+          "theme_heading": "Early Breakthroughs & Overstretched Bulges",
+          "act_title": "Early Breakthroughs & Overstretched Bulges"
         },
         {
           "id": "igcse_edexcel_ww1_l11_b3",
@@ -14273,7 +14378,9 @@ export default {
           "desc": "Hungry soldiers overran captured Allied depots filled with wine, chocolate, and crisp boots, stopping to loot instead of chasing retreating foes.",
           "connective": "Now, the Allies unleashed a relentless modern counter-offensive of their own.",
           "prose_hash": "9a2959a8b5",
-          "content": "<p>[3.1] Starving German soldiers overran captured Allied depots stacked with wine, chocolate, tinned meat, and sturdy boots, halting to loot instead of chasing retreating foes. By July 1918, <strong>exhausted supplies</strong> and irreplaceable elite stormtrooper casualties fatally drained momentum from the entire German Spring Offensive.</p><p>[3.2] Meanwhile, unified under French General Ferdinand Foch, Allied commanders poured fresh <strong>American reinforcements</strong> directly into the Second Battle of the Marne. Well-fed US divisions halted Germany’s final desperate push dead in July 1918, swinging strategic initiative permanently toward Britain, France, and America.</p>"
+          "content": "<p>[3.1] Starving German soldiers overran captured Allied depots stacked with wine, chocolate, tinned meat, and sturdy boots, halting to loot instead of chasing retreating foes. By July 1918, <strong>exhausted supplies</strong> and irreplaceable elite stormtrooper casualties fatally drained momentum from the entire German Spring Offensive.</p><p>[3.2] Meanwhile, unified under French General Ferdinand Foch, Allied commanders poured fresh <strong>American reinforcements</strong> directly into the Second Battle of the Marne. Well-fed US divisions halted Germany’s final desperate push dead in July 1918, swinging strategic initiative permanently toward Britain, France, and America.</p>",
+          "theme_heading": "Exhausted Supplies & American Reinforcements",
+          "act_title": "Exhausted Supplies & American Reinforcements"
         },
         {
           "id": "igcse_edexcel_ww1_l11_b4",
@@ -14293,7 +14400,9 @@ export default {
           "desc": "On 8 August 1918—called the “Black Day of the German Army” by Ludendorff—Allies launched the Allied Hundred Days counter-offensive at Amiens.",
           "connective": "Behind the lines, one final colossal fortification fell fast too.",
           "prose_hash": "726fce9719",
-          "content": "<p>[4.1] On 8 August 1918—branded the “Black Day of the German Army” by Ludendorff—Allies launched the <strong>Allied Hundred Days</strong> counter-offensive at Amiens. Unlike slow 1916 infantry walks, commanders orchestrated tight combined-arms teamwork uniting <strong>tanks, aircraft, and artillery</strong> in one coordinated strike.</p><p>[4.2] Short surprise artillery barrages pinpointed enemy guns precisely while hundreds of faster tanks crushed barbed wire and low-flying aircraft strafed retreating German columns. Canadian, ANZAC, British, French, and US corps pushed forward relentlessly across France without pausing, shattering German morale and capturing tens of thousands of prisoners.</p>"
+          "content": "<p>[4.1] On 8 August 1918—branded the “Black Day of the German Army” by Ludendorff—Allies launched the <strong>Allied Hundred Days</strong> counter-offensive at Amiens. Unlike slow 1916 infantry walks, commanders orchestrated tight combined-arms teamwork uniting <strong>tanks, aircraft, and artillery</strong> in one coordinated strike.</p><p>[4.2] Short surprise artillery barrages pinpointed enemy guns precisely while hundreds of faster tanks crushed barbed wire and low-flying aircraft strafed retreating German columns. Canadian, ANZAC, British, French, and US corps pushed forward relentlessly across France without pausing, shattering German morale and capturing tens of thousands of prisoners.</p>",
+          "theme_heading": "Allied Hundred Days: Tanks, Aircraft & Artillery",
+          "act_title": "Allied Hundred Days: Tanks, Aircraft & Artillery"
         },
         {
           "id": "igcse_edexcel_ww1_l11_b5",
@@ -14348,7 +14457,9 @@ export default {
             "outcome": "Combined-arms tactics, fresh American troops, and reliable logistics smashed Germany's defences and forced Ludendorff toward peace.",
             "discussion_prompt": "Which played the greater role in breaking the Western Front in 1918: German supply exhaustion or Allied combined-arms teamwork?",
             "prose_hash": "2e8613977360"
-          }
+          },
+          "theme_heading": "Breaching the Hindenburg Line",
+          "act_title": "Breaching the Hindenburg Line"
         }
       ],
       "workbook_stages": [
@@ -15602,7 +15713,9 @@ export default {
           "desc": "Between September and early November 1918, Germany’s entire wartime coalition crumbled like dominoes.",
           "connective": "Inside Germany’s own naval ports, sailors refused one last suicidal order.",
           "prose_hash": "82b9ba7016",
-          "content": "<p>[1.1] Between September and early November 1918, Germany’s entire wartime coalition collapsed like dominoes. Exhausted <strong>Bulgaria</strong> surrendered first in late September, exposing Germany’s southern flank across the Balkans. One month later, beaten across Palestine and Mesopotamia by British and Arab forces, the Ottoman Empire signed an armistice on 30 October.</p><p>[1.2] Days afterwards on 3 November, splintering into separate national states demanding independence, <strong>Austria-Hungary</strong> quit the war as well. Suddenly Berlin stood completely isolated without a single partner left, facing victorious Allied armies closing in relentlessly across both western France and the southern Alpine frontier.</p>"
+          "content": "<p>[1.1] Between September and early November 1918, Germany’s entire wartime coalition collapsed like dominoes. Exhausted <strong>Bulgaria</strong> surrendered first in late September, exposing Germany’s southern flank across the Balkans. One month later, beaten across Palestine and Mesopotamia by British and Arab forces, the Ottoman Empire signed an armistice on 30 October.</p><p>[1.2] Days afterwards on 3 November, splintering into separate national states demanding independence, <strong>Austria-Hungary</strong> quit the war as well. Suddenly Berlin stood completely isolated without a single partner left, facing victorious Allied armies closing in relentlessly across both western France and the southern Alpine frontier.</p>",
+          "theme_heading": "Collapse of Bulgaria, Ottomans & Austria-Hungary",
+          "act_title": "Collapse of Bulgaria, Ottomans & Austria-Hungary"
         },
         {
           "id": "igcse_edexcel_ww1_l12_b2",
@@ -15622,7 +15735,9 @@ export default {
           "desc": "Knowing defeat was near, German admirals secretly planned a final hopeless suicide battle against Britain’s Royal Navy.",
           "connective": "On 9 November 1918, Germany’s empire vanished inside a single afternoon.",
           "prose_hash": "35e1d654c8",
-          "content": "<p>[2.1] Sensing total defeat approached, German admirals secretly plotted a hopeless final suicide battle against Britain’s superior Royal Navy. Furious sailors at Wilhelmshaven and Kiel flatly refused to sail out and die for officers’ pride, igniting the famous <strong>Kiel Mutiny</strong> in early November 1918.</p><p>[2.2] Within days, red revolutionary flags flew above Hamburg, Munich, and Berlin as armed workers’ and soldiers’ councils seized town halls across a swift <strong>nationwide revolution</strong>. Exhausted ordinary Germans demanded immediate peace, bread, and an end to imperial rule, stripping the Kaiser’s regime of control nationwide.</p>"
+          "content": "<p>[2.1] Sensing total defeat approached, German admirals secretly plotted a hopeless final suicide battle against Britain’s superior Royal Navy. Furious sailors at Wilhelmshaven and Kiel flatly refused to sail out and die for officers’ pride, igniting the famous <strong>Kiel Mutiny</strong> in early November 1918.</p><p>[2.2] Within days, red revolutionary flags flew above Hamburg, Munich, and Berlin as armed workers’ and soldiers’ councils seized town halls across a swift <strong>nationwide revolution</strong>. Exhausted ordinary Germans demanded immediate peace, bread, and an end to imperial rule, stripping the Kaiser’s regime of control nationwide.</p>",
+          "theme_heading": "The Kiel Mutiny & Nationwide Revolution",
+          "act_title": "The Kiel Mutiny & Nationwide Revolution"
         },
         {
           "id": "igcse_edexcel_ww1_l12_b3",
@@ -15642,7 +15757,9 @@ export default {
           "desc": "With revolution paralysing Berlin and army generals admitting troops would no longer obey him, the abdication of Kaiser Wilhelm II was announced.",
           "connective": "Two days later, German delegates climbed aboard a silent train carriage in France.",
           "prose_hash": "5dedc17649",
-          "content": "<p>[3.1] With strikes paralysing Berlin and senior army commanders admitting frontline troops would no longer obey imperial orders, the <strong>abdication of Kaiser Wilhelm II</strong> was announced on 9 November 1918. He crossed the border quietly into exile inside the neutral Netherlands, ending Hohenzollern rule forever.</p><p>[3.2] That same afternoon, Social Democrat leader <strong>Philipp Scheidemann</strong> leaned from a Reichstag window proclaiming Germany a democratic republic before cheering crowds. Fragile civilian ministers inherited hunger, revolution, and military collapse—facing the bitter, thankless task of signing surrender terms dictated by victorious Allies.</p>"
+          "content": "<p>[3.1] With strikes paralysing Berlin and senior army commanders admitting frontline troops would no longer obey imperial orders, the <strong>abdication of Kaiser Wilhelm II</strong> was announced on 9 November 1918. He crossed the border quietly into exile inside the neutral Netherlands, ending Hohenzollern rule forever.</p><p>[3.2] That same afternoon, Social Democrat leader <strong>Philipp Scheidemann</strong> leaned from a Reichstag window proclaiming Germany a democratic republic before cheering crowds. Fragile civilian ministers inherited hunger, revolution, and military collapse—facing the bitter, thankless task of signing surrender terms dictated by victorious Allies.</p>",
+          "theme_heading": "Abdication of Kaiser Wilhelm II",
+          "act_title": "Abdication of Kaiser Wilhelm II"
         },
         {
           "id": "igcse_edexcel_ww1_l12_b4",
@@ -15692,7 +15809,9 @@ export default {
             ],
             "discussion_prompt": "Why did civilian ministers rather than Germany's military leaders end up signing the strict Compiègne Armistice?",
             "prose_hash": "a7080b2573c9"
-          }
+          },
+          "theme_heading": "Armistice Signed at Compiègne",
+          "act_title": "Armistice Signed at Compiègne"
         },
         {
           "id": "igcse_edexcel_ww1_l12_b5",
@@ -15726,7 +15845,9 @@ export default {
               "image_alt": "Circular open-work sterling silver brooch on white, featuring a pierced GRI royal cypher topped by an Imperial Crown, encircled by FOR KING AND EMPIRE and SERVICES RENDERED, with a horizontal rear pin visible behind.",
               "caption": "1914–1918 Silver War Badge (“Services Rendered”) (1916–1920): A silver lapel brooch worn only on civilian coats by wounded, gassed, or shell-shocked survivors."
             }
-          ]
+          ],
+          "theme_heading": "Silence, Grief & the End of the First World War",
+          "act_title": "Silence, Grief & the End of the First World War"
         }
       ],
       "workbook_stages": [

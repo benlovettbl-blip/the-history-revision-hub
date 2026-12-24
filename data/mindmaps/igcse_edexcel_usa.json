@@ -95,7 +95,7 @@
         "tier": 1,
         "side": "left",
         "color": "#0f766e",
-        "label": "KT2: 2. Increased social tensions in the 1920",
+        "label": "KT2: Social Tensions in the 1920s",
         "dateChip": "1918–1929",
         "lessonIndex": 3,
         "stageIndex": 0,
@@ -190,7 +190,7 @@
               {
                 "id": "kt3_t1_p1",
                 "tier": 3,
-                "label": "Wall Street Crash causes and immediate eff",
+                "label": "Wall Street Crash: Causes & Effects",
                 "dateChip": "1925–1929",
                 "lessonIndex": 6,
                 "stageIndex": 0,
@@ -222,7 +222,7 @@
                   {
                     "id": "kt3_t1_p2_ev",
                     "tier": 4,
-                    "label": "Breadlines, Hoovervilles & Rising Pove",
+                    "label": "Breadlines, Hoovervilles & Poverty",
                     "dateChip": "1930–1933",
                     "lessonIndex": 7,
                     "stageIndex": 1,
@@ -295,7 +295,7 @@
                   {
                     "id": "kt4_t1_p2_ev",
                     "tier": 4,
-                    "label": "Women & African Americans: Mixed Impac",
+                    "label": "Women & Black Americans: Mixed Impact",
                     "dateChip": "1933–1940",
                     "lessonIndex": 10,
                     "stageIndex": 1,

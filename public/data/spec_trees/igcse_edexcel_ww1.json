@@ -5,7 +5,10 @@
   "courseTitle": "The origins and course of the First World War, 1905–18",
   "examDateBoundary": "1905–11 Nov 1918 (Syllabus 2027–2029)",
   "disclaimer": "Independent educational resource aligned to Pearson Edexcel International GCSE History (4HI1) — not endorsed by Pearson.",
-  "nonExaminedContextNote": "Zero SPaG marks are awarded on Pearson Edexcel International GCSE History (4HI1) Papers 1 and 2.",
+  "nonExaminedContextNote": {
+    "badge": "Edexcel IGCSE Scope & Zero-SPaG Rule",
+    "summary": "Zero SPaG marks are awarded on Pearson Edexcel International GCSE History (4HI1) Papers 1 and 2."
+  },
   "rescueTop10": [
     {
       "year": "1906",
@@ -78,8 +81,34 @@
           "anchors": [
             {
               "id": "f1_1_a1",
-              "title": "Triple Alliance, Triple Entente, imperial rivalry, and A",
-              "detail": "Triple Alliance, Triple Entente, imperial rivalry, and Anglo-German naval race"
+              "title": "Triple Alliance, Triple Entente, imperial rivalry, and Anglo-German naval race",
+              "detail": "Triple Alliance, Triple Entente, imperial rivalry, and Anglo-German naval race",
+              "dateTag": "1905–1914",
+              "lessonIndex": 0,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Triple Alliance, Triple Entente, imperial rivalry, and Anglo-German naval race\"?",
+              "facts": [
+                "In 1882, Germany, Austria-Hungary, and Italy had signed the defensive Triple Alliance .",
+                "Together with the 1904 Entente Cordiale and the 1894 Franco-Russian Alliance, this pact created the Triple Entente .",
+                "Specification focus: Triple Alliance, Triple Entente, imperial rivalry, and Anglo-German naval race"
+              ],
+              "examLens": {
+                "lensType": "Edexcel IGCSE 4HI1 Paper 2 Investigation (4HI1/02 Opt A1 · Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Q(a) Describe Two Features (6m)",
+                    "text": "Give two distinct, well-supported features of Triple Alliance with dates or named examples."
+                  },
+                  {
+                    "label": "Q(b) Cross-Referencing Sources (8m)",
+                    "text": "Compare how far two sources support a claim on Triple Alliance, weighing content and provenance."
+                  },
+                  {
+                    "label": "Q(c) 16-Mark Source + Context Essay",
+                    "text": "Use sources alongside precise own knowledge to evaluate a historical judgement on Triple Alliance (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Triple Alliance"
             }
           ]
         }
@@ -104,8 +133,34 @@
           "anchors": [
             {
               "id": "f2_1_a1",
-              "title": "Moroccan crises, Bosnian crisis, Balkan Wars, and Saraje",
-              "detail": "Moroccan crises, Bosnian crisis, Balkan Wars, and Sarajevo assassination"
+              "title": "Moroccan crises, Bosnian crisis, Balkan Wars, and Sarajevo assassination",
+              "detail": "Moroccan crises, Bosnian crisis, Balkan Wars, and Sarajevo assassination",
+              "dateTag": "1905–1914",
+              "lessonIndex": 2,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Moroccan crises, Bosnian crisis, Balkan Wars, and Sarajevo assassination\"?",
+              "facts": [
+                "In 1905, Germany launched the first of two Moroccan Crises to test whether Britain would truly stand by France.",
+                "In October 1908, Austria-Hungary sparked the Bosnian Crisis (1908–09) by formally annexing Bosnia-Herzegovina, shattering Serbian dreams of a Greater Serbia.",
+                "Specification focus: Moroccan crises, Bosnian crisis, Balkan Wars, and Sarajevo assassination"
+              ],
+              "examLens": {
+                "lensType": "Edexcel IGCSE 4HI1 Paper 2 Investigation (4HI1/02 Opt A1 · Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Q(a) Describe Two Features (6m)",
+                    "text": "Give two distinct, well-supported features of Moroccan crises with dates or named examples."
+                  },
+                  {
+                    "label": "Q(b) Cross-Referencing Sources (8m)",
+                    "text": "Compare how far two sources support a claim on Moroccan crises, weighing content and provenance."
+                  },
+                  {
+                    "label": "Q(c) 16-Mark Source + Context Essay",
+                    "text": "Use sources alongside precise own knowledge to evaluate a historical judgement on Moroccan crises (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Moroccan crises"
             }
           ]
         }
@@ -130,8 +185,34 @@
           "anchors": [
             {
               "id": "f3_1_a1",
-              "title": "Schlieffen Plan, Belgian resistance, Battle of the Marne",
-              "detail": "Schlieffen Plan, Belgian resistance, Battle of the Marne, and trench stalemate"
+              "title": "Schlieffen Plan, Belgian resistance, Battle of the Marne, and trench stalemate",
+              "detail": "Schlieffen Plan, Belgian resistance, Battle of the Marne, and trench stalemate",
+              "dateTag": "1914",
+              "lessonIndex": 4,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Schlieffen Plan, Belgian resistance, Battle of the Marne, and trench stalemate\"?",
+              "facts": [
+                "The Schlieffen Plan gambled on invading neutral Belgium to swing behind Paris, knocking France out in six weeks before rushing armies east.",
+                "Yet those Schlieffen Plan assumptions rested on three fragile beliefs.",
+                "Specification focus: Schlieffen Plan, Belgian resistance, Battle of the Marne, and trench stalemate"
+              ],
+              "examLens": {
+                "lensType": "Edexcel IGCSE 4HI1 Paper 2 Investigation (4HI1/02 Opt A1 · Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Q(a) Describe Two Features (6m)",
+                    "text": "Give two distinct, well-supported features of Schlieffen Plan with dates or named examples."
+                  },
+                  {
+                    "label": "Q(b) Cross-Referencing Sources (8m)",
+                    "text": "Compare how far two sources support a claim on Schlieffen Plan, weighing content and provenance."
+                  },
+                  {
+                    "label": "Q(c) 16-Mark Source + Context Essay",
+                    "text": "Use sources alongside precise own knowledge to evaluate a historical judgement on Schlieffen Plan (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Schlieffen Plan"
             }
           ]
         }
@@ -157,12 +238,64 @@
             {
               "id": "f4_1_a1",
               "title": "Trench life, weapons, Verdun, Somme, and Passchendaele",
-              "detail": "Trench life, weapons, Verdun, Somme, and Passchendaele"
+              "detail": "Trench life, weapons, Verdun, Somme, and Passchendaele",
+              "dateTag": "1914–1917",
+              "lessonIndex": 7,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Trench life, weapons, Verdun, Somme, and Passchendaele\"?",
+              "facts": [
+                "Fresh British landings at Suvla Bay in August 1915 stalled rapidly through hesitant leadership, blistering heat, swarming flies, and outbreaks of dysentery, locking both armies inside cramped coastal trenches.",
+                "Unlike loud trench battles, this silent choke tightened inexorably each month, eroding Germany’s endurance behind the lines.",
+                "Specification focus: Trench life, weapons, Verdun, Somme, and Passchendaele"
+              ],
+              "examLens": {
+                "lensType": "Edexcel IGCSE 4HI1 Paper 2 Investigation (4HI1/02 Opt A1 · Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Q(a) Describe Two Features (6m)",
+                    "text": "Give two distinct, well-supported features of Trench life with dates or named examples."
+                  },
+                  {
+                    "label": "Q(b) Cross-Referencing Sources (8m)",
+                    "text": "Compare how far two sources support a claim on Trench life, weighing content and provenance."
+                  },
+                  {
+                    "label": "Q(c) 16-Mark Source + Context Essay",
+                    "text": "Use sources alongside precise own knowledge to evaluate a historical judgement on Trench life (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Trench life"
             },
             {
               "id": "f4_1_a2",
               "title": "Battle of Jutland, U-boat campaign, and convoy system",
-              "detail": "Battle of Jutland, U-boat campaign, and convoy system"
+              "detail": "Battle of Jutland, U-boat campaign, and convoy system",
+              "dateTag": "1914–1917",
+              "lessonIndex": 7,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Battle of Jutland, U-boat campaign, and convoy system\"?",
+              "facts": [
+                "On 31 May 1916, Admiral Jellicoe’s Grand Fleet clashed with Admiral Scheer’s High Seas Fleet in the Battle of Jutland , the war’s only major Dreadnought duel.",
+                "Urged by Lloyd George, Britain adopted the escorted convoy system in May 1917, slashing losses and safely carrying two million American soldiers to France.",
+                "Specification focus: Battle of Jutland, U-boat campaign, and convoy system"
+              ],
+              "examLens": {
+                "lensType": "Edexcel IGCSE 4HI1 Paper 2 Investigation (4HI1/02 Opt A1 · Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Q(a) Describe Two Features (6m)",
+                    "text": "Give two distinct, well-supported features of Battle Jutland with dates or named examples."
+                  },
+                  {
+                    "label": "Q(b) Cross-Referencing Sources (8m)",
+                    "text": "Compare how far two sources support a claim on Battle Jutland, weighing content and provenance."
+                  },
+                  {
+                    "label": "Q(c) 16-Mark Source + Context Essay",
+                    "text": "Use sources alongside precise own knowledge to evaluate a historical judgement on Battle Jutland (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Battle Jutland"
             }
           ]
         }
@@ -187,8 +320,34 @@
           "anchors": [
             {
               "id": "f5_1_a1",
-              "title": "Home front, Russian withdrawal, US entry, Spring Offensi",
-              "detail": "Home front, Russian withdrawal, US entry, Spring Offensive, Hundred Days, and Armistice"
+              "title": "Home front, Russian withdrawal, US entry, Spring Offensive, Hundred Days, and Armistice",
+              "detail": "Home front, Russian withdrawal, US entry, Spring Offensive, Hundred Days, and Armistice",
+              "dateTag": "1917–1918",
+              "lessonIndex": 9,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Home front, Russian withdrawal, US entry, Spring Offensive, Hundred Days, and Armistice\"?",
+              "facts": [
+                "Three years of staggering Eastern Front losses—including early disasters at Tannenberg , the 1916 Brusilov Offensive, hunger, and frozen transport—shattered Tsarist Russia.",
+                "Over fifty German divisions boarded trains for the Western Front just in time for spring 1918.",
+                "Specification focus: Home front, Russian withdrawal, US entry, Spring Offensive, Hundred Days, and Armistice"
+              ],
+              "examLens": {
+                "lensType": "Edexcel IGCSE 4HI1 Paper 2 Investigation (4HI1/02 Opt A1 · Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Q(a) Describe Two Features (6m)",
+                    "text": "Give two distinct, well-supported features of Home front with dates or named examples."
+                  },
+                  {
+                    "label": "Q(b) Cross-Referencing Sources (8m)",
+                    "text": "Compare how far two sources support a claim on Home front, weighing content and provenance."
+                  },
+                  {
+                    "label": "Q(c) 16-Mark Source + Context Essay",
+                    "text": "Use sources alongside precise own knowledge to evaluate a historical judgement on Home front (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Home front"
             }
           ]
         }

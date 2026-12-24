@@ -187,7 +187,8 @@
       ],
       "significance": "Centres Black female wartime care alongside Nightingale.",
       "exam_distinction": "Strong multi-perspective evidence on mid-Victorian nursing.",
-      "entity_type": "person"
+      "entity_type": "person",
+      "monogram": "MS"
     },
     {
       "id": "igcse_edexcel_medicine_ki_chadwick",
@@ -337,7 +338,8 @@
       ],
       "significance": "Links WWII trauma directly to rapid reconstructive care.",
       "exam_distinction": "Useful bridge comparing WWI (Gillies) and WWII surgery.",
-      "entity_type": "person"
+      "entity_type": "person",
+      "monogram": "AM"
     },
     {
       "id": "igcse_edexcel_medicine_ki_fleming",
@@ -382,7 +384,8 @@
       ],
       "significance": "Blueprinted Britain’s post-1945 welfare state during WWII.",
       "exam_distinction": "Links Liberal Reforms (1906–14) smoothly to 1948’s NHS.",
-      "entity_type": "person"
+      "entity_type": "person",
+      "monogram": "WB"
     },
     {
       "id": "igcse_edexcel_medicine_ki_bevan",
@@ -412,7 +415,8 @@
       ],
       "significance": "Highlights fierce institutional barriers women overcame in medicine.",
       "exam_distinction": "Pairs cleanly with Elizabeth Garrett Anderson in KT2–KT3.",
-      "entity_type": "person"
+      "entity_type": "person",
+      "monogram": "SJ"
     }
   ],
   "lessons": [
@@ -484,7 +488,9 @@
               "image_alt": "Three-section turned brown hardwood monaural stethoscope with raised joint rings and a flat ear disc pierced by a single metal-lined central hole.",
               "caption": "Laennec-Type Turned Wooden Monaural Stethoscope (1851–1900): A hollow stick of turned wood that let Victorian doctors hear inside living lungs."
             }
-          ]
+          ],
+          "theme_heading": "Three Surgical Barriers & Early Anaesthetics",
+          "act_title": "Three Surgical Barriers & Early Anaesthetics"
         },
         {
           "id": "igcse_edexcel_medicine_l1_b2",
@@ -504,7 +510,9 @@
           "desc": "In November 1847, Edinburgh professor James Simpson sniffed chemicals after dinner and woke under the table, discovering chloroform .",
           "connective": "New evidence soon pushed reform further.",
           "prose_hash": "6af1255470",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> In November 1847, Edinburgh professor <strong>James Simpson</strong> sniffed chemicals after dinner and woke under the table, discovering <strong>chloroform</strong>. Smooth and non-flammable, chloroform spread quickly. Yet fierce opposition followed after fifteen-year-old <strong>Hannah Greener</strong> died from an overdose during a toenail operation in 1848. Generals feared soft soldiers, and clergy called childbirth pain God’s will.</p>\n<p><span class=\"para-ref\">[2.2]</span> Two steps turned the tide. London doctor <strong>John Snow</strong> invented a precise inhaler to regulate exact doses, and <strong>Queen Victoria</strong> praised chloroform during childbirth in 1853. Yet death rates rose in the \"Black Period of Surgery\" because asleep patients let surgeons cut deeper with unwashed hands, worsening fatal blood loss and infection.</p>"
+          "content": "<p><span class=\"para-ref\">[2.1]</span> In November 1847, Edinburgh professor <strong>James Simpson</strong> sniffed chemicals after dinner and woke under the table, discovering <strong>chloroform</strong>. Smooth and non-flammable, chloroform spread quickly. Yet fierce opposition followed after fifteen-year-old <strong>Hannah Greener</strong> died from an overdose during a toenail operation in 1848. Generals feared soft soldiers, and clergy called childbirth pain God’s will.</p>\n<p><span class=\"para-ref\">[2.2]</span> Two steps turned the tide. London doctor <strong>John Snow</strong> invented a precise inhaler to regulate exact doses, and <strong>Queen Victoria</strong> praised chloroform during childbirth in 1853. Yet death rates rose in the \"Black Period of Surgery\" because asleep patients let surgeons cut deeper with unwashed hands, worsening fatal blood loss and infection.</p>",
+          "theme_heading": "Simpson, Chloroform, Greener & Victoria",
+          "act_title": "Simpson, Chloroform, Greener & Victoria"
         },
         {
           "id": "igcse_edexcel_medicine_l1_b3",
@@ -524,7 +532,9 @@
           "desc": "The breakthrough against infection came from Glasgow surgeon Joseph Lister .",
           "connective": "New evidence soon pushed reform further.",
           "prose_hash": "540f51139a",
-          "content": "<p>[3.1] Strangely, solving pain triggered the deadly <strong>Black Period of Surgery</strong> between 1847 and 1865. With unconscious patients lying still, surgeons attempted longer operations inside the abdomen and chest. They used bare, unwashed hands and dirty steel tools carried from earlier patients.</p><p>[3.2] Refusing to accept invisible microbes, proud Victorian surgeons wore stiff, blood-caked frock coats as badges of experience. Deep cuts introduced fatal <strong>infection</strong>, gangrene, and blood poisoning directly inside bodies, pushing hospital amputation death rates up near fifty per cent until antiseptic breakthroughs finally transformed operating safety.</p>"
+          "content": "<p>[3.1] Strangely, solving pain triggered the deadly <strong>Black Period of Surgery</strong> between 1847 and 1865. With unconscious patients lying still, surgeons attempted longer operations inside the abdomen and chest. They used bare, unwashed hands and dirty steel tools carried from earlier patients.</p><p>[3.2] Refusing to accept invisible microbes, proud Victorian surgeons wore stiff, blood-caked frock coats as badges of experience. Deep cuts introduced fatal <strong>infection</strong>, gangrene, and blood poisoning directly inside bodies, pushing hospital amputation death rates up near fifty per cent until antiseptic breakthroughs finally transformed operating safety.</p>",
+          "theme_heading": "Joseph Lister & Carbolic Acid Antiseptics",
+          "act_title": "Joseph Lister & Carbolic Acid Antiseptics"
         },
         {
           "id": "igcse_edexcel_medicine_l1_b4",
@@ -574,7 +584,9 @@
             ],
             "discussion_prompt": "Which barrier held Victorian medicine back most: belief in miasma or laissez-faire attitudes?",
             "prose_hash": "3f414d9d985a"
-          }
+          },
+          "theme_heading": "Opposition to Joseph Lister’s Methods",
+          "act_title": "Opposition to Joseph Lister’s Methods"
         },
         {
           "id": "igcse_edexcel_medicine_l1_b5",
@@ -594,7 +606,9 @@
           "desc": "By the 1880s, Lister’s chemical sprays evolved into aseptic surgery , keeping all germs out before cutting began.",
           "connective": "This advance shaped medicine by 1948.",
           "prose_hash": "106a92e1aa",
-          "content": "<p>[5.1] Despite expanding hospitals, Victorian society largely shut women out of formal medical degrees. Pioneer <strong>Elizabeth Garrett Anderson</strong> bypassed reluctant universities by earning the Society of Apothecaries licence in 1865. Becoming Britain’s first qualified female doctor, she opened a London dispensary for women.</p><p>[5.2] Fellow campaigner <strong>Sophia Jex-Blake</strong> led the “Edinburgh Seven” fighting hostile male students and professors to study medicine in Scotland. Persistent lobbying finally won Parliament’s 1876 Medical Act permitting universities to license women. Together with trained nurses, female doctors steadily widened access and compassion inside Victorian healthcare.</p>"
+          "content": "<p>[5.1] Despite expanding hospitals, Victorian society largely shut women out of formal medical degrees. Pioneer <strong>Elizabeth Garrett Anderson</strong> bypassed reluctant universities by earning the Society of Apothecaries licence in 1865. Becoming Britain’s first qualified female doctor, she opened a London dispensary for women.</p><p>[5.2] Fellow campaigner <strong>Sophia Jex-Blake</strong> led the “Edinburgh Seven” fighting hostile male students and professors to study medicine in Scotland. Persistent lobbying finally won Parliament’s 1876 Medical Act permitting universities to license women. Together with trained nurses, female doctors steadily widened access and compassion inside Victorian healthcare.</p>",
+          "theme_heading": "Aseptic Operating Theatres & Women Doctors",
+          "act_title": "Aseptic Operating Theatres & Women Doctors"
         }
       ],
       "workbook_stages": [
@@ -1833,7 +1847,9 @@
           "desc": "In early nineteenth-century Britain, cramped hospitals offered poor standards of care and treatment inside stuffy wards that bred deadly fevers.",
           "connective": "New evidence soon pushed reform further.",
           "prose_hash": "6ecd1256b3",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> In early nineteenth-century Britain, cramped <strong>hospitals</strong> offered poor standards of <strong>care and treatment</strong> inside stuffy wards that bred deadly fevers. Sick patients shared dirty sheets on crowded wooden beds. Ward doctors spread germs from dead bodies to living patients by operating in blood-stiff coats without washing hands.</p><p><span class=\"para-ref\">[1.2]</span> Early <strong>nursing</strong> had a bad name, mocked by Charles Dickens's drunken nurse Betsy Prig. Hired from poorhouses with no training, ward cleaners neglected scrubbing, feeding, and basic care. Going into hospital was far deadlier than staying at home.</p>"
+          "content": "<p><span class=\"para-ref\">[1.1]</span> In early nineteenth-century Britain, cramped <strong>hospitals</strong> offered poor standards of <strong>care and treatment</strong> inside stuffy wards that bred deadly fevers. Sick patients shared dirty sheets on crowded wooden beds. Ward doctors spread germs from dead bodies to living patients by operating in blood-stiff coats without washing hands.</p><p><span class=\"para-ref\">[1.2]</span> Early <strong>nursing</strong> had a bad name, mocked by Charles Dickens's drunken nurse Betsy Prig. Hired from poorhouses with no training, ward cleaners neglected scrubbing, feeding, and basic care. Going into hospital was far deadlier than staying at home.</p>",
+          "theme_heading": "Pauper Hospital Squalor and Pre-Modern Nursing (c1700–1850)",
+          "act_title": "Pauper Hospital Squalor and Pre-Modern Nursing (c1700–1850)"
         },
         {
           "id": "igcse_edexcel_medicine_l2_b2",
@@ -1853,7 +1869,9 @@
           "desc": "Pressure to reform hospital care grew after Britain entered the Crimean War in 1854 and press reports exposed filthy army wards at Scutari.",
           "connective": "New evidence soon pushed reform further.",
           "prose_hash": "91bcaba102",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Pressure to reform <strong>hospital care</strong> grew after Britain entered the <strong>Crimean War</strong> in 1854 and press reports exposed filthy army wards at Scutari. War Minister Sidney Herbert sent <strong>Florence Nightingale</strong> there with thirty-eight nurses. Scrubbing wards, boiling sheets, and clearing drains cut deaths from <strong>42% down to 2%</strong>.</p><p><span class=\"para-ref\">[2.2]</span> Returning home in 1856, Nightingale worked hard to improve <strong>hospitals in Britain</strong> as well. With clear number tables for Queen Victoria and ministers, she proved dirty British wards killed more patients than surgery, forcing leaders to act.</p>"
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Pressure to reform <strong>hospital care</strong> grew after Britain entered the <strong>Crimean War</strong> in 1854 and press reports exposed filthy army wards at Scutari. War Minister Sidney Herbert sent <strong>Florence Nightingale</strong> there with thirty-eight nurses. Scrubbing wards, boiling sheets, and clearing drains cut deaths from <strong>42% down to 2%</strong>.</p><p><span class=\"para-ref\">[2.2]</span> Returning home in 1856, Nightingale worked hard to improve <strong>hospitals in Britain</strong> as well. With clear number tables for Queen Victoria and ministers, she proved dirty British wards killed more patients than surgery, forcing leaders to act.</p>",
+          "theme_heading": "Florence Nightingale at Scutari: The Sanitary Revolution (1854–1856)",
+          "act_title": "Florence Nightingale at Scutari: The Sanitary Revolution (1854–1856)"
         },
         {
           "id": "igcse_edexcel_medicine_l2_b3",
@@ -1873,7 +1891,9 @@
           "desc": "Returning home a national hero, Nightingale shaped nursing and hospitals in Britain for decades.",
           "connective": "New evidence soon pushed reform further.",
           "prose_hash": "1e026c0b8f",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Returning home a national hero, Nightingale shaped <strong>nursing and hospitals in Britain</strong> for decades. In <strong>1859</strong>, she wrote <em>Notes on Nursing</em> for everyday homes. It called for five daily basics: fresh air, clean water, good drains, strict cleanliness, and daylight. Clearing bad smells swept away filth and germs.</p><p><span class=\"para-ref\">[3.2]</span> Skilled in hospital numbers, Nightingale drew wedge-shaped <strong>coxcomb charts</strong> to win over MPs, generals, and Queen Victoria. Her clear charts proved most army deaths came from sickness rather than wounds, winning funds to rebuild old barracks and wards.</p>"
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Returning home a national hero, Nightingale shaped <strong>nursing and hospitals in Britain</strong> for decades. In <strong>1859</strong>, she wrote <em>Notes on Nursing</em> for everyday homes. It called for five daily basics: fresh air, clean water, good drains, strict cleanliness, and daylight. Clearing bad smells swept away filth and germs.</p><p><span class=\"para-ref\">[3.2]</span> Skilled in hospital numbers, Nightingale drew wedge-shaped <strong>coxcomb charts</strong> to win over MPs, generals, and Queen Victoria. Her clear charts proved most army deaths came from sickness rather than wounds, winning funds to rebuild old barracks and wards.</p>",
+          "theme_heading": "Notes on Nursing and Statistical Reform (1859)",
+          "act_title": "Notes on Nursing and Statistical Reform (1859)"
         },
         {
           "id": "igcse_edexcel_medicine_l2_b4",
@@ -1893,7 +1913,9 @@
           "desc": "In 1859, Nightingale's second book, Notes on Hospitals , reshaped hospital design around her pavilion plan , used at St Thomas' Hospital beside.",
           "connective": "New evidence soon pushed reform further.",
           "prose_hash": "b2937058ec",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> In 1859, Nightingale's second book, <em>Notes on Hospitals</em>, reshaped hospital design around her <strong>pavilion plan</strong>, used at St Thomas' Hospital beside the Thames. Instead of one cramped block, builders placed detached single-storey wings along covered walks so fever wards stayed apart from surgery rooms.</p><p><span class=\"para-ref\">[4.2]</span> Tall windows sat opposite each other to sweep fresh air across every bright ward. Polished wood floors and washable tiled walls replaced damp plaster so nurses could scrub rooms daily with <strong>carbolic wash</strong>, cutting deadly ward infections across British cities.</p>"
+          "content": "<p><span class=\"para-ref\">[4.1]</span> In 1859, Nightingale's second book, <em>Notes on Hospitals</em>, reshaped hospital design around her <strong>pavilion plan</strong>, used at St Thomas' Hospital beside the Thames. Instead of one cramped block, builders placed detached single-storey wings along covered walks so fever wards stayed apart from surgery rooms.</p><p><span class=\"para-ref\">[4.2]</span> Tall windows sat opposite each other to sweep fresh air across every bright ward. Polished wood floors and washable tiled walls replaced damp plaster so nurses could scrub rooms daily with <strong>carbolic wash</strong>, cutting deadly ward infections across British cities.</p>",
+          "theme_heading": "The Pavilion Plan: Revolutionising Hospital Architecture (1860s)",
+          "act_title": "The Pavilion Plan: Revolutionising Hospital Architecture (1860s)"
         },
         {
           "id": "igcse_edexcel_medicine_l2_b5",
@@ -1943,7 +1965,9 @@
             ],
             "prose_hash": "3ab3778a5e73"
           },
-          "content": "<p>[5.1] In 1860, Nightingale turned nursing into a respected career by opening the <strong>Nightingale Training School</strong> at St Thomas’ Hospital in London, funded by £44,000 from public donations. Trained matrons spread strict ward hygiene, feeding, and patient care across Britain’s town and workhouse hospitals rapidly.</p><p>[5.2] Meanwhile, Jamaican-British nurse <strong>Mary Seacole</strong> also transformed battlefield care during the Crimean War. Rejected by the War Office, she funded her own <strong>British Hotel</strong> near Balaclava. Mixing herbal remedies and nursing wounded troops under fire, she won lasting affection despite later neglect.</p>"
+          "content": "<p>[5.1] In 1860, Nightingale turned nursing into a respected career by opening the <strong>Nightingale Training School</strong> at St Thomas’ Hospital in London, funded by £44,000 from public donations. Trained matrons spread strict ward hygiene, feeding, and patient care across Britain’s town and workhouse hospitals rapidly.</p><p>[5.2] Meanwhile, Jamaican-British nurse <strong>Mary Seacole</strong> also transformed battlefield care during the Crimean War. Rejected by the War Office, she funded her own <strong>British Hotel</strong> near Balaclava. Mixing herbal remedies and nursing wounded troops under fire, she won lasting affection despite later neglect.</p>",
+          "theme_heading": "Professional Nurse Training and Mary Seacole (1860–1890s)",
+          "act_title": "Professional Nurse Training and Mary Seacole (1860–1890s)"
         }
       ],
       "workbook_stages": [
@@ -3137,7 +3161,9 @@
           "desc": "Between 1800 and 1850, Britain’s Industrial Revolution packed millions of rural workers into factory towns like Manchester, Leeds, Liverpool, and.",
           "connective": "New evidence soon pushed reform further.",
           "prose_hash": "b4d9bdc778",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> Between 1800 and 1850, Britain’s Industrial Revolution packed millions of rural workers into factory towns like Manchester, Leeds, Liverpool, and London. Seeking quick profits near mills, builders crammed rows of cheap <strong>back-to-back housing</strong> sharing three walls. With no back windows or indoor plumbing, families slept on damp straw in dark cellars.</p>\n<p><span class=\"para-ref\">[1.2]</span> Severe <strong>overcrowding</strong> shattered older drains. Twenty or thirty houses often shared one overflowing courtyard toilet built inches from a communal water pump, letting sewage leak invisibly into drinking water. By the 1840s, average life expectancy for a Manchester labourer fell to seventeen years, as typhoid, tuberculosis, and diarrhoea killed half of city children before age five.</p>"
+          "content": "<p><span class=\"para-ref\">[1.1]</span> Between 1800 and 1850, Britain’s Industrial Revolution packed millions of rural workers into factory towns like Manchester, Leeds, Liverpool, and London. Seeking quick profits near mills, builders crammed rows of cheap <strong>back-to-back housing</strong> sharing three walls. With no back windows or indoor plumbing, families slept on damp straw in dark cellars.</p>\n<p><span class=\"para-ref\">[1.2]</span> Severe <strong>overcrowding</strong> shattered older drains. Twenty or thirty houses often shared one overflowing courtyard toilet built inches from a communal water pump, letting sewage leak invisibly into drinking water. By the 1840s, average life expectancy for a Manchester labourer fell to seventeen years, as typhoid, tuberculosis, and diarrhoea killed half of city children before age five.</p>",
+          "theme_heading": "Overcrowding & Back-to-Back Housing",
+          "act_title": "Overcrowding & Back-to-Back Housing"
         },
         {
           "id": "igcse_edexcel_medicine_l3_b2",
@@ -3157,7 +3183,9 @@
           "desc": "In October 1831, a terrifying new killer landed at Sunderland and swept across Britain: cholera .",
           "connective": "New evidence soon pushed reform further.",
           "prose_hash": "a3ceb731ea",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> In October 1831, a terrifying new killer landed at Sunderland and swept across Britain: <strong>cholera</strong>. Violent diarrhoea and vomiting thickened patients’ blood and turned skin ghostly blue, often killing within twenty-four hours. Major <strong>cholera epidemics</strong> struck in 1831–32 (killing over 30,000), 1848–49 (53,000 dead), and 1853–54, terrifying wealthy middle-class streets as well as slums.</p>\n<p><span class=\"para-ref\">[2.2]</span> Even so, early Victorian MPs refused to fund town clean-ups. Most believed fiercely in <strong>laissez-faire attitudes</strong> (\"leave it alone\"), arguing governments should keep taxes low, leave landlords and private water firms untouched, and let the poor help themselves. Before 1867, only wealthy property-owners could vote, making MPs reluctant to raise local rates for slum sewers.</p>"
+          "content": "<p><span class=\"para-ref\">[2.1]</span> In October 1831, a terrifying new killer landed at Sunderland and swept across Britain: <strong>cholera</strong>. Violent diarrhoea and vomiting thickened patients’ blood and turned skin ghostly blue, often killing within twenty-four hours. Major <strong>cholera epidemics</strong> struck in 1831–32 (killing over 30,000), 1848–49 (53,000 dead), and 1853–54, terrifying wealthy middle-class streets as well as slums.</p>\n<p><span class=\"para-ref\">[2.2]</span> Even so, early Victorian MPs refused to fund town clean-ups. Most believed fiercely in <strong>laissez-faire attitudes</strong> (\"leave it alone\"), arguing governments should keep taxes low, leave landlords and private water firms untouched, and let the poor help themselves. Before 1867, only wealthy property-owners could vote, making MPs reluctant to raise local rates for slum sewers.</p>",
+          "theme_heading": "Cholera Epidemics & Laissez-Faire Attitudes",
+          "act_title": "Cholera Epidemics & Laissez-Faire Attitudes"
         },
         {
           "id": "igcse_edexcel_medicine_l3_b3",
@@ -3177,7 +3205,9 @@
           "desc": "The first blow against laissez-faire came from civil servant Edwin Chadwick .",
           "connective": "New evidence soon pushed reform further.",
           "prose_hash": "73539ca1e1",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> The first blow against laissez-faire came from civil servant <strong>Edwin Chadwick</strong>. Sending doctors into slums, Chadwick used grim statistics in his bestselling 1842 <em>Report</em> to prove dirty slums caused disease and early deaths among breadwinners. Losing young fathers pushed widows and orphans onto expensive workhouse poor rates.</p>\n<p><span class=\"para-ref\">[3.2]</span> Shrewdly, Chadwick appealed to taxpayers’ wallets too. Building glazed clay sewers, clean water supplies, and rubbish collections would cut illness and save taxpayers money. Although Chadwick wrongly blamed miasma rather than germs, his clean-water remedy worked.</p>"
+          "content": "<p><span class=\"para-ref\">[3.1]</span> The first blow against laissez-faire came from civil servant <strong>Edwin Chadwick</strong>. Sending doctors into slums, Chadwick used grim statistics in his bestselling 1842 <em>Report</em> to prove dirty slums caused disease and early deaths among breadwinners. Losing young fathers pushed widows and orphans onto expensive workhouse poor rates.</p>\n<p><span class=\"para-ref\">[3.2]</span> Shrewdly, Chadwick appealed to taxpayers’ wallets too. Building glazed clay sewers, clean water supplies, and rubbish collections would cut illness and save taxpayers money. Although Chadwick wrongly blamed miasma rather than germs, his clean-water remedy worked.</p>",
+          "theme_heading": "Edwin Chadwick’s 1842 Sanitary Report",
+          "act_title": "Edwin Chadwick’s 1842 Sanitary Report"
         },
         {
           "id": "igcse_edexcel_medicine_l3_b4",
@@ -3197,7 +3227,9 @@
           "desc": "Parliament ignored Chadwick’s 1842 Report until a second deadly cholera wave killed 53,000 Britons in 1848.",
           "connective": "New evidence soon pushed reform further.",
           "prose_hash": "c774bf0b8a",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Parliament ignored Chadwick’s 1842 Report until a second deadly cholera wave killed 53,000 Britons in 1848. Panicked MPs passed the <strong>1848 Public Health Act</strong>, setting up a Central Board of Health led by Chadwick. Councils could now form Local Boards, borrow money, raise rates, and hire Medical Officers to build sewers and clean water pipes.</p>\n<p><span class=\"para-ref\">[4.2]</span> Yet the 1848 Act had one glaring flaw: except in towns with death rates over 23 per 1,000, action stayed <strong>voluntary</strong>. Rate-hating councillors, landlords, and water firms, nicknamed the \"Dirty Party,\" fought fiercely against government meddling. Only 182 towns acted (including Liverpool). When cholera faded in 1854, angry MPs sacked Chadwick and shut the Board down.</p>"
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Parliament ignored Chadwick’s 1842 Report until a second deadly cholera wave killed 53,000 Britons in 1848. Panicked MPs passed the <strong>1848 Public Health Act</strong>, setting up a Central Board of Health led by Chadwick. Councils could now form Local Boards, borrow money, raise rates, and hire Medical Officers to build sewers and clean water pipes.</p>\n<p><span class=\"para-ref\">[4.2]</span> Yet the 1848 Act had one glaring flaw: except in towns with death rates over 23 per 1,000, action stayed <strong>voluntary</strong>. Rate-hating councillors, landlords, and water firms, nicknamed the \"Dirty Party,\" fought fiercely against government meddling. Only 182 towns acted (including Liverpool). When cholera faded in 1854, angry MPs sacked Chadwick and shut the Board down.</p>",
+          "theme_heading": "The 1848 Public Health Act & Its Limits",
+          "act_title": "The 1848 Public Health Act & Its Limits"
         },
         {
           "id": "igcse_edexcel_medicine_l3_b5",
@@ -3266,7 +3298,9 @@
               "image_alt": "Tall gleaming Victorian brass binocular compound microscope with twin angled eyepieces, large focusing wheels, brass specimen stage, and swivelling sub-stage mirror.",
               "caption": "Dr Henry Sutton’s Cholera-Ward Brass Binocular Microscope (1863–1866): Twin brass eyepieces built in London—giving Victorian doctors eyes to defeat miasma."
             }
-          ]
+          ],
+          "theme_heading": "John Snow & the Broad Street Pump (1854)",
+          "act_title": "John Snow & the Broad Street Pump (1854)"
         }
       ],
       "workbook_stages": [
@@ -4527,7 +4561,9 @@
             "placement": "post_stage_5",
             "prose_hash": "f514ddbd24bf"
           },
-          "content": "<p><span class=\"para-ref\">[1.1]</span> Into the 1800s, doctors in <strong>Britain</strong> still struggled to explain <strong>disease and illness</strong>. Before <strong>1861</strong>, most doctors backed <strong>spontaneous generation</strong>. Because tiny germs appeared inside rotting food or flesh, doctors thought the rot itself made the germs, treating germs as an effect of decay rather than its cause.</p><p><span class=\"para-ref\">[1.2]</span> At the same time, city leaders blamed cholera and typhus on foul <strong>miasma</strong> smells rising from cesspits. Thinking bad air poisoned blood, town councils flushed streets with limewash instead of hunting unseen germs, leaving crowded towns helpless when fevers struck.</p>"
+          "content": "<p><span class=\"para-ref\">[1.1]</span> Into the 1800s, doctors in <strong>Britain</strong> still struggled to explain <strong>disease and illness</strong>. Before <strong>1861</strong>, most doctors backed <strong>spontaneous generation</strong>. Because tiny germs appeared inside rotting food or flesh, doctors thought the rot itself made the germs, treating germs as an effect of decay rather than its cause.</p><p><span class=\"para-ref\">[1.2]</span> At the same time, city leaders blamed cholera and typhus on foul <strong>miasma</strong> smells rising from cesspits. Thinking bad air poisoned blood, town councils flushed streets with limewash instead of hunting unseen germs, leaving crowded towns helpless when fevers struck.</p>",
+          "theme_heading": "Spontaneous Generation and Miasma Orthodoxy (c1700–1850s)",
+          "act_title": "Spontaneous Generation and Miasma Orthodoxy (c1700–1850s)"
         },
         {
           "id": "igcse_edexcel_medicine_l4_b2",
@@ -4547,7 +4583,9 @@
           "desc": "That old idea collapsed in 1861 thanks to French chemist Louis Pasteur .",
           "connective": "New evidence soon pushed reform further.",
           "prose_hash": "dc3c687804",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> That old idea collapsed in <strong>1861</strong> thanks to French chemist <strong>Louis Pasteur</strong>. Asked by brewers in Lille why vats of beetroot drink turned sour, Pasteur used microscopes to spot living yeast and spoilage germs growing in the liquid. Heating wine gently, called <strong>pasteurisation</strong>, killed those germs cleanly.</p><p><span class=\"para-ref\">[2.2]</span> To silence critics, Pasteur ran his famous <strong>swan-neck flask</strong> test. Boiling broth killed all germs inside, while curved glass necks let air in yet trapped dust. Snapping a neck let dusty air and decay rush in, proving <strong>Pasteur's Germ Theory</strong> that airborne germs caused rot.</p>"
+          "content": "<p><span class=\"para-ref\">[2.1]</span> That old idea collapsed in <strong>1861</strong> thanks to French chemist <strong>Louis Pasteur</strong>. Asked by brewers in Lille why vats of beetroot drink turned sour, Pasteur used microscopes to spot living yeast and spoilage germs growing in the liquid. Heating wine gently, called <strong>pasteurisation</strong>, killed those germs cleanly.</p><p><span class=\"para-ref\">[2.2]</span> To silence critics, Pasteur ran his famous <strong>swan-neck flask</strong> test. Boiling broth killed all germs inside, while curved glass necks let air in yet trapped dust. Snapping a neck let dusty air and decay rush in, proving <strong>Pasteur's Germ Theory</strong> that airborne germs caused rot.</p>",
+          "theme_heading": "Louis Pasteur and the Germ Theory Breakthrough (1861)",
+          "act_title": "Louis Pasteur and the Germ Theory Breakthrough (1861)"
         },
         {
           "id": "igcse_edexcel_medicine_l4_b3",
@@ -4567,7 +4605,9 @@
           "desc": "Even so, Pasteur's Germ Theory met stubborn resistance for over a decade in Britain.",
           "connective": "New evidence soon pushed reform further.",
           "prose_hash": "b96d8624f3",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Even so, <strong>Pasteur's Germ Theory</strong> met stubborn resistance for over a decade in Britain. Leading London doctor Charlton Bastian defended spontaneous generation, arguing diseases grew inside human tissue. Old-school doctors also ignored Pasteur because he was a chemist studying wine rather than a hospital doctor.</p><p><span class=\"para-ref\">[3.2]</span> Senior British physicians clung to bad-air ideas rather than admit error. Views shifted in the 1870s after physicist <strong>John Tyndall</strong> used light beams to prove dust carried germs. Meanwhile, surgeon <strong>Joseph Lister</strong> cut ward deaths using clean dressings.</p>"
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Even so, <strong>Pasteur's Germ Theory</strong> met stubborn resistance for over a decade in Britain. Leading London doctor Charlton Bastian defended spontaneous generation, arguing diseases grew inside human tissue. Old-school doctors also ignored Pasteur because he was a chemist studying wine rather than a hospital doctor.</p><p><span class=\"para-ref\">[3.2]</span> Senior British physicians clung to bad-air ideas rather than admit error. Views shifted in the 1870s after physicist <strong>John Tyndall</strong> used light beams to prove dust carried germs. Meanwhile, surgeon <strong>Joseph Lister</strong> cut ward deaths using clean dressings.</p>",
+          "theme_heading": "British Medical Scepticism and John Tyndall (1867–1876)",
+          "act_title": "British Medical Scepticism and John Tyndall (1867–1876)"
         },
         {
           "id": "igcse_edexcel_medicine_l4_b4",
@@ -4587,7 +4627,9 @@
           "desc": "While Pasteur proved germs caused rot, Koch's work on microbes linked specific germs to human illnesses.",
           "connective": "New evidence soon pushed reform further.",
           "prose_hash": "eaa3cc11af",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> While Pasteur proved germs caused rot, <strong>Koch's work on microbes</strong> linked specific germs to human illnesses. In <strong>1876</strong>, German country doctor <strong>Robert Koch</strong> tracked anthrax in sheep. Taking pure <strong>anthrax germs</strong> from dead sheep and injecting them into healthy mice proved one specific microbe caused one specific disease.</p><p><span class=\"para-ref\">[4.2]</span> To stop liquid broths mixing together, Koch grew single germ types on <strong>solid agar jelly</strong> inside flat glass dishes. Next, he dyed clear germs with bright <strong>methyl violet</strong> stain so each one stood out clearly under a microscope. His repeatable steps launched modern germ hunting across Europe.</p>"
+          "content": "<p><span class=\"para-ref\">[4.1]</span> While Pasteur proved germs caused rot, <strong>Koch's work on microbes</strong> linked specific germs to human illnesses. In <strong>1876</strong>, German country doctor <strong>Robert Koch</strong> tracked anthrax in sheep. Taking pure <strong>anthrax germs</strong> from dead sheep and injecting them into healthy mice proved one specific microbe caused one specific disease.</p><p><span class=\"para-ref\">[4.2]</span> To stop liquid broths mixing together, Koch grew single germ types on <strong>solid agar jelly</strong> inside flat glass dishes. Next, he dyed clear germs with bright <strong>methyl violet</strong> stain so each one stood out clearly under a microscope. His repeatable steps launched modern germ hunting across Europe.</p>",
+          "theme_heading": "Robert Koch: The Father of Modern Bacteriology (1876–1882)",
+          "act_title": "Robert Koch: The Father of Modern Bacteriology (1876–1882)"
         },
         {
           "id": "igcse_edexcel_medicine_l4_b5",
@@ -4607,7 +4649,9 @@
           "desc": "Armed with solid jelly plates and bright stains, Koch's Berlin team tracked down Europe's deadliest killers.",
           "connective": "This advance shaped medicine by 1948.",
           "prose_hash": "34a0851b75",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Armed with solid jelly plates and bright stains, Koch's Berlin team tracked down Europe's deadliest killers. In <strong>1882</strong>, Koch found the germ causing <strong>tuberculosis</strong>, proving a lung disease that killed one in seven people was spread by infection rather than inherited family weakness.</p><p><span class=\"para-ref\">[5.2]</span> Travelling to Egypt and India in <strong>1883</strong>, Koch found the comma-shaped <strong>cholera germ</strong> in dirty water, proving John Snow right over bad air. By taking clear photos through microscopes, Koch gave visual proof that silenced doubters. Unmasking germs was a triumph, though finding cures still lay ahead.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Armed with solid jelly plates and bright stains, Koch's Berlin team tracked down Europe's deadliest killers. In <strong>1882</strong>, Koch found the germ causing <strong>tuberculosis</strong>, proving a lung disease that killed one in seven people was spread by infection rather than inherited family weakness.</p><p><span class=\"para-ref\">[5.2]</span> Travelling to Egypt and India in <strong>1883</strong>, Koch found the comma-shaped <strong>cholera germ</strong> in dirty water, proving John Snow right over bad air. By taking clear photos through microscopes, Koch gave visual proof that silenced doubters. Unmasking germs was a triumph, though finding cures still lay ahead.</p>",
+          "theme_heading": "Isolating Specific Pathogens: Tuberculosis and Cholera (1882–1883)",
+          "act_title": "Isolating Specific Pathogens: Tuberculosis and Cholera (1882–1883)"
         }
       ],
       "workbook_stages": [
@@ -5801,7 +5845,9 @@
           "desc": "Before 1846 , surgery was a terrifying ordeal because awake patients felt every cut while strong helpers pinned them down.",
           "connective": "New evidence soon pushed reform further.",
           "prose_hash": "54b1adf102",
-          "content": "<p>[1.1] Before 1846, surgery remained a brutal race against agonising pain and fatal shock while strong assistants pinned conscious patients to stained tables. Introducing ether in December 1846 proved unconscious surgery worked, yet harsh fumes caused vomiting and threatened deadly explosions beside open Victorian gas lamps.</p><p>[1.2] Seeking gentler pain relief, Edinburgh doctor James Simpson discovered chloroform in 1847. Despite Hannah Greener’s 1848 overdose and religious doubts, Queen Victoria’s 1853 approval and John Snow’s inhaler spread chloroform widely. Yet deeper cuts using dirty tools soon unleashed deadly infection.</p>"
+          "content": "<p>[1.1] Before 1846, surgery remained a brutal race against agonising pain and fatal shock while strong assistants pinned conscious patients to stained tables. Introducing ether in December 1846 proved unconscious surgery worked, yet harsh fumes caused vomiting and threatened deadly explosions beside open Victorian gas lamps.</p><p>[1.2] Seeking gentler pain relief, Edinburgh doctor James Simpson discovered chloroform in 1847. Despite Hannah Greener’s 1848 overdose and religious doubts, Queen Victoria’s 1853 approval and John Snow’s inhaler spread chloroform widely. Yet deeper cuts using dirty tools soon unleashed deadly infection.</p>",
+          "theme_heading": "Pre-Anaesthetic Surgery: Raw Speed and Agony (c1700–1846)",
+          "act_title": "Pre-Anaesthetic Surgery: Raw Speed and Agony (c1700–1846)"
         },
         {
           "id": "igcse_edexcel_medicine_l5_b2",
@@ -5821,7 +5867,9 @@
           "desc": "Smooth pain relief arrived in November 1847 , when Edinburgh doctor James Young Simpson hunted a gentler gas for childbirth.",
           "connective": "New evidence soon pushed reform further.",
           "prose_hash": "dceb9856d2",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Smooth pain relief arrived in November <strong>1847</strong>, when Edinburgh doctor <strong>James Young Simpson</strong> hunted a gentler gas for childbirth. Testing bottled liquids after dinner with two friends, Simpson breathed <strong>chloroform</strong> fumes and woke up under the dining table, thrilled by how fast and calmly it worked.</p><p><span class=\"para-ref\">[2.2]</span> Early <strong>anaesthetics</strong> still faced fierce doubts across Britain. Doctors feared deadly heart overdoses after fifteen-year-old Hannah Greener died in 1848, while priests claimed easing birth pain broke God's Bible curse. Doubt faded in 1853 when <strong>Queen Victoria</strong> used chloroform with <strong>Dr John Snow</strong> during Prince Leopold's birth.</p>"
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Smooth pain relief arrived in November <strong>1847</strong>, when Edinburgh doctor <strong>James Young Simpson</strong> hunted a gentler gas for childbirth. Testing bottled liquids after dinner with two friends, Simpson breathed <strong>chloroform</strong> fumes and woke up under the dining table, thrilled by how fast and calmly it worked.</p><p><span class=\"para-ref\">[2.2]</span> Early <strong>anaesthetics</strong> still faced fierce doubts across Britain. Doctors feared deadly heart overdoses after fifteen-year-old Hannah Greener died in 1848, while priests claimed easing birth pain broke God's Bible curse. Doubt faded in 1853 when <strong>Queen Victoria</strong> used chloroform with <strong>Dr John Snow</strong> during Prince Leopold's birth.</p>",
+          "theme_heading": "James Simpson and the Discovery of Chloroform (1847)",
+          "act_title": "James Simpson and the Discovery of Chloroform (1847)"
         },
         {
           "id": "igcse_edexcel_medicine_l5_b3",
@@ -5841,7 +5889,9 @@
           "desc": "Strangely, beating pain brought the Black Period of Surgery between 1847 and 1865 .",
           "connective": "New evidence soon pushed reform further.",
           "prose_hash": "f85fcd8fa6",
-          "content": "<p>[3.1] Strangely, anaesthetics triggered the <strong>Black Period of Surgery</strong> between 1847 and 1865. Freed from patients screaming in agony, surgeons attempted longer, deeper operations inside bodies without washing hands or boiling knives. Stiff, blood-caked coats remained proud symbols of hard-won Victorian hospital experience.</p><p>[3.2] Carrying invisible microbes deep inside open wounds caused relentless <strong>hospital gangrene</strong> and blood poisoning. Mortality soared near fifty per cent on crowded surgical wards. Pain relief alone could never make operations safe until Joseph Lister tackled post-operative infection.</p>"
+          "content": "<p>[3.1] Strangely, anaesthetics triggered the <strong>Black Period of Surgery</strong> between 1847 and 1865. Freed from patients screaming in agony, surgeons attempted longer, deeper operations inside bodies without washing hands or boiling knives. Stiff, blood-caked coats remained proud symbols of hard-won Victorian hospital experience.</p><p>[3.2] Carrying invisible microbes deep inside open wounds caused relentless <strong>hospital gangrene</strong> and blood poisoning. Mortality soared near fifty per cent on crowded surgical wards. Pain relief alone could never make operations safe until Joseph Lister tackled post-operative infection.</p>",
+          "theme_heading": "The Black Period of Surgery: Sepsis and Gangrene (1847–1865)",
+          "act_title": "The Black Period of Surgery: Sepsis and Gangrene (1847–1865)"
         },
         {
           "id": "igcse_edexcel_medicine_l5_b4",
@@ -5861,7 +5911,9 @@
           "desc": "Surgery turned a corner in 1865 under Scottish surgeon Joseph Lister at Glasgow Royal Infirmary, showing the combined impact of anaesthetics and.",
           "connective": "New evidence soon pushed reform further.",
           "prose_hash": "3756d3749a",
-          "content": "<p>[4.1] In 1865 Glasgow surgeon <strong>Joseph Lister</strong> connected Louis Pasteur’s 1861 Germ Theory with carbolic acid used to deodorise town sewage. Wrapping eleven-year-old Jamie Greenlees’s crushed compound fracture in carbolic-soaked lint healed the boy cleanly without amputation, launching revolutionary <strong>carbolic acid antiseptics</strong> across surgical wards.</p><p>[4.2] Lister soaked instruments, washed hands, and misted operating air with carbolic spray, slashing ward deaths from 46% to 15% by 1867. Yet Lister met fierce <strong>opposition</strong>: foul fumes cracked hands, rivals disliked slower routines, and senior doctors doubted invisible germs until Koch proved wound sepsis in 1878.</p>"
+          "content": "<p>[4.1] In 1865 Glasgow surgeon <strong>Joseph Lister</strong> connected Louis Pasteur’s 1861 Germ Theory with carbolic acid used to deodorise town sewage. Wrapping eleven-year-old Jamie Greenlees’s crushed compound fracture in carbolic-soaked lint healed the boy cleanly without amputation, launching revolutionary <strong>carbolic acid antiseptics</strong> across surgical wards.</p><p>[4.2] Lister soaked instruments, washed hands, and misted operating air with carbolic spray, slashing ward deaths from 46% to 15% by 1867. Yet Lister met fierce <strong>opposition</strong>: foul fumes cracked hands, rivals disliked slower routines, and senior doctors doubted invisible germs until Koch proved wound sepsis in 1878.</p>",
+          "theme_heading": "Joseph Lister and the Carbolic Acid Spray (1865–1870s)",
+          "act_title": "Joseph Lister and the Carbolic Acid Spray (1865–1870s)"
         },
         {
           "id": "igcse_edexcel_medicine_l5_b5",
@@ -5912,7 +5964,9 @@
             "continuity_anchor": "Across fifty years, each surgical breakthrough faced intense medical doubt until practical survival results overcame older Victorian theatre habits.",
             "discussion_prompt": "Why did James Simpson’s breakthrough against pain accidentally make surgery more deadly before Joseph Lister introduced antiseptics?",
             "prose_hash": "2977b4db7881"
-          }
+          },
+          "theme_heading": "From Antiseptic to Aseptic Surgery (1880s–1890s)",
+          "act_title": "From Antiseptic to Aseptic Surgery (1880s–1890s)"
         }
       ],
       "workbook_stages": [
@@ -7106,7 +7160,9 @@
           "desc": "In 1860, most British doctors still blamed sickness on miasma (bad smells) or spontaneous generation , the mistaken belief that rotting food or.",
           "connective": "New evidence soon pushed reform further.",
           "prose_hash": "5d3098dc01",
-          "content": "<p>[1.1] Once Pasteur’s Germ Theory and Koch’s bacteriology revealed specific microbes, rival French and German teams raced to stop disease before infection struck. In 1879, Pasteur’s assistant Charles Chamberland accidentally left chicken cholera cultures out over summer; weakened germs safely trained birds’ bodies against lethal future doses.</p><p>[1.2] Turning that lucky clue into science, Pasteur produced <strong>vaccines</strong> against anthrax in 1881 and deadly rabies in 1885, saving nine-year-old Joseph Meister. In Britain, army scientist <strong>Almroth Wright</strong> developed an 1896 typhoid vaccine, protecting thousands of troops fighting abroad from fatal fever outbreaks.</p>"
+          "content": "<p>[1.1] Once Pasteur’s Germ Theory and Koch’s bacteriology revealed specific microbes, rival French and German teams raced to stop disease before infection struck. In 1879, Pasteur’s assistant Charles Chamberland accidentally left chicken cholera cultures out over summer; weakened germs safely trained birds’ bodies against lethal future doses.</p><p>[1.2] Turning that lucky clue into science, Pasteur produced <strong>vaccines</strong> against anthrax in 1881 and deadly rabies in 1885, saving nine-year-old Joseph Meister. In Britain, army scientist <strong>Almroth Wright</strong> developed an 1896 typhoid vaccine, protecting thousands of troops fighting abroad from fatal fever outbreaks.</p>",
+          "theme_heading": "Louis Pasteur’s Germ Theory (1861)",
+          "act_title": "Louis Pasteur’s Germ Theory (1861)"
         },
         {
           "id": "igcse_edexcel_medicine_l6_b2",
@@ -7126,7 +7182,9 @@
           "desc": "Pasteur proved germs caused decay, yet had not linked single microbes to specific human illnesses.",
           "connective": "New evidence soon pushed reform further.",
           "prose_hash": "92c9b24fb2",
-          "content": "<p>[2.1] Physics and laboratory biology solved two more barriers beside germs. In 1895, German physicist <strong>Wilhelm Röntgen</strong> discovered mysterious rays capable of photographing human bones inside living flesh without cutting skin. Hospitals quickly installed <strong>X-rays</strong> to locate bullets, needles, and complex bone fractures before surgery began.</p><p>[2.2] Simultaneously, blood loss still killed surgical patients because random transfusions frequently clotted fatally inside veins. In 1901, Austrian doctor <strong>Karl Landsteiner</strong> discovered distinct ABO <strong>blood groups</strong>—A, B, AB, and O. Explaining why mismatched blood clumped unlocked safe matched transfusions inside operating theatres.</p>"
+          "content": "<p>[2.1] Physics and laboratory biology solved two more barriers beside germs. In 1895, German physicist <strong>Wilhelm Röntgen</strong> discovered mysterious rays capable of photographing human bones inside living flesh without cutting skin. Hospitals quickly installed <strong>X-rays</strong> to locate bullets, needles, and complex bone fractures before surgery began.</p><p>[2.2] Simultaneously, blood loss still killed surgical patients because random transfusions frequently clotted fatally inside veins. In 1901, Austrian doctor <strong>Karl Landsteiner</strong> discovered distinct ABO <strong>blood groups</strong>—A, B, AB, and O. Explaining why mismatched blood clumped unlocked safe matched transfusions inside operating theatres.</p>",
+          "theme_heading": "Robert Koch’s Microbe Hunting (Anthrax, TB, Cholera)",
+          "act_title": "Robert Koch’s Microbe Hunting (Anthrax, TB, Cholera)"
         },
         {
           "id": "igcse_edexcel_medicine_l6_b3",
@@ -7146,7 +7204,9 @@
           "desc": "Spurred by Koch, Pasteur raced to turn microbe hunting into cures while state rivalry funded both labs.",
           "connective": "New evidence soon pushed reform further.",
           "prose_hash": "734c58855a",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Spurred by Koch, Pasteur raced to turn microbe hunting into cures while state rivalry funded both labs. In 1879, assistant Charles Chamberland left chicken cholera germs out over summer. Aged, weakened microbes trained birds’ bodies against lethal doses, explaining Jenner’s 1796 vaccine and yielding vaccines for anthrax (1881) and rabies (1885).</p>\n<p><span class=\"para-ref\">[3.2]</span> In Britain, leading doctor Henry Bastian defended spontaneous generation throughout the 1870s. Slowly, lectures by physicist <strong>John Tyndall</strong>, Joseph Lister’s survival numbers, and Koch’s 1882 TB proof converted British doctors. By the 1890s, <strong>British vaccines</strong> and antitoxins, like Almroth Wright’s 1896 typhoid vaccine, saved thousands of lives.</p>"
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Spurred by Koch, Pasteur raced to turn microbe hunting into cures while state rivalry funded both labs. In 1879, assistant Charles Chamberland left chicken cholera germs out over summer. Aged, weakened microbes trained birds’ bodies against lethal doses, explaining Jenner’s 1796 vaccine and yielding vaccines for anthrax (1881) and rabies (1885).</p>\n<p><span class=\"para-ref\">[3.2]</span> In Britain, leading doctor Henry Bastian defended spontaneous generation throughout the 1870s. Slowly, lectures by physicist <strong>John Tyndall</strong>, Joseph Lister’s survival numbers, and Koch’s 1882 TB proof converted British doctors. By the 1890s, <strong>British vaccines</strong> and antitoxins, like Almroth Wright’s 1896 typhoid vaccine, saved thousands of lives.</p>",
+          "theme_heading": "New Vaccines & Acceptance in Britain",
+          "act_title": "New Vaccines & Acceptance in Britain"
         },
         {
           "id": "igcse_edexcel_medicine_l6_b4",
@@ -7166,7 +7226,9 @@
           "desc": "Vaccines stopped future illness, yet doctors still lacked medicines to cure patients already infected.",
           "connective": "New evidence soon pushed reform further.",
           "prose_hash": "b411674f17",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Vaccines stopped future illness, yet doctors still lacked medicines to cure patients already infected. German scientist <strong>Paul Ehrlich</strong>, a former colleague of Robert Koch, saw industrial dyes latch onto specific microbes while leaving healthy cells untouched. He imagined chemical <strong>\"magic bullets\"</strong> that would hunt a single killer germ inside the bloodstream without harming human tissue.</p>\n<p><span class=\"para-ref\">[4.2]</span> Testing hundreds of arsenic compounds against the deadly sexual infection <strong>syphilis</strong>, Ehrlich’s team suffered 605 failures. In 1909, Japanese bacteriologist <strong>Sahachiro Hata</strong> joined the lab, re-tested compound 606, and proved it cured syphilis completely. Named <strong>Salvarsan 606</strong>, it became medicine’s first targeted chemical cure, though dangerous arsenic side-effects demanded tiny, careful doses.</p>"
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Vaccines stopped future illness, yet doctors still lacked medicines to cure patients already infected. German scientist <strong>Paul Ehrlich</strong>, a former colleague of Robert Koch, saw industrial dyes latch onto specific microbes while leaving healthy cells untouched. He imagined chemical <strong>\"magic bullets\"</strong> that would hunt a single killer germ inside the bloodstream without harming human tissue.</p>\n<p><span class=\"para-ref\">[4.2]</span> Testing hundreds of arsenic compounds against the deadly sexual infection <strong>syphilis</strong>, Ehrlich’s team suffered 605 failures. In 1909, Japanese bacteriologist <strong>Sahachiro Hata</strong> joined the lab, re-tested compound 606, and proved it cured syphilis completely. Named <strong>Salvarsan 606</strong>, it became medicine’s first targeted chemical cure, though dangerous arsenic side-effects demanded tiny, careful doses.</p>",
+          "theme_heading": "Paul Ehrlich & the First Magic Bullet",
+          "act_title": "Paul Ehrlich & the First Magic Bullet"
         },
         {
           "id": "igcse_edexcel_medicine_l6_b5",
@@ -7211,7 +7273,9 @@
             ],
             "prose_hash": "eaff8a19b5ce"
           },
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Germ Theory was the biggest scientific turning point in British medical history. Within forty years, Pasteur, Koch, and Ehrlich overturned two thousand years of Four Humours, bad smells, and spontaneous generation. Knowing exact microbes transformed surgery through Lister and aseptic theatres, justified clean-water laws, and delivered vaccines against anthrax, rabies, and typhoid.</p>\n<p><span class=\"para-ref\">[5.2]</span> Yet crucial limits remained by 1910. Spotting a germ did not guarantee a safe cure. Salvarsan 606 targeted syphilis alone and risked arsenic poisoning, while viruses were too small for optical microscopes. Thousands still died from TB, pneumonia, and blood poisoning. Safe cures awaited <strong>Prontosil</strong> (1932) and penicillin in the 1940s.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Germ Theory was the biggest scientific turning point in British medical history. Within forty years, Pasteur, Koch, and Ehrlich overturned two thousand years of Four Humours, bad smells, and spontaneous generation. Knowing exact microbes transformed surgery through Lister and aseptic theatres, justified clean-water laws, and delivered vaccines against anthrax, rabies, and typhoid.</p>\n<p><span class=\"para-ref\">[5.2]</span> Yet crucial limits remained by 1910. Spotting a germ did not guarantee a safe cure. Salvarsan 606 targeted syphilis alone and risked arsenic poisoning, while viruses were too small for optical microscopes. Thousands still died from TB, pneumonia, and blood poisoning. Safe cures awaited <strong>Prontosil</strong> (1932) and penicillin in the 1940s.</p>",
+          "theme_heading": "Why Germ Theory Was a Turning Point — & Its Limits",
+          "act_title": "Why Germ Theory Was a Turning Point — & Its Limits"
         }
       ],
       "workbook_stages": [
@@ -8439,7 +8503,9 @@
           "desc": "What fifty thousand poor cholera deaths failed to achieve, one scorching London summer forced in days.",
           "connective": "New evidence soon pushed reform further.",
           "prose_hash": "09b62bf304",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> What fifty thousand poor cholera deaths failed to achieve, one scorching London summer forced in days. By 1858, new flushing toilets had poured millions of gallons of raw sewage straight into the River Thames. In July’s blazing heatwave, falling river levels baked foul banks of sewage mud right outside Parliament, creating London’s <strong>Great Stink (1858)</strong>.</p>\n<p><span class=\"para-ref\">[1.2]</span> Clerks soaked Westminster’s curtains in chloride of lime to hide the stench. Still, MPs fled debates clutching handkerchiefs while Chancellor Benjamin Disraeli called the river a \"Stygian pool.\" <em>Punch</em> published its stinging <em>Father Thames</em> cartoon introducing Diphtheria, Scrofula, and Cholera. Fearing lethal miasma inside Westminster, MPs rushed through £3 million in eighteen days to build London sewers.</p>"
+          "content": "<p><span class=\"para-ref\">[1.1]</span> What fifty thousand poor cholera deaths failed to achieve, one scorching London summer forced in days. By 1858, new flushing toilets had poured millions of gallons of raw sewage straight into the River Thames. In July’s blazing heatwave, falling river levels baked foul banks of sewage mud right outside Parliament, creating London’s <strong>Great Stink (1858)</strong>.</p>\n<p><span class=\"para-ref\">[1.2]</span> Clerks soaked Westminster’s curtains in chloride of lime to hide the stench. Still, MPs fled debates clutching handkerchiefs while Chancellor Benjamin Disraeli called the river a \"Stygian pool.\" <em>Punch</em> published its stinging <em>Father Thames</em> cartoon introducing Diphtheria, Scrofula, and Cholera. Fearing lethal miasma inside Westminster, MPs rushed through £3 million in eighteen days to build London sewers.</p>",
+          "theme_heading": "The Great Stink of London (1858)",
+          "act_title": "The Great Stink of London (1858)"
         },
         {
           "id": "igcse_edexcel_medicine_l7_b2",
@@ -8459,7 +8525,9 @@
           "desc": "Parliament handed the project to chief engineer Joseph Bazalgette of the Metropolitan Board of Works.",
           "connective": "New evidence soon pushed reform further.",
           "prose_hash": "3935930999",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Parliament handed the project to chief engineer <strong>Joseph Bazalgette</strong> of the Metropolitan Board of Works. Bazalgette built a gravity-fed <strong>London sewer network</strong> using 318 million bricks and Portland cement. Navvies dug 1,100 miles of drains feeding 83 miles of oval tunnels hidden beneath the new Victoria, Albert, and Chelsea Embankments.</p>\n<p><span class=\"para-ref\">[2.2]</span> Steam pumping stations at <strong>Abbey Mills</strong> and <strong>Crossness</strong> lifted sewage eastwards so tides swept waste safely out to sea. Bazalgette had the foresight to build tunnels twice as wide as 1858 experts demanded, so London still uses them today. After an 1866 East End outbreak, cholera never returned to London.</p>"
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Parliament handed the project to chief engineer <strong>Joseph Bazalgette</strong> of the Metropolitan Board of Works. Bazalgette built a gravity-fed <strong>London sewer network</strong> using 318 million bricks and Portland cement. Navvies dug 1,100 miles of drains feeding 83 miles of oval tunnels hidden beneath the new Victoria, Albert, and Chelsea Embankments.</p>\n<p><span class=\"para-ref\">[2.2]</span> Steam pumping stations at <strong>Abbey Mills</strong> and <strong>Crossness</strong> lifted sewage eastwards so tides swept waste safely out to sea. Bazalgette had the foresight to build tunnels twice as wide as 1858 experts demanded, so London still uses them today. After an 1866 East End outbreak, cholera never returned to London.</p>",
+          "theme_heading": "Joseph Bazalgette’s London Sewer Network",
+          "act_title": "Joseph Bazalgette’s London Sewer Network"
         },
         {
           "id": "igcse_edexcel_medicine_l7_b3",
@@ -8479,7 +8547,9 @@
           "desc": "Even as Bazalgette transformed London, most northern industrial towns lacked compulsory hygiene rules.",
           "connective": "New evidence soon pushed reform further.",
           "prose_hash": "d41e09e6d1",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Even as Bazalgette transformed London, most northern industrial towns lacked compulsory hygiene rules. Two major forces broke the deadlock in the 1860s. First, <strong>Louis Pasteur’s Germ Theory (1861)</strong> proved sewage carried deadly microbes, silencing critics who dismissed clean water as an expensive fad.</p>\n<p><span class=\"para-ref\">[3.2]</span> Second, political democracy forced Parliament to listen. The <strong>1867 Reform Act</strong> doubled Britain’s voters by giving the ballot to over one million new urban working-class men. Needing working-class votes, rival parties had to promise clean cities and make bold sanitary pledges for better housing and water.</p>"
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Even as Bazalgette transformed London, most northern industrial towns lacked compulsory hygiene rules. Two major forces broke the deadlock in the 1860s. First, <strong>Louis Pasteur’s Germ Theory (1861)</strong> proved sewage carried deadly microbes, silencing critics who dismissed clean water as an expensive fad.</p>\n<p><span class=\"para-ref\">[3.2]</span> Second, political democracy forced Parliament to listen. The <strong>1867 Reform Act</strong> doubled Britain’s voters by giving the ballot to over one million new urban working-class men. Needing working-class votes, rival parties had to promise clean cities and make bold sanitary pledges for better housing and water.</p>",
+          "theme_heading": "Germ Theory & the 1867 Reform Act",
+          "act_title": "Germ Theory & the 1867 Reform Act"
         },
         {
           "id": "igcse_edexcel_medicine_l7_b4",
@@ -8499,7 +8569,9 @@
           "desc": "Winning the 1874 election on sanitary reform, Conservative Prime Minister Benjamin Disraeli passed the compulsory 1875 Public Health Act .",
           "connective": "New evidence soon pushed reform further.",
           "prose_hash": "9d8c792154",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Winning the 1874 election on sanitary reform, Conservative Prime Minister <strong>Benjamin Disraeli</strong> passed the <strong>compulsory 1875 Public Health Act</strong>. Unlike 1848’s voluntary rules, this Act was legally compulsory on every British council. Councils had to provide piped water, sewers, lit streets, rubbish collection, public toilets, and lodging checks.</p>\n<p><span class=\"para-ref\">[4.2]</span> Every council also had to appoint a <strong>Medical Officer of Health</strong> and sanitary inspectors permanently. Disraeli added two companion laws in 1875. The <strong>Artisans’ Dwellings Act</strong> let councils clear slums, as Mayor Joseph Chamberlain did in Birmingham. Meanwhile, the Sale of <strong>Food and Drugs Act</strong> banned chalk in bread and watered milk. Alongside clean water and drains, the 1875 Artisans’ Dwellings Act also began urban <strong>slum clearance</strong>.</p>"
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Winning the 1874 election on sanitary reform, Conservative Prime Minister <strong>Benjamin Disraeli</strong> passed the <strong>compulsory 1875 Public Health Act</strong>. Unlike 1848’s voluntary rules, this Act was legally compulsory on every British council. Councils had to provide piped water, sewers, lit streets, rubbish collection, public toilets, and lodging checks.</p>\n<p><span class=\"para-ref\">[4.2]</span> Every council also had to appoint a <strong>Medical Officer of Health</strong> and sanitary inspectors permanently. Disraeli added two companion laws in 1875. The <strong>Artisans’ Dwellings Act</strong> let councils clear slums, as Mayor Joseph Chamberlain did in Birmingham. Meanwhile, the Sale of <strong>Food and Drugs Act</strong> banned chalk in bread and watered milk. Alongside clean water and drains, the 1875 Artisans’ Dwellings Act also began urban <strong>slum clearance</strong>.</p>",
+          "theme_heading": "The Compulsory 1875 Public Health Act",
+          "act_title": "The Compulsory 1875 Public Health Act"
         },
         {
           "id": "igcse_edexcel_medicine_l7_b5",
@@ -8552,7 +8624,9 @@
             "placement": "post_stage_5",
             "prose_hash": "1c98211d0fe3"
           },
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Together, Disraeli’s 1875 laws marked the decisive <strong>end of laissez-faire</strong> in public health. Parliament accepted that protecting citizens from deadly disease mattered more than landlords’ freedom to rent slums or dodge rates. Over twenty-five years, councils built reservoirs, piped clean water into poor streets, paved alleys, and replaced overflowing cesspits with flushed sewers.</p>\n<p><span class=\"para-ref\">[5.2]</span> Results were dramatic. Cholera vanished from Britain permanently, typhoid and scarlet fever fell fast, and average life expectancy climbed from forty in 1850 to nearly fifty by 1900. Yet clean streets could not solve poverty, hunger, or high medical bills—setting the stage for twentieth-century social surveys, Liberal reforms, and the NHS.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Together, Disraeli’s 1875 laws marked the decisive <strong>end of laissez-faire</strong> in public health. Parliament accepted that protecting citizens from deadly disease mattered more than landlords’ freedom to rent slums or dodge rates. Over twenty-five years, councils built reservoirs, piped clean water into poor streets, paved alleys, and replaced overflowing cesspits with flushed sewers.</p>\n<p><span class=\"para-ref\">[5.2]</span> Results were dramatic. Cholera vanished from Britain permanently, typhoid and scarlet fever fell fast, and average life expectancy climbed from forty in 1850 to nearly fifty by 1900. Yet clean streets could not solve poverty, hunger, or high medical bills—setting the stage for twentieth-century social surveys, Liberal reforms, and the NHS.</p>",
+          "theme_heading": "The End of Laissez-Faire & Turning Point",
+          "act_title": "The End of Laissez-Faire & Turning Point"
         }
       ],
       "workbook_stages": [
@@ -9808,7 +9882,9 @@
             ],
             "discussion_prompt": "Which alarmed British politicians more by 1906: moral concern over Booth and Rowntree’s poverty figures or Boer War defence fears?",
             "prose_hash": "664c260ead04"
-          }
+          },
+          "theme_heading": "Booth, Rowntree & the Boer War Crisis",
+          "act_title": "Booth, Rowntree & the Boer War Crisis"
         },
         {
           "id": "igcse_edexcel_medicine_l8_b2",
@@ -9828,7 +9904,9 @@
           "desc": "Winning a 1906 election landslide amid rising Labour pressure, New Liberals David Lloyd George and Winston Churchill passed the Liberal Social.",
           "connective": "New evidence soon pushed reform further.",
           "prose_hash": "e5b571cc2d",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Winning a 1906 election landslide amid rising Labour pressure, New Liberals <strong>David Lloyd George</strong> and Winston Churchill passed the <strong>Liberal Social Reforms (1906–11)</strong>. First they helped children. The <strong>1906 Free School Meals</strong> Act let councils feed hungry pupils, serving 14 million meals yearly by 1914. Next came <strong>1907 School Medical Inspections</strong> and free clinics in 1912.</p>\n<p><span class=\"para-ref\">[2.2]</span> Next, Liberals rescued older workers from grim workhouses. The <strong>1908 Old Age Pensions Act</strong> paid five shillings weekly to poor Britons aged over seventy, or seven shillings and sixpence for couples. Land taxes in Lloyd George’s 1909 \"People’s Budget\" paid for the scheme. Though many died before seventy, pensions broke decisively with laissez-faire.</p>"
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Winning a 1906 election landslide amid rising Labour pressure, New Liberals <strong>David Lloyd George</strong> and Winston Churchill passed the <strong>Liberal Social Reforms (1906–11)</strong>. First they helped children. The <strong>1906 Free School Meals</strong> Act let councils feed hungry pupils, serving 14 million meals yearly by 1914. Next came <strong>1907 School Medical Inspections</strong> and free clinics in 1912.</p>\n<p><span class=\"para-ref\">[2.2]</span> Next, Liberals rescued older workers from grim workhouses. The <strong>1908 Old Age Pensions Act</strong> paid five shillings weekly to poor Britons aged over seventy, or seven shillings and sixpence for couples. Land taxes in Lloyd George’s 1909 \"People’s Budget\" paid for the scheme. Though many died before seventy, pensions broke decisively with laissez-faire.</p>",
+          "theme_heading": "Liberal Reforms: School Meals & Pensions",
+          "act_title": "Liberal Reforms: School Meals & Pensions"
         },
         {
           "id": "igcse_edexcel_medicine_l8_b3",
@@ -9848,7 +9926,9 @@
           "desc": "In 1911, Lloyd George launched his boldest measure: the 1911 National Insurance Act .",
           "connective": "New evidence soon pushed reform further.",
           "prose_hash": "76739cbf25",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> In 1911, Lloyd George launched his boldest measure: the <strong>1911 National Insurance Act</strong>. Promoted as \"ninepence for fourpence,\" it covered workers earning under £160 yearly. Each week the worker paid 4d, the employer 3d, and the state 2d. Sick workers received ten shillings weekly for twenty-six weeks, maternity pay, and free doctor visits.</p>\n<p><span class=\"para-ref\">[3.2]</span> Yet 1911 National Insurance stopped well short of healthcare for all. Covering only insured male workers, it left wives, children, and elderly relatives paying hefty doctors’ fees. Hospital treatment, spectacles, and dental care were excluded, while unemployment pay covered seven trades briefly. During the 1930s Depression, millions still suffered untreated illness.</p>"
+          "content": "<p><span class=\"para-ref\">[3.1]</span> In 1911, Lloyd George launched his boldest measure: the <strong>1911 National Insurance Act</strong>. Promoted as \"ninepence for fourpence,\" it covered workers earning under £160 yearly. Each week the worker paid 4d, the employer 3d, and the state 2d. Sick workers received ten shillings weekly for twenty-six weeks, maternity pay, and free doctor visits.</p>\n<p><span class=\"para-ref\">[3.2]</span> Yet 1911 National Insurance stopped well short of healthcare for all. Covering only insured male workers, it left wives, children, and elderly relatives paying hefty doctors’ fees. Hospital treatment, spectacles, and dental care were excluded, while unemployment pay covered seven trades briefly. During the 1930s Depression, millions still suffered untreated illness.</p>",
+          "theme_heading": "The 1911 National Insurance Act & Its Limits",
+          "act_title": "The 1911 National Insurance Act & Its Limits"
         },
         {
           "id": "igcse_edexcel_medicine_l8_b4",
@@ -9868,7 +9948,9 @@
           "desc": "The Second World War (1939–1945) weakened old class divisions and reshaped changing expectations of state welfare .",
           "connective": "New evidence soon pushed reform further.",
           "prose_hash": "db39ac640e",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> The <strong>Second World War</strong> (1939–1945) weakened old class divisions and reshaped <strong>changing expectations of state welfare</strong>. In September 1939, over 1.5 million city children were evacuated to rural villages. Wealthier country hosts were horrified to see city youngsters arriving barefoot, underfed, infested with lice, and bow-legged from rickets, exposing hidden slum poverty nationwide.</p>\n<p><span class=\"para-ref\">[4.2]</span> Total war also proved bold state planning worked. Fair food rationing with free cod-liver oil and orange juice actually improved poorer children’s health. Meanwhile, Britain’s <strong>Emergency Medical Service (EMS)</strong> united hospitals to treat Blitz casualties free. Having endured bombs and rationing together, citizens across all classes demanded a healthier, fairer post-war country.</p>"
+          "content": "<p><span class=\"para-ref\">[4.1]</span> The <strong>Second World War</strong> (1939–1945) weakened old class divisions and reshaped <strong>changing expectations of state welfare</strong>. In September 1939, over 1.5 million city children were evacuated to rural villages. Wealthier country hosts were horrified to see city youngsters arriving barefoot, underfed, infested with lice, and bow-legged from rickets, exposing hidden slum poverty nationwide.</p>\n<p><span class=\"para-ref\">[4.2]</span> Total war also proved bold state planning worked. Fair food rationing with free cod-liver oil and orange juice actually improved poorer children’s health. Meanwhile, Britain’s <strong>Emergency Medical Service (EMS)</strong> united hospitals to treat Blitz casualties free. Having endured bombs and rationing together, citizens across all classes demanded a healthier, fairer post-war country.</p>",
+          "theme_heading": "Impact of the Second World War on Welfare",
+          "act_title": "Impact of the Second World War on Welfare"
         },
         {
           "id": "igcse_edexcel_medicine_l8_b5",
@@ -9888,7 +9970,9 @@
           "desc": "In December 1942, civil servant Sir William Beveridge published the 1942 Beveridge Report .",
           "connective": "This advance shaped medicine by 1948.",
           "prose_hash": "30b5fd82e5",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> In December 1942, civil servant <strong>Sir William Beveridge</strong> published the <strong>1942 Beveridge Report</strong>. Queuing Britons bought over 600,000 copies, and summaries were read to Allied soldiers overseas. Beveridge declared Britain must defeat <strong>Five Giants</strong> blocking progress: Want (poverty), Disease, Ignorance, Squalor (bad housing), and Idleness (unemployment).</p>\n<p><span class=\"para-ref\">[5.2]</span> To conquer Disease and Want for good, Beveridge designed a \"cradle to the grave\" welfare system funded by weekly National Insurance taxes. It promised family allowances, pensions, decent housing, and full employment, anchored by a free <strong>National Health Service</strong> open to everyone. Promising to deliver Beveridge’s plan quickly, Clement Attlee’s Labour Party won the 1945 election.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> In December 1942, civil servant <strong>Sir William Beveridge</strong> published the <strong>1942 Beveridge Report</strong>. Queuing Britons bought over 600,000 copies, and summaries were read to Allied soldiers overseas. Beveridge declared Britain must defeat <strong>Five Giants</strong> blocking progress: Want (poverty), Disease, Ignorance, Squalor (bad housing), and Idleness (unemployment).</p>\n<p><span class=\"para-ref\">[5.2]</span> To conquer Disease and Want for good, Beveridge designed a \"cradle to the grave\" welfare system funded by weekly National Insurance taxes. It promised family allowances, pensions, decent housing, and full employment, anchored by a free <strong>National Health Service</strong> open to everyone. Promising to deliver Beveridge’s plan quickly, Clement Attlee’s Labour Party won the 1945 election.</p>",
+          "theme_heading": "The 1942 Beveridge Report & the Five Giants",
+          "act_title": "The 1942 Beveridge Report & the Five Giants"
         }
       ],
       "workbook_stages": [
@@ -11130,7 +11214,9 @@
               "image_alt": "Open maroon-bound British Army Book 166 showing marbled endpapers, black cloth tie strap, and fanned punched wound cards bordered in bright red with fields for Name, Wound, Treatment, and Signature.",
               "caption": "British Army Book 166 Red-Bordered Field Wound Tags (1900–1918 (First World War)): Red-bordered pocket cards tied to tunics to stop fatal double doses in Flanders."
             }
-          ]
+          ],
+          "theme_heading": "Wound Debridement & Surgical Excision (1914–1918)",
+          "act_title": "Wound Debridement & Surgical Excision (1914–1918)"
         },
         {
           "id": "igcse_edexcel_medicine_l9_b2",
@@ -11150,7 +11236,9 @@
           "desc": "Deep, ragged wounds sitting right beside major blood vessels risked fatal bleeding if surgeons cut too widely, so doctors needed a gentle liquid.",
           "connective": "New evidence soon pushed reform further.",
           "prose_hash": "8c0d0ea8af",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Deep, ragged wounds sitting right beside major blood vessels risked fatal bleeding if surgeons cut too widely, so doctors needed a gentle liquid wash instead. In <strong>1915</strong>, French surgeon Alexis Carrel and English chemist <strong>Henry Dakin</strong> solved this surgical dilemma with steady wound washing.</p><p><span class=\"para-ref\">[2.2]</span> Their <strong>Carrel-Dakin method</strong> flushed deep cavities with a mild, freshly mixed <strong>bleach solution</strong> that did not burn living skin. Unlike harsh carbolic acid, it killed soil germs while sparing healthy white blood cells. Gravity fed the wash through thin rubber tubes every two hours, saving tens of thousands of shattered limbs.</p>"
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Deep, ragged wounds sitting right beside major blood vessels risked fatal bleeding if surgeons cut too widely, so doctors needed a gentle liquid wash instead. In <strong>1915</strong>, French surgeon Alexis Carrel and English chemist <strong>Henry Dakin</strong> solved this surgical dilemma with steady wound washing.</p><p><span class=\"para-ref\">[2.2]</span> Their <strong>Carrel-Dakin method</strong> flushed deep cavities with a mild, freshly mixed <strong>bleach solution</strong> that did not burn living skin. Unlike harsh carbolic acid, it killed soil germs while sparing healthy white blood cells. Gravity fed the wash through thin rubber tubes every two hours, saving tens of thousands of shattered limbs.</p>",
+          "theme_heading": "The Carrel-Dakin Antiseptic Irrigation Method (1915–1918)",
+          "act_title": "The Carrel-Dakin Antiseptic Irrigation Method (1915–1918)"
         },
         {
           "id": "igcse_edexcel_medicine_l9_b3",
@@ -11170,7 +11258,9 @@
           "desc": "Broken thigh bones were terribly deadly early in the war: eighty percent of British troops with shattered thigh bones died in 1914–1915 from blood.",
           "connective": "New evidence soon pushed reform further.",
           "prose_hash": "5f59f820cb",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Broken thigh bones were terribly deadly early in the war: <strong>eighty percent</strong> of British troops with shattered thigh bones died in 1914–1915 from blood loss and shock. On bumpy stretcher carries down narrow trenches, powerful leg muscles pulled sharp bone ends past each other, slicing the main <strong>thigh artery</strong>.</p><p><span class=\"para-ref\">[3.2]</span> In December <strong>1915</strong>, Welsh surgeon <strong>Robert Jones</strong> rolled out the <strong>Thomas splint</strong> across British units. Designed earlier by his uncle Hugh Owen Thomas, the rigid metal frame pulled the broken leg straight and held it steady. Stopping jagged bone movement raised survival from 20% to <strong>82%</strong> by 1916.</p>"
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Broken thigh bones were terribly deadly early in the war: <strong>eighty percent</strong> of British troops with shattered thigh bones died in 1914–1915 from blood loss and shock. On bumpy stretcher carries down narrow trenches, powerful leg muscles pulled sharp bone ends past each other, slicing the main <strong>thigh artery</strong>.</p><p><span class=\"para-ref\">[3.2]</span> In December <strong>1915</strong>, Welsh surgeon <strong>Robert Jones</strong> rolled out the <strong>Thomas splint</strong> across British units. Designed earlier by his uncle Hugh Owen Thomas, the rigid metal frame pulled the broken leg straight and held it steady. Stopping jagged bone movement raised survival from 20% to <strong>82%</strong> by 1916.</p>",
+          "theme_heading": "The Thomas Splint Revolution (Dec 1915–1916)",
+          "act_title": "The Thomas Splint Revolution (Dec 1915–1916)"
         },
         {
           "id": "igcse_edexcel_medicine_l9_b4",
@@ -11190,7 +11280,9 @@
           "desc": "Building on Wilhelm Röntgen's 1895 development of x-rays , military doctors stopped poking blindly into wounds with metal probes.",
           "connective": "New evidence soon pushed reform further.",
           "prose_hash": "b26ea3ccd7",
-          "content": "<p>[4.1] Building on Wilhelm Röntgen’s 1895 discovery of <strong>X-rays</strong>, wartime doctors stopped probing blindly inside ragged wounds with metal rods that risked tearing arteries or pushing soil germs deeper. Instead, the RAMC deployed fleets of <strong>mobile X-ray units</strong> mounted inside light trucks directly behind fighting trenches.</p><p>[4.2] Inspired by physicist <strong>Marie Curie</strong>—who built twenty portable “petites Curies” vans on the French front—operators powered machines from truck engines to take angled plates before surgery. Those images pinpointed buried bullets and shrapnel fragments quickly, cutting operating times and helping curb deadly gas gangrene.</p>"
+          "content": "<p>[4.1] Building on Wilhelm Röntgen’s 1895 discovery of <strong>X-rays</strong>, wartime doctors stopped probing blindly inside ragged wounds with metal rods that risked tearing arteries or pushing soil germs deeper. Instead, the RAMC deployed fleets of <strong>mobile X-ray units</strong> mounted inside light trucks directly behind fighting trenches.</p><p>[4.2] Inspired by physicist <strong>Marie Curie</strong>—who built twenty portable “petites Curies” vans on the French front—operators powered machines from truck engines to take angled plates before surgery. Those images pinpointed buried bullets and shrapnel fragments quickly, cutting operating times and helping curb deadly gas gangrene.</p>",
+          "theme_heading": "Mobile X-Ray Units & Radiology (1914–1918)",
+          "act_title": "Mobile X-Ray Units & Radiology (1914–1918)"
         },
         {
           "id": "igcse_edexcel_medicine_l9_b5",
@@ -11240,7 +11332,9 @@
             ],
             "discussion_prompt": "Why did Flanders mud force Western Front surgeons to rethink clean peacetime hospital habits so rapidly?",
             "prose_hash": "766731b68f34"
-          }
+          },
+          "theme_heading": "Tactical Limits of Battlefield X-Rays (1914–1918)",
+          "act_title": "Tactical Limits of Battlefield X-Rays (1914–1918)"
         }
       ],
       "workbook_stages": [
@@ -12434,7 +12528,9 @@
           "desc": "Heavy bleeding killed thousands of Western Front soldiers from sudden shock before surgery could begin.",
           "connective": "New evidence soon pushed reform further.",
           "prose_hash": "d75b4d7705",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> Heavy bleeding killed thousands of Western Front soldiers from sudden shock before surgery could begin. In <strong>1914</strong>, early <strong>blood transfusions</strong> were rare because doctors used direct tubes linking a live donor beside the wounded man. Blood clotted swiftly inside needles and glass tubes, turning emergency care into a race against time.</p><p><span class=\"para-ref\">[1.2]</span> Lifesaving advances in the <strong>storage of blood</strong> began in <strong>1915</strong>. Belgian doctor Albert Hustin and American doctor <strong>Richard Lewisohn</strong> tested clot-stoppers. Lewisohn proved <strong>sodium citrate</strong> stopped clotting safely, letting medics collect donor blood in bottles for later use.</p>"
+          "content": "<p><span class=\"para-ref\">[1.1]</span> Heavy bleeding killed thousands of Western Front soldiers from sudden shock before surgery could begin. In <strong>1914</strong>, early <strong>blood transfusions</strong> were rare because doctors used direct tubes linking a live donor beside the wounded man. Blood clotted swiftly inside needles and glass tubes, turning emergency care into a race against time.</p><p><span class=\"para-ref\">[1.2]</span> Lifesaving advances in the <strong>storage of blood</strong> began in <strong>1915</strong>. Belgian doctor Albert Hustin and American doctor <strong>Richard Lewisohn</strong> tested clot-stoppers. Lewisohn proved <strong>sodium citrate</strong> stopped clotting safely, letting medics collect donor blood in bottles for later use.</p>",
+          "theme_heading": "Haemorrhagic Shock & Sodium Citrate (1914–1915)",
+          "act_title": "Haemorrhagic Shock & Sodium Citrate (1914–1915)"
         },
         {
           "id": "igcse_edexcel_medicine_l10_b2",
@@ -12454,7 +12550,9 @@
           "desc": "Also in 1915 , New York doctor Richard Weil proved citrated blood kept safely inside a fridge for two days before spoiling.",
           "connective": "New evidence soon pushed reform further.",
           "prose_hash": "6864a6feb0",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Also in <strong>1915</strong>, New York doctor <strong>Richard Weil</strong> proved citrated blood kept safely inside a fridge for <strong>two days</strong> before spoiling. That forty-eight-hour window helped nearby operating huts. However, Casualty Clearing Stations still could not stockpile crates of blood ahead of week-long offensives.</p><p><span class=\"para-ref\">[2.2]</span> In <strong>1916</strong>, researchers Peyton Rous and J. R. Turner solved cell breakdown. They added <strong>citrate and sugar</strong> (glucose) to feed red blood cells inside chilled iceboxes. Refrigerated blood stayed fresh for <strong>up to four weeks</strong>, letting army depots store universal Type O blood before major attacks.</p>"
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Also in <strong>1915</strong>, New York doctor <strong>Richard Weil</strong> proved citrated blood kept safely inside a fridge for <strong>two days</strong> before spoiling. That forty-eight-hour window helped nearby operating huts. However, Casualty Clearing Stations still could not stockpile crates of blood ahead of week-long offensives.</p><p><span class=\"para-ref\">[2.2]</span> In <strong>1916</strong>, researchers Peyton Rous and J. R. Turner solved cell breakdown. They added <strong>citrate and sugar</strong> (glucose) to feed red blood cells inside chilled iceboxes. Refrigerated blood stayed fresh for <strong>up to four weeks</strong>, letting army depots store universal Type O blood before major attacks.</p>",
+          "theme_heading": "Glucose Refrigeration & Extended Blood Storage (1916–1917)",
+          "act_title": "Glucose Refrigeration & Extended Blood Storage (1916–1917)"
         },
         {
           "id": "igcse_edexcel_medicine_l10_b3",
@@ -12507,7 +12605,9 @@
             "placement": "stage",
             "prose_hash": "def74a149336"
           },
-          "content": "<p><span class=\"para-ref\">[3.1]</span> In autumn <strong>1917</strong>, RAMC officer <strong>Captain Oswald Robertson</strong> combined Lewisohn's sodium citrate and Rous-Turner's sugar mix. He led the creation of a <strong>blood bank</strong> for the <strong>Battle of Cambrai</strong>. Working ahead of November's surprise tank assault, Robertson collected universal Type O blood from healthy donors behind British lines.</p><p><span class=\"para-ref\">[3.2]</span> Robertson packed twenty-two glass bottles inside <strong>iced wooden boxes</strong> lined with sawdust at a forward aid post. During the Battle of Cambrai, he gave blood to twenty dying casualties who seemed past saving. <strong>Eleven of the twenty</strong> men survived, proving stored battlefield blood banks saved hopeless cases.</p>"
+          "content": "<p><span class=\"para-ref\">[3.1]</span> In autumn <strong>1917</strong>, RAMC officer <strong>Captain Oswald Robertson</strong> combined Lewisohn's sodium citrate and Rous-Turner's sugar mix. He led the creation of a <strong>blood bank</strong> for the <strong>Battle of Cambrai</strong>. Working ahead of November's surprise tank assault, Robertson collected universal Type O blood from healthy donors behind British lines.</p><p><span class=\"para-ref\">[3.2]</span> Robertson packed twenty-two glass bottles inside <strong>iced wooden boxes</strong> lined with sawdust at a forward aid post. During the Battle of Cambrai, he gave blood to twenty dying casualties who seemed past saving. <strong>Eleven of the twenty</strong> men survived, proving stored battlefield blood banks saved hopeless cases.</p>",
+          "theme_heading": "Captain Oswald Robertson & The Cambrai Blood Depot (Nov 1917)",
+          "act_title": "Captain Oswald Robertson & The Cambrai Blood Depot (Nov 1917)"
         },
         {
           "id": "igcse_edexcel_medicine_l10_b4",
@@ -12527,7 +12627,9 @@
           "desc": "Deep skull and brain wounds killed over half of brain-injured soldiers in 1914 and were widely seen as hopeless.",
           "connective": "New evidence soon pushed reform further.",
           "prose_hash": "c8df52ae38",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Deep skull and brain wounds killed over half of brain-injured soldiers in 1914 and were widely seen as hopeless. Operating near Passchendaele in <strong>1917</strong>, American brain surgeon <strong>Harvey Cushing</strong> transformed survival. Instead of ether or chloroform, Cushing used <strong>local pain injections</strong> so patients stayed awake without dangerous brain swelling.</p><p><span class=\"para-ref\">[4.2]</span> Sliding fine <strong>surgical magnets</strong> gently down wound tracks, Cushing drew deep steel splinters out of soft brain tissue. He suctioned damaged flesh and sealed tiny vessels with silver clips. His careful skill cut brain-surgery deaths from 54% down to <strong>29%</strong> in three months.</p>"
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Deep skull and brain wounds killed over half of brain-injured soldiers in 1914 and were widely seen as hopeless. Operating near Passchendaele in <strong>1917</strong>, American brain surgeon <strong>Harvey Cushing</strong> transformed survival. Instead of ether or chloroform, Cushing used <strong>local pain injections</strong> so patients stayed awake without dangerous brain swelling.</p><p><span class=\"para-ref\">[4.2]</span> Sliding fine <strong>surgical magnets</strong> gently down wound tracks, Cushing drew deep steel splinters out of soft brain tissue. He suctioned damaged flesh and sealed tiny vessels with silver clips. His careful skill cut brain-surgery deaths from 54% down to <strong>29%</strong> in three months.</p>",
+          "theme_heading": "Harvey Cushing & Specialised Brain Surgery (1917–1918)",
+          "act_title": "Harvey Cushing & Specialised Brain Surgery (1917–1918)"
         },
         {
           "id": "igcse_edexcel_medicine_l10_b5",
@@ -12547,7 +12649,9 @@
           "desc": "Bullets and shrapnel also tore away jaws, noses, and cheeks whenever soldiers peered above trench tops.",
           "connective": "This advance shaped medicine by 1948.",
           "prose_hash": "16dcdc69c8",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Bullets and shrapnel also tore away jaws, noses, and cheeks whenever soldiers peered above trench tops. In <strong>1917</strong>, New Zealand surgeon <strong>Harold Gillies</strong> opened <strong>Queen's Hospital</strong> in Sidcup, Kent. There he led over eleven thousand operations on scarred servicemen alongside dental teams and mask-makers.</p><p><span class=\"para-ref\">[5.2]</span> To stop skin grafts rotting, Gillies invented <strong>tubed pedicle</strong> grafting, stitching chest or forehead skin into a living tube. Keeping the flap attached preserved live <strong>blood flow</strong> until new facial vessels grew. Wartime blood banks, brain surgery, and living grafts reshaped peacetime medicine after 1918.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Bullets and shrapnel also tore away jaws, noses, and cheeks whenever soldiers peered above trench tops. In <strong>1917</strong>, New Zealand surgeon <strong>Harold Gillies</strong> opened <strong>Queen's Hospital</strong> in Sidcup, Kent. There he led over eleven thousand operations on scarred servicemen alongside dental teams and mask-makers.</p><p><span class=\"para-ref\">[5.2]</span> To stop skin grafts rotting, Gillies invented <strong>tubed pedicle</strong> grafting, stitching chest or forehead skin into a living tube. Keeping the flap attached preserved live <strong>blood flow</strong> until new facial vessels grew. Wartime blood banks, brain surgery, and living grafts reshaped peacetime medicine after 1918.</p>",
+          "theme_heading": "Harold Gillies & Plastic Reconstruction (1917–1918)",
+          "act_title": "Harold Gillies & Plastic Reconstruction (1917–1918)"
         }
       ],
       "workbook_stages": [
@@ -13741,7 +13845,9 @@
           "desc": "Treating wounded soldiers in the First World War showed Scottish doctor Alexander Fleming how badly harsh washes failed inside deep cuts.",
           "connective": "New evidence soon pushed reform further.",
           "prose_hash": "24946ece8f",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> Treating wounded soldiers in the First World War showed Scottish doctor <strong>Alexander Fleming</strong> how badly harsh washes failed inside deep cuts. Strong carbolic acid killed helpful white blood cells without reaching deep germs. Returning to <strong>St Mary's Hospital</strong> in London in <strong>September 1928</strong>, Fleming tidied old germ dishes on his bench.</p><p><span class=\"para-ref\">[1.2]</span> A stray green mould spore had landed on one dish and cleared a ring of dead germs around it. Spotting its gentle power, Fleming named the juice <strong>penicillin</strong>. Yet crude mould juice stayed weak, and after 1929 <strong>Fleming</strong> could not purify enough to treat people.</p>"
+          "content": "<p><span class=\"para-ref\">[1.1]</span> Treating wounded soldiers in the First World War showed Scottish doctor <strong>Alexander Fleming</strong> how badly harsh washes failed inside deep cuts. Strong carbolic acid killed helpful white blood cells without reaching deep germs. Returning to <strong>St Mary's Hospital</strong> in London in <strong>September 1928</strong>, Fleming tidied old germ dishes on his bench.</p><p><span class=\"para-ref\">[1.2]</span> A stray green mould spore had landed on one dish and cleared a ring of dead germs around it. Spotting its gentle power, Fleming named the juice <strong>penicillin</strong>. Yet crude mould juice stayed weak, and after 1929 <strong>Fleming</strong> could not purify enough to treat people.</p>",
+          "theme_heading": "Alexander Fleming’s Accidental Discovery (1928–1929)",
+          "act_title": "Alexander Fleming’s Accidental Discovery (1928–1929)"
         },
         {
           "id": "igcse_edexcel_medicine_l11_b2",
@@ -13761,7 +13867,9 @@
           "desc": "In 1938, Australian scientist Howard Florey and German-Jewish chemist Ernst Chain took up Fleming's forgotten discovery at Oxford University.",
           "connective": "New evidence soon pushed reform further.",
           "prose_hash": "657b43bc7f",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> In 1938, Australian scientist <strong>Howard Florey</strong> and German-Jewish chemist <strong>Ernst Chain</strong> took up <strong>Fleming's</strong> forgotten discovery at Oxford University. Together their Oxford team had the chemistry skills Fleming lacked to turn <strong>penicillin</strong> into a real drug. Grants from British and US funds paid for trials to make pure penicillin.</p><p><span class=\"para-ref\">[2.2]</span> Working in wartime Oxford basements, scientist <strong>Norman Heatley</strong> rigged milk churns, hospital bedpans, and glass jars to brew mould juice in bulk. Heatley then <strong>freeze-dried</strong> the weak liquid into a lasting brown powder, packing tiny vials ready for safe tests in humans.</p>"
+          "content": "<p><span class=\"para-ref\">[2.1]</span> In 1938, Australian scientist <strong>Howard Florey</strong> and German-Jewish chemist <strong>Ernst Chain</strong> took up <strong>Fleming's</strong> forgotten discovery at Oxford University. Together their Oxford team had the chemistry skills Fleming lacked to turn <strong>penicillin</strong> into a real drug. Grants from British and US funds paid for trials to make pure penicillin.</p><p><span class=\"para-ref\">[2.2]</span> Working in wartime Oxford basements, scientist <strong>Norman Heatley</strong> rigged milk churns, hospital bedpans, and glass jars to brew mould juice in bulk. Heatley then <strong>freeze-dried</strong> the weak liquid into a lasting brown powder, packing tiny vials ready for safe tests in humans.</p>",
+          "theme_heading": "Florey, Chain & The Oxford Team (1938–1940)",
+          "act_title": "Florey, Chain & The Oxford Team (1938–1940)"
         },
         {
           "id": "igcse_edexcel_medicine_l11_b3",
@@ -13781,7 +13889,9 @@
           "desc": "In May 1940 , Florey and Chain's Oxford team ran a key mouse trial: eight mice caught deadly blood germs, and four got penicillin .",
           "connective": "New evidence soon pushed reform further.",
           "prose_hash": "57ac061ec7",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> In May <strong>1940</strong>, <strong>Florey and Chain's</strong> Oxford team ran a key mouse trial: eight mice caught deadly blood germs, and four got <strong>penicillin</strong>. Within one day, all four treated mice bounced back healthy while the four untreated mice died, proving pure penicillin cured deadly infections inside the body.</p><p><span class=\"para-ref\">[3.2]</span> First human tests began in February <strong>1941</strong> on Oxford policeman <strong>Albert Alexander</strong>, dying after a rose-thorn scratch turned septic. Alexander rallied fast at first, even while doctors saved scarce penicillin from his urine. Sadly, supplies ran out too soon and <strong>blood poisoning</strong> killed him days later.</p>"
+          "content": "<p><span class=\"para-ref\">[3.1]</span> In May <strong>1940</strong>, <strong>Florey and Chain's</strong> Oxford team ran a key mouse trial: eight mice caught deadly blood germs, and four got <strong>penicillin</strong>. Within one day, all four treated mice bounced back healthy while the four untreated mice died, proving pure penicillin cured deadly infections inside the body.</p><p><span class=\"para-ref\">[3.2]</span> First human tests began in February <strong>1941</strong> on Oxford policeman <strong>Albert Alexander</strong>, dying after a rose-thorn scratch turned septic. Alexander rallied fast at first, even while doctors saved scarce penicillin from his urine. Sadly, supplies ran out too soon and <strong>blood poisoning</strong> killed him days later.</p>",
+          "theme_heading": "Mice Trials & The Tragic Case of Albert Alexander (1940–1941)",
+          "act_title": "Mice Trials & The Tragic Case of Albert Alexander (1940–1941)"
         },
         {
           "id": "igcse_edexcel_medicine_l11_b4",
@@ -13815,7 +13925,9 @@
               "image_alt": "Flame-sealed glass ampoule holding white powder tagged No. 43 Issued 27.4.46 by the Medical Research Council at 1600 International Units per milligram, beside its brown cardboard mailing tube.",
               "caption": "Medical Research Council British Standard Penicillin Ampoule (27 April 1946): Hand-dated “27.4.46”: the 30 mg powder standard that kept global penicillin doses reliable."
             }
-          ]
+          ],
+          "theme_heading": "Peoria & US Industrial Mass Production (1941–1944)",
+          "act_title": "Peoria & US Industrial Mass Production (1941–1944)"
         },
         {
           "id": "igcse_edexcel_medicine_l11_b5",
@@ -13860,7 +13972,9 @@
             ],
             "discussion_prompt": "Who deserves the greatest credit for penicillin saving millions of lives: Fleming, the Oxford team, or US wartime funding?",
             "prose_hash": "ad253568667a"
-          }
+          },
+          "theme_heading": "D-Day Allied Victory & Post-War Penicillin (1944–1948)",
+          "act_title": "D-Day Allied Victory & Post-War Penicillin (1944–1948)"
         }
       ],
       "workbook_stages": [
@@ -15054,7 +15168,9 @@
           "desc": "Once Robert Koch showed how to stain and spot single germs, German scientist Paul Ehrlich led new advances in medicines by hunting magic bullets .",
           "connective": "New evidence soon pushed reform further.",
           "prose_hash": "a69dbd565a",
-          "content": "<p>[1.1] Second World War surgery jumped sharply beyond First World War limits. Building on Harold Gillies’s work, New Zealand surgeon <strong>Archibald McIndoe</strong> treated badly burned RAF pilots at East Grinstead. Replacing harsh tannic acid with soothing <strong>saline baths</strong> and bold skin grafts healed facial burns, while his famous <strong>Guinea Pig Club</strong> rebuilt confidence alongside surgical recovery.</p><p>[1.2] Blood storage also transformed completely. Britain’s <strong>National Blood Transfusion Service</strong> collected volunteer blood and freeze-dried <strong>plasma</strong> needing zero refrigeration. Unlike Cambrai’s fragile iced depots, medics rescued shocked casualties across deserts, ships, and Normandy.</p>"
+          "content": "<p>[1.1] Second World War surgery jumped sharply beyond First World War limits. Building on Harold Gillies’s work, New Zealand surgeon <strong>Archibald McIndoe</strong> treated badly burned RAF pilots at East Grinstead. Replacing harsh tannic acid with soothing <strong>saline baths</strong> and bold skin grafts healed facial burns, while his famous <strong>Guinea Pig Club</strong> rebuilt confidence alongside surgical recovery.</p><p>[1.2] Blood storage also transformed completely. Britain’s <strong>National Blood Transfusion Service</strong> collected volunteer blood and freeze-dried <strong>plasma</strong> needing zero refrigeration. Unlike Cambrai’s fragile iced depots, medics rescued shocked casualties across deserts, ships, and Normandy.</p>",
+          "theme_heading": "Paul Ehrlich & Salvarsan 606 (1906–1909)",
+          "act_title": "Paul Ehrlich & Salvarsan 606 (1906–1909)"
         },
         {
           "id": "igcse_edexcel_medicine_l12_b2",
@@ -15074,7 +15190,9 @@
           "desc": "Because Salvarsan 606 could not cure everyday blood poisoning, German doctor Gerhard Domagk tested hundreds of bright leather dyes at Bayer labs.",
           "connective": "New evidence soon pushed reform further.",
           "prose_hash": "3a898cb7c1",
-          "content": "<p>[2.1] Following Paul Ehrlich’s 1909 Salvarsan 606 magic bullet, German chemist <strong>Gerhard Domagk</strong> tested hundreds of red Bayer industrial dyes. In 1932, he proved <strong>Prontosil</strong> cured deadly blood-poisoning streptococcus germs in mice—and in 1935 famously saved his own dying daughter after an infected needle prick.</p><p>[2.2] French researchers soon isolated its active chemical, <strong>sulphonamide</strong>. Cheap pills slashed deaths from childbed fever, scarlet fever, and pneumonia across the late 1930s. Opening the age of synthetic antibacterial drugs (chemotherapy), sulphonamides paved the crucial way for true mould-derived antibiotics like penicillin during the 1940s.</p>"
+          "content": "<p>[2.1] Following Paul Ehrlich’s 1909 Salvarsan 606 magic bullet, German chemist <strong>Gerhard Domagk</strong> tested hundreds of red Bayer industrial dyes. In 1932, he proved <strong>Prontosil</strong> cured deadly blood-poisoning streptococcus germs in mice—and in 1935 famously saved his own dying daughter after an infected needle prick.</p><p>[2.2] French researchers soon isolated its active chemical, <strong>sulphonamide</strong>. Cheap pills slashed deaths from childbed fever, scarlet fever, and pneumonia across the late 1930s. Opening the age of synthetic antibacterial drugs (chemotherapy), sulphonamides paved the crucial way for true mould-derived antibiotics like penicillin during the 1940s.</p>",
+          "theme_heading": "Gerhard Domagk & Prontosil (1932–1935)",
+          "act_title": "Gerhard Domagk & Prontosil (1932–1935)"
         },
         {
           "id": "igcse_edexcel_medicine_l12_b3",
@@ -15094,7 +15212,9 @@
           "desc": "Despite stronger drugs, access to care in Britain before 1948 stayed deeply unfair under the 1911 National Insurance Act .",
           "connective": "New evidence soon pushed reform further.",
           "prose_hash": "c7d9f0699f",
-          "content": "<p>[3.1] After 1918, peacetime governments widened public health responsibility decisively. The 1918 <strong>Maternity and Child Welfare Act</strong> trained midwives and Health Visitors to lower infant deaths. Parliament also created the <strong>Ministry of Health in 1919</strong> to coordinate hospitals and prevention.</p><p>[3.2] Housing also improved through state intervention. The 1919 <strong>Addison Act</strong> launched council housing promising “homes fit for heroes”, and 1930s slum clearance laws demolished rotten Victorian courts across major cities. Yet uneven 1911 National Insurance still left wives, children, and pensioners facing steep bills until 1948.</p>"
+          "content": "<p>[3.1] After 1918, peacetime governments widened public health responsibility decisively. The 1918 <strong>Maternity and Child Welfare Act</strong> trained midwives and Health Visitors to lower infant deaths. Parliament also created the <strong>Ministry of Health in 1919</strong> to coordinate hospitals and prevention.</p><p>[3.2] Housing also improved through state intervention. The 1919 <strong>Addison Act</strong> launched council housing promising “homes fit for heroes”, and 1930s slum clearance laws demolished rotten Victorian courts across major cities. Yet uneven 1911 National Insurance still left wives, children, and pensioners facing steep bills until 1948.</p>",
+          "theme_heading": "Unequal Access & The Wartime Emergency Medical Service (1911–1945)",
+          "act_title": "Unequal Access & The Wartime Emergency Medical Service (1911–1945)"
         },
         {
           "id": "igcse_edexcel_medicine_l12_b4",
@@ -15128,7 +15248,9 @@
               "image_alt": "Translucent pale-pink plastic NHS spectacles with rounded oval clear lenses, simple metal hinges, and slender arms ending in curved metal wire earhooks.",
               "caption": "National Health Service (NHS) Issue Coil-Spring Spectacles (1950s (following July 1948 NHS launch)): Plain pink NHS utility frames that exposed centuries of neglected eyesight—and triggered 1951 charges."
             }
-          ]
+          ],
+          "theme_heading": "Aneurin Bevan & The Launch of the NHS (1945–1948)",
+          "act_title": "Aneurin Bevan & The Launch of the NHS (1945–1948)"
         },
         {
           "id": "igcse_edexcel_medicine_l12_b5",
@@ -15179,7 +15301,9 @@
             "continuity_anchor": "Even inside the new tax-funded NHS, Bevan preserved doctors’ independent incentives by letting GPs keep per-patient fees and consultants keep private pay beds.",
             "discussion_prompt": "Was Aneurin Bevan’s compromise with reluctant doctors a sensible triumph or a flaw in the NHS’s founding principles?",
             "prose_hash": "f5f3c9363ff2"
-          }
+          },
+          "theme_heading": "Immunisation Campaigns & Universal Care by 1948 (1920–1948)",
+          "act_title": "Immunisation Campaigns & Universal Care by 1948 (1920–1948)"
         }
       ],
       "workbook_stages": [

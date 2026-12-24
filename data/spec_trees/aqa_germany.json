@@ -5,7 +5,10 @@
   "courseTitle": "Germany, 1890–1945: Democracy and Dictatorship",
   "examDateBoundary": "1890–1945",
   "disclaimer": "Aligned to AQA GCSE (9–1) History (8145/1A/B). Independent educational resource — not endorsed by AQA.",
-  "nonExaminedContextNote": "German unification in 1871 provides brief background to 1890; postwar Cold War division (1945–90) lies outside AQA Option AB (1890–1945).",
+  "nonExaminedContextNote": {
+    "badge": "Exam Scope & Date Boundary",
+    "summary": "German unification in 1871 provides brief background to 1890; postwar Cold War division (1945–90) lies outside AQA Option AB (1890–1945)."
+  },
   "rescueTop10": [
     {
       "year": "1890–1914",

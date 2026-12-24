@@ -5,7 +5,10 @@
   "courseTitle": "Germany, 1918–45",
   "examDateBoundary": "1918–1945 (Syllabus 2027–2029)",
   "disclaimer": "Independent educational resource aligned to Cambridge IGCSE History (0470/0977) — not endorsed by Cambridge International Education.",
-  "nonExaminedContextNote": "Zero SPaG marks are awarded on Cambridge IGCSE History (0470/0977) Papers 1, 2, or 4.",
+  "nonExaminedContextNote": {
+    "badge": "Cambridge IGCSE Scope & Zero-SPaG Rule",
+    "summary": "Zero SPaG marks are awarded on Cambridge IGCSE History (0470/0977) Papers 1, 2, or 4."
+  },
   "rescueTop10": [
     {
       "year": "1918",
@@ -78,18 +81,96 @@
           "anchors": [
             {
               "id": "f1_1_a1",
-              "title": "Impact of the First World War, naval blockade, Kiel Muti",
-              "detail": "Impact of the First World War, naval blockade, Kiel Mutiny, abdication of Kaiser Wilhelm II, and the Armistice"
+              "title": "Impact of the First World War, naval blockade, Kiel Mutiny, abdication of Kaiser Wilhelm II, and the Armistice",
+              "detail": "Impact of the First World War, naval blockade, Kiel Mutiny, abdication of Kaiser Wilhelm II, and the Armistice",
+              "dateTag": "1918–1929",
+              "lessonIndex": 0,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Impact of the First World War, naval blockade, Kiel Mutiny, abdication of Kaiser…\"?",
+              "facts": [
+                "Facing nationwide revolt and pressure from his own generals, the abdication of Kaiser Wilhelm II on 9 November 1918 sent him into exile in the Netherlands.",
+                "By 1918, the First World War had pushed Germany to collapse.",
+                "Specification focus: Impact of the First World War, naval blockade, Kiel Mutiny, abdication of Kaiser Wilhelm II, and the Armistice"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Impact First World."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Impact First World mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Impact First World with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Impact First World"
             },
             {
               "id": "f1_1_a2",
-              "title": "Friedrich Ebert, stab-in-the-back myth (Dolchstoßlegende",
-              "detail": "Friedrich Ebert, stab-in-the-back myth (Dolchstoßlegende), and the new republic"
+              "title": "Friedrich Ebert, stab-in-the-back myth (Dolchstoßlegende), and the new republic",
+              "detail": "Friedrich Ebert, stab-in-the-back myth (Dolchstoßlegende), and the new republic",
+              "dateTag": "1918–1929",
+              "lessonIndex": 0,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Friedrich Ebert, stab-in-the-back myth (Dolchstoßlegende), and the new republic\"?",
+              "facts": [
+                "Senior army generals and nationalists spread the stab-in-the-back myth (Dolchstoßlegende), blaming Ebert, socialists, and Jews for betraying undefeated troops.",
+                "Social Democrat leader Friedrich Ebert took charge of the new republic and moved quickly to stop further bloodshed.",
+                "Specification focus: Friedrich Ebert, stab-in-the-back myth (Dolchstoßlegende), and the new republic"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Friedrich Ebert."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Friedrich Ebert mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Friedrich Ebert with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Friedrich Ebert"
             },
             {
               "id": "f1_1_a3",
-              "title": "Weimar Constitution: President, Article 48, proportional",
-              "detail": "Weimar Constitution: President, Article 48, proportional representation, Reichstag, and coalition governments"
+              "title": "Weimar Constitution: President, Article 48, proportional representation, Reichstag, and coalition governments",
+              "detail": "Weimar Constitution: President, Article 48, proportional representation, Reichstag, and coalition governments",
+              "dateTag": "1918–1929",
+              "lessonIndex": 0,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Weimar Constitution: President, Article 48, proportional representation, Reichstag,…\"?",
+              "facts": [
+                "Crucially, Article 48 let the President suspend civil rights and rule by decree without the Reichstag in a crisis.",
+                "The new Weimar Constitution gave every man and woman over twenty the vote, including pioneer Marie Juchacz, and guaranteed free speech, religion, and trade unions.",
+                "Specification focus: Weimar Constitution: President, Article 48, proportional representation, Reichstag, and coalition governments"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Weimar Constitution."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Weimar Constitution mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Weimar Constitution with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Weimar Constitution"
             }
           ]
         },
@@ -105,18 +186,96 @@
           "anchors": [
             {
               "id": "f1_2_a1",
-              "title": "Terms and impact of the Treaty of Versailles: Diktat, wa",
-              "detail": "Terms and impact of the Treaty of Versailles: Diktat, war guilt, reparations, and territorial losses"
+              "title": "Terms and impact of the Treaty of Versailles: Diktat, war guilt, reparations, and territorial losses",
+              "detail": "Terms and impact of the Treaty of Versailles: Diktat, war guilt, reparations, and territorial losses",
+              "dateTag": "1918–1929",
+              "lessonIndex": 1,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Terms and impact of the Treaty of Versailles: Diktat, war guilt, reparations, and…\"?",
+              "facts": [
+                "Signed without German negotiators present, the Treaty of Versailles was branded a Diktat (dictated peace).",
+                "Clause 231 forced Germany to accept sole war guilt , justifying massive reparations fixed at £6.",
+                "Specification focus: Terms and impact of the Treaty of Versailles: Diktat, war guilt, reparations, and territorial losses"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Terms impact Treaty."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Terms impact Treaty mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Terms impact Treaty with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Terms impact Treaty"
             },
             {
               "id": "f1_2_a2",
-              "title": "Left- and right-wing threats: Spartacist Uprising, Freik",
-              "detail": "Left- and right-wing threats: Spartacist Uprising, Freikorps, Kapp Putsch, and political assassinations"
+              "title": "Left- and right-wing threats: Spartacist Uprising, Freikorps, Kapp Putsch, and political assassinations",
+              "detail": "Left- and right-wing threats: Spartacist Uprising, Freikorps, Kapp Putsch, and political assassinations",
+              "dateTag": "1918–1929",
+              "lessonIndex": 1,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Left- and right-wing threats: Spartacist Uprising, Freikorps, Kapp Putsch, and…\"?",
+              "facts": [
+                "Severe right-wing threats continued through political assassinations .",
+                "In desperation, Ebert turned to the Freikorps —right-wing ex-soldiers who hated both communists and democracy.",
+                "Specification focus: Left- and right-wing threats: Spartacist Uprising, Freikorps, Kapp Putsch, and political assassinations"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Left- right-wing threats."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Left- right-wing threats mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Left- right-wing threats with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Left- right-wing threats"
             },
             {
               "id": "f1_2_a3",
-              "title": "1923 occupation of the Ruhr, passive resistance, and hyp",
-              "detail": "1923 occupation of the Ruhr, passive resistance, and hyperinflation"
+              "title": "1923 occupation of the Ruhr, passive resistance, and hyperinflation",
+              "detail": "1923 occupation of the Ruhr, passive resistance, and hyperinflation",
+              "dateTag": "1918–1929",
+              "lessonIndex": 1,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"1923 occupation of the Ruhr, passive resistance, and hyperinflation\"?",
+              "facts": [
+                "In January 1923, 60,000 troops from France and Belgium marched into the Ruhr , Germany’s richest industrial valley, to seize goods directly by force.",
+                "Too weak to fight back militarily, the Weimar government ordered passive resistance .",
+                "Specification focus: 1923 occupation of the Ruhr, passive resistance, and hyperinflation"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing 1923 occupation Ruhr."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why 1923 occupation Ruhr mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on 1923 occupation Ruhr with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "1923 occupation Ruhr"
             }
           ]
         },
@@ -132,18 +291,96 @@
           "anchors": [
             {
               "id": "f1_3_a1",
-              "title": "Gustav Stresemann, Rentenmark, Dawes Plan, and Young Pla",
-              "detail": "Gustav Stresemann, Rentenmark, Dawes Plan, and Young Plan economic recovery"
+              "title": "Gustav Stresemann, Rentenmark, Dawes Plan, and Young Plan economic recovery",
+              "detail": "Gustav Stresemann, Rentenmark, Dawes Plan, and Young Plan economic recovery",
+              "dateTag": "1918–1929",
+              "lessonIndex": 2,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Gustav Stresemann, Rentenmark, Dawes Plan, and Young Plan economic recovery\"?",
+              "facts": [
+                "By 1929, the Young Plan backed economic recovery by slashing total reparations by 20 per cent and stretching payments to 1988, while Stresemann won early Allied departure from the Rhineland.",
+                "Next, Stresemann negotiated the 1924 Dawes Plan with American banker Charles Dawes.",
+                "Specification focus: Gustav Stresemann, Rentenmark, Dawes Plan, and Young Plan economic recovery"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Gustav Stresemann."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Gustav Stresemann mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Gustav Stresemann with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Gustav Stresemann"
             },
             {
               "id": "f1_3_a2",
-              "title": "Locarno Pact, League of Nations membership, Kellogg-Bria",
-              "detail": "Locarno Pact, League of Nations membership, Kellogg-Briand Pact, and foreign loans"
+              "title": "Locarno Pact, League of Nations membership, Kellogg-Briand Pact, and foreign loans",
+              "detail": "Locarno Pact, League of Nations membership, Kellogg-Briand Pact, and foreign loans",
+              "dateTag": "1918–1929",
+              "lessonIndex": 2,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Locarno Pact, League of Nations membership, Kellogg-Briand Pact, and foreign loans\"?",
+              "facts": [
+                "In 1928, sixty-two nations signed the Kellogg-Briand Pact promising not to use war to settle disputes.",
+                "In 1926, Germany won League of Nations membership with a permanent Council seat, proving it was no longer an outcast.",
+                "Specification focus: Locarno Pact, League of Nations membership, Kellogg-Briand Pact, and foreign loans"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Locarno Pact."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Locarno Pact mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Locarno Pact with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Locarno Pact"
             },
             {
               "id": "f1_3_a3",
-              "title": "Golden twenties Weimar culture, Bauhaus, cinema, nightli",
-              "detail": "Golden twenties Weimar culture, Bauhaus, cinema, nightlife, and underlying weaknesses"
+              "title": "Golden twenties Weimar culture, Bauhaus, cinema, nightlife, and underlying weaknesses",
+              "detail": "Golden twenties Weimar culture, Bauhaus, cinema, nightlife, and underlying weaknesses",
+              "dateTag": "1918–1929",
+              "lessonIndex": 2,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Golden twenties Weimar culture, Bauhaus, cinema, nightlife, and underlying weaknesses\"?",
+              "facts": [
+                "Free from the Kaiser’s strict censorship, Golden Twenties Weimar culture dazzled Europe.",
+                "Even during good years, underlying weaknesses lingered underneath Germany’s recovery.",
+                "Specification focus: Golden twenties Weimar culture, Bauhaus, cinema, nightlife, and underlying weaknesses"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Golden twenties Weimar."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Golden twenties Weimar mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Golden twenties Weimar with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Golden twenties Weimar"
             }
           ]
         }
@@ -168,18 +405,96 @@
           "anchors": [
             {
               "id": "f2_1_a1",
-              "title": "Origins of the German Workers’ Party (DAP) and NSDAP, Ad",
-              "detail": "Origins of the German Workers’ Party (DAP) and NSDAP, Adolf Hitler, and the 25-Point Programme"
+              "title": "Origins of the German Workers’ Party (DAP) and NSDAP, Adolf Hitler, and the 25-Point Programme",
+              "detail": "Origins of the German Workers’ Party (DAP) and NSDAP, Adolf Hitler, and the 25-Point Programme",
+              "dateTag": "1919–1934",
+              "lessonIndex": 3,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Origins of the German Workers’ Party (DAP) and NSDAP, Adolf Hitler, and the 25-Point…\"?",
+              "facts": [
+                "In 1919, army spy Adolf Hitler attended a meeting of Anton Drexler’s tiny German Workers’ Party (DAP) in Munich.",
+                "Together they published the 25-Point Programme in February 1920.",
+                "Specification focus: Origins of the German Workers’ Party (DAP) and NSDAP, Adolf Hitler, and the 25-Point Programme"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Origins German Workers’."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Origins German Workers’ mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Origins German Workers’ with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Origins German Workers’"
             },
             {
               "id": "f2_1_a2",
-              "title": "Formation of the SA, the November 1923 Munich Putsch, tr",
-              "detail": "Formation of the SA, the November 1923 Munich Putsch, trial, and Mein Kampf"
+              "title": "Formation of the SA, the November 1923 Munich Putsch, trial, and Mein Kampf",
+              "detail": "Formation of the SA, the November 1923 Munich Putsch, trial, and Mein Kampf",
+              "dateTag": "1919–1934",
+              "lessonIndex": 3,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Formation of the SA, the November 1923 Munich Putsch, trial, and Mein Kampf\"?",
+              "facts": [
+                "In 1921, Hitler organised the SA (Sturmabteilung, or Brownshirts), led first by Johann Ulrich Klintzsch and later by Hermann Göring during the 1923 Munich Putsch.",
+                "Believing Stresemann’s ending of passive resistance betrayed Germany, Hitler burst into a Munich beer hall on 8 November 1923.",
+                "Specification focus: Formation of the SA, the November 1923 Munich Putsch, trial, and Mein Kampf"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Formation."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Formation mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Formation with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Formation"
             },
             {
               "id": "f2_1_a3",
-              "title": "Reorganisation during the lean years, Bamberg Conference",
-              "detail": "Reorganisation during the lean years, Bamberg Conference, SS creation, and low 1928 vote"
+              "title": "Reorganisation during the lean years, Bamberg Conference, SS creation, and low 1928 vote",
+              "detail": "Reorganisation during the lean years, Bamberg Conference, SS creation, and low 1928 vote",
+              "dateTag": "1919–1934",
+              "lessonIndex": 3,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Reorganisation during the lean years, Bamberg Conference, SS creation, and low 1928 vote\"?",
+              "facts": [
+                "During the lean years of 1924–1928, Hitler carried out a disciplined reorganisation .",
+                "At the 1926 Bamberg Conference , Hitler silenced northern socialist rivals and locked in total personal control.",
+                "Specification focus: Reorganisation during the lean years, Bamberg Conference, SS creation, and low 1928 vote"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Reorganisation during lean."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Reorganisation during lean mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Reorganisation during lean with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Reorganisation during lean"
             }
           ]
         },
@@ -195,18 +510,96 @@
           "anchors": [
             {
               "id": "f2_2_a1",
-              "title": "Wall Street Crash, recall of US loans, six million unemp",
-              "detail": "Wall Street Crash, recall of US loans, six million unemployed, and collapse of coalitions"
+              "title": "Wall Street Crash, recall of US loans, six million unemployed, and collapse of coalitions",
+              "detail": "Wall Street Crash, recall of US loans, six million unemployed, and collapse of coalitions",
+              "dateTag": "1919–1934",
+              "lessonIndex": 4,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Wall Street Crash, recall of US loans, six million unemployed, and collapse of coalitions\"?",
+              "facts": [
+                "In October 1929, the Wall Street Crash shattered American banking.",
+                "By 1932, six million unemployed Germans queued outside labour exchanges.",
+                "Specification focus: Wall Street Crash, recall of US loans, six million unemployed, and collapse of coalitions"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Wall Street Crash."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Wall Street Crash mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Wall Street Crash with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Wall Street Crash"
             },
             {
               "id": "f2_2_a2",
-              "title": "Joseph Goebbels, Nazi propaganda, Hitler’s oratory, SA v",
-              "detail": "Joseph Goebbels, Nazi propaganda, Hitler’s oratory, SA violence, and fear of communism"
+              "title": "Joseph Goebbels, Nazi propaganda, Hitler’s oratory, SA violence, and fear of communism",
+              "detail": "Joseph Goebbels, Nazi propaganda, Hitler’s oratory, SA violence, and fear of communism",
+              "dateTag": "1919–1934",
+              "lessonIndex": 4,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Joseph Goebbels, Nazi propaganda, Hitler’s oratory, SA violence, and fear of communism\"?",
+              "facts": [
+                "Propaganda chief Joseph Goebbels turned the Nazis into a modern campaigning machine.",
+                "As KPD communist votes climbed to 100 seats in November 1932, sharp fear of communism gripped factory owners, farmers, and middle-class savers.",
+                "Specification focus: Joseph Goebbels, Nazi propaganda, Hitler’s oratory, SA violence, and fear of communism"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Joseph Goebbels."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Joseph Goebbels mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Joseph Goebbels with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Joseph Goebbels"
             },
             {
               "id": "f2_2_a3",
-              "title": "Brüning, von Papen, von Schleicher, Hindenburg, backstai",
-              "detail": "Brüning, von Papen, von Schleicher, Hindenburg, backstairs intrigue, and January 1933 appointment"
+              "title": "Brüning, von Papen, von Schleicher, Hindenburg, backstairs intrigue, and January 1933 appointment",
+              "detail": "Brüning, von Papen, von Schleicher, Hindenburg, backstairs intrigue, and January 1933 appointment",
+              "dateTag": "1919–1934",
+              "lessonIndex": 4,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Brüning, von Papen, von Schleicher, Hindenburg, backstairs intrigue, and January 1933…\"?",
+              "facts": [
+                "On 30 January 1933, Hindenburg handed Hitler his legal January 1933 appointment as Chancellor under the Weimar Constitution.",
+                "Yet vengeful von Papen opened secret backstairs intrigue with industrialists, Hindenburg’s son Oskar, and Hitler.",
+                "Specification focus: Brüning, von Papen, von Schleicher, Hindenburg, backstairs intrigue, and January 1933 appointment"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Brüning."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Brüning mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Brüning with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Brüning"
             }
           ]
         },
@@ -222,18 +615,96 @@
           "anchors": [
             {
               "id": "f2_3_a1",
-              "title": "Reichstag Fire, emergency decree, March 1933 election, a",
-              "detail": "Reichstag Fire, emergency decree, March 1933 election, and the Enabling Act"
+              "title": "Reichstag Fire, emergency decree, March 1933 election, and the Enabling Act",
+              "detail": "Reichstag Fire, emergency decree, March 1933 election, and the Enabling Act",
+              "dateTag": "1919–1934",
+              "lessonIndex": 5,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Reichstag Fire, emergency decree, March 1933 election, and the Enabling Act\"?",
+              "facts": [
+                "On 23 March 1933, deputies gathered inside Berlin’s Kroll Opera House to vote on the Enabling Act , which let Hitler pass laws without the Reichstag or President for four years.",
+                "Police jailed 4,000 communists and violently disrupted opposition rallies ahead of the March 1933 election .",
+                "Specification focus: Reichstag Fire, emergency decree, March 1933 election, and the Enabling Act"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Reichstag Fire."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Reichstag Fire mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Reichstag Fire with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Reichstag Fire"
             },
             {
               "id": "f2_3_a2",
-              "title": "Gleichschaltung: banning trade unions, banning political",
-              "detail": "Gleichschaltung: banning trade unions, banning political parties, and ending local parliaments"
+              "title": "Gleichschaltung: banning trade unions, banning political parties, and ending local parliaments",
+              "detail": "Gleichschaltung: banning trade unions, banning political parties, and ending local parliaments",
+              "dateTag": "1919–1934",
+              "lessonIndex": 5,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Gleichschaltung: banning trade unions, banning political parties, and ending local…\"?",
+              "facts": [
+                "In May 1933, SA units raided offices, arrested leaders, and focused on banning trade unions , replacing them with the Nazi-controlled German Labour Front (DAF) where strikes were illegal.",
+                "Soon after, Hitler moved to banning political parties —first communists and socialists, then persuading others to dissolve—until a July 1933 law left the NSDAP as Germany’s sole party.",
+                "Specification focus: Gleichschaltung: banning trade unions, banning political parties, and ending local parliaments"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Gleichschaltung."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Gleichschaltung mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Gleichschaltung with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Gleichschaltung"
             },
             {
               "id": "f2_3_a3",
-              "title": "Night of the Long Knives against Ernst Röhm and the SA, ",
-              "detail": "Night of the Long Knives against Ernst Röhm and the SA, death of Hindenburg, and oath as Führer"
+              "title": "Night of the Long Knives against Ernst Röhm and the SA, death of Hindenburg, and oath as Führer",
+              "detail": "Night of the Long Knives against Ernst Röhm and the SA, death of Hindenburg, and oath as Führer",
+              "dateTag": "1919–1934",
+              "lessonIndex": 5,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Night of the Long Knives against Ernst Röhm and the SA, death of Hindenburg, and oath…\"?",
+              "facts": [
+                "On 30 June 1934, during the Night of the Long Knives , Himmler’s SS arrested and shot Röhm plus dozens of SA leaders.",
+                "The death of Hindenburg removed the only official who could legally dismiss Hitler.",
+                "Specification focus: Night of the Long Knives against Ernst Röhm and the SA, death of Hindenburg, and oath as Führer"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Night Long Knives."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Night Long Knives mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Night Long Knives with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Night Long Knives"
             }
           ]
         }
@@ -258,18 +729,96 @@
           "anchors": [
             {
               "id": "f3_1_a1",
-              "title": "Heinrich Himmler, the SS, Gestapo secret police, block w",
-              "detail": "Heinrich Himmler, the SS, Gestapo secret police, block wardens, and informers"
+              "title": "Heinrich Himmler, the SS, Gestapo secret police, block wardens, and informers",
+              "detail": "Heinrich Himmler, the SS, Gestapo secret police, block wardens, and informers",
+              "dateTag": "1933–1945",
+              "lessonIndex": 6,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Heinrich Himmler, the SS, Gestapo secret police, block wardens, and informers\"?",
+              "facts": [
+                "Working alongside the SS stood the Gestapo secret police , led day-to-day by Reinhard Heydrich.",
+                "After the 1934 purge, Heinrich Himmler expanded the black-shirted SS into a vast state within the state.",
+                "Specification focus: Heinrich Himmler, the SS, Gestapo secret police, block wardens, and informers"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Heinrich Himmler."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Heinrich Himmler mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Heinrich Himmler with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Heinrich Himmler"
             },
             {
               "id": "f3_1_a2",
-              "title": "Concentration camps such as Dachau, People’s Court, and ",
-              "detail": "Concentration camps such as Dachau, People’s Court, and Roland Freisler"
+              "title": "Concentration camps such as Dachau, People’s Court, and Roland Freisler",
+              "detail": "Concentration camps such as Dachau, People’s Court, and Roland Freisler",
+              "dateTag": "1933–1945",
+              "lessonIndex": 6,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Concentration camps such as Dachau, People’s Court, and Roland Freisler\"?",
+              "facts": [
+                "Arrested opponents were thrown into concentration camps such as Dachau , Buchenwald, and Sachsenhausen.",
+                "For treason, Hitler created the People’s Court (Volksgerichtshof), later presided over by screaming zealot Roland Freisler .",
+                "Specification focus: Concentration camps such as Dachau, People’s Court, and Roland Freisler"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Concentration camps such."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Concentration camps such mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Concentration camps such with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Concentration camps such"
             },
             {
               "id": "f3_1_a3",
-              "title": "Concordat with the Catholic Church, Reich Church, Confes",
-              "detail": "Concordat with the Catholic Church, Reich Church, Confessional Church, and Martin Niemöller"
+              "title": "Concordat with the Catholic Church, Reich Church, Confessional Church, and Martin Niemöller",
+              "detail": "Concordat with the Catholic Church, Reich Church, Confessional Church, and Martin Niemöller",
+              "dateTag": "1933–1945",
+              "lessonIndex": 6,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Concordat with the Catholic Church, Reich Church, Confessional Church, and Martin…\"?",
+              "facts": [
+                "Pastors led by Martin Niemöller formed the breakaway Confessional Church to defend traditional Christian teaching against Nazi racism.",
+                "In July 1933, Hitler signed the Concordat with the Catholic Church .",
+                "Specification focus: Concordat with the Catholic Church, Reich Church, Confessional Church, and Martin Niemöller"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Concordat Catholic Church."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Concordat Catholic Church mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Concordat Catholic Church with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Concordat Catholic Church"
             }
           ]
         },
@@ -285,18 +834,96 @@
           "anchors": [
             {
               "id": "f3_2_a1",
-              "title": "Joseph Goebbels, Ministry of Enlightenment and Propagand",
-              "detail": "Joseph Goebbels, Ministry of Enlightenment and Propaganda, rallies, radio, press, and book burnings"
+              "title": "Joseph Goebbels, Ministry of Enlightenment and Propaganda, rallies, radio, press, and book burnings",
+              "detail": "Joseph Goebbels, Ministry of Enlightenment and Propaganda, rallies, radio, press, and book burnings",
+              "dateTag": "1933–1945",
+              "lessonIndex": 7,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Joseph Goebbels, Ministry of Enlightenment and Propaganda, rallies, radio, press, and…\"?",
+              "facts": [
+                "In March 1933, Hitler appointed Joseph Goebbels to lead the Ministry of Enlightenment and Propaganda .",
+                "Positive propaganda thrived through Speer-lit Nuremberg rallies, filmmaker Leni Riefenstahl ’s Triumph of the Will , and cheap state radios reaching 70 per cent of homes by 1939.",
+                "Specification focus: Joseph Goebbels, Ministry of Enlightenment and Propaganda, rallies, radio, press, and book burnings"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Joseph Goebbels."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Joseph Goebbels mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Joseph Goebbels with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Joseph Goebbels"
             },
             {
               "id": "f3_2_a2",
-              "title": "Escalation of antisemitism: 1933 boycott, 1935 Nuremberg",
-              "detail": "Escalation of antisemitism: 1933 boycott, 1935 Nuremberg Laws, and Kristallnacht (November 1938)"
+              "title": "Escalation of antisemitism: 1933 boycott, 1935 Nuremberg Laws, and Kristallnacht (November 1938)",
+              "detail": "Escalation of antisemitism: 1933 boycott, 1935 Nuremberg Laws, and Kristallnacht (November 1938)",
+              "dateTag": "1933–1945",
+              "lessonIndex": 7,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Escalation of antisemitism: 1933 boycott, 1935 Nuremberg Laws, and Kristallnacht…\"?",
+              "facts": [
+                "From early 1933, Nazi leaders launched an escalation of antisemitism .",
+                "In September 1935, the Nuremberg Laws stripped Jews of citizenship, voting rights, and legal protection.",
+                "Specification focus: Escalation of antisemitism: 1933 boycott, 1935 Nuremberg Laws, and Kristallnacht (November 1938)"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Escalation antisemitism."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Escalation antisemitism mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Escalation antisemitism with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Escalation antisemitism"
             },
             {
               "id": "f3_2_a3",
-              "title": "Persecution of Roma, disabled people, homosexuals, and t",
-              "detail": "Persecution of Roma, disabled people, homosexuals, and the Holocaust (Final Solution)"
+              "title": "Persecution of Roma, disabled people, homosexuals, and the Holocaust (Final Solution)",
+              "detail": "Persecution of Roma, disabled people, homosexuals, and the Holocaust (Final Solution)",
+              "dateTag": "1933–1945",
+              "lessonIndex": 7,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Persecution of Roma, disabled people, homosexuals, and the Holocaust (Final Solution)\"?",
+              "facts": [
+                "At the January 1942 Wannsee Conference, officials coordinated the Holocaust (Final Solution) —systematic murder across purpose-built extermination camps including Auschwitz-Birkenau, Treblinka, and Sobibor.",
+                "The regime enforced brutal persecution of Roma (Sinti and Roma people), stripping rights, imprisoning families in camps, and later murdering hundreds of thousands across occupied Europe.",
+                "Specification focus: Persecution of Roma, disabled people, homosexuals, and the Holocaust (Final Solution)"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Persecution Roma."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Persecution Roma mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Persecution Roma with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Persecution Roma"
             }
           ]
         },
@@ -312,18 +939,96 @@
           "anchors": [
             {
               "id": "f3_3_a1",
-              "title": "Youth opposition: Edelweiss Pirates, Swing Youth, and pa",
-              "detail": "Youth opposition: Edelweiss Pirates, Swing Youth, and passive non-conformity"
+              "title": "Youth opposition: Edelweiss Pirates, Swing Youth, and passive non-conformity",
+              "detail": "Youth opposition: Edelweiss Pirates, Swing Youth, and passive non-conformity",
+              "dateTag": "1933–1945",
+              "lessonIndex": 8,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Youth opposition: Edelweiss Pirates, Swing Youth, and passive non-conformity\"?",
+              "facts": [
+                "Working-class bands called the Edelweiss Pirates wore checked shirts, sang mocking songs, camped freely outside cities, and fought Hitler Youth patrols.",
+                "Middle-class Swing Youth rebelled through American jazz such as Louis Armstrong, British hairstyles, and dance clubs banned as “un-German”.",
+                "Specification focus: Youth opposition: Edelweiss Pirates, Swing Youth, and passive non-conformity"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Youth opposition."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Youth opposition mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Youth opposition with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Youth opposition"
             },
             {
               "id": "f3_3_a2",
-              "title": "Moral and student resistance: Bishop Galen, Dietrich Bon",
-              "detail": "Moral and student resistance: Bishop Galen, Dietrich Bonhoeffer, Sophie Scholl, and the White Rose"
+              "title": "Moral and student resistance: Bishop Galen, Dietrich Bonhoeffer, Sophie Scholl, and the White Rose",
+              "detail": "Moral and student resistance: Bishop Galen, Dietrich Bonhoeffer, Sophie Scholl, and the White Rose",
+              "dateTag": "1933–1945",
+              "lessonIndex": 8,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Moral and student resistance: Bishop Galen, Dietrich Bonhoeffer, Sophie Scholl, and…\"?",
+              "facts": [
+                "In 1942–1943, Munich student Sophie Scholl , her brother Hans, and friends formed the White Rose .",
+                "In August 1941, Catholic Bishop Galen of Münster led fearless moral resistance with sermons condemning the secret T4 murder of disabled Germans.",
+                "Specification focus: Moral and student resistance: Bishop Galen, Dietrich Bonhoeffer, Sophie Scholl, and the White Rose"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Moral student resistance."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Moral student resistance mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Moral student resistance with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Moral student resistance"
             },
             {
               "id": "f3_3_a3",
-              "title": "Military resistance: Kreisau Circle, Claus von Stauffenb",
-              "detail": "Military resistance: Kreisau Circle, Claus von Stauffenberg, and the July 1944 Bomb Plot"
+              "title": "Military resistance: Kreisau Circle, Claus von Stauffenberg, and the July 1944 Bomb Plot",
+              "detail": "Military resistance: Kreisau Circle, Claus von Stauffenberg, and the July 1944 Bomb Plot",
+              "dateTag": "1933–1945",
+              "lessonIndex": 8,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Military resistance: Kreisau Circle, Claus von Stauffenberg, and the July 1944 Bomb Plot\"?",
+              "facts": [
+                "On 20 July 1944, war-wounded Colonel Claus von Stauffenberg placed a briefcase bomb under Hitler’s map table at the Wolf’s Lair headquarters (Operation Valkyrie).",
+                "Once Hitler spoke on radio proving he lived, the July 1944 Bomb Plot collapsed within hours.",
+                "Specification focus: Military resistance: Kreisau Circle, Claus von Stauffenberg, and the July 1944 Bomb Plot"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Military resistance."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Military resistance mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Military resistance with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Military resistance"
             }
           ]
         }
@@ -348,18 +1053,96 @@
           "anchors": [
             {
               "id": "f4_1_a1",
-              "title": "Hitler Youth (HJ), League of German Maidens (BDM), indoc",
-              "detail": "Hitler Youth (HJ), League of German Maidens (BDM), indoctrination, and 1939 compulsion"
+              "title": "Hitler Youth (HJ), League of German Maidens (BDM), indoctrination, and 1939 compulsion",
+              "detail": "Hitler Youth (HJ), League of German Maidens (BDM), indoctrination, and 1939 compulsion",
+              "dateTag": "1933–1945",
+              "lessonIndex": 9,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Hitler Youth (HJ), League of German Maidens (BDM), indoctrination, and 1939 compulsion\"?",
+              "facts": [
+                "Girls joined the League of German Maidens (BDM) .",
+                "In March 1939, strict 1939 compulsion ordered every eligible child into HJ or BDM under threat of fines or arrest for parents.",
+                "Specification focus: Hitler Youth (HJ), League of German Maidens (BDM), indoctrination, and 1939 compulsion"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Hitler Youth."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Hitler Youth mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Hitler Youth with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Hitler Youth"
             },
             {
               "id": "f4_1_a2",
-              "title": "School curriculum control: eugenics, Nazi history, mathe",
-              "detail": "School curriculum control: eugenics, Nazi history, mathematics, and physical fitness"
+              "title": "School curriculum control: eugenics, Nazi history, mathematics, and physical fitness",
+              "detail": "School curriculum control: eugenics, Nazi history, mathematics, and physical fitness",
+              "dateTag": "1933–1945",
+              "lessonIndex": 9,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"School curriculum control: eugenics, Nazi history, mathematics, and physical fitness\"?",
+              "facts": [
+                "Nazis swiftly took tight school curriculum control .",
+                "Physical fitness rose to 15 per cent of school timetables because Hitler prized tough bodies over books.",
+                "Specification focus: School curriculum control: eugenics, Nazi history, mathematics, and physical fitness"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing School curriculum control."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why School curriculum control mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on School curriculum control with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "School curriculum control"
             },
             {
               "id": "f4_1_a3",
-              "title": "Teachers’ League, Adolf Hitler Schools, and tensions bet",
-              "detail": "Teachers’ League, Adolf Hitler Schools, and tensions between enthusiasm and resentment"
+              "title": "Teachers’ League, Adolf Hitler Schools, and tensions between enthusiasm and resentment",
+              "detail": "Teachers’ League, Adolf Hitler Schools, and tensions between enthusiasm and resentment",
+              "dateTag": "1933–1945",
+              "lessonIndex": 9,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Teachers’ League, Adolf Hitler Schools, and tensions between enthusiasm and resentment\"?",
+              "facts": [
+                "Still, forcing unwilling teenagers into uniforms deepened tensions between enthusiasm and resentment —feeding underground rebellions like the Edelweiss Pirates and Swing Youth.",
+                "For promising future leaders, the regime opened elite boarding academies called Adolf Hitler Schools and Napolas.",
+                "Specification focus: Teachers’ League, Adolf Hitler Schools, and tensions between enthusiasm and resentment"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Teachers’ League."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Teachers’ League mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Teachers’ League with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Teachers’ League"
             }
           ]
         },
@@ -375,18 +1158,96 @@
           "anchors": [
             {
               "id": "f4_2_a1",
-              "title": "Policies towards women: Kinder, Küche, Kirche, marriage ",
-              "detail": "Policies towards women: Kinder, Küche, Kirche, marriage loans, Mother’s Cross, and labour shortages"
+              "title": "Policies towards women: Kinder, Küche, Kirche, marriage loans, Mother’s Cross, and labour shortages",
+              "detail": "Policies towards women: Kinder, Küche, Kirche, marriage loans, Mother’s Cross, and labour shortages",
+              "dateTag": "1933–1945",
+              "lessonIndex": 10,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Policies towards women: Kinder, Küche, Kirche, marriage loans, Mother’s Cross, and…\"?",
+              "facts": [
+                "Female doctors, lawyers, and civil servants lost jobs to lift birth rates, supported by marriage loans, Mother’s Cross medals, and SS Lebensborn maternity homes rewarding racially selected births.",
+                "Nazi propaganda restricted women to Kinder, Küche, Kirche (Children, Kitchen, Church).",
+                "Specification focus: Policies towards women: Kinder, Küche, Kirche, marriage loans, Mother’s Cross, and labour shortages"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Policies towards women."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Policies towards women mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Policies towards women with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Policies towards women"
             },
             {
               "id": "f4_2_a2",
-              "title": "Reducing unemployment: RAD, autobahns, conscription, rea",
-              "detail": "Reducing unemployment: RAD, autobahns, conscription, rearmament, and invisible unemployment"
+              "title": "Reducing unemployment: RAD, autobahns, conscription, rearmament, and invisible unemployment",
+              "detail": "Reducing unemployment: RAD, autobahns, conscription, rearmament, and invisible unemployment",
+              "dateTag": "1933–1945",
+              "lessonIndex": 10,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Reducing unemployment: RAD, autobahns, conscription, rearmament, and invisible…\"?",
+              "facts": [
+                "Nazi statistics hid true joblessness through clever invisible unemployment .",
+                "Official unemployment fell from six million in 1932 to under half a million by 1939.",
+                "Specification focus: Reducing unemployment: RAD, autobahns, conscription, rearmament, and invisible unemployment"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Reducing unemployment."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Reducing unemployment mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Reducing unemployment with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Reducing unemployment"
             },
             {
               "id": "f4_2_a3",
-              "title": "German Labour Front (DAF), Strength Through Joy (KdF), B",
-              "detail": "German Labour Front (DAF), Strength Through Joy (KdF), Beauty of Labour, and wages versus prices"
+              "title": "German Labour Front (DAF), Strength Through Joy (KdF), Beauty of Labour, and wages versus prices",
+              "detail": "German Labour Front (DAF), Strength Through Joy (KdF), Beauty of Labour, and wages versus prices",
+              "dateTag": "1933–1945",
+              "lessonIndex": 10,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"German Labour Front (DAF), Strength Through Joy (KdF), Beauty of Labour, and wages…\"?",
+              "facts": [
+                "After banning unions in 1933, Robert Ley’s German Labour Front (DAF) controlled every worker.",
+                "Comparing wages versus prices reveals a mixed verdict on living standards.",
+                "Specification focus: German Labour Front (DAF), Strength Through Joy (KdF), Beauty of Labour, and wages versus prices"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing German Labour Front."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why German Labour Front mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on German Labour Front with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "German Labour Front"
             }
           ]
         },
@@ -402,18 +1263,96 @@
           "anchors": [
             {
               "id": "f4_3_a1",
-              "title": "Rationing, shortages, black market, evacuations, and shi",
-              "detail": "Rationing, shortages, black market, evacuations, and shifting wartime civilian morale"
+              "title": "Rationing, shortages, black market, evacuations, and shifting wartime civilian morale",
+              "detail": "Rationing, shortages, black market, evacuations, and shifting wartime civilian morale",
+              "dateTag": "1933–1945",
+              "lessonIndex": 11,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Rationing, shortages, black market, evacuations, and shifting wartime civilian morale\"?",
+              "facts": [
+                "Early victories briefly raised shifting wartime civilian morale .",
+                "Yet biting winters and worsening shortages emptied shelves, fuelling an illegal black market in coffee, butter, and coats.",
+                "Specification focus: Rationing, shortages, black market, evacuations, and shifting wartime civilian morale"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Rationing."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Rationing mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Rationing with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Rationing"
             },
             {
               "id": "f4_3_a2",
-              "title": "Albert Speer, Total War mobilisation, women in war facto",
-              "detail": "Albert Speer, Total War mobilisation, women in war factories, and forced foreign labour"
+              "title": "Albert Speer, Total War mobilisation, women in war factories, and forced foreign labour",
+              "detail": "Albert Speer, Total War mobilisation, women in war factories, and forced foreign labour",
+              "dateTag": "1933–1945",
+              "lessonIndex": 11,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Albert Speer, Total War mobilisation, women in war factories, and forced foreign labour\"?",
+              "facts": [
+                "Armaments Minister Albert Speer streamlined factories for ruthless Total War mobilisation —most cafés, theatres, and luxury shops were closed to save fuel and labour for tanks and aircraft.",
+                "Even larger was brutal forced foreign labour .",
+                "Specification focus: Albert Speer, Total War mobilisation, women in war factories, and forced foreign labour"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Albert Speer."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Albert Speer mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Albert Speer with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Albert Speer"
             },
             {
               "id": "f4_3_a3",
-              "title": "Allied area bombing (Hamburg, Dresden), final defeat, an",
-              "detail": "Allied area bombing (Hamburg, Dresden), final defeat, and collapse in May 1945"
+              "title": "Allied area bombing (Hamburg, Dresden), final defeat, and collapse in May 1945",
+              "detail": "Allied area bombing (Hamburg, Dresden), final defeat, and collapse in May 1945",
+              "dateTag": "1933–1945",
+              "lessonIndex": 11,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Allied area bombing (Hamburg, Dresden), final defeat, and collapse in May 1945\"?",
+              "facts": [
+                "From 1942, British and US air forces waged relentless Allied area bombing (Hamburg, Dresden) to smash factories, railways, and civilian will.",
+                "Eight days later, surrender sealed final defeat and collapse in May 1945 .",
+                "Specification focus: Allied area bombing (Hamburg, Dresden), final defeat, and collapse in May 1945"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Allied area bombing."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Allied area bombing mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Allied area bombing with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Allied area bombing"
             }
           ]
         }

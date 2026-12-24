@@ -76,7 +76,7 @@
                   {
                     "id": "kt1_t1_p2_ev",
                     "tier": 4,
-                    "label": "Stalin vs His Rivals: Strengths & Weak",
+                    "label": "Stalin vs Rivals: Strengths & Limits",
                     "dateChip": "1924–1953",
                     "lessonIndex": 1,
                     "stageIndex": 1,
@@ -168,7 +168,7 @@
         "tier": 1,
         "side": "left",
         "color": "#b45309",
-        "label": "KT3: 3. Purges, show trials, and cult of Stal",
+        "label": "KT3: Purges, Show Trials & Cult of Stalin",
         "dateChip": "1934–1939",
         "lessonIndex": 4,
         "stageIndex": 0,
@@ -200,7 +200,7 @@
                   {
                     "id": "kt3_t1_p1_ev",
                     "tier": 4,
-                    "label": "Kirov’s Assassination & the Great Terr",
+                    "label": "Kirov’s Murder & the Great Terror",
                     "dateChip": "Dec 1934–1936",
                     "lessonIndex": 4,
                     "stageIndex": 0,
@@ -263,7 +263,7 @@
               {
                 "id": "kt4_t1_p1",
                 "tier": 3,
-                "label": "Living and working conditions in towns and",
+                "label": "Living & Working Conditions (Town/Farm)",
                 "dateChip": "1924–1953",
                 "lessonIndex": 6,
                 "stageIndex": 0,
@@ -273,7 +273,7 @@
                   {
                     "id": "kt4_t1_p1_ev",
                     "tier": 4,
-                    "label": "Living Conditions in Booming Soviet To",
+                    "label": "Living Conditions in Booming Towns",
                     "dateChip": "1924–1953",
                     "lessonIndex": 6,
                     "stageIndex": 0,
@@ -314,7 +314,7 @@
         "tier": 1,
         "side": "right",
         "color": "#4338ca",
-        "label": "KT5: 5. The Second World War and after, 1941–",
+        "label": "KT5: World War Two & After (1941–53)",
         "dateChip": "1941–1953",
         "lessonIndex": 9,
         "stageIndex": 0,
@@ -346,7 +346,7 @@
                   {
                     "id": "kt5_t1_p1_ev",
                     "tier": 4,
-                    "label": "From the Nazi–Soviet Pact to Surprise ",
+                    "label": "Nazi–Soviet Pact to Barbarossa (1941)",
                     "dateChip": "1939–Jun 1941",
                     "lessonIndex": 9,
                     "stageIndex": 0,
@@ -358,7 +358,7 @@
               {
                 "id": "kt5_t1_p2",
                 "tier": 3,
-                "label": "Post-war reconstruction and control to Sta",
+                "label": "Post-War Reconstruction to Stalin’s Death",
                 "dateChip": "1942–1944",
                 "lessonIndex": 10,
                 "stageIndex": 1,

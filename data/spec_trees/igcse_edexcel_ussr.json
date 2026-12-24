@@ -5,7 +5,10 @@
   "courseTitle": "Dictatorship and conflict in the USSR, 1924–53",
   "examDateBoundary": "1924–1953 (Syllabus 2027–2029)",
   "disclaimer": "Independent educational resource aligned to Pearson Edexcel International GCSE History (4HI1) — not endorsed by Pearson.",
-  "nonExaminedContextNote": "Zero SPaG marks are awarded on Pearson Edexcel International GCSE History (4HI1) Papers 1 and 2.",
+  "nonExaminedContextNote": {
+    "badge": "Edexcel IGCSE Scope & Zero-SPaG Rule",
+    "summary": "Zero SPaG marks are awarded on Pearson Edexcel International GCSE History (4HI1) Papers 1 and 2."
+  },
   "rescueTop10": [
     {
       "year": "1924",
@@ -79,12 +82,64 @@
             {
               "id": "f1_1_a1",
               "title": "Rivals: Stalin, Trotsky, Kamenev, Zinoviev, and Bukharin",
-              "detail": "Rivals: Stalin, Trotsky, Kamenev, Zinoviev, and Bukharin"
+              "detail": "Rivals: Stalin, Trotsky, Kamenev, Zinoviev, and Bukharin",
+              "dateTag": "1924–1929",
+              "lessonIndex": 0,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Rivals: Stalin, Trotsky, Kamenev, Zinoviev, and Bukharin\"?",
+              "facts": [
+                "Yet because the Testament also criticised Trotsky, Zinoviev, Kamenev, and Bukharin, embarrassed rivals voted in May 1924 to keep the letter hidden, sparing Stalin’s career at its weakest moment.",
+                "Grigory Zinoviev led Leningrad and Lev Kamenev chaired Moscow, though both had hesitated in October 1917.",
+                "Specification focus: Rivals: Stalin, Trotsky, Kamenev, Zinoviev, and Bukharin"
+              ],
+              "examLens": {
+                "lensType": "Edexcel IGCSE 4HI1 Paper 1 Depth Study (4HI1/01 Opt 5 · Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Q(a) Impression (6m)",
+                    "text": "Identify the author’s impression on Rivals supported by language/tone and content selection from the extract."
+                  },
+                  {
+                    "label": "Q(b) Explain Two Effects (8m)",
+                    "text": "Explain two distinct consequences of Rivals with precise historical detail."
+                  },
+                  {
+                    "label": "Q(c) 16-Mark Judgement Essay",
+                    "text": "Analyse three factors (including both stimulus bullets plus one of your own) on Rivals and reach a clear judgement (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Rivals"
             },
             {
               "id": "f1_1_a2",
               "title": "Reasons for Stalin’s victory by 1929",
-              "detail": "Reasons for Stalin’s victory by 1929"
+              "detail": "Reasons for Stalin’s victory by 1929",
+              "dateTag": "1924–1929",
+              "lessonIndex": 0,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Reasons for Stalin’s victory by 1929\"?",
+              "facts": [
+                "Yet because the Testament also criticised Trotsky, Zinoviev, Kamenev, and Bukharin, embarrassed rivals voted in May 1924 to keep the letter hidden, sparing Stalin’s career at its weakest moment.",
+                "Appointed General Secretary in 1922, Stalin commanded hiring, promoting, transferring, and expelling Communist Party officials across every city, republic, and factory branch.",
+                "Specification focus: Reasons for Stalin’s victory by 1929"
+              ],
+              "examLens": {
+                "lensType": "Edexcel IGCSE 4HI1 Paper 1 Depth Study (4HI1/01 Opt 5 · Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Q(a) Impression (6m)",
+                    "text": "Identify the author’s impression on Reasons Stalin’s victory supported by language/tone and content selection from the extract."
+                  },
+                  {
+                    "label": "Q(b) Explain Two Effects (8m)",
+                    "text": "Explain two distinct consequences of Reasons Stalin’s victory with precise historical detail."
+                  },
+                  {
+                    "label": "Q(c) 16-Mark Judgement Essay",
+                    "text": "Analyse three factors (including both stimulus bullets plus one of your own) on Reasons Stalin’s victory and reach a clear judgement (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Reasons Stalin’s victory"
             }
           ]
         }
@@ -109,13 +164,65 @@
           "anchors": [
             {
               "id": "f2_1_a1",
-              "title": "Gosplan, Five-Year Plans, Stakhanovites, and industriali",
-              "detail": "Gosplan, Five-Year Plans, Stakhanovites, and industrialisation"
+              "title": "Gosplan, Five-Year Plans, Stakhanovites, and industrialisation",
+              "detail": "Gosplan, Five-Year Plans, Stakhanovites, and industrialisation",
+              "dateTag": "1928–1934",
+              "lessonIndex": 2,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Gosplan, Five-Year Plans, Stakhanovites, and industrialisation\"?",
+              "facts": [
+                "Stalin feared hungry industrial cities would stall his Five-Year Plans—and believed exporting grain abroad was the only way to buy foreign steel and factory machinery .",
+                "By 1927–28, sharp grain crises alarmed Stalin, pushing him into collectivisation by 1929.",
+                "Specification focus: Gosplan, Five-Year Plans, Stakhanovites, and industrialisation"
+              ],
+              "examLens": {
+                "lensType": "Edexcel IGCSE 4HI1 Paper 1 Depth Study (4HI1/01 Opt 5 · Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Q(a) Impression (6m)",
+                    "text": "Identify the author’s impression on Gosplan supported by language/tone and content selection from the extract."
+                  },
+                  {
+                    "label": "Q(b) Explain Two Effects (8m)",
+                    "text": "Explain two distinct consequences of Gosplan with precise historical detail."
+                  },
+                  {
+                    "label": "Q(c) 16-Mark Judgement Essay",
+                    "text": "Analyse three factors (including both stimulus bullets plus one of your own) on Gosplan and reach a clear judgement (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Gosplan"
             },
             {
               "id": "f2_1_a2",
               "title": "Collectivisation, kulaks, Kolkhoz, and the Great Famine",
-              "detail": "Collectivisation, kulaks, Kolkhoz, and the Great Famine"
+              "detail": "Collectivisation, kulaks, Kolkhoz, and the Great Famine",
+              "dateTag": "1928–1934",
+              "lessonIndex": 2,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Collectivisation, kulaks, Kolkhoz, and the Great Famine\"?",
+              "facts": [
+                "By 1927–28, sharp grain crises alarmed Stalin, pushing him into collectivisation by 1929.",
+                "In December 1929, Stalin vowed to destroy the kulaks as a class.",
+                "Specification focus: Collectivisation, kulaks, Kolkhoz, and the Great Famine"
+              ],
+              "examLens": {
+                "lensType": "Edexcel IGCSE 4HI1 Paper 1 Depth Study (4HI1/01 Opt 5 · Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Q(a) Impression (6m)",
+                    "text": "Identify the author’s impression on Collectivisation supported by language/tone and content selection from the extract."
+                  },
+                  {
+                    "label": "Q(b) Explain Two Effects (8m)",
+                    "text": "Explain two distinct consequences of Collectivisation with precise historical detail."
+                  },
+                  {
+                    "label": "Q(c) 16-Mark Judgement Essay",
+                    "text": "Analyse three factors (including both stimulus bullets plus one of your own) on Collectivisation and reach a clear judgement (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Collectivisation"
             }
           ]
         }
@@ -140,13 +247,65 @@
           "anchors": [
             {
               "id": "f3_1_a1",
-              "title": "Kirov murder, Great Purges, Show Trials, NKVD, and Gulag",
-              "detail": "Kirov murder, Great Purges, Show Trials, NKVD, and Gulags"
+              "title": "Kirov murder, Great Purges, Show Trials, NKVD, and Gulags",
+              "detail": "Kirov murder, Great Purges, Show Trials, NKVD, and Gulags",
+              "dateTag": "1934–1939",
+              "lessonIndex": 4,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Kirov murder, Great Purges, Show Trials, NKVD, and Gulags\"?",
+              "facts": [
+                "Blaming a vast “Trotskyite conspiracy”, Stalin passed emergency laws enabling swift arrests, secret trials, and immediate executions without appeal—turning party paranoia into the sweeping Great Purges .",
+                "Stalin staged three Moscow Show Trials in 1936, 1937, and 1938.",
+                "Specification focus: Kirov murder, Great Purges, Show Trials, NKVD, and Gulags"
+              ],
+              "examLens": {
+                "lensType": "Edexcel IGCSE 4HI1 Paper 1 Depth Study (4HI1/01 Opt 5 · Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Q(a) Impression (6m)",
+                    "text": "Identify the author’s impression on Kirov murder supported by language/tone and content selection from the extract."
+                  },
+                  {
+                    "label": "Q(b) Explain Two Effects (8m)",
+                    "text": "Explain two distinct consequences of Kirov murder with precise historical detail."
+                  },
+                  {
+                    "label": "Q(c) 16-Mark Judgement Essay",
+                    "text": "Analyse three factors (including both stimulus bullets plus one of your own) on Kirov murder and reach a clear judgement (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Kirov murder"
             },
             {
               "id": "f3_1_a2",
               "title": "Cult of Stalin, censorship, and rewriting history",
-              "detail": "Cult of Stalin, censorship, and rewriting history"
+              "detail": "Cult of Stalin, censorship, and rewriting history",
+              "dateTag": "1934–1939",
+              "lessonIndex": 4,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Cult of Stalin, censorship, and rewriting history\"?",
+              "facts": [
+                "By 1934, Stalin’s harsh policies had bred quiet resentment even inside the Communist Party.",
+                "Stalin staged three Moscow Show Trials in 1936, 1937, and 1938.",
+                "Specification focus: Cult of Stalin, censorship, and rewriting history"
+              ],
+              "examLens": {
+                "lensType": "Edexcel IGCSE 4HI1 Paper 1 Depth Study (4HI1/01 Opt 5 · Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Q(a) Impression (6m)",
+                    "text": "Identify the author’s impression on Cult Stalin supported by language/tone and content selection from the extract."
+                  },
+                  {
+                    "label": "Q(b) Explain Two Effects (8m)",
+                    "text": "Explain two distinct consequences of Cult Stalin with precise historical detail."
+                  },
+                  {
+                    "label": "Q(c) 16-Mark Judgement Essay",
+                    "text": "Analyse three factors (including both stimulus bullets plus one of your own) on Cult Stalin and reach a clear judgement (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Cult Stalin"
             }
           ]
         }
@@ -172,12 +331,64 @@
             {
               "id": "f4_1_a1",
               "title": "Living and working conditions in towns and countryside",
-              "detail": "Living and working conditions in towns and countryside"
+              "detail": "Living and working conditions in towns and countryside",
+              "dateTag": "1924–1941",
+              "lessonIndex": 7,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Living and working conditions in towns and countryside\"?",
+              "facts": [
+                "From 1931–35, decrees restored strict teacher authority, exams, school uniforms and homework.",
+                "Expanding primary schooling pushed adult literacy above 87 per cent by 1939.",
+                "Specification focus: Living and working conditions in towns and countryside"
+              ],
+              "examLens": {
+                "lensType": "Edexcel IGCSE 4HI1 Paper 1 Depth Study (4HI1/01 Opt 5 · Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Q(a) Impression (6m)",
+                    "text": "Identify the author’s impression on Living working conditions supported by language/tone and content selection from the extract."
+                  },
+                  {
+                    "label": "Q(b) Explain Two Effects (8m)",
+                    "text": "Explain two distinct consequences of Living working conditions with precise historical detail."
+                  },
+                  {
+                    "label": "Q(c) 16-Mark Judgement Essay",
+                    "text": "Analyse three factors (including both stimulus bullets plus one of your own) on Living working conditions and reach a clear judgement (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Living working conditions"
             },
             {
               "id": "f4_1_a2",
               "title": "Education, youth, women, religion, and ethnic minorities",
-              "detail": "Education, youth, women, religion, and ethnic minorities"
+              "detail": "Education, youth, women, religion, and ethnic minorities",
+              "dateTag": "1924–1941",
+              "lessonIndex": 7,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Education, youth, women, religion, and ethnic minorities\"?",
+              "facts": [
+                "Older youths joined the Komsomol (Young Communist League), exceeding ten million members by 1940.",
+                "Stalin sharply overhauled Soviet education , reversing 1920s permissive classrooms to train reliable engineers and loyal citizens.",
+                "Specification focus: Education, youth, women, religion, and ethnic minorities"
+              ],
+              "examLens": {
+                "lensType": "Edexcel IGCSE 4HI1 Paper 1 Depth Study (4HI1/01 Opt 5 · Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Q(a) Impression (6m)",
+                    "text": "Identify the author’s impression on Education supported by language/tone and content selection from the extract."
+                  },
+                  {
+                    "label": "Q(b) Explain Two Effects (8m)",
+                    "text": "Explain two distinct consequences of Education with precise historical detail."
+                  },
+                  {
+                    "label": "Q(c) 16-Mark Judgement Essay",
+                    "text": "Analyse three factors (including both stimulus bullets plus one of your own) on Education and reach a clear judgement (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Education"
             }
           ]
         }
@@ -203,12 +414,64 @@
             {
               "id": "f5_1_a1",
               "title": "German invasion, Stalingrad, and total war",
-              "detail": "German invasion, Stalingrad, and total war"
+              "detail": "German invasion, Stalingrad, and total war",
+              "dateTag": "1941–1953",
+              "lessonIndex": 9,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"German invasion, Stalingrad, and total war\"?",
+              "facts": [
+                "Yet at dawn on 22 June 1941, Germany shattered the pact by launching Operation Barbarossa with over three million Axis troops across a vast two-thousand-mile frontier.",
+                "By October 1941, exhausted German armies drove within twenty miles of Moscow , sending panic waves across government offices.",
+                "Specification focus: German invasion, Stalingrad, and total war"
+              ],
+              "examLens": {
+                "lensType": "Edexcel IGCSE 4HI1 Paper 1 Depth Study (4HI1/01 Opt 5 · Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Q(a) Impression (6m)",
+                    "text": "Identify the author’s impression on German invasion supported by language/tone and content selection from the extract."
+                  },
+                  {
+                    "label": "Q(b) Explain Two Effects (8m)",
+                    "text": "Explain two distinct consequences of German invasion with precise historical detail."
+                  },
+                  {
+                    "label": "Q(c) 16-Mark Judgement Essay",
+                    "text": "Analyse three factors (including both stimulus bullets plus one of your own) on German invasion and reach a clear judgement (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "German invasion"
             },
             {
               "id": "f5_1_a2",
               "title": "Post-war reconstruction and control to Stalin’s death",
-              "detail": "Post-war reconstruction and control to Stalin’s death"
+              "detail": "Post-war reconstruction and control to Stalin’s death",
+              "dateTag": "1941–1953",
+              "lessonIndex": 9,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Post-war reconstruction and control to Stalin’s death\"?",
+              "facts": [
+                "In August 1939, Stalin signed the Nazi–Soviet Pact with Adolf Hitler to buy precious time and avoid an early war.",
+                "Yet paranoid wartime fear struck minorities ruthlessly too: in autumn 1941 Stalin deported over 400,000 Volga Germans east, later followed by Chechens and Crimean Tatars in 1944.",
+                "Specification focus: Post-war reconstruction and control to Stalin’s death"
+              ],
+              "examLens": {
+                "lensType": "Edexcel IGCSE 4HI1 Paper 1 Depth Study (4HI1/01 Opt 5 · Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Q(a) Impression (6m)",
+                    "text": "Identify the author’s impression on Post-war reconstruction control supported by language/tone and content selection from the extract."
+                  },
+                  {
+                    "label": "Q(b) Explain Two Effects (8m)",
+                    "text": "Explain two distinct consequences of Post-war reconstruction control with precise historical detail."
+                  },
+                  {
+                    "label": "Q(c) 16-Mark Judgement Essay",
+                    "text": "Analyse three factors (including both stimulus bullets plus one of your own) on Post-war reconstruction control and reach a clear judgement (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Post-war reconstruction control"
             }
           ]
         }

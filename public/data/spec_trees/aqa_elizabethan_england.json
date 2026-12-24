@@ -5,7 +5,10 @@
   "courseTitle": "Elizabethan England, c1568–1603",
   "examDateBoundary": "c1568–1603",
   "disclaimer": "Aligned to AQA GCSE (9–1) History (8145/2B/C). Independent educational resource — not endorsed by AQA.",
-  "nonExaminedContextNote": "Brief 1558–59 accession and Religious Settlement facts anchor c1568–1603 answers cleanly; keep every Q1/Q2/Q3/Q4 argument inside Elizabeth I’s reign (never 1605 Gunpowder Plot or 1607 Jamestown).",
+  "nonExaminedContextNote": {
+    "badge": "Exam Scope & Date Boundary",
+    "summary": "Brief 1558–59 accession and Religious Settlement facts anchor c1568–1603 answers cleanly; keep every Q1/Q2/Q3/Q4 argument inside Elizabeth I’s reign (never 1605 Gunpowder Plot or 1607 Jamestown)."
+  },
   "rescueTop10": [
     {
       "year": "1558–1590",
@@ -77,14 +80,69 @@
           ],
           "anchors": [
             {
-              "title": "Elizabeth I’s background and character; court life including patronage and ",
-              "specStatement": "Elizabeth I’s background and character; court life including patronage and royal progresses"
+              "title": "Elizabeth I’s background and character; court life including patronage and royal progresses",
+              "specStatement": "Elizabeth I’s background and character; court life including patronage and royal progresses",
+              "id": "kt1_1_a1",
+              "dateTag": "c1568–1603 (1558–59 context)",
+              "lessonIndex": 0,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Elizabeth I’s background and character; court life including patronage and royal…\"?",
+              "facts": [
+                "Every summer, Elizabeth took court life onto the road through glittering royal progresses across southern and Midland counties.",
+                "To rise in wealth or status, ambitious families needed patronage : valuable royal jobs, tax-collecting posts, land grants, and knighthoods that Elizabeth guarded carefully.",
+                "Specification focus: Elizabeth I’s background and character; court life including patronage and royal progresses"
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 · Section B (British Depth Study) (8145/2B/C)",
+                "points": [
+                  {
+                    "label": "Q1 How Convincing (8m)",
+                    "text": "Test an historian’s interpretation on Elizabeth I’s background using two developed paragraphs of precise factual knowledge (no provenance needed)."
+                  },
+                  {
+                    "label": "Q2 Explain Importance (8m)",
+                    "text": "Explain two distinct consequences or changes linked to Elizabeth I’s background across the period."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Build a chronological cause-and-consequence narrative explaining how events around Elizabeth I’s background developed."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Elizabeth I’s background"
             },
             {
-              "title": "Key ministers: William Cecil (Lord Burghley), Sir Francis Walsingham, Rober",
-              "specStatement": "Key ministers: William Cecil (Lord Burghley), Sir Francis Walsingham, Robert Dudley (Earl of Leicester), and Sir Christopher Hatton"
+              "title": "Key ministers: William Cecil (Lord Burghley), Sir Francis Walsingham, Robert Dudley (Earl of Leicester), and Sir Christopher Hatton",
+              "specStatement": "Key ministers: William Cecil (Lord Burghley), Sir Francis Walsingham, Robert Dudley (Earl of Leicester), and Sir Christopher Hatton",
+              "id": "kt1_1_a2",
+              "dateTag": "c1568–1603 (1558–59 context)",
+              "lessonIndex": 0,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Key ministers: William Cecil (Lord Burghley), Sir Francis Walsingham, Robert Dudley…\"?",
+              "facts": [
+                "Foremost among them stood William Cecil , created Lord Burghley in 1571.",
+                "By contrast, Robert Dudley —created Earl of Leicester in 1564—was Elizabeth’s lifelong emotional favourite and Master of the Horse.",
+                "Specification focus: Key ministers: William Cecil (Lord Burghley), Sir Francis Walsingham, Robert Dudley (Earl of Leicester), and Sir Christopher Hatton"
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 · Section B (British Depth Study) (8145/2B/C)",
+                "points": [
+                  {
+                    "label": "Q1 How Convincing (8m)",
+                    "text": "Test an historian’s interpretation on Key ministers using two developed paragraphs of precise factual knowledge (no provenance needed)."
+                  },
+                  {
+                    "label": "Q2 Explain Importance (8m)",
+                    "text": "Explain two distinct consequences or changes linked to Key ministers across the period."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Build a chronological cause-and-consequence narrative explaining how events around Key ministers developed."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Key ministers"
             }
-          ]
+          ],
+          "outsideFenceTrap": "Avoid James I (1603+) clashes or Edward VI policies."
         },
         {
           "id": "kt1_2",
@@ -97,14 +155,69 @@
           ],
           "anchors": [
             {
-              "title": "Relations between Elizabeth I, the Privy Council, and Parliament (monopolie",
-              "specStatement": "Relations between Elizabeth I, the Privy Council, and Parliament (monopolies, taxation, freedom of speech)"
+              "title": "Relations between Elizabeth I, the Privy Council, and Parliament (monopolies, taxation, freedom of speech)",
+              "specStatement": "Relations between Elizabeth I, the Privy Council, and Parliament (monopolies, taxation, freedom of speech)",
+              "id": "kt1_2_a1",
+              "dateTag": "c1568–1603 (1558–59 context)",
+              "lessonIndex": 1,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Relations between Elizabeth I, the Privy Council, and Parliament (monopolies,…\"?",
+              "facts": [
+                "Even when unanimous Privy Councillors begged her to name an heir or execute Mary, Queen of Scots, Elizabeth stood firm.",
+                "Elizabeth’s chief motive for calling Parliament was extraordinary taxation , known as subsidies.",
+                "Specification focus: Relations between Elizabeth I, the Privy Council, and Parliament (monopolies, taxation, freedom of speech)"
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 · Section B (British Depth Study) (8145/2B/C)",
+                "points": [
+                  {
+                    "label": "Q1 How Convincing (8m)",
+                    "text": "Test an historian’s interpretation on Relations between Elizabeth using two developed paragraphs of precise factual knowledge (no provenance needed)."
+                  },
+                  {
+                    "label": "Q2 Explain Importance (8m)",
+                    "text": "Explain two distinct consequences or changes linked to Relations between Elizabeth across the period."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Build a chronological cause-and-consequence narrative explaining how events around Relations between Elizabeth developed."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Relations between Elizabeth"
             },
             {
-              "title": "Role of Lords Lieutenant and Justices of the Peace (JPs) in local governmen",
-              "specStatement": "Role of Lords Lieutenant and Justices of the Peace (JPs) in local government"
+              "title": "Role of Lords Lieutenant and Justices of the Peace (JPs) in local government",
+              "specStatement": "Role of Lords Lieutenant and Justices of the Peace (JPs) in local government",
+              "id": "kt1_2_a2",
+              "dateTag": "c1568–1603 (1558–59 context)",
+              "lessonIndex": 1,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Role of Lords Lieutenant and Justices of the Peace (JPs) in local government\"?",
+              "facts": [
+                "Outside London, local government depended entirely on unpaid county elites rather than salaried police.",
+                "Lords Lieutenant commanded county militias and inspected warning beacons.",
+                "Specification focus: Role of Lords Lieutenant and Justices of the Peace (JPs) in local government"
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 · Section B (British Depth Study) (8145/2B/C)",
+                "points": [
+                  {
+                    "label": "Q1 How Convincing (8m)",
+                    "text": "Test an historian’s interpretation on Role Lords Lieutenant using two developed paragraphs of precise factual knowledge (no provenance needed)."
+                  },
+                  {
+                    "label": "Q2 Explain Importance (8m)",
+                    "text": "Explain two distinct consequences or changes linked to Role Lords Lieutenant across the period."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Build a chronological cause-and-consequence narrative explaining how events around Role Lords Lieutenant developed."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Role Lords Lieutenant"
             }
-          ]
+          ],
+          "outsideFenceTrap": "Avoid James I (1603+) clashes or Edward VI policies."
         },
         {
           "id": "kt1_3",
@@ -117,14 +230,69 @@
           ],
           "anchors": [
             {
-              "title": "Marriage suitors (Philip II, Robert Dudley, Duke of Anjou) and the successi",
-              "specStatement": "Marriage suitors (Philip II, Robert Dudley, Duke of Anjou) and the succession crisis"
+              "title": "Marriage suitors (Philip II, Robert Dudley, Duke of Anjou) and the succession crisis",
+              "specStatement": "Marriage suitors (Philip II, Robert Dudley, Duke of Anjou) and the succession crisis",
+              "id": "kt1_3_a1",
+              "dateTag": "c1568–1603 (1558–59 context)",
+              "lessonIndex": 2,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Marriage suitors (Philip II, Robert Dudley, Duke of Anjou) and the succession crisis\"?",
+              "facts": [
+                "Though Anjou was twenty-two years younger and Catholic, Elizabeth nicknamed him her \"Frog\", kissed him publicly at Greenwich, and dangled marriage to pull France into resisting Philip II.",
+                "She kept Philip II, Archduke Charles of Austria, and the French Anjou match alive whenever danger threatened.",
+                "Specification focus: Marriage suitors (Philip II, Robert Dudley, Duke of Anjou) and the succession crisis"
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 · Section B (British Depth Study) (8145/2B/C)",
+                "points": [
+                  {
+                    "label": "Q1 How Convincing (8m)",
+                    "text": "Test an historian’s interpretation on Marriage suitors succession using two developed paragraphs of precise factual knowledge (no provenance needed)."
+                  },
+                  {
+                    "label": "Q2 Explain Importance (8m)",
+                    "text": "Explain two distinct consequences or changes linked to Marriage suitors succession across the period."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Build a chronological cause-and-consequence narrative explaining how events around Marriage suitors succession developed."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Marriage suitors succession"
             },
             {
-              "title": "Strength of Elizabeth’s authority at the end of her reign, including Essex’",
-              "specStatement": "Strength of Elizabeth’s authority at the end of her reign, including Essex’s Rebellion (1601)"
+              "title": "Strength of Elizabeth’s authority at the end of her reign, including Essex’s Rebellion (1601)",
+              "specStatement": "Strength of Elizabeth’s authority at the end of her reign, including Essex’s Rebellion (1601)",
+              "id": "kt1_3_a2",
+              "dateTag": "c1568–1603 (1558–59 context)",
+              "lessonIndex": 2,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Strength of Elizabeth’s authority at the end of her reign, including Essex’s Rebellion…\"?",
+              "facts": [
+                "William Cecil warned that elevating Dudley would spark aristocratic rebellion, forcing Elizabeth to keep him strictly as favourite rather than husband.",
+                "When smallpox nearly killed twenty-nine-year-old Elizabeth in October 1562, England lacked any Protestant heir.",
+                "Specification focus: Strength of Elizabeth’s authority at the end of her reign, including Essex’s Rebellion (1601)"
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 · Section B (British Depth Study) (8145/2B/C)",
+                "points": [
+                  {
+                    "label": "Q1 How Convincing (8m)",
+                    "text": "Test an historian’s interpretation on Strength Elizabeth’s authority using two developed paragraphs of precise factual knowledge (no provenance needed)."
+                  },
+                  {
+                    "label": "Q2 Explain Importance (8m)",
+                    "text": "Explain two distinct consequences or changes linked to Strength Elizabeth’s authority across the period."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Build a chronological cause-and-consequence narrative explaining how events around Strength Elizabeth’s authority developed."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Strength Elizabeth’s authority"
             }
-          ]
+          ],
+          "outsideFenceTrap": "Avoid James I (1603+) clashes or Edward VI policies."
         },
         {
           "id": "kt1_4",
@@ -137,14 +305,69 @@
           ],
           "anchors": [
             {
-              "title": "Rivalry between Robert Cecil and Robert Devereux (Earl of Essex) in the 159",
-              "specStatement": "Rivalry between Robert Cecil and Robert Devereux (Earl of Essex) in the 1590s"
+              "title": "Rivalry between Robert Cecil and Robert Devereux (Earl of Essex) in the 1590s",
+              "specStatement": "Rivalry between Robert Cecil and Robert Devereux (Earl of Essex) in the 1590s",
+              "id": "kt1_4_a1",
+              "dateTag": "c1568–1603 (1558–59 context)",
+              "lessonIndex": 3,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Rivalry between Robert Cecil and Robert Devereux (Earl of Essex) in the 1590s\"?",
+              "facts": [
+                "Opposite him stood handsome, fiery Robert Devereux , Earl of Essex —Leicester’s stepson and the Queen’s dazzling new favourite.",
+                "True, 1590s wars, hunger, and Cecil–Essex factional rivalry dulled her glamour while ministers quietly wrote to King James VI of Scotland behind her back.",
+                "Specification focus: Rivalry between Robert Cecil and Robert Devereux (Earl of Essex) in the 1590s"
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 · Section B (British Depth Study) (8145/2B/C)",
+                "points": [
+                  {
+                    "label": "Q1 How Convincing (8m)",
+                    "text": "Test an historian’s interpretation on Rivalry between Robert using two developed paragraphs of precise factual knowledge (no provenance needed)."
+                  },
+                  {
+                    "label": "Q2 Explain Importance (8m)",
+                    "text": "Explain two distinct consequences or changes linked to Rivalry between Robert across the period."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Build a chronological cause-and-consequence narrative explaining how events around Rivalry between Robert developed."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Rivalry between Robert"
             },
             {
               "title": "Declining prestige, monopolies crisis, and the 1601 Golden Speech",
-              "specStatement": "Declining prestige, monopolies crisis, and the 1601 Golden Speech"
+              "specStatement": "Declining prestige, monopolies crisis, and the 1601 Golden Speech",
+              "id": "kt1_4_a2",
+              "dateTag": "c1568–1603 (1558–59 context)",
+              "lessonIndex": 3,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Declining prestige, monopolies crisis, and the 1601 Golden Speech\"?",
+              "facts": [
+                "Later that same year, Elizabeth answered the monopolies crisis with her unforgettable Golden Speech on 30 November 1601.",
+                "Yet Essex failed completely to win a single London street, Parliament cheered her Golden Speech, and England passed smoothly to James I when she died in March 1603.",
+                "Specification focus: Declining prestige, monopolies crisis, and the 1601 Golden Speech"
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 · Section B (British Depth Study) (8145/2B/C)",
+                "points": [
+                  {
+                    "label": "Q1 How Convincing (8m)",
+                    "text": "Test an historian’s interpretation on Declining prestige using two developed paragraphs of precise factual knowledge (no provenance needed)."
+                  },
+                  {
+                    "label": "Q2 Explain Importance (8m)",
+                    "text": "Explain two distinct consequences or changes linked to Declining prestige across the period."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Build a chronological cause-and-consequence narrative explaining how events around Declining prestige developed."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Declining prestige"
             }
-          ]
+          ],
+          "outsideFenceTrap": "Avoid James I (1603+) clashes or Edward VI policies."
         }
       ]
     },
@@ -166,14 +389,69 @@
           ],
           "anchors": [
             {
-              "title": "Growing prosperity and the rise of the gentry; Elizabethan country houses (",
-              "specStatement": "Growing prosperity and the rise of the gentry; Elizabethan country houses (Hardwick Hall, Bess of Hardwick, Robert Smythson)"
+              "title": "Growing prosperity and the rise of the gentry; Elizabethan country houses (Hardwick Hall, Bess of Hardwick, Robert Smythson)",
+              "specStatement": "Growing prosperity and the rise of the gentry; Elizabethan country houses (Hardwick Hall, Bess of Hardwick, Robert Smythson)",
+              "id": "kt2_1_a1",
+              "dateTag": "c1568–1603 (Tudor Economy/Arts)",
+              "lessonIndex": 4,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Growing prosperity and the rise of the gentry; Elizabethan country houses (Hardwick…\"?",
+              "facts": [
+                "It was completed between 1590 and 1597 by England’s second-richest woman, Bess of Hardwick , and pioneer architect Robert Smythson .",
+                "Elizabeth’s reign saw unmistakable growing prosperity among landowners and town traders, led by the rise of the gentry .",
+                "Specification focus: Growing prosperity and the rise of the gentry; Elizabethan country houses (Hardwick Hall, Bess of Hardwick, Robert Smythson)"
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 · Section B (British Depth Study) (8145/2B/C)",
+                "points": [
+                  {
+                    "label": "Q1 How Convincing (8m)",
+                    "text": "Test an historian’s interpretation on Growing prosperity rise using two developed paragraphs of precise factual knowledge (no provenance needed)."
+                  },
+                  {
+                    "label": "Q2 Explain Importance (8m)",
+                    "text": "Explain two distinct consequences or changes linked to Growing prosperity rise across the period."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Build a chronological cause-and-consequence narrative explaining how events around Growing prosperity rise developed."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Growing prosperity rise"
             },
             {
-              "title": "Fashions, food, and the gap between the wealthy elite and the labouring poo",
-              "specStatement": "Fashions, food, and the gap between the wealthy elite and the labouring poor"
+              "title": "Fashions, food, and the gap between the wealthy elite and the labouring poor",
+              "specStatement": "Fashions, food, and the gap between the wealthy elite and the labouring poor",
+              "id": "kt2_1_a2",
+              "dateTag": "c1568–1603 (Tudor Economy/Arts)",
+              "lessonIndex": 4,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Fashions, food, and the gap between the wealthy elite and the labouring poor\"?",
+              "facts": [
+                "Beneath this wealthy elite stood country gentlemen, yeomen farmers, craftsmen, and the vast mass of the labouring poor .",
+                "Wealthy elites flaunted new money through extravagant fashions .",
+                "Specification focus: Fashions, food, and the gap between the wealthy elite and the labouring poor"
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 · Section B (British Depth Study) (8145/2B/C)",
+                "points": [
+                  {
+                    "label": "Q1 How Convincing (8m)",
+                    "text": "Test an historian’s interpretation on Fashions using two developed paragraphs of precise factual knowledge (no provenance needed)."
+                  },
+                  {
+                    "label": "Q2 Explain Importance (8m)",
+                    "text": "Explain two distinct consequences or changes linked to Fashions across the period."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Build a chronological cause-and-consequence narrative explaining how events around Fashions developed."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Fashions"
             }
-          ]
+          ],
+          "outsideFenceTrap": "Stay before 1607 Jamestown permanent colonisation or Jacobean masques."
         },
         {
           "id": "kt2_2",
@@ -186,14 +464,69 @@
           ],
           "anchors": [
             {
-              "title": "Growth of the Elizabethan theatre: the Globe, William Shakespeare, acting c",
-              "specStatement": "Growth of the Elizabethan theatre: the Globe, William Shakespeare, acting companies, and patrons"
+              "title": "Growth of the Elizabethan theatre: the Globe, William Shakespeare, acting companies, and patrons",
+              "specStatement": "Growth of the Elizabethan theatre: the Globe, William Shakespeare, acting companies, and patrons",
+              "id": "kt2_2_a1",
+              "dateTag": "c1568–1603 (Tudor Economy/Arts)",
+              "lessonIndex": 5,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Growth of the Elizabethan theatre: the Globe, William Shakespeare, acting companies,…\"?",
+              "facts": [
+                "Leading acting companies therefore sought powerful noble patrons for legal safety.",
+                "Stratford glove-maker’s son William Shakespeare became shareholder, actor, and chief dramatist for the brilliant Lord Chamberlain’s Men , backed by Elizabeth’s cousin Lord Hunsdon.",
+                "Specification focus: Growth of the Elizabethan theatre: the Globe, William Shakespeare, acting companies, and patrons"
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 · Section B (British Depth Study) (8145/2B/C)",
+                "points": [
+                  {
+                    "label": "Q1 How Convincing (8m)",
+                    "text": "Test an historian’s interpretation on Growth Elizabethan theatre using two developed paragraphs of precise factual knowledge (no provenance needed)."
+                  },
+                  {
+                    "label": "Q2 Explain Importance (8m)",
+                    "text": "Explain two distinct consequences or changes linked to Growth Elizabethan theatre across the period."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Build a chronological cause-and-consequence narrative explaining how events around Growth Elizabethan theatre developed."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Growth Elizabethan theatre"
             },
             {
-              "title": "Attitudes towards theatre: support from court vs opposition from Puritans a",
-              "specStatement": "Attitudes towards theatre: support from court vs opposition from Puritans and London authorities"
+              "title": "Attitudes towards theatre: support from court vs opposition from Puritans and London authorities",
+              "specStatement": "Attitudes towards theatre: support from court vs opposition from Puritans and London authorities",
+              "id": "kt2_2_a2",
+              "dateTag": "c1568–1603 (Tudor Economy/Arts)",
+              "lessonIndex": 5,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Attitudes towards theatre: support from court vs opposition from Puritans and London…\"?",
+              "facts": [
+                "Outside court walls, fierce opposition from Puritans and fear among London authorities never faded.",
+                "Deeply split attitudes to the theatre ran straight down English society.",
+                "Specification focus: Attitudes towards theatre: support from court vs opposition from Puritans and London authorities"
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 · Section B (British Depth Study) (8145/2B/C)",
+                "points": [
+                  {
+                    "label": "Q1 How Convincing (8m)",
+                    "text": "Test an historian’s interpretation on Attitudes towards theatre using two developed paragraphs of precise factual knowledge (no provenance needed)."
+                  },
+                  {
+                    "label": "Q2 Explain Importance (8m)",
+                    "text": "Explain two distinct consequences or changes linked to Attitudes towards theatre across the period."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Build a chronological cause-and-consequence narrative explaining how events around Attitudes towards theatre developed."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Attitudes towards theatre"
             }
-          ]
+          ],
+          "outsideFenceTrap": "Stay before 1607 Jamestown permanent colonisation or Jacobean masques."
         },
         {
           "id": "kt2_3",
@@ -206,14 +539,69 @@
           ],
           "anchors": [
             {
-              "title": "Reasons for the increase in poverty: population growth, inflation, bad harv",
-              "specStatement": "Reasons for the increase in poverty: population growth, inflation, bad harvests, enclosure, and dissolution legacy"
+              "title": "Reasons for the increase in poverty: population growth, inflation, bad harvests, enclosure, and dissolution legacy",
+              "specStatement": "Reasons for the increase in poverty: population growth, inflation, bad harvests, enclosure, and dissolution legacy",
+              "id": "kt2_3_a1",
+              "dateTag": "c1568–1603 (Tudor Economy/Arts)",
+              "lessonIndex": 6,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Reasons for the increase in poverty: population growth, inflation, bad harvests,…\"?",
+              "facts": [
+                "The sharp increase in poverty across Elizabeth’s reign began with relentless population growth .",
+                "Between 1540 and 1600, England’s population jumped by more than a third, climbing past four million people.",
+                "Specification focus: Reasons for the increase in poverty: population growth, inflation, bad harvests, enclosure, and dissolution legacy"
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 · Section B (British Depth Study) (8145/2B/C)",
+                "points": [
+                  {
+                    "label": "Q1 How Convincing (8m)",
+                    "text": "Test an historian’s interpretation on Reasons increase poverty using two developed paragraphs of precise factual knowledge (no provenance needed)."
+                  },
+                  {
+                    "label": "Q2 Explain Importance (8m)",
+                    "text": "Explain two distinct consequences or changes linked to Reasons increase poverty across the period."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Build a chronological cause-and-consequence narrative explaining how events around Reasons increase poverty developed."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Reasons increase poverty"
             },
             {
-              "title": "Attitudes and responses to poverty: deserving vs idle poor, local schemes (",
-              "specStatement": "Attitudes and responses to poverty: deserving vs idle poor, local schemes (Norwich, Ipswich), and the 1601 Elizabethan Poor Law"
+              "title": "Attitudes and responses to poverty: deserving vs idle poor, local schemes (Norwich, Ipswich), and the 1601 Elizabethan Poor Law",
+              "specStatement": "Attitudes and responses to poverty: deserving vs idle poor, local schemes (Norwich, Ipswich), and the 1601 Elizabethan Poor Law",
+              "id": "kt2_3_a2",
+              "dateTag": "c1568–1603 (Tudor Economy/Arts)",
+              "lessonIndex": 6,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Attitudes and responses to poverty: deserving vs idle poor, local schemes (Norwich,…\"?",
+              "facts": [
+                "Norwich launched local work schemes funded by compulsory weekly rich taxes, buying raw wool so jobless poor could spin yarn for wages.",
+                "Fearing revolt during Spanish war, Parliament codified 1597 measures into the 1601 Elizabethan Poor Law .",
+                "Specification focus: Attitudes and responses to poverty: deserving vs idle poor, local schemes (Norwich, Ipswich), and the 1601 Elizabethan Poor Law"
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 · Section B (British Depth Study) (8145/2B/C)",
+                "points": [
+                  {
+                    "label": "Q1 How Convincing (8m)",
+                    "text": "Test an historian’s interpretation on Attitudes responses poverty using two developed paragraphs of precise factual knowledge (no provenance needed)."
+                  },
+                  {
+                    "label": "Q2 Explain Importance (8m)",
+                    "text": "Explain two distinct consequences or changes linked to Attitudes responses poverty across the period."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Build a chronological cause-and-consequence narrative explaining how events around Attitudes responses poverty developed."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Attitudes responses poverty"
             }
-          ]
+          ],
+          "outsideFenceTrap": "Stay before 1607 Jamestown permanent colonisation or Jacobean masques."
         },
         {
           "id": "kt2_4",
@@ -226,14 +614,69 @@
           ],
           "anchors": [
             {
-              "title": "Voyages of discovery, privateering, trade, and early involvement in the tra",
-              "specStatement": "Voyages of discovery, privateering, trade, and early involvement in the transatlantic slave trade (John Hawkins)"
+              "title": "Voyages of discovery, privateering, trade, and early involvement in the transatlantic slave trade (John Hawkins)",
+              "specStatement": "Voyages of discovery, privateering, trade, and early involvement in the transatlantic slave trade (John Hawkins)",
+              "id": "kt2_4_a1",
+              "dateTag": "c1568–1603 (Tudor Economy/Arts)",
+              "lessonIndex": 7,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Voyages of discovery, privateering, trade, and early involvement in the transatlantic…\"?",
+              "facts": [
+                "When disputes with Catholic Spain disrupted Netherlands ports in the 1560s, London merchants urgently backed new voyages of discovery and trade.",
+                "Plymouth seaman John Hawkins first won royal investors by breaking violently into Spain’s American trade monopoly.",
+                "Specification focus: Voyages of discovery, privateering, trade, and early involvement in the transatlantic slave trade (John Hawkins)"
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 · Section B (British Depth Study) (8145/2B/C)",
+                "points": [
+                  {
+                    "label": "Q1 How Convincing (8m)",
+                    "text": "Test an historian’s interpretation on Voyages discovery using two developed paragraphs of precise factual knowledge (no provenance needed)."
+                  },
+                  {
+                    "label": "Q2 Explain Importance (8m)",
+                    "text": "Explain two distinct consequences or changes linked to Voyages discovery across the period."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Build a chronological cause-and-consequence narrative explaining how events around Voyages discovery developed."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Voyages discovery"
             },
             {
-              "title": "Sir Francis Drake’s circumnavigation (1577–80), Sir Walter Raleigh’s Roanok",
-              "specStatement": "Sir Francis Drake’s circumnavigation (1577–80), Sir Walter Raleigh’s Roanoke colony, and the East India Company (1600)"
+              "title": "Sir Francis Drake’s circumnavigation (1577–80), Sir Walter Raleigh’s Roanoke colony, and the East India Company (1600)",
+              "specStatement": "Sir Francis Drake’s circumnavigation (1577–80), Sir Walter Raleigh’s Roanoke colony, and the East India Company (1600)",
+              "id": "kt2_4_a2",
+              "dateTag": "c1568–1603 (Tudor Economy/Arts)",
+              "lessonIndex": 7,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Sir Francis Drake’s circumnavigation (1577–80), Sir Walter Raleigh’s Roanoke colony,…\"?",
+              "facts": [
+                "Seeking both glory and plunder, Plymouth captain Francis Drake sailed in November 1577 on the first English circumnavigation (1577–1580) of the world.",
+                "On 31 December 1600, Queen Elizabeth signed the charter creating the East India Company .",
+                "Specification focus: Sir Francis Drake’s circumnavigation (1577–80), Sir Walter Raleigh’s Roanoke colony, and the East India Company (1600)"
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 · Section B (British Depth Study) (8145/2B/C)",
+                "points": [
+                  {
+                    "label": "Q1 How Convincing (8m)",
+                    "text": "Test an historian’s interpretation on Sir Francis Drake’s using two developed paragraphs of precise factual knowledge (no provenance needed)."
+                  },
+                  {
+                    "label": "Q2 Explain Importance (8m)",
+                    "text": "Explain two distinct consequences or changes linked to Sir Francis Drake’s across the period."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Build a chronological cause-and-consequence narrative explaining how events around Sir Francis Drake’s developed."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Sir Francis Drake’s"
             }
-          ]
+          ],
+          "outsideFenceTrap": "Stay before 1607 Jamestown permanent colonisation or Jacobean masques."
         }
       ]
     },
@@ -256,14 +699,69 @@
           ],
           "anchors": [
             {
-              "title": "The Religious Settlement (‘Middle Way’) and challenges from Catholics (Nort",
-              "specStatement": "The Religious Settlement (‘Middle Way’) and challenges from Catholics (Northern Rebellion 1569, 1570 Papal Bull, Jesuits, Edmund Campion)"
+              "title": "The Religious Settlement (‘Middle Way’) and challenges from Catholics (Northern Rebellion 1569, 1570 Papal Bull, Jesuits, Edmund Campion)",
+              "specStatement": "The Religious Settlement (‘Middle Way’) and challenges from Catholics (Northern Rebellion 1569, 1570 Papal Bull, Jesuits, Edmund Campion)",
+              "id": "kt3_1_a1",
+              "dateTag": "1568–1588 (1559 Settlement background)",
+              "lessonIndex": 8,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"The Religious Settlement (‘Middle Way’) and challenges from Catholics (Northern…\"?",
+              "facts": [
+                "Early religious quiet cracked in November 1569 when the Catholic Earls of Northumberland and Westmorland sparked the Northern Rebellion .",
+                "Tensions jumped in 1580 when Europe’s papal order, the Jesuits , arrived led by former Oxford scholar Edmund Campion .",
+                "Specification focus: The Religious Settlement (‘Middle Way’) and challenges from Catholics (Northern Rebellion 1569, 1570 Papal Bull, Jesuits, Edmund Campion)"
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 · Section B (British Depth Study) (8145/2B/C)",
+                "points": [
+                  {
+                    "label": "Q1 How Convincing (8m)",
+                    "text": "Test an historian’s interpretation on Religious Settlement challenges using two developed paragraphs of precise factual knowledge (no provenance needed)."
+                  },
+                  {
+                    "label": "Q2 Explain Importance (8m)",
+                    "text": "Explain two distinct consequences or changes linked to Religious Settlement challenges across the period."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Build a chronological cause-and-consequence narrative explaining how events around Religious Settlement challenges developed."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Religious Settlement challenges"
             },
             {
-              "title": "The Puritan threat: prophesyings, Archbishop Grindal, Archbishop Whitgift, ",
-              "specStatement": "The Puritan threat: prophesyings, Archbishop Grindal, Archbishop Whitgift, and recusancy laws"
+              "title": "The Puritan threat: prophesyings, Archbishop Grindal, Archbishop Whitgift, and recusancy laws",
+              "specStatement": "The Puritan threat: prophesyings, Archbishop Grindal, Archbishop Whitgift, and recusancy laws",
+              "id": "kt3_1_a2",
+              "dateTag": "1568–1588 (1559 Settlement background)",
+              "lessonIndex": 8,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"The Puritan threat: prophesyings, Archbishop Grindal, Archbishop Whitgift, and…\"?",
+              "facts": [
+                "When Parker died in 1575, Elizabeth chose evangelical Edmund Grindal as Archbishop, hoping to lift parish preaching standards safely.",
+                "Elizabeth loathed unlicensed gatherings, fearing prophesyings bred criticism of monarchy and bishops, and ordered Grindal to ban them in 1576.",
+                "Specification focus: The Puritan threat: prophesyings, Archbishop Grindal, Archbishop Whitgift, and recusancy laws"
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 · Section B (British Depth Study) (8145/2B/C)",
+                "points": [
+                  {
+                    "label": "Q1 How Convincing (8m)",
+                    "text": "Test an historian’s interpretation on Puritan threat using two developed paragraphs of precise factual knowledge (no provenance needed)."
+                  },
+                  {
+                    "label": "Q2 Explain Importance (8m)",
+                    "text": "Explain two distinct consequences or changes linked to Puritan threat across the period."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Build a chronological cause-and-consequence narrative explaining how events around Puritan threat developed."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Puritan threat"
             }
-          ]
+          ],
+          "outsideFenceTrap": "Do NOT bring in the 1605 Gunpowder Plot (James I reign)."
         },
         {
           "id": "kt3_2",
@@ -276,14 +774,69 @@
           ],
           "anchors": [
             {
-              "title": "Background and arrival of Mary Queen of Scots in England (1568) and her dyn",
-              "specStatement": "Background and arrival of Mary Queen of Scots in England (1568) and her dynastic threat to Elizabeth"
+              "title": "Background and arrival of Mary Queen of Scots in England (1568) and her dynastic threat to Elizabeth",
+              "specStatement": "Background and arrival of Mary Queen of Scots in England (1568) and her dynastic threat to Elizabeth",
+              "id": "kt3_2_a1",
+              "dateTag": "1568–1588 (1559 Settlement background)",
+              "lessonIndex": 10,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Background and arrival of Mary Queen of Scots in England (1568) and her dynastic…\"?",
+              "facts": [
+                "Mary, Queen of Scots carried a dramatic background before crossing into England in May 1568.",
+                "Returning Mary to Scotland risked French troops, while keeping her inside England placed a Catholic rival queen inside Tudor gates.",
+                "Specification focus: Background and arrival of Mary Queen of Scots in England (1568) and her dynastic threat to Elizabeth"
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 · Section B (British Depth Study) (8145/2B/C)",
+                "points": [
+                  {
+                    "label": "Q1 How Convincing (8m)",
+                    "text": "Test an historian’s interpretation on Background arrival Mary using two developed paragraphs of precise factual knowledge (no provenance needed)."
+                  },
+                  {
+                    "label": "Q2 Explain Importance (8m)",
+                    "text": "Explain two distinct consequences or changes linked to Background arrival Mary across the period."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Build a chronological cause-and-consequence narrative explaining how events around Background arrival Mary developed."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Background arrival Mary"
             },
             {
-              "title": "Catholic plots (Ridolfi 1571, Throckmorton 1583, Babington 1586), Walsingha",
-              "specStatement": "Catholic plots (Ridolfi 1571, Throckmorton 1583, Babington 1586), Walsingham’s spy network, trial, and execution (1587)"
+              "title": "Catholic plots (Ridolfi 1571, Throckmorton 1583, Babington 1586), Walsingham’s spy network, trial, and execution (1587)",
+              "specStatement": "Catholic plots (Ridolfi 1571, Throckmorton 1583, Babington 1586), Walsingham’s spy network, trial, and execution (1587)",
+              "id": "kt3_2_a2",
+              "dateTag": "1568–1588 (1559 Settlement background)",
+              "lessonIndex": 10,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Catholic plots (Ridolfi 1571, Throckmorton 1583, Babington 1586), Walsingham’s spy…\"?",
+              "facts": [
+                "Tensions jumped again in 1583 when Walsingham’s spies placed young Catholic gentleman Francis Throckmorton under six months’ secret watch.",
+                "Determined to catch Mary beyond doubt, spymaster Sir Francis Walsingham put his European spy network to work around Chartley Hall in 1586.",
+                "Specification focus: Catholic plots (Ridolfi 1571, Throckmorton 1583, Babington 1586), Walsingham’s spy network, trial, and execution (1587)"
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 · Section B (British Depth Study) (8145/2B/C)",
+                "points": [
+                  {
+                    "label": "Q1 How Convincing (8m)",
+                    "text": "Test an historian’s interpretation on Catholic plots using two developed paragraphs of precise factual knowledge (no provenance needed)."
+                  },
+                  {
+                    "label": "Q2 Explain Importance (8m)",
+                    "text": "Explain two distinct consequences or changes linked to Catholic plots across the period."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Build a chronological cause-and-consequence narrative explaining how events around Catholic plots developed."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Catholic plots"
             }
-          ]
+          ],
+          "outsideFenceTrap": "Do NOT bring in the 1605 Gunpowder Plot (James I reign)."
         },
         {
           "id": "kt3_3",
@@ -296,14 +849,69 @@
           ],
           "anchors": [
             {
-              "title": "Reasons for conflict with Philip II’s Spain: religion, politics, Netherland",
-              "specStatement": "Reasons for conflict with Philip II’s Spain: religion, politics, Netherlands intervention, and Drake’s raids (Cadiz 1587)"
+              "title": "Reasons for conflict with Philip II’s Spain: religion, politics, Netherlands intervention, and Drake’s raids (Cadiz 1587)",
+              "specStatement": "Reasons for conflict with Philip II’s Spain: religion, politics, Netherlands intervention, and Drake’s raids (Cadiz 1587)",
+              "id": "kt3_3_a1",
+              "dateTag": "1568–1588 (1559 Settlement background)",
+              "lessonIndex": 11,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Reasons for conflict with Philip II’s Spain: religion, politics, Netherlands…\"?",
+              "facts": [
+                "Yet in April 1587 Francis Drake’s raids struck Cadiz harbour.",
+                "Long-running conflict with Spain grew from three interlocking rivalries over religion, trade, and European politics .",
+                "Specification focus: Reasons for conflict with Philip II’s Spain: religion, politics, Netherlands intervention, and Drake’s raids (Cadiz 1587)"
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 · Section B (British Depth Study) (8145/2B/C)",
+                "points": [
+                  {
+                    "label": "Q1 How Convincing (8m)",
+                    "text": "Test an historian’s interpretation on Reasons conflict Philip using two developed paragraphs of precise factual knowledge (no provenance needed)."
+                  },
+                  {
+                    "label": "Q2 Explain Importance (8m)",
+                    "text": "Explain two distinct consequences or changes linked to Reasons conflict Philip across the period."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Build a chronological cause-and-consequence narrative explaining how events around Reasons conflict Philip developed."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Reasons conflict Philip"
             },
             {
-              "title": "Naval warfare: English race-built galleons vs Spanish galleons, tactics, an",
-              "specStatement": "Naval warfare: English race-built galleons vs Spanish galleons, tactics, and leadership"
+              "title": "Naval warfare: English race-built galleons vs Spanish galleons, tactics, and leadership",
+              "specStatement": "Naval warfare: English race-built galleons vs Spanish galleons, tactics, and leadership",
+              "id": "kt3_3_a2",
+              "dateTag": "1568–1588 (1559 Settlement background)",
+              "lessonIndex": 11,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Naval warfare: English race-built galleons vs Spanish galleons, tactics, and leadership\"?",
+              "facts": [
+                "His tall boarding Spanish galleons now faced nimble English race-built galleons built by Matthew Baker for fast naval warfare .",
+                "English triumph in 1588 united superior tactics and technology with Spanish errors and fierce weather.",
+                "Specification focus: Naval warfare: English race-built galleons vs Spanish galleons, tactics, and leadership"
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 · Section B (British Depth Study) (8145/2B/C)",
+                "points": [
+                  {
+                    "label": "Q1 How Convincing (8m)",
+                    "text": "Test an historian’s interpretation on Naval warfare using two developed paragraphs of precise factual knowledge (no provenance needed)."
+                  },
+                  {
+                    "label": "Q2 Explain Importance (8m)",
+                    "text": "Explain two distinct consequences or changes linked to Naval warfare across the period."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Build a chronological cause-and-consequence narrative explaining how events around Naval warfare developed."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Naval warfare"
             }
-          ]
+          ],
+          "outsideFenceTrap": "Do NOT bring in the 1605 Gunpowder Plot (James I reign)."
         },
         {
           "id": "kt3_4",
@@ -316,14 +924,69 @@
           ],
           "anchors": [
             {
-              "title": "Course of the Armada: Channel crescent formation, Calais fireships, Battle ",
-              "specStatement": "Course of the Armada: Channel crescent formation, Calais fireships, Battle of Gravelines, and storms"
+              "title": "Course of the Armada: Channel crescent formation, Calais fireships, Battle of Gravelines, and storms",
+              "specStatement": "Course of the Armada: Channel crescent formation, Calais fireships, Battle of Gravelines, and storms",
+              "id": "kt3_4_a1",
+              "dateTag": "1568–1588 (1559 Settlement background)",
+              "lessonIndex": 11,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Course of the Armada: Channel crescent formation, Calais fireships, Battle of…\"?",
+              "facts": [
+                "Baker’s fast warships, compact four-wheeled guns, Cadiz sabotage, and Calais fireships broke Spain’s crescent before Gravelines broadsides crippled hulls.",
+                "Sighted off Cornwall on 29 July 1588 while warning beacons flared inland, Medina Sidonia arranged his fleet into an awesome Channel crescent formation .",
+                "Specification focus: Course of the Armada: Channel crescent formation, Calais fireships, Battle of Gravelines, and storms"
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 · Section B (British Depth Study) (8145/2B/C)",
+                "points": [
+                  {
+                    "label": "Q1 How Convincing (8m)",
+                    "text": "Test an historian’s interpretation on Course Armada using two developed paragraphs of precise factual knowledge (no provenance needed)."
+                  },
+                  {
+                    "label": "Q2 Explain Importance (8m)",
+                    "text": "Explain two distinct consequences or changes linked to Course Armada across the period."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Build a chronological cause-and-consequence narrative explaining how events around Course Armada developed."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Course Armada"
             },
             {
-              "title": "Reasons for English victory and the political/religious significance of def",
-              "specStatement": "Reasons for English victory and the political/religious significance of defeat for Elizabeth’s reign"
+              "title": "Reasons for English victory and the political/religious significance of defeat for Elizabeth’s reign",
+              "specStatement": "Reasons for English victory and the political/religious significance of defeat for Elizabeth’s reign",
+              "id": "kt3_4_a2",
+              "dateTag": "1568–1588 (1559 Settlement background)",
+              "lessonIndex": 11,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Reasons for English victory and the political/religious significance of defeat for…\"?",
+              "facts": [
+                "The significance of the defeat of the Spanish Armada carried immense political and religious weight.",
+                "English mariners shattered Spain’s American monopoly and raided silver fleets, while Elizabeth seized Spanish pay-gold in 1568.",
+                "Specification focus: Reasons for English victory and the political/religious significance of defeat for Elizabeth’s reign"
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 · Section B (British Depth Study) (8145/2B/C)",
+                "points": [
+                  {
+                    "label": "Q1 How Convincing (8m)",
+                    "text": "Test an historian’s interpretation on Reasons English victory using two developed paragraphs of precise factual knowledge (no provenance needed)."
+                  },
+                  {
+                    "label": "Q2 Explain Importance (8m)",
+                    "text": "Explain two distinct consequences or changes linked to Reasons English victory across the period."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Build a chronological cause-and-consequence narrative explaining how events around Reasons English victory developed."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Reasons English victory"
             }
-          ]
+          ],
+          "outsideFenceTrap": "Do NOT bring in the 1605 Gunpowder Plot (James I reign)."
         }
       ]
     },
@@ -345,18 +1008,112 @@
           ],
           "anchors": [
             {
-              "title": "Location, physical layout, architectural/terrain features, and functions of",
-              "specStatement": "Location, physical layout, architectural/terrain features, and functions of the specified site (2027 Spanish Armada; 2028 Kenilworth Castle; 2029 Burghley’s Almshouses)"
+              "title": "Location, physical layout, architectural/terrain features, and functions of the specified site (2027 Spanish Armada; 2028 Kenilworth Castle; 2029 Burghley’s Almshouses)",
+              "specStatement": "Location, physical layout, architectural/terrain features, and functions of the specified site (2027 Spanish Armada; 2028 Kenilworth Castle; 2029 Burghley’s Almshouses)",
+              "id": "kt4_1_a1",
+              "dateTag": "Exam Year Specific (2027 · 2028 · 2029)",
+              "lessonIndex": 12,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Location, physical layout, architectural/terrain features, and functions of the…\"?",
+              "facts": [
+                "For pupils sitting exams in 2027 , the specified site is the maritime corridor of The Spanish Armada (1588) .",
+                "Strong 16-mark arguments use site-specific physical evidence , such as Kenilworth window glass, Burghley limestone rules, or Armada ship hulls, to test historical statements directly.",
+                "Specification focus: Location, physical layout, architectural/terrain features, and functions of the specified site (2027 Spanish Armada; 2028 Kenilworth Castle; 2029 Burghley’s Almshouses)"
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 · Section B (British Depth Study) (8145/2B/C)",
+                "points": [
+                  {
+                    "label": "Q1 How Convincing (8m)",
+                    "text": "Test an historian’s interpretation on Location using two developed paragraphs of precise factual knowledge (no provenance needed)."
+                  },
+                  {
+                    "label": "Q2 Explain Importance (8m)",
+                    "text": "Explain two distinct consequences or changes linked to Location across the period."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Build a chronological cause-and-consequence narrative explaining how events around Location developed."
+                  },
+                  {
+                    "label": "Q4 Historic Environment (16m)",
+                    "text": "Link physical features of the specified site directly to wider Elizabethan themes and reach a sustained judgement."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Location"
             },
             {
-              "title": "Key people connected with the site and how its physical features reflect El",
-              "specStatement": "Key people connected with the site and how its physical features reflect Elizabethan politics, wealth, religion, poverty, or warfare"
+              "title": "Key people connected with the site and how its physical features reflect Elizabethan politics, wealth, religion, poverty, or warfare",
+              "specStatement": "Key people connected with the site and how its physical features reflect Elizabethan politics, wealth, religion, poverty, or warfare",
+              "id": "kt4_1_a2",
+              "dateTag": "Exam Year Specific (2027 · 2028 · 2029)",
+              "lessonIndex": 12,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Key people connected with the site and how its physical features reflect Elizabethan…\"?",
+              "facts": [
+                "Physical evidence reveals deep shifts across politics, wealth, religion, poverty, and warfare.",
+                "These examine location , intended function, physical layout , key people connected with the site, and wider context.",
+                "Specification focus: Key people connected with the site and how its physical features reflect Elizabethan politics, wealth, religion, poverty, or warfare"
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 · Section B (British Depth Study) (8145/2B/C)",
+                "points": [
+                  {
+                    "label": "Q1 How Convincing (8m)",
+                    "text": "Test an historian’s interpretation on Key people connected using two developed paragraphs of precise factual knowledge (no provenance needed)."
+                  },
+                  {
+                    "label": "Q2 Explain Importance (8m)",
+                    "text": "Explain two distinct consequences or changes linked to Key people connected across the period."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Build a chronological cause-and-consequence narrative explaining how events around Key people connected developed."
+                  },
+                  {
+                    "label": "Q4 Historic Environment (16m)",
+                    "text": "Link physical features of the specified site directly to wider Elizabethan themes and reach a sustained judgement."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Key people connected"
             },
             {
-              "title": "Using site-specific physical evidence to evaluate 16-mark Paper 2B Question",
-              "specStatement": "Using site-specific physical evidence to evaluate 16-mark Paper 2B Question 4 historical statements"
+              "title": "Using site-specific physical evidence to evaluate 16-mark Paper 2B Question 4 historical statements",
+              "specStatement": "Using site-specific physical evidence to evaluate 16-mark Paper 2B Question 4 historical statements",
+              "id": "kt4_1_a3",
+              "dateTag": "Exam Year Specific (2027 · 2028 · 2029)",
+              "lessonIndex": 12,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Using site-specific physical evidence to evaluate 16-mark Paper 2B Question 4…\"?",
+              "facts": [
+                "Strong 16-mark arguments use site-specific physical evidence , such as Kenilworth window glass, Burghley limestone rules, or Armada ship hulls, to test historical statements directly.",
+                "Part 4 studies the historic environment of Elizabethan England , carrying sixteen marks on Paper 2B Question 4 with zero extra SPaG marks.",
+                "Specification focus: Using site-specific physical evidence to evaluate 16-mark Paper 2B Question 4 historical statements"
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 · Section B (British Depth Study) (8145/2B/C)",
+                "points": [
+                  {
+                    "label": "Q1 How Convincing (8m)",
+                    "text": "Test an historian’s interpretation on Using site-specific physical using two developed paragraphs of precise factual knowledge (no provenance needed)."
+                  },
+                  {
+                    "label": "Q2 Explain Importance (8m)",
+                    "text": "Explain two distinct consequences or changes linked to Using site-specific physical across the period."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Build a chronological cause-and-consequence narrative explaining how events around Using site-specific physical developed."
+                  },
+                  {
+                    "label": "Q4 Historic Environment (16m)",
+                    "text": "Link physical features of the specified site directly to wider Elizabethan themes and reach a sustained judgement."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Using site-specific physical"
             }
-          ]
+          ],
+          "outsideFenceTrap": "Always tie physical site structure directly to Paper 2B Q4 debate (0 SPaG)."
         }
       ]
     }

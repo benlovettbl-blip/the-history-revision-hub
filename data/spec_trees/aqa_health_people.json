@@ -5,7 +5,10 @@
   "courseTitle": "Britain: Health and the People, c1000 to the Present Day",
   "examDateBoundary": "c1000–Present",
   "disclaimer": "Aligned to AQA GCSE (9–1) History (8145/2A/A). Independent educational resource — not endorsed by AQA.",
-  "nonExaminedContextNote": "Ancient Greek (Hippocrates) and Roman (Galen) ideas provide essential foundational context; every exam answer must stay rooted in British medicine and public health from c1000 to the present day.",
+  "nonExaminedContextNote": {
+    "badge": "Exam Scope & Date Boundary",
+    "summary": "Ancient Greek (Hippocrates) and Roman (Galen) ideas provide essential foundational context; every exam answer must stay rooted in British medicine and public health from c1000 to the present day."
+  },
   "rescueTop10": [
     {
       "year": "c1000–c1500",

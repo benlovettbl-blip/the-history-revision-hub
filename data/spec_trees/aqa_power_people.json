@@ -5,7 +5,10 @@
   "courseTitle": "Britain: Power and the people: c1170 to the present day",
   "examDateBoundary": "c1170–Present",
   "disclaimer": "Aligned to AQA GCSE (9–1) History (8145/2A/B). Independent educational resource — not endorsed by AQA.",
-  "nonExaminedContextNote": "Continental Europe (norman-French campaigns, Pope Innocent III, French Revolution) and the Thirteen Colonies provide essential causal context for British protest and reform c1170–Present.",
+  "nonExaminedContextNote": {
+    "badge": "Exam Scope & Date Boundary",
+    "summary": "Continental Europe (norman-French campaigns, Pope Innocent III, French Revolution) and the Thirteen Colonies provide essential causal context for British protest and reform c1170–Present."
+  },
   "rescueTop10": [
     {
       "year": "c1170–1215",

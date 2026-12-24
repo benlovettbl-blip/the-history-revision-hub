@@ -7433,6 +7433,14 @@ export const UNIT_RESOURCES_CATALOG = {
       printSpec: PRINT_SPEC_A4,
       staffOnly: true,
     },
+    sourceBibliography: {
+      title: 'The Persian Empire, 559–465 BC Archival Source Bibliography & Provenance Register',
+      label: 'Source Bibliography',
+      pages: 'Archive Register',
+      desc: 'Complete museum provenance, archaeological attribution, and public-domain / Creative Commons licensing register for all reliefs, inscriptions, coins, and campaign maps across Key Topics 1–4.',
+      pdfUrl: '/pdfs/ocr_persian_empire/ocr_persian_empire_source_bibliography.pdf',
+      downloadName: 'OCR_Ancient_History_Persian_Empire_Source_Bibliography.pdf',
+    },
   },
 
   ocr_alexander: {
@@ -7520,6 +7528,14 @@ export const UNIT_RESOURCES_CATALOG = {
       downloadName: 'OCR_J198_Alexander_Teacher_Guide_and_SOW.pdf',
       printSpec: PRINT_SPEC_A4,
       staffOnly: true,
+    },
+    sourceBibliography: {
+      title: 'Alexander the Great, 356–323 BC Archival Source Bibliography & Provenance Register',
+      label: 'Source Bibliography',
+      pages: 'Archive Register',
+      desc: 'Complete museum provenance, archaeological attribution, and public-domain / Creative Commons licensing register for all mosaics, coinage, sculptures, and campaign maps across Key Topics 1–4.',
+      pdfUrl: '/pdfs/ocr_alexander/ocr_alexander_source_bibliography.pdf',
+      downloadName: 'OCR_Ancient_History_Alexander_the_Great_Source_Bibliography.pdf',
     },
   },
 
@@ -7609,6 +7625,14 @@ export const UNIT_RESOURCES_CATALOG = {
       printSpec: PRINT_SPEC_A4,
       staffOnly: true,
     },
+    sourceBibliography: {
+      title: 'The Foundations of Rome, 753–440 BC Archival Source Bibliography & Provenance Register',
+      label: 'Source Bibliography',
+      pages: 'Archive Register',
+      desc: 'Complete museum provenance, archaeological attribution, and public-domain / Creative Commons licensing register for all Etruscan, early Roman artefacts, reliefs, and maps across Key Topics 1–4.',
+      pdfUrl: '/pdfs/ocr_foundations_of_rome/ocr_foundations_of_rome_source_bibliography.pdf',
+      downloadName: 'OCR_Ancient_History_Foundations_of_Rome_Source_Bibliography.pdf',
+    },
   },
 
   ocr_cleopatra: {
@@ -7696,6 +7720,14 @@ export const UNIT_RESOURCES_CATALOG = {
       downloadName: 'OCR_J198_Cleopatra_Teacher_Guide_and_SOW.pdf',
       printSpec: PRINT_SPEC_A4,
       staffOnly: true,
+    },
+    sourceBibliography: {
+      title: 'Cleopatra: Rome and Egypt, 69–30 BC Archival Source Bibliography & Provenance Register',
+      label: 'Source Bibliography',
+      pages: 'Archive Register',
+      desc: 'Complete museum provenance, archaeological attribution, and public-domain / Creative Commons licensing register for all Ptolemaic busts, temple reliefs, Roman coinage, and campaign maps across Key Topics 1–4.',
+      pdfUrl: '/pdfs/ocr_cleopatra/ocr_cleopatra_source_bibliography.pdf',
+      downloadName: 'OCR_Ancient_History_Cleopatra_Source_Bibliography.pdf',
     },
   },
 };

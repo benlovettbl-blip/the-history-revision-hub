@@ -22,7 +22,7 @@
         "tier": 1,
         "side": "left",
         "color": "#1d4ed8",
-        "label": "KT1: 1. Progress in the mid-nineteenth centur",
+        "label": "KT1: Mid-19th Century Medical Progress",
         "dateChip": "1848–1860",
         "lessonIndex": 0,
         "stageIndex": 0,
@@ -54,7 +54,7 @@
                   {
                     "id": "kt1_t1_p1_ev",
                     "tier": 4,
-                    "label": "Three Surgical Barriers & Early Anaest",
+                    "label": "Three Surgical Barriers & Anaesthetics",
                     "dateChip": "1846–1848",
                     "lessonIndex": 0,
                     "stageIndex": 0,
@@ -76,7 +76,7 @@
                   {
                     "id": "kt1_t1_p2_ev",
                     "tier": 4,
-                    "label": "Florence Nightingale at Scutari: The S",
+                    "label": "Florence Nightingale at Scutari (1854)",
                     "dateChip": "1854–1856",
                     "lessonIndex": 1,
                     "stageIndex": 1,
@@ -127,7 +127,7 @@
               {
                 "id": "kt2_t1_p1",
                 "tier": 3,
-                "label": "Louis Pasteur’s Germ Theory and Robert Koc",
+                "label": "Pasteur’s Germ Theory & Koch’s Bacteria",
                 "dateChip": "1848–1860",
                 "lessonIndex": 3,
                 "stageIndex": 0,
@@ -137,7 +137,7 @@
                   {
                     "id": "kt2_t1_p1_ev",
                     "tier": 4,
-                    "label": "Spontaneous Generation and Miasma Orth",
+                    "label": "Spontaneous Generation & Miasma",
                     "dateChip": "1848–1860",
                     "lessonIndex": 3,
                     "stageIndex": 0,
@@ -149,7 +149,7 @@
               {
                 "id": "kt2_t1_p2",
                 "tier": 3,
-                "label": "Joseph Lister and carbolic acid antiseptic",
+                "label": "Joseph Lister & Carbolic Antiseptics",
                 "dateChip": "1847",
                 "lessonIndex": 4,
                 "stageIndex": 1,
@@ -159,7 +159,7 @@
                   {
                     "id": "kt2_t1_p2_ev",
                     "tier": 4,
-                    "label": "James Simpson and the Discovery of Chl",
+                    "label": "James Simpson & Chloroform (1847)",
                     "dateChip": "1847",
                     "lessonIndex": 4,
                     "stageIndex": 1,
@@ -232,7 +232,7 @@
                   {
                     "id": "kt3_t1_p2_ev",
                     "tier": 4,
-                    "label": "Joseph Bazalgette’s London Sewer Netwo",
+                    "label": "Bazalgette’s London Sewer Network",
                     "dateChip": "1859–1865",
                     "lessonIndex": 6,
                     "stageIndex": 1,
@@ -324,7 +324,7 @@
         "tier": 1,
         "side": "right",
         "color": "#4338ca",
-        "label": "KT5: 5. Advances in medicine, surgery, and pu",
+        "label": "KT5: Medicine, Surgery & Public Health (1920–48)",
         "dateChip": "1920–1948",
         "lessonIndex": 10,
         "stageIndex": 0,
@@ -356,7 +356,7 @@
                   {
                     "id": "kt5_t1_p1_ev",
                     "tier": 4,
-                    "label": "Alexander Fleming’s Accidental Discove",
+                    "label": "Fleming’s Discovery of Penicillin (1928)",
                     "dateChip": "1928–1929",
                     "lessonIndex": 10,
                     "stageIndex": 0,
@@ -368,7 +368,7 @@
               {
                 "id": "kt5_t1_p2",
                 "tier": 3,
-                "label": "Immunisation campaigns and founding of the",
+                "label": "Immunisation Campaigns & 1948 NHS",
                 "dateChip": "1932–1935",
                 "lessonIndex": 11,
                 "stageIndex": 1,

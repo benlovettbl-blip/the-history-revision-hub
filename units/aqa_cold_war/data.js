@@ -446,7 +446,9 @@ export default {
           "image": "/images/aqa_cold_war/l01_b1_elbe_day_torgau_1945.jpg",
           "image_alt": "American and Soviet soldiers shaking hands at Torgau on the River Elbe in April 1945",
           "caption": "American and Soviet troops meeting on the River Elbe in April 1945—a brief moment of warmth before Nazi defeat exposed bitter rivalry (US Army / Public Domain).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "Ideological Differences & the Grand Alliance",
+          "act_title": "Ideological Differences & the Grand Alliance"
         },
         {
           "id": "aqa_cold_war_l1_s2",
@@ -466,7 +468,9 @@ export default {
           "image_alt": "Winston Churchill, Franklin D. Roosevelt, and Joseph Stalin seated outdoors at Yalta in February 1945",
           "caption": "Churchill, a visibly frail Roosevelt, and Stalin in the courtyard of Livadia Palace during the February 1945 Yalta Conference (Crown Copyright Expired / Public Domain).",
           "image_align": "left",
-          "pair_bridge": "Divided Berlin reality vs secret Yalta treaty"
+          "pair_bridge": "Divided Berlin reality vs secret Yalta treaty",
+          "theme_heading": "The Yalta Conference & Allied Agreements",
+          "act_title": "The Yalta Conference & Allied Agreements"
         },
         {
           "id": "aqa_cold_war_l1_s3",
@@ -507,7 +511,9 @@ export default {
             "placement": "stage",
             "continuity_anchor": "Deep ideological rivalry between capitalism and communism—and Stalin’s demand for friendly Polish neighbours—remained unchanged.",
             "prose_hash": "aa6262384f3d"
-          }
+          },
+          "theme_heading": "From Yalta to Potsdam: Changing Faces",
+          "act_title": "From Yalta to Potsdam: Changing Faces"
         },
         {
           "id": "aqa_cold_war_l1_s4",
@@ -526,7 +532,9 @@ export default {
           "image": "/images/aqa_cold_war/l01_b3_potsdam_terrace_1945.jpg",
           "image_alt": "Winston Churchill, Harry S. Truman, and Joseph Stalin seated on the terrace at Cecilienhof Palace, Potsdam, July 1945",
           "caption": "Churchill, Truman, and Stalin at Cecilienhof Palace in Potsdam, July 1945, where arguments over Germany and Poland hardened Cold War lines (Public Domain).",
-          "image_align": "left"
+          "image_align": "left",
+          "theme_heading": "Potsdam Disputes Over Germany & Poland",
+          "act_title": "Potsdam Disputes Over Germany & Poland"
         },
         {
           "id": "aqa_cold_war_l1_s5",
@@ -545,7 +553,9 @@ export default {
           "image": "/images/aqa_cold_war/l01_b5_hiroshima_cloud_1945.jpg",
           "image_alt": "Official US Army Air Forces aerial photograph of the mushroom cloud rising over Hiroshima on 6 August 1945",
           "caption": "The atomic mushroom cloud towering above Hiroshima on 6 August 1945—a terrifying weapon that transformed post-war diplomacy (USAAF / Public Domain).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "Hiroshima, Nagasaki & Atomic Mistrust",
+          "act_title": "Hiroshima, Nagasaki & Atomic Mistrust"
         }
       ],
       "workbook_stages": [
@@ -1918,7 +1928,9 @@ export default {
           "image": "/images/aqa_cold_war/l02_b1_iron_curtain_speech_1946.jpg",
           "image_alt": "Winston Churchill speaking at Westminster College in Fulton, Missouri on 5 March 1946",
           "caption": "Winston Churchill delivering his \"Sinews of Peace\" (Iron Curtain) address at Westminster College, Fulton, on 5 March 1946 (US Federal Record / Public Domain).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "Churchill’s Iron Curtain Speech",
+          "act_title": "Churchill’s Iron Curtain Speech"
         },
         {
           "id": "aqa_cold_war_l2_s2",
@@ -1960,7 +1972,9 @@ export default {
             "title": "How Salami Tactics Built Soviet Satellite States",
             "placement": "stage",
             "prose_hash": "0329ac7c95dc"
-          }
+          },
+          "theme_heading": "Soviet Expansion in Eastern Europe",
+          "act_title": "Soviet Expansion in Eastern Europe"
         },
         {
           "id": "aqa_cold_war_l2_s3",
@@ -1979,7 +1993,9 @@ export default {
           "image": "/images/aqa_cold_war/l02_b3_gottwald_prague_1948.jpg",
           "image_alt": "Czechoslovak Communist leader Klement Gottwald greeting officials in Prague, 1948",
           "caption": "Klement Gottwald in Prague, 1948, after communist armed militias toppled Czechoslovakia’s last democratic coalition government (CC0 / Public Domain).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "The Czechoslovak Coup Completes the Bloc",
+          "act_title": "The Czechoslovak Coup Completes the Bloc"
         },
         {
           "id": "aqa_cold_war_l2_s4",
@@ -1998,7 +2014,9 @@ export default {
           "image": "/images/aqa_cold_war/atlas/aqa_cold_war_era_1_divided_europe_1945_1949.svg",
           "image_alt": "Reference map of Divided Europe 1945 to 1949 showing the Iron Curtain, Soviet satellite bloc, and Tito’s independent Yugoslavia",
           "caption": "Reference Map: Divided Europe (1945–1949) showing Churchill’s Iron Curtain line, Soviet satellite states, and Tito’s independent Yugoslavia (Hub GIS Studio).",
-          "image_align": "left"
+          "image_align": "left",
+          "theme_heading": "Mapping Europe’s Divided Spheres",
+          "act_title": "Mapping Europe’s Divided Spheres"
         },
         {
           "id": "aqa_cold_war_l2_s5",
@@ -2017,7 +2035,9 @@ export default {
           "image": "/images/aqa_cold_war/l02_b5_tito_yugoslavia_1948.jpg",
           "image_alt": "Archival portrait of Marshal Josip Broz Tito of Yugoslavia in 1949",
           "caption": "Marshal Josip Broz Tito (c. 1949), whose defiance of Moscow created an independent communist path outside Stalin’s bloc (Public Domain).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "Tito’s Yugoslavia: Split With Stalin",
+          "act_title": "Tito’s Yugoslavia: Split With Stalin"
         }
       ],
       "workbook_stages": [
@@ -3401,7 +3421,9 @@ export default {
           "image": "/images/aqa_cold_war/ki_george_kennan.jpg",
           "image_alt": "Archival portrait of US diplomat George F. Kennan, author of the 1946 Long Telegram",
           "caption": "US Moscow diplomat George F. Kennan (1947), whose Long Telegram laid the intellectual foundation for US containment (Public Domain).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "Kennan’s Long Telegram & Britain’s Crisis",
+          "act_title": "Kennan’s Long Telegram & Britain’s Crisis"
         },
         {
           "id": "aqa_cold_war_l3_s2",
@@ -3421,7 +3443,9 @@ export default {
           "image_alt": "First printed page of House Document No. 171 recording President Truman’s 12 March 1947 Truman Doctrine address to Congress",
           "caption": "Printed record of President Truman’s 12 March 1947 address to Congress launching the Truman Doctrine of global containment (NARA / Public Domain).",
           "image_align": "left",
-          "pair_bridge": "Press cartoon satire vs Truman Congress speech"
+          "pair_bridge": "Press cartoon satire vs Truman Congress speech",
+          "theme_heading": "The Truman Doctrine & Global Containment",
+          "act_title": "The Truman Doctrine & Global Containment"
         },
         {
           "id": "aqa_cold_war_l3_s3",
@@ -3454,7 +3478,9 @@ export default {
               "image_alt": "Weathered brown corrugated cardboard carton stamped “GR. WT. 30 LBS.”, “.813 CU. FT.”, “CARE* UNITED STATES OF AMERICA”, and “2-10E”, resting on a white museum plinth with torn packing-tape marks.",
               "caption": "30lb U.S. CARE Relief Parcel (1948–1962): Thirty pounds of tinned meat, coffee, and soap—turning kitchen groceries into Cold War containment."
             }
-          ]
+          ],
+          "theme_heading": "The Marshall Plan Rebuilds Western Europe",
+          "act_title": "The Marshall Plan Rebuilds Western Europe"
         },
         {
           "id": "aqa_cold_war_l3_s4",
@@ -3500,7 +3526,9 @@ export default {
             "placement": "stage",
             "prose_hash": "4c87b9c87da0"
           },
-          "pair_bridge": "Soviet trade bloc vs Cominform two-camps doctrine"
+          "pair_bridge": "Soviet trade bloc vs Cominform two-camps doctrine",
+          "theme_heading": "Soviet Retaliation: Cominform & Comecon",
+          "act_title": "Soviet Retaliation: Cominform & Comecon"
         },
         {
           "id": "aqa_cold_war_l3_s5",
@@ -3519,7 +3547,9 @@ export default {
           "image": "/images/aqa_cold_war/l03_s3_marshall_plan_berlin_poster_1949.jpg",
           "image_alt": "West Berlin reconstruction worker clearing rubble beneath a large poster reading Berliner Not-Programm mit Marshall-Plan-Hilfe",
           "caption": "A West Berlin worker clearing wartime rubble beside a billboard reading \"Berlin Emergency Programme with Marshall Plan Aid\" (NARA / Public Domain).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "Impact on Berlin & Divided Europe",
+          "act_title": "Impact on Berlin & Divided Europe"
         }
       ],
       "workbook_stages": [
@@ -4880,7 +4910,9 @@ export default {
           "image": "/images/aqa_cold_war/l04_b1_deutschmark_essen_1948.jpg",
           "image_alt": "West German citizens queuing outside a Sparkasse bank in Essen for the June 1948 Deutschmark currency reform",
           "caption": "German citizens queuing in Essen during the June 1948 Deutschmark currency reform—the immediate trigger for Stalin’s Berlin Blockade (CC BY-SA 3.0 DE).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "Bizonia, the Deutschmark & Stalin’s Blockade",
+          "act_title": "Bizonia, the Deutschmark & Stalin’s Blockade"
         },
         {
           "id": "aqa_cold_war_l4_s2",
@@ -4899,7 +4931,9 @@ export default {
           "image": "/images/aqa_cold_war/l04_b2_c54_skymaster_unloading_1948.jpg",
           "image_alt": "USAF Douglas C-54 Skymaster unloading supply sacks onto a cargo truck at Berlin Tempelhof Airport during the 1948–49 Airlift",
           "caption": "A US Air Force C-54 Skymaster unloading vital supplies in Berlin during the 1948–1949 Allied Airlift (USAF / Public Domain).",
-          "image_align": "left"
+          "image_align": "left",
+          "theme_heading": "The Allied Berlin Airlift Defies the Siege",
+          "act_title": "The Allied Berlin Airlift Defies the Siege"
         },
         {
           "id": "aqa_cold_war_l4_s3",
@@ -4945,7 +4979,9 @@ export default {
             "placement": "stage",
             "prose_hash": "605b2001b09f"
           },
-          "pair_bridge": "Candy Bomber morale vs Mayor Reuter defiance"
+          "pair_bridge": "Candy Bomber morale vs Mayor Reuter defiance",
+          "theme_heading": "Why Stalin Could Not Break the Airlift",
+          "act_title": "Why Stalin Could Not Break the Airlift"
         },
         {
           "id": "aqa_cold_war_l4_s4",
@@ -4964,7 +5000,9 @@ export default {
           "image": "/images/aqa_cold_war/l04_b4_gdr_founding_1949.jpg",
           "image_alt": "East German leaders Walter Ulbricht, Wilhelm Pieck, and Otto Grotewohl celebrating the founding of the GDR in October 1949",
           "caption": "East German communist leaders Walter Ulbricht, Wilhelm Pieck, and Otto Grotewohl at the founding of the GDR on 7 October 1949 (CC BY-SA 3.0 DE).",
-          "image_align": "left"
+          "image_align": "left",
+          "theme_heading": "Division of Germany Into East & West",
+          "act_title": "Division of Germany Into East & West"
         },
         {
           "id": "aqa_cold_war_l4_s5",
@@ -4983,7 +5021,9 @@ export default {
           "image": "/images/aqa_cold_war/l04_b5_truman_signing_nato_1949.jpg",
           "image_alt": "President Harry S. Truman seated at his White House Oval Office desk signing the proclamation bringing the North Atlantic Treaty into effect on 24 August 1949, flanked by Secretary of State Dean Acheson and Allied diplomats",
           "caption": "President Harry S. Truman signing the North Atlantic Treaty proclamation in the Oval Office on 24 August 1949, locking America into Western Europe’s military defence (NARA / Public Domain).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "Formation of NATO & Armed Containment",
+          "act_title": "Formation of NATO & Armed Containment"
         }
       ],
       "workbook_stages": [
@@ -6351,7 +6391,9 @@ export default {
           "image_alt": "Mao Zedong standing beside Joseph Stalin and Soviet officials in Moscow during Sino-Soviet talks",
           "caption": "Mao Zedong and Joseph Stalin applauding in Moscow ahead of the February 1950 Sino-Soviet Treaty of Friendship and Alliance (Public Domain).",
           "image_align": "right",
-          "pair_bridge": "Beijing revolution speech vs Moscow defence treaty"
+          "pair_bridge": "Beijing revolution speech vs Moscow defence treaty",
+          "theme_heading": "Mao’s 1949 Revolution & Sino-Soviet Treaty",
+          "act_title": "Mao’s 1949 Revolution & Sino-Soviet Treaty"
         },
         {
           "id": "aqa_cold_war_l5_s2",
@@ -6370,7 +6412,9 @@ export default {
           "image": "/images/aqa_cold_war/atlas/aqa_cold_war_era_2_asia_korea_vietnam_1949_1960.svg",
           "image_alt": "Reference map of Cold War in Asia showing China 1949, Korea’s 38th Parallel and Inchon landings, and French Indochina",
           "caption": "Reference Map: Cold War in Asia (1949–1960), tracing Mao’s China, the Korean War’s 38th Parallel, and Dien Bien Phu (Hub GIS Studio).",
-          "image_align": "left"
+          "image_align": "left",
+          "theme_heading": "Divided Korea & the 38th Parallel Flashpoint",
+          "act_title": "Divided Korea & the 38th Parallel Flashpoint"
         },
         {
           "id": "aqa_cold_war_l5_s3",
@@ -6389,7 +6433,9 @@ export default {
           "image": "/images/aqa_cold_war/l05_b3_korean_war_inchon_1950.jpg",
           "image_alt": "US Marines scaling concrete sea walls at Inchon with assault ladders on 15 September 1950",
           "caption": "US Marines scaling the seawall at Inchon on 15 September 1950 during General MacArthur’s counter-offensive (US DoD / Public Domain).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "North Korean Invasion & UN Intervention",
+          "act_title": "North Korean Invasion & UN Intervention"
         },
         {
           "id": "aqa_cold_war_l5_s4",
@@ -6408,7 +6454,9 @@ export default {
           "image": "/images/aqa_cold_war/l05_b4_korean_war_refugees_1951.jpg",
           "image_alt": "Long column of Korean civilian refugees trudging through deep snow carrying belongings in January 1951",
           "caption": "Korean civilian refugees fleeing south through bitter winter snow in January 1951 as armies fought back and forth across the peninsula (US Army / Public Domain).",
-          "image_align": "left"
+          "image_align": "left",
+          "theme_heading": "Chinese Entry & War of Attrition",
+          "act_title": "Chinese Entry & War of Attrition"
         },
         {
           "id": "aqa_cold_war_l5_s5",
@@ -6462,7 +6510,9 @@ export default {
             ],
             "discussion_prompt": "Was Truman right to cross the 38th Parallel in October 1950, or should he have stopped at containment?",
             "prose_hash": "a7104f566e15"
-          }
+          },
+          "theme_heading": "The 1953 Armistice & Global Impact",
+          "act_title": "The 1953 Armistice & Global Impact"
         }
       ],
       "workbook_stages": [
@@ -7820,7 +7870,9 @@ export default {
             "placement": "stage",
             "prose_hash": "5b04369b1fd9"
           },
-          "pair_bridge": "Ho's 1945 independence plea vs Eisenhower's domino theory"
+          "pair_bridge": "Ho's 1945 independence plea vs Eisenhower's domino theory",
+          "theme_heading": "French Indochina & Domino Theory",
+          "act_title": "French Indochina & Domino Theory"
         },
         {
           "id": "aqa_cold_war_l6_s2",
@@ -7839,7 +7891,9 @@ export default {
           "image": "/images/aqa_cold_war/l06_b2_geneva_conference_1954.jpg",
           "image_alt": "Diplomats seated around the square table at the 1954 Geneva Conference on Indochina and Korea",
           "caption": "International delegates at the 1954 Geneva Conference, where France’s surrender at Dien Bien Phu forced the partition of Vietnam (Public Domain).",
-          "image_align": "left"
+          "image_align": "left",
+          "theme_heading": "Dien Bien Phu & the 1954 Geneva Accords",
+          "act_title": "Dien Bien Phu & the 1954 Geneva Accords"
         },
         {
           "id": "aqa_cold_war_l6_s3",
@@ -7858,7 +7912,9 @@ export default {
           "image": "/images/aqa_cold_war/l06_b3_us_advisers_vietnam_1962.jpg",
           "image_alt": "President John F. Kennedy meeting US Ambassador Henry Cabot Lodge and Vietnam advisers in the White House",
           "caption": "President John F. Kennedy conferring with Ambassador Henry Cabot Lodge on escalating crises inside South Vietnam (White House / Public Domain).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "Diem’s Dictatorship & Rise of the Vietcong",
+          "act_title": "Diem’s Dictatorship & Rise of the Vietcong"
         },
         {
           "id": "aqa_cold_war_l6_s4",
@@ -7877,7 +7933,9 @@ export default {
           "image": "/images/aqa_cold_war/l06_b4_vietnam_huey_landing.jpg",
           "image_alt": "US infantrymen sprinting from a hovering UH-1D Huey helicopter into tall grass during Vietnam combat operations",
           "caption": "US troops deploying by helicopter into Vietnam’s countryside as American military involvement deepened in the 1960s (US Army / Public Domain).",
-          "image_align": "left"
+          "image_align": "left",
+          "theme_heading": "Growing US Involvement Under Eisenhower & Kennedy",
+          "act_title": "Growing US Involvement Under Eisenhower & Kennedy"
         },
         {
           "id": "aqa_cold_war_l6_s5",
@@ -7925,7 +7983,9 @@ export default {
           },
           "image": "/images/cold_war/museum/museum_03_ho_chi_minh_sandals.jpg",
           "image_alt": "Pair of dark grey-black rubber sandals with diagonal grooved soles, frayed canvas sole edges, and wide crossed rubber straps resting on a terracotta display plinth above a trilingual museum card reading “Ho Chi Minh’s rubber sandals”.",
-          "caption": "Rubber-Tyre Ho Chi Minh Sandals (c. 1966): Knife-carved from scrap lorry and aircraft tyres to outlast heavy boots in monsoon jungle."
+          "caption": "Rubber-Tyre Ho Chi Minh Sandals (c. 1966): Knife-carved from scrap lorry and aircraft tyres to outlast heavy boots in monsoon jungle.",
+          "theme_heading": "Why Guerrilla War Trapped US Power",
+          "act_title": "Why Guerrilla War Trapped US Power"
         }
       ],
       "workbook_stages": [
@@ -9266,7 +9326,9 @@ export default {
           "image": "/images/aqa_cold_war/l07_b1_castle_bravo_1954.jpg",
           "image_alt": "Enormous glowing fireball of the 15-megaton US Castle Bravo hydrogen bomb test at Bikini Atoll on 1 March 1954",
           "caption": "The 15-megaton Castle Bravo thermonuclear hydrogen bomb test at Bikini Atoll on 1 March 1954—a blast 1,000 times stronger than Hiroshima (US DoE / Public Domain).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "Escalation of the Nuclear Arms Race",
+          "act_title": "Escalation of the Nuclear Arms Race"
         },
         {
           "id": "aqa_cold_war_l7_s2",
@@ -9285,7 +9347,9 @@ export default {
           "image": "/images/aqa_cold_war/l07_b2_warsaw_pact_1955.jpg",
           "image_alt": "Delegations seated around the grand hall in Warsaw signing the Warsaw Pact Treaty on 14 May 1955",
           "caption": "Soviet and Eastern European delegates signing the Warsaw Pact in Poland on 14 May 1955, days after West Germany entered NATO (Public Domain).",
-          "image_align": "left"
+          "image_align": "left",
+          "theme_heading": "Formation of the Warsaw Pact (1955)",
+          "act_title": "Formation of the Warsaw Pact (1955)"
         },
         {
           "id": "aqa_cold_war_l7_s3",
@@ -9326,7 +9390,9 @@ export default {
             "placement": "stage",
             "continuity_anchor": "Despite faster missiles, nuclear deterrence held: neither side could strike first without Mutually Assured Destruction (MAD).",
             "prose_hash": "0396cbd60273"
-          }
+          },
+          "theme_heading": "ICBMs, Polaris & Mutually Assured Destruction",
+          "act_title": "ICBMs, Polaris & Mutually Assured Destruction"
         },
         {
           "id": "aqa_cold_war_l7_s4",
@@ -9345,7 +9411,9 @@ export default {
           "image": "/images/aqa_cold_war/l07_b4_sputnik_1_1957.jpg",
           "image_alt": "Polished metal sphere and four long trailing whip antennas of the Soviet Sputnik 1 satellite launched in October 1957",
           "caption": "Replica of Sputnik 1 (launched 4 October 1957)—the basketball-sized satellite whose radio beeps stunned the Western world (NASA / Public Domain).",
-          "image_align": "left"
+          "image_align": "left",
+          "theme_heading": "The Space Race: Sputnik & Yuri Gagarin",
+          "act_title": "The Space Race: Sputnik & Yuri Gagarin"
         },
         {
           "id": "aqa_cold_war_l7_s5",
@@ -9378,7 +9446,9 @@ export default {
               "image_alt": "July 1969 NASA close-up photograph with black camera crosshairs showing a curved stainless-steel plaque strapped between silver ladder rails, engraved with two borderless world hemispheres, “WE CAME IN PEACE FOR ALL MANKIND”, and signatures of Armstrong, Collins, Aldrin, and President Richard Nixon.",
               "caption": "Apollo 11 Stainless Steel Lunar Plaque (July 1969): An engraved promise of human peace launched atop rockets born from nuclear missile rivalry."
             }
-          ]
+          ],
+          "theme_heading": "Kennedy’s Challenge & the Apollo Programme",
+          "act_title": "Kennedy’s Challenge & the Apollo Programme"
         }
       ],
       "workbook_stages": [
@@ -10710,7 +10780,9 @@ export default {
           "image": "/images/aqa_cold_war/l08_b1_khrushchev_portrait_1959.jpg",
           "image_alt": "Soviet Premier Nikita Khrushchev gesturing animatedly during a public address",
           "caption": "Soviet Premier Nikita Khrushchev, whose 1956 Secret Speech and \"peaceful coexistence\" launched Khrushchev’s ‘Thaw’—while sparking unrest in Eastern Europe (CC BY-SA 3.0 NL).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "Khrushchev’s ‘Thaw’ & Peaceful Coexistence",
+          "act_title": "Khrushchev’s ‘Thaw’ & Peaceful Coexistence"
         },
         {
           "id": "aqa_cold_war_l8_s2",
@@ -10729,7 +10801,9 @@ export default {
           "image": "/images/aqa_cold_war/l08_b2_stalin_boots_budapest_1956.jpg",
           "image_alt": "Hungarians gathered in October 1956 around the granite plinth in Budapest where only Stalin’s bronze boots remained after protesters cut down the statue",
           "caption": "Budapest citizens gathered beneath the shattered pedestal of Joseph Stalin’s toppled bronze monument (\"Stalin’s Boots\") in October 1956 (Public Domain).",
-          "image_align": "left"
+          "image_align": "left",
+          "theme_heading": "The Hungarian Uprising Breaks Out",
+          "act_title": "The Hungarian Uprising Breaks Out"
         },
         {
           "id": "aqa_cold_war_l8_s3",
@@ -10748,7 +10822,9 @@ export default {
           "image": "/images/aqa_cold_war/l08_b3_soviet_tank_budapest_1956.jpg",
           "image_alt": "Soviet tank deployed along a debris-strewn Budapest street during the suppression of the 1956 Hungarian Uprising",
           "caption": "A Soviet tank patrolling shattered Budapest streets during the November 1956 crackdown that crushed the Hungarian Uprising (Public Domain).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "Soviet Tanks Crush Hungary & Western Silence",
+          "act_title": "Soviet Tanks Crush Hungary & Western Silence"
         },
         {
           "id": "aqa_cold_war_l8_s4",
@@ -10781,7 +10857,9 @@ export default {
               "image_alt": "Composite black-and-white photograph of a Royal Observer Corps Ground Zero Indicator showing four curved gridded paper cards facing compass points inside a dark frame, with an inset of the white ribbed outer drum.",
               "caption": "Royal Observer Corps Ground Zero Indicator (GZI) (1960s): Four curved paper cards rigged to catch a nuclear fireball even if electricity failed."
             }
-          ]
+          ],
+          "theme_heading": "The U-2 Crisis & Capture of Gary Powers",
+          "act_title": "The U-2 Crisis & Capture of Gary Powers"
         },
         {
           "id": "aqa_cold_war_l8_s5",
@@ -10826,7 +10904,9 @@ export default {
             "continuity_anchor": "Beneath warm summit talk, secret spying and Moscow's iron grip over Eastern Europe never truly relaxed.",
             "discussion_prompt": "Did the 1956 Hungarian crackdown or the 1960 U-2 Crisis do more to destroy East–West trust?",
             "prose_hash": "6da35fa3b813"
-          }
+          },
+          "theme_heading": "Collapse of the Paris Peace Summit",
+          "act_title": "Collapse of the Paris Peace Summit"
         }
       ],
       "workbook_stages": [
@@ -12186,7 +12266,9 @@ export default {
             "title": "Four Pressures Driving East Germany’s Refugee Crisis",
             "placement": "stage",
             "prose_hash": "3e8a18978c51"
-          }
+          },
+          "theme_heading": "East Germany’s Refugee Crisis & Brain Drain",
+          "act_title": "East Germany’s Refugee Crisis & Brain Drain"
         },
         {
           "id": "aqa_cold_war_l9_s2",
@@ -12205,7 +12287,9 @@ export default {
           "image": "/images/aqa_cold_war/l09_b2_vienna_summit_1961.jpg",
           "image_alt": "President John F. Kennedy and Premier Nikita Khrushchev seated together in tense talks at the Vienna Summit in June 1961",
           "caption": "US President John F. Kennedy meeting Soviet leader Nikita Khrushchev at the Vienna Summit in June 1961, where Khrushchev renewed his Berlin ultimatum (JFK Library / Public Domain).",
-          "image_align": "left"
+          "image_align": "left",
+          "theme_heading": "Khrushchev’s Ultimatum & the Vienna Summit",
+          "act_title": "Khrushchev’s Ultimatum & the Vienna Summit"
         },
         {
           "id": "aqa_cold_war_l9_s3",
@@ -12238,7 +12322,9 @@ export default {
               "image_alt": "Two tall weathered concrete Berlin Wall segments standing side by side on green grass outside a curved glass building at NATO Headquarters, showing two lifting holes near the top, bright red and green graffiti on the right slab, and faded green lettering on the left slab.",
               "caption": "Graffiti-Painted Berlin Wall Concrete Slabs (Pre-Nov 1989): Two chipped concrete slabs standing on NATO grass—remembering forty years of divided Berlin."
             }
-          ]
+          ],
+          "theme_heading": "Construction of the Berlin Wall (August 1961)",
+          "act_title": "Construction of the Berlin Wall (August 1961)"
         },
         {
           "id": "aqa_cold_war_l9_s4",
@@ -12257,7 +12343,9 @@ export default {
           "image": "/images/aqa_cold_war/l09_b4_checkpoint_charlie_1961.jpg",
           "image_alt": "Soviet tanks lined up facing concrete barriers and US forces at Checkpoint Charlie in Berlin, October 1961",
           "caption": "Soviet battle tanks confronting Western positions across concrete blocks at Checkpoint Charlie in October 1961—just yards from open superpower gunfire (Public Domain).",
-          "image_align": "left"
+          "image_align": "left",
+          "theme_heading": "Kennedy’s Response & Checkpoint Charlie Standoff",
+          "act_title": "Kennedy’s Response & Checkpoint Charlie Standoff"
         },
         {
           "id": "aqa_cold_war_l9_s5",
@@ -12276,7 +12364,9 @@ export default {
           "image": "/images/aqa_cold_war/l09_b5_kennedy_berlin_1963.jpg",
           "image_alt": "President John F. Kennedy addressing hundreds of thousands of cheering West Berliners beside city hall in June 1963",
           "caption": "President Kennedy addressing hundreds of thousands in West Berlin on 26 June 1963, turning the Berlin Wall into a dramatic symbol of Cold War division (USIA / Public Domain).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "Impact of the Berlin Wall on East–West Relations",
+          "act_title": "Impact of the Berlin Wall on East–West Relations"
         }
       ],
       "workbook_stages": [
@@ -13611,7 +13701,9 @@ export default {
           "image": "/images/aqa_cold_war/l10_b1_castro_havana_1959.jpg",
           "image_alt": "Fidel Castro speaking with Cuban revolutionaries in Havana following the 1959 Cuban Revolution",
           "caption": "Cuban revolutionary leader Fidel Castro in olive fatigues after overthrowing US-backed dictator Fulgencio Batista in 1959 (Public Domain).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "Fidel Castro’s 1959 Cuban Revolution",
+          "act_title": "Fidel Castro’s 1959 Cuban Revolution"
         },
         {
           "id": "aqa_cold_war_l10_s2",
@@ -13630,7 +13722,9 @@ export default {
           "image": "/images/aqa_cold_war/l10_b2_bay_of_pigs_1961.jpg",
           "image_alt": "Captured Brigade 2506 Cuban exile invaders lined up under armed Cuban guard after the failed Bay of Pigs landing in April 1961",
           "caption": "Captured CIA-backed Cuban exiles guarded after surrendering at the Bay of Pigs in April 1961—a humiliating public defeat for President Kennedy (Public Domain).",
-          "image_align": "left"
+          "image_align": "left",
+          "theme_heading": "The Failed Bay of Pigs Invasion (1961)",
+          "act_title": "The Failed Bay of Pigs Invasion (1961)"
         },
         {
           "id": "aqa_cold_war_l10_s3",
@@ -13649,7 +13743,9 @@ export default {
           "image": "/images/aqa_cold_war/l10_b3_u2_san_cristobal_1962.jpg",
           "image_alt": "US U-2 aerial reconnaissance photograph showing Soviet MRBM launch pads and missile erectors near San Cristóbal, Cuba, October 1962",
           "caption": "U-2 reconnaissance photograph taken on 14 October 1962 revealing Soviet medium-range ballistic missile construction near San Cristóbal, Cuba (US Gov / Public Domain).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "Secret Soviet Missiles Spotted by U-2 Spy Planes",
+          "act_title": "Secret Soviet Missiles Spotted by U-2 Spy Planes"
         },
         {
           "id": "aqa_cold_war_l10_s4",
@@ -13683,7 +13779,9 @@ export default {
               "image_alt": "Rectangular mustard-yellow and brushed-silver metal sign bolted onto dark brown brickwork, showing three yellow triangles inside a white circle with a blank “CAPACITY” disc above bold lettering reading “FALLOUT SHELTER”.",
               "caption": "U.S. Civil Defense Fallout Shelter Sign (1961–1962): Three yellow triangles bolted onto brick—bringing October 1962 nuclear dread onto ordinary American streets."
             }
-          ]
+          ],
+          "theme_heading": "Thirteen Days, the Naval Blockade & the Brink",
+          "act_title": "Thirteen Days, the Naval Blockade & the Brink"
         },
         {
           "id": "aqa_cold_war_l10_s5",
@@ -13738,7 +13836,9 @@ export default {
             "outcome": "Both capitals installed the 1963 Moscow–Washington Hotline and signed the August 1963 Limited Test Ban Treaty.",
             "discussion_prompt": "Who emerged as the real winner of October 1962 once the secret Turkey missile deal is included?",
             "prose_hash": "aa953e2e1c10"
-          }
+          },
+          "theme_heading": "Consequences: Public Deal, Hotline & Test Ban Treaty",
+          "act_title": "Consequences: Public Deal, Hotline & Test Ban Treaty"
         }
       ],
       "workbook_stages": [
@@ -15063,7 +15163,9 @@ export default {
           "image": "/images/aqa_cold_war/l11_b1_alexander_dubcek_1968.jpg",
           "image_alt": "Demonstrators holding placards reading VIVA DUBCEK in protest against the 1968 invasion of Czechoslovakia",
           "caption": "Crowds rallying behind \"VIVA DUBČEK!\" placards in Helsinki, August 1968—reflecting international admiration for Czechoslovakia’s reformist leader (Finnish Heritage Agency / CC BY 4.0).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "Economic Failure & Rise of Alexander Dubček",
+          "act_title": "Economic Failure & Rise of Alexander Dubček"
         },
         {
           "id": "aqa_cold_war_l11_s2",
@@ -15083,7 +15185,9 @@ export default {
           "image_alt": "Alexander Dubcek and Czechoslovak reform leaders seated smiling among citizens at an open-air Prague Spring gathering in 1968",
           "caption": "Alexander Dubček and Czechoslovak leaders listening to citizens at an open-air gathering during the 1968 Prague Spring reforms (Public Domain).",
           "image_align": "left",
-          "pair_bridge": "Official Action Programme vs radical Two Thousand Words"
+          "pair_bridge": "Official Action Programme vs radical Two Thousand Words",
+          "theme_heading": "‘Socialism with a Human Face’ & the Prague Spring",
+          "act_title": "‘Socialism with a Human Face’ & the Prague Spring"
         },
         {
           "id": "aqa_cold_war_l11_s3",
@@ -15102,7 +15206,9 @@ export default {
           "image": "/images/aqa_cold_war/l11_b3_soviet_tanks_prague_1968.jpg",
           "image_alt": "Warsaw Pact battle tanks rolling past crowds along a wide Prague avenue in August 1968",
           "caption": "Soviet-led Warsaw Pact armoured column occupying Prague streets during the August 1968 invasion (Public Domain).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "The Warsaw Pact Invasion (August 1968)",
+          "act_title": "The Warsaw Pact Invasion (August 1968)"
         },
         {
           "id": "aqa_cold_war_l11_s4",
@@ -15121,7 +15227,9 @@ export default {
           "image": "/images/aqa_cold_war/l11_b4_brezhnev_ulbricht_1971.jpg",
           "image_alt": "Soviet leader Leonid Brezhnev shaking hands with East German leader Erich Honecker beneath a vast portrait of Lenin in 1971",
           "caption": "Leonid Brezhnev greeting East German leader Erich Honecker under Lenin’s portrait in 1971—enforcing Eastern bloc loyalty under the Brezhnev Doctrine (Bundesarchiv / CC BY-SA 3.0 DE).",
-          "image_align": "left"
+          "image_align": "left",
+          "theme_heading": "The Brezhnev Doctrine & \"Normalisation\"",
+          "act_title": "The Brezhnev Doctrine & \"Normalisation\""
         },
         {
           "id": "aqa_cold_war_l11_s5",
@@ -15161,7 +15269,9 @@ export default {
               }
             ],
             "prose_hash": "e63ddddf743c"
-          }
+          },
+          "theme_heading": "Impact of the Invasion on Global Cold War Relations",
+          "act_title": "Impact of the Invasion on Global Cold War Relations"
         }
       ],
       "workbook_stages": [
@@ -16496,7 +16606,9 @@ export default {
           "image": "/images/aqa_cold_war/atlas/aqa_cold_war_era_3_cuba_prague_detente_1961_1972.svg",
           "image_alt": "Reference map of Cold War transformation from 1961 to 1972 showing the Berlin Wall, Cuba, Prague 1968, China 1972, and Moscow SALT I summit",
           "caption": "Reference Map: Transformation of the Cold War (1961–1972), linking Berlin and Cuba with Prague, Beijing, and Moscow’s 1972 SALT I summit (Hub GIS Studio).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "Continuing Sources of Cold War Tension",
+          "act_title": "Continuing Sources of Cold War Tension"
         },
         {
           "id": "aqa_cold_war_l12_s2",
@@ -16516,7 +16628,9 @@ export default {
           "image_alt": "Soviet nuclear physicist and human rights campaigner Andrei Sakharov holding a note with audio recording reels nearby",
           "caption": "Hydrogen-bomb physicist Andrei Sakharov, who became the USSR’s foremost human-rights campaigner by co-founding the Moscow Human Rights Committee in 1970 (RIA Novosti / CC BY-SA 3.0).",
           "image_align": "left",
-          "pair_bridge": "Red Square protest arrest vs Nobel dissident spotlight"
+          "pair_bridge": "Red Square protest arrest vs Nobel dissident spotlight",
+          "theme_heading": "Soviet Human Rights Abuses & Dissidents",
+          "act_title": "Soviet Human Rights Abuses & Dissidents"
         },
         {
           "id": "aqa_cold_war_l12_s3",
@@ -16535,7 +16649,9 @@ export default {
           "image": "/images/aqa_cold_war/l12_b3_nixon_china_1972.jpg",
           "image_alt": "US President Richard Nixon shaking hands warmly with Chinese Chairman Mao Zedong in Beijing, February 1972",
           "caption": "President Nixon shaking hands with Mao Zedong in Beijing, February 1972—using triangular diplomacy to pressure Moscow toward arms control (US Gov / Public Domain).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "Reasons for Détente: Economic Strain, Vietnam & China",
+          "act_title": "Reasons for Détente: Economic Strain, Vietnam & China"
         },
         {
           "id": "aqa_cold_war_l12_s4",
@@ -16580,7 +16696,9 @@ export default {
             "title": "Four Breakthroughs Behind Ostpolitik and Nuclear Parity",
             "placement": "stage",
             "prose_hash": "5ddb100aa4dd"
-          }
+          },
+          "theme_heading": "Ostpolitik & the Logic of Superpower Parity",
+          "act_title": "Ostpolitik & the Logic of Superpower Parity"
         },
         {
           "id": "aqa_cold_war_l12_s5",
@@ -16599,7 +16717,9 @@ export default {
           "image": "/images/aqa_cold_war/l12_b5_salt1_signing_moscow_1972.jpg",
           "image_alt": "Richard Nixon and Leonid Brezhnev seated side by side signing the SALT I agreements in the Kremlin in May 1972",
           "caption": "President Nixon and General Secretary Brezhnev signing the SALT I Interim Agreement and ABM Treaty in Moscow on 26 May 1972 (White House / Public Domain).",
-          "image_align": "right"
+          "image_align": "right",
+          "theme_heading": "SALT I & the May 1972 Moscow Summit",
+          "act_title": "SALT I & the May 1972 Moscow Summit"
         }
       ],
       "workbook_stages": [

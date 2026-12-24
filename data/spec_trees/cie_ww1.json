@@ -5,7 +5,10 @@
   "courseTitle": "The First World War, 1914–18",
   "examDateBoundary": "1914–11 November 1918 (Syllabus 2027–2029)",
   "disclaimer": "Independent educational resource aligned to Cambridge IGCSE History (0470/0977) — not endorsed by Cambridge International Education.",
-  "nonExaminedContextNote": "Zero SPaG marks are awarded on Cambridge IGCSE History (0470/0977) Papers 1, 2, or 4.",
+  "nonExaminedContextNote": {
+    "badge": "Cambridge IGCSE Scope & Zero-SPaG Rule",
+    "summary": "Zero SPaG marks are awarded on Cambridge IGCSE History (0470/0977) Papers 1, 2, or 4."
+  },
   "rescueTop10": [
     {
       "year": "Aug–Nov 1914",
@@ -78,18 +81,96 @@
           "anchors": [
             {
               "id": "f1_1_a1",
-              "title": "Schlieffen Plan assumptions, Belgian resistance, BEF, an",
-              "detail": "Schlieffen Plan assumptions, Belgian resistance, BEF, and Russian rapid mobilisation"
+              "title": "Schlieffen Plan assumptions, Belgian resistance, BEF, and Russian rapid mobilisation",
+              "detail": "Schlieffen Plan assumptions, Belgian resistance, BEF, and Russian rapid mobilisation",
+              "dateTag": "1914–1917",
+              "lessonIndex": 0,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Schlieffen Plan assumptions, Belgian resistance, BEF, and Russian rapid mobilisation\"?",
+              "facts": [
+                "Those bold Schlieffen Plan assumptions rested on three fragile beliefs.",
+                "Instead, Russian rapid mobilisation pushed two huge armies across East Prussia’s border within ten days, spreading panic among German landowners fleeing west.",
+                "Specification focus: Schlieffen Plan assumptions, Belgian resistance, BEF, and Russian rapid mobilisation"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Schlieffen Plan assumptions."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Schlieffen Plan assumptions mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Schlieffen Plan assumptions with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Schlieffen Plan assumptions"
             },
             {
               "id": "f1_1_a2",
-              "title": "Battle of the Marne, retreat to the Aisne, and Race to t",
-              "detail": "Battle of the Marne, retreat to the Aisne, and Race to the Sea"
+              "title": "Battle of the Marne, retreat to the Aisne, and Race to the Sea",
+              "detail": "Battle of the Marne, retreat to the Aisne, and Race to the Sea",
+              "dateTag": "1914–1917",
+              "lessonIndex": 0,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Battle of the Marne, retreat to the Aisne, and Race to the Sea\"?",
+              "facts": [
+                "In early September, French and British troops counter-attacked during the Battle of the Marne , rushing reserve soldiers forward in Paris taxis.",
+                "Halted just thirty miles from Paris, Germany ordered a retreat to the Aisne river ridge.",
+                "Specification focus: Battle of the Marne, retreat to the Aisne, and Race to the Sea"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Battle Marne."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Battle Marne mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Battle Marne with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Battle Marne"
             },
             {
               "id": "f1_1_a3",
-              "title": "Stalemate from the Swiss border to the North Sea by late",
-              "detail": "Stalemate from the Swiss border to the North Sea by late 1914"
+              "title": "Stalemate from the Swiss border to the North Sea by late 1914",
+              "detail": "Stalemate from the Swiss border to the North Sea by late 1914",
+              "dateTag": "1914–1917",
+              "lessonIndex": 0,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Stalemate from the Swiss border to the North Sea by late 1914\"?",
+              "facts": [
+                "Total stalemate stretched from the Swiss border to the North Sea.",
+                "Through autumn 1914, each side marched north trying to outflank the other and reach Channel ports first.",
+                "Specification focus: Stalemate from the Swiss border to the North Sea by late 1914"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Stalemate Swiss border."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Stalemate Swiss border mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Stalemate Swiss border with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Stalemate Swiss border"
             }
           ]
         },
@@ -105,18 +186,96 @@
           "anchors": [
             {
               "id": "f1_2_a1",
-              "title": "Trench system design, no-man’s-land, mud, rats, lice, an",
-              "detail": "Trench system design, no-man’s-land, mud, rats, lice, and trench foot"
+              "title": "Trench system design, no-man’s-land, mud, rats, lice, and trench foot",
+              "detail": "Trench system design, no-man’s-land, mud, rats, lice, and trench foot",
+              "dateTag": "1914–1917",
+              "lessonIndex": 1,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Trench system design, no-man’s-land, mud, rats, lice, and trench foot\"?",
+              "facts": [
+                "Instead, a trench system zig-zagged into front-line, support, and reserve rows joined by communication trenches.",
+                "German trenches often ran deeper with dry concrete dugouts because Berlin planned to hold captured land, while Allied ditches stayed shallower for attacking forward.",
+                "Specification focus: Trench system design, no-man’s-land, mud, rats, lice, and trench foot"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Trench system design."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Trench system design mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Trench system design with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Trench system design"
             },
             {
               "id": "f1_2_a2",
-              "title": "Machine guns, barbed wire, heavy artillery, and defence ",
-              "detail": "Machine guns, barbed wire, heavy artillery, and defence beating attack"
+              "title": "Machine guns, barbed wire, heavy artillery, and defence beating attack",
+              "detail": "Machine guns, barbed wire, heavy artillery, and defence beating attack",
+              "dateTag": "1914–1917",
+              "lessonIndex": 1,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Machine guns, barbed wire, heavy artillery, and defence beating attack\"?",
+              "facts": [
+                "Modern weapons tipped the balance firmly toward defence beating attack .",
+                "Tangled barbed wire slowed attackers directly inside killing zones.",
+                "Specification focus: Machine guns, barbed wire, heavy artillery, and defence beating attack"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Machine guns."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Machine guns mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Machine guns with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Machine guns"
             },
             {
               "id": "f1_2_a3",
-              "title": "New weapons: poison gas, tanks, flamethrowers, aircraft,",
-              "detail": "New weapons: poison gas, tanks, flamethrowers, aircraft, and limited breakthroughs"
+              "title": "New weapons: poison gas, tanks, flamethrowers, aircraft, and limited breakthroughs",
+              "detail": "New weapons: poison gas, tanks, flamethrowers, aircraft, and limited breakthroughs",
+              "dateTag": "1914–1917",
+              "lessonIndex": 1,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"New weapons: poison gas, tanks, flamethrowers, aircraft, and limited breakthroughs\"?",
+              "facts": [
+                "Before 1918 tactics matured, new weapons produced only limited breakthroughs —leaving the bloody stalemate unbroken.",
+                "In April 1915 at Ypres, Germany unleashed chlorine poison gas , choking unprepared troops with blistering green clouds.",
+                "Specification focus: New weapons: poison gas, tanks, flamethrowers, aircraft, and limited breakthroughs"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing New weapons."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why New weapons mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on New weapons with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "New weapons"
             }
           ]
         },
@@ -132,18 +291,96 @@
           "anchors": [
             {
               "id": "f1_3_a1",
-              "title": "Verdun (1916): Falkenhayn’s plan to bleed France white a",
-              "detail": "Verdun (1916): Falkenhayn’s plan to bleed France white and French defence"
+              "title": "Verdun (1916): Falkenhayn’s plan to bleed France white and French defence",
+              "detail": "Verdun (1916): Falkenhayn’s plan to bleed France white and French defence",
+              "dateTag": "1914–1917",
+              "lessonIndex": 2,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Verdun (1916): Falkenhayn’s plan to bleed France white and French defence\"?",
+              "facts": [
+                "He did not expect easy breakthrough; instead, Falkenhayn’s plan to bleed France white aimed to force proud French armies to pour troops into a deadly artillery trap.",
+                "In February 1916, German commander Erich von Falkenhayn targeted the historic fortress city of Verdun .",
+                "Specification focus: Verdun (1916): Falkenhayn’s plan to bleed France white and French defence"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Verdun."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Verdun mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Verdun with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Verdun"
             },
             {
               "id": "f1_3_a2",
-              "title": "Battle of the Somme (1916): Haig, creeping barrage, mass",
-              "detail": "Battle of the Somme (1916): Haig, creeping barrage, mass casualties, and tanks"
+              "title": "Battle of the Somme (1916): Haig, creeping barrage, mass casualties, and tanks",
+              "detail": "Battle of the Somme (1916): Haig, creeping barrage, mass casualties, and tanks",
+              "dateTag": "1914–1917",
+              "lessonIndex": 2,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Battle of the Somme (1916): Haig, creeping barrage, mass casualties, and tanks\"?",
+              "facts": [
+                "On 1 July 1916, British commander Sir Douglas Haig opened the Battle of the Somme to relieve pressure on Verdun.",
+                "In July 1917, Haig launched the Third Battle of Ypres, remembered forever as Passchendaele , aiming to capture Belgian U-boat ports on the coast.",
+                "Specification focus: Battle of the Somme (1916): Haig, creeping barrage, mass casualties, and tanks"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Battle Somme."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Battle Somme mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Battle Somme with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Battle Somme"
             },
             {
               "id": "f1_3_a3",
-              "title": "Passchendaele (1917): Third Ypres, flooded mud, attritio",
-              "detail": "Passchendaele (1917): Third Ypres, flooded mud, attrition, and exhaustion"
+              "title": "Passchendaele (1917): Third Ypres, flooded mud, attrition, and exhaustion",
+              "detail": "Passchendaele (1917): Third Ypres, flooded mud, attrition, and exhaustion",
+              "dateTag": "1914–1917",
+              "lessonIndex": 2,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Passchendaele (1917): Third Ypres, flooded mud, attrition, and exhaustion\"?",
+              "facts": [
+                "In July 1917, Haig launched the Third Battle of Ypres, remembered forever as Passchendaele , aiming to capture Belgian U-boat ports on the coast.",
+                "Canadian troops finally captured Passchendaele ridge in November, winning five miles after attrition and exhaustion cost over half a million casualties combined.",
+                "Specification focus: Passchendaele (1917): Third Ypres, flooded mud, attrition, and exhaustion"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Passchendaele."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Passchendaele mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Passchendaele with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Passchendaele"
             }
           ]
         }
@@ -168,18 +405,96 @@
           "anchors": [
             {
               "id": "f2_1_a1",
-              "title": "War of movement: Tannenberg, Masurian Lakes, and early R",
-              "detail": "War of movement: Tannenberg, Masurian Lakes, and early Russian disasters"
+              "title": "War of movement: Tannenberg, Masurian Lakes, and early Russian disasters",
+              "detail": "War of movement: Tannenberg, Masurian Lakes, and early Russian disasters",
+              "dateTag": "1914–1918",
+              "lessonIndex": 3,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"War of movement: Tannenberg, Masurian Lakes, and early Russian disasters\"?",
+              "facts": [
+                "In August and September 1914, German commanders Hindenburg and Ludendorff smashed two Russian armies at Tannenberg and the Masurian Lakes , capturing over 90,000 prisoners in Tannenberg alone.",
+                "Although Russia beat weaker Austria-Hungary further south, early Russian disasters shook confidence badly.",
+                "Specification focus: War of movement: Tannenberg, Masurian Lakes, and early Russian disasters"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing War movement."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why War movement mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on War movement with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "War movement"
             },
             {
               "id": "f2_1_a2",
-              "title": "Brusilov Offensive (1916), supply collapse, and declinin",
-              "detail": "Brusilov Offensive (1916), supply collapse, and declining Tsarist morale"
+              "title": "Brusilov Offensive (1916), supply collapse, and declining Tsarist morale",
+              "detail": "Brusilov Offensive (1916), supply collapse, and declining Tsarist morale",
+              "dateTag": "1914–1918",
+              "lessonIndex": 3,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Brusilov Offensive (1916), supply collapse, and declining Tsarist morale\"?",
+              "facts": [
+                "Yet in June 1916, General Aleksei Brusilov’s bold Brusilov Offensive smashed Austro-Hungarian lines using tight shellfire and shock teams.",
+                "7 million dead, declining Tsarist morale turned into mass desertion.",
+                "Specification focus: Brusilov Offensive (1916), supply collapse, and declining Tsarist morale"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Brusilov Offensive."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Brusilov Offensive mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Brusilov Offensive with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Brusilov Offensive"
             },
             {
               "id": "f2_1_a3",
-              "title": "1917 Russian Revolution and March 1918 Treaty of Brest-L",
-              "detail": "1917 Russian Revolution and March 1918 Treaty of Brest-Litovsk"
+              "title": "1917 Russian Revolution and March 1918 Treaty of Brest-Litovsk",
+              "detail": "1917 Russian Revolution and March 1918 Treaty of Brest-Litovsk",
+              "dateTag": "1914–1918",
+              "lessonIndex": 3,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"1917 Russian Revolution and March 1918 Treaty of Brest-Litovsk\"?",
+              "facts": [
+                "On 3 March 1918, Bolshevik Russia signed the crippling Treaty of Brest-Litovsk with Germany.",
+                "In March 1917 (February old calendar), striking women textile workers and mutinying Petrograd soldiers toppled Tsar Nicholas II during the first 1917 Russian Revolution .",
+                "Specification focus: 1917 Russian Revolution and March 1918 Treaty of Brest-Litovsk"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing 1917 Russian Revolution."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why 1917 Russian Revolution mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on 1917 Russian Revolution with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "1917 Russian Revolution"
             }
           ]
         },
@@ -195,18 +510,96 @@
           "anchors": [
             {
               "id": "f2_2_a1",
-              "title": "Gallipoli campaign (1915): Dardanelles failure, Anzac Co",
-              "detail": "Gallipoli campaign (1915): Dardanelles failure, Anzac Cove, and Ottoman defence"
+              "title": "Gallipoli campaign (1915): Dardanelles failure, Anzac Cove, and Ottoman defence",
+              "detail": "Gallipoli campaign (1915): Dardanelles failure, Anzac Cove, and Ottoman defence",
+              "dateTag": "1914–1918",
+              "lessonIndex": 4,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Gallipoli campaign (1915): Dardanelles failure, Anzac Cove, and Ottoman defence\"?",
+              "facts": [
+                "Seeking a way around Western Front deadlock in the Gallipoli campaign, Winston Churchill urged forcing the Dardanelles strait to knock out the Ottoman Empire and reopen supply routes to Russia.",
+                "Switching to land invasion in April 1915, troops landed under fierce fire on steep, wrong beaches including Anzac Cove .",
+                "Specification focus: Gallipoli campaign (1915): Dardanelles failure, Anzac Cove, and Ottoman defence"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Gallipoli campaign."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Gallipoli campaign mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Gallipoli campaign with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Gallipoli campaign"
             },
             {
               "id": "f2_2_a2",
-              "title": "Middle East, Arab Revolt, T. E. Lawrence, and fighting a",
-              "detail": "Middle East, Arab Revolt, T. E. Lawrence, and fighting across German colonies"
+              "title": "Middle East, Arab Revolt, T. E. Lawrence, and fighting across German colonies",
+              "detail": "Middle East, Arab Revolt, T. E. Lawrence, and fighting across German colonies",
+              "dateTag": "1914–1918",
+              "lessonIndex": 4,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Middle East, Arab Revolt, T. E. Lawrence, and fighting across German colonies\"?",
+              "facts": [
+                "Within months of August 1914, fighting swept through German colonies in Togo, Cameroon, South-West Africa, East Africa, and the Pacific.",
+                "Across the Middle East, British and Indian armies fought Ottoman forces defending Palestine and Mesopotamia—suffering a humiliating 1916 surrender at the Siege of Kut before regrouping.",
+                "Specification focus: Middle East, Arab Revolt, T. E. Lawrence, and fighting across German colonies"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Middle East."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Middle East mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Middle East with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Middle East"
             },
             {
               "id": "f2_2_a3",
-              "title": "Contribution of Indian, African, Canadian, ANZAC, and Ca",
-              "detail": "Contribution of Indian, African, Canadian, ANZAC, and Caribbean troops and workers"
+              "title": "Contribution of Indian, African, Canadian, ANZAC, and Caribbean troops and workers",
+              "detail": "Contribution of Indian, African, Canadian, ANZAC, and Caribbean troops and workers",
+              "dateTag": "1914–1918",
+              "lessonIndex": 4,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Contribution of Indian, African, Canadian, ANZAC, and Caribbean troops and workers\"?",
+              "facts": [
+                "African , Canadian , and ANZAC corps led key battles at Vimy Ridge, Amiens, and Passchendaele.",
+                "Switching to land invasion in April 1915, troops landed under fierce fire on steep, wrong beaches including Anzac Cove .",
+                "Specification focus: Contribution of Indian, African, Canadian, ANZAC, and Caribbean troops and workers"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Contribution Indian."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Contribution Indian mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Contribution Indian with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Contribution Indian"
             }
           ]
         },
@@ -222,18 +615,96 @@
           "anchors": [
             {
               "id": "f2_3_a1",
-              "title": "British naval blockade starving Germany of food, fuel, a",
-              "detail": "British naval blockade starving Germany of food, fuel, and raw materials"
+              "title": "British naval blockade starving Germany of food, fuel, and raw materials",
+              "detail": "British naval blockade starving Germany of food, fuel, and raw materials",
+              "dateTag": "1914–1918",
+              "lessonIndex": 5,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"British naval blockade starving Germany of food, fuel, and raw materials\"?",
+              "facts": [
+                "Deprived of vital imports, Germany suffered crippling shortages of food, fuel, and raw materials .",
+                "Controlling the North Sea exits with its superior Grand Fleet, Britain enforced a ruthless British naval blockade .",
+                "Specification focus: British naval blockade starving Germany of food, fuel, and raw materials"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing British naval blockade."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why British naval blockade mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on British naval blockade with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "British naval blockade"
             },
             {
               "id": "f2_3_a2",
-              "title": "Battle of Jutland (1916): tactical draw versus strategic",
-              "detail": "Battle of Jutland (1916): tactical draw versus strategic British sea control"
+              "title": "Battle of Jutland (1916): tactical draw versus strategic British sea control",
+              "detail": "Battle of Jutland (1916): tactical draw versus strategic British sea control",
+              "dateTag": "1914–1918",
+              "lessonIndex": 5,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Battle of Jutland (1916): tactical draw versus strategic British sea control\"?",
+              "facts": [
+                "Yet in that tactical draw versus strategic British sea control, Jutland delivered victory for Britain.",
+                "Controlling the North Sea exits with its superior Grand Fleet, Britain enforced a ruthless British naval blockade .",
+                "Specification focus: Battle of Jutland (1916): tactical draw versus strategic British sea control"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Battle Jutland."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Battle Jutland mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Battle Jutland with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Battle Jutland"
             },
             {
               "id": "f2_3_a3",
-              "title": "German U-boats, Lusitania, unrestricted warfare, and All",
-              "detail": "German U-boats, Lusitania, unrestricted warfare, and Allied convoy system"
+              "title": "German U-boats, Lusitania, unrestricted warfare, and Allied convoy system",
+              "detail": "German U-boats, Lusitania, unrestricted warfare, and Allied convoy system",
+              "dateTag": "1914–1918",
+              "lessonIndex": 5,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"German U-boats, Lusitania, unrestricted warfare, and Allied convoy system\"?",
+              "facts": [
+                "Desperate to knock Britain out through hunger before American armies could arrive, Germany declared unrestricted warfare in February 1917—sinking every Allied or neutral ship around Britain without warning.",
+                "Urged on by Prime Minister David Lloyd George, admirals adopted the Allied convoy system in May 1917.",
+                "Specification focus: German U-boats, Lusitania, unrestricted warfare, and Allied convoy system"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing German U-boats."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why German U-boats mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on German U-boats with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "German U-boats"
             }
           ]
         }
@@ -258,18 +729,96 @@
           "anchors": [
             {
               "id": "f3_1_a1",
-              "title": "DORA controls, censorship, rationing, food queues, and Z",
-              "detail": "DORA controls, censorship, rationing, food queues, and Zeppelin raids"
+              "title": "DORA controls, censorship, rationing, food queues, and Zeppelin raids",
+              "detail": "DORA controls, censorship, rationing, food queues, and Zeppelin raids",
+              "dateTag": "1914–1918",
+              "lessonIndex": 6,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"DORA controls, censorship, rationing, food queues, and Zeppelin raids\"?",
+              "facts": [
+                "Ministers gained sweeping DORA controls to seize factories, cut pub hours, enforce blackout curtains, and apply strict newspaper censorship hiding defeats and high casualty lists.",
+                "When unrestricted U-boat attacks sank grain ships in 1917, prices soared while long food queues coiled outside bakeries and butchers’ shops before dawn.",
+                "Specification focus: DORA controls, censorship, rationing, food queues, and Zeppelin raids"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing DORA controls."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why DORA controls mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on DORA controls with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "DORA controls"
             },
             {
               "id": "f3_1_a2",
-              "title": "Recruitment, Pals battalions, 1916 conscription, and she",
-              "detail": "Recruitment, Pals battalions, 1916 conscription, and shell crisis"
+              "title": "Recruitment, Pals battalions, 1916 conscription, and shell crisis",
+              "detail": "Recruitment, Pals battalions, 1916 conscription, and shell crisis",
+              "dateTag": "1914–1918",
+              "lessonIndex": 6,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Recruitment, Pals battalions, 1916 conscription, and shell crisis\"?",
+              "facts": [
+                "Early voluntary recruitment brought hundreds of thousands of eager men into local Pals battalions , letting friends, football teams, and factory workmates serve together.",
+                "It brought compulsory 1916 conscription for single and soon married men aged 18 to 41.",
+                "Specification focus: Recruitment, Pals battalions, 1916 conscription, and shell crisis"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Recruitment."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Recruitment mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Recruitment with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Recruitment"
             },
             {
               "id": "f3_1_a3",
-              "title": "Women in munitions factories, transport, farming, nursin",
-              "detail": "Women in munitions factories, transport, farming, nursing, and 1918 vote"
+              "title": "Women in munitions factories, transport, farming, nursing, and 1918 vote",
+              "detail": "Women in munitions factories, transport, farming, nursing, and 1918 vote",
+              "dateTag": "1914–1918",
+              "lessonIndex": 6,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Women in munitions factories, transport, farming, nursing, and 1918 vote\"?",
+              "facts": [
+                "Across Britain, women drove buses and trams in transport , ploughed fields in the Women’s Land Army for vital farming , and saved thousands of lives through brave front-line nursing .",
+                "The 1918 vote enfranchised women aged thirty and over who met property rules—a landmark victory, though younger working-class women waited another ten years.",
+                "Specification focus: Women in munitions factories, transport, farming, nursing, and 1918 vote"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Women munitions factories."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Women munitions factories mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Women munitions factories with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Women munitions factories"
             }
           ]
         },
@@ -285,18 +834,96 @@
           "anchors": [
             {
               "id": "f3_2_a1",
-              "title": "Allied naval blockade cutting imports and causing severe",
-              "detail": "Allied naval blockade cutting imports and causing severe civilian hunger"
+              "title": "Allied naval blockade cutting imports and causing severe civilian hunger",
+              "detail": "Allied naval blockade cutting imports and causing severe civilian hunger",
+              "dateTag": "1914–1918",
+              "lessonIndex": 7,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Allied naval blockade cutting imports and causing severe civilian hunger\"?",
+              "facts": [
+                "Once Britain’s Allied naval blockade sealed North Sea lanes, cutting imports of grain, fats, coffee, and raw materials crippled industrial production and farming across every German province rapidly.",
+                "Because generals claimed first share of remaining meat and flour for front-line trenches, ordinary towns lacked food, causing severe civilian hunger .",
+                "Specification focus: Allied naval blockade cutting imports and causing severe civilian hunger"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Allied naval blockade."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Allied naval blockade mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Allied naval blockade with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Allied naval blockade"
             },
             {
               "id": "f3_2_a2",
-              "title": "Turnip Winter (1916–17), ersatz food, coal shortages, an",
-              "detail": "Turnip Winter (1916–17), ersatz food, coal shortages, and civilian deaths"
+              "title": "Turnip Winter (1916–17), ersatz food, coal shortages, and civilian deaths",
+              "detail": "Turnip Winter (1916–17), ersatz food, coal shortages, and civilian deaths",
+              "dateTag": "1914–1918",
+              "lessonIndex": 7,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Turnip Winter (1916–17), ersatz food, coal shortages, and civilian deaths\"?",
+              "facts": [
+                "Through the infamous Turnip Winter (1916–1917) , families ate cattle turnips boiled for soup, mashed as potatoes, baked into soggy bread, and roasted as “turnip coffee.",
+                "Because generals claimed first share of remaining meat and flour for front-line trenches, ordinary towns lacked food, causing severe civilian hunger .",
+                "Specification focus: Turnip Winter (1916–17), ersatz food, coal shortages, and civilian deaths"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Turnip Winter."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Turnip Winter mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Turnip Winter with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Turnip Winter"
             },
             {
               "id": "f3_2_a3",
-              "title": "Wartime strikes, Spanish flu, and crumbling trust in Kai",
-              "detail": "Wartime strikes, Spanish flu, and crumbling trust in Kaiser Wilhelm II"
+              "title": "Wartime strikes, Spanish flu, and crumbling trust in Kaiser Wilhelm II",
+              "detail": "Wartime strikes, Spanish flu, and crumbling trust in Kaiser Wilhelm II",
+              "dateTag": "1914–1918",
+              "lessonIndex": 7,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Wartime strikes, Spanish flu, and crumbling trust in Kaiser Wilhelm II\"?",
+              "facts": [
+                "Seeing rich war profiteers eating meat while children starved produced crumbling trust in Kaiser Wilhelm II .",
+                "Anger at hunger, black markets, and endless war exploded into massive wartime strikes .",
+                "Specification focus: Wartime strikes, Spanish flu, and crumbling trust in Kaiser Wilhelm II"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Wartime strikes."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Wartime strikes mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Wartime strikes with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Wartime strikes"
             }
           ]
         },
@@ -312,18 +939,96 @@
           "anchors": [
             {
               "id": "f3_3_a1",
-              "title": "Posters, newspapers, official war films, and censoring b",
-              "detail": "Posters, newspapers, official war films, and censoring battlefield casualties"
+              "title": "Posters, newspapers, official war films, and censoring battlefield casualties",
+              "detail": "Posters, newspapers, official war films, and censoring battlefield casualties",
+              "dateTag": "1914–1918",
+              "lessonIndex": 8,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Posters, newspapers, official war films, and censoring battlefield casualties\"?",
+              "facts": [
+                "Under DORA, war offices practised strict censoring of battlefield casualties , delaying terrible loss lists, blurring photographs of corpses, and checking every letter mailed home by soldiers.",
+                "Official war films like The Battle of the Somme in 1916 drew twenty million British viewers into packed halls.",
+                "Specification focus: Posters, newspapers, official war films, and censoring battlefield casualties"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Posters."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Posters mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Posters with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Posters"
             },
             {
               "id": "f3_3_a2",
-              "title": "Patriotic pressure, white feathers, and anti-German host",
-              "detail": "Patriotic pressure, white feathers, and anti-German hostility at home"
+              "title": "Patriotic pressure, white feathers, and anti-German hostility at home",
+              "detail": "Patriotic pressure, white feathers, and anti-German hostility at home",
+              "dateTag": "1914–1918",
+              "lessonIndex": 8,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Patriotic pressure, white feathers, and anti-German hostility at home\"?",
+              "facts": [
+                "Wartime fear also sparked ugly anti-German hostility .",
+                "Neighbourhood scrutiny created intense patriotic pressure .",
+                "Specification focus: Patriotic pressure, white feathers, and anti-German hostility at home"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Patriotic pressure."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Patriotic pressure mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Patriotic pressure with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Patriotic pressure"
             },
             {
               "id": "f3_3_a3",
-              "title": "Conscientious objectors, tribunals, prison, and resistan",
-              "detail": "Conscientious objectors, tribunals, prison, and resistance to military service"
+              "title": "Conscientious objectors, tribunals, prison, and resistance to military service",
+              "detail": "Conscientious objectors, tribunals, prison, and resistance to military service",
+              "dateTag": "1914–1918",
+              "lessonIndex": 8,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Conscientious objectors, tribunals, prison, and resistance to military service\"?",
+              "facts": [
+                "Roughly 16,000 British men registered as conscientious objectors , refusing military service for religious beliefs (such as Quakers), moral horror at killing, or political opposition to war.",
+                "Over 6,000 conscientious objectors were jailed in brutal prison cells under hard labour and strict silence rules, leaving dozens broken or dead from illness.",
+                "Specification focus: Conscientious objectors, tribunals, prison, and resistance to military service"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Conscientious objectors."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Conscientious objectors mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Conscientious objectors with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Conscientious objectors"
             }
           ]
         }
@@ -348,18 +1053,96 @@
           "anchors": [
             {
               "id": "f4_1_a1",
-              "title": "Unrestricted U-boat warfare, Lusitania outrage, and Amer",
-              "detail": "Unrestricted U-boat warfare, Lusitania outrage, and American trade ties"
+              "title": "Unrestricted U-boat warfare, Lusitania outrage, and American trade ties",
+              "detail": "Unrestricted U-boat warfare, Lusitania outrage, and American trade ties",
+              "dateTag": "1917–1918",
+              "lessonIndex": 9,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Unrestricted U-boat warfare, Lusitania outrage, and American trade ties\"?",
+              "facts": [
+                "Meanwhile, lingering Lusitania outrage over 128 Americans drowned in May 1915 turned US public sympathy steadily against German militarism—even before Berlin made its fatal 1917 gamble.",
+                "Germany broke its promise to protect passenger ships on 1 February 1917, restarting unrestricted U-boat warfare around Britain.",
+                "Specification focus: Unrestricted U-boat warfare, Lusitania outrage, and American trade ties"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Unrestricted U-boat warfare."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Unrestricted U-boat warfare mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Unrestricted U-boat warfare with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Unrestricted U-boat warfare"
             },
             {
               "id": "f4_1_a2",
-              "title": "Zimmermann Telegram urging Mexico to attack the United S",
-              "detail": "Zimmermann Telegram urging Mexico to attack the United States"
+              "title": "Zimmermann Telegram urging Mexico to attack the United States",
+              "detail": "Zimmermann Telegram urging Mexico to attack the United States",
+              "dateTag": "1917–1918",
+              "lessonIndex": 9,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Zimmermann Telegram urging Mexico to attack the United States\"?",
+              "facts": [
+                "Berlin’s message was caught urging Mexico to attack the United States if America entered the war, promising Mexico back lost territories across Texas, New Mexico, and Arizona.",
+                "In January 1917, German Foreign Minister Arthur Zimmermann dispatched a secret coded telegram to Mexico.",
+                "Specification focus: Zimmermann Telegram urging Mexico to attack the United States"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Zimmermann Telegram urging."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Zimmermann Telegram urging mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Zimmermann Telegram urging with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Zimmermann Telegram urging"
             },
             {
               "id": "f4_1_a3",
-              "title": "Fresh American troops, loans, ships, and vital boost to ",
-              "detail": "Fresh American troops, loans, ships, and vital boost to Allied morale"
+              "title": "Fresh American troops, loans, ships, and vital boost to Allied morale",
+              "detail": "Fresh American troops, loans, ships, and vital boost to Allied morale",
+              "dateTag": "1917–1918",
+              "lessonIndex": 9,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Fresh American troops, loans, ships, and vital boost to Allied morale\"?",
+              "facts": [
+                "Mobilising quickly, America shipped over two million fresh American troops (“Doughboys”) across the Atlantic by autumn 1918—arriving at 250,000 soldiers each month, healthy, well-fed, and eager to fight.",
+                "American ships immediately joined Royal Navy destroyers escorting Atlantic convoys, laying minefields, and pouring steel, oil, and grain straight into Allied ports.",
+                "Specification focus: Fresh American troops, loans, ships, and vital boost to Allied morale"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Fresh American troops."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Fresh American troops mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Fresh American troops with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Fresh American troops"
             }
           ]
         },
@@ -375,18 +1158,96 @@
           "anchors": [
             {
               "id": "f4_2_a1",
-              "title": "German gamble using eastern troops after Russia left the",
-              "detail": "German gamble using eastern troops after Russia left the war"
+              "title": "German gamble using eastern troops after Russia left the war",
+              "detail": "German gamble using eastern troops after Russia left the war",
+              "dateTag": "1917–1918",
+              "lessonIndex": 10,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"German gamble using eastern troops after Russia left the war\"?",
+              "facts": [
+                "After Russia left the war, nearly one million eastern German troops raced west by train.",
+                "Well-fed US divisions halted Germany’s final desperate gamble dead, turning strategic momentum permanently toward Britain, France, and the United States for the remainder of 1918.",
+                "Specification focus: German gamble using eastern troops after Russia left the war"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing German gamble using."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why German gamble using mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on German gamble using with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "German gamble using"
             },
             {
               "id": "f4_2_a2",
-              "title": "Early breakthroughs halted by exhausted supplies and Ame",
-              "detail": "Early breakthroughs halted by exhausted supplies and American reinforcements"
+              "title": "Early breakthroughs halted by exhausted supplies and American reinforcements",
+              "detail": "Early breakthroughs halted by exhausted supplies and American reinforcements",
+              "dateTag": "1917–1918",
+              "lessonIndex": 10,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Early breakthroughs halted by exhausted supplies and American reinforcements\"?",
+              "facts": [
+                "By July 1918, exhausted supplies and heavy elite stormtrooper losses fatally drained momentum from Germany’s Spring Offensive.",
+                "Meanwhile, unified under French General Ferdinand Foch, Allies poured fresh American reinforcements into the Second Battle of the Marne.",
+                "Specification focus: Early breakthroughs halted by exhausted supplies and American reinforcements"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Early breakthroughs halted."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Early breakthroughs halted mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Early breakthroughs halted with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Early breakthroughs halted"
             },
             {
               "id": "f4_2_a3",
-              "title": "Allied Hundred Days counter-offensive combining tanks, a",
-              "detail": "Allied Hundred Days counter-offensive combining tanks, aircraft, and artillery"
+              "title": "Allied Hundred Days counter-offensive combining tanks, aircraft, and artillery",
+              "detail": "Allied Hundred Days counter-offensive combining tanks, aircraft, and artillery",
+              "dateTag": "1917–1918",
+              "lessonIndex": 10,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Allied Hundred Days counter-offensive combining tanks, aircraft, and artillery\"?",
+              "facts": [
+                "On 8 August 1918—called the “Black Day of the German Army” by Ludendorff—Allies launched the Allied Hundred Days counter-offensive at Amiens.",
+                "Unlike slow 1916 walks, commanders planned tight teamwork combining tanks, aircraft, and artillery .",
+                "Specification focus: Allied Hundred Days counter-offensive combining tanks, aircraft, and artillery"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Allied Hundred Days."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Allied Hundred Days mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Allied Hundred Days with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Allied Hundred Days"
             }
           ]
         },
@@ -402,18 +1263,96 @@
           "anchors": [
             {
               "id": "f4_3_a1",
-              "title": "Allied collapse of Bulgaria, Ottomans, and Austria-Hunga",
-              "detail": "Allied collapse of Bulgaria, Ottomans, and Austria-Hungary by autumn 1918"
+              "title": "Allied collapse of Bulgaria, Ottomans, and Austria-Hungary by autumn 1918",
+              "detail": "Allied collapse of Bulgaria, Ottomans, and Austria-Hungary by autumn 1918",
+              "dateTag": "1917–1918",
+              "lessonIndex": 11,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Allied collapse of Bulgaria, Ottomans, and Austria-Hungary by autumn 1918\"?",
+              "facts": [
+                "Days later on 3 November, splintering into separate nations demanding independence, Austria-Hungary quit the war too.",
+                "Between September and early November 1918, Germany’s entire wartime coalition crumbled like dominoes.",
+                "Specification focus: Allied collapse of Bulgaria, Ottomans, and Austria-Hungary by autumn 1918"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Allied collapse Bulgaria."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Allied collapse Bulgaria mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Allied collapse Bulgaria with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Allied collapse Bulgaria"
             },
             {
               "id": "f4_3_a2",
-              "title": "Kiel Mutiny, nationwide revolution, and abdication of Ka",
-              "detail": "Kiel Mutiny, nationwide revolution, and abdication of Kaiser Wilhelm II"
+              "title": "Kiel Mutiny, nationwide revolution, and abdication of Kaiser Wilhelm II",
+              "detail": "Kiel Mutiny, nationwide revolution, and abdication of Kaiser Wilhelm II",
+              "dateTag": "1917–1918",
+              "lessonIndex": 11,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Kiel Mutiny, nationwide revolution, and abdication of Kaiser Wilhelm II\"?",
+              "facts": [
+                "With revolution paralysing Berlin and army generals admitting troops would no longer obey him, the abdication of Kaiser Wilhelm II was announced on 9 November 1918.",
+                "Sailors at Wilhelmshaven and Kiel flatly refused to die for officers’ pride, sparking the famous Kiel Mutiny in early November 1918.",
+                "Specification focus: Kiel Mutiny, nationwide revolution, and abdication of Kaiser Wilhelm II"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Kiel Mutiny."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Kiel Mutiny mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on Kiel Mutiny with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Kiel Mutiny"
             },
             {
               "id": "f4_3_a3",
-              "title": "11 November 1918 Armistice signed at Compiègne ending th",
-              "detail": "11 November 1918 Armistice signed at Compiègne ending the First World War"
+              "title": "11 November 1918 Armistice signed at Compiègne ending the First World War",
+              "detail": "11 November 1918 Armistice signed at Compiègne ending the First World War",
+              "dateTag": "1917–1918",
+              "lessonIndex": 11,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"11 November 1918 Armistice signed at Compiègne ending the First World War\"?",
+              "facts": [
+                "Inside Marshal Foch’s parked railway carriage in the Forest of Compiègne , German civilian delegates signed the 11 November 1918 Armistice shortly after 5:00 a.",
+                "Between September and early November 1918, Germany’s entire wartime coalition crumbled like dominoes.",
+                "Specification focus: 11 November 1918 Armistice signed at Compiègne ending the First World War"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 & Paper 4 Depth Study (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing November 1918 Armistice."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why November 1918 Armistice mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m / Paper 4 40m Essay",
+                    "text": "Weigh both sides on November 1918 Armistice with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "November 1918 Armistice"
             }
           ]
         }

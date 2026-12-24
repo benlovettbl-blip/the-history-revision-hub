@@ -5,7 +5,10 @@
   "courseTitle": "The Twentieth Century: International Relations since 1919",
   "examDateBoundary": "1919–c.1989 (2027–2029 Cycle)",
   "disclaimer": "Cambridge IGCSE is a registered trademark of Cambridge University Press & Assessment. Independent commercial educational resource authored by HistoryStep — not endorsed by Cambridge International Education.",
-  "nonExaminedContextNote": "Zero SPaG marks are awarded on Cambridge IGCSE History (0470/0977) Papers 1, 2, or 4.",
+  "nonExaminedContextNote": {
+    "badge": "Cambridge IGCSE Scope & Zero-SPaG Rule",
+    "summary": "Zero SPaG marks are awarded on Cambridge IGCSE History (0470/0977) Papers 1, 2, or 4."
+  },
   "rescueTop10": [
     {
       "year": "1919",
@@ -78,18 +81,96 @@
           "anchors": [
             {
               "id": "kt1_1_a1",
-              "title": "Aims and motives of Woodrow Wilson, Georges Clemenceau, ",
-              "detail": "Aims and motives of Woodrow Wilson, Georges Clemenceau, and David Lloyd George at the Paris Peace Conference"
+              "title": "Aims and motives of Woodrow Wilson, Georges Clemenceau, and David Lloyd George at the Paris Peace Conference",
+              "detail": "Aims and motives of Woodrow Wilson, Georges Clemenceau, and David Lloyd George at the Paris Peace Conference",
+              "dateTag": "1919–1936",
+              "lessonIndex": 0,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Aims and motives of Woodrow Wilson, Georges Clemenceau, and David Lloyd George at the…\"?",
+              "facts": [
+                "The main decisions fell to the Big Three : US President Woodrow Wilson, French Prime Minister Georges Clemenceau, and British Prime Minister David Lloyd George.",
+                "Between Wilson and Clemenceau stood David Lloyd George .",
+                "Specification focus: Aims and motives of Woodrow Wilson, Georges Clemenceau, and David Lloyd George at the Paris Peace Conference"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 Core & Paper 2 Documents (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Aims motives Woodrow."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Aims motives Woodrow mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m Essay / Paper 2 Sources",
+                    "text": "Weigh both sides on Aims motives Woodrow with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Aims motives Woodrow"
             },
             {
               "id": "kt1_1_a2",
-              "title": "Compromises and why the victors did not get everything t",
-              "detail": "Compromises and why the victors did not get everything they wanted"
+              "title": "Compromises and why the victors did not get everything they wanted",
+              "detail": "Compromises and why the victors did not get everything they wanted",
+              "dateTag": "1919–1936",
+              "lessonIndex": 0,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Compromises and why the victors did not get everything they wanted\"?",
+              "facts": [
+                "Because no leader controlled the conference alone, the victors did not get everything they wanted and had to make compromises .",
+                "Because the USA had entered the war late and lost far fewer lives than France, he wanted a fair peace, self-determination, disarmament, and a League of Nations .",
+                "Specification focus: Compromises and why the victors did not get everything they wanted"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 Core & Paper 2 Documents (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Compromises victors did."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Compromises victors did mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m Essay / Paper 2 Sources",
+                    "text": "Weigh both sides on Compromises victors did with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Compromises victors did"
             },
             {
               "id": "kt1_1_a3",
-              "title": "Main terms of the Treaty of Versailles: territorial loss",
-              "detail": "Main terms of the Treaty of Versailles: territorial losses, military limits, reparations, and War Guilt"
+              "title": "Main terms of the Treaty of Versailles: territorial losses, military limits, reparations, and War Guilt",
+              "detail": "Main terms of the Treaty of Versailles: territorial losses, military limits, reparations, and War Guilt",
+              "dateTag": "1919–1936",
+              "lessonIndex": 0,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Main terms of the Treaty of Versailles: territorial losses, military limits,…\"?",
+              "facts": [
+                "The Treaty of Versailles stripped Germany of severe territorial losses: around 13 per cent of its European land and six million people.",
+                "Strict military limits reduced Germany to an army of 100,000 volunteers.",
+                "Specification focus: Main terms of the Treaty of Versailles: territorial losses, military limits, reparations, and War Guilt"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 Core & Paper 2 Documents (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Main terms Treaty."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Main terms Treaty mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m Essay / Paper 2 Sources",
+                    "text": "Weigh both sides on Main terms Treaty with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Main terms Treaty"
             }
           ]
         },
@@ -105,13 +186,65 @@
           "anchors": [
             {
               "id": "kt1_2_a1",
-              "title": "Political, economic, and social impact on Germany and th",
-              "detail": "Political, economic, and social impact on Germany and the Weimar Republic to 1923, including the Ruhr crisis and hyperinflation"
+              "title": "Political, economic, and social impact on Germany and the Weimar Republic to 1923, including the Ruhr crisis and hyperinflation",
+              "detail": "Political, economic, and social impact on Germany and the Weimar Republic to 1923, including the Ruhr crisis and hyperinflation",
+              "dateTag": "1919–1936",
+              "lessonIndex": 1,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Political, economic, and social impact on Germany and the Weimar Republic to 1923,…\"?",
+              "facts": [
+                "When it fell behind on timber and coal deliveries, French and Belgian troops marched into the Ruhr —Germany’s richest industrial valley—in January 1923.",
+                "Meanwhile, the state promised to keep paying striking workers, triggering an immediate economic crisis across the republic.",
+                "Specification focus: Political, economic, and social impact on Germany and the Weimar Republic to 1923, including the Ruhr crisis and hyperinflation"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 Core & Paper 2 Documents (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Political."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Political mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m Essay / Paper 2 Sources",
+                    "text": "Weigh both sides on Political with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Political"
             },
             {
               "id": "kt1_2_a2",
-              "title": "Contemporary reactions and arguments over whether the Tr",
-              "detail": "Contemporary reactions and arguments over whether the Treaty of Versailles could be justified"
+              "title": "Contemporary reactions and arguments over whether the Treaty of Versailles could be justified",
+              "detail": "Contemporary reactions and arguments over whether the Treaty of Versailles could be justified",
+              "dateTag": "1919–1936",
+              "lessonIndex": 1,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Contemporary reactions and arguments over whether the Treaty of Versailles could be…\"?",
+              "facts": [
+                "Supporters argued over whether the Treaty of Versailles could be justified in 1919.",
+                "Many contemporary reactions condemned Versailles as harsh and shortsighted.",
+                "Specification focus: Contemporary reactions and arguments over whether the Treaty of Versailles could be justified"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 Core & Paper 2 Documents (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Contemporary reactions arguments."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Contemporary reactions arguments mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m Essay / Paper 2 Sources",
+                    "text": "Weigh both sides on Contemporary reactions arguments with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Contemporary reactions arguments"
             }
           ]
         }
@@ -136,18 +269,96 @@
           "anchors": [
             {
               "id": "kt2_1_a1",
-              "title": "Organisation, membership, and weaknesses of the League o",
-              "detail": "Organisation, membership, and weaknesses of the League of Nations, including the absence of the USA"
+              "title": "Organisation, membership, and weaknesses of the League of Nations, including the absence of the USA",
+              "detail": "Organisation, membership, and weaknesses of the League of Nations, including the absence of the USA",
+              "dateTag": "1919–1936",
+              "lessonIndex": 2,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Organisation, membership, and weaknesses of the League of Nations, including the…\"?",
+              "facts": [
+                "Founded in Geneva in January 1920, the League of Nations aimed to prevent war through collective security.",
+                "Serious weaknesses undermined its membership from day one.",
+                "Specification focus: Organisation, membership, and weaknesses of the League of Nations, including the absence of the USA"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 Core & Paper 2 Documents (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Organisation."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Organisation mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m Essay / Paper 2 Sources",
+                    "text": "Weigh both sides on Organisation with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Organisation"
             },
             {
               "id": "kt2_1_a2",
-              "title": "Peacekeeping in the 1920s: Vilna, Aaland Islands, Corfu,",
-              "detail": "Peacekeeping in the 1920s: Vilna, Aaland Islands, Corfu, and Bulgaria"
+              "title": "Peacekeeping in the 1920s: Vilna, Aaland Islands, Corfu, and Bulgaria",
+              "detail": "Peacekeeping in the 1920s: Vilna, Aaland Islands, Corfu, and Bulgaria",
+              "dateTag": "1919–1936",
+              "lessonIndex": 2,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Peacekeeping in the 1920s: Vilna, Aaland Islands, Corfu, and Bulgaria\"?",
+              "facts": [
+                "By contrast, Sweden and Finland obeyed League mediation over the Aaland Islands , granting Finland sovereignty with guaranteed Swedish rights.",
+                "In 1920, Polish troops seized Vilna , Lithuania’s capital; France backed Poland and Britain refused action, exposing great-power self-interest.",
+                "Specification focus: Peacekeeping in the 1920s: Vilna, Aaland Islands, Corfu, and Bulgaria"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 Core & Paper 2 Documents (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Peacekeeping 1920s."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Peacekeeping 1920s mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m Essay / Paper 2 Sources",
+                    "text": "Weigh both sides on Peacekeeping 1920s with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Peacekeeping 1920s"
             },
             {
               "id": "kt2_1_a3",
-              "title": "Humanitarian work on refugees, health, working condition",
-              "detail": "Humanitarian work on refugees, health, working conditions, and slavery"
+              "title": "Humanitarian work on refugees, health, working conditions, and slavery",
+              "detail": "Humanitarian work on refugees, health, working conditions, and slavery",
+              "dateTag": "1919–1936",
+              "lessonIndex": 2,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Humanitarian work on refugees, health, working conditions, and slavery\"?",
+              "facts": [
+                "The International Labour Organisation campaigned to improve working conditions , curbing child labour and pushing for an eight-hour day, though many states resisted binding rules.",
+                "Away from dramatic border crises, the League’s humanitarian work achieved lasting success.",
+                "Specification focus: Humanitarian work on refugees, health, working conditions, and slavery"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 Core & Paper 2 Documents (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Humanitarian work refugees."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Humanitarian work refugees mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m Essay / Paper 2 Sources",
+                    "text": "Weigh both sides on Humanitarian work refugees with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Humanitarian work refugees"
             }
           ]
         },
@@ -163,13 +374,65 @@
           "anchors": [
             {
               "id": "kt2_2_a1",
-              "title": "Impact of the Great Depression on the League of Nations ",
-              "detail": "Impact of the Great Depression on the League of Nations in the 1930s"
+              "title": "Impact of the Great Depression on the League of Nations in the 1930s",
+              "detail": "Impact of the Great Depression on the League of Nations in the 1930s",
+              "dateTag": "1919–1936",
+              "lessonIndex": 3,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Impact of the Great Depression on the League of Nations in the 1930s\"?",
+              "facts": [
+                "In October 1929, the Wall Street Crash triggered the Great Depression across the 1930s.",
+                "Small nations abandoned collective security—and the League never recovered.",
+                "Specification focus: Impact of the Great Depression on the League of Nations in the 1930s"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 Core & Paper 2 Documents (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Impact Great Depression."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Impact Great Depression mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m Essay / Paper 2 Sources",
+                    "text": "Weigh both sides on Impact Great Depression with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Impact Great Depression"
             },
             {
               "id": "kt2_2_a2",
-              "title": "Causes, events, and consequences of the Manchurian crisi",
-              "detail": "Causes, events, and consequences of the Manchurian crisis (1931–33) and the Abyssinian crisis (1935–36), including the Hoare-Laval Pact"
+              "title": "Causes, events, and consequences of the Manchurian crisis (1931–33) and the Abyssinian crisis (1935–36), including the Hoare-Laval Pact",
+              "detail": "Causes, events, and consequences of the Manchurian crisis (1931–33) and the Abyssinian crisis (1935–36), including the Hoare-Laval Pact",
+              "dateTag": "1919–1936",
+              "lessonIndex": 3,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Causes, events, and consequences of the Manchurian crisis (1931–33) and the Abyssinian…\"?",
+              "facts": [
+                "In December 1935, newspapers leaked the secret Hoare-Laval Pact .",
+                "In October 1935, the Abyssinian crisis began when Italy invaded Abyssinia (Ethiopia), an independent League member in East Africa.",
+                "Specification focus: Causes, events, and consequences of the Manchurian crisis (1931–33) and the Abyssinian crisis (1935–36), including the Hoare-Laval Pact"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 Core & Paper 2 Documents (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Causes."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Causes mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m Essay / Paper 2 Sources",
+                    "text": "Weigh both sides on Causes with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Causes"
             }
           ]
         }
@@ -194,18 +457,96 @@
           "anchors": [
             {
               "id": "kt3_1_a1",
-              "title": "Long-term consequences of the Treaty of Versailles and f",
-              "detail": "Long-term consequences of the Treaty of Versailles and failures of the League of Nations"
+              "title": "Long-term consequences of the Treaty of Versailles and failures of the League of Nations",
+              "detail": "Long-term consequences of the Treaty of Versailles and failures of the League of Nations",
+              "dateTag": "1933–1949",
+              "lessonIndex": 4,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Long-term consequences of the Treaty of Versailles and failures of the League of Nations\"?",
+              "facts": [
+                "Adolf Hitler exploited the long-term consequences of the Treaty of Versailles and the failures of the League of Nations .",
+                "When Hitler took power in 1933, his foreign policy aims were stark: overturning Versailles, uniting Germans into one Greater Reich, ending communism, and seizing eastern land for living space— Lebensraum .",
+                "Specification focus: Long-term consequences of the Treaty of Versailles and failures of the League of Nations"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 Core & Paper 2 Documents (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Long-term consequences Treaty."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Long-term consequences Treaty mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m Essay / Paper 2 Sources",
+                    "text": "Weigh both sides on Long-term consequences Treaty with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Long-term consequences Treaty"
             },
             {
               "id": "kt3_1_a2",
-              "title": "Hitler’s foreign policy aims: overturning Versailles, Le",
-              "detail": "Hitler’s foreign policy aims: overturning Versailles, Lebensraum, uniting Germans, and ending communism"
+              "title": "Hitler’s foreign policy aims: overturning Versailles, Lebensraum, uniting Germans, and ending communism",
+              "detail": "Hitler’s foreign policy aims: overturning Versailles, Lebensraum, uniting Germans, and ending communism",
+              "dateTag": "1933–1949",
+              "lessonIndex": 4,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Hitler’s foreign policy aims: overturning Versailles, Lebensraum, uniting Germans, and…\"?",
+              "facts": [
+                "When Hitler took power in 1933, his foreign policy aims were stark: overturning Versailles, uniting Germans into one Greater Reich, ending communism, and seizing eastern land for living space— Lebensraum .",
+                "Adolf Hitler exploited the long-term consequences of the Treaty of Versailles and the failures of the League of Nations .",
+                "Specification focus: Hitler’s foreign policy aims: overturning Versailles, Lebensraum, uniting Germans, and ending communism"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 Core & Paper 2 Documents (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Hitler’s foreign policy."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Hitler’s foreign policy mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m Essay / Paper 2 Sources",
+                    "text": "Weigh both sides on Hitler’s foreign policy with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Hitler’s foreign policy"
             },
             {
               "id": "kt3_1_a3",
-              "title": "Rearmament, the Saar plebiscite, remilitarisation of the",
-              "detail": "Rearmament, the Saar plebiscite, remilitarisation of the Rhineland, and Anschluss with Austria (Austrian plebiscite)"
+              "title": "Rearmament, the Saar plebiscite, remilitarisation of the Rhineland, and Anschluss with Austria (Austrian plebiscite)",
+              "detail": "Rearmament, the Saar plebiscite, remilitarisation of the Rhineland, and Anschluss with Austria (Austrian plebiscite)",
+              "dateTag": "1933–1949",
+              "lessonIndex": 4,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Rearmament, the Saar plebiscite, remilitarisation of the Rhineland, and Anschluss with…\"?",
+              "facts": [
+                "Earlier, in January 1935, the League held the legal Saar plebiscite .",
+                "German troops marched into Austria unopposed on 12 March 1938, completing Anschluss .",
+                "Specification focus: Rearmament, the Saar plebiscite, remilitarisation of the Rhineland, and Anschluss with Austria (Austrian plebiscite)"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 Core & Paper 2 Documents (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Rearmament."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Rearmament mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m Essay / Paper 2 Sources",
+                    "text": "Weigh both sides on Rearmament with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Rearmament"
             }
           ]
         },
@@ -221,13 +562,65 @@
           "anchors": [
             {
               "id": "kt3_2_a1",
-              "title": "Sudetenland crisis, Munich Agreement, and arguments for ",
-              "detail": "Sudetenland crisis, Munich Agreement, and arguments for and against appeasement"
+              "title": "Sudetenland crisis, Munich Agreement, and arguments for and against appeasement",
+              "detail": "Sudetenland crisis, Munich Agreement, and arguments for and against appeasement",
+              "dateTag": "1933–1949",
+              "lessonIndex": 5,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Sudetenland crisis, Munich Agreement, and arguments for and against appeasement\"?",
+              "facts": [
+                "On 29 September 1938, Britain, France, Germany, and Italy held the Munich Conference and signed the Munich Agreement , handing the Sudetenland to Hitler immediately.",
+                "Stalin distrusted Britain and France after Munich and slow 1939 talks; the pact bought him precious time to rebuild the Red Army plus a Polish buffer zone.",
+                "Specification focus: Sudetenland crisis, Munich Agreement, and arguments for and against appeasement"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 Core & Paper 2 Documents (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Sudetenland crisis."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Sudetenland crisis mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m Essay / Paper 2 Sources",
+                    "text": "Weigh both sides on Sudetenland crisis with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Sudetenland crisis"
             },
             {
               "id": "kt3_2_a2",
-              "title": "Invasion of Czechoslovakia (1939), Nazi–Soviet Pact (Hit",
-              "detail": "Invasion of Czechoslovakia (1939), Nazi–Soviet Pact (Hitler and Stalin), invasion of Poland, and British and French declarations of war"
+              "title": "Invasion of Czechoslovakia (1939), Nazi–Soviet Pact (Hitler and Stalin), invasion of Poland, and British and French declarations of war",
+              "detail": "Invasion of Czechoslovakia (1939), Nazi–Soviet Pact (Hitler and Stalin), invasion of Poland, and British and French declarations of war",
+              "dateTag": "1933–1949",
+              "lessonIndex": 5,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Invasion of Czechoslovakia (1939), Nazi–Soviet Pact (Hitler and Stalin), invasion of…\"?",
+              "facts": [
+                "On 23 August 1939, mortal enemies Nazi Germany and the communist USSR stunned the globe by signing the Nazi–Soviet Pact .",
+                "Convinced Britain and France would back down once again after Munich, Hitler ordered the invasion of Poland on 1 September 1939.",
+                "Specification focus: Invasion of Czechoslovakia (1939), Nazi–Soviet Pact (Hitler and Stalin), invasion of Poland, and British and French declarations of war"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 Core & Paper 2 Documents (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Invasion Czechoslovakia."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Invasion Czechoslovakia mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m Essay / Paper 2 Sources",
+                    "text": "Weigh both sides on Invasion Czechoslovakia with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Invasion Czechoslovakia"
             }
           ]
         }
@@ -252,13 +645,65 @@
           "anchors": [
             {
               "id": "kt4_1_a1",
-              "title": "Breakdown of the US–Soviet alliance across the Tehran, Y",
-              "detail": "Breakdown of the US–Soviet alliance across the Tehran, Yalta, and Potsdam conferences"
+              "title": "Breakdown of the US–Soviet alliance across the Tehran, Yalta, and Potsdam conferences",
+              "detail": "Breakdown of the US–Soviet alliance across the Tehran, Yalta, and Potsdam conferences",
+              "dateTag": "1933–1949",
+              "lessonIndex": 6,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Breakdown of the US–Soviet alliance across the Tehran, Yalta, and Potsdam conferences\"?",
+              "facts": [
+                "By the Potsdam conference (July 1945), Germany was defeated and the breakdown of the US–Soviet alliance began as Germany fell.",
+                "At the Tehran conference in November 1943, Stalin angrily pressed Britain and the USA to open a French second front quickly, relieving devastating Soviet battlefield losses.",
+                "Specification focus: Breakdown of the US–Soviet alliance across the Tehran, Yalta, and Potsdam conferences"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 Core & Paper 2 Documents (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Breakdown."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Breakdown mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m Essay / Paper 2 Sources",
+                    "text": "Weigh both sides on Breakdown with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Breakdown"
             },
             {
               "id": "kt4_1_a2",
-              "title": "Soviet expansion in Eastern Europe, satellite states, an",
-              "detail": "Soviet expansion in Eastern Europe, satellite states, and the Iron Curtain"
+              "title": "Soviet expansion in Eastern Europe, satellite states, and the Iron Curtain",
+              "detail": "Soviet expansion in Eastern Europe, satellite states, and the Iron Curtain",
+              "dateTag": "1933–1949",
+              "lessonIndex": 6,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Soviet expansion in Eastern Europe, satellite states, and the Iron Curtain\"?",
+              "facts": [
+                "On 5 March 1946, Winston Churchill spoke in Fulton, Missouri, declaring that an Iron Curtain had descended from Stettin to Trieste across Europe.",
+                "Having lost 27 million citizens defeating Nazi Germany, Stalin demanded loyal buffer states across Eastern Europe for the USSR.",
+                "Specification focus: Soviet expansion in Eastern Europe, satellite states, and the Iron Curtain"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 Core & Paper 2 Documents (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Soviet expansion Eastern."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Soviet expansion Eastern mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m Essay / Paper 2 Sources",
+                    "text": "Weigh both sides on Soviet expansion Eastern with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Soviet expansion Eastern"
             }
           ]
         },
@@ -274,13 +719,65 @@
           "anchors": [
             {
               "id": "kt4_2_a1",
-              "title": "US reaction to Soviet expansion: containment, the Truman",
-              "detail": "US reaction to Soviet expansion: containment, the Truman Doctrine, and the Marshall Plan"
+              "title": "US reaction to Soviet expansion: containment, the Truman Doctrine, and the Marshall Plan",
+              "detail": "US reaction to Soviet expansion: containment, the Truman Doctrine, and the Marshall Plan",
+              "dateTag": "1933–1949",
+              "lessonIndex": 7,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"US reaction to Soviet expansion: containment, the Truman Doctrine, and the Marshall Plan\"?",
+              "facts": [
+                "In March 1947, fearing communists would win civil war in Greece and pressure Turkey, President Truman launched the Truman Doctrine .",
+                "Months later came the Marshall Plan : $13 billion in aid to rebuild ruined Western European factories, homes, and food supplies—starving communism of poverty-driven voters.",
+                "Specification focus: US reaction to Soviet expansion: containment, the Truman Doctrine, and the Marshall Plan"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 Core & Paper 2 Documents (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing reaction Soviet expansion."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why reaction Soviet expansion mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m Essay / Paper 2 Sources",
+                    "text": "Weigh both sides on reaction Soviet expansion with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "reaction Soviet expansion"
             },
             {
               "id": "kt4_2_a2",
-              "title": "Berlin Blockade and Airlift (1948–49), division of Germa",
-              "detail": "Berlin Blockade and Airlift (1948–49), division of Germany, NATO, and the Warsaw Pact"
+              "title": "Berlin Blockade and Airlift (1948–49), division of Germany, NATO, and the Warsaw Pact",
+              "detail": "Berlin Blockade and Airlift (1948–49), division of Germany, NATO, and the Warsaw Pact",
+              "dateTag": "1933–1949",
+              "lessonIndex": 7,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Berlin Blockade and Airlift (1948–49), division of Germany, NATO, and the Warsaw Pact\"?",
+              "facts": [
+                "Days after the Berlin Blockade ended in 1949, the division of Germany became formal: Western zones formed capitalist West Germany (FRG), and Moscow created communist East Germany (GDR) in October.",
+                "When West Germany joined NATO in 1955, Moscow answered with the Warsaw Pact .",
+                "Specification focus: Berlin Blockade and Airlift (1948–49), division of Germany, NATO, and the Warsaw Pact"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 Core & Paper 2 Documents (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Berlin Blockade Airlift."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Berlin Blockade Airlift mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m Essay / Paper 2 Sources",
+                    "text": "Weigh both sides on Berlin Blockade Airlift with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Berlin Blockade Airlift"
             }
           ]
         }
@@ -305,13 +802,65 @@
           "anchors": [
             {
               "id": "kt5_1_a1",
-              "title": "Korea (1950–53): North Korean invasion, US and UN interv",
-              "detail": "Korea (1950–53): North Korean invasion, US and UN intervention, MacArthur, and outcome"
+              "title": "Korea (1950–53): North Korean invasion, US and UN intervention, MacArthur, and outcome",
+              "detail": "Korea (1950–53): North Korean invasion, US and UN intervention, MacArthur, and outcome",
+              "dateTag": "1948–c.1989",
+              "lessonIndex": 8,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Korea (1950–53): North Korean invasion, US and UN intervention, MacArthur, and outcome\"?",
+              "facts": [
+                "In June 1950, Kim Il Sung launched a North Korean invasion , driving South Korean troops back toward Pusan.",
+                "In September 1950, MacArthur executed daring landings at Inchon, pushing North Koreans back toward China’s Yalu River border.",
+                "Specification focus: Korea (1950–53): North Korean invasion, US and UN intervention, MacArthur, and outcome"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 Core & Paper 2 Documents (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Korea."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Korea mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m Essay / Paper 2 Sources",
+                    "text": "Weigh both sides on Korea with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Korea"
             },
             {
               "id": "kt5_1_a2",
-              "title": "Cuba (1959–62): Castro, Bay of Pigs, Soviet missiles, Ke",
-              "detail": "Cuba (1959–62): Castro, Bay of Pigs, Soviet missiles, Kennedy’s blockade, and aftermath"
+              "title": "Cuba (1959–62): Castro, Bay of Pigs, Soviet missiles, Kennedy’s blockade, and aftermath",
+              "detail": "Cuba (1959–62): Castro, Bay of Pigs, Soviet missiles, Kennedy’s blockade, and aftermath",
+              "dateTag": "1948–c.1989",
+              "lessonIndex": 8,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Cuba (1959–62): Castro, Bay of Pigs, Soviet missiles, Kennedy’s blockade, and aftermath\"?",
+              "facts": [
+                "Just ninety miles from Florida, Fidel Castro toppled Cuba’s pro-US dictator Batista in January 1959.",
+                "On 14 October 1962, a U-2 spy plane photographed Soviet missiles in Cuba, triggering the Cuban Missile Crisis.",
+                "Specification focus: Cuba (1959–62): Castro, Bay of Pigs, Soviet missiles, Kennedy’s blockade, and aftermath"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 Core & Paper 2 Documents (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Cuba."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Cuba mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m Essay / Paper 2 Sources",
+                    "text": "Weigh both sides on Cuba with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Cuba"
             }
           ]
         },
@@ -327,13 +876,65 @@
           "anchors": [
             {
               "id": "kt5_2_a1",
-              "title": "Reasons for US involvement in Vietnam, including the dom",
-              "detail": "Reasons for US involvement in Vietnam, including the domino theory"
+              "title": "Reasons for US involvement in Vietnam, including the domino theory",
+              "detail": "Reasons for US involvement in Vietnam, including the domino theory",
+              "dateTag": "1948–c.1989",
+              "lessonIndex": 9,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Reasons for US involvement in Vietnam, including the domino theory\"?",
+              "facts": [
+                "Fearing the domino theory —that if South Vietnam fell, Laos, Cambodia, and wider Asia would topple next—the USA sent money, weapons, and advisers.",
+                "After Vietnamese forces defeated France at Dien Bien Phu in 1954, Vietnam split into communist North Vietnam under Ho Chi Minh and US-backed South Vietnam.",
+                "Specification focus: Reasons for US involvement in Vietnam, including the domino theory"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 Core & Paper 2 Documents (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Reasons involvement Vietnam."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Reasons involvement Vietnam mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m Essay / Paper 2 Sources",
+                    "text": "Weigh both sides on Reasons involvement Vietnam with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Reasons involvement Vietnam"
             },
             {
               "id": "kt5_2_a2",
-              "title": "Vietcong guerrilla warfare tactics against US technology",
-              "detail": "Vietcong guerrilla warfare tactics against US technology, growing opposition in the USA, and reasons for withdrawal"
+              "title": "Vietcong guerrilla warfare tactics against US technology, growing opposition in the USA, and reasons for withdrawal",
+              "detail": "Vietcong guerrilla warfare tactics against US technology, growing opposition in the USA, and reasons for withdrawal",
+              "dateTag": "1948–c.1989",
+              "lessonIndex": 9,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Vietcong guerrilla warfare tactics against US technology, growing opposition in the…\"?",
+              "facts": [
+                "Instead, they mastered guerrilla warfare tactics : ambushes, booby traps, vanishing into villages, and hidden networks like the Củ Chi tunnels, supplied tirelessly along the Ho Chi Minh Trail.",
+                "US failure reflected overlapping causes: unbeatable local determination, clever Vietcong guerrilla tactics, alienated rural villagers, relentless televised scrutiny, soaring costs, and exhausted political will at home.",
+                "Specification focus: Vietcong guerrilla warfare tactics against US technology, growing opposition in the USA, and reasons for withdrawal"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 Core & Paper 2 Documents (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Vietcong guerrilla warfare."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Vietcong guerrilla warfare mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m Essay / Paper 2 Sources",
+                    "text": "Weigh both sides on Vietcong guerrilla warfare with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Vietcong guerrilla warfare"
             }
           ]
         }
@@ -358,18 +959,96 @@
           "anchors": [
             {
               "id": "kt6_1_a1",
-              "title": "Opposition in Hungary (1956) under Imre Nagy, Soviet inv",
-              "detail": "Opposition in Hungary (1956) under Imre Nagy, Soviet invasion, and comparison with Czechoslovakia (1968)"
+              "title": "Opposition in Hungary (1956) under Imre Nagy, Soviet invasion, and comparison with Czechoslovakia (1968)",
+              "detail": "Opposition in Hungary (1956) under Imre Nagy, Soviet invasion, and comparison with Czechoslovakia (1968)",
+              "dateTag": "1948–c.1989",
+              "lessonIndex": 10,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Opposition in Hungary (1956) under Imre Nagy, Soviet invasion, and comparison with…\"?",
+              "facts": [
+                "A comparison with Czechoslovakia (1968) shows Hungary shared clear roots: economic anger, hatred of censorship, reformist communist leaders, crushing tank invasions, and Western refusal to intervene militarily.",
+                "On 20 August 1968, roughly 500,000 troops mounted a massive Warsaw Pact invasion of Czechoslovakia.",
+                "Specification focus: Opposition in Hungary (1956) under Imre Nagy, Soviet invasion, and comparison with Czechoslovakia (1968)"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 Core & Paper 2 Documents (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Opposition Hungary under."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Opposition Hungary under mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m Essay / Paper 2 Sources",
+                    "text": "Weigh both sides on Opposition Hungary under with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Opposition Hungary under"
             },
             {
               "id": "kt6_1_a2",
-              "title": "Refugee crisis and construction of the Berlin Wall (1961",
-              "detail": "Refugee crisis and construction of the Berlin Wall (1961)"
+              "title": "Refugee crisis and construction of the Berlin Wall (1961)",
+              "detail": "Refugee crisis and construction of the Berlin Wall (1961)",
+              "dateTag": "1948–c.1989",
+              "lessonIndex": 10,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Refugee crisis and construction of the Berlin Wall (1961)\"?",
+              "facts": [
+                "East German troops unrolled barbed wire, quickly replaced by the concrete Berlin Wall with watchtowers and armed guards.",
+                "Desperate to halt the collapse, Khrushchev approved sealing the border overnight on 13 August 1961.",
+                "Specification focus: Refugee crisis and construction of the Berlin Wall (1961)"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 Core & Paper 2 Documents (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Refugee crisis construction."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Refugee crisis construction mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m Essay / Paper 2 Sources",
+                    "text": "Weigh both sides on Refugee crisis construction with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Refugee crisis construction"
             },
             {
               "id": "kt6_1_a3",
-              "title": "Alexander Dubcek, the Prague Spring (1968), Brezhnev Doc",
-              "detail": "Alexander Dubcek, the Prague Spring (1968), Brezhnev Doctrine, and Warsaw Pact invasion"
+              "title": "Alexander Dubcek, the Prague Spring (1968), Brezhnev Doctrine, and Warsaw Pact invasion",
+              "detail": "Alexander Dubcek, the Prague Spring (1968), Brezhnev Doctrine, and Warsaw Pact invasion",
+              "dateTag": "1948–c.1989",
+              "lessonIndex": 10,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Alexander Dubcek, the Prague Spring (1968), Brezhnev Doctrine, and Warsaw Pact invasion\"?",
+              "facts": [
+                "In January 1968, Slovak reformer Alexander Dubček (Dubcek) replaced Novotný in Czechoslovakia, launching the Prague Spring —calling it “socialism with a human face”.",
+                "On 20 August 1968, roughly 500,000 troops mounted a massive Warsaw Pact invasion of Czechoslovakia.",
+                "Specification focus: Alexander Dubcek, the Prague Spring (1968), Brezhnev Doctrine, and Warsaw Pact invasion"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 Core & Paper 2 Documents (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Alexander Dubcek."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Alexander Dubcek mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m Essay / Paper 2 Sources",
+                    "text": "Weigh both sides on Alexander Dubcek with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Alexander Dubcek"
             }
           ]
         },
@@ -385,13 +1064,65 @@
           "anchors": [
             {
               "id": "kt6_2_a1",
-              "title": "Significance of Solidarity in Poland under Lech Walesa, ",
-              "detail": "Significance of Solidarity in Poland under Lech Walesa, suppression, and resurgence"
+              "title": "Significance of Solidarity in Poland under Lech Walesa, suppression, and resurgence",
+              "detail": "Significance of Solidarity in Poland under Lech Walesa, suppression, and resurgence",
+              "dateTag": "1948–c.1989",
+              "lessonIndex": 11,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Significance of Solidarity in Poland under Lech Walesa, suppression, and resurgence\"?",
+              "facts": [
+                "Alarmed, Polish leader General Jaruzelski imposed martial law in December 1981, banning Solidarity and arresting Walesa—a harsh suppression that drove the movement underground.",
+                "Electrician Lech Walesa led workers to win the historic right to form Solidarity —the first independent trade union anywhere in communist Eastern Europe.",
+                "Specification focus: Significance of Solidarity in Poland under Lech Walesa, suppression, and resurgence"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 Core & Paper 2 Documents (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Significance Solidarity Poland."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Significance Solidarity Poland mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m Essay / Paper 2 Sources",
+                    "text": "Weigh both sides on Significance Solidarity Poland with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Significance Solidarity Poland"
             },
             {
               "id": "kt6_2_a2",
-              "title": "Gorbachev, Glasnost, Perestroika, ending the Brezhnev Do",
-              "detail": "Gorbachev, Glasnost, Perestroika, ending the Brezhnev Doctrine, fall of the Berlin Wall, and collapse of Soviet control"
+              "title": "Gorbachev, Glasnost, Perestroika, ending the Brezhnev Doctrine, fall of the Berlin Wall, and collapse of Soviet control",
+              "detail": "Gorbachev, Glasnost, Perestroika, ending the Brezhnev Doctrine, fall of the Berlin Wall, and collapse of Soviet control",
+              "dateTag": "1948–c.1989",
+              "lessonIndex": 11,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Gorbachev, Glasnost, Perestroika, ending the Brezhnev Doctrine, fall of the Berlin…\"?",
+              "facts": [
+                "He announced ending the Brezhnev Doctrine —jokingly nicknamed the “Sinatra Doctrine” because satellite nations could finally go “their own way” without Moscow crushing protests by force.",
+                "Joyful crowds overwhelmed checkpoints, triggering the historic fall of the Berlin Wall .",
+                "Specification focus: Gorbachev, Glasnost, Perestroika, ending the Brezhnev Doctrine, fall of the Berlin Wall, and collapse of Soviet control"
+              ],
+              "examLens": {
+                "lensType": "Cambridge IGCSE 0470 · Paper 1 Core & Paper 2 Documents (Zero SPaG)",
+                "points": [
+                  {
+                    "label": "Part (a) Describe (4m)",
+                    "text": "Give four accurate, specific points (or two developed points) describing Gorbachev."
+                  },
+                  {
+                    "label": "Part (b) Explain Why (6m)",
+                    "text": "Write two clearly explained causal paragraphs showing why Gorbachev mattered."
+                  },
+                  {
+                    "label": "Part (c) 10m Essay / Paper 2 Sources",
+                    "text": "Weigh both sides on Gorbachev with precise dates and named individuals, ending with a clear supported verdict (0 SPaG marks)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Gorbachev"
             }
           ]
         }

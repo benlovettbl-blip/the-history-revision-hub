@@ -5,7 +5,10 @@
   "courseTitle": "Conflict and Tension in Asia, 1950–1975",
   "examDateBoundary": "1950–1975",
   "disclaimer": "Aligned to AQA GCSE (9–1) History (8145/1B/D). Independent educational resource — not endorsed by AQA.",
-  "nonExaminedContextNote": "Korea’s 1945 liberation from Japan and the 1949 Chinese Revolution explain the Cold War context of the June 1950 Korean invasion; post-1975 events lie outside Option 1B/D.",
+  "nonExaminedContextNote": {
+    "badge": "Exam Scope & Date Boundary",
+    "summary": "Korea’s 1945 liberation from Japan and the 1949 Chinese Revolution explain the Cold War context of the June 1950 Korean invasion; post-1975 events lie outside Option 1B/D."
+  },
   "rescueTop10": [
     {
       "year": "1945–Jun 1950",

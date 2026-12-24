@@ -5,7 +5,10 @@
   "courseTitle": "Norman England, c1066–c1100",
   "examDateBoundary": "c1066–c1100",
   "disclaimer": "Aligned to AQA GCSE (9–1) History (8145/2B/A). Independent educational resource — not endorsed by AQA.",
-  "nonExaminedContextNote": "Brief pre-1066 Wessex context anchors Edward the Confessor and Anglo-Saxon institutions; always trace Norman rule right through William II Rufus, Flambard, Anselm, and Cluniac monasticism to c1100.",
+  "nonExaminedContextNote": {
+    "badge": "Exam Scope & Date Boundary",
+    "summary": "Brief pre-1066 Wessex context anchors Edward the Confessor and Anglo-Saxon institutions; always trace Norman rule right through William II Rufus, Flambard, Anselm, and Cluniac monasticism to c1100."
+  },
   "rescueTop10": [
     {
       "year": "Jan–Sept 1066",
@@ -77,14 +80,69 @@
           ],
           "anchors": [
             {
-              "title": "Causes of Norman Conquest, including the death of Edward the Confessor and ",
-              "specStatement": "Causes of Norman Conquest, including the death of Edward the Confessor and the succession crisis"
+              "title": "Causes of Norman Conquest, including the death of Edward the Confessor and the succession crisis",
+              "specStatement": "Causes of Norman Conquest, including the death of Edward the Confessor and the succession crisis",
+              "id": "kt1_1_a1",
+              "dateTag": "1066–c1100 (through William II Rufus)",
+              "lessonIndex": 0,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Causes of Norman Conquest, including the death of Edward the Confessor and the…\"?",
+              "facts": [
+                "That ambiguous gesture, piled onto earlier cross-Channel promises, ignited the 1066 succession crisis and the root Causes of Norman Conquest .",
+                "Early on 5 January 1066, King Edward the Confessor lay dying inside his newly finished palace beside Westminster Abbey.",
+                "Specification focus: Causes of Norman Conquest, including the death of Edward the Confessor and the succession crisis"
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 · Section B (British Depth Study) (8145/2B/A)",
+                "points": [
+                  {
+                    "label": "Q1 How Convincing (8m)",
+                    "text": "Test an historian’s interpretation on Causes Norman Conquest using two developed paragraphs of precise factual knowledge (no provenance needed)."
+                  },
+                  {
+                    "label": "Q2 Explain Importance (8m)",
+                    "text": "Explain two distinct consequences or changes linked to Causes Norman Conquest across the period."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Build a chronological cause-and-consequence narrative explaining how events around Causes Norman Conquest developed."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Causes Norman Conquest"
             },
             {
-              "title": "The claimants and claims to the English throne: Harold Godwinson, Harald Ha",
-              "specStatement": "The claimants and claims to the English throne: Harold Godwinson, Harald Hardrada, William of Normandy, and Edgar Ætheling"
+              "title": "The claimants and claims to the English throne: Harold Godwinson, Harald Hardrada, William of Normandy, and Edgar Ætheling",
+              "specStatement": "The claimants and claims to the English throne: Harold Godwinson, Harald Hardrada, William of Normandy, and Edgar Ætheling",
+              "id": "kt1_1_a2",
+              "dateTag": "1066–c1100 (through William II Rufus)",
+              "lessonIndex": 0,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"The claimants and claims to the English throne: Harold Godwinson, Harald Hardrada,…\"?",
+              "facts": [
+                "Of all four 1066 claimants and claims , young Edgar Ætheling carried the purest Anglo-Saxon royal blood.",
+                "Across the Channel, Duke William of Normandy reacted to Harold’s crowning with icy fury.",
+                "Specification focus: The claimants and claims to the English throne: Harold Godwinson, Harald Hardrada, William of Normandy, and Edgar Ætheling"
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 · Section B (British Depth Study) (8145/2B/A)",
+                "points": [
+                  {
+                    "label": "Q1 How Convincing (8m)",
+                    "text": "Test an historian’s interpretation on claimants claims English using two developed paragraphs of precise factual knowledge (no provenance needed)."
+                  },
+                  {
+                    "label": "Q2 Explain Importance (8m)",
+                    "text": "Explain two distinct consequences or changes linked to claimants claims English across the period."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Build a chronological cause-and-consequence narrative explaining how events around claimants claims English developed."
+                  }
+                ]
+              },
+              "questionSearchTerm": "claimants claims English"
             }
-          ]
+          ],
+          "outsideFenceTrap": "Include 1087–c1100 Rufus, 1088 Rochester, and Ranulf Flambard; stay before Henry I’s 1106 Tinchebray campaign."
         },
         {
           "id": "kt1_2",
@@ -98,13 +156,68 @@
           "anchors": [
             {
               "title": "Military aspects: Battle of Stamford Bridge and Battle of Hastings (1066)",
-              "specStatement": "Military aspects: Battle of Stamford Bridge and Battle of Hastings (1066)"
+              "specStatement": "Military aspects: Battle of Stamford Bridge and Battle of Hastings (1066)",
+              "id": "kt1_2_a1",
+              "dateTag": "1066–c1100 (through William II Rufus)",
+              "lessonIndex": 1,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Military aspects: Battle of Stamford Bridge and Battle of Hastings (1066)\"?",
+              "facts": [
+                "Three days after Stamford Bridge, shifting southerly winds carried William’s fleet safely into Pevensey Bay on 28 September 1066.",
+                "Dawn on 14 October 1066 opened the decisive Battle of Hastings .",
+                "Specification focus: Military aspects: Battle of Stamford Bridge and Battle of Hastings (1066)"
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 · Section B (British Depth Study) (8145/2B/A)",
+                "points": [
+                  {
+                    "label": "Q1 How Convincing (8m)",
+                    "text": "Test an historian’s interpretation on Military aspects using two developed paragraphs of precise factual knowledge (no provenance needed)."
+                  },
+                  {
+                    "label": "Q2 Explain Importance (8m)",
+                    "text": "Explain two distinct consequences or changes linked to Military aspects across the period."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Build a chronological cause-and-consequence narrative explaining how events around Military aspects developed."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Military aspects"
             },
             {
-              "title": "Anglo-Saxon and Norman tactics and military innovations, including cavalry,",
-              "specStatement": "Anglo-Saxon and Norman tactics and military innovations, including cavalry, archers, housecarls, and castles"
+              "title": "Anglo-Saxon and Norman tactics and military innovations, including cavalry, archers, housecarls, and castles",
+              "specStatement": "Anglo-Saxon and Norman tactics and military innovations, including cavalry, archers, housecarls, and castles",
+              "id": "kt1_2_a2",
+              "dateTag": "1066–c1100 (through William II Rufus)",
+              "lessonIndex": 1,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Anglo-Saxon and Norman tactics and military innovations, including cavalry, archers,…\"?",
+              "facts": [
+                "Finding the Sussex shore empty, Normans immediately showcased one of their sharpest military innovations : building pre-cut timber castles inside Pevensey’s Roman walls and soon atop a steep mound at Hastings.",
+                "Atop steep Senlac Ridge, Anglo-Saxon and Norman tactics looked starkly opposite.",
+                "Specification focus: Anglo-Saxon and Norman tactics and military innovations, including cavalry, archers, housecarls, and castles"
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 · Section B (British Depth Study) (8145/2B/A)",
+                "points": [
+                  {
+                    "label": "Q1 How Convincing (8m)",
+                    "text": "Test an historian’s interpretation on Anglo-Saxon Norman tactics using two developed paragraphs of precise factual knowledge (no provenance needed)."
+                  },
+                  {
+                    "label": "Q2 Explain Importance (8m)",
+                    "text": "Explain two distinct consequences or changes linked to Anglo-Saxon Norman tactics across the period."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Build a chronological cause-and-consequence narrative explaining how events around Anglo-Saxon Norman tactics developed."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Anglo-Saxon Norman tactics"
             }
-          ]
+          ],
+          "outsideFenceTrap": "Include 1087–c1100 Rufus, 1088 Rochester, and Ranulf Flambard; stay before Henry I’s 1106 Tinchebray campaign."
         },
         {
           "id": "kt1_3",
@@ -117,14 +230,69 @@
           ],
           "anchors": [
             {
-              "title": "Establishing and maintaining control: the Harrying of the North and the bui",
-              "specStatement": "Establishing and maintaining control: the Harrying of the North and the building of motte-and-bailey castles"
+              "title": "Establishing and maintaining control: the Harrying of the North and the building of motte-and-bailey castles",
+              "specStatement": "Establishing and maintaining control: the Harrying of the North and the building of motte-and-bailey castles",
+              "id": "kt1_3_a1",
+              "dateTag": "1066–c1100 (through William II Rufus)",
+              "lessonIndex": 2,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Establishing and maintaining control: the Harrying of the North and the building of…\"?",
+              "facts": [
+                "To survive, he turned immediately to Establishing and maintaining control through motte-and-bailey castles .",
+                "Over the freezing winter of 1069–70, William unleashed the Harrying of the North .",
+                "Specification focus: Establishing and maintaining control: the Harrying of the North and the building of motte-and-bailey castles"
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 · Section B (British Depth Study) (8145/2B/A)",
+                "points": [
+                  {
+                    "label": "Q1 How Convincing (8m)",
+                    "text": "Test an historian’s interpretation on Establishing maintaining control using two developed paragraphs of precise factual knowledge (no provenance needed)."
+                  },
+                  {
+                    "label": "Q2 Explain Importance (8m)",
+                    "text": "Explain two distinct consequences or changes linked to Establishing maintaining control across the period."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Build a chronological cause-and-consequence narrative explaining how events around Establishing maintaining control developed."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Establishing maintaining control"
             },
             {
-              "title": "Revolts, 1067–1075 (Exeter, Edwin and Morcar, Edgar Ætheling, Hereward the ",
-              "specStatement": "Revolts, 1067–1075 (Exeter, Edwin and Morcar, Edgar Ætheling, Hereward the Wake at Ely, and the Revolt of the Earls)"
+              "title": "Revolts, 1067–1075 (Exeter, Edwin and Morcar, Edgar Ætheling, Hereward the Wake at Ely, and the Revolt of the Earls)",
+              "specStatement": "Revolts, 1067–1075 (Exeter, Edwin and Morcar, Edgar Ætheling, Hereward the Wake at Ely, and the Revolt of the Earls)",
+              "id": "kt1_3_a2",
+              "dateTag": "1066–c1100 (through William II Rufus)",
+              "lessonIndex": 2,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Revolts, 1067–1075 (Exeter, Edwin and Morcar, Edgar Ætheling, Hereward the Wake at…\"?",
+              "facts": [
+                "While William visited Normandy in 1067, heavy Danegeld taxes and Bishop Odo’s brutal land grabs provoked the first wave of Revolts (1067–1075).",
+                "Later that year, northern Earls Edwin and Morcar rebelled briefly over broken marriage promises before surrendering swiftly when William built castles at Warwick and Nottingham.",
+                "Specification focus: Revolts, 1067–1075 (Exeter, Edwin and Morcar, Edgar Ætheling, Hereward the Wake at Ely, and the Revolt of the Earls)"
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 · Section B (British Depth Study) (8145/2B/A)",
+                "points": [
+                  {
+                    "label": "Q1 How Convincing (8m)",
+                    "text": "Test an historian’s interpretation on Revolts using two developed paragraphs of precise factual knowledge (no provenance needed)."
+                  },
+                  {
+                    "label": "Q2 Explain Importance (8m)",
+                    "text": "Explain two distinct consequences or changes linked to Revolts across the period."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Build a chronological cause-and-consequence narrative explaining how events around Revolts developed."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Revolts"
             }
-          ]
+          ],
+          "outsideFenceTrap": "Include 1087–c1100 Rufus, 1088 Rochester, and Ranulf Flambard; stay before Henry I’s 1106 Tinchebray campaign."
         },
         {
           "id": "kt1_4",
@@ -137,14 +305,69 @@
           ],
           "anchors": [
             {
-              "title": "King William’s leadership and government, patronage, writs, royal treasury,",
-              "specStatement": "King William’s leadership and government, patronage, writs, royal treasury, and authority"
+              "title": "King William’s leadership and government, patronage, writs, royal treasury, and authority",
+              "specStatement": "King William’s leadership and government, patronage, writs, royal treasury, and authority",
+              "id": "kt1_4_a1",
+              "dateTag": "1066–c1100 (through William II Rufus)",
+              "lessonIndex": 3,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"King William’s leadership and government, patronage, writs, royal treasury, and authority\"?",
+              "facts": [
+                "Ruling both England and Normandy forced King William’s leadership and government to stay sharp across the Channel.",
+                "He kept England’s efficient Anglo-Saxon shire machinery—communicating swiftly through crisp royal writs stamped with his double-sided Great Seal showing King on throne and Duke on warhorse.",
+                "Specification focus: King William’s leadership and government, patronage, writs, royal treasury, and authority"
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 · Section B (British Depth Study) (8145/2B/A)",
+                "points": [
+                  {
+                    "label": "Q1 How Convincing (8m)",
+                    "text": "Test an historian’s interpretation on King William’s leadership using two developed paragraphs of precise factual knowledge (no provenance needed)."
+                  },
+                  {
+                    "label": "Q2 Explain Importance (8m)",
+                    "text": "Explain two distinct consequences or changes linked to King William’s leadership across the period."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Build a chronological cause-and-consequence narrative explaining how events around King William’s leadership developed."
+                  }
+                ]
+              },
+              "questionSearchTerm": "King William’s leadership"
             },
             {
-              "title": "William II (William Rufus) and his inheritance, 1087–c1100, including Odo’s",
-              "specStatement": "William II (William Rufus) and his inheritance, 1087–c1100, including Odo’s 1088 rebellion, Robert Curthose, and Rufus’s rule"
+              "title": "William II (William Rufus) and his inheritance, 1087–c1100, including Odo’s 1088 rebellion, Robert Curthose, and Rufus’s rule",
+              "specStatement": "William II (William Rufus) and his inheritance, 1087–c1100, including Odo’s 1088 rebellion, Robert Curthose, and Rufus’s rule",
+              "id": "kt1_4_a2",
+              "dateTag": "1066–c1100 (through William II Rufus)",
+              "lessonIndex": 3,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"William II (William Rufus) and his inheritance, 1087–c1100, including Odo’s 1088…\"?",
+              "facts": [
+                "Determined to reward loyal obedience, William sent second son William II ( William Rufus ) rushing to England with a letter for Lanfranc before dying on 9 September 1087.",
+                "Crowned hastily by Lanfranc, young William II immediately faced Odo’s 1088 rebellion .",
+                "Specification focus: William II (William Rufus) and his inheritance, 1087–c1100, including Odo’s 1088 rebellion, Robert Curthose, and Rufus’s rule"
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 · Section B (British Depth Study) (8145/2B/A)",
+                "points": [
+                  {
+                    "label": "Q1 How Convincing (8m)",
+                    "text": "Test an historian’s interpretation on William his inheritance using two developed paragraphs of precise factual knowledge (no provenance needed)."
+                  },
+                  {
+                    "label": "Q2 Explain Importance (8m)",
+                    "text": "Explain two distinct consequences or changes linked to William his inheritance across the period."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Build a chronological cause-and-consequence narrative explaining how events around William his inheritance developed."
+                  }
+                ]
+              },
+              "questionSearchTerm": "William his inheritance"
             }
-          ]
+          ],
+          "outsideFenceTrap": "Include 1087–c1100 Rufus, 1088 Rochester, and Ranulf Flambard; stay before Henry I’s 1106 Tinchebray campaign."
         }
       ]
     },
@@ -166,14 +389,69 @@
           ],
           "anchors": [
             {
-              "title": "Feudalism and government: roles, rights, and responsibilities of the king, ",
-              "specStatement": "Feudalism and government: roles, rights, and responsibilities of the king, tenants-in-chief, knights, and peasants"
+              "title": "Feudalism and government: roles, rights, and responsibilities of the king, tenants-in-chief, knights, and peasants",
+              "specStatement": "Feudalism and government: roles, rights, and responsibilities of the king, tenants-in-chief, knights, and peasants",
+              "id": "kt2_1_a1",
+              "dateTag": "c1066–c1100 (Feudalism, Law, Villages & Towns)",
+              "lessonIndex": 4,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Feudalism and government: roles, rights, and responsibilities of the king,…\"?",
+              "facts": [
+                "Clear roles, rights, and responsibilities bound top lords to the throne.",
+                "Because no baron fought alone, tenants-in-chief practised subinfeudation—carving estates into smaller manors for loyal knights .",
+                "Specification focus: Feudalism and government: roles, rights, and responsibilities of the king, tenants-in-chief, knights, and peasants"
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 · Section B (British Depth Study) (8145/2B/A)",
+                "points": [
+                  {
+                    "label": "Q1 How Convincing (8m)",
+                    "text": "Test an historian’s interpretation on Feudalism government using two developed paragraphs of precise factual knowledge (no provenance needed)."
+                  },
+                  {
+                    "label": "Q2 Explain Importance (8m)",
+                    "text": "Explain two distinct consequences or changes linked to Feudalism government across the period."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Build a chronological cause-and-consequence narrative explaining how events around Feudalism government developed."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Feudalism government"
             },
             {
-              "title": "Landholding, lordship, patronage, military service (knight service), inheri",
-              "specStatement": "Landholding, lordship, patronage, military service (knight service), inheritance, and changes to the Anglo-Saxon and Norman aristocracies"
+              "title": "Landholding, lordship, patronage, military service (knight service), inheritance, and changes to the Anglo-Saxon and Norman aristocracies",
+              "specStatement": "Landholding, lordship, patronage, military service (knight service), inheritance, and changes to the Anglo-Saxon and Norman aristocracies",
+              "id": "kt2_1_a2",
+              "dateTag": "c1066–c1100 (Feudalism, Law, Villages & Towns)",
+              "lessonIndex": 4,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Landholding, lordship, patronage, military service (knight service), inheritance, and…\"?",
+              "facts": [
+                "Twenty years after Hastings, the contrast between the Anglo-Saxon and Norman aristocracies was astonishing.",
+                "In return, each knight owed strict military service ( knight service ): forty days of unpaid cavalry fighting per year, plus extra weeks guarding castles like Dover or Rochester.",
+                "Specification focus: Landholding, lordship, patronage, military service (knight service), inheritance, and changes to the Anglo-Saxon and Norman aristocracies"
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 · Section B (British Depth Study) (8145/2B/A)",
+                "points": [
+                  {
+                    "label": "Q1 How Convincing (8m)",
+                    "text": "Test an historian’s interpretation on Landholding using two developed paragraphs of precise factual knowledge (no provenance needed)."
+                  },
+                  {
+                    "label": "Q2 Explain Importance (8m)",
+                    "text": "Explain two distinct consequences or changes linked to Landholding across the period."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Build a chronological cause-and-consequence narrative explaining how events around Landholding developed."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Landholding"
             }
-          ]
+          ],
+          "outsideFenceTrap": "Avoid later 1215 Magna Carta clauses or 1348 Black Death labour shifts."
         },
         {
           "id": "kt2_2",
@@ -186,14 +464,69 @@
           ],
           "anchors": [
             {
-              "title": "Anglo-Saxon and Norman government systems, justice, trial by ordeal, trial ",
-              "specStatement": "Anglo-Saxon and Norman government systems, justice, trial by ordeal, trial by battle, and the murdrum fine"
+              "title": "Anglo-Saxon and Norman government systems, justice, trial by ordeal, trial by battle, and the murdrum fine",
+              "specStatement": "Anglo-Saxon and Norman government systems, justice, trial by ordeal, trial by battle, and the murdrum fine",
+              "id": "kt2_2_a1",
+              "dateTag": "c1066–c1100 (Feudalism, Law, Villages & Towns)",
+              "lessonIndex": 5,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Anglo-Saxon and Norman government systems, justice, trial by ordeal, trial by battle,…\"?",
+              "facts": [
+                "Comparing Anglo-Saxon and Norman government systems reveals striking continuity alongside tough new controls.",
+                "Everyday village justice also kept traditional trial by ordeal when witnesses clashed.",
+                "Specification focus: Anglo-Saxon and Norman government systems, justice, trial by ordeal, trial by battle, and the murdrum fine"
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 · Section B (British Depth Study) (8145/2B/A)",
+                "points": [
+                  {
+                    "label": "Q1 How Convincing (8m)",
+                    "text": "Test an historian’s interpretation on Anglo-Saxon Norman government using two developed paragraphs of precise factual knowledge (no provenance needed)."
+                  },
+                  {
+                    "label": "Q2 Explain Importance (8m)",
+                    "text": "Explain two distinct consequences or changes linked to Anglo-Saxon Norman government across the period."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Build a chronological cause-and-consequence narrative explaining how events around Anglo-Saxon Norman government developed."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Anglo-Saxon Norman government"
             },
             {
-              "title": "The Domesday Book (1085–1086) and Forest laws: purpose, impact, and signifi",
-              "specStatement": "The Domesday Book (1085–1086) and Forest laws: purpose, impact, and significance for royal control"
+              "title": "The Domesday Book (1085–1086) and Forest laws: purpose, impact, and significance for royal control",
+              "specStatement": "The Domesday Book (1085–1086) and Forest laws: purpose, impact, and significance for royal control",
+              "id": "kt2_2_a2",
+              "dateTag": "c1066–c1100 (Feudalism, Law, Villages & Towns)",
+              "lessonIndex": 5,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"The Domesday Book (1085–1086) and Forest laws: purpose, impact, and significance for…\"?",
+              "facts": [
+                "Edited onto two sheepskin volumes (Great and Little Domesday) at Winchester before William sailed away in late 1086, the survey carried huge significance for Norman royal control .",
+                "Hiring thousands of continental mercenaries proved cripplingly expensive, so William resolved to learn every shilling his realm could yield—launching the mighty Domesday Book ( 1085–1086 ).",
+                "Specification focus: The Domesday Book (1085–1086) and Forest laws: purpose, impact, and significance for royal control"
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 · Section B (British Depth Study) (8145/2B/A)",
+                "points": [
+                  {
+                    "label": "Q1 How Convincing (8m)",
+                    "text": "Test an historian’s interpretation on Domesday Book Forest using two developed paragraphs of precise factual knowledge (no provenance needed)."
+                  },
+                  {
+                    "label": "Q2 Explain Importance (8m)",
+                    "text": "Explain two distinct consequences or changes linked to Domesday Book Forest across the period."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Build a chronological cause-and-consequence narrative explaining how events around Domesday Book Forest developed."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Domesday Book Forest"
             }
-          ]
+          ],
+          "outsideFenceTrap": "Avoid later 1215 Magna Carta clauses or 1348 Black Death labour shifts."
         },
         {
           "id": "kt2_3",
@@ -206,14 +539,69 @@
           ],
           "anchors": [
             {
-              "title": "Economic and social changes and their consequences: continuity and change i",
-              "specStatement": "Economic and social changes and their consequences: continuity and change in Anglo-Saxon and Norman village life"
+              "title": "Economic and social changes and their consequences: continuity and change in Anglo-Saxon and Norman village life",
+              "specStatement": "Economic and social changes and their consequences: continuity and change in Anglo-Saxon and Norman village life",
+              "id": "kt2_3_a1",
+              "dateTag": "c1066–c1100 (Feudalism, Law, Villages & Towns)",
+              "lessonIndex": 6,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Economic and social changes and their consequences: continuity and change in…\"?",
+              "facts": [
+                "Norman barons wanted English farms profitable, not broken, so Anglo-Saxon and Norman village life showed deep continuity and change .",
+                "Studying Economic and social changes shows that for most villagers, daily rhythms looked strikingly familiar after 1066.",
+                "Specification focus: Economic and social changes and their consequences: continuity and change in Anglo-Saxon and Norman village life"
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 · Section B (British Depth Study) (8145/2B/A)",
+                "points": [
+                  {
+                    "label": "Q1 How Convincing (8m)",
+                    "text": "Test an historian’s interpretation on Economic social changes using two developed paragraphs of precise factual knowledge (no provenance needed)."
+                  },
+                  {
+                    "label": "Q2 Explain Importance (8m)",
+                    "text": "Explain two distinct consequences or changes linked to Economic social changes across the period."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Build a chronological cause-and-consequence narrative explaining how events around Economic social changes developed."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Economic social changes"
             },
             {
-              "title": "Impact on peasants, work, food, housing, and regional devastation across ru",
-              "specStatement": "Impact on peasants, work, food, housing, and regional devastation across rural England"
+              "title": "Impact on peasants, work, food, housing, and regional devastation across rural England",
+              "specStatement": "Impact on peasants, work, food, housing, and regional devastation across rural England",
+              "id": "kt2_3_a2",
+              "dateTag": "c1066–c1100 (Feudalism, Law, Villages & Towns)",
+              "lessonIndex": 6,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Impact on peasants, work, food, housing, and regional devastation across rural England\"?",
+              "facts": [
+                "Parish church bells still marked prayer, lambing, haymaking, and autumn harvest across rural England .",
+                "Across unlucky districts, conquest brought outright regional devastation .",
+                "Specification focus: Impact on peasants, work, food, housing, and regional devastation across rural England"
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 · Section B (British Depth Study) (8145/2B/A)",
+                "points": [
+                  {
+                    "label": "Q1 How Convincing (8m)",
+                    "text": "Test an historian’s interpretation on Impact peasants using two developed paragraphs of precise factual knowledge (no provenance needed)."
+                  },
+                  {
+                    "label": "Q2 Explain Importance (8m)",
+                    "text": "Explain two distinct consequences or changes linked to Impact peasants across the period."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Build a chronological cause-and-consequence narrative explaining how events around Impact peasants developed."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Impact peasants"
             }
-          ]
+          ],
+          "outsideFenceTrap": "Avoid later 1215 Magna Carta clauses or 1348 Black Death labour shifts."
         },
         {
           "id": "kt2_4",
@@ -226,14 +614,69 @@
           ],
           "anchors": [
             {
-              "title": "Growth of Norman towns, markets, trade, commerce, guilds, and stone buildin",
-              "specStatement": "Growth of Norman towns, markets, trade, commerce, guilds, and stone buildings"
+              "title": "Growth of Norman towns, markets, trade, commerce, guilds, and stone buildings",
+              "specStatement": "Growth of Norman towns, markets, trade, commerce, guilds, and stone buildings",
+              "id": "kt2_4_a1",
+              "dateTag": "c1066–c1100 (Feudalism, Law, Villages & Towns)",
+              "lessonIndex": 7,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Growth of Norman towns, markets, trade, commerce, guilds, and stone buildings\"?",
+              "facts": [
+                "Yet by the 1080s and 1090s, Norman towns entered rapid growth.",
+                "Internationally, linking England to Normandy permanently redirected trade and commerce .",
+                "Specification focus: Growth of Norman towns, markets, trade, commerce, guilds, and stone buildings"
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 · Section B (British Depth Study) (8145/2B/A)",
+                "points": [
+                  {
+                    "label": "Q1 How Convincing (8m)",
+                    "text": "Test an historian’s interpretation on Growth Norman towns using two developed paragraphs of precise factual knowledge (no provenance needed)."
+                  },
+                  {
+                    "label": "Q2 Explain Importance (8m)",
+                    "text": "Explain two distinct consequences or changes linked to Growth Norman towns across the period."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Build a chronological cause-and-consequence narrative explaining how events around Growth Norman towns developed."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Growth Norman towns"
             },
             {
-              "title": "Social and economic consequences of conquest on Anglo-Saxon and Norman soci",
-              "specStatement": "Social and economic consequences of conquest on Anglo-Saxon and Norman society, including burgage tenure and language"
+              "title": "Social and economic consequences of conquest on Anglo-Saxon and Norman society, including burgage tenure and language",
+              "specStatement": "Social and economic consequences of conquest on Anglo-Saxon and Norman society, including burgage tenure and language",
+              "id": "kt2_4_a2",
+              "dateTag": "c1066–c1100 (Feudalism, Law, Villages & Towns)",
+              "lessonIndex": 7,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Social and economic consequences of conquest on Anglo-Saxon and Norman society,…\"?",
+              "facts": [
+                "Across Anglo-Saxon and Norman society , conquest produced lasting Social and economic consequences .",
+                "At first, Norman conquest bruised towns badly: building castles cleared hundreds of timber houses, and towns like Oxford and York suffered war damage.",
+                "Specification focus: Social and economic consequences of conquest on Anglo-Saxon and Norman society, including burgage tenure and language"
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 · Section B (British Depth Study) (8145/2B/A)",
+                "points": [
+                  {
+                    "label": "Q1 How Convincing (8m)",
+                    "text": "Test an historian’s interpretation on Social economic consequences using two developed paragraphs of precise factual knowledge (no provenance needed)."
+                  },
+                  {
+                    "label": "Q2 Explain Importance (8m)",
+                    "text": "Explain two distinct consequences or changes linked to Social economic consequences across the period."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Build a chronological cause-and-consequence narrative explaining how events around Social economic consequences developed."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Social economic consequences"
             }
-          ]
+          ],
+          "outsideFenceTrap": "Avoid later 1215 Magna Carta clauses or 1348 Black Death labour shifts."
         }
       ]
     },
@@ -255,14 +698,69 @@
           ],
           "anchors": [
             {
-              "title": "The Anglo-Saxon Church before 1066, Archbishop Stigand, and Normanisation o",
-              "specStatement": "The Anglo-Saxon Church before 1066, Archbishop Stigand, and Normanisation of bishops and clergy"
+              "title": "The Anglo-Saxon Church before 1066, Archbishop Stigand, and Normanisation of bishops and clergy",
+              "specStatement": "The Anglo-Saxon Church before 1066, Archbishop Stigand, and Normanisation of bishops and clergy",
+              "id": "kt3_1_a1",
+              "dateTag": "c1066–c1100 (Lanfranc, Rufus, Anselm & Cluniacs)",
+              "lessonIndex": 8,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"The Anglo-Saxon Church before 1066, Archbishop Stigand, and Normanisation of bishops…\"?",
+              "facts": [
+                "Historians view the Anglo-Saxon Church before 1066 with nuance.",
+                "Rapid Normanisation transformed England’s Church leadership under incoming Archbishop Lanfranc .",
+                "Specification focus: The Anglo-Saxon Church before 1066, Archbishop Stigand, and Normanisation of bishops and clergy"
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 · Section B (British Depth Study) (8145/2B/A)",
+                "points": [
+                  {
+                    "label": "Q1 How Convincing (8m)",
+                    "text": "Test an historian’s interpretation on Anglo-Saxon Church before using two developed paragraphs of precise factual knowledge (no provenance needed)."
+                  },
+                  {
+                    "label": "Q2 Explain Importance (8m)",
+                    "text": "Explain two distinct consequences or changes linked to Anglo-Saxon Church before across the period."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Build a chronological cause-and-consequence narrative explaining how events around Anglo-Saxon Church before developed."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Anglo-Saxon Church before"
             },
             {
-              "title": "Archbishop Lanfranc’s Church reforms: councils and synods, Church courts, c",
-              "specStatement": "Archbishop Lanfranc’s Church reforms: councils and synods, Church courts, clerical celibacy, simony, pluralism, and nepotism"
+              "title": "Archbishop Lanfranc’s Church reforms: councils and synods, Church courts, clerical celibacy, simony, pluralism, and nepotism",
+              "specStatement": "Archbishop Lanfranc’s Church reforms: councils and synods, Church courts, clerical celibacy, simony, pluralism, and nepotism",
+              "id": "kt3_1_a2",
+              "dateTag": "c1066–c1100 (Lanfranc, Rufus, Anselm & Cluniacs)",
+              "lessonIndex": 8,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Archbishop Lanfranc’s Church reforms: councils and synods, Church courts, clerical…\"?",
+              "facts": [
+                "Worse still, leading bishops ignored papal rules against simony (buying church offices), pluralism (holding multiple posts for cash), and nepotism .",
+                "Lanfranc changed Church governance permanently by holding frequent national councils and synods .",
+                "Specification focus: Archbishop Lanfranc’s Church reforms: councils and synods, Church courts, clerical celibacy, simony, pluralism, and nepotism"
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 · Section B (British Depth Study) (8145/2B/A)",
+                "points": [
+                  {
+                    "label": "Q1 How Convincing (8m)",
+                    "text": "Test an historian’s interpretation on Archbishop Lanfranc’s Church using two developed paragraphs of precise factual knowledge (no provenance needed)."
+                  },
+                  {
+                    "label": "Q2 Explain Importance (8m)",
+                    "text": "Explain two distinct consequences or changes linked to Archbishop Lanfranc’s Church across the period."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Build a chronological cause-and-consequence narrative explaining how events around Archbishop Lanfranc’s Church developed."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Archbishop Lanfranc’s Church"
             }
-          ]
+          ],
+          "outsideFenceTrap": "Do NOT confuse 1095 Rockingham/Anselm with 1170 Thomas Becket under Henry II."
         },
         {
           "id": "kt3_2",
@@ -275,14 +773,69 @@
           ],
           "anchors": [
             {
-              "title": "The wealth and role of the Church, cathedral-building programmes, and Roman",
-              "specStatement": "The wealth and role of the Church, cathedral-building programmes, and Romanesque architecture"
+              "title": "The wealth and role of the Church, cathedral-building programmes, and Romanesque architecture",
+              "specStatement": "The wealth and role of the Church, cathedral-building programmes, and Romanesque architecture",
+              "id": "kt3_2_a1",
+              "dateTag": "c1066–c1100 (Lanfranc, Rufus, Anselm & Cluniacs)",
+              "lessonIndex": 9,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"The wealth and role of the Church, cathedral-building programmes, and Romanesque…\"?",
+              "facts": [
+                "Between 1070 and c1100, England witnessed one of Europe’s fastest cathedral-building programmes .",
+                "Studying the wealth and role of the Church reveals why Norman kings guarded bishoprics so jealously.",
+                "Specification focus: The wealth and role of the Church, cathedral-building programmes, and Romanesque architecture"
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 · Section B (British Depth Study) (8145/2B/A)",
+                "points": [
+                  {
+                    "label": "Q1 How Convincing (8m)",
+                    "text": "Test an historian’s interpretation on wealth role Church using two developed paragraphs of precise factual knowledge (no provenance needed)."
+                  },
+                  {
+                    "label": "Q2 Explain Importance (8m)",
+                    "text": "Explain two distinct consequences or changes linked to wealth role Church across the period."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Build a chronological cause-and-consequence narrative explaining how events around wealth role Church developed."
+                  }
+                ]
+              },
+              "questionSearchTerm": "wealth role Church"
             },
             {
-              "title": "Changes in diocesan administration, parish priests, and education under Nor",
-              "specStatement": "Changes in diocesan administration, parish priests, and education under Norman rule"
+              "title": "Changes in diocesan administration, parish priests, and education under Norman rule",
+              "specStatement": "Changes in diocesan administration, parish priests, and education under Norman rule",
+              "id": "kt3_2_a2",
+              "dateTag": "c1066–c1100 (Lanfranc, Rufus, Anselm & Cluniacs)",
+              "lessonIndex": 9,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Changes in diocesan administration, parish priests, and education under Norman rule\"?",
+              "facts": [
+                "Keeping order across huge English sees required tighter diocesan administration under Norman rule .",
+                "Supplying hundreds of knights made Church loyalty essential to stable Norman rule .",
+                "Specification focus: Changes in diocesan administration, parish priests, and education under Norman rule"
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 · Section B (British Depth Study) (8145/2B/A)",
+                "points": [
+                  {
+                    "label": "Q1 How Convincing (8m)",
+                    "text": "Test an historian’s interpretation on Changes diocesan administration using two developed paragraphs of precise factual knowledge (no provenance needed)."
+                  },
+                  {
+                    "label": "Q2 Explain Importance (8m)",
+                    "text": "Explain two distinct consequences or changes linked to Changes diocesan administration across the period."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Build a chronological cause-and-consequence narrative explaining how events around Changes diocesan administration developed."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Changes diocesan administration"
             }
-          ]
+          ],
+          "outsideFenceTrap": "Do NOT confuse 1095 Rockingham/Anselm with 1170 Thomas Becket under Henry II."
         },
         {
           "id": "kt3_3",
@@ -295,14 +848,69 @@
           ],
           "anchors": [
             {
-              "title": "Relations with the Papacy under William I and William II (William Rufus), R",
-              "specStatement": "Relations with the Papacy under William I and William II (William Rufus), Ranulf Flambard, and royal exploitation of Church vacancies"
+              "title": "Relations with the Papacy under William I and William II (William Rufus), Ranulf Flambard, and royal exploitation of Church vacancies",
+              "specStatement": "Relations with the Papacy under William I and William II (William Rufus), Ranulf Flambard, and royal exploitation of Church vacancies",
+              "id": "kt3_3_a1",
+              "dateTag": "c1066–c1100 (Lanfranc, Rufus, Anselm & Cluniacs)",
+              "lessonIndex": 10,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Relations with the Papacy under William I and William II (William Rufus), Ranulf…\"?",
+              "facts": [
+                "Flambard perfected systematic royal exploitation of Church vacancies .",
+                "Needing silver urgently for mercenaries and Normandy campaigns, Rufus teamed up with clever, unscrupulous clerk Ranulf Flambard —who treated England’s wealthy bishoprics and abbeys as royal milk cows.",
+                "Specification focus: Relations with the Papacy under William I and William II (William Rufus), Ranulf Flambard, and royal exploitation of Church vacancies"
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 · Section B (British Depth Study) (8145/2B/A)",
+                "points": [
+                  {
+                    "label": "Q1 How Convincing (8m)",
+                    "text": "Test an historian’s interpretation on Relations Papacy under using two developed paragraphs of precise factual knowledge (no provenance needed)."
+                  },
+                  {
+                    "label": "Q2 Explain Importance (8m)",
+                    "text": "Explain two distinct consequences or changes linked to Relations Papacy under across the period."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Build a chronological cause-and-consequence narrative explaining how events around Relations Papacy under developed."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Relations Papacy under"
             },
             {
-              "title": "Archbishop Anselm, the Council of Rockingham (1095), and the Investiture Co",
-              "specStatement": "Archbishop Anselm, the Council of Rockingham (1095), and the Investiture Controversy over royal power versus papal authority"
+              "title": "Archbishop Anselm, the Council of Rockingham (1095), and the Investiture Controversy over royal power versus papal authority",
+              "specStatement": "Archbishop Anselm, the Council of Rockingham (1095), and the Investiture Controversy over royal power versus papal authority",
+              "id": "kt3_3_a2",
+              "dateTag": "c1066–c1100 (Lanfranc, Rufus, Anselm & Cluniacs)",
+              "lessonIndex": 10,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Archbishop Anselm, the Council of Rockingham (1095), and the Investiture Controversy…\"?",
+              "facts": [
+                "Tensions boiled over at the Council of Rockingham in March 1095 over royal power versus papal authority .",
+                "Calmly defending papal authority , Anselm replied he rendered taxes and land service to Caesar, yet owed spiritual obedience straight to St Peter’s successor in Rome.",
+                "Specification focus: Archbishop Anselm, the Council of Rockingham (1095), and the Investiture Controversy over royal power versus papal authority"
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 · Section B (British Depth Study) (8145/2B/A)",
+                "points": [
+                  {
+                    "label": "Q1 How Convincing (8m)",
+                    "text": "Test an historian’s interpretation on Archbishop Anselm using two developed paragraphs of precise factual knowledge (no provenance needed)."
+                  },
+                  {
+                    "label": "Q2 Explain Importance (8m)",
+                    "text": "Explain two distinct consequences or changes linked to Archbishop Anselm across the period."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Build a chronological cause-and-consequence narrative explaining how events around Archbishop Anselm developed."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Archbishop Anselm"
             }
-          ]
+          ],
+          "outsideFenceTrap": "Do NOT confuse 1095 Rockingham/Anselm with 1170 Thomas Becket under Henry II."
         },
         {
           "id": "kt3_4",
@@ -315,14 +923,69 @@
           ],
           "anchors": [
             {
-              "title": "Monasticism: reform of English monasteries, replacement of Anglo-Saxon abbo",
-              "specStatement": "Monasticism: reform of English monasteries, replacement of Anglo-Saxon abbots, Benedictine houses, and Cluniac orders"
+              "title": "Monasticism: reform of English monasteries, replacement of Anglo-Saxon abbots, Benedictine houses, and Cluniac orders",
+              "specStatement": "Monasticism: reform of English monasteries, replacement of Anglo-Saxon abbots, Benedictine houses, and Cluniac orders",
+              "id": "kt3_4_a1",
+              "dateTag": "c1066–c1100 (Lanfranc, Rufus, Anselm & Cluniacs)",
+              "lessonIndex": 11,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Monasticism: reform of English monasteries, replacement of Anglo-Saxon abbots,…\"?",
+              "facts": [
+                "Determined on the reform of English monasteries and tighter royal loyalty, William and Lanfranc carried out a swift replacement of Anglo-Saxon abbots ; by 1087 only three native abbots survived.",
+                "Before 1066, around sixty English monasteries followed loose Benedictine rules—and many had turned into centres of stubborn patriotism.",
+                "Specification focus: Monasticism: reform of English monasteries, replacement of Anglo-Saxon abbots, Benedictine houses, and Cluniac orders"
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 · Section B (British Depth Study) (8145/2B/A)",
+                "points": [
+                  {
+                    "label": "Q1 How Convincing (8m)",
+                    "text": "Test an historian’s interpretation on Monasticism using two developed paragraphs of precise factual knowledge (no provenance needed)."
+                  },
+                  {
+                    "label": "Q2 Explain Importance (8m)",
+                    "text": "Explain two distinct consequences or changes linked to Monasticism across the period."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Build a chronological cause-and-consequence narrative explaining how events around Monasticism developed."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Monasticism"
             },
             {
-              "title": "Lanfranc’s Monastic Constitutions, monastic daily life, charity, learning, ",
-              "specStatement": "Lanfranc’s Monastic Constitutions, monastic daily life, charity, learning, schools, and the shift to Latin usage"
+              "title": "Lanfranc’s Monastic Constitutions, monastic daily life, charity, learning, schools, and the shift to Latin usage",
+              "specStatement": "Lanfranc’s Monastic Constitutions, monastic daily life, charity, learning, schools, and the shift to Latin usage",
+              "id": "kt3_4_a2",
+              "dateTag": "c1066–c1100 (Lanfranc, Rufus, Anselm & Cluniacs)",
+              "lessonIndex": 11,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Lanfranc’s Monastic Constitutions, monastic daily life, charity, learning, schools,…\"?",
+              "facts": [
+                "To restore discipline after decades of lax English custom, Archbishop Lanfranc wrote Lanfranc’s Monastic Constitutions around 1077 for Christ Church Canterbury, rapidly copied across English abbeys.",
+                "Equally historic was the rapid shift to universal Latin usage .",
+                "Specification focus: Lanfranc’s Monastic Constitutions, monastic daily life, charity, learning, schools, and the shift to Latin usage"
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 · Section B (British Depth Study) (8145/2B/A)",
+                "points": [
+                  {
+                    "label": "Q1 How Convincing (8m)",
+                    "text": "Test an historian’s interpretation on Lanfranc’s Monastic Constitutions using two developed paragraphs of precise factual knowledge (no provenance needed)."
+                  },
+                  {
+                    "label": "Q2 Explain Importance (8m)",
+                    "text": "Explain two distinct consequences or changes linked to Lanfranc’s Monastic Constitutions across the period."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Build a chronological cause-and-consequence narrative explaining how events around Lanfranc’s Monastic Constitutions developed."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Lanfranc’s Monastic Constitutions"
             }
-          ]
+          ],
+          "outsideFenceTrap": "Do NOT confuse 1095 Rockingham/Anselm with 1170 Thomas Becket under Henry II."
         }
       ]
     },
@@ -344,18 +1007,112 @@
           ],
           "anchors": [
             {
-              "title": "Location, physical layout, architectural/terrain features, and functions of",
-              "specStatement": "Location, physical layout, architectural/terrain features, and functions of the specified site (2027 Battle of Hastings; 2028 The White Tower; 2029 Castle Acre Priory)"
+              "title": "Location, physical layout, architectural/terrain features, and functions of the specified site (2027 Battle of Hastings; 2028 The White Tower; 2029 Castle Acre Priory)",
+              "specStatement": "Location, physical layout, architectural/terrain features, and functions of the specified site (2027 Battle of Hastings; 2028 The White Tower; 2029 Castle Acre Priory)",
+              "id": "kt4_1_a1",
+              "dateTag": "Exam Year Specific (2027 · 2028 · 2029)",
+              "lessonIndex": 12,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Location, physical layout, architectural/terrain features, and functions of the…\"?",
+              "facts": [
+                "Explore 2027 (Battle of Hastings), 2028 (The White Tower), or 2029 (Castle Acre Priory).",
+                "For 2027 candidates, the specified site is the battlefield of the Battle of Hastings , fought on 14 October 1066.",
+                "Specification focus: Location, physical layout, architectural/terrain features, and functions of the specified site (2027 Battle of Hastings; 2028 The White Tower; 2029 Castle Acre Priory)"
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 · Section B (British Depth Study) (8145/2B/A)",
+                "points": [
+                  {
+                    "label": "Q1 How Convincing (8m)",
+                    "text": "Test an historian’s interpretation on Location using two developed paragraphs of precise factual knowledge (no provenance needed)."
+                  },
+                  {
+                    "label": "Q2 Explain Importance (8m)",
+                    "text": "Explain two distinct consequences or changes linked to Location across the period."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Build a chronological cause-and-consequence narrative explaining how events around Location developed."
+                  },
+                  {
+                    "label": "Q4 Historic Environment (16m)",
+                    "text": "Link physical features of the specified site directly to wider Norman themes and reach a sustained judgement."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Location"
             },
             {
-              "title": "Key people connected with the site and how its physical features reflect No",
-              "specStatement": "Key people connected with the site and how its physical features reflect Norman conquest, feudal control, architecture, or monasticism"
+              "title": "Key people connected with the site and how its physical features reflect Norman conquest, feudal control, architecture, or monasticism",
+              "specStatement": "Key people connected with the site and how its physical features reflect Norman conquest, feudal control, architecture, or monasticism",
+              "id": "kt4_1_a2",
+              "dateTag": "Exam Year Specific (2027 · 2028 · 2029)",
+              "lessonIndex": 12,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Key people connected with the site and how its physical features reflect Norman…\"?",
+              "facts": [
+                "Every site’s architectural and terrain features reflect Norman conquest , feudal control , architecture , and monasticism.",
+                "These focus on location, intended functions, physical layout, key people connected with the site, and wider Norman society.",
+                "Specification focus: Key people connected with the site and how its physical features reflect Norman conquest, feudal control, architecture, or monasticism"
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 · Section B (British Depth Study) (8145/2B/A)",
+                "points": [
+                  {
+                    "label": "Q1 How Convincing (8m)",
+                    "text": "Test an historian’s interpretation on Key people connected using two developed paragraphs of precise factual knowledge (no provenance needed)."
+                  },
+                  {
+                    "label": "Q2 Explain Importance (8m)",
+                    "text": "Explain two distinct consequences or changes linked to Key people connected across the period."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Build a chronological cause-and-consequence narrative explaining how events around Key people connected developed."
+                  },
+                  {
+                    "label": "Q4 Historic Environment (16m)",
+                    "text": "Link physical features of the specified site directly to wider Norman themes and reach a sustained judgement."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Key people connected"
             },
             {
-              "title": "Using site-specific physical evidence to evaluate 16-mark Paper 2B Question",
-              "specStatement": "Using site-specific physical evidence to evaluate 16-mark Paper 2B Question 4 historical statements"
+              "title": "Using site-specific physical evidence to evaluate 16-mark Paper 2B Question 4 historical statements",
+              "specStatement": "Using site-specific physical evidence to evaluate 16-mark Paper 2B Question 4 historical statements",
+              "id": "kt4_1_a3",
+              "dateTag": "Exam Year Specific (2027 · 2028 · 2029)",
+              "lessonIndex": 12,
+              "recallPrompt": "What key events, dates, and individuals must you recall for: \"Using site-specific physical evidence to evaluate 16-mark Paper 2B Question 4…\"?",
+              "facts": [
+                "Using site-specific physical evidence to evaluate historical statements, the Studio below unlocks maps, tours, and essay plans.",
+                "Paper 2B Question 4 asks how far a specified site supports one stated historical factor.",
+                "Specification focus: Using site-specific physical evidence to evaluate 16-mark Paper 2B Question 4 historical statements"
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 2 · Section B (British Depth Study) (8145/2B/A)",
+                "points": [
+                  {
+                    "label": "Q1 How Convincing (8m)",
+                    "text": "Test an historian’s interpretation on Using site-specific physical using two developed paragraphs of precise factual knowledge (no provenance needed)."
+                  },
+                  {
+                    "label": "Q2 Explain Importance (8m)",
+                    "text": "Explain two distinct consequences or changes linked to Using site-specific physical across the period."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Build a chronological cause-and-consequence narrative explaining how events around Using site-specific physical developed."
+                  },
+                  {
+                    "label": "Q4 Historic Environment (16m)",
+                    "text": "Link physical features of the specified site directly to wider Norman themes and reach a sustained judgement."
+                  }
+                ]
+              },
+              "questionSearchTerm": "Using site-specific physical"
             }
-          ]
+          ],
+          "outsideFenceTrap": "Always connect physical site features directly to Paper 2B Q4 wider Norman context (0 SPaG)."
         }
       ]
     }
