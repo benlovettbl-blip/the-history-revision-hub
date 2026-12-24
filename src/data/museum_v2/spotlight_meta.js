@@ -364,6 +364,24 @@ export const MUSEUM_SPOTLIGHT_META = {
   "snw_06": {
     "hook": "Potosí-stamped silver ‘piece of eight’—the world’s first truly global trading coin."
   },
+  "ba_01": {
+    "hook": "Armed merchant ships like this carried Atlantic trade goods—and became deadly targets for pirates."
+  },
+  "ba_02": {
+    "hook": "A rare surviving glimpse of enslaved African music, dress, and community outside plantation quarters."
+  },
+  "ba_03": {
+    "hook": "America’s first famous political cartoon—urging quarrelling colonies to unite before war."
+  },
+  "ba_04": {
+    "hook": "British potters sold celebration teapots to Americans—proof boycotts squeezed London factories."
+  },
+  "ba_05": {
+    "hook": "Paul Revere bent the truth on King Street—and sold outrage across every colony."
+  },
+  "ba_06": {
+    "hook": "One fragile folded pass meant the difference between re-enslavement and freedom in 1783."
+  },
   "ks2ww2_01": {
     "hook": "One folded card handed to every door in Britain in September 1939."
   },
@@ -579,6 +597,294 @@ export const MUSEUM_SPOTLIGHT_META = {
   },
   "ks2lhd_06": {
     "hook": "A pocket-sized black box that let ordinary families photograph their own streets."
+  },
+  "cp_01": {
+    "hook": "The oldest surviving copy of English law, pricing every injury from a king to a labourer."
+  },
+  "cp_02": {
+    "hook": "A ruling monarch’s pocket guide insisting witches were real enemies of the state."
+  },
+  "cp_03": {
+    "hook": "Britain’s national crime sheet linking old hue-and-cry calls with the new Bow Street network."
+  },
+  "cp_04": {
+    "hook": "Deliberately unmilitary headwear built to win public trust on London’s streets."
+  },
+  "cp_05": {
+    "hook": "The household rotary dial that connected ordinary streets straight to police in seconds."
+  },
+  "cp_06": {
+    "hook": "Colour-coded Victorian data proving poverty sat one alley away from busy London shops."
+  },
+  "aw_01": {
+    "hook": "America’s very first 160-acre Homestead patent—turning Plains grassland into titled farms."
+  },
+  "aw_02": {
+    "hook": "Red-hot iron initials that turned wandering Texas longhorns into registered wealth."
+  },
+  "aw_03": {
+    "hook": "A Cheyenne survivor’s eyewitness account drawn on lined US Army ledger paper."
+  },
+  "aw_04": {
+    "hook": "The simple twisted-wire patent that sliced the open Plains into private pastures."
+  },
+  "aw_05": {
+    "hook": "The lone surviving photograph of Billy the Kid—reversed by a cheap frontier camera."
+  },
+  "aw_06": {
+    "hook": "Red Horse’s sweeping Lakota panorama of the Battle of the Little Bighorn—drawn five years later."
+  },
+  "mig_01": {
+    "hook": "A royal Northumbrian helmet buried safely down a York well before Viking raids."
+  },
+  "mig_02": {
+    "hook": "One Viking farmer’s buried savings—connecting York to Iraq, France, Russia, and Ireland."
+  },
+  "mig_03": {
+    "hook": "Delicate flower-woven silk spun in East London after French refugees rebuilt English fashion."
+  },
+  "mig_04": {
+    "hook": "The official Tilbury ledger recording the Windrush generation as British subjects arriving home."
+  },
+  "mig_05": {
+    "hook": "A tiny jacket-lapel badge uniting punk guitars, reggae basslines, and anti-racist crowds."
+  },
+  "mig_06": {
+    "hook": "A duplicated street flyer documenting the landmark 1971 trial that forced Britain to admit police racism."
+  },
+  "warf_01": {
+    "hook": "A six-tonne Flemish monster cannon that ended centuries of safe medieval stone castles."
+  },
+  "warf_02": {
+    "hook": "A cheap thumb-sized iron spike engineered to punch straight between knightly plate and mail."
+  },
+  "warf_03": {
+    "hook": "Battle-worn Civil War iron helmet worn by Parliament’s disciplined New Model Army cavalry."
+  },
+  "warf_04": {
+    "hook": "The factory-made rifle that multiplied infantry range—and made cavalry charges deadly."
+  },
+  "warf_05": {
+    "hook": "The coastal steel towers that let Britain spot enemy bombers before they crossed the sea."
+  },
+  "warf_06": {
+    "hook": "London’s secret colour-coded ledger recording every Blitz hit street by street."
+  },
+  "h8_01": {
+    "hook": "Henry’s giant gold showcase coin—worth a skilled labourer’s entire month of wages."
+  },
+  "h8_02": {
+    "hook": "Wolsey’s Renaissance brick palace plaque—broadcasting wealth that rivalled the King himself."
+  },
+  "h8_03": {
+    "hook": "One of seventeen surviving love letters—kept not in London, but inside the Vatican."
+  },
+  "h8_04": {
+    "hook": "Cromwell’s nationwide Domesday Book of church wealth—mapping every abbey before the fall."
+  },
+  "h8_05": {
+    "hook": "The first complete printed English Bible—with Henry VIII cast as God’s royal distributor."
+  },
+  "h8_06": {
+    "hook": "A pocket-sized religious badge—echoing the sacred emblem stitched onto northern rebels’ sleeves."
+  },
+  "asn_01": {
+    "hook": "Tiny hammered silver coin proving late Anglo-Saxon England ran Europe’s strongest currency."
+  },
+  "asn_02": {
+    "hook": "The conical riveted iron helmet silhouette made iconic by the Bayeux Tapestry."
+  },
+  "asn_03": {
+    "hook": "One hanging wax disc proclaiming William both lawful English king and conquering duke."
+  },
+  "asn_04": {
+    "hook": "The red-lined parchment ledger sealing England’s total Norman land transfer."
+  },
+  "asn_05": {
+    "hook": "The triple-locked strongbox safeguarding England’s most feared medieval tax register."
+  },
+  "asn_06": {
+    "hook": "Walrus-ivory warriors linking Norman Scotland, Norway, and the wider North Atlantic."
+  },
+  "rsu_01": {
+    "hook": "The front-page Bolshevik decree abolishing landlord estates overnight to win peasant backing."
+  },
+  "rsu_02": {
+    "hook": "Cheap 20-kopeck party newspapers turning factory strikes into coordinated revolution."
+  },
+  "rsu_03": {
+    "hook": "Dmitry Moor’s piercing Civil War finger—rallying recruits straight into the Red Army."
+  },
+  "rsu_04": {
+    "hook": "A 1927 Soviet campaign poster turning literacy into a patriotic duty for every citizen."
+  },
+  "rsu_05": {
+    "hook": "State-backed anti-religious poster attacking Orthodox faith during Stalin’s cultural war."
+  },
+  "rsu_06": {
+    "hook": "Collectivisation propaganda framing resistance as betrayal—just before devastating famine struck."
+  },
+  "usa19_01": {
+    "hook": "One cheap assembly-line car powering small-town cinema—capturing America’s 1920s consumer boom."
+  },
+  "usa19_02": {
+    "hook": "A federal agent inspecting a seized home copper still during America’s dry decade."
+  },
+  "usa19_03": {
+    "hook": "Everyday metal enforcing “separate but equal” exclusion across America’s “boom” decade."
+  },
+  "usa19_04": {
+    "hook": "Crowds packing Wall Street in October 1929 as paper fortunes evaporated in hours."
+  },
+  "usa19_05": {
+    "hook": "The blue eagle stamped onto goods to shame businesses into joining FDR’s recovery drive."
+  },
+  "usa19_06": {
+    "hook": "A New Deal poster putting jobless artists straight to work painting hope for millions."
+  },
+  "rj_01": {
+    "hook": "Richard’s silver coin still stamped with his dead father’s name—funding crusades across Europe."
+  },
+  "rj_02": {
+    "hook": "Richard’s crusading royal seal stamped with Eastern crescent and star emblems."
+  },
+  "rj_03": {
+    "hook": "Medieval England’s fraud-proof wooden receipt—split cleanly in half to prove every tax paid."
+  },
+  "rj_04": {
+    "hook": "Chivalric clay floor tiles turning Richard’s clash with Saladin into medieval legend."
+  },
+  "rj_05": {
+    "hook": "The surviving wax seal marking King John’s royal assent—pressed reluctantly onto charters."
+  },
+  "rj_06": {
+    "hook": "Crammed Latin sheepskin forcing an English king to admit he stood beneath the law."
+  },
+  "mc_01": {
+    "hook": "Tiny embroidered silk shoes exposing centuries of female oppression—challenged by Mao’s 1950 Marriage Law."
+  },
+  "mc_02": {
+    "hook": "A 1958 state poster declaring war on sparrows—sparking an ecological catastrophe and famine."
+  },
+  "mc_03": {
+    "hook": "A bright silk “glorious certificate” sending city teenagers thousands of miles to farm remote soil."
+  },
+  "mc_04": {
+    "hook": "The pocket-sized Little Red Book translated worldwide—turning Mao’s words into daily law."
+  },
+  "mc_05": {
+    "hook": "Billions of metal and porcelain loyalty badges proving survival depended on wearing Mao’s face."
+  },
+  "mc_06": {
+    "hook": "The red pocket handbook helping briefly trained farm medics double rural life expectancy."
+  },
+  "aqi_01": {
+    "hook": "Britain’s official grey printed copy of the 1919 Treaty that reshaped Europe—and seeded resentment."
+  },
+  "aqi_02": {
+    "hook": "The League of Nations’ unsung triumph: a paper passport saving half a million stateless refugees."
+  },
+  "aqi_03": {
+    "hook": "A tiny 5-franc stamp marking Hitler’s first legal victory—over 90% voted to rejoin Germany."
+  },
+  "aqi_04": {
+    "hook": "Look at the two circles: a giant “Ja” versus a tiny “Nein” on Hitler’s rigged Austria ballot."
+  },
+  "aqi_05": {
+    "hook": "15 September 1938: Britain wakes up to learn its PM is flying to meet Hitler for the first time."
+  },
+  "aqi_06": {
+    "hook": "Two bitter enemies’ signatures carving Poland and the Baltic states off the map in secret."
+  },
+  "aca_01": {
+    "hook": "Three inked signatures that stopped the shooting in Korea—without ever signing a final peace treaty."
+  },
+  "aca_02": {
+    "hook": "Reinforced bicycles hauling crates past US jets—proving willpower could outlast high-tech firepower."
+  },
+  "aca_03": {
+    "hook": "Beneath the jungle floor lay hidden hospitals, kitchens, and ambush shafts stopping a superpower."
+  },
+  "aca_04": {
+    "hook": "One pull from a glass jar decided which nineteen-year-olds boarded jets for Vietnam."
+  },
+  "aca_05": {
+    "hook": "Hand-printed campus fists calling a nationwide strike after Cambodia and Kent State."
+  },
+  "aca_06": {
+    "hook": "The leaked “Top Secret” Pentagon report proving presidents misled voters for twenty years."
+  },
+  "op_01": {
+    "hook": "Babylon’s own clay diary recording Cyrus’s astonishing rise—written far closer to events than Herodotus."
+  },
+  "op_02": {
+    "hook": "The legendary gold coin of King Croesus—lion facing bull—that transformed Mediterranean trade."
+  },
+  "op_03": {
+    "hook": "Cyrus’s famous 9-inch clay spin-doctor—winning Babylon by praising the city’s own god Marduk."
+  },
+  "op_04": {
+    "hook": "Darius’s famous “archer” gold coin—so powerful Spartans joked it drove them out of Asia."
+  },
+  "op_05": {
+    "hook": "Darius’s personal royal stamp declaring himself king in three languages beneath Ahuramazda’s wings."
+  },
+  "op_06": {
+    "hook": "Real bronze arrowheads recovered from the hill where Leonidas’s Spartans stood in 480 BC."
+  },
+  "oa_01": {
+    "hook": "The solid gold royal bone-chest at Vergina—marking the murder that put twenty-year-old Alexander on the throne."
+  },
+  "oa_02": {
+    "hook": "A scarred bronze cavalry helmet shaped like a sun-hat—built for clear vision in Companion charges."
+  },
+  "oa_03": {
+    "hook": "Tiny coloured stones freezing the terrified moment Darius III’s royal chariot turned to flee."
+  },
+  "oa_04": {
+    "hook": "Babylon’s star-gazers logged an eclipse—and casually scribbled the fall of Persia’s empire below it."
+  },
+  "oa_05": {
+    "hook": "Alexander portrayed with curving ram’s horns—proclaiming himself son of Zeus-Ammon."
+  },
+  "oa_06": {
+    "hook": "The edge of the known world: Alexander on horseback charging Porus’s towering war elephant."
+  },
+  "or_01": {
+    "hook": "Tiny bronze house for the dead—revealing the humble mud huts buried beneath Rome’s marble legends."
+  },
+  "or_02": {
+    "hook": "A towering Bronze-Age warrior crest marking the early chiefs fighting around Latium and Etruria."
+  },
+  "or_03": {
+    "hook": "Jet-black glossy pottery mimicking pricey silver—evidence of Etruscan luxury inside early Rome."
+  },
+  "or_04": {
+    "hook": "Rome’s oldest known Latin inscription—naming a “REGEI” (king) centuries before Livy wrote."
+  },
+  "or_05": {
+    "hook": "A stone naming “Publius Valerius”—the first real archaeological echo of a famous early Republican hero."
+  },
+  "or_06": {
+    "hook": "Rome’s hefty cast bronze coin linking two-faced Janus—whose temple doors meant peace—with naval might."
+  },
+  "oc_01": {
+    "hook": "Cleopatra’s father’s silver coin—struck while he borrowed millions from Roman bankers to keep his throne."
+  },
+  "oc_02": {
+    "hook": "The real contemporary face Cleopatra chose for her coins—far sharper than later Hollywood myths."
+  },
+  "oc_03": {
+    "hook": "Cleopatra’s dazzling dual image: crowned Egyptian goddess-queen backing her son Caesarion as pharaoh."
+  },
+  "oc_04": {
+    "hook": "Twin daggers and a cap of liberty celebrating Julius Caesar’s murder—shattering Cleopatra’s Rome plan."
+  },
+  "oc_05": {
+    "hook": "Solid bronze sea weapon built to smash enemy hulls—just like the showdown off Actium in 31 BC."
+  },
+  "oc_06": {
+    "hook": "“Egypt Captured”: Octavian’s victory coin turning Cleopatra’s rich kingdom into Rome’s personal grain farm."
   },
   "shoah_01": {
     "hook": "Three children under birch trees on a 1926 Vilna Yiddish magazine cover—before persecution began."

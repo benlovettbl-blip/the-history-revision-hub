@@ -12761,5 +12761,5447 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
         "text": "Global trade ran on silver like this—yet flooding Europe with coins spiked Spanish prices while draining bullion straight into foreign war loans."
       }
     ]
+  },
+  "cp_01": {
+    "audio": "/audio/museum_tours/cp_01.mp3?v=15c7dc60",
+    "durationSec": 45.92,
+    "voiceLabel": "British Male Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "The Ornate Initial G",
+        "startSec": 0,
+        "endSec": 12.98,
+        "scale": 2,
+        "originX": 25,
+        "originY": 18,
+        "spotlight": null,
+        "text": "Open this worn parchment leaf and a tall letter G pulls your eye straight to the words Godes feoh, God’s property, penned centuries before judges wore black robes."
+      },
+      {
+        "id": "b2",
+        "label": "Ranked Columns of Fines",
+        "startSec": 13.73,
+        "endSec": 25.17,
+        "scale": 1.9,
+        "originX": 48,
+        "originY": 44,
+        "spotlight": null,
+        "text": "Follow the dark lines down past bishop, priest, and deacon. Every rung on the ladder carries an exact Roman numeral fine to keep peace without building jails."
+      },
+      {
+        "id": "b3",
+        "label": "Marginal Notes From Centuries Later",
+        "startSec": 25.92,
+        "endSec": 36.61,
+        "scale": 2.1,
+        "originX": 84,
+        "originY": 40,
+        "spotlight": null,
+        "text": "Across that narrow right margin, later antiquaries scribbled tiny Latin notes, proving Norman monks and Tudor scholars both kept coming back to English custom."
+      },
+      {
+        "id": "b4",
+        "label": "Oldest Voice in English Law",
+        "startSec": 37.36,
+        "endSec": 45.4,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Before prisons or police patrols existed, justice meant calculating the exact silver price of keeping a village alive."
+      }
+    ]
+  },
+  "cp_02": {
+    "audio": "/audio/museum_tours/cp_02.mp3?v=96cf5689",
+    "durationSec": 45.64,
+    "voiceLabel": "British Female Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "The Bold Title Block",
+        "startSec": 0,
+        "endSec": 10.06,
+        "scale": 2,
+        "originX": 50,
+        "originY": 28,
+        "spotlight": null,
+        "text": "Sharp black woodcut lettering jumps off this title page in sixteen oh three, turning midnight village whispers into an official royal conversation."
+      },
+      {
+        "id": "b2",
+        "label": "The Monarch’s Signature Line",
+        "startSec": 10.81,
+        "endSec": 22.21,
+        "scale": 2.1,
+        "originX": 50,
+        "originY": 53,
+        "spotlight": null,
+        "text": "Slide halfway down to read the words High and mightie Prince James. When a reigning king puts his crown behind a belief, magistrates rarely dare doubt it."
+      },
+      {
+        "id": "b3",
+        "label": "London’s Cheap Print Trade",
+        "startSec": 22.96,
+        "endSec": 34.14,
+        "scale": 2,
+        "originX": 50,
+        "originY": 88,
+        "spotlight": null,
+        "text": "Right along the bottom foot, the London printer’s imprint dated sixteen oh three shows how quickly Scottish anxieties rode straight south into English parishes."
+      },
+      {
+        "id": "b4",
+        "label": "Words That Shaped Verdicts",
+        "startSec": 34.89,
+        "endSec": 45.12,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "A single palm-sized booklet brought royal fear to the courtroom door, setting the fuse for harsher laws and civil-war panics."
+      }
+    ]
+  },
+  "cp_03": {
+    "audio": "/audio/museum_tours/cp_03.mp3?v=fe285df1",
+    "durationSec": 42.14,
+    "voiceLabel": "Northern English Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Two Eras on One Masthead",
+        "startSec": 0,
+        "endSec": 9.57,
+        "scale": 2,
+        "originX": 50,
+        "originY": 16,
+        "spotlight": null,
+        "text": "Across the bold black banner, modern Police Gazette collides right beside medieval Hue and Cry, stamped beneath the royal lion and unicorn."
+      },
+      {
+        "id": "b2",
+        "label": "Saturday, August Six",
+        "startSec": 10.32,
+        "endSec": 19.95,
+        "scale": 2.1,
+        "originX": 50,
+        "originY": 30,
+        "spotlight": null,
+        "text": "Published in August eighteen thirty-one, issue three hundred and seventy-one shows Bow Street clerks still coordinating sheriffs across roads that lacked any uniformed beat."
+      },
+      {
+        "id": "b3",
+        "label": "Tiny Clues in Column Three",
+        "startSec": 20.7,
+        "endSec": 31.77,
+        "scale": 2,
+        "originX": 78,
+        "originY": 66,
+        "spotlight": null,
+        "text": "Scan down the horse-stealing notices for white heels, scars, and black tails. Careful description did the detective job long before cameras reached stations."
+      },
+      {
+        "id": "b4",
+        "label": "Policing Caught Mid-Turn",
+        "startSec": 32.52,
+        "endSec": 41.62,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Two whole years after Peel launched London’s force, tracking crime across Britain still leaned on cash bounties and crisp ink."
+      }
+    ]
+  },
+  "cp_04": {
+    "audio": "/audio/museum_tours/cp_04.mp3?v=5986a157",
+    "durationSec": 38.43,
+    "voiceLabel": "Modern British Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "The Silver Brunswick Star",
+        "startSec": 0,
+        "endSec": 8.35,
+        "scale": 2.2,
+        "originX": 48,
+        "originY": 56,
+        "spotlight": null,
+        "text": "Rays of gleaming white metal burst around the central ring, framing Queen Elizabeth’s cypher on a helmet pattern born way back in eighteen sixty-three."
+      },
+      {
+        "id": "b2",
+        "label": "Tall Cork & Dark Wool",
+        "startSec": 9.1,
+        "endSec": 18.37,
+        "scale": 1.85,
+        "originX": 50,
+        "originY": 32,
+        "spotlight": null,
+        "text": "Above the crown sits a tidy ventilated rose finial, lifting the officer’s silhouette cleanly above crowded pavements without steel rims or rifle brackets."
+      },
+      {
+        "id": "b3",
+        "label": "Calm Ribbon, Open Face",
+        "startSec": 19.12,
+        "endSec": 28.3,
+        "scale": 2,
+        "originX": 50,
+        "originY": 76,
+        "spotlight": null,
+        "text": "Notice that crisp chequered band running right along the dipped brim. Every detail broadcasts civic visibility rather than battlefield menace."
+      },
+      {
+        "id": "b4",
+        "label": "Consent in Silhouette",
+        "startSec": 29.05,
+        "endSec": 37.91,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Victorian Londoners worried uniformed officers meant soldiers on their streets, so this rounded dome quietly made the case for civilian trust."
+      }
+    ]
+  },
+  "cp_05": {
+    "audio": "/audio/museum_tours/cp_05.mp3?v=057f05bb",
+    "durationSec": 36.83,
+    "voiceLabel": "Modern British Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark_gallery",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "The Silver Finger Wheel",
+        "startSec": 0,
+        "endSec": 8.46,
+        "scale": 2.1,
+        "originX": 38,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Wait until you hear that metallic click in your head. Built from thick moulded Bakelite, this spinning chrome wheel put an exchange operator three pulls away."
+      },
+      {
+        "id": "b2",
+        "label": "Why Nine Sits Far Back",
+        "startSec": 9.21,
+        "endSec": 19.42,
+        "scale": 2.25,
+        "originX": 35,
+        "originY": 62,
+        "spotlight": null,
+        "text": "Slide round the lower finger holes near the stop bar. Engineers picked nine nine nine in 1937 so nobody bumped an emergency alert by accident, yet anyone could feel it in the dark."
+      },
+      {
+        "id": "b3",
+        "label": "The London Dialling Strip",
+        "startSec": 20.17,
+        "endSec": 29.58,
+        "scale": 2.1,
+        "originX": 40,
+        "originY": 85,
+        "spotlight": null,
+        "text": "Across the front plinth, the purple instruction plate reminds callers to drop zero one, charting how Britain’s growing phone grid linked millions of front rooms straight to station desks."
+      },
+      {
+        "id": "b4",
+        "label": "Distance Shrunk to Seconds",
+        "startSec": 30.33,
+        "endSec": 36.31,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Once an alarm took moments instead of a sprint down the road, expectations of rapid response shifted forever."
+      }
+    ]
+  },
+  "cp_06": {
+    "audio": "/audio/museum_tours/cp_06.mp3?v=1b61992a",
+    "durationSec": 43.71,
+    "voiceLabel": "Scottish Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark_gallery",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Red Fronts, Black Backs",
+        "startSec": 0,
+        "endSec": 10.1,
+        "scale": 2,
+        "originX": 44,
+        "originY": 42,
+        "spotlight": null,
+        "text": "A single stripe of bright red cuts diagonally across Whitechapel High Street, while hard solid black blocks crowd right behind Christ Church yards away."
+      },
+      {
+        "id": "b2",
+        "label": "Dark Blue Side Lanes",
+        "startSec": 10.85,
+        "endSec": 22.5,
+        "scale": 2.05,
+        "originX": 66,
+        "originY": 56,
+        "spotlight": null,
+        "text": "Every dark blue rectangle east of Osborn Street marks chronic hardship logged door by door as investigators walked alongside H Division constables in eighteen eighty-nine."
+      },
+      {
+        "id": "b3",
+        "label": "Spitalfields to Aldgate",
+        "startSec": 23.25,
+        "endSec": 32.97,
+        "scale": 1.9,
+        "originX": 24,
+        "originY": 22,
+        "spotlight": null,
+        "text": "Swing north to Spitalfields Market and the colour patches tighten into narrow alleys with zero straight sightlines, explaining why night beats felt almost impossible to cover."
+      },
+      {
+        "id": "b4",
+        "label": "Evidence With a Bias",
+        "startSec": 33.72,
+        "endSec": 43.19,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Hard Victorian data overturned simple newspaper panic, yet even this black ink judged desperate families right beside violent offenders."
+      }
+    ]
+  },
+  "aw_01": {
+    "audio": "/audio/museum_tours/aw_01.mp3?v=e4e5e1f1",
+    "durationSec": 47.11,
+    "voiceLabel": "British Female Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Certificate Number One",
+        "startSec": 0,
+        "endSec": 11.77,
+        "scale": 2.1,
+        "originX": 16,
+        "originY": 32,
+        "spotlight": null,
+        "text": "Bold cursive ink reads simply No. 1, dated January twenty, eighteen sixty-eight at Brownville, Nebraska, sealing America’s very first federal Homestead claim."
+      },
+      {
+        "id": "b2",
+        "label": "One Hundred and Sixty Acres",
+        "startSec": 12.52,
+        "endSec": 23.6,
+        "scale": 2,
+        "originX": 56,
+        "originY": 58,
+        "spotlight": null,
+        "text": "Run across the handwritten middle lines to spot the magic figure: one hundred and sixty acres carved neatly into Section twenty-six, Township four North."
+      },
+      {
+        "id": "b3",
+        "label": "Six Years From Act to Deed",
+        "startSec": 24.35,
+        "endSec": 37.24,
+        "scale": 2,
+        "originX": 68,
+        "originY": 28,
+        "spotlight": null,
+        "text": "Above the bold black heading, the gap from May eighteen sixty-two to January sixty-eight records years of drought, grasshoppers, and hard sod-busting before Uncle Sam signed."
+      },
+      {
+        "id": "b4",
+        "label": "Rectangles Over Open Grass",
+        "startSec": 37.99,
+        "endSec": 46.59,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Clean surveyors’ geometry turned ancestral Indigenous hunting country into private family plots with a single stroke of ink."
+      }
+    ]
+  },
+  "aw_02": {
+    "audio": "/audio/museum_tours/aw_02.mp3?v=fbae78eb",
+    "durationSec": 36.77,
+    "voiceLabel": "Modern British Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Curved Iron Initials",
+        "startSec": 0,
+        "endSec": 8.69,
+        "scale": 2,
+        "originX": 25,
+        "originY": 45,
+        "spotlight": null,
+        "text": "Thick forged hooks and sharp angles jut off these blackened handles, hammered tough enough to glow cherry-red inside prairie campfire embers without warping."
+      },
+      {
+        "id": "b2",
+        "label": "Long Rods for Safety",
+        "startSec": 9.44,
+        "endSec": 19.19,
+        "scale": 1.9,
+        "originX": 62,
+        "originY": 35,
+        "spotlight": null,
+        "text": "Notice how far the metal shanks extend back from the C and K stamps, keeping a cowboy’s gloves well clear of flaring heat and kicking longhorn hooves."
+      },
+      {
+        "id": "b3",
+        "label": "Proof on Shared Grass",
+        "startSec": 19.94,
+        "endSec": 28.87,
+        "scale": 1.85,
+        "originX": 78,
+        "originY": 55,
+        "spotlight": null,
+        "text": "Before wire sealed the Plains, county brand books turned scorched leather patterns into binding courtroom ownership across thousands of wild miles."
+      },
+      {
+        "id": "b4",
+        "label": "Fires Before Fences",
+        "startSec": 29.62,
+        "endSec": 36.25,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "When land held no walls, identity lived directly on the animals wandering between Texas pastures and Kansas rails."
+      }
+    ]
+  },
+  "aw_03": {
+    "audio": "/audio/museum_tours/aw_03.mp3?v=c59cf537",
+    "durationSec": 39.89,
+    "voiceLabel": "Scottish Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Faint Ruled Office Lines",
+        "startSec": 0,
+        "endSec": 11.16,
+        "scale": 2,
+        "originX": 52,
+        "originY": 48,
+        "spotlight": null,
+        "text": "Behind the galloping horses run pale blue horizontal lines pulled straight out of a United States Army ledger book, repurposed when buffalo hides were stripped away."
+      },
+      {
+        "id": "b2",
+        "label": "The Artist’s Name Glyph",
+        "startSec": 11.91,
+        "endSec": 21.63,
+        "scale": 2.35,
+        "originX": 74,
+        "originY": 22,
+        "spotlight": null,
+        "text": "Follow the crisp vertical thread rising above that white horse’s rider to a tiny sketched wolf, Howling Wolf signing his Cheyenne witness name straight on the page."
+      },
+      {
+        "id": "b3",
+        "label": "Lines of Incoming Fire",
+        "startSec": 22.38,
+        "endSec": 31.69,
+        "scale": 1.95,
+        "originX": 16,
+        "originY": 48,
+        "spotlight": null,
+        "text": "Down the far left border, dark rifle flashes streak hard toward mounted defenders holding shields, reversing the triumphal story told in Colorado newspapers."
+      },
+      {
+        "id": "b4",
+        "label": "Memory Kept on Enemy Paper",
+        "startSec": 32.44,
+        "endSec": 39.37,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "An army clerk’s blank account sheet survived as an unbreakable Cheyenne testimony of what happened at Sand Creek."
+      }
+    ]
+  },
+  "aw_04": {
+    "audio": "/audio/museum_tours/aw_04.mp3?v=f483e575",
+    "durationSec": 41.15,
+    "voiceLabel": "Northern English Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Clean Ink Blueprint",
+        "startSec": 0,
+        "endSec": 9.38,
+        "scale": 1.9,
+        "originX": 50,
+        "originY": 16,
+        "spotlight": null,
+        "text": "Patent number one five seven, one two four lands on yellowed filing paper in November eighteen seventy-four, neat enough to disguise the storm it triggered west."
+      },
+      {
+        "id": "b2",
+        "label": "The Locking Twist",
+        "startSec": 10.13,
+        "endSec": 21.15,
+        "scale": 2.4,
+        "originX": 68,
+        "originY": 48,
+        "spotlight": null,
+        "text": "Zoom straight onto figure three at right, where one sharp metal spike sits wrapped and pinched between twin twisted steel strands so steers can never shove it aside."
+      },
+      {
+        "id": "b3",
+        "label": "Posts Without Forests",
+        "startSec": 21.9,
+        "endSec": 32.04,
+        "scale": 1.95,
+        "originX": 30,
+        "originY": 48,
+        "spotlight": null,
+        "text": "Down the long central post span, Joseph Glidden proved two spindly wooden stakes and light coils of wire could guard crops where timber fences cost fortunes."
+      },
+      {
+        "id": "b4",
+        "label": "Closing the Open Plains",
+        "startSec": 32.79,
+        "endSec": 40.63,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "That humble double twist fenced millions of acres, ending cattle trails and sealing treaty borders in rust and iron."
+      }
+    ]
+  },
+  "aw_05": {
+    "audio": "/audio/museum_tours/aw_05.mp3?v=194b4610",
+    "durationSec": 41.97,
+    "voiceLabel": "British Male Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Scratched Sheet-Iron Edges",
+        "startSec": 0,
+        "endSec": 10.93,
+        "scale": 1.9,
+        "originX": 48,
+        "originY": 20,
+        "spotlight": null,
+        "text": "Bent corners and pockmarked lacquer show this palm-sized plate travelled rough pockets after a twenty-five-cent camera snapped a teenager outside Fort Sumner in eighteen eighty."
+      },
+      {
+        "id": "b2",
+        "label": "The Backwards Rifle Mystery",
+        "startSec": 11.68,
+        "endSec": 22.35,
+        "scale": 2.2,
+        "originX": 32,
+        "originY": 64,
+        "spotlight": null,
+        "text": "Study the Winchester carbine resting against his right hand: its brass loading gate sits on the wrong side because cheap lens mirrors printed everything flipped left to right."
+      },
+      {
+        "id": "b3",
+        "label": "A Holster Turned Legend",
+        "startSec": 23.1,
+        "endSec": 33.51,
+        "scale": 2.1,
+        "originX": 58,
+        "originY": 48,
+        "spotlight": null,
+        "text": "That same flip shifted his revolver holster onto the left hip, feeding newspapers and dime novels a century of tall tales about a southpaw gunslinger."
+      },
+      {
+        "id": "b4",
+        "label": "Real Feuds Behind the Pose",
+        "startSec": 34.26,
+        "endSec": 41.45,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Strip away the wild myth and you see a young drifter swept inside corrupt New Mexico cattle politics."
+      }
+    ]
+  },
+  "aw_06": {
+    "audio": "/audio/museum_tours/aw_06.mp3?v=2ec68ba8",
+    "durationSec": 37.3,
+    "voiceLabel": "Modern British Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Hundreds of Curved Tracks",
+        "startSec": 0,
+        "endSec": 9.74,
+        "scale": 1.95,
+        "originX": 25,
+        "originY": 45,
+        "spotlight": null,
+        "text": "Every crisp C-shaped crescent marching down the left sheet records an iron-shod cavalry hoofprint, mapping troop size and direction with surveyor precision."
+      },
+      {
+        "id": "b2",
+        "label": "Three Stacked Encounters",
+        "startSec": 10.49,
+        "endSec": 19.31,
+        "scale": 1.95,
+        "originX": 74,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Move right across the seam to three rapid bands of painted motion as Lakota and Dakota riders drive uniformed troopers back from the Greasy Grass camp."
+      },
+      {
+        "id": "b3",
+        "label": "Drawn Five Years After",
+        "startSec": 20.06,
+        "endSec": 29.11,
+        "scale": 1.9,
+        "originX": 72,
+        "originY": 18,
+        "spotlight": null,
+        "text": "Miniconjou leader Red Horse produced forty-one sheets in eighteen eighty-one, five years after Custer’s fall near sacred Pahá Sápa, the Black Hills."
+      },
+      {
+        "id": "b4",
+        "label": "Triumph Beside Change",
+        "startSec": 29.86,
+        "endSec": 36.78,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Even as reservations shrank around his people, Red Horse kept the victory alive exactly as Lakota witnesses saw it."
+      }
+    ]
+  },
+  "mig_01": {
+    "audio": "/audio/museum_tours/mig_01.mp3?v=48a1d3df",
+    "durationSec": 48.57,
+    "voiceLabel": "British Male Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark_gallery",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Dragon-Head Brass Crest",
+        "startSec": 0,
+        "endSec": 12.19,
+        "scale": 2.15,
+        "originX": 38,
+        "originY": 36,
+        "spotlight": null,
+        "text": "Gleaming gilded bronze arches smoothly down into carved jaws above the eyes, signalling a wealthy Northumbrian lord walking York long before Danish sails appeared."
+      },
+      {
+        "id": "b2",
+        "label": "Latin Prayer Band",
+        "startSec": 12.94,
+        "endSec": 25.56,
+        "scale": 2.25,
+        "originX": 46,
+        "originY": 14,
+        "spotlight": null,
+        "text": "Trace the raised inscription strip arching straight over the riveted iron crown: Latin Christian prayers naming Oshere, showing northern literacy flourished in the eighth century."
+      },
+      {
+        "id": "b3",
+        "label": "Hinges & Mail Curtain",
+        "startSec": 26.31,
+        "endSec": 38.18,
+        "scale": 2,
+        "originX": 76,
+        "originY": 66,
+        "spotlight": null,
+        "text": "Fine iron rings hang intact behind the hinged cheek-plate, preserved astonishingly well for twelve centuries inside damp waterlogged earth down a Coppergate well."
+      },
+      {
+        "id": "b4",
+        "label": "A Thriving City Waiting",
+        "startSec": 38.93,
+        "endSec": 48.05,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Vikings did not build Jorvik on empty ground; they stepped straight into a skilled, literate city and fused two worlds."
+      }
+    ]
+  },
+  "mig_02": {
+    "audio": "/audio/museum_tours/mig_02.mp3?v=77513b2e",
+    "durationSec": 43.74,
+    "voiceLabel": "Scottish Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark_gallery",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "The Frankish Silver Cup",
+        "startSec": 0,
+        "endSec": 10.08,
+        "scale": 2.1,
+        "originX": 45,
+        "originY": 36,
+        "spotlight": null,
+        "text": "Right at the centre sits a gilded bowl hammered far away in northern France, still packed tightly with Yorkshire clay and hundreds of buried silver pieces."
+      },
+      {
+        "id": "b2",
+        "label": "Chopped Hack-Silver Bars",
+        "startSec": 10.83,
+        "endSec": 22.68,
+        "scale": 2,
+        "originX": 58,
+        "originY": 70,
+        "spotlight": null,
+        "text": "Spread across the dark felt lie blunt ingots and snipped arm-rings. Norse traders sliced fine metal to exact weight on folding pocket scales rather than counting faces."
+      },
+      {
+        "id": "b3",
+        "label": "Coins From Three Continents",
+        "startSec": 23.43,
+        "endSec": 34.21,
+        "scale": 2.15,
+        "originX": 80,
+        "originY": 82,
+        "spotlight": null,
+        "text": "Those small gleaming rounds lower right travelled out of mints across York, Ireland, Russia, and Baghdad, linking Yorkshire farms to distant desert markets."
+      },
+      {
+        "id": "b4",
+        "label": "Britain Plugged Into Eurasia",
+        "startSec": 34.96,
+        "endSec": 43.22,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Long before steamships or cables, silver buried in a Yorkshire field proved migration tied this island to the wider world."
+      }
+    ]
+  },
+  "mig_03": {
+    "audio": "/audio/museum_tours/mig_03.mp3?v=4a062e38",
+    "durationSec": 46.43,
+    "voiceLabel": "British Female Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Ghostly Damask Ground",
+        "startSec": 0,
+        "endSec": 11.28,
+        "scale": 2.05,
+        "originX": 38,
+        "originY": 58,
+        "spotlight": null,
+        "text": "Catching the light beneath coloured petals, faint pale ferns rise inside the cream silk weave itself, demanding tireless attention across wide attic looms."
+      },
+      {
+        "id": "b2",
+        "label": "Coral & Gold Brocade Sprays",
+        "startSec": 12.03,
+        "endSec": 21.98,
+        "scale": 2.15,
+        "originX": 58,
+        "originY": 22,
+        "spotlight": null,
+        "text": "Bright coral, amber, and deep green threads bloom cleanly above the ground, pairing French Huguenot loom craft with English botanical drawing."
+      },
+      {
+        "id": "b3",
+        "label": "Attic Daylight Craft",
+        "startSec": 22.73,
+        "endSec": 36.36,
+        "scale": 1.9,
+        "originX": 72,
+        "originY": 72,
+        "spotlight": null,
+        "text": "Woven around seventeen forty-five inside tall wide-windowed houses near Fournier Street, cloth like this turned former refugees into pillars of London luxury trade."
+      },
+      {
+        "id": "b4",
+        "label": "Skill Outlasting Friction",
+        "startSec": 37.11,
+        "endSec": 45.91,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Initial fear from rival London weavers soon faded once shared apprenticeships carried Spitalfields silk around the Atlantic."
+      }
+    ]
+  },
+  "mig_04": {
+    "audio": "/audio/museum_tours/mig_04.mp3?v=6c1f9b4e",
+    "durationSec": 40.22,
+    "voiceLabel": "Modern British Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "The Typed Ship Header",
+        "startSec": 0,
+        "endSec": 8.76,
+        "scale": 2,
+        "originX": 36,
+        "originY": 16,
+        "spotlight": null,
+        "text": "Purple carbon type announces M.V. Empire Windrush, inked beside Tilbury as the port of arrival after weeks steaming east across the Atlantic."
+      },
+      {
+        "id": "b2",
+        "label": "The 22 June 1948 Stamp",
+        "startSec": 9.51,
+        "endSec": 20.72,
+        "scale": 2.15,
+        "originX": 74,
+        "originY": 28,
+        "spotlight": null,
+        "text": "Right over the column border lands a round London Immigration Officer seal: twenty-two June 1948, logging British citizens entering under the brand-new Nationality Act."
+      },
+      {
+        "id": "b3",
+        "label": "Hidden Family Totals",
+        "startSec": 21.47,
+        "endSec": 32.18,
+        "scale": 2.2,
+        "originX": 78,
+        "originY": 90,
+        "spotlight": null,
+        "text": "Follow the bottom rule to crisp handwritten numbers counting accompanied spouses, women, children, and infants—quietly challenging stories that only young men stepped ashore."
+      },
+      {
+        "id": "b4",
+        "label": "Ink Versus Everyday Welcome",
+        "startSec": 32.93,
+        "endSec": 39.7,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Official shipping paper promised equal standing, yet many passengers soon met locked doors across post-war London streets."
+      }
+    ]
+  },
+  "mig_05": {
+    "audio": "/audio/museum_tours/mig_05.mp3?v=ce83a19f",
+    "durationSec": 39.07,
+    "voiceLabel": "Northern English Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Punk-Era Pink & Black",
+        "startSec": 0,
+        "endSec": 10.84,
+        "scale": 1.95,
+        "originX": 50,
+        "originY": 48,
+        "spotlight": null,
+        "text": "Sharp graphic contrast hits immediately: a stark tilted star cutting across bold pink enamel, stamped cheaply so any teenager could afford one on pocket money."
+      },
+      {
+        "id": "b2",
+        "label": "Three Unmistakable Words",
+        "startSec": 11.59,
+        "endSec": 21.63,
+        "scale": 2.15,
+        "originX": 48,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Stacked right across the centre sits a clear challenge to late-1970s National Front marches—built out of shared gigs pairing punk guitars with reggae bands."
+      },
+      {
+        "id": "b3",
+        "label": "Scuffed From Real Jackets",
+        "startSec": 22.38,
+        "endSec": 30.73,
+        "scale": 2,
+        "originX": 76,
+        "originY": 22,
+        "spotlight": null,
+        "text": "Tiny surface scratches along the rim show it belonged on denim lapels, riding crowded night buses home from Victoria Park and local youth clubs."
+      },
+      {
+        "id": "b4",
+        "label": "Solidarity Worn in Public",
+        "startSec": 31.48,
+        "endSec": 38.55,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Grassroots music pushed back faster than Westminster speeches, helping shape a louder, prouder multicultural Britain."
+      }
+    ]
+  },
+  "mig_06": {
+    "audio": "/audio/museum_tours/mig_06.mp3?v=206e8b0e",
+    "durationSec": 39.88,
+    "voiceLabel": "Modern British Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Headline Across the Top",
+        "startSec": 0,
+        "endSec": 9.6,
+        "scale": 2,
+        "originX": 50,
+        "originY": 10,
+        "spotlight": null,
+        "text": "Cut-and-paste stencil type shouts straight across cheap duplicated paper: We Demand Justice for the Mangrove 9, rallying ordinary Londoners outside court."
+      },
+      {
+        "id": "b2",
+        "label": "Hand-Lettered Street Placards",
+        "startSec": 10.35,
+        "endSec": 20.09,
+        "scale": 2.25,
+        "originX": 66,
+        "originY": 28,
+        "spotlight": null,
+        "text": "Pause on those handmade protest boards lifted beside the Old Bailey steps. Every word speaks plainly from a community tired of repeated police raids."
+      },
+      {
+        "id": "b3",
+        "label": "Dated Inside State Files",
+        "startSec": 20.84,
+        "endSec": 31.07,
+        "scale": 2.1,
+        "originX": 80,
+        "originY": 91,
+        "spotlight": null,
+        "text": "Along the lower right box sits ten December 1971, published by the Black Panther Movement and kept inside police surveillance folders for future historians."
+      },
+      {
+        "id": "b4",
+        "label": "Voices That Changed the Law",
+        "startSec": 31.82,
+        "endSec": 39.36,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Fifty-five days later, acquittal forced an Old Bailey judge to admit racial hatred existed inside London policing."
+      }
+    ]
+  },
+  "warf_01": {
+    "audio": "/audio/museum_tours/warf_01.mp3?v=2540e24e",
+    "durationSec": 42.35,
+    "voiceLabel": "Scottish Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Six Tonnes of Iron Hoops",
+        "startSec": 0,
+        "endSec": 11.46,
+        "scale": 1.9,
+        "originX": 50,
+        "originY": 36,
+        "spotlight": null,
+        "text": "Running end to end across the dark breech, thick welded iron bands lock long staves tight like a giant blacksmith’s barrel forged in fourteen forty-nine."
+      },
+      {
+        "id": "b2",
+        "label": "Stepped Powder Chamber",
+        "startSec": 12.21,
+        "endSec": 22.42,
+        "scale": 2.15,
+        "originX": 20,
+        "originY": 38,
+        "spotlight": null,
+        "text": "Follow the narrower rear block where heavy black powder packed behind massive stone spheres, blasting rock straight into stubborn castle curtain walls."
+      },
+      {
+        "id": "b3",
+        "label": "Heavy Oak Carriage",
+        "startSec": 23.17,
+        "endSec": 33.69,
+        "scale": 1.95,
+        "originX": 52,
+        "originY": 70,
+        "spotlight": null,
+        "text": "Even sitting quiet above Edinburgh Castle today, stout spoked wheels remind you how many oxen strained to haul a single royal bombard over mud tracks."
+      },
+      {
+        "id": "b4",
+        "label": "Castles Lose Their Monopoly",
+        "startSec": 34.44,
+        "endSec": 41.83,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Only monarchs could afford monster guns like this, quietly tipping medieval power away from barons and toward the Crown."
+      }
+    ]
+  },
+  "warf_02": {
+    "audio": "/audio/museum_tours/warf_02.mp3?v=22c01902",
+    "durationSec": 42.53,
+    "voiceLabel": "British Male Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Fifty-Five Millimetres of Iron",
+        "startSec": 0,
+        "endSec": 11.59,
+        "scale": 1.95,
+        "originX": 46,
+        "originY": 36,
+        "spotlight": null,
+        "text": "Measured right alongside that metric scale, this rusted iron needle stretches barely the length of a thumb—yet powered medieval England’s deadliest battlefield volley."
+      },
+      {
+        "id": "b2",
+        "label": "The Tapered Piercing Tip",
+        "startSec": 12.34,
+        "endSec": 24.29,
+        "scale": 2.25,
+        "originX": 58,
+        "originY": 22,
+        "spotlight": null,
+        "text": "Follow the sleek diamond bevel narrowing cleanly to its point. Village blacksmiths shaped tips to slip straight through chainmail rings rather than slice wide flesh."
+      },
+      {
+        "id": "b3",
+        "label": "Hollow Ash-Shaft Socket",
+        "startSec": 25.04,
+        "endSec": 35.54,
+        "scale": 2.15,
+        "originX": 58,
+        "originY": 78,
+        "spotlight": null,
+        "text": "Lower down, the rolled iron neck gripped a straight wooden shaft glued tight in bulk, turning simple county taxes into barrels of ready arrows."
+      },
+      {
+        "id": "b4",
+        "label": "Common Hands, Royal Victory",
+        "startSec": 36.29,
+        "endSec": 42.01,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Expensive plate armour met its match in humble village iron hammered by the thousand."
+      }
+    ]
+  },
+  "warf_03": {
+    "audio": "/audio/museum_tours/warf_03.mp3?v=c2ddceff",
+    "durationSec": 38.51,
+    "voiceLabel": "Northern English Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Raised Central Ridge",
+        "startSec": 0,
+        "endSec": 9.01,
+        "scale": 2,
+        "originX": 50,
+        "originY": 46,
+        "spotlight": null,
+        "text": "Hammered right across the iron skull cap runs a stiff central seam built to deflect slashing cavalry swords sliding down during close chaotic charges."
+      },
+      {
+        "id": "b2",
+        "label": "Wide Flanged Neck Guard",
+        "startSec": 9.76,
+        "endSec": 18.88,
+        "scale": 2.15,
+        "originX": 84,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Spread flat behind the bowl, that curved iron tail shields the neck while keeping the soldier’s face completely open for clear sight and shouted orders."
+      },
+      {
+        "id": "b3",
+        "label": "Battle-Worn Survival",
+        "startSec": 19.63,
+        "endSec": 29.41,
+        "scale": 2.2,
+        "originX": 44,
+        "originY": 74,
+        "spotlight": null,
+        "text": "Jagged rust gaps along the side curve show centuries underground after England’s civil wars armed thousands of ordinary tradesmen in standardised kit."
+      },
+      {
+        "id": "b4",
+        "label": "Discipline Over Noble Plate",
+        "startSec": 30.16,
+        "endSec": 37.99,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Light, cheap, and mass-issued, helmets like this fitted an army promoted on skill rather than ancient family crests."
+      }
+    ]
+  },
+  "warf_04": {
+    "audio": "/audio/museum_tours/warf_04.mp3?v=8a18cd9e",
+    "durationSec": 37.15,
+    "voiceLabel": "Modern British Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark_gallery",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Interchangeable Industrial Craft",
+        "startSec": 0,
+        "endSec": 10,
+        "scale": 1.9,
+        "originX": 48,
+        "originY": 48,
+        "spotlight": null,
+        "text": "Three crisp steel bands clamp walnut stock to rifled barrel—stamped identically on steam machines at Enfield in eighteen fifty-three so broken parts swapped fast."
+      },
+      {
+        "id": "b2",
+        "label": "The Stepped Ladder Sight",
+        "startSec": 10.75,
+        "endSec": 20.83,
+        "scale": 2.35,
+        "originX": 60,
+        "originY": 42,
+        "spotlight": null,
+        "text": "Pause above the middle barrel on that raised notched leaf. Adjusting it let infantry aim conical spinning bullets past five hundred yards accurately."
+      },
+      {
+        "id": "b3",
+        "label": "Percussion Cap Lock",
+        "startSec": 21.58,
+        "endSec": 29.59,
+        "scale": 2.25,
+        "originX": 68,
+        "originY": 46,
+        "spotlight": null,
+        "text": "Back beside the curved trigger sits the compact percussion hammer, sparking reliably even when rain ruined older flintlock pans on Crimean ridges."
+      },
+      {
+        "id": "b4",
+        "label": "Rifles Ended Upright Lines",
+        "startSec": 30.34,
+        "endSec": 36.63,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Once factory barrels shot five times farther, standing shoulder to shoulder in bright coats became deadly history."
+      }
+    ]
+  },
+  "warf_05": {
+    "audio": "/audio/museum_tours/warf_05.mp3?v=f9e4011c",
+    "durationSec": 45.49,
+    "voiceLabel": "British Female Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Three Steel Transmitters",
+        "startSec": 0,
+        "endSec": 12.45,
+        "scale": 1.9,
+        "originX": 20,
+        "originY": 45,
+        "spotlight": null,
+        "text": "Rising stark across open Sussex grass, three soaring steel lattices threw invisible radio pulses across the English Channel long before any engine roared overhead."
+      },
+      {
+        "id": "b2",
+        "label": "Four Wooden Receiver Masts",
+        "startSec": 13.2,
+        "endSec": 24.33,
+        "scale": 2,
+        "originX": 78,
+        "originY": 62,
+        "spotlight": null,
+        "text": "Across the field stand four shorter wooden towers catching faint returning echoes, turning raw physics into range, height, and raid size inside darkened bunkers."
+      },
+      {
+        "id": "b3",
+        "label": "Low Hut Beneath the Masts",
+        "startSec": 25.08,
+        "endSec": 35.54,
+        "scale": 2.2,
+        "originX": 22,
+        "originY": 75,
+        "spotlight": null,
+        "text": "Tucked quietly beneath those cables worked young WAAF operators glued to flickering green screens, feeding real-time plots straight to Fighter Command tables."
+      },
+      {
+        "id": "b4",
+        "label": "Science on the Front Line",
+        "startSec": 36.29,
+        "endSec": 44.97,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "These silent steel frames never fired a bullet, yet buying vital warning minutes helped decide the Battle of Britain."
+      }
+    ]
+  },
+  "warf_06": {
+    "audio": "/audio/museum_tours/warf_06.mp3?v=f56137aa",
+    "durationSec": 38.09,
+    "voiceLabel": "Modern British Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark_gallery",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Bullseye 1109 Beside Middle Temple",
+        "startSec": 0,
+        "endSec": 9.7,
+        "scale": 2.05,
+        "originX": 84,
+        "originY": 62,
+        "spotlight": null,
+        "text": "Hard crimson rings lock tightly round Middle Temple Library near the Thames Embankment, stamped eleven oh nine to record an exact high-explosive strike."
+      },
+      {
+        "id": "b2",
+        "label": "Incident 1896 on Electra House",
+        "startSec": 10.45,
+        "endSec": 19.5,
+        "scale": 2.15,
+        "originX": 52,
+        "originY": 36,
+        "spotlight": null,
+        "text": "Just north across Temple Place, a second stamped circle pins V-weapon damage neatly over Electra House without letting a single hint reach wartime papers."
+      },
+      {
+        "id": "b3",
+        "label": "Hand-Tinted Yellow Ground",
+        "startSec": 20.25,
+        "endSec": 28.97,
+        "scale": 1.9,
+        "originX": 22,
+        "originY": 64,
+        "spotlight": null,
+        "text": "Notice the careful surveyor washes across every block along Arundel and Water streets, plotting rescue needs and post-war rebuilding plans street by street."
+      },
+      {
+        "id": "b4",
+        "label": "Truth Locked Beneath Censorship",
+        "startSec": 29.72,
+        "endSec": 37.57,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Public broadcasts spoke vaguely of southern towns while secret council ink recorded every shattered roof with quiet accuracy."
+      }
+    ]
+  },
+  "h8_01": {
+    "audio": "/audio/museum_tours/h8_01.mp3?v=29cc07fb",
+    "durationSec": 43.66,
+    "voiceLabel": "British Female Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Enthroned in Hammered Gold",
+        "startSec": 0,
+        "endSec": 11.12,
+        "scale": 2.05,
+        "originX": 26,
+        "originY": 45,
+        "spotlight": null,
+        "text": "Staring squarely out of twenty-three-carat gold, young Henry grips orb and sceptre beneath his canopy—worth an entire skilled craftsman’s month of wages."
+      },
+      {
+        "id": "b2",
+        "label": "Crowned Shield on Reverse",
+        "startSec": 11.87,
+        "endSec": 22.48,
+        "scale": 2.05,
+        "originX": 74,
+        "originY": 48,
+        "spotlight": null,
+        "text": "Flip across to the royal quartered shield mixing English lions and French lilies, advertising Tudor claims directly into foreign diplomats’ gloved palms."
+      },
+      {
+        "id": "b3",
+        "label": "Archaeology Scale Below",
+        "startSec": 23.23,
+        "endSec": 34.08,
+        "scale": 1.95,
+        "originX": 50,
+        "originY": 90,
+        "spotlight": null,
+        "text": "Against that neat Portable Antiquities ruler, the coin’s wide hammered rim catches the glare of an ambitious king desperate to rival Francis and Charles."
+      },
+      {
+        "id": "b4",
+        "label": "Early Wealth, Later Debasement",
+        "startSec": 34.83,
+        "endSec": 43.14,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Pure glittering gold began the reign in confidence, long before French war debts forced Henry to cheapen England’s silver."
+      }
+    ]
+  },
+  "h8_02": {
+    "audio": "/audio/museum_tours/h8_02.mp3?v=d397f85d",
+    "durationSec": 38.26,
+    "voiceLabel": "Northern English Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "The Wide Cardinal’s Hat",
+        "startSec": 0,
+        "endSec": 10.02,
+        "scale": 2.15,
+        "originX": 50,
+        "originY": 32,
+        "spotlight": null,
+        "text": "Crowned right inside red Tudor brick sits a wide tasseled papal hat, letting every passing ambassador know Thomas Wolsey spoke directly with Rome’s backing."
+      },
+      {
+        "id": "b2",
+        "label": "Italian Cherubs Framing Clay",
+        "startSec": 10.77,
+        "endSec": 20.94,
+        "scale": 2.05,
+        "originX": 40,
+        "originY": 56,
+        "spotlight": null,
+        "text": "Sculpted in warm Renaissance terracotta by Italian craftspeople, plump winged figures hoist Wolsey’s shield proudly above Hampton Court’s inner gatehouse."
+      },
+      {
+        "id": "b3",
+        "label": "Latin Motto Carved Below",
+        "startSec": 21.69,
+        "endSec": 30.46,
+        "scale": 2.2,
+        "originX": 50,
+        "originY": 74,
+        "spotlight": null,
+        "text": "Trace the weathered stone tablet proclaiming The Lord is my Helper—bold confidence from an Ipswich butcher’s son who climbed past ancient dukes."
+      },
+      {
+        "id": "b4",
+        "label": "Splendour That Bred Envy",
+        "startSec": 31.21,
+        "endSec": 37.74,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Grand palaces helped Wolsey dazzle Europe, yet stirred fierce noble resentment once the King’s annulment stalled."
+      }
+    ]
+  },
+  "h8_03": {
+    "audio": "/audio/museum_tours/h8_03.mp3?v=f982fe12",
+    "durationSec": 38.64,
+    "voiceLabel": "Modern British Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Sprawling Royal Ink",
+        "startSec": 0,
+        "endSec": 10.45,
+        "scale": 2,
+        "originX": 42,
+        "originY": 24,
+        "spotlight": null,
+        "text": "Heavy rushed Tudor cursive rushes straight across folded parchment without a clerk’s tidy neatness—Henry himself urging Anne to trust my lord cardinall."
+      },
+      {
+        "id": "b2",
+        "label": "Signed H. R. in Confidence",
+        "startSec": 11.2,
+        "endSec": 19.63,
+        "scale": 2.15,
+        "originX": 56,
+        "originY": 64,
+        "spotlight": null,
+        "text": "Midway down sits the sharp monogram H. R., written while Henry claimed pure conscience alone pushed him to end his marriage to Catherine."
+      },
+      {
+        "id": "b3",
+        "label": "The French Postscript Below",
+        "startSec": 20.38,
+        "endSec": 30.39,
+        "scale": 2.1,
+        "originX": 48,
+        "originY": 85,
+        "spotlight": null,
+        "text": "Right beneath the fold, the language switches abruptly to courtly French ending in a cryptic heart monogram—carried off quietly by papal spies to Rome."
+      },
+      {
+        "id": "b4",
+        "label": "Private Passion, Public Crisis",
+        "startSec": 31.14,
+        "endSec": 38.12,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Locked inside the Vatican library ever since, seventeen stolen letters tore away the mask behind the King’s Great Matter."
+      }
+    ]
+  },
+  "h8_04": {
+    "audio": "/audio/museum_tours/h8_04.mp3?v=4ea4d2f8",
+    "durationSec": 42.25,
+    "voiceLabel": "British Male Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark_gallery",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Enthroned Inside Golden V",
+        "startSec": 0,
+        "endSec": 12.26,
+        "scale": 2.15,
+        "originX": 22,
+        "originY": 42,
+        "spotlight": null,
+        "text": "Tucked cleanly inside a gilded letter V sits Henry VIII flanked by solemn councillors, stamping absolute royal authority onto a nationwide church audit."
+      },
+      {
+        "id": "b2",
+        "label": "Heraldic Beasts Along Top",
+        "startSec": 13.01,
+        "endSec": 22.76,
+        "scale": 2,
+        "originX": 56,
+        "originY": 16,
+        "spotlight": null,
+        "text": "Tudor roses, red dragons, and golden lions stride neatly along the upper railing, dressing hard tax-gathering inside regal spectacle."
+      },
+      {
+        "id": "b3",
+        "label": "Dense Latin Parish Tallies",
+        "startSec": 23.51,
+        "endSec": 33.18,
+        "scale": 2.05,
+        "originX": 64,
+        "originY": 52,
+        "spotlight": null,
+        "text": "Column after column beneath holds rents, wool tithes, and silver valuations gathered by Cromwell’s agents in a single whirlwind year."
+      },
+      {
+        "id": "b4",
+        "label": "Paperwork Before Demolition",
+        "startSec": 33.93,
+        "endSec": 41.73,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Before a single abbey roof tumbled, tidy clerks calculated every acre ready to enrich the Tudor Crown."
+      }
+    ]
+  },
+  "h8_05": {
+    "audio": "/audio/museum_tours/h8_05.mp3?v=851d27f7",
+    "durationSec": 41.92,
+    "voiceLabel": "Scottish Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "English Scripture Declared",
+        "startSec": 0,
+        "endSec": 10.47,
+        "scale": 2,
+        "originX": 50,
+        "originY": 36,
+        "spotlight": null,
+        "text": "Bold black letters set English front and centre across this fifteen thirty-five title page, carrying scripture out of locked Latin choirs into ordinary hands."
+      },
+      {
+        "id": "b2",
+        "label": "Henry Above Kneeling Bishops",
+        "startSec": 11.22,
+        "endSec": 21.69,
+        "scale": 2.25,
+        "originX": 50,
+        "originY": 82,
+        "spotlight": null,
+        "text": "Follow the ornate woodcut down to the base: there sits Henry VIII enthroned, passing the open Bible directly to kneeling bishops without Rome in sight."
+      },
+      {
+        "id": "b3",
+        "label": "Preaching Borders Both Sides",
+        "startSec": 22.44,
+        "endSec": 33.65,
+        "scale": 1.95,
+        "originX": 20,
+        "originY": 52,
+        "spotlight": null,
+        "text": "Side panels mirror ancient Moses and apostles teaching listening crowds—cleverly framing English supremacy as returning straight to early Christian truth."
+      },
+      {
+        "id": "b4",
+        "label": "A Book Henry Couldn’t Unopen",
+        "startSec": 34.4,
+        "endSec": 41.4,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Once printed English scripture reached parish lecterns, fierce arguments over faith spread well beyond the King’s control."
+      }
+    ]
+  },
+  "h8_06": {
+    "audio": "/audio/museum_tours/h8_06.mp3?v=4e59c3ef",
+    "durationSec": 33.88,
+    "voiceLabel": "Modern British Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Scalloped Heart Outline",
+        "startSec": 0,
+        "endSec": 8.14,
+        "scale": 2.05,
+        "originX": 26,
+        "originY": 46,
+        "spotlight": null,
+        "text": "Slightly bigger than a two-pound coin, this serrated green copper heart carries stamped rings evoking deep medieval devotion across northern parishes."
+      },
+      {
+        "id": "b2",
+        "label": "Thin Profile Edge-On",
+        "startSec": 8.89,
+        "endSec": 16.3,
+        "scale": 2.15,
+        "originX": 50,
+        "originY": 46,
+        "spotlight": null,
+        "text": "Turn it sideways in the middle shot to see how light and cheap the stamped sheet was, made for everyday farmers rather than noble chapels."
+      },
+      {
+        "id": "b3",
+        "label": "Reverse Pin Creases",
+        "startSec": 17.05,
+        "endSec": 26.25,
+        "scale": 2.05,
+        "originX": 78,
+        "originY": 48,
+        "spotlight": null,
+        "text": "Across the back lie faint fold creases from sewing onto cloaks and sleeves—just like banners hoisted during fifteen thirty-six’s Pilgrimage of Grace."
+      },
+      {
+        "id": "b4",
+        "label": "Devotion Turned Protest",
+        "startSec": 27,
+        "endSec": 33.36,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Ordinary northern families reached for familiar sacred metal to tell the King their local abbeys mattered deeply."
+      }
+    ]
+  },
+  "asn_01": {
+    "audio": "/audio/museum_tours/asn_01.mp3?v=f89cccb4",
+    "durationSec": 41.46,
+    "voiceLabel": "British Male Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "A Bearded King in Tiny Silver",
+        "startSec": 0,
+        "endSec": 10.62,
+        "scale": 2.1,
+        "originX": 28,
+        "originY": 46,
+        "spotlight": null,
+        "text": "No bigger than a five-pence piece, this gleaming coin holds a sharp profile of Edward the Confessor squeezed neatly inside an outer Latin ring."
+      },
+      {
+        "id": "b2",
+        "label": "The Four-Sided Reverse Cross",
+        "startSec": 11.37,
+        "endSec": 22.07,
+        "scale": 2.15,
+        "originX": 74,
+        "originY": 46,
+        "spotlight": null,
+        "text": "Turn across to the stamped back where the moneyer’s name and borough town encircle four neat angles—guaranteeing honest weight across every English market."
+      },
+      {
+        "id": "b3",
+        "label": "Why Conquerors Kept It",
+        "startSec": 22.82,
+        "endSec": 33.23,
+        "scale": 2,
+        "originX": 50,
+        "originY": 85,
+        "spotlight": null,
+        "text": "Set against a modern museum scale, pure pre-Conquest silver explains why Normandy’s Duke wanted England’s rich tax machinery intact instead of smashed."
+      },
+      {
+        "id": "b4",
+        "label": "A Prize Worth Invading For",
+        "startSec": 33.98,
+        "endSec": 40.94,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Reliable pocket silver built the wealthy kingdom that made ten sixty-six Europe’s biggest gamble."
+      }
+    ]
+  },
+  "asn_02": {
+    "audio": "/audio/museum_tours/asn_02.mp3?v=f83a3508",
+    "durationSec": 35.16,
+    "voiceLabel": "Northern English Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark_gallery",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Sloped Iron Cone",
+        "startSec": 0,
+        "endSec": 8.4,
+        "scale": 1.95,
+        "originX": 50,
+        "originY": 32,
+        "spotlight": null,
+        "text": "Rising cleanly to a rounded point, this dark riveted dome forced overhead sword blades to glance sideways instead of biting straight down."
+      },
+      {
+        "id": "b2",
+        "label": "The Narrow Nose Guard",
+        "startSec": 9.15,
+        "endSec": 17.79,
+        "scale": 2.2,
+        "originX": 50,
+        "originY": 66,
+        "spotlight": null,
+        "text": "Dropping dead centre hangs the flat iron nasal bar—built just wide enough to block a wild slash without blinding the fighter behind it."
+      },
+      {
+        "id": "b3",
+        "label": "Rivet Bands & Straps",
+        "startSec": 18.54,
+        "endSec": 25.66,
+        "scale": 2.05,
+        "originX": 50,
+        "originY": 52,
+        "spotlight": null,
+        "text": "Twin lines of battered iron pins fasten curved steel plates along the rim where leather cheek ties once held the helmet firm."
+      },
+      {
+        "id": "b4",
+        "label": "One Silhouette, Two Sides",
+        "startSec": 26.41,
+        "endSec": 34.64,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "At Hastings, Englishmen and Normans wore almost identical iron cones, forcing Duke William to lift his brow just to prove he lived."
+      }
+    ]
+  },
+  "asn_03": {
+    "audio": "/audio/museum_tours/asn_03.mp3?v=bbf53473",
+    "durationSec": 42.02,
+    "voiceLabel": "British Female Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Enthroned King of England",
+        "startSec": 0,
+        "endSec": 9.87,
+        "scale": 2,
+        "originX": 28,
+        "originY": 46,
+        "spotlight": null,
+        "text": "Across the left wax impression sits William calm on a cushioned throne, gripping sword and orb like an anointed lawful monarch."
+      },
+      {
+        "id": "b2",
+        "label": "Galloping Duke of Normandy",
+        "startSec": 10.62,
+        "endSec": 20.47,
+        "scale": 2,
+        "originX": 74,
+        "originY": 46,
+        "spotlight": null,
+        "text": "Flip directly across to the opposite side and the scene erupts: a helmeted knight spurring forward with lance banner streaming behind."
+      },
+      {
+        "id": "b3",
+        "label": "Two Titles Bound Together",
+        "startSec": 21.22,
+        "endSec": 32.14,
+        "scale": 1.95,
+        "originX": 50,
+        "originY": 16,
+        "spotlight": null,
+        "text": "Tight Latin rings tie both roles around one ruler—broadcasting cross-Channel power onto royal charters reaching shire halls from York to Rouen."
+      },
+      {
+        "id": "b4",
+        "label": "Lawful Crown and Sword",
+        "startSec": 32.89,
+        "endSec": 41.5,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Every hanging wax disc reminded English subjects that conquest and royal legitimacy now arrived side by side."
+      }
+    ]
+  },
+  "asn_04": {
+    "audio": "/audio/museum_tours/asn_04.mp3?v=57cabfcb",
+    "durationSec": 33.47,
+    "voiceLabel": "Modern British Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark_gallery",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Thick Iron Strapping",
+        "startSec": 0,
+        "endSec": 8.5,
+        "scale": 1.95,
+        "originX": 50,
+        "originY": 40,
+        "spotlight": null,
+        "text": "Dark hammered bands crisscross solid oak planks tight as castle doors, built solely to guard parchment tax rolls priceless to the Crown."
+      },
+      {
+        "id": "b2",
+        "label": "Three Separate Keyholes",
+        "startSec": 9.25,
+        "endSec": 16.51,
+        "scale": 2.25,
+        "originX": 50,
+        "originY": 56,
+        "spotlight": null,
+        "text": "Drop down to the heavy front locks. Three different officials each kept one key, ensuring nobody altered land claims behind closed doors."
+      },
+      {
+        "id": "b3",
+        "label": "Heavy Carrying Rings",
+        "startSec": 17.26,
+        "endSec": 24.18,
+        "scale": 2.05,
+        "originX": 20,
+        "originY": 62,
+        "spotlight": null,
+        "text": "Side handles bore the strain whenever royal clerks hauled Great and Little Domesday out along muddy roads with the travelling court."
+      },
+      {
+        "id": "b4",
+        "label": "Power Locked in Timber",
+        "startSec": 24.93,
+        "endSec": 32.95,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "That stern oak box treated land records like crown jewels, because taxes and loyalty depended on every word inside."
+      }
+    ]
+  },
+  "asn_05": {
+    "audio": "/audio/museum_tours/asn_05.mp3?v=766357cb",
+    "durationSec": 38.44,
+    "voiceLabel": "Scottish Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Scarlet-Rubricated Heading",
+        "startSec": 0,
+        "endSec": 9.05,
+        "scale": 2.1,
+        "originX": 50,
+        "originY": 12,
+        "spotlight": null,
+        "text": "Bright red letters across the top margin announce the shire in an instant, letting clerks locate every lord’s holdings across England without flipping blindly."
+      },
+      {
+        "id": "b2",
+        "label": "Struck-Through Old Owners",
+        "startSec": 9.8,
+        "endSec": 20.36,
+        "scale": 2.15,
+        "originX": 30,
+        "originY": 46,
+        "spotlight": null,
+        "text": "Red horizontal lines slash neatly across pre-Conquest English names, tracking precisely which estates jumped into Norman hands between ten sixty-six and ten eighty-six."
+      },
+      {
+        "id": "b3",
+        "label": "Two Tidy Columns of Value",
+        "startSec": 21.11,
+        "endSec": 30.03,
+        "scale": 2,
+        "originX": 74,
+        "originY": 56,
+        "spotlight": null,
+        "text": "Down both ruled ink columns march ploughs, mills, woods, and shilling rents—recording cold cash power faster than any chronicler ever managed."
+      },
+      {
+        "id": "b4",
+        "label": "England Counted Without Mercy",
+        "startSec": 30.78,
+        "endSec": 37.92,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Even without mentioning battle blood, neat sheepskin columns exposed the total takeover of English land."
+      }
+    ]
+  },
+  "asn_06": {
+    "audio": "/audio/museum_tours/asn_06.mp3?v=d784da22",
+    "durationSec": 38.96,
+    "voiceLabel": "Modern British Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark_gallery",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Wide-Eyed Carved Tension",
+        "startSec": 0,
+        "endSec": 10.17,
+        "scale": 2.15,
+        "originX": 48,
+        "originY": 28,
+        "spotlight": null,
+        "text": "Carved neatly from glossy walrus ivory, this miniature twelfth-century defender stares straight ahead beneath a ribbed conical helmet just like Hastings."
+      },
+      {
+        "id": "b2",
+        "label": "Biting the Shield Rim",
+        "startSec": 10.92,
+        "endSec": 19.98,
+        "scale": 2.2,
+        "originX": 48,
+        "originY": 54,
+        "spotlight": null,
+        "text": "Peer closely at those clenched teeth gnawing straight onto his kite shield top—a classic Norse berserker motif echoing across North Sea tales."
+      },
+      {
+        "id": "b3",
+        "label": "Ivory From Arctic Waters",
+        "startSec": 20.73,
+        "endSec": 30.2,
+        "scale": 2,
+        "originX": 52,
+        "originY": 82,
+        "spotlight": null,
+        "text": "Found buried on the Scottish Isle of Lewis, tusk probably shipped south from Greenland via Norwegian workshops proves Britain sat inside northern sea lanes."
+      },
+      {
+        "id": "b4",
+        "label": "Cross-Channel Meets North Sea",
+        "startSec": 30.95,
+        "endSec": 38.44,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Norman kings pulled England into France while ivory gaming pieces remembered a wider Scandinavian ocean world."
+      }
+    ]
+  },
+  "rsu_01": {
+    "audio": "/audio/museum_tours/rsu_01.mp3?v=e1f6a0c3",
+    "durationSec": 40.97,
+    "voiceLabel": "British Male Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "The Bold Cyrillic Masthead",
+        "startSec": 0,
+        "endSec": 10.59,
+        "scale": 2,
+        "originX": 50,
+        "originY": 12,
+        "spotlight": null,
+        "text": "Dense black newsprint rushes off Petrograd presses in October 1917, broadcasting the brand-new Soviet decree within hours of the Winter Palace takeover."
+      },
+      {
+        "id": "b2",
+        "label": "Land Handed to Peasants",
+        "startSec": 11.34,
+        "endSec": 20.19,
+        "scale": 2.05,
+        "originX": 30,
+        "originY": 46,
+        "spotlight": null,
+        "text": "Column after column strips grand estates from nobles, landlords, and churches without paying a single kopeck back to former owners."
+      },
+      {
+        "id": "b3",
+        "label": "Thin Cheap War Paper",
+        "startSec": 20.94,
+        "endSec": 31.53,
+        "scale": 1.95,
+        "originX": 74,
+        "originY": 72,
+        "spotlight": null,
+        "text": "Notice the crowded cramped type leaving zero wasted margin. Revolutionary pamphlets spread fast down railway platforms straight into weary peasant trenches."
+      },
+      {
+        "id": "b4",
+        "label": "Promises That Built Power",
+        "startSec": 32.28,
+        "endSec": 40.45,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Handing land straight to villagers won urgent support overnight, years before forced collectivisation reversed that promise."
+      }
+    ]
+  },
+  "rsu_02": {
+    "audio": "/audio/museum_tours/rsu_02.mp3?v=f3252a35",
+    "durationSec": 35.51,
+    "voiceLabel": "Modern British Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Two Shifting Banner Names",
+        "startSec": 0,
+        "endSec": 8.96,
+        "scale": 2,
+        "originX": 50,
+        "originY": 16,
+        "spotlight": null,
+        "text": "Side by side sit twin 1917 front pages, switching from Rabochii Put back to Pravda the moment Bolsheviks seized Petrograd presses."
+      },
+      {
+        "id": "b2",
+        "label": "Twenty-Kopeck Worker Copy",
+        "startSec": 9.71,
+        "endSec": 17.37,
+        "scale": 2.2,
+        "originX": 78,
+        "originY": 22,
+        "spotlight": null,
+        "text": "Right near the upper corner sits the tiny coin price designed to slip easily into factory overalls and muddy army greatcoats."
+      },
+      {
+        "id": "b3",
+        "label": "Shouting Peace, Bread, Land",
+        "startSec": 18.12,
+        "endSec": 26.64,
+        "scale": 2.05,
+        "originX": 50,
+        "originY": 56,
+        "spotlight": null,
+        "text": "Heavy stacked headlines stripped away complex theory into three raw survival words tired Russians desperately wanted printed large."
+      },
+      {
+        "id": "b4",
+        "label": "Ink Ahead of Rifles",
+        "startSec": 27.39,
+        "endSec": 34.99,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Cheap daily sheets organised barracks before a shot rang out—soon replacing free rival papers under strict party censors."
+      }
+    ]
+  },
+  "rsu_03": {
+    "audio": "/audio/museum_tours/rsu_03.mp3?v=bb75640a",
+    "durationSec": 35.37,
+    "voiceLabel": "Northern English Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "The Accusing Finger",
+        "startSec": 0,
+        "endSec": 8.89,
+        "scale": 2.1,
+        "originX": 50,
+        "originY": 46,
+        "spotlight": null,
+        "text": "One stark finger stabs straight out of the crimson print, borrowing Britain’s wartime Kitchener glare to pin every viewer in place."
+      },
+      {
+        "id": "b2",
+        "label": "The Pointed Budenovka Cap",
+        "startSec": 9.64,
+        "endSec": 18.39,
+        "scale": 2.15,
+        "originX": 50,
+        "originY": 18,
+        "spotlight": null,
+        "text": "A bright red star gleams across his cloth cap, framing fierce brows built to communicate instantly on crowded village walls."
+      },
+      {
+        "id": "b3",
+        "label": "Smoking Factory Horizon",
+        "startSec": 19.14,
+        "endSec": 28.03,
+        "scale": 2,
+        "originX": 25,
+        "originY": 72,
+        "spotlight": null,
+        "text": "Behind his black greatcoat soar crimson chimneys pouring dark clouds, warning workers their fragile revolution stood surrounded by White armies."
+      },
+      {
+        "id": "b4",
+        "label": "Art Built for Illiterate Crowds",
+        "startSec": 28.78,
+        "endSec": 34.85,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Bold colour did the recruiting while Trotsky’s strict discipline and conscription kept Red ranks filled."
+      }
+    ]
+  },
+  "rsu_04": {
+    "audio": "/audio/museum_tours/rsu_04.mp3?v=ab7a6337",
+    "durationSec": 36.8,
+    "voiceLabel": "Scottish Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Woman in Red Headscarf",
+        "startSec": 0,
+        "endSec": 8.89,
+        "scale": 2.05,
+        "originX": 52,
+        "originY": 28,
+        "spotlight": null,
+        "text": "Bright eyes lock forward beneath a crisp crimson headscarf—turning an ordinary working woman into the proud face of Russia’s reading drive."
+      },
+      {
+        "id": "b2",
+        "label": "The Night-School Inset",
+        "startSec": 9.64,
+        "endSec": 18.61,
+        "scale": 2.15,
+        "originX": 24,
+        "originY": 72,
+        "spotlight": null,
+        "text": "Tucked quietly into the corner inset sit grown adults clustered round warm lamps learning letters after exhausting factory shifts."
+      },
+      {
+        "id": "b3",
+        "label": "Ten-Year Anniversary Stamp",
+        "startSec": 19.36,
+        "endSec": 28.68,
+        "scale": 2.1,
+        "originX": 78,
+        "originY": 84,
+        "spotlight": null,
+        "text": "Printed for the tenth anniversary of 1917, bold slogans treat spelling as a patriotic weapon powering new tractors and dynamos."
+      },
+      {
+        "id": "b4",
+        "label": "Learning Inside State Control",
+        "startSec": 29.43,
+        "endSec": 36.28,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Mass literacy genuinely opened doors, while ensuring every fresh reader encountered strictly Party-approved press."
+      }
+    ]
+  },
+  "rsu_05": {
+    "audio": "/audio/museum_tours/rsu_05.mp3?v=be2a0a5b",
+    "durationSec": 40.32,
+    "voiceLabel": "British Female Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "The Top-Hatted Puppeteer",
+        "startSec": 0,
+        "endSec": 9.3,
+        "scale": 2.05,
+        "originX": 72,
+        "originY": 26,
+        "spotlight": null,
+        "text": "High across the corner towers a golden capitalist in top hat pulling taut strings straight down into exhausted workers’ necks."
+      },
+      {
+        "id": "b2",
+        "label": "The Heavy Yellow Cross",
+        "startSec": 10.05,
+        "endSec": 19.63,
+        "scale": 2,
+        "originX": 44,
+        "originY": 62,
+        "spotlight": null,
+        "text": "Dragging chains along the lower border, bent labourers haul a giant glowing cross, reducing deep religious belief to harsh political mockery."
+      },
+      {
+        "id": "b3",
+        "label": "Sharp Graphic Attack",
+        "startSec": 20.38,
+        "endSec": 30.4,
+        "scale": 2.1,
+        "originX": 22,
+        "originY": 42,
+        "spotlight": null,
+        "text": "Dmitry Moor swapped noble soldiers for biting black satire—turning street walls into battlegrounds against churches, mosques, and village priests."
+      },
+      {
+        "id": "b4",
+        "label": "No Rival Loyalty Allowed",
+        "startSec": 31.15,
+        "endSec": 39.8,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Loud posters backed demolitions and arrests, yet never erased private faith quietly kept alive behind closed doors."
+      }
+    ]
+  },
+  "rsu_06": {
+    "audio": "/audio/museum_tours/rsu_06.mp3?v=d8a7f2c6",
+    "durationSec": 33.65,
+    "voiceLabel": "Modern British Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Towering Red Gatekeeper",
+        "startSec": 0,
+        "endSec": 7.73,
+        "scale": 2,
+        "originX": 42,
+        "originY": 36,
+        "spotlight": null,
+        "text": "Striding larger than life across the centre stands a fierce worker woman in crimson blocking shrinking caricatures from farm gates."
+      },
+      {
+        "id": "b2",
+        "label": "Gleaming Tractor Rows",
+        "startSec": 8.48,
+        "endSec": 15.79,
+        "scale": 2.1,
+        "originX": 76,
+        "originY": 54,
+        "spotlight": null,
+        "text": "Behind her stretch golden wheat fields and neat steel tractors—promising shiny abundance across brand-new collective farms."
+      },
+      {
+        "id": "b3",
+        "label": "Scapegoated Figures Below",
+        "startSec": 16.54,
+        "endSec": 24.82,
+        "scale": 2.1,
+        "originX": 24,
+        "originY": 74,
+        "spotlight": null,
+        "text": "Caricatures labelled kulaks and priests tumble away downward, framing terrified peasant farmers resisting quotas as dangerous traitors."
+      },
+      {
+        "id": "b4",
+        "label": "Bright Ink Over Starvation",
+        "startSec": 25.57,
+        "endSec": 33.13,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Behind upbeat tractor art lay forced grain seizures and the catastrophic nineteen-thirty-two to thirty-three Ukrainian famine."
+      }
+    ]
+  },
+  "usa19_01": {
+    "audio": "/audio/museum_tours/usa19_01.mp3?v=ffe1a676",
+    "durationSec": 30.65,
+    "voiceLabel": "Modern British Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Cable Straight Out of the Car",
+        "startSec": 0,
+        "endSec": 7.05,
+        "scale": 2.05,
+        "originX": 38,
+        "originY": 56,
+        "spotlight": null,
+        "text": "Follow that thick black wire snaking off a parked Ford engine straight through an open window into a rural picture house."
+      },
+      {
+        "id": "b2",
+        "label": "“A New Wonder!” Copy",
+        "startSec": 7.8,
+        "endSec": 15.21,
+        "scale": 2.1,
+        "originX": 50,
+        "originY": 16,
+        "spotlight": null,
+        "text": "Bold magazine headlines promise everyday Americans electricity, travel, and cinema magic from one affordable assembly-line machine."
+      },
+      {
+        "id": "b3",
+        "label": "Linked Boom Industries",
+        "startSec": 15.96,
+        "endSec": 22.59,
+        "scale": 1.95,
+        "originX": 72,
+        "originY": 62,
+        "spotlight": null,
+        "text": "Tyres, windscreens, petrol stations, and concrete highways all boomed outward from a single factory rolling cars out every ten seconds."
+      },
+      {
+        "id": "b4",
+        "label": "Roaring Optimism on Credit",
+        "startSec": 23.34,
+        "endSec": 30.13,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Bright advertising turned modern comfort into a national habit—even as farmers and miners slipped quietly outside the party."
+      }
+    ]
+  },
+  "usa19_02": {
+    "audio": "/audio/museum_tours/usa19_02.mp3?v=2f14774d",
+    "durationSec": 36.42,
+    "voiceLabel": "Northern English Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark_gallery",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Dented Copper Boiler",
+        "startSec": 0,
+        "endSec": 9.01,
+        "scale": 2,
+        "originX": 34,
+        "originY": 56,
+        "spotlight": null,
+        "text": "Smudged with soot and cellar grime, this simple hammered copper pot turned corn mash straight into illegal liquor overnight."
+      },
+      {
+        "id": "b2",
+        "label": "The Coiled Worm Pipe",
+        "startSec": 9.76,
+        "endSec": 17.86,
+        "scale": 2.1,
+        "originX": 72,
+        "originY": 52,
+        "spotlight": null,
+        "text": "Curving tubing beside the boiler cooled rising steam into fiery bootleg drops—cheap enough for backwoods barns across America."
+      },
+      {
+        "id": "b3",
+        "label": "One Outnumbered Agent",
+        "startSec": 18.61,
+        "endSec": 28.23,
+        "scale": 2,
+        "originX": 54,
+        "originY": 26,
+        "spotlight": null,
+        "text": "Holding a sample jar at Treasury headquarters, one quiet inspector captures a hopeless battle policing millions of thirsty citizens."
+      },
+      {
+        "id": "b4",
+        "label": "Law Outrun by Demand",
+        "startSec": 28.98,
+        "endSec": 35.9,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Smashing home stills never closed speakeasies; huge forbidden profits merely built brutal city gang empires instead."
+      }
+    ]
+  },
+  "usa19_03": {
+    "audio": "/audio/museum_tours/usa19_03.mp3?v=b7123870",
+    "durationSec": 36.83,
+    "voiceLabel": "British Female Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark_gallery",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Bolted Permanent Steel",
+        "startSec": 0,
+        "endSec": 9.99,
+        "scale": 2,
+        "originX": 50,
+        "originY": 36,
+        "spotlight": null,
+        "text": "Heavy dark brackets screw this weathered white sign straight into red station brick—zero temporary card, pure year-round law."
+      },
+      {
+        "id": "b2",
+        "label": "Three Blunt Words",
+        "startSec": 10.74,
+        "endSec": 19.02,
+        "scale": 2.15,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "No polite wording softens Colored Waiting Room, enforcing separate doors, benches, and water fountains under Jim Crow codes."
+      },
+      {
+        "id": "b3",
+        "label": "Beside Roaring Twenties Myths",
+        "startSec": 19.77,
+        "endSec": 27.6,
+        "scale": 1.95,
+        "originX": 30,
+        "originY": 74,
+        "spotlight": null,
+        "text": "Every depot sign like this helps explain why over a million Black Southerners packed suitcases north along the Great Migration."
+      },
+      {
+        "id": "b4",
+        "label": "Prosperity Divided by Law",
+        "startSec": 28.35,
+        "endSec": 36.31,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Even in America’s richest decade, equal opportunity stopped brutally short at segregated station doorways."
+      }
+    ]
+  },
+  "usa19_04": {
+    "audio": "/audio/museum_tours/usa19_04.mp3?v=0e324ff6",
+    "durationSec": 34.51,
+    "voiceLabel": "Scottish Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark_gallery",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Sea of Dark Hats",
+        "startSec": 0,
+        "endSec": 8.81,
+        "scale": 1.95,
+        "originX": 50,
+        "originY": 72,
+        "spotlight": null,
+        "text": "Shoulder to shoulder down the lower pavement jam hundreds of stunned brokers, clerks, and anxious savers staring upward in shock."
+      },
+      {
+        "id": "b2",
+        "label": "Stone Columns Above Panic",
+        "startSec": 9.56,
+        "endSec": 16.59,
+        "scale": 2,
+        "originX": 50,
+        "originY": 28,
+        "spotlight": null,
+        "text": "Solid classical pillars of the New York Exchange loom calm and unmoved while ticker tape erased billions inside."
+      },
+      {
+        "id": "b3",
+        "label": "Ripple Across Every State",
+        "startSec": 17.34,
+        "endSec": 25.87,
+        "scale": 1.95,
+        "originX": 22,
+        "originY": 54,
+        "spotlight": null,
+        "text": "Overstretched banks had loaned ordinary depositors’ cash straight onto speculative shares, tying corner shops instantly to Manhattan’s collapse."
+      },
+      {
+        "id": "b4",
+        "label": "One Street, Global Ruin",
+        "startSec": 26.62,
+        "endSec": 33.99,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Within months, panicked queues outside that Exchange turned into breadlines stretching right across the industrial world."
+      }
+    ]
+  },
+  "usa19_05": {
+    "audio": "/audio/museum_tours/usa19_05.mp3?v=9bac576f",
+    "durationSec": 37.88,
+    "voiceLabel": "British Male Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Cogwheel and Lightning",
+        "startSec": 0,
+        "endSec": 8.06,
+        "scale": 2.1,
+        "originX": 50,
+        "originY": 48,
+        "spotlight": null,
+        "text": "Electric blue ink shows an eagle gripping industrial iron cogs in one talon and crackling lightning in the other."
+      },
+      {
+        "id": "b2",
+        "label": "“We Do Our Part” Pledge",
+        "startSec": 8.81,
+        "endSec": 18.1,
+        "scale": 2.15,
+        "originX": 50,
+        "originY": 78,
+        "spotlight": null,
+        "text": "Stamped proudly across flour sacks and shop glass, those four words turned fair wages and shorter hours into a patriotic badge."
+      },
+      {
+        "id": "b3",
+        "label": "Voluntary Yet Fierce",
+        "startSec": 18.85,
+        "endSec": 29.65,
+        "scale": 2,
+        "originX": 50,
+        "originY": 20,
+        "spotlight": null,
+        "text": "Zero troops shut missing shops down; public parades and buyer pressure rallied millions until the Supreme Court struck codes out in 1935."
+      },
+      {
+        "id": "b4",
+        "label": "Hope Meets the Constitution",
+        "startSec": 30.4,
+        "endSec": 37.36,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "The Blue Eagle captured New Deal energy fast, and exposed how bitterly critics battled federal power."
+      }
+    ]
+  },
+  "usa19_06": {
+    "audio": "/audio/museum_tours/usa19_06.mp3?v=c76a3f9f",
+    "durationSec": 37.15,
+    "voiceLabel": "Modern British Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Farmer Shaking Worker’s Hand",
+        "startSec": 0,
+        "endSec": 8.4,
+        "scale": 2,
+        "originX": 50,
+        "originY": 52,
+        "spotlight": null,
+        "text": "Bold silkscreen shapes lock an overalls-clad farmer’s hand cleanly inside an industrial mechanic’s grip across glowing orange sky."
+      },
+      {
+        "id": "b2",
+        "label": "Dignity Above Charity",
+        "startSec": 9.15,
+        "endSec": 18.97,
+        "scale": 2.1,
+        "originX": 50,
+        "originY": 16,
+        "spotlight": null,
+        "text": "Crisp stacked letters proclaim Work Pays America, signalling Roosevelt’s gamble on paid bridges, schools, and murals rather than bare handouts."
+      },
+      {
+        "id": "b3",
+        "label": "Federal Art Credit",
+        "startSec": 19.72,
+        "endSec": 27.91,
+        "scale": 2.15,
+        "originX": 50,
+        "originY": 88,
+        "spotlight": null,
+        "text": "Even painters and writers drew modest weekly paychecks, proving eight million jobs rebuilt confidence alongside concrete roads."
+      },
+      {
+        "id": "b4",
+        "label": "Partial Recovery Until War",
+        "startSec": 28.66,
+        "endSec": 36.63,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Poster harmony restored real working pride, yet full employment and equal wages waited for wartime industry."
+      }
+    ]
+  },
+  "rj_01": {
+    "audio": "/audio/museum_tours/rj_01.mp3?v=d3cd8ba4",
+    "durationSec": 38.37,
+    "voiceLabel": "British Male Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "The Dead Father’s Name",
+        "startSec": 0,
+        "endSec": 10.96,
+        "scale": 2.1,
+        "originX": 28,
+        "originY": 46,
+        "spotlight": null,
+        "text": "Read the tiny Latin legend ringing the crowned head: HENRICVS, Henry—struck stubbornly throughout Richard’s reign long after Henry the Second died."
+      },
+      {
+        "id": "b2",
+        "label": "Short Cross & Four Pellets",
+        "startSec": 11.71,
+        "endSec": 20.93,
+        "scale": 2.15,
+        "originX": 74,
+        "originY": 46,
+        "spotlight": null,
+        "text": "On the back, a crisp beaded cross locks pure sterling silver weights so traders across Europe accepted English coin on sight."
+      },
+      {
+        "id": "b3",
+        "label": "Scale of Crusade Finance",
+        "startSec": 21.68,
+        "endSec": 30.3,
+        "scale": 2,
+        "originX": 50,
+        "originY": 86,
+        "spotlight": null,
+        "text": "Measured beside that millimetre strip, millions of pennies like this bankrolled Lionheart’s overseas wars and staggering ransom."
+      },
+      {
+        "id": "b4",
+        "label": "Absent King, Steady System",
+        "startSec": 31.05,
+        "endSec": 37.85,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Even while Richard barely visited England, trusted silver kept the kingdom’s wealth humming seamlessly."
+      }
+    ]
+  },
+  "rj_02": {
+    "audio": "/audio/museum_tours/rj_02.mp3?v=1de710e7",
+    "durationSec": 38.88,
+    "voiceLabel": "British Female Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Moon and Blazing Star",
+        "startSec": 0,
+        "endSec": 11.49,
+        "scale": 2.15,
+        "originX": 34,
+        "originY": 34,
+        "spotlight": null,
+        "text": "Hovering beside Richard’s tall crown gleam a crescent moon and bright radiating starburst—deliberate Eastern symbols evoking his crusading fame."
+      },
+      {
+        "id": "b2",
+        "label": "Upright Broadsword",
+        "startSec": 12.24,
+        "endSec": 20.3,
+        "scale": 2.05,
+        "originX": 72,
+        "originY": 44,
+        "spotlight": null,
+        "text": "His bare drawn blade commands absolute obedience across every abbey and castle holding land under the Angevin crown."
+      },
+      {
+        "id": "b3",
+        "label": "A Clever Money-Maker",
+        "startSec": 21.05,
+        "endSec": 30.28,
+        "scale": 1.95,
+        "originX": 50,
+        "originY": 78,
+        "spotlight": null,
+        "text": "After shipwreck lost his earlier seal in eleven ninety-one, Richard declared old charters void unless barons paid fresh fees to stamp them again."
+      },
+      {
+        "id": "b4",
+        "label": "Celebrity Turned Into Cash",
+        "startSec": 31.03,
+        "endSec": 38.36,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Shrewd royal branding raised urgently needed silver without spending a single extra month in London."
+      }
+    ]
+  },
+  "rj_03": {
+    "audio": "/audio/museum_tours/rj_03.mp3?v=5e34f312",
+    "durationSec": 39.32,
+    "voiceLabel": "Northern English Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark_gallery",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Carved Hazelwood Grain",
+        "startSec": 0,
+        "endSec": 10.62,
+        "scale": 2,
+        "originX": 48,
+        "originY": 36,
+        "spotlight": null,
+        "text": "Slender pale hazel looks unremarkable until you realise sheriffs walked out of Westminster trusting this twig more than ink letters."
+      },
+      {
+        "id": "b2",
+        "label": "Ink Label Along One Face",
+        "startSec": 11.37,
+        "endSec": 20.27,
+        "scale": 2.15,
+        "originX": 50,
+        "originY": 56,
+        "spotlight": null,
+        "text": "Clerks wrote debtor names neatly down the flat side, sliced wide notches for pounds, and split the wood right down the centre."
+      },
+      {
+        "id": "b3",
+        "label": "Matching Stock and Foil",
+        "startSec": 21.02,
+        "endSec": 29.74,
+        "scale": 2.05,
+        "originX": 50,
+        "originY": 74,
+        "spotlight": null,
+        "text": "Sheriffs kept the short foil; Westminster kept the long stock—giving English banking its lasting word for shares centuries later."
+      },
+      {
+        "id": "b4",
+        "label": "Fraud-Proof Without Reading",
+        "startSec": 30.49,
+        "endSec": 38.8,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Nobody could forge exact split wood grain, keeping royal tax collectors brutally accountable under Richard and John alike."
+      }
+    ]
+  },
+  "rj_04": {
+    "audio": "/audio/museum_tours/rj_04.mp3?v=e2406d0b",
+    "durationSec": 35.22,
+    "voiceLabel": "Scottish Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark_gallery",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Crowned English Charger",
+        "startSec": 0,
+        "endSec": 10.34,
+        "scale": 2,
+        "originX": 28,
+        "originY": 46,
+        "spotlight": null,
+        "text": "Inlaid yellow clay gleams against red earth as crowned Richard lowers his couched lance flat across an abbey floor laid around twelve fifty."
+      },
+      {
+        "id": "b2",
+        "label": "Galloping Rival Opposite",
+        "startSec": 11.09,
+        "endSec": 19.69,
+        "scale": 2.05,
+        "originX": 74,
+        "originY": 48,
+        "spotlight": null,
+        "text": "Facing him across shattered fragments rides Saladin, pictured with curved headgear and noble poise rather than demonic caricature."
+      },
+      {
+        "id": "b3",
+        "label": "A Duel That Never Happened",
+        "startSec": 20.44,
+        "endSec": 27.4,
+        "scale": 1.95,
+        "originX": 50,
+        "originY": 76,
+        "spotlight": null,
+        "text": "In real history both leaders signed the eleven ninety-two Treaty of Jaffa without ever crossing spears face to face."
+      },
+      {
+        "id": "b4",
+        "label": "Legend Replacing Stalemate",
+        "startSec": 28.15,
+        "endSec": 34.7,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Chivalric clay turned a costly failure to capture Jerusalem into timeless medieval hero worship."
+      }
+    ]
+  },
+  "rj_05": {
+    "audio": "/audio/museum_tours/rj_05.mp3?v=6c7162fd",
+    "durationSec": 32.06,
+    "voiceLabel": "Modern British Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Galloping Armed Monarch",
+        "startSec": 0,
+        "endSec": 8.56,
+        "scale": 2.05,
+        "originX": 50,
+        "originY": 40,
+        "spotlight": null,
+        "text": "Pressed deep into dark brown beeswax rides King John swinging broadsword and kite shield, radiating full royal command across broken edges."
+      },
+      {
+        "id": "b2",
+        "label": "Split Parchment Tongue",
+        "startSec": 9.31,
+        "endSec": 17.69,
+        "scale": 2.15,
+        "originX": 50,
+        "originY": 82,
+        "spotlight": null,
+        "text": "Follow that slender sheepskin tail hanging beneath the disc—this is how medieval England locked binding promises, never with ink quills."
+      },
+      {
+        "id": "b3",
+        "label": "Wax Over Reluctant Consent",
+        "startSec": 18.44,
+        "endSec": 25.49,
+        "scale": 1.95,
+        "originX": 50,
+        "originY": 56,
+        "spotlight": null,
+        "text": "At Runnymede in twelve fifteen, angry barons forced John to stamp heavy royal wax onto Magna Carta in full public view."
+      },
+      {
+        "id": "b4",
+        "label": "Broken Faster Than It Cooled",
+        "startSec": 26.24,
+        "endSec": 31.54,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Within ten short weeks John persuaded the Pope to annul it, pitching England straight into civil war."
+      }
+    ]
+  },
+  "rj_06": {
+    "audio": "/audio/museum_tours/rj_06.mp3?v=23d8135d",
+    "durationSec": 36.36,
+    "voiceLabel": "Modern British Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Zero Paragraphs, One Sheet",
+        "startSec": 0,
+        "endSec": 8.72,
+        "scale": 1.95,
+        "originX": 50,
+        "originY": 22,
+        "spotlight": null,
+        "text": "Packed wall to wall with cramped Latin abbreviations, this single battered sheepskin bears zero numbered clauses or tidy headings."
+      },
+      {
+        "id": "b2",
+        "label": "Clauses Curbing Royal Greed",
+        "startSec": 9.47,
+        "endSec": 17.51,
+        "scale": 2.1,
+        "originX": 46,
+        "originY": 52,
+        "spotlight": null,
+        "text": "Buried right inside the middle block sit promises stopping John selling justice, raiding heirs, or raising taxes without baronial counsel."
+      },
+      {
+        "id": "b3",
+        "label": "Scorched Yet Surviving",
+        "startSec": 18.26,
+        "endSec": 27.39,
+        "scale": 1.95,
+        "originX": 64,
+        "originY": 82,
+        "spotlight": null,
+        "text": "Dark curled bottom edges survived a seventeen thirty-one library fire—mirroring how William Marshal saved the charter itself in twelve sixteen."
+      },
+      {
+        "id": "b4",
+        "label": "A Failed Truce Made Immortal",
+        "startSec": 28.14,
+        "endSec": 35.84,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Built for barons in crisis, repeated re-issues cemented one lasting rule: even kings stand beneath the law."
+      }
+    ]
+  },
+  "mc_01": {
+    "audio": "/audio/museum_tours/mc_01.mp3?v=5402f387",
+    "durationSec": 40.46,
+    "voiceLabel": "British Female Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark_gallery",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Delicate Stitched Flowers",
+        "startSec": 0,
+        "endSec": 10.96,
+        "scale": 2.05,
+        "originX": 46,
+        "originY": 44,
+        "spotlight": null,
+        "text": "Bright silk petals cover toes barely twelve centimetres long—crafted to praise an old beauty ideal that silently broke girls’ arch bones."
+      },
+      {
+        "id": "b2",
+        "label": "Curved Pointed Soles",
+        "startSec": 11.71,
+        "endSec": 20.84,
+        "scale": 2.15,
+        "originX": 54,
+        "originY": 66,
+        "spotlight": null,
+        "text": "Narrow tapered bottoms kept women shuffling slowly inside family walls, dependent on husbands and elders for every journey outside."
+      },
+      {
+        "id": "b3",
+        "label": "Target of 1950 Reform",
+        "startSec": 21.59,
+        "endSec": 31.33,
+        "scale": 1.95,
+        "originX": 30,
+        "originY": 32,
+        "spotlight": null,
+        "text": "Mao’s nineteen fifty Marriage Law outlawed foot-binding, concubinage, and arranged matches straightaway, pulling millions into farm and factory work."
+      },
+      {
+        "id": "b4",
+        "label": "Law Versus Old Custom",
+        "startSec": 32.08,
+        "endSec": 39.94,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Legal liberation moved rapidly in cities, while rural clan backlash left women carrying a heavy double burden at home."
+      }
+    ]
+  },
+  "mc_02": {
+    "audio": "/audio/museum_tours/mc_02.mp3?v=7175825e",
+    "durationSec": 34.37,
+    "voiceLabel": "Modern British Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Four Targets in Bright Print",
+        "startSec": 0,
+        "endSec": 9.42,
+        "scale": 2,
+        "originX": 50,
+        "originY": 38,
+        "spotlight": null,
+        "text": "Crisp red slogans rally villagers against rats, flies, mosquitoes—and one small brown sparrow blamed wrongly for stealing scarce grain."
+      },
+      {
+        "id": "b2",
+        "label": "The Outlawed Songbird",
+        "startSec": 10.17,
+        "endSec": 17.21,
+        "scale": 2.25,
+        "originX": 68,
+        "originY": 56,
+        "spotlight": null,
+        "text": "Millions banged gongs and clapped pots keeping sparrows airborne until exhausted birds plummeted dead from commune skies."
+      },
+      {
+        "id": "b3",
+        "label": "When Locusts Surged",
+        "startSec": 17.96,
+        "endSec": 26.34,
+        "scale": 2,
+        "originX": 30,
+        "originY": 66,
+        "spotlight": null,
+        "text": "Silencing cautious scientists backfired horribly: caterpillars and locusts multiplied unchecked across crops, worsening the devastating Great Famine."
+      },
+      {
+        "id": "b4",
+        "label": "Slogans Over Biology",
+        "startSec": 27.09,
+        "endSec": 33.85,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "By nineteen sixty, Party leaders quietly swapped sparrows for bedbugs after tens of millions had already starved."
+      }
+    ]
+  },
+  "mc_03": {
+    "audio": "/audio/museum_tours/mc_03.mp3?v=8cd6c1e0",
+    "durationSec": 37.33,
+    "voiceLabel": "Scottish Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Gold Star on Crimson Silk",
+        "startSec": 0,
+        "endSec": 9.98,
+        "scale": 2.05,
+        "originX": 50,
+        "originY": 22,
+        "spotlight": null,
+        "text": "Gleaming gold lettering framed on yellow silk honours an educated youth leaving home—dressing hard state orders inside bright revolutionary praise."
+      },
+      {
+        "id": "b2",
+        "label": "Hangzhou to Heilongjiang",
+        "startSec": 10.73,
+        "endSec": 19.38,
+        "scale": 2.15,
+        "originX": 50,
+        "originY": 56,
+        "spotlight": null,
+        "text": "Follow the bold route names down the centre: from mild southern Hangzhou straight north into frozen rural Heilongjiang farms."
+      },
+      {
+        "id": "b3",
+        "label": "Ending Red Guard Chaos",
+        "startSec": 20.13,
+        "endSec": 29.32,
+        "scale": 1.95,
+        "originX": 50,
+        "originY": 82,
+        "spotlight": null,
+        "text": "Seventeen million teenagers left cities from nineteen sixty-eight onward, halting armed street clashes while cutting university dreams short."
+      },
+      {
+        "id": "b4",
+        "label": "Pride Masking Exile",
+        "startSec": 30.07,
+        "endSec": 36.81,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Celebratory cloth eased the blow for parents, yet could never replace a lost generation’s stolen schooling."
+      }
+    ]
+  },
+  "mc_04": {
+    "audio": "/audio/museum_tours/mc_04.mp3?v=3f7badd9",
+    "durationSec": 38.11,
+    "voiceLabel": "British Male Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark_gallery",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Four Foreign Editions",
+        "startSec": 0,
+        "endSec": 10.41,
+        "scale": 2,
+        "originX": 50,
+        "originY": 44,
+        "spotlight": null,
+        "text": "Crimson vinyl covers stand side by side inside glass—stamped in English, French, Spanish, and Russian to carry Mao’s voice worldwide."
+      },
+      {
+        "id": "b2",
+        "label": "Built for Shirt Pockets",
+        "startSec": 11.16,
+        "endSec": 20.66,
+        "scale": 2.15,
+        "originX": 30,
+        "originY": 54,
+        "spotlight": null,
+        "text": "Wipe-clean plastic shrunk thick Party theory into palm-sized slogans workers could wave instantaneously during mud, rain, or rallies."
+      },
+      {
+        "id": "b3",
+        "label": "Gold-Leaf Authority",
+        "startSec": 21.41,
+        "endSec": 29.43,
+        "scale": 2.05,
+        "originX": 70,
+        "originY": 36,
+        "spotlight": null,
+        "text": "Lin Biao first compiled the booklet for soldiers in nineteen sixty-four; soon leaving home without it invited instant suspicion."
+      },
+      {
+        "id": "b4",
+        "label": "Daily Ritual of Control",
+        "startSec": 30.18,
+        "endSec": 37.59,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Billions of bright red volumes turned everyday reading straight into a public performance of unquestioned loyalty."
+      }
+    ]
+  },
+  "mc_05": {
+    "audio": "/audio/museum_tours/mc_05.mp3?v=05761224",
+    "durationSec": 35.7,
+    "voiceLabel": "Northern English Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Rows of Sunburst Profiles",
+        "startSec": 0,
+        "endSec": 9.22,
+        "scale": 1.95,
+        "originX": 34,
+        "originY": 38,
+        "spotlight": null,
+        "text": "Dozens of glossy red and gold circles crowd the tray—Tiananmen gates, sunflowers, and radiant rays framing one unmistakable profile."
+      },
+      {
+        "id": "b2",
+        "label": "Worn Above the Heart",
+        "startSec": 9.97,
+        "endSec": 17.95,
+        "scale": 2.15,
+        "originX": 66,
+        "originY": 52,
+        "spotlight": null,
+        "text": "During late-sixties rallies, pinning Mao cleanly onto a jacket pocket became instant visual proof of pure revolutionary loyalty."
+      },
+      {
+        "id": "b3",
+        "label": "Aircraft Metal Melted Down",
+        "startSec": 18.7,
+        "endSec": 27.41,
+        "scale": 2,
+        "originX": 48,
+        "originY": 78,
+        "spotlight": null,
+        "text": "Factories poured out roughly two to five billion pins—consuming so much aluminium that Mao quipped he wanted his aeroplanes back."
+      },
+      {
+        "id": "b4",
+        "label": "Safety Pinned in Enamel",
+        "startSec": 28.16,
+        "endSec": 35.18,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "A bright drawer of souvenirs hides whether citizens wore them from genuine devotion or quiet everyday survival."
+      }
+    ]
+  },
+  "mc_06": {
+    "audio": "/audio/museum_tours/mc_06.mp3?v=edff229d",
+    "durationSec": 35.17,
+    "voiceLabel": "Modern British Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Plain-Language Red Cover",
+        "startSec": 0,
+        "endSec": 9.05,
+        "scale": 2,
+        "originX": 50,
+        "originY": 22,
+        "spotlight": null,
+        "text": "Bold white English letters overlay a stark red handbook originally guiding briefly trained peasant medics across isolated rice paddies."
+      },
+      {
+        "id": "b2",
+        "label": "Medic With Field Kit",
+        "startSec": 9.8,
+        "endSec": 17.73,
+        "scale": 2.15,
+        "originX": 50,
+        "originY": 62,
+        "spotlight": null,
+        "text": "Right at the centre stands a smiling rural health worker carrying vaccines, bandages, herbs, and basic clean-water hygiene tips."
+      },
+      {
+        "id": "b3",
+        "label": "Epidemics Cut Fast",
+        "startSec": 18.48,
+        "endSec": 27.12,
+        "scale": 1.95,
+        "originX": 28,
+        "originY": 52,
+        "spotlight": null,
+        "text": "Over a million barefoot doctors stopped cholera and smallpox early—lifting life expectancy steeply despite closed city medical colleges."
+      },
+      {
+        "id": "b4",
+        "label": "Real Gains Beside Limits",
+        "startSec": 27.87,
+        "endSec": 34.65,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Affordable village prevention saved millions of lives, even while purged hospitals lacked surgeons for complex care."
+      }
+    ]
+  },
+  "aqi_01": {
+    "audio": "/audio/museum_tours/aqi_01.mp3?v=ae22a28d",
+    "durationSec": 42.57,
+    "voiceLabel": "British Male Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Calm British Government Print",
+        "startSec": 0,
+        "endSec": 10.83,
+        "scale": 2,
+        "originX": 50,
+        "originY": 24,
+        "spotlight": null,
+        "text": "Tidy grey HMSO type quietly announces a Treaty of Peace signed at Versailles—hiding the furious Big Three arguments inside Paris."
+      },
+      {
+        "id": "b2",
+        "label": "Dated 28 June 1919",
+        "startSec": 11.58,
+        "endSec": 21.96,
+        "scale": 2.15,
+        "originX": 50,
+        "originY": 54,
+        "spotlight": null,
+        "text": "Stamped five years to the day after Sarajevo, these four hundred and forty articles carved away land, weapons, and German pride."
+      },
+      {
+        "id": "b3",
+        "label": "London Official Seal",
+        "startSec": 22.71,
+        "endSec": 33.2,
+        "scale": 2.05,
+        "originX": 50,
+        "originY": 82,
+        "spotlight": null,
+        "text": "Shut entirely out of negotiations while blockades squeezed food, Germans condemned this slim printed volume as an unfair diktat."
+      },
+      {
+        "id": "b4",
+        "label": "A Twenty-Year Truce",
+        "startSec": 33.95,
+        "endSec": 42.05,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Too harsh to reconcile Weimar and too soft to stop rearmament, formal ink kept peace alive barely two decades."
+      }
+    ]
+  },
+  "aqi_02": {
+    "audio": "/audio/museum_tours/aqi_02.mp3?v=dc42fa5c",
+    "durationSec": 35.74,
+    "voiceLabel": "Modern British Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "League Seal on Cream Paper",
+        "startSec": 0,
+        "endSec": 9.82,
+        "scale": 2.05,
+        "originX": 50,
+        "originY": 24,
+        "spotlight": null,
+        "text": "Circular Geneva stamps give stateless men and women fleeing revolution something priceless: an official identity accepted across fifty nations."
+      },
+      {
+        "id": "b2",
+        "label": "Space for Portrait & Name",
+        "startSec": 10.57,
+        "endSec": 18.32,
+        "scale": 2.1,
+        "originX": 34,
+        "originY": 56,
+        "spotlight": null,
+        "text": "Crisp French lines turned homeless refugees back into legal travellers able to cross borders, rent rooms, and start jobs."
+      },
+      {
+        "id": "b3",
+        "label": "Success Without Soldiers",
+        "startSec": 19.07,
+        "endSec": 27.65,
+        "scale": 2,
+        "originX": 68,
+        "originY": 74,
+        "spotlight": null,
+        "text": "Over four hundred and fifty thousand displaced lives rebuilt safely—quietly countering cartoons that painted the League as pure failure."
+      },
+      {
+        "id": "b4",
+        "label": "Where Geneva Truly Worked",
+        "startSec": 28.4,
+        "endSec": 35.22,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "When great powers agreed to cooperate on mercy, a stamped folder moved mountains without firing one gun."
+      }
+    ]
+  },
+  "aqi_03": {
+    "audio": "/audio/museum_tours/aqi_03.mp3?v=2da7a2a9",
+    "durationSec": 38.34,
+    "voiceLabel": "Northern English Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Bold Black Overprint",
+        "startSec": 0,
+        "endSec": 9.89,
+        "scale": 2.1,
+        "originX": 50,
+        "originY": 36,
+        "spotlight": null,
+        "text": "Fresh dark ink slams straight over a French-era franc value, spelling Volksabstimmung nineteen thirty-five—the Saar referendum."
+      },
+      {
+        "id": "b2",
+        "label": "Five Francs of Industrial Pride",
+        "startSec": 10.64,
+        "endSec": 19.86,
+        "scale": 2.15,
+        "originX": 28,
+        "originY": 72,
+        "spotlight": null,
+        "text": "Printed to mark fifteen years of League rule expiring cleanly, this tiny perforated stamp signalled Germany reclaiming rich coalfields."
+      },
+      {
+        "id": "b3",
+        "label": "Over Ninety Percent Back",
+        "startSec": 20.61,
+        "endSec": 28.86,
+        "scale": 2,
+        "originX": 74,
+        "originY": 54,
+        "spotlight": null,
+        "text": "Every clause strictly obeyed Versailles, giving Hitler a dazzling legal win that emboldened open rearmament just weeks afterwards."
+      },
+      {
+        "id": "b4",
+        "label": "First Domino Legal & Loud",
+        "startSec": 29.61,
+        "endSec": 37.82,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Long before panzers crossed borders, a tiny airmail stamp celebrated the confidence fuelling Hitler’s next gamble."
+      }
+    ]
+  },
+  "aqi_04": {
+    "audio": "/audio/museum_tours/aqi_04.mp3?v=d672032d",
+    "durationSec": 36.09,
+    "voiceLabel": "Scottish Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "The Towering “Ja” Circle",
+        "startSec": 0,
+        "endSec": 8.03,
+        "scale": 2.1,
+        "originX": 46,
+        "originY": 58,
+        "spotlight": null,
+        "text": "Dead centre sits an enormous circle inviting voters to approve union with Nazi Germany and Hitler’s single leadership."
+      },
+      {
+        "id": "b2",
+        "label": "Shrunken “Nein” Pushed Aside",
+        "startSec": 8.78,
+        "endSec": 17.57,
+        "scale": 2.3,
+        "originX": 74,
+        "originY": 64,
+        "spotlight": null,
+        "text": "Just beside it squats a tiny off-centre Nein—graphic intimidation turning a secret democratic ballot into public theatre."
+      },
+      {
+        "id": "b3",
+        "label": "Dated 10 April 1938",
+        "startSec": 18.32,
+        "endSec": 28.29,
+        "scale": 2,
+        "originX": 50,
+        "originY": 22,
+        "spotlight": null,
+        "text": "Printed a full month after German troops already rolled into Vienna, booths watched by stormtroopers delivered a staged ninety-nine point seven percent."
+      },
+      {
+        "id": "b4",
+        "label": "Bullying Built Into Paper",
+        "startSec": 29.04,
+        "endSec": 35.57,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "One glance at uneven circles demolishes any claim that union rested cleanly on free choice."
+      }
+    ]
+  },
+  "aqi_05": {
+    "audio": "/audio/museum_tours/aqi_05.mp3?v=12ee8d33",
+    "durationSec": 39.69,
+    "voiceLabel": "British Female Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Banner Headline Shock",
+        "startSec": 0,
+        "endSec": 7.64,
+        "scale": 2,
+        "originX": 50,
+        "originY": 22,
+        "spotlight": null,
+        "text": "Heavy front-page type grabs commuters on fifteen September nineteen thirty-eight: Chamberlain Flying to See Hitler To-Day."
+      },
+      {
+        "id": "b2",
+        "label": "Brand-New Air Diplomacy",
+        "startSec": 8.39,
+        "endSec": 18.31,
+        "scale": 2.05,
+        "originX": 50,
+        "originY": 54,
+        "spotlight": null,
+        "text": "A sitting Prime Minister climbing into a passenger plane felt astonishing—broadcasting urgent hope to families terrified of bombs."
+      },
+      {
+        "id": "b3",
+        "label": "Two Weeks Before Munich",
+        "startSec": 19.06,
+        "endSec": 29.78,
+        "scale": 1.95,
+        "originX": 50,
+        "originY": 82,
+        "spotlight": null,
+        "text": "Haunted by nineteen fourteen to eighteen, millions cheered appeasement as smart statesmanship—months before Prague exposed Hitler’s true aims."
+      },
+      {
+        "id": "b4",
+        "label": "Relief Before Reality",
+        "startSec": 30.53,
+        "endSec": 39.17,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Warm headlines capture a weary island clutching at peace while Czechoslovakia sat shut completely outside."
+      }
+    ]
+  },
+  "aqi_06": {
+    "audio": "/audio/museum_tours/aqi_06.mp3?v=9ccaf8f6",
+    "durationSec": 30.98,
+    "voiceLabel": "Modern British Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Typed Secret Clauses",
+        "startSec": 0,
+        "endSec": 8.28,
+        "scale": 2,
+        "originX": 50,
+        "originY": 30,
+        "spotlight": null,
+        "text": "Four crisp German paragraphs calmly draw invisible lines splitting independent Poland and the Baltic states between two dictatorships."
+      },
+      {
+        "id": "b2",
+        "label": "Ribbentrop & Molotov Ink",
+        "startSec": 9.03,
+        "endSec": 15.69,
+        "scale": 2.25,
+        "originX": 54,
+        "originY": 82,
+        "spotlight": null,
+        "text": "Two sworn ideological enemies put flowing ink beside one another in Moscow on twenty-three August nineteen thirty-nine."
+      },
+      {
+        "id": "b3",
+        "label": "Nine Days to Invasion",
+        "startSec": 16.44,
+        "endSec": 23.54,
+        "scale": 2,
+        "originX": 30,
+        "originY": 56,
+        "spotlight": null,
+        "text": "Hitler dodged a terrifying two-front fight while Stalin bought precious months to rebuild after stalled Anglo-French talks."
+      },
+      {
+        "id": "b4",
+        "label": "Hidden Beneath Non-Aggression",
+        "startSec": 24.29,
+        "endSec": 30.46,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Denied by Moscow for fifty years, one secret sheet unleashed World War Two less than ten days later."
+      }
+    ]
+  },
+  "aca_01": {
+    "audio": "/audio/museum_tours/aca_01.mp3?v=f740596b",
+    "durationSec": 39.86,
+    "voiceLabel": "British Male Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Trilingual Terms",
+        "startSec": 0,
+        "endSec": 10.59,
+        "scale": 2,
+        "originX": 50,
+        "originY": 28,
+        "spotlight": null,
+        "text": "Crisp black characters lock down a ceasefire at Panmunjom in Korean, Chinese, and English, halting three years of grinding trench combat."
+      },
+      {
+        "id": "b2",
+        "label": "Three Rival Signatures",
+        "startSec": 11.34,
+        "endSec": 21.45,
+        "scale": 2.2,
+        "originX": 50,
+        "originY": 82,
+        "spotlight": null,
+        "text": "Across the bottom sit Kim Il Sung, Chinese commander Peng Dehuai, and UN General Mark Clark—signing apart without celebrating victory."
+      },
+      {
+        "id": "b3",
+        "label": "Border Frozen in Place",
+        "startSec": 22.2,
+        "endSec": 30.19,
+        "scale": 1.95,
+        "originX": 30,
+        "originY": 54,
+        "spotlight": null,
+        "text": "Ending close to the thirty-eighth parallel, the deal paused bloodshed without writing any permanent peace treaty between North and South."
+      },
+      {
+        "id": "b4",
+        "label": "Template for Vietnam",
+        "startSec": 30.94,
+        "endSec": 39.34,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Halting communism in Korea convinced Washington containment worked—pulling America straight toward its next Asian war."
+      }
+    ]
+  },
+  "aca_02": {
+    "audio": "/audio/museum_tours/aca_02.mp3?v=5a933f58",
+    "durationSec": 33.54,
+    "voiceLabel": "Modern British Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark_gallery",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Stacked Wooden Crates",
+        "startSec": 0,
+        "endSec": 8.55,
+        "scale": 2,
+        "originX": 54,
+        "originY": 56,
+        "spotlight": null,
+        "text": "Heavy supply boxes and bulging rice sacks cling tightly onto reinforced bicycle frames—hauling up to two hundred kilograms per push."
+      },
+      {
+        "id": "b2",
+        "label": "Handlebar Extension Sticks",
+        "startSec": 9.3,
+        "endSec": 18.09,
+        "scale": 2.15,
+        "originX": 70,
+        "originY": 38,
+        "spotlight": null,
+        "text": "Tall bamboo poles bolted onto handlebars let determined porters steer blind beneath thick jungle canopy across muddy craters."
+      },
+      {
+        "id": "b3",
+        "label": "Line Stretching Backwards",
+        "startSec": 18.84,
+        "endSec": 26.36,
+        "scale": 2,
+        "originX": 32,
+        "originY": 26,
+        "spotlight": null,
+        "text": "Mile after mile of “steel horses” needed zero fuel convoys, slipping beneath bombs faster than expensive jets could sever them."
+      },
+      {
+        "id": "b4",
+        "label": "Willpower Over Tonnage",
+        "startSec": 27.11,
+        "endSec": 33.02,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Low-tech determination outlasted more bomb tonnage than America dropped across all of World War Two."
+      }
+    ]
+  },
+  "aca_03": {
+    "audio": "/audio/museum_tours/aca_03.mp3?v=959fc207",
+    "durationSec": 35.52,
+    "voiceLabel": "Northern English Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark_gallery",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Pistol and Angled Torch",
+        "startSec": 0,
+        "endSec": 8.32,
+        "scale": 2.05,
+        "originX": 54,
+        "originY": 66,
+        "spotlight": null,
+        "text": "Stripped down to a single handgun and flickering right-angle torch, one US soldier pauses above a narrow bare-earth opening outside Saigon."
+      },
+      {
+        "id": "b2",
+        "label": "Hidden Beneath Thick Clay",
+        "startSec": 9.07,
+        "endSec": 17.92,
+        "scale": 2.1,
+        "originX": 34,
+        "originY": 74,
+        "spotlight": null,
+        "text": "Down that dark drop ran multi-level Vietcong clinics, stores, and booby-trapped corridors sheltering fighters safe from heavy bombs."
+      },
+      {
+        "id": "b3",
+        "label": "Heavy Army Stripped Blind",
+        "startSec": 18.67,
+        "endSec": 27.4,
+        "scale": 1.95,
+        "originX": 54,
+        "originY": 30,
+        "spotlight": null,
+        "text": "Tanks and helicopters ruled blue sky overhead, yet vanished fighters struck swiftly behind American patrols and melted straight underfoot."
+      },
+      {
+        "id": "b4",
+        "label": "Frustration Fuelled Escalation",
+        "startSec": 28.15,
+        "endSec": 35,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Unable to pin down invisible enemies, US commanders hit surrounding villages harder, driving hearts straight away."
+      }
+    ]
+  },
+  "aca_04": {
+    "audio": "/audio/museum_tours/aca_04.mp3?v=e64017ae",
+    "durationSec": 36.88,
+    "voiceLabel": "Scottish Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark_gallery",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Hand in the Glass Drum",
+        "startSec": 0,
+        "endSec": 9.25,
+        "scale": 2.1,
+        "originX": 44,
+        "originY": 68,
+        "spotlight": null,
+        "text": "Reaching calmly into a tall clear cylinder stuffed with blue capsules, a congressman pulls one birthday deciding who flies to Vietnam."
+      },
+      {
+        "id": "b2",
+        "label": "Stiff Suits Under Bright Lights",
+        "startSec": 10,
+        "endSec": 18.7,
+        "scale": 1.95,
+        "originX": 50,
+        "originY": 28,
+        "spotlight": null,
+        "text": "Solemn officials line up beneath an American flag while millions huddle silently around living-room sets awaiting their son’s date."
+      },
+      {
+        "id": "b3",
+        "label": "Built to End Unfairness",
+        "startSec": 19.45,
+        "endSec": 27.89,
+        "scale": 2,
+        "originX": 74,
+        "originY": 42,
+        "spotlight": null,
+        "text": "Officials launched randomness on one December nineteen sixty-nine to cool anger that richer students dodged earlier draft boards easily."
+      },
+      {
+        "id": "b4",
+        "label": "Dread Broadcast Live",
+        "startSec": 28.64,
+        "endSec": 36.36,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Fairness by lottery failed to soothe protest. It merely dragged distant Cold War policy into every family kitchen."
+      }
+    ]
+  },
+  "aca_05": {
+    "audio": "/audio/museum_tours/aca_05.mp3?v=314c3657",
+    "durationSec": 36.48,
+    "voiceLabel": "Modern British Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Four Raised Fists",
+        "startSec": 0,
+        "endSec": 10.06,
+        "scale": 2.05,
+        "originX": 50,
+        "originY": 54,
+        "spotlight": null,
+        "text": "Stark screen-printed fists drawn in four varied skin tones lock side by side—blending civil rights solidarity directly with anti-war rage."
+      },
+      {
+        "id": "b2",
+        "label": "Dare to Struggle Banner",
+        "startSec": 10.81,
+        "endSec": 19.41,
+        "scale": 2,
+        "originX": 50,
+        "originY": 22,
+        "spotlight": null,
+        "text": "Bold hand-cut white letters across jet black rally campuses furious that Nixon sent troops into neutral Cambodia while promising exits."
+      },
+      {
+        "id": "b3",
+        "label": "Crimson “Strike May 4th”",
+        "startSec": 20.16,
+        "endSec": 28.56,
+        "scale": 2.1,
+        "originX": 50,
+        "originY": 82,
+        "spotlight": null,
+        "text": "That exact date—four May nineteen seventy—Ohio National Guardsmen opened fire at Kent State, killing four unarmed student demonstrators."
+      },
+      {
+        "id": "b4",
+        "label": "America Split Wide Open",
+        "startSec": 29.31,
+        "endSec": 35.96,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Four hundred campuses shut down overnight, even as Nixon’s Silent Majority backed tough crackdowns against protesters."
+      }
+    ]
+  },
+  "aca_06": {
+    "audio": "/audio/museum_tours/aca_06.mp3?v=ef6c801e",
+    "durationSec": 41.68,
+    "voiceLabel": "British Female Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Top Secret — Sensitive",
+        "startSec": 0,
+        "endSec": 10.77,
+        "scale": 2.05,
+        "originX": 50,
+        "originY": 16,
+        "spotlight": null,
+        "text": "Boxed heavy stamps announce a seven-thousand-page internal Defense Department report never intended for ordinary American taxpayers’ eyes."
+      },
+      {
+        "id": "b2",
+        "label": "Cutout Redaction Window",
+        "startSec": 11.52,
+        "endSec": 21.47,
+        "scale": 2,
+        "originX": 50,
+        "originY": 48,
+        "spotlight": null,
+        "text": "Missing cardboard right across the centre—and pencilled Set number thirteen lower right—preserve the raw tension of Daniel Ellsberg’s leak."
+      },
+      {
+        "id": "b3",
+        "label": "Twenty Years of Deception",
+        "startSec": 22.22,
+        "endSec": 32.95,
+        "scale": 1.95,
+        "originX": 50,
+        "originY": 78,
+        "spotlight": null,
+        "text": "Covering nineteen forty-five to sixty-seven, dry memos revealed presidents secretly escalated Vietnam while insisting victory hovered around the corner."
+      },
+      {
+        "id": "b4",
+        "label": "Trust Broken in Washington",
+        "startSec": 33.7,
+        "endSec": 41.16,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Paired with Tet and My Lai, leaked files wrecked public faith and choked off appetite to keep funding Saigon."
+      }
+    ]
+  },
+  "op_01": {
+    "audio": "/audio/museum_tours/op_01.mp3?v=c7c38d59",
+    "durationSec": 38.41,
+    "voiceLabel": "British Male Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark_gallery",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Dense Babylonian Wedges",
+        "startSec": 0,
+        "endSec": 10.71,
+        "scale": 2,
+        "originX": 52,
+        "originY": 46,
+        "spotlight": null,
+        "text": "Tiny horizontal cuneiform scratches cover baked terracotta—logged year by year inside Babylon long before Greek historian Herodotus wrote."
+      },
+      {
+        "id": "b2",
+        "label": "Mutiny of 550 BC",
+        "startSec": 11.46,
+        "endSec": 21.61,
+        "scale": 2.1,
+        "originX": 48,
+        "originY": 28,
+        "spotlight": null,
+        "text": "Sober temple entries note Median soldiers revolting and handing their own king straight to Cyrus in five fifty B C—skipping fairytale dreams."
+      },
+      {
+        "id": "b3",
+        "label": "Testing Peaceful Myths",
+        "startSec": 22.36,
+        "endSec": 31.01,
+        "scale": 2.05,
+        "originX": 52,
+        "originY": 74,
+        "spotlight": null,
+        "text": "Cracked lower lines record bloody battle at Opis before Babylon opened its gates, testing rosy Persian boasts directly."
+      },
+      {
+        "id": "b4",
+        "label": "Sober Clay Checks Legend",
+        "startSec": 31.76,
+        "endSec": 37.89,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Dry broken records prove priceless whenever dramatic later stories need hard contemporary testing."
+      }
+    ]
+  },
+  "op_02": {
+    "audio": "/audio/museum_tours/op_02.mp3?v=aed4497b",
+    "durationSec": 33.94,
+    "voiceLabel": "Modern British Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark_gallery",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Roaring Lion Head-On",
+        "startSec": 0,
+        "endSec": 8.53,
+        "scale": 2.15,
+        "originX": 34,
+        "originY": 46,
+        "spotlight": null,
+        "text": "Pure hammered Sardis gold bursts alive as a fierce snarling lion confronts a horned bull nose to nose across a thumb-sized oval."
+      },
+      {
+        "id": "b2",
+        "label": "Early Royal Trust",
+        "startSec": 9.28,
+        "endSec": 17.7,
+        "scale": 2.1,
+        "originX": 68,
+        "originY": 46,
+        "spotlight": null,
+        "text": "Struck for King Croesus around five sixty to five forty-six B C, pure weight sparked the earliest bimetallic coinage across Greece."
+      },
+      {
+        "id": "b3",
+        "label": "Kept Alive by Cyrus",
+        "startSec": 18.45,
+        "endSec": 26.14,
+        "scale": 1.95,
+        "originX": 50,
+        "originY": 78,
+        "spotlight": null,
+        "text": "After toppling Lydia, Cyrus smartly kept minting this familiar lion-and-bull stamp so Aegean trade flowed smoothly into Persian coffers."
+      },
+      {
+        "id": "b4",
+        "label": "Gold Fuelled an Empire",
+        "startSec": 26.89,
+        "endSec": 33.42,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Conquering Sardis handed Persia vast commercial wealth—far more enduring than any Delphic oracle riddle."
+      }
+    ]
+  },
+  "op_03": {
+    "audio": "/audio/museum_tours/op_03.mp3?v=b242ee3f",
+    "durationSec": 41.7,
+    "voiceLabel": "British Female Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark_gallery",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Nine-Inch Clay Barrel",
+        "startSec": 0,
+        "endSec": 10.78,
+        "scale": 1.95,
+        "originX": 50,
+        "originY": 46,
+        "spotlight": null,
+        "text": "Wrapped end to end with fine Akkadian script, this modest baked cylinder rested quietly beneath Babylon’s walls like a royal foundation message."
+      },
+      {
+        "id": "b2",
+        "label": "Praising Foreign Marduk",
+        "startSec": 11.53,
+        "endSec": 22.03,
+        "scale": 2.1,
+        "originX": 28,
+        "originY": 48,
+        "spotlight": null,
+        "text": "Instead of forcing Persian faith, Cyrus boasts Babylon’s own god Marduk chose him to rescue temples from unpopular Nabonidus."
+      },
+      {
+        "id": "b3",
+        "label": "Sending Exiles Home",
+        "startSec": 22.78,
+        "endSec": 32.6,
+        "scale": 2.05,
+        "originX": 72,
+        "originY": 52,
+        "spotlight": null,
+        "text": "Promises restoring captured statues and captive peoples earned fierce loyalty along frontier borders—echoed warmly inside the Book of Ezra."
+      },
+      {
+        "id": "b4",
+        "label": "Clever Imperial Spin",
+        "startSec": 33.35,
+        "endSec": 41.18,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Shrewd propaganda rather than modern human rights, Cyrus bought peaceful tribute cheaply through respect."
+      }
+    ]
+  },
+  "op_04": {
+    "audio": "/audio/museum_tours/op_04.mp3?v=9f2d3ca5",
+    "durationSec": 34.2,
+    "voiceLabel": "Scottish Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark_gallery",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Running Warrior-King",
+        "startSec": 0,
+        "endSec": 8.34,
+        "scale": 2.15,
+        "originX": 50,
+        "originY": 48,
+        "spotlight": null,
+        "text": "Crowned with jagged teeth atop high-purity gold, Persia’s Great King races forward clutching curved bow and heavy spear."
+      },
+      {
+        "id": "b2",
+        "label": "Trusted Across Continents",
+        "startSec": 9.09,
+        "endSec": 18.05,
+        "scale": 2,
+        "originX": 30,
+        "originY": 36,
+        "spotlight": null,
+        "text": "Launched under Darius around five fifteen B C, standard eight-point-four-gram darics travelled reliably from India’s borders straight into Athens."
+      },
+      {
+        "id": "b3",
+        "label": "Gold Instead of Spears",
+        "startSec": 18.8,
+        "endSec": 25.82,
+        "scale": 2.05,
+        "originX": 70,
+        "originY": 66,
+        "spotlight": null,
+        "text": "Greeks nicknamed these coins archers—joking Persian gold bags drove rivals home far more easily than armies."
+      },
+      {
+        "id": "b4",
+        "label": "Coinage Held Twenty Provinces",
+        "startSec": 26.57,
+        "endSec": 33.68,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Reliable royal gold glued roads, palaces, and sharp diplomacy across an empire spanning three continents."
+      }
+    ]
+  },
+  "op_05": {
+    "audio": "/audio/museum_tours/op_05.mp3?v=37b6ab28",
+    "durationSec": 37.77,
+    "voiceLabel": "Northern English Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Chariot Aiming at Lion",
+        "startSec": 0,
+        "endSec": 8.61,
+        "scale": 2.05,
+        "originX": 46,
+        "originY": 52,
+        "spotlight": null,
+        "text": "Rolled flat across wet clay, Darius charges between tall date palms drawing his bow straight at a furious rearing lion."
+      },
+      {
+        "id": "b2",
+        "label": "Ahuramazda Hovering Above",
+        "startSec": 9.36,
+        "endSec": 19.09,
+        "scale": 2.2,
+        "originX": 56,
+        "originY": 22,
+        "spotlight": null,
+        "text": "Spread wings overhead mark Ahuramazda—casting the royal usurper of five twenty-two B C as heaven’s righteous protector of order."
+      },
+      {
+        "id": "b3",
+        "label": "Three Official Languages",
+        "startSec": 19.84,
+        "endSec": 29.38,
+        "scale": 2.15,
+        "originX": 14,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Stacked right down the left edge sit Old Persian, Elamite, and Babylonian labels speaking simultaneously across diverse imperial subjects."
+      },
+      {
+        "id": "b4",
+        "label": "Order Stamped on Clay",
+        "startSec": 30.13,
+        "endSec": 37.25,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Every sealed letter repeated Darius’s favourite message: loyalty meant harmony beneath heaven’s chosen king."
+      }
+    ]
+  },
+  "op_06": {
+    "audio": "/audio/museum_tours/op_06.mp3?v=d7b7614c",
+    "durationSec": 36.62,
+    "voiceLabel": "Modern British Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark_gallery",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Rows of Three-Bladed Bronze",
+        "startSec": 0,
+        "endSec": 9.18,
+        "scale": 2,
+        "originX": 50,
+        "originY": 18,
+        "spotlight": null,
+        "text": "Neatly pinned inside Athens, dozens of tiny green bronze tips carry three narrow fins forged for rapid Persian composite-bow flight."
+      },
+      {
+        "id": "b2",
+        "label": "Larger Iron Spearheads Below",
+        "startSec": 9.93,
+        "endSec": 19.43,
+        "scale": 2.05,
+        "originX": 52,
+        "originY": 52,
+        "spotlight": null,
+        "text": "Compare those featherlight eastern arrows straight beside heavy thrusting points—highlighting the clash between light massed archery and bronze shields."
+      },
+      {
+        "id": "b3",
+        "label": "Dug From Kolonos Hill",
+        "startSec": 20.18,
+        "endSec": 28.74,
+        "scale": 1.95,
+        "originX": 50,
+        "originY": 82,
+        "spotlight": null,
+        "text": "Excavated in nineteen thirty-nine on the Spartans’ final mound, dense soil finds confirm heavy arrow storms battered Day Three."
+      },
+      {
+        "id": "b4",
+        "label": "Soil Checking Herodotus",
+        "startSec": 29.49,
+        "endSec": 36.1,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Real corroded metal strips away movie myth while backing the grit behind fighting in the shade."
+      }
+    ]
+  },
+  "oa_01": {
+    "audio": "/audio/museum_tours/oa_01.mp3?v=874b4f5b",
+    "durationSec": 40.29,
+    "voiceLabel": "British Female Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark_gallery",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "The Argead Gold Starburst",
+        "startSec": 0,
+        "endSec": 10.16,
+        "scale": 2.05,
+        "originX": 50,
+        "originY": 74,
+        "spotlight": null,
+        "text": "Solid hammered gold glows beneath royal tomb lights, crowned across its heavy lid by Macedonia’s blazing sixteen-rayed sunburst emblem."
+      },
+      {
+        "id": "b2",
+        "label": "Floating Golden Oak Wreath",
+        "startSec": 10.91,
+        "endSec": 19.06,
+        "scale": 2.1,
+        "originX": 50,
+        "originY": 46,
+        "spotlight": null,
+        "text": "Delicate sculpted acorns and leaves gleam above the chest—honouring Philip the Second, assassinated right at his daughter’s wedding."
+      },
+      {
+        "id": "b3",
+        "label": "What Alexander Inherited",
+        "startSec": 19.81,
+        "endSec": 31.95,
+        "scale": 1.95,
+        "originX": 50,
+        "originY": 22,
+        "spotlight": null,
+        "text": "Found at Vergina in nineteen seventy-seven, this lavish burial recalls the veteran phalanx, gold mines, and Persian plan left ready in three thirty-six B C."
+      },
+      {
+        "id": "b4",
+        "label": "Forged Before Alexander",
+        "startSec": 32.7,
+        "endSec": 39.77,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Even golden mystery cannot solve Philip’s murder, yet proves Alexander never built his deadly army alone."
+      }
+    ]
+  },
+  "oa_02": {
+    "audio": "/audio/museum_tours/oa_02.mp3?v=7284cde7",
+    "durationSec": 34.68,
+    "voiceLabel": "Northern English Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark_gallery",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Battle-Dented Dome",
+        "startSec": 0,
+        "endSec": 7.22,
+        "scale": 2.05,
+        "originX": 46,
+        "originY": 28,
+        "spotlight": null,
+        "text": "Deep cracked scars across the hammered bronze crown recall wild cavalry clashes fought inches from the royal wedge."
+      },
+      {
+        "id": "b2",
+        "label": "Wide Flared Brim",
+        "startSec": 7.97,
+        "endSec": 16.27,
+        "scale": 2.1,
+        "originX": 56,
+        "originY": 62,
+        "spotlight": null,
+        "text": "Shaped like a pleated sun-hat, sloping bronze threw downward slashes wide while keeping eyes and ears completely clear for trumpet calls."
+      },
+      {
+        "id": "b3",
+        "label": "Hammer Beside the Anvil",
+        "startSec": 17.02,
+        "endSec": 25.75,
+        "scale": 1.95,
+        "originX": 28,
+        "originY": 54,
+        "spotlight": null,
+        "text": "While long infantry sarissas pinned enemy fronts solid, Boeotian-helmeted Companions smashed diagonally straight through exposed flanks."
+      },
+      {
+        "id": "b4",
+        "label": "Leading From the Front",
+        "startSec": 26.5,
+        "endSec": 34.16,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Open bronze design traded armour safety for speed—explaining both dazzling wins and how close Alexander came to dying."
+      }
+    ]
+  },
+  "oa_03": {
+    "audio": "/audio/museum_tours/oa_03.mp3?v=f2805e67",
+    "durationSec": 42.89,
+    "voiceLabel": "British Male Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark_gallery",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Darius Reaching Back",
+        "startSec": 0,
+        "endSec": 9.88,
+        "scale": 2.05,
+        "originX": 46,
+        "originY": 36,
+        "spotlight": null,
+        "text": "Shock widens Darius’s dark eyes as his outstretched hand reaches helplessly toward a dying guard while horses wheel away."
+      },
+      {
+        "id": "b2",
+        "label": "Diagonal Sarissa Forest",
+        "startSec": 10.63,
+        "endSec": 21.42,
+        "scale": 2,
+        "originX": 28,
+        "originY": 22,
+        "spotlight": null,
+        "text": "Slashing sharply across the pale tesserae sky, Macedonian pikes freeze the exact instant imperial nerve snapped at Issus or Gaugamela."
+      },
+      {
+        "id": "b3",
+        "label": "Driver Whipping Escape",
+        "startSec": 22.17,
+        "endSec": 32.51,
+        "scale": 2.1,
+        "originX": 44,
+        "originY": 78,
+        "spotlight": null,
+        "text": "Below the spoked chariot rim, his bearded charioteer glances fiercely backward—turning military collapse into tragic ancient theatre."
+      },
+      {
+        "id": "b4",
+        "label": "Heroic Art, Not Snapshot",
+        "startSec": 33.26,
+        "endSec": 42.37,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Laid in Pompeii centuries later, this prescribed visual blends dramatic dignity with proud Hellenistic victory spin."
+      }
+    ]
+  },
+  "oa_04": {
+    "audio": "/audio/museum_tours/oa_04.mp3?v=e76502b1",
+    "durationSec": 36.86,
+    "voiceLabel": "Modern British Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark_gallery",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Star-Gazers’ Clay Log",
+        "startSec": 0,
+        "endSec": 9.59,
+        "scale": 2,
+        "originX": 50,
+        "originY": 34,
+        "spotlight": null,
+        "text": "Tiny neat wedges fill a chipped British Museum block—recorded right in three thirty-one B C by Babylonian priests watching night skies."
+      },
+      {
+        "id": "b2",
+        "label": "Eclipse Pins the Exact Day",
+        "startSec": 10.34,
+        "endSec": 19.42,
+        "scale": 2.15,
+        "originX": 46,
+        "originY": 56,
+        "spotlight": null,
+        "text": "Logging a real lunar eclipse lets astronomers lock Gaugamela precisely to one October, centuries before Arrian put pen to scroll."
+      },
+      {
+        "id": "b3",
+        "label": "King of the World Enters",
+        "startSec": 20.17,
+        "endSec": 29.15,
+        "scale": 2.05,
+        "originX": 54,
+        "originY": 76,
+        "spotlight": null,
+        "text": "Below panicked troop reports sits Alexander’s calm pledge guarding Esagila temple, explaining why Babylon threw its gates wide open."
+      },
+      {
+        "id": "b4",
+        "label": "Fresh Voice Free of Legend",
+        "startSec": 29.9,
+        "endSec": 36.34,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Contemporary temple clay strips away centuries of Roman retelling to catch empire fall inside days."
+      }
+    ]
+  },
+  "oa_05": {
+    "audio": "/audio/museum_tours/oa_05.mp3?v=d5b29447",
+    "durationSec": 35.71,
+    "voiceLabel": "Scottish Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Curving Ram’s Horn",
+        "startSec": 0,
+        "endSec": 9.19,
+        "scale": 2.2,
+        "originX": 46,
+        "originY": 42,
+        "spotlight": null,
+        "text": "Coiling tight past Alexander’s ear gleams the sacred ram’s horn of Zeus-Ammon—recalling his dramatic trek out into Egypt’s Siwah Oasis."
+      },
+      {
+        "id": "b2",
+        "label": "Royal Flowing Diadem",
+        "startSec": 9.94,
+        "endSec": 18.57,
+        "scale": 2.05,
+        "originX": 62,
+        "originY": 34,
+        "spotlight": null,
+        "text": "Windswept curls framed by a knotted ribbon fuse Greek beauty directly with divine kingship far above ordinary mortal generals."
+      },
+      {
+        "id": "b3",
+        "label": "Borrowing a Dead King’s Aura",
+        "startSec": 19.32,
+        "endSec": 27.39,
+        "scale": 1.95,
+        "originX": 50,
+        "originY": 76,
+        "spotlight": null,
+        "text": "Struck posthumously by former bodyguard Lysimachus, silver wages leaned straight on Alexander’s legend to win loyal mercenaries."
+      },
+      {
+        "id": "b4",
+        "label": "Divinity Split His Army",
+        "startSec": 28.14,
+        "endSec": 35.19,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Claiming heaven thrilled conquered Egypt, yet steadily alienated proud old Macedonian comrades."
+      }
+    ]
+  },
+  "oa_06": {
+    "audio": "/audio/museum_tours/oa_06.mp3?v=0ea26f7e",
+    "durationSec": 33.71,
+    "voiceLabel": "Modern British Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Tiny Rider Charging Giant",
+        "startSec": 0,
+        "endSec": 7.82,
+        "scale": 2.05,
+        "originX": 28,
+        "originY": 56,
+        "spotlight": null,
+        "text": "Lean left on rearing horseback as Alexander drives a long spear straight up against India’s towering battlefield titan."
+      },
+      {
+        "id": "b2",
+        "label": "King Porus Atop Elephant",
+        "startSec": 8.57,
+        "endSec": 16.86,
+        "scale": 2.15,
+        "originX": 64,
+        "originY": 46,
+        "spotlight": null,
+        "text": "Two royal figures cling atop the massive beast struck in rare silver to reward exhausted veterans after Punjab’s brutal river crossing."
+      },
+      {
+        "id": "b3",
+        "label": "Respect Won an Ally",
+        "startSec": 17.61,
+        "endSec": 25.71,
+        "scale": 1.95,
+        "originX": 54,
+        "originY": 76,
+        "spotlight": null,
+        "text": "Impressed by Porus’s defiant courage, Alexander restored him as a vassal king rather than ruling every eastern mile directly."
+      },
+      {
+        "id": "b4",
+        "label": "Edge of Human Endurance",
+        "startSec": 26.46,
+        "endSec": 33.19,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Weeks after victory silver shone, seventy monsoon days and elephant rumours broke veteran patience at the Hyphasis."
+      }
+    ]
+  },
+  "or_01": {
+    "audio": "/audio/museum_tours/or_01.mp3?v=98b80ac0",
+    "durationSec": 36.23,
+    "voiceLabel": "British Male Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Hinged Tiny Doorway",
+        "startSec": 0,
+        "endSec": 9.11,
+        "scale": 2.15,
+        "originX": 26,
+        "originY": 66,
+        "spotlight": null,
+        "text": "Bronze pegs swing open like a real cottage latch, sealing cremated ancestral ashes neatly inside a miniature Iron Age home."
+      },
+      {
+        "id": "b2",
+        "label": "Pitched Roof Ridge Beams",
+        "startSec": 9.86,
+        "endSec": 18.16,
+        "scale": 2.05,
+        "originX": 50,
+        "originY": 28,
+        "spotlight": null,
+        "text": "Green patinated peaks mirror timber poles and thatch echoed directly in real post-holes dug atop Rome’s Palatine Hill."
+      },
+      {
+        "id": "b3",
+        "label": "Rich Clan Prestige",
+        "startSec": 18.91,
+        "endSec": 27.97,
+        "scale": 1.95,
+        "originX": 66,
+        "originY": 58,
+        "spotlight": null,
+        "text": "Ordinary families used clay pots; gleaming hammered bronze marked rising warrior elders centuries before marble temples."
+      },
+      {
+        "id": "b4",
+        "label": "Villages Before Legend",
+        "startSec": 28.72,
+        "endSec": 35.71,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Modest shepherd huts remind historians Rome grew gradually across centuries, not on one tidy birthday."
+      }
+    ]
+  },
+  "or_02": {
+    "audio": "/audio/museum_tours/or_02.mp3?v=8d495c2c",
+    "durationSec": 34.28,
+    "voiceLabel": "Modern British Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Soaring Triangular Crest",
+        "startSec": 0,
+        "endSec": 8.19,
+        "scale": 2,
+        "originX": 50,
+        "originY": 24,
+        "spotlight": null,
+        "text": "Hammered sheet bronze rises sharp overhead like an eagle ridge, turning early Italian warrior chiefs into towering dramatic silhouettes."
+      },
+      {
+        "id": "b2",
+        "label": "Embossed Stud Bands",
+        "startSec": 8.94,
+        "endSec": 17.61,
+        "scale": 2.15,
+        "originX": 50,
+        "originY": 74,
+        "spotlight": null,
+        "text": "Neat parallel rows of punched bronze bosses ring the skull rim, crafted identically for living combat and noble funeral urns."
+      },
+      {
+        "id": "b3",
+        "label": "Three Side Socket Rods",
+        "startSec": 18.36,
+        "endSec": 26.14,
+        "scale": 2.1,
+        "originX": 84,
+        "originY": 72,
+        "spotlight": null,
+        "text": "Protruding metal bars flanking each cheek held proud horsehair plumes or hanging cheek ties during fierce Latium raids."
+      },
+      {
+        "id": "b4",
+        "label": "Chiefs Before Hoplites",
+        "startSec": 26.89,
+        "endSec": 33.76,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Individual prestige armour dominated central Italy long before Servius Tullius built disciplined citizen legions."
+      }
+    ]
+  },
+  "or_03": {
+    "audio": "/audio/museum_tours/or_03.mp3?v=0edb8ff1",
+    "durationSec": 34.92,
+    "voiceLabel": "Scottish Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Jet-Black Fired Sheen",
+        "startSec": 0,
+        "endSec": 9.88,
+        "scale": 2.05,
+        "originX": 50,
+        "originY": 52,
+        "spotlight": null,
+        "text": "Zero black paint coats this bowl—Etruscan potters starved hot kilns of oxygen until clay iron gleamed like costly dark silver."
+      },
+      {
+        "id": "b2",
+        "label": "Twin Ribbon Handles",
+        "startSec": 10.63,
+        "endSec": 19.13,
+        "scale": 2.1,
+        "originX": 78,
+        "originY": 34,
+        "spotlight": null,
+        "text": "Graceful high arching loops lifted easily at aristocratic banquets, revealing refined craft traded eagerly right up the Tiber."
+      },
+      {
+        "id": "b3",
+        "label": "Dug Beneath Rome’s Forum",
+        "startSec": 19.88,
+        "endSec": 27.04,
+        "scale": 1.95,
+        "originX": 46,
+        "originY": 76,
+        "spotlight": null,
+        "text": "Broken black bucchero shards packed under early paving confirm heavy Etruscan taste during the sixth-century kings."
+      },
+      {
+        "id": "b4",
+        "label": "Trade Without Easy Proof",
+        "startSec": 27.79,
+        "endSec": 34.4,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Luxury cups prove lively cultural exchange across the Tiber without proving violent Etruscan conquest."
+      }
+    ]
+  },
+  "or_04": {
+    "audio": "/audio/museum_tours/or_04.mp3?v=226ca832",
+    "durationSec": 35.11,
+    "voiceLabel": "Northern English Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark_gallery",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Jagged Archaic Latin",
+        "startSec": 0,
+        "endSec": 7.95,
+        "scale": 2.05,
+        "originX": 50,
+        "originY": 44,
+        "spotlight": null,
+        "text": "Deep angular letters run straight up and down rough volcanic stone like oxen ploughing back and forth across a rocky field."
+      },
+      {
+        "id": "b2",
+        "label": "The Decisive Word REGEI",
+        "startSec": 8.7,
+        "endSec": 17.48,
+        "scale": 2.2,
+        "originX": 34,
+        "originY": 48,
+        "spotlight": null,
+        "text": "Hidden beneath black paving in the Forum sits Rome’s oldest surviving Latin inscription—clearly naming a sacred king around five sixty B C."
+      },
+      {
+        "id": "b3",
+        "label": "Buried Beyond Memory",
+        "startSec": 18.23,
+        "endSec": 26.42,
+        "scale": 1.95,
+        "originX": 58,
+        "originY": 74,
+        "spotlight": null,
+        "text": "By Julius Caesar’s time even learned Romans struggled reading its ancient alphabet, guessing dark paving marked Romulus’s grave."
+      },
+      {
+        "id": "b4",
+        "label": "Real Kings Under Myth",
+        "startSec": 27.17,
+        "endSec": 34.59,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Later writers invented dramatic speeches, yet weathered Forum stone proves early Latin monarchy truly stood there."
+      }
+    ]
+  },
+  "or_05": {
+    "audio": "/audio/museum_tours/or_05.mp3?v=aae02bce",
+    "durationSec": 40.31,
+    "voiceLabel": "British Female Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Naming Publius Valerius",
+        "startSec": 0,
+        "endSec": 11.09,
+        "scale": 2.1,
+        "originX": 50,
+        "originY": 44,
+        "spotlight": null,
+        "text": "Carved sharply across yellow tufa run archaic Latin letters naming Popliosio Valesiosio—echoing the legendary early consul Publicola."
+      },
+      {
+        "id": "b2",
+        "label": "Sworn Armed Companions",
+        "startSec": 11.84,
+        "endSec": 23.52,
+        "scale": 2.15,
+        "originX": 34,
+        "originY": 58,
+        "spotlight": null,
+        "text": "Down the second line stands suodales beside war god Mars—hinting noble clans leaned on loyal armed warbands around five hundred B C."
+      },
+      {
+        "id": "b3",
+        "label": "Saved Face-Down in Stone",
+        "startSec": 24.27,
+        "endSec": 32.53,
+        "scale": 1.95,
+        "originX": 70,
+        "originY": 48,
+        "spotlight": null,
+        "text": "Builders tossed this old dedication block straight into a Satricum temple foundation, preserving it untouched until nineteen seventy-seven."
+      },
+      {
+        "id": "b4",
+        "label": "Rougher Than Livy",
+        "startSec": 33.28,
+        "endSec": 39.79,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Real early Republic founders look far tougher than polite family tales painted centuries later."
+      }
+    ]
+  },
+  "or_06": {
+    "audio": "/audio/museum_tours/or_06.mp3?v=a0d333d1",
+    "durationSec": 33.82,
+    "voiceLabel": "Modern British Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark_gallery",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Two-Faced God Janus",
+        "startSec": 0,
+        "endSec": 9.1,
+        "scale": 2.05,
+        "originX": 28,
+        "originY": 48,
+        "spotlight": null,
+        "text": "Twin opposing profiles watch doorway past and future alike on thick cast bronze—echoing Numa’s legend of temple doors shut in peace."
+      },
+      {
+        "id": "b2",
+        "label": "Warship Prow & ROMA",
+        "startSec": 9.85,
+        "endSec": 17.74,
+        "scale": 2.1,
+        "originX": 74,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Opposite sits an assertive naval ram above bold letters spelling ROMA, honouring sea trade reaching back to Ancus Marcius’s Ostia."
+      },
+      {
+        "id": "b3",
+        "label": "Heavy Third-Century Metal",
+        "startSec": 18.49,
+        "endSec": 25.71,
+        "scale": 1.95,
+        "originX": 50,
+        "originY": 76,
+        "spotlight": null,
+        "text": "Cast weighty in moulds instead of hammered thin, chunks like this evolved straight from early copper bars weighed in markets."
+      },
+      {
+        "id": "b4",
+        "label": "Memory Forged Into Coin",
+        "startSec": 26.46,
+        "endSec": 33.3,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "The maturing Republic constantly blended treasured regal stories straight into proud new civic power."
+      }
+    ]
+  },
+  "oc_01": {
+    "audio": "/audio/museum_tours/oc_01.mp3?v=3ebd7a1e",
+    "durationSec": 38.49,
+    "voiceLabel": "British Male Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Hellenistic Royal Ribbon",
+        "startSec": 0,
+        "endSec": 9.44,
+        "scale": 2.1,
+        "originX": 50,
+        "originY": 34,
+        "spotlight": null,
+        "text": "Thick curls frame a classic Macedonian profile bound by a white diadem—projecting royal Greek pride across Alexandria’s silver."
+      },
+      {
+        "id": "b2",
+        "label": "Hidden Roman Debts",
+        "startSec": 10.19,
+        "endSec": 20.03,
+        "scale": 2.05,
+        "originX": 58,
+        "originY": 60,
+        "spotlight": null,
+        "text": "Beneath that proud chin hides harsh reality: Cleopatra’s father borrowed millions from Roman senators to buy legions back onto his throne."
+      },
+      {
+        "id": "b3",
+        "label": "Purely Greek Audience",
+        "startSec": 20.78,
+        "endSec": 29.66,
+        "scale": 1.95,
+        "originX": 34,
+        "originY": 54,
+        "spotlight": null,
+        "text": "Nothing Egyptian appears on Ptolemy’s coin; only his daughter broke tradition by learning native Egyptian to win Nile temples directly."
+      },
+      {
+        "id": "b4",
+        "label": "The Lesson Cleopatra Learned",
+        "startSec": 30.41,
+        "endSec": 37.97,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Watching Rome restore her father taught a sharp young queen Egypt survived only by mastering Rome’s leaders."
+      }
+    ]
+  },
+  "oc_02": {
+    "audio": "/audio/museum_tours/oc_02.mp3?v=ffa6a2fd",
+    "durationSec": 38.62,
+    "voiceLabel": "British Female Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark_gallery",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "The Queen’s Chosen Profile",
+        "startSec": 0,
+        "endSec": 10.49,
+        "scale": 2.15,
+        "originX": 54,
+        "originY": 46,
+        "spotlight": null,
+        "text": "Strong aquiline nose, determined chin, and tight Greek diadem mark Cleopatra’s own royal approval—struck while she ruled alive."
+      },
+      {
+        "id": "b2",
+        "label": "Greek Melon Hair Bun",
+        "startSec": 11.24,
+        "endSec": 19.34,
+        "scale": 2.1,
+        "originX": 28,
+        "originY": 42,
+        "spotlight": null,
+        "text": "Pinned cleanly at the back sits classic Macedonian hairstyle, linking her straight back to Alexander’s victorious generals."
+      },
+      {
+        "id": "b3",
+        "label": "Smashing Roman Stereotypes",
+        "startSec": 20.09,
+        "endSec": 29.87,
+        "scale": 2,
+        "originX": 54,
+        "originY": 74,
+        "spotlight": null,
+        "text": "Hostile poets painted an exotic temptress, yet Ascalon’s prescribed silver matches Plutarch’s praise of dazzling intellect and voice."
+      },
+      {
+        "id": "b4",
+        "label": "Authority Before Glamour",
+        "startSec": 30.62,
+        "endSec": 38.1,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Real royal silver proves Cleopatra marketed dynastic strength first, leaving Hollywood myths far behind."
+      }
+    ]
+  },
+  "oc_03": {
+    "audio": "/audio/museum_tours/oc_03.mp3?v=a05616e7",
+    "durationSec": 38.67,
+    "voiceLabel": "Scottish Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark_gallery",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Solar Disc and Cow Horns",
+        "startSec": 0,
+        "endSec": 10.11,
+        "scale": 2.1,
+        "originX": 24,
+        "originY": 22,
+        "spotlight": null,
+        "text": "Towering across sandstone on Hathor’s rear temple wall, Cleopatra lifts the horned sun-crown of Isis—speaking fluent Egyptian sacred art."
+      },
+      {
+        "id": "b2",
+        "label": "Caesarion as Pharaoh",
+        "startSec": 10.86,
+        "endSec": 19.39,
+        "scale": 2.15,
+        "originX": 64,
+        "originY": 28,
+        "spotlight": null,
+        "text": "Right ahead stands her young son wearing Egypt’s tall double crown, uniting Julius Caesar’s blood directly with Nile kingship."
+      },
+      {
+        "id": "b3",
+        "label": "Two Worlds Mastered",
+        "startSec": 20.14,
+        "endSec": 28.62,
+        "scale": 1.95,
+        "originX": 50,
+        "originY": 66,
+        "spotlight": null,
+        "text": "Greek silver charmed Mediterranean ports while monumental carvings like this locked down rich temples and vital grain harvests."
+      },
+      {
+        "id": "b4",
+        "label": "Asset and Fatal Threat",
+        "startSec": 29.37,
+        "endSec": 38.15,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Proclaiming Caesar’s true biological heir kept priests loyal—until Octavian decided Caesarion could never survive thirty B C."
+      }
+    ]
+  },
+  "oc_04": {
+    "audio": "/audio/museum_tours/oc_04.mp3?v=49f98f9a",
+    "durationSec": 35.25,
+    "voiceLabel": "Northern English Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark_gallery",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Twin Upright Daggers",
+        "startSec": 0,
+        "endSec": 8.28,
+        "scale": 2.1,
+        "originX": 50,
+        "originY": 42,
+        "spotlight": null,
+        "text": "Two sharp blades flank a freed slave’s cap of liberty in gleaming gold—openly boasting of murdering Julius Caesar."
+      },
+      {
+        "id": "b2",
+        "label": "“EID MAR” Below",
+        "startSec": 9.03,
+        "endSec": 18.14,
+        "scale": 2.2,
+        "originX": 50,
+        "originY": 70,
+        "spotlight": null,
+        "text": "Read the blunt Latin date: Ides of March, forty-four B C—struck right while Cleopatra waited inside Caesar’s villa across the Tiber."
+      },
+      {
+        "id": "b3",
+        "label": "Freedom That Ignited War",
+        "startSec": 18.89,
+        "endSec": 27.02,
+        "scale": 1.95,
+        "originX": 30,
+        "originY": 28,
+        "spotlight": null,
+        "text": "Assassins expected Rome’s old Republic to snap right back; instead angry veterans dragged the empire into thirteen bloody years."
+      },
+      {
+        "id": "b4",
+        "label": "Cleopatra Forced East",
+        "startSec": 27.77,
+        "endSec": 34.73,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "With Caesar dead, Cleopatra raced swiftly home—setting up her fateful high-stakes partnership with Mark Antony."
+      }
+    ]
+  },
+  "oc_05": {
+    "audio": "/audio/museum_tours/oc_05.mp3?v=6f4ea74b",
+    "durationSec": 66.59,
+    "voiceLabel": "Modern British Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark_gallery",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Heavy Ribbed Bronze Snout",
+        "startSec": 0,
+        "endSec": 7.48,
+        "scale": 2.05,
+        "originX": 44,
+        "originY": 48,
+        "spotlight": null,
+        "text": "Half a tonne of solid cast bronze curves outward like a fierce boar snout built solely to split wooden planks underwater."
+      },
+      {
+        "id": "b2",
+        "label": "Bolted at the Waterline",
+        "startSec": 8.23,
+        "endSec": 16.9,
+        "scale": 2.1,
+        "originX": 68,
+        "originY": 36,
+        "spotlight": null,
+        "text": "Deep mounting slots clamped heavy horizontal ribs straight onto ship keels, turning nimble oarsmen into living battering rams."
+      },
+      {
+        "id": "b3",
+        "label": "Actium’s Starved Climax",
+        "startSec": 17.65,
+        "endSec": 25.59,
+        "scale": 1.95,
+        "originX": 46,
+        "originY": 76,
+        "spotlight": null,
+        "text": "Malaria and Agrippa’s supply blockade trapped Antony’s bulky fleet on two September thirty-one B C before purple sails broke south."
+      },
+      {
+        "id": "b4",
+        "label": "Breakout or Betrayal?",
+        "startSec": 26.34,
+        "endSec": 66.07,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Loaded ocean sails hint at disciplined retreat, though victorious Roman poets happily spun pure cowardly panic."
+      }
+    ]
+  },
+  "oc_06": {
+    "audio": "/audio/museum_tours/oc_06.mp3?v=9d110733",
+    "durationSec": 37.89,
+    "voiceLabel": "Modern British Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Young Victor Octavian",
+        "startSec": 0,
+        "endSec": 8.9,
+        "scale": 2.05,
+        "originX": 28,
+        "originY": 48,
+        "spotlight": null,
+        "text": "Bare-headed youth dominates the silver obverse—rebranding bloody civil war survivor straight into calm imperial Augustus."
+      },
+      {
+        "id": "b2",
+        "label": "Nile Crocodile Reverse",
+        "startSec": 9.65,
+        "endSec": 18.82,
+        "scale": 2.15,
+        "originX": 74,
+        "originY": 48,
+        "spotlight": null,
+        "text": "Right across the back sprawls a scaly Egyptian crocodile stamped AEGYPTO CAPTA—Egypt Captured—erasing defeated Mark Antony completely."
+      },
+      {
+        "id": "b3",
+        "label": "Private Grain Empire",
+        "startSec": 19.57,
+        "endSec": 28.49,
+        "scale": 1.95,
+        "originX": 50,
+        "originY": 82,
+        "spotlight": null,
+        "text": "Seizing Alexandria delivered boundless wheat fleets and treasure straight under Octavian’s personal command—bankrolling Rome’s new empire."
+      },
+      {
+        "id": "b4",
+        "label": "Winners Wrote the Coin",
+        "startSec": 29.24,
+        "endSec": 37.37,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Blaming a foreign queen masked shameful Roman fighting and buried Cleopatra’s twenty-year defence inside victory silver."
+      }
+    ]
+  },
+  "ba_01": {
+    "audio": "/audio/museum_tours/ba_01.mp3?v=59d799b4",
+    "durationSec": 51.18,
+    "voiceLabel": "British Male Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark_museum",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Cannons Lining Both Sides",
+        "startSec": 0,
+        "endSec": 14.53,
+        "scale": 1.9,
+        "originX": 48,
+        "originY": 74,
+        "spotlight": null,
+        "text": "Run your eye along the dark hull where rows of small broadside cannons poke out above the wooden waterline. Merchant captains crossing the Atlantic carried heavy guns even in peacetime after 1713."
+      },
+      {
+        "id": "b2",
+        "label": "Cramped Grated Cargo Hold",
+        "startSec": 15.23,
+        "endSec": 32.23,
+        "scale": 1.85,
+        "originX": 54,
+        "originY": 82,
+        "spotlight": null,
+        "text": "Right behind those cannons sit tight wooden hatch grates sealing the dark lower hold. Ships like the slave vessel Whydah hauled sugar, tobacco, and human captives—making them deadly targets for idle ex-navy raiders."
+      },
+      {
+        "id": "b3",
+        "label": "Rigging Built for Ocean Gales",
+        "startSec": 32.93,
+        "endSec": 50.46,
+        "scale": 1.15,
+        "originX": 50,
+        "originY": 48,
+        "spotlight": null,
+        "text": "High masts and tangled ropes carried fortunes eastward toward Britain—yet slow merchant hulls struggled against swift shallow-draft pirate sloops until Governor Spotswood and the Piracy Act cleared coastal waters by 1722."
+      }
+    ]
+  },
+  "ba_02": {
+    "audio": "/audio/museum_tours/ba_02.mp3?v=ad2e86b8",
+    "durationSec": 60.47,
+    "voiceLabel": "British Female Historian",
+    "engine": "gemini_studio",
+    "tone": "solemn",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "African Banjo & Gourd Drum",
+        "startSec": 0,
+        "endSec": 20.41,
+        "scale": 2.1,
+        "originX": 83,
+        "originY": 66,
+        "spotlight": null,
+        "text": "Hold quietly on the two musicians seated beside the wooden wall. One plucks an African-derived stringed gourd banjo while the other taps a hollowed percussion drum—sounds colonial lawmakers tried to silence after 1739."
+      },
+      {
+        "id": "b2",
+        "label": "Headwraps & Community Dress",
+        "startSec": 21.31,
+        "endSec": 37.99,
+        "scale": 1.85,
+        "originX": 30,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Across the dirt yard, enslaved women and men wear crisp patterned headwraps and scarves echoing West African heritage. Behind them stand distant rows of small quarters beside the planter’s larger house."
+      },
+      {
+        "id": "b3",
+        "label": "Reading a Planter’s Gaze",
+        "startSec": 38.89,
+        "endSec": 59.55,
+        "scale": 1.08,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Because a white South Carolina planter painted this calm scene, historians read it carefully. It preserves living African culture and resilience—yet leaves unspoken the hard toil, law codes, and separation shaping every day."
+      }
+    ]
+  },
+  "ba_03": {
+    "audio": "/audio/museum_tours/ba_03.mp3?v=28cbf889",
+    "durationSec": 51.33,
+    "voiceLabel": "British Male Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Eight Severed Pieces",
+        "startSec": 0,
+        "endSec": 17.06,
+        "scale": 1.7,
+        "originX": 46,
+        "originY": 42,
+        "spotlight": null,
+        "text": "Follow the chopped snake from tail to tongue: South Carolina, North Carolina, Virginia, Maryland, Pennsylvania, New Jersey, New York, and New England. Each slice marks a jealous colony refusing to share defence costs."
+      },
+      {
+        "id": "b2",
+        "label": "Aimed Against France in 1754",
+        "startSec": 17.76,
+        "endSec": 32.52,
+        "scale": 1.85,
+        "originX": 50,
+        "originY": 78,
+        "spotlight": null,
+        "text": "Printed in Philadelphia in May 1754, Franklin’s blunt warning begged British colonies to join his Albany Plan against France—not against King George the Third, who did not even wear the crown yet."
+      },
+      {
+        "id": "b3",
+        "label": "An Image Recycled Against London",
+        "startSec": 33.22,
+        "endSec": 50.61,
+        "scale": 1.08,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Assemblies rejected unity in 1754 to protect their local tax power. Yet eleven years later, colonial printers dug up this exact woodcut—turning Franklin’s plea for imperial defence into a rallying cry against Parliament."
+      }
+    ]
+  },
+  "ba_04": {
+    "audio": "/audio/museum_tours/ba_04.mp3?v=862cc886",
+    "durationSec": 48.89,
+    "voiceLabel": "British Female Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark_museum",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Red Lettering Inside the Wreath",
+        "startSec": 0,
+        "endSec": 16.65,
+        "scale": 1.85,
+        "originX": 49,
+        "originY": 57,
+        "spotlight": null,
+        "text": "Stop right on those cheerful red letters painted across the belly of this teapot: Stamp Act Repeal’d. An English pottery rushed this design into production the moment Parliament backed down in March 1766."
+      },
+      {
+        "id": "b2",
+        "label": "Why English Makers Celebrated",
+        "startSec": 17.35,
+        "endSec": 32.99,
+        "scale": 1.6,
+        "originX": 78,
+        "originY": 44,
+        "spotlight": null,
+        "text": "Why celebrate cancelling a British tax? American boycotts had squeezed factory orders across Staffordshire and Manchester so painfully that worried British employers marched straight to Westminster begging MPs to repeal it."
+      },
+      {
+        "id": "b3",
+        "label": "The Hidden Trap in 1766",
+        "startSec": 33.69,
+        "endSec": 48.17,
+        "scale": 1.08,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Colonists poured tea happily from triumph pots like this—forgetting the quiet Declaratory Act passed the very same month. Inside seven years, tea itself would spill into Boston Harbour."
+      }
+    ]
+  },
+  "ba_05": {
+    "audio": "/audio/museum_tours/ba_05.mp3?v=af8f7c8f",
+    "durationSec": 47.06,
+    "voiceLabel": "British Male Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Butcher’s Hall & Neat Volley",
+        "startSec": 0,
+        "endSec": 14.43,
+        "scale": 2,
+        "originX": 79,
+        "originY": 42,
+        "spotlight": null,
+        "text": "Catch the mocking sign hanging above the redcoats on the right: Butcher’s Hall. Below it, Paul Revere arranges British soldiers in a calm, lethal firing line shooting directly into helpless Boston townspeople."
+      },
+      {
+        "id": "b2",
+        "label": "Erased Snowballs & Loyal Dog",
+        "startSec": 15.18,
+        "endSec": 28.85,
+        "scale": 1.8,
+        "originX": 28,
+        "originY": 66,
+        "spotlight": null,
+        "text": "Scan the snowy street around the fallen citizens and the quiet little dog at bottom centre. Revere wiped away the ice chunks, clubs, and shouted threats described by eyewitnesses during Captain Preston’s trial."
+      },
+      {
+        "id": "b3",
+        "label": "Five Named Martyrs",
+        "startSec": 29.6,
+        "endSec": 46.29,
+        "scale": 1.15,
+        "originX": 50,
+        "originY": 78,
+        "spotlight": null,
+        "text": "Below the mourning verse sits the engraved roll naming five dead—including African-Wampanoag sailor Crispus Attucks. Courtrooms acquitted most soldiers, yet Revere’s copper print carried fury straight across every colony."
+      }
+    ]
+  },
+  "ba_06": {
+    "audio": "/audio/museum_tours/ba_06.mp3?v=aad0bf5f",
+    "durationSec": 58.44,
+    "voiceLabel": "British Female Historian",
+    "engine": "gemini_studio",
+    "tone": "solemn",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "One Name in Faded Ink",
+        "startSec": 0,
+        "endSec": 20.03,
+        "scale": 1.95,
+        "originX": 43,
+        "originY": 33,
+        "spotlight": null,
+        "text": "Trace the neat brown handwriting pressed into this blank printed line: Cato Ramsay. Dated New York, 21 April 1783, this fragile square of paper stood between hard-won liberty and forced return to plantation slavery."
+      },
+      {
+        "id": "b2",
+        "label": "Carleton’s Evacuation Order",
+        "startSec": 20.88,
+        "endSec": 37.61,
+        "scale": 1.7,
+        "originX": 50,
+        "originY": 68,
+        "spotlight": null,
+        "text": "The printed promise cites Sir Guy Carleton’s permission to sail free to Nova Scotia under order of Brigadier General Birch. Over three thousand freed Black Loyalists carried passes like this alongside the Book of Negroes."
+      },
+      {
+        "id": "b3",
+        "label": "Freedom Beyond Treaties",
+        "startSec": 38.46,
+        "endSec": 57.57,
+        "scale": 1.08,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Grand peace treaties redrew maps to the Mississippi without asking Indigenous allies. Yet one stamped dockside certificate saved a real human life—even as cold winters and rocky unequal plots waited north in Birchtown."
+      }
+    ]
   }
 };

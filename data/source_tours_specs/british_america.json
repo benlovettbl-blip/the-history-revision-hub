@@ -1,0 +1,1281 @@
+{
+  "unitId": "british_america",
+  "preserveExisting": false,
+  "tours": [
+    {
+      "id": "ba_unit_cover",
+      "mode": "unit_overture",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Open Unit Trailer",
+      "matchSourceIds": [
+        "ba_unit_cover"
+      ],
+      "title": "British America, 1713–83: Empire and Revolution",
+      "eyebrow": "UNIT OVERTURE • PHILADELPHIA, JULY 1776",
+      "image": "/images/british_america/cover_british_america.jpg",
+      "credit": "John Trumbull, Declaration of Independence (1819) • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with sweeping BBC documentary poise and measured anticipation",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Five Men at the Table",
+          "scale": 1.9,
+          "originX": 55,
+          "originY": 46,
+          "text": "Five delegates step calmly toward the desk in Philadelphia, presenting a single sheet of parchment to a crowded hall. Across the walls hang captured British colours beneath quiet crimson drapes."
+        },
+        {
+          "id": "b2",
+          "label": "2. Seventy Years Before 1776",
+          "scale": 1.55,
+          "originX": 25,
+          "originY": 48,
+          "text": "Yet sixty years earlier, almost every colonial port cheered British kings, bought London cloth, and fought beside redcoats against France. What shattered that empire so completely in a single lifetime?"
+        },
+        {
+          "id": "b3",
+          "label": "3. Liberty, Slavery & Exile",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "text": "From pirates off Charleston and resistance at Stono to Quebec, Boston, Yorktown, and Loyalist exile, follow how thirteen colonies built both a new republic and a loyal northern Canada."
+        }
+      ]
+    },
+    {
+      "id": "ba_l1_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "british_america_lesson_1_banner"
+      ],
+      "title": "Savannah Laid Out Beside the Pine Forest (1734)",
+      "eyebrow": "SETTLEMENT VIEW • GEORGIA, 1734",
+      "image": "/images/british_america/plate_georgia_savannah_1734.jpg",
+      "credit": "Peter Gordon, A View of Savannah (1734) • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with warm investigative clarity and curiosity",
+      "watchQuestion": "Compare the neat rectangular town blocks with the dense wall of pine forest behind them: what hopes and dangers did new settlers face here?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Boats Entering the River",
+          "scale": 1.85,
+          "originX": 20,
+          "originY": 75,
+          "text": "Masted ships ride low along the Savannah River while small rowing boats ferry families and timber straight toward a sandy bank. Every colony along this coast began with water access to Britain."
+        },
+        {
+          "id": "b2",
+          "label": "2. A Grid Carved Into Pines",
+          "scale": 1.65,
+          "originX": 48,
+          "originY": 44,
+          "text": "Above the bluff, neat wooden cottages sit inside strict straight squares—surrounded immediately on three sides by thick dark pine woods stretching inland toward Indigenous hunting lands."
+        },
+        {
+          "id": "b3",
+          "label": "3. Order Meets the Frontier",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Within decades, surging migration filled coastal grids and pushed Scots-Irish and German newcomers deep beyond the trees—remaking colonial wealth, class, and borderland conflict."
+        }
+      ]
+    },
+    {
+      "id": "ba_l2_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "british_america_lesson_2_banner"
+      ],
+      "title": "Armed Ships & Raiders Off the American Coast (1713–22)",
+      "eyebrow": "MARITIME SCENE • ATLANTIC SEA LANES",
+      "image": "/images/british_america/l02_banner_blackbeard_battle.jpg",
+      "credit": "Scale model of an eighteenth-century armed sailing vessel • Wikimedia Commons (CC BY-SA)",
+      "styleSuffix": "speaking with brisk maritime storytelling energy",
+      "watchQuestion": "Notice the row of gun ports squeezed beneath white sails: why did peacetime ships crossing the Atlantic still prepare for battle after 1713?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Guns Beneath the Blue Rail",
+          "scale": 1.9,
+          "originX": 56,
+          "originY": 72,
+          "text": "Beneath that bright blue stern rail run rows of dark wooden gun ports built for iron cannon. Even after European peace arrived in 1713, no valuable merchant cargo sailed unarmed."
+        },
+        {
+          "id": "b2",
+          "label": "2. Tall Canvas Built for Speed",
+          "scale": 1.65,
+          "originX": 25,
+          "originY": 46,
+          "text": "Sweeping jib sails and tall rigged masts chased Atlantic trade winds from Jamaica to Cape Cod—yet light shallow pirate sloops could still slip into inlets no heavy warship dared enter."
+        },
+        {
+          "id": "b3",
+          "label": "3. Stopping Raiders at Sea",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "When pirates blockaded Charleston harbour in May 1718, colonial governors stopped waiting on London orders—unleashing hard laws and a ruthless coastal manhunt."
+        }
+      ]
+    },
+    {
+      "id": "ba_l3_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context",
+      "matchSourceIds": [
+        "british_america_lesson_3_banner"
+      ],
+      "title": "Martin’s Best Virginia — London Tobacco Trade Label",
+      "eyebrow": "COMMERCIAL PRINT • LONDON & CHESAPEAKE",
+      "image": "/images/british_america/plate_virginia_tobacco_ad.jpg",
+      "credit": "Eighteenth-century Virginia tobacco trade card • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking quietly, clearly, and with solemn moral gravity",
+      "watchQuestion": "Read the London shop name below three small figures working the plants: what human reality does this tiny commercial label try to keep ordinary?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Three Figures in the Field",
+          "scale": 1.9,
+          "originX": 48,
+          "originY": 56,
+          "text": "Across the centre strip, three silhouetted figures bend over young tobacco leaves beneath a watching figure beside the barn. To London shoppers, this represented everyday plantation labour."
+        },
+        {
+          "id": "b2",
+          "label": "2. Twisted Roll & Shop Name",
+          "scale": 1.75,
+          "originX": 50,
+          "originY": 82,
+          "text": "Below them, crisp shop lettering advertises Virginia tobacco sold in Bloomsbury Market, while above hovers a giant braided roll of dried leaf ready for British pipes."
+        },
+        {
+          "id": "b3",
+          "label": "3. Wealth Built on Bondage",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Ordinary British consumers rarely confronted the ships, chains, and harsh slave codes driving their tobacco and rice. Understanding colonial wealth means holding both sides together."
+        }
+      ]
+    },
+    {
+      "id": "ba_l4_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context",
+      "matchSourceIds": [
+        "british_america_lesson_4_banner"
+      ],
+      "title": "Spanish Stone Bastions at St. Augustine, Florida",
+      "eyebrow": "SANCTUARY BORDERLAND • SPANISH FLORIDA",
+      "image": "/images/british_america/plate_fort_mose.jpg",
+      "credit": "Castillo de San Marcos, St. Augustine, Florida • Wikimedia Commons (CC BY-SA)",
+      "styleSuffix": "speaking solemnly and calmly with deep historical respect",
+      "watchQuestion": "Consider the thick stone walls guarding Spain’s Florida coast: why did this fortress represent hope to enslaved Carolinians and terror to planters?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Thick Coquina Stone Walls",
+          "scale": 1.85,
+          "originX": 64,
+          "originY": 58,
+          "text": "Built from dense crushed-shell coquina stone, these angled Spanish walls shrugged off British cannonballs at St. Augustine—just south of Britain’s slave-owning Carolina border."
+        },
+        {
+          "id": "b2",
+          "label": "2. Watchtower Facing North",
+          "scale": 2,
+          "originX": 52,
+          "originY": 20,
+          "text": "From stone sentry boxes facing north, Spanish soldiers and free Black defenders watched the coastal marshes—where enslaved families fleeing Carolina risked everything for sanctuary."
+        },
+        {
+          "id": "b3",
+          "label": "3. Fear That Reached New York",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "By 1739, Spain’s nearby free town at Fort Mose sparked armed marchers along the Stono River—and soon drove terrified lawmakers across both Carolina and New York into ruthless crackdowns."
+        }
+      ]
+    },
+    {
+      "id": "ba_l5_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "british_america_lesson_5_banner"
+      ],
+      "title": "John Mitchell’s Map of British & French Dominions (1755)",
+      "eyebrow": "IMPERIAL CARTOGRAPHY • NORTH AMERICA",
+      "image": "/images/british_america/l05_banner_fur_trade.jpg",
+      "credit": "John Mitchell, Map of the British and French Dominions in North America (1755) • Library of Congress (Public Domain)",
+      "styleSuffix": "speaking with sharp geographic fascination and broadcast warmth",
+      "watchQuestion": "Trace the red straight colonial borders running west into lands labelled Iroquois and Cherokee: why were drawn lines harder to enforce inland?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Coastal Colonies vs. Continent",
+          "scale": 1.85,
+          "originX": 62,
+          "originY": 60,
+          "text": "Along the Atlantic edge, coloured lines squeeze thirteen British colonies beside rocky bays—ideal for sneaking untaxed French sugar past underpaid customs deputies in the dark."
+        },
+        {
+          "id": "b2",
+          "label": "2. Inland Nations & French Canada",
+          "scale": 1.9,
+          "originX": 46,
+          "originY": 32,
+          "text": "Follow the Great Lakes northward and the map shifts completely into New France, Iroquois, and Cherokee country—vast river networks where furs, gunpowder, and diplomacy ruled."
+        },
+        {
+          "id": "b3",
+          "label": "3. Empires Competing on Paper",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "London drew neat straight boundary lines across half a continent, yet Indigenous diplomats played Britain against France—and smuggling drained customs coffers dry."
+        }
+      ]
+    },
+    {
+      "id": "ba_l6_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "british_america_lesson_6_banner"
+      ],
+      "title": "Arch Street & Second Presbyterian Church, Philadelphia",
+      "eyebrow": "URBAN PULPIT • PHILADELPHIA, 1799",
+      "image": "/images/british_america/l06_banner_whitefield_preaching.jpg",
+      "credit": "William Birch & Son, Arch Street, with the Second Presbyterian Church (1799) • Library of Congress (Public Domain)",
+      "styleSuffix": "speaking with vivid urban storytelling and measured poise",
+      "watchQuestion": "Imagine crowds twenty thousand strong overflowing this quiet brick street: how might open-air preaching shake up old church and social order?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Tall Spire Over Brick Houses",
+          "scale": 1.9,
+          "originX": 44,
+          "originY": 32,
+          "text": "A pale church steeple rises high above tidy Philadelphia brick homes—marking the world of ordered parishes, fixed pews, and polite university-trained ministers before the 1740s."
+        },
+        {
+          "id": "b2",
+          "label": "2. Carriages & City Streets",
+          "scale": 1.75,
+          "originX": 54,
+          "originY": 72,
+          "text": "Down below clatter carriages, horses, and townspeople passing straight beside open doorways. When travelling revivalists shouted from fields instead of pulpits, whole cities turned out to listen."
+        },
+        {
+          "id": "b3",
+          "label": "3. A Split Across Every Colony",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Fiery preaching united thirteen separate colonies behind one shared moment—yet bitterly split established Old Lights from enthusiastic New Lights challenging elite authority."
+        }
+      ]
+    },
+    {
+      "id": "ba_l7_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "british_america_lesson_7_banner"
+      ],
+      "title": "Eighteenth-Century Colonial Printshop & Wooden Press",
+      "eyebrow": "PRINT & REASON • PHILADELPHIA PRINTSHOP",
+      "image": "/images/british_america/l07_banner_franklin_printing.jpg",
+      "credit": "Colonial printing press scene (Detroit Publishing Co., c.1900) • Library of Congress (Public Domain)",
+      "styleSuffix": "speaking with crisp intellectual energy and warm curiosity",
+      "watchQuestion": "Watch three workers turning lead type and hanging wet pages overhead: how did small wooden presses shift political power in America?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Setting Type by Window Light",
+          "scale": 1.85,
+          "originX": 18,
+          "originY": 44,
+          "text": "Beside the bright mullioned window, an apprentice picks tiny metal letters one by one from divided wooden trays—while a broadsheet newspaper hangs pinned right behind his shoulder."
+        },
+        {
+          "id": "b2",
+          "label": "2. Pulling the Heavy Screw Press",
+          "scale": 1.9,
+          "originX": 46,
+          "originY": 46,
+          "text": "At centre stage, the pressman leans back pulling a massive wooden lever with both hands, pressing damp sheets onto freshly inked type while finished pages dry overhead."
+        },
+        {
+          "id": "b3",
+          "label": "3. Ideas Crossing Colonial Borders",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Workshops just like this carried John Locke’s rights talk, scientific debates, and Benjamin Franklin’s sharp wit from port to port—teaching colonists to argue for themselves."
+        }
+      ]
+    },
+    {
+      "id": "ba_l8_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "british_america_lesson_8_banner"
+      ],
+      "title": "New Englanders Hauling Siege Cannon Toward Louisbourg (1745)",
+      "eyebrow": "IMPERIAL FRONTIER • CAPE BRETON, 1745",
+      "image": "/images/british_america/l08_banner_louisbourg_1745.jpg",
+      "credit": "Rick Reeves / Domenick D’Andrea, Siege of Louisbourg (US National Guard historical art) • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with taut battlefield pace and dramatic restraint",
+      "watchQuestion": "See ordinary colonists straining ropes to haul heavy iron guns uphill: how would they feel if London later handed this prize straight back?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Ropes & Mud Under Iron Guns",
+          "scale": 1.95,
+          "originX": 56,
+          "originY": 66,
+          "text": "Men in red coats and woollen caps dig heels into wet turf, straining thick hemp ropes to drag a heavy cast-iron cannon up muddy coastal ridges without horses."
+        },
+        {
+          "id": "b2",
+          "label": "2. Distant Stone Fortress",
+          "scale": 2,
+          "originX": 18,
+          "originY": 18,
+          "text": "Far across the meadow rises the low spire and thick stone walls of French Louisbourg—guardian of the St. Lawrence River and Britain’s bitterest rival port."
+        },
+        {
+          "id": "b3",
+          "label": "3. A Bitter Peace Bargain",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Colonial volunteers celebrated seizing Louisbourg in 1745. Handing it back to France three years later soured colonial trust—just as new war brewed along the Ohio River."
+        }
+      ]
+    },
+    {
+      "id": "ba_l9_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "british_america_lesson_9_banner"
+      ],
+      "title": "Benjamin West, The Death of General Wolfe (1770)",
+      "eyebrow": "VICTORY PAINTING • QUEBEC, 1759",
+      "image": "/images/british_america/l09_banner_quebec_1759.jpg",
+      "credit": "Benjamin West, The Death of General Wolfe (1770) • National Gallery of Canada / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with thoughtful museum poise and crisp analytical clarity",
+      "watchQuestion": "Notice the dramatic light shining down onto dying redcoats and the kneeling Indigenous warrior: what story about victory did this 1770 painter want Britain to remember?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Kneeling Warrior Left",
+          "scale": 1.95,
+          "originX": 25,
+          "originY": 72,
+          "text": "Low on the left kneels a Haudenosaunee warrior studying the fallen commander in calm silence—a carefully posed figure added eleven years after the battle to evoke empire stretching west."
+        },
+        {
+          "id": "b2",
+          "label": "2. Wolfe Beneath Bright Light",
+          "scale": 1.85,
+          "originX": 56,
+          "originY": 62,
+          "text": "Bathed in golden sky beneath a sweeping British flag, James Wolfe collapses into officers’ arms just as smoke clears over Quebec’s distant river ships."
+        },
+        {
+          "id": "b3",
+          "label": "3. Triumph Loaded With Crisis",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Capturing Canada looked glorious on canvas, yet Britain walked away buried in crushing war debt, facing confident colonies and alarmed western nations rejecting conquest."
+        }
+      ]
+    },
+    {
+      "id": "ba_l10_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "british_america_lesson_10_banner"
+      ],
+      "title": "Pontiac’s War Across the Great Lakes (1763)",
+      "eyebrow": "FRONTIER MAP • GREAT LAKES, 1763",
+      "image": "/images/british_america/l10_banner_pontiac_council.jpg",
+      "credit": "Historical map of Pontiac’s War (1763) • Wikimedia Commons (CC BY-SA)",
+      "styleSuffix": "speaking clearly with geographic precision and calm authority",
+      "watchQuestion": "Count the bright flame symbols marking captured British forts around the Great Lakes: why did Britain struggle to hold this region after defeating France?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Forts Caught in Flames",
+          "scale": 1.85,
+          "originX": 38,
+          "originY": 42,
+          "text": "Flames mark eight smaller British forts seized inside weeks during May 1763—stretching from Fort Michilimackinac far north down to Presque Isle beside Lake Erie."
+        },
+        {
+          "id": "b2",
+          "label": "2. Detroit, Fort Pitt & Lancaster",
+          "scale": 1.9,
+          "originX": 74,
+          "originY": 58,
+          "text": "Heavy sieges pinned down Detroit and Fort Pitt, while farther east in Pennsylvania a red dot marks the brutal Conestoga killings carried out by armed Paxton Boys."
+        },
+        {
+          "id": "b3",
+          "label": "3. Forced Back to Diplomacy",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "text": "Coordinated resistance forced London to abandon cheap austerity, recall General Amherst, restore diplomatic gifts, and rush out the Proclamation boundary."
+        }
+      ]
+    },
+    {
+      "id": "ba_l11_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "british_america_lesson_11_banner"
+      ],
+      "title": "Royal Proclamation Broadside (7 October 1763)",
+      "eyebrow": "ROYAL DECREE • LONDON, OCTOBER 1763",
+      "image": "/images/british_america/plate_proclamation_1763.jpg",
+      "credit": "Royal Proclamation of 1763, printed by Mark Baskett, London • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with poised legal clarity and gentle narrative tension",
+      "watchQuestion": "Look at the towering royal crest crowning two dense columns of London print: why did rules drafted peacefully at St. James’s Palace spark fury in America?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Royal Arms Over Law",
+          "scale": 1.85,
+          "originX": 50,
+          "originY": 18,
+          "text": "An imposing royal crest declares King George’s absolute authority straight across newly won North America—printed neatly by the King’s printer in London thousands of miles away."
+        },
+        {
+          "id": "b2",
+          "label": "2. Lands Reserved Westward",
+          "scale": 1.8,
+          "originX": 72,
+          "originY": 54,
+          "text": "Hidden deep in the right column sits the explosive clause banning private land purchases and forbidding colonial settlements beyond the Appalachian watershed."
+        },
+        {
+          "id": "b3",
+          "label": "3. First Crack in Goodwill",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Within months, Britain paired this boundary with ten thousand peacetime troops and the 1764 Sugar Act—turning postwar celebration into sharp arguments over taxation and rights."
+        }
+      ]
+    },
+    {
+      "id": "ba_l12_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "british_america_lesson_12_banner"
+      ],
+      "title": "Alonzo Chappel, The Boston Massacre (5 March 1770)",
+      "eyebrow": "STREET CLASH • KING STREET, BOSTON",
+      "image": "/images/british_america/l12_banner_boston_massacre.jpg",
+      "credit": "Alonzo Chappel, Boston Massacre (19th-century engraving) • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with taut eyewitness drama and balanced historian fairness",
+      "watchQuestion": "Spot the flying clubs, crescent moon, and panicked crowd surrounding bayonets: how does this night scene differ from cleaner propaganda prints?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Dark Sky & Flying Debris",
+          "scale": 1.9,
+          "originX": 48,
+          "originY": 36,
+          "text": "Beneath a thin crescent moon and thick musket smoke, clubs and snowballs spin right above bayonet tips—capturing the messy darkness and terror of King Street."
+        },
+        {
+          "id": "b2",
+          "label": "2. Redcoats Hemmed In",
+          "scale": 1.85,
+          "originX": 68,
+          "originY": 58,
+          "text": "British regulars stand packed shoulder-to-shoulder facing angry dockworkers, while fallen townspeople sprawl across icy cobblestones beside scattered tricorne hats."
+        },
+        {
+          "id": "b3",
+          "label": "3. Two Rival Stories",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Five civilians died, including Crispus Attucks. Courtroom trials weighed chaos and provocation—yet across America, fiery prints turned the night into proof of tyranny."
+        }
+      ]
+    },
+    {
+      "id": "ba_l13_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "british_america_lesson_13_banner"
+      ],
+      "title": "The Destruction of Tea at Boston Harbor (1773)",
+      "eyebrow": "DEFIANCE LITHOGRAPH • BOSTON, 1773",
+      "image": "/images/british_america/l13_banner_boston_tea_party.jpg",
+      "credit": "Sarony & Major, The Destruction of Tea at Boston Harbor (1846) • Library of Congress (Public Domain)",
+      "styleSuffix": "speaking with crisp energy and sharp analytical contrast",
+      "watchQuestion": "Notice the cheering dockside crowd waving hats beside disguised men tipping wooden crates: why did throwing away cheap tea trigger open war?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Tea Chests Over the Rail",
+          "scale": 1.95,
+          "originX": 76,
+          "originY": 46,
+          "text": "High along the merchant ship’s dark side, disguised Sons of Liberty hoist heavy wooden chests overhead and tip them straight into freezing dark harbour water."
+        },
+        {
+          "id": "b2",
+          "label": "2. Cheering Wharf Crowds",
+          "scale": 1.85,
+          "originX": 38,
+          "originY": 74,
+          "text": "Along the stone wharf below, Boston onlookers wave tricorne hats in open celebration while square crates bob past the anchored hull behind them."
+        },
+        {
+          "id": "b3",
+          "label": "3. From Tax Row to Gunfire",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Destroying £10,000 of East India cargo convinced London to clamp down hard—uniting twelve colonies together and sparking gunfire at Lexington sixteen months later."
+        }
+      ]
+    },
+    {
+      "id": "ba_l14_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "british_america_lesson_14_banner"
+      ],
+      "title": "Surrender of General Burgoyne at Saratoga (1777)",
+      "eyebrow": "TURNING POINT • UPSTATE NEW YORK, 1777",
+      "image": "/images/british_america/l14_banner_saratoga_1777.jpg",
+      "credit": "National Bank Note Company engraving after John Trumbull, Surrender of Genl. Burgoyne • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with poised dramatic weight and historical clarity",
+      "watchQuestion": "Focus on the two generals shaking hands beside captured artillery: why did this single surrender change European minds across the Atlantic?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Two Generals Meet Centre",
+          "scale": 2,
+          "originX": 49,
+          "originY": 50,
+          "text": "Under a calm clearing surrounded by New York forest, defeated British General John Burgoyne greets American commander Horatio Gates—extending his sword in formal surrender."
+        },
+        {
+          "id": "b2",
+          "label": "2. Captured Cannon & Officers",
+          "scale": 1.85,
+          "originX": 74,
+          "originY": 58,
+          "text": "Behind Gates wait disciplined Continental officers beside captured brass artillery and neat canvas camp tents—proof American forces could trap a full royal field army."
+        },
+        {
+          "id": "b3",
+          "label": "3. Britain’s Global War Begins",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "News crossing the ocean stunned Paris and Madrid. Within months, French warships, soldiers, and loans entered the fight—transforming colonial rebellion into global war."
+        }
+      ]
+    },
+    {
+      "id": "ba_l15_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "british_america_lesson_15_banner"
+      ],
+      "title": "John Trumbull, Surrender of Lord Cornwallis at Yorktown (1781)",
+      "eyebrow": "FINAL SIEGE • YORKTOWN, OCTOBER 1781",
+      "image": "/images/british_america/l15_banner_yorktown_1781.jpg",
+      "credit": "John Trumbull, Surrender of Lord Cornwallis (1820) • US Capitol / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with calm triumph and sharp attention to international allies",
+      "watchQuestion": "Spot the white flag flying left and the Stars and Stripes right: what does this balanced lane of armies reveal about who really defeated Britain?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. White Banner of France Left",
+          "scale": 1.85,
+          "originX": 20,
+          "originY": 42,
+          "text": "Left of the muddy road floats the tall white royal banner of France beside mounted French officers—silent witness to the fleet and siege guns that sealed Cornwallis’s trap."
+        },
+        {
+          "id": "b2",
+          "label": "2. Stars & Stripes Right",
+          "scale": 1.85,
+          "originX": 82,
+          "originY": 42,
+          "text": "Opposite them wait George Washington and the Continental officers beneath the Stars and Stripes, watching eight thousand British troops march out to yield."
+        },
+        {
+          "id": "b3",
+          "label": "3. London Loses the Will",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Britain still held ports like New York, yet news of Yorktown shattered Parliament’s patience—toppling Lord North and opening peace talks in Paris."
+        }
+      ]
+    },
+    {
+      "id": "ba_l16_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "british_america_lesson_16_banner"
+      ],
+      "title": "Halifax Harbour, Nova Scotia — Haven of Exile",
+      "eyebrow": "AFTERMATH & EXILE • NOVA SCOTIA",
+      "image": "/images/british_america/l16_banner_loyalists_nova_scotia.jpg",
+      "credit": "Eighteenth-century view of Halifax, Nova Scotia • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking thoughtfully with balanced empathy and documentary depth",
+      "watchQuestion": "Look across the crowded warships anchored inside this cool northern bay: why did tens of thousands sail north here after American independence?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Anchored Ships Fill the Bay",
+          "scale": 1.85,
+          "originX": 22,
+          "originY": 60,
+          "text": "Tall-masted vessels crowd tightly across Halifax Harbour—recalling the packed evacuation fleets that carried white and Black Loyalists away from New York, Charleston, and Savannah."
+        },
+        {
+          "id": "b2",
+          "label": "2. Cold Hills & New Settlements",
+          "scale": 1.75,
+          "originX": 64,
+          "originY": 74,
+          "text": "Beyond wooden church spires stretch rocky meadows and pine hills. Black Loyalists building Birchtown received far smaller, harsher plots here than white refugees."
+        },
+        {
+          "id": "b3",
+          "label": "3. Two Nations Out of One",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "One revolution birthed both an expanding United States and a loyal northern Canada—leaving enslaved people, Indigenous nations, and exiles paying very different prices for peace."
+        }
+      ]
+    },
+    {
+      "id": "ba_map_01",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "british_america_lesson_1_plate_1"
+      ],
+      "matchImageSubstrings": [
+        "ba_map_01_thirteen_colonies_1713"
+      ],
+      "title": "Map Briefing: The Thirteen Colonies & Great Wagon Road",
+      "eyebrow": "STRATEGIC MAP BRIEFING • 1713–41",
+      "image": "/images/british_america/maps/ba_map_01_thirteen_colonies_1713.svg",
+      "credit": "HistoryStep Cartography (Natural Earth d3-geo)",
+      "styleSuffix": "speaking with crisp BBC atlas clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Coastal Strip & Regions",
+          "scale": 1.45,
+          "originX": 62,
+          "originY": 42,
+          "text": "Notice how tightly colonial cities clung to the Atlantic edge from Boston down to Charleston—separated by climate, crops, and politics into three distinct regions."
+        },
+        {
+          "id": "b2",
+          "label": "2. Great Wagon Road Inland",
+          "scale": 1.5,
+          "originX": 46,
+          "originY": 58,
+          "text": "High coastal land prices pushed Scots-Irish and German families arriving through Philadelphia south-west down the Great Wagon Road along the Appalachian valleys."
+        },
+        {
+          "id": "b3",
+          "label": "3. Appalachian Frontier Line",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "text": "Right behind those mountains lay powerful Indigenous hunting territories—turning peaceful population growth straight into bitter future border friction."
+        }
+      ]
+    },
+    {
+      "id": "ba_map_02",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "british_america_lesson_2_plate_2"
+      ],
+      "matchImageSubstrings": [
+        "ba_map_02_piracy_atlantic_coast"
+      ],
+      "title": "Map Briefing: Golden Age of Piracy Along the Coast",
+      "eyebrow": "STRATEGIC MAP BRIEFING • 1713–22",
+      "image": "/images/british_america/maps/ba_map_02_piracy_atlantic_coast.svg",
+      "credit": "HistoryStep Cartography (Natural Earth d3-geo)",
+      "styleSuffix": "speaking with crisp BBC atlas clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Charleston Blockade",
+          "scale": 1.55,
+          "originX": 40,
+          "originY": 64,
+          "text": "Follow the coast south to Charleston—blockaded for a full week in May 1718 when Blackbeard trapped wealthy Carolina ships right outside their own harbour."
+        },
+        {
+          "id": "b2",
+          "label": "2. Ocracoke Shallow Inlets",
+          "scale": 1.65,
+          "originX": 48,
+          "originY": 54,
+          "text": "Shallow sandy barrier islands around Ocracoke Inlet hid pirate sloops from heavy Royal Navy warships—until Spotswood sent light hired sloops straight in."
+        },
+        {
+          "id": "b3",
+          "label": "3. Cape Cod & Safe Lanes",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Northward near Cape Cod sank Bellamy’s captured Whydah. Clearing pirates across this entire coast cut freight insurance and protected transatlantic trade."
+        }
+      ]
+    },
+    {
+      "id": "ba_map_03",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "tone": "solemn",
+      "matchSourceIds": [
+        "british_america_lesson_3_plate_1"
+      ],
+      "matchImageSubstrings": [
+        "ba_map_03_atlantic_trade_triangle"
+      ],
+      "title": "Map Briefing: Triangular Trade & the Middle Passage",
+      "eyebrow": "STRATEGIC MAP BRIEFING • ATLANTIC WORLD",
+      "image": "/images/british_america/maps/ba_map_03_atlantic_trade_triangle.svg",
+      "credit": "HistoryStep Cartography (Natural Earth d3-geo)",
+      "styleSuffix": "speaking quietly, clearly, and solemnly",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Goods South From Britain",
+          "scale": 1.45,
+          "originX": 68,
+          "originY": 28,
+          "text": "Ships left ports such as Bristol and Liverpool carrying cloth, iron bars, copper, and firearms south toward West African trading coasts."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Middle Passage West",
+          "scale": 1.5,
+          "originX": 50,
+          "originY": 66,
+          "text": "Kidnapped men, women, and children endured weeks chained below deck crossing west into Caribbean sugar islands and mainland American plantations."
+        },
+        {
+          "id": "b3",
+          "label": "3. Crops Eastward Back Home",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "text": "Finally, slave-grown tobacco, rice, and sugar sailed north-east to Britain—tying port prosperity directly to human bondage."
+        }
+      ]
+    },
+    {
+      "id": "ba_map_04",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "tone": "solemn",
+      "matchSourceIds": [
+        "british_america_lesson_4_plate_1"
+      ],
+      "matchImageSubstrings": [
+        "ba_map_04_stono_florida_ny"
+      ],
+      "title": "Map Briefing: Stono, Fort Mose & New York (1738–41)",
+      "eyebrow": "STRATEGIC MAP BRIEFING • 1738–41",
+      "image": "/images/british_america/maps/ba_map_04_stono_florida_ny.svg",
+      "credit": "HistoryStep Cartography (Natural Earth d3-geo)",
+      "styleSuffix": "speaking solemnly and precisely",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. South Toward Fort Mose",
+          "scale": 1.55,
+          "originX": 46,
+          "originY": 68,
+          "text": "From the Stono River outside Charleston, marchers struck south along coastal roads aiming straight for Spain’s free Black fort at St. Augustine."
+        },
+        {
+          "id": "b2",
+          "label": "2. Fear Spreading North to NY",
+          "scale": 1.55,
+          "originX": 64,
+          "originY": 28,
+          "text": "Less than two years later, wartime rumours of Spain and sudden spring fires turned New York City’s Fort George into a deadly panic trial."
+        },
+        {
+          "id": "b3",
+          "label": "3. Connected Fear Along the Coast",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "text": "Distance did not calm planters or magistrates—harsh slave codes and anxious surveillance bound Carolina and New York together."
+        }
+      ]
+    },
+    {
+      "id": "ba_map_05",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "british_america_lesson_8_plate_2",
+        "british_america_lesson_9_plate_2",
+        "british_america_lesson_10_plate_2"
+      ],
+      "matchImageSubstrings": [
+        "ba_map_05_french_indian_war_1763"
+      ],
+      "title": "Map Briefing: French & Indian War & Proclamation Line",
+      "eyebrow": "STRATEGIC MAP BRIEFING • 1754–63",
+      "image": "/images/british_america/maps/ba_map_05_french_indian_war_1763.svg",
+      "credit": "HistoryStep Cartography (Natural Earth d3-geo)",
+      "styleSuffix": "speaking with crisp BBC atlas clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Ohio Forts & Early Defeats",
+          "scale": 1.55,
+          "originX": 44,
+          "originY": 58,
+          "text": "Conflict ignited west of Virginia near Fort Duquesne—where Washington surrendered in 1754 and Braddock fell into woodland ambush a year later."
+        },
+        {
+          "id": "b2",
+          "label": "2. St. Lawrence Corridor to Quebec",
+          "scale": 1.6,
+          "originX": 66,
+          "originY": 28,
+          "text": "Royal Navy fleets then drove down the St. Lawrence River from Louisbourg straight to Quebec, sealing French defeat across Canada."
+        },
+        {
+          "id": "b3",
+          "label": "3. The 1763 Boundary Line",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "text": "After Pontiac’s Great Lakes uprising, Britain drew its Appalachian Proclamation Line—protecting western nations on paper while infuriating land-hungry colonists."
+        }
+      ]
+    },
+    {
+      "id": "ba_map_06",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "british_america_lesson_13_plate_2"
+      ],
+      "matchImageSubstrings": [
+        "ba_map_06_boston_philadelphia_1775"
+      ],
+      "title": "Map Briefing: Boston, Lexington & Philadelphia (1768–75)",
+      "eyebrow": "STRATEGIC MAP BRIEFING • 1768–75",
+      "image": "/images/british_america/maps/ba_map_06_boston_philadelphia_1775.svg",
+      "credit": "HistoryStep Cartography (Natural Earth d3-geo)",
+      "styleSuffix": "speaking with sharp narrative pace",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Boston Flashpoint North",
+          "scale": 1.6,
+          "originX": 68,
+          "originY": 32,
+          "text": "Troops occupying Boston collided with dockworkers in 1770, crates sank in 1773, and gunpowder raids lit Lexington and Concord in April 1775."
+        },
+        {
+          "id": "b2",
+          "label": "2. Congress Gathers in Philadelphia",
+          "scale": 1.55,
+          "originX": 44,
+          "originY": 62,
+          "text": "Farther south sat Philadelphia—neutral meeting hub where twelve colonies welded regional protests into one Continental Congress and national army."
+        },
+        {
+          "id": "b3",
+          "label": "3. Linking New England & South",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "text": "Express riders linked both hubs swiftly, ensuring Britain could never isolate Massachusetts from Virginia or Carolina."
+        }
+      ]
+    },
+    {
+      "id": "ba_map_07",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "british_america_lesson_14_plate_5",
+        "british_america_lesson_15_plate_5"
+      ],
+      "matchImageSubstrings": [
+        "ba_map_07_war_of_independence_1776_81"
+      ],
+      "title": "Map Briefing: Saratoga to Yorktown (1776–81)",
+      "eyebrow": "STRATEGIC MAP BRIEFING • 1776–81",
+      "image": "/images/british_america/maps/ba_map_07_war_of_independence_1776_81.svg",
+      "credit": "HistoryStep Cartography (Natural Earth d3-geo)",
+      "styleSuffix": "speaking with crisp BBC campaign clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Saratoga Trap Upstate",
+          "scale": 1.55,
+          "originX": 58,
+          "originY": 28,
+          "text": "Upstate New York forests choked General Burgoyne’s advance at Saratoga in October 1777—winning vital French and Spanish alliances."
+        },
+        {
+          "id": "b2",
+          "label": "2. Southern Campaign Struggle",
+          "scale": 1.5,
+          "originX": 44,
+          "originY": 66,
+          "text": "Britain pivoted south into Georgia and the Carolinas, winning coastal battles yet losing inland countryside to resilient Patriot guerrillas."
+        },
+        {
+          "id": "b3",
+          "label": "3. Chesapeake Seal at Yorktown",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "text": "Once French warships sealed Chesapeake Bay outside Yorktown in 1781, Washington and Rochambeau forced Cornwallis’s decisive surrender."
+        }
+      ]
+    },
+    {
+      "id": "ba_map_08",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "british_america_lesson_16_plate_5"
+      ],
+      "matchImageSubstrings": [
+        "ba_map_08_loyalist_exile_1783"
+      ],
+      "title": "Map Briefing: Peace of Paris & Loyalist Exile Routes (1783)",
+      "eyebrow": "STRATEGIC MAP BRIEFING • 1783+",
+      "image": "/images/british_america/maps/ba_map_08_loyalist_exile_1783.svg",
+      "credit": "HistoryStep Cartography (Natural Earth d3-geo)",
+      "styleSuffix": "speaking with warm, reflective historical poise",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Mississippi Border West",
+          "scale": 1.45,
+          "originX": 36,
+          "originY": 54,
+          "text": "In 1783, diplomats doubled the new United States west to the Mississippi—surrendering vast interior Indigenous lands without consulting Britain’s allies."
+        },
+        {
+          "id": "b2",
+          "label": "2. North to Nova Scotia & Niagara",
+          "scale": 1.55,
+          "originX": 60,
+          "originY": 28,
+          "text": "Tens of thousands of white and Black Loyalists sailed north to Birchtown and Halifax, while Mohawk exiles followed Thayendanegea west toward Grand River."
+        },
+        {
+          "id": "b3",
+          "label": "3. Onward Across the Atlantic",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "text": "Others sailed south to the Caribbean, back to Britain, or onward to Sierra Leone in 1792—reshaping Atlantic communities far beyond America."
+        }
+      ]
+    },
+    {
+      "id": "ba_l5_plate",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "british_america_lesson_5_plate_2"
+      ],
+      "matchImageSubstrings": [
+        "plate_boston_18c_vertical"
+      ],
+      "title": "Map of Old Boston’s Narrow Peninsula & Harbour",
+      "eyebrow": "SMUGGLING PORT • BOSTON PENINSULA",
+      "image": "/images/british_america/plate_boston_18c_vertical.jpg",
+      "credit": "Historic diagram comparing Old Boston shoreline and wharves • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with crisp urban maritime energy",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Tight Neck Into the Mainland",
+          "scale": 1.85,
+          "originX": 35,
+          "originY": 82,
+          "text": "Notice the razor-thin strip linking Old Boston to the mainland at bottom centre. Almost everything travelling into New England arrived by boat along dozens of timber wharves."
+        },
+        {
+          "id": "b2",
+          "label": "2. Endless Wharves Around Harbour",
+          "scale": 1.7,
+          "originX": 70,
+          "originY": 28,
+          "text": "Circling the entire eastern shore sit crowded inlets and private docks—far too many landing spots for a handful of poorly paid customs deputies to guard after dark."
+        },
+        {
+          "id": "b3",
+          "label": "3. Smuggler Geography",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "text": "Geography itself fuelled smuggling. When Parliament taxed foreign molasses at sixpence a gallon, Boston merchants simply unloaded cheaper French cargo straight across these crowded docks."
+        }
+      ]
+    },
+    {
+      "id": "ba_l6_plate",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "british_america_lesson_6_plate_3"
+      ],
+      "matchImageSubstrings": [
+        "plate_whitefield_preaching"
+      ],
+      "title": "George Whitefield Preaching With Arms Raised",
+      "eyebrow": "REVIVALIST ENGRAVING • 18TH CENTURY",
+      "image": "/images/british_america/plate_whitefield_preaching.jpg",
+      "credit": "Eighteenth-century engraving of George Whitefield preaching • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with theatrical warmth and sharp historian balance",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Raised Hands & Open Bible",
+          "scale": 1.85,
+          "originX": 50,
+          "originY": 28,
+          "text": "Both hands fly dramatically skyward as if gripping an invisible crowd. Trained like a theatre actor, George Whitefield could make listeners weep simply by pronouncing one biblical name."
+        },
+        {
+          "id": "b2",
+          "label": "2. Preaching Beyond Stone Arches",
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 78,
+          "text": "Although this engraving places him beside an open Bible and stone arches, his real colonial fame came outdoors in muddy fields where twenty thousand people gathered across every colony."
+        },
+        {
+          "id": "b3",
+          "label": "3. Popular Emotion vs. Old Order",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "text": "Established ministers attacked his emotional style as chaotic—yet enthusiastic crowds embraced personal faith, weakening blind deference to distant colonial elites."
+        }
+      ]
+    },
+    {
+      "id": "ba_l7_plate",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "british_america_lesson_7_plate_2"
+      ],
+      "matchImageSubstrings": [
+        "plate_poor_richard_almanack"
+      ],
+      "title": "Title Page of Poor Richard’s Almanack (1739)",
+      "eyebrow": "CHEAP PRINT CULTURE • PHILADELPHIA, 1739",
+      "image": "/images/british_america/plate_poor_richard_almanack.jpg",
+      "credit": "Benjamin Franklin, Poor Richard’s Almanack (1739) • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with witty, crisp broadcast charm",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Worn Edges From Daily Use",
+          "scale": 1.75,
+          "originX": 16,
+          "originY": 54,
+          "text": "Look at the frayed stitched spine along the left margin. Almanacks were not locked inside grand libraries—ordinary farming families kept them beside the hearth all year long."
+        },
+        {
+          "id": "b2",
+          "label": "2. Science, Calendars & Tides",
+          "scale": 1.85,
+          "originX": 52,
+          "originY": 62,
+          "text": "Read down the packed table: eclipses, tides, weather predictions, court days, and latitude maths stretching from Newfoundland right down to South Carolina."
+        },
+        {
+          "id": "b3",
+          "label": "3. Franklin’s Market Name Below",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 88,
+          "text": "At the foot sits Franklin’s printing-office address near Philadelphia’s market—turning Enlightenment curiosity, practical wit, and self-improvement into shared colonial habit."
+        }
+      ]
+    },
+    {
+      "id": "ba_l11_plate",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "british_america_lesson_11_plate_5"
+      ],
+      "matchImageSubstrings": [
+        "plate_stamp_act_teapot"
+      ],
+      "title": "Stamp Act Repeal’d Celebration Teapot (1766)",
+      "eyebrow": "BOYCOTT ARTEFACT • 1766",
+      "image": "/images/british_america/plate_stamp_act_teapot.jpg",
+      "credit": "Stamp Act Repeal’d English creamware teapot (c.1766) • Peabody Essex Museum / Wikimedia Commons (CC BY-SA)",
+      "styleSuffix": "speaking with lively curator insight",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Celebrating Repeal in Red",
+          "scale": 1.85,
+          "originX": 49,
+          "originY": 57,
+          "text": "Bold red lettering beams proudly from everyday creamware: Stamp Act Repeal’d. After months of fierce protest, colonial shoppers raised English teapots to toast Parliament retreating."
+        },
+        {
+          "id": "b2",
+          "label": "2. Made for Colonial Kitchens",
+          "scale": 1.6,
+          "originX": 78,
+          "originY": 42,
+          "text": "Crucially, this teapot was crafted inside England itself—proving non-importation boycotts hurt British makers hard enough to pressure London into changing course."
+        },
+        {
+          "id": "b3",
+          "label": "3. A Fragile Peace",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "text": "Yet Parliament paired repeal with a sweeping warning claiming authority over America in every case—setting up the next tax storm almost immediately."
+        }
+      ]
+    },
+    {
+      "id": "ba_l12_plate",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "british_america_lesson_12_plate_3"
+      ],
+      "matchImageSubstrings": [
+        "plate_stamp_act_skull"
+      ],
+      "title": "“O! the fatal STAMP” Protest Woodcut (1765)",
+      "eyebrow": "NEWSPAPER PROTEST • 1765",
+      "image": "/images/british_america/plate_stamp_act_skull.jpg",
+      "credit": "Colonial newspaper emblem protesting the 1765 Stamp Act • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with biting satirical punch and precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Mocking the Royal Seal",
+          "scale": 1.85,
+          "originX": 50,
+          "originY": 48,
+          "text": "Where royal officials demanded an embossed crown stamp on every legal sheet, angry colonial printers stamped a grinning skull and crossbones right onto the corner."
+        },
+        {
+          "id": "b2",
+          "label": "2. Fatal Stamp Warning",
+          "scale": 1.75,
+          "originX": 50,
+          "originY": 86,
+          "text": "Along the border runs a blistering warning: An Emblem of the Effects of the Stamp—O! the fatal Stamp. Printers turned tax payment into a death sign for liberty."
+        },
+        {
+          "id": "b3",
+          "label": "3. Mocking Power Across Ports",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Reproduced across port newspapers, stark black woodcuts taught ordinary readers instantaneously that distant taxes threatened every colonial freedom."
+        }
+      ]
+    }
+  ]
+}

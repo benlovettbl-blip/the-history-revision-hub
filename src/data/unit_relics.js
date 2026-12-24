@@ -28,6 +28,7 @@
  */
 
 import { KS2_UNIT_RELIC_COLLECTIONS } from './unit_relics_ks2.js';
+import { KS4_UNIT_RELIC_COLLECTIONS } from './unit_relics_ks4.js';
 import { getCrossBoardMuseumBridge } from './museum_v2/cross_board_bridges.js';
 export const EXCLUDED_MUSEUM_UNITS = new Set(['the_shoah']);
 
@@ -8545,6 +8546,7 @@ export const UNIT_RELIC_COLLECTIONS = {
       {
         id: 'snw_06',
         tier: 6,
+        isSynthesisExhibit: true,
         lessonIndex: 12,
         name: 'Potosí Mint Silver 8-Reales Coin (“Piece of Eight”)',
         date: 'c1621–1665 (Successor Minting)',
@@ -8592,7 +8594,341 @@ export const UNIT_RELIC_COLLECTIONS = {
       },
     ],
   },
+  british_america: {
+    unitId: 'british_america',
+    title: 'The Unexpected Museum: Six Objects of Empire and Revolution',
+    subtitle:
+      'Examine six iconic artefacts from across British America—spanning Atlantic piracy, plantation culture, colonial cartoons, boycotts, propaganda, and Black Loyalist freedom passes.',
+    era: '1713–1783',
+    keyStage: 'GCSE',
+    curatorDebate: {
+      title: 'Settle the Historian’s Debate: What Transformed British America (1713–83)?',
+      prompt:
+        'Using the six physical objects across this unit alongside political treaties, pair one object supporting each claim below—then write your own Curator’s Plaque.',
+      writtenRecordsTerm: 'acts of Parliament and political speeches',
+      claimA: {
+        label: 'Claim A · Commerce, Print & Colonial Resistance',
+        text: 'British America broke apart mainly because booming trade, print culture, boycotts, and political propaganda turned divided provinces into a defiant Atlantic alliance.',
+      },
+      claimB: {
+        label: 'Claim B · Unequal Freedom & Human Cost',
+        text: 'Behind slogans of liberty, the real story of 1713–83 was fought over enslavement, cultural survival, broken alliances, and who actually won freedom in exile.',
+      },
+      synthesis:
+        'Acts of Parliament make 1713–83 look like a neat political march to independence, yet six objects reveal competing pressures: an armed merchant ship model exposes piracy threats off colonial coasts; The Old Plantation preserves enslaved African culture beneath harsh slave codes; Franklin’s Join, or Die woodcut proves unity first served Britain against France; a Stamp Act repeal teapot shows kitchen boycotts squeezing London factories; Revere’s Bloody Massacre engraving bends facts into continental outrage; and Cato Ramsay’s 1783 Birch Certificate testifies to fragile hard-won Black Loyalist freedom.',
+    },
+    exhibits: [
+      {
+        id: 'ba_01',
+        code: 'BA-01',
+        label: 'Exhibition Piece 01',
+        title: 'Scale Model of an 18th-Century Armed Merchant Ship',
+        subtitle: 'Atlantic Trade & Piracy Era (Whydah Context, c.1717)',
+        shortContext: 'Wood, cordage & cast-metal cannons (c.1717 context)',
+        period: 'c.1713–1722',
+        lessonId: 'lesson_2',
+        lessonLabel: 'KT 1.2: Atlantic Trade & Piracy',
+        accreditationCue: 'Complete KT 1.2 Quick Check (60%+) or Exam Practice',
+        image: 'images/british_america/plate_whydah_bell.jpg',
+        archive: 'Wikimedia Commons (CC BY-SA — maritime gallery model)',
+        mysteryClues: [
+          { label: 'Gun Deck', value: 'Rows of dark broadside cannons lining both wooden flanks alongside tight rigging' },
+          { label: 'Cargo Hatch', value: 'Open grated hatchways above the dark lower hold designed for heavy ocean cargoes' },
+          { label: 'Risk', value: 'Armed vessels still proved vulnerable to swift shallow-draft pirate sloops' },
+        ],
+        mysteryPrompt:
+          'Count the small black cannons lining this wooden merchant deck. Why did ships sailing Britain’s Atlantic trade routes carry heavy artillery during peacetime after 1713?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'To deter pirates hunting valuable cargoes',
+            isMatch: true,
+            note: 'Spot on — idle ex-navy sailors turned pirate after 1713, forcing merchants to arm ocean vessels until the 1718 Piracy Act and Spotswood’s hunt cleared coastal lanes.',
+          },
+          {
+            id: 'b',
+            text: 'To invade Spanish forts inside Mexico City during peacetime',
+            isMatch: false,
+            note: 'Private merchant ships guarded profitable cargoes rather than launching royal land invasions of Spanish Mexico.',
+          },
+          {
+            id: 'c',
+            text: 'Because Parliament banned unarmed wooden ships from carrying grain',
+            isMatch: false,
+            note: 'Parliament regulated trade destinations under the Navigation Acts, not hull cannons on grain boats.',
+          },
+        ],
+        placard:
+          'This detailed museum scale model illustrates an eighteenth-century armed merchant vessel from the era of the Whydah—captured by Samuel “Black Sam” Bellamy in 1717 before wrecking off Cape Cod. Balancing cramped cargo space against rows of broadside cannons, vessels like this powered colonial tobacco, rice, and sugar trade—and the horrors of the slave trade—until Britain suppressed piracy by 1722.',
+        revealHeading: 'What Customs Ledgers Miss',
+        revealsWhatChroniclesMiss:
+          'Dry shipping tables record tonnage and tax totals, whereas inspecting an armed merchant deck shows the daily terror of raiders off Charleston and Cape Cod.',
+        limitHeading: 'Limits of This Model',
+        evidenceLimit:
+          'Built later as a gallery reconstruction model, it illustrates typical period rigging and guns rather than surviving original planks from Bellamy’s wreck.',
+        whyItMatters:
+          'Shows how vulnerable transatlantic commerce pushed Britain to pass the 1718 Piracy Act and back Governor Spotswood’s strike against Blackbeard.',
+      },
+      {
+        id: 'ba_02',
+        code: 'BA-02',
+        label: 'Exhibition Piece 02',
+        title: 'The Old Plantation (South Carolina Watercolour)',
+        subtitle: 'Enslaved African Culture & Survival (c.1785–95)',
+        shortContext: 'Watercolour on paper • Beaufort County, South Carolina',
+        period: 'c.1785–1795',
+        lessonId: 'lesson_3',
+        lessonLabel: 'KT 1.3: Transatlantic Slavery',
+        accreditationCue: 'Complete KT 1.3 Quick Check (60%+) or Exam Practice',
+        image: 'images/british_america/plate_rice_plantation_sc.jpg',
+        archive: 'Abby Aldrich Rockefeller Folk Art Museum, Williamsburg (Public Domain)',
+        mysteryClues: [
+          { label: 'Instruments', value: 'A stringed gourd banjo (mbanza) and percussion gourd drum played outside quarters' },
+          { label: 'Dress', value: 'Crisp patterned headwraps and scarves linking coastal Carolina directly to West African heritage' },
+          { label: 'Perspective', value: 'Painted by a white planter—capturing culture while omitting daily plantation violence' },
+        ],
+        mysteryPrompt:
+          'Study the stringed gourd instrument, drum, and headwraps painted outside these wooden plantation quarters. What does this rare image reveal—and what does it hide?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'Enslaved people held equal legal rights and leisure time with planters',
+            isMatch: false,
+            note: 'Colonial slave codes stripped enslaved Africans of marriage, property, literacy, and legal testimony; this single gathering omits harsh daily coercion.',
+          },
+          {
+            id: 'b',
+            text: 'Enslaved Africans kept West African music alive',
+            isMatch: true,
+            note: 'Correct — even under strict slave codes and the 1740 Negro Act banning drums, families safeguarded African instruments, dress, and dignity.',
+          },
+          {
+            id: 'c',
+            text: 'South Carolina relied on European folk musicians instead of African labour',
+            isMatch: false,
+            note: 'West African captives built Carolina’s rice wealth and carried the musical traditions depicted right here.',
+          },
+        ],
+        placard:
+          'Attributed to planter John Rose in Beaufort County, South Carolina around 1785–95, The Old Plantation offers one of the rarest early depictions of enslaved Africans gathered outside working hours. Beside wooden quarters, musicians play an African-derived gourd banjo and drum—proof that African heritage survived beneath harsh colonial slave codes and the 1740 Negro Act.',
+        revealHeading: 'What Law Codes Miss',
+        revealsWhatChroniclesMiss:
+          'Plantation ledgers and slave statutes describe Africans only as labour or threats, whereas this watercolour preserves living music, style, and community resilience.',
+        limitHeading: 'Limits of This Painting',
+        evidenceLimit:
+          'Painted by a white enslaver after 1783, its calm mood leaves out field toil, punishment, and family separation—requiring careful provenance scrutiny.',
+        whyItMatters:
+          'Grounds KT 1.3 and KT 1.4 in real human culture surviving under Britain’s plantation economy.',
+      },
+      {
+        id: 'ba_03',
+        code: 'BA-03',
+        label: 'Exhibition Piece 03',
+        title: 'Benjamin Franklin’s “JOIN, or DIE.” Woodcut',
+        subtitle: 'Pennsylvania Gazette (9 May 1754)',
+        shortContext: 'Newspaper woodcut • Philadelphia, 1754',
+        period: '1754',
+        lessonId: 'lesson_7',
+        lessonLabel: 'KT 2.2: Enlightenment & Franklin',
+        accreditationCue: 'Complete KT 2.2 Quick Check (60%+) or Exam Practice',
+        image: 'images/british_america/plate_join_or_die.jpg',
+        archive: 'Library of Congress / Wikimedia Commons (Public Domain)',
+        mysteryClues: [
+          { label: 'Segments', value: 'Eight severed snake pieces labelled SC, NC, V, M, P, NJ, NY, and NE' },
+          { label: 'Date Check', value: 'First printed in May 1754—eleven years BEFORE the Stamp Act crisis' },
+          { label: 'Afterlife', value: 'Recycled across newspapers in 1765 and 1774 against Parliament itself' },
+        ],
+        mysteryPrompt:
+          'Read the initials beside each chopped piece of snake. Who did Benjamin Franklin originally warn divided colonies to unite against in May 1754?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'French forces and their allies in 1754',
+            isMatch: true,
+            note: 'Spot on — Franklin published this to rally support for Britain and his 1754 Albany Plan; only later did Patriot printers aim it against London.',
+          },
+          {
+            id: 'b',
+            text: 'King George III during the 1776 Declaration of Independence',
+            isMatch: false,
+            note: 'George III did not even become king until 1760—six years after Franklin first printed this cartoon in Philadelphia.',
+          },
+          {
+            id: 'c',
+            text: 'Blackbeard and Atlantic pirates off North Carolina',
+            isMatch: false,
+            note: 'Blackbeard died in 1718, thirty-six years before the Pennsylvania Gazette printed Join, or Die.',
+          },
+        ],
+        placard:
+          'Published by Benjamin Franklin in the Pennsylvania Gazette on 9 May 1754, Join, or Die is the earliest famous political cartoon in British America. Sliced into eight labelled colonial regions from South Carolina to New England, it backed Franklin’s Albany Plan for shared frontier defence against France—yet jealous assemblies rejected unity until British taxes hit a decade later.',
+        revealHeading: 'What Treaties Miss',
+        revealsWhatChroniclesMiss:
+          'Shows how cheap colonial newspapers turned complex defence arguments into one unforgettable visual warning ordinary readers grasped instantly.',
+        limitHeading: 'Limits of This Cartoon',
+        evidenceLimit:
+          'Franklin’s plea did not persuade assemblies to share power in 1754—colonial division persisted until 1765 and 1774.',
+        whyItMatters:
+          'Connects KT 2.2 print culture and Franklin’s statesmen role straight across to KT 3 revolutionary unity.',
+      },
+      {
+        id: 'ba_04',
+        code: 'BA-04',
+        label: 'Exhibition Piece 04',
+        title: '“Stamp Act Repeal’d” Creamware Teapot',
+        subtitle: 'British Pottery for the American Market (1766)',
+        shortContext: 'Glazed English creamware • c.1766',
+        period: '1766',
+        lessonId: 'lesson_12',
+        lessonLabel: 'KT 3.1: Stamp Act & Boston Massacre',
+        accreditationCue: 'Complete KT 3.1 Quick Check (60%+) or Exam Practice',
+        image: 'images/british_america/plate_stamp_act_teapot.jpg',
+        archive: 'Peabody Essex Museum (Wikimedia Commons, CC BY-SA)',
+        mysteryClues: [
+          { label: 'Inscription', value: 'Hand-painted bold red lettering inside a floral wreath: “Stamp Act Repeal’d”' },
+          { label: 'Origin', value: 'Manufactured in English potteries specifically to win back American buyers' },
+          { label: 'Blind Spot', value: 'Celebration hides Parliament’s Declaratory Act passed the very same month' },
+        ],
+        mysteryPrompt:
+          'Why did a pottery factory in England rush to paint “Stamp Act Repeal’d” across a teapot aimed at American kitchens in 1766?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'Parliament had already granted the thirteen colonies full independence',
+            isMatch: false,
+            note: 'Independence lay ten years away in 1776; in March 1766, Parliament passed the Declaratory Act claiming full authority over America.',
+          },
+          {
+            id: 'b',
+            text: 'Boycotts squeezed English factories to back repeal',
+            isMatch: true,
+            note: 'Correct — non-importation agreements squeezed English weavers and potters hard enough to push Parliament into repealing the Stamp Act inside a year.',
+          },
+          {
+            id: 'c',
+            text: 'American colonists banned tea forever after March 1766',
+            isMatch: false,
+            note: 'Celebratory teapots prove colonists welcomed British goods back briefly—until the 1767 Townshend Duties reignited boycotts.',
+          },
+        ],
+        placard:
+          'Produced in English creamware right after March 1766, this teapot celebrates Parliament’s repeal of the hated Stamp Act. American boycotts had choked sales for Staffordshire potters and Manchester cloth makers, forcing British merchants to pressure MPs into backing down—yet joyful drinkers largely ignored the Declaratory Act claiming Parliament’s right to bind America “in all cases whatsoever.”',
+        revealHeading: 'What Parliamentary Votes Miss',
+        revealsWhatChroniclesMiss:
+          'An everyday teapot brings transatlantic economic leverage to life, showing how colonial kitchen choices forced Westminster to retreat.',
+        limitHeading: 'Limits of This Object',
+        evidenceLimit:
+          'Celebration teapots reflect brief goodwill in 1766 rather than the simmering constitutional clash that flared again in 1767.',
+        whyItMatters:
+          'Proves why boycotts and merchant pressure worked—and explains why colonists felt confident confronting London again.',
+      },
+      {
+        id: 'ba_05',
+        code: 'BA-05',
+        label: 'Exhibition Piece 05',
+        title: 'Paul Revere’s “The Bloody Massacre” Engraving',
+        subtitle: 'King Street Broadsheet, Boston (March 1770)',
+        shortContext: 'Hand-coloured copper engraving • Boston, 1770',
+        period: '1770',
+        lessonId: 'lesson_12',
+        lessonLabel: 'KT 3.1: Stamp Act & Boston Massacre',
+        accreditationCue: 'Complete KT 3.1 Quick Check (60%+) or Exam Practice',
+        image: 'images/british_america/plate_boston_massacre_revere.jpg',
+        archive: 'Library of Congress / Wikimedia Commons (Public Domain)',
+        mysteryClues: [
+          { label: 'Background Sign', value: 'Custom House mockingly relabelled “BUTCHER’S HALL” above the firing redcoats' },
+          { label: 'Missing Weapons', value: 'Snowballs, ice chunks, and clubs thrown by the angry crowd are completely erased' },
+          { label: 'Victim List', value: 'Bottom caption names five dead civilians including African–Wampanoag sailor Crispus Attucks' },
+        ],
+        mysteryPrompt:
+          'Look above the soldiers’ heads for the sign reading “BUTCHER’S HALL” and at the neat redcoat firing line. Why did Paul Revere distort what happened on King Street?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'He lacked paper large enough to sketch snowballs and crowd members',
+            isMatch: false,
+            note: 'Revere packed dense verse, buildings, and even a grieving dog into the frame; omitting crowd weapons was a deliberate persuasive choice.',
+          },
+          {
+            id: 'b',
+            text: 'He was hired by King George III to defend Captain Preston in court',
+            isMatch: false,
+            note: 'John Adams defended Captain Preston in court; Patriot silversmith Revere printed furious anti-British propaganda.',
+          },
+          {
+            id: 'c',
+            text: 'To turn a messy clash into anti-British propaganda',
+            isMatch: true,
+            note: 'Spot on — bright daylight, neat volleys, and “Butcher’s Hall” transformed five tragic deaths into a continent-wide rallying symbol.',
+          },
+        ],
+        placard:
+          'Engraved by Boston silversmith Paul Revere days after 5 March 1770, The Bloody Massacre simplified a dark, chaotic clash into blistering Patriot propaganda. Beneath a mocking “Butcher’s Hall” sign, redcoats shoot calmly into helpless citizens, while mourning verse names five dead—including Crispus Attucks. In court, lawyer John Adams defended Captain Preston by insisting “facts are stubborn things.”',
+        revealHeading: 'What Trial Transcripts Miss',
+        revealsWhatChroniclesMiss:
+          'Trial verdicts acquitted most soldiers, yet Revere’s vivid print shows how outrage—not courtroom nuance—shaped American memory across all thirteen colonies.',
+        limitHeading: 'Limits of This Print',
+        evidenceLimit:
+          'As overt political propaganda copied partly from Henry Pelham, it cannot be trusted as an accurate diagram of King Street’s clash.',
+        whyItMatters:
+          'Anchors KT 3.1 propaganda analysis alongside Crispus Attucks and John Adams’s defence.',
+      },
+      {
+        id: 'ba_06',
+        code: 'BA-06',
+        isSynthesisExhibit: true,
+        label: 'Exhibition Piece 06',
+        title: 'Cato Ramsay’s Birch Certificate Freedom Pass',
+        subtitle: 'New York Evacuation Pass (21 April 1783)',
+        shortContext: 'Printed & ink-signed certificate • New York, 1783',
+        period: '1783',
+        lessonId: 'lesson_16',
+        lessonLabel: 'KT 3.5: Aftermath & Black Loyalists',
+        accreditationCue: 'Complete KT 3.5 Quick Check (60%+) or Exam Practice',
+        image: 'images/british_america/plate_book_of_negroes.jpg',
+        archive: 'National Archives / Wikimedia Commons (Public Domain)',
+        mysteryClues: [
+          { label: 'Handwritten Name', value: 'Ink script fills the blank line for Cato Ramsay, naming him free to sail' },
+          { label: 'Date & Authority', value: 'Dated New-York, 21st April 1783 under order of Sir Guy Carleton and General Birch' },
+          { label: 'Destination', value: 'Grants explicit permission “to go to Nova-Scotia, or wherever else He may think proper”' },
+        ],
+        mysteryPrompt:
+          'Why did British officers in New York hand out printed freedom passes like Cato Ramsay’s certificate right as Britain lost the War of Independence?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'To tax departing white Patriots leaving Boston after 1775',
+            isMatch: false,
+            note: 'The certificate explicitly names an escaped formerly enslaved man granted permission to leave British lines for Nova Scotia.',
+          },
+          {
+            id: 'b',
+            text: 'To enforce Thomas Jefferson’s plan ending southern slavery in 1783',
+            isMatch: false,
+            note: 'Patriot leaders demanded Britain return runaway enslaved people; Sir Guy Carleton refused for anyone who joined before peace.',
+          },
+          {
+            id: 'c',
+            text: 'To honour wartime promises to Black Loyalists',
+            isMatch: true,
+            note: 'Correct — issued alongside the Book of Negroes (3,000+ names), Birch Certificates shielded refugees from re-enslavement on New York docks.',
+          },
+        ],
+        placard:
+          'Dated New York, 21 April 1783, this Birch Certificate guaranteed Cato Ramsay Sir Guy Carleton’s permission to sail free to Nova Scotia. Printed alongside the Book of Negroes ledger recording over 3,000 Black Loyalists, such fragile papers blocked Patriot demands to return wartime escapees—though many freed exiles faced cold winters and unequal land plots in Birchtown.',
+        revealHeading: 'What Peace Treaties Miss',
+        revealsWhatChroniclesMiss:
+          'While grand treaties redraw national borders, one ink-signed passport preserves an individual formerly enslaved man’s name and legal claim to liberty.',
+        limitHeading: 'Limits of This Document',
+        evidenceLimit:
+          'A British evacuation pass proves departure freedom—not whether recipients later received fair farmland or equality inside Nova Scotia.',
+        whyItMatters:
+          'Completes British America by testing who truly gained liberty in 1783.',
+      },
+    ],
+  },
   ...KS2_UNIT_RELIC_COLLECTIONS,
+  ...KS4_UNIT_RELIC_COLLECTIONS,
 };
 
 export const ALL_PILOT_UNIT_IDS = Object.keys(UNIT_RELIC_COLLECTIONS);
