@@ -324,14 +324,23 @@ function ensureHostMessageBridgeBound() {
       const targetUnit = msg.unitId || currentItem?.unit || playlistHostState.unitId;
       const targetIdx = Number.isInteger(msg.lessonIndex) ? msg.lessonIndex : currentIndex;
       closeInfographicModal();
-      if (typeof window.launchGcseGuidedRevision === 'function' && targetUnit) {
-        window.launchGcseGuidedRevision(targetUnit, {
+      if (targetUnit) {
+        const launchOpts = {
           lessonIndex: targetIdx,
           mode: 'okay',
           startStep: 'exam',
           examQuestionId: msg.examQuestionId || null,
           examStem: msg.examStem || '',
-        });
+        };
+        if (typeof window.hhOpenGcseGuidedRevision === 'function') {
+          window.hhOpenGcseGuidedRevision(targetUnit, launchOpts);
+        } else if (typeof window.launchGcseGuidedRevision === 'function') {
+          window.launchGcseGuidedRevision(targetUnit, launchOpts);
+        } else {
+          import('./gcse_guided_revision.js')
+            .then(({ launchGuidedRevisionSession }) => launchGuidedRevisionSession(targetUnit, launchOpts))
+            .catch((err) => console.error('[Infographics] Failed to launch guided exam question:', err));
+        }
       }
     }
   });

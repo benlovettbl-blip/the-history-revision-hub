@@ -1231,8 +1231,16 @@ function attachTrainerDelegatedEvents(mainEl, { scopedQuestion = null, onActivit
 
     if (action === 'launch-guided-lesson') {
       const idx = parseInt(actionEl.getAttribute('data-lesson-index'), 10) || 0;
-      if (typeof window !== 'undefined' && typeof window.launchGcseGuidedRevision === 'function') {
-        window.launchGcseGuidedRevision(trainerState.unitId, { lessonIndex: idx });
+      if (typeof window !== 'undefined') {
+        if (typeof window.hhOpenGcseGuidedRevision === 'function') {
+          window.hhOpenGcseGuidedRevision(trainerState.unitId, { lessonIndex: idx });
+        } else if (typeof window.launchGcseGuidedRevision === 'function') {
+          window.launchGcseGuidedRevision(trainerState.unitId, { lessonIndex: idx });
+        } else {
+          import('./gcse_guided_revision.js')
+            .then(({ launchGuidedRevisionSession }) => launchGuidedRevisionSession(trainerState.unitId, { lessonIndex: idx }))
+            .catch((err) => console.error('[ExamTrainer] Failed to launch guided revision:', err));
+        }
       }
       return;
     }

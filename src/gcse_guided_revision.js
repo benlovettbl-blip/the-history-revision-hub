@@ -231,13 +231,25 @@ export async function launchGuidedRevisionSession(
 
   if (examQuestionId || examStem) {
     const lessonQs = directory?.lessons?.[targetLessonIndex]?.questions || [];
-    const normStem = String(examStem || '').replace(/\s*[\[(]\d+\s*marks?[\])]\s*$/i, '').replace(/\s+/g, ' ').trim().toLowerCase();
+    const normExamText = (raw) =>
+      String(raw || '')
+        .replace(/<[^>]+>/g, ' ')
+        .replace(/[’‘]/g, "'")
+        .replace(/[“”]/g, '"')
+        .replace(/[–—]/g, '-')
+        .replace(/^\s*(?:Q?\d+(?:\([a-z0-9]+\))?\.?\s*)/i, '')
+        .replace(/\s*[\[(]\d+\s*marks?[\])]\s*$/i, '')
+        .replace(/\s+/g, ' ')
+        .trim()
+        .toLowerCase();
+    const normStem = normExamText(examStem);
     const matchedQ =
       (examQuestionId && lessonQs.find((q) => q && q.id === examQuestionId)) ||
       (normStem &&
-        lessonQs.find((q) =>
-          String(q?.question || q?.prompt || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').toLowerCase().includes(normStem)
-        ));
+        lessonQs.find((q) => {
+          const qText = normExamText(q?.question || q?.prompt || '');
+          return qText && (qText.includes(normStem) || normStem.includes(qText));
+        }));
     if (matchedQ) plan.examQuestion = matchedQ;
   }
 
