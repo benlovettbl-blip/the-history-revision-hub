@@ -153,48 +153,48 @@
       "id": "uscr_r4_birmingham_jail_1963",
       "mode": "source_tour",
       "voiceKey": "male_historian",
-      "ctaLabel": "Audio Tour: Children’s Crusade (Birmingham, 1963)",
+      "ctaLabel": "Audio Tour: Confronting the Police Line (1963)",
       "matchSourceIds": [
         "l4_birmingham_march_washington_source_b"
       ],
       "matchImageSubstrings": [
         "usa_1963_civil_rights_march_police_line_loc"
       ],
-      "eyebrow": "Enquiry 4 · Media Shock Tour · Birmingham, May 1963",
-      "title": "Police Dogs Turned on Teenagers in Birmingham (May 1963)",
-      "credit": "Associated Press / Birmingham civil rights demonstration, 3 May 1963 (Fair Dealing Educational Study Record / Public Press Archive).",
+      "eyebrow": "Enquiry 4 · Protest Frontline Tour · Washington, 28 August 1963",
+      "title": "Civil Rights Marchers and the Police Line (28 August 1963)",
+      "credit": "Marion S. Trikosko, U.S. News & World Report Magazine Collection, 28 August 1963 (Library of Congress, Public Domain — No Known Restrictions on Publication).",
       "image": "/images/usa/kt2/usa_1963_civil_rights_march_police_line_loc.jpg",
-      "watchQuestion": "Contrast the white policeman’s grip and lunging German Shepherd against the unarmed Black teenager in neat clothes: why did this photograph shock President Kennedy?",
+      "watchQuestion": "Compare the calm, smartly dressed marchers behind the wooden fence against the batons of the uniformed officers: why did peaceful discipline make federal action impossible to ignore?",
       "beats": [
         {
           "id": "b0",
-          "label": "The Police Officer & Gripped Shirt",
-          "scale": 2.0,
-          "originX": 30,
-          "originY": 35,
+          "label": "Marchers Behind the Wooden Fence",
+          "scale": 2.05,
+          "originX": 18,
+          "originY": 24,
           "pauseBeforeSec": 0.35,
           "pauseAfterSec": 0.5,
-          "text": "Focus on the left hand of the uniformed officer grabbing teenager Walter Gadsden’s jacket inside Kelly Ingram Park on 3 May 1963. Public Safety Commissioner Bull Connor ordered officers to halt young marchers after adult arrests had slowed."
+          "text": "Start on the far left of Marion Trikosko’s photograph from 28 August 1963. A young demonstrator with a portable radio leans beside a slatted wooden fence as thousands crowd Washington."
         },
         {
           "id": "b1",
-          "label": "The Lunging Police Dog & Bystander Contrast",
-          "scale": 2.25,
-          "originX": 52,
-          "originY": 62,
+          "label": "Batons Along the Barrier",
+          "scale": 2.15,
+          "originX": 54,
+          "originY": 50,
           "pauseBeforeSec": 0.35,
           "pauseAfterSec": 0.5,
-          "text": "Look down at the German Shepherd lunging inches from the boy’s stomach while the teenager stays upright with hands lowered. Printed on front pages from New York to London, this stark contrast echoed King’s warning from Birmingham Jail that 'Wait' meant 'Never'."
+          "text": "Now follow the row of uniformed officers braced along the centre of the fence with nightsticks on their belts. Months after police dogs and fire hoses shocked viewers in Birmingham, federal leaders feared massive unrest."
         },
         {
           "id": "b2",
-          "label": "Watching Crowds & Federal Turning Point",
+          "label": "Calm Resolve & Dropped Placards",
           "scale": 1.65,
           "originX": 82,
-          "originY": 42,
+          "originY": 44,
           "pauseBeforeSec": 0.35,
           "pauseAfterSec": 0.5,
-          "text": "Notice the watching officers and bystanders on the right. President John F. Kennedy later admitted this single image made him 'sick', helping persuade the White House to propose the sweeping Civil Rights Bill weeks later."
+          "text": "Look past the officers to the marchers in crisp suits and sunglasses, with protest signs resting on the grass below. Their peaceful discipline turned moral outrage into the 1964 Civil Rights Act."
         }
       ]
     },

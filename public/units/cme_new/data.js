@@ -19879,9 +19879,9 @@ export default {
               "story_bridge": "Read Arafat's famous line to the UN General Assembly to weigh how the PLO paired diplomatic recognition with continuing armed struggle."
             }
           ],
-          "image": "/images/cme_fatah_fedayeen_lebanon_1979.jpg",
-          "image_alt": "Uniformed Palestinian Fatah fighters wearing chequered keffiyehs marching on parade through Beirut beneath a Palestinian flag in 1979.",
-          "caption": "Palestinian Fatah fighters marching in Beirut, 1979. After winning UN observer status in 1974, the PLO combined international diplomacy with armed bases inside Lebanon.",
+          "image": "/images/cme_new/kt3/cme_plo_beirut_evacuation_1982_idf.png",
+          "image_alt": "PLO fighters riding a truck during the August 1982 evacuation from Beirut, holding portraits of Yasser Arafat, Hafez al-Assad, and Che Guevara (IDF Spokesperson's Unit, CC BY-SA 3.0).",
+          "caption": "PLO fighters carrying portraits of Yasser Arafat during the August 1982 evacuation from Beirut (IDF Spokesperson's Unit, CC BY-SA 3.0, cropped from original archive plate).",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In October 1974, Arab League leaders formally recognised the **PLO** as the sole legitimate representative of the Palestinian people. Weeks later, the United Nations invited **Yasser Arafat** to address the General Assembly in New York. In his famous **speech to the UN** in November **1974**, Arafat held up a choice between peace and war. He declared that he carried both \"an olive branch and a freedom fighter’s gun.\"</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Winning official **UN observer status** gave the PLO a permanent voice on the world stage. Foreign governments now had one recognised Palestinian leader to deal with in UN debates. Even so, Israelis still refused to trust or negotiate with Arafat. The **PLO Charter** continued to deny Israel’s right to exist, and cross-border guerrilla attacks against Israeli civilians carried on.</p>"
         },
         {
@@ -27981,7 +27981,7 @@ export default {
       ],
       "significance": "Transformed Palestinians in global politics from nameless \"Arab refugees\" (as in UN Resolution 242) into an internationally recognised national movement negotiating directly with Israel.",
       "key_distinction": "The PLO is a secular nationalist umbrella organisation; Fatah is Arafat’s dominant faction inside it—distinct both from Marxist PLO rivals (PFLP) and from Islamist Hamas (outside the PLO).",
-      "image": "/images/cme_fatah_fedayeen_lebanon_1979.jpg"
+      "image": "/images/cme_new/kt3/cme_plo_beirut_evacuation_1982_idf.png"
     },
     {
       "entity_type": "organisation",

@@ -345,7 +345,7 @@
     "uscr_r1_oklahoma_water_cooler_1939": {
       "mode": "source_tour",
       "voice": "British Female Historian",
-      "ctaLabel": "Audio Tour: 1939 Oklahoma Water Cooler (1:00)",
+      "ctaLabel": "Audio Tour: 1939 Oklahoma Water Cooler (0:57)",
       "watchQuestion": "Inspect the printed sign, the paper cup, and the doors behind: how did everyday Jim Crow signs enforce separation before a single word was spoken?",
       "matchSourceIds": [
         "l1_jim_crow_brown_till_source_a"
@@ -357,8 +357,9 @@
       "eyebrow": "Enquiry 1 · Visual Evidence Tour · Oklahoma City, 1939",
       "image": "/images/usa/kt1/usa_l01_b1_colored_water_cooler_oklahoma_1939.jpg",
       "audio": "/audio/source_tours/uscr_r1_oklahoma_water_cooler_1939.mp3",
+      "audioHash": "0a4636557ca2fdf5",
       "credit": "Russell Lee, Segregated drinking water cooler at a streetcar terminal, Oklahoma City (July 1939, FSA / Library of Congress, Public Domain).",
-      "durationSec": 59.6,
+      "durationSec": 56.9,
       "beats": [
         {
           "id": "b0",
@@ -372,7 +373,7 @@
         {
           "id": "b1",
           "label": "Cup, Cooler & Separate Utility",
-          "startSec": 23.7,
+          "startSec": 22.6,
           "scale": 2.15,
           "originX": 62,
           "originY": 62,
@@ -381,7 +382,7 @@
         {
           "id": "b2",
           "label": "Everyday Architecture Behind Him",
-          "startSec": 41.7,
+          "startSec": 39.9,
           "scale": 1.65,
           "originX": 22,
           "originY": 48,
@@ -392,10 +393,10 @@
     "uscr_r2_parks_bus_diagram_1955": {
       "mode": "source_tour",
       "voice": "British Male Historian",
-      "ctaLabel": "Audio Tour: Bus 2857 Court Diagram (0:49)",
+      "ctaLabel": "Audio Tour: Bus 2857 Court Diagram (0:48)",
       "watchQuestion": "Follow the arrow pointing to Rosa Parks’s seat behind the front white rows: why does this court plan shatter myths about her December 1955 arrest?",
       "matchSourceIds": [
-        "us_civil_rights_l2_montgomery_little_rock_plate_2_tab_2"
+        "l2_montgomery_little_rock_source_a"
       ],
       "matchImageSubstrings": [
         "usa_l03_rosa_parks_bus_diagram_nara_1955"
@@ -404,8 +405,9 @@
       "eyebrow": "Enquiry 2 · Forensic Court Evidence · Montgomery, 1956",
       "image": "/images/usa/kt1/usa_l03_rosa_parks_bus_diagram_nara_1955.jpg",
       "audio": "/audio/source_tours/uscr_r2_parks_bus_diagram_1955.mp3",
+      "audioHash": "2ee56861a25393f3",
       "credit": "Official seating diagram entered in Browder v. Gayle (22 February 1956, US National Archives, Public Domain).",
-      "durationSec": 49.2,
+      "durationSec": 47.7,
       "beats": [
         {
           "id": "b0",
@@ -419,7 +421,7 @@
         {
           "id": "b1",
           "label": "The Arrow: Rosa Parks in Row 5",
-          "startSec": 14.8,
+          "startSec": 14.4,
           "scale": 2.3,
           "originX": 52,
           "originY": 44,
@@ -428,7 +430,7 @@
         {
           "id": "b2",
           "label": "Rear Door & Legal Proof in Browder v. Gayle",
-          "startSec": 31.7,
+          "startSec": 30.7,
           "scale": 1.75,
           "originX": 82,
           "originY": 52,
@@ -486,7 +488,7 @@
     "uscr_r3_durham_sitin_1960": {
       "mode": "source_tour",
       "voice": "British Female Historian",
-      "ctaLabel": "Audio Tour: Durham Sit-In Photo (1960) (0:52)",
+      "ctaLabel": "Audio Tour: Durham Sit-In Photo (1960) (0:54)",
       "watchQuestion": "Study the students’ clothes, posture, and open study book beside an empty waitress counter: why did disciplined calm give shop owners no excuse to arrest them?",
       "matchSourceIds": [
         "l3_sit_ins_freedom_rides_source_a"
@@ -498,8 +500,9 @@
       "eyebrow": "Enquiry 3 · Direct Action Tour · North Carolina, Feb 1960",
       "image": "/images/usa/kt2/usa_l2_1_s0_durham_woolworth_sitin_1960.jpg",
       "audio": "/audio/source_tours/uscr_r3_durham_sitin_1960.mp3",
+      "audioHash": "2129f186948576ea",
       "credit": "Black college students seated at a segregated Woolworth’s counter in Durham, North Carolina (10 February 1960, Herald-Sun / Public Domain).",
-      "durationSec": 51.7,
+      "durationSec": 54.5,
       "beats": [
         {
           "id": "b0",
@@ -513,7 +516,7 @@
         {
           "id": "b1",
           "label": "Open Book & Unserved Counter",
-          "startSec": 15.8,
+          "startSec": 16.7,
           "scale": 2.15,
           "originX": 78,
           "originY": 62,
@@ -522,7 +525,7 @@
         {
           "id": "b2",
           "label": "Empty Counter, Rising Youth Movement",
-          "startSec": 33.4,
+          "startSec": 35.2,
           "scale": 1.6,
           "originX": 22,
           "originY": 38,
@@ -533,54 +536,55 @@
     "uscr_r4_birmingham_jail_1963": {
       "mode": "source_tour",
       "voice": "British Male Historian",
-      "ctaLabel": "Audio Tour: Children’s Crusade (Birmingham, 1963) (0:50)",
-      "watchQuestion": "Contrast the white policeman’s grip and lunging German Shepherd against the unarmed Black teenager in neat clothes: why did this photograph shock President Kennedy?",
+      "ctaLabel": "Audio Tour: Confronting the Police Line (1963) (0:43)",
+      "watchQuestion": "Compare the calm, smartly dressed marchers behind the wooden fence against the batons of the uniformed officers: why did peaceful discipline make federal action impossible to ignore?",
       "matchSourceIds": [
         "l4_birmingham_march_washington_source_b"
       ],
       "matchImageSubstrings": [
-        "birmingham-protests-dogs-1963"
+        "usa_1963_civil_rights_march_police_line_loc"
       ],
-      "title": "Police Dogs Turned on Teenagers in Birmingham (May 1963)",
-      "eyebrow": "Enquiry 4 · Media Shock Tour · Birmingham, May 1963",
-      "image": "/units/usa/assets/sources/birmingham-protests-dogs-1963.jpg",
+      "title": "Civil Rights Marchers and the Police Line (28 August 1963)",
+      "eyebrow": "Enquiry 4 · Protest Frontline Tour · Washington, 28 August 1963",
+      "image": "/images/usa/kt2/usa_1963_civil_rights_march_police_line_loc.jpg",
       "audio": "/audio/source_tours/uscr_r4_birmingham_jail_1963.mp3",
-      "credit": "Associated Press / Birmingham civil rights demonstration, 3 May 1963 (Fair Dealing Educational Study Record / Public Press Archive).",
-      "durationSec": 50.1,
+      "audioHash": "f9e2f83a366e12fa",
+      "credit": "Marion S. Trikosko, U.S. News & World Report Magazine Collection, 28 August 1963 (Library of Congress, Public Domain — No Known Restrictions on Publication).",
+      "durationSec": 43.3,
       "beats": [
         {
           "id": "b0",
-          "label": "The Police Officer & Gripped Shirt",
+          "label": "Marchers Behind the Wooden Fence",
           "startSec": 0,
-          "scale": 2,
-          "originX": 30,
-          "originY": 35,
-          "subtitle": "Focus on the left hand of the uniformed officer grabbing teenager Walter Gadsden’s jacket inside Kelly Ingram Park on 3 May 1963. Public Safety Commissioner Bull Connor ordered officers to halt young marchers after adult arrests had slowed."
+          "scale": 2.05,
+          "originX": 18,
+          "originY": 24,
+          "subtitle": "Start on the far left of Marion Trikosko’s photograph from 28 August 1963. A young demonstrator with a portable radio leans beside a slatted wooden fence as thousands crowd Washington."
         },
         {
           "id": "b1",
-          "label": "The Lunging Police Dog & Bystander Contrast",
-          "startSec": 16.3,
-          "scale": 2.25,
-          "originX": 52,
-          "originY": 62,
-          "subtitle": "Look down at the German Shepherd lunging inches from the boy’s stomach while the teenager stays upright with hands lowered. Printed on front pages from New York to London, this stark contrast echoed King’s warning from Birmingham Jail that 'Wait' meant 'Never'."
+          "label": "Batons Along the Barrier",
+          "startSec": 13.2,
+          "scale": 2.15,
+          "originX": 54,
+          "originY": 50,
+          "subtitle": "Now follow the row of uniformed officers braced along the centre of the fence with nightsticks on their belts. Months after police dogs and fire hoses shocked viewers in Birmingham, federal leaders feared massive unrest."
         },
         {
           "id": "b2",
-          "label": "Watching Crowds & Federal Turning Point",
-          "startSec": 34.4,
+          "label": "Calm Resolve & Dropped Placards",
+          "startSec": 28.6,
           "scale": 1.65,
           "originX": 82,
-          "originY": 42,
-          "subtitle": "Notice the watching officers and bystanders on the right. President John F. Kennedy later admitted this single image made him 'sick', helping persuade the White House to propose the sweeping Civil Rights Bill weeks later."
+          "originY": 44,
+          "subtitle": "Look past the officers to the marchers in crisp suits and sunglasses, with protest signs resting on the grass below. Their peaceful discipline turned moral outrage into the 1964 Civil Rights Act."
         }
       ]
     },
     "uscr_r5_edmund_pettus_1965": {
       "mode": "source_tour",
       "voice": "British Female Historian",
-      "ctaLabel": "Audio Tour: Selma Edmund Pettus Bridge (1965) (0:58)",
+      "ctaLabel": "Audio Tour: Selma Edmund Pettus Bridge (1965) (1:00)",
       "watchQuestion": "Compare the line of white-helmeted state troopers across the highway against the unarmed column topping the bridge behind: why did television cameras decide the outcome?",
       "matchSourceIds": [
         "l5_selma_voting_rights_source_c"
@@ -592,8 +596,9 @@
       "eyebrow": "Enquiry 5 · Confrontation Tour · Selma, 7 March 1965",
       "image": "/images/usa/kt2/usa_l2_2_s3_bloody_sunday_troopers_doj_1965.jpg",
       "audio": "/audio/source_tours/uscr_r5_edmund_pettus_1965.mp3",
+      "audioHash": "fa95cb19deaccebd",
       "credit": "State troopers confronting voting-rights marchers on Edmund Pettus Bridge, Selma (7 March 1965, US Department of Justice / NARA, Public Domain).",
-      "durationSec": 57.5,
+      "durationSec": 60.5,
       "beats": [
         {
           "id": "b0",
@@ -607,7 +612,7 @@
         {
           "id": "b1",
           "label": "Over the Arch: Unarmed Marchers",
-          "startSec": 17.7,
+          "startSec": 18.6,
           "scale": 2.2,
           "originX": 62,
           "originY": 40,
@@ -616,7 +621,7 @@
         {
           "id": "b2",
           "label": "Patrol Cars & National TV Shock",
-          "startSec": 34.9,
+          "startSec": 36.8,
           "scale": 1.75,
           "originX": 82,
           "originY": 55,
@@ -627,7 +632,7 @@
     "uscr_r6_mlk_malcolm_1964": {
       "mode": "source_tour",
       "voice": "British Male Historian",
-      "ctaLabel": "Audio Tour: MLK & Malcolm X (26 March 1964) (0:50)",
+      "ctaLabel": "Audio Tour: MLK & Malcolm X (26 March 1964) (0:54)",
       "watchQuestion": "Look at the shared handshake and open smiles beside press microphones inside Congress: how fair is it to see King and Malcolm X as pure opposites?",
       "matchSourceIds": [
         "l6_malcolm_x_black_power_source_a"
@@ -639,8 +644,9 @@
       "eyebrow": "Enquiry 6 · Leadership Contrast · US Capitol, March 1964",
       "image": "/images/upgraded/gcse-p3/usa_l07_banner_mlk_malcolm_x_capitol_1964.jpg",
       "audio": "/audio/source_tours/uscr_r6_mlk_malcolm_1964.mp3",
+      "audioHash": "f59d99844a5342c2",
       "credit": "Marion S. Trikosko, Dr Martin Luther King Jr. and Malcolm X smiling during a brief meeting at the US Capitol (26 March 1964, Library of Congress, Public Domain).",
-      "durationSec": 49.9,
+      "durationSec": 53.7,
       "beats": [
         {
           "id": "b0",
@@ -654,7 +660,7 @@
         {
           "id": "b1",
           "label": "Handclasp & Mutual Warmth",
-          "startSec": 17.6,
+          "startSec": 18.9,
           "scale": 2.25,
           "originX": 48,
           "originY": 48,
@@ -663,7 +669,7 @@
         {
           "id": "b2",
           "label": "Press Surround & Shared Turning Point",
-          "startSec": 30.8,
+          "startSec": 33.1,
           "scale": 1.85,
           "originX": 24,
           "originY": 55,
@@ -674,7 +680,7 @@
     "uscr_r7_bristol_march_1963": {
       "mode": "source_tour",
       "voice": "British Female Historian",
-      "ctaLabel": "Audio Tour: Bristol Bus Boycott March (1963) (0:51)",
+      "ctaLabel": "Audio Tour: Bristol Bus Boycott March (1963) (0:52)",
       "watchQuestion": "Read the hand-painted placards carried down a wet British street: how did local student allies help Black and Asian Bristolians win on the exact day of King’s Washington speech?",
       "matchSourceIds": [
         "l7_global_protest_bristol_mexico_source_a"
@@ -686,8 +692,9 @@
       "eyebrow": "Enquiry 7 · Transatlantic Tour · Bristol, May 1963",
       "image": "/images/post_war_britain/bristol_bus_boycott_student_march_1963.jpg",
       "audio": "/audio/source_tours/uscr_r7_bristol_march_1963.mp3",
+      "audioHash": "398c8f8af13bf6c4",
       "credit": "Bristol University students marching through Bristol with handmade placards supporting the Bristol Bus Boycott (May 1963, Public Domain).",
-      "durationSec": 51.5,
+      "durationSec": 52.5,
       "beats": [
         {
           "id": "b0",
@@ -701,7 +708,7 @@
         {
           "id": "b1",
           "label": "Job Rights Placards Behind",
-          "startSec": 16.6,
+          "startSec": 16.9,
           "scale": 2.2,
           "originX": 68,
           "originY": 36,
@@ -710,7 +717,7 @@
         {
           "id": "b2",
           "label": "British Terraced Street & 28 August Echo",
-          "startSec": 32.8,
+          "startSec": 33.4,
           "scale": 1.65,
           "originX": 50,
           "originY": 72,
@@ -721,7 +728,7 @@
     "uscr_cf_little_rock_1957": {
       "mode": "source_tour",
       "voice": "British Male Historian",
-      "ctaLabel": "Centrefold Tour A · Little Rock (1957) (0:56)",
+      "ctaLabel": "Centrefold Tour A · Little Rock (1957) (0:58)",
       "watchQuestion": "Look at the steel helmets, Army convoy, and school entrance: what forced reluctant President Eisenhower to send federal soldiers to enforce school integration?",
       "matchSourceIds": [
         "l2_montgomery_little_rock_centrefold"
@@ -733,8 +740,9 @@
       "eyebrow": "Centrefold Compare A · Arkansas, September 1957",
       "image": "/images/usa/kt1/usa_l02_101st_airborne_little_rock_1957.jpg",
       "audio": "/audio/source_tours/uscr_cf_little_rock_1957.mp3",
+      "audioHash": "5b7af7f15b61222a",
       "credit": "Troops of the 101st Airborne Division escorting Black students at Central High School, Little Rock (September 1957, NARA, Public Domain).",
-      "durationSec": 55.7,
+      "durationSec": 57.6,
       "beats": [
         {
           "id": "b0",
@@ -748,7 +756,7 @@
         {
           "id": "b1",
           "label": "Arriving Under Armed Guard",
-          "startSec": 21.5,
+          "startSec": 22.3,
           "scale": 2.15,
           "originX": 54,
           "originY": 52,
@@ -757,7 +765,7 @@
         {
           "id": "b2",
           "label": "1957 vs 1965: When Troops Arrived",
-          "startSec": 39,
+          "startSec": 40.4,
           "scale": 1.65,
           "originX": 78,
           "originY": 45,
@@ -768,7 +776,7 @@
     "uscr_cf_selma_frontline_1965": {
       "mode": "source_tour",
       "voice": "British Female Historian",
-      "ctaLabel": "Centrefold Tour B · Selma to Montgomery (1965) (0:58)",
+      "ctaLabel": "Centrefold Tour B · Selma to Montgomery (1965) (0:57)",
       "watchQuestion": "Look along the linked arms stretching down Highway 80 two weeks after Bloody Sunday: how did ordinary families turn state terror into the 1965 Voting Rights Act?",
       "matchSourceIds": [
         "l5_selma_voting_rights_centrefold"
@@ -780,8 +788,9 @@
       "eyebrow": "Centrefold Compare B · Highway 80, March 1965",
       "image": "/images/usa/kt2/usa_l2_2_b3_selma_march_frontline_1965.jpg",
       "audio": "/audio/source_tours/uscr_cf_selma_frontline_1965.mp3",
+      "audioHash": "206ad5c937643b1d",
       "credit": "Martin Luther King Jr., Coretta Scott King, children, and civil rights marchers along the Selma to Montgomery route (March 1965, Library of Congress / Peter Pettus, Public Domain).",
-      "durationSec": 57.6,
+      "durationSec": 57.4,
       "beats": [
         {
           "id": "b0",
@@ -804,7 +813,7 @@
         {
           "id": "b2",
           "label": "From 1957 Escort to 1965 Mass Victory",
-          "startSec": 38.6,
+          "startSec": 38.5,
           "scale": 1.65,
           "originX": 82,
           "originY": 58,
@@ -815,7 +824,7 @@
     "uscr_l1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "ctaLabel": "Enter the Scene (0:38)",
+      "ctaLabel": "Enter the Scene (0:41)",
       "watchQuestion": "Compare the cheerful Dr. Pepper billboard above with the arrows and doorways painted below: how did everyday buildings teach segregation before anyone spoke a word?",
       "matchSourceIds": [
         "us_civil_rights_l1_jim_crow_brown_till_banner"
@@ -824,8 +833,9 @@
       "eyebrow": "LESSON SCENE SETTER • BELZONI, MISSISSIPPI",
       "image": "/images/upgraded/gcse-p3/usa_l01_banner_jim_crow_cinema_belzoni_ms.jpg",
       "audio": "/audio/source_tours/uscr_l1_banner.mp3",
+      "audioHash": "a380a0aaffff2153",
       "credit": "Marion Post Wolcott, segregated cinema outside staircase in Belzoni, Mississippi, October 1939 (FSA / Library of Congress, Public Domain).",
-      "durationSec": 38.5,
+      "durationSec": 40.5,
       "beats": [
         {
           "id": "b1",
@@ -839,7 +849,7 @@
         {
           "id": "b2",
           "label": "2. The Exposed Staircase",
-          "startSec": 8.8,
+          "startSec": 9.3,
           "scale": 2.1,
           "originX": 54,
           "originY": 66,
@@ -848,7 +858,7 @@
         {
           "id": "b3",
           "label": "3. Tucked Right Underneath",
-          "startSec": 24.2,
+          "startSec": 25.5,
           "scale": 2.2,
           "originX": 19,
           "originY": 82,
@@ -857,9 +867,9 @@
       ]
     },
     "uscr_l1_cameo": {
-      "mode": "archived_cameo",
+      "mode": "cameo_intro",
       "voice": "British Female Historian",
-      "ctaLabel": "Audio Tour (0:32)",
+      "ctaLabel": "Audio Tour (0:31)",
       "matchSourceIds": [
         "us_civil_rights_l1_jim_crow_brown_till_cameo"
       ],
@@ -867,8 +877,9 @@
       "eyebrow": "KEY INDIVIDUAL CLUE • NAACP LEGAL STRATEGY",
       "image": "/units/usa/assets/sources/portraits/thurgood_marshall.jpg",
       "audio": "/audio/source_tours/uscr_l1_cameo.mp3",
+      "audioHash": "1434b564474c4740",
       "credit": "Portrait of Thurgood Marshall (1908–1993), NAACP Chief Legal Counsel and later first Black US Supreme Court Justice (Library of Congress, Public Domain).",
-      "durationSec": 32.4,
+      "durationSec": 31.1,
       "beats": [
         {
           "id": "b1",
@@ -882,7 +893,7 @@
         {
           "id": "b2",
           "label": "2. Twenty-Nine Victories",
-          "startSec": 10.7,
+          "startSec": 10.3,
           "scale": 1.9,
           "originX": 55,
           "originY": 74,
@@ -891,7 +902,7 @@
         {
           "id": "b3",
           "label": "3. Paper Law vs Real Life",
-          "startSec": 21.4,
+          "startSec": 20.5,
           "scale": 1.55,
           "originX": 50,
           "originY": 50,
@@ -902,7 +913,7 @@
     "uscr_l2_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "ctaLabel": "Enter the Scene (0:42)",
+      "ctaLabel": "Enter the Scene (0:41)",
       "watchQuestion": "Look at the grand symmetrical entrance and broad front steps of this Arkansas high school: why did nine teenagers walking through these doors require the US Army?",
       "matchSourceIds": [
         "us_civil_rights_l2_montgomery_little_rock_banner"
@@ -911,8 +922,9 @@
       "eyebrow": "LESSON SCENE SETTER • LITTLE ROCK, ARKANSAS",
       "image": "/images/usa/kt1/usa_l02_banner_central_high_little_rock_loc.jpg",
       "audio": "/audio/source_tours/uscr_l2_banner.mp3",
+      "audioHash": "15df113f9bc0ca4f",
       "credit": "Facade of Little Rock Central High School, Arkansas (Library of Congress, Public Domain).",
-      "durationSec": 41.5,
+      "durationSec": 41,
       "beats": [
         {
           "id": "b1",
@@ -926,7 +938,7 @@
         {
           "id": "b2",
           "label": "2. Four Stone Statues",
-          "startSec": 13.1,
+          "startSec": 13,
           "scale": 2.2,
           "originX": 51,
           "originY": 56,
@@ -935,7 +947,7 @@
         {
           "id": "b3",
           "label": "3. The Front Steps",
-          "startSec": 27.2,
+          "startSec": 26.9,
           "scale": 2,
           "originX": 51,
           "originY": 82,
@@ -944,7 +956,7 @@
       ]
     },
     "uscr_l2_cameo": {
-      "mode": "portrait_audio",
+      "mode": "cameo_intro",
       "voice": "British Male Historian",
       "ctaLabel": "Audio Tour (0:36)",
       "matchSourceIds": [
@@ -954,8 +966,9 @@
       "eyebrow": "KEY INDIVIDUAL CLUE • MONTGOMERY, 1955",
       "image": "/units/usa/assets/sources/portraits/rosa_parks.jpg",
       "audio": "/audio/source_tours/uscr_l2_cameo.mp3",
+      "audioHash": "39d7bd692fe8fbd2",
       "credit": "Archival portrait of Rosa Parks (1913–2005), Montgomery NAACP branch secretary (Library of Congress, Public Domain).",
-      "durationSec": 35.6,
+      "durationSec": 35.8,
       "beats": [
         {
           "id": "b1",
@@ -969,7 +982,7 @@
         {
           "id": "b2",
           "label": "2. Twelve Years an Organiser",
-          "startSec": 11.3,
+          "startSec": 11.4,
           "scale": 1.85,
           "originX": 50,
           "originY": 64,
@@ -978,7 +991,7 @@
         {
           "id": "b3",
           "label": "3. Launching 381 Days",
-          "startSec": 22.7,
+          "startSec": 22.8,
           "scale": 1.5,
           "originX": 50,
           "originY": 48,
@@ -989,7 +1002,7 @@
     "uscr_l3_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "ctaLabel": "Enter the Scene (0:41)",
+      "ctaLabel": "Enter the Scene (0:37)",
       "watchQuestion": "Look at the bold Woolworth sign and the archival photo panel of four young men in the left window: why did ordering a cup of coffee change an entire movement?",
       "matchSourceIds": [
         "us_civil_rights_l3_sit_ins_freedom_rides_banner"
@@ -998,8 +1011,9 @@
       "eyebrow": "LESSON SCENE SETTER • GREENSBORO, NORTH CAROLINA",
       "image": "/images/upgraded/gcse-p3/usa_l05_banner_woolworth_greensboro_facade.jpg",
       "audio": "/audio/source_tours/uscr_l3_banner.mp3",
+      "audioHash": "f73d180d07cf0e91",
       "credit": "Historic F. W. Woolworth building facade in Greensboro, North Carolina, displaying archival window portraits of the 1960 Greensboro Four (Public Domain).",
-      "durationSec": 41.4,
+      "durationSec": 37,
       "beats": [
         {
           "id": "b1",
@@ -1013,7 +1027,7 @@
         {
           "id": "b2",
           "label": "2. Four College Freshmen",
-          "startSec": 13.9,
+          "startSec": 12.4,
           "scale": 2.25,
           "originX": 14,
           "originY": 66,
@@ -1022,7 +1036,7 @@
         {
           "id": "b3",
           "label": "3. Sparks Across Fifty Cities",
-          "startSec": 25.9,
+          "startSec": 23,
           "scale": 1.85,
           "originX": 34,
           "originY": 56,
@@ -1031,9 +1045,9 @@
       ]
     },
     "uscr_l3_cameo": {
-      "mode": "portrait_audio",
+      "mode": "cameo_intro",
       "voice": "British Female Historian",
-      "ctaLabel": "Audio Tour (0:40)",
+      "ctaLabel": "Audio Tour (0:37)",
       "matchSourceIds": [
         "us_civil_rights_l3_sit_ins_freedom_rides_cameo"
       ],
@@ -1041,8 +1055,9 @@
       "eyebrow": "KEY INDIVIDUAL CLUE • FOUNDING OF SNCC",
       "image": "/images/usa/kt2/usa_l2_1_b1_ella_baker_sncc.jpg",
       "audio": "/audio/source_tours/uscr_l3_cameo.mp3",
+      "audioHash": "9206d8824efaaa23",
       "credit": "Archival portrait of veteran civil rights organiser Ella Baker (1903–1986) (Public Domain).",
-      "durationSec": 40.3,
+      "durationSec": 36.8,
       "beats": [
         {
           "id": "b1",
@@ -1056,7 +1071,7 @@
         {
           "id": "b2",
           "label": "2. Protecting Youth Independence",
-          "startSec": 12.3,
+          "startSec": 11.2,
           "scale": 1.85,
           "originX": 46,
           "originY": 66,
@@ -1065,7 +1080,7 @@
         {
           "id": "b3",
           "label": "3. Leading From Below",
-          "startSec": 27.3,
+          "startSec": 24.9,
           "scale": 1.55,
           "originX": 50,
           "originY": 48,
@@ -1076,7 +1091,7 @@
     "uscr_l4_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "ctaLabel": "Enter the Scene (0:38)",
+      "ctaLabel": "Enter the Scene (0:42)",
       "watchQuestion": "Read the three printed placards rising above the linked arms: why did this famous 1963 march demand ‘Jobs For All’ alongside voting rights and integrated schools?",
       "matchSourceIds": [
         "us_civil_rights_l4_birmingham_march_washington_banner"
@@ -1085,8 +1100,9 @@
       "eyebrow": "LESSON SCENE SETTER • MARCH ON WASHINGTON",
       "image": "/images/usa_march_on_washington_leaders.jpg",
       "audio": "/audio/source_tours/uscr_l4_banner.mp3",
+      "audioHash": "311efb73f4d1dd64",
       "credit": "Civil rights and labour leaders linking arms at the March on Washington for Jobs and Freedom, 28 August 1963 (NARA, Public Domain).",
-      "durationSec": 37.8,
+      "durationSec": 41.7,
       "beats": [
         {
           "id": "b1",
@@ -1100,7 +1116,7 @@
         {
           "id": "b2",
           "label": "2. Schools, Votes & Jobs",
-          "startSec": 13.6,
+          "startSec": 15,
           "scale": 2.15,
           "originX": 46,
           "originY": 16,
@@ -1109,7 +1125,7 @@
         {
           "id": "b3",
           "label": "3. Pressure on the White House",
-          "startSec": 25.3,
+          "startSec": 28,
           "scale": 1.7,
           "originX": 66,
           "originY": 36,
@@ -1118,9 +1134,9 @@
       ]
     },
     "uscr_l4_cameo": {
-      "mode": "portrait_audio",
+      "mode": "cameo_intro",
       "voice": "British Male Historian",
-      "ctaLabel": "Audio Tour (0:33)",
+      "ctaLabel": "Audio Tour (0:35)",
       "matchSourceIds": [
         "us_civil_rights_l4_birmingham_march_washington_cameo"
       ],
@@ -1128,8 +1144,9 @@
       "eyebrow": "KEY INDIVIDUAL CLUE • BIRMINGHAM & WASHINGTON",
       "image": "/units/usa/assets/sources/portraits/mlk.jpg",
       "audio": "/audio/source_tours/uscr_l4_cameo.mp3",
+      "audioHash": "383fda25f98babe5",
       "credit": "Portrait of Dr Martin Luther King Jr. (1929–1968) resting his hands on a lectern (Public Domain).",
-      "durationSec": 33.5,
+      "durationSec": 35.1,
       "beats": [
         {
           "id": "b1",
@@ -1143,7 +1160,7 @@
         {
           "id": "b2",
           "label": "2. Steady Hands, High Stakes",
-          "startSec": 10.8,
+          "startSec": 11.3,
           "scale": 2.05,
           "originX": 38,
           "originY": 78,
@@ -1152,7 +1169,7 @@
         {
           "id": "b3",
           "label": "3. Strategy Behind the Dream",
-          "startSec": 21.6,
+          "startSec": 22.7,
           "scale": 1.55,
           "originX": 54,
           "originY": 50,
@@ -1163,7 +1180,7 @@
     "uscr_l4_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
-      "ctaLabel": "Audio Tour (0:40)",
+      "ctaLabel": "Audio Tour (0:41)",
       "matchSourceIds": [
         "l4_birmingham_march_washington_source_c"
       ],
@@ -1174,8 +1191,9 @@
       "eyebrow": "EYEWITNESS PERSPECTIVE • NARA 542069",
       "image": "/units/usa/assets/sources/march-on-washington-crowd.jpg",
       "audio": "/audio/source_tours/uscr_l4_src.mp3",
+      "audioHash": "654f1efc30a78f05",
       "credit": "View from the Lincoln Memorial overlooking 250,000 demonstrators lining the Reflecting Pool, 28 August 1963 (NARA 542069, Public Domain).",
-      "durationSec": 39.7,
+      "durationSec": 41.1,
       "beats": [
         {
           "id": "b1",
@@ -1189,7 +1207,7 @@
         {
           "id": "b2",
           "label": "2. Both Banks Packed Solid",
-          "startSec": 12.7,
+          "startSec": 13.2,
           "scale": 2.15,
           "originX": 50,
           "originY": 44,
@@ -1198,7 +1216,7 @@
         {
           "id": "b3",
           "label": "3. Refuting White House Fears",
-          "startSec": 26.3,
+          "startSec": 27.3,
           "scale": 1.75,
           "originX": 38,
           "originY": 56,
@@ -1209,7 +1227,7 @@
     "uscr_l5_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "ctaLabel": "Enter the Scene (0:35)",
+      "ctaLabel": "Enter the Scene (0:36)",
       "watchQuestion": "Look first at the three young children holding hands in striped jumpers right in front of Dr King: why were whole families still marching for the vote after the 1964 Act?",
       "matchSourceIds": [
         "us_civil_rights_l5_selma_voting_rights_banner"
@@ -1218,8 +1236,9 @@
       "eyebrow": "LESSON SCENE SETTER • SELMA TO MONTGOMERY, 1965",
       "image": "/images/usa/kt2/usa_l2_2_b3_selma_march_frontline_1965.jpg",
       "audio": "/audio/source_tours/uscr_l5_banner.mp3",
+      "audioHash": "d9e51d91b61c6eb0",
       "credit": "Children, clergy, Dr Martin Luther King Jr., and Coretta Scott King singing on the Selma to Montgomery March, March 1965 (Library of Congress, Public Domain).",
-      "durationSec": 34.5,
+      "durationSec": 36.1,
       "beats": [
         {
           "id": "b1",
@@ -1233,7 +1252,7 @@
         {
           "id": "b2",
           "label": "2. Clergy & Kings Behind Them",
-          "startSec": 10.3,
+          "startSec": 10.8,
           "scale": 2.05,
           "originX": 44,
           "originY": 26,
@@ -1242,7 +1261,7 @@
         {
           "id": "b3",
           "label": "3. Why Was the Vote Still Missing?",
-          "startSec": 22.3,
+          "startSec": 23.3,
           "scale": 1.65,
           "originX": 72,
           "originY": 30,
@@ -1251,9 +1270,9 @@
       ]
     },
     "uscr_l5_cameo": {
-      "mode": "archived_cameo",
+      "mode": "cameo_intro",
       "voice": "British Female Historian",
-      "ctaLabel": "Audio Tour (0:34)",
+      "ctaLabel": "Audio Tour (0:35)",
       "matchSourceIds": [
         "us_civil_rights_l5_selma_voting_rights_cameo"
       ],
@@ -1261,8 +1280,9 @@
       "eyebrow": "KEY INDIVIDUAL CLUE • JOHN LEWIS",
       "image": "/images/usa/kt2/usa_l2_1_cameo_john_lewis_1964.jpg",
       "audio": "/audio/source_tours/uscr_l5_cameo.mp3",
+      "audioHash": "22c8ee3d9161dfb9",
       "credit": "Portrait of SNCC chairman John Lewis (1940–2020) speaking at press microphones, 1964 (Public Domain).",
-      "durationSec": 34.1,
+      "durationSec": 34.9,
       "beats": [
         {
           "id": "b1",
@@ -1276,7 +1296,7 @@
         {
           "id": "b2",
           "label": "2. ‘Good Trouble’",
-          "startSec": 11.4,
+          "startSec": 11.7,
           "scale": 1.95,
           "originX": 60,
           "originY": 70,
@@ -1285,7 +1305,7 @@
         {
           "id": "b3",
           "label": "3. Bloody Sunday",
-          "startSec": 22.8,
+          "startSec": 23.4,
           "scale": 1.5,
           "originX": 50,
           "originY": 48,
@@ -1296,7 +1316,7 @@
     "uscr_l5_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
-      "ctaLabel": "Audio Tour (0:47)",
+      "ctaLabel": "Audio Tour (0:46)",
       "matchSourceIds": [
         "l5_selma_voting_rights_source_e"
       ],
@@ -1307,8 +1327,9 @@
       "eyebrow": "MATERIAL EVIDENCE • SELMA, ALABAMA",
       "image": "/images/us_civil_rights/uscr_l5_s5_alice_irby_poll_tax_receipt_1966.jpg",
       "audio": "/audio/source_tours/uscr_l5_src.mp3",
+      "audioHash": "3c1464616c717fc4",
       "credit": "United States Civil Service Commission Poll Tax Payment Certificate for Alice Irby, Selma, Alabama, 29 January 1966 (Smithsonian NMAAHC, CC0).",
-      "durationSec": 47.4,
+      "durationSec": 45.5,
       "beats": [
         {
           "id": "b1",
@@ -1322,7 +1343,7 @@
         {
           "id": "b2",
           "label": "2. Three Dollars in Cash",
-          "startSec": 15.3,
+          "startSec": 14.6,
           "scale": 2.25,
           "originX": 74,
           "originY": 58,
@@ -1331,7 +1352,7 @@
         {
           "id": "b3",
           "label": "3. Alice Irby’s Determination",
-          "startSec": 33.3,
+          "startSec": 32,
           "scale": 2.1,
           "originX": 38,
           "originY": 74,
@@ -1351,8 +1372,9 @@
       "eyebrow": "LESSON SCENE SETTER • US CAPITOL, WASHINGTON",
       "image": "/images/upgraded/gcse-p3/usa_l07_banner_mlk_malcolm_x_capitol_1964.jpg",
       "audio": "/audio/source_tours/uscr_l6_banner.mp3",
+      "audioHash": "b54247e8af894a63",
       "credit": "Marion S. Trikosko, Dr Martin Luther King Jr. and Malcolm X meeting briefly at the US Capitol, 26 March 1964 (Library of Congress, Public Domain).",
-      "durationSec": 35.8,
+      "durationSec": 36.4,
       "beats": [
         {
           "id": "b1",
@@ -1366,7 +1388,7 @@
         {
           "id": "b2",
           "label": "2. Watchful Eyes Around Them",
-          "startSec": 12.6,
+          "startSec": 12.8,
           "scale": 2.1,
           "originX": 16,
           "originY": 36,
@@ -1375,7 +1397,7 @@
         {
           "id": "b3",
           "label": "3. Beyond Non-Violence?",
-          "startSec": 21.6,
+          "startSec": 22,
           "scale": 1.85,
           "originX": 72,
           "originY": 42,
@@ -1384,7 +1406,7 @@
       ]
     },
     "uscr_l6_cameo": {
-      "mode": "portrait_audio",
+      "mode": "cameo_intro",
       "voice": "British Female Historian",
       "ctaLabel": "Audio Tour (0:38)",
       "matchSourceIds": [
@@ -1394,8 +1416,9 @@
       "eyebrow": "KEY INDIVIDUAL CLUE • BLACK PRIDE & SELF-DEFENCE",
       "image": "/units/usa/assets/sources/portraits/malcolm_x.jpg",
       "audio": "/audio/source_tours/uscr_l6_cameo.mp3",
+      "audioHash": "f93b2a9d718d7179",
       "credit": "Studio portrait of Malcolm X (1925–1965) (Library of Congress / Public Domain).",
-      "durationSec": 37.8,
+      "durationSec": 37.6,
       "beats": [
         {
           "id": "b1",
@@ -1409,7 +1432,7 @@
         {
           "id": "b2",
           "label": "2. Challenging the North",
-          "startSec": 11.6,
+          "startSec": 11.5,
           "scale": 2,
           "originX": 46,
           "originY": 42,
@@ -1418,7 +1441,7 @@
         {
           "id": "b3",
           "label": "3. ‘By Any Means Necessary’",
-          "startSec": 25,
+          "startSec": 24.9,
           "scale": 1.55,
           "originX": 50,
           "originY": 50,
@@ -1429,7 +1452,7 @@
     "uscr_l6_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
-      "ctaLabel": "Audio Tour (0:45)",
+      "ctaLabel": "Audio Tour (0:46)",
       "matchSourceIds": [
         "l6_malcolm_x_black_power_source_c"
       ],
@@ -1440,8 +1463,9 @@
       "eyebrow": "FRONT-PAGE CRISIS • DETROIT FREE PRESS",
       "image": "/images/usa/kt2/usa_l2_4_b2_detroit_free_press_paratroopers_1967.jpg",
       "audio": "/audio/source_tours/uscr_l6_src.mp3",
+      "audioHash": "7e4500d3f883fa49",
       "credit": "Front page of the Detroit Free Press, Tuesday 25 July 1967 (Public Domain).",
-      "durationSec": 44.9,
+      "durationSec": 46,
       "beats": [
         {
           "id": "b1",
@@ -1455,7 +1479,7 @@
         {
           "id": "b2",
           "label": "2. Smoke Behind the Shops",
-          "startSec": 14.9,
+          "startSec": 15.3,
           "scale": 2.15,
           "originX": 50,
           "originY": 56,
@@ -1464,7 +1488,7 @@
         {
           "id": "b3",
           "label": "3. Notice the Newspaper’s Own Bias",
-          "startSec": 28.9,
+          "startSec": 29.6,
           "scale": 2.15,
           "originX": 50,
           "originY": 75,
@@ -1475,7 +1499,7 @@
     "uscr_l7_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "ctaLabel": "Enter the Scene (0:37)",
+      "ctaLabel": "Enter the Scene (0:38)",
       "watchQuestion": "Look at the hand-painted signs and the British double-decker bus edging into frame on the left: how did Rosa Parks’s stand in Alabama echo on British streets?",
       "matchSourceIds": [
         "us_civil_rights_l7_global_protest_bristol_mexico_banner"
@@ -1484,8 +1508,9 @@
       "eyebrow": "LESSON SCENE SETTER • BRISTOL BUS BOYCOTT",
       "image": "/images/post_war_britain/bristol_bus_boycott_student_march_1963.jpg",
       "audio": "/audio/source_tours/uscr_l7_banner.mp3",
+      "audioHash": "3f45099aaf7cafaf",
       "credit": "University of Bristol students marching in support of the Bristol Bus Boycott, May 1963 (Public Domain).",
-      "durationSec": 36.9,
+      "durationSec": 37.9,
       "beats": [
         {
           "id": "b1",
@@ -1499,7 +1524,7 @@
         {
           "id": "b2",
           "label": "2. Right to Work",
-          "startSec": 7.9,
+          "startSec": 8.1,
           "scale": 2.15,
           "originX": 72,
           "originY": 44,
@@ -1508,7 +1533,7 @@
         {
           "id": "b3",
           "label": "3. Global Waves of Protest",
-          "startSec": 21.8,
+          "startSec": 22.4,
           "scale": 1.75,
           "originX": 20,
           "originY": 66,
@@ -1517,9 +1542,9 @@
       ]
     },
     "uscr_l7_cameo": {
-      "mode": "portrait_audio",
+      "mode": "cameo_intro",
       "voice": "British Female Historian",
-      "ctaLabel": "Audio Tour (0:38)",
+      "ctaLabel": "Audio Tour (0:37)",
       "matchSourceIds": [
         "us_civil_rights_l7_global_protest_bristol_mexico_cameo"
       ],
@@ -1527,8 +1552,9 @@
       "eyebrow": "KEY INDIVIDUAL CLUE • TRANSATLANTIC ACTIVIST",
       "image": "/images/upgraded/ks3-modern/pwb_l3_block4_claudia_jones_1948.jpg",
       "audio": "/audio/source_tours/uscr_l7_cameo.mp3",
+      "audioHash": "c256fd5831ab5a80",
       "credit": "Portrait of Trinidadian-born journalist and civil rights activist Claudia Jones (1915–1964) in 1948 (Library of Congress, Public Domain).",
-      "durationSec": 37.8,
+      "durationSec": 36.8,
       "beats": [
         {
           "id": "b1",
@@ -1542,7 +1568,7 @@
         {
           "id": "b2",
           "label": "2. Deported From America, Pioneering in London",
-          "startSec": 9.5,
+          "startSec": 9.3,
           "scale": 1.85,
           "originX": 50,
           "originY": 72,
@@ -1551,7 +1577,7 @@
         {
           "id": "b3",
           "label": "3. Culture as Resistance",
-          "startSec": 23.6,
+          "startSec": 22.9,
           "scale": 1.55,
           "originX": 50,
           "originY": 48,
@@ -1562,7 +1588,7 @@
     "uscr_l7_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
-      "ctaLabel": "Audio Tour (0:37)",
+      "ctaLabel": "Audio Tour (0:40)",
       "matchSourceIds": [
         "l7_global_protest_bristol_mexico_source_c"
       ],
@@ -1573,8 +1599,9 @@
       "eyebrow": "POLITICAL ALLIES • BRISTOL SOUTH EAST",
       "image": "/images/post_war_britain/pwb_l4_s3_tony_benn_portrait.jpg",
       "audio": "/audio/source_tours/uscr_l7_src.mp3",
+      "audioHash": "387bed47e6d2ebab",
       "credit": "Portrait of British Labour politician Tony Benn (1925–2014), MP for Bristol South East (CC BY-SA 3.0).",
-      "durationSec": 37.2,
+      "durationSec": 40.2,
       "beats": [
         {
           "id": "b1",
@@ -1588,7 +1615,7 @@
         {
           "id": "b2",
           "label": "2. Calling Out the Colour Bar",
-          "startSec": 10.5,
+          "startSec": 11.4,
           "scale": 1.9,
           "originX": 50,
           "originY": 64,
@@ -1597,7 +1624,7 @@
         {
           "id": "b3",
           "label": "3. Changing British Law",
-          "startSec": 23.3,
+          "startSec": 25.2,
           "scale": 1.55,
           "originX": 50,
           "originY": 48,

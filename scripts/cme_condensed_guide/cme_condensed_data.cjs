@@ -704,7 +704,7 @@ const lessons = [
       ['Phalange', 'Lebanese Christian militia'],
     ],
     imgs: [
-      { src: 'images/cme_fatah_fedayeen_lebanon_1979.jpg', cap: 'Fatah fighters parade in Lebanon, **1979**' },
+      { src: 'images/cme_new/kt3/cme_plo_beirut_evacuation_1982_idf.png', cap: 'PLO fighters evacuate Beirut, **1982** (CC BY-SA 3.0)' },
       { src: 'images/cme_gcse_map_1982_lebanon_invasion.svg', cap: 'Israel’s invasion of **Lebanon, 1982**', fit: 'contain' },
     ],
   },

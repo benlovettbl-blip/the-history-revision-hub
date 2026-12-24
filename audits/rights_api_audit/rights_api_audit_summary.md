@@ -1,9 +1,9 @@
 # HistoryStep — App-Wide Archival Rights & Provenance API Audit
-_Generated: 2026-12-24T13:13:38.374Z · Mode: READ-ONLY · Runtime: 54.7s_
+_Generated: 2026-12-24T14:00:08.363Z · Mode: READ-ONLY · Runtime: 17.5s_
 
 ## 1. Executive Totals (All 9,731 Registered Entries)
 - **Total rows inspected:** **9499** (9499 inside `units.*.sources` + 0 flat top-level asset keys; 3 scalar metadata keys skipped).
-- **Wikimedia Commons API verified:** **3930** unique `File:` titles live-queried.
+- **Wikimedia Commons API verified:** **3931** unique `File:` titles live-queried.
 - **Library of Congress API:** Blocked — HTTP 403 bot-challenge gate on direct automated fetch (respected; no bypass attempted).
 - **NARA Catalog API v2:** Unavailable — NARA Catalog API v2 requires an x-api-key header (NARA_API_KEY env var not set).
 
@@ -11,8 +11,8 @@ _Generated: 2026-12-24T13:13:38.374Z · Mode: READ-ONLY · Runtime: 54.7s_
 | --- | ---: | --- |
 | **(B) Genuine License / Copyright / AI Risk** | **0** | Needs image replacement or confirmed legal clearance before paid `/schools/` launch |
 | **(A) Metadata Fix Only** | **601** | Verified PD / CC0 / CC BY / CC BY-SA / Hub IP — wrong credit, license tag, duplicate row, or flat schema |
-| **(C) Unverifiable / Missing Source URL** | **3041** | Needs manual archive lookup (bare homepage, legacy domain, LoC 403, NARA key, non-API archive) |
-| **(OK) Verified Clean & Matched** | **5857** | Live API or Hub IP clean with matching attribution & rights |
+| **(C) Unverifiable / Missing Source URL** | **3040** | Needs manual archive lookup (bare homepage, legacy domain, LoC 403, NARA key, non-API archive) |
+| **(OK) Verified Clean & Matched** | **5858** | Live API or Hub IP clean with matching attribution & rights |
 
 - **Post-1980 USGov claims:** 44 (plus 112 from 1970–1979 spot-checked)
 - **Non-US/Non-UK national PD / non-EEA short-term rows:** 472
@@ -36,7 +36,7 @@ _Generated: 2026-12-24T13:13:38.374Z · Mode: READ-ONLY · Runtime: 54.7s_
 ### Bucket (C) — Manual Archive Lookups
 | Code | Rows |
 | --- | ---: |
-| `BARE_HOMEPAGE_URL` | 1698 |
+| `BARE_HOMEPAGE_URL` | 1697 |
 | `NON_API_ARCHIVE` | 1257 |
 | `NON_EEA_RULE_OF_SHORTER_TERM_VERIFY` | 112 |
 | `NARA_API_KEY_REQUIRED_MANUAL_LOOKUP` | 56 |
@@ -48,7 +48,7 @@ _Generated: 2026-12-24T13:13:38.374Z · Mode: READ-ONLY · Runtime: 54.7s_
 ## 3. Priority Modern Units (Wave 1–4)
 | Unit | Total | (B) Risk | (A) Metadata | (C) Lookup | (OK) Clean |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| `cme_new` | 255 | **0** | 21 | 81 | 153 |
+| `cme_new` | 255 | **0** | 21 | 80 | 154 |
 | `gcse_cold_war` | 240 | **0** | 10 | 76 | 154 |
 | `usa` | 236 | **0** | 32 | 86 | 118 |
 | `maos_china` | 103 | **0** | 0 | 0 | 103 |
@@ -62,7 +62,7 @@ _Generated: 2026-12-24T13:13:38.374Z · Mode: READ-ONLY · Runtime: 54.7s_
 | `cie_germany` | 152 | 0 | 23 | 57 | 0 | 11 | 0 |
 | `igcse_edexcel_germany` | 152 | 0 | 23 | 57 | 0 | 11 | 0 |
 | `the_shoah` | 103 | 0 | 22 | 49 | 0 | 25 | 0 |
-| `cme_new` | 255 | 0 | 21 | 81 | 15 | 82 | 0 |
+| `cme_new` | 255 | 0 | 21 | 80 | 15 | 82 | 0 |
 | `aqa_conflict_interwar` | 192 | 0 | 17 | 56 | 0 | 5 | 0 |
 | `aqa_elizabethan_england` | 143 | 0 | 17 | 18 | 0 | 0 | 0 |
 | `edexcel_medicine` | 415 | 0 | 16 | 194 | 3 | 8 | 0 |
@@ -170,7 +170,7 @@ _Generated: 2026-12-24T13:13:38.374Z · Mode: READ-ONLY · Runtime: 54.7s_
 - L1 Unit Key Individual (Yitzhak Shamir) `/units/cme_new/assets/card_shamir.png` — FORMAT_EXTENSION_MISMATCH(file=.png,actual=.jpg)
 - L2 Narrative Plate 1 `/units/cme_new/assets/king_david_ruins.png` — FORMAT_EXTENSION_MISMATCH(file=.png,actual=.jpg)
 
-### `cme_new` Bucket (C) — 81 rows
+### `cme_new` Bucket (C) — 80 rows
 - L5 Workbook Cover KT2 `/units/cme_new/assets/kt2_cover.jpg` — BARE_HOMEPAGE_URL:gpophoto.gov.il; NON_EEA_RULE_OF_SHORTER_TERM_VERIFY (year=1967) (https://gpophoto.gov.il/)
 - L0 Cover Plate `/images/cme_cover.jpg` — NON_API_ARCHIVE:jimmycarterlibrary.gov (https://www.jimmycarterlibrary.gov/digital_library/camp_david/)
 - L10 Narrative Plate 3 `/images/cme_sadat_memorial_1981.jpg` — BARE_HOMEPAGE_URL:catalog.archives.gov (https://catalog.archives.gov/)
@@ -215,7 +215,6 @@ _Generated: 2026-12-24T13:13:38.374Z · Mode: READ-ONLY · Runtime: 54.7s_
 - L8 Source C `/images/cme_arafat_un_1974.png` — BARE_HOMEPAGE_URL:dam.media.un.org (https://dam.media.un.org)
 - L1 Source B `/images/cme_balfour_declaration_1917.jpg` — NON_API_ARCHIVE:bl.uk (https://www.bl.uk/collection-items/the-balfour-declaration)
 - L4 Source D `/images/cme_british_tanks_port_said_1956.jpg` — NON_API_ARCHIVE:iwm.org.uk (https://www.iwm.org.uk/collections/item/object/205193510)
-- L8 Source E `/images/cme_fatah_fedayeen_lebanon_1979.jpg` — BARE_HOMEPAGE_URL:palarchive.org (https://www.palarchive.org/)
 - L13 Hero Banner (L12_BANNER) `/images/cme_new/kt3/cme_l11_banner_oslo_city_hall.jpg` — NON_API_ARCHIVE:commons.wikimedia.org (https://commons.wikimedia.org/wiki/Category:Oslo_City_Hall)
 - L10 Hero Banner (L9_BANNER) `/images/cme_new/kt3/cme_l9_banner_white_house_south_lawn.jpg` — NON_API_ARCHIVE:commons.wikimedia.org (https://commons.wikimedia.org/wiki/Category:South_Lawn_of_the_White_House)
 - L11 Source A `/images/cme_operation_litani_1978_map.jpg` — NON_API_ARCHIVE:commons.wikimedia.org (https://commons.wikimedia.org/wiki/Category:1978_South_Lebanon_conflict)
@@ -251,7 +250,7 @@ _Generated: 2026-12-24T13:13:38.374Z · Mode: READ-ONLY · Runtime: 54.7s_
 - L2 Source E `/units/cme_new/assets/palestine_1949_map.png` — BARE_HOMEPAGE_URL:untso.unmissions.org (https://untso.unmissions.org)
 - L1 Source C `/units/cme_new/assets/theodor_herzl.jpg` — BARE_HOMEPAGE_URL:zionistarchives.org.il (https://www.zionistarchives.org.il)
 - L1 Unit Key Individual (Yasser Arafat) `/units/cme_new/assets/yasser_arafat.jpg` — BARE_HOMEPAGE_URL:commons.wikimedia.org (https://commons.wikimedia.org)
-- _...and 1 more in JSON report._
+- L1 Unit Key Individual (Yitzhak Rabin) `/units/cme_new/assets/yitzhak_rabin.jpg` — BARE_HOMEPAGE_URL:commons.wikimedia.org (https://commons.wikimedia.org)
 
 ## 7. Local Binary / Magic-Byte / AI Signature Issues
 - Total unique local asset issues: **47**
