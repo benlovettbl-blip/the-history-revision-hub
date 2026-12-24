@@ -97,7 +97,7 @@ export const CME_META = {
   backCoverLead:
     'Everything you need for <b>Edexcel Paper 2 (Option P5)</b> in one calm, balanced 96-page workbook &mdash; updated for 2026+ exams, with 16 blurt spreads, 4 maps, 120 quiz questions, TWO unseen mocks, and free audio.',
   backCoverDisclaimer:
-    'Independent study guide aligned to Pearson Edexcel GCSE (9&ndash;1) History Paper 2 (Option P5, 2026 onwards); not endorsed by or affiliated with Pearson Education Ltd or Edexcel. Impartiality compliant with Education Act 1996 ss.406&ndash;407. Cover: Oslo signing ceremony, White House (13 Sep 1993), US Gov Public Domain.',
+    'Independent study guide aligned to Pearson Edexcel GCSE (9&ndash;1) History Paper 2 (Option P5, 2026 onwards); not endorsed by or affiliated with Pearson Education Ltd or Edexcel. Impartiality compliant with Education Act 1996 ss.406&ndash;407. Cover: Camp David Accords signing, White House (17 Sep 1978), U.S. National Archives NAID 181393, Public Domain.',
   backCoverKts: [
     { id: 'KT 1', sub: 'Birth of Israel<br>1945–1963' },
     { id: 'KT 2', sub: 'Escalating Conflict<br>1964–1973' },
@@ -132,11 +132,11 @@ export const CME_META = {
   accentNavy: '#0f243e',
   accentGold: '#d9a441',
   accentCream: '#faf7f0',
-  coverImage: '/images/cme_oslo_handshake_1993.jpg',
+  coverImage: '/images/cme_new/kt3/cme_l9_banner_camp_david_signing_1978.jpg',
   coverCaption:
-    'Israeli PM Yitzhak Rabin, US President Bill Clinton, and PLO Chairman Yasser Arafat on the White House South Lawn, 13 September 1993 (US Gov Public Domain)',
+    'Egyptian President Anwar Sadat, US President Jimmy Carter, and Israeli PM Menachem Begin at the Camp David Accords signing, White House, 17 September 1978 (NARA 181393, Public Domain)',
   coverCreditFull:
-    'Front cover plate: Israeli Prime Minister Yitzhak Rabin and PLO Chairman Yasser Arafat shaking hands alongside US President Bill Clinton during the Oslo Declaration of Principles ceremony on the White House South Lawn, 13 September 1993. White House Photographic Office (David Valdez), William J. Clinton Presidential Library / NARA P08392-05. Public Domain (US Federal Government Work, 17 U.S.C. § 105).',
+    'Front cover plate: Egyptian President Anwar Sadat, US President Jimmy Carter, and Israeli Prime Minister Menachem Begin clasping hands at the Camp David Accords signing ceremony in the East Room of the White House, 17 September 1978. White House Staff Photographer, Jimmy Carter Presidential Library / U.S. National Archives (NAID 181393, catalog.archives.gov/id/181393). Public Domain (US Federal Government Work, 17 U.S.C. § 105).',
   sourceAImage: null,
   practiceSourceAImage: null,
   ktSummaries: [
@@ -2269,7 +2269,7 @@ ${meta.kdpKeywords.map((k, i) => `${i + 1}. \`${k}\``).join('\n')}
 2. Inspect the physical copy in daylight:
    - Check ink contrast on the 4-Map Territorial Atlas (p. 42 hatching), Left Page \`7.25pt\` sub-cards, and \`13mm\` QR codes (scan 2 QRs with your phone!).
    - Check that the \`14mm\` inside glue-binding gutter leaves plenty of room on the \`8.5mm\` blurt lines and timed writing pages.
-   - Check front-cover 1993 Oslo ceremony colour sharpness, printed spine centring, and back-cover barcode alignment.
+   - Check front-cover 1978 Camp David Accords signing (NARA 181393) colour sharpness, printed spine centring, and back-cover barcode alignment.
 3. Once happy, click **Publish** and film a 15-second flip-through clip for Facebook, Instagram & YouTube!
 `;
 }
