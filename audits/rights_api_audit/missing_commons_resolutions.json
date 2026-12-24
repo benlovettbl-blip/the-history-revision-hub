@@ -1,0 +1,2418 @@
+{
+  "generatedAt": "2026-12-24T13:09:56.284Z",
+  "total": 105,
+  "matched": 22,
+  "results": [
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Soldiers_of_the_55th_Paratroop_Brigade,_1967.jpg",
+      "units": [
+        "cme_new"
+      ],
+      "paths": [
+        "/units/cme_new/assets/kt2_cover.jpg",
+        "/images/israeli_troops_wall.jpg"
+      ],
+      "title": "Israeli Paratroopers of the 55th Paratroopers Brigade at the Western Wall, Old City of Jerusalem",
+      "repository": "Israel Government Press Office (GPO) National Photo Collection",
+      "accessionId": "GPO D388-052",
+      "queries": [
+        "Soldiers of the 55th Paratroop Brigade 1967",
+        "Israeli Paratroopers 55th Paratroopers Brigade"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Cairo_military_parade_ground_1983.JPEG",
+      "units": [
+        "cme_new"
+      ],
+      "paths": [
+        "/images/cme_sadat_memorial_1981.jpg"
+      ],
+      "title": "Assassination of Anwar Sadat (6 October 1981)",
+      "repository": "National Archives and Records Administration (NARA)",
+      "accessionId": "DoD DF-ST-84-07980",
+      "queries": [
+        "NARA 07980",
+        "Cairo military parade ground 1983",
+        "Assassination Anwar Sadat October 1981"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Banias_1967.jpg",
+      "units": [
+        "cme_new"
+      ],
+      "paths": [
+        "/images/cme_banias_spring_headwaters_1967.jpg"
+      ],
+      "title": "Israeli Super Sherman Tank Guarding the Banias Spring Headwaters (1967)",
+      "repository": "Israel State Archives / National Photo Collection, Jerusalem",
+      "accessionId": "GPO-D326-037",
+      "queries": [
+        "Banias 1967",
+        "Israeli Super Sherman Tank Guarding"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Fatah_militants_1979.jpg",
+      "units": [
+        "cme_new"
+      ],
+      "paths": [
+        "/images/cme_fatah_fedayeen_lebanon_1979.jpg"
+      ],
+      "title": "Uniformed Palestinian Fatah Fedayeen Militants on Parade in South Lebanon (1979)",
+      "repository": "Palestinian Museum Digital Archive / Wikimedia Commons",
+      "accessionId": "PMDA-PAL-1979-FATAH",
+      "queries": [
+        "Fatah militants 1979",
+        "Uniformed Palestinian Fatah Fedayeen Militants"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Arafat_Peres_Rabin_Nobel_1994.jpg",
+      "units": [
+        "cme_new"
+      ],
+      "paths": [
+        "/images/cme_nobel_peace_prize_oslo_1994.jpg"
+      ],
+      "title": "Yasser Arafat, Shimon Peres, and Yitzhak Rabin Displaying Nobel Peace Prize Diplomas in Oslo (10 December 1994)",
+      "repository": "Israel State Archives / National Photo Collection, Jerusalem",
+      "accessionId": "GPO-D831-042",
+      "queries": [
+        "Arafat Peres Rabin Nobel 1994",
+        "Yasser Arafat Shimon Peres Yitzhak"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Bar_Lev_Line_1973_map.svg",
+      "units": [
+        "cme_new"
+      ],
+      "paths": [
+        "/units/cme_new/assets/bar_lev_line_fortifications_map.png"
+      ],
+      "title": "The Bar Lev Line Fortress Fortifications on the Suez Canal (1969–1973)",
+      "repository": "Israel Defense Forces Archives / Ministry of Defense, Tel Aviv",
+      "accessionId": "IDF-ENG-1969-BL",
+      "queries": [
+        "Bar Lev Line 1973 map",
+        "Line Fortress Fortifications Suez Canal"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Ariel_Sharon_Beirut_1982.jpg",
+      "units": [
+        "cme_new"
+      ],
+      "paths": [
+        "/units/cme_new/assets/sharon_beirut_1982.jpg"
+      ],
+      "title": "Defence Minister Ariel Sharon Overlooking West Beirut from Command Post (August 1982)",
+      "repository": "Israel State Archives / National Photo Collection, Jerusalem",
+      "accessionId": "GPO-D824-012",
+      "queries": [
+        "Ariel Sharon Beirut 1982",
+        "Defence Minister Ariel Sharon Overlooking"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:John_Glover_-_The_River_Nile,_Van_Diemen%27s_Land,_from_Mr_Glover%27s_farm_-_Google_Art_Project.jpg",
+      "units": [
+        "australia"
+      ],
+      "paths": [
+        "/images/upgraded/ks3-empire-gw/aus_l4_banner_glover_river_nile_1837.jpg"
+      ],
+      "title": "The River Nile, Van Diemen's Land, from Mr Glover's Farm",
+      "repository": "National Gallery of Victoria, Melbourne",
+      "accessionId": "p.446.6-1",
+      "queries": [
+        "River Nile Diemen Land Glover"
+      ],
+      "accepted": true,
+      "bestScore": 84,
+      "candidate": {
+        "title": "File:John Glover, The River Nile, Van Diemen's Land, from Mr Glover's Farm (1837).jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:John_Glover,_The_River_Nile,_Van_Diemen%27s_Land,_from_Mr_Glover%27s_Farm_(1837).jpg",
+        "mime": "image/jpeg",
+        "lic": "Public domain",
+        "artist": "Chris Woodrich",
+        "restrictions": "",
+        "date": "2017-11-01",
+        "queryUsed": "River Nile Diemen Land Glover",
+        "score": 84
+      }
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:US_Army_tanks_face_off_against_Soviet_tanks_at_Checkpoint_Charlie,_Berlin,_1961.jpg",
+      "units": [
+        "cold_war",
+        "igcse_edexcel_cold_war",
+        "step_into_divided_berlin"
+      ],
+      "paths": [
+        "/images/checkpoint_charlie_tanks_1961.jpg",
+        "/images/step_into/divided_berlin/charlie_1961_tanks.jpg"
+      ],
+      "title": "American M48 and Soviet T-54 tanks facing off across Friedrichstraße at Checkpoint Charlie in divided Berlin (October 1961).",
+      "repository": "National Archives and Records Administration (NARA) / U.S. Army Signal Corps",
+      "accessionId": "NARA Checkpoint Charlie Confrontation (Oct 1961)",
+      "queries": [
+        "American Soviet T-54 tanks facing"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Vesalius_Fabrica_p170.jpg",
+      "units": [
+        "edexcel_medicine"
+      ],
+      "paths": [
+        "/units/edexcel_medicine/assets/authentic_renaissance.jpg"
+      ],
+      "title": "Prima Musculorum Tabula (First Plate of the Muscles), De Humani Corporis Fabrica Libri Septem, p. 170",
+      "repository": "Wellcome Collection, London / Wikimedia Commons",
+      "accessionId": "De humani corporis fabrica (Basel: Johannes Oporinus, 1543), p. 170",
+      "queries": [
+        "Vesalius Fabrica p170",
+        "Prima Musculorum Tabula First Muscles"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Field_of_the_Cloth_of_Gold.jpg",
+      "units": [
+        "henry_viii_ministers"
+      ],
+      "paths": [
+        "/images/henry_viii_ministers/unit_cover_field_of_cloth_of_gold_1520.jpg"
+      ],
+      "title": "The Field of the Cloth of Gold (June 1520 Anglo-French Summit Near Calais)",
+      "repository": "Royal Collection Trust, Hampton Court Palace / Wikimedia Commons",
+      "accessionId": "RCIN 405794",
+      "queries": [
+        "Field of the Cloth of Gold",
+        "Field Cloth Gold June 1520"
+      ],
+      "accepted": true,
+      "bestScore": 60,
+      "candidate": {
+        "title": "File:Friedrich Bouterwek - Meeting at the Field of the Cloth of Gold, 7th June 1520.JPG",
+        "url": "https://commons.wikimedia.org/wiki/File:Friedrich_Bouterwek_-_Meeting_at_the_Field_of_the_Cloth_of_Gold,_7th_June_1520.JPG",
+        "mime": "image/jpeg",
+        "lic": "Public domain",
+        "artist": "Friedrich August Bouterwek",
+        "restrictions": "",
+        "date": "",
+        "queryUsed": "Field of the Cloth of Gold",
+        "score": 60
+      }
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Tomb_of_Cyrus_the_Great,_Pasargadae,_Iran,_2016-09-24,_DD_20.jpg",
+      "units": [
+        "ocr_persian_empire"
+      ],
+      "paths": [
+        "/images/ocr_ancient/persia_cover_cyrus_tomb.jpg"
+      ],
+      "title": "Stepped limestone Tomb of Cyrus the Great at Pasargadae in Fars Province, Iran (c. 530 BC).",
+      "repository": "UNESCO World Heritage Site of Pasargadae / Wikimedia Commons",
+      "accessionId": "Commons: Tomb_of_Cyrus_the_Great,_Pasargadae,_Iran,_2016-09-24,_DD_20.jpg",
+      "queries": [
+        "Tomb of Cyrus the Great Pasargadae Iran 2016-09-24 DD 20",
+        "Stepped limestone Tomb Cyrus Great"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-R1210-502,_Weimar,_Nationalversammlung,_Theater.jpg",
+      "units": [
+        "weimar_nazi_germany",
+        "aqa_germany",
+        "cie_germany",
+        "igcse_edexcel_germany"
+      ],
+      "paths": [
+        "/images/weimar_assembly_1919.jpg",
+        "/images/aqa_germany/l02_b5_weimar_assembly_1919.jpg"
+      ],
+      "title": "Opening Session of the National Assembly in Weimar",
+      "repository": "German Federal Archives (Bundesarchiv), Koblenz",
+      "accessionId": "Bundesarchiv Bild 183-R1210-502",
+      "queries": [
+        "183-R1210-502",
+        "Bundesarchiv 183-R1210-502",
+        "Weimar Nationalversammlung Theater"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1979-118-09,_Ausrufung_der_Republik.jpg",
+      "units": [
+        "weimar_nazi_germany"
+      ],
+      "paths": [
+        "/images/weimar_kt1_cover.jpg",
+        "/images/weimar_scheidemann_proclamation_1918.jpg"
+      ],
+      "title": "Philipp Scheidemann Proclaiming the German Republic from a Window of the Reichstag Building in Berlin (9 November 1918)",
+      "repository": "German Federal Archives (Bundesarchiv) / Deutsches Historisches Museum",
+      "accessionId": "Bundesarchiv Bild 146-1979-118-09",
+      "queries": [
+        "146-1979-118-09",
+        "Bundesarchiv 146-1979-118-09",
+        "Ausrufung der Republik"
+      ],
+      "accepted": true,
+      "bestScore": 48,
+      "candidate": {
+        "title": "File:Die Ausrufung der Republik vor dem Parlament am 12. November 1918.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Die_Ausrufung_der_Republik_vor_dem_Parlament_am_12._November_1918.jpg",
+        "mime": "image/jpeg",
+        "lic": "Public domain",
+        "artist": "Rudolf Konopa (* 2. Februar 1864; † 6. Oktober 1936)",
+        "restrictions": "",
+        "date": "1918",
+        "queryUsed": "Ausrufung der Republik",
+        "score": 48
+      }
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-12023,_Berlin,_Bankenkrise,_Ansturm_auf_Sparkasse.jpg",
+      "units": [
+        "weimar_nazi_germany",
+        "aqa_germany",
+        "cie_germany",
+        "igcse_edexcel_germany"
+      ],
+      "paths": [
+        "/images/weimar_kt2_cover.jpg",
+        "/images/aqa_germany/l05_banner_berlin_bank_run_1931.jpg"
+      ],
+      "title": "Crowds of Anxious Savers Queuing Outside the Sparkasse der Stadt Berlin During the July 1931 Banking Crisis",
+      "repository": "German Federal Archives (Bundesarchiv), Koblenz",
+      "accessionId": "Bundesarchiv Bild 102-12023",
+      "queries": [
+        "102-12023",
+        "Bundesarchiv 102-12023",
+        "Berlin Bankenkrise Ansturm auf Sparkasse"
+      ],
+      "accepted": true,
+      "bestScore": 206,
+      "candidate": {
+        "title": "File:Bundesarchiv Bild 102-12023, Berlin, Bankenkrach, Andrang bei der Sparkasse.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-12023,_Berlin,_Bankenkrach,_Andrang_bei_der_Sparkasse.jpg",
+        "mime": "image/jpeg",
+        "lic": "CC BY-SA 3.0 de",
+        "artist": "Georg Pahl",
+        "restrictions": "",
+        "date": "13 July 1931 date QS:P571,+1931-07-13T00",
+        "queryUsed": "Bundesarchiv 102-12023",
+        "score": 206
+      }
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Churchill_Fulton_speech_1946.jpg",
+      "units": [
+        "gcse_cold_war",
+        "aqa_cold_war",
+        "cie_20c_core",
+        "cold_war",
+        "igcse_edexcel_cold_war"
+      ],
+      "paths": [
+        "/images/cold_war/iron_curtain_churchill_speech_page.png",
+        "/images/aqa_cold_war/l02_b1_iron_curtain_speech_1946.jpg"
+      ],
+      "title": "Winston Churchill delivering his \"Iron Curtain\" speech at Fulton, Missouri on 5 March 1946 with President Truman on stage, condemning Soviet control across Eastern Europe.",
+      "repository": "Harry S. Truman Presidential Library & Museum, Independence, Missouri",
+      "accessionId": "Truman Library 59-1356",
+      "queries": [
+        "Churchill Fulton speech 1946",
+        "Winston Churchill delivering Iron Curtain"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Evacuation_of_Saigon_1975.jpg",
+      "units": [
+        "usa"
+      ],
+      "paths": [
+        "/units/usa/assets/sources/ch53_frequent_wind_saigon_1975.jpg"
+      ],
+      "title": "Operation Frequent Wind: US Marine and US Navy CH-53 Helicopter at Tan Son Nhut Airport (29 April 1975)",
+      "repository": "National Archives and Records Administration (NARA)",
+      "accessionId": "NARA-USMC-FREQUENT-WIND-1975",
+      "queries": [
+        "Evacuation of Saigon 1975",
+        "Operation Frequent Wind Marine Navy"
+      ],
+      "accepted": true,
+      "bestScore": 72,
+      "candidate": {
+        "title": "File:BR, Vietnam, 1975, Operation Eagle Pull & Operation Frequent Wind (evacuation of Saigon), file 06.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:BR,_Vietnam,_1975,_Operation_Eagle_Pull_%26_Operation_Frequent_Wind_(evacuation_of_Saigon),_file_06.jpg",
+        "mime": "image/jpeg",
+        "lic": "Public domain",
+        "artist": "U. S. MARINES IN VIETNAM, THE BITTER END, 1973-1975",
+        "restrictions": "",
+        "date": "2013-11-18 02:48:37",
+        "queryUsed": "Evacuation of Saigon 1975",
+        "score": 72
+      }
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Bell_UH-1D_helicopters_in_Vietnam,_March_1966.jpg",
+      "units": [
+        "usa",
+        "aqa_cold_war",
+        "cold_war"
+      ],
+      "paths": [
+        "/units/usa/assets/sources/huey_combat_landing_vietnam.jpg",
+        "/images/aqa_cold_war/l06_b4_vietnam_huey_landing.jpg",
+        "/images/ks3_cold_war/cw_l5_b3_huey_combat_landing_vietnam.jpg"
+      ],
+      "title": "US Army Bell UH-1D 'Huey' Helicopters Deploying Infantrymen onto a Combat Landing Zone in South Vietnam (March 1966)",
+      "repository": "US National Archives and Records Administration (NARA)",
+      "accessionId": "NARA 111-CCV-502-CC34597 / ARC 530610",
+      "queries": [
+        "NARA 530610",
+        "Bell UH-1D helicopters in Vietnam March 1966",
+        "Army Bell UH-1D Huey Helicopters"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Creighton_Abrams.jpg",
+      "units": [
+        "usa"
+      ],
+      "paths": [
+        "/units/usa/assets/sources/portraits/creighton_abrams.jpg"
+      ],
+      "title": "Official US Army Portrait of General Creighton W. Abrams Jr., Commander USMACV (1968–1972) and Chief of Staff of the US Army",
+      "repository": "US National Archives and Records Administration (NARA) / US Army Center of Military History",
+      "accessionId": "US Army CMH Chief of Staff Portrait Collection (Creighton W. Abrams)",
+      "queries": [
+        "Creighton Abrams",
+        "Army Portrait General Creighton Abrams"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:1000000000000_Mark_1923.jpg",
+      "units": [
+        "aqa_germany",
+        "cie_germany",
+        "igcse_edexcel_germany",
+        "weimar_nazi_germany"
+      ],
+      "paths": [
+        "/images/aqa_germany/l03_src_d_hyperinflation_billion_note_1923.jpg",
+        "/images/weimar_hyperinflation_note.jpg"
+      ],
+      "title": "A One-Billion-Mark Overprinted Banknote (Eine Milliarde Mark) Issued by the Reichsbank during Peak Hyperinflation",
+      "repository": "German Federal Archives Numismatic Collection",
+      "accessionId": "Reichsbank Berlin / 1 Billion Mark (1,000,000,000,000 Mark)",
+      "queries": [
+        "1000000000000 Mark 1923",
+        "One-Billion-Mark Overprinted Banknote Eine Milliarde"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:1_Rentenmark_1923.jpg",
+      "units": [
+        "aqa_germany",
+        "cie_germany",
+        "igcse_edexcel_germany",
+        "weimar_nazi_germany"
+      ],
+      "paths": [
+        "/images/aqa_germany/l04_b1_rentenmark_1923.jpg",
+        "/images/weimar_rentenmark_1923.jpg"
+      ],
+      "title": "The 1-Rentenmark Banknote Halting Hyperinflation",
+      "repository": "German Federal Archives (Bundesarchiv) Numismatic Collection",
+      "accessionId": "Deutsche Rentenbank Berlin Serie A / 1 Rentenmark",
+      "queries": [
+        "1 Rentenmark 1923",
+        "1-Rentenmark Banknote Halting Hyperinflation"
+      ],
+      "accepted": false,
+      "bestScore": 24,
+      "candidate": {
+        "title": "File:2 Rentenmark 1923-11-1 xx.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:2_Rentenmark_1923-11-1_xx.jpg",
+        "mime": "image/jpeg",
+        "lic": "Public domain",
+        "artist": "Deutsche Rentenbank",
+        "restrictions": "",
+        "date": "1923",
+        "queryUsed": "1 Rentenmark 1923",
+        "score": 24
+      }
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Göring_order_to_Heydrich.jpg",
+      "units": [
+        "aqa_germany",
+        "the_shoah"
+      ],
+      "paths": [
+        "/images/aqa_germany/l11_src_e_goering_heydrich_directive_1941.jpg",
+        "/images/goering_heydrich_directive_july1941.jpg"
+      ],
+      "title": "Hermann Göring’s Directive Charging Reinhard Heydrich to Prepare the \"Final Solution\" (Nuremberg PS-710)",
+      "repository": "US National Archives (NARA RG 238, Nuremberg Document PS-710) / Wikimedia Commons",
+      "accessionId": "Nuremberg IMT Document PS-710",
+      "queries": [
+        "Göring order to Heydrich",
+        "Hermann ring Directive Charging Reinhard"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_1921.jpg",
+      "units": [
+        "cold_war"
+      ],
+      "paths": [
+        "/units/usa/assets/sources/portraits/ho_chi_minh.jpg"
+      ],
+      "title": "Archival Portrait Photograph of Vietnamese Revolutionary Leader Ho Chi Minh",
+      "repository": "Bibliothèque nationale de France (BnF Gallica) / National Archives of Vietnam",
+      "accessionId": "BnF Gallica btv1b9053559z / NAV-VNA-HO-CHI-MINH",
+      "queries": [
+        "Ho Chi Minh 1921",
+        "Archival Portrait Vietnamese Revolutionary Leader"
+      ],
+      "accepted": false,
+      "bestScore": 24,
+      "candidate": {
+        "title": "File:Nguyen Aïn Nuä'C (Ho-Chi-Minh), délégué indochinois, Congrès communiste de Marseille, 1921, Meurisse, BNF Gallica.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Nguyen_A%C3%AFn_Nu%C3%A4%27C_(Ho-Chi-Minh),_d%C3%A9l%C3%A9gu%C3%A9_indochinois,_Congr%C3%A8s_communiste_de_Marseille,_1921,_Meurisse,_BNF_Gallica.jpg",
+        "mime": "image/jpeg",
+        "lic": "Public domain",
+        "artist": "Agence de presse Meurisse",
+        "restrictions": "",
+        "date": "Taken on 26 December 1921",
+        "queryUsed": "Ho Chi Minh 1921",
+        "score": 24
+      }
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Sophia_Duleep_Singh_selling_The_Suffragette_outside_Hampton_Court.jpg",
+      "units": [
+        "age_of_revolutions",
+        "aqa_power_people"
+      ],
+      "paths": [
+        "/images/age_of_revolutions/ki_sophia_duleep_singh.jpg",
+        "/images/aqa_power_people/ki_sophia_duleep_singh.jpg"
+      ],
+      "title": "Princess Sophia Duleep Singh Selling The Suffragette Newspaper Outside Hampton Court Palace",
+      "repository": "British Library Newspaper Archive / The Women’s Library (LSE)",
+      "accessionId": "British Library Suffrage Press Photograph (April 1913)",
+      "queries": [
+        "Sophia Duleep Singh selling The Suffragette outside Hampton Court",
+        "Princess Sophia Duleep Singh Selling"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Armistice_train.jpg",
+      "units": [
+        "aqa_conflict_interwar",
+        "cie_20c_core"
+      ],
+      "paths": [
+        "/images/aqa_conflict_interwar/l01_b1_compiegne_armistice_1918.jpg"
+      ],
+      "title": "Allied and German Delegates Standing Outside Marshal Foch’s Railway Carriage at Compiègne After the Armistice (11 November 1918)",
+      "repository": "Wikimedia Commons / Public Domain Archive",
+      "accessionId": "File:Armistice_train.jpg",
+      "queries": [
+        "Armistice train",
+        "Allied German Delegates Standing Outside"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Peace_and_future_cannon_fodder.jpg",
+      "units": [
+        "aqa_conflict_interwar"
+      ],
+      "paths": [
+        "/images/aqa_conflict_interwar/l04_src_b_dyson_cannon_fodder_1919.jpg"
+      ],
+      "title": "Political Cartoon: \"Peace and Future Cannon Fodder\" by Will Dyson (Daily Herald, 17 May 1919)",
+      "repository": "Daily Herald / Wikimedia Commons",
+      "accessionId": "File:Peace_and_future_cannon_fodder.jpg",
+      "queries": [
+        "Peace and future cannon fodder",
+        "Political Cartoon Peace Future Cannon"
+      ],
+      "accepted": false,
+      "bestScore": 12,
+      "candidate": {
+        "title": "File:War and Peace.djvu",
+        "url": "https://commons.wikimedia.org/wiki/File:War_and_Peace.djvu",
+        "mime": "image/vnd.djvu",
+        "lic": "Public domain",
+        "artist": "Count L. N. Tolstoï and Louise and Aylmer Maude.",
+        "restrictions": "",
+        "date": "1889",
+        "queryUsed": "Peace and future cannon fodder",
+        "score": 12
+      }
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Compiegne_1918_Armistice.jpg",
+      "units": [
+        "aqa_conflict_ww1",
+        "cie_ww1",
+        "great_war_part2",
+        "igcse_edexcel_ww1"
+      ],
+      "paths": [
+        "/images/aqa_conflict_ww1/l12_b5_compiegne_armistice_1918.jpg",
+        "/images/great_war_part2/gw2_l5_b0_compiegne_armistice_carriage_1918.jpg"
+      ],
+      "title": "Signing of the Armistice Inside Marshal Ferdinand Foch’s Railway Carriage 2419 D at Compiègne (11 November 1918)",
+      "repository": "Musée de l’Armistice, Compiègne / Wikimedia Commons",
+      "accessionId": "File:Wagon_de_l%27Armistice_1918.jpg",
+      "queries": [
+        "Compiegne 1918 Armistice",
+        "Signing Armistice Inside Marshal Ferdinand"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-J0908-0600-002,_Kieler_Matrosenaufstand.jpg",
+      "units": [
+        "aqa_conflict_ww1",
+        "aqa_germany",
+        "cie_germany",
+        "cie_ww1",
+        "igcse_edexcel_germany",
+        "igcse_edexcel_ww1",
+        "weimar_nazi_germany"
+      ],
+      "paths": [
+        "/images/aqa_conflict_ww1/l12_banner_kiel_mutiny_1918.jpg",
+        "/images/aqa_germany/l02_b2_kiel_mutiny_1918.jpg",
+        "/images/kiel_mutiny_1918.jpg"
+      ],
+      "title": "Mutiny of German Sailors at Kiel",
+      "repository": "German Federal Archives (Bundesarchiv), Koblenz",
+      "accessionId": "Bundesarchiv Bild 183-J0908-0600-002",
+      "queries": [
+        "183-J0908-0600-002",
+        "Bundesarchiv 183-J0908-0600-002",
+        "Kieler Matrosenaufstand"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:John_White_Map_of_Virginia.jpg",
+      "units": [
+        "aqa_elizabethan_england"
+      ],
+      "paths": [
+        "/images/aqa_elizabethan_england/l08_roanoke_colony_chart.jpg"
+      ],
+      "title": "John White’s Watercolour Chart of La Virginea Pars (Roanoke & Outer Banks)",
+      "repository": "British Museum, London",
+      "accessionId": "BM 1906,0509.1.3",
+      "queries": [
+        "John White Map of Virginia",
+        "John White Watercolour Chart Virginea"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Mary_Queen_of_Scots_Execution.jpg",
+      "units": [
+        "aqa_elizabethan_england",
+        "eee",
+        "monarchy_religion_power"
+      ],
+      "paths": [
+        "/images/aqa_elizabethan_england/l11_fotheringhay_execution_1587.jpg",
+        "/images/mary_queen_of_scots_execution_fotheringhay_1587.jpg"
+      ],
+      "title": "The Execution of Mary, Queen of Scots at Fotheringhay Castle (1587)",
+      "repository": "National Portrait Gallery, London / Scottish National Portrait Gallery",
+      "accessionId": "SNPG SP II 102.1",
+      "queries": [
+        "Mary Queen of Scots Execution",
+        "Execution Mary Queen Scots Fotheringhay"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:De_Spaanse_Armada_bij_Calais,_1588.jpg",
+      "units": [
+        "aqa_elizabethan_england"
+      ],
+      "paths": [
+        "/images/aqa_elizabethan_england/l12_pine_armada_calais.jpg"
+      ],
+      "title": "The Tapestry Hangings of the House of Lords: Armada off Calais and Fireships (Plate X)",
+      "repository": "Rijksmuseum, Amsterdam",
+      "accessionId": "Rijksmuseum RP-P-OB-80.233",
+      "queries": [
+        "De Spaanse Armada bij Calais 1588",
+        "Tapestry Hangings House Lords Armada"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:The_Cabinet_of_Dr._Caligari_(1920)_still.jpg",
+      "units": [
+        "aqa_germany"
+      ],
+      "paths": [
+        "/images/aqa_germany/cinema/l04_caligari_1920_still.jpg"
+      ],
+      "title": "Film Still from The Cabinet of Dr. Caligari (Robert Wiene, 1920)",
+      "repository": "James Moores Collection / Wikimedia Commons",
+      "accessionId": "Commons-Caligari-1920-Still",
+      "queries": [
+        "The Cabinet of Dr. Caligari 1920 still",
+        "Film Still Cabinet Caligari Robert"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Dietrich_Bonhoeffer.jpg",
+      "units": [
+        "aqa_germany",
+        "cie_germany",
+        "igcse_edexcel_germany",
+        "weimar_nazi_germany"
+      ],
+      "paths": [
+        "/images/aqa_germany/ki_dietrich_bonhoeffer.jpg",
+        "/images/weimar_individuals/dietrich_bonhoeffer.jpg"
+      ],
+      "title": "Dietrich Bonhoeffer at the Underground Confessing Church Seminary (c. 1936)",
+      "repository": "Berlin State Library (Staatsbibliothek zu Berlin)",
+      "accessionId": "SBB Preußischer Kulturbesitz Nachlass Bonhoeffer",
+      "queries": [
+        "Dietrich Bonhoeffer",
+        "Dietrich Bonhoeffer Underground Confessing Church"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-14444,_Dr._Joseph_Goebbels.jpg",
+      "units": [
+        "aqa_germany",
+        "cie_germany",
+        "igcse_edexcel_germany",
+        "weimar_nazi_germany"
+      ],
+      "paths": [
+        "/images/aqa_germany/ki_joseph_goebbels.jpg",
+        "/images/weimar_individuals/joseph_goebbels.jpg"
+      ],
+      "title": "Dr Joseph Goebbels, Reich Minister of Public Enlightenment and Propaganda (1933)",
+      "repository": "German Federal Archives (Bundesarchiv)",
+      "accessionId": "Bundesarchiv Bild 102-14444",
+      "queries": [
+        "102-14444",
+        "Bundesarchiv 102-14444",
+        "Dr. Joseph Goebbels"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-H12709,_Martin_Niem%C3%B6ller.jpg",
+      "units": [
+        "aqa_germany",
+        "cie_germany",
+        "igcse_edexcel_germany",
+        "weimar_nazi_germany"
+      ],
+      "paths": [
+        "/images/aqa_germany/ki_martin_niemoller.jpg",
+        "/images/weimar_individuals/martin_niem_ller.jpg"
+      ],
+      "title": "Pastor Martin Niemöller, Protestant Confessing Church Leader (c. 1937)",
+      "repository": "German Federal Archives (Bundesarchiv)",
+      "accessionId": "Bundesarchiv Bild 183-H12709",
+      "queries": [
+        "183-H12709",
+        "Bundesarchiv 183-H12709",
+        "Martin Niemöller"
+      ],
+      "accepted": true,
+      "bestScore": 36,
+      "candidate": {
+        "title": "File:Martin Niemöller (1952).jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Martin_Niem%C3%B6ller_(1952).jpg",
+        "mime": "image/jpeg",
+        "lic": "CC0",
+        "artist": "J.D. Noske / Anefo",
+        "restrictions": "",
+        "date": "1952-05-27",
+        "queryUsed": "Martin Niemöller",
+        "score": 36
+      }
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-B24522,_Berlin,_Novemberrevolution,_Barrikade.jpg",
+      "units": [
+        "aqa_germany",
+        "cie_germany",
+        "igcse_edexcel_germany",
+        "weimar_nazi_germany"
+      ],
+      "paths": [
+        "/images/aqa_germany/l03_b3_spartacist_barricades_1919.jpg",
+        "/images/spartacist_uprising.jpg"
+      ],
+      "title": "Armed Workers and Soldiers Manning Barricades in Berlin",
+      "repository": "German Federal Archives (Bundesarchiv), Koblenz",
+      "accessionId": "Bundesarchiv Bild 183-B24522",
+      "queries": [
+        "183-B24522",
+        "Bundesarchiv 183-B24522",
+        "Berlin Novemberrevolution Barrikade"
+      ],
+      "accepted": true,
+      "bestScore": 36,
+      "candidate": {
+        "title": "File:Alfred Grohs zur Revolution 1918 1919 in Berlin Große Frankfurter Straße Ecke Lebuser Straße Barrikade Kampf während der Novemberrevolution in Berlin, Bildseite.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Alfred_Grohs_zur_Revolution_1918_1919_in_Berlin_Gro%C3%9Fe_Frankfurter_Stra%C3%9Fe_Ecke_Lebuser_Stra%C3%9Fe_Barrikade_Kampf_w%C3%A4hrend_der_Novemberrevolution_in_Berlin,_Bildseite.jpg",
+        "mime": "image/jpeg",
+        "lic": "Public domain",
+        "artist": "Alfred Grohs",
+        "restrictions": "",
+        "date": "Taken in January 1919",
+        "queryUsed": "Berlin Novemberrevolution Barrikade",
+        "score": 36
+      }
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-R1215-506,_Inflation,_Kinder_spielen_mit_Geld.jpg",
+      "units": [
+        "aqa_germany",
+        "cie_20c_core",
+        "cie_germany",
+        "igcse_edexcel_germany",
+        "weimar_nazi_germany"
+      ],
+      "paths": [
+        "/images/aqa_germany/l03_b4_hyperinflation_children_1923.jpg",
+        "/images/weimar_hyperinflation_children_cash_1923.jpg"
+      ],
+      "title": "Children Playing with Banknote Bricks during Hyperinflation",
+      "repository": "German Federal Archives (Bundesarchiv), Koblenz",
+      "accessionId": "Bundesarchiv Bild 183-R1215-506",
+      "queries": [
+        "183-R1215-506",
+        "Bundesarchiv 183-R1215-506",
+        "Inflation Kinder spielen mit Geld"
+      ],
+      "accepted": true,
+      "bestScore": 174,
+      "candidate": {
+        "title": "File:Bundesarchiv Bild 183-R1215-506, Berlin, Reichsbank, Geldauflieferungsstelle.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-R1215-506,_Berlin,_Reichsbank,_Geldauflieferungsstelle.jpg",
+        "mime": "image/jpeg",
+        "lic": "CC BY-SA 3.0 de",
+        "artist": "Unknown author Unknown author",
+        "restrictions": "",
+        "date": "October 1923 date QS:P571,+1923-10-00T00",
+        "queryUsed": "Bundesarchiv 183-R1215-506",
+        "score": 174
+      }
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-J0305-0600-001,_Kapp-Putsch,_Berlin,_Marinebrigade_Ehrhardt.jpg",
+      "units": [
+        "aqa_germany",
+        "cie_germany",
+        "igcse_edexcel_germany",
+        "weimar_nazi_germany"
+      ],
+      "paths": [
+        "/images/aqa_germany/l03_src_c_kapp_putsch_freikorps_1920.jpg",
+        "/images/kapp_putsch_freikorps.jpg"
+      ],
+      "title": "Marinebrigade Ehrhardt Freikorps during the Kapp Putsch",
+      "repository": "German Federal Archives (Bundesarchiv), Koblenz",
+      "accessionId": "Bundesarchiv Bild 183-J0305-0600-001",
+      "queries": [
+        "183-J0305-0600-001",
+        "Bundesarchiv 183-J0305-0600-001",
+        "Kapp-Putsch Berlin Marinebrigade Ehrhardt"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-12023,_Berlin,_Arbeitslose_vor_dem_Arbeitsamt.jpg",
+      "units": [
+        "aqa_germany",
+        "cie_germany",
+        "igcse_edexcel_germany",
+        "weimar_nazi_germany"
+      ],
+      "paths": [
+        "/images/aqa_germany/l05_b2_unemployment_queue_berlin_1930.jpg",
+        "/images/unemployment_berlin_1930.jpg"
+      ],
+      "title": "Queue of Unemployed Men Outside Berlin Municipal Labour Exchange (4 May 1932)",
+      "repository": "German Federal Archives (Bundesarchiv)",
+      "accessionId": "Bundesarchiv Bild 183-B0527-0001-020 / Bild 102-12023",
+      "queries": [
+        "102-12023",
+        "Bundesarchiv 102-12023",
+        "Berlin Arbeitslose vor dem Arbeitsamt"
+      ],
+      "accepted": true,
+      "bestScore": 164,
+      "candidate": {
+        "title": "File:Bundesarchiv Bild 102-12023, Berlin, Bankenkrach, Andrang bei der Sparkasse.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-12023,_Berlin,_Bankenkrach,_Andrang_bei_der_Sparkasse.jpg",
+        "mime": "image/jpeg",
+        "lic": "CC BY-SA 3.0 de",
+        "artist": "Georg Pahl",
+        "restrictions": "",
+        "date": "13 July 1931 date QS:P571,+1931-07-13T00",
+        "queryUsed": "Bundesarchiv 102-12023",
+        "score": 164
+      }
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-14438,_Berlin,_Reichstag_im_Kroll-Opernhaus.jpg",
+      "units": [
+        "aqa_germany",
+        "cie_germany",
+        "igcse_edexcel_germany",
+        "weimar_nazi_germany"
+      ],
+      "paths": [
+        "/images/aqa_germany/l08_b2_kroll_opera_enabling_act_1933.jpg",
+        "/images/kroll_opera_enabling_act_1933.jpg"
+      ],
+      "title": "The Reichstag Voting on the Enabling Act in the Kroll Opera House (23 March 1933)",
+      "repository": "German Federal Archives (Bundesarchiv)",
+      "accessionId": "Bundesarchiv Bild 102-14438",
+      "queries": [
+        "102-14438",
+        "Bundesarchiv 102-14438",
+        "Berlin Reichstag im Kroll-Opernhaus"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-15024,_Leipzig,_Reichstagsbrandprozess,_van_der_Lubbe.jpg",
+      "units": [
+        "aqa_germany",
+        "cie_germany",
+        "igcse_edexcel_germany",
+        "weimar_nazi_germany"
+      ],
+      "paths": [
+        "/images/aqa_germany/l08_src_c_van_der_lubbe_trial_1933.jpg",
+        "/images/weimar_individuals/marinus_van_der_lubbe.jpg"
+      ],
+      "title": "Police Custody Photograph of Marinus van der Lubbe (1933)",
+      "repository": "German Federal Archives (Bundesarchiv)",
+      "accessionId": "Bundesarchiv Bild 102-15024",
+      "queries": [
+        "102-15024",
+        "Bundesarchiv 102-15024",
+        "Leipzig Reichstagsbrandprozess van der Lubbe"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Kristallnacht_shop_berlin.jpg",
+      "units": [
+        "aqa_germany",
+        "cie_germany",
+        "igcse_edexcel_germany",
+        "weimar_nazi_germany"
+      ],
+      "paths": [
+        "/images/aqa_germany/l11_src_c_kristallnacht_berlin_1938.jpg",
+        "/images/kristallnacht_berlin_aftermath_1938.jpg"
+      ],
+      "title": "Shattered and Ransacked Jewish Storefront in Berlin After Kristallnacht (10 November 1938)",
+      "repository": "United States Holocaust Memorial Museum (USHMM)",
+      "accessionId": "USHMM Photo Archives WS #01026",
+      "queries": [
+        "Kristallnacht shop berlin",
+        "Shattered Ransacked Jewish Storefront Berlin"
+      ],
+      "accepted": false,
+      "bestScore": 24,
+      "candidate": {
+        "title": "File:Börnerplatz synagogue burning - Kristallnacht 1938-11-10.png",
+        "url": "https://commons.wikimedia.org/wiki/File:B%C3%B6rnerplatz_synagogue_burning_-_Kristallnacht_1938-11-10.png",
+        "mime": "image/png",
+        "lic": "CC BY 4.0",
+        "artist": "No artist listed on archive website.",
+        "restrictions": "",
+        "date": "1938-11-10",
+        "queryUsed": "Kristallnacht shop berlin",
+        "score": 24
+      }
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_Andreas_Vesalius_(1514%E2%80%931564),_anatomist_and_physician.jpg",
+      "units": [
+        "aqa_health_people",
+        "edexcel_medicine"
+      ],
+      "paths": [
+        "/images/aqa_health_people/ki_vesalius.jpg",
+        "/images/med_person_vesalius_fabrica.jpg"
+      ],
+      "title": "Authentic woodcut portrait of Andreas Vesalius aged 28 (\"AN. AET. XXVIII / MDXLII\"), from De Humani Corporis Fabrica (1543).",
+      "repository": "British Museum / Wellcome Collection / Wikimedia Commons",
+      "accessionId": "BM 1877,1013.1171",
+      "queries": [
+        "Portrait of Andreas Vesalius 1514–1564 anatomist and physician",
+        "Authentic woodcut portrait Andreas Vesalius"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Swan-necked_flask_used_by_Pasteur._Wellcome_M0012598.jpg",
+      "units": [
+        "aqa_health_people",
+        "edexcel_medicine",
+        "igcse_edexcel_medicine",
+        "water_and_sanitation"
+      ],
+      "paths": [
+        "/images/aqa_health_people/l10_b1_pasteur_swan_neck_flask.jpg",
+        "/images/pasteur_actual_flask.jpg"
+      ],
+      "title": "Louis Pasteur's Original Swan-Necked Glass Sterile Broth Flask",
+      "repository": "Wellcome Collection / Institut Pasteur Museum, Paris",
+      "accessionId": "Wellcome Collection M0012598",
+      "queries": [
+        "Wellcome M0012598",
+        "Swan-necked flask used by Pasteur. Wellcome M0012598",
+        "Louis Pasteur Original Swan-Necked Glass"
+      ],
+      "accepted": true,
+      "bestScore": 48,
+      "candidate": {
+        "title": "File:Copy of Pasteur's flask used in his experiments on spontaneo Wellcome L0057281.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Copy_of_Pasteur%27s_flask_used_in_his_experiments_on_spontaneo_Wellcome_L0057281.jpg",
+        "mime": "image/jpeg",
+        "lic": "CC BY 4.0",
+        "artist": "",
+        "restrictions": "",
+        "date": "",
+        "queryUsed": "Louis Pasteur Original Swan-Necked Glass",
+        "score": 48
+      }
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Laparoscopic_Surgery_Robot.jpg",
+      "units": [
+        "aqa_health_people",
+        "edexcel_medicine"
+      ],
+      "paths": [
+        "/images/aqa_health_people/l14_b5_keyhole_robotic_surgery.jpg",
+        "/images/robotic_surgery_da_vinci.jpg"
+      ],
+      "title": "Multi-arm Intuitive Surgical da Vinci robotic keyhole surgery system positioned over a modern hospital operating table.",
+      "repository": "Wikimedia Commons",
+      "accessionId": "Commons: Laparoscopic_Surgery_Robot.jpg",
+      "queries": [
+        "Laparoscopic Surgery Robot",
+        "Multi-arm Intuitive Surgical Vinci robotic"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Cashmere_gate_by_Felice_Beato.jpg",
+      "units": [
+        "aqa_migration_empires",
+        "second_british_empire"
+      ],
+      "paths": [
+        "/images/aqa_migration_empires/l10_s1_cashmere_gate_delhi_1858.jpg",
+        "/images/ks3_sbe/sbe_l3_card_cashmere_gate_delhi_1858.jpg"
+      ],
+      "title": "The Cashmere Gate, Delhi, Showing Siege Artillery Damage After the 1857 Assault",
+      "repository": "J. Paul Getty Museum / British Library / Wikimedia Commons",
+      "accessionId": "Getty 84.XO.421.25 / File:Cashmere_gate_by_Felice_Beato.jpg",
+      "queries": [
+        "Cashmere gate by Felice Beato",
+        "Cashmere Gate Delhi Siege Artillery"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:King_Charles_I_after_Sir_Anthony_van_Dyck.jpg",
+      "units": [
+        "aqa_power_people"
+      ],
+      "paths": [
+        "/images/aqa_power_people/ki_charles_i.jpg"
+      ],
+      "title": "State Portrait of King Charles I in Parliamentary Robes",
+      "repository": "Royal Collection Trust, Windsor Castle / Wikimedia Commons",
+      "accessionId": "RCIN 404398",
+      "queries": [
+        "King Charles I after Sir Anthony van Dyck",
+        "State Portrait King Charles Parliamentary"
+      ],
+      "accepted": true,
+      "bestScore": 48,
+      "candidate": {
+        "title": "File:King Charles I by Sir Anthony Van Dyck (2).jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:King_Charles_I_by_Sir_Anthony_Van_Dyck_(2).jpg",
+        "mime": "image/jpeg",
+        "lic": "Public domain",
+        "artist": "Anthony van Dyck",
+        "restrictions": "",
+        "date": "Unknown date, but author died in 1641",
+        "queryUsed": "King Charles I after Sir Anthony van Dyck",
+        "score": 48
+      }
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:William_Lovett_Portrait",
+      "units": [
+        "aqa_power_people"
+      ],
+      "paths": [
+        "/images/aqa_power_people/ki_william_lovett.jpg"
+      ],
+      "title": "William Lovett, drafter of the 1838 People’s Charter",
+      "repository": "Wikimedia Commons / Archival Repository",
+      "accessionId": "File:William_Lovett_Portrait",
+      "queries": [
+        "William Lovett Portrait",
+        "William Lovett drafter 1838 People"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Medieval_or_post-medieval_badge_depicting_the_Five_Wounds_(FindID_999155).jpg",
+      "units": [
+        "aqa_power_people",
+        "henry_viii_ministers"
+      ],
+      "paths": [
+        "/images/aqa_power_people/l05_b3_five_wounds_banner.jpg",
+        "/images/henry_viii_ministers/q09_five_wounds_pilgrimage_badge.jpg"
+      ],
+      "title": "Copper-Alloy Heart-Shaped Devotional Badge of the Five Wounds of Christ",
+      "repository": "Portable Antiquities Scheme / Wikimedia Commons",
+      "accessionId": "PAS Five Wounds Devotional Badge",
+      "queries": [
+        "Medieval or post-medieval badge depicting the Five Wounds FindID 999155",
+        "Copper-Alloy Heart-Shaped Devotional Badge Five"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Berlin_airlift_map.svg",
+      "units": [
+        "cold_war"
+      ],
+      "paths": [
+        "/images/cold_war/berlin_blockade_air_corridors_map.png"
+      ],
+      "title": "Historical Reference Map of Allied Occupation Zones & Berlin Airlift Corridors (1948–1949)",
+      "repository": "Wikimedia Commons",
+      "accessionId": "File:Berlin_airlift_map.svg / berlin_blockade_air_corridors_map.png",
+      "queries": [
+        "Berlin airlift map",
+        "Reference Allied Occupation Zones Berlin"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:ASTP_docked_cutaway.jpg",
+      "units": [
+        "cold_war"
+      ],
+      "paths": [
+        "/images/gcse_cold_war/kt3/cw_l9_b2_apollo_soyuz_docked_1975.jpg"
+      ],
+      "title": "NASA Cutaway Illustration of Docked American Apollo and Soviet Soyuz Spacecraft in Orbit (Apollo–Soyuz Test Project)",
+      "repository": "NASA Johnson Space Center / Wikimedia Commons",
+      "accessionId": "NASA S75-27310",
+      "queries": [
+        "ASTP docked cutaway",
+        "NASA Cutaway Illustration Docked American"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Korean_War_refugees_1951.jpg",
+      "units": [
+        "cold_war"
+      ],
+      "paths": [
+        "/images/ks3_cold_war/cw_l7_b1_korean_war_refugees_dod.jpg"
+      ],
+      "title": "Column of Korean Civilian Refugees Carrying Bundles Through Deep Snow Near Kangnung During the Korean War (1951).",
+      "repository": "National Archives and Records Administration (NARA) / US DoD",
+      "accessionId": "NARA 111-SC-356649",
+      "queries": [
+        "NARA 356649",
+        "Korean War refugees 1951",
+        "Column Korean Civilian Refugees Carrying"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Ranch_Hand_run.jpg",
+      "units": [
+        "cold_war"
+      ],
+      "paths": [
+        "/images/usa/kt3/usa_l11_b3_ranch_hand_c123_agent_orange_run.jpg"
+      ],
+      "title": "Four USAF UC-123B Provider Aircraft Spraying Defoliant Over South Vietnamese Jungle During Operation Ranch Hand",
+      "repository": "National Museum of the U.S. Air Force / U.S. National Archives via Wikimedia Commons",
+      "accessionId": "USAF 060905-F-1234S-016 (Commons: Ranch Hand run.jpg)",
+      "queries": [
+        "NARA 060905",
+        "Ranch Hand run",
+        "Four USAF UC-123B Provider Aircraft"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Edward_VI_presenting_the_charter_of_Bridewell_Hospital.jpg",
+      "units": [
+        "crime_punishment"
+      ],
+      "paths": [
+        "/images/crime_punishment/q09_cp_edward_vi_bridewell_charter.jpg"
+      ],
+      "title": "King Edward VI Presenting the Royal Charter of Bridewell Hospital to London’s Lord Mayor and Aldermen (1553)",
+      "repository": "Bridewell Royal Hospital / Guildhall Art Gallery / Wikimedia Commons",
+      "accessionId": "Bridewell-Charter-1553",
+      "queries": [
+        "Edward VI presenting the charter of Bridewell Hospital",
+        "King Edward Presenting Royal Charter"
+      ],
+      "accepted": false,
+      "bestScore": 24,
+      "candidate": {
+        "title": "File:The life and times of King Edward VII by Whates, Harry Richard 1.djvu",
+        "url": "https://commons.wikimedia.org/wiki/File:The_life_and_times_of_King_Edward_VII_by_Whates,_Harry_Richard_1.djvu",
+        "mime": "image/vnd.djvu",
+        "lic": "Public domain",
+        "artist": "Harry Richard Whates (d. 1923)",
+        "restrictions": "",
+        "date": "",
+        "queryUsed": "King Edward Presenting Royal Charter",
+        "score": 24
+      }
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Paolo_Antonio_Barbieri_-_Spezieria.jpg",
+      "units": [
+        "edexcel_medicine"
+      ],
+      "paths": [
+        "/images/med_banner_kt2_2_apothecary_hall.jpg"
+      ],
+      "title": "The Apothecary Shop (Spezieria), 17th-century oil painting showing apothecary jars including Theriaca and mortar preparation.",
+      "repository": "Pinacoteca Comunale, Castello di Spezzano / Wikimedia Commons",
+      "accessionId": "Commons: Paolo Antonio Barbieri - Spezieria",
+      "queries": [
+        "Paolo Antonio Barbieri - Spezieria",
+        "Apothecary Shop Spezieria 17th-century painting"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Hospital_Ward_D2072.jpg",
+      "units": [
+        "edexcel_medicine"
+      ],
+      "paths": [
+        "/images/med_banner_kt4_3_nhs_1948_ward.jpg"
+      ],
+      "title": "1940s British hospital ward scene showing nurses and doctors tending patients (Ministry of Information official photograph).",
+      "repository": "Imperial War Museum, London / Wikimedia Commons",
+      "accessionId": "IWM D 2072",
+      "queries": [
+        "D 2072",
+        "Hospital Ward D2072",
+        "1940s British hospital ward scene"
+      ],
+      "accepted": true,
+      "bestScore": 40,
+      "candidate": {
+        "title": "File:120302-D-NI589-2072 (6956788161).jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:120302-D-NI589-2072_(6956788161).jpg",
+        "mime": "image/jpeg",
+        "lic": "Public domain",
+        "artist": "Glenn Fawcett",
+        "restrictions": "",
+        "date": "Taken on 2 March 2012 13:25",
+        "queryUsed": "D 2072",
+        "score": 40
+      }
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:British_Vickers_machine_gun_crew_wearing_gas_masks.jpg",
+      "units": [
+        "edexcel_medicine"
+      ],
+      "paths": [
+        "/images/med_banner_kt5_3_vickers_gas_helmets.jpg"
+      ],
+      "title": "British Vickers machine-gun crew wearing PH anti-gas helmets near Ovillers during the Battle of the Somme, July 1916.",
+      "repository": "Imperial War Museum, London / Wikimedia Commons",
+      "accessionId": "IWM Q 3995",
+      "queries": [
+        "Q 3995",
+        "British Vickers machine gun crew wearing gas masks",
+        "British Vickers machine-gun crew wearing"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Blood_transfusion_apparatus,_1914-1918_Wellcome_L0057198.jpg",
+      "units": [
+        "edexcel_medicine"
+      ],
+      "paths": [
+        "/images/robertson_blood_depot_1917.jpg"
+      ],
+      "title": "Portable Wooden Blood Transfusion Apparatus Case Designed by Captain Oswald H. Robertson",
+      "repository": "Wellcome Collection / Science Museum Group, London",
+      "accessionId": "Wellcome L0057198 / Science Museum A600309",
+      "queries": [
+        "Wellcome L0057198",
+        "Blood transfusion apparatus 1914-1918 Wellcome L0057198",
+        "Portable Wooden Blood Transfusion Apparatus"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Hans_Holbein_d._J._-_Jane_Seymour,_Queen_of_England_-_Google_Art_Project.jpg",
+      "units": [
+        "henry_viii_ministers"
+      ],
+      "paths": [
+        "/images/henry_viii_ministers/ki_jane_seymour_holbein_1536.jpg"
+      ],
+      "title": "Portrait of Queen Jane Seymour (c. 1508–1537)",
+      "repository": "Kunsthistorisches Museum, Vienna / Wikimedia Commons",
+      "accessionId": "KHM GG 881",
+      "queries": [
+        "Portrait Queen Jane Seymour 1508"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Anthony_Roll-2_Mary_Rose.jpg",
+      "units": [
+        "henry_viii_ministers"
+      ],
+      "paths": [
+        "/images/henry_viii_ministers/q09_anthony_roll_mary_rose.jpg"
+      ],
+      "title": "The Anthony Roll: Watercolour Illustration of Henry VIII’s Warship Mary Rose",
+      "repository": "Pepys Library, Magdalene College, Cambridge / Wikimedia Commons",
+      "accessionId": "Pepys MS 2991 (Anthony Roll, 1546)",
+      "queries": [
+        "Anthony Roll-2 Mary Rose",
+        "Anthony Roll Watercolour Illustration Henry"
+      ],
+      "accepted": true,
+      "bestScore": 48,
+      "candidate": {
+        "title": "File:AnthonyRoll-2 Mary Rose.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:AnthonyRoll-2_Mary_Rose.jpg",
+        "mime": "image/jpeg",
+        "lic": "Public domain",
+        "artist": "Own scan. Photo by Gerry Bye. Original by Anthony Anthony .",
+        "restrictions": "",
+        "date": "circa 1546 date QS:P,+1546-00-00T00:00:0",
+        "queryUsed": "Anthony Roll-2 Mary Rose",
+        "score": 48
+      }
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Becket_Chasse_V%26A_M66-1859.jpg",
+      "units": [
+        "henry_viii_ministers"
+      ],
+      "paths": [
+        "/images/henry_viii_ministers/q09_medieval_reliquary_casket.jpg"
+      ],
+      "title": "Limoges Champlevé Enamel Reliquary Casket Depicting the Martyrdom of St Thomas Becket",
+      "repository": "Victoria and Albert Museum / Wikimedia Commons",
+      "accessionId": "V&A M.66-1859 (Becket Châsse)",
+      "queries": [
+        "Becket Chasse V&A M66-1859",
+        "Limoges Champlev Enamel Reliquary Casket"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Post_Medieval_papal_bulla_of_Pope_Clement_VII_(FindID_603363).jpg",
+      "units": [
+        "henry_viii_ministers"
+      ],
+      "paths": [
+        "/images/henry_viii_ministers/q09_papal_bulla_clement_vii.jpg"
+      ],
+      "title": "Lead Papal Bulla of Pope Clement VII (1523–1534)",
+      "repository": "Portable Antiquities Scheme / Wikimedia Commons",
+      "accessionId": "PAS Papal Bulla (Clement VII)",
+      "queries": [
+        "Post Medieval papal bulla of Pope Clement VII FindID 603363",
+        "Lead Papal Bulla Pope Clement"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-020-1268-36,_Russland,_schwerer_sowjetischer_Panzer_KW-2.jpg",
+      "units": [
+        "igcse_edexcel_ussr",
+        "the_shoah"
+      ],
+      "paths": [
+        "/images/upgraded/ks3-modern/shoah_l4_banner_barbarossa_eastern_front_1941.jpg"
+      ],
+      "title": "Wehrmacht Soldiers Inspecting Disabled Soviet KV-2 Tank During Operation Barbarossa",
+      "repository": "German Federal Archives (Bundesarchiv) / Wikimedia Commons",
+      "accessionId": "Bundesarchiv Bild 101I-020-1268-36",
+      "queries": [
+        "Russland schwerer sowjetischer Panzer KW-2",
+        "Wehrmacht Soldiers Inspecting Disabled Soviet"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Aneurin_Bevan_on_the_first_day_of_the_NHS.jpg",
+      "units": [
+        "ks1_nurses_who_changed_history"
+      ],
+      "paths": [
+        "/units/ks1_nurses_who_changed_history/assets/bevan_nhs_1948.jpg"
+      ],
+      "title": "First Day of the NHS — Park Hospital, Davyhulme (5 July 1948)",
+      "repository": "UK Government / Pre-1976 Crown Copyright",
+      "accessionId": "File:Aneurin Bevan on the first day of the NHS, 5 July 1948.jpg",
+      "queries": [
+        "Aneurin Bevan on the first day of the NHS",
+        "First Park Hospital Davyhulme July"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:George_Gower_self_portrait.jpg",
+      "units": [
+        "masterpiece_gallery"
+      ],
+      "paths": [
+        "/images/masterpieces/gower_portrait.jpg"
+      ],
+      "title": "George Gower, Self-Portrait",
+      "repository": "Milton Hall Collection / Wikimedia Commons",
+      "accessionId": "Gower Self-Portrait 1579",
+      "queries": [
+        "George Gower self portrait",
+        "George Gower Self-Portrait"
+      ],
+      "accepted": true,
+      "bestScore": 78,
+      "candidate": {
+        "title": "File:George Gower Self-portrait 1579.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:George_Gower_Self-portrait_1579.jpg",
+        "mime": "image/jpeg",
+        "lic": "Public domain",
+        "artist": "George Gower",
+        "restrictions": "",
+        "date": "1579 date QS:P571,+1579-00-00T00:00:00Z/",
+        "queryUsed": "George Gower Self-Portrait",
+        "score": 78
+      }
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Hans_Holbein_d._J._-_Selbstbildnis_(Uffizien).jpg",
+      "units": [
+        "masterpiece_gallery"
+      ],
+      "paths": [
+        "/images/masterpieces/holbein_portrait.jpg"
+      ],
+      "title": "Hans Holbein the Younger, Self-Portrait in Coloured Chalks",
+      "repository": "Uffizi Galleries, Florence",
+      "accessionId": "Uffizi Inv. 1890 n. 1630",
+      "queries": [
+        "Hans Holbein d. J. - Selbstbildnis Uffizien",
+        "Hans Holbein Younger Self-Portrait Coloured"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Diego_Vel%C3%A1zquez_Autorretrato_45_x_38_cm_-_Colecci%C3%B3n_Real_Academia_de_Bellas_Artes_de_San_Fernando_-_Museo_de_Bellas_Artes_de_Valencia.jpg",
+      "units": [
+        "masterpiece_gallery"
+      ],
+      "paths": [
+        "/images/masterpieces/velazquez_portrait.jpg"
+      ],
+      "title": "Diego Velázquez, Self-Portrait",
+      "repository": "Real Academia de Bellas Artes de San Fernando / Museo de Bellas Artes de Valencia",
+      "accessionId": "Velázquez Self-Portrait c.1643",
+      "queries": [
+        "Diego zquez Self-Portrait"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Plague_in_Tournai.jpg",
+      "units": [
+        "migrants_britain"
+      ],
+      "paths": [
+        "/images/migrants_britain/l03_b2_black_death_tournai_burials_1349.jpg"
+      ],
+      "title": "Chronicles of Gilles Li Muisis: Plague Burials During the Black Death (1349)",
+      "repository": "Royal Library of Belgium, Brussels (MS 13076-77, fol. 24v)",
+      "accessionId": "KBR MS 13076-77",
+      "queries": [
+        "Plague in Tournai",
+        "Chronicles Gilles Muisis Plague Burials"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Charles_Howard,_1st_Earl_of_Nottingham.jpg",
+      "units": [
+        "monarchy_religion_power"
+      ],
+      "paths": [
+        "/images/eee/kt2/charles_howard_nottingham_admiral.jpg"
+      ],
+      "title": "Charles Howard, 1st Earl of Nottingham, Lord High Admiral of England in 1588",
+      "repository": "National Portrait Gallery / National Library of Wales / Wikimedia Commons",
+      "accessionId": "File:Charles Howard, 1st Earl of Nottingham.jpg",
+      "queries": [
+        "Charles Howard 1st Earl of Nottingham",
+        "Charles Howard Earl Nottingham Lord"
+      ],
+      "accepted": true,
+      "bestScore": 48,
+      "candidate": {
+        "title": "File:Charles Howard, 1st Earl of Nottingham from NPG.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Charles_Howard,_1st_Earl_of_Nottingham_from_NPG.jpg",
+        "mime": "image/jpeg",
+        "lic": "Public domain",
+        "artist": "Unidentified painter",
+        "restrictions": "",
+        "date": "17 th century date QS:P571,+1650-00-00T0",
+        "queryUsed": "Charles Howard 1st Earl of Nottingham",
+        "score": 48
+      }
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Sir_Francis_Drake_(1540%E2%80%931596)_by_Marcus_Gheeraerts_the_Younger.jpg",
+      "units": [
+        "monarchy_religion_power"
+      ],
+      "paths": [
+        "/images/francis_drake.jpg"
+      ],
+      "title": "Portrait of Vice-Admiral Sir Francis Drake wearing the Armada Jewel beside a terrestrial globe.",
+      "repository": "National Maritime Museum, Greenwich / Buckland Abbey",
+      "accessionId": "BHC2662",
+      "queries": [
+        "Sir Francis Drake 1540–1596 by Marcus Gheeraerts the Younger",
+        "Portrait Vice-Admiral Francis Drake wearing"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Sir_Francis_Drake_(1540%E2%80%931596)_RMG_BHC2662.tiff",
+      "units": [
+        "monarchy_religion_power"
+      ],
+      "paths": [
+        "/images/ks3_mrp/mrp_l3_b1_sir_francis_drake_gheeraerts_1591.jpg"
+      ],
+      "title": "Vice-Admiral Sir Francis Drake Wearing the Armada Jewel Beside a Terrestrial Globe",
+      "repository": "National Maritime Museum, Royal Museums Greenwich / Buckland Abbey (BHC2662) / Wikimedia Commons",
+      "accessionId": "RMG BHC2662",
+      "queries": [
+        "Sir Francis Drake 1540–1596 RMG BHC2662",
+        "Vice-Admiral Francis Drake Wearing Armada"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Philip_II_Makedonia_Glyptotek_Copenhagen.jpg",
+      "units": [
+        "ocr_alexander"
+      ],
+      "paths": [
+        "/images/ocr_ancient/alexander_philip_ii_vergina.jpg"
+      ],
+      "title": "Roman Imperial marble portrait head of King Philip II of Macedon after a 4th-century BC Greek original.",
+      "repository": "Ny Carlsberg Glyptotek, Copenhagen",
+      "accessionId": "IN 2263 (Cat. 450a)",
+      "queries": [
+        "Philip II Makedonia Glyptotek Copenhagen",
+        "Roman Imperial marble portrait head"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Kroisos_BM_FD_Louvre_G197.jpg",
+      "units": [
+        "ocr_persian_empire"
+      ],
+      "paths": [
+        "/images/ocr_ancient/persia_croesus_pyre_louvre.jpg"
+      ],
+      "title": "Attic red-figure amphora attributed to Myson depicting King Croesus enthroned upon the wooden funeral pyre.",
+      "repository": "Musée du Louvre, Paris",
+      "accessionId": "Louvre G 197",
+      "queries": [
+        "Kroisos BM FD Louvre G197",
+        "Attic red-figure amphora attributed Myson"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Marlborough_House_London.jpg",
+      "units": [
+        "second_british_empire"
+      ],
+      "paths": [
+        "/images/aqa_migration_empires/l15_b5_commonwealth_marlborough_house.jpg"
+      ],
+      "title": "Marlborough House, London — Headquarters of the Commonwealth Secretariat",
+      "repository": "Wikimedia Commons",
+      "accessionId": "Marlborough House, London",
+      "queries": [
+        "Marlborough House London",
+        "Marlborough House London Headquarters Commonwealth"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:US_Army_Checkpoint_Charlie_1961.jpg",
+      "units": [
+        "step_into_divided_berlin"
+      ],
+      "paths": [
+        "/images/step_into/divided_berlin/charlie_1961_aligned.jpg"
+      ],
+      "title": "Aligned crop (1500×1000) of Checkpoint Charlie tank standoff facing north up Friedrichstraße, paired with charlie_today_aligned.jpg",
+      "repository": "Wikimedia Commons / Holding Archive",
+      "accessionId": "File:US Army Checkpoint Charlie 1961.jpg",
+      "queries": [
+        "US Army Checkpoint Charlie 1961",
+        "Aligned crop 1500 1000 Checkpoint"
+      ],
+      "accepted": true,
+      "bestScore": 60,
+      "candidate": {
+        "title": "File:US Army tank at Checkpoint Charlie in 1961.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:US_Army_tank_at_Checkpoint_Charlie_in_1961.jpg",
+        "mime": "image/jpeg",
+        "lic": "Public domain",
+        "artist": "U.S. Army photo",
+        "restrictions": "",
+        "date": "1961-06-15",
+        "queryUsed": "US Army Checkpoint Charlie 1961",
+        "score": 60
+      }
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Buchenwald_Slave_Laborers_Liberation_April_16_1945.jpg",
+      "units": [
+        "the_shoah"
+      ],
+      "paths": [
+        "/images/buchenwald_liberation_1945.jpg"
+      ],
+      "title": "Liberated Survivors in Wooden Barracks Bunks at Buchenwald Concentration Camp",
+      "repository": "US National Archives and Records Administration (NARA 208-AA-206K-1 / Signal Corps) / Wikimedia Commons",
+      "accessionId": "Commons: Buchenwald Slave Laborers Liberation April 16 1945",
+      "queries": [
+        "Buchenwald Slave Laborers Liberation April 16 1945",
+        "Liberated Survivors Wooden Barracks Bunks"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Einsatzgruppen_killing.jpg",
+      "units": [
+        "the_shoah"
+      ],
+      "paths": [
+        "/images/einsatzgruppen_ivangorod_1942.jpg"
+      ],
+      "title": "Mass Shooting Operation Near Ivanhorod, Ukraine (\"Holocaust by Bullets\")",
+      "repository": "Institute of National Remembrance (IPN), Warsaw / Wikimedia Commons",
+      "accessionId": "Commons: Einsatzgruppen killing in Ivanhorod, Ukraine, 1942",
+      "queries": [
+        "Einsatzgruppen killing",
+        "Mass Shooting Operation Near Ivanhorod"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Plague_in_Tournai_in_1349_detail.jpg",
+      "units": [
+        "water_and_sanitation"
+      ],
+      "paths": [
+        "/images/ks3_was/was_l2_card_tournai_plague_burial_1349.jpg"
+      ],
+      "title": "Citizens of Tournai Burying Victims of the Black Death in Coffins (1349)",
+      "repository": "Royal Library of Belgium (KBR), Brussels / Wikimedia Commons",
+      "accessionId": "KBR MS 13076–13077, fol. 24v",
+      "queries": [
+        "Plague in Tournai in 1349 detail",
+        "Citizens Tournai Burying Victims Black"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Sir_Edwin_Chadwick._Wellcome_M0010963.jpg",
+      "units": [
+        "water_and_sanitation"
+      ],
+      "paths": [
+        "/images/ks3_was/was_l4_b2_edwin_chadwick_portrait.jpg"
+      ],
+      "title": "Portrait Photograph of Sanitary Reformer Sir Edwin Chadwick KCB (1800–1890)",
+      "repository": "Wellcome Collection / Wikimedia Commons",
+      "accessionId": "Wellcome M0010963",
+      "queries": [
+        "Wellcome M0010963",
+        "Sir Edwin Chadwick. Wellcome M0010963",
+        "Portrait Sanitary Reformer Edwin Chadwick"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Bazalgette_portrait.jpg",
+      "units": [
+        "water_and_sanitation"
+      ],
+      "paths": [
+        "/images/ks3_was/was_l4_b4_joseph_bazalgette_portrait.jpg"
+      ],
+      "title": "Woodburytype Portrait of Sir Joseph William Bazalgette CB (1819–1891)",
+      "repository": "Wellcome Collection / National Portrait Gallery / Wikimedia Commons",
+      "accessionId": "Wellcome V0027411 / NPG Ax17585",
+      "queries": [
+        "Wellcome V0027411",
+        "Joseph Bazalgette portrait",
+        "Woodburytype Portrait Joseph William Bazalgette"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-14468,_Berlin,_Boykott_j%C3%BCdischer_Gesch%C3%A4fte.jpg",
+      "units": [
+        "weimar_nazi_germany"
+      ],
+      "paths": [
+        "/images/anti_jewish_boycott_1933.jpg"
+      ],
+      "title": "SA Stormtroopers Enforcing the Nationwide Anti-Jewish Boycott in Berlin (1 April 1933)",
+      "repository": "German Federal Archives (Bundesarchiv)",
+      "accessionId": "Bundesarchiv Bild 102-14468",
+      "queries": [
+        "102-14468",
+        "Bundesarchiv 102-14468",
+        "Berlin Boykott jüdischer Geschäfte"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-C12423,_Reichsautobahnbau.jpg",
+      "units": [
+        "weimar_nazi_germany"
+      ],
+      "paths": [
+        "/images/autobahn_construction.jpg"
+      ],
+      "title": "The Completed Reichsautobahn Motorway Network (c. 1936–1938)",
+      "repository": "German Federal Archives (Bundesarchiv)",
+      "accessionId": "Bundesarchiv Bild 183-C12423",
+      "queries": [
+        "183-C12423",
+        "Bundesarchiv 183-C12423",
+        "Reichsautobahnbau"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-2007-0329-501,_M%C3%BCtterschule,_S%C3%A4uglingspflege.jpg",
+      "units": [
+        "weimar_nazi_germany"
+      ],
+      "paths": [
+        "/images/bdm_domestic_skills.jpg"
+      ],
+      "title": "League of German Girls (BDM) on Compulsory Agricultural Service (Landdienst) (c. 1936)",
+      "repository": "German Federal Archives (Bundesarchiv)",
+      "accessionId": "Bundesarchiv Bild 183-2007-0329-501",
+      "queries": [
+        "183-2007-0329-501",
+        "Bundesarchiv 183-2007-0329-501",
+        "Mütterschule Säuglingspflege"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-H12148,_N%C3%BCrnberg,_Reichsparteitag,_BDM-Vorstellung.jpg",
+      "units": [
+        "weimar_nazi_germany"
+      ],
+      "paths": [
+        "/images/bdm_gymnastics_vorfuhrung.jpg"
+      ],
+      "title": "League of German Girls (BDM) Performing Synchronized Physical Drill (c. 1936)",
+      "repository": "German Federal Archives (Bundesarchiv)",
+      "accessionId": "Bundesarchiv Bild 183-H12148",
+      "queries": [
+        "183-H12148",
+        "Bundesarchiv 183-H12148",
+        "Nürnberg Reichsparteitag BDM-Vorstellung"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Clemens_August_Graf_von_Galen_1935.jpg",
+      "units": [
+        "weimar_nazi_germany"
+      ],
+      "paths": [
+        "/images/bishop_von_galen.jpg"
+      ],
+      "title": "Bishop Clemens August Graf von Galen, Catholic Bishop of Münster (c. 1935)",
+      "repository": "Diocesan Archive of Münster (Bistumsarchiv Münster)",
+      "accessionId": "BAM Foto-Sammlung Galen 1935/14",
+      "queries": [
+        "Clemens August Graf von Galen 1935",
+        "Bishop Clemens August Graf Galen"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-H12148,_Adolf_Hitler_im_Gef%C3%A4ngnis_Landsberg.jpg",
+      "units": [
+        "weimar_nazi_germany"
+      ],
+      "paths": [
+        "/images/hitler_landsberg_1924.jpg"
+      ],
+      "title": "Adolf Hitler Imprisoned at Landsberg Fortress with Fellow Putschists (April 1924)",
+      "repository": "German Federal Archives (Bundesarchiv)",
+      "accessionId": "Bundesarchiv Bild 183-H12148",
+      "queries": [
+        "183-H12148",
+        "Bundesarchiv 183-H12148",
+        "Adolf Hitler im Gefängnis Landsberg"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Adolf_Hitler_rehearsing_speech_1927.jpg",
+      "units": [
+        "weimar_nazi_germany"
+      ],
+      "paths": [
+        "/images/hitler_rednerposen_oratory_1927.jpg"
+      ],
+      "title": "Heinrich Hoffmann Photographs of Hitler Rehearsing Dramatic Oratory Poses (1927)",
+      "repository": "Bavarian State Library / Heinrich Hoffmann Archive",
+      "accessionId": "BSB Hoffmann-Archiv Bild 1927-04",
+      "queries": [
+        "Adolf Hitler rehearsing speech 1927",
+        "Heinrich Hoffmann Photographs Hitler Rehearsing"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_119-5592-14A,_Reichsparteitag,_Hitlerjugend.jpg",
+      "units": [
+        "weimar_nazi_germany"
+      ],
+      "paths": [
+        "/images/hitler_youth_march_1930s.jpg"
+      ],
+      "title": "Hitler Youth Members Assembled in Uniform (c. 1933–1936)",
+      "repository": "German Federal Archives (Bundesarchiv)",
+      "accessionId": "Bundesarchiv Bild 119-5592-14A",
+      "queries": [
+        "Reichsparteitag Hitlerjugend",
+        "Hitler Youth Members Assembled Uniform"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Locarno_Treaty_1925.jpg",
+      "units": [
+        "weimar_nazi_germany"
+      ],
+      "paths": [
+        "/images/locarno_treaty_1925.jpg"
+      ],
+      "title": "Gustav Stresemann and European Foreign Ministers at Locarno",
+      "repository": "Swiss National Library, Bern",
+      "accessionId": "Swiss National Library / Keystone Locarno 1925-10",
+      "queries": [
+        "Locarno Treaty 1925",
+        "Gustav Stresemann European Foreign Ministers"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchen_Feldherrnhalle.jpg",
+      "units": [
+        "weimar_nazi_germany"
+      ],
+      "paths": [
+        "/images/locations/munich_odeonsplatz.jpg"
+      ],
+      "title": "The Feldherrnhalle Monument on Odeonsplatz, Munich (Site of the 9 November 1923 Munich Putsch Clash)",
+      "repository": "Wikimedia Commons Architectural Archive",
+      "accessionId": "Commons: File:München_Feldherrnhalle.jpg",
+      "queries": [
+        "München Feldherrnhalle",
+        "Feldherrnhalle Monument Odeonsplatz Munich Site"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-2006-0329-502,_N%C3%BCrnberg,_Reichsparteitag,_Totenehrung.jpg",
+      "units": [
+        "weimar_nazi_germany"
+      ],
+      "paths": [
+        "/images/locations/nuremberg_rally.jpg"
+      ],
+      "title": "SS Guard Formations and Totenehrung Ceremony at the Luitpoldarena During the 1934 Nuremberg Party Rally",
+      "repository": "German Federal Archives (Bundesarchiv), Koblenz",
+      "accessionId": "Bundesarchiv Bild 183-2006-0329-502",
+      "queries": [
+        "183-2006-0329-502",
+        "Bundesarchiv 183-2006-0329-502",
+        "Nürnberg Reichsparteitag Totenehrung"
+      ],
+      "accepted": true,
+      "bestScore": 158,
+      "candidate": {
+        "title": "File:Bundesarchiv Bild 183-2006-0329-502, Nürnberg, Reichsparteitag, Adolf Hitler vor Lichtdom.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-2006-0329-502,_N%C3%BCrnberg,_Reichsparteitag,_Adolf_Hitler_vor_Lichtdom.jpg",
+        "mime": "image/jpeg",
+        "lic": "CC BY-SA 3.0 de",
+        "artist": "Unknown author Unknown author",
+        "restrictions": "",
+        "date": "11 September 1936 date QS:P571,+1936-09-",
+        "queryUsed": "183-2006-0329-502",
+        "score": 158
+      }
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Mutterkreuz.jpg",
+      "units": [
+        "weimar_nazi_germany"
+      ],
+      "paths": [
+        "/images/mothers_cross_award.jpg"
+      ],
+      "title": "The Cross of Honour of the German Mother (Mutterkreuz) (c. 1938)",
+      "repository": "German Historical Museum (Deutsches Historisches Museum)",
+      "accessionId": "DHM Berlin Inv. U 62/112",
+      "queries": [
+        "Mutterkreuz",
+        "Cross Honour German Mother Mutterkreuz"
+      ],
+      "accepted": true,
+      "bestScore": 60,
+      "candidate": {
+        "title": "File:Cross of Honour of the German Mother (Ehrenkreuz der Deutschen Mutter, Mutterehrenkreuz, Mutterkreuz) Nazi Germany Third Reich Lofoten Krigsminnemuseum Norway 2019-05-08 0078.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Cross_of_Honour_of_the_German_Mother_(Ehrenkreuz_der_Deutschen_Mutter,_Mutterehrenkreuz,_Mutterkreuz)_Nazi_Germany_Third_Reich_Lofoten_Krigsminnemuseum_Norway_2019-05-08_0078.jpg",
+        "mime": "image/jpeg",
+        "lic": "CC BY-SA 4.0",
+        "artist": "Wolfmann",
+        "restrictions": "nazi",
+        "date": "2019-05-08 18:29:38",
+        "queryUsed": "Cross Honour German Mother Mutterkreuz",
+        "score": 60
+      }
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Entartete_musik_poster.jpg",
+      "units": [
+        "weimar_nazi_germany"
+      ],
+      "paths": [
+        "/images/nazi_entartete_musik_poster_1938.jpg"
+      ],
+      "title": "Exhibition Poster for 'Degenerate Music' (Entartete Musik) in Düsseldorf (May 1938)",
+      "repository": "German Historical Museum (Deutsches Historisches Museum)",
+      "accessionId": "DHM Berlin Inv. P 94/139",
+      "queries": [
+        "Entartete musik poster",
+        "Exhibition Poster Degenerate Music Entartete"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-02987,_Genf,_V%C3%B6lkerbund,_Rede_Stresemann.jpg",
+      "units": [
+        "weimar_nazi_germany"
+      ],
+      "paths": [
+        "/images/stresemann_geneva_league_of_nations_1926.jpg"
+      ],
+      "title": "Gustav Stresemann Addressing the League of Nations in Geneva",
+      "repository": "United Nations Archives Geneva (UNOG) / Bundesarchiv",
+      "accessionId": "UNOG Archives Geneva / League Assembly 1926-09",
+      "queries": [
+        "102-02987",
+        "Bundesarchiv 102-02987",
+        "Genf Völkerbund Rede Stresemann"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Volksempfaenger_ve301w.jpg",
+      "units": [
+        "weimar_nazi_germany"
+      ],
+      "paths": [
+        "/images/volksempfaenger_radio_1933.jpg"
+      ],
+      "title": "The Volksempfänger VE301 \"People's Receiver\" Radio (1933)",
+      "repository": "German Historical Museum (Deutsches Historisches Museum)",
+      "accessionId": "DHM Berlin Inv. 1990/2841",
+      "queries": [
+        "Volksempfaenger ve301w",
+        "Volksempf nger VE301 People Receiver"
+      ],
+      "accepted": true,
+      "bestScore": 36,
+      "candidate": {
+        "title": "File:Volksempfaenger 01 KMJ.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Volksempfaenger_01_KMJ.jpg",
+        "mime": "image/jpeg",
+        "lic": "CC BY-SA 3.0",
+        "artist": "KMJ",
+        "restrictions": "",
+        "date": "2004-10-30",
+        "queryUsed": "Volksempfaenger ve301w",
+        "score": 36
+      }
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Berlin_Hufeisensiedlung_Fritz-Reuter-Allee.jpg",
+      "units": [
+        "weimar_nazi_germany"
+      ],
+      "paths": [
+        "/images/weimar_hufeisensiedlung_housing_1925.jpg"
+      ],
+      "title": "The Horseshoe Estate (Hufeisensiedlung) in Berlin-Britz",
+      "repository": "Landesarchiv Berlin / UNESCO World Heritage Archive",
+      "accessionId": "Landesarchiv Berlin F Rep. 290 Nr. 00124",
+      "queries": [
+        "Berlin Hufeisensiedlung Fritz-Reuter-Allee",
+        "Horseshoe Estate Hufeisensiedlung Berlin-Britz"
+      ],
+      "accepted": true,
+      "bestScore": 72,
+      "candidate": {
+        "title": "File:Hufeisensiedlung - Fritz-Reuter-Allee (Horseshoe Estate - Fritz Reuter Avenue) - geo.hlipp.de - 42312.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Hufeisensiedlung_-_Fritz-Reuter-Allee_(Horseshoe_Estate_-_Fritz_Reuter_Avenue)_-_geo.hlipp.de_-_42312.jpg",
+        "mime": "image/jpeg",
+        "lic": "CC BY-SA 2.0",
+        "artist": "Colin Smith on geo.hlipp.de",
+        "restrictions": "",
+        "date": "Taken on 26 September 2013 ; 8 October 2",
+        "queryUsed": "Horseshoe Estate Hufeisensiedlung Berlin-Britz",
+        "score": 72
+      }
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-V00555-22,_Albert_Speer.jpg",
+      "units": [
+        "weimar_nazi_germany"
+      ],
+      "paths": [
+        "/images/weimar_individuals/albert_speer.jpg"
+      ],
+      "title": "Albert Speer, Chief Architect of the German Reich (c. 1936)",
+      "repository": "German Federal Archives (Bundesarchiv)",
+      "accessionId": "Bundesarchiv Bild 183-V00555-22",
+      "queries": [
+        "183-V00555-22",
+        "Bundesarchiv 183-V00555-22",
+        "Albert Speer"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-B24467,_Bernhard_Rust.jpg",
+      "units": [
+        "weimar_nazi_germany"
+      ],
+      "paths": [
+        "/images/weimar_individuals/bernhard_rust.jpg"
+      ],
+      "title": "Bernhard Rust, Reich Minister of Science, Education and National Culture (c. 1934)",
+      "repository": "German Federal Archives (Bundesarchiv)",
+      "accessionId": "Bundesarchiv Bild 183-B24467",
+      "queries": [
+        "183-B24467",
+        "Bundesarchiv 183-B24467",
+        "Bernhard Rust"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1982-159-21A,_Ernst_R%C3%B6hm.jpg",
+      "units": [
+        "weimar_nazi_germany"
+      ],
+      "paths": [
+        "/images/weimar_individuals/ernst_r_hm.jpg"
+      ],
+      "title": "SA Chief of Staff Ernst Röhm in Paramilitary Uniform (c. 1933–1934)",
+      "repository": "German Federal Archives (Bundesarchiv)",
+      "accessionId": "Bundesarchiv Bild 146-1982-159-21A",
+      "queries": [
+        "146-1982-159-21A",
+        "Bundesarchiv 146-1982-159-21A",
+        "Ernst Röhm"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-2004-0308-500,_Gertrud_Scholtz-Klink.jpg",
+      "units": [
+        "weimar_nazi_germany"
+      ],
+      "paths": [
+        "/images/weimar_individuals/gertrud_scholtz_klink.jpg"
+      ],
+      "title": "Gertrud Scholtz-Klink, Reich Women's Leader (c. 1936)",
+      "repository": "German Federal Archives (Bundesarchiv)",
+      "accessionId": "Bundesarchiv Bild 183-2004-0308-500",
+      "queries": [
+        "183-2004-0308-500",
+        "Bundesarchiv 183-2004-0308-500",
+        "Gertrud Scholtz-Klink"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-S38324,_Berlin,_Reichskanzler_Adolf_Hitler_bei_Hindenburg.jpg",
+      "units": [
+        "weimar_nazi_germany"
+      ],
+      "paths": [
+        "/images/weimar_individuals/gregor_strasser.jpg"
+      ],
+      "title": "Gregor Strasser, Head of the NSDAP Reich Political Organisation",
+      "repository": "German Federal Archives (Bundesarchiv), Koblenz",
+      "accessionId": "Bundesarchiv Bild 183-S38324",
+      "queries": [
+        "183-S38324",
+        "Bundesarchiv 183-S38324",
+        "Berlin Reichskanzler Adolf Hitler bei Hindenburg"
+      ],
+      "accepted": true,
+      "bestScore": 198,
+      "candidate": {
+        "title": "File:Bundesarchiv Bild 183-S38324, Tag von Potsdam, Adolf Hitler, Paul v. Hindenburg.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-S38324,_Tag_von_Potsdam,_Adolf_Hitler,_Paul_v._Hindenburg.jpg",
+        "mime": "image/jpeg",
+        "lic": "CC BY-SA 3.0 de",
+        "artist": "",
+        "restrictions": "",
+        "date": "1933-03-21",
+        "queryUsed": "Bundesarchiv 183-S38324",
+        "score": 198
+      }
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-2004-0308-501,_Julius_Streicher.jpg",
+      "units": [
+        "weimar_nazi_germany"
+      ],
+      "paths": [
+        "/images/weimar_individuals/julius_streicher.jpg"
+      ],
+      "title": "Julius Streicher, Publisher of Der Stürmer (c. 1934)",
+      "repository": "German Federal Archives (Bundesarchiv)",
+      "accessionId": "Bundesarchiv Bild 183-2004-0308-501",
+      "queries": [
+        "183-2004-0308-501",
+        "Bundesarchiv 183-2004-0308-501",
+        "Julius Streicher"
+      ],
+      "accepted": false,
+      "bestScore": 24,
+      "candidate": {
+        "title": "File:Julius Streicher 72-920.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Julius_Streicher_72-920.jpg",
+        "mime": "image/jpeg",
+        "lic": "Public domain",
+        "artist": "",
+        "restrictions": "",
+        "date": "",
+        "queryUsed": "Julius Streicher",
+        "score": 24
+      }
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Kellogg%E2%80%93Briand_Pact_signing_1928.jpg",
+      "units": [
+        "weimar_nazi_germany"
+      ],
+      "paths": [
+        "/images/weimar_kellogg_briand_1928.jpg"
+      ],
+      "title": "The Signing of the Kellogg-Briand Pact in Paris",
+      "repository": "Library of Congress, Prints & Photographs Division, Washington D.C.",
+      "accessionId": "LC-USZ62-111453",
+      "queries": [
+        "Kellogg–Briand Pact signing 1928",
+        "Signing Kellogg-Briand Pact Paris"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Weimar_new_woman_1920s.jpg",
+      "units": [
+        "weimar_nazi_germany"
+      ],
+      "paths": [
+        "/images/weimar_new_woman_1920s.jpg"
+      ],
+      "title": "The \"New Woman\" of the Golden Twenties in Berlin",
+      "repository": "Ullstein Bilderdienst / German Federal Archives, Berlin",
+      "accessionId": "Ullstein Bild No. 00024951 / Berlin Neue Frau c. 1926",
+      "queries": [
+        "Weimar new woman 1920s",
+        "Woman Golden Twenties Berlin"
+      ],
+      "accepted": null,
+      "bestScore": -1,
+      "candidate": null
+    },
+    {
+      "missingUrl": "https://commons.wikimedia.org/wiki/File:Soldiers_the_Brandenburger_Tor_January_1919.jpg",
+      "units": [
+        "weimar_nazi_germany"
+      ],
+      "paths": [
+        "/images/weimar_spartacus_uprising_1919.jpg"
+      ],
+      "title": "Revolutionary Soldiers at the Brandenburg Gate (Spartacist Uprising)",
+      "repository": "German Federal Archives (Bundesarchiv), Berlin",
+      "accessionId": "Bundesarchiv Bild 183-B0527-0001-753",
+      "queries": [
+        "183-B0527-0001-753",
+        "Bundesarchiv 183-B0527-0001-753",
+        "Soldiers the Brandenburger Tor January 1919"
+      ],
+      "accepted": true,
+      "bestScore": 150,
+      "candidate": {
+        "title": "File:Bundesarchiv Bild 183-B0527-0001-753, Krefeld, Hungerwinter, Demonstration.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-B0527-0001-753,_Krefeld,_Hungerwinter,_Demonstration.jpg",
+        "mime": "image/jpeg",
+        "lic": "CC BY-SA 3.0 de",
+        "artist": "Röhnert",
+        "restrictions": "",
+        "date": "31 March 1947 date QS:P571,+1947-03-31T0",
+        "queryUsed": "Bundesarchiv 183-B0527-0001-753",
+        "score": 150
+      }
+    }
+  ]
+}

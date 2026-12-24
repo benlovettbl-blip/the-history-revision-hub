@@ -2251,7 +2251,7 @@
         "hookSub": "Press Play to inspect the Birmingham police-dog photograph alongside the March on Washington, Bloody Sunday, and Lyndon Johnson’s Acts.",
         "sourceLabel": "Key Evidence",
         "provenance": "Press photograph by Bill Hudson showing a Birmingham police officer gripping teenager Walter Gadsden as a German Shepherd lunges during the May 1963 civil rights protests.",
-        "image": "/units/usa/assets/sources/birmingham-protests-dogs-1963.jpg"
+        "image": "/images/usa/kt2/usa_1963_civil_rights_march_police_line_loc.jpg"
       },
       "graphics": [
         {
@@ -2418,7 +2418,7 @@
           "speaker": "Presenter A",
           "voiceKey": "rev_female_scottish_gb",
           "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
-          "image": "/units/usa/assets/sources/birmingham-protests-dogs-1963.jpg",
+          "image": "/images/usa/kt2/usa_1963_civil_rights_march_police_line_loc.jpg",
           "caption": "Birmingham police setting a German Shepherd on teenager Walter Gadsden during May 1963 protests.",
           "sourceTag": "Birmingham · May 1963",
           "sourceMeta": "Project C protest",
@@ -2438,7 +2438,7 @@
           "speaker": "Presenter A",
           "voiceKey": "rev_female_scottish_gb",
           "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
-          "image": "/units/usa/assets/sources/birmingham-protests-dogs-1963.jpg",
+          "image": "/images/usa/kt2/usa_1963_civil_rights_march_police_line_loc.jpg",
           "caption": "Close view of the police officer gripping Walter Gadsden’s sweater as a dog lunges forward.",
           "sourceTag": "Police Dogs · May 1963",
           "sourceMeta": "Children’s Crusade",
@@ -2618,7 +2618,7 @@
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "relatable, sharp, energetic early-30s modern British history podcaster speaking crisply at a lively revision pace (150–160 WPM)",
-          "image": "/units/usa/assets/sources/birmingham-protests-dogs-1963.jpg",
+          "image": "/images/usa/kt2/usa_1963_civil_rights_march_police_line_loc.jpg",
           "caption": "Full view of the May 1963 Birmingham confrontation that helped break Washington’s hesitation.",
           "sourceTag": "Verdict · Triumph & Limits",
           "sourceMeta": "Birmingham May 1963",
@@ -2638,7 +2638,7 @@
           "speaker": "Presenter A",
           "voiceKey": "rev_female_scottish_gb",
           "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
-          "image": "/units/usa/assets/sources/birmingham-protests-dogs-1963.jpg",
+          "image": "/images/usa/kt2/usa_1963_civil_rights_march_police_line_loc.jpg",
           "caption": "By August 1965 legal Jim Crow was broken, yet ghetto poverty soon ignited northern cities.",
           "sourceTag": "Final Synthesis · 1963–65",
           "sourceMeta": "New battlegrounds ahead",

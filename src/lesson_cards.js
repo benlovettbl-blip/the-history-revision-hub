@@ -813,7 +813,7 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
           prefix: 'lesson_2_',
           gradient: 'linear-gradient(135deg, #7f1d1d, #dc2626)',
           border: '#dc2626',
-          image: '/units/usa/assets/sources/birmingham-protests-dogs-1963.jpg',
+          image: '/images/usa/kt2/usa_1963_civil_rights_march_police_line_loc.jpg',
           bgPos: 'center 30%',
           enquiry:
             'How did the civil rights movement evolve from non-violent protest to Black Power?',

@@ -751,7 +751,7 @@ export const ICONIC_LESSON_VISUALS = {
       cardImage: "/images/usa/kt2/usa_l2_1_s0_durham_woolworth_sitin_1960.jpg",
     },
     l4_birmingham_march_washington: {
-      cardImage: "/units/usa/assets/sources/birmingham-protests-dogs-1963.jpg",
+      cardImage: "/images/usa/kt2/usa_1963_civil_rights_march_police_line_loc.jpg",
     },
     l5_selma_voting_rights: {
       cardImage: "/images/usa/kt2/usa_l2_2_s3_bloody_sunday_troopers_doj_1965.jpg",
@@ -1756,7 +1756,7 @@ export const ICONIC_LESSON_VISUALS = {
     lesson_12: { cardImage: "/images/cold_war/stalin_bolshoi_speech_1946.jpg" },
   },
   // =========================================================================
-  // igcse_edexcel_usa (Pearson Edexcel 4HI1/02 Opt A4: The USA, 1918–41)
+  // igcse_edexcel_usa (Pearson Edexcel 4HI1/02 Opt A3: The USA, 1918–41)
   // =========================================================================
   igcse_edexcel_usa: {
     lesson_1: { cardImage: "/images/aqa_america_opportunity/l01_b3_wall_street_1920s.jpg" },

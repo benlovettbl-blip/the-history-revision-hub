@@ -802,7 +802,7 @@ export function renderLesson(lesson) {
       if (ktMatch[1].startsWith('1'))
         heroImage = '/units/usa/assets/sources/airborne-little-rock-patrol.jpg';
       else if (ktMatch[1].startsWith('2'))
-        heroImage = '/units/usa/assets/sources/birmingham-protests-dogs-1963.jpg';
+        heroImage = '/images/usa/kt2/usa_1963_civil_rights_march_police_line_loc.jpg';
       else if (ktMatch[1].startsWith('3'))
         heroImage = '/units/usa/assets/sources/us-soldier-patrolling-swamp.jpg';
       else if (ktMatch[1].startsWith('4'))
