@@ -6149,6 +6149,20 @@
               "evidential_move": "Verifies Secret Soviet Launch Pads",
               "story_bridge": "Snapped high above western Cuba on 14 October 1962, Major Heyser’s spy photograph gave American analysts unmistakable proof of Soviet missile pads."
             }
+          ],
+          "plate_tabs": [
+            {
+              "label": "ExComm 1962",
+              "image": "/images/cold_war/jfk_excomm_cabinet_room_1962.jpg",
+              "image_alt": "White House photograph showing President John F. Kennedy standing with bowed head beside Secretary of State Dean Rusk and Defence Secretary Robert McNamara in the Cabinet Room during the October 1962 missile crisis",
+              "caption": "Briefed on Operation Anadyr — President Kennedy Conferring with Dean Rusk and Robert McNamara in the White House Cabinet Room (October 1962, JFK Library): On 14 October 1962, Major Richard Heyser’s U-2 spy flight photographed Soviet nuclear missile sites under construction at San Cristóbal, Cuba."
+            },
+            {
+              "label": "Shelter Sign",
+              "image": "/images/cold_war/museum/museum_02_fallout_shelter_sign.jpg",
+              "image_alt": "Rectangular mustard-yellow and brushed-silver metal sign bolted onto dark brown brickwork, showing three yellow triangles inside a white circle with a blank “CAPACITY” disc above bold lettering reading “FALLOUT SHELTER”.",
+              "caption": "U.S. Civil Defense Fallout Shelter Sign (1961–1962): Three yellow triangles bolted onto brick—bringing October 1962 nuclear dread onto ordinary American streets."
+            }
           ]
         },
         {
@@ -10106,7 +10120,21 @@
           "act_title": "Stage 3: Glasnost, Perestroika, and Ending Force — How did Glasnost, Perestroika, and ending force weaken Soviet control?",
           "date_badge": "1985–1988",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.3]</span> Fifty-four-year-old <strong>Mikhail Gorbachev</strong> took power in March 1985 hoping to save Soviet rule through bold change. He launched <strong>Glasnost</strong> to bring openness, lifting bans on free speech and critical news. Alongside it came <strong>Perestroika</strong>, letting small private firms open yet hurting state supply lines.</p><p class=\"prose-p\">Most of all, Gorbachev dropped the Brezhnev Doctrine. Nicknamed the <strong>Sinatra Doctrine</strong> after singer Frank Sinatra, his policy ended Red Army force abroad, letting millions demand free votes peacefully.</p>",
-          "sources": []
+          "sources": [],
+          "plate_tabs": [
+            {
+              "label": "Geneva 1985",
+              "image": "/images/cold_war/reagan_gorbachev_geneva_summit_1985.jpg",
+              "image_alt": "White House photograph showing U.S. President Ronald Reagan and Soviet General Secretary Mikhail Gorbachev laughing in leather armchairs beside a roaring stone fireplace during their first summit meeting in Geneva in November 1985",
+              "caption": "Gorbachev’s New Thinking — Ronald Reagan and Mikhail Gorbachev Fireside Talks at the Geneva Summit (November 1985, White House): Launching Glasnost (\"openness\") and Perestroika (\"restructuring\") while replacing the Brezhnev Doctrine with the non-interventionist \"Sinatra Doctrine\", Gorbachev transformed East–West diplomacy."
+            },
+            {
+              "label": "Trabant 601",
+              "image": "/images/cold_war/museum/museum_04_trabant_601_nmusaf.jpg",
+              "image_alt": "Pale cream-grey two-door Trabant 601 S saloon displayed inside a dark museum hall in front of grey concrete Berlin Wall slabs, with a mannequin waving a German flag on the roof and another seated atop the rounded Wall pipe.",
+              "caption": "East German Trabant 601 S “Delux” (1988): A smoky resin-bodied East German saloon families waited fifteen years on lists to own."
+            }
+          ]
         },
         {
           "act": 4,

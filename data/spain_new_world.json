@@ -1528,7 +1528,21 @@
             "discussion_prompt": "Which problem put Columbus’s first voyage in greatest danger: equipment damage, bad maths, or crew fear?",
             "prose_hash": "5b829f13e186"
           },
-          "content": "<p>By late September, food stocks shrank and drinking water turned sour. Compasses shifted slightly away from true north, panicking the pilots. Sailors had crossed no landmarks for weeks and began whispering of <strong>mutiny</strong> to force the ships home.</p><p>To keep control, Columbus kept <strong>two logbooks</strong>. He recorded the true distance privately and showed his crew a smaller false total each day. On 10 October, exhausted men nearly rebelled. Columbus struck a desperate bargain: if they saw no land in three days, he promised to turn back. That tense bargain bought Columbus the final hours he needed.</p>"
+          "content": "<p>By late September, food stocks shrank and drinking water turned sour. Compasses shifted slightly away from true north, panicking the pilots. Sailors had crossed no landmarks for weeks and began whispering of <strong>mutiny</strong> to force the ships home.</p><p>To keep control, Columbus kept <strong>two logbooks</strong>. He recorded the true distance privately and showed his crew a smaller false total each day. On 10 October, exhausted men nearly rebelled. Columbus struck a desperate bargain: if they saw no land in three days, he promised to turn back. That tense bargain bought Columbus the final hours he needed.</p>",
+          "plate_tabs": [
+            {
+              "label": "1500 Chart",
+              "image": "/images/spain_new_world/l02_p2_bahamas_map_cosa.jpg",
+              "image_alt": "Map of the Atlantic and Caribbean drawn in 1500 by Juan de la Cosa, owner of the Santa Maria",
+              "caption": "The 1500 chart by Juan de la Cosa, pilot on the 1492 crossing and the earliest surviving European map showing the Americas."
+            },
+            {
+              "label": "Astrolabe",
+              "image": "/images/spain_new_world/museum/museum_02_mariner_astrolabe.jpg",
+              "image_alt": "Corroded bronze mariner’s astrolabe ring recovered from a shipwreck, showing cut-out open spokes and a rotating central sighting arm mounted on a museum display stand.",
+              "caption": "Open-Wheel Bronze Mariner’s Astrolabe (16th–17th Century Type): Heavy open-wheeled bronze instrument built to resist gale winds on rolling ocean decks."
+            }
+          ]
         },
         {
           "act": 3,
@@ -2597,7 +2611,21 @@
             "discussion_prompt": "Why did Spanish labels like \"peaceful Taino\" and \"warlike Carib\" serve Spain’s interests?",
             "prose_hash": "b12b48f902f4"
           },
-          "content": "<p>Contact with <strong>Indigenous peoples</strong> brought Spain into two main Caribbean groups. The <strong>Tainos</strong> lived in large farming villages on Hispaniola, Cuba, and Jamaica. They grew cassava, fished with nets, and traded in huge dugout canoes. Spanish writers praised them as gentle and welcoming.</p><p>Further south lived the <strong>Caribs</strong>, skilled sea raiders who fiercely resisted Spanish landings. Spanish authors quickly painted the Caribs as warlike cannibals, often using rumours without proof. That unfair label gave Spain an excuse under Catholic law to capture Caribs and sell them into slavery. Europeans unfairly labelled Caribs fierce savages to justify raiding them.</p>"
+          "content": "<p>Contact with <strong>Indigenous peoples</strong> brought Spain into two main Caribbean groups. The <strong>Tainos</strong> lived in large farming villages on Hispaniola, Cuba, and Jamaica. They grew cassava, fished with nets, and traded in huge dugout canoes. Spanish writers praised them as gentle and welcoming.</p><p>Further south lived the <strong>Caribs</strong>, skilled sea raiders who fiercely resisted Spanish landings. Spanish authors quickly painted the Caribs as warlike cannibals, often using rumours without proof. That unfair label gave Spain an excuse under Catholic law to capture Caribs and sell them into slavery. Europeans unfairly labelled Caribs fierce savages to justify raiding them.</p>",
+          "plate_tabs": [
+            {
+              "label": "Taíno Leader",
+              "image": "/images/spain_new_world/l03_p1_taino_canoes.jpg",
+              "image_alt": "Bronze monument honouring Taino leader Agüeybaná II holding a ceremonial weapon",
+              "caption": "Monument to Taino leader Agüeybaná II, remembering Indigenous Caribbean societies and leaders who resisted Spanish rule."
+            },
+            {
+              "label": "Taíno Zemí",
+              "image": "/images/spain_new_world/museum/museum_01_taino_zemi.jpg",
+              "image_alt": "Carved dark hardwood Taino ceremonial figure with inlaid white shell teeth, hollow eye sockets, ear spools, and a flat circular offering canopy resting on its head.",
+              "caption": "Carved Taino Ceremonial Figure (Zemí) with Shell Inlay (c1000–1500 CE): Sacred Taino wood carving used to speak with ancestors long before Columbus landed."
+            }
+          ]
         },
         {
           "act": 2,
@@ -7004,7 +7032,21 @@
             "Spaniards gasped at gleaming canals, white pyramids, and markets bigger than Seville. Around 200,000 people lived there—far larger than any city in Spain. Montezuma greeted Cortés peacefully with flowers and gold necklaces, housing him inside his late father’s palace. Yet Cortés now stood inside the Aztec capital watching for a chance to strike."
           ],
           "text": "<p>Aztec advisers argued fiercely over whether the bearded strangers were rivals, envoys, or omens of trouble. <strong>Emperor Montezuma</strong> hesitated to launch an all-out attack before seeing their strength inside his island capital. In <strong>November 1519</strong>, Cortés and thousands of <strong>Tlaxcalan</strong> allies walked down a wide stone causeway across Lake Texcoco into <strong>Tenochtitlan</strong>.</p><p>Spaniards gasped at gleaming canals, white pyramids, and markets bigger than Seville. Around 200,000 people lived there—far larger than any city in Spain. Montezuma greeted Cortés peacefully with flowers and gold necklaces, housing him inside his late father’s palace. Yet Cortés now stood inside the Aztec capital watching for a chance to strike.</p>",
-          "content": "<p>Aztec advisers argued fiercely over whether the bearded strangers were rivals, envoys, or omens of trouble. <strong>Emperor Montezuma</strong> hesitated to launch an all-out attack before seeing their strength inside his island capital. In <strong>November 1519</strong>, Cortés and thousands of <strong>Tlaxcalan</strong> allies walked down a wide stone causeway across Lake Texcoco into <strong>Tenochtitlan</strong>.</p><p>Spaniards gasped at gleaming canals, white pyramids, and markets bigger than Seville. Around 200,000 people lived there—far larger than any city in Spain. Montezuma greeted Cortés peacefully with flowers and gold necklaces, housing him inside his late father’s palace. Yet Cortés now stood inside the Aztec capital watching for a chance to strike.</p>"
+          "content": "<p>Aztec advisers argued fiercely over whether the bearded strangers were rivals, envoys, or omens of trouble. <strong>Emperor Montezuma</strong> hesitated to launch an all-out attack before seeing their strength inside his island capital. In <strong>November 1519</strong>, Cortés and thousands of <strong>Tlaxcalan</strong> allies walked down a wide stone causeway across Lake Texcoco into <strong>Tenochtitlan</strong>.</p><p>Spaniards gasped at gleaming canals, white pyramids, and markets bigger than Seville. Around 200,000 people lived there—far larger than any city in Spain. Montezuma greeted Cortés peacefully with flowers and gold necklaces, housing him inside his late father’s palace. Yet Cortés now stood inside the Aztec capital watching for a chance to strike.</p>",
+          "plate_tabs": [
+            {
+              "label": "Tenochtitlan",
+              "image": "/images/spain_new_world/unit_cover_spain_new_world.jpg",
+              "image_alt": "Historic illustration of Hernan Cortes meeting Aztec Emperor Montezuma II in 1519",
+              "caption": "Spaniards entering Tenochtitlan gasped at the New World’s floating gardens, causeways, white temples, and bustling markets of 200,000 people."
+            },
+            {
+              "label": "Maize Deity",
+              "image": "/images/spain_new_world/museum/museum_03_aztec_maize_deity.jpg",
+              "image_alt": "Carved grey volcanic basalt Aztec sculpture of maize deity Chicomecoatl wearing a towering pleated rectangular headdress with side rosettes and clutching twin ears of corn.",
+              "caption": "Aztec Volcanic Basalt Sculpture of Maize Deity (Chicomecoatl) (c1450–1521 CE): Volcanic stone goddess clutching double ears of maize—heart of Tenochtitlan’s food supply."
+            }
+          ]
         }
       ],
       "workbook_stages": [
@@ -8080,7 +8122,21 @@
             "discussion_prompt": "What would have happened in 1521 if smallpox had never reached Mexico?",
             "prose_hash": "7e1aefef6c1b"
           },
-          "content": "<p>In spring 1521, Cortés launched the final <strong>capture of Tenochtitlan</strong>. He marched back with 900 Spaniards and <strong>over 50,000 Indigenous allies</strong>, led by Tlaxcala. Carpenters carried thirteen wooden gunboats called <strong>brigantines</strong> in pieces over the mountains and rebuilt them right on Lake Texcoco.</p><p>The lake fleet crushed Aztec war canoes while Spanish troops smashed the city’s <strong>freshwater aqueduct</strong> at Chapultepec. Cut off from food and clean water for nearly <strong>three months</strong>, defenders drank salty lake mud. Street by street, Cortés ordered every house flattened into rubble so Aztec warriors could not hide. Every broken stone cleared ground for European cavalry charges.</p>"
+          "content": "<p>In spring 1521, Cortés launched the final <strong>capture of Tenochtitlan</strong>. He marched back with 900 Spaniards and <strong>over 50,000 Indigenous allies</strong>, led by Tlaxcala. Carpenters carried thirteen wooden gunboats called <strong>brigantines</strong> in pieces over the mountains and rebuilt them right on Lake Texcoco.</p><p>The lake fleet crushed Aztec war canoes while Spanish troops smashed the city’s <strong>freshwater aqueduct</strong> at Chapultepec. Cut off from food and clean water for nearly <strong>three months</strong>, defenders drank salty lake mud. Street by street, Cortés ordered every house flattened into rubble so Aztec warriors could not hide. Every broken stone cleared ground for European cavalry charges.</p>",
+          "plate_tabs": [
+            {
+              "label": "Brigantines",
+              "image": "/images/spain_new_world/l07_p3_brigantines_texcoco.jpg",
+              "image_alt": "Historic artwork illustrating the lake siege and capture of Tenochtitlan in 1521",
+              "caption": "Carrying thirteen prefabricated brigantines over the mountains to Lake Texcoco let Spain cut Tenochtitlan’s food and water."
+            },
+            {
+              "label": "Morion Helmet",
+              "image": "/images/spain_new_world/museum/museum_05_spanish_morion.jpg",
+              "image_alt": "Etched and gilded sixteenth-century steel morion helmet with a tall arched central comb, upturned pointed brims front and back, and brass rosette rivets lining the base.",
+              "caption": "Etched and Gilded Steel Morion Helmet (Late 16th Century): Iconic sweeping steel helmet engineered to deflect downward blows—not stop bullets."
+            }
+          ]
         },
         {
           "act": 5,
@@ -10172,7 +10228,21 @@
             "Without wheels or iron, Inca rulers built over 25,000 miles of stone roads, rope bridges, and mountain storehouses. Officials tracked taxes and harvests using quipu, knotted cords of coloured wool. Under the mit’a labour system, villages owed farm and building work straight to the emperor. Stone storehouses fed whole armies across harsh mountain peaks."
           ],
           "text": "<p>Remember the key exam rule: Hernán Cortés fought the Aztecs in Mexico, while Francisco Pizarro faced the Incas in Peru. Stretched across the high Andes mountains, the Inca Empire ruled roughly ten million people from its stone capital at Cuzco.</p><p>Without wheels or iron, Inca rulers built over 25,000 miles of stone roads, rope bridges, and mountain storehouses. Officials tracked taxes and harvests using quipu, knotted cords of coloured wool. Under the mit’a labour system, villages owed farm and building work straight to the emperor. Stone storehouses fed whole armies across harsh mountain peaks.</p>",
-          "content": "<p>Remember the key exam rule: Hernán Cortés fought the Aztecs in Mexico, while Francisco Pizarro faced the Incas in Peru. Stretched across the high Andes mountains, the Inca Empire ruled roughly ten million people from its stone capital at Cuzco.</p><p>Without wheels or iron, Inca rulers built over 25,000 miles of stone roads, rope bridges, and mountain storehouses. Officials tracked taxes and harvests using quipu, knotted cords of coloured wool. Under the mit’a labour system, villages owed farm and building work straight to the emperor. Stone storehouses fed whole armies across harsh mountain peaks.</p>"
+          "content": "<p>Remember the key exam rule: Hernán Cortés fought the Aztecs in Mexico, while Francisco Pizarro faced the Incas in Peru. Stretched across the high Andes mountains, the Inca Empire ruled roughly ten million people from its stone capital at Cuzco.</p><p>Without wheels or iron, Inca rulers built over 25,000 miles of stone roads, rope bridges, and mountain storehouses. Officials tracked taxes and harvests using quipu, knotted cords of coloured wool. Under the mit’a labour system, villages owed farm and building work straight to the emperor. Stone storehouses fed whole armies across harsh mountain peaks.</p>",
+          "plate_tabs": [
+            {
+              "label": "Inca Cuzco",
+              "image": "/images/spain_new_world/l09_p1_inca_cuzco_guaman.jpg",
+              "image_alt": "Drawing titled Camina el autor by Andean chronicler Felipe Guaman Poma de Ayala",
+              "caption": "Andean chronicler Felipe Guaman Poma de Ayala’s drawing \"Camina el autor\" shows him travelling through the Andes to report colonial abuses to the king."
+            },
+            {
+              "label": "Inca Kero",
+              "image": "/images/spain_new_world/museum/museum_04_inca_kero.jpg",
+              "image_alt": "Lacquered polychrome wooden Inca kero vessel sculpted as a snarling jaguar or puma head with white, red, and black geometric collar bands around the rim.",
+              "caption": "Polychrome Lacquered Wooden Inca Kero (Feline Head) (16th Century): Painted royal Inca wooden vessel combining fierce feline jaws with durable tree-resin lacquer."
+            }
+          ]
         },
         {
           "act": 2,
@@ -13419,7 +13489,21 @@
             "Gold had built Spain’s early legends, yet **silver** paid for its empire. Within years, **Potosí** exploded into an icy boomtown of over 100,000 miners, merchants, and priests, bigger than London or Seville at the time. Silver quickly reshaped trade from Europe all the way to China."
           ],
           "text": "<p>Right as Peru’s settler revolt raged, the <strong>discovery of silver in Bolivia</strong> changed world history. In 1545, Andean prospector <strong>Diego Gualpa</strong> uncovered colossal silver veins high inside <strong>Cerro Rico</strong>, meaning Rich Mountain, at <strong>Potosí</strong> in Upper Peru, modern Bolivia. Sitting over 4,000 metres above sea level, the freezing peak held the richest silver ore ever found.</p><p>Gold had built Spain’s early legends, yet <strong>silver</strong> paid for its empire. Within years, <strong>Potosí</strong> exploded into an icy boomtown of over 100,000 miners, merchants, and priests, bigger than London or Seville at the time. Silver quickly reshaped trade from Europe all the way to China.</p>",
-          "content": "<p>Right as Peru’s settler revolt raged, the <strong>discovery of silver in Bolivia</strong> changed world history. In 1545, Andean prospector <strong>Diego Gualpa</strong> uncovered colossal silver veins high inside <strong>Cerro Rico</strong>, meaning Rich Mountain, at <strong>Potosí</strong> in Upper Peru, modern Bolivia. Sitting over 4,000 metres above sea level, the freezing peak held the richest silver ore ever found.</p><p>Gold had built Spain’s early legends, yet <strong>silver</strong> paid for its empire. Within years, <strong>Potosí</strong> exploded into an icy boomtown of over 100,000 miners, merchants, and priests, bigger than London or Seville at the time. Silver quickly reshaped trade from Europe all the way to China.</p>"
+          "content": "<p>Right as Peru’s settler revolt raged, the <strong>discovery of silver in Bolivia</strong> changed world history. In 1545, Andean prospector <strong>Diego Gualpa</strong> uncovered colossal silver veins high inside <strong>Cerro Rico</strong>, meaning Rich Mountain, at <strong>Potosí</strong> in Upper Peru, modern Bolivia. Sitting over 4,000 metres above sea level, the freezing peak held the richest silver ore ever found.</p><p>Gold had built Spain’s early legends, yet <strong>silver</strong> paid for its empire. Within years, <strong>Potosí</strong> exploded into an icy boomtown of over 100,000 miners, merchants, and priests, bigger than London or Seville at the time. Silver quickly reshaped trade from Europe all the way to China.</p>",
+          "plate_tabs": [
+            {
+              "label": "Potosí 1553",
+              "image": "/images/spain_new_world/l13_p1_potosi_woodcut_1553.jpg",
+              "image_alt": "1553 woodcut from Pedro Cieza de León showing rich silver veins inside Cerro del Potosí",
+              "caption": "Cieza de León’s 1553 woodcut mapped the gleaming silver seams running up Potosí’s cone."
+            },
+            {
+              "label": "Potosí Coin",
+              "image": "/images/spain_new_world/museum/museum_06_potosi_8_reales.jpg",
+              "image_alt": "Close-up photograph of a hammered silver Potosí eight-reales coin bearing a Jerusalem cross dividing castles and lions, flanked by mintmark P and assayer letter E, mounted as a pendant.",
+              "caption": "Potosí Mint Silver 8-Reales Coin (“Piece of Eight”) (c1621–1665 (Successor Minting)): Potosí-stamped silver ‘piece of eight’—the world’s first truly global trading coin."
+            }
+          ]
         },
         {
           "act": 2,

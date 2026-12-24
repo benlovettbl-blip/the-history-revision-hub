@@ -28,6 +28,7 @@
  */
 
 import { KS2_UNIT_RELIC_COLLECTIONS } from './unit_relics_ks2.js';
+import { getCrossBoardMuseumBridge } from './museum_v2/cross_board_bridges.js';
 export const EXCLUDED_MUSEUM_UNITS = new Set(['the_shoah']);
 
 export function isMuseumExcludedUnit(unitId) {
@@ -8687,6 +8688,43 @@ for (const sRef of SHOAH_SOLEMN_IMAGE_REFS) {
   });
 }
 
+const BRIDGED_COLLECTION_CACHE = new Map();
+
+function buildBridgedUnitCollection(unitId) {
+  const clean = String(unitId || '').trim();
+  if (!clean) return null;
+  if (BRIDGED_COLLECTION_CACHE.has(clean)) return BRIDGED_COLLECTION_CACHE.get(clean);
+  const bridge = getCrossBoardMuseumBridge(clean);
+  if (!bridge || !Array.isArray(bridge.exhibits)) return null;
+  const synthesizedExhibits = [];
+  bridge.exhibits.forEach((slot, idx) => {
+    const srcEx = EXHIBIT_BY_ID.get(slot.exhibitId);
+    if (!srcEx) return;
+    synthesizedExhibits.push({
+      ...srcEx,
+      tier: idx + 1,
+      lessonIndex: slot.lessonIndex,
+      lessonLink: slot.lessonLink || srcEx.lessonLink,
+      unitId: bridge.unitId,
+      unitTitle: bridge.title,
+      era: bridge.era,
+      keyStage: bridge.keyStage,
+      sourceUnitId: srcEx.unitId,
+    });
+  });
+  if (!synthesizedExhibits.length) return null;
+  const col = {
+    unitId: bridge.unitId,
+    title: bridge.title,
+    era: bridge.era,
+    keyStage: bridge.keyStage,
+    isBridgedCollection: true,
+    exhibits: synthesizedExhibits,
+  };
+  BRIDGED_COLLECTION_CACHE.set(clean, col);
+  return col;
+}
+
 export function findMuseumExhibitByImage(imagePath, preferredUnitId = '') {
   const key = normalizeMuseumAssetPath(imagePath);
   if (!key) return null;
@@ -8696,6 +8734,13 @@ export function findMuseumExhibitByImage(imagePath, preferredUnitId = '') {
   if (pref) {
     const exactUnit = matches.find((m) => m.unitId === pref);
     if (exactUnit) return exactUnit;
+    const bridged = buildBridgedUnitCollection(pref);
+    if (bridged) {
+      const bridgedHit = bridged.exhibits.find(
+        (ex) => normalizeMuseumAssetPath(ex.image) === key,
+      );
+      if (bridgedHit) return bridgedHit;
+    }
   }
   return matches[0];
 }
@@ -8703,7 +8748,7 @@ export function findMuseumExhibitByImage(imagePath, preferredUnitId = '') {
 export function getUnitRelicCollection(unitId) {
   const clean = String(unitId || '').trim();
   if (!clean || isMuseumExcludedUnit(clean)) return null;
-  return UNIT_RELIC_COLLECTIONS[clean] || null;
+  return UNIT_RELIC_COLLECTIONS[clean] || buildBridgedUnitCollection(clean) || null;
 }
 
 export function getExhibitById(exhibitId) {

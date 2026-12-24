@@ -2349,6 +2349,20 @@ window.UNIT_DATA = {
               "evidential_move": "Contrasts Master With Hungry Boys",
               "story_bridge": "Supporting Charles Dickens's 1838 story about workhouse cruelty, Cruikshank's etching shows hungry Oliver asking for extra gruel."
             }
+          ],
+          "plate_tabs": [
+            {
+              "label": "Workhouse",
+              "image": "/units/ks2_victorian_britain/assets/southwell_workhouse_brick_wings.jpg",
+              "image_alt": "Three-storey red-brick wings and high Exercise-Yard walls of the preserved Poor Law Workhouse at Southwell in Nottinghamshire",
+              "caption": "The preserved red-brick Workhouse at Southwell, Nottinghamshire — high brick walls separated men’s, women’s, and children’s exercise yards."
+            },
+            {
+              "label": "Workhouse Coin",
+              "image": "/images/ks2_victorian_britain/museum/museum_03_birmingham_workhouse_token.jpg",
+              "image_alt": "Both sides of a dark weathered copper-alloy token beside a 5 cm ruler on white: the front shows a clock-towered brick workhouse stamped BIRMINGHAM 1813 THREE PENCE, and the back bears a shield reading ONE POUND NOTE FOR 80 TOKENS.",
+              "caption": "Birmingham Workhouse Three-Pence Copper Token (AD 1813 (Pre-1834 Poor Law Era)): A chunky 1813 copper token from Birmingham’s workhouse—before the strict 1834 Poor Law."
+            }
           ]
         },
         {
@@ -5478,7 +5492,21 @@ window.UNIT_DATA = {
             "eyebrow": "Two Worlds",
             "placement": "stage",
             "prose_hash": "a28f93437770"
-          }
+          },
+          "plate_tabs": [
+            {
+              "label": "Brick Houses",
+              "image": "/units/ks2_victorian_britain/assets/birmingham_back_to_backs_courtyard.jpg",
+              "image_alt": "Preserved nineteenth-century red-brick back-to-back terraced houses in Birmingham built tightly together along Inge Street",
+              "caption": "Preserved Victorian back-to-back brick houses in Birmingham — built wall-to-wall round narrow shared courtyards with one outdoor tap and washhouse."
+            },
+            {
+              "label": "Box Flat Iron",
+              "image": "/images/ks2_victorian_britain/museum/museum_06_victorian_box_flat_iron.jpg",
+              "image_alt": "Rear view of a heavy dark grey cast-iron box flat iron on a blue studio backdrop, showing rough dark woollen cloth stitched tightly around the curved handle and a small metal latch opening into a hollow rear cavity holding a thick metal heating block.",
+              "caption": "Victorian Cast-Iron Box Flat Iron with Cloth Handle (Mid-to-late 19th century): Before electricity, Victorian laundry ran on heavy cast-iron boxes stuffed with fire-heated bricks."
+            }
+          ]
         },
         {
           "act": 2,

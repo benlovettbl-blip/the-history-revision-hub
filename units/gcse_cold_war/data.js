@@ -2085,7 +2085,21 @@ export default {
             "<span class=\"para-ref\">[4.2]</span> Marshall aid revived Western factories, boosted US trade, and rebuilt living standards across **Western Europe**. Yet recipients had to open their books and trade freely. Calling it \"**dollar imperialism**\" aimed at pulling **Eastern Europe** from Moscow, Stalin banned Poland and Czechoslovakia from joining."
           ],
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Walking through bombed cities where hunger fed Communist votes, US Secretary George Marshall launched his **Marshall Plan** in June 1947. Congress first baulked at the bill, until Communists seized **Czechoslovakia** in February 1948 and minister Jan Masaryk plunged to his death. Shocked, Congress approved over $13 billion, later rising, for 16 Western states, with **Britain and France** receiving the largest shares.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Marshall aid revived Western factories, boosted US trade, and rebuilt living standards across **Western Europe**. Yet recipients had to open their books and trade freely. Calling it \"**dollar imperialism**\" aimed at pulling **Eastern Europe** from Moscow, Stalin banned Poland and Czechoslovakia from joining.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Walking through bombed cities where hunger fed Communist votes, US Secretary George Marshall launched his **Marshall Plan** in June 1947. Congress first baulked at the bill, until Communists seized **Czechoslovakia** in February 1948 and minister Jan Masaryk plunged to his death. Shocked, Congress approved over $13 billion, later rising, for 16 Western states, with **Britain and France** receiving the largest shares.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Marshall aid revived Western factories, boosted US trade, and rebuilt living standards across **Western Europe**. Yet recipients had to open their books and trade freely. Calling it \"**dollar imperialism**\" aimed at pulling **Eastern Europe** from Moscow, Stalin banned Poland and Czechoslovakia from joining.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Walking through bombed cities where hunger fed Communist votes, US Secretary George Marshall launched his **Marshall Plan** in June 1947. Congress first baulked at the bill, until Communists seized **Czechoslovakia** in February 1948 and minister Jan Masaryk plunged to his death. Shocked, Congress approved over $13 billion, later rising, for 16 Western states, with **Britain and France** receiving the largest shares.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Marshall aid revived Western factories, boosted US trade, and rebuilt living standards across **Western Europe**. Yet recipients had to open their books and trade freely. Calling it \"**dollar imperialism**\" aimed at pulling **Eastern Europe** from Moscow, Stalin banned Poland and Czechoslovakia from joining.</p>",
+          "plate_tabs": [
+            {
+              "label": "Marshall Plan",
+              "image": "/images/cold_war/marshall_plan_aid_germany_1948.jpg",
+              "image_alt": "West German street sign displaying the European Recovery Programme shield reading Hier hilft der Marshallplan beside an industrial building",
+              "caption": "A West German reconstruction billboard (\"Hier hilft der Marshallplan\") advertising European Recovery Programme investment across Western Europe."
+            },
+            {
+              "label": "CARE Parcel",
+              "image": "/images/cold_war/museum/museum_01b_care_package.jpg",
+              "image_alt": "Weathered brown corrugated cardboard carton stamped “GR. WT. 30 LBS.”, “.813 CU. FT.”, “CARE* UNITED STATES OF AMERICA”, and “2-10E”, resting on a white museum plinth with torn packing-tape marks.",
+              "caption": "30lb U.S. CARE Relief Parcel (1948–1962): Thirty pounds of tinned meat, coffee, and soap—turning kitchen groceries into Cold War containment."
+            }
+          ]
         },
         {
           "act": 5,
@@ -8655,7 +8669,21 @@ export default {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Having stared into nuclear war in **1962**, both capitals built safer crisis rails. In June 1963, engineers opened a direct Moscow–Washington \"**hotline**\" link so leaders could speak fast. That August, the USA, USSR, and Britain signed the **Limited Test Ban Treaty**, banning nuclear blasts in the air, sea, and outer space, while leaving underground tests legal.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Arms talks continued with two treaties. The 1967 **Outer Space Treaty** barred nuclear weapons from orbit and the Moon, while the 1968 **Nuclear Non-Proliferation Treaty** stopped atomic spread to new states. Secret Turkish swap details kept Kennedy popular, while angry Kremlin rivals ousted Khrushchev in October 1964.</p>",
           "image": "/images/gcse_cold_war/kt2/cw_l6_b4_kennedy_signing_test_ban_treaty_1963.jpg",
           "image_alt": "Colour White House photograph of President John F. Kennedy seated at a mahogany Treaty Room desk signing the Limited Nuclear Test Ban Treaty surrounded by Vice President Lyndon B. Johnson and US Senators on 7 October 1963",
-          "caption": "President John F. Kennedy ratifying the Limited Test Ban Treaty in the White House Treaty Room on 7 October 1963, four months after establishing the Moscow–Washington \"hotline\"."
+          "caption": "President John F. Kennedy ratifying the Limited Test Ban Treaty in the White House Treaty Room on 7 October 1963, four months after establishing the Moscow–Washington \"hotline\".",
+          "plate_tabs": [
+            {
+              "label": "Hotline",
+              "image": "/images/gcse_cold_war/kt2/cw_l6_b4_kennedy_signing_test_ban_treaty_1963.jpg",
+              "image_alt": "Colour White House photograph of President John F. Kennedy seated at a mahogany Treaty Room desk signing the Limited Nuclear Test Ban Treaty surrounded by Vice President Lyndon B. Johnson and US Senators on 7 October 1963",
+              "caption": "President John F. Kennedy ratifying the Limited Test Ban Treaty in the White House Treaty Room on 7 October 1963, four months after establishing the Moscow–Washington \"hotline\"."
+            },
+            {
+              "label": "ROC Indicator",
+              "image": "/images/post_war_britain/museum/pwb_museum_05_roc_ground_zero_indicator.jpg",
+              "image_alt": "Composite black-and-white photograph of a Royal Observer Corps Ground Zero Indicator showing four curved gridded paper cards facing compass points inside a dark frame, with an inset of the white ribbed outer drum.",
+              "caption": "Royal Observer Corps Ground Zero Indicator (GZI) (1960s): Four curved paper cards rigged to catch a nuclear fireball even if electricity failed."
+            }
+          ]
         }
       ],
       "workbook_stages": [
@@ -13629,7 +13657,21 @@ export default {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Summit visits warmed in **June 1973** as Brezhnev flew to Washington to sign trade and farm pacts, pouring US grain into Soviet ports. Nixon went back to Moscow in June 1974 weeks before the Watergate scandal forced him out and made **Gerald Ford** president.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Goodwill hit its peak on 17 July 1975 during the **Apollo–Soyuz** space link-up. High in orbit before live TV, US pilot Thomas Stafford shook hands through the hatch with cosmonaut Alexei Leonov, showing goodwill despite quiet rivalry in the Middle East.</p>",
           "image": "/images/gcse_cold_war/kt3/cw_l9_b2_apollo_soyuz_docked_1975.jpg",
           "image_alt": "Official 1975 NASA cutaway illustration by Davis Meltzer showing the American Apollo spacecraft docked in Earth orbit with the Soviet Soyuz capsule and astronauts meeting inside the docking module",
-          "caption": "Official 1975 NASA cutaway artwork showing the American Apollo and Soviet Soyuz spacecraft docked in Earth orbit during the July 1975 Apollo–Soyuz Test Project."
+          "caption": "Official 1975 NASA cutaway artwork showing the American Apollo and Soviet Soyuz spacecraft docked in Earth orbit during the July 1975 Apollo–Soyuz Test Project.",
+          "plate_tabs": [
+            {
+              "label": "Symbolic Thaw",
+              "image": "/images/gcse_cold_war/kt3/cw_l9_b2_apollo_soyuz_docked_1975.jpg",
+              "image_alt": "Official 1975 NASA cutaway illustration by Davis Meltzer showing the American Apollo spacecraft docked in Earth orbit with the Soviet Soyuz capsule and astronauts meeting inside the docking module",
+              "caption": "Official 1975 NASA cutaway artwork showing the American Apollo and Soviet Soyuz spacecraft docked in Earth orbit during the July 1975 Apollo–Soyuz Test Project."
+            },
+            {
+              "label": "Apollo Plaque",
+              "image": "/images/cold_war/museum/museum_06_apollo_11_lunar_plaque.jpg",
+              "image_alt": "July 1969 NASA close-up photograph with black camera crosshairs showing a curved stainless-steel plaque strapped between silver ladder rails, engraved with two borderless world hemispheres, “WE CAME IN PEACE FOR ALL MANKIND”, and signatures of Armstrong, Collins, Aldrin, and President Richard Nixon.",
+              "caption": "Apollo 11 Stainless Steel Lunar Plaque (July 1969): An engraved promise of human peace launched atop rockets born from nuclear missile rivalry."
+            }
+          ]
         },
         {
           "act": 4,
@@ -16696,7 +16738,10 @@ export default {
             "title": "Why Gorbachev Inherited an Exhausted Soviet Union",
             "placement": "stage",
             "prose_hash": "2c5c1b66de78"
-          }
+          },
+          "image": "/images/cold_war/museum/museum_04_trabant_601_nmusaf.jpg",
+          "image_alt": "Pale cream-grey two-door Trabant 601 S saloon displayed inside a dark museum hall in front of grey concrete Berlin Wall slabs, with a mannequin waving a German flag on the roof and another seated atop the rounded Wall pipe.",
+          "caption": "East German Trabant 601 S “Delux” (1988): A smoky resin-bodied East German saloon families waited fifteen years on lists to own."
         },
         {
           "act": 2,
@@ -18354,7 +18399,21 @@ export default {
           ],
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Elected Eastern European leaders wasted no time telling Soviet troops to go home. Pact military commands shut in March 1991, **bringing about the end** of the Warsaw Pact on 1 July 1991. Inside the USSR, Perestroika shortages and Glasnost votes stoked freedom drives across 15 republics. **Lithuania** declared independence in March 1990 beside Latvia and Estonia, pushing Gorbachev toward a New Union Treaty.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> On 19 August 1991, one day before signing, hardliners called the **Gang of Eight** seized Gorbachev in Crimea. Within 72 hours, Russian President **Boris Yeltsin** climbed onto a tank outside Moscow’s parliament and crushed the coup.</p>",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Elected Eastern European leaders wasted no time telling Soviet troops to go home. Pact military commands shut in March 1991, **bringing about the end** of the Warsaw Pact on 1 July 1991. Inside the USSR, Perestroika shortages and Glasnost votes stoked freedom drives across 15 republics. **Lithuania** declared independence in March 1990 beside Latvia and Estonia, pushing Gorbachev toward a New Union Treaty.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> On 19 August 1991, one day before signing, hardliners called the **Gang of Eight** seized Gorbachev in Crimea. Within 72 hours, Russian President **Boris Yeltsin** climbed onto a tank outside Moscow’s parliament and crushed the coup.</p>",
-          "pair_bridge": "Eastern Bloc alliance map vs Yeltsin's coup defiance"
+          "pair_bridge": "Eastern Bloc alliance map vs Yeltsin's coup defiance",
+          "plate_tabs": [
+            {
+              "label": "1989 Collapse",
+              "image": "/images/cold_war/mikhail_gorbachev_kremlin_1991.jpg",
+              "image_alt": "Soviet President Mikhail Gorbachev speaking gravely into Kremlin broadcast microphones during the final crisis of the Soviet Union in 1991",
+              "caption": "Mikhail Gorbachev in 1991, caught between Communist Party hardliners furious at losing Eastern Europe and democratic nationalists led by Russian President Boris Yeltsin."
+            },
+            {
+              "label": "Berlin Wall",
+              "image": "/images/cold_war/museum/museum_05_berlin_wall_segment.jpg",
+              "image_alt": "Two tall weathered concrete Berlin Wall segments standing side by side on green grass outside a curved glass building at NATO Headquarters, showing two lifting holes near the top, bright red and green graffiti on the right slab, and faded green lettering on the left slab.",
+              "caption": "Graffiti-Painted Berlin Wall Concrete Slabs (Pre-Nov 1989): Two chipped concrete slabs standing on NATO grass—remembering forty years of divided Berlin."
+            }
+          ]
         },
         {
           "act": 5,

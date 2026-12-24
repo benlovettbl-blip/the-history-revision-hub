@@ -5832,7 +5832,21 @@ const unitData = {
           "image": "/images/aqa_elizabethan_england/ki_bess_of_hardwick.jpg",
           "image_alt": "Portrait of Elizabeth Talbot, Countess of Shrewsbury (Bess of Hardwick), wearing formal black velvet gown, crisp white lace ruff, and multiple strands of pearls",
           "caption": "Bess of Hardwick rose from modest Derbyshire gentry through four strategic marriages to become England’s wealthiest woman after the Queen (Public Domain).",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Elizabeth’s reign saw unmistakable <strong>growing prosperity</strong> among landowners and town traders, led by the <strong>rise of the gentry</strong>. Unlike older titled barons, gentry families held no noble peerages, yet they bought former church estates sold off after Henry VIII closed monasteries. Farming wool and grain efficiently for England’s rising population multiplied gentry rents, while smart sons entered law, Parliament, and overseas trading ventures.</p>\n<p><span class=\"para-ref\">[2.2]</span> Wealthy elites flaunted new money through extravagant <strong>fashions</strong>. Both men and women stiffened pleated linen collars called ruffs with starch, padded woollen doublets into sharp silhouettes, and wore Venetian lace and pearl embroidery. Alarmed that merchants were dressing like lords, Elizabeth enforced strict <strong>sumptuary laws</strong> stating which rank could legally wear purple silk, cloth of gold, or sable fur.</p>"
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Elizabeth’s reign saw unmistakable <strong>growing prosperity</strong> among landowners and town traders, led by the <strong>rise of the gentry</strong>. Unlike older titled barons, gentry families held no noble peerages, yet they bought former church estates sold off after Henry VIII closed monasteries. Farming wool and grain efficiently for England’s rising population multiplied gentry rents, while smart sons entered law, Parliament, and overseas trading ventures.</p>\n<p><span class=\"para-ref\">[2.2]</span> Wealthy elites flaunted new money through extravagant <strong>fashions</strong>. Both men and women stiffened pleated linen collars called ruffs with starch, padded woollen doublets into sharp silhouettes, and wore Venetian lace and pearl embroidery. Alarmed that merchants were dressing like lords, Elizabeth enforced strict <strong>sumptuary laws</strong> stating which rank could legally wear purple silk, cloth of gold, or sable fur.</p>",
+          "plate_tabs": [
+            {
+              "label": "Tudor Fashion",
+              "image": "/images/aqa_elizabethan_england/ki_bess_of_hardwick.jpg",
+              "image_alt": "Portrait of Elizabeth Talbot, Countess of Shrewsbury (Bess of Hardwick), wearing formal black velvet gown, crisp white lace ruff, and multiple strands of pearls",
+              "caption": "Bess of Hardwick rose from modest Derbyshire gentry through four strategic marriages to become England’s wealthiest woman after the Queen (Public Domain)."
+            },
+            {
+              "label": "Spice Pomander",
+              "image": "/images/eee/museum/museum_05_elizabethan_silver_pomander_1580.jpg",
+              "image_alt": "Ornate Elizabethan silver pomander on a grey studio backdrop, showing a circular hanging ring, scalloped finial, domed lid, foliate-engraved hinged segments, and a flared circular foot.",
+              "caption": "Elizabethan Hinged Silver Spice Pomander (c. 1580): An engraved silver spice ball worn by wealthy Elizabethans to ward off street plague."
+            }
+          ]
         },
         {
           "id": "aqa_elizabethan_england_l5_b3",
@@ -10018,7 +10032,21 @@ const unitData = {
           "image": "/images/aqa_elizabethan_england/l08_john_white_croatoan.jpg",
           "image_alt": "1585 watercolour painting by colonist artist John White depicting Algonquian village of Pomeiooc enclosed within circular wooden palisade fences in coastal Carolina",
           "caption": "John White’s 1585 eyewitness watercolour of the palisaded Algonquian town of Pomeiooc near Roanoke Island, documenting Indigenous agriculture and settlement (Public Domain).",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> While Drake chased silver, flamboyant courtier <strong>Sir Walter Raleigh</strong> championed permanent English settlement in North America. Elizabeth granted him a 1584 patent to plant a royal <strong>colony</strong> named \"Virginia\". Raleigh raised private funds and recruited farmers, artisans, and families. However, the Queen kept her favourite safely at Whitehall instead of sailing west.</p>\n<p><span class=\"para-ref\">[4.2]</span> Both expeditions to marshy <strong>Roanoke Island</strong> (1585 and 1587) collapsed in disaster. Arriving too late for planting, settlers depended on Secotan and Croatoan peoples for corn. Impatient English soldiers soon stole grain and murdered Secotan chief Wingina, sparking fierce retaliation. Delayed three years by the 1588 Armada, John White returned in 1590 to empty huts marked \"CROATOAN\".</p>"
+          "content": "<p><span class=\"para-ref\">[4.1]</span> While Drake chased silver, flamboyant courtier <strong>Sir Walter Raleigh</strong> championed permanent English settlement in North America. Elizabeth granted him a 1584 patent to plant a royal <strong>colony</strong> named \"Virginia\". Raleigh raised private funds and recruited farmers, artisans, and families. However, the Queen kept her favourite safely at Whitehall instead of sailing west.</p>\n<p><span class=\"para-ref\">[4.2]</span> Both expeditions to marshy <strong>Roanoke Island</strong> (1585 and 1587) collapsed in disaster. Arriving too late for planting, settlers depended on Secotan and Croatoan peoples for corn. Impatient English soldiers soon stole grain and murdered Secotan chief Wingina, sparking fierce retaliation. Delayed three years by the 1588 Armada, John White returned in 1590 to empty huts marked \"CROATOAN\".</p>",
+          "plate_tabs": [
+            {
+              "label": "Walter Raleigh",
+              "image": "/images/aqa_elizabethan_england/l08_john_white_croatoan.jpg",
+              "image_alt": "1585 watercolour painting by colonist artist John White depicting Algonquian village of Pomeiooc enclosed within circular wooden palisade fences in coastal Carolina",
+              "caption": "John White’s 1585 eyewitness watercolour of the palisaded Algonquian town of Pomeiooc near Roanoke Island, documenting Indigenous agriculture and settlement (Public Domain)."
+            },
+            {
+              "label": "Clay Pipe",
+              "image": "/images/eee/museum/museum_06_london_clay_tobacco_pipe_1580.jpg",
+              "image_alt": "Off-white clay tobacco pipe fragment beside centimetre scale bars, showing a tilted chipped bowl with a notched rim band, a snapped 47 mm stem, and an inset bottom view of its stamped circular heel.",
+              "caption": "Early Elizabethan London Clay Tobacco Pipe (c. 1580–1610): A tiny London clay pipe moulded when Virginia tobacco cost its weight in silver."
+            }
+          ]
         },
         {
           "id": "aqa_elizabethan_england_l8_b5",
@@ -11340,7 +11368,21 @@ const unitData = {
           "image": "/images/aqa_elizabethan_england/l09_bishops_bible_frontispiece.jpg",
           "image_alt": "1568 engraved frontispiece of the English Bishops’ Bible displaying Queen Elizabeth I crowned beneath Justice and Mercy",
           "caption": "Frontispiece to the 1568 Bishops’ Bible, celebrating Elizabeth I as Supreme Governor uniting Protestant truth with orderly church tradition (Public Domain).",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> Inheriting a realm bruised by rapid religious switches under Edward VI and Catholic Mary I, Elizabeth searched for compromise over sharp <strong>religious matters</strong>. Her 1559 <strong>Act of Supremacy</strong> named her \"Supreme Governor\" of the Church of England. Choosing \"Governor\" rather than \"Head\" helped uneasy Catholics and Protestants accept a female church ruler.</p>\n<p><span class=\"para-ref\">[1.2]</span> Alongside it, the <strong>Act of Uniformity</strong> required weekly attendance at services using an English Prayer Book, or a one-shilling fine. Yet this Protestant <strong>Middle Way</strong> kept traditional cathedrals, choirs, organs, bishops, and priest robes. In the 1560s, most English Catholics conformed quietly at parish church while praying secretly at home.</p>"
+          "content": "<p><span class=\"para-ref\">[1.1]</span> Inheriting a realm bruised by rapid religious switches under Edward VI and Catholic Mary I, Elizabeth searched for compromise over sharp <strong>religious matters</strong>. Her 1559 <strong>Act of Supremacy</strong> named her \"Supreme Governor\" of the Church of England. Choosing \"Governor\" rather than \"Head\" helped uneasy Catholics and Protestants accept a female church ruler.</p>\n<p><span class=\"para-ref\">[1.2]</span> Alongside it, the <strong>Act of Uniformity</strong> required weekly attendance at services using an English Prayer Book, or a one-shilling fine. Yet this Protestant <strong>Middle Way</strong> kept traditional cathedrals, choirs, organs, bishops, and priest robes. In the 1560s, most English Catholics conformed quietly at parish church while praying secretly at home.</p>",
+          "plate_tabs": [
+            {
+              "label": "Middle Way",
+              "image": "/images/aqa_elizabethan_england/l09_bishops_bible_frontispiece.jpg",
+              "image_alt": "1568 engraved frontispiece of the English Bishops’ Bible displaying Queen Elizabeth I crowned beneath Justice and Mercy",
+              "caption": "Frontispiece to the 1568 Bishops’ Bible, celebrating Elizabeth I as Supreme Governor uniting Protestant truth with orderly church tradition (Public Domain)."
+            },
+            {
+              "label": "Communion Cup",
+              "image": "/images/eee/museum/museum_01_elizabethan_communion_cup_1584.jpg",
+              "image_alt": "Black-and-white studio photograph of an Elizabethan silver communion cup showing a scrolled foliate rim band, four small hallmarks below the lip, capital letters SOVTH across the belly, a knopped stem, and a stepped circular foot.",
+              "caption": "Elizabethan Silver Communion Cup (“SOUTH MORTON”) (1584–85): Engraved parish silver that replaced priest-only Catholic chalices across Elizabeth’s villages."
+            }
+          ]
         },
         {
           "id": "aqa_elizabethan_england_l9_b2",
@@ -14071,7 +14113,21 @@ const unitData = {
           "image": "/images/aqa_elizabethan_england/ki_mary_queen_of_scots.jpg",
           "image_alt": "Sheffield-period oil portrait of Mary, Queen of Scots dressed in dignified black widow gown with white ruff and golden crucifix",
           "caption": "Mary, Queen of Scots during her nineteen years of English house arrest; a fellow anointed queen whose Catholic throne claim destabilised Elizabethan politics (Public Domain).",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> <strong>Mary, Queen of Scots</strong> carried a dramatic <strong>background</strong> before crossing into England in May 1568. Crowned Scottish queen as a baby, she was also Henry VII’s great-granddaughter. This strong <strong>dynastic</strong> claim made her Elizabeth’s closest blood heir. After her husband Lord Darnley’s murder and Scottish rebellion, Mary escaped Lochleven Castle seeking Elizabeth’s help.</p>\n<p><span class=\"para-ref\">[1.2]</span> Her arrival caused a sharp clash between <strong>Elizabeth and Parliament</strong> over her custody. Returning Mary to Scotland risked French troops, while keeping her inside England placed a Catholic rival queen inside Tudor gates. MPs demanded Mary’s execution immediately. Instead, Elizabeth refused to execute an anointed queen and confined her in Midlands castles for nineteen years.</p>"
+          "content": "<p><span class=\"para-ref\">[1.1]</span> <strong>Mary, Queen of Scots</strong> carried a dramatic <strong>background</strong> before crossing into England in May 1568. Crowned Scottish queen as a baby, she was also Henry VII’s great-granddaughter. This strong <strong>dynastic</strong> claim made her Elizabeth’s closest blood heir. After her husband Lord Darnley’s murder and Scottish rebellion, Mary escaped Lochleven Castle seeking Elizabeth’s help.</p>\n<p><span class=\"para-ref\">[1.2]</span> Her arrival caused a sharp clash between <strong>Elizabeth and Parliament</strong> over her custody. Returning Mary to Scotland risked French troops, while keeping her inside England placed a Catholic rival queen inside Tudor gates. MPs demanded Mary’s execution immediately. Instead, Elizabeth refused to execute an anointed queen and confined her in Midlands castles for nineteen years.</p>",
+          "plate_tabs": [
+            {
+              "label": "Mary Arrives",
+              "image": "/images/aqa_elizabethan_england/ki_mary_queen_of_scots.jpg",
+              "image_alt": "Sheffield-period oil portrait of Mary, Queen of Scots dressed in dignified black widow gown with white ruff and golden crucifix",
+              "caption": "Mary, Queen of Scots during her nineteen years of English house arrest; a fellow anointed queen whose Catholic throne claim destabilised Elizabethan politics (Public Domain)."
+            },
+            {
+              "label": "Casket Box",
+              "image": "/images/eee/museum/museum_02_mary_stuart_silver_casket.jpg",
+              "image_alt": "Domed silver-gilt miniature strongbox with pierced scrollwork lid panels, rosette-studded straps, and a blank front plaque, photographed on dark cloth beside its detached lock and ornate trefoil key.",
+              "caption": "Silver-Gilt French Strongbox Linked to the “Casket Letters” (c. 1500 (1568 Inquiry)): Pierced French silver linked to the 1568 letters that trapped Mary, Queen of Scots."
+            }
+          ]
         },
         {
           "id": "aqa_elizabethan_england_l11_b2",
@@ -15441,7 +15497,21 @@ const unitData = {
           "image": "/images/aqa_elizabethan_england/l12_drake_cadiz_1587.jpg",
           "image_alt": "Historical painting depicting English warships firing broadsides inside Spanish Cadiz harbour during Francis Drake’s 1587 surprise attack",
           "caption": "Francis Drake’s daring April 1587 strike on Cadiz harbour (\"singeing the King of Spain’s beard\"), destroying ships and vital timber for water casks (Public Domain).",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Outraged by Mary Stuart’s execution, Philip II ordered a massive 130-ship <strong>Spanish Armada</strong> up the Channel to embark Parma’s twenty-seven thousand Antwerp soldiers for Kent. Yet in April 1587 Francis <strong>Drake’s raids</strong> struck <strong>Cadiz</strong> harbour. Burning thirty warships \"singed the King of Spain’s beard\" and delayed invasion for a full year.</p>\n<p><span class=\"para-ref\">[2.2]</span> Worse still, Drake destroyed heaps of seasoned oak barrel timber ashore, leaving 1588 Spanish water casks green and rotten. Seasick aristocrat <strong>Medina Sidonia</strong> inherited shaky naval <strong>leadership</strong> when Spain’s top admiral died. His tall boarding Spanish galleons now faced nimble <strong>English race-built galleons</strong> built by Matthew Baker for fast <strong>naval warfare</strong>.</p>"
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Outraged by Mary Stuart’s execution, Philip II ordered a massive 130-ship <strong>Spanish Armada</strong> up the Channel to embark Parma’s twenty-seven thousand Antwerp soldiers for Kent. Yet in April 1587 Francis <strong>Drake’s raids</strong> struck <strong>Cadiz</strong> harbour. Burning thirty warships \"singed the King of Spain’s beard\" and delayed invasion for a full year.</p>\n<p><span class=\"para-ref\">[2.2]</span> Worse still, Drake destroyed heaps of seasoned oak barrel timber ashore, leaving 1588 Spanish water casks green and rotten. Seasick aristocrat <strong>Medina Sidonia</strong> inherited shaky naval <strong>leadership</strong> when Spain’s top admiral died. His tall boarding Spanish galleons now faced nimble <strong>English race-built galleons</strong> built by Matthew Baker for fast <strong>naval warfare</strong>.</p>",
+          "plate_tabs": [
+            {
+              "label": "Invasion Plan",
+              "image": "/images/aqa_elizabethan_england/l12_drake_cadiz_1587.jpg",
+              "image_alt": "Historical painting depicting English warships firing broadsides inside Spanish Cadiz harbour during Francis Drake’s 1587 surprise attack",
+              "caption": "Francis Drake’s daring April 1587 strike on Cadiz harbour (\"singeing the King of Spain’s beard\"), destroying ships and vital timber for water casks (Public Domain)."
+            },
+            {
+              "label": "Philip II Coin",
+              "image": "/images/eee/museum/museum_03_philip_ii_philipsdaalder_1558.jpg",
+              "image_alt": "Wide silver 1558 Philipsdaalder coin on red cloth showing King Philip II’s bearded profile in plate armour and a ruffled collar, bordered by beads and Latin text reading PHS D G HISP ANG Z REX DVX GEL 1558.",
+              "caption": "King Philip II Silver “Philipsdaalder” Coin (1558): In 1558 Philip II still stamped “King of England” on his Dutch silver."
+            }
+          ]
         },
         {
           "id": "aqa_elizabethan_england_l12_b3",
@@ -16838,7 +16908,21 @@ const unitData = {
           "image": "/images/aqa_elizabethan_england/armada_phase1_channel_crescent.svg",
           "image_alt": "Natural Earth cartographic map of the English Channel showing the July–August 1588 Armada approach past Lizard Point, Plymouth, Portland Bill, and Isle of Wight",
           "caption": "2027 Historic Environment battle route map: English Channel headlands, warning beacons, and coastal harbours that aided fast English resupply during July–August 1588 (Hub Cartography).",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> For pupils sitting exams in <strong>2027</strong>, the specified site is the maritime corridor of <strong>The Spanish Armada (1588)</strong>. It stretches from Plymouth past Calais and Gravelines to rocky Scottish and Irish coasts. Its coastal <strong>location</strong> and marine <strong>terrain</strong> proved decisive: English ports supplied fast resupply, while Parma’s barges sat trapped behind shallow Dunkirk sandbanks.</p>\n<p><span class=\"para-ref\">[2.2]</span> Equally revealing was warship <strong>structure</strong> during naval <strong>warfare</strong>. Tall Spanish transports resembled floating medieval forts for close boarding. By contrast, Baker’s sleek race-built galleons mounted rapid four-wheeled broadsides shaped by Atlantic privateering. Fireships at Calais, Gravelines guns, and northern storms defended England’s <strong>religion</strong> and independence.</p>"
+          "content": "<p><span class=\"para-ref\">[2.1]</span> For pupils sitting exams in <strong>2027</strong>, the specified site is the maritime corridor of <strong>The Spanish Armada (1588)</strong>. It stretches from Plymouth past Calais and Gravelines to rocky Scottish and Irish coasts. Its coastal <strong>location</strong> and marine <strong>terrain</strong> proved decisive: English ports supplied fast resupply, while Parma’s barges sat trapped behind shallow Dunkirk sandbanks.</p>\n<p><span class=\"para-ref\">[2.2]</span> Equally revealing was warship <strong>structure</strong> during naval <strong>warfare</strong>. Tall Spanish transports resembled floating medieval forts for close boarding. By contrast, Baker’s sleek race-built galleons mounted rapid four-wheeled broadsides shaped by Atlantic privateering. Fireships at Calais, Gravelines guns, and northern storms defended England’s <strong>religion</strong> and independence.</p>",
+          "plate_tabs": [
+            {
+              "label": "Armada Site",
+              "image": "/images/aqa_elizabethan_england/armada_phase1_channel_crescent.svg",
+              "image_alt": "Natural Earth cartographic map of the English Channel showing the July–August 1588 Armada approach past Lizard Point, Plymouth, Portland Bill, and Isle of Wight",
+              "caption": "2027 Historic Environment battle route map: English Channel headlands, warning beacons, and coastal harbours that aided fast English resupply during July–August 1588 (Hub Cartography)."
+            },
+            {
+              "label": "Armada Medal",
+              "image": "/images/eee/museum/museum_04_armada_flavit_silver_medal_1588.jpg",
+              "image_alt": "Obverse and reverse of a dark-toned 1588 Dutch silver medal on a light grey backdrop: left shows Armada warships tossed beneath storm clouds and Hebrew script; right shows a church standing firm on a sea rock above a crowned shield.",
+              "caption": "Dutch Silver Armada Medal (“Flavit Jehovah et Dissipati Sunt”) (1588): Dutch victory silver claiming God’s breath scattered Philip II’s 1588 Armada."
+            }
+          ]
         },
         {
           "id": "aqa_elizabethan_england_l13_b3",

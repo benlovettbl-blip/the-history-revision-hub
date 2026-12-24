@@ -219,7 +219,10 @@ function ensureLightboxDialog() {
     dlg.querySelector('#mv2-btn-hidelabel')?.addEventListener('click', () => {
       stopTourAudio();
       state.hideLabelMode = !state.hideLabelMode;
-      const ex = getMuseumV2ExhibitById(state.activeExhibitId, { ks2Only: isKs2Scope(state.unitScope) });
+      const ex = getMuseumV2ExhibitById(state.activeExhibitId, {
+        ks2Only: isKs2Scope(state.unitScope),
+        unitId: state.unitScope !== 'ALL' ? state.unitScope : '',
+      });
       if (ex) renderLightboxContent(ex);
     });
 
@@ -228,7 +231,10 @@ function ensureLightboxDialog() {
       if (state.hideLabelMode && e.code === 'Space') {
         e.preventDefault();
         state.hideLabelMode = false;
-        const ex = getMuseumV2ExhibitById(state.activeExhibitId, { ks2Only: isKs2Scope(state.unitScope) });
+        const ex = getMuseumV2ExhibitById(state.activeExhibitId, {
+          ks2Only: isKs2Scope(state.unitScope),
+          unitId: state.unitScope !== 'ALL' ? state.unitScope : '',
+        });
         if (ex) renderLightboxContent(ex);
       }
     });
@@ -721,7 +727,10 @@ export function openMuseumV2Exhibit(exhibitId, options = {}) {
     state.activeKs2AllScope = false;
   }
   const ks2Only = isKs2Scope(state.unitScope === 'ALL' ? '' : state.unitScope);
-  const ex = getMuseumV2ExhibitById(exhibitId, { ks2Only });
+  const ex = getMuseumV2ExhibitById(exhibitId, {
+    ks2Only,
+    unitId: state.unitScope !== 'ALL' ? state.unitScope : '',
+  });
   if (!ex) return;
   if (
     (!explicitUnit && !document.getElementById('hh-museum-v2-root') && ex.unitId) ||

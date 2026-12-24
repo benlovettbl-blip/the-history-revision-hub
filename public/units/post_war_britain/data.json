@@ -8003,7 +8003,21 @@
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> A blinding flash split the sky off Western Australia in October 1952 as Britain set off its first atomic bomb inside a warship. Named <strong>Operation Hurricane</strong>, that blast made Britain the world’s third nuclear power after the USA and the USSR. In May 1957, <strong>Operation Grapple</strong> tested a huge hydrogen bomb over Malden Island.</p><p class=\"prose-p\">Prime Ministers Clement Attlee and Winston Churchill both backed these costly bombs despite tight post-war shortages. Both argued an independent <strong>nuclear deterrent</strong> protected Britain’s world status if America held back.</p>",
           "image": "/images/post_war_britain/pwb_l5_b0_operation_grapple_hbomb_1957.jpg",
           "image_alt": "Towering white thermonuclear mushroom cloud rising high into the Pacific sky from sea level during Britain’s Operation Grapple 1 nuclear test off Malden Island on 15 May 1957",
-          "caption": "Mushroom Cloud of Britain’s Operation Grapple 1 Thermonuclear Test off Malden Island (15 May 1957, Official UK Crown Photograph): Following the 1952 Operation Hurricane atomic test in Australia, Britain tested megaton hydrogen bombs in the Pacific to maintain independent superpower status."
+          "caption": "Mushroom Cloud of Britain’s Operation Grapple 1 Thermonuclear Test off Malden Island (15 May 1957, Official UK Crown Photograph): Following the 1952 Operation Hurricane atomic test in Australia, Britain tested megaton hydrogen bombs in the Pacific to maintain independent superpower status.",
+          "plate_tabs": [
+            {
+              "label": "Op. Grapple",
+              "image": "/images/post_war_britain/pwb_l5_b0_operation_grapple_hbomb_1957.jpg",
+              "image_alt": "Towering white thermonuclear mushroom cloud rising high into the Pacific sky from sea level during Britain’s Operation Grapple 1 nuclear test off Malden Island on 15 May 1957",
+              "caption": "Mushroom Cloud of Britain’s Operation Grapple 1 Thermonuclear Test off Malden Island (15 May 1957, Official UK Crown Photograph): Following the 1952 Operation Hurricane atomic test in Australia, Britain tested megaton hydrogen bombs in the Pacific to maintain independent superpower status."
+            },
+            {
+              "label": "ROC Indicator",
+              "image": "/images/post_war_britain/museum/pwb_museum_05_roc_ground_zero_indicator.jpg",
+              "image_alt": "Composite black-and-white photograph of a Royal Observer Corps Ground Zero Indicator showing four curved gridded paper cards facing compass points inside a dark frame, with an inset of the white ribbed outer drum.",
+              "caption": "Royal Observer Corps Ground Zero Indicator (GZI) (1960s): Four curved paper cards rigged to catch a nuclear fireball even if electricity failed."
+            }
+          ]
         },
         {
           "act": 2,
@@ -8681,7 +8695,7 @@
             "Protect and Survive",
             "Greenham Common"
           ],
-          "model_answer": "On the one hand, fear of nuclear annihilation profoundly reshaped British protest culture, civil defence, and public debate during the Cold War. After Operation Hurricane (1952) and Operation Grapple (1957), Bertrand Russell and Canon Collins founded the Campaign for Nuclear Disarmament (CND) in February 1958 under Gerald Holtom’s peace symbol. Thousands joined the 52-mile Easter Aldermaston marches, forging a lively youth counter-culture. In 1980, the Home Office’s Protect and Survive booklet—urging families to shelter beneath doors and mattresses during a four-minute warning—triggered E. P. Thompson’s Protest and Survive and drew 30,000 women to surround RAF Greenham Common in December 1982.\n\nOn the other hand, claiming nuclear fear \"completely transformed\" domestic life exaggerates its daily hold on ordinary households. Prime ministers from Attlee and Churchill to Thatcher kept nuclear weapons despite protests. Outside major flashpoints, families had no public blast shelters, mocked Protect and Survive as absurd, and focused on daily work while civil defence stayed hidden inside twenty-nine Royal Observer Corps bunkers like York (1961).\n\nOverall, I partly agree: nuclear fear transformed British peace activism and counter-culture, yet everyday domestic routines proved resilient rather than upturned.",
+          "model_answer": "On the one hand, fear of nuclear annihilation profoundly reshaped British protest culture, civil defence, and public debate during the Cold War. After Operation Hurricane in 1952 and Operation Grapple in 1957, Bertrand Russell and Canon Collins founded the Campaign for Nuclear Disarmament, or CND, in February 1958 under Gerald Holtom’s peace symbol. Thousands joined the 52-mile Easter Aldermaston marches, forging a lively youth counter-culture. In 1980, the Home Office’s Protect and Survive booklet—urging families to shelter beneath doors and mattresses during a four-minute warning—triggered E. P. Thompson’s Protest and Survive and drew 30,000 women to surround RAF Greenham Common in December 1982.\n\nOn the other hand, claiming nuclear fear \"completely transformed\" domestic life exaggerates its daily hold on ordinary households. Prime ministers from Attlee and Churchill to Thatcher kept nuclear weapons despite protests. Outside major flashpoints, families had no public blast shelters, mocked Protect and Survive as absurd, and focused on daily work while civil defence stayed hidden inside twenty-nine Royal Observer Corps bunkers like the one built at York in 1961.\n\nOverall, I partly agree: nuclear fear transformed British peace activism and counter-culture, yet everyday domestic routines proved resilient rather than upturned.",
           "title": "Judgement Essay (Agree, Disagree & Verdict)",
           "model_tiers": {
             "tier_building": {
@@ -8699,11 +8713,11 @@
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "On the one hand, fear of nuclear annihilation profoundly reshaped British protest culture, civil defence, and public debate during the Cold War. After Operation Hurricane (1952) and Operation Grapple (1957), Bertrand Russell and Canon Collins founded the Campaign for Nuclear Disarmament (CND) in February 1958 under Gerald Holtom’s peace symbol. Thousands joined the 52-mile Easter Aldermaston marches, forging a lively youth counter-culture. In 1980, the Home Office’s Protect and Survive booklet—urging families to shelter beneath doors and mattresses during a four-minute warning—triggered E. P. Thompson’s Protest and Survive and drew 30,000 women to surround RAF Greenham Common in December 1982.\n\nOn the other hand, claiming nuclear fear \"completely transformed\" domestic life exaggerates its daily hold on ordinary households. Prime ministers from Attlee and Churchill to Thatcher kept nuclear weapons despite protests. Outside major flashpoints, families had no public blast shelters, mocked Protect and Survive as absurd, and focused on daily work while civil defence stayed hidden inside twenty-nine Royal Observer Corps bunkers like York (1961).\n\nOverall, I partly agree: nuclear fear transformed British peace activism and counter-culture, yet everyday domestic routines proved resilient rather than upturned.",
+              "text": "On the one hand, fear of nuclear annihilation profoundly reshaped British protest culture, civil defence, and public debate during the Cold War. After Operation Hurricane in 1952 and Operation Grapple in 1957, Bertrand Russell and Canon Collins founded the Campaign for Nuclear Disarmament, or CND, in February 1958 under Gerald Holtom’s peace symbol. Thousands joined the 52-mile Easter Aldermaston marches, forging a lively youth counter-culture. In 1980, the Home Office’s Protect and Survive booklet—urging families to shelter beneath doors and mattresses during a four-minute warning—triggered E. P. Thompson’s Protest and Survive and drew 30,000 women to surround RAF Greenham Common in December 1982.\n\nOn the other hand, claiming nuclear fear \"completely transformed\" domestic life exaggerates its daily hold on ordinary households. Prime ministers from Attlee and Churchill to Thatcher kept nuclear weapons despite protests. Outside major flashpoints, families had no public blast shelters, mocked Protect and Survive as absurd, and focused on daily work while civil defence stayed hidden inside twenty-nine Royal Observer Corps bunkers like the one built at York in 1961.\n\nOverall, I partly agree: nuclear fear transformed British peace activism and counter-culture, yet everyday domestic routines proved resilient rather than upturned.",
               "verdict": "Balanced, Year-9-calibrated essay weighing mass protest and civil defence evidence (Operation Hurricane/Grapple, CND, Aldermaston, Protect and Survive, York Bunker, Greenham Common) against everyday domestic continuity to reach a clear final verdict."
             }
           },
-          "model": "On the one hand, fear of nuclear annihilation profoundly reshaped British protest culture, civil defence, and public debate during the Cold War. After Operation Hurricane (1952) and Operation Grapple (1957), Bertrand Russell and Canon Collins founded the Campaign for Nuclear Disarmament (CND) in February 1958 under Gerald Holtom’s peace symbol. Thousands joined the 52-mile Easter Aldermaston marches, forging a lively youth counter-culture. In 1980, the Home Office’s Protect and Survive booklet—urging families to shelter beneath doors and mattresses during a four-minute warning—triggered E. P. Thompson’s Protest and Survive and drew 30,000 women to surround RAF Greenham Common in December 1982.\n\nOn the other hand, claiming nuclear fear \"completely transformed\" domestic life exaggerates its daily hold on ordinary households. Prime ministers from Attlee and Churchill to Thatcher kept nuclear weapons despite protests. Outside major flashpoints, families had no public blast shelters, mocked Protect and Survive as absurd, and focused on daily work while civil defence stayed hidden inside twenty-nine Royal Observer Corps bunkers like York (1961).\n\nOverall, I partly agree: nuclear fear transformed British peace activism and counter-culture, yet everyday domestic routines proved resilient rather than upturned.",
+          "model": "On the one hand, fear of nuclear annihilation profoundly reshaped British protest culture, civil defence, and public debate during the Cold War. After Operation Hurricane in 1952 and Operation Grapple in 1957, Bertrand Russell and Canon Collins founded the Campaign for Nuclear Disarmament, or CND, in February 1958 under Gerald Holtom’s peace symbol. Thousands joined the 52-mile Easter Aldermaston marches, forging a lively youth counter-culture. In 1980, the Home Office’s Protect and Survive booklet—urging families to shelter beneath doors and mattresses during a four-minute warning—triggered E. P. Thompson’s Protest and Survive and drew 30,000 women to surround RAF Greenham Common in December 1982.\n\nOn the other hand, claiming nuclear fear \"completely transformed\" domestic life exaggerates its daily hold on ordinary households. Prime ministers from Attlee and Churchill to Thatcher kept nuclear weapons despite protests. Outside major flashpoints, families had no public blast shelters, mocked Protect and Survive as absurd, and focused on daily work while civil defence stayed hidden inside twenty-nine Royal Observer Corps bunkers like the one built at York in 1961.\n\nOverall, I partly agree: nuclear fear transformed British peace activism and counter-culture, yet everyday domestic routines proved resilient rather than upturned.",
           "inWorkbook": false
         }
       ],
@@ -11294,10 +11308,10 @@
         {
           "question": "How did Emmeline Pankhurst describe herself at the start of her November 1913 speech in Hartford?",
           "options": [
-            "As a soldier who had stepped briefly off the field of battle",
-            "As a diplomat representing the British Parliament",
-            "As a peaceful petitioner waiting quietly for Parliament",
-            "As a munitions factory supervisor"
+            "As a soldier stepping briefly off the field of battle",
+            "As an official diplomat speaking for the British Parliament",
+            "As a patient petitioner waiting quietly outside Westminster",
+            "As a newly elected member of Manchester’s city council"
           ],
           "correctIndex": 0,
           "feedback": "Weakened by hunger strikes under the 1913 'Cat and Mouse' Act, Pankhurst called herself 'a soldier who has stepped briefly off the field of battle.'"
@@ -11305,10 +11319,10 @@
         {
           "question": "Why did Pankhurst argue British women could not simply use the peaceful election method open to male voters?",
           "options": [
-            "Women were banned from writing letters to newspapers",
-            "Without the vote, women had no ballot box power to vote out MPs who ignored them",
-            "General elections were held only once every twenty years",
-            "Only householders in Scotland could sign petitions"
+            "British women were legally banned from writing letters to newspapers",
+            "Women had no votes to remove a parliament that ignored them",
+            "British general elections were held only once every twenty years",
+            "Only wealthy property owners in Scotland were allowed to petition MPs"
           ],
           "correctIndex": 1,
           "feedback": "Men could vote out a stubborn government at the next election, whereas voteless women had zero electoral leverage over MPs."
@@ -11316,10 +11330,10 @@
         {
           "question": "In Emmeline Pankhurst’s \"two hungry babies\" story, what point is she making about how politics works?",
           "options": [
-            "Patient people who wait quietly always win rights first",
-            "Politicians respond first to the impatient person who cries, kicks, and makes everyone uncomfortable",
-            "Only mothers should be allowed to vote in elections",
-            "Elections should be held every year in Hartford"
+            "Patient citizens who wait quietly and politely always win change first",
+            "Politicians act first for noisy protesters who refuse to stay quiet",
+            "Parliament should grant voting rights only to married mothers at first",
+            "Voters in Hartford should hold parliamentary elections every single year"
           ],
           "correctIndex": 1,
           "feedback": "Pankhurst argued that just as a screaming, kicking baby gets fed before a quiet one, politicians only act when protesters refuse to stay politely silent."
@@ -11397,10 +11411,10 @@
         {
           "question": "Who shook Health Minister Aneurin Bevan’s hand at Park Hospital, Davyhulme on 5 July 1948 as the first symbolic NHS patient?",
           "options": [
-            "Sir William Beveridge",
-            "Thirteen-year-old schoolgirl Sylvia Diggory",
+            "Economist Sir William Beveridge of Oxford",
+            "Thirteen-year-old patient Sylvia Diggory",
             "Prime Minister Clement Attlee’s daughter",
-            "The Mayor of Manchester"
+            "The Lord Mayor of the city of Manchester"
           ],
           "correctIndex": 1,
           "feedback": "Thirteen-year-old Sylvia Diggory, recovering from a serious liver and kidney illness at Park Hospital, greeted Aneurin Bevan on the morning of 5 July 1948."
@@ -11408,10 +11422,10 @@
         {
           "question": "What does 'free at the point of use' actually mean for how the NHS is funded?",
           "options": [
-            "Doctors and nurses work as unpaid volunteers",
-            "Only patients under fourteen receive free medicine",
-            "Hospitals raise all their money from street raffles",
-            "Care is paid for collectively through general taxes and National Insurance, so nobody pays a bill at the bedside"
+            "Hospital doctors and nurses agree to treat patients as unpaid volunteers",
+            "Only schoolchildren under fourteen receive hospital care without a bill",
+            "Local hospitals raise their yearly running costs through street raffles",
+            "Taxes and National Insurance fund care so patients face no bedside fee"
           ],
           "correctIndex": 3,
           "feedback": "Funded through shared taxation and National Insurance contributions, the NHS removed financial barriers at the moment a citizen falls ill."
@@ -11420,9 +11434,9 @@
           "question": "Whose wartime plan named the 'Five Giant Evils' (Want, Disease, Ignorance, Squalor, Idleness) that guided Clement Attlee’s government?",
           "options": [
             "Sir William Beveridge",
-            "Aneurin Bevan",
-            "Sylvia Diggory",
-            "Emmeline Pankhurst"
+            "Minister Nye Bevan",
+            "Emmeline Pankhurst",
+            "Millicent Fawcett"
           ],
           "correctIndex": 0,
           "feedback": "Sir William Beveridge’s wartime plan named the Five Giant Evils—Want, Disease, Ignorance, Squalor, and Idleness—and guided Clement Attlee’s government in launching the NHS."
@@ -11500,10 +11514,10 @@
         {
           "question": "Who sang 'London Is the Place for Me' live into a Pathé newsreel microphone at Tilbury Docks on 22 June 1948?",
           "options": [
-            "Jamaican RAF engineer Sam King",
-            "Trinidadian calypsonian Lord Kitchener (Aldwyn Roberts)",
-            "Health Minister Aneurin Bevan",
-            "Journalist Claudia Jones"
+            "Jamaican RAF wartime engineer Sam King",
+            "Trinidadian poet Lord Kitchener",
+            "Labour Health Minister Aneurin Bevan",
+            "Trinidadian editor Claudia Jones"
           ],
           "correctIndex": 1,
           "feedback": "Twenty-six-year-old Trinidadian calypso singer Aldwyn Roberts ('Lord Kitchener') sang his newly written song impromptu on deck for Pathé cameras."
@@ -11511,10 +11525,10 @@
         {
           "question": "Why had Jamaican passenger Sam King already lived in Britain before sailing on HMT Empire Windrush in 1948?",
           "options": [
-            "He had volunteered in 1944 to serve as an engineer in Britain’s Royal Air Force during WWII",
-            "He had studied medicine in Edinburgh in the 1930s",
-            "He had played professional cricket in Yorkshire",
-            "He worked as a ship captain on the Thames"
+            "He had served as an engineer in the Royal Air Force in 1944",
+            "He had trained as a hospital doctor in Edinburgh in the 1930s",
+            "He had played county cricket in Yorkshire before the war",
+            "He had worked as a merchant ship captain along the Thames"
           ],
           "correctIndex": 0,
           "feedback": "In 1944 Sam King answered a Kingston poster saying 'The Mother Country Needs You' and served as an RAF engineer before returning on HMT Empire Windrush in 1948."
@@ -11522,10 +11536,10 @@
         {
           "question": "How did Windrush families buy houses when British landlords and banks shut them out?",
           "options": [
-            "Special post-war government housing grants",
-            "Borrowing from American trade unions",
-            "Pooling weekly wages together in traditional Caribbean 'pardner' savings clubs",
-            "Renting rooms inside redundant RAF airbases permanently"
+            "Applying for special post-war Whitehall housing grants",
+            "Borrowing low-interest mortgages from American unions",
+            "Pooling weekly wages in Caribbean 'pardner' savings clubs",
+            "Buying surplus rooms inside closed wartime RAF airbases"
           ],
           "correctIndex": 2,
           "feedback": "Trusted community 'pardner' clubs allowed families to pool savings week by week so each member in turn had a deposit to buy a house."
@@ -11603,10 +11617,10 @@
         {
           "question": "How did Paul Stephenson prove beyond doubt that the Bristol Omnibus Company operated a racial hiring ban in April 1963?",
           "options": [
-            "He secretly recorded a boardroom meeting",
-            "He asked Parliament for secret transport records",
-            "He drove a bus through Bristol city centre himself",
-            "He booked an interview by phone for qualified 18-year-old Guy Bailey, which was cancelled the moment staff saw Bailey was Black"
+            "He secretly taped a private Bristol Omnibus boardroom meeting on hiring rules",
+            "He persuaded MP Tony Benn to release confidential transport company files",
+            "He photographed empty buses parked in Bristol depots during rush hour",
+            "He booked Guy Bailey an interview by phone, which ended once staff saw him"
           ],
           "correctIndex": 3,
           "feedback": "Booked over the phone without mentioning race, eighteen-year-old Guy Bailey was turned away within sixty seconds of arriving in person."
@@ -11614,10 +11628,10 @@
         {
           "question": "What happened when Paul Stephenson walked into Bristol’s Bay Horse pub the following year and ordered half a pint?",
           "options": [
-            "He celebrated signing the 1968 Race Relations Act",
-            "Refused service because of his skin colour, he staged a sit-in that made headlines again",
-            "He met Dr Martin Luther King Jr in Bristol",
-            "The Bristol Omnibus Company offered him a manager’s job"
+            "He met local MPs there to celebrate signing the 1968 Race Relations Act",
+            "Refused service for his skin colour, he staged a headline-making sit-in",
+            "He welcomed Dr Martin Luther King Jr during a surprise visit to Bristol",
+            "Bristol Omnibus managers invited him there to offer him a supervisor’s job"
           ],
           "correctIndex": 1,
           "feedback": "Refused half a pint because of his skin colour, Stephenson staged a sit-in at the Bay Horse pub that made headlines and helped drive Britain’s 1965 and 1968 Race Relations Acts."
@@ -11626,9 +11640,9 @@
           "question": "Who became Bristol’s first non-white bus conductor weeks after the boycott succeeded?",
           "options": [
             "Sikh graduate Raghbir Singh",
-            "Tony Benn",
+            "Local Labour MP Tony Benn",
             "Sir Learie Constantine",
-            "Ian Patey"
+            "Bus company boss Ian Patey"
           ],
           "correctIndex": 0,
           "feedback": "Weeks after the Bristol Omnibus Company gave in, Sikh graduate Raghbir Singh clipped his first bus tickets as Bristol’s first non-white conductor."
@@ -11722,10 +11736,10 @@
         {
           "question": "What destination lay at the end of CND’s famous 52-mile march through freezing rain and sleet in April 1958?",
           "options": [
-            "Portsmouth Naval Dockyard",
-            "Houses of Parliament from Edinburgh",
+            "Portsmouth Naval Dockyard on the south coast",
+            "Central Hall Westminster in central London",
             "The bomb plant at Aldermaston in Berkshire",
-            "Tilbury Docks in Essex"
+            "The shipping berths at Tilbury Docks in Essex"
           ],
           "correctIndex": 2,
           "feedback": "Starting on Good Friday 1958, marchers walked four abreast along fifty-two miles from Trafalgar Square through freezing rain and sleet to the bomb plant at Aldermaston."
@@ -11733,10 +11747,10 @@
         {
           "question": "What two letters are hidden inside Gerald Holtom’s 1958 peace symbol?",
           "options": [
-            "Naval flag-semaphore letters N and D for Nuclear Disarmament",
-            "C and W for Cold War",
-            "B and R for Bertrand Russell",
-            "G and C for Greenham Common"
+            "Naval flag letters N and D (Nuclear Disarmament)",
+            "Morse code letters C and W (Cold War Protest)",
+            "Initials B and R (philosopher Bertrand Russell)",
+            "Signal letters G and C (RAF Greenham Common)"
           ],
           "correctIndex": 0,
           "feedback": "Gerald Holtom combined the naval flag-semaphore letters 'N' and 'D' (Nuclear Disarmament) inside a circle for the first Aldermaston march."
@@ -11814,10 +11828,10 @@
         {
           "question": "Why did reporters call Jayaben Desai and her colleagues the \"Strikers in Saris\" during the Grunwick walkout?",
           "options": [
-            "They designed factory uniforms in Dagenham",
-            "East African Asian women picketed outside the Willesden photo plant for nearly two years",
-            "They only protested during Parliament debates in 1970",
-            "They delivered holiday postcards across Scotland"
+            "They stitched car seat covers and work uniforms at Ford’s Dagenham plant",
+            "East African Asian women held the Grunwick picket for nearly two years",
+            "They marched outside Westminster only during the 1970 Equal Pay debates",
+            "They toured postal sorting offices across Scotland delivering postcards"
           ],
           "correctIndex": 1,
           "feedback": "East African Asian women workers led by Jayaben Desai held the Grunwick picket line in Willesden through wind, rain, and winter frost for nearly two years."
@@ -11825,10 +11839,10 @@
         {
           "question": "In her famous August 1976 confrontation, what two animals did Jayaben Desai contrast inside the factory \"zoo\"?",
           "options": [
-            "Obedient monkeys dancing on fingertips and fierce lions who bite back",
-            "London buses and quiet lions",
-            "Fast horses and patient sheep",
-            "Eagles flying over mines and factories"
+            "Monkeys dancing on fingertips and lions who bite back",
+            "Quiet songbirds trapped in cages and watchful wolves",
+            "Obedient workhorses in harness and patient farm sheep",
+            "Caged panthers pacing behind bars and circling eagles"
           ],
           "correctIndex": 0,
           "feedback": "Desai warned her manager that while bosses expected compliant 'monkeys', the striking women were 'lions who can bite your head off'."
@@ -11836,10 +11850,10 @@
         {
           "question": "Which group chained wheelchairs to London buses in 1993 before the Disability Discrimination Act 1995 became law?",
           "options": [
-            "Railway ticket clerks",
-            "Disabled activists demanding access as a legal right",
-            "Coal miners protesting at Orgreave",
-            "Newsreel camera crews in Soho"
+            "London railway ticket clerks protesting low wages",
+            "Disabled activists campaigning for legal access",
+            "Striking coal miners marching against pit closures",
+            "Willesden postal workers backing trade union rights"
           ],
           "correctIndex": 1,
           "feedback": "Disabled activists chained wheelchairs to inaccessible London buses in 1993 until Parliament passed the Disability Discrimination Act 1995."

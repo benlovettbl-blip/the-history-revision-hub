@@ -298,6 +298,20 @@
               "evidential_move": "Explains River-Clay Brick Gate Defences",
               "story_bridge": "Baking millions of Tigris river-clay bricks like these, Baghdad's builders raised thick double walls and guarded iron gates."
             }
+          ],
+          "plate_tabs": [
+            {
+              "label": "Silk Road Map",
+              "image": "/units/ks2_early_islamic_baghdad/assets/baghdad_round_city_silk_road_map_ks2.png",
+              "image_alt": "Illustrated Key Stage 2 map showing Baghdad on the River Tigris along the Silk Roads with an inset plan of the Round City",
+              "caption": "Key Stage 2 map of Baghdad at the crossroads of the Silk Roads, with an inset diagram of Caliph al-Mansur’s circular Round City."
+            },
+            {
+              "label": "Stucco Panel",
+              "image": "/images/ks2_early_islamic_baghdad/museum/museum_01_samarra_stucco_panel.jpg",
+              "image_alt": "Close-up photograph of a broken pale-cream carved gypsum plaster wall panel from Samarra, showing beaded diamond frames, swirling lobed leaves, cross-hatched teardrop motifs, and a carved zigzag band along the bottom edge.",
+              "caption": "Carved Abbasid Stucco Wall Panel from Samarra (9th century AD): Deeply carved plaster vines that turned plain river-clay bricks into cool palace rooms."
+            }
           ]
         },
         {

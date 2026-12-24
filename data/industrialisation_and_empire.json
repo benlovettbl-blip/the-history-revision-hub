@@ -784,7 +784,21 @@
           ],
           "heading": "James Watt & The Rotary Steam Revolution (1769–1781)",
           "content": "<p><span class=\"para-ref\">[1.2]</span> Inside a workshop at Glasgow, Scottish toolmaker <strong>James Watt</strong> repaired a model mine pump built by Thomas Newcomen. Watt spotted why that early pump wasted loads of coal: its iron cylinder cooled down after every stroke.</p><p>In 1769, Watt patented a <strong>separate condenser</strong> that kept the main chamber hot and cut fuel bills sharply. Teaming up with Birmingham maker <strong>Matthew Boulton</strong> at Soho, Watt added smooth <strong>rotary shaft motion</strong> by 1781. Spinning wheels in steady circles freed mills and forges from rural river valleys, letting them run anywhere coal reached.</p>",
-          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> At Glasgow University, Scottish instrument-maker James Watt repaired a model of an early mine pump built by English ironmonger Thomas Newcomen. Watt spotted why Newcomen’s pump burned boatloads of coal: its cylinder was cooled after every stroke. In 1769, Watt patented a separate condenser that kept the cylinder hot and slashed fuel bills.</p>\n<p class=\"prose-p\">Watt then partnered with wealthy Birmingham manufacturer Matthew Boulton at the Soho Manufactory. By 1781, Watt adapted his steam engine to turn smooth rotary shaft motion, spinning factory wheels in steady circles. Textile mills and ironworks won complete liberation from river valleys, running anywhere coal could be carted.</p>"
+          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> At Glasgow University, Scottish instrument-maker James Watt repaired a model of an early mine pump built by English ironmonger Thomas Newcomen. Watt spotted why Newcomen’s pump burned boatloads of coal: its cylinder was cooled after every stroke. In 1769, Watt patented a separate condenser that kept the cylinder hot and slashed fuel bills.</p>\n<p class=\"prose-p\">Watt then partnered with wealthy Birmingham manufacturer Matthew Boulton at the Soho Manufactory. By 1781, Watt adapted his steam engine to turn smooth rotary shaft motion, spinning factory wheels in steady circles. Textile mills and ironworks won complete liberation from river valleys, running anywhere coal could be carted.</p>",
+          "plate_tabs": [
+            {
+              "label": "Watt Engine",
+              "image": "/images/ks3_ind/ind_l1_b1_watt_rotative_diagram_1782.jpg",
+              "image_alt": "Technical cross-section diagram titled Fig. 336 — Watt’s double-acting engine (1782) showing cylinder J, separate condenser M, overhead rocking beam B, centrifugal governor Q, sun-and-planet gear E, and heavy rotary flywheel F",
+              "caption": "Technical Cross-Section of James Watt’s Double-Acting Rotative Steam Engine (1782, Soho / Birmingham): Combining the fuel-saving separate condenser (M) with sun-and-planet gearing (E) and a heavy flywheel (F) produced smooth rotary shaft motion that freed British factories from rural river valleys."
+            },
+            {
+              "label": "Safety Lamp",
+              "image": "/images/industrialisation_and_empire/museum_06_brass_miners_safety_lamp.jpg",
+              "image_alt": "Vertical 19th-century coal miner’s safety lamp on a royal-blue background beside a centimetre scale, featuring a tall riveted dark iron bonnet, curved top hanging hook, protective glass cylinder with guard rods, and a screw-on brass oil base.",
+              "caption": "Brass & Steel Coal Miner’s Safety Lamp (19th century): Why Davy’s safety lamp sent colliers, women, and child trappers into deeper, deadlier pits."
+            }
+          ]
         },
         {
           "act": 3,
@@ -890,7 +904,21 @@
           ],
           "heading": "Grooved Rollers & The Hampshire Archaeology (1783–1784)",
           "content": "<p><span class=\"para-ref\">[1.4]</span> Even clean iron moved slowly off the forge floor. Heavy water-powered trip-hammers took hours of loud pounding to beat out a single bar.</p><p>In January 1783, Cort solved that bottleneck beside the River Meon by patenting water-driven <strong>grooved rollers</strong>. Like a giant mangle, those matched iron cylinders gripped white-hot metal and squeezed out glassy <strong>slag waste</strong>—later stacked into Funtley’s dark roadside wall. Cort’s rollers turned out even naval bars <strong>fifteen times faster</strong> than hammers, ready for wagons heading south to Portsmouth Dockyard.</p>",
-          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> Shaping clean iron remained slow because heavy water-powered trip-hammers took hours of loud pounding to beat out one bar. In 1783, Cort patented water-driven grooved cylinders beside the River Meon—later adopted by steam-powered ironworks across Britain. Like a giant mangle, his grooved rollers gripped white-hot metal and shaped uniform bars fifteen-fold faster than forge hammering.</p>\n<p class=\"prose-p\">Crushing roller pressure squeezed out slag impurities—glassy waste rock later stacked into Funtley’s dark roadside wall. Every rolled iron bar emerged at an exact naval thickness and strength. Wagons carried those Hampshire bars a few miles south to the shipwrights of Portsmouth Dockyard.</p>"
+          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> Shaping clean iron remained slow because heavy water-powered trip-hammers took hours of loud pounding to beat out one bar. In 1783, Cort patented water-driven grooved cylinders beside the River Meon—later adopted by steam-powered ironworks across Britain. Like a giant mangle, his grooved rollers gripped white-hot metal and shaped uniform bars fifteen-fold faster than forge hammering.</p>\n<p class=\"prose-p\">Crushing roller pressure squeezed out slag impurities—glassy waste rock later stacked into Funtley’s dark roadside wall. Every rolled iron bar emerged at an exact naval thickness and strength. Wagons carried those Hampshire bars a few miles south to the shipwrights of Portsmouth Dockyard.</p>",
+          "plate_tabs": [
+            {
+              "label": "Rolling Mill",
+              "image": "/images/ks3_ind/ind_l1_b3_iron_grooved_rolling_mill_pass.jpg",
+              "image_alt": "Hand-coloured Regency technical engraving by J. Pass titled ROLLING MILL: Machines for rolling bars and plates of Iron (1826) showing six elevations of heavy geared flat and grooved iron rolling cylinders",
+              "caption": "J. Pass, Rolling Mill — Machines for Rolling Bars and Plates of Iron (Encyclopaedia Londinensis, 1826, Wellcome Collection V0024519): Geared collared and grooved iron cylinders (Figs. 5–6) of the type patented by Henry Cort at Funtley in 1783–1784 to squeeze out glassy slag and shape wrought-iron bars fifteen times faster than forge hammers."
+            },
+            {
+              "label": "Iron Token",
+              "image": "/images/industrialisation_and_empire/museum_01_wilkinson_ironmaster_token_1793.jpg",
+              "image_alt": "Both faces of a worn 1793 copper halfpenny token beside a centimetre scale bar: a right-facing profile portrait inscribed WILKINSON IRON MASTER on the left, and a seated blacksmith hammering over an anvil on the right.",
+              "caption": "John Wilkinson “Iron Master” Copper Halfpenny Token (1793): An ironmaster’s own face on copper halfpennies—when factories minted pocket money for wages."
+            }
+          ]
         },
         {
           "act": 5,

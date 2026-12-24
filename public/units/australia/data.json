@@ -1007,7 +1007,21 @@
           "image": "/images/ks3_aus/aus_l1_b2_gweagal_bark_shield_botany_bay_1770.jpg",
           "image_alt": "Pierced oval red-mangrove bark shield associated with the April 1770 Gweagal encounter with Captain Cook's landing party at Kamay (Botany Bay), displayed in the British Museum.",
           "caption": "The pierced Gweagal red-mangrove bark shield linked to Captain Cook's April 1770 armed landing at Kamay (Botany Bay), held in the British Museum (Oc1978,Q.839): Two Gweagal warriors confronted Cook's boats to defend sacred Dharawal Country before retreating under British musket fire.",
-          "pair_bridge": "Dharawal oral memory vs Endeavour artist’s sketch"
+          "pair_bridge": "Dharawal oral memory vs Endeavour artist’s sketch",
+          "plate_tabs": [
+            {
+              "label": "Gweagal Shield",
+              "image": "/images/ks3_aus/aus_l1_b2_gweagal_bark_shield_botany_bay_1770.jpg",
+              "image_alt": "Pierced oval red-mangrove bark shield associated with the April 1770 Gweagal encounter with Captain Cook's landing party at Kamay (Botany Bay), displayed in the British Museum.",
+              "caption": "The pierced Gweagal red-mangrove bark shield linked to Captain Cook's April 1770 armed landing at Kamay (Botany Bay), held in the British Museum (Oc1978,Q.839): Two Gweagal warriors confronted Cook's boats to defend sacred Dharawal Country before retreating under British musket fire."
+            },
+            {
+              "label": "Message Stick",
+              "image": "/images/australia/museum/aus_museum_message_stick.jpg",
+              "image_alt": "Horizontal carved brown hardwood Aboriginal message stick with deep incised diagonal cuts, an angled chevron, a three-pronged fork, short dashes, and white accession number 1985.2.300 near the right tip.",
+              "caption": "Carved Hardwood Aboriginal Message Stick (19th–early 20th century (ancient tradition)): Notched hardwood carried as a diplomatic passport across First Nations borders long before paper."
+            }
+          ]
         },
         {
           "act": 4,
@@ -8714,7 +8728,10 @@
             "continuity_anchor": "Across ninety-one years of exclusion and child removal, First Nations survival and legal activism steadily overturned terra nullius.",
             "discussion_prompt": "Why was Eddie Mabo’s victory in 1992 a turning point in Australian law, not just symbolic recognition?",
             "prose_hash": "fae5bdd1028c"
-          }
+          },
+          "image": "/images/australia/museum/aus_museum_abo_call_1938.jpg",
+          "image_alt": "Front page of Issue No. 1 of The Australian ABO CALL dated April 1938, edited by J. T. Patten, featuring a bold headline To all Aborigines!, OUR TEN POINTS, and a photograph of Aboriginal delegates at the 26 January conference.",
+          "caption": "“The Australian Abo Call” Newspaper (Issue No. 1) (April 1938): Priced at 3d in April 1938—First Nations campaigners seized print to demand equal rights."
         }
       ],
       "quick_quiz": [
@@ -10069,10 +10086,10 @@
         {
           "question": "How many Gweagal men stood on the rocks at Kamay to challenge Endeavour’s landing party of thirty or forty men?",
           "options": [
-            "Two men armed with spears and woomeras",
-            "Two hundred warriors on horseback",
-            "None—the beach was deserted",
-            "Twelve men in European coats"
+            "Two men carrying spears and woomeras",
+            "Two hundred warriors riding on horseback",
+            "None, as the sandy beach stood deserted",
+            "Twelve scouts wearing red European coats"
           ],
           "correctIndex": 0,
           "feedback": "Just two Gweagal men courageously confronted thirty to forty armed strangers to defend their shore and families."
@@ -10080,10 +10097,10 @@
         {
           "question": "What happened right after the British fired a warning musket shot between the two Gweagal warriors?",
           "options": [
-            "They signed a land treaty with Cook",
-            "One dropped his spears, snatched them back up, and threw a stone at the boat",
-            "Tupaia translated a peaceful greeting",
-            "HMS Endeavour sailed straight back to Plymouth"
+            "Both men lowered their spears to sign a land treaty",
+            "One snatched his spears back up and threw a stone",
+            "Tupaia stepped forward to translate a calm greeting",
+            "HMS Endeavour weighed anchor and sailed for Plymouth"
           ],
           "correctIndex": 1,
           "feedback": "Refusing to surrender their Country, one warrior grabbed his spears again and hurled a stone before being wounded in the legs."
@@ -10091,10 +10108,10 @@
         {
           "question": "What false guess did Joseph Banks make in August 1770 after seeing open grassy woodlands along the coast?",
           "options": [
-            "That French soldiers had built forts inland",
+            "That rival French soldiers had built forts inland",
             "That the vast interior was \"almost wholly uninhabited\"",
-            "That gold lay beneath every river",
-            "That wheat would not grow anywhere"
+            "That rich gold seams lay beneath every coastal river",
+            "That English wheat could never grow on coastal soil"
           ],
           "correctIndex": 1,
           "feedback": "Even though he had seen canoes, huts, and Gweagal warriors in April, Banks wrongly guessed the vast interior was \"almost wholly uninhabited.\""
@@ -10172,10 +10189,10 @@
         {
           "question": "What were the \"prison hulks\" moored in Portsmouth Harbour and the River Thames?",
           "options": [
-            "Fast steam ironclads",
-            "Decommissioned wooden warships used as overcrowded floating prisons",
-            "Luxury passenger clippers bound for Sydney",
-            "Polynesian double-hulled canoes"
+            "Fast iron-plated steam warships built for sea battles",
+            "Rotting wooden warships used as floating prisons",
+            "Fast passenger clipper ships sailing out to Sydney",
+            "Large Polynesian double-hulled ocean-going canoes"
           ],
           "correctIndex": 1,
           "feedback": "After losing its thirteen American colonies in 1783, Britain crammed thousands of convicts into rotting, mastless old warships called prison hulks."
@@ -10183,10 +10200,10 @@
         {
           "question": "Why did Arthur Phillip move the First Fleet north from Botany Bay to Port Jackson (Warrane)?",
           "options": [
-            "He discovered rich gold mines at Ballarat",
-            "Botany Bay was shallow, windswept, and lacked enough fresh water",
-            "French warships blocked Botany Bay",
-            "He had orders to return to Portsmouth"
+            "Scouts reported rich inland gold mines near Ballarat",
+            "Botany Bay was shallow, windswept, and short of water",
+            "Armed French warships had already sealed Botany Bay",
+            "Secret Admiralty orders told him to sail back north"
           ],
           "correctIndex": 1,
           "feedback": "Botany Bay lacked safe deep shelter and fresh water, whereas Warrane in Port Jackson offered both."
@@ -10194,10 +10211,10 @@
         {
           "question": "What happened when people at Sydney Cove tried to clear land using axes supplied by English contractors?",
           "options": [
-            "They cleared lush farmland in two weeks",
-            "They struck underground silver veins",
-            "Cheap metal tools bent and broke against giant red gum trees and sandstone",
-            "Gadigal elders traded steel ploughs with them"
+            "Convict gangs cleared rich green farmland within two weeks",
+            "Workers struck deep underground silver veins near the cove",
+            "Cheap axes bent against giant red gum trees and sandstone",
+            "Gadigal elders stepped forward to trade sharp steel ploughs"
           ],
           "correctIndex": 2,
           "feedback": "Cheap axes from English contractors bent against giant red gum trees and hard sandstone, leaving jailers and convicts facing starvation."
@@ -10275,10 +10292,10 @@
         {
           "question": "Roughly what share of the Eora people around Sydney Harbour died in the April 1789 smallpox outbreak?",
           "options": [
-            "Fewer than ten people",
-            "At least half of the local Eora population",
-            "Only British marines",
-            "None—everyone had immunity"
+            "Fewer than ten people across the harbour",
+            "At least half of the local Eora people",
+            "Only British marines guarding the camp",
+            "None, because everyone held full immunity"
           ],
           "correctIndex": 1,
           "feedback": "Having zero prior exposure to smallpox, at least 50% of the Sydney basin’s Eora population perished in 1789."
@@ -10286,10 +10303,10 @@
         {
           "question": "What targets did Pemulwuy’s fighters strike along the Parramatta and Hawkesbury rivers?",
           "options": [
-            "Ripening colonial cornfields and settlers’ livestock",
-            "Portsmouth dockyard block mills",
-            "Victorian gold-mining shafts",
-            "Deep-sea whaling ships"
+            "Ripe cornfields and settlers’ sheep",
+            "Portsmouth dockyard pulley block mills",
+            "Deep Victorian gold-mining camp shafts",
+            "British deep-sea whaling ships at sea"
           ],
           "correctIndex": 0,
           "feedback": "Pemulwuy targeted colonial crops and sheep to halt farm expansion onto Bidjigal yam and hunting grounds."
@@ -10297,10 +10314,10 @@
         {
           "question": "What happened after Pemulwuy was hit by seven buckshot pellets at Parramatta in March 1797?",
           "options": [
-            "He sailed to London with Governor Phillip",
-            "He surrendered and signed a treaty",
-            "He escaped from hospital into the bush with a leg-iron still on his ankle",
-            "He retired to Flinders Island"
+            "He sailed back to London alongside Governor Arthur Phillip",
+            "He surrendered his spears and signed a colonial peace treaty",
+            "He slipped from hospital into the bush wearing a leg-iron",
+            "He agreed to retire peacefully onto distant Flinders Island"
           ],
           "correctIndex": 2,
           "feedback": "Pemulwuy survived seven buckshot wounds and slipped out of hospital into the bush wearing a heavy leg-iron, becoming a legend across Sydney."
@@ -10378,10 +10395,10 @@
         {
           "question": "In Banjo Paterson’s 1889 ballad, what job is Clancy doing \"down the Cooper\"?",
           "options": [
-            "Droving livestock across inland plains",
-            "Guarding prison hulks in Portsmouth",
-            "Inspecting gold licences in Melbourne",
-            "Commanding HMS Endeavour"
+            "Droving livestock across western plains",
+            "Guarding convict prison hulks at Portsmouth",
+            "Inspecting miners’ licences outside Melbourne",
+            "Commanding HMS Endeavour along the east coast"
           ],
           "correctIndex": 0,
           "feedback": "Clancy is a drover herding livestock across vast western plains."
@@ -10389,10 +10406,10 @@
         {
           "question": "In \"Waltzing Matilda\", who rides up alongside three police troopers to confront the swagman by the billabong?",
           "options": [
-            "Governor Arthur Phillip",
-            "The wealthy squatter mounted on his thoroughbred",
-            "Joseph Banks",
-            "Peter Lalor"
+            "Governor Arthur Phillip of New South Wales",
+            "The squatter mounted on his thoroughbred",
+            "Botanist Joseph Banks from HMS Endeavour",
+            "Ballarat goldfields leader Peter Lalor"
           ],
           "correctIndex": 1,
           "feedback": "The squatter—who controlled vast pastoral runs and waterholes—arrives on his thoroughbred with armed troopers."
@@ -10400,10 +10417,10 @@
         {
           "question": "What harsh reality of pastoral expansion is left out of Paterson’s romantic bush ballads?",
           "options": [
-            "The building of city tramways",
-            "Violent dispossession of First Nations peoples in Tasmania’s Black War and Myall Creek",
-            "The price of wool in Britain",
-            "Starlight over the outback"
+            "The rapid building of steam railways and city tramways",
+            "Stolen Country, Tasmania’s Black War, and Myall Creek",
+            "The falling market price of Merino wool in Yorkshire",
+            "The clear nighttime starlight over the sunlit plains"
           ],
           "correctIndex": 1,
           "feedback": "Romantic settler ballads left out the violent seizure of Aboriginal Country, waterholes, and lives."
@@ -10482,10 +10499,10 @@
         {
           "question": "How much did a Victorian Gold Licence cost each month, and who had to pay it?",
           "options": [
-            "Only miners who found large gold nuggets paid ten pounds",
-            "Thirty shillings every month, whether a miner found gold or nothing at all",
-            "One shilling a year for storekeepers only",
-            "Nothing—mining was tax-free"
+            "Ten pounds a month, paid only when miners found gold",
+            "Thirty shillings a month, gold found or not",
+            "One shilling a year, charged to tent storekeepers",
+            "Nothing at all, as digging on Crown land was free"
           ],
           "correctIndex": 1,
           "feedback": "Every digger had to buy a 30-shilling paper licence every month regardless of whether they struck gold."
@@ -10493,10 +10510,10 @@
         {
           "question": "Beneath which flag did Peter Lalor and five hundred diggers swear their oath at Ballarat?",
           "options": [
-            "The East India Company ensign",
-            "The blue-and-white Southern Cross (Eureka) flag",
-            "The French Tricolour",
-            "HMS Endeavour’s pennant"
+            "The red-and-white East India Company ensign",
+            "The blue-and-white Southern Cross flag",
+            "The revolutionary blue-white-red Tricolour",
+            "Captain Cook’s Royal Navy Endeavour pennant"
           ],
           "correctIndex": 1,
           "feedback": "Miners swore by the blue-and-white Southern Cross flag to stand truly by each other and defend their rights."
@@ -10504,10 +10521,10 @@
         {
           "question": "What happened when Raffaello Carboni and twelve other Eureka rebels were tried for High Treason in Melbourne?",
           "options": [
-            "They were transported to Portsmouth hulks",
-            "Citizen juries acquitted every single prisoner, forcing democratic reforms",
-            "They were fined thirty shillings each",
-            "The Gold Licence fee was doubled"
+            "Judges transported all thirteen back to Portsmouth hulks",
+            "Citizen juries freed every prisoner, winning voting reforms",
+            "Magistrates fined each miner thirty shillings in silver",
+            "Parliament doubled the monthly Gold Licence fee at once"
           ],
           "correctIndex": 1,
           "feedback": "Sympathetic Melbourne citizen juries cheered and freed all thirteen prisoners, helping win white male votes and Australia’s 1856 secret ballot."

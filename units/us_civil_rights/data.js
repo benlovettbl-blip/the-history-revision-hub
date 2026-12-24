@@ -5645,7 +5645,7 @@ window.UNIT_DATA = {
       "dates": "1963",
       "subtitle": "Birmingham & March on Washington (1963)",
       "skill": "Causal Explanation & Source Enquiry",
-      "card_image": "/units/usa/assets/sources/birmingham-protests-dogs-1963.jpg",
+      "card_image": "/images/usa/kt2/usa_1963_civil_rights_march_police_line_loc.jpg",
       "card_position": "center 25%",
       "banner": "/images/usa_march_on_washington_leaders.jpg",
       "banner_image": "/images/usa_march_on_washington_leaders.jpg",
@@ -5927,9 +5927,9 @@ window.UNIT_DATA = {
               "story_bridge": "Nine-year-old Audrey Hendricks explains why Birmingham schoolchildren marched out of church and faced five days in jail when working parents held back."
             }
           ],
-          "image": "/units/usa/assets/sources/birmingham-protests-dogs-1963.jpg",
-          "image_alt": "Birmingham police officer using a German Shepherd dog against a young Black demonstrator, May 1963",
-          "caption": "Birmingham police unleash dogs on young peaceful protesters during Project C (May 1963, Bill Hudson / Public Domain)."
+          "image": "/images/usa/kt2/usa_1963_civil_rights_march_police_line_loc.jpg",
+          "image_alt": "Civil rights marchers standing along a wooden fence opposite a line of uniformed officers in Washington, D.C., 28 August 1963 (Marion S. Trikosko, U.S. News & World Report Collection, Library of Congress, PD-USNWR).",
+          "caption": "Civil rights demonstrators and police line at the March on Washington, 28 August 1963 (Marion S. Trikosko, Library of Congress — no known restrictions on publication)."
         },
         {
           "act": 3,
@@ -6009,7 +6009,21 @@ window.UNIT_DATA = {
           "image": "/units/usa/assets/sources/mlk-waving-washington-1963.jpg",
           "image_alt": "Dr Martin Luther King Jr. waving to 250,000 marchers at the Lincoln Memorial, 28 August 1963",
           "caption": "Dr Martin Luther King Jr. addressing the 250,000-strong March on Washington for Jobs and Freedom (28 August 1963, USIA / Public Domain).",
-          "pair_bridge": "Lincoln Memorial scale vs young SNCC urgency"
+          "pair_bridge": "Lincoln Memorial scale vs young SNCC urgency",
+          "plate_tabs": [
+            {
+              "label": "1963 March",
+              "image": "/units/usa/assets/sources/mlk-waving-washington-1963.jpg",
+              "image_alt": "Dr Martin Luther King Jr. waving to 250,000 marchers at the Lincoln Memorial, 28 August 1963",
+              "caption": "Dr Martin Luther King Jr. addressing the 250,000-strong March on Washington for Jobs and Freedom (28 August 1963, USIA / Public Domain)."
+            },
+            {
+              "label": "1963 Programme",
+              "image": "/images/us_civil_rights/museum_04_march_on_washington_program_1963.jpg",
+              "image_alt": "Cream printed Lincoln Memorial Program for the August 28, 1963 March on Washington for Jobs and Freedom, showing a sharp horizontal pocket fold crease and 18 numbered items ending in We Shall Overcome.",
+              "caption": "Official Programme: March on Washington for Jobs and Freedom (28 August 1963) (28 Aug 1963): Look down the 18-item bill: Martin Luther King Jr. is listed sixteenth."
+            }
+          ]
         },
         {
           "act": 5,
@@ -6838,7 +6852,7 @@ window.UNIT_DATA = {
         "topicLabel": "Enquiry 4: Birmingham and the March on Washington (1963)",
         "title": "How did children, television, and 250,000 marchers force a federal Civil Rights Bill?",
         "spokenTitle": "How did children, television, and 250,000 marchers force a federal Civil Rights Bill?",
-        "thumbUrl": "/units/usa/assets/sources/birmingham-protests-dogs-1963.jpg",
+        "thumbUrl": "/images/usa/kt2/usa_1963_civil_rights_march_police_line_loc.jpg",
         "provenanceNote": "Library of Congress, US National Archives, Smithsonian & British Archives (Zero AI Imagery)",
         "bridges": [
           "Project C & Jail Letter",
@@ -10366,7 +10380,21 @@ window.UNIT_DATA = {
           "image": "/images/post_war_britain/pwb_l4_b1_bristol_omnibus_bus_1257.jpg",
           "image_alt": "Preserved green-and-cream Bristol Omnibus Company bus from the 1960s fleet",
           "caption": "Preserved green-and-cream Bristol Omnibus Company bus from the fleet boycotted in 1963 (CC BY 2.0).",
-          "pair_bridge": "Local boycott organiser vs supportive Bristol MP"
+          "pair_bridge": "Local boycott organiser vs supportive Bristol MP",
+          "plate_tabs": [
+            {
+              "label": "Bristol Bus",
+              "image": "/images/post_war_britain/pwb_l4_b1_bristol_omnibus_bus_1257.jpg",
+              "image_alt": "Preserved green-and-cream Bristol Omnibus Company bus from the 1960s fleet",
+              "caption": "Preserved green-and-cream Bristol Omnibus Company bus from the fleet boycotted in 1963 (CC BY 2.0)."
+            },
+            {
+              "label": "Bus Ticket",
+              "image": "/images/us_civil_rights/museum_06_bristol_omnibus_setright_ticket_1960.jpg",
+              "image_alt": "Cream perforated Bristol Omnibus Co. Ltd. paper bus ticket stamped in purple ink for 1 shilling 3 pence, single fare, stage 26, 28 July.",
+              "caption": "Bristol Omnibus Company Setright Paper Ticket (1960s) (1960–1963): A pre-decimal bus ticket—and the British boycott won the day Dr King spoke."
+            }
+          ]
         },
         {
           "act": 3,

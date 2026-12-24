@@ -784,7 +784,21 @@
           ],
           "heading": "James Watt & The Rotary Steam Revolution (1769–1781)",
           "content": "<p><span class=\"para-ref\">[1.2]</span> Inside a workshop at Glasgow, Scottish toolmaker <strong>James Watt</strong> repaired a model mine pump built by Thomas Newcomen. Watt spotted why that early pump wasted loads of coal: its iron cylinder cooled down after every stroke.</p><p>In 1769, Watt patented a <strong>separate condenser</strong> that kept the main chamber hot and cut fuel bills sharply. Teaming up with Birmingham maker <strong>Matthew Boulton</strong> at Soho, Watt added smooth <strong>rotary shaft motion</strong> by 1781. Spinning wheels in steady circles freed mills and forges from rural river valleys, letting them run anywhere coal reached.</p>",
-          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> At Glasgow University, Scottish instrument-maker James Watt repaired a model of an early mine pump built by English ironmonger Thomas Newcomen. Watt spotted why Newcomen’s pump burned boatloads of coal: its cylinder was cooled after every stroke. In 1769, Watt patented a separate condenser that kept the cylinder hot and slashed fuel bills.</p>\n<p class=\"prose-p\">Watt then partnered with wealthy Birmingham manufacturer Matthew Boulton at the Soho Manufactory. By 1781, Watt adapted his steam engine to turn smooth rotary shaft motion, spinning factory wheels in steady circles. Textile mills and ironworks won complete liberation from river valleys, running anywhere coal could be carted.</p>"
+          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> At Glasgow University, Scottish instrument-maker James Watt repaired a model of an early mine pump built by English ironmonger Thomas Newcomen. Watt spotted why Newcomen’s pump burned boatloads of coal: its cylinder was cooled after every stroke. In 1769, Watt patented a separate condenser that kept the cylinder hot and slashed fuel bills.</p>\n<p class=\"prose-p\">Watt then partnered with wealthy Birmingham manufacturer Matthew Boulton at the Soho Manufactory. By 1781, Watt adapted his steam engine to turn smooth rotary shaft motion, spinning factory wheels in steady circles. Textile mills and ironworks won complete liberation from river valleys, running anywhere coal could be carted.</p>",
+          "plate_tabs": [
+            {
+              "label": "Watt Engine",
+              "image": "/images/ks3_ind/ind_l1_b1_watt_rotative_diagram_1782.jpg",
+              "image_alt": "Technical cross-section diagram titled Fig. 336 — Watt’s double-acting engine (1782) showing cylinder J, separate condenser M, overhead rocking beam B, centrifugal governor Q, sun-and-planet gear E, and heavy rotary flywheel F",
+              "caption": "Technical Cross-Section of James Watt’s Double-Acting Rotative Steam Engine (1782, Soho / Birmingham): Combining the fuel-saving separate condenser (M) with sun-and-planet gearing (E) and a heavy flywheel (F) produced smooth rotary shaft motion that freed British factories from rural river valleys."
+            },
+            {
+              "label": "Safety Lamp",
+              "image": "/images/industrialisation_and_empire/museum_06_brass_miners_safety_lamp.jpg",
+              "image_alt": "Vertical 19th-century coal miner’s safety lamp on a royal-blue background beside a centimetre scale, featuring a tall riveted dark iron bonnet, curved top hanging hook, protective glass cylinder with guard rods, and a screw-on brass oil base.",
+              "caption": "Brass & Steel Coal Miner’s Safety Lamp (19th century): Why Davy’s safety lamp sent colliers, women, and child trappers into deeper, deadlier pits."
+            }
+          ]
         },
         {
           "act": 3,
@@ -890,7 +904,21 @@
           ],
           "heading": "Grooved Rollers & The Hampshire Archaeology (1783–1784)",
           "content": "<p><span class=\"para-ref\">[1.4]</span> Even clean iron moved slowly off the forge floor. Heavy water-powered trip-hammers took hours of loud pounding to beat out a single bar.</p><p>In January 1783, Cort solved that bottleneck beside the River Meon by patenting water-driven <strong>grooved rollers</strong>. Like a giant mangle, those matched iron cylinders gripped white-hot metal and squeezed out glassy <strong>slag waste</strong>—later stacked into Funtley’s dark roadside wall. Cort’s rollers turned out even naval bars <strong>fifteen times faster</strong> than hammers, ready for wagons heading south to Portsmouth Dockyard.</p>",
-          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> Shaping clean iron remained slow because heavy water-powered trip-hammers took hours of loud pounding to beat out one bar. In 1783, Cort patented water-driven grooved cylinders beside the River Meon—later adopted by steam-powered ironworks across Britain. Like a giant mangle, his grooved rollers gripped white-hot metal and shaped uniform bars fifteen-fold faster than forge hammering.</p>\n<p class=\"prose-p\">Crushing roller pressure squeezed out slag impurities—glassy waste rock later stacked into Funtley’s dark roadside wall. Every rolled iron bar emerged at an exact naval thickness and strength. Wagons carried those Hampshire bars a few miles south to the shipwrights of Portsmouth Dockyard.</p>"
+          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> Shaping clean iron remained slow because heavy water-powered trip-hammers took hours of loud pounding to beat out one bar. In 1783, Cort patented water-driven grooved cylinders beside the River Meon—later adopted by steam-powered ironworks across Britain. Like a giant mangle, his grooved rollers gripped white-hot metal and shaped uniform bars fifteen-fold faster than forge hammering.</p>\n<p class=\"prose-p\">Crushing roller pressure squeezed out slag impurities—glassy waste rock later stacked into Funtley’s dark roadside wall. Every rolled iron bar emerged at an exact naval thickness and strength. Wagons carried those Hampshire bars a few miles south to the shipwrights of Portsmouth Dockyard.</p>",
+          "plate_tabs": [
+            {
+              "label": "Rolling Mill",
+              "image": "/images/ks3_ind/ind_l1_b3_iron_grooved_rolling_mill_pass.jpg",
+              "image_alt": "Hand-coloured Regency technical engraving by J. Pass titled ROLLING MILL: Machines for rolling bars and plates of Iron (1826) showing six elevations of heavy geared flat and grooved iron rolling cylinders",
+              "caption": "J. Pass, Rolling Mill — Machines for Rolling Bars and Plates of Iron (Encyclopaedia Londinensis, 1826, Wellcome Collection V0024519): Geared collared and grooved iron cylinders (Figs. 5–6) of the type patented by Henry Cort at Funtley in 1783–1784 to squeeze out glassy slag and shape wrought-iron bars fifteen times faster than forge hammers."
+            },
+            {
+              "label": "Iron Token",
+              "image": "/images/industrialisation_and_empire/museum_01_wilkinson_ironmaster_token_1793.jpg",
+              "image_alt": "Both faces of a worn 1793 copper halfpenny token beside a centimetre scale bar: a right-facing profile portrait inscribed WILKINSON IRON MASTER on the left, and a seated blacksmith hammering over an anvil on the right.",
+              "caption": "John Wilkinson “Iron Master” Copper Halfpenny Token (1793): An ironmaster’s own face on copper halfpennies—when factories minted pocket money for wages."
+            }
+          ]
         },
         {
           "act": 5,
@@ -8368,10 +8396,10 @@
         {
           "question": "Why was being a mill 'scavenger' so physically dangerous?",
           "options": [
-            "Children had to climb outside factory chimneys in the rain",
-            "Children crawled beneath moving spinning mules where unguarded cogs could tear off fingers",
-            "Children steered canal barges at night",
-            "Children tested naval cannons"
+            "Children climbed slick brick chimneys outside in winter rain",
+            "Children crept under moving mules near unguarded cogs",
+            "Children steered heavy coal barges along dark canals at night",
+            "Children loaded white-hot iron cannons at Portsmouth Dockyard"
           ],
           "correctIndex": 1,
           "feedback": "Spot on. Scavengers had to creep underneath rapidly whirling spinning mules to sweep up cotton dust before the machines stopped."
@@ -8379,10 +8407,10 @@
         {
           "question": "What key reform did the 1833 Factory Act introduce for textile mills?",
           "options": [
-            "Equal pay for adults and children",
-            "Closing all steam-powered mills",
-            "Banning children under nine and appointing four factory inspectors",
-            "Giving every mill worker the vote"
+            "Guaranteeing equal daily wages for adult and child workers",
+            "Closing down every steam-powered cotton mill in Lancashire",
+            "Banning under-nines and appointing four inspectors",
+            "Giving every northern textile operative the right to vote"
           ],
           "correctIndex": 2,
           "feedback": "Exactly right. The 1833 Factory Act banned children under nine from textile mills and appointed four paid inspectors to check the factories."
@@ -8460,10 +8488,10 @@
         {
           "question": "Why had Coketown’s red-brick houses turned an 'unnatural red and black' in Dickens’s Hard Times?",
           "options": [
-            "Residents painted them in town colours",
-            "Coal smoke and ashes from tall factory chimneys coated every wall",
-            "A volcanic eruption covered Lancashire",
-            "River mud washed over the roofs"
+            "Local residents painted every terrace in town colours",
+            "Smoke and ashes from tall chimneys coated the brick",
+            "Ash from a distant volcanic eruption fell on Lancashire",
+            "Dark mud from the flooding canal stained every roof"
           ],
           "correctIndex": 1,
           "feedback": "Correct! Thick soot and ash from unceasing coal-fired steam mills blackened red brick across industrial boomtowns."
@@ -8471,10 +8499,10 @@
         {
           "question": "To what animal does Dickens compare the monotonous up-and-down piston of the factory steam engine?",
           "options": [
-            "A galloping racehorse",
-            "A swooping hawk",
-            "The head of an elephant in a state of melancholy madness",
-            "A sleeping lion"
+            "A galloping racehorse bolting down a muddy lane",
+            "A swooping hawk circling over smoking rooftops",
+            "An elephant’s head in a state of melancholy madness",
+            "A restless lion pacing inside an iron zoo cage"
           ],
           "correctIndex": 2,
           "feedback": "Spot on. Dickens’s comparison to a trapped, mad elephant captures the relentless, joyless rhythm of steam machinery."
@@ -8482,10 +8510,10 @@
         {
           "question": "According to Edwin Chadwick’s 1842 findings, what was the average life expectancy for a labourer in smoky Manchester?",
           "options": [
-            "17 years (compared with 38 in rural Rutland)",
-            "38 years",
-            "55 years",
-            "62 years"
+            "17 years on average",
+            "38 years on average",
+            "55 years on average",
+            "62 years on average"
           ],
           "correctIndex": 0,
           "feedback": "Exactly right. Chadwick proved a labourer in smoky Manchester lived an average of just 17 years—less than half the 38-year average of farmworkers in rural Rutland."
@@ -8564,10 +8592,10 @@
         {
           "question": "What strict instruction did Samuel Bamford give his 6,000 marchers before leaving Middleton on 16 August 1819?",
           "options": [
-            "Carry iron pikes hidden under coats",
-            "Wear clean Sunday clothes and carry not a single stick or weapon",
-            "March only after midnight",
-            "Smash power looms along the road"
+            "Hide sharp iron pikes and clubs beneath their woollen coats",
+            "Wear clean Sunday clothes and carry no stick or weapon",
+            "Wait until midnight before marching quietly into Manchester",
+            "Smash steam-driven power looms along the road to St Peter’s"
           ],
           "correctIndex": 1,
           "feedback": "Correct! Bamford forbade even walking-sticks so magistrates would have zero excuse to call the peaceful rally a riot."
@@ -8575,10 +8603,10 @@
         {
           "question": "Which mounted force charged first into the tightly packed crowd of 60,000 at St Peter’s Field?",
           "options": [
-            "The New Model Army",
-            "French Hussars",
+            "Cromwell’s New Model Army cavalry",
+            "Napoleon’s mounted French Hussars",
             "The Manchester Yeomanry Cavalry",
-            "The Tolpuddle Constables"
+            "The armed Tolpuddle parish militia"
           ],
           "correctIndex": 2,
           "feedback": "Spot on. Nervous local magistrates sent the amateur Manchester Yeomanry charging with drawn sabres to seize Henry Hunt and the reform banners."
@@ -8667,10 +8695,10 @@
         {
           "question": "Who drafted the Six Points of the People’s Charter in London in 1838?",
           "options": [
-            "The Duke of Wellington",
+            "The aged Duke of Wellington",
             "Cabinetmaker William Lovett",
-            "Earl Grey",
-            "Sir Edwin Chadwick"
+            "Prime Minister Earl Grey",
+            "Sanitary reformer Edwin Chadwick"
           ],
           "correctIndex": 1,
           "feedback": "Correct! Working by candlelight in a small London workshop in 1838, cabinetmaker William Lovett drafted the Six Points of the People’s Charter."
@@ -8678,10 +8706,10 @@
         {
           "question": "How did the giant 1848 Chartist Petition travel from Kennington Common to the Houses of Parliament?",
           "options": [
-            "Carried by armed cavalry",
-            "Loaded into three horse-drawn cabs after the crowd peacefully dispersed",
-            "Floated down the Thames on a steamboat",
-            "Sent by electric telegraph"
+            "Escorted over the Thames by armed cavalry",
+            "Packed into three horse-drawn cabs in peace",
+            "Carried down the river on a coal steamboat",
+            "Sent line by line via electric telegraph"
           ],
           "correctIndex": 1,
           "feedback": "Spot on. To spare lives at the guarded Thames bridges, Feargus O’Connor sent the crowd home in peace and packed the giant rolled petition into three horse-drawn cabs."
@@ -8689,8 +8717,8 @@
         {
           "question": "How many of William Lovett’s Six Points eventually became British law?",
           "options": [
-            "None of them",
-            "Only one",
+            "None out of six",
+            "One out of six",
             "Three out of six",
             "Five out of six"
           ],

@@ -2268,7 +2268,21 @@
           "image": "/images/great_war/gw1_l2_cameo_kaiser_wilhelm_ii.jpg",
           "image_alt": "Formal studio portrait of German Kaiser Wilhelm II in military uniform with the Pour le Mérite",
           "caption": "Kaiser Wilhelm II: dismissing Bismarck in 1890, Wilhelm pursued Weltpolitik (“world policy”) and demanded Germany’s “place in the sun” through an expanding empire and battlefleet.",
-          "pair_bridge": "Berlin’s 1897 imperial speech vs 1904 African resistance"
+          "pair_bridge": "Berlin’s 1897 imperial speech vs 1904 African resistance",
+          "plate_tabs": [
+            {
+              "label": "Kaiser Wilhelm",
+              "image": "/images/great_war/gw1_l2_cameo_kaiser_wilhelm_ii.jpg",
+              "image_alt": "Formal studio portrait of German Kaiser Wilhelm II in military uniform with the Pour le Mérite",
+              "caption": "Kaiser Wilhelm II: dismissing Bismarck in 1890, Wilhelm pursued Weltpolitik (“world policy”) and demanded Germany’s “place in the sun” through an expanding empire and battlefleet."
+            },
+            {
+              "label": "Rupie Coin",
+              "image": "/images/great_war/museum/gw1_museum_german_east_africa_coin.jpg",
+              "image_alt": "Obverse of a milled silver 1890 coin with a beaded border showing a left-facing profile of Kaiser Wilhelm II in military uniform and an eagle-crested helmet, ringed by Latin lettering GUILELMUS II IMPERATOR.",
+              "caption": "German East Africa Silver Rupie Coin (Wilhelm II) (1890): Minted the year Bismarck fell—stamping Kaiser Wilhelm II’s eagle helmet onto African silver."
+            }
+          ]
         },
         {
           "act": 3,
@@ -3812,7 +3826,21 @@
               "story_bridge": "Capturing the escalating dreadnought panic of Stage 4 in 1909, American magazine Puck depicts Britain, Germany, Japan, and America raising warship bets at an uncapped poker table."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> Alarming spy notes and invasion tales threw British voters into a fierce 1909 naval scare. Fresh reports warned that German yards were stacking hull plates at breakneck speed. Worried townspeople feared hidden docks along Baltic shores were racing to outbuild the Royal Navy by stealth.</p><p class=\"prose-p\">Packed crowds rallied behind <strong>Navy League</strong> banners chanting, \"We want eight and we won’t wait!\" Liberal ministers had budgeted for just four new dreadnoughts that spring. Bowing to public fury, Parliament voted in 1909 to lay down all eight giant ships.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> Alarming spy notes and invasion tales threw British voters into a fierce 1909 naval scare. Fresh reports warned that German yards were stacking hull plates at breakneck speed. Worried townspeople feared hidden docks along Baltic shores were racing to outbuild the Royal Navy by stealth.</p><p class=\"prose-p\">Packed crowds rallied behind <strong>Navy League</strong> banners chanting, \"We want eight and we won’t wait!\" Liberal ministers had budgeted for just four new dreadnoughts that spring. Bowing to public fury, Parliament voted in 1909 to lay down all eight giant ships.</p>",
+          "plate_tabs": [
+            {
+              "label": "HMS Neptune",
+              "image": "/images/great_war/gw1_l3_b3_hms_neptune_launch_1909.jpg",
+              "image_alt": "Contemporary 1909 halftone photograph titled LANCEMENT DU CUIRASSÉ anglais Neptune, à Portsmouth showing huge crowds packing the dockyard walkways as the towering hull of the Dreadnought battleship HMS Neptune slides down the slipway into the water",
+              "caption": "\"We Want Eight and We Won’t Wait!\" — Launch of Dreadnought Battleship HMS Neptune at Portsmouth (30 September 1909): Amidst the 1909 Naval Panic over accelerating German shipyards, public pressure pushed Britain’s Liberal government to fund eight dreadnoughts in a single year."
+            },
+            {
+              "label": "Toy Battleship",
+              "image": "/images/great_war/museum/gw1_museum_dreadnought_toy.jpg",
+              "image_alt": "Grey-painted wooden toy battleship assembled from interlocking blocks with three black-and-red funnels, a tall mast, and miniature gun turrets, displayed on a yellow museum shelf beside a toy cannon and an illustrated box reading DREADNAUGHT BATTLESHIP BUILDER.",
+              "caption": "Edwardian Painted Wooden “Dreadnaught” Toy Battleship (c. 1906–1913): A grey wooden nursery toy proving warship fever reached children’s carpets before 1914."
+            }
+          ]
         },
         {
           "act": 5,
@@ -7015,7 +7043,21 @@
           "image_alt": "August 1914 press photograph showing mobilised soldiers leaning and waving from the windows of a long railway troop train while a woman in white waves farewell from the station platform",
           "caption": "Rigid Railway Timetables — Mobilised Troops Departing by Train (August 1914): Once Tsar Nicholas II ordered general mobilisation on 30 July, millions of European reservists boarded scheduled troop trains that generals claimed could not be halted without chaos.",
           "sources": [],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Urgent telegrams clicked between palaces all night, yet diplomats quickly lost command to generals and pocket watches. Haunted by Russia’s 1908 shame, Tsar Nicholas II felt duty-bound to shield Slavic Serbia. As July closed, he ordered <strong>full Russian army call-up</strong>.</p><p class=\"prose-p\">Shipping millions of troops toward borders depended on rigid <strong>railway war timetables</strong>. Generals warned rulers that troop trains could never halt mid-journey. Stopping halfway meant empty border forts and certain defeat, pressing every capital to move first.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Urgent telegrams clicked between palaces all night, yet diplomats quickly lost command to generals and pocket watches. Haunted by Russia’s 1908 shame, Tsar Nicholas II felt duty-bound to shield Slavic Serbia. As July closed, he ordered <strong>full Russian army call-up</strong>.</p><p class=\"prose-p\">Shipping millions of troops toward borders depended on rigid <strong>railway war timetables</strong>. Generals warned rulers that troop trains could never halt mid-journey. Stopping halfway meant empty border forts and certain defeat, pressing every capital to move first.</p>",
+          "plate_tabs": [
+            {
+              "label": "1914 Trains",
+              "image": "/images/great_war/gw1_l5_b3_mobilisation_trains_august_1914.jpg",
+              "image_alt": "August 1914 press photograph showing mobilised soldiers leaning and waving from the windows of a long railway troop train while a woman in white waves farewell from the station platform",
+              "caption": "Rigid Railway Timetables — Mobilised Troops Departing by Train (August 1914): Once Tsar Nicholas II ordered general mobilisation on 30 July, millions of European reservists boarded scheduled troop trains that generals claimed could not be halted without chaos."
+            },
+            {
+              "label": "1914 Placard",
+              "image": "/images/great_war/museum/gw1_museum_mobilisation_order_1914.jpg",
+              "image_alt": "Buff-paper French public poster framed on black, headed ARMÉE DE TERRE ET ARMÉE DE MER above two crossed tricolour flags and ORDRE DE MOBILISATION GÉNÉRALE, with a blank line filled in by hand as Dimanche deux Août 1914 above calls to land, naval, and colonial troops.",
+              "caption": "“Ordre de Mobilisation Générale” Public Street Placard (Sunday, 2 August 1914): Pre-printed in peacetime with one blank line left—filled in by hand on 2 August 1914."
+            }
+          ]
         },
         {
           "act": 5,

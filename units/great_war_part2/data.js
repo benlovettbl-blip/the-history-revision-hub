@@ -3899,7 +3899,21 @@ export default {
           "caption": "Soldiers of the British West Indies Regiment in Camp on the Albert–Amiens Road, Somme (September 1916, Ernest Brooks, Imperial War Museums Q 1202): Over 15,600 Caribbean volunteers served across Palestine, Egypt, France, and Italy.",
           "heading": "Gallipoli, ANZAC Identity & The British West Indies Regiment",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> Wooden rowboats scraped shingle below Anzac Cove’s steep cliffs at dawn on 25 April 1915 as Allied troops invaded Gallipoli. Pinned by Ottoman machine guns, Australian and New Zealand Army Corps (ANZAC) troops fought a stalemate ending in total evacuation, forging ANZAC national pride.</p><p class=\"prose-p\">Imperial service stretched across many fronts as the global war widened. Meanwhile, 15,600 Caribbean volunteers joined the British West Indies Regiment (BWIR), serving beside ANZACs in Egypt and Palestine. Despite racist War Office combat bans, BWIR troops hauled live shells on the Somme.</p>",
-          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> Wooden rowboats scraped shingle below Anzac Cove’s steep cliffs at dawn on 25 April 1915 as Allied troops invaded Gallipoli. Pinned by Ottoman machine guns, Australian and New Zealand Army Corps (ANZAC) troops fought a stalemate ending in total evacuation, forging ANZAC national pride.</p><p class=\"prose-p\">Imperial service stretched across many fronts as the global war widened. Meanwhile, 15,600 Caribbean volunteers joined the British West Indies Regiment (BWIR), serving beside ANZACs in Egypt and Palestine. Despite racist War Office combat bans, BWIR troops hauled live shells on the Somme.</p>"
+          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> Wooden rowboats scraped shingle below Anzac Cove’s steep cliffs at dawn on 25 April 1915 as Allied troops invaded Gallipoli. Pinned by Ottoman machine guns, Australian and New Zealand Army Corps (ANZAC) troops fought a stalemate ending in total evacuation, forging ANZAC national pride.</p><p class=\"prose-p\">Imperial service stretched across many fronts as the global war widened. Meanwhile, 15,600 Caribbean volunteers joined the British West Indies Regiment (BWIR), serving beside ANZACs in Egypt and Palestine. Despite racist War Office combat bans, BWIR troops hauled live shells on the Somme.</p>",
+          "plate_tabs": [
+            {
+              "label": "BWIR Somme",
+              "image": "/images/great_war_part2/gw2_l3_b2_bwir_camp_somme_1916_q1202.jpg",
+              "image_alt": "Twenty soldiers of the 1st Battalion, British West Indies Regiment in peaked caps, woollen tunics, and puttees seated in front of canvas bell tents holding Lee-Enfield rifles beside the Albert–Amiens road in September 1916",
+              "caption": "Soldiers of the British West Indies Regiment in Camp on the Albert–Amiens Road, Somme (September 1916, Ernest Brooks, Imperial War Museums Q 1202): Over 15,600 Caribbean volunteers served across Palestine, Egypt, France, and Italy."
+            },
+            {
+              "label": "Anzac Medal",
+              "image": "/images/great_war_part2/museum/gw2_museum_03_anzac_aif_medal_1918.jpg",
+              "image_alt": "Circular tarnished silvered medallion with a fixed top suspension ring on off-white, depicting a soldier in profile wearing an upturned slouch hat pinned with a Rising Sun badge, bordered by HONOR TO THE A.I.F. and tiny S & S maker initials.",
+              "caption": "1918 “Honor to the A.I.F.” Anzac Day Medallion (April 1918): A tiny Melbourne school-fundraiser pendant that turned Gallipoli’s defeat into Australian identity."
+            }
+          ]
         },
         {
           "ref": "3.4",
@@ -5320,7 +5334,21 @@ export default {
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Blackout curtains darkened suburban parlours while newly pasted DORA notices flapped on iron railings in August 1914. Four days after declaring war, Parliament passed the Defence of the Realm Act (DORA). Sweeping emergency powers rapidly transformed everyday British civilian life almost completely overnight.</p><p class=\"prose-p\">Under DORA, the government took over private factories and agricultural land to boost war supplies. Strict press censorship hid military setbacks to protect national morale and prevent enemy spying, or espionage. Ministers also cut factory lateness by ordering early pub closures and watering down beer.</p>",
           "image": "/images/great_war_part2/gw2_l4_b0_dora_zeppelin_poster_1915.jpg",
           "caption": "Wartime Air-Raid & Blackout Poster Over Silhouetted London (1915, Whitehall Publicity Department): Under the August 1914 Defence of the Realm Act (DORA), the British state enforced strict urban blackouts, press and postal censorship, factory requisitioning, and shortened pub hours.",
-          "image_alt": "1915 Whitehall wartime poster showing a German Zeppelin airship caught in a diagonal searchlight beam above the blacked-out silhouette of St Paul’s Cathedral and Big Ben in London"
+          "image_alt": "1915 Whitehall wartime poster showing a German Zeppelin airship caught in a diagonal searchlight beam above the blacked-out silhouette of St Paul’s Cathedral and Big Ben in London",
+          "plate_tabs": [
+            {
+              "label": "1915 Blackout",
+              "image": "/images/great_war_part2/gw2_l4_b0_dora_zeppelin_poster_1915.jpg",
+              "image_alt": "1915 Whitehall wartime poster showing a German Zeppelin airship caught in a diagonal searchlight beam above the blacked-out silhouette of St Paul’s Cathedral and Big Ben in London",
+              "caption": "Wartime Air-Raid & Blackout Poster Over Silhouetted London (1915, Whitehall Publicity Department): Under the August 1914 Defence of the Realm Act (DORA), the British state enforced strict urban blackouts, press and postal censorship, factory requisitioning, and shortened pub hours."
+            },
+            {
+              "label": "War Badge",
+              "image": "/images/great_war_part2/museum/gw2_museum_06_silver_war_badge.jpg",
+              "image_alt": "Circular open-work sterling silver brooch on white, featuring a pierced GRI royal cypher topped by an Imperial Crown, encircled by FOR KING AND EMPIRE and SERVICES RENDERED, with a horizontal rear pin visible behind.",
+              "caption": "1914–1918 Silver War Badge (“Services Rendered”) (1916–1920): A silver lapel brooch worn only on civilian coats by wounded, gassed, or shell-shocked survivors."
+            }
+          ]
         },
         {
           "ref": "4.2",
@@ -6886,7 +6914,21 @@ export default {
           "caption": "Official British Edition of the Treaty of Peace Signed at Versailles (28 June 1919, HMSO): Imposed without German negotiation (\"Diktat\"), the 440-article treaty enforced Article 231 War Guilt, £6.6 billion reparations, a 100,000-man army cap, and loss of 13% of European territory.",
           "heading": "The Terms of Versailles & The German \"Diktat\" Trauma",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> Inside Versailles’ gleaming Hall of Mirrors on 28 June 1919, trembling German delegates signed the peace treaty under threat of invasion. Imposed on the new Weimar Republic without negotiation, Article 231, the War Guilt clause, blamed Germany solely and justified £6.6bn in financial reparations.</p><p class=\"prose-p\">Germany lost all overseas colonies and 13% of its European territory, while the Rhineland was demilitarised. Its army was capped at 100,000 volunteers, conscription was abolished, and combat aircraft were banned. Outraged Germans across every political party united in condemning this intolerable Diktat.</p>",
-          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> Inside Versailles’ gleaming Hall of Mirrors on 28 June 1919, trembling German delegates signed the peace treaty under threat of invasion. Imposed on the new Weimar Republic without negotiation, Article 231, the War Guilt clause, blamed Germany solely and justified £6.6bn in financial reparations.</p><p class=\"prose-p\">Germany lost all overseas colonies and 13% of its European territory, while the Rhineland was demilitarised. Its army was capped at 100,000 volunteers, conscription was abolished, and combat aircraft were banned. Outraged Germans across every political party united in condemning this intolerable Diktat.</p>"
+          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> Inside Versailles’ gleaming Hall of Mirrors on 28 June 1919, trembling German delegates signed the peace treaty under threat of invasion. Imposed on the new Weimar Republic without negotiation, Article 231, the War Guilt clause, blamed Germany solely and justified £6.6bn in financial reparations.</p><p class=\"prose-p\">Germany lost all overseas colonies and 13% of its European territory, while the Rhineland was demilitarised. Its army was capped at 100,000 volunteers, conscription was abolished, and combat aircraft were banned. Outraged Germans across every political party united in condemning this intolerable Diktat.</p>",
+          "plate_tabs": [
+            {
+              "label": "Treaty 1919",
+              "image": "/images/great_war_part2/gw2_l5_b2_treaty_of_versailles_english_cover_1919.jpg",
+              "image_alt": "Official 1919 British Stationery Office bound cover titled THE TREATY OF PEACE BETWEEN THE ALLIED AND ASSOCIATED POWERS AND GERMANY, Signed at Versailles, June 28th, 1919 bearing the Royal Coat of Arms",
+              "caption": "Official British Edition of the Treaty of Peace Signed at Versailles (28 June 1919, HMSO): Imposed without German negotiation (\"Diktat\"), the 440-article treaty enforced Article 231 War Guilt, £6.6 billion reparations, a 100,000-man army cap, and loss of 13% of European territory."
+            },
+            {
+              "label": "1919 Notgeld",
+              "image": "/images/great_war_part2/museum/gw2_museum_05_wittlich_notgeld_1919.jpg",
+              "image_alt": "Front and back scan of a 1919 German 50-Pfennig Notgeld note on black, showing blackletter text dated Wittlich den 15. Sept. 1919, red serial C 003967, twin-key district arms, and a reverse engraving of Manderscheid castle ruins framed by vines and wildlife.",
+              "caption": "Kreis Wittlich 50-Pfennig “Notgeld” Emergency Note (15 September 1919): Three months after Versailles, Rhineland towns printed emergency cash to survive coin shortages."
+            }
+          ]
         },
         {
           "ref": "5.4",

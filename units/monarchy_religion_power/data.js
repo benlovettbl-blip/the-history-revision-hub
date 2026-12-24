@@ -551,7 +551,21 @@ export default {
           "image_alt": "Tudor oval oil portrait of Cardinal Thomas Wolsey in profile wearing scarlet cardinal's mozzetta and biretta while holding a rolled state petition (after Sampson Strong, National Trust Blickling Hall NT 129751).",
           "caption": "Cardinal Thomas Wolsey (c. 1473–1530) in scarlet cardinal's robes holding a rolled petition (after Sampson Strong, National Trust NT 129751): Charged by Henry VIII with securing an annulment from Pope Clement VII, Wolsey fell from power in 1529 when Rome revoked the Blackfriars legatine trial.",
           "sources": [],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> Popes had ended royal marriages before, yet Pope Clement VII in Rome was trapped. In May 1527, Holy Roman Emperor Charles V—Catherine’s powerful nephew—sent troops who attacked and looted Rome. Imperial soldiers held Pope Clement VII prisoner inside the Roman fortress of Castel Sant’Angelo.</p><p class=\"prose-p\">Emperor Charles warned the <strong>papacy</strong> never to shame his aunt by ending her marriage. Henry’s chief minister, Cardinal Thomas Wolsey, opened a church trial in London, yet Clement cancelled the case. Furious at Wolsey’s failure, Henry stripped the cardinal of his titles and ordered his arrest.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> Popes had ended royal marriages before, yet Pope Clement VII in Rome was trapped. In May 1527, Holy Roman Emperor Charles V—Catherine’s powerful nephew—sent troops who attacked and looted Rome. Imperial soldiers held Pope Clement VII prisoner inside the Roman fortress of Castel Sant’Angelo.</p><p class=\"prose-p\">Emperor Charles warned the <strong>papacy</strong> never to shame his aunt by ending her marriage. Henry’s chief minister, Cardinal Thomas Wolsey, opened a church trial in London, yet Clement cancelled the case. Furious at Wolsey’s failure, Henry stripped the cardinal of his titles and ordered his arrest.</p>",
+          "plate_tabs": [
+            {
+              "label": "Cardinal Wolsey",
+              "image": "/images/ks3_mrp/mrp_l1_b2_cardinal_thomas_wolsey_portrait.jpg",
+              "image_alt": "Tudor oval oil portrait of Cardinal Thomas Wolsey in profile wearing scarlet cardinal's mozzetta and biretta while holding a rolled state petition (after Sampson Strong, National Trust Blickling Hall NT 129751).",
+              "caption": "Cardinal Thomas Wolsey (c. 1473–1530) in scarlet cardinal's robes holding a rolled petition (after Sampson Strong, National Trust NT 129751): Charged by Henry VIII with securing an annulment from Pope Clement VII, Wolsey fell from power in 1529 when Rome revoked the Blackfriars legatine trial."
+            },
+            {
+              "label": "Papal Bulla",
+              "image": "/images/monarchy_religion_power/museum/museum_01_clement_vii_papal_bulla.jpg",
+              "image_alt": "Obverse and reverse of a weathered lead-alloy papal bulla above a millimetre scale labelled Little Munden, showing CLE MENS PI on the left and two bearded saints flanking a small shield on the right.",
+              "caption": "Lead Papal Bulla of Pope Clement VII (1523–1534): A weathered Roman papal seal dug from Hertfordshire mud—snapped off after 1534."
+            }
+          ]
         },
         {
           "act": 4,
@@ -6105,7 +6119,21 @@ export default {
           "image": "/images/monarchy_religion_power/trial_charles_i_westminster_1649.jpg",
           "image_alt": "Historical engraving of the Trial of King Charles I in Westminster Hall, January 1649",
           "caption": "The Trial of King Charles I in Westminster Hall, January 1649 (Library of Congress, LCCN 2003677954). Charles stands wearing his hat in defiance of Lord President John Bradshaw and the High Court of Justice.",
-          "pair_bridge": "Leveller women’s petition vs regicide death warrant"
+          "pair_bridge": "Leveller women’s petition vs regicide death warrant",
+          "plate_tabs": [
+            {
+              "label": "1649 Trial",
+              "image": "/images/monarchy_religion_power/trial_charles_i_westminster_1649.jpg",
+              "image_alt": "Historical engraving of the Trial of King Charles I in Westminster Hall, January 1649",
+              "caption": "The Trial of King Charles I in Westminster Hall, January 1649 (Library of Congress, LCCN 2003677954). Charles stands wearing his hat in defiance of Lord President John Bradshaw and the High Court of Justice."
+            },
+            {
+              "label": "1653 Shilling",
+              "image": "/images/monarchy_religion_power/museum/museum_05_commonwealth_silver_shilling_1653.jpg",
+              "image_alt": "Obverse and reverse of a 1653 silver Commonwealth shilling beside a Portable Antiquities Scheme millimetre scale, showing St George’s Cross in a wreath reading THE COMMONWEALTH OF ENGLAND on the left and twin cross-and-harp shields under XII with GOD WITH VS on the right.",
+              "caption": "Commonwealth of England Silver Shilling (1653): Every Latin word and royal face erased—England’s 1653 silver shilling in plain English."
+            }
+          ]
         },
         {
           "act": 5,
@@ -6139,7 +6167,21 @@ export default {
               "story_bridge": "Enacted after James II fled Torbay, the 1689 Bill of Rights wrote Parliament’s victory into permanent statute by outlawing unapproved royal taxes and standing armies."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> After Cromwell’s death, Parliament restored the monarchy under Charles II in the 1660 <strong>Restoration</strong>. Yet fear returned after 1685 under his Catholic brother, King James II. In 1688, seven leading nobles invited Dutch Protestant ruler William of Orange to invade England.</p><p class=\"prose-p\">When William’s Dutch army landed at Torbay, James fled to France in the Glorious Revolution. In February 1689, William and Mary accepted the <strong>Bill of Rights</strong>, barring kings from taxing without Parliament. Forty years after Whitehall’s scaffold, absolute monarchy in England was dead.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> After Cromwell’s death, Parliament restored the monarchy under Charles II in the 1660 <strong>Restoration</strong>. Yet fear returned after 1685 under his Catholic brother, King James II. In 1688, seven leading nobles invited Dutch Protestant ruler William of Orange to invade England.</p><p class=\"prose-p\">When William’s Dutch army landed at Torbay, James fled to France in the Glorious Revolution. In February 1689, William and Mary accepted the <strong>Bill of Rights</strong>, barring kings from taxing without Parliament. Forty years after Whitehall’s scaffold, absolute monarchy in England was dead.</p>",
+          "plate_tabs": [
+            {
+              "label": "1689 Coronation",
+              "image": "/images/ks3_mrp/mrp_l4_b4_coronation_william_mary_westminster_1689.jpg",
+              "image_alt": "1689 multi-panel Dutch copperplate etching by Romeyn de Hooghe depicting the joint Westminster Abbey coronation, Bible oath, and royal procession of King William III and Queen Mary II in April 1689.",
+              "caption": "Romeyn de Hooghe, The Joint Coronation of King William III and Queen Mary II in Westminster Abbey, April 1689 (Rijksmuseum RP-P-OB-67.721): Following the 1688 Glorious Revolution, William and Mary accepted the Crown bound by parliamentary consent and the 1689 Bill of Rights."
+            },
+            {
+              "label": "1690 Charger",
+              "image": "/images/monarchy_religion_power/museum/museum_06_william_mary_delftware_charger.jpg",
+              "image_alt": "Round cobalt-blue and white Delftware earthenware charger painted with two crowned figures—William III in a long curled wig and Mary II in ringlets—standing side by side beneath a parted curtain above K W D 3 and M S K G.",
+              "caption": "Delftware Double-Portrait Charger of William III & Mary II (c. 1690): Two crowned heads painted at equal height—celebrating 1689 conditional monarchy on a parlour dish."
+            }
+          ]
         }
       ],
       "sources": [

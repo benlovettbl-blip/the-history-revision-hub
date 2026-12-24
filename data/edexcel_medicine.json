@@ -6440,7 +6440,21 @@
           ],
           "theme_heading": "Guild Apothecaries and Spicers: Retail Medicine",
           "image": "/images/med_stage_medieval_apothecary.jpg",
-          "caption": "Late-medieval guild miniature depicting an apothecary in a red cloak surrounded by a storage jar and mixing spatulas for compounding herbal and spice remedies."
+          "caption": "Late-medieval guild miniature depicting an apothecary in a red cloak surrounded by a storage jar and mixing spatulas for compounding herbal and spice remedies.",
+          "plate_tabs": [
+            {
+              "label": "Apothecary",
+              "image": "/images/med_stage_medieval_apothecary.jpg",
+              "image_alt": "Apothecary",
+              "caption": "Late-medieval guild miniature depicting an apothecary in a red cloak surrounded by a storage jar and mixing spatulas for compounding herbal and spice remedies."
+            },
+            {
+              "label": "Brass Mortar",
+              "image": "/images/edexcel_medicine/museum/museum_01_gothic_brass_mortar_1451.jpg",
+              "image_alt": "Heavy cast brass apothecary mortar with two rope-twisted square handles, studded flared base, and twin pointed Gothic arches framing the Virgin and Child beside a haloed saint holding a crozier.",
+              "caption": "Late Medieval Gothic Brass Apothecary Mortar (c. 1451): Heavy brass handles meet Gothic saints: how medieval apothecaries blended prayer with herbal remedies."
+            }
+          ]
         },
         {
           "act": 3,
@@ -12089,6 +12103,20 @@
           "paragraphs": [
             "<p><span class=\"para-ref\">[2.1]</span> Sydenham also backed cures that worked in real sickrooms rather than fitting Galen's rules. To treat **ague**, England's name for shivering malaria fevers, he used **cinchona bark** from Peru in South America. Rich in natural **quinine**, the foreign bark angered old doctors because it fitted no humoral rule.</p>",
             "<p><span class=\"para-ref\">[2.2]</span> Yet cinchona bark stopped recurring ague fevers cleanly without bleeding or purging. Proving one target drug cured one disease, Sydenham also mixed **laudanum** from opium and sherry to ease pain. Real sickbed results were starting to beat ancient books.</p>"
+          ],
+          "plate_tabs": [
+            {
+              "label": "Cinchona Bark",
+              "image": "/images/cinchona_bark_specimen.jpg",
+              "image_alt": "Botanical chromolithograph of the flowering Cinchona officinalis tree from Bentley and Trimen’s Medicinal Plants (1880)",
+              "caption": "Cinchona officinalis (\"Peruvian Bark\", botanical plate from Bentley & Trimen, 1880): Imported from South America in the seventeenth century, cinchona bark contained natural quinine, which Thomas Sydenham championed as a specific cure for malarial intermittent fevers (\"agues\")."
+            },
+            {
+              "label": "Poppy Drug Jar",
+              "image": "/images/edexcel_medicine/museum/museum_02_english_delftware_poppy_jar.jpg",
+              "image_alt": "White crazed English delftware apothecary jar painted in cobalt blue with a bird, fruit basket, winged cherub head, and a ribbon reading C:PAP:ERR.",
+              "caption": "English Delftware Drug Jar for Poppy Conserve (“C:PAP:ERR”) (c. 1670–1740): Coded Latin letters on blue-and-white pottery: what “C:PAP:ERR” hid on Restoration shelves."
+            }
           ]
         },
         {
@@ -23451,7 +23479,21 @@
           ],
           "image": "/images/nightingale_reforms_museum.jpg",
           "caption": "First Edition Title Page of Notes on Nursing: What It Is, and What It Is Not (Harrison, London, December 1859): Selling tens of thousands of copies across Britain, Nightingale’s practical handbook championed pure air, pure water, efficient drainage, cleanliness, and natural daylight.",
-          "image_alt": "Original printed title page of Notes on Nursing: What It Is, and What It Is Not by Florence Nightingale, published in London by Harrison, 59 Pall Mall, Bookseller to the Queen (1859–1860)"
+          "image_alt": "Original printed title page of Notes on Nursing: What It Is, and What It Is Not by Florence Nightingale, published in London by Harrison, 59 Pall Mall, Bookseller to the Queen (1859–1860)",
+          "plate_tabs": [
+            {
+              "label": "Notes on Nursing",
+              "image": "/images/nightingale_reforms_museum.jpg",
+              "image_alt": "Original printed title page of Notes on Nursing: What It Is, and What It Is Not by Florence Nightingale, published in London by Harrison, 59 Pall Mall, Bookseller to the Queen (1859–1860)",
+              "caption": "First Edition Title Page of Notes on Nursing: What It Is, and What It Is Not (Harrison, London, December 1859): Selling tens of thousands of copies across Britain, Nightingale’s practical handbook championed pure air, pure water, efficient drainage, cleanliness, and natural daylight."
+            },
+            {
+              "label": "Stethoscope",
+              "image": "/images/edexcel_medicine/museum/museum_03_laennec_wooden_stethoscope.jpg",
+              "image_alt": "Three-section turned brown hardwood monaural stethoscope with raised joint rings and a flat ear disc pierced by a single metal-lined central hole.",
+              "caption": "Laennec-Type Turned Wooden Monaural Stethoscope (1851–1900): A hollow stick of turned wood that let Victorian doctors hear inside living lungs."
+            }
+          ]
         },
         {
           "act": 4,
@@ -32838,7 +32880,21 @@
             "<p><span class=\"para-ref\">[4.1]</span> Britain's biggest shift in **care and treatment** arrived after 1945, when Health Minister **Aneurin Bevan** built the **NHS**. Over ninety percent of doctors first opposed state rules through the **British Medical Association**, fearing lost freedom and lower pay.</p>",
             "<p><span class=\"para-ref\">[4.2]</span> Bevan won doctors over by letting GPs keep per-patient fees and letting consultants keep private pay beds inside hospitals. Launched on **5 July 1948**, the NHS was **free at the point** of use. Soon the impact of the NHS gave everyone improved access to care and **mass vaccinations** against polio and diphtheria.</p>"
           ],
-          "pair_bridge": "Universal NHS leaflet vs BMA resistance"
+          "pair_bridge": "Universal NHS leaflet vs BMA resistance",
+          "plate_tabs": [
+            {
+              "label": "NHS Launch",
+              "image": "/images/bevan_first_day_nhs_1948.jpg",
+              "image_alt": "Minister of Health Aneurin Bevan visiting 13-year-old Sylvia Beckingham, the first NHS patient, at Park Hospital, Manchester, on 5 July 1948",
+              "caption": "The Launch of the NHS (5 July 1948): Health Minister Aneurin Bevan visits the first NHS patient at Park Hospital, Davyhulme, Manchester, celebrating the principle that medical care should be free at the point of delivery."
+            },
+            {
+              "label": "NHS Spectacles",
+              "image": "/images/edexcel_medicine/museum/museum_06_nhs_coil_spring_spectacles.jpg",
+              "image_alt": "Translucent pale-pink plastic NHS spectacles with rounded oval clear lenses, simple metal hinges, and slender arms ending in curved metal wire earhooks.",
+              "caption": "National Health Service (NHS) Issue Coil-Spring Spectacles (1950s (following July 1948 NHS launch)): Plain pink NHS utility frames that exposed centuries of neglected eyesight—and triggered 1951 charges."
+            }
+          ]
         },
         {
           "act": 5,
@@ -44526,7 +44582,21 @@
           ],
           "image": "/images/edexcel_medicine/kt5/med_kt5_l54_b1_rap_warneton_1917.jpg",
           "caption": "Frontline Regimental Aid Post at Warneton (25 August 1917, Official NZEF Photograph by H. A. Sanders, H206): Stretcher-bearers carry a casualty into the sandbagged \"PATIENTS ENTRANCE\" bunker sheltered inside a ruined brick cellar just behind the trenches, where the Regimental Medical Officer applied field dressings, morphine, and splints.",
-          "image_alt": "RAMC stretcher-bearers carrying a wounded soldier toward a heavily sandbagged bunker doorway marked PATIENTS ENTRANCE built against a shell-damaged brick wall at the Regimental Aid Post in Warneton on 25 August 1917"
+          "image_alt": "RAMC stretcher-bearers carrying a wounded soldier toward a heavily sandbagged bunker doorway marked PATIENTS ENTRANCE built against a shell-damaged brick wall at the Regimental Aid Post in Warneton on 25 August 1917",
+          "plate_tabs": [
+            {
+              "label": "Aid Post 1917",
+              "image": "/images/edexcel_medicine/kt5/med_kt5_l54_b1_rap_warneton_1917.jpg",
+              "image_alt": "RAMC stretcher-bearers carrying a wounded soldier toward a heavily sandbagged bunker doorway marked PATIENTS ENTRANCE built against a shell-damaged brick wall at the Regimental Aid Post in Warneton on 25 August 1917",
+              "caption": "Frontline Regimental Aid Post at Warneton (25 August 1917, Official NZEF Photograph by H. A. Sanders, H206): Stretcher-bearers carry a casualty into the sandbagged \"PATIENTS ENTRANCE\" bunker sheltered inside a ruined brick cellar just behind the trenches, where the Regimental Medical Officer applied field dressings, morphine, and splints."
+            },
+            {
+              "label": "Wound Tags",
+              "image": "/images/edexcel_medicine/museum/museum_04_ww1_army_book_wound_tags.jpg",
+              "image_alt": "Open maroon-bound British Army Book 166 showing marbled endpapers, black cloth tie strap, and fanned punched wound cards bordered in bright red with fields for Name, Wound, Treatment, and Signature.",
+              "caption": "British Army Book 166 Red-Bordered Field Wound Tags (1900–1918 (First World War)): Red-bordered pocket cards tied to tunics to stop fatal double doses in Flanders."
+            }
+          ]
         },
         {
           "act": 3,

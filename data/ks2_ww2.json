@@ -4753,7 +4753,21 @@
             "eyebrow": "Blitz Shelter Choices",
             "placement": "stage",
             "prose_hash": "525fae99145e"
-          }
+          },
+          "plate_tabs": [
+            {
+              "label": "Home Shelter",
+              "image": "/units/ks2_ww2/assets/morrison_shelter_indoor_1941.jpg",
+              "image_alt": "British family resting inside a steel-mesh indoor Morrison table shelter in 1941",
+              "caption": "Ministry of Information cutaway illustration of an indoor steel-topped Morrison table shelter (c. 1941), showing a father lifting the wire-mesh side panel as a young boy in pyjamas climbs onto the mattress inside."
+            },
+            {
+              "label": "Baby Gas Hood",
+              "image": "/images/ks2_ww2/museum_02_baby_antigas_helmet_1940.jpg",
+              "image_alt": "Black-and-white hospital ward photograph showing two nurses in striped dresses and white aprons fitting babies inside padded canvas anti-gas hoods with clear viewing windows inside metal cots.",
+              "caption": "Baby’s Protective Anti-Gas Helmet (1939–1940): Two hospital nurses testing a padded breathing hood built for Britain’s tiniest citizens."
+            }
+          ]
         },
         {
           "act": 3,
@@ -6632,7 +6646,21 @@
           "image_alt": "Skilled female aircraft engineers assembling a military bomber fuselage in a British wartime factory",
           "caption": "A woman war worker in a British factory cutting bundles of shiny aluminium-coated paper strips codenamed 'Window', which RAF bombers dropped to confuse enemy radar screens.",
           "isReversed": false,
-          "content": "<span class=\"para-ref\">[8.1]</span> Before 1939, most married women were expected to leave paid work and run the home. When millions of men sailed abroad to fight, farms, railways, and mills ran short of hands.<br><br><span class=\"para-ref\">[8.2]</span> In **December 1941**, Parliament passed the **National Service Act**, calling up unmarried women aged 20 to 30. Women chose farming, factory engineering, or uniformed branches of the armed forces. In 1945, 18-year-old **Princess Elizabeth** trained in overalls as an ATS army driver and mechanic."
+          "content": "<span class=\"para-ref\">[8.1]</span> Before 1939, most married women were expected to leave paid work and run the home. When millions of men sailed abroad to fight, farms, railways, and mills ran short of hands.<br><br><span class=\"para-ref\">[8.2]</span> In **December 1941**, Parliament passed the **National Service Act**, calling up unmarried women aged 20 to 30. Women chose farming, factory engineering, or uniformed branches of the armed forces. In 1945, 18-year-old **Princess Elizabeth** trained in overalls as an ATS army driver and mechanic.",
+          "plate_tabs": [
+            {
+              "label": "War Workers",
+              "image": "/units/ks2_ww2/assets/women_aircraft_workers_ww2.jpg",
+              "image_alt": "Skilled female aircraft engineers assembling a military bomber fuselage in a British wartime factory",
+              "caption": "A woman war worker in a British factory cutting bundles of shiny aluminium-coated paper strips codenamed 'Window', which RAF bombers dropped to confuse enemy radar screens."
+            },
+            {
+              "label": "Stirrup Pump",
+              "image": "/images/ks2_ww2/museum_03_stirrup_pump_1941.jpg",
+              "image_alt": "Black-and-white 1941 factory photograph of four British women war workers in patterned dresses and leather gloves assembling stirrup pumps and coiled hoses.",
+              "caption": "Hand-Operated Wartime Stirrup Pump (1941): Women war workers coiling 30-foot fire hoses to save Blitz streets."
+            }
+          ]
         },
         {
           "act": 2,

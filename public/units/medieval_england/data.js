@@ -1019,7 +1019,21 @@ export default {
           "caption": "Bayeux Tapestry Scene 52 (c. 1070s, Musée de la Tapisserie de Bayeux): Mail-clad Norman cavalry knights charge uphill with lances and kite shields into King Harold’s tightly locked Anglo-Saxon shield wall and two-handed battleaxes on Senlac Hill (14 October 1066).",
           "isReversed": true,
           "sources": [],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> Without resting his exhausted troops in London, Harold force-marched his mud-splattered army 250 miles south to Sussex. On the morning of 14 October 1066, he formed a dense, interlocking **shield wall** across **Senlac Hill** near Hastings. Foot soldiers locked their round wooden shields shoulder to shoulder along the steep ridge.</p><p class=\"prose-p\">Elite bodyguards called **housecarls** swung heavy two-handed battleaxes in the front rank alongside peasant fighters of the **fyrd**. For five grim hours the Saxon line held firm. Norman horsemen lost speed charging uphill, and overlapping wooden shields blocked volleys of arrows.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> Without resting his exhausted troops in London, Harold force-marched his mud-splattered army 250 miles south to Sussex. On the morning of 14 October 1066, he formed a dense, interlocking **shield wall** across **Senlac Hill** near Hastings. Foot soldiers locked their round wooden shields shoulder to shoulder along the steep ridge.</p><p class=\"prose-p\">Elite bodyguards called **housecarls** swung heavy two-handed battleaxes in the front rank alongside peasant fighters of the **fyrd**. For five grim hours the Saxon line held firm. Norman horsemen lost speed charging uphill, and overlapping wooden shields blocked volleys of arrows.</p>",
+          "plate_tabs": [
+            {
+              "label": "Bayeux Cavalry",
+              "image": "/images/ks3_med7/med7_l1_b3_bayeux_norman_cavalry_shield_wall.jpg",
+              "image_alt": "Bayeux Tapestry Scene 52 embroidery showing Norman mail-clad cavalry knights on warhorses charging with couched lances and kite shields against the tightly locked Anglo-Saxon shield wall and battleaxe housecarls",
+              "caption": "Bayeux Tapestry Scene 52 (c. 1070s, Musée de la Tapisserie de Bayeux): Mail-clad Norman cavalry knights charge uphill with lances and kite shields into King Harold’s tightly locked Anglo-Saxon shield wall and two-handed battleaxes on Senlac Hill (14 October 1066)."
+            },
+            {
+              "label": "Cut Halfpenny",
+              "image": "/images/medieval_england/museum_01_cut_silver_halfpenny.jpg",
+              "image_alt": "Two sides of a deliberately halved silver Anglo-Saxon penny of Edward the Confessor photographed beside a millimetre scale.",
+              "caption": "Cut Silver Halfpenny of Edward the Confessor (AD 1044–1046): One silver penny snipped straight down the middle to buy bread or ale."
+            }
+          ]
         },
         {
           "act": 5,
@@ -4834,7 +4848,21 @@ export default {
               "story_bridge": "Showing the surge of pilgrim devotion behind Henry’s 1174 penance in Stage 5, Canterbury monks recorded St Thomas appearing in dreams to poor outcasts like Gimpe."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Becket’s **martyrdom** inside his own cathedral horrified Christian Europe. Sick pilgrims soon reported healing miracles at his bloodstained tomb, and **Pope Alexander III** **canonised** him as a saint just three years later.</p><p class=\"prose-p\">Facing rebellions and threats of a papal **interdict**, King Henry II walked barefoot in rough wool through Canterbury in **July 1174**. Kneeling beside Becket’s shrine, he let **eighty monks** scourge his bare back with birch rods. Humble penance saved Henry’s throne, yet Church courts kept their privileges intact for nearly four centuries.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Becket’s **martyrdom** inside his own cathedral horrified Christian Europe. Sick pilgrims soon reported healing miracles at his bloodstained tomb, and **Pope Alexander III** **canonised** him as a saint just three years later.</p><p class=\"prose-p\">Facing rebellions and threats of a papal **interdict**, King Henry II walked barefoot in rough wool through Canterbury in **July 1174**. Kneeling beside Becket’s shrine, he let **eighty monks** scourge his bare back with birch rods. Humble penance saved Henry’s throne, yet Church courts kept their privileges intact for nearly four centuries.</p>",
+          "plate_tabs": [
+            {
+              "label": "Royal Penance",
+              "image": "/images/medieval_england/plate_3_2_henry_ii_penance_becket.jpg",
+              "image_alt": "Nineteenth-century engraving showing bare-backed, barefoot King Henry II kneeling in repentance before Thomas Becket’s stone tomb in Canterbury Cathedral as monks raise birch scourges",
+              "caption": "King Henry II’s barefoot public penance at Canterbury Cathedral (12 July 1174): Stripped to a woollen penitent’s tunic, Henry knelt at Thomas Becket’s shrine to be whipped by eighty Canterbury monks, forcing the Crown to abandon trials of criminous clerks."
+            },
+            {
+              "label": "Pilgrim Flask",
+              "image": "/images/medieval_england/museum_03_pilgrim_ampulla.jpg",
+              "image_alt": "Two views of a flattened cast lead medieval pilgrim ampulla beside a centimetre scale, showing a crushed open top rim, side suspension loops, a diagonal crack, and a cross-hatched heart motif on the belly.",
+              "caption": "Crushed Lead Pilgrim Ampulla (c. AD 1350–1538): A thumb-sized pilgrim flask bitten or sliced open over medieval farmland."
+            }
+          ]
         }
       ],
       "tasks": [
@@ -6506,7 +6534,21 @@ export default {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> John’s plan to recapture **Normandy** collapsed in July 1214 when French royal troops crushed his allies at the **Battle of Bouvines** in Flanders. Returning to England broke and defeated, John still demanded **scutage** from barons who had stayed home. They resented paying that heavy ‘shield money’ military tax.</p><p class=\"prose-p\">Furious at endless taxes for lost foreign wars, northern and eastern lords rebelled openly. Led by **Robert Fitzwalter**, styled \"Marshal of the Army of God\", rebel barons renounced their loyalty oaths and captured **London** in May 1215.</p>",
           "image": "/images/ks3_med7/med7_l4_b2_battle_of_bouvines_1214.jpg",
           "image_alt": "Horace Vernet oil painting of the Battle of Bouvines on 27 July 1214 showing French King Philip II Augustus in fleur-de-lis surcoat beside a crown-topped altar rallying armoured knights on horseback",
-          "caption": "Horace Vernet, The Battle of Bouvines, 27 July 1214 (1827, Palace of Versailles): King Philip II Augustus’s crushing victory in Flanders destroyed King John’s expensive mercenary coalition, ending hopes of regaining Normandy and sparking the 1215 baronial revolt."
+          "caption": "Horace Vernet, The Battle of Bouvines, 27 July 1214 (1827, Palace of Versailles): King Philip II Augustus’s crushing victory in Flanders destroyed King John’s expensive mercenary coalition, ending hopes of regaining Normandy and sparking the 1215 baronial revolt.",
+          "plate_tabs": [
+            {
+              "label": "Bouvines 1214",
+              "image": "/images/ks3_med7/med7_l4_b2_battle_of_bouvines_1214.jpg",
+              "image_alt": "Horace Vernet oil painting of the Battle of Bouvines on 27 July 1214 showing French King Philip II Augustus in fleur-de-lis surcoat beside a crown-topped altar rallying armoured knights on horseback",
+              "caption": "Horace Vernet, The Battle of Bouvines, 27 July 1214 (1827, Palace of Versailles): King Philip II Augustus’s crushing victory in Flanders destroyed King John’s expensive mercenary coalition, ending hopes of regaining Normandy and sparking the 1215 baronial revolt."
+            },
+            {
+              "label": "Merchant Seal",
+              "image": "/images/medieval_england/museum_04_personal_seal_matrix.jpg",
+              "image_alt": "Four side views and two stamp faces of a dark copper-alloy double-ended seal matrix beside a centimetre scale and a red wax test impression, showing a central waist hole, a tiny incised star on the foot, and mirror-engraved Gothic lettering.",
+              "caption": "Merchant’s Double-Ended Personal Seal Matrix (c. AD 1350–1500): A thimble-sized bronze stamp carried on a cord to seal contracts in hot wax."
+            }
+          ]
         },
         {
           "act": 4,
@@ -8365,7 +8407,21 @@ export default {
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Wiping out **between 35% and 50%** of England’s population transformed daily village life for survivors across every shire. Golden wheat rotted unharvested in manor fields because a **severe labour shortage** meant landlords were desperate for workers to harvest crops.</p><p class=\"prose-p\">Rival lords quietly offered higher pay to attract scarce farmhands, giving ordinary peasants real bargaining power. Unfree tied peasants, called **villeins**, demanded **double pay** and walked off harsh estates. Their defiance weakened **serfdom**, the old feudal law tying farm families to their lord’s land.</p>",
-          "image": "/images/ks3_med7/med7_l5_b1_tournai_black_death_coffins_1349.jpg"
+          "image": "/images/ks3_med7/med7_l5_b1_tournai_black_death_coffins_1349.jpg",
+          "plate_tabs": [
+            {
+              "label": "Tournai 1349",
+              "image": "/images/ks3_med7/med7_l5_b1_tournai_black_death_coffins_1349.jpg",
+              "image_alt": "Contemporary 1349 medieval manuscript illumination by Pierart dou Tielt showing grieving citizens of Tournai carrying wooden plague coffins on their shoulders and digging crowded burial pits with spades",
+              "caption": "Citizens of Tournai Burying Victims of the Black Death (illuminated by Pierart dou Tielt in Gilles Li Muisis’s Annales, 1349, Bibliothèque royale de Belgique MS 13076–77, f. 24v): Catastrophic 1348–1350 plague mortality emptied villages and created an acute shortage of surviving farm labourers."
+            },
+            {
+              "label": "Poulaine Shoe",
+              "image": "/images/medieval_england/museum_05_poulaine_shoe.jpg",
+              "image_alt": "Side profile of a dark stitched calfskin medieval poulaine shoe fitted on a wooden form on a red museum display shelf, with side leather-thong lacing and an elongated tapering pointed toe.",
+              "caption": "Long-Toed Leather Shoe (Poulaine) (15th Century): Why elongated pointed leather toes sparked medieval dress bans and class panic."
+            }
+          ]
         },
         {
           "id": "block_3",
@@ -8470,7 +8526,21 @@ export default {
               "story_bridge": "Once the Brentwood tax clash in Stage 4 sparked open revolt, Kentish rebels freed priest John Ball, pictured here rallying armed peasants under banners."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Thirty years of resentment boiled over when the costly **Hundred Years’ War** in France emptied the royal treasury. Between 1377 and 1381, the government collected three unfair **Poll Taxes**. Each flat head-tax charged every adult over fifteen **twelve pence (one shilling)**, whether rich duke or poor farmhand.</p><p class=\"prose-p\">Thousands of poor families hid from royal tax collectors across southern England. On 30 May 1381, official John Bampton rode into **Brentwood** in Essex to arrest evaders. Angry villagers chased him out with bows and pitchforks, sparking open revolt.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Thirty years of resentment boiled over when the costly **Hundred Years’ War** in France emptied the royal treasury. Between 1377 and 1381, the government collected three unfair **Poll Taxes**. Each flat head-tax charged every adult over fifteen **twelve pence (one shilling)**, whether rich duke or poor farmhand.</p><p class=\"prose-p\">Thousands of poor families hid from royal tax collectors across southern England. On 30 May 1381, official John Bampton rode into **Brentwood** in Essex to arrest evaders. Angry villagers chased him out with bows and pitchforks, sparking open revolt.</p>",
+          "plate_tabs": [
+            {
+              "label": "Froissart MS",
+              "image": "/images/upgraded/ks3-early/med_l5_b3_froissart_peasants_revolt_f172.jpg",
+              "image_alt": "Fifteenth-century illuminated manuscript miniature from Jean Froissart’s Chroniques (BnF MS Fr. 2644 f. 172r) showing armed rebels with drawn swords seizing royal church and tax officials during the June 1381 Peasants’ Revolt",
+              "caption": "Jean Froissart, Chroniques (15th century, Bibliothèque nationale de France MS Fr. 2644, f. 172r): Armed rebels confront royal ministers after the hated 1381 Poll Tax of twelve pence per head sparked uprising across Essex and Kent."
+            },
+            {
+              "label": "Spindle Whorl",
+              "image": "/images/medieval_england/museum_06_spindle_whorl.jpg",
+              "image_alt": "Two face views and a biconvex side profile of a grey patinated cast lead spindle whorl beside millimetre scale bars, showing a rough central hole for a wooden shaft.",
+              "caption": "Lead Spindle Whorl from Haxey (c. AD 1450–1550): A 10-gram lead flywheel found across English fields—marking women’s hidden wool labour."
+            }
+          ]
         },
         {
           "id": "block_5",

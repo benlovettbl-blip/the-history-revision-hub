@@ -2451,7 +2451,21 @@ const unitData = {
           ],
           "image": "/images/weimar_nazi_germany/kt1/wng_l02_b2_kapp_putsch_general_strike_1920.jpg",
           "image_alt": "Vast crowd of German workers and citizens packed across the Rathaus square on 15 March 1920 demonstrating in the nationwide general strike against the right-wing Kapp Putsch",
-          "caption": "Workers’ General Strike Against the Kapp Putsch (15 March 1920): After General von Seeckt refused to order regular Reichswehr troops to fire on Freikorps rebels, mass trade-union strikes paralysed transport and utilities to save the Republic."
+          "caption": "Workers’ General Strike Against the Kapp Putsch (15 March 1920): After General von Seeckt refused to order regular Reichswehr troops to fire on Freikorps rebels, mass trade-union strikes paralysed transport and utilities to save the Republic.",
+          "plate_tabs": [
+            {
+              "label": "1920 Strike",
+              "image": "/images/weimar_nazi_germany/kt1/wng_l02_b2_kapp_putsch_general_strike_1920.jpg",
+              "image_alt": "Vast crowd of German workers and citizens packed across the Rathaus square on 15 March 1920 demonstrating in the nationwide general strike against the right-wing Kapp Putsch",
+              "caption": "Workers’ General Strike Against the Kapp Putsch (15 March 1920): After General von Seeckt refused to order regular Reichswehr troops to fire on Freikorps rebels, mass trade-union strikes paralysed transport and utilities to save the Republic."
+            },
+            {
+              "label": "Notgeld Coin",
+              "image": "/images/weimar_nazi_germany/museum/museum_01_meissen_notgeld_1921.jpg",
+              "image_alt": "Obverse and reverse of a reddish-brown fired stoneware token on a dark speckled ground: one face reads “HOCHBAHN / 40 / HAMBURG” inside a scalloped rim, while the reverse shows a winged child above Meissen’s tiny crossed swords.",
+              "caption": "Meissen Stoneware “Notgeld” 40-Pfennig Coin (1921): Germany’s luxury porcelain kilns fired clay tram coins two years before 1923 hyperinflation."
+            }
+          ]
         },
         {
           "title": "Political Assassinations & Judicial Bias",
@@ -4517,6 +4531,20 @@ const unitData = {
           "paragraphs": [
             "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In August 1923, amid economic ruin, People’s Party chief **Gustav Stresemann** became Chancellor before serving as Foreign Minister until 1929. Leading Weimar’s **economic recovery**, Stresemann halted passive resistance in the Ruhr that September so mines and mills could reopen. He also cut state spending and civil service jobs to steady the budget.</p>",
             "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> In November 1923, Stresemann swapped worthless notes for a strictly capped temporary money called the **Rentenmark**. Backed by land and factory values, it steadied shop prices at once. In August 1924, an independent central bank brought in the gold-backed **Reichsmark**, restoring real trust in German money.</p>"
+          ],
+          "plate_tabs": [
+            {
+              "label": "Rentenbank",
+              "image": "/images/weimar_nazi_germany/kt1/wng_l03_b0_deutsche_rentenbank_board_1923.jpg",
+              "image_alt": "Group photograph of the founding Board of Directors of the Deutsche Rentenbank including Rudolf Havenstein and Wilhelm Lentze in Berlin on 15 October 1923",
+              "caption": "Founding Board of the Deutsche Rentenbank (October 1923): Convened under Gustav Stresemann’s currency stabilisation decree to issue the strictly limited, land-backed Rentenmark that halted hyperinflation in November 1923 (Library of Congress)."
+            },
+            {
+              "label": "1929 3-Mark",
+              "image": "/images/weimar_nazi_germany/museum/museum_02_weimar_constitution_coin_1929.jpg",
+              "image_alt": "Circular silver coin on a plain white background showing a bare right hand raised in a two-fingered oath inside an arch, ringed by “TREUE DER VERFASSUNG” and dated “1919·1929 / 11. AUGUST / G” below.",
+              "caption": "Weimar Constitution 10th-Anniversary 3-Reichsmark Coin (11 August 1929): Two fingers raised in silver—pleading for constitutional loyalty weeks before 1929’s crash."
+            }
           ]
         },
         {
@@ -12927,7 +12955,21 @@ const unitData = {
           ],
           "image": "/images/weimar_nazi_germany/kt2/wng_l2_3_b3_hitler_goebbels_lustgarten_1932.jpg",
           "image_alt": "Adolf Hitler speaking into tripod-mounted loudspeaker microphones before a vast crowd in Berlin’s Lustgarten on 4 April 1932 while Reich Propaganda Chief Joseph Goebbels stands beside him in an overcoat",
-          "caption": "Adolf Hitler addressing tens of thousands via loudspeaker microphones alongside Reich Propaganda Leader Joseph Goebbels (foreground right) in Berlin’s Lustgarten during the April 1932 presidential campaign—combining modern amplification, \"Work and Bread\" posters, and \"Hitler over Germany\" flights."
+          "caption": "Adolf Hitler addressing tens of thousands via loudspeaker microphones alongside Reich Propaganda Leader Joseph Goebbels (foreground right) in Berlin’s Lustgarten during the April 1932 presidential campaign—combining modern amplification, \"Work and Bread\" posters, and \"Hitler over Germany\" flights.",
+          "plate_tabs": [
+            {
+              "label": "1932 Rally",
+              "image": "/images/weimar_nazi_germany/kt2/wng_l2_3_b3_hitler_goebbels_lustgarten_1932.jpg",
+              "image_alt": "Adolf Hitler speaking into tripod-mounted loudspeaker microphones before a vast crowd in Berlin’s Lustgarten on 4 April 1932 while Reich Propaganda Chief Joseph Goebbels stands beside him in an overcoat",
+              "caption": "Adolf Hitler addressing tens of thousands via loudspeaker microphones alongside Reich Propaganda Leader Joseph Goebbels (foreground right) in Berlin’s Lustgarten during the April 1932 presidential campaign—combining modern amplification, \"Work and Bread\" posters, and \"Hitler over Germany\" flights."
+            },
+            {
+              "label": "1932 Ballot",
+              "image": "/images/weimar_nazi_germany/museum/museum_03_reichstag_ballot_nov1932.jpg",
+              "image_alt": "Aged cream paper Reichstag election ballot for Württemberg in black Gothic type on a perforated grey museum mount, listing 22 parties down to number 29 with a handwritten “X” marked in circle 2 for the Social Democrats.",
+              "caption": "November 1932 Württemberg Reichstag Election Ballot (6 November 1932): Twenty-two party lists on one ballot—and a voter’s “X” crossed against Hitler in November 1932."
+            }
+          ]
         },
         {
           "title": "The July Reichstag Breakthrough",
@@ -28857,7 +28899,21 @@ const unitData = {
           ],
           "image": "/images/weimar_nazi_germany/kt4/wng_kt4_l15_b3_kdf_wagen_sparkarte_1939.jpg",
           "image_alt": "Official German Labour Front (DAF) KdF-Wagen savings stamp card showing red weekly 5-Reichsmark stamps affixed to numbered squares",
-          "caption": "German Labour Front (DAF) Weekly Deduction & KdF-Wagen Stamp Card (1939): After smashing independent trade unions on 2 May 1933, Dr Robert Ley’s DAF banned strikes, introduced compulsory 1935 workbooks (Arbeitsbücher), and deducted compulsory dues alongside 5-mark weekly savings stamps from factory pay packets."
+          "caption": "German Labour Front (DAF) Weekly Deduction & KdF-Wagen Stamp Card (1939): After smashing independent trade unions on 2 May 1933, Dr Robert Ley’s DAF banned strikes, introduced compulsory 1935 workbooks (Arbeitsbücher), and deducted compulsory dues alongside 5-mark weekly savings stamps from factory pay packets.",
+          "plate_tabs": [
+            {
+              "label": "DAF Stamp Card",
+              "image": "/images/weimar_nazi_germany/kt4/wng_kt4_l15_b3_kdf_wagen_sparkarte_1939.jpg",
+              "image_alt": "Official German Labour Front (DAF) KdF-Wagen savings stamp card showing red weekly 5-Reichsmark stamps affixed to numbered squares",
+              "caption": "German Labour Front (DAF) Weekly Deduction & KdF-Wagen Stamp Card (1939): After smashing independent trade unions on 2 May 1933, Dr Robert Ley’s DAF banned strikes, introduced compulsory 1935 workbooks (Arbeitsbücher), and deducted compulsory dues alongside 5-mark weekly savings stamps from factory pay packets."
+            },
+            {
+              "label": "WHW Pin Badge",
+              "image": "/images/weimar_nazi_germany/museum/museum_05_whw_fundraising_badge_1935.jpg",
+              "image_alt": "Rectangular silver-framed cream cloth pin badge on dark woven fabric, embroidered with an orange-and-brown smiling jester playing a lute beside cursive red-brown text “Willst Du rechte Freud’ so mildere Anderer Leid!” and dark Gothic “W.H.W. 1935/36”.",
+              "caption": "‘Winterhilfswerk’ (Winter Relief) Embroidered Pin Badge (1935–1936): A cheerful embroidered jester pin that turned winter charity into a coat-lapel loyalty test."
+            }
+          ]
         },
         {
           "title": "The Reich Labour Service (RAD) & Public Works",

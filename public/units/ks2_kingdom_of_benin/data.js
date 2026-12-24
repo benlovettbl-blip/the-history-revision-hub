@@ -297,7 +297,21 @@ window.UNIT_DATA = {
           "caption": "Benin’s towering inner Iya earthwork walls photographed in the 1950s — dug entirely by hand from iron-red laterite clay.",
           "image_caption": "Benin’s towering inner Iya earthwork walls photographed in the 1950s — dug entirely by hand from iron-red laterite clay.",
           "isReversed": true,
-          "sources": []
+          "sources": [],
+          "plate_tabs": [
+            {
+              "label": "Benin Walls",
+              "image": "/units/ks2_kingdom_of_benin/assets/benin_red_earth_moat_iya.jpg",
+              "image_alt": "Historical 1954 photographs showing the towering overgrown red-earth ramparts of Benin City’s inner Iya earthworks with people walking below",
+              "caption": "Benin’s towering inner Iya earthwork walls photographed in the 1950s — dug entirely by hand from iron-red laterite clay."
+            },
+            {
+              "label": "Brass Pendant",
+              "image": "/images/ks2_kingdom_of_benin/museum/museum_01_elephant_hip_pendant_markk.jpg",
+              "image_alt": "Shield-shaped cast brass elephant head on a mustard-yellow wall, with two ribbed arches curving above almond-shaped eyes, smooth curved side projections, two short tusks flanking the upper trunk, and a long ribbed trunk ending in a small human hand holding a ring.",
+              "caption": "Cast Brass Elephant-Head Hip Pendant (17th–18th Century): A royal brass elephant belt badge returned from Germany to Nigeria in 2022."
+            }
+          ]
         },
         {
           "act": 3,

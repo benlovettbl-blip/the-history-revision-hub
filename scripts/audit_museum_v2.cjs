@@ -97,6 +97,9 @@ async function main() {
   const pilotMod = await import(
     pathToFileURL(path.join(ROOT, 'src', 'data', 'museum_v2', 'pilot_curated.js')).href
   );
+  const bridgeMod = await import(
+    pathToFileURL(path.join(ROOT, 'src', 'data', 'museum_v2', 'cross_board_bridges.js')).href
+  );
   const ks1Mod = await import(
     pathToFileURL(path.join(ROOT, 'src', 'utils', 'ks1_mode.js')).href
   );
@@ -105,6 +108,7 @@ async function main() {
   );
 
   const { MUSEUM_V2_CURATED, getMuseumV2Exhibits } = pilotMod;
+  const { CROSS_BOARD_MUSEUM_BRIDGES } = bridgeMod;
   const { isKs1UnitId } = ks1Mod;
   const { isKs2UnitId } = ks2Mod;
 
@@ -349,6 +353,81 @@ async function main() {
     errors.push(`ks2Only direct unit request leaked ${shoahKs2Leak.length} the_shoah exhibits`);
   }
 
+  // Gate 8: Validate all Cross-Board Shared Museum Bridges (6/6 exhibits, valid targets, zero KS1/KS2 leaks)
+  const bridgeUnitIds = Object.keys(CROSS_BOARD_MUSEUM_BRIDGES || {});
+  for (const bUid of bridgeUnitIds) {
+    const bridge = CROSS_BOARD_MUSEUM_BRIDGES[bUid];
+    if (isKs1UnitId(bUid) || isKs2UnitId(bUid)) {
+      errors.push(`[bridge:${bUid}] Cross-board bridge must be KS4/GCSE/iGCSE only`);
+    }
+    const lessonCount = getUnitLessonCount(bUid);
+    if (lessonCount < 0) {
+      errors.push(`[bridge:${bUid}] Missing data/${bUid}.json`);
+      continue;
+    }
+    if (!Array.isArray(bridge.exhibits) || bridge.exhibits.length !== 6) {
+      errors.push(`[bridge:${bUid}] Expected exactly 6 bridged exhibits, got ${bridge.exhibits?.length || 0}`);
+    }
+    const seenBridgeIds = new Set();
+    for (const slot of bridge.exhibits || []) {
+      if (!curatedMap.has(slot.exhibitId)) {
+        errors.push(`[bridge:${bUid}] Unknown curated exhibitId "${slot.exhibitId}"`);
+      }
+      if (seenBridgeIds.has(slot.exhibitId)) {
+        errors.push(`[bridge:${bUid}] Duplicate exhibitId "${slot.exhibitId}"`);
+      }
+      seenBridgeIds.add(slot.exhibitId);
+      if (typeof slot.lessonIndex !== 'number' || slot.lessonIndex < 0 || slot.lessonIndex >= lessonCount) {
+        errors.push(`[bridge:${bUid}] lessonIndex ${slot.lessonIndex} out of range for ${slot.exhibitId}`);
+      }
+    }
+    const ks2BridgeLeak = getMuseumV2Exhibits({ unitId: bUid, ks2Only: true });
+    if (ks2BridgeLeak.length > 0) {
+      errors.push(`[bridge:${bUid}] ks2Only leaked ${ks2BridgeLeak.length} bridged exhibits`);
+    }
+    const scoped = getMuseumV2Exhibits({ unitId: bUid, ks2Only: false });
+    if (scoped.length !== 6) {
+      errors.push(`[bridge:${bUid}] Single-unit Museum V2 view returned ${scoped.length} exhibits (expected 6)`);
+    }
+  }
+
+  // Gate 9: Enforce 6/6 In-Lesson Plate Wiring across all canonical KS2/KS3/GCSE + bridged KS4 Museum units
+  const collectUnitLessonImagePaths = (uid) => {
+    const p = path.join(ROOT, 'data', `${uid}.json`);
+    if (!fs.existsSync(p)) return new Set();
+    const d = JSON.parse(fs.readFileSync(p, 'utf8'));
+    const out = new Set();
+    for (const l of d.lessons || []) {
+      for (const b of l.narrative_blocks || []) {
+        if (b.image) out.add(String(b.image).trim().replace(/^\/+/, '').toLowerCase());
+        for (const t of b.plate_tabs || []) {
+          if (t?.image) out.add(String(t.image).trim().replace(/^\/+/, '').toLowerCase());
+        }
+      }
+    }
+    return out;
+  };
+
+  const canonicalNonKs1Units = Array.from(
+    new Set(allExhibits.filter((e) => e.keyStage !== 'KS1' && e.unitId !== 'the_shoah').map((e) => e.unitId))
+  );
+  let totalInLessonSlots = 0;
+  let wiredInLessonSlots = 0;
+
+  for (const uid of [...canonicalNonKs1Units, ...bridgeUnitIds]) {
+    const unitImgs = collectUnitLessonImagePaths(uid);
+    const unitExList = getMuseumV2Exhibits({ unitId: uid, ks2Only: false });
+    for (const ex of unitExList) {
+      totalInLessonSlots++;
+      const normImg = String(ex.image || '').trim().replace(/^\/+/, '').toLowerCase();
+      if (unitImgs.has(normImg)) {
+        wiredInLessonSlots++;
+      } else {
+        errors.push(`[in-lesson:${uid}] Museum exhibit "${ex.id}" (${ex.image}) is not wired into any narrative_block plate/tab in data/${uid}.json`);
+      }
+    }
+  }
+
   if (warnings.length > 0) {
     console.warn('\nWarnings:');
     warnings.forEach((w) => console.warn(`  - ${w}`));
@@ -361,7 +440,7 @@ async function main() {
   }
 
   console.log(
-    `\nPASS: All ${curatedExhibits.length} curated exhibits & ${allExhibits.length} total exhibits passed Museum V2 guardrails (0 errors).`
+    `\nPASS: All ${curatedExhibits.length} curated exhibits, ${bridgeUnitIds.length} cross-board bridges, and ${wiredInLessonSlots}/${totalInLessonSlots} in-lesson Museum deep-link slots passed Museum V2 guardrails (0 errors).`
   );
 }
 

@@ -1932,7 +1932,21 @@
           "desc": "In February 1906 , Britain launched HMS Dreadnought , a revolutionary all-big-gun, turbine-powered battleship faster and deadlier than anything.",
           "connective": "Tensions pushed events closer to the next turning point.",
           "prose_hash": "cff42a92f6",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> In February <strong>1906</strong>, Britain launched <strong>HMS Dreadnought</strong>, a revolutionary all-big-gun, turbine-powered battleship faster and deadlier than anything afloat. Yet Dreadnought unexpectedly wiped out Britain’s huge lead in older warships overnight. Both nations now started a brand-new contest almost from zero.</p>\n<p><span class=\"para-ref\">[4.2]</span> The resulting <strong>Anglo-German naval race</strong> gripped public imagination. In 1909, fears of secret German building sparked British crowds to chant \"We want eight, and we won’t wait!\". Parliament funded eight new dreadnoughts in one year. By 1914, Britain led by 29 dreadnoughts to 17, yet bitter distrust lingered.</p>"
+          "content": "<p><span class=\"para-ref\">[4.1]</span> In February <strong>1906</strong>, Britain launched <strong>HMS Dreadnought</strong>, a revolutionary all-big-gun, turbine-powered battleship faster and deadlier than anything afloat. Yet Dreadnought unexpectedly wiped out Britain’s huge lead in older warships overnight. Both nations now started a brand-new contest almost from zero.</p>\n<p><span class=\"para-ref\">[4.2]</span> The resulting <strong>Anglo-German naval race</strong> gripped public imagination. In 1909, fears of secret German building sparked British crowds to chant \"We want eight, and we won’t wait!\". Parliament funded eight new dreadnoughts in one year. By 1914, Britain led by 29 dreadnoughts to 17, yet bitter distrust lingered.</p>",
+          "plate_tabs": [
+            {
+              "label": "HMS Dreadnought",
+              "image": "/images/aqa_conflict_ww1/l02_b4_hms_neptune_1909.jpg",
+              "image_alt": "1909 photograph showing the launch of Royal Navy dreadnought battleship HMS Neptune at Portsmouth",
+              "caption": "Launch of the British dreadnought HMS Neptune in 1909, built during the height of public cries of \"We want eight, and we won’t wait!\" (Public Domain)."
+            },
+            {
+              "label": "Toy Battleship",
+              "image": "/images/great_war/museum/gw1_museum_dreadnought_toy.jpg",
+              "image_alt": "Grey-painted wooden toy battleship assembled from interlocking blocks with three black-and-red funnels, a tall mast, and miniature gun turrets, displayed on a yellow museum shelf beside a toy cannon and an illustrated box reading DREADNAUGHT BATTLESHIP BUILDER.",
+              "caption": "Edwardian Painted Wooden “Dreadnaught” Toy Battleship (c. 1906–1913): A grey wooden nursery toy proving warship fever reached children’s carpets before 1914."
+            }
+          ]
         },
         {
           "id": "igcse_edexcel_ww1_l2_b5",
@@ -3284,7 +3298,21 @@
           "desc": "While Morocco poisoned western Europe, explosive Balkan Crises tore at the south-east.",
           "connective": "Tensions pushed events closer to the next turning point.",
           "prose_hash": "5bf6fe5da9",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> While Morocco poisoned western Europe, explosive <strong>Balkan Crises</strong> tore at the south-east. As the old Ottoman Empire weakened, Austria-Hungary and Russia both coveted the Balkan crossroads. Meanwhile, independent <strong>Serbia</strong> championed <strong>Slav nationalism</strong>, hoping to unite Serbs, Croats, and Bosnians—including millions living inside Austria-Hungary.</p>\n<p><span class=\"para-ref\">[3.2]</span> In October 1908, Austria-Hungary sparked the <strong>Bosnian Crisis (1908–09)</strong> by formally annexing Bosnia-Herzegovina, shattering Serbian dreams of a Greater Serbia. Serbia appealed to Russia, fellow Slavs, for help. Yet when Germany threatened war alongside Vienna, a still-recovering Russia was forced to back down in humiliation—vowing silently never to yield again.</p>"
+          "content": "<p><span class=\"para-ref\">[3.1]</span> While Morocco poisoned western Europe, explosive <strong>Balkan Crises</strong> tore at the south-east. As the old Ottoman Empire weakened, Austria-Hungary and Russia both coveted the Balkan crossroads. Meanwhile, independent <strong>Serbia</strong> championed <strong>Slav nationalism</strong>, hoping to unite Serbs, Croats, and Bosnians—including millions living inside Austria-Hungary.</p>\n<p><span class=\"para-ref\">[3.2]</span> In October 1908, Austria-Hungary sparked the <strong>Bosnian Crisis (1908–09)</strong> by formally annexing Bosnia-Herzegovina, shattering Serbian dreams of a Greater Serbia. Serbia appealed to Russia, fellow Slavs, for help. Yet when Germany threatened war alongside Vienna, a still-recovering Russia was forced to back down in humiliation—vowing silently never to yield again.</p>",
+          "plate_tabs": [
+            {
+              "label": "Bosnian Crisis",
+              "image": "/images/aqa_conflict_ww1/l03_b3_bosnian_crisis_1908.jpg",
+              "image_alt": "1908 French newspaper Le Petit Journal cover showing Emperor Franz Joseph grabbing Bosnia while European rivals watch",
+              "caption": "Cover of Le Petit Journal (October 1908) showing Austria-Hungary seizing Bosnia while the Ottoman Sultan and rival powers react (Public Domain)."
+            },
+            {
+              "label": "Bosnia Stamp",
+              "image": "/images/great_war/museum/gw1_museum_bosnia_1906_stamp.jpg",
+              "image_alt": "Dark green perforated 30-heller Austro-Hungarian postage stamp reading BOSNIEN-HERZEGOWINA in German at the top, showing a man in a fez leading a pack-horse along a mountain road, with a curved circular postmark at upper right.",
+              "caption": "Austro-Hungarian “Bosnien-Herzegowina” 30-Heller Stamp (1906): Two years before Vienna annexed Bosnia, imperial mail already stamped German across local letters."
+            }
+          ]
         },
         {
           "id": "igcse_edexcel_ww1_l3_b4",
@@ -4608,7 +4636,21 @@
           "desc": "By 1914, Slav nationalism had poisoned relations between Serbia and Austria-Hungary.",
           "connective": "Tensions pushed events closer to the next turning point.",
           "prose_hash": "2d6386ecc2",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> By 1914, <strong>Slav nationalism</strong> had poisoned relations between Serbia and Austria-Hungary. In Belgrade, Serbian officers secretly funded the <strong>Black Hand</strong>, sworn to tear Bosnia from Vienna. Heir to the Austrian throne <strong>Archduke Franz Ferdinand</strong> announced a visit to Sarajevo on 28 June 1914. Because it was Serbia’s proudest national anniversary, Bosnian Serb militants saw an opportunity.</p>\n<p><span class=\"para-ref\">[1.2]</span> That morning, one Black Hand bomb bounced off the Archduke’s car, wounding officers behind him. Later, while visiting the injured men in hospital, Franz Ferdinand’s driver took a wrong turn and stalled right outside a café. Nineteen-year-old <strong>Gavrilo Princip</strong> stepped forward and fired two pistol shots, killing both the Archduke and his wife Sophie.</p>"
+          "content": "<p><span class=\"para-ref\">[1.1]</span> By 1914, <strong>Slav nationalism</strong> had poisoned relations between Serbia and Austria-Hungary. In Belgrade, Serbian officers secretly funded the <strong>Black Hand</strong>, sworn to tear Bosnia from Vienna. Heir to the Austrian throne <strong>Archduke Franz Ferdinand</strong> announced a visit to Sarajevo on 28 June 1914. Because it was Serbia’s proudest national anniversary, Bosnian Serb militants saw an opportunity.</p>\n<p><span class=\"para-ref\">[1.2]</span> That morning, one Black Hand bomb bounced off the Archduke’s car, wounding officers behind him. Later, while visiting the injured men in hospital, Franz Ferdinand’s driver took a wrong turn and stalled right outside a café. Nineteen-year-old <strong>Gavrilo Princip</strong> stepped forward and fired two pistol shots, killing both the Archduke and his wife Sophie.</p>",
+          "plate_tabs": [
+            {
+              "label": "Sarajevo",
+              "image": "/images/aqa_conflict_ww1/l04_b2_franz_ferdinand_car_1914.jpg",
+              "image_alt": "Archduke Franz Ferdinand and Duchess Sophie boarding their open-top motorcar in Sarajevo on 28 June 1914",
+              "caption": "Archduke Franz Ferdinand and his wife Sophie stepping into their open-top car in Sarajevo shortly before Gavrilo Princip fired the fatal shots (Public Domain)."
+            },
+            {
+              "label": "Sarajevo Car",
+              "image": "/images/great_war/museum/gw1_museum_sarajevo_car_hgm.jpg",
+              "image_alt": "Dark green open-top 1910 Gräf and Stift touring car with folded leather roof, spare tyre strapped to the side, and wooden steering wheel, roped off on cobblestones inside a museum gallery in front of a mural of Sarajevo street scenes.",
+              "caption": "Open-Top Gräf & Stift Double Phaeton Touring Car (Built 1910 · Preserved 1914): An unarmoured open car roped off on cobblestones—where one wrong turn triggered the July Crisis."
+            }
+          ]
         },
         {
           "id": "igcse_edexcel_ww1_l4_b2",
@@ -7358,7 +7400,21 @@
           "desc": "Endless rain turned smashed clay into waist-deep mud swallowing mules, guns, and exhausted men.",
           "connective": "Climbing out of those trenches meant facing lethal modern firepower.",
           "prose_hash": "4b754cf9fa",
-          "content": "<p>[2.1] Endless Flanders rain turned churned clay into waist-deep mud swallowing mules, guns, and exhausted soldiers alike. Giant rats fed on discarded tins and unburied corpses, scuttling over sleeping men in darkness. Tiny lice bred inside warm uniform seams, spreading miserable itching and painful trench fever across whole battalions.</p><p>[2.2] Standing in freezing water for days rotted skin and caused <strong>trench foot</strong>, turning toes numb and swollen until doctors sometimes amputated limbs. Most infantry rotated through front lines for four days before moving back to rest, haunted by deafening bombardments and constant risk of snipers.</p>"
+          "content": "<p>[2.1] Endless Flanders rain turned churned clay into waist-deep mud swallowing mules, guns, and exhausted soldiers alike. Giant rats fed on discarded tins and unburied corpses, scuttling over sleeping men in darkness. Tiny lice bred inside warm uniform seams, spreading miserable itching and painful trench fever across whole battalions.</p><p>[2.2] Standing in freezing water for days rotted skin and caused <strong>trench foot</strong>, turning toes numb and swollen until doctors sometimes amputated limbs. Most infantry rotated through front lines for four days before moving back to rest, haunted by deafening bombardments and constant risk of snipers.</p>",
+          "plate_tabs": [
+            {
+              "label": "Trench Life",
+              "image": "/images/aqa_conflict_ww1/l06_b2_german_trench_1915.jpg",
+              "image_alt": "German soldiers in snow-covered trench keeping watch and resting in winter 1914–1915",
+              "caption": "German soldiers resting and standing sentry inside a snow-filled Western Front trench, winter 1914–1915 (Public Domain)."
+            },
+            {
+              "label": "Trench Whistle",
+              "image": "/images/great_war_part2/museum/gw2_museum_02_acme_trench_whistle.jpg",
+              "image_alt": "Nickel-plated brass Acme trench whistle resting sideways on white, showing green verdigris corrosion, worn plating exposing golden brass, an embossed rose with stamped design number 576579, an open top sound slot, and a heavy rear split ring.",
+              "caption": "Acme “Rose” Nickel-Plated Brass Trench Whistle (1914–1918): A 52 mm Birmingham pea-whistle whose shrill blast ordered infantry out over Somme parapets."
+            }
+          ]
         },
         {
           "id": "igcse_edexcel_ww1_l6_b3",
@@ -10070,7 +10126,21 @@
           "desc": "Controlling the North Sea exits with its superior Grand Fleet, Britain enforced a ruthless British naval blockade .",
           "connective": "Trapped inside harbour, Germany’s giant fleet finally sailed out to test Britain.",
           "prose_hash": "2db4281332",
-          "content": "<p>[1.1] Controlling North Sea exits with its superior Grand Fleet, Britain enforced a ruthless <strong>British naval blockade</strong> from August 1914. Royal Navy cruisers intercepted even neutral merchant vessels bound for German ports, seizing wheat, meat, fats, rubber, cotton, and vital fertiliser nitrates across every season.</p><p>[1.2] Deprived of essential sea imports, Germany suffered crippling shortages of food, fuel, and raw materials. Grain harvests plunged without fertiliser, city rations slid toward turnips, and army uniforms wore threadbare. Unlike loud trench battles, this silent choke tightened inexorably each month, eroding Germany’s endurance behind the lines.</p>"
+          "content": "<p>[1.1] Controlling North Sea exits with its superior Grand Fleet, Britain enforced a ruthless <strong>British naval blockade</strong> from August 1914. Royal Navy cruisers intercepted even neutral merchant vessels bound for German ports, seizing wheat, meat, fats, rubber, cotton, and vital fertiliser nitrates across every season.</p><p>[1.2] Deprived of essential sea imports, Germany suffered crippling shortages of food, fuel, and raw materials. Grain harvests plunged without fertiliser, city rations slid toward turnips, and army uniforms wore threadbare. Unlike loud trench battles, this silent choke tightened inexorably each month, eroding Germany’s endurance behind the lines.</p>",
+          "plate_tabs": [
+            {
+              "label": "Naval Blockade",
+              "image": "/images/aqa_conflict_ww1/ki_jackie_fisher.jpg",
+              "image_alt": "Portrait photograph of Admiral Sir John (Jackie) Fisher in Royal Navy uniform",
+              "caption": "Admiral John “Jackie” Fisher—architect of Britain’s Dreadnought fleet that maintained North Sea supremacy (Public Domain)."
+            },
+            {
+              "label": "Anzac Medal",
+              "image": "/images/great_war_part2/museum/gw2_museum_03_anzac_aif_medal_1918.jpg",
+              "image_alt": "Circular tarnished silvered medallion with a fixed top suspension ring on off-white, depicting a soldier in profile wearing an upturned slouch hat pinned with a Rising Sun badge, bordered by HONOR TO THE A.I.F. and tiny S & S maker initials.",
+              "caption": "1918 “Honor to the A.I.F.” Anzac Day Medallion (April 1918): A tiny Melbourne school-fundraiser pendant that turned Gallipoli’s defeat into Australian identity."
+            }
+          ]
         },
         {
           "id": "igcse_edexcel_ww1_l8_b2",
@@ -15641,7 +15711,21 @@
           "desc": "Church bells rang joyfully across London, Paris, and New York while stunned soldiers climbed slowly out of shattered trenches without dodging shells.",
           "connective": "The First World War ended on 11 November 1918—shaping the entire twentieth century.",
           "prose_hash": "c57c261e4e",
-          "content": "<p>[5.1] Church bells peeled joyfully across London, Paris, and New York while stunned soldiers climbed slowly out of shattered trenches without dodging shells. Yet victory stood beside quiet grief: roughly ten million soldiers and millions of civilians perished across the <strong>First World War</strong> since August 1914.</p><p>[5.2] Four ancient empires lay smashed in ruin: German, Austro-Hungarian, Russian, and Ottoman. Ending the war on foreign soil let nationalists spread the dangerous <strong>stab-in-the-back myth</strong>. They falsely claimed civilian politicians betrayed undefeated troops, poisoning post-war German politics.</p>"
+          "content": "<p>[5.1] Church bells peeled joyfully across London, Paris, and New York while stunned soldiers climbed slowly out of shattered trenches without dodging shells. Yet victory stood beside quiet grief: roughly ten million soldiers and millions of civilians perished across the <strong>First World War</strong> since August 1914.</p><p>[5.2] Four ancient empires lay smashed in ruin: German, Austro-Hungarian, Russian, and Ottoman. Ending the war on foreign soil let nationalists spread the dangerous <strong>stab-in-the-back myth</strong>. They falsely claimed civilian politicians betrayed undefeated troops, poisoning post-war German politics.</p>",
+          "plate_tabs": [
+            {
+              "label": "Armistice 1918",
+              "image": "/images/aqa_conflict_ww1/ki_ferdinand_foch.jpg",
+              "image_alt": "Portrait photograph of French Marshal Ferdinand Foch",
+              "caption": "Marshal Ferdinand Foch—who led Allied armies to victory and received Germany’s surrender inside Compiègne forest (Public Domain)."
+            },
+            {
+              "label": "War Badge",
+              "image": "/images/great_war_part2/museum/gw2_museum_06_silver_war_badge.jpg",
+              "image_alt": "Circular open-work sterling silver brooch on white, featuring a pierced GRI royal cypher topped by an Imperial Crown, encircled by FOR KING AND EMPIRE and SERVICES RENDERED, with a horizontal rear pin visible behind.",
+              "caption": "1914–1918 Silver War Badge (“Services Rendered”) (1916–1920): A silver lapel brooch worn only on civilian coats by wounded, gassed, or shell-shocked survivors."
+            }
+          ]
         }
       ],
       "workbook_stages": [

@@ -8019,7 +8019,21 @@
           "image_alt": "Contemporary 1649 Dutch engraving depicting the execution of King Charles I outside Whitehall Banqueting House",
           "caption": "Beheading of Charles I outside Whitehall on 30 January 1649—abolishing the monarchy for eleven years under the Commonwealth (Public Domain).",
           "prose_hash": "0d3858c55a",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Abolishing monarchy and the House of Lords, England became a <strong>Commonwealth</strong> republic under <strong>Oliver Cromwell</strong>. After crushing royalists ruthlessly in Ireland and Scotland, Cromwell dismissed corrupt Rump MPs at gunpoint in April 1653. He roared, \"You have sat too long for any good you have been doing!\"</p><p><span class=\"para-ref\">[4.2]</span> Named <strong>Lord Protector</strong> under Britain’s first written constitution, Cromwell allowed Protestant freedom and welcomed Jewish families back after 350 years. Yet unpopular Puritan <strong>Major-Generals</strong> who closed theatres and banned Christmas bred deep anger. When Cromwell died in 1658, MPs restored Charles II in 1660.</p>"
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Abolishing monarchy and the House of Lords, England became a <strong>Commonwealth</strong> republic under <strong>Oliver Cromwell</strong>. After crushing royalists ruthlessly in Ireland and Scotland, Cromwell dismissed corrupt Rump MPs at gunpoint in April 1653. He roared, \"You have sat too long for any good you have been doing!\"</p><p><span class=\"para-ref\">[4.2]</span> Named <strong>Lord Protector</strong> under Britain’s first written constitution, Cromwell allowed Protestant freedom and welcomed Jewish families back after 350 years. Yet unpopular Puritan <strong>Major-Generals</strong> who closed theatres and banned Christmas bred deep anger. When Cromwell died in 1658, MPs restored Charles II in 1660.</p>",
+          "plate_tabs": [
+            {
+              "label": "Cromwell",
+              "image": "/images/aqa_power_people/l07_b4_execution_charles_i.jpg",
+              "image_alt": "Contemporary 1649 Dutch engraving depicting the execution of King Charles I outside Whitehall Banqueting House",
+              "caption": "Beheading of Charles I outside Whitehall on 30 January 1649—abolishing the monarchy for eleven years under the Commonwealth (Public Domain)."
+            },
+            {
+              "label": "1653 Shilling",
+              "image": "/images/monarchy_religion_power/museum/museum_05_commonwealth_silver_shilling_1653.jpg",
+              "image_alt": "Obverse and reverse of a 1653 silver Commonwealth shilling beside a Portable Antiquities Scheme millimetre scale, showing St George’s Cross in a wreath reading THE COMMONWEALTH OF ENGLAND on the left and twin cross-and-harp shields under XII with GOD WITH VS on the right.",
+              "caption": "Commonwealth of England Silver Shilling (1653): Every Latin word and royal face erased—England’s 1653 silver shilling in plain English."
+            }
+          ]
         },
         {
           "id": 5,
@@ -9168,7 +9182,10 @@
           "title": "Taxation Without MPs",
           "text": "<p><span class=\"para-ref\">[1.1]</span> Victory over France in the 1763 Seven Years’ War left King <strong>George III</strong>’s government with staggering £140 million debts. Believing American colonists owed fair payment for British redcoat protection, Parliament passed the <strong>1765 Stamp Act</strong> forcing colonists to buy official tax stamps on newspapers, playing cards, and legal contracts.</p><p><span class=\"para-ref\">[1.2]</span> This sparked an explosive crisis over royal authority and the right to representation. Colonists across thirteen assemblies cried, <strong>\"No taxation without representation!\"</strong> Because Americans elected zero MPs to Westminster, British taxes violated ancient English liberty. Sons of Liberty and British merchant boycotts forced repeal in 1766.</p>",
           "prose_hash": "0a8ce590c0",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> Victory over France in the 1763 Seven Years’ War left King <strong>George III</strong>’s government with staggering £140 million debts. Believing American colonists owed fair payment for British redcoat protection, Parliament passed the <strong>1765 Stamp Act</strong> forcing colonists to buy official tax stamps on newspapers, playing cards, and legal contracts.</p><p><span class=\"para-ref\">[1.2]</span> This sparked an explosive crisis over royal authority and the right to representation. Colonists across thirteen assemblies cried, <strong>\"No taxation without representation!\"</strong> Because Americans elected zero MPs to Westminster, British taxes violated ancient English liberty. Sons of Liberty and British merchant boycotts forced repeal in 1766.</p>"
+          "content": "<p><span class=\"para-ref\">[1.1]</span> Victory over France in the 1763 Seven Years’ War left King <strong>George III</strong>’s government with staggering £140 million debts. Believing American colonists owed fair payment for British redcoat protection, Parliament passed the <strong>1765 Stamp Act</strong> forcing colonists to buy official tax stamps on newspapers, playing cards, and legal contracts.</p><p><span class=\"para-ref\">[1.2]</span> This sparked an explosive crisis over royal authority and the right to representation. Colonists across thirteen assemblies cried, <strong>\"No taxation without representation!\"</strong> Because Americans elected zero MPs to Westminster, British taxes violated ancient English liberty. Sons of Liberty and British merchant boycotts forced repeal in 1766.</p>",
+          "image": "/images/first_british_empire/stamp_act_repeal_teapot_1766.jpg",
+          "image_alt": "Pale English creamware globular teapot with a twig-moulded spout and hand-painted crimson floral wreath enclosing the slogan Stamp Act Repeal’d.",
+          "caption": "Colonial Boycott Creamware Teapot (“Stamp Act Repeal’d”) (c. 1766): English potters cheering colonial boycotts—ten years before American independence."
         },
         {
           "id": 2,
@@ -10456,7 +10473,21 @@
           "caption": "1832 celebratory cartoon showing Lord Russell atop a Reform column abolishing Old Sarum while enfranchising industrial cities (Public Domain).",
           "prose_hash": "496e487669",
           "content": "<p><span class=\"para-ref\">[4.1]</span> Passed in June 1832, the Great Reform Act, causes and impact permanently broke aristocratic control over rotten boroughs. Fifty-six tiny seats like Old Sarum lost every MP, and thirty small boroughs lost one seat. In their place, forty-two industrial towns—including Manchester, Birmingham, Sheffield, and Leeds—won MPs for the first time.</p><p><span class=\"para-ref\">[4.2]</span> Yet the Act deliberately betrayed working-class allies. Setting a £10 annual property rule widened the electorate from 400,000 to only 650,000 middle-class men, barely eighteen percent of adult males. Adding the word \"male\" into law barred women from voting altogether, while open public voting kept landlord bribery thriving.</p>",
-          "pair_bridge": "Birmingham seat map vs Sheffield victory broadside"
+          "pair_bridge": "Birmingham seat map vs Sheffield victory broadside",
+          "plate_tabs": [
+            {
+              "label": "1832 Reform",
+              "image": "/images/aqa_power_people/l09_b1_glorious_reform_cartoon.jpg",
+              "image_alt": "1832 satirical print celebrating Lord Russell’s Reform Bill destroying 60 rotten boroughs and giving seats to Manchester and Birmingham",
+              "caption": "1832 celebratory cartoon showing Lord Russell atop a Reform column abolishing Old Sarum while enfranchising industrial cities (Public Domain)."
+            },
+            {
+              "label": "1832 Medal",
+              "image": "/images/industrialisation_and_empire/museum_05_reform_bill_medal_1832_met.jpg",
+              "image_alt": "Struck circular bronze 1832 medal signed B. WYON on a pale grey ground, showing helmeted Britannia taking a scroll marked REFORM from kneeling Liberty above scrolls labelled MAGNA CHARTA and BILL OF RIGHTS, beneath a medallion of William IV and a tablet reading GREY BROUGHAM ALTHORP RUSSELL.",
+              "caption": "Bronze Commemorative Medal for the 1832 Reform Act (1832): Four Whig lords carved in bronze—erasing the rioters and £10 lockout behind 1832."
+            }
+          ]
         },
         {
           "id": 5,
@@ -14110,7 +14141,21 @@
           "caption": "July 1888 Bryant & May Matchgirls Strike Committee with Annie Besant and Sarah Chapman—kickstarting New Unionism (Public Domain).",
           "prose_hash": "1d1e1c68b3",
           "content": "<p><span class=\"para-ref\">[4.1]</span> Everything burst open in the late 1880s through militant <strong>new unionism</strong>—specifically the famous <strong>match girls’ and dockers’ strikes</strong>. In July 1888, 1,400 young women at Bow’s Bryant & May match factory walked out led by worker <strong>Sarah Chapman</strong> and journalist <strong>Annie Besant</strong>. Suffering terrible \"phossy jaw\" poisoning and arbitrary pay fines, the Matchgirls stunned London, winning public sympathy and full victory inside two weeks.</p><p><span class=\"para-ref\">[4.2]</span> Inspired by the girls’ courage, <strong>Ben Tillett</strong>, Tom Mann, and John Burns led London dockers out in August 1889 demanding sixpence an hour (the <strong>Dockers’ Tanner</strong>). Marching peacefully with brass bands through the City, strikers collected £30,000 in Australian union solidarity and won outright—proving unskilled workers could win without high fees.</p>",
-          "pair_bridge": "Bow wage ledger vs toxic phosphorus boxes"
+          "pair_bridge": "Bow wage ledger vs toxic phosphorus boxes",
+          "plate_tabs": [
+            {
+              "label": "Match Girls",
+              "image": "/images/aqa_power_people/l12_b3_matchgirls_committee_1888.jpg",
+              "image_alt": "Original 1888 photograph of the Bryant & May Matchgirls Strike Committee with Annie Besant, Herbert Burrows, and Sarah Chapman",
+              "caption": "July 1888 Bryant & May Matchgirls Strike Committee with Annie Besant and Sarah Chapman—kickstarting New Unionism (Public Domain)."
+            },
+            {
+              "label": "Matchboxes",
+              "image": "/images/second_british_empire/museum_05_bryant_may_matchbox_wellcome.jpg",
+              "image_alt": "Four Bryant & May matchboxes arranged on a vivid royal-blue backdrop, including an open red-and-green striped Pearl Matches tray with pink match tips and a cream Special Safety Match box printed IS NOT POISONOUS.",
+              "caption": "Bryant & May Safety Matchboxes (“Special Safety Match — Is Not Poisonous”) (1890–1910): A cheap Bow matchbox stamped “IS NOT POISONOUS” after women workers struck in 1888."
+            }
+          ]
         },
         {
           "id": 5,
@@ -15341,7 +15386,10 @@
           "title": "War Effort, 1918 & 1928 Acts",
           "text": "<p><span class=\"para-ref\">[5.1]</span> When the First World War erupted in August 1914, key <strong>individuals</strong> like Fawcett and Emmeline Pankhurst paused suffrage campaigns to back Britain’s war effort. Close to one million women replaced conscripted men inside munitions factories, farms, and hospitals as \"Canary Girls\". Politicians could no longer claim women stood apart from national defence.</p><p><span class=\"para-ref\">[5.2]</span> Because millions of soldiers lost voting residency, Prime Minister David Lloyd George urgently updated rolls via the <strong>1918 Representation of the People Act</strong>. This granted votes to all men over 21 and propertied women over 30. Later NUWSS and MPs’ pressure won the <strong>1928 Equal Franchise Act</strong>, sealing equal extension of voting rights at 21.</p>",
           "prose_hash": "bb5d5deb65",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> When the First World War erupted in August 1914, key <strong>individuals</strong> like Fawcett and Emmeline Pankhurst paused suffrage campaigns to back Britain’s war effort. Close to one million women replaced conscripted men inside munitions factories, farms, and hospitals as \"Canary Girls\". Politicians could no longer claim women stood apart from national defence.</p><p><span class=\"para-ref\">[5.2]</span> Because millions of soldiers lost voting residency, Prime Minister David Lloyd George urgently updated rolls via the <strong>1918 Representation of the People Act</strong>. This granted votes to all men over 21 and propertied women over 30. Later NUWSS and MPs’ pressure won the <strong>1928 Equal Franchise Act</strong>, sealing equal extension of voting rights at 21.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> When the First World War erupted in August 1914, key <strong>individuals</strong> like Fawcett and Emmeline Pankhurst paused suffrage campaigns to back Britain’s war effort. Close to one million women replaced conscripted men inside munitions factories, farms, and hospitals as \"Canary Girls\". Politicians could no longer claim women stood apart from national defence.</p><p><span class=\"para-ref\">[5.2]</span> Because millions of soldiers lost voting residency, Prime Minister David Lloyd George urgently updated rolls via the <strong>1918 Representation of the People Act</strong>. This granted votes to all men over 21 and propertied women over 30. Later NUWSS and MPs’ pressure won the <strong>1928 Equal Franchise Act</strong>, sealing equal extension of voting rights at 21.</p>",
+          "image": "/images/age_of_revolutions/museum_06_votes_for_women_penny_bm.jpg",
+          "image_alt": "Bronze British Edward VII penny deeply countermarked with steel-punched capital letters reading VOTES FOR WOMEN across the monarch portrait.",
+          "caption": "Edward VII Copper Penny Defaced “VOTES FOR WOMEN” (c. 1913): Suffragette steel punches hammered straight across the King’s copper face."
         }
       ],
       "workbook_stages": [
@@ -17677,7 +17725,10 @@
           },
           "prose_hash": "1c0ba40a7e",
           "content": "<p><span class=\"para-ref\">[5.1]</span> Elected in 1979, Conservative Prime Minister <strong>Margaret Thatcher</strong> launched systematic trade union reform in the late 20th century. Her <strong>1980, 1982, and 1984 Employment Acts</strong> banned secondary \"flying\" picketing and ended forced \"closed shops\". She also stripped union immunity from court fines and required secret postal ballots before legal strikes.</p><p><span class=\"para-ref\">[5.2]</span> The decisive clash arrived in March 1984 when NUM President <strong>Arthur Scargill</strong> called a national Miners’ Strike against twenty pit closures without a national secret ballot. Just like Baldwin in 1926, Thatcher had built huge coal stocks while Nottinghamshire miners broke away. After bitter picket violence at Orgreave, defeated miners returned in March 1985—almost halving UK union numbers by 2000.</p>",
-          "pair_bridge": "Police colliery deployment vs Scargill solidarity rally"
+          "pair_bridge": "Police colliery deployment vs Scargill solidarity rally",
+          "image": "/images/post_war_britain/museum/pwb_museum_06_coal_not_dole_badge_1984.jpg",
+          "image_alt": "Circular white-rimmed tin pin badge with a bright yellow face, bold black stacked lettering reading COAL NOT DOLE, and curved red text around the upper edge reading NATIONAL UNION OF MINEWORKERS.",
+          "caption": "NUM “Coal Not Dole” Miners’ Strike Badge (1984–1985): A penny tin badge that helped unite Welsh pit villages and London Pride."
         }
       ],
       "workbook_stages": [

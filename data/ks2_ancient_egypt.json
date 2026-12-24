@@ -3429,6 +3429,20 @@
               "evidential_move": "Shows Awe For Tomb Guardians",
               "story_bridge": "Matching stories of jackal-headed Anubis guarding tombs, this bronze statue shows a tiny worshipper kneeling before the tall god."
             }
+          ],
+          "plate_tabs": [
+            {
+              "label": "Golden Triad",
+              "image": "/units/ks2_ancient_egypt/assets/osiris_isis_horus_gold_triad.jpg",
+              "image_alt": "Solid gold and blue lapis lazuli triad statuette showing Osiris flanked by goddess Isis and falcon-headed Horus",
+              "caption": "Golden sacred statue showing underworld ruler Osiris between magic goddess Isis and their falcon-headed son Horus."
+            },
+            {
+              "label": "Eye of Horus",
+              "image": "/images/ks2_ancient_egypt/museum/museum_04_wedjat_eye_amulet_met_cc0.jpg",
+              "image_alt": "Bright turquoise-blue glazed ceramic Eye of Horus amulet on pale cream, showing a curved black eyebrow, pale stone eye with a round black pupil, a yellow-and-blue winged lioness underneath, and a rearing cobra on the right.",
+              "caption": "Faience Eye of Horus (Wedjat) Protective Amulet (c. 1080–664 BC): A glowing turquoise sky-god eye guarded by a cobra and winged lioness."
+            }
           ]
         },
         {
@@ -4483,6 +4497,20 @@
               "target_stage": 1,
               "evidential_move": "Claims Kingly Symbols For Queen",
               "story_bridge": "Crowned full pharaoh around 1479 BC, Hatshepsut ordered statues showing herself in a king's striped headcloth and royal kilt."
+            }
+          ],
+          "plate_tabs": [
+            {
+              "label": "Cliff Temple",
+              "image": "/units/ks2_ancient_egypt/assets/hatshepsut_temple_deir_el_bahari.jpg",
+              "image_alt": "Three-tiered colonnaded mortuary temple of Pharaoh Hatshepsut set beneath towering golden cliffs at Deir el-Bahari",
+              "caption": "Pharaoh Hatshepsut’s sweeping terraced temple built beneath tall limestone cliffs at Deir el-Bahari near Thebes."
+            },
+            {
+              "label": "Temple Adze",
+              "image": "/images/ks2_ancient_egypt/museum/museum_05_hatshepsut_foundation_adze_met_cc0.jpg",
+              "image_alt": "Curved tan wooden adze handle bound tightly with crisscrossing brown leather straps to a flat, dark copper-alloy blade at the foot, photographed on a light grey studio backdrop.",
+              "caption": "Ceremonial Adze from Hatshepsut’s Hidden Temple Pit (c. 1473–1458 BC): Buried beneath a stone temple floor, this clean tool outlasted enemies above ground."
             }
           ]
         },

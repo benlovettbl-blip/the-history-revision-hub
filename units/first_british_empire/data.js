@@ -8744,7 +8744,21 @@ export default {
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> Thomas Paine’s plain-English pamphlet <em>Common Sense</em> urged settlers in 1776 to reject kings completely. Even so, poorly supplied rebel troops struggled until October 1777, when American forces trapped a British army at <strong>Saratoga</strong> in New York. That shock victory proved the rebels could win.</p>\n<p class=\"prose-p\">Eager for revenge after losing Canada, France’s King Louis XVI entered the war in 1778 as an ally with warships and troops. Valuing sugar profits above mainland lands, Britain pulled vital warships south to guard its Caribbean islands.</p>",
           "image": "/images/ks3_fbe/fbe_l5_b2_surrender_of_burgoyne_saratoga_1777.jpg",
           "image_alt": "John Trumbull oil painting Surrender of General Burgoyne showing British General John Burgoyne in red coat offering his sword to American General Horatio Gates beneath the Stars and Stripes at Saratoga on 17 October 1777",
-          "caption": "Surrender of General Burgoyne at Saratoga (John Trumbull, 1821, US Capitol Rotunda): British General John Burgoyne surrenders his army to General Horatio Gates on 17 October 1777—the decisive American victory that persuaded King Louis XVI’s France to enter the war as a formal military ally."
+          "caption": "Surrender of General Burgoyne at Saratoga (John Trumbull, 1821, US Capitol Rotunda): British General John Burgoyne surrenders his army to General Horatio Gates on 17 October 1777—the decisive American victory that persuaded King Louis XVI’s France to enter the war as a formal military ally.",
+          "plate_tabs": [
+            {
+              "label": "Saratoga 1777",
+              "image": "/images/ks3_fbe/fbe_l5_b2_surrender_of_burgoyne_saratoga_1777.jpg",
+              "image_alt": "John Trumbull oil painting Surrender of General Burgoyne showing British General John Burgoyne in red coat offering his sword to American General Horatio Gates beneath the Stars and Stripes at Saratoga on 17 October 1777",
+              "caption": "Surrender of General Burgoyne at Saratoga (John Trumbull, 1821, US Capitol Rotunda): British General John Burgoyne surrenders his army to General Horatio Gates on 17 October 1777—the decisive American victory that persuaded King Louis XVI’s France to enter the war as a formal military ally."
+            },
+            {
+              "label": "1776 Note",
+              "image": "/images/first_british_empire/museum_05_continental_currency_1776.jpg",
+              "image_alt": "Aged 1776 Philadelphia Continental Currency half-dollar note printed by Hall & Sellers, showing thirteen interlocking colony chain links around an AMERICAN CONGRESS WE ARE ONE sunburst.",
+              "caption": "Continental Currency Half-Dollar Note (“We Are One”) (1776): Thirteen inked chain links trying to hold a cash-strapped revolution together in 1776."
+            }
+          ]
         },
         {
           "act": 4,

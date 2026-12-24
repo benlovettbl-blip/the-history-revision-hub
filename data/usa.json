@@ -30,7 +30,7 @@
     {
       "id": "KT2",
       "title": "Key Topic 2: Protest, progress and radicalism, 1960–75",
-      "image": "/units/usa/assets/sources/birmingham-protests-dogs-1963.jpg",
+      "image": "/images/usa/kt2/usa_1963_civil_rights_march_police_line_loc.jpg",
       "prefix": "lesson_2_",
       "enquiry": "How did the civil rights movement evolve from non-violent protest to Black Power?"
     },
@@ -1412,7 +1412,10 @@
             "title": "Challenging Jim Crow Before Brown (1945–1954)",
             "placement": "post_stage_5",
             "prose_hash": "57a08bcffa8f"
-          }
+          },
+          "image": "/images/us_civil_rights/museum_01_green_book_1954.jpg",
+          "image_alt": "Green-tinted 1954 paperback cover of The Negro Travelers’ Green Book priced at $1.25, showing a San Francisco cable car and the warning: Carry your GREEN Book with you — you may need it.",
+          "caption": "The Negro Travelers’ Green Book (1954 Edition) (1954): Priced at $1.25—a pocket survival guide for Black motorists on segregated roads."
         }
       ],
       "primary_source": null,
@@ -4930,7 +4933,10 @@
               }
             ],
             "prose_hash": "d0b786cac3ed"
-          }
+          },
+          "image": "/images/us_civil_rights/museum_02_montgomery_bus_2857_henry_ford.jpg",
+          "image_alt": "Restored yellow and green 1948 General Motors city bus No. 2857 bearing a CLEVELAND AVE destination sign inside The Henry Ford Museum.",
+          "caption": "Montgomery City Lines Bus No. 2857 (Preserved 1948 GM Coach) (1955): A 1948 GM coach, a Cleveland Ave sign—and 381 days of empty seats."
         }
       ],
       "primary_source": null,
@@ -9442,7 +9448,21 @@
           "image": "/units/usa/assets/sources/greensboro_four_1960.jpg",
           "image_alt": "North Carolina A&T freshmen Ezell Blair Jr., Franklin McCain, Joseph McNeil, and David Richmond walking away from the F. W. Woolworth store in Greensboro, North Carolina, February 1960",
           "caption": "The Greensboro Four (February 1960): North Carolina A&T freshmen Ezell Blair Jr., Franklin McCain, Joseph McNeil, and David Richmond leaving the F. W. Woolworth store in Greensboro after launching the non-violent lunch counter sit-in movement.",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> On 1 February 1960 in Greensboro, North Carolina, four Black first-year students from **North Carolina A&T College** walked into downtown F.W. Woolworth's. Known as the **Greensboro Four**, they bought small items and sat politely at the whites-only lunch counter. Refused coffee, they stayed seated until closing time and returned with dozens more students next morning.</p>\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Their quiet defiance ignited **the sit-in movement**, spreading rapidly across fifty-five cities in thirteen Southern states. Trained in strict non-violent discipline, students endured insults, poured ketchup, lit cigarettes, and jail cells without striking back. By August 1960, over seventy thousand protesters had forced stores in more than one hundred Southern towns to integrate lunch counters.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> On 1 February 1960 in Greensboro, North Carolina, four Black first-year students from **North Carolina A&T College** walked into downtown F.W. Woolworth's. Known as the **Greensboro Four**, they bought small items and sat politely at the whites-only lunch counter. Refused coffee, they stayed seated until closing time and returned with dozens more students next morning.</p>\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Their quiet defiance ignited **the sit-in movement**, spreading rapidly across fifty-five cities in thirteen Southern states. Trained in strict non-violent discipline, students endured insults, poured ketchup, lit cigarettes, and jail cells without striking back. By August 1960, over seventy thousand protesters had forced stores in more than one hundred Southern towns to integrate lunch counters.</p>",
+          "plate_tabs": [
+            {
+              "label": "Greensboro",
+              "image": "/units/usa/assets/sources/greensboro_four_1960.jpg",
+              "image_alt": "North Carolina A&T freshmen Ezell Blair Jr., Franklin McCain, Joseph McNeil, and David Richmond walking away from the F. W. Woolworth store in Greensboro, North Carolina, February 1960",
+              "caption": "The Greensboro Four (February 1960): North Carolina A&T freshmen Ezell Blair Jr., Franklin McCain, Joseph McNeil, and David Richmond leaving the F. W. Woolworth store in Greensboro after launching the non-violent lunch counter sit-in movement."
+            },
+            {
+              "label": "Lunch Counter",
+              "image": "/images/us_civil_rights/museum_03_woolworth_lunch_counter_nmah.jpg",
+              "image_alt": "Four chrome-framed diner stools with alternating green and coral vinyl cushions bolted along a scuffed wooden F. W. Woolworth lunch counter beneath a long wall mirror.",
+              "caption": "Greensboro F. W. Woolworth Porcelain Lunch Counter & Chrome Stools (1960): Four chrome stools where nineteen-year-old students refused to leave until closing time."
+            }
+          ]
         },
         {
           "act": 2,
@@ -11268,9 +11288,9 @@
               "story_bridge": "Read Dr King's April 1963 Letter from Birmingham Jail to see how he answered cautious white clergy who urged protesters to delay Project C."
             }
           ],
-          "image": "/units/usa/assets/sources/birmingham-protests-dogs-1963.jpg",
-          "image_alt": "Associated Press photograph by Bill Hudson showing a Birmingham police officer gripping young African American demonstrator Walter Gadsden by the sweater as a police German shepherd lunges at his stomach on 3 May 1963",
-          "caption": "Project C in Birmingham (3 May 1963): Public Safety Commissioner Eugene \"Bull\" Connor’s police attack dogs and high-pressure fire hoses deployed against young marchers during the Children’s Crusade shocked national television audiences and compelled President Kennedy to draft sweeping civil rights legislation.",
+          "image": "/images/usa/kt2/usa_1963_civil_rights_march_police_line_loc.jpg",
+          "image_alt": "Civil rights marchers standing along a wooden fence opposite a line of uniformed officers in Washington, D.C., 28 August 1963 (Marion S. Trikosko, U.S. News & World Report Collection, Library of Congress, PD-USNWR).",
+          "caption": "Civil rights demonstrators and police line at the March on Washington, 28 August 1963 (Marion S. Trikosko, Library of Congress — no known restrictions on publication).",
           "isReversed": false,
           "theme": "Project C & The Children's Crusade in Birmingham",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In April 1963, Martin Luther King and the SCLC launched **Project C** — meaning \"Confrontation\" — in **Birmingham, Alabama**, the South's most segregated city. Earlier polite talks in Albany had won scant press coverage. King therefore targeted Birmingham's volatile police chief, Eugene **'Bull' Connor**, knowing his temper would expose Jim Crow brutality on television.</p>\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> When adult arrests drained bail funds, SCLC organiser James Bevel trained thousands of Black pupils for the May 1963 **Children's Crusade**. Connor set police dogs on marching children and blasted them down streets with high-pressure fire hoses during the peace marches of 1963 in Birmingham. Shaken by global outrage, President Kennedy went on television in June to propose a sweeping federal Civil Rights Bill.</p>"
@@ -11408,7 +11428,10 @@
             "title": "From Birmingham Protests to the 1964 Act",
             "placement": "stage",
             "prose_hash": "2194e0b01a53"
-          }
+          },
+          "image": "/images/us_civil_rights/museum_04_march_on_washington_program_1963.jpg",
+          "image_alt": "Cream printed Lincoln Memorial Program for the August 28, 1963 March on Washington for Jobs and Freedom, showing a sharp horizontal pocket fold crease and 18 numbered items ending in We Shall Overcome.",
+          "caption": "Official Programme: March on Washington for Jobs and Freedom (28 August 1963) (28 Aug 1963): Look down the 18-item bill: Martin Luther King Jr. is listed sixteenth."
         },
         {
           "act": 4,
@@ -12616,7 +12639,7 @@
         "topicLabel": "Key Topic 2: Protest, Progress and Radicalism, 1960–75",
         "title": "How Did Protests in Birmingham and Selma Lead to the 1964 and 1965 Acts?",
         "spokenTitle": "How did protests in Birmingham and Selma lead to the nineteen sixty-four and nineteen sixty-five Acts?",
-        "thumbUrl": "/units/usa/assets/sources/birmingham-protests-dogs-1963.jpg",
+        "thumbUrl": "/images/usa/kt2/usa_1963_civil_rights_march_police_line_loc.jpg",
         "provenanceNote": "Library of Congress, US National Archives (NARA) & LBJ Library (Zero AI Imagery)",
         "bridges": [
           "Built momentum for",
@@ -12630,7 +12653,7 @@
             "badge": "Stage 1",
             "heading": "Birmingham & Children's Crusade",
             "date": "April–May 1963",
-            "img": "/units/usa/assets/sources/birmingham-protests-dogs-1963.jpg",
+            "img": "/images/usa/kt2/usa_1963_civil_rights_march_police_line_loc.jpg",
             "mode": "caviglioli_svg",
             "pos": "center 28%",
             "stat": "Attack dogs & fire hoses used on schoolchildren",
@@ -15075,7 +15098,10 @@
             "placement": "stage",
             "prose_hash": "37cd8e7bad0d"
           },
-          "pair_bridge": "Federal riot inquiry vs Kennedy's plea against division"
+          "pair_bridge": "Federal riot inquiry vs Kennedy's plea against division",
+          "image": "/images/us_civil_rights/museum_05_lbj_voting_rights_pen_1965.jpg",
+          "image_alt": "Clear tapered White House desk pen stamped THE PRESIDENT – THE WHITE HOUSE mounted on black velvet above a typed slip citing S. 1564, August 6, 1965.",
+          "caption": "President Johnson’s Signing Pen (Voting Rights Act, 6 August 1965) (6 Aug 1965): One of over fifty pens used to turn Selma’s marches into federal law."
         },
         {
           "act": 5,
@@ -20969,7 +20995,10 @@
             "title": "Vietcong Guerrilla Tactics vs US Attrition",
             "placement": "post_stage_5",
             "prose_hash": "27bd427630e3"
-          }
+          },
+          "image": "/images/cold_war/museum/museum_03_ho_chi_minh_sandals.jpg",
+          "image_alt": "Pair of dark grey-black rubber sandals with diagonal grooved soles, frayed canvas sole edges, and wide crossed rubber straps resting on a terracotta display plinth above a trilingual museum card reading “Ho Chi Minh’s rubber sandals”.",
+          "caption": "Rubber-Tyre Ho Chi Minh Sandals (c. 1966): Knife-carved from scrap lorry and aircraft tyres to outlast heavy boots in monsoon jungle."
         },
         {
           "act": 2,

@@ -298,7 +298,21 @@ window.UNIT_DATA = {
               "story_bridge": "Inside the cyning's warm timber mead hall, warriors drained honey mead from fragile blown glass cups with unsteady feet."
             }
           ],
-          "pair_bridge": "Gilt wool-dress brooch vs mead-hall glass beaker"
+          "pair_bridge": "Gilt wool-dress brooch vs mead-hall glass beaker",
+          "plate_tabs": [
+            {
+              "label": "Timber Hall",
+              "image": "/units/ks2_anglo_saxons_vikings/assets/west_stow_saxon_hall.jpg",
+              "image_alt": "Reconstructed rectangular Anglo-Saxon timber hall with steep thatched roof at West Stow in Suffolk",
+              "caption": "Reconstructed early Anglo-Saxon timber hall at West Stow in Suffolk, built directly over 5th-century post-hole footprints."
+            },
+            {
+              "label": "Saxon Brooch",
+              "image": "/images/ks2_anglo_saxons_vikings/museum/museum_01_isle_of_wight_square_brooch.jpg",
+              "image_alt": "Vertical silver-gilt Anglo-Saxon brooch on black, with a wide rectangular headplate filled with swirling golden spirals, a curved central bow with a dark vertical stripe, and a cross-shaped lower footplate showing tiny carved human faces and circular end lobes.",
+              "caption": "Silver-Gilt Square-Headed Brooch (Isle of Wight) (6th century AD (c. AD 500–575)): A glittering golden-coated brooch buried on the Isle of Wight nearly 1,500 years ago."
+            }
+          ]
         },
         {
           "act": 3,
@@ -1344,6 +1358,20 @@ window.UNIT_DATA = {
               "evidential_move": "Pairs Gospels With Bede's Words",
               "story_bridge": "Inside quiet stone monasteries, monks painted colourful vellum gospels while Venerable Bede taught pupils and wrote English history."
             }
+          ],
+          "plate_tabs": [
+            {
+              "label": "Jarrow Abbey",
+              "image": "/units/ks2_anglo_saxons_vikings/assets/st_pauls_church_jarrow_bede.jpg",
+              "image_alt": "Anglo-Saxon stone chancel of St Paul’s Church at Jarrow Monastery where Venerable Bede lived and wrote",
+              "caption": "7th-century Anglo-Saxon stonework at St Paul’s Church in Jarrow, Northumbria — home of the scholar-monk Venerable Bede."
+            },
+            {
+              "label": "Franks Casket",
+              "image": "/images/ks2_anglo_saxons_vikings/museum/museum_02_franks_casket_front_panel.jpg",
+              "image_alt": "Front panel of a creamy carved whalebone box under clear museum glass, with a gap where a metal lock once sat at the top centre, rows of sharp runes framing all four edges, a blacksmith at his anvil on the left, and three cloaked gift-bearers below a starburst on the right.",
+              "caption": "The Franks Casket (Carved Whalebone Box) (c. AD 700): A creamy whalebone chest pairing a fierce pagan smith with the Three Wise Men."
+            }
           ]
         }
       ],
@@ -2289,7 +2317,21 @@ window.UNIT_DATA = {
               "story_bridge": "Carved on Lindisfarne soon after the raids, this stone frieze shows real axes and swords with smooth hornless heads."
             }
           ],
-          "pair_bridge": "Terrified monks' chronicle vs Lindisfarne warrior stone"
+          "pair_bridge": "Terrified monks' chronicle vs Lindisfarne warrior stone",
+          "plate_tabs": [
+            {
+              "label": "Lindisfarne",
+              "image": "/images/upgraded/ks2-ancient/asv_l3_blk0_lindisfarne_priory.jpg",
+              "image_alt": "Coastal ruins of Lindisfarne Priory overlooking the North Sea on Holy Island in Northumberland",
+              "caption": "Holy Island at Lindisfarne on the Northumberland coast, where Viking raiders struck the island monastery on 8 June AD 793."
+            },
+            {
+              "label": "Ship Vane",
+              "image": "/images/ks2_anglo_saxons_vikings/museum/museum_03_soderala_ship_weathervane.jpg",
+              "image_alt": "Curved triangular gilt-bronze Viking weathervane mounted on a vertical pole in a dark museum case, topped by a small open-mouthed cast beast on its upper corner, cut through with twisting serpent coils, and pierced with tiny holes along its curved lower rim.",
+              "caption": "Söderala Gilt-Bronze Viking Ship Weathervane (Viking Age, c. AD 1000–1050): A flashing golden dragon vane that helped Viking sailors read the sea wind."
+            }
+          ]
         },
         {
           "act": 2,

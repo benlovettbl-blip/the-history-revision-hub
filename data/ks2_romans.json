@@ -2325,6 +2325,20 @@
               "evidential_move": "Maps Distance And Road Strategy",
               "story_bridge": "While Governor Suetonius marched back from faraway Anglesey along Watling Street, Boudicca's rebels burned Colchester, London, and St Albans."
             }
+          ],
+          "plate_tabs": [
+            {
+              "label": "Roman Gate",
+              "image": "/units/ks2_romans/assets/colchester_balkerne_gate_1876.jpg",
+              "image_alt": "Historic 1876 illustration of the Roman Balkerne Gate masonry ruins at Colchester",
+              "caption": "Historic engraving of the Roman Balkerne Gate at Colchester — where Boudicca's rebel army struck first while Suetonius was in Anglesey."
+            },
+            {
+              "label": "Claudius Head",
+              "image": "/images/ks2_romans/museum/museum_03_claudius_bronze_head_suffolk.jpg",
+              "image_alt": "Weathered dark-brown bronze portrait head mounted on a metal museum post, showing cropped hair, prominent ears, hollow empty eye sockets, and a rough, jagged torn edge across the neck.",
+              "caption": "Severed Bronze Head of Emperor Claudius (1st century AD): Torn from an emperor’s statue and dumped in a Suffolk river during Boudicca’s revolt."
+            }
           ]
         },
         {

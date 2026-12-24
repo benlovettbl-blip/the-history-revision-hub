@@ -1911,7 +1911,21 @@
             ],
             "discussion_prompt": "Was France, the Weimar government, or Versailles most to blame for hyperinflation?"
           },
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Printing banknotes triggered catastrophic <strong>hyperinflation</strong>. A loaf of bread costing 250 marks in January 1923 soared to 200 billion marks by November. Wages were paid twice daily so families could rush to shops before prices doubled again, and children used worthless bundles as building blocks.</p>\n<p><span class=\"para-ref\">[5.2]</span> Middle-class savers and elderly pensioners lost every penny they had worked for, deepening lifelong hatred of the republic. Yet borrowers and large industrialists paid off huge debts in worthless cash. By late 1923, Germany stood on the brink of starvation and total political collapse.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Printing banknotes triggered catastrophic <strong>hyperinflation</strong>. A loaf of bread costing 250 marks in January 1923 soared to 200 billion marks by November. Wages were paid twice daily so families could rush to shops before prices doubled again, and children used worthless bundles as building blocks.</p>\n<p><span class=\"para-ref\">[5.2]</span> Middle-class savers and elderly pensioners lost every penny they had worked for, deepening lifelong hatred of the republic. Yet borrowers and large industrialists paid off huge debts in worthless cash. By late 1923, Germany stood on the brink of starvation and total political collapse.</p>",
+          "plate_tabs": [
+            {
+              "label": "Hyperinflation",
+              "image": "/images/aqa_germany/l03_b4_hyperinflation_children_1923.jpg",
+              "image_alt": "German children playing with stacks of worthless banknotes during the 1923 hyperinflation",
+              "caption": "Children stacking bundles of worthless Weimar banknotes like toy bricks during peak hyperinflation, 1923 (Public Domain)."
+            },
+            {
+              "label": "Notgeld Coin",
+              "image": "/images/weimar_nazi_germany/museum/museum_01_meissen_notgeld_1921.jpg",
+              "image_alt": "Obverse and reverse of a reddish-brown fired stoneware token on a dark speckled ground: one face reads “HOCHBAHN / 40 / HAMBURG” inside a scalloped rim, while the reverse shows a winged child above Meissen’s tiny crossed swords.",
+              "caption": "Meissen Stoneware “Notgeld” 40-Pfennig Coin (1921): Germany’s luxury porcelain kilns fired clay tram coins two years before 1923 hyperinflation."
+            }
+          ]
         }
       ],
       "workbook_stages": [
@@ -3183,7 +3197,21 @@
           "desc": "Free expression fuelled Bauhaus architecture, bold cinema like Metropolis, and lively Berlin nightlife.",
           "connective": "Beneath the neon lights, serious cracks remained.",
           "prose_hash": "d59c1fbe9b",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Free from the Kaiser’s strict censorship, <strong>Golden Twenties</strong> <strong>Weimar culture</strong> dazzled Europe. Architects in the <strong>Bauhaus</strong> movement, led by Walter Gropius, designed bold glass-and-steel buildings, furniture, and public housing. Artists such as Otto Dix and George Grosz painted raw, honest scenes criticising war and greed.</p>\n<p><span class=\"para-ref\">[3.2]</span> German <strong>cinema</strong> boomed with visionary silent films like Fritz Lang’s <em>Metropolis</em> and <em>The Cabinet of Dr Caligari</em>. Berlin’s glittering <strong>nightlife</strong> welcomed jazz bands, cabaret theatres, and newfound freedom for modern women. Yet many traditional Germans viewed this urban modernism as shocking moral decay.</p>"
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Free from the Kaiser’s strict censorship, <strong>Golden Twenties</strong> <strong>Weimar culture</strong> dazzled Europe. Architects in the <strong>Bauhaus</strong> movement, led by Walter Gropius, designed bold glass-and-steel buildings, furniture, and public housing. Artists such as Otto Dix and George Grosz painted raw, honest scenes criticising war and greed.</p>\n<p><span class=\"para-ref\">[3.2]</span> German <strong>cinema</strong> boomed with visionary silent films like Fritz Lang’s <em>Metropolis</em> and <em>The Cabinet of Dr Caligari</em>. Berlin’s glittering <strong>nightlife</strong> welcomed jazz bands, cabaret theatres, and newfound freedom for modern women. Yet many traditional Germans viewed this urban modernism as shocking moral decay.</p>",
+          "plate_tabs": [
+            {
+              "label": "Golden Twenties",
+              "image": "/images/aqa_germany/l04_b4_bauhaus_dessau_gropius.jpg",
+              "image_alt": "Walter Gropius Bauhaus building in Dessau showing glass curtain walls and clean geometric lines",
+              "caption": "Walter Gropius’s Bauhaus building in Dessau (1925–1926), flagship of modernist Weimar design (Public Domain)."
+            },
+            {
+              "label": "1929 3-Mark",
+              "image": "/images/weimar_nazi_germany/museum/museum_02_weimar_constitution_coin_1929.jpg",
+              "image_alt": "Circular silver coin on a plain white background showing a bare right hand raised in a two-fingered oath inside an arch, ringed by “TREUE DER VERFASSUNG” and dated “1919·1929 / 11. AUGUST / G” below.",
+              "caption": "Weimar Constitution 10th-Anniversary 3-Reichsmark Coin (11 August 1929): Two fingers raised in silver—pleading for constitutional loyalty weeks before 1929’s crash."
+            }
+          ]
         },
         {
           "id": "igcse_edexcel_germany_l3_b4",
@@ -5845,7 +5873,21 @@
           "desc": "Modern posters, aeroplane rallies, and emotional oratory pushed the Nazis to 230 seats in July 1932.",
           "connective": "At the same time, street fear pushed wealthy elites rightwards.",
           "prose_hash": "3c21b80662",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Propaganda chief <strong>Joseph Goebbels</strong> turned the Nazis into a modern campaigning machine. Using posters, films, radio, and newspapers, <strong>Nazi propaganda</strong> offered simple, tailored promises: “Work and Bread” for the jobless, strong farms for peasants, and crushed unions for industrialists. Every poster painted Hitler as Germany’s last hope.</p>\n<p><span class=\"para-ref\">[2.2]</span> In the 1932 elections, Hitler flew by aeroplane across Germany delivering up to five dramatic rallies a day. <strong>Hitler’s oratory</strong> combined booming voice, sharp timing, and fierce blame aimed at Versailles, communists, and Jews. Nazi Reichstag seats leaped from 12 in 1928 to 230 in July 1932.</p>"
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Propaganda chief <strong>Joseph Goebbels</strong> turned the Nazis into a modern campaigning machine. Using posters, films, radio, and newspapers, <strong>Nazi propaganda</strong> offered simple, tailored promises: “Work and Bread” for the jobless, strong farms for peasants, and crushed unions for industrialists. Every poster painted Hitler as Germany’s last hope.</p>\n<p><span class=\"para-ref\">[2.2]</span> In the 1932 elections, Hitler flew by aeroplane across Germany delivering up to five dramatic rallies a day. <strong>Hitler’s oratory</strong> combined booming voice, sharp timing, and fierce blame aimed at Versailles, communists, and Jews. Nazi Reichstag seats leaped from 12 in 1928 to 230 in July 1932.</p>",
+          "plate_tabs": [
+            {
+              "label": "Goebbels",
+              "image": "/images/aqa_germany/l06_b2_hitler_goebbels_lustgarten_1932.jpg",
+              "image_alt": "Adolf Hitler speaking through microphones beside Joseph Goebbels at Berlin Lustgarten in April 1932",
+              "caption": "Hitler addressing a mass rally via loudspeakers beside Joseph Goebbels in Berlin’s Lustgarten, April 1932 (Public Domain)."
+            },
+            {
+              "label": "1932 Ballot",
+              "image": "/images/weimar_nazi_germany/museum/museum_03_reichstag_ballot_nov1932.jpg",
+              "image_alt": "Aged cream paper Reichstag election ballot for Württemberg in black Gothic type on a perforated grey museum mount, listing 22 parties down to number 29 with a handwritten “X” marked in circle 2 for the Social Democrats.",
+              "caption": "November 1932 Württemberg Reichstag Election Ballot (6 November 1932): Twenty-two party lists on one ballot—and a voter’s “X” crossed against Hitler in November 1932."
+            }
+          ]
         },
         {
           "id": "igcse_edexcel_germany_l5_b3",
@@ -9888,7 +9930,21 @@
           "desc": "Synagogues burned, shops were wrecked, nearly 100 murdered, and 30,000 Jewish men jailed in concentration camps.",
           "connective": "Persecution also struck other vulnerable minorities inside Germany.",
           "prose_hash": "d287e7307c",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> On 9–10 November 1938, Nazi leaders unleashed <strong>Kristallnacht (November 1938)</strong>—a coordinated nationwide attack on Jewish communities after a diplomat’s murder in Paris. Stormtroopers burned over 1,000 synagogues, smashed roughly 7,500 Jewish shops and homes, and murdered nearly 100 people while police stood aside.</p>\n<p><span class=\"para-ref\">[3.2]</span> Around 30,000 Jewish men were arrested and imprisoned in Dachau, Buchenwald, and Sachsenhausen. Cruelly, the regime fined the Jewish community one billion marks for the damage caused. Kristallnacht marked the grim leap to violent terror, pushing parents to rescue 10,000 children via the Kindertransport to Britain.</p>"
+          "content": "<p><span class=\"para-ref\">[3.1]</span> On 9–10 November 1938, Nazi leaders unleashed <strong>Kristallnacht (November 1938)</strong>—a coordinated nationwide attack on Jewish communities after a diplomat’s murder in Paris. Stormtroopers burned over 1,000 synagogues, smashed roughly 7,500 Jewish shops and homes, and murdered nearly 100 people while police stood aside.</p>\n<p><span class=\"para-ref\">[3.2]</span> Around 30,000 Jewish men were arrested and imprisoned in Dachau, Buchenwald, and Sachsenhausen. Cruelly, the regime fined the Jewish community one billion marks for the damage caused. Kristallnacht marked the grim leap to violent terror, pushing parents to rescue 10,000 children via the Kindertransport to Britain.</p>",
+          "plate_tabs": [
+            {
+              "label": "Kristallnacht",
+              "image": "/images/aqa_germany/l11_src_c_kristallnacht_berlin_1938.jpg",
+              "image_alt": "Shattered glass and wrecked storefront of a Jewish shop in Berlin after Kristallnacht, November 1938",
+              "caption": "Shattered storefront of a Jewish business in Berlin following Kristallnacht, 10 November 1938 (Public Domain)."
+            },
+            {
+              "label": "1939 Passport",
+              "image": "/images/weimar_nazi_germany/museum/museum_06_passport_j_stamp_1939.jpg",
+              "image_alt": "Open German passport booklet on a dark background: the patterned right page reads “DEUTSCHES REICH” above an eagle-and-swastika seal, Stettin police stamp, a large stamped “J” dated “3.4.39” beside “REISEPASS”, and handwritten “Israel” before “Siegfried Jacobsberg”.",
+              "caption": "German ‘J’-Stamped Passport of Siegfried Jacobsberg (3 April 1939): One Stettin police stamp—a giant “J” and forced name “Israel”—marks state exclusion before exile."
+            }
+          ]
         },
         {
           "id": "igcse_edexcel_germany_l8_b4",
@@ -11189,7 +11245,21 @@
           "desc": "HJ drilled boys for warfare while BDM prepared girls for motherhood, blending fun camps with indoctrination.",
           "connective": "When volunteer numbers plateaued, the state made membership law.",
           "prose_hash": "d83d9af1ac",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> Under Reich Youth Leader Baldur von Schirach, most Catholic and Protestant youth groups were closed down or forced into the HJ. Boys aged 14–18 joined the <strong>Hitler Youth (HJ)</strong>, enjoying camping, sports, and hiking—mixed with marching drills, map reading, and rifle practice preparing them as future soldiers.</p>\n<p><span class=\"para-ref\">[1.2]</span> Girls joined the <strong>League of German Girls (BDM)</strong>. Alongside athletics and gymnastics to stay fit, girls trained in cooking, sewing, childcare, and nursing to raise large “Aryan” families. Uniforms blurred class differences, creating exciting teamwork alongside steady political <strong>indoctrination</strong>.</p>"
+          "content": "<p><span class=\"para-ref\">[1.1]</span> Under Reich Youth Leader Baldur von Schirach, most Catholic and Protestant youth groups were closed down or forced into the HJ. Boys aged 14–18 joined the <strong>Hitler Youth (HJ)</strong>, enjoying camping, sports, and hiking—mixed with marching drills, map reading, and rifle practice preparing them as future soldiers.</p>\n<p><span class=\"para-ref\">[1.2]</span> Girls joined the <strong>League of German Girls (BDM)</strong>. Alongside athletics and gymnastics to stay fit, girls trained in cooking, sewing, childcare, and nursing to raise large “Aryan” families. Uniforms blurred class differences, creating exciting teamwork alongside steady political <strong>indoctrination</strong>.</p>",
+          "plate_tabs": [
+            {
+              "label": "Hitler Youth",
+              "image": "/images/aqa_germany/l10_b2_hj_march_camp_1937.jpg",
+              "image_alt": "Uniformed Hitler Youth boys marching off to spring camp in Tübingen in March 1937",
+              "caption": "Tübingen Hitler Youth marching towards spring camp in March 1937 (Public Domain)."
+            },
+            {
+              "label": "1936 Torch",
+              "image": "/images/weimar_nazi_germany/museum/museum_04_olympic_torch_1936.jpg",
+              "image_alt": "Brushed silver-grey steel cylinder and circular burner dish mounted inside a dark crimson museum case, engraved around the top rim “ALS DANK DEM TRÄGER * ORGANISATIONS-KOMITEE FÜR DIE XI. OLYMPIADE BERLIN 1936 *”.",
+              "caption": "1936 Berlin Olympic Krupp Stainless Steel Torch (July–August 1936): Krupp armaments steel disguised as ancient Greek fire for Hitler’s 1936 Olympic stage."
+            }
+          ]
         },
         {
           "id": "igcse_edexcel_germany_l9_b2",
@@ -12639,7 +12709,21 @@
             ],
             "discussion_prompt": "Why did many Germans remember 1933–1939 positively despite longer hours and lost freedom?"
           },
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Comparing <strong>wages versus prices</strong> reveals a mixed verdict on living standards. Steady paychecks obviously felt far better than 1932 unemployment soup queues. Big steel and armaments workers earned overtime bonuses and prized stable family incomes.</p>\n<p><span class=\"para-ref\">[5.2]</span> Yet food prices rose roughly 20 per cent between 1933 and 1939 as imports were restricted for rearmament (“guns before butter”). Basic butter, coffee, and pork grew scarcer while real weekly earnings barely passed 1928 levels. Most workers stayed quieter out of relief at having work, not genuine prosperity.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Comparing <strong>wages versus prices</strong> reveals a mixed verdict on living standards. Steady paychecks obviously felt far better than 1932 unemployment soup queues. Big steel and armaments workers earned overtime bonuses and prized stable family incomes.</p>\n<p><span class=\"para-ref\">[5.2]</span> Yet food prices rose roughly 20 per cent between 1933 and 1939 as imports were restricted for rearmament (“guns before butter”). Basic butter, coffee, and pork grew scarcer while real weekly earnings barely passed 1928 levels. Most workers stayed quieter out of relief at having work, not genuine prosperity.</p>",
+          "plate_tabs": [
+            {
+              "label": "Everyday Life",
+              "image": "/images/aqa_germany/l09_src_b_kdf_wagen_sparkarte_1939.jpg",
+              "image_alt": "German Labour Front KdF-Wagen savings stamp card (Sparkarte), 1938–1939",
+              "caption": "DAF KdF-Wagen savings stamp card (<em>Sparkarte</em>)—millions saved weekly marks for cars halted by war (Public Domain)."
+            },
+            {
+              "label": "WHW Pin Badge",
+              "image": "/images/weimar_nazi_germany/museum/museum_05_whw_fundraising_badge_1935.jpg",
+              "image_alt": "Rectangular silver-framed cream cloth pin badge on dark woven fabric, embroidered with an orange-and-brown smiling jester playing a lute beside cursive red-brown text “Willst Du rechte Freud’ so mildere Anderer Leid!” and dark Gothic “W.H.W. 1935/36”.",
+              "caption": "‘Winterhilfswerk’ (Winter Relief) Embroidered Pin Badge (1935–1936): A cheerful embroidered jester pin that turned winter charity into a coat-lapel loyalty test."
+            }
+          ]
         }
       ],
       "workbook_stages": [

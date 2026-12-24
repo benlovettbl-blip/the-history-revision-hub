@@ -1822,7 +1822,21 @@
           "desc": "To pay striking Ruhr workers without tax income from the valley, Germany printed billions of paper marks.",
           "connective": "Even so, contemporaries fiercely debated whether Versailles was fair.",
           "prose_hash": "e0349e558a",
-          "content": "<p><p><span class=\"para-ref\">[3.1]</span> To pay striking Ruhr workers without tax income from the valley, Germany printed billions of paper marks. Money lost value overnight, causing catastrophic <strong>hyperinflation</strong>. By November 1923, one loaf of bread cost 200 billion marks, and families pushed wheelbarrows of cash to buy food.</p></p>\n<p><p><span class=\"para-ref\">[3.2]</span> The <strong>social</strong> shock hit ordinary people unevenly. Middle-class savers and pensioners watched lifetime savings vanish completely, deepening bitterness toward Weimar democracy. By contrast, businessmen with large loans cleared their debts cheaply. Gustav Stresemann, who became Chancellor in August 1923, called off passive resistance in September and introduced the Rentenmark in November.</p></p>"
+          "content": "<p><p><span class=\"para-ref\">[3.1]</span> To pay striking Ruhr workers without tax income from the valley, Germany printed billions of paper marks. Money lost value overnight, causing catastrophic <strong>hyperinflation</strong>. By November 1923, one loaf of bread cost 200 billion marks, and families pushed wheelbarrows of cash to buy food.</p></p>\n<p><p><span class=\"para-ref\">[3.2]</span> The <strong>social</strong> shock hit ordinary people unevenly. Middle-class savers and pensioners watched lifetime savings vanish completely, deepening bitterness toward Weimar democracy. By contrast, businessmen with large loans cleared their debts cheaply. Gustav Stresemann, who became Chancellor in August 1923, called off passive resistance in September and introduced the Rentenmark in November.</p></p>",
+          "plate_tabs": [
+            {
+              "label": "Hyperinflation",
+              "image": "/images/aqa_conflict_interwar/l04_b2_danzig_free_city_1920.jpg",
+              "image_alt": "Archival postcard view of the Free City of Danzig port and city street c.1920",
+              "caption": "Danzig became a League-run Free City in 1919—one example of economic and territorial friction inside post-war Germany (Public Domain)."
+            },
+            {
+              "label": "1919 Notgeld",
+              "image": "/images/great_war_part2/museum/gw2_museum_05_wittlich_notgeld_1919.jpg",
+              "image_alt": "Front and back scan of a 1919 German 50-Pfennig Notgeld note on black, showing blackletter text dated Wittlich den 15. Sept. 1919, red serial C 003967, twin-key district arms, and a reverse engraving of Manderscheid castle ruins framed by vines and wildlife.",
+              "caption": "Kreis Wittlich 50-Pfennig “Notgeld” Emergency Note (15 September 1919): Three months after Versailles, Rhineland towns printed emergency cash to survive coin shortages."
+            }
+          ]
         },
         {
           "id": "cie_20c_core_l2_b4",
@@ -7251,7 +7265,21 @@
             ],
             "discussion_prompt": "Did the Munich Agreement buy Britain essential time to rearm, or make the Nazi–Soviet Pact and war inevitable?",
             "prose_hash": "122d9fca73bc"
-          }
+          },
+          "plate_tabs": [
+            {
+              "label": "Poland 1939",
+              "image": "/images/aqa_conflict_interwar/l12_b3_invasion_of_poland_1939.jpg",
+              "image_alt": "German soldiers breaking down a Polish border barrier on 1 September 1939",
+              "caption": "German troops dismantling a border post during the invasion of Poland, 1 September 1939 (Bundesarchiv, CC BY-SA)."
+            },
+            {
+              "label": "ARP Rattle",
+              "image": "/images/interwar_ww2/museum_02_arp_gas_rattle_iwm.jpg",
+              "image_alt": "Black-and-white 1941 photograph showing a Civil Defence warden’s shiny gas-proof gauntlet holding a slatted wooden gas-warning rattle upright.",
+              "caption": "British ARP Warden’s Wooden Gas-Warning Rattle (1938–1941): A gloved warden’s wooden clacker poised for a poison gas raid that never came."
+            }
+          ]
         }
       ],
       "workbook_stages": [
@@ -9852,7 +9880,21 @@
           "desc": "Truman faced a stark choice: abandon Berlin or push tanks down blocked highways and risk war.",
           "connective": "The blockade cemented permanent division across Europe.",
           "prose_hash": "4620088aed",
-          "content": "<p><p><span class=\"para-ref\">[3.1]</span> Truman faced a stark choice: abandon Berlin or push tanks down blocked highways and risk war. Instead, US and British planes launched the <strong>Berlin Airlift</strong>. Around the clock for 324 days, cargo aircraft landed every ninety seconds at Tempelhof and Gatow airports.</p></p>\n<p><p><span class=\"para-ref\">[3.2]</span> Pilots flew over 2.3 million tons of coal, food, and medicine—while crews even dropped tiny parachutes of chocolate for children. Stalin refused to shoot Western planes down, fearing nuclear retaliation. Humiliated, he lifted the blockade on 12 May 1949.</p></p>"
+          "content": "<p><p><span class=\"para-ref\">[3.1]</span> Truman faced a stark choice: abandon Berlin or push tanks down blocked highways and risk war. Instead, US and British planes launched the <strong>Berlin Airlift</strong>. Around the clock for 324 days, cargo aircraft landed every ninety seconds at Tempelhof and Gatow airports.</p></p>\n<p><p><span class=\"para-ref\">[3.2]</span> Pilots flew over 2.3 million tons of coal, food, and medicine—while crews even dropped tiny parachutes of chocolate for children. Stalin refused to shoot Western planes down, fearing nuclear retaliation. Humiliated, he lifted the blockade on 12 May 1949.</p></p>",
+          "plate_tabs": [
+            {
+              "label": "Berlin Airlift",
+              "image": "/images/aqa_cold_war/l04_b2_c54_skymaster_unloading_1948.jpg",
+              "image_alt": "Cargo crews unloading flour and supplies from a US C-54 aircraft during the Berlin Airlift",
+              "caption": "US and German crews unloading flour bags from a C-54 Skymaster in West Berlin during the 1948–49 Airlift (US Air Force, Public Domain)."
+            },
+            {
+              "label": "CARE Parcel",
+              "image": "/images/cold_war/museum/museum_01b_care_package.jpg",
+              "image_alt": "Weathered brown corrugated cardboard carton stamped “GR. WT. 30 LBS.”, “.813 CU. FT.”, “CARE* UNITED STATES OF AMERICA”, and “2-10E”, resting on a white museum plinth with torn packing-tape marks.",
+              "caption": "30lb U.S. CARE Relief Parcel (1948–1962): Thirty pounds of tinned meat, coffee, and soap—turning kitchen groceries into Cold War containment."
+            }
+          ]
         },
         {
           "id": "cie_20c_core_l8_b4",
@@ -11210,7 +11252,21 @@
           "desc": "On 14 October 1962, a U-2 spy plane photographed Soviet missiles in Cuba, triggering the Cuban Missile Crisis.",
           "connective": "Both leaders rushed to build safer links afterward.",
           "prose_hash": "1af2c30bb6",
-          "content": "<p><p><span class=\"para-ref\">[4.1]</span> On 14 October 1962, a U-2 spy plane photographed <strong>Soviet missiles</strong> in Cuba, triggering the Cuban Missile Crisis. Rejecting air strikes that risked immediate nuclear war, <strong>Kennedy’s blockade</strong> (officially a quarantine) surrounded Cuba with US warships.</p></p>\n<p><p><span class=\"para-ref\">[4.2]</span> During thirteen tense days, Soviet ships approached the line before turning back. Submarine officer Vasili Arkhipov even refused to launch a nuclear torpedo. Quietly, Khrushchev offered to remove missiles in exchange for a public US pledge not to invade Cuba—and a secret promise to remove US missiles from Turkey.</p></p>"
+          "content": "<p><p><span class=\"para-ref\">[4.1]</span> On 14 October 1962, a U-2 spy plane photographed <strong>Soviet missiles</strong> in Cuba, triggering the Cuban Missile Crisis. Rejecting air strikes that risked immediate nuclear war, <strong>Kennedy’s blockade</strong> (officially a quarantine) surrounded Cuba with US warships.</p></p>\n<p><p><span class=\"para-ref\">[4.2]</span> During thirteen tense days, Soviet ships approached the line before turning back. Submarine officer Vasili Arkhipov even refused to launch a nuclear torpedo. Quietly, Khrushchev offered to remove missiles in exchange for a public US pledge not to invade Cuba—and a secret promise to remove US missiles from Turkey.</p></p>",
+          "plate_tabs": [
+            {
+              "label": "Soviet Missiles",
+              "image": "/images/aqa_cold_war/l10_b3_u2_san_cristobal_1962.jpg",
+              "image_alt": "Annotated US U-2 reconnaissance photograph of Soviet missile launchers at San Cristobal, Cuba, 14 October 1962",
+              "caption": "U-2 reconnaissance photograph of San Cristóbal missile site, 14 October 1962, which triggered the Thirteen Days (CIA/NARA, Public Domain)."
+            },
+            {
+              "label": "Shelter Sign",
+              "image": "/images/cold_war/museum/museum_02_fallout_shelter_sign.jpg",
+              "image_alt": "Rectangular mustard-yellow and brushed-silver metal sign bolted onto dark brown brickwork, showing three yellow triangles inside a white circle with a blank “CAPACITY” disc above bold lettering reading “FALLOUT SHELTER”.",
+              "caption": "U.S. Civil Defense Fallout Shelter Sign (1961–1962): Three yellow triangles bolted onto brick—bringing October 1962 nuclear dread onto ordinary American streets."
+            }
+          ]
         },
         {
           "id": "cie_20c_core_l9_b5",
@@ -12508,7 +12564,21 @@
           "desc": "Communist Vietcong fighters avoided open battles against superior US firepower.",
           "connective": "One dramatic 1968 assault shocked millions watching TV in America.",
           "prose_hash": "948addead1",
-          "content": "<p><p><span class=\"para-ref\">[2.1]</span> Communist Vietcong fighters avoided open battles against superior US firepower. Instead, they mastered guerrilla warfare <strong>tactics</strong>: ambushes, booby traps, vanishing into villages, and hidden networks like the Củ Chi tunnels, supplied tirelessly along the Ho Chi Minh Trail.</p></p>\n<p><p><span class=\"para-ref\">[2.2]</span> America relied on massive <strong>US technology</strong>: Operation Rolling Thunder bombing, napalm, chemical Agent Orange defoliant, Huey helicopters, and search-and-destroy raids. Yet heavy firepower killed civilians, wrecked farms, and drove angry villagers straight toward the Vietcong instead of winning hearts and minds.</p></p>"
+          "content": "<p><p><span class=\"para-ref\">[2.1]</span> Communist Vietcong fighters avoided open battles against superior US firepower. Instead, they mastered guerrilla warfare <strong>tactics</strong>: ambushes, booby traps, vanishing into villages, and hidden networks like the Củ Chi tunnels, supplied tirelessly along the Ho Chi Minh Trail.</p></p>\n<p><p><span class=\"para-ref\">[2.2]</span> America relied on massive <strong>US technology</strong>: Operation Rolling Thunder bombing, napalm, chemical Agent Orange defoliant, Huey helicopters, and search-and-destroy raids. Yet heavy firepower killed civilians, wrecked farms, and drove angry villagers straight toward the Vietcong instead of winning hearts and minds.</p></p>",
+          "plate_tabs": [
+            {
+              "label": "Vietnam War",
+              "image": "/images/aqa_conflict_asia/l07_b1_cu_chi_tunnel_1967.jpg",
+              "image_alt": "US soldier inspecting a camouflaged entrance to the underground Cu Chi tunnel network in 1967",
+              "caption": "Camouflaged tunnel entrance during Operation Cedar Falls, 1967—symbolising how guerrilla fighters nullified US firepower (US Army, Public Domain)."
+            },
+            {
+              "label": "Vietnam Sandals",
+              "image": "/images/cold_war/museum/museum_03_ho_chi_minh_sandals.jpg",
+              "image_alt": "Pair of dark grey-black rubber sandals with diagonal grooved soles, frayed canvas sole edges, and wide crossed rubber straps resting on a terracotta display plinth above a trilingual museum card reading “Ho Chi Minh’s rubber sandals”.",
+              "caption": "Rubber-Tyre Ho Chi Minh Sandals (c. 1966): Knife-carved from scrap lorry and aircraft tyres to outlast heavy boots in monsoon jungle."
+            }
+          ]
         },
         {
           "id": "cie_20c_core_l10_b3",
@@ -15214,7 +15284,21 @@
           "desc": "Hungary opened its Austrian border in May 1989, letting thousands of East Germans escape west.",
           "connective": "Finally, weigh Gorbachev’s personal role against deeper pressures.",
           "prose_hash": "90f2e12f06",
-          "content": "<p>[4.1] When Hungary snipped open its Austrian border fence in May 1989, thousands of East German holidaymakers poured west into freedom. Giant peaceful Monday rallies soon filled Leipzig and Berlin demanding reform. On 9 November 1989, spokesman Günter Schabowski mistakenly announced immediate border openings live on television.</p><p>[4.2] Joyful crowds overwhelmed checkpoints, triggering the historic <strong>fall of the Berlin Wall</strong>. Within weeks, Czechoslovakia’s peaceful Velvet Revolution and Bulgaria’s transition swept away hardliners, while Romania’s dictator fell violently. In one stunning year, forty years of Soviet control across Eastern Europe vanished completely.</p>"
+          "content": "<p>[4.1] When Hungary snipped open its Austrian border fence in May 1989, thousands of East German holidaymakers poured west into freedom. Giant peaceful Monday rallies soon filled Leipzig and Berlin demanding reform. On 9 November 1989, spokesman Günter Schabowski mistakenly announced immediate border openings live on television.</p><p>[4.2] Joyful crowds overwhelmed checkpoints, triggering the historic <strong>fall of the Berlin Wall</strong>. Within weeks, Czechoslovakia’s peaceful Velvet Revolution and Bulgaria’s transition swept away hardliners, while Romania’s dictator fell violently. In one stunning year, forty years of Soviet control across Eastern Europe vanished completely.</p>",
+          "plate_tabs": [
+            {
+              "label": "Wall Falls",
+              "image": "/images/cold_war/berlin_wall_fall_1989.jpg",
+              "image_alt": "Crowds standing joyfully atop the Berlin Wall in front of the Brandenburg Gate in November 1989",
+              "caption": "Crowds cheering atop the Berlin Wall before the Brandenburg Gate, November 1989 (Public Domain)."
+            },
+            {
+              "label": "Berlin Wall",
+              "image": "/images/cold_war/museum/museum_05_berlin_wall_segment.jpg",
+              "image_alt": "Two tall weathered concrete Berlin Wall segments standing side by side on green grass outside a curved glass building at NATO Headquarters, showing two lifting holes near the top, bright red and green graffiti on the right slab, and faded green lettering on the left slab.",
+              "caption": "Graffiti-Painted Berlin Wall Concrete Slabs (Pre-Nov 1989): Two chipped concrete slabs standing on NATO grass—remembering forty years of divided Berlin."
+            }
+          ]
         },
         {
           "id": "cie_20c_core_l12_b5",

@@ -588,7 +588,10 @@ const unitData = {
             "prose_hash": "09ba6267f6d3"
           },
           "content": "<p><span class=\"para-ref\">[4.1]</span> Becoming one of England’s licensed <strong>medieval doctors</strong> took seven to ten years at Oxford, Cambridge, Paris, or Bologna. Students memorised Latin translations of Hippocrates, Galen, and Islamic scholars, with almost no hands-on practice. In rare dissections, a barber cut the corpse while the professor read Galen aloud from a high desk.</p>\n<p><span class=\"para-ref\">[4.2]</span> Fewer than a hundred university physicians practised in England, so only royalty and rich nobles afforded their fees. At the bedside, physicians rarely touched wounds. Instead, they held glass urine flasks to the light against a <strong>urine chart</strong>, felt the pulse, and checked astrology tables before ordering a humoral cure.</p>",
-          "pair_bridge": "Reverent uroscopy woodcut vs Chaucer's satirical portrait"
+          "pair_bridge": "Reverent uroscopy woodcut vs Chaucer's satirical portrait",
+          "image": "/images/edexcel_medicine/museum/museum_01_gothic_brass_mortar_1451.jpg",
+          "image_alt": "Heavy cast brass apothecary mortar with two rope-twisted square handles, studded flared base, and twin pointed Gothic arches framing the Virgin and Child beside a haloed saint holding a crozier.",
+          "caption": "Late Medieval Gothic Brass Apothecary Mortar (c. 1451): Heavy brass handles meet Gothic saints: how medieval apothecaries blended prayer with herbal remedies."
         },
         {
           "id": "aqa_health_people_l1_b5",
@@ -7580,7 +7583,21 @@ const unitData = {
           "image": "/images/aqa_health_people/l06_b2_jan_steen_quack.jpg",
           "image_alt": "Seventeenth-century oil painting The Quack by Jan Steen showing a theatrical charlatan performing in a town square surrounded by amused and gullible onlookers",
           "caption": "Jan Steen, The Quack (c. 1650–1660), mocking travelling charlatans who sold fake cure-alls to crowds in busy market squares (Public Domain).",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> As British towns expanded, a flashy and risky trade boomed: <strong>quackery</strong>. Untrained \"quacks\" climbed fairground stages promising miracle cures for gout or baldness. With qualified doctors costly and no law banning branded fake bottles, desperate poor and middling shoppers let market sellers trade cheap alcohol and opium tonics.</p>\n<p><span class=\"para-ref\">[2.2]</span> Rapidly growing newspapers filled back pages with adverts for <strong>patent medicines</strong> like <em>Daffy’s Elixir</em>, <em>Turlington’s Balsam</em>, and <em>Dr James’s Fever Powder</em>. Most bottles hid coloured water, alcohol, or opium. Opium numbed pain briefly so buyers trusted the bottle, yet hidden mercury often poisoned patients slowly.</p>"
+          "content": "<p><span class=\"para-ref\">[2.1]</span> As British towns expanded, a flashy and risky trade boomed: <strong>quackery</strong>. Untrained \"quacks\" climbed fairground stages promising miracle cures for gout or baldness. With qualified doctors costly and no law banning branded fake bottles, desperate poor and middling shoppers let market sellers trade cheap alcohol and opium tonics.</p>\n<p><span class=\"para-ref\">[2.2]</span> Rapidly growing newspapers filled back pages with adverts for <strong>patent medicines</strong> like <em>Daffy’s Elixir</em>, <em>Turlington’s Balsam</em>, and <em>Dr James’s Fever Powder</em>. Most bottles hid coloured water, alcohol, or opium. Opium numbed pain briefly so buyers trusted the bottle, yet hidden mercury often poisoned patients slowly.</p>",
+          "plate_tabs": [
+            {
+              "label": "Quackery",
+              "image": "/images/aqa_health_people/l06_b2_jan_steen_quack.jpg",
+              "image_alt": "Seventeenth-century oil painting The Quack by Jan Steen showing a theatrical charlatan performing in a town square surrounded by amused and gullible onlookers",
+              "caption": "Jan Steen, The Quack (c. 1650–1660), mocking travelling charlatans who sold fake cure-alls to crowds in busy market squares (Public Domain)."
+            },
+            {
+              "label": "Poppy Drug Jar",
+              "image": "/images/edexcel_medicine/museum/museum_02_english_delftware_poppy_jar.jpg",
+              "image_alt": "White crazed English delftware apothecary jar painted in cobalt blue with a bird, fruit basket, winged cherub head, and a ribbon reading C:PAP:ERR.",
+              "caption": "English Delftware Drug Jar for Poppy Conserve (“C:PAP:ERR”) (c. 1670–1740): Coded Latin letters on blue-and-white pottery: what “C:PAP:ERR” hid on Restoration shelves."
+            }
+          ]
         },
         {
           "id": "aqa_health_people_l6_b3",
@@ -11758,7 +11775,21 @@ const unitData = {
           "image": "/images/aqa_health_people/l09_b1_robert_liston.jpg",
           "image_alt": "Oil portrait of nineteenth-century Scottish surgeon Robert Liston",
           "caption": "Scottish surgeon Robert Liston (1794–1847), famous for ultra-fast amputations and Britain’s first public operation using ether in December 1846 (Wellcome Collection, CC BY 4.0).",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> In 1800, surgery remained a grim race against three killers: pain, blood loss, and infection. Scottish speed-surgeon <strong>Robert Liston</strong> could saw off a leg in under thirty seconds while assistants pinned down screaming patients. In 1799, chemist Humphry Davy noted that nitrous oxide (\"laughing gas\") dulled toothache, yet proved too weak for amputations.</p>\n<p><span class=\"para-ref\">[1.2]</span> Help arrived from America in 1846 through <strong>ether</strong>. In December 1846, Liston performed Britain’s first public operation using ether in London, praising the \"Yankee dodge.\" However, ether carried real dangers: its harsh fumes irritated lungs, caused violent vomiting, and risked exploding near the open candles and gas lamps lighting Victorian operating theatres.</p>"
+          "content": "<p><span class=\"para-ref\">[1.1]</span> In 1800, surgery remained a grim race against three killers: pain, blood loss, and infection. Scottish speed-surgeon <strong>Robert Liston</strong> could saw off a leg in under thirty seconds while assistants pinned down screaming patients. In 1799, chemist Humphry Davy noted that nitrous oxide (\"laughing gas\") dulled toothache, yet proved too weak for amputations.</p>\n<p><span class=\"para-ref\">[1.2]</span> Help arrived from America in 1846 through <strong>ether</strong>. In December 1846, Liston performed Britain’s first public operation using ether in London, praising the \"Yankee dodge.\" However, ether carried real dangers: its harsh fumes irritated lungs, caused violent vomiting, and risked exploding near the open candles and gas lamps lighting Victorian operating theatres.</p>",
+          "plate_tabs": [
+            {
+              "label": "19thC Surgery",
+              "image": "/images/aqa_health_people/l09_b1_robert_liston.jpg",
+              "image_alt": "Oil portrait of nineteenth-century Scottish surgeon Robert Liston",
+              "caption": "Scottish surgeon Robert Liston (1794–1847), famous for ultra-fast amputations and Britain’s first public operation using ether in December 1846 (Wellcome Collection, CC BY 4.0)."
+            },
+            {
+              "label": "Stethoscope",
+              "image": "/images/edexcel_medicine/museum/museum_03_laennec_wooden_stethoscope.jpg",
+              "image_alt": "Three-section turned brown hardwood monaural stethoscope with raised joint rings and a flat ear disc pierced by a single metal-lined central hole.",
+              "caption": "Laennec-Type Turned Wooden Monaural Stethoscope (1851–1900): A hollow stick of turned wood that let Victorian doctors hear inside living lungs."
+            }
+          ]
         },
         {
           "id": "aqa_health_people_l9_b2",
@@ -16059,7 +16090,10 @@ const unitData = {
             "placement": "post_stage_5",
             "prose_hash": "1d44db2245af"
           },
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Together, Disraeli’s 1875 laws marked the decisive <strong>end of laissez-faire</strong> in public health. Parliament accepted that protecting citizens from deadly disease mattered more than landlords’ freedom to rent slums or dodge rates. Over twenty-five years, councils built reservoirs, piped clean water into poor streets, paved alleys, and replaced overflowing cesspits with flushed sewers.</p>\n<p><span class=\"para-ref\">[5.2]</span> Results were dramatic. Cholera vanished from Britain permanently, typhoid and scarlet fever fell fast, and average life expectancy climbed from forty in 1850 to nearly fifty by 1900. Yet clean streets could not solve poverty, hunger, or high medical bills—setting the stage for twentieth-century social surveys, Liberal reforms, and the NHS.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Together, Disraeli’s 1875 laws marked the decisive <strong>end of laissez-faire</strong> in public health. Parliament accepted that protecting citizens from deadly disease mattered more than landlords’ freedom to rent slums or dodge rates. Over twenty-five years, councils built reservoirs, piped clean water into poor streets, paved alleys, and replaced overflowing cesspits with flushed sewers.</p>\n<p><span class=\"para-ref\">[5.2]</span> Results were dramatic. Cholera vanished from Britain permanently, typhoid and scarlet fever fell fast, and average life expectancy climbed from forty in 1850 to nearly fifty by 1900. Yet clean streets could not solve poverty, hunger, or high medical bills—setting the stage for twentieth-century social surveys, Liberal reforms, and the NHS.</p>",
+          "image": "/images/water_and_sanitation/museum_06_chamberland_water_filter_wellcome.jpg",
+          "image_alt": "Tall glazed stoneware Pasteur-Chamberland water filter cylinder with white relief plaque reading PASTEUR (CHAMBERLAND) FILTER and 147 HOUNDSDITCH LONDON.",
+          "caption": "Pasteur–Chamberland Glazed Stoneware Water Filter (J. Defries & Sons, London) (c. 1884–1895): Pasteur’s French lab science turned into a Victorian kitchen water jar."
         }
       ],
       "workbook_stages": [
@@ -17474,7 +17508,21 @@ const unitData = {
           "image": "/images/aqa_health_people/l13_b3_penicillin_ww2_poster.jpg",
           "image_alt": "Second World War Allied poster titled Penicillin Saves Soldiers Lives showing a wounded soldier alongside industrial production messaging",
           "caption": "Second World War Allied campaign poster celebrating penicillin’s life-saving impact on battlefield wounds (Wellcome Collection, Public Domain).",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Bombed by Nazi raids in July 1941, Britain lacked spare factories, so Florey flew to America. After the USA entered the Second World War in December 1941, curing wound gangrene became urgent. Washington offered $80 million in interest-free loans to firms like Pfizer, Merck, and Squibb to drive <strong>US wartime mass production</strong>.</p>\n<p><span class=\"para-ref\">[3.2]</span> US engineers built deep fermentation vats, fed mould corn liquid, and found a richer strain on a rotten melon. By June 1944, medics carried <strong>2.3 million doses</strong> onto D-Day beaches, saving roughly 15% of wounded troops. In 1945 Fleming, Florey, and Chain shared the Nobel Prize, refusing patents so penicillin would belong to humanity.</p>"
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Bombed by Nazi raids in July 1941, Britain lacked spare factories, so Florey flew to America. After the USA entered the Second World War in December 1941, curing wound gangrene became urgent. Washington offered $80 million in interest-free loans to firms like Pfizer, Merck, and Squibb to drive <strong>US wartime mass production</strong>.</p>\n<p><span class=\"para-ref\">[3.2]</span> US engineers built deep fermentation vats, fed mould corn liquid, and found a richer strain on a rotten melon. By June 1944, medics carried <strong>2.3 million doses</strong> onto D-Day beaches, saving roughly 15% of wounded troops. In 1945 Fleming, Florey, and Chain shared the Nobel Prize, refusing patents so penicillin would belong to humanity.</p>",
+          "plate_tabs": [
+            {
+              "label": "US Production",
+              "image": "/images/aqa_health_people/l13_b3_penicillin_ww2_poster.jpg",
+              "image_alt": "Second World War Allied poster titled Penicillin Saves Soldiers Lives showing a wounded soldier alongside industrial production messaging",
+              "caption": "Second World War Allied campaign poster celebrating penicillin’s life-saving impact on battlefield wounds (Wellcome Collection, Public Domain)."
+            },
+            {
+              "label": "Penicillin",
+              "image": "/images/edexcel_medicine/museum/museum_05_british_standard_penicillin_phial.jpg",
+              "image_alt": "Flame-sealed glass ampoule holding white powder tagged No. 43 Issued 27.4.46 by the Medical Research Council at 1600 International Units per milligram, beside its brown cardboard mailing tube.",
+              "caption": "Medical Research Council British Standard Penicillin Ampoule (27 April 1946): Hand-dated “27.4.46”: the 30 mg powder standard that kept global penicillin doses reliable."
+            }
+          ]
         },
         {
           "id": "aqa_health_people_l13_b4",
@@ -21675,7 +21723,21 @@ const unitData = {
           "image_alt": "1948 official UK Ministry of Health leaflet delivered to every British household titled The New National Health Service explaining free medical care from 5 July 1948",
           "caption": "Official 1948 leaflet sent to every British home explaining that the new NHS was free to all regardless of income—not charity, but a citizen’s right (Crown Copyright / OGL).",
           "content": "<p><span class=\"para-ref\">[2.1]</span> The immediate <strong>impact of the NHS</strong> transformed lives, especially for working-class women and children ignored in 1911. Millions visited doctors, dentists, and opticians for the first time. In year one, the NHS issued five million pairs of spectacles, 8.5 million dental treatments, and 187 million prescriptions, later recruiting Caribbean Windrush nurses.</p>\n<p><span class=\"para-ref\">[2.2]</span> Free maternity care, vaccines, and antibiotics pushed maternal and infant deaths down sharply, lifting British life expectancy from sixty-six in 1948 to over eighty today. However, soaring demand smashed government budgets instantly. In 1951 ministers added small charges for dentures and spectacles, then prescriptions in 1952, prompting Bevan to resign.</p>",
-          "pair_bridge": "Five million free spectacles vs early BMA opposition"
+          "pair_bridge": "Five million free spectacles vs early BMA opposition",
+          "plate_tabs": [
+            {
+              "label": "NHS Impact",
+              "image": "/images/aqa_health_people/l16_b2_nhs_household_leaflet_1948.jpg",
+              "image_alt": "1948 official UK Ministry of Health leaflet delivered to every British household titled The New National Health Service explaining free medical care from 5 July 1948",
+              "caption": "Official 1948 leaflet sent to every British home explaining that the new NHS was free to all regardless of income—not charity, but a citizen’s right (Crown Copyright / OGL)."
+            },
+            {
+              "label": "NHS Spectacles",
+              "image": "/images/edexcel_medicine/museum/museum_06_nhs_coil_spring_spectacles.jpg",
+              "image_alt": "Translucent pale-pink plastic NHS spectacles with rounded oval clear lenses, simple metal hinges, and slender arms ending in curved metal wire earhooks.",
+              "caption": "National Health Service (NHS) Issue Coil-Spring Spectacles (1950s (following July 1948 NHS launch)): Plain pink NHS utility frames that exposed centuries of neglected eyesight—and triggered 1951 charges."
+            }
+          ]
         },
         {
           "id": "aqa_health_people_l16_b3",

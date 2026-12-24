@@ -4550,7 +4550,21 @@
           "desc": "Truman knew soldiers alone could not defeat communism when Western Europe lay hungry and broke.",
           "connective": "Tensions soon deepened further.",
           "prose_hash": "49aaa08eff",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Truman knew soldiers alone could not defeat communism when Western Europe lay hungry and broke. In 1947, rationing, coal shortages, and bombed railways left millions unemployed in France and Italy, where powerful local communist parties topped opinion polls. US Secretary of State George Marshall warned that \"starvation and chaos\" invited Soviet takeover.</p>\n<p><span class=\"para-ref\">[3.2]</span> In June <strong>1947</strong>, the United States announced <strong>the Marshall Plan</strong>—providing $13.3 billion in grants, machinery, tractors, and food to sixteen Western European states over four years. Britain, France, Italy, and West Germany boomed rapidly, slashing communist electoral appeal while giving American factories wealthy European customers.</p>"
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Truman knew soldiers alone could not defeat communism when Western Europe lay hungry and broke. In 1947, rationing, coal shortages, and bombed railways left millions unemployed in France and Italy, where powerful local communist parties topped opinion polls. US Secretary of State George Marshall warned that \"starvation and chaos\" invited Soviet takeover.</p>\n<p><span class=\"para-ref\">[3.2]</span> In June <strong>1947</strong>, the United States announced <strong>the Marshall Plan</strong>—providing $13.3 billion in grants, machinery, tractors, and food to sixteen Western European states over four years. Britain, France, Italy, and West Germany boomed rapidly, slashing communist electoral appeal while giving American factories wealthy European customers.</p>",
+          "plate_tabs": [
+            {
+              "label": "Marshall Plan",
+              "image": "/images/aqa_cold_war/l03_b3_marshall_plan_aid_1948.jpg",
+              "image_alt": "August 1953 Bundesarchiv photograph of a wooden Marshall Plan billboard reading Hier hilft der Marshallplan beside a coal heap, woman and child, and Ruhr factory chimneys",
+              "caption": "Roadside Marshall Plan billboard in Recklinghausen, western Germany (August 1953) highlighting US recovery aid in front of Ruhr factory chimneys (Bundesarchiv, Bild 183-20671-0013 / CC BY-SA 3.0 DE)."
+            },
+            {
+              "label": "CARE Parcel",
+              "image": "/images/cold_war/museum/museum_01b_care_package.jpg",
+              "image_alt": "Weathered brown corrugated cardboard carton stamped “GR. WT. 30 LBS.”, “.813 CU. FT.”, “CARE* UNITED STATES OF AMERICA”, and “2-10E”, resting on a white museum plinth with torn packing-tape marks.",
+              "caption": "30lb U.S. CARE Relief Parcel (1948–1962): Thirty pounds of tinned meat, coffee, and soap—turning kitchen groceries into Cold War containment."
+            }
+          ]
         },
         {
           "id": "igcse_edexcel_cold_war_l4_b4",
@@ -7263,7 +7277,21 @@
             "discussion_prompt": "Did the 1955 Geneva Summit show genuine trust or just fear of hydrogen bombs?",
             "prose_hash": "eb4a8f002220"
           },
-          "content": "<p>[3.1] Stalin’s death in March 1953 opened brief hopes of thawing rivalry. Emerging leader <strong>Nikita Khrushchev</strong> promoted <strong>peaceful coexistence</strong>—arguing communism and capitalism could compete economically without suicidal nuclear war. In 1955, superpowers agreed the neutral <strong>Austrian State Treaty</strong> and met cordially at the <strong>Geneva Summit</strong> for the first Big Four talks since Potsdam.</p><p>[3.2] Yet suspicion stayed sharp. President Dwight Eisenhower and John Foster Dulles backed a hardline <strong>New Look</strong> strategy promising <strong>Massive Retaliation</strong>. They used cheaper nuclear threats to deter Soviet advances instead of matching huge armies.</p>"
+          "content": "<p>[3.1] Stalin’s death in March 1953 opened brief hopes of thawing rivalry. Emerging leader <strong>Nikita Khrushchev</strong> promoted <strong>peaceful coexistence</strong>—arguing communism and capitalism could compete economically without suicidal nuclear war. In 1955, superpowers agreed the neutral <strong>Austrian State Treaty</strong> and met cordially at the <strong>Geneva Summit</strong> for the first Big Four talks since Potsdam.</p><p>[3.2] Yet suspicion stayed sharp. President Dwight Eisenhower and John Foster Dulles backed a hardline <strong>New Look</strong> strategy promising <strong>Massive Retaliation</strong>. They used cheaper nuclear threats to deter Soviet advances instead of matching huge armies.</p>",
+          "plate_tabs": [
+            {
+              "label": "ICBMs",
+              "image": "/images/aqa_cold_war/l07_b3_polaris_missile_launch.jpg",
+              "image_alt": "A Polaris submarine-launched ballistic missile breaking the ocean surface during a test launch.",
+              "caption": "A US Polaris missile launch illustrating nuclear submarine deterrence and MAD (Public Domain)."
+            },
+            {
+              "label": "Shelter Sign",
+              "image": "/images/cold_war/museum/museum_02_fallout_shelter_sign.jpg",
+              "image_alt": "Rectangular mustard-yellow and brushed-silver metal sign bolted onto dark brown brickwork, showing three yellow triangles inside a white circle with a blank “CAPACITY” disc above bold lettering reading “FALLOUT SHELTER”.",
+              "caption": "U.S. Civil Defense Fallout Shelter Sign (1961–1962): Three yellow triangles bolted onto brick—bringing October 1962 nuclear dread onto ordinary American streets."
+            }
+          ]
         },
         {
           "id": "igcse_edexcel_cold_war_l6_b4",
@@ -9949,7 +9977,21 @@
           "desc": "After 40,000 fled in twelve days of August 1961, Ulbricht begged Khrushchev to act.",
           "connective": "Tensions soon deepened further.",
           "prose_hash": "5442db7a4b",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> After 40,000 fled in twelve days of August 1961, Ulbricht begged Khrushchev to act. Both gambled that sealing East Berlin, sparing West Berlin itself, would stop the flight without war. Past midnight on 13 August 1961, searchlights flickered on. East German troops began the <strong>construction of the Berlin Wall</strong>, raising wire, concrete slabs, towers, and a mined \"Death Strip\".</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> On 27 October 1961 at Checkpoint Charlie, US and Soviet tanks glared 100 metres apart until quiet talks pulled them back. Yet borders turned deadly: guards shot 18-year-old bricklayer Peter Fechter in August 1962, leaving him bleeding beside the wire.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> After 40,000 fled in twelve days of August 1961, Ulbricht begged Khrushchev to act. Both gambled that sealing East Berlin, sparing West Berlin itself, would stop the flight without war. Past midnight on 13 August 1961, searchlights flickered on. East German troops began the <strong>construction of the Berlin Wall</strong>, raising wire, concrete slabs, towers, and a mined \"Death Strip\".</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> On 27 October 1961 at Checkpoint Charlie, US and Soviet tanks glared 100 metres apart until quiet talks pulled them back. Yet borders turned deadly: guards shot 18-year-old bricklayer Peter Fechter in August 1962, leaving him bleeding beside the wire.</p>",
+          "plate_tabs": [
+            {
+              "label": "1961 Wall",
+              "image": "/images/cold_war/berlin_wall_barbed_wire_1961.jpg",
+              "image_alt": "East German construction workers lowering heavy precast concrete blocks into place behind barbed wire with a crane while an armed East German border soldier stands guard, 1961",
+              "caption": "East German construction crews guarded by an armed border soldier lowering precast concrete blocks behind barbed wire to fortify the Berlin Wall in late 1961."
+            },
+            {
+              "label": "Berlin Wall",
+              "image": "/images/cold_war/museum/museum_05_berlin_wall_segment.jpg",
+              "image_alt": "Two tall weathered concrete Berlin Wall segments standing side by side on green grass outside a curved glass building at NATO Headquarters, showing two lifting holes near the top, bright red and green graffiti on the right slab, and faded green lettering on the left slab.",
+              "caption": "Graffiti-Painted Berlin Wall Concrete Slabs (Pre-Nov 1989): Two chipped concrete slabs standing on NATO grass—remembering forty years of divided Berlin."
+            }
+          ]
         },
         {
           "id": "igcse_edexcel_cold_war_l8_b5",
@@ -11311,7 +11353,21 @@
           "desc": "Having stared into nuclear war during the 1962 Cuban Missile Crisis, both capitals built safer crisis rails.",
           "connective": "This turning point reshaped superpower rivalry.",
           "prose_hash": "cbfb2a7c0d",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Having stared into nuclear war during the <strong>1962</strong> Cuban Missile Crisis, both capitals built safer crisis rails. In June 1963, engineers opened a direct Moscow–Washington \"<strong>hotline</strong>\" link so leaders could speak fast. That August, the USA, USSR, and Britain signed the <strong>Limited Test Ban Treaty</strong>, banning nuclear blasts in air, sea, and space.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Next came the 1967 <strong>Outer Space Treaty</strong> and 1968 <strong>Nuclear Non-Proliferation Treaty</strong>, halting atomic spread to new states. Because the Turkish swap stayed secret, Kennedy won praise while angry Kremlin rivals ousted Khrushchev in October 1964, leaving Eastern Europe tense.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Having stared into nuclear war during the <strong>1962</strong> Cuban Missile Crisis, both capitals built safer crisis rails. In June 1963, engineers opened a direct Moscow–Washington \"<strong>hotline</strong>\" link so leaders could speak fast. That August, the USA, USSR, and Britain signed the <strong>Limited Test Ban Treaty</strong>, banning nuclear blasts in air, sea, and space.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Next came the 1967 <strong>Outer Space Treaty</strong> and 1968 <strong>Nuclear Non-Proliferation Treaty</strong>, halting atomic spread to new states. Because the Turkish swap stayed secret, Kennedy won praise while angry Kremlin rivals ousted Khrushchev in October 1964, leaving Eastern Europe tense.</p>",
+          "plate_tabs": [
+            {
+              "label": "Hotline",
+              "image": "/images/gcse_cold_war/kt2/cw_l6_b4_kennedy_signing_test_ban_treaty_1963.jpg",
+              "image_alt": "Colour White House photograph of President John F. Kennedy seated at a mahogany Treaty Room desk signing the Limited Nuclear Test Ban Treaty surrounded by Vice President Lyndon B. Johnson and US Senators on 7 October 1963",
+              "caption": "President John F. Kennedy ratifying the Limited Test Ban Treaty in the White House Treaty Room on 7 October 1963, four months after establishing the Moscow–Washington \"hotline\"."
+            },
+            {
+              "label": "ROC Indicator",
+              "image": "/images/post_war_britain/museum/pwb_museum_05_roc_ground_zero_indicator.jpg",
+              "image_alt": "Composite black-and-white photograph of a Royal Observer Corps Ground Zero Indicator showing four curved gridded paper cards facing compass points inside a dark frame, with an inset of the white ribbed outer drum.",
+              "caption": "Royal Observer Corps Ground Zero Indicator (GZI) (1960s): Four curved paper cards rigged to catch a nuclear fireball even if electricity failed."
+            }
+          ]
         }
       ],
       "workbook_stages": [
@@ -13920,7 +13976,21 @@
           "desc": "By 1969, practical pressures pushed both superpowers toward Détente —a deliberate easing of Cold War tension.",
           "connective": "Tensions soon deepened further.",
           "prose_hash": "062f3613b3",
-          "content": "<p>[3.1] By the late 1960s, changing military arithmetic pushed both superpowers steadily toward talks. Decades of costly missile spending had delivered rough <strong>nuclear parity</strong>, meaning neither America nor the USSR could wipe out the other safely. Proposed anti-ballistic missile shields threatened a ruinous fresh spending spiral costing hundreds of billions.</p><p>[3.2] Culture shifted quietly too. In December 1968, Apollo 8 photographed Earth rising like a fragile blue marble above the Moon. That image reminded citizens nuclear war risked humanity’s shared home, boosting demand for arms caps.</p>"
+          "content": "<p>[3.1] By the late 1960s, changing military arithmetic pushed both superpowers steadily toward talks. Decades of costly missile spending had delivered rough <strong>nuclear parity</strong>, meaning neither America nor the USSR could wipe out the other safely. Proposed anti-ballistic missile shields threatened a ruinous fresh spending spiral costing hundreds of billions.</p><p>[3.2] Culture shifted quietly too. In December 1968, Apollo 8 photographed Earth rising like a fragile blue marble above the Moon. That image reminded citizens nuclear war risked humanity’s shared home, boosting demand for arms caps.</p>",
+          "plate_tabs": [
+            {
+              "label": "1970s Détente",
+              "image": "/images/aqa_cold_war/l12_b3_nixon_china_1972.jpg",
+              "image_alt": "US President Richard Nixon shaking hands warmly with Chinese Chairman Mao Zedong in Beijing, February 1972",
+              "caption": "President Nixon shaking hands with Mao Zedong in Beijing, February 1972—using triangular diplomacy to pressure Moscow toward arms control (US Gov / Public Domain)."
+            },
+            {
+              "label": "Apollo Plaque",
+              "image": "/images/cold_war/museum/museum_06_apollo_11_lunar_plaque.jpg",
+              "image_alt": "July 1969 NASA close-up photograph with black camera crosshairs showing a curved stainless-steel plaque strapped between silver ladder rails, engraved with two borderless world hemispheres, “WE CAME IN PEACE FOR ALL MANKIND”, and signatures of Armstrong, Collins, Aldrin, and President Richard Nixon.",
+              "caption": "Apollo 11 Stainless Steel Lunar Plaque (July 1969): An engraved promise of human peace launched atop rockets born from nuclear missile rivalry."
+            }
+          ]
         },
         {
           "id": "igcse_edexcel_cold_war_l11_b4",
@@ -15292,7 +15362,21 @@
           "desc": "Alongside superpower talks, West German Chancellor Willy Brandt launched Ostpolitik from 1969 to improve relations with communist neighbours.",
           "connective": "Tensions soon deepened further.",
           "prose_hash": "12f878a25a",
-          "content": "<p>[3.1] In May 1972, Nixon became the first serving American president ever to visit Moscow. Inside the gilded Kremlin hall, Nixon and Brezhnev signed the historic <strong>SALT 1</strong> agreements—the first treaties directly limiting superpower strategic nuclear arsenals since the Cold War began.</p><p>[3.2] The five-year <strong>Interim Agreement</strong> froze land-based ICBM and submarine missile launchers at existing levels, locking in rough parity. Alongside it, the <strong>Anti-Ballistic Missile (ABM) Treaty</strong> limited each superpower to two defensive missile sites. Guarding one capital and one missile field eased fears of a defensive shield race.</p>"
+          "content": "<p>[3.1] In May 1972, Nixon became the first serving American president ever to visit Moscow. Inside the gilded Kremlin hall, Nixon and Brezhnev signed the historic <strong>SALT 1</strong> agreements—the first treaties directly limiting superpower strategic nuclear arsenals since the Cold War began.</p><p>[3.2] The five-year <strong>Interim Agreement</strong> froze land-based ICBM and submarine missile launchers at existing levels, locking in rough parity. Alongside it, the <strong>Anti-Ballistic Missile (ABM) Treaty</strong> limited each superpower to two defensive missile sites. Guarding one capital and one missile field eased fears of a defensive shield race.</p>",
+          "plate_tabs": [
+            {
+              "label": "Ostpolitik",
+              "image": "/images/igcse_edexcel_cold_war/atlas/igcse_edexcel_cold_war_era_3_crises_detente_1958_1972.svg",
+              "image_alt": "Reference map showing Cold War crises, European borders, and Détente diplomacy through 1972.",
+              "caption": "Reference Map: European borders and superpower Détente summits up to 1972 (HistoryStep Cartography)."
+            },
+            {
+              "label": "Trabant 601",
+              "image": "/images/cold_war/museum/museum_04_trabant_601_nmusaf.jpg",
+              "image_alt": "Pale cream-grey two-door Trabant 601 S saloon displayed inside a dark museum hall in front of grey concrete Berlin Wall slabs, with a mannequin waving a German flag on the roof and another seated atop the rounded Wall pipe.",
+              "caption": "East German Trabant 601 S “Delux” (1988): A smoky resin-bodied East German saloon families waited fifteen years on lists to own."
+            }
+          ]
         },
         {
           "id": "igcse_edexcel_cold_war_l12_b4",

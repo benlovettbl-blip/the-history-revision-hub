@@ -1762,7 +1762,21 @@ export default {
           "image": "/images/medieval_world_connected/l02_b3_hulagu_baghdad_1258.jpg",
           "image_alt": "Manuscript painting depicting Hulagu Khan’s Mongol forces besieging Baghdad in 1258",
           "caption": "Hulagu Khan’s Mongol siege of Baghdad in 1258, from a Mughal copy of Rashid al-Din’s Jami al-Tawarikh (Public Domain / CC BY 3.0).",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Catapult stones smashed Baghdad’s gates in <strong>1258</strong> as Mongol armies under Hulagu Khan stormed inside. Tens of thousands perished and canals dried up. Chroniclers claimed river water ran black with wasted book ink.</p><p class=\"prose-p\">Yet peace brought a startling twist. Under the calm of the <strong>Pax Mongolica</strong>, Mongol rulers guarded riders and caravans from Korea to the Black Sea. Carrying a metal <strong>paiza</strong> tablet brought messengers fresh horses, food, and safety across the empire.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Catapult stones smashed Baghdad’s gates in <strong>1258</strong> as Mongol armies under Hulagu Khan stormed inside. Tens of thousands perished and canals dried up. Chroniclers claimed river water ran black with wasted book ink.</p><p class=\"prose-p\">Yet peace brought a startling twist. Under the calm of the <strong>Pax Mongolica</strong>, Mongol rulers guarded riders and caravans from Korea to the Black Sea. Carrying a metal <strong>paiza</strong> tablet brought messengers fresh horses, food, and safety across the empire.</p>",
+          "plate_tabs": [
+            {
+              "label": "Baghdad 1258",
+              "image": "/images/medieval_world_connected/l02_b3_hulagu_baghdad_1258.jpg",
+              "image_alt": "Manuscript painting depicting Hulagu Khan’s Mongol forces besieging Baghdad in 1258",
+              "caption": "Hulagu Khan’s Mongol siege of Baghdad in 1258, from a Mughal copy of Rashid al-Din’s Jami al-Tawarikh (Public Domain / CC BY 3.0)."
+            },
+            {
+              "label": "Bukhara Dirham",
+              "image": "/images/medieval_world_connected/museum_02_samanid_dirham_bukhara_met.jpg",
+              "image_alt": "Circular hammered silver Samanid dirham coin showing dense rings of angular Kufic Arabic calligraphy and a small rim crack.",
+              "caption": "Samanid Silver Dirham Struck at Bukhara (374 AH / 983–984 CE): Central Asian silver minted in Bukhara and excavated by archaeologists in Nishapur."
+            }
+          ]
         },
         {
           "act": 4,
@@ -1799,7 +1813,21 @@ export default {
           "image": "/images/medieval_world_connected/l02_b4_longquan_celadon_met.jpg",
           "image_alt": "Pale green Yuan-dynasty Longquan celadon porcelain dish made in southern China (Metropolitan Museum of Art, CC0)",
           "caption": "Yuan-dynasty Longquan celadon dish from China: high-fired greenware exported across Mongol sea lanes to Cairo, Europe, and East Africa (Met, CC0).",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> For centuries, European readers admired Venetian merchant <strong>Marco Polo</strong> for visiting Kublai Khan’s court in China during the 1270s. Even today, scholars debate how much he truly saw himself.</p><p class=\"prose-p\">The long road carried travellers both ways. Around <strong>1287</strong>, a Uyghur Turk monk named <strong>Rabban Bar Sauma</strong> rode west from near Beijing as a Mongol envoy. He met the Pope in Rome and Philip IV in Paris. In <strong>1288</strong>, he met England’s <strong>King Edward I</strong> in Bordeaux.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> For centuries, European readers admired Venetian merchant <strong>Marco Polo</strong> for visiting Kublai Khan’s court in China during the 1270s. Even today, scholars debate how much he truly saw himself.</p><p class=\"prose-p\">The long road carried travellers both ways. Around <strong>1287</strong>, a Uyghur Turk monk named <strong>Rabban Bar Sauma</strong> rode west from near Beijing as a Mongol envoy. He met the Pope in Rome and Philip IV in Paris. In <strong>1288</strong>, he met England’s <strong>King Edward I</strong> in Bordeaux.</p>",
+          "plate_tabs": [
+            {
+              "label": "Celadon Dish",
+              "image": "/images/medieval_world_connected/l02_b4_longquan_celadon_met.jpg",
+              "image_alt": "Pale green Yuan-dynasty Longquan celadon porcelain dish made in southern China (Metropolitan Museum of Art, CC0)",
+              "caption": "Yuan-dynasty Longquan celadon dish from China: high-fired greenware exported across Mongol sea lanes to Cairo, Europe, and East Africa (Met, CC0)."
+            },
+            {
+              "label": "Cowrie Shells",
+              "image": "/images/medieval_world_connected/museum_06_money_cowrie_shells_cc0.jpg",
+              "image_alt": "Museum display tray of dozens of cream-white money cowrie shells with rounded backs ground flat into hollow ovals, above a Shanghai Museum plaque reading 天然贝 (Natural Shells).",
+              "caption": "Money Cowrie Shells (Monetaria moneta) (Pre-modern Indian Ocean & Trans-Saharan Currency Network): Filed flat to string and count—small change linking Maldivian beaches to Timbuktu."
+            }
+          ]
         },
         {
           "act": 5,
@@ -4635,7 +4663,21 @@ export default {
           "image": "/images/medieval_world_connected/l04_b3_saladin_hattin.jpg",
           "image_alt": "Medieval chronicle painting by Matthew Paris showing Saladin seizing the True Cross from King Guy at Hattin in 1187",
           "caption": "Matthew Paris’s thirteenth-century English manuscript depicts Saladin capturing the True Cross at Hattin on 4 July 1187 (Public Domain).",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> Fine speeches alone could not break the Crusader States. Kurdish general <strong>Saladin</strong> took power in Egypt in 1169. He spent fifteen long years fighting rival Muslim governors in Syria and Iraq before marching against Frankish armies.</p><p class=\"prose-p\">On <strong>4 July 1187</strong>, Saladin cut knights off from water and crushed them at <strong>Hattin</strong>. <strong>Jerusalem</strong> surrendered on <strong>2 October 1187</strong>. Saladin set fixed ransoms without a massacre, though unpaid poor citizens were enslaved.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> Fine speeches alone could not break the Crusader States. Kurdish general <strong>Saladin</strong> took power in Egypt in 1169. He spent fifteen long years fighting rival Muslim governors in Syria and Iraq before marching against Frankish armies.</p><p class=\"prose-p\">On <strong>4 July 1187</strong>, Saladin cut knights off from water and crushed them at <strong>Hattin</strong>. <strong>Jerusalem</strong> surrendered on <strong>2 October 1187</strong>. Saladin set fixed ransoms without a massacre, though unpaid poor citizens were enslaved.</p>",
+          "plate_tabs": [
+            {
+              "label": "Hattin 1187",
+              "image": "/images/medieval_world_connected/l04_b3_saladin_hattin.jpg",
+              "image_alt": "Medieval chronicle painting by Matthew Paris showing Saladin seizing the True Cross from King Guy at Hattin in 1187",
+              "caption": "Matthew Paris’s thirteenth-century English manuscript depicts Saladin capturing the True Cross at Hattin on 4 July 1187 (Public Domain)."
+            },
+            {
+              "label": "Crusader Bowl",
+              "image": "/images/medieval_world_connected/museum_03_port_saint_symeon_bowl_met.jpg",
+              "image_alt": "Two joined terracotta shards of a glazed ceramic bowl incised with a stylized beardless horseman holding reins and a spear, splashed with glossy green and amber glazes.",
+              "caption": "Port Saint Symeon Glazed Pottery Bowl with Rider (1200–1268 CE): Crusader port clay, Byzantine scratched linework, and Islamic green-amber glaze."
+            }
+          ]
         },
         {
           "act": 4,
@@ -7659,7 +7701,21 @@ export default {
           ],
           "image": "/images/medieval_world_connected/l06_b3_benin_oba_head_met.jpg",
           "image_alt": "Early-period lost-wax brass commemorative head of an Oba from Benin, Metropolitan Museum of Art",
-          "caption": "Early-period lost-wax brass commemorative head of an Oba (Benin, early 15th–mid-16th century): thin-walled indigenous mastery predating heavy European brass imports (Met 1979.206.86, CC0)."
+          "caption": "Early-period lost-wax brass commemorative head of an Oba (Benin, early 15th–mid-16th century): thin-walled indigenous mastery predating heavy European brass imports (Met 1979.206.86, CC0).",
+          "plate_tabs": [
+            {
+              "label": "Benin Oba Head",
+              "image": "/images/medieval_world_connected/l06_b3_benin_oba_head_met.jpg",
+              "image_alt": "Early-period lost-wax brass commemorative head of an Oba from Benin, Metropolitan Museum of Art",
+              "caption": "Early-period lost-wax brass commemorative head of an Oba (Benin, early 15th–mid-16th century): thin-walled indigenous mastery predating heavy European brass imports (Met 1979.206.86, CC0)."
+            },
+            {
+              "label": "Ivory Salt",
+              "image": "/images/medieval_world_connected/museum_05_sapi_portuguese_saltcellar_met.jpg",
+              "image_alt": "Sculpted elephant-ivory lidded saltcellar on a conical base carved with standing warriors, ascending crocodiles, descending coiled serpents, latticework bands, and a tall arched finial.",
+              "caption": "Sapi–Portuguese Carved Ivory Lidded Saltcellar (ca. 1490–1530): Sierra Leone ivory masters carving luxury tableware for Portuguese nobles around 1500."
+            }
+          ]
         },
         {
           "act": 5,

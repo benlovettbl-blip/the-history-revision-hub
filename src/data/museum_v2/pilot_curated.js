@@ -21,6 +21,10 @@ import { ALL_UNIT_CURATED } from './units/index.js';
 import { KS1_MUSEUM_CURATED, KS1_MUSEUM_UNIT_IDS, getKs1MuseumUnitMeta } from './units/ks1_museum.js';
 import { THE_SHOAH_COLLECTION_META, THE_SHOAH_CURATED } from './units/the_shoah.js';
 import { MUSEUM_V2_AUDIO_CLOSE_LOOKS } from './audio_close_looks.js';
+import {
+  getBridgedLessonsForExhibit,
+  getCrossBoardMuseumBridge,
+} from './cross_board_bridges.js';
 
 export const MUSEUM_V2_WINGS = [
   'Trade & Money',
@@ -855,8 +859,47 @@ export function getMuseumV2Exhibits({ unitId = 'ALL', ks1Only = false, ks2Only =
   if (ks1Only && cleanUnit !== 'ALL' && !isKs1UnitId(cleanUnit)) {
     return [];
   }
+  if (ks2Only && cleanUnit !== 'ALL' && !isKs2UnitId(cleanUnit)) {
+    return [];
+  }
   if (cleanUnit !== 'ALL' && isMuseumExcludedUnit(cleanUnit) && (cleanUnit !== 'the_shoah' || ks2Only || ks1Only)) {
     return [];
+  }
+
+  if (cleanUnit !== 'ALL' && !ks1Only && !ks2Only) {
+    const bridge = getCrossBoardMuseumBridge(cleanUnit);
+    if (bridge && Array.isArray(bridge.exhibits)) {
+      const canonicalById = new Map(
+        getMuseumV2Exhibits({ unitId: 'ALL', ks1Only: false, ks2Only: false }).map((ex) => [ex.id, ex]),
+      );
+      const bridgedOut = [];
+      for (const slot of bridge.exhibits) {
+        const base = canonicalById.get(slot.exhibitId);
+        if (!base) continue;
+        const primaryBridgeLesson = {
+          badge: bridge.badge,
+          isGcse: true,
+          unitId: bridge.unitId,
+          lessonIndex: slot.lessonIndex,
+          title: `${bridge.title.split(':')[0].split(',')[0].trim()} · ${slot.lessonLink}`,
+        };
+        const dedupedLessons = [
+          primaryBridgeLesson,
+          ...(base.lessons || []).filter(
+            (l) => !(l.unitId === primaryBridgeLesson.unitId && l.lessonIndex === primaryBridgeLesson.lessonIndex),
+          ),
+        ];
+        bridgedOut.push({
+          ...base,
+          unitId: bridge.unitId,
+          unitTitle: bridge.title,
+          keyStage: bridge.keyStage,
+          lessons: dedupedLessons,
+          sourceUnitId: base.unitId,
+        });
+      }
+      return bridgedOut;
+    }
   }
 
   const allIds = getAllMuseumV2UnitIds({ ks1Only, ks2Only });
@@ -912,9 +955,16 @@ export function getMuseumV2Exhibits({ unitId = 'ALL', ks1Only = false, ks2Only =
 
       const inst = resolveMuseumInstitution(rawEx.archive, rawEx.museumId);
       const isSolemn = curated.tone === 'solemn';
-      const filteredLessons = (curated.lessons || []).filter((l) =>
+      const baseLessons = (curated.lessons || []).filter((l) =>
         ks2Only ? isKs2UnitId(l.unitId) : true,
       );
+      const bridgedLessons = ks2Only ? [] : getBridgedLessonsForExhibit(rawEx.id);
+      const filteredLessons = [...baseLessons];
+      for (const bl of bridgedLessons) {
+        if (!filteredLessons.some((l) => l.unitId === bl.unitId && l.lessonIndex === bl.lessonIndex)) {
+          filteredLessons.push(bl);
+        }
+      }
       const filteredConnected = isSolemn
         ? []
         : (curated.connected || []).filter((c) => {
@@ -943,9 +993,15 @@ export function getMuseumV2Exhibits({ unitId = 'ALL', ks1Only = false, ks2Only =
   return out;
 }
 
-export function getMuseumV2ExhibitById(exhibitId, { ks1Only = false, ks2Only = false } = {}) {
+export function getMuseumV2ExhibitById(exhibitId, { ks1Only = false, ks2Only = false, unitId = '' } = {}) {
   const clean = String(exhibitId || '').trim();
   if (!clean) return null;
+  const scopedUnit = String(unitId || '').trim();
+  if (scopedUnit && scopedUnit !== 'ALL' && !ks1Only && !ks2Only && getCrossBoardMuseumBridge(scopedUnit)) {
+    const scoped = getMuseumV2Exhibits({ unitId: scopedUnit, ks1Only: false, ks2Only: false });
+    const hit = scoped.find((x) => x.id === clean);
+    if (hit) return hit;
+  }
   const all = getMuseumV2Exhibits({ unitId: 'ALL', ks1Only, ks2Only });
   return all.find((x) => x.id === clean) || null;
 }

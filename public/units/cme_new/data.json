@@ -7043,7 +7043,21 @@
           "image_alt": "Yugoslav and Swedish soldiers of the United Nations Emergency Force (UNEF) patrolling the Sinai desert on 15 January 1957",
           "caption": "Yugoslav and Swedish peacekeepers of the newly created United Nations Emergency Force (UNEF) patrolling the Sinai Peninsula on 15 January 1957, deployed to police the Egyptian–Israeli frontier and reopen the Straits of Tiran after US financial pressure forced Anglo-French and Israeli withdrawal.",
           "isReversed": false,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Instead of restoring imperial power, the secret plot provoked furious superpower anger. US President **Dwight D. Eisenhower** was outraged that allies deceived him while Soviet tanks crushed Hungary. Washington threatened to block IMF loans and collapse the pound, forcing Eden’s ceasefire on **6 November 1956**. By March 1957, invading troops withdrew as **UNEF** deployed along the border and the **Straits of Tiran** reopened to Israeli shipping.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Turning military defeat into political triumph, Nasser kept the canal and united Egypt and Syria in February 1958 into the **United Arab Republic** (UAR), leaving Britain’s empire broken. Even after Syrian officers broke away in 1961, Nasser’s *Voice of the Arabs* radio and Egyptian troops backing Yemen’s 1962 civil war kept Middle Eastern tensions high into 1963.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Instead of restoring imperial power, the secret plot provoked furious superpower anger. US President **Dwight D. Eisenhower** was outraged that allies deceived him while Soviet tanks crushed Hungary. Washington threatened to block IMF loans and collapse the pound, forcing Eden’s ceasefire on **6 November 1956**. By March 1957, invading troops withdrew as **UNEF** deployed along the border and the **Straits of Tiran** reopened to Israeli shipping.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Turning military defeat into political triumph, Nasser kept the canal and united Egypt and Syria in February 1958 into the **United Arab Republic** (UAR), leaving Britain’s empire broken. Even after Syrian officers broke away in 1961, Nasser’s *Voice of the Arabs* radio and Egyptian troops backing Yemen’s 1962 civil war kept Middle Eastern tensions high into 1963.</p>",
+          "plate_tabs": [
+            {
+              "label": "UNEF Sinai",
+              "image": "/images/cme_plate_unef_peacekeepers_sinai_1957.jpg",
+              "image_alt": "Yugoslav and Swedish soldiers of the United Nations Emergency Force (UNEF) patrolling the Sinai desert on 15 January 1957",
+              "caption": "Yugoslav and Swedish peacekeepers of the newly created United Nations Emergency Force (UNEF) patrolling the Sinai Peninsula on 15 January 1957, deployed to police the Egyptian–Israeli frontier and reopen the Straits of Tiran after US financial pressure forced Anglo-French and Israeli withdrawal."
+            },
+            {
+              "label": "UNEF Medal",
+              "image": "/images/cme_new/museum/cme_museum_03_unef_peacekeeping_badge_1956.jpg",
+              "image_alt": "Circular textured brass UN Emergency Force badge propped upright on frosted museum acrylic, bearing incised lettering UN EMERGENCY FORCE around a light-blue enamel UN globe disc flanked by gold olive branches and UNITED NATIONS / NATIONS UNIES.",
+              "caption": "United Nations Emergency Force (UNEF) Peacekeeping Badge (1956–1967): Born after Suez in 1956, this blue-and-brass UN badge guarded Sinai peace for ten years."
+            }
+          ]
         }
       ],
       "draw_tasks": [],
@@ -19931,8 +19945,8 @@
               "src": "/units/cme_new/assets/sharon_beirut_1982.jpg",
               "image": "/units/cme_new/assets/sharon_beirut_1982.jpg",
               "source": "/units/cme_new/assets/sharon_beirut_1982.jpg",
-              "image_alt": "Israeli Defence Minister Ariel Sharon leaning on a concrete rooftop wall with a military map unfolded beside him, looking toward the high-rise skyline of besieged West Beirut in summer 1982.",
-              "caption": "Israeli Defence Minister Ariel Sharon studies tactical maps overlooking besieged West Beirut during Operation Peace for Galilee, summer 1982 (Government Press Office, Israel).",
+              "image_alt": "Israeli Defence Minister Ariel Sharon and Brigadier-General Oded Shamir standing beside a jeep during the 1982 invasion of Lebanon (Israel Defense Forces Spokesperson's Unit, CC BY-SA 3.0).",
+              "caption": "Israeli Defence Minister Ariel Sharon and Brigadier-General Oded Shamir in Lebanon during the 1982 invasion (IDF Spokesperson's Unit, CC BY-SA 3.0).",
               "desc": "Israel Government Press Office photograph of Ariel Sharon overlooking West Beirut, summer 1982.",
               "provenance": "National Photo Collection of Israel, Government Press Office, Jerusalem, summer 1982.",
               "citation": "National Photo Collection of Israel, GPO.",
@@ -20131,8 +20145,8 @@
           "src": "/units/cme_new/assets/sharon_beirut_1982.jpg",
           "image": "/units/cme_new/assets/sharon_beirut_1982.jpg",
           "source": "/units/cme_new/assets/sharon_beirut_1982.jpg",
-          "image_alt": "Israeli Defence Minister Ariel Sharon leaning on a concrete rooftop wall with a military map unfolded beside him, looking toward the high-rise skyline of besieged West Beirut in summer 1982.",
-          "caption": "Israeli Defence Minister Ariel Sharon studies tactical maps overlooking besieged West Beirut during Operation Peace for Galilee, summer 1982 (Government Press Office, Israel).",
+          "image_alt": "Israeli Defence Minister Ariel Sharon and Brigadier-General Oded Shamir standing beside a jeep during the 1982 invasion of Lebanon (Israel Defense Forces Spokesperson's Unit, CC BY-SA 3.0).",
+          "caption": "Israeli Defence Minister Ariel Sharon and Brigadier-General Oded Shamir in Lebanon during the 1982 invasion (IDF Spokesperson's Unit, CC BY-SA 3.0).",
           "desc": "Israel Government Press Office photograph of Ariel Sharon overlooking West Beirut, summer 1982.",
           "provenance": "National Photo Collection of Israel, Government Press Office, Jerusalem, summer 1982.",
           "citation": "National Photo Collection of Israel, GPO.",
@@ -27103,7 +27117,7 @@
           "id": 7,
           "text": "Israel quadruples its territory in just six days, radically changing the strategic map of the Middle East.",
           "date": "June 1967",
-          "image": "/units/cme_new/assets/palestine_1967_map.png",
+          "image": "/images/cme_gcse_map_1967_six_day_war.svg",
           "image_caption": "Israeli Territory after the 1967 War",
           "key_topic": "KT2: The Arab-Israeli Wars (1956–1979)"
         }
@@ -27118,7 +27132,7 @@
           "text": "Following the overwhelming victory in the Six Day War, Israel occupies the Sinai, Golan Heights, West Bank, and Gaza.",
           "date": "June 1967",
           "key_topic": "KT2: The Arab-Israeli Wars (1956–1979)",
-          "image": "/units/cme_new/assets/palestine_1967_map.png",
+          "image": "/images/cme_gcse_map_1967_six_day_war.svg",
           "image_caption": "Israeli Territory after the 1967 War"
         },
         {

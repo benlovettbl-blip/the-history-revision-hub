@@ -299,6 +299,20 @@ window.UNIT_DATA = {
               "evidential_move": "Tests Ruined Amphitheatre Clues",
               "story_bridge": "Where enslaved prisoners faced harsh public deterrence, these grassy amphitheatre banks at Caerleon still mark Roman arenas."
             }
+          ],
+          "plate_tabs": [
+            {
+              "label": "Roman Guard",
+              "image": "/units/ks2_crime_and_punishment/assets/roman_centurion_tombstone_britain.jpg",
+              "image_alt": "Carved Roman limestone relief of a bearded centurion in scale armour holding his vine staff and sword hilt",
+              "caption": "Carved Roman centurion relief — soldiers kept military order and guarded roads, leaving ordinary townspeople to catch petty thieves themselves."
+            },
+            {
+              "label": "Roman Ring Key",
+              "image": "/images/ks2_crime_and_punishment/museum/museum_01_roman_ring_key.jpg",
+              "image_alt": "Two views on a white backdrop above a centimetre scale bar: top shows a round olive-green patinated bronze finger ring hoop with a projecting lug; bottom shows the side profile of the bell-shaped flat bronze key bit pierced with an inverted T-shaped cutout.",
+              "caption": "Romano-British Bronze Finger-Ring Key (c. AD 50–250 (Roman Britain)): A Roman finger ring with a built-in bronze key to outsmart city pickpockets."
+            }
           ]
         },
         {
@@ -2322,7 +2336,21 @@ window.UNIT_DATA = {
           "caption": "Fallow deer among ancient oaks — Norman Forest Laws reserved vast woodlands for royal hunting, turning peasant deer hunting into harshly punished poaching.",
           "image_caption": "Fallow deer among ancient oaks — Norman Forest Laws reserved vast woodlands for royal hunting, turning peasant deer hunting into harshly punished poaching.",
           "isReversed": false,
-          "sources": []
+          "sources": [],
+          "plate_tabs": [
+            {
+              "label": "Royal Forest",
+              "image": "/units/ks2_crime_and_punishment/assets/new_forest_royal_deer_oaks.jpg",
+              "image_alt": "Antlered fallow deer buck standing among oak trees and brambles in woodland",
+              "caption": "Fallow deer among ancient oaks — Norman Forest Laws reserved vast woodlands for royal hunting, turning peasant deer hunting into harshly punished poaching."
+            },
+            {
+              "label": "Lead Seal",
+              "image": "/images/ks2_crime_and_punishment/museum/museum_03_medieval_lead_seal_matrix.jpg",
+              "image_alt": "Circular grey cast-lead disc on a black backdrop beneath a centimetre scale bar, showing a broken hanging lug at the top, a vertical hairline crack through a central three-petalled lily symbol, and backwards Latin letters around the rim.",
+              "caption": "Medieval Lead Seal Matrix (“William son of James”) (13th century (c. AD 1200–1300)): A backwards-carved lead disc that stamped William’s name into warm court wax."
+            }
+          ]
         },
         {
           "act": 2,
@@ -3484,6 +3512,20 @@ window.UNIT_DATA = {
               "target_stage": 3,
               "evidential_move": "Exposes Hopkins Witch-Hunt Tactics",
               "story_bridge": "During Civil War panic in East Anglia, Matthew Hopkins printed this picture to defend his cruel witch trials."
+            }
+          ],
+          "plate_tabs": [
+            {
+              "label": "Ducking Stool",
+              "image": "/units/ks2_crime_and_punishment/assets/medieval_tudor_ducking_stool.jpg",
+              "image_alt": "Preserved wheeled wooden beam and chair of the Leominster ducking stool inside Leominster Priory",
+              "caption": "The preserved wooden ducking stool inside Leominster Priory — wheeled to riversides to dunk accused scolds or dishonest brewers."
+            },
+            {
+              "label": "Witch Bottle",
+              "image": "/images/ks2_crime_and_punishment/museum/museum_04_bellarmine_witch_bottle.jpg",
+              "image_alt": "Brown mottled salt-glazed stoneware bottle inside a dark glass museum display case, moulded with a fierce bearded man’s face just below the narrow ribbed neck and a scalloped oval rosette medallion across its rounded belly.",
+              "caption": "17th-Century Stoneware “Bellarmine” Witch-Bottle (17th century (c. 1600–1700)): A fierce-faced stoneware jug buried upside down to trap bad luck at home."
             }
           ]
         }

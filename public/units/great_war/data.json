@@ -2268,7 +2268,21 @@
           "image": "/images/great_war/gw1_l2_cameo_kaiser_wilhelm_ii.jpg",
           "image_alt": "Formal studio portrait of German Kaiser Wilhelm II in military uniform with the Pour le Mérite",
           "caption": "Kaiser Wilhelm II: dismissing Bismarck in 1890, Wilhelm pursued Weltpolitik (“world policy”) and demanded Germany’s “place in the sun” through an expanding empire and battlefleet.",
-          "pair_bridge": "Berlin’s 1897 imperial speech vs 1904 African resistance"
+          "pair_bridge": "Berlin’s 1897 imperial speech vs 1904 African resistance",
+          "plate_tabs": [
+            {
+              "label": "Kaiser Wilhelm",
+              "image": "/images/great_war/gw1_l2_cameo_kaiser_wilhelm_ii.jpg",
+              "image_alt": "Formal studio portrait of German Kaiser Wilhelm II in military uniform with the Pour le Mérite",
+              "caption": "Kaiser Wilhelm II: dismissing Bismarck in 1890, Wilhelm pursued Weltpolitik (“world policy”) and demanded Germany’s “place in the sun” through an expanding empire and battlefleet."
+            },
+            {
+              "label": "Rupie Coin",
+              "image": "/images/great_war/museum/gw1_museum_german_east_africa_coin.jpg",
+              "image_alt": "Obverse of a milled silver 1890 coin with a beaded border showing a left-facing profile of Kaiser Wilhelm II in military uniform and an eagle-crested helmet, ringed by Latin lettering GUILELMUS II IMPERATOR.",
+              "caption": "German East Africa Silver Rupie Coin (Wilhelm II) (1890): Minted the year Bismarck fell—stamping Kaiser Wilhelm II’s eagle helmet onto African silver."
+            }
+          ]
         },
         {
           "act": 3,
@@ -3812,7 +3826,21 @@
               "story_bridge": "Capturing the escalating dreadnought panic of Stage 4 in 1909, American magazine Puck depicts Britain, Germany, Japan, and America raising warship bets at an uncapped poker table."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> Alarming spy notes and invasion tales threw British voters into a fierce 1909 naval scare. Fresh reports warned that German yards were stacking hull plates at breakneck speed. Worried townspeople feared hidden docks along Baltic shores were racing to outbuild the Royal Navy by stealth.</p><p class=\"prose-p\">Packed crowds rallied behind <strong>Navy League</strong> banners chanting, \"We want eight and we won’t wait!\" Liberal ministers had budgeted for just four new dreadnoughts that spring. Bowing to public fury, Parliament voted in 1909 to lay down all eight giant ships.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> Alarming spy notes and invasion tales threw British voters into a fierce 1909 naval scare. Fresh reports warned that German yards were stacking hull plates at breakneck speed. Worried townspeople feared hidden docks along Baltic shores were racing to outbuild the Royal Navy by stealth.</p><p class=\"prose-p\">Packed crowds rallied behind <strong>Navy League</strong> banners chanting, \"We want eight and we won’t wait!\" Liberal ministers had budgeted for just four new dreadnoughts that spring. Bowing to public fury, Parliament voted in 1909 to lay down all eight giant ships.</p>",
+          "plate_tabs": [
+            {
+              "label": "HMS Neptune",
+              "image": "/images/great_war/gw1_l3_b3_hms_neptune_launch_1909.jpg",
+              "image_alt": "Contemporary 1909 halftone photograph titled LANCEMENT DU CUIRASSÉ anglais Neptune, à Portsmouth showing huge crowds packing the dockyard walkways as the towering hull of the Dreadnought battleship HMS Neptune slides down the slipway into the water",
+              "caption": "\"We Want Eight and We Won’t Wait!\" — Launch of Dreadnought Battleship HMS Neptune at Portsmouth (30 September 1909): Amidst the 1909 Naval Panic over accelerating German shipyards, public pressure pushed Britain’s Liberal government to fund eight dreadnoughts in a single year."
+            },
+            {
+              "label": "Toy Battleship",
+              "image": "/images/great_war/museum/gw1_museum_dreadnought_toy.jpg",
+              "image_alt": "Grey-painted wooden toy battleship assembled from interlocking blocks with three black-and-red funnels, a tall mast, and miniature gun turrets, displayed on a yellow museum shelf beside a toy cannon and an illustrated box reading DREADNAUGHT BATTLESHIP BUILDER.",
+              "caption": "Edwardian Painted Wooden “Dreadnaught” Toy Battleship (c. 1906–1913): A grey wooden nursery toy proving warship fever reached children’s carpets before 1914."
+            }
+          ]
         },
         {
           "act": 5,
@@ -7015,7 +7043,21 @@
           "image_alt": "August 1914 press photograph showing mobilised soldiers leaning and waving from the windows of a long railway troop train while a woman in white waves farewell from the station platform",
           "caption": "Rigid Railway Timetables — Mobilised Troops Departing by Train (August 1914): Once Tsar Nicholas II ordered general mobilisation on 30 July, millions of European reservists boarded scheduled troop trains that generals claimed could not be halted without chaos.",
           "sources": [],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Urgent telegrams clicked between palaces all night, yet diplomats quickly lost command to generals and pocket watches. Haunted by Russia’s 1908 shame, Tsar Nicholas II felt duty-bound to shield Slavic Serbia. As July closed, he ordered <strong>full Russian army call-up</strong>.</p><p class=\"prose-p\">Shipping millions of troops toward borders depended on rigid <strong>railway war timetables</strong>. Generals warned rulers that troop trains could never halt mid-journey. Stopping halfway meant empty border forts and certain defeat, pressing every capital to move first.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Urgent telegrams clicked between palaces all night, yet diplomats quickly lost command to generals and pocket watches. Haunted by Russia’s 1908 shame, Tsar Nicholas II felt duty-bound to shield Slavic Serbia. As July closed, he ordered <strong>full Russian army call-up</strong>.</p><p class=\"prose-p\">Shipping millions of troops toward borders depended on rigid <strong>railway war timetables</strong>. Generals warned rulers that troop trains could never halt mid-journey. Stopping halfway meant empty border forts and certain defeat, pressing every capital to move first.</p>",
+          "plate_tabs": [
+            {
+              "label": "1914 Trains",
+              "image": "/images/great_war/gw1_l5_b3_mobilisation_trains_august_1914.jpg",
+              "image_alt": "August 1914 press photograph showing mobilised soldiers leaning and waving from the windows of a long railway troop train while a woman in white waves farewell from the station platform",
+              "caption": "Rigid Railway Timetables — Mobilised Troops Departing by Train (August 1914): Once Tsar Nicholas II ordered general mobilisation on 30 July, millions of European reservists boarded scheduled troop trains that generals claimed could not be halted without chaos."
+            },
+            {
+              "label": "1914 Placard",
+              "image": "/images/great_war/museum/gw1_museum_mobilisation_order_1914.jpg",
+              "image_alt": "Buff-paper French public poster framed on black, headed ARMÉE DE TERRE ET ARMÉE DE MER above two crossed tricolour flags and ORDRE DE MOBILISATION GÉNÉRALE, with a blank line filled in by hand as Dimanche deux Août 1914 above calls to land, naval, and colonial troops.",
+              "caption": "“Ordre de Mobilisation Générale” Public Street Placard (Sunday, 2 August 1914): Pre-printed in peacetime with one blank line left—filled in by hand on 2 August 1914."
+            }
+          ]
         },
         {
           "act": 5,
@@ -8315,24 +8357,24 @@
             {
               "letter": "A",
               "type": "written",
-              "title": "Source A (Historical Interpretation): Fritz Fischer, Germany's Aims in the First World War (1961)",
+              "title": "Source A (Historical Interpretation): Summary of the Fischer Thesis on 1914 (1961)",
               "text": "There can be no doubt that the German leadership deliberately engineered the outbreak of the war in 1914 in order to break out of what it perceived as diplomatic encirclement and achieve continental hegemony... Germany deliberately used the Sarajevo assassination to push Austria into war with Serbia, in the full knowledge and acceptance that Russia would intervene, bringing on a general European war. The German ruling elite saw war as the only way to crush the domestic rise of the socialist movement and secure vast territorial annexations across Europe and Africa.",
-              "caption": "Extract from German historian Fritz Fischer's groundbreaking and controversial 1961 study, which asserted that Germany bore primary responsibility for unleashing the war.",
-              "citation": "Fritz Fischer, Griff nach der Weltmacht: Die Kriegszielpolitik des kaiserlichen Deutschland 1914/18 (Droste Verlag, 1961 / Chatto & Windus, 1967, p. 88).",
+              "caption": "Summary of German historian Fritz Fischer’s groundbreaking and controversial 1961 thesis, which argued that imperial Germany bore primary responsibility for unleashing the war.",
+              "citation": "Summary of Fritz Fischer’s thesis in Griff nach der Weltmacht / Germany’s Aims in the First World War (1961).",
               "context": "In 1961, German historian Fritz Fischer caused an international sensation by publishing evidence from previously secret German archives showing that imperial Germany had planned aggressive territorial annexations (Septemberprogramm) and intentionally risked world war in July 1914.",
               "question_badge": "Cross-Referencing",
               "question": "How does Fritz Fischer's interpretation in Source A directly contradict Christopher Clark's argument in Source B?",
               "model_answer": "While Clark argues that all nations sleepwalked into war through mutual miscalculation, Fischer asserts that Germany deliberately engineered the war as an act of premeditated aggression to achieve European dominance and annex foreign territory.",
               "source_context": "In 1961, German historian Fritz Fischer caused an international sensation by publishing evidence from previously secret German archives showing that imperial Germany had planned aggressive territorial annexations (Septemberprogramm) and intentionally risked world war in July 1914.",
               "teacher_notes": {
-                "source_context": "In 1961, German historian Fritz Fischer caused an international sensation by publishing evidence from previously secret German archives showing that imperial Germany had planned aggressive territorial annexations (Septemberprogramm) and intentionally risked world war in July 1914. **Hinge Question:** Why did Fritz Fischer's research cause such an immense scandal in post-war West Germany?",
+                "source_context": "In 1961, German historian Fritz Fischer caused an international sensation by publishing evidence from previously secret German archives showing that imperial Germany had planned aggressive territorial annexations (Septemberprogramm) and intentionally risked world war in July 1914. **Class Discussion:** Why did Fritz Fischer's research cause such an immense scandal in post-war West Germany?",
                 "hinge_question": "Why did Fritz Fischer's research cause such an immense scandal in post-war West Germany?"
               },
               "id": "gw_l6_src_a",
               "src": "",
               "image": "",
               "studio_audio": "/audio/sources/great_war/lesson_6_sA.mp3",
-              "studio_voice_label": "Fischer Thesis · Fritz Fischer",
+              "studio_voice_label": "Fischer Thesis · Summary",
               "target_stage": 1,
               "evidential_move": "Argues Deliberate German Bid for Hegemony",
               "story_bridge": "Framing the causation debate introduced in Stage 1, German historian Fritz Fischer argues in 1961 that Berlin intentionally used the July Crisis to launch continental expansion."
@@ -9080,24 +9122,24 @@
         {
           "letter": "A",
           "type": "written",
-          "title": "Source A (Historical Interpretation): Fritz Fischer, Germany's Aims in the First World War (1961)",
+          "title": "Source A (Historical Interpretation): Summary of the Fischer Thesis on 1914 (1961)",
           "text": "There can be no doubt that the German leadership deliberately engineered the outbreak of the war in 1914 in order to break out of what it perceived as diplomatic encirclement and achieve continental hegemony... Germany deliberately used the Sarajevo assassination to push Austria into war with Serbia, in the full knowledge and acceptance that Russia would intervene, bringing on a general European war. The German ruling elite saw war as the only way to crush the domestic rise of the socialist movement and secure vast territorial annexations across Europe and Africa.",
-          "caption": "Extract from German historian Fritz Fischer's groundbreaking and controversial 1961 study, which asserted that Germany bore primary responsibility for unleashing the war.",
-          "citation": "Fritz Fischer, Griff nach der Weltmacht: Die Kriegszielpolitik des kaiserlichen Deutschland 1914/18 (Droste Verlag, 1961 / Chatto & Windus, 1967, p. 88).",
+          "caption": "Summary of German historian Fritz Fischer’s groundbreaking and controversial 1961 thesis, which argued that imperial Germany bore primary responsibility for unleashing the war.",
+          "citation": "Summary of Fritz Fischer’s thesis in Griff nach der Weltmacht / Germany’s Aims in the First World War (1961).",
           "context": "In 1961, German historian Fritz Fischer caused an international sensation by publishing evidence from previously secret German archives showing that imperial Germany had planned aggressive territorial annexations (Septemberprogramm) and intentionally risked world war in July 1914.",
           "question_badge": "Cross-Referencing",
           "question": "How does Fritz Fischer's interpretation in Source A directly contradict Christopher Clark's argument in Source B?",
           "model_answer": "While Clark argues that all nations sleepwalked into war through mutual miscalculation, Fischer asserts that Germany deliberately engineered the war as an act of premeditated aggression to achieve European dominance and annex foreign territory.",
           "source_context": "In 1961, German historian Fritz Fischer caused an international sensation by publishing evidence from previously secret German archives showing that imperial Germany had planned aggressive territorial annexations (Septemberprogramm) and intentionally risked world war in July 1914.",
           "teacher_notes": {
-            "source_context": "In 1961, German historian Fritz Fischer caused an international sensation by publishing evidence from previously secret German archives showing that imperial Germany had planned aggressive territorial annexations (Septemberprogramm) and intentionally risked world war in July 1914. **Hinge Question:** Why did Fritz Fischer's research cause such an immense scandal in post-war West Germany?",
+            "source_context": "In 1961, German historian Fritz Fischer caused an international sensation by publishing evidence from previously secret German archives showing that imperial Germany had planned aggressive territorial annexations (Septemberprogramm) and intentionally risked world war in July 1914. **Class Discussion:** Why did Fritz Fischer's research cause such an immense scandal in post-war West Germany?",
             "hinge_question": "Why did Fritz Fischer's research cause such an immense scandal in post-war West Germany?"
           },
           "id": "gw_l6_src_a",
           "src": "",
           "image": "",
           "studio_audio": "/audio/sources/great_war/lesson_6_sA.mp3",
-          "studio_voice_label": "Fischer Thesis · Fritz Fischer",
+          "studio_voice_label": "Fischer Thesis · Summary",
           "target_stage": 1,
           "evidential_move": "Argues Deliberate German Bid for Hegemony",
           "story_bridge": "Framing the causation debate introduced in Stage 1, German historian Fritz Fischer argues in 1961 that Berlin intentionally used the July Crisis to launch continental expansion."
@@ -10442,10 +10484,10 @@
         {
           "question": "Where did Otto von Bismarck stage the coronation of Kaiser Wilhelm I on 18 January 1871?",
           "options": [
-            "Windsor Castle near London",
-            "The Hall of Mirrors inside France’s Palace of Versailles",
-            "Sarajevo Town Hall",
-            "The Reichstag in Berlin"
+            "St George’s Chapel inside Windsor Castle near London",
+            "The Hall of Mirrors at the Palace of Versailles",
+            "The main assembly hall of the Reichstag in Berlin",
+            "The imperial Hofburg Palace in central Vienna"
           ],
           "correctIndex": 1,
           "feedback": "Crowning the German Kaiser inside Versailles’ Hall of Mirrors inflicted lasting national humiliation on defeated France."
@@ -10464,10 +10506,10 @@
         {
           "question": "What happened after Kaiser Wilhelm II dismissed Bismarck in 1890 and dropped the Russian treaty?",
           "options": [
-            "France gave up its claim to Alsace-Lorraine",
-            "France and Russia allied together, trapping Europe between two armed camps",
-            "Britain dismantled the Royal Navy",
-            "Austria-Hungary joined the Triple Entente"
+            "France signed a permanent friendship treaty accepting German rule in Alsace-Lorraine",
+            "France allied with Russia, trapping Europe between two rival armed camps",
+            "Britain reduced the Royal Navy to cut spending on new ironclad warships",
+            "Austria-Hungary left its alliance with Berlin to join France and Russia"
           ],
           "correctIndex": 1,
           "feedback": "Once Kaiser Wilhelm II dropped Bismarck’s Russian treaty, France allied with Russia—leaving Europe divided into two armed camps waiting for a spark."
@@ -10556,10 +10598,10 @@
         {
           "question": "What two groups is the French steamer dropping off at every African coastal port?",
           "options": [
-            "Doctors and schoolteachers",
+            "Hospital doctors and mission teachers",
             "Soldiers and custom-house officers",
-            "Botanists and astronomers",
-            "Railway engineers and miners"
+            "Mapmakers and university botanists",
+            "Railway surveyors and copper miners"
           ],
           "correctIndex": 1,
           "feedback": "The narrator observes that the French steamer called at every port solely to land soldiers and custom-house officers."
@@ -10567,10 +10609,10 @@
         {
           "question": "What is happening to the crew aboard the French warship shelling the bush?",
           "options": [
-            "They are celebrating a treaty victory",
-            "They are dying of fever at the rate of three a day",
-            "They are sailing back to Marseille with gold",
-            "They are repairing telegraph cables"
+            "They are celebrating a treaty victory on deck",
+            "They are dying of fever at three men a day",
+            "They are sailing back to Marseille with cargo",
+            "They are laying undersea telegraph cables"
           ],
           "correctIndex": 1,
           "feedback": "While firing uselessly into the empty bush, the warship’s own crew are dying of fever at three men a day."
@@ -10649,10 +10691,10 @@
         {
           "question": "Under what weather conditions do Davies and Carruthers slip across the Memmert channel to spy?",
           "options": [
-            "Blazing midsummer sunshine",
-            "Thick North Sea fog and gathering darkness",
-            "A Caribbean hurricane",
-            "Mediterranean calm"
+            "Clear midday sunshine and a flat calm sea",
+            "Thick North Sea fog and falling darkness",
+            "A fierce winter gale with driving hail",
+            "Bright moonlight and a brisk south wind"
           ],
           "correctIndex": 1,
           "feedback": "Davies asks whether Carruthers can steer by compass light through thick coastal fog and darkness without making a sound."
@@ -10660,10 +10702,10 @@
         {
           "question": "What were the \"seagoing lighters\" secretly rehearsing to carry across the North Sea?",
           "options": [
-            "Full loads of German invasion soldiers instead of coal",
-            "Australian Merino wool bales",
-            "Timber for Portsmouth Dockyard",
-            "Grain from Tsarist Russia"
+            "Full loads of infantry soldiers instead of coal",
+            "Bales of wool shipped from British colonies",
+            "Heavy Baltic timber for northern shipyards",
+            "Winter grain shipped from Tsarist Russia"
           ],
           "correctIndex": 0,
           "feedback": "The secret plan packed flat-bottomed lighters with infantry troops towed by tugs from seven shallow German outlets."
@@ -10671,10 +10713,10 @@
         {
           "question": "Why does Davies warn Carruthers that they must cross the Memmert channel before low water and without making a sound?",
           "options": [
-            "A storm is blowing their yacht back toward England",
-            "Not even a dinghy can cross the shallow watershed near low tide, and they are spying in secret",
-            "Their compass has broken in the dark",
-            "The German tugs only sail at midday"
+            "A rising gale threatens to drive their small yacht back out into the open sea",
+            "No dinghy can cross the watershed near low water, and they must stay hidden",
+            "Their hooded binnacle lamp has failed and left them without a working compass",
+            "German warships patrol the seven shallow outlets only during high afternoon tide"
           ],
           "correctIndex": 1,
           "feedback": "Davies warns that not even a dinghy can cross the watershed for an hour each side of low water—and they must load it silently to stay hidden in the fog."
@@ -10753,10 +10795,10 @@
         {
           "question": "What happened at 10:10 a.m. in Sarajevo before Franz Ferdinand reached Town Hall?",
           "options": [
-            "Gavrilo Princip shot the car’s tyres",
-            "A conspirator’s bomb bounced off the Archduke’s car hood and exploded under the vehicle behind",
-            "Serbian cavalry blocked the Latin Bridge",
-            "Heavy rain cancelled the parade"
+            "Gavrilo Princip stepped off the kerb and shot out the touring car’s tyres",
+            "A hand bomb bounced off the car’s hood and exploded beneath the car behind",
+            "Armed protesters blocked the Latin Bridge and halted the royal procession",
+            "Heavy summer rain forced officials to cancel the open-car riverfront tour"
           ],
           "correctIndex": 1,
           "feedback": "Čabrinović’s bomb bounced off the folded hood and wounded bystanders behind, prompting the Archduke’s fatal hospital visit."
@@ -10764,10 +10806,10 @@
         {
           "question": "Why did chauffeur Leopold Lojka turn right off the Appel Quay beside the Latin Bridge at 10:45 a.m.?",
           "options": [
-            "He was secretly working for the Black Hand",
-            "No one had briefed him that the original city-centre route had been cancelled",
-            "The riverside bridge had collapsed",
-            "He stopped to buy food at Schiller’s shop"
+            "He was secretly helping the Belgrade Black Hand conspirators trap the car",
+            "Nobody had clearly told him that the original return route had changed",
+            "The main road down the Appel Quay was blocked by wounded officers’ cars",
+            "Governor Oskar Potiorek ordered him to stop outside Schiller’s corner shop"
           ],
           "correctIndex": 1,
           "feedback": "Officials forgot to inform Lojka of the emergency route change, so he followed the original turn onto Franz Josef Street."
@@ -10775,10 +10817,10 @@
         {
           "question": "Where was nineteen-year-old Gavrilo Princip standing when Governor Potiorek yelled at Lojka to stop and reverse?",
           "options": [
-            "Inside Sarajevo Town Hall",
-            "Five feet away on the pavement outside Moritz Schiller’s delicatessen",
-            "At Belgrade railway station",
-            "On the roof of Sarajevo Hospital"
+            "On the stone steps outside Sarajevo Town Hall waiting for the cars",
+            "Five feet away on the pavement outside Schiller’s delicatessen",
+            "On the far riverbank beside the crowded arches of the Latin Bridge",
+            "By the main gateway of Sarajevo Hospital watching the wounded arrive"
           ],
           "correctIndex": 1,
           "feedback": "Princip happened to be standing outside Schiller’s corner delicatessen right where Lojka braked to reverse."
@@ -10796,7 +10838,7 @@
       ],
       "audio_file": "/audio/reading/great_war/r3.mp3",
       "studio_audio": "/audio/reading/great_war/r3.mp3",
-      "studio_voice_label": "Studio Historian · Sarajevo Micro-Story"
+      "studio_voice_label": "Studio Male Historian · Historical Story"
     },
     {
       "lesson_index": 4,
@@ -10856,10 +10898,10 @@
         {
           "question": "How does Rupert Brooke’s 1914 sonnet \"The Soldier\" portray a British soldier’s death abroad?",
           "options": [
-            "As senseless industrial slaughter in winter mud",
-            "As noble, gentle peace turning foreign soil \"for ever England\"",
-            "As a betrayal by politicians in Berlin",
-            "As a mutiny against army generals"
+            "As senseless industrial slaughter in muddy winter trenches",
+            "As gentle peace making foreign earth \"for ever England\"",
+            "As a cruel betrayal planned by rival politicians in Europe",
+            "As a bitter tragedy that silences young recruits forever"
           ],
           "correctIndex": 1,
           "feedback": "Written in 1914 before Brooke saw trench combat, \"The Soldier\" romanticises death as peaceful patriotic sacrifice."
@@ -10867,10 +10909,10 @@
         {
           "question": "In Sassoon’s second stanza, what drives the cheerful young soldier boy to end his life?",
           "options": [
-            "Losing a cricket match at home",
-            "Winter trenches, exploding shells (\"crumps\"), lice, and lack of rum",
-            "A dispute over naval budgets",
-            "Reading German newspapers"
+            "Homesickness after missing summer parades and village life back in England",
+            "Winter trenches, heavy shells (\"crumps\"), lice, and lack of rum",
+            "Fierce arguments with senior officers over army discipline and drill",
+            "Exhausting marches across open country before reaching the front line"
           ],
           "correctIndex": 1,
           "feedback": "Sassoon names the grinding daily misery of winter trenches, \"crumps\" (heavy shells), lice, and lack of rum."
@@ -10878,10 +10920,10 @@
         {
           "question": "Whom does Sassoon directly attack in the closing stanza of \"Suicide in the Trenches\"?",
           "options": [
-            "His fellow soldiers in the dugout",
-            "\"Smug-faced crowds\" at home who cheer marching lads without knowing trench hell",
-            "Army doctors and nurses",
-            "French farmers"
+            "Exhausted fellow infantrymen who refuse to speak inside the dugout",
+            "\"Smug-faced crowds\" at home cheering marching lads in ignorance",
+            "Field doctors and nurses who send recovering soldiers back to France",
+            "French farmers and villagers living behind the Western Front lines"
           ],
           "correctIndex": 1,
           "feedback": "Sassoon turns furiously on cheering home-front crowds blind to the destruction of young recruits."
@@ -10899,7 +10941,7 @@
       ],
       "audio_file": "/audio/reading/great_war/r4.mp3",
       "studio_audio": "/audio/reading/great_war/r4.mp3",
-      "studio_voice_label": "War Poets · Brooke vs Sassoon",
+      "studio_voice_label": "Frontline Poets · Brooke & Sassoon",
       "plain_english": "When war began in late 1914, twenty-seven-year-old volunteer Rupert Brooke praised fighting as noble and pure. Three winters later, decorated frontline officer Siegfried Sassoon answered cheering home-front crowds with the grim truth of the trenches.\n\nIn “The Soldier” (1914), Brooke tells readers: if I die in battle, just remember that a corner of a foreign field will belong to England forever. He pictures his body enriching the soil with peaceful memories of English countryside, laughter, and friendship under a gentle “English heaven.”\n\nIn “Suicide in the Trenches” (1918), Sassoon tells a very different story. He knew a cheerful young soldier who smiled through life, slept soundly at night, and whistled early in the morning.\n\nThen came winter in the trenches: terrified, miserable, deafened by exploding shells (“crumps”), crawling with lice, and out of rum. The young soldier shot himself—and nobody ever spoke of him again.\n\nSassoon turns angrily on the comfortable, cheering crowds watching parades at home: go home quietly, he warns, and pray you never have to see the hell where young lives and laughter are destroyed.\n\nRead side by side, the two poems trace how Europe’s mood changed—from the patriotic confidence of August 1914 to winter mud, lice, and industrial artillery."
     },
     {
@@ -10960,10 +11002,10 @@
         {
           "question": "Who warned on 3 August 1914 that \"The lamps are going out all over Europe\"?",
           "options": [
-            "Kaiser Wilhelm II",
-            "British Foreign Secretary Sir Edward Grey",
-            "Gavrilo Princip",
-            "Otto von Bismarck"
+            "German Emperor Kaiser Wilhelm II",
+            "Foreign Secretary Sir Edward Grey",
+            "English diarist Evelyn Blücher",
+            "Retired leader Otto von Bismarck"
           ],
           "correctIndex": 1,
           "feedback": "Sir Edward Grey spoke those famous words at dusk outside Whitehall in London on 3 August 1914."
@@ -10971,10 +11013,10 @@
         {
           "question": "Why did Evelyn Blücher’s train journey give her a rare view of August 1914?",
           "options": [
-            "She was driving a locomotive in Russia",
-            "She was an Englishwoman travelling from Britain to Berlin with her German husband as war began",
-            "She was an American reporter in Sarajevo",
-            "She commanded a hospital ward in Paris"
+            "She worked as a railway telegraph clerk monitoring Russian troop trains",
+            "She travelled from Britain to Berlin with her German husband as war began",
+            "She reported from Sarajevo for an American newspaper throughout the crisis",
+            "She directed a Red Cross hospital train running between London and Paris"
           ],
           "correctIndex": 1,
           "feedback": "Travelling by diplomatic train from Britain to Berlin with her German husband, Evelyn Blücher witnessed August 1914 mobilisation on both sides."
@@ -10982,10 +11024,10 @@
         {
           "question": "Where were the flower-decked German troop trains rolling when they passed Evelyn’s carriage?",
           "options": [
-            "South toward Italy",
+            "South across the Alpine passes toward northern Italy",
             "Westward into neutral Belgium under the Schlieffen Plan",
-            "North to Norway",
-            "Overseas to Morocco"
+            "North toward Baltic ports on the coast of Norway",
+            "Eastward to reinforce Austrian garrisons in Bosnia"
           ],
           "correctIndex": 1,
           "feedback": "Following the rigid Schlieffen Plan timetable, continuous streams of German troop trains rolled west toward neutral Belgium."
@@ -11003,7 +11045,7 @@
       ],
       "audio_file": "/audio/reading/great_war/r5.mp3",
       "studio_audio": "/audio/reading/great_war/r5.mp3",
-      "studio_voice_label": "Eyewitness · August 1914 Mobilisation"
+      "studio_voice_label": "Princess Evelyn Blücher · 1914 Diary"
     }
   ],
   "assessments": [

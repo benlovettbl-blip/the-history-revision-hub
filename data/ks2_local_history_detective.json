@@ -323,6 +323,20 @@
               "evidential_move": "Reads Victorian Street Plan",
               "story_bridge": "Surveyed in the 1880s to map every lane and garden wall, this Gloucester town plan marks working shops and vanished churches."
             }
+          ],
+          "plate_tabs": [
+            {
+              "label": "Roman Wall",
+              "image": "/units/ks2_local_history_detective/assets/l1_p2_chester_roman_fortress_wall.jpg",
+              "image_alt": "Surviving Roman city wall stone masonry and red bonding tiles at Tower Hill in London",
+              "caption": "Surviving Roman wall masonry at Tower Hill, London (Londinium) — Ordnance Survey maps mark ancient ruins alongside newer streets."
+            },
+            {
+              "label": "Theodolite",
+              "image": "/images/ks2_local_history_detective/museum/museum_01_ramsden_great_theodolite.jpg",
+              "image_alt": "Museum gallery photograph of Jesse Ramsden’s 1791 brass and wood Great Theodolite inside a glass case, showing a wide spoked brass wheel with four small microscopes on a dark wooden drum base and a long brass telescope mounted above.",
+              "caption": "Jesse Ramsden’s Three-Foot Great Theodolite (1791): Ninety kilograms of brass and wood carried up windswept hilltops to map Britain."
+            }
           ]
         },
         {
@@ -2446,7 +2460,21 @@
               "story_bridge": "Standing outdoors beside the parish church, Robert and Mary May's 1728 headstone shows how frost and moss slowly wear lettering."
             }
           ],
-          "pair_bridge": "Dry 1863 baptism ink vs worn 1728 churchyard stone"
+          "pair_bridge": "Dry 1863 baptism ink vs worn 1728 churchyard stone",
+          "plate_tabs": [
+            {
+              "label": "Parish Font",
+              "image": "/units/ks2_local_history_detective/assets/l3_p2_parish_church_font_interior.jpg",
+              "image_alt": "Twelfth-century Norman relief-carved lead baptismal font inside St Anne’s Parish Church in Gloucestershire",
+              "caption": "Norman baptismal font at St Anne’s Church, Gloucestershire — from 1538, parish vicars wrote every baby’s baptism into the parish register."
+            },
+            {
+              "label": "Poison Bottle",
+              "image": "/images/ks2_local_history_detective/museum/museum_03_victorian_green_poison_bottle.jpg",
+              "image_alt": "Studio photograph on a white background of a tall rectangular emerald-green glass bottle with sharp vertical ridges down its sides and a torn cream paper label with a blue border and faded black ink handwriting.",
+              "caption": "Victorian Ribbed Green-Glass Poison Bottle (19th century): Sharp green glass ridges designed to warn fingers reaching in the dark."
+            }
+          ]
         },
         {
           "act": 3,

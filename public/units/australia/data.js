@@ -1007,7 +1007,21 @@ export default {
           "image": "/images/ks3_aus/aus_l1_b2_gweagal_bark_shield_botany_bay_1770.jpg",
           "image_alt": "Pierced oval red-mangrove bark shield associated with the April 1770 Gweagal encounter with Captain Cook's landing party at Kamay (Botany Bay), displayed in the British Museum.",
           "caption": "The pierced Gweagal red-mangrove bark shield linked to Captain Cook's April 1770 armed landing at Kamay (Botany Bay), held in the British Museum (Oc1978,Q.839): Two Gweagal warriors confronted Cook's boats to defend sacred Dharawal Country before retreating under British musket fire.",
-          "pair_bridge": "Dharawal oral memory vs Endeavour artist’s sketch"
+          "pair_bridge": "Dharawal oral memory vs Endeavour artist’s sketch",
+          "plate_tabs": [
+            {
+              "label": "Gweagal Shield",
+              "image": "/images/ks3_aus/aus_l1_b2_gweagal_bark_shield_botany_bay_1770.jpg",
+              "image_alt": "Pierced oval red-mangrove bark shield associated with the April 1770 Gweagal encounter with Captain Cook's landing party at Kamay (Botany Bay), displayed in the British Museum.",
+              "caption": "The pierced Gweagal red-mangrove bark shield linked to Captain Cook's April 1770 armed landing at Kamay (Botany Bay), held in the British Museum (Oc1978,Q.839): Two Gweagal warriors confronted Cook's boats to defend sacred Dharawal Country before retreating under British musket fire."
+            },
+            {
+              "label": "Message Stick",
+              "image": "/images/australia/museum/aus_museum_message_stick.jpg",
+              "image_alt": "Horizontal carved brown hardwood Aboriginal message stick with deep incised diagonal cuts, an angled chevron, a three-pronged fork, short dashes, and white accession number 1985.2.300 near the right tip.",
+              "caption": "Carved Hardwood Aboriginal Message Stick (19th–early 20th century (ancient tradition)): Notched hardwood carried as a diplomatic passport across First Nations borders long before paper."
+            }
+          ]
         },
         {
           "act": 4,
@@ -8714,7 +8728,10 @@ export default {
             "continuity_anchor": "Across ninety-one years of exclusion and child removal, First Nations survival and legal activism steadily overturned terra nullius.",
             "discussion_prompt": "Why was Eddie Mabo’s victory in 1992 a turning point in Australian law, not just symbolic recognition?",
             "prose_hash": "fae5bdd1028c"
-          }
+          },
+          "image": "/images/australia/museum/aus_museum_abo_call_1938.jpg",
+          "image_alt": "Front page of Issue No. 1 of The Australian ABO CALL dated April 1938, edited by J. T. Patten, featuring a bold headline To all Aborigines!, OUR TEN POINTS, and a photograph of Aboriginal delegates at the 26 January conference.",
+          "caption": "“The Australian Abo Call” Newspaper (Issue No. 1) (April 1938): Priced at 3d in April 1938—First Nations campaigners seized print to demand equal rights."
         }
       ],
       "quick_quiz": [

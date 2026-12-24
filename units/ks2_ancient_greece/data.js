@@ -3456,6 +3456,20 @@ window.UNIT_DATA = {
               "evidential_move": "Contrasts Persian And Greek Gear",
               "story_bridge": "Opposing Sparta's hoplites at Thermopylae, King Xerxes's elite Persian Immortals wore woven robes and carried bows and spears."
             }
+          ],
+          "plate_tabs": [
+            {
+              "label": "Salamis Sea",
+              "image": "/units/ks2_ancient_greece/assets/salamis_narrow_sea_strait_1910.jpg",
+              "image_alt": "Historical view across the narrow coastal waters of the Strait of Salamis near Athens",
+              "caption": "The narrow coastal channel of the Strait of Salamis near Athens, where geography squeezed Persia’s huge invading fleet into tight waters."
+            },
+            {
+              "label": "Spear Butt",
+              "image": "/images/ks2_ancient_greece/museum/greece_museum_04_bronze_spear_butt_met.jpg",
+              "image_alt": "Long horizontal dark-green patinated bronze spear-butt lying on a bright studio surface, featuring a hollow round socket inlaid with delicate silver ivy leaves on the left, a raised collar ring, and a tapering four-sided spike bearing carved Greek capital letters along its lower edge.",
+              "caption": "Inscribed Greek Bronze Spear-Butt (Sauroter) (c. 500 BC): A pointed green bronze spike bolted to the back end of a hoplite spear."
+            }
           ]
         },
         {

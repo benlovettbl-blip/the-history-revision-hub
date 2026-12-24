@@ -8003,7 +8003,21 @@
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> A blinding flash split the sky off Western Australia in October 1952 as Britain set off its first atomic bomb inside a warship. Named <strong>Operation Hurricane</strong>, that blast made Britain the world’s third nuclear power after the USA and the USSR. In May 1957, <strong>Operation Grapple</strong> tested a huge hydrogen bomb over Malden Island.</p><p class=\"prose-p\">Prime Ministers Clement Attlee and Winston Churchill both backed these costly bombs despite tight post-war shortages. Both argued an independent <strong>nuclear deterrent</strong> protected Britain’s world status if America held back.</p>",
           "image": "/images/post_war_britain/pwb_l5_b0_operation_grapple_hbomb_1957.jpg",
           "image_alt": "Towering white thermonuclear mushroom cloud rising high into the Pacific sky from sea level during Britain’s Operation Grapple 1 nuclear test off Malden Island on 15 May 1957",
-          "caption": "Mushroom Cloud of Britain’s Operation Grapple 1 Thermonuclear Test off Malden Island (15 May 1957, Official UK Crown Photograph): Following the 1952 Operation Hurricane atomic test in Australia, Britain tested megaton hydrogen bombs in the Pacific to maintain independent superpower status."
+          "caption": "Mushroom Cloud of Britain’s Operation Grapple 1 Thermonuclear Test off Malden Island (15 May 1957, Official UK Crown Photograph): Following the 1952 Operation Hurricane atomic test in Australia, Britain tested megaton hydrogen bombs in the Pacific to maintain independent superpower status.",
+          "plate_tabs": [
+            {
+              "label": "Op. Grapple",
+              "image": "/images/post_war_britain/pwb_l5_b0_operation_grapple_hbomb_1957.jpg",
+              "image_alt": "Towering white thermonuclear mushroom cloud rising high into the Pacific sky from sea level during Britain’s Operation Grapple 1 nuclear test off Malden Island on 15 May 1957",
+              "caption": "Mushroom Cloud of Britain’s Operation Grapple 1 Thermonuclear Test off Malden Island (15 May 1957, Official UK Crown Photograph): Following the 1952 Operation Hurricane atomic test in Australia, Britain tested megaton hydrogen bombs in the Pacific to maintain independent superpower status."
+            },
+            {
+              "label": "ROC Indicator",
+              "image": "/images/post_war_britain/museum/pwb_museum_05_roc_ground_zero_indicator.jpg",
+              "image_alt": "Composite black-and-white photograph of a Royal Observer Corps Ground Zero Indicator showing four curved gridded paper cards facing compass points inside a dark frame, with an inset of the white ribbed outer drum.",
+              "caption": "Royal Observer Corps Ground Zero Indicator (GZI) (1960s): Four curved paper cards rigged to catch a nuclear fireball even if electricity failed."
+            }
+          ]
         },
         {
           "act": 2,

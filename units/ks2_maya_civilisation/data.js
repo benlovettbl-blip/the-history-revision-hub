@@ -322,7 +322,21 @@ window.UNIT_DATA = {
             ],
             "prose_hash": "cb17784320e4"
           },
-          "pair_bridge": "Harvested maize cobs vs Three Sisters diagram"
+          "pair_bridge": "Harvested maize cobs vs Three Sisters diagram",
+          "plate_tabs": [
+            {
+              "label": "Sacred Cenote",
+              "image": "/units/ks2_maya_civilisation/assets/sacred_cenote_limestone_sinkhole.jpg",
+              "image_alt": "Deep circular limestone cenote sinkhole with hanging vines and fresh green water in Yucatán",
+              "caption": "A deep natural limestone cenote sinkhole in northern Yucatán — vital year-round freshwater wells where porous rock left no surface rivers."
+            },
+            {
+              "label": "Stone Jar",
+              "image": "/images/ks2_maya_civilisation/museum/museum_01_limestone_spouted_jar_met_cc0.jpg",
+              "image_alt": "Mottled grey-brown carved limestone jar with a wide flared rim, T-shaped step patterns around the neck, swirling scrolls across the rounded belly, and a tall vertical pouring spout joined to the rim by a stone bridge with stacked carved blocks down its side.",
+              "caption": "Carved Limestone Bridge-Spouted Jar (c. 50 BC–AD 100): A stone pouring jar carved without metal chisels or a spinning potter’s wheel."
+            }
+          ]
         },
         {
           "act": 3,
@@ -5509,7 +5523,21 @@ window.UNIT_DATA = {
           "caption": "Temple II on Tikal’s Great Plaza — as southern reservoirs dried up, Maya families moved towards northern cenotes and sea trade.",
           "image_caption": "Temple II on Tikal’s Great Plaza — as southern reservoirs dried up, Maya families moved towards northern cenotes and sea trade.",
           "isReversed": true,
-          "sources": []
+          "sources": [],
+          "plate_tabs": [
+            {
+              "label": "Tikal Temple",
+              "image": "/units/ks2_maya_civilisation/assets/tikal_temple_ii_great_plaza.jpg",
+              "image_alt": "Steep limestone staircase and roof comb of Temple II overlooking the grassy Great Plaza at Tikal",
+              "caption": "Temple II on Tikal’s Great Plaza — as southern reservoirs dried up, Maya families moved towards northern cenotes and sea trade."
+            },
+            {
+              "label": "Frog Vessel",
+              "image": "/images/ks2_maya_civilisation/museum/museum_06_plumbate_frog_vessel_lacma_pd.jpg",
+              "image_alt": "Glossy bronze-grey glazed clay jar on a dark-to-warm studio backdrop, sculpted in relief with a crouching frog lifting its head upward, showing bulging eyes, dotted shoulder pads, and folded grooved legs wrapping round the vessel belly.",
+              "caption": "Maya Plumbate Ceramic Frog Trade Vessel (AD 900–1200): A shiny Postclassic frog jar proving Maya craft and trade thrived after AD 900."
+            }
+          ]
         },
         {
           "act": 3,

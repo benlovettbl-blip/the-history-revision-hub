@@ -2062,7 +2062,21 @@ export default {
           "image_alt": "1909 photograph showing the launch of Royal Navy dreadnought battleship HMS Neptune at Portsmouth",
           "caption": "Launch of the British dreadnought HMS Neptune in 1909, built during the height of public cries of \"We want eight, and we won’t wait!\" (Public Domain).",
           "image_align": "left",
-          "pair_bridge": "British Admiralty urgency vs American poker satire"
+          "pair_bridge": "British Admiralty urgency vs American poker satire",
+          "plate_tabs": [
+            {
+              "label": "HMS Dreadnought",
+              "image": "/images/aqa_conflict_ww1/l02_b4_hms_neptune_1909.jpg",
+              "image_alt": "1909 photograph showing the launch of Royal Navy dreadnought battleship HMS Neptune at Portsmouth",
+              "caption": "Launch of the British dreadnought HMS Neptune in 1909, built during the height of public cries of \"We want eight, and we won’t wait!\" (Public Domain)."
+            },
+            {
+              "label": "Toy Battleship",
+              "image": "/images/great_war/museum/gw1_museum_dreadnought_toy.jpg",
+              "image_alt": "Grey-painted wooden toy battleship assembled from interlocking blocks with three black-and-red funnels, a tall mast, and miniature gun turrets, displayed on a yellow museum shelf beside a toy cannon and an illustrated box reading DREADNAUGHT BATTLESHIP BUILDER.",
+              "caption": "Edwardian Painted Wooden “Dreadnaught” Toy Battleship (c. 1906–1913): A grey wooden nursery toy proving warship fever reached children’s carpets before 1914."
+            }
+          ]
         },
         {
           "id": "aqa_conflict_ww1_l2_s5",
@@ -3585,7 +3599,21 @@ export default {
           "image": "/images/aqa_conflict_ww1/l03_b3_bosnian_crisis_1908.jpg",
           "image_alt": "1908 French newspaper Le Petit Journal cover showing Emperor Franz Joseph grabbing Bosnia while European rivals watch",
           "caption": "Cover of Le Petit Journal (October 1908) showing Austria-Hungary seizing Bosnia while the Ottoman Sultan and rival powers react (Public Domain).",
-          "image_align": "right"
+          "image_align": "right",
+          "plate_tabs": [
+            {
+              "label": "Bosnian Crisis",
+              "image": "/images/aqa_conflict_ww1/l03_b3_bosnian_crisis_1908.jpg",
+              "image_alt": "1908 French newspaper Le Petit Journal cover showing Emperor Franz Joseph grabbing Bosnia while European rivals watch",
+              "caption": "Cover of Le Petit Journal (October 1908) showing Austria-Hungary seizing Bosnia while the Ottoman Sultan and rival powers react (Public Domain)."
+            },
+            {
+              "label": "Bosnia Stamp",
+              "image": "/images/great_war/museum/gw1_museum_bosnia_1906_stamp.jpg",
+              "image_alt": "Dark green perforated 30-heller Austro-Hungarian postage stamp reading BOSNIEN-HERZEGOWINA in German at the top, showing a man in a fez leading a pack-horse along a mountain road, with a curved circular postmark at upper right.",
+              "caption": "Austro-Hungarian “Bosnien-Herzegowina” 30-Heller Stamp (1906): Two years before Vienna annexed Bosnia, imperial mail already stamped German across local letters."
+            }
+          ]
         },
         {
           "id": "aqa_conflict_ww1_l3_s4",
@@ -5066,7 +5094,21 @@ export default {
           "image": "/images/aqa_conflict_ww1/l04_b2_franz_ferdinand_car_1914.jpg",
           "image_alt": "Archduke Franz Ferdinand and Duchess Sophie boarding their open-top motorcar in Sarajevo on 28 June 1914",
           "caption": "Archduke Franz Ferdinand and his wife Sophie stepping into their open-top car in Sarajevo shortly before Gavrilo Princip fired the fatal shots (Public Domain).",
-          "image_align": "right"
+          "image_align": "right",
+          "plate_tabs": [
+            {
+              "label": "Sarajevo",
+              "image": "/images/aqa_conflict_ww1/l04_b2_franz_ferdinand_car_1914.jpg",
+              "image_alt": "Archduke Franz Ferdinand and Duchess Sophie boarding their open-top motorcar in Sarajevo on 28 June 1914",
+              "caption": "Archduke Franz Ferdinand and his wife Sophie stepping into their open-top car in Sarajevo shortly before Gavrilo Princip fired the fatal shots (Public Domain)."
+            },
+            {
+              "label": "Sarajevo Car",
+              "image": "/images/great_war/museum/gw1_museum_sarajevo_car_hgm.jpg",
+              "image_alt": "Dark green open-top 1910 Gräf and Stift touring car with folded leather roof, spare tyre strapped to the side, and wooden steering wheel, roped off on cobblestones inside a museum gallery in front of a mural of Sarajevo street scenes.",
+              "caption": "Open-Top Gräf & Stift Double Phaeton Touring Car (Built 1910 · Preserved 1914): An unarmoured open car roped off on cobblestones—where one wrong turn triggered the July Crisis."
+            }
+          ]
         },
         {
           "id": "aqa_conflict_ww1_l4_s2",
@@ -8172,7 +8214,10 @@ export default {
             "title": "Attack vs Defence: Why Trenches Created Deadlock",
             "placement": "stage",
             "prose_hash": "468ed8ca633e"
-          }
+          },
+          "image": "/images/great_war_part2/museum/gw2_museum_02_acme_trench_whistle.jpg",
+          "image_alt": "Nickel-plated brass Acme trench whistle resting sideways on white, showing green verdigris corrosion, worn plating exposing golden brass, an embossed rose with stamped design number 576579, an open top sound slot, and a heavy rear split ring.",
+          "caption": "Acme “Rose” Nickel-Plated Brass Trench Whistle (1914–1918): A 52 mm Birmingham pea-whistle whose shrill blast ordered infantry out over Somme parapets."
         },
         {
           "id": "aqa_conflict_ww1_l6_s4",
@@ -11161,7 +11206,21 @@ export default {
           "image": "/images/aqa_conflict_ww1/ki_mustafa_kemal.jpg",
           "image_alt": "1915 archival photograph of Ottoman commander Mustafa Kemal observing trenches at Gallipoli",
           "caption": "Ottoman commander Mustafa Kemal in the Gallipoli trenches in 1915, whose swift leadership halted the ANZAC landings (Public Domain).",
-          "image_align": "right"
+          "image_align": "right",
+          "plate_tabs": [
+            {
+              "label": "Gallipoli",
+              "image": "/images/aqa_conflict_ww1/ki_mustafa_kemal.jpg",
+              "image_alt": "1915 archival photograph of Ottoman commander Mustafa Kemal observing trenches at Gallipoli",
+              "caption": "Ottoman commander Mustafa Kemal in the Gallipoli trenches in 1915, whose swift leadership halted the ANZAC landings (Public Domain)."
+            },
+            {
+              "label": "Anzac Medal",
+              "image": "/images/great_war_part2/museum/gw2_museum_03_anzac_aif_medal_1918.jpg",
+              "image_alt": "Circular tarnished silvered medallion with a fixed top suspension ring on off-white, depicting a soldier in profile wearing an upturned slouch hat pinned with a Rising Sun badge, bordered by HONOR TO THE A.I.F. and tiny S & S maker initials.",
+              "caption": "1918 “Honor to the A.I.F.” Anzac Day Medallion (April 1918): A tiny Melbourne school-fundraiser pendant that turned Gallipoli’s defeat into Australian identity."
+            }
+          ]
         },
         {
           "id": "aqa_conflict_ww1_l8_s2",
@@ -17359,7 +17418,10 @@ export default {
             "placement": "post_stage_5",
             "prose_hash": "82a0867f3998"
           },
-          "pair_bridge": "Hindenburg’s defeat plea vs Britain’s rationed endurance"
+          "pair_bridge": "Hindenburg’s defeat plea vs Britain’s rationed endurance",
+          "image": "/images/great_war_part2/museum/gw2_museum_06_silver_war_badge.jpg",
+          "image_alt": "Circular open-work sterling silver brooch on white, featuring a pierced GRI royal cypher topped by an Imperial Crown, encircled by FOR KING AND EMPIRE and SERVICES RENDERED, with a horizontal rear pin visible behind.",
+          "caption": "1914–1918 Silver War Badge (“Services Rendered”) (1916–1920): A silver lapel brooch worn only on civilian coats by wounded, gassed, or shell-shocked survivors."
         }
       ],
       "workbook_stages": [

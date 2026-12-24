@@ -898,7 +898,21 @@ export default {
           "image": "/images/ks3_was/was_l1_b2_roman_hypocaust_pilae_bath.jpg",
           "image_alt": "Excavated subterranean Roman hypocaust heating chamber at the Roman Baths in Bath showing dozens of stacked square terracotta brick pilae pillars supporting a former bathhouse floor",
           "caption": "Excavated Roman Hypocaust Pilae Stacks at the Roman Baths, Bath (Aquae Sulis): Rows of stacked terracotta brick pillars held up the bathhouse mosaic floor so roaring hot air from the underground furnace could circulate beneath the thermae steam rooms.",
-          "pair_bridge": "Bathhouse cutaway design vs ordinary bather curse"
+          "pair_bridge": "Bathhouse cutaway design vs ordinary bather curse",
+          "plate_tabs": [
+            {
+              "label": "Roman Baths",
+              "image": "/images/ks3_was/was_l1_b2_roman_hypocaust_pilae_bath.jpg",
+              "image_alt": "Excavated subterranean Roman hypocaust heating chamber at the Roman Baths in Bath showing dozens of stacked square terracotta brick pilae pillars supporting a former bathhouse floor",
+              "caption": "Excavated Roman Hypocaust Pilae Stacks at the Roman Baths, Bath (Aquae Sulis): Rows of stacked terracotta brick pillars held up the bathhouse mosaic floor so roaring hot air from the underground furnace could circulate beneath the thermae steam rooms."
+            },
+            {
+              "label": "Roman Strigil",
+              "image": "/images/water_and_sanitation/museum_01_roman_bronze_strigil_met.jpg",
+              "image_alt": "Curved green-patinated Roman bronze bathhouse strigil with a hollow scraping blade and straight double-slotted handle.",
+              "caption": "Curved Roman Bronze Bathhouse Strigil (1st–2nd century AD): Before soap—how Roman bathers scraped olive oil and street dust off their skin."
+            }
+          ]
         },
         {
           "act": 4,
@@ -4647,7 +4661,21 @@ export default {
             "discussion_prompt": "Why did clever inventions like Harington’s toilet and the New River leave ordinary Stuart Londoners just as exposed to disease?",
             "prose_hash": "59270026655d"
           },
-          "pair_bridge": "Weekly death bill vs sworn women searchers"
+          "pair_bridge": "Weekly death bill vs sworn women searchers",
+          "plate_tabs": [
+            {
+              "label": "1665 Broadside",
+              "image": "/images/great_plague_1665_broadside.jpg",
+              "image_alt": "John Dunstall’s 1665 nine-panel pictorial broadside London’s Dreadful Visitation showing plague sickrooms, red-crossed quarantined houses, fleeing barges on the Thames, dead-carts, and mass burial pits",
+              "caption": "John Dunstall, London’s Dreadful Visitation (1665–1666 Pictorial Broadside): Contemporary nine-panel woodcut documenting quarantined houses, Searchers of the Dead, smoking miasma fires, and overflowing parish burial pits during the Great Plague of 1665."
+            },
+            {
+              "label": "Plague Pomander",
+              "image": "/images/water_and_sanitation/museum_03_early_modern_pomanders_wellcome.jpg",
+              "image_alt": "Three 16th–17th century silver and gold pomander spheres on dark glass, the right silver sphere unscrewed open like an eight-petal flower showing a spice compartment engraved Macis.",
+              "caption": "Early Modern Silver & Gold Plague Pomanders (16th–17th century): Unscrew the silver petals: “Macis” spice compartments built to fight “bad air”."
+            }
+          ]
         }
       ],
       "tasks": [
@@ -6026,7 +6054,21 @@ export default {
           "image_alt": "Gustave Doré’s 1872 wood engraving Over London—By Rail looking out from under a dark brick railway arch across cramped, smoke-choked rows of back-to-back Victorian terrace tenements and tiny laundry-hung yards",
           "caption": "Gustave Doré, Over London—By Rail (1872): Industrialisation crammed millions of factory families into airless back-to-back brick slums where up to sixty residents shared a single overflowing courtyard privy and working-class life expectancy fell to nineteen years.",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Sixty tired factory workers often queued for a single courtyard toilet before dawn. During the <strong>Industrial Revolution</strong>, steam mills pulled millions of country families into smoky boomtowns like Manchester, Birmingham, and Leeds. Greedy builders packed workers into damp cellars and airless <strong>back-to-back</strong> slums.</p><p class=\"prose-p\">Rain washed raw filth from overflowing <strong>midden heaps</strong> straight into shared street water pumps. In 1840s Manchester, working-class life expectancy plunged to just nineteen years, less than half the rural countryside average.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Sixty tired factory workers often queued for a single courtyard toilet before dawn. During the <strong>Industrial Revolution</strong>, steam mills pulled millions of country families into smoky boomtowns like Manchester, Birmingham, and Leeds. Greedy builders packed workers into damp cellars and airless <strong>back-to-back</strong> slums.</p><p class=\"prose-p\">Rain washed raw filth from overflowing <strong>midden heaps</strong> straight into shared street water pumps. In 1840s Manchester, working-class life expectancy plunged to just nineteen years, less than half the rural countryside average.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Sixty tired factory workers often queued for a single courtyard toilet before dawn. During the <strong>Industrial Revolution</strong>, steam mills pulled millions of country families into smoky boomtowns like Manchester, Birmingham, and Leeds. Greedy builders packed workers into damp cellars and airless <strong>back-to-back</strong> slums.</p><p class=\"prose-p\">Rain washed raw filth from overflowing <strong>midden heaps</strong> straight into shared street water pumps. In 1840s Manchester, working-class life expectancy plunged to just nineteen years, less than half the rural countryside average.</p>",
+          "plate_tabs": [
+            {
+              "label": "Doré London",
+              "image": "/images/ks3_was/was_l4_b0_dore_over_london_by_rail_1872.jpg",
+              "image_alt": "Gustave Doré’s 1872 wood engraving Over London—By Rail looking out from under a dark brick railway arch across cramped, smoke-choked rows of back-to-back Victorian terrace tenements and tiny laundry-hung yards",
+              "caption": "Gustave Doré, Over London—By Rail (1872): Industrialisation crammed millions of factory families into airless back-to-back brick slums where up to sixty residents shared a single overflowing courtyard privy and working-class life expectancy fell to nineteen years."
+            },
+            {
+              "label": "Chamber Pot",
+              "image": "/images/water_and_sanitation/museum_04_pewter_chamber_pot_wellcome.jpg",
+              "image_alt": "Dark-grey heavy pewter chamber pot with a wide flat rim, sturdy curved handle with thumb-spur, and incised horizontal lathe rings.",
+              "caption": "Heavy Pewter Bedside Chamber Pot (“SUR 22”) (18th–early 19th century): Why industrial-era cesspools overflowed straight into working-class drinking pumps."
+            }
+          ]
         },
         {
           "ref": "[4.2]",
@@ -7919,7 +7961,21 @@ export default {
             ],
             "discussion_prompt": "Why did both Pasteur’s proof and working-class votes matter for the 1875 Act?",
             "prose_hash": "77e8d3bbfb56"
-          }
+          },
+          "plate_tabs": [
+            {
+              "label": "Crossness 1865",
+              "image": "/images/ks3_was/was_l4_card_crossness_pumping_station.jpg",
+              "image_alt": "Victorian brick Crossness Pumping Station in south-east London with Romanesque arched windows built for Joseph Bazalgette’s intercepting sewer network",
+              "caption": "Crossness Pumping Station, London (1865): Following the 1875 Public Health Act, councils across Britain built clean piped waterworks, sewers, and steam pumping houses to end epidemic cholera."
+            },
+            {
+              "label": "Water Filter",
+              "image": "/images/water_and_sanitation/museum_06_chamberland_water_filter_wellcome.jpg",
+              "image_alt": "Tall glazed stoneware Pasteur-Chamberland water filter cylinder with white relief plaque reading PASTEUR (CHAMBERLAND) FILTER and 147 HOUNDSDITCH LONDON.",
+              "caption": "Pasteur–Chamberland Glazed Stoneware Water Filter (J. Defries & Sons, London) (c. 1884–1895): Pasteur’s French lab science turned into a Victorian kitchen water jar."
+            }
+          ]
         }
       ],
       "video": [

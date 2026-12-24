@@ -3617,7 +3617,21 @@
           "isReversed": true,
           "image": "/images/aqa_germany/l03_b4_hyperinflation_children_1923.jpg",
           "image_alt": "Archival 1923 photograph of young German children sitting outdoors stacking tall pyramids of worthless bundled paper Reichsmark banknotes like toy blocks",
-          "caption": "German children stacking bundles of worthless Reichsmark banknotes like wooden toy bricks during the peak of the 1923 hyperinflation crisis (Public Domain)."
+          "caption": "German children stacking bundles of worthless Reichsmark banknotes like wooden toy bricks during the peak of the 1923 hyperinflation crisis (Public Domain).",
+          "plate_tabs": [
+            {
+              "label": "Ruhr Crisis",
+              "image": "/images/aqa_germany/l03_b4_hyperinflation_children_1923.jpg",
+              "image_alt": "Archival 1923 photograph of young German children sitting outdoors stacking tall pyramids of worthless bundled paper Reichsmark banknotes like toy blocks",
+              "caption": "German children stacking bundles of worthless Reichsmark banknotes like wooden toy bricks during the peak of the 1923 hyperinflation crisis (Public Domain)."
+            },
+            {
+              "label": "Notgeld Coin",
+              "image": "/images/weimar_nazi_germany/museum/museum_01_meissen_notgeld_1921.jpg",
+              "image_alt": "Obverse and reverse of a reddish-brown fired stoneware token on a dark speckled ground: one face reads “HOCHBAHN / 40 / HAMBURG” inside a scalloped rim, while the reverse shows a winged child above Meissen’s tiny crossed swords.",
+              "caption": "Meissen Stoneware “Notgeld” 40-Pfennig Coin (1921): Germany’s luxury porcelain kilns fired clay tram coins two years before 1923 hyperinflation."
+            }
+          ]
         },
         {
           "stage": 5,
@@ -5037,7 +5051,21 @@
           "isReversed": true,
           "image": "/images/aqa_germany/l04_b4_bauhaus_dessau_gropius.jpg",
           "image_alt": "Photograph of Walter Gropius’s iconic modernist Bauhaus building in Dessau featuring crisp white concrete, glass curtain walls, and vertical BAUHAUS lettering",
-          "caption": "Walter Gropius’s pioneering Bauhaus design school in Dessau (1925–26), showcasing clean geometric glass-and-steel modernism (Public Domain)."
+          "caption": "Walter Gropius’s pioneering Bauhaus design school in Dessau (1925–26), showcasing clean geometric glass-and-steel modernism (Public Domain).",
+          "plate_tabs": [
+            {
+              "label": "Weimar Culture",
+              "image": "/images/aqa_germany/l04_b4_bauhaus_dessau_gropius.jpg",
+              "image_alt": "Photograph of Walter Gropius’s iconic modernist Bauhaus building in Dessau featuring crisp white concrete, glass curtain walls, and vertical BAUHAUS lettering",
+              "caption": "Walter Gropius’s pioneering Bauhaus design school in Dessau (1925–26), showcasing clean geometric glass-and-steel modernism (Public Domain)."
+            },
+            {
+              "label": "1929 3-Mark",
+              "image": "/images/weimar_nazi_germany/museum/museum_02_weimar_constitution_coin_1929.jpg",
+              "image_alt": "Circular silver coin on a plain white background showing a bare right hand raised in a two-fingered oath inside an arch, ringed by “TREUE DER VERFASSUNG” and dated “1919·1929 / 11. AUGUST / G” below.",
+              "caption": "Weimar Constitution 10th-Anniversary 3-Reichsmark Coin (11 August 1929): Two fingers raised in silver—pleading for constitutional loyalty weeks before 1929’s crash."
+            }
+          ]
         },
         {
           "stage": 5,
@@ -8164,7 +8192,10 @@
             "title": "Why Different Social Groups Backed the Nazis",
             "placement": "stage",
             "prose_hash": "d6e8e4e7972a"
-          }
+          },
+          "image": "/images/weimar_nazi_germany/museum/museum_03_reichstag_ballot_nov1932.jpg",
+          "image_alt": "Aged cream paper Reichstag election ballot for Württemberg in black Gothic type on a perforated grey museum mount, listing 22 parties down to number 29 with a handwritten “X” marked in circle 2 for the Social Democrats.",
+          "caption": "November 1932 Württemberg Reichstag Election Ballot (6 November 1932): Twenty-two party lists on one ballot—and a voter’s “X” crossed against Hitler in November 1932."
         },
         {
           "stage": 5,
@@ -12804,7 +12835,21 @@
           "image": "/images/aqa_germany/l09_b2_autobahn_construction_1939.jpg",
           "image_alt": "Archival 1939 photograph showing heavy excavation and road-building crews cutting a wide Reichsautobahn motorway near Berlin-Nikolassee",
           "caption": "Heavy construction along a Reichsautobahn motorway cutting near Berlin in 1939; workers gained steady jobs yet lost all independent trade union rights (CC BY 4.0).",
-          "pair_bridge": "Unfulfilled KdF savings promise vs underground shop-floor discontent"
+          "pair_bridge": "Unfulfilled KdF savings promise vs underground shop-floor discontent",
+          "plate_tabs": [
+            {
+              "label": "DAF Workers",
+              "image": "/images/aqa_germany/l09_b2_autobahn_construction_1939.jpg",
+              "image_alt": "Archival 1939 photograph showing heavy excavation and road-building crews cutting a wide Reichsautobahn motorway near Berlin-Nikolassee",
+              "caption": "Heavy construction along a Reichsautobahn motorway cutting near Berlin in 1939; workers gained steady jobs yet lost all independent trade union rights (CC BY 4.0)."
+            },
+            {
+              "label": "WHW Pin Badge",
+              "image": "/images/weimar_nazi_germany/museum/museum_05_whw_fundraising_badge_1935.jpg",
+              "image_alt": "Rectangular silver-framed cream cloth pin badge on dark woven fabric, embroidered with an orange-and-brown smiling jester playing a lute beside cursive red-brown text “Willst Du rechte Freud’ so mildere Anderer Leid!” and dark Gothic “W.H.W. 1935/36”.",
+              "caption": "‘Winterhilfswerk’ (Winter Relief) Embroidered Pin Badge (1935–1936): A cheerful embroidered jester pin that turned winter charity into a coat-lapel loyalty test."
+            }
+          ]
         },
         {
           "stage": 4,
@@ -14279,7 +14324,21 @@
           "image": "/images/aqa_germany/l10_b3_bdm_danzig_1937.jpg",
           "image_alt": "Archival 1937 photograph of teenage German girls in white blouses, dark skirts, and neckerchiefs of the League of German Maidens (BDM) smiling outdoors",
           "caption": "Teenage girls wearing the white blouse and dark skirt uniform of the League of German Maidens (BDM) in 1937, trained in physical fitness and homemaking (Public Domain).",
-          "pair_bridge": "Regimented youth display hall vs personal BDM reflection"
+          "pair_bridge": "Regimented youth display hall vs personal BDM reflection",
+          "plate_tabs": [
+            {
+              "label": "Hitler Youth",
+              "image": "/images/aqa_germany/l10_b3_bdm_danzig_1937.jpg",
+              "image_alt": "Archival 1937 photograph of teenage German girls in white blouses, dark skirts, and neckerchiefs of the League of German Maidens (BDM) smiling outdoors",
+              "caption": "Teenage girls wearing the white blouse and dark skirt uniform of the League of German Maidens (BDM) in 1937, trained in physical fitness and homemaking (Public Domain)."
+            },
+            {
+              "label": "1936 Torch",
+              "image": "/images/weimar_nazi_germany/museum/museum_04_olympic_torch_1936.jpg",
+              "image_alt": "Brushed silver-grey steel cylinder and circular burner dish mounted inside a dark crimson museum case, engraved around the top rim “ALS DANK DEM TRÄGER * ORGANISATIONS-KOMITEE FÜR DIE XI. OLYMPIADE BERLIN 1936 *”.",
+              "caption": "1936 Berlin Olympic Krupp Stainless Steel Torch (July–August 1936): Krupp armaments steel disguised as ancient Greek fire for Hitler’s 1936 Olympic stage."
+            }
+          ]
         },
         {
           "stage": 5,
@@ -15882,7 +15941,10 @@
             "placement": "post_stage_5",
             "continuity_anchor": "Hitler’s false \"Aryan\" master-race myth and core antisemitism remained constant, driving every shift from boycotts to mass murder.",
             "prose_hash": "f102008833a7"
-          }
+          },
+          "image": "/images/weimar_nazi_germany/museum/museum_06_passport_j_stamp_1939.jpg",
+          "image_alt": "Open German passport booklet on a dark background: the patterned right page reads “DEUTSCHES REICH” above an eagle-and-swastika seal, Stettin police stamp, a large stamped “J” dated “3.4.39” beside “REISEPASS”, and handwritten “Israel” before “Siegfried Jacobsberg”.",
+          "caption": "German ‘J’-Stamped Passport of Siegfried Jacobsberg (3 April 1939): One Stettin police stamp—a giant “J” and forced name “Israel”—marks state exclusion before exile."
         },
         {
           "stage": 4,

@@ -5663,6 +5663,20 @@ export default {
               "evidential_move": "Evidences Firepower Behind Rapid Conquest",
               "story_bridge": "Photographed beside inventor Hiram Maxim, this belt-fed automatic gun shows the lethal mechanical firepower that let small European columns shatter massed African armies at Omdurman."
             }
+          ],
+          "plate_tabs": [
+            {
+              "label": "Omdurman 1898",
+              "image": "/images/ks3_sbe/sbe_l4_b2_battle_of_omdurman_1898.jpg",
+              "image_alt": "1898 colour chromolithograph by A. Sutherland titled OMDURMAN — THE FIRST BATTLE — 6.30 a.m. SEPTEMBER 2nd, 1898 showing ranks of British, Sudanese, and Egyptian infantry and Maxim machine-gun batteries firing across open desert against thousands of charging Mahdist warriors",
+              "caption": "'Omdurman — The First Battle, 2 September 1898' (A. Sutherland chromolithograph, Wellcome Collection V0041182): Numbered key 20–21 marks General Kitchener’s belt-fed Maxim machine-gun batteries, whose devastating firepower left over 10,000 Mahdist fighters dead."
+            },
+            {
+              "label": "Quinine Bottle",
+              "image": "/images/second_british_empire/museum_04_quinine_bottle_wellcome.jpg",
+              "image_alt": "Clear cylindrical glass apothecary bottle with a cork stopper filled with tan powder, wearing a worn buff paper label printed SULPHATE OF QUININE, Prepared by HOWARDS & SONS, Stratford, LONDON, with handwritten ink annotations layered over it.",
+              "caption": "Glass Apothecary Bottle of Sulphate of Quinine (Howards & Sons, Stratford, London) (1860–1910): Bitter tan powder bottled in East London that helped European armies survive inland Africa."
+            }
           ]
         },
         {
@@ -7098,7 +7112,21 @@ export default {
           "image": "/images/great_exhibition_1851.jpg",
           "caption": "'The Crystal Palace in Hyde Park for Grand International Exhibition of 1851' (Read & Co., London, 1851): Visited by six million people, the Great Exhibition showcased British steam machinery alongside colonial treasures including the confiscated Koh-i-Noor diamond.",
           "image_alt": "Hand-coloured 1851 engraving titled THE CRYSTAL PALACE IN HYDE PARK FOR GRAND INTERNATIONAL EXHIBITION OF 1851 showing Joseph Paxton’s vast glass-and-iron exhibition hall flying flags behind carriages and visitors in Hyde Park",
-          "pair_bridge": "Rising national wage data vs matchgirls’ sweatshop letter"
+          "pair_bridge": "Rising national wage data vs matchgirls’ sweatshop letter",
+          "plate_tabs": [
+            {
+              "label": "Crystal Palace",
+              "image": "/images/great_exhibition_1851.jpg",
+              "image_alt": "Hand-coloured 1851 engraving titled THE CRYSTAL PALACE IN HYDE PARK FOR GRAND INTERNATIONAL EXHIBITION OF 1851 showing Joseph Paxton’s vast glass-and-iron exhibition hall flying flags behind carriages and visitors in Hyde Park",
+              "caption": "'The Crystal Palace in Hyde Park for Grand International Exhibition of 1851' (Read & Co., London, 1851): Visited by six million people, the Great Exhibition showcased British steam machinery alongside colonial treasures including the confiscated Koh-i-Noor diamond."
+            },
+            {
+              "label": "1851 Kerchief",
+              "image": "/images/second_british_empire/museum_06_great_exhibition_handkerchief_1851.jpg",
+              "image_alt": "Square Turkey-red cotton handkerchief printed in dark sepia and cream with THE GREAT INDUSTRIAL PALACE, Queen Victoria above, Prince Albert below, crowds before the glass Crystal Palace, and four corner ribbons reading EUROPE, ASIA, AFRICA, and AMERICA.",
+              "caption": "“The Great Industrial Palace” Printed Turkey-Red Souvenir Handkerchief (1851): Four corners of the globe printed onto Turkey-red cotton around London’s 1851 Crystal Palace."
+            }
+          ]
         },
         {
           "theme_heading": "Colonial Infrastructure: Railways, Canals & Telegraphs (1853–1900)",
@@ -7131,7 +7159,21 @@ export default {
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Indian scholar <strong>Dadabhai Naoroji</strong> turned Britain’s own tax records against the Raj. From 1867 onward, the Bombay teacher proved his <strong>Drain of Wealth</strong> thesis in books and speeches. He showed that Britain shifted millions of pounds in Indian taxes to London each year without fair return.</p>\n<p class=\"prose-p\">Peasant taxes even paid for British imperial wars and pensions spent by retired officials in England. That steady drain starved India of money for schools and local trade. In 1892, Finsbury voters in London elected Naoroji as Britain’s first Indian MP.</p>",
           "image": "/images/dadabhai_naoroji.jpg",
           "caption": "Portrait of Dadabhai Naoroji (1892, National Portrait Gallery): Britain’s first Indian MP used official colonial tax records to prove how the 'Drain of Wealth' siphoned millions of pounds annually from India to London.",
-          "image_alt": "1892 studio portrait photograph of Dadabhai Naoroji, Britain’s first Indian MP, wearing dark Parsi headgear, round spectacles, a white beard, and a high-collared dark coat"
+          "image_alt": "1892 studio portrait photograph of Dadabhai Naoroji, Britain’s first Indian MP, wearing dark Parsi headgear, round spectacles, a white beard, and a high-collared dark coat",
+          "plate_tabs": [
+            {
+              "label": "D. Naoroji",
+              "image": "/images/dadabhai_naoroji.jpg",
+              "image_alt": "1892 studio portrait photograph of Dadabhai Naoroji, Britain’s first Indian MP, wearing dark Parsi headgear, round spectacles, a white beard, and a high-collared dark coat",
+              "caption": "Portrait of Dadabhai Naoroji (1892, National Portrait Gallery): Britain’s first Indian MP used official colonial tax records to prove how the 'Drain of Wealth' siphoned millions of pounds annually from India to London."
+            },
+            {
+              "label": "Matchboxes",
+              "image": "/images/second_british_empire/museum_05_bryant_may_matchbox_wellcome.jpg",
+              "image_alt": "Four Bryant & May matchboxes arranged on a vivid royal-blue backdrop, including an open red-and-green striped Pearl Matches tray with pink match tips and a cream Special Safety Match box printed IS NOT POISONOUS.",
+              "caption": "Bryant & May Safety Matchboxes (“Special Safety Match — Is Not Poisonous”) (1890–1910): A cheap Bow matchbox stamped “IS NOT POISONOUS” after women workers struck in 1888."
+            }
+          ]
         },
         {
           "theme_heading": "The 1911 Delhi Durbar and Swadeshi Resistance (1905–1914)",

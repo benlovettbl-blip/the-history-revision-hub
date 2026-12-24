@@ -7019,7 +7019,21 @@
           "image": "/images/eee/kt1/mary_escaping_lochleven_shirreff.jpg",
           "image_alt": "18th-century oil painting dramatising Mary, Queen of Scots escaping Lochleven Castle by boat at night.",
           "caption": "Mary, Queen of Scots Escaping from Lochleven Castle (18th-century historical painting after Charles Shirreff): Illustrating Mary’s dramatic May 1568 escape by boat before her defeat at Langside drove her into England.",
-          "pair_bridge": "Disputed Casket Letters vs Hampton Court inquiry venue"
+          "pair_bridge": "Disputed Casket Letters vs Hampton Court inquiry venue",
+          "plate_tabs": [
+            {
+              "label": "Lochleven",
+              "image": "/images/eee/kt1/mary_escaping_lochleven_shirreff.jpg",
+              "image_alt": "18th-century oil painting dramatising Mary, Queen of Scots escaping Lochleven Castle by boat at night.",
+              "caption": "Mary, Queen of Scots Escaping from Lochleven Castle (18th-century historical painting after Charles Shirreff): Illustrating Mary’s dramatic May 1568 escape by boat before her defeat at Langside drove her into England."
+            },
+            {
+              "label": "Casket Box",
+              "image": "/images/eee/museum/museum_02_mary_stuart_silver_casket.jpg",
+              "image_alt": "Domed silver-gilt miniature strongbox with pierced scrollwork lid panels, rosette-studded straps, and a blank front plaque, photographed on dark cloth beside its detached lock and ornate trefoil key.",
+              "caption": "Silver-Gilt French Strongbox Linked to the “Casket Letters” (c. 1500 (1568 Inquiry)): Pierced French silver linked to the 1568 letters that trapped Mary, Queen of Scots."
+            }
+          ]
         },
         {
           "stage": 5,
@@ -10734,7 +10748,21 @@
           "image": "/images/eee/kt2/seville_spanish_treasure_fleet_16c.jpg",
           "image_alt": "Sixteenth-century panoramic oil painting attributed to Alonso Sánchez Coello showing Spanish New World treasure galleons anchored on the Guadalquivir River at Seville",
           "caption": "Seville and the New World Silver Monopoly (c. 1576–1600, Museo de América, Madrid): Spain’s Guadalquivir treasure port, whose closed imperial monopoly English privateers like Hawkins and Drake defied across the Spanish Main.",
-          "heading": "COMMERCIAL RIVALRY AND PRIVATEERING IN THE NEW WORLD"
+          "heading": "COMMERCIAL RIVALRY AND PRIVATEERING IN THE NEW WORLD",
+          "plate_tabs": [
+            {
+              "label": "Seville Fleet",
+              "image": "/images/eee/kt2/seville_spanish_treasure_fleet_16c.jpg",
+              "image_alt": "Sixteenth-century panoramic oil painting attributed to Alonso Sánchez Coello showing Spanish New World treasure galleons anchored on the Guadalquivir River at Seville",
+              "caption": "Seville and the New World Silver Monopoly (c. 1576–1600, Museo de América, Madrid): Spain’s Guadalquivir treasure port, whose closed imperial monopoly English privateers like Hawkins and Drake defied across the Spanish Main."
+            },
+            {
+              "label": "Philip II Coin",
+              "image": "/images/eee/museum/museum_03_philip_ii_philipsdaalder_1558.jpg",
+              "image_alt": "Wide silver 1558 Philipsdaalder coin on red cloth showing King Philip II’s bearded profile in plate armour and a ruffled collar, bordered by beads and Latin text reading PHS D G HISP ANG Z REX DVX GEL 1558.",
+              "caption": "King Philip II Silver “Philipsdaalder” Coin (1558): In 1558 Philip II still stamped “King of England” on his Dutch silver."
+            }
+          ]
         },
         {
           "stage": 3,
@@ -18740,7 +18768,21 @@
             "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Sharp growth in **poverty** and **vagabondage** across Elizabethan England began with a rapid rise in population. Between 1558 and 1588, England’s population rose from roughly 3 million to nearly 4 million people. Fast-growing towns like London and Norwich outstripped local grain supplies, driving up bread prices and cottage rents everywhere.</p>",
             "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Rural hardship deepened whenever wet summers ruined harvests in the 1570s, worsening sharp price **inflation** lingering from earlier Tudor **coin debasement**. With surplus labourers competing for scarce work and the **1563 Statute of Artificers** capping maximum wages, real wages plunged and thousands of poor families went hungry.</p>"
           ],
-          "act_title": "Stage 1: Population Growth & Rising Prices — How did rapid population growth and bad harvests fuel food inflation?"
+          "act_title": "Stage 1: Population Growth & Rising Prices — How did rapid population growth and bad harvests fuel food inflation?",
+          "plate_tabs": [
+            {
+              "label": "Silver Shilling",
+              "image": "/images/aqa_elizabethan_england/l07_silver_shilling.jpg",
+              "image_alt": "Obverse and reverse photograph of a hammered silver shilling of Queen Elizabeth I.",
+              "caption": "Elizabethan Silver Shilling: After earlier Tudor coin debasement wrecked public trust in money, price inflation and rising food costs squeezed labourers’ real wages throughout Elizabeth’s reign."
+            },
+            {
+              "label": "Spice Pomander",
+              "image": "/images/eee/museum/museum_05_elizabethan_silver_pomander_1580.jpg",
+              "image_alt": "Ornate Elizabethan silver pomander on a grey studio backdrop, showing a circular hanging ring, scalloped finial, domed lid, foliate-engraved hinged segments, and a flared circular foot.",
+              "caption": "Elizabethan Hinged Silver Spice Pomander (c. 1580): An engraved silver spice ball worn by wealthy Elizabethans to ward off street plague."
+            }
+          ]
         },
         {
           "stage": 2,
@@ -23129,7 +23171,21 @@
             "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Two Algonquian men who visited London in 1584—**Manteo and Wanchese**—taught their language to scientist **Thomas Harriot** and artist John White. In April 1585, Raleigh sent seven ships carrying 107 colonists (108 men) to Roanoke Island. His cousin **Sir Richard Grenville** commanded at sea, while soldier Ralph Lane governed ashore.</p>",
             "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Flawed recruitment doomed that first settlement in Virginia from the start. Bitter quarrels divided Grenville and Lane, and half the settlers were soldiers and gentlemen chasing quick gold. Too few farmers, masons, and winter fishermen sailed, leaving the fort unable to feed itself.</p>"
           ],
-          "act_title": "Stage 2: Recruiting Colonists & Leaders — Why did recruiting 107 soldiers and gentlemen weaken the 1585 voyage?"
+          "act_title": "Stage 2: Recruiting Colonists & Leaders — Why did recruiting 107 soldiers and gentlemen weaken the 1585 voyage?",
+          "plate_tabs": [
+            {
+              "label": "Secotan 1585",
+              "image": "/images/john_white_village_secotan.jpg",
+              "image_alt": "Watercolour painting by John White depicting the Algonquin village of Secotan with crops, houses, and ceremonial circle",
+              "caption": "The Village of Secotan (1585): John White's visual record of Native American agriculture, communal tobacco plots, and longhouses in Virginia."
+            },
+            {
+              "label": "Clay Pipe",
+              "image": "/images/eee/museum/museum_06_london_clay_tobacco_pipe_1580.jpg",
+              "image_alt": "Off-white clay tobacco pipe fragment beside centimetre scale bars, showing a tilted chipped bowl with a notched rim band, a snapped 47 mm stem, and an inset bottom view of its stamped circular heel.",
+              "caption": "Early Elizabethan London Clay Tobacco Pipe (c. 1580–1610): A tiny London clay pipe moulded when Virginia tobacco cost its weight in silver."
+            }
+          ]
         },
         {
           "stage": 3,

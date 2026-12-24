@@ -4256,6 +4256,64 @@ export default {
             },
             "examiner_tip": "Contrast Puritan objections (vestments/crucifixes—loyal to Elizabeth) against Catholic plots backed by Pope Pius V (1570 Bull) and Spain. Note: Paper 2 awards 0 SPaG marks. 2024+ Mark-Scheme Rule: cover at least THREE distinct aspects of content or your essay is capped at 11/16 (top of Level 3).",
             "inWorkbook": true
+          },
+          {
+            "tariff": "12 marks",
+            "type": "12-mark",
+            "marks": 12,
+            "question": "Explain why the Puritan challenge tested Elizabeth I’s religious settlement in the 1560s. [12 marks]",
+            "prompt": "Real Edexcel Past-Paper Focus (Nov 2020 Q2): You may use • vestments • the Act of Uniformity. Add a third factor such as the Crucifix Controversy or Geneva exile expectations.",
+            "examiner_tip": "Always define \"vestments\" clearly as the white linen surplice and square cap required by Elizabeth’s 1559 Settlement.",
+            "model": "<p>One reason why Puritans challenged Elizabeth I’s religious settlement was anger over clerical vestments. Returning from Protestant exile in Geneva, strict Puritans wanted priests to wear plain black robes instead of traditional Catholic-style dress. Elizabeth’s 1559 settlement kept the white linen surplice and square cap, which radical preachers mocked as popish rags. When Archbishop Matthew Parker enforced dress rules in his 1566 Book of Advertisements, 37 London clergymen refused to conform and lost their licences. Therefore, Puritans challenged the settlement because compulsory vestments clashed directly with their belief in plain Protestant worship.</p><p>A second reason why Puritans challenged the settlement was the compromise wording inside the Act of Uniformity of 1559. Designed to keep traditional Catholics attending parish church peacefully, the Act required every church to use one standard Prayer Book containing cautious language about Communion. Zealous Puritans believed Elizabeth had halted true reform halfway simply to avoid rebellion, leaving England’s Church impure and overly controlled by bishops. Therefore, Puritans challenged the settlement because the Act of Uniformity blocked deeper Protestant reform.</p><p>A third reason why Puritans challenged the settlement was the Crucifix Controversy. Elizabeth insisted on placing a crucifix and candlesticks inside every parish church and her own Royal Chapel to reassure Catholics and assert traditional royal dignity. Outspoken Puritan bishops such as James Pilkington even threatened to resign, viewing crucifixes as forbidden idols breaking God’s commandments. Although Elizabeth eventually backed down over parish crucifixes, the clash proved Puritans feared Catholic symbols remained embedded at court. Therefore, opposition to crucifixes deepened the Puritan challenge throughout the 1560s.</p>",
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4/12 Simple Points",
+                "score": "4 / 12 Marks",
+                "level": "Level 2 Bottom",
+                "text": "Puritans challenged Elizabeth’s religious settlement because they hated wearing Catholic-style vestments like the white surplice and square cap during church services. They also disliked the Act of Uniformity because it forced churches to keep traditional services and wording. Finally, many Puritans objected sharply to crucifixes remaining in parish churches and inside the Queen’s own royal chapel.",
+                "verdict": "AO2 Level 1–2 (2 marks) • AO1 Level 1–2 (2 marks). Brief descriptive points lacking developed causal explanation."
+              },
+              "tier_8m": {
+                "title": "8/12 Developed (2 Aspects)",
+                "score": "8 / 12 Marks",
+                "level": "Level 3 Top",
+                "text": "<p>One reason Puritans challenged Elizabeth’s religious settlement was fierce anger over clerical vestments. Strict Protestants returning from exile in Geneva believed priests should wear plain black gowns just like European reformers rather than the ornate robes associated with Catholic Mass. When Elizabeth’s rules ordered clergy to wear the white linen surplice and square cap, outspoken London and Oxford preachers mocked them as popish rags, prompting thirty-seven clergymen to lose their jobs and licences rather than obey Archbishop Matthew Parker’s Book of Advertisements in 1566.</p><p>A second reason was opposition to the Act of Uniformity of 1559 and the careful compromises written inside it. Although the Act restored a Protestant Prayer Book, Elizabeth kept wording deliberately moderate so conservative Catholics might still attend parish church without rebellion. Radical Puritans felt this watered down true scripture and left England only half-reformed, pushing them to protest for purer church worship free from Catholic ceremony and bishops’ strict control over ordinary parish clergy across England who wanted plainer Protestant worship without robes.</p>",
+                "verdict": "AO2 Level 3 (4 marks) • AO1 Level 3 (4 marks). Strong explanation across two factors; add a third distinct aspect for Level 4."
+              },
+              "tier_12m": {
+                "title": "12/12 Grade 9 Exam ★",
+                "score": "12 / 12 Marks",
+                "level": "Level 4 Top (Pearson Exam Standard)",
+                "text": "<p>One reason why Puritans challenged Elizabeth I’s religious settlement was anger over clerical vestments. Returning from Protestant exile in Geneva, strict Puritans wanted priests to wear plain black robes instead of traditional Catholic-style dress. Elizabeth’s 1559 settlement kept the white linen surplice and square cap, which radical preachers mocked as popish rags. When Archbishop Matthew Parker enforced dress rules in his 1566 Book of Advertisements, 37 London clergymen refused to conform and lost their licences. Therefore, Puritans challenged the settlement because compulsory vestments clashed directly with their belief in plain Protestant worship.</p><p>A second reason why Puritans challenged the settlement was the compromise wording inside the Act of Uniformity of 1559. Designed to keep traditional Catholics attending parish church peacefully, the Act required every church to use one standard Prayer Book containing cautious language about Communion. Zealous Puritans believed Elizabeth had halted true reform halfway simply to avoid rebellion, leaving England’s Church impure and overly controlled by bishops. Therefore, Puritans challenged the settlement because the Act of Uniformity blocked deeper Protestant reform.</p><p>A third reason why Puritans challenged the settlement was the Crucifix Controversy. Elizabeth insisted on placing a crucifix and candlesticks inside every parish church and her own Royal Chapel to reassure Catholics and assert traditional royal dignity. Outspoken Puritan bishops such as James Pilkington even threatened to resign, viewing crucifixes as forbidden idols breaking God’s commandments. Although Elizabeth eventually backed down over parish crucifixes, the clash proved Puritans feared Catholic symbols remained embedded at court. Therefore, opposition to crucifixes deepened the Puritan challenge throughout the 1560s.</p>",
+                "verdict": "AO2 Level 4 (6 marks) • AO1 Level 4 (6 marks). Three distinct PEEL paragraphs with rich SFD and clear wrap-up Links."
+              }
+            },
+            "scaffolding": {
+              "acronym": "3 PEEL Paragraphs (Point -> Evidence -> Explain -> Link Back)",
+              "button_label": "Starters & Word Bank",
+              "sentence_starters": [
+                "One reason why Puritans challenged the religious settlement was clerical vestments...",
+                "A second reason was the Act of Uniformity of 1559, because...",
+                "A third reason was the Crucifix Controversy, in which..."
+              ],
+              "connectives_label": "Causal Links",
+              "connectives_bank": [
+                "One reason why",
+                "This meant that",
+                "Therefore",
+                "Furthermore"
+              ],
+              "vocab_bank": [
+                "Vestments (surplice & square cap)",
+                "Book of Advertisements (1566)",
+                "37 clergymen deprived",
+                "Act of Uniformity (1559)",
+                "Crucifix Controversy",
+                "James Pilkington"
+              ]
+            },
+            "inWorkbook": false,
+            "spag_marks": 0
           }
         ],
         "examiner_tip": "Contrast Puritan objections (vestments/crucifixes—loyal to Elizabeth) against Catholic plots backed by Pope Pius V (1570 Bull) and Spain. Note: Paper 2 awards 0 SPaG marks."
@@ -4367,7 +4425,7 @@ export default {
           "type": "narrative",
           "title": "The Crucifix & Vestments Controversy",
           "theme_heading": "The Crucifix & Vestments Controversy",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Having yielded reluctantly in the **Crucifix Controversy**, Elizabeth stood firm over clerical dress in the mid-1560s. Outspoken Puritan priests in London and Oxford refused to wear the white linen **surplice** and square cap, mocking them as ‘popish rags’. Determined to protect uniformity, the Queen ordered **Archbishop Matthew Parker** of Canterbury to enforce discipline.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> In 1566, Parker issued his **<em>Book of Advertisements</em>** setting strict dress rules and summoned 110 London clergy to Lambeth Palace before approved outfits. When **37 clergymen** refused to conform, they lost their posts and preaching licences. With no Protestant rival to Elizabeth, most Puritans backed down, limiting the scope and impact of their challenge.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Having yielded reluctantly in the **Crucifix Controversy**, Elizabeth stood firm over clerical **vestments** in the mid-1560s. Outspoken Puritan priests in London and Oxford refused to wear the white linen **surplice** and square cap, mocking these robes as ‘popish rags’. Determined to protect uniformity, the Queen ordered **Archbishop Matthew Parker** of Canterbury to enforce discipline.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> In 1566, Parker issued his **<em>Book of Advertisements</em>** setting strict dress rules and summoned 110 London clergy to Lambeth Palace before approved outfits. When **37 clergymen** refused to conform, they lost their posts and preaching licences. With no Protestant rival to Elizabeth, most Puritans backed down, limiting the scope and impact of their challenge.</p>",
           "level_4": "Puritans protested Elizabeth's retention of church crucifixes and ornate vestments. In 1566, Archbishop Parker insisted all clergy wear the white surplice, resulting in 37 London ministers being stripped of their livings.",
           "image": "/images/eee/kt1/b1_l3_foxe_latimer_preaching_woodcut.jpg",
           "image_alt": "Sixteenth-century Tudor woodcut from John Foxe’s Actes and Monuments (1563) depicting Protestant reformer Hugh Latimer preaching in a plain clerical gown and cap from an outdoor wooden pulpit before King Edward VI while a woman reads an English Bible below",
@@ -4402,10 +4460,10 @@ export default {
               "story_bridge": "When Archbishop Parker demanded the white surplice at Lambeth in 1566, thirty-seven London ministers chose dismissal over compromising their conscience."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Having yielded reluctantly in the **Crucifix Controversy**, Elizabeth stood firm over clerical dress in the mid-1560s. Outspoken Puritan priests in London and Oxford refused to wear the white linen **surplice** and square cap, mocking them as ‘popish rags’. Determined to protect uniformity, the Queen ordered **Archbishop Matthew Parker** of Canterbury to enforce discipline.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> In 1566, Parker issued his **<em>Book of Advertisements</em>** setting strict dress rules and summoned 110 London clergy to Lambeth Palace before approved outfits. When **37 clergymen** refused to conform, they lost their posts and preaching licences. With no Protestant rival to Elizabeth, most Puritans backed down, limiting the scope and impact of their challenge.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Having yielded reluctantly in the **Crucifix Controversy**, Elizabeth stood firm over clerical **vestments** in the mid-1560s. Outspoken Puritan priests in London and Oxford refused to wear the white linen **surplice** and square cap, mocking these robes as ‘popish rags’. Determined to protect uniformity, the Queen ordered **Archbishop Matthew Parker** of Canterbury to enforce discipline.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> In 1566, Parker issued his **<em>Book of Advertisements</em>** setting strict dress rules and summoned 110 London clergy to Lambeth Palace before approved outfits. When **37 clergymen** refused to conform, they lost their posts and preaching licences. With no Protestant rival to Elizabeth, most Puritans backed down, limiting the scope and impact of their challenge.</p>",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Having yielded reluctantly during the **Crucifix Controversy**, Elizabeth refused to budge over clerical vestments in the mid-1560s. Outspoken Puritan ministers in London and Oxford refused to wear the white linen **surplice** and square cap, condemning special clerical dress as ‘popish rags’. Determined to uphold uniformity, the Queen ordered **Archbishop Matthew Parker** of Canterbury to restore strict discipline.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> In 1566, Parker issued his **<em>Book of Advertisements</em>** setting firm dress standards and summoned 110 London ministers to Lambeth Palace before approved outfits. When **37 clergymen** refused to conform, they were deprived of their livings and barred from preaching. Lacking any alternative to a Protestant Queen, most Puritans backed down, curbing the scope and impact of the Puritan challenge.</p>"
+            "<span class=\"para-ref\">[2.1]</span> Having yielded reluctantly in the **Crucifix Controversy**, Elizabeth stood firm over clerical **vestments** in the mid-1560s. Outspoken Puritan priests in London and Oxford refused to wear the white linen **surplice** and square cap, mocking these robes as ‘popish rags’. Determined to protect uniformity, the Queen ordered **Archbishop Matthew Parker** of Canterbury to enforce discipline.",
+            "<span class=\"para-ref\">[2.2]</span> In 1566, Parker issued his **<em>Book of Advertisements</em>** setting strict dress rules and summoned 110 London clergy to Lambeth Palace before approved outfits. When **37 clergymen** refused to conform, they lost their posts and preaching licences. With no Protestant rival to Elizabeth, most Puritans backed down, limiting the scope and impact of their challenge."
           ],
           "act_title": "Stage 2: The Crucifix & Vestments Controversy — How did Archbishop Parker defeat Puritan defiance over vestments?"
         },
@@ -4668,16 +4726,16 @@ export default {
         },
         {
           "stage": 2,
-          "question": "How many London clergymen refused to conform to Parker's dress code in 1566 and were stripped of their livings?",
-          "q": "How many London clergymen refused to conform to Parker's dress code in 1566 and were stripped of their livings?",
+          "question": "How many London clergymen refused to conform to Parker's dress code in 1566 and were stripped of their posts and preaching licences?",
+          "q": "How many London clergymen refused to conform to Parker's dress code in 1566 and were stripped of their posts and preaching licences?",
           "options": [
             "Around 500 parish clergymen resigned",
-            "37 clergymen deprived of their livings",
+            "37 clergymen lost their posts and preaching licences",
             "Zero London clergymen lost their livings",
             "Only five cathedral canons were suspended"
           ],
-          "answer": "37 clergymen deprived of their livings",
-          "a": "37 clergymen deprived of their livings",
+          "answer": "37 clergymen lost their posts and preaching licences",
+          "a": "37 clergymen lost their posts and preaching licences",
           "explanation": "37 ministers refused to wear the surplice, viewing it as the 'livery of Antichrist'."
         },
         {
@@ -5167,7 +5225,7 @@ export default {
           ],
           "questionHeading": "How did Archbishop Parker defeat Puritan defiance over vestments?",
           "heading": "How did Archbishop Parker defeat Puritan defiance over vestments?",
-          "prose_hash": "c5bde18fd0",
+          "prose_hash": "d9e7d57a49",
           "theme": "Vestments Crisis"
         },
         {
@@ -5356,7 +5414,7 @@ export default {
             "desc": "surplice • Matthew Parker • Book of Advertisements",
             "connective": "Archbishop Compulsory Clergy Surplices enforced surplices, leading thirty-seven London ministers to resign.",
             "question": "How did Archbishop Parker defeat Puritan defiance over vestments?",
-            "prose_hash": "c5bde18fd0",
+            "prose_hash": "d9e7d57a49",
             "theme": "Vestments Crisis"
           },
           {
@@ -6961,7 +7019,21 @@ export default {
           "image": "/images/eee/kt1/mary_escaping_lochleven_shirreff.jpg",
           "image_alt": "18th-century oil painting dramatising Mary, Queen of Scots escaping Lochleven Castle by boat at night.",
           "caption": "Mary, Queen of Scots Escaping from Lochleven Castle (18th-century historical painting after Charles Shirreff): Illustrating Mary’s dramatic May 1568 escape by boat before her defeat at Langside drove her into England.",
-          "pair_bridge": "Disputed Casket Letters vs Hampton Court inquiry venue"
+          "pair_bridge": "Disputed Casket Letters vs Hampton Court inquiry venue",
+          "plate_tabs": [
+            {
+              "label": "Lochleven",
+              "image": "/images/eee/kt1/mary_escaping_lochleven_shirreff.jpg",
+              "image_alt": "18th-century oil painting dramatising Mary, Queen of Scots escaping Lochleven Castle by boat at night.",
+              "caption": "Mary, Queen of Scots Escaping from Lochleven Castle (18th-century historical painting after Charles Shirreff): Illustrating Mary’s dramatic May 1568 escape by boat before her defeat at Langside drove her into England."
+            },
+            {
+              "label": "Casket Box",
+              "image": "/images/eee/museum/museum_02_mary_stuart_silver_casket.jpg",
+              "image_alt": "Domed silver-gilt miniature strongbox with pierced scrollwork lid panels, rosette-studded straps, and a blank front plaque, photographed on dark cloth beside its detached lock and ornate trefoil key.",
+              "caption": "Silver-Gilt French Strongbox Linked to the “Casket Letters” (c. 1500 (1568 Inquiry)): Pierced French silver linked to the 1568 letters that trapped Mary, Queen of Scots."
+            }
+          ]
         },
         {
           "stage": 5,
@@ -8500,6 +8572,64 @@ export default {
             },
             "examiner_tip": "Remember Walsingham’s double-agent interception of encrypted Babington letters (1586) gave legal proof under the 1585 Act for the Queen’s Safety. Note: Paper 2 awards 0 SPaG marks. 2024+ Mark-Scheme Rule: address at least THREE distinct aspects of content (own knowledge beyond the two stimulus bullets) to unlock Level 4.",
             "inWorkbook": true
+          },
+          {
+            "tariff": "12 marks",
+            "type": "12-mark",
+            "marks": 12,
+            "question": "Explain why Mary, Queen of Scots was executed in 1587. [12 marks]",
+            "prompt": "Real Edexcel Past-Paper Focus (2023 Q2): You may use • Parliament • the Babington Plot. Add a third factor such as Walsingham’s spies / Act for the Preservation of the Queen’s Safety or threat of Spain.",
+            "examiner_tip": "Connect the Babington Plot (treason proof) -> autumn 1586 Parliament petition (pressure on Elizabeth) -> Privy Council sending the signed warrant!",
+            "model": "<p>One reason why Mary, Queen of Scots was executed in 1587 was the undeniable treason proved by the Babington Plot of 1586. Earlier plots such as Ridolfi and Throckmorton left doubts over Mary’s direct consent, yet Anthony Babington’s letters hidden inside beer barrels spelled out plans to murder Elizabeth with foreign help. Mary explicitly approved the assassination in her coded reply, which Thomas Phelippes cracked for Sir Francis Walsingham. Under the Act for the Preservation of the Queen’s Safety, thirty-six judges convicted her of treason at Fotheringhay Castle. Therefore, Mary was executed because the Babington Plot finally gave clear legal proof of her guilt.</p><p>A second reason why Mary was executed was relentless pressure from Parliament and the Privy Council in late 1586. Reluctant to spill an anointed queen’s blood and spark Catholic revenge, Elizabeth hesitated for four full months after sentencing. Yet angry MPs in Parliament submitted formal petitions demanding immediate execution to shield Protestant England, while Burghley and Walsingham warned future plots would never cease while Mary lived. Eventually, councillors dispatched Elizabeth’s signed warrant quietly in February 1587. Therefore, Parliament and councillors turned legal guilt into fatal action.</p><p>A third reason why Mary was executed was the mounting foreign threat from Catholic Spain after the December 1584 Treaty of Joinville united Catholic powers against England. Following the 1584 assassination of William of Orange and Spain’s war in the Netherlands, English officials feared Philip II would soon invade England to crown Mary as a Catholic ruler. Executing Mary removed the domestic figurehead around whom foreign invaders and English Catholic rebels could rally. Therefore, Mary was executed in 1587 to destroy the rallying point of combined domestic plots and Spanish invasion.</p>",
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4/12 Simple Points",
+                "score": "4 / 12 Marks",
+                "level": "Level 2 Bottom",
+                "text": "Mary, Queen of Scots was executed in 1587 because she approved the Babington Plot to murder Elizabeth and seize the English throne. Parliament and Elizabeth’s worried councillors also pressured the Queen to kill her so dangerous Catholic plots would finally stop for good. Walsingham’s spies broke Mary’s secret codes and proved her direct treason clearly before thirty-six royal judges at court.",
+                "verdict": "AO2 Level 1–2 (2 marks) • AO1 Level 1–2 (2 marks). Brief descriptive points lacking developed causal explanation."
+              },
+              "tier_8m": {
+                "title": "8/12 Developed (2 Aspects)",
+                "score": "8 / 12 Marks",
+                "level": "Level 3 Top",
+                "text": "<p>One reason Mary, Queen of Scots was executed was her clear guilt inside the Babington Plot of 1586. Anthony Babington sent coded letters hidden inside beer barrels proposing to murder Elizabeth and place Mary on the throne with French and Spanish help. Crucially, Mary replied in writing explicitly approving Elizabeth’s assassination. Codebreaker Thomas Phelippes deciphered the message for Sir Francis Walsingham, handing the Crown undeniable treason proof under the Act for the Preservation of the Queen’s Safety passed earlier to trap her.</p><p>A second reason was intense pressure from Parliament and Elizabeth’s Privy Council in autumn 1586. Elizabeth hesitated for months because she feared executing an anointed queen would shock foreign monarchs and provoke revenge. However, furious MPs meeting in Parliament petitioned the Queen repeatedly to carry out the judges’ death sentence immediately so Protestant England stayed safe from Catholic assassins, giving royal councillors confidence to send the signed warrant secretly to Fotheringhay Castle in February 1587 before Elizabeth changed her mind and halted justice once again in fear of Catholic revenge.</p>",
+                "verdict": "AO2 Level 3 (4 marks) • AO1 Level 3 (4 marks). Strong explanation across two factors; add a third distinct aspect for Level 4."
+              },
+              "tier_12m": {
+                "title": "12/12 Grade 9 Exam ★",
+                "score": "12 / 12 Marks",
+                "level": "Level 4 Top (Pearson Exam Standard)",
+                "text": "<p>One reason why Mary, Queen of Scots was executed in 1587 was the undeniable treason proved by the Babington Plot of 1586. Earlier plots such as Ridolfi and Throckmorton left doubts over Mary’s direct consent, yet Anthony Babington’s letters hidden inside beer barrels spelled out plans to murder Elizabeth with foreign help. Mary explicitly approved the assassination in her coded reply, which Thomas Phelippes cracked for Sir Francis Walsingham. Under the Act for the Preservation of the Queen’s Safety, thirty-six judges convicted her of treason at Fotheringhay Castle. Therefore, Mary was executed because the Babington Plot finally gave clear legal proof of her guilt.</p><p>A second reason why Mary was executed was relentless pressure from Parliament and the Privy Council in late 1586. Reluctant to spill an anointed queen’s blood and spark Catholic revenge, Elizabeth hesitated for four full months after sentencing. Yet angry MPs in Parliament submitted formal petitions demanding immediate execution to shield Protestant England, while Burghley and Walsingham warned future plots would never cease while Mary lived. Eventually, councillors dispatched Elizabeth’s signed warrant quietly in February 1587. Therefore, Parliament and councillors turned legal guilt into fatal action.</p><p>A third reason why Mary was executed was the mounting foreign threat from Catholic Spain after the December 1584 Treaty of Joinville united Catholic powers against England. Following the 1584 assassination of William of Orange and Spain’s war in the Netherlands, English officials feared Philip II would soon invade England to crown Mary as a Catholic ruler. Executing Mary removed the domestic figurehead around whom foreign invaders and English Catholic rebels could rally. Therefore, Mary was executed in 1587 to destroy the rallying point of combined domestic plots and Spanish invasion.</p>",
+                "verdict": "AO2 Level 4 (6 marks) • AO1 Level 4 (6 marks). Three distinct PEEL paragraphs with rich SFD and clear wrap-up Links."
+              }
+            },
+            "scaffolding": {
+              "acronym": "3 PEEL Paragraphs (Point -> Evidence -> Explain -> Link Back)",
+              "button_label": "Starters & Word Bank",
+              "sentence_starters": [
+                "One reason why Mary, Queen of Scots was executed was the Babington Plot of 1586...",
+                "A second reason was intense pressure from Parliament and councillors, because...",
+                "A third reason was the growing threat from Spain..."
+              ],
+              "connectives_label": "Causal Links",
+              "connectives_bank": [
+                "One reason why",
+                "This meant that",
+                "Therefore",
+                "Furthermore"
+              ],
+              "vocab_bank": [
+                "Babington Plot (1586)",
+                "Thomas Phelippes & Walsingham",
+                "Act for Preservation of Queen’s Safety",
+                "Parliament autumn 1586",
+                "Fotheringhay Castle",
+                "Philip II invasion fear"
+              ]
+            },
+            "inWorkbook": false,
+            "spag_marks": 0
           }
         ],
         "examiner_tip": "Remember Walsingham’s double-agent interception of encrypted Babington letters (1586) gave legal proof under the 1585 Act for the Queen’s Safety. Note: Paper 2 awards 0 SPaG marks."
@@ -8933,17 +9063,17 @@ export default {
           "type": "narrative",
           "title": "The Execution of Mary, Queen of Scots",
           "theme_heading": "The Execution of Mary, Queen of Scots",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> In October 1586, thirty-six royal judges tried Mary at **Fotheringhay Castle** under the **Act for the Preservation of the Queen’s Safety**. Found guilty of treason, Mary faced death, yet Elizabeth delayed for four months. She feared killing an anointed queen and sparking foreign war, until councillors quietly dispatched the signed warrant in February 1587.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> On 8 February 1587, Mary Queen of Scots’ **execution** took place in Fotheringhay’s Great Hall, where she wore scarlet petticoats of martyrdom. Its significance proved mixed: her son **James VI** kept Scotland calm, yet Mary left her English claim to **Philip II** of Spain. Domestic plots ended, while Spanish invasion moved closer.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> In October 1586, thirty-six royal judges tried Mary at **Fotheringhay Castle** under the **Act for the Preservation of the Queen’s Safety**. Found guilty of treason, Mary faced fierce demands from **Parliament** and councillors that Elizabeth execute her immediately to stop future plots. Yet Elizabeth delayed four months, fearing killing an anointed queen would spark war, until councillors quietly dispatched the signed warrant in February 1587.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> On 8 February 1587, Mary Queen of Scots’ **execution** took place in Fotheringhay’s Great Hall, where she wore scarlet petticoats of martyrdom. Its significance proved mixed: her son **James VI** kept Scotland calm, yet Mary left her English claim to **Philip II** of Spain. Domestic plots ended, while Spanish invasion moved closer.</p>",
           "level_4": "Mary was found guilty of treason at Fotheringhay Castle. After agonising hesitation, Elizabeth signed the warrant, and Mary was beheaded on 8 February 1587, driving Philip II to launch the Armada.",
           "image": "/images/eee/kt2/execution_fotheringhay_beale_1587.png",
           "image_alt": "Contemporary 1587 ink drawing by Robert Beale showing the execution scaffold inside the Great Hall at Fotheringhay Castle.",
           "caption": "Contemporary Eyewitness Drawing of the Execution of Mary, Queen of Scots at Fotheringhay (8 February 1587, by Clerk of the Privy Council Robert Beale): Numbered plan showing the Great Hall scaffold, Earls of Shrewsbury and Kent, and Beale reading the death warrant.",
           "isReversed": true,
           "sources": [],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> In October 1586, thirty-six royal judges tried Mary at **Fotheringhay Castle** under the **Act for the Preservation of the Queen’s Safety**. Found guilty of treason, Mary faced death, yet Elizabeth delayed for four months. She feared killing an anointed queen and sparking foreign war, until councillors quietly dispatched the signed warrant in February 1587.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> On 8 February 1587, Mary Queen of Scots’ **execution** took place in Fotheringhay’s Great Hall, where she wore scarlet petticoats of martyrdom. Its significance proved mixed: her son **James VI** kept Scotland calm, yet Mary left her English claim to **Philip II** of Spain. Domestic plots ended, while Spanish invasion moved closer.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> In October 1586, thirty-six royal judges tried Mary at **Fotheringhay Castle** under the **Act for the Preservation of the Queen’s Safety**. Found guilty of treason, Mary faced fierce demands from **Parliament** and councillors that Elizabeth execute her immediately to stop future plots. Yet Elizabeth delayed four months, fearing killing an anointed queen would spark war, until councillors quietly dispatched the signed warrant in February 1587.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> On 8 February 1587, Mary Queen of Scots’ **execution** took place in Fotheringhay’s Great Hall, where she wore scarlet petticoats of martyrdom. Its significance proved mixed: her son **James VI** kept Scotland calm, yet Mary left her English claim to **Philip II** of Spain. Domestic plots ended, while Spanish invasion moved closer.</p>",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> In October 1586, thirty-six royal commissioners tried Mary at **Fotheringhay Castle** under the **Act for the Preservation of the Queen’s Safety**. Convicted of treason, Mary faced the axe, yet Elizabeth hesitated for four months. She feared executing an anointed queen and provoking a foreign war, until councillors quietly sent the signed warrant in February 1587.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> On 8 February 1587, Mary Queen of Scots’ **execution** took place in Fotheringhay’s Great Hall, where she wore scarlet petticoats of martyrdom. Its significance proved mixed: her son **James VI** kept Scotland peaceful, yet Mary bequeathed her English claim to **Philip II** of Spain. Domestic plots ended, while Spanish invasion moved closer.</p>"
+            "<span class=\"para-ref\">[5.1]</span> In October 1586, thirty-six royal judges tried Mary at **Fotheringhay Castle** under the **Act for the Preservation of the Queen’s Safety**. Found guilty of treason, Mary faced fierce demands from **Parliament** and councillors that Elizabeth execute her immediately to stop future plots. Yet Elizabeth delayed four months, fearing killing an anointed queen would spark war, until councillors quietly dispatched the signed warrant in February 1587.",
+            "<span class=\"para-ref\">[5.2]</span> On 8 February 1587, Mary Queen of Scots’ **execution** took place in Fotheringhay’s Great Hall, where she wore scarlet petticoats of martyrdom. Its significance proved mixed: her son **James VI** kept Scotland calm, yet Mary left her English claim to **Philip II** of Spain. Domestic plots ended, while Spanish invasion moved closer."
           ],
           "act_title": "Stage 5: The Execution of Mary, Queen of Scots — Why was Mary Stuart’s execution at Fotheringhay so significant?"
         }
@@ -9705,7 +9835,7 @@ export default {
           ],
           "questionHeading": "Why was Mary’s 1587 execution at Fotheringhay Castle so significant?",
           "heading": "Why was Mary’s 1587 execution at Fotheringhay Castle so significant?",
-          "prose_hash": "404f63edeb"
+          "prose_hash": "f25850894c"
         }
       ],
       "causal_domino_spine": {
@@ -9775,7 +9905,7 @@ export default {
             "desc": "Fotheringhay Castle • 8 February 1587 • crimson martyrdom",
             "connective": "Executed Mary under the Act for the Queen’s Safety, removing the Catholic claimant but enraging Philip II.",
             "question": "Why was Mary’s 1587 execution at Fotheringhay Castle so significant?",
-            "prose_hash": "404f63edeb"
+            "prose_hash": "f25850894c"
           }
         ]
       },
@@ -10618,7 +10748,21 @@ export default {
           "image": "/images/eee/kt2/seville_spanish_treasure_fleet_16c.jpg",
           "image_alt": "Sixteenth-century panoramic oil painting attributed to Alonso Sánchez Coello showing Spanish New World treasure galleons anchored on the Guadalquivir River at Seville",
           "caption": "Seville and the New World Silver Monopoly (c. 1576–1600, Museo de América, Madrid): Spain’s Guadalquivir treasure port, whose closed imperial monopoly English privateers like Hawkins and Drake defied across the Spanish Main.",
-          "heading": "COMMERCIAL RIVALRY AND PRIVATEERING IN THE NEW WORLD"
+          "heading": "COMMERCIAL RIVALRY AND PRIVATEERING IN THE NEW WORLD",
+          "plate_tabs": [
+            {
+              "label": "Seville Fleet",
+              "image": "/images/eee/kt2/seville_spanish_treasure_fleet_16c.jpg",
+              "image_alt": "Sixteenth-century panoramic oil painting attributed to Alonso Sánchez Coello showing Spanish New World treasure galleons anchored on the Guadalquivir River at Seville",
+              "caption": "Seville and the New World Silver Monopoly (c. 1576–1600, Museo de América, Madrid): Spain’s Guadalquivir treasure port, whose closed imperial monopoly English privateers like Hawkins and Drake defied across the Spanish Main."
+            },
+            {
+              "label": "Philip II Coin",
+              "image": "/images/eee/museum/museum_03_philip_ii_philipsdaalder_1558.jpg",
+              "image_alt": "Wide silver 1558 Philipsdaalder coin on red cloth showing King Philip II’s bearded profile in plate armour and a ruffled collar, bordered by beads and Latin text reading PHS D G HISP ANG Z REX DVX GEL 1558.",
+              "caption": "King Philip II Silver “Philipsdaalder” Coin (1558): In 1558 Philip II still stamped “King of England” on his Dutch silver."
+            }
+          ]
         },
         {
           "stage": 3,
@@ -10754,7 +10898,7 @@ export default {
           "type": "narrative",
           "title": "Collapse of Indirect Diplomacy",
           "theme_heading": "Collapse of Indirect Diplomacy",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Between 1581 and 1585, growing **political, religious, and commercial rivalry** pushed England and Spain towards open war. Spanish diplomats backed Catholic plots to replace Elizabeth with Mary, Queen of Scots. Meanwhile, Spain’s skilled general, the **Duke of Parma**, steadily recaptured rebel Dutch towns, and Protestant leader **William of Orange** was shot dead in 1584.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> With Dutch forces crumbling and **Antwerp** falling to Parma in 1585, Elizabeth’s policy of quiet loans had failed. If Philip II crushed the revolt, Spain would hold every deep-water port opposite southern England. By mid-1585, Elizabeth faced a stark choice: abandon Dutch Protestants or intervene directly and risk war.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Between 1581 and 1585, growing **political, religious, and commercial rivalry** pushed England and Spain towards open war. Spanish diplomats backed Catholic plots around Mary, Queen of Scots, while the **Duke of Parma** steadily recaptured Dutch rebel towns. Worse still, **William of Orange** was assassinated in July 1584, and in December 1584 Spain and the French Catholic League signed the **Treaty of Joinville**, uniting against Protestantism.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> With Dutch forces crumbling and **Antwerp** falling to Parma in 1585, Elizabeth’s policy of quiet loans had failed. If Philip II crushed the revolt, Spain would hold every deep-water port opposite southern England. By mid-1585, Elizabeth faced a stark choice: abandon Dutch Protestants or intervene directly and risk war.</p>",
           "level_4": "The assassination of William of Orange and the Franco-Spanish Treaty of Joinville in 1584 forced Elizabeth to act. In August 1585, she signed the Treaty of Nonsuch, committing troops and going to war with Spain.",
           "sources": [
             {
@@ -10815,10 +10959,10 @@ export default {
               "story_bridge": "Speaking after William of Orange's murder in 1584, Leicester urged Elizabeth to abandon indirect loans before Parma seized every Flemish port."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Between 1581 and 1585, growing **political, religious, and commercial rivalry** pushed England and Spain towards open war. Spanish diplomats backed Catholic plots to replace Elizabeth with Mary, Queen of Scots. Meanwhile, Spain’s skilled general, the **Duke of Parma**, steadily recaptured rebel Dutch towns, and Protestant leader **William of Orange** was shot dead in 1584.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> With Dutch forces crumbling and **Antwerp** falling to Parma in 1585, Elizabeth’s policy of quiet loans had failed. If Philip II crushed the revolt, Spain would hold every deep-water port opposite southern England. By mid-1585, Elizabeth faced a stark choice: abandon Dutch Protestants or intervene directly and risk war.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Between 1581 and 1585, growing **political, religious, and commercial rivalry** pushed England and Spain towards open war. Spanish diplomats backed Catholic plots around Mary, Queen of Scots, while the **Duke of Parma** steadily recaptured Dutch rebel towns. Worse still, **William of Orange** was assassinated in July 1584, and in December 1584 Spain and the French Catholic League signed the **Treaty of Joinville**, uniting against Protestantism.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> With Dutch forces crumbling and **Antwerp** falling to Parma in 1585, Elizabeth’s policy of quiet loans had failed. If Philip II crushed the revolt, Spain would hold every deep-water port opposite southern England. By mid-1585, Elizabeth faced a stark choice: abandon Dutch Protestants or intervene directly and risk war.</p>",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Between 1581 and 1584, Spain’s able governor, the **Duke of Parma**, steadily retook southern Dutch towns with reinforced Spanish troops. Alençon failed and died, and in July 1584 a Catholic gunman shot dead **William of Orange** in Delft. Worse came in December 1584 when Philip signed the **Treaty of Joinville** with France’s Catholic League against Protestantism.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> With France paralysed by civil war and Antwerp falling to Parma in summer 1585, indirect English aid had collapsed. On 10 August 1585, Elizabeth signed the **Treaty of Nonsuch**, taking the Dutch Protestants under royal protection. Promising 7,400 English troops in exchange for holding **Brill** and Flushing, England entered open war with Spain.</p>"
+            "<span class=\"para-ref\">[5.1]</span> Between 1581 and 1585, growing **political, religious, and commercial rivalry** pushed England and Spain towards open war. Spanish diplomats backed Catholic plots around Mary, Queen of Scots, while the **Duke of Parma** steadily recaptured Dutch rebel towns. Worse still, **William of Orange** was assassinated in July 1584, and in December 1584 Spain and the French Catholic League signed the **Treaty of Joinville**, uniting against Protestantism.",
+            "<span class=\"para-ref\">[5.2]</span> With Dutch forces crumbling and **Antwerp** falling to Parma in 1585, Elizabeth’s policy of quiet loans had failed. If Philip II crushed the revolt, Spain would hold every deep-water port opposite southern England. By mid-1585, Elizabeth faced a stark choice: abandon Dutch Protestants or intervene directly and risk war."
           ],
           "act_title": "Stage 5: The Treaties of Joinville & Nonsuch — Why did William of Orange’s death and Joinville force Nonsuch (1585)?",
           "image": "/images/eee/kt2/nonsuch_palace_hoefnagel_1568.jpg",
@@ -11586,7 +11730,7 @@ export default {
             }
           ],
           "questionHeading": "Why had rivalry with Spain reached the brink of open war by 1585?",
-          "prose_hash": "7fbe60c18c"
+          "prose_hash": "f0a0bd81df"
         }
       ],
       "causal_domino_spine": {
@@ -11641,7 +11785,7 @@ export default {
             "cause": "Duke of Parma",
             "event": "William of Orange",
             "consequence": "With William of Orange assassinated in 1584 and the Duke of Parma capturing Antwerp in 1585, indirect English aid collapsed and left Elizabeth facing direct intervention.",
-            "prose_hash": "7fbe60c18c"
+            "prose_hash": "f0a0bd81df"
           }
         ]
       },
@@ -12300,6 +12444,65 @@ export default {
             },
             "examiner_tip": "Explain how the 1585 Treaty of Nonsuch turned covert support into open war, and how Drake’s April 1587 Cadiz raid delayed the Armada by a year. Note: Paper 2 awards 0 SPaG marks. 2024+ Mark-Scheme Rule: cover at least THREE distinct aspects of content or your essay is capped at 11/16 (top of Level 3).",
             "inWorkbook": true
+          },
+          {
+            "tariff": "16 marks",
+            "type": "16-mark",
+            "marks": 16,
+            "question": "‘The main reason Elizabeth I sent an army to the Netherlands in 1585 was to protect English trade and security from Spain.’ How far do you agree? Explain your answer. [16 marks]",
+            "prompt": "Real Edexcel Past-Paper Focus (2023 Q3): You may use • the Duke of Parma • Dutch Protestants • Treaty of Joinville (1584). Compare defensive fear of Spain holding Channel ports against religious sympathy and earlier reluctant policy.",
+            "examiner_tip": "Note how December 1584’s Treaty of Joinville removed France as a counterweight against Spain, leaving Elizabeth facing Philip II alone!",
+            "model": "<p>Protecting England’s immediate security and trade against Spanish conquest was indeed the main reason Elizabeth sent an army to the Netherlands in 1585, though religious ties and collapsing French diplomacy forced her to act decisively when she did. Measured by what genuinely changed Elizabeth’s cautious policy after years of avoiding open war, strategic survival outweighed pure religious idealism.</p><p>First, fear of the Duke of Parma securing every deep-water port opposite England posed a direct threat to national security and trade. By 1585, Parma’s veteran Spanish Army of Flanders had steadily recaptured rebel cities, finally taking Antwerp and threatening total collapse of the Dutch revolt. If Spain controlled the entire Channel coastline, Philip II could easily launch a Catholic invasion force and choke England’s lucrative woollen cloth trade. Therefore, Elizabeth signed the Treaty of Nonsuch in August 1585 largely to keep hostile Spanish troops away from her own shores.</p><p>Second, the December 1584 Treaty of Joinville destroyed Elizabeth’s older safety net against Spain. For years, Elizabeth had sent quiet loans while relying on Catholic France to distract Philip II from England. When Spain joined the powerful French Catholic League in the Treaty of Joinville to crush Protestantism together, France turned from counterweight into potential enemy. Therefore, standing back was no longer safe once Joinville left England facing combined Catholic aggression alone.</p><p>Third, protecting fellow Dutch Protestants clearly mattered to Elizabeth’s Protestant councillors such as Walsingham and the Earl of Leicester. Following the assassination of Protestant leader William of Orange in July 1584, surviving Dutch rebels begged England for direct military leadership before their cause died completely. Sending Leicester with 7,400 troops reassured English Protestants and kept a vital buffer ally fighting on the Continent. Even so, Elizabeth’s tight budgets and orders forbidding Leicester from claiming Dutch sovereignty proved defence mattered more than a religious crusade.</p><p>Overall, while sympathy for Dutch Protestants and the Treaty of Joinville both pushed England toward war, protecting English security and trade from Parma’s advancing army remained the single main reason Elizabeth committed troops in 1585.</p>",
+            "model_tiers": {
+              "tier_5m": {
+                "title": "5/16 Simple / One-Sided",
+                "score": "5 / 16 Marks",
+                "level": "Level 1–2",
+                "text": "Elizabeth sent an army to the Netherlands in 1585 because Spain’s army led by the Duke of Parma was winning and capturing Dutch towns. She worried Spain would hold the coast and invade England across the Channel. She also wanted to help fellow Dutch Protestants fighting Catholic Spain after the December 1584 Treaty of Joinville united powerful Catholic enemies against England.",
+                "verdict": "AO2 Level 1–2 (3 marks) • AO1 Level 1–2 (2 marks). Simple assertion on one side with limited detail."
+              },
+              "tier_10m": {
+                "title": "10/16 Balanced (L3)",
+                "score": "10 / 16 Marks",
+                "level": "Level 3",
+                "text": "<p>Protecting English security and trade against Spain was certainly a decisive reason why Elizabeth signed the Treaty of Nonsuch in August 1585. Spain’s skilled commander, the Duke of Parma, was rapidly recapturing rebel towns across the Netherlands, culminating in the fall of vital trading port Antwerp in 1585. If Philip II regained full control of the Dutch coast directly opposite southern England, England faced both a deadly invasion staging post and total ruin of its vital overseas woollen cloth trade.</p><p>However, religious solidarity with Dutch Protestants and collapsing diplomacy forced Elizabeth’s hand at the very same moment. Following William of Orange’s assassination in July 1584, the December 1584 Treaty of Joinville united Catholic Spain with the French Catholic League against Protestantism. With France no longer able to distract Philip II, leaving Dutch Protestants to collapse meant England would stand dangerously isolated against united Catholic Europe. Together, security fears and diplomatic isolation pushed Elizabeth away from quiet financial loans toward direct military intervention under the Earl of Leicester with 7,400 English soldiers in 1585, turning quiet loans into direct war against Spain.</p>",
+                "verdict": "AO2 Level 3 (6 marks) • AO1 Level 3 (4 marks). Sound detail across both sides; needs 3 separate PEELs and sustained criteria."
+              },
+              "tier_16m": {
+                "title": "16/16 Grade 9 Exam ★",
+                "score": "16 / 16 Marks",
+                "level": "Level 4 Top (Pearson Exam Standard)",
+                "text": "<p>Protecting England’s immediate security and trade against Spanish conquest was indeed the main reason Elizabeth sent an army to the Netherlands in 1585, though religious ties and collapsing French diplomacy forced her to act decisively when she did. Measured by what genuinely changed Elizabeth’s cautious policy after years of avoiding open war, strategic survival outweighed pure religious idealism.</p><p>First, fear of the Duke of Parma securing every deep-water port opposite England posed a direct threat to national security and trade. By 1585, Parma’s veteran Spanish Army of Flanders had steadily recaptured rebel cities, finally taking Antwerp and threatening total collapse of the Dutch revolt. If Spain controlled the entire Channel coastline, Philip II could easily launch a Catholic invasion force and choke England’s lucrative woollen cloth trade. Therefore, Elizabeth signed the Treaty of Nonsuch in August 1585 largely to keep hostile Spanish troops away from her own shores.</p><p>Second, the December 1584 Treaty of Joinville destroyed Elizabeth’s older safety net against Spain. For years, Elizabeth had sent quiet loans while relying on Catholic France to distract Philip II from England. When Spain joined the powerful French Catholic League in the Treaty of Joinville to crush Protestantism together, France turned from counterweight into potential enemy. Therefore, standing back was no longer safe once Joinville left England facing combined Catholic aggression alone.</p><p>Third, protecting fellow Dutch Protestants clearly mattered to Elizabeth’s Protestant councillors such as Walsingham and the Earl of Leicester. Following the assassination of Protestant leader William of Orange in July 1584, surviving Dutch rebels begged England for direct military leadership before their cause died completely. Sending Leicester with 7,400 troops reassured English Protestants and kept a vital buffer ally fighting on the Continent. Even so, Elizabeth’s tight budgets and orders forbidding Leicester from claiming Dutch sovereignty proved defence mattered more than a religious crusade.</p><p>Overall, while sympathy for Dutch Protestants and the Treaty of Joinville both pushed England toward war, protecting English security and trade from Parma’s advancing army remained the single main reason Elizabeth committed troops in 1585.</p>",
+                "verdict": "AO2 Level 4 (10 marks) • AO1 Level 4 (6 marks). Clear thesis, three separate PEELs, sustained criteria, and balanced verdict."
+              }
+            },
+            "scaffolding": {
+              "acronym": "Thesis -> 3 Separate PEELs -> Weighed Conclusion (0 SPaG)",
+              "button_label": "Starters & Word Bank",
+              "sentence_starters": [
+                "Overall, while Dutch Protestant sympathy mattered, the main reason Elizabeth sent an army in 1585 was...",
+                "First, the Duke of Parma’s advance threatened English security and trade because...",
+                "Second, the December 1584 Treaty of Joinville ended England’s French shield because...",
+                "Third, protecting fellow Dutch Protestants also mattered because..."
+              ],
+              "connectives_label": "Evaluation Links",
+              "connectives_bank": [
+                "On the other hand",
+                "More significantly",
+                "Consequently",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Treaty of Nonsuch (1585)",
+                "Duke of Parma",
+                "Antwerp (1585)",
+                "William of Orange (1584)",
+                "Treaty of Joinville (Dec 1584)",
+                "Earl of Leicester"
+              ]
+            },
+            "inWorkbook": false,
+            "spag_marks": 0
           }
         ],
         "examiner_tip": "Explain how the 1585 Treaty of Nonsuch turned covert support into open war, and how Drake’s April 1587 Cadiz raid delayed the Armada by a year. Note: Paper 2 awards 0 SPaG marks."
@@ -18565,7 +18768,21 @@ export default {
             "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Sharp growth in **poverty** and **vagabondage** across Elizabethan England began with a rapid rise in population. Between 1558 and 1588, England’s population rose from roughly 3 million to nearly 4 million people. Fast-growing towns like London and Norwich outstripped local grain supplies, driving up bread prices and cottage rents everywhere.</p>",
             "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Rural hardship deepened whenever wet summers ruined harvests in the 1570s, worsening sharp price **inflation** lingering from earlier Tudor **coin debasement**. With surplus labourers competing for scarce work and the **1563 Statute of Artificers** capping maximum wages, real wages plunged and thousands of poor families went hungry.</p>"
           ],
-          "act_title": "Stage 1: Population Growth & Rising Prices — How did rapid population growth and bad harvests fuel food inflation?"
+          "act_title": "Stage 1: Population Growth & Rising Prices — How did rapid population growth and bad harvests fuel food inflation?",
+          "plate_tabs": [
+            {
+              "label": "Silver Shilling",
+              "image": "/images/aqa_elizabethan_england/l07_silver_shilling.jpg",
+              "image_alt": "Obverse and reverse photograph of a hammered silver shilling of Queen Elizabeth I.",
+              "caption": "Elizabethan Silver Shilling: After earlier Tudor coin debasement wrecked public trust in money, price inflation and rising food costs squeezed labourers’ real wages throughout Elizabeth’s reign."
+            },
+            {
+              "label": "Spice Pomander",
+              "image": "/images/eee/museum/museum_05_elizabethan_silver_pomander_1580.jpg",
+              "image_alt": "Ornate Elizabethan silver pomander on a grey studio backdrop, showing a circular hanging ring, scalloped finial, domed lid, foliate-engraved hinged segments, and a flared circular foot.",
+              "caption": "Elizabethan Hinged Silver Spice Pomander (c. 1580): An engraved silver spice ball worn by wealthy Elizabethans to ward off street plague."
+            }
+          ]
         },
         {
           "stage": 2,
@@ -22954,7 +23171,21 @@ export default {
             "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Two Algonquian men who visited London in 1584—**Manteo and Wanchese**—taught their language to scientist **Thomas Harriot** and artist John White. In April 1585, Raleigh sent seven ships carrying 107 colonists (108 men) to Roanoke Island. His cousin **Sir Richard Grenville** commanded at sea, while soldier Ralph Lane governed ashore.</p>",
             "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Flawed recruitment doomed that first settlement in Virginia from the start. Bitter quarrels divided Grenville and Lane, and half the settlers were soldiers and gentlemen chasing quick gold. Too few farmers, masons, and winter fishermen sailed, leaving the fort unable to feed itself.</p>"
           ],
-          "act_title": "Stage 2: Recruiting Colonists & Leaders — Why did recruiting 107 soldiers and gentlemen weaken the 1585 voyage?"
+          "act_title": "Stage 2: Recruiting Colonists & Leaders — Why did recruiting 107 soldiers and gentlemen weaken the 1585 voyage?",
+          "plate_tabs": [
+            {
+              "label": "Secotan 1585",
+              "image": "/images/john_white_village_secotan.jpg",
+              "image_alt": "Watercolour painting by John White depicting the Algonquin village of Secotan with crops, houses, and ceremonial circle",
+              "caption": "The Village of Secotan (1585): John White's visual record of Native American agriculture, communal tobacco plots, and longhouses in Virginia."
+            },
+            {
+              "label": "Clay Pipe",
+              "image": "/images/eee/museum/museum_06_london_clay_tobacco_pipe_1580.jpg",
+              "image_alt": "Off-white clay tobacco pipe fragment beside centimetre scale bars, showing a tilted chipped bowl with a notched rim band, a snapped 47 mm stem, and an inset bottom view of its stamped circular heel.",
+              "caption": "Early Elizabethan London Clay Tobacco Pipe (c. 1580–1610): A tiny London clay pipe moulded when Virginia tobacco cost its weight in silver."
+            }
+          ]
         },
         {
           "stage": 3,

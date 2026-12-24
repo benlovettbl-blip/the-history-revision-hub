@@ -470,7 +470,21 @@
           "desc": "In 1800, surgery remained a grim race against three killers: pain, blood loss, and infection.",
           "connective": "New evidence soon pushed reform further.",
           "prose_hash": "69c01a6015",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> In 1800, surgery remained a grim race against three killers: pain, blood loss, and infection. Scottish speed-surgeon <strong>Robert Liston</strong> could saw off a leg in under thirty seconds while assistants pinned down screaming patients. In 1799, chemist Humphry Davy noted that nitrous oxide (\"laughing gas\") dulled toothache, yet proved too weak for amputations.</p>\n<p><span class=\"para-ref\">[1.2]</span> Help arrived from America in 1846 through <strong>ether</strong>. In December 1846, Liston performed Britain’s first public operation using ether in London, praising the \"Yankee dodge.\" However, ether carried real dangers: its harsh fumes irritated lungs, caused violent vomiting, and risked exploding near the open candles and gas lamps lighting Victorian operating theatres.</p>"
+          "content": "<p><span class=\"para-ref\">[1.1]</span> In 1800, surgery remained a grim race against three killers: pain, blood loss, and infection. Scottish speed-surgeon <strong>Robert Liston</strong> could saw off a leg in under thirty seconds while assistants pinned down screaming patients. In 1799, chemist Humphry Davy noted that nitrous oxide (\"laughing gas\") dulled toothache, yet proved too weak for amputations.</p>\n<p><span class=\"para-ref\">[1.2]</span> Help arrived from America in 1846 through <strong>ether</strong>. In December 1846, Liston performed Britain’s first public operation using ether in London, praising the \"Yankee dodge.\" However, ether carried real dangers: its harsh fumes irritated lungs, caused violent vomiting, and risked exploding near the open candles and gas lamps lighting Victorian operating theatres.</p>",
+          "plate_tabs": [
+            {
+              "label": "19thC Surgery",
+              "image": "/images/aqa_health_people/l09_b1_robert_liston.jpg",
+              "image_alt": "Oil portrait of nineteenth-century Scottish surgeon Robert Liston",
+              "caption": "Scottish surgeon Robert Liston (1794–1847), famous for ultra-fast amputations and Britain’s first public operation using ether in December 1846 (Wellcome Collection, CC BY 4.0)."
+            },
+            {
+              "label": "Stethoscope",
+              "image": "/images/edexcel_medicine/museum/museum_03_laennec_wooden_stethoscope.jpg",
+              "image_alt": "Three-section turned brown hardwood monaural stethoscope with raised joint rings and a flat ear disc pierced by a single metal-lined central hole.",
+              "caption": "Laennec-Type Turned Wooden Monaural Stethoscope (1851–1900): A hollow stick of turned wood that let Victorian doctors hear inside living lungs."
+            }
+          ]
         },
         {
           "id": "igcse_edexcel_medicine_l1_b2",
@@ -3238,7 +3252,21 @@
             "outcome": "Chadwick and Snow exposed deadly slum water, yet compulsory clean-ups waited until Pasteur and Koch later proved germs.",
             "discussion_prompt": "Why did proving a link between polluted water and cholera in 1854 fail to end government laissez-faire immediately?",
             "prose_hash": "5ab51c2c2deb"
-          }
+          },
+          "plate_tabs": [
+            {
+              "label": "John Snow",
+              "image": "/images/aqa_health_people/l11_b5_john_snow_map_1854.jpg",
+              "image_alt": "Dr John Snow original 1854 Soho cholera spot map showing thick black bars of deaths clustered densely around the Broad Street water pump",
+              "caption": "Dr John Snow’s iconic 1854 Soho spot map plotting cholera deaths in black bars clustered tightly around the contaminated Broad Street water pump (Wellcome Collection, Public Domain)."
+            },
+            {
+              "label": "Microscope",
+              "image": "/images/water_and_sanitation/museum_05_sutton_cholera_microscope_wellcome.jpg",
+              "image_alt": "Tall gleaming Victorian brass binocular compound microscope with twin angled eyepieces, large focusing wheels, brass specimen stage, and swivelling sub-stage mirror.",
+              "caption": "Dr Henry Sutton’s Cholera-Ward Brass Binocular Microscope (1863–1866): Twin brass eyepieces built in London—giving Victorian doctors eyes to defeat miasma."
+            }
+          ]
         }
       ],
       "workbook_stages": [
@@ -8482,9 +8510,9 @@
           "question": "Why did the 1875 Public Health Act mark the end of laissez-faire in Britain?",
           "para_ref": "[5.1–5.2]",
           "text": "<p><span class=\"para-ref\">[5.1]</span> Together, Disraeli’s 1875 laws marked the decisive <strong>end of laissez-faire</strong> in public health. Parliament accepted that protecting citizens from deadly disease mattered more than landlords’ freedom to rent slums or dodge rates. Over twenty-five years, councils built reservoirs, piped clean water into poor streets, paved alleys, and replaced overflowing cesspits with flushed sewers.</p>\n<p><span class=\"para-ref\">[5.2]</span> Results were dramatic. Cholera vanished from Britain permanently, typhoid and scarlet fever fell fast, and average life expectancy climbed from forty in 1850 to nearly fifty by 1900. Yet clean streets could not solve poverty, hunger, or high medical bills—setting the stage for twentieth-century social surveys, Liberal reforms, and the NHS.</p>",
-          "image": null,
-          "image_alt": "",
-          "caption": "",
+          "image": "/images/water_and_sanitation/museum_06_chamberland_water_filter_wellcome.jpg",
+          "image_alt": "Tall glazed stoneware Pasteur-Chamberland water filter cylinder with white relief plaque reading PASTEUR (CHAMBERLAND) FILTER and 147 HOUNDSDITCH LONDON.",
+          "caption": "Pasteur–Chamberland Glazed Stoneware Water Filter (J. Defries & Sons, London) (c. 1884–1895): Pasteur’s French lab science turned into a Victorian kitchen water jar.",
           "actor": "British Doctors & Reformers",
           "tag": "MEDICINE",
           "trigger": "Together, Disraeli’s 1875 laws marked the decisive end of laissez-faire in public health.",
@@ -11088,7 +11116,21 @@
           "desc": "By the early twentieth century , city hospitals understood germs and had moved toward aseptic surgery , yet clean peacetime habits broke down in.",
           "connective": "New evidence soon pushed reform further.",
           "prose_hash": "eb4ba162a0",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> By the <strong>early twentieth century</strong>, city hospitals understood germs and had moved toward <strong>aseptic surgery</strong>, yet clean peacetime habits broke down in Flanders mud. In <strong>1914</strong>, harsh carbolic acid burned healthy flesh, and stitching wounds shut trapped soil germs inside deep, airless shrapnel pockets.</p><p><span class=\"para-ref\">[1.2]</span> Urgent <strong>experiments in surgery and medicine</strong> brought new <strong>techniques</strong> in the <strong>treatment of wounds</strong> and infection. Frontline surgeons adopted <strong>wound debridement</strong>, carefully cutting away dead flesh and dirty uniform cloth under anaesthetic. They then left wounds open to fresh air for forty-eight hours before stitching them once infection cleared.</p>"
+          "content": "<p><span class=\"para-ref\">[1.1]</span> By the <strong>early twentieth century</strong>, city hospitals understood germs and had moved toward <strong>aseptic surgery</strong>, yet clean peacetime habits broke down in Flanders mud. In <strong>1914</strong>, harsh carbolic acid burned healthy flesh, and stitching wounds shut trapped soil germs inside deep, airless shrapnel pockets.</p><p><span class=\"para-ref\">[1.2]</span> Urgent <strong>experiments in surgery and medicine</strong> brought new <strong>techniques</strong> in the <strong>treatment of wounds</strong> and infection. Frontline surgeons adopted <strong>wound debridement</strong>, carefully cutting away dead flesh and dirty uniform cloth under anaesthetic. They then left wounds open to fresh air for forty-eight hours before stitching them once infection cleared.</p>",
+          "plate_tabs": [
+            {
+              "label": "WWI Surgery",
+              "image": "/images/med_stage_ww1_operating_theatre.jpg",
+              "image_alt": "First World War photograph of four gowned RAMC medical staff operating on a soldier's arm inside a brick-vaulted surgical theatre",
+              "caption": "RAMC Surgical Team Performing Wound Excision in a Bombproof Vaulted Cellar Theatre (IWM Q 33431, Western Front): Wearing sterile gowns and caps beneath electric lamps, surgeons excised devitalised tissue, cloth scraps, and shrapnel within hours of injury before anaerobic gas gangrene could spread."
+            },
+            {
+              "label": "Wound Tags",
+              "image": "/images/edexcel_medicine/museum/museum_04_ww1_army_book_wound_tags.jpg",
+              "image_alt": "Open maroon-bound British Army Book 166 showing marbled endpapers, black cloth tie strap, and fanned punched wound cards bordered in bright red with fields for Name, Wound, Treatment, and Signature.",
+              "caption": "British Army Book 166 Red-Bordered Field Wound Tags (1900–1918 (First World War)): Red-bordered pocket cards tied to tunics to stop fatal double doses in Flanders."
+            }
+          ]
         },
         {
           "id": "igcse_edexcel_medicine_l9_b2",
@@ -13759,7 +13801,21 @@
           "desc": "Because British factories were busy making bombs under air raids, Florey and Heatley flew to America in July 1941 with mould spores hidden in.",
           "connective": "New evidence soon pushed reform further.",
           "prose_hash": "6798b4b1f6",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Because British factories were busy making bombs under air raids, Florey and Heatley flew to America in July <strong>1941</strong> with mould spores hidden in their coats. In Illinois, corn-steep liquid and a mouldy melon boosted yields two hundred times. After December 1941, huge <strong>US government money</strong> funded giant drug plants.</p><p><span class=\"para-ref\">[4.2]</span> American firms built vast <strong>deep fermentation tanks</strong> pumped with clean air to brew pure <strong>penicillin</strong> day and night. By D-Day in <strong>June 1944</strong>, US factories supplied <strong>2.3 million doses</strong> for Allied troops, stopping wound gangrene and saving thousands of injured soldiers from losing limbs.</p>"
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Because British factories were busy making bombs under air raids, Florey and Heatley flew to America in July <strong>1941</strong> with mould spores hidden in their coats. In Illinois, corn-steep liquid and a mouldy melon boosted yields two hundred times. After December 1941, huge <strong>US government money</strong> funded giant drug plants.</p><p><span class=\"para-ref\">[4.2]</span> American firms built vast <strong>deep fermentation tanks</strong> pumped with clean air to brew pure <strong>penicillin</strong> day and night. By D-Day in <strong>June 1944</strong>, US factories supplied <strong>2.3 million doses</strong> for Allied troops, stopping wound gangrene and saving thousands of injured soldiers from losing limbs.</p>",
+          "plate_tabs": [
+            {
+              "label": "Peoria",
+              "image": "/images/florey_chain_apparatus.jpg",
+              "image_alt": "Wartime laboratory technician inspecting stacked wooden racks holding hundreds of glass penicillin mould culture vessels",
+              "caption": "Wartime Penicillin Culture Racks (1940s Archival Photograph): Scaling up from fragile racks of individual glass surface-culture vessels to industrial deep-tank fermentation in Peoria, Illinois enabled 2.3 million Allied doses in time for D-Day (June 1944)."
+            },
+            {
+              "label": "Penicillin",
+              "image": "/images/edexcel_medicine/museum/museum_05_british_standard_penicillin_phial.jpg",
+              "image_alt": "Flame-sealed glass ampoule holding white powder tagged No. 43 Issued 27.4.46 by the Medical Research Council at 1600 International Units per milligram, beside its brown cardboard mailing tube.",
+              "caption": "Medical Research Council British Standard Penicillin Ampoule (27 April 1946): Hand-dated “27.4.46”: the 30 mg powder standard that kept global penicillin doses reliable."
+            }
+          ]
         },
         {
           "id": "igcse_edexcel_medicine_l11_b5",
@@ -15058,7 +15114,21 @@
           "desc": "Britain's biggest shift in care and treatment arrived after 1945, when Health Minister Aneurin Bevan built the NHS .",
           "connective": "New evidence soon pushed reform further.",
           "prose_hash": "4e32b37600",
-          "content": "<p>[4.1] Following the 1942 Beveridge Report and Labour’s 1945 victory, Health Minister <strong>Aneurin Bevan</strong> pushed the <strong>National Health Service Act 1946</strong> through Parliament. Over ninety per cent of doctors initially resisted through the British Medical Association, fearing lost professional freedom and fixed state salaries.</p><p>[4.2] Bevan won doctors round by letting GPs keep per-patient fees and letting hospital consultants retain private pay beds. Opening on <strong>5 July 1948</strong>, the <strong>NHS</strong> delivered universal hospitals, GPs, dentists, and spectacles completely free at the point of use—ending unequal wage-based care permanently across Britain.</p>"
+          "content": "<p>[4.1] Following the 1942 Beveridge Report and Labour’s 1945 victory, Health Minister <strong>Aneurin Bevan</strong> pushed the <strong>National Health Service Act 1946</strong> through Parliament. Over ninety per cent of doctors initially resisted through the British Medical Association, fearing lost professional freedom and fixed state salaries.</p><p>[4.2] Bevan won doctors round by letting GPs keep per-patient fees and letting hospital consultants retain private pay beds. Opening on <strong>5 July 1948</strong>, the <strong>NHS</strong> delivered universal hospitals, GPs, dentists, and spectacles completely free at the point of use—ending unequal wage-based care permanently across Britain.</p>",
+          "plate_tabs": [
+            {
+              "label": "Aneurin Bevan",
+              "image": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_2_1905_1948.svg",
+              "image_alt": "Reference Map: Welfare Reform, Penicillin & the 1948 NHS Across Britain (HistoryStep Cartography).",
+              "caption": "Reference Map: Welfare Reform, Penicillin & the 1948 NHS Across Britain (HistoryStep Cartography)."
+            },
+            {
+              "label": "NHS Spectacles",
+              "image": "/images/edexcel_medicine/museum/museum_06_nhs_coil_spring_spectacles.jpg",
+              "image_alt": "Translucent pale-pink plastic NHS spectacles with rounded oval clear lenses, simple metal hinges, and slender arms ending in curved metal wire earhooks.",
+              "caption": "National Health Service (NHS) Issue Coil-Spring Spectacles (1950s (following July 1948 NHS launch)): Plain pink NHS utility frames that exposed centuries of neglected eyesight—and triggered 1951 charges."
+            }
+          ]
         },
         {
           "id": "igcse_edexcel_medicine_l12_b5",

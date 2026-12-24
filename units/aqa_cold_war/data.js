@@ -3440,7 +3440,21 @@ export default {
           "image": "/images/aqa_cold_war/l03_b3_marshall_plan_aid_1948.jpg",
           "image_alt": "August 1953 Bundesarchiv photograph of a wooden Marshall Plan billboard reading Hier hilft der Marshallplan beside a coal heap, woman and child, and Ruhr factory chimneys",
           "caption": "Roadside Marshall Plan billboard in Recklinghausen, western Germany (August 1953) highlighting US recovery aid in front of Ruhr factory chimneys (Bundesarchiv, Bild 183-20671-0013 / CC BY-SA 3.0 DE).",
-          "image_align": "right"
+          "image_align": "right",
+          "plate_tabs": [
+            {
+              "label": "Marshall Plan",
+              "image": "/images/aqa_cold_war/l03_b3_marshall_plan_aid_1948.jpg",
+              "image_alt": "August 1953 Bundesarchiv photograph of a wooden Marshall Plan billboard reading Hier hilft der Marshallplan beside a coal heap, woman and child, and Ruhr factory chimneys",
+              "caption": "Roadside Marshall Plan billboard in Recklinghausen, western Germany (August 1953) highlighting US recovery aid in front of Ruhr factory chimneys (Bundesarchiv, Bild 183-20671-0013 / CC BY-SA 3.0 DE)."
+            },
+            {
+              "label": "CARE Parcel",
+              "image": "/images/cold_war/museum/museum_01b_care_package.jpg",
+              "image_alt": "Weathered brown corrugated cardboard carton stamped “GR. WT. 30 LBS.”, “.813 CU. FT.”, “CARE* UNITED STATES OF AMERICA”, and “2-10E”, resting on a white museum plinth with torn packing-tape marks.",
+              "caption": "30lb U.S. CARE Relief Parcel (1948–1962): Thirty pounds of tinned meat, coffee, and soap—turning kitchen groceries into Cold War containment."
+            }
+          ]
         },
         {
           "id": "aqa_cold_war_l3_s4",
@@ -7908,7 +7922,10 @@ export default {
             "title": "Why Guerrilla War Trapped US Power in Vietnam",
             "placement": "post_stage_5",
             "prose_hash": "1554ec4035c5"
-          }
+          },
+          "image": "/images/cold_war/museum/museum_03_ho_chi_minh_sandals.jpg",
+          "image_alt": "Pair of dark grey-black rubber sandals with diagonal grooved soles, frayed canvas sole edges, and wide crossed rubber straps resting on a terracotta display plinth above a trilingual museum card reading “Ho Chi Minh’s rubber sandals”.",
+          "caption": "Rubber-Tyre Ho Chi Minh Sandals (c. 1966): Knife-carved from scrap lorry and aircraft tyres to outlast heavy boots in monsoon jungle."
         }
       ],
       "workbook_stages": [
@@ -9347,7 +9364,21 @@ export default {
           "image": "/images/aqa_cold_war/l07_b5_apollo_11_moon_1969.jpg",
           "image_alt": "Apollo 11 astronaut Buzz Aldrin standing on the dusty Moon surface beside the Lunar Module in July 1969",
           "caption": "Apollo 11 astronaut Buzz Aldrin on the Moon on 20 July 1969—a triumph of NASA’s Apollo programme seen by 600 million TV viewers (NASA / Public Domain).",
-          "image_align": "right"
+          "image_align": "right",
+          "plate_tabs": [
+            {
+              "label": "Space Race",
+              "image": "/images/aqa_cold_war/l07_b5_apollo_11_moon_1969.jpg",
+              "image_alt": "Apollo 11 astronaut Buzz Aldrin standing on the dusty Moon surface beside the Lunar Module in July 1969",
+              "caption": "Apollo 11 astronaut Buzz Aldrin on the Moon on 20 July 1969—a triumph of NASA’s Apollo programme seen by 600 million TV viewers (NASA / Public Domain)."
+            },
+            {
+              "label": "Apollo Plaque",
+              "image": "/images/cold_war/museum/museum_06_apollo_11_lunar_plaque.jpg",
+              "image_alt": "July 1969 NASA close-up photograph with black camera crosshairs showing a curved stainless-steel plaque strapped between silver ladder rails, engraved with two borderless world hemispheres, “WE CAME IN PEACE FOR ALL MANKIND”, and signatures of Armstrong, Collins, Aldrin, and President Richard Nixon.",
+              "caption": "Apollo 11 Stainless Steel Lunar Plaque (July 1969): An engraved promise of human peace launched atop rockets born from nuclear missile rivalry."
+            }
+          ]
         }
       ],
       "workbook_stages": [
@@ -10736,7 +10767,21 @@ export default {
           "image": "/images/aqa_cold_war/l08_b4_lockheed_u2_aircraft.jpg",
           "image_alt": "Long-winged black Lockheed U-2 high-altitude reconnaissance spy plane in flight",
           "caption": "A CIA/USAF Lockheed U-2 high-altitude spy plane—thought unreachable at 70,000 feet until Soviet missiles struck Gary Powers in May 1960 (USAF / Public Domain).",
-          "image_align": "left"
+          "image_align": "left",
+          "plate_tabs": [
+            {
+              "label": "U-2 Crisis",
+              "image": "/images/aqa_cold_war/l08_b4_lockheed_u2_aircraft.jpg",
+              "image_alt": "Long-winged black Lockheed U-2 high-altitude reconnaissance spy plane in flight",
+              "caption": "A CIA/USAF Lockheed U-2 high-altitude spy plane—thought unreachable at 70,000 feet until Soviet missiles struck Gary Powers in May 1960 (USAF / Public Domain)."
+            },
+            {
+              "label": "ROC Indicator",
+              "image": "/images/post_war_britain/museum/pwb_museum_05_roc_ground_zero_indicator.jpg",
+              "image_alt": "Composite black-and-white photograph of a Royal Observer Corps Ground Zero Indicator showing four curved gridded paper cards facing compass points inside a dark frame, with an inset of the white ribbed outer drum.",
+              "caption": "Royal Observer Corps Ground Zero Indicator (GZI) (1960s): Four curved paper cards rigged to catch a nuclear fireball even if electricity failed."
+            }
+          ]
         },
         {
           "id": "aqa_cold_war_l8_s5",
@@ -12179,7 +12224,21 @@ export default {
           "image": "/images/aqa_cold_war/l09_b3_berlin_barbed_wire_1961.jpg",
           "image_alt": "East German border crew fastening tangled barbed wire between concrete posts across Berlin in August 1961",
           "caption": "East German personnel erecting dense barbed-wire barriers across divided Berlin in August 1961 ahead of concrete wall construction (Bundesarchiv / CC BY-SA 3.0 DE).",
-          "image_align": "right"
+          "image_align": "right",
+          "plate_tabs": [
+            {
+              "label": "1961 Wall",
+              "image": "/images/aqa_cold_war/l09_b3_berlin_barbed_wire_1961.jpg",
+              "image_alt": "East German border crew fastening tangled barbed wire between concrete posts across Berlin in August 1961",
+              "caption": "East German personnel erecting dense barbed-wire barriers across divided Berlin in August 1961 ahead of concrete wall construction (Bundesarchiv / CC BY-SA 3.0 DE)."
+            },
+            {
+              "label": "Berlin Wall",
+              "image": "/images/cold_war/museum/museum_05_berlin_wall_segment.jpg",
+              "image_alt": "Two tall weathered concrete Berlin Wall segments standing side by side on green grass outside a curved glass building at NATO Headquarters, showing two lifting holes near the top, bright red and green graffiti on the right slab, and faded green lettering on the left slab.",
+              "caption": "Graffiti-Painted Berlin Wall Concrete Slabs (Pre-Nov 1989): Two chipped concrete slabs standing on NATO grass—remembering forty years of divided Berlin."
+            }
+          ]
         },
         {
           "id": "aqa_cold_war_l9_s4",
@@ -13610,7 +13669,21 @@ export default {
           "image_alt": "Soviet submarine B-59 surfaced in Atlantic waters while tracked overhead by a US Navy helicopter in October 1962",
           "caption": "Soviet submarine B-59 forced to surface near Cuba in October 1962—submarine officer Vasili Arkhipov refused to fire its nuclear torpedo under depth-charge fire (US Navy / Public Domain).",
           "image_align": "left",
-          "pair_bridge": "Presidential TV quarantine vs UN spy photo confrontation"
+          "pair_bridge": "Presidential TV quarantine vs UN spy photo confrontation",
+          "plate_tabs": [
+            {
+              "label": "Thirteen Days",
+              "image": "/images/aqa_cold_war/l10_b4_soviet_b59_sub_1962.jpg",
+              "image_alt": "Soviet submarine B-59 surfaced in Atlantic waters while tracked overhead by a US Navy helicopter in October 1962",
+              "caption": "Soviet submarine B-59 forced to surface near Cuba in October 1962—submarine officer Vasili Arkhipov refused to fire its nuclear torpedo under depth-charge fire (US Navy / Public Domain)."
+            },
+            {
+              "label": "Shelter Sign",
+              "image": "/images/cold_war/museum/museum_02_fallout_shelter_sign.jpg",
+              "image_alt": "Rectangular mustard-yellow and brushed-silver metal sign bolted onto dark brown brickwork, showing three yellow triangles inside a white circle with a blank “CAPACITY” disc above bold lettering reading “FALLOUT SHELTER”.",
+              "caption": "U.S. Civil Defense Fallout Shelter Sign (1961–1962): Three yellow triangles bolted onto brick—bringing October 1962 nuclear dread onto ordinary American streets."
+            }
+          ]
         },
         {
           "id": "aqa_cold_war_l10_s5",
