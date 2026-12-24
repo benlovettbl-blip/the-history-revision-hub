@@ -8597,16 +8597,107 @@ export const UNIT_RELIC_COLLECTIONS = {
 export const ALL_PILOT_UNIT_IDS = Object.keys(UNIT_RELIC_COLLECTIONS);
 
 const EXHIBIT_BY_ID = new Map();
+const EXHIBITS_BY_IMAGE = new Map();
+
+function normalizeMuseumAssetPath(rawPath) {
+  return String(rawPath || '')
+    .trim()
+    .replace(/^https?:\/\/[^/]+/i, '')
+    .replace(/[?#].*$/, '')
+    .replace(/^\/+/, '')
+    .toLowerCase();
+}
+
+function registerExhibitImagePath(rawPath, record) {
+  const key = normalizeMuseumAssetPath(rawPath);
+  if (!key) return;
+  if (!EXHIBITS_BY_IMAGE.has(key)) EXHIBITS_BY_IMAGE.set(key, []);
+  const list = EXHIBITS_BY_IMAGE.get(key);
+  if (!list.some((item) => item.id === record.id)) {
+    list.push(record);
+  }
+}
+
+const SOLEMN_EXHIBIT_IDS = new Set(['wng_06', 'iww2_06', 'ks2lhd_05']);
+
 for (const col of Object.values(UNIT_RELIC_COLLECTIONS)) {
   for (const ex of col.exhibits) {
-    EXHIBIT_BY_ID.set(ex.id, {
+    const rec = {
       ...ex,
       unitId: col.unitId,
       unitTitle: col.title,
       era: col.era,
       keyStage: col.keyStage,
-    });
+      ...(SOLEMN_EXHIBIT_IDS.has(ex.id) ? { tone: 'solemn' } : {}),
+    };
+    EXHIBIT_BY_ID.set(ex.id, rec);
+    registerExhibitImagePath(ex.image, rec);
   }
+}
+
+// Register The Shoah solemn archival witness paths for quiet in-lesson deep-links
+// (kept strictly out of UNIT_RELIC_COLLECTIONS / gamification / KS2 scope).
+const SHOAH_SOLEMN_IMAGE_REFS = [
+  {
+    id: 'shoah_01',
+    name: 'Vilna Yiddish Children’s Monthly “Grininke beymelekh” (October 1926)',
+    image: 'images/the_shoah/shoah_gr0_vilna_yiddish_youth_journal_1926.jpg',
+    lessonIndex: 0,
+  },
+  {
+    id: 'shoah_02',
+    name: 'Official Nuremberg Laws Racial Classification Chart (“Die Nürnberger Gesetze”)',
+    image: 'images/nuremberg_laws_chart_1935.jpg',
+    lessonIndex: 1,
+  },
+  {
+    id: 'shoah_03',
+    name: 'Star of David Armband Mandated in Occupied Poland',
+    image: 'images/yellow_badge_armband_poland_1939.jpg',
+    lessonIndex: 2,
+  },
+  {
+    id: 'shoah_04',
+    name: 'Aluminium Milk Cans & Tin Boxes of the Oneg Shabbat Archive (Warsaw Ghetto)',
+    image: 'images/oneg_shabbat_milk_can_1942.jpg',
+    lessonIndex: 2,
+  },
+  {
+    id: 'shoah_05',
+    name: 'The Höfle Telegram Decrypted British Radio Intercept (11 January 1943)',
+    image: 'images/hofle_telegram_intercept_1943.jpg',
+    lessonIndex: 4,
+  },
+  {
+    id: 'shoah_06',
+    name: 'Japanese Transit Visa Issued by Chiune Sugihara (Kaunas, 1940)',
+    image: 'images/sugihara_visas_for_life_1940.jpg',
+    lessonIndex: 5,
+  },
+];
+
+for (const sRef of SHOAH_SOLEMN_IMAGE_REFS) {
+  registerExhibitImagePath(sRef.image, {
+    ...sRef,
+    unitId: 'the_shoah',
+    unitTitle: 'The Shoah (1933–1948)',
+    era: '1926–1948',
+    keyStage: 'KS3',
+    tone: 'solemn',
+  });
+}
+
+export function findMuseumExhibitByImage(imagePath, preferredUnitId = '') {
+  const key = normalizeMuseumAssetPath(imagePath);
+  if (!key) return null;
+  const matches = EXHIBITS_BY_IMAGE.get(key);
+  if (!matches || matches.length === 0) return null;
+  const pref = String(preferredUnitId || '').trim();
+  if (pref) {
+    const exactUnit = matches.find((m) => m.unitId === pref);
+    if (exactUnit) return exactUnit;
+  }
+  return matches[0];
 }
 
 export function getUnitRelicCollection(unitId) {

@@ -1011,7 +1011,7 @@ export function renderKs1Lesson(lesson, unitData = {}, unitId = '') {
           </div>
           <div style="display:flex;gap:8px;flex-wrap:wrap;">
             <button type="button" class="ks1-audio-btn" id="ks1-inspect-museum-obj" data-obj-id="${esc(lessonMuseumObj.id)}" style="background:#0f766e;">
-              <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i> <span>Look Closer</span>
+              <i class="fa-solid fa-headphones" aria-hidden="true"></i> <span>Look Closer &amp; Listen</span>
             </button>
             <button type="button" class="ks1-pill-btn" id="ks1-open-unit-museum">
               <i class="fa-solid fa-landmark" aria-hidden="true"></i> <span>All 4 Objects</span>
@@ -1170,7 +1170,7 @@ export function renderKs1Lesson(lesson, unitData = {}, unitId = '') {
     stopKs1LessonAudio();
     const objId = e.currentTarget.getAttribute('data-obj-id');
     if (objId && typeof window.hhOpenMuseumExhibit === 'function') {
-      window.hhOpenMuseumExhibit({ exhibitId: objId, unitId });
+      window.hhOpenMuseumExhibit({ exhibitId: objId, unitId, autoPlayAudio: true });
     }
   });
   root.querySelector('#ks1-launch-carpet')?.addEventListener('click', () => {

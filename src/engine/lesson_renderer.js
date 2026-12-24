@@ -76,7 +76,7 @@ import { openUnifiedTeacherGuidance } from './teacher_guidance_modal.js';
 import { isOcrAncientUnit, renderAncientLesson } from './ancient_lesson_renderer.js';
 import { renderKs1Lesson } from './ks1_lesson_renderer.js';
 import { initLaptopModeForLesson } from './laptop_mode.js';
-import { translateKs2SourceBadge } from '../utils/ks2_mode.js';
+import { isKs2UnitId, translateKs2SourceBadge } from '../utils/ks2_mode.js';
 import { isKs1UnitId, translateKs1SourceBadge } from '../utils/ks1_mode.js';
 import { openKs1CarpetPresenter } from '../ks1_carpet_presenter.js';
 import { openCpBritainAtlasModal } from '../cp_britain_whitechapel_atlas.js';
@@ -97,7 +97,29 @@ import {
   hydrateLessonExtensionSlots,
 } from '../extension_registry.js';
 import { renderLessonMuseumFieldFindHTML } from './museum_archive.js';
+import { findMuseumExhibitByImage } from '../data/unit_relics.js';
 import { getStepIntoForLesson } from '../data/step_into_catalog.js';
+
+function resolveMuseumPlateExhibit(imgPath, activeUnitId, isKs2Mode) {
+  const match = findMuseumExhibitByImage(imgPath, activeUnitId);
+  if (!match) return null;
+  const staffOn =
+    typeof document !== 'undefined' && Boolean(document.body?.classList?.contains('staff-mode-active'));
+  if (isKs2Mode && !staffOn && !isKs2UnitId(match.unitId)) {
+    return null;
+  }
+  return match;
+}
+
+function renderMuseumPlateActionHTML(exhibit, activeUnitId) {
+  if (!exhibit || !exhibit.id) return '';
+  const safeId = String(exhibit.id).replace(/[^a-zA-Z0-9_-]/g, '');
+  const preferredUnit = String(activeUnitId || exhibit.unitId || '').replace(/[^a-zA-Z0-9_-]/g, '');
+  const isSolemn = exhibit.tone === 'solemn';
+  const label = isSolemn ? 'Archival Witness &middot; Listen' : 'Open in Museum &middot; Listen';
+  const srTitle = escSpineHtml(exhibit.name || 'this museum object');
+  return `<button type="button" class="hh-plate-museum-btn${isSolemn ? ' is-solemn' : ''}" data-museum-exhibit-id="${safeId}" onclick="window.hhOpenMuseumExhibit && window.hhOpenMuseumExhibit({ exhibitId: '${safeId}', unitId: '${preferredUnit}', autoPlayAudio: true });"><i class="fa-solid fa-landmark" aria-hidden="true"></i><span>${label}</span><span class="hh-sr-only"> to ${srTitle}</span></button>`;
+}
 
 function escSpineHtml(v) {
   return String(v ?? '')
@@ -1190,9 +1212,19 @@ export function renderLesson(lesson) {
     enquirySubtitle = `<p class="lesson-hero-subtitle" style="font-family: var(--font-body, 'Inter', system-ui, sans-serif); color: #e2e8f0; font-size: 0.88rem; margin: 0.35rem 0 0 0; line-height: 1.35; text-shadow: 0 1px 3px rgba(0,0,0,0.7);">${lesson.subtitle}</p>`;
   }
 
-  const unitBadgeTitle = activeUnit?.title
-    ? activeUnit.title.replace(/\s*\([\d–\-]+\)/, '').trim()
-    : 'Curriculum Unit';
+  const rawUnitBadgeTitle = isKs2
+    ? activeUnit?.shortTitle ||
+      (activeUnit?.title
+        ? activeUnit.title
+            .replace(/^KS2:\s*/i, '')
+            .replace(/\s*[—–-]\s*.*$/, '')
+            .replace(/\s*\([^)]*\)\s*$/, '')
+            .trim()
+        : 'Key Stage 2 History')
+    : activeUnit?.title
+      ? activeUnit.title.replace(/\s*\([\d–\-]+\)/, '').trim()
+      : 'Curriculum Unit';
+  const unitBadgeTitle = rawUnitBadgeTitle || 'Curriculum Unit';
   const heroLessonLabel = isLessonZero
     ? 'Introductory Context Lesson'
     : hasLessonZero
@@ -1381,7 +1413,7 @@ export function renderLesson(lesson) {
       <div class="lesson-hero lesson-hero-split${heroExtraClass}${isKs2 ? ' ks2-hero' : ''}"${heroZoomAttrs} style="${heroContainerStyle}">
         <div class="lesson-hero-content">
           <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; margin-bottom: 2px;">
-            <span style="color: #cbd5e1; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; font-size: 0.75rem; text-shadow: 0 1px 3px rgba(0,0,0,0.6);">${heroEyebrow}</span>
+            <span class="lesson-hero-eyebrow" style="color: #cbd5e1; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; font-size: 0.75rem; text-shadow: 0 1px 3px rgba(0,0,0,0.6);">${heroEyebrow}</span>
           </div>
           <h2 style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); color: white; font-size: 1.5rem; margin: 0.1rem 0 0 0; line-height: 1.2; text-shadow: 0 2px 8px rgba(0,0,0,0.55);">${cleanLessonHeading}</h2>
           ${enquirySubtitle}
@@ -1400,7 +1432,7 @@ export function renderLesson(lesson) {
         <div style="${heroOverlayStyle}"></div>
         <div class="lesson-hero-content" style="position: relative; z-index: 4; display: flex; flex-direction: column; justify-content: center; gap: 3px; width: 100%; padding: ${heroContentPadding}; box-sizing: border-box; pointer-events: none;">
           <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; margin-bottom: 2px;">
-            <span style="color: #e2e8f0; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; font-size: 0.76rem; text-shadow: 0 1px 3px rgba(0,0,0,0.8);">${heroEyebrow}</span>
+            <span class="lesson-hero-eyebrow" style="color: #e2e8f0; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; font-size: 0.76rem; text-shadow: 0 1px 3px rgba(0,0,0,0.8);">${heroEyebrow}</span>
           </div>
           <h2 style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); color: white; font-size: 1.5rem; margin: 0.1rem 0 0 0; line-height: 1.2; text-shadow: 0 2px 8px rgba(0,0,0,0.75);">${cleanLessonHeading}</h2>
           ${enquirySubtitle}
@@ -4940,6 +4972,20 @@ export function renderLesson(lesson) {
         'src="/units/' + window.currentUnitId + '/assets/',
       );
       contentStr = formatParagraphPills(contentStr);
+      if (isKs2 && typeof contentStr === 'string' && contentStr.includes('[')) {
+        // Soften inline pronunciation guides like [HAPSB-ruh] or [pal-ee-oh-LITH-ik] without altering spoken text nodes
+        contentStr = contentStr
+          .split(/(<[^>]+>)/g)
+          .map((part) =>
+            part.startsWith('<')
+              ? part
+              : part.replace(
+                  /\[(?=[^\]]*[A-Z]{2,})(?=[^\]]*[-a-z])[A-Za-z'\-\s]{3,36}\]/g,
+                  (match) => `<span class="hh-inline-phonetic">${match}</span>`,
+                ),
+          )
+          .join('');
+      }
       let styledContent = contentStr;
 
       const isAncientPolishPrototype =
@@ -6259,10 +6305,15 @@ export function renderLesson(lesson) {
           const dualPlateStyle = isHeaderUnified
             ? 'width: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 0; text-align: center;'
             : 'width: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 14px 16px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-align: center;';
+          const plateMuseumEx = resolveMuseumPlateExhibit(effectiveImage, unitId || window.currentUnitId, isKs2);
+          const plateMuseumBtnHtml = renderMuseumPlateActionHTML(plateMuseumEx, unitId || window.currentUnitId);
+          const plateTourBtnHtml = plateTour
+            ? `<button type="button" data-action="open-source-tour" data-tour-id="${plateTour.id}" style="background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); color: #fef3c7; border: 1px solid #f59e0b; border-radius: 999px; padding: 5px 13px; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; box-shadow: 0 2px 8px rgba(15,23,42,0.16);"><i class="fas fa-headphones"></i> Guided Audio Tour</button>`
+            : '';
           const visualPlatePaneHtml = `
             <div class="narrative-visual-plate plate-standard${isSvgPlate ? ' plate-svg-map' : ''}" style="${dualPlateStyle}">
               <img class="archival-image" src="${getAssetUrl(effectiveImage)}" alt="${escAttrSafe(effectiveAlt)}" ${defaultToPlate ? '' : 'loading="lazy" fetchpriority="low" '}decoding="async" style="max-width: 100%; max-height: ${plateMaxImgHeight}; object-fit: contain; border-radius: 6px; box-shadow: 0 2px 6px rgba(0,0,0,0.12); border: 1px solid #cbd5e1; cursor: ${plateTour ? 'pointer' : 'zoom-in'}; display: block; margin: 0 auto;" data-action="${plateTour ? 'open-source-tour' : 'open-modal'}" ${plateTour ? `data-tour-id="${plateTour.id}"` : ''} data-src="${getAssetUrl(effectiveImage)}">
-              ${plateTour ? `<div style="margin-top: 8px;"><button type="button" data-action="open-source-tour" data-tour-id="${plateTour.id}" style="background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); color: #fef3c7; border: 1px solid #f59e0b; border-radius: 999px; padding: 5px 13px; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; box-shadow: 0 2px 8px rgba(15,23,42,0.16);"><i class="fas fa-headphones"></i> Guided Audio Tour</button></div>` : ''}
+              ${plateTourBtnHtml || plateMuseumBtnHtml ? `<div class="hh-plate-action-row no-print">${plateTourBtnHtml}${plateMuseumBtnHtml}</div>` : ''}
               ${effectiveCaption ? `<div class="narrative-plate-caption" style="font-size: 0.80rem; color: #475569; margin-top: 9px; font-style: italic; line-height: 1.42; max-width: 44ch; user-select: none;">${formatVisualPlateCaption(effectiveCaption)}</div>` : ''}
             </div>
           `;
@@ -6356,11 +6407,16 @@ export function renderLesson(lesson) {
 
         let visualPlateHtml = '';
         if (hasPlateTabs) {
+          const activePlateUnitId = unitId || window.currentUnitId || '';
           const plateTabsId = `hh-plate-tabs-${String((lesson && lesson.id) || 'lesson').replace(/[^a-zA-Z0-9_-]/g, '-')}-${index}`;
+          const tabMuseumMatches = plateTabs.map((tab) =>
+            resolveMuseumPlateExhibit(tab.image.trim(), activePlateUnitId, isKs2),
+          );
           const tabBtnsHtml = plateTabs
             .map((tab, tIdx) => {
               const tabLabel = String(tab.label || `Plate ${tIdx + 1}`).trim();
-              return `<button type="button" class="stage-hook-mode-btn hh-plate-tab-btn${tIdx === 0 ? ' is-active' : ''}" role="tab" id="${plateTabsId}-tab-${tIdx}" aria-selected="${tIdx === 0 ? 'true' : 'false'}" aria-controls="${plateTabsId}-pane-${tIdx}" tabindex="${tIdx === 0 ? '0' : '-1'}" data-plate-tab-idx="${tIdx}">${escSpineHtml(tabLabel)}</button>`;
+              const isMuseumTab = Boolean(tabMuseumMatches[tIdx]);
+              return `<button type="button" class="stage-hook-mode-btn hh-plate-tab-btn${tIdx === 0 ? ' is-active' : ''}${isMuseumTab ? ' is-museum-tab' : ''}" role="tab" id="${plateTabsId}-tab-${tIdx}" aria-selected="${tIdx === 0 ? 'true' : 'false'}" aria-controls="${plateTabsId}-pane-${tIdx}" tabindex="${tIdx === 0 ? '0' : '-1'}" data-plate-tab-idx="${tIdx}">${isMuseumTab ? '<span class="hh-plate-tab-museum-dot" aria-hidden="true"></span>' : ''}${escSpineHtml(tabLabel)}</button>`;
             })
             .join('');
           const tabPanesHtml = plateTabs
@@ -6370,7 +6426,7 @@ export function renderLesson(lesson) {
               const tabCaption = tab.caption || tab.image_caption || '';
               const tabIsSvg = /\.svg(?:[?#]|$)/i.test(tabImg);
               const tabMaxH = tabIsSvg ? '360px' : plateMaxImgHeight;
-              const tabSlotId = `${unitId || window.currentUnitId || ''}_${(lesson && lesson.id) || `lesson_${(window.currentLessonIndex || 0) + 1}`}_plate_${index + 1}_tab_${tIdx + 1}`;
+              const tabSlotId = `${activePlateUnitId}_${(lesson && lesson.id) || `lesson_${(window.currentLessonIndex || 0) + 1}`}_plate_${index + 1}_tab_${tIdx + 1}`;
               const rawTabTour = getSourceTourForAsset(tabImg, tabSlotId);
               const tabMatchedMp = findMasterpieceByExactImagePath(tabImg);
               const tabTour =
@@ -6382,10 +6438,14 @@ export function renderLesson(lesson) {
                 )
                   ? rawTabTour
                   : null;
+              const tabTourBtnHtml = tabTour
+                ? `<button type="button" data-action="open-source-tour" data-tour-id="${tabTour.id}" style="background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); color: #fef3c7; border: 1px solid #f59e0b; border-radius: 999px; padding: 5px 13px; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; box-shadow: 0 2px 8px rgba(15,23,42,0.16);"><i class="fas fa-headphones"></i> Guided Audio Tour</button>`
+                : '';
+              const tabMuseumBtnHtml = renderMuseumPlateActionHTML(tabMuseumMatches[tIdx], activePlateUnitId);
               return `
                 <div class="hh-plate-tab-pane${tIdx === 0 ? '' : ' is-hidden'}" id="${plateTabsId}-pane-${tIdx}" role="tabpanel" aria-labelledby="${plateTabsId}-tab-${tIdx}" data-plate-tab-pane="${tIdx}"${tIdx === 0 ? '' : ' hidden="hidden"'}>
                   <img class="archival-image" src="${getAssetUrl(tabImg)}" alt="${escAttrSafe(tabAlt)}" ${index > 0 || tIdx > 0 ? 'loading="lazy" ' : ''}decoding="async" style="max-width: 100%; max-height: ${tabMaxH}; object-fit: contain; border-radius: 6px; box-shadow: 0 2px 6px rgba(0,0,0,0.12); border: 1px solid #cbd5e1; cursor: ${tabTour ? 'pointer' : 'zoom-in'}; display: block; margin: 0 auto;" data-action="${tabTour ? 'open-source-tour' : 'open-modal'}" ${tabTour ? `data-tour-id="${tabTour.id}"` : ''} data-src="${getAssetUrl(tabImg)}">
-                  ${tabTour ? `<div style="margin-top: 8px;"><button type="button" data-action="open-source-tour" data-tour-id="${tabTour.id}" style="background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); color: #fef3c7; border: 1px solid #f59e0b; border-radius: 999px; padding: 5px 13px; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; box-shadow: 0 2px 8px rgba(15,23,42,0.16);"><i class="fas fa-headphones"></i> Guided Audio Tour</button></div>` : ''}
+                  ${tabTourBtnHtml || tabMuseumBtnHtml ? `<div class="hh-plate-action-row no-print">${tabTourBtnHtml}${tabMuseumBtnHtml}</div>` : ''}
                   ${tabCaption ? `<div class="narrative-plate-caption" style="font-size: 0.80rem; color: #475569; margin-top: 9px; font-style: italic; line-height: 1.42; max-width: 44ch; user-select: none;">${formatVisualPlateCaption(tabCaption)}</div>` : ''}
                 </div>
               `;
@@ -6456,10 +6516,15 @@ export function renderLesson(lesson) {
             )
               ? rawPlateTour
               : null;
+          const singleMuseumEx = resolveMuseumPlateExhibit(effectiveImage, unitId || window.currentUnitId, isKs2);
+          const singleMuseumBtnHtml = renderMuseumPlateActionHTML(singleMuseumEx, unitId || window.currentUnitId);
+          const singleTourBtnHtml = plateTour
+            ? `<button type="button" data-action="open-source-tour" data-tour-id="${plateTour.id}" style="background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); color: #fef3c7; border: 1px solid #f59e0b; border-radius: 999px; padding: 5px 13px; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; box-shadow: 0 2px 8px rgba(15,23,42,0.16);"><i class="fas fa-headphones"></i> Guided Audio Tour</button>`
+            : '';
           visualPlateHtml = `
             <div class="${plateClass}" style="${legacyPlateInlineStyle}">
               <img class="archival-image" src="${getAssetUrl(effectiveImage)}" alt="${escAttrSafe(effectiveAlt)}" ${index > 0 ? 'loading="lazy" ' : ''}decoding="async" style="max-width: 100%; max-height: ${plateMaxImgHeight}; object-fit: contain; border-radius: 6px; box-shadow: 0 2px 6px rgba(0,0,0,0.12); border: 1px solid #cbd5e1; cursor: ${plateTour ? 'pointer' : 'zoom-in'}; display: block; margin: 0 auto;" data-action="${plateTour ? 'open-source-tour' : 'open-modal'}" ${plateTour ? `data-tour-id="${plateTour.id}"` : ''} data-src="${getAssetUrl(effectiveImage)}">
-              ${plateTour ? `<div style="margin-top: 8px;"><button type="button" data-action="open-source-tour" data-tour-id="${plateTour.id}" style="background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); color: #fef3c7; border: 1px solid #f59e0b; border-radius: 999px; padding: 5px 13px; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; box-shadow: 0 2px 8px rgba(15,23,42,0.16);"><i class="fas fa-headphones"></i> Guided Audio Tour</button></div>` : ''}
+              ${singleTourBtnHtml || singleMuseumBtnHtml ? `<div class="hh-plate-action-row no-print">${singleTourBtnHtml}${singleMuseumBtnHtml}</div>` : ''}
               ${effectiveCaption ? `<div class="narrative-plate-caption" style="font-size: 0.80rem; color: #475569; margin-top: 9px; font-style: italic; line-height: 1.42; max-width: 44ch; user-select: none;">${formatVisualPlateCaption(effectiveCaption)}</div>` : ''}
             </div>
           `;

@@ -561,9 +561,9 @@ export function renderLessonMuseumFieldFindHTML(unitId, lessonIndex) {
           <button
             type="button"
             class="hh-museum-action-pill"
-            onclick="window.hhOpenMuseumExhibit && window.hhOpenMuseumExhibit({ exhibitId: '${safeId}', unitId: '${safeUnit}' });"
+            onclick="window.hhOpenMuseumExhibit && window.hhOpenMuseumExhibit({ exhibitId: '${safeId}', unitId: '${safeUnit}', autoPlayAudio: true });"
           >
-            Inspect Object &rarr;
+            <i class="fa-solid fa-headphones" aria-hidden="true"></i> Listen in Museum &rarr;
           </button>
           <button
             type="button"

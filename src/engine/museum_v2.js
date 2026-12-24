@@ -156,6 +156,7 @@ function ensureLightboxDialog() {
     dlg.id = 'hh-museum-v2-dialog';
     dlg.className = 'mv2-dialog';
     dlg.tabIndex = -1;
+    dlg.setAttribute('closedby', 'any');
     dlg.setAttribute('aria-labelledby', 'mv2-dlg-title');
     dlg.innerHTML = `
       <div class="mv2-dlg-topbar">
@@ -736,6 +737,9 @@ export function openMuseumV2Exhibit(exhibitId, options = {}) {
   if (!dlg) return;
 
   state.activeExhibitId = ex.id;
+  if (options?.autoPlayAudio) {
+    state.hideLabelMode = false;
+  }
   state.tourBeatIdx = 0;
   state.tourHasStarted = false;
   state.tourTranscriptOpen = false;
@@ -743,6 +747,13 @@ export function openMuseumV2Exhibit(exhibitId, options = {}) {
   if (!dlg.open) {
     dlg.showModal();
     dlg.focus({ preventScroll: true });
+  }
+  if (options?.autoPlayAudio && !state.hideLabelMode) {
+    const playBtn = document.getElementById('mv2-tour-play');
+    if (playBtn) {
+      playBtn.focus({ preventScroll: true });
+      playBtn.click();
+    }
   }
 }
 

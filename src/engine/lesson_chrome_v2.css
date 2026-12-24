@@ -1107,14 +1107,34 @@ body.dark-mode .ocr-para-pill {
 
 .hh-plate-tabs-bar {
   align-self: center !important;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   justify-content: center;
   max-width: 100%;
   margin-bottom: 10px;
+  gap: 2px;
+  padding: 3px;
 }
 
-.hh-plate-tab-btn {
+.hh-plate-tabs-bar .hh-plate-tab-btn {
   white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 8px;
+  font-size: 0.72rem;
+}
+
+.hh-plate-tab-museum-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 999px;
+  background: #d97706;
+  box-shadow: 0 0 0 1.5px rgba(245, 158, 11, 0.25);
+  flex: 0 0 auto;
+}
+
+.hh-plate-tab-btn.is-active .hh-plate-tab-museum-dot {
+  background: #fbbf24;
 }
 
 .hh-plate-tab-btn:focus-visible {
@@ -1134,6 +1154,86 @@ body.dark-mode .ocr-para-pill {
   display: none !important;
 }
 
+.hh-plate-action-row {
+  margin-top: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+}
+
+.hh-plate-museum-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-block-size: 32px;
+  padding: 5px 13px;
+  border-radius: 999px;
+  border: 1px solid #d97706;
+  background: linear-gradient(135deg, #1c1917 0%, #292524 100%);
+  color: #fef3c7;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  line-height: 1.2;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.16);
+  transition: transform 0.14s ease, box-shadow 0.14s ease, border-color 0.14s ease, background 0.14s ease;
+}
+
+.hh-plate-museum-btn i {
+  color: #fbbf24;
+  font-size: 0.76rem;
+}
+
+.hh-plate-museum-btn:hover {
+  transform: translateY(-1px);
+  border-color: #f59e0b;
+  background: linear-gradient(135deg, #292524 0%, #44403c 100%);
+  box-shadow: 0 4px 12px rgba(180, 83, 9, 0.28);
+}
+
+.hh-plate-museum-btn:focus-visible {
+  outline: 3px solid #0284c7;
+  outline-offset: 2px;
+}
+
+.hh-plate-museum-btn.is-solemn {
+  border-color: #64748b;
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  color: #e2e8f0;
+}
+
+.hh-plate-museum-btn.is-solemn i {
+  color: #cbd5e1;
+}
+
+.hh-plate-museum-btn.is-solemn:hover {
+  border-color: #94a3b8;
+  background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.25);
+}
+
+.hh-plate-museum-btn .hh-sr-only {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+@media (pointer: coarse) {
+  .hh-plate-museum-btn {
+    min-block-size: 38px;
+    padding: 7px 14px;
+  }
+}
+
 @media (max-width: 640px) {
   .hh-plate-tabs-bar {
     gap: 4px;
@@ -1147,6 +1247,7 @@ body.dark-mode .ocr-para-pill {
     padding: 6px 8px;
     font-size: 0.72rem;
     min-height: 32px;
+    justify-content: center;
     text-align: center;
   }
 }
@@ -1156,7 +1257,9 @@ body.dark-mode .ocr-para-pill {
   .hh-mobile-stage-strip,
   .hh-lesson-menu-popover,
   .hh-plate-tabs-bar,
-  .hh-plate-tab-pane.is-hidden {
+  .hh-plate-tab-pane.is-hidden,
+  .hh-plate-action-row,
+  .hh-plate-museum-btn {
     display: none !important;
   }
 }

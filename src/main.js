@@ -123,8 +123,12 @@ if (typeof window !== 'undefined') {
         first && typeof first === 'object' && typeof first.unitId === 'string'
           ? first.unitId.trim()
           : '';
+      const autoPlayAudio = Boolean(first && typeof first === 'object' && first.autoPlayAudio);
       const mod = await import('./engine/museum_v2.js');
-      return mod.openMuseumV2Exhibit(targetId, targetUnitId ? { unitId: targetUnitId } : undefined);
+      const opts = {};
+      if (targetUnitId) opts.unitId = targetUnitId;
+      if (autoPlayAudio) opts.autoPlayAudio = true;
+      return mod.openMuseumV2Exhibit(targetId, Object.keys(opts).length ? opts : undefined);
     }
     const mod = await import('./engine/museum_archive.js');
     return mod.openMuseumExhibitLightbox(...args);

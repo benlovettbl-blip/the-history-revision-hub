@@ -558,6 +558,13 @@ export function openKs1MuseumObject(exhibitId, options = {}) {
     dlg.showModal();
     dlg.focus({ preventScroll: true });
   }
+  if (options?.autoPlayAudio) {
+    const playBtn = document.getElementById('ks1m-play-btn');
+    if (playBtn) {
+      playBtn.focus({ preventScroll: true });
+      playBtn.click();
+    }
+  }
 }
 
 function renderKs1MuseumBody() {
