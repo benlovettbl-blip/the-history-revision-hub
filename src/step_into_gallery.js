@@ -670,7 +670,7 @@ export async function renderStepIntoView(options = {}) {
   const requestedPreviewId = String(options.preview || options.place || '').trim().toLowerCase();
   const defaultPlace =
     catalog.find((p) => p.id === requestedPreviewId) ||
-    catalog.find((p) => p.id === 'wartime_london') ||
+    catalog.find((p) => p.id === 'divided_berlin') ||
     catalog[0];
 
   const uiState = {
