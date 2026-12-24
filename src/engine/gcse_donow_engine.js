@@ -36,6 +36,7 @@ import { getUnitCabinetProgress } from './museum_archive.js';
 export const GCSE_RETRIEVAL_UNITS = [
   { id: 'cme_new', label: 'Middle East', title: 'Conflict in the Middle East, 1945–1995', bg: '#f0f9ff', border: '#bae6fd', text: '#0369a1' },
   { id: 'spain_new_world', label: 'Spain & New World', title: 'Spain and the ‘New World’, c1490–c1555', bg: '#fff7ed', border: '#fed7aa', text: '#c2410c' },
+  { id: 'british_america', label: 'British America', title: 'British America, 1713–83: empire and revolution', bg: '#f0f9ff', border: '#bae6fd', text: '#0369a1' },
   { id: 'american_west', label: 'American West', title: 'The American West, c1835–c1895', bg: '#fffbeb', border: '#fde68a', text: '#b45309' },
   { id: 'anglo_saxon_norman', label: 'Norman England', title: 'Anglo-Saxon and Norman England, c1060–88', bg: '#fef2f2', border: '#fecaca', text: '#991b1b' },
   { id: 'richard_and_john', label: 'Richard & John', title: 'The reigns of King Richard I and King John, 1189–1216', bg: '#eff6ff', border: '#bfdbfe', text: '#1e3a8a' },
@@ -132,7 +133,7 @@ export function isKs3Unit(unit, unitId = '') {
   if (isKs2Unit(unit, unitId)) return false;
   const uid = unitId || unit?.id || (typeof window !== 'undefined' ? window.currentUnitId : '');
   if (unit?.key_stage === 'KS3' || unit?.category === 'KS3') return true;
-  if (['cme_new', 'usa', 'russia_soviet_union', 'maos_china', 'weimar_nazi_germany', 'crime_punishment', 'edexcel_medicine', 'migrants_britain', 'warfare_british_society', 'eee', 'spain_new_world', 'american_west', 'anglo_saxon_norman', 'richard_and_john', 'henry_viii_ministers', 'aqa_germany'].includes(uid) || String(uid || '').startsWith('aqa_')) return false;
+  if (['cme_new', 'usa', 'russia_soviet_union', 'maos_china', 'weimar_nazi_germany', 'crime_punishment', 'edexcel_medicine', 'migrants_britain', 'warfare_british_society', 'eee', 'spain_new_world', 'british_america', 'american_west', 'anglo_saxon_norman', 'richard_and_john', 'henry_viii_ministers', 'aqa_germany'].includes(uid) || String(uid || '').startsWith('aqa_')) return false;
   if (String(uid).startsWith('gcse_') || unit?.category === 'GCSE' || unit?.key_stage === 'KS4' || unit?.isGCSE) return false;
   return true;
 }

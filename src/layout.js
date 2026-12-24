@@ -128,6 +128,7 @@ export function refreshSidebarUnits() {
       'eee',
       'american_west',
       'spain_new_world',
+'british_america',
       'gcse_cold_war',
       'cme_new',
       'russia_soviet_union',

@@ -16,6 +16,7 @@
 import { CME_NEW_CORNERS } from './arena_corners/cme_new.js';
 import { GCSE_COLD_WAR_CORNERS } from './arena_corners/gcse_cold_war.js';
 import { AMERICAN_WEST_CORNERS } from './arena_corners/american_west.js';
+import { BRITISH_AMERICA_CORNERS } from './arena_corners/british_america.js';
 import { SPAIN_NEW_WORLD_CORNERS } from './arena_corners/spain_new_world.js';
 import { ANGLO_SAXON_NORMAN_CORNERS } from './arena_corners/anglo_saxon_norman.js';
 import { RICHARD_AND_JOHN_CORNERS } from './arena_corners/richard_and_john.js';
@@ -89,6 +90,7 @@ export const ARENA_CORNERS_REGISTRY = {
   gcse_cold_war: GCSE_COLD_WAR_CORNERS,
   american_west: AMERICAN_WEST_CORNERS,
   spain_new_world: SPAIN_NEW_WORLD_CORNERS,
+  british_america: BRITISH_AMERICA_CORNERS,
   anglo_saxon_norman: ANGLO_SAXON_NORMAN_CORNERS,
   richard_and_john: RICHARD_AND_JOHN_CORNERS,
   henry_viii_ministers: HENRY_VIII_MINISTERS_CORNERS,

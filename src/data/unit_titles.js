@@ -269,6 +269,13 @@ export const UNIT_TITLE_REGISTRY = {
     stage: 'gcse',
     board: 'Edexcel',
   },
+  british_america: {
+    paperPrefix: 'Paper 2',
+    title: 'British America, 1713–83: empire and revolution',
+    shortTitle: 'British America (1713–83)',
+    stage: 'gcse',
+    board: 'Edexcel',
+  },
   gcse_cold_war: {
     paperPrefix: 'Paper 2',
     title: 'Superpower Relations & the Cold War (1941–1991)',

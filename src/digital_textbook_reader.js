@@ -2108,6 +2108,63 @@ export const TEXTBOOK_CATALOG = {
     },
   },
 
+  british_america: {
+    unitTitle: 'British America, 1713–83: empire and revolution',
+    shortTitle: 'British America (1713–83)',
+    unitCode: 'Option P2 (Paper 2)',
+    badgeColor: '#0369a1',
+    lessonPageType: 'gcse_kt_5',
+    keyTopics: {
+      KT1: {
+        id: 'KT1', title: 'Key Topic 1: British Settlement (1713–41)', shortTitle: 'KT1: Settlement (1713–41)', period: '1713–41',
+        htmlUrl: '/units/british_america/textbook_KT1_PUBLISHER.html', pdfUrl: '/pdfs/british_america_textbook_KT1.pdf',
+        spreads: [
+          { index: 0, pages: [1], label: 'Front Cover', subtitle: 'Overview & Canonical TOC', isCover: true },
+          { index: 1, pages: [2, 3], label: 'Spec & Spine', subtitle: 'Specification & Chronological Turning Points' },
+          { index: 2, pages: [4, 5], label: 'Enquiry 01', subtitle: 'Colonial Society, Expansion & Immigration' },
+          { index: 3, pages: [6, 7], label: 'Enquiry 02', subtitle: 'Atlantic Trade, Piracy & Spotswood' },
+          { index: 4, pages: [8, 9], label: 'Enquiry 03', subtitle: 'Transatlantic Slavery & Plantations' },
+          { index: 5, pages: [10, 11], label: 'Enquiry 04', subtitle: 'Stono (1739) & New York (1741)' },
+          { index: 6, pages: [12, 13], label: 'Enquiry 05', subtitle: 'Smuggling, Customs & Fur Trade' },
+          { index: 7, pages: [14, 15], label: 'Figures & Synthesis', subtitle: 'Key People, Terms & Overview' },
+          { index: 8, pages: [16], label: 'Back Cover', subtitle: 'Retrieval Quiz', isBackCover: true },
+        ],
+      },
+      KT2: {
+        id: 'KT2', title: 'Key Topic 2: A Disrupted Society (1742–64)', shortTitle: 'KT2: Disrupted (1742–64)', period: '1742–64',
+        htmlUrl: '/units/british_america/textbook_KT2_PUBLISHER.html', pdfUrl: '/pdfs/british_america_textbook_KT2.pdf',
+        spreads: [
+          { index: 0, pages: [1], label: 'Front Cover', subtitle: 'Overview & Canonical TOC', isCover: true },
+          { index: 1, pages: [2, 3], label: 'Spec & Spine', subtitle: 'Specification & Chronological Turning Points' },
+          { index: 2, pages: [4, 5], label: 'Enquiry 06', subtitle: 'Great Awakening & Whitefield' },
+          { index: 3, pages: [6, 7], label: 'Enquiry 07', subtitle: 'Enlightenment & Benjamin Franklin' },
+          { index: 4, pages: [8, 9], label: 'Enquiry 08', subtitle: 'King George’s War & Outbreak' },
+          { index: 5, pages: [10, 11], label: 'Enquiry 09', subtitle: 'Pitt, Wolfe at Quebec & 1763 Peace' },
+          { index: 6, pages: [12, 13], label: 'Enquiry 10', subtitle: 'Pontiac, Proclamation & Paxton Boys' },
+          { index: 7, pages: [14, 15], label: 'Enquiry 11', subtitle: 'War Debt & Sugar Act (1764)' },
+          { index: 8, pages: [16, 17], label: 'Figures & Synthesis', subtitle: 'Key People, Terms & Overview' },
+          { index: 9, pages: [18, 19], label: 'Reading Notes', subtitle: 'Notes Canvas' },
+          { index: 10, pages: [20], label: 'Back Cover', subtitle: 'Retrieval Quiz', isBackCover: true },
+        ],
+      },
+      KT3: {
+        id: 'KT3', title: 'Key Topic 3: The Loss of an Empire (1765–83)', shortTitle: 'KT3: Revolution (1765–83)', period: '1765–83',
+        htmlUrl: '/units/british_america/textbook_KT3_PUBLISHER.html', pdfUrl: '/pdfs/british_america_textbook_KT3.pdf',
+        spreads: [
+          { index: 0, pages: [1], label: 'Front Cover', subtitle: 'Overview & Canonical TOC', isCover: true },
+          { index: 1, pages: [2, 3], label: 'Spec & Spine', subtitle: 'Specification & Chronological Turning Points' },
+          { index: 2, pages: [4, 5], label: 'Enquiry 12', subtitle: 'Stamp Act, Townshend & Massacre' },
+          { index: 3, pages: [6, 7], label: 'Enquiry 13', subtitle: 'Tea Party, Intolerable Acts & Congress' },
+          { index: 4, pages: [8, 9], label: 'Enquiry 14', subtitle: 'Common Sense, Independence & Saratoga' },
+          { index: 5, pages: [10, 11], label: 'Enquiry 15', subtitle: 'British Mistakes, Yorktown & Peace' },
+          { index: 6, pages: [12, 13], label: 'Enquiry 16', subtitle: 'Aftermath: Slavery, Indigenous & Loyalists' },
+          { index: 7, pages: [14, 15], label: 'Figures & Synthesis', subtitle: 'Key People, Terms & Overview' },
+          { index: 8, pages: [16], label: 'Back Cover', subtitle: 'Retrieval Quiz', isBackCover: true },
+        ],
+      },
+    },
+  },
+
   american_west: {
     unitTitle: 'The American West, c1835–c1895',
     shortTitle: 'The American West',

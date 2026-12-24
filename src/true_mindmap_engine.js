@@ -3733,6 +3733,7 @@ export async function mountTrueMindMapStudio(
 const PUBLISHED_SPEC_TREE_UNITS = new Set([
   'american_west',
   'spain_new_world',
+'british_america',
   'anglo_saxon_norman',
   'cme_new',
   'crime_punishment',

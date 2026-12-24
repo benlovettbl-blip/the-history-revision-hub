@@ -116,6 +116,7 @@ const OFFSPEC_JARGON_RE =
 
 const GCSE_IDS = new Set([
   'american_west',
+  'british_america',
   'spain_new_world',
   'anglo_saxon_norman',
   'cme_new',

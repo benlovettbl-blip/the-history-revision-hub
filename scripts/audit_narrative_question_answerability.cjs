@@ -79,6 +79,7 @@ const CALIBRATED_STAGE_UNITS = new Set([
   'usa',
   'edexcel_medicine',
   'american_west',
+  'british_america',
   'spain_new_world',
   'crime_punishment',
 ]);
@@ -117,6 +118,7 @@ const UNIT_COHORT_CONFIG = {
   eee: { label: 'GCSE (Y10–11)', maxWords: 15, maxHardCommonWords: 5, hasPrintedStageBanners: true },
   gcse_cold_war: { label: 'GCSE (Y10–11)', maxWords: 15, maxHardCommonWords: 5, hasPrintedStageBanners: true },
   american_west: { label: 'GCSE (Y10–11)', maxWords: 15, maxHardCommonWords: 5, hasPrintedStageBanners: true },
+  british_america: { label: 'GCSE (Y10–11)', maxWords: 15, maxHardCommonWords: 5, hasPrintedStageBanners: true },
   spain_new_world: { label: 'GCSE (Y10–11)', maxWords: 15, maxHardCommonWords: 5, hasPrintedStageBanners: true },
   anglo_saxon_norman: { label: 'GCSE (Y10–11)', maxWords: 15, maxHardCommonWords: 5, hasPrintedStageBanners: true },
   henry_viii_ministers: { label: 'GCSE (Y10–11)', maxWords: 15, maxHardCommonWords: 5, hasPrintedStageBanners: true },

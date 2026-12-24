@@ -3063,6 +3063,7 @@ function updateSidebarForUnit(unitId, unitData = {}) {
       'henry_viii_ministers',
       'eee',
       'american_west',
+      'british_america',
       'spain_new_world',
       'gcse_cold_war',
       'cme_new',
@@ -3178,6 +3179,7 @@ function updateSidebarForUnit(unitId, unitData = {}) {
   } else if (
     unitId.startsWith('gcse_') ||
     unitId === 'spain_new_world' ||
+    unitId === 'british_america' ||
     unitId === 'american_west' ||
     unitId === 'anglo_saxon_norman' ||
     unitId === 'richard_and_john' ||

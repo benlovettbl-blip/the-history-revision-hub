@@ -105,7 +105,7 @@ function resolveUnitHeroEyebrow(unitId, data) {
   const isGcse =
     Boolean(data?.exam_board) ||
     data?.level === 'GCSE' ||
-    /^(crime_punishment|edexcel_medicine|russia_soviet_union|maos_china|weimar_nazi_germany|eee|aqa_|cie_|igcse_edexcel_|migrants_britain|warfare_british_society|henry_viii_ministers|anglo_saxon_norman|richard_and_john|american_west|spain_new_world|gcse_cold_war|cme_new|usa|ocr_)/.test(
+    /^(crime_punishment|edexcel_medicine|russia_soviet_union|maos_china|weimar_nazi_germany|eee|aqa_|cie_|igcse_edexcel_|migrants_britain|warfare_british_society|henry_viii_ministers|anglo_saxon_norman|richard_and_john|american_west|british_america|spain_new_world|gcse_cold_war|cme_new|usa|ocr_)/.test(
       idStr,
     );
   const stageLabel = isKs1 ? 'KS1 STORY UNIT' : isKs2 ? 'KS2 UNIT' : isGcse ? 'GCSE UNIT' : 'KS3 UNIT';
@@ -271,7 +271,7 @@ function renderUnitStartHereStrip(data, unitId) {
   const isGcse =
     Boolean(data?.exam_board) ||
     data?.level === 'GCSE' ||
-    /^(crime_punishment|edexcel_medicine|russia_soviet_union|maos_china|weimar_nazi_germany|eee|aqa_|cie_|igcse_edexcel_|migrants_britain|warfare_british_society|henry_viii_ministers|anglo_saxon_norman|richard_and_john|american_west|spain_new_world|gcse_cold_war|cme_new|usa|ocr_)/.test(
+    /^(crime_punishment|edexcel_medicine|russia_soviet_union|maos_china|weimar_nazi_germany|eee|aqa_|cie_|igcse_edexcel_|migrants_britain|warfare_british_society|henry_viii_ministers|anglo_saxon_norman|richard_and_john|american_west|british_america|spain_new_world|gcse_cold_war|cme_new|usa|ocr_)/.test(
       idStr,
     );
 
@@ -852,7 +852,7 @@ export function renderSidebar() {
 
   const activeSelId = String(appStore.state.selectedUnitId || window.currentUnitId || '');
   const isGcseActiveUnit =
-    ['crime_punishment', 'edexcel_medicine', 'anglo_saxon_norman', 'richard_and_john', 'henry_viii_ministers', 'migrants_britain', 'warfare_british_society', 'eee', 'spain_new_world', 'american_west', 'gcse_cold_war', 'cme_new', 'russia_soviet_union', 'maos_china', 'weimar_nazi_germany', 'usa'].includes(activeSelId) ||
+    ['crime_punishment', 'edexcel_medicine', 'anglo_saxon_norman', 'richard_and_john', 'henry_viii_ministers', 'migrants_britain', 'warfare_british_society', 'eee', 'spain_new_world', 'british_america', 'american_west', 'gcse_cold_war', 'cme_new', 'russia_soviet_union', 'maos_china', 'weimar_nazi_germany', 'usa'].includes(activeSelId) ||
     activeSelId.startsWith('ocr_') ||
     activeSelId.startsWith('aqa_');
   if (!isGcseActiveUnit && Array.isArray(appStore.state.activeUnitData.guided_reading) && appStore.state.activeUnitData.guided_reading.length > 0) {

@@ -234,6 +234,7 @@ function getYearStageBadge(unitId) {
       'henry_viii_ministers',
       'eee',
       'spain_new_world',
+'british_america',
       'american_west',
       'gcse_cold_war',
       'russia_soviet_union',

@@ -33,6 +33,7 @@ const ROOT_DIR = path.resolve(__dirname, '..');
 
 const CANONICAL_UNITS = [
   'australia',
+  'british_america',
   'aqa_cold_war',
   'aqa_norman_england',
   'cme_new',

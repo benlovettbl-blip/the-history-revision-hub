@@ -111,6 +111,44 @@ const PAPER_BLUEPRINTS = {
       },
     ],
   },
+  british_america: {
+    code: '1HI0/P2',
+    paperTitle: 'Paper 2 (Booklet P): British America, 1713–83: empire and revolution',
+    duration: '55 Mins',
+    marks: '32 Marks (0 SPaG · 20% of GCSE)',
+    sittingAlert:
+      'Combined Sitting (1h 50m total): You sit Booklet B (British Depth, 55m) + Booklet P (British America, 55m) back-to-back. Stop strictly at 55 mins!',
+    pairedUnitId: 'henry_viii_ministers',
+    pairedLabel: 'Flip to British Depth (Booklet B) ↗',
+    choiceAlert:
+      'Q3 Choice Rule: Pick ONLY 2 out of the 3 options on Question 3 — never answer all 3!',
+    slots: [
+      {
+        id: 'ba_q1',
+        qNum: 'Q1(a)/(b)',
+        marksLabel: '8m (2 × 4m) · 12 mins',
+        stem: 'Explain one consequence of X… / Explain one consequence of Y…',
+        formula: 'Post-June 2025 split format: 2 separate 4m paragraphs on two distinct events with exact dates and causal links.',
+        families: ['consequence_4', 'consequence_8'],
+      },
+      {
+        id: 'ba_q2',
+        qNum: 'Q2',
+        marksLabel: '8m · 15 mins',
+        stem: 'Write a narrative account analysing…',
+        formula: '3 linked stages (Beginning → Catalyst → Outcome) using causal connectives + own knowledge.',
+        families: ['narrative'],
+      },
+      {
+        id: 'ba_q3',
+        qNum: 'Q3 (Pick 2 of 3)',
+        marksLabel: '16m (2 × 8m) · 28 mins',
+        stem: 'Explain two: the importance of X for Y…',
+        formula: 'Choose 2 of 3! Finish every paragraph with a mini-judgement linking X directly to the second half ("for Y").',
+        families: ['importance'],
+      },
+    ],
+  },
   american_west: {
     code: '1HI0/P3',
     paperTitle: 'Paper 2 (Booklet P): The American West, c1835–c1895',

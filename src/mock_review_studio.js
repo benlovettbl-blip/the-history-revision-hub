@@ -118,8 +118,8 @@ export const EDEXCEL_OPTIONS = [
     specFile: '/data/specifications/paper2_p2_british_america.json',
     shortTitle: 'British America',
     fullTitle: 'British America, 1713–83: empire and revolution',
-    unitId: null,
-    hasFullUnit: false,
+    unitId: 'british_america',
+    hasFullUnit: true,
   },
   {
     code: 'P3',
@@ -380,6 +380,13 @@ const UNIT_SLOT_MAP = {
     p2p_q2: 'snw_q2',
     p2p_q3a: 'snw_q3',
     p2p_q3b: 'snw_q3',
+  },
+  british_america: {
+    p2p_q1a: 'ba_q1',
+    p2p_q1b: 'ba_q1',
+    p2p_q2: 'ba_q2',
+    p2p_q3a: 'ba_q3',
+    p2p_q3b: 'ba_q3',
   },
   american_west: {
     p2p_q1a: 'aw_q1',

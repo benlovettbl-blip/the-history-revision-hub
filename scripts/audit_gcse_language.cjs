@@ -43,6 +43,7 @@ const BANNED_CORPORATE_JARGON = [
 // Official Pearson Edexcel GCSE (9–1) Issue 6 Specification Files per Unit
 const GCSE_SPEC_FILE_MAP = {
   american_west: 'paper2_p3_american_west.json',
+  british_america: 'paper2_p2_british_america.json',
   spain_new_world: 'paper2_p1_spain_new_world.json',
   crime_punishment: 'paper1_10_crime_punishment.json',
   edexcel_medicine: 'paper1_11_medicine_britain.json',
@@ -97,10 +98,14 @@ const GCSE_SPEC_SUMMARY_GUARDRAILS = {
   spain_new_world: [
     { regex: /\bspanish\s+armada\b|\b1588\b|\bphilip\s+ii\s+dies\b|\b1598\b|\bjamestown\b|\b1607\b/i, fix: 'Out of period! Pearson Edexcel Option P1 strictly covers c1490–c1555.' },
   ],
+  british_america: [
+    { regex: /\bconstitutional\s+convention\b|\b1787\b|\bgeorge\s+washington.*president\b|\b1789\b|\bwhiskey\s+rebellion\b|\bbill\s+of\s+rights\s+1791\b/i, fix: 'Out of period! Pearson Edexcel Option P2 strictly covers 1713–83 (ends with Peace of Paris & Loyalist resettlement, 1783).' },
+  ],
 };
 
 const TARGET_GCSE_UNITS = [
   'american_west',
+  'british_america',
   'spain_new_world',
   'cme_new',
   'crime_punishment',

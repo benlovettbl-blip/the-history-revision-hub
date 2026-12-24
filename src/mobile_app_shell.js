@@ -43,6 +43,7 @@ export const CANONICAL_COURSES = [
   { id: 'henry_viii_ministers', title: 'Henry VIII & his Ministers (1509–40)', group: 'gcse', badge: 'Edexcel Paper 2' },
   { id: 'eee', title: 'Early Elizabethan England (1558–1588)', group: 'gcse', badge: 'Edexcel Paper 2' },
   { id: 'spain_new_world', title: 'Spain & the ‘New World’ (c1490–c1555)', group: 'gcse', badge: 'Edexcel Paper 2' },
+  { id: 'british_america', title: 'British America (1713–83)', group: 'gcse', badge: 'Edexcel Paper 2' },
   { id: 'american_west', title: 'The American West (c1835–c1895)', group: 'gcse', badge: 'Edexcel Paper 2' },
   { id: 'gcse_cold_war', title: 'Superpower Relations & the Cold War (1941–1991)', group: 'gcse', badge: 'Edexcel Paper 2' },
   { id: 'cme_new', title: 'Conflict in the Middle East (1945–1995)', group: 'gcse', badge: 'Edexcel Paper 2' },
@@ -461,6 +462,7 @@ function getCourseThumbMeta(uId, liveUnit = {}) {
     ks1_pioneers_flight_exploration: 'center 35%',
     american_west: 'center 52%',
     spain_new_world: 'center 35%',
+  british_america: 'center 35%',
     aqa_america_opportunity: 'center 52%',
     aqa_conflict_asia: 'center 85%',
     aqa_elizabethan_england: 'center 48%',
@@ -1371,7 +1373,7 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false, act
     !isStandaloneDisplayMode();
 
   const edexcelCount = units.filter((u) =>
-    ['crime_punishment', 'edexcel_medicine', 'migrants_britain', 'warfare_british_society', 'anglo_saxon_norman', 'richard_and_john', 'henry_viii_ministers', 'eee', 'spain_new_world', 'american_west', 'gcse_cold_war', 'cme_new', 'weimar_nazi_germany', 'russia_soviet_union', 'maos_china', 'usa'].includes(u.id),
+    ['crime_punishment', 'edexcel_medicine', 'migrants_britain', 'warfare_british_society', 'anglo_saxon_norman', 'richard_and_john', 'henry_viii_ministers', 'eee', 'spain_new_world', 'british_america', 'american_west', 'gcse_cold_war', 'cme_new', 'weimar_nazi_germany', 'russia_soviet_union', 'maos_china', 'usa'].includes(u.id),
   ).length;
   const aqaCount = units.filter((u) => String(u.id || '').startsWith('aqa_')).length;
   const ocrCount = units.filter((u) => String(u.id || '').startsWith('ocr_')).length;

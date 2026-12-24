@@ -399,6 +399,18 @@ export const SEO_UNIT_ROUTES = [
     priority: '0.9',
   },
   {
+    unitId: 'british_america',
+    slug: 'gcse-british-america-1713-1783',
+    aliases: ['edexcel-british-america', 'british-america-1713-83'],
+    keyStage: 'GCSE (9–1)',
+    examBoard: 'Pearson Edexcel GCSE History (Paper 2 • Option P2)',
+    heading: 'British America, 1713–83: empire and revolution',
+    seoTitle: 'Edexcel GCSE British America (1713–83) | Notes, Audio & PDFs',
+    metaDescription:
+      'Free Edexcel GCSE revision notes, studio audio, d3-geo maps & printable PDFs for British America 1713–83: piracy, Stono, Pontiac, Revolution & Loyalists.',
+    priority: '0.9',
+  },
+  {
     unitId: 'american_west',
     slug: 'gcse-american-west-1835-1895',
     aliases: ['edexcel-american-west', 'the-american-west-c1835-c1895'],

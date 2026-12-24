@@ -391,6 +391,7 @@ function getLessonKtNumber(lesson, idx, unitId) {
   if (idMatch) return parseInt(idMatch[1], 10);
   if (unitId === 'gcse_cold_war' || unitId === 'american_west') return Math.floor(idx / 4) + 1;
   if (unitId === 'spain_new_world') return idx < 4 ? 1 : idx < 9 ? 2 : 3;
+  if (unitId === 'british_america') return idx < 5 ? 1 : idx < 11 ? 2 : 3;
   return null;
 }
 

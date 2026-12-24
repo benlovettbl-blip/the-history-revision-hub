@@ -15,6 +15,7 @@ export const CATCH_THE_AI_UNIT_IDS = [
   "aqa_norman_england",
   "aqa_power_people",
   "australia",
+  "british_america",
   "cie_20c_core",
   "cie_germany",
   "cie_russia",
@@ -51,7 +52,6 @@ export const CATCH_THE_AI_UNIT_IDS = [
   "richard_and_john",
   "russia_soviet_union",
   "second_british_empire",
-  "british_america",
   "spain_new_world",
   "the_shoah",
   "us_civil_rights",
@@ -1218,22 +1218,6 @@ export const CATCH_THE_AI_LESSON_MAP = {
     "id": "aqa_ca_paris_saigon_1973_75",
     "label": "Evidence Audit: Did the 1973 Paris Peace Accords Guarantee Lasting Safety for South Vietnam?"
   },
-  "british_america::3": {
-    "id": "ba_kt1_stono_ny_resistance",
-    "label": "Evidence Audit: Were the Stono Rebellion and New York Conspiracy the Exact Same Kind of Uprising?"
-  },
-  "british_america::8": {
-    "id": "ba_kt2_seven_years_pontiac",
-    "label": "Evidence Audit: Did Winning Quebec in 1759 Automatically Give Britain Control of North America?"
-  },
-  "british_america::11": {
-    "id": "ba_kt3_stamp_boston_massacre",
-    "label": "Evidence Audit: Was Paul Revere’s Famous Print the Whole Truth About the Boston Massacre?"
-  },
-  "british_america::15": {
-    "id": "ba_kt3_yorktown_paris_loyalists",
-    "label": "Evidence Audit: Did the 1783 Peace of Paris Deliver Equal Freedom and Fair Land to Everyone?"
-  },
   "spain_new_world::2": {
     "id": "snw_kt1_tordesillas_gold_tribute",
     "label": "Evidence Audit: Was the Treaty of Tordesillas Just a Peaceful Agreement Over Empty Lands?"
@@ -1373,5 +1357,21 @@ export const CATCH_THE_AI_LESSON_MAP = {
   "igcse_edexcel_ww1::8": {
     "id": "igww1_l9_german_home_front",
     "label": "Evidence Audit: Did Official Censorship Hide the True Collapse of Germany’s Home Front?"
+  },
+  "british_america::3": {
+    "id": "ba_kt1_stono_ny_resistance",
+    "label": "Evidence Audit: Were the Stono Rebellion and New York Conspiracy the Exact Same Kind of Uprising?"
+  },
+  "british_america::8": {
+    "id": "ba_kt2_seven_years_pontiac",
+    "label": "Evidence Audit: Did Winning Quebec in 1759 Automatically Give Britain Control of North America?"
+  },
+  "british_america::11": {
+    "id": "ba_kt3_stamp_boston_massacre",
+    "label": "Evidence Audit: Was Paul Revere’s Famous Print the Whole Truth About the Boston Massacre?"
+  },
+  "british_america::15": {
+    "id": "ba_kt3_yorktown_paris_loyalists",
+    "label": "Evidence Audit: Did the 1783 Peace of Paris Deliver Equal Freedom and Fair Land to Everyone?"
   }
 };

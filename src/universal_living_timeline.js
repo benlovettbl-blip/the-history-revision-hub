@@ -302,6 +302,7 @@ function detectIsGcseUnit(unitId, unitData, catalogEntry) {
       'maos_china',
       'american_west',
       'spain_new_world',
+'british_america',
       'anglo_saxon_norman',
       'richard_and_john',
       'henry_viii_ministers',

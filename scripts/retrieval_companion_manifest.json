@@ -331,6 +331,27 @@
       "minQuestionPt": 9.8,
       "minAnswerPt": 9.8
     },
+    "british_america": {
+      "unit": "british_america",
+      "variant": "main",
+      "stage": "gcse",
+      "title": "British America, 1713–83: empire and revolution",
+      "pdf": "pdfs/british_america_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/british_america_retrieval_answer_key.pdf",
+      "html": [
+        "public/units/british_america/quiz_pack.html"
+      ],
+      "answerKeyWebHtml": "public/units/british_america/retrieval_answers.html",
+      "pages": 20,
+      "answerKeyPages": 8,
+      "lessons": 16,
+      "questions": 190,
+      "throwbacks": 30,
+      "schemaQuestions": 0,
+      "answerBankLessonsPerPage": 2,
+      "minQuestionPt": 10.4,
+      "minAnswerPt": 9.8
+    },
     "cie_20c_core": {
       "unit": "cie_20c_core",
       "variant": "main",
@@ -1625,5 +1646,5 @@
       "minAnswerPt": 9.8
     }
   },
-  "generatedAt": "2026-12-23T15:48:29.284Z"
+  "generatedAt": "2026-12-24T15:14:28.276Z"
 }

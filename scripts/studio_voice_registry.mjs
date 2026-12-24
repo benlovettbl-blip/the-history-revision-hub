@@ -427,6 +427,7 @@ export const UNIT_VOICE_ASSIGNMENTS = {
   warfare_british_society: 'male_historian',
   american_west: 'male_historian',
   spain_new_world: 'female_historian',
+  british_america: 'male_historian',
   anglo_saxon_norman: 'female_historian',
   henry_viii_ministers: 'male_historian',
   richard_and_john: 'female_historian',

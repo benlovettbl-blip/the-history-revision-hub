@@ -52,6 +52,7 @@ const STAGE_MAP = {
   ],
   gcse: [
     'american_west',
+    'british_america',
     'spain_new_world',
     'anglo_saxon_norman',
     'cme_new',

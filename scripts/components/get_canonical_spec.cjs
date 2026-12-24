@@ -116,6 +116,12 @@ const UNIT_SPEC_MAP = {
     titlePrefix: 'Hub GCSE Topic Checklist • Aligned to Edexcel Option P1',
     defaultCols: 3,
   },
+  british_america: {
+    file: 'paper2_p2_british_america.json',
+    code: '1HI0/P2',
+    titlePrefix: 'Hub GCSE Topic Checklist • Aligned to Edexcel Option P2',
+    defaultCols: 3,
+  },
 };
 
 /**

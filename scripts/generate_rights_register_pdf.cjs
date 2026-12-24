@@ -2422,6 +2422,7 @@ async function renderRegister() {
     'ks2_victorian_britain',
     'ks2_local_history_detective',
     'american_west',
+    'british_america',
     'spain_new_world',
     'anglo_saxon_norman',
     'henry_viii_ministers',

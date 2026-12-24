@@ -17,7 +17,7 @@ export const EXAMINER_CAP_ENABLED_UNITS = new Set([
 
   // Edexcel 1HI0 Paper 2: Period Study (32m, 0 SPaG)
   'cme_new',
-  'spain_new_world',
+  'spain_new_world', 'british_america',
   'american_west',
   'gcse_cold_war',
 
@@ -82,7 +82,7 @@ const EDEXCEL_P1_UNITS = new Set([
   'warfare_british_society',
   'migrants_britain',
 ]);
-const EDEXCEL_P2_PERIOD_UNITS = new Set(['cme_new', 'spain_new_world', 'american_west', 'gcse_cold_war']);
+const EDEXCEL_P2_PERIOD_UNITS = new Set(['cme_new', 'spain_new_world', 'british_america', 'american_west', 'gcse_cold_war']);
 const EDEXCEL_P2_DEPTH_UNITS = new Set([
   'anglo_saxon_norman',
   'richard_and_john',

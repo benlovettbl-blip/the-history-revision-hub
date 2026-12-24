@@ -38,6 +38,7 @@ const STRICT_EXAM_STEM_UNITS = new Set([
   'anglo_saxon_norman',
   'richard_and_john',
   'american_west',
+  'british_america',
   'spain_new_world',
   'aqa_germany',
   'aqa_conflict_interwar',

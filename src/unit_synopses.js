@@ -716,6 +716,18 @@ export const unitSynopses = {
       'New Laws (1542), Potosí Silver & Impact on Spain',
     ],
   },
+  british_america: {
+    period: '1713 – 1783',
+    synopsis:
+      'Seventy tumultuous years transformed thirteen Atlantic coastal colonies into an independent United States and a loyal British Canada. Follow settlement, Scots-Irish and German immigration, piracy, and the brutality and resistance of transatlantic slavery from Stono to Fort Mose; trace the Great Awakening, Benjamin Franklin, the French and Indian War, Pontiac’s Rebellion, and the Paxton Boys; and analyse how taxation, boycotts, Saratoga, Yorktown, and Loyalist exile fractured Britain’s first North American empire.',
+    tags: [
+      'Settlement, Piracy & Governor Spotswood (1713–22)',
+      'Slavery, Stono (1739), Fort Mose & NY Conspiracy',
+      'Great Awakening, Enlightenment & French-Indian War',
+      'Pontiac, Proclamation Act, Paxton Boys & Sugar Act',
+      'Stamp Act to Yorktown, Slavery & Loyalist Exile',
+    ],
+  },
   gcse_cold_war: {
     period: '1941 – 1991',
     synopsis:
@@ -1139,6 +1151,8 @@ export const UNIT_HOME_HOOKS = {
     'Explore the collision between Plains Indigenous ways of life and relentless US westward expansion across sixty years. Trace the Oregon Trail, railroads, cattle barons, homesteaders, Little Bighorn, and the closure of the frontier.',
   spain_new_world:
     'Trace Spain’s expansion from Columbus’s 1492 crossing to the silver mines of Potosí and Zacatecas. Weigh Taino, Aztec, and Inca perspectives alongside Cortés, Pizarro, Las Casas’s New Laws, and the price revolution in Spain.',
+  british_america:
+    'Trace seventy years from colonial settlement, piracy, Stono, and Fort Mose through the Great Awakening, French and Indian War, Pontiac, taxes, Saratoga, Yorktown, and the uneven aftermath for slavery, Indigenous nations, and Loyalists.',
   gcse_cold_war:
     'Follow the breakdown of the wartime Grand Alliance into forty-five years of superpower tension across Berlin, Hungary, Cuba, and Prague. Trace 1970s Détente, Afghanistan, Gorbachev’s “New Thinking”, and the 1989–91 Soviet collapse.',
   cme_new:

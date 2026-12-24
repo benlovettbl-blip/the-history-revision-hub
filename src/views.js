@@ -197,6 +197,7 @@ export function renderDashboard() {
     henry_viii_ministers: { paper: '2', paperNumber: 2, stage: 'gcse', paperBadge: 'Edexcel • Paper 2 Depth', stageLabel: 'Edexcel Paper 2' },
     eee: { paper: '2', paperNumber: 2, stage: 'gcse', paperBadge: 'Edexcel • Paper 2 Depth', stageLabel: 'Edexcel Paper 2' },
     spain_new_world: { paper: '2', paperNumber: 2, stage: 'gcse', paperBadge: 'Edexcel • Paper 2 Period', stageLabel: 'Edexcel Paper 2' },
+    british_america: { paper: '2', paperNumber: 2, stage: 'gcse', paperBadge: 'Edexcel • Paper 2 Period', stageLabel: 'Edexcel Paper 2' },
     american_west: { paper: '2', paperNumber: 2, stage: 'gcse', paperBadge: 'Edexcel • Paper 2 Period', stageLabel: 'Edexcel Paper 2' },
     gcse_cold_war: { paper: '2', paperNumber: 2, stage: 'gcse', paperBadge: 'Edexcel • Paper 2 Period', stageLabel: 'Edexcel Paper 2' },
     cme_new: { paper: '2', paperNumber: 2, stage: 'gcse', paperBadge: 'Edexcel • Paper 2 Period', stageLabel: 'Edexcel Paper 2' },
@@ -484,6 +485,7 @@ export function renderDashboard() {
       ks2_romans: 'center 50%',
       american_west: 'center 52%',
       spain_new_world: 'center 35%',
+      british_america: 'center 35%',
       aqa_america_opportunity: 'center 52%',
       aqa_conflict_asia: 'center 85%',
       aqa_elizabethan_england: 'center 48%',
@@ -3263,7 +3265,7 @@ function getHubTimingStrategyRows(unitId) {
             },
           ]),
     ];
-  } else if (unitId === 'cme_new' || unitId === 'spain_new_world' || unitId === 'american_west' || unitId === 'gcse_cold_war' || unitId === 'cold_war') {
+  } else if (unitId === 'cme_new' || unitId === 'spain_new_world' || unitId === 'british_america' || unitId === 'american_west' || unitId === 'gcse_cold_war' || unitId === 'cold_war') {
     rows = [
       {
         tariff: '4 Marks (×2)',
@@ -3864,6 +3866,11 @@ const PEARSON_PORTAL_UNITS = {
     paperName: 'Paper 2 (Booklet P): Spain and the ‘New World’, c1490–c1555',
     searchHint: 'Select Paper 2 Booklet P1 (1HI0/P1) for Question Papers, Mark Schemes, and Examiner Reports.',
   },
+  british_america: {
+    paperCode: '1HI0/P2',
+    paperName: 'Paper 2 (Booklet P): British America, 1713–83: empire and revolution',
+    searchHint: 'Select Paper 2 Booklet P2 (1HI0/P2) for Question Papers, Mark Schemes, and Examiner Reports.',
+  },
   american_west: {
     paperCode: '1HI0/P3',
     paperName: 'Paper 2 (Booklet P): The American West, c1835–c1895',
@@ -4244,6 +4251,13 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
   } else if (unitId === 'spain_new_world') {
     specTitle = 'Paper 2: Spain and the ‘New World’, c1490–c1555';
     specPaperRef = '1HI0/P1';
+    defaultTime = '55 Minutes';
+    defaultMarks = '32 Marks';
+    pacingSummary =
+      'Single Booklet Duration: 55 mins &bull; Q1(a)/(b) Consequence (12m total) &bull; Q2 Narrative (15m) &bull; Q3 Importance (28m)';
+  } else if (unitId === 'british_america') {
+    specTitle = 'Paper 2: British America, 1713–83: empire and revolution';
+    specPaperRef = '1HI0/P2';
     defaultTime = '55 Minutes';
     defaultMarks = '32 Marks';
     pacingSummary =
@@ -4712,6 +4726,7 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
       unitId === 'henry_viii_ministers' ||
       unitId === 'usa' ||
       unitId === 'spain_new_world' ||
+      unitId === 'british_america' ||
       unitId === 'american_west' ||
       unitId === 'gcse_cold_war' ||
       unitId === 'cold_war' ||
@@ -5005,7 +5020,7 @@ export async function renderReadingView(options = {}) {
   const unitId = state.selectedUnitId || window.currentUnitId || 'great_war_part2';
   const unitData = state.activeUnitData || {};
 
-  if (['crime_punishment', 'edexcel_medicine', 'migrants_britain', 'warfare_british_society', 'anglo_saxon_norman', 'richard_and_john', 'henry_viii_ministers', 'eee', 'spain_new_world', 'american_west', 'gcse_cold_war', 'cme_new', 'russia_soviet_union', 'maos_china', 'weimar_nazi_germany', 'usa'].includes(unitId) || String(unitId || '').startsWith('aqa_') || String(unitId || '').startsWith('ocr_')) {
+  if (['crime_punishment', 'edexcel_medicine', 'migrants_britain', 'warfare_british_society', 'anglo_saxon_norman', 'richard_and_john', 'henry_viii_ministers', 'eee', 'spain_new_world', 'british_america', 'american_west', 'gcse_cold_war', 'cme_new', 'russia_soviet_union', 'maos_china', 'weimar_nazi_germany', 'usa'].includes(unitId) || String(unitId || '').startsWith('aqa_') || String(unitId || '').startsWith('ocr_')) {
     if (container) {
       container.innerHTML = `
         <div style="max-width: 780px; margin: 40px auto; padding: 28px; background: #ffffff; border: 1.5px solid #cbd5e1; border-radius: 12px; text-align: center; font-family: 'Inter', sans-serif; box-shadow: 0 4px 16px rgba(15,23,42,0.06);">

@@ -92,6 +92,14 @@ export const GCSE_EXAM_COURSES = [
     optionCode: 'Option P1 (1HI0/P1)',
   },
   {
+    id: 'british_america',
+    pillLabel: 'British America',
+    shortTitle: 'British America, 1713–83',
+    fullTitle: 'British America, 1713–83: empire and revolution',
+    paperLabel: 'Paper 2 · Period Study',
+    optionCode: 'Option P2 (1HI0/P2)',
+  },
+  {
     id: 'american_west',
     pillLabel: 'American West',
     shortTitle: 'The American West',
@@ -481,6 +489,11 @@ const CANONICAL_KT_TITLES = {
     KT1: 'Spain and the ‘New World’, c1490–1512',
     KT2: 'The Conquistadors, 1511–1528',
     KT3: 'The Spanish Empire, 1528–c1555',
+  },
+  british_america: {
+    KT1: 'British settlement in North America, 1713–41',
+    KT2: 'A disrupted society, 1742–64',
+    KT3: 'The loss of an empire, 1765–83',
   },
   american_west: {
     KT1: 'Early Settlement of the West, c1835–c1862',

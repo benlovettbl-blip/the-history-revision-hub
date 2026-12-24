@@ -10,6 +10,7 @@ const GCSE_UNIT_IDS = new Set([
   'cme_new',
   'american_west',
   'spain_new_world',
+  'british_america',
   'richard_and_john',
   'henry_viii_ministers',
   'migrants_britain',

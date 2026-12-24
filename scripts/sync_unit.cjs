@@ -405,6 +405,7 @@ async function runSync(preferDataJs = false) {
   const GCSE_UNITS = [
     'american_west',
     'spain_new_world',
+    'british_america',
     'henry_viii_ministers',
     'richard_and_john',
     'migrants_britain',
@@ -617,6 +618,17 @@ async function runSync(preferDataJs = false) {
           cwd: ROOT_DIR,
         });
         execSync(`node scripts/render_spain_new_world_workbook_markschemes.cjs`, {
+          stdio: 'inherit',
+          cwd: ROOT_DIR,
+        });
+      }
+      if (unitId === 'british_america') {
+        console.log(`\n📚 Compiling Golden double-page workbooks & Mark Schemes for [british_america]...`);
+        execSync(`node scripts/render_british_america_workbooks.cjs`, {
+          stdio: 'inherit',
+          cwd: ROOT_DIR,
+        });
+        execSync(`node scripts/render_british_america_workbook_markschemes.cjs`, {
           stdio: 'inherit',
           cwd: ROOT_DIR,
         });
