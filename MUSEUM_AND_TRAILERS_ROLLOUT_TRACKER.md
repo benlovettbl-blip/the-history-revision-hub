@@ -9,16 +9,16 @@
 
 ---
 
-## Live Rollout Summary (`58` Units Total)
+## Live Rollout Summary (`59` Units Total)
 
-- **Pure-History Gen-2 Trailers Complete:** **`57 / 57` eligible (`100%` COMPLETE!)** — `100%` of KS3 (`15/15`), `100%` of KS2 (`12/12`), and `100%` of GCSE (`30/30`: Edexcel `15/15`, AQA `11/11`, OCR Ancient History `4/4`) — all 57 de-branded with zero Museum plugs in audio or badges!
+- **Pure-History Gen-2 Trailers Complete:** **`58 / 58` eligible (`100%` COMPLETE!)** — `100%` of KS3 (`15/15`), `100%` of KS2 (`12/12`), and `100%` of GCSE (`31/31`: Edexcel `16/16`, AQA `11/11`, OCR Ancient History `4/4`) — all 58 de-branded with zero Museum plugs in audio or badges!
 - **Wave 4A — KS2 Remaining (`0` Units):** ✅ Complete (`100%` of KS2 done — KS2 Museum v2 + Pure-History Gen-2 Trailer)
 - **Wave 4B — GCSE Remaining (`0` Units):** ✅ Complete (`100%` of eligible GCSE units done — Pure-History Gen-2 Trailers ONLY)
 - **Permanently Excluded (`1` unit):** `the_shoah` (Zero Atrocity Gamification policy in `EXCLUDED_MUSEUM_UNITS`; keeps solemn Archival Context overture only)
 
 ---
 
-## Complete — Pure-History Gen-2 Trailers (`57` / `57` Done — 100%)
+## Complete — Pure-History Gen-2 Trailers (`58` / `58` Done — 100%)
 | Unit ID | Key Stage | Gen-2 Trailer (Pure History) | Optional Museum v2 | Notes |
 | :--- | :--- | :--- | :--- | :--- |
 | `medieval_world_connected` | KS3 (Y7) | ✅ Gen-2 (De-branded) | ✅ Bonus v2 (6 unseen) | Flagship pilot; pure-history narration + quiet end-screen CTA |
@@ -60,6 +60,7 @@
 | `henry_viii_ministers` | GCSE (Edexcel P2) | ✅ Gen-2 (Pure History) | 🚫 GCSE — No Museum | Pure-history narration (`2:53`), 3 KTs, zero `museumCta` |
 | `gcse_cold_war` | GCSE (Edexcel P2) | ✅ Gen-2 (Pure History) | 🚫 GCSE — No Museum | Pure-history narration (`2:45`), 3 KTs, zero `museumCta` |
 | `american_west` | GCSE (Edexcel P2) | ✅ Gen-2 (Pure History) | 🚫 GCSE — No Museum | Pure-history narration (`2:50`), 3 KTs, zero `museumCta` |
+| `british_america` | GCSE (Edexcel P2) | ✅ Gen-2 (Pure History) | 🚫 GCSE — No Museum | Pure-history narration (`3:16`), 11 beats, 3-map spine (`1713→1763→1783`), 5 diptychs, zero `museumCta` |
 | `usa` | GCSE (Edexcel P3) | ✅ Gen-2 (Pure History) | 🚫 GCSE — No Museum | Pure-history narration (`2:22`), 4 KTs, zero `museumCta` |
 | `russia_soviet_union` | GCSE (Edexcel P3) | ✅ Gen-2 (Pure History) | 🚫 GCSE — No Museum | Pure-history narration (`2:40`), 4 KTs, zero `museumCta` |
 | `maos_china` | GCSE (Edexcel P3) | ✅ Gen-2 (Pure History) | 🚫 GCSE — No Museum | Pure-history narration (`2:51`), 4 KTs, zero `museumCta` |
@@ -87,4 +88,4 @@ All 12 KS2 units (`100%`) now have KS2 Museum v2 collections and Pure-History Ge
 ---
 
 ## Wave 4B — ✅ Complete (`0` Remaining)
-All 30 eligible GCSE units (`100%`: 15 Edexcel, 11 AQA, 4 OCR Ancient History) now have Pure-History Gen-2 Trailers (listed in the Complete table above). Only `the_shoah` remains permanently excluded from gamification under the Zero Atrocity Gamification policy (keeping its solemn Archival Context overture).
+All 31 eligible GCSE units (`100%`: 16 Edexcel, 11 AQA, 4 OCR Ancient History) now have Pure-History Gen-2 Trailers (listed in the Complete table above). Only `the_shoah` remains permanently excluded from gamification under the Zero Atrocity Gamification policy (keeping its solemn Archival Context overture).

@@ -134447,6 +134447,48 @@
           "commercial_use_permitted": true,
           "source_url": "https://commons.wikimedia.org/wiki/File%3AMicrocosm_of_London_Plate_029_-_Custom_House_(colour).jpg",
           "asset_path": "/images/british_america/plate_customs_revenue_quay.jpg"
+        },
+        {
+          "lesson_num": 0,
+          "lesson_title": "Unit Trailer",
+          "source_id": "ba_trailer_map_1713",
+          "artifact_title": "North America, 1713 — Twelve British Coastal Colonies & Rival Frontiers (Cinema Map)",
+          "date": "2026 (historical boundaries 1713)",
+          "creator": "HistoryStep Cartography (Natural Earth 1:10m Vector Data)",
+          "repository": "HistoryStep Original / Natural Earth",
+          "accession_id": "ba_trailer_map_1713.webp",
+          "rights_status": "Original HistoryStep Cartography / Natural Earth Public Domain (Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://www.naturalearthdata.com/",
+          "asset_path": "/images/british_america/maps/ba_trailer_map_1713.webp"
+        },
+        {
+          "lesson_num": 0,
+          "lesson_title": "Unit Trailer",
+          "source_id": "ba_trailer_map_1763",
+          "artifact_title": "North America, 1763 — Treaty of Paris & Royal Proclamation Line (Cinema Map)",
+          "date": "2026 (historical boundaries 1763)",
+          "creator": "HistoryStep Cartography (Natural Earth 1:10m Vector Data)",
+          "repository": "HistoryStep Original / Natural Earth",
+          "accession_id": "ba_trailer_map_1763.webp",
+          "rights_status": "Original HistoryStep Cartography / Natural Earth Public Domain (Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://www.naturalearthdata.com/",
+          "asset_path": "/images/british_america/maps/ba_trailer_map_1763.webp"
+        },
+        {
+          "lesson_num": 0,
+          "lesson_title": "Unit Trailer",
+          "source_id": "ba_trailer_map_1783",
+          "artifact_title": "North America, 1783 — Peace of Paris, United States & Loyalist Exile (Cinema Map)",
+          "date": "2026 (historical boundaries 1783)",
+          "creator": "HistoryStep Cartography (Natural Earth 1:10m Vector Data)",
+          "repository": "HistoryStep Original / Natural Earth",
+          "accession_id": "ba_trailer_map_1783.webp",
+          "rights_status": "Original HistoryStep Cartography / Natural Earth Public Domain (Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://www.naturalearthdata.com/",
+          "asset_path": "/images/british_america/maps/ba_trailer_map_1783.webp"
         }
       ]
     }
