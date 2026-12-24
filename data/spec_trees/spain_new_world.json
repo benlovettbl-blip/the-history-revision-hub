@@ -5,7 +5,10 @@
   "courseTitle": "Spain and the ‘New World’, c1490–c1555",
   "examDateBoundary": "c1490–c1555",
   "disclaimer": "Aligned to Pearson Edexcel GCSE (9–1) History (1HI0). Independent educational resource — not endorsed by Pearson.",
-  "nonExaminedContextNote": "Pre-1490 Reconquista and Portuguese African voyages provide background context only; Edexcel Option P1 examines c1490–c1555.",
+  "nonExaminedContextNote": {
+    "badge": "Date Boundary: c1490–c1555 (Option P1)",
+    "summary": "Pre-1490 Reconquista and Portuguese African voyages provide background context only; Edexcel Option P1 exam questions strictly examine events from c1490 to c1555."
+  },
   "rescueTop10": [
     {
       "year": "1492 (Jan–Oct)",
@@ -71,24 +74,68 @@
           "code": "1.1",
           "title": "Spanish exploration",
           "dateFence": "c1490–1512",
-          "linkedLessonIndices": [
-            0
-          ],
+          "outsideFenceTrap": "Outside c1490–1512: Conquest of Mexico (1519) & Peru (1532)",
+          "linkedLessonIndices": [0, 1],
           "anchors": [
             {
               "id": "kt1_1_a1",
-              "text": "Spain c1490: the crusading spirit & foreign ambitions",
-              "lessonIndex": 0
+              "title": "Spain c1490: the crusading spirit & foreign ambitions",
+              "dateTag": "c1490–92",
+              "lessonIndex": 0,
+              "questionSearchTerm": "Granada",
+              "recallPrompt": "How did ending the Reconquista at Granada in January 1492 shape Spain’s desire for overseas expansion?",
+              "facts": [
+                "Marriage united Queen Isabella of Castile and King Ferdinand of Aragon, though each kingdom kept separate laws.",
+                "Granada’s surrender in January 1492 ended centuries of Reconquista fighting, forging a fierce crusading spirit.",
+                "Restless trained nobles and soldiers lacked a war while Portugal led sea routes down Africa and Ottomans taxed overland spices."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 Period Study",
+                "points": [
+                  { "label": "Q1 Consequence (4m)", "text": "Ending Granada freed royal focus and soldiers for Atlantic voyages while keeping faith, honour, and wealth linked." },
+                  { "label": "Q2 Analytical Narrative (8m)", "text": "Chain Reconquista victory (Jan 1492) → Portuguese rivalry → royal readiness to back a western sea gamble." }
+                ]
+              }
             },
             {
               "id": "kt1_1_a2",
-              "text": "Columbus’s attempts to gain sponsorship; Queen Isabella: her desire to spread Christianity & sponsorship of Columbus",
-              "lessonIndex": 0
+              "title": "Columbus’s attempts to gain sponsorship; Queen Isabella: her desire to spread Christianity & sponsorship of Columbus",
+              "dateTag": "1484–Apr 1492",
+              "lessonIndex": 0,
+              "questionSearchTerm": "Isabella",
+              "recallPrompt": "Why did Queen Isabella finally sponsor Columbus in April 1492 after earlier refusals across Europe?",
+              "facts": [
+                "Portugal, England, and France rejected Columbus’s underestimate of the ocean’s width; Spanish advisers stalled him for years.",
+                "Treasurer Luis de Santángel warned France might win glory first, persuading Isabella to spread Christianity westward.",
+                "The April 1492 Capitulations of Santa Fe made Columbus Admiral of the Ocean Sea with a tenth of all profits."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 Period Study",
+                "points": [
+                  { "label": "Q1 Consequence (4m)", "text": "Santa Fe unlocked three ships and crew under Castilian royal authority, launching Spain’s Atlantic empire." },
+                  { "label": "Q3 Importance (8m)", "text": "Balance Isabella’s religious motive to spread Christianity with rivalry against Portugal and France." }
+                ]
+              }
             },
             {
               "id": "kt1_1_a3",
-              "text": "Columbus’s first voyage of 1492 & the problems encountered",
-              "lessonIndex": 1
+              "title": "Columbus’s first voyage of 1492 & the problems encountered",
+              "dateTag": "Aug–Oct 1492",
+              "lessonIndex": 1,
+              "questionSearchTerm": "first voyage",
+              "recallPrompt": "What major practical and crew problems threatened Columbus’s first voyage across the Atlantic in 1492?",
+              "facts": [
+                "Left Palos on 3 August 1492 with Niña, Pinta, and Santa María; repaired Pinta’s broken rudder in the Canary Islands.",
+                "Wrong maps underestimated distance; shifting compass readings, calm winds, and weeks without land sparked near-mutiny.",
+                "Kept two logbooks to calm nervous sailors before landfall at San Salvador (Guanahani) on 12 October 1492."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 Period Study",
+                "points": [
+                  { "label": "Q2 Analytical Narrative (8m)", "text": "Show how distance miscalculations, failing morale, and compass fears nearly forced retreat before October landfall." },
+                  { "label": "Q1 Consequence (4m)", "text": "Proving a western crossing was possible reshaped European maps and sparked immediate rivalry with Portugal." }
+                ]
+              }
             }
           ]
         },
@@ -97,25 +144,68 @@
           "code": "1.2",
           "title": "Columbus reaches the Americas",
           "dateFence": "c1490–1512",
-          "linkedLessonIndices": [
-            1,
-            2
-          ],
+          "outsideFenceTrap": "Outside c1490–1512: Magellan’s Pacific voyage (1519–22)",
+          "linkedLessonIndices": [1, 2],
           "anchors": [
             {
               "id": "kt1_2_a1",
-              "text": "Columbus’s actions: exploration of the Bahamas & the Caribbean; foundation of La Navidad",
-              "lessonIndex": 1
+              "title": "Columbus’s actions: exploration of the Bahamas & the Caribbean; foundation of La Navidad",
+              "dateTag": "Oct–Dec 1492",
+              "lessonIndex": 1,
+              "questionSearchTerm": "La Navidad",
+              "recallPrompt": "How did Columbus explore the Bahamas and Caribbean and come to found La Navidad in December 1492?",
+              "facts": [
+                "Explored the Bahamas, Cuba, and Hispaniola believing he had reached islands off Asia.",
+                "When the Santa María wrecked on a reef off Hispaniola on Christmas Day 1492, Columbus had no room for all crew home.",
+                "Left 39 men inside the timber fort of La Navidad with Chief Guacanagarí’s help and sailed home with gold and captives."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 Period Study",
+                "points": [
+                  { "label": "Q1 Consequence (4m)", "text": "La Navidad became Spain’s first European base in the Americas, though greed quickly provoked deadly clashes." },
+                  { "label": "Q2 Analytical Narrative (8m)", "text": "Link October landfall → Santa María shipwreck → founding La Navidad (Dec 1492) → 1493 massacre." }
+                ]
+              }
             },
             {
               "id": "kt1_2_a2",
-              "text": "Impact of contact with Indigenous peoples: the discovery of gold, relations with the Tainos & Caribs",
-              "lessonIndex": 1
+              "title": "Impact of contact with Indigenous peoples: the discovery of gold, relations with the Tainos & Caribs",
+              "dateTag": "1492–95",
+              "lessonIndex": 2,
+              "questionSearchTerm": "Tainos",
+              "recallPrompt": "How did gold, Taino generosity, and Spanish stereotyping of Caribs transform contact in Hispaniola?",
+              "facts": [
+                "Taino chiefs such as Guacanagarí welcomed Spaniards warmly and traded gold ornaments generously.",
+                "Columbus falsely labelled resistant groups ‘Caribs’ (cannibals) to justify violence and enslavement under Christian law.",
+                "Returning in 1493 with 1,200 men, Columbus found La Navidad destroyed after Spanish greed and abuse angered Tainos."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 Period Study",
+                "points": [
+                  { "label": "Q1 Consequence (4m)", "text": "Gold hunger turned early diplomacy into brutal forced tribute, crushing Taino communities on Hispaniola." },
+                  { "label": "Q3 Importance (8m)", "text": "Include Indigenous voices and Guacanagarí’s diplomacy rather than viewing contact solely through Columbus." }
+                ]
+              }
             },
             {
               "id": "kt1_2_a3",
-              "text": "Impact of rivalry with Portugal & the Treaty of Tordesillas (1494)",
-              "lessonIndex": 2
+              "title": "Impact of rivalry with Portugal & the Treaty of Tordesillas (1494)",
+              "dateTag": "1493–94",
+              "lessonIndex": 2,
+              "questionSearchTerm": "Tordesillas",
+              "recallPrompt": "Why did rivalry with Portugal trigger the Treaty of Tordesillas (1494), and what did it decide?",
+              "facts": [
+                "Columbus stopped in Lisbon (1493); King John II claimed the new islands lay in Portugal’s Atlantic zone.",
+                "Pope Alexander VI’s 1493 line favoured Spain 100 leagues west of Cape Verde, risking war between Catholic rivals.",
+                "The June 1494 Treaty of Tordesillas moved the line to 370 leagues west—protecting Portugal’s African routes and later giving it Brazil."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 Period Study",
+                "points": [
+                  { "label": "Q1 Consequence (4m)", "text": "Avoided costly war with Portugal and confirmed Spain’s legal claim across almost all the Americas." },
+                  { "label": "Q3 Importance (8m)", "text": "Note how both crowns divided lands inhabited by millions without consulting a single Indigenous nation." }
+                ]
+              }
             }
           ]
         },
@@ -124,24 +214,68 @@
           "code": "1.3",
           "title": "Spanish claims in the Caribbean",
           "dateFence": "c1490–1512",
-          "linkedLessonIndices": [
-            3
-          ],
+          "outsideFenceTrap": "Outside c1490–1512: New Laws (1542) & Potosí silver (1545)",
+          "linkedLessonIndices": [3],
           "anchors": [
             {
               "id": "kt1_3_a1",
-              "text": "Columbus’s later voyages & his role as governor in the Spanish settlement; establishment of the Spanish colony at Santo Domingo (1496)",
-              "lessonIndex": 3
+              "title": "Columbus’s later voyages & his role as governor in the Spanish settlement; establishment of the Spanish colony at Santo Domingo (1496)",
+              "dateTag": "1493–1502",
+              "lessonIndex": 3,
+              "questionSearchTerm": "Santo Domingo",
+              "recallPrompt": "Why did Columbus fail as governor, and why was founding Santo Domingo (1496) a turning point?",
+              "facts": [
+                "As governor of Hispaniola, Columbus failed to curb mutinous settlers, brutalised Tainos, and angered royal officials.",
+                "His brother Bartholomew founded Santo Domingo (1496), soon rebuilt in stone as Spain’s first lasting Caribbean capital.",
+                "Judge Francisco de Bobadilla arrested Columbus and sent him back to Spain in chains in 1500; Crown governors took control."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 Period Study",
+                "points": [
+                  { "label": "Q1 Consequence (4m)", "text": "Replaced private Columbus family control with direct Crown government based in stone-built Santo Domingo." },
+                  { "label": "Q2 Analytical Narrative (8m)", "text": "Trace Isabela’s collapse → Santo Domingo (1496) → Columbus arrested (1500) → royal governor Ovando." }
+                ]
+              }
             },
             {
               "id": "kt1_3_a2",
-              "text": "Effects of Spanish settlement: treatment of Indigenous peoples, effects of smallpox",
-              "lessonIndex": 3
+              "title": "Effects of Spanish settlement: treatment of Indigenous peoples, effects of smallpox",
+              "dateTag": "1494–1519",
+              "lessonIndex": 3,
+              "questionSearchTerm": "smallpox",
+              "recallPrompt": "How severely did forced labour and Old World diseases devastate Caribbean Indigenous populations?",
+              "facts": [
+                "Settlers imposed ruthless gold tribute quotas and encomienda forced labour, separating families from food plots.",
+                "Measles, flu, and smallpox swept across populations lacking immunity, wiping out whole villages rapidly.",
+                "Within one generation, Hispaniola’s Taino population collapsed dramatically, triggering raids on neighbouring islands."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 Period Study",
+                "points": [
+                  { "label": "Q1 Consequence (4m)", "text": "Catastrophic Indigenous decline wrecked gold output and pushed Spain to import enslaved Africans." },
+                  { "label": "Q3 Importance (8m)", "text": "Combine biological shock (smallpox) with violence, starvation, and disrupted farming." }
+                ]
+              }
             },
             {
               "id": "kt1_3_a3",
-              "text": "Development of an imperial policy in relation to the Caribbean: the regulation of further exploration, the establishment of a monopoly on trade, the extension of Spanish authority & the use of slavery; Catholic missionaries",
-              "lessonIndex": 3
+              "title": "Development of an imperial policy in relation to the Caribbean: the regulation of further exploration, the establishment of a monopoly on trade, the extension of Spanish authority & the use of slavery; Catholic missionaries",
+              "dateTag": "1501–12",
+              "lessonIndex": 3,
+              "questionSearchTerm": "House of Trade",
+              "recallPrompt": "How did Spain regulate trade, exploration, slavery, and Catholic conversion across the Caribbean by 1512?",
+              "facts": [
+                "Seville’s House of Trade (Casa de Contratación, 1503) enforced a strict royal monopoly licensing every ship and captain.",
+                "Governor Ovando expanded royal authority and early transatlantic slave imports; missionaries preached conversion across settlements.",
+                "Dominican friar Antonio de Montesinos condemned Taino abuse (1511), prompting the Laws of Burgos (1512) — weak in practice."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 Period Study",
+                "points": [
+                  { "label": "Q1 Consequence (4m)", "text": "Built Spain’s permanent imperial rulebook: royal licences, Seville monopoly, slavery, and missionary oversight." },
+                  { "label": "Q3 Importance (8m)", "text": "Show how royal profit and Catholic morality collided early, long before Las Casas’s 1542 New Laws." }
+                ]
+              }
             }
           ]
         }
@@ -159,25 +293,68 @@
           "code": "2.1",
           "title": "The start of an empire",
           "dateFence": "1513–c1528",
-          "linkedLessonIndices": [
-            4,
-            5
-          ],
+          "outsideFenceTrap": "Outside 1513–c1528: Treaty of Tordesillas (1494) & Inca conquest (1532)",
+          "linkedLessonIndices": [4, 5],
           "anchors": [
             {
               "id": "kt2_1_a1",
-              "text": "Balboa’s claim of Spanish authority over the Pacific (1513)",
-              "lessonIndex": 4
+              "title": "Balboa’s claim of Spanish authority over the Pacific (1513)",
+              "dateTag": "Sep 1513",
+              "lessonIndex": 4,
+              "questionSearchTerm": "Balboa",
+              "recallPrompt": "Why was Balboa crossing Panama to claim the Pacific Ocean in September 1513 so important for Spain?",
+              "facts": [
+                "Led by Indigenous guides across the jungle isthmus of Panama, Balboa waded into the ocean in September 1513.",
+                "Claimed the entire ‘South Sea’ (Pacific) and all shores it touched for the Spanish Crown.",
+                "Proved the Americas were a separate continent between two oceans—sparking the race for a sea strait to Asia."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 Period Study",
+                "points": [
+                  { "label": "Q1 Consequence (4m)", "text": "Confirmed Asia lay still further west, directly prompting Magellan’s 1519 search for a western passage." },
+                  { "label": "Q3 Importance (8m)", "text": "Highlight Panama’s strategic role linking Caribbean fleets with future expeditions south toward Peru." }
+                ]
+              }
             },
             {
               "id": "kt2_1_a2",
-              "text": "Conquest of Cuba",
-              "lessonIndex": 4
+              "title": "Conquest of Cuba",
+              "dateTag": "1511–14",
+              "lessonIndex": 4,
+              "questionSearchTerm": "Hatuey",
+              "recallPrompt": "How did Diego Velázquez conquer Cuba, and why did it turn into Spain’s launchpad for Mexico?",
+              "facts": [
+                "Diego Velázquez invaded in 1511; Taino leader Hatuey warned neighbours of Spanish gold greed before being burned alive.",
+                "Brutal massacres such as Caonao terrified resistance, enabling Spaniards to found Baracoa, Santiago, and Havana.",
+                "By 1514 Cuba held farms, horses, ports, and ambitious soldiers eager for richer mainland plunder."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 Period Study",
+                "points": [
+                  { "label": "Q1 Consequence (4m)", "text": "Turned Cuba into the vital staging post supplying men, horses, and ships for Cortés’s 1519 invasion." },
+                  { "label": "Q2 Analytical Narrative (8m)", "text": "Include Hatuey’s resistance and Caonao alongside Velázquez’s founding of Havana." }
+                ]
+              }
             },
             {
               "id": "kt2_1_a3",
-              "text": "Voyage of Magellan & Spanish claim to the Philippines",
-              "lessonIndex": 5
+              "title": "Voyage of Magellan & Spanish claim to the Philippines",
+              "dateTag": "1519–22",
+              "lessonIndex": 5,
+              "questionSearchTerm": "Magellan",
+              "recallPrompt": "How did Magellan’s 1519–22 expedition reshape global geography and establish Spain’s claim to the Philippines?",
+              "facts": [
+                "Portuguese captain Magellan sailed for Spain in 1519; discovered the icy Strait of Magellan (1520) into the vast Pacific.",
+                "Claimed the Philippines (1521) for Charles I and baptised Cebu’s ruler before Lapulapu killed him at Mactan.",
+                "Juan Sebastián Elcano brought Victoria back to Spain in 1522 with 18 survivors—first complete circumnavigation."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 Period Study",
+                "points": [
+                  { "label": "Q1 Consequence (4m)", "text": "Proved Earth was round and far wider than Columbus claimed; triggered disputes over the Moluccas spice islands." },
+                  { "label": "Q3 Importance (8m)", "text": "Credit Elcano’s survival AND Lapulapu’s resistance at Mactan alongside Magellan’s navigation." }
+                ]
+              }
             }
           ]
         },
@@ -186,25 +363,68 @@
           "code": "2.2",
           "title": "The conquest of Mexico",
           "dateFence": "1513–c1528",
-          "linkedLessonIndices": [
-            6,
-            7
-          ],
+          "outsideFenceTrap": "Outside 1513–c1528: Pizarro’s Inca ambush (1532) & New Laws (1542)",
+          "linkedLessonIndices": [6, 7],
           "anchors": [
             {
               "id": "kt2_2_a1",
-              "text": "Cortes’s expedition to Mexico in 1519",
-              "lessonIndex": 6
+              "title": "Cortes’s expedition to Mexico in 1519",
+              "dateTag": "Feb–Apr 1519",
+              "lessonIndex": 6,
+              "questionSearchTerm": "Cortés",
+              "recallPrompt": "Why did Hernán Cortés defy Governor Velázquez in 1519 and scuttle his ships at Veracruz?",
+              "facts": [
+                "Velázquez cancelled Cortés’s expedition fearing disobedience; Cortés sailed anyway in February 1519 with ~500 men and 16 horses.",
+                "Founded Veracruz to claim authority directly from King Charles I, bypassing Cuba’s governor legally.",
+                "Scuttled (sank/burned) his ships so mutinous followers could not retreat to Cuba, forcing total commitment inland."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 Period Study",
+                "points": [
+                  { "label": "Q2 Analytical Narrative (8m)", "text": "Link Velázquez’s rivalry → Veracruz founding → scuttling ships → gaining interpreter Malintzin." },
+                  { "label": "Q1 Consequence (4m)", "text": "Eliminated escape and committed Cortés’s outnumbered band wholly to winning Mexico’s riches." }
+                ]
+              }
             },
             {
               "id": "kt2_2_a2",
-              "text": "Key events of the Spanish conquest of Mexico; Montezuma, the war between Aztecs & Tlaxcalans",
-              "lessonIndex": 6
+              "title": "Key events of the Spanish conquest of Mexico; Montezuma, the war between Aztecs & Tlaxcalans",
+              "dateTag": "1519–20",
+              "lessonIndex": 6,
+              "questionSearchTerm": "Tlaxcalans",
+              "recallPrompt": "Why were Malintzin and the Tlaxcalan alliance vital to Cortés reaching Tenochtitlan in November 1519?",
+              "facts": [
+                "Malintzin (Doña Marina) translated Maya and Nahuatl fluently and exposed Aztec politics and ambushes like Cholula.",
+                "Aztec tribute demands bred fierce hatred; Tlaxcala fought Cortés fiercely before allying against their common Aztec enemy.",
+                "Montezuma welcomed Cortés peacefully into Tenochtitlan (Nov 1519), gifting gold that ironically inflamed Spanish greed."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 Period Study",
+                "points": [
+                  { "label": "Q3 Importance (8m)", "text": "Explain why 500 Spaniards could NEVER have defeated the Aztecs alone without tens of thousands of Tlaxcalan warriors." },
+                  { "label": "Q1 Consequence (4m)", "text": "Peaceful entry let Cortés take Montezuma hostage inside his own island capital." }
+                ]
+              }
             },
             {
               "id": "kt2_2_a3",
-              "text": "Capture of Tenochtitlan & the Aztec surrender",
-              "lessonIndex": 7
+              "title": "Capture of Tenochtitlan & the Aztec surrender",
+              "dateTag": "1520–Aug 1521",
+              "lessonIndex": 7,
+              "questionSearchTerm": "Tenochtitlan",
+              "recallPrompt": "How did smallpox, La Noche Triste, and lakeside brigantines lead to the fall of Tenochtitlan in August 1521?",
+              "facts": [
+                "Catholic symbols in the Great Temple and the Toxcatl massacre sparked revolt; Montezuma died and Spaniards fled in La Noche Triste (June 1520).",
+                "Smallpox killed ~40% of Tenochtitlan’s population including new leader Cuitláhuac, crippling Aztec defence.",
+                "Cortés returned with 13 brigantines and massive Tlaxcalan armies; Cuauhtémoc surrendered rubble-strewn Tenochtitlan on 13 August 1521."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 Period Study",
+                "points": [
+                  { "label": "Q2 Analytical Narrative (8m)", "text": "Trace La Noche Triste (1520) → smallpox catastrophe → brigantine siege → Cuauhtémoc’s surrender (Aug 1521)." },
+                  { "label": "Q3 Importance (8m)", "text": "Weigh smallpox, Indigenous allies, steel/horses, and Cortés’s canal-filling tactics together." }
+                ]
+              }
             }
           ]
         },
@@ -213,24 +433,68 @@
           "code": "2.3",
           "title": "Impact of Spain in the Americas",
           "dateFence": "1513–c1528",
-          "linkedLessonIndices": [
-            8
-          ],
+          "outsideFenceTrap": "Outside 1513–c1528: Silver boom at Potosí (1545) & La Paz (1548)",
+          "linkedLessonIndices": [8],
           "anchors": [
             {
               "id": "kt2_3_a1",
-              "text": "Cortes’s actions as Governor & Captain-General of New Spain (1523–28)",
-              "lessonIndex": 8
+              "title": "Cortes’s actions as Governor & Captain-General of New Spain (1523–28)",
+              "dateTag": "1523–28",
+              "lessonIndex": 8,
+              "questionSearchTerm": "New Spain",
+              "recallPrompt": "How did Cortés build New Spain between 1523 and 1528—and why did Charles I replace him?",
+              "facts": [
+                "Built Mexico City directly atop ruined Tenochtitlan, importing European livestock, wheat, and sugar crops.",
+                "Distributed encomiendas to reward conquistadors and invited Franciscan friars to convert Indigenous peoples.",
+                "Charles I feared Cortés grew too independent and installed a royal Audiencia (judges) in 1528 to curb his power."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 Period Study",
+                "points": [
+                  { "label": "Q1 Consequence (4m)", "text": "Shifted conquest lands under lasting Crown administration rather than private conquistador rule." },
+                  { "label": "Q3 Importance (8m)", "text": "Show how Cortés mixed urban rebuilding with fierce Crown suspicion leading to the 1528 Audiencia." }
+                ]
+              }
             },
             {
               "id": "kt2_3_a2",
-              "text": "Consequences of the Spanish invasion for the Aztecs",
-              "lessonIndex": 8
+              "title": "Consequences of the Spanish invasion for the Aztecs",
+              "dateTag": "1521–28",
+              "lessonIndex": 8,
+              "questionSearchTerm": "codices",
+              "recallPrompt": "How did Spanish conquest transform daily life, faith, and culture for surviving Aztec communities?",
+              "facts": [
+                "Temples were demolished and churches raised using Aztec stone; friars burned sacred codices to erase old beliefs.",
+                "Tribute shifted to harsh Spanish silver/gold taxes and forced encomienda labour across expanding estates.",
+                "Mixed mestizo communities grew alongside surviving Nahuatl language and blended Christian-Indigenous customs."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 Period Study",
+                "points": [
+                  { "label": "Q1 Consequence (4m)", "text": "Destroyed independent Aztec sovereignty and triggered severe cultural loss alongside smallpox collapse." },
+                  { "label": "Q3 Importance (8m)", "text": "Balance destruction (burned codices, encomiendas) with cultural survival and mestizo society." }
+                ]
+              }
             },
             {
               "id": "kt2_3_a3",
-              "text": "Founding & significance of a Spanish base at Panama",
-              "lessonIndex": 8
+              "title": "Founding & significance of a Spanish base at Panama",
+              "dateTag": "1519–28",
+              "lessonIndex": 8,
+              "questionSearchTerm": "Panama",
+              "recallPrompt": "Why was founding Panama City in 1519 so crucial for linking Spain’s empire across two oceans?",
+              "facts": [
+                "Founded on the Pacific coast in August 1519 as Spain’s first permanent Pacific harbour.",
+                "Connected by mule trail (Camino Real) across the isthmus to Atlantic fleets waiting at Nombre de Dios.",
+                "Supplied the ships, horses, and staging base that launched Pizarro’s expeditions south toward Peru."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 Period Study",
+                "points": [
+                  { "label": "Q1 Consequence (4m)", "text": "Became the indispensable crossroads carrying future Inca silver from the Pacific straight to Seville." },
+                  { "label": "Q3 Importance (8m)", "text": "Link Panama directly to KT 3 — Pizarro could not have sailed to Peru without it." }
+                ]
+              }
             }
           ]
         }
@@ -248,25 +512,68 @@
           "code": "3.1",
           "title": "Pizarro and the conquest of the Incas",
           "dateFence": "c1528–c1555",
-          "linkedLessonIndices": [
-            9,
-            10
-          ],
+          "outsideFenceTrap": "Outside c1528–c1555: Cortés’s Tenochtitlan siege (1521)",
+          "linkedLessonIndices": [9, 10],
           "anchors": [
             {
               "id": "kt3_1_a1",
-              "text": "Contact with the Incas (1528); death of Huayna Capac",
-              "lessonIndex": 9
+              "title": "Contact with the Incas (1528); death of Huayna Capac",
+              "dateTag": "1527–28",
+              "lessonIndex": 9,
+              "questionSearchTerm": "Huayna Capac",
+              "recallPrompt": "Why did Inca contact in 1528 coincide with a devastating leadership crisis across the Andes?",
+              "facts": [
+                "Pizarro’s 1528 coastal voyage met wealthy Inca traders carrying silver, emeralds, and fine alpaca cloth.",
+                "Smallpox raced south ahead of Spanish soldiers, killing Emperor Huayna Capac and his chosen heir around 1527.",
+                "The sudden vacuum split the vast empire dangerously between two rival royal half-brothers."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 Period Study",
+                "points": [
+                  { "label": "Q1 Consequence (4m)", "text": "Smallpox and succession crisis weakened Inca unity years before Pizarro marched inland." },
+                  { "label": "Q2 Analytical Narrative (8m)", "text": "Pair 1528 trade rumours with Huayna Capac’s smallpox death triggering civil war." }
+                ]
+              }
             },
             {
               "id": "kt3_1_a2",
-              "text": "Voyage of Pizarro (1530) & war between Atahuallpa & Huascar",
-              "lessonIndex": 9
+              "title": "Voyage of Pizarro (1530) & war between Atahuallpa & Huascar",
+              "dateTag": "1529–32",
+              "lessonIndex": 9,
+              "questionSearchTerm": "Atahuallpa",
+              "recallPrompt": "How did the brutal civil war between Atahuallpa and Huascar clear the path for Pizarro’s 1530 voyage?",
+              "facts": [
+                "Secured Charles I’s royal licence (1529) and sailed from Panama in late 1530 with ~180 men and 67 horses.",
+                "Atahuallpa (north) and Huascar (Cuzco) fought a bloody civil war draining Inca troops and loyalty.",
+                "Atahuallpa had just defeated Huascar when Pizarro climbed the Andes—turning bitter rivals into eager Spanish allies."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 Period Study",
+                "points": [
+                  { "label": "Q2 Analytical Narrative (8m)", "text": "Show how timing mattered: Pizarro marched into an exhausted, divided empire right after civil war." },
+                  { "label": "Q1 Consequence (4m)", "text": "Huascar’s defeated supporters backed Spaniards hoping to overthrow Atahuallpa." }
+                ]
+              }
             },
             {
               "id": "kt3_1_a3",
-              "text": "Key events of the Spanish conquest of Peru: the Battle of Cajamarca & the capture of Atahuallpa, the revolt of the Incas, the siege of Cuzco (1536–37); impact of the conquest",
-              "lessonIndex": 10
+              "title": "Key events of the Spanish conquest of Peru: the Battle of Cajamarca & the capture of Atahuallpa, the revolt of the Incas, the siege of Cuzco (1536–37); impact of the conquest",
+              "dateTag": "1532–37",
+              "lessonIndex": 10,
+              "questionSearchTerm": "Cajamarca",
+              "recallPrompt": "How did Pizarro ambush Atahuallpa at Cajamarca, and why did Manco Inca’s Siege of Cuzco nearly succeed?",
+              "facts": [
+                "16 November 1532: Atahuallpa entered Cajamarca unarmed; hidden cavalry and cannons slaughtered thousands and seized him.",
+                "Paid a massive room-sized gold and silver ransom yet Pizarro executed him anyway in July 1533, capturing Cuzco.",
+                "Manco Inca led the 1536–37 revolt besieging Cuzco for 10 months with ~100,000 fighters before Spanish relief broke the siege."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 Period Study",
+                "points": [
+                  { "label": "Q2 Analytical Narrative (8m)", "text": "Link Cajamarca ambush (1532) → ransom & murder (1533) → Manco Inca’s Siege of Cuzco (1536–37)." },
+                  { "label": "Q3 Importance (8m)", "text": "Highlight how Inca civil war, surprise, and Indigenous allies mattered alongside steel and horses." }
+                ]
+              }
             }
           ]
         },
@@ -275,20 +582,48 @@
           "code": "3.2",
           "title": "Expansion of empire",
           "dateFence": "c1528–c1555",
-          "linkedLessonIndices": [
-            11,
-            12
-          ],
+          "outsideFenceTrap": "Outside c1528–c1555: Spanish Armada (1588)",
+          "linkedLessonIndices": [11, 12],
           "anchors": [
             {
               "id": "kt3_2_a1",
-              "text": "Viceroys & encomiendas in the Spanish Empire; Las Casas & New Laws (1542)",
-              "lessonIndex": 11
+              "title": "Viceroys & encomiendas in the Spanish Empire; Las Casas & New Laws (1542)",
+              "dateTag": "1535–46",
+              "lessonIndex": 11,
+              "questionSearchTerm": "New Laws",
+              "recallPrompt": "Why did Bartolomé de las Casas spark the 1542 New Laws, and why did encomienda settlers revolt in Peru?",
+              "facts": [
+                "Crown appointed Viceroys of New Spain (1535) and Peru (1542) to curb conquistadors abusing Indigenous workers under encomiendas.",
+                "Las Casas exposed atrocities to Charles I; the November 1542 New Laws banned new Indigenous slavery and ended inherited encomiendas.",
+                "Angry Peru settlers killed the Viceroy; fearing loss of silver, Charles I repealed the inheritance ban in 1545."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 Period Study",
+                "points": [
+                  { "label": "Q1 Consequence (4m)", "text": "New Laws curbed fresh formal slavery yet failed to stop forced labour after settler revolt forced retreat." },
+                  { "label": "Q3 Importance (8m)", "text": "Weigh moral victory (Las Casas’s influence) against Crown dependence on American silver revenue." }
+                ]
+              }
             },
             {
               "id": "kt3_2_a2",
-              "text": "Significance: discovery of silver in Bolivia & in Mexico; foundation of La Paz (1548)",
-              "lessonIndex": 12
+              "title": "Significance: discovery of silver in Bolivia & in Mexico; foundation of La Paz (1548)",
+              "dateTag": "1545–48",
+              "lessonIndex": 12,
+              "questionSearchTerm": "Potosí",
+              "recallPrompt": "How did silver at Potosí (Bolivia) and Zacatecas (Mexico) transform Spain’s empire—and why was La Paz founded in 1548?",
+              "facts": [
+                "Huge silver veins discovered at Potosí (Cerro Rico, 1545) and Zacatecas (1546) turned Spain into Europe’s richest monarchy.",
+                "Adapted Inca mit’a forced dangerous underground mining alongside toxic mercury amalgamation refining.",
+                "La Paz founded in 1548 to secure rebel-torn Andean roads and guard silver mule trains travelling to the coast."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 Period Study",
+                "points": [
+                  { "label": "Q1 Consequence (4m)", "text": "Created booming mining towns, deadly mit’a labour tolls, and massive royal fifth taxes pouring to Seville." },
+                  { "label": "Q3 Importance (8m)", "text": "Always pair Bolivia (Potosí & La Paz 1548) with Mexico (Zacatecas 1546) for full marks." }
+                ]
+              }
             }
           ]
         },
@@ -297,24 +632,68 @@
           "code": "3.3",
           "title": "Impact of the 'New World' on Spain",
           "dateFence": "c1528–c1555",
-          "linkedLessonIndices": [
-            13
-          ],
+          "outsideFenceTrap": "Outside c1528–c1555: late-1500s bankruptcies under Philip II",
+          "linkedLessonIndices": [13],
           "anchors": [
             {
               "id": "kt3_3_a1",
-              "text": "Significance: gold & silver for the Spanish economy & to support Spain’s European empire",
-              "lessonIndex": 13
+              "title": "Significance: gold & silver for the Spanish economy & to support Spain’s European empire",
+              "dateTag": "1520–55",
+              "lessonIndex": 13,
+              "questionSearchTerm": "inflation",
+              "recallPrompt": "Why did American gold and silver both supercharge Charles I’s wars and damage Spain’s own economy?",
+              "facts": [
+                "The Crown took the ‘royal fifth’ (20%) of all bullion to fund Charles I’s vast European armies against France and Ottomans.",
+                "Flooding bullion triggered the Price Revolution (sharp inflation), making Spanish cloth expensive and hurting ordinary workers.",
+                "Heavy debt pushed treasure straight to foreign German and Italian bankers instead of building lasting Spanish industry."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 Period Study",
+                "points": [
+                  { "label": "Q1 Consequence (4m)", "text": "Financed global superpower wars yet sparked inflation and long-term economic weakness inside Spain." },
+                  { "label": "Q3 Importance (8m)", "text": "Show the paradox: silver enriched royal armies while eroding ordinary Spanish living standards." }
+                ]
+              }
             },
             {
               "id": "kt3_3_a2",
-              "text": "Impact on Spain of the slave trade & goods from the Americas",
-              "lessonIndex": 13
+              "title": "Impact on Spain of the slave trade & goods from the Americas",
+              "dateTag": "1503–55",
+              "lessonIndex": 13,
+              "questionSearchTerm": "Seville",
+              "recallPrompt": "How did new American crops and the growing slave trade reshape Seville and everyday European life?",
+              "facts": [
+                "Potatoes, maize, tomatoes, cocoa, tobacco, and cochineal red dye entered European markets through Seville.",
+                "Declining Indigenous labour drove expanding transatlantic slave-trade contracts enriching Seville and Portuguese traders.",
+                "Seville boomed into one of Europe’s largest cosmopolitan ports, packed with merchants, bankers, and dockworkers."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 Period Study",
+                "points": [
+                  { "label": "Q1 Consequence (4m)", "text": "Transformed European diet, clothing dyes, and port wealth while deepening forced African enslavement." },
+                  { "label": "Q3 Importance (8m)", "text": "Connect Seville’s boom directly to both new goods AND the human cost of the slave trade." }
+                ]
+              }
             },
             {
               "id": "kt3_3_a3",
-              "text": "Government of the Spanish Empire: House of Trade & Council of the Indies",
-              "lessonIndex": 13
+              "title": "Government of the Spanish Empire: House of Trade & Council of the Indies",
+              "dateTag": "1503–55",
+              "lessonIndex": 13,
+              "questionSearchTerm": "Council of the Indies",
+              "recallPrompt": "How did Seville’s House of Trade and the Council of the Indies govern Spain’s distant empire from Europe?",
+              "facts": [
+                "House of Trade (Casa de Contratación, 1503) in Seville logged every ship, migrant, cargo, and royal tax inside the trade monopoly.",
+                "Council of the Indies (1524) wrote laws, appointed viceroys and judges, and advised the King on all colonial disputes.",
+                "Months-long Atlantic delays forced a compromise: officials often said ‘I obey, but I do not execute’ local impractical orders."
+              ],
+              "examLens": {
+                "lensType": "Paper 2 Period Study",
+                "points": [
+                  { "label": "Q1 Consequence (4m)", "text": "Created a formal transatlantic bureaucracy controlling trade, law, and appointments across two continents." },
+                  { "label": "Q3 Importance (8m)", "text": "Contrast House of Trade (commerce/maps/taxes) with Council of the Indies (laws/courts/viceroys)." }
+                ]
+              }
             }
           ]
         }

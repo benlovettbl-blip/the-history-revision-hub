@@ -456,7 +456,7 @@ export default {
         {
           "act": 1,
           "title": "The Thirteen Colonies After 1713",
-          "theme_heading": "ACT 1 • THREE COLONIAL REGIONS",
+          "theme_heading": "Three Colonial Regions",
           "act_title": "The Thirteen Colonies After 1713",
           "image": "/images/british_america/maps/ba_map_01_thirteen_colonies_1713.svg",
           "image_alt": "Map of the Thirteen Colonies, Appalachian barrier, and Great Wagon Road migration route (1713–41)",
@@ -472,7 +472,7 @@ export default {
         {
           "act": 2,
           "title": "Growth, Immigration & the Backcountry",
-          "theme_heading": "ACT 2 • NEW ARRIVALS PUSH WEST",
+          "theme_heading": "New Arrivals Push West",
           "act_title": "Growth, Immigration & the Backcountry",
           "image": "/images/british_america/plate_boston_18c_vertical.jpg",
           "image_alt": "Eighteenth-century view of Boston in New England showing colonial harbour trade and settlement",
@@ -526,7 +526,7 @@ export default {
         {
           "act": 3,
           "title": "Tensions Among Social Groups",
-          "theme_heading": "ACT 3 • COASTAL ELITES VS. FRONTIER",
+          "theme_heading": "Coastal Elites vs. Frontier",
           "act_title": "Tensions Among Social Groups",
           "image": "/images/british_america/plate_philadelphia_east_prospect_1755.jpg",
           "image_alt": "Nicholas Scull and George Heap East Prospect of Philadelphia (1755) showing the crowded waterfront, neat street grid, and State House",
@@ -541,7 +541,7 @@ export default {
         {
           "act": 4,
           "title": "How the Colonies Were Governed",
-          "theme_heading": "ACT 4 • GOVERNORS & ASSEMBLIES",
+          "theme_heading": "Governors & Assemblies",
           "act_title": "How the Colonies Were Governed",
           "image": "/images/british_america/plate_williamsburg_capitol_colonial.jpg",
           "image_alt": "Reconstructed brick Colonial Capitol building in Williamsburg, Virginia where the House of Burgesses met",
@@ -556,7 +556,7 @@ export default {
         {
           "act": 5,
           "title": "Frontier Encounters & Colonial Identity",
-          "theme_heading": "ACT 5 • AN UNEASY PATCHWORK",
+          "theme_heading": "An Uneasy Patchwork",
           "act_title": "Frontier Encounters & Colonial Identity",
           "image": "/images/british_america/plate_penns_treaty_frontier.jpg",
           "image_alt": "Benjamin West painting depicting William Penn negotiating with Lenape leaders beside colonial buildings and the river",
@@ -1610,7 +1610,7 @@ export default {
         {
           "act": 1,
           "title": "Atlantic Trade & Colonial Tobacco",
-          "theme_heading": "ACT 1 • WEALTH AT SEA",
+          "theme_heading": "Wealth at Sea",
           "act_title": "Atlantic Trade & Colonial Tobacco",
           "image": "/images/british_america/plate_virginia_tobacco_ad.jpg",
           "image_alt": "Eighteenth-century British advertisement for Virginia tobacco showing ships and colonial casks",
@@ -1625,7 +1625,7 @@ export default {
         {
           "act": 2,
           "title": "Pirates on the American Coast",
-          "theme_heading": "ACT 2 • ‘BLACK SAM’ & BLACKBEARD",
+          "theme_heading": "‘Black Sam’ & Blackbeard",
           "act_title": "Pirates on the American Coast",
           "image": "/images/british_america/maps/ba_map_02_piracy_atlantic_coast.svg",
           "image_alt": "Map of piracy routes of Black Sam Bellamy and Blackbeard, Nassau pardons, and Lieutenant Maynard’s hunt (1713–22)",
@@ -1641,7 +1641,7 @@ export default {
         {
           "act": 3,
           "title": "King George I’s Proclamation & Piracy Act (1717)",
-          "theme_heading": "ACT 3 • CARROT AND STICK LAW",
+          "theme_heading": "Carrot and Stick Law",
           "act_title": "King George I’s Proclamation & Piracy Act (1717)",
           "image": "/images/british_america/plate_blackbeard_engraving.jpg",
           "image_alt": "Early eighteenth-century engraving depicting pirate captain Edward Teach known as Blackbeard",
@@ -1656,7 +1656,7 @@ export default {
         {
           "act": 4,
           "title": "Governor Spotswood Hunts Blackbeard",
-          "theme_heading": "ACT 4 • OCRACOKE INLET (1718)",
+          "theme_heading": "Ocracoke Inlet (1718)",
           "act_title": "Governor Spotswood Hunts Blackbeard",
           "image": "/images/british_america/portrait_spotswood.jpg",
           "image_alt": "Period portrait of Alexander Spotswood, Lieutenant Governor of Virginia (1710–22)",
@@ -1698,7 +1698,7 @@ export default {
         {
           "act": 5,
           "title": "Safer Waters & Stronger Imperial Trade",
-          "theme_heading": "ACT 5 • AFTERMATH BY 1722",
+          "theme_heading": "Aftermath by 1722",
           "act_title": "Safer Waters & Stronger Imperial Trade",
           "image": "/images/british_america/museum_01_piece_of_eight.jpg",
           "image_alt": "1739 Spanish silver eight-reales coin (Piece of Eight) struck at Mexico City Mint under Philip V",
@@ -2739,7 +2739,7 @@ export default {
         {
           "act": 1,
           "title": "The ‘Atlantic Trade Triangle’",
-          "theme_heading": "ACT 1 • THREE DEADLY LEGS",
+          "theme_heading": "Three Deadly Legs",
           "act_title": "The ‘Atlantic Trade Triangle’",
           "image": "/images/british_america/maps/ba_map_03_atlantic_trade_triangle.svg",
           "image_alt": "Map of the Atlantic trade triangle connecting Britain, West Africa, the West Indies, and North American plantations",
@@ -2755,7 +2755,7 @@ export default {
         {
           "act": 2,
           "title": "Tobacco Plantations in the Chesapeake",
-          "theme_heading": "ACT 2 • FROM SERVANTS TO SLAVERY",
+          "theme_heading": "From Servants to Slavery",
           "act_title": "Tobacco Plantations in the Chesapeake",
           "image": "/images/british_america/plate_brookes_ship.jpg",
           "image_alt": "Eighteenth-century abolitionist diagram showing cramped conditions aboard the British slave ship Brookes",
@@ -2770,7 +2770,7 @@ export default {
         {
           "act": 3,
           "title": "Rice Plantations in South Carolina",
-          "theme_heading": "ACT 3 • LOWCOUNTRY TASK SYSTEM",
+          "theme_heading": "Lowcountry Task System",
           "act_title": "Rice Plantations in South Carolina",
           "image": "/images/british_america/plate_rice_plantation_sc.jpg",
           "image_alt": "Late eighteenth-century watercolour The Old Plantation depicting enslaved Africans dancing and playing instruments in South Carolina",
@@ -2785,7 +2785,7 @@ export default {
         {
           "act": 4,
           "title": "Enslaved Status & Treatment of Fugitives",
-          "theme_heading": "ACT 4 • LAW, FEAR & RESISTANCE",
+          "theme_heading": "Law, Fear & Resistance",
           "act_title": "Enslaved Status & Treatment of Fugitives",
           "image": "/images/british_america/plate_fugitive_sc_gazette_1739.jpg",
           "image_alt": "Front page of the South-Carolina Gazette dated Thursday 4 January 1739",
@@ -2800,7 +2800,7 @@ export default {
         {
           "act": 5,
           "title": "Georgia’s 1735 Ban & Colonial Contrasts",
-          "theme_heading": "ACT 5 • FREE LABOUR VS. PLANTATION POWER",
+          "theme_heading": "Free Labour vs. Plantation Power",
           "act_title": "Georgia’s 1735 Ban & Colonial Contrasts",
           "image": "/images/british_america/plate_georgia_savannah_1734.jpg",
           "image_alt": "Engraving of Savannah in 1734 shortly before Georgia trustees outlawed slavery in the new colony",
@@ -3869,7 +3869,7 @@ export default {
         {
           "act": 1,
           "title": "Spanish Florida & Fort Mose Sanctuary",
-          "theme_heading": "ACT 1 • FREEDOM TO THE SOUTH",
+          "theme_heading": "Freedom to the South",
           "act_title": "Spanish Florida & Fort Mose Sanctuary",
           "image": "/images/british_america/maps/ba_map_04_stono_florida_ny.svg",
           "image_alt": "Map of the Stono Rebellion march toward Spanish Florida (Fort Mose) and the 1741 New York Conspiracy",
@@ -3885,7 +3885,7 @@ export default {
         {
           "act": 2,
           "title": "The Stono Rebellion (September 1739)",
-          "theme_heading": "ACT 2 • MARCH FOR LIBERTY",
+          "theme_heading": "March for Liberty",
           "act_title": "The Stono Rebellion (September 1739)",
           "image": "/images/british_america/plate_rice_plantation_sc.jpg",
           "image_alt": "Historical colonial South Carolina Lowcountry watercolour evoking enslaved plantation communities",
@@ -3900,7 +3900,7 @@ export default {
         {
           "act": 3,
           "title": "The Negro Act (1740) & Tighter Control",
-          "theme_heading": "ACT 3 • CRACKDOWN IN CAROLINA",
+          "theme_heading": "Crackdown in Carolina",
           "act_title": "The Negro Act (1740) & Tighter Control",
           "image": "/images/british_america/plate_charleston_harbor_1780.jpg",
           "image_alt": "Detailed eighteenth-century British survey map of Charles Town (Charleston) Harbor, Stono River, and Johns Island",
@@ -3915,7 +3915,7 @@ export default {
         {
           "act": 4,
           "title": "The New York Conspiracy (1741)",
-          "theme_heading": "ACT 4 • FIRES, PANIC & MARY BURTON",
+          "theme_heading": "Fires, Panic & Mary Burton",
           "act_title": "The New York Conspiracy (1741)",
           "image": "/images/british_america/plate_new_york_fort_george_1741.jpg",
           "image_alt": "Eighteenth-century engraving showing Fort George and the skyline of New York City from the south-west with British warship",
@@ -3930,7 +3930,7 @@ export default {
         {
           "act": 5,
           "title": "Trials, Executions & Fragile Security",
-          "theme_heading": "ACT 5 • FEAR ACROSS THE COLONIES",
+          "theme_heading": "Fear Across the Colonies",
           "act_title": "Trials, Executions & Fragile Security",
           "image": "/images/british_america/plate_horsmanden_trials_1744.jpg",
           "image_alt": "Portrait of Justice Daniel Horsmanden, magistrate who oversaw the 1741 New York Conspiracy trials",
@@ -5005,7 +5005,7 @@ export default {
         {
           "act": 1,
           "title": "Mercantilism & the Navigation Acts",
-          "theme_heading": "ACT 1 • BRITAIN’S TRADE RULEBOOK",
+          "theme_heading": "Britain’s Trade Rulebook",
           "act_title": "Mercantilism & the Navigation Acts",
           "image": "/images/british_america/plate_mercantilism_east_indiaman.jpg",
           "image_alt": "Robert Dodd painting (1787) showing the British merchant ship East Indiaman Delaford under full sail",
@@ -5020,7 +5020,7 @@ export default {
         {
           "act": 2,
           "title": "The Molasses Act (1733) & Rum Smuggling",
-          "theme_heading": "ACT 2 • DODGING THE DUTY",
+          "theme_heading": "Dodging the Duty",
           "act_title": "The Molasses Act (1733) & Rum Smuggling",
           "image": "/images/british_america/plate_boston_18c_vertical.jpg",
           "image_alt": "Eighteenth-century view of colonial Boston shipping",
@@ -5035,7 +5035,7 @@ export default {
         {
           "act": 3,
           "title": "Attempts to Collect Customs Revenue",
-          "theme_heading": "ACT 3 • BRIBES & HOSTILE JURIES",
+          "theme_heading": "Bribes & Hostile Juries",
           "act_title": "Attempts to Collect Customs Revenue",
           "image": "/images/british_america/plate_customs_revenue_quay.jpg",
           "image_alt": "Thomas Rowlandson and Augustus Pugin aquatint of London’s Custom House quay beside busy Thames shipping",
@@ -5050,7 +5050,7 @@ export default {
         {
           "act": 4,
           "title": "Controlling the Fur & Deerskin Trade",
-          "theme_heading": "ACT 4 • RIVALRY IN THE INTERIOR",
+          "theme_heading": "Rivalry in the Interior",
           "act_title": "Controlling the Fur & Deerskin Trade",
           "image": "/images/british_america/plate_fur_trade_beaver_1715.jpg",
           "image_alt": "Herman Moll 1715 Beaver Map of British dominions in North America with inset engraving of beavers",
@@ -5065,7 +5065,7 @@ export default {
         {
           "act": 5,
           "title": "Indigenous Diplomacy & Rising Friction",
-          "theme_heading": "ACT 5 • BETWEEN TWO EMPIRES",
+          "theme_heading": "Between Two Empires",
           "act_title": "Indigenous Diplomacy & Rising Friction",
           "image": "/images/british_america/plate_indigenous_diplomacy_mohawk.jpg",
           "image_alt": "John Verelst 1710 portraits of four Haudenosaunee and Mahican diplomatic leaders who visited Queen Anne in London",
@@ -6128,7 +6128,7 @@ export default {
         {
           "act": 1,
           "title": "Colonial Churches Before the Revival",
-          "theme_heading": "ACT 1 • OLD HABITS FADE",
+          "theme_heading": "Old Habits Fade",
           "act_title": "Colonial Churches Before the Revival",
           "image": "/images/british_america/plate_colonial_church_meetinghouse.jpg",
           "image_alt": "Old Ship Church meetinghouse in Hingham, Massachusetts representing established New England colonial churches",
@@ -6143,7 +6143,7 @@ export default {
         {
           "act": 2,
           "title": "Jonathan Edwards & the First Sparks",
-          "theme_heading": "ACT 2 • A NEW STYLE OF SERMON",
+          "theme_heading": "A New Style of Sermon",
           "act_title": "Jonathan Edwards & the First Sparks",
           "image": "/images/british_america/plate_jonathan_edwards.jpg",
           "image_alt": "Eighteenth-century portrait of New England preacher Jonathan Edwards",
@@ -6158,7 +6158,7 @@ export default {
         {
           "act": 3,
           "title": "George Whitefield & Travelling Preachers",
-          "theme_heading": "ACT 3 • THE GREAT AWAKENING",
+          "theme_heading": "The Great Awakening",
           "act_title": "George Whitefield & Travelling Preachers",
           "image": "/images/british_america/plate_whitefield_preaching.jpg",
           "image_alt": "Period engraving depicting George Whitefield preaching outdoors to large crowds",
@@ -6173,7 +6173,7 @@ export default {
         {
           "act": 4,
           "title": "Old Lights vs. New Lights",
-          "theme_heading": "ACT 4 • CHURCHES SPLIT IN TWO",
+          "theme_heading": "Churches Split in Two",
           "act_title": "Old Lights vs. New Lights",
           "image": "/images/british_america/portrait_whitefield.jpg",
           "image_alt": "Portrait of evangelical preacher George Whitefield in clerical gown",
@@ -6221,7 +6221,7 @@ export default {
         {
           "act": 5,
           "title": "Challenging Authority Across Colonies",
-          "theme_heading": "ACT 5 • SEEDS OF INDEPENDENCE",
+          "theme_heading": "Seeds of Independence",
           "act_title": "Challenging Authority Across Colonies",
           "image": "/images/british_america/plate_colonial_colleges_harvard_1726.jpg",
           "image_alt": "William Burgis 1726 engraving of Harvard College buildings and courtyard in Cambridge, Massachusetts",
@@ -7258,7 +7258,7 @@ export default {
         {
           "act": 1,
           "title": "The Enlightenment Reaches America",
-          "theme_heading": "ACT 1 • REASON OVER BLIND FAITH",
+          "theme_heading": "Reason over Blind Faith",
           "act_title": "The Enlightenment Reaches America",
           "image": "/images/british_america/plate_john_locke_enlightenment.jpg",
           "image_alt": "Godfrey Kneller 1697 portrait of English Enlightenment philosopher John Locke",
@@ -7273,7 +7273,7 @@ export default {
         {
           "act": 2,
           "title": "Education, Newspapers & Public Libraries",
-          "theme_heading": "ACT 2 • IDEAS SPREAD FAST",
+          "theme_heading": "Ideas Spread Fast",
           "act_title": "Education, Newspapers & Public Libraries",
           "image": "/images/british_america/plate_poor_richard_almanack.jpg",
           "image_alt": "Cover page of Benjamin Franklin’s 1739 Poor Richard’s Almanack",
@@ -7288,7 +7288,7 @@ export default {
         {
           "act": 3,
           "title": "Benjamin Franklin: Writer & Printer",
-          "theme_heading": "ACT 3 • PEN OF PHILADELPHIA",
+          "theme_heading": "Pen of Philadelphia",
           "act_title": "Benjamin Franklin: Writer & Printer",
           "image": "/images/british_america/portrait_franklin.jpg",
           "image_alt": "Famous 1778 portrait of Benjamin Franklin painted by Joseph Siffred Duplessis",
@@ -7303,7 +7303,7 @@ export default {
         {
           "act": 4,
           "title": "Franklin the Philanthropist & Civic Builder",
-          "theme_heading": "ACT 4 • IMPROVING DAILY LIFE",
+          "theme_heading": "Improving Daily Life",
           "act_title": "Franklin the Philanthropist & Civic Builder",
           "image": "/images/british_america/plate_paxton_philadelphia_1764.jpg",
           "image_alt": "View of Independence Hall (Pennsylvania State House) in Philadelphia, centre of civic institutions",
@@ -7318,7 +7318,7 @@ export default {
         {
           "act": 5,
           "title": "Franklin the Intellectual, Scientist & Statesman",
-          "theme_heading": "ACT 5 • JOIN, OR DIE (1754)",
+          "theme_heading": "Join, or Die (1754)",
           "act_title": "Franklin the Intellectual, Scientist & Statesman",
           "image": "/images/british_america/plate_join_or_die.jpg",
           "image_alt": "Benjamin Franklin’s 1754 Pennsylvania Gazette woodcut cartoon Join, or Die showing a divided snake",
@@ -8375,7 +8375,7 @@ export default {
         {
           "act": 1,
           "title": "King George’s War & Louisbourg (1744–48)",
-          "theme_heading": "ACT 1 • COLONIAL VICTORY, BRITISH BETRAYAL",
+          "theme_heading": "Colonial Victory, British Betrayal",
           "act_title": "King George’s War & Louisbourg (1744–48)",
           "image": "/images/british_america/plate_louisbourg_siege_1745.jpg",
           "image_alt": "1745 engraved plan of the town and harbour of Louisbourg captured by New Englanders and the Royal Navy",
@@ -8390,7 +8390,7 @@ export default {
         {
           "act": 2,
           "title": "Relations With France & Indigenous Peoples",
-          "theme_heading": "ACT 2 • STRUGGLE FOR THE OHIO VALLEY",
+          "theme_heading": "Struggle for the Ohio Valley",
           "act_title": "Relations With France & Indigenous Peoples",
           "image": "/images/british_america/maps/ba_map_05_french_indian_war_1763.svg",
           "image_alt": "Map of the French and Indian War theatre showing Louisbourg, Ohio Valley, Fort William Henry, Quebec, and 1763 line",
@@ -8406,7 +8406,7 @@ export default {
         {
           "act": 3,
           "title": "Washington & Fort Necessity (1754)",
-          "theme_heading": "ACT 3 • SPARK OF A WORLD WAR",
+          "theme_heading": "Spark of a World War",
           "act_title": "Washington & Fort Necessity (1754)",
           "image": "/images/british_america/plate_fort_necessity_1754.jpg",
           "image_alt": "Reconstructed timber palisade of Fort Necessity in the Great Meadows of Pennsylvania",
@@ -8421,7 +8421,7 @@ export default {
         {
           "act": 4,
           "title": "Braddock’s Disaster (1755)",
-          "theme_heading": "ACT 4 • REDCOATS IN THE WOODS",
+          "theme_heading": "Redcoats in the Woods",
           "act_title": "Braddock’s Disaster (1755)",
           "image": "/images/british_america/plate_braddock_defeat.jpg",
           "image_alt": "Historical depiction of General Braddock’s 1755 ambush and defeat near the Monongahela River",
@@ -8436,7 +8436,7 @@ export default {
         {
           "act": 5,
           "title": "Early Defeats & Fort William Henry (1757)",
-          "theme_heading": "ACT 5 • BRITAIN ON THE BRINK",
+          "theme_heading": "Britain on the Brink",
           "act_title": "Early Defeats & Fort William Henry (1757)",
           "image": "/images/british_america/plate_fort_william_henry_1757.jpg",
           "image_alt": "Captain John Montresor 1757 manuscript map of the siege of Fort William Henry at Lake George",
@@ -9507,7 +9507,7 @@ export default {
         {
           "act": 1,
           "title": "William Pitt Transforms British Strategy",
-          "theme_heading": "ACT 1 • MONEY, NAVY & COLONIES",
+          "theme_heading": "Money, Navy & Colonies",
           "act_title": "William Pitt Transforms British Strategy",
           "image": "/images/british_america/plate_pitt.jpg",
           "image_alt": "Portrait of William Pitt the Elder painted by William Hoare",
@@ -9522,7 +9522,7 @@ export default {
         {
           "act": 2,
           "title": "Treaty of Easton & Turning Tide (1758)",
-          "theme_heading": "ACT 2 • REBUILDING ALLIANCES",
+          "theme_heading": "Rebuilding Alliances",
           "act_title": "Treaty of Easton & Turning Tide (1758)",
           "image": "/images/british_america/maps/ba_map_05_french_indian_war_1763.svg",
           "image_alt": "Map of the French and Indian War showing Louisbourg, Fort Duquesne, Quebec, and Montreal",
@@ -9538,7 +9538,7 @@ export default {
         {
           "act": 3,
           "title": "Wolfe & the Capture of Quebec (1759)",
-          "theme_heading": "ACT 3 • PLAINS OF ABRAHAM",
+          "theme_heading": "Plains of Abraham",
           "act_title": "Wolfe & the Capture of Quebec (1759)",
           "image": "/images/british_america/plate_quebec_taking_1759.jpg",
           "image_alt": "Hervey Smyth 1759 engraving A View of the Taking of Quebec showing landing boats below the steep cliffs",
@@ -9553,7 +9553,7 @@ export default {
         {
           "act": 4,
           "title": "Fall of Montreal & Treaty of Paris (1763)",
-          "theme_heading": "ACT 4 • FRANCE LEAVES NORTH AMERICA",
+          "theme_heading": "France Leaves North America",
           "act_title": "Fall of Montreal & Treaty of Paris (1763)",
           "image": "/images/british_america/plate_treaty_paris_1763_map.jpg",
           "image_alt": "Period map illustrating the territorial boundaries of North America after the 1763 Treaty of Paris",
@@ -9568,7 +9568,7 @@ export default {
         {
           "act": 5,
           "title": "A Victory Pregnant With Crisis",
-          "theme_heading": "ACT 5 • JOY BEFORE THE STORM",
+          "theme_heading": "Joy Before the Storm",
           "act_title": "A Victory Pregnant With Crisis",
           "image": "/images/british_america/portrait_wolfe.jpg",
           "image_alt": "Portrait of Major-General James Wolfe, victor of Quebec",
@@ -10629,7 +10629,7 @@ export default {
         {
           "act": 1,
           "title": "General Amherst & Neolin’s Prophecy",
-          "theme_heading": "ACT 1 • DISRESPECT ON THE FRONTIER",
+          "theme_heading": "Disrespect on the Frontier",
           "act_title": "General Amherst & Neolin’s Prophecy",
           "image": "/images/british_america/plate_amherst_portrait_1765.jpg",
           "image_alt": "Sir Joshua Reynolds portrait of British General Jeffery Amherst in red coat holding orders dated 1759",
@@ -10644,7 +10644,7 @@ export default {
         {
           "act": 2,
           "title": "Pontiac’s Rebellion (1763–64)",
-          "theme_heading": "ACT 2 • A UNITED CONFEDERACY",
+          "theme_heading": "A United Confederacy",
           "act_title": "Pontiac’s Rebellion (1763–64)",
           "image": "/images/british_america/maps/ba_map_05_french_indian_war_1763.svg",
           "image_alt": "Map showing Fort Detroit, Fort Pitt, Paxton/Conestoga, and the 1763 Appalachian Proclamation Line",
@@ -10660,7 +10660,7 @@ export default {
         {
           "act": 3,
           "title": "The Proclamation Act (October 1763)",
-          "theme_heading": "ACT 3 • DRAWING A LINE IN THE MOUNTAINS",
+          "theme_heading": "Drawing a Line in the Mountains",
           "act_title": "The Proclamation Act (October 1763)",
           "image": "/images/british_america/plate_proclamation_1763.jpg",
           "image_alt": "Original printed copy of King George III’s Royal Proclamation of October 1763",
@@ -10675,7 +10675,7 @@ export default {
         {
           "act": 4,
           "title": "The Paxton Boys & Conestoga Killings",
-          "theme_heading": "ACT 4 • FRONTIER VIGILANTE VIOLENCE",
+          "theme_heading": "Frontier Vigilante Violence",
           "act_title": "The Paxton Boys & Conestoga Killings",
           "image": "/images/british_america/plate_paxton_philadelphia_1764.jpg",
           "image_alt": "View of the Pennsylvania State House (Independence Hall) where Quaker leaders faced the Paxton Boys crisis",
@@ -10690,7 +10690,7 @@ export default {
         {
           "act": 5,
           "title": "March on Philadelphia & Political Crisis",
-          "theme_heading": "ACT 5 • LAW BREAKS DOWN IN 1764",
+          "theme_heading": "Law Breaks Down in 1764",
           "act_title": "March on Philadelphia & Political Crisis",
           "image": "/images/british_america/portrait_franklin.jpg",
           "image_alt": "Portrait of Benjamin Franklin, who negotiated with the Paxton Boys at Germantown and condemned the killings",
@@ -11761,7 +11761,7 @@ export default {
         {
           "act": 1,
           "title": "The Impact of War on British Relations",
-          "theme_heading": "ACT 1 • VICTORY PULLED THEM APART",
+          "theme_heading": "Victory Pulled Them Apart",
           "act_title": "The Impact of War on British Relations",
           "image": "/images/british_america/plate_grenville.jpg",
           "image_alt": "Portrait of British Prime Minister George Grenville painted by William Hoare",
@@ -11776,7 +11776,7 @@ export default {
         {
           "act": 2,
           "title": "The Standing Army & Mutual Suspicion",
-          "theme_heading": "ACT 2 • 10,000 REDCOATS STAY",
+          "theme_heading": "10,000 Redcoats Stay",
           "act_title": "The Standing Army & Mutual Suspicion",
           "image": "/images/british_america/plate_revere_copley.jpg",
           "image_alt": "John Singleton Copley’s portrait of Boston silversmith and patriot Paul Revere",
@@ -11791,7 +11791,7 @@ export default {
         {
           "act": 3,
           "title": "George Grenville’s Sugar Act (1764)",
-          "theme_heading": "ACT 3 • REVENUE, NOT JUST TRADE",
+          "theme_heading": "Revenue, Not Just Trade",
           "act_title": "George Grenville’s Sugar Act (1764)",
           "image": "/images/british_america/plate_sugar_plantation_west_indies.jpg",
           "image_alt": "William Clark 1823 colour plate of enslaved workers harvesting and grinding sugarcane at a stone windmill in Antigua",
@@ -11806,7 +11806,7 @@ export default {
         {
           "act": 4,
           "title": "Vice-Admiralty Courts & Boston Merchants",
-          "theme_heading": "ACT 4 • TRIALS WITHOUT JURIES",
+          "theme_heading": "Trials without Juries",
           "act_title": "Vice-Admiralty Courts & Boston Merchants",
           "image": "/images/british_america/plate_boston_18c_vertical.jpg",
           "image_alt": "Historical view of colonial Boston, hub of northern shipping and early Sugar Act protest",
@@ -11821,7 +11821,7 @@ export default {
         {
           "act": 5,
           "title": "Opposition Grows: Rights vs. Authority",
-          "theme_heading": "ACT 5 • 1764’S NEW SLOGAN",
+          "theme_heading": "1764’s New Slogan",
           "act_title": "Opposition Grows: Rights vs. Authority",
           "image": "/images/british_america/plate_stamp_act_teapot.jpg",
           "image_alt": "Eighteenth-century teapot reflecting rising colonial consumer boycotts against British taxes",
@@ -12891,7 +12891,7 @@ export default {
         {
           "act": 1,
           "title": "The Stamp Act Crisis (1765)",
-          "theme_heading": "ACT 1 • FIRST DIRECT INTERNAL TAX",
+          "theme_heading": "First Direct Internal Tax",
           "act_title": "The Stamp Act Crisis (1765)",
           "image": "/images/british_america/plate_stamp_act_congress.jpg",
           "image_alt": "Original 1765 British one-penny Stamp Act revenue mark printed on colonial documents",
@@ -12906,7 +12906,7 @@ export default {
         {
           "act": 2,
           "title": "Sons of Liberty & Repeal (1765–66)",
-          "theme_heading": "ACT 2 • STREET PROTEST & BOYCOTTS",
+          "theme_heading": "Street Protest & Boycotts",
           "act_title": "Sons of Liberty & Repeal (1765–66)",
           "image": "/images/british_america/plate_stamp_act_teapot.jpg",
           "image_alt": "Eighteenth-century creamware teapot celebrating the repeal of the Stamp Act in 1766",
@@ -12955,7 +12955,7 @@ export default {
         {
           "act": 3,
           "title": "Townshend Duties (1767) & Boycotts",
-          "theme_heading": "ACT 3 • A SECOND TAX WAVE",
+          "theme_heading": "A Second Tax Wave",
           "act_title": "Townshend Duties (1767) & Boycotts",
           "image": "/images/british_america/plate_stamp_act_skull.jpg",
           "image_alt": "Colonial newspaper emblem satirising British tax stamps as a fatal skull",
@@ -12970,7 +12970,7 @@ export default {
         {
           "act": 4,
           "title": "British Troops Occupy Boston (1768)",
-          "theme_heading": "ACT 4 • REDCOATS ON THE DOCKS",
+          "theme_heading": "Redcoats on the Docks",
           "act_title": "British Troops Occupy Boston (1768)",
           "image": "/images/british_america/plate_revere_copley.jpg",
           "image_alt": "John Singleton Copley’s portrait of Boston silversmith and engraver Paul Revere",
@@ -12985,7 +12985,7 @@ export default {
         {
           "act": 5,
           "title": "The Boston Massacre (5 March 1770)",
-          "theme_heading": "ACT 5 • SHOTS ON KING STREET",
+          "theme_heading": "Shots on King Street",
           "act_title": "The Boston Massacre (5 March 1770)",
           "image": "/images/british_america/plate_boston_massacre_revere.jpg",
           "image_alt": "Paul Revere’s 1770 propaganda engraving The Bloody Massacre showing King Street gunfire",
@@ -14025,7 +14025,7 @@ export default {
         {
           "act": 1,
           "title": "The Tea Act & Boston Tea Party (1773)",
-          "theme_heading": "ACT 1 • 342 CHESTS IN THE HARBOUR",
+          "theme_heading": "342 Chests in the Harbour",
           "act_title": "The Tea Act & Boston Tea Party (1773)",
           "image": "/images/british_america/plate_boston_tea_party_cooper.jpg",
           "image_alt": "W. D. Cooper 1789 hand-coloured engraving showing Boston protesters throwing tea chests from merchant ships",
@@ -14040,7 +14040,7 @@ export default {
         {
           "act": 2,
           "title": "The Intolerable Acts (1774)",
-          "theme_heading": "ACT 2 • BRITAIN PUNISHES BOSTON",
+          "theme_heading": "Britain Punishes Boston",
           "act_title": "The Intolerable Acts (1774)",
           "image": "/images/british_america/maps/ba_map_06_boston_philadelphia_1775.svg",
           "image_alt": "Map linking Boston, New York, Philadelphia, and Lexington–Concord during 1773–75",
@@ -14055,7 +14055,7 @@ export default {
         {
           "act": 3,
           "title": "First Continental Congress (September 1774)",
-          "theme_heading": "ACT 3 • TWELVE COLONIES UNITE",
+          "theme_heading": "Twelve Colonies Unite",
           "act_title": "First Continental Congress (September 1774)",
           "image": "/images/british_america/plate_continental_congress_1774.jpg",
           "image_alt": "Historic US Capitol fresco depicting the First Continental Congress meeting in Philadelphia in September 1774",
@@ -14070,7 +14070,7 @@ export default {
         {
           "act": 4,
           "title": "Lexington & Concord (April 1775)",
-          "theme_heading": "ACT 4 • THE FIRST SHOTS OF WAR",
+          "theme_heading": "The First Shots of War",
           "act_title": "Lexington & Concord (April 1775)",
           "image": "/images/british_america/plate_lexington_1775.jpg",
           "image_alt": "Amos Doolittle’s 1775 engraving of British regulars firing on militia at Lexington Green on 19 April 1775",
@@ -14085,7 +14085,7 @@ export default {
         {
           "act": 5,
           "title": "Second Continental Congress (May 1775)",
-          "theme_heading": "ACT 5 • ARMY & LAST OLIVE BRANCH",
+          "theme_heading": "Army & Last Olive Branch",
           "act_title": "Second Continental Congress (May 1775)",
           "image": "/images/british_america/portrait_john_adams.jpg",
           "image_alt": "John Trumbull portrait of John Adams, key advocate for creating a unified Continental Army in 1775",
@@ -15145,7 +15145,7 @@ export default {
         {
           "act": 1,
           "title": "Thomas Paine’s ‘Common Sense’ (1776)",
-          "theme_heading": "ACT 1 • BREAKING WITH THE KING",
+          "theme_heading": "Breaking with the King",
           "act_title": "Thomas Paine’s ‘Common Sense’ (1776)",
           "image": "/images/british_america/plate_common_sense_1776.jpg",
           "image_alt": "Original 1776 title page of Thomas Paine’s bestselling pamphlet Common Sense",
@@ -15160,7 +15160,7 @@ export default {
         {
           "act": 2,
           "title": "Jefferson & the Declaration of Independence",
-          "theme_heading": "ACT 2 • 4 JULY 1776",
+          "theme_heading": "4 July 1776",
           "act_title": "Jefferson & the Declaration of Independence",
           "image": "/images/british_america/plate_declaration_1776_doc.jpg",
           "image_alt": "Facsimile engraving of the 1776 United States Declaration of Independence",
@@ -15175,7 +15175,7 @@ export default {
         {
           "act": 3,
           "title": "Washington’s Leadership: Trenton & Valley Forge",
-          "theme_heading": "ACT 3 • KEEPING THE ARMY ALIVE",
+          "theme_heading": "Keeping the Army Alive",
           "act_title": "Washington’s Leadership: Trenton & Valley Forge",
           "image": "/images/british_america/plate_delaware_crossing.jpg",
           "image_alt": "Emanuel Leutze’s dramatic painting Washington Crossing the Delaware (1851) recalling December 1776",
@@ -15190,7 +15190,7 @@ export default {
         {
           "act": 4,
           "title": "The Turning Point at Saratoga (October 1777)",
-          "theme_heading": "ACT 4 • BRITISH PLAN COLLAPSES",
+          "theme_heading": "British Plan Collapses",
           "act_title": "The Turning Point at Saratoga (October 1777)",
           "image": "/images/british_america/plate_saratoga_battle_plan_1777.jpg",
           "image_alt": "1777 military survey plan showing General Burgoyne’s fortified position at Saratoga beside the Hudson River",
@@ -15205,7 +15205,7 @@ export default {
         {
           "act": 5,
           "title": "French & Spanish Involvement (1778–79)",
-          "theme_heading": "ACT 5 • A LOCAL REVOLT GOES GLOBAL",
+          "theme_heading": "A Local Revolt Goes Global",
           "act_title": "French & Spanish Involvement (1778–79)",
           "image": "/images/british_america/maps/ba_map_07_war_of_independence_1776_81.svg",
           "image_alt": "Map of the War of Independence showing Saratoga (1777), French naval intervention, and Yorktown (1781)",
@@ -16269,7 +16269,7 @@ export default {
         {
           "act": 1,
           "title": "British Strategic & Tactical Mistakes",
-          "theme_heading": "ACT 1 • FIGHTING 3,000 MILES AWAY",
+          "theme_heading": "Fighting 3,000 Miles Away",
           "act_title": "British Strategic & Tactical Mistakes",
           "image": "/images/british_america/portrait_charles_cornwallis.jpg",
           "image_alt": "Portrait of British General Charles Cornwallis, commander in the southern campaign and Yorktown",
@@ -16284,7 +16284,7 @@ export default {
         {
           "act": 2,
           "title": "The Southern War & Brutal Frontier",
-          "theme_heading": "ACT 2 • ATTRITION & LOYALIST ILLUSION",
+          "theme_heading": "Attrition & Loyalist Illusion",
           "act_title": "The Southern War & Brutal Frontier",
           "image": "/images/british_america/plate_southern_war_charleston_1780.jpg",
           "image_alt": "1780 French plan of the Siege of Charleston showing British encirclement lines in the Southern War",
@@ -16299,7 +16299,7 @@ export default {
         {
           "act": 3,
           "title": "The Siege of Yorktown (October 1781)",
-          "theme_heading": "ACT 3 • SEALED BY LAND AND SEA",
+          "theme_heading": "Sealed by Land and Sea",
           "act_title": "The Siege of Yorktown (October 1781)",
           "image": "/images/british_america/plate_yorktown_siege_plan_1781.jpg",
           "image_alt": "Major Sebastian Bauman 1781 Rochambeau Collection plan of the Siege of Yorktown showing allied trenches and French ships",
@@ -16314,7 +16314,7 @@ export default {
         {
           "act": 4,
           "title": "Collapse in London & Paris Talks (1782–83)",
-          "theme_heading": "ACT 4 • FRANKLIN IN PARIS",
+          "theme_heading": "Franklin in Paris",
           "act_title": "Collapse in London & Paris Talks (1782–83)",
           "image": "/images/british_america/plate_treaty_paris_1783_west.jpg",
           "image_alt": "Benjamin West’s unfinished painting of the American peace commissioners in Paris (1783) featuring Benjamin Franklin and John Adams",
@@ -16329,7 +16329,7 @@ export default {
         {
           "act": 5,
           "title": "The Peace of Paris (September 1783)",
-          "theme_heading": "ACT 5 • INDEPENDENCE & OMISSION",
+          "theme_heading": "Independence & Omission",
           "act_title": "The Peace of Paris (September 1783)",
           "image": "/images/british_america/maps/ba_map_07_war_of_independence_1776_81.svg",
           "image_alt": "Map displaying the Saratoga-to-Yorktown war theatre and allied naval blockade that secured 1783 peace",
@@ -17408,7 +17408,7 @@ export default {
         {
           "act": 1,
           "title": "Independence & Slavery: North vs. South",
-          "theme_heading": "ACT 1 • FREEDOM’S UNEVEN REACH",
+          "theme_heading": "Freedom’s Uneven Reach",
           "act_title": "Independence & Slavery: North vs. South",
           "image": "/images/british_america/plate_dunmore_proclamation.jpg",
           "image_alt": "Original November 1775 printed proclamation by Virginia Governor Lord Dunmore offering freedom to enslaved people joining Britain",
@@ -17423,7 +17423,7 @@ export default {
         {
           "act": 2,
           "title": "The Book of Negroes & Black Loyalists",
-          "theme_heading": "ACT 2 • BIRCHTOWN, NOVA SCOTIA",
+          "theme_heading": "Birchtown, Nova Scotia",
           "act_title": "The Book of Negroes & Black Loyalists",
           "image": "/images/british_america/plate_book_of_negroes.jpg",
           "image_alt": "Authentic 1783 British evacuation certificate (Birch Certificate) granting formerly enslaved Cato Ramsay safe passage to Nova Scotia",
@@ -17438,7 +17438,7 @@ export default {
         {
           "act": 3,
           "title": "Consequences for Indigenous Peoples",
-          "theme_heading": "ACT 3 • A BROKEN CONFEDERACY",
+          "theme_heading": "A Broken Confederacy",
           "act_title": "Consequences for Indigenous Peoples",
           "image": "/images/british_america/portrait_joseph_brant.jpg",
           "image_alt": "George Romney’s 1776 portrait of Mohawk leader and diplomat Thayendanegea (Joseph Brant)",
@@ -17453,7 +17453,7 @@ export default {
         {
           "act": 4,
           "title": "Persecution & Flight of the Loyalists",
-          "theme_heading": "ACT 4 • EXILES OF THE REVOLUTION",
+          "theme_heading": "Exiles of the Revolution",
           "act_title": "Persecution & Flight of the Loyalists",
           "image": "/images/british_america/plate_loyalist_persecution_1774.jpg",
           "image_alt": "Philip Dawe 1774 mezzotint showing crowds tarring and feathering a British excise officer beneath the Liberty Tree",
@@ -17468,7 +17468,7 @@ export default {
         {
           "act": 5,
           "title": "Resettlement in Nova Scotia & Niagara",
-          "theme_heading": "ACT 5 • BUILDING BRITISH CANADA",
+          "theme_heading": "Building British Canada",
           "act_title": "Resettlement in Nova Scotia & Niagara",
           "image": "/images/british_america/maps/ba_map_08_loyalist_exile_1783.svg",
           "image_alt": "Map showing 1783 Peace of Paris borders, Indigenous land exclusion, and Loyalist resettlement to Nova Scotia, Birchtown, and Niagara",

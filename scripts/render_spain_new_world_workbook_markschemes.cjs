@@ -81,8 +81,7 @@ function renderWorkbookMarkSchemeHtml(ktKey) {
     `<div class="q-card break-page"><div class="page-pill-row"><span class="page-pill">Printed Pages ${wkPages[0]}–${wkPages[1]} &amp; ${mmPages[0]}–${mmPages[1]}</span><span class="spec-pill">Workout &amp; Mini-Mock Guidance</span></div><div class="q-title">Assessment Guidance • Workout &amp; Mini-Mock</div><div class="clue-box"><strong>Task A &amp; B (pp. ${wkPages[0]}–${wkPages[1]}):</strong> Award 1 mark per accurately ordered event (A–H) and 1 mark per specific causal link tying the prompt directly to its consequence.<br><br><strong>Mini-Mock (pp. ${mmPages[0]}–${mmPages[1]}):</strong> ${cleanEsc(booklet.miniMock.q1.stem)} (2×4m: L2 3–4m for specific detail + explicit link) and ${cleanEsc(booklet.miniMock.extended.stem)} (8m: L3 6–8m).</div></div>`;
 
   return `<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>Spain &amp; the New World — KT${booklet.keyTopicNum} Mark Scheme</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Lora:ital,wght@0,400;0,600;1,400&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/fonts/editorial-fonts.css">
   <style>${buildGcseNqtPrintCss('#9a3412', '#431407')}</style></head><body><div class="ms-wrap">${overview}${sections}</div>${GCSE_PAGE1_AUTOFIT_SCRIPT}</body></html>`;
 }
 

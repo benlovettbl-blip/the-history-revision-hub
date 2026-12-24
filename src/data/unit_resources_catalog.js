@@ -6175,6 +6175,14 @@ export const UNIT_RESOURCES_CATALOG = {
         lessonRange: [11, 13],
       },
     ],
+    sourceBibliography: {
+      title: 'Spain & the New World Archival Source Bibliography & Provenance Register',
+      label: 'Source Bibliography',
+      pages: 'Archive Register',
+      desc: 'Complete provenance, archival attribution, and public-domain / Creative Commons licensing register for all historical plates, codices, portraits, and maps across Key Topics 1–3.',
+      pdfUrl: '/pdfs/spain_new_world/spain_new_world_source_bibliography.pdf',
+      downloadName: 'GCSE_Spain_and_the_New_World_Source_Bibliography.pdf',
+    },
   },
 
   british_america: {

@@ -177,7 +177,8 @@ export default {
         "Navigated tense alliances between his own people, rival chief Caonabó, and arriving Spanish fleets."
       ],
       "significance": "Proves Indigenous diplomacy and generosity saved Spain’s earliest American foothold—overturning myths of passive victims.",
-      "exam_distinction": "Contrast Guacanagarí (aided Columbus in 1492) with Caonabó (destroyed La Navidad after Spanish abuses in 1493)."
+      "exam_distinction": "Contrast Guacanagarí (aided Columbus in 1492) with Caonabó (destroyed La Navidad after Spanish abuses in 1493).",
+      "monogram": "CG"
     },
     {
       "id": "hatuey",
@@ -191,7 +192,8 @@ export default {
         "Executed at the stake in 1512, famously refusing baptism if cruel Spaniards went to heaven."
       ],
       "significance": "Became the enduring symbol of early Caribbean resistance and exposed how Spanish brutality undermined Catholic conversion.",
-      "exam_distinction": "Link Hatuey directly to the conquest of Cuba (KT 2.1), never confuse with Manco Inca (Peru, KT 3.2)."
+      "exam_distinction": "Link Hatuey directly to the conquest of Cuba (KT 2.1), never confuse with Manco Inca (Peru, KT 3.2).",
+      "monogram": "CH"
     },
     {
       "id": "bartolome_de_las_casas",
@@ -340,7 +342,8 @@ export default {
         "Adapted tactics with cavalry pits and burning stones, then built an independent resistance state at Vilcabamba."
       ],
       "significance": "Proves the conquest of Peru took years of brutal warfare and Andean resistance—never ended in one afternoon at Cajamarca.",
-      "exam_distinction": "Key leader for KT 3.2 revolt of the Incas and siege of Cuzco (1536–37)."
+      "exam_distinction": "Key leader for KT 3.2 revolt of the Incas and siege of Cuzco (1536–37).",
+      "monogram": "MI"
     },
     {
       "id": "gonzalo_pizarro",
@@ -8420,7 +8423,7 @@ export default {
           "title": "Cortés’s Third Letter on Destroying Tenochtitlan (1522)",
           "text": "“We resolved to pull down every house along each street we gained, throwing rubble straight into the canals so our horses could ride over solid ground until the city belonged wholly to Your Majesty.”",
           "content": "“We resolved to pull down every house along each street we gained, throwing rubble straight into the canals so our horses could ride over solid ground until the city belonged wholly to Your Majesty.”",
-          "provenance": "Third Letter from Hernán Cortés to Charles I, 15 May 1522.",
+          "provenance": "Third Letter from Hernán Cortés to Charles I, 15 May 1522 (describing the 1521 siege).",
           "citation": "Cartas de Relación (1522).",
           "question_badge": "What Changed?",
           "question_type": "change",
@@ -8438,7 +8441,7 @@ export default {
           "studio_voice_label": "Cortés’s Third Letter on Destroy…",
           "image": "/images/spain_new_world/portrait_cuauhtemoc.jpg",
           "image_alt": "Historic portrait depicting Cuauhtémoc, the last independent Aztec emperor",
-          "image_caption": "Cuauhtémoc led Tenochtitlan’s final 75-day defence until captured in August 1521.",
+          "image_caption": "Cuauhtémoc led Tenochtitlan’s final 75-day defence until captured in August 1521; Cortés described the destruction in his third letter dated 15 May 1522.",
           "studio_audio": "/audio/sources/spain_new_world/lesson_8_sE.mp3"
         }
       ],

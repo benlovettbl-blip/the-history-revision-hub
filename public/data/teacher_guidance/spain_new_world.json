@@ -1,8 +1,8 @@
 {
   "unit_id": "spain_new_world",
   "unit_overview": "14-lesson Pearson Edexcel GCSE (9–1) Paper 2 Option P1 course (Spain and the ‘New World’, c1490–c1555). Balanced 4/5/5 layout across Key Topics 1–3 so Cuba, Magellan, Montezuma (incl. Catholic symbols), New Laws, and Potosí/La Paz each carry full 8/8 exam depth.",
-  "lessons": [
-    {
+  "lessons": {
+    "lesson_1": {
       "id": "lesson_1",
       "lesson_num": 1,
       "prefix": "KT 1.1",
@@ -29,7 +29,7 @@
       ],
       "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson A covers Stages 1–3, the Atlantic Rivalry Clash organiser, and Source A/E discussion. Lesson B completes Stages 4–5, Source B–D evaluation, and the 4m Consequence + 8m Importance practice."
     },
-    {
+    "lesson_2": {
       "id": "lesson_2",
       "lesson_num": 2,
       "prefix": "KT 1.2",
@@ -56,7 +56,7 @@
       ],
       "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson A covers Stages 1–3, the Crisis at Sea Domino organiser, and Source A–B analysis. Lesson B covers Stages 4–5, Source C–E evaluation, and the 8m Analytical Narrative."
     },
-    {
+    "lesson_3": {
       "id": "lesson_3",
       "lesson_num": 3,
       "prefix": "KT 1.3",
@@ -83,7 +83,7 @@
       ],
       "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson A covers Stages 1–3, the Matrix organiser, and Sources B–D. Lesson B covers Stages 4–5, Tordesillas map Sources A & E, and the 4m/8m practice."
     },
-    {
+    "lesson_4": {
       "id": "lesson_4",
       "lesson_num": 4,
       "prefix": "KT 1.4",
@@ -110,7 +110,7 @@
       ],
       "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson A covers Stages 1–3 and Sources A & E. Lesson B covers Stages 4–5, the Imperial Policy Pyramid, Sources B–D, and the 8m Narrative."
     },
-    {
+    "lesson_5": {
       "id": "lesson_5",
       "lesson_num": 5,
       "prefix": "KT 2.1",
@@ -137,7 +137,7 @@
       ],
       "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson A covers Stages 1–3, Sources A–C, and Q2 Cuba narrative planning. Lesson B covers Stages 4–5, Sources D–E, and Q3 Balboa importance."
     },
-    {
+    "lesson_6": {
       "id": "lesson_6",
       "lesson_num": 6,
       "prefix": "KT 2.2",
@@ -164,7 +164,7 @@
       ],
       "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson A covers Stages 1–3, Sources A–B, and the Pacific crossing. Lesson B covers Stages 4–5, Sources C–E, and Q2 8-mark narrative practice."
     },
-    {
+    "lesson_7": {
       "id": "lesson_7",
       "lesson_num": 7,
       "prefix": "KT 2.3",
@@ -191,7 +191,7 @@
       ],
       "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson A covers Stages 1–3, the Scale organiser, and Sources B–C. Lesson B covers Cholula & Tenochtitlan (Sources A, D, E) and the 4m/8m practice."
     },
-    {
+    "lesson_8": {
       "id": "lesson_8",
       "lesson_num": 8,
       "prefix": "KT 2.4",
@@ -218,7 +218,7 @@
       ],
       "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson A covers Stages 1–3, Source B–D, and the Domino organiser. Lesson B covers the 1521 siege, Source A & E, and the 8m Narrative."
     },
-    {
+    "lesson_9": {
       "id": "lesson_9",
       "lesson_num": 9,
       "prefix": "KT 2.5",
@@ -245,7 +245,7 @@
       ],
       "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson A covers New Spain & Aztec aftermath (Sources A–C, E & Continuity organiser). Lesson B covers Panama (Source D) and the 4m/8m practice."
     },
-    {
+    "lesson_10": {
       "id": "lesson_10",
       "lesson_num": 10,
       "prefix": "KT 3.1",
@@ -272,7 +272,7 @@
       ],
       "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson A covers Inca empire & Pizarro’s 1528 contact (Sources A–B). Lesson B covers smallpox, civil war Clash organiser (Sources C–E), and 4m/8m practice."
     },
-    {
+    "lesson_11": {
       "id": "lesson_11",
       "lesson_num": 11,
       "prefix": "KT 3.2",
@@ -299,7 +299,7 @@
       ],
       "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson A covers Cajamarca & Ransom Room (Sources B–C). Lesson B covers Manco Inca’s revolt, Cuzco siege (Sources A, D, E), Matrix organiser, and 8m Narrative."
     },
-    {
+    "lesson_12": {
       "id": "lesson_12",
       "lesson_num": 12,
       "prefix": "KT 3.3",
@@ -326,7 +326,7 @@
       ],
       "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson A covers Stages 1–3 and Sources A & D. Lesson B covers Stages 4–5, Sources B, C & E, and the 8m encomienda importance essay."
     },
-    {
+    "lesson_13": {
       "id": "lesson_13",
       "lesson_num": 13,
       "prefix": "KT 3.4",
@@ -353,7 +353,7 @@
       ],
       "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson A covers Stages 1–3 and Sources A, B & E. Lesson B covers Stages 4–5, Sources C & D, and Q3 La Paz importance planning."
     },
-    {
+    "lesson_14": {
       "id": "lesson_14",
       "lesson_num": 14,
       "prefix": "KT 3.5",
@@ -380,5 +380,5 @@
       ],
       "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson A covers inflation, Charles V, slavery, and goods (Sources A–C, E + Scale organiser). Lesson B covers imperial government (Source D) and final 4m/8m exam practice."
     }
-  ]
+  }
 }

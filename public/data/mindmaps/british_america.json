@@ -30,273 +30,1165 @@
         "gloss": "Key topic 1: British settlement in North America, 1713–41 — Impact of expansion & immigration on society: the pattern of settlement & tensions among social groups; Economic developments: trade with Britain & with the West Indies, tobacco, the impact of piracy (incl. the activities of ‘Black Sam’ Bellamy & Edward Teach (‘Blackbeard’)); Suppression of piracy in American waters: King George I’s Proclamation & the Piracy Act (1717), the work of Governor Spotswood; Transatlantic slave trade & ‘Atlantic trade triangle’; Impact of slavery on the development of tobacco & rice plantations; Impact of slavery on colonial society; the position of enslaved people within society & the treatment of fugitives within the colonies; Slave revolts in the Carolinas: the Stono Rebellion (1739); Spain’s decision to protect runaways in Florida; The New York Conspiracy (1741); Smuggling, attempts to collect customs revenue & to control the fur trade.",
         "children": [
           {
-            "id": "kt1_1",
+            "id": "kt1_l1",
             "code": "1.1",
             "tier": 2,
-            "label": "Colonial Society & Piracy",
-            "dateChip": "1713–22",
+            "label": "Colonial Society & Expansion",
+            "dateChip": "1713–41",
             "lessonIndex": 0,
             "stageIndex": 0,
-            "searchTerm": "Blackbeard",
-            "gloss": "KT 1.1: Impact of expansion & immigration on society: pattern of settlement & tensions among social groups; trade with Britain & with the West Indies, tobacco, impact of piracy (‘Black Sam’ Bellamy & Edward Teach (‘Blackbeard’)); King George I’s Proclamation & Piracy Act (1717), Governor Spotswood.",
+            "searchTerm": "Scots-Irish",
+            "gloss": "KT 1.1: Colonial Society, Expansion & Immigration (1713–41): How did expansion and immigration transform colonial society between 1713 and 1741?",
             "children": [
               {
-                "id": "kt1_1_s1",
+                "id": "ba_kt1_l1_s1",
                 "tier": 3,
-                "label": "Expansion & Backcountry Migrants",
-                "dateChip": "1713–41",
+                "label": "The Thirteen Colonies After 1713",
+                "dateChip": "1713",
                 "lessonIndex": 0,
-                "stageIndex": 1,
-                "searchTerm": "Scots-Irish",
-                "gloss": "Population doubled past 900,000 as Scots-Irish and German families pushed down the Great Wagon Road into the backcountry.",
+                "stageIndex": 0,
+                "searchTerm": "Twelve",
+                "gloss": "The Thirteen Colonies After 1713: Treaty of Utrecht opened peace in 1713 — Georgia joined the twelve Atlantic colonies in 1733",
                 "children": [
                   {
-                    "id": "kt1_1_s1_c1",
+                    "id": "ba_kt1_l1_s1_c1",
                     "tier": 4,
                     "tag": "Cause",
-                    "label": "Expensive coastal land drove newcomers west",
+                    "label": "Twelve grew to thirteen",
                     "lessonIndex": 0,
-                    "stageIndex": 1,
-                    "searchTerm": "backcountry",
-                    "gloss": "Good tidewater estates were already claimed, pushing Ulster and Rhineland migrants to clear Appalachian plots.",
+                    "stageIndex": 0,
+                    "searchTerm": "Scots-Irish",
+                    "gloss": "Treaty of Utrecht opened peace in 1713 → Georgia joined the twelve Atlantic colonies in 1733",
                     "children": [
                       {
-                        "id": "kt1_1_s1_m1",
+                        "id": "ba_kt1_l1_s1_m1",
                         "tier": 5,
                         "badge": "G8–9",
-                        "label": "360k to 900k · Great Wagon Road · Cherokee",
+                        "label": "Twelve grew to thirteen · Three",
                         "lessonIndex": 0,
-                        "stageIndex": 1,
-                        "searchTerm": "Great Wagon Road",
-                        "gloss": "Q1 Consequence: Backcountry settlement sparked friction with both Indigenous nations and eastern assemblies."
+                        "stageIndex": 0,
+                        "searchTerm": "Scots-Irish",
+                        "gloss": "Avoid claiming all thirteen colonies already existed in 1713 — Georgia was only founded twenty years later in 1733."
                       }
                     ]
                   },
                   {
-                    "id": "kt1_1_s1_c2",
+                    "id": "ba_kt1_l1_s1_c2",
                     "tier": 4,
                     "tag": "Result",
-                    "label": "Class, faith & frontier tensions deepened",
+                    "label": "Three distinct regions",
                     "lessonIndex": 0,
-                    "stageIndex": 2,
-                    "searchTerm": "Quaker",
-                    "gloss": "Poor frontier farmers resented eastern taxes without roads or forts, while elected assemblies guarded self-rule."
+                    "stageIndex": 0,
+                    "searchTerm": "Scots-Irish",
+                    "gloss": "Roughly 360,000 colonists hugged tidal rivers → geography shaped local wealth"
                   }
                 ]
               },
               {
-                "id": "kt1_1_s2",
+                "id": "ba_kt1_l1_s2",
                 "tier": 3,
-                "label": "Atlantic Trade, Bellamy & Blackbeard",
-                "dateChip": "1713–18",
-                "lessonIndex": 1,
+                "label": "Growth, Immigration & the",
+                "dateChip": "1741",
+                "lessonIndex": 0,
                 "stageIndex": 1,
-                "searchTerm": "Bellamy",
-                "gloss": "Unemployed privateers raided tobacco and West Indies trade routes from Nassau under ‘Black Sam’ Bellamy and Edward Teach (‘Blackbeard’).",
+                "searchTerm": "Population",
+                "gloss": "Growth, Immigration & the Backcountry: Large families, lower death rates, and migration lifted numbers past 900,000 by 1741 — coastal farms ran scarce",
                 "children": [
                   {
-                    "id": "kt1_1_s2_c1",
+                    "id": "ba_kt1_l1_s2_c1",
                     "tier": 4,
                     "tag": "Cause",
-                    "label": "1713 peace left sailors jobless at Nassau",
-                    "lessonIndex": 1,
+                    "label": "Population doubled",
+                    "lessonIndex": 0,
                     "stageIndex": 1,
-                    "searchTerm": "Nassau",
-                    "gloss": "Bellamy seized over 50 ships including Whydah; Blackbeard blockaded Charleston harbour in May 1718.",
+                    "searchTerm": "Scots-Irish",
+                    "gloss": "Large families, lower death rates, and migration lifted numbers past 900,000 by 1741 → coastal farms ran scarce",
                     "children": [
                       {
-                        "id": "kt1_1_s2_m1",
+                        "id": "ba_kt1_l1_s2_m1",
                         "tier": 5,
                         "badge": "G8–9",
-                        "label": "Whydah (1717) · Charleston blockade (1718)",
-                        "lessonIndex": 1,
+                        "label": "Population doubled · Great Wagon Road",
+                        "lessonIndex": 0,
                         "stageIndex": 1,
-                        "searchTerm": "Charleston",
-                        "gloss": "Q2 Narrative: Surging freight insurance forced London to protect tobacco and West Indies convoys."
+                        "searchTerm": "Scots-Irish",
+                        "gloss": "Do not describe the backcountry as empty wilderness — powerful Indigenous nations actively hunted and claimed those valleys."
                       }
                     ]
                   },
                   {
-                    "id": "kt1_1_s2_c2",
+                    "id": "ba_kt1_l1_s2_c2",
                     "tier": 4,
                     "tag": "Result",
-                    "label": "Piracy Act & Spotswood cleared the coast",
-                    "lessonIndex": 1,
+                    "label": "Great Wagon Road",
+                    "lessonIndex": 0,
+                    "stageIndex": 1,
+                    "searchTerm": "Scots-Irish",
+                    "gloss": "Scots-Irish fled high rents while Germans escaped war and poverty → cleared rocky plots inside Cherokee and Haudenosaunee hunting lands"
+                  }
+                ]
+              },
+              {
+                "id": "ba_kt1_l1_s3",
+                "tier": 3,
+                "label": "Tensions Among Social Groups",
+                "dateChip": "1713–41",
+                "lessonIndex": 0,
+                "stageIndex": 2,
+                "searchTerm": "Coastal",
+                "gloss": "Tensions Among Social Groups: Wealthy planters and merchants imported silk, tea, and silver — looked down on poorer inland settlers",
+                "children": [
+                  {
+                    "id": "ba_kt1_l1_s3_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Coastal gentleman elite",
+                    "lessonIndex": 0,
+                    "stageIndex": 2,
+                    "searchTerm": "Scots-Irish",
+                    "gloss": "Wealthy planters and merchants imported silk, tea, and silver → looked down on poorer inland settlers",
+                    "children": [
+                      {
+                        "id": "ba_kt1_l1_s3_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Coastal gentleman elite · Faith and",
+                        "lessonIndex": 0,
+                        "stageIndex": 2,
+                        "searchTerm": "Scots-Irish",
+                        "gloss": "Avoid treating white colonists as one united group — deep east-versus-west class and religious tensions divided them."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt1_l1_s3_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Faith and class splits",
+                    "lessonIndex": 0,
+                    "stageIndex": 2,
+                    "searchTerm": "Scots-Irish",
+                    "gloss": "Frontier farmers paid eastern taxes yet received few roads, courts, or forts → poor whites competed near enslaved labour"
+                  }
+                ]
+              },
+              {
+                "id": "ba_kt1_l1_s4",
+                "tier": 3,
+                "label": "How the Colonies Were Governed",
+                "dateChip": "1713–41",
+                "lessonIndex": 0,
+                "stageIndex": 3,
+                "searchTerm": "Three",
+                "gloss": "How the Colonies Were Governed: Board of Trade orders took six weeks or more across the Atlantic — Britain governed lightly",
+                "children": [
+                  {
+                    "id": "ba_kt1_l1_s4_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Three thousand miles away",
+                    "lessonIndex": 0,
                     "stageIndex": 3,
-                    "searchTerm": "Spotswood",
-                    "gloss": "King George I’s 1717 pardon, non-jury vice-admiralty courts, and Maynard’s Ocracoke Inlet battle killed Blackbeard."
+                    "searchTerm": "Scots-Irish",
+                    "gloss": "Board of Trade orders took six weeks or more across the Atlantic → Britain governed lightly",
+                    "children": [
+                      {
+                        "id": "ba_kt1_l1_s4_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Three thousand miles away · Power of",
+                        "lessonIndex": 0,
+                        "stageIndex": 3,
+                        "searchTerm": "Scots-Irish",
+                        "gloss": "Do not assume royal governors held absolute power — local assemblies could withhold a governor’s salary to force concessions."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt1_l1_s4_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Power of the purse",
+                    "lessonIndex": 0,
+                    "stageIndex": 3,
+                    "searchTerm": "Scots-Irish",
+                    "gloss": "King George I and II appointed governors to enforce trade laws and militia → trained colonists in self-rule"
+                  }
+                ]
+              },
+              {
+                "id": "ba_kt1_l1_s5",
+                "tier": 3,
+                "label": "Frontier Encounters & Colonial",
+                "dateChip": "1713–41",
+                "lessonIndex": 0,
+                "stageIndex": 4,
+                "searchTerm": "Active",
+                "gloss": "Frontier Encounters & Colonial Identity: Powerful nations beyond the Appalachians traded furs with Britain and France — balanced both empires",
+                "children": [
+                  {
+                    "id": "ba_kt1_l1_s5_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Active Indigenous nations",
+                    "lessonIndex": 0,
+                    "stageIndex": 4,
+                    "searchTerm": "Scots-Irish",
+                    "gloss": "Powerful nations beyond the Appalachians traded furs with Britain and France → balanced both empires",
+                    "children": [
+                      {
+                        "id": "ba_kt1_l1_s5_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Active Indigenous nations · Divided",
+                        "lessonIndex": 0,
+                        "stageIndex": 4,
+                        "searchTerm": "Scots-Irish",
+                        "gloss": "Never call the thirteen colonies an emerging American nation in 1741 — loyalty to Britain still ran deep."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt1_l1_s5_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Divided British subjects",
+                    "lessonIndex": 0,
+                    "stageIndex": 4,
+                    "searchTerm": "Scots-Irish",
+                    "gloss": "Scots-Irish settlers pressed into deer and grazing grounds → each looked east to Britain for trade, law, and defence"
                   }
                 ]
               }
             ]
           },
           {
-            "id": "kt1_2",
+            "id": "kt1_l2",
             "code": "1.2",
             "tier": 2,
-            "label": "Slavery & Plantation Growth",
+            "label": "Atlantic Trade & Piracy",
+            "dateChip": "1713–22",
+            "lessonIndex": 1,
+            "stageIndex": 0,
+            "searchTerm": "Blackbeard",
+            "gloss": "KT 1.2: Atlantic Trade, Piracy & Governor Spotswood (1713–22): How did Britain suppress piracy and secure American trade between 1713 and 1722?",
+            "children": [
+              {
+                "id": "ba_kt1_l2_s1",
+                "tier": 3,
+                "label": "Atlantic Trade & Colonial Tobacco",
+                "dateChip": "1713–22",
+                "lessonIndex": 1,
+                "stageIndex": 0,
+                "searchTerm": "Trade",
+                "gloss": "Atlantic Trade & Colonial Tobacco: Colonies sent tobacco, rice, and timber east — bought British cloth, iron tools, tea, and ceramics",
+                "children": [
+                  {
+                    "id": "ba_kt1_l2_s1_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Trade with Britain",
+                    "lessonIndex": 1,
+                    "stageIndex": 0,
+                    "searchTerm": "Blackbeard",
+                    "gloss": "Colonies sent tobacco, rice, and timber east → bought British cloth, iron tools, tea, and ceramics",
+                    "children": [
+                      {
+                        "id": "ba_kt1_l2_s1_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Trade with Britain · Fragile sea profits",
+                        "lessonIndex": 1,
+                        "stageIndex": 0,
+                        "searchTerm": "Blackbeard",
+                        "gloss": "Remember colonies traded with BOTH Britain and the West Indies — Caribbean food sales funded northern purchases of British goods."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt1_l2_s1_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Fragile sea profits",
+                    "lessonIndex": 1,
+                    "stageIndex": 0,
+                    "searchTerm": "Blackbeard",
+                    "gloss": "Northern ports shipped fish, flour, staves, and horses south → losing one ship could ruin a whole year’s profit"
+                  }
+                ]
+              },
+              {
+                "id": "ba_kt1_l2_s2",
+                "tier": 3,
+                "label": "Pirates on the American Coast",
+                "dateChip": "1713",
+                "lessonIndex": 1,
+                "stageIndex": 1,
+                "searchTerm": "Jobless",
+                "gloss": "Pirates on the American Coast: Peace in 1713 dismissed thousands of wartime sailors — many turned to piracy from lawless Nassau",
+                "children": [
+                  {
+                    "id": "ba_kt1_l2_s2_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Jobless privateers",
+                    "lessonIndex": 1,
+                    "stageIndex": 1,
+                    "searchTerm": "Blackbeard",
+                    "gloss": "Peace in 1713 dismissed thousands of wartime sailors → many turned to piracy from lawless Nassau",
+                    "children": [
+                      {
+                        "id": "ba_kt1_l2_s2_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Jobless privateers · Blackbeard’s",
+                        "lessonIndex": 1,
+                        "stageIndex": 1,
+                        "searchTerm": "Blackbeard",
+                        "gloss": "Do not confuse Bellamy with Blackbeard — Bellamy drowned off Cape Cod in 1717 before Blackbeard’s 1718 Charleston blockade."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt1_l2_s2_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Blackbeard’s blockade",
+                    "lessonIndex": 1,
+                    "stageIndex": 1,
+                    "searchTerm": "Blackbeard",
+                    "gloss": "Seized over fifty ships including the Whydah → blockaded Charleston in May 1718 for medicine"
+                  }
+                ]
+              },
+              {
+                "id": "ba_kt1_l2_s3",
+                "tier": 3,
+                "label": "King George I’s Proclamation &",
+                "dateChip": "1717",
+                "lessonIndex": 1,
+                "stageIndex": 2,
+                "searchTerm": "Royal",
+                "gloss": "King George I’s Proclamation & Piracy Act (1717): King George I’s September 1717 Proclamation forgave pirates who surrendered — roughly 400 accepted at Nassau",
+                "children": [
+                  {
+                    "id": "ba_kt1_l2_s3_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Royal pardon carrot",
+                    "lessonIndex": 1,
+                    "stageIndex": 2,
+                    "searchTerm": "Blackbeard",
+                    "gloss": "King George I’s September 1717 Proclamation forgave pirates who surrendered → roughly 400 accepted at Nassau",
+                    "children": [
+                      {
+                        "id": "ba_kt1_l2_s3_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Royal pardon carrot · Cash bounties",
+                        "lessonIndex": 1,
+                        "stageIndex": 2,
+                        "searchTerm": "Blackbeard",
+                        "gloss": "Explain both halves of Britain’s 1717 policy — pardon alone was backed by non-jury courts and naval bounties."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt1_l2_s3_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Cash bounties",
+                    "lessonIndex": 1,
+                    "stageIndex": 2,
+                    "searchTerm": "Blackbeard",
+                    "gloss": "Allowed colonial vice-admiralty courts to try pirates without local juries → spurred bold naval hunts"
+                  }
+                ]
+              },
+              {
+                "id": "ba_kt1_l2_s4",
+                "tier": 3,
+                "label": "Governor Spotswood Hunts Blackbeard",
+                "dateChip": "1713–22",
+                "lessonIndex": 1,
+                "stageIndex": 3,
+                "searchTerm": "Bribery",
+                "gloss": "Governor Spotswood Hunts Blackbeard: Blackbeard accepted the pardon then returned to raiding — Spotswood suspected North Carolina took bribes",
+                "children": [
+                  {
+                    "id": "ba_kt1_l2_s4_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Bribery and return",
+                    "lessonIndex": 1,
+                    "stageIndex": 3,
+                    "searchTerm": "Blackbeard",
+                    "gloss": "Blackbeard accepted the pardon then returned to raiding → Spotswood suspected North Carolina took bribes",
+                    "children": [
+                      {
+                        "id": "ba_kt1_l2_s4_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Bribery and return · Ocracoke Inlet",
+                        "lessonIndex": 1,
+                        "stageIndex": 3,
+                        "searchTerm": "Blackbeard",
+                        "gloss": "Do not say the Royal Navy fleet wiped out Blackbeard alone — Governor Spotswood personally hired private sloops to send Maynard."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt1_l2_s4_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Ocracoke Inlet battle",
+                    "lessonIndex": 1,
+                    "stageIndex": 3,
+                    "searchTerm": "Blackbeard",
+                    "gloss": "Funded two shallow-draft sloops and a £100 bounty → killed him in deck combat"
+                  }
+                ]
+              },
+              {
+                "id": "ba_kt1_l2_s5",
+                "tier": 3,
+                "label": "Safer Waters & Stronger Imperial",
+                "dateChip": "1713–22",
+                "lessonIndex": 1,
+                "stageIndex": 4,
+                "searchTerm": "Public",
+                "gloss": "Safer Waters & Stronger Imperial Trade: Hangings in Boston, Williamsburg, and Charleston displayed bodies in iron chains — deterred future raiders",
+                "children": [
+                  {
+                    "id": "ba_kt1_l2_s5_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Public executions",
+                    "lessonIndex": 1,
+                    "stageIndex": 4,
+                    "searchTerm": "Blackbeard",
+                    "gloss": "Hangings in Boston, Williamsburg, and Charleston displayed bodies in iron chains → deterred future raiders",
+                    "children": [
+                      {
+                        "id": "ba_kt1_l2_s5_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Public executions · Boom and sharper",
+                        "lessonIndex": 1,
+                        "stageIndex": 4,
+                        "searchTerm": "Blackbeard",
+                        "gloss": "Avoid ending with piracy simply vanishing — link its defeat directly to lower insurance, booming trade, and tougher royal policing."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt1_l2_s5_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Boom and sharper lesson",
+                    "lessonIndex": 1,
+                    "stageIndex": 4,
+                    "searchTerm": "Blackbeard",
+                    "gloss": "Regular Royal Navy frigates guarded lanes from New England to Jamaica → yet colonists saw London would use non-jury courts and force for profit"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt1_l3",
+            "code": "1.3",
+            "tier": 2,
+            "label": "Slavery & Plantations",
             "dateChip": "1713–41",
             "lessonIndex": 2,
             "stageIndex": 0,
             "searchTerm": "Middle Passage",
-            "gloss": "KT 1.2: Transatlantic slave trade & ‘Atlantic trade triangle’; impact of slavery on tobacco & rice plantations; position of enslaved people within society & treatment of fugitives.",
+            "gloss": "KT 1.3: Transatlantic Slavery, Plantations & Colonial Society (1713–41): How did transatlantic slavery shape the colonial economy and society between 1713 and 1741?",
             "children": [
               {
-                "id": "kt1_2_s1",
+                "id": "ba_kt1_l3_s1",
                 "tier": 3,
-                "label": "Atlantic Trade Triangle & Middle Passage",
+                "label": "The ‘Atlantic Trade Triangle’",
                 "dateChip": "1713–41",
                 "lessonIndex": 2,
                 "stageIndex": 0,
-                "searchTerm": "triangle",
-                "gloss": "British cloth, iron, and guns bought West African captives forced across the Middle Passage to plantations.",
+                "searchTerm": "First",
+                "gloss": "The ‘Atlantic Trade Triangle’: Bristol and Liverpool ships carried cloth, iron, copper, and guns to West Africa — traded for kidnapped people",
                 "children": [
                   {
-                    "id": "kt1_2_s1_c1",
+                    "id": "ba_kt1_l3_s1_c1",
                     "tier": 4,
                     "tag": "Cause",
-                    "label": "Planters shifted to lifelong chattel labour",
+                    "label": "First Atlantic leg",
                     "lessonIndex": 2,
-                    "stageIndex": 1,
-                    "searchTerm": "chattel",
-                    "gloss": "Fewer English servants pushed Virginia tobacco and Carolina rice estates toward enslaved Africans’ Rice Coast skills.",
+                    "stageIndex": 0,
+                    "searchTerm": "Middle Passage",
+                    "gloss": "Bristol and Liverpool ships carried cloth, iron, copper, and guns to West Africa → traded for kidnapped people",
                     "children": [
                       {
-                        "id": "kt1_2_s1_m1",
+                        "id": "ba_kt1_l3_s1_m1",
                         "tier": 5,
                         "badge": "G8–9",
-                        "label": "1 in 7 died · 40% VA · 2:1 SC majority",
+                        "label": "First Atlantic leg · Profitable return",
                         "lessonIndex": 2,
-                        "stageIndex": 2,
-                        "searchTerm": "rice",
-                        "gloss": "Q3 Importance: Task-system swamp rice created a Black majority in South Carolina and deep white anxiety."
+                        "stageIndex": 0,
+                        "searchTerm": "Middle Passage",
+                        "gloss": "Never describe the Atlantic trade triangle purely as neutral business — centre the human suffering of the Middle Passage."
                       }
                     ]
+                  },
+                  {
+                    "id": "ba_kt1_l3_s1_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Profitable return leg",
+                    "lessonIndex": 2,
+                    "stageIndex": 0,
+                    "searchTerm": "Middle Passage",
+                    "gloss": "Captives chained below deck for six to ten weeks → sailed back loaded with sugar, tobacco, and rice"
                   }
                 ]
               },
               {
-                "id": "kt1_2_s2",
+                "id": "ba_kt1_l3_s2",
                 "tier": 3,
-                "label": "Slave Codes, Fugitives & Georgia Ban",
-                "dateChip": "1713–51",
+                "label": "Tobacco Plantations in the",
+                "dateChip": "1700",
                 "lessonIndex": 2,
-                "stageIndex": 3,
-                "searchTerm": "fugitives",
-                "gloss": "Harsh slave codes barred marriage, literacy, and court testimony; night patrols and bounties hunted fugitives.",
+                "stageIndex": 1,
+                "searchTerm": "Declining",
+                "gloss": "Tobacco Plantations in the Chesapeake: Rising English wages cut indentured migrant flow after 1700 — freed servants also demanded land",
                 "children": [
                   {
-                    "id": "kt1_2_s2_c1",
+                    "id": "ba_kt1_l3_s2_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Declining servants",
+                    "lessonIndex": 2,
+                    "stageIndex": 1,
+                    "searchTerm": "Middle Passage",
+                    "gloss": "Rising English wages cut indentured migrant flow after 1700 → freed servants also demanded land",
+                    "children": [
+                      {
+                        "id": "ba_kt1_l3_s2_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Declining servants · Chesapeake tobacco",
+                        "lessonIndex": 2,
+                        "stageIndex": 1,
+                        "searchTerm": "Middle Passage",
+                        "gloss": "Be exact about timing — Virginia relied heavily on indentured servants in the 1600s before rapidly shifting after 1700."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt1_l3_s2_c2",
                     "tier": 4,
                     "tag": "Result",
-                    "label": "Georgia’s 1735 ban collapsed under pressure",
+                    "label": "Chesapeake tobacco wealth",
+                    "lessonIndex": 2,
+                    "stageIndex": 1,
+                    "searchTerm": "Middle Passage",
+                    "gloss": "Planters passed lifelong enslaved status from mother to child → formed nearly forty per cent of Virginia by 1740"
+                  }
+                ]
+              },
+              {
+                "id": "ba_kt1_l3_s3",
+                "tier": 3,
+                "label": "Rice Plantations in South Carolina",
+                "dateChip": "1713–41",
+                "lessonIndex": 2,
+                "stageIndex": 2,
+                "searchTerm": "Rice",
+                "gloss": "Rice Plantations in South Carolina: Settlers lacked wet-swamp skills — bought captives from Sierra Leone and Senegal for tidal-dam knowledge",
+                "children": [
+                  {
+                    "id": "ba_kt1_l3_s3_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Rice Coast expertise",
+                    "lessonIndex": 2,
+                    "stageIndex": 2,
+                    "searchTerm": "Middle Passage",
+                    "gloss": "Settlers lacked wet-swamp skills → bought captives from Sierra Leone and Senegal for tidal-dam knowledge",
+                    "children": [
+                      {
+                        "id": "ba_kt1_l3_s3_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Rice Coast expertise · Black majority",
+                        "lessonIndex": 2,
+                        "stageIndex": 2,
+                        "searchTerm": "Middle Passage",
+                        "gloss": "Avoid claiming enslaved Africans were unskilled labourers — planters deliberately exploited West African rice-farming mastery."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt1_l3_s3_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Black majority anxiety",
+                    "lessonIndex": 2,
+                    "stageIndex": 2,
+                    "searchTerm": "Middle Passage",
+                    "gloss": "Daily quotas forced ditch-digging and hoeing in malaria swamps → fed deep fear"
+                  }
+                ]
+              },
+              {
+                "id": "ba_kt1_l3_s4",
+                "tier": 3,
+                "label": "Enslaved Status & Treatment of",
+                "dateChip": "1713–41",
+                "lessonIndex": 2,
+                "stageIndex": 3,
+                "searchTerm": "Stripped",
+                "gloss": "Enslaved Status & Treatment of Fugitives: Slave codes barred marriage, land ownership, literacy, and testifying against whites — erased legal protection",
+                "children": [
+                  {
+                    "id": "ba_kt1_l3_s4_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Stripped legal rights",
+                    "lessonIndex": 2,
+                    "stageIndex": 3,
+                    "searchTerm": "Middle Passage",
+                    "gloss": "Slave codes barred marriage, land ownership, literacy, and testifying against whites → erased legal protection",
+                    "children": [
+                      {
+                        "id": "ba_kt1_l3_s4_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Stripped legal rights · Fugitive",
+                        "lessonIndex": 2,
+                        "stageIndex": 3,
+                        "searchTerm": "Middle Passage",
+                        "gloss": "Do not suggest harsh laws ended escapes — runaway notices in colonial newspapers prove fugitives resisted continually."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt1_l3_s4_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Fugitive punishments",
+                    "lessonIndex": 2,
+                    "stageIndex": 3,
+                    "searchTerm": "Middle Passage",
+                    "gloss": "Estate debts or planter deaths triggered public auctions → whippings, collars, or West Indies sale"
+                  }
+                ]
+              },
+              {
+                "id": "ba_kt1_l3_s5",
+                "tier": 3,
+                "label": "Georgia’s 1735 Ban & Colonial",
+                "dateChip": "1735",
+                "lessonIndex": 2,
+                "stageIndex": 4,
+                "searchTerm": "Georgia’s",
+                "gloss": "Georgia’s 1735 Ban & Colonial Contrasts: James Oglethorpe wanted small white farms as a buffer near Spain — trustees banned slavery in 1735",
+                "children": [
+                  {
+                    "id": "ba_kt1_l3_s5_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Georgia’s 1735 ban",
                     "lessonIndex": 2,
                     "stageIndex": 4,
-                    "searchTerm": "Malcontents",
-                    "gloss": "Oglethorpe banned slavery near Spanish Florida, but Malcontents forced Parliament to overturn the ban in 1751."
+                    "searchTerm": "Middle Passage",
+                    "gloss": "James Oglethorpe wanted small white farms as a buffer near Spain → trustees banned slavery in 1735",
+                    "children": [
+                      {
+                        "id": "ba_kt1_l3_s5_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Georgia’s 1735 ban · Ban repealed in",
+                        "lessonIndex": 2,
+                        "stageIndex": 4,
+                        "searchTerm": "Middle Passage",
+                        "gloss": "Distinguish Georgia’s 1733 founding from its 1735 ban and 1751 repeal — never claim Georgia never permitted slavery."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt1_l3_s5_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Ban repealed in 1751",
+                    "lessonIndex": 2,
+                    "stageIndex": 4,
+                    "searchTerm": "Middle Passage",
+                    "gloss": "Settlers struggled in swamps beside rich Carolina rice estates → slavery anchored every colony by mid-century"
                   }
                 ]
               }
             ]
           },
           {
-            "id": "kt1_3",
-            "code": "1.3",
+            "id": "kt1_l4",
+            "code": "1.4",
             "tier": 2,
-            "label": "Revolts, Smuggling & Fur Trade",
-            "dateChip": "1733–41",
+            "label": "Stono & New York Trials",
+            "dateChip": "1738–41",
             "lessonIndex": 3,
             "stageIndex": 0,
-            "searchTerm": "Molasses",
-            "gloss": "KT 1.3: Slave revolts in the Carolinas: Stono Rebellion (1739); Spain’s decision to protect runaways in Florida; New York Conspiracy (1741); Smuggling, attempts to collect customs revenue & to control the fur trade.",
+            "searchTerm": "Stono",
+            "gloss": "KT 1.4: Resistance & Fear: Stono (1739) & New York (1741): How did the Stono Rebellion and New York Conspiracy reshape colonial control between 1739 and 1741?",
             "children": [
               {
-                "id": "kt1_3_s1",
+                "id": "ba_kt1_l4_s1",
                 "tier": 3,
-                "label": "Fort Mose & Stono Rebellion",
-                "dateChip": "1738–40",
+                "label": "Spanish Florida & Fort Mose",
+                "dateChip": "1738–41",
                 "lessonIndex": 3,
-                "stageIndex": 1,
-                "searchTerm": "Fort Mose",
-                "gloss": "Spain opened Fort Mose under Francisco Menéndez (1738); Jemmy led enslaved fighters south toward Florida on 9 September 1739.",
+                "stageIndex": 0,
+                "searchTerm": "Spanish",
+                "gloss": "Spanish Florida & Fort Mose Sanctuary: Spain offered freedom and land to runaways converting to Catholicism — aimed to weaken Carolina’s economy",
                 "children": [
                   {
-                    "id": "kt1_3_s1_c1",
+                    "id": "ba_kt1_l4_s1_c1",
                     "tier": 4,
                     "tag": "Cause",
-                    "label": "Spanish sanctuary drew armed Carolina march",
+                    "label": "Spanish sanctuary decree",
                     "lessonIndex": 3,
                     "stageIndex": 0,
-                    "searchTerm": "Menéndez",
-                    "gloss": "Roughly 80–100 rebels marched shouting “Liberty!” before militia killed dozens and hanged survivors.",
+                    "searchTerm": "Stono",
+                    "gloss": "Spain offered freedom and land to runaways converting to Catholicism → aimed to weaken Carolina’s economy",
                     "children": [
                       {
-                        "id": "kt1_3_s1_m1",
+                        "id": "ba_kt1_l4_s1_m1",
                         "tier": 5,
                         "badge": "G8–9",
-                        "label": "Negro Act (1740) · drums & literacy banned",
+                        "label": "Spanish sanctuary decree · Francisco",
                         "lessonIndex": 3,
-                        "stageIndex": 2,
-                        "searchTerm": "Negro Act",
-                        "gloss": "Q1 Consequence: The 1740 Negro Act shaped southern slave policing for over a century."
+                        "stageIndex": 0,
+                        "searchTerm": "Stono",
+                        "gloss": "Never claim Spain freed runaways purely out of kindness — shelter was a sharp military tactic weakening rival Britain."
                       }
                     ]
+                  },
+                  {
+                    "id": "ba_kt1_l4_s1_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Francisco Menéndez",
+                    "lessonIndex": 3,
+                    "stageIndex": 0,
+                    "searchTerm": "Stono",
+                    "gloss": "Opened in 1738 north of St. Augustine → inspired escape attempts 200 miles north"
                   }
                 ]
               },
               {
-                "id": "kt1_3_s2",
+                "id": "ba_kt1_l4_s2",
                 "tier": 3,
-                "label": "New York Conspiracy Trials",
+                "label": "The Stono Rebellion (September 1739)",
+                "dateChip": "1739",
+                "lessonIndex": 3,
+                "stageIndex": 1,
+                "searchTerm": "Kongolese",
+                "gloss": "The Stono Rebellion (September 1739): On 9 September 1739, literate leader Jemmy gathered twenty fighters by the Stono River — knew guns and drums",
+                "children": [
+                  {
+                    "id": "ba_kt1_l4_s2_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Kongolese leadership",
+                    "lessonIndex": 3,
+                    "stageIndex": 1,
+                    "searchTerm": "Stono",
+                    "gloss": "On 9 September 1739, literate leader Jemmy gathered twenty fighters by the Stono River → knew guns and drums",
+                    "children": [
+                      {
+                        "id": "ba_kt1_l4_s2_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Kongolese leadership · Militia",
+                        "lessonIndex": 3,
+                        "stageIndex": 1,
+                        "searchTerm": "Stono",
+                        "gloss": "Avoid calling Stono a spontaneous riot — Kongolese military training, Sunday timing, and Florida’s direction prove careful planning."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt1_l4_s2_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Militia suppression",
+                    "lessonIndex": 3,
+                    "stageIndex": 1,
+                    "searchTerm": "Stono",
+                    "gloss": "Raided Hutchinson’s store and marched south shouting Liberty → surrounded rebels, killed dozens, hanged survivors"
+                  }
+                ]
+              },
+              {
+                "id": "ba_kt1_l4_s3",
+                "tier": 3,
+                "label": "The Negro Act (1740) & Tighter",
+                "dateChip": "1740",
+                "lessonIndex": 3,
+                "stageIndex": 2,
+                "searchTerm": "Heavy",
+                "gloss": "The Negro Act (1740) & Tighter Control: More than twenty whites and forty rebels died — shattered planters’ illusion of plantation safety",
+                "children": [
+                  {
+                    "id": "ba_kt1_l4_s3_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Heavy death toll",
+                    "lessonIndex": 3,
+                    "stageIndex": 2,
+                    "searchTerm": "Stono",
+                    "gloss": "More than twenty whites and forty rebels died → shattered planters’ illusion of plantation safety",
+                    "children": [
+                      {
+                        "id": "ba_kt1_l4_s3_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Heavy death toll · Ten-year import tax",
+                        "lessonIndex": 3,
+                        "stageIndex": 2,
+                        "searchTerm": "Stono",
+                        "gloss": "Do not say the Negro Act ended slavery — it tightened surveillance while leaving lifelong enslavement fully intact."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt1_l4_s3_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Ten-year import tax",
+                    "lessonIndex": 3,
+                    "stageIndex": 2,
+                    "searchTerm": "Stono",
+                    "gloss": "Banned growing food, group meetings, earning money, drums, and literacy → never ended slavery"
+                  }
+                ]
+              },
+              {
+                "id": "ba_kt1_l4_s4",
+                "tier": 3,
+                "label": "The New York Conspiracy (1741)",
                 "dateChip": "1741",
                 "lessonIndex": 3,
                 "stageIndex": 3,
-                "searchTerm": "Mary Burton",
-                "gloss": "Ten fires including Fort George sparked panic; witness Mary Burton accused enslaved Africans, John Hughson, and John Ury.",
+                "searchTerm": "Fort",
+                "gloss": "The New York Conspiracy (1741): After a harsh winter, ten fires hit New York in March–April 1741 — burned governor’s Fort George house",
                 "children": [
                   {
-                    "id": "kt1_3_s2_c1",
+                    "id": "ba_kt1_l4_s4_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Fort George fires",
+                    "lessonIndex": 3,
+                    "stageIndex": 3,
+                    "searchTerm": "Stono",
+                    "gloss": "After a harsh winter, ten fires hit New York in March–April 1741 → burned governor’s Fort George house",
+                    "children": [
+                      {
+                        "id": "ba_kt1_l4_s4_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Fort George fires · Widening accusations",
+                        "lessonIndex": 3,
+                        "stageIndex": 3,
+                        "searchTerm": "Stono",
+                        "gloss": "Always separate Stono’s real armed march from New York’s courtroom panic driven by pressured witness testimony."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt1_l4_s4_c2",
                     "tier": 4,
                     "tag": "Result",
-                    "label": "34 executed, 70 banished on coerced claims",
+                    "label": "Widening accusations",
                     "lessonIndex": 3,
-                    "stageIndex": 4,
-                    "searchTerm": "Horsmanden",
-                    "gloss": "Judge Horsmanden halted trials in August 1741 once Burton began naming wealthy elites."
+                    "stageIndex": 3,
+                    "searchTerm": "Stono",
+                    "gloss": "Sixteen-year-old servant faced jail → fed Stono fear"
                   }
                 ]
               },
               {
-                "id": "kt1_3_s3",
+                "id": "ba_kt1_l4_s5",
                 "tier": 3,
-                "label": "Molasses Smuggling & Fur Diplomacy",
-                "dateChip": "1713–41",
-                "lessonIndex": 4,
-                "stageIndex": 1,
-                "searchTerm": "smuggling",
-                "gloss": "Under salutary neglect, merchants dodged the 1733 Molasses Act while customs cost £7,000 to collect £2,000.",
+                "label": "Trials, Executions & Fragile",
+                "dateChip": "1738–41",
+                "lessonIndex": 3,
+                "stageIndex": 4,
+                "searchTerm": "John",
+                "gloss": "Trials, Executions & Fragile Security: When Burton hinted Catholic spies backed the fires, prosecutors charged teacher John Ury as a Spanish priest",
                 "children": [
                   {
-                    "id": "kt1_3_s3_c1",
+                    "id": "ba_kt1_l4_s5_c1",
                     "tier": 4,
-                    "tag": "Result",
-                    "label": "Britain struggled to police furs & customs",
-                    "lessonIndex": 4,
-                    "stageIndex": 3,
-                    "searchTerm": "Haudenosaunee",
-                    "gloss": "Haudenosaunee and Cherokee traded furs with both Britain and France to protect their independence.",
+                    "tag": "Cause",
+                    "label": "John Ury arrested",
+                    "lessonIndex": 3,
+                    "stageIndex": 4,
+                    "searchTerm": "Stono",
+                    "gloss": "When Burton hinted Catholic spies backed the fires, prosecutors charged teacher John Ury as a Spanish priest",
                     "children": [
                       {
-                        "id": "kt1_3_s3_m1",
+                        "id": "ba_kt1_l4_s5_m1",
                         "tier": 5,
                         "badge": "G8–9",
-                        "label": "£2k vs £7k · coureurs de bois · Ohio rivalry",
-                        "lessonIndex": 4,
-                        "stageIndex": 2,
-                        "searchTerm": "customs revenue",
-                        "gloss": "Q3 Importance: Chronic revenue losses primed London for tougher 1760s taxation."
+                        "label": "John Ury arrested · Abrupt August",
+                        "lessonIndex": 3,
+                        "stageIndex": 4,
+                        "searchTerm": "Stono",
+                        "gloss": "Never state the 1741 conspiracy as proven fact — historians still question whether anything existed beyond theft and arson."
                       }
                     ]
+                  },
+                  {
+                    "id": "ba_kt1_l4_s5_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Abrupt August collapse",
+                    "lessonIndex": 3,
+                    "stageIndex": 4,
+                    "searchTerm": "Stono",
+                    "gloss": "Judge Daniel Horsmanden oversaw execution of thirty Black men and four whites → historians debate if any grand plot existed"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt1_l5",
+            "code": "1.5",
+            "tier": 2,
+            "label": "Smuggling & Fur Trade",
+            "dateChip": "1713–41",
+            "lessonIndex": 4,
+            "stageIndex": 0,
+            "searchTerm": "Molasses",
+            "gloss": "KT 1.5: Smuggling, Customs Revenue & the Fur Trade (1713–41): Why did Britain struggle to control colonial smuggling, customs revenue, and the fur trade by 1741?",
+            "children": [
+              {
+                "id": "ba_kt1_l5_s1",
+                "tier": 3,
+                "label": "Mercantilism & the Navigation Acts",
+                "dateChip": "1713–41",
+                "lessonIndex": 4,
+                "stageIndex": 0,
+                "searchTerm": "Mercantilism",
+                "gloss": "Mercantilism & the Navigation Acts: Colonies existed to enrich Britain — Navigation Acts kept tobacco and sugar on British ships",
+                "children": [
+                  {
+                    "id": "ba_kt1_l5_s1_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Mercantilism theory",
+                    "lessonIndex": 4,
+                    "stageIndex": 0,
+                    "searchTerm": "Molasses",
+                    "gloss": "Colonies existed to enrich Britain → Navigation Acts kept tobacco and sugar on British ships",
+                    "children": [
+                      {
+                        "id": "ba_kt1_l5_s1_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Mercantilism theory · Salutary neglect",
+                        "lessonIndex": 4,
+                        "stageIndex": 0,
+                        "searchTerm": "Molasses",
+                        "gloss": "Do not confuse salutary neglect with total freedom — Navigation Acts remained law, just weakly enforced."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt1_l5_s1_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Salutary neglect",
+                    "lessonIndex": 4,
+                    "stageIndex": 0,
+                    "searchTerm": "Molasses",
+                    "gloss": "Colonists had to buy manufactured cloth, glass, and tools straight from Britain → trained merchants to resist strict rules"
+                  }
+                ]
+              },
+              {
+                "id": "ba_kt1_l5_s2",
+                "tier": 3,
+                "label": "The Molasses Act (1733) & Rum",
+                "dateChip": "1733",
+                "lessonIndex": 4,
+                "stageIndex": 1,
+                "searchTerm": "Sixpence",
+                "gloss": "The Molasses Act (1733) & Rum Smuggling: Parliament passed the 1733 Molasses Act to protect British West Indies planters — slapped 6d per gallon",
+                "children": [
+                  {
+                    "id": "ba_kt1_l5_s2_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Sixpence foreign tax",
+                    "lessonIndex": 4,
+                    "stageIndex": 1,
+                    "searchTerm": "Molasses",
+                    "gloss": "Parliament passed the 1733 Molasses Act to protect British West Indies planters → slapped 6d per gallon",
+                    "children": [
+                      {
+                        "id": "ba_kt1_l5_s2_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Sixpence foreign tax · Sympathetic",
+                        "lessonIndex": 4,
+                        "stageIndex": 1,
+                        "searchTerm": "Molasses",
+                        "gloss": "Remember the 1733 tax aimed to protect British sugar islands rather than raise major cash for London."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt1_l5_s2_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Sympathetic local juries",
+                    "lessonIndex": 4,
+                    "stageIndex": 1,
+                    "searchTerm": "Molasses",
+                    "gloss": "Northern rum distillers slipped French and Dutch molasses into quiet coves → turned the Act into a dead letter"
+                  }
+                ]
+              },
+              {
+                "id": "ba_kt1_l5_s3",
+                "tier": 3,
+                "label": "Attempts to Collect Customs Revenue",
+                "dateChip": "1713–41",
+                "lessonIndex": 4,
+                "stageIndex": 2,
+                "searchTerm": "Corrupt",
+                "gloss": "Attempts to Collect Customs Revenue: Modest pay fostered routine bribes — many officials stayed in England hiring cheap colonial deputies",
+                "children": [
+                  {
+                    "id": "ba_kt1_l5_s3_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Corrupt deputy system",
+                    "lessonIndex": 4,
+                    "stageIndex": 2,
+                    "searchTerm": "Molasses",
+                    "gloss": "Modest pay fostered routine bribes → many officials stayed in England hiring cheap colonial deputies",
+                    "children": [
+                      {
+                        "id": "ba_kt1_l5_s3_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Corrupt deputy system · Heavy net loss",
+                        "lessonIndex": 4,
+                        "stageIndex": 2,
+                        "searchTerm": "Molasses",
+                        "gloss": "Contrast the £2,000 collected with the £7,000 spent — that exact gap explains why Britain overhauled customs in 1764."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt1_l5_s3_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Heavy net loss",
+                    "lessonIndex": 4,
+                    "stageIndex": 2,
+                    "searchTerm": "Molasses",
+                    "gloss": "Even honest collectors faced furious mobs and protective local courts → pushed tougher 1760s taxes"
+                  }
+                ]
+              },
+              {
+                "id": "ba_kt1_l5_s4",
+                "tier": 3,
+                "label": "Controlling the Fur & Deerskin Trade",
+                "dateChip": "1713–41",
+                "lessonIndex": 4,
+                "stageIndex": 3,
+                "searchTerm": "Beavers",
+                "gloss": "Controlling the Fur & Deerskin Trade: Northern beaver pelts fed London hatters while Charleston exported hundreds of thousands of deerskins",
+                "children": [
+                  {
+                    "id": "ba_kt1_l5_s4_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Beavers and deerskins",
+                    "lessonIndex": 4,
+                    "stageIndex": 3,
+                    "searchTerm": "Molasses",
+                    "gloss": "Northern beaver pelts fed London hatters while Charleston exported hundreds of thousands of deerskins",
+                    "children": [
+                      {
+                        "id": "ba_kt1_l5_s4_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Beavers and deerskins · French forest",
+                        "lessonIndex": 4,
+                        "stageIndex": 3,
+                        "searchTerm": "Molasses",
+                        "gloss": "Avoid viewing the fur trade as purely economic — gifts, marriages, and honour made it core frontier diplomacy."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt1_l5_s4_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "French forest rivals",
+                    "lessonIndex": 4,
+                    "stageIndex": 3,
+                    "searchTerm": "Molasses",
+                    "gloss": "Dishonest traders ignored Britain’s exchange rules and sold cheap rum → turned trade into imperial rivalry"
+                  }
+                ]
+              },
+              {
+                "id": "ba_kt1_l5_s5",
+                "tier": 3,
+                "label": "Indigenous Diplomacy & Rising",
+                "dateChip": "1713–41",
+                "lessonIndex": 4,
+                "stageIndex": 4,
+                "searchTerm": "Strategic",
+                "gloss": "Indigenous Diplomacy & Rising Friction: Haudenosaunee and Cherokee played Britain against France — kept guns, blankets, and respect high",
+                "children": [
+                  {
+                    "id": "ba_kt1_l5_s5_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Strategic balance",
+                    "lessonIndex": 4,
+                    "stageIndex": 4,
+                    "searchTerm": "Molasses",
+                    "gloss": "Haudenosaunee and Cherokee played Britain against France → kept guns, blankets, and respect high",
+                    "children": [
+                      {
+                        "id": "ba_kt1_l5_s5_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Strategic balance · Frayed by 1741",
+                        "lessonIndex": 4,
+                        "stageIndex": 4,
+                        "searchTerm": "Molasses",
+                        "gloss": "Never portray Indigenous nations as passive victims in 1741 — they skillfully exploited imperial rivalry to stay independent."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt1_l5_s5_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Frayed by 1741",
+                    "lessonIndex": 4,
+                    "stageIndex": 4,
+                    "searchTerm": "Molasses",
+                    "gloss": "Competing empires prevented either power dominating Indigenous homelands"
                   }
                 ]
               }
@@ -318,231 +1210,1398 @@
         "gloss": "Key topic 2: A disrupted society, 1742–64 — Religious revivals (incl. the Great Awakening & revivalist preachers); The Enlightenment: the emphasis on education; the growth of newspapers & public libraries; Significance: Benjamin Franklin as a writer, philanthropist & intellectual; Relations with the French & with Indigenous peoples during & after King George’s War (1744–48); The French & Indian War (1754–63) in North America & Wolfe in Canada; Significance: Treaty of Paris (1763) & the Proclamation Act (1763); Impact of the war on American colonists’ relations with Britain; Opposition to the Sugar Act (1764); Relations with Indigenous peoples (incl. Pontiac’s Rebellion (1763–64); The Paxton Boys: their actions & impact.",
         "children": [
           {
-            "id": "kt2_1",
+            "id": "kt2_l6",
             "code": "2.1",
             "tier": 2,
-            "label": "Awakening & Enlightenment",
-            "dateChip": "1734–64",
+            "label": "The Great Awakening",
+            "dateChip": "1734–45",
             "lessonIndex": 5,
             "stageIndex": 0,
             "searchTerm": "Whitefield",
-            "gloss": "KT 2.1: Religious revivals (Great Awakening & revivalist preachers); Enlightenment emphasis on education, newspapers & public libraries; Benjamin Franklin as writer, philanthropist & intellectual.",
+            "gloss": "KT 2.1: Religious Revivals & the Great Awakening (1730s–40s): How did the Great Awakening and revivalist preachers disrupt colonial society in the 1730s–40s?",
             "children": [
               {
-                "id": "kt2_1_s1",
+                "id": "ba_kt2_l6_s1",
                 "tier": 3,
-                "label": "Edwards, Whitefield & New Lights",
+                "label": "Colonial Churches Before the Revival",
                 "dateChip": "1734–45",
                 "lessonIndex": 5,
-                "stageIndex": 2,
-                "searchTerm": "Great Awakening",
-                "gloss": "Jonathan Edwards and George Whitefield preached emotional ‘new birth’ outdoors to crowds of 20,000.",
+                "stageIndex": 0,
+                "searchTerm": "Formal",
+                "gloss": "Colonial Churches Before the Revival: Congregationalists in New England and Anglicans in the South read stiff notes for wealthy pew-holders",
                 "children": [
                   {
-                    "id": "kt2_1_s1_c1",
+                    "id": "ba_kt2_l6_s1_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Formal established churches",
+                    "lessonIndex": 5,
+                    "stageIndex": 0,
+                    "searchTerm": "Whitefield",
+                    "gloss": "Congregationalists in New England and Anglicans in the South read stiff notes for wealthy pew-holders",
+                    "children": [
+                      {
+                        "id": "ba_kt2_l6_s1_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Formal established churches · Hunger",
+                        "lessonIndex": 5,
+                        "stageIndex": 0,
+                        "searchTerm": "Whitefield",
+                        "gloss": "Remember early colonists were not irreligious — many simply felt alienated from stiff, wealth-focused official pulpits."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt2_l6_s1_c2",
                     "tier": 4,
                     "tag": "Result",
-                    "label": "First shared culture eroded elite deference",
+                    "label": "Hunger for revival",
+                    "lessonIndex": 5,
+                    "stageIndex": 0,
+                    "searchTerm": "Whitefield",
+                    "gloss": "Frontier families faced twenty-mile muddy rides to cold formal services → ordinary colonists craved warm personal faith"
+                  }
+                ]
+              },
+              {
+                "id": "ba_kt2_l6_s2",
+                "tier": 3,
+                "label": "Jonathan Edwards & the First Sparks",
+                "dateChip": "1734",
+                "lessonIndex": 5,
+                "stageIndex": 1,
+                "searchTerm": "Northampton",
+                "gloss": "Jonathan Edwards & the First Sparks: Jonathan Edwards led emotional western Massachusetts conversions starting in 1734 — broke calm routines",
+                "children": [
+                  {
+                    "id": "ba_kt2_l6_s2_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Northampton sparks",
+                    "lessonIndex": 5,
+                    "stageIndex": 1,
+                    "searchTerm": "Whitefield",
+                    "gloss": "Jonathan Edwards led emotional western Massachusetts conversions starting in 1734 → broke calm routines",
+                    "children": [
+                      {
+                        "id": "ba_kt2_l6_s2_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Northampton sparks · Personal new birth",
+                        "lessonIndex": 5,
+                        "stageIndex": 1,
+                        "searchTerm": "Whitefield",
+                        "gloss": "Do not mix up Edwards and Whitefield — Edwards sparked regional Massachusetts revivals first, before Whitefield toured everywhere."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt2_l6_s2_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Personal new birth",
+                    "lessonIndex": 5,
+                    "stageIndex": 1,
+                    "searchTerm": "Whitefield",
+                    "gloss": "Warned sinners hung like a fragile thread over hellfire"
+                  }
+                ]
+              },
+              {
+                "id": "ba_kt2_l6_s3",
+                "tier": 3,
+                "label": "George Whitefield & Travelling",
+                "dateChip": "1739",
+                "lessonIndex": 5,
+                "stageIndex": 2,
+                "searchTerm": "Outdoor",
+                "gloss": "George Whitefield & Travelling Preachers: George Whitefield arrived in 1739 with a booming voice — preached outdoors to 20,000 in fields",
+                "children": [
+                  {
+                    "id": "ba_kt2_l6_s3_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Outdoor megacrowds",
+                    "lessonIndex": 5,
+                    "stageIndex": 2,
+                    "searchTerm": "Whitefield",
+                    "gloss": "George Whitefield arrived in 1739 with a booming voice → preached outdoors to 20,000 in fields",
+                    "children": [
+                      {
+                        "id": "ba_kt2_l6_s3_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Outdoor megacrowds · Equal souls message",
+                        "lessonIndex": 5,
+                        "stageIndex": 2,
+                        "searchTerm": "Whitefield",
+                        "gloss": "Note that Benjamin Franklin admired Whitefield’s oratorical power even though Franklin stayed sceptical of strict doctrine."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt2_l6_s3_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Equal souls message",
+                    "lessonIndex": 5,
+                    "stageIndex": 2,
+                    "searchTerm": "Whitefield",
+                    "gloss": "Inspired hundreds of revivalist preachers riding town to town without scripts → first shared event"
+                  }
+                ]
+              },
+              {
+                "id": "ba_kt2_l6_s4",
+                "tier": 3,
+                "label": "Old Lights vs. New Lights",
+                "dateChip": "1734–45",
+                "lessonIndex": 5,
+                "stageIndex": 3,
+                "searchTerm": "Old",
+                "gloss": "Old Lights vs. New Lights: Traditional Old Lights slammed hysteria and untrained clergy — New Lights blasted sleepy salaried ministers",
+                "children": [
+                  {
+                    "id": "ba_kt2_l6_s4_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Old vs New Lights",
                     "lessonIndex": 5,
                     "stageIndex": 3,
-                    "searchTerm": "New Lights",
-                    "gloss": "Old Lights vs New Lights split churches and founded Princeton, Brown, Rutgers, and Dartmouth.",
+                    "searchTerm": "Whitefield",
+                    "gloss": "Traditional Old Lights slammed hysteria and untrained clergy → New Lights blasted sleepy salaried ministers",
                     "children": [
                       {
-                        "id": "kt2_1_s1_m1",
+                        "id": "ba_kt2_l6_s4_m1",
                         "tier": 5,
                         "badge": "G8–9",
-                        "label": "7 tours · equality before God · questioning",
+                        "label": "Old vs New Lights · New Light colleges",
                         "lessonIndex": 5,
-                        "stageIndex": 4,
-                        "searchTerm": "deference",
-                        "gloss": "Q3 Importance: Challenging church leaders in the 1740s normalised questioning political rulers later."
+                        "stageIndex": 3,
+                        "searchTerm": "Whitefield",
+                        "gloss": "Always match the labels accurately — Old Lights defended traditional order; New Lights embraced emotional revivalism."
                       }
                     ]
-                  }
-                ]
-              },
-              {
-                "id": "kt2_1_s2",
-                "tier": 3,
-                "label": "Print Culture & Benjamin Franklin",
-                "dateChip": "1723–63",
-                "lessonIndex": 6,
-                "stageIndex": 2,
-                "searchTerm": "Franklin",
-                "gloss": "Lockean reason spread via 25+ newspapers, 9 colleges, and lending libraries led by writer, philanthropist, and scientist Franklin.",
-                "children": [
+                  },
                   {
-                    "id": "kt2_1_s2_c1",
-                    "tier": 4,
-                    "tag": "Cause",
-                    "label": "Libraries, Gazette & Poor Richard spread reason",
-                    "lessonIndex": 6,
-                    "stageIndex": 3,
-                    "searchTerm": "Library Company",
-                    "gloss": "Founded Library Company (1731), fire company (1736), Pennsylvania Hospital (1751), and lightning rod (1752).",
-                    "children": [
-                      {
-                        "id": "kt2_1_s2_m1",
-                        "tier": 5,
-                        "badge": "G8–9",
-                        "label": "Join, or Die · Albany Plan (1754)",
-                        "lessonIndex": 6,
-                        "stageIndex": 4,
-                        "searchTerm": "Albany Plan",
-                        "gloss": "Q2 Narrative: Franklin’s united defence plan failed in 1754 yet gifted revolutionaries a potent emblem."
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "id": "kt2_2",
-            "code": "2.2",
-            "tier": 2,
-            "label": "Imperial Wars & Quebec",
-            "dateChip": "1744–63",
-            "lessonIndex": 7,
-            "stageIndex": 0,
-            "searchTerm": "Quebec",
-            "gloss": "KT 2.2: King George’s War (1744–48); French & Indian War (1754–63) & Wolfe in Canada; Treaty of Paris (1763) & Proclamation Act (1763).",
-            "children": [
-              {
-                "id": "kt2_2_s1",
-                "tier": 3,
-                "label": "Louisbourg, Fort Necessity & Braddock",
-                "dateChip": "1744–57",
-                "lessonIndex": 7,
-                "stageIndex": 0,
-                "searchTerm": "Braddock",
-                "gloss": "Returning Louisbourg (1748) angered colonists; Washington’s 1754 surrender and Braddock’s 1755 defeat shocked Britain.",
-                "children": [
-                  {
-                    "id": "kt2_2_s1_c1",
-                    "tier": 4,
-                    "tag": "Cause",
-                    "label": "Ohio Valley forts pulled Britain into war",
-                    "lessonIndex": 7,
-                    "stageIndex": 1,
-                    "searchTerm": "Fort Duquesne",
-                    "gloss": "Indigenous nations initially backed France against land-hungry colonial settlers; Fort William Henry fell in 1757."
-                  }
-                ]
-              },
-              {
-                "id": "kt2_2_s2",
-                "tier": 3,
-                "label": "Pitt, Easton, Wolfe & Treaty of Paris",
-                "dateChip": "1758–63",
-                "lessonIndex": 8,
-                "stageIndex": 2,
-                "searchTerm": "Wolfe",
-                "gloss": "Pitt funded colonial troops and the Treaty of Easton (1758); Wolfe won Quebec (1759) before the Treaty of Paris (1763).",
-                "children": [
-                  {
-                    "id": "kt2_2_s2_c1",
+                    "id": "ba_kt2_l6_s4_c2",
                     "tier": 4,
                     "tag": "Result",
-                    "label": "Britain gained Canada & Florida, lost £130m",
-                    "lessonIndex": 8,
+                    "label": "New Light colleges",
+                    "lessonIndex": 5,
                     "stageIndex": 3,
-                    "searchTerm": "Treaty of Paris",
-                    "gloss": "France’s departure removed colonial fear of raids while burying London under huge national debt.",
+                    "searchTerm": "Whitefield",
+                    "gloss": "Congregations split down the middle across New England and Middle Colonies → expanded learning beyond Harvard and Yale"
+                  }
+                ]
+              },
+              {
+                "id": "ba_kt2_l6_s5",
+                "tier": 3,
+                "label": "Challenging Authority Across",
+                "dateChip": "1734–45",
+                "lessonIndex": 5,
+                "stageIndex": 4,
+                "searchTerm": "Weakened",
+                "gloss": "Challenging Authority Across Colonies: Urging ordinary people to judge their own ministers eroded blind obedience to traditional elites",
+                "children": [
+                  {
+                    "id": "ba_kt2_l6_s5_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Weakened deference",
+                    "lessonIndex": 5,
+                    "stageIndex": 4,
+                    "searchTerm": "Whitefield",
+                    "gloss": "Urging ordinary people to judge their own ministers eroded blind obedience to traditional elites",
                     "children": [
                       {
-                        "id": "kt2_2_s2_m1",
+                        "id": "ba_kt2_l6_s5_m1",
                         "tier": 5,
                         "badge": "G8–9",
-                        "label": "Plains of Abraham · £130m debt · Easton broken",
-                        "lessonIndex": 8,
+                        "label": "Weakened deference · Bridge to politics",
+                        "lessonIndex": 5,
                         "stageIndex": 4,
-                        "searchTerm": "Plains of Abraham",
-                        "gloss": "Q3 Importance: Total victory created both the debt and the frontier crisis that sparked revolution."
+                        "searchTerm": "Whitefield",
+                        "gloss": "Avoid claiming the Great Awakening immediately demanded independence — it reshaped habits of authority decades beforehand."
                       }
                     ]
+                  },
+                  {
+                    "id": "ba_kt2_l6_s5_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Bridge to politics",
+                    "lessonIndex": 5,
+                    "stageIndex": 4,
+                    "searchTerm": "Whitefield",
+                    "gloss": "Whitefield’s seven tours created the first shared cultural movement from Georgia to Maine"
                   }
                 ]
               }
             ]
           },
           {
-            "id": "kt2_3",
+            "id": "kt2_l7",
+            "code": "2.2",
+            "tier": 2,
+            "label": "Enlightenment & Franklin",
+            "dateChip": "1723–63",
+            "lessonIndex": 6,
+            "stageIndex": 0,
+            "searchTerm": "Franklin",
+            "gloss": "KT 2.2: The Enlightenment & Benjamin Franklin (1742–64): How significant were the Enlightenment and Benjamin Franklin for colonial society?",
+            "children": [
+              {
+                "id": "ba_kt2_l7_s1",
+                "tier": 3,
+                "label": "The Enlightenment Reaches America",
+                "dateChip": "1723–63",
+                "lessonIndex": 6,
+                "stageIndex": 0,
+                "searchTerm": "Reason",
+                "gloss": "The Enlightenment Reaches America: Locke and Newton taught natural laws uncovered by experiment and reason — weakened superstition",
+                "children": [
+                  {
+                    "id": "ba_kt2_l7_s1_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Reason over blind faith",
+                    "lessonIndex": 6,
+                    "stageIndex": 0,
+                    "searchTerm": "Franklin",
+                    "gloss": "Locke and Newton taught natural laws uncovered by experiment and reason → weakened superstition",
+                    "children": [
+                      {
+                        "id": "ba_kt2_l7_s1_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Reason over blind faith · Right to",
+                        "lessonIndex": 6,
+                        "stageIndex": 0,
+                        "searchTerm": "Franklin",
+                        "gloss": "Don’t treat Enlightenment and Awakening as enemies only — both weakened blind obedience to distant rulers."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt2_l7_s1_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Right to resist",
+                    "lessonIndex": 6,
+                    "stageIndex": 0,
+                    "searchTerm": "Franklin",
+                    "gloss": "Claimed governments existed only to protect life, liberty, and property → trained a generation of lawyers and planters"
+                  }
+                ]
+              },
+              {
+                "id": "ba_kt2_l7_s2",
+                "tier": 3,
+                "label": "Education, Newspapers & Public",
+                "dateChip": "1763",
+                "lessonIndex": 6,
+                "stageIndex": 1,
+                "searchTerm": "High",
+                "gloss": "Education, Newspapers & Public Libraries: New England topped world literacy rates — nine colleges by 1763 taught science, maths, and law",
+                "children": [
+                  {
+                    "id": "ba_kt2_l7_s2_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "High literacy & colleges",
+                    "lessonIndex": 6,
+                    "stageIndex": 1,
+                    "searchTerm": "Franklin",
+                    "gloss": "New England topped world literacy rates → nine colleges by 1763 taught science, maths, and law",
+                    "children": [
+                      {
+                        "id": "ba_kt2_l7_s2_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "High literacy & colleges · Subscription",
+                        "lessonIndex": 6,
+                        "stageIndex": 1,
+                        "searchTerm": "Franklin",
+                        "gloss": "Note that early public libraries meant member-subscription lending libraries rather than free modern council buildings."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt2_l7_s2_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Subscription libraries",
+                    "lessonIndex": 6,
+                    "stageIndex": 1,
+                    "searchTerm": "Franklin",
+                    "gloss": "Colonies jumped from one newspaper in 1704 to over twenty-five by 1763"
+                  }
+                ]
+              },
+              {
+                "id": "ba_kt2_l7_s3",
+                "tier": 3,
+                "label": "Benjamin Franklin: Writer & Printer",
+                "dateChip": "1723",
+                "lessonIndex": 6,
+                "stageIndex": 2,
+                "searchTerm": "Runaway",
+                "gloss": "Benjamin Franklin: Writer & Printer: Franklin arrived in Philadelphia in 1723 — built a sharp colonial printing empire",
+                "children": [
+                  {
+                    "id": "ba_kt2_l7_s3_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Runaway printer rise",
+                    "lessonIndex": 6,
+                    "stageIndex": 2,
+                    "searchTerm": "Franklin",
+                    "gloss": "Franklin arrived in Philadelphia in 1723 → built a sharp colonial printing empire",
+                    "children": [
+                      {
+                        "id": "ba_kt2_l7_s3_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Runaway printer rise · Poor Richard’s",
+                        "lessonIndex": 6,
+                        "stageIndex": 2,
+                        "searchTerm": "Franklin",
+                        "gloss": "Keep Franklin’s three examiner roles clear — writer, philanthropist, and intellectual/scientist — and cite facts for each."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt2_l7_s3_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Poor Richard’s Almanack",
+                    "lessonIndex": 6,
+                    "stageIndex": 2,
+                    "searchTerm": "Franklin",
+                    "gloss": "Packed its pages with witty essays, news, and bold cartoons → spread thrift, curiosity, and self-improvement"
+                  }
+                ]
+              },
+              {
+                "id": "ba_kt2_l7_s4",
+                "tier": 3,
+                "label": "Franklin the Philanthropist & Civic",
+                "dateChip": "1736",
+                "lessonIndex": 6,
+                "stageIndex": 3,
+                "searchTerm": "Civic",
+                "gloss": "Franklin the Philanthropist & Civic Builder: Founded volunteer fire company in 1736 and paved muddy streets — solved daily city hazards",
+                "children": [
+                  {
+                    "id": "ba_kt2_l7_s4_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Civic improvements",
+                    "lessonIndex": 6,
+                    "stageIndex": 3,
+                    "searchTerm": "Franklin",
+                    "gloss": "Founded volunteer fire company in 1736 and paved muddy streets → solved daily city hazards",
+                    "children": [
+                      {
+                        "id": "ba_kt2_l7_s4_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Civic improvements · Libraries and",
+                        "lessonIndex": 6,
+                        "stageIndex": 3,
+                        "searchTerm": "Franklin",
+                        "gloss": "Separate Franklin’s philanthropy — hospitals, libraries, fire company — from his writing and scientific inventions."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt2_l7_s4_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Libraries and academy",
+                    "lessonIndex": 6,
+                    "stageIndex": 3,
+                    "searchTerm": "Franklin",
+                    "gloss": "Raised funds in 1751 for America’s first public hospital serving poor colonists → grew into Penn"
+                  }
+                ]
+              },
+              {
+                "id": "ba_kt2_l7_s5",
+                "tier": 3,
+                "label": "Franklin the Intellectual",
+                "dateChip": "1752",
+                "lessonIndex": 6,
+                "stageIndex": 4,
+                "searchTerm": "Electricity",
+                "gloss": "Franklin the Intellectual, Scientist & Statesman: 1752 kite test proved lightning was electricity — invented lightning rod, bifocals, and stove without patents",
+                "children": [
+                  {
+                    "id": "ba_kt2_l7_s5_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Electricity & inventions",
+                    "lessonIndex": 6,
+                    "stageIndex": 4,
+                    "searchTerm": "Franklin",
+                    "gloss": "1752 kite test proved lightning was electricity → invented lightning rod, bifocals, and stove without patents",
+                    "children": [
+                      {
+                        "id": "ba_kt2_l7_s5_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Electricity & inventions · Waiting",
+                        "lessonIndex": 6,
+                        "stageIndex": 4,
+                        "searchTerm": "Franklin",
+                        "gloss": "Do not say Join, or Die was drawn for the Stamp Act — Franklin created it in 1754 against France."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt2_l7_s5_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Waiting emblem",
+                    "lessonIndex": 6,
+                    "stageIndex": 4,
+                    "searchTerm": "Franklin",
+                    "gloss": "Proposed a united colonial defence council against France → yet the divided snake returned eleven years later"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt2_l8",
             "code": "2.3",
             "tier": 2,
-            "label": "Pontiac, Paxton & Sugar Act",
+            "label": "King George & Early War",
+            "dateChip": "1744–57",
+            "lessonIndex": 7,
+            "stageIndex": 0,
+            "searchTerm": "Braddock",
+            "gloss": "KT 2.3: King George’s War & Outbreak of the French & Indian War (1744–57): Why did imperial conflict erupt in North America and nearly defeat Britain by 1757?",
+            "children": [
+              {
+                "id": "ba_kt2_l8_s1",
+                "tier": 3,
+                "label": "King George’s War & Louisbourg",
+                "dateChip": "1744–48",
+                "lessonIndex": 7,
+                "stageIndex": 0,
+                "searchTerm": "Frontier",
+                "gloss": "King George’s War & Louisbourg (1744–48): French troops and Wabanaki allies raided New England towns during 1744–48 King George’s War",
+                "children": [
+                  {
+                    "id": "ba_kt2_l8_s1_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Frontier war raids",
+                    "lessonIndex": 7,
+                    "stageIndex": 0,
+                    "searchTerm": "Braddock",
+                    "gloss": "French troops and Wabanaki allies raided New England towns during 1744–48 King George’s War",
+                    "children": [
+                      {
+                        "id": "ba_kt2_l8_s1_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Frontier war raids · Bitter 1748",
+                        "lessonIndex": 7,
+                        "stageIndex": 0,
+                        "searchTerm": "Braddock",
+                        "gloss": "Clearly link Louisbourg’s 1745 capture and 1748 return — colonists felt betrayed by the trade-off, not the fighting."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt2_l8_s1_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Bitter 1748 handover",
+                    "lessonIndex": 7,
+                    "stageIndex": 0,
+                    "searchTerm": "Braddock",
+                    "gloss": "Colonial volunteers stunned Europe taking France’s stone fortress in June 1745 → colonists felt betrayed by London"
+                  }
+                ]
+              },
+              {
+                "id": "ba_kt2_l8_s2",
+                "tier": 3,
+                "label": "Relations With France & Indigenous",
+                "dateChip": "1744–57",
+                "lessonIndex": 7,
+                "stageIndex": 1,
+                "searchTerm": "Ohio",
+                "gloss": "Relations With France & Indigenous Peoples: Colonial land companies eyed fertile western soil — France built forts like Fort Duquesne to block them",
+                "children": [
+                  {
+                    "id": "ba_kt2_l8_s2_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Ohio Valley race",
+                    "lessonIndex": 7,
+                    "stageIndex": 1,
+                    "searchTerm": "Braddock",
+                    "gloss": "Colonial land companies eyed fertile western soil → France built forts like Fort Duquesne to block them",
+                    "children": [
+                      {
+                        "id": "ba_kt2_l8_s2_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Ohio Valley race · Indigenous fear",
+                        "lessonIndex": 7,
+                        "stageIndex": 1,
+                        "searchTerm": "Braddock",
+                        "gloss": "Avoid saying Indigenous nations fought simply out of habit — they strategically judged British farming as the bigger land threat."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt2_l8_s2_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Indigenous fear",
+                    "lessonIndex": 7,
+                    "stageIndex": 1,
+                    "searchTerm": "Braddock",
+                    "gloss": "France gave generous gifts and built fewer permanent farms → rightly feared British settlers would seize land forever"
+                  }
+                ]
+              },
+              {
+                "id": "ba_kt2_l8_s3",
+                "tier": 3,
+                "label": "Washington & Fort Necessity (1754)",
+                "dateChip": "1754",
+                "lessonIndex": 7,
+                "stageIndex": 2,
+                "searchTerm": "Washington’s",
+                "gloss": "Washington & Fort Necessity (1754): Sent at twenty-two in 1754 to warn France away — ambushed a French scouting party",
+                "children": [
+                  {
+                    "id": "ba_kt2_l8_s3_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Washington’s patrol",
+                    "lessonIndex": 7,
+                    "stageIndex": 2,
+                    "searchTerm": "Braddock",
+                    "gloss": "Sent at twenty-two in 1754 to warn France away → ambushed a French scouting party",
+                    "children": [
+                      {
+                        "id": "ba_kt2_l8_s3_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Washington’s patrol · Global war spark",
+                        "lessonIndex": 7,
+                        "stageIndex": 2,
+                        "searchTerm": "Braddock",
+                        "gloss": "Note the war began two years earlier in America in 1754 than Europe’s official Seven Years’ War in 1756."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt2_l8_s3_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Global war spark",
+                    "lessonIndex": 7,
+                    "stageIndex": 2,
+                    "searchTerm": "Braddock",
+                    "gloss": "Built a hasty log ring in a flooded meadow"
+                  }
+                ]
+              },
+              {
+                "id": "ba_kt2_l8_s4",
+                "tier": 3,
+                "label": "Braddock’s Disaster (1755)",
+                "dateChip": "1755",
+                "lessonIndex": 7,
+                "stageIndex": 3,
+                "searchTerm": "Arrogant",
+                "gloss": "Braddock’s Disaster (1755): General Braddock scorned colonial advice and Indigenous allies — cut a wide road marching in tight columns",
+                "children": [
+                  {
+                    "id": "ba_kt2_l8_s4_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Arrogant regular march",
+                    "lessonIndex": 7,
+                    "stageIndex": 3,
+                    "searchTerm": "Braddock",
+                    "gloss": "General Braddock scorned colonial advice and Indigenous allies → cut a wide road marching in tight columns",
+                    "children": [
+                      {
+                        "id": "ba_kt2_l8_s4_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Arrogant regular march · Shocking",
+                        "lessonIndex": 7,
+                        "stageIndex": 3,
+                        "searchTerm": "Braddock",
+                        "gloss": "Explain WHY Braddock lost — dismissing Indigenous diplomacy plus rigid European tactics inside dense woodland."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt2_l8_s4_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Shocking casualties",
+                    "lessonIndex": 7,
+                    "stageIndex": 3,
+                    "searchTerm": "Braddock",
+                    "gloss": "French and Indigenous fighters attacked from dense flank trees → Washington escaped with four bullet holes in his coat"
+                  }
+                ]
+              },
+              {
+                "id": "ba_kt2_l8_s5",
+                "tier": 3,
+                "label": "Early Defeats & Fort William Henry",
+                "dateChip": "1757",
+                "lessonIndex": 7,
+                "stageIndex": 4,
+                "searchTerm": "Disastrous",
+                "gloss": "Early Defeats & Fort William Henry (1757): Assemblies bickered over war bills — British generals lost key forts across New York",
+                "children": [
+                  {
+                    "id": "ba_kt2_l8_s5_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Disastrous 1755–57",
+                    "lessonIndex": 7,
+                    "stageIndex": 4,
+                    "searchTerm": "Braddock",
+                    "gloss": "Assemblies bickered over war bills → British generals lost key forts across New York",
+                    "children": [
+                      {
+                        "id": "ba_kt2_l8_s5_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Disastrous 1755–57 · Brink of defeat",
+                        "lessonIndex": 7,
+                        "stageIndex": 4,
+                        "searchTerm": "Braddock",
+                        "gloss": "Always place Fort William Henry in the low point before William Pitt seized control in late 1757."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt2_l8_s5_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Brink of defeat",
+                    "lessonIndex": 7,
+                    "stageIndex": 4,
+                    "searchTerm": "Braddock",
+                    "gloss": "Surrendered in August 1757 → Britain risked losing America without new leadership"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt2_l9",
+            "code": "2.4",
+            "tier": 2,
+            "label": "Pitt, Wolfe & Paris (1763)",
+            "dateChip": "1758–63",
+            "lessonIndex": 8,
+            "stageIndex": 0,
+            "searchTerm": "Quebec",
+            "gloss": "KT 2.4: Pitt, Wolfe at Quebec (1759) & the Treaty of Paris (1763): How did Britain conquer Canada, and why did the Treaty of Paris (1763) create new crises?",
+            "children": [
+              {
+                "id": "ba_kt2_l9_s1",
+                "tier": 3,
+                "label": "William Pitt Transforms British",
+                "dateChip": "1758–63",
+                "lessonIndex": 8,
+                "stageIndex": 0,
+                "searchTerm": "America-first",
+                "gloss": "William Pitt Transforms British Strategy: William Pitt poured borrowed cash into North America — paid colonial assemblies directly for troops and wagons",
+                "children": [
+                  {
+                    "id": "ba_kt2_l9_s1_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "America-first gamble",
+                    "lessonIndex": 8,
+                    "stageIndex": 0,
+                    "searchTerm": "Quebec",
+                    "gloss": "William Pitt poured borrowed cash into North America → paid colonial assemblies directly for troops and wagons",
+                    "children": [
+                      {
+                        "id": "ba_kt2_l9_s1_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "America-first gamble · Royal Navy",
+                        "lessonIndex": 8,
+                        "stageIndex": 0,
+                        "searchTerm": "Quebec",
+                        "gloss": "Remember Pitt did NOT conquer New France with money alone — sea blockade plus younger generals multiplied colonial troop strength."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt2_l9_s1_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Royal Navy blockade",
+                    "lessonIndex": 8,
+                    "stageIndex": 0,
+                    "searchTerm": "Quebec",
+                    "gloss": "Replaced ageing cautious generals with energetic leaders → starved New France of soldiers, powder, and food"
+                  }
+                ]
+              },
+              {
+                "id": "ba_kt2_l9_s2",
+                "tier": 3,
+                "label": "Treaty of Easton & Turning Tide",
+                "dateChip": "1758",
+                "lessonIndex": 8,
+                "stageIndex": 1,
+                "searchTerm": "Treaty",
+                "gloss": "Treaty of Easton & Turning Tide (1758): Signed October 1758 with thirteen nations incl. Haudenosaunee, Delaware, and Shawnee — promised no western farms",
+                "children": [
+                  {
+                    "id": "ba_kt2_l9_s2_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Treaty of Easton",
+                    "lessonIndex": 8,
+                    "stageIndex": 1,
+                    "searchTerm": "Quebec",
+                    "gloss": "Signed October 1758 with thirteen nations incl. Haudenosaunee, Delaware, and Shawnee → promised no western farms",
+                    "children": [
+                      {
+                        "id": "ba_kt2_l9_s2_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Treaty of Easton · Forts captured",
+                        "lessonIndex": 8,
+                        "stageIndex": 1,
+                        "searchTerm": "Quebec",
+                        "gloss": "Do not overlook the Treaty of Easton — frontier diplomacy cleared the path to Fort Pitt just as much as cannons did."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt2_l9_s2_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Forts captured",
+                    "lessonIndex": 8,
+                    "stageIndex": 1,
+                    "searchTerm": "Quebec",
+                    "gloss": "With navy cutting French supplies, Indigenous nations stepped back from defending France → renamed it Fort Pitt within one year"
+                  }
+                ]
+              },
+              {
+                "id": "ba_kt2_l9_s3",
+                "tier": 3,
+                "label": "Wolfe & the Capture of Quebec (1759)",
+                "dateChip": "1759",
+                "lessonIndex": 8,
+                "stageIndex": 2,
+                "searchTerm": "Walled",
+                "gloss": "Wolfe & the Capture of Quebec (1759): Quebec perched above sheer St. Lawrence cliffs — defied months of failed British assaults",
+                "children": [
+                  {
+                    "id": "ba_kt2_l9_s3_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Walled cliff fortress",
+                    "lessonIndex": 8,
+                    "stageIndex": 2,
+                    "searchTerm": "Quebec",
+                    "gloss": "Quebec perched above sheer St. Lawrence cliffs → defied months of failed British assaults",
+                    "children": [
+                      {
+                        "id": "ba_kt2_l9_s3_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Walled cliff fortress · Fifteen-minute",
+                        "lessonIndex": 8,
+                        "stageIndex": 2,
+                        "searchTerm": "Quebec",
+                        "gloss": "Place Wolfe’s victory at Quebec in 1759, NOT 1763 — Montreal fell in 1760 and peace waited until 1763."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt2_l9_s3_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Fifteen-minute volley",
+                    "lessonIndex": 8,
+                    "stageIndex": 2,
+                    "searchTerm": "Quebec",
+                    "gloss": "Wolfe led 8,500 redcoats up a hidden footpath before dawn on 13 September 1759 → Britain broke the French army, both generals died, Quebec fell five days later"
+                  }
+                ]
+              },
+              {
+                "id": "ba_kt2_l9_s4",
+                "tier": 3,
+                "label": "Fall of Montreal & Treaty of Paris",
+                "dateChip": "1763",
+                "lessonIndex": 8,
+                "stageIndex": 3,
+                "searchTerm": "Montreal",
+                "gloss": "Fall of Montreal & Treaty of Paris (1763): Three converging British armies forced New France’s surrender in September 1760 — global fighting lingered",
+                "children": [
+                  {
+                    "id": "ba_kt2_l9_s4_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Montreal falls 1760",
+                    "lessonIndex": 8,
+                    "stageIndex": 3,
+                    "searchTerm": "Quebec",
+                    "gloss": "Three converging British armies forced New France’s surrender in September 1760 → global fighting lingered",
+                    "children": [
+                      {
+                        "id": "ba_kt2_l9_s4_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Montreal falls 1760 · Double-edged",
+                        "lessonIndex": 8,
+                        "stageIndex": 3,
+                        "searchTerm": "Quebec",
+                        "gloss": "Do not confuse the 1763 Treaty of Paris with the 1783 Peace of Paris — 1763 crowned Britain, 1783 ended British rule."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt2_l9_s4_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Double-edged horizon",
+                    "lessonIndex": 8,
+                    "stageIndex": 3,
+                    "searchTerm": "Quebec",
+                    "gloss": "Gained all of Canada, French land east of the Mississippi, and Spanish Florida → yet losing the French threat removed reliance on British troops"
+                  }
+                ]
+              },
+              {
+                "id": "ba_kt2_l9_s5",
+                "tier": 3,
+                "label": "A Victory Pregnant With Crisis",
+                "dateChip": "1758–63",
+                "lessonIndex": 8,
+                "stageIndex": 4,
+                "searchTerm": "£130",
+                "gloss": "A Victory Pregnant With Crisis: King George III celebrated victory — yet Pitt’s triumphs buried Britain under ~£130m debt",
+                "children": [
+                  {
+                    "id": "ba_kt2_l9_s5_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "£130 million debt",
+                    "lessonIndex": 8,
+                    "stageIndex": 4,
+                    "searchTerm": "Quebec",
+                    "gloss": "King George III celebrated victory → yet Pitt’s triumphs buried Britain under ~£130m debt",
+                    "children": [
+                      {
+                        "id": "ba_kt2_l9_s5_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "£130 million debt · Broken Easton pledge",
+                        "lessonIndex": 8,
+                        "stageIndex": 4,
+                        "searchTerm": "Quebec",
+                        "gloss": "Never treat 1763 as a peaceful ending — explain how victory itself created the exact crises driving KT 2.5 and KT 3."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt2_l9_s5_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Broken Easton pledge",
+                    "lessonIndex": 8,
+                    "stageIndex": 4,
+                    "searchTerm": "Quebec",
+                    "gloss": "Colonists no longer feared French border raids → white settlers crossed west almost immediately"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt2_l10",
+            "code": "2.5",
+            "tier": 2,
+            "label": "Pontiac & Paxton Boys",
             "dateChip": "1763–64",
             "lessonIndex": 9,
             "stageIndex": 0,
-            "searchTerm": "Sugar Act",
-            "gloss": "KT 2.3: Impact of the war on American colonists’ relations with Britain; Opposition to the Sugar Act (1764); Pontiac’s Rebellion (1763–64); The Paxton Boys: their actions & impact.",
+            "searchTerm": "Pontiac",
+            "gloss": "KT 2.5: Pontiac’s Rebellion, Proclamation Act & Paxton Boys (1763–64): How did Pontiac’s Rebellion, the Proclamation Act, and the Paxton Boys shatter frontier peace in 1763–64?",
             "children": [
               {
-                "id": "kt2_3_s1",
+                "id": "ba_kt2_l10_s1",
                 "tier": 3,
-                "label": "Neolin, Pontiac & Proclamation Act",
+                "label": "General Amherst & Neolin’s Prophecy",
                 "dateChip": "1763–64",
                 "lessonIndex": 9,
-                "stageIndex": 1,
-                "searchTerm": "Proclamation",
-                "gloss": "Amherst cut diplomatic gifts; Neolin’s spiritual call inspired Pontiac’s sieges, forcing the October 1763 Proclamation Act.",
+                "stageIndex": 0,
+                "searchTerm": "Amherst",
+                "gloss": "General Amherst & Neolin’s Prophecy: General Jeffery Amherst cut cloth, rum, and gunpowder gifts to save cash — insulted proud nations as subjects",
                 "children": [
                   {
-                    "id": "kt2_3_s1_c1",
+                    "id": "ba_kt2_l10_s1_c1",
                     "tier": 4,
                     "tag": "Cause",
-                    "label": "8 of 12 British forts fell to united warriors",
+                    "label": "Amherst ended gifts",
                     "lessonIndex": 9,
-                    "stageIndex": 1,
-                    "searchTerm": "Amherst",
-                    "gloss": "Pontiac besieged Detroit and Fort Pitt; King George III drew the Appalachian boundary to halt costly frontier wars.",
+                    "stageIndex": 0,
+                    "searchTerm": "Pontiac",
+                    "gloss": "General Jeffery Amherst cut cloth, rum, and gunpowder gifts to save cash → insulted proud nations as subjects",
                     "children": [
                       {
-                        "id": "kt2_3_s1_m1",
+                        "id": "ba_kt2_l10_s1_m1",
                         "tier": 5,
                         "badge": "G8–9",
-                        "label": "10,000 redcoats · Appalachian ban · land anger",
+                        "label": "Amherst ended gifts · Neolin’s",
                         "lessonIndex": 9,
-                        "stageIndex": 2,
-                        "searchTerm": "Appalachian",
-                        "gloss": "Q1 Consequence: Colonists felt betrayed after winning Ohio lands only to see settlement banned."
+                        "stageIndex": 0,
+                        "searchTerm": "Pontiac",
+                        "gloss": "Distinguish Neolin’s spiritual message of unity from Pontiac’s military confederacy — both powered the 1763 uprising together."
                       }
                     ]
+                  },
+                  {
+                    "id": "ba_kt2_l10_s1_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Neolin’s spiritual call",
+                    "lessonIndex": 9,
+                    "stageIndex": 0,
+                    "searchTerm": "Pontiac",
+                    "gloss": "Without gunpowder, hunters struggled to feed families through harsh Great Lakes winters → gave anger spiritual purpose"
                   }
                 ]
               },
               {
-                "id": "kt2_3_s2",
+                "id": "ba_kt2_l10_s2",
                 "tier": 3,
-                "label": "Paxton Boys & Sugar Act Opposition",
+                "label": "Pontiac’s Rebellion (1763–64)",
                 "dateChip": "1763–64",
-                "lessonIndex": 10,
-                "stageIndex": 2,
-                "searchTerm": "Paxton Boys",
-                "gloss": "Paxton Boys murdered 20 Conestoga people and marched on Philadelphia (1764); Grenville’s Sugar Act sparked rights protests.",
+                "lessonIndex": 9,
+                "stageIndex": 1,
+                "searchTerm": "Pan-tribal",
+                "gloss": "Pontiac’s Rebellion (1763–64): Odawa leader Pontiac united Potawatomi, Ojibwe, Seneca, Delaware, and Shawnee warriors in May 1763",
                 "children": [
                   {
-                    "id": "kt2_3_s2_c1",
+                    "id": "ba_kt2_l10_s2_c1",
                     "tier": 4,
-                    "tag": "Result",
-                    "label": "Halifax courts & 3d tax united resistance",
-                    "lessonIndex": 10,
-                    "stageIndex": 3,
-                    "searchTerm": "James Otis",
-                    "gloss": "James Otis coined “taxation without representation is tyranny” as Boston merchants boycotted British luxuries.",
+                    "tag": "Cause",
+                    "label": "Pan-tribal alliance",
+                    "lessonIndex": 9,
+                    "stageIndex": 1,
+                    "searchTerm": "Pontiac",
+                    "gloss": "Odawa leader Pontiac united Potawatomi, Ojibwe, Seneca, Delaware, and Shawnee warriors in May 1763",
                     "children": [
                       {
-                        "id": "kt2_3_s2_m1",
+                        "id": "ba_kt2_l10_s2_m1",
                         "tier": 5,
                         "badge": "G8–9",
-                        "label": "£350k army · Currency Act · 9 assemblies",
-                        "lessonIndex": 10,
-                        "stageIndex": 4,
-                        "searchTerm": "Grenville",
-                        "gloss": "Q2 Narrative: Ending salutary neglect in 1764 laid the exact protest blueprint for the Stamp Act."
+                        "label": "Pan-tribal alliance · Amherst recalled",
+                        "lessonIndex": 9,
+                        "stageIndex": 1,
+                        "searchTerm": "Pontiac",
+                        "gloss": "Note carefully that historians debate whether smallpox blankets caused the outbreak, yet Amherst’s written suggestion is documented."
                       }
                     ]
+                  },
+                  {
+                    "id": "ba_kt2_l10_s2_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Amherst recalled",
+                    "lessonIndex": 9,
+                    "stageIndex": 1,
+                    "searchTerm": "Pontiac",
+                    "gloss": "Allied fighters took eight of twelve smaller forts and besieged Detroit and Fort Pitt → Britain replaced him and restored diplomatic gifts"
+                  }
+                ]
+              },
+              {
+                "id": "ba_kt2_l10_s3",
+                "tier": 3,
+                "label": "The Proclamation Act (October 1763)",
+                "dateChip": "1763",
+                "lessonIndex": 9,
+                "stageIndex": 2,
+                "searchTerm": "Appalachian",
+                "gloss": "The Proclamation Act (October 1763): King George III issued the October 1763 Proclamation Act — barred farming west of the Appalachians",
+                "children": [
+                  {
+                    "id": "ba_kt2_l10_s3_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Appalachian boundary",
+                    "lessonIndex": 9,
+                    "stageIndex": 2,
+                    "searchTerm": "Pontiac",
+                    "gloss": "King George III issued the October 1763 Proclamation Act → barred farming west of the Appalachians",
+                    "children": [
+                      {
+                        "id": "ba_kt2_l10_s3_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Appalachian boundary · Neither side",
+                        "lessonIndex": 9,
+                        "stageIndex": 2,
+                        "searchTerm": "Pontiac",
+                        "gloss": "Keep the Proclamation Act in October 1763 — it was Britain’s direct reaction to Pontiac’s summer sieges."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt2_l10_s3_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Neither side happy",
+                    "lessonIndex": 9,
+                    "stageIndex": 2,
+                    "searchTerm": "Pontiac",
+                    "gloss": "London wanted to separate settlers from Indigenous lands → veterans and speculators like Washington felt betrayed"
+                  }
+                ]
+              },
+              {
+                "id": "ba_kt2_l10_s4",
+                "tier": 3,
+                "label": "The Paxton Boys & Conestoga Killings",
+                "dateChip": "1763–64",
+                "lessonIndex": 9,
+                "stageIndex": 3,
+                "searchTerm": "Frontier",
+                "gloss": "The Paxton Boys & Conestoga Killings: Scots-Irish Paxton Boys blamed Philadelphia’s pacifist Quaker Assembly for lacking border forts",
+                "children": [
+                  {
+                    "id": "ba_kt2_l10_s4_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Frontier rage",
+                    "lessonIndex": 9,
+                    "stageIndex": 3,
+                    "searchTerm": "Pontiac",
+                    "gloss": "Scots-Irish Paxton Boys blamed Philadelphia’s pacifist Quaker Assembly for lacking border forts",
+                    "children": [
+                      {
+                        "id": "ba_kt2_l10_s4_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Frontier rage · Zero convictions",
+                        "lessonIndex": 9,
+                        "stageIndex": 3,
+                        "searchTerm": "Pontiac",
+                        "gloss": "Do not suggest the Conestoga participated in Pontiac’s war — they were peaceful neighbours attacked out of blind panic."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt2_l10_s4_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Zero convictions",
+                    "lessonIndex": 9,
+                    "stageIndex": 3,
+                    "searchTerm": "Pontiac",
+                    "gloss": "Murdered six peaceful unarmed Conestoga people in December 1763 → showed racial double standards"
+                  }
+                ]
+              },
+              {
+                "id": "ba_kt2_l10_s5",
+                "tier": 3,
+                "label": "March on Philadelphia & Political",
+                "dateChip": "1763–64",
+                "lessonIndex": 9,
+                "stageIndex": 4,
+                "searchTerm": "February",
+                "gloss": "March on Philadelphia & Political Crisis: 250 armed Paxton Boys marched toward Philadelphia — threatened protected Moravian converts sheltering inside",
+                "children": [
+                  {
+                    "id": "ba_kt2_l10_s5_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "February 1764 march",
+                    "lessonIndex": 9,
+                    "stageIndex": 4,
+                    "searchTerm": "Pontiac",
+                    "gloss": "250 armed Paxton Boys marched toward Philadelphia → threatened protected Moravian converts sheltering inside",
+                    "children": [
+                      {
+                        "id": "ba_kt2_l10_s5_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "February 1764 march · Pamphlet war",
+                        "lessonIndex": 9,
+                        "stageIndex": 4,
+                        "searchTerm": "Pontiac",
+                        "gloss": "Remember Franklin defused the march peacefully at Germantown without fighting — he did NOT command soldiers to arrest them."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt2_l10_s5_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Pamphlet war fallout",
+                    "lessonIndex": 9,
+                    "stageIndex": 4,
+                    "searchTerm": "Pontiac",
+                    "gloss": "Quakers armed citizens hastily while Franklin met rioters at Germantown → weak colonial law enforcement"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt2_l11",
+            "code": "2.6",
+            "tier": 2,
+            "label": "War Debt & Sugar Act",
+            "dateChip": "1763–64",
+            "lessonIndex": 10,
+            "stageIndex": 0,
+            "searchTerm": "Sugar Act",
+            "gloss": "KT 2.6: Postwar Relations, War Debt & the Sugar Act (1763–64): Why did the Sugar Act (1764) shatter postwar goodwill between Britain and the colonies?",
+            "children": [
+              {
+                "id": "ba_kt2_l11_s1",
+                "tier": 3,
+                "label": "The Impact of War on British",
+                "dateChip": "1763–64",
+                "lessonIndex": 10,
+                "stageIndex": 0,
+                "searchTerm": "Mutual",
+                "gloss": "The Impact of War on British Relations: British officers mocked colonial militia as sloppy — colonists resented arrogant redcoats punishing volunteers",
+                "children": [
+                  {
+                    "id": "ba_kt2_l11_s1_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Mutual contempt",
+                    "lessonIndex": 10,
+                    "stageIndex": 0,
+                    "searchTerm": "Sugar Act",
+                    "gloss": "British officers mocked colonial militia as sloppy → colonists resented arrogant redcoats punishing volunteers",
+                    "children": [
+                      {
+                        "id": "ba_kt2_l11_s1_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Mutual contempt · End of neglect",
+                        "lessonIndex": 10,
+                        "stageIndex": 0,
+                        "searchTerm": "Sugar Act",
+                        "gloss": "Balance both sides — Grenville wasn’t purely cruel; Britons genuinely bore far heavier taxes per head than Americans."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt2_l11_s1_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "End of neglect",
+                    "lessonIndex": 10,
+                    "stageIndex": 0,
+                    "searchTerm": "Sugar Act",
+                    "gloss": "Britain’s debt passed £130m while British taxpayers rioted over land and cider taxes → insisted rich colonies pay their share"
+                  }
+                ]
+              },
+              {
+                "id": "ba_kt2_l11_s2",
+                "tier": 3,
+                "label": "The Standing Army & Mutual Suspicion",
+                "dateChip": "1763–64",
+                "lessonIndex": 10,
+                "stageIndex": 1,
+                "searchTerm": "Ten",
+                "gloss": "The Standing Army & Mutual Suspicion: London kept a permanent peacetime standing army of 10,000 redcoats — cost roughly £350,000 annually",
+                "children": [
+                  {
+                    "id": "ba_kt2_l11_s2_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Ten thousand troops",
+                    "lessonIndex": 10,
+                    "stageIndex": 1,
+                    "searchTerm": "Sugar Act",
+                    "gloss": "London kept a permanent peacetime standing army of 10,000 redcoats → cost roughly £350,000 annually",
+                    "children": [
+                      {
+                        "id": "ba_kt2_l11_s2_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Ten thousand troops · Colonial suspicion",
+                        "lessonIndex": 10,
+                        "stageIndex": 1,
+                        "searchTerm": "Sugar Act",
+                        "gloss": "Remember Britain asked colonists to help fund this standing army — turning troop fear directly into tax fury."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt2_l11_s2_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Colonial suspicion",
+                    "lessonIndex": 10,
+                    "stageIndex": 1,
+                    "searchTerm": "Sugar Act",
+                    "gloss": "Officials claimed troops guarded the Proclamation Line and deterred future French or Spanish attacks → feared lost liberty"
+                  }
+                ]
+              },
+              {
+                "id": "ba_kt2_l11_s3",
+                "tier": 3,
+                "label": "George Grenville’s Sugar Act (1764)",
+                "dateChip": "1764",
+                "lessonIndex": 10,
+                "stageIndex": 2,
+                "searchTerm": "Halved",
+                "gloss": "George Grenville’s Sugar Act (1764): April 1764 Sugar Act cut 1733 duty from 6d down to 3d — hoped merchants would pay honestly",
+                "children": [
+                  {
+                    "id": "ba_kt2_l11_s3_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Halved molasses tax",
+                    "lessonIndex": 10,
+                    "stageIndex": 2,
+                    "searchTerm": "Sugar Act",
+                    "gloss": "April 1764 Sugar Act cut 1733 duty from 6d down to 3d → hoped merchants would pay honestly",
+                    "children": [
+                      {
+                        "id": "ba_kt2_l11_s3_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Halved molasses tax · Postwar slump hit",
+                        "lessonIndex": 10,
+                        "stageIndex": 2,
+                        "searchTerm": "Sugar Act",
+                        "gloss": "Don’t say the Sugar Act raised the molasses tax — it actually HALVED it to 3d while enforcing collection ruthlessly."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt2_l11_s3_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Postwar slump hit",
+                    "lessonIndex": 10,
+                    "stageIndex": 2,
+                    "searchTerm": "Sugar Act",
+                    "gloss": "Taxed foreign sugar, wine, coffee, and silk → struck colonial trade during sharp economic downturn"
+                  }
+                ]
+              },
+              {
+                "id": "ba_kt2_l11_s4",
+                "tier": 3,
+                "label": "Vice-Admiralty Courts & Boston",
+                "dateChip": "1763–64",
+                "lessonIndex": 10,
+                "stageIndex": 3,
+                "searchTerm": "Halifax",
+                "gloss": "Vice-Admiralty Courts & Boston Merchants: Royal Navy patrolled coves — dragged smugglers to a new vice-admiralty court in Halifax, Nova Scotia",
+                "children": [
+                  {
+                    "id": "ba_kt2_l11_s4_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Halifax non-jury court",
+                    "lessonIndex": 10,
+                    "stageIndex": 3,
+                    "searchTerm": "Sugar Act",
+                    "gloss": "Royal Navy patrolled coves → dragged smugglers to a new vice-admiralty court in Halifax, Nova Scotia",
+                    "children": [
+                      {
+                        "id": "ba_kt2_l11_s4_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Halifax non-jury court · Boston",
+                        "lessonIndex": 10,
+                        "stageIndex": 3,
+                        "searchTerm": "Sugar Act",
+                        "gloss": "Highlight WHY Boston hated Halifax courts — no local jury, great distance, and judges paid from guilty verdicts."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt2_l11_s4_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Boston merchants stung",
+                    "lessonIndex": 10,
+                    "stageIndex": 3,
+                    "searchTerm": "Sugar Act",
+                    "gloss": "No colonial jury sat, and judges pocketed five per cent of seized cargo → Otis and Adams warned of taxing without elected MPs"
+                  }
+                ]
+              },
+              {
+                "id": "ba_kt2_l11_s5",
+                "tier": 3,
+                "label": "Opposition Grows: Rights vs",
+                "dateChip": "1763–64",
+                "lessonIndex": 10,
+                "stageIndex": 4,
+                "searchTerm": "Luxury",
+                "gloss": "Opposition Grows: Rights vs. Authority: Boston merchants stopped buying British lace and gloves — quiet start to later mass boycotts",
+                "children": [
+                  {
+                    "id": "ba_kt2_l11_s5_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Luxury import boycott",
+                    "lessonIndex": 10,
+                    "stageIndex": 4,
+                    "searchTerm": "Sugar Act",
+                    "gloss": "Boston merchants stopped buying British lace and gloves → quiet start to later mass boycotts",
+                    "children": [
+                      {
+                        "id": "ba_kt2_l11_s5_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Luxury import boycott · Grenville",
+                        "lessonIndex": 10,
+                        "stageIndex": 4,
+                        "searchTerm": "Sugar Act",
+                        "gloss": "Do not jump straight to riots in 1764 — Sugar Act resistance stayed mostly petitions and quiet merchant boycotts."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt2_l11_s5_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Grenville pressed on",
+                    "lessonIndex": 10,
+                    "stageIndex": 4,
+                    "searchTerm": "Sugar Act",
+                    "gloss": "Nine colonial assemblies sent formal complaints → prepared the far bigger 1765 Stamp Act"
                   }
                 ]
               }
@@ -564,207 +2623,1165 @@
         "gloss": "Key topic 3: The loss of an empire, 1765–83 — Opposition to British policies: the Stamp Act, the Sons of Liberty & the Boston Massacre (1770); British & American relations: the Boston Tea Party (1773) & the Intolerable Acts (1774); Significance: First & Second Continental Congresses, 1774–75; Influence of Thomas Paine's 'Common Sense'; Declaration of Independence; Thomas Jefferson; Key American victories: Saratoga (1777) & Yorktown (1781); Washington’s role, British mistakes & French & Spanish involvement in the war; The Peace of Paris (1783) (incl. Franklin); Significance: American independence for slavery; Consequences of the war for Indigenous peoples; Impact of the war on Loyalists (incl. their resettlement in Nova Scotia & Niagara).",
         "children": [
           {
-            "id": "kt3_1",
+            "id": "kt3_l12",
             "code": "3.1",
             "tier": 2,
-            "label": "Growing Opposition, 1765–75",
-            "dateChip": "1765–75",
+            "label": "Stamp Act & Boston Massacre",
+            "dateChip": "1765–70",
             "lessonIndex": 11,
             "stageIndex": 0,
             "searchTerm": "Stamp Act",
-            "gloss": "KT 3.1: Stamp Act, Sons of Liberty & Boston Massacre (1770); Boston Tea Party (1773) & Intolerable Acts (1774); First & Second Continental Congresses, 1774–75.",
+            "gloss": "KT 3.1: Stamp Act, Townshend Duties & Boston Massacre (1765–70): Why did British tax policies spiral into the Boston Massacre between 1765 and 1770?",
             "children": [
               {
-                "id": "kt3_1_s1",
+                "id": "ba_kt3_l12_s1",
                 "tier": 3,
-                "label": "Stamp Act, Townshend & Boston Massacre",
-                "dateChip": "1765–70",
+                "label": "The Stamp Act Crisis (1765)",
+                "dateChip": "1765",
                 "lessonIndex": 11,
                 "stageIndex": 0,
-                "searchTerm": "Boston Massacre",
-                "gloss": "First direct tax triggered Sons & Daughters of Liberty boycotts; 4,000 troops entered Boston in 1768; 5 died on 5 March 1770.",
+                "searchTerm": "First",
+                "gloss": "The Stamp Act Crisis (1765): March 1765 Stamp Act demanded silver-coin royal stamps on deeds, newspapers, licences, and cards",
                 "children": [
                   {
-                    "id": "kt3_1_s1_c1",
+                    "id": "ba_kt3_l12_s1_c1",
                     "tier": 4,
-                    "tag": "Result",
-                    "label": "Revere’s print turned 5 deaths into outrage",
+                    "tag": "Cause",
+                    "label": "First internal tax",
                     "lessonIndex": 11,
-                    "stageIndex": 4,
-                    "searchTerm": "Crispus Attucks",
-                    "gloss": "Crispus Attucks fell first; John Adams won mostly acquittals, yet propaganda poisoned trust across all 13 colonies.",
+                    "stageIndex": 0,
+                    "searchTerm": "Stamp Act",
+                    "gloss": "March 1765 Stamp Act demanded silver-coin royal stamps on deeds, newspapers, licences, and cards",
                     "children": [
                       {
-                        "id": "kt3_1_s1_m1",
+                        "id": "ba_kt3_l12_s1_m1",
                         "tier": 5,
                         "badge": "G8–9",
-                        "label": "Declaratory Act (1766) · tea duty kept",
+                        "label": "First internal tax · Stamp Act Congress",
                         "lessonIndex": 11,
-                        "stageIndex": 1,
-                        "searchTerm": "Sons of Liberty",
-                        "gloss": "Q2 Narrative: Repeal never settled Parliament’s claim to bind America “in all cases whatsoever.”"
+                        "stageIndex": 0,
+                        "searchTerm": "Stamp Act",
+                        "gloss": "Explain why Stamp Act hit harder than Sugar Act — it touched everyday paper inside EVERY colony, not just port merchants."
                       }
                     ]
+                  },
+                  {
+                    "id": "ba_kt3_l12_s1_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Stamp Act Congress",
+                    "lessonIndex": 11,
+                    "stageIndex": 0,
+                    "searchTerm": "Stamp Act",
+                    "gloss": "Struck lawyers, printers, merchants, and tavern-goers across all thirteen colonies simultaneously → declared only elected assemblies could levy direct taxes"
                   }
                 ]
               },
               {
-                "id": "kt3_1_s2",
+                "id": "ba_kt3_l12_s2",
                 "tier": 3,
-                "label": "Tea Party, Intolerable Acts & Congresses",
-                "dateChip": "1773–75",
-                "lessonIndex": 12,
-                "stageIndex": 0,
-                "searchTerm": "Intolerable Acts",
-                "gloss": "342 chests dumped (16 Dec 1773) brought Coercive Acts & Quebec Act (1774), uniting 12 colonies before Lexington & Concord (1775).",
+                "label": "Sons of Liberty & Repeal (1765–66)",
+                "dateChip": "1765–66",
+                "lessonIndex": 11,
+                "stageIndex": 1,
+                "searchTerm": "Sons",
+                "gloss": "Sons of Liberty & Repeal (1765–66): Led by Samuel Adams, crowds hanged effigies and forced stamp distributors to resign before stamps sold",
                 "children": [
                   {
-                    "id": "kt3_1_s2_c1",
+                    "id": "ba_kt3_l12_s2_c1",
                     "tier": 4,
                     "tag": "Cause",
-                    "label": "Second Congress built army & named Washington",
-                    "lessonIndex": 12,
+                    "label": "Sons of Liberty pressure",
+                    "lessonIndex": 11,
+                    "stageIndex": 1,
+                    "searchTerm": "Stamp Act",
+                    "gloss": "Led by Samuel Adams, crowds hanged effigies and forced stamp distributors to resign before stamps sold",
+                    "children": [
+                      {
+                        "id": "ba_kt3_l12_s2_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Sons of Liberty pressure · Repeal and",
+                        "lessonIndex": 11,
+                        "stageIndex": 1,
+                        "searchTerm": "Stamp Act",
+                        "gloss": "Never forget the 1766 Declaratory Act — repeal solved zero constitutional argument over who ruled America."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt3_l12_s2_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Repeal and warning",
+                    "lessonIndex": 11,
+                    "stageIndex": 1,
+                    "searchTerm": "Stamp Act",
+                    "gloss": "Women wove homespun cloth to replace British imports"
+                  }
+                ]
+              },
+              {
+                "id": "ba_kt3_l12_s3",
+                "tier": 3,
+                "label": "Townshend Duties (1767) & Boycotts",
+                "dateChip": "1767",
+                "lessonIndex": 11,
+                "stageIndex": 2,
+                "searchTerm": "Townshend",
+                "gloss": "Townshend Duties (1767) & Boycotts: 1767 taxes on imported tea, glass, lead, paint, and paper — aimed to bypass anger at internal taxes",
+                "children": [
+                  {
+                    "id": "ba_kt3_l12_s3_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Townshend port duties",
+                    "lessonIndex": 11,
+                    "stageIndex": 2,
+                    "searchTerm": "Stamp Act",
+                    "gloss": "1767 taxes on imported tea, glass, lead, paint, and paper → aimed to bypass anger at internal taxes",
+                    "children": [
+                      {
+                        "id": "ba_kt3_l12_s3_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Townshend port duties · Imports halved",
+                        "lessonIndex": 11,
+                        "stageIndex": 2,
+                        "searchTerm": "Stamp Act",
+                        "gloss": "Point out WHY Townshend terrified assemblies — paying governors independently threatened their core leverage."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt3_l12_s3_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Imports halved",
+                    "lessonIndex": 11,
+                    "stageIndex": 2,
+                    "searchTerm": "Stamp Act",
+                    "gloss": "Cash planned to pay royal governors’ salaries directly → spinning bees shamed tea sellers"
+                  }
+                ]
+              },
+              {
+                "id": "ba_kt3_l12_s4",
+                "tier": 3,
+                "label": "British Troops Occupy Boston (1768)",
+                "dateChip": "1768",
+                "lessonIndex": 11,
+                "stageIndex": 3,
+                "searchTerm": "Sloop",
+                "gloss": "British Troops Occupy Boston (1768): Crowds attacked customs men seizing John Hancock’s ship in 1768 — London deployed military force",
+                "children": [
+                  {
+                    "id": "ba_kt3_l12_s4_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Sloop Liberty riot",
+                    "lessonIndex": 11,
+                    "stageIndex": 3,
+                    "searchTerm": "Stamp Act",
+                    "gloss": "Crowds attacked customs men seizing John Hancock’s ship in 1768 → London deployed military force",
+                    "children": [
+                      {
+                        "id": "ba_kt3_l12_s4_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Sloop Liberty riot · Daily street",
+                        "lessonIndex": 11,
+                        "stageIndex": 3,
+                        "searchTerm": "Stamp Act",
+                        "gloss": "Remember British troops arrived in 1768 — two full years of tension built before the March 1770 shootings."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt3_l12_s4_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Daily street hostility",
+                    "lessonIndex": 11,
+                    "stageIndex": 3,
+                    "searchTerm": "Stamp Act",
+                    "gloss": "Quartered inside crowded Boston of just 16,000 residents"
+                  }
+                ]
+              },
+              {
+                "id": "ba_kt3_l12_s5",
+                "tier": 3,
+                "label": "The Boston Massacre (5 March 1770)",
+                "dateChip": "1770",
+                "lessonIndex": 11,
+                "stageIndex": 4,
+                "searchTerm": "Snowy",
+                "gloss": "The Boston Massacre (5 March 1770): 5 March 1770 crowd hurled ice and shells — panicked soldiers fired, killing five led by Crispus Attucks",
+                "children": [
+                  {
+                    "id": "ba_kt3_l12_s5_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Snowy King Street clash",
+                    "lessonIndex": 11,
                     "stageIndex": 4,
-                    "searchTerm": "Continental Congress",
-                    "gloss": "King George III refused the Olive Branch Petition after Bunker Hill (June 1775), slamming reconciliation shut."
+                    "searchTerm": "Stamp Act",
+                    "gloss": "5 March 1770 crowd hurled ice and shells → panicked soldiers fired, killing five led by Crispus Attucks",
+                    "children": [
+                      {
+                        "id": "ba_kt3_l12_s5_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Snowy King Street clash · Revere’s",
+                        "lessonIndex": 11,
+                        "stageIndex": 4,
+                        "searchTerm": "Stamp Act",
+                        "gloss": "Contrast Revere’s disciplined firing-squad print with the chaotic icy brawl John Adams proved in court."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt3_l12_s5_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Revere’s propaganda",
+                    "lessonIndex": 11,
+                    "stageIndex": 4,
+                    "searchTerm": "Stamp Act",
+                    "gloss": "John Adams won mostly acquittals and Parliament dropped all Townshend duties except tea → poisoned trust across all thirteen colonies"
                   }
                 ]
               }
             ]
           },
           {
-            "id": "kt3_2",
+            "id": "kt3_l13",
             "code": "3.2",
             "tier": 2,
-            "label": "War of Independence, 1775–83",
-            "dateChip": "1776–83",
+            "label": "Tea Party & Congresses",
+            "dateChip": "1773–75",
+            "lessonIndex": 12,
+            "stageIndex": 0,
+            "searchTerm": "Intolerable",
+            "gloss": "KT 3.2: Tea Party, Intolerable Acts & Continental Congresses (1773–75): How did the Boston Tea Party and Intolerable Acts drive the colonies from protest to war?",
+            "children": [
+              {
+                "id": "ba_kt3_l13_s1",
+                "tier": 3,
+                "label": "The Tea Act & Boston Tea Party",
+                "dateChip": "1773",
+                "lessonIndex": 12,
+                "stageIndex": 0,
+                "searchTerm": "Tea",
+                "gloss": "The Tea Act & Boston Tea Party (1773): May 1773 law rescued East India Company with cheap direct tea — kept 3d tax to prove Parliament’s right",
+                "children": [
+                  {
+                    "id": "ba_kt3_l13_s1_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Tea Act trap",
+                    "lessonIndex": 12,
+                    "stageIndex": 0,
+                    "searchTerm": "Intolerable",
+                    "gloss": "May 1773 law rescued East India Company with cheap direct tea → kept 3d tax to prove Parliament’s right",
+                    "children": [
+                      {
+                        "id": "ba_kt3_l13_s1_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Tea Act trap · £10,000 tea dumped",
+                        "lessonIndex": 12,
+                        "stageIndex": 0,
+                        "searchTerm": "Intolerable",
+                        "gloss": "Never claim Patriots protested high tea prices — the Tea Act actually made legal tea CHEAPER than smuggled tea."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt3_l13_s1_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "£10,000 tea dumped",
+                    "lessonIndex": 12,
+                    "stageIndex": 0,
+                    "searchTerm": "Intolerable",
+                    "gloss": "Loosely disguised Sons of Liberty boarded three ships in Boston → rejected cheap tea as a taxation trick"
+                  }
+                ]
+              },
+              {
+                "id": "ba_kt3_l13_s2",
+                "tier": 3,
+                "label": "The Intolerable Acts (1774)",
+                "dateChip": "1774",
+                "lessonIndex": 12,
+                "stageIndex": 1,
+                "searchTerm": "Punishing",
+                "gloss": "The Intolerable Acts (1774): Furious over wrecked property, London passed four harsh Coercive Acts in spring 1774 — nicknamed Intolerable",
+                "children": [
+                  {
+                    "id": "ba_kt3_l13_s2_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Punishing Massachusetts",
+                    "lessonIndex": 12,
+                    "stageIndex": 1,
+                    "searchTerm": "Intolerable",
+                    "gloss": "Furious over wrecked property, London passed four harsh Coercive Acts in spring 1774 → nicknamed Intolerable",
+                    "children": [
+                      {
+                        "id": "ba_kt3_l13_s2_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Punishing Massachusetts · Quebec Act",
+                        "lessonIndex": 12,
+                        "stageIndex": 1,
+                        "searchTerm": "Intolerable",
+                        "gloss": "Distinguish British name Coercive Acts from colonist nickname Intolerable Acts — they describe the same 1774 punishment."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt3_l13_s2_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Quebec Act alarm",
+                    "lessonIndex": 12,
+                    "stageIndex": 1,
+                    "searchTerm": "Intolerable",
+                    "gloss": "Shut the port, curbed town meetings, moved official trials to Britain, and housed redcoats in buildings → terrified Protestant settlers everywhere"
+                  }
+                ]
+              },
+              {
+                "id": "ba_kt3_l13_s3",
+                "tier": 3,
+                "label": "First Continental Congress",
+                "dateChip": "1774",
+                "lessonIndex": 12,
+                "stageIndex": 2,
+                "searchTerm": "Solidarity",
+                "gloss": "First Continental Congress (September 1774): Virginia and South Carolina sent food carts to starving Boston — isolating Massachusetts failed completely",
+                "children": [
+                  {
+                    "id": "ba_kt3_l13_s3_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Solidarity backfire",
+                    "lessonIndex": 12,
+                    "stageIndex": 2,
+                    "searchTerm": "Intolerable",
+                    "gloss": "Virginia and South Carolina sent food carts to starving Boston → isolating Massachusetts failed completely",
+                    "children": [
+                      {
+                        "id": "ba_kt3_l13_s3_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Solidarity backfire · Boycott and",
+                        "lessonIndex": 12,
+                        "stageIndex": 2,
+                        "searchTerm": "Intolerable",
+                        "gloss": "Do not say the First Continental Congress declared independence — it sought repeal of the Intolerable Acts."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt3_l13_s3_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Boycott and militia",
+                    "lessonIndex": 12,
+                    "stageIndex": 2,
+                    "searchTerm": "Intolerable",
+                    "gloss": "Fifty-six delegates met in Philadelphia, September 1774"
+                  }
+                ]
+              },
+              {
+                "id": "ba_kt3_l13_s4",
+                "tier": 3,
+                "label": "Lexington & Concord (April 1775)",
+                "dateChip": "1775",
+                "lessonIndex": 12,
+                "stageIndex": 3,
+                "searchTerm": "Concord",
+                "gloss": "Lexington & Concord (April 1775): Before dawn 19 April 1775, General Gage sent 700 redcoats to seize stored colonial gunpowder",
+                "children": [
+                  {
+                    "id": "ba_kt3_l13_s4_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Concord powder raid",
+                    "lessonIndex": 12,
+                    "stageIndex": 3,
+                    "searchTerm": "Intolerable",
+                    "gloss": "Before dawn 19 April 1775, General Gage sent 700 redcoats to seize stored colonial gunpowder",
+                    "children": [
+                      {
+                        "id": "ba_kt3_l13_s4_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Concord powder raid · Bloody Boston",
+                        "lessonIndex": 12,
+                        "stageIndex": 3,
+                        "searchTerm": "Intolerable",
+                        "gloss": "Never blame one named side for firing the first shot at Lexington — historians still cannot prove who pulled the trigger."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt3_l13_s4_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Bloody Boston retreat",
+                    "lessonIndex": 12,
+                    "stageIndex": 3,
+                    "searchTerm": "Intolerable",
+                    "gloss": "Paul Revere warned minutemen → stone-wall fire caused 273 British casualties"
+                  }
+                ]
+              },
+              {
+                "id": "ba_kt3_l13_s5",
+                "tier": 3,
+                "label": "Second Continental Congress (May",
+                "dateChip": "1775",
+                "lessonIndex": 12,
+                "stageIndex": 4,
+                "searchTerm": "Emergency",
+                "gloss": "Second Continental Congress (May 1775): Second Congress met May 1775 — formed Continental Army and printed paper money",
+                "children": [
+                  {
+                    "id": "ba_kt3_l13_s5_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Emergency government",
+                    "lessonIndex": 12,
+                    "stageIndex": 4,
+                    "searchTerm": "Intolerable",
+                    "gloss": "Second Congress met May 1775 → formed Continental Army and printed paper money",
+                    "children": [
+                      {
+                        "id": "ba_kt3_l13_s5_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Emergency government · Olive Branch",
+                        "lessonIndex": 12,
+                        "stageIndex": 4,
+                        "searchTerm": "Intolerable",
+                        "gloss": "Show both tracks of May 1775 — Congress simultaneously built an army AND begged the King for peace."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt3_l13_s5_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Olive Branch rejected",
+                    "lessonIndex": 12,
+                    "stageIndex": 4,
+                    "searchTerm": "Intolerable",
+                    "gloss": "Named Virginian George Washington commander"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt3_l14",
+            "code": "3.3",
+            "tier": 2,
+            "label": "Common Sense & Saratoga",
+            "dateChip": "1776–78",
             "lessonIndex": 13,
             "stageIndex": 0,
             "searchTerm": "Saratoga",
-            "gloss": "KT 3.2: Thomas Paine's 'Common Sense'; Declaration of Independence; Thomas Jefferson; Saratoga (1777) & Yorktown (1781); Washington’s role, British mistakes & French & Spanish involvement; Peace of Paris (1783) (incl. Franklin).",
+            "gloss": "KT 3.3: Common Sense, Independence & Saratoga (1776–78): How did Common Sense, Washington’s leadership, and Saratoga transform the War of Independence?",
             "children": [
               {
-                "id": "kt3_2_s1",
+                "id": "ba_kt3_l14_s1",
                 "tier": 3,
-                "label": "Common Sense, Jefferson & Saratoga",
-                "dateChip": "1776–78",
+                "label": "Thomas Paine’s ‘Common Sense’ (1776)",
+                "dateChip": "1776",
                 "lessonIndex": 13,
-                "stageIndex": 1,
-                "searchTerm": "Declaration",
-                "gloss": "Paine sold 120,000 copies; Jefferson drafted Independence (4 July 1776); Saratoga (Oct 1777) won French (1778) & Spanish (1779) entry.",
+                "stageIndex": 0,
+                "searchTerm": "Monarchy",
+                "gloss": "Thomas Paine’s ‘Common Sense’ (1776): In January 1776, Thomas Paine’s plain 47-page pamphlet attacked kingship itself as absurd",
                 "children": [
                   {
-                    "id": "kt3_2_s1_c1",
+                    "id": "ba_kt3_l14_s1_c1",
                     "tier": 4,
                     "tag": "Cause",
-                    "label": "Washington kept army alive through Valley Forge",
+                    "label": "Monarchy spell broken",
                     "lessonIndex": 13,
-                    "stageIndex": 2,
-                    "searchTerm": "Valley Forge",
-                    "gloss": "Trenton lifted morale; von Steuben drilled regulars while Howe marched on Philadelphia instead of aiding Burgoyne.",
+                    "stageIndex": 0,
+                    "searchTerm": "Saratoga",
+                    "gloss": "In January 1776, Thomas Paine’s plain 47-page pamphlet attacked kingship itself as absurd",
                     "children": [
                       {
-                        "id": "kt3_2_s1_m1",
+                        "id": "ba_kt3_l14_s1_m1",
                         "tier": 5,
                         "badge": "G8–9",
-                        "label": "6,000 surrendered · global naval war",
+                        "label": "Monarchy spell broken · 120,000 copies",
                         "lessonIndex": 13,
-                        "stageIndex": 3,
-                        "searchTerm": "Rochambeau",
-                        "gloss": "Q3 Importance: Saratoga transformed a colonial rebellion into a global war against France and Spain."
+                        "stageIndex": 0,
+                        "searchTerm": "Saratoga",
+                        "gloss": "Remember Paine was English-born and wrote in plain tavern language rather than dense legal treaties."
                       }
                     ]
+                  },
+                  {
+                    "id": "ba_kt3_l14_s1_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "120,000 copies sold",
+                    "lessonIndex": 13,
+                    "stageIndex": 0,
+                    "searchTerm": "Saratoga",
+                    "gloss": "Skipped fancy Latin quotes"
                   }
                 ]
               },
               {
-                "id": "kt3_2_s2",
+                "id": "ba_kt3_l14_s2",
                 "tier": 3,
-                "label": "British Mistakes, Yorktown & Peace",
-                "dateChip": "1780–83",
-                "lessonIndex": 14,
-                "stageIndex": 2,
-                "searchTerm": "Peace of Paris",
-                "gloss": "Split generals, 3,000-mile supply lines, and De Grasse’s blockade trapped 8,000 under Cornwallis at Yorktown (19 Oct 1781).",
+                "label": "Jefferson & the Declaration of",
+                "dateChip": "1776",
+                "lessonIndex": 13,
+                "stageIndex": 1,
+                "searchTerm": "Drafted",
+                "gloss": "Jefferson & the Declaration of Independence: Adopted 4 July 1776 with edits by Adams and Franklin — echoed Locke’s life, liberty, pursuit of happiness",
                 "children": [
                   {
-                    "id": "kt3_2_s2_c1",
+                    "id": "ba_kt3_l14_s2_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Drafted by Jefferson",
+                    "lessonIndex": 13,
+                    "stageIndex": 1,
+                    "searchTerm": "Saratoga",
+                    "gloss": "Adopted 4 July 1776 with edits by Adams and Franklin → echoed Locke’s life, liberty, pursuit of happiness",
+                    "children": [
+                      {
+                        "id": "ba_kt3_l14_s2_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Drafted by Jefferson · Slavery",
+                        "lessonIndex": 13,
+                        "stageIndex": 1,
+                        "searchTerm": "Saratoga",
+                        "gloss": "Note carefully that Congress cut the anti-slave-trade clause on 4 July — it did NOT abolish slavery."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt3_l14_s2_c2",
                     "tier": 4,
                     "tag": "Result",
-                    "label": "Franklin won USA border to the Mississippi",
-                    "lessonIndex": 14,
+                    "label": "Slavery contradiction",
+                    "lessonIndex": 13,
+                    "stageIndex": 1,
+                    "searchTerm": "Saratoga",
+                    "gloss": "Blamed King George III personally → left freedom unfinished"
+                  }
+                ]
+              },
+              {
+                "id": "ba_kt3_l14_s3",
+                "tier": 3,
+                "label": "Washington’s Leadership: Trenton &",
+                "dateChip": "1776–78",
+                "lessonIndex": 13,
+                "stageIndex": 2,
+                "searchTerm": "Near",
+                "gloss": "Washington’s Leadership: Trenton & Valley Forge: Britain took New York and chased Washington across New Jersey as soldiers’ enlistments expired",
+                "children": [
+                  {
+                    "id": "ba_kt3_l14_s3_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Near collapse in 1776",
+                    "lessonIndex": 13,
+                    "stageIndex": 2,
+                    "searchTerm": "Saratoga",
+                    "gloss": "Britain took New York and chased Washington across New Jersey as soldiers’ enlistments expired",
+                    "children": [
+                      {
+                        "id": "ba_kt3_l14_s3_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Near collapse in 1776 · Valley Forge",
+                        "lessonIndex": 13,
+                        "stageIndex": 2,
+                        "searchTerm": "Saratoga",
+                        "gloss": "Avoid viewing Washington as winning every battle — he lost New York, yet survived to win the war."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt3_l14_s3_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Valley Forge winter",
+                    "lessonIndex": 13,
+                    "stageIndex": 2,
+                    "searchTerm": "Saratoga",
+                    "gloss": "Crossed icy river on Christmas 1776 → kept the army alive"
+                  }
+                ]
+              },
+              {
+                "id": "ba_kt3_l14_s4",
+                "tier": 3,
+                "label": "The Turning Point at Saratoga",
+                "dateChip": "1777",
+                "lessonIndex": 13,
+                "stageIndex": 3,
+                "searchTerm": "Broken",
+                "gloss": "The Turning Point at Saratoga (October 1777): Burgoyne marched south expecting Howe north up the Hudson — Howe sailed south to capture Philadelphia instead",
+                "children": [
+                  {
+                    "id": "ba_kt3_l14_s4_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Broken British pincer",
+                    "lessonIndex": 13,
                     "stageIndex": 3,
-                    "searchTerm": "de Grasse",
-                    "gloss": "Peace of Paris (3 Sept 1783) recognised US independence, returned Florida to Spain, and left Indigenous allies absent."
+                    "searchTerm": "Saratoga",
+                    "gloss": "Burgoyne marched south expecting Howe north up the Hudson → Howe sailed south to capture Philadelphia instead",
+                    "children": [
+                      {
+                        "id": "ba_kt3_l14_s4_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Broken British pincer · 6,000",
+                        "lessonIndex": 13,
+                        "stageIndex": 3,
+                        "searchTerm": "Saratoga",
+                        "gloss": "Pinpoint Howe’s choice to take Philadelphia as the fatal British blunder stranding Burgoyne at Saratoga."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt3_l14_s4_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "6,000 surrendered",
+                    "lessonIndex": 13,
+                    "stageIndex": 3,
+                    "searchTerm": "Saratoga",
+                    "gloss": "Stranded short of food and surrounded by Gates, Arnold, and militia"
+                  }
+                ]
+              },
+              {
+                "id": "ba_kt3_l14_s5",
+                "tier": 3,
+                "label": "French & Spanish Involvement",
+                "dateChip": "1778–79",
+                "lessonIndex": 13,
+                "stageIndex": 4,
+                "searchTerm": "French",
+                "gloss": "French & Spanish Involvement (1778–79): Franklin in Paris secured troops under Rochambeau, Lafayette, warships, powder, and vast loans",
+                "children": [
+                  {
+                    "id": "ba_kt3_l14_s5_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "French alliance 1778",
+                    "lessonIndex": 13,
+                    "stageIndex": 4,
+                    "searchTerm": "Saratoga",
+                    "gloss": "Franklin in Paris secured troops under Rochambeau, Lafayette, warships, powder, and vast loans",
+                    "children": [
+                      {
+                        "id": "ba_kt3_l14_s5_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "French alliance 1778 · Global naval war",
+                        "lessonIndex": 13,
+                        "stageIndex": 4,
+                        "searchTerm": "Saratoga",
+                        "gloss": "Credit Saratoga directly for unlocking French entry — France waited for proof America could win before risking war."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt3_l14_s5_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Global naval war",
+                    "lessonIndex": 13,
+                    "stageIndex": 4,
+                    "searchTerm": "Saratoga",
+                    "gloss": "Spain attacked Gulf Coast forts and besieged Gibraltar → forced stretched Britain to fight everywhere at once"
                   }
                 ]
               }
             ]
           },
           {
-            "id": "kt3_3",
-            "code": "3.3",
+            "id": "kt3_l15",
+            "code": "3.4",
             "tier": 2,
-            "label": "Aftermath: Slavery, Land & Exile",
+            "label": "Yorktown & Peace of Paris",
+            "dateChip": "1780–83",
+            "lessonIndex": 14,
+            "stageIndex": 0,
+            "searchTerm": "Yorktown",
+            "gloss": "KT 3.4: British Mistakes, Yorktown & the Peace of Paris (1778–83): Why did Britain lose the War of Independence and what did the Peace of Paris (1783) decide?",
+            "children": [
+              {
+                "id": "ba_kt3_l15_s1",
+                "tier": 3,
+                "label": "British Strategic & Tactical",
+                "dateChip": "1780–83",
+                "lessonIndex": 14,
+                "stageIndex": 0,
+                "searchTerm": "Three-thousand-mile",
+                "gloss": "British Strategic & Tactical Mistakes: Every musket, boot, and biscuit crossed the Atlantic taking up to three months — slow, costly logistics",
+                "children": [
+                  {
+                    "id": "ba_kt3_l15_s1_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Three-thousand-mile supply",
+                    "lessonIndex": 14,
+                    "stageIndex": 0,
+                    "searchTerm": "Yorktown",
+                    "gloss": "Every musket, boot, and biscuit crossed the Atlantic taking up to three months → slow, costly logistics",
+                    "children": [
+                      {
+                        "id": "ba_kt3_l15_s1_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Three-thousand-mile supply · Misjudged",
+                        "lessonIndex": 14,
+                        "stageIndex": 0,
+                        "searchTerm": "Yorktown",
+                        "gloss": "Never blame British defeat solely on weak troops — logistics, rival generals, and alienating neutrals caused failure."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt3_l15_s1_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Misjudged commitment",
+                    "lessonIndex": 14,
+                    "stageIndex": 0,
+                    "searchTerm": "Yorktown",
+                    "gloss": "Howe, Clinton, and Burgoyne rarely followed one unified plan → burning farms and Hessians angered neutrals"
+                  }
+                ]
+              },
+              {
+                "id": "ba_kt3_l15_s2",
+                "tier": 3,
+                "label": "The Southern War & Brutal Frontier",
+                "dateChip": "1778",
+                "lessonIndex": 14,
+                "stageIndex": 1,
+                "searchTerm": "Southern",
+                "gloss": "The Southern War & Brutal Frontier: After 1778, Britain took Savannah and Charleston hoping Loyalists would rally across Georgia and Carolinas",
+                "children": [
+                  {
+                    "id": "ba_kt3_l15_s2_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Southern Strategy gamble",
+                    "lessonIndex": 14,
+                    "stageIndex": 1,
+                    "searchTerm": "Yorktown",
+                    "gloss": "After 1778, Britain took Savannah and Charleston hoping Loyalists would rally across Georgia and Carolinas",
+                    "children": [
+                      {
+                        "id": "ba_kt3_l15_s2_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Southern Strategy gamble · Peninsula",
+                        "lessonIndex": 14,
+                        "stageIndex": 1,
+                        "searchTerm": "Yorktown",
+                        "gloss": "Explain WHY Britain marched into Virginia — relentless southern guerrillas exhausted supply lines first."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt3_l15_s2_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Peninsula trap",
+                    "lessonIndex": 14,
+                    "stageIndex": 1,
+                    "searchTerm": "Yorktown",
+                    "gloss": "Cornwallis found Loyalists badly outnumbered → exhausted Cornwallis marched north onto Virginia’s peninsula"
+                  }
+                ]
+              },
+              {
+                "id": "ba_kt3_l15_s3",
+                "tier": 3,
+                "label": "The Siege of Yorktown (October 1781)",
+                "dateChip": "1781",
+                "lessonIndex": 14,
+                "stageIndex": 2,
+                "searchTerm": "Sea",
+                "gloss": "The Siege of Yorktown (October 1781): French Admiral de Grasse defeated Britain’s fleet off the Chesapeake — cut Cornwallis’s rescue ships",
+                "children": [
+                  {
+                    "id": "ba_kt3_l15_s3_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Sea exit sealed",
+                    "lessonIndex": 14,
+                    "stageIndex": 2,
+                    "searchTerm": "Yorktown",
+                    "gloss": "French Admiral de Grasse defeated Britain’s fleet off the Chesapeake → cut Cornwallis’s rescue ships",
+                    "children": [
+                      {
+                        "id": "ba_kt3_l15_s3_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Sea exit sealed · 19 October 1781",
+                        "lessonIndex": 14,
+                        "stageIndex": 2,
+                        "searchTerm": "Yorktown",
+                        "gloss": "Always credit French naval blockade AND troops alongside Washington — Yorktown was a true allied victory."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt3_l15_s3_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "19 October 1781",
+                    "lessonIndex": 14,
+                    "stageIndex": 2,
+                    "searchTerm": "Yorktown",
+                    "gloss": "Washington and Rochambeau marched 17,000 allied soldiers south → ended Britain’s will to pay"
+                  }
+                ]
+              },
+              {
+                "id": "ba_kt3_l15_s4",
+                "tier": 3,
+                "label": "Collapse in London & Paris Talks",
+                "dateChip": "1782–83",
+                "lessonIndex": 14,
+                "stageIndex": 3,
+                "searchTerm": "North",
+                "gloss": "Collapse in London & Paris Talks (1782–83): Lord North cried Oh God, it is all over — exhausted taxpayers forced Parliament to halt offensive war",
+                "children": [
+                  {
+                    "id": "ba_kt3_l15_s4_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "North government fell",
+                    "lessonIndex": 14,
+                    "stageIndex": 3,
+                    "searchTerm": "Yorktown",
+                    "gloss": "Lord North cried Oh God, it is all over → exhausted taxpayers forced Parliament to halt offensive war",
+                    "children": [
+                      {
+                        "id": "ba_kt3_l15_s4_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "North government fell · Generous border",
+                        "lessonIndex": 14,
+                        "stageIndex": 3,
+                        "searchTerm": "Yorktown",
+                        "gloss": "Note that Franklin secured land to the Mississippi by negotiating separately with Britain, surprising France."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt3_l15_s4_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Generous border win",
+                    "lessonIndex": 14,
+                    "stageIndex": 3,
+                    "searchTerm": "Yorktown",
+                    "gloss": "Franklin, Adams, and Jay negotiated in Paris"
+                  }
+                ]
+              },
+              {
+                "id": "ba_kt3_l15_s5",
+                "tier": 3,
+                "label": "The Peace of Paris (September 1783)",
+                "dateChip": "1783",
+                "lessonIndex": 14,
+                "stageIndex": 4,
+                "searchTerm": "3",
+                "gloss": "The Peace of Paris (September 1783): Peace of Paris recognised US sovereignty, returned Florida to Spain, and promised fort evacuations",
+                "children": [
+                  {
+                    "id": "ba_kt3_l15_s5_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "3 September 1783",
+                    "lessonIndex": 14,
+                    "stageIndex": 4,
+                    "searchTerm": "Yorktown",
+                    "gloss": "Peace of Paris recognised US sovereignty, returned Florida to Spain, and promised fort evacuations",
+                    "children": [
+                      {
+                        "id": "ba_kt3_l15_s5_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "3 September 1783 · Absent Indigenous",
+                        "lessonIndex": 14,
+                        "stageIndex": 4,
+                        "searchTerm": "Yorktown",
+                        "gloss": "Always close Peace of Paris answers with WHO was ignored — Indigenous nations had zero seat at the negotiating table."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt3_l15_s5_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Absent Indigenous allies",
+                    "lessonIndex": 14,
+                    "stageIndex": 4,
+                    "searchTerm": "Yorktown",
+                    "gloss": "States largely ignored America’s promise to encourage returning seized Loyalist farms"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt3_l16",
+            "code": "3.5",
+            "tier": 2,
+            "label": "Slavery, Land & Loyalists",
             "dateChip": "1775–83",
             "lessonIndex": 15,
             "stageIndex": 0,
             "searchTerm": "Loyalists",
-            "gloss": "KT 3.3: Significance of American independence for slavery; Consequences of the war for Indigenous peoples; Impact of the war on Loyalists (incl. their resettlement in Nova Scotia & Niagara).",
+            "gloss": "KT 3.5: Aftermath: Slavery, Indigenous Peoples & Loyalists (1775–83+): Who gained and who lost most from American independence after 1783?",
             "children": [
               {
-                "id": "kt3_3_s1",
+                "id": "ba_kt3_l16_s1",
                 "tier": 3,
-                "label": "Slavery & the Book of Negroes",
+                "label": "Independence & Slavery: North vs",
                 "dateChip": "1775–83",
                 "lessonIndex": 15,
                 "stageIndex": 0,
-                "searchTerm": "Birchtown",
-                "gloss": "Dunmore’s 1775 offer freed rebel-held captives; 3,000+ entered the Book of Negroes, yet 700,000 stayed enslaved in the South.",
+                "searchTerm": "Dunmore’s",
+                "gloss": "Independence & Slavery: North vs. South: Virginia’s governor freed rebel-owned enslaved people joining Britain — drew tens of thousands off estates",
                 "children": [
                   {
-                    "id": "kt3_3_s1_c1",
+                    "id": "ba_kt3_l16_s1_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Dunmore’s 1775 offer",
+                    "lessonIndex": 15,
+                    "stageIndex": 0,
+                    "searchTerm": "Loyalists",
+                    "gloss": "Virginia’s governor freed rebel-owned enslaved people joining Britain → drew tens of thousands off estates",
+                    "children": [
+                      {
+                        "id": "ba_kt3_l16_s1_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Dunmore’s 1775 offer · Southern survival",
+                        "lessonIndex": 15,
+                        "stageIndex": 0,
+                        "searchTerm": "Loyalists",
+                        "gloss": "Never claim independence ended slavery nationwide — gradual abolition hit only the North while the South expanded."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt3_l16_s1_c2",
                     "tier": 4,
                     "tag": "Result",
-                    "label": "North began gradual abolition; South rebuilt",
+                    "label": "Southern survival",
                     "lessonIndex": 15,
-                    "stageIndex": 1,
-                    "searchTerm": "Dunmore",
-                    "gloss": "Pennsylvania passed gradual abolition (1780); 1,500 Black Loyalists built Birchtown amid harsh Nova Scotia bias."
+                    "stageIndex": 0,
+                    "searchTerm": "Loyalists",
+                    "gloss": "Quaker pressure and equality rhetoric sparked gradual abolition starting in Pennsylvania in 1780 → roughly 700,000 remained enslaved inside the new republic"
                   }
                 ]
               },
               {
-                "id": "kt3_3_s2",
+                "id": "ba_kt3_l16_s2",
                 "tier": 3,
-                "label": "Indigenous Loss & Loyalist Exile",
-                "dateChip": "1779–84",
+                "label": "The Book of Negroes & Black",
+                "dateChip": "1775–83",
                 "lessonIndex": 15,
-                "stageIndex": 2,
-                "searchTerm": "Nova Scotia",
-                "gloss": "Sullivan’s 1779 raid split the Haudenosaunee; 60,000–80,000 Loyalists fled to Nova Scotia, Niagara, Britain, and the Caribbean.",
+                "stageIndex": 1,
+                "searchTerm": "Carleton’s",
+                "gloss": "The Book of Negroes & Black Loyalists: Sir Guy Carleton defied Washington’s demand — logged over 3,000 Black Loyalists inside the Book of Negroes",
                 "children": [
                   {
-                    "id": "kt3_3_s2_c1",
+                    "id": "ba_kt3_l16_s2_c1",
                     "tier": 4,
-                    "tag": "Result",
-                    "label": "Canada gained 35k Loyalists & Grand River land",
+                    "tag": "Cause",
+                    "label": "Carleton’s refusal",
                     "lessonIndex": 15,
-                    "stageIndex": 4,
-                    "searchTerm": "Niagara",
-                    "gloss": "Joseph Brant led Mohawk families to Grand River while New Brunswick split from Nova Scotia in 1784.",
+                    "stageIndex": 1,
+                    "searchTerm": "Loyalists",
+                    "gloss": "Sir Guy Carleton defied Washington’s demand → logged over 3,000 Black Loyalists inside the Book of Negroes",
                     "children": [
                       {
-                        "id": "kt3_3_s2_m1",
+                        "id": "ba_kt3_l16_s2_m1",
                         "tier": 5,
                         "badge": "G8–9",
-                        "label": "Sullivan (1779) · Birchtown · New Brunswick",
+                        "label": "Carleton’s refusal · Birchtown to",
                         "lessonIndex": 15,
-                        "stageIndex": 4,
-                        "searchTerm": "Joseph Brant",
-                        "gloss": "Q3 Importance: Independence brought freedom for white Patriots yet dispossession and exile for thousands."
+                        "stageIndex": 1,
+                        "searchTerm": "Loyalists",
+                        "gloss": "Keep nuance — Black Loyalists gained legal freedom from sale, NOT equal farmland or full fairness in Nova Scotia."
                       }
                     ]
+                  },
+                  {
+                    "id": "ba_kt3_l16_s2_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Birchtown to Sierra Leone",
+                    "lessonIndex": 15,
+                    "stageIndex": 1,
+                    "searchTerm": "Loyalists",
+                    "gloss": "Recorded relief at freedom alongside freezing winter poverty and racial bias over Nova Scotia plots → roughly 1,200 sailed to Sierra Leone in 1792"
+                  }
+                ]
+              },
+              {
+                "id": "ba_kt3_l16_s3",
+                "tier": 3,
+                "label": "Consequences for Indigenous Peoples",
+                "dateChip": "1775–83",
+                "lessonIndex": 15,
+                "stageIndex": 2,
+                "searchTerm": "Split",
+                "gloss": "Consequences for Indigenous Peoples: Four of six nations backed Britain under Joseph Brant — Oneida and Tuscarora backed Patriots",
+                "children": [
+                  {
+                    "id": "ba_kt3_l16_s3_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Split Haudenosaunee",
+                    "lessonIndex": 15,
+                    "stageIndex": 2,
+                    "searchTerm": "Loyalists",
+                    "gloss": "Four of six nations backed Britain under Joseph Brant → Oneida and Tuscarora backed Patriots",
+                    "children": [
+                      {
+                        "id": "ba_kt3_l16_s3_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Split Haudenosaunee · Post-1783 land",
+                        "lessonIndex": 15,
+                        "stageIndex": 2,
+                        "searchTerm": "Loyalists",
+                        "gloss": "Do not treat all Indigenous nations as British allies — Oneida and Tuscarora fought alongside the Patriots."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt3_l16_s3_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Post-1783 land flood",
+                    "lessonIndex": 15,
+                    "stageIndex": 2,
+                    "searchTerm": "Loyalists",
+                    "gloss": "Washington’s campaign burned forty Iroquois towns and winter crops to starve resistance → triggered generations of dispossession"
+                  }
+                ]
+              },
+              {
+                "id": "ba_kt3_l16_s4",
+                "tier": 3,
+                "label": "Persecution & Flight of the",
+                "dateChip": "1775–83",
+                "lessonIndex": 15,
+                "stageIndex": 3,
+                "searchTerm": "One",
+                "gloss": "Persecution & Flight of the Loyalists: Around twenty per cent of white colonists stayed loyal — merchants, farmers, Anglican clergy, and labourers",
+                "children": [
+                  {
+                    "id": "ba_kt3_l16_s4_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "One in five loyal",
+                    "lessonIndex": 15,
+                    "stageIndex": 3,
+                    "searchTerm": "Loyalists",
+                    "gloss": "Around twenty per cent of white colonists stayed loyal → merchants, farmers, Anglican clergy, and labourers",
+                    "children": [
+                      {
+                        "id": "ba_kt3_l16_s4_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "One in five loyal · 60,000–80,000 fled",
+                        "lessonIndex": 15,
+                        "stageIndex": 3,
+                        "searchTerm": "Loyalists",
+                        "gloss": "Avoid picturing Loyalists as wealthy nobles only — ordinary farmers, labourers, and clergy stayed loyal too."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt3_l16_s4_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "60,000–80,000 fled",
+                    "lessonIndex": 15,
+                    "stageIndex": 3,
+                    "searchTerm": "Loyalists",
+                    "gloss": "Seized farms, stripped votes, banned from courts, and occasionally tarred and feathered neighbours → exiles sailed from New York, Charleston, and Savannah"
+                  }
+                ]
+              },
+              {
+                "id": "ba_kt3_l16_s5",
+                "tier": 3,
+                "label": "Resettlement in Nova Scotia &",
+                "dateChip": "1784",
+                "lessonIndex": 15,
+                "stageIndex": 4,
+                "searchTerm": "Nova",
+                "gloss": "Resettlement in Nova Scotia & Niagara: Nearly 35,000 Loyalists reached cold rocky Nova Scotia — New Brunswick split off in 1784",
+                "children": [
+                  {
+                    "id": "ba_kt3_l16_s5_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Nova Scotia wave",
+                    "lessonIndex": 15,
+                    "stageIndex": 4,
+                    "searchTerm": "Loyalists",
+                    "gloss": "Nearly 35,000 Loyalists reached cold rocky Nova Scotia → New Brunswick split off in 1784",
+                    "children": [
+                      {
+                        "id": "ba_kt3_l16_s5_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Nova Scotia wave · Two lasting nations",
+                        "lessonIndex": 15,
+                        "stageIndex": 4,
+                        "searchTerm": "Loyalists",
+                        "gloss": "Finish your 1713–83 narrative with both halves — the birth of the United States AND the Loyalist reshaping of Canada."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ba_kt3_l16_s5_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Two lasting nations",
+                    "lessonIndex": 15,
+                    "stageIndex": 4,
+                    "searchTerm": "Loyalists",
+                    "gloss": "Others trekked past Niagara into Upper Canada alongside Brant’s Mohawks granted Grand River land"
                   }
                 ]
               }
