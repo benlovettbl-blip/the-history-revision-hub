@@ -1,4 +1,4 @@
-const crimePunishmentData = {
+window.unitData = {
   "id": "crime_punishment",
   "title": "Paper 1: Crime and Punishment in Britain, c1000–present & Whitechapel",
   "subtitle": "Pearson Edexcel GCSE (9–1) History • Option 10 (1HI0/10)",
@@ -810,7 +810,20 @@ const crimePunishmentData = {
           "image": "/units/ks2_crime_and_punishment/assets/west_stow_anglo_saxon_village.jpg",
           "image_alt": "Timber-framed thatched halls at the reconstructed Anglo-Saxon settlement of West Stow in Suffolk",
           "caption": "Reconstructed timber halls at West Stow in Suffolk; in small Anglo-Saxon farming settlements of fifty to a hundred residents, everyone knew their neighbours.",
-          "pair_bridge": "Royal law codes vs unfree village labour"
+          "pair_bridge": "Royal law codes vs unfree village labour",
+          "plate_tabs": [
+            {
+              "label": "Saxon Village",
+              "image": "/units/ks2_crime_and_punishment/assets/west_stow_anglo_saxon_village.jpg",
+              "caption": "Reconstructed timber halls at West Stow in Suffolk; in small Anglo-Saxon farming settlements of fifty to a hundred residents, everyone knew their neighbours.",
+              "alt": "Timber-framed thatched halls at the reconstructed Anglo-Saxon settlement of West Stow in Suffolk"
+            },
+            {
+              "label": "Textus Code",
+              "image": "/images/crime_punishment/cinema/kt1_textus_roffensis_godes_feoh.png",
+              "caption": "Twelfth-century copy of King Æthelberht’s Anglo-Saxon law code (Textus Roffensis, Medway Archives Centre)."
+            }
+          ]
         },
         {
           "act": 2,
@@ -6385,8 +6398,8 @@ const crimePunishmentData = {
             "<span class=\"para-ref\">[1.1]</span> Across early modern England, everyday **crimes against the person** and property such as petty theft changed little from medieval villages. By contrast, **crimes against authority** expanded dramatically after 1534. Breaking with Rome, **King Henry VIII** declared himself Supreme Head of the Church of England.",
             "<span class=\"para-ref\">[1.2]</span> Once the monarch led both state and Church, **heresy** against the ruler’s religion fused closely with **treason**. Rejecting Henry’s Royal Supremacy cost Catholic Sir Thomas More his head for treason in 1535. Meanwhile, Protestant reformer **Anne Askew** was racked in the Tower and **burned at the stake** for heresy in 1546."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Across early modern England, everyday **crimes against the person** and property such as petty theft changed little from medieval villages. By contrast, **crimes against authority** expanded dramatically during the **English Reformation**. Breaking with Rome in **1534**, **King Henry VIII** declared himself Supreme Head of the Church of England.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Once the monarch led both state and Church, **heresy** against the ruler’s religion fused closely with **treason**. Rejecting Henry’s Royal Supremacy cost Catholic Sir Thomas More his head for treason in 1535. Meanwhile, Protestant reformer Anne Askew was racked in the Tower and **burned at the stake** for heresy in 1546.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Across early modern England, everyday **crimes against the person** and property such as petty theft changed little from medieval villages. By contrast, **crimes against authority** expanded dramatically during the **English Reformation**. Breaking with Rome in **1534**, **King Henry VIII** declared himself Supreme Head of the Church of England.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Once the monarch led both state and Church, **heresy** against the ruler’s religion fused closely with **treason**. Rejecting Henry’s Royal Supremacy cost Catholic Sir Thomas More his head for treason in 1535. Meanwhile, Protestant reformer Anne Askew was racked in the Tower and **burned at the stake** for heresy in 1546.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Across early modern England, everyday **crimes against the person** and property such as petty theft changed little from medieval villages. By contrast, **crimes against authority** expanded dramatically during the **English Reformation**. Breaking with Rome in 1534, **King Henry VIII** declared himself Supreme Head of the Church of England.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Once the monarch led both state and Church, **heresy** against the ruler’s religion fused closely with **treason**. Rejecting Henry’s Royal Supremacy cost Catholic Sir Thomas More his head for treason in 1535. Meanwhile, Protestant reformer Anne Askew was racked in the Tower and **burned at the stake** for heresy in 1546.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Across early modern England, everyday **crimes against the person** and property such as petty theft changed little from medieval villages. By contrast, **crimes against authority** expanded dramatically during the **English Reformation**. Breaking with Rome in 1534, **King Henry VIII** declared himself Supreme Head of the Church of England.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Once the monarch led both state and Church, **heresy** against the ruler’s religion fused closely with **treason**. Rejecting Henry’s Royal Supremacy cost Catholic Sir Thomas More his head for treason in 1535. Meanwhile, Protestant reformer Anne Askew was racked in the Tower and **burned at the stake** for heresy in 1546.</p>",
           "isReversed": false,
           "image": "/images/crime_punishment/kt2_smithfield_burning_foxes_martyrs.jpg",
           "image_alt": "1548 woodcut showing Anne Askew and three fellow Protestants bound to stakes inside a crowded ring at Smithfield",
@@ -11988,7 +12001,20 @@ const crimePunishmentData = {
           "image": "/units/ks2_crime_and_punishment/assets/eighteenth_century_mail_stagecoach.jpg",
           "image_alt": "Charles Cooper Henderson oil painting of a four-horse Royal Mail stagecoach speeding along an open country turnpike road",
           "caption": "Charles Cooper Henderson’s painting of the Louth–London Royal Mail stagecoach; before banknotes and mounted police patrols, coaches carrying cash across open heaths were prime targets.",
-          "pair_bridge": "Nineteenth-century ballad myth vs eyewitness coach robbery"
+          "pair_bridge": "Nineteenth-century ballad myth vs eyewitness coach robbery",
+          "plate_tabs": [
+            {
+              "label": "Mail Coach",
+              "image": "/units/ks2_crime_and_punishment/assets/eighteenth_century_mail_stagecoach.jpg",
+              "caption": "Charles Cooper Henderson’s painting of the Louth–London Royal Mail stagecoach; before banknotes and mounted police patrols, coaches carrying cash across open heaths were prime targets.",
+              "alt": "Charles Cooper Henderson oil painting of a four-horse Royal Mail stagecoach speeding along an open country turnpike road"
+            },
+            {
+              "label": "Hue & Cry 1831",
+              "image": "/images/crime_punishment/cinema/kt3_hue_and_cry_gazette_1831.jpg",
+              "caption": "Front page of Police Gazette; or, Hue and Cry, 6 August 1831 (British Library)."
+            }
+          ]
         },
         {
           "act": 2,
@@ -14775,7 +14801,20 @@ const crimePunishmentData = {
           "isReversed": false,
           "image": "/images/crime_punishment/kt3_bow_street_public_office.jpg",
           "image_alt": "1808 Rowlandson and Pugin aquatint showing magistrates, runners, and witnesses inside the Bow Street Public Office in London",
-          "caption": "Thomas Rowlandson and Augustus Pugin’s 1808 aquatint of the Bow Street Public Office (Microcosm of London), where the Fielding brothers coordinated London’s first paid detective runners."
+          "caption": "Thomas Rowlandson and Augustus Pugin’s 1808 aquatint of the Bow Street Public Office (Microcosm of London), where the Fielding brothers coordinated London’s first paid detective runners.",
+          "plate_tabs": [
+            {
+              "label": "Bow Street",
+              "image": "/images/crime_punishment/kt3_bow_street_public_office.jpg",
+              "caption": "Thomas Rowlandson and Augustus Pugin’s 1808 aquatint of the Bow Street Public Office (Microcosm of London), where the Fielding brothers coordinated London’s first paid detective runners.",
+              "alt": "1808 Rowlandson and Pugin aquatint showing magistrates, runners, and witnesses inside the Bow Street Public Office in London"
+            },
+            {
+              "label": "Met Helmet",
+              "image": "/images/crime_punishment/cinema/cp_met_custodian_helmet.jpg",
+              "caption": "Metropolitan Police Custodian helmet continuing Peel’s 1863 civilian pattern."
+            }
+          ]
         },
         {
           "act": 2,
@@ -24969,8 +25008,8 @@ const crimePunishmentData = {
             "<span class=\"para-ref\">[5.1]</span> Overcrowding and job scarcity ignited fierce **resentment** between long-settled Londoners, Irish labourers, and newly arrived Jewish tailors. Desperate refugees accepted tiny wages inside Jewish masters’ **sweatshops**, angering local workers who blamed immigrants for undercut pay and rising rents. Religious friction flared too: observant Jews rested on the Saturday **Sabbath** and worked on Sundays, clashing with Christian trading rules.",
             "<span class=\"para-ref\">[5.2]</span> Meanwhile, Eastern European exiles brought **socialism** and **anarchism** to the East End. Radicals published the Yiddish paper <em>Arbeter Fraint</em> (Worker’s Friend) and met at the **Berner Street** club, alarming Conservative ministers and police chiefs. Rising xenophobia boiled over into street **attacks on Jewish people**, especially in autumn 1888 when newspapers claimed no \"Englishman\" could commit the Ripper murders."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Overcrowding and job scarcity ignited fierce **resentment** between long-settled Londoners, Irish labourers, and newly arrived Jewish tailors. Desperate refugees accepted tiny wages inside Jewish masters’ **sweatshops**, angering local workers who blamed immigrants for undercut pay and rising rents. Religious friction flared too: observant Jews rested on the Saturday **Sabbath** and worked on Sundays, clashing with Christian trading rules.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Meanwhile, the **Social Democratic Federation** (SDF) and Eastern European exiles spread **socialism** and **anarchism** across the East End. Radicals published the Yiddish paper <em>Arbeter Fraint</em> (Worker’s Friend) and met at the **Berner Street** club, alarming Conservative ministers and police chiefs. Rising xenophobia boiled over into street **attacks on Jewish people**, especially in autumn 1888 when newspapers claimed no \"Englishman\" could commit the Ripper murders.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Overcrowding and job scarcity ignited fierce **resentment** between long-settled Londoners, Irish labourers, and newly arrived Jewish tailors. Desperate refugees accepted tiny wages inside Jewish masters’ **sweatshops**, angering local workers who blamed immigrants for undercut pay and rising rents. Religious friction flared too: observant Jews rested on the Saturday **Sabbath** and worked on Sundays, clashing with Christian trading rules.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Meanwhile, the **Social Democratic Federation** (SDF) and Eastern European exiles spread **socialism** and **anarchism** across the East End. Radicals published the Yiddish paper <em>Arbeter Fraint</em> (Worker’s Friend) and met at the **Berner Street** club, alarming Conservative ministers and police chiefs. Rising xenophobia boiled over into street **attacks on Jewish people**, especially in autumn 1888 when newspapers claimed no \"Englishman\" could commit the Ripper murders.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Overcrowding and job scarcity ignited fierce **resentment** between long-settled Londoners, Irish labourers, and newly arrived Jewish tailors. Desperate refugees accepted tiny wages inside Jewish masters’ **sweatshops**, angering local workers who blamed immigrants for undercut pay and rising rents. Religious friction flared too: observant Jews rested on the Saturday **Sabbath** and worked on Sundays, clashing with Christian trading rules.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Meanwhile, the **Social Democratic Federation** (SDF) and Eastern European exiles spread **socialism** and **anarchism** across the East End. Radicals published the Yiddish paper <em>Arbeter Fraint</em> (Worker’s Friend) and met at the Berner Street club, alarming Conservative ministers and police chiefs. Rising xenophobia boiled over into street **attacks on Jewish people**, especially in autumn 1888 when newspapers claimed no \"Englishman\" could commit the Ripper murders.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Overcrowding and job scarcity ignited fierce **resentment** between long-settled Londoners, Irish labourers, and newly arrived Jewish tailors. Desperate refugees accepted tiny wages inside Jewish masters’ **sweatshops**, angering local workers who blamed immigrants for undercut pay and rising rents. Religious friction flared too: observant Jews rested on the Saturday **Sabbath** and worked on Sundays, clashing with Christian trading rules.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Meanwhile, the **Social Democratic Federation** (SDF) and Eastern European exiles spread **socialism** and **anarchism** across the East End. Radicals published the Yiddish paper <em>Arbeter Fraint</em> (Worker’s Friend) and met at the Berner Street club, alarming Conservative ministers and police chiefs. Rising xenophobia boiled over into street **attacks on Jewish people**, especially in autumn 1888 when newspapers claimed no \"Englishman\" could commit the Ripper murders.</p>",
           "isReversed": false,
           "concept_widget": {
             "discussion_prompt": "Did economic competition or newspaper sensationalism play the larger role in sparking 1888 anti-Jewish violence?",
@@ -29828,4 +29867,3 @@ const crimePunishmentData = {
   ],
   "cover_image_position": "center 32%"
 };
-export default crimePunishmentData;

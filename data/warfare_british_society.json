@@ -4393,7 +4393,20 @@
           "isReversed": false,
           "image": "/images/warfare_british_society/l04_b1_harfleur_embarkation.jpg",
           "image_alt": "Historical artwork showing medieval English soldiers marching up stone port streets during the siege of Harfleur in 1415",
-          "caption": "Siege of Harfleur (1415), where muddy ditches and summer dysentery cost Henry V roughly a third of his invasion army (Public Domain)."
+          "caption": "Siege of Harfleur (1415), where muddy ditches and summer dysentery cost Henry V roughly a third of his invasion army (Public Domain).",
+          "plate_tabs": [
+            {
+              "label": "Harfleur",
+              "image": "/images/warfare_british_society/l04_b1_harfleur_embarkation.jpg",
+              "caption": "Siege of Harfleur (1415), where muddy ditches and summer dysentery cost Henry V roughly a third of his invasion army (Public Domain).",
+              "alt": "Historical artwork showing medieval English soldiers marching up stone port streets during the siege of Harfleur in 1415"
+            },
+            {
+              "label": "Bodkin Point",
+              "image": "/images/warfare_british_society/l01_src_c_bodkin_arrows.jpg",
+              "caption": "Excavated medieval iron bodkin arrowhead forged for royal longbowmen (PAS / British Museum)."
+            }
+          ]
         },
         {
           "stage": 2,
@@ -20462,8 +20475,8 @@
             "<span class=\"para-ref\">[4.1]</span> Securing peace after May 2003 proved far harder. Inspectors found zero active Weapons of Mass Destruction, ruining trust. Worse, US officials disbanded Iraq’s 400,000-man army overnight, turning angry armed soldiers jobless.",
             "<span class=\"para-ref\">[4.2]</span> Ruthless <strong>guerrilla warfare</strong> erupted across streets. Unarmoured British Snatch Land Rovers offered near-zero blast protection against hidden guerrilla roadside IED bombs. Before Basra exit in 2009, 179 British personnel dead (tiny beside 57,470 Somme casualties in one day) and 100,000+ Iraqi deaths darkened occupation."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Securing peace after May 2003 proved far harder. Inspectors found zero active Weapons of Mass Destruction, ruining trust. Worse, US officials disbanded Iraq’s 400,000-man army overnight, turning angry armed soldiers jobless.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Ruthless <strong>guerrilla warfare</strong> erupted across streets. Unarmoured British Snatch Land Rovers offered near-zero blast protection against hidden guerrilla roadside IED bombs. Before Basra exit in 2009, 179 British personnel were killed—far fewer than the 19,240 British soldiers killed on Day One of the Somme—while over 100,000 Iraqis died during occupation.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Securing peace after May 2003 proved far harder. Inspectors found zero active Weapons of Mass Destruction, ruining trust. Worse, US officials disbanded Iraq’s 400,000-man army overnight, turning angry armed soldiers jobless.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Ruthless <strong>guerrilla warfare</strong> erupted across streets. Unarmoured British Snatch Land Rovers offered near-zero blast protection against hidden guerrilla roadside IED bombs. Before Basra exit in 2009, 179 British personnel were killed—far fewer than the 19,240 British soldiers killed on Day One of the Somme—while over 100,000 Iraqis died during occupation.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Securing peace after May 2003 proved far harder. Inspectors found zero active Weapons of Mass Destruction, ruining trust. Worse, US officials disbanded Iraq’s 400,000-man army overnight, turning angry armed soldiers jobless.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Ruthless <strong>guerrilla warfare</strong> erupted across streets. Unarmoured British Snatch Land Rovers offered near-zero blast protection against hidden guerrilla roadside IED bombs. Before Basra exit in 2009, 179 British personnel were killed—far fewer than the 19,240 soldiers killed on Day One of the Somme. Over 100,000 Iraqis died during occupation.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Securing peace after May 2003 proved far harder. Inspectors found zero active Weapons of Mass Destruction, ruining trust. Worse, US officials disbanded Iraq’s 400,000-man army overnight, turning angry armed soldiers jobless.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Ruthless <strong>guerrilla warfare</strong> erupted across streets. Unarmoured British Snatch Land Rovers offered near-zero blast protection against hidden guerrilla roadside IED bombs. Before Basra exit in 2009, 179 British personnel were killed—far fewer than the 19,240 soldiers killed on Day One of the Somme. Over 100,000 Iraqis died during occupation.</p>",
           "level_4": "When no WMD turned up and US administrators disbanded Saddam’s 400,000-man army leaving angry armed veterans jobless, urban guerrillas launched deadly street IED ambushes—forcing British withdrawal from Basra in 2009.",
           "isReversed": true,
           "image": "/images/warfare_british_society/l16_b3_iraq_urban_patrol.jpg",
@@ -20514,7 +20527,7 @@
             "eyebrow": "Two-Act Iraq Verdict",
             "title": "21-Day Conventional Win vs Six-Year Insurgency & Political Fallout",
             "placement": "post_stage_5",
-            "prose_hash": "5cb1189d0956"
+            "prose_hash": "01a72a380a1b"
           }
         }
       ],
