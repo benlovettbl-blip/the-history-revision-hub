@@ -5,7 +5,7 @@
  * neutral terminology & UN resolutions reference, 120-question retrieval selector,
  * Who's Who dossier (20 balanced figures & institutions + 15 anchor dates),
  * 2026+ Paper 2 Period Study (Option P5) Exam Technique, 4 Annotated Grade 9 Models,
- * TWO Full Unseen Practice Papers (32 marks each, 52 mins each) + 8 Ruled Writing Pages
+ * TWO Full Unseen Practice Papers (32 marks each, 55 mins each) + 8 Ruled Writing Pages
  * apiece + Complete Grade 9 Worked Answers + Self-Marking Guides with live
  * 1-Click Mock Review Studio QRs, and KDP Listing Sheet for:
  *
@@ -73,9 +73,9 @@ export const CME_META = {
   retestCuratorNote:
     'Curator’s note: Even historians double-check whether UN Resolution 242 was 1967 and Resolution 338 was 1973. Write your tricky ones here.',
   examinerWarning:
-    'May include calmly weighing both Israeli and Palestinian perspectives in 52 minutes flat.',
-  examDuration: '52 mins (of 1h 45m)',
-  examDurationLong: '52 Minutes (Paper 2 Period Study)',
+    'May include calmly weighing both Israeli and Palestinian perspectives in 55 minutes flat.',
+  examDuration: '55 mins (of 1h 50m)',
+  examDurationLong: '55 Minutes (Paper 2 Period Study)',
   ktCountLabel: '3',
   ktSpanLabel: 'KT 1–KT 3',
   eraLabel: '1945–1995',
@@ -125,9 +125,25 @@ export const CME_META = {
   backCoverQuizBlurb:
     'Tiered recall questions across KT 1–KT 3 plus three Mixed-KT Challenges with a complete Answer Key at the back — ideal for solo checking or family quizzes.',
   copyrightProvenanceHtml:
-    '<p><b>Statutory Impartiality Notice:</b> Written strictly within the 1945&ndash;1995 examined syllabus window (with 1915&ndash;39 Mandate background) in full compliance with Sections 406 and 407 of the Education Act 1996 and DfE <i>Political impartiality in schools</i> guidance (updated March 2025). Israeli, Palestinian, Arab state, British, US, and UN perspectives are presented fairly and accurately without partisan advocacy.</p><p><b>Archival &amp; Cartographic Provenance:</b> All four territorial maps on page 42 (1947 UN Resolution 181, 1949 Armistice Green Line, June 1967 Six-Day War, and 1993&ndash;95 Oslo II Areas A, B &amp; C) are original HistoryStep cartographic plates rendered from Natural Earth public-domain coastlines (100% commercial Hub IP; zero AI artwork). No copyrighted external maps, agency press photos, or fictional historian extracts are reproduced.</p>',
+    '<p><b>Specification Update Notice (2025/2026+):</b> Fully aligned to Pearson Edexcel&rsquo;s revised Paper 2 assessment model: <b>1 hour 50 minutes total</b> (55 mins Period Study + 55 mins British Depth Study), split <b>Q1(a) &amp; Q1(b)</b> (4 + 4 marks), <b>Q2</b> 3-aspect Level 3 rule, and zero SPaG marks.</p><p><b>Statutory Impartiality Notice:</b> Written strictly within the 1945&ndash;1995 examined syllabus window (with 1915&ndash;39 Mandate background) in full compliance with Sections 406 and 407 of the Education Act 1996 and DfE <i>Political impartiality in schools</i> guidance (updated March 2025). Israeli, Palestinian, Arab state, British, US, and UN perspectives are presented fairly and accurately without partisan advocacy.</p><p><b>Archival &amp; Cartographic Provenance:</b> All four territorial maps on page 42 (1947 UN Resolution 181, 1949 Armistice Green Line, June 1967 Six-Day War, and 1993&ndash;95 Oslo II Areas A, B &amp; C) are original HistoryStep cartographic plates rendered from Natural Earth public-domain coastlines (100% commercial Hub IP; zero AI artwork). No copyrighted external maps, agency press photos, or fictional historian extracts are reproduced.</p>',
   backInsideMockBullet:
-    '<b>Full Printable Mock Papers &amp; Mark Schemes</b> &mdash; practise Paper 2 Period Study under authentic 52-minute timing.',
+    '<b>Full Printable Mock Papers &amp; Mark Schemes</b> &mdash; practise Paper 2 Period Study under authentic 55-minute timing.',
+  contentsMidWidgetHtml: `
+    <div class="cme-score-strip">
+      <div class="cme-sc-head">MY MIDDLE EAST TARGETS &amp; SCOREBOARD <span>Fill in as you complete quizzes &amp; mocks</span></div>
+      <div class="cme-sc-top">
+        <div><b>Target GCSE Grade:</b> <span class="cme-sc-line"></span></div>
+        <div><b>Paper 2 Exam Date:</b> <span class="cme-sc-line"></span></div>
+      </div>
+      <div class="cme-sc-grid">
+        <div class="cme-sc-cell"><span>KT 1 Quiz</span><b>___ / 20</b></div>
+        <div class="cme-sc-cell"><span>KT 2 Quiz</span><b>___ / 20</b></div>
+        <div class="cme-sc-cell"><span>KT 3 Quiz</span><b>___ / 20</b></div>
+        <div class="cme-sc-cell"><span>Mixed Quizzes</span><b>___ / 60</b></div>
+        <div class="cme-sc-cell"><span>Paper 2A</span><b>___ / 32</b></div>
+        <div class="cme-sc-cell"><span>Paper 2B</span><b>___ / 32</b></div>
+      </div>
+    </div>`,
   contentsBackmatterHtml: `
     <div><b>p. 38</b> &mdash; Connecting the 3 Key Topics</div>
     <div><b>p. 39</b> &mdash; My Re-Test List (25 Rows)</div>
@@ -341,14 +357,20 @@ export async function prepareCmeAtlasImages(rootDir) {
       key: 'map1967',
       file: 'public/images/cme_gcse_map_1967_six_day_war.svg',
       defs: '',
+      replacePattern: {
+        re: /<pattern\s+id="occupiedHatch67"[\s\S]*?<\/pattern>/i,
+        value: `<pattern id="occupiedHatch67" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="8" stroke="#111827" stroke-width="2.0"/></pattern>`,
+      },
       swaps: [
         ['#cbe8fb', '#f3f4f6'],
         ['#ede9df', '#f8fafc'],
         ['#dbeafe', '#e5e7eb'],
         ['#e0f2fe', '#f3f4f6'],
-        ['#f59e0b', '#374151'],
-        ['#fb923c', '#4b5563'],
-        ['#ea580c', '#1f2937'],
+        ['#f59e0b', '#374151', 'fill'],
+        ['#fb923c', 'url(#occupiedHatch67)', 'fill'],
+        ['#fb923c', '#111827', 'stroke'],
+        ['#ea580c', 'url(#occupiedHatch67)', 'fill'],
+        ['#ea580c', '#111827', 'stroke'],
         ['#c2410c', '#111827'],
         ['#9a3412', '#000000'],
         ['#b45309', '#111827'],
@@ -391,6 +413,9 @@ export async function prepareCmeAtlasImages(rootDir) {
   for (const sp of specs) {
     let svg = fs.readFileSync(path.join(rootDir, sp.file), 'utf8');
     svg = svg.replace(/THE HISTORY REVISION HUB/gi, 'HISTORYSTEP');
+    if (sp.replacePattern) {
+      svg = svg.replace(sp.replacePattern.re, sp.replacePattern.value);
+    }
     if (sp.defs) {
       if (/<defs>/i.test(svg)) {
         svg = svg.replace(/<defs>/i, `<defs>${sp.defs}`);
@@ -403,7 +428,7 @@ export async function prepareCmeAtlasImages(rootDir) {
       const re = new RegExp(`(${attr})="${from}"`, 'gi');
       svg = svg.replace(re, `$1="${to}"`);
     }
-    svg = svg.replace(/fill-opacity="0\.88"/g, 'fill-opacity="1"');
+    svg = svg.replace(/fill-opacity="0\.(?:88|78|72)"/g, 'fill-opacity="1"');
     const buf = await sharp(Buffer.from(svg))
       .resize({ width: 1050, fit: 'inside' })
       .grayscale()
@@ -424,14 +449,25 @@ export function buildCmeQuizSections(rootDir, selectLessonRetrievalQuestions, ge
   const badRe =
     /which of the following|which statement|which option|all of the above|none of the above|select the|tick the|source [a-e]\b|this (?:source|poster|photo|photograph|image|cartoon|extract|graph|chart|speech|document|map)|shown above|above extract|in the box|in the passage|as shown|refer to/i;
   const used = new Set();
+  const usedAnswers = new Set();
+  const normAns = (s) =>
+    String(s || '')
+      .toLowerCase()
+      .replace(/^the\s+/, '')
+      .replace(/[^a-z0-9]/g, '');
+  const polishAnswer = (at) =>
+    String(at || '')
+      .trim()
+      .replace(/The secret villa plot/i, 'The secret Sèvres Protocol')
+      .replace(/^UNLU$/i, 'UNLU (Unified National Leadership of the Uprising)');
 
   const pickFromLesson = (lessonId, k, ktTag) => {
     const lesson = unitData.lessons.find((l) => l.id === lessonId);
     if (!lesson) throw new Error(`Missing lesson "${lessonId}" in data/cme_new.json`);
     const clean = (lesson.quiz || []).filter((x) => {
       const qt = String(x.question || x.q || '').trim();
-      const at = String(x.answer || x.a || '').trim();
-      return qt && at && !badRe.test(qt) && !used.has(qt.toLowerCase());
+      const at = polishAnswer(x.answer || x.a || '');
+      return qt && at && !badRe.test(qt) && !used.has(qt.toLowerCase()) && !usedAnswers.has(normAns(at));
     });
     const picked = selectLessonRetrievalQuestions(clean, k);
     if (picked.length < k) {
@@ -439,8 +475,9 @@ export function buildCmeQuizSections(rootDir, selectLessonRetrievalQuestions, ge
     }
     return picked.map((item) => {
       const q = String(item.question || item.q || '').trim();
-      const a = String(item.answer || item.a || '').trim();
+      const a = polishAnswer(item.answer || item.a || '');
       used.add(q.toLowerCase());
+      usedAnswers.add(normAns(a));
       const { pips, level } = getQuizPip(item, a);
       return { lessonId, ktTag, q, a, pips, level };
     });
@@ -769,12 +806,12 @@ export function renderCmeRoadmapPage({ meta, totalPages }) {
         </div>
       </div>
       <div class="rm-box">
-        <div class="rm-box-title">Paper 2 Period Study Format (32 Marks &middot; ~52 Mins)</div>
+        <div class="rm-box-title">Paper 2P Format (2025/2026+ &middot; 32 Marks &middot; 55 Mins)</div>
         <div class="rm-chip-list">
-          <div class="rm-item"><b>Q1 &middot; Two Consequences (8m = 2&times;4m)</b><span>Two distinct outcomes AFTER the event + &ldquo;this meant&rdquo; link + facts.</span></div>
-          <div class="rm-item"><b>Q2 &middot; Analytical Narrative (8m)</b><span>3&ndash;4 linked stages in order (start &rarr; turning point &rarr; outcome). Zero diary style.</span></div>
+          <div class="rm-item"><b>Q1(a) &amp; Q1(b) &middot; Split Consequences (8m = 4 + 4m)</b><span>Two distinct outcomes AFTER each named event + &ldquo;this meant&rdquo; link + facts.</span></div>
+          <div class="rm-item"><b>Q2 &middot; Analytical Narrative (8m)</b><span>3&ndash;4 linked stages in order (3+ aspects for Level 3). Zero diary style.</span></div>
           <div class="rm-item"><b>Q3 &middot; Importance of Two Events (16m = 2&times;8m)</b><span>Pick 2 of 3 choices. Explain WHAT DIFFERENCE X made for Y in every paragraph.</span></div>
-          <div class="rm-item"><b>NO Sources &middot; NO SPaG Bonus</b><span>Pure AO1/AO2 prose. Paper 2 combines Period Study (52m) + British Depth (53m).</span></div>
+          <div class="rm-item"><b>NO Sources &middot; NO SPaG Bonus</b><span>Pure AO1/AO2 prose. Combined Paper 2 is now 1 hr 50 mins (55m + 55m).</span></div>
         </div>
       </div>
     </div>
@@ -967,31 +1004,31 @@ export function renderCmeTerminologyPage({ meta, pageNo, totalPages }) {
 export function renderCmeExamTechniquePage({ meta, pageNo, totalPages }) {
   const cards = [
     {
-      qNum: 'Q1',
-      sec: 'Two Consequences (2 × 4 marks)',
+      qNum: 'Q1(a) & Q1(b)',
+      sec: 'Two Separate Consequences (4 + 4 marks)',
       marks: '8 marks · 12 mins',
-      stem: 'Explain two consequences of…',
+      stem: '1(a) Explain one consequence of [Event A] · 1(b) Explain one consequence of [Event B]',
       steps: [
-        'Write two SEPARATE short boxes or paragraphs — Consequence 1 (4m) and Consequence 2 (4m).',
+        'Updated 2025/2026+ format: Q1 is now split into two distinct 4-mark consequence questions (6 mins each).',
         'Strictly focus on what happened AFTER and AS A RESULT of the event — zero causes from before it!',
-        'Hit ~55–70 words each: name the consequence + explicit link (“This meant…” / “As a result…”) + 2 exact facts.',
+        'Hit ~55–70 words each: name 1 clear consequence + explicit link (“This meant…” / “As a result…”) + 2 exact facts.',
       ],
     },
     {
       qNum: 'Q2',
       sec: 'Analytical Narrative Account',
-      marks: '8 marks · 15 mins',
+      marks: '8 marks · 16 mins',
       stem: 'Write a narrative account analysing the key events of… (2 bullet points)',
       steps: [
         'Write 3–4 chronological phases from beginning to turning point to outcome (~210–275 words total).',
-        'Include at least 3 distinct aspects of content (the 2 bullet hints + your own linking knowledge) to unlock Level 3.',
+        '2025/2026+ update: the old hard Level 2 stimulus cap is gone, BUT Level 3 (6–8m) STILL requires 3+ distinct aspects of content.',
         'Link EVERY step causally (“This triggered…”, “Consequently…”, “The final straw was…”). Never write as a diary!',
       ],
     },
     {
       qNum: 'Q3',
       sec: 'Importance of Two Events (Pick 2 of 3)',
-      marks: '16 marks (2 × 8m) · 25 mins',
+      marks: '16 marks (2 × 8m) · 27 mins',
       stem: 'Explain the importance of X for Y. (Choose TWO of three bullet choices)',
       steps: [
         'Tick your TWO strongest bullet choices clearly before starting — NEVER attempt all three (you only waste time).',
@@ -1005,20 +1042,20 @@ export function renderCmeExamTechniquePage({ meta, pageNo, totalPages }) {
   <section class="page verso info-page exam-page cme-exam-tech" data-page="${pageNo}" data-kind="exam-technique">
     <header class="mini-bar">
       <div class="brand">HistoryStep &middot; Paper 2P Exam Technique Cheat Sheet</div>
-      <div class="mini-right">1HI0/P5 &middot; 2026 Onwards</div>
+      <div class="mini-right">1HI0/P5 &middot; 2025/2026+ Format</div>
     </header>
 
     <div class="ex-banner">
       <div>
         <h1>Paper 2 Period Study: Conflict in the Middle East, 1945&ndash;95</h1>
-        <p>Aligned to Pearson Edexcel GCSE (9&ndash;1) History, Option P5 (2026+) &middot; <b>32 Marks &middot; ~52 Minutes</b> (inside 1 hr 45 mins Paper 2 total with British Depth Study) &middot; <b>20% of GCSE</b></p>
+        <p>Aligned to Pearson Edexcel GCSE (9&ndash;1) History, Option P5 (2025/2026+) &middot; <b>32 Marks &middot; 55 Minutes</b> (inside extended 1 hr 50 mins Paper 2 total with British Depth Study) &middot; <b>20% of GCSE</b></p>
       </div>
     </div>
 
     <div class="ex-timing-strip">
-      <div class="ex-tbox"><b>Q1 &middot; Two Consequences</b><span>2 separate 4m boxes<br><b>8 marks &middot; 12 mins</b></span></div>
-      <div class="ex-tbox"><b>Q2 &middot; Narrative Account</b><span>3&ndash;4 linked stages in order<br><b>8 marks &middot; 15 mins</b></span></div>
-      <div class="ex-tbox"><b>Q3 &middot; Two of Three Choices</b><span>2 &times; 8m &ldquo;importance for Y&rdquo;<br><b>16 marks &middot; 25 mins</b></span></div>
+      <div class="ex-tbox"><b>Q1(a) &amp; Q1(b) &middot; Split</b><span>2 separate 4m parts<br><b>8 marks &middot; 12 mins</b></span></div>
+      <div class="ex-tbox"><b>Q2 &middot; Narrative Account</b><span>3&ndash;4 linked stages in order<br><b>8 marks &middot; 16 mins</b></span></div>
+      <div class="ex-tbox"><b>Q3 &middot; Two of Three Choices</b><span>2 &times; 8m &ldquo;importance for Y&rdquo;<br><b>16 marks &middot; 27 mins</b></span></div>
     </div>
 
     <div class="ex-cards cme-ex-cards">
@@ -1043,13 +1080,13 @@ export function renderCmeExamTechniquePage({ meta, pageNo, totalPages }) {
     </div>
 
     <div class="ex-check-strip" style="margin-top:3.5mm;">
-      <b>COMBINED PAPER 2 TIMING TRAP:</b> In the real exam you sit <b>both</b> Period Study (32m) and British Depth Study (32m) in <b>1 hr 45 mins</b>. Set a strict alarm mentally at <b>52 minutes</b> so you do not steal time from your British Depth Study 16-mark essay. Remember: there are <b>NO primary sources</b> and <b>NO +4 SPaG marks</b> on Option P5!
+      <b>COMBINED PAPER 2 TIMING UPDATE (2025/2026+):</b> Edexcel extended Paper 2 from 1h 45m to <b>1 hr 50 mins</b> (Booklet P Period Study + Booklet B British Depth Study). Set a strict mental alarm at <b>55 minutes</b> so you do not steal time from your British Depth Study 16-mark essay. Remember: there are <b>NO primary sources</b> and <b>NO +4 SPaG marks</b> on Option P5!
     </div>
 
     <div class="cme-ao-mini">
       <div class="sec-h">Paper 2P Question Formula At A Glance <span>Copy this plan onto your exam paper margin</span></div>
       <div class="cme-ao-grid">
-        <div><b>Q1 Formula (4m &times; 2):</b><br>Consequence &rarr; Exact fact/date &rarr; <i>&ldquo;This meant that&hellip;&rdquo;</i></div>
+        <div><b>Q1(a)/(b) Formula (4m + 4m):</b><br>Consequence &rarr; Exact fact/date &rarr; <i>&ldquo;This meant that&hellip;&rdquo;</i></div>
         <div><b>Q2 Formula (8m):</b><br>Start &rarr; <i>&ldquo;This led to&hellip;&rdquo;</i> &rarr; Turn &rarr; <i>&ldquo;As a result&hellip;&rdquo;</i> &rarr; Outcome</div>
         <div><b>Q3 Formula (8m &times; 2):</b><br>Factor 1 tied to Y + Link to Y &middot; Factor 2 tied to Y + Link to Y</div>
       </div>
@@ -1065,9 +1102,9 @@ export function renderCmeExamTechniquePage({ meta, pageNo, totalPages }) {
 export function renderCmeCapsGlossaryPage({ meta, pageNo, totalPages }) {
   const traps = [
     ['1. Writing Causes Instead of Consequences on Q1', 'Explaining why a war started earns 0 on a consequence question. Focus strictly on what happened AFTER the named event.'],
-    ['2. Two Versions of the Same Consequence', 'Saying “refugees lost homes” in Box 1 and “refugees lived in camps” in Box 2 risks overlap. Pick two distinct angles (e.g. land vs diplomacy).'],
+    ['2. Overlapping or Mixing Causes Across Q1(a) & Q1(b)', 'On split Q1(a) & Q1(b) (or paired prompts), keep each answer strictly tied to its own post-event result with zero repeated facts.'],
     ['3. Listing Events Without Causal Links on Q2', '“Then… next… after that…” stalls at Level 2 (3–5/8). Use “this provoked”, “consequently”, and “as a result” to prove WHY each step triggered the next.'],
-    ['4. Missing a 3rd Aspect of Content on Q2', 'Repeating only the two printed stimulus bullet points caps Q2 below top Level 3. Add a genuine 3rd event from your own knowledge inside the date window.'],
+    ['4. Missing a 3rd Aspect of Content on Q2', 'Even after the 2025 cap update, Level 3 (6–8/8) strictly requires 3+ distinct aspects of content. Add a genuine 3rd event from your own knowledge inside the date window.'],
     ['5. Turning Q3 Into a Chronological Story', 'Retelling what happened during Camp David or Oslo without answering “importance for Y” stalls in Level 2. End every paragraph naming Y directly.'],
     ['6. Answering All Three Choices on Q3', 'You only earn marks for TWO of the three options. Trying all three wastes 10–12 minutes needed for your British Depth Study essay.'],
     ['7. Drifting Outside 1945–1995 Dates', 'Never reference events after November 1995 (like Second Intifada or post-2000 conflicts) in Q1, Q2, or Q3. Examiners award zero credit outside the syllabus.'],
@@ -1088,7 +1125,7 @@ export function renderCmeCapsGlossaryPage({ meta, pageNo, totalPages }) {
   ];
 
   return `
-  <section class="page recto info-page caps-page" data-page="${pageNo}" data-kind="caps-glossary">
+  <section class="page recto info-page caps-page cme-caps-page" data-page="${pageNo}" data-kind="caps-glossary">
     <header class="mini-bar">
       <div class="brand">HistoryStep &middot; Mark Caps &amp; Command-Word Glossary</div>
       <div class="mini-right">${esc(meta.shortTitle)}</div>
@@ -1110,6 +1147,10 @@ export function renderCmeCapsGlossaryPage({ meta, pageNo, totalPages }) {
       </table>
     </div>
 
+    <div class="ex-check-strip cme-caps-clock">
+      <b>2025/2026+ PAPER 2P CLOCK:</b> <b>55 mins total</b> (of 1 hr 50 mins combined Paper 2) = <b>Q1(a) &amp; Q1(b): 12 mins</b> (6 + 6) &middot; <b>Q2 Narrative: 16 mins</b> &middot; <b>Q3 (2 of 3 choices): 27 mins</b> (13.5 + 13.5) &middot; <b>Zero sources &middot; Zero SPaG</b>.
+    </div>
+
     <footer class="footer">
       <span>HistoryStep &middot; historystep.co.uk</span>
       <span>Page ${pageNo} of ${totalPages}</span>
@@ -1124,22 +1165,22 @@ export function renderCmeCapsGlossaryPage({ meta, pageNo, totalPages }) {
 
 export function renderCmeModelsPage1({ meta, pageNo, totalPages }) {
   return `
-  <section class="page verso info-page models-page cme-model-fill" data-page="${pageNo}" data-kind="models-q1">
+  <section class="page verso info-page models-page cme-model-fill cme-tight-foot" data-page="${pageNo}" data-kind="models-q1">
     <header class="mini-bar">
       <div class="brand">HistoryStep &middot; Grade 9 Worked Model Answers (1 of 4)</div>
-      <div class="mini-right">Q1 &middot; Two Consequences (8m)</div>
+      <div class="mini-right">Q1(a) &amp; Q1(b) &middot; Consequences (8m)</div>
     </header>
 
     <div class="md-intro" style="margin-bottom:2.4mm;">
-      <h1>Worked Model Q1: Two Consequences (8 marks = 2 &times; 4m)</h1>
+      <h1>Worked Model Q1: Split Consequences (8 marks = 4 + 4m)</h1>
       <p>Notice how concise real 4/4 Year 11 answers are: roughly <b>55&ndash;70 words each</b>, strictly focused on what changed <i>after</i> the war, with balanced Israeli and Palestinian outcomes.</p>
     </div>
 
-    <div class="md-stem md-stem-lg" style="margin-bottom:3mm;"><b>Question 1:</b> Explain two consequences of the <b>Arab-Israeli War of 1948&ndash;49</b>. <span>[8 marks &middot; 12 mins]</span></div>
+    <div class="md-stem md-stem-lg" style="margin-bottom:3mm;"><b>Question 1(a) &amp; 1(b):</b> Explain one territorial consequence <b>[4]</b> and one human consequence <b>[4]</b> of the <b>Arab-Israeli War of 1948&ndash;49</b>. <span>[8 marks &middot; 12 mins]</span></div>
 
     <div class="md-block md-block-padded">
       <div class="md-bhead">
-        <div><span class="ex-qnum">CONSEQUENCE 1</span><span class="md-btitle">Territorial Expansion &amp; the 1949 Green Line</span></div>
+        <div><span class="ex-qnum">Q1 (a)</span><span class="md-btitle">Territorial Expansion &amp; the 1949 Green Line</span></div>
         <span class="ex-marks">4 / 4 marks</span>
       </div>
       <div class="md-answer md-answer-p66">
@@ -1155,7 +1196,7 @@ export function renderCmeModelsPage1({ meta, pageNo, totalPages }) {
 
     <div class="md-block md-block-padded">
       <div class="md-bhead">
-        <div><span class="ex-qnum">CONSEQUENCE 2</span><span class="md-btitle">The Palestinian Refugee Crisis (al-Nakba)</span></div>
+        <div><span class="ex-qnum">Q1 (b)</span><span class="md-btitle">The Palestinian Refugee Crisis (al-Nakba)</span></div>
         <span class="ex-marks">4 / 4 marks</span>
       </div>
       <div class="md-answer md-answer-p66">
@@ -1179,6 +1220,15 @@ export function renderCmeModelsPage1({ meta, pageNo, totalPages }) {
       </table>
     </div>
 
+    <div class="cme-upgrade-box">
+      <div class="cme-up-h">GRADE 5 &rarr; GRADE 9 UPGRADE LAB: AVOIDING THE &ldquo;CAUSES INSTEAD OF CONSEQUENCES&rdquo; TRAP</div>
+      <div class="cme-up-weak">&ldquo;War broke out in May 1948 because the Irgun bombed the King David Hotel in July 1946, Britain could not control Palestine, and Arab leaders rejected UN Resolution 181 partition.&rdquo;</div>
+      <ul>
+        <li><b>Why this scores 0/4 on Q1:</b> Every single fact happened <i>before</i> the 1948&ndash;49 war &mdash; it explains the <b>causes</b> of fighting, not its <b>post-1949 consequences</b>.</li>
+        <li><b>The 4/4 fix (above):</b> Start straight at the aftermath: <b>78% vs 56%, Rhodes Armistice Green Line, Jordan in West Bank, Egypt in Gaza, 700,000&ndash;750,000 refugees &amp; UNRWA 1949</b>.</li>
+      </ul>
+    </div>
+
     <div class="md-cap-strip md-cap-standalone">
       <b>COMMON CAP TO AVOID:</b> Writing about <b>why</b> war broke out in May 1948 (like UN Res 181 rejection or the King David Hotel bombing) earns <b>0 marks</b> on Q1!
     </div>
@@ -1192,7 +1242,7 @@ export function renderCmeModelsPage1({ meta, pageNo, totalPages }) {
 
 export function renderCmeModelsPage2({ meta, pageNo, totalPages }) {
   return `
-  <section class="page recto info-page models-page cme-model-fill" data-page="${pageNo}" data-kind="models-q2">
+  <section class="page recto info-page models-page cme-model-fill cme-tight-foot" data-page="${pageNo}" data-kind="models-q2">
     <header class="mini-bar">
       <div class="brand">HistoryStep &middot; Grade 9 Worked Model Answers (2 of 4)</div>
       <div class="mini-right">Q2 &middot; Analytical Narrative (8m)</div>
@@ -1205,7 +1255,7 @@ export function renderCmeModelsPage2({ meta, pageNo, totalPages }) {
 
     <div class="md-bhead md-bhead-top">
       <div><span class="ex-qnum">Q2</span><span class="md-btitle">Linking Cause &amp; Effect Chronologically</span></div>
-      <span class="ex-marks">8 / 8 marks &middot; 15 mins</span>
+      <span class="ex-marks">8 / 8 marks &middot; 16 mins</span>
     </div>
     <div class="md-stem md-stem-lg" style="margin-bottom:2mm;">Write a narrative account analysing the key events of the <b>Suez Crisis, 1956&ndash;57</b>. <span>[8 marks]</span></div>
     <div class="md-stim md-stim-lg" style="margin-bottom:2.8mm;">You may use the following in your answer: &bull; Nasser&rsquo;s nationalisation of the Suez Canal &bull; The secret S&egrave;vres agreement &mdash; <i>You must also use information of your own.</i></div>
@@ -1214,6 +1264,24 @@ export function renderCmeModelsPage2({ meta, pageNo, totalPages }) {
       <p><span class="md-tag-inline">1 &middot; TRIGGER</span> The crisis began in July 1956 when Egyptian President Gamal Abdel Nasser nationalised the Suez Canal Company to fund the Aswan High Dam after the USA and Britain withdrew their loans. This bold step challenged British and French imperial control over a vital oil waterway and angered Israel, which already faced cross-border fedayeen raids from Gaza and blocked access to the Straits of Tiran.</p>
       <p><span class="md-tag-inline">2 &middot; TURNING POINT</span> As a result of Nasser&rsquo;s move, Britain, France, and Israel signed the secret S&egrave;vres Protocol in October 1956. Under this deal, Israeli troops invaded Sinai on 29 October to threaten the canal, giving Britain and France a pre-arranged excuse to demand a ceasefire and land paratroopers at Port Said in early November. This turned a regional dispute into a full international crisis.</p>
       <p><span class="md-tag-inline">3 &middot; OUTCOME</span> However, the invasion backfired immediately because both superpowers condemned it at the United Nations. US President Eisenhower threatened to block loans supporting the British pound, while the Soviet Union warned of military intervention. Forced to accept a ceasefire, Britain and France withdrew by December 1956, Israel pulled out of Sinai by March 1957 as UNEF peacekeepers arrived, and Anthony Eden resigned. Consequently, British imperial power collapsed while Nasser emerged as a hero of Arab nationalism, helping inspire Egypt and Syria to form the United Arab Republic in 1958.</p>
+    </div>
+
+    <div class="cme-plan-bar">
+      <div class="cme-pb-h">3-PHASE EXAM PLAN (SUEZ 1956&ndash;57 &mdash; 2 MINS BEFORE WRITING)</div>
+      <div class="cme-pb-grid">
+        <div><b>1. Trigger (Jul 1956):</b> Aswan loan pulled &rarr; Nasser nationalises Suez Canal.</div>
+        <div><b>2. Turning Point (Oct&ndash;Nov):</b> Secret S&egrave;vres Protocol &rarr; Sinai invasion &amp; Port Said.</div>
+        <div><b>3. Outcome (1956&ndash;58):</b> Eisenhower/UN pressure &rarr; UNEF, Eden resigns &amp; UAR 1958.</div>
+      </div>
+    </div>
+
+    <div class="cme-upgrade-box">
+      <div class="cme-up-h">GRADE 5 &rarr; GRADE 9 UPGRADE LAB: FLAT &ldquo;AND THEN&hellip;&rdquo; LIST VS ANALYTICAL NARRATIVE</div>
+      <div class="cme-up-weak">&ldquo;Nasser took the Suez Canal in 1956. Then Israel attacked Egypt and Britain and France joined in. After that America told them to stop so they went home.&rdquo;</div>
+      <ul>
+        <li><b>Why this caps at Level 1&ndash;2 (3/8):</b> Weak sequencing (&ldquo;Then&rdquo;, &ldquo;After that&rdquo;), skips Aswan loans, secret S&egrave;vres collusion, UNEF, Eden, and UAR 1958.</li>
+        <li><b>The 8/8 fix (above):</b> Connects <b>Aswan &rarr; S&egrave;vres &rarr; Port Said &rarr; Eisenhower/USSR pressure &rarr; UNEF &amp; UAR 1958</b> with explicit causal links throughout.</li>
+      </ul>
     </div>
 
     <div class="md-why md-why-p67">
@@ -1238,7 +1306,7 @@ export function renderCmeModelsPage2({ meta, pageNo, totalPages }) {
 
 export function renderCmeModelsPage3({ meta, pageNo, totalPages }) {
   return `
-  <section class="page verso info-page models-page cme-model-fill" data-page="${pageNo}" data-kind="models-q3a">
+  <section class="page verso info-page models-page cme-model-fill cme-tight-foot" data-page="${pageNo}" data-kind="models-q3a">
     <header class="mini-bar">
       <div class="brand">HistoryStep &middot; Grade 9 Worked Model Answers (3 of 4)</div>
       <div class="mini-right">Q3 Example A &middot; Importance (8m)</div>
@@ -1251,13 +1319,31 @@ export function renderCmeModelsPage3({ meta, pageNo, totalPages }) {
 
     <div class="md-bhead md-bhead-top">
       <div><span class="ex-qnum">Q3 (A)</span><span class="md-btitle">Linking Event X Directly Back to Focus Y</span></div>
-      <span class="ex-marks">8 / 8 marks &middot; 12&ndash;13 mins</span>
+      <span class="ex-marks">8 / 8 marks &middot; 13.5 mins</span>
     </div>
     <div class="md-stem md-stem-lg" style="margin-bottom:2.8mm;">Explain the importance of <b>the oil crisis of 1973&ndash;74</b> for <b>superpower involvement in the Middle East</b>. <span>[8 marks]</span></div>
 
     <div class="md-answer md-answer-p67 cme-answer-tall">
       <p><span class="md-tag-inline">POINT 1 &middot; US SHIFT</span> The 1973&ndash;74 oil crisis was vital because it forced the United States to treat Middle East diplomacy as an urgent domestic priority. After OPEC Arab producers cut output and imposed an embargo on Western states backing Israel in the Yom Kippur War, oil prices quadrupled and petrol queues damaged American and European economies. Therefore, US Secretary of State Henry Kissinger could no longer leave the conflict frozen after the 1967 war. He launched relentless shuttle diplomacy between Jerusalem, Cairo, and Damascus in 1974 and 1975, brokering Sinai I and Sinai II to stabilise supplies and reassure allies. This meant US involvement shifted from mainly arming Israel to actively leading regional peace talks.</p>
       <p><span class="md-tag-inline">POINT 2 &middot; USSR DECLINE</span> The oil crisis also transformed superpower rivalry by helping Washington sideline the Soviet Union. Because Arab states needed economic stability and Israeli withdrawal while only the USA had influence over Israel, Egyptian President Anwar Sadat looked to Kissinger rather than Moscow for results after 1973. Although the USSR had rushed arms to Arab allies during the war and pushed a nuclear alert scare, it lacked diplomatic leverage over Jerusalem. Consequently, the crisis mattered deeply for superpower involvement because it established American diplomatic leadership and sharply weakened Soviet influence across Egypt and the wider region.</p>
+    </div>
+
+    <div class="cme-plan-bar">
+      <div class="cme-pb-h">2-SHIFT EXAM PLAN (FOCUS ON Y: SUPERPOWER INVOLVEMENT)</div>
+      <div class="cme-pb-grid">
+        <div><b>Shift 1 (US Urgency):</b> OPEC cut &amp; 4&times; oil prices &rarr; Kissinger shuttle talks &amp; Sinai I/II.</div>
+        <div><b>Shift 2 (USSR Decline):</b> Only USA held leverage over Israel &rarr; Sadat turned away from Moscow.</div>
+        <div><b>Link Back to Y:</b> Replaced arms-only backing with active US diplomatic leadership.</div>
+      </div>
+    </div>
+
+    <div class="cme-upgrade-box">
+      <div class="cme-up-h">GRADE 5 &rarr; GRADE 9 UPGRADE LAB: STOP RETELLING 1973 BATTLES ON AN OIL-CRISIS Q3!</div>
+      <div class="cme-up-weak">&ldquo;In October 1973 Egypt crossed the Suez Canal using water cannons to break the Bar-Lev Line while Syria attacked the Golan Heights. America flew weapons to Israel and petrol became expensive in the West.&rdquo;</div>
+      <ul>
+        <li><b>Why this caps at Level 1&ndash;2 (2&ndash;4/8):</b> Spends almost every word retelling Yom Kippur battles instead of explaining how the <b>oil crisis</b> changed <b>superpower involvement</b>.</li>
+        <li><b>The 8/8 fix (above):</b> Cuts battle logistics completely and proves how OPEC&rsquo;s embargo drove <b>Kissinger&rsquo;s shuttle diplomacy, Sinai I &amp; II, and Soviet diplomatic decline</b>.</li>
+      </ul>
     </div>
 
     <div class="md-why md-why-p67">
@@ -1282,7 +1368,7 @@ export function renderCmeModelsPage3({ meta, pageNo, totalPages }) {
 
 export function renderCmeModelsPage4({ meta, pageNo, totalPages }) {
   return `
-  <section class="page recto info-page models-page cme-model-fill" data-page="${pageNo}" data-kind="models-q3b">
+  <section class="page recto info-page models-page cme-model-fill cme-tight-foot" data-page="${pageNo}" data-kind="models-q3b">
     <header class="mini-bar">
       <div class="brand">HistoryStep &middot; Grade 9 Worked Model Answers (4 of 4)</div>
       <div class="mini-right">Q3 Example B &middot; Importance (8m)</div>
@@ -1295,13 +1381,31 @@ export function renderCmeModelsPage4({ meta, pageNo, totalPages }) {
 
     <div class="md-bhead md-bhead-top">
       <div><span class="ex-qnum">Q3 (B)</span><span class="md-btitle">Analytical Significance + Balanced Limits</span></div>
-      <span class="ex-marks">8 / 8 marks &middot; 12&ndash;13 mins</span>
+      <span class="ex-marks">8 / 8 marks &middot; 13.5 mins</span>
     </div>
     <div class="md-stem md-stem-lg" style="margin-bottom:2.8mm;">Explain the importance of <b>Arafat&rsquo;s speech to the UN in December 1988</b> for <b>attempts to resolve the conflict</b>. <span>[8 marks]</span></div>
 
     <div class="md-answer md-answer-p67 cme-answer-tall">
       <p><span class="md-tag-inline">POINT 1 &middot; US TALKS UNLOCKED</span> Arafat&rsquo;s December 1988 speech in Geneva was crucial because it removed the main diplomatic barrier blocking formal US talks with Palestinian leaders. Following months of international sympathy stirred by the First Intifada, Arafat publicly recognised Israel&rsquo;s right to exist, accepted UN Security Council Resolutions 242 and 338, and stated his renunciation of terrorism. For over a decade, Washington had refused to speak directly to the PLO until these exact tests were met. Within hours, President Reagan authorised an official dialogue with the PLO through US diplomats in Tunis. This meant attempts to resolve the conflict could finally include the main representative of the Palestinian people rather than relying on neighbouring Arab states alone.</p>
       <p><span class="md-tag-inline">POINT 2 &middot; TWO-STATE PATH &amp; LIMITS</span> The speech also shifted diplomacy toward a two-state framework, even though real progress remained uneven. By moving beyond earlier rejection of Israel, Arafat built credibility with Western governments and strengthened pressure on Israeli leaders to consider eventual negotiations, helping prepare the path toward Madrid in 1991 and the secret Oslo channel in 1993. However, Israeli Prime Minister Yitzhak Shamir dismissed the speech as a tactic, while Hamas rejected compromise completely. Overall, the 1988 speech mattered greatly for attempts to resolve the conflict because it opened official diplomacy, despite fierce resistance delaying direct agreements for five years.</p>
+    </div>
+
+    <div class="cme-plan-bar">
+      <div class="cme-pb-h">2-SHIFT EXAM PLAN (FOCUS ON Y: ATTEMPTS TO RESOLVE THE CONFLICT)</div>
+      <div class="cme-pb-grid">
+        <div><b>Shift 1 (Barrier Removed):</b> Res 242/338 + renounced terror &rarr; Reagan opened US&ndash;PLO talks.</div>
+        <div><b>Shift 2 (Two-State Path &amp; Limits):</b> Madrid 1991 &amp; Oslo 1993 vs Shamir/Hamas resistance.</div>
+        <div><b>Link Back to Y:</b> Brought Palestinians directly into talks, though deals waited five years.</div>
+      </div>
+    </div>
+
+    <div class="cme-upgrade-box">
+      <div class="cme-up-h">GRADE 5 &rarr; GRADE 9 UPGRADE LAB: DON&rsquo;T MIX UP 1974 NEW YORK WITH 1988 GENEVA!</div>
+      <div class="cme-up-weak">&ldquo;In 1988 Arafat spoke at the UN in New York holding an olive branch and a gun. After that Israel immediately signed peace with him and gave Palestinians their own independent country.&rdquo;</div>
+      <ul>
+        <li><b>Why this caps at Level 1&ndash;2 (2&ndash;4/8):</b> Confuses Arafat&rsquo;s <b>1974 New York</b> speech with <b>1988 Geneva</b>, and wrongly claims instant peace or statehood.</li>
+        <li><b>The 8/8 fix (above):</b> Locks onto <b>Dec 1988 Geneva, Res 242/338, renunciation of terrorism, Reagan&rsquo;s Tunis talks</b>, and balanced limits from <b>Shamir and Hamas</b>.</li>
+      </ul>
     </div>
 
     <div class="md-why md-why-p67">
@@ -1344,13 +1448,13 @@ function renderPaper2PPromptSheet({ label, subTitle, focusNote, q1a, q1b, q2Stem
       </div>
       <div class="pr-b-stats">
         <b>32 Marks</b>
-        <span>52 mins</span>
+        <span>55 mins</span>
         <span>2026+ Format</span>
       </div>
     </div>
 
     <div class="pr-sec-bar">
-      <span>PERIOD STUDY &middot; Answer Q1, Q2, and TWO of the three options in Q3</span>
+      <span>PERIOD STUDY &middot; Answer Q1(a), Q1(b), Q2, and TWO of the three options in Q3</span>
       <span>No Sources &middot; No SPaG</span>
     </div>
 
@@ -1358,7 +1462,7 @@ function renderPaper2PPromptSheet({ label, subTitle, focusNote, q1a, q1b, q2Stem
       <div class="pr-q-card pr-secB-card">
         <div class="pr-q-row">
           <span class="pr-qnum">1</span>
-          <span class="pr-qtxt"><b>(a)</b> ${esc(q1a)}<br><b>(b)</b> ${esc(q1b)}</span>
+          <span class="pr-qtxt"><b>(a)</b> ${esc(q1a)} <b>[4]</b><br><b>(b)</b> ${esc(q1b)} <b>[4]</b></span>
           <span class="pr-qmk">[8]</span>
         </div>
         <div class="pr-q-total">(Total for Question 1 = 8 marks &middot; 4 + 4m &middot; Recommended: 12 mins &mdash; consequences AFTER the event only)</div>
@@ -1378,7 +1482,7 @@ function renderPaper2PPromptSheet({ label, subTitle, focusNote, q1a, q1b, q2Stem
           </ul>
           <div class="pr-stim-f">You <b>must</b> also use information of your own.</div>
         </div>
-        <div class="pr-q-total">(Total for Question 2 = 8 marks &middot; Recommended: 15 mins &mdash; 3&ndash;4 linked chronological phases)</div>
+        <div class="pr-q-total">(Total for Question 2 = 8 marks &middot; Recommended: 16 mins &mdash; 3&ndash;4 linked phases, 3+ aspects for Level 3)</div>
       </div>
 
       <div class="pr-q-card pr-secB-card">
@@ -1390,7 +1494,7 @@ function renderPaper2PPromptSheet({ label, subTitle, focusNote, q1a, q1b, q2Stem
         <div class="cme-q3-opts">
           ${q3Opts.map((o) => `<div class="cme-q3-opt"><span class="chk-sq"></span><span>${esc(o)} <b>[8 marks]</b></span></div>`).join('')}
         </div>
-        <div class="pr-q-total">(Total for Question 3 = 16 marks &middot; 2 &times; 8m &middot; Recommended: 25 mins &mdash; link every paragraph back to Y)</div>
+        <div class="pr-q-total">(Total for Question 3 = 16 marks &middot; 2 &times; 8m &middot; Recommended: 27 mins &mdash; link every paragraph back to Y)</div>
       </div>
     </div>
 
@@ -1399,14 +1503,14 @@ function renderPaper2PPromptSheet({ label, subTitle, focusNote, q1a, q1b, q2Stem
       <table class="pr-score-tbl">
         <thead><tr><th>Item</th><th>Q1(a)</th><th>Q1(b)</th><th>Q2</th><th>Q3 Choice 1</th><th>Q3 Choice 2</th><th>TOTAL</th></tr></thead>
         <tbody>
-          <tr><td><b>Minutes</b></td><td>6 mins</td><td>6 mins</td><td>15 mins</td><td>12.5 mins</td><td>12.5 mins</td><td><b>52 mins</b></td></tr>
+          <tr><td><b>Minutes</b></td><td>6 mins</td><td>6 mins</td><td>16 mins</td><td>13.5 mins</td><td>13.5 mins</td><td><b>55 mins</b></td></tr>
           <tr><td><b>My Mark</b></td><td>&nbsp;/ 4</td><td>&nbsp;/ 4</td><td>&nbsp;/ 8</td><td>&nbsp;/ 8</td><td>&nbsp;/ 8</td><td><b>&nbsp;/ 32</b></td></tr>
         </tbody>
       </table>
     </div>
 
     <div class="pr-turn-note">
-      <b>START &rarr;</b> Turn directly to <b>page ${nextP}</b> to begin writing your timed answers. Do not peek at page ${modelsRange.split('&ndash;')[0]} until your timer hits 52 minutes!
+      <b>START &rarr;</b> Turn directly to <b>page ${nextP}</b> to begin writing your timed answers. Do not peek at page ${modelsRange.split('&ndash;')[0]} until your timer hits 55 minutes!
     </div>
 
     <footer class="footer">
@@ -1422,7 +1526,7 @@ function renderPaper2PWritingBooklet({ label, promptPage, startPage, modelsRange
 
   // p (R): Q1(a) & Q1(b)
   pages.push(`
-  <section class="page recto info-page exw-page" data-page="${p}" data-kind="exam-write">
+  <section class="page recto info-page exw-page cme-exw-page" data-page="${p}" data-kind="exam-write">
     <header class="mini-bar">
       <div class="brand">HistoryStep &middot; ${esc(label)} Writing Booklet (1 of 8)</div>
       <div class="mini-right">Q1(a) &amp; Q1(b) &middot; Prompt p. ${promptPage}</div>
@@ -1432,14 +1536,14 @@ function renderPaper2PWritingBooklet({ label, promptPage, startPage, modelsRange
       <div class="exw-meta"><span>6 mins</span><b>___ / 4</b></div>
     </div>
     <div class="exw-tip">Consequence strictly AFTER the event + exact fact + &ldquo;This meant&hellip;&rdquo; link (~55&ndash;70 words).</div>
-    <div class="exw-lines exw-lines-margin">${renderExamLines(11)}</div>
+    <div class="exw-lines exw-lines-margin">${renderExamLines(12)}</div>
 
-    <div class="exw-qhead" style="margin-top:5.5mm;">
+    <div class="exw-qhead" style="margin-top:8.5mm;">
       <div><span class="exw-qnum">Q1 (b)</span><span class="exw-qtitle">${esc(q1b)}</span></div>
       <div class="exw-meta"><span>6 mins</span><b>___ / 4</b></div>
     </div>
     <div class="exw-tip">Pick a DIFFERENT angle from (a) &mdash; zero overlap!</div>
-    <div class="exw-lines exw-lines-margin">${renderExamLines(11)}</div>
+    <div class="exw-lines exw-lines-margin">${renderExamLines(12)}</div>
 
     <div class="exw-mini-bar"><b>Q1 CHECK:</b> <span class="chk-sq"></span> Zero causes from before the event &nbsp; <span class="chk-sq"></span> Two distinct outcomes &nbsp; <span class="chk-sq"></span> Clear &ldquo;this led to&rdquo; link</div>
     <footer class="footer">
@@ -1450,22 +1554,22 @@ function renderPaper2PWritingBooklet({ label, promptPage, startPage, modelsRange
 
   // p+1 (L): Q2 Plan + Start
   pages.push(`
-  <section class="page verso info-page exw-page" data-page="${p + 1}" data-kind="exam-write">
+  <section class="page verso info-page exw-page cme-exw-page" data-page="${p + 1}" data-kind="exam-write">
     <header class="mini-bar">
       <div class="brand">HistoryStep &middot; ${esc(label)} Writing Booklet (2 of 8)</div>
       <div class="mini-right">Q2 Plan &amp; Start &middot; Prompt p. ${promptPage}</div>
     </header>
     <div class="exw-qhead">
       <div><span class="exw-qnum">Q2</span><span class="exw-qtitle">${esc(q2Short)}</span></div>
-      <div class="exw-meta"><span>15 mins</span><b>___ / 8</b></div>
+      <div class="exw-meta"><span>16 mins</span><b>___ / 8</b></div>
     </div>
-    <div class="exw-tip"><b>2-MIN PLAN BOX:</b> Jot 3&ndash;4 chronological events in order + the link word joining each step.</div>
+    <div class="exw-tip"><b>2-MIN PLAN BOX:</b> Jot 3&ndash;4 chronological events in order + the link word joining each step (3+ aspects!).</div>
     <div class="cme-plan-strip">
       <div><b>1. Start:</b></div>
       <div><b>2. Turning Point:</b></div>
       <div><b>3. Outcome:</b></div>
     </div>
-    <div class="exw-lines exw-lines-margin">${renderExamLines(21)}</div>
+    <div class="exw-lines exw-lines-margin">${renderExamLines(24)}</div>
     <footer class="footer">
       <span>HistoryStep &middot; Q2 continues on p. ${p + 2}</span>
       <span>Page ${p + 1} of ${totalPages}</span>
@@ -1501,7 +1605,7 @@ function renderPaper2PWritingBooklet({ label, promptPage, startPage, modelsRange
     </header>
     <div class="exw-qhead">
       <div><span class="exw-qnum">Q3 #1</span><span class="exw-qtitle">Which option? __________________________________________</span></div>
-      <div class="exw-meta"><span>12.5 mins</span><b>___ / 8</b></div>
+      <div class="exw-meta"><span>13.5 mins</span><b>___ / 8</b></div>
     </div>
     <div class="exw-tip">${esc(q3Hint)}</div>
     <div class="exw-lines exw-lines-margin">${renderExamLines(28)}</div>
@@ -1539,11 +1643,11 @@ function renderPaper2PWritingBooklet({ label, promptPage, startPage, modelsRange
     </header>
     <div class="exw-qhead">
       <div><span class="exw-qnum">Q3 #2</span><span class="exw-qtitle">Which option? __________________________________________</span></div>
-      <div class="exw-meta"><span>12.5 mins</span><b>___ / 8</b></div>
+      <div class="exw-meta"><span>13.5 mins</span><b>___ / 8</b></div>
     </div>
     <div class="exw-tip">${esc(q3Hint)}</div>
     <div class="exw-lines exw-lines-margin">${renderExamLines(28)}</div>
-    <div class="exw-mini-bar"><b>Q3 REMINDER:</b> Stay inside your 12.5-minute pace so you finish the whole paper comfortably.</div>
+    <div class="exw-mini-bar"><b>Q3 REMINDER:</b> Stay inside your 13.5-minute pace so you finish the whole paper comfortably.</div>
     <footer class="footer">
       <span>HistoryStep &middot; Q3 Choice 2 continues on p. ${p + 6}</span>
       <span>Page ${p + 5} of ${totalPages}</span>
@@ -1634,13 +1738,13 @@ export function renderCmePracticeAWriting({ pm, totalPages }) {
 
 export function renderCmePracticeAModels1({ pm, pageNo, totalPages }) {
   return `
-  <section class="page recto info-page models-page cme-model-fill" data-page="${pageNo}" data-kind="practiceA-models-1">
+  <section class="page recto info-page models-page cme-model-fill cme-tight-foot" data-page="${pageNo}" data-kind="practiceA-models-1">
     <header class="mini-bar">
       <div class="brand">HistoryStep &middot; Paper 2A Grade 9 Answers (1 of 4)</div>
       <div class="mini-right">Q1(a) &amp; Q1(b) &middot; 8 marks</div>
     </header>
     <div class="md-intro" style="margin-bottom:2.4mm;">
-      <h1>Unseen Paper 2A Answers: Q1 Two Consequences (8 marks)</h1>
+      <h1>Unseen Paper 2A Answers: Q1 Split Consequences (8 marks)</h1>
       <p>Full 4/4 + 4/4 answers to Q1 from page ${pm.practiceASec}. Check yours with a green pen &mdash; did you avoid retelling how the 1973 surprise attack began?</p>
     </div>
 
@@ -1672,7 +1776,26 @@ export function renderCmePracticeAModels1({ pm, pageNo, totalPages }) {
       </div>
     </div>
 
-    <div class="md-check-box">
+    <div class="cme-upgrade-box">
+      <div class="cme-up-h">GRADE 5 &rarr; GRADE 9 UPGRADE LAB: PAPER 2A Q1 POST-WAR PRECISION</div>
+      <div class="cme-up-weak">&ldquo;On Yom Kippur in October 1973 Egypt crossed the Suez Canal using water cannons to break through the Bar-Lev Line, and Syria attacked the Golan Heights with Soviet tanks.&rdquo;</div>
+      <ul>
+        <li><b>Why this scores 0&ndash;1/4:</b> Describes <i>how the war started</i> rather than a single <b>consequence</b> after October 1973.</li>
+        <li><b>The 4/4 fix (above):</b> Jump straight past the fighting: <b>2,500&ndash;2,800 killed, 100+ jets lost, Meir&rsquo;s 1974 resignation</b>; and <b>OPEC embargo, Kissinger shuttle diplomacy, Sinai I &amp; II</b>.</li>
+      </ul>
+    </div>
+
+    <div class="md-compare-card">
+      <div class="md-compare-h">EXAMINER DIAGNOSTIC: HOW TO TURN 2/4 INTO 4/4 ON PAPER 2A Q1</div>
+      <table class="md-diag-tbl">
+        <thead><tr><th style="width:46%;">Typical Level 1 (2/4)</th><th style="width:54%;">Full-Mark Upgrade (4/4)</th></tr></thead>
+        <tbody>
+          <tr><td>&ldquo;After 1973 Israel was shocked by losing lots of soldiers and America got more involved in the Middle East.&rdquo;</td><td>Replaces vague claims with <b>dated post-war facts</b>: <b>Meir&rsquo;s 1974 resignation</b>, <b>land-for-peace shift</b>, <b>OPEC 4&times; oil shock</b>, <b>Sinai I &amp; II (1974&ndash;75)</b> &amp; Moscow&rsquo;s loss of leverage.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="md-check-box" style="margin-top:0;">
       <b>TICK YOUR Q1 GREEN-PEN CHECK:</b>
       <div class="md-check-row">
         <span><span class="chk-sq"></span> Two distinct consequences</span>
@@ -1690,7 +1813,7 @@ export function renderCmePracticeAModels1({ pm, pageNo, totalPages }) {
 
 export function renderCmePracticeAModels2({ pm, pageNo, totalPages }) {
   return `
-  <section class="page verso info-page models-page cme-model-fill" data-page="${pageNo}" data-kind="practiceA-models-2">
+  <section class="page verso info-page models-page cme-model-fill cme-tight-foot" data-page="${pageNo}" data-kind="practiceA-models-2">
     <header class="mini-bar">
       <div class="brand">HistoryStep &middot; Paper 2A Grade 9 Answers (2 of 4)</div>
       <div class="mini-right">Q2 &middot; Analytical Narrative (8m)</div>
@@ -1709,6 +1832,24 @@ export function renderCmePracticeAModels2({ pm, pageNo, totalPages }) {
       <p><span class="md-tag-inline">1 &middot; 1945&ndash;46 DEADLOCK</span> In 1945 Britain faced intense pressure over roughly 250,000 Holocaust survivors in European camps. President Truman urged Britain to admit 100,000 Jewish refugees, while Palestinian Arab leaders demanded a halt to immigration and majority rule. When Foreign Secretary Ernest Bevin kept strict immigration limits, Zionist frustration grew and Irgun bombed British Mandate headquarters at the King David Hotel in July 1946, killing 91 people. This alienated British public opinion and destroyed remaining cooperation with Jewish leaders.</p>
       <p><span class="md-tag-inline">2 &middot; 1947 TURNING POINT</span> Following this escalation, Britain struggled to keep order. The July 1947 Sergeants Affair and global anger over turning away the refugee ship SS Exodus exhausted Attlee&rsquo;s cash-strapped government. Consequently, Britain handed Palestine to the United Nations. On 29 November 1947, UN Resolution 181 voted to partition the land into Jewish and Arab states with an international zone for Jerusalem. While the Jewish Agency accepted partition, Palestinian and Arab leaders rejected losing over half the land to a one-third minority.</p>
       <p><span class="md-tag-inline">3 &middot; 1948 OUTCOME</span> As a result, brutal fighting broke out immediately between local Jewish and Arab militias across Mandate towns and roads. Determined not to become trapped between both sides, Britain announced it would withdraw completely on 14 May 1948. Hours before the Mandate expired at midnight, David Ben-Gurion proclaimed the State of Israel in Tel Aviv, triggering invasion by five neighbouring Arab armies the next dawn.</p>
+    </div>
+
+    <div class="cme-plan-bar">
+      <div class="cme-pb-h">3-PHASE EXAM PLAN (MANDATE EXIT 1945&ndash;48 &mdash; STOP AT MAY 1948!)</div>
+      <div class="cme-pb-grid">
+        <div><b>1. Deadlock (1945&ndash;46):</b> Truman/Bevin cap &rarr; Irgun King David Hotel (Jul 1946).</div>
+        <div><b>2. Turning Point (1947):</b> Sergeants Affair &amp; SS Exodus &rarr; UN Res 181 (Nov 1947).</div>
+        <div><b>3. Outcome (May 1948):</b> Civil war &rarr; UK exit &amp; Israel declared (14 May 1948).</div>
+      </div>
+    </div>
+
+    <div class="cme-upgrade-box">
+      <div class="cme-up-h">GRADE 5 &rarr; GRADE 9 UPGRADE LAB: VAGUE SUMMARY VS LINKED 1945&ndash;48 CHAIN</div>
+      <div class="cme-up-weak">&ldquo;Jews and Arabs kept fighting in Palestine after World War Two, so Britain got tired and left in 1948. Then Israel became a country and the other Arab countries invaded.&rdquo;</div>
+      <ul>
+        <li><b>Why this caps at Level 1&ndash;2 (2&ndash;3/8):</b> Skips every major turning point &mdash; zero Bevin/Truman, King David Hotel, 1947 backlash, or UN Resolution 181.</li>
+        <li><b>The 8/8 fix (above):</b> Links <b>250k DP camps &rarr; King David (91 dead) &rarr; Sergeants Affair/Exodus &rarr; UN Res 181 &rarr; civil war &rarr; 14 May 1948</b> strictly inside the window.</li>
+      </ul>
     </div>
 
     <div class="md-why md-why-p67">
@@ -1775,7 +1916,7 @@ export function renderCmePracticeAModels3({ pm, pageNo, totalPages }) {
 
 export function renderCmePracticeAModels4({ pm, pageNo, totalPages }) {
   return `
-  <section class="page verso info-page models-page cme-model-fill" data-page="${pageNo}" data-kind="practiceA-models-4">
+  <section class="page verso info-page models-page cme-model-fill cme-tight-foot" data-page="${pageNo}" data-kind="practiceA-models-4">
     <header class="mini-bar">
       <div class="brand">HistoryStep &middot; Paper 2A Grade 9 Answers (4 of 4)</div>
       <div class="mini-right">Q3 Option 3 &amp; Band Ladder</div>
@@ -1796,19 +1937,37 @@ export function renderCmePracticeAModels4({ pm, pageNo, totalPages }) {
       </div>
     </div>
 
+    <div class="cme-plan-bar">
+      <div class="cme-pb-h">2-SHIFT EXAM PLAN (Q3 OPT 3: INTIFADA &rarr; RESOLVING THE CONFLICT)</div>
+      <div class="cme-pb-grid">
+        <div><b>Shift 1 (Cost of Occupation):</b> Strikes, boycotts &amp; Iron Fist TV images shifted opinion.</div>
+        <div><b>Shift 2 (PLO Urgency):</b> Local UNLU &amp; Hamas pushed Arafat to Geneva Dec 1988 talks.</div>
+        <div><b>Link Back to Y:</b> Pressured both Israel and the PLO toward Oslo mutual recognition (1993).</div>
+      </div>
+    </div>
+
+    <div class="cme-upgrade-box">
+      <div class="cme-up-h">GRADE 5 &rarr; GRADE 9 UPGRADE LAB: AVOIDING THE &ldquo;ARAFAT STARTED IT&rdquo; MYTH</div>
+      <div class="cme-up-weak">&ldquo;In 1987 Yasser Arafat ordered Palestinians in Gaza and the West Bank to start the Intifada so that Israel would have to give them peace talks straight away.&rdquo;</div>
+      <ul>
+        <li><b>Why this caps at Level 1&ndash;2 (2&ndash;4/8):</b> Factually wrong origin &mdash; Arafat was exiled <b>far away in Tunis</b> and was caught by surprise by the spontaneous December 1987 uprising!</li>
+        <li><b>The 8/8 fix (above):</b> Credits grassroots <b>UNLU</b> &amp; new rival <b>Hamas (Dec 1987)</b>, Rabin&rsquo;s Iron Fist, TV impact, and pressure pushing Arafat into <b>Dec 1988 Geneva &rarr; Madrid &rarr; Oslo</b>.</li>
+      </ul>
+    </div>
+
     <div class="md-compare-card">
       <div class="md-compare-h">PAPER 2P BAND LADDER: HOW TO STEP UP ONE LEVEL</div>
       <table class="md-diag-tbl">
         <thead><tr><th>Level</th><th>Q1 (per 4m)</th><th>Q2 Narrative (8m)</th><th>Q3 Importance (per 8m)</th></tr></thead>
         <tbody>
           <tr><td><b>L1 (1–2m)</b></td><td>Simple guess or cause instead of result.</td><td>1&ndash;2 events retold with no links.</td><td>Describes X generally; ignores Y.</td></tr>
-          <tr><td><b>L2 (3–5m)</b></td><td>Result named, thin detail or weak link.</td><td>Clear order, weak causal glue or only 2 bullets.</td><td>Good facts on X, drifts into storytelling away from Y.</td></tr>
+          <tr><td><b>L2 (3–5m)</b></td><td>Result named, thin detail or weak link.</td><td>Clear order, weak causal glue or &lt;3 aspects.</td><td>Good facts on X, drifts into storytelling away from Y.</td></tr>
           <tr><td><b>L3 (6–8m)</b></td><td><i>(3&ndash;4m)</i> Exact post-event fact + clear &ldquo;this meant&rdquo; link.</td><td>3&ndash;4 linked phases, 3+ aspects, clear cause &rarr; effect.</td><td>2&ndash;3 focused points proving what difference X made for Y.</td></tr>
         </tbody>
       </table>
     </div>
 
-    <div class="md-check-box">
+    <div class="md-check-box" style="margin-top:0;">
       <b>QUICK CHECK BEFORE SELF-MARKING ON PAGE ${pm.practiceASelfMark}:</b>
       <div class="md-check-row">
         <span><span class="chk-sq"></span> Zero dates past Nov 1995</span>
@@ -1827,10 +1986,10 @@ export function renderCmePracticeAModels4({ pm, pageNo, totalPages }) {
 export function renderCmePracticeASelfMark({ meta, pm, qrSvg, pageNo, totalPages }) {
   const rows = [
     ['Q1(a)', '/ 4', 'Post-Oct 1973 consequence (shock/resignation) + exact fact + link.', 'KT 2.5b (pp. 28–29)'],
-    ['Q1(b)', '/ 4', 'Superpower shift (oil/Kissinger/US vs USSR) — distinct from (a).', 'KT 3.1 (pp. 30–31)'],
+    ['Q1(b)', '/ 4', 'Superpower shift (oil/Kissinger/US vs USSR) — distinct from (a).', 'KT 2.5b–3.1 (pp. 28–31)'],
     ['Q2', '/ 8', '3–4 linked phases (1945–48), 3+ aspects, stops cleanly at May 1948.', 'KT 1.1–1.2a (pp. 8–11)'],
-    ['Q3 #1', '/ 8', '2–3 points tied straight to Y (attitude / peace / resolution).', 'KT 2.4 / 3.1 / 3.3'],
-    ['Q3 #2', '/ 8', '2–3 points tied straight to Y (zero flat Q2 storytelling).', 'KT 2.4 / 3.1 / 3.3'],
+    ['Q3 #1', '/ 8', '2–3 points tied straight to Y (attitude / peace / resolution).', 'KT 2.4, 3.1, 3.3'],
+    ['Q3 #2', '/ 8', '2–3 points tied straight to Y (zero flat Q2 storytelling).', 'KT 2.4, 3.1, 3.3'],
   ];
 
   return `
@@ -1874,7 +2033,7 @@ export function renderCmePracticeASelfMark({ meta, pm, qrSvg, pageNo, totalPages
     </div>
 
     <div class="sm-retest-strip">
-      <b>READY FOR PAPER 2B?</b> Leave <b>5&ndash;7 days</b>, re-blurt the spreads in Fix 1, then sit <b>Unseen Practice Paper 2B (p. ${pm.practiceBSec})</b> under strict 52-minute timing!
+      <b>READY FOR PAPER 2B?</b> Leave <b>5&ndash;7 days</b>, re-blurt the spreads in Fix 1, then sit <b>Unseen Practice Paper 2B (p. ${pm.practiceBSec})</b> under strict 55-minute timing!
     </div>
 
     <footer class="footer">
@@ -1928,13 +2087,13 @@ export function renderCmePracticeBWriting({ pm, totalPages }) {
 
 export function renderCmePracticeBModels1({ pm, pageNo, totalPages }) {
   return `
-  <section class="page recto info-page models-page cme-model-fill" data-page="${pageNo}" data-kind="practiceB-models-1">
+  <section class="page recto info-page models-page cme-model-fill cme-tight-foot" data-page="${pageNo}" data-kind="practiceB-models-1">
     <header class="mini-bar">
       <div class="brand">HistoryStep &middot; Paper 2B Grade 9 Answers (1 of 4)</div>
       <div class="mini-right">Q1(a) &amp; Q1(b) &middot; 8 marks</div>
     </header>
     <div class="md-intro" style="margin-bottom:2.4mm;">
-      <h1>Unseen Paper 2B Answers: Q1 Two Consequences (8 marks)</h1>
+      <h1>Unseen Paper 2B Answers: Q1 Split Consequences (8 marks)</h1>
       <p>Full 4/4 + 4/4 answers to Q1 from page ${pm.practiceBSec}. Check that you stayed strictly on results <i>after</i> June 1982!</p>
     </div>
 
@@ -1966,7 +2125,26 @@ export function renderCmePracticeBModels1({ pm, pageNo, totalPages }) {
       </div>
     </div>
 
-    <div class="md-check-box">
+    <div class="cme-upgrade-box">
+      <div class="cme-up-h">GRADE 5 &rarr; GRADE 9 UPGRADE LAB: PAPER 2B Q1 CAUSES VS CONSEQUENCES</div>
+      <div class="cme-up-weak">&ldquo;Israel invaded Lebanon in June 1982 because Abu Nidal gunmen shot the Israeli ambassador in London and PLO fighters fired rockets across the northern border into Galilee towns.&rdquo;</div>
+      <ul>
+        <li><b>Why this scores 0/4:</b> Every fact explains <i>why</i> Israel invaded in June 1982 (<b>causes</b>), not a single <b>consequence</b> after the invasion!</li>
+        <li><b>The 4/4 fix (above):</b> Start straight after June 1982: <b>~14,000 PLO evacuated to Tunis</b>; <b>Sabra &amp; Shatila</b> accurately attributed to Phalangist militias + <b>Kahan Commission (1983)</b>.</li>
+      </ul>
+    </div>
+
+    <div class="md-compare-card">
+      <div class="md-compare-h">EXAMINER DIAGNOSTIC: HOW TO TURN 2/4 INTO 4/4 ON PAPER 2B Q1</div>
+      <table class="md-diag-tbl">
+        <thead><tr><th style="width:46%;">Typical Level 1 (2/4)</th><th style="width:54%;">Full-Mark Upgrade (4/4)</th></tr></thead>
+        <tbody>
+          <tr><td>&ldquo;The PLO had to leave Lebanon and lots of countries were angry with Israel about the fighting in Beirut.&rdquo;</td><td>Adds <b>exact scale, location &amp; attribution</b>: <b>~14,000 to Tunis</b>, <b>Phalangist militias at Sabra &amp; Shatila (Sept 1982)</b>, UN/US criticism &amp; <b>1983 Kahan Commission</b>.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="md-check-box" style="margin-top:0;">
       <b>TICK YOUR Q1 GREEN-PEN CHECK:</b>
       <div class="md-check-row">
         <span><span class="chk-sq"></span> PLO impact separate from world image</span>
@@ -1984,7 +2162,7 @@ export function renderCmePracticeBModels1({ pm, pageNo, totalPages }) {
 
 export function renderCmePracticeBModels2({ pm, pageNo, totalPages }) {
   return `
-  <section class="page verso info-page models-page cme-model-fill" data-page="${pageNo}" data-kind="practiceB-models-2">
+  <section class="page verso info-page models-page cme-model-fill cme-tight-foot" data-page="${pageNo}" data-kind="practiceB-models-2">
     <header class="mini-bar">
       <div class="brand">HistoryStep &middot; Paper 2B Grade 9 Answers (2 of 4)</div>
       <div class="mini-right">Q2 &middot; Analytical Narrative (8m)</div>
@@ -2005,6 +2183,24 @@ export function renderCmePracticeBModels2({ pm, pageNo, totalPages }) {
       <p><span class="md-tag-inline">3 &middot; 1995 STRAIN</span> However, deferred issues like borders, Jerusalem, refugees, and expanding settlements left opponents furious on both sides. Hamas launched suicide bombings against Israeli buses while Jewish extremist Baruch Goldstein killed 29 worshippers in Hebron in February 1994. Although Oslo II divided the West Bank into Areas A, B, and C in September 1995, right-wing Israeli extremist Yigal Amir assassinated Rabin on 4 November 1995, stalling momentum sharply.</p>
     </div>
 
+    <div class="cme-plan-bar">
+      <div class="cme-pb-h">3-PHASE EXAM PLAN (FULL 1988&ndash;95 WINDOW &mdash; STOP AT NOV 1995!)</div>
+      <div class="cme-pb-grid">
+        <div><b>1. Opening (1988&ndash;91):</b> Geneva UN speech, Cold War end, Gulf War &amp; Madrid 1991.</div>
+        <div><b>2. Breakthrough (1993&ndash;94):</b> Secret Norway talks &rarr; Oslo I &amp; Israel&ndash;Jordan Treaty.</div>
+        <div><b>3. Strain (1994&ndash;95):</b> Hebron, Hamas, Oslo II Areas A/B/C &amp; Rabin killed (Nov 1995).</div>
+      </div>
+    </div>
+
+    <div class="cme-upgrade-box">
+      <div class="cme-up-h">GRADE 5 &rarr; GRADE 9 UPGRADE LAB: DON&rsquo;T STOP AT THE 1993 HANDSHAKE!</div>
+      <div class="cme-up-weak">&ldquo;In 1993 Yitzhak Rabin and Yasser Arafat shook hands at the White House and signed the Oslo Accords. This brought peace to the Middle East and solved the conflict.&rdquo;</div>
+      <ul>
+        <li><b>Why this caps at Level 1&ndash;2 (2&ndash;4/8):</b> Skips <b>1988 Geneva, 1991 Madrid, 1994 Jordan treaty, Hebron/Hamas backlash, Oslo II, and Nov 1995</b> &mdash; and falsely claims Oslo solved the conflict!</li>
+        <li><b>The 8/8 fix (above):</b> Covers the whole <b>1988&ndash;95</b> span accurately, naming deferred final-status issues and opposition on both sides without drifting past <b>4 November 1995</b>.</li>
+      </ul>
+    </div>
+
     <div class="md-why md-why-p67">
       <div class="md-why-h">WHY THIS SCORES 8/8 (LEVEL 3)</div>
       <div class="md-why-grid md-why-grid-lg">
@@ -2013,6 +2209,10 @@ export function renderCmePracticeBModels2({ pm, pageNo, totalPages }) {
         <div><b>3. Tight Causal Glue:</b> &ldquo;prompting&rdquo;, &ldquo;Using unrivalled US leverage&rdquo;, &ldquo;When public talks stalled&rdquo;, &ldquo;With that taboo broken&rdquo;.</div>
         <div><b>4. Stops Cleanly at Nov 1995:</b> Zero anachronisms or post-1995 commentary.</div>
       </div>
+    </div>
+
+    <div class="md-cap-strip md-cap-standalone">
+      <b>COMMON CAP TO AVOID:</b> Mentioning anything after <b>4 November 1995</b> earns zero marks on Option P5 &mdash; end your narrative cleanly with Oslo II and Rabin&rsquo;s assassination.
     </div>
 
     <footer class="footer">
@@ -2065,7 +2265,7 @@ export function renderCmePracticeBModels3({ pm, pageNo, totalPages }) {
 
 export function renderCmePracticeBModels4({ pm, pageNo, totalPages }) {
   return `
-  <section class="page verso info-page models-page cme-model-fill" data-page="${pageNo}" data-kind="practiceB-models-4">
+  <section class="page verso info-page models-page cme-model-fill cme-tight-foot" data-page="${pageNo}" data-kind="practiceB-models-4">
     <header class="mini-bar">
       <div class="brand">HistoryStep &middot; Paper 2B Grade 9 Answers (4 of 4)</div>
       <div class="mini-right">Q3 Option 3 &amp; Key Spellings</div>
@@ -2086,13 +2286,31 @@ export function renderCmePracticeBModels4({ pm, pageNo, totalPages }) {
       </div>
     </div>
 
-    <div class="md-block md-block-padded" style="margin-top:2.2mm;padding:2.6mm 3.2mm;gap:1.5mm;">
+    <div class="cme-plan-bar">
+      <div class="cme-pb-h">2-SHIFT EXAM PLAN (Q3 OPT 3: UN RES 242 &rarr; PEACE NEGOTIATIONS)</div>
+      <div class="cme-pb-grid">
+        <div><b>Shift 1 (Shared Rulebook):</b> Land-for-peace anchored Res 338, Camp David, 1988 &amp; Oslo.</div>
+        <div><b>Shift 2 (Built-In Dispute):</b> English &ldquo;territories&rdquo; vs French &ldquo;des territoires&rdquo;; no statehood.</div>
+        <div><b>Link Back to Y:</b> Guided diplomacy for 30 years yet left borders &amp; refugees disputed.</div>
+      </div>
+    </div>
+
+    <div class="cme-upgrade-box">
+      <div class="cme-up-h">GRADE 5 &rarr; GRADE 9 UPGRADE LAB: &ldquo;UN TOLD ISRAEL TO LEAVE&rdquo; VS CONSTRUCTIVE AMBIGUITY</div>
+      <div class="cme-up-weak">&ldquo;After the 1967 war the UN passed Resolution 242 telling Israel to give back all the land it captured so Palestinians could have their own state.&rdquo;</div>
+      <ul>
+        <li><b>Why this caps at Level 1&ndash;2 (2&ndash;3/8):</b> Over-simplifies both flaws &mdash; English deliberately omitted &ldquo;all/the&rdquo;, and Res 242 never promised a Palestinian state (only a refugee problem)!</li>
+        <li><b>The 8/8 fix (above):</b> Quotes <b>Lord Caradon&rsquo;s English vs French wording clash</b>, refugee-only phrasing, PLO rejection until 1988, AND later reuse in <b>Res 338, Camp David &amp; Oslo</b>.</li>
+      </ul>
+    </div>
+
+    <div class="md-block md-block-padded" style="margin-top:0;padding:2.4mm 3.2mm;gap:1.4mm;">
       <div class="md-bhead">
         <div><span class="ex-qnum">KEY TERMS</span><span class="md-btitle">15 High-Value Names &amp; Terms to Spell Accurately</span></div>
         <span class="ex-marks">Boost clarity &amp; confidence!</span>
       </div>
-      <div class="md-why md-why-lg" style="margin-top:0.8mm;padding:2.2mm 2.4mm;">
-        <div class="md-why-grid md-why-grid-lg" style="grid-template-columns:repeat(5, 1fr);gap:2mm 1.8mm;text-align:center;">
+      <div class="md-why md-why-lg" style="margin-top:0.6mm;padding:2mm 2.2mm;">
+        <div class="md-why-grid md-why-grid-lg" style="grid-template-columns:repeat(5, 1fr);gap:1.8mm 1.8mm;text-align:center;">
           <div><b>Balfour</b><br><span>(1917 letter)</span></div>
           <div><b>Ben-Gurion</b><br><span>(hyphenated)</span></div>
           <div><b>al-Nakba</b><br><span>(1948 crisis)</span></div>
@@ -2115,8 +2333,8 @@ export function renderCmePracticeBModels4({ pm, pageNo, totalPages }) {
     <div class="cme-phrase-bank">
       <div class="cme-phrase-h">3-SECOND SELF-CHECK FOR EVERY PAPER 2P ANSWER</div>
       <div class="cme-phrase-grid">
-        <div><b>Q1 (Consequence):</b> Did I write ONLY what changed AFTER the event?</div>
-        <div><b>Q2 (Narrative):</b> Did I join 3+ stages using &ldquo;as a result / consequently&rdquo;?</div>
+        <div><b>Q1(a)/(b):</b> Did I write ONLY what changed AFTER each named event?</div>
+        <div><b>Q2 (Narrative):</b> Did I join 3+ aspects using &ldquo;as a result / consequently&rdquo;?</div>
         <div><b>Q3 (Importance):</b> Did EVERY paragraph end linking straight back to Y?</div>
         <div><b>Tone (Impartial):</b> Did I name exact factions/governments without taking sides?</div>
       </div>
@@ -2134,8 +2352,8 @@ export function renderCmePracticeBSelfMark({ meta, pm, qrSvg, pageNo, totalPages
     ['Q1(a)', '/ 4', 'PLO Tunis evacuation (~14k), lost border base, diplomatic shift.', 'KT 3.2 (pp. 32–33)'],
     ['Q1(b)', '/ 4', 'World reaction, Sabra/Shatila attribution, Kahan 1983, UN/US.', 'KT 3.2 (pp. 32–33)'],
     ['Q2', '/ 8', '1988 UN &rarr; Gulf War/Madrid &rarr; Oslo I &rarr; Jordan &rarr; Oslo II/1995.', 'KT 3.3–3.4 (pp. 34–37)'],
-    ['Q3 #1', '/ 8', '2–3 points tied straight to Y (Mandate / escalation / peace).', 'KT 1.1 / 2.1 / 2.3'],
-    ['Q3 #2', '/ 8', '2–3 points tied straight to Y (zero flat storytelling).', 'KT 1.1 / 2.1 / 2.3'],
+    ['Q3 #1', '/ 8', '2–3 points tied straight to Y (Mandate / escalation / peace).', 'KT 1.1 / 2.1, 2.4 / 2.3'],
+    ['Q3 #2', '/ 8', '2–3 points tied straight to Y (zero flat storytelling).', 'KT 1.1 / 2.1, 2.4 / 2.3'],
   ];
 
   return `
@@ -2190,6 +2408,216 @@ export function renderCmePracticeBSelfMark({ meta, pm, qrSvg, pageNo, totalPages
 }
 
 // =========================================================================
+// SCOPED EXTRA CSS — ZERO DOUBLE margin-top:auto, UPGRADE LABS & SCOREBOARD
+// =========================================================================
+
+export const CME_EXTRA_CSS = `
+    /* Prevent double margin-top:auto splitting whitespace below bottom boxes */
+    .cme-tight-foot .footer,
+    .cme-ct-16 .footer,
+    .cme-terms-page .footer,
+    .cme-caps-page .footer,
+    .cme-exw-page .footer { margin-top: 0; }
+
+    /* p. 4 Targets & Scoreboard + tightened 16-row Contents */
+    .cme-ct-16 .ct-table td { padding: 2.85mm 2.2mm; font-size: 8.2pt; }
+    .cme-ct-16 .ct-table th { padding: 2.1mm 2.2mm; }
+    .cme-ct-16 .ct-backmatter { margin-top: auto; padding: 3.9mm 4mm; margin-bottom: 2.4mm; }
+    .cme-score-strip {
+      border: 1.1pt solid #000000;
+      border-left: 3.2pt solid #000000;
+      border-radius: 1.3mm;
+      padding: 3.2mm 3.8mm;
+      background: #f8fafc;
+      margin: 3.2mm 0 2.6mm;
+      flex-shrink: 0;
+    }
+    .cme-sc-head {
+      font-size: 7pt;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #000000;
+      border-bottom: 0.8pt solid #000000;
+      padding-bottom: 1.1mm;
+      margin-bottom: 2.1mm;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+    .cme-sc-head span { font-size: 6.7pt; font-weight: 600; text-transform: none; letter-spacing: 0; color: #4b5563; }
+    .cme-sc-top {
+      display: flex;
+      gap: 6mm;
+      font-size: 8pt;
+      margin-bottom: 2.4mm;
+      color: #111827;
+    }
+    .cme-sc-top > div { display: flex; align-items: flex-end; gap: 1.8mm; flex: 1; }
+    .cme-sc-line { display: inline-block; flex: 1; border-bottom: 0.85pt solid #000000; height: 3.8mm; }
+    .cme-sc-grid {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 2mm;
+    }
+    .cme-sc-cell {
+      border: 0.8pt solid #000000;
+      border-radius: 0.9mm;
+      background: #ffffff;
+      padding: 2mm 1.1mm;
+      text-align: center;
+    }
+    .cme-sc-cell span { display: block; font-size: 6.1pt; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: #4b5563; margin-bottom: 0.8mm; }
+    .cme-sc-cell b { display: block; font-size: 8.2pt; font-weight: 800; color: #000000; }
+
+    /* p. 43 Resolutions & Contested Terms balanced fill */
+    .cme-terms-page .cme-ref-tbl td { padding: 2.55mm 2mm; }
+    .cme-terms-page .cme-term-tbl td { padding: 2.45mm 1.9mm; }
+    .cme-terms-page .ex-check-strip { margin-top: auto; margin-bottom: 2.4mm; padding: 2.6mm 3.2mm; }
+
+    /* p. 57 Caps & Glossary bottom clock strip */
+    .cme-caps-clock { margin-top: auto; margin-bottom: 2.4mm; padding: 2.3mm 3.2mm; }
+
+    /* Writing Booklet Q1a/b & Q2 Plan pages */
+    .cme-exw-page .exw-mini-bar { margin-top: auto; margin-bottom: 2.2mm; padding: 1.9mm 2.8mm; }
+    .cme-exw-page:not(:has(.exw-mini-bar)) .footer { margin-top: auto; }
+    .cme-exw-page .cme-plan-strip div { height: 30mm; }
+
+    /* Grade 5 -> Grade 9 Upgrade Lab & 3-Phase / 2-Shift Plan Bars */
+    .cme-plan-bar {
+      border: 0.95pt solid #000000;
+      border-radius: 1.2mm;
+      padding: 2.4mm 3mm;
+      background: #f8fafc;
+      margin-top: 2.4mm;
+      margin-bottom: 2.4mm;
+      flex-shrink: 0;
+    }
+    .cme-pb-h {
+      font-size: 6.7pt;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #000000;
+      border-bottom: 0.7pt solid #000000;
+      padding-bottom: 0.9mm;
+      margin-bottom: 1.5mm;
+    }
+    .cme-pb-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2.6mm;
+      font-size: 7.45pt;
+      line-height: 1.35;
+      color: #1f2937;
+    }
+    .cme-pb-grid b { color: #000000; }
+
+    .cme-upgrade-box {
+      border: 1pt solid #000000;
+      border-radius: 1.2mm;
+      overflow: hidden;
+      background: #ffffff;
+      margin-top: 0;
+      margin-bottom: 2.4mm;
+      flex-shrink: 0;
+    }
+    .cme-up-h {
+      background: #111827;
+      color: #ffffff;
+      font-size: 6.75pt;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 1.5mm 2.8mm;
+    }
+    .cme-up-weak {
+      font-family: 'Lora', Georgia, serif;
+      font-style: italic;
+      font-size: 8.1pt;
+      line-height: 1.4;
+      color: #1f2937;
+      background: #f3f4f6;
+      border-bottom: 0.7pt dashed #6b7280;
+      padding: 2.1mm 2.8mm;
+    }
+    .cme-upgrade-box ul {
+      padding: 2mm 2.8mm 2.1mm 6mm;
+      margin: 0;
+    }
+    .cme-upgrade-box li {
+      font-size: 7.65pt;
+      line-height: 1.37;
+      color: #111827;
+      margin-bottom: 1mm;
+    }
+    .cme-upgrade-box li:last-child { margin-bottom: 0; }
+
+    /* Tight-foot model pages: flush bottom boxes & balanced vertical fill */
+    .cme-tight-foot .md-why-p67 { margin-top: 0; margin-bottom: 2.2mm; padding: 2.6mm 3.4mm; }
+    .cme-tight-foot .md-compare-card { margin-top: 0; margin-bottom: 2.4mm; }
+    .cme-tight-foot .md-check-box { margin-top: 0; margin-bottom: 2.2mm; }
+    .cme-tight-foot .cme-phrase-bank { margin-top: 0; margin-bottom: 2.2mm; padding: 2.4mm 3mm; }
+    .cme-tight-foot .cme-answer-tall {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .cme-tight-foot .cme-answer-tall p { font-size: 9.55pt; line-height: 1.6; margin-bottom: 3.1mm; }
+    .cme-tight-foot .cme-answer-tall p:last-child { margin-bottom: 0; }
+    .cme-tight-foot[data-kind="models-q2"] .cme-answer-tall p,
+    .cme-tight-foot[data-kind="practiceA-models-2"] .cme-answer-tall p,
+    .cme-tight-foot[data-kind="practiceB-models-2"] .cme-answer-tall p {
+      font-size: 9.35pt;
+      line-height: 1.53;
+      margin-bottom: 2.6mm;
+    }
+    .cme-tight-foot[data-kind="models-q2"] .cme-plan-bar,
+    .cme-tight-foot[data-kind="practiceA-models-2"] .cme-plan-bar,
+    .cme-tight-foot[data-kind="practiceB-models-2"] .cme-plan-bar {
+      margin: 2mm 0;
+      padding: 2mm 2.8mm;
+    }
+    .cme-tight-foot[data-kind="models-q1"] .md-block {
+      flex: 1;
+      justify-content: center;
+      padding: 3.4mm 4mm;
+      margin-bottom: 2.8mm;
+    }
+    .cme-tight-foot[data-kind="practiceA-models-1"] .md-block,
+    .cme-tight-foot[data-kind="practiceB-models-1"] .md-block {
+      flex: 1;
+      justify-content: space-between;
+      padding: 4mm 4.2mm;
+      margin-bottom: 3mm;
+    }
+    .cme-tight-foot[data-kind="practiceA-models-1"] .md-answer-p66 p,
+    .cme-tight-foot[data-kind="practiceB-models-1"] .md-answer-p66 p {
+      font-size: 9.7pt;
+      line-height: 1.62;
+    }
+    .cme-tight-foot[data-kind="practiceA-models-4"] .md-block {
+      flex: 1;
+      justify-content: center;
+      padding: 3.6mm 4.2mm;
+      margin-bottom: 2.4mm;
+    }
+    .cme-tight-foot[data-kind="practiceA-models-4"] .md-answer-p66 p {
+      font-size: 9.8pt;
+      line-height: 1.68;
+      margin-bottom: 3.2mm;
+    }
+    .cme-tight-foot[data-kind="practiceA-models-4"] .md-answer-p66 p:last-child { margin-bottom: 0; }
+    .cme-tight-foot[data-kind="practiceB-models-4"] .md-block:first-of-type {
+      flex: 1;
+      justify-content: center;
+      padding: 3.4mm 4mm;
+      margin-bottom: 2.2mm;
+    }
+`;
+
+// =========================================================================
 // KDP UPLOAD LISTING SHEET (Conflict in the Middle East, 96p)
 // =========================================================================
 
@@ -2233,7 +2661,7 @@ ${meta.kdpKeywords.map((k, i) => `${i + 1}. \`${k}\``).join('\n')}
   <li><b>4-Map Territorial Shift Atlas (1947, 1949, 1967 &amp; 1995 Oslo II)</b> plus a <b>10-Agreement Resolutions &amp; Treaties Reference</b> and <b>8 Contested Terms Balanced Wording Table</b>.</li>
   <li><b>Contents &amp; Spaced-Recall Tracker</b> (Blurt / Re-test / Ready mastery ticks), <b>50-Year Roadmap</b>, <b>25-row Re-Test List</b> &amp; <b>Who&rsquo;s Who Dossier (20 balanced figures &amp; institutions) + 15 Anchor Dates</b>.</li>
   <li><b>120 Quick-Fire Retrieval Quiz Questions</b> (KT 1–KT 3 + three Mixed-KT Challenges) with a <b>complete Answer Key at the back</b>.</li>
-  <li><b>Paper 2P Exam Technique Cheat Sheet</b> (32 marks, ~52 mins), Top 8 Mark Caps, 10-Term Glossary &amp; <b>4 Annotated Grade 9 Worked Model Answers</b> (Q1 2&times;4m, Q2 Narrative 8m, Q3a &amp; Q3b Importance 8m each).</li>
+  <li><b>Paper 2P Exam Technique Cheat Sheet</b> (32 marks, 55 mins — updated 1h 50m Paper 2 timing &amp; 2025/2026+ split Q1(a)/(b) format), Top 8 Mark Caps, 10-Term Glossary &amp; <b>4 Annotated Grade 9 Worked Model Answers</b> (Q1 4+4m, Q2 Narrative 8m, Q3a &amp; Q3b Importance 8m each).</li>
   <li><b>TWO Full Unseen Exam-Style Practice Papers (Option P5, 32 marks each!)</b>, each with <b>8 ruled timed writing pages</b>, complete Grade 9 worked answers for <b>all</b> Q3 choices, Self-Marking Guides, a Progress Comparison Tracker &amp; <b>free QR Mock Feedback Generators</b> (zero logins, 100% browser-private).</li>
   <li><b>Free QR Digital Companion:</b> Scan any spread QR for British Studio 1-Min Audio Recaps, interactive Hide &amp; Blurt mode, and extra mock papers at historystep.co.uk (zero logins).</li>
 </ul>

@@ -85,6 +85,7 @@ import {
   renderCmePracticeBModels3,
   renderCmePracticeBModels4,
   renderCmePracticeBSelfMark,
+  CME_EXTRA_CSS,
   buildCmeListingSheetMd,
 } from './lib/kdp_book_cme.mjs';
 import {
@@ -5799,6 +5800,7 @@ function buildInteriorHtml({ data, meta, pm, quizSections, backMap, monoUri, sou
       color: #1f2937;
     }
     .cme-phrase-grid b { color: #000000; }
+    ${isCme ? CME_EXTRA_CSS : ''}
     ${isColdWar ? COLD_WAR_EXTRA_CSS : ''}
     ${isEee ? EEE_EXTRA_CSS : ''}
   `;
