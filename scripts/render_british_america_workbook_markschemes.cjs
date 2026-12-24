@@ -38,7 +38,7 @@ function renderHtml(ktKey) {
   });
   const cfRows = [...booklet.centrefold.leftBoxes, ...booklet.centrefold.rightBoxes].map((b) => `<tr><td><strong>${b.boxNum}</strong></td><td>${cleanEsc(b.date)} — ${cleanEsc(b.title)}</td><td>${cleanEsc(b.teacherLeft)}</td><td>${cleanEsc(b.teacherRight)}</td></tr>`).join('');
   const sections = booklet.lessons.map(renderLessonSection).join('\n') + `<div class="q-card break-page"><div class="q-title">Centrefold Mind-Map Key (pp. 10–11)</div><table class="level-table"><thead><tr><th>#</th><th>Milestone</th><th>Left Branch</th><th>Right Branch</th></tr></thead><tbody>${cfRows}</tbody></table></div>`;
-  return `<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>British America — KT${booklet.keyTopicNum} Mark Scheme</title><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Lora:ital,wght@0,400;0,600;1,400&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet"><style>${buildGcseNqtPrintCss('#0369a1', '#0c4a6e')}</style></head><body><div class="ms-wrap">${overview}${sections}</div>${GCSE_PAGE1_AUTOFIT_SCRIPT}</body></html>`;
+  return `<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>British America — KT${booklet.keyTopicNum} Mark Scheme</title><link rel="stylesheet" href="/fonts/editorial-fonts.css"><style>${buildGcseNqtPrintCss('#0369a1', '#0c4a6e')}</style></head><body><div class="ms-wrap">${overview}${sections}</div>${GCSE_PAGE1_AUTOFIT_SCRIPT}</body></html>`;
 }
 
 async function compileAll() {
