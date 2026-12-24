@@ -22,29 +22,129 @@ const path = require('node:path');
 const ROOT = path.resolve(__dirname, '..');
 const DEFAULT_PRESETS_PATH = path.join(ROOT, 'data', 'kdp_book_mock_presets.json');
 const DEFAULT_MOCK_INDEX_DIR = path.join(ROOT, 'public', 'data', 'mock_review_index');
+const DEFAULT_SPEC_REGISTRY_PATH = path.join(ROOT, 'data', 'specifications', 'spec_unit_registry.json');
+const DEFAULT_SPECS_DIR = path.join(ROOT, 'public', 'data', 'specifications');
+const DEFAULT_RECENCY_LEDGER_PATH = path.join(ROOT, 'data', 'calibration', 'past_paper_recency_ledger.json');
+const DEFAULT_RAPID_RECAP_DIR = path.join(ROOT, 'data', 'rapid_recap');
 
 const PAPER_RULES = {
-  // Paper 1 (Thematic + Historic Environment)
-  edexcel_medicine: { paper: 'p1', label: 'Paper 1 (Option 11)', maxYear: 2026 },
-  crime_punishment: { paper: 'p1', label: 'Paper 1 (Option 10)', maxYear: 2026 },
-  warfare_british_society: { paper: 'p1', label: 'Paper 1 (Option 12)', maxYear: 2026 },
-  migrants_britain: { paper: 'p1', label: 'Paper 1 (Option 13)', maxYear: 2026 },
-  // Paper 2B (British Depth Study)
-  eee: { paper: 'p2b', label: 'Paper 2B (Option B4)', maxYear: 1588 },
-  anglo_saxon_norman: { paper: 'p2b', label: 'Paper 2B (Option B1)', maxYear: 1088 },
-  richard_and_john: { paper: 'p2b', label: 'Paper 2B (Option B2)', maxYear: 1216 },
-  henry_viii_ministers: { paper: 'p2b', label: 'Paper 2B (Option B3)', maxYear: 1540 },
-  // Paper 2P (Period Study)
-  cme_new: { paper: 'p2p', label: 'Paper 2P (Option P5)', maxYear: 1995 },
-  gcse_cold_war: { paper: 'p2p', label: 'Paper 2P (Option P4)', maxYear: 1991 },
-  spain_new_world: { paper: 'p2p', label: 'Paper 2P (Option P1)', maxYear: 1555 },
-  british_america: { paper: 'p2p', label: 'Paper 2P (Option P2)', maxYear: 1783 },
-  american_west: { paper: 'p2p', label: 'Paper 2P (Option P3)', maxYear: 1895 },
-  // Paper 3 (Modern Depth Study)
-  weimar_nazi_germany: { paper: 'p3', label: 'Paper 3 (Option 31)', maxYear: 1939 },
-  russia_soviet_union: { paper: 'p3', label: 'Paper 3 (Option 30)', maxYear: 1941 },
-  maos_china: { paper: 'p3', label: 'Paper 3 (Option 32)', maxYear: 1976 },
-  usa: { paper: 'p3', label: 'Paper 3 (Option 33)', maxYear: 1975 },
+  // ---- Pearson Edexcel GCSE (9-1) 1HI0 — Paper 1 (Thematic + Historic Environment) ----
+  edexcel_medicine: { board: 'edexcel_1hi0', specCode: '11', paper: 'p1', label: 'Edexcel Paper 1 (Option 11)', maxYear: 2026, publishedLock: true },
+  crime_punishment: { board: 'edexcel_1hi0', specCode: '10', paper: 'p1', label: 'Edexcel Paper 1 (Option 10)', maxYear: 2026 },
+  warfare_british_society: { board: 'edexcel_1hi0', specCode: '12', paper: 'p1', label: 'Edexcel Paper 1 (Option 12)', maxYear: 2026 },
+  migrants_britain: { board: 'edexcel_1hi0', specCode: '13', paper: 'p1', label: 'Edexcel Paper 1 (Option 13)', maxYear: 2026 },
+  // ---- Pearson Edexcel GCSE (9-1) 1HI0 — Paper 2B (British Depth Study) ----
+  eee: { board: 'edexcel_1hi0', specCode: 'B4', paper: 'p2b', label: 'Edexcel Paper 2B (Option B4)', maxYear: 1588 },
+  anglo_saxon_norman: { board: 'edexcel_1hi0', specCode: 'B1', paper: 'p2b', label: 'Edexcel Paper 2B (Option B1)', maxYear: 1088 },
+  richard_and_john: { board: 'edexcel_1hi0', specCode: 'B2', paper: 'p2b', label: 'Edexcel Paper 2B (Option B2)', maxYear: 1216 },
+  henry_viii_ministers: { board: 'edexcel_1hi0', specCode: 'B3', paper: 'p2b', label: 'Edexcel Paper 2B (Option B3)', maxYear: 1540 },
+  // ---- Pearson Edexcel GCSE (9-1) 1HI0 — Paper 2P (Period Study) ----
+  cme_new: { board: 'edexcel_1hi0', specCode: 'P5', paper: 'p2p', label: 'Edexcel Paper 2P (Option P5)', maxYear: 1995 },
+  gcse_cold_war: { board: 'edexcel_1hi0', specCode: 'P4', paper: 'p2p', label: 'Edexcel Paper 2P (Option P4)', maxYear: 1991 },
+  spain_new_world: { board: 'edexcel_1hi0', specCode: 'P1', paper: 'p2p', label: 'Edexcel Paper 2P (Option P1)', maxYear: 1555 },
+  british_america: { board: 'edexcel_1hi0', specCode: 'P2', paper: 'p2p', label: 'Edexcel Paper 2P (Option P2)', maxYear: 1783 },
+  american_west: { board: 'edexcel_1hi0', specCode: 'P3', paper: 'p2p', label: 'Edexcel Paper 2P (Option P3)', maxYear: 1895 },
+  // ---- Pearson Edexcel GCSE (9-1) 1HI0 — Paper 3 (Modern Depth Study) ----
+  weimar_nazi_germany: { board: 'edexcel_1hi0', specCode: '31', paper: 'p3', label: 'Edexcel Paper 3 (Option 31)', maxYear: 1939, publishedLock: true },
+  russia_soviet_union: { board: 'edexcel_1hi0', specCode: '30', paper: 'p3', label: 'Edexcel Paper 3 (Option 30)', maxYear: 1941 },
+  maos_china: { board: 'edexcel_1hi0', specCode: '32', paper: 'p3', label: 'Edexcel Paper 3 (Option 32)', maxYear: 1976 },
+  usa: { board: 'edexcel_1hi0', specCode: '33', paper: 'p3', label: 'Edexcel Paper 3 (Option 33)', maxYear: 1975 },
+
+  // ---- AQA GCSE (9-1) History (8145) ----
+  aqa_germany: { board: 'aqa_8145', specCode: '1A/B', paper: 'aqa_p1a', label: 'AQA 8145/1A/B Germany 1890–1945', maxYear: 1945 },
+  aqa_america_opportunity: { board: 'aqa_8145', specCode: '1A/D', paper: 'aqa_p1a', label: 'AQA 8145/1A/D America 1920–73', maxYear: 1973 },
+  aqa_conflict_ww1: { board: 'aqa_8145', specCode: '1B/A', paper: 'aqa_p1b', label: 'AQA 8145/1B/A WW1 1894–1918', maxYear: 1918 },
+  aqa_conflict_interwar: { board: 'aqa_8145', specCode: '1B/B', paper: 'aqa_p1b', label: 'AQA 8145/1B/B Inter-war 1918–39', maxYear: 1939 },
+  aqa_cold_war: { board: 'aqa_8145', specCode: '1B/C', paper: 'aqa_p1b', label: 'AQA 8145/1B/C East & West 1945–72', maxYear: 1972 },
+  aqa_conflict_asia: { board: 'aqa_8145', specCode: '1B/D', paper: 'aqa_p1b', label: 'AQA 8145/1B/D Asia 1950–75', maxYear: 1975 },
+  aqa_health_people: { board: 'aqa_8145', specCode: '2A/A', paper: 'aqa_p2a', label: 'AQA 8145/2A/A Health c1000–present', maxYear: 2026 },
+  aqa_power_people: { board: 'aqa_8145', specCode: '2A/B', paper: 'aqa_p2a', label: 'AQA 8145/2A/B Power c1170–present', maxYear: 2026 },
+  aqa_migration_empires: { board: 'aqa_8145', specCode: '2A/C', paper: 'aqa_p2a', label: 'AQA 8145/2A/C Migration c790–present', maxYear: 2026 },
+  aqa_elizabethan_england: { board: 'aqa_8145', specCode: '2B/C', paper: 'aqa_p2b', label: 'AQA 8145/2B/C Elizabethan c1568–1603', maxYear: 1603, rotatingSite: true },
+  aqa_norman_england: { board: 'aqa_8145', specCode: '2B/A', paper: 'aqa_p2b', label: 'AQA 8145/2B/A Norman c1066–c1100', maxYear: 1100, rotatingSite: true },
+
+  // ---- Pearson Edexcel International GCSE (4HI1) ----
+  igcse_edexcel_germany: { board: 'edexcel_4hi1', specCode: '4HI1/01-3', paper: 'igcse_4hi1', label: 'Edexcel iGCSE 4HI1 Germany', maxYear: 1945 },
+  igcse_edexcel_cold_war: { board: 'edexcel_4hi1', specCode: '4HI1/01-6', paper: 'igcse_4hi1', label: 'Edexcel iGCSE 4HI1 Cold War 1943–72', maxYear: 1972 },
+  igcse_edexcel_ussr: { board: 'edexcel_4hi1', specCode: '4HI1/01-5', paper: 'igcse_4hi1', label: 'Edexcel iGCSE 4HI1 USSR 1924–53', maxYear: 1953 },
+  igcse_edexcel_usa: { board: 'edexcel_4hi1', specCode: '4HI1/02-A3', paper: 'igcse_4hi1', label: 'Edexcel iGCSE 4HI1 USA 1918–41', maxYear: 1941 },
+  igcse_edexcel_medicine: { board: 'edexcel_4hi1', specCode: '4HI1/02-B2', paper: 'igcse_4hi1', label: 'Edexcel iGCSE 4HI1 Medicine 1848–1948', maxYear: 1948 },
+  igcse_edexcel_ww1: { board: 'edexcel_4hi1', specCode: '4HI1/02-A1', paper: 'igcse_4hi1', label: 'Edexcel iGCSE 4HI1 WW1 1905–18', maxYear: 1918 },
+
+  // ---- Cambridge IGCSE History (0470/0977) ----
+  cie_20c_core: { board: 'cie_0470', specCode: '0470/Core', paper: 'cie_0470', label: 'Cambridge IGCSE 0470 20th-C Core', maxYear: 2000 },
+  cie_germany: { board: 'cie_0470', specCode: '0470/Depth-B', paper: 'cie_0470', label: 'Cambridge IGCSE 0470 Germany', maxYear: 1945 },
+  cie_russia: { board: 'cie_0470', specCode: '0470/Depth-C', paper: 'cie_0470', label: 'Cambridge IGCSE 0470 Russia', maxYear: 1941 },
+  cie_usa: { board: 'cie_0470', specCode: '0470/Depth-D', paper: 'cie_0470', label: 'Cambridge IGCSE 0470 USA', maxYear: 1941 },
+  cie_ww1: { board: 'cie_0470', specCode: '0470/Depth-A', paper: 'cie_0470', label: 'Cambridge IGCSE 0470 WW1', maxYear: 1918 },
+
+  // ---- OCR GCSE Ancient History (J198) ----
+  ocr_persian_empire: { board: 'ocr_j198', specCode: 'J198/01-A', paper: 'ocr_j198', label: 'OCR J198 Persian Empire', bcDates: true },
+  ocr_alexander: { board: 'ocr_j198', specCode: 'J198/01-D', paper: 'ocr_j198', label: 'OCR J198 Alexander', bcDates: true },
+  ocr_foundations_of_rome: { board: 'ocr_j198', specCode: 'J198/02-A', paper: 'ocr_j198', label: 'OCR J198 Foundations of Rome', bcDates: true },
+  ocr_cleopatra: { board: 'ocr_j198', specCode: 'J198/02-C', paper: 'ocr_j198', label: 'OCR J198 Cleopatra', bcDates: true },
+};
+
+// Known textbook-only sub-examples that must NEVER appear as a mandatory unseen question stem
+// (belong strictly inside optional "You may use..." stimulus bullets or model prose).
+const TEXTBOOK_ONLY_STEM_BANLIST = {
+  eee: [
+    { label: 'Vestments Controversy (use "Puritan challenge to the Religious Settlement")', re: /\bvestments controversy\b/i },
+    { label: 'Treaty of Nonsuch (use "English direct involvement in the Netherlands")', re: /\btreaty of nonsuch\b/i },
+    { label: 'Casket Letters (textbook detail — keep in stimulus bullets only)', re: /\bcasket letters\b/i },
+    { label: '1601 Poor Law (post-1588 AQA bleed!)', re: /\b1601\b.*\bpoor law|\bpoor law\b.*\b1601\b/i },
+    { label: 'Globe Theatre (1599 — post-1588 AQA bleed!)', re: /\bglobe theatre\b/i },
+  ],
+  gcse_cold_war: [
+    { label: 'Reagan–Gorbachev summit meetings (use "Reagan and Gorbachev’s changing attitudes")', re: /\breagan[\s–-]+gorbachev summit meetings\b/i },
+  ],
+  edexcel_medicine: [
+    { label: 'trench fever (use "problems of ill health arising from the trench environment")', re: /\btrench fever\b/i },
+  ],
+};
+
+// Bridge normal phrasing/synonym equivalents between exam stems and official spec bullets.
+const SPEC_CORPUS_SYNONYMS = {
+  attitudes: ['reducing', 'tensions', 'changing', 'reagan', 'gorbachev'],
+  accords: ['camp', 'david', 'helsinki', 'oslo'],
+  process: ['attempts', 'solution', 'negotiations', 'peace'],
+  resolve: ['solution', 'negotiations', 'peace'],
+  efforts: ['attempts', 'solution'],
+  outbreak: ['outbreak', 'war', 'broke'],
+  deteriorated: ['deteriorating', 'relations'],
+  deteriorate: ['deteriorating', 'relations'],
+  increased: ['increase', 'danger', 'threat'],
+  significantly: ['change', 'continuity'],
+  designed: ['attitudes', 'policies'],
+  punish: ['attitudes', 'policies'],
+  vagabonds: ['vagabondage', 'poor'],
+  help: ['attitudes', 'policies', 'poor'],
+  need: ['poor'],
+  policies: ['policies', 'attitudes'],
+  challenges: ['challenge', 'challenges', 'problems'],
+  establish: ['creation', 'dictatorship'],
+  persecution: ['persecution', 'minorities', 'jews', 'jewish'],
+  jewish: ['jews', 'jewish', 'minorities'],
+  usa: ['usa', 'us', 'american', 'united', 'states'],
+  ussr: ['ussr', 'soviet', 'union'],
+  soviet: ['ussr', 'soviet', 'union'],
+  crisis: ['crisis', 'berlin', 'cuban', 'ultimatum', 'wall'],
+  attack: ['attacks', 'gaza'],
+  first: ['first', 'intifada'],
+  creation: ['creation', 'israel', 'end', 'mandate'],
+  leading: ['leading', 'creation', 'end'],
+  most: ['people', 'society'],
+  people: ['society', 'life'],
+  problem: ['problem', 'relations'],
+  main: ['main', 'reason'],
+  open: ['outbreak', 'war'],
+  broke: ['outbreak', 'war'],
+  out: ['outbreak', 'war'],
+  spain: ['spain', 'spanish'],
+  direct: ['direct', 'involvement'],
+  involvement: ['involvement', 'netherlands'],
+  changed: ['change', 'changes', 'changed'],
+  significantly: ['change', 'changes', 'continuity', 'impact'],
 };
 
 const BANNED_AI_SHEEN = [
@@ -75,6 +175,21 @@ const STOPWORDS = new Set([
   'superpower', 'development', 'period', 'britain', 'british', 'england', 'english', 'elizabeth',
   'elizabethan', 'germany', 'german', 'nazi', 'weimar', 'state', 'used', 'use', 'key', 'events',
   'main', 'role', 'impact', 'effect', 'effects', 'change', 'changes', 'relations', 'early', 'late',
+]);
+
+const SPEC_STOPWORDS = new Set([
+  ...STOPWORDS,
+  'write', 'narrative', 'account', 'analysing', 'analyse', 'importance', 'agree', 'disagree',
+  'far', 'give', 'things', 'infer', 'source', 'sources', 'study', 'interpretations', 'different',
+  'views', 'reason', 'reasons', 'suggest', 'difference', 'useful', 'enquiry', 'follow', 'find',
+  'more', 'out', 'could', 'would', 'way', 'ways', 'similar', 'little', 'significant', 'turning',
+  'point', 'breakthrough', 'becoming', 'queen', 'king', 'rather', 'than', 'most', 'people',
+  'major', 'able', 'methods', 'attempts', 'reach', 'between', 'from', 'towards', 'within',
+  'against', 'during', 'across', 'over', 'into', 'onto', 'upon', 'been', 'being', 'those',
+  'these', 'some', 'many', 'such', 'other', 'only', 'also', 'well', 'very', 'just', 'after',
+  'before', 'through', 'while', 'when', 'where', 'whose', 'both', 'each', 'either', 'neither',
+  'explain', 'your', 'answer', 'tick', 'box', 'question', 'marks', 'mark', 'option',
+  'you', 'they', 'them', 'their', 'using', 'details', 'both', 'must', 'give', 'ask',
 ]);
 
 function decodeEntities(raw) {
@@ -366,11 +481,13 @@ function auditAwkwardStem(label, stem, rules, errors) {
     }
   }
 
-  // Out-of-window years
-  const years = extractYears(t);
-  for (const y of years) {
-    if (y > rules.maxYear) {
-      errors.push(`[${label}] Out-of-window year ${y} (> ${rules.maxYear}) in stem: "${t}"`);
+  // Out-of-window years (skipped for BC-dated Ancient History units)
+  if (!rules.bcDates && rules.maxYear) {
+    const years = extractYears(t);
+    for (const y of years) {
+      if (y > rules.maxYear) {
+        errors.push(`[${label}] Out-of-window year ${y} (> ${rules.maxYear}) in stem: "${t}"`);
+      }
     }
   }
 }
@@ -432,7 +549,49 @@ function auditMdAnswers(sec, errors) {
   }
 }
 
-function auditKdpInteriorHtml({ unitId, html, presetsPath = DEFAULT_PRESETS_PATH, mockIndexDir = DEFAULT_MOCK_INDEX_DIR }) {
+function loadSpecCorpus(unitId) {
+  if (!fs.existsSync(DEFAULT_SPEC_REGISTRY_PATH)) return null;
+  const reg = JSON.parse(fs.readFileSync(DEFAULT_SPEC_REGISTRY_PATH, 'utf8'));
+  const entry = reg.units?.[unitId];
+  if (!entry?.specFile) return null;
+  const specPath = path.join(DEFAULT_SPECS_DIR, entry.specFile);
+  if (!fs.existsSync(specPath)) return null;
+  const spec = JSON.parse(fs.readFileSync(specPath, 'utf8'));
+  const chunks = [];
+  if (spec.subtitle) chunks.push(spec.subtitle);
+  for (const sec of spec.sections || []) {
+    if (sec.title) chunks.push(sec.title);
+    for (const top of sec.topics || []) {
+      if (top.title) chunks.push(top.title);
+      for (const pt of top.points || []) chunks.push(pt);
+    }
+  }
+  const tokens = new Set(normText(chunks.join(' ')).split(/\s+/).filter((t) => t.length >= 2));
+  // Expand simple plural/singular stems so e.g. "attacks" matches "attack"
+  const expanded = new Set(tokens);
+  for (const tok of tokens) {
+    if (tok.endsWith('s') && tok.length > 4) expanded.add(tok.slice(0, -1));
+  }
+  return { specFile: entry.specFile, tokens: expanded };
+}
+
+function tokenMatchesSpec(tok, specTokens) {
+  if (specTokens.has(tok)) return true;
+  if (tok.endsWith('s') && tok.length > 4 && specTokens.has(tok.slice(0, -1))) return true;
+  if (specTokens.has(`${tok}s`)) return true;
+  const syns = SPEC_CORPUS_SYNONYMS[tok];
+  if (syns && syns.some((s) => specTokens.has(s))) return true;
+  return false;
+}
+
+function auditKdpInteriorHtml({
+  unitId,
+  html,
+  presetsPath = DEFAULT_PRESETS_PATH,
+  mockIndexDir = DEFAULT_MOCK_INDEX_DIR,
+  recencyLedgerPath = DEFAULT_RECENCY_LEDGER_PATH,
+  rapidRecapDir = DEFAULT_RAPID_RECAP_DIR,
+}) {
   const errors = [];
   const warnings = [];
   const rules = PAPER_RULES[unitId];
@@ -440,12 +599,30 @@ function auditKdpInteriorHtml({ unitId, html, presetsPath = DEFAULT_PRESETS_PATH
     return { ok: false, unitId, errors: [`Unknown unitId "${unitId}" in PAPER_RULES.`], warnings };
   }
 
+  const pushPolicy = (msg) => {
+    if (rules.publishedLock) warnings.push(`[publishedLock] ${msg}`);
+    else errors.push(msg);
+  };
+
   const sections = extractSections(html);
   const fullText = stripTags(html);
   const examTechSecs = sections.filter((s) => s.kind === 'exam-technique');
   const practiceSecAs = sections.filter((s) => s.kind === 'practice-secA');
   const practiceSecBs = sections.filter((s) => s.kind === 'practice-secB');
   const modelSecs = sections.filter((s) => /^models-/i.test(s.kind) || /^practice[AB]?-models-/i.test(s.kind));
+
+  // 0. Non-Edexcel multi-board anti-bleed checks
+  if (rules.board !== 'edexcel_1hi0') {
+    if (/\b1HI0\b/.test(fullText)) {
+      errors.push(`[${unitId}] Edexcel code "1HI0" leaked into non-Edexcel (${rules.board}) book.`);
+    }
+    if (/\b3-Aspect Rule\b|\bPEEL Bookends?\b/i.test(fullText)) {
+      errors.push(`[${unitId}] Edexcel-specific technique jargon leaked into non-Edexcel (${rules.board}) book.`);
+    }
+    if (rules.rotatingSite && !/\b(?:202[5-9]|annual site supplement|generic site-method|site study lab)\b/i.test(fullText)) {
+      errors.push(`[${unitId}] Rotating Historic Environment (${rules.board}) requires either an explicit exam-year edition badge OR generic Site-Method Lab + annual QR supplement.`);
+    }
+  }
 
   // 1. Check stale global wording & exam durations
   if (rules.paper === 'p3') {
@@ -663,9 +840,80 @@ function auditKdpInteriorHtml({ unitId, html, presetsPath = DEFAULT_PRESETS_PATH
     warnings.push(`Presets file not found: ${presetsPath}`);
   }
 
+  // 6. Verbatim Spec-Stem Grounding Gate (unseen mandatory stems only)
+  const specCorpus = loadSpecCorpus(unitId);
+  const banList = TEXTBOOK_ONLY_STEM_BANLIST[unitId] || [];
+  for (const mock of practiceStemsAll) {
+    for (const s of mock.stems) {
+      const cleanStem = cleanParityStem(decodeEntities(s.text).replace(/\s+/g, ' ').trim());
+      for (const ban of banList) {
+        if (ban.re.test(cleanStem)) {
+          pushPolicy(`[${mock.label} ${s.slot}] Textbook-only sub-example in mandatory stem — ${ban.label}: "${cleanStem}"`);
+        }
+      }
+      if (specCorpus && !rules.bcDates) {
+        const coreToks = [...new Set(
+          normText(cleanStem)
+            .split(/\s+/)
+            .filter((t) => t.length >= 3 && !SPEC_STOPWORDS.has(t) && !/^\d{4}$/.test(t)),
+        )];
+        if (coreToks.length >= 2) {
+          const matched = coreToks.filter((t) => tokenMatchesSpec(t, specCorpus.tokens));
+          const missing = coreToks.filter((t) => !tokenMatchesSpec(t, specCorpus.tokens));
+          const ratio = matched.length / coreToks.length;
+          if (ratio < 0.5) {
+            pushPolicy(
+              `[${mock.label} ${s.slot}] Low verbatim spec-stem alignment (${matched.length}/${coreToks.length} tokens in ${specCorpus.specFile}; missing: ${missing.join(', ')}): "${cleanStem}"`,
+            );
+          }
+        }
+      }
+    }
+  }
+
+  // 7. Automated Past-Paper Recency Gate (blocks direct repeats of last 2 live series on unseen mocks)
+  if (fs.existsSync(recencyLedgerPath)) {
+    const ledger = JSON.parse(fs.readFileSync(recencyLedgerPath, 'utf8'));
+    const unitLedger = ledger.units?.[unitId];
+    for (const entry of unitLedger?.recentPapers || []) {
+      const groups = entry.keywordGroups || [];
+      for (const mock of practiceStemsAll) {
+        for (const s of mock.stems) {
+          if (entry.slotFilter && !entry.slotFilter.includes(s.slot)) continue;
+          const expandedRaw = decodeEntities(s.text)
+            .replace(/['’]s\b/gi, '')
+            .replace(/\b(\d{2})(\d{2})\s*[–-]\s*(\d{2})\b/g, '$1$2 $1$3');
+          const norm = ` ${normText(expandedRaw)} `;
+          const hit = groups.some((grp) => grp.every((kw) => norm.includes(` ${normText(kw)} `)));
+          if (hit) {
+            pushPolicy(
+              `[${mock.label} ${s.slot}] Recency collision with ${entry.series} ${entry.q} ("${entry.topic}"): "${s.text}"`,
+            );
+          }
+        }
+      }
+    }
+  } else {
+    warnings.push(`Past-paper recency ledger not found: ${recencyLedgerPath}`);
+  }
+
+  // 8. rapid_recap board-code metadata parity (catches typos like P1 vs P5)
+  if (rules.board === 'edexcel_1hi0' && rules.specCode && fs.existsSync(rapidRecapDir)) {
+    const rrPath = path.join(rapidRecapDir, `${unitId}.json`);
+    if (fs.existsSync(rrPath)) {
+      const rr = JSON.parse(fs.readFileSync(rrPath, 'utf8'));
+      const boards = Array.isArray(rr.boards) ? rr.boards : [];
+      const expectedTag = `(${rules.specCode})`;
+      if (!boards.some((b) => String(b).includes(expectedTag))) {
+        errors.push(`[${unitId}] data/rapid_recap/${unitId}.json boards metadata missing expected code "${expectedTag}" (found: ${JSON.stringify(boards)}).`);
+      }
+    }
+  }
+
   return {
     ok: errors.length === 0,
     unitId,
+    board: rules.board,
     paper: rules.paper,
     errors,
     warnings,

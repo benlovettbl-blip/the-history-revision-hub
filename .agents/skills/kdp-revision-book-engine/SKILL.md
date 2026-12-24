@@ -9,14 +9,16 @@ description: Canonical Amazon KDP A4 Paperback GCSE 1-Min Knowledge & Blurt Revi
 
 ---
 
-## 1. Mandatory Step-0 Sign-Off (Before Building Books 6–17)
+## 1. Mandatory Step-0 Sign-Off (Before Building Books 6–17 & Other Boards)
 
 **NEVER write full model answers or compile a 96p/104p PDF for a new unit until the user approves a 1-screen Sign-Off Table** containing:
-1. **Every Exam Question Stem** (Worked Models + Unseen Mock 1 + Unseen Mock 2 if Paper 2), cross-checked against our existing vetted mocks in `public/data/mock_review_index/<unitId>.json` and `data/<unitId>.json` — **zero overlap** between Models and Unseen Mocks, **zero duplicated events** on Q1(a)/Q1(b).
+1. **4-Column Stem Sign-Off Table** (Worked Models + Unseen Mock 1 + Unseen Mock 2 if Paper 2), cross-checked against `public/data/mock_review_index/<unitId>.json`, `data/<unitId>.json`, and `data/calibration/past_paper_recency_ledger.json`:
+   `| Slot | Proposed Stem | Verbatim Official Spec Bullet | Last Tested Series (2018–25+) |`
+   — **zero overlap** between Models and Unseen Mocks, **zero duplicated events** on `Q1(a)/Q1(b)`, **zero direct repeats** of the last 2 live exam series on Unseen slots.
 2. **All 6 HistoryStep Playful Branding Touches:** `spineCode`, `archiveStampRef`, `archiveStampNote`, `ownerLostLine`, `retestCuratorNote`, `examinerWarning` (plus shared back-inside `bi-signoff`).
 3. **Atlas / Feature Spread Plan** (monochrome Natural Earth `d3-geo` maps, Key Terms, Summits/Matrix, or Countdown pages) & target **exact page count** (`96p` or `104p`, strictly `<= 110p` for UK KDP £2.15 flat printing rate).
-4. **2018–2025 Past-Paper Recency & Overdue-Topic Gate:** Before selecting Unseen Practice Paper questions for Books 6–17, cross-check every proposed prompt against `audits/paper1_past_paper_depth_audit.md`, `audits/paper2_past_paper_depth_audit.md`, `audits/paper3_past_paper_depth_audit.md`, and the latest live Pearson Edexcel papers (June 2024–2026+). **Ban direct 2024–2025 live-paper repeats** on Unseen Practice Paper slots; prioritise genuinely overdue or unexamined 2018–2025 specification topics. (Worked Models may still teach technique on classic or recent topics so long as they never duplicate an Unseen Mock prompt.)
-5. **Verbatim Spec-Stem Law:** Every mandatory exam question stem (`Q1(a)/(b)`, `Q2`, `Q3/Q4/Q5/Q6`) MUST be drawn verbatim from the official Pearson Edexcel `1HI0` specification bullets (`public/data/specifications/<spec>.json`) — **never** ask a mandatory question stem on a narrow textbook sub-example that is not named in the specification (for example, ask about *"the Puritan challenge to the Religious Settlement"*, not *"the Vestments Controversy"*; *"English direct involvement in the Netherlands"*, not *"the Treaty of Nonsuch"* in the stem; *"Reagan and Gorbachev's changing attitudes"*, not *"Reagan–Gorbachev summit meetings"*). Textbook-named case studies belong strictly inside optional *"You may use..."* stimulus bullets or model answers.
+4. **2018–2025 Past-Paper Recency & Overdue-Topic Gate:** Maintain `data/calibration/past_paper_recency_ledger.json` annually every June with live Pearson Edexcel `1HI0`, AQA `8145`, Edexcel `4HI1`, CIE `0470`, and OCR `J198` exam topics. **Ban direct repeats of the last 2 live series** on Unseen Practice Paper slots; prioritise genuinely overdue or unexamined spec topics. (Worked Models may still teach technique on classic or recent topics so long as they never duplicate an Unseen Mock prompt.)
+5. **Verbatim Spec-Stem Law:** Every mandatory exam question stem (`Q1(a)/(b)`, `Q2`, `Q3/Q4/Q5/Q6`) MUST be drawn verbatim from the official board specification bullets (`public/data/specifications/<spec>.json`) — **never** ask a mandatory question stem on a narrow textbook sub-example not named in the specification (e.g., ask about *"the Puritan challenge to the Religious Settlement"*, not *"the Vestments Controversy"*; *"English direct involvement in the Netherlands"*, not *"the Treaty of Nonsuch"* in the stem; *"Reagan and Gorbachev's changing attitudes"*, not *"Reagan–Gorbachev summit meetings"*). Textbook-named case studies belong strictly inside optional *"You may use..."* stimulus bullets or model answers.
 
 ---
 
@@ -31,13 +33,35 @@ description: Canonical Amazon KDP A4 Paperback GCSE 1-Min Knowledge & Blurt Revi
 
 ---
 
+## 2B. Multi-Board Blueprints & Anti-Bleed Rules (Beyond Edexcel `1HI0`)
+
+Never adapt an Edexcel template loosely to another board. Before authoring Book 1 of any new exam board, confirm: (a) official specification JSON exists in `public/data/specifications/`, (b) 3 years of real mark schemes are seeded into `data/calibration/examiner_memory_bank.json`, and (c) the board's `PAPER_RULES` entry is active in `scripts/audit_kdp_exam_authenticity.cjs`.
+
+| Board | Critical Date-Window & Tariff Rules | Anti-Bleed / Structural Laws |
+|---|---|---|
+| **AQA GCSE (`8145`)** | Paper 1A/1B/2A/2B (`4m/4m/8m` interpretations; `4m/8m/12m/16m+4`). Exact AQA windows (*Elizabethan c1568–1603* allows 1599 Globe & 1601 Poor Law; *Germany 1890–1945* runs past 1939; *Health c1000–present*). | **Rotating Historic Environment Law:** AQA's 16m site rotates *every year*. NEVER hard-bake one expiring annual site into an undated evergreen paperback — use a generic Site-Method Lab + free QR annual site supplement, OR date-badge the cover/subtitle by exam year. Zero `1HI0` / `3-Aspect Rule` / `PEEL Bookend` bleed. |
+| **Edexcel iGCSE (`4HI1`)** | Distinct windows (e.g., Cold War `1943–72`, NOT `1941–91`; Medicine `1848–1948`; Germany `1918–45`). Board-exact tariffs (`6m/8m/16m`). | Zero UK-only `1HI0` SPaG claims or wrong-century content. |
+| **Cambridge iGCSE (`0470/0977`)** | Board-exact Paper 1 (`4m/6m/10m`) & Paper 2 source protocols; 20th-C Core + Depth windows. | Zero UK `1HI0` jargon or Edexcel PEEL formulas. |
+| **OCR B (`J411`), OCR Ancient (`J198`) & Eduqas** | Exact AO splits, BC/AD date handling (`bcDates: true` for `J198`), and board-authentic command stems. | Seed official spec + 3 yrs mark schemes first; zero leaked Edexcel labels. |
+
+## 2C. Amazon Visual Board-Separation Standard
+
+Give every exam board an unmistakable cover badge, spine prefix, and accent trim so parents and pupils never accidentally buy the wrong board's edition of the same topic on Amazon:
+- **Edexcel GCSE (`1HI0`):** `EDX · P1 · 11` / `P2 · B4` / `P2 · P5` / `P3 · 31`
+- **AQA GCSE (`8145`):** `AQA · 8145 · 2BC` (distinct accent colour band)
+- **Edexcel iGCSE (`4HI1`):** `iGCSE · 4HI1 · 01-6`
+- **Cambridge iGCSE (`0470`):** `CIE · 0470 · D-B`
+- **OCR Ancient (`J198`):** `OCR · J198 · 01-A`
+
+---
+
 ## 3. Hard-Fail Automated Gates (Built into `generate_kdp_rapid_revision_book.mjs`)
 
-1. **Exam Authenticity Gate (`scripts/audit_kdp_exam_authenticity.cjs`):**
+1. **Exam Authenticity, Spec-Stem & Recency Gate (`scripts/audit_kdp_exam_authenticity.cjs`):**
    - Runs automatically inside `compileBook()` **before Puppeteer PDF export** (and standalone via `--all` / `--unit=<unitId>`).
-   - Hard-fails on: duplicate/overlapping Q1(a) & Q1(b) topics or shared years; missing Paper 3 `Q2(a) OR Q2(b)` choice; outdated durations (`1h 45m`, `52m`, `1h 20m` for P3); SPaG claims on Paper 2; clunky double-noun Q2 or bundled two-event Q3 stems; out-of-window years (`cme_new <= 1995`, `weimar <= 1939`, `eee <= 1588`, `cold_war <= 1991`); parentheses `(...)` or banned AI-sheen words inside `>= 8m` `.md-answer` essays; repeated stems between Models and Unseen Mocks; and **any mismatch** against `data/kdp_book_mock_presets.json` or `public/data/mock_review_index/<unitId>.json`.
+   - Hard-fails on: duplicate/overlapping `Q1(a)` & `Q1(b)` topics or shared years; missing Paper 3 `Q2(a) OR Q2(b)` choice; outdated durations (`1h 45m`, `52m`, `1h 20m` for P3); SPaG claims on Paper 2; clunky double-noun Q2 or bundled two-event Q3 stems; out-of-window years (`cme_new <= 1995`, `weimar <= 1939`, `eee <= 1588`, `cold_war <= 1991`, plus AQA/iGCSE/CIE windows); parentheses `(...)` or banned AI-sheen words inside `>= 8m` `.md-answer` essays; repeated stems between Models and Unseen Mocks; **any mismatch** against `data/kdp_book_mock_presets.json` or `public/data/mock_review_index/<unitId>.json`; **non-spec textbook-only mandatory stems** (vs `public/data/specifications/<spec>.json`); **direct repeats of recent live series** in `data/calibration/past_paper_recency_ledger.json` (`publishedLock: true` Books 1–2 warn only); **board-code typos** in `data/rapid_recap/<unitId>.json`; and Edexcel jargon / unguarded rotating-site bleed on non-Edexcel books.
 2. **Interior & Cover Print Gates:**
-   - `0px` page & card overflow, `8.5 mm` blurt pitch (`8.4–8.6 mm`), footer clearance `>= 1.5 mm`, `0` whitespace gaps `> 14 mm` on `pp. 2–N`, exact `120/120` unique quiz Q&As, `0` stale page references, `0` banned strings (school identifiers, `The History Department`, `Pass 1`, `Pass 2`, `Chip:`).
+   - `0px` page & card overflow, `8.5 mm` blurt pitch (`8.4–8.6 mm`), footer clearance `>= 1.5 mm`, **`0` vertical whitespace gaps `> 14 mm` on `pp. 2–N` (built into `compileBook()`)**, exact `120/120` unique quiz Q&As, `0` stale page references, `0` banned strings (school identifiers, `The History Department`, `Pass 1`, `Pass 2`, `Chip:`).
    - Cover: pure empty white barcode box, back disclaimer `>= 6.35 mm` above trim, spine text margin `>= 1.59 mm` each side (`>= 79p`).
 3. **Visual Inspection Gate:**
    - Render & inspect PNG previews of every modified/new page (`p.1`, spreads, atlas, exam technique, mock prompts, writing booklet, models, self-mark, cover) via `read_file` before upload.

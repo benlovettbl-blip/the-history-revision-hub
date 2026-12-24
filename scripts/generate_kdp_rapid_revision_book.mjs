@@ -7192,13 +7192,34 @@ async function compileBook(args) {
       const overflows = [];
       const badLines = [];
       const tightFooters = [];
+      const largeGaps = [];
       const ksTextLengths = [];
+      let maxGapMm = 0;
+      let maxGapPage = 0;
+      const pxToMm = 25.4 / 96;
 
       for (const pg of pages) {
         const pNo = Number(pg.getAttribute('data-page'));
         const kind = pg.getAttribute('data-kind');
         const ov = Math.max(0, pg.scrollHeight - pg.clientHeight);
         if (ov > 0) overflows.push({ page: pNo, kind, scrollH: pg.scrollHeight, clientH: pg.clientHeight, ov });
+
+        if (pNo >= 2) {
+          const kids = Array.from(pg.children).filter((el) => {
+            const st = getComputedStyle(el);
+            return st.display !== 'none' && el.getBoundingClientRect().height > 1;
+          });
+          let localMax = 0;
+          for (let i = 1; i < kids.length; i++) {
+            const g = (kids[i].getBoundingClientRect().top - kids[i - 1].getBoundingClientRect().bottom) * pxToMm;
+            if (g > localMax) localMax = g;
+          }
+          if (localMax > maxGapMm) {
+            maxGapMm = localMax;
+            maxGapPage = pNo;
+          }
+          if (localMax > 14) largeGaps.push({ page: pNo, kind, gapMm: Number(localMax.toFixed(2)) });
+        }
 
         if (kind === 'blurt') {
           const line = pg.querySelector('.row .line');
@@ -7271,6 +7292,9 @@ async function compileBook(args) {
         overflows,
         badLines,
         tightFooters,
+        maxGapMm: Number(maxGapMm.toFixed(2)),
+        maxGapPage,
+        largeGaps,
         bannedHits,
         staleHits,
         qzCount,
@@ -7284,6 +7308,7 @@ async function compileBook(args) {
     if (intAudit.overflows.length) problems.push(`Interior overflows: ${JSON.stringify(intAudit.overflows)}`);
     if (intAudit.badLines.length) problems.push(`Bad blurt line pitches: ${JSON.stringify(intAudit.badLines)}`);
     if (intAudit.tightFooters.length) problems.push(`Tight footer gaps (<1.5mm): ${JSON.stringify(intAudit.tightFooters)}`);
+    if (intAudit.largeGaps.length) problems.push(`Whitespace gaps > 14mm: ${JSON.stringify(intAudit.largeGaps)}`);
     if (intAudit.bannedHits.length) problems.push(`Interior banned strings: ${intAudit.bannedHits.join(', ')}`);
     if (intAudit.staleHits.length) problems.push(`Stale page references found: ${intAudit.staleHits.join(', ')}`);
     if (intAudit.qzCount !== 120 || intAudit.qaCount !== 120) problems.push(`Quiz/Answer count mismatch: qz=${intAudit.qzCount}, qa=${intAudit.qaCount} (expected 120/120)`);

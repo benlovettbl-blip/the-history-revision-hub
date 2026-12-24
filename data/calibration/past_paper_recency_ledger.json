@@ -1,0 +1,205 @@
+{
+  "version": "2026.1",
+  "lastUpdated": "2026-12-24",
+  "protectedSeries": ["June 2024", "June 2025"],
+  "instructions": "Update annually each June with live Pearson Edexcel 1HI0, AQA 8145, Edexcel 4HI1, CIE 0470, and OCR J198 exam topics. Unseen Practice Paper stems matching any entry here hard-fail in scripts/audit_kdp_exam_authenticity.cjs (except publishedLock: true units, which emit warnings only).",
+  "units": {
+    "edexcel_medicine": {
+      "board": "edexcel_1hi0",
+      "publishedLock": true,
+      "recentPapers": [
+        { "series": "June 2024", "q": "Q1", "topic": "New techniques in treatment of wounds and infection", "slotFilter": ["p1_q1a", "p1_q1b"], "keywordGroups": [["wound", "infection", "techniques"], ["wounds", "infection"]] },
+        { "series": "June 2024", "q": "Q3", "topic": "Treatment of disease: medieval vs modern", "slotFilter": ["p1_q3"], "keywordGroups": [["treatment", "medieval", "modern"], ["treatment", "1250", "1900"]] },
+        { "series": "June 2024", "q": "Q4", "topic": "Little change in medieval medicine (c1250–c1500)", "slotFilter": ["p1_q4"], "keywordGroups": [["little", "change", "1250", "1500"]] },
+        { "series": "June 2024", "q": "Q5", "topic": "Progress in medical knowledge during Renaissance (c1500–c1700)", "slotFilter": ["p1_q56"], "keywordGroups": [["progress", "medical", "knowledge", "1500"]] },
+        { "series": "June 2024", "q": "Q6", "topic": "Role of individuals in prevention of illness (c1700–present; Jenner bullet)", "slotFilter": ["p1_q56"], "keywordGroups": [["individuals", "prevention"], ["jenner", "prevention"]] },
+        { "series": "June 2025", "q": "Q1(a)", "topic": "Terrain around Ypres", "slotFilter": ["p1_q1a", "p1_q1b"], "keywordGroups": [["terrain", "ypres"]] },
+        { "series": "June 2025", "q": "Q1(b)", "topic": "Thomas splint", "slotFilter": ["p1_q1a", "p1_q1b"], "keywordGroups": [["thomas", "splint"]] },
+        { "series": "June 2025", "q": "Q3", "topic": "Great Plague (1665) vs Cholera (1854)", "slotFilter": ["p1_q3"], "keywordGroups": [["plague", "cholera"]] },
+        { "series": "June 2025", "q": "Q4", "topic": "Pasteur's Germ Theory (1861)", "slotFilter": ["p1_q4"], "keywordGroups": [["pasteur", "germ", "theory"]] },
+        { "series": "June 2025", "q": "Q5", "topic": "Four Humours (c1250–1700)", "slotFilter": ["p1_q56"], "keywordGroups": [["four", "humours"]] },
+        { "series": "June 2025", "q": "Q6", "topic": "Role of government improving hospitals (c1800–present)", "slotFilter": ["p1_q56"], "keywordGroups": [["government", "hospitals"]] }
+      ]
+    },
+    "weimar_nazi_germany": {
+      "board": "edexcel_1hi0",
+      "publishedLock": true,
+      "recentPapers": [
+        { "series": "June 2024", "q": "Q1", "topic": "Nazi Party support in the early 1920s", "slotFilter": ["p3_q1"], "keywordGroups": [["support", "1920s"]] },
+        { "series": "June 2024", "q": "Q2", "topic": "Challenges to Weimar Republic from the Right, 1919–23", "slotFilter": ["p3_q2"], "keywordGroups": [["challenges", "1919"]] },
+        { "series": "June 2024", "q": "Q3", "topic": "Nazi methods of controlling the German people, 1933–39", "slotFilter": ["p3_qa", "p3_qb", "p3_qc", "p3_qd"], "keywordGroups": [["controlling", "1933"]] },
+        { "series": "June 2025", "q": "Q2(a)", "topic": "Support for Nazi Party grew, 1929–32", "slotFilter": ["p3_q2"], "keywordGroups": [["support", "1929", "1932"]] },
+        { "series": "June 2025", "q": "Q2(b)", "topic": "Opposition from young people, 1933–39", "slotFilter": ["p3_q2"], "keywordGroups": [["opposition", "young", "people"]] },
+        { "series": "June 2025", "q": "Q3", "topic": "Living standards in Nazi Germany, 1933–39", "slotFilter": ["p3_qa", "p3_qb", "p3_qc", "p3_qd"], "keywordGroups": [["living", "standards"]] }
+      ]
+    },
+    "cme_new": {
+      "board": "edexcel_1hi0",
+      "publishedLock": false,
+      "recentPapers": [
+        { "series": "June 2024", "q": "Q1", "topic": "President Sadat's visit to Israel (1977)", "keywordGroups": [["sadat", "1977"]] },
+        { "series": "June 2024", "q": "Q2", "topic": "Relations between Israel and Egypt, 1949–56", "keywordGroups": [["israel", "egypt", "1949", "1956"]] },
+        { "series": "June 2024", "q": "Q3(a)", "topic": "End of the British Mandate (1948)", "keywordGroups": [["end", "mandate", "1948"]] },
+        { "series": "June 2024", "q": "Q3(b)", "topic": "UN Security Council Resolution 242 (1967)", "keywordGroups": [["resolution", "242"]] },
+        { "series": "June 2024", "q": "Q3(c)", "topic": "Arafat renouncing terrorism at the UN (1988)", "keywordGroups": [["arafat", "1988"]] },
+        { "series": "June 2025", "q": "Q1(a)", "topic": "Exodus incident (1947)", "keywordGroups": [["exodus", "1947"]] },
+        { "series": "June 2025", "q": "Q1(b)", "topic": "Armistice agreements (1949)", "keywordGroups": [["armistice", "1949"]] },
+        { "series": "June 2025", "q": "Q2", "topic": "PLO in Lebanon 1970–82 / 1982 invasion", "keywordGroups": [["lebanon", "1982"]] },
+        { "series": "June 2025", "q": "Q3(a)", "topic": "Nasser tension in Middle East, 1955–63", "keywordGroups": [["nasser", "1955", "1963"]] },
+        { "series": "June 2025", "q": "Q3(b)", "topic": "Six-Day War (1967)", "keywordGroups": [["six", "day", "1967"]] },
+        { "series": "June 2025", "q": "Q3(c)", "topic": "Israel-Jordan peace treaty (1994)", "keywordGroups": [["jordan", "1994"]] }
+      ]
+    },
+    "gcse_cold_war": {
+      "board": "edexcel_1hi0",
+      "publishedLock": false,
+      "recentPapers": [
+        { "series": "June 2024", "q": "Q1", "topic": "Prague Spring (1968)", "keywordGroups": [["prague", "spring"]] },
+        { "series": "June 2024", "q": "Q2", "topic": "Collapse of Soviet control of Eastern Europe, 1985–91", "keywordGroups": [["collapse", "eastern", "europe"]] },
+        { "series": "June 2024", "q": "Q3(a)", "topic": "Yalta Conference (1945)", "keywordGroups": [["yalta", "1945"]] },
+        { "series": "June 2024", "q": "Q3(b)", "topic": "Berlin ultimatum (1958)", "slotFilter": ["p2p_q3", "p2p_q1a", "p2p_q1b"], "keywordGroups": [["berlin", "ultimatum"]] },
+        { "series": "June 2024", "q": "Q3(c)", "topic": "SALT 1 (1972)", "keywordGroups": [["salt", "1972"]] },
+        { "series": "June 2025", "q": "Q1(a)", "topic": "Soviet invasion of Czechoslovakia (1968)", "keywordGroups": [["czechoslovakia", "1968"]] },
+        { "series": "June 2025", "q": "Q1(b)", "topic": "Strategic Defence Initiative (SDI, 1983)", "keywordGroups": [["strategic", "defence", "initiative"], ["sdi", "1983"]] },
+        { "series": "June 2025", "q": "Q2", "topic": "US-Soviet relations, 1941–45", "keywordGroups": [["1941", "1945"]] },
+        { "series": "June 2025", "q": "Q3(a)", "topic": "Comecon (1949)", "keywordGroups": [["comecon", "1949"]] },
+        { "series": "June 2025", "q": "Q3(b)", "topic": "Nuclear arms control, 1963–68", "keywordGroups": [["arms", "control", "1963"]] },
+        { "series": "June 2025", "q": "Q3(c)", "topic": "Fall of the Berlin Wall (1989)", "keywordGroups": [["fall", "berlin", "wall"]] }
+      ]
+    },
+    "eee": {
+      "board": "edexcel_1hi0",
+      "publishedLock": false,
+      "recentPapers": [
+        { "series": "June 2024", "q": "Q1", "topic": "Education (feature Q1 only)", "slotFilter": ["p2b_q1a", "p2b_q1b"], "keywordGroups": [["education"]] },
+        { "series": "June 2024", "q": "Q2", "topic": "Why the Spanish Armada was defeated (1588)", "keywordGroups": [["armada", "1588"]] },
+        { "series": "June 2024", "q": "Q4", "topic": "Roanoke / first settlement in Virginia failed (1585–86)", "keywordGroups": [["virginia", "failed"], ["roanoke", "failed"]] },
+        { "series": "June 2025", "q": "Q1(a)", "topic": "Early Elizabethan society", "slotFilter": ["p2b_q1a", "p2b_q1b"], "keywordGroups": [["society"]] },
+        { "series": "June 2025", "q": "Q1(b)", "topic": "Exploration / ships and sailing (1558–88)", "slotFilter": ["p2b_q1a", "p2b_q1b"], "keywordGroups": [["exploration"], ["ships", "sailing"]] },
+        { "series": "June 2025", "q": "Q2", "topic": "Relations between England and Spain broke down, 1569–85", "keywordGroups": [["spain", "1569", "1585"]] },
+        { "series": "June 2025", "q": "Q3", "topic": "Religious Settlement brought stability, 1559–70", "keywordGroups": [["religious", "settlement", "1559", "1569"], ["religious", "settlement", "stability"]] },
+        { "series": "June 2025", "q": "Q4", "topic": "Poverty and vagabondage increased, 1558–88", "keywordGroups": [["poverty", "vagabondage", "increased"]] }
+      ]
+    },
+    "crime_punishment": {
+      "board": "edexcel_1hi0",
+      "publishedLock": false,
+      "recentPapers": [
+        { "series": "June 2024", "q": "Q1", "topic": "Types of crime in Whitechapel", "slotFilter": ["p1_q1a", "p1_q1b"], "keywordGroups": [["types", "crime", "whitechapel"]] },
+        { "series": "June 2024", "q": "Q4", "topic": "Changes in transportation, c1610–c1868", "slotFilter": ["p1_q4"], "keywordGroups": [["transportation"]] },
+        { "series": "June 2025", "q": "Q1(a)", "topic": "Accommodation for the poor in Whitechapel", "slotFilter": ["p1_q1a", "p1_q1b"], "keywordGroups": [["accommodation", "poor", "whitechapel"]] },
+        { "series": "June 2025", "q": "Q4", "topic": "Heresy and treason prosecutions, c1500–c1700", "slotFilter": ["p1_q4"], "keywordGroups": [["heresy", "treason"]] }
+      ]
+    },
+    "warfare_british_society": {
+      "board": "edexcel_1hi0",
+      "publishedLock": false,
+      "recentPapers": [
+        { "series": "June 2024", "q": "Q1", "topic": "Significance of London as a target", "slotFilter": ["p1_q1a", "p1_q1b"], "keywordGroups": [["london", "target"]] },
+        { "series": "June 2024", "q": "Q3", "topic": "Fighting methods: Waterloo vs Iraq War (2003)", "slotFilter": ["p1_q3"], "keywordGroups": [["waterloo", "iraq"]] },
+        { "series": "June 2024", "q": "Q4", "topic": "Raising/organising armies, c1250–c1500", "slotFilter": ["p1_q4"], "keywordGroups": [["armies", "1250", "1500"]] },
+        { "series": "June 2025", "q": "Q1(a)", "topic": "Cabinet War Rooms", "slotFilter": ["p1_q1a", "p1_q1b"], "keywordGroups": [["cabinet", "war", "rooms"]] },
+        { "series": "June 2025", "q": "Q4", "topic": "Role of cavalry changed, c1250–c1700", "slotFilter": ["p1_q4"], "keywordGroups": [["cavalry", "1250", "1700"]] }
+      ]
+    },
+    "migrants_britain": {
+      "board": "edexcel_1hi0",
+      "publishedLock": false,
+      "recentPapers": [
+        { "series": "June 2024", "q": "Q1", "topic": "Notting Hill Housing Trust", "slotFilter": ["p1_q1a", "p1_q1b"], "keywordGroups": [["notting", "hill", "housing", "trust"]] },
+        { "series": "June 2024", "q": "Q2(a)", "topic": "Black activism in Notting Hill", "slotFilter": ["p1_q2a"], "keywordGroups": [["black", "activism", "notting", "hill"]] },
+        { "series": "June 2024", "q": "Q3", "topic": "Opportunities for Jewish migrants medieval vs c1700–c1900", "slotFilter": ["p1_q3"], "keywordGroups": [["jewish", "medieval", "1700"]] },
+        { "series": "June 2024", "q": "Q6", "topic": "Religious persecution main reason c1500–c1700", "slotFilter": ["p1_q56"], "keywordGroups": [["religious", "persecution", "1500"]] },
+        { "series": "June 2025", "q": "Q1/Q2", "topic": "Kelso Cochrane murder & racial tensions", "keywordGroups": [["kelso", "cochrane"]] },
+        { "series": "June 2025", "q": "Q3", "topic": "Impact of migrants c800–c1500 vs c1500–c1700", "slotFilter": ["p1_q3"], "keywordGroups": [["impact", "800", "1500", "1700"]] }
+      ]
+    },
+    "american_west": {
+      "board": "edexcel_1hi0",
+      "publishedLock": false,
+      "recentPapers": [
+        { "series": "June 2024", "q": "Q1", "topic": "Extermination of the buffalo / Dawes Act", "keywordGroups": [["buffalo", "extermination"], ["dawes", "act"]] },
+        { "series": "June 2024", "q": "Q2", "topic": "Donner Party expedition", "keywordGroups": [["donner", "party"]] },
+        { "series": "June 2024", "q": "Q3(a)", "topic": "Goodnight-Loving Trail (1866)", "keywordGroups": [["goodnight", "loving"]] },
+        { "series": "June 2024", "q": "Q3(b)", "topic": "Little Crow's War (1862)", "keywordGroups": [["little", "crow"]] },
+        { "series": "June 2024", "q": "Q3(c)", "topic": "Lincoln County War (1878)", "keywordGroups": [["lincoln", "county", "war"]] },
+        { "series": "June 2025", "q": "Q1(a)", "topic": "Growth of cattle industry for Plains Indians", "slotFilter": ["p2p_q1a", "p2p_q1b"], "keywordGroups": [["cattle", "industry"]] },
+        { "series": "June 2025", "q": "Q1(b)", "topic": "Little Crow's War (1862)", "keywordGroups": [["little", "crow"]] },
+        { "series": "June 2025", "q": "Q2", "topic": "Early migration West, 1835–49", "keywordGroups": [["migration", "1835", "1849"]] },
+        { "series": "June 2025", "q": "Q3(a)", "topic": "Homestead Act (1862)", "keywordGroups": [["homestead", "act"]] },
+        { "series": "June 2025", "q": "Q3(b)", "topic": "End of the open range", "keywordGroups": [["open", "range"]] },
+        { "series": "June 2025", "q": "Q3(c)", "topic": "Reservations", "keywordGroups": [["reservations"]] }
+      ]
+    },
+    "anglo_saxon_norman": {
+      "board": "edexcel_1hi0",
+      "publishedLock": false,
+      "recentPapers": [
+        { "series": "June 2024", "q": "Q1", "topic": "Anglo-Saxon government", "slotFilter": ["p2b_q1a", "p2b_q1b"], "keywordGroups": [["anglo", "saxon", "government"]] },
+        { "series": "June 2024", "q": "Q2", "topic": "Normans built so many castles", "keywordGroups": [["castles"]] },
+        { "series": "June 2025", "q": "Q1", "topic": "Castles", "slotFilter": ["p2b_q1a", "p2b_q1b"], "keywordGroups": [["castles"]] },
+        { "series": "June 2025", "q": "Q2", "topic": "Why William won Hastings", "keywordGroups": [["hastings"]] },
+        { "series": "June 2025", "q": "Q3", "topic": "Rebellions 1068–71 failed due to lack of foreign support", "keywordGroups": [["rebellions", "1068", "1071"]] },
+        { "series": "June 2025", "q": "Q4", "topic": "Domesday Book raising money", "keywordGroups": [["domesday", "book"]] }
+      ]
+    },
+    "richard_and_john": {
+      "board": "edexcel_1hi0",
+      "publishedLock": false,
+      "recentPapers": [
+        { "series": "June 2024", "q": "Q1", "topic": "Feudal system", "slotFilter": ["p2b_q1a", "p2b_q1b"], "keywordGroups": [["feudal", "system"]] },
+        { "series": "June 2024", "q": "Q2", "topic": "Church important in people's lives, 1189–1216", "keywordGroups": [["church", "1189", "1216"]] },
+        { "series": "June 2024", "q": "Q3/Q4", "topic": "Treaty of Jaffa (1192)", "keywordGroups": [["jaffa", "1192"]] },
+        { "series": "June 2025", "q": "Q3/Q4", "topic": "Support from Philip II securing John's throne", "keywordGroups": [["philip", "john", "throne"]] }
+      ]
+    },
+    "henry_viii_ministers": {
+      "board": "edexcel_1hi0",
+      "publishedLock": false,
+      "recentPapers": [
+        { "series": "June 2024", "q": "Q1", "topic": "Henry VIII's aims as monarch", "slotFilter": ["p2b_q1a", "p2b_q1b"], "keywordGroups": [["aims", "monarch"]] },
+        { "series": "June 2024", "q": "Q2", "topic": "Wolsey chief minister by 1519", "keywordGroups": [["wolsey", "1519"]] },
+        { "series": "June 2025", "q": "Q1(a)", "topic": "Eltham Ordinances", "slotFilter": ["p2b_q1a", "p2b_q1b"], "keywordGroups": [["eltham", "ordinances"]] },
+        { "series": "June 2025", "q": "Q1(b)", "topic": "Oath of Succession (1534)", "slotFilter": ["p2b_q1a", "p2b_q1b"], "keywordGroups": [["oath", "succession"]] },
+        { "series": "June 2025", "q": "Q2", "topic": "Marriage to Anne of Cleves (1540)", "keywordGroups": [["anne", "cleves"]] },
+        { "series": "June 2025", "q": "Q3", "topic": "Securing Tudor dynasty 1509–29", "keywordGroups": [["dynasty", "1509", "1529"]] },
+        { "series": "June 2025", "q": "Q4", "topic": "Pilgrimage of Grace / dissolution result", "keywordGroups": [["pilgrimage", "grace", "dissolution"]] }
+      ]
+    },
+    "russia_soviet_union": {
+      "board": "edexcel_1hi0",
+      "publishedLock": false,
+      "recentPapers": [
+        { "series": "June 2024", "q": "Q2", "topic": "Provisional Government unpopular, March–Oct 1917", "keywordGroups": [["provisional", "government", "1917"]] },
+        { "series": "June 2025", "q": "Q2", "topic": "Why the Civil War broke out in 1918", "keywordGroups": [["civil", "war", "1918"]] }
+      ]
+    },
+    "maos_china": {
+      "board": "edexcel_1hi0",
+      "publishedLock": false,
+      "recentPapers": [
+        { "series": "June 2024", "q": "Q1", "topic": "Actions of the Red Guards", "slotFilter": ["p3_q1"], "keywordGroups": [["red", "guards"]] },
+        { "series": "June 2024", "q": "Q2/Q3", "topic": "Health provision and barefoot doctors, 1949–76", "keywordGroups": [["health", "1949", "1976"], ["barefoot", "doctors"]] },
+        { "series": "June 2025", "q": "Q1", "topic": "Status of women in China under Mao", "slotFilter": ["p3_q1"], "keywordGroups": [["women", "mao"]] }
+      ]
+    },
+    "usa": {
+      "board": "edexcel_1hi0",
+      "publishedLock": false,
+      "recentPapers": [
+        { "series": "June 2024", "q": "Q1", "topic": "Treatment of Black Americans in the 1950s", "slotFilter": ["p3_q1"], "keywordGroups": [["black", "americans", "1950s"]] },
+        { "series": "June 2024", "q": "Q2", "topic": "USA not able to win war against Vietcong, 1964–73", "keywordGroups": [["vietcong", "1964", "1973"]] },
+        { "series": "June 2024", "q": "Q3", "topic": "Achievements and role of Martin Luther King Jr.", "slotFilter": ["p3_qa", "p3_qb", "p3_qc", "p3_qd"], "keywordGroups": [["martin", "luther", "king"]] },
+        { "series": "June 2025", "q": "Q1", "topic": "Ho Chi Minh Trail", "slotFilter": ["p3_q1"], "keywordGroups": [["ho", "chi", "minh", "trail"]] },
+        { "series": "June 2025", "q": "Q2", "topic": "Montgomery Bus Boycott (1955–56)", "keywordGroups": [["montgomery", "bus", "boycott"]] },
+        { "series": "June 2025", "q": "Q3", "topic": "Escalation of US involvement in Vietnam", "slotFilter": ["p3_qa", "p3_qb", "p3_qc", "p3_qd"], "keywordGroups": [["escalation", "vietnam"]] }
+      ]
+    },
+    "_templates_other_boards": {
+      "aqa_8145": { "note": "Seed June 2024–2026+ AQA 8145 questions + rotating Historic Environment site year before authoring Book 1." },
+      "edexcel_4hi1": { "note": "Seed June 2024–2026+ Edexcel iGCSE 4HI1 questions before authoring Book 1." },
+      "cie_0470": { "note": "Seed June/Nov 2024–2026+ Cambridge iGCSE 0470/0977 questions before authoring Book 1." },
+      "ocr_j198": { "note": "Seed June 2024–2026+ OCR J198 Ancient History questions before authoring Book 1." }
+    }
+  }
+}
