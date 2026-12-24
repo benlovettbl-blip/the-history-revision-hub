@@ -2262,6 +2262,12 @@
                         "stageIndex": 1,
                         "searchTerm": "Cluniac orders",
                         "gloss": "Multiplied English monastic numbers dramatically while tying English priories straight to French mother abbeys."
+                      },
+                      {
+                        "id": "kt3_4_revival_c2_add",
+                        "label": "Scriptorium & Infirmary",
+                        "tier": 5,
+                        "badge": "mastery"
                       }
                     ],
                     "tag": "Q2 Importance"

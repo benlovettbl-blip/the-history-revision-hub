@@ -7299,7 +7299,7 @@
           "enquiry_question": "Why did Roosevelt speak in such simple, conversational words in Source B?",
           "question": "Why did Roosevelt speak in such simple, conversational words in Source A?",
           "model_answer": "Roosevelt used plain, reassuring language as if sitting in listeners’ living rooms to stop panic runs, build personal trust, and persuade savers to return money when banks reopened.",
-          "context": "Around sixty million Americans tuned in to hear FDR’s first Fireside Chat, making radio the White House’s strongest link to ordinary voters.",
+          "context": "Around sixty million Americans tuned in to hear FDR’s first Fireside Chat, making radio the White House’s strongest link to ordinary voters. Exam Note: Key New Deal bodies and opposition cases include the Public Works Administration (PWA) building dams and bridges, Dr Francis Townsend demanding old-age pensions, and the 1935 Schechter Poultry \"Sick Chicken\" Supreme Court ruling that struck down the NRA.",
           "discussion_prompt": "How did Roosevelt’s tone in Source B contrast with Herbert Hoover’s handling of public confidence?",
           "quote": "I want to talk for a few minutes with the people of the United States about banking. We had a bad banking situation. After all, there is an element in the readjustment of our financial system more important than currency, more important than gold, and that is the confidence of the people.",
           "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l06_sA.mp3",
@@ -8529,7 +8529,7 @@
           "enquiry_question": "How does Source A illustrate the changing balance of power for industrial workers during the New Deal?",
           "question": "How does Source A illustrate the changing balance of power for industrial workers during the New Deal?",
           "model_answer": "Source A shows car workers using bold sit-down tactics backed by community solidarity and non-hostile state officials to force giant General Motors into union recognition under the Wagner Act.",
-          "context": "Governor Frank Murphy refused to order troops to shoot the unarmed Flint strikers, helping secure a landmark CIO contract in February 1937.",
+          "context": "Governor Frank Murphy refused to order troops to shoot the unarmed Flint strikers, helping secure a landmark CIO contract in February 1937. Exam Note: Critics spanned both sides — Dr Francis Townsend proposed $200 monthly pensions for over-sixties, Huey Long urged wealth redistribution, while the Supreme Court voided eleven New Deal laws including the NRA in the 1935 Schechter \"Sick Chicken\" case.",
           "discussion_prompt": "Why was Governor Murphy’s refusal to send strike-breaking troops so different from how 1920s or 1932 strikes had ended?",
           "quote": "We locked the factory doors on New Year’s Eve so management could not bring in strike-breakers. Our wives passed hot soup through the high windows while the National Guard kept peace outside, and after forty-four days General Motors finally signed with our union.",
           "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l07_sA.mp3",
@@ -9305,6 +9305,50 @@
                 "verdict": "Level 4 Top (8/8) — Complex explanation demonstrating how impacts varied across contrasting American groups and over time."
               }
             }
+          },
+          {
+            "id": "aqa_america_opportunity_l7_q6",
+            "tariff": "12 marks",
+            "type": "aqa_two_bullets_12",
+            "marks": 12,
+            "spag_marks": 0,
+            "paperCode": "AQA Paper 1A (8145/1A/D)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Past-Paper Bridge • New Deal Opposition",
+            "question": "Q6. Which of the following was the more important reason why the New Deal faced opposition: • radical critics • the Supreme Court? Explain your answer with reference to both bullet points. [12 marks]",
+            "prompt": "Evaluate both radical critics (Huey Long, Father Coughlin, Dr Francis Townsend) and conservative/legal opposition (American Liberty League, Supreme Court, Schechter Sick Chicken case 1935).",
+            "examiner_tip": "Treat both bullets separately with named evidence such as Townsend, Long, PWA/NRA, and Schechter 1935, then reach a sustained judgement comparing immediate vs long-term impact.",
+            "model": "<p>Economic and political critics such as Huey Long and Dr Francis Townsend threatened Roosevelt by arguing the New Deal did not do enough for ordinary families. Townsend attracted millions of elderly supporters demanding two hundred dollar monthly pensions, while Long’s Share Our Wealth movement pressed for steep taxes on the rich. Fear of losing working-class voters helped push Roosevelt into launching the bolder Second New Deal in 1935, including the Social Security Act and the Works Progress Administration.</p><p>Conservative and legal opposition caused even sharper damage to how the New Deal actually operated. Big business groups backed the American Liberty League, complaining that agencies like the Public Works Administration interfered with private profit. Above all, the Supreme Court declared eleven major New Deal laws unconstitutional, notably striking down the National Recovery Administration in the 1935 Schechter poultry ruling known as the Sick Chicken case. That decision dismantled wage and price codes overnight, stopping federal oversight of industry.</p><p>Overall, legal opposition from the Supreme Court had the more direct immediate impact because it cancelled existing New Deal laws outright. However, radical critics like Townsend and Long shaped its long-term legacy by steering Roosevelt towards lasting welfare reform.</p>",
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4/12 Basic Explanation",
+                "score": "4 / 12 Marks",
+                "level": "Level 1 (Simple Statements)",
+                "verdict": "Level 1 (4/12) — Add specific details for both bullets and reach a conclusion.",
+                "text": "<p>Both types of opposition caused serious problems for President Roosevelt and his New Deal. Radical critics like Huey Long and Dr Francis Townsend said the government was not doing enough to help poor and elderly Americans, which threatened Roosevelt’s support with voters. On the other hand, conservative judges on the Supreme Court ruled that some New Deal laws like the National Recovery Administration were unconstitutional and cancelled them directly, forcing Roosevelt to rethink parts of his programme.</p>"
+              },
+              "tier_8m": {
+                "title": "8/12 Developed Analysis",
+                "score": "8 / 12 Marks",
+                "level": "Level 3 (Developed Analysis)",
+                "verdict": "Level 3 (8/12) — Clear two-sided explanation; add Schechter 1935 and Townsend figures.",
+                "text": "<p>Radical critics such as Huey Long and Dr Francis Townsend argued the New Deal did not go nearly far enough to help poor families and older Americans. Townsend rallied millions behind proposals for two hundred dollar monthly pensions, while Long demanded steep taxes on the wealthy. Fearing lost votes, Roosevelt responded with the bolder Second New Deal in 1935, including the Social Security Act and expanded job relief.</p><p>Conservative critics, especially the Supreme Court, caused more direct legal damage to New Deal agencies. Judges struck down eleven major laws, including the National Recovery Administration in the 1935 Sick Chicken ruling, claiming federal regulators had overstepped the Constitution and interfered with state authority and private business.</p><p>Overall, the Supreme Court caused sharper immediate disruption by cancelling laws outright, while radical critics pushed Roosevelt towards lasting welfare reform.</p>"
+              },
+              "tier_12m": {
+                "title": "12/12 Grade 9 Model",
+                "score": "12 / 12 Marks",
+                "level": "Level 4 (Complex Evaluation)",
+                "verdict": "Level 4 (12/12) — Balanced evaluation with precise evidence and a clear verdict.",
+                "text": "<p>Economic and political critics such as Huey Long and Dr Francis Townsend threatened Roosevelt by arguing the New Deal did not do enough for ordinary families. Townsend attracted millions of elderly supporters demanding two hundred dollar monthly pensions, while Long’s Share Our Wealth movement pressed for steep taxes on the rich. Fear of losing working-class voters helped push Roosevelt into launching the bolder Second New Deal in 1935, including the Social Security Act and the Works Progress Administration.</p><p>Conservative and legal opposition caused even sharper damage to how the New Deal actually operated. Big business groups backed the American Liberty League, complaining that agencies like the Public Works Administration interfered with private profit. Above all, the Supreme Court declared eleven major New Deal laws unconstitutional, notably striking down the National Recovery Administration in the 1935 Schechter poultry ruling known as the Sick Chicken case. That decision dismantled wage and price codes overnight, stopping federal oversight of industry.</p><p>Overall, legal opposition from the Supreme Court had the more direct immediate impact because it cancelled existing New Deal laws outright. However, radical critics like Townsend and Long shaped its long-term legacy by steering Roosevelt towards lasting welfare reform.</p>"
+              }
+            },
+            "scaffolding": {
+              "starters": [
+                "Radical critics threatened the New Deal because...",
+                "However, the Supreme Court caused greater immediate disruption because...",
+                "Overall, the more important factor was..."
+              ]
+            }
           }
         ]
       },
@@ -9954,7 +9998,7 @@
           "enquiry_question": "How does Source C explain why the Second World War ended the Great Depression faster than New Deal agencies?",
           "question": "How does Source C explain why the Second World War ended the Great Depression faster than New Deal agencies?",
           "model_answer": "Source C shows vast mass-production car factories converted to round-the-clock heavy tank building under Lend-Lease and wartime orders, instantly absorbing leftover unemployment and tripling industrial output.",
-          "context": "Between 1940 and 1945, US factories built nearly three hundred thousand military aircraft and eighty-six thousand tanks while producing half the world’s munitions.",
+          "context": "Between 1940 and 1945, US factories built nearly three hundred thousand military aircraft and eighty-six thousand tanks while producing half the world’s munitions. Exam Note (June 2024 Q6 — WWII vs New Deal): Balance wartime economic recovery (guided by the War Production Board and billions raised in war bonds) against sharp domestic inequalities, including Executive Order 9066 internment of around 120,000 Japanese Americans in 1942 and the 1943 Zoot Suit Riots targeting Mexican American youth in Los Angeles.",
           "discussion_prompt": "Why was Congress willing to approve limitless deficit spending for tanks in Source C after opposing smaller deficits for New Deal relief in 1937?",
           "image": "/images/aqa_america_opportunity/l08_src_c_lend_lease_cargo.jpg",
           "image_alt": "Vast factory aisle filled with rows of heavy steel M3 Lee tanks under bright overhead industrial lamps during US wartime mobilisation",
@@ -10537,8 +10581,8 @@
               "FDR’s New Deal agencies (1933–1939)",
               "wartime production during the Second World War (1941–1945)"
             ],
-            "prompt": "Substantiate BOTH printed bullet points in depth (ignoring either bullet caps at Level 2, max 6/12). Explain how they interacted and reach a comparative verdict.",
-            "examiner_tip": "AQA Paper 1A Q6 (12m • 0 SPaG): substantiating only ONE printed bullet caps your mark at Level 2 (max 6/12)! Evaluate both bullets, link them, and deliver a verdict.",
+            "prompt": "Substantiate BOTH printed bullet points in depth (ignoring either bullet caps at Level 2, max 6/12). Explain how they interacted and reach a comparative verdict. Include War Production Board contracts, war bonds, and domestic limits such as Executive Order 9066 Japanese-American internment and the 1943 Zoot Suit Riots for a balanced verdict.",
+            "examiner_tip": "AQA Paper 1A Q6 (12m • 0 SPaG): substantiating only ONE printed bullet caps your mark at Level 2 (max 6/12)! Evaluate both bullets, link them, and deliver a verdict. June 2024 Q6 paired the New Deal directly with the Second World War — weigh full employment against internment, segregated forces, and uneven female pay.",
             "model": "<p>FDR’s New Deal agencies provided vital survival and long-term structural foundations between 1933 and 1939. The Emergency Banking Act ended bank runs, FERA, the CCC, and the WPA supplied emergency wages to millions, and the TVA electrified seven southern states. Equally important, the 1935 Wagner Act protected unions and the Social Security Act built America’s first national welfare floor. Yet New Deal spending stayed too limited to end the Depression itself, especially after 1937 budget cuts left nearly ten million still unemployed in 1939.</p><p>Compared with New Deal recovery, wartime production between 1941 and 1945 delivered total economic recovery and rapid workplace change. Triggered by fifty billion dollars in Lend-Lease orders and Pearl Harbor mobilisation, Detroit plants switched to tanks and B-24 bombers while Kaiser shipyards welded Liberty ships, creating seventeen million civilian jobs, doubling wages, and cutting unemployment from 14.6 per cent in 1940 to 1.2 per cent in 1944. Simultaneously, labour shortages pulled six million women into factories and enabled A. Philip Randolph to win Executive Order 8802, energising the Double V campaign.</p><p>Crucially, both factors interacted: the New Deal preserved America’s banks, roads, dams, and union workforce through the 1930s so factories could mobilise swiftly once war arrived. Therefore, wartime production was the more important reason America recovered economically and changed socially by 1945, because unlimited military spending finally erased mass unemployment and forced rapid workplace integration.</p>",
             "scaffolding": [
               "Paragraph 1: Explain \"FDR’s New Deal agencies (1933–1939)\" with precise dates and outcomes.",
@@ -11167,7 +11211,7 @@
           "enquiry_question": "Why did many older Americans react so anxiously to 1950s teenage culture as shown in Source C?",
           "question": "Why did many older Americans react so anxiously to 1950s teenage culture as shown in Source B?",
           "model_answer": "Conservative adults feared cars, spending money, and cross-racial rock ’n’ roll gave teenagers independent social spaces outside parental, religious, and racial boundaries.",
-          "context": "High-school graduation rates climbed past sixty per cent by 1960, making teenagers a recognised demographic group targeted directly by clothes, soda, and record firms.",
+          "context": "High-school graduation rates climbed past sixty per cent by 1960, making teenagers a recognised demographic group targeted directly by clothes, soda, and record firms. Exam Note (June 2022 Q1–Q3): Established 1950s singers like Frank Sinatra famously attacked Rock and Roll in 1957 as brutal and ugly, illustrating the sharp generational divide between older crooners and teenagers cheering Chuck Berry, Little Richard, and Elvis Presley.",
           "discussion_prompt": "Notice the phrase \"jungle rhythms\" in Source C: what does that language reveal about racial prejudice inside white parental opposition to rock ’n’ roll?",
           "quote": "Night after night our high-schoolers abandon tidy family parlours to cruise burger stands in loud motor cars, playing jungle rhythms by wild electric singers. Unless parents and town councils curb this reckless teenage independence, respect for church and authority will vanish.",
           "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l09_sB.mp3",
@@ -15064,7 +15108,7 @@
           "enquiry_question": "How does Source C show the women’s movement borrowing tactics and symbols from 1960s civil rights protests?",
           "question": "How does Source D show the women’s movement borrowing tactics and symbols from 1960s civil rights protests?",
           "model_answer": "Source D adopts the raised clenched fist of Black Power inside the female symbol and calls a mass street \"strike\", showing feminists moving from quiet books to assertive public protest.",
-          "context": "Scheduled for 26 August to mark the anniversary of women winning the federal vote in 1920, annual equality strikes drew tens of thousands across major cities.",
+          "context": "Scheduled for 26 August to mark the anniversary of women winning the federal vote in 1920, annual equality strikes drew tens of thousands across major cities. Exam Note (June 2022 Q5 & June 2025 Q6): Alongside Betty Friedan and NOW, journalist Gloria Steinem co-founded Ms. Magazine in 1972 to campaign for the Equal Rights Amendment, childcare, and workplace equality — vital balance when comparing women’s rights with African-American Civil Rights post-WWII.",
           "discussion_prompt": "Why did younger Women’s Liberation activists sometimes clash with Betty Friedan’s more cautious legal approach in NOW?",
           "image": "/images/aqa_america_opportunity/l12_ex_womens_strike_poster_1971.jpg",
           "image_alt": "1971 Women’s Strike for Equality poster showing a white raised clenched fist inside the female symbol against a blue background",
@@ -15762,7 +15806,7 @@
               "campaigning groups and writers including Betty Friedan, NOW, and the Women’s Liberation Movement"
             ],
             "prompt": "Substantiate BOTH printed bullet points in depth (ignoring either bullet caps at Level 2, max 6/12). Explain how they interacted and reach a comparative verdict.",
-            "examiner_tip": "AQA Paper 1A Q6 (12m • 0 SPaG): substantiating only ONE printed bullet caps your mark at Level 2 (max 6/12)! Evaluate both bullets, link them, and deliver a verdict.",
+            "examiner_tip": "AQA Paper 1A Q6 (12m • 0 SPaG): substantiating only ONE printed bullet caps your mark at Level 2 (max 6/12)! Evaluate both bullets, link them, and deliver a verdict. June 2025 Q6 compared post-WWII campaigns for African-American rights and women’s rights — give equal named evidence to both Friedan, NOW, Steinem, Equal Pay Act, Title IX, and Roe v Wade.",
             "model": "<p>Federal laws and Supreme Court rulings delivered concrete rights that transformed women’s opportunities between 1963 and 1973. Kennedy’s 1963 Equal Pay Act required equal pay for identical tasks—though executives remained exempt—and the 1964 Civil Rights Act outlawed workplace sex discrimination. Later, 1972’s Title IX barred sex bias across universities and Congress approved the Equal Rights Amendment, though Phyllis Schlafly’s STOP ERA campaign stalled ratification three states short. Most decisively, the Supreme Court’s seven-to-two <em>Roe v. Wade</em> ruling in January 1973 protected early-pregnancy abortion nationwide.</p><p>Compared with top-level rulings, campaigning groups and writers generated the pressure that made lawmakers enforce rights at all. Betty Friedan’s 1963 book <em>The Feminine Mystique</em> exposed suburban housewives’ frustration, lifting women earning fifty-nine cents per male dollar toward organised protest. When federal officials laughed off the 1964 sex-equality rules, Friedan and lawyer Pauli Murray co-founded NOW in 1966, growing past forty thousand members to sue discriminatory bosses, while fifty thousand marched down Fifth Avenue in August 1970 beside younger Women’s Liberation groups.</p><p>Crucially, both factors interacted: paper clauses like the 1964 Act achieved little until NOW’s lawsuits, Friedan’s writing, and mass marches forced courts and politicians to act. Therefore, campaigning groups and writers were the more fundamental driver because grassroots feminist pressure turned stalled promises into enforced laws, Title IX, and <em>Roe v. Wade</em>.</p>",
             "scaffolding": [
               "Paragraph 1: Explain \"federal laws and court rulings (Equal Pay Act, Title IX, Roe v. Wade)\" with precise dates and outcomes.",

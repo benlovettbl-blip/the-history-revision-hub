@@ -736,7 +736,7 @@
           "question_type": "Source Inference",
           "question": "How do the tiny tricolour cockade, mourning dress, and top inscription '1871 ... ELLE ATTEND' work together in Source A to express French feelings after the Franco-Prussian War?",
           "model_answer": "Dressing Alsace as a grieving woman in black while pinning a tiny French tricolour to her traditional headdress beneath '1871' and 'Elle attend' ('She waits') implies that loss to Germany was an ongoing wound and kept French hopes of revanche alive.",
-          "context": "After losing Alsace-Lorraine to the new German Empire in 1871, French paintings and public culture kept hope alive for the eventual return of the lost eastern provinces.",
+          "context": "After losing Alsace-Lorraine to the new German Empire in 1871, French paintings and public culture kept hope alive for the eventual return of the lost eastern provinces. Exam Note: The Triple Alliance grew from Germany and Austria-Hungary’s 1879 Dual Alliance, joined by Italy in 1882 to isolate France.",
           "source_context": "After losing Alsace-Lorraine to the new German Empire in 1871, French paintings and public culture kept hope alive for the eventual return of the lost eastern provinces.",
           "teacher_notes": {
             "source_context": "After losing Alsace-Lorraine to the new German Empire in 1871, French paintings and public culture kept hope alive for the eventual return of the lost eastern provinces. **Class Discussion:** How does looking at a symbolic mourning painting add something different from reading a diplomatic treaty?",
@@ -2952,7 +2952,8 @@
                 "Risk Theory",
                 "Krupp"
               ]
-            }
+            },
+            "examiner_tip": "June 2025 Q4 assessed Kaiser Wilhelm’s foreign policy: link Weltpolitik and Navy Laws directly to Britain’s Two-Power Standard and the 1906 Dreadnought race."
           },
           {
             "id": "aqa_conflict_ww1_l2_q2",
@@ -9922,7 +9923,7 @@
           "question_type": "Attrition Strategy",
           "question": "How does Falkenhayn’s phrase 'since there can be no question of voluntary retreat' in Source A explain why he chose Verdun as his target?",
           "model_answer": "Falkenhayn calculated that French pride would force France's General Staff to feed every available regiment into defending Verdun's symbolic fortresses, allowing German artillery to 'bleed to death' the French army through attrition rather than chasing a breakthrough.",
-          "context": "Falkenhayn’s gamble nearly worked early on, yet French defence under General Pétain inflicted almost equal German losses—ending Falkenhayn’s career in August 1916.",
+          "context": "Falkenhayn’s gamble nearly worked early on, yet French defence under General Pétain inflicted almost equal German losses—ending Falkenhayn’s career in August 1916. Exam Note: Include General Pétain’s defence of Verdun (\"They shall not pass\") and the devastating Newfoundland loss at Beaumont-Hamel on 1 July 1916.",
           "source_context": "Falkenhayn’s gamble nearly worked early on, yet French defence under General Pétain inflicted almost equal German losses—ending Falkenhayn’s career in August 1916.",
           "teacher_notes": {
             "source_context": "Falkenhayn’s gamble nearly worked early on, yet French defence under General Pétain inflicted almost equal German losses—ending Falkenhayn’s career in August 1916. **Class Discussion:** Why did a strategy meant to \"bleed France white\" end up bleeding Germany nearly as badly?",
@@ -11478,7 +11479,7 @@
           "question_type": "Ottoman Leadership",
           "question": "How does Source C help explain why Allied forces failed to advance inland at Gallipoli?",
           "model_answer": "Source C shows Mustafa Kemal’s fierce determination to sacrifice his regiment to buy time on the high ridges, ensuring Turkish reinforcements blocked ANZAC forces from seizing the peninsula.",
-          "context": "British planners underestimated Ottoman soldiers and leadership, assuming Turkey would collapse quickly once Allied troops landed.",
+          "context": "British planners underestimated Ottoman soldiers and leadership, assuming Turkey would collapse quickly once Allied troops landed. Exam Note (June 2024 Q3): Include the December 1914 German naval raid on Scarborough, Hartlepool, and Whitby alongside Jutland, the Blockade, U-boats, and convoys.",
           "source_context": "British planners underestimated Ottoman soldiers and leadership, assuming Turkey would collapse quickly once Allied troops landed.",
           "teacher_notes": {
             "source_context": "British planners underestimated Ottoman soldiers and leadership, assuming Turkey would collapse quickly once Allied troops landed. **Class Discussion:** What does Source C reveal about Ottoman motivation at Gallipoli—fighting on their own soil near Constantinople—compared with Allied invaders?",

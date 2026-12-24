@@ -1135,6 +1135,12 @@
                         "stageIndex": 3,
                         "searchTerm": "Gulf of Tonkin Resolution",
                         "gloss": "Gulf of Tonkin Resolution: Why was the 1964"
+                      },
+                      {
+                        "id": "kt2_2_s2_c2_rem_hbya",
+                        "label": "USS Turner Joy (1964)",
+                        "tier": 5,
+                        "badge": "mastery"
                       }
                     ]
                   },
@@ -1642,6 +1648,12 @@
                         "stageIndex": 1,
                         "searchTerm": "ARVN",
                         "gloss": "ARVN: How did Vietnamisation change US"
+                      },
+                      {
+                        "id": "kt3_1_s1_c2_rem_zopp",
+                        "label": "Phoenix Programme",
+                        "tier": 5,
+                        "badge": "mastery"
                       }
                     ]
                   }
@@ -1872,6 +1884,12 @@
                         "stageIndex": 2,
                         "searchTerm": "National Guard",
                         "gloss": "National Guard: What happened at Kent State"
+                      },
+                      {
+                        "id": "kt3_2_s2_c1_rem_tayd",
+                        "label": "Living Room War",
+                        "tier": 5,
+                        "badge": "mastery"
                       }
                     ]
                   },
@@ -1988,6 +2006,12 @@
                         "stageIndex": 0,
                         "searchTerm": "Nguyễn Thị Bình",
                         "gloss": "Nguyễn Thị Bình: What did the 1973 Paris"
+                      },
+                      {
+                        "id": "kt3_3_s1_c1_rem_szhd",
+                        "label": "Case-Church Amendment (1973)",
+                        "tier": 5,
+                        "badge": "mastery"
                       }
                     ]
                   },

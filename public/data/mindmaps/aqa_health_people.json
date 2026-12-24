@@ -1684,6 +1684,12 @@
                         "stageIndex": 2,
                         "searchTerm": "carbolic acid",
                         "gloss": "Soaking instruments and bandages in carbolic acid saved Jamie Greenlees and cut deaths from 46% to 15%."
+                      },
+                      {
+                        "id": "kt3_1_s2_c1_add",
+                        "label": "Ignaz Semmelweis (1847)",
+                        "tier": 5,
+                        "badge": "mastery"
                       }
                     ]
                   },

@@ -987,6 +987,12 @@
                     "stageIndex": 1,
                     "searchTerm": "Jamestown and Chief Powhatan",
                     "gloss": "Set on malarial swamps while gentlemen hunted gold instead of food, two-thirds died during the \"Starving Time\" of 1609–10."
+                  },
+                  {
+                    "id": "kt2_t2_s2_rem_2whh",
+                    "label": "Virginia Royal Colony (1624)",
+                    "tier": 5,
+                    "badge": "mastery"
                   }
                 ]
               },
@@ -1904,6 +1910,12 @@
                     "stageIndex": 2,
                     "searchTerm": "Cecil Rhodes and South African Gold",
                     "gloss": "Using his De Beers fortune and British South Africa Company, Rhodes grabbed Shona and Ndebele lands (\"Rhodesia\") while chasing a rail line from Cape Town to Cairo."
+                  },
+                  {
+                    "id": "kt3_t3_s3_rem_06tl",
+                    "label": "General Charles Gordon (1885)",
+                    "tier": 5,
+                    "badge": "mastery"
                   }
                 ]
               },
@@ -2078,6 +2090,12 @@
                     "stageIndex": 2,
                     "searchTerm": "Jewish Refugees and the 1905 Aliens Act",
                     "gloss": "Landing poor at London docks, families crowded into East End streets like Whitechapel , plus Leeds and Manchester."
+                  },
+                  {
+                    "id": "kt3_t4_s3_rem2",
+                    "label": "Battle of Cable Street (1936)",
+                    "tier": 5,
+                    "badge": "mastery"
                   }
                 ]
               },
@@ -2235,6 +2253,12 @@
                     "stageIndex": 1,
                     "searchTerm": "Gandhi and 1947 Indian Partition",
                     "gloss": "London-trained lawyer Mahatma Gandhi rejected violent revolt for peaceful marches."
+                  },
+                  {
+                    "id": "kt4_t1_s2_rem2",
+                    "label": "Jinnah & Winds of Change (1960)",
+                    "tier": 5,
+                    "badge": "mastery"
                   }
                 ]
               },
@@ -2789,6 +2813,12 @@
                     "stageIndex": 2,
                     "searchTerm": "Post-2004 European Workers in Britain",
                     "gloss": "Over one million Eastern EU citizens, mainly from Poland, Lithuania, and later Romania, settled across Britain."
+                  },
+                  {
+                    "id": "kt4_t4_s3_rem_9qk5",
+                    "label": "EFTA (1960)",
+                    "tier": 5,
+                    "badge": "mastery"
                   }
                 ]
               },

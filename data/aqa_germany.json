@@ -5256,7 +5256,7 @@
           "question_type": "Economic Foresight",
           "question": "Why did Stresemann describe Weimar’s 1924–29 recovery as \"dancing on a volcano\" in Source A?",
           "model_answer": "Source A reveals that Stresemann knew Germany’s booming factories and public spending depended heavily on short-term US loans under the Dawes Plan, which could collapse instantly if American banks recalled them.",
-          "context": "Stresemann died of a stroke on 3 October 1929—just three weeks before the Wall Street Crash fulfilled his warning.",
+          "context": "Stresemann died of a stroke on 3 October 1929—just three weeks before the Wall Street Crash fulfilled his warning. Exam Note (June 2024 Q5): Add painter George Grosz and Fritz Lang’s film Metropolis alongside Bauhaus and Otto Dix when explaining Weimar cultural daring and conservative backlash.",
           "source_context": "Stresemann died of a stroke on 3 October 1929—just three weeks before the Wall Street Crash fulfilled his warning.",
           "teacher_notes": {
             "source_context": "Stresemann died of a stroke on 3 October 1929—just three weeks before the Wall Street Crash fulfilled his warning. **Class Discussion:** Does Source A prove Stresemann failed, or that he achieved as much as anyone could under impossible Versailles limits?",
@@ -14466,7 +14466,7 @@
           "question_type": "Gender Ideology",
           "question": "How does Source A reflect the Nazi slogan \"Kinder, Küche, Kirche\" in the 1930s?",
           "model_answer": "Source A depicts a kneeling mother gazing up at her smiling young son waving two swastika flags beneath the patriotic slogan \"Germany must become strong\", portraying healthy motherhood as women’s vital service to the Nazi state.",
-          "context": "While propaganda celebrated healthy \"Aryan\" mothers, disabled or Jewish women were brutally excluded from marriage loans and welfare.",
+          "context": "While propaganda celebrated healthy \"Aryan\" mothers, disabled or Jewish women were brutally excluded from marriage loans and welfare. Exam Note (June 2018 Q5): Gertrud Scholtz-Klink headed the National Socialist Women’s League, promoting Nazi motherhood ideals while female labour later expanded during wartime shortages.",
           "source_context": "While propaganda celebrated healthy \"Aryan\" mothers, disabled or Jewish women were brutally excluded from marriage loans and welfare.",
           "teacher_notes": {
             "source_context": "While propaganda celebrated healthy \"Aryan\" mothers, disabled or Jewish women were brutally excluded from marriage loans and welfare. **Class Discussion:** Why did the Nazi regime need both financial incentives like marriage loans AND emotional propaganda posters like Source A?",
@@ -16679,7 +16679,7 @@
             "workbook_badge": "In Printed Workbook • Page 23 (Part 3)",
             "question": "Q4. Describe two ways in which Nazi racial persecution affected disabled people, Roma and Sinti, and gay men between 1933 and 1945. [4 marks]",
             "prompt": "Write two separate, crisp points (2 × 2 marks): identify a clear problem/feature/change [1m] and back it with specific historical facts, names, or dates [1m].",
-            "examiner_tip": "AQA Paper 1A Q4 (4m) takes only 5 minutes! Two focused 2-sentence paragraphs with crisp factual detail score 4/4.",
+            "examiner_tip": "AQA Paper 1A Q4 (4m) takes only 5 minutes! Two focused 2-sentence paragraphs with crisp factual detail score 4/4. June 2025 Q5 targeted Nazi racial policies before 1939 — include both Jewish persecution and pre-war targeting of disabled people, Roma/Sinti, and Jehovah’s Witnesses.",
             "model": "<p><strong>Point 1:</strong> First, under Nazi eugenics, a July 1933 law forcibly sterilised over 350,000 disabled people, and from 1939 the secret T4 programme murdered over 70,000 adults and 5,000 children by injection and gas.</p><p><strong>Point 2:</strong> Second, 30,000 German Roma and Sinti lost citizenship before hundreds of thousands across Europe were murdered at Auschwitz-Birkenau, while 50,000 gay men were arrested under Paragraph 175.</p>",
             "scaffolding": {
               "acronym": "2 × (Clear Point + Specific Historical Fact/Date) • 5 mins",
@@ -17521,7 +17521,7 @@
           "question_type": "Terror Myth vs Reality",
           "question": "Why did ordinary Germans believe the Gestapo saw and heard everything despite having fewer than 30,000 officers?",
           "model_answer": "Because Gestapo arrest without warrant was terrifying and tens of thousands of Nazi block wardens and jealous neighbours willingly denounced people for careless jokes or listening to foreign radio, fear policed society from inside.",
-          "context": "Studies of surviving Gestapo files show that in cities like Düsseldorf and Würzburg, over half of all investigations began from voluntary tips by ordinary citizens.",
+          "context": "Studies of surviving Gestapo files show that in cities like Düsseldorf and Würzburg, over half of all investigations began from voluntary tips by ordinary citizens. Exam Note (June 2024 Q1–Q3): The Nazi police state relied on Roland Freisler’s People’s Court (Volksgerichtshof) and neighbourhood block wardens watching ordinary families for disloyalty.",
           "source_context": "Studies of surviving Gestapo files show that in cities like Düsseldorf and Würzburg, over half of all investigations began from voluntary tips by ordinary citizens.",
           "teacher_notes": {
             "source_context": "Studies of surviving Gestapo files show that in cities like Düsseldorf and Würzburg, over half of all investigations began from voluntary tips by ordinary citizens. **Class Discussion:** What is more frightening for a dictatorship’s opponents: thousands of secret police agents, or not knowing if your own neighbour will report you?",

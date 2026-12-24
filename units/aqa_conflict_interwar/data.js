@@ -709,7 +709,7 @@ window.UNIT_DATA = {
           "question_type": "Aims & Idealism",
           "question": "How does Source A show Woodrow Wilson’s vision for preventing future wars?",
           "model_answer": "Source A shows Wilson calling for open diplomacy, disarmament, and a \"general association of nations\" (the League of Nations) to protect both great and small states rather than relying on secret alliances.",
-          "context": "Wilson’s speech convinced many Germans in October 1918 that signing an armistice would lead to a moderate peace based on fairness rather than punishment.",
+          "context": "Wilson’s speech convinced many Germans in October 1918 that signing an armistice would lead to a moderate peace based on fairness rather than punishment. Exam Note (June 2023 Q3): Italy’s Vittorio Orlando also clashed at Paris over secret wartime promises made in the 1915 Treaty of London.",
           "source_context": "Wilson’s speech convinced many Germans in October 1918 that signing an armistice would lead to a moderate peace based on fairness rather than punishment.",
           "teacher_notes": {
             "source_context": "Wilson’s speech convinced many Germans in October 1918 that signing an armistice would lead to a moderate peace based on fairness rather than punishment. **Class Discussion:** Why did Wilson’s promise of protection for \"great and small states alike\" alarm European imperial powers like Britain and France?",
@@ -7513,7 +7513,8 @@ window.UNIT_DATA = {
                 "Economic sanctions",
                 "Unanimity rule"
               ]
-            }
+            },
+            "examiner_tip": "June 2023 Q2 assessed the League’s purpose and weaknesses — highlight unanimous Council voting, the lack of a standing army, and the rejected 1924 Geneva Protocol."
           },
           {
             "id": "aqa_conflict_interwar_l5_q3",
@@ -11452,7 +11453,7 @@ window.UNIT_DATA = {
           "question_type": "African Eyewitness Voice",
           "question": "Why did Emperor Haile Selassie’s personal appearance in Source C become the defining symbol of the League’s moral collapse?",
           "model_answer": "Standing with dignity before European delegates in Geneva after his country was bombed with poison gas, Haile Selassie exposed the League’s betrayal of collective security when Britain and France lifted sanctions days later.",
-          "context": "Italian journalists jeered from the gallery as Haile Selassie spoke in Amharic, warning Europe: \"God and history will remember your judgement. It is us today. It will be you tomorrow.\"",
+          "context": "Italian journalists jeered from the gallery as Haile Selassie spoke in Amharic, warning Europe: \"God and history will remember your judgement. It is us today. It will be you tomorrow.\" Exam Note (June 2022 Q1): Mussolini used the December 1934 border clash at the Wal Wal oasis as his excuse to invade Abyssinia in October 1935.",
           "source_context": "Italian journalists jeered from the gallery as Haile Selassie spoke in Amharic, warning Europe: \"God and history will remember your judgement. It is us today. It will be you tomorrow.\"",
           "teacher_notes": {
             "source_context": "Italian journalists jeered from the gallery as Haile Selassie spoke in Amharic, warning Europe: \"God and history will remember your judgement. It is us today. It will be you tomorrow.\" **Class Discussion:** How did Haile Selassie’s prophecy—\"It is us today. It will be you tomorrow\"—prove devastatingly accurate between 1936 and 1939?",

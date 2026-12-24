@@ -2570,7 +2570,7 @@
             "provenance_pill": "Focus · Magna Carta (1215–Present)",
             "question": "Explain the significance of Magna Carta (1215) in the development of British rights and governance.",
             "prompt": "Compare its immediate collapse in 1215–17 (short-term) with its survival through 1225 reissues and global rule-of-law legacy (long-term).",
-            "examiner_tip": "Do NOT simply list Magna Carta’s 1215 clauses! Explain short-term limits (First Barons’ War, serf exclusion) and long-term impact (1225 law, 1628 Petition of Right, 1776, 1948).",
+            "examiner_tip": "Do NOT simply list Magna Carta’s 1215 clauses! Explain short-term limits (First Barons’ War, serf exclusion) and long-term impact (1225 law, 1628 Petition of Right, 1776, 1948). June 2022 Q3 compared Magna Carta and the Great Reform Act — link Clause 39 directly to habeas corpus, fair trial, and limiting unchecked authority.",
             "scaffolding": [
               "Paragraph 1 — Short-Term Significance (1215–25): Collapsed after 9 weeks into First Barons’ War, ignored unfree serfs, yet Marshal’s 1216–25 reissues fixed rule-of-law clauses into English statute.",
               "Paragraph 2 — Long-Term Significance (17th–20th Centuries): Clause 39 inspired Edward Coke (1628) against Charles I, American colonists on tax & trial, Chartists, and the 1948 Universal Declaration."
@@ -6966,7 +6966,7 @@
           "question_type": "Reliability & Provenance",
           "question": "Looking at how van Dyck staged Charles I in ermine-lined robes of state beside the crown, orb, and classical column, what image of kingship was this 1636 portrait crafted to project—and what political realities does it deliberately hide?",
           "model_answer": "Standing aloof in sumptuous ermine robes with his hand resting near the crown and orb, Charles projects serene, God-given authority requiring no parliamentary partner. Because van Dyck was paid as royal court painter to flatter the King during Personal Rule, the canvas conceals rising gentry fury over Ship Money and Archbishop Laud’s Church reforms.",
-          "context": "Painted at the height of the Eleven Years’ Personal Rule, van Dyck’s state portrait placed Charles I beside the crown, orb, and classical columns to radiate serene Divine Right authority across his court and diplomatic allies.",
+          "context": "Painted at the height of the Eleven Years’ Personal Rule, van Dyck’s state portrait placed Charles I beside the crown, orb, and classical columns to radiate serene Divine Right authority across his court and diplomatic allies. Exam Note (June 2025 Q1): Track Charles I’s clash with Parliament from the Eleven Years’ Tyranny through the brief 1640 Short Parliament and the defiant Long Parliament, which forced the King to give up unchecked taxation before civil war erupted.",
           "source_context": "Painted at the height of the Eleven Years’ Personal Rule, van Dyck’s state portrait placed Charles I beside the crown, orb, and classical columns to radiate serene Divine Right authority across his court and diplomatic allies.",
           "image": "/images/aqa_power_people/l06_s1_charles_i_vandyck.jpg",
           "src": "/images/aqa_power_people/l06_s1_charles_i_vandyck.jpg",
@@ -8188,7 +8188,7 @@
           "content": "Colonel Rainborough: “Really I think that the poorest he that is in England hath a life to live, as the greatest he; and therefore truly, sir, I think it’s clear that every man that is to live under a government ought first by his own consent to put himself under that government.” / Commissary Ireton: “No person hath a right to an interest or share in disposing the affairs of the kingdom that hath not a permanent fixed interest in this kingdom.”",
           "question": "How does Source A explain why political radicalism inside the New Model Army frightened generals like Cromwell and Ireton?",
           "model_answer": "Captured verbatim by shorthand secretary William Clarke, Source A reveals a fundamental democratic chasm: Rainborough argued ordinary poor soldiers deserved the vote by natural birthright (\"every man... ought first by his own consent\"), whereas Ireton feared poor voters without land would vote away private estates—explaining why generals suppressed the Levellers at Burford in 1649.",
-          "context": "Hidden inside a dusty cupboard at Worcester College for over two centuries until 1891, Clarke’s shorthand notebooks proved ordinary English soldiers discussed democratic theory nearly 200 years before Universal Suffrage.",
+          "context": "Hidden inside a dusty cupboard at Worcester College for over two centuries until 1891, Clarke’s shorthand notebooks proved ordinary English soldiers discussed democratic theory nearly 200 years before Universal Suffrage. Exam Note (June 2025 Q1): Although Charles II returned in 1660, Parliament’s 1688 invitation to William of Orange and the 1689 Bill of Rights permanently ended absolute monarchy and established a constitutional monarchy.",
           "source_context": "Hidden inside a dusty cupboard at Worcester College for over two centuries until 1891, Clarke’s shorthand notebooks proved ordinary English soldiers discussed democratic theory nearly 200 years before Universal Suffrage.",
           "image": null,
           "src": null,
@@ -12819,12 +12819,12 @@
           "heading": "Stage 1: The Anti-Slavery Movement (1787–1833)",
           "date": "1787–1833",
           "title": "Anti-Slavery Movement",
-          "text": "<p><span class=\"para-ref\">[1.1]</span> Between 1787 and 1875, focused protest and change: campaigning groups and their methods and impact transformed British society peacefully. First came the <strong>Anti-Slavery movement</strong>, led jointly by Black survivors and British Quakers. Formerly enslaved writer <strong>Olaudah Equiano</strong> toured British towns lecturing with his 1789 autobiography, while pottery baron <strong>Josiah Wedgwood</strong> stamped cameos reading \"Am I Not a Man and a Brother?\"</p><p><span class=\"para-ref\">[1.2]</span> Thomas Clarkson gathered brutal leg-irons from Bristol ships while <strong>William Wilberforce</strong> pressed bills inside Parliament. Enslaved Bermudian woman <strong>Mary Prince</strong> published her searing 1831 book, and Quaker <strong>Elizabeth Heyrick</strong> led 300,000 families in sugar boycotts. Alongside enslaved Caribbean revolts, they drove Westminster to pass the 1807 and 1833 Abolition Acts.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> Between 1787 and 1875, peaceful <strong>campaigning groups</strong> reshaped Britain through focused protest and lasting change. First came the <strong>Anti-Slavery movement</strong>, led jointly by Black survivors and British Quakers. Formerly enslaved writer <strong>Olaudah Equiano</strong> toured British towns lecturing with his 1789 autobiography, while pottery maker <strong>Josiah Wedgwood</strong> stamped cameos reading \"Am I Not a Man and a Brother?\"</p><p><span class=\"para-ref\">[1.2]</span> Thomas Clarkson gathered brutal leg-irons from Bristol ships while <strong>William Wilberforce</strong> pressed bills inside Parliament. Enslaved Bermudian woman <strong>Mary Prince</strong> published her searing 1831 book, and Quaker <strong>Elizabeth Heyrick</strong> led 300,000 families in sugar boycotts. Alongside enslaved Caribbean revolts, they drove Westminster to pass the 1807 and 1833 Abolition Acts.</p>",
           "image": "/images/aqa_power_people/l11_b1_wedgwood_medallion.jpg",
           "image_alt": "Josiah Wedgwood 1787 black-and-white jasperware anti-slavery medallion inscribed Am I Not a Man and a Brother",
           "caption": "Josiah Wedgwood’s iconic 1787 cameo medallion—turning anti-slavery symbolism into wearable consumer protest across Britain (Public Domain).",
           "prose_hash": "a730405157",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> Between 1787 and 1875, focused protest and change: campaigning groups and their methods and impact transformed British society peacefully. First came the <strong>Anti-Slavery movement</strong>, led jointly by Black survivors and British Quakers. Formerly enslaved writer <strong>Olaudah Equiano</strong> toured British towns lecturing with his 1789 autobiography, while pottery baron <strong>Josiah Wedgwood</strong> stamped cameos reading \"Am I Not a Man and a Brother?\"</p><p><span class=\"para-ref\">[1.2]</span> Thomas Clarkson gathered brutal leg-irons from Bristol ships while <strong>William Wilberforce</strong> pressed bills inside Parliament. Enslaved Bermudian woman <strong>Mary Prince</strong> published her searing 1831 book, and Quaker <strong>Elizabeth Heyrick</strong> led 300,000 families in sugar boycotts. Alongside enslaved Caribbean revolts, they drove Westminster to pass the 1807 and 1833 Abolition Acts.</p>",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> Between 1787 and 1875, peaceful <strong>campaigning groups</strong> reshaped Britain through focused protest and lasting change. First came the <strong>Anti-Slavery movement</strong>, led jointly by Black survivors and British Quakers. Formerly enslaved writer <strong>Olaudah Equiano</strong> toured British towns lecturing with his 1789 autobiography, while pottery maker <strong>Josiah Wedgwood</strong> stamped cameos reading \"Am I Not a Man and a Brother?\"</p><p><span class=\"para-ref\">[1.2]</span> Thomas Clarkson gathered brutal leg-irons from Bristol ships while <strong>William Wilberforce</strong> pressed bills inside Parliament. Enslaved Bermudian woman <strong>Mary Prince</strong> published her searing 1831 book, and Quaker <strong>Elizabeth Heyrick</strong> led 300,000 families in sugar boycotts. Alongside enslaved Caribbean revolts, they drove Westminster to pass the 1807 and 1833 Abolition Acts.</p>",
           "pair_bridge": "Mary Prince narrative vs 1792 boycott satire"
         },
         {
@@ -12869,7 +12869,7 @@
           "heading": "Stage 5: Shared Methods & Lasting Impact (1787–1875)",
           "date": "1787–1875",
           "title": "Why Campaigns Won",
-          "text": "<p><span class=\"para-ref\">[5.1]</span> Comparing all four movements explains campaigning groups and their methods and impact across Victorian Britain. Unlike 1839 Newport Chartists who threatened MPs with revolution, these groups used shocking eyewitness proof—such as Equiano’s book, Mary Prince’s testimony, and Sadler’s mill children. They combined this with consumer boycotts, mass petitions, and relentless Parliamentary bills.</p><p><span class=\"para-ref\">[5.2]</span> Even so, success varied sharply by social power. Rich manufacturers backed Cobden’s Anti-Corn Law League into triumph in just eight years. Factory and prison reformers fought decades against industrial profit, yet proved well-organised civic pressure could bend Parliament peacefully toward reform.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Comparing all four <strong>campaigning groups</strong> highlights both their shared methods and their wide impact across Victorian Britain. Unlike 1839 Newport Chartists who threatened MPs with revolution, these reformers relied on shocking eyewitness proof. Equiano’s book, Mary Prince’s testimony, and Sadler’s mill children worked alongside consumer boycotts, mass petitions, and steady Parliamentary bills.</p><p><span class=\"para-ref\">[5.2]</span> Even so, their success varied sharply with social power. Rich manufacturers backed Cobden’s Anti-Corn Law League into triumph in just eight years. Factory and social reformers fought decades against industrial profit, yet proved well-organised civic protest and change could bend Parliament peacefully toward reform.</p>",
           "concept_widget": {
             "placement": "post_stage_5",
             "layout": "continuity",
@@ -12898,10 +12898,11 @@
               }
             ],
             "continuity_anchor": "Shared Formula: Eyewitness Horror + Public Communication + Parliamentary Spokesperson = Statutory Reform Without Revolt.",
-            "discussion_prompt": "Why did MPs pass Anti-Corn Law repeal in just eight years (1846) yet take decades to protect factory children and Newgate prisoners?"
+            "discussion_prompt": "Why did MPs pass Anti-Corn Law repeal in just eight years (1846) yet take decades to protect factory children and Newgate prisoners?",
+            "prose_hash": "db491f41ff3a"
           },
           "prose_hash": "33c861cbef",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Comparing all four movements explains campaigning groups and their methods and impact across Victorian Britain. Unlike 1839 Newport Chartists who threatened MPs with revolution, these groups used shocking eyewitness proof—such as Equiano’s book, Mary Prince’s testimony, and Sadler’s mill children. They combined this with consumer boycotts, mass petitions, and relentless Parliamentary bills.</p><p><span class=\"para-ref\">[5.2]</span> Even so, success varied sharply by social power. Rich manufacturers backed Cobden’s Anti-Corn Law League into triumph in just eight years. Factory and prison reformers fought decades against industrial profit, yet proved well-organised civic pressure could bend Parliament peacefully toward reform.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Comparing all four <strong>campaigning groups</strong> highlights both their shared methods and their wide impact across Victorian Britain. Unlike 1839 Newport Chartists who threatened MPs with revolution, these reformers relied on shocking eyewitness proof. Equiano’s book, Mary Prince’s testimony, and Sadler’s mill children worked alongside consumer boycotts, mass petitions, and steady Parliamentary bills.</p><p><span class=\"para-ref\">[5.2]</span> Even so, their success varied sharply with social power. Rich manufacturers backed Cobden’s Anti-Corn Law League into triumph in just eight years. Factory and social reformers fought decades against industrial profit, yet proved well-organised civic protest and change could bend Parliament peacefully toward reform.</p>"
         }
       ],
       "workbook_stages": [
@@ -12920,7 +12921,7 @@
           "connective": "Five years after 1833",
           "level_4": "Uniting formerly enslaved testimonies (Equiano, Mary Prince) with Heyrick’s sugar boycott and Wilberforce’s parliamentary persistence achieved 1807 and 1833 abolition.",
           "spec_focus": "Anti-Slavery movement methods and impact.",
-          "prose_hash": "a730405157",
+          "prose_hash": "6d89652be2",
           "heading": "Which methods helped the Anti-Slavery movement win 1807 and 1833 Acts?"
         },
         {
@@ -12992,7 +12993,7 @@
           "connective": "By 1875",
           "level_4": "Unlike Chartism’s six-point threat to MP seats, focused groups paired shocking eyewitness proof and consumer boycotts with sympathetic MPs to reform Britain piecemeal.",
           "spec_focus": "Protest and change: campaigning groups’ methods and impact.",
-          "prose_hash": "33c861cbef",
+          "prose_hash": "6b7c64cd91",
           "heading": "Why did focused campaigning groups win change where Chartism stalled?"
         }
       ],
@@ -13102,7 +13103,7 @@
           "content": "Question: “At what age did you begin working in a flax mill?” / Elizabeth Cooper: “At ten years old. We went at five in the morning and worked till nine at night, with only forty minutes for dinner—sixteen hours standing, strapped with a leather belt if we flagged by afternoon.”",
           "question": "Why did testimonies like Source C give factory reformers such powerful leverage in Parliament?",
           "model_answer": "Putting plain, sworn words from a scarred Yorkshire child directly inside an official Westminster Blue Book shamed laissez-faire politicians who claimed long hours harmed nobody. Published by Sadler and championed by Lord Shaftesbury, eyewitness proof forced Parliament to accept paid factory inspectors under the 1833 Factory Act.",
-          "context": "Notice that free-trade bosses like Richard Cobden opposed Ten Hours limits fiercely on economic grounds—showing how campaigning groups sometimes clashed with one another.",
+          "context": "Notice that free-trade bosses like Richard Cobden opposed Ten Hours limits fiercely on economic grounds—showing how campaigning groups sometimes clashed with one another. Exam Note (June 2024 Q1 & June 2025 Q2): Frances Trollope’s 1840 illustrated novel exposed Manchester child mill labour alongside the bitter debates over the 1834 New Poor Law and its harsh workhouses.",
           "source_context": "Notice that free-trade bosses like Richard Cobden opposed Ten Hours limits fiercely on economic grounds—showing how campaigning groups sometimes clashed with one another.",
           "image": null,
           "src": null,
@@ -13943,7 +13944,7 @@
             "summary": "Black survivors like Equiano and Mary Prince, Wedgwood medallions, Heyrick’s 300,000-family sugar boycott, and Wilberforce’s bills ended slavery in 1807 and 1833.",
             "connective": "Five years after 1833",
             "paraRef": "[1.1]–[1.2]",
-            "prose_hash": "a730405157"
+            "prose_hash": "6d89652be2"
           },
           {
             "step": 2,
@@ -13995,7 +13996,7 @@
             "summary": "Narrow single-issue aims avoided scaring MPs over votes, pairing undeniable human testimony and boycotts with wealthy backers or sympathetic Westminster allies.",
             "connective": "By 1875",
             "paraRef": "[5.1]–[5.2]",
-            "prose_hash": "33c861cbef"
+            "prose_hash": "6b7c64cd91"
           }
         ]
       },

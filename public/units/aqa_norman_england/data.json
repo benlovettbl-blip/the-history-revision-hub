@@ -8137,7 +8137,7 @@
             },
             "question": "How convincing is Interpretation A about the changes the Normans made to English law and justice? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
             "prompt": "Evaluate how far Interpretation A is convincing using your OWN contextual knowledge ONLY—test both accurate claims AND exaggeration or omissions. Strictly ZERO author/date provenance!",
-            "examiner_tip": "AQA Paper 2B Q1 awards zero marks for author bias or provenance, and simply paraphrasing claims without detailed contextual testing is capped at Level 2 (max 4/8). Quote specific claims inside Interpretation A and test them against c1066–c1100 facts.",
+            "examiner_tip": "AQA Paper 2B Q1 awards zero marks for author bias or provenance, and simply paraphrasing claims without detailed contextual testing is capped at Level 2 (max 4/8). Quote specific claims inside Interpretation A and test them against c1066–c1100 facts. June 2023 Q1 evaluated the Norman legal system — link trial by battle (trial by combat) and Anglo-Saxon continuity such as hue and cry, tithings, and shire courts.",
             "inWorkbook": false,
             "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
             "model": "<p>Interpretation A is convincing in pointing out the harsh new laws Normans stamped onto England to protect their warrior elite. William introduced trial by battle for serious Norman disputes, built baronial honorial courts, replaced family wergild payments with royal fines, and imposed the feared murdrum fine of up to forty-six silver marks on hundreds hiding a Norman’s killer. Forest laws across nearly a third of England, especially the New Forest, also fined wood-gathering and blinded deer poachers.</p><p>However, claiming Normans “swept away almost the entire Anglo-Saxon legal system” overnight is unconvincing. England already possessed Europe’s best-organised local policing, which pragmatic Normans preserved. William retained shire courts, hundred courts, and the tithing system of ten villagers over twelve, kept priest-run trial by ordeal with red-hot iron and cold water, and simply swapped earls for Norman sheriffs.</p>",
@@ -15560,7 +15560,7 @@
             "<span class=\"para-ref\">[3.1]</span> To restore discipline after decades of lax English custom, Archbishop Lanfranc wrote <strong>Lanfranc’s Monastic Constitutions</strong> around 1077 for Christ Church Canterbury, rapidly copied across English abbeys. Blending the Rule of St Benedict with strict Cluniac practice, his handbook demanded total poverty, chastity, cloister silence with hand signs, and unquestioning obedience.",
             "<span class=\"para-ref\">[3.2]</span> Constitutions stripped away personal comforts Saxon monks once kept, banning private pocket money, hunting dogs, and rich meat feasts outside the sickbay. Even abbots were inspected closely—ending aristocratic abbey picnics while dedicating communities cleanly to liturgical worship and prayer."
           ],
-          "text": "<p><span class=\"para-ref\">[3.1]</span> To restore discipline after decades of lax English custom, Archbishop Lanfranc wrote <strong>Lanfranc’s Monastic Constitutions</strong> around 1077 for Christ Church Canterbury, rapidly copied across English abbeys. Blending the Rule of St Benedict with strict Cluniac practice, his handbook demanded total poverty, chastity, cloister silence with hand signs, and unquestioning obedience.</p>\n<p><span class=\"para-ref\">[3.2]</span> Constitutions stripped away personal comforts Saxon monks once kept, banning private pocket money, hunting dogs, and rich meat feasts outside the sickbay. Even abbots were inspected closely—ending aristocratic abbey picnics while dedicating communities cleanly to liturgical worship and prayer.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> To restore discipline after decades of lax English custom, Archbishop Lanfranc wrote <strong>Lanfranc’s Monastic Constitutions</strong> around 1077 for Christ Church Canterbury, rapidly copied across English abbeys. Blending the Rule of St Benedict with strict Cluniac practice, his handbook demanded total poverty, chastity, cloister silence with hand signs, and unquestioning obedience.</p>\n<p><span class=\"para-ref\">[3.2]</span> The Constitutions stripped away personal comforts Saxon monks once kept, banning private money, hunting dogs, and rich meat feasts outside the <strong>infirmary</strong>. Monks copied religious books inside the quiet <strong>scriptorium</strong>, while abbots faced regular inspections. Communities turned firmly back toward strict prayer, charity, and disciplined liturgical worship.</p>",
           "concept_widget": {
             "discussion_prompt": "Why did Lanfranc ban hunting dogs and private money while keeping St Benedict’s Rule at the heart of abbey life?",
             "shift_nodes": [
@@ -15590,9 +15590,9 @@
             "title": "How Lanfranc’s Constitutions Transformed English Abbeys",
             "placement": "stage",
             "continuity_anchor": "English monks still followed the core Rule of St Benedict, centred on liturgical worship and prayer.",
-            "prose_hash": "7182075209a0"
+            "prose_hash": "9f525030fab1"
           },
-          "content": "<p><span class=\"para-ref\">[3.1]</span> To restore discipline after decades of lax English custom, Archbishop Lanfranc wrote <strong>Lanfranc’s Monastic Constitutions</strong> around 1077 for Christ Church Canterbury, rapidly copied across English abbeys. Blending the Rule of St Benedict with strict Cluniac practice, his handbook demanded total poverty, chastity, cloister silence with hand signs, and unquestioning obedience.</p>\n<p><span class=\"para-ref\">[3.2]</span> Constitutions stripped away personal comforts Saxon monks once kept, banning private pocket money, hunting dogs, and rich meat feasts outside the sickbay. Even abbots were inspected closely—ending aristocratic abbey picnics while dedicating communities cleanly to liturgical worship and prayer.</p>"
+          "content": "<p><span class=\"para-ref\">[3.1]</span> To restore discipline after decades of lax English custom, Archbishop Lanfranc wrote <strong>Lanfranc’s Monastic Constitutions</strong> around 1077 for Christ Church Canterbury, rapidly copied across English abbeys. Blending the Rule of St Benedict with strict Cluniac practice, his handbook demanded total poverty, chastity, cloister silence with hand signs, and unquestioning obedience.</p>\n<p><span class=\"para-ref\">[3.2]</span> The Constitutions stripped away personal comforts Saxon monks once kept, banning private money, hunting dogs, and rich meat feasts outside the <strong>infirmary</strong>. Monks copied religious books inside the quiet <strong>scriptorium</strong>, while abbots faced regular inspections. Communities turned firmly back toward strict prayer, charity, and disciplined liturgical worship.</p>"
         },
         {
           "block": 4,
@@ -15678,7 +15678,7 @@
           "level_4": "Issued around 1077 from Canterbury, Lanfranc’s Monastic Constitutions imposed uniform Benedictine discipline—setting strict schedules of eight daily prayer services, vows of poverty, chastity, silence, and obedience to abbots.",
           "step": 3,
           "heading": "What did Lanfranc’s Monastic Constitutions change inside English abbeys?",
-          "prose_hash": "7182075209"
+          "prose_hash": "9f525030fa"
         },
         {
           "stage": 4,
@@ -15757,7 +15757,7 @@
             "connective": "Standardised Benedictine practice across England so Saxon laxness gave way to disciplined continental devotion.",
             "question": "What did Lanfranc’s Monastic Constitutions change inside English abbeys?",
             "step": 3,
-            "prose_hash": "7182075209"
+            "prose_hash": "9f525030fa"
           },
           {
             "stage": 4,
@@ -16941,11 +16941,11 @@
             "<span class=\"para-ref\">[2.1]</span> For 2027 candidates, the specified site is the battlefield of the <strong>2027 Battle of Hastings</strong> (14 October 1066). After landing unopposed at Pevensey on 28 September and raising a wooden fort at Hastings, Duke William drew exhausted King Harold south from Stamford Bridge. Harold blocked the narrow Weald road atop steep, 750-metre Senlac Ridge guarded by muddy flanks.",
             "<span class=\"para-ref\">[2.2]</span> All morning, Senlac’s steep slope negated Norman horsemen against Harold’s tight housecarl shieldwall. Yet once Breton panic and deliberate feigned retreats lured part-time fyrdmen downhill toward Telham Hill—paired with plunging archery—knights breached the crest and slew Harold. Years later, William placed Battle Abbey’s high altar squarely over Harold’s death spot as royal penance."
           ],
-          "text": "<p><span class=\"para-ref\">[2.1]</span> For 2027 candidates, the specified site is the battlefield of the <strong>2027 Battle of Hastings</strong> (14 October 1066). After landing unopposed at Pevensey on 28 September and raising a wooden fort at Hastings, Duke William drew exhausted King Harold south from Stamford Bridge. Harold blocked the narrow Weald road atop steep, 750-metre Senlac Ridge guarded by muddy flanks.</p>\n<p><span class=\"para-ref\">[2.2]</span> All morning, Senlac’s steep slope negated Norman horsemen against Harold’s tight housecarl shieldwall. Yet once Breton panic and deliberate feigned retreats lured part-time fyrdmen downhill toward Telham Hill—paired with plunging archery—knights breached the crest and slew Harold. Years later, William placed Battle Abbey’s high altar squarely over Harold’s death spot as royal penance.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> For 2027 candidates, the specified site is the battlefield of the <strong>Battle of Hastings</strong>, fought on 14 October 1066. After landing unopposed at Pevensey on 28 September and raising a wooden fort at Hastings, Duke William drew exhausted King Harold south from Stamford Bridge. Harold blocked the narrow Weald road atop steep, 750-metre Senlac Ridge guarded by muddy flanks.</p>\n<p><span class=\"para-ref\">[2.2]</span> All morning, Senlac’s steep slope stopped Norman horsemen against Harold’s tight housecarl shieldwall. Then Breton panic and deliberate feigned retreats lured part-time fyrdmen downhill toward Telham Hill. Combined with plunging archery, knights breached the crest and slew Harold. William later placed Battle Abbey’s high altar over that spot as penance.</p>",
           "image": "/images/aqa_norman_england/hastings_phase1_landing_march.svg",
           "image_alt": "Natural Earth d3-geo campaign map showing Stamford Bridge, Pevensey landing, and the forced march to Senlac Ridge",
           "caption": "2027 Historic Environment campaign map: Stamford Bridge forced march, unopposed Pevensey landing, and the narrow Weald road to Senlac Ridge (Hub Cartography).",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> For 2027 candidates, the specified site is the battlefield of the <strong>2027 Battle of Hastings</strong> (14 October 1066). After landing unopposed at Pevensey on 28 September and raising a wooden fort at Hastings, Duke William drew exhausted King Harold south from Stamford Bridge. Harold blocked the narrow Weald road atop steep, 750-metre Senlac Ridge guarded by muddy flanks.</p>\n<p><span class=\"para-ref\">[2.2]</span> All morning, Senlac’s steep slope negated Norman horsemen against Harold’s tight housecarl shieldwall. Yet once Breton panic and deliberate feigned retreats lured part-time fyrdmen downhill toward Telham Hill—paired with plunging archery—knights breached the crest and slew Harold. Years later, William placed Battle Abbey’s high altar squarely over Harold’s death spot as royal penance.</p>",
+          "content": "<p><span class=\"para-ref\">[2.1]</span> For 2027 candidates, the specified site is the battlefield of the <strong>Battle of Hastings</strong>, fought on 14 October 1066. After landing unopposed at Pevensey on 28 September and raising a wooden fort at Hastings, Duke William drew exhausted King Harold south from Stamford Bridge. Harold blocked the narrow Weald road atop steep, 750-metre Senlac Ridge guarded by muddy flanks.</p>\n<p><span class=\"para-ref\">[2.2]</span> All morning, Senlac’s steep slope stopped Norman horsemen against Harold’s tight housecarl shieldwall. Then Breton panic and deliberate feigned retreats lured part-time fyrdmen downhill toward Telham Hill. Combined with plunging archery, knights breached the crest and slew Harold. William later placed Battle Abbey’s high altar over that spot as penance.</p>",
           "pair_bridge": "Battlefield poem vs uphill Senlac terrain"
         },
         {
@@ -16997,11 +16997,11 @@
             "<span class=\"para-ref\">[5.1]</span> <strong>Paper 2B Question 4</strong> always gives one comparative challenge: testing how far studying your site supports a stated factor. Merely listing stones, rooms, or battle moves—the \"tour-guide trap\"—caps marks in Level 1 or 2. Always tie <strong>site-specific physical evidence</strong> directly to wider Norman power, society, or faith.",
             "<span class=\"para-ref\">[5.2]</span> Across these 16-mark <strong>historical statements</strong> (with zero SPaG marks), analyse the stated factor first using sharp site facts. Then compare two alternative factors fairly and end with a reasoned judgement. Launch the <strong>Historic Environment Studio</strong> below for 2027, 2028, and 2029 interactive practice without writing source provenance."
           ],
-          "text": "<p><span class=\"para-ref\">[5.1]</span> <strong>Paper 2B Question 4</strong> asks how far a specified site supports one stated historical factor. Merely listing stones, rooms, or battle moves is the \"tour-guide trap\". Convincing arguments tie <strong>site-specific physical evidence</strong> directly to wider Norman power, society, or faith.</p>\n<p><span class=\"para-ref\">[5.2]</span> On these 16-mark <strong>historical statements</strong>, strong explanations examine the stated factor with sharp site details first, then weigh two alternative factors toward a reasoned judgement. Across Senlac Ridge, the White Tower, and Castle Acre Priory, earthworks and limestone still record how William’s Normans conquered and reshaped England.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> <strong>Paper 2B Question 4</strong> asks how far a specified site supports one stated historical factor. Merely listing stones, rooms, or battle moves creates the \"tour-guide trap\". Convincing answers tie <strong>site-specific physical evidence</strong> directly to wider Norman power, society, or faith, explaining what architecture and terrain prove.</p>\n<p><span class=\"para-ref\">[5.2]</span> On these 16-mark <strong>historical statements</strong>, strong explanations examine the stated factor with sharp site details first. Candidates then weigh two alternative factors carefully before reaching a reasoned judgement. Across Senlac Ridge, the White Tower, and Castle Acre Priory, earthworks and limestone still record how William’s Normans conquered and reshaped England.</p>",
           "image": "/images/aqa_norman_england/hastings_phase3_feigned_retreat_victory.svg",
           "image_alt": "Natural Earth tactical map tracing Hastings feigned retreats, coastal Dover route, Berkhamsted surrender, and Westminster coronation",
           "caption": "Natural Earth aftermath map from Hastings to Berkhamsted and Westminster—demonstrating how physical site events fed national political outcomes in Q4 essays (Hub Cartography).",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> <strong>Paper 2B Question 4</strong> asks how far a specified site supports one stated historical factor. Merely listing stones, rooms, or battle moves is the \"tour-guide trap\". Convincing arguments tie <strong>site-specific physical evidence</strong> directly to wider Norman power, society, or faith.</p>\n<p><span class=\"para-ref\">[5.2]</span> On these 16-mark <strong>historical statements</strong>, strong explanations examine the stated factor with sharp site details first, then weigh two alternative factors toward a reasoned judgement. Across Senlac Ridge, the White Tower, and Castle Acre Priory, earthworks and limestone still record how William’s Normans conquered and reshaped England.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> <strong>Paper 2B Question 4</strong> asks how far a specified site supports one stated historical factor. Merely listing stones, rooms, or battle moves creates the \"tour-guide trap\". Convincing answers tie <strong>site-specific physical evidence</strong> directly to wider Norman power, society, or faith, explaining what architecture and terrain prove.</p>\n<p><span class=\"para-ref\">[5.2]</span> On these 16-mark <strong>historical statements</strong>, strong explanations examine the stated factor with sharp site details first. Candidates then weigh two alternative factors carefully before reaching a reasoned judgement. Across Senlac Ridge, the White Tower, and Castle Acre Priory, earthworks and limestone still record how William’s Normans conquered and reshaped England.</p>"
         }
       ],
       "workbook_stages": [
@@ -17035,7 +17035,7 @@
           "level_4": "For 2027 Battle of Hastings essays, steep 750-metre Senlac Ridge and marshy flanks let Harold’s shieldwall resist for six hours after Stamford Bridge, before Pevensey’s coastal fort, high-angle archers, and feigned retreats broke the crest—marked later by Battle Abbey.",
           "step": 2,
           "heading": "How did terrain features and tactics decide the 2027 Battle of Hastings site?",
-          "prose_hash": "515a78983e"
+          "prose_hash": "eed598c03b"
         },
         {
           "stage": 3,
@@ -17083,7 +17083,7 @@
           "level_4": "To hit Level 4 on 16-mark Paper 2B Question 4, test the stated factor first using concrete site-specific physical evidence tied to wider Norman context, evaluate two alternative factors equally well, and end with a comparative judgement.",
           "step": 5,
           "heading": "How do you avoid the tour-guide trap on Paper 2B Question 4?",
-          "prose_hash": "465d1a369e"
+          "prose_hash": "eaf7b651bf"
         }
       ],
       "causal_domino_spine": {
@@ -17118,7 +17118,7 @@
             "connective": "Connects Sussex terrain and combined-arms warfare straight to Norman victory and Battle Abbey’s foundation.",
             "question": "How did terrain features and tactics decide the 2027 Battle of Hastings site?",
             "step": 2,
-            "prose_hash": "515a78983e"
+            "prose_hash": "eed598c03b"
           },
           {
             "stage": 3,
@@ -17154,7 +17154,7 @@
             "connective": "Unlocks full interactive tours, 3-phase battle maps, Feature Linkers, and 16-mark essay sandboxes below.",
             "question": "How do you avoid the tour-guide trap on Paper 2B Question 4?",
             "step": 5,
-            "prose_hash": "465d1a369e"
+            "prose_hash": "eaf7b651bf"
           }
         ]
       },
@@ -17168,7 +17168,7 @@
           "question_badge": "2027 Tactics Evidence",
           "question": "How does Source A link terrain and tactics together for a 2027 Question 4 answer?",
           "model_answer": "Source A proves Senlac’s steep wooded hill made Harold’s shieldwall nearly impenetrable until Norman feigned retreats tricked overeager defenders onto flat lower slopes where cavalry overwhelmed them.",
-          "context": "Notice how Source A distinguishes disciplined fighters on the hilltop from \"rustics\" (fyrd) who broke line downhill.",
+          "context": "Notice how Source A distinguishes disciplined fighters on the hilltop from \"rustics\" (fyrd) who broke line downhill. Exam Note (2027 Battle of Hastings): Mention the Malfosse ditch incident late in the battle, where fleeing Saxons ambushed pursuing Norman knights in the dusk.",
           "discussion_prompt": "What does Source D suggest about the interaction between terrain, English mistakes, and Norman cunning?",
           "id": "aqa_norman_england_l13_source_a",
           "studio_audio": "/audio/sources/aqa_norman_england/lesson_13_sA.mp3",
@@ -17808,7 +17808,7 @@
                 "score": "10 / 16 marks",
                 "level": "Level 2–3 (Structured Site Explanation)",
                 "badge": "Grade 5–6",
-                "text": "<p>Studying the White Tower clearly supports the statement because its whole structure was built to frighten Londoners and survive rebellions. Ordered around 1078 by William I under Bishop Gundulf of Rochester, the 27-metre keep sat inside the south-east corner of London’s Roman wall, towering over low wooden Saxon houses. Its 4.6-metre thick ragstone walls, elevated first-floor entrance with removable stairs, tight clockwise spiral staircases, internal spine wall, and deep freshwater well meant a small Norman garrison could hold off angry citizens or Danish invaders during a prolonged siege.</p><p>However, the White Tower’s upper storeys also show that royal prestige and religion mattered strongly to Norman kings. Inside the keep sat a spacious Council Chamber, Great Hall, dressed Caen stone fireplaces, and private wall latrines where William I and William II Rufus entertained barons as a glittering royal palace. Beside them stood St John’s Chapel, featuring smooth imported Caen limestone and rounded Romanesque arches linking Norman kingship with Christian Church reform, while its position overlooking the River Thames protected London’s busiest trade port and royal customs.</p><p>Overall, although royal halls and St John’s Chapel show the White Tower projected wealth and religious grandeur, intimidating England’s biggest city with huge stone defences remained the main reason William I built it after the 1067–75 rebellions.</p>",
+                "text": "<p>Studying the White Tower clearly supports the statement because its whole structure was built to frighten Londoners and survive rebellions. Ordered around 1078 by William I under Bishop Gundulf of Rochester, the 27-metre keep sat inside the south-east corner of London’s Roman wall, towering over low wooden Saxon houses. Its 4.6-metre thick ragstone walls, elevated first-floor entrance with removable stairs, tight clockwise spiral staircases, internal spine wall, and deep freshwater well meant a small Norman garrison could hold off angry citizens or Danish invaders during a prolonged siege.</p><p>However, the White Tower’s upper storeys also show that royal prestige and religion mattered strongly to Norman kings. Inside the keep sat a spacious Council Chamber, Great Hall, dressed Caen stone fireplaces, and private wall latrines where William I and William II Rufus entertained barons as a grand royal palace. Beside them stood St John’s Chapel, featuring smooth imported Caen limestone and rounded Romanesque arches linking Norman kingship with Christian Church reform, while its position overlooking the River Thames protected London’s busiest trade port and royal customs.</p><p>Overall, although royal halls and St John’s Chapel show the White Tower projected wealth and religious grandeur, intimidating England’s biggest city with huge stone defences remained the main reason William I built it after the 1067–75 rebellions.</p>",
                 "verdict": "Level 3 connects site evidence directly to at least two historical factors with solid Norman detail, needing deeper comparative judgement for Level 4."
               },
               "tier_16m": {

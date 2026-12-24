@@ -3667,7 +3667,7 @@ const unitData = {
           "question_type": "Segregation & Fear",
           "question": "Looking at both the warning hand-bell and the Middle English plea 'sum good my gentyll mayster for god sake' in Source B, what double attitude did medieval society hold towards leprosy sufferers?",
           "model_answer": "Forcing sufferers with spotted faces to wear hoods, ring hand-bells, and live apart in lazar houses shows intense fear of contagion and sin. Yet the prayerful scroll asking for alms 'for God’s sake' also reflects Christian charity, as giving to lepers was seen as a pious duty.",
-          "context": "Over 200 lazar (leper) houses were founded across medieval England, funded by charity yet strictly separating sufferers from healthy citizens.",
+          "context": "Over 200 lazar (leper) houses were founded across medieval England, funded by charity yet strictly separating sufferers from healthy citizens. Exam Note: Fountains Abbey in Yorkshire is a classic AQA example of clean medieval monastic engineering — built beside a river with separate drinking conduits, stone washbasins, and flushing latrines far ahead of crowded towns.",
           "source_context": "Over 200 lazar (leper) houses were founded across medieval England, funded by charity yet strictly separating sufferers from healthy citizens.",
           "teacher_notes": {
             "source_context": "Over 200 lazar (leper) houses were founded across medieval England, funded by charity yet strictly separating sufferers from healthy citizens. **Class Discussion:** Was separating lepers into lazar houses motivated by medical understanding, Christian charity, or fear of sin?",
@@ -7026,7 +7026,7 @@ const unitData = {
             "provenance_pill": "★ High-Yield Forecast",
             "question": "Q2. Explain the significance of William Harvey’s work in the development of medicine in Britain. [8 marks]",
             "prompt": "Explain at least TWO aspects of significance: short-term impact at the time AND long-term impact across later centuries.",
-            "examiner_tip": "AQA Paper 2A Q2 (8m) Top Band (~240–280w): Significance is NOT biography—analyse both immediate short-term limits and long-term impact across later centuries!",
+            "examiner_tip": "AQA Paper 2A Q2 (8m) Top Band (~240–280w): Significance is NOT biography—analyse both immediate short-term limits and long-term impact across later centuries! June 2024 Q2 asked about the significance of the Renaissance: name Vesalius’s De Humani Corporis Fabrica 1543, Paré’s ligatures, Harvey’s circulation, and the printing press.",
             "model": "<p>In the short term, William Harvey was profoundly significant for disproving fourteen centuries of Galenic physiology. By dissecting cold-blooded lizards, measuring heart output, and demonstrating one-way forearm vein valves in 1628’s <em>De Motu Cordis</em>, he proved the heart pumped one fixed blood supply around a closed loop—shattering Galen’s claim that the liver constantly made blood. Immediate clinical impact stayed limited, however: conservative doctors mocked him as \"crack-brained,\" capillaries remained unseen until Marcello Malpighi in 1661, and physicians still bled Charles II in 1685.</p><p>Over the longer term, Harvey reshaped medical method and emergency care. His repeatable experimental tests inspired the 1660 Royal Society and John Hunter’s scientific surgery. Without knowing closed circulation existed, Karl Landsteiner’s 1901 ABO blood groups, Oswald Robertson’s 1917 blood banks, and Christiaan Barnard’s 1967 heart transplant could never have worked.</p>",
             "scaffolding": {
               "acronym": "Short-Term Impact (At Time) + Long-Term Legacy (Later Centuries) • 10 mins",
@@ -7925,7 +7925,7 @@ const unitData = {
           "question_type": "Hospital Revolution",
           "question": "Looking at the grand classical courtyard, the inscription 'most noble Public Charity and admirable Medical Establishment', and the porters carrying an injured patient through Guy’s Hospital gates, how had British hospitals changed since medieval times?",
           "model_answer": "Funded by wealthy private donors like Thomas Guy rather than monasteries, eighteenth-century voluntary hospitals were built expressly to treat sick and injured patients with doctors and nurses rather than merely offering spiritual shelter. However, their grand charitable focus also meant hospitals still relied on subscriber recommendations and excluded many contagious cases.",
-          "context": "Merchant Thomas Guy left over £200,000 in his will to found Guy’s Hospital in 1724, expanding London’s hospital beds dramatically.",
+          "context": "Merchant Thomas Guy left over £200,000 in his will to found Guy’s Hospital in 1724, expanding London’s hospital beds dramatically. Exam Note (June 2025 Q3): Compare medieval monastic infirmaries with eighteenth-century voluntary hospitals, dispensaries offering outpatient medicines, and older institutions such as Bethlem (Bedlam) for mental illness.",
           "source_context": "Merchant Thomas Guy left over £200,000 in his will to found Guy’s Hospital in 1724, expanding London’s hospital beds dramatically.",
           "teacher_notes": {
             "source_context": "Merchant Thomas Guy left over £200,000 in his will to found Guy’s Hospital in 1724, expanding London’s hospital beds dramatically. **Class Discussion:** Who still struggled to gain admission to voluntary hospitals like Guy’s even after they opened in the 1700s?",
@@ -11793,12 +11793,12 @@ const unitData = {
           "heading": "1867–1880: Opposition to Joseph Lister’s Methods",
           "date": "1867–1880",
           "title": "Opposition to Joseph Lister’s Methods",
-          "text": "<p><span class=\"para-ref\">[4.1]</span> Despite publishing dramatic survival numbers in <em>The Lancet</em>, Lister met fierce <strong>opposition to Lister</strong> across Britain. Practical complaints began immediately: carbolic acid smelled foul, cracked surgeons’ hands, stung their eyes, and made steel knives slippery. Nurses hated soaking heavy piles of bandages, and proud senior surgeons disliked slowing down their fast operating routines.</p>\n<p><span class=\"para-ref\">[4.2]</span> Scientific doubt ran even deeper. Because quiet Lister repeatedly changed his spray tools, rivals called him inconsistent. Above all, throughout the 1860s and 1870s many top doctors still refused to believe Pasteur’s invisible germs killed patients, including James Simpson himself. Only after Robert Koch proved specific microbes caused wound sepsis in 1878 did resistance collapse.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Despite publishing dramatic survival numbers in <em>The Lancet</em>, Lister met fierce <strong>opposition</strong> across Britain. Surgeons had previously dismissed Hungarian doctor <strong>Ignaz Semmelweis</strong> in 1847 when handwashing cut childbirth deaths in Vienna. Practical complaints hit Lister too: carbolic acid smelled foul, cracked surgeons’ hands, stung eyes, and made knives slippery.</p>\n<p><span class=\"para-ref\">[4.2]</span> Scientific doubt ran deeper still. Because Lister repeatedly altered his spray tools, rivals called him inconsistent. Many leading doctors in the 1860s and 1870s still rejected Pasteur’s invisible germs, including James Simpson. Only after Robert Koch proved specific microbes caused wound sepsis in 1878 did resistance collapse.</p>",
           "prose_hash": "a4166a2d20",
           "image": "/images/aqa_health_people/l09_b4_carbolic_apparatus.jpg",
           "image_alt": "Archival museum photograph of Joseph Lister original brass steam carbolic acid spray machine nicknamed the donkey engine",
           "caption": "Joseph Lister’s brass steam carbolic acid spray apparatus (\"the donkey engine\"), which soaked surgeons’ faces and hands in stinging chemical mist (Wellcome Collection, CC BY 4.0).",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Despite publishing dramatic survival numbers in <em>The Lancet</em>, Lister met fierce <strong>opposition to Lister</strong> across Britain. Practical complaints began immediately: carbolic acid smelled foul, cracked surgeons’ hands, stung their eyes, and made steel knives slippery. Nurses hated soaking heavy piles of bandages, and proud senior surgeons disliked slowing down their fast operating routines.</p>\n<p><span class=\"para-ref\">[4.2]</span> Scientific doubt ran even deeper. Because quiet Lister repeatedly changed his spray tools, rivals called him inconsistent. Above all, throughout the 1860s and 1870s many top doctors still refused to believe Pasteur’s invisible germs killed patients, including James Simpson himself. Only after Robert Koch proved specific microbes caused wound sepsis in 1878 did resistance collapse.</p>"
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Despite publishing dramatic survival numbers in <em>The Lancet</em>, Lister met fierce <strong>opposition</strong> across Britain. Surgeons had previously dismissed Hungarian doctor <strong>Ignaz Semmelweis</strong> in 1847 when handwashing cut childbirth deaths in Vienna. Practical complaints hit Lister too: carbolic acid smelled foul, cracked surgeons’ hands, stung eyes, and made knives slippery.</p>\n<p><span class=\"para-ref\">[4.2]</span> Scientific doubt ran deeper still. Because Lister repeatedly altered his spray tools, rivals called him inconsistent. Many leading doctors in the 1860s and 1870s still rejected Pasteur’s invisible germs, including James Simpson. Only after Robert Koch proved specific microbes caused wound sepsis in 1878 did resistance collapse.</p>"
         },
         {
           "id": "aqa_health_people_l9_b5",
@@ -11846,7 +11846,7 @@ const unitData = {
               }
             ],
             "discussion_prompt": "Why could anaesthetics not make Victorian surgery truly safe until doctors accepted Germ Theory?",
-            "prose_hash": "76da234dbc1e"
+            "prose_hash": "815321b00d8a"
           }
         }
       ],
@@ -11921,7 +11921,7 @@ const unitData = {
           "level_4": "Surgeons opposed Lister because carbolic acid burned and cracked their hands, the spray stung eyes and slowed operations, Lister kept changing his methods, and many senior doctors still refused to believe invisible germs existed.",
           "spec_focus": "opposition to Lister • cracked burning hands • choking carbolic mist • slow operations • rejection of Germ Theory",
           "heading": "Why did many British surgeons initially oppose Lister’s antiseptic methods?",
-          "prose_hash": "a4166a2d20"
+          "prose_hash": "b3b4a29859"
         },
         {
           "step": 5,
@@ -11996,7 +11996,7 @@ const unitData = {
             "summary": "Surgeons opposed Lister because carbolic acid burned and cracked their hands, the spray stung eyes and slowed operations, Lister kept changing his methods, and many senior doctors still refused to believe invisible germs existed.",
             "connective": "Delayed full adoption of antiseptics for over a decade until Robert Koch’s microbe proof ended doubts.",
             "paraRef": "[4.1]–[4.2]",
-            "prose_hash": "a4166a2d20"
+            "prose_hash": "b3b4a29859"
           },
           {
             "step": 5,
@@ -12499,13 +12499,13 @@ const unitData = {
           "question": "Why did many senior British doctors reject Lister’s methods in the 1860s and 1870s?",
           "q": "Why did many senior British doctors reject Lister’s methods in the 1860s and 1870s?",
           "options": [
-            "They refused to believe invisible germs caused disease",
+            "They still rejected Pasteur’s invisible germs",
             "They already owned steam autoclaves",
             "Parliament outlawed carbolic acid",
             "Lister refused to publish any figures"
           ],
-          "answer": "They refused to believe invisible germs caused disease",
-          "a": "They refused to believe invisible germs caused disease",
+          "answer": "They still rejected Pasteur’s invisible germs",
+          "a": "They still rejected Pasteur’s invisible germs",
           "explanation": "Many conservative doctors—even James Simpson—still doubted Pasteur’s Germ Theory."
         },
         {
@@ -14583,12 +14583,12 @@ const unitData = {
           "heading": "1842: Edwin Chadwick’s 1842 Sanitary Report",
           "date": "1842",
           "title": "Edwin Chadwick’s 1842 Sanitary Report",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> The first blow against laissez-faire came from civil servant <strong>Edwin Chadwick</strong>. Sending doctors into slums, Chadwick used grim statistics in his bestselling 1842 <em>Report</em> to prove dirty slums caused disease and early deaths among breadwinners. Losing young fathers pushed widows and orphans onto expensive workhouse poor rates.</p>\n<p><span class=\"para-ref\">[3.2]</span> Shrewdly, Chadwick appealed to taxpayers’ wallets too. Building glazed clay sewers, clean water supplies, and rubbish collections would cut illness and save taxpayers money. Although Chadwick wrongly blamed miasma rather than germs, his clean-water remedy worked.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> The first major blow against laissez-faire came from civil servant <strong>Edwin Chadwick</strong>. Sending doctors into industrial slums, Chadwick packed grim statistics into his bestselling 1842 <em>Report</em>. He proved filthy streets bred disease and killed young breadwinners, pushing widows and orphans onto expensive workhouse poor rates. Overcrowded towns cost ratepayers far more than clean drains ever would.</p>\n<p><span class=\"para-ref\">[3.2]</span> Shrewdly, Chadwick appealed directly to taxpayers’ wallets. Building glazed clay sewers, piped clean water supplies, and regular rubbish collections would cut deadly outbreaks and save public money. Although Chadwick wrongly blamed bad air, known as miasma, rather than germs, his sanitary remedy worked.</p>",
           "prose_hash": "2a28772894",
           "image": "/images/aqa_health_people/l11_b3_chadwick_report_1842.jpg",
           "image_alt": "Original printed title page of Edwin Chadwick 1842 Report on the Sanitary Condition of the Labouring Population of Great Britain",
           "caption": "Title page of Edwin Chadwick’s landmark 1842 Report on the Sanitary Condition of the Labouring Population—a national bestseller selling over 10,000 copies (Wellcome Collection, Public Domain).",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> The first blow against laissez-faire came from civil servant <strong>Edwin Chadwick</strong>. Sending doctors into slums, Chadwick used grim statistics in his bestselling 1842 <em>Report</em> to prove dirty slums caused disease and early deaths among breadwinners. Losing young fathers pushed widows and orphans onto expensive workhouse poor rates.</p>\n<p><span class=\"para-ref\">[3.2]</span> Shrewdly, Chadwick appealed to taxpayers’ wallets too. Building glazed clay sewers, clean water supplies, and rubbish collections would cut illness and save taxpayers money. Although Chadwick wrongly blamed miasma rather than germs, his clean-water remedy worked.</p>"
+          "content": "<p><span class=\"para-ref\">[3.1]</span> The first major blow against laissez-faire came from civil servant <strong>Edwin Chadwick</strong>. Sending doctors into industrial slums, Chadwick packed grim statistics into his bestselling 1842 <em>Report</em>. He proved filthy streets bred disease and killed young breadwinners, pushing widows and orphans onto expensive workhouse poor rates. Overcrowded towns cost ratepayers far more than clean drains ever would.</p>\n<p><span class=\"para-ref\">[3.2]</span> Shrewdly, Chadwick appealed directly to taxpayers’ wallets. Building glazed clay sewers, piped clean water supplies, and regular rubbish collections would cut deadly outbreaks and save public money. Although Chadwick wrongly blamed bad air, known as miasma, rather than germs, his sanitary remedy worked.</p>"
         },
         {
           "id": "aqa_health_people_l11_b4",
@@ -14648,7 +14648,7 @@ const unitData = {
             ],
             "outcome": "Profit motives, property voting, and miasma beliefs stalled national clean-water laws despite overwhelming evidence.",
             "discussion_prompt": "What did more to delay Victorian slum reform: belief in miasma or refusal to pay higher rates?",
-            "prose_hash": "5ab51c2c2deb"
+            "prose_hash": "ebadc48e2307"
           }
         }
       ],
@@ -14705,7 +14705,7 @@ const unitData = {
           "level_4": "Edwin Chadwick’s 1842 Report used grim statistics to prove dirty slums caused disease and early deaths among breadwinners—pushing families onto workhouse poor rates—so building clean water supplies and sewers would save taxpayers money.",
           "spec_focus": "Edwin Chadwick’s 1842 Report • 10,000 copies • filth causes poverty • clean water & sewers • economic argument",
           "heading": "What did Edwin Chadwick argue in his 1842 Report, and why was it persuasive?",
-          "prose_hash": "2a28772894"
+          "prose_hash": "fab9fd2310"
         },
         {
           "step": 4,
@@ -14785,7 +14785,7 @@ const unitData = {
             "summary": "Edwin Chadwick’s 1842 Report used grim statistics to prove dirty slums caused disease and early deaths among breadwinners—pushing families onto workhouse poor rates—so building clean water supplies and sewers would save taxpayers money.",
             "connective": "Gave reformers powerful economic ammunition proving clean towns would actually save wealthy taxpayers money.",
             "paraRef": "[3.1]–[3.2]",
-            "prose_hash": "2a28772894"
+            "prose_hash": "fab9fd2310"
           },
           {
             "step": 4,
@@ -14827,7 +14827,7 @@ const unitData = {
           "question_type": "Visual Evidence",
           "question": "How does Source A support Dr John Snow’s argument against private water companies in 1854?",
           "model_answer": "Source A visually exposes the revolting organic waste and tiny organisms swimming inside supposedly clear London water, supporting Snow’s claim that sewage-contaminated pumps and rivers—not bad air—were poisoning residents.",
-          "context": "Even though 1854 microscopes were not strong enough to spot tiny cholera bacteria, Hassall’s shocking drawings alarmed London readers about private water companies.",
+          "context": "Even though 1854 microscopes were not strong enough to spot tiny cholera bacteria, Hassall’s shocking drawings alarmed London readers about private water companies. Exam Note (June 2023 Q1): John Leech’s 1852 Punch cartoon \"A Court for King Cholera\" mocked filthy London slums, rubbish heaps, and shared water pumps where poor families lived in deadly squalor.",
           "source_context": "Even though 1854 microscopes were not strong enough to spot tiny cholera bacteria, Hassall’s shocking drawings alarmed London readers about private water companies.",
           "teacher_notes": {
             "source_context": "Even though 1854 microscopes were not strong enough to spot tiny cholera bacteria, Hassall’s shocking drawings alarmed London readers about private water companies. **Class Discussion:** Why did seeing organic filth in Source A still fail to convince the General Board of Health to abandon miasma in 1855?",
@@ -21919,7 +21919,7 @@ const unitData = {
           "question_type": "Role of the Individual",
           "question": "Why was Aneurin Bevan’s personal determination vital to creating the NHS on 5 July 1948?",
           "model_answer": "Facing a 90% hostile BMA doctors’ vote and post-war bankruptcy, Bevan combined fierce political willpower with pragmatic compromise—allowing consultants private beds and merit awards—to break resistance and launch universal free care on schedule.",
-          "context": "Growing up in a Welsh mining valley, Bevan had watched working-class miners pool pennies into the Tredegar Medical Aid Society, which inspired his vision for a national NHS.",
+          "context": "Growing up in a Welsh mining valley, Bevan had watched working-class miners pool pennies into the Tredegar Medical Aid Society, which inspired his vision for a national NHS. Exam Note (June 2025 Q4): Modern disease prevention also spans the 1956 Clean Air Act targeting deadly urban smog and widespread preventative drugs such as statins reducing heart disease.",
           "source_context": "Growing up in a Welsh mining valley, Bevan had watched working-class miners pool pennies into the Tredegar Medical Aid Society, which inspired his vision for a national NHS.",
           "teacher_notes": {
             "source_context": "Growing up in a Welsh mining valley, Bevan had watched working-class miners pool pennies into the Tredegar Medical Aid Society, which inspired his vision for a national NHS. **Class Discussion:** Did Bevan betray socialist principles by letting consultants keep private beds, or was compromise essential to save the NHS?",

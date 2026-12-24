@@ -2185,7 +2185,7 @@ export default {
           "question_type": "Reliability & Provenance",
           "question": "Why does Stalin frame Soviet control over Eastern Europe as defensive self-protection in Pravda, and what parts of Moscow’s 1946 takeover does this official reply leave unmentioned?",
           "model_answer": "Speaking in the Soviet Communist Party’s official newspaper, Stalin highlights the USSR’s colossal Second World War death toll to justify demanding \"loyal\" neighbouring governments as a security shield against future invasion. Yet this defensive framing omits how Soviet-backed security forces intimidated opposition parties, censored newspapers, and rigged elections across Poland, Romania, and Bulgaria.",
-          "context": "Because Pravda was the official state newspaper, Stalin’s words aimed both to rally Soviet citizens behind military vigilance and warn Western leaders off interfering in Eastern Europe.",
+          "context": "Because Pravda was the official state newspaper, Stalin’s words aimed both to rally Soviet citizens behind military vigilance and warn Western leaders off interfering in Eastern Europe. Exam Note: Pair George Kennan’s February 1946 Long Telegram with Soviet ambassador Nikolai Novikov’s September 1946 telegram warning Moscow that the USA sought global economic and military dominance — showing mutual suspicion on both sides.",
           "source_context": "Because Pravda was the official state newspaper, Stalin’s words aimed both to rally Soviet citizens behind military vigilance and warn Western leaders off interfering in Eastern Europe.",
           "teacher_notes": {
             "source_context": "Because Pravda was the official state newspaper, Stalin’s words aimed both to rally Soviet citizens behind military vigilance and warn Western leaders off interfering in Eastern Europe. **Class Discussion:** Why is Source A useful for understanding Soviet motives even though it ignores the rigged elections and arrests taking place in Poland and Romania?",
@@ -7197,6 +7197,66 @@ export default {
         "tariff_summary": "Q1 Source Inference (4m) • Q2 Utility of Sources B & C (12m) • Q3 Write an Account (8m) • Q4 Statement Essay (16m + 4 SPaG)",
         "questions": [
           {
+            "id": "aqa_cold_war_l5_q1_bridge",
+            "tariff": "4 marks",
+            "type": "aqa_source_know_4",
+            "question_type": "AQA Paper 1B Q1: Source Inference + Knowledge (4m)",
+            "marks": 4,
+            "spag_marks": 0,
+            "time_minutes": 5,
+            "paperCode": "AQA Paper 1B (8145/1B/C)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Past-Paper Bridge • Paper 1B Q1",
+            "provenance_pill": "★ High-Yield Forecast",
+            "question": "Q1. Source A supports friendship between Communist China and the Soviet Union. How do you know? Explain your answer using Source A and your contextual knowledge. [4 marks]",
+            "prompt": "Pick one or two concrete visual or written details from Source A and connect them directly to accurate Cold War knowledge.",
+            "examiner_tip": "June 2025 Q1 featured a 1950 Chinese poster of Mao and Stalin titled \"The flags of our friendship\". Link poster imagery straight to the 1949 victory and 1950 treaty.",
+            "source_stimuli": [
+              {
+                "label": "Source A",
+                "title": "Mao Zedong and Joseph Stalin Sino-Soviet Friendship Context (1950)",
+                "provenance": "Context bridge reflecting the June 2025 Q1 Chinese friendship poster theme.",
+                "type": "text",
+                "caption": "Mao Zedong and Joseph Stalin Sino-Soviet Friendship Context (1950)"
+              }
+            ],
+            "tips": [
+              "Combine one concrete source detail with precise contextual knowledge.",
+              "Keep it crisp and focused at 55–65 words."
+            ],
+            "model": "<p>Source A portrays friendship because it depicts Mao Zedong and Joseph Stalin united under shared communist banners celebrating cooperation. From my contextual knowledge, after Mao won the Chinese Civil War in October 1949, China and the USSR signed the February 1950 Treaty of Friendship promising mutual defence and Soviet aid, alarming the USA.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/4 Basic Inference",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 (Simple Comment)",
+                "verdict": "Level 1 (2/4) — Link a source detail directly to Cold War context.",
+                "text": "<p>Source A shows Mao and Stalin together smiling as friends, which means China and Russia were allies during the Cold War.</p>"
+              },
+              "tier_3m": {
+                "title": "3/4 Developed Point",
+                "score": "3 / 4 Marks",
+                "level": "Level 2 (Developed Explanation)",
+                "verdict": "Level 2 (3/4) — Good link; tighten exact historical detail.",
+                "text": "<p>Source A shows friendship by placing Mao and Stalin together as close communist allies. In 1950 China and the Soviet Union signed a friendship treaty after Mao won the civil war in 1949, promising to help each other against enemies.</p>"
+              },
+              "tier_4m": {
+                "title": "4/4 Full Marks",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 (Strong Integration)",
+                "verdict": "Level 2 (4/4) — Sharp source detail matched seamlessly to knowledge.",
+                "text": "<p>Source A portrays friendship because it depicts Mao Zedong and Joseph Stalin united under shared communist banners celebrating cooperation. From my contextual knowledge, after Mao won the Chinese Civil War in October 1949, China and the USSR signed the February 1950 Treaty of Friendship promising mutual defence and Soviet aid, alarming the USA.</p>"
+              }
+            },
+            "model_answer": "<p>Source A portrays friendship because it depicts Mao Zedong and Joseph Stalin united under shared communist banners celebrating cooperation. From my contextual knowledge, after Mao won the Chinese Civil War in October 1949, China and the USSR signed the February 1950 Treaty of Friendship promising mutual defence and Soviet aid, alarming the USA.</p>",
+            "scaffolding": {
+              "starters": [
+                "Source A shows this because...",
+                "From my own knowledge..."
+              ]
+            }
+          },
+          {
             "id": "aqa_cold_war_l5_q4",
             "tariff": "16 marks + 4 SPaG",
             "type": "aqa_essay_16_spag",
@@ -8597,6 +8657,66 @@ export default {
         "tariff_summary": "Q1 Source Inference (4m) • Q2 Utility of Sources B & C (12m) • Q3 Write an Account (8m) • Q4 Statement Essay (16m + 4 SPaG)",
         "questions": [
           {
+            "id": "aqa_cold_war_l6_q1_bridge",
+            "tariff": "4 marks",
+            "type": "aqa_source_know_4",
+            "question_type": "AQA Paper 1B Q1: Source Inference + Knowledge (4m)",
+            "marks": 4,
+            "spag_marks": 0,
+            "time_minutes": 5,
+            "paperCode": "AQA Paper 1B (8145/1B/C)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Past-Paper Bridge • Paper 1B Q1",
+            "provenance_pill": "★ High-Yield Forecast",
+            "question": "Q1. Source A is critical of growing US involvement in Vietnam. How do you know? Explain your answer using Source A and your contextual knowledge. [4 marks]",
+            "prompt": "Pick one or two concrete visual or written details from Source A and connect them directly to accurate Cold War knowledge.",
+            "examiner_tip": "Anchor visual criticism directly to Dien Bien Phu 1954, the Domino Theory, or opposition to Diem.",
+            "source_stimuli": [
+              {
+                "label": "Source A",
+                "title": "Escalation in Indochina and Vietnam (1954–1965)",
+                "provenance": "Context bridge on French defeat, Domino Theory, and US backing of South Vietnam.",
+                "type": "text",
+                "caption": "Escalation in Indochina and Vietnam (1954–1965)"
+              }
+            ],
+            "tips": [
+              "Combine one concrete source detail with precise contextual knowledge.",
+              "Keep it crisp and focused at 55–65 words."
+            ],
+            "model": "<p>Source A criticises US policy because it depicts America being dragged into an unwinnable jungle conflict alongside an unpopular South Vietnamese regime. From my contextual knowledge, following France’s 1954 defeat at Dien Bien Phu and the Geneva Accords, fears of the Domino Theory drove Presidents Eisenhower and Kennedy to back Ngo Dinh Diem against growing Vietcong resistance.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/4 Basic Inference",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 (Simple Comment)",
+                "verdict": "Level 1 (2/4) — Link a source detail directly to Cold War context.",
+                "text": "<p>Source A criticises American involvement because it shows US troops stuck in a difficult jungle war in Vietnam. This suggests US leaders were failing to beat communism quickly.</p>"
+              },
+              "tier_3m": {
+                "title": "3/4 Developed Point",
+                "score": "3 / 4 Marks",
+                "level": "Level 2 (Developed Explanation)",
+                "verdict": "Level 2 (3/4) — Good link; tighten exact historical detail.",
+                "text": "<p>Source A criticises the USA by showing soldiers trapped in Vietnam helping weak leaders. After France lost in 1954, US presidents feared the Domino Theory would spread communism across Asia, so they sent money and advisors to South Vietnam.</p>"
+              },
+              "tier_4m": {
+                "title": "4/4 Full Marks",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 (Strong Integration)",
+                "verdict": "Level 2 (4/4) — Sharp source detail matched seamlessly to knowledge.",
+                "text": "<p>Source A criticises US policy because it depicts America being dragged into an unwinnable jungle conflict alongside an unpopular South Vietnamese regime. From my contextual knowledge, following France’s 1954 defeat at Dien Bien Phu and the Geneva Accords, fears of the Domino Theory drove Presidents Eisenhower and Kennedy to back Ngo Dinh Diem against growing Vietcong resistance.</p>"
+              }
+            },
+            "model_answer": "<p>Source A criticises US policy because it depicts America being dragged into an unwinnable jungle conflict alongside an unpopular South Vietnamese regime. From my contextual knowledge, following France’s 1954 defeat at Dien Bien Phu and the Geneva Accords, fears of the Domino Theory drove Presidents Eisenhower and Kennedy to back Ngo Dinh Diem against growing Vietcong resistance.</p>",
+            "scaffolding": {
+              "starters": [
+                "Source A shows this because...",
+                "From my own knowledge..."
+              ]
+            }
+          },
+          {
             "id": "aqa_cold_war_l6_q3",
             "tariff": "8 marks",
             "type": "aqa_account_8",
@@ -9974,6 +10094,66 @@ export default {
         "tariff_summary": "Q1 Source Inference (4m) • Q2 Utility of Sources B & C (12m) • Q3 Write an Account (8m) • Q4 Statement Essay (16m + 4 SPaG)",
         "questions": [
           {
+            "id": "aqa_cold_war_l7_q1_bridge",
+            "tariff": "4 marks",
+            "type": "aqa_source_know_4",
+            "question_type": "AQA Paper 1B Q1: Source Inference + Knowledge (4m)",
+            "marks": 4,
+            "spag_marks": 0,
+            "time_minutes": 5,
+            "paperCode": "AQA Paper 1B (8145/1B/C)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Past-Paper Bridge • Paper 1B Q1",
+            "provenance_pill": "★ High-Yield Forecast",
+            "question": "Q1. Source A shows fear and rivalry in the Space Race. How do you know? Explain your answer using Source A and your contextual knowledge. [4 marks]",
+            "prompt": "Pick one or two concrete visual or written details from Source A and connect them directly to accurate Cold War knowledge.",
+            "examiner_tip": "June 2025 Q2 paired Eisenhower’s October 1957 Sputnik response with a 1963 Soviet poster celebrating Valentina Tereshkova.",
+            "source_stimuli": [
+              {
+                "label": "Source A",
+                "title": "President Eisenhower on Sputnik (October 1957)",
+                "provenance": "Context bridge reflecting the June 2025 Q2 Space Race theme.",
+                "type": "text",
+                "caption": "President Eisenhower on Sputnik (October 1957)"
+              }
+            ],
+            "tips": [
+              "Combine one concrete source detail with precise contextual knowledge.",
+              "Keep it crisp and focused at 55–65 words."
+            ],
+            "model": "<p>Source A reveals intense rivalry because US leaders publicly reassure anxious citizens that America can match Soviet rocket technology. From my contextual knowledge, when the USSR launched Sputnik in October 1957 — followed by Yuri Gagarin in 1961 and Valentina Tereshkova in 1963 — Americans feared Soviet nuclear missiles could also strike the USA, sparking massive funding for NASA.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/4 Basic Inference",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 (Simple Comment)",
+                "verdict": "Level 1 (2/4) — Link a source detail directly to Cold War context.",
+                "text": "<p>Source A shows rivalry because both the USA and the Soviet Union wanted to launch rockets first and prove their technology was stronger during the Space Race.</p>"
+              },
+              "tier_3m": {
+                "title": "3/4 Developed Point",
+                "score": "3 / 4 Marks",
+                "level": "Level 2 (Developed Explanation)",
+                "verdict": "Level 2 (3/4) — Good link; tighten exact historical detail.",
+                "text": "<p>Source A shows rivalry because Americans worried after the Soviet Union launched Sputnik into space in 1957. Many feared the same rockets could carry nuclear bombs, pushing the USA to build NASA and race to catch up.</p>"
+              },
+              "tier_4m": {
+                "title": "4/4 Full Marks",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 (Strong Integration)",
+                "verdict": "Level 2 (4/4) — Sharp source detail matched seamlessly to knowledge.",
+                "text": "<p>Source A reveals intense rivalry because US leaders publicly reassure anxious citizens that America can match Soviet rocket technology. From my contextual knowledge, when the USSR launched Sputnik in October 1957 — followed by Yuri Gagarin in 1961 and Valentina Tereshkova in 1963 — Americans feared Soviet nuclear missiles could also strike the USA, sparking massive funding for NASA.</p>"
+              }
+            },
+            "model_answer": "<p>Source A reveals intense rivalry because US leaders publicly reassure anxious citizens that America can match Soviet rocket technology. From my contextual knowledge, when the USSR launched Sputnik in October 1957 — followed by Yuri Gagarin in 1961 and Valentina Tereshkova in 1963 — Americans feared Soviet nuclear missiles could also strike the USA, sparking massive funding for NASA.</p>",
+            "scaffolding": {
+              "starters": [
+                "Source A shows this because...",
+                "From my own knowledge..."
+              ]
+            }
+          },
+          {
             "id": "aqa_cold_war_l7_q2",
             "tariff": "12 marks",
             "type": "aqa_utility_12",
@@ -10769,7 +10949,7 @@ export default {
           "question_type": "Thaw & Unintended Spark",
           "question": "How does Source A explain why Khrushchev’s speech accidentally triggered unrest in Hungary?",
           "model_answer": "By openly condemning Stalin’s brutal intolerance and purges, Khrushchev’s Secret Speech encouraged reformers in Hungary to believe Moscow would allow gentler, independent national policies—prompting protests that quickly spiralled beyond his control.",
-          "context": "Although delivered behind closed doors, copies leaked rapidly to Western newspapers and Eastern European capitals within weeks.",
+          "context": "Although delivered behind closed doors, copies leaked rapidly to Western newspapers and Eastern European capitals within weeks. Exam Note (June 2022 Q3): Track the full 1956 Hungarian sequence — harsh Stalinist dictator Mátyás Rákosi replaced by reformer Imre Nagy, Soviet tanks crushing Budapest after Nagy withdrew from the Warsaw Pact, and pro-Soviet János Kádár installed afterwards.",
           "source_context": "Although delivered behind closed doors, copies leaked rapidly to Western newspapers and Eastern European capitals within weeks.",
           "teacher_notes": {
             "source_context": "Although delivered behind closed doors, copies leaked rapidly to Western newspapers and Eastern European capitals within weeks. **Class Discussion:** Did Khrushchev intend for Eastern Europeans to rise up when he attacked Stalin in February 1956?",
@@ -16514,7 +16694,7 @@ export default {
           "question_type": "Soviet Human Rights",
           "question": "Look at the slogans on the Red Square banners and the KGB’s immediate reaction within three minutes: how did the Brezhnev regime treat peaceful dissent after the Prague Spring?",
           "model_answer": "Raising banners reading \"For Your Freedom and Ours\" in Moscow’s most heavily guarded square proved small circles of Soviet citizens were willing to risk everything in solidarity with Czechoslovakia. The speed and brutality of the arrest—plain-clothes agents shouting antisemitic abuse before locking sane protesters into psychiatric wards—exposes how ruthlessly Brezhnev’s KGB crushed dissent.",
-          "context": "Gorbanevskaya pushed her baby in a pram to Red Square alongside six friends; her underground newsletter Chronicle of Current Events tracked human rights abuses.",
+          "context": "Gorbanevskaya pushed her baby in a pram to Red Square alongside six friends; her underground newsletter Chronicle of Current Events tracked human rights abuses. Exam Note (June 2023 Q3): When explaining how tensions eased from the late 1960s, include the 1968 Nuclear Non-Proliferation Treaty (NPT), 1971 Ping-Pong Diplomacy opening US–China talks, Willy Brandt’s Ostpolitik, and the 1972 SALT I agreement.",
           "source_context": "Gorbanevskaya pushed her baby in a pram to Red Square alongside six friends; her underground newsletter Chronicle of Current Events tracked human rights abuses.",
           "teacher_notes": {
             "source_context": "Gorbanevskaya pushed her baby in a pram to Red Square alongside six friends; her underground newsletter Chronicle of Current Events tracked human rights abuses. **Class Discussion:** Why did Brezhnev’s regime lock sane critics like Gorbanevskaya into psychiatric hospitals instead of holding public trials?",

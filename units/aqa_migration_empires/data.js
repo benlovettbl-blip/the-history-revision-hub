@@ -440,37 +440,37 @@ const UNIT_DATA = {
         {
           "block_num": 1,
           "title": "Lindisfarne and the First Raids",
-          "text": "<p>In June 793, Scandinavian raiders struck the rich monastery of <strong>Lindisfarne</strong> on the Northumberland coast. Their clinker-built <strong>longships</strong> had shallow hulls that crossed the rough North Sea and slipped far up rivers. Raiders beached fast on sandbanks and vanished before local English lords could gather horsemen.</p><p>These early attacks targeted church silver, sacred books, and captives for slave markets. Rival Anglo-Saxon kingdoms like Northumbria and Mercia often fought each other instead of uniting. As a result, small Viking warbands hit coastal abbeys almost unopposed.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> In June 793, Viking raiders from Scandinavia struck the rich monastery of <strong>Lindisfarne</strong> on the Northumberland coast. Their clinker-built <strong>longships</strong> used shallow hulls to cross the rough North Sea and slip deep inland along rivers. Raiders beached rapidly on sandbanks and vanished before local English lords could muster horsemen to respond.</p><p><span class=\"para-ref\">[1.2]</span> These early attacks targeted church silver, sacred books, and terrified captives destined for distant <strong>slave markets</strong>. Rival kingdoms like Northumbria and Mercia lacked a shared fleet. They fought one another instead of uniting for defence. As a result, small Norse warbands plundered isolated coastal abbeys almost unopposed throughout the 790s.</p>",
           "image": "/images/aqa_migration_empires/l01_b1_lindisfarne_priory.jpg",
           "image_alt": "Red sandstone ruins of Lindisfarne Priory on Holy Island in Northumberland",
           "caption": "Lindisfarne Priory ruins on Holy Island, struck by Norse raiders in June 793.",
-          "content": "<p>In June 793, Scandinavian raiders struck the rich monastery of <strong>Lindisfarne</strong> on the Northumberland coast. Their clinker-built <strong>longships</strong> had shallow hulls that crossed the rough North Sea and slipped far up rivers. Raiders beached fast on sandbanks and vanished before local English lords could gather horsemen.</p><p>These early attacks targeted church silver, sacred books, and captives for slave markets. Rival Anglo-Saxon kingdoms like Northumbria and Mercia often fought each other instead of uniting. As a result, small Viking warbands hit coastal abbeys almost unopposed.</p>"
+          "content": "<p><span class=\"para-ref\">[1.1]</span> In June 793, Viking raiders from Scandinavia struck the rich monastery of <strong>Lindisfarne</strong> on the Northumberland coast. Their clinker-built <strong>longships</strong> used shallow hulls to cross the rough North Sea and slip deep inland along rivers. Raiders beached rapidly on sandbanks and vanished before local English lords could muster horsemen to respond.</p><p><span class=\"para-ref\">[1.2]</span> These early attacks targeted church silver, sacred books, and terrified captives destined for distant <strong>slave markets</strong>. Rival kingdoms like Northumbria and Mercia lacked a shared fleet. They fought one another instead of uniting for defence. As a result, small Norse warbands plundered isolated coastal abbeys almost unopposed throughout the 790s.</p>"
         },
         {
           "block_num": 2,
           "title": "Push and Pull Factors Behind Migration",
-          "text": "<p>Economic <strong>reasons for Viking invasions</strong> went far beyond simple greed for church gold. In Norway and western Denmark, rocky hillsides and thin soil left younger sons with no farms to inherit. Meanwhile, eastern England offered flat fertile land, weak kings, and busy river ports linked to European trade.</p><p>By 865, Norse strategy shifted from summer raids to permanent conquest. The <strong>Great Heathen Army</strong> landed with horses, families, and iron tools. They camped through winter and seized Northumbria, East Anglia, and eastern Mercia.</p>",
-          "content": "<p>Economic <strong>reasons for Viking invasions</strong> went far beyond simple greed for church gold. In Norway and western Denmark, rocky hillsides and thin soil left younger sons with no farms to inherit. Meanwhile, eastern England offered flat fertile land, weak kings, and busy river ports linked to European trade.</p><p>By 865, Norse strategy shifted from summer raids to permanent conquest. The <strong>Great Heathen Army</strong> landed with horses, families, and iron tools. They camped through winter and seized Northumbria, East Anglia, and eastern Mercia.</p>"
+          "text": "<p><span class=\"para-ref\">[2.1]</span> Economic <strong>reasons for Viking invasions</strong> went far beyond simple greed for monastic silver. In Norway and western Denmark, rocky hillsides and thin soil left younger sons with no farms to inherit. By contrast, eastern England offered flat fertile land, weak kings, and busy river ports linked to European trade.</p><p><span class=\"para-ref\">[2.2]</span> By 865, Norse strategy shifted decisively from summer raids to permanent conquest. The <strong>Great Heathen Army</strong> landed with horses, families, and iron tools ready to farm and settle permanently. They built fortified winter camps across eastern England and seized the rival kingdoms of Northumbria, East Anglia, and eastern Mercia.</p>",
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Economic <strong>reasons for Viking invasions</strong> went far beyond simple greed for monastic silver. In Norway and western Denmark, rocky hillsides and thin soil left younger sons with no farms to inherit. By contrast, eastern England offered flat fertile land, weak kings, and busy river ports linked to European trade.</p><p><span class=\"para-ref\">[2.2]</span> By 865, Norse strategy shifted decisively from summer raids to permanent conquest. The <strong>Great Heathen Army</strong> landed with horses, families, and iron tools ready to farm and settle permanently. They built fortified winter camps across eastern England and seized the rival kingdoms of Northumbria, East Anglia, and eastern Mercia.</p>"
         },
         {
           "block_num": 3,
           "title": "Alfred of Wessex and Edington",
-          "text": "<p>Only Wessex survived the first storm, yet in January 878 Danish leader <strong>Guthrum</strong> staged a surprise winter raid on Chippenham. Forced into the flooded Somerset marshes at Athelney, <strong>Alfred and Wessex</strong> stood close to defeat. Loyal local reeves secretly rallied militias across Wiltshire and Somerset.</p><p>At the <strong>Battle of Edington</strong> in May 878, Alfred’s shield wall broke Guthrum’s army and trapped his fort. Guthrum agreed to peace and accepted Christian baptism with Alfred as his sponsor.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Only Wessex survived that first onslaught, yet in January 878 Danish leader <strong>Guthrum</strong> staged a surprise winter attack on Chippenham. Forced into the flooded Somerset marshes at Athelney, <strong>Alfred the Great</strong> stood close to total defeat. Loyal local reeves secretly rallied peasant militias from Wiltshire, Hampshire, and Somerset.</p><p><span class=\"para-ref\">[3.2]</span> At the <strong>Battle of Edington</strong> in May 878, Alfred’s disciplined shield wall broke Guthrum’s army and besieged his camp. Trapped without supplies, Guthrum agreed to peace and accepted Christian baptism with Alfred as his sponsor. That victory preserved independent Wessex and secured the survival of <strong>Alfred and Wessex</strong> against Danish rule.</p>",
           "image": "/images/aqa_migration_empires/l01_b3_alfred_winchester.jpg",
           "image_alt": "Bronze statue of King Alfred the Great raising his sword in Winchester",
           "caption": "Bronze statue of King Alfred in Winchester, capital of the kingdom that held out against Danish invasion.",
-          "content": "<p>Only Wessex survived the first storm, yet in January 878 Danish leader <strong>Guthrum</strong> staged a surprise winter raid on Chippenham. Forced into the flooded Somerset marshes at Athelney, <strong>Alfred and Wessex</strong> stood close to defeat. Loyal local reeves secretly rallied militias across Wiltshire and Somerset.</p><p>At the <strong>Battle of Edington</strong> in May 878, Alfred’s shield wall broke Guthrum’s army and trapped his fort. Guthrum agreed to peace and accepted Christian baptism with Alfred as his sponsor.</p>"
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Only Wessex survived that first onslaught, yet in January 878 Danish leader <strong>Guthrum</strong> staged a surprise winter attack on Chippenham. Forced into the flooded Somerset marshes at Athelney, <strong>Alfred the Great</strong> stood close to total defeat. Loyal local reeves secretly rallied peasant militias from Wiltshire, Hampshire, and Somerset.</p><p><span class=\"para-ref\">[3.2]</span> At the <strong>Battle of Edington</strong> in May 878, Alfred’s disciplined shield wall broke Guthrum’s army and besieged his camp. Trapped without supplies, Guthrum agreed to peace and accepted Christian baptism with Alfred as his sponsor. That victory preserved independent Wessex and secured the survival of <strong>Alfred and Wessex</strong> against Danish rule.</p>"
         },
         {
           "block_num": 4,
           "title": "Creating the Danelaw Frontier",
-          "text": "<p>The <strong>creation of the Danelaw</strong> split England along <strong>Watling Street</strong> from London toward Chester. North and east of that line, Danish laws, Norse place-names ending in -by and -thorpe, and open courts called <strong>things</strong> reshaped village life across Yorkshire and Lincolnshire.</p><p>South of the frontier, Alfred protected Wessex by building walled market towns called <strong>burhs</strong>. No village lay more than twenty miles from safety. He rotated half his army on active guard, built taller warships, and translated Latin books into Old English.</p>",
-          "content": "<p>The <strong>creation of the Danelaw</strong> split England along <strong>Watling Street</strong> from London toward Chester. North and east of that line, Danish laws, Norse place-names ending in -by and -thorpe, and open courts called <strong>things</strong> reshaped village life across Yorkshire and Lincolnshire.</p><p>South of the frontier, Alfred protected Wessex by building walled market towns called <strong>burhs</strong>. No village lay more than twenty miles from safety. He rotated half his army on active guard, built taller warships, and translated Latin books into Old English.</p>"
+          "text": "<p><span class=\"para-ref\">[4.1]</span> The <strong>creation of the Danelaw</strong> under Alfred’s treaties divided England along the old Roman road of <strong>Watling Street</strong>, running from London toward Chester. East of that line, Danish laws, Norse place-names ending in -by and -thorpe, and open courts called things reshaped village life. Yorkshire and Lincolnshire blended Anglo-Saxon and Danish farming customs.</p><p><span class=\"para-ref\">[4.2]</span> South of the frontier, Alfred defended Wessex by building walled market towns called <strong>burhs</strong> within twenty miles of every village. He rotated half his army on active guard and built taller warships to stop raids. He also ordered Old English translations of Latin books to restore learning.</p>",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> The <strong>creation of the Danelaw</strong> under Alfred’s treaties divided England along the old Roman road of <strong>Watling Street</strong>, running from London toward Chester. East of that line, Danish laws, Norse place-names ending in -by and -thorpe, and open courts called things reshaped village life. Yorkshire and Lincolnshire blended Anglo-Saxon and Danish farming customs.</p><p><span class=\"para-ref\">[4.2]</span> South of the frontier, Alfred defended Wessex by building walled market towns called <strong>burhs</strong> within twenty miles of every village. He rotated half his army on active guard and built taller warships to stop raids. He also ordered Old English translations of Latin books to restore learning.</p>"
         },
         {
           "block_num": 5,
           "title": "Jorvik Trade and English Merger",
-          "text": "<p>Norse settlers soon turned <strong>Jorvik</strong> (modern York) into one of northern Europe’s busiest trading towns. Workshops along Coppergate held comb-makers, amber jewellers, and minters working beside Anglo-Saxon neighbours. Merchants traded wool and furs across the North Sea toward Baghdad and Byzantium.</p><p>Later Wessex rulers, including Edward the Elder and his sister Æthelflæd, steadily won back Danelaw towns with new twin forts. When York drove out ruler Eric Bloodaxe in 954, Norse and Anglo-Saxon peoples merged permanently into one English realm.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Norse settlers soon turned <strong>Jorvik</strong>, modern York, into one of northern Europe’s busiest trading towns. Excavated workshops along Coppergate reveal comb-makers, amber jewellers, and minters working beside Anglo-Saxon neighbours. Merchants shipped English wool and northern furs across the North Sea toward wealthy markets in Baghdad and Byzantium.</p><p><span class=\"para-ref\">[5.2]</span> Later Wessex rulers continued Alfred’s campaign to unite England after his death. His son <strong>Edward the Elder</strong> and daughter Æthelflæd recaptured Danelaw towns using twin riverside forts along strategic waterways. When York expelled Viking king <strong>Eric Bloodaxe</strong> in 954, Norse and Anglo-Saxon peoples merged permanently into one united English realm.</p>",
           "image": "/images/aqa_migration_empires/l01_b5_ribe_viking_woodshop.jpg",
           "image_alt": "Reconstructed Viking-age timber craft workshop and plank street reflecting Jorvik Coppergate",
           "caption": "Reconstructed Norse timber workshop showing urban craft and trade like Jorvik’s Coppergate.",
@@ -507,9 +507,9 @@ const UNIT_DATA = {
               }
             ],
             "discussion_prompt": "Class Discussion: Did hunger for land or English political weakness pull Vikings to settle?",
-            "prose_hash": "e47ebeebd832"
+            "prose_hash": "538d3b795e7e"
           },
-          "content": "<p>Norse settlers soon turned <strong>Jorvik</strong> (modern York) into one of northern Europe’s busiest trading towns. Workshops along Coppergate held comb-makers, amber jewellers, and minters working beside Anglo-Saxon neighbours. Merchants traded wool and furs across the North Sea toward Baghdad and Byzantium.</p><p>Later Wessex rulers, including Edward the Elder and his sister Æthelflæd, steadily won back Danelaw towns with new twin forts. When York drove out ruler Eric Bloodaxe in 954, Norse and Anglo-Saxon peoples merged permanently into one English realm.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Norse settlers soon turned <strong>Jorvik</strong>, modern York, into one of northern Europe’s busiest trading towns. Excavated workshops along Coppergate reveal comb-makers, amber jewellers, and minters working beside Anglo-Saxon neighbours. Merchants shipped English wool and northern furs across the North Sea toward wealthy markets in Baghdad and Byzantium.</p><p><span class=\"para-ref\">[5.2]</span> Later Wessex rulers continued Alfred’s campaign to unite England after his death. His son <strong>Edward the Elder</strong> and daughter Æthelflæd recaptured Danelaw towns using twin riverside forts along strategic waterways. When York expelled Viking king <strong>Eric Bloodaxe</strong> in 954, Norse and Anglo-Saxon peoples merged permanently into one united English realm.</p>"
         }
       ],
       "workbook_stages": [
@@ -523,7 +523,7 @@ const UNIT_DATA = {
             "Shallow-hulled longships",
             "Divided English kingdoms"
           ],
-          "prose_hash": "852e44280b",
+          "prose_hash": "2fd9523141",
           "step": 1,
           "heading": "Why could early Viking raiders strike Lindisfarne (793) almost unopposed?"
         },
@@ -537,7 +537,7 @@ const UNIT_DATA = {
             "Fertile eastern plains",
             "865 winter camps & conquest"
           ],
-          "prose_hash": "97c9b87ab7",
+          "prose_hash": "6a8f7bcdaf",
           "step": 2,
           "heading": "What pushed Norse settlers to launch the 865 Great Heathen Army invasion?"
         },
@@ -551,7 +551,7 @@ const UNIT_DATA = {
             "Edington victory",
             "Guthrum peace & baptism"
           ],
-          "prose_hash": "40f5b359d0",
+          "prose_hash": "d78d10b722",
           "step": 3,
           "heading": "How did Alfred of Wessex turn defeat around at Edington (878)?"
         },
@@ -565,7 +565,7 @@ const UNIT_DATA = {
             "Norse law and place-names",
             "Network of walled burhs"
           ],
-          "prose_hash": "108c2fadc1",
+          "prose_hash": "66c737e202",
           "step": 4,
           "heading": "How did the Danelaw and Alfred’s burh system reshape England?"
         },
@@ -579,7 +579,7 @@ const UNIT_DATA = {
             "North Sea commerce",
             "954 Danelaw merged"
           ],
-          "prose_hash": "50d2fdf53d",
+          "prose_hash": "e97fa864b9",
           "step": 5,
           "heading": "How did Jorvik trade and Wessex kings bind settlers into England?"
         }
@@ -596,7 +596,7 @@ const UNIT_DATA = {
               "Shallow-hulled longships",
               "Divided English kingdoms"
             ],
-            "prose_hash": "852e44280b",
+            "prose_hash": "2fd9523141",
             "step": 1
           },
           {
@@ -609,7 +609,7 @@ const UNIT_DATA = {
               "Fertile eastern plains",
               "865 winter camps & conquest"
             ],
-            "prose_hash": "97c9b87ab7",
+            "prose_hash": "6a8f7bcdaf",
             "step": 2
           },
           {
@@ -622,7 +622,7 @@ const UNIT_DATA = {
               "Edington victory",
               "Guthrum peace & baptism"
             ],
-            "prose_hash": "40f5b359d0",
+            "prose_hash": "d78d10b722",
             "step": 3
           },
           {
@@ -635,7 +635,7 @@ const UNIT_DATA = {
               "Norse law and place-names",
               "Network of walled burhs"
             ],
-            "prose_hash": "108c2fadc1",
+            "prose_hash": "66c737e202",
             "step": 4
           },
           {
@@ -648,7 +648,7 @@ const UNIT_DATA = {
               "North Sea commerce",
               "954 Danelaw merged"
             ],
-            "prose_hash": "50d2fdf53d",
+            "prose_hash": "e97fa864b9",
             "step": 5
           }
         ]
@@ -686,7 +686,7 @@ const UNIT_DATA = {
           }
         ],
         "discussion_prompt": "Class Discussion: Did hunger for land or English political weakness pull Vikings to settle?",
-        "prose_hash": "cae29b8865"
+        "prose_hash": "e97fa864b9e9"
       },
       "vocab": [
         {
@@ -976,13 +976,13 @@ const UNIT_DATA = {
           "q": "Why could Viking longships strike deep inland along English rivers?",
           "a": "Shallow hulls crossed seas and beached fast on riverbanks",
           "options": [
-            "Shallow hulls crossed seas and beached fast on riverbanks",
+            "Shallow hulls crossed the North Sea and slipped inland along rivers",
             "They used iron steam paddles",
             "Kings hired them to guard bridges",
             "They followed Roman stone roads"
           ],
           "explanation": "Clinker-built shallow hulls let Vikings sail up rivers and strike before lords reacted.",
-          "answer": "Shallow hulls crossed seas and beached fast on riverbanks"
+          "answer": "Shallow hulls crossed the North Sea and slipped inland along rivers"
         },
         {
           "stage": 1,
@@ -1778,38 +1778,38 @@ const UNIT_DATA = {
         {
           "block_num": 1,
           "title": "Danegeld and the North Sea Empire",
-          "text": "<p>Fresh Danish raids in the 990s exposed King Æthelred II’s weakness. England paid crushing silver tribute called <strong>Danegeld</strong>. After England ordered the bloody St Brice’s Day massacre of Danes in 1002, Danish king Sweyn Forkbeard invaded. His son <strong>King Cnut</strong> then won the throne in 1016.</p><p>Ruling England, Denmark, and Norway from 1016 to 1035, Cnut forged a powerful <strong>North Sea Empire</strong>. He dismissed paid fleets, kept English earls and courts intact, and guarded northern sea lanes that enriched London and York merchants.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> Renewed Danish raids in the 990s exposed King Æthelred II’s military weakness. England paid crushing silver tribute known as <strong>Danegeld</strong> to buy fragile truces. After Æthelred ordered the bloody St Brice’s Day massacre of Danes in 1002, Danish king Sweyn Forkbeard invaded. His son <strong>King Cnut</strong> then won the English throne in 1016.</p><p><span class=\"para-ref\">[1.2]</span> Ruling England, Denmark, and Norway from 1016 to 1035, Cnut forged a powerful <strong>North Sea Empire</strong>. He dismissed costly paid fleets, kept English earls and shire courts intact, and issued fair laws. Safe northern sea lanes steadily enriched thriving trading towns such as London and York.</p>",
           "image": "/images/aqa_migration_empires/l02_b1_cnut_emma_liber_vitae.jpg",
           "image_alt": "Illuminated manuscript showing King Cnut and Queen Emma presenting a golden cross to Winchester Minster",
           "caption": "Liber Vitae (c1031): Danish King Cnut and Queen Emma of Normandy gifting a gold cross at Winchester.",
-          "content": "<p>Fresh Danish raids in the 990s exposed King Æthelred II’s weakness. England paid crushing silver tribute called <strong>Danegeld</strong>. After England ordered the bloody St Brice’s Day massacre of Danes in 1002, Danish king Sweyn Forkbeard invaded. His son <strong>King Cnut</strong> then won the throne in 1016.</p><p>Ruling England, Denmark, and Norway from 1016 to 1035, Cnut forged a powerful <strong>North Sea Empire</strong>. He dismissed paid fleets, kept English earls and courts intact, and guarded northern sea lanes that enriched London and York merchants.</p>"
+          "content": "<p><span class=\"para-ref\">[1.1]</span> Renewed Danish raids in the 990s exposed King Æthelred II’s military weakness. England paid crushing silver tribute known as <strong>Danegeld</strong> to buy fragile truces. After Æthelred ordered the bloody St Brice’s Day massacre of Danes in 1002, Danish king Sweyn Forkbeard invaded. His son <strong>King Cnut</strong> then won the English throne in 1016.</p><p><span class=\"para-ref\">[1.2]</span> Ruling England, Denmark, and Norway from 1016 to 1035, Cnut forged a powerful <strong>North Sea Empire</strong>. He dismissed costly paid fleets, kept English earls and shire courts intact, and issued fair laws. Safe northern sea lanes steadily enriched thriving trading towns such as London and York.</p>"
         },
         {
           "block_num": 2,
           "title": "Emma of Normandy’s Diplomatic Power",
-          "text": "<p>Central to Cnut’s rule was <strong>Emma of Normandy</strong>, daughter of a Norman duke whose Viking kin had settled northern France. Married first to Æthelred II in 1002 and then to Cnut in 1017, Emma bridged Danish and Norman power. Her steady hand protected peace in England while keeping ties back to Rouen.</p><p>She funded bishops, backed Winchester abbeys, and kept her sons Harthacnut and <strong>Edward the Confessor</strong> close to the crown. When Cnut’s line ended in 1042, Edward returned from Norman exile with French-speaking friends, sowing future French ambitions.</p>",
-          "content": "<p>Central to Cnut’s rule was <strong>Emma of Normandy</strong>, daughter of a Norman duke whose Viking kin had settled northern France. Married first to Æthelred II in 1002 and then to Cnut in 1017, Emma bridged Danish and Norman power. Her steady hand protected peace in England while keeping ties back to Rouen.</p><p>She funded bishops, backed Winchester abbeys, and kept her sons Harthacnut and <strong>Edward the Confessor</strong> close to the crown. When Cnut’s line ended in 1042, Edward returned from Norman exile with French-speaking friends, sowing future French ambitions.</p>"
+          "text": "<p><span class=\"para-ref\">[2.1]</span> Central to Cnut’s rule was <strong>Emma of Normandy</strong>, daughter of a Norman duke whose Viking kin had settled northern France. Married to Æthelred II in 1002 and then to Cnut in 1017, Emma bridged Danish and Norman power. Her steady diplomacy kept peace across England while preserving vital ties back to Rouen.</p><p><span class=\"para-ref\">[2.2]</span> Emma funded bishops, backed Winchester abbeys, and kept her sons Harthacnut and <strong>Edward the Confessor</strong> close to royal power. When Cnut’s line collapsed in 1042, Edward returned from long Norman exile with French-speaking friends. His royal court quietly planted future Norman claims upon the English crown.</p>",
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Central to Cnut’s rule was <strong>Emma of Normandy</strong>, daughter of a Norman duke whose Viking kin had settled northern France. Married to Æthelred II in 1002 and then to Cnut in 1017, Emma bridged Danish and Norman power. Her steady diplomacy kept peace across England while preserving vital ties back to Rouen.</p><p><span class=\"para-ref\">[2.2]</span> Emma funded bishops, backed Winchester abbeys, and kept her sons Harthacnut and <strong>Edward the Confessor</strong> close to royal power. When Cnut’s line collapsed in 1042, Edward returned from long Norman exile with French-speaking friends. His royal court quietly planted future Norman claims upon the English crown.</p>"
         },
         {
           "block_num": 3,
           "title": "The 1066 Cross-Channel Invasion",
-          "text": "<p>Edward the Confessor died childless in January 1066, triggering twin invasions across opposite seas. Earl Harold Godwinson claimed the crown first. In September, Harold marched north and shattered Norwegian king Harald Hardrada at <strong>Stamford Bridge</strong>, ending Scandinavian threats to England for good.</p><p>Tired troops then rushed south to face Duke William of Normandy, who claimed papal support and Emma’s blood ties. At the <strong>Battle of Hastings</strong> on 14 October 1066, Norman cavalry and archers broke the shield wall after Harold fell.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Edward the Confessor died childless in January 1066, triggering twin invasions across opposite seas. Earl Harold Godwinson seized the crown first. In September, Harold marched north and shattered Norwegian king Harald Hardrada at <strong>Stamford Bridge</strong>. That victory ended Scandinavian ambitions to conquer England permanently.</p><p><span class=\"para-ref\">[3.2]</span> Tired troops then hurried south from Yorkshire to face Duke William of Normandy, who claimed papal support and Emma’s blood ties. At the <strong>Battle of Hastings</strong> on 14 October 1066, Norman cavalry, archers, and disciplined feigned retreats broke the shield wall. After Harold fell, England’s political compass swung decisively toward Normandy and France.</p>",
           "image": "/images/aqa_migration_empires/l02_b3_bayeux_norman_fleet.jpg",
           "image_alt": "Bayeux Tapestry scene depicting Norman shipwrights felling trees and building Duke William’s invasion fleet",
           "caption": "Bayeux Tapestry scene showing Norman carpenters building Duke William’s timber invasion fleet.",
-          "content": "<p>Edward the Confessor died childless in January 1066, triggering twin invasions across opposite seas. Earl Harold Godwinson claimed the crown first. In September, Harold marched north and shattered Norwegian king Harald Hardrada at <strong>Stamford Bridge</strong>, ending Scandinavian threats to England for good.</p><p>Tired troops then rushed south to face Duke William of Normandy, who claimed papal support and Emma’s blood ties. At the <strong>Battle of Hastings</strong> on 14 October 1066, Norman cavalry and archers broke the shield wall after Harold fell.</p>"
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Edward the Confessor died childless in January 1066, triggering twin invasions across opposite seas. Earl Harold Godwinson seized the crown first. In September, Harold marched north and shattered Norwegian king Harald Hardrada at <strong>Stamford Bridge</strong>. That victory ended Scandinavian ambitions to conquer England permanently.</p><p><span class=\"para-ref\">[3.2]</span> Tired troops then hurried south from Yorkshire to face Duke William of Normandy, who claimed papal support and Emma’s blood ties. At the <strong>Battle of Hastings</strong> on 14 October 1066, Norman cavalry, archers, and disciplined feigned retreats broke the shield wall. After Harold fell, England’s political compass swung decisively toward Normandy and France.</p>"
         },
         {
           "block_num": 4,
           "title": "Establishing a Norman Kingdom",
-          "text": "<p>Revolts flared across Exeter and Northumbria, so William crushed northern counties in the brutal <strong>Harrying of the North</strong> (1069–70). Soldiers burned crops and homes across Yorkshire. Within twenty years, nearly every Anglo-Saxon noble lost land to 200 <strong>Norman Kingdom</strong> barons holding estates on both banks of the Channel.</p><p>This cross-Channel nobility forged a tight <strong>relationship between England and France</strong>. Over 500 timber motte-and-bailey castles pinned down rebel shires, while French became the language of royal courts, judges, and new stone churches.</p>",
-          "content": "<p>Revolts flared across Exeter and Northumbria, so William crushed northern counties in the brutal <strong>Harrying of the North</strong> (1069–70). Soldiers burned crops and homes across Yorkshire. Within twenty years, nearly every Anglo-Saxon noble lost land to 200 <strong>Norman Kingdom</strong> barons holding estates on both banks of the Channel.</p><p>This cross-Channel nobility forged a tight <strong>relationship between England and France</strong>. Over 500 timber motte-and-bailey castles pinned down rebel shires, while French became the language of royal courts, judges, and new stone churches.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Revolts flared across Exeter and Northumbria, so William crushed northern counties in the brutal <strong>Harrying of the North</strong> during 1069–70. His soldiers burned crops, livestock, and homes across Yorkshire, causing devastating famine. Within twenty years, nearly every Anglo-Saxon lord lost land to roughly 200 <strong>Norman Kingdom</strong> barons holding estates on both banks of the Channel.</p><p><span class=\"para-ref\">[4.2]</span> This cross-Channel nobility forged a tight <strong>relationship between England and France</strong>. Over 500 timber motte-and-bailey castles pinned down rebellious shires across the country. Meanwhile, Norman French replaced Old English as the working language of royal courts, judges, and grand new stone cathedrals.</p>",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Revolts flared across Exeter and Northumbria, so William crushed northern counties in the brutal <strong>Harrying of the North</strong> during 1069–70. His soldiers burned crops, livestock, and homes across Yorkshire, causing devastating famine. Within twenty years, nearly every Anglo-Saxon lord lost land to roughly 200 <strong>Norman Kingdom</strong> barons holding estates on both banks of the Channel.</p><p><span class=\"para-ref\">[4.2]</span> This cross-Channel nobility forged a tight <strong>relationship between England and France</strong>. Over 500 timber motte-and-bailey castles pinned down rebellious shires across the country. Meanwhile, Norman French replaced Old English as the working language of royal courts, judges, and grand new stone cathedrals.</p>",
           "pair_bridge": "Monastic Anglo-Norman identity vs York fortress control"
         },
         {
           "block_num": 5,
           "title": "Domesday Survey and Jewish Migration",
-          "text": "<p>In 1086 William ordered the <strong>Domesday Book</strong> to count every farm, plough team, and village tax value. Along with Norman knights, French monks, Flemish weavers, and <strong>Jewish merchants from Rouen</strong> migrated to England to finance royal castles and town markets under Crown protection.</p><p>English society had turned away from Scandinavia toward mainland Europe. For four hundred years, English kings spoke French, held rich provinces in France, and treated Paris as rival and home.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> In 1086 William commissioned the <strong>Domesday Book</strong> to count every farm, plough team, and village tax value across England. Alongside Norman knights, French monks, Flemish weavers, and <strong>Jewish merchants from Rouen</strong> migrated across the Channel. Under royal Crown protection, Jewish financiers funded castle building and stimulated busy urban markets.</p><p><span class=\"para-ref\">[5.2]</span> By William’s death in 1087, English society had turned decisively away from Scandinavia toward <strong>mainland Europe</strong>. For the next four hundred years, English kings spoke French at court and ruled wealthy provinces across France. They treated Paris simultaneously as bitter political rival, military battleground, and familiar cultural homeland.</p>",
           "image": "/images/aqa_migration_empires/l02_b5_white_tower_london.jpg",
           "image_alt": "The stone White Tower of London rising beside the River Thames",
           "caption": "The White Tower in London, built in Normandy stone to guard royal rule and new immigrant quarters.",
@@ -1846,9 +1846,9 @@ const UNIT_DATA = {
             ],
             "outcome": "Between 1016 and 1066, England switched abruptly from a Scandinavian empire to an Anglo-Norman realm tied to France.",
             "discussion_prompt": "Class Discussion: Did King Cnut or William the Conqueror change ordinary English life more deeply?",
-            "prose_hash": "9991e4335db4"
+            "prose_hash": "e5b83419b221"
           },
-          "content": "<p>In 1086 William ordered the <strong>Domesday Book</strong> to count every farm, plough team, and village tax value. Along with Norman knights, French monks, Flemish weavers, and <strong>Jewish merchants from Rouen</strong> migrated to England to finance royal castles and town markets under Crown protection.</p><p>English society had turned away from Scandinavia toward mainland Europe. For four hundred years, English kings spoke French, held rich provinces in France, and treated Paris as rival and home.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> In 1086 William commissioned the <strong>Domesday Book</strong> to count every farm, plough team, and village tax value across England. Alongside Norman knights, French monks, Flemish weavers, and <strong>Jewish merchants from Rouen</strong> migrated across the Channel. Under royal Crown protection, Jewish financiers funded castle building and stimulated busy urban markets.</p><p><span class=\"para-ref\">[5.2]</span> By William’s death in 1087, English society had turned decisively away from Scandinavia toward <strong>mainland Europe</strong>. For the next four hundred years, English kings spoke French at court and ruled wealthy provinces across France. They treated Paris simultaneously as bitter political rival, military battleground, and familiar cultural homeland.</p>"
         }
       ],
       "workbook_stages": [
@@ -1862,7 +1862,7 @@ const UNIT_DATA = {
             "England, Denmark & Norway",
             "Kept English earls & courts"
           ],
-          "prose_hash": "66a0cd9a22",
+          "prose_hash": "a9b597af2d",
           "step": 1,
           "heading": "How did King Cnut rule England inside his North Sea Empire (1016–1035)?"
         },
@@ -1876,7 +1876,7 @@ const UNIT_DATA = {
             "Winchester church patron",
             "Edward’s French allies"
           ],
-          "prose_hash": "2e52843ad0",
+          "prose_hash": "b044310f0b",
           "step": 2,
           "heading": "Why was Emma of Normandy key between Danish and Norman worlds?"
         },
@@ -1890,7 +1890,7 @@ const UNIT_DATA = {
             "William invades October 1066",
             "Hastings breaks shield wall"
           ],
-          "prose_hash": "22bbfce921",
+          "prose_hash": "d1c5745eef",
           "step": 3,
           "heading": "How did 1066 turn England away from Scandinavia toward Normandy?"
         },
@@ -1904,7 +1904,7 @@ const UNIT_DATA = {
             "200 Anglo-Norman barons",
             "French language & castles"
           ],
-          "prose_hash": "7dbe98048e",
+          "prose_hash": "e0c10f9fa9",
           "step": 4,
           "heading": "How did Norman castles and barons reshape England and France?"
         },
@@ -1918,7 +1918,7 @@ const UNIT_DATA = {
             "Rouen Jewish financiers",
             "Four centuries tied to France"
           ],
-          "prose_hash": "4963b5c09b",
+          "prose_hash": "7ccde655b5",
           "step": 5,
           "heading": "What changes did Domesday (1086) and Rouen migrants bring to towns?"
         }
@@ -1935,7 +1935,7 @@ const UNIT_DATA = {
               "England, Denmark & Norway",
               "Kept English earls & courts"
             ],
-            "prose_hash": "66a0cd9a22",
+            "prose_hash": "a9b597af2d",
             "step": 1
           },
           {
@@ -1948,7 +1948,7 @@ const UNIT_DATA = {
               "Winchester church patron",
               "Edward’s French allies"
             ],
-            "prose_hash": "2e52843ad0",
+            "prose_hash": "b044310f0b",
             "step": 2
           },
           {
@@ -1961,7 +1961,7 @@ const UNIT_DATA = {
               "William invades October 1066",
               "Hastings breaks shield wall"
             ],
-            "prose_hash": "22bbfce921",
+            "prose_hash": "d1c5745eef",
             "step": 3
           },
           {
@@ -1974,7 +1974,7 @@ const UNIT_DATA = {
               "200 Anglo-Norman barons",
               "French language & castles"
             ],
-            "prose_hash": "7dbe98048e",
+            "prose_hash": "e0c10f9fa9",
             "step": 4
           },
           {
@@ -1987,7 +1987,7 @@ const UNIT_DATA = {
               "Rouen Jewish financiers",
               "Four centuries tied to France"
             ],
-            "prose_hash": "4963b5c09b",
+            "prose_hash": "7ccde655b5",
             "step": 5
           }
         ]
@@ -2025,7 +2025,7 @@ const UNIT_DATA = {
         ],
         "outcome": "Between 1016 and 1066, England switched abruptly from a Scandinavian empire to an Anglo-Norman realm tied to France.",
         "discussion_prompt": "Class Discussion: Did King Cnut or William the Conqueror change ordinary English life more deeply?",
-        "prose_hash": "56772a8a27"
+        "prose_hash": "7ccde655b5b0"
       },
       "vocab": [
         {
@@ -2222,7 +2222,7 @@ const UNIT_DATA = {
           {
             "stage": 1,
             "question": "Why could Viking longships strike deep inland along English rivers?",
-            "answer": "Shallow hulls crossed seas and beached fast on riverbanks",
+            "answer": "Shallow hulls crossed the North Sea and slipped inland along rivers",
             "explanation": "Clinker-built shallow hulls let Vikings sail up rivers and strike before lords reacted."
           },
           {
@@ -2394,13 +2394,13 @@ const UNIT_DATA = {
           "q": "How did Stamford Bridge help William win at Hastings three weeks later?",
           "a": "Harold’s tired troops had to rush south immediately after battle",
           "options": [
-            "Harold’s tired troops had to rush south immediately after battle",
+            "Tired troops hurried south from Yorkshire right after Stamford Bridge",
             "Hardrada helped William at Hastings",
             "English archers sailed home",
             "Normandy paid Danegeld"
           ],
           "explanation": "Two forced marches and bloody fighting left Harold’s army exhausted before Hastings.",
-          "answer": "Harold’s tired troops had to rush south immediately after battle"
+          "answer": "Tired troops hurried south from Yorkshire right after Stamford Bridge"
         },
         {
           "stage": 4,
@@ -2450,13 +2450,13 @@ const UNIT_DATA = {
           "q": "Why did cross-Channel barons bind England and France into rivalry?",
           "a": "Nobles and kings held estates on both banks of the Channel",
           "options": [
-            "Nobles and kings held estates on both banks of the Channel",
+            "Norman barons holding estates on both banks of the Channel",
             "Normandy stopped exporting stone",
             "Paris became England’s capital",
             "Vikings seized Calais"
           ],
           "explanation": "Sharing lands across England and northern France created constant cross-Channel disputes.",
-          "answer": "Nobles and kings held estates on both banks of the Channel"
+          "answer": "Norman barons holding estates on both banks of the Channel"
         },
         {
           "stage": 5,
@@ -3051,37 +3051,37 @@ const UNIT_DATA = {
         {
           "block_num": 1,
           "title": "Henry II and the Angevin Superpower",
-          "text": "<p>In 1154, Count Henry of Anjou inherited England as King <strong>Henry II</strong>, forging the huge <strong>Angevin Empire</strong>. His 1152 marriage to <strong>Eleanor of Aquitaine</strong> added wealthy southern lands from Gascony and Poitou to Bordeaux. As a result, England’s king ruled more French soil than France’s monarch.</p><p>Yet this empire was never a single modern country. Henry’s <strong>relationship between England and France</strong> stayed awkward because he ruled England outright while kneeling as a feudal vassal to France’s king for Normandy, Anjou, and Aquitaine.</p>",
-          "content": "<p>In 1154, Count Henry of Anjou inherited England as King <strong>Henry II</strong>, forging the huge <strong>Angevin Empire</strong>. His 1152 marriage to <strong>Eleanor of Aquitaine</strong> added wealthy southern lands from Gascony and Poitou to Bordeaux. As a result, England’s king ruled more French soil than France’s monarch.</p><p>Yet this empire was never a single modern country. Henry’s <strong>relationship between England and France</strong> stayed awkward because he ruled England outright while kneeling as a feudal vassal to France’s king for Normandy, Anjou, and Aquitaine.</p>"
+          "text": "<p><span class=\"para-ref\">[1.1]</span> In 1154, Count Henry of Anjou inherited England as King <strong>Henry II</strong>, assembling the vast <strong>Angevin Empire</strong>. His 1152 marriage to <strong>Eleanor of Aquitaine</strong> added wealthy southern lands stretching from Gascony and Poitou to Bordeaux. Ruling from northern England down to the Pyrenees, Henry held far more French territory than France’s monarch.</p><p><span class=\"para-ref\">[1.2]</span> Yet this sprawl of provinces was never a single united nation. The <strong>relationship between England and France</strong> remained deeply awkward in feudal law. Henry ruled England outright as an independent king, yet knelt as a feudal vassal to France’s monarch for Normandy, Anjou, and Aquitaine.</p>",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> In 1154, Count Henry of Anjou inherited England as King <strong>Henry II</strong>, assembling the vast <strong>Angevin Empire</strong>. His 1152 marriage to <strong>Eleanor of Aquitaine</strong> added wealthy southern lands stretching from Gascony and Poitou to Bordeaux. Ruling from northern England down to the Pyrenees, Henry held far more French territory than France’s monarch.</p><p><span class=\"para-ref\">[1.2]</span> Yet this sprawl of provinces was never a single united nation. The <strong>relationship between England and France</strong> remained deeply awkward in feudal law. Henry ruled England outright as an independent king, yet knelt as a feudal vassal to France’s monarch for Normandy, Anjou, and Aquitaine.</p>"
         },
         {
           "block_num": 2,
           "title": "Feudal Empire and Wine Trade",
-          "text": "<p>Henry II crossed the Channel dozens of times, holding travelling courts in Rouen, Chinon, and Winchester alike. English silver taxes paid for mercenary troops guarding French frontiers. Meanwhile, Gascon red wine sailed into London and Southampton in return for English wool and tin.</p><p>For Angevin barons owning estates on both sides of the Channel, Normandy felt just as familiar as Wiltshire. England was not the centre of this realm—it often served as its richest cash cow.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> Henry II crossed the Channel dozens of times, holding travelling royal courts in Rouen, Chinon, and Winchester alike. Heavy English silver taxes steadily paid for mercenary armies defending exposed French frontiers. Meanwhile, barrels of <strong>Gascon red wine</strong> sailed from Bordeaux into Southampton and London, traded directly for Cotswold wool and Devon tin.</p><p><span class=\"para-ref\">[2.2]</span> For powerful <strong>Angevin barons</strong> owning estates across both shores, Normandy felt every bit as familiar as Wiltshire. England rarely sat at the political centre of this sprawling maritime empire. Instead, its efficient royal treasury acted chiefly as the empire’s richest cash cow funding constant French warfare.</p>",
           "image": "/images/aqa_migration_empires/l03_b1_feudal_homage_ms.jpg",
           "image_alt": "Medieval illumination depicting an English monarch performing feudal homage to the King of France",
           "caption": "Medieval scene of feudal homage owed by Plantagenet kings to Paris for their French lands.",
-          "content": "<p>Henry II crossed the Channel dozens of times, holding travelling courts in Rouen, Chinon, and Winchester alike. English silver taxes paid for mercenary troops guarding French frontiers. Meanwhile, Gascon red wine sailed into London and Southampton in return for English wool and tin.</p><p>For Angevin barons owning estates on both sides of the Channel, Normandy felt just as familiar as Wiltshire. England was not the centre of this realm—it often served as its richest cash cow.</p>"
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Henry II crossed the Channel dozens of times, holding travelling royal courts in Rouen, Chinon, and Winchester alike. Heavy English silver taxes steadily paid for mercenary armies defending exposed French frontiers. Meanwhile, barrels of <strong>Gascon red wine</strong> sailed from Bordeaux into Southampton and London, traded directly for Cotswold wool and Devon tin.</p><p><span class=\"para-ref\">[2.2]</span> For powerful <strong>Angevin barons</strong> owning estates across both shores, Normandy felt every bit as familiar as Wiltshire. England rarely sat at the political centre of this sprawling maritime empire. Instead, its efficient royal treasury acted chiefly as the empire’s richest cash cow funding constant French warfare.</p>"
         },
         {
           "block_num": 3,
           "title": "The Invasion of Ireland",
-          "text": "<p>English overseas rule expanded west in 1169 when Anglo-Norman knights joined exiled Irish king Dermot MacMurrough in an <strong>invasion of Ireland</strong>. Warlord Richard de Clare, nicknamed <strong>Strongbow</strong>, married Dermot’s daughter <strong>Aoife</strong> and seized Waterford and Dublin. Fearing a rival Norman kingdom across the sea, Henry II stepped in fast.</p><p>Using Pope Adrian IV’s earlier support, Henry landed at Waterford in 1171 with 4,000 soldiers to claim royal overlordship. Settlers built walled towns inside <strong>The Pale</strong> around Dublin, planting deep conflict between colonists and Gaelic Irish clans.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> English expansion turned west in 1169 when Anglo-Norman knights aided exiled Irish king Dermot MacMurrough during the <strong>invasion of Ireland</strong>. Warlord Richard de Clare, nicknamed <strong>Strongbow</strong>, married Dermot’s daughter Aoife in 1170 before seizing Waterford and Dublin. Fearing an independent Norman rival across the Irish Sea, Henry II intervened promptly.</p><p><span class=\"para-ref\">[3.2]</span> Claiming earlier blessing from Pope Adrian IV, Henry landed at Waterford in 1171 with 4,000 soldiers to assert royal overlordship. English settlers built walled towns and enforced royal law inside <strong>The Pale</strong> around Dublin. That colonial foothold planted centuries of bitter conflict between settlers and native Gaelic Irish clans.</p>",
           "image": "/images/aqa_migration_empires/l03_b3_strongbow_aoife_maclise.jpg",
           "image_alt": "Historical painting detail depicting Aoife MacMurrough at her marriage alliance with Strongbow in Ireland",
           "caption": "Daniel Maclise’s painting of Aoife MacMurrough marrying Anglo-Norman lord Strongbow in 1170.",
-          "content": "<p>English overseas rule expanded west in 1169 when Anglo-Norman knights joined exiled Irish king Dermot MacMurrough in an <strong>invasion of Ireland</strong>. Warlord Richard de Clare, nicknamed <strong>Strongbow</strong>, married Dermot’s daughter <strong>Aoife</strong> and seized Waterford and Dublin. Fearing a rival Norman kingdom across the sea, Henry II stepped in fast.</p><p>Using Pope Adrian IV’s earlier support, Henry landed at Waterford in 1171 with 4,000 soldiers to claim royal overlordship. Settlers built walled towns inside <strong>The Pale</strong> around Dublin, planting deep conflict between colonists and Gaelic Irish clans.</p>"
+          "content": "<p><span class=\"para-ref\">[3.1]</span> English expansion turned west in 1169 when Anglo-Norman knights aided exiled Irish king Dermot MacMurrough during the <strong>invasion of Ireland</strong>. Warlord Richard de Clare, nicknamed <strong>Strongbow</strong>, married Dermot’s daughter Aoife in 1170 before seizing Waterford and Dublin. Fearing an independent Norman rival across the Irish Sea, Henry II intervened promptly.</p><p><span class=\"para-ref\">[3.2]</span> Claiming earlier blessing from Pope Adrian IV, Henry landed at Waterford in 1171 with 4,000 soldiers to assert royal overlordship. English settlers built walled towns and enforced royal law inside <strong>The Pale</strong> around Dublin. That colonial foothold planted centuries of bitter conflict between settlers and native Gaelic Irish clans.</p>"
         },
         {
           "block_num": 4,
           "title": "Losses Under King John (1204–1214)",
-          "text": "<p>Angevin power fell apart fast after Henry died. Clever French king Philip II Augustus used Plantagenet family quarrels and outspent King John across northern France. When John mistreated French nobles and was suspected of murdering his nephew Arthur, Norman lords opened gates to Philip without a fight.</p><p>In March 1204, Richard the Lionheart’s prized fortress Château Gaillard fell, triggering huge <strong>losses under King John</strong> across Normandy, Anjou, and Brittany. John’s costly rescue alliance then shattered at the <strong>Battle of Bouvines</strong> in 1214, leaving only Gascony and Ireland.</p>",
-          "content": "<p>Angevin power fell apart fast after Henry died. Clever French king Philip II Augustus used Plantagenet family quarrels and outspent King John across northern France. When John mistreated French nobles and was suspected of murdering his nephew Arthur, Norman lords opened gates to Philip without a fight.</p><p>In March 1204, Richard the Lionheart’s prized fortress Château Gaillard fell, triggering huge <strong>losses under King John</strong> across Normandy, Anjou, and Brittany. John’s costly rescue alliance then shattered at the <strong>Battle of Bouvines</strong> in 1214, leaving only Gascony and Ireland.</p>"
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Angevin dominance crumbled rapidly after Henry died. Shrewd French king <strong>Philip II Augustus</strong> exploited Plantagenet family rivalries and steadily outspent King John across northern France. When John mistreated French nobles and faced suspicion of murdering his nephew Arthur, angry Norman lords opened castle gates to Philip without fighting.</p><p><span class=\"para-ref\">[4.2]</span> In March 1204, Richard the Lionheart’s prized fortress <strong>Château Gaillard</strong> fell, triggering disastrous <strong>losses under King John</strong> across Normandy, Anjou, and Brittany. John’s costly rescue alliance then collapsed at the <strong>Battle of Bouvines</strong> in July 1214. Across the Channel, England retained only wealthy Gascony alongside its western foothold in Ireland.</p>",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Angevin dominance crumbled rapidly after Henry died. Shrewd French king <strong>Philip II Augustus</strong> exploited Plantagenet family rivalries and steadily outspent King John across northern France. When John mistreated French nobles and faced suspicion of murdering his nephew Arthur, angry Norman lords opened castle gates to Philip without fighting.</p><p><span class=\"para-ref\">[4.2]</span> In March 1204, Richard the Lionheart’s prized fortress <strong>Château Gaillard</strong> fell, triggering disastrous <strong>losses under King John</strong> across Normandy, Anjou, and Brittany. John’s costly rescue alliance then collapsed at the <strong>Battle of Bouvines</strong> in July 1214. Across the Channel, England retained only wealthy Gascony alongside its western foothold in Ireland.</p>"
         },
         {
           "block_num": 5,
           "title": "Magna Carta and English Roots",
-          "text": "<p>Losing Normandy broke England’s cross-Channel nobility overnight, because barons had to pick one king and forfeit lands across the sea. Bankrupted by repeated shield-money war taxes called <strong>scutage</strong>, King John faced rebellion at Runnymede, sealing <strong>Magna Carta</strong> in June 1215.</p><p>No longer stretched across western France, Plantagenet monarchs slowly sank deeper roots inside Britain itself. Defeat in France quietly laid the foundations for a more distinct English state.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Losing Normandy shattered England’s cross-Channel nobility overnight, forcing barons to pick one monarch and forfeit estates across the sea. Drained by repeated shield-money war taxes called <strong>scutage</strong>, angry English nobles confronted King John at Runnymede. There they forced the humbled monarch to seal <strong>Magna Carta</strong> in June 1215.</p><p><span class=\"para-ref\">[5.2]</span> No longer stretched thinly across western France, Plantagenet monarchs gradually sank deeper political roots inside Britain itself. Humiliating defeat in France pushed English politics sharply inward, giving barons stronger control over royal taxation and justice. Slowly, a more <strong>distinct English state</strong> began emerging from the wreckage of cross-Channel empire.</p>",
           "image": "/images/aqa_migration_empires/l03_b5_magna_carta_1215.jpg",
           "image_alt": "Original 1215 Latin sheepskin parchment charter of Magna Carta",
           "caption": "Magna Carta (1215), sealed by King John after costly war taxes for failed French wars sparked baronial revolt.",
@@ -3117,9 +3117,9 @@ const UNIT_DATA = {
               }
             ],
             "discussion_prompt": "Class Discussion: Did King John lose Normandy through personal mistakes, or was Philip II’s France simply richer and closer?",
-            "prose_hash": "75c4eedc8c8c"
+            "prose_hash": "70238476d059"
           },
-          "content": "<p>Losing Normandy broke England’s cross-Channel nobility overnight, because barons had to pick one king and forfeit lands across the sea. Bankrupted by repeated shield-money war taxes called <strong>scutage</strong>, King John faced rebellion at Runnymede, sealing <strong>Magna Carta</strong> in June 1215.</p><p>No longer stretched across western France, Plantagenet monarchs slowly sank deeper roots inside Britain itself. Defeat in France quietly laid the foundations for a more distinct English state.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Losing Normandy shattered England’s cross-Channel nobility overnight, forcing barons to pick one monarch and forfeit estates across the sea. Drained by repeated shield-money war taxes called <strong>scutage</strong>, angry English nobles confronted King John at Runnymede. There they forced the humbled monarch to seal <strong>Magna Carta</strong> in June 1215.</p><p><span class=\"para-ref\">[5.2]</span> No longer stretched thinly across western France, Plantagenet monarchs gradually sank deeper political roots inside Britain itself. Humiliating defeat in France pushed English politics sharply inward, giving barons stronger control over royal taxation and justice. Slowly, a more <strong>distinct English state</strong> began emerging from the wreckage of cross-Channel empire.</p>"
         }
       ],
       "workbook_stages": [
@@ -3133,7 +3133,7 @@ const UNIT_DATA = {
             "Eleanor adds Aquitaine",
             "Vassal to French king"
           ],
-          "prose_hash": "978520b5ec",
+          "prose_hash": "dc69540a8c",
           "step": 1,
           "heading": "How did Henry II and Eleanor assemble the Angevin Empire (1154)?"
         },
@@ -3147,7 +3147,7 @@ const UNIT_DATA = {
             "Gascon wine & wool trade",
             "Cross-Channel barons"
           ],
-          "prose_hash": "fed1e70ec6",
+          "prose_hash": "b33dd61e6c",
           "step": 2,
           "heading": "How did French wars and Gascon trade reshape England’s role?"
         },
@@ -3161,7 +3161,7 @@ const UNIT_DATA = {
             "Strongbow marries Aoife",
             "1171 Henry holds The Pale"
           ],
-          "prose_hash": "e7107edd24",
+          "prose_hash": "2b85ec3499",
           "step": 3,
           "heading": "Why did Strongbow and Henry II invade Ireland (1169–1171)?"
         },
@@ -3175,7 +3175,7 @@ const UNIT_DATA = {
             "1204 Château Gaillard falls",
             "1214 Bouvines defeat"
           ],
-          "prose_hash": "15b6a85472",
+          "prose_hash": "358f4cae7c",
           "step": 4,
           "heading": "Why did King John lose Normandy and Anjou by 1214?"
         },
@@ -3189,7 +3189,7 @@ const UNIT_DATA = {
             "1215 Magna Carta limits tax",
             "Crown focusses on Britain"
           ],
-          "prose_hash": "b09c25c89d",
+          "prose_hash": "f8dca16890",
           "step": 5,
           "heading": "How did John’s French defeats reshape English politics and identity?"
         }
@@ -3206,7 +3206,7 @@ const UNIT_DATA = {
               "Eleanor adds Aquitaine",
               "Vassal to French king"
             ],
-            "prose_hash": "978520b5ec",
+            "prose_hash": "dc69540a8c",
             "step": 1
           },
           {
@@ -3219,7 +3219,7 @@ const UNIT_DATA = {
               "Gascon wine & wool trade",
               "Cross-Channel barons"
             ],
-            "prose_hash": "fed1e70ec6",
+            "prose_hash": "b33dd61e6c",
             "step": 2
           },
           {
@@ -3232,7 +3232,7 @@ const UNIT_DATA = {
               "Strongbow marries Aoife",
               "1171 Henry holds The Pale"
             ],
-            "prose_hash": "e7107edd24",
+            "prose_hash": "2b85ec3499",
             "step": 3
           },
           {
@@ -3245,7 +3245,7 @@ const UNIT_DATA = {
               "1204 Château Gaillard falls",
               "1214 Bouvines defeat"
             ],
-            "prose_hash": "15b6a85472",
+            "prose_hash": "358f4cae7c",
             "step": 4
           },
           {
@@ -3258,7 +3258,7 @@ const UNIT_DATA = {
               "1215 Magna Carta limits tax",
               "Crown focusses on Britain"
             ],
-            "prose_hash": "b09c25c89d",
+            "prose_hash": "f8dca16890",
             "step": 5
           }
         ]
@@ -3295,7 +3295,7 @@ const UNIT_DATA = {
           }
         ],
         "discussion_prompt": "Class Discussion: Did King John lose Normandy through personal mistakes, or was Philip II’s France simply richer and closer?",
-        "prose_hash": "1045dd0f18"
+        "prose_hash": "f8dca168900a"
       },
       "vocab": [
         {
@@ -4321,41 +4321,41 @@ const UNIT_DATA = {
         {
           "block_num": 1,
           "title": "Wool Trade and Claims to France",
-          "text": "<p>In 1337 King Edward III began the <strong>Hundred Years’ War</strong> when French King Philip VI seized Aquitaine and threatened England’s vital <strong>wool trade</strong> with Flanders. Edward claimed the French throne through his French mother. Coastal merchants backed him eagerly to stop French Channel raids.</p><p>Massed Welsh and English <strong>longbows</strong> stunned Europe at <strong>Crécy</strong> (1346) and Poitiers (1356). English forces captured French king John II and seized <strong>Calais</strong> as a walled Wool Staple port across the sea.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> In 1337 King Edward III launched the <strong>Hundred Years’ War</strong> after French King Philip VI seized Aquitaine. That seizure threatened England’s vital <strong>wool trade</strong> with Flanders, while Edward also claimed France’s throne through his French mother. Coastal merchants backed war eagerly to stop destructive French Channel raids against English shipping.</p><p><span class=\"para-ref\">[1.2]</span> Massed Welsh and English longbows stunned European chivalry at <strong>Crécy</strong> in 1346 and again at Poitiers in 1356. English forces captured French king John II on the bloody battlefield. After a harsh siege, troops seized walled Calais in 1347, creating England’s prized Wool Staple port across the narrow Channel.</p>",
           "image": "/images/aqa_migration_empires/l04_b1_battle_of_crecy_froissart.jpg",
           "image_alt": "Tactical battlefield diagram of the Battle of Crécy on 26 August 1346 showing English archers and French cavalry",
           "caption": "Battle plan of Crécy (26 August 1346), where Edward III’s archers broke heavy French cavalry charges.",
-          "content": "<p>In 1337 King Edward III began the <strong>Hundred Years’ War</strong> when French King Philip VI seized Aquitaine and threatened England’s vital <strong>wool trade</strong> with Flanders. Edward claimed the French throne through his French mother. Coastal merchants backed him eagerly to stop French Channel raids.</p><p>Massed Welsh and English <strong>longbows</strong> stunned Europe at <strong>Crécy</strong> (1346) and Poitiers (1356). English forces captured French king John II and seized <strong>Calais</strong> as a walled Wool Staple port across the sea.</p>"
+          "content": "<p><span class=\"para-ref\">[1.1]</span> In 1337 King Edward III launched the <strong>Hundred Years’ War</strong> after French King Philip VI seized Aquitaine. That seizure threatened England’s vital <strong>wool trade</strong> with Flanders, while Edward also claimed France’s throne through his French mother. Coastal merchants backed war eagerly to stop destructive French Channel raids against English shipping.</p><p><span class=\"para-ref\">[1.2]</span> Massed Welsh and English longbows stunned European chivalry at <strong>Crécy</strong> in 1346 and again at Poitiers in 1356. English forces captured French king John II on the bloody battlefield. After a harsh siege, troops seized walled Calais in 1347, creating England’s prized Wool Staple port across the narrow Channel.</p>"
         },
         {
           "block_num": 2,
           "title": "Harfleur, Agincourt and Henry V",
-          "text": "<p>When truces broke down, warrior king <strong>Henry V</strong> revived English claims in 1415. He captured Harfleur and marched a hungry, sick army through rain toward Calais. Trapped at the <strong>Battle of Agincourt</strong> on 25 October 1415, pointed stakes stopped mud-bogged French knights while arrows tore through their lines.</p><p>Under the 1420 <strong>Treaty of Troyes</strong>, Henry V became heir to the French throne. Sadly, he died suddenly in 1422, leaving baby king Henry VI with divided regents.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> When fragile truces collapsed, ambitious warrior king <strong>Henry V</strong> revived English claims in France in 1415. He captured Harfleur before marching his hungry, sick soldiers through autumn rain toward Calais. Trapped at the <strong>Battle of Agincourt</strong> on 25 October 1415, sharpened stakes stopped mud-bogged French knights while English arrows shattered their charge.</p><p><span class=\"para-ref\">[2.2]</span> Allied with powerful Burgundy, Henry secured the 1420 <strong>Treaty of Troyes</strong>, naming him heir to the French throne. Yet he died unexpectedly in France in 1422, only weeks before the French king. England was suddenly ruled by baby king Henry VI under bitterly divided regents.</p>",
           "image": "/images/aqa_migration_empires/l04_b2_harfleur_embarkation.jpg",
           "image_alt": "Fifteenth-century illumination showing English forces besieging and storming the walls of Harfleur",
           "caption": "Storming of Harfleur (1415), opening Henry V’s daring campaign across northern Normandy.",
-          "content": "<p>When truces broke down, warrior king <strong>Henry V</strong> revived English claims in 1415. He captured Harfleur and marched a hungry, sick army through rain toward Calais. Trapped at the <strong>Battle of Agincourt</strong> on 25 October 1415, pointed stakes stopped mud-bogged French knights while arrows tore through their lines.</p><p>Under the 1420 <strong>Treaty of Troyes</strong>, Henry V became heir to the French throne. Sadly, he died suddenly in 1422, leaving baby king Henry VI with divided regents.</p>"
+          "content": "<p><span class=\"para-ref\">[2.1]</span> When fragile truces collapsed, ambitious warrior king <strong>Henry V</strong> revived English claims in France in 1415. He captured Harfleur before marching his hungry, sick soldiers through autumn rain toward Calais. Trapped at the <strong>Battle of Agincourt</strong> on 25 October 1415, sharpened stakes stopped mud-bogged French knights while English arrows shattered their charge.</p><p><span class=\"para-ref\">[2.2]</span> Allied with powerful Burgundy, Henry secured the 1420 <strong>Treaty of Troyes</strong>, naming him heir to the French throne. Yet he died unexpectedly in France in 1422, only weeks before the French king. England was suddenly ruled by baby king Henry VI under bitterly divided regents.</p>"
         },
         {
           "block_num": 3,
           "title": "Joan of Arc and French Revival",
-          "text": "<p>French fortunes turned sharply in 1429 when peasant teenager <strong>Joan of Arc</strong> inspired French troops to rescue besieged Orléans. Declaring God supported France, Joan sparked strong French pride. Even executing her at Rouen in 1431 failed to halt French morale.</p><p>Backed by powerful new royal <strong>gunpowder cannons</strong> and united French dukes, King Charles VII swept back through Paris and Normandy. Defeat at Castillon in 1453 cost Gascony too, leaving England holding only Calais across the Channel.</p>",
-          "content": "<p>French fortunes turned sharply in 1429 when peasant teenager <strong>Joan of Arc</strong> inspired French troops to rescue besieged Orléans. Declaring God supported France, Joan sparked strong French pride. Even executing her at Rouen in 1431 failed to halt French morale.</p><p>Backed by powerful new royal <strong>gunpowder cannons</strong> and united French dukes, King Charles VII swept back through Paris and Normandy. Defeat at Castillon in 1453 cost Gascony too, leaving England holding only Calais across the Channel.</p>"
+          "text": "<p><span class=\"para-ref\">[3.1]</span> French fortunes transformed sharply in 1429 when peasant teenager <strong>Joan of Arc</strong> inspired discouraged soldiers to rescue besieged Orléans. Declaring that God favoured France, Joan ignited fierce French pride across occupied provinces. Even burning her at Rouen in 1431 failed to crush that renewed national morale.</p><p><span class=\"para-ref\">[3.2]</span> When Burgundy switched sides in 1435, reunited French dukes backed King Charles VII and his powerful royal <strong>gunpowder cannons</strong>. French armies swept steadily through Paris and Normandy to break English control completely. Final defeat at Castillon in 1453 stripped Gascony away too, leaving England clinging only to walled <strong>Calais</strong> across the sea.</p>",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> French fortunes transformed sharply in 1429 when peasant teenager <strong>Joan of Arc</strong> inspired discouraged soldiers to rescue besieged Orléans. Declaring that God favoured France, Joan ignited fierce French pride across occupied provinces. Even burning her at Rouen in 1431 failed to crush that renewed national morale.</p><p><span class=\"para-ref\">[3.2]</span> When Burgundy switched sides in 1435, reunited French dukes backed King Charles VII and his powerful royal <strong>gunpowder cannons</strong>. French armies swept steadily through Paris and Normandy to break English control completely. Final defeat at Castillon in 1453 stripped Gascony away too, leaving England clinging only to walled <strong>Calais</strong> across the sea.</p>"
         },
         {
           "block_num": 4,
           "title": "From Wool Exports to English Cloth",
-          "text": "<p>Funding 116 years of conflict forced big shifts inside Britain. Because kings depended on Parliament to vote war taxes, the Commons gained real clout. At the same time, merchants invited skilled Flemish weavers to migrate into Suffolk and Yorkshire towns such as Lavenham.</p><p>Instead of shipping raw fleece overseas to Flanders, England started weaving valuable finished <strong>woollen cloth</strong> itself. Coastal ports shifted slowly from feudal war barges toward richer merchant fleets.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Paying for 116 years of conflict forced lasting economic and political change inside England. Because kings depended upon Parliament to vote frequent war taxes, the <strong>House of Commons</strong> gained real leverage over royal petitions and grievances. Merchants also invited skilled <strong>Flemish weavers</strong> to settle in Suffolk and Yorkshire towns such as Lavenham.</p><p><span class=\"para-ref\">[4.2]</span> Instead of shipping raw fleece overseas to Flanders, English workshops began weaving valuable finished <strong>woollen cloth</strong> themselves. Growing woollen cloth exports enriched urban guilds, funded splendid parish churches, and boosted busy ports. Slowly, English harbours shifted away from feudal invasion bases toward ambitious merchant shipping fleets across Europe.</p>",
           "image": "/images/aqa_migration_empires/l04_b4_medieval_wool_shearing.jpg",
           "image_alt": "Fifteenth-century Flemish calendar miniature of English and European sheep shearing and rural fleece work",
           "caption": "Late medieval sheep shearing—raw fleece funded royal wars before English towns began weaving finished cloth.",
-          "content": "<p>Funding 116 years of conflict forced big shifts inside Britain. Because kings depended on Parliament to vote war taxes, the Commons gained real clout. At the same time, merchants invited skilled Flemish weavers to migrate into Suffolk and Yorkshire towns such as Lavenham.</p><p>Instead of shipping raw fleece overseas to Flanders, England started weaving valuable finished <strong>woollen cloth</strong> itself. Coastal ports shifted slowly from feudal war barges toward richer merchant fleets.</p>",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Paying for 116 years of conflict forced lasting economic and political change inside England. Because kings depended upon Parliament to vote frequent war taxes, the <strong>House of Commons</strong> gained real leverage over royal petitions and grievances. Merchants also invited skilled <strong>Flemish weavers</strong> to settle in Suffolk and Yorkshire towns such as Lavenham.</p><p><span class=\"para-ref\">[4.2]</span> Instead of shipping raw fleece overseas to Flanders, English workshops began weaving valuable finished <strong>woollen cloth</strong> themselves. Growing woollen cloth exports enriched urban guilds, funded splendid parish churches, and boosted busy ports. Slowly, English harbours shifted away from feudal invasion bases toward ambitious merchant shipping fleets across Europe.</p>",
           "pair_bridge": "Parliamentary English law statute vs Channel cloth shipping"
         },
         {
           "block_num": 5,
           "title": "The Birth of English Identity",
-          "text": "<p>Above all, the long conflict witnessed <strong>the birth of English identity</strong>. In 1362 Parliament passed the <strong>Statute of Pleading</strong> so law courts used spoken English instead of French. Poet <strong>Geoffrey Chaucer</strong> showed English verse rivalled Europe’s finest writing, and Henry V wrote royal battle letters in English.</p><p>Although defeat in 1453 sparked the Wars of the Roses at home, losing France freed England from costly continental land wars. Standing outside Europe as a proud English-speaking island shaped <strong>England’s future development</strong> deeply.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Above all, the long war forged <strong>the birth of English identity</strong>. In 1362 Parliament passed the <strong>Statute of Pleading</strong>, ordering law courts to use spoken English instead of French. Poet <strong>Geoffrey Chaucer</strong> showed in The Canterbury Tales that English matched Europe’s finest writing, while Henry V wrote royal battle letters in English.</p><p><span class=\"para-ref\">[5.2]</span> Defeat in 1453 sparked the Wars of the Roses, yet losing France freed England from endless continental land wars. When Calais finally fell in 1558 under Queen Mary I, England stood as a proud English-speaking island nation. That shift shaped <strong>England’s future development</strong> profoundly.</p>",
           "concept_widget": {
             "placement": "post_stage_5",
             "layout": "ripple",
@@ -4379,9 +4379,9 @@ const UNIT_DATA = {
               }
             ],
             "discussion_prompt": "Class Discussion: Did winning Agincourt or losing France in 1453 shape England’s future more deeply?",
-            "prose_hash": "728853ab9e70"
+            "prose_hash": "4845d3030864"
           },
-          "content": "<p>Above all, the long conflict witnessed <strong>the birth of English identity</strong>. In 1362 Parliament passed the <strong>Statute of Pleading</strong> so law courts used spoken English instead of French. Poet <strong>Geoffrey Chaucer</strong> showed English verse rivalled Europe’s finest writing, and Henry V wrote royal battle letters in English.</p><p>Although defeat in 1453 sparked the Wars of the Roses at home, losing France freed England from costly continental land wars. Standing outside Europe as a proud English-speaking island shaped <strong>England’s future development</strong> deeply.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Above all, the long war forged <strong>the birth of English identity</strong>. In 1362 Parliament passed the <strong>Statute of Pleading</strong>, ordering law courts to use spoken English instead of French. Poet <strong>Geoffrey Chaucer</strong> showed in The Canterbury Tales that English matched Europe’s finest writing, while Henry V wrote royal battle letters in English.</p><p><span class=\"para-ref\">[5.2]</span> Defeat in 1453 sparked the Wars of the Roses, yet losing France freed England from endless continental land wars. When Calais finally fell in 1558 under Queen Mary I, England stood as a proud English-speaking island nation. That shift shaped <strong>England’s future development</strong> profoundly.</p>"
         }
       ],
       "workbook_stages": [
@@ -4395,7 +4395,7 @@ const UNIT_DATA = {
             "Edward III claims French crown",
             "1346 Crécy longbows & Calais"
           ],
-          "prose_hash": "d6d1731785",
+          "prose_hash": "b72b7453db",
           "step": 1,
           "heading": "Why did Edward III start the Hundred Years’ War (1337) and win at Crécy?"
         },
@@ -4409,7 +4409,7 @@ const UNIT_DATA = {
             "Mud-trapped French knights",
             "1420 Treaty of Troyes"
           ],
-          "prose_hash": "bb4d96edee",
+          "prose_hash": "6cecd08b64",
           "step": 2,
           "heading": "How did Henry V come close to conquering France by 1420?"
         },
@@ -4423,7 +4423,7 @@ const UNIT_DATA = {
             "French royal cannons",
             "1453 loss of Gascony"
           ],
-          "prose_hash": "42de120502",
+          "prose_hash": "9f7975c9d4",
           "step": 3,
           "heading": "How did Joan of Arc and gunpowder cannons drive England from France by 1453?"
         },
@@ -4437,7 +4437,7 @@ const UNIT_DATA = {
             "Flemish weavers migrate here",
             "Weaving finished woollen cloth"
           ],
-          "prose_hash": "c79417848a",
+          "prose_hash": "772c255fd8",
           "step": 4,
           "heading": "How did wartime taxes change Parliament and England’s wool economy?"
         },
@@ -4451,7 +4451,7 @@ const UNIT_DATA = {
             "Chaucer & Henry V English",
             "Island realm outside France"
           ],
-          "prose_hash": "955cc4a7a9",
+          "prose_hash": "b1f7e00ba2",
           "step": 5,
           "heading": "Why did the war forge the birth of English identity after 1453?"
         }
@@ -4468,7 +4468,7 @@ const UNIT_DATA = {
               "Edward III claims French crown",
               "1346 Crécy longbows & Calais"
             ],
-            "prose_hash": "d6d1731785",
+            "prose_hash": "b72b7453db",
             "step": 1
           },
           {
@@ -4481,7 +4481,7 @@ const UNIT_DATA = {
               "Mud-trapped French knights",
               "1420 Treaty of Troyes"
             ],
-            "prose_hash": "bb4d96edee",
+            "prose_hash": "6cecd08b64",
             "step": 2
           },
           {
@@ -4494,7 +4494,7 @@ const UNIT_DATA = {
               "French royal cannons",
               "1453 loss of Gascony"
             ],
-            "prose_hash": "42de120502",
+            "prose_hash": "9f7975c9d4",
             "step": 3
           },
           {
@@ -4507,7 +4507,7 @@ const UNIT_DATA = {
               "Flemish weavers migrate here",
               "Weaving finished woollen cloth"
             ],
-            "prose_hash": "c79417848a",
+            "prose_hash": "772c255fd8",
             "step": 4
           },
           {
@@ -4520,7 +4520,7 @@ const UNIT_DATA = {
               "Chaucer & Henry V English",
               "Island realm outside France"
             ],
-            "prose_hash": "955cc4a7a9",
+            "prose_hash": "b1f7e00ba2",
             "step": 5
           }
         ]
@@ -4548,7 +4548,7 @@ const UNIT_DATA = {
           }
         ],
         "discussion_prompt": "Class Discussion: Did winning Agincourt or losing France in 1453 shape England’s future more deeply?",
-        "prose_hash": "1cdf082a52"
+        "prose_hash": "b1f7e00ba282"
       },
       "vocab": [
         {
@@ -5064,6 +5064,54 @@ const UNIT_DATA = {
         "paper_code": "8145/2A/C",
         "questions": [
           {
+            "q_num": "Q1",
+            "marks": 8,
+            "question_type": "aqa_significance_8",
+            "stem": "Explain the significance of the Hundred Years’ War for England.",
+            "question": "Explain the significance of the Hundred Years’ War for English identity and politics.",
+            "ao": "AO1 (2 marks) + AO2 (6 marks): Short-term and long-term significance.",
+            "id": "aqa_me_l4_exam_q0_hyw",
+            "type": "aqa_significance_8",
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "tariff": "8 marks",
+            "paperCode": "AQA Paper 2A (8145/2A/C)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Past-Paper Bridge • June 2018 & 2024 Q2",
+            "prompt": "Real June 2018 & June 2024 Q2 wording: \"Explain the significance of the Hundred Years’ War for England.\"",
+            "examiner_tip": "Balance short-term territorial loss and Wars of the Roses instability against long-term English identity, language, and turn to sea trade.",
+            "model": "<p>In the short term, the Hundred Years’ War reshaped English warfare and politics while draining royal finances. Longbow victories at Crécy and Agincourt brought pride and plunder, yet ultimate defeat by 1453 left England holding only Calais out of its former French territories. Anger over lost lands and heavy war taxes also helped destabilise Henry VI’s government and trigger the Wars of the Roses.</p><p>In the long term, the war forged a distinct English national identity. Separated from mainland Europe, monarchs and nobles stopped seeing themselves as French-speaking continental lords. The 1362 Statute of Pleading made English the language of law courts, Parliament grew stronger by trading taxes for political influence, and England redirected its future ambitions towards sea trade and overseas empire.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Basic Explanation",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Simple Statements)",
+                "verdict": "Level 1 (2/8) — Separate short- and long-term consequences with dates.",
+                "text": "<p>The Hundred Years’ War was important because England lost nearly all of its lands in France except Calais by 1453. This caused anger among English nobles and also helped English people develop their own distinct language and national identity instead of acting like French lords.</p>"
+              },
+              "tier_5m": {
+                "title": "5/8 Developed Analysis",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Developed Analysis)",
+                "verdict": "Level 3 (5/8) — Clear link from 1453 defeat to English identity; add Parliament and taxes.",
+                "text": "<p>In the short term, the Hundred Years’ War changed English warfare and weakened royal control in France. Although England won battles such as Crécy and Agincourt, defeat by 1453 stripped away almost every French territory except Calais, angering nobles and leaving the Crown heavily in debt from years of taxation.</p><p>In the long term, losing mainland lands helped forge a distinct English national identity. French gradually faded from royal courts after the 1362 Statute of Pleading, Parliament gained leverage over taxes, and England turned its attention away from continental wars towards overseas trade by sea.</p>"
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Model",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (Complex Evaluation)",
+                "verdict": "Level 4 (8/8) — Thorough short- and long-term significance across warfare, politics and identity.",
+                "text": "<p>In the short term, the Hundred Years’ War reshaped English warfare and politics while draining royal finances. Longbow victories at Crécy and Agincourt brought pride and plunder, yet ultimate defeat by 1453 left England holding only Calais out of its former French territories. Anger over lost lands and heavy war taxes also helped destabilise Henry VI’s government and trigger the Wars of the Roses.</p><p>In the long term, the war forged a distinct English national identity. Separated from mainland Europe, monarchs and nobles stopped seeing themselves as French-speaking continental lords. The 1362 Statute of Pleading made English the language of law courts, Parliament grew stronger by trading taxes for political influence, and England redirected its future ambitions towards sea trade and overseas empire.</p>"
+              }
+            },
+            "scaffolding": {
+              "starters": [
+                "In the short term...",
+                "In the long term..."
+              ]
+            }
+          },
+          {
             "q_num": "Q4",
             "marks": 16,
             "question_type": "aqa_factors_16_spag",
@@ -5476,41 +5524,41 @@ const UNIT_DATA = {
         {
           "block_num": 1,
           "title": "Tudor Piracy, Plunder and John Hawkins",
-          "text": "<p>Shut out of Spanish gold mines, Tudor sailors turned to <strong>piracy and plunder</strong> across the Atlantic. Captains such as Francis Drake and Walter Raleigh raided Spanish treasure ships under royal licences. Their stolen gold and silver filled Elizabeth I’s treasury and urged traders west.</p><p>In 1562, Devon captain <strong>John Hawkins</strong> began the development of the <strong>slave trade</strong> in England. He seized 300 West Africans in Sierra Leone and sold them illegally in Spanish lands. Queen Elizabeth lent ships for his later trips, tying the Crown straight to human trafficking.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> Spain shut English traders out of New World gold and silver mines. Tudor sailors therefore turned to <strong>piracy and plunder</strong> across the Atlantic. Captains such as Francis Drake and Walter Raleigh raided Spanish treasure fleets under royal licences. Their stolen cargo filled Elizabeth I’s treasury and drew merchants west toward new fortunes.</p><p><span class=\"para-ref\">[1.2]</span> In 1562, Devon captain <strong>John Hawkins</strong> launched the development of the <strong>slave trade</strong> in England. He seized 300 West Africans in Sierra Leone and sold them illegally in Spanish lands. Queen Elizabeth lent royal ships for his later voyages, tying the English Crown directly to brutal human trafficking.</p>",
           "image": "/images/aqa_migration_empires/l05_b1_drake_golden_hind_1579.jpg",
           "image_alt": "Engraving of Francis Drake’s Golden Hind capturing the Spanish treasure ship Cacafuego in 1579",
           "caption": "Sir Francis Drake’s Golden Hind seizing Spanish treasure shipping—turning sea raids into royal policy.",
-          "content": "<p>Shut out of Spanish gold mines, Tudor sailors turned to <strong>piracy and plunder</strong> across the Atlantic. Captains such as Francis Drake and Walter Raleigh raided Spanish treasure ships under royal licences. Their stolen gold and silver filled Elizabeth I’s treasury and urged traders west.</p><p>In 1562, Devon captain <strong>John Hawkins</strong> began the development of the <strong>slave trade</strong> in England. He seized 300 West Africans in Sierra Leone and sold them illegally in Spanish lands. Queen Elizabeth lent ships for his later trips, tying the Crown straight to human trafficking.</p>"
+          "content": "<p><span class=\"para-ref\">[1.1]</span> Spain shut English traders out of New World gold and silver mines. Tudor sailors therefore turned to <strong>piracy and plunder</strong> across the Atlantic. Captains such as Francis Drake and Walter Raleigh raided Spanish treasure fleets under royal licences. Their stolen cargo filled Elizabeth I’s treasury and drew merchants west toward new fortunes.</p><p><span class=\"para-ref\">[1.2]</span> In 1562, Devon captain <strong>John Hawkins</strong> launched the development of the <strong>slave trade</strong> in England. He seized 300 West Africans in Sierra Leone and sold them illegally in Spanish lands. Queen Elizabeth lent royal ships for his later voyages, tying the English Crown directly to brutal human trafficking.</p>"
         },
         {
           "block_num": 2,
           "title": "Settlements in Barbados and the West Indies",
-          "text": "<p>From the 1620s, raiding gave way to lasting settlements in <strong>Barbados</strong> and the <strong>West Indies</strong>. Oliver Cromwell later seized rich Spanish <strong>Jamaica</strong> in 1655. White British indentured workers grew small tobacco plots at first, until rich planters learned Dutch methods to farm profitable <strong>sugar and the Caribbean</strong> cane crops.</p><p>By the 1660s, this sugar boom swept small farms away into huge estates. Planters passed harsh Slave Codes defining African captives and their children as property for life.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> From the 1620s, raiding gave way to lasting <strong>settlements in Barbados</strong> and the <strong>West Indies</strong>. White British indentured workers farmed small tobacco plots on Barbados at first. Rich planters soon copied Dutch methods to grow profitable <strong>sugar and the Caribbean</strong> cane crops. In 1655, Oliver Cromwell’s forces captured Jamaica from Spain, creating a huge new sugar hub.</p><p><span class=\"para-ref\">[2.2]</span> By the 1660s, this sugar boom swept small farms aside into vast estates worked by enslaved Africans. Planters passed harsh <strong>Slave Codes</strong> defining captives and their children as property for life. Rising European demand locked the Caribbean into ruthless forced labour and brutal punishment.</p>",
           "image": "/images/aqa_migration_empires/l05_b3_sugar_boiling_house.jpg",
           "image_alt": "Engraving of enslaved workers labouring in a scorching Caribbean sugar boiling house",
           "caption": "Inside a Caribbean sugar boiling house, where enslaved workers crushed cane over fierce furnaces.",
-          "content": "<p>From the 1620s, raiding gave way to lasting settlements in <strong>Barbados</strong> and the <strong>West Indies</strong>. Oliver Cromwell later seized rich Spanish <strong>Jamaica</strong> in 1655. White British indentured workers grew small tobacco plots at first, until rich planters learned Dutch methods to farm profitable <strong>sugar and the Caribbean</strong> cane crops.</p><p>By the 1660s, this sugar boom swept small farms away into huge estates. Planters passed harsh Slave Codes defining African captives and their children as property for life.</p>"
+          "content": "<p><span class=\"para-ref\">[2.1]</span> From the 1620s, raiding gave way to lasting <strong>settlements in Barbados</strong> and the <strong>West Indies</strong>. White British indentured workers farmed small tobacco plots on Barbados at first. Rich planters soon copied Dutch methods to grow profitable <strong>sugar and the Caribbean</strong> cane crops. In 1655, Oliver Cromwell’s forces captured Jamaica from Spain, creating a huge new sugar hub.</p><p><span class=\"para-ref\">[2.2]</span> By the 1660s, this sugar boom swept small farms aside into vast estates worked by enslaved Africans. Planters passed harsh <strong>Slave Codes</strong> defining captives and their children as property for life. Rising European demand locked the Caribbean into ruthless forced labour and brutal punishment.</p>"
         },
         {
           "block_num": 3,
           "title": "Middle Passage and Enslaved Resistance",
-          "text": "<p>Hunger for field hands powered the <strong>Royal African Company</strong>, started by King Charles II in 1672. Over three million Africans crossed the Atlantic on British vessels through the horrific <strong>Middle Passage</strong>. Chained below wooden decks, thousands died from fever, thirst, and despair.</p><p>Enslaved people never accepted chains without fighting back. Workers broke sugar mills, staged ship mutinies, and formed free mountain towns. In Jamaica, escaped <strong>Maroons</strong> led by <strong>Queen Nanny</strong> fought British soldiers until London agreed to peace treaties in 1739–40.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Planter demand powered the <strong>triangular trade</strong> and the <strong>Royal African Company</strong>, chartered by King Charles II in 1672. British ships swapped goods in West Africa, carried captives across the ocean, and brought sugar home. Over three million Africans endured the deadly six-week <strong>Middle Passage</strong>, chained below deck amidst fever, thirst, and despair.</p><p><span class=\"para-ref\">[3.2]</span> Yet enslaved people never accepted chains without resistance. Workers broke sugar mills, sparked ship mutinies, and built hidden free mountain towns across the islands. In Jamaica, escaped <strong>Maroons</strong> led by <strong>Queen Nanny</strong> fought British soldiers in fierce mountain raids until London signed peace treaties in 1739–40.</p>",
           "image": "/images/aqa_migration_empires/l05_b5_marie_seraphique_slave_deck.jpg",
           "image_alt": "Eighteenth-century cutaway stowage diagram of a transatlantic slave ship deck packed with captives",
           "caption": "Deck plan of La Marie-Séraphique, showing cramped shelves endured during the Middle Passage.",
-          "content": "<p>Hunger for field hands powered the <strong>Royal African Company</strong>, started by King Charles II in 1672. Over three million Africans crossed the Atlantic on British vessels through the horrific <strong>Middle Passage</strong>. Chained below wooden decks, thousands died from fever, thirst, and despair.</p><p>Enslaved people never accepted chains without fighting back. Workers broke sugar mills, staged ship mutinies, and formed free mountain towns. In Jamaica, escaped <strong>Maroons</strong> led by <strong>Queen Nanny</strong> fought British soldiers until London agreed to peace treaties in 1739–40.</p>",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Planter demand powered the <strong>triangular trade</strong> and the <strong>Royal African Company</strong>, chartered by King Charles II in 1672. British ships swapped goods in West Africa, carried captives across the ocean, and brought sugar home. Over three million Africans endured the deadly six-week <strong>Middle Passage</strong>, chained below deck amidst fever, thirst, and despair.</p><p><span class=\"para-ref\">[3.2]</span> Yet enslaved people never accepted chains without resistance. Workers broke sugar mills, sparked ship mutinies, and built hidden free mountain towns across the islands. In Jamaica, escaped <strong>Maroons</strong> led by <strong>Queen Nanny</strong> fought British soldiers in fierce mountain raids until London signed peace treaties in 1739–40.</p>",
           "pair_bridge": "Maroon military resistance vs Liverpool slave ship plan"
         },
         {
           "block_num": 4,
           "title": "Economic Impact on Britain’s Ports",
-          "text": "<p>The economic and social impact of the slave trade on Britain changed towns far from the tropics. Bristol, London, and <strong>Liverpool</strong> built huge stone docks, shipyards, and sugar refineries fed by slave-grown Barbados rum and sweet syrup.</p><p>Slave profits funded merchant banks like Heywood’s and Barclays, marine insurers at <strong>Lloyd’s of London</strong>, and Welsh copper smelters. Colonial sugar wealth also paid for early canals and factories across Britain.</p>",
-          "content": "<p>The economic and social impact of the slave trade on Britain changed towns far from the tropics. Bristol, London, and <strong>Liverpool</strong> built huge stone docks, shipyards, and sugar refineries fed by slave-grown Barbados rum and sweet syrup.</p><p>Slave profits funded merchant banks like Heywood’s and Barclays, marine insurers at <strong>Lloyd’s of London</strong>, and Welsh copper smelters. Colonial sugar wealth also paid for early canals and factories across Britain.</p>"
+          "text": "<p><span class=\"para-ref\">[4.1]</span> The economic and social impact of the slave trade on Britain transformed towns far beyond the tropics. <strong>London, Bristol, and Liverpool</strong> built stone docks, busy shipyards, and sugar refineries fed by Barbados rum. Profits backed Heywood’s and Barclays banks, <strong>Lloyd’s of London</strong> marine insurers, Welsh copper smelters, early canals, and industrial factories.</p><p><span class=\"para-ref\">[4.2]</span> Growing outrage over cruelty drove Britain’s abolition movement forward. MP <strong>William Wilberforce</strong> challenged slavery in Parliament while formerly enslaved writer Olaudah Equiano exposed its horrors publicly. Campaigners won the <strong>1807 Slave Trade Act</strong>, banning British trafficking. They later secured the <strong>1833 Abolition Act</strong>, freeing enslaved people across most colonies.</p>",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> The economic and social impact of the slave trade on Britain transformed towns far beyond the tropics. <strong>London, Bristol, and Liverpool</strong> built stone docks, busy shipyards, and sugar refineries fed by Barbados rum. Profits backed Heywood’s and Barclays banks, <strong>Lloyd’s of London</strong> marine insurers, Welsh copper smelters, early canals, and industrial factories.</p><p><span class=\"para-ref\">[4.2]</span> Growing outrage over cruelty drove Britain’s abolition movement forward. MP <strong>William Wilberforce</strong> challenged slavery in Parliament while formerly enslaved writer Olaudah Equiano exposed its horrors publicly. Campaigners won the <strong>1807 Slave Trade Act</strong>, banning British trafficking. They later secured the <strong>1833 Abolition Act</strong>, freeing enslaved people across most colonies.</p>"
         },
         {
           "block_num": 5,
           "title": "Social and Cultural Impact at Home",
-          "text": "<p>Sugar and slavery changed British homes as well as company banks. Hot tea sweetened with cheap West Indian sugar spread from rich parlours into working-class kitchens, transforming national diet and busy coffee houses.</p><p>Small Black British communities also grew in port cities through sailors, servants, and writers such as <strong>Olaudah Equiano</strong> and Ignatius Sancho. By 1750, Atlantic slavery was woven tightly into British daily life, though bold voices soon rose to attack its cruelty.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Caribbean plantations reshaped daily British homes just as deeply as city banks. Cheap West Indian sugar made <strong>sweetened tea</strong> spread rapidly from rich parlours into working-class kitchens. Bustling <strong>coffee houses</strong> and sweet foods became ordinary parts of British diet, linking family tables directly to distant slave-worked estates.</p><p><span class=\"para-ref\">[5.2]</span> By 1750, Atlantic slavery stood woven into everyday British life. Small <strong>Black British</strong> communities took root in port cities as sailors, servants, and respected writers. Formerly enslaved author <strong>Olaudah Equiano</strong> published his powerful life story in 1789 alongside London voices like <strong>Ignatius Sancho</strong>. Their courage helped turn British opinion against slavery.</p>",
           "concept_widget": {
             "placement": "post_stage_5",
             "layout": "pyramid",
@@ -5545,9 +5593,9 @@ const UNIT_DATA = {
               }
             ],
             "discussion_prompt": "Class Discussion: Did private merchants or royal backing drive the Atlantic slave trade more?",
-            "prose_hash": "76801ae68644"
+            "prose_hash": "135517cc37b1"
           },
-          "content": "<p>Sugar and slavery changed British homes as well as company banks. Hot tea sweetened with cheap West Indian sugar spread from rich parlours into working-class kitchens, transforming national diet and busy coffee houses.</p><p>Small Black British communities also grew in port cities through sailors, servants, and writers such as <strong>Olaudah Equiano</strong> and Ignatius Sancho. By 1750, Atlantic slavery was woven tightly into British daily life, though bold voices soon rose to attack its cruelty.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Caribbean plantations reshaped daily British homes just as deeply as city banks. Cheap West Indian sugar made <strong>sweetened tea</strong> spread rapidly from rich parlours into working-class kitchens. Bustling <strong>coffee houses</strong> and sweet foods became ordinary parts of British diet, linking family tables directly to distant slave-worked estates.</p><p><span class=\"para-ref\">[5.2]</span> By 1750, Atlantic slavery stood woven into everyday British life. Small <strong>Black British</strong> communities took root in port cities as sailors, servants, and respected writers. Formerly enslaved author <strong>Olaudah Equiano</strong> published his powerful life story in 1789 alongside London voices like <strong>Ignatius Sancho</strong>. Their courage helped turn British opinion against slavery.</p>"
         }
       ],
       "workbook_stages": [
@@ -5561,7 +5609,7 @@ const UNIT_DATA = {
             "1562 Hawkins Sierra Leone",
             "Queen Elizabeth lent ships"
           ],
-          "prose_hash": "d7f96e743a",
+          "prose_hash": "93063ce800",
           "step": 1,
           "heading": "How did Tudor piracy and John Hawkins launch England’s slave trade?"
         },
@@ -5575,7 +5623,7 @@ const UNIT_DATA = {
             "Tobacco replaced by cane sugar",
             "Harsh Slave Codes passed"
           ],
-          "prose_hash": "c601517e55",
+          "prose_hash": "6927bd7a1b",
           "step": 2,
           "heading": "Why did the sugar boom reshape Barbados and Jamaica from the 1620s?"
         },
@@ -5589,7 +5637,7 @@ const UNIT_DATA = {
             "Crowded Middle Passage decks",
             "Queen Nanny Maroon treaties"
           ],
-          "prose_hash": "69ffdfa067",
+          "prose_hash": "e958e34230",
           "step": 3,
           "heading": "What horrors did captives face and how did enslaved people resist?"
         },
@@ -5603,7 +5651,7 @@ const UNIT_DATA = {
             "Lloyd’s insurance & banks",
             "Sugar refineries & canals"
           ],
-          "prose_hash": "3bf8dc15c2",
+          "prose_hash": "559f4a1af2",
           "step": 4,
           "heading": "How did slave-trade profits transform Bristol, Liverpool, and British banks?"
         },
@@ -5617,7 +5665,7 @@ const UNIT_DATA = {
             "Coffee house trade",
             "Equiano & Black Britons"
           ],
-          "prose_hash": "6131e0bf36",
+          "prose_hash": "8effab949e",
           "step": 5,
           "heading": "What social changes did West Indian sugar and slavery bring to Britain?"
         }
@@ -5634,7 +5682,7 @@ const UNIT_DATA = {
               "1562 Hawkins Sierra Leone",
               "Queen Elizabeth lent ships"
             ],
-            "prose_hash": "d7f96e743a",
+            "prose_hash": "93063ce800",
             "step": 1
           },
           {
@@ -5647,7 +5695,7 @@ const UNIT_DATA = {
               "Tobacco replaced by cane sugar",
               "Harsh Slave Codes passed"
             ],
-            "prose_hash": "c601517e55",
+            "prose_hash": "6927bd7a1b",
             "step": 2
           },
           {
@@ -5660,7 +5708,7 @@ const UNIT_DATA = {
               "Crowded Middle Passage decks",
               "Queen Nanny Maroon treaties"
             ],
-            "prose_hash": "69ffdfa067",
+            "prose_hash": "e958e34230",
             "step": 3
           },
           {
@@ -5673,7 +5721,7 @@ const UNIT_DATA = {
               "Lloyd’s insurance & banks",
               "Sugar refineries & canals"
             ],
-            "prose_hash": "3bf8dc15c2",
+            "prose_hash": "559f4a1af2",
             "step": 4
           },
           {
@@ -5686,7 +5734,7 @@ const UNIT_DATA = {
               "Coffee house trade",
               "Equiano & Black Britons"
             ],
-            "prose_hash": "6131e0bf36",
+            "prose_hash": "8effab949e",
             "step": 5
           }
         ]
@@ -5725,7 +5773,7 @@ const UNIT_DATA = {
           }
         ],
         "discussion_prompt": "Class Discussion: Did private merchants or royal backing drive the Atlantic slave trade more?",
-        "prose_hash": "b4ec3f4730"
+        "prose_hash": "8effab949e46"
       },
       "vocab": [
         {
@@ -5836,7 +5884,7 @@ const UNIT_DATA = {
           "model": "Measured directly from a real Liverpool vessel by naval officers, Source D strips away traders’ excuses by proving bodies were crammed into tiny deck spaces like cargo. Its provenance is strong because Parliament inspected the ship’s real sizes, though the clean drawing hides heat, disease, and cries below deck.",
           "text": "Scale plan drawn from Royal Navy measurements showing 454 enslaved men, women, and children packed side-by-side inside the Liverpool ship Brookes under the 1788 Regulation Act, whereas before that Act she had carried up to 609.",
           "extract": "Scale plan drawn from Royal Navy measurements showing 454 enslaved men, women, and children packed side-by-side inside the Liverpool ship Brookes under the 1788 Regulation Act, whereas before that Act she had carried up to 609.",
-          "caption": "Scale plan drawn from Royal Navy measurements showing 454 enslaved men, women, and children packed side-by-side inside the Liverpool ship Brookes under the 1788 Regulation Act, whereas before that Act she had carried up to 609.",
+          "caption": "Scale plan drawn from Royal Navy measurements showing 454 enslaved men, women, and children packed side-by-side inside the Liverpool ship Brookes under the 1788 Regulation Act, whereas before that Act she had carried up to 609. Exam Note (June 2019 Q2): The transatlantic triangular trade shipped British textiles and guns to West Africa, enslaved Africans across the Middle Passage to Caribbean sugar islands, and sugar, rum, and cotton back to Liverpool and Bristol. Sustained resistance and British abolitionists led by Equiano, Clarkson, and Wilberforce ended the trade in 1807 and slavery across the Empire in 1833.",
           "provenance": "Plymouth Committee / Abolition Society, 1788 (Public Domain).",
           "studio_audio": "/audio/sources/aqa_migration_empires/lesson_5_sD.mp3",
           "studio_voice_label": "Plan and Cross-Section of the Sl…",
@@ -6210,13 +6258,13 @@ const UNIT_DATA = {
           "q": "How did sugar wealth leave moral conflict inside Britain by 1750?",
           "a": "Sweetened tea entered kitchens while bold voices attacked slavery’s cruelty",
           "options": [
-            "Sweetened tea entered kitchens while bold voices attacked slavery’s cruelty",
+            "Sweetened tea entered kitchens while Equiano opposed Atlantic slavery",
             "Everyone backed perpetual slavery",
             "Parliament banned coffee houses",
             "Sugar sales ended in 1750"
           ],
           "explanation": "Enjoying slave-grown sugar while claiming English liberty triggered huge abolition movements.",
-          "answer": "Sweetened tea entered kitchens while bold voices attacked slavery’s cruelty"
+          "answer": "Sweetened tea entered kitchens while Equiano opposed Atlantic slavery"
         }
       ],
       "four_corners": [
@@ -6437,6 +6485,54 @@ const UNIT_DATA = {
               ]
             },
             "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
+          },
+          {
+            "q_num": "Q3",
+            "marks": 8,
+            "question_type": "aqa_significance_8",
+            "stem": "Explain the significance of the slave trade for Britain.",
+            "question": "Explain the significance of the slave trade for Britain’s economic and social development.",
+            "ao": "AO1 (2 marks) + AO2 (6 marks): Short-term and long-term significance.",
+            "id": "aqa_me_l5_exam_q3_slavetrade",
+            "type": "aqa_significance_8",
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "tariff": "8 marks",
+            "paperCode": "AQA Paper 2A (8145/2A/C)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Past-Paper Bridge • June 2019 Q2",
+            "prompt": "Real June 2019 Q2 wording: \"Explain the significance of the Slave Trade for Britain.\" Include triangular trade, port wealth, resistance, and 1807/1833 abolition.",
+            "examiner_tip": "Cover both immediate economic growth in Bristol and Liverpool and long-term impacts including abolition and modern Britain.",
+            "model": "<p>In the short term, the transatlantic triangular trade transformed Britain’s Atlantic economy and port cities. Ships carried manufactured goods to West Africa, enslaved Africans across the Middle Passage to sugar estates, and valuable sugar, rum, and tobacco home. Profits enriched ports such as Bristol, Liverpool, and London, financing docks, banks, and early factories while causing immense human suffering and sparking resistance from enslaved people and Maroons led by Queen Nanny.</p><p>In the long term, the trade shaped Britain’s global empire and domestic politics. Wealth from plantations helped fund the Industrial Revolution, yet eyewitness testimony from Olaudah Equiano and Mary Prince, paired with campaigns by William Wilberforce, led Parliament to abolish the slave trade in 1807 and slavery in 1833. That legacy still shapes modern Britain’s multicultural history.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Basic Explanation",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Simple Statements)",
+                "verdict": "Level 1 (2/8) — Separate short- and long-term impacts with specific evidence.",
+                "text": "<p>The slave trade was very significant for Britain because the triangular trade brought sugar, cotton, and huge profits to port cities like Bristol and Liverpool. It also caused terrible suffering for enslaved Africans until campaigners helped Parliament abolish the slave trade in 1807 and slavery in 1833.</p>"
+              },
+              "tier_5m": {
+                "title": "5/8 Developed Analysis",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Developed Analysis)",
+                "verdict": "Level 3 (5/8) — Strong triangular trade and abolition points; deepen port/banking links.",
+                "text": "<p>In the short term, the slave trade made British ports like Bristol and Liverpool very wealthy. Sugar, rum, and cotton flowed back to Britain through the triangular trade, while enslaved Africans endured terrible suffering and resisted bravely on plantations and in Maroon communities.</p><p>In the long term, plantation profits helped fund Britain’s Industrial Revolution and banks. Campaigns by Equiano, Clarkson, and Wilberforce ended the slave trade in 1807 and slavery in 1833, leaving lasting economic and cultural links between Britain, Africa, and the Caribbean.</p>"
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Model",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (Complex Evaluation)",
+                "verdict": "Level 4 (8/8) — Balanced economic, human, resistance and long-term abolition significance.",
+                "text": "<p>In the short term, the transatlantic triangular trade transformed Britain’s Atlantic economy and port cities. Ships carried manufactured goods to West Africa, enslaved Africans across the Middle Passage to sugar estates, and valuable sugar, rum, and tobacco home. Profits enriched ports such as Bristol, Liverpool, and London, financing docks, banks, and early factories while causing immense human suffering and sparking resistance from enslaved people and Maroons led by Queen Nanny.</p><p>In the long term, the trade shaped Britain’s global empire and domestic politics. Wealth from plantations helped fund the Industrial Revolution, yet eyewitness testimony from Olaudah Equiano and Mary Prince, paired with campaigns by William Wilberforce, led Parliament to abolish the slave trade in 1807 and slavery in 1833. That legacy still shapes modern Britain’s multicultural history.</p>"
+              }
+            },
+            "scaffolding": {
+              "starters": [
+                "In the short term...",
+                "In the long term..."
+              ]
+            }
           }
         ]
       },
@@ -6755,41 +6851,41 @@ const UNIT_DATA = {
         {
           "block_num": 1,
           "title": "Raleigh’s Failed Virginia Dream",
-          "text": "<p>Elizabethan courtier Sir Walter <strong>Raleigh</strong> backed the first English attempts at <strong>colonisation in North America</strong> in the 1580s. He named coastal lands Virginia to honour Elizabeth I and searched for bases to raid Spanish ships. Raleigh sent settlers to Roanoke Island in 1585 and 1587.</p><p>Both efforts collapsed due to poor supply ships, drought, and violent clashes with local Algonquian tribes. By 1590, over 115 settlers vanished without trace, proving single courtiers lacked funds to keep distant colonies alive.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> Elizabethan courtier <strong>Sir Walter Raleigh</strong> backed the first English attempts at <strong>colonisation in North America</strong> during the 1580s. He named coastal lands Virginia to honour Queen Elizabeth I and sought bases for raiding Spanish treasure ships. Raleigh funded two small settlements on Roanoke Island in 1585 and again in 1587.</p><p><span class=\"para-ref\">[1.2]</span> Both efforts collapsed through poor supply ships, harsh drought, and violent clashes with local <strong>Algonquian tribes</strong>. By 1590, over 115 men, women, and children had vanished without trace from Roanoke. This <strong>Lost Colony</strong> proved single courtiers lacked enough money and royal backing to sustain distant overseas colonies across the Atlantic.</p>",
           "image": "/images/aqa_migration_empires/l06_b1_raleigh_roanoke_fort.jpg",
           "image_alt": "Archaeological reconstruction of Ralph Lane’s 1585 earthwork fort at Roanoke Island",
           "caption": "Reconstructed earthen perimeter of Ralph Lane’s 1585 fort on Roanoke Island, site of Raleigh’s \"Lost Colony\".",
-          "content": "<p>Elizabethan courtier Sir Walter <strong>Raleigh</strong> backed the first English attempts at <strong>colonisation in North America</strong> in the 1580s. He named coastal lands Virginia to honour Elizabeth I and searched for bases to raid Spanish ships. Raleigh sent settlers to Roanoke Island in 1585 and 1587.</p><p>Both efforts collapsed due to poor supply ships, drought, and violent clashes with local Algonquian tribes. By 1590, over 115 settlers vanished without trace, proving single courtiers lacked funds to keep distant colonies alive.</p>"
+          "content": "<p><span class=\"para-ref\">[1.1]</span> Elizabethan courtier <strong>Sir Walter Raleigh</strong> backed the first English attempts at <strong>colonisation in North America</strong> during the 1580s. He named coastal lands Virginia to honour Queen Elizabeth I and sought bases for raiding Spanish treasure ships. Raleigh funded two small settlements on Roanoke Island in 1585 and again in 1587.</p><p><span class=\"para-ref\">[1.2]</span> Both efforts collapsed through poor supply ships, harsh drought, and violent clashes with local <strong>Algonquian tribes</strong>. By 1590, over 115 men, women, and children had vanished without trace from Roanoke. This <strong>Lost Colony</strong> proved single courtiers lacked enough money and royal backing to sustain distant overseas colonies across the Atlantic.</p>"
         },
         {
           "block_num": 2,
           "title": "Jamestown and Indigenous Contact",
-          "text": "<p>In 1607, the joint-stock <strong>Virginia Company</strong> pooled merchant cash to build <strong>Jamestown</strong> inside Chesapeake Bay—home of Chief <strong>Powhatan’s</strong> people (<em>Tsenacommacah / Virginia</em>). Set on malarial swamps while gentlemen hunted gold instead of food, two-thirds died during the \"Starving Time\" of 1609–10.</p><p>Friendly contact and relations with <strong>indigenous peoples</strong> kept Jamestown alive. Powhatan’s daughter <strong>Matoaka (Pocahontas)</strong> brokered maize gifts and married settler John Rolfe in 1614. Yet fast English land theft soon sparked bitter Powhatan wars (1622, 1644) and deadly smallpox outbreaks.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> In 1607, the joint-stock <strong>Virginia Company</strong> pooled merchant cash to build <strong>Jamestown</strong> inside Chesapeake Bay. This region was home to Chief Powhatan’s people in Tsenacommacah, which settlers renamed Virginia. Built on malarial swamps while gentlemen hunted gold instead of food, two-thirds died during the Starving Time of 1609–10.</p><p><span class=\"para-ref\">[2.2]</span> Early contact and relations with <strong>indigenous peoples</strong> rescued Jamestown from ruin. Powhatan’s daughter Matoaka, known as Pocahontas, brokered maize gifts and married settler John Rolfe in 1614. Yet spreading English land theft soon provoked the deadly <strong>1622 Powhatan uprising</strong>. Later frontier wars in 1644 and deadly smallpox outbreaks devastated local Indigenous communities.</p>",
           "image": "/images/aqa_migration_empires/l06_b3_john_white_secotan_1585.jpg",
           "image_alt": "Engraving after John White showing the palisaded Algonquian village of Secotan surrounded by maize fields",
           "caption": "Theodor de Bry’s engraving after John White showing Secotan—an ordered Indigenous village growing maize and tobacco.",
-          "content": "<p>In 1607, the joint-stock <strong>Virginia Company</strong> pooled merchant cash to build <strong>Jamestown</strong> inside Chesapeake Bay—home of Chief <strong>Powhatan’s</strong> people (<em>Tsenacommacah / Virginia</em>). Set on malarial swamps while gentlemen hunted gold instead of food, two-thirds died during the \"Starving Time\" of 1609–10.</p><p>Friendly contact and relations with <strong>indigenous peoples</strong> kept Jamestown alive. Powhatan’s daughter <strong>Matoaka (Pocahontas)</strong> brokered maize gifts and married settler John Rolfe in 1614. Yet fast English land theft soon sparked bitter Powhatan wars (1622, 1644) and deadly smallpox outbreaks.</p>"
+          "content": "<p><span class=\"para-ref\">[2.1]</span> In 1607, the joint-stock <strong>Virginia Company</strong> pooled merchant cash to build <strong>Jamestown</strong> inside Chesapeake Bay. This region was home to Chief Powhatan’s people in Tsenacommacah, which settlers renamed Virginia. Built on malarial swamps while gentlemen hunted gold instead of food, two-thirds died during the Starving Time of 1609–10.</p><p><span class=\"para-ref\">[2.2]</span> Early contact and relations with <strong>indigenous peoples</strong> rescued Jamestown from ruin. Powhatan’s daughter Matoaka, known as Pocahontas, brokered maize gifts and married settler John Rolfe in 1614. Yet spreading English land theft soon provoked the deadly <strong>1622 Powhatan uprising</strong>. Later frontier wars in 1644 and deadly smallpox outbreaks devastated local Indigenous communities.</p>"
         },
         {
           "block_num": 3,
           "title": "Tobacco, Land and Colonial Commodities",
-          "text": "<p>Jamestown survived through valuable <strong>commodities</strong> rather than silver mines. Around 1612, John Rolfe grew smooth sweet <strong>tobacco</strong> in Virginia. Exports exploded from 2,000 pounds to 500,000 pounds within ten years, feeding rising London tavern smoking habits and huge royal tax returns.</p><p>Further north, Newfoundland cod fisheries, New England pine ship masts, and Hudson’s Bay beaver furs tied British shops to North America. Reliable exports gave colonists steady royal backing.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Jamestown survived through export <strong>commodities</strong> rather than hidden silver mines. Around 1612, John Rolfe grew smooth sweet <strong>tobacco</strong> in Virginia. Exports soared from 2,000 pounds to 500,000 pounds within ten years, feeding London tavern smoking and royal taxes. Further north, Newfoundland cod, pine ship masts, and Hudson’s Bay beaver furs linked British trade westward.</p><p><span class=\"para-ref\">[3.2]</span> Still, booming tobacco could not save the Virginia Company after the 1622 uprising destroyed farms and investor confidence. Deep in debt, the company collapsed completely within two years. In 1624, <strong>King James I</strong> took direct Crown control, turning struggling Virginia into Britain’s first <strong>royal colony</strong> across North America.</p>",
           "image": "/images/aqa_migration_empires/l06_b5_jamestown_colonisation_1607.jpg",
           "image_alt": "Title page of Captain John Smith’s 1612 Map of Virginia describing commodities, people, and government",
           "caption": "Title page of Captain John Smith’s 1612 book describing Virginia’s \"Commodities, People, Government and Religion\".",
-          "content": "<p>Jamestown survived through valuable <strong>commodities</strong> rather than silver mines. Around 1612, John Rolfe grew smooth sweet <strong>tobacco</strong> in Virginia. Exports exploded from 2,000 pounds to 500,000 pounds within ten years, feeding rising London tavern smoking habits and huge royal tax returns.</p><p>Further north, Newfoundland cod fisheries, New England pine ship masts, and Hudson’s Bay beaver furs tied British shops to North America. Reliable exports gave colonists steady royal backing.</p>",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Jamestown survived through export <strong>commodities</strong> rather than hidden silver mines. Around 1612, John Rolfe grew smooth sweet <strong>tobacco</strong> in Virginia. Exports soared from 2,000 pounds to 500,000 pounds within ten years, feeding London tavern smoking and royal taxes. Further north, Newfoundland cod, pine ship masts, and Hudson’s Bay beaver furs linked British trade westward.</p><p><span class=\"para-ref\">[3.2]</span> Still, booming tobacco could not save the Virginia Company after the 1622 uprising destroyed farms and investor confidence. Deep in debt, the company collapsed completely within two years. In 1624, <strong>King James I</strong> took direct Crown control, turning struggling Virginia into Britain’s first <strong>royal colony</strong> across North America.</p>",
           "pair_bridge": "Commercial tobacco wealth vs Chief Powhatan's warning"
         },
         {
           "block_num": 4,
           "title": "The Pilgrim Fathers and New England",
-          "text": "<p>Profitable crops were joined in 1620 by fierce religious faith when 102 settlers aboard the <em>Mayflower</em> landed at Cape Cod. Called the <strong>Pilgrim Fathers</strong>, these Puritans fled Church of England rules to found Plymouth Colony. On board they signed the <strong>Mayflower Compact</strong>, pledging local self-government under God.</p><p>During the 1630s, twenty thousand more Puritan families built tidy farms across Massachusetts. Wampanoag leader Massasoit shared vital food crops at first, yet spreading English cattle and land claims eventually sparked bloody frontier wars like King Philip’s War (1675).</p>",
-          "content": "<p>Profitable crops were joined in 1620 by fierce religious faith when 102 settlers aboard the <em>Mayflower</em> landed at Cape Cod. Called the <strong>Pilgrim Fathers</strong>, these Puritans fled Church of England rules to found Plymouth Colony. On board they signed the <strong>Mayflower Compact</strong>, pledging local self-government under God.</p><p>During the 1630s, twenty thousand more Puritan families built tidy farms across Massachusetts. Wampanoag leader Massasoit shared vital food crops at first, yet spreading English cattle and land claims eventually sparked bloody frontier wars like King Philip’s War (1675).</p>"
+          "text": "<p><span class=\"para-ref\">[4.1]</span> In 1620, fierce religious faith carried 102 settlers aboard the <em>Mayflower</em> across the Atlantic to Cape Cod. Known as the <strong>Pilgrim Fathers</strong>, these Puritan Separatists fled Church of England rules to found Plymouth Colony. On board they signed the <strong>Mayflower Compact</strong>, pledging local self-government under God in a harsh new land.</p><p><span class=\"para-ref\">[4.2]</span> During the 1630s, twenty thousand more Puritan families sailed west to build tidy farming towns across <strong>Massachusetts</strong>. Wampanoag leader Massasoit shared vital food crops with newcomers at first. Yet spreading English cattle and aggressive land claims steadily eroded trust. Those clashes erupted into bloody frontier conflict during <strong>King Philip’s War</strong> in 1675.</p>",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> In 1620, fierce religious faith carried 102 settlers aboard the <em>Mayflower</em> across the Atlantic to Cape Cod. Known as the <strong>Pilgrim Fathers</strong>, these Puritan Separatists fled Church of England rules to found Plymouth Colony. On board they signed the <strong>Mayflower Compact</strong>, pledging local self-government under God in a harsh new land.</p><p><span class=\"para-ref\">[4.2]</span> During the 1630s, twenty thousand more Puritan families sailed west to build tidy farming towns across <strong>Massachusetts</strong>. Wampanoag leader Massasoit shared vital food crops with newcomers at first. Yet spreading English cattle and aggressive land claims steadily eroded trust. Those clashes erupted into bloody frontier conflict during <strong>King Philip’s War</strong> in 1675.</p>"
         },
         {
           "block_num": 5,
           "title": "Indentured Servants and Bound Labour",
-          "text": "<p>Growing endless Virginia tobacco needed thousands of workers, met at first by poor English, Scottish, and Irish <strong>indentured servants</strong>. Signing four-to-seven-year contracts to pay their ship fare, young workers cleared swamps under harsh rules in return for later land grants.</p><p>Almost half died before finishing service while rich planters kept the best river acres. Fears of rebellious ex-servants after Bacon’s 1676 revolt soon pushed Virginia planters toward lifelong African slavery.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Growing endless Virginia tobacco fields demanded thousands of hardy labourers each planting season. Planters relied at first on poor English, Scottish, and Irish <strong>indentured servants</strong>. Young migrants signed four-to-seven-year unpaid contracts to pay their Atlantic ship fare. In return, they cleared swamps under harsh rules while hoping for later land grants.</p><p><span class=\"para-ref\">[5.2]</span> Almost half of these workers died from swamp fever, poor food, and exhaustion before finishing service. Meanwhile, wealthy planters kept the richest river acres for themselves. Fears of angry ex-servants after <strong>Bacon’s 1676 revolt</strong> soon pushed Virginia planters to abandon contracts and turn toward lifelong <strong>African slavery</strong> instead.</p>",
           "concept_widget": {
             "placement": "post_stage_5",
             "layout": "matrix",
@@ -6818,9 +6914,9 @@ const UNIT_DATA = {
               }
             ],
             "discussion_prompt": "Class Discussion: Did English settlers move to North America mainly for tobacco profits, or religious freedom?",
-            "prose_hash": "f4794eaa17b9"
+            "prose_hash": "ffc3a8f3d4db"
           },
-          "content": "<p>Growing endless Virginia tobacco needed thousands of workers, met at first by poor English, Scottish, and Irish <strong>indentured servants</strong>. Signing four-to-seven-year contracts to pay their ship fare, young workers cleared swamps under harsh rules in return for later land grants.</p><p>Almost half died before finishing service while rich planters kept the best river acres. Fears of rebellious ex-servants after Bacon’s 1676 revolt soon pushed Virginia planters toward lifelong African slavery.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Growing endless Virginia tobacco fields demanded thousands of hardy labourers each planting season. Planters relied at first on poor English, Scottish, and Irish <strong>indentured servants</strong>. Young migrants signed four-to-seven-year unpaid contracts to pay their Atlantic ship fare. In return, they cleared swamps under harsh rules while hoping for later land grants.</p><p><span class=\"para-ref\">[5.2]</span> Almost half of these workers died from swamp fever, poor food, and exhaustion before finishing service. Meanwhile, wealthy planters kept the richest river acres for themselves. Fears of angry ex-servants after <strong>Bacon’s 1676 revolt</strong> soon pushed Virginia planters to abandon contracts and turn toward lifelong <strong>African slavery</strong> instead.</p>"
         }
       ],
       "workbook_stages": [
@@ -6834,7 +6930,7 @@ const UNIT_DATA = {
             "Short of funds & supplies",
             "Algonquian conflict"
           ],
-          "prose_hash": "d4a39ce725",
+          "prose_hash": "06f4b1197c",
           "step": 1,
           "heading": "Why did Sir Walter Raleigh’s 1580s Roanoke colonies vanish?"
         },
@@ -6848,7 +6944,7 @@ const UNIT_DATA = {
             "Powhatan maize & Pocahontas",
             "Smallpox & 1622–44 land wars"
           ],
-          "prose_hash": "65ed593de8",
+          "prose_hash": "ef769a75cb",
           "step": 2,
           "heading": "Why did Jamestown struggle and how did relations with Indigenous nations shift?"
         },
@@ -6862,7 +6958,7 @@ const UNIT_DATA = {
             "London tax & tavern boom",
             "Furs, cod & ship masts"
           ],
-          "prose_hash": "b81ee9051d",
+          "prose_hash": "4a3f57ee56",
           "step": 3,
           "heading": "How did tobacco and commodities rescue colonial settlement in North America?"
         },
@@ -6876,7 +6972,7 @@ const UNIT_DATA = {
             "Mayflower Compact self-rule",
             "1630s Massasoit to war"
           ],
-          "prose_hash": "9efdf497e8",
+          "prose_hash": "60fc7a9fc5",
           "step": 4,
           "heading": "Why did the Pilgrim Fathers sail on the Mayflower (1620) to New England?"
         },
@@ -6890,7 +6986,7 @@ const UNIT_DATA = {
             "High swamp death rates",
             "1676 revolt shifts labour"
           ],
-          "prose_hash": "cb2147daf7",
+          "prose_hash": "6fee92e2e8",
           "step": 5,
           "heading": "Why did planters hire British indentured servants before turning to slavery?"
         }
@@ -6907,7 +7003,7 @@ const UNIT_DATA = {
               "Short of funds & supplies",
               "Algonquian conflict"
             ],
-            "prose_hash": "d4a39ce725",
+            "prose_hash": "06f4b1197c",
             "step": 1
           },
           {
@@ -6920,7 +7016,7 @@ const UNIT_DATA = {
               "Powhatan maize & Pocahontas",
               "Smallpox & 1622–44 land wars"
             ],
-            "prose_hash": "65ed593de8",
+            "prose_hash": "ef769a75cb",
             "step": 2
           },
           {
@@ -6933,7 +7029,7 @@ const UNIT_DATA = {
               "London tax & tavern boom",
               "Furs, cod & ship masts"
             ],
-            "prose_hash": "b81ee9051d",
+            "prose_hash": "4a3f57ee56",
             "step": 3
           },
           {
@@ -6946,7 +7042,7 @@ const UNIT_DATA = {
               "Mayflower Compact self-rule",
               "1630s Massasoit to war"
             ],
-            "prose_hash": "9efdf497e8",
+            "prose_hash": "60fc7a9fc5",
             "step": 4
           },
           {
@@ -6959,7 +7055,7 @@ const UNIT_DATA = {
               "High swamp death rates",
               "1676 revolt shifts labour"
             ],
-            "prose_hash": "cb2147daf7",
+            "prose_hash": "6fee92e2e8",
             "step": 5
           }
         ]
@@ -6992,7 +7088,7 @@ const UNIT_DATA = {
           }
         ],
         "discussion_prompt": "Class Discussion: Did English settlers move to North America mainly for tobacco profits, or religious freedom?",
-        "prose_hash": "9d61167514"
+        "prose_hash": "6fee92e2e8e6"
       },
       "vocab": [
         {
@@ -7080,7 +7176,7 @@ const UNIT_DATA = {
           "model": "Source C clearly reveals how tobacco reshaped both Britain and Virginia: packed wooden barrels enriched merchants and spread British pipe smoking, while proving plantations moved brutally from white indentured servants to enslaved African field workers.",
           "text": "Commercial tobacco label showing a wealthy planter smoking a clay pipe beneath a shade while enslaved workers carry hoes past packed tobacco hogshead barrels.",
           "extract": "Commercial tobacco label showing a wealthy planter smoking a clay pipe beneath a shade while enslaved workers carry hoes past packed tobacco hogshead barrels.",
-          "caption": "Commercial tobacco label showing a wealthy planter smoking a clay pipe beneath a shade while enslaved workers carry hoes past packed tobacco hogshead barrels.",
+          "caption": "Commercial tobacco label showing a wealthy planter smoking a clay pipe beneath a shade while enslaved workers carry hoes past packed tobacco hogshead barrels. Exam Note (June 2024 Q3): After the deadly 1622 Powhatan uprising and financial collapse of the Virginia Company, King James I revoked its charter in 1624 and made Virginia a royal colony under direct Crown rule — paralleling Parliament’s 1773 Regulating Act curbing the East India Company.",
           "provenance": "Virginia Planters Tobacco Print, Wikimedia Commons (CC BY-SA 4.0).",
           "studio_audio": "/audio/sources/aqa_migration_empires/lesson_6_sC.mp3",
           "studio_voice_label": "The Virginia Planters Best Tobac…",
@@ -7361,13 +7457,13 @@ const UNIT_DATA = {
           "q": "How did commodities save Virginia where gold hunting had failed?",
           "a": "Reliable export crops gave colonists steady royal backing",
           "options": [
-            "Reliable export crops gave colonists steady royal backing",
+            "Export commodities like sweet tobacco fed London taxes and trade",
             "Gold mines opened under Plymouth",
             "Indians mined silver for London",
             "Tobacco stopped English trade"
           ],
           "explanation": "Farming export crops created durable economic roots across the Thirteen Colonies.",
-          "answer": "Reliable export crops gave colonists steady royal backing"
+          "answer": "Export commodities like sweet tobacco fed London taxes and trade"
         },
         {
           "stage": 4,
@@ -7700,6 +7796,54 @@ const UNIT_DATA = {
               ]
             },
             "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
+          },
+          {
+            "q_num": "Q3",
+            "marks": 8,
+            "question_type": "aqa_compare_8",
+            "stem": "Explain two ways in which the Crown’s takeover of Virginia in 1624 and Parliament’s control over the East India Company from 1773 were similar.",
+            "question": "Explain two ways in which the establishment of North American colonies and the East India Company’s rule in India were similar.",
+            "ao": "AO1 (4 marks) + AO2 (4 marks): Two explained similarities across periods.",
+            "id": "aqa_me_l6_exam_q3_virginia1624",
+            "type": "aqa_compare_8",
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "tariff": "8 marks",
+            "paperCode": "AQA Paper 2A (8145/2A/C)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Past-Paper Bridge • June 2024 Q3",
+            "prompt": "Real June 2024 Q3 wording: \"Explain two ways in which the Crown’s takeover of the Virginia colony in 1624 and Parliament’s control over the East India Company’s rule in India from 1773 were similar.\"",
+            "examiner_tip": "Explain two clear similarities linking company failure and state power across both 1624 Virginia and 1773 India. Keep dates natural in prose with zero parentheses.",
+            "model": "<p>One key similarity is that both takeovers followed severe crisis, violence, and financial collapse under private trading companies. In Virginia, the deadly 1622 Powhatan uprising and crushing debts bankrupted the Virginia Company, prompting King James I to cancel its charter in 1624 and establish direct royal rule. Likewise, devastating famine, corruption, and near-bankruptcy under the East India Company pushed Parliament to pass the 1773 Regulating Act and oversee Bengal directly.</p><p>A second similarity is that both interventions permanently expanded British state power overseas. Making Virginia a royal colony allowed the Crown to tax booming tobacco exports, appoint governors, and guide colonial laws. Similarly, the 1773 Act created a Governor-General in Calcutta, shifting British involvement in India from private merchant profit towards lasting imperial government.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Basic Explanation",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Simple Statements)",
+                "verdict": "Level 1 (2/8) — State two distinct similarities backed by exact facts from both colonies.",
+                "text": "<p>Both the Crown takeover of Virginia in 1624 and the 1773 Regulating Act in India happened when British rulers stepped in to take control from private trading companies that had fallen into debt and disorder. In both cases, the British government gained stronger power over overseas colonies.</p>"
+              },
+              "tier_5m": {
+                "title": "5/8 Developed Analysis",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Developed Analysis)",
+                "verdict": "Level 3 (5/8) — Clear paired similarities; add 1622 Powhatan uprising and Governor-General details.",
+                "text": "<p>First, both takeovers happened because private companies ran into serious trouble. The Virginia Company struggled after the 1622 Powhatan attack and debts, so the Crown took control in 1624. In India, the East India Company faced famine and corruption, so Parliament stepped in during 1773.</p><p>Second, both moves gave the British government more control and money. In Virginia, the Crown appointed governors and taxed tobacco. In India, Parliament began supervising company rule and later placed India under full British control.</p>"
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Model",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (Complex Evaluation)",
+                "verdict": "Level 4 (8/8) — Two sharp thematic similarities anchored to 1624 Virginia and 1773 India.",
+                "text": "<p>One key similarity is that both takeovers followed severe crisis, violence, and financial collapse under private trading companies. In Virginia, the deadly 1622 Powhatan uprising and crushing debts bankrupted the Virginia Company, prompting King James I to cancel its charter in 1624 and establish direct royal rule. Likewise, devastating famine, corruption, and near-bankruptcy under the East India Company pushed Parliament to pass the 1773 Regulating Act and oversee Bengal directly.</p><p>A second similarity is that both interventions permanently expanded British state power overseas. Making Virginia a royal colony allowed the Crown to tax booming tobacco exports, appoint governors, and guide colonial laws. Similarly, the 1773 Act created a Governor-General in Calcutta, shifting British involvement in India from private merchant profit towards lasting imperial government.</p>"
+              }
+            },
+            "scaffolding": {
+              "starters": [
+                "One key similarity is...",
+                "A second similarity is..."
+              ]
+            }
           }
         ]
       },
@@ -8018,41 +8162,41 @@ const UNIT_DATA = {
         {
           "block_num": 1,
           "title": "Debt, Taxation and the 1763 Proclamation",
-          "text": "<p>Ironically, Britain’s crisis grew straight out of victory. In the Seven Years’ War (1756–63), British troops won French Canada, yet London ended deep in debt. To help pay for border forts, ministers passed the <strong>1765 Stamp Act</strong>, taxing paper deeds, news sheets, and playing cards.</p><p>Angry settlers shouted <strong>\"no taxation without representation\"</strong> because they elected zero MPs to Westminster. Worse, King George III’s <strong>1763 Royal Proclamation</strong> stopped settlers grabbing Indigenous land west of the hills, angering rich planters like George Washington.</p>",
-          "content": "<p>Ironically, Britain’s crisis grew straight out of victory. In the Seven Years’ War (1756–63), British troops won French Canada, yet London ended deep in debt. To help pay for border forts, ministers passed the <strong>1765 Stamp Act</strong>, taxing paper deeds, news sheets, and playing cards.</p><p>Angry settlers shouted <strong>\"no taxation without representation\"</strong> because they elected zero MPs to Westminster. Worse, King George III’s <strong>1763 Royal Proclamation</strong> stopped settlers grabbing Indigenous land west of the hills, angering rich planters like George Washington.</p>"
+          "text": "<p><span class=\"para-ref\">[1.1]</span> Britain’s American crisis grew straight out of dramatic military victory. In the Seven Years’ War (1756–63), British forces captured French Canada from rival France. Yet victory left London buried deep in debt. To pay for frontier border forts, ministers passed the <strong>1765 Stamp Act</strong>, taxing paper deeds, news sheets, and playing cards.</p><p><span class=\"para-ref\">[1.2]</span> Angry colonists shouted <strong>“no taxation without representation”</strong> because they elected zero MPs to Westminster. Worse, King George III’s <strong>1763 Royal Proclamation</strong> barred settlers from claiming Indigenous land west of the mountains. That boundary deeply angered ambitious colonial planters and wealthy land speculators such as George Washington.</p>",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> Britain’s American crisis grew straight out of dramatic military victory. In the Seven Years’ War (1756–63), British forces captured French Canada from rival France. Yet victory left London buried deep in debt. To pay for frontier border forts, ministers passed the <strong>1765 Stamp Act</strong>, taxing paper deeds, news sheets, and playing cards.</p><p><span class=\"para-ref\">[1.2]</span> Angry colonists shouted <strong>“no taxation without representation”</strong> because they elected zero MPs to Westminster. Worse, King George III’s <strong>1763 Royal Proclamation</strong> barred settlers from claiming Indigenous land west of the mountains. That boundary deeply angered ambitious colonial planters and wealthy land speculators such as George Washington.</p>"
         },
         {
           "block_num": 2,
           "title": "Boston Flashpoints and Ideas of Liberty",
-          "text": "<p>Protests turned bloody quickly in Boston. In March 1770, panicked British troops fired into a shouting crowd during the <strong>Boston Massacre</strong>, killing five locals including mixed-heritage sailor Crispus Attucks. In 1773, rebels dressed as Mohawks threw 342 chests of taxed tea into Boston Bay during the <strong>Boston Tea Party</strong>.</p><p>When London punished Boston by shutting its port, English-born writer <strong>Thomas Paine</strong> wrote <em>Common Sense</em> in January 1776. His plain words urged settlers that an island king should no longer rule a continent.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> Colonial protests turned deadly fast on the streets of Boston. In March 1770, panicked British troops fired into an angry crowd during the <strong>Boston Massacre</strong>, killing five locals including mixed-heritage sailor Crispus Attucks. In 1773, Patriots dressed as Mohawks dumped 342 chests of taxed tea into Boston Harbour during the <strong>Boston Tea Party</strong>.</p><p><span class=\"para-ref\">[2.2]</span> London punished Massachusetts by closing Boston’s busy port and tightening royal control. In January 1776, English-born writer <strong>Thomas Paine</strong> published his bestselling pamphlet <em>Common Sense</em>. Written in bold plain English, his book persuaded ordinary colonists that an island king should never rule a free continent.</p>",
           "image": "/images/aqa_migration_empires/l07_b1_boston_massacre_revere.jpg",
           "image_alt": "Paul Revere’s 1770 engraving depicting British Redcoats firing upon civilians in King Street, Boston",
           "caption": "Paul Revere’s 1770 print of the Boston Massacre, turning a street clash into anti-British outrage.",
-          "content": "<p>Protests turned bloody quickly in Boston. In March 1770, panicked British troops fired into a shouting crowd during the <strong>Boston Massacre</strong>, killing five locals including mixed-heritage sailor Crispus Attucks. In 1773, rebels dressed as Mohawks threw 342 chests of taxed tea into Boston Bay during the <strong>Boston Tea Party</strong>.</p><p>When London punished Boston by shutting its port, English-born writer <strong>Thomas Paine</strong> wrote <em>Common Sense</em> in January 1776. His plain words urged settlers that an island king should no longer rule a continent.</p>"
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Colonial protests turned deadly fast on the streets of Boston. In March 1770, panicked British troops fired into an angry crowd during the <strong>Boston Massacre</strong>, killing five locals including mixed-heritage sailor Crispus Attucks. In 1773, Patriots dressed as Mohawks dumped 342 chests of taxed tea into Boston Harbour during the <strong>Boston Tea Party</strong>.</p><p><span class=\"para-ref\">[2.2]</span> London punished Massachusetts by closing Boston’s busy port and tightening royal control. In January 1776, English-born writer <strong>Thomas Paine</strong> published his bestselling pamphlet <em>Common Sense</em>. Written in bold plain English, his book persuaded ordinary colonists that an island king should never rule a free continent.</p>"
         },
         {
           "block_num": 3,
           "title": "Lexington, Saratoga and World War",
-          "text": "<p>War broke out at Lexington in April 1775, before Congress signed the <strong>Declaration of Independence</strong> in July 1776. Early British forces seized New York and Philadelphia, yet 3,000 miles of sea supply line slowed British orders while General <strong>George Washington</strong> kept rebel troops united.</p><p>Everything shifted in October 1777 when British General Burgoyne gave up his army at <strong>Saratoga</strong>. Sure rebels could win, rival <strong>France</strong> signed a 1778 war pact with America, soon backed by Spain and Dutch ships.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Open fighting began at Lexington in April 1775. Congress signed the <strong>Declaration of Independence</strong> in July 1776. Early British forces captured New York and Philadelphia with relative ease. However, 3,000 miles of Atlantic supply line delayed vital royal orders, while General <strong>George Washington</strong> kept the battered rebel army united.</p><p><span class=\"para-ref\">[3.2]</span> The entire war shifted sharply in October 1777 when British General Burgoyne surrendered at the <strong>Battle of Saratoga</strong>. Convinced American rebels could defeat Britain, rival <strong>France</strong> signed a formal war pact in 1778. Spain and Dutch fleets soon joined against Britain, turning a colonial rising into a dangerous global war.</p>",
           "image": "/images/aqa_migration_empires/l07_b3_saratoga_surrender_1777.jpg",
           "image_alt": "Historical painting showing British General Burgoyne surrendering his sword at Saratoga in October 1777",
           "caption": "Surrender of General Burgoyne at Saratoga (October 1777), the turning point bringing France into war.",
-          "content": "<p>War broke out at Lexington in April 1775, before Congress signed the <strong>Declaration of Independence</strong> in July 1776. Early British forces seized New York and Philadelphia, yet 3,000 miles of sea supply line slowed British orders while General <strong>George Washington</strong> kept rebel troops united.</p><p>Everything shifted in October 1777 when British General Burgoyne gave up his army at <strong>Saratoga</strong>. Sure rebels could win, rival <strong>France</strong> signed a 1778 war pact with America, soon backed by Spain and Dutch ships.</p>"
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Open fighting began at Lexington in April 1775. Congress signed the <strong>Declaration of Independence</strong> in July 1776. Early British forces captured New York and Philadelphia with relative ease. However, 3,000 miles of Atlantic supply line delayed vital royal orders, while General <strong>George Washington</strong> kept the battered rebel army united.</p><p><span class=\"para-ref\">[3.2]</span> The entire war shifted sharply in October 1777 when British General Burgoyne surrendered at the <strong>Battle of Saratoga</strong>. Convinced American rebels could defeat Britain, rival <strong>France</strong> signed a formal war pact in 1778. Spain and Dutch fleets soon joined against Britain, turning a colonial rising into a dangerous global war.</p>"
         },
         {
           "block_num": 4,
           "title": "Black Loyalists, Indigenous Allies and Yorktown",
-          "text": "<p>War split North American peoples sharply. Most Iroquois nations backed George III to shield homes from frontier settlers. Meanwhile, up to 20,000 enslaved people ran to British lines after <strong>Lord Dunmore’s 1775 Proclamation</strong> promised freedom for fleeing rebel masters.</p><p>In October 1781, French warships blocked Chesapeake Bay, trapping British general Lord Cornwallis at <strong>Yorktown</strong>. Forced to lay down arms with 8,000 men, Britain made peace in the 1783 <strong>Treaty of Paris</strong>, sealing the <strong>loss of American colonies</strong>.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> War divided North American peoples sharply across every colony and valley. Most Iroquois nations backed George III to protect their homelands from expanding frontier settlers. Meanwhile, up to 20,000 enslaved people fled rebel masters toward British lines under <strong>Lord Dunmore’s 1775 Proclamation</strong>, promising freedom for serving the Crown.</p><p><span class=\"para-ref\">[4.2]</span> In October 1781, French warships sealed Chesapeake Bay and blocked British rescues. Trapped at <strong>Yorktown</strong>, General Lord Cornwallis surrendered with 8,000 British soldiers and heavy cannon. That crushing defeat ended London’s realistic hope of reconquering America. Peace followed in the 1783 Treaty of Paris, confirming Britain’s permanent <strong>loss of American colonies</strong>.</p>",
           "image": "/images/aqa_migration_empires/l07_b5_yorktown_cornwallis_1781.jpg",
           "image_alt": "John Trumbull’s painting of Lord Cornwallis’s British army surrendering at Yorktown in October 1781",
           "caption": "Surrender at Yorktown (October 1781), where French warships trapped Lord Cornwallis against allied lines.",
-          "content": "<p>War split North American peoples sharply. Most Iroquois nations backed George III to shield homes from frontier settlers. Meanwhile, up to 20,000 enslaved people ran to British lines after <strong>Lord Dunmore’s 1775 Proclamation</strong> promised freedom for fleeing rebel masters.</p><p>In October 1781, French warships blocked Chesapeake Bay, trapping British general Lord Cornwallis at <strong>Yorktown</strong>. Forced to lay down arms with 8,000 men, Britain made peace in the 1783 <strong>Treaty of Paris</strong>, sealing the <strong>loss of American colonies</strong>.</p>",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> War divided North American peoples sharply across every colony and valley. Most Iroquois nations backed George III to protect their homelands from expanding frontier settlers. Meanwhile, up to 20,000 enslaved people fled rebel masters toward British lines under <strong>Lord Dunmore’s 1775 Proclamation</strong>, promising freedom for serving the Crown.</p><p><span class=\"para-ref\">[4.2]</span> In October 1781, French warships sealed Chesapeake Bay and blocked British rescues. Trapped at <strong>Yorktown</strong>, General Lord Cornwallis surrendered with 8,000 British soldiers and heavy cannon. That crushing defeat ended London’s realistic hope of reconquering America. Peace followed in the 1783 Treaty of Paris, confirming Britain’s permanent <strong>loss of American colonies</strong>.</p>",
           "pair_bridge": "Iroquois frontier loyalty vs Dunmore's emancipation offer"
         },
         {
           "block_num": 5,
           "title": "Migration Shock and Britain’s Imperial Pivot",
-          "text": "<p>Defeat in 1783 sparked vast forced and chosen flights around the sea lanes. Around 80,000 white Loyalists and 3,000 freed <strong>Black Loyalists</strong> sailed on British ships to Nova Scotia, Sierra Leone, and London. Meanwhile, Indigenous nations lost British shields against fast US western expansion.</p><p>Yet the <strong>War of Independence</strong> did not kill Britain’s empire—it shifted its focus. Deprived of Georgia gaols and old trade laws, Britain turned east toward Botany Bay, Canada, and India. Soon, free trade with the new United States boomed faster than old colonial taxes.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Defeat in 1783 sparked vast forced and chosen flights across Atlantic sea lanes. Around 80,000 white Loyalists and 3,000 freed <strong>Black Loyalists</strong> sailed aboard British vessels to Nova Scotia, Canada, Sierra Leone, and London. Meanwhile, Indigenous nations lost vital British shields against rapid westward expansion by the new United States.</p><p><span class=\"para-ref\">[5.2]</span> Yet the <strong>War of Independence</strong> did not kill Britain’s empire. Instead, it drove British rulers to shift their focus eastward across the globe. Having lost Georgia gaols for prisoners, Britain shipped convicts to <strong>Botany Bay</strong> in Australia and expanded India trade. Soon free trade with America boomed faster than old taxes.</p>",
           "concept_widget": {
             "placement": "post_stage_5",
             "layout": "domino",
@@ -8086,9 +8230,9 @@ const UNIT_DATA = {
               }
             ],
             "discussion_prompt": "Class Discussion: Did Britain lose America because of colonial taxes, or because France intervened after Saratoga?",
-            "prose_hash": "04e7cbb035fe"
+            "prose_hash": "0cad4fbf5724"
           },
-          "content": "<p>Defeat in 1783 sparked vast forced and chosen flights around the sea lanes. Around 80,000 white Loyalists and 3,000 freed <strong>Black Loyalists</strong> sailed on British ships to Nova Scotia, Sierra Leone, and London. Meanwhile, Indigenous nations lost British shields against fast US western expansion.</p><p>Yet the <strong>War of Independence</strong> did not kill Britain’s empire—it shifted its focus. Deprived of Georgia gaols and old trade laws, Britain turned east toward Botany Bay, Canada, and India. Soon, free trade with the new United States boomed faster than old colonial taxes.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Defeat in 1783 sparked vast forced and chosen flights across Atlantic sea lanes. Around 80,000 white Loyalists and 3,000 freed <strong>Black Loyalists</strong> sailed aboard British vessels to Nova Scotia, Canada, Sierra Leone, and London. Meanwhile, Indigenous nations lost vital British shields against rapid westward expansion by the new United States.</p><p><span class=\"para-ref\">[5.2]</span> Yet the <strong>War of Independence</strong> did not kill Britain’s empire. Instead, it drove British rulers to shift their focus eastward across the globe. Having lost Georgia gaols for prisoners, Britain shipped convicts to <strong>Botany Bay</strong> in Australia and expanded India trade. Soon free trade with America boomed faster than old taxes.</p>"
         }
       ],
       "workbook_stages": [
@@ -8102,7 +8246,7 @@ const UNIT_DATA = {
             "1765 Stamp Act taxes",
             "No taxation without votes"
           ],
-          "prose_hash": "747a561900",
+          "prose_hash": "7fd0522bbf",
           "step": 1,
           "heading": "Why did winning the Seven Years’ War (1763) spark colonial anger?"
         },
@@ -8116,7 +8260,7 @@ const UNIT_DATA = {
             "1773 Boston Tea Party",
             "1776 Common Sense pamphlet"
           ],
-          "prose_hash": "c0771742de",
+          "prose_hash": "d1f68ffce2",
           "step": 2,
           "heading": "How did Boston protests and Thomas Paine push colonists toward rebellion?"
         },
@@ -8130,7 +8274,7 @@ const UNIT_DATA = {
             "1777 Burgoyne surrender",
             "1778 French navy & cash"
           ],
-          "prose_hash": "7c7687fb9b",
+          "prose_hash": "110e9c954d",
           "step": 3,
           "heading": "Why was Saratoga (1777) the decisive turning point of the war?"
         },
@@ -8144,7 +8288,7 @@ const UNIT_DATA = {
             "Iroquois Crown alliance",
             "French fleet blocks Yorktown"
           ],
-          "prose_hash": "e879709408",
+          "prose_hash": "433bd93b69",
           "step": 4,
           "heading": "Who backed Britain and why did Cornwallis surrender at Yorktown (1781)?"
         },
@@ -8158,7 +8302,7 @@ const UNIT_DATA = {
             "Australia & India turn",
             "Booming free US trade"
           ],
-          "prose_hash": "e36ce75ba4",
+          "prose_hash": "fb183925c9",
           "step": 5,
           "heading": "How did the 1783 loss of America reshape migration and Britain’s empire?"
         }
@@ -8175,7 +8319,7 @@ const UNIT_DATA = {
               "1765 Stamp Act taxes",
               "No taxation without votes"
             ],
-            "prose_hash": "747a561900",
+            "prose_hash": "7fd0522bbf",
             "step": 1
           },
           {
@@ -8188,7 +8332,7 @@ const UNIT_DATA = {
               "1773 Boston Tea Party",
               "1776 Common Sense pamphlet"
             ],
-            "prose_hash": "c0771742de",
+            "prose_hash": "d1f68ffce2",
             "step": 2
           },
           {
@@ -8201,7 +8345,7 @@ const UNIT_DATA = {
               "1777 Burgoyne surrender",
               "1778 French navy & cash"
             ],
-            "prose_hash": "7c7687fb9b",
+            "prose_hash": "110e9c954d",
             "step": 3
           },
           {
@@ -8214,7 +8358,7 @@ const UNIT_DATA = {
               "Iroquois Crown alliance",
               "French fleet blocks Yorktown"
             ],
-            "prose_hash": "e879709408",
+            "prose_hash": "433bd93b69",
             "step": 4
           },
           {
@@ -8227,7 +8371,7 @@ const UNIT_DATA = {
               "Australia & India turn",
               "Booming free US trade"
             ],
-            "prose_hash": "e36ce75ba4",
+            "prose_hash": "fb183925c9",
             "step": 5
           }
         ]
@@ -8265,7 +8409,7 @@ const UNIT_DATA = {
           }
         ],
         "discussion_prompt": "Class Discussion: Did Britain lose America because of colonial taxes, or because France intervened after Saratoga?",
-        "prose_hash": "bd43752364"
+        "prose_hash": "fb183925c932"
       },
       "vocab": [
         {
@@ -8496,13 +8640,13 @@ const UNIT_DATA = {
           "q": "Why did King George III’s 1763 Royal Proclamation upset frontier settlers?",
           "a": "It stopped settlers grabbing Indigenous land west of the hills",
           "options": [
-            "It stopped settlers grabbing Indigenous land west of the hills",
+            "It barred settlers from Indigenous lands west of the mountains",
             "It handed Boston to Spain",
             "It banned tobacco",
             "It closed London banks"
           ],
           "explanation": "Speculators like George Washington wanted free access to western Indigenous territory.",
-          "answer": "It stopped settlers grabbing Indigenous land west of the hills"
+          "answer": "It barred settlers from Indigenous lands west of the mountains"
         },
         {
           "stage": 1,
@@ -8692,13 +8836,13 @@ const UNIT_DATA = {
           "q": "Why did most Iroquois nations side with Britain during the Revolution?",
           "a": "To shield homes from frontier settlers",
           "options": [
-            "To shield homes from frontier settlers",
+            "To defend Indigenous lands from expanding frontier settlers",
             "London promised English land",
             "Rebels banned tobacco",
             "George III lived in New York"
           ],
           "explanation": "Crown borders held settlers back far better than an independent frontier republic would.",
-          "answer": "To shield homes from frontier settlers"
+          "answer": "To defend Indigenous lands from expanding frontier settlers"
         },
         {
           "stage": 5,
@@ -9293,40 +9437,40 @@ const UNIT_DATA = {
         {
           "block_num": 1,
           "title": "French Persecution and Huguenot Refugees",
-          "text": "<p>In October 1685, French king Louis XIV tore up the <strong>Edict of Nantes</strong>. Troops knocked down churches, ended Protestant rights, and stayed in homes. Over 50,000 skilled <strong>Huguenot</strong> migrants slipped across the sea to England, giving English the word \"refugee\".</p><p>King William III welcomed <strong>Huguenot migration</strong> with public relief cash and shared Protestant faith. Weavers, clockmakers, and skilled craft workers settled in London, Dover, and Norwich. Their skill lifted British trades while testing some local guilds.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> Earlier religious tolerance shaped Britain’s welcome for persecuted refugees. In 1656, <strong>Jewish readmission under Oliver Cromwell</strong> allowed Jewish families to settle and trade openly in England again. In October 1685, French King Louis XIV issued the Revocation of the <strong>Edict of Nantes</strong>, smashing Protestant churches and ending legal protection.</p><p><span class=\"para-ref\">[1.2]</span> Over 50,000 skilled <strong>Huguenot</strong> migrants slipped across the Channel into England, bringing the French word refugee into English. King William III welcomed <strong>Huguenot migration</strong> with public relief cash and shared Protestant faith. Craft workers, clockmakers, and skilled silk weavers settled across London, Dover, and Norwich, strengthening British trades and local markets.</p>",
           "image": "/images/aqa_migration_empires/l08_b1_revocation_edict_nantes.jpg",
           "image_alt": "Seventeenth-century Dutch print depicting Louis XIV revoking the Edict of Nantes in October 1685",
           "caption": "Engraving of French King Louis XIV revoking the Edict of Nantes (October 1685), sparking Protestant flight.",
-          "content": "<p>In October 1685, French king Louis XIV tore up the <strong>Edict of Nantes</strong>. Troops knocked down churches, ended Protestant rights, and stayed in homes. Over 50,000 skilled <strong>Huguenot</strong> migrants slipped across the sea to England, giving English the word \"refugee\".</p><p>King William III welcomed <strong>Huguenot migration</strong> with public relief cash and shared Protestant faith. Weavers, clockmakers, and skilled craft workers settled in London, Dover, and Norwich. Their skill lifted British trades while testing some local guilds.</p>"
+          "content": "<p><span class=\"para-ref\">[1.1]</span> Earlier religious tolerance shaped Britain’s welcome for persecuted refugees. In 1656, <strong>Jewish readmission under Oliver Cromwell</strong> allowed Jewish families to settle and trade openly in England again. In October 1685, French King Louis XIV issued the Revocation of the <strong>Edict of Nantes</strong>, smashing Protestant churches and ending legal protection.</p><p><span class=\"para-ref\">[1.2]</span> Over 50,000 skilled <strong>Huguenot</strong> migrants slipped across the Channel into England, bringing the French word refugee into English. King William III welcomed <strong>Huguenot migration</strong> with public relief cash and shared Protestant faith. Craft workers, clockmakers, and skilled silk weavers settled across London, Dover, and Norwich, strengthening British trades and local markets.</p>"
         },
         {
           "block_num": 2,
           "title": "Spitalfields Silk and Economic Gift",
-          "text": "<p>Huguenots turned London’s <strong>Spitalfields</strong> into a rich silk district. Master weavers and designer Anna Maria Garthwaite wove bright floral silk that once cost Britain huge sums in French imports. Builders put up tall attic workrooms along Fournier Street with wide glass panes.</p><p>Trained Huguenots also strengthened British banking and trade. Seven early leaders of the <strong>Bank of England</strong> (1694) came from Huguenot stock. Migrants also improved paper money, glasswork, and fine watches.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> Huguenots turned East London’s <strong>Spitalfields</strong> into a thriving silk centre. Master weavers and designer Anna Maria Garthwaite created bright floral cloth that replaced costly French imports. Tall attic workshops with wide windows still line Fournier Street. Seven early leaders of the 1694 <strong>Bank of England</strong> also came from Huguenot banking families.</p><p><span class=\"para-ref\">[2.2]</span> Their skills boosted British paper money, glasswork, and fine watchmaking. Later European crises tested this generous welcome sharply. In 1709, thousands of Protestant <strong>Palatine German refugees</strong> sailed to London fleeing war and freezing harvests. Their sudden arrival sparked fierce public debate before officials resettled many families in Ireland or America.</p>",
           "image": "/images/aqa_migration_empires/l08_b3_spitalfields_silk_1745.jpg",
           "image_alt": "Woven floral brocade silk fabric crafted in Spitalfields during the 1740s",
           "caption": "Patterned silk brocade designed in Spitalfields by Anna Maria Garthwaite using Huguenot skills.",
-          "content": "<p>Huguenots turned London’s <strong>Spitalfields</strong> into a rich silk district. Master weavers and designer Anna Maria Garthwaite wove bright floral silk that once cost Britain huge sums in French imports. Builders put up tall attic workrooms along Fournier Street with wide glass panes.</p><p>Trained Huguenots also strengthened British banking and trade. Seven early leaders of the <strong>Bank of England</strong> (1694) came from Huguenot stock. Migrants also improved paper money, glasswork, and fine watches.</p>"
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Huguenots turned East London’s <strong>Spitalfields</strong> into a thriving silk centre. Master weavers and designer Anna Maria Garthwaite created bright floral cloth that replaced costly French imports. Tall attic workshops with wide windows still line Fournier Street. Seven early leaders of the 1694 <strong>Bank of England</strong> also came from Huguenot banking families.</p><p><span class=\"para-ref\">[2.2]</span> Their skills boosted British paper money, glasswork, and fine watchmaking. Later European crises tested this generous welcome sharply. In 1709, thousands of Protestant <strong>Palatine German refugees</strong> sailed to London fleeing war and freezing harvests. Their sudden arrival sparked fierce public debate before officials resettled many families in Ireland or America.</p>"
         },
         {
           "block_num": 3,
           "title": "The Ulster Plantations (1609–c1660)",
-          "text": "<p>While exiles entered England, the Crown enforced harsh <strong>Ulster plantations</strong> in Ireland. After Gaelic earls fled in 1607, King James I seized six northern counties from 1609. He granted wide farms to London guilds and loyal British planters.</p><p>City guilds walled <strong>Derry / Londonderry</strong> and built tidy market towns. Tens of thousands of Scottish and English Protestant settlers moved onto those lands. Pushing Irish Catholic families onto poor bogland forged lasting strife across northern Ireland.</p>",
-          "content": "<p>While exiles entered England, the Crown enforced harsh <strong>Ulster plantations</strong> in Ireland. After Gaelic earls fled in 1607, King James I seized six northern counties from 1609. He granted wide farms to London guilds and loyal British planters.</p><p>City guilds walled <strong>Derry / Londonderry</strong> and built tidy market towns. Tens of thousands of Scottish and English Protestant settlers moved onto those lands. Pushing Irish Catholic families onto poor bogland forged lasting strife across northern Ireland.</p>"
+          "text": "<p><span class=\"para-ref\">[3.1]</span> While refugees entered England, the Crown enforced harsh <strong>Ulster plantations</strong> across northern Ireland. After Gaelic earls fled abroad in 1607, <strong>King James I</strong> seized six northern counties from 1609 onwards. Royal grants handed wide fertile farms to loyal British planters and wealthy London merchant guilds seeking steady rent income.</p><p><span class=\"para-ref\">[3.2]</span> Those London guilds built thick stone walls around <strong>Derry / Londonderry</strong> and laid out neat market streets. Tens of thousands of Scottish and English Protestant settlers moved onto prime Ulster valleys. Pushing Irish Catholic families onto poor bogland forged bitter religious and political divisions across Ulster that lasted for many centuries.</p>",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> While refugees entered England, the Crown enforced harsh <strong>Ulster plantations</strong> across northern Ireland. After Gaelic earls fled abroad in 1607, <strong>King James I</strong> seized six northern counties from 1609 onwards. Royal grants handed wide fertile farms to loyal British planters and wealthy London merchant guilds seeking steady rent income.</p><p><span class=\"para-ref\">[3.2]</span> Those London guilds built thick stone walls around <strong>Derry / Londonderry</strong> and laid out neat market streets. Tens of thousands of Scottish and English Protestant settlers moved onto prime Ulster valleys. Pushing Irish Catholic families onto poor bogland forged bitter religious and political divisions across Ulster that lasted for many centuries.</p>"
         },
         {
           "block_num": 4,
           "title": "Culloden and Breaking Clan Society",
-          "text": "<p>A century later, Scottish Highlanders faced sharp upheaval at home. After the 1745 rising, royal troops crushed Bonnie Prince Charlie’s men at the <strong>Battle of Culloden</strong> in 1746. London burned estates, banned clan tartans and weapons, and broke old feudal ties.</p><p>Soon, cash-strapped Highland lairds stopped counting status in loyal fighters and chased London rent money instead. Old Gaelic farmers, called crofters growing oats in quiet glens, suddenly looked unwanted.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> A century later, Scottish Highlanders endured brutal upheaval across their own glens. After the 1745 Jacobite rising, royal troops crushed Bonnie Prince Charlie’s followers at the <strong>Battle of Culloden</strong> in 1746. Government forces burned estates across northern Scotland and tore apart centuries of proud Highland clan power and loyalty forever.</p><p><span class=\"para-ref\">[4.2]</span> Parliament swiftly banned traditional <strong>clan tartans and weapons</strong> to crush future rebellions. Soon, cash-hungry Highland lairds stopped measuring status through loyal fighting men and chased London rent money instead. Gaelic farming families called crofters, who grew oats in quiet valleys, suddenly looked deeply unprofitable and unwanted to ambitious estate landlords.</p>",
           "image": "/images/aqa_migration_empires/l08_b5_battle_of_culloden_morier.jpg",
           "image_alt": "David Morier’s painting of the 1746 Battle of Culloden showing Highland Jacobites clashing with Hanoverian troops",
           "caption": "David Morier’s painting of the Battle of Culloden (1746)—defeat ended clan chiefs’ duty to shield crofters.",
-          "content": "<p>A century later, Scottish Highlanders faced sharp upheaval at home. After the 1745 rising, royal troops crushed Bonnie Prince Charlie’s men at the <strong>Battle of Culloden</strong> in 1746. London burned estates, banned clan tartans and weapons, and broke old feudal ties.</p><p>Soon, cash-strapped Highland lairds stopped counting status in loyal fighters and chased London rent money instead. Old Gaelic farmers, called crofters growing oats in quiet glens, suddenly looked unwanted.</p>"
+          "content": "<p><span class=\"para-ref\">[4.1]</span> A century later, Scottish Highlanders endured brutal upheaval across their own glens. After the 1745 Jacobite rising, royal troops crushed Bonnie Prince Charlie’s followers at the <strong>Battle of Culloden</strong> in 1746. Government forces burned estates across northern Scotland and tore apart centuries of proud Highland clan power and loyalty forever.</p><p><span class=\"para-ref\">[4.2]</span> Parliament swiftly banned traditional <strong>clan tartans and weapons</strong> to crush future rebellions. Soon, cash-hungry Highland lairds stopped measuring status through loyal fighting men and chased London rent money instead. Gaelic farming families called crofters, who grew oats in quiet valleys, suddenly looked deeply unprofitable and unwanted to ambitious estate landlords.</p>"
         },
         {
           "block_num": 5,
           "title": "Sheep, Evictions and Highland Clearances",
-          "text": "<p>Between the 1760s and 1850s, rich landlords drove brutal <strong>Highland clearances</strong> across Sutherland, Skye, and Inverness. Seeing Yorkshire mills pay high sums for tough Cheviot sheep wool, agents handed out eviction slips, burned turf huts, and pushed villagers to rocky shores.</p><p>Heartbroken Gaelic folk boarded packed ships for <strong>Nova Scotia</strong>, Canada, North Carolina, and mill towns like Glasgow. Huguenots, Ulster planters, and cleared Scots proved migration flowed into, across, and out of Britain at once.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Between the 1760s and 1850s, wealthy landlords drove the brutal <strong>Highland clearances</strong> across Sutherland, Skye, and Inverness. Yorkshire wool mills paid high prices for hardy <strong>Cheviot sheep</strong> fleece. Estate agents handed out eviction slips, burned turf huts, and drove grieving families onto bleak rocky shores for hard kelp work.</p><p><span class=\"para-ref\">[5.2]</span> Displaced Gaelic communities boarded packed ships bound for <strong>Nova Scotia</strong>, Canada, North Carolina, or smoky mill towns like Glasgow. From Cromwell’s 1656 Jewish readmission to Huguenots, 1709 Palatines, Ulster planters, and cleared Scots, migration moved constantly. Early modern Britain witnessed people travelling into, across, and out of its shores together.</p>",
           "concept_widget": {
             "placement": "post_stage_5",
             "layout": "matrix",
@@ -9355,9 +9499,9 @@ const UNIT_DATA = {
               }
             ],
             "discussion_prompt": "Class Discussion: Did religion or economic profit cause more movement across Britain between 1600 and 1815?",
-            "prose_hash": "edcbb6e3cda5"
+            "prose_hash": "0f488905f64c"
           },
-          "content": "<p>Between the 1760s and 1850s, rich landlords drove brutal <strong>Highland clearances</strong> across Sutherland, Skye, and Inverness. Seeing Yorkshire mills pay high sums for tough Cheviot sheep wool, agents handed out eviction slips, burned turf huts, and pushed villagers to rocky shores.</p><p>Heartbroken Gaelic folk boarded packed ships for <strong>Nova Scotia</strong>, Canada, North Carolina, and mill towns like Glasgow. Huguenots, Ulster planters, and cleared Scots proved migration flowed into, across, and out of Britain at once.</p>",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Between the 1760s and 1850s, wealthy landlords drove the brutal <strong>Highland clearances</strong> across Sutherland, Skye, and Inverness. Yorkshire wool mills paid high prices for hardy <strong>Cheviot sheep</strong> fleece. Estate agents handed out eviction slips, burned turf huts, and drove grieving families onto bleak rocky shores for hard kelp work.</p><p><span class=\"para-ref\">[5.2]</span> Displaced Gaelic communities boarded packed ships bound for <strong>Nova Scotia</strong>, Canada, North Carolina, or smoky mill towns like Glasgow. From Cromwell’s 1656 Jewish readmission to Huguenots, 1709 Palatines, Ulster planters, and cleared Scots, migration moved constantly. Early modern Britain witnessed people travelling into, across, and out of its shores together.</p>",
           "pair_bridge": "Victorian quayside painting vs Sutherland crofter testimony"
         }
       ],
@@ -9372,7 +9516,7 @@ const UNIT_DATA = {
             "Louis XIV troop bullying",
             "Protestant refuge in England"
           ],
-          "prose_hash": "2eb095441f",
+          "prose_hash": "fce666a05a",
           "step": 1,
           "heading": "Why did 50,000 Huguenots flee France for England after 1685?"
         },
@@ -9386,7 +9530,7 @@ const UNIT_DATA = {
             "Bank of England (1694) ties",
             "Clockmakers & paper craft"
           ],
-          "prose_hash": "db547138d3",
+          "prose_hash": "db397f53c7",
           "step": 2,
           "heading": "How did Huguenot migrants transform London’s economy and finance?"
         },
@@ -9400,7 +9544,7 @@ const UNIT_DATA = {
             "London guilds build Londonderry",
             "Lasting sectarian divide"
           ],
-          "prose_hash": "374d34949b",
+          "prose_hash": "15cdc34f35",
           "step": 3,
           "heading": "Why did James I plant Scottish and English settlers in Ulster after 1609?"
         },
@@ -9414,7 +9558,7 @@ const UNIT_DATA = {
             "Tartan & arms banned",
             "Chiefs chase rent money"
           ],
-          "prose_hash": "3d15e141c2",
+          "prose_hash": "7ebf072192",
           "step": 4,
           "heading": "How did defeat at Culloden (1746) undermine Highland clan society?"
         },
@@ -9428,7 +9572,7 @@ const UNIT_DATA = {
             "Burned crofts & coastal kelp",
             "Mass ships to Nova Scotia"
           ],
-          "prose_hash": "8dc7e930d0",
+          "prose_hash": "963b1a65e1",
           "step": 5,
           "heading": "Why did Highland landlords evict crofters during the Clearances?"
         }
@@ -9445,7 +9589,7 @@ const UNIT_DATA = {
               "Louis XIV troop bullying",
               "Protestant refuge in England"
             ],
-            "prose_hash": "2eb095441f",
+            "prose_hash": "fce666a05a",
             "step": 1
           },
           {
@@ -9458,7 +9602,7 @@ const UNIT_DATA = {
               "Bank of England (1694) ties",
               "Clockmakers & paper craft"
             ],
-            "prose_hash": "db547138d3",
+            "prose_hash": "db397f53c7",
             "step": 2
           },
           {
@@ -9471,7 +9615,7 @@ const UNIT_DATA = {
               "London guilds build Londonderry",
               "Lasting sectarian divide"
             ],
-            "prose_hash": "374d34949b",
+            "prose_hash": "15cdc34f35",
             "step": 3
           },
           {
@@ -9484,7 +9628,7 @@ const UNIT_DATA = {
               "Tartan & arms banned",
               "Chiefs chase rent money"
             ],
-            "prose_hash": "3d15e141c2",
+            "prose_hash": "7ebf072192",
             "step": 4
           },
           {
@@ -9497,7 +9641,7 @@ const UNIT_DATA = {
               "Burned crofts & coastal kelp",
               "Mass ships to Nova Scotia"
             ],
-            "prose_hash": "8dc7e930d0",
+            "prose_hash": "963b1a65e1",
             "step": 5
           }
         ]
@@ -9530,7 +9674,7 @@ const UNIT_DATA = {
           }
         ],
         "discussion_prompt": "Class Discussion: Did religion or economic profit cause more movement across Britain between 1600 and 1815?",
-        "prose_hash": "bf0a611bb1"
+        "prose_hash": "963b1a65e1a0"
       },
       "vocab": [
         {
@@ -9572,7 +9716,7 @@ const UNIT_DATA = {
           "model": "Showing armed soldiers invading homes and tearing families apart proves Huguenots fled mortal terror rather than simple job hunting. Drawn by Dutch Protestants in 1686 to denounce Louis XIV, its scenes nonetheless capture real cruelty driving 50,000 skilled migrants west.",
           "text": "1686 Amsterdam etching showing French dragoons bursting into Huguenot homes, seizing children and burning Protestant Bibles after 1685.",
           "extract": "1686 Amsterdam etching showing French dragoons bursting into Huguenot homes, seizing children and burning Protestant Bibles after 1685.",
-          "caption": "1686 Amsterdam etching showing French dragoons bursting into Huguenot homes, seizing children and burning Protestant Bibles after 1685.",
+          "caption": "1686 Amsterdam etching showing French dragoons bursting into Huguenot homes, seizing children and burning Protestant Bibles after 1685. Exam Note (June 2019 Q3): Compare Protestant Huguenot refugees from France (1685) and later Palatine German refugees (1709) with Jewish migration — readmitted under Oliver Cromwell in 1656, expanding with Russian pogrom refugees in the 1880s, and defended during the 1936 Battle of Cable Street.",
           "provenance": "Rijksmuseum Amsterdam RP-P-OB-79.327A (CC0 Public Domain).",
           "studio_audio": "/audio/sources/aqa_migration_empires/lesson_8_sA.mp3",
           "studio_voice_label": "Persecution of French Protestant…",
@@ -9729,7 +9873,7 @@ const UNIT_DATA = {
           {
             "stage": 1,
             "question": "Why did King George III’s 1763 Royal Proclamation upset frontier settlers?",
-            "answer": "It stopped settlers grabbing Indigenous land west of the hills",
+            "answer": "It barred settlers from Indigenous lands west of the mountains",
             "explanation": "Speculators like George Washington wanted free access to western Indigenous territory."
           },
           {
@@ -10013,13 +10157,13 @@ const UNIT_DATA = {
           "q": "What makes comparing Huguenots, Ulster planters, and cleared Scots so valuable?",
           "a": "It proved migration flowed into, across, and out of Britain at once",
           "options": [
-            "It proved migration flowed into, across, and out of Britain at once",
+            "Migration moved into, across, and out of Britain together",
             "Britain stopped all European entry before 1900",
             "Only London ever received migrants",
             "Religion ended all migration"
           ],
           "explanation": "Refuge, state colonisation, and economic eviction all reshaped Britain together in 1600–1815.",
-          "answer": "It proved migration flowed into, across, and out of Britain at once"
+          "answer": "Migration moved into, across, and out of Britain together"
         }
       ],
       "four_corners": [
@@ -10045,6 +10189,54 @@ const UNIT_DATA = {
         "tariff": "20 marks (16 + 4 SPaG)",
         "paper_code": "8145/2A/C",
         "questions": [
+          {
+            "q_num": "Q1",
+            "marks": 8,
+            "question_type": "aqa_compare_8",
+            "stem": "Explain two ways in which Huguenot migration and Jewish migration to Britain were similar.",
+            "question": "Explain two ways in which Huguenot migration and later European refugee migration to Britain were similar.",
+            "ao": "AO1 (4 marks) + AO2 (4 marks): Two explained similarities across periods.",
+            "id": "aqa_me_l8_exam_q0_huguenot_jewish",
+            "type": "aqa_compare_8",
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "tariff": "8 marks",
+            "paperCode": "AQA Paper 2A (8145/2A/C)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Past-Paper Bridge • June 2019 Q3",
+            "prompt": "Real June 2019 Q3 wording: \"Compare Huguenot migration with Jewish migration to Britain.\"",
+            "examiner_tip": "Focus on persecution push factors, initial hostility, and skilled economic contributions (Spitalfields silk vs East End tailoring). Note Cromwell 1656, Palatines 1709, and Cable Street 1936.",
+            "model": "<p>One key similarity is that both Huguenots and Jewish migrants fled violent religious persecution to seek safety in Britain. French Huguenots escaped Catholic repression after Louis XIV revoked the Edict of Nantes in 1685, just as poor Palatine Germans fled war in 1709. Similarly, Jewish families returned after Cromwell’s 1656 readmission and arrived in large numbers from Eastern Europe after deadly Russian pogroms from 1881 onwards.</p><p>A second similarity is that both groups faced hostility at first yet transformed Britain’s economy. Some London artisans attacked Huguenot silk weavers before recognising their skill in Spitalfields textiles and banking. Likewise, Jewish newcomers endured the 1905 Aliens Act and fascist marches stopped at Cable Street in 1936, while building thriving garment trades and lasting British communities.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Basic Explanation",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Simple Statements)",
+                "verdict": "Level 1 (2/8) — Name dates and places for both groups.",
+                "text": "<p>Huguenots and Jewish migrants were similar because both groups left their homelands to escape violent religious persecution and find safety in Britain. Both groups faced prejudice when they first arrived, yet they worked hard and helped London trades like silk weaving and tailoring grow.</p>"
+              },
+              "tier_5m": {
+                "title": "5/8 Developed Analysis",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Developed Analysis)",
+                "verdict": "Level 3 (5/8) — Solid pair of similarities; add 1905 Aliens Act and Spitalfields detail.",
+                "text": "<p>First, both Huguenots and Jewish migrants moved to Britain to escape violent religious persecution. French Huguenots fled Catholic repression after Louis XIV cancelled the Edict of Nantes in 1685, while many Jewish families escaped deadly pogroms across Eastern Europe from 1881 onwards.</p><p>Second, both communities faced suspicion and hostility from some locals at first, yet strengthened Britain’s economy significantly. Huguenot artisans boosted Spitalfields silk weaving and banking, while Jewish newcomers built successful clothing and tailoring trades in London despite prejudice and restrictions such as the 1905 Aliens Act.</p>"
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Model",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (Complex Evaluation)",
+                "verdict": "Level 4 (8/8) — Rich paired comparison including 1656, 1685, 1709, 1881 and 1936.",
+                "text": "<p>One key similarity is that both Huguenots and Jewish migrants fled violent religious persecution to seek safety in Britain. French Huguenots escaped Catholic repression after Louis XIV revoked the Edict of Nantes in 1685, just as poor Palatine Germans fled war in 1709. Similarly, Jewish families returned after Cromwell’s 1656 readmission and arrived in large numbers from Eastern Europe after deadly Russian pogroms from 1881 onwards.</p><p>A second similarity is that both groups faced hostility at first yet transformed Britain’s economy. Some London artisans attacked Huguenot silk weavers before recognising their skill in Spitalfields textiles and banking. Likewise, Jewish newcomers endured the 1905 Aliens Act and fascist marches stopped at Cable Street in 1936, while building thriving garment trades and lasting British communities.</p>"
+              }
+            },
+            "scaffolding": {
+              "starters": [
+                "One key similarity is...",
+                "A second similarity is..."
+              ]
+            }
+          },
           {
             "q_num": "Q4",
             "marks": 16,
@@ -10458,40 +10650,40 @@ const UNIT_DATA = {
         {
           "block_num": 1,
           "title": "From Merchant Forts to Imperial Rival",
-          "text": "<p>Founded in 1600 to buy Asian pepper and cotton, the <strong>East India Company</strong> (EIC) worked only by permission of Mughal emperors. Merchants held small coastal forts at Bombay, Madras, and Calcutta. Trade in Dhaka muslin, silk, and Chinese tea paid huge profits to London owners.</p><p>By the 1740s, however, Mughal central rule weakened while French and British rivals clashed in southern India. Hiring Indian troops called <strong>sepoys</strong> armed with European muskets, merchants quietly turned into armed rulers.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> Queen Elizabeth I chartered the <strong>East India Company</strong> (EIC) in 1600 to buy Asian pepper and cotton. Its traders worked strictly by permission of Mughal emperors. Merchants held small coastal forts at Bombay, Madras, and Calcutta, shipping silk, Dhaka muslin, and Chinese tea back to London shareholders for huge profits.</p><p><span class=\"para-ref\">[1.2]</span> By the 1740s, Mughal central rule weakened as French and British rivals clashed fiercely across southern India. To guard warehouses and coastal trade routes, Company officials hired local Indian soldiers called <strong>sepoys</strong> and drilled them with European muskets. Merchant trading forts quietly turned into armed bases backed by private armies.</p>",
           "image": "/images/aqa_migration_empires/l09_b1_east_india_house_london.jpg",
           "image_alt": "Georgian street view of East India House on Leadenhall Street in the City of London",
           "caption": "East India House in Leadenhall Street, London—boardroom directing warships, goods, and Bengal taxes.",
-          "content": "<p>Founded in 1600 to buy Asian pepper and cotton, the <strong>East India Company</strong> (EIC) worked only by permission of Mughal emperors. Merchants held small coastal forts at Bombay, Madras, and Calcutta. Trade in Dhaka muslin, silk, and Chinese tea paid huge profits to London owners.</p><p>By the 1740s, however, Mughal central rule weakened while French and British rivals clashed in southern India. Hiring Indian troops called <strong>sepoys</strong> armed with European muskets, merchants quietly turned into armed rulers.</p>"
+          "content": "<p><span class=\"para-ref\">[1.1]</span> Queen Elizabeth I chartered the <strong>East India Company</strong> (EIC) in 1600 to buy Asian pepper and cotton. Its traders worked strictly by permission of Mughal emperors. Merchants held small coastal forts at Bombay, Madras, and Calcutta, shipping silk, Dhaka muslin, and Chinese tea back to London shareholders for huge profits.</p><p><span class=\"para-ref\">[1.2]</span> By the 1740s, Mughal central rule weakened as French and British rivals clashed fiercely across southern India. To guard warehouses and coastal trade routes, Company officials hired local Indian soldiers called <strong>sepoys</strong> and drilled them with European muskets. Merchant trading forts quietly turned into armed bases backed by private armies.</p>"
         },
         {
           "block_num": 2,
           "title": "Robert Clive and the Battle of Plassey",
-          "text": "<p>Daring clerk-turned-soldier <strong>Robert Clive</strong> drove Britain’s early <strong>expansion in India</strong>. When young Nawab Siraj ud-Daulah seized Calcutta’s Fort William in 1756, Clive bribed Bengali commander Mir Jafar to keep his men idle at the 1757 <strong>Battle of Plassey</strong>.</p><p>Clive’s tiny force easily beat Bengal’s army and looted its treasury—personally taking £200,000. After winning at Buxar (1764), the Treaty of Allahabad gave the Company the <strong>Diwani</strong>: the legal right to collect Bengal’s rich land taxes.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> Clerk-turned-soldier <strong>Robert Clive</strong> drove Britain’s early <strong>expansion in India</strong> through bold military risk and bribery. In 1756, young ruler Nawab Siraj ud-Daulah attacked Calcutta’s Fort William after merchants built illegal defences. Sailing north from Madras, Clive secretly bribed Bengali commander Mir Jafar to keep his troops idle during the 1757 <strong>Battle of Plassey</strong>.</p><p><span class=\"para-ref\">[2.2]</span> Clive’s tiny force defeated Bengal’s army and looted the royal treasury, with Clive personally taking £200,000. Victory at Buxar in 1764 forced the Mughal emperor to sign the Treaty of Allahabad. This gave the East India Company the <strong>Diwani</strong>, the legal right to collect Bengal’s rich land taxes.</p>",
           "image": "/images/aqa_migration_empires/l09_b3_clive_mir_jafar_plassey.jpg",
           "image_alt": "Historical painting showing Robert Clive meeting Bengali commander Mir Jafar after the Battle of Plassey in 1757",
           "caption": "Robert Clive meeting ally Mir Jafar after the Battle of Plassey (1757), which handed rich Bengal to British rule.",
-          "content": "<p>Daring clerk-turned-soldier <strong>Robert Clive</strong> drove Britain’s early <strong>expansion in India</strong>. When young Nawab Siraj ud-Daulah seized Calcutta’s Fort William in 1756, Clive bribed Bengali commander Mir Jafar to keep his men idle at the 1757 <strong>Battle of Plassey</strong>.</p><p>Clive’s tiny force easily beat Bengal’s army and looted its treasury—personally taking £200,000. After winning at Buxar (1764), the Treaty of Allahabad gave the Company the <strong>Diwani</strong>: the legal right to collect Bengal’s rich land taxes.</p>"
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Clerk-turned-soldier <strong>Robert Clive</strong> drove Britain’s early <strong>expansion in India</strong> through bold military risk and bribery. In 1756, young ruler Nawab Siraj ud-Daulah attacked Calcutta’s Fort William after merchants built illegal defences. Sailing north from Madras, Clive secretly bribed Bengali commander Mir Jafar to keep his troops idle during the 1757 <strong>Battle of Plassey</strong>.</p><p><span class=\"para-ref\">[2.2]</span> Clive’s tiny force defeated Bengal’s army and looted the royal treasury, with Clive personally taking £200,000. Victory at Buxar in 1764 forced the Mughal emperor to sign the Treaty of Allahabad. This gave the East India Company the <strong>Diwani</strong>, the legal right to collect Bengal’s rich land taxes.</p>"
         },
         {
           "block_num": 3,
           "title": "Nabobs, Famine and Warren Hastings",
-          "text": "<p>Greedy Company men known as <strong>nabobs</strong> taxed Bengal peasants hard, worsening the deadly 1770 Bengal Famine that killed millions. Alarmed by scandal and falling profits, MPs passed the 1773 Regulating Act, naming <strong>Warren Hastings</strong> as first Governor-General.</p><p>Hastings ended corrupt local tolls, built Calcutta’s Madrasa college, and had Hindu and Muslim laws translated. Yet he also fought costly wars against Mysore and Maratha states. Angry rivals like Edmund Burke put Hastings on a seven-year trial in London before clearing him in 1795.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Wealthy returning officials nicknamed <strong>nabobs</strong> shocked London as Company men taxed Bengal peasants harshly. This worsened the deadly 1770 Bengal Famine, which killed millions of people. Alarmed by scandal, debt, and falling profits, MPs passed the <strong>1773 Regulating Act</strong>, appointing <strong>Warren Hastings</strong> as Britain’s first Governor-General of Bengal.</p><p><span class=\"para-ref\">[3.2]</span> Hastings ended corrupt local tolls, founded Calcutta’s Madrasa college, and arranged translations of Hindu and Muslim laws. Yet expensive wars against Mysore and Maratha states drained Company cash and stirred sharp criticism. Angry rivals led by <strong>Edmund Burke</strong> put Hastings on a seven-year London trial before judges finally cleared him in 1795.</p>",
           "image": "/images/aqa_migration_empires/l09_b5_warren_hastings_portrait.jpg",
           "image_alt": "Eighteenth-century oil portrait of Governor-General Warren Hastings by Tilly Kettle",
           "caption": "Warren Hastings, first Governor-General of Bengal (1773–85), who reformed courts while facing trial in London.",
-          "content": "<p>Greedy Company men known as <strong>nabobs</strong> taxed Bengal peasants hard, worsening the deadly 1770 Bengal Famine that killed millions. Alarmed by scandal and falling profits, MPs passed the 1773 Regulating Act, naming <strong>Warren Hastings</strong> as first Governor-General.</p><p>Hastings ended corrupt local tolls, built Calcutta’s Madrasa college, and had Hindu and Muslim laws translated. Yet he also fought costly wars against Mysore and Maratha states. Angry rivals like Edmund Burke put Hastings on a seven-year trial in London before clearing him in 1795.</p>"
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Wealthy returning officials nicknamed <strong>nabobs</strong> shocked London as Company men taxed Bengal peasants harshly. This worsened the deadly 1770 Bengal Famine, which killed millions of people. Alarmed by scandal, debt, and falling profits, MPs passed the <strong>1773 Regulating Act</strong>, appointing <strong>Warren Hastings</strong> as Britain’s first Governor-General of Bengal.</p><p><span class=\"para-ref\">[3.2]</span> Hastings ended corrupt local tolls, founded Calcutta’s Madrasa college, and arranged translations of Hindu and Muslim laws. Yet expensive wars against Mysore and Maratha states drained Company cash and stirred sharp criticism. Angry rivals led by <strong>Edmund Burke</strong> put Hastings on a seven-year London trial before judges finally cleared him in 1795.</p>"
         },
         {
           "block_num": 4,
           "title": "Crown Control and Subsidiary Alliances",
-          "text": "<p>Fearful of losing India right after 1783’s defeat in America, Westminster and Prime Minister William Pitt passed the 1784 <strong>India Act</strong>. It set up a London Board of Control above Company bosses. Under Lord Cornwallis and Richard Wellesley, British rule grew fast through <strong>Subsidiary Alliances</strong>.</p><p>These harsh deals forced Indian princes to pay for British troops inside their states or give up whole provinces. At the same time, missionaries opened English schools while steamships sped orders west. By 1850, Britain controlled nearly all India.</p>",
-          "content": "<p>Fearful of losing India right after 1783’s defeat in America, Westminster and Prime Minister William Pitt passed the 1784 <strong>India Act</strong>. It set up a London Board of Control above Company bosses. Under Lord Cornwallis and Richard Wellesley, British rule grew fast through <strong>Subsidiary Alliances</strong>.</p><p>These harsh deals forced Indian princes to pay for British troops inside their states or give up whole provinces. At the same time, missionaries opened English schools while steamships sped orders west. By 1850, Britain controlled nearly all India.</p>"
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Fearful of losing India right after defeat in America in 1783, Westminster and Prime Minister William Pitt passed the <strong>1784 India Act</strong>. It set up a London Board of Control to supervise Company bosses on war and politics. Under Lord Cornwallis and Richard Wellesley, British rule grew fast through <strong>Subsidiary Alliances</strong>.</p><p><span class=\"para-ref\">[4.2]</span> These harsh deals forced Indian princes to pay for British troops or hand over whole provinces instead. Meanwhile, Christian missionaries opened English schools while fast steamships sped orders west to London. By 1850, direct <strong>Company rule</strong> and dependent alliances controlled almost every corner of India.</p>",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Fearful of losing India right after defeat in America in 1783, Westminster and Prime Minister William Pitt passed the <strong>1784 India Act</strong>. It set up a London Board of Control to supervise Company bosses on war and politics. Under Lord Cornwallis and Richard Wellesley, British rule grew fast through <strong>Subsidiary Alliances</strong>.</p><p><span class=\"para-ref\">[4.2]</span> These harsh deals forced Indian princes to pay for British troops or hand over whole provinces instead. Meanwhile, Christian missionaries opened English schools while fast steamships sped orders west to London. By 1850, direct <strong>Company rule</strong> and dependent alliances controlled almost every corner of India.</p>"
         },
         {
           "block_num": 5,
           "title": "Economic Impact on India and Britain",
-          "text": "<p>The causes and impact of <strong>British control</strong> under the Company changed both lands unevenly. Before 1757, Bengal weavers sold the finest handmade Dhaka muslin worldwide. Britain then put steep duties on Indian cloth while flooding Calcutta markets with cheap Lancashire factory cotton.</p><p>Millions of Indian artisans fell back onto crowded farms, while Bengal tax cash bought Chinese tea that sparked later Opium Wars. Inside Britain, Indian wealth built grand country homes, canals, and global naval reach—yet bred deep anger across India by 1856.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> The causes and impact of <strong>British control</strong> changed India and Britain on unequal terms. Before 1757, skilled Bengal weavers exported fine handmade <strong>Dhaka muslin</strong> across global markets. Under the Company, Britain placed steep duties on Indian cloth while flooding Calcutta markets with cheap Lancashire factory cotton.</p><p><span class=\"para-ref\">[5.2]</span> Millions of ruined Indian artisans fell back onto crowded farms just to survive. Meanwhile, Bengal tax money bought Chinese tea shipped to Britain, sparking later <strong>Opium Wars</strong> against China. Inside Britain, Indian wealth funded grand country homes, canals, and global naval reach. Yet deep anger spread widely across British India by 1856.</p>",
           "concept_widget": {
             "placement": "post_stage_5",
             "layout": "clash",
@@ -10520,9 +10712,9 @@ const UNIT_DATA = {
             ],
             "outcome": "Between Plassey (1757) and the 1850s, a merchant company ruled millions of Indians until Crown rule slowly took over.",
             "discussion_prompt": "Class Discussion: Did Robert Clive’s bribes at Plassey or Warren Hastings’s rule build British India more effectively?",
-            "prose_hash": "dcdf8ee27113"
+            "prose_hash": "d380614b0950"
           },
-          "content": "<p>The causes and impact of <strong>British control</strong> under the Company changed both lands unevenly. Before 1757, Bengal weavers sold the finest handmade Dhaka muslin worldwide. Britain then put steep duties on Indian cloth while flooding Calcutta markets with cheap Lancashire factory cotton.</p><p>Millions of Indian artisans fell back onto crowded farms, while Bengal tax cash bought Chinese tea that sparked later Opium Wars. Inside Britain, Indian wealth built grand country homes, canals, and global naval reach—yet bred deep anger across India by 1856.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> The causes and impact of <strong>British control</strong> changed India and Britain on unequal terms. Before 1757, skilled Bengal weavers exported fine handmade <strong>Dhaka muslin</strong> across global markets. Under the Company, Britain placed steep duties on Indian cloth while flooding Calcutta markets with cheap Lancashire factory cotton.</p><p><span class=\"para-ref\">[5.2]</span> Millions of ruined Indian artisans fell back onto crowded farms just to survive. Meanwhile, Bengal tax money bought Chinese tea shipped to Britain, sparking later <strong>Opium Wars</strong> against China. Inside Britain, Indian wealth funded grand country homes, canals, and global naval reach. Yet deep anger spread widely across British India by 1856.</p>"
         }
       ],
       "workbook_stages": [
@@ -10536,7 +10728,7 @@ const UNIT_DATA = {
             "Mughal weakness & French clash",
             "Armed sepoy regiments"
           ],
-          "prose_hash": "0cb0b544bf",
+          "prose_hash": "b1a3386249",
           "step": 1,
           "heading": "How did the East India Company turn merchant forts into military power?"
         },
@@ -10550,7 +10742,7 @@ const UNIT_DATA = {
             "1765 Diwani tax rights",
             "£200,000 personal cash"
           ],
-          "prose_hash": "17862f7a97",
+          "prose_hash": "9ed18497d0",
           "step": 2,
           "heading": "How did Robert Clive win Bengal at Plassey (1757) and gain Diwani tax?"
         },
@@ -10564,7 +10756,7 @@ const UNIT_DATA = {
             "Reformed courts & tolls",
             "Seven-year London trial"
           ],
-          "prose_hash": "8d3268f5b6",
+          "prose_hash": "7f4b258d5f",
           "step": 3,
           "heading": "Why did Parliament appoint Warren Hastings as Governor-General (1773)?"
         },
@@ -10578,7 +10770,7 @@ const UNIT_DATA = {
             "Princes pay British troops",
             "Subcontinent held by 1850"
           ],
-          "prose_hash": "a4a72084f1",
+          "prose_hash": "f2bab6bda4",
           "step": 4,
           "heading": "How did Westminster and Subsidiary Alliances spread Company power by 1850?"
         },
@@ -10592,7 +10784,7 @@ const UNIT_DATA = {
             "Lancashire cotton floods India",
             "Tax buys Chinese tea"
           ],
-          "prose_hash": "7c182cfc41",
+          "prose_hash": "a5a9b07609",
           "step": 5,
           "heading": "How did Company rule hurt Indian weavers while boosting British factories?"
         }
@@ -10609,7 +10801,7 @@ const UNIT_DATA = {
               "Mughal weakness & French clash",
               "Armed sepoy regiments"
             ],
-            "prose_hash": "0cb0b544bf",
+            "prose_hash": "b1a3386249",
             "step": 1
           },
           {
@@ -10622,7 +10814,7 @@ const UNIT_DATA = {
               "1765 Diwani tax rights",
               "£200,000 personal cash"
             ],
-            "prose_hash": "17862f7a97",
+            "prose_hash": "9ed18497d0",
             "step": 2
           },
           {
@@ -10635,7 +10827,7 @@ const UNIT_DATA = {
               "Reformed courts & tolls",
               "Seven-year London trial"
             ],
-            "prose_hash": "8d3268f5b6",
+            "prose_hash": "7f4b258d5f",
             "step": 3
           },
           {
@@ -10648,7 +10840,7 @@ const UNIT_DATA = {
               "Princes pay British troops",
               "Subcontinent held by 1850"
             ],
-            "prose_hash": "a4a72084f1",
+            "prose_hash": "f2bab6bda4",
             "step": 4
           },
           {
@@ -10661,7 +10853,7 @@ const UNIT_DATA = {
               "Lancashire cotton floods India",
               "Tax buys Chinese tea"
             ],
-            "prose_hash": "7c182cfc41",
+            "prose_hash": "a5a9b07609",
             "step": 5
           }
         ]
@@ -10694,7 +10886,7 @@ const UNIT_DATA = {
         ],
         "outcome": "Between Plassey (1757) and the 1850s, a merchant company ruled millions of Indians until Crown rule slowly took over.",
         "discussion_prompt": "Class Discussion: Did Robert Clive’s bribes at Plassey or Warren Hastings’s rule build British India more effectively?",
-        "prose_hash": "ccd2180366"
+        "prose_hash": "a5a9b076097f"
       },
       "vocab": [
         {
@@ -11037,13 +11229,13 @@ const UNIT_DATA = {
           "q": "Why were returning EIC officials nicknamed \"nabobs\"?",
           "a": "Greedy Company men taxed peasants hard and flaunted huge cash",
           "options": [
-            "Greedy Company men taxed peasants hard and flaunted huge cash",
+            "Wealthy returning officials taxed Bengal peasants harshly",
             "They served as Puritan pastors",
             "They lived inside Scottish glens",
             "They invented railway engines"
           ],
           "explanation": "British cartoons mocked \"nabobs\" buying Parliament seats with plundered Indian fortunes.",
-          "answer": "Greedy Company men taxed peasants hard and flaunted huge cash"
+          "answer": "Wealthy returning officials taxed Bengal peasants harshly"
         },
         {
           "stage": 3,
@@ -11722,41 +11914,41 @@ const UNIT_DATA = {
         {
           "block_num": 1,
           "title": "Lord Dalhousie and Deep Grievances",
-          "text": "<p>Beneath calm appearances, anger against East India Company arrogance ran deep long before 1857. Under Governor-General <strong>Lord Dalhousie</strong> (1848–56), the <strong>Doctrine of Lapse</strong> let Britain seize princely kingdoms lacking natural male heirs. Britain took Satara, Jhansi, and wealthy Muslim kingdom Oudh, home to thousands of Bengal sepoys.</p><p>Meanwhile, British Christian missionaries built schools and banned ancient Hindu customs like sati. Many Indians feared forced Christian conversion. Worse, British officers dropped Persian for English and treated veteran Indian troops with racist scorn and low pay.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> Beneath calm appearances, anger against East India Company arrogance ran deep long before 1857. Under Governor-General <strong>Lord Dalhousie</strong> (1848–56), the <strong>Doctrine of Lapse</strong> allowed Britain to seize princely kingdoms lacking natural male heirs. Britain took Satara, Jhansi, and the wealthy Muslim kingdom of Oudh, homeland of thousands of Bengal sepoys.</p><p><span class=\"para-ref\">[1.2]</span> Meanwhile, Christian missionaries opened schools and officials banned ancient Hindu practices such as <strong>sati</strong>, convincing many Indians that Britain planned forced conversion. Worse, Company officers replaced court Persian with English and blocked Indians from promotion. Veteran sepoys endured low pay, harsh discipline, and open racist scorn from younger British commanders.</p>",
           "image": "/images/aqa_migration_empires/l10_b1_lord_dalhousie_portrait.jpg",
           "image_alt": "Full-length formal portrait of Governor-General Lord Dalhousie",
           "caption": "Lord Dalhousie, Governor-General (1848–56), whose Doctrine of Lapse seized land from adopted Indian heirs.",
-          "content": "<p>Beneath calm appearances, anger against East India Company arrogance ran deep long before 1857. Under Governor-General <strong>Lord Dalhousie</strong> (1848–56), the <strong>Doctrine of Lapse</strong> let Britain seize princely kingdoms lacking natural male heirs. Britain took Satara, Jhansi, and wealthy Muslim kingdom Oudh, home to thousands of Bengal sepoys.</p><p>Meanwhile, British Christian missionaries built schools and banned ancient Hindu customs like sati. Many Indians feared forced Christian conversion. Worse, British officers dropped Persian for English and treated veteran Indian troops with racist scorn and low pay.</p>",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> Beneath calm appearances, anger against East India Company arrogance ran deep long before 1857. Under Governor-General <strong>Lord Dalhousie</strong> (1848–56), the <strong>Doctrine of Lapse</strong> allowed Britain to seize princely kingdoms lacking natural male heirs. Britain took Satara, Jhansi, and the wealthy Muslim kingdom of Oudh, homeland of thousands of Bengal sepoys.</p><p><span class=\"para-ref\">[1.2]</span> Meanwhile, Christian missionaries opened schools and officials banned ancient Hindu practices such as <strong>sati</strong>, convincing many Indians that Britain planned forced conversion. Worse, Company officers replaced court Persian with English and blocked Indians from promotion. Veteran sepoys endured low pay, harsh discipline, and open racist scorn from younger British commanders.</p>",
           "pair_bridge": "Shattered Delhi siege gate vs rebel manifesto of grievances"
         },
         {
           "block_num": 2,
           "title": "Greased Cartridges and the Meerut Spark",
-          "text": "<p>The instant flashpoint of the <strong>Indian Rebellion (1857)</strong> came from a new military weapon: the Pattern 1853 <strong>Enfield rifle</strong>. Loading meant biting open greased paper cartridges. Word spread fast, partly confirmed at Calcutta depots, that the grease mixed <strong>cow fat</strong> (sacred to Hindus) and <strong>pig fat</strong> (forbidden to Muslims).</p><p>When 85 sepoys in <strong>Meerut</strong> refused the cartridges on 9 May 1857, officers marched them off in public chains. Angry comrades broke out next evening, killed British officers, rode to <strong>Delhi</strong>, and named old Mughal Emperor Bahadur Shah Zafar their leader.</p>",
-          "content": "<p>The instant flashpoint of the <strong>Indian Rebellion (1857)</strong> came from a new military weapon: the Pattern 1853 <strong>Enfield rifle</strong>. Loading meant biting open greased paper cartridges. Word spread fast, partly confirmed at Calcutta depots, that the grease mixed <strong>cow fat</strong> (sacred to Hindus) and <strong>pig fat</strong> (forbidden to Muslims).</p><p>When 85 sepoys in <strong>Meerut</strong> refused the cartridges on 9 May 1857, officers marched them off in public chains. Angry comrades broke out next evening, killed British officers, rode to <strong>Delhi</strong>, and named old Mughal Emperor Bahadur Shah Zafar their leader.</p>"
+          "text": "<p><span class=\"para-ref\">[2.1]</span> The immediate flashpoint of the <strong>Indian Rebellion (1857)</strong> came from the army’s new Pattern 1853 <strong>Enfield rifle</strong>. Soldiers had to bite open greased paper cartridges before loading each shot. Rumours spread fast, partly confirmed at Calcutta depots, that the grease mixed sacred cow fat and forbidden pig fat.</p><p><span class=\"para-ref\">[2.2]</span> On 9 May 1857, 85 sepoys in <strong>Meerut</strong> refused those cartridges and outraged officers marched them away in public chains. Angry comrades broke out next evening on 10 May, killed British officers, and rode straight to Delhi. There they rallied behind old Mughal Emperor Bahadur Shah Zafar as their leader.</p>",
+          "content": "<p><span class=\"para-ref\">[2.1]</span> The immediate flashpoint of the <strong>Indian Rebellion (1857)</strong> came from the army’s new Pattern 1853 <strong>Enfield rifle</strong>. Soldiers had to bite open greased paper cartridges before loading each shot. Rumours spread fast, partly confirmed at Calcutta depots, that the grease mixed sacred cow fat and forbidden pig fat.</p><p><span class=\"para-ref\">[2.2]</span> On 9 May 1857, 85 sepoys in <strong>Meerut</strong> refused those cartridges and outraged officers marched them away in public chains. Angry comrades broke out next evening on 10 May, killed British officers, and rode straight to Delhi. There they rallied behind old Mughal Emperor Bahadur Shah Zafar as their leader.</p>"
         },
         {
           "block_num": 3,
           "title": "Uprising Across Northern India",
-          "text": "<p>Far from a small barracks mutiny, fighting widened into a popular war across north-central India in 1857. Angry farmers, ruined weavers, and deposed rulers joined in. Warrior queen <strong>Rani Lakshmibai of Jhansi</strong> and Nana Sahib of Kanpur fought back bravely. Rebels held forts at Lucknow and Delhi for months.</p><p>Both sides committed dreadful cruelty. Rebels killed captive British women and children at Kanpur. In turn, avenging British troops hanged whole villages and tied captured sepoys to cannon mouths, crushing revolt by mid-1858.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Far from a small barracks mutiny, fighting spread into a wide popular uprising across north-central India during 1857. Angry farmers, ruined weavers, and deposed rulers joined rebellious soldiers against Company taxes. Warrior queen <strong>Rani Lakshmibai of Jhansi</strong> and Nana Sahib of Kanpur led fierce resistance, while rebels held Lucknow and Delhi for months.</p><p><span class=\"para-ref\">[3.2]</span> Both sides carried out shocking cruelty before the fighting ended. At Kanpur, rebels killed captive British women and children who had surrendered on promises of safe passage. Seeking revenge, British troops burned and hanged whole villages and tied captured sepoys to cannon mouths, crushing the <strong>1857 Rebellion</strong> by mid-1858.</p>",
           "image": "/images/aqa_migration_empires/l10_b3_rani_lakshmibai_siege.jpg",
           "image_alt": "Nineteenth-century Indian artwork depicting Rani Lakshmibai of Jhansi leading cavalry charges in 1858",
           "caption": "Rani Lakshmibai of Jhansi fighting British troops after losing her state—an enduring icon of Indian resistance.",
-          "content": "<p>Far from a small barracks mutiny, fighting widened into a popular war across north-central India in 1857. Angry farmers, ruined weavers, and deposed rulers joined in. Warrior queen <strong>Rani Lakshmibai of Jhansi</strong> and Nana Sahib of Kanpur fought back bravely. Rebels held forts at Lucknow and Delhi for months.</p><p>Both sides committed dreadful cruelty. Rebels killed captive British women and children at Kanpur. In turn, avenging British troops hanged whole villages and tied captured sepoys to cannon mouths, crushing revolt by mid-1858.</p>"
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Far from a small barracks mutiny, fighting spread into a wide popular uprising across north-central India during 1857. Angry farmers, ruined weavers, and deposed rulers joined rebellious soldiers against Company taxes. Warrior queen <strong>Rani Lakshmibai of Jhansi</strong> and Nana Sahib of Kanpur led fierce resistance, while rebels held Lucknow and Delhi for months.</p><p><span class=\"para-ref\">[3.2]</span> Both sides carried out shocking cruelty before the fighting ended. At Kanpur, rebels killed captive British women and children who had surrendered on promises of safe passage. Seeking revenge, British troops burned and hanged whole villages and tied captured sepoys to cannon mouths, crushing the <strong>1857 Rebellion</strong> by mid-1858.</p>"
         },
         {
           "block_num": 4,
           "title": "The 1858 Government of India Act",
-          "text": "<p>Shocked at nearly losing its greatest possession, Westminster passed the <strong>1858 Government of India Act</strong>, ending East India Company rule forever. Under the new <strong>British Raj</strong>, a Crown <strong>Viceroy</strong> governed from Calcutta while Queen Victoria’s Proclamation halted land grabs and promised full respect for Indian faiths.</p><p>Yet Crown reform hid deep distrust. Britain boosted white European army units inside India, favoured loyal Sikh and Gurkha troops, and kept every heavy cannon firmly in white European hands.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Shocked at nearly losing its richest colony, Westminster passed the <strong>1858 Government of India Act</strong>, ending East India Company rule forever. Under the new <strong>British Raj</strong>, a Crown Viceroy governed from Calcutta for Queen Victoria, crowned Empress of India in 1876. Victoria’s Proclamation halted land grabs and promised full respect for Indian faiths.</p><p><span class=\"para-ref\">[4.2]</span> Yet official promises masked deep British distrust after the fierce violence of 1857. Commanders doubled white European army units inside India to watch Indian regiments closely. Officials favoured loyal <strong>Sikh and Gurkha</strong> troops and kept every heavy cannon firmly in white European hands.</p>",
           "image": "/images/aqa_migration_empires/l10_b5_queen_victoria_empress.jpg",
           "image_alt": "Archival studio photograph of Queen Victoria, proclaimed Empress of India in 1876",
           "caption": "Queen Victoria—later named Empress of India in 1876 after Crown rule replaced the EIC in 1858.",
-          "content": "<p>Shocked at nearly losing its greatest possession, Westminster passed the <strong>1858 Government of India Act</strong>, ending East India Company rule forever. Under the new <strong>British Raj</strong>, a Crown <strong>Viceroy</strong> governed from Calcutta while Queen Victoria’s Proclamation halted land grabs and promised full respect for Indian faiths.</p><p>Yet Crown reform hid deep distrust. Britain boosted white European army units inside India, favoured loyal Sikh and Gurkha troops, and kept every heavy cannon firmly in white European hands.</p>"
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Shocked at nearly losing its richest colony, Westminster passed the <strong>1858 Government of India Act</strong>, ending East India Company rule forever. Under the new <strong>British Raj</strong>, a Crown Viceroy governed from Calcutta for Queen Victoria, crowned Empress of India in 1876. Victoria’s Proclamation halted land grabs and promised full respect for Indian faiths.</p><p><span class=\"para-ref\">[4.2]</span> Yet official promises masked deep British distrust after the fierce violence of 1857. Commanders doubled white European army units inside India to watch Indian regiments closely. Officials favoured loyal <strong>Sikh and Gurkha</strong> troops and kept every heavy cannon firmly in white European hands.</p>"
         },
         {
           "block_num": 5,
           "title": "Railways, Famine and Early Nationalism",
-          "text": "<p>After 1858, Britain poured huge cash into 25,000 miles of Indian <strong>railways</strong>, telegraph wires, and tea estates. Officials boasted modern engineering united the country. Yet tracks served British armies first and carried wheat and raw cotton to export ports, worsening lethal famines like the 1877 Madras Famine.</p><p>Trained Indian lawyers and teachers such as <strong>Dadabhai Naoroji</strong> grew angry as racial bars blocked top posts. In 1885 they formed the <strong>Indian National Congress</strong>, steering Victoria’s Raj slowly toward a modern struggle for self-rule.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> After 1858, Britain poured huge investment into 25,000 miles of Indian <strong>railways</strong>, telegraph wires, and hill tea estates. Officials boasted modern engineering united the subcontinent for trade and safety. In reality, tracks moved British armies first and carried wheat and raw cotton to ports, worsening deadly crises like the 1877 Madras Famine.</p><p><span class=\"para-ref\">[5.2]</span> Western-educated lawyers and teachers such as <strong>Dadabhai Naoroji</strong> grew frustrated as racial barriers blocked them from top government jobs. In 1885, reformers founded the <strong>Indian National Congress</strong> to press for fair representation inside the Raj. Those peaceful demands slowly grew into a modern national movement for independence.</p>",
           "concept_widget": {
             "placement": "post_stage_5",
             "layout": "domino",
@@ -11790,9 +11982,9 @@ const UNIT_DATA = {
               }
             ],
             "discussion_prompt": "Class Discussion: Were greased Enfield cartridges just a spark on dry wood, or the main cause of 1857?",
-            "prose_hash": "81d7cb7d900c"
+            "prose_hash": "8d9fb8f11c1b"
           },
-          "content": "<p>After 1858, Britain poured huge cash into 25,000 miles of Indian <strong>railways</strong>, telegraph wires, and tea estates. Officials boasted modern engineering united the country. Yet tracks served British armies first and carried wheat and raw cotton to export ports, worsening lethal famines like the 1877 Madras Famine.</p><p>Trained Indian lawyers and teachers such as <strong>Dadabhai Naoroji</strong> grew angry as racial bars blocked top posts. In 1885 they formed the <strong>Indian National Congress</strong>, steering Victoria’s Raj slowly toward a modern struggle for self-rule.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> After 1858, Britain poured huge investment into 25,000 miles of Indian <strong>railways</strong>, telegraph wires, and hill tea estates. Officials boasted modern engineering united the subcontinent for trade and safety. In reality, tracks moved British armies first and carried wheat and raw cotton to ports, worsening deadly crises like the 1877 Madras Famine.</p><p><span class=\"para-ref\">[5.2]</span> Western-educated lawyers and teachers such as <strong>Dadabhai Naoroji</strong> grew frustrated as racial barriers blocked them from top government jobs. In 1885, reformers founded the <strong>Indian National Congress</strong> to press for fair representation inside the Raj. Those peaceful demands slowly grew into a modern national movement for independence.</p>"
         }
       ],
       "workbook_stages": [
@@ -11806,7 +11998,7 @@ const UNIT_DATA = {
             "Missionary conversion fears",
             "Racist officer contempt"
           ],
-          "prose_hash": "b5d64b4f07",
+          "prose_hash": "f91db0c337",
           "step": 1,
           "heading": "What long-term Company policies angered Indian rulers, soldiers, and villagers?"
         },
@@ -11820,7 +12012,7 @@ const UNIT_DATA = {
             "May 1857 Meerut chains",
             "March to Mughal Delhi"
           ],
-          "prose_hash": "5baaac10d2",
+          "prose_hash": "67abeb81ec",
           "step": 2,
           "heading": "Why did greased Enfield rifle cartridges spark revolt at Meerut in May 1857?"
         },
@@ -11834,7 +12026,7 @@ const UNIT_DATA = {
             "Farmers & princes revolt",
             "Mass hangings & cannons"
           ],
-          "prose_hash": "5ae5e2b053",
+          "prose_hash": "3b07ea70d5",
           "step": 3,
           "heading": "Who joined the 1857 Rebellion and how did Britain crush resistance?"
         },
@@ -11848,7 +12040,7 @@ const UNIT_DATA = {
             "Victoria promises religious peace",
             "More white troops & Viceroy"
           ],
-          "prose_hash": "73aa1ea2be",
+          "prose_hash": "9991dee2d1",
           "step": 4,
           "heading": "How did the 1858 Government of India Act change British rule?"
         },
@@ -11862,7 +12054,7 @@ const UNIT_DATA = {
             "1877 famine grain exports",
             "1885 Indian National Congress"
           ],
-          "prose_hash": "3db3008e78",
+          "prose_hash": "b367c8e397",
           "step": 5,
           "heading": "What was the long-term impact of the Raj on Indian society and nationalism?"
         }
@@ -11879,7 +12071,7 @@ const UNIT_DATA = {
               "Missionary conversion fears",
               "Racist officer contempt"
             ],
-            "prose_hash": "b5d64b4f07",
+            "prose_hash": "f91db0c337",
             "step": 1
           },
           {
@@ -11892,7 +12084,7 @@ const UNIT_DATA = {
               "May 1857 Meerut chains",
               "March to Mughal Delhi"
             ],
-            "prose_hash": "5baaac10d2",
+            "prose_hash": "67abeb81ec",
             "step": 2
           },
           {
@@ -11905,7 +12097,7 @@ const UNIT_DATA = {
               "Farmers & princes revolt",
               "Mass hangings & cannons"
             ],
-            "prose_hash": "5ae5e2b053",
+            "prose_hash": "3b07ea70d5",
             "step": 3
           },
           {
@@ -11918,7 +12110,7 @@ const UNIT_DATA = {
               "Victoria promises religious peace",
               "More white troops & Viceroy"
             ],
-            "prose_hash": "73aa1ea2be",
+            "prose_hash": "9991dee2d1",
             "step": 4
           },
           {
@@ -11931,7 +12123,7 @@ const UNIT_DATA = {
               "1877 famine grain exports",
               "1885 Indian National Congress"
             ],
-            "prose_hash": "3db3008e78",
+            "prose_hash": "b367c8e397",
             "step": 5
           }
         ]
@@ -11969,7 +12161,7 @@ const UNIT_DATA = {
           }
         ],
         "discussion_prompt": "Class Discussion: Were greased Enfield cartridges just a spark on dry wood, or the main cause of 1857?",
-        "prose_hash": "006a1fa6c4"
+        "prose_hash": "b367c8e3979f"
       },
       "vocab": [
         {
@@ -12160,7 +12352,7 @@ const UNIT_DATA = {
           {
             "stage": 3,
             "question": "Why were returning EIC officials nicknamed \"nabobs\"?",
-            "answer": "Greedy Company men taxed peasants hard and flaunted huge cash",
+            "answer": "Wealthy returning officials taxed Bengal peasants harshly",
             "explanation": "British cartoons mocked \"nabobs\" buying Parliament seats with plundered Indian fortunes."
           },
           {
@@ -12212,13 +12404,13 @@ const UNIT_DATA = {
           "q": "Why did British Christian missionary schools upset many Indians before 1857?",
           "a": "Many Indians feared forced Christian conversion and lost customs",
           "options": [
-            "Many Indians feared forced Christian conversion and lost customs",
+            "Many Indians believed Britain planned forced Christian conversion",
             "Missionaries taught only French",
             "Schools taxed village rice",
             "Sepoys disliked uniforms"
           ],
           "explanation": "Banning sati and opening Christian mission schools bred deep fears over native faiths.",
-          "answer": "Many Indians feared forced Christian conversion and lost customs"
+          "answer": "Many Indians believed Britain planned forced Christian conversion"
         },
         {
           "stage": 1,
@@ -12436,13 +12628,13 @@ const UNIT_DATA = {
           "q": "Why did deadly events like the 1877 Madras Famine undermine Raj claims?",
           "a": "Tracks served armies first and exported wheat while millions starved",
           "options": [
-            "Tracks served armies first and exported wheat while millions starved",
+            "Tracks moved British armies and carried wheat to ports during famine",
             "Railways failed to move freight",
             "Crops never grew in India",
             "London bought Indian wheat only"
           ],
           "explanation": "Exporting grain during drought exposed how British trade priorities hurt Indian villagers.",
-          "answer": "Tracks served armies first and exported wheat while millions starved"
+          "answer": "Tracks moved British armies and carried wheat to ports during famine"
         },
         {
           "stage": 5,
@@ -12995,41 +13187,41 @@ const UNIT_DATA = {
         {
           "block_num": 1,
           "title": "Trade, Missionaries, Egypt and Suez",
-          "text": "<p>Before 1870, Britain mainly guarded sea ports in West Africa and the southern Cape taken from Dutch rule in 1806. Early <strong>trade and missionary activity</strong> saw Scottish explorer <strong>David Livingstone</strong> preach Christian faith and clean trade against inland slaving, while firms bought West African palm oil for UK mills.</p><p>High stakes jumped in 1869 when <strong>Egypt</strong> opened the <strong>Suez Canal</strong>, cutting the steam voyage to India in half. When Egyptian army leaders rose up in 1882, British warships shelled Alexandria and seized Egypt to guard the canal.</p>",
-          "content": "<p>Before 1870, Britain mainly guarded sea ports in West Africa and the southern Cape taken from Dutch rule in 1806. Early <strong>trade and missionary activity</strong> saw Scottish explorer <strong>David Livingstone</strong> preach Christian faith and clean trade against inland slaving, while firms bought West African palm oil for UK mills.</p><p>High stakes jumped in 1869 when <strong>Egypt</strong> opened the <strong>Suez Canal</strong>, cutting the steam voyage to India in half. When Egyptian army leaders rose up in 1882, British warships shelled Alexandria and seized Egypt to guard the canal.</p>"
+          "text": "<p><span class=\"para-ref\">[1.1]</span> Before 1870, Britain mainly guarded coastal ports in West Africa and the southern Cape, seized from Dutch rule in 1806. Early <strong>trade and missionary activity</strong> saw Scottish explorer <strong>David Livingstone</strong> preach Christian faith and lawful trade against inland slaving. Merchants also bought West African palm oil for busy UK mills.</p><p><span class=\"para-ref\">[1.2]</span> Britain’s stake in Africa jumped sharply in 1869 when <strong>Egypt</strong> opened the Suez Canal, halving the steam voyage to India. Egyptian army leaders rose up against heavy foreign debts in 1882, threatening British loans. Royal Navy warships shelled Alexandria and occupied Egypt to guard this vital imperial lifeline.</p>",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> Before 1870, Britain mainly guarded coastal ports in West Africa and the southern Cape, seized from Dutch rule in 1806. Early <strong>trade and missionary activity</strong> saw Scottish explorer <strong>David Livingstone</strong> preach Christian faith and lawful trade against inland slaving. Merchants also bought West African palm oil for busy UK mills.</p><p><span class=\"para-ref\">[1.2]</span> Britain’s stake in Africa jumped sharply in 1869 when <strong>Egypt</strong> opened the Suez Canal, halving the steam voyage to India. Egyptian army leaders rose up against heavy foreign debts in 1882, threatening British loans. Royal Navy warships shelled Alexandria and occupied Egypt to guard this vital imperial lifeline.</p>"
         },
         {
           "block_num": 2,
           "title": "The 1884 Berlin Conference and Maxim Gun",
-          "text": "<p>Fierce rivalry with France, Belgium, and Germany soon drove the <strong>Scramble for Africa</strong>. At the 1884–85 <strong>Berlin Conference</strong>, European envoys drew straight border lines across an entire map without asking a single African leader. Powers agreed only \"effective rule\" proved land claims.</p><p>What followed in Britain’s <strong>expansion in Africa</strong> leaned hard on brutal factory guns. Zulu warriors shocked redcoats at Isandlwana (1879), yet rapid-fire <strong>Maxim machine guns</strong> killed 11,000 Sudanese fighters at Omdurman (1898) for 48 British dead. That gunfire locked down Uganda, Kenya, Nigeria, and Sudan.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> Fierce rivalry with France, Belgium, and Germany drove the <strong>Scramble for Africa</strong>. At the 1884–85 <strong>Berlin Conference</strong>, European envoys drew straight borders without asking any African leader, agreeing only effective rule proved claims. In Sudan, British anger surged after Mahdist forces killed <strong>General Charles Gordon</strong> in the 1885 siege of Khartoum.</p><p><span class=\"para-ref\">[2.2]</span> British expansion in Africa relied heavily on devastating factory weapons. Zulu warriors shocked redcoats at Isandlwana in 1879. Yet rapid-fire <strong>Maxim machine guns</strong> killed 11,000 Sudanese fighters at Omdurman in 1898 for just 48 British dead. That gunfire locked British control over Uganda, Kenya, Nigeria, and Sudan.</p>",
           "image": "/images/aqa_migration_empires/l11_b1_berlin_conference_1884.jpg",
           "image_alt": "Adalbert von Rößler’s painting of European diplomats gathered around a map of Africa at the 1884 Berlin Conference",
           "caption": "The Berlin Conference (1884–85), where European statesmen carved African borders without a single African voice.",
-          "content": "<p>Fierce rivalry with France, Belgium, and Germany soon drove the <strong>Scramble for Africa</strong>. At the 1884–85 <strong>Berlin Conference</strong>, European envoys drew straight border lines across an entire map without asking a single African leader. Powers agreed only \"effective rule\" proved land claims.</p><p>What followed in Britain’s <strong>expansion in Africa</strong> leaned hard on brutal factory guns. Zulu warriors shocked redcoats at Isandlwana (1879), yet rapid-fire <strong>Maxim machine guns</strong> killed 11,000 Sudanese fighters at Omdurman (1898) for 48 British dead. That gunfire locked down Uganda, Kenya, Nigeria, and Sudan.</p>",
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Fierce rivalry with France, Belgium, and Germany drove the <strong>Scramble for Africa</strong>. At the 1884–85 <strong>Berlin Conference</strong>, European envoys drew straight borders without asking any African leader, agreeing only effective rule proved claims. In Sudan, British anger surged after Mahdist forces killed <strong>General Charles Gordon</strong> in the 1885 siege of Khartoum.</p><p><span class=\"para-ref\">[2.2]</span> British expansion in Africa relied heavily on devastating factory weapons. Zulu warriors shocked redcoats at Isandlwana in 1879. Yet rapid-fire <strong>Maxim machine guns</strong> killed 11,000 Sudanese fighters at Omdurman in 1898 for just 48 British dead. That gunfire locked British control over Uganda, Kenya, Nigeria, and Sudan.</p>",
           "pair_bridge": "Automatic Maxim machine gun vs Zulu defensive testimony"
         },
         {
           "block_num": 3,
           "title": "Cecil Rhodes and South Africa",
-          "text": "<p>In <strong>South Africa</strong>, finds of Kimberley diamonds (1867) and Witwatersrand gold (1886) made ruthless mining boss <strong>Cecil Rhodes</strong> rich. Using his De Beers fortune and British South Africa Company, Rhodes grabbed Shona and Ndebele lands (\"Rhodesia\") while chasing a rail line from Cape Town to Cairo.</p><p>As Cape Premier, Rhodes also planned to topple the Dutch-speaking Boer states, Transvaal and Orange Free State. Boer President Paul Kruger taxed British gold miners hard while denying them votes.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> In <strong>South Africa</strong>, strikes of Kimberley diamonds in 1867 and Witwatersrand gold in 1886 enriched ruthless mining boss <strong>Cecil Rhodes</strong>. Using his De Beers fortune and the British South Africa Company, Rhodes grabbed Shona and Ndebele lands and named the territory Rhodesia. He dreamed of linking British colonies by rail from Cape Town to Cairo.</p><p><span class=\"para-ref\">[3.2]</span> Serving as Cape Premier, Rhodes also plotted to topple the independent Dutch-speaking Boer republics, Transvaal and the Orange Free State. Boer President <strong>Paul Kruger</strong> taxed incoming British gold miners heavily while refusing them the vote. Growing tension over wealth, taxes, and imperial ambition pushed southern Africa toward open war.</p>",
           "image": "/images/aqa_migration_empires/l11_b3_rhodes_colossus_punch_1892.jpg",
           "image_alt": "1892 Punch cartoon The Rhodes Colossus showing Cecil Rhodes straddling Africa from Cape Town to Cairo",
           "caption": "The Rhodes Colossus (Punch, 1892), mocking diamond tycoon Cecil Rhodes’s dream of a Cape-to-Cairo railway.",
-          "content": "<p>In <strong>South Africa</strong>, finds of Kimberley diamonds (1867) and Witwatersrand gold (1886) made ruthless mining boss <strong>Cecil Rhodes</strong> rich. Using his De Beers fortune and British South Africa Company, Rhodes grabbed Shona and Ndebele lands (\"Rhodesia\") while chasing a rail line from Cape Town to Cairo.</p><p>As Cape Premier, Rhodes also planned to topple the Dutch-speaking Boer states, Transvaal and Orange Free State. Boer President Paul Kruger taxed British gold miners hard while denying them votes.</p>"
+          "content": "<p><span class=\"para-ref\">[3.1]</span> In <strong>South Africa</strong>, strikes of Kimberley diamonds in 1867 and Witwatersrand gold in 1886 enriched ruthless mining boss <strong>Cecil Rhodes</strong>. Using his De Beers fortune and the British South Africa Company, Rhodes grabbed Shona and Ndebele lands and named the territory Rhodesia. He dreamed of linking British colonies by rail from Cape Town to Cairo.</p><p><span class=\"para-ref\">[3.2]</span> Serving as Cape Premier, Rhodes also plotted to topple the independent Dutch-speaking Boer republics, Transvaal and the Orange Free State. Boer President <strong>Paul Kruger</strong> taxed incoming British gold miners heavily while refusing them the vote. Growing tension over wealth, taxes, and imperial ambition pushed southern Africa toward open war.</p>"
         },
         {
           "block_num": 4,
           "title": "The Boer War (1899–1902) Shock",
-          "text": "<p>After Rhodes’s 1895 Jameson Raid failed, crisis broke into the <strong>Boer War (1899–1902)</strong>. Fast Boer riflemen stunned Britain during \"Black Week\". London had to ship 450,000 imperial troops across southern Africa to fight small farmer bands.</p><p>To starve Boer fighters out, Lord Kitchener burned Boer farms and locked women, children, and 100,000 Black people into deadly <strong>concentration camps</strong>. Around 28,000 Boer civilians and 20,000 Black captives died of fever before 1902 peace, shocking Britain when Emily Hobhouse exposed the camps.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> After Rhodes’s failed 1895 Jameson Raid poisoned relations, conflict erupted into the bitter <strong>Boer War (1899–1902)</strong>. Fast-moving Boer riflemen stunned British generals during disastrous defeats nicknamed Black Week. To crush small bands of farmer guerrillas, London shipped 450,000 imperial troops across southern Africa during three exhausting years.</p><p><span class=\"para-ref\">[4.2]</span> Determined to starve fighters out, Lord Kitchener burned Boer farms and forced women, children, and over 100,000 Black people into deadly <strong>concentration camps</strong>. Around 28,000 Boer civilians and 20,000 Black captives died of fever before peace came in 1902. British campaigner <strong>Emily Hobhouse</strong> exposed those awful camps, shocking voters back home.</p>",
           "image": "/images/aqa_migration_empires/l11_b5_boer_war_trenches.jpg",
           "image_alt": "Archival photograph of British soldiers digging khaki field trenches during the South African Boer War",
           "caption": "British troops digging trenches in the Boer War (1899–1902), a fierce guerrilla conflict that dented imperial pride.",
-          "content": "<p>After Rhodes’s 1895 Jameson Raid failed, crisis broke into the <strong>Boer War (1899–1902)</strong>. Fast Boer riflemen stunned Britain during \"Black Week\". London had to ship 450,000 imperial troops across southern Africa to fight small farmer bands.</p><p>To starve Boer fighters out, Lord Kitchener burned Boer farms and locked women, children, and 100,000 Black people into deadly <strong>concentration camps</strong>. Around 28,000 Boer civilians and 20,000 Black captives died of fever before 1902 peace, shocking Britain when Emily Hobhouse exposed the camps.</p>"
+          "content": "<p><span class=\"para-ref\">[4.1]</span> After Rhodes’s failed 1895 Jameson Raid poisoned relations, conflict erupted into the bitter <strong>Boer War (1899–1902)</strong>. Fast-moving Boer riflemen stunned British generals during disastrous defeats nicknamed Black Week. To crush small bands of farmer guerrillas, London shipped 450,000 imperial troops across southern Africa during three exhausting years.</p><p><span class=\"para-ref\">[4.2]</span> Determined to starve fighters out, Lord Kitchener burned Boer farms and forced women, children, and over 100,000 Black people into deadly <strong>concentration camps</strong>. Around 28,000 Boer civilians and 20,000 Black captives died of fever before peace came in 1902. British campaigner <strong>Emily Hobhouse</strong> exposed those awful camps, shocking voters back home.</p>"
         },
         {
           "block_num": 5,
           "title": "Imperial Propaganda and Social Darwinism",
-          "text": "<p>At home, bright <strong>imperial propaganda</strong> praised Queen Victoria’s pink maps as proof of British greatness. Soap adverts, biscuit tins, and 1897 Jubilee parades taught voters conquest was noble duty, summed up by Kipling’s poem <em>The White Man’s Burden</em>.</p><p>False <strong>Social Darwinism</strong> ranked human races by twisted claims. Modern scholar Edward Said called Western views of Asian and African peoples as childlike \"Orientalism\". Yet high camp deaths and unfit city army recruits ended blind pride in Victorian empire.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> At home, energetic <strong>imperial propaganda</strong> celebrated Queen Victoria’s pink world maps as proof of British greatness. Pears’ Soap adverts, biscuit tins, newspapers, and 1897 Jubilee parades taught voters that conquest was a noble duty. Rudyard Kipling’s famous 1899 poem, <em>The White Man’s Burden</em>, spread this message across Britain.</p><p><span class=\"para-ref\">[5.2]</span> False theories of <strong>Social Darwinism</strong> twisted science to rank human races into higher and lower orders. Modern historian Edward Said later named Western views of Asian and African peoples as childlike <strong>Orientalism</strong>. Yet high camp deaths and unfit city army recruits shook blind pride in Victoria’s empire by 1902.</p>",
           "concept_widget": {
             "placement": "post_stage_5",
             "layout": "scale",
@@ -13062,9 +13254,9 @@ const UNIT_DATA = {
               }
             ],
             "discussion_prompt": "Class Discussion: Did Britain seize Egypt and southern Africa to guard routes to India, or to grab African gold and diamonds?",
-            "prose_hash": "e017c7ca4a81"
+            "prose_hash": "263ae8e7833e"
           },
-          "content": "<p>At home, bright <strong>imperial propaganda</strong> praised Queen Victoria’s pink maps as proof of British greatness. Soap adverts, biscuit tins, and 1897 Jubilee parades taught voters conquest was noble duty, summed up by Kipling’s poem <em>The White Man’s Burden</em>.</p><p>False <strong>Social Darwinism</strong> ranked human races by twisted claims. Modern scholar Edward Said called Western views of Asian and African peoples as childlike \"Orientalism\". Yet high camp deaths and unfit city army recruits ended blind pride in Victorian empire.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> At home, energetic <strong>imperial propaganda</strong> celebrated Queen Victoria’s pink world maps as proof of British greatness. Pears’ Soap adverts, biscuit tins, newspapers, and 1897 Jubilee parades taught voters that conquest was a noble duty. Rudyard Kipling’s famous 1899 poem, <em>The White Man’s Burden</em>, spread this message across Britain.</p><p><span class=\"para-ref\">[5.2]</span> False theories of <strong>Social Darwinism</strong> twisted science to rank human races into higher and lower orders. Modern historian Edward Said later named Western views of Asian and African peoples as childlike <strong>Orientalism</strong>. Yet high camp deaths and unfit city army recruits shook blind pride in Victoria’s empire by 1902.</p>"
         }
       ],
       "workbook_stages": [
@@ -13078,7 +13270,7 @@ const UNIT_DATA = {
             "1869 Suez route to India",
             "1882 Egypt occupation"
           ],
-          "prose_hash": "33bb991fef",
+          "prose_hash": "915a9f521a",
           "step": 1,
           "heading": "Why did the Suez Canal and missionaries pull Britain deeper into Africa?"
         },
@@ -13092,7 +13284,7 @@ const UNIT_DATA = {
             "European imperial race",
             "1898 Omdurman Maxim guns"
           ],
-          "prose_hash": "46a4e6df46",
+          "prose_hash": "97630f37eb",
           "step": 2,
           "heading": "How did the Berlin Conference and Maxim gun drive the Scramble for Africa?"
         },
@@ -13106,7 +13298,7 @@ const UNIT_DATA = {
             "De Beers & Cape-to-Cairo",
             "Clashes with Kruger’s Boers"
           ],
-          "prose_hash": "804f9faf70",
+          "prose_hash": "f9400c4b32",
           "step": 3,
           "heading": "How did Cecil Rhodes exploit diamonds, gold, and Southern Africa?"
         },
@@ -13120,7 +13312,7 @@ const UNIT_DATA = {
             "Scorched-earth concentration camps",
             "Hobhouse exposes 48,000 deaths"
           ],
-          "prose_hash": "5e45448f7c",
+          "prose_hash": "f8117dab98",
           "step": 4,
           "heading": "Why was the Boer War (1899–1902) a military and moral shock for Britain?"
         },
@@ -13134,7 +13326,7 @@ const UNIT_DATA = {
             "Social Darwinist hierarchy",
             "Boer War ends blind pride"
           ],
-          "prose_hash": "fa4c739966",
+          "prose_hash": "221d171ecf",
           "step": 5,
           "heading": "How did imperial propaganda and Social Darwinism justify conquest at home?"
         }
@@ -13151,7 +13343,7 @@ const UNIT_DATA = {
               "1869 Suez route to India",
               "1882 Egypt occupation"
             ],
-            "prose_hash": "33bb991fef",
+            "prose_hash": "915a9f521a",
             "step": 1
           },
           {
@@ -13164,7 +13356,7 @@ const UNIT_DATA = {
               "European imperial race",
               "1898 Omdurman Maxim guns"
             ],
-            "prose_hash": "46a4e6df46",
+            "prose_hash": "97630f37eb",
             "step": 2
           },
           {
@@ -13177,7 +13369,7 @@ const UNIT_DATA = {
               "De Beers & Cape-to-Cairo",
               "Clashes with Kruger’s Boers"
             ],
-            "prose_hash": "804f9faf70",
+            "prose_hash": "f9400c4b32",
             "step": 3
           },
           {
@@ -13190,7 +13382,7 @@ const UNIT_DATA = {
               "Scorched-earth concentration camps",
               "Hobhouse exposes 48,000 deaths"
             ],
-            "prose_hash": "5e45448f7c",
+            "prose_hash": "f8117dab98",
             "step": 4
           },
           {
@@ -13203,7 +13395,7 @@ const UNIT_DATA = {
               "Social Darwinist hierarchy",
               "Boer War ends blind pride"
             ],
-            "prose_hash": "fa4c739966",
+            "prose_hash": "221d171ecf",
             "step": 5
           }
         ]
@@ -13240,7 +13432,7 @@ const UNIT_DATA = {
           }
         ],
         "discussion_prompt": "Class Discussion: Did Britain seize Egypt and southern Africa to guard routes to India, or to grab African gold and diamonds?",
-        "prose_hash": "4719ac0ce5"
+        "prose_hash": "221d171ecf8f"
       },
       "vocab": [
         {
@@ -13282,7 +13474,7 @@ const UNIT_DATA = {
           "model": "Source A is extraordinarily useful because it links household soap sales directly to racist Social Darwinist slogans about \"dark corners of the earth\". Printed in popular 1899 magazines, it shows companies eagerly sold empire as a noble mission, though it omits critics like Emily Hobhouse.",
           "text": "1899 magazine advert showing a white naval admiral washing his hands: \"The first step towards lightening The White Man’s Burden is teaching cleanliness. Pears’ Soap is potent in brightening the dark corners of the earth.\"",
           "extract": "1899 magazine advert showing a white naval admiral washing his hands: \"The first step towards lightening The White Man’s Burden is teaching cleanliness. Pears’ Soap is potent in brightening the dark corners of the earth.\"",
-          "caption": "1899 magazine advert showing a white naval admiral washing his hands: \"The first step towards lightening The White Man’s Burden is teaching cleanliness. Pears’ Soap is potent in brightening the dark corners of the earth.\"",
+          "caption": "1899 magazine advert showing a white naval admiral washing his hands: \"The first step towards lightening The White Man’s Burden is teaching cleanliness. Pears’ Soap is potent in brightening the dark corners of the earth.\" Exam Note: Victorian empire propaganda also celebrated heroes such as General Charles Gordon, killed during the 1885 siege of Khartoum in Sudan, turning imperial setbacks into rallying cries across British newspapers and household wares.",
           "provenance": "McClure’s Magazine / Graphic Advert, 1899 (Public Domain).",
           "studio_audio": "/audio/sources/aqa_migration_empires/lesson_11_sA.mp3",
           "studio_voice_label": "Pears’ Soap Advertisement (1899)",
@@ -14268,41 +14460,41 @@ const UNIT_DATA = {
         {
           "block_num": 1,
           "title": "Rural to Urban Settings and Navvies",
-          "text": "<p>Inside Britain after 1800, mass migration from <strong>rural to urban settings</strong> turned a farming land into the world’s first town workshop. New ploughs, enclosed fields, and mill pay drew folk off Welsh, Norfolk, and Scottish farms into crowded towns like <strong>Manchester</strong>, Birmingham, and Glasgow. By 1851, over half of Britain lived in towns.</p><p>Moving coal and cloth needed tough <strong>navvy</strong> gangs digging canals and rail cuts across Britain. Mobile work camps spread fast across shires long before steam liners raced across seas.</p>",
-          "content": "<p>Inside Britain after 1800, mass migration from <strong>rural to urban settings</strong> turned a farming land into the world’s first town workshop. New ploughs, enclosed fields, and mill pay drew folk off Welsh, Norfolk, and Scottish farms into crowded towns like <strong>Manchester</strong>, Birmingham, and Glasgow. By 1851, over half of Britain lived in towns.</p><p>Moving coal and cloth needed tough <strong>navvy</strong> gangs digging canals and rail cuts across Britain. Mobile work camps spread fast across shires long before steam liners raced across seas.</p>"
+          "text": "<p><span class=\"para-ref\">[1.1]</span> Inside Britain after 1800, mass migration from <strong>rural to urban settings</strong> turned a farming country into the world’s first industrial workshop. New farm machines, enclosed fields, and factory wages pulled families off Welsh, Norfolk, and Scottish farms into rapidly growing cities. By the 1851 census, over half of Britain lived inside towns like <strong>Manchester</strong>, Birmingham, and Glasgow.</p><p><span class=\"para-ref\">[1.2]</span> This sweeping <strong>urbanisation</strong> also depended on mobile gangs of tough workers called navvies. Living in rough temporary camps along country shires, navvies dug deep canals and railway cuttings to haul coal and cotton quickly. Internal industrial migration reshaped British society long before fast steam liners crossed open oceans.</p>",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> Inside Britain after 1800, mass migration from <strong>rural to urban settings</strong> turned a farming country into the world’s first industrial workshop. New farm machines, enclosed fields, and factory wages pulled families off Welsh, Norfolk, and Scottish farms into rapidly growing cities. By the 1851 census, over half of Britain lived inside towns like <strong>Manchester</strong>, Birmingham, and Glasgow.</p><p><span class=\"para-ref\">[1.2]</span> This sweeping <strong>urbanisation</strong> also depended on mobile gangs of tough workers called navvies. Living in rough temporary camps along country shires, navvies dug deep canals and railway cuttings to haul coal and cotton quickly. Internal industrial migration reshaped British society long before fast steam liners crossed open oceans.</p>"
         },
         {
           "block_num": 2,
           "title": "Irish Migration to Britain",
-          "text": "<p>From 1845, potato blight struck Ireland in the Great Famine. One million people starved while landlords still shipped Irish grain out. Fleeing hunger, huge <strong>Irish migration to Britain</strong> packed leaky \"coffin ships\" sailing to <strong>Liverpool</strong>, Glasgow, and South Wales.</p><p>Working as rail navvies, dockers, and mill hands, Irish families lived in damp cellars and faced fever, Church hate, and \"No Irish Need Apply\" signs. Yet their hard labour laid Britain’s rail lines and grew busy mill towns.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> From 1845 to 1852, potato blight ruined Ireland’s main food crop during the devastating <strong>Great Famine</strong>. One million people died of starvation and disease while landlords still exported Irish grain to Britain. Fleeing hunger, huge <strong>Irish migration to Britain</strong> packed leaky coffin ships bound for Liverpool, Glasgow, and South Wales.</p><p><span class=\"para-ref\">[2.2]</span> Arriving desperate and poor, Irish families crowded into damp port cellars and faced outbreaks of fever, anti-Catholic hostility, and <strong>No Irish Need Apply</strong> signs. Despite bitter prejudice, Irish workers took dangerous jobs as dockers, mill hands, and railway navvies. Their hard labour laid vital rail lines and helped build industrial cities.</p>",
           "image": "/images/aqa_migration_empires/l12_b1_famine_skibbereen_1847.jpg",
           "image_alt": "1847 Illustrated London News engraving depicting starving mourners at an Irish Famine funeral in Skibbereen",
           "caption": "Funeral at Skibbereen (1847): the Great Famine drove desperate Irish families onto overcrowded boats into British ports.",
-          "content": "<p>From 1845, potato blight struck Ireland in the Great Famine. One million people starved while landlords still shipped Irish grain out. Fleeing hunger, huge <strong>Irish migration to Britain</strong> packed leaky \"coffin ships\" sailing to <strong>Liverpool</strong>, Glasgow, and South Wales.</p><p>Working as rail navvies, dockers, and mill hands, Irish families lived in damp cellars and faced fever, Church hate, and \"No Irish Need Apply\" signs. Yet their hard labour laid Britain’s rail lines and grew busy mill towns.</p>"
+          "content": "<p><span class=\"para-ref\">[2.1]</span> From 1845 to 1852, potato blight ruined Ireland’s main food crop during the devastating <strong>Great Famine</strong>. One million people died of starvation and disease while landlords still exported Irish grain to Britain. Fleeing hunger, huge <strong>Irish migration to Britain</strong> packed leaky coffin ships bound for Liverpool, Glasgow, and South Wales.</p><p><span class=\"para-ref\">[2.2]</span> Arriving desperate and poor, Irish families crowded into damp port cellars and faced outbreaks of fever, anti-Catholic hostility, and <strong>No Irish Need Apply</strong> signs. Despite bitter prejudice, Irish workers took dangerous jobs as dockers, mill hands, and railway navvies. Their hard labour laid vital rail lines and helped build industrial cities.</p>"
         },
         {
           "block_num": 3,
           "title": "Jewish Migration and the 1905 Aliens Act",
-          "text": "<p>Between 1881 and 1905, anti-Jewish riots called <strong>pogroms</strong> in Russia drove 120,000 Russian Jews west in a wave of <strong>Jewish migration to Britain</strong>. Landing poor at London docks, families crowded into East End streets like <strong>Whitechapel</strong>, plus Leeds and Manchester.</p><p>Tailors, bootmakers, and self-help aid like the Brune Street Soup Kitchen kept newcomers fed beside writer Israel Zangwill. Yet fierce press scares claimed migrants stole jobs, pushing MPs to pass the <strong>1905 Aliens Act</strong> as Britain’s first peace-time border ban.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Between 1881 and 1905, anti-Jewish riots called <strong>pogroms</strong> in Tsarist Russia drove 120,000 Russian Jews west. Landing poor at London docks, this wave of <strong>Jewish migration to Britain</strong> crowded East End streets like Whitechapel, Leeds, and Manchester. Tailors, bootmakers, writer Israel Zangwill, and the Brune Street Soup Kitchen sustained local life.</p><p><span class=\"para-ref\">[3.2]</span> Hostile newspapers claimed migrants stole local jobs. MPs reacted with the <strong>1905 Aliens Act</strong>, Britain’s first peacetime border control. Hate resurfaced in the 1930s when fascist blackshirts marched toward the East End. In the 1936 <strong>Battle of Cable Street</strong>, Jewish families, dockers, and neighbours united to block them.</p>",
           "image": "/images/aqa_migration_empires/l12_b3_petticoat_lane_whitechapel.jpg",
           "image_alt": "Archival street photograph of crowded East End market stalls along Petticoat Lane in Whitechapel, London",
           "caption": "Petticoat Lane in Whitechapel—hub of workshops, Yiddish papers, and mutual aid built by Jewish refugees.",
-          "content": "<p>Between 1881 and 1905, anti-Jewish riots called <strong>pogroms</strong> in Russia drove 120,000 Russian Jews west in a wave of <strong>Jewish migration to Britain</strong>. Landing poor at London docks, families crowded into East End streets like <strong>Whitechapel</strong>, plus Leeds and Manchester.</p><p>Tailors, bootmakers, and self-help aid like the Brune Street Soup Kitchen kept newcomers fed beside writer Israel Zangwill. Yet fierce press scares claimed migrants stole jobs, pushing MPs to pass the <strong>1905 Aliens Act</strong> as Britain’s first peace-time border ban.</p>",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Between 1881 and 1905, anti-Jewish riots called <strong>pogroms</strong> in Tsarist Russia drove 120,000 Russian Jews west. Landing poor at London docks, this wave of <strong>Jewish migration to Britain</strong> crowded East End streets like Whitechapel, Leeds, and Manchester. Tailors, bootmakers, writer Israel Zangwill, and the Brune Street Soup Kitchen sustained local life.</p><p><span class=\"para-ref\">[3.2]</span> Hostile newspapers claimed migrants stole local jobs. MPs reacted with the <strong>1905 Aliens Act</strong>, Britain’s first peacetime border control. Hate resurfaced in the 1930s when fascist blackshirts marched toward the East End. In the 1936 <strong>Battle of Cable Street</strong>, Jewish families, dockers, and neighbours united to block them.</p>",
           "pair_bridge": "Parliamentary Aliens Bill rhetoric vs Spitalfields charitable kitchen"
         },
         {
           "block_num": 4,
           "title": "Convict Transportation to Australia",
-          "text": "<p>Meanwhile, expanding empire drove forced <strong>transportation</strong> and settler growth. Once losing America shut Maryland gaols, Britain shipped over 162,000 petty thieves, Tolpuddle unionists, and Irish rebels to <strong>Botany Bay</strong> and Tasmania between 1788 and 1868.</p><p>Soon free sheep farmers and gold hunters poured into Australia, New Zealand, and Canada seeking fresh land. Their farms pushed Aboriginal Australians like <strong>Bennelong’s</strong> Eora clan and Māori tribes off home hunting grounds.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Expanding empire also relied on forced convict <strong>transportation</strong> to distant overseas <strong>penal colonies</strong>. When American independence closed old prison outlets in Maryland, Britain urgently needed new places to empty crowded gaols. Between 1788 and 1868, ships carried over 162,000 petty thieves, Tolpuddle unionists, and Irish rebels to Botany Bay and Tasmania.</p><p><span class=\"para-ref\">[4.2]</span> Those early prison settlements opened the way for free sheep farmers and gold hunters sailing to Australia, New Zealand, and Canada. Yet British settler growth came at a devastating cost to original inhabitants. Spreading colonial farms pushed Aboriginal Australians such as Bennelong’s <strong>Eora clan</strong> and Māori communities off their ancestral hunting lands.</p>",
           "image": "/images/aqa_migration_empires/l12_b5_first_fleet_botany_bay.jpg",
           "image_alt": "George Raper’s 1788 watercolour of the First Fleet ships anchored in Botany Bay, Australia",
           "caption": "First Fleet at Botany Bay (1788): losing American gaols turned Australia into Britain’s penal colony.",
-          "content": "<p>Meanwhile, expanding empire drove forced <strong>transportation</strong> and settler growth. Once losing America shut Maryland gaols, Britain shipped over 162,000 petty thieves, Tolpuddle unionists, and Irish rebels to <strong>Botany Bay</strong> and Tasmania between 1788 and 1868.</p><p>Soon free sheep farmers and gold hunters poured into Australia, New Zealand, and Canada seeking fresh land. Their farms pushed Aboriginal Australians like <strong>Bennelong’s</strong> Eora clan and Māori tribes off home hunting grounds.</p>"
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Expanding empire also relied on forced convict <strong>transportation</strong> to distant overseas <strong>penal colonies</strong>. When American independence closed old prison outlets in Maryland, Britain urgently needed new places to empty crowded gaols. Between 1788 and 1868, ships carried over 162,000 petty thieves, Tolpuddle unionists, and Irish rebels to Botany Bay and Tasmania.</p><p><span class=\"para-ref\">[4.2]</span> Those early prison settlements opened the way for free sheep farmers and gold hunters sailing to Australia, New Zealand, and Canada. Yet British settler growth came at a devastating cost to original inhabitants. Spreading colonial farms pushed Aboriginal Australians such as Bennelong’s <strong>Eora clan</strong> and Māori communities off their ancestral hunting lands.</p>"
         },
         {
           "block_num": 5,
           "title": "Migration Within the Empire: Asians to Africa",
-          "text": "<p>Equally, migration to and <strong>within the Empire</strong> flowed sideways across lands, including migration of <strong>Asians to Africa</strong>. After colonial slavery ended in 1833, sugar planters hired 1.5 million Indian workhands on five-year contracts in Natal, Mauritius, and the West Indies.</p><p>In the 1890s, over 32,000 Punjabi and Gujarati builders sailed west to lay Britain’s <strong>Uganda Railway</strong> from Mombasa to Nairobi past fever and lions. South Asian shopkeepers soon built proud towns whose grandchildren Idi Amin later forced out in 1972.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Migration to and <strong>within the Empire</strong> also moved sideways across oceans, including major journeys of <strong>Asians to Africa</strong>. After colonial slavery ended in 1833, sugar planters struggled to find cheap field labour. Imperial agents recruited 1.5 million Indian workers on tough five-year contracts for plantations in Natal, Mauritius, and the West Indies.</p><p><span class=\"para-ref\">[5.2]</span> Later in the 1890s, over 32,000 Punjabi and Gujarati builders sailed west to lay Britain’s <strong>Uganda Railway</strong> from Mombasa to Nairobi. Working past deadly fever and lions, many stayed behind as traders, clerks, and shopkeepers building thriving towns. Decades later, Ugandan ruler Idi Amin expelled their South Asian grandchildren in 1972.</p>",
           "concept_widget": {
             "placement": "post_stage_5",
             "layout": "continuity",
@@ -14337,9 +14529,9 @@ const UNIT_DATA = {
             ],
             "continuity_anchor": "Shared Engine: Railways, steamships, and poverty connected rural British villages directly to Whitechapel, Sydney, and Nairobi.",
             "discussion_prompt": "Class Discussion: Did poverty or violence push more people to migrate across the Victorian Empire?",
-            "prose_hash": "90150bc09221"
+            "prose_hash": "5f211b824f59"
           },
-          "content": "<p>Equally, migration to and <strong>within the Empire</strong> flowed sideways across lands, including migration of <strong>Asians to Africa</strong>. After colonial slavery ended in 1833, sugar planters hired 1.5 million Indian workhands on five-year contracts in Natal, Mauritius, and the West Indies.</p><p>In the 1890s, over 32,000 Punjabi and Gujarati builders sailed west to lay Britain’s <strong>Uganda Railway</strong> from Mombasa to Nairobi past fever and lions. South Asian shopkeepers soon built proud towns whose grandchildren Idi Amin later forced out in 1972.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Migration to and <strong>within the Empire</strong> also moved sideways across oceans, including major journeys of <strong>Asians to Africa</strong>. After colonial slavery ended in 1833, sugar planters struggled to find cheap field labour. Imperial agents recruited 1.5 million Indian workers on tough five-year contracts for plantations in Natal, Mauritius, and the West Indies.</p><p><span class=\"para-ref\">[5.2]</span> Later in the 1890s, over 32,000 Punjabi and Gujarati builders sailed west to lay Britain’s <strong>Uganda Railway</strong> from Mombasa to Nairobi. Working past deadly fever and lions, many stayed behind as traders, clerks, and shopkeepers building thriving towns. Decades later, Ugandan ruler Idi Amin expelled their South Asian grandchildren in 1972.</p>"
         }
       ],
       "workbook_stages": [
@@ -14353,7 +14545,7 @@ const UNIT_DATA = {
             "Mill wages Manchester & Glasgow",
             "Navvy rail gangs"
           ],
-          "prose_hash": "21d0ac953e",
+          "prose_hash": "3dbe3d3b00",
           "step": 1,
           "heading": "Why did millions move from British villages into industrial cities after 1800?"
         },
@@ -14367,7 +14559,7 @@ const UNIT_DATA = {
             "Liverpool & Glasgow cellars",
             "Built Victorian railways"
           ],
-          "prose_hash": "22f4786c7f",
+          "prose_hash": "a863a5617b",
           "step": 2,
           "heading": "How did the 1845–52 Irish Famine affect Britain’s cities and Irish migrants?"
         },
@@ -14381,7 +14573,7 @@ const UNIT_DATA = {
             "Whitechapel tailoring & charities",
             "1905 immigration barrier"
           ],
-          "prose_hash": "9083e2b43f",
+          "prose_hash": "428a658ca8",
           "step": 3,
           "heading": "Why did Russian Jews settle in Whitechapel and trigger the 1905 Aliens Act?"
         },
@@ -14395,7 +14587,7 @@ const UNIT_DATA = {
             "162,000 convicts & rebels",
             "Aboriginal land seized"
           ],
-          "prose_hash": "687ac502f6",
+          "prose_hash": "65ff156eb6",
           "step": 4,
           "heading": "Why did Britain ship 162,000 convicts to Australia from 1788 to 1868?"
         },
@@ -14409,7 +14601,7 @@ const UNIT_DATA = {
             "Natal sugar & 1890s Uganda Railway",
             "East African Asian shops"
           ],
-          "prose_hash": "1f2aa2b2b5",
+          "prose_hash": "eb146e3919",
           "step": 5,
           "heading": "Why did Britain move Indian workers across the Empire to Africa?"
         }
@@ -14426,7 +14618,7 @@ const UNIT_DATA = {
               "Mill wages Manchester & Glasgow",
               "Navvy rail gangs"
             ],
-            "prose_hash": "21d0ac953e",
+            "prose_hash": "3dbe3d3b00",
             "step": 1
           },
           {
@@ -14439,7 +14631,7 @@ const UNIT_DATA = {
               "Liverpool & Glasgow cellars",
               "Built Victorian railways"
             ],
-            "prose_hash": "22f4786c7f",
+            "prose_hash": "a863a5617b",
             "step": 2
           },
           {
@@ -14452,7 +14644,7 @@ const UNIT_DATA = {
               "Whitechapel tailoring & charities",
               "1905 immigration barrier"
             ],
-            "prose_hash": "9083e2b43f",
+            "prose_hash": "428a658ca8",
             "step": 3
           },
           {
@@ -14465,7 +14657,7 @@ const UNIT_DATA = {
               "162,000 convicts & rebels",
               "Aboriginal land seized"
             ],
-            "prose_hash": "687ac502f6",
+            "prose_hash": "65ff156eb6",
             "step": 4
           },
           {
@@ -14478,7 +14670,7 @@ const UNIT_DATA = {
               "Natal sugar & 1890s Uganda Railway",
               "East African Asian shops"
             ],
-            "prose_hash": "1f2aa2b2b5",
+            "prose_hash": "eb146e3919",
             "step": 5
           }
         ]
@@ -14517,7 +14709,7 @@ const UNIT_DATA = {
         ],
         "continuity_anchor": "Shared Engine: Railways, steamships, and poverty connected rural British villages directly to Whitechapel, Sydney, and Nairobi.",
         "discussion_prompt": "Class Discussion: Did poverty or violence push more people to migrate across the Victorian Empire?",
-        "prose_hash": "74e45df6cf"
+        "prose_hash": "eb146e3919c2"
       },
       "vocab": [
         {
@@ -14559,7 +14751,7 @@ const UNIT_DATA = {
           "model": "Steep dangerous plank runs show Britain’s railway boom depended directly on mobile gangs of British and Irish navvies digging huge earth cuts by muscle power despite constant risks of cave-ins and poverty.",
           "text": "1839 drawing showing teams of migrant navvies pushing heavy barrows up narrow wooden planks on the London & Birmingham Railway.",
           "extract": "1839 drawing showing teams of migrant navvies pushing heavy barrows up narrow wooden planks on the London & Birmingham Railway.",
-          "caption": "1839 drawing showing teams of migrant navvies pushing heavy barrows up narrow wooden planks on the London & Birmingham Railway.",
+          "caption": "1839 drawing showing teams of migrant navvies pushing heavy barrows up narrow wooden planks on the London & Birmingham Railway. Exam Note (June 2022 Q1): John Leech’s 1848 Punch cartoon \"Emigration — a remedy?\" mocked arguments that shipping Britain’s unemployed poor overseas would cure poverty, reflecting heated Victorian debates over Irish Famine emigration and state-funded schemes.",
           "provenance": "John Cooke Bourne, Drawings of the London and Birmingham Railway, 1839 (Public Domain).",
           "studio_audio": "/audio/sources/aqa_migration_empires/lesson_12_sA.mp3",
           "studio_voice_label": "Railway Navvies Excavating the T…",
@@ -14916,13 +15108,13 @@ const UNIT_DATA = {
           "q": "Why did Britain start convict transportation to Botany Bay in 1788?",
           "a": "Losing America shut Maryland gaols",
           "options": [
-            "Losing America shut Maryland gaols",
+            "American independence stopped convict transport across the sea",
             "Australian gold mines paid debts",
             "Convicts voted to leave",
             "France took over Bristol prisons"
           ],
           "explanation": "Victory by George Washington shut old colonial gaols, forcing Britain east toward Australia.",
-          "answer": "Losing America shut Maryland gaols"
+          "answer": "American independence stopped convict transport across the sea"
         },
         {
           "stage": 4,
@@ -15032,6 +15224,63 @@ const UNIT_DATA = {
         "tariff": "20 marks (16 + 4 SPaG)",
         "paper_code": "8145/2A/C",
         "questions": [
+          {
+            "q_num": "Q1",
+            "marks": 8,
+            "question_type": "aqa_utility_8",
+            "stem": "How useful is Source A to an historian studying emigration and migration in nineteenth-century Britain?",
+            "question": "How useful is Source A to an historian studying migration to and from Britain in the nineteenth century?",
+            "ao": "AO3 (8 marks): Evaluate source content, provenance and contextual knowledge.",
+            "id": "aqa_me_l12_exam_q0_vicmig",
+            "type": "aqa_utility_8",
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "tariff": "8 marks",
+            "paperCode": "AQA Paper 2A (8145/2A/C)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Past-Paper Bridge • June 2022 Q1",
+            "prompt": "Real June 2022 Q1 focus: John Leech’s 1848 Punch cartoon \"Emigration — a remedy?\" alongside Victorian migrant labour.",
+            "examiner_tip": "Balance what the visual reveals about working conditions with wider 1845 Irish Famine, convict transportation, and 1880s Jewish migration context.",
+            "source_stimuli": [
+              {
+                "label": "Source A",
+                "title": "Railway Navvies & Victorian Migration",
+                "provenance": "Victorian visual record of migrant labour in Britain.",
+                "type": "image",
+                "caption": "Visual evidence on Victorian migration and economic push/pull factors."
+              }
+            ],
+            "model": "<p>Source A is useful for studying nineteenth-century migration because it shows the harsh conditions facing poor workers and Irish Famine migrants travelling for jobs as railway navvies and dockers. After 1845, potato blight drove over one million starving Irish people towards Liverpool, Glasgow, and overseas destinations across America and Australia, proving economic survival pushed vast movement.</p><p>However, the source is limited because it reflects one slice of migrant experience. It does not show why wealthy commentators debated state-funded emigration, mocked in John Leech’s 1848 Punch cartoon, or how Jewish refugees fleeing 1880s Russian pogroms and transported convicts faced completely different causes and journeys.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Basic Explanation",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Simple Statements)",
+                "verdict": "Level 1 (2/8) — Pair source detail with specific 1845–1900 facts.",
+                "text": "<p>Source A is useful because it shows historians how hard poor Victorian migrants worked on British railways after leaving Ireland during the 1845 famine. However, it does not show other migrants such as Jewish refugees arriving in Britain from Eastern Europe.</p>"
+              },
+              "tier_5m": {
+                "title": "5/8 Developed Analysis",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Developed Analysis)",
+                "verdict": "Level 3 (5/8) — Solid content and limits; link to provenance and satire.",
+                "text": "<p>Source A is useful because it shows how hard Victorian migrants and Irish workers laboured on Britain’s booming railways and docks. After the Great Famine struck Ireland in 1845, hundreds of thousands arrived seeking survival, enduring cramped housing, low pay, and strong prejudice in industrial cities.</p><p>However, it is limited because it only shows one side of nineteenth-century migration. It does not explain why Britons emigrated overseas to Australia and Canada, or how Jewish refugees fled violent Russian pogroms in the 1880s to build new lives in London’s East End.</p>"
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Model",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (Complex Evaluation)",
+                "verdict": "Level 4 (8/8) — Strong balance of content, provenance and Victorian migration context.",
+                "text": "<p>Source A is useful for studying nineteenth-century migration because it shows the harsh conditions facing poor workers and Irish Famine migrants travelling for jobs as railway navvies and dockers. After 1845, potato blight drove over one million starving Irish people towards Liverpool, Glasgow, and overseas destinations across America and Australia, proving economic survival pushed vast movement.</p><p>However, the source is limited because it reflects one slice of migrant experience. It does not show why wealthy commentators debated state-funded emigration, mocked in John Leech’s 1848 Punch cartoon, or how Jewish refugees fleeing 1880s Russian pogroms and transported convicts faced completely different causes and journeys.</p>"
+              }
+            },
+            "scaffolding": {
+              "starters": [
+                "Source A is useful because...",
+                "However, the source is limited because..."
+              ]
+            }
+          },
           {
             "q_num": "Q4",
             "marks": 16,
@@ -15445,40 +15694,40 @@ const UNIT_DATA = {
         {
           "block_num": 1,
           "title": "Impact of the First and Second World Wars",
-          "text": "<p>To trace the <strong>end of Empire</strong>, start with the impact of the <strong>First and Second World Wars</strong>. Over 1.3 million Indian troops plus African and Caribbean units fought across Flanders, Burma, and Africa. Huge colonial losses proved Britain could no longer guard its empire alone.</p><p>Broken home-rule vows after 1918 and Japan’s shocking fall of Singapore in 1942 smashed white imperial pride. By 1945, Britain stood deeply broke and in debt to anti-colonial America.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> To trace the <strong>end of Empire</strong>, start with the impact of the <strong>First and Second World Wars</strong>. Over 1.3 million Indian soldiers fought alongside African and Caribbean units across Flanders, Burma, and Africa. Their heavy wartime losses proved Britain could no longer guard its sprawling global empire alone.</p><p><span class=\"para-ref\">[1.2]</span> Broken home-rule vows after 1918 fuelled bitter anger across colonies that expected self-government for their wartime loyalty. In 1942, Japan’s shocking capture of <strong>Singapore</strong> smashed myths of unbeatable white imperial pride across Asia. By 1945, Britain stood deeply broke and heavily in debt to anti-colonial America, unable to hold distant colonies by force.</p>",
           "image": "/images/aqa_migration_empires/l13_b1_indian_army_ww1_western_front.jpg",
           "image_alt": "Archival photograph of Indian Army and Gurkha troops resting behind the Western Front during World War I",
           "caption": "Indian Army and Gurkha Rifles on the Western Front—showing huge imperial sacrifices behind both World Wars.",
-          "content": "<p>To trace the <strong>end of Empire</strong>, start with the impact of the <strong>First and Second World Wars</strong>. Over 1.3 million Indian troops plus African and Caribbean units fought across Flanders, Burma, and Africa. Huge colonial losses proved Britain could no longer guard its empire alone.</p><p>Broken home-rule vows after 1918 and Japan’s shocking fall of Singapore in 1942 smashed white imperial pride. By 1945, Britain stood deeply broke and in debt to anti-colonial America.</p>"
+          "content": "<p><span class=\"para-ref\">[1.1]</span> To trace the <strong>end of Empire</strong>, start with the impact of the <strong>First and Second World Wars</strong>. Over 1.3 million Indian soldiers fought alongside African and Caribbean units across Flanders, Burma, and Africa. Their heavy wartime losses proved Britain could no longer guard its sprawling global empire alone.</p><p><span class=\"para-ref\">[1.2]</span> Broken home-rule vows after 1918 fuelled bitter anger across colonies that expected self-government for their wartime loyalty. In 1942, Japan’s shocking capture of <strong>Singapore</strong> smashed myths of unbeatable white imperial pride across Asia. By 1945, Britain stood deeply broke and heavily in debt to anti-colonial America, unable to hold distant colonies by force.</p>"
         },
         {
           "block_num": 2,
           "title": "Gandhi and Indian Independence (1947)",
-          "text": "<p>Rising <strong>nationalism</strong> and freedom campaigns spread rapidly across India and Africa. London-trained lawyer Mahatma <strong>Gandhi</strong> rejected violent revolt for peaceful marches. He led cloth boycotts, spun homespun cotton, and walked to the sea in the 1930 <strong>Salt March</strong>, filling British gaols.</p><p>After 1942 \"Quit India\" strikes and post-war navy mutinies, Prime Minister Clement Attlee knew Britain lacked cash or troops to hold India. In August 1947, independence divided India and Pakistan fast, sparking brutal <strong>Partition</strong> bloodshed that killed up to one million folk.</p>",
-          "content": "<p>Rising <strong>nationalism</strong> and freedom campaigns spread rapidly across India and Africa. London-trained lawyer Mahatma <strong>Gandhi</strong> rejected violent revolt for peaceful marches. He led cloth boycotts, spun homespun cotton, and walked to the sea in the 1930 <strong>Salt March</strong>, filling British gaols.</p><p>After 1942 \"Quit India\" strikes and post-war navy mutinies, Prime Minister Clement Attlee knew Britain lacked cash or troops to hold India. In August 1947, independence divided India and Pakistan fast, sparking brutal <strong>Partition</strong> bloodshed that killed up to one million folk.</p>"
+          "text": "<p><span class=\"para-ref\">[2.1]</span> Rising <strong>nationalism</strong> and freedom movements spread rapidly across India and Africa between the wars. London-trained lawyer Mahatma <strong>Gandhi</strong> rejected armed revolt in favour of peaceful resistance. He led cloth boycotts, spun homespun cotton, and walked to Dandi in the 1930 <strong>Salt March</strong>, filling British gaols with protesters.</p><p><span class=\"para-ref\">[2.2]</span> Meanwhile, <strong>Muhammad Ali Jinnah</strong> pushed firmly for Partition creating Pakistan to safeguard Muslim rights. After 1942 Quit India strikes and post-war navy mutinies, Prime Minister Clement Attlee knew Britain lacked cash or troops to stay. In August 1947, independence divided India and Pakistan fast. Brutal <strong>Partition</strong> bloodshed killed up to one million people.</p>",
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Rising <strong>nationalism</strong> and freedom movements spread rapidly across India and Africa between the wars. London-trained lawyer Mahatma <strong>Gandhi</strong> rejected armed revolt in favour of peaceful resistance. He led cloth boycotts, spun homespun cotton, and walked to Dandi in the 1930 <strong>Salt March</strong>, filling British gaols with protesters.</p><p><span class=\"para-ref\">[2.2]</span> Meanwhile, <strong>Muhammad Ali Jinnah</strong> pushed firmly for Partition creating Pakistan to safeguard Muslim rights. After 1942 Quit India strikes and post-war navy mutinies, Prime Minister Clement Attlee knew Britain lacked cash or troops to stay. In August 1947, independence divided India and Pakistan fast. Brutal <strong>Partition</strong> bloodshed killed up to one million people.</p>"
         },
         {
           "block_num": 3,
           "title": "The Impact of the 1956 Suez Crisis",
-          "text": "<p>Nine years later, the <strong>impact of Suez</strong> exposed Britain’s weak post-war rank to the whole world. Egyptian leader Gamal Abdel Nasser took over the British-French <strong>Suez Canal</strong> in July 1956. Prime Minister Anthony Eden then teamed up with Israel and France in secret to invade Port Said without telling Washington.</p><p>Angry US President Dwight Eisenhower held back vital loans needed to save the falling pound. Forced to halt fighting, Eden quit as London learned Britain could no longer fight old imperial wars alone.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Nine years later, the <strong>impact of Suez</strong> exposed Britain’s weakened post-war rank to the watching world. In July 1956, Egyptian leader Gamal Abdel Nasser seized the British-French <strong>Suez Canal</strong> to fund the Aswan Dam. Prime Minister Anthony Eden secretly colluded with Israel and France to invade Port Said without informing Washington.</p><p><span class=\"para-ref\">[3.2]</span> Outraged US President Dwight Eisenhower blocked vital American loans needed to rescue Britain’s falling pound. Forced to halt fighting within days, Eden resigned in deep humiliation. The 1956 <strong>Suez Crisis</strong> shattered remaining imperial illusions. It proved London could no longer wage old colonial wars without superpower approval.</p>",
           "image": "/images/aqa_migration_empires/l13_b3_suez_crisis_cairo_nasser_1956.jpg",
           "image_alt": "Archival photograph of Egyptian President Gamal Abdel Nasser cheered by crowds in Cairo after nationalising the Suez Canal in 1956",
           "caption": "Cairo crowds cheer President Nasser after taking over the Suez Canal (1956)—humiliating Britain when troops pulled out.",
-          "content": "<p>Nine years later, the <strong>impact of Suez</strong> exposed Britain’s weak post-war rank to the whole world. Egyptian leader Gamal Abdel Nasser took over the British-French <strong>Suez Canal</strong> in July 1956. Prime Minister Anthony Eden then teamed up with Israel and France in secret to invade Port Said without telling Washington.</p><p>Angry US President Dwight Eisenhower held back vital loans needed to save the falling pound. Forced to halt fighting, Eden quit as London learned Britain could no longer fight old imperial wars alone.</p>"
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Nine years later, the <strong>impact of Suez</strong> exposed Britain’s weakened post-war rank to the watching world. In July 1956, Egyptian leader Gamal Abdel Nasser seized the British-French <strong>Suez Canal</strong> to fund the Aswan Dam. Prime Minister Anthony Eden secretly colluded with Israel and France to invade Port Said without informing Washington.</p><p><span class=\"para-ref\">[3.2]</span> Outraged US President Dwight Eisenhower blocked vital American loans needed to rescue Britain’s falling pound. Forced to halt fighting within days, Eden resigned in deep humiliation. The 1956 <strong>Suez Crisis</strong> shattered remaining imperial illusions. It proved London could no longer wage old colonial wars without superpower approval.</p>"
         },
         {
           "block_num": 4,
           "title": "Kwame Nkrumah and Independence in Ghana",
-          "text": "<p>After India and Suez, Prime Minister Harold Macmillan accepted a rising <strong>Wind of Change</strong> blowing across Africa. In the Gold Coast, London-trained leader Kwame <strong>Nkrumah</strong> rallied teachers, market women, and dockers behind his slogan \"Self-Government Now\". His peaceful 1950 <strong>Positive Action</strong> strikes stalled colonial trade.</p><p>Jailed by British governors, Nkrumah won a huge 1951 prison-cell vote sweep. Whitehall handed power over peacefully in March 1957, making free <strong>Ghana</strong> a proud beacon across Africa.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Rising nationalism across Africa forced London to rethink empire rapidly after India and Suez. In the Gold Coast, London-trained leader Kwame <strong>Nkrumah</strong> rallied teachers, market women, and dockers behind his slogan “Self-Government Now”. His peaceful 1950 <strong>Positive Action</strong> strikes stalled colonial trade and pressured British colonial officials.</p><p><span class=\"para-ref\">[4.2]</span> Jailed by British governors, Nkrumah still won a landslide 1951 prison-cell general election sweep. Whitehall handed power over peacefully in March 1957, making newly free <strong>Ghana</strong> a proud beacon across sub-Saharan Africa. Three years later, Prime Minister Harold Macmillan’s 1960 <strong>“Winds of Change”</strong> speech openly acknowledged that unstoppable African independence had arrived.</p>",
           "image": "/images/aqa_migration_empires/l13_b5_kwame_nkrumah_ghana.jpg",
           "image_alt": "Official archival photograph of Ghanaian independence leader Kwame Nkrumah",
           "caption": "Kwame Nkrumah, leader of Ghana’s independence campaign, who inspired African freedom in March 1957.",
-          "content": "<p>After India and Suez, Prime Minister Harold Macmillan accepted a rising <strong>Wind of Change</strong> blowing across Africa. In the Gold Coast, London-trained leader Kwame <strong>Nkrumah</strong> rallied teachers, market women, and dockers behind his slogan \"Self-Government Now\". His peaceful 1950 <strong>Positive Action</strong> strikes stalled colonial trade.</p><p>Jailed by British governors, Nkrumah won a huge 1951 prison-cell vote sweep. Whitehall handed power over peacefully in March 1957, making free <strong>Ghana</strong> a proud beacon across Africa.</p>"
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Rising nationalism across Africa forced London to rethink empire rapidly after India and Suez. In the Gold Coast, London-trained leader Kwame <strong>Nkrumah</strong> rallied teachers, market women, and dockers behind his slogan “Self-Government Now”. His peaceful 1950 <strong>Positive Action</strong> strikes stalled colonial trade and pressured British colonial officials.</p><p><span class=\"para-ref\">[4.2]</span> Jailed by British governors, Nkrumah still won a landslide 1951 prison-cell general election sweep. Whitehall handed power over peacefully in March 1957, making newly free <strong>Ghana</strong> a proud beacon across sub-Saharan Africa. Three years later, Prime Minister Harold Macmillan’s 1960 <strong>“Winds of Change”</strong> speech openly acknowledged that unstoppable African independence had arrived.</p>"
         },
         {
           "block_num": 5,
           "title": "Jomo Kenyatta and Kenyan Independence",
-          "text": "<p>Exit proved far bloodier inside settler-ruled East Africa. Across Kenya’s rich White Highlands, British planters farmed prime soil stripped from Kikuyu homes, sparking the fierce 1952–60 <strong>Mau Mau</strong> revolt. Britain built harsh prison camps holding Kikuyu villagers while jailing spokesman Jomo <strong>Kenyatta</strong>.</p><p>Yet rising war costs and camp scandals angered British voters right after Suez. Freed in 1961, Kenyatta led unity talks and became Kenya’s first Prime Minister in December 1963, closing two decades of British retreat.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Retreat proved far bloodier inside settler-ruled East Africa than in peaceful West Africa. Across Kenya’s fertile White Highlands, British planters farmed prime soil stripped from Kikuyu homes, sparking the fierce 1952–60 <strong>Mau Mau</strong> revolt. Colonial troops built harsh prison camps holding Kikuyu villagers while jailing spokesman Jomo <strong>Kenyatta</strong>.</p><p><span class=\"para-ref\">[5.2]</span> Yet mounting war costs and shocking camp scandals angered British voters already weary of imperial conflict after Suez. Freed from detention in 1961, Kenyatta led Kenyan unity talks with Whitehall. He became Kenya’s first Prime Minister in <strong>December 1963</strong>, closing two turbulent decades of British retreat across Asia and Africa.</p>",
           "concept_widget": {
             "placement": "post_stage_5",
             "layout": "ripple",
@@ -15502,9 +15751,9 @@ const UNIT_DATA = {
               }
             ],
             "discussion_prompt": "Class Discussion: Did World War exhaustion in Britain or nationalist leaders like Gandhi, Nkrumah, and Kenyatta end Empire faster?",
-            "prose_hash": "d24dde649c18"
+            "prose_hash": "34786b3e27d9"
           },
-          "content": "<p>Exit proved far bloodier inside settler-ruled East Africa. Across Kenya’s rich White Highlands, British planters farmed prime soil stripped from Kikuyu homes, sparking the fierce 1952–60 <strong>Mau Mau</strong> revolt. Britain built harsh prison camps holding Kikuyu villagers while jailing spokesman Jomo <strong>Kenyatta</strong>.</p><p>Yet rising war costs and camp scandals angered British voters right after Suez. Freed in 1961, Kenyatta led unity talks and became Kenya’s first Prime Minister in December 1963, closing two decades of British retreat.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Retreat proved far bloodier inside settler-ruled East Africa than in peaceful West Africa. Across Kenya’s fertile White Highlands, British planters farmed prime soil stripped from Kikuyu homes, sparking the fierce 1952–60 <strong>Mau Mau</strong> revolt. Colonial troops built harsh prison camps holding Kikuyu villagers while jailing spokesman Jomo <strong>Kenyatta</strong>.</p><p><span class=\"para-ref\">[5.2]</span> Yet mounting war costs and shocking camp scandals angered British voters already weary of imperial conflict after Suez. Freed from detention in 1961, Kenyatta led Kenyan unity talks with Whitehall. He became Kenya’s first Prime Minister in <strong>December 1963</strong>, closing two turbulent decades of British retreat across Asia and Africa.</p>"
         }
       ],
       "workbook_stages": [
@@ -15518,7 +15767,7 @@ const UNIT_DATA = {
             "1942 fall of Singapore",
             "1945 war debt & US pressure"
           ],
-          "prose_hash": "43b8d96497",
+          "prose_hash": "48e9bafc16",
           "step": 1,
           "heading": "How did the two World Wars weaken Britain’s hold on its empire by 1945?"
         },
@@ -15532,7 +15781,7 @@ const UNIT_DATA = {
             "1942 Quit India pressure",
             "1947 Freedom & Partition"
           ],
-          "prose_hash": "c5d5fc2c7e",
+          "prose_hash": "a161f571e4",
           "step": 2,
           "heading": "How did Gandhi and Attlee bring Indian independence in 1947?"
         },
@@ -15546,7 +15795,7 @@ const UNIT_DATA = {
             "Secret Eden invasion plot",
             "US money threat ends raid"
           ],
-          "prose_hash": "e5cdc79259",
+          "prose_hash": "8e5c32b899",
           "step": 3,
           "heading": "Why was the 1956 Suez Crisis a sharp turning point for British power?"
         },
@@ -15560,7 +15809,7 @@ const UNIT_DATA = {
             "1951 prison election sweep",
             "1957 free Ghana beacon"
           ],
-          "prose_hash": "f57626adaa",
+          "prose_hash": "85c60e0362",
           "step": 4,
           "heading": "How did Kwame Nkrumah win independence for Ghana in 1957?"
         },
@@ -15574,7 +15823,7 @@ const UNIT_DATA = {
             "Harsh British camps outcry",
             "1963 Kenyatta leads free Kenya"
           ],
-          "prose_hash": "a816f94588",
+          "prose_hash": "07dcda6019",
           "step": 5,
           "heading": "Why did Kenya achieve independence under Jomo Kenyatta in 1963?"
         }
@@ -15591,7 +15840,7 @@ const UNIT_DATA = {
               "1942 fall of Singapore",
               "1945 war debt & US pressure"
             ],
-            "prose_hash": "43b8d96497",
+            "prose_hash": "48e9bafc16",
             "step": 1
           },
           {
@@ -15604,7 +15853,7 @@ const UNIT_DATA = {
               "1942 Quit India pressure",
               "1947 Freedom & Partition"
             ],
-            "prose_hash": "c5d5fc2c7e",
+            "prose_hash": "a161f571e4",
             "step": 2
           },
           {
@@ -15617,7 +15866,7 @@ const UNIT_DATA = {
               "Secret Eden invasion plot",
               "US money threat ends raid"
             ],
-            "prose_hash": "e5cdc79259",
+            "prose_hash": "8e5c32b899",
             "step": 3
           },
           {
@@ -15630,7 +15879,7 @@ const UNIT_DATA = {
               "1951 prison election sweep",
               "1957 free Ghana beacon"
             ],
-            "prose_hash": "f57626adaa",
+            "prose_hash": "85c60e0362",
             "step": 4
           },
           {
@@ -15643,7 +15892,7 @@ const UNIT_DATA = {
               "Harsh British camps outcry",
               "1963 Kenyatta leads free Kenya"
             ],
-            "prose_hash": "a816f94588",
+            "prose_hash": "07dcda6019",
             "step": 5
           }
         ]
@@ -15671,7 +15920,7 @@ const UNIT_DATA = {
           }
         ],
         "discussion_prompt": "Class Discussion: Did World War exhaustion in Britain or nationalist leaders like Gandhi, Nkrumah, and Kenyatta end Empire faster?",
-        "prose_hash": "730194d7c8"
+        "prose_hash": "07dcda6019d4"
       },
       "vocab": [
         {
@@ -15736,7 +15985,7 @@ const UNIT_DATA = {
           "model": "Source B captures the tragic chaos unleashed when Britain rushed departure to August 1947 and drew hurried Punjab borders: fifteen million people fled homes and up to one million died—seeding lasting pain and later South Asian migration to Britain.",
           "text": "August 1947 photograph showing hundreds of Hindu, Sikh, and Muslim refugees clinging to roofs and doors on crowded Partition trains between India and Pakistan.",
           "extract": "August 1947 photograph showing hundreds of Hindu, Sikh, and Muslim refugees clinging to roofs and doors on crowded Partition trains between India and Pakistan.",
-          "caption": "August 1947 photograph showing hundreds of Hindu, Sikh, and Muslim refugees clinging to roofs and doors on crowded Partition trains between India and Pakistan.",
+          "caption": "August 1947 photograph showing hundreds of Hindu, Sikh, and Muslim refugees clinging to roofs and doors on crowded Partition trains between India and Pakistan. Exam Note (June 2025 Q3): When comparing decolonisation in America and Africa, recall also that Muhammad Ali Jinnah’s Muslim League pushed for Partition creating Pakistan in August 1947, and Prime Minister Harold Macmillan’s 1960 \"Winds of Change\" speech accepted that African independence could no longer be resisted.",
           "provenance": "1947 Partition Archive Photographic Record (Public Domain).",
           "studio_audio": "/audio/sources/aqa_migration_empires/lesson_13_sB.mp3",
           "studio_voice_label": "Refugees Travelling by Train Acr…",
@@ -15870,7 +16119,7 @@ const UNIT_DATA = {
           {
             "stage": 4,
             "question": "Why did Britain start convict transportation to Botany Bay in 1788?",
-            "answer": "Losing America shut Maryland gaols",
+            "answer": "American independence stopped convict transport across the sea",
             "explanation": "Victory by George Washington shut old colonial gaols, forcing Britain east toward Australia."
           },
           {
@@ -16381,6 +16630,54 @@ const UNIT_DATA = {
               ]
             },
             "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
+          },
+          {
+            "q_num": "Q3",
+            "marks": 8,
+            "question_type": "aqa_compare_8",
+            "stem": "Explain two ways in which the gaining of independence by Britain’s colonies in America and in Africa were similar.",
+            "question": "Explain two ways in which the loss of the American colonies and the end of British rule in Africa were similar.",
+            "ao": "AO1 (4 marks) + AO2 (4 marks): Two explained similarities across periods.",
+            "id": "aqa_me_l13_exam_q3_decol_compare",
+            "type": "aqa_compare_8",
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "tariff": "8 marks",
+            "paperCode": "AQA Paper 2A (8145/2A/C)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Past-Paper Bridge • June 2025 Q3",
+            "prompt": "Real June 2025 Q3 wording: \"Explain two ways in which the gaining of independence by Britain’s colonies in America and by Britain’s colonies in Africa were similar.\"",
+            "examiner_tip": "Compare nationalism and resistance alongside British financial weakness and global pressure. Remember Jinnah for India 1947 and Macmillan’s 1960 Winds of Change speech for Africa.",
+            "model": "<p>One clear similarity is that local resistance and rising nationalism made British rule impossible to sustain peacefully or affordably. In America during the 1770s, colonists boycotted British goods and fought a costly eight-year war after rejecting taxes without representation. Similarly, across mid-twentieth-century Africa, leaders such as Kwame Nkrumah in Ghana and Jomo Kenyatta in Kenya led mass movements and unrest, including the Mau Mau revolt, until Harold Macmillan acknowledged the Winds of Change in 1960.</p><p>A second similarity is that Britain faced severe financial strain and international pressure at the exact moment independence peaked. Fighting European rivals in 1778 to 1783 drained the Treasury, forcing surrender at Yorktown. After 1945, war debts and the 1956 Suez crisis left Britain too weak to hold African colonies against growing global opposition.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Basic Explanation",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Simple Statements)",
+                "verdict": "Level 1 (2/8) — Pair specific events from both America and Africa.",
+                "text": "<p>Both Britain’s American colonies and its African colonies gained independence because local people wanted to rule themselves and fought against British control. In both cases, Britain was running short of money and facing outside pressure, which made keeping the colonies too expensive to afford.</p>"
+              },
+              "tier_5m": {
+                "title": "5/8 Developed Analysis",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Developed Analysis)",
+                "verdict": "Level 3 (5/8) — Good dual comparisons; add Yorktown, Mau Mau and Macmillan 1960.",
+                "text": "<p>First, strong local resistance and nationalism played a central role in both America and Africa. American colonists rejected British taxes and fought the War of Independence, while African leaders such as Kwame Nkrumah in Ghana and Jomo Kenyatta in Kenya led mass campaigns that pressured Britain to leave.</p><p>Second, British financial exhaustion and outside pressure shaped both withdrawals. European rivals joined the American war and made defeat too costly by 1783, while Second World War debts and the 1956 Suez crisis left Britain too weak to hold onto African colonies against international criticism.</p>"
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Model",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (Complex Evaluation)",
+                "verdict": "Level 4 (8/8) — Two incisive similarities grounded across 1776–83 and 1947–65.",
+                "text": "<p>One clear similarity is that local resistance and rising nationalism made British rule impossible to sustain peacefully or affordably. In America during the 1770s, colonists boycotted British goods and fought a costly eight-year war after rejecting taxes without representation. Similarly, across mid-twentieth-century Africa, leaders such as Kwame Nkrumah in Ghana and Jomo Kenyatta in Kenya led mass movements and unrest, including the Mau Mau revolt, until Harold Macmillan acknowledged the Winds of Change in 1960.</p><p>A second similarity is that Britain faced severe financial strain and international pressure at the exact moment independence peaked. Fighting European rivals in 1778 to 1783 drained the Treasury, forcing surrender at Yorktown. After 1945, war debts and the 1956 Suez crisis left Britain too weak to hold African colonies against growing global opposition.</p>"
+              }
+            },
+            "scaffolding": {
+              "starters": [
+                "One clear similarity is...",
+                "A second similarity is..."
+              ]
+            }
           }
         ]
       },
@@ -16699,41 +16996,41 @@ const UNIT_DATA = {
         {
           "block_num": 1,
           "title": "1948 Windrush and Post-War Labour Call",
-          "text": "<p>Facing bombed towns and deep worker shortages in 1948, Britain passed the <strong>British Nationality Act</strong>. It confirmed 800 million Commonwealth people held full right to live and work in Britain. The new <strong>NHS</strong>, London buses, and British Rail recruited staff directly across Jamaica, Barbados, and Trinidad.</p><p>On 22 June 1948, <strong>‘Windrush’ and the Caribbean migrants</strong> became a lasting landmark when 492 passengers docked aboard <em>HMT Empire Windrush</em> at Tilbury. Many were Black RAF airmen coming back to rebuild the \"Mother Country\".</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> Facing bombed cities and severe worker shortages in 1948, Parliament passed the <strong>British Nationality Act</strong>. It confirmed 800 million Commonwealth citizens held the full legal right to live and work in Britain. The new <strong>NHS</strong>, London buses, and British Rail recruited urgently across Jamaica, Barbados, and Trinidad to fill essential jobs.</p><p><span class=\"para-ref\">[1.2]</span> On 22 June 1948, <strong>‘Windrush’ and the Caribbean migrants</strong> became an enduring landmark in modern British history. Exactly 492 passengers docked aboard <em>HMT Empire Windrush</em> at Tilbury, seeking fair wages and hopeful futures. Many were former Black RAF veterans returning eagerly to help rebuild their “Mother Country”.</p>",
           "image": "/images/aqa_migration_empires/l14_b1_windrush_passenger_manifest.jpg",
           "image_alt": "Ministry of Transport passenger list header for HMT Empire Windrush arriving at Tilbury Docks in June 1948",
           "caption": "Passenger list for HMT Empire Windrush (June 1948)—many aboard were WWII RAF veterans holding British citizenship.",
-          "content": "<p>Facing bombed towns and deep worker shortages in 1948, Britain passed the <strong>British Nationality Act</strong>. It confirmed 800 million Commonwealth people held full right to live and work in Britain. The new <strong>NHS</strong>, London buses, and British Rail recruited staff directly across Jamaica, Barbados, and Trinidad.</p><p>On 22 June 1948, <strong>‘Windrush’ and the Caribbean migrants</strong> became a lasting landmark when 492 passengers docked aboard <em>HMT Empire Windrush</em> at Tilbury. Many were Black RAF airmen coming back to rebuild the \"Mother Country\".</p>"
+          "content": "<p><span class=\"para-ref\">[1.1]</span> Facing bombed cities and severe worker shortages in 1948, Parliament passed the <strong>British Nationality Act</strong>. It confirmed 800 million Commonwealth citizens held the full legal right to live and work in Britain. The new <strong>NHS</strong>, London buses, and British Rail recruited urgently across Jamaica, Barbados, and Trinidad to fill essential jobs.</p><p><span class=\"para-ref\">[1.2]</span> On 22 June 1948, <strong>‘Windrush’ and the Caribbean migrants</strong> became an enduring landmark in modern British history. Exactly 492 passengers docked aboard <em>HMT Empire Windrush</em> at Tilbury, seeking fair wages and hopeful futures. Many were former Black RAF veterans returning eagerly to help rebuild their “Mother Country”.</p>"
         },
         {
           "block_num": 2,
           "title": "Colour Bar and Claudia Jones in Britain",
-          "text": "<p>Warm job adverts clashed harshly with daily street racism. Caribbean nurses and engineers saw \"colour bar\" signs reading <em>\"No Blacks, No Irish, No Dogs\"</em> on guest-house windows. Anger boiled into white mob violence during the 1958 <strong>Notting Hill riots</strong>.</p><p>Fighting back with pride, Trinidad-born writer <strong>Claudia Jones</strong> founded Britain’s first major Black newspaper, the <em>West Indian Gazette</em>, in 1958. To heal pain after Notting Hill, <strong>Claudia Jones in the UK</strong> staged an indoor 1959 Caribbean Carnival—planting the seeds of <strong>Notting Hill Carnival</strong>.</p>",
-          "content": "<p>Warm job adverts clashed harshly with daily street racism. Caribbean nurses and engineers saw \"colour bar\" signs reading <em>\"No Blacks, No Irish, No Dogs\"</em> on guest-house windows. Anger boiled into white mob violence during the 1958 <strong>Notting Hill riots</strong>.</p><p>Fighting back with pride, Trinidad-born writer <strong>Claudia Jones</strong> founded Britain’s first major Black newspaper, the <em>West Indian Gazette</em>, in 1958. To heal pain after Notting Hill, <strong>Claudia Jones in the UK</strong> staged an indoor 1959 Caribbean Carnival—planting the seeds of <strong>Notting Hill Carnival</strong>.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> Warm recruitment adverts clashed harshly with daily street racism across post-war British towns and cities. Caribbean nurses, drivers, and engineers saw “colour bar” signs reading <em>“No Blacks, No Irish, No Dogs”</em> on guest-house windows. Rising tension boiled into violent white mob attacks during the 1958 <strong>Notting Hill riots</strong>.</p><p><span class=\"para-ref\">[2.2]</span> Inside Brixton, Trinidad-born journalist <strong>Claudia Jones</strong> founded Britain’s first major Black newspaper, the <em>West Indian Gazette</em>, in 1958. After Notting Hill, her campaigning made <strong>Claudia Jones in the UK</strong> a symbol of defiant community pride. Her annual indoor 1959 St Pancras Carnival planted the seeds of Europe’s famous <strong>Notting Hill Carnival</strong>.</p>",
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Warm recruitment adverts clashed harshly with daily street racism across post-war British towns and cities. Caribbean nurses, drivers, and engineers saw “colour bar” signs reading <em>“No Blacks, No Irish, No Dogs”</em> on guest-house windows. Rising tension boiled into violent white mob attacks during the 1958 <strong>Notting Hill riots</strong>.</p><p><span class=\"para-ref\">[2.2]</span> Inside Brixton, Trinidad-born journalist <strong>Claudia Jones</strong> founded Britain’s first major Black newspaper, the <em>West Indian Gazette</em>, in 1958. After Notting Hill, her campaigning made <strong>Claudia Jones in the UK</strong> a symbol of defiant community pride. Her annual indoor 1959 St Pancras Carnival planted the seeds of Europe’s famous <strong>Notting Hill Carnival</strong>.</p>",
           "pair_bridge": "Claudia Jones's founding vision vs 1989 Notting Hill Carnival"
         },
         {
           "block_num": 3,
           "title": "Bristol Bus Boycott and Immigration Curbs",
-          "text": "<p>Facing rising public prejudice, MPs narrowed open Commonwealth entry through the 1962, 1968, and 1971 <strong>Commonwealth Immigrants Acts</strong>. New rules imposed work vouchers and parent-born ancestry tests. At the same time, local campaigners fought workplace racism head-on.</p><p>When Bristol’s bus firm refused Black or Asian crews in 1963, Paul Stephenson and local campaigners ran the peaceful <strong>Bristol Bus Boycott</strong>, backed by students and MP Tony Benn. Victory forced Bristol to hire fairly and paved the way for Britain’s <strong>1965 Race Relations Act</strong>.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Responding to rising public prejudice, MPs narrowed open Commonwealth entry through the 1962, 1968, and 1971 <strong>Commonwealth Immigrants Acts</strong>. Those laws introduced strict work vouchers and parent-born ancestry tests for incoming migrants. Meanwhile, determined local campaigners confronted everyday workplace racism directly across busy British cities.</p><p><span class=\"para-ref\">[3.2]</span> When Bristol’s local bus firm refused Black or Asian crews in 1963, Paul Stephenson led a peaceful sixty-day <strong>Bristol Bus Boycott</strong>. Backed strongly by local students and MP Tony Benn, pressure forced the firm to drop its racist colour bar. Victory helped persuade MPs to pass Britain’s <strong>1965 Race Relations Act</strong>, outlawing public racial discrimination.</p>",
           "image": "/images/aqa_migration_empires/l14_b3_bristol_bus_boycott_plaque.jpg",
           "image_alt": "Commemorative bronze relief plaque honouring leaders of the 1963 Bristol Bus Boycott",
           "caption": "Memorial plaque in Bristol honouring Paul Stephenson and campaigners of the 1963 Bus Boycott.",
-          "content": "<p>Facing rising public prejudice, MPs narrowed open Commonwealth entry through the 1962, 1968, and 1971 <strong>Commonwealth Immigrants Acts</strong>. New rules imposed work vouchers and parent-born ancestry tests. At the same time, local campaigners fought workplace racism head-on.</p><p>When Bristol’s bus firm refused Black or Asian crews in 1963, Paul Stephenson and local campaigners ran the peaceful <strong>Bristol Bus Boycott</strong>, backed by students and MP Tony Benn. Victory forced Bristol to hire fairly and paved the way for Britain’s <strong>1965 Race Relations Act</strong>.</p>"
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Responding to rising public prejudice, MPs narrowed open Commonwealth entry through the 1962, 1968, and 1971 <strong>Commonwealth Immigrants Acts</strong>. Those laws introduced strict work vouchers and parent-born ancestry tests for incoming migrants. Meanwhile, determined local campaigners confronted everyday workplace racism directly across busy British cities.</p><p><span class=\"para-ref\">[3.2]</span> When Bristol’s local bus firm refused Black or Asian crews in 1963, Paul Stephenson led a peaceful sixty-day <strong>Bristol Bus Boycott</strong>. Backed strongly by local students and MP Tony Benn, pressure forced the firm to drop its racist colour bar. Victory helped persuade MPs to pass Britain’s <strong>1965 Race Relations Act</strong>, outlawing public racial discrimination.</p>"
         },
         {
           "block_num": 4,
           "title": "Migration from Asia and Idi Amin in Uganda",
-          "text": "<p>Alongside Caribbean settlers came vital <strong>migration from Asia and Africa</strong>. During the 1950s–60s, families from <strong>India</strong>, Pakistan, and Bangladesh filled night shifts in Yorkshire woollen mills, Coventry motor works, and Heathrow kitchens.</p><p>Then in August 1972 came an urgent crisis driven by the role of <strong>Idi Amin in Uganda</strong>. Military ruler Idi Amin gave 80,000 Ugandan Asians—mainly grandchildren of Uganda Railway workers holding UK passports—just ninety days to flee. Overcoming hostile panic, Britain resettled 28,000 refugees who rebuilt Leicester’s empty shops cleanly.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Alongside Caribbean pioneers arrived vital waves of <strong>migration from Asia and Africa</strong>. During the 1950s and 1960s, families from India, Pakistan, and Bangladesh travelled to fill tough night shifts. Their steady labour sustained Yorkshire woollen mills, Coventry motor works, and busy Heathrow airport kitchens across Britain.</p><p><span class=\"para-ref\">[4.2]</span> Then in August 1972 came an urgent refugee crisis caused by <strong>Idi Amin in Uganda</strong>. Military dictator Idi Amin gave 80,000 Ugandan Asians just ninety days to flee. Most were descendants of Uganda Railway workers holding UK passports. Overcoming hostile panic, Britain resettled 28,000 refugees who revived Leicester’s empty shops along Belgrave Road.</p>",
           "image": "/images/aqa_migration_empires/l14_b5_belgrave_road_leicester.jpg",
           "image_alt": "Belgrave Road in Leicester glowing with Diwali festival lights along shops rebuilt by Ugandan and South Asian migrants",
           "caption": "Leicester’s Golden Mile (Belgrave Road)—revived into a bustling shopping district by Ugandan and South Asian arrivals.",
-          "content": "<p>Alongside Caribbean settlers came vital <strong>migration from Asia and Africa</strong>. During the 1950s–60s, families from <strong>India</strong>, Pakistan, and Bangladesh filled night shifts in Yorkshire woollen mills, Coventry motor works, and Heathrow kitchens.</p><p>Then in August 1972 came an urgent crisis driven by the role of <strong>Idi Amin in Uganda</strong>. Military ruler Idi Amin gave 80,000 Ugandan Asians—mainly grandchildren of Uganda Railway workers holding UK passports—just ninety days to flee. Overcoming hostile panic, Britain resettled 28,000 refugees who rebuilt Leicester’s empty shops cleanly.</p>"
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Alongside Caribbean pioneers arrived vital waves of <strong>migration from Asia and Africa</strong>. During the 1950s and 1960s, families from India, Pakistan, and Bangladesh travelled to fill tough night shifts. Their steady labour sustained Yorkshire woollen mills, Coventry motor works, and busy Heathrow airport kitchens across Britain.</p><p><span class=\"para-ref\">[4.2]</span> Then in August 1972 came an urgent refugee crisis caused by <strong>Idi Amin in Uganda</strong>. Military dictator Idi Amin gave 80,000 Ugandan Asians just ninety days to flee. Most were descendants of Uganda Railway workers holding UK passports. Overcoming hostile panic, Britain resettled 28,000 refugees who revived Leicester’s empty shops along Belgrave Road.</p>"
         },
         {
           "block_num": 5,
           "title": "Grunwick, Rights and British Identity",
-          "text": "<p>Even after politician Enoch Powell’s divisive 1968 \"Rivers of Blood\" speech, migrants stood firm for equal rights. From 1976 to 1978, tiny Gujarati mother <strong>Jayaben Desai</strong> led mostly South Asian women out on strike at London’s <strong>Grunwick</strong> photo works over low pay and bullying. British postmen and miners joined her picket lines in strong support.</p><p>Backed by stronger 1968 and 1976 Race Relations laws banning housing and job bias, Commonwealth citizens reshaped British food, NHS care, music, and fair democracy permanently.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Even after politician Enoch Powell’s divisive 1968 “Rivers of Blood” speech, migrant workers stood firm for equal dignity. Between 1976 and 1978, tiny Gujarati mother <strong>Jayaben Desai</strong> led mostly South Asian women out on strike at London’s <strong>Grunwick</strong> photo works. They fought fiercely against low pay, poor conditions, and bullying management.</p><p><span class=\"para-ref\">[5.2]</span> British postmen and coal miners marched beside her picket lines in a historic show of working-class unity. Stronger 1968 and 1976 <strong>Race Relations Acts</strong> outlawed racial bias in British housing and employment. Through courage and daily labour, Commonwealth citizens permanently reshaped British food, NHS care, popular music, and fair democratic life.</p>",
           "concept_widget": {
             "placement": "post_stage_5",
             "layout": "pyramid",
@@ -16768,9 +17065,9 @@ const UNIT_DATA = {
               }
             ],
             "discussion_prompt": "Class Discussion: Did Parliament’s laws or grassroots protest by Claudia Jones, Bristol campaigners, and Jayaben Desai tackle racism more effectively?",
-            "prose_hash": "852cf3f0a012"
+            "prose_hash": "c0adc37f9d5a"
           },
-          "content": "<p>Even after politician Enoch Powell’s divisive 1968 \"Rivers of Blood\" speech, migrants stood firm for equal rights. From 1976 to 1978, tiny Gujarati mother <strong>Jayaben Desai</strong> led mostly South Asian women out on strike at London’s <strong>Grunwick</strong> photo works over low pay and bullying. British postmen and miners joined her picket lines in strong support.</p><p>Backed by stronger 1968 and 1976 Race Relations laws banning housing and job bias, Commonwealth citizens reshaped British food, NHS care, music, and fair democracy permanently.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Even after politician Enoch Powell’s divisive 1968 “Rivers of Blood” speech, migrant workers stood firm for equal dignity. Between 1976 and 1978, tiny Gujarati mother <strong>Jayaben Desai</strong> led mostly South Asian women out on strike at London’s <strong>Grunwick</strong> photo works. They fought fiercely against low pay, poor conditions, and bullying management.</p><p><span class=\"para-ref\">[5.2]</span> British postmen and coal miners marched beside her picket lines in a historic show of working-class unity. Stronger 1968 and 1976 <strong>Race Relations Acts</strong> outlawed racial bias in British housing and employment. Through courage and daily labour, Commonwealth citizens permanently reshaped British food, NHS care, popular music, and fair democratic life.</p>"
         }
       ],
       "workbook_stages": [
@@ -16784,7 +17081,7 @@ const UNIT_DATA = {
             "NHS & bus worker gaps",
             "492 Windrush passengers Tilbury"
           ],
-          "prose_hash": "eeefe8aaaf",
+          "prose_hash": "ed2923e188",
           "step": 1,
           "heading": "Why did Caribbean pioneers board Empire Windrush to Britain in 1948?"
         },
@@ -16798,7 +17095,7 @@ const UNIT_DATA = {
             "1958 Gazette newspaper",
             "1959 Caribbean Carnival"
           ],
-          "prose_hash": "ec51a021e0",
+          "prose_hash": "0f2bd2e861",
           "step": 2,
           "heading": "How did Claudia Jones respond to racism and the 1958 Notting Hill riots?"
         },
@@ -16812,7 +17109,7 @@ const UNIT_DATA = {
             "1962–71 immigration curbs",
             "1965 Race Relations Act"
           ],
-          "prose_hash": "16906248c7",
+          "prose_hash": "8fd30d8a27",
           "step": 3,
           "heading": "Why was the 1963 Bristol Bus Boycott crucial for civil rights in Britain?"
         },
@@ -16826,7 +17123,7 @@ const UNIT_DATA = {
             "1972 Idi Amin expels Asians",
             "28,000 rebuild Leicester"
           ],
-          "prose_hash": "de2fe9c3b3",
+          "prose_hash": "6e5582d552",
           "step": 4,
           "heading": "Why did South Asians migrate from India, Pakistan, and Amin’s Uganda?"
         },
@@ -16840,7 +17137,7 @@ const UNIT_DATA = {
             "Union support in London",
             "1976 Race Relations Act"
           ],
-          "prose_hash": "a627bd2180",
+          "prose_hash": "a32d2f2f8f",
           "step": 5,
           "heading": "How did Jayaben Desai’s Grunwick strike show migrant impact on British rights?"
         }
@@ -16857,7 +17154,7 @@ const UNIT_DATA = {
               "NHS & bus worker gaps",
               "492 Windrush passengers Tilbury"
             ],
-            "prose_hash": "eeefe8aaaf",
+            "prose_hash": "ed2923e188",
             "step": 1
           },
           {
@@ -16870,7 +17167,7 @@ const UNIT_DATA = {
               "1958 Gazette newspaper",
               "1959 Caribbean Carnival"
             ],
-            "prose_hash": "ec51a021e0",
+            "prose_hash": "0f2bd2e861",
             "step": 2
           },
           {
@@ -16883,7 +17180,7 @@ const UNIT_DATA = {
               "1962–71 immigration curbs",
               "1965 Race Relations Act"
             ],
-            "prose_hash": "16906248c7",
+            "prose_hash": "8fd30d8a27",
             "step": 3
           },
           {
@@ -16896,7 +17193,7 @@ const UNIT_DATA = {
               "1972 Idi Amin expels Asians",
               "28,000 rebuild Leicester"
             ],
-            "prose_hash": "de2fe9c3b3",
+            "prose_hash": "6e5582d552",
             "step": 4
           },
           {
@@ -16909,7 +17206,7 @@ const UNIT_DATA = {
               "Union support in London",
               "1976 Race Relations Act"
             ],
-            "prose_hash": "a627bd2180",
+            "prose_hash": "a32d2f2f8f",
             "step": 5
           }
         ]
@@ -16948,7 +17245,7 @@ const UNIT_DATA = {
           }
         ],
         "discussion_prompt": "Class Discussion: Did Parliament’s laws or grassroots protest by Claudia Jones, Bristol campaigners, and Jayaben Desai tackle racism more effectively?",
-        "prose_hash": "5b30b4d1ea"
+        "prose_hash": "a32d2f2f8fbd"
       },
       "vocab": [
         {
@@ -17207,13 +17504,13 @@ const UNIT_DATA = {
           "q": "Who were many of the Caribbean men arriving aboard HMT Empire Windrush?",
           "a": "Black RAF airmen coming back to rebuild Britain",
           "options": [
-            "Black RAF airmen coming back to rebuild Britain",
+            "Caribbean migrants including former RAF airmen helping rebuild Britain",
             "UGandan refugees",
             "French silk masters",
             "Victorian railway navvies"
           ],
           "explanation": "Many Caribbean WWII veterans returned on Windrush expecting warm welcome in the Mother Country.",
-          "answer": "Black RAF airmen coming back to rebuild Britain"
+          "answer": "Caribbean migrants including former RAF airmen helping rebuild Britain"
         },
         {
           "stage": 2,
@@ -17431,13 +17728,13 @@ const UNIT_DATA = {
           "q": "What did stronger 1968 and 1976 Race Relations laws outlaw inside Britain?",
           "a": "Housing and job discrimination",
           "options": [
-            "Housing and job discrimination",
+            "Racial bias in British housing and employment",
             "Trade unions completely",
             "Free Commonwealth travel",
             "Notting Hill Carnival"
           ],
           "explanation": "Follow-up Acts extended equality protection beyond pubs into homes and workplaces.",
-          "answer": "Housing and job discrimination"
+          "answer": "Racial bias in British housing and employment"
         }
       ],
       "four_corners": [
@@ -17976,37 +18273,37 @@ const UNIT_DATA = {
         {
           "block_num": 1,
           "title": "From British Empire to Modern Commonwealth",
-          "text": "<p>To keep trade, goodwill, and shared law alive, Britain reshaped its empire via the 1949 <strong>London Declaration</strong>. By letting India stay as a free state without swearing oaths to the Crown, Britain launched <strong>the Commonwealth</strong> as a voluntary club of equal members.</p><p>Guided politely by Queen Elizabeth II and backed from Marlborough House (1965), the Commonwealth linked 56 nations. Shared law, student grants, trade ties, and four-yearly Commonwealth Games bound a third of Earth’s folk calmly together.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> To preserve trade, goodwill, and shared legal traditions, Britain reshaped its fading empire peacefully through the 1949 <strong>London Declaration</strong>. By letting republican India stay without swearing oaths to the Crown, Britain launched <strong>the Commonwealth</strong>. It formed a voluntary club of independent, equal partner nations across the globe.</p><p><span class=\"para-ref\">[1.2]</span> Headed symbolically by Queen Elizabeth II, the Commonwealth opened its permanent Secretariat at <strong>Marlborough House</strong> in central London in 1965. Today it links <strong>56 nations</strong> representing nearly a third of Earth’s population. Shared legal systems, university student scholarships, expanding trade ties, and four-yearly Commonwealth Games turned old imperial links into peaceful cooperation.</p>",
           "image": "/images/aqa_migration_empires/l15_b5_commonwealth_marlborough_house.jpg",
           "image_alt": "Marlborough House in London, headquarters of the Commonwealth Secretariat",
           "caption": "Marlborough House, London—home of the modern Commonwealth of Nations linking 56 independent countries.",
-          "content": "<p>To keep trade, goodwill, and shared law alive, Britain reshaped its empire via the 1949 <strong>London Declaration</strong>. By letting India stay as a free state without swearing oaths to the Crown, Britain launched <strong>the Commonwealth</strong> as a voluntary club of equal members.</p><p>Guided politely by Queen Elizabeth II and backed from Marlborough House (1965), the Commonwealth linked 56 nations. Shared law, student grants, trade ties, and four-yearly Commonwealth Games bound a third of Earth’s folk calmly together.</p>"
+          "content": "<p><span class=\"para-ref\">[1.1]</span> To preserve trade, goodwill, and shared legal traditions, Britain reshaped its fading empire peacefully through the 1949 <strong>London Declaration</strong>. By letting republican India stay without swearing oaths to the Crown, Britain launched <strong>the Commonwealth</strong>. It formed a voluntary club of independent, equal partner nations across the globe.</p><p><span class=\"para-ref\">[1.2]</span> Headed symbolically by Queen Elizabeth II, the Commonwealth opened its permanent Secretariat at <strong>Marlborough House</strong> in central London in 1965. Today it links <strong>56 nations</strong> representing nearly a third of Earth’s population. Shared legal systems, university student scholarships, expanding trade ties, and four-yearly Commonwealth Games turned old imperial links into peaceful cooperation.</p>"
         },
         {
           "block_num": 2,
           "title": "Apartheid, Sanctions and Commonwealth Voice",
-          "text": "<p>Far from passive partners, former colonies pushed London fast toward racial justice. Led by African and Asian voices like Nehru and Nkrumah, members forced racist <strong>apartheid South Africa</strong> out in 1961 and pushed Britain to back black rule in Zimbabwe (1980).</p><p>By the 1980s, fierce rows broke out when Prime Minister Margaret Thatcher opposed strict trade bans on South Africa. Threats of Games boycotts proved new Commonwealth states held real political clout over London.</p>",
-          "content": "<p>Far from passive partners, former colonies pushed London fast toward racial justice. Led by African and Asian voices like Nehru and Nkrumah, members forced racist <strong>apartheid South Africa</strong> out in 1961 and pushed Britain to back black rule in Zimbabwe (1980).</p><p>By the 1980s, fierce rows broke out when Prime Minister Margaret Thatcher opposed strict trade bans on South Africa. Threats of Games boycotts proved new Commonwealth states held real political clout over London.</p>"
+          "text": "<p><span class=\"para-ref\">[2.1]</span> Far from passive partners, newly independent states pushed London firmly toward racial justice inside the Commonwealth. Led by assertive African and Asian leaders like Nehru and Nkrumah, members forced racist <strong>apartheid South Africa</strong> out in 1961. Sustained pressure also pushed Britain to support Black majority rule in Zimbabwe in 1980.</p><p><span class=\"para-ref\">[2.2]</span> Fierce clashes broke out during the 1980s when Prime Minister <strong>Margaret Thatcher</strong> opposed strict trade sanctions against South Africa. Threats of mass boycotts at the Commonwealth Games alarmed ministers and damaged London’s global image. Those disputes proved former colonies now exercised real political power alongside Britain on world affairs.</p>",
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Far from passive partners, newly independent states pushed London firmly toward racial justice inside the Commonwealth. Led by assertive African and Asian leaders like Nehru and Nkrumah, members forced racist <strong>apartheid South Africa</strong> out in 1961. Sustained pressure also pushed Britain to support Black majority rule in Zimbabwe in 1980.</p><p><span class=\"para-ref\">[2.2]</span> Fierce clashes broke out during the 1980s when Prime Minister <strong>Margaret Thatcher</strong> opposed strict trade sanctions against South Africa. Threats of mass boycotts at the Commonwealth Games alarmed ministers and damaged London’s global image. Those disputes proved former colonies now exercised real political power alongside Britain on world affairs.</p>"
         },
         {
           "block_num": 3,
           "title": "1982 Falklands Invasion Crisis",
-          "text": "<p>Still, Britain’s old naval habits shocked the world in April 1982 when Argentina’s military junta under General Galtieri seized the <strong>Falkland Islands</strong> (<em>Islas Malvinas / Falklands</em>) 8,000 miles south. Home to 1,800 British sheep farmers wishing to stay British, the bleak islands were a tiny UK Overseas Territory.</p><p>Deeply unloved at home amidst three million jobless and 1981 riots, Prime Minister <strong>Margaret Thatcher</strong> rejected weak deals. She quickly sent a 28,000-strong naval Task Force south in the <strong>Falklands War (1982)</strong>.</p>",
-          "content": "<p>Still, Britain’s old naval habits shocked the world in April 1982 when Argentina’s military junta under General Galtieri seized the <strong>Falkland Islands</strong> (<em>Islas Malvinas / Falklands</em>) 8,000 miles south. Home to 1,800 British sheep farmers wishing to stay British, the bleak islands were a tiny UK Overseas Territory.</p><p>Deeply unloved at home amidst three million jobless and 1981 riots, Prime Minister <strong>Margaret Thatcher</strong> rejected weak deals. She quickly sent a 28,000-strong naval Task Force south in the <strong>Falklands War (1982)</strong>.</p>"
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Yet old naval habits startled the world in April 1982 when Argentina’s military junta attacked British territory in the South Atlantic. Dictator General Galtieri seized the <strong>Falkland Islands</strong>, known locally as <em>Islas Malvinas</em>, 8,000 miles south of London. Around 1,800 sheep farmers on this Overseas Territory firmly wanted to remain British citizens.</p><p><span class=\"para-ref\">[3.2]</span> Deeply unpopular at home amidst three million jobless and fierce 1981 riots, Prime Minister <strong>Margaret Thatcher</strong> rejected diplomatic compromise with Argentina. She swiftly sent a 28,000-strong naval Task Force to recapture those distant islands. Britain suddenly entered an unexpected, costly conflict remembered as the <strong>Falklands War (1982)</strong>.</p>",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Yet old naval habits startled the world in April 1982 when Argentina’s military junta attacked British territory in the South Atlantic. Dictator General Galtieri seized the <strong>Falkland Islands</strong>, known locally as <em>Islas Malvinas</em>, 8,000 miles south of London. Around 1,800 sheep farmers on this Overseas Territory firmly wanted to remain British citizens.</p><p><span class=\"para-ref\">[3.2]</span> Deeply unpopular at home amidst three million jobless and fierce 1981 riots, Prime Minister <strong>Margaret Thatcher</strong> rejected diplomatic compromise with Argentina. She swiftly sent a 28,000-strong naval Task Force to recapture those distant islands. Britain suddenly entered an unexpected, costly conflict remembered as the <strong>Falklands War (1982)</strong>.</p>"
         },
         {
           "block_num": 4,
           "title": "San Carlos, Stanley and Military Cost",
-          "text": "<p>Ten fierce weeks of sea and land combat followed across the <strong>Falklands</strong>. Submarine HMS Conqueror sank the cruiser <em>General Belgrano</em> outside the war zone, killing 323 sailors. Soon after, Argentine Exocet missiles sank HMS Sheffield and HMS Coventry in San Carlos Water.</p><p>Landing ashore, Royal Marines and Para troops \"yomped\" 50 miles across freezing peat bogs in wintry gales. Night wins at Goose Green and Mount Tumbledown forced Argentine surrender in Stanley on 14 June 1982, costing 255 British and 649 Argentine lives.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Ten fierce weeks of sea and land combat followed across the freezing South Atlantic around the <strong>Falklands</strong>. British submarine HMS Conqueror sank the Argentine cruiser <em>General Belgrano</em> outside the declared exclusion zone, killing 323 sailors. Soon after, Argentine Exocet missiles sank HMS Sheffield and HMS Coventry inside San Carlos Water.</p><p><span class=\"para-ref\">[4.2]</span> Once ashore, Royal Marines and Paratroopers “yomped” 50 miles across icy peat bogs through fierce wintry gales. Night victories at Goose Green and Mount Tumbledown forced Argentine troops to surrender in <strong>Stanley</strong> on <strong>14 June 1982</strong>. That bitter campaign cost 255 British and 649 Argentine military lives in total.</p>",
           "image": "/images/aqa_migration_empires/l15_b1_marines_yomping_falklands_1982.jpg",
           "image_alt": "Archival 1982 photograph of captured Argentine troops guarded by British forces on the Port Stanley waterfront after surrender",
           "caption": "Captured Argentine troops on Port Stanley pier in June 1982 after fierce fighting across the Falklands.",
-          "content": "<p>Ten fierce weeks of sea and land combat followed across the <strong>Falklands</strong>. Submarine HMS Conqueror sank the cruiser <em>General Belgrano</em> outside the war zone, killing 323 sailors. Soon after, Argentine Exocet missiles sank HMS Sheffield and HMS Coventry in San Carlos Water.</p><p>Landing ashore, Royal Marines and Para troops \"yomped\" 50 miles across freezing peat bogs in wintry gales. Night wins at Goose Green and Mount Tumbledown forced Argentine surrender in Stanley on 14 June 1982, costing 255 British and 649 Argentine lives.</p>"
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Ten fierce weeks of sea and land combat followed across the freezing South Atlantic around the <strong>Falklands</strong>. British submarine HMS Conqueror sank the Argentine cruiser <em>General Belgrano</em> outside the declared exclusion zone, killing 323 sailors. Soon after, Argentine Exocet missiles sank HMS Sheffield and HMS Coventry inside San Carlos Water.</p><p><span class=\"para-ref\">[4.2]</span> Once ashore, Royal Marines and Paratroopers “yomped” 50 miles across icy peat bogs through fierce wintry gales. Night victories at Goose Green and Mount Tumbledown forced Argentine troops to surrender in <strong>Stanley</strong> on <strong>14 June 1982</strong>. That bitter campaign cost 255 British and 649 Argentine military lives in total.</p>"
         },
         {
           "block_num": 5,
           "title": "Falklands Legacy and Post-Imperial Britain",
-          "text": "<p>Victory swept Margaret Thatcher to a huge 1983 vote win as papers boasted Britain had cured the 1956 Suez shame. Crowds cheered freeing small islands from junta attack, while critics saw costly \"Fortress Falklands\" forts echo fading imperial habits.</p><p>Fifteen years later, lowering the British flag over <strong>Hong Kong</strong> in July 1997 closed the final major colonial chapter. Today, empire’s truest <strong>legacy of Empire</strong> lives inside Commonwealth ties and multicultural streets like Brixton and Leicester at home.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Military triumph swept <strong>Margaret Thatcher</strong> to a huge 1983 election victory as newspapers boasted Britain had finally erased its 1956 Suez shame. Crowds cheered defending small British islands against military dictatorship. Yet critics warned costly “Fortress Falklands” defences echoed stubborn imperial habits lingering from a fading global empire.</p><p><span class=\"para-ref\">[5.2]</span> Fifteen years later, lowering the British flag over <strong>Hong Kong</strong> in July 1997 formally closed Britain’s last major colonial chapter abroad. Today, the truest <strong>legacy of Empire</strong> does not rest inside distant island bases. It thrives instead through Commonwealth friendships and vibrant multicultural streets across Brixton, Leicester, and modern Britain.</p>",
           "image": "/images/aqa_migration_empires/l15_b3_brixton_electric_avenue.jpg",
           "image_alt": "Busy multicultural market stalls along Electric Avenue in Brixton, South London",
           "caption": "Electric Avenue in Brixton—showing multicultural life at home even as 1982 stirred traditional naval pride.",
@@ -18039,9 +18336,9 @@ const UNIT_DATA = {
             ],
             "continuity_anchor": "Post-Imperial Tension: Britain kept global trade, language, and Commonwealth sports links after 1947 yet wrestled with lost power until after 1982.",
             "discussion_prompt": "Class Discussion: Did the 1982 Falklands War revive outdated imperial pride, or uphold islanders’ democratic wishes?",
-            "prose_hash": "2e8412d466e8"
+            "prose_hash": "acfae5441518"
           },
-          "content": "<p>Victory swept Margaret Thatcher to a huge 1983 vote win as papers boasted Britain had cured the 1956 Suez shame. Crowds cheered freeing small islands from junta attack, while critics saw costly \"Fortress Falklands\" forts echo fading imperial habits.</p><p>Fifteen years later, lowering the British flag over <strong>Hong Kong</strong> in July 1997 closed the final major colonial chapter. Today, empire’s truest <strong>legacy of Empire</strong> lives inside Commonwealth ties and multicultural streets like Brixton and Leicester at home.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Military triumph swept <strong>Margaret Thatcher</strong> to a huge 1983 election victory as newspapers boasted Britain had finally erased its 1956 Suez shame. Crowds cheered defending small British islands against military dictatorship. Yet critics warned costly “Fortress Falklands” defences echoed stubborn imperial habits lingering from a fading global empire.</p><p><span class=\"para-ref\">[5.2]</span> Fifteen years later, lowering the British flag over <strong>Hong Kong</strong> in July 1997 formally closed Britain’s last major colonial chapter abroad. Today, the truest <strong>legacy of Empire</strong> does not rest inside distant island bases. It thrives instead through Commonwealth friendships and vibrant multicultural streets across Brixton, Leicester, and modern Britain.</p>"
         }
       ],
       "workbook_stages": [
@@ -18055,7 +18352,7 @@ const UNIT_DATA = {
             "Equal voluntary 56-state club",
             "Shared law, English & Games"
           ],
-          "prose_hash": "fae9b552ce",
+          "prose_hash": "f2e57eb5cc",
           "step": 1,
           "heading": "How did the 1949 London Declaration turn Empire into the Commonwealth?"
         },
@@ -18069,7 +18366,7 @@ const UNIT_DATA = {
             "1980 Zimbabwe freedom",
             "Clashes with Thatcher on bans"
           ],
-          "prose_hash": "0a5e5f5d6e",
+          "prose_hash": "c5f85db139",
           "step": 2,
           "heading": "How did African and Asian members challenge Britain inside the Commonwealth?"
         },
@@ -18083,7 +18380,7 @@ const UNIT_DATA = {
             "1,800 islanders’ wishes",
             "8,000-mile Task Force sent"
           ],
-          "prose_hash": "83f0e8644c",
+          "prose_hash": "a720869ec7",
           "step": 3,
           "heading": "Why did Margaret Thatcher send a Task Force to the Falklands in 1982?"
         },
@@ -18097,7 +18394,7 @@ const UNIT_DATA = {
             "Marines yomp across peat bogs",
             "255 British & 649 Argentine dead"
           ],
-          "prose_hash": "c121758f41",
+          "prose_hash": "a4ebfeea3e",
           "step": 4,
           "heading": "How did Britain recapture the Falklands and at what human cost?"
         },
@@ -18111,7 +18408,7 @@ const UNIT_DATA = {
             "1997 Hong Kong handed back",
             "Multicultural home legacy"
           ],
-          "prose_hash": "b4a32aae09",
+          "prose_hash": "825f0374a3",
           "step": 5,
           "heading": "What did the Falklands War and 1997 Hong Kong handover reveal about Britain?"
         }
@@ -18128,7 +18425,7 @@ const UNIT_DATA = {
               "Equal voluntary 56-state club",
               "Shared law, English & Games"
             ],
-            "prose_hash": "fae9b552ce",
+            "prose_hash": "f2e57eb5cc",
             "step": 1
           },
           {
@@ -18141,7 +18438,7 @@ const UNIT_DATA = {
               "1980 Zimbabwe freedom",
               "Clashes with Thatcher on bans"
             ],
-            "prose_hash": "0a5e5f5d6e",
+            "prose_hash": "c5f85db139",
             "step": 2
           },
           {
@@ -18154,7 +18451,7 @@ const UNIT_DATA = {
               "1,800 islanders’ wishes",
               "8,000-mile Task Force sent"
             ],
-            "prose_hash": "83f0e8644c",
+            "prose_hash": "a720869ec7",
             "step": 3
           },
           {
@@ -18167,7 +18464,7 @@ const UNIT_DATA = {
               "Marines yomp across peat bogs",
               "255 British & 649 Argentine dead"
             ],
-            "prose_hash": "c121758f41",
+            "prose_hash": "a4ebfeea3e",
             "step": 4
           },
           {
@@ -18180,7 +18477,7 @@ const UNIT_DATA = {
               "1997 Hong Kong handed back",
               "Multicultural home legacy"
             ],
-            "prose_hash": "b4a32aae09",
+            "prose_hash": "825f0374a3",
             "step": 5
           }
         ]
@@ -18214,7 +18511,7 @@ const UNIT_DATA = {
         ],
         "continuity_anchor": "Post-Imperial Tension: Britain kept global trade, language, and Commonwealth sports links after 1947 yet wrestled with lost power until after 1982.",
         "discussion_prompt": "Class Discussion: Did the 1982 Falklands War revive outdated imperial pride, or uphold islanders’ democratic wishes?",
-        "prose_hash": "81bd4130dd"
+        "prose_hash": "825f0374a349"
       },
       "vocab": [
         {
@@ -18920,6 +19217,54 @@ const UNIT_DATA = {
               ]
             },
             "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
+          },
+          {
+            "q_num": "Q3",
+            "marks": 8,
+            "question_type": "aqa_significance_8",
+            "stem": "Explain the significance of the Commonwealth and the Falklands War for post-war Britain.",
+            "question": "Explain the significance of the Commonwealth and the Falklands War for Britain’s place in the world.",
+            "ao": "AO1 (2 marks) + AO2 (6 marks): Short-term and long-term significance.",
+            "id": "aqa_me_l15_exam_q3_cw_falklands",
+            "type": "aqa_significance_8",
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "tariff": "8 marks",
+            "paperCode": "AQA Paper 2A (8145/2A/C)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Exam Practice Extension",
+            "prompt": "Evaluate both short-term impact (1949 London Declaration and 1982 victory) and long-term shifts in Britain’s global standing.",
+            "examiner_tip": "Treat the Commonwealth and the Falklands as two sides of the post-imperial transition: voluntary partnership vs defending remaining territories.",
+            "model": "<p>In the short term, the 1949 London Declaration and the 1982 Falklands War reshaped Britain’s post-imperial identity and international confidence. The Commonwealth enabled newly independent republics such as India to retain voluntary, cooperative ties with Britain instead of cutting every connection, while Margaret Thatcher’s military victory in the South Atlantic boosted national morale and helped secure her 1983 election triumph.</p><p>In the long term, both developments proved how sharply Britain’s global role had contracted since 1945. The Commonwealth replaced formal imperial authority with equal partnership across more than fifty sovereign nations, linked through trade, education, sport, and diplomacy. Meanwhile, fighting over the tiny Falkland Islands confirmed that Britain defended a handful of remaining territories rather than commanding a worldwide empire.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Basic Explanation",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Simple Statements)",
+                "verdict": "Level 1 (2/8) — Use dates and explain both short- and long-term impact.",
+                "text": "<p>The Commonwealth and the Falklands War were significant because they showed Britain still had links around the world after losing its empire. The Commonwealth kept former colonies connected peacefully, while the 1982 war showed Britain would still defend small territories.</p>"
+              },
+              "tier_5m": {
+                "title": "5/8 Developed Analysis",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Developed Analysis)",
+                "verdict": "Level 3 (5/8) — Good overview; add 1949 London Declaration and sovereignty detail.",
+                "text": "<p>In the short term, the 1949 Commonwealth allowed former colonies such as India to keep friendly ties with Britain after independence. Later, winning the 1982 Falklands War restored British military pride and boosted Prime Minister Margaret Thatcher’s popularity at home during a difficult economic decade.</p><p>In the long term, these two events showed how much Britain’s world status had changed. Britain now worked as an equal partner with independent nations inside the Commonwealth rather than ruling an empire, while defending only a few small remaining overseas territories.</p>"
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Model",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (Complex Evaluation)",
+                "verdict": "Level 4 (8/8) — Nuance across post-imperial diplomacy and military legacy.",
+                "text": "<p>In the short term, the 1949 London Declaration and the 1982 Falklands War reshaped Britain’s post-imperial identity and international confidence. The Commonwealth enabled newly independent republics such as India to retain voluntary, cooperative ties with Britain instead of cutting every connection, while Margaret Thatcher’s military victory in the South Atlantic boosted national morale and helped secure her 1983 election triumph.</p><p>In the long term, both developments proved how sharply Britain’s global role had contracted since 1945. The Commonwealth replaced formal imperial authority with equal partnership across more than fifty sovereign nations, linked through trade, education, sport, and diplomacy. Meanwhile, fighting over the tiny Falkland Islands confirmed that Britain defended a handful of remaining territories rather than commanding a worldwide empire.</p>"
+              }
+            },
+            "scaffolding": {
+              "starters": [
+                "In the short term...",
+                "In the long term..."
+              ]
+            }
           }
         ]
       },
@@ -19238,41 +19583,41 @@ const UNIT_DATA = {
         {
           "block_num": 1,
           "title": "From World War Poles to Joining the EEC (1973)",
-          "text": "<p>Even before joining Europe formally, war pushed mainland refugees into British towns. Britain took 250,000 Belgian WWI refugees, 10,000 Kindertransport Jewish children, and 150,000 Polish soldiers under the 1947 Polish Resettlement Act. Still, Winston Churchill thought Britain belonged outside France and Germany’s 1957 Common Market.</p><p>Yet slow 1950s–60s growth, lost colonies, and 1956 Suez shifted views fast. After President de Gaulle blocked two bids, Prime Minister Edward Heath won entry to the EEC (later called <strong>membership of European Union</strong>) in January 1973. Voters backed staying in by 67% in 1975.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> Earlier wars brought 250,000 Belgian WWI refugees, 10,000 Kindertransport Jewish children, and 150,000 Polish soldiers under the 1947 <strong>Polish Resettlement Act</strong>. Still, Winston Churchill preferred keeping Britain outside France and Germany’s 1957 Common Market. Instead, Britain and six European partners founded the rival 1960 <strong>European Free Trade Association (EFTA)</strong>.</p><p><span class=\"para-ref\">[1.2]</span> Slow 1950s–60s economic growth, lost colonies, and the 1956 Suez Crisis soon shifted views inside London. After French President de Gaulle blocked two British bids, Prime Minister Edward Heath secured EEC entry in January 1973. This began Britain’s <strong>membership of European Union</strong> forerunner, endorsed by 67% of British voters in the 1975 referendum.</p>",
           "image": "/images/aqa_migration_empires/l16_b1_303_polish_squadron_1940.jpg",
           "image_alt": "RAF No. 303 Polish Squadron pilots in front of a Hawker Hurricane in October 1940",
           "caption": "No. 303 (Polish) Squadron RAF pilots (1940)—over 150,000 Poles settled in Britain after WWII.",
-          "content": "<p>Even before joining Europe formally, war pushed mainland refugees into British towns. Britain took 250,000 Belgian WWI refugees, 10,000 Kindertransport Jewish children, and 150,000 Polish soldiers under the 1947 Polish Resettlement Act. Still, Winston Churchill thought Britain belonged outside France and Germany’s 1957 Common Market.</p><p>Yet slow 1950s–60s growth, lost colonies, and 1956 Suez shifted views fast. After President de Gaulle blocked two bids, Prime Minister Edward Heath won entry to the EEC (later called <strong>membership of European Union</strong>) in January 1973. Voters backed staying in by 67% in 1975.</p>",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> Earlier wars brought 250,000 Belgian WWI refugees, 10,000 Kindertransport Jewish children, and 150,000 Polish soldiers under the 1947 <strong>Polish Resettlement Act</strong>. Still, Winston Churchill preferred keeping Britain outside France and Germany’s 1957 Common Market. Instead, Britain and six European partners founded the rival 1960 <strong>European Free Trade Association (EFTA)</strong>.</p><p><span class=\"para-ref\">[1.2]</span> Slow 1950s–60s economic growth, lost colonies, and the 1956 Suez Crisis soon shifted views inside London. After French President de Gaulle blocked two British bids, Prime Minister Edward Heath secured EEC entry in January 1973. This began Britain’s <strong>membership of European Union</strong> forerunner, endorsed by 67% of British voters in the 1975 referendum.</p>",
           "pair_bridge": "1945 Polish resettlement vs 1938 Kindertransport sanctuary"
         },
         {
           "block_num": 2,
           "title": "End of the Cold War and EU Enlargement",
-          "text": "<p>Britain’s <strong>relationship with Europe</strong> and its impact changed rapidly with the <strong>end of the Cold War</strong> (1989–91). As the Berlin Wall fell and Soviet rule collapsed across Poland, Hungary, and Lithuania, the 1992 Maastricht Treaty launched the unified <strong>European Union</strong> (EU) with free worker movement.</p><p>Britain pushed hard to welcome former communist nations to seal European peace and gain big new export markets. When eight Eastern states joined in May 2004, Tony Blair’s government put zero temporary entry curbs on incoming workers.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> Britain’s <strong>relationship with Europe</strong> and its impact changed rapidly with the <strong>end of the Cold War</strong> (1989–91). As the Berlin Wall fell and Soviet rule collapsed across Poland, Hungary, and Lithuania, Europe redrew its political future. The 1992 Maastricht Treaty launched the unified <strong>European Union</strong> with shared trade rules.</p><p><span class=\"para-ref\">[2.2]</span> British leaders eagerly welcomed formerly communist nations to seal European peace and unlock vast new export markets. When eight Eastern European states joined in <strong>May 2004</strong>, Tony Blair’s government placed zero temporary curbs on incoming workers. Immediate <strong>freedom of movement</strong> opened Britain’s labour market straight away to European citizens.</p>",
           "image": "/images/aqa_migration_empires/l16_b3_berlin_wall_fall_1989.jpg",
           "image_alt": "Crowds standing atop the breached Berlin Wall in front of the illuminated Brandenburg Gate in November 1989",
           "caption": "Fall of the Berlin Wall (November 1989): the end of the Cold War opened Eastern Europe to EU entry.",
-          "content": "<p>Britain’s <strong>relationship with Europe</strong> and its impact changed rapidly with the <strong>end of the Cold War</strong> (1989–91). As the Berlin Wall fell and Soviet rule collapsed across Poland, Hungary, and Lithuania, the 1992 Maastricht Treaty launched the unified <strong>European Union</strong> (EU) with free worker movement.</p><p>Britain pushed hard to welcome former communist nations to seal European peace and gain big new export markets. When eight Eastern states joined in May 2004, Tony Blair’s government put zero temporary entry curbs on incoming workers.</p>"
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Britain’s <strong>relationship with Europe</strong> and its impact changed rapidly with the <strong>end of the Cold War</strong> (1989–91). As the Berlin Wall fell and Soviet rule collapsed across Poland, Hungary, and Lithuania, Europe redrew its political future. The 1992 Maastricht Treaty launched the unified <strong>European Union</strong> with shared trade rules.</p><p><span class=\"para-ref\">[2.2]</span> British leaders eagerly welcomed formerly communist nations to seal European peace and unlock vast new export markets. When eight Eastern European states joined in <strong>May 2004</strong>, Tony Blair’s government placed zero temporary curbs on incoming workers. Immediate <strong>freedom of movement</strong> opened Britain’s labour market straight away to European citizens.</p>"
         },
         {
           "block_num": 3,
           "title": "European Migration After 2004",
-          "text": "<p>Large-scale <strong>European and non-European migration</strong> soon reshaped daily towns. Over one million Eastern EU citizens, mainly from Poland, Lithuania, and later Romania, settled across Britain. They harvested Lincolnshire crops, staffed NHS wards, ran building trades, and paid billions in taxes, making Polish Britain’s second language.</p><p>High streets saw lively European shops and low joblessness. Yet fast arrivals into small fenland towns like Boston strained local schools and GP surgeries, turning EU free movement into a fierce political storm.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Large-scale <strong>European and non-European migration</strong> soon reshaped everyday towns and workplaces across Britain after 2004. Over one million Eastern EU citizens arrived, mainly from Poland, Lithuania, and later Romania, seeking steady, better-paid work. They harvested Lincolnshire crops, staffed busy NHS wards, worked building trades, and paid billions in UK taxes.</p><p><span class=\"para-ref\">[3.2]</span> Polish quickly became Britain’s second most widely spoken language. Lively European shops and bakeries revived struggling high streets while overall joblessness remained low. Yet sudden arrivals into small fenland towns like Boston strained local primary schools and GP surgeries. Consequently, EU <strong>freedom of movement</strong> turned into a fierce political storm.</p>",
           "image": "/images/aqa_migration_empires/l16_b5_polish_shop_boston_lincs.jpg",
           "image_alt": "Polish delicatessen shop along Pen Street in Boston, Lincolnshire",
           "caption": "Polish food shop in Boston, Lincolnshire—showing how post-2004 EU migration changed small market towns.",
-          "content": "<p>Large-scale <strong>European and non-European migration</strong> soon reshaped daily towns. Over one million Eastern EU citizens, mainly from Poland, Lithuania, and later Romania, settled across Britain. They harvested Lincolnshire crops, staffed NHS wards, ran building trades, and paid billions in taxes, making Polish Britain’s second language.</p><p>High streets saw lively European shops and low joblessness. Yet fast arrivals into small fenland towns like Boston strained local schools and GP surgeries, turning EU free movement into a fierce political storm.</p>"
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Large-scale <strong>European and non-European migration</strong> soon reshaped everyday towns and workplaces across Britain after 2004. Over one million Eastern EU citizens arrived, mainly from Poland, Lithuania, and later Romania, seeking steady, better-paid work. They harvested Lincolnshire crops, staffed busy NHS wards, worked building trades, and paid billions in UK taxes.</p><p><span class=\"para-ref\">[3.2]</span> Polish quickly became Britain’s second most widely spoken language. Lively European shops and bakeries revived struggling high streets while overall joblessness remained low. Yet sudden arrivals into small fenland towns like Boston strained local primary schools and GP surgeries. Consequently, EU <strong>freedom of movement</strong> turned into a fierce political storm.</p>"
         },
         {
           "block_num": 4,
           "title": "Non-European Migration and Asylum Debates",
-          "text": "<p>Meanwhile, Britain remained tied tightly to nations outside Europe through continuous <strong>non-European migration</strong>. Post-1971 curbs flexed whenever UK skill gaps opened. Indian tech engineers, Filipino nurses, Nigerian doctors, and Chinese students kept non-EU arrivals often higher than European numbers inside EU years.</p><p>At the same time, wars in Bosnia, Iraq, Afghanistan, Syria, and Sudan drove thousands of asylum seekers across the Channel in lorries and small boats. Governments tightened border checks while Black and Asian citizens, like Baroness Lawrence, led modern civic equality.</p>",
-          "content": "<p>Meanwhile, Britain remained tied tightly to nations outside Europe through continuous <strong>non-European migration</strong>. Post-1971 curbs flexed whenever UK skill gaps opened. Indian tech engineers, Filipino nurses, Nigerian doctors, and Chinese students kept non-EU arrivals often higher than European numbers inside EU years.</p><p>At the same time, wars in Bosnia, Iraq, Afghanistan, Syria, and Sudan drove thousands of asylum seekers across the Channel in lorries and small boats. Governments tightened border checks while Black and Asian citizens, like Baroness Lawrence, led modern civic equality.</p>"
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Throughout EU membership, Britain stayed closely tied to nations beyond Europe through steady <strong>non-European migration</strong>. Post-1971 entry rules flexed whenever domestic skill gaps appeared inside key British industries like medicine. Indian tech engineers, Filipino nurses, Nigerian doctors, and Chinese university students often kept non-EU arrivals higher than European numbers.</p><p><span class=\"para-ref\">[4.2]</span> Meanwhile, brutal wars in Bosnia, Iraq, Afghanistan, Syria, and Sudan drove thousands of desperate asylum seekers across the English Channel. Many arrived inside lorries or small boats seeking urgent safety. Successive governments tightened border checks fiercely, while Black and Asian citizens like <strong>Baroness Lawrence</strong> championed modern British civic equality.</p>",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Throughout EU membership, Britain stayed closely tied to nations beyond Europe through steady <strong>non-European migration</strong>. Post-1971 entry rules flexed whenever domestic skill gaps appeared inside key British industries like medicine. Indian tech engineers, Filipino nurses, Nigerian doctors, and Chinese university students often kept non-EU arrivals higher than European numbers.</p><p><span class=\"para-ref\">[4.2]</span> Meanwhile, brutal wars in Bosnia, Iraq, Afghanistan, Syria, and Sudan drove thousands of desperate asylum seekers across the English Channel. Many arrived inside lorries or small boats seeking urgent safety. Successive governments tightened border checks fiercely, while Black and Asian citizens like <strong>Baroness Lawrence</strong> championed modern British civic equality.</p>"
         },
         {
           "block_num": 5,
           "title": "The 2016 Brexit Referendum and Century-Long Arc",
-          "text": "<p>Growing friction over Brussels laws, lost Westminster sovereignty, and high migration culminated in June 2016. By a narrow 51.9% vote, Britain chose <strong>Brexit</strong> and formally left the EU in January 2020. Leavers hailed reclaiming border control and global trade, while Remainers warned of export friction and NHS staff losses.</p><p>From Viking longships and Norman dukes through Atlantic sugar, Victoria’s Raj, and Windrush to Brexit, Britain’s island story never stood apart. Across twelve centuries, war, trade, faith, and people bound these islands deeply to Europe and the world.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Growing friction over Brussels laws, lost Westminster sovereignty, and high net migration climaxed in June 2016. By a narrow 51.9% vote, Britain chose <strong>Brexit</strong> and formally left the European Union in January 2020. Leavers celebrated reclaiming national border control and striking independent global trade deals. Remainers warned of costly export friction and severe NHS staff shortages.</p><p><span class=\"para-ref\">[5.2]</span> From Viking longships and Norman dukes through Atlantic sugar, Victoria’s Raj, and <strong>Windrush</strong> to Brexit, Britain’s island story never stood apart. Across twelve eventful centuries, war, trade, faith, and migrating peoples bound these islands deeply to mainland Europe and the wider world for good.</p>",
           "concept_widget": {
             "placement": "post_stage_5",
             "layout": "clash",
@@ -19301,9 +19646,9 @@ const UNIT_DATA = {
             ],
             "outcome": "Across 1945–present, Britain faced the exact medieval test seen since 1066 and 1453: how closely should this island join mainland Europe?",
             "discussion_prompt": "Class Discussion: Across all 1,200 years from c790 to Brexit, has Britain been closer to mainland separation or integration?",
-            "prose_hash": "f8e9962f9413"
+            "prose_hash": "027816e1431e"
           },
-          "content": "<p>Growing friction over Brussels laws, lost Westminster sovereignty, and high migration culminated in June 2016. By a narrow 51.9% vote, Britain chose <strong>Brexit</strong> and formally left the EU in January 2020. Leavers hailed reclaiming border control and global trade, while Remainers warned of export friction and NHS staff losses.</p><p>From Viking longships and Norman dukes through Atlantic sugar, Victoria’s Raj, and Windrush to Brexit, Britain’s island story never stood apart. Across twelve centuries, war, trade, faith, and people bound these islands deeply to Europe and the world.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Growing friction over Brussels laws, lost Westminster sovereignty, and high net migration climaxed in June 2016. By a narrow 51.9% vote, Britain chose <strong>Brexit</strong> and formally left the European Union in January 2020. Leavers celebrated reclaiming national border control and striking independent global trade deals. Remainers warned of costly export friction and severe NHS staff shortages.</p><p><span class=\"para-ref\">[5.2]</span> From Viking longships and Norman dukes through Atlantic sugar, Victoria’s Raj, and <strong>Windrush</strong> to Brexit, Britain’s island story never stood apart. Across twelve eventful centuries, war, trade, faith, and migrating peoples bound these islands deeply to mainland Europe and the wider world for good.</p>"
         }
       ],
       "workbook_stages": [
@@ -19317,7 +19662,7 @@ const UNIT_DATA = {
             "Slow growth & Suez shock",
             "1973 Heath joins EEC (1975 vote)"
           ],
-          "prose_hash": "9bd2276384",
+          "prose_hash": "30b62952c6",
           "step": 1,
           "heading": "Why did Britain pivot from post-war isolation to join the EEC in 1973?"
         },
@@ -19331,7 +19676,7 @@ const UNIT_DATA = {
             "1992 Maastricht creates EU",
             "2004 eight Eastern states join"
           ],
-          "prose_hash": "cf28f6fd06",
+          "prose_hash": "c174e512b6",
           "step": 2,
           "heading": "How did the end of the Cold War (1989) reshape the European Union?"
         },
@@ -19345,7 +19690,7 @@ const UNIT_DATA = {
             "Polish skills aid farms & NHS",
             "Boston school & GP strains"
           ],
-          "prose_hash": "65fd7aa175",
+          "prose_hash": "58a14db71c",
           "step": 3,
           "heading": "What impact did post-2004 Eastern European migration have on Britain?"
         },
@@ -19359,7 +19704,7 @@ const UNIT_DATA = {
             "Iraq/Syria asylum seekers",
             "Multicultural civic Britain"
           ],
-          "prose_hash": "54dae8c370",
+          "prose_hash": "3d68938bc5",
           "step": 4,
           "heading": "How did non-European migration and refugee crises continue alongside EU ties?"
         },
@@ -19373,7 +19718,7 @@ const UNIT_DATA = {
             "Free movement border fears",
             "51.9% Brexit split in 2016"
           ],
-          "prose_hash": "97816629fd",
+          "prose_hash": "d35ff3aabb",
           "step": 5,
           "heading": "Why did Britain vote to leave the EU in 2016 after 43 years of membership?"
         }
@@ -19390,7 +19735,7 @@ const UNIT_DATA = {
               "Slow growth & Suez shock",
               "1973 Heath joins EEC (1975 vote)"
             ],
-            "prose_hash": "9bd2276384",
+            "prose_hash": "30b62952c6",
             "step": 1
           },
           {
@@ -19403,7 +19748,7 @@ const UNIT_DATA = {
               "1992 Maastricht creates EU",
               "2004 eight Eastern states join"
             ],
-            "prose_hash": "cf28f6fd06",
+            "prose_hash": "c174e512b6",
             "step": 2
           },
           {
@@ -19416,7 +19761,7 @@ const UNIT_DATA = {
               "Polish skills aid farms & NHS",
               "Boston school & GP strains"
             ],
-            "prose_hash": "65fd7aa175",
+            "prose_hash": "58a14db71c",
             "step": 3
           },
           {
@@ -19429,7 +19774,7 @@ const UNIT_DATA = {
               "Iraq/Syria asylum seekers",
               "Multicultural civic Britain"
             ],
-            "prose_hash": "54dae8c370",
+            "prose_hash": "3d68938bc5",
             "step": 4
           },
           {
@@ -19442,7 +19787,7 @@ const UNIT_DATA = {
               "Free movement border fears",
               "51.9% Brexit split in 2016"
             ],
-            "prose_hash": "97816629fd",
+            "prose_hash": "d35ff3aabb",
             "step": 5
           }
         ]
@@ -19475,7 +19820,7 @@ const UNIT_DATA = {
         ],
         "outcome": "Across 1945–present, Britain faced the exact medieval test seen since 1066 and 1453: how closely should this island join mainland Europe?",
         "discussion_prompt": "Class Discussion: Across all 1,200 years from c790 to Brexit, has Britain been closer to mainland separation or integration?",
-        "prose_hash": "7d45eac43d"
+        "prose_hash": "d35ff3aabb88"
       },
       "vocab": [
         {
@@ -19563,7 +19908,7 @@ const UNIT_DATA = {
           "model": "EU stars beside Westminster stand for 47 years of Common Market trade and peace alongside steady constitutional clash—culminating in 2016 over whether Brussels laws overruled elected British MPs.",
           "text": "European Union flag flying beside Westminster Abbey and the Houses of Parliament prior to Britain’s January 2020 exit.",
           "extract": "European Union flag flying beside Westminster Abbey and the Houses of Parliament prior to Britain’s January 2020 exit.",
-          "caption": "European Union flag flying beside Westminster Abbey and the Houses of Parliament prior to Britain’s January 2020 exit.",
+          "caption": "European Union flag flying beside Westminster Abbey and the Houses of Parliament prior to Britain’s January 2020 exit. Exam Note (June 2023 Q1): Before joining the EEC in 1973, Britain helped found the rival European Free Trade Association (EFTA) in 1960 with six other European nations to preserve free trade without pooling political sovereignty or losing Commonwealth ties.",
           "provenance": "Wikimedia Commons London Political Archive (CC BY 2.0).",
           "studio_audio": "/audio/sources/aqa_migration_empires/lesson_16_sC.mp3",
           "studio_voice_label": "European Union and Union Flags O…",
@@ -19720,13 +20065,13 @@ const UNIT_DATA = {
           "q": "How did British voters decide in the 1975 Common Market referendum?",
           "a": "67% voted to stay in",
           "options": [
-            "67% voted to stay in",
+            "67% of British voters endorsed membership in the 1975 referendum",
             "51.9% voted Leave",
             "Scotland voted alone",
             "Votes were cancelled"
           ],
           "explanation": "By a two-thirds margin in 1975, voters confirmed Britain’s stay inside the EEC.",
-          "answer": "67% voted to stay in"
+          "answer": "67% of British voters endorsed membership in the 1975 referendum"
         },
         {
           "stage": 1,
@@ -19990,6 +20335,64 @@ const UNIT_DATA = {
         "tariff": "20 marks (16 + 4 SPaG)",
         "paper_code": "8145/2A/C",
         "questions": [
+          {
+            "q_num": "Q1",
+            "marks": 8,
+            "question_type": "aqa_utility_8",
+            "stem": "How useful is Source D to an historian studying British attitudes towards the Common Market before 1973?",
+            "question": "How useful is Source D to an historian studying Britain’s relationship with Europe before 1973?",
+            "ao": "AO3 (8 marks): Evaluate source content, provenance and contextual knowledge.",
+            "id": "aqa_me_l16_exam_q0_efta",
+            "type": "aqa_utility_8",
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "tariff": "8 marks",
+            "paperCode": "AQA Paper 2A (8145/2A/C)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Past-Paper Bridge • June 2023 Q1",
+            "prompt": "Real June 2023 Q1 focus: a 1960 cartoon showing Britain leading the rival European Free Trade Association, EFTA, outside the Common Market.",
+            "examiner_tip": "Connect EFTA 1960 and Commonwealth food preferences to why Britain stayed out in 1957, then explain why slower growth drove the 1961 and 1967 EEC applications.",
+            "source_stimuli": [
+              {
+                "label": "Source D",
+                "title": "National Archives Evidence on Britain & the EEC",
+                "provenance": "Official British record on post-war European trade policy, pre-1973.",
+                "type": "text",
+                "caption": "Context bridge covering EFTA 1960 and pre-1973 Common Market attitudes."
+              }
+            ],
+            "model": "<p>Source D is useful for studying British attitudes to Europe before 1973 because it reveals the government’s effort to protect Commonwealth trade links and avoid sudden political union after France and West Germany launched the Common Market in 1957. In 1960, Britain joined six smaller partners in forming the rival European Free Trade Association, known as EFTA, hoping to keep free trade without sacrificing national sovereignty or cheap Commonwealth food imports.</p><p>However, the source is limited because it captures an official view at one point in time. By 1961, slower British economic growth and falling Commonwealth trade led Harold Macmillan’s government to apply to the EEC itself, showing that public and political attitudes shifted sharply before Edward Heath secured entry in January 1973.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Basic Explanation",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Simple Statements)",
+                "verdict": "Level 1 (2/8) — Add specific EFTA 1960 and provenance evaluation.",
+                "text": "<p>Source D is useful because it shows British leaders worried about losing Commonwealth trade before joining the Common Market in 1973. Britain set up EFTA in 1960 with six other countries instead, although it does not explain why Britain later applied to join.</p>"
+              },
+              "tier_5m": {
+                "title": "5/8 Developed Analysis",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Developed Analysis)",
+                "verdict": "Level 3 (5/8) — Solid content and context; sharpen provenance judgement.",
+                "text": "<p>Source D is useful because it shows Britain wanted to protect Commonwealth trade and independence rather than join the Common Market formed in 1957. Instead, Britain set up EFTA in 1960 with six other nations to keep tariffs low without giving up sovereignty.</p><p>It is limited because it only shows one view from that moment. Soon afterwards, weaker British growth pushed leaders to apply for EEC membership in 1961 and join in 1973.</p>"
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Model",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (Complex Evaluation)",
+                "verdict": "Level 4 (8/8) — Balanced content, provenance and pre-1973 EFTA context.",
+                "text": "<p>Source D is useful for studying British attitudes to Europe before 1973 because it reveals the government’s effort to protect Commonwealth trade links and avoid sudden political union after France and West Germany launched the Common Market in 1957. In 1960, Britain joined six smaller partners in forming the rival European Free Trade Association, known as EFTA, hoping to keep free trade without sacrificing national sovereignty or cheap Commonwealth food imports.</p><p>However, the source is limited because it captures an official view at one point in time. By 1961, slower British economic growth and falling Commonwealth trade led Harold Macmillan’s government to apply to the EEC itself, showing that public and political attitudes shifted sharply before Edward Heath secured entry in January 1973.</p>"
+              }
+            },
+            "scaffolding": {
+              "starters": [
+                "Source D is useful because...",
+                "Its provenance shows...",
+                "However, the source is limited because..."
+              ]
+            }
+          },
           {
             "q_num": "Q4",
             "marks": 16,

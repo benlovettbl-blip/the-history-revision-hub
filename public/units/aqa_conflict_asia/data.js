@@ -473,8 +473,8 @@ export default {
           "question": "How did Japan’s defeat split Korea in 1945?",
           "questionHeading": "How did Japan’s defeat split Korea in 1945?",
           "para_ref": "[1.1–1.2]",
-          "text": "<p>As part of the Cold War background in Asia, Japan’s defeat in August 1945 ended harsh colonial rule in Korea. Soviet forces entered the north while US troops planned to occupy the south. To prevent clashes, US planners drew a border along the <strong>38th parallel</strong>.</p><p>This hurried line split thirty million Koreans in half. The United Nations backed free joint polls, yet Cold War mistrust blocked talks. By 1948, rival states stood in <strong>Pyongyang</strong> and <strong>Seoul</strong>, each claiming the whole land.</p>",
-          "content": "<p>As part of the Cold War background in Asia, Japan’s defeat in August 1945 ended harsh colonial rule in Korea. Soviet forces entered the north while US troops planned to occupy the south. To prevent clashes, US planners drew a border along the <strong>38th parallel</strong>.</p><p>This hurried line split thirty million Koreans in half. The United Nations backed free joint polls, yet Cold War mistrust blocked talks. By 1948, rival states stood in <strong>Pyongyang</strong> and <strong>Seoul</strong>, each claiming the whole land.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> Japan’s surrender in August 1945 ended decades of harsh colonial rule in Korea and shaped the early Cold War background in Asia. Soviet forces marched into the northern half while US troops occupied the south. To prevent clashes between wartime allies, American planners hastily drew a border along the <strong>38th parallel</strong>.</p><p><span class=\"para-ref\">[1.2]</span> That temporary dividing line cut thirty million Koreans, families and railways cleanly in half. The United Nations backed free nationwide elections to reunite Korea, yet deepening Cold War mistrust blocked every joint agreement. By 1948, two rival states governed from <strong>Pyongyang</strong> and <strong>Seoul</strong>, each claiming lawful rule over the entire peninsula.</p>",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> Japan’s surrender in August 1945 ended decades of harsh colonial rule in Korea and shaped the early Cold War background in Asia. Soviet forces marched into the northern half while US troops occupied the south. To prevent clashes between wartime allies, American planners hastily drew a border along the <strong>38th parallel</strong>.</p><p><span class=\"para-ref\">[1.2]</span> That temporary dividing line cut thirty million Koreans, families and railways cleanly in half. The United Nations backed free nationwide elections to reunite Korea, yet deepening Cold War mistrust blocked every joint agreement. By 1948, two rival states governed from <strong>Pyongyang</strong> and <strong>Seoul</strong>, each claiming lawful rule over the entire peninsula.</p>",
           "level_4": "Japan’s defeat split Korea along the 38th parallel in 1945 into Pyongyang and Seoul regimes.",
           "prose_hash": "1e892d52fa",
           "image": "/images/aqa_conflict_asia/atlas/era_1_korea_1950_1953.svg",
@@ -492,8 +492,8 @@ export default {
           "question": "Why did Kim Il Sung and Syngman Rhee clash before 1950?",
           "questionHeading": "Why did Kim Il Sung and Syngman Rhee clash before 1950?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p>In North Korea, Soviet officers backed former rebel fighter <strong>Kim Il Sung</strong>. He built a strict communist state in Pyongyang with a strong army and Soviet tanks. In South Korea, fierce anti-communist <strong>Syngman Rhee</strong> jailed rivals and crushed southern revolts.</p><p>Both men hated Korea’s partition and vowed to unite the nation by force. Between 1948 and 1950, deadly raids and shellfire broke out along the border. Thousands died in these clashes before full war even started.</p>",
-          "content": "<p>In North Korea, Soviet officers backed former rebel fighter <strong>Kim Il Sung</strong>. He built a strict communist state in Pyongyang with a strong army and Soviet tanks. In South Korea, fierce anti-communist <strong>Syngman Rhee</strong> jailed rivals and crushed southern revolts.</p><p>Both men hated Korea’s partition and vowed to unite the nation by force. Between 1948 and 1950, deadly raids and shellfire broke out along the border. Thousands died in these clashes before full war even started.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> North of the line, Soviet officers backed former anti-Japanese rebel <strong>Kim Il Sung</strong> as leader in Pyongyang. He built a strict communist state, purged political opponents and trained a large army with Soviet weapons. South of the line, fierce anti-communist <strong>Syngman Rhee</strong> governed from Seoul, jailing rivals and crushing local revolts.</p><p><span class=\"para-ref\">[2.2]</span> Both dictators deeply hated Korea’s partition and vowed to unite the nation by force under their own rule. Between 1948 and 1950, deadly <strong>border raids</strong>, guerrilla attacks and heavy artillery shellfire flared along the 38th parallel. Each regime blamed the other, and thousands of Koreans died before full-scale war even began.</p>",
+          "content": "<p><span class=\"para-ref\">[2.1]</span> North of the line, Soviet officers backed former anti-Japanese rebel <strong>Kim Il Sung</strong> as leader in Pyongyang. He built a strict communist state, purged political opponents and trained a large army with Soviet weapons. South of the line, fierce anti-communist <strong>Syngman Rhee</strong> governed from Seoul, jailing rivals and crushing local revolts.</p><p><span class=\"para-ref\">[2.2]</span> Both dictators deeply hated Korea’s partition and vowed to unite the nation by force under their own rule. Between 1948 and 1950, deadly <strong>border raids</strong>, guerrilla attacks and heavy artillery shellfire flared along the 38th parallel. Each regime blamed the other, and thousands of Koreans died before full-scale war even began.</p>",
           "level_4": "Kim Il Sung and Syngman Rhee wanted forced unity and fought deadly border clashes before 1950.",
           "prose_hash": "337034ba41",
           "image": "/images/aqa_conflict_asia/l01_b2_mao_proclaims_prc_1949.jpg",
@@ -512,8 +512,8 @@ export default {
           "question": "How did 1949 events in China reshape US policy in Asia?",
           "questionHeading": "How did 1949 events in China reshape US policy in Asia?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p>In October 1949, <strong>Mao Zedong</strong> led China’s Communist Revolution to victory, forming the People’s Republic of China. Weeks earlier, the USSR had tested its first atomic bomb. Both shocks forced a sharp shift in US foreign policy across Asia.</p><p>Guided by the Truman Doctrine, US leaders feared the <strong>Domino Theory</strong>: if one Asian nation fell, neighbours would topple next. Although Dean Acheson omitted Korea from America’s 1950 defence line, secret paper NSC-68 urged steep arms spending for global <strong>containment</strong>.</p>",
-          "content": "<p>In October 1949, <strong>Mao Zedong</strong> led China’s Communist Revolution to victory, forming the People’s Republic of China. Weeks earlier, the USSR had tested its first atomic bomb. Both shocks forced a sharp shift in US foreign policy across Asia.</p><p>Guided by the Truman Doctrine, US leaders feared the <strong>Domino Theory</strong>: if one Asian nation fell, neighbours would topple next. Although Dean Acheson omitted Korea from America’s 1950 defence line, secret paper NSC-68 urged steep arms spending for global <strong>containment</strong>.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> In October 1949, <strong>Mao Zedong</strong> led the Chinese Communist Revolution to victory and founded the People’s Republic of China. Only weeks earlier, the Soviet Union had tested its very first atomic bomb. Together, those sudden shocks reshaped US foreign policy across Asia and deeply alarmed American leaders in Washington.</p><p><span class=\"para-ref\">[3.2]</span> Guided by the Truman Doctrine, America adopted the <strong>Domino Theory</strong>, warning that if one Asian nation fell, its neighbours would topple next. US advisers feared communism might soon threaten Japan and Southeast Asia too. Although Dean Acheson omitted Korea from America’s 1950 defence line, secret paper NSC-68 demanded massive arms spending for global <strong>containment</strong>.</p>",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> In October 1949, <strong>Mao Zedong</strong> led the Chinese Communist Revolution to victory and founded the People’s Republic of China. Only weeks earlier, the Soviet Union had tested its very first atomic bomb. Together, those sudden shocks reshaped US foreign policy across Asia and deeply alarmed American leaders in Washington.</p><p><span class=\"para-ref\">[3.2]</span> Guided by the Truman Doctrine, America adopted the <strong>Domino Theory</strong>, warning that if one Asian nation fell, its neighbours would topple next. US advisers feared communism might soon threaten Japan and Southeast Asia too. Although Dean Acheson omitted Korea from America’s 1950 defence line, secret paper NSC-68 demanded massive arms spending for global <strong>containment</strong>.</p>",
           "level_4": "Mao’s 1949 victory in China and Soviet A-bomb fears drove US containment and the Domino Theory.",
           "prose_hash": "2780d84524",
           "concept_widget": {
@@ -548,7 +548,7 @@ export default {
               }
             ],
             "placement": "stage",
-            "prose_hash": "2780d84524d0"
+            "prose_hash": "0ef092b366a1"
           }
         },
         {
@@ -561,8 +561,8 @@ export default {
           "question": "Why did Stalin and Mao back Kim Il Sung’s attack in 1950?",
           "questionHeading": "Why did Stalin and Mao back Kim Il Sung’s attack in 1950?",
           "para_ref": "[4.1–4.2]",
-          "text": "<p>Through 1949, <strong>Joseph Stalin</strong> barred Kim Il Sung from invading South Korea, fearing direct war with the USA. Early in 1950, Stalin changed course after signing a pact with China. Acheson’s speech also hinted the US might not defend Korea.</p><p>Stalin sent heavy <strong>T-34 tanks</strong>, big guns and Soviet advisers to Pyongyang. Still, he told Kim to gain <strong>Mao Zedong’s</strong> support in case trouble arose. Hoping to spread communism without risking Soviet troops, both leaders backed Kim’s strike.</p>",
-          "content": "<p>Through 1949, <strong>Joseph Stalin</strong> barred Kim Il Sung from invading South Korea, fearing direct war with the USA. Early in 1950, Stalin changed course after signing a pact with China. Acheson’s speech also hinted the US might not defend Korea.</p><p>Stalin sent heavy <strong>T-34 tanks</strong>, big guns and Soviet advisers to Pyongyang. Still, he told Kim to gain <strong>Mao Zedong’s</strong> support in case trouble arose. Hoping to spread communism without risking Soviet troops, both leaders backed Kim’s strike.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Throughout 1949, <strong>Joseph Stalin</strong> barred Kim Il Sung from invading South Korea because he feared direct war with the USA. Early in 1950, Stalin changed course after signing a new friendship pact with communist China. Dean Acheson’s January speech also hinted that Washington might refuse to defend South Korea directly.</p><p><span class=\"para-ref\">[4.2]</span> Moscow promptly supplied Pyongyang with heavy <strong>T-34 tanks</strong>, modern artillery, fighter aircraft and Soviet military advisers. Battle-hardened Korean veterans returning from China’s civil war also strengthened Kim’s assault divisions. Even so, Stalin instructed Kim to secure <strong>Mao Zedong’s</strong> backing first, hoping to spread communism without risking Soviet combat troops.</p>",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Throughout 1949, <strong>Joseph Stalin</strong> barred Kim Il Sung from invading South Korea because he feared direct war with the USA. Early in 1950, Stalin changed course after signing a new friendship pact with communist China. Dean Acheson’s January speech also hinted that Washington might refuse to defend South Korea directly.</p><p><span class=\"para-ref\">[4.2]</span> Moscow promptly supplied Pyongyang with heavy <strong>T-34 tanks</strong>, modern artillery, fighter aircraft and Soviet military advisers. Battle-hardened Korean veterans returning from China’s civil war also strengthened Kim’s assault divisions. Even so, Stalin instructed Kim to secure <strong>Mao Zedong’s</strong> backing first, hoping to spread communism without risking Soviet combat troops.</p>",
           "level_4": "Stalin sent T-34 tanks and backed Kim Il Sung alongside Mao once Acheson left Korea out of US lines.",
           "prose_hash": "269ea648a2",
           "image": "/images/aqa_conflict_asia/l01_b4_mao_stalin_moscow_1950.jpg",
@@ -580,8 +580,8 @@ export default {
           "question": "What happened when North Korea invaded South Korea on 25 June 1950?",
           "questionHeading": "What happened when North Korea invaded South Korea on 25 June 1950?",
           "para_ref": "[5.1–5.2]",
-          "text": "<p>Before dawn on <strong>25 June 1950</strong>, 90,000 North Korean soldiers and 150 Soviet T-34 tanks smashed across the 38th parallel in heavy rain. Outnumbered South Korean forces lacked heavy anti-tank guns and quickly fell back southwards.</p><p>Within three days, northern units seized <strong>Seoul</strong> and forced Syngman Rhee’s government to flee south. A bitter local struggle between two rival states had become the Cold War’s first hot battleground.</p>",
-          "content": "<p>Before dawn on <strong>25 June 1950</strong>, 90,000 North Korean soldiers and 150 Soviet T-34 tanks smashed across the 38th parallel in heavy rain. Outnumbered South Korean forces lacked heavy anti-tank guns and quickly fell back southwards.</p><p>Within three days, northern units seized <strong>Seoul</strong> and forced Syngman Rhee’s government to flee south. A bitter local struggle between two rival states had become the Cold War’s first hot battleground.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Before dawn on <strong>25 June 1950</strong>, 90,000 North Korean soldiers and 150 Soviet T-34 tanks smashed across the 38th parallel through heavy rain. American intelligence services had missed the northern build-up completely. Taken by surprise, outnumbered South Korean troops lacked heavy anti-tank guns and retreated rapidly down muddy southern roads.</p><p><span class=\"para-ref\">[5.2]</span> Within just three days, northern armoured columns seized <strong>Seoul</strong> and forced Syngman Rhee’s shaken government to flee southwards. Terrified refugees flooded every crowded highway to escape advancing northern soldiers as news stunned President Truman. A bitter local rivalry had suddenly erupted into the Cold War’s first open shooting war.</p>",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Before dawn on <strong>25 June 1950</strong>, 90,000 North Korean soldiers and 150 Soviet T-34 tanks smashed across the 38th parallel through heavy rain. American intelligence services had missed the northern build-up completely. Taken by surprise, outnumbered South Korean troops lacked heavy anti-tank guns and retreated rapidly down muddy southern roads.</p><p><span class=\"para-ref\">[5.2]</span> Within just three days, northern armoured columns seized <strong>Seoul</strong> and forced Syngman Rhee’s shaken government to flee southwards. Terrified refugees flooded every crowded highway to escape advancing northern soldiers as news stunned President Truman. A bitter local rivalry had suddenly erupted into the Cold War’s first open shooting war.</p>",
           "level_4": "90,000 North Korean troops invaded across the 38th parallel on 25 June 1950 and took Seoul in three days.",
           "prose_hash": "7f7be5dc1b",
           "concept_widget": {
@@ -612,7 +612,7 @@ export default {
             ],
             "outcome": "Seoul fell in three days, forcing President Truman to commit US air, sea and land forces.",
             "discussion_prompt": "Did local Korean nationalism or superpower Cold War rivalry play the bigger role in starting the war?",
-            "prose_hash": "1e681c488678"
+            "prose_hash": "b57a5b99b344"
           }
         }
       ],
@@ -630,7 +630,7 @@ export default {
           "trigger": "Japan’s defeat split Korea along the 38th parallel in 1945 into Pyongyang and Seoul regimes.",
           "desc": "Japan’s defeat split Korea along the 38th parallel in 1945 into Pyongyang and Seoul regimes.",
           "connective": "Initially",
-          "prose_hash": "1e892d52fa",
+          "prose_hash": "5ea00df427",
           "heading": "How did Japan’s defeat split Korea in 1945?"
         },
         {
@@ -646,7 +646,7 @@ export default {
           "trigger": "Kim Il Sung and Syngman Rhee wanted forced unity and fought deadly border clashes before 1950.",
           "desc": "Kim Il Sung and Syngman Rhee wanted forced unity and fought deadly border clashes before 1950.",
           "connective": "Consequently",
-          "prose_hash": "337034ba41",
+          "prose_hash": "9feb4c05c6",
           "heading": "Why did Kim Il Sung and Syngman Rhee clash before 1950?"
         },
         {
@@ -662,7 +662,7 @@ export default {
           "trigger": "Mao’s 1949 victory in China and Soviet A-bomb fears drove US containment and the Domino Theory.",
           "desc": "Mao’s 1949 victory in China and Soviet A-bomb fears drove US containment and the Domino Theory.",
           "connective": "Crucially",
-          "prose_hash": "2780d84524",
+          "prose_hash": "0ef092b366",
           "heading": "How did 1949 events in China reshape US policy in Asia?"
         },
         {
@@ -678,7 +678,7 @@ export default {
           "trigger": "Stalin sent T-34 tanks and backed Kim Il Sung alongside Mao once Acheson left Korea out of US lines.",
           "desc": "Stalin sent T-34 tanks and backed Kim Il Sung alongside Mao once Acheson left Korea out of US lines.",
           "connective": "Therefore",
-          "prose_hash": "269ea648a2",
+          "prose_hash": "8541fb34e5",
           "heading": "Why did Stalin and Mao back Kim Il Sung’s attack in 1950?"
         },
         {
@@ -694,7 +694,7 @@ export default {
           "trigger": "90,000 North Korean troops invaded across the 38th parallel on 25 June 1950 and took Seoul in three days.",
           "desc": "90,000 North Korean troops invaded across the 38th parallel on 25 June 1950 and took Seoul in three days.",
           "connective": "Ultimately",
-          "prose_hash": "7f7be5dc1b",
+          "prose_hash": "e313d79326",
           "heading": "What happened when North Korea invaded South Korea on 25 June 1950?"
         }
       ],
@@ -713,7 +713,7 @@ export default {
             "desc": "Japan’s defeat split Korea along the 38th parallel in 1945 into Pyongyang and Seoul regimes.",
             "connective": "Initially",
             "question": "How did Japan’s defeat split Korea in 1945?",
-            "prose_hash": "1e892d52fa"
+            "prose_hash": "5ea00df427"
           },
           {
             "step": 2,
@@ -726,7 +726,7 @@ export default {
             "desc": "Kim Il Sung and Syngman Rhee wanted forced unity and fought deadly border clashes before 1950.",
             "connective": "Consequently",
             "question": "Why did Kim Il Sung and Syngman Rhee clash before 1950?",
-            "prose_hash": "337034ba41"
+            "prose_hash": "9feb4c05c6"
           },
           {
             "step": 3,
@@ -739,7 +739,7 @@ export default {
             "desc": "Mao’s 1949 victory in China and Soviet A-bomb fears drove US containment and the Domino Theory.",
             "connective": "Crucially",
             "question": "How did 1949 events in China reshape US policy in Asia?",
-            "prose_hash": "2780d84524"
+            "prose_hash": "0ef092b366"
           },
           {
             "step": 4,
@@ -752,7 +752,7 @@ export default {
             "desc": "Stalin sent T-34 tanks and backed Kim Il Sung alongside Mao once Acheson left Korea out of US lines.",
             "connective": "Therefore",
             "question": "Why did Stalin and Mao back Kim Il Sung’s attack in 1950?",
-            "prose_hash": "269ea648a2"
+            "prose_hash": "8541fb34e5"
           },
           {
             "step": 5,
@@ -765,7 +765,7 @@ export default {
             "desc": "90,000 North Korean troops invaded across the 38th parallel on 25 June 1950 and took Seoul in three days.",
             "connective": "Ultimately",
             "question": "What happened when North Korea invaded South Korea on 25 June 1950?",
-            "prose_hash": "7f7be5dc1b"
+            "prose_hash": "e313d79326"
           }
         ]
       },
@@ -1279,12 +1279,12 @@ export default {
           "question": "Why did Stalin ask Kim Il Sung to win Mao Zedong’s backing in 1950?",
           "q": "Why did Stalin ask Kim Il Sung to win Mao Zedong’s backing in 1950?",
           "options": [
-            "In case trouble arose without risking Soviet troops",
+            "Stalin avoided risking direct Soviet troops against America",
             "Because China controlled Soviet railways",
             "Because Mao ruled Seoul",
             "So Stalin could cut aid to Moscow"
           ],
-          "answer": "In case trouble arose without risking Soviet troops",
+          "answer": "Stalin avoided risking direct Soviet troops against America",
           "a": "In case trouble arose without risking Soviet troops",
           "explanation": "Stalin wanted to avoid direct Soviet combat while spreading communism."
         },
@@ -2003,8 +2003,8 @@ export default {
           "question": "How did Truman send a UN force to Korea in June 1950?",
           "questionHeading": "How did Truman send a UN force to Korea in June 1950?",
           "para_ref": "[1.1–1.2]",
-          "text": "<p>News of the invasion reached President <strong>Harry S. Truman</strong> in June 1950. Remembering failed appeasement of Hitler, Truman vowed South Korea would not fall to communism. US ambassador Warren Austin blamed Moscow at the United Nations.</p><p>Normally the USSR could block action with its Security Council veto. However, the Soviet envoy was <strong>boycotting</strong> the UN because it refused to seat Mao’s China. That let the US pass <strong>Resolution 83</strong> and raise troops from sixteen UN states.</p>",
-          "content": "<p>News of the invasion reached President <strong>Harry S. Truman</strong> in June 1950. Remembering failed appeasement of Hitler, Truman vowed South Korea would not fall to communism. US ambassador Warren Austin blamed Moscow at the United Nations.</p><p>Normally the USSR could block action with its Security Council veto. However, the Soviet envoy was <strong>boycotting</strong> the UN because it refused to seat Mao’s China. That let the US pass <strong>Resolution 83</strong> and raise troops from sixteen UN states.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> News of the invasion reached President <strong>Harry S. Truman</strong> in June 1950 as Washington scrambled to respond. Remembering how failed appeasement of Hitler had sparked world war, Truman vowed South Korea would not fall to communism. At the United Nations, US ambassador Warren Austin immediately blamed Moscow for backing the surprise assault.</p><p><span class=\"para-ref\">[1.2]</span> Normally, the Soviet Union would have blocked any UN military action using its Security Council veto. However, the Soviet envoy was staging a <strong>boycott</strong> because the Council refused to seat Mao’s communist China. That fateful walkout allowed Washington to pass <strong>Resolution 83</strong> swiftly, condemning aggression and assembling troops from sixteen UN member states.</p>",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> News of the invasion reached President <strong>Harry S. Truman</strong> in June 1950 as Washington scrambled to respond. Remembering how failed appeasement of Hitler had sparked world war, Truman vowed South Korea would not fall to communism. At the United Nations, US ambassador Warren Austin immediately blamed Moscow for backing the surprise assault.</p><p><span class=\"para-ref\">[1.2]</span> Normally, the Soviet Union would have blocked any UN military action using its Security Council veto. However, the Soviet envoy was staging a <strong>boycott</strong> because the Council refused to seat Mao’s communist China. That fateful walkout allowed Washington to pass <strong>Resolution 83</strong> swiftly, condemning aggression and assembling troops from sixteen UN member states.</p>",
           "level_4": "Moscow’s UN boycott let Truman pass Resolution 83 in June 1950 for a 16-nation coalition.",
           "prose_hash": "e1b67d0aba"
         },
@@ -2018,8 +2018,8 @@ export default {
           "question": "How did the US-led UN coalition defend Pusan in 1950?",
           "questionHeading": "How did the US-led UN coalition defend Pusan in 1950?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p>In summer 1950, North Korean divisions pushed southern troops into a small corner around the port of <strong>Pusan</strong>. Inside the <strong>Pusan Perimeter</strong>, a US-led UN coalition fought hard behind the Naktong River.</p><p>US ships docked safely at Pusan to rush tanks and shells to threatened hills, while US warplanes ruled the skies. Though sixteen nations joined, America gave <strong>90 per cent</strong> of foreign troops, guns and funds.</p>",
-          "content": "<p>In summer 1950, North Korean divisions pushed southern troops into a small corner around the port of <strong>Pusan</strong>. Inside the <strong>Pusan Perimeter</strong>, a US-led UN coalition fought hard behind the Naktong River.</p><p>US ships docked safely at Pusan to rush tanks and shells to threatened hills, while US warplanes ruled the skies. Though sixteen nations joined, America gave <strong>90 per cent</strong> of foreign troops, guns and funds.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> During summer 1950, relentless North Korean attacks drove battered southern and American units into a shrinking corner around <strong>Pusan</strong>. Inside this desperate <strong>Pusan Perimeter</strong>, a US-led UN coalition dug into steep hills behind the Naktong River. British and Commonwealth regiments soon rushed forward to hold the defensive line against tank assaults.</p><p><span class=\"para-ref\">[2.2]</span> Safe harbour at Pusan allowed American cargo ships to unload fresh troops, heavy tanks and artillery shells around the clock. Overhead, US warplanes bombed northern supply trucks and ruled the skies completely. Although sixteen nations joined the coalition, the United States supplied <strong>90 per cent</strong> of foreign troops, weapons and funding.</p>",
+          "content": "<p><span class=\"para-ref\">[2.1]</span> During summer 1950, relentless North Korean attacks drove battered southern and American units into a shrinking corner around <strong>Pusan</strong>. Inside this desperate <strong>Pusan Perimeter</strong>, a US-led UN coalition dug into steep hills behind the Naktong River. British and Commonwealth regiments soon rushed forward to hold the defensive line against tank assaults.</p><p><span class=\"para-ref\">[2.2]</span> Safe harbour at Pusan allowed American cargo ships to unload fresh troops, heavy tanks and artillery shells around the clock. Overhead, US warplanes bombed northern supply trucks and ruled the skies completely. Although sixteen nations joined the coalition, the United States supplied <strong>90 per cent</strong> of foreign troops, weapons and funding.</p>",
           "level_4": "The US-led UN coalition held the Pusan Perimeter using port supplies and US air control.",
           "prose_hash": "4fda2798e8",
           "image": "/images/aqa_conflict_asia/l02_b2_un_security_council_korea_1950.jpg",
@@ -2038,8 +2038,8 @@ export default {
           "question": "Why was MacArthur’s landing at Inchon in September 1950 decisive?",
           "questionHeading": "Why was MacArthur’s landing at Inchon in September 1950 decisive?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p>As northern troops wore themselves out around Pusan, UN chief <strong>General Douglas MacArthur</strong> planned a bold counter-stroke. Naval experts warned that <strong>Inchon</strong>, near Seoul, had thirty-foot tides, deep mudflats and high stone seawalls.</p><p>Defying huge odds, 260 UN ships landed US Marines at Inchon on <strong>15 September 1950</strong>. Allies also broke out from Pusan, trapping northern armies in a pincer and freeing Seoul within two weeks.</p>",
-          "content": "<p>As northern troops wore themselves out around Pusan, UN chief <strong>General Douglas MacArthur</strong> planned a bold counter-stroke. Naval experts warned that <strong>Inchon</strong>, near Seoul, had thirty-foot tides, deep mudflats and high stone seawalls.</p><p>Defying huge odds, 260 UN ships landed US Marines at Inchon on <strong>15 September 1950</strong>. Allies also broke out from Pusan, trapping northern armies in a pincer and freeing Seoul within two weeks.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> As northern armies exhausted themselves around Pusan, UN commander <strong>General Douglas MacArthur</strong> planned a daring amphibious counter-stroke far behind enemy lines. Naval experts warned that <strong>Inchon</strong>, near Seoul, looked like an impossible target packed with fierce thirty-foot tides, deep mudflats and high stone seawalls.</p><p><span class=\"para-ref\">[3.2]</span> Defying huge odds on <strong>15 September 1950</strong>, 260 UN warships bombarded the coast and landed US Marines straight onto Inchon’s seawalls. Surprise succeeded brilliantly, cutting North Korean supply roads heading south towards Pusan. Simultaneously, allied forces broke out from the perimeter in a pincer movement. Northern armies collapsed, and Seoul fell within two weeks.</p>",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> As northern armies exhausted themselves around Pusan, UN commander <strong>General Douglas MacArthur</strong> planned a daring amphibious counter-stroke far behind enemy lines. Naval experts warned that <strong>Inchon</strong>, near Seoul, looked like an impossible target packed with fierce thirty-foot tides, deep mudflats and high stone seawalls.</p><p><span class=\"para-ref\">[3.2]</span> Defying huge odds on <strong>15 September 1950</strong>, 260 UN warships bombarded the coast and landed US Marines straight onto Inchon’s seawalls. Surprise succeeded brilliantly, cutting North Korean supply roads heading south towards Pusan. Simultaneously, allied forces broke out from the perimeter in a pincer movement. Northern armies collapsed, and Seoul fell within two weeks.</p>",
           "level_4": "MacArthur’s amphibious Inchon landings on 15 September 1950 cut enemy lines and freed Seoul in two weeks.",
           "prose_hash": "bfb8302687",
           "concept_widget": {
@@ -2070,7 +2070,7 @@ export default {
             "outcome": "Truman approved pushing north, turning containment into risky rollback.",
             "discussion_prompt": "Why did Inchon’s success tempt Washington to abandon pure containment for rollback?",
             "placement": "stage",
-            "prose_hash": "bfb8302687ab"
+            "prose_hash": "ab139858ac83"
           }
         },
         {
@@ -2083,8 +2083,8 @@ export default {
           "question": "How did 1950 fighting bring severe hardship to Korean civilians?",
           "questionHeading": "How did 1950 fighting bring severe hardship to Korean civilians?",
           "para_ref": "[4.1–4.2]",
-          "text": "<p>Back-and-forth battles in 1950 caused <strong>severe hardship</strong> for Korean civilians. Fleeing northern troops executed local rivals, while Rhee’s police carried out mass killings of suspected leftists. Panicked US warplanes also hit crowded refugee roads.</p><p>Flushed with triumph at Seoul, Truman switched from containment to <strong>rollback</strong>. UN and South Korean units crossed the 38th parallel in October and captured Pyongyang as millions fled frozen homes.</p>",
-          "content": "<p>Back-and-forth battles in 1950 caused <strong>severe hardship</strong> for Korean civilians. Fleeing northern troops executed local rivals, while Rhee’s police carried out mass killings of suspected leftists. Panicked US warplanes also hit crowded refugee roads.</p><p>Flushed with triumph at Seoul, Truman switched from containment to <strong>rollback</strong>. UN and South Korean units crossed the 38th parallel in October and captured Pyongyang as millions fled frozen homes.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Sweeping back-and-forth battles across 1950 inflicted <strong>severe hardship</strong> on millions of ordinary Korean civilians caught between armies. Retreating northern troops executed local political rivals, while Syngman Rhee’s police carried out mass killings of suspected leftists. Panicked American warplanes also struck crowded refugee roads, leaving bridges, factories and village homes utterly shattered.</p><p><span class=\"para-ref\">[4.2]</span> Rapid triumph at Seoul tempted President Truman to shift war aims from containment pushing north towards total <strong>rollback</strong> across the north. In October, UN and South Korean units crossed the 38th parallel to reunite Korea by force. They swiftly captured <strong>Pyongyang</strong> as millions of displaced villagers fled south into freezing winter cold.</p>",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Sweeping back-and-forth battles across 1950 inflicted <strong>severe hardship</strong> on millions of ordinary Korean civilians caught between armies. Retreating northern troops executed local political rivals, while Syngman Rhee’s police carried out mass killings of suspected leftists. Panicked American warplanes also struck crowded refugee roads, leaving bridges, factories and village homes utterly shattered.</p><p><span class=\"para-ref\">[4.2]</span> Rapid triumph at Seoul tempted President Truman to shift war aims from containment pushing north towards total <strong>rollback</strong> across the north. In October, UN and South Korean units crossed the 38th parallel to reunite Korea by force. They swiftly captured <strong>Pyongyang</strong> as millions of displaced villagers fled south into freezing winter cold.</p>",
           "level_4": "Shifting 1950 fronts brought mass killings, bombed roads and severe hardship for Korean civilians.",
           "prose_hash": "8337b15010",
           "image": "/images/aqa_conflict_asia/l02_b4_korean_refugees_1951.jpg",
@@ -2102,8 +2102,8 @@ export default {
           "question": "Why were UN troops exposed near the Yalu River in October 1950?",
           "questionHeading": "Why were UN troops exposed near the Yalu River in October 1950?",
           "para_ref": "[5.1–5.2]",
-          "text": "<p>In October 1950, MacArthur split UN forces to race up both sides of Korea’s snowy central ridge, pushing north to the <strong>Yalu River</strong> on China’s border. Stretched thin across icy valleys, troops heard promises they would be “home by Christmas”.</p><p>Yet Chinese Premier <strong>Zhou Enlai</strong> warned via Indian diplomats that China would step in if US forces neared the Yalu. MacArthur brushed him off—even as 300,000 Chinese soldiers crossed secretly into those hills.</p>",
-          "content": "<p>In October 1950, MacArthur split UN forces to race up both sides of Korea’s snowy central ridge, pushing north to the <strong>Yalu River</strong> on China’s border. Stretched thin across icy valleys, troops heard promises they would be “home by Christmas”.</p><p>Yet Chinese Premier <strong>Zhou Enlai</strong> warned via Indian diplomats that China would step in if US forces neared the Yalu. MacArthur brushed him off—even as 300,000 Chinese soldiers crossed secretly into those hills.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Later in October 1950, MacArthur dangerously split UN armies to race up both flanks of Korea’s snowy mountain spine. His stretched columns pushed rapidly northwards towards the <strong>Yalu River</strong> along China’s sensitive border. Across icy valleys, forward patrols reached the freezing banks as exhausted troops heard promises of being “home by Christmas”.</p><p><span class=\"para-ref\">[5.2]</span> Yet Chinese Premier <strong>Zhou Enlai</strong> sent urgent warnings through Indian diplomats that China would intervene if American forces neared the Yalu. MacArthur carelessly brushed Beijing’s warning aside as an empty bluff. Unknown to allied scouts, 300,000 Chinese soldiers were already marching secretly through darkness into those frozen northern hills.</p>",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Later in October 1950, MacArthur dangerously split UN armies to race up both flanks of Korea’s snowy mountain spine. His stretched columns pushed rapidly northwards towards the <strong>Yalu River</strong> along China’s sensitive border. Across icy valleys, forward patrols reached the freezing banks as exhausted troops heard promises of being “home by Christmas”.</p><p><span class=\"para-ref\">[5.2]</span> Yet Chinese Premier <strong>Zhou Enlai</strong> sent urgent warnings through Indian diplomats that China would intervene if American forces neared the Yalu. MacArthur carelessly brushed Beijing’s warning aside as an empty bluff. Unknown to allied scouts, 300,000 Chinese soldiers were already marching secretly through darkness into those frozen northern hills.</p>",
           "level_4": "Splitting UN columns while pushing north to the Yalu River in October 1950 left forces open to Chinese ambush.",
           "prose_hash": "5d1794eb43",
           "concept_widget": {
@@ -2134,7 +2134,7 @@ export default {
               }
             ],
             "discussion_prompt": "Was crossing the 38th parallel in October 1950 an avoidable blunder or an understandable gamble?",
-            "prose_hash": "374b923db06c"
+            "prose_hash": "7408c8afd7ae"
           }
         }
       ],
@@ -2152,7 +2152,7 @@ export default {
           "trigger": "Moscow’s UN boycott let Truman pass Resolution 83 in June 1950 for a 16-nation coalition.",
           "desc": "Moscow’s UN boycott let Truman pass Resolution 83 in June 1950 for a 16-nation coalition.",
           "connective": "Initially",
-          "prose_hash": "e1b67d0aba",
+          "prose_hash": "9273f195a8",
           "heading": "How did Truman send a UN force to Korea in June 1950?"
         },
         {
@@ -2168,7 +2168,7 @@ export default {
           "trigger": "The US-led UN coalition held the Pusan Perimeter using port supplies and US air control.",
           "desc": "The US-led UN coalition held the Pusan Perimeter using port supplies and US air control.",
           "connective": "Consequently",
-          "prose_hash": "4fda2798e8",
+          "prose_hash": "73cd0df5be",
           "heading": "How did the US-led UN coalition defend Pusan in 1950?"
         },
         {
@@ -2184,7 +2184,7 @@ export default {
           "trigger": "MacArthur’s amphibious Inchon landings on 15 September 1950 cut enemy lines and freed Seoul in two weeks.",
           "desc": "MacArthur’s amphibious Inchon landings on 15 September 1950 cut enemy lines and freed Seoul in two weeks.",
           "connective": "Crucially",
-          "prose_hash": "bfb8302687",
+          "prose_hash": "ab139858ac",
           "heading": "Why was MacArthur’s landing at Inchon in September 1950 decisive?"
         },
         {
@@ -2200,7 +2200,7 @@ export default {
           "trigger": "Shifting 1950 fronts brought mass killings, bombed roads and severe hardship for Korean civilians.",
           "desc": "Shifting 1950 fronts brought mass killings, bombed roads and severe hardship for Korean civilians.",
           "connective": "Therefore",
-          "prose_hash": "8337b15010",
+          "prose_hash": "32cc95c47e",
           "heading": "How did 1950 fighting bring severe hardship to Korean civilians?"
         },
         {
@@ -2216,7 +2216,7 @@ export default {
           "trigger": "Splitting UN columns while pushing north to the Yalu River in October 1950 left forces open to Chinese ambush.",
           "desc": "Splitting UN columns while pushing north to the Yalu River in October 1950 left forces open to Chinese ambush.",
           "connective": "Ultimately",
-          "prose_hash": "5d1794eb43",
+          "prose_hash": "534d2073a7",
           "heading": "Why were UN troops exposed near the Yalu River in October 1950?"
         }
       ],
@@ -2235,7 +2235,7 @@ export default {
             "desc": "Moscow’s UN boycott let Truman pass Resolution 83 in June 1950 for a 16-nation coalition.",
             "connective": "Initially",
             "question": "How did Truman send a UN force to Korea in June 1950?",
-            "prose_hash": "e1b67d0aba"
+            "prose_hash": "9273f195a8"
           },
           {
             "step": 2,
@@ -2248,7 +2248,7 @@ export default {
             "desc": "The US-led UN coalition held the Pusan Perimeter using port supplies and US air control.",
             "connective": "Consequently",
             "question": "How did the US-led UN coalition defend Pusan in 1950?",
-            "prose_hash": "4fda2798e8"
+            "prose_hash": "73cd0df5be"
           },
           {
             "step": 3,
@@ -2261,7 +2261,7 @@ export default {
             "desc": "MacArthur’s amphibious Inchon landings on 15 September 1950 cut enemy lines and freed Seoul in two weeks.",
             "connective": "Crucially",
             "question": "Why was MacArthur’s landing at Inchon in September 1950 decisive?",
-            "prose_hash": "bfb8302687"
+            "prose_hash": "ab139858ac"
           },
           {
             "step": 4,
@@ -2274,7 +2274,7 @@ export default {
             "desc": "Shifting 1950 fronts brought mass killings, bombed roads and severe hardship for Korean civilians.",
             "connective": "Therefore",
             "question": "How did 1950 fighting bring severe hardship to Korean civilians?",
-            "prose_hash": "8337b15010"
+            "prose_hash": "32cc95c47e"
           },
           {
             "step": 5,
@@ -2287,7 +2287,7 @@ export default {
             "desc": "Splitting UN columns while pushing north to the Yalu River in October 1950 left forces open to Chinese ambush.",
             "connective": "Ultimately",
             "question": "Why were UN troops exposed near the Yalu River in October 1950?",
-            "prose_hash": "5d1794eb43"
+            "prose_hash": "534d2073a7"
           }
         ]
       },
@@ -2728,12 +2728,12 @@ export default {
           "question": "How did the Inchon landing change the war in September 1950?",
           "q": "How did the Inchon landing change the war in September 1950?",
           "options": [
-            "Allies trapped northern armies in a pincer and freed Seoul",
+            "Allied forces broke out in a pincer movement and Seoul fell",
             "Peace talks opened at Panmunjom next day",
             "Truman dismissed MacArthur immediately",
             "Soviet ships sank the UN fleet"
           ],
-          "answer": "Allies trapped northern armies in a pincer and freed Seoul",
+          "answer": "Allied forces broke out in a pincer movement and Seoul fell",
           "a": "Allies trapped northern armies in a pincer and freed Seoul",
           "explanation": "Landing at Inchon while breaking out from Pusan freed Seoul in two weeks."
         },
@@ -2796,12 +2796,12 @@ export default {
           "question": "Why did 1950 fighting bring severe hardship to Korean civilians?",
           "q": "Why did 1950 fighting bring severe hardship to Korean civilians?",
           "options": [
-            "Executions by both sides, bombed roads and millions fleeing homes",
+            "Executions, warplanes hitting refugee roads, and millions fleeing south",
             "All civilians sailed to Hawaii",
             "UN forces banned farm harvests",
             "Both armies fought only in empty deserts"
           ],
-          "answer": "Executions by both sides, bombed roads and millions fleeing homes",
+          "answer": "Executions, warplanes hitting refugee roads, and millions fleeing south",
           "a": "Executions by both sides, bombed roads and millions fleeing homes",
           "explanation": "Both regimes executed suspects while warplanes hit roads and uprooted millions."
         },
@@ -3518,8 +3518,8 @@ export default {
           "question": "Why did Mao Zedong send China’s troops to Korea in 1950?",
           "questionHeading": "Why did Mao Zedong send China’s troops to Korea in 1950?",
           "para_ref": "[1.1–1.2]",
-          "text": "<p>As UN forces neared the Yalu River in October 1950, <strong>Mao Zedong</strong> feared US bases would threaten Manchuria, China’s key industrial belt. Truman had also sent the US Seventh Fleet near Taiwan, deepening Mao’s alarm.</p><p>Mao named China’s force the <strong>People’s Volunteer Army (PVA)</strong> under veteran marshal <strong>Peng Dehuai</strong> to avoid formal war with the USA. Shielded by Soviet MiG-15 jets up north, Chinese troops crossed quietly into Korea in October 1950.</p>",
-          "content": "<p>As UN forces neared the Yalu River in October 1950, <strong>Mao Zedong</strong> feared US bases would threaten Manchuria, China’s key industrial belt. Truman had also sent the US Seventh Fleet near Taiwan, deepening Mao’s alarm.</p><p>Mao named China’s force the <strong>People’s Volunteer Army (PVA)</strong> under veteran marshal <strong>Peng Dehuai</strong> to avoid formal war with the USA. Shielded by Soviet MiG-15 jets up north, Chinese troops crossed quietly into Korea in October 1950.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> As UN columns approached the Yalu River in October 1950, <strong>Mao Zedong</strong> feared American bases would threaten Manchuria, China’s vital industrial belt. Fresh from victory in China’s civil war, Mao dreaded a hostile foreign army standing right on his border. Truman sending the US Seventh Fleet near Taiwan only deepened Beijing’s alarm.</p><p><span class=\"para-ref\">[1.2]</span> Determined to defend China’s frontier, Mao deployed the <strong>People’s Volunteer Army (PVA)</strong> under veteran marshal <strong>Peng Dehuai</strong>. Calling these soldiers volunteers helped Beijing avoid a formal declaration of war against the USA. Shielded overhead by fast Soviet MiG-15 jets, Peng’s disciplined armies slipped quietly into North Korea in October 1950.</p>",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> As UN columns approached the Yalu River in October 1950, <strong>Mao Zedong</strong> feared American bases would threaten Manchuria, China’s vital industrial belt. Fresh from victory in China’s civil war, Mao dreaded a hostile foreign army standing right on his border. Truman sending the US Seventh Fleet near Taiwan only deepened Beijing’s alarm.</p><p><span class=\"para-ref\">[1.2]</span> Determined to defend China’s frontier, Mao deployed the <strong>People’s Volunteer Army (PVA)</strong> under veteran marshal <strong>Peng Dehuai</strong>. Calling these soldiers volunteers helped Beijing avoid a formal declaration of war against the USA. Shielded overhead by fast Soviet MiG-15 jets, Peng’s disciplined armies slipped quietly into North Korea in October 1950.</p>",
           "level_4": "Mao Zedong sent Peng Dehuai’s PVA to Korea in 1950 to shield Manchuria’s industry and avoid formal war.",
           "prose_hash": "a1ad7ae7b8"
         },
@@ -3533,8 +3533,8 @@ export default {
           "question": "How did Chinese forces break UN lines at Chosin Reservoir?",
           "questionHeading": "How did Chinese forces break UN lines at Chosin Reservoir?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p>Marching only at night along icy tracks and hiding beneath snow sheets by day, 300,000 Chinese soldiers slipped unseen around split UN columns. Late in November 1950, bugles and mortar fire struck in minus thirty cold.</p><p>At the <strong>Chosin Reservoir</strong>, surrounded US Marines battled sixty miles down frozen roads to the sea in a grim retreat. By January 1951, Chinese and northern troops had retaken <strong>Seoul</strong> once again.</p>",
-          "content": "<p>Marching only at night along icy tracks and hiding beneath snow sheets by day, 300,000 Chinese soldiers slipped unseen around split UN columns. Late in November 1950, bugles and mortar fire struck in minus thirty cold.</p><p>At the <strong>Chosin Reservoir</strong>, surrounded US Marines battled sixty miles down frozen roads to the sea in a grim retreat. By January 1951, Chinese and northern troops had retaken <strong>Seoul</strong> once again.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> Marching only at night along icy mountain tracks, <strong>300,000 Chinese soldiers</strong> crept unseen around divided UN columns. By day, troops hid beneath white cotton sheets to dodge patrolling American aircraft. Late in November 1950, eerie bugles and sudden mortar fire struck in minus thirty cold, jamming rifles and freezing rations solid.</p><p><span class=\"para-ref\">[2.2]</span> At the brutal Battle of the <strong>Chosin Reservoir</strong>, outnumbered US Marines fought sixty miles down frozen roads to reach waiting evacuation ships. Suffering severe frostbite and heavy casualties, allied forces staged the longest retreat in US history. By January 1951, Chinese and northern armies had recaptured <strong>Seoul</strong> once again.</p>",
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Marching only at night along icy mountain tracks, <strong>300,000 Chinese soldiers</strong> crept unseen around divided UN columns. By day, troops hid beneath white cotton sheets to dodge patrolling American aircraft. Late in November 1950, eerie bugles and sudden mortar fire struck in minus thirty cold, jamming rifles and freezing rations solid.</p><p><span class=\"para-ref\">[2.2]</span> At the brutal Battle of the <strong>Chosin Reservoir</strong>, outnumbered US Marines fought sixty miles down frozen roads to reach waiting evacuation ships. Suffering severe frostbite and heavy casualties, allied forces staged the longest retreat in US history. By January 1951, Chinese and northern armies had recaptured <strong>Seoul</strong> once again.</p>",
           "level_4": "300,000 Chinese troops hid by day, broke UN lines at Chosin Reservoir and retook Seoul.",
           "prose_hash": "09c7464aa9",
           "image": "/images/aqa_conflict_asia/l03_b2_chinese_pva_korea_1950.jpg",
@@ -3552,8 +3552,8 @@ export default {
           "question": "Why did Truman and MacArthur clash over war aims in 1951?",
           "questionHeading": "Why did Truman and MacArthur clash over war aims in 1951?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p>In March 1951, US General Matthew Ridgway rallied UN troops to retake Seoul and hold near the 38th parallel. Yet sharp <strong>disagreements</strong> broke out between Truman’s White House and MacArthur’s Tokyo headquarters.</p><p><strong>MacArthur</strong> wanted naval blockades, bombing China, Taiwanese troops and thirty or more <strong>atomic weapons</strong>. President <strong>Truman</strong> insisted on <strong>limited war</strong> inside Korea, fearing attacks on China would pull the nuclear Soviet Union into World War Three.</p>",
-          "content": "<p>In March 1951, US General Matthew Ridgway rallied UN troops to retake Seoul and hold near the 38th parallel. Yet sharp <strong>disagreements</strong> broke out between Truman’s White House and MacArthur’s Tokyo headquarters.</p><p><strong>MacArthur</strong> wanted naval blockades, bombing China, Taiwanese troops and thirty or more <strong>atomic weapons</strong>. President <strong>Truman</strong> insisted on <strong>limited war</strong> inside Korea, fearing attacks on China would pull the nuclear Soviet Union into World War Three.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> In March 1951, General Matthew Ridgway rallied shaken UN troops, recaptured Seoul and stabilised the front near the 38th parallel. Yet fierce <strong>disagreements</strong> quickly broke out between Truman’s White House and MacArthur’s headquarters in Tokyo. Key Western allies like Britain strongly opposed widening the conflict any further across Asia.</p><p><span class=\"para-ref\">[3.2]</span> MacArthur openly demanded naval blockades, bombing inside China, Taiwanese troops and thirty or more <strong>atomic weapons</strong> along the border. President <strong>Truman</strong> insisted firmly on fighting a <strong>limited war</strong> inside Korea alone to protect Europe. He feared striking China would pull the nuclear-armed Soviet Union directly into World War Three.</p>",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> In March 1951, General Matthew Ridgway rallied shaken UN troops, recaptured Seoul and stabilised the front near the 38th parallel. Yet fierce <strong>disagreements</strong> quickly broke out between Truman’s White House and MacArthur’s headquarters in Tokyo. Key Western allies like Britain strongly opposed widening the conflict any further across Asia.</p><p><span class=\"para-ref\">[3.2]</span> MacArthur openly demanded naval blockades, bombing inside China, Taiwanese troops and thirty or more <strong>atomic weapons</strong> along the border. President <strong>Truman</strong> insisted firmly on fighting a <strong>limited war</strong> inside Korea alone to protect Europe. He feared striking China would pull the nuclear-armed Soviet Union directly into World War Three.</p>",
           "level_4": "Sharp disagreements split Truman, who insisted on limited war inside Korea, from MacArthur, who wanted bombing China and atomic weapons.",
           "prose_hash": "caaf4f1e17",
           "concept_widget": {
@@ -3584,7 +3584,7 @@ export default {
             "outcome": "Public defiance forced Truman to dismiss MacArthur on 11 April 1951.",
             "discussion_prompt": "Did Truman’s defence of limited war save the world from a wider nuclear conflict?",
             "placement": "stage",
-            "prose_hash": "caaf4f1e17e0"
+            "prose_hash": "91645f9eac8e"
           },
           "pair_bridge": "Five-star US prestige vs stealthy PVA ambush"
         },
@@ -3598,8 +3598,8 @@ export default {
           "question": "How did MacArthur’s public letters spark a crisis in 1951?",
           "questionHeading": "How did MacArthur’s public letters spark a crisis in 1951?",
           "para_ref": "[4.1–4.2]",
-          "text": "<p>Earlier, Truman and MacArthur had met at <strong>Wake Island</strong> in October 1950, where the general promised China would stay out. Now stung by defeat, MacArthur ignored White House orders banning unauthorised public comments.</p><p>When Truman prepared a March 1951 truce plan, MacArthur issued threats against Beijing. Soon a Congressman read aloud MacArthur’s public letter slamming Truman’s caution: “There is no substitute for <strong>victory</strong>.”</p>",
-          "content": "<p>Earlier, Truman and MacArthur had met at <strong>Wake Island</strong> in October 1950, where the general promised China would stay out. Now stung by defeat, MacArthur ignored White House orders banning unauthorised public comments.</p><p>When Truman prepared a March 1951 truce plan, MacArthur issued threats against Beijing. Soon a Congressman read aloud MacArthur’s public letter slamming Truman’s caution: “There is no substitute for <strong>victory</strong>.”</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Earlier, Truman and MacArthur had met at <strong>Wake Island</strong> in October 1950, where the general confidently promised China would stay out. Humiliated by China’s winter offensive, MacArthur openly defied strict White House orders banning unauthorised public statements. He appealed directly to opposition politicians in Congress and sympathetic American newspapers.</p><p><span class=\"para-ref\">[4.2]</span> When Truman quietly prepared a March 1951 truce plan, MacArthur sabotaged talks by issuing defiant threats against Beijing. Soon afterwards, a Republican Congressman read aloud MacArthur’s public letter slamming White House caution as weakness. Furious advisers warned silence would shatter discipline, for the letter closed boldly: “There is no substitute for <strong>victory</strong>.”</p>",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Earlier, Truman and MacArthur had met at <strong>Wake Island</strong> in October 1950, where the general confidently promised China would stay out. Humiliated by China’s winter offensive, MacArthur openly defied strict White House orders banning unauthorised public statements. He appealed directly to opposition politicians in Congress and sympathetic American newspapers.</p><p><span class=\"para-ref\">[4.2]</span> When Truman quietly prepared a March 1951 truce plan, MacArthur sabotaged talks by issuing defiant threats against Beijing. Soon afterwards, a Republican Congressman read aloud MacArthur’s public letter slamming White House caution as weakness. Furious advisers warned silence would shatter discipline, for the letter closed boldly: “There is no substitute for <strong>victory</strong>.”</p>",
           "level_4": "MacArthur ignored orders and sent public letters in 1951 undermining Truman’s truce plans.",
           "prose_hash": "ed751c134c",
           "image": "/images/aqa_conflict_asia/l03_b4_truman_macarthur_wake_1950.jpg",
@@ -3617,8 +3617,8 @@ export default {
           "question": "Why did President Truman sack General MacArthur in April 1951?",
           "questionHeading": "Why did President Truman sack General MacArthur in April 1951?",
           "para_ref": "[5.1–5.2]",
-          "text": "<p>Backed by the Joint Chiefs of Staff, Truman sacked MacArthur on <strong>11 April 1951</strong>. Returning home to huge parades, MacArthur told Congress, “Old soldiers never die; they just fade away.”</p><p>Voters initially raged at Truman for firing a war hero. Yet historians praise his firmness: dismissing MacArthur upheld US <strong>civilian supremacy</strong> over generals and kept Korea from sparking a nuclear world war.</p>",
-          "content": "<p>Backed by the Joint Chiefs of Staff, Truman sacked MacArthur on <strong>11 April 1951</strong>. Returning home to huge parades, MacArthur told Congress, “Old soldiers never die; they just fade away.”</p><p>Voters initially raged at Truman for firing a war hero. Yet historians praise his firmness: dismissing MacArthur upheld US <strong>civilian supremacy</strong> over generals and kept Korea from sparking a nuclear world war.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Backed unanimously by the Joint Chiefs of Staff, President Truman sacked General MacArthur on <strong>11 April 1951</strong> for repeated insubordination. America exploded in fury as the famous war hero returned home to roaring ticker-tape parades. Before Congress, MacArthur dramatically declared, “Old soldiers never die; they just fade away.”</p><p><span class=\"para-ref\">[5.2]</span> General Matthew Ridgway stepped into command smoothly, holding the Korean front steady without widening the conflict. Voters initially raged at Truman for removing a popular leader during a grinding stalemate. Yet historians widely praise his courage: dismissing MacArthur protected <strong>civilian supremacy</strong> over generals and averted a catastrophic nuclear world war.</p>",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Backed unanimously by the Joint Chiefs of Staff, President Truman sacked General MacArthur on <strong>11 April 1951</strong> for repeated insubordination. America exploded in fury as the famous war hero returned home to roaring ticker-tape parades. Before Congress, MacArthur dramatically declared, “Old soldiers never die; they just fade away.”</p><p><span class=\"para-ref\">[5.2]</span> General Matthew Ridgway stepped into command smoothly, holding the Korean front steady without widening the conflict. Voters initially raged at Truman for removing a popular leader during a grinding stalemate. Yet historians widely praise his courage: dismissing MacArthur protected <strong>civilian supremacy</strong> over generals and averted a catastrophic nuclear world war.</p>",
           "level_4": "Truman sacked MacArthur on 11 April 1951 to guard civilian supremacy and stop nuclear war.",
           "prose_hash": "c4e7f08fae",
           "concept_widget": {
@@ -3649,7 +3649,7 @@ export default {
               }
             ],
             "discussion_prompt": "Why is Truman’s dismissal of MacArthur judged much more favourably today than in April 1951?",
-            "prose_hash": "1beec893e833"
+            "prose_hash": "0add713f3e55"
           }
         }
       ],
@@ -3667,7 +3667,7 @@ export default {
           "trigger": "Mao Zedong sent Peng Dehuai’s PVA to Korea in 1950 to shield Manchuria’s industry and avoid formal war.",
           "desc": "Mao Zedong sent Peng Dehuai’s PVA to Korea in 1950 to shield Manchuria’s industry and avoid formal war.",
           "connective": "Initially",
-          "prose_hash": "a1ad7ae7b8",
+          "prose_hash": "3a65fdc409",
           "heading": "Why did Mao Zedong send China’s troops to Korea in 1950?"
         },
         {
@@ -3683,7 +3683,7 @@ export default {
           "trigger": "300,000 Chinese troops hid by day, broke UN lines at Chosin Reservoir and retook Seoul.",
           "desc": "300,000 Chinese troops hid by day, broke UN lines at Chosin Reservoir and retook Seoul.",
           "connective": "Consequently",
-          "prose_hash": "09c7464aa9",
+          "prose_hash": "e87c2191c1",
           "heading": "How did Chinese forces break UN lines at Chosin Reservoir?"
         },
         {
@@ -3699,7 +3699,7 @@ export default {
           "trigger": "Sharp disagreements split Truman, who insisted on limited war inside Korea, from MacArthur, who wanted bombing China and atomic weapons.",
           "desc": "Sharp disagreements split Truman, who insisted on limited war inside Korea, from MacArthur, who wanted bombing China and atomic weapons.",
           "connective": "Crucially",
-          "prose_hash": "caaf4f1e17",
+          "prose_hash": "91645f9eac",
           "heading": "Why did Truman and MacArthur clash over war aims in 1951?"
         },
         {
@@ -3715,7 +3715,7 @@ export default {
           "trigger": "MacArthur ignored orders and sent public letters in 1951 undermining Truman’s truce plans.",
           "desc": "MacArthur ignored orders and sent public letters in 1951 undermining Truman’s truce plans.",
           "connective": "Therefore",
-          "prose_hash": "ed751c134c",
+          "prose_hash": "7475d8eb52",
           "heading": "How did MacArthur’s public letters spark a crisis in 1951?"
         },
         {
@@ -3731,7 +3731,7 @@ export default {
           "trigger": "Truman sacked MacArthur on 11 April 1951 to guard civilian supremacy and stop nuclear war.",
           "desc": "Truman sacked MacArthur on 11 April 1951 to guard civilian supremacy and stop nuclear war.",
           "connective": "Ultimately",
-          "prose_hash": "c4e7f08fae",
+          "prose_hash": "2a06fd7b3b",
           "heading": "Why did President Truman sack General MacArthur in April 1951?"
         }
       ],
@@ -3750,7 +3750,7 @@ export default {
             "desc": "Mao Zedong sent Peng Dehuai’s PVA to Korea in 1950 to shield Manchuria’s industry and avoid formal war.",
             "connective": "Initially",
             "question": "Why did Mao Zedong send China’s troops to Korea in 1950?",
-            "prose_hash": "a1ad7ae7b8"
+            "prose_hash": "3a65fdc409"
           },
           {
             "step": 2,
@@ -3763,7 +3763,7 @@ export default {
             "desc": "300,000 Chinese troops hid by day, broke UN lines at Chosin Reservoir and retook Seoul.",
             "connective": "Consequently",
             "question": "How did Chinese forces break UN lines at Chosin Reservoir?",
-            "prose_hash": "09c7464aa9"
+            "prose_hash": "e87c2191c1"
           },
           {
             "step": 3,
@@ -3776,7 +3776,7 @@ export default {
             "desc": "Sharp disagreements split Truman, who insisted on limited war inside Korea, from MacArthur, who wanted bombing China and atomic weapons.",
             "connective": "Crucially",
             "question": "Why did Truman and MacArthur clash over war aims in 1951?",
-            "prose_hash": "caaf4f1e17"
+            "prose_hash": "91645f9eac"
           },
           {
             "step": 4,
@@ -3789,7 +3789,7 @@ export default {
             "desc": "MacArthur ignored orders and sent public letters in 1951 undermining Truman’s truce plans.",
             "connective": "Therefore",
             "question": "How did MacArthur’s public letters spark a crisis in 1951?",
-            "prose_hash": "ed751c134c"
+            "prose_hash": "7475d8eb52"
           },
           {
             "step": 5,
@@ -3802,7 +3802,7 @@ export default {
             "desc": "Truman sacked MacArthur on 11 April 1951 to guard civilian supremacy and stop nuclear war.",
             "connective": "Ultimately",
             "question": "Why did President Truman sack General MacArthur in April 1951?",
-            "prose_hash": "c4e7f08fae"
+            "prose_hash": "2a06fd7b3b"
           }
         ]
       },
@@ -4259,12 +4259,12 @@ export default {
           "question": "Why did Truman reject MacArthur’s calls to bomb China and use atomic weapons?",
           "q": "Why did Truman reject MacArthur’s calls to bomb China and use atomic weapons?",
           "options": [
-            "Attacking China risked pulling the nuclear Soviet Union into WW3",
+            "Striking China risked pulling the Soviet Union into World War Three",
             "The USA had no planes left",
             "Stalin had surrendered Manchuria",
             "Congress banned all air raids"
           ],
-          "answer": "Attacking China risked pulling the nuclear Soviet Union into WW3",
+          "answer": "Striking China risked pulling the Soviet Union into World War Three",
           "a": "Attacking China risked pulling the nuclear Soviet Union into WW3",
           "explanation": "Truman feared bombing China would trigger World War Three with the USSR."
         },
@@ -5032,8 +5032,8 @@ export default {
           "question": "Why did Korea freeze into stalemate near the 38th parallel?",
           "questionHeading": "Why did Korea freeze into stalemate near the 38th parallel?",
           "para_ref": "[1.1–1.2]",
-          "text": "<p>From July 1951, neither army could break through without huge losses. Both sides dug deep bunkers, sandbag trenches and minefields on rocky hills like Pork Chop Hill near the <strong>38th parallel</strong>.</p><p>Overhead, US B-29 planes flew <strong>heavy aerial bombing</strong> of North Korea, dropping over 600,000 tons of bombs. They flattened cities like <strong>Pyongyang</strong>, dams and rail tracks, yet northern troops held out in deep tunnels.</p>",
-          "content": "<p>From July 1951, neither army could break through without huge losses. Both sides dug deep bunkers, sandbag trenches and minefields on rocky hills like Pork Chop Hill near the <strong>38th parallel</strong>.</p><p>Overhead, US B-29 planes flew <strong>heavy aerial bombing</strong> of North Korea, dropping over 600,000 tons of bombs. They flattened cities like <strong>Pyongyang</strong>, dams and rail tracks, yet northern troops held out in deep tunnels.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> From July 1951, mobile warfare ground to a halt as neither army could break through without appalling losses. Both sides carved deep bunkers, sandbag trenches and minefields across rocky ridges like Pork Chop Hill near the <strong>38th parallel</strong>. Night-time infantry patrols fought fiercely over barren hilltops that repeatedly changed hands.</p><p><span class=\"para-ref\">[1.2]</span> Overhead, American B-29 bombers launched relentless <strong>heavy aerial bombing</strong> of North Korea, dropping over 600,000 tons of high explosives and napalm. Devastating raids shattered railway tracks, hydroelectric dams and entire cities including <strong>Pyongyang</strong>. Even so, stubborn northern and Chinese troops survived inside deep underground tunnels cut into jagged hillsides.</p>",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> From July 1951, mobile warfare ground to a halt as neither army could break through without appalling losses. Both sides carved deep bunkers, sandbag trenches and minefields across rocky ridges like Pork Chop Hill near the <strong>38th parallel</strong>. Night-time infantry patrols fought fiercely over barren hilltops that repeatedly changed hands.</p><p><span class=\"para-ref\">[1.2]</span> Overhead, American B-29 bombers launched relentless <strong>heavy aerial bombing</strong> of North Korea, dropping over 600,000 tons of high explosives and napalm. Devastating raids shattered railway tracks, hydroelectric dams and entire cities including <strong>Pyongyang</strong>. Even so, stubborn northern and Chinese troops survived inside deep underground tunnels cut into jagged hillsides.</p>",
           "level_4": "From July 1951 both sides dug deep bunkers, sandbag trenches and minefields near the 38th parallel under heavy aerial bombing.",
           "prose_hash": "63dea23535",
           "image": "/images/aqa_conflict_asia/l04_b3_pyongyang_bombing_damage_1951.jpg",
@@ -5052,8 +5052,8 @@ export default {
           "question": "Why did peace talks at Panmunjom stall for two years?",
           "questionHeading": "Why did peace talks at Panmunjom stall for two years?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p>Truce talks opened in July 1951 and moved to tents at <strong>Panmunjom</strong> near the front. Envoys soon backed a border near current lines, yet <strong>peace talks</strong> stalled for two years while fighting raged on.</p><p>The bitter row centred on disputes over <strong>prisoners of war (POWs)</strong>. Nearly half of northern and Chinese captives rejected return home; Truman demanded free choice (<strong>voluntary repatriation</strong>), while Beijing insisted all POWs be sent back.</p>",
-          "content": "<p>Truce talks opened in July 1951 and moved to tents at <strong>Panmunjom</strong> near the front. Envoys soon backed a border near current lines, yet <strong>peace talks</strong> stalled for two years while fighting raged on.</p><p>The bitter row centred on disputes over <strong>prisoners of war (POWs)</strong>. Nearly half of northern and Chinese captives rejected return home; Truman demanded free choice (<strong>voluntary repatriation</strong>), while Beijing insisted all POWs be sent back.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> Armistice negotiations opened in July 1951 and soon moved into wooden huts and tents at <strong>Panmunjom</strong> near the front line. Envoys quickly accepted a ceasefire border close to existing trench lines. Despite that early step, <strong>peace talks</strong> stalled painfully for two bitter years while front-line soldiers kept dying nearby.</p><p><span class=\"para-ref\">[2.2]</span> The stubborn deadlock centred on fierce disputes over thousands of <strong>prisoners of war (POWs)</strong> held by both sides. Nearly half of northern and Chinese captives rejected returning home under communist rule. Truman demanded free choice through <strong>voluntary repatriation</strong>, while Beijing insisted every captive return, turning talks into global propaganda.</p>",
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Armistice negotiations opened in July 1951 and soon moved into wooden huts and tents at <strong>Panmunjom</strong> near the front line. Envoys quickly accepted a ceasefire border close to existing trench lines. Despite that early step, <strong>peace talks</strong> stalled painfully for two bitter years while front-line soldiers kept dying nearby.</p><p><span class=\"para-ref\">[2.2]</span> The stubborn deadlock centred on fierce disputes over thousands of <strong>prisoners of war (POWs)</strong> held by both sides. Nearly half of northern and Chinese captives rejected returning home under communist rule. Truman demanded free choice through <strong>voluntary repatriation</strong>, while Beijing insisted every captive return, turning talks into global propaganda.</p>",
           "level_4": "Panmunjom peace talks stalled for two years over disputes over prisoners of war and voluntary repatriation.",
           "prose_hash": "778e0b048e"
         },
@@ -5067,8 +5067,8 @@ export default {
           "question": "How did Eisenhower and Stalin’s death unlock peace in 1953?",
           "questionHeading": "How did Eisenhower and Stalin’s death unlock peace in 1953?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p>In November 1952, the election of President <strong>Dwight D. Eisenhower</strong> gave war-weary US voters hope. He flew to Korea and hinted at widened strikes or atomic options unless talks moved, even as Rhee tried to sabotage peace.</p><p>The true breakthrough came on <strong>5 March 1953</strong> with the <strong>death of Stalin</strong>. Moscow’s new leaders wanted calmer Cold War ties and told Mao and Kim Il Sung to settle the POW row.</p>",
-          "content": "<p>In November 1952, the election of President <strong>Dwight D. Eisenhower</strong> gave war-weary US voters hope. He flew to Korea and hinted at widened strikes or atomic options unless talks moved, even as Rhee tried to sabotage peace.</p><p>The true breakthrough came on <strong>5 March 1953</strong> with the <strong>death of Stalin</strong>. Moscow’s new leaders wanted calmer Cold War ties and told Mao and Kim Il Sung to settle the POW row.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> In November 1952, war-weary American voters elected Second World War hero <strong>Dwight D. Eisenhower</strong> as the new president. Keeping his campaign pledge, he flew to Korea and quietly hinted at widened bombing or atomic strikes unless talks moved. That tough message alarmed Beijing, even as Syngman Rhee stubbornly tried to sabotage peace.</p><p><span class=\"para-ref\">[3.2]</span> The decisive diplomatic breakthrough arrived on <strong>5 March 1953</strong> with the sudden <strong>death of Stalin</strong> in Moscow. Russia’s new collective leaders feared mounting wartime costs and actively sought calmer Cold War relations with Washington. They promptly urged Mao Zedong and Kim Il Sung to settle the prisoner deadlock without delay.</p>",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> In November 1952, war-weary American voters elected Second World War hero <strong>Dwight D. Eisenhower</strong> as the new president. Keeping his campaign pledge, he flew to Korea and quietly hinted at widened bombing or atomic strikes unless talks moved. That tough message alarmed Beijing, even as Syngman Rhee stubbornly tried to sabotage peace.</p><p><span class=\"para-ref\">[3.2]</span> The decisive diplomatic breakthrough arrived on <strong>5 March 1953</strong> with the sudden <strong>death of Stalin</strong> in Moscow. Russia’s new collective leaders feared mounting wartime costs and actively sought calmer Cold War relations with Washington. They promptly urged Mao Zedong and Kim Il Sung to settle the prisoner deadlock without delay.</p>",
           "level_4": "Eisenhower’s election and Stalin’s death on 5 March 1953 pushed Moscow and Beijing to end the POW row.",
           "prose_hash": "96406cda24",
           "image": "/images/aqa_conflict_asia/l04_s2_korean_pow_exchange_1953.jpg",
@@ -5086,8 +5086,8 @@ export default {
           "question": "What did the July 1953 Armistice agree along the DMZ?",
           "questionHeading": "What did the July 1953 Armistice agree along the DMZ?",
           "para_ref": "[4.1–4.2]",
-          "text": "<p>On <strong>27 July 1953</strong>, UN, North Korean and Chinese chiefs signed the <strong>July 1953 Armistice</strong> at Panmunjom. Syngman Rhee refused to sign because Korea stayed split. In Operation Big Switch, a neutral team checked where captives wished to go.</p><p>Guns fell silent along a four-kilometre <strong>Demilitarised Zone (DMZ)</strong> close to the 38th parallel. Since no formal peace treaty followed, North and South stayed technically at war.</p>",
-          "content": "<p>On <strong>27 July 1953</strong>, UN, North Korean and Chinese chiefs signed the <strong>July 1953 Armistice</strong> at Panmunjom. Syngman Rhee refused to sign because Korea stayed split. In Operation Big Switch, a neutral team checked where captives wished to go.</p><p>Guns fell silent along a four-kilometre <strong>Demilitarised Zone (DMZ)</strong> close to the 38th parallel. Since no formal peace treaty followed, North and South stayed technically at war.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> On <strong>27 July 1953</strong>, UN, North Korean and Chinese commanders signed the <strong>July 1953 Armistice</strong> inside the village of Panmunjom. Syngman Rhee furiously refused to sign because Korea remained bitterly divided along the front line. Under Operation Big Switch, neutral inspectors checked captives’ wishes, and most reluctant prisoners settled in Taiwan or South Korea.</p><p><span class=\"para-ref\">[4.2]</span> Heavy guns fell silent along a fortified four-kilometre <strong>Demilitarised Zone (DMZ)</strong> running close to the 38th parallel. Concrete watchtowers, barbed-wire fences and dense minefields separated both rival Korean states permanently. Because neither side signed a formal peace treaty afterwards, North and South Korea remained technically at war for decades.</p>",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> On <strong>27 July 1953</strong>, UN, North Korean and Chinese commanders signed the <strong>July 1953 Armistice</strong> inside the village of Panmunjom. Syngman Rhee furiously refused to sign because Korea remained bitterly divided along the front line. Under Operation Big Switch, neutral inspectors checked captives’ wishes, and most reluctant prisoners settled in Taiwan or South Korea.</p><p><span class=\"para-ref\">[4.2]</span> Heavy guns fell silent along a fortified four-kilometre <strong>Demilitarised Zone (DMZ)</strong> running close to the 38th parallel. Concrete watchtowers, barbed-wire fences and dense minefields separated both rival Korean states permanently. Because neither side signed a formal peace treaty afterwards, North and South Korea remained technically at war for decades.</p>",
           "level_4": "The 27 July 1953 Armistice stopped fighting along the DMZ without a formal peace treaty.",
           "prose_hash": "d1c9606eee"
         },
@@ -5101,8 +5101,8 @@ export default {
           "question": "How did the Korean War affect Korea, China and the USA?",
           "questionHeading": "How did the Korean War affect Korea, China and the USA?",
           "para_ref": "[5.1–5.2]",
-          "text": "<p>The Korean people paid a terrible price: roughly <strong>three million</strong> died, mostly civilians, alongside 36,000 US troops, over 1,000 British soldiers and huge Chinese losses. Cities lay in ash and families stayed split.</p><p>Abroad, containment held South Korea and boosted <strong>UN prestige</strong>, though the USA drove policy. Washington quadrupled defence budgets, set up <strong>SEATO</strong>, funded French troops in Vietnam, and left China proud yet shut out of the UN for decades.</p>",
-          "content": "<p>The Korean people paid a terrible price: roughly <strong>three million</strong> died, mostly civilians, alongside 36,000 US troops, over 1,000 British soldiers and huge Chinese losses. Cities lay in ash and families stayed split.</p><p>Abroad, containment held South Korea and boosted <strong>UN prestige</strong>, though the USA drove policy. Washington quadrupled defence budgets, set up <strong>SEATO</strong>, funded French troops in Vietnam, and left China proud yet shut out of the UN for decades.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> The Korean people paid a terrible human price, with roughly <strong>three million</strong> dead, the vast majority ordinary civilians. Around 36,000 US troops, roughly 1,100 British soldiers and huge numbers of Chinese fighters also perished during the fighting. Shattered cities lay in ash while millions of families remained permanently torn apart.</p><p><span class=\"para-ref\">[5.2]</span> Abroad, containment preserved South Korea and boosted <strong>UN prestige</strong>, though Washington clearly controlled allied strategy throughout. The USA quadrupled defence budgets, founded <strong>SEATO</strong> and expanded funding for French troops fighting communists in Vietnam. Both Korean states rebuilt along rival paths, while China gained pride yet remained excluded from the UN for decades.</p>",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> The Korean people paid a terrible human price, with roughly <strong>three million</strong> dead, the vast majority ordinary civilians. Around 36,000 US troops, roughly 1,100 British soldiers and huge numbers of Chinese fighters also perished during the fighting. Shattered cities lay in ash while millions of families remained permanently torn apart.</p><p><span class=\"para-ref\">[5.2]</span> Abroad, containment preserved South Korea and boosted <strong>UN prestige</strong>, though Washington clearly controlled allied strategy throughout. The USA quadrupled defence budgets, founded <strong>SEATO</strong> and expanded funding for French troops fighting communists in Vietnam. Both Korean states rebuilt along rival paths, while China gained pride yet remained excluded from the UN for decades.</p>",
           "level_4": "Roughly three million civilians and troops died; containment boosted UN prestige while Washington set up SEATO and funded French troops.",
           "prose_hash": "22520e356b",
           "concept_widget": {
@@ -5128,7 +5128,7 @@ export default {
               }
             ],
             "discussion_prompt": "Did the 1953 Armistice represent a victory for containment or a costly stalemate for all sides?",
-            "prose_hash": "e123f210a750"
+            "prose_hash": "2c326f2e1734"
           },
           "pair_bridge": "Divided family trauma vs Truman rearmament triumph"
         }
@@ -5147,7 +5147,7 @@ export default {
           "trigger": "From July 1951 both sides dug deep bunkers, sandbag trenches and minefields near the 38th parallel under heavy aerial bombing.",
           "desc": "From July 1951 both sides dug deep bunkers, sandbag trenches and minefields near the 38th parallel under heavy aerial bombing.",
           "connective": "Initially",
-          "prose_hash": "63dea23535",
+          "prose_hash": "494b451945",
           "heading": "Why did Korea freeze into stalemate near the 38th parallel?"
         },
         {
@@ -5163,7 +5163,7 @@ export default {
           "trigger": "Panmunjom peace talks stalled for two years over disputes over prisoners of war and voluntary repatriation.",
           "desc": "Panmunjom peace talks stalled for two years over disputes over prisoners of war and voluntary repatriation.",
           "connective": "Consequently",
-          "prose_hash": "778e0b048e",
+          "prose_hash": "26ce90b762",
           "heading": "Why did peace talks at Panmunjom stall for two years?"
         },
         {
@@ -5179,7 +5179,7 @@ export default {
           "trigger": "Eisenhower’s election and Stalin’s death on 5 March 1953 pushed Moscow and Beijing to end the POW row.",
           "desc": "Eisenhower’s election and Stalin’s death on 5 March 1953 pushed Moscow and Beijing to end the POW row.",
           "connective": "Crucially",
-          "prose_hash": "96406cda24",
+          "prose_hash": "ff6b13fc5c",
           "heading": "How did Eisenhower and Stalin’s death unlock peace in 1953?"
         },
         {
@@ -5195,7 +5195,7 @@ export default {
           "trigger": "The 27 July 1953 Armistice stopped fighting along the DMZ without a formal peace treaty.",
           "desc": "The 27 July 1953 Armistice stopped fighting along the DMZ without a formal peace treaty.",
           "connective": "Therefore",
-          "prose_hash": "d1c9606eee",
+          "prose_hash": "8fd59468f1",
           "heading": "What did the July 1953 Armistice agree along the DMZ?"
         },
         {
@@ -5211,7 +5211,7 @@ export default {
           "trigger": "Roughly three million civilians and troops died; containment boosted UN prestige while Washington set up SEATO and funded French troops.",
           "desc": "Roughly three million civilians and troops died; containment boosted UN prestige while Washington set up SEATO and funded French troops.",
           "connective": "Ultimately",
-          "prose_hash": "22520e356b",
+          "prose_hash": "5079dc4030",
           "heading": "How did the Korean War affect Korea, China and the USA?"
         }
       ],
@@ -5230,7 +5230,7 @@ export default {
             "desc": "From July 1951 both sides dug deep bunkers, sandbag trenches and minefields near the 38th parallel under heavy aerial bombing.",
             "connective": "Initially",
             "question": "Why did Korea freeze into stalemate near the 38th parallel?",
-            "prose_hash": "63dea23535"
+            "prose_hash": "494b451945"
           },
           {
             "step": 2,
@@ -5243,7 +5243,7 @@ export default {
             "desc": "Panmunjom peace talks stalled for two years over disputes over prisoners of war and voluntary repatriation.",
             "connective": "Consequently",
             "question": "Why did peace talks at Panmunjom stall for two years?",
-            "prose_hash": "778e0b048e"
+            "prose_hash": "26ce90b762"
           },
           {
             "step": 3,
@@ -5256,7 +5256,7 @@ export default {
             "desc": "Eisenhower’s election and Stalin’s death on 5 March 1953 pushed Moscow and Beijing to end the POW row.",
             "connective": "Crucially",
             "question": "How did Eisenhower and Stalin’s death unlock peace in 1953?",
-            "prose_hash": "96406cda24"
+            "prose_hash": "ff6b13fc5c"
           },
           {
             "step": 4,
@@ -5269,7 +5269,7 @@ export default {
             "desc": "The 27 July 1953 Armistice stopped fighting along the DMZ without a formal peace treaty.",
             "connective": "Therefore",
             "question": "What did the July 1953 Armistice agree along the DMZ?",
-            "prose_hash": "d1c9606eee"
+            "prose_hash": "8fd59468f1"
           },
           {
             "step": 5,
@@ -5282,7 +5282,7 @@ export default {
             "desc": "Roughly three million civilians and troops died; containment boosted UN prestige while Washington set up SEATO and funded French troops.",
             "connective": "Ultimately",
             "question": "How did the Korean War affect Korea, China and the USA?",
-            "prose_hash": "22520e356b"
+            "prose_hash": "5079dc4030"
           }
         ]
       },
@@ -5708,12 +5708,12 @@ export default {
           "question": "Why did the death of Stalin unlock Panmunjom talks in 1953?",
           "q": "Why did the death of Stalin unlock Panmunjom talks in 1953?",
           "options": [
-            "Moscow’s new leaders wanted calmer Cold War ties and told allies to settle",
+            "New collective leaders in Moscow sought calmer Cold War relations",
             "Stalin left North Korea to Britain",
             "China broke ties with Russia immediately",
             "Truman landed at Chosin again"
           ],
-          "answer": "Moscow’s new leaders wanted calmer Cold War ties and told allies to settle",
+          "answer": "New collective leaders in Moscow sought calmer Cold War relations",
           "a": "Moscow’s new leaders wanted calmer Cold War ties and told allies to settle",
           "explanation": "Post-Stalin Soviet leaders pushed Mao and Kim to end the POW row."
         },
@@ -6496,8 +6496,8 @@ export default {
           "question": "How did the Viet Minh beat France at Dien Bien Phu in 1954?",
           "questionHeading": "How did the Viet Minh beat France at Dien Bien Phu in 1954?",
           "para_ref": "[1.1–1.2]",
-          "text": "<p>Since 1946, leader <strong>Ho Chi Minh</strong> had fought to end harsh French colonial rule in Vietnam. Even though the USA paid eighty per cent of France’s war costs after Korea, French troops struggled against mobile Viet Minh fighters.</p><p>At <strong>Dien Bien Phu</strong> in early 1954, General <strong>Vo Nguyen Giap</strong> had thousands of porters haul heavy guns up steep hills by hand. On <strong>7 May 1954</strong>, the trapped French fort fell, securing a decisive Viet Minh victory and ending French rule.</p>",
-          "content": "<p>Since 1946, leader <strong>Ho Chi Minh</strong> had fought to end harsh French colonial rule in Vietnam. Even though the USA paid eighty per cent of France’s war costs after Korea, French troops struggled against mobile Viet Minh fighters.</p><p>At <strong>Dien Bien Phu</strong> in early 1954, General <strong>Vo Nguyen Giap</strong> had thousands of porters haul heavy guns up steep hills by hand. On <strong>7 May 1954</strong>, the trapped French fort fell, securing a decisive Viet Minh victory and ending French rule.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> Since 1946, <strong>Ho Chi Minh</strong> had fought to end harsh French colonial rule in Indochina. Even though the USA paid eighty per cent of France’s war costs after Korea, French troops struggled against mobile Viet Minh fighters. In early 1954, French commanders fortified the remote valley of <strong>Dien Bien Phu</strong>, trusting air drops alone.</p><p><span class=\"para-ref\">[1.2]</span> General <strong>Vo Nguyen Giap</strong> dug trenches across the hills above the French garrison. Thousands of porters hauled heavy guns up steep jungle ridges by hand, smashing the airstrip. On <strong>7 May 1954</strong>, the trapped fort surrendered, securing a decisive <strong>Viet Minh victory</strong> that ended French colonial rule in Vietnam.</p>",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> Since 1946, <strong>Ho Chi Minh</strong> had fought to end harsh French colonial rule in Indochina. Even though the USA paid eighty per cent of France’s war costs after Korea, French troops struggled against mobile Viet Minh fighters. In early 1954, French commanders fortified the remote valley of <strong>Dien Bien Phu</strong>, trusting air drops alone.</p><p><span class=\"para-ref\">[1.2]</span> General <strong>Vo Nguyen Giap</strong> dug trenches across the hills above the French garrison. Thousands of porters hauled heavy guns up steep jungle ridges by hand, smashing the airstrip. On <strong>7 May 1954</strong>, the trapped fort surrendered, securing a decisive <strong>Viet Minh victory</strong> that ended French colonial rule in Vietnam.</p>",
           "level_4": "Giap hauled cannon onto hilltops to win the May 1954 Viet Minh victory at Dien Bien Phu.",
           "prose_hash": "d1abf58256",
           "image": "/images/aqa_conflict_asia/l05_b1_dien_bien_phu_1954.jpg",
@@ -6515,8 +6515,8 @@ export default {
           "question": "What did the 1954 Geneva Accords agree for Vietnam?",
           "questionHeading": "What did the 1954 Geneva Accords agree for Vietnam?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p>World powers met at the <strong>Geneva Conference</strong> in July 1954 to settle Indochina. Pressed by China and the USSR to accept compromise, Ho Chi Minh’s Viet Minh moved north while French units left the south.</p><p>The <strong>Geneva Accords</strong> brought a temporary division along the <strong>17th parallel</strong>, not a lasting border. Free national votes were set for July 1956 to unite Vietnam, banning foreign army bases from both zones.</p>",
-          "content": "<p>World powers met at the <strong>Geneva Conference</strong> in July 1954 to settle Indochina. Pressed by China and the USSR to accept compromise, Ho Chi Minh’s Viet Minh moved north while French units left the south.</p><p>The <strong>Geneva Accords</strong> brought a temporary division along the <strong>17th parallel</strong>, not a lasting border. Free national votes were set for July 1956 to unite Vietnam, banning foreign army bases from both zones.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> World powers gathered at the <strong>Geneva Conference</strong> in July 1954 to settle the future of Indochina. Pressed by China and the USSR to accept a compromise, Ho Chi Minh agreed to move Viet Minh forces northwards. French troops withdrew from southern Vietnam under international ceasefire supervision.</p><p><span class=\"para-ref\">[2.2]</span> The <strong>Geneva Agreement</strong>, also called the <strong>Geneva Accords</strong>, set a temporary division along the <strong>17th parallel</strong>. This line separated communist-led North Vietnam from Western-backed South Vietnam without creating a lasting border. Free national elections were promised for July 1956 to unite Vietnam peacefully. Both zones banned foreign army bases.</p>",
+          "content": "<p><span class=\"para-ref\">[2.1]</span> World powers gathered at the <strong>Geneva Conference</strong> in July 1954 to settle the future of Indochina. Pressed by China and the USSR to accept a compromise, Ho Chi Minh agreed to move Viet Minh forces northwards. French troops withdrew from southern Vietnam under international ceasefire supervision.</p><p><span class=\"para-ref\">[2.2]</span> The <strong>Geneva Agreement</strong>, also called the <strong>Geneva Accords</strong>, set a temporary division along the <strong>17th parallel</strong>. This line separated communist-led North Vietnam from Western-backed South Vietnam without creating a lasting border. Free national elections were promised for July 1956 to unite Vietnam peacefully. Both zones banned foreign army bases.</p>",
           "level_4": "Geneva created a temporary division at the 17th parallel and promised 1956 votes.",
           "prose_hash": "21bf888013",
           "concept_widget": {
@@ -6553,7 +6553,7 @@ export default {
             "right_flow": "Peasant Anger & Rebels",
             "discussion_prompt": "Why did US financial support fail to make Ngo Dinh Diem popular with ordinary peasants?",
             "placement": "stage",
-            "prose_hash": "21bf888013e3"
+            "prose_hash": "18f86e7006cb"
           }
         },
         {
@@ -6566,8 +6566,8 @@ export default {
           "question": "Why did Eisenhower and Diem block the 1956 national vote?",
           "questionHeading": "Why did Eisenhower and Diem block the 1956 national vote?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p>In April 1954, President <strong>Dwight D. Eisenhower</strong> warned under his <strong>Domino Theory</strong> that losing Vietnam would topple Burma, Thailand and India next. Washington refused to sign at Geneva and formed <strong>SEATO</strong> to guard Asian states.</p><p>Eisenhower later admitted eighty per cent of Vietnamese voters would pick national hero <strong>Ho Chi Minh</strong> in free polls. Therefore Washington backed South Vietnam’s new ruler <strong>Ngo Dinh Diem</strong> when he cancelled the 1956 elections.</p>",
-          "content": "<p>In April 1954, President <strong>Dwight D. Eisenhower</strong> warned under his <strong>Domino Theory</strong> that losing Vietnam would topple Burma, Thailand and India next. Washington refused to sign at Geneva and formed <strong>SEATO</strong> to guard Asian states.</p><p>Eisenhower later admitted eighty per cent of Vietnamese voters would pick national hero <strong>Ho Chi Minh</strong> in free polls. Therefore Washington backed South Vietnam’s new ruler <strong>Ngo Dinh Diem</strong> when he cancelled the 1956 elections.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Earlier in April 1954, President <strong>Dwight D. Eisenhower</strong> warned that communism could topple Asia like falling blocks. Under this <strong>Domino Theory</strong>, losing Vietnam would soon threaten Burma, Thailand and India next. Washington refused to sign the Geneva Agreement and quickly formed <strong>SEATO</strong> to protect non-communist allies across South-East Asia.</p><p><span class=\"para-ref\">[3.2]</span> Eisenhower later admitted that eighty per cent of Vietnamese voters would back national hero <strong>Ho Chi Minh</strong> in free polls. Fearing a communist sweep, Washington backed South Vietnam’s new ruler, <strong>Ngo Dinh Diem</strong>, in Saigon. With US support, Diem broke Geneva’s promise and cancelled the 1956 national elections.</p>",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Earlier in April 1954, President <strong>Dwight D. Eisenhower</strong> warned that communism could topple Asia like falling blocks. Under this <strong>Domino Theory</strong>, losing Vietnam would soon threaten Burma, Thailand and India next. Washington refused to sign the Geneva Agreement and quickly formed <strong>SEATO</strong> to protect non-communist allies across South-East Asia.</p><p><span class=\"para-ref\">[3.2]</span> Eisenhower later admitted that eighty per cent of Vietnamese voters would back national hero <strong>Ho Chi Minh</strong> in free polls. Fearing a communist sweep, Washington backed South Vietnam’s new ruler, <strong>Ngo Dinh Diem</strong>, in Saigon. With US support, Diem broke Geneva’s promise and cancelled the 1956 national elections.</p>",
           "level_4": "Guided by Domino Theory, Eisenhower gave Diem US financial aid to cancel the 1956 vote.",
           "prose_hash": "05b4accacd",
           "image": "/images/aqa_conflict_asia/l05_b3_diem_honor_guard_1957.jpg",
@@ -6586,8 +6586,8 @@ export default {
           "question": "Why was Ngo Dinh Diem’s rule unpopular in South Vietnam?",
           "questionHeading": "Why was Ngo Dinh Diem’s rule unpopular in South Vietnam?",
           "para_ref": "[4.1–4.2]",
-          "text": "<p>Backed by one billion dollars in US financial aid and nine hundred US <strong>military advisers</strong>, Diem built an unpopular regime in South Vietnam’s capital, Saigon. His rule relied on rigged votes and arrests by his brother Ngo Dinh Nhu’s secret police.</p><p>Worse still, Diem gave top posts to fellow rich Catholics while curbing rites for the seventy per cent <strong>Buddhist</strong> majority. He also returned village farms from Viet Minh reforms to rich landlords, driving angry farmers into revolt.</p>",
-          "content": "<p>Backed by one billion dollars in US financial aid and nine hundred US <strong>military advisers</strong>, Diem built an unpopular regime in South Vietnam’s capital, Saigon. His rule relied on rigged votes and arrests by his brother Ngo Dinh Nhu’s secret police.</p><p>Worse still, Diem gave top posts to fellow rich Catholics while curbing rites for the seventy per cent <strong>Buddhist</strong> majority. He also returned village farms from Viet Minh reforms to rich landlords, driving angry farmers into revolt.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Supported by one billion dollars in US financial aid and nine hundred <strong>US military advisers</strong>, Diem built an unpopular regime in Saigon. His government relied on rigged votes, harsh censorship and brutal repression. His brother <strong>Ngo Dinh Nhu</strong> ran secret police who arrested and beat suspected opponents without fair trial.</p><p><span class=\"para-ref\">[4.2]</span> Religious favouritism deepened public anger across South Vietnam. Diem promoted fellow wealthy Catholics while banning traditional rites for the seventy per cent <strong>Buddhist</strong> majority. He also reversed Viet Minh land reforms, handing village farms back to rich landlords. Furious southern peasants began turning towards open armed revolt.</p>",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Supported by one billion dollars in US financial aid and nine hundred <strong>US military advisers</strong>, Diem built an unpopular regime in Saigon. His government relied on rigged votes, harsh censorship and brutal repression. His brother <strong>Ngo Dinh Nhu</strong> ran secret police who arrested and beat suspected opponents without fair trial.</p><p><span class=\"para-ref\">[4.2]</span> Religious favouritism deepened public anger across South Vietnam. Diem promoted fellow wealthy Catholics while banning traditional rites for the seventy per cent <strong>Buddhist</strong> majority. He also reversed Viet Minh land reforms, handing village farms back to rich landlords. Furious southern peasants began turning towards open armed revolt.</p>",
           "level_4": "US financial aid and military advisers propped up Diem’s unpopular regime in South Vietnam as landlords angered peasants.",
           "prose_hash": "32fed535bc"
         },
@@ -6601,8 +6601,8 @@ export default {
           "question": "Why did southern resistance grow into the Vietcong in 1960?",
           "questionHeading": "Why did southern resistance grow into the Vietcong in 1960?",
           "para_ref": "[5.1–5.2]",
-          "text": "<p>Diem’s police jailed thousands of critics under harsh laws, pushing survivors underground. In 1959, Hanoi quietly reopened mountain trails through Laos to send guns and southern veterans back home.</p><p>In December 1960, southern fighters formed the <strong>National Liberation Front (NLF)</strong>, called the <strong>Vietcong</strong> by Diem, marking the rise of a broad southern insurgency. Promising land reform and fair rules, the Vietcong soon controlled wide parts of the countryside at night.</p>",
-          "content": "<p>Diem’s police jailed thousands of critics under harsh laws, pushing survivors underground. In 1959, Hanoi quietly reopened mountain trails through Laos to send guns and southern veterans back home.</p><p>In December 1960, southern fighters formed the <strong>National Liberation Front (NLF)</strong>, called the <strong>Vietcong</strong> by Diem, marking the rise of a broad southern insurgency. Promising land reform and fair rules, the Vietcong soon controlled wide parts of the countryside at night.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Diem’s crackdown jailed thousands of political critics under harsh laws, pushing desperate survivors deep underground. In 1959, leaders in <strong>Hanoi</strong> quietly reopened rugged mountain trails through neighbouring <strong>Laos</strong>. Supply teams smuggled rifles, radios and experienced southern veterans back south to organise fresh armed resistance against Diem’s rule.</p><p><span class=\"para-ref\">[5.2]</span> In December 1960, southern rebels founded the <strong>National Liberation Front (NLF)</strong>, mocked by Diem as the <strong>Vietcong</strong>. Promising fair land reform and local justice, this rise of the Vietcong insurgency expanded rapidly across rural provinces. By nightfall, villagers across wide parts of the countryside obeyed Vietcong orders as civil war steadily widened.</p>",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Diem’s crackdown jailed thousands of political critics under harsh laws, pushing desperate survivors deep underground. In 1959, leaders in <strong>Hanoi</strong> quietly reopened rugged mountain trails through neighbouring <strong>Laos</strong>. Supply teams smuggled rifles, radios and experienced southern veterans back south to organise fresh armed resistance against Diem’s rule.</p><p><span class=\"para-ref\">[5.2]</span> In December 1960, southern rebels founded the <strong>National Liberation Front (NLF)</strong>, mocked by Diem as the <strong>Vietcong</strong>. Promising fair land reform and local justice, this rise of the Vietcong insurgency expanded rapidly across rural provinces. By nightfall, villagers across wide parts of the countryside obeyed Vietcong orders as civil war steadily widened.</p>",
           "level_4": "Diem’s police state sparked the rise of the Vietcong (National Liberation Front) in December 1960.",
           "prose_hash": "4fab13205a",
           "image": "/images/aqa_conflict_asia/l05_b5_nlf_vietcong_guerrillas.jpg",
@@ -6637,7 +6637,7 @@ export default {
               }
             ],
             "discussion_prompt": "Was the birth of the Vietcong mainly directed from North Vietnam or caused by Diem’s own misrule?",
-            "prose_hash": "a70639576ed8"
+            "prose_hash": "6dac9c6aba18"
           }
         }
       ],
@@ -6655,7 +6655,7 @@ export default {
           "trigger": "Giap hauled cannon onto hilltops to win the May 1954 Viet Minh victory at Dien Bien Phu.",
           "desc": "Giap hauled cannon onto hilltops to win the May 1954 Viet Minh victory at Dien Bien Phu.",
           "connective": "Initially",
-          "prose_hash": "d1abf58256",
+          "prose_hash": "30c679980d",
           "heading": "How did the Viet Minh beat France at Dien Bien Phu in 1954?"
         },
         {
@@ -6671,7 +6671,7 @@ export default {
           "trigger": "Geneva created a temporary division at the 17th parallel and promised 1956 votes.",
           "desc": "Geneva created a temporary division at the 17th parallel and promised 1956 votes.",
           "connective": "Consequently",
-          "prose_hash": "21bf888013",
+          "prose_hash": "18f86e7006",
           "heading": "What did the 1954 Geneva Accords agree for Vietnam?"
         },
         {
@@ -6687,7 +6687,7 @@ export default {
           "trigger": "Guided by Domino Theory, Eisenhower gave Diem US financial aid to cancel the 1956 vote.",
           "desc": "Guided by Domino Theory, Eisenhower gave Diem US financial aid to cancel the 1956 vote.",
           "connective": "Crucially",
-          "prose_hash": "05b4accacd",
+          "prose_hash": "5b082911b2",
           "heading": "Why did Eisenhower and Diem block the 1956 national vote?"
         },
         {
@@ -6703,7 +6703,7 @@ export default {
           "trigger": "US financial aid and military advisers propped up Diem’s unpopular regime in South Vietnam as landlords angered peasants.",
           "desc": "US financial aid and military advisers propped up Diem’s unpopular regime in South Vietnam as landlords angered peasants.",
           "connective": "Therefore",
-          "prose_hash": "32fed535bc",
+          "prose_hash": "ae0fc04642",
           "heading": "Why was Ngo Dinh Diem’s rule unpopular in South Vietnam?"
         },
         {
@@ -6719,7 +6719,7 @@ export default {
           "trigger": "Diem’s police state sparked the rise of the Vietcong (National Liberation Front) in December 1960.",
           "desc": "Diem’s police state sparked the rise of the Vietcong (National Liberation Front) in December 1960.",
           "connective": "Ultimately",
-          "prose_hash": "4fab13205a",
+          "prose_hash": "4c5dc1f451",
           "heading": "Why did southern resistance grow into the Vietcong in 1960?"
         }
       ],
@@ -6738,7 +6738,7 @@ export default {
             "desc": "Giap hauled cannon onto hilltops to win the May 1954 Viet Minh victory at Dien Bien Phu.",
             "connective": "Initially",
             "question": "How did the Viet Minh beat France at Dien Bien Phu in 1954?",
-            "prose_hash": "d1abf58256"
+            "prose_hash": "30c679980d"
           },
           {
             "step": 2,
@@ -6751,7 +6751,7 @@ export default {
             "desc": "Geneva created a temporary division at the 17th parallel and promised 1956 votes.",
             "connective": "Consequently",
             "question": "What did the 1954 Geneva Accords agree for Vietnam?",
-            "prose_hash": "21bf888013"
+            "prose_hash": "18f86e7006"
           },
           {
             "step": 3,
@@ -6764,7 +6764,7 @@ export default {
             "desc": "Guided by Domino Theory, Eisenhower gave Diem US financial aid to cancel the 1956 vote.",
             "connective": "Crucially",
             "question": "Why did Eisenhower and Diem block the 1956 national vote?",
-            "prose_hash": "05b4accacd"
+            "prose_hash": "5b082911b2"
           },
           {
             "step": 4,
@@ -6777,7 +6777,7 @@ export default {
             "desc": "US financial aid and military advisers propped up Diem’s unpopular regime in South Vietnam as landlords angered peasants.",
             "connective": "Therefore",
             "question": "Why was Ngo Dinh Diem’s rule unpopular in South Vietnam?",
-            "prose_hash": "32fed535bc"
+            "prose_hash": "ae0fc04642"
           },
           {
             "step": 5,
@@ -6790,7 +6790,7 @@ export default {
             "desc": "Diem’s police state sparked the rise of the Vietcong (National Liberation Front) in December 1960.",
             "connective": "Ultimately",
             "question": "Why did southern resistance grow into the Vietcong in 1960?",
-            "prose_hash": "4fab13205a"
+            "prose_hash": "4c5dc1f451"
           }
         ]
       },
@@ -8024,8 +8024,8 @@ export default {
           "question": "Why did Kennedy expand US advisers and Strategic Hamlets?",
           "questionHeading": "Why did Kennedy expand US advisers and Strategic Hamlets?",
           "para_ref": "[1.1–1.2]",
-          "text": "<p>Young Cold War president <strong>John F. Kennedy</strong> feared looking weak after clashes over Berlin and Cuba. He ordered a steep <strong>expansion of US advisers</strong> in South Vietnam from 900 to <strong>16,000</strong>, sending choppers and Green Berets without calling it war.</p><p>In 1962, Kennedy backed the <strong>Strategic Hamlet Program</strong>, forcing farmers into fenced, barbed-wire camps away from Vietcong patrols. Tearing families away from sacred village graves angered peasants and drove more recruits straight into NLF ranks.</p>",
-          "content": "<p>Young Cold War president <strong>John F. Kennedy</strong> feared looking weak after clashes over Berlin and Cuba. He ordered a steep <strong>expansion of US advisers</strong> in South Vietnam from 900 to <strong>16,000</strong>, sending choppers and Green Berets without calling it war.</p><p>In 1962, Kennedy backed the <strong>Strategic Hamlet Program</strong>, forcing farmers into fenced, barbed-wire camps away from Vietcong patrols. Tearing families away from sacred village graves angered peasants and drove more recruits straight into NLF ranks.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> Young Cold War president <strong>John F. Kennedy</strong> feared looking weak after tense stand-offs over Berlin and Cuba. He ordered a steep expansion of <strong>US military advisers</strong> in South Vietnam, raising numbers from 900 to <strong>16,000</strong> by 1963. American crews flew helicopters and trained South Vietnamese units without declaring war. Kennedy vowed no more Asian nations would fall.</p><p><span class=\"para-ref\">[1.2]</span> In 1962, Kennedy backed the <strong>Strategic Hamlet Program</strong> to isolate Vietcong insurgents from rural villagers. Troops forced farming families into fenced, barbed-wire camps watched by Saigon guards, far from rebel patrols. Tearing peasants from ancestral village graves provoked fierce resentment and pushed fresh recruits into NLF ranks.</p>",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> Young Cold War president <strong>John F. Kennedy</strong> feared looking weak after tense stand-offs over Berlin and Cuba. He ordered a steep expansion of <strong>US military advisers</strong> in South Vietnam, raising numbers from 900 to <strong>16,000</strong> by 1963. American crews flew helicopters and trained South Vietnamese units without declaring war. Kennedy vowed no more Asian nations would fall.</p><p><span class=\"para-ref\">[1.2]</span> In 1962, Kennedy backed the <strong>Strategic Hamlet Program</strong> to isolate Vietcong insurgents from rural villagers. Troops forced farming families into fenced, barbed-wire camps watched by Saigon guards, far from rebel patrols. Tearing peasants from ancestral village graves provoked fierce resentment and pushed fresh recruits into NLF ranks.</p>",
           "level_4": "Kennedy led a 16,000-strong expansion of US advisers while Strategic Hamlets angered villagers.",
           "prose_hash": "2edfa5e64e"
         },
@@ -8039,8 +8039,8 @@ export default {
           "question": "How did the 1963 Buddhist Crisis lead to Diem’s overthrow?",
           "questionHeading": "How did the 1963 Buddhist Crisis lead to Diem’s overthrow?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p>In May 1963, Diem’s troops fired on unarmed Buddhists in Hue during the <strong>1963 Buddhist Crisis</strong>. Weeks later, elderly monk <strong>Thich Quang Duc</strong> burned himself to death in Saigon while news cameras rolled, shocking US voters.</p><p>After Diem’s police smashed temples, Washington sent <strong>Cable 243</strong> backing army plotters if Diem kept his harsh brother Nhu. On <strong>2 November 1963</strong>, Saigon generals carried out <strong>Diem’s overthrow</strong> and killed both brothers, sparking endless coups weeks before Kennedy died.</p>",
-          "content": "<p>In May 1963, Diem’s troops fired on unarmed Buddhists in Hue during the <strong>1963 Buddhist Crisis</strong>. Weeks later, elderly monk <strong>Thich Quang Duc</strong> burned himself to death in Saigon while news cameras rolled, shocking US voters.</p><p>After Diem’s police smashed temples, Washington sent <strong>Cable 243</strong> backing army plotters if Diem kept his harsh brother Nhu. On <strong>2 November 1963</strong>, Saigon generals carried out <strong>Diem’s overthrow</strong> and killed both brothers, sparking endless coups weeks before Kennedy died.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> Anger exploded in May 1963 when Diem’s troops shot unarmed Buddhists protesting in Hue. During this <strong>1963 Buddhist Crisis</strong>, elderly monk <strong>Thich Quang Duc</strong> burned himself to death on a crowded Saigon street. News cameras filmed the horrifying protest and shocked voters across the United States.</p><p><span class=\"para-ref\">[2.2]</span> After Diem’s police smashed sacred pagodas, Washington sent secret telegram <strong>Cable 243</strong> to Saigon generals. It signalled US approval for army plotters if Diem refused to remove his harsh brother Nhu. On <strong>2 November 1963</strong>, plotters mounted Diem’s overthrow and killed both brothers, triggering unstable coups weeks before Kennedy died.</p>",
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Anger exploded in May 1963 when Diem’s troops shot unarmed Buddhists protesting in Hue. During this <strong>1963 Buddhist Crisis</strong>, elderly monk <strong>Thich Quang Duc</strong> burned himself to death on a crowded Saigon street. News cameras filmed the horrifying protest and shocked voters across the United States.</p><p><span class=\"para-ref\">[2.2]</span> After Diem’s police smashed sacred pagodas, Washington sent secret telegram <strong>Cable 243</strong> to Saigon generals. It signalled US approval for army plotters if Diem refused to remove his harsh brother Nhu. On <strong>2 November 1963</strong>, plotters mounted Diem’s overthrow and killed both brothers, triggering unstable coups weeks before Kennedy died.</p>",
           "level_4": "The 1963 Buddhist Crisis brought US Cable 243 and Diem’s overthrow by generals in November 1963.",
           "prose_hash": "8863e3304f",
           "image": "/images/aqa_conflict_asia/l06_b2_buddhist_protest_1963.jpg",
@@ -8059,8 +8059,8 @@ export default {
           "question": "What happened in the Gulf of Tonkin in August 1964?",
           "questionHeading": "What happened in the Gulf of Tonkin in August 1964?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p>Taking office after Kennedy’s death, President <strong>Lyndon B. Johnson</strong> vowed he would not lose Vietnam. On 2 August 1964, North Vietnamese torpedo boats fired on US destroyer <strong>USS Maddox</strong> as it backed secret coastal raids in the <strong>Gulf of Tonkin</strong>.</p><p>Two nights later in storms, sonar crews reported a second strike that secret files later proved <strong>never took place</strong>. Even with doubts on board, Johnson told Congress the US Navy faced clear open-sea attack.</p>",
-          "content": "<p>Taking office after Kennedy’s death, President <strong>Lyndon B. Johnson</strong> vowed he would not lose Vietnam. On 2 August 1964, North Vietnamese torpedo boats fired on US destroyer <strong>USS Maddox</strong> as it backed secret coastal raids in the <strong>Gulf of Tonkin</strong>.</p><p>Two nights later in storms, sonar crews reported a second strike that secret files later proved <strong>never took place</strong>. Even with doubts on board, Johnson told Congress the US Navy faced clear open-sea attack.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Taking office after Kennedy’s murder, President <strong>Lyndon B. Johnson</strong> vowed he would not lose Vietnam. On 2 August 1964, North Vietnamese torpedo boats attacked US destroyer <strong>USS Maddox</strong> in the <strong>Gulf of Tonkin</strong>. The ship had been backing secret South Vietnamese coastal raids when carrier aircraft retaliated.</p><p><span class=\"para-ref\">[3.2]</span> Two stormy nights later, crews aboard <strong>USS Maddox</strong> and <strong>USS Turner Joy</strong> reported a second attack on radar and sonar. Declassified files later proved that this second strike never took place. Despite serious doubts among officers at sea, President Johnson told Congress that North Vietnam had launched deliberate open-sea aggression.</p>",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Taking office after Kennedy’s murder, President <strong>Lyndon B. Johnson</strong> vowed he would not lose Vietnam. On 2 August 1964, North Vietnamese torpedo boats attacked US destroyer <strong>USS Maddox</strong> in the <strong>Gulf of Tonkin</strong>. The ship had been backing secret South Vietnamese coastal raids when carrier aircraft retaliated.</p><p><span class=\"para-ref\">[3.2]</span> Two stormy nights later, crews aboard <strong>USS Maddox</strong> and <strong>USS Turner Joy</strong> reported a second attack on radar and sonar. Declassified files later proved that this second strike never took place. Despite serious doubts among officers at sea, President Johnson told Congress that North Vietnam had launched deliberate open-sea aggression.</p>",
           "level_4": "An unverified August 1964 radar clash in the Gulf of Tonkin gave Johnson reason to escalate.",
           "prose_hash": "840db68b6c",
           "concept_widget": {
@@ -8095,7 +8095,7 @@ export default {
             ],
             "discussion_prompt": "Did Washington slide into Vietnam step by step, or did LBJ deliberately cross the line in 1964–1965?",
             "placement": "stage",
-            "prose_hash": "840db68b6cdc"
+            "prose_hash": "322fab73fa63"
           }
         },
         {
@@ -8108,8 +8108,8 @@ export default {
           "question": "Why was the 1964 Gulf of Tonkin Resolution a turning point?",
           "questionHeading": "Why was the 1964 Gulf of Tonkin Resolution a turning point?",
           "para_ref": "[4.1–4.2]",
-          "text": "<p>Running against hawk Barry Goldwater in 1964, Johnson asked Congress for broad war powers to show strength. On <strong>7 August 1964</strong>, the House backed the <strong>Gulf of Tonkin Resolution</strong> unanimously and the Senate passed it 88 to 2.</p><p>The law let the President take “<strong>all necessary measures</strong> to repel any armed attack… and prevent further aggression”. Without formally declaring war, Johnson held a blank cheque to widen US fighting.</p>",
-          "content": "<p>Running against hawk Barry Goldwater in 1964, Johnson asked Congress for broad war powers to show strength. On <strong>7 August 1964</strong>, the House backed the <strong>Gulf of Tonkin Resolution</strong> unanimously and the Senate passed it 88 to 2.</p><p>The law let the President take “<strong>all necessary measures</strong> to repel any armed attack… and prevent further aggression”. Without formally declaring war, Johnson held a blank cheque to widen US fighting.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Fighting hawkish rival Barry Goldwater in the 1964 election, Johnson sought broad war powers to project strength. On <strong>7 August 1964</strong>, Congress passed the <strong>Gulf of Tonkin Resolution</strong> after barely any debate in Washington. The House backed it unanimously, while the Senate approved the measure by 88 votes to 2.</p><p><span class=\"para-ref\">[4.2]</span> The resolution empowered the President to take “<strong>all necessary measures</strong> to repel any armed attack” and prevent further aggression. Congress never formally declared war against North Vietnam. Instead, lawmakers handed Johnson a sweeping blank cheque to widen air strikes and deploy massive combat armies whenever he chose.</p>",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Fighting hawkish rival Barry Goldwater in the 1964 election, Johnson sought broad war powers to project strength. On <strong>7 August 1964</strong>, Congress passed the <strong>Gulf of Tonkin Resolution</strong> after barely any debate in Washington. The House backed it unanimously, while the Senate approved the measure by 88 votes to 2.</p><p><span class=\"para-ref\">[4.2]</span> The resolution empowered the President to take “<strong>all necessary measures</strong> to repel any armed attack” and prevent further aggression. Congress never formally declared war against North Vietnam. Instead, lawmakers handed Johnson a sweeping blank cheque to widen air strikes and deploy massive combat armies whenever he chose.</p>",
           "level_4": "Passed 88–2 in the Senate, the 1964 Gulf of Tonkin Resolution gave LBJ blank-cheque war powers.",
           "prose_hash": "aa02f4cf2a",
           "image": "/images/aqa_conflict_asia/l06_b4_lbj_tonkin_resolution_1964.jpg",
@@ -8127,8 +8127,8 @@ export default {
           "question": "How did US forces escalate sharply at Da Nang in March 1965?",
           "questionHeading": "How did US forces escalate sharply at Da Nang in March 1965?",
           "para_ref": "[5.1–5.2]",
-          "text": "<p>In February 1965, Vietcong sappers hit a US base at Pleiku as Saigon neared collapse. Johnson launched <strong>Operation Rolling Thunder</strong> in March 1965, beginning three and a half years of heavy air raids over North Vietnam.</p><p>Days later on <strong>8 March 1965</strong>, the landing of 3,500 US combat <strong>Marines</strong> at <strong>Da Nang</strong> turned advice into ground war. By year’s end 184,000 US troops were fighting, peaking at <strong>536,000</strong> in 1968.</p>",
-          "content": "<p>In February 1965, Vietcong sappers hit a US base at Pleiku as Saigon neared collapse. Johnson launched <strong>Operation Rolling Thunder</strong> in March 1965, beginning three and a half years of heavy air raids over North Vietnam.</p><p>Days later on <strong>8 March 1965</strong>, the landing of 3,500 US combat <strong>Marines</strong> at <strong>Da Nang</strong> turned advice into ground war. By year’s end 184,000 US troops were fighting, peaking at <strong>536,000</strong> in 1968.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> In February 1965, Vietcong sappers struck the US base at Pleiku as Saigon’s government tottered near collapse. Johnson responded in March 1965 with <strong>Operation Rolling Thunder</strong>, launching three and a half years of heavy bombing across North Vietnam. Jets hit bridges, railways and depots to force Hanoi to quit.</p><p><span class=\"para-ref\">[5.2]</span> Days later on <strong>8 March 1965</strong>, 3,500 US combat <strong>Marines</strong> waded ashore at <strong>Da Nang</strong> to guard airfields. Their landing transformed an advisory effort into a full American ground war. US troop levels surged to 184,000 by December 1965 and climbed relentlessly to a peak of 536,000 in 1968.</p>",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> In February 1965, Vietcong sappers struck the US base at Pleiku as Saigon’s government tottered near collapse. Johnson responded in March 1965 with <strong>Operation Rolling Thunder</strong>, launching three and a half years of heavy bombing across North Vietnam. Jets hit bridges, railways and depots to force Hanoi to quit.</p><p><span class=\"para-ref\">[5.2]</span> Days later on <strong>8 March 1965</strong>, 3,500 US combat <strong>Marines</strong> waded ashore at <strong>Da Nang</strong> to guard airfields. Their landing transformed an advisory effort into a full American ground war. US troop levels surged to 184,000 by December 1965 and climbed relentlessly to a peak of 536,000 in 1968.</p>",
           "level_4": "March 1965 began Operation Rolling Thunder and the landing of US combat Marines at Da Nang.",
           "prose_hash": "4d78f7d27b",
           "image": "/images/aqa_conflict_asia/l06_b5_marines_danang_1965.jpg",
@@ -8167,7 +8167,7 @@ export default {
               }
             ],
             "discussion_prompt": "Why did raising US troop numbers from 900 to 536,000 still fail to defeat the Vietcong by 1968?",
-            "prose_hash": "50cf8593cc23"
+            "prose_hash": "d8dd462d34d5"
           }
         }
       ],
@@ -8185,7 +8185,7 @@ export default {
           "trigger": "Kennedy led a 16,000-strong expansion of US advisers while Strategic Hamlets angered villagers.",
           "desc": "Kennedy led a 16,000-strong expansion of US advisers while Strategic Hamlets angered villagers.",
           "connective": "Initially",
-          "prose_hash": "2edfa5e64e",
+          "prose_hash": "5993cd6c48",
           "heading": "Why did Kennedy expand US advisers and Strategic Hamlets?"
         },
         {
@@ -8201,7 +8201,7 @@ export default {
           "trigger": "The 1963 Buddhist Crisis brought US Cable 243 and Diem’s overthrow by generals in November 1963.",
           "desc": "The 1963 Buddhist Crisis brought US Cable 243 and Diem’s overthrow by generals in November 1963.",
           "connective": "Consequently",
-          "prose_hash": "8863e3304f",
+          "prose_hash": "fefd722759",
           "heading": "How did the 1963 Buddhist Crisis lead to Diem’s overthrow?"
         },
         {
@@ -8217,7 +8217,7 @@ export default {
           "trigger": "An unverified August 1964 radar clash in the Gulf of Tonkin gave Johnson reason to escalate.",
           "desc": "An unverified August 1964 radar clash in the Gulf of Tonkin gave Johnson reason to escalate.",
           "connective": "Crucially",
-          "prose_hash": "840db68b6c",
+          "prose_hash": "322fab73fa",
           "heading": "What happened in the Gulf of Tonkin in August 1964?"
         },
         {
@@ -8233,7 +8233,7 @@ export default {
           "trigger": "Passed 88–2 in the Senate, the 1964 Gulf of Tonkin Resolution gave LBJ blank-cheque war powers.",
           "desc": "Passed 88–2 in the Senate, the 1964 Gulf of Tonkin Resolution gave LBJ blank-cheque war powers.",
           "connective": "Therefore",
-          "prose_hash": "aa02f4cf2a",
+          "prose_hash": "5a9a580d4f",
           "heading": "Why was the 1964 Gulf of Tonkin Resolution a turning point?"
         },
         {
@@ -8249,7 +8249,7 @@ export default {
           "trigger": "March 1965 began Operation Rolling Thunder and the landing of US combat Marines at Da Nang.",
           "desc": "March 1965 began Operation Rolling Thunder and the landing of US combat Marines at Da Nang.",
           "connective": "Ultimately",
-          "prose_hash": "4d78f7d27b",
+          "prose_hash": "3ce7666252",
           "heading": "How did US forces escalate sharply at Da Nang in March 1965?"
         }
       ],
@@ -8268,7 +8268,7 @@ export default {
             "desc": "Kennedy led a 16,000-strong expansion of US advisers while Strategic Hamlets angered villagers.",
             "connective": "Initially",
             "question": "Why did Kennedy expand US advisers and Strategic Hamlets?",
-            "prose_hash": "2edfa5e64e"
+            "prose_hash": "5993cd6c48"
           },
           {
             "step": 2,
@@ -8281,7 +8281,7 @@ export default {
             "desc": "The 1963 Buddhist Crisis brought US Cable 243 and Diem’s overthrow by generals in November 1963.",
             "connective": "Consequently",
             "question": "How did the 1963 Buddhist Crisis lead to Diem’s overthrow?",
-            "prose_hash": "8863e3304f"
+            "prose_hash": "fefd722759"
           },
           {
             "step": 3,
@@ -8294,7 +8294,7 @@ export default {
             "desc": "An unverified August 1964 radar clash in the Gulf of Tonkin gave Johnson reason to escalate.",
             "connective": "Crucially",
             "question": "What happened in the Gulf of Tonkin in August 1964?",
-            "prose_hash": "840db68b6c"
+            "prose_hash": "322fab73fa"
           },
           {
             "step": 4,
@@ -8307,7 +8307,7 @@ export default {
             "desc": "Passed 88–2 in the Senate, the 1964 Gulf of Tonkin Resolution gave LBJ blank-cheque war powers.",
             "connective": "Therefore",
             "question": "Why was the 1964 Gulf of Tonkin Resolution a turning point?",
-            "prose_hash": "aa02f4cf2a"
+            "prose_hash": "5a9a580d4f"
           },
           {
             "step": 5,
@@ -8320,7 +8320,7 @@ export default {
             "desc": "March 1965 began Operation Rolling Thunder and the landing of US combat Marines at Da Nang.",
             "connective": "Ultimately",
             "question": "How did US forces escalate sharply at Da Nang in March 1965?",
-            "prose_hash": "4d78f7d27b"
+            "prose_hash": "3ce7666252"
           }
         ]
       },
@@ -9559,8 +9559,8 @@ export default {
           "question": "How did Vietcong guerrillas use tunnels and booby traps?",
           "questionHeading": "How did Vietcong guerrillas use tunnels and booby traps?",
           "para_ref": "[1.1–1.2]",
-          "text": "<p>Outgunned by jets and choppers, the <strong>Vietcong</strong> fought a patient <strong>guerrilla war</strong>. Fighters wore everyday peasant black clothes, struck patrols swiftly at night, and melted back into fields before air strikes hit.</p><p>Hidden <strong>booby traps</strong> like sharp bamboo punji stakes maimed US patrols and bred constant fear. Outside Saigon, the deep <strong>Cu Chi tunnels</strong> held bunk rooms, workshops and clinics safe under narrow trapdoors.</p>",
-          "content": "<p>Outgunned by jets and choppers, the <strong>Vietcong</strong> fought a patient <strong>guerrilla war</strong>. Fighters wore everyday peasant black clothes, struck patrols swiftly at night, and melted back into fields before air strikes hit.</p><p>Hidden <strong>booby traps</strong> like sharp bamboo punji stakes maimed US patrols and bred constant fear. Outside Saigon, the deep <strong>Cu Chi tunnels</strong> held bunk rooms, workshops and clinics safe under narrow trapdoors.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> Outgunned by US jets and helicopters, the <strong>Vietcong</strong> relied on patient <strong>guerrilla tactics</strong> rather than pitched battles. Fighters wore everyday peasant black clothes without uniforms, blending easily into rural paddy fields. They launched swift hit-and-run ambushes at night and vanished quickly into dense jungle before air strikes arrived.</p><p><span class=\"para-ref\">[1.2]</span> Hidden <strong>booby traps</strong>, including sharpened bamboo punji stakes and tripwire grenades, maimed US patrols and eroded morale. Outside Saigon, guerrillas dug the sprawling <strong>Cu Chi tunnels</strong> deep beneath the earth. Behind tiny concealed trapdoors stood bunk rooms, workshops and clinics safe from bombs. Troops entering those shafts faced deadly darkness.</p>",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> Outgunned by US jets and helicopters, the <strong>Vietcong</strong> relied on patient <strong>guerrilla tactics</strong> rather than pitched battles. Fighters wore everyday peasant black clothes without uniforms, blending easily into rural paddy fields. They launched swift hit-and-run ambushes at night and vanished quickly into dense jungle before air strikes arrived.</p><p><span class=\"para-ref\">[1.2]</span> Hidden <strong>booby traps</strong>, including sharpened bamboo punji stakes and tripwire grenades, maimed US patrols and eroded morale. Outside Saigon, guerrillas dug the sprawling <strong>Cu Chi tunnels</strong> deep beneath the earth. Behind tiny concealed trapdoors stood bunk rooms, workshops and clinics safe from bombs. Troops entering those shafts faced deadly darkness.</p>",
           "level_4": "Vietcong guerrillas wore no uniforms and used booby traps and Cu Chi tunnels to dodge US firepower.",
           "prose_hash": "d9a08d55b1",
           "image": "/images/aqa_conflict_asia/l07_b1_cu_chi_tunnel_1967.jpg",
@@ -9578,8 +9578,8 @@ export default {
           "question": "Why could US bombs never close the Ho Chi Minh Trail?",
           "questionHeading": "Why could US bombs never close the Ho Chi Minh Trail?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p>Vietcong fighters obeyed strict rules of village respect, helping plant rice while targeting Saigon tax men. Ho Chi Minh called fighters fish in the sea of <strong>peasant support</strong>, gaining food, scouts and safe shelter.</p><p>Meanwhile, porters kept the <strong>Ho Chi Minh Trail</strong> flowing down mountain tracks in Laos and Cambodia. Pushing heavy Soviet guns and Chinese rice on tough <strong>bicycles</strong>, young crews repaired bombed roads every night under thick trees.</p>",
-          "content": "<p>Vietcong fighters obeyed strict rules of village respect, helping plant rice while targeting Saigon tax men. Ho Chi Minh called fighters fish in the sea of <strong>peasant support</strong>, gaining food, scouts and safe shelter.</p><p>Meanwhile, porters kept the <strong>Ho Chi Minh Trail</strong> flowing down mountain tracks in Laos and Cambodia. Pushing heavy Soviet guns and Chinese rice on tough <strong>bicycles</strong>, young crews repaired bombed roads every night under thick trees.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> Vietcong fighters obeyed strict codes of village respect, helping harvest rice while targeting hated Saigon tax collectors. Ho Chi Minh described guerrillas as fish swimming within a sea of <strong>peasant support</strong>. Sympathetic farmers provided vital food, local scouts, early warnings and safe hiding places against passing patrols.</p><p><span class=\"para-ref\">[2.2]</span> Beyond Vietnam’s border, porters sustained the <strong>Ho Chi Minh Trail</strong> across jungle tracks in Laos and Cambodia. Young crews pushed heavy Soviet guns and Chinese rice along narrow mountain routes on tough <strong>bicycles</strong>. Under dense forest cover, repair teams rebuilt bombed roads every night to keep southern units fed and armed.</p>",
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Vietcong fighters obeyed strict codes of village respect, helping harvest rice while targeting hated Saigon tax collectors. Ho Chi Minh described guerrillas as fish swimming within a sea of <strong>peasant support</strong>. Sympathetic farmers provided vital food, local scouts, early warnings and safe hiding places against passing patrols.</p><p><span class=\"para-ref\">[2.2]</span> Beyond Vietnam’s border, porters sustained the <strong>Ho Chi Minh Trail</strong> across jungle tracks in Laos and Cambodia. Young crews pushed heavy Soviet guns and Chinese rice along narrow mountain routes on tough <strong>bicycles</strong>. Under dense forest cover, repair teams rebuilt bombed roads every night to keep southern units fed and armed.</p>",
           "level_4": "Peasant support and bicycle convoys defied US bombs to keep the Ho Chi Minh Trail open.",
           "prose_hash": "6f2227062a",
           "image": "/images/aqa_conflict_asia/l07_b2_ho_chi_minh_trail_bicycles.jpg",
@@ -9598,8 +9598,8 @@ export default {
           "question": "Why did Search and Destroy anger South Vietnamese civilians?",
           "questionHeading": "Why did Search and Destroy anger South Vietnamese civilians?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p>US commander <strong>General William Westmoreland</strong> measured war gains through enemy <strong>body counts</strong>. Fleets of Huey choppers dropped troops onto suspected South Vietnamese hamlets in fast <strong>Search and Destroy</strong> sweeps.</p><p>Unable to tell friendly farmers from hidden guerrillas, anxious US units burned thatched huts with petrol lighters in <strong>Zippo raids</strong>. Around twenty-five thousand civilians died each year, driving grieving South Vietnamese villagers straight to the Vietcong.</p>",
-          "content": "<p>US commander <strong>General William Westmoreland</strong> measured war gains through enemy <strong>body counts</strong>. Fleets of Huey choppers dropped troops onto suspected South Vietnamese hamlets in fast <strong>Search and Destroy</strong> sweeps.</p><p>Unable to tell friendly farmers from hidden guerrillas, anxious US units burned thatched huts with petrol lighters in <strong>Zippo raids</strong>. Around twenty-five thousand civilians died each year, driving grieving South Vietnamese villagers straight to the Vietcong.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> US commander <strong>General William Westmoreland</strong> waged a war of attrition measured strictly through enemy body counts. Fleets of Huey helicopters dropped troops onto suspected South Vietnamese hamlets in aggressive <strong>Search and Destroy</strong> sweeps. Washington claimed these raids would clear rebels and win Vietnamese <strong>hearts and minds</strong>.</p><p><span class=\"para-ref\">[3.2]</span> In practice, anxious US soldiers struggled to tell friendly farmers from hidden guerrillas. Troops burned thatched huts using petrol lighters during devastating <strong>Zippo raids</strong> and torched stored family rice. Roughly twenty-five thousand innocent civilians died each year, driving grieving survivors straight towards the Vietcong, as every ruined hamlet deepened suspicion of US troops.</p>",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> US commander <strong>General William Westmoreland</strong> waged a war of attrition measured strictly through enemy body counts. Fleets of Huey helicopters dropped troops onto suspected South Vietnamese hamlets in aggressive <strong>Search and Destroy</strong> sweeps. Washington claimed these raids would clear rebels and win Vietnamese <strong>hearts and minds</strong>.</p><p><span class=\"para-ref\">[3.2]</span> In practice, anxious US soldiers struggled to tell friendly farmers from hidden guerrillas. Troops burned thatched huts using petrol lighters during devastating <strong>Zippo raids</strong> and torched stored family rice. Roughly twenty-five thousand innocent civilians died each year, driving grieving survivors straight towards the Vietcong, as every ruined hamlet deepened suspicion of US troops.</p>",
           "level_4": "Search and Destroy sweeps chased body counts but burned huts in Zippo raids, angering South Vietnamese civilians.",
           "prose_hash": "11be735c6b",
           "image": "/images/aqa_conflict_asia/l07_b3_huey_air_cavalry_1966.jpg",
@@ -9652,7 +9652,7 @@ export default {
             ],
             "discussion_prompt": "Why did superior American choppers, bombs and chemicals fail to win the war in Vietnam’s villages?",
             "placement": "stage",
-            "prose_hash": "11be735c6bf5"
+            "prose_hash": "8597098ddbcf"
           },
           "pair_bridge": "Wounded patrol soldier vs Westmoreland attrition boast"
         },
@@ -9666,8 +9666,8 @@ export default {
           "question": "Why did Rolling Thunder, napalm and Agent Orange fail?",
           "questionHeading": "Why did Rolling Thunder, napalm and Agent Orange fail?",
           "para_ref": "[4.1–4.2]",
-          "text": "<p>In <strong>Operation Rolling Thunder</strong> (1965–1968), US bombers dropped more explosive tonnage on Vietnam than Allies dropped in all of World War Two. Yet rural North Vietnam lacked big factories to wreck, and raids stiffened popular defiance.</p><p>Across southern forests, US aircraft used <strong>chemical weapons</strong>, dropping burning jelly called <strong>napalm</strong> and spraying twenty million gallons of toxic <strong>Agent Orange</strong> to strip leaves hiding fighters. Chemicals ruined crops and caused cancers without beating the NLF.</p>",
-          "content": "<p>In <strong>Operation Rolling Thunder</strong> (1965–1968), US bombers dropped more explosive tonnage on Vietnam than Allies dropped in all of World War Two. Yet rural North Vietnam lacked big factories to wreck, and raids stiffened popular defiance.</p><p>Across southern forests, US aircraft used <strong>chemical weapons</strong>, dropping burning jelly called <strong>napalm</strong> and spraying twenty million gallons of toxic <strong>Agent Orange</strong> to strip leaves hiding fighters. Chemicals ruined crops and caused cancers without beating the NLF.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> During <strong>Operation Rolling Thunder</strong> from 1965 to 1968, US bombers dropped immense explosive tonnage on North Vietnam. That payload exceeded every bomb Allied aircraft dropped throughout World War Two. Yet agricultural North Vietnam contained few big industrial factories, so relentless raids hardened public defiance rather than forcing Hanoi to surrender.</p><p><span class=\"para-ref\">[4.2]</span> Across southern jungles, US aircraft unleashed destructive <strong>chemical weapons</strong> to expose hidden guerrilla trails. Jets dropped clinging burning jelly called <strong>napalm</strong> and sprayed twenty million gallons of toxic <strong>Agent Orange</strong> to strip forest leaves. These poisons ruined farmland, caused severe cancers and failed to break NLF supply lines.</p>",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> During <strong>Operation Rolling Thunder</strong> from 1965 to 1968, US bombers dropped immense explosive tonnage on North Vietnam. That payload exceeded every bomb Allied aircraft dropped throughout World War Two. Yet agricultural North Vietnam contained few big industrial factories, so relentless raids hardened public defiance rather than forcing Hanoi to surrender.</p><p><span class=\"para-ref\">[4.2]</span> Across southern jungles, US aircraft unleashed destructive <strong>chemical weapons</strong> to expose hidden guerrilla trails. Jets dropped clinging burning jelly called <strong>napalm</strong> and sprayed twenty million gallons of toxic <strong>Agent Orange</strong> to strip forest leaves. These poisons ruined farmland, caused severe cancers and failed to break NLF supply lines.</p>",
           "level_4": "Operation Rolling Thunder plus chemical weapons like napalm and Agent Orange ruined crops without breaking NLF resistance.",
           "prose_hash": "1de8073516",
           "image": "/images/aqa_conflict_asia/l07_b4_agent_orange_c123.jpg",
@@ -9685,8 +9685,8 @@ export default {
           "question": "What does Dr Đặng Thùy Trâm’s diary show about wartime resolve?",
           "questionHeading": "What does Dr Đặng Thùy Trâm’s diary show about wartime resolve?",
           "para_ref": "[5.1–5.2]",
-          "text": "<p>Twenty-five-year-old Hanoi doctor <strong>Dr Đặng Thùy Trâm</strong> ran a hidden jungle clinic in Quang Ngai from 1968 until her death in 1970. Her story shows lived medical and civilian experience along the trail.</p><p>Operating by torchlight with scarce bandages as raids shook the earth, she kept a moving <strong>wartime field diary</strong>. Preserved after 1970 by a US translator, her notebooks show deep Vietnamese courage that bombs could never break.</p>",
-          "content": "<p>Twenty-five-year-old Hanoi doctor <strong>Dr Đặng Thùy Trâm</strong> ran a hidden jungle clinic in Quang Ngai from 1968 until her death in 1970. Her story shows lived medical and civilian experience along the trail.</p><p>Operating by torchlight with scarce bandages as raids shook the earth, she kept a moving <strong>wartime field diary</strong>. Preserved after 1970 by a US translator, her notebooks show deep Vietnamese courage that bombs could never break.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Lived medical and civilian experience along the trail reveals why American firepower could not break Vietnam. Twenty-five-year-old Hanoi doctor <strong>Dr Đặng Thùy Trâm</strong> ran a hidden jungle clinic in Quang Ngai from 1968 to 1970. She treated wounded fighters by torchlight with scarce bandages as raids shook the forest.</p><p><span class=\"para-ref\">[5.2]</span> Throughout those brutal years, she kept a moving <strong>wartime field diary</strong> recording grief, exhaustion and fierce duty. After her death in 1970, a US translator preserved her notebooks instead of burning them. Her pages record quiet Vietnamese courage that bombs never defeated. Readers still study this rare civilian voice.</p>",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Lived medical and civilian experience along the trail reveals why American firepower could not break Vietnam. Twenty-five-year-old Hanoi doctor <strong>Dr Đặng Thùy Trâm</strong> ran a hidden jungle clinic in Quang Ngai from 1968 to 1970. She treated wounded fighters by torchlight with scarce bandages as raids shook the forest.</p><p><span class=\"para-ref\">[5.2]</span> Throughout those brutal years, she kept a moving <strong>wartime field diary</strong> recording grief, exhaustion and fierce duty. After her death in 1970, a US translator preserved her notebooks instead of burning them. Her pages record quiet Vietnamese courage that bombs never defeated. Readers still study this rare civilian voice.</p>",
           "level_4": "Dr Đặng Thùy Trâm’s wartime field diary shows lived medical and civilian experience and unbroken resolve.",
           "prose_hash": "698fc289e7",
           "concept_widget": {
@@ -9712,7 +9712,7 @@ export default {
               }
             ],
             "discussion_prompt": "What could Dr Đặng Thùy Trâm’s wartime diary teach Westmoreland that body-count charts missed?",
-            "prose_hash": "e19f105bc924"
+            "prose_hash": "744b702d8059"
           }
         }
       ],
@@ -9730,7 +9730,7 @@ export default {
           "trigger": "Vietcong guerrillas wore no uniforms and used booby traps and Cu Chi tunnels to dodge US firepower.",
           "desc": "Vietcong guerrillas wore no uniforms and used booby traps and Cu Chi tunnels to dodge US firepower.",
           "connective": "Initially",
-          "prose_hash": "d9a08d55b1",
+          "prose_hash": "90c2bb28ad",
           "heading": "How did Vietcong guerrillas use tunnels and booby traps?"
         },
         {
@@ -9746,7 +9746,7 @@ export default {
           "trigger": "Peasant support and bicycle convoys defied US bombs to keep the Ho Chi Minh Trail open.",
           "desc": "Peasant support and bicycle convoys defied US bombs to keep the Ho Chi Minh Trail open.",
           "connective": "Consequently",
-          "prose_hash": "6f2227062a",
+          "prose_hash": "77c7f0bdff",
           "heading": "Why could US bombs never close the Ho Chi Minh Trail?"
         },
         {
@@ -9762,7 +9762,7 @@ export default {
           "trigger": "Search and Destroy sweeps chased body counts but burned huts in Zippo raids, angering South Vietnamese civilians.",
           "desc": "Search and Destroy sweeps chased body counts but burned huts in Zippo raids, angering South Vietnamese civilians.",
           "connective": "Crucially",
-          "prose_hash": "11be735c6b",
+          "prose_hash": "8597098ddb",
           "heading": "Why did Search and Destroy anger South Vietnamese civilians?"
         },
         {
@@ -9778,7 +9778,7 @@ export default {
           "trigger": "Operation Rolling Thunder plus chemical weapons like napalm and Agent Orange ruined crops without breaking NLF resistance.",
           "desc": "Operation Rolling Thunder plus chemical weapons like napalm and Agent Orange ruined crops without breaking NLF resistance.",
           "connective": "Therefore",
-          "prose_hash": "1de8073516",
+          "prose_hash": "c5f0bb529d",
           "heading": "Why did Rolling Thunder, napalm and Agent Orange fail?"
         },
         {
@@ -9794,7 +9794,7 @@ export default {
           "trigger": "Dr Đặng Thùy Trâm’s wartime field diary shows lived medical and civilian experience and unbroken resolve.",
           "desc": "Dr Đặng Thùy Trâm’s wartime field diary shows lived medical and civilian experience and unbroken resolve.",
           "connective": "Ultimately",
-          "prose_hash": "698fc289e7",
+          "prose_hash": "2b1053a6fa",
           "heading": "What does Dr Đặng Thùy Trâm’s diary show about wartime resolve?"
         }
       ],
@@ -9813,7 +9813,7 @@ export default {
             "desc": "Vietcong guerrillas wore no uniforms and used booby traps and Cu Chi tunnels to dodge US firepower.",
             "connective": "Initially",
             "question": "How did Vietcong guerrillas use tunnels and booby traps?",
-            "prose_hash": "d9a08d55b1"
+            "prose_hash": "90c2bb28ad"
           },
           {
             "step": 2,
@@ -9826,7 +9826,7 @@ export default {
             "desc": "Peasant support and bicycle convoys defied US bombs to keep the Ho Chi Minh Trail open.",
             "connective": "Consequently",
             "question": "Why could US bombs never close the Ho Chi Minh Trail?",
-            "prose_hash": "6f2227062a"
+            "prose_hash": "77c7f0bdff"
           },
           {
             "step": 3,
@@ -9839,7 +9839,7 @@ export default {
             "desc": "Search and Destroy sweeps chased body counts but burned huts in Zippo raids, angering South Vietnamese civilians.",
             "connective": "Crucially",
             "question": "Why did Search and Destroy anger South Vietnamese civilians?",
-            "prose_hash": "11be735c6b"
+            "prose_hash": "8597098ddb"
           },
           {
             "step": 4,
@@ -9852,7 +9852,7 @@ export default {
             "desc": "Operation Rolling Thunder plus chemical weapons like napalm and Agent Orange ruined crops without breaking NLF resistance.",
             "connective": "Therefore",
             "question": "Why did Rolling Thunder, napalm and Agent Orange fail?",
-            "prose_hash": "1de8073516"
+            "prose_hash": "c5f0bb529d"
           },
           {
             "step": 5,
@@ -9865,7 +9865,7 @@ export default {
             "desc": "Dr Đặng Thùy Trâm’s wartime field diary shows lived medical and civilian experience and unbroken resolve.",
             "connective": "Ultimately",
             "question": "What does Dr Đặng Thùy Trâm’s diary show about wartime resolve?",
-            "prose_hash": "698fc289e7"
+            "prose_hash": "2b1053a6fa"
           }
         ]
       },
@@ -10190,12 +10190,12 @@ export default {
           "question": "Why did hidden booby traps like punji stakes damage US morale?",
           "q": "Why did hidden booby traps like punji stakes damage US morale?",
           "options": [
-            "They maimed patrols and bred constant fear",
+            "They maimed US patrols and eroded morale",
             "They shot down B-52 jets",
             "They flooded Da Nang docks",
             "They only worked in Hanoi"
           ],
-          "answer": "They maimed patrols and bred constant fear",
+          "answer": "They maimed US patrols and eroded morale",
           "a": "They maimed patrols and bred constant fear",
           "explanation": "Sharp bamboo punji stakes maimed patrolling troops and caused constant fear."
         },
@@ -10410,12 +10410,12 @@ export default {
           "question": "Why did napalm, Agent Orange and Zippo raids fail to beat the NLF?",
           "q": "Why did napalm, Agent Orange and Zippo raids fail to beat the NLF?",
           "options": [
-            "Chemicals ruined crops while Zippo raids pushed villagers to the NLF",
+            "Poisons ruined farmland and drove angry villagers towards the Vietcong",
             "Chemicals wrecked Da Nang airfield",
             "China invaded in 1966",
             "Napalm never burned jungle thatch"
           ],
-          "answer": "Chemicals ruined crops while Zippo raids pushed villagers to the NLF",
+          "answer": "Poisons ruined farmland and drove angry villagers towards the Vietcong",
           "a": "Chemicals ruined crops while Zippo raids pushed villagers to the NLF",
           "explanation": "High-tech devastation poisoned crops and angry villagers while NLF endurance held."
         },
@@ -11078,8 +11078,8 @@ export default {
           "question": "What happened when the Tet Offensive began in January 1968?",
           "questionHeading": "What happened when the Tet Offensive began in January 1968?",
           "para_ref": "[1.1–1.2]",
-          "text": "<p>US hopes vanished before dawn on <strong>31 January 1968</strong>. Breaking the lunar New Year truce, 70,000 Vietcong and North Vietnamese troops launched the <strong>Tet Offensive</strong> across over one hundred South Vietnamese towns and bases.</p><p>Nineteen fighters blasted into Saigon’s <strong>US Embassy</strong> yard on live television. Farther north in ancient <strong>Hue</strong>, communist troops held the old citadel for twenty-five brutal days and executed thousands before US Marines retook the ruins.</p>",
-          "content": "<p>US hopes vanished before dawn on <strong>31 January 1968</strong>. Breaking the lunar New Year truce, 70,000 Vietcong and North Vietnamese troops launched the <strong>Tet Offensive</strong> across over one hundred South Vietnamese towns and bases.</p><p>Nineteen fighters blasted into Saigon’s <strong>US Embassy</strong> yard on live television. Farther north in ancient <strong>Hue</strong>, communist troops held the old citadel for twenty-five brutal days and executed thousands before US Marines retook the ruins.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> Before dawn on <strong>31 January 1968</strong>, US optimism shattered across South Vietnam’s cities. Earlier, <strong>General Vo Nguyen Giap</strong> besieged remote <strong>Khe Sanh</strong> to draw American forces away from populated centres. Breaking the lunar New Year truce, 70,000 Vietcong and North Vietnamese troops attacked over one hundred towns and bases.</p><p><span class=\"para-ref\">[1.2]</span> This sudden <strong>Tet Offensive</strong> stunned Washington immediately. Nineteen fighters blasted into Saigon’s <strong>US Embassy</strong> compound while television cameras filmed fierce fighting live. Further north in ancient <strong>Hue</strong>, communist forces held the imperial citadel for twenty-five brutal days. They executed thousands before US Marines retook the ruined city.</p>",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> Before dawn on <strong>31 January 1968</strong>, US optimism shattered across South Vietnam’s cities. Earlier, <strong>General Vo Nguyen Giap</strong> besieged remote <strong>Khe Sanh</strong> to draw American forces away from populated centres. Breaking the lunar New Year truce, 70,000 Vietcong and North Vietnamese troops attacked over one hundred towns and bases.</p><p><span class=\"para-ref\">[1.2]</span> This sudden <strong>Tet Offensive</strong> stunned Washington immediately. Nineteen fighters blasted into Saigon’s <strong>US Embassy</strong> compound while television cameras filmed fierce fighting live. Further north in ancient <strong>Hue</strong>, communist forces held the imperial citadel for twenty-five brutal days. They executed thousands before US Marines retook the ruined city.</p>",
           "level_4": "On 31 January 1968 the Tet Offensive saw 70,000 fighters hit 100+ towns including Saigon’s US Embassy and Hue.",
           "prose_hash": "7f54dec2c8"
         },
@@ -11093,8 +11093,8 @@ export default {
           "question": "Why did the Tet Offensive shock the USA despite NLF losses?",
           "questionHeading": "Why did the Tet Offensive shock the USA despite NLF losses?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p>In combat terms, the <strong>Tet Offensive</strong> brought heavy <strong>Vietcong</strong> losses with no southern mass rising. Combined US and ARVN troops killed roughly <strong>40,000</strong> NLF fighters, forcing Hanoi’s army to carry future fights.</p><p>Yet inside the USA, live television shattered home-front trust. After Westmoreland had promised victory was near, seeing guerrillas inside Saigon’s US Embassy blew open a wide <strong>credibility gap</strong> between official boasts and bloody news film.</p>",
-          "content": "<p>In combat terms, the <strong>Tet Offensive</strong> brought heavy <strong>Vietcong</strong> losses with no southern mass rising. Combined US and ARVN troops killed roughly <strong>40,000</strong> NLF fighters, forcing Hanoi’s army to carry future fights.</p><p>Yet inside the USA, live television shattered home-front trust. After Westmoreland had promised victory was near, seeing guerrillas inside Saigon’s US Embassy blew open a wide <strong>credibility gap</strong> between official boasts and bloody news film.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> In combat terms, the <strong>Tet Offensive</strong> caused heavy <strong>Vietcong</strong> losses and failed to spark a southern mass rising. US and ARVN troops killed roughly 40,000 NLF fighters, leaving Hanoi’s regular army to shoulder future battles. Yet <strong>General Vo Nguyen Giap</strong> aimed for a deeper strategic objective beyond battlefield victory.</p><p><span class=\"para-ref\">[2.2]</span> His goal was breaking American political will rather than holding captured ground permanently. After Westmoreland had promised victory stood close, live footage of Saigon’s US Embassy shocked American living rooms. Evening news opened a wide <strong>credibility gap</strong> between optimistic official boasts and bloody battlefield film. Public support in the USA tumbled sharply.</p>",
+          "content": "<p><span class=\"para-ref\">[2.1]</span> In combat terms, the <strong>Tet Offensive</strong> caused heavy <strong>Vietcong</strong> losses and failed to spark a southern mass rising. US and ARVN troops killed roughly 40,000 NLF fighters, leaving Hanoi’s regular army to shoulder future battles. Yet <strong>General Vo Nguyen Giap</strong> aimed for a deeper strategic objective beyond battlefield victory.</p><p><span class=\"para-ref\">[2.2]</span> His goal was breaking American political will rather than holding captured ground permanently. After Westmoreland had promised victory stood close, live footage of Saigon’s US Embassy shocked American living rooms. Evening news opened a wide <strong>credibility gap</strong> between optimistic official boasts and bloody battlefield film. Public support in the USA tumbled sharply.</p>",
           "level_4": "Despite 40,000 heavy Vietcong losses, Tet Offensive TV scenes exposed a huge US credibility gap.",
           "prose_hash": "2589a32590",
           "image": "/images/aqa_conflict_asia/l08_s1_tet_saigon_embassy_1968.jpg",
@@ -11112,8 +11112,8 @@ export default {
           "question": "How did Walter Cronkite and 1968 pressure change Johnson’s rule?",
           "questionHeading": "How did Walter Cronkite and 1968 pressure change Johnson’s rule?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p>Visiting ruined Hue, trusted CBS TV anchor <strong>Walter Cronkite</strong> broadcast on 27 February 1968 that the war was “mired in stalemate”. Watching him, President Johnson sighed, “If I’ve lost Cronkite, I’ve lost Middle America.”</p><p>Facing anti-war rival Eugene McCarthy and Westmoreland asking for 206,000 more troops, Johnson spoke on <strong>31 March 1968</strong>. He announced the opening of peace talks, trimmed northern air raids, and gave his shock decision not to seek <strong>re-election</strong>.</p>",
-          "content": "<p>Visiting ruined Hue, trusted CBS TV anchor <strong>Walter Cronkite</strong> broadcast on 27 February 1968 that the war was “mired in stalemate”. Watching him, President Johnson sighed, “If I’ve lost Cronkite, I’ve lost Middle America.”</p><p>Facing anti-war rival Eugene McCarthy and Westmoreland asking for 206,000 more troops, Johnson spoke on <strong>31 March 1968</strong>. He announced the opening of peace talks, trimmed northern air raids, and gave his shock decision not to seek <strong>re-election</strong>.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> After visiting ruined Hue, trusted CBS anchor <strong>Walter Cronkite</strong> delivered a stark broadcast on 27 February 1968. He warned millions that the war seemed “mired in stalemate” and urged negotiated peace. Watching anxiously, President Johnson sighed, “If I’ve lost Cronkite, I’ve lost Middle America.”</p><p><span class=\"para-ref\">[3.2]</span> Pressure peaked when anti-war rival Eugene McCarthy stunned him in the New Hampshire primary and Westmoreland requested 206,000 more troops. On <strong>31 March 1968</strong>, Johnson shocked television viewers across America. He curbed northern bombing, announced the opening of <strong>peace talks</strong>, and announced his decision not to seek <strong>re-election</strong> in November, ending his presidency.</p>",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> After visiting ruined Hue, trusted CBS anchor <strong>Walter Cronkite</strong> delivered a stark broadcast on 27 February 1968. He warned millions that the war seemed “mired in stalemate” and urged negotiated peace. Watching anxiously, President Johnson sighed, “If I’ve lost Cronkite, I’ve lost Middle America.”</p><p><span class=\"para-ref\">[3.2]</span> Pressure peaked when anti-war rival Eugene McCarthy stunned him in the New Hampshire primary and Westmoreland requested 206,000 more troops. On <strong>31 March 1968</strong>, Johnson shocked television viewers across America. He curbed northern bombing, announced the opening of <strong>peace talks</strong>, and announced his decision not to seek <strong>re-election</strong> in November, ending his presidency.</p>",
           "level_4": "Walter Cronkite called a stalemate; Johnson’s March 1968 decision ended his re-election bid and started opening peace talks.",
           "prose_hash": "164f28b5f5",
           "image": "/images/aqa_conflict_asia/l08_b3_walter_cronkite_hue_1968.jpg",
@@ -11152,7 +11152,7 @@ export default {
             ],
             "discussion_prompt": "Did television lose the Vietnam War for Washington, or did it simply reveal realities officials tried to hide?",
             "placement": "stage",
-            "prose_hash": "164f28b5f528"
+            "prose_hash": "0fa13ec67e97"
           }
         },
         {
@@ -11165,8 +11165,8 @@ export default {
           "question": "What happened at the village of My Lai in March 1968?",
           "questionHeading": "What happened at the village of My Lai in March 1968?",
           "para_ref": "[4.1–4.2]",
-          "text": "<p>Just before Johnson’s speech, on <strong>16 March 1968</strong>, US Charlie Company entered the hamlet of <strong>My Lai</strong> expecting armed Vietcong units. Exhausted by hidden mines and told everyone inside was an enemy, troops found only women, elders and small children cooking breakfast.</p><p>Ordered forward by platoon chief <strong>Lieutenant William Calley</strong>, soldiers drove terrified families into drainage ditches. Troops shot roughly <strong>500 unarmed civilians</strong> dead without taking a single enemy shot in return.</p>",
-          "content": "<p>Just before Johnson’s speech, on <strong>16 March 1968</strong>, US Charlie Company entered the hamlet of <strong>My Lai</strong> expecting armed Vietcong units. Exhausted by hidden mines and told everyone inside was an enemy, troops found only women, elders and small children cooking breakfast.</p><p>Ordered forward by platoon chief <strong>Lieutenant William Calley</strong>, soldiers drove terrified families into drainage ditches. Troops shot roughly <strong>500 unarmed civilians</strong> dead without taking a single enemy shot in return.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Days before Johnson’s speech, US Charlie Company entered the hamlet of My Lai on <strong>16 March 1968</strong>. Exhausted by deadly mines and told every resident backed the Vietcong, soldiers braced for fierce combat. Instead, they encountered only women, elderly villagers and young children quietly cooking morning rice beside huts.</p><p><span class=\"para-ref\">[4.2]</span> What unfolded became the infamous <strong>My Lai Massacre</strong>. Ordered forward by platoon leader <strong>Lieutenant William Calley</strong>, troops herded terrified families into muddy drainage ditches. Soldiers shot roughly <strong>500 unarmed civilians</strong> dead without receiving a single enemy bullet in return. The slaughter lasted nearly four grim hours.</p>",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Days before Johnson’s speech, US Charlie Company entered the hamlet of My Lai on <strong>16 March 1968</strong>. Exhausted by deadly mines and told every resident backed the Vietcong, soldiers braced for fierce combat. Instead, they encountered only women, elderly villagers and young children quietly cooking morning rice beside huts.</p><p><span class=\"para-ref\">[4.2]</span> What unfolded became the infamous <strong>My Lai Massacre</strong>. Ordered forward by platoon leader <strong>Lieutenant William Calley</strong>, troops herded terrified families into muddy drainage ditches. Soldiers shot roughly <strong>500 unarmed civilians</strong> dead without receiving a single enemy bullet in return. The slaughter lasted nearly four grim hours.</p>",
           "level_4": "On 16 March 1968, Charlie Company under Lieutenant William Calley murdered 500 civilians at My Lai.",
           "prose_hash": "13ae773f41",
           "image": "/images/aqa_conflict_asia/l08_b4_lbj_withdrawal_1968.jpg",
@@ -11185,8 +11185,8 @@ export default {
           "question": "How did Hugh Thompson stop My Lai and how was it exposed?",
           "questionHeading": "How did Hugh Thompson stop My Lai and how was it exposed?",
           "para_ref": "[5.1–5.2]",
-          "text": "<p>Flying overhead at My Lai, US chopper pilot <strong>Warrant Officer Hugh Thompson</strong> saw ditches full of bodies. Setting his aircraft down between trapped villagers and US troops, Thompson ordered his gunner to shoot Americans if they fired on civilians, carrying out a brave <strong>rescue</strong> of ten survivors.</p><p>Senior officers hid the crime until soldier <strong>Ronald Ridenhour</strong> alerted Congress in 1969. Journalist <strong>Seymour Hersh</strong> broke the cover-up in November 1969’s exposure; Calley was later convicted, leaving US moral claims shattered.</p>",
-          "content": "<p>Flying overhead at My Lai, US chopper pilot <strong>Warrant Officer Hugh Thompson</strong> saw ditches full of bodies. Setting his aircraft down between trapped villagers and US troops, Thompson ordered his gunner to shoot Americans if they fired on civilians, carrying out a brave <strong>rescue</strong> of ten survivors.</p><p>Senior officers hid the crime until soldier <strong>Ronald Ridenhour</strong> alerted Congress in 1969. Journalist <strong>Seymour Hersh</strong> broke the cover-up in November 1969’s exposure; Calley was later convicted, leaving US moral claims shattered.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Flying overhead in a scout chopper, <strong>Warrant Officer Hugh Thompson</strong> spotted ditches crammed with bleeding bodies. Landing between trapped villagers and US troops, he ordered his gunner to shoot Americans who kept firing. His courageous <strong>rescue</strong> saved ten survivors from certain death during the My Lai Massacre.</p><p><span class=\"para-ref\">[5.2]</span> Senior Army officers covered up the massacre for over a year until veteran Ronald Ridenhour wrote to Congress in 1969. Journalist <strong>Seymour Hersh</strong> exposure revealed the cover-up publicly in November 1969. Calley was later convicted, yet the revelation shattered America’s moral claim to defend freedom in Vietnam and sparked fierce global anti-war outrage.</p>",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Flying overhead in a scout chopper, <strong>Warrant Officer Hugh Thompson</strong> spotted ditches crammed with bleeding bodies. Landing between trapped villagers and US troops, he ordered his gunner to shoot Americans who kept firing. His courageous <strong>rescue</strong> saved ten survivors from certain death during the My Lai Massacre.</p><p><span class=\"para-ref\">[5.2]</span> Senior Army officers covered up the massacre for over a year until veteran Ronald Ridenhour wrote to Congress in 1969. Journalist <strong>Seymour Hersh</strong> exposure revealed the cover-up publicly in November 1969. Calley was later convicted, yet the revelation shattered America’s moral claim to defend freedom in Vietnam and sparked fierce global anti-war outrage.</p>",
           "level_4": "Warrant Officer Hugh Thompson’s rescue saved survivors at My Lai before Ridenhour and Hersh’s 1969 exposure.",
           "prose_hash": "d789a650a5",
           "concept_widget": {
@@ -11217,7 +11217,7 @@ export default {
               }
             ],
             "discussion_prompt": "Why did My Lai shock Americans more deeply than bombing cities from 30,000 feet?",
-            "prose_hash": "9d0b2ec9ec27"
+            "prose_hash": "d39660107c12"
           },
           "pair_bridge": "Hugh Thompson rescue vs Peers Inquiry aerial proof"
         }
@@ -11236,7 +11236,7 @@ export default {
           "trigger": "On 31 January 1968 the Tet Offensive saw 70,000 fighters hit 100+ towns including Saigon’s US Embassy and Hue.",
           "desc": "On 31 January 1968 the Tet Offensive saw 70,000 fighters hit 100+ towns including Saigon’s US Embassy and Hue.",
           "connective": "Initially",
-          "prose_hash": "7f54dec2c8",
+          "prose_hash": "c2e7b0f6db",
           "heading": "What happened when the Tet Offensive began in January 1968?"
         },
         {
@@ -11252,7 +11252,7 @@ export default {
           "trigger": "Despite 40,000 heavy Vietcong losses, Tet Offensive TV scenes exposed a huge US credibility gap.",
           "desc": "Despite 40,000 heavy Vietcong losses, Tet Offensive TV scenes exposed a huge US credibility gap.",
           "connective": "Consequently",
-          "prose_hash": "2589a32590",
+          "prose_hash": "6d2f20b033",
           "heading": "Why did the Tet Offensive shock the USA despite NLF losses?"
         },
         {
@@ -11268,7 +11268,7 @@ export default {
           "trigger": "Walter Cronkite called a stalemate; Johnson’s March 1968 decision ended his re-election bid and started opening peace talks.",
           "desc": "Walter Cronkite called a stalemate; Johnson’s March 1968 decision ended his re-election bid and started opening peace talks.",
           "connective": "Crucially",
-          "prose_hash": "164f28b5f5",
+          "prose_hash": "0fa13ec67e",
           "heading": "How did Walter Cronkite and 1968 pressure change Johnson’s rule?"
         },
         {
@@ -11284,7 +11284,7 @@ export default {
           "trigger": "On 16 March 1968, Charlie Company under Lieutenant William Calley murdered 500 civilians at My Lai.",
           "desc": "On 16 March 1968, Charlie Company under Lieutenant William Calley murdered 500 civilians at My Lai.",
           "connective": "Therefore",
-          "prose_hash": "13ae773f41",
+          "prose_hash": "f468a0da0f",
           "heading": "What happened at the village of My Lai in March 1968?"
         },
         {
@@ -11300,7 +11300,7 @@ export default {
           "trigger": "Warrant Officer Hugh Thompson’s rescue saved survivors at My Lai before Ridenhour and Hersh’s 1969 exposure.",
           "desc": "Warrant Officer Hugh Thompson’s rescue saved survivors at My Lai before Ridenhour and Hersh’s 1969 exposure.",
           "connective": "Ultimately",
-          "prose_hash": "d789a650a5",
+          "prose_hash": "254067692e",
           "heading": "How did Hugh Thompson stop My Lai and how was it exposed?"
         }
       ],
@@ -11319,7 +11319,7 @@ export default {
             "desc": "On 31 January 1968 the Tet Offensive saw 70,000 fighters hit 100+ towns including Saigon’s US Embassy and Hue.",
             "connective": "Initially",
             "question": "What happened when the Tet Offensive began in January 1968?",
-            "prose_hash": "7f54dec2c8"
+            "prose_hash": "c2e7b0f6db"
           },
           {
             "step": 2,
@@ -11332,7 +11332,7 @@ export default {
             "desc": "Despite 40,000 heavy Vietcong losses, Tet Offensive TV scenes exposed a huge US credibility gap.",
             "connective": "Consequently",
             "question": "Why did the Tet Offensive shock the USA despite NLF losses?",
-            "prose_hash": "2589a32590"
+            "prose_hash": "6d2f20b033"
           },
           {
             "step": 3,
@@ -11345,7 +11345,7 @@ export default {
             "desc": "Walter Cronkite called a stalemate; Johnson’s March 1968 decision ended his re-election bid and started opening peace talks.",
             "connective": "Crucially",
             "question": "How did Walter Cronkite and 1968 pressure change Johnson’s rule?",
-            "prose_hash": "164f28b5f5"
+            "prose_hash": "0fa13ec67e"
           },
           {
             "step": 4,
@@ -11358,7 +11358,7 @@ export default {
             "desc": "On 16 March 1968, Charlie Company under Lieutenant William Calley murdered 500 civilians at My Lai.",
             "connective": "Therefore",
             "question": "What happened at the village of My Lai in March 1968?",
-            "prose_hash": "13ae773f41"
+            "prose_hash": "f468a0da0f"
           },
           {
             "step": 5,
@@ -11371,7 +11371,7 @@ export default {
             "desc": "Warrant Officer Hugh Thompson’s rescue saved survivors at My Lai before Ridenhour and Hersh’s 1969 exposure.",
             "connective": "Ultimately",
             "question": "How did Hugh Thompson stop My Lai and how was it exposed?",
-            "prose_hash": "d789a650a5"
+            "prose_hash": "254067692e"
           }
         ]
       },
@@ -11896,12 +11896,12 @@ export default {
           "question": "Why did Charlie Company soldiers attack families at My Lai?",
           "q": "Why did Charlie Company soldiers attack families at My Lai?",
           "options": [
-            "Exhausted by hidden mines and told everyone was an enemy",
+            "Exhausted by deadly mines and told every resident backed the Vietcong",
             "Armed Vietcong fired from huts",
             "Hanoi sent food traps",
             "Orders from Walter Cronkite"
           ],
-          "answer": "Exhausted by hidden mines and told everyone was an enemy",
+          "answer": "Exhausted by deadly mines and told every resident backed the Vietcong",
           "a": "Exhausted by hidden mines and told everyone was an enemy",
           "explanation": "Exhausted by hidden mines and told everyone was an enemy, troops fired."
         },
@@ -12597,8 +12597,8 @@ export default {
           "question": "What did Nixon and Kissinger mean by Peace with Honour?",
           "questionHeading": "What did Nixon and Kissinger mean by Peace with Honour?",
           "para_ref": "[1.1–1.2]",
-          "text": "<p>In November 1968, <strong>Richard Nixon</strong> won the presidency promising “Peace with Honour” in Vietnam. Aided by adviser <strong>Henry Kissinger</strong>, Nixon refused a sudden pullout that might hurt US Cold War standing.</p><p>Under the <strong>Nixon Doctrine</strong>, Asian allies would furnish their own foot soldiers while Washington sent cash, arms and air cover. Behind the scenes, Kissinger held secret Paris talks with North Vietnam’s Le Duc Tho.</p>",
-          "content": "<p>In November 1968, <strong>Richard Nixon</strong> won the presidency promising “Peace with Honour” in Vietnam. Aided by adviser <strong>Henry Kissinger</strong>, Nixon refused a sudden pullout that might hurt US Cold War standing.</p><p>Under the <strong>Nixon Doctrine</strong>, Asian allies would furnish their own foot soldiers while Washington sent cash, arms and air cover. Behind the scenes, Kissinger held secret Paris talks with North Vietnam’s Le Duc Tho.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> In November 1968, <strong>Richard Nixon</strong> won the presidency promising “Peace with Honour” in Vietnam. Aided by adviser <strong>Henry Kissinger</strong>, Nixon refused a sudden pullout that might damage American standing in the Cold War. Both leaders sought to leave South Vietnam secure without suffering a humiliating defeat.</p><p><span class=\"para-ref\">[1.2]</span> Under the <strong>Nixon Doctrine</strong>, Asian allies would furnish their own foot soldiers while Washington supplied cash, arms and air cover. Behind the scenes, Kissinger held secret Paris peace talks with North Vietnam’s senior envoy <strong>Le Duc Tho</strong>. Together, they hoped steady diplomatic pressure would end the fighting on acceptable terms.</p>",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> In November 1968, <strong>Richard Nixon</strong> won the presidency promising “Peace with Honour” in Vietnam. Aided by adviser <strong>Henry Kissinger</strong>, Nixon refused a sudden pullout that might damage American standing in the Cold War. Both leaders sought to leave South Vietnam secure without suffering a humiliating defeat.</p><p><span class=\"para-ref\">[1.2]</span> Under the <strong>Nixon Doctrine</strong>, Asian allies would furnish their own foot soldiers while Washington supplied cash, arms and air cover. Behind the scenes, Kissinger held secret Paris peace talks with North Vietnam’s senior envoy <strong>Le Duc Tho</strong>. Together, they hoped steady diplomatic pressure would end the fighting on acceptable terms.</p>",
           "level_4": "Nixon and Kissinger sought “Peace with Honour” by holding South Vietnam while pulling US troops.",
           "prose_hash": "3106b660a5",
           "image": "/images/aqa_conflict_asia/l09_b1_nixon_kissinger_strategy.jpg",
@@ -12617,8 +12617,8 @@ export default {
           "question": "How did Vietnamisation change US troop numbers and ARVN?",
           "questionHeading": "How did Vietnamisation change US troop numbers and ARVN?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p>Nixon and Kissinger launched their <strong>policy of Vietnamisation</strong>: steadily pulling US troops home while training South Vietnam’s army (<strong>ARVN</strong>) to fight alone. US troop levels fell sharply from 536,000 in 1968 to under 30,000 by late 1972.</p><p>Yet modern tanks, rifles and choppers could not cure ARVN’s corrupt officers, low pay and high desertion rates. Remaining US soldiers grew bitter and refused risky patrols since nobody wished to die last.</p>",
-          "content": "<p>Nixon and Kissinger launched their <strong>policy of Vietnamisation</strong>: steadily pulling US troops home while training South Vietnam’s army (<strong>ARVN</strong>) to fight alone. US troop levels fell sharply from 536,000 in 1968 to under 30,000 by late 1972.</p><p>Yet modern tanks, rifles and choppers could not cure ARVN’s corrupt officers, low pay and high desertion rates. Remaining US soldiers grew bitter and refused risky patrols since nobody wished to die last.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> Nixon and Kissinger launched their <strong>policy of Vietnamisation</strong>, pulling US troops home while training South Vietnam’s army (<strong>ARVN</strong>) to fight alone. US troop levels fell sharply from 536,000 in 1968 to under 30,000 by late 1972. Alongside this, the CIA-backed <strong>Phoenix Programme</strong> targeted suspected Vietcong agents inside southern villages.</p><p><span class=\"para-ref\">[2.2]</span> Yet modern tanks, rifles and choppers could not cure ARVN’s <strong>corrupt officers</strong>, low pay and high desertion rates. Many southern conscripts avoided harsh patrols and lacked the fierce resolve of Vietcong fighters. Remaining US soldiers grew bitter and refused risky missions. Nobody wished to die last in a fading war.</p>",
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Nixon and Kissinger launched their <strong>policy of Vietnamisation</strong>, pulling US troops home while training South Vietnam’s army (<strong>ARVN</strong>) to fight alone. US troop levels fell sharply from 536,000 in 1968 to under 30,000 by late 1972. Alongside this, the CIA-backed <strong>Phoenix Programme</strong> targeted suspected Vietcong agents inside southern villages.</p><p><span class=\"para-ref\">[2.2]</span> Yet modern tanks, rifles and choppers could not cure ARVN’s <strong>corrupt officers</strong>, low pay and high desertion rates. Many southern conscripts avoided harsh patrols and lacked the fierce resolve of Vietcong fighters. Remaining US soldiers grew bitter and refused risky missions. Nobody wished to die last in a fading war.</p>",
           "level_4": "The policy of Vietnamisation cut US troops under 30,000 by 1972 while leaving ARVN weaknesses intact.",
           "prose_hash": "6d1380238f",
           "image": "/images/aqa_conflict_asia/l09_b2_arvn_troops_vietnamisation.jpg",
@@ -12667,7 +12667,7 @@ export default {
             "continuity_anchor": "Even as ground troops went home, US bombs across Indochina grew fiercer until 1972.",
             "discussion_prompt": "Did Vietnamisation truly move towards peace, or merely shift casualties onto Vietnamese and Cambodians?",
             "placement": "stage",
-            "prose_hash": "6d1380238f85"
+            "prose_hash": "278f97a2f250"
           }
         },
         {
@@ -12680,8 +12680,8 @@ export default {
           "question": "Why did Nixon bomb Cambodia in secret from 1969?",
           "questionHeading": "Why did Nixon bomb Cambodia in secret from 1969?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p>Even as Nixon brought US troops home, he used secret bombing to scare Hanoi. Believing Vietcong bases hid inside neutral <strong>Cambodia</strong>, Nixon approved <strong>Operation Menu</strong> in March 1969, sending B-52 bombers across the border.</p><p>Officers faked flight logs so neither voters nor Congress knew 3,600 raids dropped 110,000 tons of bombs on Cambodian villages. Rather than sealing the border, bombing tore Cambodia apart and drove peasants towards Pol Pot’s brutal <strong>Khmer Rouge</strong>.</p>",
-          "content": "<p>Even as Nixon brought US troops home, he used secret bombing to scare Hanoi. Believing Vietcong bases hid inside neutral <strong>Cambodia</strong>, Nixon approved <strong>Operation Menu</strong> in March 1969, sending B-52 bombers across the border.</p><p>Officers faked flight logs so neither voters nor Congress knew 3,600 raids dropped 110,000 tons of bombs on Cambodian villages. Rather than sealing the border, bombing tore Cambodia apart and drove peasants towards Pol Pot’s brutal <strong>Khmer Rouge</strong>.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Even as Nixon brought US troops home, he ordered secret bombing to scare Hanoi and disrupt enemy supplies. Believing Vietcong bases hid inside neutral <strong>Cambodia</strong>, he approved <strong>Operation Menu</strong> in March 1969. Waves of B-52 bombers struck across the border to shatter communist shelters before ARVN fought alone.</p><p><span class=\"para-ref\">[3.2]</span> Officers faked flight logs so neither voters nor Congress learned about the secret raids. Altogether, 3,600 attacks dropped 110,000 tons of bombs across neutral Cambodian villages. Instead of sealing the border, heavy bombing devastated rural farms. Widespread anger drove frightened peasants straight towards Pol Pot’s brutal <strong>Khmer Rouge</strong> movement.</p>",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Even as Nixon brought US troops home, he ordered secret bombing to scare Hanoi and disrupt enemy supplies. Believing Vietcong bases hid inside neutral <strong>Cambodia</strong>, he approved <strong>Operation Menu</strong> in March 1969. Waves of B-52 bombers struck across the border to shatter communist shelters before ARVN fought alone.</p><p><span class=\"para-ref\">[3.2]</span> Officers faked flight logs so neither voters nor Congress learned about the secret raids. Altogether, 3,600 attacks dropped 110,000 tons of bombs across neutral Cambodian villages. Instead of sealing the border, heavy bombing devastated rural farms. Widespread anger drove frightened peasants straight towards Pol Pot’s brutal <strong>Khmer Rouge</strong> movement.</p>",
           "level_4": "Secret 1969 Operation Menu bombing hit Cambodia with 110,000 tons and strengthened the Khmer Rouge.",
           "prose_hash": "33e5dae19b"
         },
@@ -12695,8 +12695,8 @@ export default {
           "question": "Why did the 1970 Cambodia and 1971 Laos incursions fail?",
           "questionHeading": "Why did the 1970 Cambodia and 1971 Laos incursions fail?",
           "para_ref": "[4.1–4.2]",
-          "text": "<p>In April 1970, Nixon stunned TV viewers by sending US and ARVN troops into <strong>Cambodia</strong> to smash border camps. Furious strikes erupted at US colleges right away, ending in shootings at Kent State.</p><p>Next, <strong>expanding the war into Laos</strong>, South Vietnamese units staged the <strong>1971 Laos incursions</strong> (Operation Lam Son 719) to cut the Trail. Without US infantry beside them, ARVN divisions suffered heavy losses and fled in panic.</p>",
-          "content": "<p>In April 1970, Nixon stunned TV viewers by sending US and ARVN troops into <strong>Cambodia</strong> to smash border camps. Furious strikes erupted at US colleges right away, ending in shootings at Kent State.</p><p>Next, <strong>expanding the war into Laos</strong>, South Vietnamese units staged the <strong>1971 Laos incursions</strong> (Operation Lam Son 719) to cut the Trail. Without US infantry beside them, ARVN divisions suffered heavy losses and fled in panic.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> In April 1970, Nixon stunned TV viewers by sending US and ARVN troops into <strong>Cambodia</strong> to smash border camps. Those raids failed to seal the Ho Chi Minh Trail for long. Worse, news of the wider war sparked furious college strikes, ending in deadly shootings at <strong>Kent State</strong>.</p><p><span class=\"para-ref\">[4.2]</span> Next, <strong>expanding the war into Laos</strong>, southern units launched the <strong>1971 Laos incursions</strong>, codenamed Operation Lam Son 719. They aimed to sever the busy supply trail. Without US infantry beside them, ARVN divisions suffered heavy losses and fled in panic, proving ARVN remained fragile without American ground troops.</p>",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> In April 1970, Nixon stunned TV viewers by sending US and ARVN troops into <strong>Cambodia</strong> to smash border camps. Those raids failed to seal the Ho Chi Minh Trail for long. Worse, news of the wider war sparked furious college strikes, ending in deadly shootings at <strong>Kent State</strong>.</p><p><span class=\"para-ref\">[4.2]</span> Next, <strong>expanding the war into Laos</strong>, southern units launched the <strong>1971 Laos incursions</strong>, codenamed Operation Lam Son 719. They aimed to sever the busy supply trail. Without US infantry beside them, ARVN divisions suffered heavy losses and fled in panic, proving ARVN remained fragile without American ground troops.</p>",
           "level_4": "The 1970 Cambodia and 1971 Laos incursions failed as ARVN retreated in panic.",
           "prose_hash": "a8076d5221",
           "image": "/images/aqa_conflict_asia/l09_b4_b52_linebacker_1972.jpg",
@@ -12715,8 +12715,8 @@ export default {
           "question": "How did 1972 diplomacy and Linebacker bombing force talks?",
           "questionHeading": "How did 1972 diplomacy and Linebacker bombing force talks?",
           "para_ref": "[5.1–5.2]",
-          "text": "<p>Nixon practised <strong>Madman Theory</strong>, letting Hanoi wonder if he might strike with extreme force. In 1972, Nixon used the split between Beijing and Moscow via summit <strong>diplomacy with China</strong> and the <strong>USSR</strong>, pressing both backers to urge Hanoi to settle.</p><p>When Hanoi attacked south during the <strong>1972 Easter Offensive</strong>, Nixon hit back with heavy <strong>Operation Linebacker I</strong> air raids. After talks stalled again, eleven days of fierce <strong>Linebacker II</strong> Christmas Bombing struck Hanoi in December 1972 until envoys returned to Paris.</p>",
-          "content": "<p>Nixon practised <strong>Madman Theory</strong>, letting Hanoi wonder if he might strike with extreme force. In 1972, Nixon used the split between Beijing and Moscow via summit <strong>diplomacy with China</strong> and the <strong>USSR</strong>, pressing both backers to urge Hanoi to settle.</p><p>When Hanoi attacked south during the <strong>1972 Easter Offensive</strong>, Nixon hit back with heavy <strong>Operation Linebacker I</strong> air raids. After talks stalled again, eleven days of fierce <strong>Linebacker II</strong> Christmas Bombing struck Hanoi in December 1972 until envoys returned to Paris.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Nixon practised <strong>Madman Theory</strong>, making Hanoi wonder if he might strike with extreme force. Using <strong>détente</strong> and Ping-Pong Diplomacy, he advanced <strong>diplomacy with China</strong> by meeting Zhou Enlai and Mao Zedong in Beijing in February 1972. Separate Moscow talks with the USSR exploited the Beijing-Moscow split to urge peace.</p><p><span class=\"para-ref\">[5.2]</span> When Hanoi launched its <strong>1972 Easter Offensive</strong>, Nixon hit back with heavy <strong>Operation Linebacker I</strong> raids and mined northern harbours. After Paris talks stalled again, eleven days of fierce Linebacker II Christmas Bombing struck Hanoi in December 1972. Heavy damage to factories and railways drove exhausted envoys back to Paris.</p>",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Nixon practised <strong>Madman Theory</strong>, making Hanoi wonder if he might strike with extreme force. Using <strong>détente</strong> and Ping-Pong Diplomacy, he advanced <strong>diplomacy with China</strong> by meeting Zhou Enlai and Mao Zedong in Beijing in February 1972. Separate Moscow talks with the USSR exploited the Beijing-Moscow split to urge peace.</p><p><span class=\"para-ref\">[5.2]</span> When Hanoi launched its <strong>1972 Easter Offensive</strong>, Nixon hit back with heavy <strong>Operation Linebacker I</strong> raids and mined northern harbours. After Paris talks stalled again, eleven days of fierce Linebacker II Christmas Bombing struck Hanoi in December 1972. Heavy damage to factories and railways drove exhausted envoys back to Paris.</p>",
           "level_4": "Diplomacy with China and the USSR plus 1972 Christmas Bombing (Linebacker II) forced Hanoi back to Paris.",
           "prose_hash": "5737191926",
           "concept_widget": {
@@ -12765,7 +12765,7 @@ export default {
               }
             ],
             "discussion_prompt": "Did Linebacker bombing or Beijing/Moscow diplomacy do more to bring North Vietnam back to the Paris table?",
-            "prose_hash": "6bf54ca89701"
+            "prose_hash": "d4d0620747a5"
           }
         }
       ],
@@ -12783,7 +12783,7 @@ export default {
           "trigger": "Nixon and Kissinger sought “Peace with Honour” by holding South Vietnam while pulling US troops.",
           "desc": "Nixon and Kissinger sought “Peace with Honour” by holding South Vietnam while pulling US troops.",
           "connective": "Initially",
-          "prose_hash": "3106b660a5",
+          "prose_hash": "81d7300f50",
           "heading": "What did Nixon and Kissinger mean by Peace with Honour?"
         },
         {
@@ -12799,7 +12799,7 @@ export default {
           "trigger": "The policy of Vietnamisation cut US troops under 30,000 by 1972 while leaving ARVN weaknesses intact.",
           "desc": "The policy of Vietnamisation cut US troops under 30,000 by 1972 while leaving ARVN weaknesses intact.",
           "connective": "Consequently",
-          "prose_hash": "6d1380238f",
+          "prose_hash": "278f97a2f2",
           "heading": "How did Vietnamisation change US troop numbers and ARVN?"
         },
         {
@@ -12815,7 +12815,7 @@ export default {
           "trigger": "Secret 1969 Operation Menu bombing hit Cambodia with 110,000 tons and strengthened the Khmer Rouge.",
           "desc": "Secret 1969 Operation Menu bombing hit Cambodia with 110,000 tons and strengthened the Khmer Rouge.",
           "connective": "Crucially",
-          "prose_hash": "33e5dae19b",
+          "prose_hash": "b9c34a7a8d",
           "heading": "Why did Nixon bomb Cambodia in secret from 1969?"
         },
         {
@@ -12831,7 +12831,7 @@ export default {
           "trigger": "The 1970 Cambodia and 1971 Laos incursions failed as ARVN retreated in panic.",
           "desc": "The 1970 Cambodia and 1971 Laos incursions failed as ARVN retreated in panic.",
           "connective": "Therefore",
-          "prose_hash": "a8076d5221",
+          "prose_hash": "7ce1fb245e",
           "heading": "Why did the 1970 Cambodia and 1971 Laos incursions fail?"
         },
         {
@@ -12847,7 +12847,7 @@ export default {
           "trigger": "Diplomacy with China and the USSR plus 1972 Christmas Bombing (Linebacker II) forced Hanoi back to Paris.",
           "desc": "Diplomacy with China and the USSR plus 1972 Christmas Bombing (Linebacker II) forced Hanoi back to Paris.",
           "connective": "Ultimately",
-          "prose_hash": "5737191926",
+          "prose_hash": "fa56e739c8",
           "heading": "How did 1972 diplomacy and Linebacker bombing force talks?"
         }
       ],
@@ -12866,7 +12866,7 @@ export default {
             "desc": "Nixon and Kissinger sought “Peace with Honour” by holding South Vietnam while pulling US troops.",
             "connective": "Initially",
             "question": "What did Nixon and Kissinger mean by Peace with Honour?",
-            "prose_hash": "3106b660a5"
+            "prose_hash": "81d7300f50"
           },
           {
             "step": 2,
@@ -12879,7 +12879,7 @@ export default {
             "desc": "The policy of Vietnamisation cut US troops under 30,000 by 1972 while leaving ARVN weaknesses intact.",
             "connective": "Consequently",
             "question": "How did Vietnamisation change US troop numbers and ARVN?",
-            "prose_hash": "6d1380238f"
+            "prose_hash": "278f97a2f2"
           },
           {
             "step": 3,
@@ -12892,7 +12892,7 @@ export default {
             "desc": "Secret 1969 Operation Menu bombing hit Cambodia with 110,000 tons and strengthened the Khmer Rouge.",
             "connective": "Crucially",
             "question": "Why did Nixon bomb Cambodia in secret from 1969?",
-            "prose_hash": "33e5dae19b"
+            "prose_hash": "b9c34a7a8d"
           },
           {
             "step": 4,
@@ -12905,7 +12905,7 @@ export default {
             "desc": "The 1970 Cambodia and 1971 Laos incursions failed as ARVN retreated in panic.",
             "connective": "Therefore",
             "question": "Why did the 1970 Cambodia and 1971 Laos incursions fail?",
-            "prose_hash": "a8076d5221"
+            "prose_hash": "7ce1fb245e"
           },
           {
             "step": 5,
@@ -12918,7 +12918,7 @@ export default {
             "desc": "Diplomacy with China and the USSR plus 1972 Christmas Bombing (Linebacker II) forced Hanoi back to Paris.",
             "connective": "Ultimately",
             "question": "How did 1972 diplomacy and Linebacker bombing force talks?",
-            "prose_hash": "5737191926"
+            "prose_hash": "fa56e739c8"
           }
         ]
       },
@@ -14148,8 +14148,8 @@ export default {
           "question": "How did television and the Fulbright Hearings weaken war support?",
           "questionHeading": "How did television and the Fulbright Hearings weaken war support?",
           "para_ref": "[1.1–1.2]",
-          "text": "<p>Unlike World War Two, reporters in Vietnam faced no official censorship and rode choppers to film burning huts and wounded troops. Nightly <strong>television</strong> news turned Vietnam into a shocking <strong>living-room war</strong> inside family homes.</p><p>In Congress, top Senator <strong>J. William Fulbright</strong> aired televised <strong>Fulbright Hearings</strong> full of sharp criticism of official war boasts. Soon scarred veterans in <strong>Vietnam Veterans Against the War</strong> threw back medals on Capitol steps, shaking public trust further.</p>",
-          "content": "<p>Unlike World War Two, reporters in Vietnam faced no official censorship and rode choppers to film burning huts and wounded troops. Nightly <strong>television</strong> news turned Vietnam into a shocking <strong>living-room war</strong> inside family homes.</p><p>In Congress, top Senator <strong>J. William Fulbright</strong> aired televised <strong>Fulbright Hearings</strong> full of sharp criticism of official war boasts. Soon scarred veterans in <strong>Vietnam Veterans Against the War</strong> threw back medals on Capitol steps, shaking public trust further.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> Unlike World War Two, reporters in Vietnam faced no official censorship and rode choppers straight into battle zones. Nightly <strong>television</strong> news broadcast burning huts and wounded troops into family homes, creating America’s first <strong>Living Room War</strong>. Watching body bags every evening shattered official claims of easy victory.</p><p><span class=\"para-ref\">[1.2]</span> In Congress, Senator <strong>J. William Fulbright</strong> aired televised <strong>Fulbright Hearings</strong> filled with sharp criticism of government war boasts. Witness testimony exposed growing doubts among former generals and senior diplomats. Soon scarred troops in Vietnam Veterans Against the War threw back medals on Capitol steps, weakening public trust across Washington even further.</p>",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> Unlike World War Two, reporters in Vietnam faced no official censorship and rode choppers straight into battle zones. Nightly <strong>television</strong> news broadcast burning huts and wounded troops into family homes, creating America’s first <strong>Living Room War</strong>. Watching body bags every evening shattered official claims of easy victory.</p><p><span class=\"para-ref\">[1.2]</span> In Congress, Senator <strong>J. William Fulbright</strong> aired televised <strong>Fulbright Hearings</strong> filled with sharp criticism of government war boasts. Witness testimony exposed growing doubts among former generals and senior diplomats. Soon scarred troops in Vietnam Veterans Against the War threw back medals on Capitol steps, weakening public trust across Washington even further.</p>",
           "level_4": "Uncensored TV living-room war clips and sharp criticism from the Fulbright Hearings shook US public support.",
           "prose_hash": "eca5358a65",
           "image": "/images/aqa_conflict_asia/l10_b1_vvaw_veterans_protest_1971.jpg",
@@ -14167,8 +14167,8 @@ export default {
           "question": "Why did the US draft spark protest from students and Black youth?",
           "questionHeading": "Why did the US draft spark protest from students and Black youth?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p>Opposition to the war grew fierce over <strong>draft inequality</strong>. College rules let wealthier students skip the call-up, while working-class and <strong>Black youth</strong> fought and died at far higher rates. In 1967, champion boxer <strong>Muhammad Ali</strong> refused army call-up on moral grounds and lost his world crown.</p><p>Civil rights icon <strong>Martin Luther King Jr</strong> condemned spending billions on war instead of poor home towns. Student marches spread coast to coast as over 50,000 youths fled to Canada.</p>",
-          "content": "<p>Opposition to the war grew fierce over <strong>draft inequality</strong>. College rules let wealthier students skip the call-up, while working-class and <strong>Black youth</strong> fought and died at far higher rates. In 1967, champion boxer <strong>Muhammad Ali</strong> refused army call-up on moral grounds and lost his world crown.</p><p>Civil rights icon <strong>Martin Luther King Jr</strong> condemned spending billions on war instead of poor home towns. Student marches spread coast to coast as over 50,000 youths fled to Canada.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> Opposition to the war grew fierce over <strong>draft inequality</strong> and rising <strong>draft resistance</strong>. College deferments shielded wealthier students, while working-class and <strong>Black youth</strong> fought and died at far higher rates. In 1967, champion boxer Muhammad Ali refused army call-up on moral grounds, losing his world crown and boxing licence.</p><p><span class=\"para-ref\">[2.2]</span> Civil rights leader <strong>Martin Luther King Jr</strong> condemned spending billions on Vietnam instead of helping poor American towns. Large <strong>student marches</strong> spread coast to coast as angry crowds burned draft cards in public. Hoping to avoid military service altogether, over 50,000 young Americans fled across the northern border into Canada.</p>",
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Opposition to the war grew fierce over <strong>draft inequality</strong> and rising <strong>draft resistance</strong>. College deferments shielded wealthier students, while working-class and <strong>Black youth</strong> fought and died at far higher rates. In 1967, champion boxer Muhammad Ali refused army call-up on moral grounds, losing his world crown and boxing licence.</p><p><span class=\"para-ref\">[2.2]</span> Civil rights leader <strong>Martin Luther King Jr</strong> condemned spending billions on Vietnam instead of helping poor American towns. Large <strong>student marches</strong> spread coast to coast as angry crowds burned draft cards in public. Hoping to avoid military service altogether, over 50,000 young Americans fled across the northern border into Canada.</p>",
           "level_4": "Opposition to the war surged over draft inequality hitting Black youth and sparking Muhammad Ali and student protests.",
           "prose_hash": "135494f1a4",
           "image": "/images/aqa_conflict_asia/l10_b2_draft_lottery_protest_1967.jpg",
@@ -14186,8 +14186,8 @@ export default {
           "question": "What happened at Kent State University on 4 May 1970?",
           "questionHeading": "What happened at Kent State University on 4 May 1970?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p>Angered by Nixon’s April 1970 Cambodia raid, student strikes closed four hundred colleges across the USA. After protesters torched the training hut at Ohio’s <strong>Kent State University</strong>, the state governor deployed armed <strong>National Guard</strong> troops.</p><p>During tense noon protests on <strong>4 May 1970</strong>, Guardsmen turned and fired sixty-seven rifle rounds in thirteen seconds. The Kent State University <strong>shootings</strong> killed four unarmed students and wounded nine, shocking the entire country.</p>",
-          "content": "<p>Angered by Nixon’s April 1970 Cambodia raid, student strikes closed four hundred colleges across the USA. After protesters torched the training hut at Ohio’s <strong>Kent State University</strong>, the state governor deployed armed <strong>National Guard</strong> troops.</p><p>During tense noon protests on <strong>4 May 1970</strong>, Guardsmen turned and fired sixty-seven rifle rounds in thirteen seconds. The Kent State University <strong>shootings</strong> killed four unarmed students and wounded nine, shocking the entire country.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Angered by Nixon’s April 1970 Cambodia raid, student strikes closed four hundred colleges across the USA. After protesters torched the army training hut at Ohio’s <strong>Kent State University</strong>, the state governor deployed armed <strong>National Guard</strong> troops. Tense campus protests escalated quickly as frightened young soldiers faced shouting crowds.</p><p><span class=\"para-ref\">[3.2]</span> At noon on <strong>4 May 1970</strong>, Guardsmen suddenly turned and fired sixty-seven rifle rounds in thirteen seconds. The Kent State shootings left four unarmed students dead and nine wounded, shocking the whole country. Eleven days later, police shot dead two Black students at <strong>Jackson State</strong> College in Mississippi during fresh unrest.</p>",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Angered by Nixon’s April 1970 Cambodia raid, student strikes closed four hundred colleges across the USA. After protesters torched the army training hut at Ohio’s <strong>Kent State University</strong>, the state governor deployed armed <strong>National Guard</strong> troops. Tense campus protests escalated quickly as frightened young soldiers faced shouting crowds.</p><p><span class=\"para-ref\">[3.2]</span> At noon on <strong>4 May 1970</strong>, Guardsmen suddenly turned and fired sixty-seven rifle rounds in thirteen seconds. The Kent State shootings left four unarmed students dead and nine wounded, shocking the whole country. Eleven days later, police shot dead two Black students at <strong>Jackson State</strong> College in Mississippi during fresh unrest.</p>",
           "level_4": "On 4 May 1970 the Kent State University shootings by National Guardsmen killed four unarmed students.",
           "prose_hash": "264e8a8f40",
           "pair_bridge": "Hard-Hat worker rally vs May 4 student poster"
@@ -14202,8 +14202,8 @@ export default {
           "question": "Why did the 1971 Pentagon Papers shock US voters?",
           "questionHeading": "Why did the 1971 Pentagon Papers shock US voters?",
           "para_ref": "[4.1–4.2]",
-          "text": "<p>Trust cracked deeper in June 1971 when analyst <strong>Daniel Ellsberg</strong> leaked a secret forty-seven-volume history from the US Department of Defense to top papers. Called the <strong>Pentagon Papers</strong>, these files proved four presidents had secretly planned wider fighting while promising peace to voters.</p><p>Even though Nixon tried to block printing, the Supreme Court backed press freedom. Proven deceit over Tonkin and Diem led Congress to scrap the 1964 Gulf of Tonkin Resolution in 1971.</p>",
-          "content": "<p>Trust cracked deeper in June 1971 when analyst <strong>Daniel Ellsberg</strong> leaked a secret forty-seven-volume history from the US Department of Defense to top papers. Called the <strong>Pentagon Papers</strong>, these files proved four presidents had secretly planned wider fighting while promising peace to voters.</p><p>Even though Nixon tried to block printing, the Supreme Court backed press freedom. Proven deceit over Tonkin and Diem led Congress to scrap the 1964 Gulf of Tonkin Resolution in 1971.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Public trust cracked deeper in June 1971 when analyst <strong>Daniel Ellsberg</strong> leaked a secret forty-seven-volume study from the US Department of Defense. Newspapers printed the <strong>Pentagon Papers</strong>, proving four presidents had secretly planned wider fighting while promising peace to voters. American families learned their leaders had misled them for years.</p><p><span class=\"para-ref\">[4.2]</span> Nixon tried to halt publication in court, yet the <strong>Supreme Court</strong> ruled firmly in favour of press freedom. Exposed deceit over the Tonkin incident and Diem deeply angered lawmakers on both sides. Stripped of trust in presidents, Congress moved in 1971 to scrap the 1964 Gulf of Tonkin Resolution.</p>",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Public trust cracked deeper in June 1971 when analyst <strong>Daniel Ellsberg</strong> leaked a secret forty-seven-volume study from the US Department of Defense. Newspapers printed the <strong>Pentagon Papers</strong>, proving four presidents had secretly planned wider fighting while promising peace to voters. American families learned their leaders had misled them for years.</p><p><span class=\"para-ref\">[4.2]</span> Nixon tried to halt publication in court, yet the <strong>Supreme Court</strong> ruled firmly in favour of press freedom. Exposed deceit over the Tonkin incident and Diem deeply angered lawmakers on both sides. Stripped of trust in presidents, Congress moved in 1971 to scrap the 1964 Gulf of Tonkin Resolution.</p>",
           "level_4": "Daniel Ellsberg’s 1971 Pentagon Papers proved official deceit, leading Congress to cancel Tonkin.",
           "prose_hash": "bc4deb60c4",
           "image": "/images/aqa_conflict_asia/l10_b5_pentagon_papers_1971.jpg",
@@ -14233,7 +14233,7 @@ export default {
               }
             ],
             "discussion_prompt": "Did Kent State and the Pentagon Papers force Nixon out of Vietnam, or did protests take years to stop the war?",
-            "prose_hash": "bc4deb60c4d6"
+            "prose_hash": "af40b6310011"
           }
         },
         {
@@ -14246,8 +14246,8 @@ export default {
           "question": "How well did Nixon’s Silent Majority counter protests?",
           "questionHeading": "How well did Nixon’s Silent Majority counter protests?",
           "para_ref": "[5.1–5.2]",
-          "text": "<p>Not all voters cheered campus strikes. Many blue-collar families grew angry when small militant groups waved Vietcong flags or insulted returning drafted soldiers.</p><p>Speaking directly to his <strong>Silent Majority</strong> in November 1969, Nixon won heaps of backing—including New York <strong>Hard Hat</strong> workers who fought campus marchers in 1970. Nixon’s landslide 1972 re-election showed opposition to the war split Americans deeply without forcing instant surrender.</p>",
-          "content": "<p>Not all voters cheered campus strikes. Many blue-collar families grew angry when small militant groups waved Vietcong flags or insulted returning drafted soldiers.</p><p>Speaking directly to his <strong>Silent Majority</strong> in November 1969, Nixon won heaps of backing—including New York <strong>Hard Hat</strong> workers who fought campus marchers in 1970. Nixon’s landslide 1972 re-election showed opposition to the war split Americans deeply without forcing instant surrender.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Yet not every voter cheered anti-war campus strikes or loud street demonstrations. Many blue-collar families grew deeply angry when small militant groups waved <strong>Vietcong flags</strong> or insulted returning drafted US soldiers. Others dismissed student protesters as spoiled youths mocking ordinary troops who obeyed their country’s call.</p><p><span class=\"para-ref\">[5.2]</span> Speaking directly to his <strong>Silent Majority</strong> in November 1969, Nixon won strong backing from millions of ordinary voters tired of unrest. In New York, <strong>Hard Hat</strong> construction workers even clashed physically with anti-war marchers during May 1970. Nixon’s landslide 1972 re-election proved <strong>opposition to the war</strong> split America deeply without forcing instant surrender.</p>",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Yet not every voter cheered anti-war campus strikes or loud street demonstrations. Many blue-collar families grew deeply angry when small militant groups waved <strong>Vietcong flags</strong> or insulted returning drafted US soldiers. Others dismissed student protesters as spoiled youths mocking ordinary troops who obeyed their country’s call.</p><p><span class=\"para-ref\">[5.2]</span> Speaking directly to his <strong>Silent Majority</strong> in November 1969, Nixon won strong backing from millions of ordinary voters tired of unrest. In New York, <strong>Hard Hat</strong> construction workers even clashed physically with anti-war marchers during May 1970. Nixon’s landslide 1972 re-election proved <strong>opposition to the war</strong> split America deeply without forcing instant surrender.</p>",
           "level_4": "Nixon’s Silent Majority swept 1972, yet protests and media stopped Congress backing fresh war.",
           "prose_hash": "465a4e936e",
           "concept_widget": {
@@ -14278,7 +14278,7 @@ export default {
             ],
             "outcome": "Divided US politics forced steady troop drawdown while barring a total walkout until 1973.",
             "discussion_prompt": "Why could anti-war protesters lose the 1972 election yet still help win the battle to end US fighting?",
-            "prose_hash": "463358620e83"
+            "prose_hash": "ee0cc764602b"
           },
           "pair_bridge": "Kent State inquiry map vs Silent Majority telegrams"
         }
@@ -14297,7 +14297,7 @@ export default {
           "trigger": "Uncensored TV living-room war clips and sharp criticism from the Fulbright Hearings shook US public support.",
           "desc": "Uncensored TV living-room war clips and sharp criticism from the Fulbright Hearings shook US public support.",
           "connective": "Initially",
-          "prose_hash": "eca5358a65",
+          "prose_hash": "0706c9a90c",
           "heading": "How did television and the Fulbright Hearings weaken war support?"
         },
         {
@@ -14313,7 +14313,7 @@ export default {
           "trigger": "Opposition to the war surged over draft inequality hitting Black youth and sparking Muhammad Ali and student protests.",
           "desc": "Opposition to the war surged over draft inequality hitting Black youth and sparking Muhammad Ali and student protests.",
           "connective": "Consequently",
-          "prose_hash": "135494f1a4",
+          "prose_hash": "22b9c59491",
           "heading": "Why did the US draft spark protest from students and Black youth?"
         },
         {
@@ -14329,7 +14329,7 @@ export default {
           "trigger": "On 4 May 1970 the Kent State University shootings by National Guardsmen killed four unarmed students.",
           "desc": "On 4 May 1970 the Kent State University shootings by National Guardsmen killed four unarmed students.",
           "connective": "Crucially",
-          "prose_hash": "264e8a8f40",
+          "prose_hash": "0de1fba4be",
           "heading": "What happened at Kent State University on 4 May 1970?"
         },
         {
@@ -14345,7 +14345,7 @@ export default {
           "trigger": "Daniel Ellsberg’s 1971 Pentagon Papers proved official deceit, leading Congress to cancel Tonkin.",
           "desc": "Daniel Ellsberg’s 1971 Pentagon Papers proved official deceit, leading Congress to cancel Tonkin.",
           "connective": "Therefore",
-          "prose_hash": "bc4deb60c4",
+          "prose_hash": "af40b63100",
           "heading": "Why did the 1971 Pentagon Papers shock US voters?"
         },
         {
@@ -14361,7 +14361,7 @@ export default {
           "trigger": "Nixon’s Silent Majority swept 1972, yet protests and media stopped Congress backing fresh war.",
           "desc": "Nixon’s Silent Majority swept 1972, yet protests and media stopped Congress backing fresh war.",
           "connective": "Ultimately",
-          "prose_hash": "465a4e936e",
+          "prose_hash": "ed77a6c465",
           "heading": "How well did Nixon’s Silent Majority counter protests?"
         }
       ],
@@ -14380,7 +14380,7 @@ export default {
             "desc": "Uncensored TV living-room war clips and sharp criticism from the Fulbright Hearings shook US public support.",
             "connective": "Initially",
             "question": "How did television and the Fulbright Hearings weaken war support?",
-            "prose_hash": "eca5358a65"
+            "prose_hash": "0706c9a90c"
           },
           {
             "step": 2,
@@ -14393,7 +14393,7 @@ export default {
             "desc": "Opposition to the war surged over draft inequality hitting Black youth and sparking Muhammad Ali and student protests.",
             "connective": "Consequently",
             "question": "Why did the US draft spark protest from students and Black youth?",
-            "prose_hash": "135494f1a4"
+            "prose_hash": "22b9c59491"
           },
           {
             "step": 3,
@@ -14406,7 +14406,7 @@ export default {
             "desc": "On 4 May 1970 the Kent State University shootings by National Guardsmen killed four unarmed students.",
             "connective": "Crucially",
             "question": "What happened at Kent State University on 4 May 1970?",
-            "prose_hash": "264e8a8f40"
+            "prose_hash": "0de1fba4be"
           },
           {
             "step": 4,
@@ -14419,7 +14419,7 @@ export default {
             "desc": "Daniel Ellsberg’s 1971 Pentagon Papers proved official deceit, leading Congress to cancel Tonkin.",
             "connective": "Therefore",
             "question": "Why did the 1971 Pentagon Papers shock US voters?",
-            "prose_hash": "bc4deb60c4"
+            "prose_hash": "af40b63100"
           },
           {
             "step": 5,
@@ -14432,7 +14432,7 @@ export default {
             "desc": "Nixon’s Silent Majority swept 1972, yet protests and media stopped Congress backing fresh war.",
             "connective": "Ultimately",
             "question": "How well did Nixon’s Silent Majority counter protests?",
-            "prose_hash": "465a4e936e"
+            "prose_hash": "ed77a6c465"
           }
         ]
       },
@@ -15638,8 +15638,8 @@ export default {
           "question": "What did the 1973 Paris Peace Accords agree?",
           "questionHeading": "What did the 1973 Paris Peace Accords agree?",
           "para_ref": "[1.1–1.2]",
-          "text": "<p>After Linebacker II bombing, Henry Kissinger, Hanoi’s <strong>Le Duc Tho</strong>, and southern diplomat <strong>Nguyễn Thị Bình</strong> wrapped up the <strong>Paris Peace Accords</strong> on <strong>27 January 1973</strong>. Saigon chief Nguyen Van Thieu signed only after Nixon secretly promised renewed bombing if Hanoi broke truce.</p><p>The deal stopped US combat, pulled US troops home in sixty days, and freed US POWs. Critically, over 100,000 North Vietnamese soldiers stayed inside South Vietnam.</p>",
-          "content": "<p>After Linebacker II bombing, Henry Kissinger, Hanoi’s <strong>Le Duc Tho</strong>, and southern diplomat <strong>Nguyễn Thị Bình</strong> wrapped up the <strong>Paris Peace Accords</strong> on <strong>27 January 1973</strong>. Saigon chief Nguyen Van Thieu signed only after Nixon secretly promised renewed bombing if Hanoi broke truce.</p><p>The deal stopped US combat, pulled US troops home in sixty days, and freed US POWs. Critically, over 100,000 North Vietnamese soldiers stayed inside South Vietnam.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> After the Linebacker II bombing, Henry Kissinger negotiated secretly alongside Hanoi’s <strong>Le Duc Tho</strong>. Together with southern PRG diplomat <strong>Nguyễn Thị Bình</strong>, they signed the <strong>Paris Peace Accords</strong> on 27 January 1973. Saigon president Nguyen Van Thieu agreed only after Nixon secretly promised renewed American bombing if Hanoi broke the truce.</p><p><span class=\"para-ref\">[1.2]</span> The treaty halted direct US combat, gave America sixty days to withdraw, and promised the release of all US prisoners of war. Yet it left one dangerous flaw behind. Over <strong>100,000 North Vietnamese soldiers</strong> remained inside South Vietnam’s borders, ready to strike whenever American protection faded away.</p>",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> After the Linebacker II bombing, Henry Kissinger negotiated secretly alongside Hanoi’s <strong>Le Duc Tho</strong>. Together with southern PRG diplomat <strong>Nguyễn Thị Bình</strong>, they signed the <strong>Paris Peace Accords</strong> on 27 January 1973. Saigon president Nguyen Van Thieu agreed only after Nixon secretly promised renewed American bombing if Hanoi broke the truce.</p><p><span class=\"para-ref\">[1.2]</span> The treaty halted direct US combat, gave America sixty days to withdraw, and promised the release of all US prisoners of war. Yet it left one dangerous flaw behind. Over <strong>100,000 North Vietnamese soldiers</strong> remained inside South Vietnam’s borders, ready to strike whenever American protection faded away.</p>",
           "level_4": "Signed 27 Jan 1973 by Kissinger, Le Duc Tho and Nguyễn Thị Bình, the Accords left 100,000+ NVA inside the South.",
           "prose_hash": "23db4cc38c",
           "image": "/images/aqa_conflict_asia/l11_b1_paris_peace_talks_1973.jpg",
@@ -15657,8 +15657,8 @@ export default {
           "question": "How did direct US combat involvement end in March 1973?",
           "questionHeading": "How did direct US combat involvement end in March 1973?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p>Following the treaty, bases shut down and the full <strong>withdrawal of US forces</strong> finished on <strong>29 March 1973</strong> when the last combat units flew out of Saigon. Only a tiny Marine embassy guard remained.</p><p>Under <strong>Operation Homecoming</strong>, North Vietnam freed 591 US prisoners of war to cheering crowds on airport tarmacs. To most US families, Vietnam seemed finished—leaving <strong>ARVN</strong> completely alone.</p>",
-          "content": "<p>Following the treaty, bases shut down and the full <strong>withdrawal of US forces</strong> finished on <strong>29 March 1973</strong> when the last combat units flew out of Saigon. Only a tiny Marine embassy guard remained.</p><p>Under <strong>Operation Homecoming</strong>, North Vietnam freed 591 US prisoners of war to cheering crowds on airport tarmacs. To most US families, Vietnam seemed finished—leaving <strong>ARVN</strong> completely alone.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> Following the Paris treaty, American bases shut down quickly across the south. The final <strong>withdrawal of US forces</strong> finished on <strong>29 March 1973</strong>, when the last combat units boarded planes out of Saigon. Only a tiny squad of Marine guards stayed behind to protect the American embassy compound.</p><p><span class=\"para-ref\">[2.2]</span> Meanwhile, under <strong>Operation Homecoming</strong>, North Vietnam freed 591 US prisoners of war who returned to cheering crowds on airport tarmacs. Television showed joyful reunions after years of captivity and bitter national conflict. To most American families, Vietnam seemed finished at last, leaving <strong>ARVN</strong> completely alone to defend Saigon.</p>",
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Following the Paris treaty, American bases shut down quickly across the south. The final <strong>withdrawal of US forces</strong> finished on <strong>29 March 1973</strong>, when the last combat units boarded planes out of Saigon. Only a tiny squad of Marine guards stayed behind to protect the American embassy compound.</p><p><span class=\"para-ref\">[2.2]</span> Meanwhile, under <strong>Operation Homecoming</strong>, North Vietnam freed 591 US prisoners of war who returned to cheering crowds on airport tarmacs. Television showed joyful reunions after years of captivity and bitter national conflict. To most American families, Vietnam seemed finished at last, leaving <strong>ARVN</strong> completely alone to defend Saigon.</p>",
           "level_4": "The withdrawal of US forces ended on 29 March 1973 as Operation Homecoming freed 591 US prisoners of war.",
           "prose_hash": "c83bd0d272"
         },
@@ -15672,8 +15672,8 @@ export default {
           "question": "Why could the US not rescue South Vietnam in 1973–1975?",
           "questionHeading": "Why could the US not rescue South Vietnam in 1973–1975?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p>Any secret Nixon pledge to resume air strikes soon collapsed under the <strong>Watergate scandal</strong>. Disgraced by White House cover-ups, Nixon quit in August 1974 and <strong>Gerald Ford</strong> took office.</p><p>To prevent another blank-cheque war, Congress passed the <strong>1973 War Powers Act</strong> over Nixon’s veto, forcing a quick vote within sixty days of troop moves. Congress began <strong>cutting US aid</strong> to South Vietnam through 1975 too, starving ARVN of fuel, shells and chopper parts.</p>",
-          "content": "<p>Any secret Nixon pledge to resume air strikes soon collapsed under the <strong>Watergate scandal</strong>. Disgraced by White House cover-ups, Nixon quit in August 1974 and <strong>Gerald Ford</strong> took office.</p><p>To prevent another blank-cheque war, Congress passed the <strong>1973 War Powers Act</strong> over Nixon’s veto, forcing a quick vote within sixty days of troop moves. Congress began <strong>cutting US aid</strong> to South Vietnam through 1975 too, starving ARVN of fuel, shells and chopper parts.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Nixon’s secret pledge to resume bombing soon collapsed under the <strong>Watergate scandal</strong>. Disgraced by White House cover-ups, Nixon resigned in August 1974 and Vice President <strong>Gerald Ford</strong> took office. Lawmakers determined to prevent another blank-cheque war moved swiftly to limit presidential military power across Southeast Asia.</p><p><span class=\"para-ref\">[3.2]</span> Congress passed the <strong>Case-Church Amendment</strong> in 1973, banning fresh US combat or bombing across Indochina after 15 August. It also passed the <strong>1973 War Powers Act</strong> over Nixon’s veto, requiring approval within sixty days of troop moves. Through 1975, Congress kept cutting US aid, starving South Vietnam and ARVN of vital fuel, shells and spare parts.</p>",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Nixon’s secret pledge to resume bombing soon collapsed under the <strong>Watergate scandal</strong>. Disgraced by White House cover-ups, Nixon resigned in August 1974 and Vice President <strong>Gerald Ford</strong> took office. Lawmakers determined to prevent another blank-cheque war moved swiftly to limit presidential military power across Southeast Asia.</p><p><span class=\"para-ref\">[3.2]</span> Congress passed the <strong>Case-Church Amendment</strong> in 1973, banning fresh US combat or bombing across Indochina after 15 August. It also passed the <strong>1973 War Powers Act</strong> over Nixon’s veto, requiring approval within sixty days of troop moves. Through 1975, Congress kept cutting US aid, starving South Vietnam and ARVN of vital fuel, shells and spare parts.</p>",
           "level_4": "Watergate toppled Nixon while the 1973 War Powers Act began cutting US aid to South Vietnam.",
           "prose_hash": "1f3655a49e",
           "image": "/images/aqa_conflict_asia/l11_b3_us_troops_leaving_1973.jpg",
@@ -15691,8 +15691,8 @@ export default {
           "question": "Why did ARVN collapse inside eight weeks in spring 1975?",
           "questionHeading": "Why did ARVN collapse inside eight weeks in spring 1975?",
           "para_ref": "[4.1–4.2]",
-          "text": "<p>Testing Washington’s nerve after Nixon quit, North Vietnamese general Van Tien Dung seized Phuoc Long near Saigon in January 1975 without drawing a single US bomb. Seeing Washington would stay out, Hanoi launched its full <strong>1975 Spring Offensive</strong> in March.</p><p>Short of fuel and parts, ARVN officers fled and President Thieu ordered chaotic retreats. Northern tanks swept through Hue and Da Nang as troops and families poured southwards in panic.</p>",
-          "content": "<p>Testing Washington’s nerve after Nixon quit, North Vietnamese general Van Tien Dung seized Phuoc Long near Saigon in January 1975 without drawing a single US bomb. Seeing Washington would stay out, Hanoi launched its full <strong>1975 Spring Offensive</strong> in March.</p><p>Short of fuel and parts, ARVN officers fled and President Thieu ordered chaotic retreats. Northern tanks swept through Hue and Da Nang as troops and families poured southwards in panic.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Testing Washington’s nerve after Nixon quit, North Vietnamese general <strong>Van Tien Dung</strong> seized Phuoc Long near Saigon in January 1975. Not a single US bomber flew in response. Seeing America would stay out, Hanoi launched its full <strong>1975 Spring Offensive</strong> in March, aiming to shatter southern resistance inside fifty-five days.</p><p><span class=\"para-ref\">[4.2]</span> Short of fuel, ammunition and spare parts, poorly led <strong>ARVN</strong> officers abandoned posts while President Thieu issued chaotic retreat orders. Northern tanks swept rapidly through the coastal cities of Hue and Da Nang. Terrified soldiers and civilian families clogged the highways southwards in a desperate scramble for safety.</p>",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Testing Washington’s nerve after Nixon quit, North Vietnamese general <strong>Van Tien Dung</strong> seized Phuoc Long near Saigon in January 1975. Not a single US bomber flew in response. Seeing America would stay out, Hanoi launched its full <strong>1975 Spring Offensive</strong> in March, aiming to shatter southern resistance inside fifty-five days.</p><p><span class=\"para-ref\">[4.2]</span> Short of fuel, ammunition and spare parts, poorly led <strong>ARVN</strong> officers abandoned posts while President Thieu issued chaotic retreat orders. Northern tanks swept rapidly through the coastal cities of Hue and Da Nang. Terrified soldiers and civilian families clogged the highways southwards in a desperate scramble for safety.</p>",
           "level_4": "Seeing zero US strikes after Phuoc Long, Hanoi’s March 1975 Spring Offensive crushed ARVN in 55 days.",
           "prose_hash": "5d4372c379"
         },
@@ -15706,8 +15706,8 @@ export default {
           "question": "What happened during the April 1975 Fall of Saigon?",
           "questionHeading": "What happened during the April 1975 Fall of Saigon?",
           "para_ref": "[5.1–5.2]",
-          "text": "<p>As northern shells hit Saigon’s airport, US aircrews launched <strong>Operation Frequent Wind</strong> on 29 April 1975. Over eighteen frantic hours, choppers lifted seven thousand Americans and threatened South Vietnamese out to fleet ships like <em>USS Midway</em>.</p><p>On <strong>30 April 1975</strong>, North Vietnamese tank 843 smashed through Saigon’s Palace gates during the <strong>Fall of Saigon</strong>. Renamed Ho Chi Minh City, Vietnam united under communist rule after thirty years of conflict.</p>",
-          "content": "<p>As northern shells hit Saigon’s airport, US aircrews launched <strong>Operation Frequent Wind</strong> on 29 April 1975. Over eighteen frantic hours, choppers lifted seven thousand Americans and threatened South Vietnamese out to fleet ships like <em>USS Midway</em>.</p><p>On <strong>30 April 1975</strong>, North Vietnamese tank 843 smashed through Saigon’s Palace gates during the <strong>Fall of Saigon</strong>. Renamed Ho Chi Minh City, Vietnam united under communist rule after thirty years of conflict.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> As northern shells slammed into Saigon’s airport, US aircrews launched <strong>Operation Frequent Wind</strong> on 29 April 1975. Over eighteen frantic hours, helicopters lifted more than seven thousand Americans and threatened South Vietnamese off rooftops. Crowded evacuees flew offshore to waiting fleet ships such as the carrier <em>USS Midway</em>.</p><p><span class=\"para-ref\">[5.2]</span> On <strong>30 April 1975</strong>, North Vietnamese tank 843 crashed straight through Saigon’s Independence Palace gates, completing the <strong>Fall of Saigon</strong>. South Vietnam surrendered immediately as soldiers lowered their flags across the capital. Renamed <strong>Ho Chi Minh City</strong>, Vietnam finally united under communist rule after thirty years of brutal conflict.</p>",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> As northern shells slammed into Saigon’s airport, US aircrews launched <strong>Operation Frequent Wind</strong> on 29 April 1975. Over eighteen frantic hours, helicopters lifted more than seven thousand Americans and threatened South Vietnamese off rooftops. Crowded evacuees flew offshore to waiting fleet ships such as the carrier <em>USS Midway</em>.</p><p><span class=\"para-ref\">[5.2]</span> On <strong>30 April 1975</strong>, North Vietnamese tank 843 crashed straight through Saigon’s Independence Palace gates, completing the <strong>Fall of Saigon</strong>. South Vietnam surrendered immediately as soldiers lowered their flags across the capital. Renamed <strong>Ho Chi Minh City</strong>, Vietnam finally united under communist rule after thirty years of brutal conflict.</p>",
           "level_4": "Operation Frequent Wind evacuated 7,000+ before NVA tanks sealed the Fall of Saigon on 30 April 1975.",
           "prose_hash": "5c66c8bd0b",
           "image": "/images/aqa_conflict_asia/l11_b5_vc_plaf_fighters_1973.jpg",
@@ -15742,7 +15742,7 @@ export default {
               }
             ],
             "discussion_prompt": "Did the 1973 Paris Peace Accords seek real peace, or simply buy Nixon a decent interval before Saigon fell?",
-            "prose_hash": "0628dc2af6bd"
+            "prose_hash": "b0ca64f21561"
           }
         }
       ],
@@ -15760,7 +15760,7 @@ export default {
           "trigger": "Signed 27 Jan 1973 by Kissinger, Le Duc Tho and Nguyễn Thị Bình, the Accords left 100,000+ NVA inside the South.",
           "desc": "Signed 27 Jan 1973 by Kissinger, Le Duc Tho and Nguyễn Thị Bình, the Accords left 100,000+ NVA inside the South.",
           "connective": "Initially",
-          "prose_hash": "23db4cc38c",
+          "prose_hash": "a269dc2123",
           "heading": "What did the 1973 Paris Peace Accords agree?"
         },
         {
@@ -15776,7 +15776,7 @@ export default {
           "trigger": "The withdrawal of US forces ended on 29 March 1973 as Operation Homecoming freed 591 US prisoners of war.",
           "desc": "The withdrawal of US forces ended on 29 March 1973 as Operation Homecoming freed 591 US prisoners of war.",
           "connective": "Consequently",
-          "prose_hash": "c83bd0d272",
+          "prose_hash": "1d3a7cfcf4",
           "heading": "How did direct US combat involvement end in March 1973?"
         },
         {
@@ -15792,7 +15792,7 @@ export default {
           "trigger": "Watergate toppled Nixon while the 1973 War Powers Act began cutting US aid to South Vietnam.",
           "desc": "Watergate toppled Nixon while the 1973 War Powers Act began cutting US aid to South Vietnam.",
           "connective": "Crucially",
-          "prose_hash": "1f3655a49e",
+          "prose_hash": "621c597658",
           "heading": "Why could the US not rescue South Vietnam in 1973–1975?"
         },
         {
@@ -15808,7 +15808,7 @@ export default {
           "trigger": "Seeing zero US strikes after Phuoc Long, Hanoi’s March 1975 Spring Offensive crushed ARVN in 55 days.",
           "desc": "Seeing zero US strikes after Phuoc Long, Hanoi’s March 1975 Spring Offensive crushed ARVN in 55 days.",
           "connective": "Therefore",
-          "prose_hash": "5d4372c379",
+          "prose_hash": "affcd1c43b",
           "heading": "Why did ARVN collapse inside eight weeks in spring 1975?"
         },
         {
@@ -15824,7 +15824,7 @@ export default {
           "trigger": "Operation Frequent Wind evacuated 7,000+ before NVA tanks sealed the Fall of Saigon on 30 April 1975.",
           "desc": "Operation Frequent Wind evacuated 7,000+ before NVA tanks sealed the Fall of Saigon on 30 April 1975.",
           "connective": "Ultimately",
-          "prose_hash": "5c66c8bd0b",
+          "prose_hash": "319dccf552",
           "heading": "What happened during the April 1975 Fall of Saigon?"
         }
       ],
@@ -15843,7 +15843,7 @@ export default {
             "desc": "Signed 27 Jan 1973 by Kissinger, Le Duc Tho and Nguyễn Thị Bình, the Accords left 100,000+ NVA inside the South.",
             "connective": "Initially",
             "question": "What did the 1973 Paris Peace Accords agree?",
-            "prose_hash": "23db4cc38c"
+            "prose_hash": "a269dc2123"
           },
           {
             "step": 2,
@@ -15856,7 +15856,7 @@ export default {
             "desc": "The withdrawal of US forces ended on 29 March 1973 as Operation Homecoming freed 591 US prisoners of war.",
             "connective": "Consequently",
             "question": "How did direct US combat involvement end in March 1973?",
-            "prose_hash": "c83bd0d272"
+            "prose_hash": "1d3a7cfcf4"
           },
           {
             "step": 3,
@@ -15869,7 +15869,7 @@ export default {
             "desc": "Watergate toppled Nixon while the 1973 War Powers Act began cutting US aid to South Vietnam.",
             "connective": "Crucially",
             "question": "Why could the US not rescue South Vietnam in 1973–1975?",
-            "prose_hash": "1f3655a49e"
+            "prose_hash": "621c597658"
           },
           {
             "step": 4,
@@ -15882,7 +15882,7 @@ export default {
             "desc": "Seeing zero US strikes after Phuoc Long, Hanoi’s March 1975 Spring Offensive crushed ARVN in 55 days.",
             "connective": "Therefore",
             "question": "Why did ARVN collapse inside eight weeks in spring 1975?",
-            "prose_hash": "5d4372c379"
+            "prose_hash": "affcd1c43b"
           },
           {
             "step": 5,
@@ -15895,7 +15895,7 @@ export default {
             "desc": "Operation Frequent Wind evacuated 7,000+ before NVA tanks sealed the Fall of Saigon on 30 April 1975.",
             "connective": "Ultimately",
             "question": "What happened during the April 1975 Fall of Saigon?",
-            "prose_hash": "5c66c8bd0b"
+            "prose_hash": "319dccf552"
           }
         ]
       },
@@ -17128,8 +17128,8 @@ export default {
           "question": "How did Vietnamese resolve and Soviet and Chinese aid beat US power?",
           "questionHeading": "How did Vietnamese resolve and Soviet and Chinese aid beat US power?",
           "para_ref": "[1.1–1.2]",
-          "text": "<p>For Washington, Vietnam was a limited Cold War test; for Ho Chi Minh, Giap and Trail crews, it was a thirty-year fight for unity powered by deep <strong>nationalist commitment</strong>. Whereas US troops went home after 12-month tours, Vietnamese fighters stayed for decades.</p><p>North Vietnam never fought alone. Both the Soviet Union and <strong>Chinese supplies</strong> sent missiles, radar, artillery, rifles and rice, letting <strong>Vietcong guerrilla tactics</strong> recover from bombing until US forces left.</p>",
-          "content": "<p>For Washington, Vietnam was a limited Cold War test; for Ho Chi Minh, Giap and Trail crews, it was a thirty-year fight for unity powered by deep <strong>nationalist commitment</strong>. Whereas US troops went home after 12-month tours, Vietnamese fighters stayed for decades.</p><p>North Vietnam never fought alone. Both the Soviet Union and <strong>Chinese supplies</strong> sent missiles, radar, artillery, rifles and rice, letting <strong>Vietcong guerrilla tactics</strong> recover from bombing until US forces left.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> Weighing the conflict, For Washington, Vietnam was a limited Cold War test of containment. For Ho Chi Minh, Giap and crews along the <strong>Ho Chi Minh Trail</strong>, fighting meant national survival. Deep <strong>nationalist commitment</strong> powered a thirty-year struggle for unity. While US troops served 12-month tours, Vietnamese fighters stayed for decades.</p><p><span class=\"para-ref\">[1.2]</span> North Vietnam never fought American firepower alone. Both the Soviet Union and <strong>Chinese supplies</strong> sent missiles, radar, artillery, rifles and vital rice down hidden jungle tracks into South Vietnam. That steady backing helped <strong>Vietcong guerrilla tactics</strong> recover from heavy bombing raids and bleed a superpower dry until US forces withdrew.</p>",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> Weighing the conflict, For Washington, Vietnam was a limited Cold War test of containment. For Ho Chi Minh, Giap and crews along the <strong>Ho Chi Minh Trail</strong>, fighting meant national survival. Deep <strong>nationalist commitment</strong> powered a thirty-year struggle for unity. While US troops served 12-month tours, Vietnamese fighters stayed for decades.</p><p><span class=\"para-ref\">[1.2]</span> North Vietnam never fought American firepower alone. Both the Soviet Union and <strong>Chinese supplies</strong> sent missiles, radar, artillery, rifles and vital rice down hidden jungle tracks into South Vietnam. That steady backing helped <strong>Vietcong guerrilla tactics</strong> recover from heavy bombing raids and bleed a superpower dry until US forces withdrew.</p>",
           "level_4": "Nationalist commitment, 30-year Vietcong guerrilla tactics and Chinese supplies fought against 12-month US tours.",
           "prose_hash": "09079caa64",
           "pair_bridge": "Rolling Thunder air power vs McNamara nationalism admission"
@@ -17144,8 +17144,8 @@ export default {
           "question": "How did US tactics and weak South Vietnamese allies reinforce failure?",
           "questionHeading": "How did US tactics and weak South Vietnamese allies reinforce failure?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p>US tactical weaknesses tried to solve a political war through raw firepower. <strong>Search and Destroy</strong> body counts, burned huts, <strong>napalm</strong>, <strong>Agent Orange</strong> and atrocities like <strong>My Lai</strong> shocked villages and undercut US efforts to win rural trust.</p><p>Worse, Washington propped up corrupt <strong>South Vietnamese regimes</strong> from Diem to Thieu. Nepotism and high <strong>ARVN</strong> desertion meant Saigon allies struggled to hold villages once foreign air cover stopped.</p>",
-          "content": "<p>US tactical weaknesses tried to solve a political war through raw firepower. <strong>Search and Destroy</strong> body counts, burned huts, <strong>napalm</strong>, <strong>Agent Orange</strong> and atrocities like <strong>My Lai</strong> shocked villages and undercut US efforts to win rural trust.</p><p>Worse, Washington propped up corrupt <strong>South Vietnamese regimes</strong> from Diem to Thieu. Nepotism and high <strong>ARVN</strong> desertion meant Saigon allies struggled to hold villages once foreign air cover stopped.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> <strong>US tactical weaknesses</strong> tried to win a complex political war through massive firepower. Search and Destroy missions, body counts, burned huts, napalm, <strong>Agent Orange</strong> and atrocities like My Lai terrified rural villagers. Instead of winning <strong>hearts and minds</strong>, violent tactics drove angry civilians straight towards Vietcong fighters.</p><p><span class=\"para-ref\">[2.2]</span> Worse still, Washington propped up deeply corrupt <strong>South Vietnamese regimes</strong> from Ngo Dinh Diem through Nguyen Van Thieu. Widespread nepotism, rigged elections and high <strong>ARVN</strong> desertion rates drained southern morale over two bitter decades. Weak Saigon allies proved unable to hold contested villages once American air cover and funding finally stopped.</p>",
+          "content": "<p><span class=\"para-ref\">[2.1]</span> <strong>US tactical weaknesses</strong> tried to win a complex political war through massive firepower. Search and Destroy missions, body counts, burned huts, napalm, <strong>Agent Orange</strong> and atrocities like My Lai terrified rural villagers. Instead of winning <strong>hearts and minds</strong>, violent tactics drove angry civilians straight towards Vietcong fighters.</p><p><span class=\"para-ref\">[2.2]</span> Worse still, Washington propped up deeply corrupt <strong>South Vietnamese regimes</strong> from Ngo Dinh Diem through Nguyen Van Thieu. Widespread nepotism, rigged elections and high <strong>ARVN</strong> desertion rates drained southern morale over two bitter decades. Weak Saigon allies proved unable to hold contested villages once American air cover and funding finally stopped.</p>",
           "level_4": "US tactical weaknesses and corruption of South Vietnamese regimes and ARVN drove villagers away.",
           "prose_hash": "9fd9d4be7b",
           "image": "/images/aqa_conflict_asia/l12_b2_us_troops_monsoon_swamp.jpg",
@@ -17163,8 +17163,8 @@ export default {
           "question": "How did US TV, protest and cost weaken the war effort?",
           "questionHeading": "How did US TV, protest and cost weaken the war effort?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p>Fighting Vietnam drained <strong>$168 billion</strong> from the US budget, driving inflation while starving home reforms. Unfair draft rules stirred fierce anger from civil rights voices, Muhammad Ali and student crowds.</p><p>Uncensored TV scenes of Tet, <strong>Kent State</strong> and My Lai fuelled fierce US media <strong>opposition</strong>, while Daniel Ellsberg’s leaked <strong>Pentagon Papers</strong> proved deceit. By 1973, Congress stripped the White House war cheque.</p>",
-          "content": "<p>Fighting Vietnam drained <strong>$168 billion</strong> from the US budget, driving inflation while starving home reforms. Unfair draft rules stirred fierce anger from civil rights voices, Muhammad Ali and student crowds.</p><p>Uncensored TV scenes of Tet, <strong>Kent State</strong> and My Lai fuelled fierce US media <strong>opposition</strong>, while Daniel Ellsberg’s leaked <strong>Pentagon Papers</strong> proved deceit. By 1973, Congress stripped the White House war cheque.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Fighting Vietnam drained <strong>$168 billion</strong> from the US budget, fuelling inflation while starving vital social reforms at home. Unfair draft rules angered ordinary families, drawing fierce protests from civil rights leaders, Muhammad Ali and student crowds. Growing <strong>home-front opposition</strong> made every extra year harder for presidents to defend.</p><p><span class=\"para-ref\">[3.2]</span> Uncensored television scenes of Tet, <strong>Kent State</strong> and My Lai drove fierce <strong>US media opposition</strong> inside American living rooms. When Daniel Ellsberg leaked the <strong>Pentagon Papers</strong>, voters saw clear proof of official deceit spanning four presidents. By 1973, weary lawmakers stripped the White House war cheque and blocked fresh intervention.</p>",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Fighting Vietnam drained <strong>$168 billion</strong> from the US budget, fuelling inflation while starving vital social reforms at home. Unfair draft rules angered ordinary families, drawing fierce protests from civil rights leaders, Muhammad Ali and student crowds. Growing <strong>home-front opposition</strong> made every extra year harder for presidents to defend.</p><p><span class=\"para-ref\">[3.2]</span> Uncensored television scenes of Tet, <strong>Kent State</strong> and My Lai drove fierce <strong>US media opposition</strong> inside American living rooms. When Daniel Ellsberg leaked the <strong>Pentagon Papers</strong>, voters saw clear proof of official deceit spanning four presidents. By 1973, weary lawmakers stripped the White House war cheque and blocked fresh intervention.</p>",
           "level_4": "Alongside US media opposition, $168 billion cost, Kent State and Pentagon Papers stripped Congress’s backing.",
           "prose_hash": "a2b7ecce97"
         },
@@ -17178,8 +17178,8 @@ export default {
           "question": "Which factor best explains why US policy failed in Vietnam?",
           "questionHeading": "Which factor best explains why US policy failed in Vietnam?",
           "para_ref": "[4.1–4.2]",
-          "text": "<p>Historians weigh how all these causes locked together. Protests at home only gained force because US forces failed to win inside Vietnam; meanwhile, guerrilla resolve mattered because Washington needed voter and Congress backing.</p><p>At root, US leaders, as Robert McNamara later owned up, misread a <strong>Vietnamese nationalist revolution</strong> purely as Cold War Domino spread. Backing corrupt regimes with heavy bombs alienated villagers and handed victory to Ho Chi Minh’s patient strategy.</p>",
-          "content": "<p>Historians weigh how all these causes locked together. Protests at home only gained force because US forces failed to win inside Vietnam; meanwhile, guerrilla resolve mattered because Washington needed voter and Congress backing.</p><p>At root, US leaders, as Robert McNamara later owned up, misread a <strong>Vietnamese nationalist revolution</strong> purely as Cold War Domino spread. Backing corrupt regimes with heavy bombs alienated villagers and handed victory to Ho Chi Minh’s patient strategy.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Historians debate which single factor broke American policy, yet these different causes locked tightly together. Protests at home gained decisive force because US troops failed to win decisively inside Vietnam. Likewise, <strong>guerrilla resolve</strong> mattered deeply because democratic leaders needed steady backing from taxpayers, voters and Congress during long wars.</p><p><span class=\"para-ref\">[4.2]</span> At root, former Defence Secretary <strong>Robert McNamara</strong> later admitted US leaders misread a <strong>Vietnamese nationalist revolution</strong> as mere Cold War Domino Theory expansion. Backing corrupt southern regimes with heavy bombs alienated countless rural villagers. Together, those combined errors handed final victory to Ho Chi Minh’s patient strategy of endurance.</p>",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Historians debate which single factor broke American policy, yet these different causes locked tightly together. Protests at home gained decisive force because US troops failed to win decisively inside Vietnam. Likewise, <strong>guerrilla resolve</strong> mattered deeply because democratic leaders needed steady backing from taxpayers, voters and Congress during long wars.</p><p><span class=\"para-ref\">[4.2]</span> At root, former Defence Secretary <strong>Robert McNamara</strong> later admitted US leaders misread a <strong>Vietnamese nationalist revolution</strong> as mere Cold War Domino Theory expansion. Backing corrupt southern regimes with heavy bombs alienated countless rural villagers. Together, those combined errors handed final victory to Ho Chi Minh’s patient strategy of endurance.</p>",
           "level_4": "Weighing causes shows US leaders misread a nationalist revolution, locking corrupt Saigon onto flawed bombs and home-front cost.",
           "prose_hash": "187ecd8a07",
           "image": "/images/aqa_conflict_asia/l12_b4_saigon_evacuation_1975.jpg",
@@ -17239,7 +17239,7 @@ export default {
             ],
             "discussion_prompt": "If Washington had allowed the 1956 votes or avoided Search and Destroy, could America have succeeded?",
             "placement": "stage",
-            "prose_hash": "187ecd8a07cd"
+            "prose_hash": "367042d31d6d"
           }
         },
         {
@@ -17252,8 +17252,8 @@ export default {
           "question": "What lasting human and political legacy did Vietnam leave?",
           "questionHeading": "What lasting human and political legacy did Vietnam leave?",
           "para_ref": "[5.1–5.2]",
-          "text": "<p>Indochina paid a grim human and economic toll: roughly <strong>2–3 million Indochinese</strong> people died across Vietnam, Cambodia and Laos. Millions more fled as <strong>boat people</strong> refugees, while toxic <strong>Agent Orange devastation</strong> poisoned forests, farms and newborn health for generations.</p><p>In America, <strong>58,000</strong> names fill the black Vietnam Memorial Wall alongside traumatised veterans. Above all, defeat produced the <strong>Vietnam Syndrome</strong>—decades of US caution against entering complex foreign ground wars.</p>",
-          "content": "<p>Indochina paid a grim human and economic toll: roughly <strong>2–3 million Indochinese</strong> people died across Vietnam, Cambodia and Laos. Millions more fled as <strong>boat people</strong> refugees, while toxic <strong>Agent Orange devastation</strong> poisoned forests, farms and newborn health for generations.</p><p>In America, <strong>58,000</strong> names fill the black Vietnam Memorial Wall alongside traumatised veterans. Above all, defeat produced the <strong>Vietnam Syndrome</strong>—decades of US caution against entering complex foreign ground wars.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Indochina paid a grim human and economic toll, with roughly <strong>2–3 million Indochinese</strong> people killed across Vietnam, Cambodia and Laos. Millions more fled ruined villages as <strong>boat people</strong> refugees across dangerous open seas. Toxic <strong>Agent Orange devastation</strong> poisoned forests, farmland and newborn children, leaving lasting scars across generations.</p><p><span class=\"para-ref\">[5.2]</span> In the United States, over <strong>58,000</strong> names fill the black Vietnam Veterans Memorial Wall alongside thousands of traumatised survivors. Public trust in elected presidents remained badly damaged long after Saigon finally fell. Above all, defeat produced the <strong>Vietnam Syndrome</strong>, shaping decades of US caution before entering complex foreign ground wars.</p>",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Indochina paid a grim human and economic toll, with roughly <strong>2–3 million Indochinese</strong> people killed across Vietnam, Cambodia and Laos. Millions more fled ruined villages as <strong>boat people</strong> refugees across dangerous open seas. Toxic <strong>Agent Orange devastation</strong> poisoned forests, farmland and newborn children, leaving lasting scars across generations.</p><p><span class=\"para-ref\">[5.2]</span> In the United States, over <strong>58,000</strong> names fill the black Vietnam Veterans Memorial Wall alongside thousands of traumatised survivors. Public trust in elected presidents remained badly damaged long after Saigon finally fell. Above all, defeat produced the <strong>Vietnam Syndrome</strong>, shaping decades of US caution before entering complex foreign ground wars.</p>",
           "level_4": "The human and economic legacy left 2–3 million Indochinese dead, 58,000 US dead, Agent Orange devastation and the Vietnam Syndrome.",
           "prose_hash": "c9386578c3",
           "image": "/images/aqa_conflict_asia/atlas/era_3_indochina_endgame_1969_1975.svg",
@@ -17292,7 +17292,7 @@ export default {
               }
             ],
             "discussion_prompt": "Comparing Korea (1950–53) and Vietnam (1954–75), why did containment “hold” in Korea yet fail in Vietnam?",
-            "prose_hash": "1162315c39e3"
+            "prose_hash": "5294014d6e2a"
           }
         }
       ],
@@ -17310,7 +17310,7 @@ export default {
           "trigger": "Nationalist commitment, 30-year Vietcong guerrilla tactics and Chinese supplies fought against 12-month US tours.",
           "desc": "Nationalist commitment, 30-year Vietcong guerrilla tactics and Chinese supplies fought against 12-month US tours.",
           "connective": "Initially",
-          "prose_hash": "09079caa64",
+          "prose_hash": "0598105c1d",
           "heading": "How did Vietnamese resolve and Soviet and Chinese aid beat US power?"
         },
         {
@@ -17326,7 +17326,7 @@ export default {
           "trigger": "US tactical weaknesses and corruption of South Vietnamese regimes and ARVN drove villagers away.",
           "desc": "US tactical weaknesses and corruption of South Vietnamese regimes and ARVN drove villagers away.",
           "connective": "Consequently",
-          "prose_hash": "9fd9d4be7b",
+          "prose_hash": "104055d533",
           "heading": "How did US tactics and weak South Vietnamese allies reinforce failure?"
         },
         {
@@ -17342,7 +17342,7 @@ export default {
           "trigger": "Alongside US media opposition, $168 billion cost, Kent State and Pentagon Papers stripped Congress’s backing.",
           "desc": "Alongside US media opposition, $168 billion cost, Kent State and Pentagon Papers stripped Congress’s backing.",
           "connective": "Crucially",
-          "prose_hash": "a2b7ecce97",
+          "prose_hash": "da4dfa3bd7",
           "heading": "How did US TV, protest and cost weaken the war effort?"
         },
         {
@@ -17358,7 +17358,7 @@ export default {
           "trigger": "Weighing causes shows US leaders misread a nationalist revolution, locking corrupt Saigon onto flawed bombs and home-front cost.",
           "desc": "Weighing causes shows US leaders misread a nationalist revolution, locking corrupt Saigon onto flawed bombs and home-front cost.",
           "connective": "Therefore",
-          "prose_hash": "187ecd8a07",
+          "prose_hash": "367042d31d",
           "heading": "Which factor best explains why US policy failed in Vietnam?"
         },
         {
@@ -17374,7 +17374,7 @@ export default {
           "trigger": "The human and economic legacy left 2–3 million Indochinese dead, 58,000 US dead, Agent Orange devastation and the Vietnam Syndrome.",
           "desc": "The human and economic legacy left 2–3 million Indochinese dead, 58,000 US dead, Agent Orange devastation and the Vietnam Syndrome.",
           "connective": "Ultimately",
-          "prose_hash": "c9386578c3",
+          "prose_hash": "d2d6865d5d",
           "heading": "What lasting human and political legacy did Vietnam leave?"
         }
       ],
@@ -17393,7 +17393,7 @@ export default {
             "desc": "Nationalist commitment, 30-year Vietcong guerrilla tactics and Chinese supplies fought against 12-month US tours.",
             "connective": "Initially",
             "question": "How did Vietnamese resolve and Soviet and Chinese aid beat US power?",
-            "prose_hash": "09079caa64"
+            "prose_hash": "0598105c1d"
           },
           {
             "step": 2,
@@ -17406,7 +17406,7 @@ export default {
             "desc": "US tactical weaknesses and corruption of South Vietnamese regimes and ARVN drove villagers away.",
             "connective": "Consequently",
             "question": "How did US tactics and weak South Vietnamese allies reinforce failure?",
-            "prose_hash": "9fd9d4be7b"
+            "prose_hash": "104055d533"
           },
           {
             "step": 3,
@@ -17419,7 +17419,7 @@ export default {
             "desc": "Alongside US media opposition, $168 billion cost, Kent State and Pentagon Papers stripped Congress’s backing.",
             "connective": "Crucially",
             "question": "How did US TV, protest and cost weaken the war effort?",
-            "prose_hash": "a2b7ecce97"
+            "prose_hash": "da4dfa3bd7"
           },
           {
             "step": 4,
@@ -17432,7 +17432,7 @@ export default {
             "desc": "Weighing causes shows US leaders misread a nationalist revolution, locking corrupt Saigon onto flawed bombs and home-front cost.",
             "connective": "Therefore",
             "question": "Which factor best explains why US policy failed in Vietnam?",
-            "prose_hash": "187ecd8a07"
+            "prose_hash": "367042d31d"
           },
           {
             "step": 5,
@@ -17445,7 +17445,7 @@ export default {
             "desc": "The human and economic legacy left 2–3 million Indochinese dead, 58,000 US dead, Agent Orange devastation and the Vietnam Syndrome.",
             "connective": "Ultimately",
             "question": "What lasting human and political legacy did Vietnam leave?",
-            "prose_hash": "c9386578c3"
+            "prose_hash": "d2d6865d5d"
           }
         ]
       },
@@ -17802,12 +17802,12 @@ export default {
           "question": "Why did Search and Destroy, napalm, Agent Orange and My Lai backfire?",
           "q": "Why did Search and Destroy, napalm, Agent Orange and My Lai backfire?",
           "options": [
-            "They shocked villages and undercut US efforts to win rural trust",
+            "Violent tactics terrified villagers and drove civilians towards the Vietcong",
             "They thickened jungle cover",
             "They halted monsoon choppers",
             "They broke Korea’s truce"
           ],
-          "answer": "They shocked villages and undercut US efforts to win rural trust",
+          "answer": "Violent tactics terrified villagers and drove civilians towards the Vietcong",
           "a": "They shocked villages and undercut US efforts to win rural trust",
           "explanation": "US tactical weaknesses shocked villages and turned rural trust away."
         },
