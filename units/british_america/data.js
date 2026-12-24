@@ -684,7 +684,8 @@ export default {
             "because": "Ships and families cross the Atlantic safely.",
             "therefore": "Coastal towns grow into three distinct regions.",
             "outcome": "Coastal towns grow into three distinct regions.",
-            "prose_hash": "b1fc8970b0"
+            "prose_hash": "b1fc8970b0",
+            "question": "How did geography shape the three colonial regions after 1713?"
           },
           {
             "step": 2,
@@ -696,7 +697,8 @@ export default {
             "because": "Coastal land is already expensive and taken.",
             "therefore": "Migrants travel the Great Wagon Road into the backcountry.",
             "outcome": "Migrants travel the Great Wagon Road into the backcountry.",
-            "prose_hash": "d92fa9149d"
+            "prose_hash": "d92fa9149d",
+            "question": "Why did Scots-Irish and German immigrants settle the backcountry?"
           },
           {
             "step": 3,
@@ -708,7 +710,8 @@ export default {
             "because": "Coastal assemblies ignore western complaints.",
             "therefore": "Deep regional, religious, and class resentments grow.",
             "outcome": "Deep regional, religious, and class resentments grow.",
-            "prose_hash": "1e21f29228"
+            "prose_hash": "1e21f29228",
+            "question": "Why did rapid expansion create tensions among social groups?"
           },
           {
             "step": 4,
@@ -720,7 +723,8 @@ export default {
             "because": "Assemblies vote taxes and pay governors.",
             "therefore": "Colonists expect consent over taxation.",
             "outcome": "Colonists expect consent over taxation.",
-            "prose_hash": "2a120e9bcc"
+            "prose_hash": "2a120e9bcc",
+            "question": "Why did local assemblies hold real power in British America?"
           },
           {
             "step": 5,
@@ -732,7 +736,8 @@ export default {
             "because": "Expansion presses onto Indigenous hunting lands.",
             "therefore": "Colonies thrive economically yet remain divided.",
             "outcome": "Colonies thrive economically yet remain divided.",
-            "prose_hash": "842f8f1566"
+            "prose_hash": "842f8f1566",
+            "question": "How unified was British America by 1741?"
           }
         ]
       },
@@ -893,17 +898,7 @@ export default {
           "definition": "The original nations living across North America before European colonisation (often termed Native Americans in older exam papers)."
         }
       ],
-      "vocab_cloze_text": {
-        "text": "After 1713, the {{0}} grew rapidly through heavy immigration. {{1}} and German migrants travelled inland to the {{2}} because coastal land was expensive. While wealthy planters controlled each {{3}} and clashed with poor settlers and {{4}}, the {{5}} in London remained three thousand miles away.",
-        "blanks": [
-          "thirteen colonies",
-          "Scots-Irish",
-          "backcountry",
-          "colonial assembly",
-          "indentured servants",
-          "Board of Trade"
-        ]
-      },
+      "vocab_cloze_text": "After 1713, the [Thirteen Colonies] grew rapidly through heavy immigration. [Scots-Irish] and German migrants travelled inland to the [Backcountry] because coastal land was expensive. While wealthy planters controlled each [Colonial assembly] and clashed with poor settlers and each [Indentured servant], the [Board of Trade] in London remained three thousand miles away.",
       "do_now": {
         "type": "questions",
         "is_baseline": true,
@@ -1841,7 +1836,8 @@ export default {
             "because": "Thousands lose work and gather at lawless Nassau.",
             "therefore": "Piracy disrupts tobacco and West Indies trade.",
             "outcome": "Piracy disrupts tobacco and West Indies trade.",
-            "prose_hash": "61c79253e5"
+            "prose_hash": "61c79253e5",
+            "question": "Why did colonial prosperity depend on trade with Britain and the West Indies?"
           },
           {
             "step": 2,
@@ -1853,7 +1849,8 @@ export default {
             "because": "Weak local courts cannot stop heavily armed crews.",
             "therefore": "London merchants demand royal intervention.",
             "outcome": "London merchants demand royal intervention.",
-            "prose_hash": "da662e5b7b"
+            "prose_hash": "da662e5b7b",
+            "question": "Why did piracy threaten American waters after 1713?"
           },
           {
             "step": 3,
@@ -1865,7 +1862,8 @@ export default {
             "because": "Separates surrendering sailors from hardened captains.",
             "therefore": "Fast colonial trials replace slow London trips.",
             "outcome": "Fast colonial trials replace slow London trips.",
-            "prose_hash": "c176d0bc6b"
+            "prose_hash": "c176d0bc6b",
+            "question": "How did King George I’s Proclamation and Piracy Act fight piracy?"
           },
           {
             "step": 4,
@@ -1877,7 +1875,8 @@ export default {
             "because": "Spotswood privately funds Lt. Maynard’s hunt.",
             "therefore": "Blackbeard is killed and pirates lose confidence.",
             "outcome": "Blackbeard is killed and pirates lose confidence.",
-            "prose_hash": "bee6bf2729"
+            "prose_hash": "bee6bf2729",
+            "question": "How did Governor Spotswood defeat Blackbeard at Ocracoke Inlet?"
           },
           {
             "step": 5,
@@ -1889,7 +1888,8 @@ export default {
             "because": "Shipping lanes become far safer and cheaper.",
             "therefore": "Atlantic trade expands and British control grows.",
             "outcome": "Atlantic trade expands and British control grows.",
-            "prose_hash": "5c46c4bc5e"
+            "prose_hash": "5c46c4bc5e",
+            "question": "What impact did piracy suppression have on British America?"
           }
         ]
       },
@@ -2050,17 +2050,7 @@ export default {
           "definition": "The lawless Bahamas port used as a major base by pirate crews before 1718."
         }
       ],
-      "vocab_cloze_text": {
-        "text": "After 1713, unemployed {{0}} turned to {{1}}, attacking {{2}} ships bound for Britain. King George I responded with a royal {{3}} and the Piracy Act of 1717, letting {{4}} try raiders quickly. In 1718, Governor Spotswood offered a {{5}} to kill Blackbeard.",
-        "blanks": [
-          "privateers",
-          "piracy",
-          "tobacco",
-          "pardon",
-          "vice-admiralty courts",
-          "bounty"
-        ]
-      },
+      "vocab_cloze_text": "After 1713, many an unemployed [Privateer] turned to [Piracy], attacking [Tobacco] ships bound for Britain. King George I responded with a royal [Pardon] and the Piracy Act of 1717, letting each [Vice-admiralty court] try raiders quickly. In 1718, Governor Spotswood offered a [Bounty] to kill Blackbeard.",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,
@@ -2098,7 +2088,7 @@ export default {
           {
             "stage": 3,
             "question": "What major complaint did backcountry settlers make against eastern assemblies?",
-            "answer": "Unfair taxes and too few forts or courts",
+            "answer": "Eastern assemblies taxed frontier farms without enough forts or courts",
             "explanation": "Frontier families paid taxes without receiving adequate protection or roads."
           },
           {
@@ -2116,13 +2106,13 @@ export default {
           {
             "stage": 5,
             "question": "Which Indigenous nations lived beyond the Appalachian barrier?",
-            "answer": "Cherokee and Haudenosaunee",
+            "answer": "Powerful Indigenous nations who traded furs with Britain and France",
             "explanation": "Powerful nations controlled inland trade and hunting grounds."
           },
           {
             "stage": 5,
             "question": "Which statement best describes British America in 1741?",
-            "answer": "Wealthy and fast-growing, yet divided by region and class",
+            "answer": "Prosperous British subjects still divided by geography, faith, and class",
             "explanation": "Colonists remained British subjects divided by regional interests."
           }
         ]
@@ -2992,7 +2982,8 @@ export default {
             "because": "Ships swap goods for African captives via Middle Passage.",
             "therefore": "Colonies receive massive forced labour imports.",
             "outcome": "Colonies receive massive forced labour imports.",
-            "prose_hash": "16c68dbcf4"
+            "prose_hash": "16c68dbcf4",
+            "question": "How did the Atlantic trade triangle link Britain, Africa, and America?"
           },
           {
             "step": 2,
@@ -3004,7 +2995,8 @@ export default {
             "because": "Lifelong enslaved labour guarantees steady harvests.",
             "therefore": "Enslaved people form 40% of Virginia.",
             "outcome": "Enslaved people form 40% of Virginia.",
-            "prose_hash": "1cabe9a724"
+            "prose_hash": "1cabe9a724",
+            "question": "Why did Virginia planters switch from servants to enslaved labour?"
           },
           {
             "step": 3,
@@ -3016,7 +3008,8 @@ export default {
             "because": "Planters import captives from the Rice Coast.",
             "therefore": "Enslaved Africans outnumber whites 2 to 1.",
             "outcome": "Enslaved Africans outnumber whites 2 to 1.",
-            "prose_hash": "14b90253e2"
+            "prose_hash": "14b90253e2",
+            "question": "Why did rice cultivation drive slavery in South Carolina?"
           },
           {
             "step": 4,
@@ -3028,7 +3021,8 @@ export default {
             "because": "Laws strip rights and punish fugitives brutally.",
             "therefore": "Violence keeps plantation society in fear.",
             "outcome": "Violence keeps plantation society in fear.",
-            "prose_hash": "b717a19606"
+            "prose_hash": "b717a19606",
+            "question": "How did slave codes define enslaved status and punish fugitives?"
           },
           {
             "step": 5,
@@ -3040,7 +3034,8 @@ export default {
             "because": "Settlers envy Carolina’s rice profits.",
             "therefore": "Slavery is legal across all 13 colonies by 1751.",
             "outcome": "Slavery is legal across all 13 colonies by 1751.",
-            "prose_hash": "60ded83f65"
+            "prose_hash": "60ded83f65",
+            "question": "Why did Georgia ban slavery in 1735, and why did the ban fail?"
           }
         ]
       },
@@ -3201,18 +3196,7 @@ export default {
           "definition": "Georgia settlers who protested the 1735 slavery ban to copy Carolina’s rice profits."
         }
       ],
-      "vocab_cloze_text": {
-        "text": "The {{0}} carried enslaved Africans across the deadly {{1}} to work on tobacco and Carolina {{2}}. Harsh {{3}} treated people as lifelong {{4}} and punished any {{5}} harshly. Even Georgia’s 1735 ban collapsed after pressure from the {{6}}.",
-        "blanks": [
-          "Atlantic trade triangle",
-          "Middle Passage",
-          "rice plantations",
-          "slave codes",
-          "chattel slavery",
-          "fugitive",
-          "Malcontents"
-        ]
-      },
+      "vocab_cloze_text": "The [Atlantic trade triangle] carried enslaved Africans across the deadly [Middle Passage] to work under Carolina’s [Task system]. Harsh [Slave codes] treated people as lifelong [Chattel slavery] and punished any [Fugitive] harshly. Even Georgia’s 1735 ban collapsed after pressure from the [Malcontents].",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,
@@ -3230,10 +3214,10 @@ export default {
             "explanation": "New England and Middle Colonies supplied food and timber to sugar islands."
           },
           {
-            "stage": 2,
-            "question": "Why did piracy surge sharply after 1713?",
-            "answer": "Peace left thousands of privateers unemployed",
-            "explanation": "Former wartime raiders lost legal employment after the Treaty of Utrecht."
+            "stage": 1,
+            "question": "Which West Indies goods sailed north to British America?",
+            "answer": "Sugar, molasses, and rum",
+            "explanation": "Sugar islands exported molasses and rum in return for provisions."
           },
           {
             "stage": 2,
@@ -3242,16 +3226,16 @@ export default {
             "explanation": "No royal governor controlled Nassau before Woodes Rogers arrived."
           },
           {
+            "stage": 2,
+            "question": "What was the name of ‘Black Sam’ Bellamy’s famous flagship?",
+            "answer": "Whydah",
+            "explanation": "Bellamy captured the Whydah before it wrecked off Cape Cod in 1717."
+          },
+          {
             "stage": 3,
             "question": "What did King George I’s Proclamation of September 1717 offer?",
             "answer": "A royal pardon for pirates who surrendered",
             "explanation": "The pardon aimed to split pirate gangs cheaply."
-          },
-          {
-            "stage": 3,
-            "question": "Who arrived as royal governor to clear pirates from Nassau in 1718?",
-            "answer": "Woodes Rogers",
-            "explanation": "Woodes Rogers used pardons and forts to end the Nassau pirate hub."
           },
           {
             "stage": 4,
@@ -3266,16 +3250,16 @@ export default {
             "explanation": "Maynard led two hired sloops into North Carolina waters."
           },
           {
+            "stage": 2,
+            "question": "Why did piracy surge sharply after 1713?",
+            "answer": "Peace left thousands of privateers unemployed",
+            "explanation": "Former wartime raiders lost legal employment after the Treaty of Utrecht."
+          },
+          {
             "stage": 5,
             "question": "How did authorities deter future piracy after trials?",
             "answer": "Public hangings and bodies displayed in iron chains",
             "explanation": "Public harbour displays sent a sharp warning to sailors."
-          },
-          {
-            "stage": 5,
-            "question": "What economic benefit followed the suppression of piracy by the 1720s?",
-            "answer": "Lower freight insurance and safer Atlantic trade",
-            "explanation": "Safer shipping lanes lowered costs for merchants and planters."
           }
         ]
       },
@@ -4130,7 +4114,8 @@ export default {
             "because": "Aims to weaken Britain’s southern frontier.",
             "therefore": "Enslaved people see real hope south.",
             "outcome": "Enslaved people see real hope south.",
-            "prose_hash": "965cd4e083"
+            "prose_hash": "965cd4e083",
+            "question": "Why did Spanish Florida worry South Carolina planters?"
           },
           {
             "step": 2,
@@ -4142,7 +4127,8 @@ export default {
             "because": "March south shouting “Liberty!” toward Florida.",
             "therefore": "White colonial militia crushes the march.",
             "outcome": "White colonial militia crushes the march.",
-            "prose_hash": "93adb66814"
+            "prose_hash": "93adb66814",
+            "question": "How did the Stono Rebellion unfold in September 1739?"
           },
           {
             "step": 3,
@@ -4154,7 +4140,8 @@ export default {
             "because": "Planters fear future coordinated rebellions.",
             "therefore": "Drums, literacy, and gatherings are outlawed.",
             "outcome": "Drums, literacy, and gatherings are outlawed.",
-            "prose_hash": "6524e07a58"
+            "prose_hash": "6524e07a58",
+            "question": "What were the key consequences of the Negro Act of 1740?"
           },
           {
             "step": 4,
@@ -4166,7 +4153,8 @@ export default {
             "because": "Burton is promised freedom and £100 to testify.",
             "therefore": "Arrests sweep enslaved Africans and poor whites.",
             "outcome": "Arrests sweep enslaved Africans and poor whites.",
-            "prose_hash": "5157765774"
+            "prose_hash": "5157765774",
+            "question": "Why did panic erupt in New York City in 1741?"
           },
           {
             "step": 5,
@@ -4178,7 +4166,8 @@ export default {
             "because": "Burton begins accusing wealthy white leaders.",
             "therefore": "Magistrates abruptly stop the trials.",
             "outcome": "Magistrates abruptly stop the trials.",
-            "prose_hash": "bbfaf9d424"
+            "prose_hash": "bbfaf9d424",
+            "question": "Why did Judge Horsmanden’s trials finally collapse in August 1741?"
           }
         ]
       },
@@ -4339,18 +4328,7 @@ export default {
           "definition": "A non-jury teacher executed in 1741 after panic accused him of being a secret Spanish priest."
         }
       ],
-      "vocab_cloze_text": {
-        "text": "Spain’s sanctuary at {{0}} inspired the {{1}} in September 1739 until the {{2}} crushed the rebels. Lawmakers replied with the harsh {{3}}. Two years later, fires sparked the {{4}}, where {{5}} accused enslaved Africans and {{6}}.",
-        "blanks": [
-          "Fort Mose",
-          "Stono Rebellion",
-          "White colonial militia",
-          "Negro Act (1740)",
-          "New York Conspiracy",
-          "Mary Burton",
-          "John Ury"
-        ]
-      },
+      "vocab_cloze_text": "Spain’s sanctuary at [Fort Mose] inspired the [Stono Rebellion] in September 1739 until the [White colonial militia] crushed the rebels. Lawmakers replied with the harsh [Negro Act (1740)]. Two years later, fires sparked the [New York Conspiracy], where [Mary Burton] accused enslaved Africans and [John Ury].",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,
@@ -4364,14 +4342,8 @@ export default {
           {
             "stage": 1,
             "question": "What was the Middle Passage?",
-            "answer": "The forced crossing of enslaved Africans across the Atlantic",
+            "answer": "Crammed captives below deck on the Middle Passage crossing",
             "explanation": "Around one in seven captives died during the Middle Passage."
-          },
-          {
-            "stage": 2,
-            "question": "Why did Chesapeake planters switch from indentured servants to enslaved Africans after 1700?",
-            "answer": "Fewer English servants migrated and enslaved status was lifelong",
-            "explanation": "Rising English wages reduced servants while lifelong slavery raised planter profits."
           },
           {
             "stage": 2,
@@ -4381,26 +4353,14 @@ export default {
           },
           {
             "stage": 3,
-            "question": "Why did South Carolina planters target captives from West Africa’s “Rice Coast”?",
-            "answer": "They possessed expert knowledge of tidal rice farming",
-            "explanation": "English settlers relied on stolen African agricultural expertise."
-          },
-          {
-            "stage": 3,
             "question": "What labour system punished enslaved people on South Carolina rice swamps?",
             "answer": "The task system",
             "explanation": "Daily quotas forced gruelling swamp ditching and hoeing."
           },
           {
             "stage": 4,
-            "question": "How did colonial slave codes define enslaved people?",
-            "answer": "As lifelong property whose children inherited slavery",
-            "explanation": "Chattel laws stripped legal family and property rights."
-          },
-          {
-            "stage": 4,
-            "question": "Which legal right was DENIED to enslaved people under colonial slave codes?",
-            "answer": "Testifying against white people or learning to read",
+            "question": "Which legal right was denied to enslaved people under colonial slave codes?",
+            "answer": "Could not legally marry, own land, or testify against white people",
             "explanation": "Laws blocked literacy, legal marriage, and court testimony."
           },
           {
@@ -4414,6 +4374,24 @@ export default {
             "question": "What unusual law did Georgia’s trustees pass in 1735?",
             "answer": "A ban on slavery in Georgia",
             "explanation": "They feared slavery would invite rebellion near Spanish Florida."
+          },
+          {
+            "stage": 2,
+            "question": "Why did Chesapeake planters switch from indentured servants to enslaved Africans after 1700?",
+            "answer": "Fewer English servants migrated and enslaved status was lifelong",
+            "explanation": "Rising English wages reduced servants while lifelong slavery raised planter profits."
+          },
+          {
+            "stage": 3,
+            "question": "Why did South Carolina planters target captives from West Africa’s “Rice Coast”?",
+            "answer": "They possessed expert knowledge of tidal rice farming",
+            "explanation": "English settlers relied on stolen African agricultural expertise."
+          },
+          {
+            "stage": 4,
+            "question": "How did colonial slave codes define the legal position of enslaved people?",
+            "answer": "Enslaved Africans could not legally marry, own land, or read",
+            "explanation": "Chattel laws stripped legal family and property rights."
           }
         ]
       },
@@ -5261,7 +5239,8 @@ export default {
             "because": "Walpole practises salutary neglect.",
             "therefore": "Colonies grow rich ignoring minor rules.",
             "outcome": "Colonies grow rich ignoring minor rules.",
-            "prose_hash": "d664ac20e5"
+            "prose_hash": "d664ac20e5",
+            "question": "How did mercantilism and salutary neglect shape colonial trade?"
           },
           {
             "step": 2,
@@ -5273,7 +5252,8 @@ export default {
             "because": "New England distillers need cheap rum syrup.",
             "therefore": "Night smuggling becomes normal business.",
             "outcome": "Night smuggling becomes normal business.",
-            "prose_hash": "b386fa122d"
+            "prose_hash": "b386fa122d",
+            "question": "Why did colonists smuggle after the Molasses Act of 1733?"
           },
           {
             "step": 3,
@@ -5285,7 +5265,8 @@ export default {
             "because": "Friendly juries refuse to convict smugglers.",
             "therefore": "London spends £7,000 to collect £2,000.",
             "outcome": "London spends £7,000 to collect £2,000.",
-            "prose_hash": "e5c4faa618"
+            "prose_hash": "e5c4faa618",
+            "question": "Why did British attempts to collect customs revenue lose money?"
           },
           {
             "step": 4,
@@ -5297,7 +5278,8 @@ export default {
             "because": "French traders win allies via gifts and respect.",
             "therefore": "Britain loses influence in Ohio country.",
             "outcome": "Britain loses influence in Ohio country.",
-            "prose_hash": "151685e1cc"
+            "prose_hash": "151685e1cc",
+            "question": "Why could Britain not control the frontier fur trade cleanly?"
           },
           {
             "step": 5,
@@ -5309,7 +5291,8 @@ export default {
             "because": "Haudenosaunee and Cherokee trade furs where guns and respect stay highest.",
             "therefore": "Both nations play Britain and France off to protect their lands.",
             "outcome": "Both nations play Britain and France off to protect their lands.",
-            "prose_hash": "da9ec5f590"
+            "prose_hash": "da9ec5f590",
+            "question": "How did Indigenous nations balance Britain against France?"
           }
         ]
       },
@@ -5472,33 +5455,22 @@ export default {
           "pronunciation": "haw-dee-no-SHOH-nee"
         }
       ],
-      "vocab_cloze_text": {
-        "text": "Under {{0}}, Britain passed the {{1}} and the {{2}} of 1733. Because London practised {{3}}, merchants relied on night {{4}} and bribed guards, leaving {{5}} far below its costs. Inland, the {{6}} played Britain against France.",
-        "blanks": [
-          "mercantilism",
-          "Navigation Acts",
-          "Molasses Act",
-          "salutary neglect",
-          "smuggling",
-          "customs revenue",
-          "Haudenosaunee"
-        ]
-      },
+      "vocab_cloze_text": "Under [Mercantilism], Britain passed the [Navigation Acts] and the [Molasses Act (1733)]. Because London practised [Salutary neglect], merchants relied on night [Smuggling] and bribed guards, leaving [Customs revenue] far below its costs. Inland, the [Haudenosaunee] played Britain against France.",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,
         "items": [
           {
             "stage": 1,
-            "question": "Why did Spain promise freedom to enslaved runaways escaping to Florida?",
-            "answer": "To weaken South Carolina and gain frontier defenders",
-            "explanation": "Spain used sanctuary at Fort Mose to hurt rival British colonies."
-          },
-          {
-            "stage": 1,
             "question": "What was Fort Mose (established 1738)?",
             "answer": "The first legal free Black town in North America",
             "explanation": "Located north of St. Augustine, it housed free Black defenders."
+          },
+          {
+            "stage": 1,
+            "question": "Who commanded the free Black militia at Fort Mose?",
+            "answer": "Francisco Menéndez",
+            "explanation": "Menéndez had escaped enslavement himself."
           },
           {
             "stage": 2,
@@ -5519,18 +5491,6 @@ export default {
             "explanation": "The Act remained the core model of slave codes for over a century."
           },
           {
-            "stage": 3,
-            "question": "Which items or activities did the Negro Act (1740) ban for enslaved people?",
-            "answer": "Drums, learning to read, growing food, and large groups",
-            "explanation": "Each rule aimed to prevent communication and rebellion."
-          },
-          {
-            "stage": 4,
-            "question": "What triggered panic in New York City in March 1741?",
-            "answer": "Ten suspicious fires including Fort George after a harsh winter",
-            "explanation": "Combined with a burglary at Hughson’s tavern, fires sparked terror."
-          },
-          {
             "stage": 4,
             "question": "Roughly what share of New York City’s population was enslaved in 1741?",
             "answer": "Nearly one-fifth",
@@ -5543,9 +5503,21 @@ export default {
             "explanation": "Horsmanden published his Journal in 1744."
           },
           {
+            "stage": 1,
+            "question": "Why did Spain promise freedom to enslaved runaways escaping to Florida?",
+            "answer": "To weaken South Carolina by offering freedom and land",
+            "explanation": "Spain used sanctuary at Fort Mose to hurt rival British colonies."
+          },
+          {
+            "stage": 4,
+            "question": "What triggered panic in New York City in March 1741?",
+            "answer": "Ten suspicious fires including Fort George after a harsh winter",
+            "explanation": "Combined with a burglary at Hughson’s tavern, fires sparked terror."
+          },
+          {
             "stage": 5,
             "question": "Why was John Ury executed in August 1741?",
-            "answer": "Panic accused him of being a Catholic Spanish spy",
+            "answer": "Prosecutors arrested him as a suspected Spanish priest",
             "explanation": "Anti-Catholic wartime hysteria swept him into the conspiracy trials."
           }
         ]
@@ -6395,7 +6367,8 @@ export default {
             "because": "Frontier settlers lack nearby parish churches.",
             "therefore": "Colonists hunger for warm personal faith.",
             "outcome": "Colonists hunger for warm personal faith.",
-            "prose_hash": "8998fd3684"
+            "prose_hash": "8998fd3684",
+            "question": "Why did many colonists feel disconnected from older churches?"
           },
           {
             "step": 2,
@@ -6407,7 +6380,8 @@ export default {
             "because": "Emotional gatherings spread across New England.",
             "therefore": "Prepares colonies for mass revivalism.",
             "outcome": "Prepares colonies for mass revivalism.",
-            "prose_hash": "e731974e16"
+            "prose_hash": "e731974e16",
+            "question": "How did Jonathan Edwards change colonial preaching?"
           },
           {
             "step": 3,
@@ -6419,7 +6393,8 @@ export default {
             "because": "All souls declared equal regardless of rank.",
             "therefore": "Movement sweeps across all 13 colonies.",
             "outcome": "Movement sweeps across all 13 colonies.",
-            "prose_hash": "8ac2ca73df"
+            "prose_hash": "8ac2ca73df",
+            "question": "How did George Whitefield spark the Great Awakening?"
           },
           {
             "step": 4,
@@ -6431,7 +6406,8 @@ export default {
             "because": "Churches split; Baptists & Methodists grow.",
             "therefore": "New colleges founded to train clergy.",
             "outcome": "New colleges founded to train clergy.",
-            "prose_hash": "3d368b2af6"
+            "prose_hash": "3d368b2af6",
+            "question": "How did the Great Awakening divide colonial churches?"
           },
           {
             "step": 5,
@@ -6443,7 +6419,8 @@ export default {
             "because": "Shared press links colonies together.",
             "therefore": "Easier to question British politics later.",
             "outcome": "Easier to question British politics later.",
-            "prose_hash": "30e1d7b7a1"
+            "prose_hash": "30e1d7b7a1",
+            "question": "Why did the Great Awakening matter beyond religion?"
           }
         ]
       },
@@ -6604,18 +6581,7 @@ export default {
           "definition": "The old habit of ordinary colonists obeying wealthy gentlemen and ministers without question."
         }
       ],
-      "vocab_cloze_text": {
-        "text": "During the {{0}}, {{1}} such as {{2}} and {{3}} held emotional outdoor meetings. Traditional {{4}} opposed them, splitting churches against {{5}} and weakening ordinary colonists’ old {{6}} to elites.",
-        "blanks": [
-          "Great Awakening",
-          "revivalist preachers",
-          "George Whitefield",
-          "Jonathan Edwards",
-          "Old Lights",
-          "New Lights",
-          "deference"
-        ]
-      },
+      "vocab_cloze_text": "During the [Great Awakening], [Revivalist preachers] such as [George Whitefield] and [Jonathan Edwards] held emotional outdoor meetings. Traditional [Old Lights] opposed them, splitting churches against [New Lights] and weakening ordinary colonists’ old [Deference] to elites.",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,
@@ -6629,7 +6595,7 @@ export default {
           {
             "stage": 1,
             "question": "What did the Navigation Acts require?",
-            "answer": "Prized goods had to travel on British ships via British ports",
+            "answer": "Prized exports onto British ships bound for British ports",
             "explanation": "The Acts tried to keep profits inside the British Empire."
           },
           {
@@ -6643,18 +6609,6 @@ export default {
             "question": "How high was the tax per gallon under the Molasses Act (1733)?",
             "answer": "Sixpence",
             "explanation": "The steep tax made legal French molasses unaffordable."
-          },
-          {
-            "stage": 3,
-            "question": "Why did many customs officers take bribes easily?",
-            "answer": "Low pay far from London oversight",
-            "explanation": "Absentee collectors left poorly paid deputies on the docks."
-          },
-          {
-            "stage": 3,
-            "question": "What problem did honest customs officers face in colonial courts?",
-            "answer": "Local juries refused to convict smuggling neighbours",
-            "explanation": "Shared community interests shielded smugglers."
           },
           {
             "stage": 4,
@@ -6675,9 +6629,21 @@ export default {
             "explanation": "They controlled key trade routes across New York."
           },
           {
+            "stage": 3,
+            "question": "Why did colonial customs collectors frequently take bribes?",
+            "answer": "Modest pay far from London’s eyes",
+            "explanation": "Absentee collectors left poorly paid deputies on the docks."
+          },
+          {
+            "stage": 3,
+            "question": "What problem did honest customs officers face in colonial courts?",
+            "answer": "Local colonial juries sided with merchants",
+            "explanation": "Shared community interests shielded smugglers."
+          },
+          {
             "stage": 5,
             "question": "How did Haudenosaunee and Cherokee diplomats protect their independence?",
-            "answer": "Playing Britain and France off against each other",
+            "answer": "Traded furs where guns, blankets, and respect stayed highest",
             "explanation": "Competition let Indigenous nations demand better prices and respect."
           }
         ]
@@ -7522,7 +7488,8 @@ export default {
             "because": "Reason tests old claims of kings and churches.",
             "therefore": "Colonists value evidence and natural rights.",
             "outcome": "Colonists value evidence and natural rights.",
-            "prose_hash": "d368568ec0"
+            "prose_hash": "d368568ec0",
+            "question": "What core ideas did the Enlightenment bring to British America?"
           },
           {
             "step": 2,
@@ -7534,7 +7501,8 @@ export default {
             "because": "High literacy lets middling readers join debates.",
             "therefore": "Ideas race swiftly between all 13 colonies.",
             "outcome": "Ideas race swiftly between all 13 colonies.",
-            "prose_hash": "3e444fe9de"
+            "prose_hash": "3e444fe9de",
+            "question": "How did education, newspapers, and libraries spread new ideas?"
           },
           {
             "step": 3,
@@ -7546,7 +7514,8 @@ export default {
             "because": "Plain humour promotes thrift and curiosity.",
             "therefore": "Shapes a confident colonial reading public.",
             "outcome": "Shapes a confident colonial reading public.",
-            "prose_hash": "53c45a78e2"
+            "prose_hash": "53c45a78e2",
+            "question": "How did Benjamin Franklin influence colonists as a writer?"
           },
           {
             "step": 4,
@@ -7558,7 +7527,8 @@ export default {
             "because": "Colonists fund public services themselves.",
             "therefore": "Proves self-reliance works without London.",
             "outcome": "Proves self-reliance works without London.",
-            "prose_hash": "3a9b48f850"
+            "prose_hash": "3a9b48f850",
+            "question": "How did Franklin improve daily life as a philanthropist?"
           },
           {
             "step": 5,
@@ -7570,7 +7540,8 @@ export default {
             "because": "Colonies imagine acting as one body.",
             "therefore": "Builds tools and confidence for later resistance.",
             "outcome": "Builds tools and confidence for later resistance.",
-            "prose_hash": "d5302506f1"
+            "prose_hash": "d5302506f1",
+            "question": "Why did Franklin’s science and Join, or Die matter so much?"
           }
         ]
       },
@@ -7731,17 +7702,7 @@ export default {
           "definition": "Franklin’s rejected proposal for a united colonial council to coordinate defence against France."
         }
       ],
-      "vocab_cloze_text": {
-        "text": "{{0}} spread reason and {{1}}’s theory of rights through colonial colleges, newspapers, and {{2}}. As a writer, {{3}}, and scientist, Benjamin Franklin published {{4}}, founded America’s first lending library, and proposed the {{5}}.",
-        "blanks": [
-          "The Enlightenment",
-          "John Locke",
-          "public libraries",
-          "philanthropist",
-          "Poor Richard’s Almanack",
-          "Albany Plan"
-        ]
-      },
+      "vocab_cloze_text": "[The Enlightenment] spread reason and [John Locke]’s theory of rights through colonial colleges, newspapers, and [Public libraries]. As a writer, [Philanthropist], and scientist, Benjamin Franklin published [Poor Richard’s Almanack], founded America’s first lending library, and proposed the [Albany Plan (1754)].",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,
@@ -8657,7 +8618,8 @@ export default {
             "because": "Britain prioritised trade forts in India.",
             "therefore": "New Englanders resent British empire deals.",
             "outcome": "New Englanders resent British empire deals.",
-            "prose_hash": "53c4fd42c1"
+            "prose_hash": "53c4fd42c1",
+            "question": "Why did the end of King George’s War anger New England colonists?"
           },
           {
             "step": 2,
@@ -8669,7 +8631,8 @@ export default {
             "because": "Indigenous nations fear British farmland loss.",
             "therefore": "Most Great Lakes nations ally with France.",
             "outcome": "Most Great Lakes nations ally with France.",
-            "prose_hash": "06f60db9a6"
+            "prose_hash": "06f60db9a6",
+            "question": "Why did most Ohio Valley nations side with France at first?"
           },
           {
             "step": 3,
@@ -8681,7 +8644,8 @@ export default {
             "because": "Clashes trigger full colonial mobilisation.",
             "therefore": "French & Indian War widens into global conflict.",
             "outcome": "French & Indian War widens into global conflict.",
-            "prose_hash": "eefe1ccc9e"
+            "prose_hash": "eefe1ccc9e",
+            "question": "How did events at Fort Necessity spark a wider war?"
           },
           {
             "step": 4,
@@ -8693,7 +8657,8 @@ export default {
             "because": "French & Indigenous warriors strike from trees.",
             "therefore": "900+ British casualties shatter redcoat myth.",
             "outcome": "900+ British casualties shatter redcoat myth.",
-            "prose_hash": "6a96404966"
+            "prose_hash": "6a96404966",
+            "question": "Why did General Braddock suffer defeat near Fort Duquesne?"
           },
           {
             "step": 5,
@@ -8705,7 +8670,8 @@ export default {
             "because": "Allies attack retreating British column.",
             "therefore": "Britain sits on the brink of losing America.",
             "outcome": "Britain sits on the brink of losing America.",
-            "prose_hash": "12544a7df1"
+            "prose_hash": "12544a7df1",
+            "question": "Why was Britain losing the war across America by 1757?"
           }
         ]
       },
@@ -8868,17 +8834,7 @@ export default {
           "definition": "Regular British Army soldiers trained for open European battlefields."
         }
       ],
-      "vocab_cloze_text": {
-        "text": "During {{0}}, colonists captured {{1}}, yet Britain returned it in 1748. Rivalry over the {{2}} triggered Washington’s defeat at {{3}}, followed by {{4}} in 1755 and the loss of {{5}} in 1757.",
-        "blanks": [
-          "King George’s War",
-          "Louisbourg",
-          "Ohio River Valley",
-          "Fort Necessity",
-          "Braddock’s defeat",
-          "Fort William Henry"
-        ]
-      },
+      "vocab_cloze_text": "During [King George’s War], colonists captured [Louisbourg], yet Britain returned it in 1748. Rivalry over the [Ohio River Valley] triggered Washington’s defeat at [Fort Necessity], followed by [Braddock’s defeat] in 1755 and the loss of [Fort William Henry] in 1757.",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,
@@ -8894,6 +8850,12 @@ export default {
             "question": "Which English philosopher argued governments must protect life, liberty, and property?",
             "answer": "John Locke",
             "explanation": "Lockean contract theory shaped colonial political debate."
+          },
+          {
+            "stage": 1,
+            "question": "What did Locke say citizens could do if rulers broke the social contract?",
+            "answer": "Resist or replace the government",
+            "explanation": "This idea later echoed inside the 1776 Declaration of Independence."
           },
           {
             "stage": 2,
@@ -8918,12 +8880,6 @@ export default {
             "question": "Which sharp newspaper did Benjamin Franklin edit and expand?",
             "answer": "Pennsylvania Gazette",
             "explanation": "The Gazette printed essays, trade news, and Franklin’s cartoons."
-          },
-          {
-            "stage": 4,
-            "question": "What civic service did Franklin organise in Philadelphia in 1736?",
-            "answer": "A volunteer fire company",
-            "explanation": "The Union Fire Company protected wooden colonial houses."
           },
           {
             "stage": 4,
@@ -9786,7 +9742,8 @@ export default {
             "because": "Royal Navy starves New France of supplies.",
             "therefore": "British momentum flips rapidly.",
             "outcome": "British momentum flips rapidly.",
-            "prose_hash": "b1655b350a"
+            "prose_hash": "b1655b350a",
+            "question": "How did William Pitt reverse Britain’s fortunes in 1758?"
           },
           {
             "step": 2,
@@ -9798,7 +9755,8 @@ export default {
             "because": "Indigenous nations withdraw from French forts.",
             "therefore": "Louisbourg & Fort Duquesne fall swiftly.",
             "outcome": "Louisbourg & Fort Duquesne fall swiftly.",
-            "prose_hash": "402da3d2a9"
+            "prose_hash": "402da3d2a9",
+            "question": "Why did the Treaty of Easton help Britain take Fort Duquesne?"
           },
           {
             "step": 3,
@@ -9810,7 +9768,8 @@ export default {
             "because": "Montcalm attacks without reinforcements.",
             "therefore": "Wolfe dies victorious; Quebec surrenders.",
             "outcome": "Wolfe dies victorious; Quebec surrenders.",
-            "prose_hash": "a162130d7a"
+            "prose_hash": "a162130d7a",
+            "question": "Why was Wolfe’s capture of Quebec (1759) a decisive turning point?"
           },
           {
             "step": 4,
@@ -9822,7 +9781,8 @@ export default {
             "because": "France cedes Canada & lands east of Mississippi.",
             "therefore": "Britain gains a massive mainland empire.",
             "outcome": "Britain gains a massive mainland empire.",
-            "prose_hash": "b0fe569d89"
+            "prose_hash": "b0fe569d89",
+            "question": "How did the Treaty of Paris (1763) redraw North America?"
           },
           {
             "step": 5,
@@ -9834,7 +9794,8 @@ export default {
             "because": "Colonists feel safe; Indigenous leverage vanishes.",
             "therefore": "Rebellion & tax crises erupt within months.",
             "outcome": "Rebellion & tax crises erupt within months.",
-            "prose_hash": "f0c3acdcb1"
+            "prose_hash": "f0c3acdcb1",
+            "question": "Why did Britain’s 1763 victory quickly spark fresh conflict?"
           }
         ]
       },
@@ -9995,17 +9956,7 @@ export default {
           "definition": "The French commander mortally wounded defending Quebec in September 1759."
         }
       ],
-      "vocab_cloze_text": {
-        "text": "In 1758, {{0}} funded colonial armies and signed the {{1}}, winning back {{2}}. Next year, {{3}} scaled Quebec’s cliffs to win on the {{4}}, paving the way for the {{5}} in 1763.",
-        "blanks": [
-          "William Pitt",
-          "Treaty of Easton",
-          "Fort Pitt",
-          "James Wolfe",
-          "Plains of Abraham",
-          "Treaty of Paris"
-        ]
-      },
+      "vocab_cloze_text": "In 1758, [William Pitt] funded colonial armies and signed the [Treaty of Easton (1758)], winning back [Fort Pitt]. Next year, [James Wolfe] scaled Quebec’s cliffs to win on the [Plains of Abraham], paving the way for the [Treaty of Paris (1763)].",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,
@@ -10029,12 +9980,6 @@ export default {
             "explanation": "Virginia land speculators collided directly with French forts."
           },
           {
-            "stage": 2,
-            "question": "Which French fort anchored control where three Ohio rivers met?",
-            "answer": "Fort Duquesne",
-            "explanation": "Later captured and renamed Fort Pitt (modern Pittsburgh)."
-          },
-          {
             "stage": 3,
             "question": "Who led the Virginia patrol that clashed at Fort Necessity in 1754?",
             "answer": "George Washington",
@@ -10045,6 +9990,12 @@ export default {
             "question": "On what symbolic date did Washington surrender Fort Necessity?",
             "answer": "4 July 1754",
             "explanation": "Flooded ground and wet powder forced his surrender."
+          },
+          {
+            "stage": 3,
+            "question": "What wider European war grew out of the 1754 Ohio clash?",
+            "answer": "The Seven Years’ War",
+            "explanation": "It became the world’s first truly global conflict."
           },
           {
             "stage": 4,
@@ -10060,15 +10011,15 @@ export default {
           },
           {
             "stage": 5,
-            "question": "Why were colonial forts badly supplied between 1755 and 1757?",
-            "answer": "Assemblies argued over paying for troops and supplies",
-            "explanation": "Disunity crippled Britain’s early war effort."
-          },
-          {
-            "stage": 5,
             "question": "Which key New York fort fell to France in August 1757?",
             "answer": "Fort William Henry",
             "explanation": "It marked Britain’s lowest point before Pitt took command."
+          },
+          {
+            "stage": 5,
+            "question": "Why were colonial forts badly supplied between 1755 and 1757?",
+            "answer": "Assemblies argued over paying for troops and supplies",
+            "explanation": "Disunity crippled Britain’s early war effort."
           }
         ]
       },
@@ -10915,7 +10866,8 @@ export default {
             "because": "Amherst treats nations as defeated subjects.",
             "therefore": "Neolin inspires united Indigenous resistance.",
             "outcome": "Neolin inspires united Indigenous resistance.",
-            "prose_hash": "5da311bc61"
+            "prose_hash": "5da311bc61",
+            "question": "Why did Great Lakes nations grow furious with Britain in 1763?"
           },
           {
             "step": 2,
@@ -10927,7 +10879,8 @@ export default {
             "because": "Britain cannot afford endless frontier war.",
             "therefore": "London seeks a cheap boundary line.",
             "outcome": "London seeks a cheap boundary line.",
-            "prose_hash": "76d3e961e4"
+            "prose_hash": "76d3e961e4",
+            "question": "How did Pontiac’s Rebellion shake British frontier control?"
           },
           {
             "step": 3,
@@ -10939,7 +10892,8 @@ export default {
             "because": "Hopes to calm Indigenous nations cheaply.",
             "therefore": "Enrages veterans and colonial speculators.",
             "outcome": "Enrages veterans and colonial speculators.",
-            "prose_hash": "ad6d807588"
+            "prose_hash": "ad6d807588",
+            "question": "Why did the Proclamation Act (1763) anger American colonists?"
           },
           {
             "step": 4,
@@ -10951,7 +10905,8 @@ export default {
             "because": "Kill 20 peaceful Conestoga in Lancaster.",
             "therefore": "Exposes breakdown of colonial justice.",
             "outcome": "Exposes breakdown of colonial justice.",
-            "prose_hash": "65bd75bcef"
+            "prose_hash": "65bd75bcef",
+            "question": "Why did the Paxton Boys attack the peaceful Conestoga in 1763?"
           },
           {
             "step": 5,
@@ -10963,7 +10918,8 @@ export default {
             "because": "Franklin negotiates retreat at Germantown.",
             "therefore": "Government weakness & deep splits exposed.",
             "outcome": "Government weakness & deep splits exposed.",
-            "prose_hash": "a1f99addeb"
+            "prose_hash": "a1f99addeb",
+            "question": "What did the 1764 march on Philadelphia reveal about Pennsylvania?"
           }
         ]
       },
@@ -11128,18 +11084,7 @@ export default {
           "definition": "Pennsylvania’s pacifist eastern government criticised by western settlers for weak frontier defence."
         }
       ],
-      "vocab_cloze_text": {
-        "text": "After {{0}} cut diplomatic gifts, the prophet {{1}} inspired {{2}}, which seized eight forts. London replied with the {{3}}, angering colonists. Meanwhile, the {{4}} murdered peaceful {{5}} neighbours and marched on Pennsylvania’s {{6}}.",
-        "blanks": [
-          "Jeffery Amherst",
-          "Neolin",
-          "Pontiac’s Rebellion",
-          "Proclamation Act",
-          "Paxton Boys",
-          "Conestoga",
-          "Quaker Assembly"
-        ]
-      },
+      "vocab_cloze_text": "After [Jeffery Amherst] cut diplomatic gifts, the prophet [Neolin] inspired [Pontiac’s Rebellion], which seized eight forts. London replied with the [Proclamation Act (1763)], angering colonists. Meanwhile, the [Paxton Boys] murdered peaceful [Conestoga] neighbours and marched on Pennsylvania’s [Quaker Assembly].",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,
@@ -11149,12 +11094,6 @@ export default {
             "question": "Which British minister took charge of war strategy in late 1757?",
             "answer": "William Pitt",
             "explanation": "Pitt focused Britain’s money and navy straight on North America."
-          },
-          {
-            "stage": 1,
-            "question": "How did Pitt win enthusiastic support from colonial assemblies?",
-            "answer": "Promising Parliament would repay colonial troop expenses",
-            "explanation": "Paying colonies broke the 1755–57 cooperation deadlock."
           },
           {
             "stage": 2,
@@ -11175,12 +11114,6 @@ export default {
             "explanation": "Wolfe was thirty-two years old during the siege."
           },
           {
-            "stage": 3,
-            "question": "Who commanded the defending French army at Quebec?",
-            "answer": "Marquis de Montcalm",
-            "explanation": "Both Wolfe and Montcalm died of wounds at Quebec."
-          },
-          {
             "stage": 4,
             "question": "Which final French city surrendered in September 1760?",
             "answer": "Montreal",
@@ -11197,6 +11130,18 @@ export default {
             "question": "Roughly how much national debt did Britain face by 1763?",
             "answer": "About £130 million",
             "explanation": "Pitt’s borrowed wealth fuelled the tax crisis of 1764–65."
+          },
+          {
+            "stage": 1,
+            "question": "How did Pitt win enthusiastic support from colonial assemblies?",
+            "answer": "He borrowed heavily to win North America",
+            "explanation": "Paying colonies broke the 1755–57 cooperation deadlock."
+          },
+          {
+            "stage": 1,
+            "question": "What role did the Royal Navy play in Pitt’s 1758 plan?",
+            "answer": "Blockading French ports to starve New France of troops and supplies",
+            "explanation": "Blockading France crippled French garrisons in Canada."
           },
           {
             "stage": 5,
@@ -12041,7 +11986,8 @@ export default {
             "because": "Grenville demands colonies pay defence share.",
             "therefore": "Salutary neglect ends permanently.",
             "outcome": "Salutary neglect ends permanently.",
-            "prose_hash": "b34e00be62"
+            "prose_hash": "b34e00be62",
+            "question": "Why did Britain end salutary neglect after 1763?"
           },
           {
             "step": 2,
@@ -12053,7 +11999,8 @@ export default {
             "because": "France is gone; colonists fear liberty loss.",
             "therefore": "Mutual distrust deepens across ports.",
             "outcome": "Mutual distrust deepens across ports.",
-            "prose_hash": "ff812dff04"
+            "prose_hash": "ff812dff04",
+            "question": "Why did 10,000 peacetime redcoats alarm American colonists?"
           },
           {
             "step": 3,
@@ -12065,7 +12012,8 @@ export default {
             "because": "Hits colonial trade during postwar slump.",
             "therefore": "Economic pain strikes northern ports.",
             "outcome": "Economic pain strikes northern ports.",
-            "prose_hash": "47c8c17d6d"
+            "prose_hash": "47c8c17d6d",
+            "question": "How did the Sugar Act (1764) differ from the Molasses Act?"
           },
           {
             "step": 4,
@@ -12077,7 +12025,8 @@ export default {
             "because": "Boston merchants face ruinous fines.",
             "therefore": "Merchants unite with colonial lawyers.",
             "outcome": "Merchants unite with colonial lawyers.",
-            "prose_hash": "1121e52b46"
+            "prose_hash": "1121e52b46",
+            "question": "Why did Boston merchants bitterly resist Halifax courts?"
           },
           {
             "step": 5,
@@ -12089,7 +12038,8 @@ export default {
             "because": "Slogan: “no taxation without representation.”",
             "therefore": "Sets protest blueprint for 1765 Stamp Act.",
             "outcome": "Sets protest blueprint for 1765 Stamp Act.",
-            "prose_hash": "5d1af31175"
+            "prose_hash": "5d1af31175",
+            "question": "How did colonists protest the Sugar Act during 1764?"
           }
         ]
       },
@@ -12250,32 +12200,22 @@ export default {
           "definition": "Boston lawyer who coined the constitutional argument against “taxation without representation.”"
         }
       ],
-      "vocab_cloze_text": {
-        "text": "Faced with £130 million in {{0}}, {{1}} kept a peacetime {{2}} and passed the {{3}}. Strict Halifax courts enraged {{4}}, sparking boycotts backed by {{5}} demanding consent before taxation.",
-        "blanks": [
-          "British war debt",
-          "George Grenville",
-          "standing army",
-          "Sugar Act",
-          "Boston merchants",
-          "James Otis"
-        ]
-      },
+      "vocab_cloze_text": "Faced with £130 million in [British war debt], [George Grenville] kept a peacetime [Standing army] and passed the [Sugar Act (1764)]. Strict Halifax courts enraged [Boston merchants], sparking boycotts backed by [James Otis] demanding consent before taxation.",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,
         "items": [
           {
             "stage": 1,
-            "question": "Why did General Jeffery Amherst stop giving gifts to Indigenous nations in 1761–63?",
-            "answer": "To save money after the war, viewing allies as conquered subjects",
-            "explanation": "Ending gunpowder gifts caused hardship and deep insult."
-          },
-          {
-            "stage": 1,
             "question": "Who was the Lenape spiritual prophet inspiring Indigenous unity in 1763?",
             "answer": "Neolin",
             "explanation": "Neolin urged rejection of European goods and alcohol."
+          },
+          {
+            "stage": 1,
+            "question": "What essential supply stopped flowing when Amherst cut diplomatic gifts?",
+            "answer": "Traditional gifts of cloth, rum, and gunpowder",
+            "explanation": "Cutting powder threatened winter survival for hunting communities."
           },
           {
             "stage": 2,
@@ -12304,14 +12244,8 @@ export default {
           {
             "stage": 4,
             "question": "Who were the Paxton Boys?",
-            "answer": "Armed Pennsylvania backcountry vigilantes",
+            "answer": "Angry Scots-Irish Paxton Boys attacking Conestoga neighbours",
             "explanation": "Mostly Scots-Irish settlers angered by frontier fear."
-          },
-          {
-            "stage": 4,
-            "question": "Which peaceful Indigenous community did the Paxton Boys massacre in December 1763?",
-            "answer": "The Conestoga",
-            "explanation": "Six died first, then fourteen inside Lancaster’s workhouse."
           },
           {
             "stage": 5,
@@ -12324,6 +12258,12 @@ export default {
             "question": "Who rode out to Germantown to persuade the Paxton Boys to turn back?",
             "answer": "Benjamin Franklin",
             "explanation": "Franklin also condemned the murders fiercely in print."
+          },
+          {
+            "stage": 1,
+            "question": "Why did General Jeffery Amherst stop giving gifts to Indigenous nations in 1761–63?",
+            "answer": "To save money after the war, viewing allies as conquered subjects",
+            "explanation": "Ending gunpowder gifts caused hardship and deep insult."
           }
         ]
       },
@@ -13194,7 +13134,8 @@ export default {
             "because": "Unites lawyers, printers & ordinary shoppers.",
             "therefore": "Nine colonies meet at Stamp Act Congress.",
             "outcome": "Nine colonies meet at Stamp Act Congress.",
-            "prose_hash": "e943415290"
+            "prose_hash": "e943415290",
+            "question": "Why did the Stamp Act (1765) trigger anger in all 13 colonies?"
           },
           {
             "step": 2,
@@ -13206,7 +13147,8 @@ export default {
             "because": "Parliament repeals tax yet passes Declaratory Act.",
             "therefore": "Colonists learn pressure works; issue unresolved.",
             "outcome": "Colonists learn pressure works; issue unresolved.",
-            "prose_hash": "0270cd5382"
+            "prose_hash": "0270cd5382",
+            "question": "How did the Sons of Liberty force repeal of the Stamp Act?"
           },
           {
             "step": 3,
@@ -13218,7 +13160,8 @@ export default {
             "because": "Breaks assembly salary leverage.",
             "therefore": "Non-importation slashes British goods.",
             "outcome": "Non-importation slashes British goods.",
-            "prose_hash": "8d7a2f7d42"
+            "prose_hash": "8d7a2f7d42",
+            "question": "Why did colonists oppose the Townshend Duties of 1767?"
           },
           {
             "step": 4,
@@ -13230,7 +13173,8 @@ export default {
             "because": "Competitors for jobs & angry street patrols.",
             "therefore": "Daily friction ignites taverns and docks.",
             "outcome": "Daily friction ignites taverns and docks.",
-            "prose_hash": "40f716d658"
+            "prose_hash": "40f716d658",
+            "question": "Why did sending British troops to Boston (1768) raise tension?"
           },
           {
             "step": 5,
@@ -13242,7 +13186,8 @@ export default {
             "because": "Revere’s print spreads outrage nationwide.",
             "therefore": "British reputation shattered; tea tax stays.",
             "outcome": "British reputation shattered; tea tax stays.",
-            "prose_hash": "a631602c64"
+            "prose_hash": "a631602c64",
+            "question": "Why was the Boston Massacre (1770) so damaging for Britain?"
           }
         ]
       },
@@ -13403,18 +13348,7 @@ export default {
           "definition": "Sailor and dockworker of African and Wampanoag descent—the first killed at the Boston Massacre."
         }
       ],
-      "vocab_cloze_text": {
-        "text": "After Parliament passed the {{0}}, the {{1}} and {{2}} organised boycotts until repeal came beside the {{3}}. Soon the {{4}} brought troops to Boston, exploding in the {{5}}, where {{6}} fell first.",
-        "blanks": [
-          "Stamp Act",
-          "Sons of Liberty",
-          "Daughters of Liberty",
-          "Declaratory Act",
-          "Townshend Duties",
-          "Boston Massacre",
-          "Crispus Attucks"
-        ]
-      },
+      "vocab_cloze_text": "After Parliament passed the [Stamp Act (1765)], the [Sons of Liberty] and [Daughters of Liberty] organised boycotts until repeal came beside the [Declaratory Act (1766)]. Soon the [Townshend Duties (1767)] brought troops to Boston, exploding in the [Boston Massacre (1770)], where [Crispus Attucks] fell first.",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,
@@ -13426,34 +13360,16 @@ export default {
             "explanation": "Grenville insisted wealthy colonies share Britain’s debt burden."
           },
           {
-            "stage": 1,
-            "question": "Why did Britain feel urgent financial pressure after 1763?",
-            "answer": "National debt doubled past £130 million",
-            "explanation": "British domestic taxpayers were already rioting at home."
-          },
-          {
             "stage": 2,
             "question": "Roughly how many peacetime British troops stayed in America after 1763?",
             "answer": "About 10,000",
             "explanation": "Costing roughly £350,000 every year."
           },
           {
-            "stage": 2,
-            "question": "Why did keeping a peacetime standing army alarm American colonists?",
-            "answer": "With France gone, colonists feared troops threatened their liberties",
-            "explanation": "British political tradition viewed standing armies with deep suspicion."
-          },
-          {
             "stage": 3,
             "question": "When did Parliament pass the Sugar Act?",
             "answer": "April 1764",
             "explanation": "It marked the formal end of salutary neglect."
-          },
-          {
-            "stage": 3,
-            "question": "How did the Sugar Act alter the old 1733 molasses tax rate?",
-            "answer": "Cut it in half from 6d to 3d per gallon, but enforced it strictly",
-            "explanation": "Grenville hoped lower duties would end smuggling—and raise money."
           },
           {
             "stage": 4,
@@ -13478,6 +13394,24 @@ export default {
             "question": "How many colonial assemblies sent formal protests against the Sugar Act?",
             "answer": "Nine",
             "explanation": "Coordinated petitions laid groundwork for unified action in 1765."
+          },
+          {
+            "stage": 1,
+            "question": "Why did Britain feel urgent financial pressure after 1763?",
+            "answer": "National debt doubled past £130 million",
+            "explanation": "British domestic taxpayers were already rioting at home."
+          },
+          {
+            "stage": 2,
+            "question": "Why did keeping a peacetime standing army alarm American colonists?",
+            "answer": "With France gone, colonists feared troops threatened their liberties",
+            "explanation": "British political tradition viewed standing armies with deep suspicion."
+          },
+          {
+            "stage": 3,
+            "question": "How did the 1764 Sugar Act change the 1733 Molasses Act duty?",
+            "answer": "Cut from sixpence per gallon down to threepence",
+            "explanation": "Grenville hoped lower duties would end smuggling—and raise money."
           }
         ]
       },
@@ -14324,7 +14258,8 @@ export default {
             "because": "342 chests worth £10,000 dumped in harbour.",
             "therefore": "London vows harsh exemplary punishment.",
             "outcome": "London vows harsh exemplary punishment.",
-            "prose_hash": "c953b087c8"
+            "prose_hash": "c953b087c8",
+            "question": "Why did colonists carry out the Boston Tea Party (1773)?"
           },
           {
             "step": 2,
@@ -14336,7 +14271,8 @@ export default {
             "because": "Quebec Act scares Protestant colonies too.",
             "therefore": "Other colonies fear losing their charters next.",
             "outcome": "Other colonies fear losing their charters next.",
-            "prose_hash": "48a4e1f303"
+            "prose_hash": "48a4e1f303",
+            "question": "How did the Intolerable Acts punish Massachusetts?"
           },
           {
             "step": 3,
@@ -14348,7 +14284,8 @@ export default {
             "because": "Launch colony-wide boycott & militia drills.",
             "therefore": "Isolated Boston becomes shared American cause.",
             "outcome": "Isolated Boston becomes shared American cause.",
-            "prose_hash": "c6b3c4e9a2"
+            "prose_hash": "c6b3c4e9a2",
+            "question": "Why was the First Continental Congress (1774) a turning point?"
           },
           {
             "step": 4,
@@ -14360,7 +14297,8 @@ export default {
             "because": "Farmers ambush retreat: 273 British losses.",
             "therefore": "Political crisis flips into armed war.",
             "outcome": "Political crisis flips into armed war.",
-            "prose_hash": "96f14fa8e0"
+            "prose_hash": "96f14fa8e0",
+            "question": "How did fighting erupt at Lexington and Concord in April 1775?"
           },
           {
             "step": 5,
@@ -14372,7 +14310,8 @@ export default {
             "because": "Declares colonies in open rebellion.",
             "therefore": "Full War of Independence begins.",
             "outcome": "Full War of Independence begins.",
-            "prose_hash": "fc9ab4bacf"
+            "prose_hash": "fc9ab4bacf",
+            "question": "How did the Second Continental Congress prepare for war?"
           }
         ]
       },
@@ -14533,28 +14472,11 @@ export default {
           "definition": "Congress’s final July 1775 plea for peace, rejected by King George III."
         }
       ],
-      "vocab_cloze_text": {
-        "text": "After the {{0}}, Parliament passed the {{1}} and {{2}}. That united twelve colonies in the {{3}}. When fighting struck at {{4}}, the {{5}} built an army yet sent the failed {{6}}.",
-        "blanks": [
-          "Boston Tea Party",
-          "Intolerable Acts",
-          "Quebec Act",
-          "First Continental Congress",
-          "Lexington and Concord",
-          "Second Continental Congress",
-          "Olive Branch Petition"
-        ]
-      },
+      "vocab_cloze_text": "After the [Boston Tea Party (1773)], Parliament passed the [Intolerable Acts (1774)] and [Quebec Act (1774)]. That united twelve colonies in the [First Continental Congress]. When fighting struck at [Lexington and Concord], the [Second Continental Congress] built an army yet sent the failed [Olive Branch Petition].",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,
         "items": [
-          {
-            "stage": 1,
-            "question": "Why was the Stamp Act (1765) different from earlier colonial port duties?",
-            "answer": "It was the first direct internal tax inside all 13 colonies",
-            "explanation": "Newspapers, deeds, and playing cards all needed royal stamps."
-          },
           {
             "stage": 1,
             "question": "In what currency did Stamp Act stamps have to be bought?",
@@ -14568,12 +14490,6 @@ export default {
             "explanation": "Adams rallied street crowds, merchants, and printers alike."
           },
           {
-            "stage": 2,
-            "question": "How did Daughters of Liberty help defeat the Stamp Act and Townshend Duties?",
-            "answer": "Weaving homespun cloth and boycotting British imports",
-            "explanation": "Household boycotts slashed British factory profits."
-          },
-          {
             "stage": 3,
             "question": "Which goods were taxed under the Townshend Duties of 1767?",
             "answer": "Tea, glass, lead, paint, and paper",
@@ -14582,7 +14498,7 @@ export default {
           {
             "stage": 3,
             "question": "What hidden political aim lay behind the Townshend Duties?",
-            "answer": "Paying governors’ salaries to remove colonial assembly leverage",
+            "answer": "Paying royal governors’ salaries directly from port taxes",
             "explanation": "Colonists feared losing their vital power of the purse."
           },
           {
@@ -14594,7 +14510,7 @@ export default {
           {
             "stage": 4,
             "question": "Roughly how many British redcoats occupied Boston in 1768?",
-            "answer": "4,000 in a town of 16,000",
+            "answer": "Four thousand redcoats in a town of sixteen thousand",
             "explanation": "One soldier for every four residents fuelled daily anger."
           },
           {
@@ -14608,6 +14524,18 @@ export default {
             "question": "Who was the first civilian killed at the Boston Massacre?",
             "answer": "Crispus Attucks",
             "explanation": "A sailor and dockworker of African and Wampanoag descent."
+          },
+          {
+            "stage": 1,
+            "question": "Why was the Stamp Act (1765) different from earlier colonial port duties?",
+            "answer": "It was the first direct internal tax inside all 13 colonies",
+            "explanation": "Newspapers, deeds, and playing cards all needed royal stamps."
+          },
+          {
+            "stage": 2,
+            "question": "How did Daughters of Liberty help defeat the Stamp Act and Townshend Duties?",
+            "answer": "Weaving homespun cloth and boycotting British imports",
+            "explanation": "Household boycotts slashed British factory profits."
           }
         ]
       },
@@ -15454,7 +15382,8 @@ export default {
             "because": "Breaks lingering colonial loyalty to Crown.",
             "therefore": "Public opinion swings to independence.",
             "outcome": "Public opinion swings to independence.",
-            "prose_hash": "e67f0a1b98"
+            "prose_hash": "e67f0a1b98",
+            "question": "Why was Common Sense so persuasive in early 1776?"
           },
           {
             "step": 2,
@@ -15466,7 +15395,8 @@ export default {
             "because": "Invites foreign powers to back new nation.",
             "therefore": "Cut anti-slavery line keeps South inside.",
             "outcome": "Cut anti-slavery line keeps South inside.",
-            "prose_hash": "aafb72f0b4"
+            "prose_hash": "aafb72f0b4",
+            "question": "What did Jefferson’s Declaration claim—and leave out?"
           },
           {
             "step": 3,
@@ -15478,7 +15408,8 @@ export default {
             "because": "Von Steuben turns militia into regulars.",
             "therefore": "Patriot army survives worst British blows.",
             "outcome": "Patriot army survives worst British blows.",
-            "prose_hash": "536b4afe5a"
+            "prose_hash": "536b4afe5a",
+            "question": "How did Washington keep the Continental Army alive?"
           },
           {
             "step": 4,
@@ -15490,7 +15421,8 @@ export default {
             "because": "6,000 British soldiers surrender.",
             "therefore": "Proves America can win the war.",
             "outcome": "Proves America can win the war.",
-            "prose_hash": "c986a1be5a"
+            "prose_hash": "c986a1be5a",
+            "question": "Why did British General Burgoyne surrender at Saratoga?"
           },
           {
             "step": 5,
@@ -15502,7 +15434,8 @@ export default {
             "because": "Want revenge for 1763 Treaty of Paris.",
             "therefore": "Britain stretched thinly around the globe.",
             "outcome": "Britain stretched thinly around the globe.",
-            "prose_hash": "7b60b5d5d9"
+            "prose_hash": "7b60b5d5d9",
+            "question": "How did French and Spanish entry change the war?"
           }
         ]
       },
@@ -15663,27 +15596,11 @@ export default {
           "definition": "Treaty negotiated by Franklin bringing French navy, troops, gunpowder, and loans."
         }
       ],
-      "vocab_cloze_text": {
-        "text": "{{0}} swayed colonists toward the {{1}} of 1776. After {{2}} revived morale and {{3}} forged discipline, victory at {{4}} unlocked the vital {{5}} of 1778 and Spanish entry in 1779.",
-        "blanks": [
-          "Common Sense",
-          "Declaration of Independence",
-          "Trenton",
-          "Valley Forge",
-          "Saratoga",
-          "French alliance"
-        ]
-      },
+      "vocab_cloze_text": "[Common Sense] swayed colonists toward the [Declaration of Independence] of 1776. After [Trenton] revived morale and [Valley Forge] forged discipline, victory at [Saratoga (1777)] unlocked the vital [French alliance (1778)] and Spanish entry in 1779.",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,
         "items": [
-          {
-            "stage": 1,
-            "question": "Why did patriots reject cheaper tea under the May 1773 Tea Act?",
-            "answer": "It kept the tiny tea tax to prove Parliament’s right to tax them",
-            "explanation": "Accepting cheap taxed tea meant accepting Parliamentary taxation."
-          },
           {
             "stage": 1,
             "question": "How many chests of East India tea were dumped at the Boston Tea Party?",
@@ -15729,7 +15646,7 @@ export default {
           {
             "stage": 5,
             "question": "When did the Second Continental Congress first gather in Philadelphia?",
-            "answer": "May 1775",
+            "answer": "Delegates reconvened in Philadelphia for the Second Congress",
             "explanation": "Weeks after bloodshed at Lexington and Concord."
           },
           {
@@ -15737,6 +15654,12 @@ export default {
             "question": "Whom did Congress appoint commander-in-chief of the new Continental Army?",
             "answer": "George Washington",
             "explanation": "Picking a Virginian bound southern colonies to New England."
+          },
+          {
+            "stage": 1,
+            "question": "Why did patriots reject cheaper tea under the May 1773 Tea Act?",
+            "answer": "It kept the tiny tea tax to prove Parliament’s right to tax them",
+            "explanation": "Accepting cheap taxed tea meant accepting Parliamentary taxation."
           }
         ]
       },
@@ -16598,7 +16521,8 @@ export default {
             "because": "Cities won yet countryside stays Patriot.",
             "therefore": "Redcoats bleed men and cash steadily.",
             "outcome": "Redcoats bleed men and cash steadily.",
-            "prose_hash": "b6c5120a17"
+            "prose_hash": "b6c5120a17",
+            "question": "Why did British mistakes undermine a richer, stronger empire?"
           },
           {
             "step": 2,
@@ -16610,7 +16534,8 @@ export default {
             "because": "Backcountry raids wear British army down.",
             "therefore": "Cornwallis retreats into Yorktown peninsula.",
             "outcome": "Cornwallis retreats into Yorktown peninsula.",
-            "prose_hash": "b0c54e3b54"
+            "prose_hash": "b0c54e3b54",
+            "question": "Why did Britain’s Southern Strategy stall under Cornwallis?"
           },
           {
             "step": 3,
@@ -16622,7 +16547,8 @@ export default {
             "because": "No rescue or food reaches 8,000 redcoats.",
             "therefore": "Cornwallis surrenders on 19 Oct 1781.",
             "outcome": "Cornwallis surrenders on 19 Oct 1781.",
-            "prose_hash": "d761298041"
+            "prose_hash": "d761298041",
+            "question": "How did allied forces trap Cornwallis at Yorktown?"
           },
           {
             "step": 4,
@@ -16634,7 +16560,8 @@ export default {
             "because": "Votes to halt American offensives.",
             "therefore": "Opens direct peace talks in Paris.",
             "outcome": "Opens direct peace talks in Paris.",
-            "prose_hash": "14f2603361"
+            "prose_hash": "14f2603361",
+            "question": "How did Franklin win generous terms in Paris?"
           },
           {
             "step": 5,
@@ -16646,7 +16573,8 @@ export default {
             "because": "Indigenous allies excluded completely.",
             "therefore": "New republic born amid fresh dispossession.",
             "outcome": "New republic born amid fresh dispossession.",
-            "prose_hash": "5463ed6c8a"
+            "prose_hash": "5463ed6c8a",
+            "question": "What did the Peace of Paris settle—and ignore?"
           }
         ]
       },
@@ -16807,18 +16735,7 @@ export default {
           "definition": "Treaty recognising US independence to the Mississippi, signed with Franklin, Adams, and Jay."
         }
       ],
-      "vocab_cloze_text": {
-        "text": "Repeated {{0}} forced {{1}} into Virginia, where {{2}} and {{3}} sealed his trap at {{4}}. {{5}}’s cabinet fell, leading Franklin to secure the {{6}} extending America to the Mississippi.",
-        "blanks": [
-          "British mistakes",
-          "Charles Cornwallis",
-          "Admiral de Grasse",
-          "Rochambeau",
-          "Yorktown",
-          "Lord North",
-          "Peace of Paris"
-        ]
-      },
+      "vocab_cloze_text": "Repeated [British mistakes] forced [Charles Cornwallis] into Virginia, where [Admiral de Grasse] and [Rochambeau] sealed his trap at [Yorktown (1781)]. [Lord North]’s cabinet fell, leading Franklin to secure the [Peace of Paris (1783)] extending America to the Mississippi.",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,
@@ -17736,7 +17653,8 @@ export default {
             "because": "Tens of thousands flee plantations in wartime.",
             "therefore": "Slavery disrupted yet survives in South.",
             "outcome": "Slavery disrupted yet survives in South.",
-            "prose_hash": "cf72922c94"
+            "prose_hash": "cf72922c94",
+            "question": "How did independence affect slavery differently in North and South?"
           },
           {
             "step": 2,
@@ -17748,7 +17666,8 @@ export default {
             "because": "Birchtown faces racism & rocky small plots.",
             "therefore": "1,200 sail on to Sierra Leone (1792).",
             "outcome": "1,200 sail on to Sierra Leone (1792).",
-            "prose_hash": "d6a61a34cc"
+            "prose_hash": "d6a61a34cc",
+            "question": "What happened to Black Loyalists who evacuated New York in 1783?"
           },
           {
             "step": 3,
@@ -17760,7 +17679,8 @@ export default {
             "because": "US settlers flood over Appalachians.",
             "therefore": "Rapid dispossession across Ohio & NY.",
             "outcome": "Rapid dispossession across Ohio & NY.",
-            "prose_hash": "22202cd8d5"
+            "prose_hash": "22202cd8d5",
+            "question": "Why was American independence devastating for Indigenous peoples?"
           },
           {
             "step": 4,
@@ -17772,7 +17692,8 @@ export default {
             "because": "Paris pledges go largely ignored.",
             "therefore": "Mass evacuation from NY & Charleston.",
             "outcome": "Mass evacuation from NY & Charleston.",
-            "prose_hash": "8f9b92d349"
+            "prose_hash": "8f9b92d349",
+            "question": "Why did 60,000 to 80,000 Loyalists flee the United States?"
           },
           {
             "step": 5,
@@ -17784,7 +17705,8 @@ export default {
             "because": "Create New Brunswick & loyal Upper Canada.",
             "therefore": "British North America takes lasting shape.",
             "outcome": "British North America takes lasting shape.",
-            "prose_hash": "13a607aa82"
+            "prose_hash": "13a607aa82",
+            "question": "How did Loyalist resettlement transform Nova Scotia and Niagara?"
           }
         ]
       },
@@ -17947,18 +17869,7 @@ export default {
           "definition": "Key Canadian resettlement hubs creating New Brunswick and loyal Upper Canada."
         }
       ],
-      "vocab_cloze_text": {
-        "text": "After {{0}}, 3,000+ Black Loyalists evacuated via the {{1}} to build {{2}}. Meanwhile, the {{3}} ravaged Iroquois towns alongside leader {{4}}, while 60,000–80,000 {{5}} resettled in {{6}}.",
-        "blanks": [
-          "Lord Dunmore’s Proclamation",
-          "Book of Negroes",
-          "Birchtown",
-          "Sullivan Expedition",
-          "Joseph Brant",
-          "Loyalists",
-          "Niagara & Nova Scotia"
-        ]
-      },
+      "vocab_cloze_text": "After [Lord Dunmore’s Proclamation], 3,000+ Black Loyalists evacuated via the [Book of Negroes] to build [Birchtown]. Meanwhile, the [Sullivan Expedition (1779)] ravaged Iroquois towns alongside leader [Thayendanegea (Joseph Brant)], while 60,000–80,000 [Loyalists] resettled in [Niagara & Nova Scotia].",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,
@@ -17982,12 +17893,6 @@ export default {
             "explanation": "Cornwallis captured Charleston yet bled supplies inland."
           },
           {
-            "stage": 2,
-            "question": "What miscalculation wrecked Britain’s Southern Strategy?",
-            "answer": "Assuming far more Loyalists would rise up inland than actually did",
-            "explanation": "Backcountry Patriot guerrillas harassed British columns relentlessly."
-          },
-          {
             "stage": 3,
             "question": "When did Lord Cornwallis surrender at Yorktown?",
             "answer": "19 October 1781",
@@ -18006,12 +17911,6 @@ export default {
             "explanation": "North’s cabinet collapsed soon after."
           },
           {
-            "stage": 4,
-            "question": "Why did Britain stop fighting America soon after Yorktown?",
-            "answer": "Tax fatigue and global war against France, Spain, and the Dutch",
-            "explanation": "Britain chose to save India and the West Indies instead."
-          },
-          {
             "stage": 5,
             "question": "When was the Peace of Paris officially signed?",
             "answer": "3 September 1783",
@@ -18019,9 +17918,21 @@ export default {
           },
           {
             "stage": 5,
-            "question": "What western border did Britain grant the new United States in 1783?",
-            "answer": "The Mississippi River",
-            "explanation": "Massive expansion west of the 1763 Proclamation Line."
+            "question": "Which former British territory returned to Spain in 1783?",
+            "answer": "Florida",
+            "explanation": "Spain reclaimed both East and West Florida."
+          },
+          {
+            "stage": 2,
+            "question": "What problem did Cornwallis meet in Georgia and the Carolinas in 1780?",
+            "answer": "Loyalists were badly outnumbered by backcountry Patriot guerrillas",
+            "explanation": "Backcountry Patriot guerrillas harassed British columns relentlessly."
+          },
+          {
+            "stage": 4,
+            "question": "Why did Britain stop fighting America soon after Yorktown?",
+            "answer": "Tax fatigue and global war against France, Spain, and the Dutch",
+            "explanation": "Britain chose to save India and the West Indies instead."
           }
         ]
       },

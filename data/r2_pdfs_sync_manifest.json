@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-24T15:31:42.454Z",
+  "updatedAt": "2026-12-24T16:19:54.394Z",
   "files": {
     "pdfs/american_west_pupil_workbook_KT1_markscheme.pdf": {
       "sha256": "2d80d98d06d9cd5074986f80a8ab15f8c1754dce3055cee7963fb6b5b1fbbfab",
@@ -16629,25 +16629,25 @@
       "uploadedAt": "2026-12-19T18:42:43.325Z"
     },
     "pdfs/historystep_school_dpo_safeguarding_summary.pdf": {
-      "sha256": "88f67b3a2da798cd1daee4b1ba758568300c95c0b213fb5e09b93008af887485",
-      "md5": "40a8a88074f82d358a114f8a4a8da6cc",
-      "bytes": 148903,
-      "mtimeMs": 1798042693883,
-      "uploadedAt": "2026-12-23T16:21:14.762Z"
+      "sha256": "012de8a3bcbb748f31176e934aba33860ba4914fa34e49eaedb9278722cc5c48",
+      "md5": "c062a5690e743880bfc42fab2a2f7fe0",
+      "bytes": 148822,
+      "mtimeMs": 1798128702853,
+      "uploadedAt": "2026-12-24T16:11:45.265Z"
     },
     "pdfs/historystep_teacher_hod_brief.pdf": {
-      "sha256": "8d46a87ed41c7bafc5a6c96b15b162faed1bedf4007c5ee3cb8eadd966370f09",
-      "md5": "39479063c67eaef1ca4a29dab68924e0",
-      "bytes": 151504,
-      "mtimeMs": 1798042694709,
-      "uploadedAt": "2026-12-23T16:21:14.771Z"
+      "sha256": "dcf3982dd9917f9406ea231e2b1c923fa1d10f1aefd6387ad8009f897ae24db2",
+      "md5": "ab162fcbd68c605e18cfeb2cb4b9b05a",
+      "bytes": 151403,
+      "mtimeMs": 1798128703470,
+      "uploadedAt": "2026-12-24T16:11:45.212Z"
     },
     "pdfs/historystep_whole_school_course_catalogue.pdf": {
-      "sha256": "8b1ef8eed4f28198f289e41130aab83442d79a97ab8e78a71ced481c4493d2b9",
-      "md5": "5f2a5e46b1b451f37cbce3fdba78c365",
-      "bytes": 331307,
-      "mtimeMs": 1798042692358,
-      "uploadedAt": "2026-12-23T16:21:14.781Z"
+      "sha256": "45215af7c5549c6ae0491a9dad557fcbd6a6ca69a5a98a5f3b72bc5b7c0f9c7d",
+      "md5": "e43b39dce6a553d0b3eb6f57b9d032e6",
+      "bytes": 332702,
+      "mtimeMs": 1798128701693,
+      "uploadedAt": "2026-12-24T16:11:45.211Z"
     },
     "pdfs/ks1_nurses_who_changed_history/ks1_nurses_who_changed_history_carpet_slides.pdf": {
       "sha256": "f5aecdddbeaedc2b81b20b412e3dcbb2914e161e257d99c2bf838c2022761522",
@@ -17616,11 +17616,11 @@
       "uploadedAt": "2026-12-24T15:31:36.695Z"
     },
     "pdfs/british_america_textbook_KT1.pdf": {
-      "sha256": "bcde741137b1c51023ffae4f55dc990d961925ef198942f3ea7848ca80d1da87",
-      "md5": "b166ad844d89b608db907bd798ef294d",
-      "bytes": 1327663,
-      "mtimeMs": 1798125488876,
-      "uploadedAt": "2026-12-24T15:31:36.820Z"
+      "sha256": "f50cbc6fa915de32c8d9c454007be0c1c26678ea8a30fc69f6f05af2e7284cae",
+      "md5": "effa28a266ec73d098feda3526d0db21",
+      "bytes": 1321470,
+      "mtimeMs": 1798129184682,
+      "uploadedAt": "2026-12-24T16:19:54.374Z"
     },
     "pdfs/british_america/british_america_lesson_01_workbook.pdf": {
       "sha256": "4251e26cea8e52a73bcc9bab47383a0c617e1ef4d372311b4589180d823c8c67",
@@ -17637,11 +17637,11 @@
       "uploadedAt": "2026-12-24T15:31:36.857Z"
     },
     "pdfs/british_america_textbook_KT2.pdf": {
-      "sha256": "dcdc03c57bc1a4a4b0b2aa32af7573be60807a1355056dff6bb6e21e90a060be",
-      "md5": "3dd9a97b6b9dfdfd31df20cac0a75c70",
-      "bytes": 1945571,
-      "mtimeMs": 1798125491129,
-      "uploadedAt": "2026-12-24T15:31:36.928Z"
+      "sha256": "2e7f69f533380d6c4c8e7050fcf1fd85b79d51b728544d25e9ad5d9e361f6eea",
+      "md5": "cfea9d7de52b1bf4ae081e4df0761ec0",
+      "bytes": 1940462,
+      "mtimeMs": 1798129188565,
+      "uploadedAt": "2026-12-24T16:19:54.373Z"
     },
     "pdfs/british_america/british_america_lesson_02_workbook.pdf": {
       "sha256": "c2f75c9ba5517fa3dc281bf87deea040a7d9ab41ec6aea6c3d0b6b91e51fe6c0",
@@ -17651,18 +17651,18 @@
       "uploadedAt": "2026-12-24T15:31:36.959Z"
     },
     "pdfs/british_america_textbook_KT3.pdf": {
-      "sha256": "69ee4d5a1b6a2774935c1d2d5ee907c57c9f182221c907d24c11f7070e9c8516",
-      "md5": "b72879c37fb5e6b7dec808ed4e14a1fa",
-      "bytes": 1855517,
-      "mtimeMs": 1798125493379,
-      "uploadedAt": "2026-12-24T15:31:37.025Z"
+      "sha256": "bc9e767b4b85674756c854d2330441b2dbca19ac01fd3ad3e66f5942987654be",
+      "md5": "e508251be5fa545083707fde129a8e83",
+      "bytes": 1838945,
+      "mtimeMs": 1798129191756,
+      "uploadedAt": "2026-12-24T16:19:54.393Z"
     },
     "pdfs/british_america_textbook.pdf": {
-      "sha256": "39e7a542b5bf07968d25187ffa1618a4a4283330a65bb3c0756cf72f5848a8ad",
-      "md5": "47eec4c59dbe033cb0cb8d8f0e85cf7a",
-      "bytes": 2169454,
-      "mtimeMs": 1798125485476,
-      "uploadedAt": "2026-12-24T15:31:37.029Z"
+      "sha256": "6ef40b826891a81533951c77f9e475efb3c4714de8bb7daebd8becdc418c7d59",
+      "md5": "4f14c77a9213e18c4b30a0ba307774fd",
+      "bytes": 2090364,
+      "mtimeMs": 1798129180528,
+      "uploadedAt": "2026-12-24T16:19:54.390Z"
     },
     "pdfs/british_america/british_america_lesson_03_workbook.pdf": {
       "sha256": "cc4886c96132e8db27021eb1bda058c8dbefada797a0ae80bcffc3f419a85034",
@@ -17838,6 +17838,20 @@
       "bytes": 68758,
       "mtimeMs": 1798124993844,
       "uploadedAt": "2026-12-24T15:31:39.113Z"
+    },
+    "pdfs/british_america_1min_revision_pack.pdf": {
+      "sha256": "ba4015b14d036737b7c794232e8f7135921cf3be4d6517d8b176da4d4b585e88",
+      "md5": "3a1683dc251178331c41260df0ab952a",
+      "bytes": 1863736,
+      "mtimeMs": 1798126575674,
+      "uploadedAt": "2026-12-24T16:10:41.801Z"
+    },
+    "pdfs/british_america_1min_revision_cards.pdf": {
+      "sha256": "3f65ce9626bc6800ebc0334dce6b58ca0ba1050f5f15407cba44fdc65988bfc6",
+      "md5": "49be7e89a269ec3e7987c2cdb67a81c8",
+      "bytes": 2542719,
+      "mtimeMs": 1798126581825,
+      "uploadedAt": "2026-12-24T16:10:41.858Z"
     }
   }
 }

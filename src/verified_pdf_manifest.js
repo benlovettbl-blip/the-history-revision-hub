@@ -478,6 +478,8 @@ export const VERIFIED_PDFS = new Set([
   "/pdfs/british_america/british_america_lesson_15_workbook.pdf",
   "/pdfs/british_america/british_america_lesson_16_workbook.pdf",
   "/pdfs/british_america/british_america_source_bibliography.pdf",
+  "/pdfs/british_america_1min_revision_cards.pdf",
+  "/pdfs/british_america_1min_revision_pack.pdf",
   "/pdfs/british_america_mastery_pack_FULL.pdf",
   "/pdfs/british_america_pupil_workbook.pdf",
   "/pdfs/british_america_pupil_workbook_KT1.pdf",

@@ -333,6 +333,7 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
     currentUnitId === 'eee' ||
     currentUnitId === 'usa' ||
     currentUnitId === 'spain_new_world' ||
+    currentUnitId === 'british_america' ||
     currentUnitId === 'american_west' ||
     currentUnitId === 'anglo_saxon_norman' ||
     currentUnitId === 'richard_and_john' ||
@@ -984,6 +985,42 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
           image: '/images/spain_new_world/l11_banner_potosi_cerro_rico.jpg',
           bgPos: 'center 35%',
           enquiry: 'How did Pizarro conquer Peru, why did the 1542 New Laws spark revolt, and how did Potosí silver transform Spain?',
+        },
+      ];
+    } else if (
+      currentUnitId === 'british_america' ||
+      (currentUnitData && currentUnitData.title && currentUnitData.title.includes('British America'))
+    ) {
+      periods = [
+        {
+          id: 'KT1',
+          title: 'Key Topic 1: British settlement in North America, 1713–41',
+          prefix: 'KT 1',
+          gradient: 'linear-gradient(135deg, #0c4a6e, #0369a1)',
+          border: '#0284c7',
+          image: '/images/british_america/cover_british_america.jpg',
+          bgPos: 'center 35%',
+          enquiry: 'How did immigration, Atlantic trade, piracy suppression, slavery, and revolts shape British North America to 1741?',
+        },
+        {
+          id: 'KT2',
+          title: 'Key Topic 2: A disrupted society, 1742–64',
+          prefix: 'KT 2',
+          gradient: 'linear-gradient(135deg, #78350f, #b45309)',
+          border: '#d97706',
+          image: '/images/british_america/l09_banner_quebec_1759.jpg',
+          bgPos: 'center 35%',
+          enquiry: 'How did religious revival, Enlightenment ideas, imperial war, Pontiac, and the Sugar Act disrupt colonial loyalty?',
+        },
+        {
+          id: 'KT3',
+          title: 'Key Topic 3: The loss of an empire, 1765–83',
+          prefix: 'KT 3',
+          gradient: 'linear-gradient(135deg, #7f1d1d, #991b1b)',
+          border: '#b91c1c',
+          image: '/images/british_america/l15_banner_yorktown_1781.jpg',
+          bgPos: 'center 35%',
+          enquiry: 'How did tax resistance escalate into independence, Saratoga, Yorktown, and Loyalist exile by 1783?',
         },
       ];
     } else if (

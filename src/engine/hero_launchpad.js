@@ -771,7 +771,7 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
       }
     } catch (e) {}
   }
-  const hasAnyCloze = Array.isArray(unitData?.lessons) && unitData.lessons.some((l) => l?.vocab_cloze_text && l.vocab_cloze_text.includes('['));
+  const hasAnyCloze = Array.isArray(unitData?.lessons) && unitData.lessons.some((l) => typeof l?.vocab_cloze_text === 'string' && l.vocab_cloze_text.includes('['));
   const mobileFirstStoryLessonId =
     (Array.isArray(unitData?.lessons) &&
       (unitData.lessons[mobileResumeIdx]?.id || unitData.lessons[0]?.id)) ||

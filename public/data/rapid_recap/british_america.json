@@ -5,7 +5,9 @@
   "boards": [
     "Edexcel 1HI0 Paper 2 (P2)"
   ],
-  "designNotes": "Board-agnostic 1-Min Recaps across all 16 British America enquiries (1713–83): settlement, piracy, slavery, Stono, New York Conspiracy, smuggling, Great Awakening, Enlightenment, French & Indian War, Quebec, Pontiac, Paxton Boys, Sugar/Stamp/Townshend/Tea crises, Independence, Saratoga, Yorktown, Peace of Paris, Loyalists, Black Loyalists, and Haudenosaunee nations.",
+  "voiceLabel": "2-Voice Studio British — Zero Music",
+  "lessonCount": 16,
+  "totalDurationSec": 1215.4,
   "lessons": [
     {
       "id": "lesson_1",
@@ -15,7 +17,9 @@
       "lens": "consequence",
       "lensLabel": "3 IMPACTS + VERDICT",
       "hookQuestion": "How Did Growth Reshape the Thirteen Colonies?",
-      "hookSpoken": "How did expansion and immigration transform colonial society between 1713 and 1741?",
+      "audioPath": "/audio/rapid_recap/british_america/rapid_map_lesson_1.mp3",
+      "totalAudioDuration": 70.52,
+      "avgWpm": 139.5,
       "nodes": [
         {
           "tag": "1713–1741 GROWTH",
@@ -26,9 +30,7 @@
             "Great Wagon Road west"
           ],
           "color": "#38BDF8",
-          "spoken": "First, rapid growth and immigration reshaped the pattern of settlement. Between 1713 and 1741, colonial numbers more than doubled toward 900,000 as Scots-Irish and German migrants travelled inland along the Great Wagon Road.",
           "judgementLine": "Crowded coasts pushed settlers inland",
-          "judgementSpoken": "Rising land costs pushed newcomers straight onto the Appalachian frontier.",
           "boost": [
             "Colonial Population Doubled",
             "Philadelphia Became the",
@@ -61,9 +63,7 @@
             "Poor waged labourers"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, fast expansion deepened tensions between social groups. Wealthy eastern merchants and planters dominated colonial assemblies, while backcountry farmers resented paying taxes without local courts or forts, and poor labourers competed with enslaved workers. These tensions among social groups reshaped economic developments.",
           "judgementLine": "East–west class friction grew sharper",
-          "judgementSpoken": "Unequal representation bred resentment between coastal elites and inland settlers.",
           "boost": [
             "Eastern Elites Controlled",
             "Lack of Forts and Courts",
@@ -96,9 +96,7 @@
             "Appalachian borderland"
           ],
           "color": "#FB7185",
-          "spoken": "Third, colonial government split power sharply between London governors and elected local assemblies that controlled taxes. Meanwhile, beyond the Appalachian ridge, powerful Indigenous nations traded with Britain and France while blocking easy British expansion.",
           "judgementLine": "Local voters guarded tax power early",
-          "judgementSpoken": "Colonial assemblies built habits of self-rule long before the 1760s.",
           "boost": [
             "Elected Assemblies",
             "White Male Property Owners",
@@ -128,9 +126,66 @@
         "winningNodeIndex": 0,
         "headline": "Expansion Transformed Colonial Geography",
         "sub": "Immigration sparked inland settlement & friction",
-        "introSpoken": "Verdict: surging population and immigration created the biggest impact — here is why.",
         "counter": "Local elected assemblies mattered deeply because they taught colonists to guard tax power decades before Parliament intervened."
-      }
+      },
+      "beats": [
+        {
+          "stageIdx": 0,
+          "start": 0,
+          "dur": 5.362,
+          "voiceEnd": 5.227,
+          "spoken": "How did expansion and immigration transform colonial society between 1713 and 1741?"
+        },
+        {
+          "stageIdx": 1,
+          "start": 5.362,
+          "dur": 14.16,
+          "voiceEnd": 14.02,
+          "spoken": "First, rapid growth and immigration reshaped the pattern of settlement. Between 1713 and 1741, colonial numbers more than doubled toward 900,000 as Scots-Irish and German migrants travelled inland along the Great Wagon Road."
+        },
+        {
+          "stageIdx": 2,
+          "start": 19.522,
+          "dur": 18.759,
+          "voiceEnd": 18.619,
+          "spoken": "Second, fast expansion deepened tensions between social groups. Wealthy eastern merchants and planters dominated colonial assemblies, while backcountry farmers resented paying taxes without local courts or forts, and poor labourers competed with enslaved workers. These tensions among social groups reshaped economic developments."
+        },
+        {
+          "stageIdx": 3,
+          "start": 38.281,
+          "dur": 14.077,
+          "voiceEnd": 13.837,
+          "spoken": "Third, colonial government split power sharply between London governors and elected local assemblies that controlled taxes. Meanwhile, beyond the Appalachian ridge, powerful Indigenous nations traded with Britain and France while blocking easy British expansion."
+        },
+        {
+          "stageIdx": 4,
+          "start": 52.359,
+          "dur": 5.19,
+          "voiceEnd": 5.05,
+          "spoken": "Verdict: surging population and immigration created the biggest impact — here is why."
+        },
+        {
+          "stageIdx": 5,
+          "start": 57.549,
+          "dur": 4.03,
+          "voiceEnd": 3.89,
+          "spoken": "Rising land costs pushed newcomers straight onto the Appalachian frontier."
+        },
+        {
+          "stageIdx": 6,
+          "start": 61.579,
+          "dur": 4.59,
+          "voiceEnd": 4.45,
+          "spoken": "Unequal representation bred resentment between coastal elites and inland settlers."
+        },
+        {
+          "stageIdx": 7,
+          "start": 66.169,
+          "dur": 4.349,
+          "voiceEnd": 4.209,
+          "spoken": "Colonial assemblies built habits of self-rule long before the 1760s."
+        }
+      ]
     },
     {
       "id": "lesson_2",
@@ -140,7 +195,9 @@
       "lens": "narrative",
       "lensLabel": "3 TURNING POINTS + VERDICT",
       "hookQuestion": "How Did Britain Suppress Piracy by 1722?",
-      "hookSpoken": "How did Britain suppress piracy and secure American trade between 1713 and 1722?",
+      "audioPath": "/audio/rapid_recap/british_america/rapid_map_lesson_2.mp3",
+      "totalAudioDuration": 76.25,
+      "avgWpm": 148.7,
       "nodes": [
         {
           "tag": "1713–1718 CRISIS",
@@ -151,9 +208,7 @@
             "Bellamy sank on Whydah"
           ],
           "color": "#38BDF8",
-          "spoken": "First, trade with Britain moved colonial tobacco, rice, and timber east in return for British cloth and tools. Yet unemployed sailors after 1713 turned pirate: Black Sam Bellamy captured the Whydah, and Blackbeard blockaded Charleston harbour in May 1718. Pirates led by Edward Teach stalked colonial trade.",
           "judgementLine": "Charleston blockade forced urgent action",
-          "judgementSpoken": "Pirates threatened imperial profits and colonial ports alike.",
           "boost": [
             "Peace Left Thousands of",
             "Black Sam Bellamy Seized the",
@@ -186,9 +241,7 @@
             "No colonial jury needed"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, King George the First issued a 1717 pardon for pirates who surrendered by September 1718. Then Parliament passed the harsh Piracy Act of 1718, letting vice-admiralty courts try pirates abroad without sympathetic local colonial juries.",
           "judgementLine": "New courts broke pirate legal shields",
-          "judgementSpoken": "Removing local juries closed the loophole that protected pirate allies.",
           "boost": [
             "Act of Grace Divided Pirate",
             "Local Juries Often Acquitted",
@@ -221,9 +274,7 @@
             "Shipping stayed safer"
           ],
           "color": "#FB7185",
-          "spoken": "Third, Virginia’s Governor Alexander Spotswood refused to wait for London. Using his own money and a £100 bounty, he sent Lieutenant Robert Maynard to corner and kill Blackbeard at Ocracoke Inlet in November 1718, driving the suppression of piracy by 1722. This secured the suppression of piracy in American waters.",
           "judgementLine": "Decisive action secured Atlantic wealth",
-          "judgementSpoken": "Killing Blackbeard broke pirate confidence and cut shipping insurance rates.",
           "boost": [
             "Spotswood Suspected North",
             "Maynard Fought on Deck at",
@@ -253,9 +304,66 @@
         "winningNodeIndex": 2,
         "headline": "Spotswood & Ocracoke Broke Piracy",
         "sub": "Laws set traps — force killed the threat",
-        "introSpoken": "Verdict: Spotswood’s strike at Ocracoke Inlet was the decisive turning point — here is why.",
         "counter": "Parliament’s 1718 Piracy Act also mattered hugely because juryless courts stopped colonial towns from shielding raiders."
-      }
+      },
+      "beats": [
+        {
+          "stageIdx": 0,
+          "start": 0,
+          "dur": 5.69,
+          "voiceEnd": 5.55,
+          "spoken": "How did Britain suppress piracy and secure American trade between 1713 and 1722?"
+        },
+        {
+          "stageIdx": 1,
+          "start": 5.69,
+          "dur": 19.01,
+          "voiceEnd": 18.87,
+          "spoken": "First, trade with Britain moved colonial tobacco, rice, and timber east in return for British cloth and tools. Yet unemployed sailors after 1713 turned pirate: Black Sam Bellamy captured the Whydah, and Blackbeard blockaded Charleston harbour in May 1718. Pirates led by Edward Teach stalked colonial trade."
+        },
+        {
+          "stageIdx": 2,
+          "start": 24.7,
+          "dur": 15.38,
+          "voiceEnd": 15.24,
+          "spoken": "Second, King George the First issued a 1717 pardon for pirates who surrendered by September 1718. Then Parliament passed the harsh Piracy Act of 1718, letting vice-admiralty courts try pirates abroad without sympathetic local colonial juries."
+        },
+        {
+          "stageIdx": 3,
+          "start": 40.08,
+          "dur": 19.42,
+          "voiceEnd": 19.18,
+          "spoken": "Third, Virginia’s Governor Alexander Spotswood refused to wait for London. Using his own money and a £100 bounty, he sent Lieutenant Robert Maynard to corner and kill Blackbeard at Ocracoke Inlet in November 1718, driving the suppression of piracy by 1722. This secured the suppression of piracy in American waters."
+        },
+        {
+          "stageIdx": 4,
+          "start": 59.5,
+          "dur": 5.53,
+          "voiceEnd": 5.39,
+          "spoken": "Verdict: Spotswood’s strike at Ocracoke Inlet was the decisive turning point — here is why."
+        },
+        {
+          "stageIdx": 5,
+          "start": 65.03,
+          "dur": 3.465,
+          "voiceEnd": 3.325,
+          "spoken": "Pirates threatened imperial profits and colonial ports alike."
+        },
+        {
+          "stageIdx": 6,
+          "start": 68.495,
+          "dur": 4.1,
+          "voiceEnd": 3.96,
+          "spoken": "Removing local juries closed the loophole that protected pirate allies."
+        },
+        {
+          "stageIdx": 7,
+          "start": 72.595,
+          "dur": 3.655,
+          "voiceEnd": 3.515,
+          "spoken": "Killing Blackbeard broke pirate confidence and cut shipping insurance rates."
+        }
+      ]
     },
     {
       "id": "lesson_3",
@@ -265,7 +373,9 @@
       "lens": "consequence",
       "lensLabel": "3 IMPACTS + VERDICT",
       "hookQuestion": "How Did Slavery Shape Colonial Society by 1741?",
-      "hookSpoken": "How did transatlantic slavery shape the colonial economy and society between 1713 and 1741?",
+      "audioPath": "/audio/rapid_recap/british_america/rapid_map_lesson_3.mp3",
+      "totalAudioDuration": 70.93,
+      "avgWpm": 147.2,
       "nodes": [
         {
           "tag": "ATLANTIC TRIANGLE",
@@ -276,9 +386,7 @@
             "Rum, tobacco & rice"
           ],
           "color": "#38BDF8",
-          "spoken": "First, the Atlantic trade triangle linked British ports, West Africa, and America. Ships sailed south with cloth, iron, and guns, crammed kidnapped Africans below deck across the brutal Middle Passage, and hauled tobacco, rice, and sugar back to Britain.",
           "judgementLine": "Human suffering powered Atlantic wealth",
-          "judgementSpoken": "Port cities like Bristol and Liverpool grew rich from forced labour.",
           "boost": [
             "Three-Legged Trade Enriched",
             "Brutal Middle Passage",
@@ -311,9 +419,7 @@
             "Black majority in SC"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, slavery reshaped colonial economies. Virginia and Maryland relied on tobacco plantations, while South Carolina planters paid extra for West Africans skilled in wet rice farming. By the 1730s, enslaved Africans formed a majority in South Carolina.",
           "judgementLine": "Planters relied on stolen African skill",
-          "judgementSpoken": "Enslaved workers brought vital agricultural knowledge to coastal swamps.",
           "boost": [
             "Tobacco Plantations in the",
             "West African Skills Built",
@@ -346,9 +452,7 @@
             "Georgia ban (1735–51)"
           ],
           "color": "#FB7185",
-          "spoken": "Third, colonial slave codes fixed the position of enslaved people as property, banning marriage, reading, and travel, with harsh treatment of fugitives. By contrast, James Oglethorpe banned slavery in Georgia in 1735 as a Spanish buffer, before planters repealed it in 1751.",
           "judgementLine": "Law enforced control and racial hierarchy",
-          "judgementSpoken": "Slave codes stripped legal rights to protect plantation profits.",
           "boost": [
             "Slave Codes Removed Basic",
             "Brutal Treatment of",
@@ -378,9 +482,66 @@
         "winningNodeIndex": 2,
         "headline": "Slave Codes Hardened Colonial Society",
         "sub": "Profits grew the trade — laws locked the status",
-        "introSpoken": "Verdict: colonial slave codes created the deepest social impact — here is why.",
         "counter": "Carolina’s booming rice and tobacco plantations created the massive economic hunger that pushed assemblies to write those harsh codes."
-      }
+      },
+      "beats": [
+        {
+          "stageIdx": 0,
+          "start": 0,
+          "dur": 6.398,
+          "voiceEnd": 6.258,
+          "spoken": "How did transatlantic slavery shape the colonial economy and society between 1713 and 1741?"
+        },
+        {
+          "stageIdx": 1,
+          "start": 6.398,
+          "dur": 14.06,
+          "voiceEnd": 13.92,
+          "spoken": "First, the Atlantic trade triangle linked British ports, West Africa, and America. Ships sailed south with cloth, iron, and guns, crammed kidnapped Africans below deck across the brutal Middle Passage, and hauled tobacco, rice, and sugar back to Britain."
+        },
+        {
+          "stageIdx": 2,
+          "start": 20.458,
+          "dur": 16.147,
+          "voiceEnd": 16.007,
+          "spoken": "Second, slavery reshaped colonial economies. Virginia and Maryland relied on tobacco plantations, while South Carolina planters paid extra for West Africans skilled in wet rice farming. By the 1730s, enslaved Africans formed a majority in South Carolina."
+        },
+        {
+          "stageIdx": 3,
+          "start": 36.606,
+          "dur": 17.034,
+          "voiceEnd": 16.794,
+          "spoken": "Third, colonial slave codes fixed the position of enslaved people as property, banning marriage, reading, and travel, with harsh treatment of fugitives. By contrast, James Oglethorpe banned slavery in Georgia in 1735 as a Spanish buffer, before planters repealed it in 1751."
+        },
+        {
+          "stageIdx": 4,
+          "start": 53.64,
+          "dur": 5.48,
+          "voiceEnd": 5.34,
+          "spoken": "Verdict: colonial slave codes created the deepest social impact — here is why."
+        },
+        {
+          "stageIdx": 5,
+          "start": 59.12,
+          "dur": 3.941,
+          "voiceEnd": 3.801,
+          "spoken": "Port cities like Bristol and Liverpool grew rich from forced labour."
+        },
+        {
+          "stageIdx": 6,
+          "start": 63.061,
+          "dur": 3.795,
+          "voiceEnd": 3.655,
+          "spoken": "Enslaved workers brought vital agricultural knowledge to coastal swamps."
+        },
+        {
+          "stageIdx": 7,
+          "start": 66.856,
+          "dur": 4.077,
+          "voiceEnd": 3.937,
+          "spoken": "Slave codes stripped legal rights to protect plantation profits."
+        }
+      ]
     },
     {
       "id": "lesson_4",
@@ -390,7 +551,9 @@
       "lens": "narrative",
       "lensLabel": "3 TURNING POINTS + VERDICT",
       "hookQuestion": "How Did Stono & New York Reshape Control?",
-      "hookSpoken": "How did the Stono Rebellion and New York Conspiracy reshape colonial control between 1739 and 1741?",
+      "audioPath": "/audio/rapid_recap/british_america/rapid_map_lesson_4.mp3",
+      "totalAudioDuration": 80.38,
+      "avgWpm": 150.8,
       "nodes": [
         {
           "tag": "1738–SEP 1739",
@@ -401,9 +564,7 @@
             "80–100 marched south"
           ],
           "color": "#38BDF8",
-          "spoken": "First, Spain’s decision to protect runaways in Florida created hope at Fort Mose, commanded by free Black soldier Francisco Menéndez. On 9 September 1739, Kongolese leader Jemmy led roughly 20 enslaved men at Stono River toward Florida, growing near 80 to 100 before militia crushed them.",
           "judgementLine": "Armed revolt proved real threat to slavery",
-          "judgementSpoken": "Stono became the largest armed slave uprising in British North America.",
           "boost": [
             "Fort Mose Offered Legal",
             "Jemmy Led Trained Kongolese",
@@ -436,9 +597,7 @@
             "10-year import duty"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, terrified Carolina lawmakers passed the sweeping Negro Act of May 1740. It banned enslaved people from learning to write, beating drums, growing food to sell, or gathering in groups. Planters faced fines for weak control, plus a heavy ten-year tax on importing Africans.",
           "judgementLine": "Fear turned plantations into armed camps",
-          "judgementSpoken": "The Negro Act stripped away cultural freedoms to prevent future plots.",
           "boost": [
             "Drums and Literacy Outlawed",
             "Heavy Tax Aimed to Slow",
@@ -471,9 +630,7 @@
             "30 Black men executed"
           ],
           "color": "#FB7185",
-          "spoken": "Third, in spring 1741, ten fires struck New York City after a hungry winter, burning Fort George. Pressured teen servant Mary Burton accused John Hughson’s tavern, enslaved Africans, and teacher John Ury of a Spanish plot. Thirty Black men and four whites were executed before Burton named elites.",
           "judgementLine": "Panic exposed fragile colonial justice",
-          "judgementSpoken": "Fear of Spain and arson turned weak testimony into mass executions.",
           "boost": [
             "Hard Winter & Fires Ignited",
             "Pressured Witness Named",
@@ -503,9 +660,66 @@
         "winningNodeIndex": 1,
         "headline": "The Negro Act Locked Control Tightly",
         "sub": "Stono sparked fear — 1740 law lasted decades",
-        "introSpoken": "Verdict: South Carolina’s 1740 Negro Act was the longest-lasting turning point — here is why.",
         "counter": "Spain’s Fort Mose sanctuary triggered the initial spark by proving freedom south of the border was actually possible."
-      }
+      },
+      "beats": [
+        {
+          "stageIdx": 0,
+          "start": 0,
+          "dur": 6.586,
+          "voiceEnd": 6.446,
+          "spoken": "How did the Stono Rebellion and New York Conspiracy reshape colonial control between 1739 and 1741?"
+        },
+        {
+          "stageIdx": 1,
+          "start": 6.586,
+          "dur": 20.14,
+          "voiceEnd": 20,
+          "spoken": "First, Spain’s decision to protect runaways in Florida created hope at Fort Mose, commanded by free Black soldier Francisco Menéndez. On 9 September 1739, Kongolese leader Jemmy led roughly 20 enslaved men at Stono River toward Florida, growing near 80 to 100 before militia crushed them."
+        },
+        {
+          "stageIdx": 2,
+          "start": 26.726,
+          "dur": 17.51,
+          "voiceEnd": 17.37,
+          "spoken": "Second, terrified Carolina lawmakers passed the sweeping Negro Act of May 1740. It banned enslaved people from learning to write, beating drums, growing food to sell, or gathering in groups. Planters faced fines for weak control, plus a heavy ten-year tax on importing Africans."
+        },
+        {
+          "stageIdx": 3,
+          "start": 44.236,
+          "dur": 18.103,
+          "voiceEnd": 17.863,
+          "spoken": "Third, in spring 1741, ten fires struck New York City after a hungry winter, burning Fort George. Pressured teen servant Mary Burton accused John Hughson’s tavern, enslaved Africans, and teacher John Ury of a Spanish plot. Thirty Black men and four whites were executed before Burton named elites."
+        },
+        {
+          "stageIdx": 4,
+          "start": 62.34,
+          "dur": 6.31,
+          "voiceEnd": 6.17,
+          "spoken": "Verdict: South Carolina’s 1740 Negro Act was the longest-lasting turning point — here is why."
+        },
+        {
+          "stageIdx": 5,
+          "start": 68.65,
+          "dur": 3.925,
+          "voiceEnd": 3.793,
+          "spoken": "Stono became the largest armed slave uprising in British North America."
+        },
+        {
+          "stageIdx": 6,
+          "start": 72.575,
+          "dur": 3.888,
+          "voiceEnd": 3.762,
+          "spoken": "The Negro Act stripped away cultural freedoms to prevent future plots."
+        },
+        {
+          "stageIdx": 7,
+          "start": 76.463,
+          "dur": 3.921,
+          "voiceEnd": 3.793,
+          "spoken": "Fear of Spain and arson turned weak testimony into mass executions."
+        }
+      ]
     },
     {
       "id": "lesson_5",
@@ -515,7 +729,9 @@
       "lens": "importance",
       "lensLabel": "3 WAYS IT MATTERED + VERDICT",
       "hookQuestion": "Why Couldn’t Britain Control Trade by 1741?",
-      "hookSpoken": "Why did Britain struggle to control colonial smuggling, customs revenue, and the fur trade by 1741?",
+      "audioPath": "/audio/rapid_recap/british_america/rapid_map_lesson_5.mp3",
+      "totalAudioDuration": 68.07,
+      "avgWpm": 153.4,
       "nodes": [
         {
           "tag": "MERCANTILISM & LAWS",
@@ -526,9 +742,7 @@
             "Smuggling stayed routine"
           ],
           "color": "#38BDF8",
-          "spoken": "First, mercantilism and the Navigation Acts ordered tobacco and sugar onto British ships, while Parliament’s 1733 Molasses Act put a steep sixpence tax on French sugar. New England distillers survived by routinely smuggling cheap French molasses instead.",
           "judgementLine": "Strict trade laws encouraged lawbreaking",
-          "judgementSpoken": "Unrealistic British tariffs turned respected colonial merchants into smugglers.",
           "boost": [
             "Mercantilism Put Britain’s",
             "1733 Molasses Act Favoured",
@@ -561,9 +775,7 @@
             "Local juries acquitted"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, attempts to collect customs revenue failed badly. Rich officials stayed in Britain and paid cheap deputies who accepted merchant bribes. Even when smugglers went to trial, sympathetic colonial juries freed them. London earned £2,000 a year while paying £7,000 in costs.",
           "judgementLine": "Weak customs bled Britain’s authority",
-          "judgementSpoken": "America became used to ignoring London’s trade officials safely.",
           "boost": [
             "Absentee Collectors Sent",
             "Customs Offices Lost £5,000",
@@ -596,9 +808,7 @@
             "Played Britain & France"
           ],
           "color": "#FB7185",
-          "spoken": "Third, Britain struggled to regulate the inland fur and deerskin trade across vast frontiers. Powerful Indigenous nations like the Haudenosaunee in New York and the Cherokee south played British and French traders off against each other for guns, blankets, and respect.",
           "judgementLine": "Indigenous diplomacy checked British power",
-          "judgementSpoken": "Britain could not dictate western trade terms while France competed.",
           "boost": [
             "Prized Beaver Pelts and",
             "Indigenous Nations",
@@ -628,9 +838,66 @@
         "winningNodeIndex": 1,
         "headline": "Weak Customs Made Evasion Normal",
         "sub": "£2,000 income vs. £7,000 cost doomed control",
-        "introSpoken": "Verdict: failing customs collection mattered most — here is why.",
         "counter": "Indigenous diplomacy mattered just as heavily inland, since Haudenosaunee and Cherokee leverage stopped Britain from enforcing monopolies."
-      }
+      },
+      "beats": [
+        {
+          "stageIdx": 0,
+          "start": 0,
+          "dur": 6.02,
+          "voiceEnd": 5.88,
+          "spoken": "Why did Britain struggle to control colonial smuggling, customs revenue, and the fur trade by 1741?"
+        },
+        {
+          "stageIdx": 1,
+          "start": 6.02,
+          "dur": 14.9,
+          "voiceEnd": 14.76,
+          "spoken": "First, mercantilism and the Navigation Acts ordered tobacco and sugar onto British ships, while Parliament’s 1733 Molasses Act put a steep sixpence tax on French sugar. New England distillers survived by routinely smuggling cheap French molasses instead."
+        },
+        {
+          "stageIdx": 2,
+          "start": 20.92,
+          "dur": 17.342,
+          "voiceEnd": 17.202,
+          "spoken": "Second, attempts to collect customs revenue failed badly. Rich officials stayed in Britain and paid cheap deputies who accepted merchant bribes. Even when smugglers went to trial, sympathetic colonial juries freed them. London earned £2,000 a year while paying £7,000 in costs."
+        },
+        {
+          "stageIdx": 3,
+          "start": 38.262,
+          "dur": 15.11,
+          "voiceEnd": 14.87,
+          "spoken": "Third, Britain struggled to regulate the inland fur and deerskin trade across vast frontiers. Powerful Indigenous nations like the Haudenosaunee in New York and the Cherokee south played British and French traders off against each other for guns, blankets, and respect."
+        },
+        {
+          "stageIdx": 4,
+          "start": 53.372,
+          "dur": 3.84,
+          "voiceEnd": 3.7,
+          "spoken": "Verdict: failing customs collection mattered most — here is why."
+        },
+        {
+          "stageIdx": 5,
+          "start": 57.212,
+          "dur": 4.133,
+          "voiceEnd": 3.993,
+          "spoken": "Unrealistic British tariffs turned respected colonial merchants into smugglers."
+        },
+        {
+          "stageIdx": 6,
+          "start": 61.346,
+          "dur": 3.193,
+          "voiceEnd": 3.053,
+          "spoken": "America became used to ignoring London’s trade officials safely."
+        },
+        {
+          "stageIdx": 7,
+          "start": 64.539,
+          "dur": 3.533,
+          "voiceEnd": 3.393,
+          "spoken": "Britain could not dictate western trade terms while France competed."
+        }
+      ]
     },
     {
       "id": "lesson_6",
@@ -640,7 +907,9 @@
       "lens": "consequence",
       "lensLabel": "3 IMPACTS + VERDICT",
       "hookQuestion": "How Did the Great Awakening Disrupt America?",
-      "hookSpoken": "How did the Great Awakening and revivalist preachers disrupt colonial society in the 1730s and 1740s?",
+      "audioPath": "/audio/rapid_recap/british_america/rapid_map_lesson_6.mp3",
+      "totalAudioDuration": 69.91,
+      "avgWpm": 146.8,
       "nodes": [
         {
           "tag": "1730s–1740s SPARK",
@@ -651,9 +920,7 @@
             "Open-air revival tours"
           ],
           "color": "#38BDF8",
-          "spoken": "First, travelling revivalists ignited the Great Awakening. Jonathan Edwards stirred Massachusetts towns with vivid sermons, while British preacher George Whitefield crossed all thirteen colonies speaking outdoors to crowds of up to 20,000—creating America’s first shared cultural event.",
           "judgementLine": "Revivals crossed old colonial borders fast",
-          "judgementSpoken": "Mass outdoor preaching linked separate colonies into one shared audience.",
           "boost": [
             "Jonathan Edwards Sparked New",
             "Whitefield Preached Without",
@@ -686,9 +953,7 @@
             "Baptists & Methodists"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, the Great Awakening split churches sharply. Established Old Light ministers accused revivalists of chaos and stealing offerings. New Light supporters founded breakaway churches and colleges like Princeton, while Baptists and Methodists grew swiftly among poorer families.",
           "judgementLine": "Splits broke monopolies of elite churches",
-          "judgementSpoken": "Ordinary worshippers claimed the right to leave cold established pulpits.",
           "boost": [
             "Old Light Ministers Resisted",
             "New Light Colleges Trained",
@@ -721,9 +986,7 @@
             "Whitefield kept slavery"
           ],
           "color": "#FB7185",
-          "spoken": "Third, revivals weakened blind obedience to elites and offered enslaved listeners a message of spiritual equality—blending Christian hymns with African song. Yet sharp limits remained: Whitefield himself backed lifting Georgia’s slavery ban to fund his orphanage.",
           "judgementLine": "Equality stayed spiritual, not yet legal",
-          "judgementSpoken": "Revivals challenged elites while leaving slavery painfully intact.",
           "boost": [
             "Weakened Deference to Rich",
             "Enslaved Africans Built",
@@ -753,9 +1016,66 @@
         "winningNodeIndex": 1,
         "headline": "Old vs. New Lights Broke Elite Control",
         "sub": "Preaching sparked hype — splits changed society",
-        "introSpoken": "Verdict: the split between Old Lights and New Lights created the deepest disruption — here is why.",
         "counter": "Whitefield’s mass outdoor tours started everything by uniting separate colonies behind one shared message for the very first time."
-      }
+      },
+      "beats": [
+        {
+          "stageIdx": 0,
+          "start": 0,
+          "dur": 6.15,
+          "voiceEnd": 6.01,
+          "spoken": "How did the Great Awakening and revivalist preachers disrupt colonial society in the 1730s and 1740s?"
+        },
+        {
+          "stageIdx": 1,
+          "start": 6.15,
+          "dur": 15.61,
+          "voiceEnd": 15.47,
+          "spoken": "First, travelling revivalists ignited the Great Awakening. Jonathan Edwards stirred Massachusetts towns with vivid sermons, while British preacher George Whitefield crossed all thirteen colonies speaking outdoors to crowds of up to 20,000—creating America’s first shared cultural event."
+        },
+        {
+          "stageIdx": 2,
+          "start": 21.76,
+          "dur": 16.449,
+          "voiceEnd": 16.309,
+          "spoken": "Second, the Great Awakening split churches sharply. Established Old Light ministers accused revivalists of chaos and stealing offerings. New Light supporters founded breakaway churches and colleges like Princeton, while Baptists and Methodists grew swiftly among poorer families."
+        },
+        {
+          "stageIdx": 3,
+          "start": 38.209,
+          "dur": 14.75,
+          "voiceEnd": 14.51,
+          "spoken": "Third, revivals weakened blind obedience to elites and offered enslaved listeners a message of spiritual equality—blending Christian hymns with African song. Yet sharp limits remained: Whitefield himself backed lifting Georgia’s slavery ban to fund his orphanage."
+        },
+        {
+          "stageIdx": 4,
+          "start": 52.959,
+          "dur": 5.871,
+          "voiceEnd": 5.731,
+          "spoken": "Verdict: the split between Old Lights and New Lights created the deepest disruption — here is why."
+        },
+        {
+          "stageIdx": 5,
+          "start": 58.831,
+          "dur": 3.805,
+          "voiceEnd": 3.665,
+          "spoken": "Mass outdoor preaching linked separate colonies into one shared audience."
+        },
+        {
+          "stageIdx": 6,
+          "start": 62.636,
+          "dur": 3.873,
+          "voiceEnd": 3.733,
+          "spoken": "Ordinary worshippers claimed the right to leave cold established pulpits."
+        },
+        {
+          "stageIdx": 7,
+          "start": 66.509,
+          "dur": 3.397,
+          "voiceEnd": 3.257,
+          "spoken": "Revivals challenged elites while leaving slavery painfully intact."
+        }
+      ]
     },
     {
       "id": "lesson_7",
@@ -765,7 +1085,9 @@
       "lens": "importance",
       "lensLabel": "3 WAYS IT MATTERED + VERDICT",
       "hookQuestion": "How Significant Were Franklin & Reason?",
-      "hookSpoken": "How significant were the Enlightenment and Benjamin Franklin for colonial society between 1742 and 1764?",
+      "audioPath": "/audio/rapid_recap/british_america/rapid_map_lesson_7.mp3",
+      "totalAudioDuration": 81.21,
+      "avgWpm": 140.4,
       "nodes": [
         {
           "tag": "ENLIGHTENMENT & PRINT",
@@ -776,9 +1098,7 @@
             "Subscription libraries"
           ],
           "color": "#38BDF8",
-          "spoken": "First, the Enlightenment placed strong emphasis on education, science, and human reason. John Locke’s ideas about natural rights spread through nine colonial colleges, busy weekly newspapers, and shared subscription libraries—though women and enslaved people remained largely shut out.",
           "judgementLine": "Print spread new political thinking fast",
-          "judgementSpoken": "Rising literacy let colonists debate rights long before the Stamp Act.",
           "boost": [
             "John Locke Shaped Colonial",
             "Nine Colonial Colleges",
@@ -811,9 +1131,7 @@
             "Hospital & fire brigade"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, Benjamin Franklin turned Enlightenment ideals into daily civic action in Philadelphia. As printer, he published the Pennsylvania Gazette and Poor Richard’s Almanack. As philanthropist, he organised America’s first lending library, volunteer fire company, paved streets, and public hospital in 1751. Franklin’s career as a writer and intellectual reshaped civic life.",
           "judgementLine": "Practical ideas improved everyday city life",
-          "judgementSpoken": "Franklin proved reason could solve fires, sickness, and ignorance.",
           "boost": [
             "Poor Richard’s Almanack",
             "Civic Institutions Without",
@@ -846,9 +1164,7 @@
             "Albany Plan failed 1754"
           ],
           "color": "#FB7185",
-          "spoken": "Third, Franklin became an international scientist and early champion of colonial unity. His 1752 kite experiment proved lightning was electricity. In 1754, fearing French attack, he drew the famous Join, or Die snake cartoon and proposed the Albany Plan—rejected by jealous assemblies.",
           "judgementLine": "Unity failed in 1754, yet planted seeds",
-          "judgementSpoken": "Colonies refused shared government in 1754, guarding local tax power.",
           "boost": [
             "Global Scientific Fame in",
             "Join, or Die Cartoon Urged",
@@ -878,9 +1194,66 @@
         "winningNodeIndex": 1,
         "headline": "Franklin Made Reason Visible Daily",
         "sub": "Locke spread ideas — Franklin built institutions",
-        "introSpoken": "Verdict: Benjamin Franklin’s practical philanthropy mattered most for everyday society — here is why.",
         "counter": "Enlightenment print culture mattered just as much politically because Locke’s natural rights armed later resistance to British taxation."
-      }
+      },
+      "beats": [
+        {
+          "stageIdx": 0,
+          "start": 0,
+          "dur": 6.74,
+          "voiceEnd": 6.6,
+          "spoken": "How significant were the Enlightenment and Benjamin Franklin for colonial society between 1742 and 1764?"
+        },
+        {
+          "stageIdx": 1,
+          "start": 6.74,
+          "dur": 16.017,
+          "voiceEnd": 15.877,
+          "spoken": "First, the Enlightenment placed strong emphasis on education, science, and human reason. John Locke’s ideas about natural rights spread through nine colonial colleges, busy weekly newspapers, and shared subscription libraries—though women and enslaved people remained largely shut out."
+        },
+        {
+          "stageIdx": 2,
+          "start": 22.757,
+          "dur": 21.46,
+          "voiceEnd": 21.32,
+          "spoken": "Second, Benjamin Franklin turned Enlightenment ideals into daily civic action in Philadelphia. As printer, he published the Pennsylvania Gazette and Poor Richard’s Almanack. As philanthropist, he organised America’s first lending library, volunteer fire company, paved streets, and public hospital in 1751. Franklin’s career as a writer and intellectual reshaped civic life."
+        },
+        {
+          "stageIdx": 3,
+          "start": 44.217,
+          "dur": 18.34,
+          "voiceEnd": 18.1,
+          "spoken": "Third, Franklin became an international scientist and early champion of colonial unity. His 1752 kite experiment proved lightning was electricity. In 1754, fearing French attack, he drew the famous Join, or Die snake cartoon and proposed the Albany Plan—rejected by jealous assemblies."
+        },
+        {
+          "stageIdx": 4,
+          "start": 62.557,
+          "dur": 6.227,
+          "voiceEnd": 6.087,
+          "spoken": "Verdict: Benjamin Franklin’s practical philanthropy mattered most for everyday society — here is why."
+        },
+        {
+          "stageIdx": 5,
+          "start": 68.784,
+          "dur": 3.912,
+          "voiceEnd": 3.783,
+          "spoken": "Rising literacy let colonists debate rights long before the Stamp Act."
+        },
+        {
+          "stageIdx": 6,
+          "start": 72.697,
+          "dur": 3.775,
+          "voiceEnd": 3.635,
+          "spoken": "Franklin proved reason could solve fires, sickness, and ignorance."
+        },
+        {
+          "stageIdx": 7,
+          "start": 76.472,
+          "dur": 4.737,
+          "voiceEnd": 4.597,
+          "spoken": "Colonies refused shared government in 1754, guarding local tax power."
+        }
+      ]
     },
     {
       "id": "lesson_8",
@@ -890,7 +1263,9 @@
       "lens": "narrative",
       "lensLabel": "3 TURNING POINTS + VERDICT",
       "hookQuestion": "Why Did Britain Nearly Lose North America by 1757?",
-      "hookSpoken": "Why did imperial conflict erupt in North America and nearly defeat Britain by 1757?",
+      "audioPath": "/audio/rapid_recap/british_america/rapid_map_lesson_8.mp3",
+      "totalAudioDuration": 70.66,
+      "avgWpm": 151.1,
       "nodes": [
         {
           "tag": "1744–1753 RIVALRY",
@@ -901,9 +1276,7 @@
             "Sparse French settlers"
           ],
           "color": "#38BDF8",
-          "spoken": "First, King George’s War saw New England militia capture France’s fortress of Louisbourg in 1745—only for Britain to hand it back in 1748, infuriating colonists. France then built forts crowned by Fort Duquesne down the Ohio Valley, backed by Indigenous trade allies.",
           "judgementLine": "Returning Louisbourg soured colonial trust",
-          "judgementSpoken": "Giving back a hard-won fort proved London valued European peace above colonists.",
           "boost": [
             "Colonists Seized Louisbourg",
             "1748 Peace Returned It to",
@@ -936,9 +1309,7 @@
             "Forest ambush won 1755"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, in 1754 young George Washington surrendered at Fort Necessity, sparking the French and Indian War. In July 1755, General Edward Braddock marched tight redcoat columns toward Fort Duquesne—straight into a deadly forest ambush killing Braddock and wrecking confidence.",
           "judgementLine": "European tactics failed in dense forests",
-          "judgementSpoken": "Redcoat formations stood helpless against mobile woodland fighters.",
           "boost": [
             "Washington Triggered",
             "Braddock Ignored Frontier",
@@ -971,9 +1342,7 @@
             "William Henry fell 1757"
           ],
           "color": "#FB7185",
-          "spoken": "Third, disunity crippled Britain through 1757. Colonial assemblies argued bitterly over paying for troops, while French-allied fighters raided exposed frontier farms. When Britain surrendered Fort William Henry in August 1757, Britain stood on the brink of losing North America.",
           "judgementLine": "Weak leadership invited disaster by 1757",
-          "judgementSpoken": "Without bold London funding and strategy, British America looked doomed.",
           "boost": [
             "Colonies Refused to Share",
             "Frontier Settlements Endured",
@@ -1003,9 +1372,66 @@
         "winningNodeIndex": 1,
         "headline": "Braddock’s Ambush Wrecked Early War",
         "sub": "Rivalry sparked war — 1755 exposed Britain",
-        "introSpoken": "Verdict: Braddock’s 1755 disaster was the decisive early turning point — here is why.",
         "counter": "Colonial disunity mattered deeply too, as bickering assemblies left the frontier helpless right up to 1757."
-      }
+      },
+      "beats": [
+        {
+          "stageIdx": 0,
+          "start": 0,
+          "dur": 4.91,
+          "voiceEnd": 4.77,
+          "spoken": "Why did imperial conflict erupt in North America and nearly defeat Britain by 1757?"
+        },
+        {
+          "stageIdx": 1,
+          "start": 4.91,
+          "dur": 15.7,
+          "voiceEnd": 15.56,
+          "spoken": "First, King George’s War saw New England militia capture France’s fortress of Louisbourg in 1745—only for Britain to hand it back in 1748, infuriating colonists. France then built forts crowned by Fort Duquesne down the Ohio Valley, backed by Indigenous trade allies."
+        },
+        {
+          "stageIdx": 2,
+          "start": 20.61,
+          "dur": 15.845,
+          "voiceEnd": 15.705,
+          "spoken": "Second, in 1754 young George Washington surrendered at Fort Necessity, sparking the French and Indian War. In July 1755, General Edward Braddock marched tight redcoat columns toward Fort Duquesne—straight into a deadly forest ambush killing Braddock and wrecking confidence."
+        },
+        {
+          "stageIdx": 3,
+          "start": 36.455,
+          "dur": 16.522,
+          "voiceEnd": 16.282,
+          "spoken": "Third, disunity crippled Britain through 1757. Colonial assemblies argued bitterly over paying for troops, while French-allied fighters raided exposed frontier farms. When Britain surrendered Fort William Henry in August 1757, Britain stood on the brink of losing North America."
+        },
+        {
+          "stageIdx": 4,
+          "start": 52.978,
+          "dur": 5.463,
+          "voiceEnd": 5.323,
+          "spoken": "Verdict: Braddock’s 1755 disaster was the decisive early turning point — here is why."
+        },
+        {
+          "stageIdx": 5,
+          "start": 58.441,
+          "dur": 4.747,
+          "voiceEnd": 4.607,
+          "spoken": "Giving back a hard-won fort proved London valued European peace above colonists."
+        },
+        {
+          "stageIdx": 6,
+          "start": 63.188,
+          "dur": 3.465,
+          "voiceEnd": 3.325,
+          "spoken": "Redcoat formations stood helpless against mobile woodland fighters."
+        },
+        {
+          "stageIdx": 7,
+          "start": 66.653,
+          "dur": 4.009,
+          "voiceEnd": 3.869,
+          "spoken": "Without bold London funding and strategy, British America looked doomed."
+        }
+      ]
     },
     {
       "id": "lesson_9",
@@ -1015,7 +1441,9 @@
       "lens": "narrative",
       "lensLabel": "3 TURNING POINTS + VERDICT",
       "hookQuestion": "How Did Britain Win Canada Yet Create Crisis?",
-      "hookSpoken": "How did Britain conquer Canada, and why did the Treaty of Paris in 1763 create new crises?",
+      "audioPath": "/audio/rapid_recap/british_america/rapid_map_lesson_9.mp3",
+      "totalAudioDuration": 77.4,
+      "avgWpm": 153.5,
       "nodes": [
         {
           "tag": "1757–1758 STRATEGY",
@@ -1026,9 +1454,7 @@
             "Navy starved New France"
           ],
           "color": "#38BDF8",
-          "spoken": "First, William Pitt transformed Britain’s war in late 1757 and 1758. He borrowed huge sums to fund troops and repay colonial assemblies, used the Royal Navy to choke French supplies, and signed the Treaty of Easton promising Indigenous nations no farms west of the Appalachians.",
           "judgementLine": "Funding and diplomacy flipped momentum fast",
-          "judgementSpoken": "Pitt turned colonial suspicion into enthusiastic teamwork within twelve months.",
           "boost": [
             "Pitt Repaid Colonial War",
             "Royal Navy Cut Off French",
@@ -1061,9 +1487,7 @@
             "Montreal fell (Sep 1760)"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, in September 1759, General James Wolfe sailed past French guns and scaled hidden cliff paths above Quebec overnight. On the Plains of Abraham, two disciplined redcoat volleys broke Montcalm’s line in fifteen minutes. Montreal surrendered in September 1760, ending New France.",
           "judgementLine": "Quebec broke France’s grip on Canada",
-          "judgementSpoken": "Taking Quebec ended French power across the St. Lawrence corridor.",
           "boost": [
             "Wolfe Scaled Steep Cliffs",
             "Two Crushing Volleys Decided",
@@ -1096,9 +1520,7 @@
             "Alarmed western nations"
           ],
           "color": "#FB7185",
-          "spoken": "Third, the 1763 Treaty of Paris handed Britain Canada and land east of the Mississippi, wiping out mainland French rule. Yet victory carried three poisons: roughly £130 million in debt, confident colonies no longer needing redcoats against France, and alarmed Indigenous nations rejecting British rule.",
           "judgementLine": "Total triumph planted seeds of rebellion",
-          "judgementSpoken": "Without the French threat, Britain and America began drifting apart fast.",
           "boost": [
             "Massive Map Shift in 1763",
             "Roughly £130 Million Debt",
@@ -1128,9 +1550,66 @@
         "winningNodeIndex": 2,
         "headline": "1763 Victory Created Three Immediate Crises",
         "sub": "Wolfe won Quebec — 1763 sparked rebellion",
-        "introSpoken": "Verdict: the 1763 Treaty of Paris created the sharpest turning point for the future — here is why.",
         "counter": "William Pitt’s bold wartime funding and the Treaty of Easton made total victory at Quebec possible in the first place."
-      }
+      },
+      "beats": [
+        {
+          "stageIdx": 0,
+          "start": 0,
+          "dur": 5.991,
+          "voiceEnd": 5.862,
+          "spoken": "How did Britain conquer Canada, and why did the Treaty of Paris in 1763 create new crises?"
+        },
+        {
+          "stageIdx": 1,
+          "start": 5.991,
+          "dur": 16.904,
+          "voiceEnd": 16.764,
+          "spoken": "First, William Pitt transformed Britain’s war in late 1757 and 1758. He borrowed huge sums to fund troops and repay colonial assemblies, used the Royal Navy to choke French supplies, and signed the Treaty of Easton promising Indigenous nations no farms west of the Appalachians."
+        },
+        {
+          "stageIdx": 2,
+          "start": 22.896,
+          "dur": 18.12,
+          "voiceEnd": 17.98,
+          "spoken": "Second, in September 1759, General James Wolfe sailed past French guns and scaled hidden cliff paths above Quebec overnight. On the Plains of Abraham, two disciplined redcoat volleys broke Montcalm’s line in fifteen minutes. Montreal surrendered in September 1760, ending New France."
+        },
+        {
+          "stageIdx": 3,
+          "start": 41.016,
+          "dur": 18.311,
+          "voiceEnd": 18.071,
+          "spoken": "Third, the 1763 Treaty of Paris handed Britain Canada and land east of the Mississippi, wiping out mainland French rule. Yet victory carried three poisons: roughly £130 million in debt, confident colonies no longer needing redcoats against France, and alarmed Indigenous nations rejecting British rule."
+        },
+        {
+          "stageIdx": 4,
+          "start": 59.327,
+          "dur": 6.409,
+          "voiceEnd": 6.269,
+          "spoken": "Verdict: the 1763 Treaty of Paris created the sharpest turning point for the future — here is why."
+        },
+        {
+          "stageIdx": 5,
+          "start": 65.736,
+          "dur": 4.193,
+          "voiceEnd": 4.053,
+          "spoken": "Pitt turned colonial suspicion into enthusiastic teamwork within twelve months."
+        },
+        {
+          "stageIdx": 6,
+          "start": 69.93,
+          "dur": 3.533,
+          "voiceEnd": 3.393,
+          "spoken": "Taking Quebec ended French power across the St. Lawrence corridor."
+        },
+        {
+          "stageIdx": 7,
+          "start": 73.463,
+          "dur": 3.941,
+          "voiceEnd": 3.801,
+          "spoken": "Without the French threat, Britain and America began drifting apart fast."
+        }
+      ]
     },
     {
       "id": "lesson_10",
@@ -1140,7 +1619,9 @@
       "lens": "narrative",
       "lensLabel": "3 TURNING POINTS + VERDICT",
       "hookQuestion": "How Did 1763–64 Shatter Frontier Peace?",
-      "hookSpoken": "How did Pontiac’s Rebellion, the Proclamation Act, and the Paxton Boys shatter frontier peace in 1763 and 1764?",
+      "audioPath": "/audio/rapid_recap/british_america/rapid_map_lesson_10.mp3",
+      "totalAudioDuration": 79.97,
+      "avgWpm": 146.3,
       "nodes": [
         {
           "tag": "MAY 1763 WAR",
@@ -1151,9 +1632,7 @@
             "8 of 12 forts seized"
           ],
           "color": "#38BDF8",
-          "spoken": "First, to save cash, General Jeffery Amherst halted traditional diplomatic gifts of cloth, rum, and gunpowder to Great Lakes nations. Inspired by Lenape prophet Neolin, Odawa leader Pontiac united allied warriors in May 1763—seizing eight of twelve smaller British forts within weeks.",
           "judgementLine": "War proved Britain could not cheap out west",
-          "judgementSpoken": "Pan-tribal unity stunned redcoats and crippled frontier trade.",
           "boost": [
             "Amherst Treated Allies Like",
             "Neolin Supplied Spiritual",
@@ -1186,9 +1665,7 @@
             "Angered land speculators"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, seeking quick peace and lower army bills, King George the Third issued the Proclamation Act in October 1763. It drew a line down the Appalachian Mountains forbidding colonial settlement westwards. Indigenous nations welcomed protection on paper, yet American settlers and land speculators felt furious.",
           "judgementLine": "Line enraged colonists hoping for war spoils",
-          "judgementSpoken": "Veterans and rich planters felt London cheated them out of Ohio land.",
           "boost": [
             "Line Halted Westward Farm",
             "Colonists Felt Robbed of",
@@ -1221,9 +1698,7 @@
             "March on Philadelphia"
           ],
           "color": "#FB7185",
-          "spoken": "Third, frustrated by frontier fear, fifty armed Scots-Irish Paxton Boys murdered peaceful Christian Conestoga neighbours in December 1763—breaking into Lancaster’s workhouse to kill fourteen survivors. In early 1764 hundreds marched on Philadelphia until Franklin talked them down, proving Pennsylvania could barely enforce law.",
           "judgementLine": "Exposed savage frontier–elite splits",
-          "judgementSpoken": "Not one killer was ever convicted, shattering rule of law inland.",
           "boost": [
             "Murder of Peaceful Conestoga",
             "March on Philadelphia Halted",
@@ -1253,9 +1728,66 @@
         "winningNodeIndex": 1,
         "headline": "The Proclamation Act Split Britain & America",
         "sub": "Pontiac forced it — settlers never forgave it",
-        "introSpoken": "Verdict: the October 1763 Proclamation Act was the sharpest political turning point — here is why.",
         "counter": "Pontiac’s Rebellion triggered the entire chain by proving Britain could not cheaply govern the west without respecting Indigenous power."
-      }
+      },
+      "beats": [
+        {
+          "stageIdx": 0,
+          "start": 0,
+          "dur": 7.4,
+          "voiceEnd": 7.26,
+          "spoken": "How did Pontiac’s Rebellion, the Proclamation Act, and the Paxton Boys shatter frontier peace in 1763 and 1764?"
+        },
+        {
+          "stageIdx": 1,
+          "start": 7.4,
+          "dur": 17.732,
+          "voiceEnd": 17.592,
+          "spoken": "First, to save cash, General Jeffery Amherst halted traditional diplomatic gifts of cloth, rum, and gunpowder to Great Lakes nations. Inspired by Lenape prophet Neolin, Odawa leader Pontiac united allied warriors in May 1763—seizing eight of twelve smaller British forts within weeks."
+        },
+        {
+          "stageIdx": 2,
+          "start": 25.132,
+          "dur": 18,
+          "voiceEnd": 17.86,
+          "spoken": "Second, seeking quick peace and lower army bills, King George the Third issued the Proclamation Act in October 1763. It drew a line down the Appalachian Mountains forbidding colonial settlement westwards. Indigenous nations welcomed protection on paper, yet American settlers and land speculators felt furious."
+        },
+        {
+          "stageIdx": 3,
+          "start": 43.132,
+          "dur": 19.159,
+          "voiceEnd": 18.917,
+          "spoken": "Third, frustrated by frontier fear, fifty armed Scots-Irish Paxton Boys murdered peaceful Christian Conestoga neighbours in December 1763—breaking into Lancaster’s workhouse to kill fourteen survivors. In early 1764 hundreds marched on Philadelphia until Franklin talked them down, proving Pennsylvania could barely enforce law."
+        },
+        {
+          "stageIdx": 4,
+          "start": 62.291,
+          "dur": 6.755,
+          "voiceEnd": 6.615,
+          "spoken": "Verdict: the October 1763 Proclamation Act was the sharpest political turning point — here is why."
+        },
+        {
+          "stageIdx": 5,
+          "start": 69.046,
+          "dur": 3.125,
+          "voiceEnd": 2.985,
+          "spoken": "Pan-tribal unity stunned redcoats and crippled frontier trade."
+        },
+        {
+          "stageIdx": 6,
+          "start": 72.172,
+          "dur": 3.872,
+          "voiceEnd": 3.741,
+          "spoken": "Veterans and rich planters felt London cheated them out of Ohio land."
+        },
+        {
+          "stageIdx": 7,
+          "start": 76.044,
+          "dur": 3.925,
+          "voiceEnd": 3.793,
+          "spoken": "Not one killer was ever convicted, shattering rule of law inland."
+        }
+      ]
     },
     {
       "id": "lesson_11",
@@ -1265,7 +1797,9 @@
       "lens": "consequence",
       "lensLabel": "3 IMPACTS + VERDICT",
       "hookQuestion": "Why Did the Sugar Act Shatter Goodwill in 1764?",
-      "hookSpoken": "Why did the Sugar Act of 1764 shatter postwar goodwill between Britain and the colonies?",
+      "audioPath": "/audio/rapid_recap/british_america/rapid_map_lesson_11.mp3",
+      "totalAudioDuration": 74.69,
+      "avgWpm": 153.4,
       "nodes": [
         {
           "tag": "1763 POSTWAR SHIFT",
@@ -1276,9 +1810,7 @@
             "Cost £350,000 yearly"
           ],
           "color": "#38BDF8",
-          "spoken": "First, the impact of the war reshaped American colonists’ relations with Britain. Facing £130 million in debt, London stationed 10,000 redcoats permanently in North America at £350,000 a year—ending decades of light rule and sparking colonial fears of a standing army.",
           "judgementLine": "Peacetime troops stirred deep suspicion",
-          "judgementSpoken": "Colonists asked why soldiers stayed once French armies had vanished.",
           "boost": [
             "British Taxpayers Paid Far",
             "Ten Thousand Redcoats",
@@ -1311,9 +1843,7 @@
             "Aimed to raise revenue"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, Prime Minister George Grenville passed the April 1764 Sugar Act. Though it cut foreign molasses duty from sixpence down to threepence, it was strictly enforced during a postwar slump—and openly announced its goal of raising revenue directly in America, alongside the Currency Act.",
           "judgementLine": "Revenue aim crossed a constitutional line",
-          "judgementSpoken": "For the first time, Parliament taxed colonies specifically to raise cash.",
           "boost": [
             "Lower Rate, Strict",
             "Paired With 1764 Currency",
@@ -1346,9 +1876,7 @@
             "No tax without votes"
           ],
           "color": "#FB7185",
-          "spoken": "Third, accused smugglers lost local jury trials and faced British vice-admiralty judges inside far-off Halifax, Nova Scotia. Opposition to British policies erupted: Boston merchants boycotted British lace and gloves, while lawyer James Otis published his rallying cry: taxation without representation is tyranny.",
           "judgementLine": "Rights argument united future rebels",
-          "judgementSpoken": "The Sugar Act turned money worries into a fierce battle over liberty.",
           "boost": [
             "Vice-Admiralty Courts",
             "Early Boston Non-Importation",
@@ -1378,9 +1906,66 @@
         "winningNodeIndex": 2,
         "headline": "Taxation Without Representation Took Root",
         "sub": "Debt pushed London — Otis framed colonial defiance",
-        "introSpoken": "Verdict: losing juries and igniting the rights slogan created the biggest impact — here is why.",
         "counter": "Grenville’s Sugar Act wording sparked the uproar first by declaring Parliament’s new aim to raise revenue directly in America."
-      }
+      },
+      "beats": [
+        {
+          "stageIdx": 0,
+          "start": 0,
+          "dur": 5.26,
+          "voiceEnd": 5.12,
+          "spoken": "Why did the Sugar Act of 1764 shatter postwar goodwill between Britain and the colonies?"
+        },
+        {
+          "stageIdx": 1,
+          "start": 5.26,
+          "dur": 17.588,
+          "voiceEnd": 17.448,
+          "spoken": "First, the impact of the war reshaped American colonists’ relations with Britain. Facing £130 million in debt, London stationed 10,000 redcoats permanently in North America at £350,000 a year—ending decades of light rule and sparking colonial fears of a standing army."
+        },
+        {
+          "stageIdx": 2,
+          "start": 22.848,
+          "dur": 16.23,
+          "voiceEnd": 16.09,
+          "spoken": "Second, Prime Minister George Grenville passed the April 1764 Sugar Act. Though it cut foreign molasses duty from sixpence down to threepence, it was strictly enforced during a postwar slump—and openly announced its goal of raising revenue directly in America, alongside the Currency Act."
+        },
+        {
+          "stageIdx": 3,
+          "start": 39.078,
+          "dur": 18.12,
+          "voiceEnd": 17.88,
+          "spoken": "Third, accused smugglers lost local jury trials and faced British vice-admiralty judges inside far-off Halifax, Nova Scotia. Opposition to British policies erupted: Boston merchants boycotted British lace and gloves, while lawyer James Otis published his rallying cry: taxation without representation is tyranny."
+        },
+        {
+          "stageIdx": 4,
+          "start": 57.198,
+          "dur": 5.967,
+          "voiceEnd": 5.827,
+          "spoken": "Verdict: losing juries and igniting the rights slogan created the biggest impact — here is why."
+        },
+        {
+          "stageIdx": 5,
+          "start": 63.166,
+          "dur": 3.577,
+          "voiceEnd": 3.448,
+          "spoken": "Colonists asked why soldiers stayed once French armies had vanished."
+        },
+        {
+          "stageIdx": 6,
+          "start": 66.743,
+          "dur": 4.057,
+          "voiceEnd": 3.917,
+          "spoken": "For the first time, Parliament taxed colonies specifically to raise cash."
+        },
+        {
+          "stageIdx": 7,
+          "start": 70.8,
+          "dur": 3.893,
+          "voiceEnd": 3.762,
+          "spoken": "The Sugar Act turned money worries into a fierce battle over liberty."
+        }
+      ]
     },
     {
       "id": "lesson_12",
@@ -1390,7 +1975,9 @@
       "lens": "narrative",
       "lensLabel": "3 TURNING POINTS + VERDICT",
       "hookQuestion": "Why Did Taxes Spiral Into Bloodshed by 1770?",
-      "hookSpoken": "Why did British tax policies spiral into the Boston Massacre between 1765 and 1770?",
+      "audioPath": "/audio/rapid_recap/british_america/rapid_map_lesson_12.mp3",
+      "totalAudioDuration": 82.41,
+      "avgWpm": 139.8,
       "nodes": [
         {
           "tag": "1765–1766 CRISIS",
@@ -1401,9 +1988,7 @@
             "Declaratory Act (1766)"
           ],
           "color": "#38BDF8",
-          "spoken": "First, Parliament’s 1765 Stamp Act taxed every legal paper, newspaper, and playing card inside America. Nine colonies united at the Stamp Act Congress, while the Sons of Liberty intimidated tax collectors and boycotts squeezed British factories. London repealed it in 1766—yet passed the Declaratory Act claiming total power.",
           "judgementLine": "First broad tax united colonial resistance",
-          "judgementSpoken": "Repealing the Stamp Act taught colonists that pressure worked.",
           "boost": [
             "Hit Lawyers, Printers &",
             "Congress & Sons of Liberty",
@@ -1436,9 +2021,7 @@
             "Women spun homespun"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, Charles Townshend imposed 1767 port taxes on tea, glass, paint, and lead—using revenue to pay royal governors directly, breaking colonial assembly leverage. Opposition to British policies surged: writers like Mercy Otis Warren rallied women to refuse English tea and spin homespun cloth.",
           "judgementLine": "Paying governors broke colonial checks",
-          "judgementSpoken": "Women’s everyday boycotts hit British manufacturers directly.",
           "boost": [
             "Townshend Targeted Royal",
             "Daughters of Liberty Powered",
@@ -1471,9 +2054,7 @@
             "Revere print spread rage"
           ],
           "color": "#FB7185",
-          "spoken": "Third, tensions exploded in Boston on 5 March 1770. Off-duty redcoats competed for scarce dock jobs. When angry crowds pelted sentries with snowballs and ice on King Street, soldiers fired, killing five civilians including sailor Crispus Attucks. Paul Revere’s famous engraving turned tragedy into roaring colonial propaganda.",
           "judgementLine": "Five deaths became an American symbol",
-          "judgementSpoken": "Propaganda magnified a local clash into a continental rallying cry.",
           "boost": [
             "Job Rivalry Poisoned Street",
             "Crispus Attucks Fell First",
@@ -1503,9 +2084,66 @@
         "winningNodeIndex": 2,
         "headline": "King Street Turned Taxes Into Bloodshed",
         "sub": "Stamp Act united — Massacre lit outrage",
-        "introSpoken": "Verdict: the 1770 Boston Massacre became the explosive turning point — here is why.",
         "counter": "The 1765 Stamp Act mattered just as critically because it created the united Congress and boycott tactics used later."
-      }
+      },
+      "beats": [
+        {
+          "stageIdx": 0,
+          "start": 0,
+          "dur": 5.76,
+          "voiceEnd": 5.62,
+          "spoken": "Why did British tax policies spiral into the Boston Massacre between 1765 and 1770?"
+        },
+        {
+          "stageIdx": 1,
+          "start": 5.76,
+          "dur": 20.237,
+          "voiceEnd": 20.097,
+          "spoken": "First, Parliament’s 1765 Stamp Act taxed every legal paper, newspaper, and playing card inside America. Nine colonies united at the Stamp Act Congress, while the Sons of Liberty intimidated tax collectors and boycotts squeezed British factories. London repealed it in 1766—yet passed the Declaratory Act claiming total power."
+        },
+        {
+          "stageIdx": 2,
+          "start": 25.997,
+          "dur": 19.72,
+          "voiceEnd": 19.58,
+          "spoken": "Second, Charles Townshend imposed 1767 port taxes on tea, glass, paint, and lead—using revenue to pay royal governors directly, breaking colonial assembly leverage. Opposition to British policies surged: writers like Mercy Otis Warren rallied women to refuse English tea and spin homespun cloth."
+        },
+        {
+          "stageIdx": 3,
+          "start": 45.717,
+          "dur": 20.3,
+          "voiceEnd": 20.06,
+          "spoken": "Third, tensions exploded in Boston on 5 March 1770. Off-duty redcoats competed for scarce dock jobs. When angry crowds pelted sentries with snowballs and ice on King Street, soldiers fired, killing five civilians including sailor Crispus Attucks. Paul Revere’s famous engraving turned tragedy into roaring colonial propaganda."
+        },
+        {
+          "stageIdx": 4,
+          "start": 66.017,
+          "dur": 5.93,
+          "voiceEnd": 5.79,
+          "spoken": "Verdict: the 1770 Boston Massacre became the explosive turning point — here is why."
+        },
+        {
+          "stageIdx": 5,
+          "start": 71.947,
+          "dur": 3.261,
+          "voiceEnd": 3.121,
+          "spoken": "Repealing the Stamp Act taught colonists that pressure worked."
+        },
+        {
+          "stageIdx": 6,
+          "start": 75.209,
+          "dur": 3.261,
+          "voiceEnd": 3.121,
+          "spoken": "Women’s everyday boycotts hit British manufacturers directly."
+        },
+        {
+          "stageIdx": 7,
+          "start": 78.47,
+          "dur": 3.941,
+          "voiceEnd": 3.801,
+          "spoken": "Propaganda magnified a local clash into a continental rallying cry."
+        }
+      ]
     },
     {
       "id": "lesson_13",
@@ -1515,7 +2153,9 @@
       "lens": "narrative",
       "lensLabel": "3 TURNING POINTS + VERDICT",
       "hookQuestion": "How Did Tea Protests Turn Into Open War?",
-      "hookSpoken": "How did the Boston Tea Party and Intolerable Acts drive the colonies from protest to war by 1775?",
+      "audioPath": "/audio/rapid_recap/british_america/rapid_map_lesson_13.mp3",
+      "totalAudioDuration": 79.85,
+      "avgWpm": 145.8,
       "nodes": [
         {
           "tag": "DEC 1773–1774",
@@ -1526,9 +2166,7 @@
             "Quebec Act alarmed Ohio"
           ],
           "color": "#38BDF8",
-          "spoken": "First, Parliament’s 1773 Tea Act sold East India tea cheaply yet kept the symbolic threepence tax. In December 1773, Sons of Liberty dumped 342 chests into Boston Harbour. Furious, London passed the Intolerable Acts in 1774—shutting the port and curbing town meetings—plus the Quebec Act.",
           "judgementLine": "Harsh punishment united all colonies together",
-          "judgementSpoken": "Trying to isolate Massachusetts made every colony fear it was next.",
           "boost": [
             "Tea Act Kept the Symbolic 3d",
             "Intolerable Acts Punished",
@@ -1561,9 +2199,7 @@
             "Redcoats bled retreating"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, twelve colonies formed the First Continental Congress in September 1774, banning British trade and storing muskets. On 19 April 1775, redcoats marching for weapons at Concord clashed with minutemen on Lexington Green—killing eight colonists before militia ambushed retreating troops back to Boston.",
           "judgementLine": "Protest crossed irreversibly into gunfire",
-          "judgementSpoken": "Lexington and Concord ended hope of easy peaceful return.",
           "boost": [
             "First Continental Congress",
             "General Gage Sent Troops to",
@@ -1596,9 +2232,7 @@
             "Olive Branch rejected"
           ],
           "color": "#FB7185",
-          "spoken": "Third, the Second Continental Congress met in May 1775 as an emergency government. It created the Continental Army, printed paper money, and named Virginian veteran George Washington commander-in-chief—binding the South to New England. King George the Third swiftly rejected Congress’s final Olive Branch Petition.",
           "judgementLine": "Colonies built a real national army",
-          "judgementSpoken": "Choosing Washington welded North and South into one cause.",
           "boost": [
             "Emergency Government in",
             "George Washington Bridged",
@@ -1607,7 +2241,7 @@
           "boostDetails": [
             {
               "title": "Emergency Government in Philadelphia",
-              "detail": "Reconvenirng in May 1775, the Second Continental Congress acted like an independent state: forming an army, appointing diplomats, and printing currency.",
+              "detail": "Reconvening in May 1775, the Second Continental Congress acted like an independent state: forming an army, appointing diplomats, and printing currency.",
               "link": "America possessed working national institutions a year before independence."
             },
             {
@@ -1628,9 +2262,66 @@
         "winningNodeIndex": 1,
         "headline": "Lexington & Concord Started Open War",
         "sub": "Intolerable Acts united — April 1775 drew blood",
-        "introSpoken": "Verdict: Lexington and Concord was the decisive point of no return — here is why.",
         "counter": "Parliament’s 1774 Intolerable Acts set the stage by turning Boston’s local dispute into a united twelve-colony crisis."
-      }
+      },
+      "beats": [
+        {
+          "stageIdx": 0,
+          "start": 0,
+          "dur": 6.336,
+          "voiceEnd": 6.207,
+          "spoken": "How did the Boston Tea Party and Intolerable Acts drive the colonies from protest to war by 1775?"
+        },
+        {
+          "stageIdx": 1,
+          "start": 6.336,
+          "dur": 19.716,
+          "voiceEnd": 19.565,
+          "spoken": "First, Parliament’s 1773 Tea Act sold East India tea cheaply yet kept the symbolic threepence tax. In December 1773, Sons of Liberty dumped 342 chests into Boston Harbour. Furious, London passed the Intolerable Acts in 1774—shutting the port and curbing town meetings—plus the Quebec Act."
+        },
+        {
+          "stageIdx": 2,
+          "start": 26.052,
+          "dur": 19.855,
+          "voiceEnd": 19.715,
+          "spoken": "Second, twelve colonies formed the First Continental Congress in September 1774, banning British trade and storing muskets. On 19 April 1775, redcoats marching for weapons at Concord clashed with minutemen on Lexington Green—killing eight colonists before militia ambushed retreating troops back to Boston."
+        },
+        {
+          "stageIdx": 3,
+          "start": 45.908,
+          "dur": 18.287,
+          "voiceEnd": 18.047,
+          "spoken": "Third, the Second Continental Congress met in May 1775 as an emergency government. It created the Continental Army, printed paper money, and named Virginian veteran George Washington commander-in-chief—binding the South to New England. King George the Third swiftly rejected Congress’s final Olive Branch Petition."
+        },
+        {
+          "stageIdx": 4,
+          "start": 64.195,
+          "dur": 5.306,
+          "voiceEnd": 5.172,
+          "spoken": "Verdict: Lexington and Concord was the decisive point of no return — here is why."
+        },
+        {
+          "stageIdx": 5,
+          "start": 69.501,
+          "dur": 3.89,
+          "voiceEnd": 3.762,
+          "spoken": "Trying to isolate Massachusetts made every colony fear it was next."
+        },
+        {
+          "stageIdx": 6,
+          "start": 73.391,
+          "dur": 3.229,
+          "voiceEnd": 3.097,
+          "spoken": "Lexington and Concord ended hope of easy peaceful return."
+        },
+        {
+          "stageIdx": 7,
+          "start": 76.62,
+          "dur": 3.23,
+          "voiceEnd": 3.103,
+          "spoken": "Choosing Washington welded North and South into one cause."
+        }
+      ]
     },
     {
       "id": "lesson_14",
@@ -1640,7 +2331,9 @@
       "lens": "importance",
       "lensLabel": "3 WAYS IT MATTERED + VERDICT",
       "hookQuestion": "How Did 1776–78 Transform the War?",
-      "hookSpoken": "How did Common Sense, Washington’s leadership, and Saratoga transform the War of Independence?",
+      "audioPath": "/audio/rapid_recap/british_america/rapid_map_lesson_14.mp3",
+      "totalAudioDuration": 76.33,
+      "avgWpm": 147,
       "nodes": [
         {
           "tag": "JAN–JUL 1776",
@@ -1651,9 +2344,7 @@
             "Slavery line deleted"
           ],
           "color": "#38BDF8",
-          "spoken": "First, Thomas Paine’s January 1776 pamphlet Common Sense sold over 120,000 copies in plain English mocking King George as a Royal Brute. On 4 July 1776, Congress adopted Jefferson’s Declaration of Independence claiming natural rights—yet quietly deleted an anti-slave-trade passage to keep southern votes.",
           "judgementLine": "Ideas turned rebels into a new nation",
-          "judgementSpoken": "Clear prose persuaded ordinary Americans to reject monarchy forever.",
           "boost": [
             "Paine Reached Ordinary",
             "Declaration Adopted 4 July",
@@ -1686,9 +2377,7 @@
             "Von Steuben drill 1778"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, after brutal defeats in New York, George Washington rescued morale with a daring Christmas raid at Trenton in December 1776. Next winter at Valley Forge, Prussian Baron von Steuben drilled starved volunteers into disciplined soldiers—proving Washington excelled at holding the Continental Army alive.",
           "judgementLine": "Survival denied Britain a quick victory",
-          "judgementSpoken": "Keeping an army in the field kept independence alive.",
           "boost": [
             "Trenton Saved Collapsing",
             "Harsh Winter at Valley Forge",
@@ -1721,9 +2410,7 @@
             "Spain entered (1779)"
           ],
           "color": "#FB7185",
-          "spoken": "Third, key American victories at Saratoga in October 1777 trapped and captured an entire British army under General Burgoyne. Saratoga stunned Europe—bringing France into alliance in February 1778 and Spanish involvement in 1779, turning a colonial revolt into Britain’s global war.",
           "judgementLine": "Foreign fleets & gold tipped the balance",
-          "judgementSpoken": "France turned an uneven rebellion into a worldwide clash.",
           "boost": [
             "Burgoyne Surrendered at",
             "France Signed February 1778",
@@ -1753,9 +2440,66 @@
         "winningNodeIndex": 2,
         "headline": "Saratoga Unlocked Winning Foreign Allies",
         "sub": "Paine sparked hope — France brought victory power",
-        "introSpoken": "Verdict: Saratoga mattered most because it transformed a local revolt into a global war — here is why.",
         "counter": "Washington’s leadership mattered just as vitally because surviving Trenton and Valley Forge gave France an army worth backing."
-      }
+      },
+      "beats": [
+        {
+          "stageIdx": 0,
+          "start": 0,
+          "dur": 5.01,
+          "voiceEnd": 4.87,
+          "spoken": "How did Common Sense, Washington’s leadership, and Saratoga transform the War of Independence?"
+        },
+        {
+          "stageIdx": 1,
+          "start": 5.01,
+          "dur": 19.49,
+          "voiceEnd": 19.35,
+          "spoken": "First, Thomas Paine’s January 1776 pamphlet Common Sense sold over 120,000 copies in plain English mocking King George as a Royal Brute. On 4 July 1776, Congress adopted Jefferson’s Declaration of Independence claiming natural rights—yet quietly deleted an anti-slave-trade passage to keep southern votes."
+        },
+        {
+          "stageIdx": 2,
+          "start": 24.5,
+          "dur": 17.19,
+          "voiceEnd": 17.05,
+          "spoken": "Second, after brutal defeats in New York, George Washington rescued morale with a daring Christmas raid at Trenton in December 1776. Next winter at Valley Forge, Prussian Baron von Steuben drilled starved volunteers into disciplined soldiers—proving Washington excelled at holding the Continental Army alive."
+        },
+        {
+          "stageIdx": 3,
+          "start": 41.69,
+          "dur": 18.2,
+          "voiceEnd": 17.96,
+          "spoken": "Third, key American victories at Saratoga in October 1777 trapped and captured an entire British army under General Burgoyne. Saratoga stunned Europe—bringing France into alliance in February 1778 and Spanish involvement in 1779, turning a colonial revolt into Britain’s global war."
+        },
+        {
+          "stageIdx": 4,
+          "start": 59.89,
+          "dur": 6.5,
+          "voiceEnd": 6.36,
+          "spoken": "Verdict: Saratoga mattered most because it transformed a local revolt into a global war — here is why."
+        },
+        {
+          "stageIdx": 5,
+          "start": 66.39,
+          "dur": 3.717,
+          "voiceEnd": 3.577,
+          "spoken": "Clear prose persuaded ordinary Americans to reject monarchy forever."
+        },
+        {
+          "stageIdx": 6,
+          "start": 70.108,
+          "dur": 2.989,
+          "voiceEnd": 2.864,
+          "spoken": "Keeping an army in the field kept independence alive."
+        },
+        {
+          "stageIdx": 7,
+          "start": 73.097,
+          "dur": 3.231,
+          "voiceEnd": 3.091,
+          "spoken": "France turned an uneven rebellion into a worldwide clash."
+        }
+      ]
     },
     {
       "id": "lesson_15",
@@ -1765,7 +2509,9 @@
       "lens": "consequence",
       "lensLabel": "3 IMPACTS + VERDICT",
       "hookQuestion": "Why Did Britain Lose the War by 1783?",
-      "hookSpoken": "Why did Britain lose the War of Independence and what did the Peace of Paris decide in 1783?",
+      "audioPath": "/audio/rapid_recap/british_america/rapid_map_lesson_15.mp3",
+      "totalAudioDuration": 77.43,
+      "avgWpm": 142.6,
       "nodes": [
         {
           "tag": "STRATEGIC BLUNDERS",
@@ -1776,9 +2522,7 @@
             "Southern Strategy failed"
           ],
           "color": "#38BDF8",
-          "spoken": "First, British mistakes mounted relentlessly. Supplies crossed 3,000 miles of ocean while rival generals disagreed on plans. Hiring German Hessian mercenaries enraged undecided colonists. Even Britain’s 1778 Southern Strategy failed when far fewer Loyalists rose inland than expected against Patriot guerrillas.",
           "judgementLine": "Holding cities could not beat countryside",
-          "judgementSpoken": "Patriots regained control whenever British troops marched elsewhere.",
           "boost": [
             "Three-Month Atlantic Supply",
             "German Hessians Backfired",
@@ -1811,9 +2555,7 @@
             "8,000 redcoats yielded"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, everything collided at Yorktown, Virginia in October 1781. Admiral de Grasse’s French fleet blocked Chesapeake Bay, cutting off Royal Navy rescue, while Washington and French General Rochambeau marched south to trap Cornwallis. On 19 October 1781, 8,000 redcoats surrendered.",
           "judgementLine": "French sea power sealed British defeat",
-          "judgementSpoken": "Yorktown crushed London’s will to keep funding a global war.",
           "boost": [
             "French Fleet Won Chesapeake",
             "Joint Franco-American Land",
@@ -1846,9 +2588,7 @@
             "Allies left unconsulted"
           ],
           "color": "#FB7185",
-          "spoken": "Third, Yorktown toppled Prime Minister Lord North in March 1782. In Paris, Benjamin Franklin cleverly negotiated separately with Britain—knowing London wanted to split America from France. The 3 September 1783 Peace of Paris recognised US independence all the way west to the Mississippi River.",
           "judgementLine": "Generous border betrayed Indigenous allies",
-          "judgementSpoken": "Britain traded away interior lands without consulting Indigenous nations.",
           "boost": [
             "Parliament Refused Further",
             "Franklin Won Mississippi",
@@ -1878,9 +2618,66 @@
         "winningNodeIndex": 1,
         "headline": "Yorktown Ended Britain’s Political Will",
         "sub": "Mistakes drained strength — 1781 broke Parliament",
-        "introSpoken": "Verdict: the joint siege at Yorktown delivered the decisive impact — here is why.",
         "counter": "Britain’s deeper strategic mistakes—distance, divided generals, and failed Loyalist hopes—already tilted the long war against London."
-      }
+      },
+      "beats": [
+        {
+          "stageIdx": 0,
+          "start": 0,
+          "dur": 5.981,
+          "voiceEnd": 5.848,
+          "spoken": "Why did Britain lose the War of Independence and what did the Peace of Paris decide in 1783?"
+        },
+        {
+          "stageIdx": 1,
+          "start": 5.981,
+          "dur": 18.58,
+          "voiceEnd": 18.427,
+          "spoken": "First, British mistakes mounted relentlessly. Supplies crossed 3,000 miles of ocean while rival generals disagreed on plans. Hiring German Hessian mercenaries enraged undecided colonists. Even Britain’s 1778 Southern Strategy failed when far fewer Loyalists rose inland than expected against Patriot guerrillas."
+        },
+        {
+          "stageIdx": 2,
+          "start": 24.56,
+          "dur": 18.16,
+          "voiceEnd": 18.02,
+          "spoken": "Second, everything collided at Yorktown, Virginia in October 1781. Admiral de Grasse’s French fleet blocked Chesapeake Bay, cutting off Royal Navy rescue, while Washington and French General Rochambeau marched south to trap Cornwallis. On 19 October 1781, 8,000 redcoats surrendered."
+        },
+        {
+          "stageIdx": 3,
+          "start": 42.721,
+          "dur": 18.37,
+          "voiceEnd": 18.13,
+          "spoken": "Third, Yorktown toppled Prime Minister Lord North in March 1782. In Paris, Benjamin Franklin cleverly negotiated separately with Britain—knowing London wanted to split America from France. The 3 September 1783 Peace of Paris recognised US independence all the way west to the Mississippi River."
+        },
+        {
+          "stageIdx": 4,
+          "start": 61.091,
+          "dur": 5.28,
+          "voiceEnd": 5.14,
+          "spoken": "Verdict: the joint siege at Yorktown delivered the decisive impact — here is why."
+        },
+        {
+          "stageIdx": 5,
+          "start": 66.371,
+          "dur": 3.601,
+          "voiceEnd": 3.461,
+          "spoken": "Patriots regained control whenever British troops marched elsewhere."
+        },
+        {
+          "stageIdx": 6,
+          "start": 69.972,
+          "dur": 3.452,
+          "voiceEnd": 3.319,
+          "spoken": "Yorktown crushed London’s will to keep funding a global war."
+        },
+        {
+          "stageIdx": 7,
+          "start": 73.424,
+          "dur": 4.009,
+          "voiceEnd": 3.869,
+          "spoken": "Britain traded away interior lands without consulting Indigenous nations."
+        }
+      ]
     },
     {
       "id": "lesson_16",
@@ -1890,7 +2687,9 @@
       "lens": "importance",
       "lensLabel": "3 WAYS IT MATTERED + VERDICT",
       "hookQuestion": "Who Gained & Lost Most After 1783?",
-      "hookSpoken": "Who gained and who lost most from American independence after 1783?",
+      "audioPath": "/audio/rapid_recap/british_america/rapid_map_lesson_16.mp3",
+      "totalAudioDuration": 79.4,
+      "avgWpm": 141.3,
       "nodes": [
         {
           "tag": "SLAVERY & BLACK LOYALISTS",
@@ -1901,9 +2700,7 @@
             "Birchtown rocky plots"
           ],
           "color": "#38BDF8",
-          "spoken": "First, independence divided slavery sharply. Northern states like Pennsylvania began gradual abolition in 1780, yet southern slavery expanded. Under Lord Dunmore’s 1775 offer, thousands fled to Britain; over 3,000 names entered the 1783 Book of Negroes, building Birchtown in Nova Scotia before many sailed for Sierra Leone.",
           "judgementLine": "Liberty arrived unevenly across North America",
-          "judgementSpoken": "Black Loyalists won freedom yet met bitter racism and poverty.",
           "boost": [
             "North Gradual End vs. South",
             "Book of Negroes Protected",
@@ -1936,9 +2733,7 @@
             "Grand River relocation"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, Indigenous nations suffered devastating losses. Four of six Haudenosaunee nations backed Britain under Mohawk leader Thayendanegea, while Oneida and Tuscarora backed Patriots. Washington’s 1779 Sullivan raid burned 40 Iroquois towns—and in 1783 Britain surrendered their homelands without asking, forcing exile to Grand River.",
           "judgementLine": "1783 treaty betrayed Britain’s fiercest allies",
-          "judgementSpoken": "Independence shattered Indigenous power east of the Mississippi.",
           "boost": [
             "Civil War Inside the",
             "Sullivan Expedition Burned",
@@ -1971,9 +2766,7 @@
             "Nova Scotia built Canada"
           ],
           "color": "#FB7185",
-          "spoken": "Third, roughly one in five white colonists remained loyal to Britain. After facing tar-and-feather mobs and seized farms, 60,000 to 80,000 Loyalists boarded ships from New York, Charleston, and Savannah. Resettlement in Nova Scotia and Niagara built the backbone of English-speaking loyal Canada.",
           "judgementLine": "Exile created a second North American nation",
-          "judgementSpoken": "One revolution birthed both a republic and loyal British Canada.",
           "boost": [
             "Persecution & Confiscated",
             "Largest Exile of the War Era",
@@ -2003,9 +2796,66 @@
         "winningNodeIndex": 1,
         "headline": "Indigenous Nations Suffered Sharpest Loss",
         "sub": "Loyalists rebuilt — homelands vanished west",
-        "introSpoken": "Verdict: Indigenous peoples suffered the most devastating loss after 1783 — here is why.",
         "counter": "Loyalist resettlement mattered hugely long-term too, forging English-speaking Canada beside the brand-new United States."
-      }
+      },
+      "beats": [
+        {
+          "stageIdx": 0,
+          "start": 0,
+          "dur": 3.92,
+          "voiceEnd": 3.78,
+          "spoken": "Who gained and who lost most from American independence after 1783?"
+        },
+        {
+          "stageIdx": 1,
+          "start": 3.92,
+          "dur": 21.4,
+          "voiceEnd": 21.26,
+          "spoken": "First, independence divided slavery sharply. Northern states like Pennsylvania began gradual abolition in 1780, yet southern slavery expanded. Under Lord Dunmore’s 1775 offer, thousands fled to Britain; over 3,000 names entered the 1783 Book of Negroes, building Birchtown in Nova Scotia before many sailed for Sierra Leone."
+        },
+        {
+          "stageIdx": 2,
+          "start": 25.32,
+          "dur": 19.566,
+          "voiceEnd": 19.418,
+          "spoken": "Second, Indigenous nations suffered devastating losses. Four of six Haudenosaunee nations backed Britain under Mohawk leader Thayendanegea, while Oneida and Tuscarora backed Patriots. Washington’s 1779 Sullivan raid burned 40 Iroquois towns—and in 1783 Britain surrendered their homelands without asking, forcing exile to Grand River."
+        },
+        {
+          "stageIdx": 3,
+          "start": 44.886,
+          "dur": 17.678,
+          "voiceEnd": 17.438,
+          "spoken": "Third, roughly one in five white colonists remained loyal to Britain. After facing tar-and-feather mobs and seized farms, 60,000 to 80,000 Loyalists boarded ships from New York, Charleston, and Savannah. Resettlement in Nova Scotia and Niagara built the backbone of English-speaking loyal Canada."
+        },
+        {
+          "stageIdx": 4,
+          "start": 62.564,
+          "dur": 5.821,
+          "voiceEnd": 5.681,
+          "spoken": "Verdict: Indigenous peoples suffered the most devastating loss after 1783 — here is why."
+        },
+        {
+          "stageIdx": 5,
+          "start": 68.386,
+          "dur": 3.947,
+          "voiceEnd": 3.807,
+          "spoken": "Black Loyalists won freedom yet met bitter racism and poverty."
+        },
+        {
+          "stageIdx": 6,
+          "start": 72.333,
+          "dur": 3.533,
+          "voiceEnd": 3.393,
+          "spoken": "Independence shattered Indigenous power east of the Mississippi."
+        },
+        {
+          "stageIdx": 7,
+          "start": 75.866,
+          "dur": 3.533,
+          "voiceEnd": 3.393,
+          "spoken": "One revolution birthed both a republic and loyal British Canada."
+        }
+      ]
     }
   ]
 }

@@ -730,7 +730,7 @@ function buildCatalogueHtml(inv, logoUri) {
         </div>
       </div>
       <div class="masthead-right">
-        <strong>30 UK GCSE Courses</strong>
+        <strong>${gcseEdexcel.length + gcseAqa.length + gcseOcr.length} UK GCSE Courses</strong>
         ${sumLessons([...gcseEdexcel, ...gcseAqa, ...gcseOcr])} Enquiry Lessons
       </div>
     </header>
@@ -756,9 +756,9 @@ function buildCatalogueHtml(inv, logoUri) {
 
     <div class="info-grid-2" style="margin-top: 8px;">
       <div class="card is-accent-indigo" style="padding: 6px 9px;">
-        <h3 style="font-size: 7.9pt; margin-bottom: 2px;">15/15 Edexcel GCSE 1-Min Revision Trios (NEW)</h3>
+        <h3 style="font-size: 7.9pt; margin-bottom: 2px;">17/17 Edexcel GCSE 1-Min Revision Trios (COMPLETE)</h3>
         <p style="font-size: 6.95pt; line-height: 1.32;">
-          <strong>251 lessons (2,259 1-to-1 card backs)</strong> across all 15 Edexcel 1HI0 options: zero-cookie <em>Hide &amp; Blurt</em> British studio audio player (<code>?recap=</code> QR deep-links), saddle-stitch Revision Packs, and 1-cut duplex A5 Revision Cards (monochrome test front + colour explained back).
+          <strong>281 lessons (2,529 1-to-1 card backs)</strong> across all 17 Edexcel 1HI0 options: zero-cookie <em>Hide &amp; Blurt</em> British studio audio player (<code>?recap=</code> QR deep-links), saddle-stitch Revision Packs, and 1-cut duplex A5 Revision Cards (monochrome test front + colour explained back).
         </p>
       </div>
       <div class="card is-accent-amber" style="padding: 6px 9px;">
@@ -814,7 +814,7 @@ function buildCatalogueHtml(inv, logoUri) {
       </div>
       <div class="card is-accent-teal">
         <h3>Cultural Capital &amp; R&amp;D</h3>
-        <p><strong>The Library</strong> (173 read-aloud stories), <strong>Museum V2</strong> (192 Audio Close-Looks), <strong>The Gallery</strong> (64 Two-Voice artworks), <strong>4 Step Into</strong> trips (<em>1666 London</em>, <em>Wartime London</em>, <em>Ypres</em> &amp; <em>Divided Berlin</em>), and <em>Catch the AI</em> claim checks.</p>
+        <p><strong>The Library</strong> (173 read-aloud stories), <strong>Museum V2</strong> (324 Audio Close-Looks), <strong>The Gallery</strong> (64 Two-Voice artworks), <strong>4 Step Into</strong> trips (<em>1666 London</em>, <em>Wartime London</em>, <em>Ypres</em> &amp; <em>Divided Berlin</em>), and <em>Catch the AI</em> claim checks.</p>
       </div>
     </div>
 
@@ -1060,7 +1060,7 @@ function buildHodBriefHtml(inv, logoUri) {
     <div class="info-grid-2" style="margin-bottom: 10px; gap: 9px;">
       <div class="card is-accent-navy">
         <h3>1. Cuts Sunday-Night Prep &amp; Marking Load</h3>
-        <p>Every unit pairs <strong>four coordinated print packs</strong>: narrative Reading Textbooks, crisp monochrome Pupil Workbooks with handwriting space, QR-linked Retrieval Quiz Packs, and unseen GCSE/IGCSE mocks &mdash; plus <strong>15/15 Edexcel 1-Min Revision Trios</strong> (251 cards, duplex A5 decks &amp; Hide &amp; Blurt audio player).</p>
+        <p>Every unit pairs <strong>four coordinated print packs</strong>: narrative Reading Textbooks, crisp monochrome Pupil Workbooks with handwriting space, QR-linked Retrieval Quiz Packs, and unseen GCSE/IGCSE mocks &mdash; plus <strong>17/17 Edexcel 1-Min Revision Trios</strong> (281 cards, duplex A5 decks &amp; Hide &amp; Blurt audio player).</p>
       </div>
       <div class="card is-accent-indigo">
         <h3>2. Protects ECTs, Cover &amp; Non-Specialists</h3>
@@ -1072,7 +1072,7 @@ function buildHodBriefHtml(inv, logoUri) {
       </div>
       <div class="card is-accent-amber">
         <h3>4. Auditable Academic Rigour &amp; Cultural Capital</h3>
-        <p><strong>0% AI-generated historical imagery</strong> &mdash; every plate is museum/archive-sourced and logged in the Master Rights Register. Enriched by <strong>The Library</strong> (173 read-aloud stories), <strong>Museum V2</strong> (192 Audio Close-Looks), <strong>The Gallery</strong> (64 Two-Voice artworks), <strong>4 Step Into</strong> trips (<em>1666 London</em>, <em>Wartime London</em>, <em>Ypres</em> &amp; <em>Divided Berlin</em>), and <em>Catch the AI</em> claim audits.</p>
+        <p><strong>0% AI-generated historical imagery</strong> &mdash; every plate is museum/archive-sourced and logged in the Master Rights Register. Enriched by <strong>The Library</strong> (173 read-aloud stories), <strong>Museum V2</strong> (324 Audio Close-Looks), <strong>The Gallery</strong> (64 Two-Voice artworks), <strong>4 Step Into</strong> trips (<em>1666 London</em>, <em>Wartime London</em>, <em>Ypres</em> &amp; <em>Divided Berlin</em>), and <em>Catch the AI</em> claim audits.</p>
       </div>
     </div>
 
