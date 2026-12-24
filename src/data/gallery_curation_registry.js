@@ -249,6 +249,158 @@ export function resolveGalleryMedium(item = {}, meta = {}) {
   return 'painting';
 }
 
+const WORK_TYPE_OVERRIDES = {
+  // Posters
+  leete_kitchener_wants_you_1914: 'poster',
+  kealey_women_say_go_1915: 'poster',
+
+  // Historical prints, engravings & broadsides
+  hogarth_gin_lane: 'print',
+  execution_charles_i_1649: 'print',
+  brookes_slave_ship_broadside: 'print',
+  revere_boston_massacre: 'print',
+
+  // Tapestry, illuminated map & royal charter
+  bayeux_tapestry_1066: 'tapestry',
+  catalan_atlas_mansa_musa_1375: 'map',
+  magna_carta_1215: 'charter',
+};
+
+const WORK_TYPE_DESCRIPTORS = {
+  painting: {
+    key: 'painting',
+    label: 'Painting',
+    spotlightLabel: 'TODAY’S PAINTING',
+    heroLabel: 'Today’s Painting',
+    pillLabel: 'Two-Voice',
+    pillIcon: 'fa-headphones',
+    museumLabel: 'Two-Voice Story',
+  },
+  poster: {
+    key: 'poster',
+    label: 'Poster',
+    spotlightLabel: 'TODAY’S POSTER',
+    heroLabel: 'Today’s Poster',
+    pillLabel: 'Poster',
+    pillIcon: 'fa-bullhorn',
+    museumLabel: 'Historical Poster',
+  },
+  print: {
+    key: 'print',
+    label: 'Print',
+    spotlightLabel: 'TODAY’S PRINT',
+    heroLabel: 'Today’s Print',
+    pillLabel: 'Print',
+    pillIcon: 'fa-file-lines',
+    museumLabel: 'Historical Print',
+  },
+  cartoon: {
+    key: 'cartoon',
+    label: 'Cartoon',
+    spotlightLabel: 'TODAY’S CARTOON',
+    heroLabel: 'Today’s Cartoon',
+    pillLabel: 'Cartoon',
+    pillIcon: 'fa-newspaper',
+    museumLabel: 'Political Cartoon',
+  },
+  photography: {
+    key: 'photography',
+    label: 'Photograph',
+    spotlightLabel: 'TODAY’S PHOTOGRAPH',
+    heroLabel: 'Today’s Photograph',
+    pillLabel: 'Photo',
+    pillIcon: 'fa-camera',
+    museumLabel: 'Archival Photograph',
+  },
+  tapestry: {
+    key: 'tapestry',
+    label: 'Tapestry',
+    spotlightLabel: 'TODAY’S TAPESTRY',
+    heroLabel: 'Today’s Tapestry',
+    pillLabel: 'Tapestry',
+    pillIcon: 'fa-scroll',
+    museumLabel: 'Historic Tapestry',
+  },
+  charter: {
+    key: 'charter',
+    label: 'Charter',
+    spotlightLabel: 'TODAY’S CHARTER',
+    heroLabel: 'Today’s Charter',
+    pillLabel: 'Charter',
+    pillIcon: 'fa-scroll',
+    museumLabel: 'Royal Charter',
+  },
+  map: {
+    key: 'map',
+    label: 'Map',
+    spotlightLabel: 'TODAY’S MAP',
+    heroLabel: 'Today’s Map',
+    pillLabel: 'Map',
+    pillIcon: 'fa-map',
+    museumLabel: 'Illuminated Map',
+  },
+  artefact: {
+    key: 'artefact',
+    label: 'Artefact',
+    spotlightLabel: 'TODAY’S ARTEFACT',
+    heroLabel: 'Today’s Artefact',
+    pillLabel: 'Artefact',
+    pillIcon: 'fa-landmark',
+    museumLabel: 'Iconic Artefact',
+  },
+  compare_canvas: {
+    key: 'compare_canvas',
+    label: 'Comparison',
+    spotlightLabel: 'TODAY’S COMPARISON',
+    heroLabel: 'Today’s Comparison',
+    pillLabel: 'Compare',
+    pillIcon: 'fa-scale-balanced',
+    museumLabel: 'Compare Diptych',
+  },
+  parallel_witness: {
+    key: 'parallel_witness',
+    label: 'Parallel Witness',
+    spotlightLabel: 'TODAY’S PARALLEL WITNESS',
+    heroLabel: 'Today’s Parallel Witness',
+    pillLabel: 'Parallel Witness',
+    pillIcon: 'fa-scale-balanced',
+    museumLabel: 'Parallel Witness',
+  },
+};
+
+export function resolveGalleryWorkType(item = {}, meta = {}) {
+  const id = String(item?.id || '');
+  if (WORK_TYPE_OVERRIDES[id]) {
+    return WORK_TYPE_DESCRIPTORS[WORK_TYPE_OVERRIDES[id]];
+  }
+  const rawKind = String(item?.kind || meta?.kind || '').toLowerCase();
+  if (rawKind === 'compare_canvas') return WORK_TYPE_DESCRIPTORS.compare_canvas;
+  if (rawKind === 'parallel_witness') return WORK_TYPE_DESCRIPTORS.parallel_witness;
+
+  const mediumBucket = resolveGalleryMedium(item, meta);
+  if (mediumBucket === 'photography') return WORK_TYPE_DESCRIPTORS.photography;
+  if (mediumBucket === 'compare') return WORK_TYPE_DESCRIPTORS.parallel_witness;
+
+  const descriptorText = `${item?.medium || ''} ${item?.categoryBadge || ''} ${item?.title || ''}`.toLowerCase();
+  if (/\bposter\b/i.test(descriptorText)) return WORK_TYPE_DESCRIPTORS.poster;
+  if (/\btapestry\b/i.test(descriptorText)) return WORK_TYPE_DESCRIPTORS.tapestry;
+  if (/\bcharter\b/i.test(descriptorText)) return WORK_TYPE_DESCRIPTORS.charter;
+  if (/\batlas\b|\bportolan\b/i.test(descriptorText)) return WORK_TYPE_DESCRIPTORS.map;
+
+  if (mediumBucket === 'cartoon') {
+    if (rawKind === 'cartoon' || /\bcartoon\b|\bpunch\b|\beditorial\b/i.test(descriptorText)) {
+      return WORK_TYPE_DESCRIPTORS.cartoon;
+    }
+    if (/\betching\b|\bengraving\b|\bbroadside\b|\bwoodcut\b|\blithograph\b/i.test(descriptorText)) {
+      return WORK_TYPE_DESCRIPTORS.print;
+    }
+    return WORK_TYPE_DESCRIPTORS.cartoon;
+  }
+
+  if (mediumBucket === 'artefact') return WORK_TYPE_DESCRIPTORS.artefact;
+  return WORK_TYPE_DESCRIPTORS.painting;
+}
+
 export function resolveGallerySortYear(item = {}) {
   const id = String(item?.id || '');
   if (Object.prototype.hasOwnProperty.call(EXPLICIT_SORT_YEARS, id)) {

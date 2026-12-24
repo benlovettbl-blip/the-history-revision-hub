@@ -36,6 +36,7 @@ import {
   GALLERY_MEDIUMS,
   GALLERY_ERAS,
   resolveGalleryMedium,
+  resolveGalleryWorkType,
   resolveGallerySortYear,
   formatTimelineYear,
   resolveGalleryEra,
@@ -367,12 +368,12 @@ const GALLERY_CURATION_META = {
   },
   waaf_operations_room_duxford_1940: {
     stage: 'KS2',
-    kind: 'artefact',
+    kind: 'photography',
     hook: 'Wicker garden chairs, a ‘Careless Talk’ poster, and four WAAF operators holding the Battle of Britain sky.',
   },
   wolcott_belzoni_jim_crow_cinema_1939: {
     stage: 'KS3',
-    kind: 'artefact',
+    kind: 'photography',
     hook: 'A smiling Dr. Pepper billboard above a harsh outside staircase — exposing Jim Crow without a single caption.',
   },
   david_napoleon_alps_1801: {
@@ -382,7 +383,7 @@ const GALLERY_CURATION_META = {
   },
   kilburn_kennington_chartists_1848: {
     stage: 'KS3',
-    kind: 'artefact',
+    kind: 'photography',
     hook: 'A mirror-reversed carriage number on silver copper — proving calm Chartist petitioning without Paris barricades.',
   },
   haydon_antislavery_1840: {
@@ -392,7 +393,7 @@ const GALLERY_CURATION_META = {
   },
   pentagon_flower_power_1967: {
     stage: 'GCSE',
-    kind: 'artefact',
+    kind: 'photography',
     hook: 'A single red carnation held before Military Police — shot by an official U.S. Army sergeant.',
   },
   turner_rain_steam_speed_1844: {
@@ -523,15 +524,21 @@ export function getGalleryPassCatalog({ ks2Only = false } = {}) {
       return HOMEPAGE_SPOTLIGHT_POOL_KS2.includes(m.id);
     }
     return true;
-  }).map((m) => ({
-    id: m.id,
-    title: m.title,
-    artist: cleanArtistName(m.artist),
-    date: m.date,
-    image: m.image,
-    kind: m.kind || getGalleryMeta(m).kind || 'painting',
-    stage: getGalleryMeta(m).stage,
-  }));
+  }).map((m) => {
+    const meta = getGalleryMeta(m);
+    const workType = resolveGalleryWorkType(m, meta);
+    return {
+      id: m.id,
+      title: m.title,
+      artist: cleanArtistName(m.artist),
+      date: m.date,
+      image: m.image,
+      kind: m.kind || meta.kind || workType.key,
+      workType: workType.key,
+      museumLabel: workType.museumLabel,
+      stage: meta.stage,
+    };
+  });
 }
 
 function pickBestLessonLink(masterpieceId) {
@@ -2412,11 +2419,12 @@ export function openPrintableAnnotationMat(item, tour) {
   const facts = Array.isArray(tour.classChallenge?.written?.contextFacts)
     ? tour.classChallenge.written.contextFacts
     : [];
+  const workType = resolveGalleryWorkType(item, getGalleryMeta(item));
   const plaqueTask =
     tour.classChallenge?.written?.task ||
     (isDiptych
       ? 'Write a focused Paper 2 paragraph explaining two lasting consequences of this turning point using both photographs.'
-      : 'Write a 3-sentence museum label explaining what this painting reveals about the era.');
+      : `Write a 3-sentence museum label explaining what this ${workType.label.toLowerCase()} reveals about the era.`);
   const imgUrl = getAssetUrl(tour.image || item.image);
   const imgAUrl = getAssetUrl(tour.imageA || tour.image || item.image);
   const imgBUrl = getAssetUrl(tour.imageB || item.imageB || tour.image || item.image);
@@ -2965,6 +2973,7 @@ export async function openProjectorMode(targetItemOrId) {
 
   const tourId = getMasterpieceTourId(item);
   const tour = tourId ? SOURCE_TOUR_REGISTRY[tourId] : null;
+  const workType = resolveGalleryWorkType(item, getGalleryMeta(item));
   const museumLink = resolveGalleryMuseumLink(item);
   const conversations = getGalleryConversations(item.id, allowedPool);
   const isDynamicFallback = Boolean(item._isDynamicFallback || String(item.id || '').startsWith('dynamic_'));
@@ -2975,7 +2984,7 @@ export async function openProjectorMode(targetItemOrId) {
   const isSolemn = tour?.tone === 'solemn';
   const dare = !isSolemn && !isDiptych ? tour?.visualDare || null : null;
   const solemnPrompt = isSolemn
-    ? tour?.archivalPrompt || 'Take a quiet moment with the full canvas before pressing Listen.'
+    ? tour?.archivalPrompt || `Take a quiet moment with the full ${workType.label.toLowerCase()} before pressing Listen.`
     : null;
 
   const rawComparePair = COMPARE_PAIRS[item.id] || null;
@@ -3739,7 +3748,7 @@ export async function openProjectorMode(targetItemOrId) {
       if (mode === 'painter') {
         if (painterBtn) {
           painterBtn.classList.add('is-on');
-          painterBtn.textContent = '← Back to Painting';
+          painterBtn.textContent = `← Back to ${workType.label}`;
         }
         if (headingEl) headingEl.textContent = tour.painterTrack.name;
         if (subheadEl) subheadEl.textContent = tour.painterTrack.caption || tour.painterTrack.dates || '';
@@ -3835,6 +3844,12 @@ export async function openProjectorMode(targetItemOrId) {
       const artistLabel = escapeHtml(pt.name || cleanArtistName(item.artist));
       const datesLabel = pt.dates ? ` (${escapeHtml(pt.dates)})` : '';
       const manualOnly = Boolean(studioState.pauseBetweenBeats);
+      const creatorWord =
+        workType.key === 'painting'
+          ? 'painter'
+          : workType.key === 'photography'
+            ? 'photographer'
+            : 'artist';
       let secsLeft = 5;
 
       upNextCard.innerHTML = `
@@ -3845,15 +3860,15 @@ export async function openProjectorMode(targetItemOrId) {
             <div class="hrh-upnext-title">${artistLabel}${datesLabel}</div>
             <p class="hrh-upnext-sub" data-upnext-countdown>${
               manualOnly
-                ? 'Now meet the painter behind the canvas — press Play when ready.'
-                : `Now let’s meet the painter — starting in ${secsLeft}s…`
+                ? `Now meet the ${creatorWord} behind this ${workType.label.toLowerCase()} — press Play when ready.`
+                : `Now let’s meet the ${creatorWord} — starting in ${secsLeft}s…`
             }</p>
             <div class="hrh-upnext-actions">
               <button type="button" class="hrh-upnext-btn-play" data-upnext-play>
                 <i class="fa-solid fa-play"></i> Play Now
               </button>
               <button type="button" class="hrh-upnext-btn-stay" data-upnext-stay>
-                Stay on Painting
+                Stay on ${escapeHtml(workType.label)}
               </button>
             </div>
           </div>
@@ -3899,7 +3914,7 @@ export async function openProjectorMode(targetItemOrId) {
             clearUpNext(true);
             switchTrackMode('painter');
           } else if (countEl) {
-            countEl.textContent = `Now let’s meet the painter — starting in ${secsLeft}s…`;
+            countEl.textContent = `Now let’s meet the ${creatorWord} — starting in ${secsLeft}s…`;
           }
         }, 1000);
       }
@@ -3927,10 +3942,10 @@ export async function openProjectorMode(targetItemOrId) {
           <div class="hrh-upnext-meta">
             <div class="hrh-upnext-kicker">Artist Portrait Complete</div>
             <div class="hrh-upnext-title">Return to ${paintingTitle}</div>
-            <p class="hrh-upnext-sub">Go back to the full canvas, launch the Class Challenge, or follow a cross-century link.</p>
+            <p class="hrh-upnext-sub">Go back to the full ${escapeHtml(workType.label.toLowerCase())}, launch the Class Challenge, or follow a cross-century link.</p>
             <div class="hrh-upnext-actions">
               <button type="button" class="hrh-upnext-btn-play" data-upnext-back>
-                ← Back to Painting
+                ← Back to ${escapeHtml(workType.label)}
               </button>
               ${
                 tour?.classChallenge
@@ -4380,15 +4395,13 @@ function renderGalleryPieceCard(m) {
   const tour = tourId ? SOURCE_TOUR_REGISTRY[tourId] : null;
   const meta = getGalleryMeta(m);
   const medium = resolveGalleryMedium(m, meta);
+  const workType = resolveGalleryWorkType(m, meta);
   const museumLink = resolveGalleryMuseumLink(m);
   const durLabel = tour?.durationSec ? fmtMmSs(tour.durationSec) : '1:45';
   const artistName = cleanArtistName(m.artist);
   const shortTitle = cleanShortTitle(m.title);
   const dateDisplay = m.date || m.year || '';
   const isParallel = medium === 'compare';
-  const isCartoon = medium === 'cartoon';
-  const isArtefact = medium === 'artefact';
-  const isPhoto = medium === 'photography';
   const isStamped = hasGalleryCuratorStamp(m.id);
 
   const frameInnerHtml = m.imageB
@@ -4399,16 +4412,10 @@ function renderGalleryPieceCard(m) {
     : `<img src="${getAssetUrl(m.image)}" alt="${escapeHtml(shortTitle)}" loading="lazy" decoding="async" />`;
 
   const badgeHtml = isParallel
-    ? `<span class="hrh-gal-story-pill"><i class="fa-solid fa-scale-balanced"></i> ${m.kind === 'compare_canvas' ? 'Compare' : 'Parallel Witness'} · ${durLabel}</span>`
-    : isCartoon && tourId
-      ? `<span class="hrh-gal-story-pill"><i class="fa-solid fa-newspaper"></i> Cartoon · ${durLabel}</span>`
-      : isArtefact && tourId
-        ? `<span class="hrh-gal-story-pill"><i class="fa-solid fa-landmark"></i> Artefact · ${durLabel}</span>`
-        : isPhoto && tourId
-          ? `<span class="hrh-gal-story-pill"><i class="fa-solid fa-camera"></i> Photo · ${durLabel}</span>`
-          : tourId
-            ? `<span class="hrh-gal-story-pill"><i class="fa-solid fa-headphones"></i> Two-Voice · ${durLabel}</span>`
-            : `<span class="hrh-gal-story-pill is-archive"><i class="fa-solid fa-magnifying-glass"></i> Canvas Study</span>`;
+    ? `<span class="hrh-gal-story-pill"><i class="fa-solid ${workType.pillIcon}"></i> ${workType.pillLabel} · ${durLabel}</span>`
+    : tourId
+      ? `<span class="hrh-gal-story-pill"><i class="fa-solid ${workType.pillIcon}"></i> ${workType.pillLabel} · ${durLabel}</span>`
+      : `<span class="hrh-gal-story-pill is-archive"><i class="fa-solid fa-magnifying-glass"></i> Study</span>`;
 
   const stampPillHtml = isStamped
     ? `<span class="hrh-gal-stage-pill" style="color:#fde68a;border-color:rgba(251,191,36,0.45);background:rgba(251,191,36,0.12);">✓ Stamped</span>`
@@ -4456,6 +4463,7 @@ function renderGalleryHeroHtml() {
   const tour = tourId ? SOURCE_TOUR_REGISTRY[tourId] : null;
   const durLabel = tour?.durationSec ? fmtMmSs(tour.durationSec) : '1:55';
   const meta = getGalleryMeta(item);
+  const workType = resolveGalleryWorkType(item, meta);
   const museumLink = resolveGalleryMuseumLink(item);
   const shortTitle = cleanShortTitle(item.title);
   const artistName = cleanArtistName(item.artist);
@@ -4468,11 +4476,11 @@ function renderGalleryHeroHtml() {
       </div>
       <div class="hrh-gal-hero-plaque">
         <div class="hrh-gal-hero-top">
-          <span class="hrh-gal-hero-eyebrow">Exhibition Spotlight &middot; Today’s Masterpiece</span>
+          <span class="hrh-gal-hero-eyebrow">Exhibition Spotlight &middot; ${escapeHtml(workType.heroLabel)}</span>
           <div class="hrh-gal-hero-nav">
-            <button type="button" class="hrh-gal-hero-navbtn" data-hero-nav="-1" aria-label="Previous spotlight painting" title="Previous painting">&lsaquo;</button>
+            <button type="button" class="hrh-gal-hero-navbtn" data-hero-nav="-1" aria-label="Previous spotlight work" title="Previous work">&lsaquo;</button>
             <span>${safeIdx + 1} / ${pool.length}</span>
-            <button type="button" class="hrh-gal-hero-navbtn" data-hero-nav="1" aria-label="Next spotlight painting" title="Next painting">&rsaquo;</button>
+            <button type="button" class="hrh-gal-hero-navbtn" data-hero-nav="1" aria-label="Next spotlight work" title="Next work">&rsaquo;</button>
           </div>
         </div>
         <h2 class="hrh-gal-hero-title">${escapeHtml(shortTitle)}</h2>
@@ -4491,7 +4499,14 @@ function renderGalleryHeroHtml() {
         <p class="hrh-gal-hero-hook">${escapeHtml(meta.hook)}</p>
         <div class="hrh-gal-hero-tags">
           <span class="hrh-gal-hero-tag"><i class="fa-solid fa-headphones"></i> Two-Voice Story &middot; ${durLabel}</span>
-          ${tour?.painterTrack ? `<span class="hrh-gal-hero-tag"><i class="fa-solid fa-palette"></i> Meet the Painter</span>` : ''}
+          ${
+            tour?.painterTrack
+              ? `<span class="hrh-gal-hero-tag"><i class="fa-solid fa-palette"></i> ${escapeHtml(
+                  tour.painterTrack.buttonLabel ||
+                    (workType.key === 'painting' ? 'Meet the Painter' : 'Meet the Artist')
+                )}</span>`
+              : ''
+          }
           <span class="hrh-gal-stage-pill">${escapeHtml(meta.stage)}</span>
         </div>
         <div class="hrh-gal-hero-actions">
@@ -4499,7 +4514,7 @@ function renderGalleryHeroHtml() {
             <i class="fa-solid fa-play"></i> Launch Cinema Story
           </button>
           <button type="button" class="hrh-gal-cta-ghost" data-open-piece="${item.id}">
-            <i class="fa-solid fa-magnifying-glass"></i> Examine Canvas
+            <i class="fa-solid fa-magnifying-glass"></i> Examine ${escapeHtml(workType.label)}
           </button>
         </div>
       </div>
@@ -5126,13 +5141,8 @@ export function getHomepageGallerySpotlightHtml({ ks2Only = false } = {}) {
   const tour = tourId ? SOURCE_TOUR_REGISTRY[tourId] : null;
   const isDynamicFallback = Boolean(item._isDynamicFallback || String(item.id || '').startsWith('dynamic_'));
   const durLabel = tour?.durationSec ? fmtMmSs(tour.durationSec) : '';
-  const itemKind = item.kind || meta.kind || 'painting';
-  const spotlightEyebrow =
-    itemKind === 'cartoon'
-      ? 'TODAY’S CARTOON &bull; TWO-VOICE STORY'
-      : itemKind === 'artefact'
-        ? 'TODAY’S ARTEFACT &bull; TWO-VOICE STORY'
-        : 'TODAY’S PAINTING &bull; TWO-VOICE STORY';
+  const workType = resolveGalleryWorkType(item, meta);
+  const spotlightEyebrow = `${workType.spotlightLabel} &bull; TWO-VOICE STORY`;
   const isStamped = hasGalleryCuratorStamp(item.id);
 
   return `
@@ -5150,8 +5160,8 @@ export function getHomepageGallerySpotlightHtml({ ks2Only = false } = {}) {
             </div>
             <div class="hrh-spot-nav" style="display:inline-flex;align-items:center;gap:4px;flex-shrink:0;">
               <span style="font-size:0.66rem;font-weight:700;color:#cbd5e1;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.12);padding:1px 7px;border-radius:999px;">${safeIdx + 1} / ${pool.length}</span>
-              <button type="button" data-spot-nav="-1" aria-label="Previous painting" title="Previous painting" style="width:24px;height:24px;border-radius:999px;border:1px solid rgba(255,255,255,0.18);background:rgba(255,255,255,0.06);color:#e2e8f0;font-size:0.85rem;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;">&lsaquo;</button>
-              <button type="button" data-spot-nav="1" aria-label="Next painting" title="Next painting" style="width:24px;height:24px;border-radius:999px;border:1px solid rgba(255,255,255,0.18);background:rgba(255,255,255,0.06);color:#e2e8f0;font-size:0.85rem;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;">&rsaquo;</button>
+              <button type="button" data-spot-nav="-1" aria-label="Previous work" title="Previous work" style="width:24px;height:24px;border-radius:999px;border:1px solid rgba(255,255,255,0.18);background:rgba(255,255,255,0.06);color:#e2e8f0;font-size:0.85rem;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;">&lsaquo;</button>
+              <button type="button" data-spot-nav="1" aria-label="Next work" title="Next work" style="width:24px;height:24px;border-radius:999px;border:1px solid rgba(255,255,255,0.18);background:rgba(255,255,255,0.06);color:#e2e8f0;font-size:0.85rem;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;">&rsaquo;</button>
             </div>
           </div>
           <div class="hrh-spot-title" style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);font-size:1.02rem;font-weight:700;color:#f8fafc;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">

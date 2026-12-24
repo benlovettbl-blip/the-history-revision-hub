@@ -1081,7 +1081,8 @@ function renderGalleryPassTabHTML() {
               ? '✓ Stamped'
               : 'Listen to Earn';
             const kindLabel =
-              item.kind === 'cartoon'
+              item.museumLabel ||
+              (item.kind === 'cartoon'
                 ? 'Political Cartoon'
                 : item.kind === 'artefact'
                   ? 'Iconic Artefact'
@@ -1089,7 +1090,7 @@ function renderGalleryPassTabHTML() {
                     ? 'Compare Diptych'
                     : item.kind === 'parallel_witness'
                       ? 'Parallel Witness'
-                      : 'Two-Voice Story';
+                      : 'Two-Voice Story');
             return `
               <button
                 type="button"
