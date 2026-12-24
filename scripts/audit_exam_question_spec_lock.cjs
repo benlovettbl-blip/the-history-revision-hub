@@ -52,7 +52,7 @@ const COMMON_STOPWORDS = new Set([
   'queen', 'king', 'monarch', 'government', 'parliament', 'virgin', 'europe', 'european',
   'catholic', 'protestant', 'puritan', 'spanish', 'french', 'scottish', 'dutch',
   'economic', 'social', 'political', 'religious', 'military', 'cultural', 'financial', 'fear',
-  'discuss', 'ordinary', 'germans', 'belgian',
+  'discuss', 'ordinary', 'germans', 'belgian', 'extract', 'allied', 'jewish',
   'january', 'february', 'march', 'april', 'may', 'june', 'july', 'august', 'september', 'october', 'november', 'december',
 ]);
 

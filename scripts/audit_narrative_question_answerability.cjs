@@ -147,6 +147,12 @@ const UNIT_COHORT_CONFIG = {
   cie_russia: { label: 'GCSE (Y10–11)', maxWords: 15, maxHardCommonWords: 5, hasPrintedStageBanners: true },
   cie_usa: { label: 'GCSE (Y10–11)', maxWords: 15, maxHardCommonWords: 5, hasPrintedStageBanners: true },
   cie_ww1: { label: 'GCSE (Y10–11)', maxWords: 15, maxHardCommonWords: 5, hasPrintedStageBanners: true },
+  igcse_edexcel_germany: { label: 'GCSE (Y10–11)', maxWords: 15, maxHardCommonWords: 5, hasPrintedStageBanners: false },
+  igcse_edexcel_ussr: { label: 'GCSE (Y10–11)', maxWords: 15, maxHardCommonWords: 5, hasPrintedStageBanners: false },
+  igcse_edexcel_cold_war: { label: 'GCSE (Y10–11)', maxWords: 15, maxHardCommonWords: 5, hasPrintedStageBanners: false },
+  igcse_edexcel_ww1: { label: 'GCSE (Y10–11)', maxWords: 15, maxHardCommonWords: 5, hasPrintedStageBanners: false },
+  igcse_edexcel_usa: { label: 'GCSE (Y10–11)', maxWords: 15, maxHardCommonWords: 5, hasPrintedStageBanners: false },
+  igcse_edexcel_medicine: { label: 'GCSE (Y10–11)', maxWords: 15, maxHardCommonWords: 5, hasPrintedStageBanners: false },
   maos_china: { label: 'GCSE (Y10–11)', maxWords: 15, maxHardCommonWords: 5, hasPrintedStageBanners: true },
 };
 
@@ -294,10 +300,12 @@ function hasDuplicateRootTypo(q) {
 }
 
 function auditUnit(unitId) {
-  const cfg = UNIT_COHORT_CONFIG[unitId];
-  if (!cfg) return { unitId, errors: [`Unknown unitId "${unitId}"`], warnings: [], stagesChecked: 0 };
-
+  let cfg = UNIT_COHORT_CONFIG[unitId];
   const jsonPath = path.join(ROOT_DIR, 'data', `${unitId}.json`);
+  if (!cfg && /^(igcse_|cie_|aqa_|ocr_|eduqas_|alevel_)/.test(unitId) && fs.existsSync(jsonPath)) {
+    cfg = { label: 'GCSE/Exam (Y10–13)', maxWords: 15, maxHardCommonWords: 5, hasPrintedStageBanners: false };
+  }
+  if (!cfg) return { unitId, errors: [`Unknown unitId "${unitId}"`], warnings: [], stagesChecked: 0 };
   if (!fs.existsSync(jsonPath)) {
     return { unitId, errors: [`Missing ${jsonPath}`], warnings: [], stagesChecked: 0 };
   }
