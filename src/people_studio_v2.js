@@ -205,6 +205,46 @@ function findKs2AudioEntry(unitId, personName) {
   return matchKey ? ks2AudioMap[matchKey] : null;
 }
 
+function getKs2SpokenBeats(rawPerson) {
+  const whoBeat = extractKs2ShortHook(
+    rawPerson?.origins || rawPerson?.significance || rawPerson?.bio || '',
+    1,
+    28,
+  );
+  const rawDid = Array.isArray(rawPerson?.achievements)
+    ? rawPerson.achievements.slice(0, 2)
+    : Array.isArray(rawPerson?.strategic_actions)
+      ? rawPerson.strategic_actions.slice(0, 2)
+      : rawPerson?.actions
+        ? [rawPerson.actions]
+        : [];
+  const didBeats = rawDid.map((d) => extractKs2ShortHook(d, 1, 22)).filter(Boolean);
+  const clueBeat = extractKs2ShortHook(rawPerson?.key_distinction || '', 1, 26);
+  return { whoBeat, didBeats, clueBeat };
+}
+
+function normalizeForDedup(val) {
+  return String(val || '')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/\*\*([^*]+)\*\*/g, '$1')
+    .replace(/\*([^*\n]+)\*/g, '$1')
+    .replace(/…|\.{3}/g, '')
+    .replace(/\s+/g, ' ')
+    .trim()
+    .toLowerCase();
+}
+
+function textsOverlap(a, b) {
+  const na = normalizeForDedup(a);
+  const nb = normalizeForDedup(b);
+  if (!na || !nb) return false;
+  if (na === nb) return true;
+  if (na.length >= 30 && nb.length >= 30) {
+    return na.startsWith(nb) || nb.startsWith(na);
+  }
+  return false;
+}
+
 function resetKs2Btn(btn) {
   if (!btn) return;
   btn.classList.remove('is-playing');
@@ -546,8 +586,8 @@ export function renderPeopleStudioV2(container, unitData, unitId, options = {}) 
   };
 
   const openDetailModal = (item) => {
+    if (isKs2) return;
     const tour = getPortraitAudioForPerson(item.raw, unitId);
-    const hasKs2Audio = isKs2 && Boolean(findKs2AudioEntry(unitId, item.raw.name)?.audio);
     const speakName = item.peek.shortName.replace(/\([^)]*\)/g, '').trim();
     const origBullets = Array.isArray(item.raw.achievements)
       ? item.raw.achievements
@@ -556,8 +596,49 @@ export function renderPeopleStudioV2(container, unitData, unitId, options = {}) 
         : item.raw.actions
           ? [item.raw.actions]
           : [];
-    const exts = !isKs2 ? getExtensionsForPersonSync(unitId, item.raw.name) : [];
+    const exts = getExtensionsForPersonSync(unitId, item.raw.name);
     const extHtml = exts.length > 0 ? exts.map((ext) => renderInlineExtensionPillHTML(ext, 'dossier')).join('') : '';
+
+    // Deduplicate lead intro, fact boxes, and collapsed Full background notes
+    const wantedLabel = item.org
+      ? 'Origins &amp; Purpose'
+      : item.peek.isCurated
+        ? 'What they wanted'
+        : item.raw.origins
+          ? 'Origins &amp; Background'
+          : 'Role &amp; Context';
+    const keyMoveLabel = item.peek.isCurated
+      ? 'Key turning point'
+      : item.raw.significance
+        ? 'Historical Significance'
+        : 'Key turning point';
+
+    const showWantedBox =
+      Boolean(item.peek.wanted) && !textsOverlap(item.peek.wanted, item.peek.shortRole);
+    const showKeyMoveBox =
+      Boolean(item.peek.keyMove) &&
+      (!showWantedBox || !textsOverlap(item.peek.keyMove, item.peek.wanted));
+    const showLeadPeek =
+      Boolean(item.peek.peek) &&
+      !textsOverlap(item.peek.peek, item.peek.shortRole) &&
+      !(showWantedBox && textsOverlap(item.peek.peek, item.peek.wanted)) &&
+      !(showKeyMoveBox && textsOverlap(item.peek.peek, item.peek.keyMove));
+
+    const shownAbove = [
+      showLeadPeek ? item.peek.peek : '',
+      showWantedBox ? item.peek.wanted : '',
+      showKeyMoveBox ? item.peek.keyMove : '',
+      item.peek.shortRole || '',
+    ].filter(Boolean);
+    const shownExactNorms = new Set(
+      shownAbove
+        .filter((t) => !/(?:…|\.{3})\s*$/.test(String(t || '').trim()))
+        .map((t) => normalizeForDedup(t)),
+    );
+    const isAlreadyShownExact = (rawVal) => {
+      const n = normalizeForDedup(rawVal);
+      return Boolean(n && shownExactNorms.has(n));
+    };
 
     const rawQuotes = item.raw.quotes || item.raw.quote;
     const quotesHtml = rawQuotes
@@ -573,7 +654,7 @@ export function renderPeopleStudioV2(container, unitData, unitId, options = {}) 
       : '';
 
     const pipelineHtml =
-      !isKs2 && Array.isArray(item.raw.pipeline_steps) && item.raw.pipeline_steps.length > 0
+      Array.isArray(item.raw.pipeline_steps) && item.raw.pipeline_steps.length > 0
         ? `<div class="ps2-dialog-pipeline">
              <span class="ps2-fact-label" style="color:#0f172a; margin-bottom:2px;">${esc(item.raw.pipeline_title || 'Key Pipeline')}</span>
              ${item.raw.pipeline_subtitle ? `<div style="font-size:0.75rem; color:#64748b; font-weight:600;">${esc(item.raw.pipeline_subtitle)}</div>` : ''}
@@ -594,17 +675,72 @@ export function renderPeopleStudioV2(container, unitData, unitId, options = {}) 
 
     const distinctionBoxHtml = item.raw.key_distinction
       ? `<div class="ps2-fact-box amber">
-           <span class="ps2-fact-label">${isKs2 ? 'Cool Clue to Spot' : stage === 'gcse' || stage === 'igcse' ? 'Key Exam Distinction' : 'Don’t Confuse'}</span>
-           ${fmtRich(isKs2 ? extractKs2ShortHook(item.raw.key_distinction, 1, 28) : item.raw.key_distinction)}
+           <span class="ps2-fact-label">${stage === 'gcse' || stage === 'igcse' ? 'Key Exam Distinction' : 'Don’t Confuse'}</span>
+           ${fmtRich(item.raw.key_distinction)}
          </div>`
       : '';
 
-    const limitationsBoxHtml =
-      !isKs2 && item.raw.limitations
-        ? `<div class="ps2-fact-box rose">
-             <span class="ps2-fact-label">Limitations &amp; Constraints</span>
-             ${fmtRich(item.raw.limitations)}
+    const limitationsBoxHtml = item.raw.limitations
+      ? `<div class="ps2-fact-box rose">
+           <span class="ps2-fact-label">Limitations &amp; Constraints</span>
+           ${fmtRich(item.raw.limitations)}
+         </div>`
+      : '';
+
+    const leadPeekHtml = showLeadPeek
+      ? `<p style="margin:0; font-size:0.94rem; line-height:1.52; color:#1e293b;">${fmtRich(item.peek.peek)}</p>`
+      : '';
+
+    const factGridHtml =
+      showWantedBox || showKeyMoveBox
+        ? `<div class="ps2-dialog-fact-grid">
+             ${
+               showWantedBox
+                 ? `<div class="ps2-fact-box">
+                      <span class="ps2-fact-label">${wantedLabel}</span>
+                      ${fmtRich(item.peek.wanted)}
+                    </div>`
+                 : ''
+             }
+             ${
+               showKeyMoveBox
+                 ? `<div class="ps2-fact-box amber">
+                      <span class="ps2-fact-label">${keyMoveLabel}</span>
+                      ${fmtRich(item.peek.keyMove)}
+                    </div>`
+                 : ''
+             }
            </div>`
+        : '';
+
+    const bgDetailsParts = [];
+    if (item.raw.origins && !isAlreadyShownExact(item.raw.origins)) {
+      bgDetailsParts.push(`<p><strong>Background:</strong> ${fmtRich(item.raw.origins)}</p>`);
+    }
+    if (
+      item.raw.bio &&
+      normalizeForDedup(item.raw.bio) !== normalizeForDedup(item.raw.significance) &&
+      !isAlreadyShownExact(item.raw.bio)
+    ) {
+      bgDetailsParts.push(`<p><strong>Overview:</strong> ${fmtRich(item.raw.bio)}</p>`);
+    }
+    if (item.raw.significance && !isAlreadyShownExact(item.raw.significance)) {
+      bgDetailsParts.push(`<p><strong>Why they mattered:</strong> ${fmtRich(item.raw.significance)}</p>`);
+    }
+    if (origBullets.length > 0) {
+      bgDetailsParts.push(`<ul>${origBullets.map((b) => `<li>${fmtRich(b)}</li>`).join('')}</ul>`);
+    }
+    const detailsHtml =
+      bgDetailsParts.length > 0
+        ? `<details class="ps2-dialog-details">
+             <summary>
+               <span>Full background notes</span>
+               <i class="fa-solid fa-chevron-down" aria-hidden="true" style="font-size:0.75rem; color:#64748b;"></i>
+             </summary>
+             <div class="ps2-dialog-details-body">
+               ${bgDetailsParts.join('')}
+             </div>
+           </details>`
         : '';
 
     dialogContentEl.innerHTML = `
@@ -627,14 +763,6 @@ export function renderPeopleStudioV2(container, unitData, unitId, options = {}) 
               <span>Say Name</span>
             </button>
             ${
-              hasKs2Audio
-                ? `<button type="button" class="ps2-read-aloud-btn" id="ps2-dialog-ks2-audio">
-                     <i class="fa-solid fa-volume-high" aria-hidden="true"></i>
-                     <span>Read Aloud</span>
-                   </button>`
-                : ''
-            }
-            ${
               tour
                 ? `<button type="button" class="ps2-btn-primary" data-action="open-source-tour" data-tour-id="${esc(tour.id || '')}" onclick="this.closest('dialog')?.close();">
                      <i class="fa-solid fa-headphones" aria-hidden="true"></i>
@@ -650,40 +778,16 @@ export function renderPeopleStudioV2(container, unitData, unitId, options = {}) 
         </form>
       </div>
       <div class="ps2-dialog-body">
-        <p style="margin:0; font-size:0.94rem; line-height:1.52; color:#1e293b;">${fmtRich(item.peek.peek)}</p>
-        <div class="ps2-dialog-fact-grid">
-          <div class="ps2-fact-box">
-            <span class="ps2-fact-label">${item.org ? 'Origins &amp; Purpose' : isKs2 ? 'Who they were' : 'What they wanted'}</span>
-            ${fmtRich(item.peek.wanted)}
-          </div>
-          <div class="ps2-fact-box amber">
-            <span class="ps2-fact-label">${isKs2 ? 'Why they mattered' : 'Key turning point'}</span>
-            ${fmtRich(item.peek.keyMove)}
-          </div>
-        </div>
+        ${leadPeekHtml}
+        ${factGridHtml}
         ${distinctionBoxHtml}
         ${limitationsBoxHtml}
         ${pipelineHtml}
         ${quotesHtml}
-        <details class="ps2-dialog-details">
-          <summary>
-            <span>${isKs2 ? 'More facts about this card' : 'Full background notes'}</span>
-            <i class="fa-solid fa-chevron-down" aria-hidden="true" style="font-size:0.75rem; color:#64748b;"></i>
-          </summary>
-          <div class="ps2-dialog-details-body">
-            ${item.raw.origins ? `<p><strong>Background:</strong> ${fmtRich(item.raw.origins)}</p>` : ''}
-            ${item.raw.bio && item.raw.bio !== item.raw.significance ? `<p><strong>Overview:</strong> ${fmtRich(item.raw.bio)}</p>` : ''}
-            ${item.raw.significance ? `<p><strong>Why they mattered:</strong> ${fmtRich(item.raw.significance)}</p>` : ''}
-            ${origBullets.length > 0 ? `<ul>${origBullets.map((b) => `<li>${fmtRich(b)}</li>`).join('')}</ul>` : ''}
-          </div>
-        </details>
+        ${detailsHtml}
       </div>
     `;
 
-    const dlgKs2Btn = dialogContentEl.querySelector('#ps2-dialog-ks2-audio');
-    if (dlgKs2Btn) {
-      dlgKs2Btn.addEventListener('click', () => playKs2CardAudio(unitId, item.raw.name, dlgKs2Btn));
-    }
     if (extHtml) {
       dialogContentEl.querySelectorAll('[data-action="open-extension-sheet"]').forEach((btn) => {
         btn.addEventListener('click', () => dialogEl.close());
@@ -840,17 +944,60 @@ export function renderPeopleStudioV2(container, unitData, unitId, options = {}) 
 
               const ks2AudioBtn = renderKs2AudioBtn(item);
               const pairedIdx = hasCompare ? personToPairIdx.get(item.idx) : undefined;
-              const showCompareBtn = !ks2AudioBtn && pairedIdx !== undefined;
-              const ks2ClueHtml =
-                isKs2 && item.raw.key_distinction
-                  ? `<div class="ps2-ks2-clue"><strong>Cool clue:</strong> ${fmtRich(firstSentence(item.raw.key_distinction, 36))}</div>`
-                  : '';
-
+              const showCompareBtn = pairedIdx !== undefined;
               const showDate =
                 item.peek.lifespan && !/\(\d{4}(?:\s*[–-]\s*\d{4})?\)/.test(item.peek.shortRole);
 
+              let bodyContentHtml = '';
+              if (isKs2) {
+                const { whoBeat, didBeats, clueBeat } = getKs2SpokenBeats(item.raw);
+                bodyContentHtml = `
+                  ${whoBeat ? `<div class="ps2-ks2-who"><span class="ps2-ks2-section-label">Who they were</span><p>${fmtRich(whoBeat)}</p></div>` : ''}
+                  ${
+                    didBeats.length > 0
+                      ? `<div class="ps2-ks2-did"><span class="ps2-ks2-section-label">What they did</span><ul class="ps2-card-bullets">${didBeats.map((b) => `<li>${fmtRich(b)}</li>`).join('')}</ul></div>`
+                      : ''
+                  }
+                  ${clueBeat ? `<div class="ps2-ks2-clue"><strong>Cool clue:</strong> ${fmtRich(clueBeat)}</div>` : ''}
+                `;
+              } else {
+                bodyContentHtml =
+                  item.peek.bullets.length > 0
+                    ? `<ul class="ps2-card-bullets">${item.peek.bullets.map((b) => `<li>${fmtRich(b)}</li>`).join('')}</ul>`
+                    : `<p style="margin:0; font-size:0.85rem; color:#1e293b; line-height:1.45;">${fmtRich(item.peek.peek)}</p>`;
+              }
+
+              const footerHtml = isKs2
+                ? ks2AudioBtn || showCompareBtn
+                  ? `<div class="ps2-card-footer${!ks2AudioBtn || !showCompareBtn ? ' is-ks2-solo' : ''}">
+                       ${ks2AudioBtn}
+                       ${
+                         showCompareBtn
+                           ? `<button type="button" class="ps2-btn-secondary" data-ps2-compare="${item.idx}" title="Compare: ${esc(curatedPairs[pairedIdx].label)}">
+                                <i class="fa-solid fa-scale-balanced" aria-hidden="true"></i>
+                                <span>Compare</span>
+                              </button>`
+                           : ''
+                       }
+                     </div>`
+                  : ''
+                : `<div class="ps2-card-footer${!showCompareBtn ? ' is-single' : ''}">
+                     ${
+                       showCompareBtn
+                         ? `<button type="button" class="ps2-btn-secondary" data-ps2-compare="${item.idx}" title="Compare: ${esc(curatedPairs[pairedIdx].label)}">
+                              <i class="fa-solid fa-scale-balanced" aria-hidden="true"></i>
+                              <span>Compare</span>
+                            </button>`
+                         : ''
+                     }
+                     <button type="button" class="ps2-btn-primary" data-ps2-detail="${item.idx}">
+                       <span>Read more</span>
+                       <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                     </button>
+                   </div>`;
+
               return `
-                <article class="ps2-card" data-person-idx="${item.idx}" data-agent-name="${esc(item.raw.name)}" data-agent-aliases="${esc(aliases)}">
+                <article class="ps2-card${isKs2 ? ' is-ks2' : ''}" data-person-idx="${item.idx}" data-agent-name="${esc(item.raw.name)}" data-agent-aliases="${esc(aliases)}">
                   ${portraitHtml}
                   <div class="ps2-card-body">
                     <div class="ps2-card-head">
@@ -862,29 +1009,9 @@ export function renderPeopleStudioV2(container, unitData, unitId, options = {}) 
                     <div class="ps2-card-meta">
                       <strong>${esc(item.peek.shortRole)}</strong>${showDate ? ` &middot; ${esc(item.peek.lifespan)}` : ''}
                     </div>
-                    ${
-                      item.peek.bullets.length > 0
-                        ? `<ul class="ps2-card-bullets">${item.peek.bullets.map((b) => `<li>${fmtRich(b)}</li>`).join('')}</ul>`
-                        : `<p style="margin:0; font-size:0.85rem; color:#1e293b; line-height:1.45;">${fmtRich(item.peek.peek)}</p>`
-                    }
-                    ${ks2ClueHtml}
+                    ${bodyContentHtml}
                   </div>
-                  <div class="ps2-card-footer${!ks2AudioBtn && !showCompareBtn ? ' is-single' : ''}">
-                    ${
-                      ks2AudioBtn
-                        ? ks2AudioBtn
-                        : showCompareBtn
-                          ? `<button type="button" class="ps2-btn-secondary" data-ps2-compare="${item.idx}" title="Compare: ${esc(curatedPairs[pairedIdx].label)}">
-                               <i class="fa-solid fa-scale-balanced" aria-hidden="true"></i>
-                               <span>Compare</span>
-                             </button>`
-                          : ''
-                    }
-                    <button type="button" class="ps2-btn-primary" data-ps2-detail="${item.idx}">
-                      <span>Read more</span>
-                      <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
-                    </button>
-                  </div>
+                  ${footerHtml}
                 </article>
               `;
             })
@@ -1194,10 +1321,17 @@ export function renderPeopleStudioV2(container, unitData, unitId, options = {}) 
             </div>
           </div>
           <div class="ps2-compare-col-footer">
-            <button type="button" class="ps2-compare-profile-link" data-ps2-compare-detail="${item.idx}">
-              <span>Read full profile</span>
-              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
-            </button>
+            ${
+              isKs2
+                ? `<button type="button" class="ps2-compare-profile-link" data-ps2-compare-goto="${item.idx}">
+                     <span>View card &amp; listen</span>
+                     <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                   </button>`
+                : `<button type="button" class="ps2-compare-profile-link" data-ps2-compare-detail="${item.idx}">
+                     <span>Read full profile</span>
+                     <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                   </button>`
+            }
           </div>
         </article>
       `;
@@ -1268,6 +1402,15 @@ export function renderPeopleStudioV2(container, unitData, unitId, options = {}) 
         if (enriched[idx]) openDetailModal(enriched[idx]);
       });
     });
+
+    stageEl.querySelectorAll('[data-ps2-compare-goto]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const idx = Number(btn.dataset.ps2CompareGoto);
+        if (enriched[idx] && typeof window.focusPeopleStudioV2Card === 'function') {
+          window.focusPeopleStudioV2Card(enriched[idx].raw.name, { openModal: false });
+        }
+      });
+    });
   };
 
   const renderActiveMode = () => {
@@ -1293,7 +1436,7 @@ export function renderPeopleStudioV2(container, unitData, unitId, options = {}) 
   });
 
   window.focusPeopleStudioV2Card = (personName, focusOpts = {}) => {
-    const openModal = focusOpts.openModal !== false;
+    const openModal = !isKs2 && focusOpts.openModal !== false;
     uiState.mode = 'cast';
     uiState.searchQuery = '';
     uiState.typeFilter = 'all';

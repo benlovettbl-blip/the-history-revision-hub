@@ -97,14 +97,69 @@ export function firstSentence(text, maxWords = 38) {
 function shortLifespan(raw) {
   const s = String(raw || '').trim();
   if (!s) return '';
-  const years = s.match(/\d{4}/g);
-  if (years && years.length === 2 && !/ball|tyler/i.test(s)) {
-    const prefix = /^c\.\s*/i.test(s) ? 'c. ' : '';
-    return `${prefix}${years[0]}–${years[1]}`;
-  }
   if (/ball.*tyler/i.test(s)) {
     return '1381 Revolt';
   }
+  // Never collapse multi-event, non-range, or living-person strings into fake year spans.
+  if (/[·&]|present|excavated|published|breakthrough|congress|glorious revolution/i.test(s)) {
+    return s;
+  }
+  if (/\bdied\b.*&|\bborn\b.*\(/i.test(s)) {
+    return s;
+  }
+
+  const formatEraRange = (src) => {
+    const cleanSrc = String(src || '').trim();
+    const rx =
+      /^(?:(?:reigned|lived|flourished|active(?:\s+home\s+front)?|community\s+presence|founded|r\.|fl\.)\s+)?(?:(\d{1,2}(?:\/\d{1,2})?\s+[A-Za-z]+\s+))?(c\.?\s*)?(AD\s+|CE\s+)?(\d{3,4})(?:\s*(BC|BCE|AD|CE))?\s*[–—-]\s*(?:(\d{1,2}(?:\/\d{1,2})?\s+[A-Za-z]+\s+))?(after\s+)?(c\.?\s*)?(AD\s+|CE\s+)?(\d{3,4})(?:\s*(BC|BCE|AD|CE))?$/i;
+    const m = cleanSrc.match(rx);
+    if (!m) return null;
+
+    const cStart = m[2] ? 'c. ' : '';
+    const eraStartPrefix = m[3] ? `${m[3].trim().toUpperCase()} ` : '';
+    const y1 = m[4];
+    const eraStartSuffix = m[5] ? ` ${m[5].toUpperCase()}` : '';
+    const afterEnd = m[7] ? 'after ' : '';
+    const cEnd = m[8] && !afterEnd ? 'c. ' : '';
+    const eraEndPrefix = m[9] ? `${m[9].trim().toUpperCase()} ` : '';
+    const y2 = m[10];
+    const eraEndSuffix = m[11] ? ` ${m[11].toUpperCase()}` : '';
+
+    // Mixed BC–AD span (e.g. "c. 400 BC–AD 43")
+    if ((eraStartSuffix === ' BC' || eraStartSuffix === ' BCE') && (eraEndPrefix || eraEndSuffix === ' AD' || eraEndSuffix === ' CE')) {
+      const endEra = eraEndPrefix ? `${eraEndPrefix}${y2}` : `${y2}${eraEndSuffix}`;
+      return `${cStart}${y1}${eraStartSuffix}–${afterEnd}${cEnd}${endEra}`;
+    }
+    // Shared BC/BCE range (e.g. "c. 2670–2560 BC", "1479–1458 BC")
+    if (eraEndSuffix === ' BC' || eraEndSuffix === ' BCE') {
+      return `${cStart}${y1}–${afterEnd}${cEnd}${y2}${eraEndSuffix}`;
+    }
+    // Plain AD/CE or bare year range (e.g. "1748–1793", "c. 1788–after 1833")
+    return `${cStart}${y1}–${afterEnd}${y2}`;
+  };
+
+  // Case 1: Leading prose/role with a single parenthetical range and no other years outside
+  const parenMatch = s.match(/^([^()0-9]+)\(([^()]+)\)$/);
+  if (parenMatch) {
+    const formatted = formatEraRange(parenMatch[2]);
+    if (formatted) return formatted;
+  }
+
+  // Case 2: Single range optionally followed by a parenthetical note containing no years
+  const trailingNoteMatch = s.match(/^([^()]+?)(?:\s*\([^()0-9]*\))?$/);
+  if (trailingNoteMatch) {
+    const candidate = trailingNoteMatch[1].trim();
+    const formatted = formatEraRange(candidate);
+    if (formatted) return formatted;
+  }
+
+  // Case 3: Single range followed by a short parenthetical containing only non-year info like "(18th Dynasty)" or "(63 Years & 7 Months)"
+  const simpleLead = s.match(/^((?:reigned|lived|flourished|active(?:\s+home\s+front)?|community\s+presence|r\.|fl\.)\s+[^()]+?)\s*\(([^()]+)\)$/i);
+  if (simpleLead && !/\b(?:1\d{3}|20\d{2})\b/.test(simpleLead[2])) {
+    const formatted = formatEraRange(simpleLead[1]);
+    if (formatted) return formatted;
+  }
+
   return s;
 }
 
@@ -2742,6 +2797,7 @@ export function getQuickPeekData(entity, unitId, lessons = []) {
 
   if (curated) {
     return {
+      isCurated: true,
       shortName: curated.shortName,
       shortRole: curated.shortRole,
       lifespan: rawDates,
@@ -2792,6 +2848,7 @@ export function getQuickPeekData(entity, unitId, lessons = []) {
   const whoClue = maskEntityNameInClue(clueCandidate, entity);
 
   return {
+    isCurated: false,
     shortName: cleanDisplayName(rawName),
     shortRole: rawRole || (entity?.group ? shortenGroupLabel(entity.group) : ''),
     lifespan: rawDates,
