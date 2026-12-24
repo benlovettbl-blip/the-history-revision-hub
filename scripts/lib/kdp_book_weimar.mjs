@@ -48,6 +48,15 @@ export const WEIMAR_META = {
   examPaper: 'Paper 3: Modern Depth Study',
   paperShort: 'Paper 3',
   optionShort: 'Option 31',
+  spineCode: 'P3 · 31',
+  archiveStampRef: 'CATALOGUE REF: HS-31-1918',
+  archiveStampNote: '100% REAL ARCHIVES · 0% SUSPICIOUS AI PHOTOS.',
+  ownerLostLine:
+    'If found, return to the owner above immediately — no Enabling Act required.',
+  retestCuratorNote:
+    'Curator’s note: Even historians double-check whether the Dawes Plan was 1924 and the Young Plan was 1929. Write your tricky ones here.',
+  examinerWarning:
+    'May include accurately spelling Gleichschaltung under timed exam pressure.',
   examDuration: '1 hr 30 mins',
   examDurationLong: '1 Hour 30 Minutes',
   ktCountLabel: '4',
@@ -96,7 +105,7 @@ export const WEIMAR_META = {
   backCoverQuizBlurb:
     'Tiered recall questions across every Key Topic plus Mixed-KT Challenges with a full Answer Key — ideal for solo checking or testing with family or friends.',
   copyrightProvenanceHtml:
-    '<p><b>Worked model &amp; practice primary sources:</b> Page {modelsStart} Source A &mdash; adapted from Chancellor Gustav Stresemann&rsquo;s Rentenmark Decree (15 November 1923), <i>Reichsgesetzblatt</i> Part I, official German statute law (Public Domain). Page {modelsStartPlus1} Source B &mdash; adapted from the Reichstag Fire Emergency Decree (28 February 1933), <i>Reichsgesetzblatt</i> Part I, No. 17 (Public Domain). Page {modelsStartPlus1} Source C &mdash; VE 301 <i>Volksempf&auml;nger</i> radio receiver (c. 1933&ndash;38), Rijksmuseum, Amsterdam (NG-2009-110, CC0 1.0 Public Domain Dedication). Page {practiceSecA} Source A &mdash; adapted from the Law for the Encouragement of Marriage (1 June 1933), <i>Reichsgesetzblatt</i> Part I, No. 62 (Public Domain). Page {practiceSecB} Source B &mdash; boycott outside N. Israel department store, Berlin (1 April 1933), Narodowe Archiwum Cyfrowe / National Digital Archives of Poland (NAC 3/1/0/17/12363, Public Domain). Page {practiceSecB} Source C &mdash; adapted from the British Consul-General&rsquo;s report from Frankfurt on <i>Kristallnacht</i> (11 November 1938), The National Archives, Kew (FO 371/21637, Pre-1976 Crown Copyright Expired / Public Domain). Interpretations 1 &amp; 2 are original HistoryStep modern-perspective extracts written without fictional or copyrighted historian attributions.</p>',
+    '<p><b>Worked model &amp; practice primary sources:</b> Page {modelsStart} Source A &mdash; adapted from Chancellor Gustav Stresemann&rsquo;s Rentenmark Decree (15 November 1923), <i>Reichsgesetzblatt</i> Part I, official German statute law (Public Domain). Page {modelsStartPlus1} Source B &mdash; adapted from the Reichstag Fire Emergency Decree (28 February 1933), <i>Reichsgesetzblatt</i> Part I, No. 17 (Public Domain). Page {modelsStartPlus1} Source C &mdash; VE 301 <i>Volksempf&auml;nger</i> radio receiver (c. 1938), Rijksmuseum, Amsterdam (NG-2009-110, CC0 1.0 Public Domain Dedication). Page {practiceSecA} Source A &mdash; adapted from the Law for the Encouragement of Marriage (1 June 1933), <i>Reichsgesetzblatt</i> Part I, No. 62 (Public Domain). Page {practiceSecB} Source B &mdash; boycott outside N. Israel department store, Berlin (1 April 1933), Narodowe Archiwum Cyfrowe / National Digital Archives of Poland (NAC 3/1/0/17/12414/34, Public Domain Mark 1.0 / EU Anonymous Expired). Page {practiceSecB} Source C &mdash; adapted from the British Consul-General&rsquo;s report from Frankfurt on <i>Kristallnacht</i> (11 November 1938), The National Archives, Kew (FO 371/21637, Pre-1976 Crown Copyright Expired / Public Domain). Interpretations 1 &amp; 2 are original HistoryStep modern-perspective extracts written without fictional or copyrighted historian attributions.</p>',
   backInsideMockBullet:
     '<b>Full Printable Mock Papers &amp; Mark Schemes</b> &mdash; practise Paper 3 under authentic 1h 30m timing.',
   accentNavy: '#0f243e',
@@ -106,10 +115,11 @@ export const WEIMAR_META = {
   coverCaption:
     'Crowds outside the Reichstag during the proclamation of the German Republic, 9 November 1918 (Public Domain)',
   coverCreditFull:
-    'Front cover plate: Crowds gathered outside the Reichstag building in Berlin during Philipp Scheidemann’s proclamation of the German Republic, 9 November 1918, press photograph by International Film Service. Public Domain.',
+    'Front cover plate: Crowds gathered outside the Reichstag building in Berlin during Philipp Scheidemann’s proclamation of the German Republic, 9 November 1918, International Film Service press photograph, US National Archives (NARA NAID 31478581, 165-WW-160A-35). Public Domain.',
   sourceAImage: '/images/weimar_nazi_germany/kt3/wng_l11_s1_volksempfaenger_ve301_hires.jpg',
   practiceSourceAImage: '/images/weimar_nazi_germany/kt4/wng_kt4_l16_s1_boycott_israel_store_1933.jpg',
   practiceSourceACropBottomPx: 38,
+  practiceSourceACropRect: { leftPct: 0, topPct: 0.36, widthPct: 0.62, heightPct: 0.58 },
   ktSummaries: [
     {
       id: 'KT 1',
@@ -657,8 +667,8 @@ export function renderWeimarExamTechniquePage({ meta, pageNo, totalPages }) {
       stem: 'How far do you agree with Interpretation 2 about…?',
       steps: [
         'Carries 20 marks total (incl. the only +4 SPaG on Paper 3). Leave 3 minutes at the end to proofread.',
-        'Evaluate BOTH Interpretation 2 (main focus) AND Interpretation 1 using precise 1918–39 own knowledge.',
-        'To unlock 15–16/16, explain HOW each historian conveys their view (tone, language, emphasis, or chosen details) and sustain one clear verdict.',
+        'Evaluate BOTH Interpretation 2 (main focus) AND Interpretation 1 using precise 1918–39 own knowledge (you can also weave in supporting details from Sources B & C alongside wider context).',
+        'To reach Level 4 (13–16/16), explain HOW each historian conveys their view (tone, language, emphasis, or chosen details) and sustain one clear verdict.',
       ],
     },
   ];
@@ -835,7 +845,7 @@ export function renderWeimarModelsPage1({ meta, pageNo, totalPages }) {
         <p>A third reason Hitler was appointed Chancellor was <b>President Hindenburg&rsquo;s weakness and pressure from wealthy industrialists</b>. The ageing President disliked Hitler intensely, yet Article 48 decrees could not pass laws smoothly without Reichstag backing after Schleicher lost support in January 1933. Meanwhile, powerful businessmen and landowners warned Hindenburg that blocking Hitler risked civil war or a Communist takeover. <b>Consequently, Hitler became Chancellor on 30 January 1933 because Hindenburg ran out of workable alternatives and yielded to elite pressure.</b></p>
       </div>
       <div class="md-why md-why-lg">
-        <div class="md-why-h">WHY THIS SCORES 12/12 (LEVEL 4)</div>
+        <div class="md-why-h">WHY THIS REACHES LEVEL 4 (10&ndash;12/12)</div>
         <ul>
           <li><b>3 distinct aspects + zero wasted conclusion:</b> Economic crisis (Depression), Papen&rsquo;s plotting, and Hindenburg/industrialist pressure (3rd own-knowledge aspect).</li>
           <li><b>PEEL Bookends:</b> Every paragraph opens and ends echoing &ldquo;appointed Chancellor in January 1933&rdquo; with exact dates and figures in running prose.</li>
@@ -886,7 +896,7 @@ export function renderWeimarModelsPage2({ meta, sourceCUri, pageNo, totalPages }
     </div>
 
     <div class="md-why md-why-p65">
-      <div class="md-why-h">WHY THIS SCORES 8/8 (LEVEL 3 &middot; ALL 3 AO3 STRANDS)</div>
+      <div class="md-why-h">WHY THIS REACHES LEVEL 3 (7&ndash;8/8 &middot; ALL 3 AO3 STRANDS)</div>
       <div class="md-why-grid md-why-grid-lg">
         <div><b>1. Independent evaluation (NO comparison):</b> Two balanced paragraphs judge Source B and Source C separately with zero wasted comparison lines.</div>
         <div><b>2. Sharp object reading on Source C:</b> Spotting the German-only station dial on the real Rijksmuseum radio unlocks genuine AO3 analysis.</div>
@@ -997,18 +1007,18 @@ export function renderWeimarModelsPage4({ meta, pageNo, totalPages }) {
 
     <div class="md-answer md-answer-p67 md-answer-p67-solo">
       <p><span class="md-tag-inline">INTRO + VERDICT</span> I agree only partly with Interpretation 2. Propaganda clearly won active consent from millions, yet Interpretation 1 is stronger on what stopped dissent when persuasion failed. Overall, <b>fear and terror set the boundaries inside which propaganda worked</b>.</p>
-      <p><span class="md-tag-inline">SUPPORT INT 2</span> On the one hand, Interpretation 2 convincingly highlights how cleverly the regime built everyday consent. Using warm, upbeat phrasing such as &ldquo;warmly into millions of homes&rdquo; and &ldquo;modern, united, and inspiring,&rdquo; the author deliberately emphasises appeal and unity rather than coercion. This matches real developments: Goebbels&rsquo;s Ministry of Propaganda put cheap VE 301 radios into seventy per cent of households by 1939, staged Albert Speer&rsquo;s towering Nuremberg rallies, and censored press headlines and cinema through the Reich Chamber of Culture. Sports spectacles like the 1936 Berlin Olympics and Strength Through Joy outings encouraged ordinary Germans to see Hitler as restoring pride, order, and stability after the Great Depression. <b>Yet Interpretation 2 downplays how openly propaganda depended on fear once citizens stepped out of line.</b></p>
-      <p><span class="md-tag-inline">EVALUATE INT 1</span> In contrast, Interpretation 1 puts terror at the centre of Nazi rule. Its stark, forceful wording &mdash; &ldquo;ruthless fear,&rdquo; &ldquo;swept aside,&rdquo; and &ldquo;too terrified&rdquo; &mdash; conveys an atmosphere of constant threat and selects extreme repression as its main focus. My own knowledge confirms this backbone: the February 1933 Emergency Decree suspended free speech, Dachau opened in March 1933, and the SS grew to 240,000 men alongside Himmler&rsquo;s Gestapo and the People&rsquo;s Court. Even though the Gestapo had only around thirty thousand officers, citizen denunciations created intense suspicion, silencing critics from the banned SPD to Confessing Church pastors like Martin Niem&ouml;ller, jailed in 1937. <b>However, Interpretation 1 exaggerates terror by ignoring genuine popularity among many workers and young people</b>, plus quiet non-conformity among Swing Youth and Edelweiss Pirates.</p>
+      <p><span class="md-tag-inline">SUPPORT INT 2</span> On the one hand, Interpretation 2 convincingly highlights how cleverly the regime built everyday consent. Using warm, upbeat phrasing such as &ldquo;warmly into millions of homes&rdquo; and &ldquo;modern, united, and inspiring,&rdquo; the author deliberately emphasises appeal and unity rather than coercion. Both Source C and wider context back this up: as Source C shows, Goebbels&rsquo;s Propaganda Ministry mass-produced cheap short-range VE 301 radios restricted to German stations, reaching seventy per cent of homes by 1939. Alongside Albert Speer&rsquo;s Nuremberg rallies, Reich Chamber of Culture censorship, the 1936 Berlin Olympics, and Strength Through Joy outings, many citizens saw Hitler as restoring pride and order after the Depression. <b>Yet Interpretation 2 downplays how openly propaganda depended on fear once citizens stepped out of line.</b></p>
+      <p><span class="md-tag-inline">EVALUATE INT 1</span> In contrast, Interpretation 1 puts terror at the centre of Nazi rule. Its stark, forceful wording &mdash; &ldquo;ruthless fear,&rdquo; &ldquo;swept aside,&rdquo; and &ldquo;too terrified&rdquo; &mdash; conveys an atmosphere of constant threat and selects extreme repression as its main focus. Source B and wider context confirm this legal backbone: Source B shows the February 1933 Emergency Decree suspending personal freedom, press rights, and private mail immediately after the Reichstag Fire. From my own knowledge, Dachau opened in March 1933, while the SS grew to 240,000 men alongside Himmler&rsquo;s Gestapo and the People&rsquo;s Court. Even with roughly thirty thousand Gestapo officers, citizen denunciations silenced critics from the banned SPD to pastor Martin Niem&ouml;ller, jailed in 1937. <b>However, Interpretation 1 exaggerates terror by ignoring genuine popularity among many workers and young people</b>, plus quiet non-conformity among Swing Youth and Edelweiss Pirates.</p>
       <p><span class="md-tag-inline">VERDICT</span> Overall, I disagree that propaganda was the <i>main</i> tool alone. Propaganda persuaded millions who already welcomed order and jobs, giving Interpretation 2 real force. Yet terror was the decisive shield: without the Gestapo, camps, and rigged courts suppressing rival parties and free media, Goebbels&rsquo;s message could never have stayed unchallenged across Germany between 1933 and 1939.</p>
     </div>
 
     <div class="md-why md-why-p67">
-      <div class="md-why-h">WHY THIS SCORES 16/16 + 4/4 SPaG (LEVEL 4)</div>
+      <div class="md-why-h">WHY THIS REACHES LEVEL 4 (13&ndash;16/16) + TOP-BAND SPaG</div>
       <div class="md-why-grid md-why-grid-lg">
         <div><b>1. Evaluates BOTH interpretations deeply:</b> Anchors on Interpretation 2 first, then weighs Interpretation 1 thoroughly with balanced limits on each.</div>
-        <div><b>2. Analyses HOW views are conveyed:</b> Quotes upbeat phrasing (&ldquo;modern, united, and inspiring&rdquo;) vs stark tone (&ldquo;ruthless fear,&rdquo; &ldquo;too terrified&rdquo;) to unlock top L4.</div>
-        <div><b>3. Precise 1933&ndash;39 contextual knowledge:</b> 70% radios, Nuremberg, 1936 Olympics, KdF, Dachau, 240k SS, 30k Gestapo + denunciations, Niem&ouml;ller, Pirates.</div>
-        <div><b>4. +4 SPaG security:</b> Clear paragraph structure, accurate punctuation, and specialist terms (<i>Reich Chamber of Culture, denunciations, People&rsquo;s Court, conformity</i>).</div>
+        <div><b>2. Analyses HOW views are conveyed:</b> Quotes upbeat phrasing (&ldquo;modern, united, and inspiring&rdquo;) vs stark tone (&ldquo;ruthless fear,&rdquo; &ldquo;too terrified&rdquo;) to reach Level 4.</div>
+        <div><b>3. Integrates Sources B &amp; C + own context:</b> Links VE 301 radio (Source C) &amp; Feb 1933 Decree (Source B) seamlessly with 70% radios, Olympics, Dachau, 240k SS, Gestapo &amp; Niem&ouml;ller.</div>
+        <div><b>4. Top-band SPaG security:</b> Clear paragraph structure, accurate punctuation, and specialist terms (<i>Reich Chamber of Culture, denunciations, People&rsquo;s Court, conformity</i>).</div>
       </div>
     </div>
     <div class="md-cap-strip md-cap-standalone">
@@ -1142,7 +1152,7 @@ export function renderWeimarPracticePaperSecB({ meta, pm, practiceSourceAUri, pa
     <div class="md-sources-pair pr-sources-pair" style="margin-bottom:2.2mm;">
       <div class="md-source-box md-src-photo pr-src-box">
         <div class="md-src-prov"><b>Source B:</b> A press photograph taken on 1 April 1933 outside the N. Israel Jewish department store in Berlin during the Nazi boycott of Jewish businesses. The German placard reads &ldquo;Germans! Defend yourselves! Do not buy from Jews!&rdquo; above a smaller English banner reading &ldquo;buy only at German shops!&rdquo;</div>
-        <img src="${practiceSourceAUri}" style="max-height:46mm;object-fit:cover;object-position:center 58%;" alt="Crowds outside the N. Israel Jewish department store in Berlin during the April 1933 boycott">
+        <img src="${practiceSourceAUri}" style="max-height:46mm;object-fit:cover;object-position:center center;" alt="Crowds outside the N. Israel Jewish department store in Berlin during the April 1933 boycott">
       </div>
       <div class="md-source-box pr-src-text-box">
         <div class="md-src-prov"><b>Source C:</b> Adapted from a confidential dispatch sent by the British Consul-General in Frankfurt to the Foreign Office in London on 11 November 1938, describing events after the night of 9&ndash;10 November.</div>
@@ -1467,7 +1477,7 @@ export function renderWeimarPracticeModelsPage1({ pm, pageNo, totalPages }) {
         <p>A third reason was the <b>Night of the Long Knives on 30 June 1934 and Hindenburg&rsquo;s death soon after</b>. Ernst R&ouml;hm&rsquo;s two-million-strong SA wanted a socialist &ldquo;second revolution&rdquo; and alarmed the regular army. By ordering the SS to murder R&ouml;hm and rivals like Kurt von Schleicher, Hitler won the army generals&rsquo; trust. When Hindenburg died on 2 August 1934, Hitler combined President and Chancellor as F&uuml;hrer and made soldiers swear a personal oath of loyalty. <b>Consequently, eliminating the SA and taking the oath let Hitler establish a total dictatorship in 1933&ndash;34.</b></p>
       </div>
       <div class="md-why md-why-lg">
-        <div class="md-why-h">WHY THIS SCORES 12/12 (LEVEL 4)</div>
+        <div class="md-why-h">WHY THIS REACHES LEVEL 4 (10&ndash;12/12)</div>
         <ul>
           <li><b>3 distinct aspects + exact own knowledge:</b> Reichstag Fire, Enabling Act (own-knowledge middle step!), and Night of the Long Knives + Hindenburg/army oath.</li>
           <li><b>Tight PEEL Bookends:</b> Pure causation &mdash; zero ranking conclusion, zero brackets around dates (27 February 1933, 23 March 1933, 30 June 1934, 2 August 1934).</li>
@@ -1495,7 +1505,7 @@ export function renderWeimarPracticeModelsPage2({ pm, pageNo, totalPages }) {
 
     <div class="md-intro" style="margin-bottom:2.2mm;">
       <h1>Unseen Paper 3 Answers: Q3(a) Source Utility</h1>
-      <p>Full 8/8 answer evaluating Sources B and C from page ${pm.practiceSecB} independently &mdash; content, specific own knowledge, and purposeful NOP.</p>
+      <p>Top-band Level 3 (7&ndash;8/8) answer evaluating Sources B and C from page ${pm.practiceSecB} independently &mdash; content, specific own knowledge, and purposeful NOP.</p>
     </div>
 
     <div class="md-bhead md-bhead-top">
@@ -1510,7 +1520,7 @@ export function renderWeimarPracticeModelsPage2({ pm, pageNo, totalPages }) {
     </div>
 
     <div class="md-why md-why-p65" style="margin-top:2.5mm;">
-      <div class="md-why-h">WHY THIS SCORES 8/8 (LEVEL 3 &middot; ALL 3 AO3 STRANDS)</div>
+      <div class="md-why-h">WHY THIS REACHES LEVEL 3 (7&ndash;8/8 &middot; ALL 3 AO3 STRANDS)</div>
       <div class="md-why-grid md-why-grid-lg">
         <div><b>1. Evaluates B &amp; C separately:</b> Two balanced paragraphs with zero wasted comparison lines declaring one &ldquo;better&rdquo;.</div>
         <div><b>2. Sharp visual clue on Source B:</b> Spotting the English banner reveals Nazi worry over foreign press backlash in April 1933!</div>
@@ -1636,7 +1646,7 @@ export function renderWeimarPracticeModelsPage4({ pm, pageNo, totalPages }) {
 
     <div class="md-intro" style="margin-bottom:2.2mm;">
       <h1>Unseen Paper 3 Answers: Q3(d) Essay (Strongly Agree)</h1>
-      <p>Full 16/16 + 4/4 SPaG answer to Q3(d) from page ${pm.practiceSecB} &mdash; weighing both interpretations, author tone/emphasis, and exact 1933&ndash;39 knowledge.</p>
+      <p>Level 4 (13&ndash;16/16 + Top-Band SPaG) model answer to Q3(d) from page ${pm.practiceSecB} &mdash; weighing both interpretations, tone, Sources B &amp; C, and 1933&ndash;39 context.</p>
     </div>
 
     <div class="md-bhead md-bhead-top">
@@ -1647,18 +1657,18 @@ export function renderWeimarPracticeModelsPage4({ pm, pageNo, totalPages }) {
 
     <div class="md-answer md-answer-p67 md-answer-p73">
       <p><span class="md-tag-inline">INTRO + VERDICT</span> I largely agree with Interpretation 2. Earlier laws and boycotts destroyed Jewish rights step by step, giving Interpretation 1 real weight, yet <b><i>Kristallnacht</i> in November 1938 marked the decisive turning point</b> when state terror replaced gradual exclusion.</p>
-      <p><span class="md-tag-inline">SUPPORT INT 2</span> Firstly, Interpretation 2 convincingly highlights the brutal step-change of November 1938. Dramatic phrases such as &ldquo;sudden explosion,&rdquo; &ldquo;brutal state violence,&rdquo; and &ldquo;orchestrated shock&rdquo; deliberately emphasise how sharply life worsened overnight rather than gradually. My own knowledge supports this: after Ernst vom Rath was shot in Paris, Goebbels and Heydrich directed SA and SS units to smash 7,500 Jewish shops, burn over 1,000 synagogues, murder at least 91 people, and send roughly 30,000 Jewish men to concentration camps such as Dachau and Buchenwald. A one-billion-mark fine, forced Aryanisation, and bans on public schools turned persecution into total economic ruin, accelerating forced emigration and <i>Kindertransport</i> rescues totalling around 250,000 departures by 1939. <b>Yet Interpretation 2 slightly downplays how earlier laws had already removed Jewish defences before November 1938.</b></p>
-      <p><span class="md-tag-inline">EVALUATE INT 1</span> On the other hand, Interpretation 1 properly tracks the long build-up from 1933 to 1937. Its calmer, measured wording &mdash; &ldquo;steady, legal pressure&rdquo; and &ldquo;slowly isolated&rdquo; &mdash; selects official decrees and everyday exclusion rather than street riots to shape its argument. Historical facts back this up: the April 1933 boycott and Civil Service Law pushed Jews out of government jobs, teaching, and universities, while the September 1935 Nuremberg Laws stripped citizenship and banned marriage or sexual relations between Jews and non-Jews. By 1938, mandatory property registration, &ldquo;Israel&rdquo; and &ldquo;Sarah&rdquo; middle names, and red &ldquo;J&rdquo; passport stamps marked every Jewish citizen openly. <b>However, calling paperwork the main force underplays why so many families stayed hoping to survive until <i>Kristallnacht</i> proved extreme violence could strike in broad daylight.</b></p>
+      <p><span class="md-tag-inline">SUPPORT INT 2</span> Firstly, Interpretation 2 convincingly highlights the brutal step-change of November 1938. Dramatic phrases such as &ldquo;sudden explosion,&rdquo; &ldquo;brutal state violence,&rdquo; and &ldquo;orchestrated shock&rdquo; deliberately emphasise how sharply life worsened overnight rather than gradually. Source C and wider context confirm this: Source C&rsquo;s Frankfurt consular dispatch describes party-directed gangs burning synagogues and marching doctors and lawyers to Buchenwald while police stood aside. Nationally, after Ernst vom Rath&rsquo;s murder in Paris, Goebbels and Heydrich oversaw the smashing of 7,500 Jewish shops, over 1,000 burned synagogues, at least 91 deaths, and roughly 30,000 arrests. A one-billion-mark fine, forced Aryanisation, and school bans drove total economic ruin and around 250,000 departures, including <i>Kindertransport</i> rescues, by 1939. <b>Yet Interpretation 2 slightly downplays how earlier laws had already removed Jewish defences before November 1938.</b></p>
+      <p><span class="md-tag-inline">EVALUATE INT 1</span> On the other hand, Interpretation 1 properly tracks the long build-up from 1933 to 1937. Its calmer, measured wording &mdash; &ldquo;steady, legal pressure&rdquo; and &ldquo;slowly isolated&rdquo; &mdash; selects official decrees and everyday exclusion rather than street riots to shape its argument. Source B and wider context back this up: Source B captures public anti-Jewish placards posted outside Berlin&rsquo;s N. Israel store on 1 April 1933 to intimidate shoppers. Alongside this boycott, the 1933 Civil Service Law expelled Jews from government jobs and teaching, while the September 1935 Nuremberg Laws stripped citizenship and banned mixed marriages. By 1938, mandatory property registration, &ldquo;Israel&rdquo; and &ldquo;Sarah&rdquo; middle names, and red &ldquo;J&rdquo; passport stamps marked every Jewish citizen openly. <b>However, calling paperwork the main force underplays why so many families stayed hoping to survive until <i>Kristallnacht</i> proved extreme violence could strike in broad daylight.</b></p>
       <p><span class="md-tag-inline">VERDICT</span> Overall, I largely agree with Interpretation 2. Interpretation 1 rightly shows that five years of boycotts, anti-Semitic propaganda, and Nuremberg Laws prepared the ground and removed legal rights, yet November 1938 was the unmistakable turning point that shattered remaining safety, closed normal life, and triggered mass flight from Nazi Germany before the war began.</p>
     </div>
 
     <div class="md-why md-why-p67">
-      <div class="md-why-h">WHY THIS SCORES 16/16 + 4/4 SPaG (LEVEL 4)</div>
+      <div class="md-why-h">WHY THIS REACHES LEVEL 4 (13&ndash;16/16) + TOP-BAND SPaG</div>
       <div class="md-why-grid md-why-grid-lg">
         <div><b>1. Evaluates BOTH views rigorously:</b> Anchors on Interpretation 2 first, then weighs Interpretation 1 with both support and limits.</div>
         <div><b>2. Clear &ldquo;HOW conveyed&rdquo; analysis:</b> Contrasts dramatic language (&ldquo;sudden explosion,&rdquo; &ldquo;orchestrated shock&rdquo;) against measured wording (&ldquo;steady, legal pressure&rdquo;).</div>
-        <div><b>3. Precise 1933&ndash;39 specifics:</b> Boycott, Civil Service Law, Nuremberg Laws (1935), red &ldquo;J&rdquo; passports, 7,500 shops, 1,000+ synagogues, 91 dead, 30k arrested, 1bn RM fine.</div>
-        <div><b>4. +4 SPaG security:</b> Accurate punctuation, paragraph breaks, and specialist terminology (<i>Kristallnacht, Aryanisation, citizenship, emigration, synagogues</i>).</div>
+        <div><b>3. Integrates Sources B &amp; C + own context:</b> Pairs the 1933 boycott photo (Source B) &amp; Frankfurt dispatch (Source C) with Nuremberg Laws, 7,500 shops, 91 dead, 30k arrested &amp; 1bn RM fine.</div>
+        <div><b>4. Top-band SPaG security:</b> Accurate punctuation, paragraph breaks, and specialist terminology (<i>Kristallnacht, Aryanisation, citizenship, emigration, synagogues</i>).</div>
       </div>
     </div>
 
@@ -1693,7 +1703,7 @@ export function renderWeimarPracticeModelsPage5({ pm, pageNo, totalPages }) {
 
     <div class="md-intro" style="margin-bottom:2.4mm;">
       <h1>Q3(d) Alternative Line: Disagreeing With Interpretation 2</h1>
-      <p>Edexcel never forces one &ldquo;correct&rdquo; side on Q3(d) &mdash; you can earn full <b>16/16 + 4/4 SPaG</b> by arguing <b>against</b> Interpretation 2, provided you evaluate both views with evidence.</p>
+      <p>Edexcel never forces one &ldquo;correct&rdquo; side on Q3(d) &mdash; you can reach <b>Level 4 (13&ndash;16/16 + Top-Band SPaG)</b> by arguing <b>against</b> Interpretation 2, provided you evaluate both views with evidence.</p>
     </div>
 
     <div class="md-block md-block-padded">

@@ -87,6 +87,92 @@ import {
   renderCmePracticeBSelfMark,
   buildCmeListingSheetMd,
 } from './lib/kdp_book_cme.mjs';
+import {
+  COLD_WAR_META,
+  buildColdWarPageMap,
+  prepareColdWarAtlasImages,
+  buildColdWarQuizSections,
+  COLD_WAR_WHOS_WHO_P1,
+  COLD_WAR_WHOS_WHO_P2,
+  COLD_WAR_ANCHOR_DATES,
+  renderColdWarRoadmapPage,
+  renderColdWarBigPicturePage,
+  renderColdWarAtlasPage1,
+  renderColdWarAtlasPage2,
+  renderColdWarAtlasPage3,
+  renderColdWarSummitsPage,
+  renderColdWarLeadersWavePage,
+  renderColdWarTrapBusterPage,
+  renderColdWarRecallLab1,
+  renderColdWarRecallLab2,
+  renderColdWarExamTechniquePage,
+  renderColdWarCapsGlossaryPage,
+  renderColdWarModelsPage1,
+  renderColdWarModelsPage2,
+  renderColdWarModelsPage3,
+  renderColdWarModelsPage4,
+  renderColdWarPracticeAPrompt,
+  renderColdWarPracticeAWriting,
+  renderColdWarPracticeAModels1,
+  renderColdWarPracticeAModels2,
+  renderColdWarPracticeAModels3,
+  renderColdWarPracticeAModels4,
+  renderColdWarPracticeASelfMark,
+  renderColdWarPracticeBPrompt,
+  renderColdWarPracticeBWriting,
+  renderColdWarPracticeBModels1,
+  renderColdWarPracticeBModels2,
+  renderColdWarPracticeBModels3,
+  renderColdWarPracticeBModels4,
+  renderColdWarPracticeBSelfMark,
+  renderColdWarCountdownPage1,
+  renderColdWarCountdownPage2,
+  COLD_WAR_EXTRA_CSS,
+  buildColdWarListingSheetMd,
+} from './lib/kdp_book_cold_war.mjs';
+import {
+  EEE_META,
+  buildEeePageMap,
+  prepareEeeAtlasImages,
+  buildEeeQuizSections,
+  EEE_WHOS_WHO_P1,
+  EEE_WHOS_WHO_P2,
+  EEE_ANCHOR_DATES,
+  renderEeeRoadmapPage,
+  renderEeeBigPicturePage,
+  renderEeeAtlasPage1,
+  renderEeeAtlasPage2,
+  renderEeeMatrixPage1,
+  renderEeeMatrixPage2,
+  renderEeeTurningPointsPage,
+  renderEeeEssayLabPage,
+  renderEeeExamTechniquePage,
+  renderEeeCapsGlossaryPage,
+  renderEeeModelsPage1,
+  renderEeeModelsPage2,
+  renderEeeModelsPage3,
+  renderEeeModelsPage4,
+  renderEeeModelsPage5,
+  renderEeeModelsPage6,
+  renderEeePracticeAPrompt,
+  renderEeePracticeAWriting,
+  renderEeePracticeAModels1,
+  renderEeePracticeAModels2,
+  renderEeePracticeAModels3,
+  renderEeePracticeAModels4,
+  renderEeePracticeASelfMark,
+  renderEeePracticeBPrompt,
+  renderEeePracticeBWriting,
+  renderEeePracticeBModels1,
+  renderEeePracticeBModels2,
+  renderEeePracticeBModels3,
+  renderEeePracticeBModels4,
+  renderEeePracticeBSelfMark,
+  renderEeeCountdownPage,
+  renderEeeEvidenceSheetPage,
+  EEE_EXTRA_CSS,
+  buildEeeListingSheetMd,
+} from './lib/kdp_book_eee.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -112,6 +198,15 @@ const BOOK_META = {
     coverTag: 'FOR EDEXCEL GCSE (9–1) HISTORY · 2026 ONWARDS',
     bookStrap: 'THE 1-MIN KNOWLEDGE & BLURT REVISION BOOK',
     specCode: 'Option 11 (1HI0/11)',
+    spineCode: 'P1 · 11',
+    archiveStampRef: 'CATALOGUE REF: HS-11-1250',
+    archiveStampNote: 'APPROVED BY 0 OF 4 HUMOURS (GALEN NOT CONSULTED).',
+    ownerLostLine:
+      'If found, do not treat with leeches — return to the owner above immediately.',
+    retestCuratorNote:
+      'Curator’s note: Even historians double-check whether Lister’s carbolic acid was 1865 and Koch’s anthrax was 1876. Write your tricky ones here.',
+    examinerWarning:
+      'May include spontaneously diagnosing friends with an excess of yellow bile.',
     examPaper: 'Paper 1: Thematic Study & Historic Environment',
     accentNavy: '#0f243e',
     accentGold: '#d9a441',
@@ -120,7 +215,7 @@ const BOOK_META = {
     coverCaption:
       'One of the Wards of the Hospital at Scutari, lithograph by William Simpson, 1856 (Public Domain)',
     coverCreditFull:
-      'Front cover plate: One of the Wards of the Hospital at Scutari (Crimean War), colour lithograph by William Simpson (lith. E. Walker), published by Paul & Dominic Colnaghi & Co., London, 21 April 1856. Public Domain.',
+      'Front cover plate: One of the Wards of the Hospital at Scutari (Crimean War), colour lithograph by William Simpson (lith. E. Walker), published by Paul & Dominic Colnaghi & Co., London, 21 April 1856 (Public Domain). Restored scan via Wellcome Collection (M0007724, restored by Adam Cuerden, CC BY 4.0).',
     ktSummaries: [
       {
         id: 'KT 1',
@@ -189,6 +284,8 @@ const BOOK_META = {
   },
   weimar_nazi_germany: WEIMAR_META,
   cme_new: CME_META,
+  gcse_cold_war: COLD_WAR_META,
+  eee: EEE_META,
 };
 
 function parseArgs(argv) {
@@ -400,7 +497,9 @@ function pickFreshGoingDeeperClues(lesson, backCols) {
 }
 
 async function prepareCoverImages(relUrl) {
-  const abs = path.join(ROOT, 'public', String(relUrl || '').replace(/^\/+/, ''));
+  const cleaned = String(relUrl || '').replace(/^\/+/, '');
+  const rootCandidate = path.join(ROOT, cleaned);
+  const abs = fs.existsSync(rootCandidate) ? rootCandidate : path.join(ROOT, 'public', cleaned);
   if (!fs.existsSync(abs)) throw new Error(`Cover image missing: ${abs}`);
 
   // High-res 300 DPI colour plate for wraparound front cover (~180mm wide ≈ 2126px at 300dpi; 1860px is sharp & clean)
@@ -425,6 +524,31 @@ async function prepareCoverImages(relUrl) {
   return {
     colorUri: `data:image/jpeg;base64,${colorBuf.toString('base64')}`,
     monoUri: `data:image/jpeg;base64,${monoBuf.toString('base64')}`,
+  };
+}
+
+async function prepareMobileRecapImages(unitId) {
+  const abs = path.join(ROOT, 'scripts', 'assets', 'kdp', `mobile_recap_${unitId}.png`);
+  if (!fs.existsSync(abs)) return { mobileColorUri: null, mobileMonoUri: null };
+
+  const colorBuf = await sharp(abs)
+    .resize({ width: 900, fit: 'inside', kernel: sharp.kernel.lanczos3, withoutEnlargement: true })
+    .sharpen(0.4)
+    .png({ compressionLevel: 9 })
+    .toBuffer();
+
+  // Print-engineered high-contrast monochrome for B&W KDP paper
+  const monoBuf = await sharp(abs)
+    .resize({ width: 900, fit: 'inside', kernel: sharp.kernel.lanczos3, withoutEnlargement: true })
+    .grayscale()
+    .linear(1.16, -18)
+    .sharpen(0.7)
+    .png({ compressionLevel: 9 })
+    .toBuffer();
+
+  return {
+    mobileColorUri: `data:image/png;base64,${colorBuf.toString('base64')}`,
+    mobileMonoUri: `data:image/png;base64,${monoBuf.toString('base64')}`,
   };
 }
 
@@ -803,11 +927,22 @@ const MEDICINE_ANCHOR_DATES = [
   ['2007', 'Smoking ban'],
 ];
 
-async function prepareMonoPlate(relUrl, { cropBottomPx = 0 } = {}) {
+async function prepareMonoPlate(relUrl, { cropBottomPx = 0, cropRect = null } = {}) {
   const abs = path.join(ROOT, 'public', String(relUrl || '').replace(/^\/+/, ''));
   if (!fs.existsSync(abs)) throw new Error(`Interior source plate missing: ${abs}`);
   let pipe = sharp(abs).rotate();
-  if (cropBottomPx > 0) {
+  if (cropRect) {
+    const m = await pipe.metadata();
+    if (m.width && m.height) {
+      const left = Math.max(0, Math.round(m.width * (cropRect.leftPct || 0)));
+      const top = Math.max(0, Math.round(m.height * (cropRect.topPct || 0)));
+      const width = Math.min(m.width - left, Math.round(m.width * (cropRect.widthPct || 1)));
+      const height = Math.min(m.height - top, Math.round(m.height * (cropRect.heightPct || 1)));
+      if (width > 100 && height > 100) {
+        pipe = pipe.extract({ left, top, width, height });
+      }
+    }
+  } else if (cropBottomPx > 0) {
     const m = await pipe.metadata();
     if (m.width && m.height && m.height > cropBottomPx + 100) {
       pipe = pipe.extract({ left: 0, top: 0, width: m.width, height: m.height - cropBottomPx });
@@ -879,9 +1014,12 @@ function renderTitlePage({ meta, monoUri, pm, totalPages, lessonCount, totalFact
       </div>
     </div>
 
-    <div class="tp-owner">
-      <div class="tp-field tp-wide"><span>This Book Belongs To:</span><span class="tp-line"></span></div>
-      <div class="tp-field"><span>Exam Year:</span><span class="tp-line"></span></div>
+    <div class="tp-owner-wrap">
+      <div class="tp-owner">
+        <div class="tp-field tp-wide"><span>This Book Belongs To:</span><span class="tp-line"></span></div>
+        <div class="tp-field"><span>Exam Year:</span><span class="tp-line"></span></div>
+      </div>
+      <div class="tp-owner-lost">${esc(meta.ownerLostLine || 'If found, please return promptly to the owner above before their next mock.')}</div>
     </div>
 
     <div class="tp-foot">
@@ -891,9 +1029,126 @@ function renderTitlePage({ meta, monoUri, pm, totalPages, lessonCount, totalFact
   </section>`;
 }
 
-function renderCopyrightPage({ meta, pm, totalPages }) {
+function renderCopyrightPage({ meta, pm, totalPages, mobileMonoUri }) {
   const hubUrl = `https://historystep.co.uk/${meta.slug}/?recap=1`;
-  const logoSvgUri = `data:image/svg+xml;base64,${fs.readFileSync(path.join(ROOT, 'public', 'icon-512.svg')).toString('base64')}`;
+  const provHtml = meta.copyrightProvenanceHtml
+    ? meta.copyrightProvenanceHtml
+        .replace(/\{modelsStart\}/g, String(pm.modelsStart))
+        .replace(/\{modelsStartPlus1\}/g, String(pm.modelsStart + 1))
+        .replace(/\{practiceSecA\}/g, String(pm.practiceSecA))
+        .replace(/\{practiceSecB\}/g, String(pm.practiceSecB))
+    : `<p><b>Worked model &amp; practice primary sources:</b> Page ${pm.modelsStart} Source C &mdash; adapted from RAMC Surgical Report on Wound Infections in Flanders (1916), The National Archives, Kew (WO 222, Pre-1976 Crown Copyright Expired / Public Domain). Page ${pm.modelsStart + 1} Source A &mdash; stretcher bearers near Boezinge, Third Battle of Ypres (Passchendaele), 1 August 1917, official British photograph by Lt John Warwick Brooke, Imperial War Museums (IWM Q 5935, Pre-1976 Crown Copyright Expired / Public Domain). Page ${pm.modelsStart + 1} Source B &mdash; adapted from Captain J. C. Dunn&rsquo;s 1916 wartime diary, 2nd Bn Royal Welch Fusiliers (d. 1955; Public Domain). Page ${pm.practiceSecA} Source A &mdash; British Machine Gun Corps Vickers crew wearing PH anti-gas helmets near Ovillers, Battle of the Somme, July 1916, official British War Office photograph by Lt John Warwick Brooke, Imperial War Museums (IWM Q 3995, Pre-1976 Crown Copyright Expired / Public Domain). Page ${pm.practiceSecA} Source B &mdash; adapted from a Royal Army Medical Corps medical officer&rsquo;s account of the first German chlorine gas attack at the Second Battle of Ypres, 22 April 1915, official First World War medical records (Public Domain).</p>`;
+
+  if (mobileMonoUri) {
+    return `
+  <section class="page verso info-page cp-app-page" data-page="2" data-kind="copyright">
+    <header class="mini-bar">
+      <div class="brand">HistoryStep &middot; Free QR Audio &amp; Blurt Companion</div>
+      <div class="mini-right">${esc(meta.shortTitle)}</div>
+    </header>
+
+    <div class="qrg-head">
+      <div class="qrg-pill">FREE WITH THIS BOOK &middot; ZERO LOGINS &middot; ZERO ADS &middot; WORKS ON ANY PHONE</div>
+      <h1>How to Use Your Free QR Audio &amp; Blurt App</h1>
+      <p>Point your phone camera at the QR code on any Left Page (or test ${esc(meta.firstSpreadLabel || 'KT 1.1')} below) to open that exact spread instantly at <b>historystep.co.uk</b>:</p>
+    </div>
+
+    <div class="qrg-stage">
+      <!-- LEFT 3 CALLOUTS -->
+      <div class="qrg-card qrg-left" style="top: 2mm;">
+        <div class="qrg-ch"><span class="qrg-num">1</span><b>Filter &amp; Jump to Any Topic</b></div>
+        <p>Pick any spread from the top dropdown or tap <b>${esc(meta.ktSpanLabel || 'KT 1–KT 5')}</b> pills to switch Key Topics in one tap.</p>
+      </div>
+      <div class="qrg-card qrg-left" style="top: 48mm;">
+        <div class="qrg-ch"><span class="qrg-num">2</span><b>Synced With Every Spread</b></div>
+        <p>All 3 pillars, bolded facts, <b>&rarr;</b> links, and the Verdict highlight automatically in time with the narrator.</p>
+      </div>
+      <div class="qrg-card qrg-left" style="top: 94.5mm;">
+        <div class="qrg-ch"><span class="qrg-num">3</span><b>Play Audio &amp; Pick Speed</b></div>
+        <p>Tap <b>Play</b> for the 1-min British Studio recap and pick <b>0.9&times;&ndash;1.25&times;</b> speed &mdash; ideal on the bus or before bed.</p>
+      </div>
+
+      <!-- CENTRE REAL SMARTPHONE MOCKUP -->
+      <div class="qrg-phone">
+        <div class="qrg-notch"></div>
+        <div class="qrg-screen">
+          <img src="${mobileMonoUri}" alt="HistoryStep 1-Min Recap mobile companion view">
+        </div>
+        <div class="qrg-homebar"></div>
+      </div>
+
+      <!-- RIGHT 3 CALLOUTS -->
+      <div class="qrg-card qrg-right" style="top: 2mm;">
+        <div class="qrg-ch"><span class="qrg-num">4</span><b>Auto-Next &amp; 2-Min Story</b></div>
+        <p>Leave <b>Auto-Next ON</b> to listen hands-free across a whole Key Topic, or tap <b>2-Min Story</b> for the full cinema story.</p>
+      </div>
+      <div class="qrg-card qrg-right" style="top: 48mm;">
+        <div class="qrg-ch"><span class="qrg-num">5</span><b>Live Captions &amp; Stretch</b></div>
+        <p>Follow live synced captions word-for-word, or scroll down to tap extra <b>Going Deeper</b> clues for Grades 7&ndash;9.</p>
+      </div>
+      <div class="qrg-card qrg-right" style="top: 94.5mm;">
+        <div class="qrg-ch"><span class="qrg-num">6</span><b>Tap Blurt to Self-Test</b></div>
+        <p>Tap <b>Blurt</b> to blank out key facts on screen and recall aloud anywhere &mdash; tap again to reveal and check!</p>
+      </div>
+
+      <!-- PRECISION VECTOR CALLOUT ARROWS (185 x 135 mm — ZERO TEXT OBSCURED) -->
+      <svg class="qrg-svg" viewBox="0 0 185 135" xmlns="http://www.w3.org/2000/svg">
+        <!-- 1: Left Card 1 -> Left edge of KT filter bar -->
+        <line x1="52" y1="18.6" x2="62.2" y2="18.6" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+        <line x1="52" y1="18.6" x2="62.2" y2="18.6" stroke="#000000" stroke-width="0.6" stroke-linecap="round"/>
+        <polygon points="64.0,18.6 61.1,17.0 61.1,20.2" fill="#000000" stroke="#ffffff" stroke-width="0.45" stroke-linejoin="round"/>
+
+        <!-- 2: Left Card 2 -> Left edge of Synced Pillar 2 card -->
+        <line x1="52" y1="65.5" x2="63.4" y2="65.5" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+        <line x1="52" y1="65.5" x2="63.4" y2="65.5" stroke="#000000" stroke-width="0.6" stroke-linecap="round"/>
+        <polygon points="65.2,65.5 62.3,63.9 62.3,67.1" fill="#000000" stroke="#ffffff" stroke-width="0.45" stroke-linejoin="round"/>
+
+        <!-- 3: Left Card 3 -> Left edge of Play button -->
+        <polyline points="52,113 55.8,113 55.8,121.8 66.2,121.8" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+        <polyline points="52,113 55.8,113 55.8,121.8 66.2,121.8" fill="none" stroke="#000000" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="68.0,121.8 65.1,120.2 65.1,123.4" fill="#000000" stroke="#ffffff" stroke-width="0.45" stroke-linejoin="round"/>
+
+        <!-- 4: Right Card 4 -> Right edge of 2-Min Story button -->
+        <line x1="133" y1="13.5" x2="118.4" y2="13.5" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+        <line x1="133" y1="13.5" x2="118.4" y2="13.5" stroke="#000000" stroke-width="0.6" stroke-linecap="round"/>
+        <polygon points="116.6,13.5 119.5,11.9 119.5,15.1" fill="#000000" stroke="#ffffff" stroke-width="0.45" stroke-linejoin="round"/>
+
+        <!-- 5: Right Card 5 -> Right edge of Live Captions bar -->
+        <polyline points="133,66 129.2,66 129.2,113.2 122.4,113.2" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+        <polyline points="133,66 129.2,66 129.2,113.2 122.4,113.2" fill="none" stroke="#000000" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="120.6,113.2 123.5,111.6 123.5,114.8" fill="#000000" stroke="#ffffff" stroke-width="0.45" stroke-linejoin="round"/>
+
+        <!-- 6: Right Card 6 -> Clean route below CC pointing UP into Blurt button -->
+        <polyline points="133,116.5 129.2,116.5 129.2,127.6 92.2,127.6 92.2,125.0" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+        <polyline points="133,116.5 129.2,116.5 129.2,127.6 92.2,127.6 92.2,125.0" fill="none" stroke="#000000" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="92.2,123.4 90.6,126.1 93.8,126.1" fill="#000000" stroke="#ffffff" stroke-width="0.45" stroke-linejoin="round"/>
+      </svg>
+    </div>
+
+    <div class="qrg-scan-strip">
+      <div class="qrg-qr-box">${qrSvg(hubUrl)}</div>
+      <div class="qrg-scan-txt">
+        <div class="qrg-scan-kicker">TRY IT RIGHT NOW &middot; SCAN ${esc(meta.firstSpreadLabel || 'KT 1.1')} &middot; ZERO LOGINS REQUIRED</div>
+        <p>Point your camera at this QR code to test the exact screen shown above. <b>Offline Guarantee:</b> Free online audio recaps &amp; Mock Review tools are provided as a complimentary digital bonus at <b>historystep.co.uk</b> while maintained; every spread, quiz, and practice paper in this book works <b>100% offline with pen and paper</b>.</p>
+      </div>
+    </div>
+
+    <div class="cp-colophon">
+      <div class="cp-col-h">Publication, Specification Independence &amp; Verified Museum Provenance</div>
+      <p><b>${esc(meta.displayTitle)}: The 1-Min Knowledge &amp; Blurt Revision Book</b> (${esc(meta.subtitle)}) &middot; First KDP Edition, 2026 &middot; ${totalPages} pages &middot; A4 Paperback &middot; Published by <b>HistoryStep</b> (<b>historystep.co.uk</b> &middot; contact@historystep.co.uk). &copy; 2026 HistoryStep. All rights reserved. No part of this publication may be reproduced or transmitted without prior written permission, except for brief quotations in reviews or classroom study.</p>
+      <p><b>Specification Independence:</b> Independent HistoryStep study guide aligned to <b>Pearson Edexcel GCSE (9&ndash;1) History ${esc(meta.examPaper)}</b> (${esc(meta.specCode)}, 2026 onwards). <b>Not</b> endorsed by, sponsored by, or affiliated with Pearson Education Ltd or Edexcel.</p>
+      <p><b>Verified Museum Archives &amp; Zero AI Art:</b> ${esc(meta.coverCreditFull)}</p>
+      ${provHtml}
+      <p>Full archival accession records &amp; rights ledger published openly at <b>historystep.co.uk/master_rights_register.html</b>.</p>
+    </div>
+
+    <footer class="footer">
+      <span>HistoryStep &middot; historystep.co.uk</span>
+      <span>Page 2 of ${totalPages}</span>
+    </footer>
+  </section>`;
+  }
+
   return `
   <section class="page verso info-page" data-page="2" data-kind="copyright">
     <header class="mini-bar">
@@ -921,15 +1176,7 @@ function renderCopyrightPage({ meta, pm, totalPages }) {
         <h2>Verified Museum Provenance &amp; Zero AI Art</h2>
         <p>HistoryStep uses genuine, commercially cleared historical archives &mdash; <b>zero AI-generated artwork</b>.</p>
         <p>${esc(meta.coverCreditFull)}</p>
-        ${
-          meta.copyrightProvenanceHtml
-            ? meta.copyrightProvenanceHtml
-                .replace(/\{modelsStart\}/g, String(pm.modelsStart))
-                .replace(/\{modelsStartPlus1\}/g, String(pm.modelsStart + 1))
-                .replace(/\{practiceSecA\}/g, String(pm.practiceSecA))
-                .replace(/\{practiceSecB\}/g, String(pm.practiceSecB))
-            : `<p><b>Worked model primary sources:</b> Page ${pm.modelsStart} Source C &mdash; adapted from RAMC Surgical Report on Wound Infections in Flanders (1916), The National Archives, Kew (WO 222, Pre-1976 Crown Copyright Expired / Public Domain). Page ${pm.modelsStart + 1} Source A &mdash; stretcher bearers near Boezinge, Third Battle of Ypres (Passchendaele), 16 August 1917, official British photograph by Lt John Warwick Brooke, Imperial War Museums (IWM Q 5935, Pre-1976 Crown Copyright Expired / Public Domain). Page ${pm.modelsStart + 1} Source B &mdash; adapted from Captain J. C. Dunn&rsquo;s 1916 wartime diary, 2nd Bn Royal Welch Fusiliers (d. 1955; Public Domain). Page ${pm.practiceSecA} Source A &mdash; British Machine Gun Corps Vickers crew wearing PH anti-gas helmets near Ovillers, Battle of the Somme, July 1916, official British War Office photograph by Lt John Warwick Brooke, Imperial War Museums (IWM Q 3995, Pre-1976 Crown Copyright Expired / Public Domain). Page ${pm.practiceSecA} Source B &mdash; adapted from a Royal Army Medical Corps medical officer&rsquo;s account of the first German chlorine gas attack at the Second Battle of Ypres, 22 April 1915, official First World War medical records (Public Domain).</p>`
-        }
+        ${provHtml}
         <p>Full rights and archival accession records are published openly at <b>historystep.co.uk/master_rights_register.html</b>.</p>
       </div>
 
@@ -1068,7 +1315,7 @@ function renderContentsPage({ data, meta, pm, totalPages }) {
     .join('');
 
   return `
-  <section class="page verso info-page contents-page${data.lessons.length <= 24 ? ' ct-compact-23' : ''}${data.lessons.length <= 16 ? ' cme-ct-16' : ''}" data-page="4" data-kind="contents">
+  <section class="page verso info-page contents-page${data.lessons.length <= 24 ? ' ct-compact-23' : ''}${data.lessons.length <= 16 ? ' cme-ct-16' : ''}${data.lessons.length <= 12 ? ' cw-ct-12' : ''}" data-page="4" data-kind="contents">
     <header class="mini-bar">
       <div class="brand">HistoryStep &middot; Contents &amp; Recall Tracker</div>
       <div class="mini-right">${esc(meta.shortTitle)}</div>
@@ -1092,6 +1339,8 @@ function renderContentsPage({ data, meta, pm, totalPages }) {
       </thead>
       <tbody>${rows}</tbody>
     </table>
+
+    ${meta.contentsMidWidgetHtml || ''}
 
     <div class="ct-backmatter">
       <div class="ct-bm-title">Back-of-Book Quizzes, Exam Toolkit &amp; Mock Paper</div>
@@ -1279,7 +1528,7 @@ function renderKnowledgeLeftPage({ data, meta, lesson, backCols, index, totalPag
   </section>`;
 }
 
-function renderBlurtRightPage({ data, meta, lesson, index, totalPages }) {
+function renderBlurtRightPage({ data, meta, lesson, index, pm, totalPages }) {
   const leftPageNo = 6 + 2 * index;
   const rightPageNo = leftPageNo + 1;
   const lessonId = lesson.lessonId || lesson.id;
@@ -1357,21 +1606,36 @@ function renderBlurtRightPage({ data, meta, lesson, index, totalPages }) {
         <div class="line"></div>
         <div class="line"></div>
         <div class="line"></div>
-        <div class="prompt" style="margin-top:2.8mm;"><b>Or argue:</b> ${esc(lp.counter)}</div>
+        <div class="line"></div>
+        <div class="prompt" style="margin-top:2.4mm;"><b>Or argue:</b> ${esc(lp.counter)}</div>
         <div class="line"></div>
         <div class="line"></div>
         <div class="line"></div>
+        <div class="line"></div>
+        <div class="panel-conf">
+          <b>After green pen:</b>
+          <span class="chk"><span class="box"></span>Shaky</span>
+          <span class="chk"><span class="box"></span>Getting there</span>
+          <span class="chk"><span class="box"></span>Ready!</span>
+        </div>
       </div>
 
       <div class="panel">
         <div class="panel-title">GOING DEEPER &mdash; UNPACK BOTH CLUES</div>
         <div class="prompt">Read the 2 Going Deeper clues on the left page (or explore extra clues online). Note what happened and why it links.</div>
-        <div class="clue-tag-line" style="margin-top:1.4mm;">Clue 1:</div>
+        <div class="clue-tag-line" style="margin-top:1.2mm;">Clue 1:</div>
+        <div class="line"></div>
         <div class="line"></div>
         <div class="line"><span class="ln-num">&rarr;</span></div>
-        <div class="clue-tag-line" style="margin-top:2.2mm;">Clue 2:</div>
+        <div class="clue-tag-line" style="margin-top:1.8mm;">Clue 2:</div>
+        <div class="line"></div>
         <div class="line"></div>
         <div class="line"><span class="ln-num">&rarr;</span></div>
+        <div class="panel-gap-box">
+          <div class="clue-tag-line">TOP GREEN-PEN GAP TO RE-TEST <span>(copy weak ones to p. ${pm.retest})</span></div>
+          <div class="line"></div>
+          <div class="line"></div>
+        </div>
       </div>
     </section>
 
@@ -1817,6 +2081,7 @@ function renderRetestPage({ meta, pageNo, totalPages }) {
       </thead>
       <tbody>${rows}</tbody>
     </table>
+    <div class="rt-curator-note">${esc(meta.retestCuratorNote || 'Curator’s note: Even historians still double-check dates. Keep your trickiest ones here and test yourself twice.')}</div>
     <footer class="footer">
       <span>HistoryStep &middot; historystep.co.uk</span>
       <span>Page ${pageNo} of ${totalPages}</span>
@@ -2127,7 +2392,7 @@ function renderModelsPage65({ meta, sourceAUri, pageNo, totalPages }) {
 
     <div class="md-sources-pair md-sources-balanced">
       <div class="md-source-box md-src-photo">
-        <div class="md-src-prov"><b>Source A:</b> A British official photograph taken on 16 August 1917 near Boezinge during the Third Battle of Ypres, also known as Passchendaele. It was taken by official War Office photographer Lieutenant John Warwick Brooke and shows seven stretcher bearers carrying a wounded soldier through deep mud.</div>
+        <div class="md-src-prov"><b>Source A:</b> A British official photograph taken on 1 August 1917 near Boezinge during the Third Battle of Ypres, also known as Passchendaele. It was taken by official War Office photographer Lieutenant John Warwick Brooke and shows seven stretcher bearers carrying a wounded soldier through deep mud.</div>
         <img src="${sourceAUri}" alt="Seven stretcher bearers carrying a wounded soldier through deep mud near Boezinge, Passchendaele, 1917">
       </div>
       <div class="md-source-box md-src-text-balanced">
@@ -2931,6 +3196,7 @@ function renderBackInsidePage({ meta, lessonCount, pageNo, totalPages }) {
     <div class="bi-feedback">
       <b>Spotted a typo or want another exam-board unit?</b> Email <b>contact@historystep.co.uk</b> &mdash; every suggestion helps us improve future editions. Parents, tutors &amp; teachers can also download free sample spreads and whole-school resources at <b>historystep.co.uk/schools</b>.
     </div>
+    <div class="bi-signoff">Curator&rsquo;s sign-off: If you&rsquo;ve actually worked through all ${totalPages} pages, you&rsquo;re already ahead of 90% of the exam hall. Now close the book and get some sleep.</div>
 
     <footer class="footer">
       <span>historystep.co.uk &middot; contact@historystep.co.uk</span>
@@ -2939,23 +3205,29 @@ function renderBackInsidePage({ meta, lessonCount, pageNo, totalPages }) {
   </section>`;
 }
 
-function buildInteriorHtml({ data, meta, pm, quizSections, backMap, monoUri, sourceAUri, practiceSourceAUri, atlasUris }) {
+function buildInteriorHtml({ data, meta, pm, quizSections, backMap, monoUri, sourceAUri, practiceSourceAUri, atlasUris, mobileMonoUri }) {
   const n = data.lessons.length;
   const totalPages = pm.totalPages;
   const totalFacts = n * 9;
   const isWeimar = meta.unitId === 'weimar_nazi_germany';
   const isCme = meta.unitId === 'cme_new';
+  const isColdWar = meta.unitId === 'gcse_cold_war';
+  const isEee = meta.unitId === 'eee';
 
   const pages = [
     renderTitlePage({ meta, monoUri, pm, totalPages, lessonCount: n, totalFacts }),
-    renderCopyrightPage({ meta, pm, totalPages }),
+    renderCopyrightPage({ meta, pm, totalPages, mobileMonoUri }),
     renderHowToUsePage({ meta, pm, totalPages }),
     renderContentsPage({ data, meta, pm, totalPages }),
-    isCme
-      ? renderCmeRoadmapPage({ meta, totalPages })
-      : isWeimar
-        ? renderWeimarRoadmapPage({ meta, totalPages })
-        : renderRoadmapPage({ meta, totalPages }),
+    isEee
+      ? renderEeeRoadmapPage({ meta, totalPages })
+      : isColdWar
+        ? renderColdWarRoadmapPage({ meta, totalPages })
+        : isCme
+          ? renderCmeRoadmapPage({ meta, totalPages })
+          : isWeimar
+            ? renderWeimarRoadmapPage({ meta, totalPages })
+            : renderRoadmapPage({ meta, totalPages }),
   ];
 
   data.lessons.forEach((lesson, index) => {
@@ -2965,10 +3237,34 @@ function buildInteriorHtml({ data, meta, pm, quizSections, backMap, monoUri, sou
       throw new Error(`Missing or invalid 3-column card backs for ${key}`);
     }
     pages.push(renderKnowledgeLeftPage({ data, meta, lesson, backCols, index, totalPages }));
-    pages.push(renderBlurtRightPage({ data, meta, lesson, index, totalPages }));
+    pages.push(renderBlurtRightPage({ data, meta, lesson, index, pm, totalPages }));
   });
 
-  if (isCme) {
+  if (isEee) {
+    pages.push(renderEeeBigPicturePage({ meta, pageNo: pm.bigPicture, totalPages }));
+    pages.push(renderRetestPage({ meta, pageNo: pm.retest, totalPages }));
+    pages.push(renderWhosWhoPage({ meta, items: EEE_WHOS_WHO_P1, pageNo: pm.whosWho1, totalPages, isPart2: false }));
+    pages.push(renderWhosWhoPage({ meta, items: EEE_WHOS_WHO_P2, pageNo: pm.whosWho2, totalPages, isPart2: true, anchorDates: EEE_ANCHOR_DATES }));
+    pages.push(renderEeeAtlasPage1({ meta, atlasUris, pageNo: pm.atlasPage1, totalPages }));
+    pages.push(renderEeeAtlasPage2({ meta, atlasUris, pageNo: pm.atlasPage2, totalPages }));
+    pages.push(renderEeeMatrixPage1({ meta, pageNo: pm.matrixPage1, totalPages }));
+    pages.push(renderEeeMatrixPage2({ meta, pageNo: pm.matrixPage2, totalPages }));
+    pages.push(renderEeeTurningPointsPage({ meta, pageNo: pm.turningPointsPage, totalPages }));
+    pages.push(renderEeeEssayLabPage({ meta, pageNo: pm.essayLabPage, totalPages }));
+  } else if (isColdWar) {
+    pages.push(renderColdWarBigPicturePage({ meta, pageNo: pm.bigPicture, totalPages }));
+    pages.push(renderRetestPage({ meta, pageNo: pm.retest, totalPages }));
+    pages.push(renderWhosWhoPage({ meta, items: COLD_WAR_WHOS_WHO_P1, pageNo: pm.whosWho1, totalPages, isPart2: false }));
+    pages.push(renderWhosWhoPage({ meta, items: COLD_WAR_WHOS_WHO_P2, pageNo: pm.whosWho2, totalPages, isPart2: true, anchorDates: COLD_WAR_ANCHOR_DATES }));
+    pages.push(renderColdWarAtlasPage1({ atlasUris, pageNo: pm.atlasPage1, totalPages }));
+    pages.push(renderColdWarAtlasPage2({ atlasUris, pageNo: pm.atlasPage2, totalPages }));
+    pages.push(renderColdWarAtlasPage3({ atlasUris, pageNo: pm.atlasPage3, totalPages }));
+    pages.push(renderColdWarSummitsPage({ pageNo: pm.summitsPage, totalPages }));
+    pages.push(renderColdWarLeadersWavePage({ pageNo: pm.leadersPage, totalPages }));
+    pages.push(renderColdWarTrapBusterPage({ pageNo: pm.trapsPage, totalPages }));
+    pages.push(renderColdWarRecallLab1({ pageNo: pm.recallLab1, totalPages }));
+    pages.push(renderColdWarRecallLab2({ pageNo: pm.recallLab2, totalPages }));
+  } else if (isCme) {
     pages.push(renderCmeBigPicturePage({ meta, pageNo: pm.bigPicture, totalPages }));
     pages.push(renderRetestPage({ meta, pageNo: pm.retest, totalPages }));
     pages.push(renderWhosWhoPage({ meta, items: CME_WHOS_WHO_P1, pageNo: pm.whosWho1, totalPages, isPart2: false }));
@@ -2994,7 +3290,55 @@ function buildInteriorHtml({ data, meta, pm, quizSections, backMap, monoUri, sou
     pages.push(renderQuizBankPage({ meta, section: sec, halfIndex: 1, pageNo: pm.quizStart + sIdx * 2 + 1, totalPages, ansPageNo, ansRange }));
   });
 
-  if (isCme) {
+  if (isEee) {
+    pages.push(renderEeeExamTechniquePage({ meta, pageNo: pm.examTech, totalPages }));
+    pages.push(renderEeeCapsGlossaryPage({ meta, pageNo: pm.capsGloss, totalPages }));
+    pages.push(renderEeeModelsPage1({ meta, pageNo: pm.modelsStart, totalPages }));
+    pages.push(renderEeeModelsPage2({ meta, pageNo: pm.modelsStart + 1, totalPages }));
+    pages.push(renderEeeModelsPage3({ meta, pageNo: pm.modelsStart + 2, totalPages }));
+    pages.push(renderEeeModelsPage4({ meta, pageNo: pm.modelsStart + 3, totalPages }));
+    pages.push(renderEeeModelsPage5({ meta, pageNo: pm.modelsStart + 4, totalPages }));
+    pages.push(renderEeeModelsPage6({ meta, pageNo: pm.modelsStart + 5, totalPages }));
+    pages.push(renderEeePracticeAPrompt({ pm, totalPages }));
+    pages.push(...renderEeePracticeAWriting({ pm, totalPages }));
+    pages.push(renderEeePracticeAModels1({ pm, pageNo: pm.practiceAModelsStart, totalPages }));
+    pages.push(renderEeePracticeAModels2({ pm, pageNo: pm.practiceAModelsStart + 1, totalPages }));
+    pages.push(renderEeePracticeAModels3({ pm, pageNo: pm.practiceAModelsStart + 2, totalPages }));
+    pages.push(renderEeePracticeAModels4({ pm, pageNo: pm.practiceAModelsStart + 3, totalPages }));
+    pages.push(renderEeePracticeASelfMark({ meta, pm, qrSvg, pageNo: pm.practiceASelfMark, totalPages }));
+    pages.push(renderEeePracticeBPrompt({ pm, totalPages }));
+    pages.push(...renderEeePracticeBWriting({ pm, totalPages }));
+    pages.push(renderEeePracticeBModels1({ pm, pageNo: pm.practiceBModelsStart, totalPages }));
+    pages.push(renderEeePracticeBModels2({ pm, pageNo: pm.practiceBModelsStart + 1, totalPages }));
+    pages.push(renderEeePracticeBModels3({ pm, pageNo: pm.practiceBModelsStart + 2, totalPages }));
+    pages.push(renderEeePracticeBModels4({ pm, pageNo: pm.practiceBModelsStart + 3, totalPages }));
+    pages.push(renderEeePracticeBSelfMark({ meta, pm, qrSvg, pageNo: pm.practiceBSelfMark, totalPages }));
+    pages.push(renderEeeCountdownPage({ meta, pm, pageNo: pm.countdownPage, totalPages }));
+    pages.push(renderEeeEvidenceSheetPage({ meta, pm, pageNo: pm.evidenceSheetPage, totalPages }));
+  } else if (isColdWar) {
+    pages.push(renderColdWarExamTechniquePage({ pageNo: pm.examTech, totalPages }));
+    pages.push(renderColdWarCapsGlossaryPage({ meta, pageNo: pm.capsGloss, totalPages }));
+    pages.push(renderColdWarModelsPage1({ pageNo: pm.modelsStart, totalPages }));
+    pages.push(renderColdWarModelsPage2({ pageNo: pm.modelsStart + 1, totalPages }));
+    pages.push(renderColdWarModelsPage3({ pageNo: pm.modelsStart + 2, totalPages }));
+    pages.push(renderColdWarModelsPage4({ pageNo: pm.modelsStart + 3, totalPages }));
+    pages.push(renderColdWarPracticeAPrompt({ pm, totalPages }));
+    pages.push(...renderColdWarPracticeAWriting({ pm, totalPages }));
+    pages.push(renderColdWarPracticeAModels1({ pm, pageNo: pm.practiceAModelsStart, totalPages }));
+    pages.push(renderColdWarPracticeAModels2({ pm, pageNo: pm.practiceAModelsStart + 1, totalPages }));
+    pages.push(renderColdWarPracticeAModels3({ pm, pageNo: pm.practiceAModelsStart + 2, totalPages }));
+    pages.push(renderColdWarPracticeAModels4({ pm, pageNo: pm.practiceAModelsStart + 3, totalPages }));
+    pages.push(renderColdWarPracticeASelfMark({ meta, pm, qrSvg, pageNo: pm.practiceASelfMark, totalPages }));
+    pages.push(renderColdWarPracticeBPrompt({ pm, totalPages }));
+    pages.push(...renderColdWarPracticeBWriting({ pm, totalPages }));
+    pages.push(renderColdWarPracticeBModels1({ pm, pageNo: pm.practiceBModelsStart, totalPages }));
+    pages.push(renderColdWarPracticeBModels2({ pm, pageNo: pm.practiceBModelsStart + 1, totalPages }));
+    pages.push(renderColdWarPracticeBModels3({ pm, pageNo: pm.practiceBModelsStart + 2, totalPages }));
+    pages.push(renderColdWarPracticeBModels4({ pm, pageNo: pm.practiceBModelsStart + 3, totalPages }));
+    pages.push(renderColdWarPracticeBSelfMark({ meta, pm, qrSvg, pageNo: pm.practiceBSelfMark, totalPages }));
+    pages.push(renderColdWarCountdownPage1({ pm, pageNo: pm.countdown1, totalPages }));
+    pages.push(renderColdWarCountdownPage2({ pm, pageNo: pm.countdown2, totalPages }));
+  } else if (isCme) {
     pages.push(renderCmeExamTechniquePage({ meta, pageNo: pm.examTech, totalPages }));
     pages.push(renderCmeCapsGlossaryPage({ meta, pageNo: pm.capsGloss, totalPages }));
     pages.push(renderCmeModelsPage1({ meta, pageNo: pm.modelsStart, totalPages }));
@@ -3284,9 +3628,9 @@ function buildInteriorHtml({ data, meta, pm, quizSections, backMap, monoUri, sou
     .tp-frame {
       border: 1.2pt solid #000000;
       padding: 2mm;
-      background: #f8fafc;
+      background: ${meta.coverImgContain ? '#111827' : '#f8fafc'};
     }
-    .tp-frame img { width: 100%; height: 96mm; object-fit: cover; display: block; }
+    .tp-frame img { width: 100%; height: 96mm; object-fit: ${meta.coverImgContain ? 'contain' : 'cover'}; display: block; }
     .tp-plate figcaption {
       font-family: 'Lora', Georgia, serif;
       font-style: italic;
@@ -3329,14 +3673,23 @@ function buildInteriorHtml({ data, meta, pm, quizSections, backMap, monoUri, sou
       text-transform: uppercase;
       color: #374151;
     }
+    .tp-owner-wrap { margin: 0 2mm 1mm; }
     .tp-owner {
       display: flex;
       gap: 6mm;
       border-top: 1pt solid #000000;
-      padding-top: 4mm;
-      margin: 0 2mm 3mm;
+      padding-top: 3.5mm;
+      margin: 0 0 2mm;
       font-size: 8.5pt;
       font-weight: 700;
+    }
+    .tp-owner-lost {
+      text-align: center;
+      font-family: 'Lora', Georgia, serif;
+      font-style: italic;
+      font-size: 7.4pt;
+      color: #374151;
+      margin: 0;
     }
     .tp-field { display: flex; align-items: flex-end; gap: 2mm; flex: 1; }
     .tp-wide { flex: 1.8; }
@@ -3400,6 +3753,176 @@ function buildInteriorHtml({ data, meta, pm, quizSections, backMap, monoUri, sou
       font-size: 8.3pt;
       line-height: 1.45;
     }
+
+    /* Upgraded Page 2: Visual QR Companion Guide + Compact Colophon */
+    .qrg-head { margin: 0.5mm 0 2.4mm; flex-shrink: 0; }
+    .qrg-pill {
+      display: inline-block;
+      background: #000000;
+      color: #ffffff;
+      font-size: 6.5pt;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      padding: 0.7mm 2.4mm;
+      border-radius: 0.9mm;
+      margin-bottom: 1.3mm;
+    }
+    .qrg-head h1 {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 15.8pt;
+      line-height: 1.12;
+      color: #000000;
+      margin-bottom: 0.9mm;
+    }
+    .qrg-head p { font-size: 7.9pt; line-height: 1.32; color: #1f2937; }
+    .qrg-stage {
+      position: relative;
+      width: 185mm;
+      height: 135mm;
+      flex-shrink: 0;
+      margin-bottom: 3.8mm;
+    }
+    .qrg-card {
+      position: absolute;
+      width: 52mm;
+      border: 0.95pt solid #000000;
+      border-radius: 1.4mm;
+      padding: 2.3mm 2.7mm;
+      background: #ffffff;
+      z-index: 2;
+    }
+    .qrg-left { left: 0; border-left: 2.6pt solid #000000; }
+    .qrg-right { right: 0; border-right: 2.6pt solid #000000; }
+    .qrg-ch {
+      display: flex;
+      align-items: center;
+      gap: 1.5mm;
+      margin-bottom: 1.1mm;
+    }
+    .qrg-num {
+      width: 4.5mm;
+      height: 4.5mm;
+      border-radius: 50%;
+      background: #000000;
+      color: #ffffff;
+      font-size: 7pt;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .qrg-ch b { font-size: 7.8pt; line-height: 1.15; color: #000000; }
+    .qrg-card p { font-size: 7.1pt; line-height: 1.32; color: #1f2937; }
+    .qrg-phone {
+      position: absolute;
+      left: 59mm;
+      top: 0.5mm;
+      width: 67mm;
+      height: 133.5mm;
+      background: #111827;
+      border-radius: 7.2mm;
+      padding: 4.4mm 2.3mm 3.4mm;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      border: 1.2pt solid #000000;
+      box-shadow: 0 1.4mm 3.2mm rgba(0,0,0,0.16);
+      z-index: 1;
+    }
+    .qrg-notch {
+      position: absolute;
+      top: 1.6mm;
+      width: 15mm;
+      height: 1.5mm;
+      border-radius: 99px;
+      background: #374151;
+    }
+    .qrg-screen {
+      width: 62.4mm;
+      height: 124.8mm;
+      background: #ffffff;
+      border-radius: 3.4mm;
+      overflow: hidden;
+      border: 0.6pt solid #000000;
+    }
+    .qrg-screen img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      display: block;
+    }
+    .qrg-homebar {
+      position: absolute;
+      bottom: 1.2mm;
+      width: 18mm;
+      height: 1mm;
+      border-radius: 99px;
+      background: #6b7280;
+    }
+    .qrg-svg {
+      position: absolute;
+      inset: 0;
+      width: 185mm;
+      height: 135mm;
+      z-index: 4;
+      pointer-events: none;
+    }
+    .qrg-scan-strip {
+      display: grid;
+      grid-template-columns: 18.5mm 1fr;
+      gap: 3mm;
+      align-items: center;
+      border: 1.25pt solid #000000;
+      border-radius: 1.4mm;
+      padding: 2mm 2.8mm;
+      background: #f8fafc;
+      margin-bottom: 2.4mm;
+      flex-shrink: 0;
+    }
+    .qrg-qr-box {
+      width: 18.5mm;
+      height: 18.5mm;
+      padding: 0.8mm;
+      border: 0.8pt solid #000000;
+      background: #ffffff;
+    }
+    .qrg-qr-box svg { width: 100%; height: 100%; display: block; }
+    .qrg-scan-kicker {
+      font-size: 6.7pt;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      color: #000000;
+      margin-bottom: 0.7mm;
+    }
+    .qrg-scan-txt p { font-size: 7.15pt; line-height: 1.32; color: #1f2937; }
+    .cp-colophon {
+      border: 0.9pt solid #000000;
+      border-top: 2pt solid #000000;
+      border-radius: 1.2mm;
+      padding: 2.4mm 3mm;
+      background: #ffffff;
+      margin-top: auto;
+      margin-bottom: 2mm;
+    }
+    .cp-col-h {
+      font-size: 6.7pt;
+      font-weight: 800;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      color: #000000;
+      border-bottom: 0.65pt solid #d1d5db;
+      padding-bottom: 0.8mm;
+      margin-bottom: 1.3mm;
+    }
+    .cp-colophon p {
+      font-size: 6.55pt;
+      line-height: 1.3;
+      color: #1f2937;
+      margin-bottom: 1.1mm;
+    }
+    .cp-colophon p:last-child { margin-bottom: 0; }
 
     /* How To Use */
     .htu-head { margin: 2mm 0 4.5mm; }
@@ -3902,6 +4425,24 @@ function buildInteriorHtml({ data, meta, pm, quizSections, backMap, monoUri, sou
     .chk { display: inline-flex; align-items: center; gap: 0.7mm; font-weight: 800; font-size: 7.2pt; }
     .box { display: inline-block; width: 2.9mm; height: 2.9mm; border: 0.85pt solid #000000; }
     .clue-tag-line { font-size: 6.7pt; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase; color: #000000; }
+    .clue-tag-line span { font-weight: 500; text-transform: none; letter-spacing: 0; color: #4b5563; font-size: 6.5pt; }
+    .panel-conf {
+      margin-top: auto;
+      padding-top: 2mm;
+      border-top: 0.75pt dashed #4b5563;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.4mm;
+      font-size: 6.7pt;
+      color: #111827;
+    }
+    .panel-conf .chk { font-size: 6.7pt; font-weight: 700; }
+    .panel-gap-box {
+      margin-top: auto;
+      padding-top: 1.8mm;
+      border-top: 0.8pt dashed #000000;
+    }
 
     /* ============================================================
        PAGES 60–61: BIG PICTURE & RE-TEST LIST
@@ -3925,7 +4466,7 @@ function buildInteriorHtml({ data, meta, pm, quizSections, backMap, monoUri, sou
     .bp-head { display: flex; align-items: center; gap: 2.2mm; margin-bottom: 1.2mm; }
     .bp-name { font-size: 9.6pt; font-weight: 800; color: #000000; }
     .bp-prompt { font-size: 7.6pt; color: #374151; margin-bottom: 0.5mm; }
-    .rt-table { width: 100%; border-collapse: collapse; border: 1.1pt solid #000000; flex: 1; margin-bottom: 2.4mm; }
+    .rt-table { width: 100%; border-collapse: collapse; border: 1.1pt solid #000000; flex: 1; margin-bottom: 1.5mm; }
     .rt-table th {
       font-size: 6.9pt;
       font-weight: 800;
@@ -3936,7 +4477,16 @@ function buildInteriorHtml({ data, meta, pm, quizSections, backMap, monoUri, sou
       border-bottom: 1.1pt solid #000000;
       background: #f3f4f6;
     }
-    .rt-table td { height: 8.9mm; border-bottom: 0.65pt solid #4b5563; }
+    .rt-table td { height: 8.55mm; border-bottom: 0.65pt solid #4b5563; }
+    .rt-curator-note {
+      font-family: 'Lora', Georgia, serif;
+      font-style: italic;
+      font-size: 7.3pt;
+      color: #374151;
+      text-align: center;
+      margin-bottom: 2mm;
+      flex-shrink: 0;
+    }
     .rt-col-a { width: 34%; border-right: 0.85pt dashed #000000; padding: 0 2.5mm; }
     .rt-col-b { width: 66%; padding: 0 2.5mm; }
 
@@ -4911,7 +5461,7 @@ function buildInteriorHtml({ data, meta, pm, quizSections, backMap, monoUri, sou
       border: 1.4pt solid #000000;
       border-radius: 1.8mm;
       padding: 6mm;
-      margin: 3.5mm 0 7mm;
+      margin: 3mm 0 5.2mm;
       background: #f8fafc;
     }
     .bi-qr-box { width: 44mm; height: 44mm; padding: 1.8mm; border: 1pt solid #000000; background: #ffffff; }
@@ -4920,7 +5470,7 @@ function buildInteriorHtml({ data, meta, pm, quizSections, backMap, monoUri, sou
     .bi-hero-txt p { font-size: 8.8pt; line-height: 1.45; margin-bottom: 2.6mm; color: #1f2937; }
     .bi-hero-txt ul { padding-left: 4.4mm; }
     .bi-hero-txt li { font-size: 8.3pt; line-height: 1.48; margin-bottom: 1.4mm; color: #1f2937; }
-    .bi-series-wrap { margin-bottom: 6mm; }
+    .bi-series-wrap { margin-bottom: 4.5mm; }
     .bi-series-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3.8mm; }
     .bi-series-card {
       border: 1pt solid #000000;
@@ -4937,7 +5487,7 @@ function buildInteriorHtml({ data, meta, pm, quizSections, backMap, monoUri, sou
       background: #f3f4f6;
       text-align: center;
       margin-top: auto;
-      margin-bottom: 4.5mm;
+      margin-bottom: 3.5mm;
     }
     .bi-trust h3 { font-family: 'Lora', Georgia, serif; font-size: 12.2pt; margin-bottom: 1.8mm; }
     .bi-trust p { font-size: 8.5pt; line-height: 1.52; color: #1f2937; max-width: 155mm; margin: 0 auto; }
@@ -4950,7 +5500,15 @@ function buildInteriorHtml({ data, meta, pm, quizSections, backMap, monoUri, sou
       color: #1f2937;
       text-align: center;
       background: #ffffff;
-      margin-bottom: 2.6mm;
+      margin-bottom: 2mm;
+    }
+    .bi-signoff {
+      font-family: 'Lora', Georgia, serif;
+      font-style: italic;
+      font-size: 7.55pt;
+      color: #374151;
+      text-align: center;
+      margin-bottom: 2mm;
     }
 
     /* ============================================================
@@ -5241,6 +5799,8 @@ function buildInteriorHtml({ data, meta, pm, quizSections, backMap, monoUri, sou
       color: #1f2937;
     }
     .cme-phrase-grid b { color: #000000; }
+    ${isColdWar ? COLD_WAR_EXTRA_CSS : ''}
+    ${isEee ? EEE_EXTRA_CSS : ''}
   `;
 
   return `<!DOCTYPE html>
@@ -5274,6 +5834,14 @@ function buildWrapCoverHtml({ data, meta, colorUri, totalPages }) {
 
   const hubUrl = `https://historystep.co.uk/${meta.slug}/?recap=1`;
   const logoSvgUri = `data:image/svg+xml;base64,${fs.readFileSync(path.join(ROOT, 'public', 'icon-512.svg')).toString('base64')}`;
+  const spineCode =
+    meta.spineCode ||
+    `${String(meta.paperShort || 'Paper 1').replace(/Paper\s*/i, 'P')} · ${String(meta.optionShort || '11').replace(/Option\s*/i, '')}`;
+  const archiveStampRef =
+    meta.archiveStampRef ||
+    `CATALOGUE REF: HS-${String(meta.optionShort || 'GCSE').replace(/Option\s*/i, '').replace(/\s+/g, '').toUpperCase()}`;
+  const archiveStampNote =
+    meta.archiveStampNote || '100% REAL MUSEUM ARCHIVES · ZERO AI ARTWORK.';
 
   const css = `
     ${fontFacesCss()}
@@ -5497,7 +6065,7 @@ function buildWrapCoverHtml({ data, meta, colorUri, totalPages }) {
       display: grid;
       grid-template-columns: repeat(${Array.isArray(meta.backCoverKts) ? meta.backCoverKts.length : 5}, 1fr);
       gap: 2.2mm;
-      margin-bottom: 5.5mm;
+      margin-bottom: 4.2mm;
     }
     .bk-kt-pill {
       background: #ffffff;
@@ -5520,8 +6088,24 @@ function buildWrapCoverHtml({ data, meta, colorUri, totalPages }) {
     .bk-qr-meta {
       display: flex;
       flex-direction: column;
-      gap: 2.8mm;
+      gap: 1.9mm;
       max-width: 119mm;
+    }
+    .bk-health-warn {
+      font-family: 'Lora', Georgia, serif;
+      font-style: italic;
+      font-size: 6.8pt;
+      line-height: 1.24;
+      color: ${meta.accentNavy};
+    }
+    .bk-health-warn b {
+      font-style: normal;
+      font-family: 'Inter', sans-serif;
+      font-size: 6.2pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #b45309;
     }
     .bk-qr-card {
       display: flex;
@@ -5554,12 +6138,44 @@ function buildWrapCoverHtml({ data, meta, colorUri, totalPages }) {
     .bk-qr-txt span { font-size: 7.3pt; line-height: 1.3; color: #334155; display: block; }
     .bk-disclaim { font-size: 6.5pt; line-height: 1.32; color: #475569; }
     /* KDP MANDATORY PURE SOLID WHITE BARCODE RESERVE (56 × 34 mm, >=6.35mm from spine & bottom trim) */
+    .bk-barcode-col {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 1.5mm;
+      flex-shrink: 0;
+      margin-right: -4.65mm; /* aligns right edge exactly 6.35mm from spine fold */
+    }
+    .bk-archive-stamp {
+      width: 56mm;
+      background: #ffffff;
+      border: 0.85pt solid ${meta.accentNavy};
+      border-left: 2.8pt solid ${meta.accentGold};
+      border-radius: 0.9mm;
+      padding: 1.3mm 2mm;
+      text-align: left;
+    }
+    .bk-as-ref {
+      font-size: 5.9pt;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      color: ${meta.accentNavy};
+      text-transform: uppercase;
+      line-height: 1.15;
+    }
+    .bk-as-note {
+      font-size: 5.75pt;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      color: #b45309;
+      line-height: 1.22;
+      margin-top: 0.35mm;
+    }
     .kdp-barcode-reserve {
       width: 56mm;
       height: 34mm;
       background: #ffffff;
       flex-shrink: 0;
-      margin-right: -4.65mm; /* aligns right edge exactly 6.35mm from spine fold */
     }
 
     /* ---------------- SPINE (PRINTED TEXT UNLOCKED AT >=79 PAGES) ---------------- */
@@ -5588,6 +6204,15 @@ function buildWrapCoverHtml({ data, meta, colorUri, totalPages }) {
     .spine-brand { color: ${meta.accentGold}; }
     .spine-sep { color: rgba(255,255,255,0.55); margin: 2mm 0; }
     .spine-sub { color: #e2e8f0; font-weight: 700; }
+    .spine-code {
+      display: inline-block;
+      background: ${meta.accentGold};
+      color: ${meta.accentNavy};
+      font-weight: 800;
+      padding: 1.4mm 0;
+      border-radius: 0.45mm;
+      letter-spacing: 0.06em;
+    }
 
     /* ---------------- FRONT COVER V2 (MOBILE THUMBNAIL OPTIMIZED) ---------------- */
     .front-panel {
@@ -5746,13 +6371,13 @@ function buildWrapCoverHtml({ data, meta, colorUri, totalPages }) {
     .fr-img-mat {
       border: 1.5pt solid ${meta.accentNavy};
       padding: 2.2mm;
-      background: ${meta.accentCream};
+      background: ${meta.coverImgContain ? meta.accentNavy : meta.accentCream};
     }
     .fr-img-mat img {
       width: 100%;
       height: 108mm;
-      object-fit: cover;
-      object-position: center 48%;
+      object-fit: ${meta.coverImgContain ? 'contain' : 'cover'};
+      object-position: ${meta.coverImgContain ? 'center center' : 'center 48%'};
       display: block;
     }
     .fr-audio-badge {
@@ -5969,15 +6594,22 @@ function buildWrapCoverHtml({ data, meta, colorUri, totalPages }) {
                 <span>Point your phone camera here to test our British Studio audio &amp; interactive Hide &amp; Blurt at <b style="display:inline;font-size:7.3pt;white-space:nowrap;">historystep.co.uk</b></span>
               </div>
             </div>
-            <div class="bk-disclaim">${meta.backCoverDisclaimer || 'Independent study guide aligned to Pearson Edexcel GCSE (9&ndash;1) History Paper 1 (Option 11, 2026 onwards); not endorsed by or affiliated with Pearson Education Ltd or Edexcel. 100% genuine museum archives &mdash; cover: William Simpson (1856), Public Domain.'}</div>
+            <div class="bk-health-warn"><b>Examiner side effects:</b> ${esc(meta.examinerWarning || 'May include accidentally remembering exact dates in June.')}</div>
+            <div class="bk-disclaim">${meta.backCoverDisclaimer || 'Independent study guide aligned to Pearson Edexcel GCSE (9&ndash;1) History Paper 1 (Option 11, 2026 onwards); not endorsed by or affiliated with Pearson Education Ltd or Edexcel. 100% genuine museum archives &mdash; cover: William Simpson (1856, Public Domain), Wellcome Collection M0007724 / Adam Cuerden (CC BY 4.0).'}</div>
           </div>
-          <div class="kdp-barcode-reserve" aria-label="KDP barcode reserve zone"></div>
+          <div class="bk-barcode-col">
+            <div class="bk-archive-stamp">
+              <div class="bk-as-ref">${esc(archiveStampRef)}</div>
+              <div class="bk-as-note">${esc(archiveStampNote)}</div>
+            </div>
+            <div class="kdp-barcode-reserve" aria-label="KDP barcode reserve zone"></div>
+          </div>
         </div>
       </div>
     </div>
 
     <!-- SPINE (PRINTED TEXT UNLOCKED AT >=79 PAGES) -->
-    <div class="spine-panel">${totalPages >= 79 ? `<div class="spine-text"><span class="spine-brand">HISTORYSTEP</span><span class="spine-sep">&middot;</span>${esc(meta.displayTitle.toUpperCase())}<span class="spine-sep">&middot;</span><span class="spine-sub">GCSE BLURT BOOK</span></div>` : ''}</div>
+    <div class="spine-panel">${totalPages >= 79 ? `<div class="spine-text"><span class="spine-brand">HISTORYSTEP</span><span class="spine-sep">&middot;</span>${esc(meta.displayTitle.toUpperCase())}<span class="spine-sep">&middot;</span><span class="spine-sub">GCSE BLURT BOOK</span><span class="spine-sep">&middot;</span><span class="spine-code">${esc(spineCode)}</span></div>` : ''}</div>
 
     <!-- FRONT COVER V3 -->
     <div class="front-panel">
@@ -6154,6 +6786,301 @@ ${meta.kdpKeywords.map((k, i) => `${i + 1}. \`${k}\``).join('\n')}
 // MAIN COMPILER & HARD GATES
 // =========================================================================
 
+function buildPromoQrGraphicHtml({ meta, mobileColorUri, lessonCount }) {
+  const hubUrl = `https://historystep.co.uk/${meta.slug}/?recap=1`;
+  const logoSvgUri = `data:image/svg+xml;base64,${fs.readFileSync(path.join(ROOT, 'public', 'icon-512.svg')).toString('base64')}`;
+  return `<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  ${fontFacesCss()}
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 1440px;
+    height: 980px;
+    overflow: hidden;
+    font-family: 'Inter', -apple-system, sans-serif;
+    background: ${meta.accentCream};
+    color: ${meta.accentNavy};
+  }
+  .wrap {
+    width: 1440px;
+    height: 980px;
+    display: flex;
+    flex-direction: column;
+  }
+  .mast {
+    background: ${meta.accentNavy};
+    color: #ffffff;
+    height: 76px;
+    padding: 0 44px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 6px solid ${meta.accentGold};
+  }
+  .brand-row { display: flex; align-items: center; gap: 12px; }
+  .brand-row img { width: 42px; height: 42px; border-radius: 9px; border: 1.5px solid rgba(217,164,65,0.65); }
+  .brand-word { font-family: 'Lora', Georgia, serif; font-size: 27px; font-weight: 700; letter-spacing: -0.01em; color: #ffffff; }
+  .brand-word span { color: ${meta.accentGold}; }
+  .pill {
+    background: ${meta.accentGold};
+    color: ${meta.accentNavy};
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    padding: 8px 18px;
+    border-radius: 6px;
+    text-transform: uppercase;
+  }
+  .hero {
+    text-align: center;
+    padding: 20px 48px 12px;
+  }
+  .hero-kicker {
+    display: inline-block;
+    background: ${meta.accentNavy};
+    color: ${meta.accentGold};
+    font-size: 12.5px;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    padding: 5px 16px;
+    border-radius: 99px;
+    margin-bottom: 8px;
+  }
+  .hero h1 {
+    font-family: 'Lora', Georgia, serif;
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 1.12;
+    color: ${meta.accentNavy};
+    margin-bottom: 6px;
+  }
+  .hero p { font-size: 16.5px; color: #334155; }
+
+  .stage {
+    position: relative;
+    width: 1344px;
+    height: 676px;
+    margin: 4px auto 0;
+  }
+  .card {
+    position: absolute;
+    width: 392px;
+    background: #ffffff;
+    border: 2px solid ${meta.accentNavy};
+    border-radius: 12px;
+    padding: 16px 20px;
+    box-shadow: 0 8px 20px rgba(15, 36, 62, 0.08);
+    z-index: 2;
+  }
+  .card-l { left: 0; border-left: 7px solid ${meta.accentGold}; }
+  .card-r { right: 0; border-right: 7px solid ${meta.accentGold}; }
+  .ch { display: flex; align-items: center; gap: 11px; margin-bottom: 7px; }
+  .num {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: ${meta.accentNavy};
+    color: ${meta.accentGold};
+    font-size: 15px;
+    font-weight: 800;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  .ch b { font-size: 17.5px; color: ${meta.accentNavy}; line-height: 1.15; }
+  .card p { font-size: 14.5px; line-height: 1.38; color: #334155; }
+
+  .phone {
+    position: absolute;
+    left: 504px;
+    top: 4px;
+    width: 336px;
+    height: 668px;
+    background: #0b1220;
+    border-radius: 38px;
+    padding: 22px 12px 18px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 3px solid #1e293b;
+    box-shadow: 0 22px 44px rgba(15, 36, 62, 0.28);
+    z-index: 1;
+  }
+  .notch {
+    position: absolute;
+    top: 9px;
+    width: 78px;
+    height: 8px;
+    border-radius: 99px;
+    background: #334155;
+  }
+  .screen {
+    width: 312px;
+    height: 624px;
+    background: #ffffff;
+    border-radius: 18px;
+    overflow: hidden;
+  }
+  .screen img { width: 100%; height: 100%; object-fit: cover; object-position: top center; display: block; }
+  .homebar {
+    position: absolute;
+    bottom: 6px;
+    width: 96px;
+    height: 4.5px;
+    border-radius: 99px;
+    background: #64748b;
+  }
+  .overlay {
+    position: absolute;
+    inset: 0;
+    width: 1344px;
+    height: 676px;
+    z-index: 4;
+    pointer-events: none;
+  }
+
+  .foot {
+    margin-top: auto;
+    background: ${meta.accentNavy};
+    color: #ffffff;
+    height: 92px;
+    padding: 0 48px;
+    border-top: 5px solid ${meta.accentGold};
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+  }
+  .foot-left { display: flex; align-items: center; gap: 18px; }
+  .foot-qr {
+    width: 68px;
+    height: 68px;
+    background: #ffffff;
+    padding: 4px;
+    border-radius: 7px;
+    border: 2px solid ${meta.accentGold};
+    flex-shrink: 0;
+  }
+  .foot-qr svg { width: 100%; height: 100%; display: block; }
+  .foot-txt b { display: block; font-size: 18px; color: ${meta.accentGold}; margin-bottom: 3px; }
+  .foot-txt span { font-size: 14px; color: #e2e8f0; }
+  .foot-badges { display: flex; gap: 14px; }
+  .fbadge {
+    border: 1.5px solid rgba(217,164,65,0.65);
+    border-radius: 8px;
+    padding: 8px 16px;
+    text-align: center;
+    background: rgba(255,255,255,0.06);
+  }
+  .fbadge b { display: block; font-size: 15px; color: ${meta.accentGold}; }
+  .fbadge span { font-size: 11.5px; color: #cbd5e1; text-transform: uppercase; letter-spacing: 0.06em; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="mast">
+    <div class="brand-row">
+      <img src="${logoSvgUri}" alt="HistoryStep">
+      <div class="brand-word">History<span>Step</span></div>
+    </div>
+    <div class="pill">${esc(meta.coverPaperPill || 'EDEXCEL · GCSE')} &middot; ${esc(meta.shortTitle)}</div>
+  </header>
+
+  <div class="hero">
+    <div class="hero-kicker">INCLUDED FREE WITH EVERY BOOK &middot; ZERO LOGINS &middot; ZERO ADS &middot; WORKS 100% OFFLINE TOO</div>
+    <h1>Scan Any Page for 1-Min Studio Audio &amp; Interactive Blurt</h1>
+    <p>Every single spread pairs pen-and-paper recall with an instant, zero-login British Studio audio companion:</p>
+  </div>
+
+  <div class="stage">
+    <div class="card card-l" style="top: 14px;">
+      <div class="ch"><span class="num">1</span><b>Jump to Any Topic Instantly</b></div>
+      <p>Pick any spread from the dropdown or filter by <b>${esc(meta.ktSpanLabel || 'KT 1–KT 5')}</b> in one tap — zero menus or logins.</p>
+    </div>
+    <div class="card card-l" style="top: 244px;">
+      <div class="ch"><span class="num">2</span><b>Synced With Every Spread</b></div>
+      <p>All 3 pillars, bolded dates, <b>&rarr;</b> causal links, and the Verdict highlight automatically in time with the narrator.</p>
+    </div>
+    <div class="card card-l" style="top: 478px;">
+      <div class="ch"><span class="num">3</span><b>1-Min Studio Audio &amp; Speed</b></div>
+      <p>Tap <b>Play</b> for narrated British Studio revision and pick <b>0.9&times;&ndash;1.25&times;</b> speed — ideal on the bus or before bed.</p>
+    </div>
+
+    <div class="phone">
+      <div class="notch"></div>
+      <div class="screen"><img src="${mobileColorUri}" alt="HistoryStep live mobile companion"></div>
+      <div class="homebar"></div>
+    </div>
+
+    <div class="card card-r" style="top: 14px;">
+      <div class="ch"><span class="num">4</span><b>Auto-Next &amp; 2-Min Story</b></div>
+      <p>Keep <b>Auto-Next ON</b> for hands-free listening across a whole topic, or tap <b>2-Min Story</b> for the full audio story.</p>
+    </div>
+    <div class="card card-r" style="top: 244px;">
+      <div class="ch"><span class="num">5</span><b>Live Captions &amp; Grade 7&ndash;9 Stretch</b></div>
+      <p>Follow word-for-word synced captions, or scroll down to tap extra <b>Going Deeper</b> clues for top-band marks.</p>
+    </div>
+    <div class="card card-r" style="top: 478px;">
+      <div class="ch"><span class="num">6</span><b>Interactive Blurt Mode</b></div>
+      <p>Tap <b>Blurt</b> to hide key facts on screen and test yourself aloud anywhere — then tap to reveal and check!</p>
+    </div>
+
+    <svg class="overlay" viewBox="0 0 1344 676" xmlns="http://www.w3.org/2000/svg">
+      <!-- 1 -> Left edge of KT filter strip -->
+      <line x1="392" y1="95" x2="516" y2="95" stroke="#ffffff" stroke-width="7.5" stroke-linecap="round"/>
+      <line x1="392" y1="95" x2="516" y2="95" stroke="${meta.accentNavy}" stroke-width="3.2" stroke-linecap="round"/>
+      <polygon points="528,95 510,85 510,105" fill="${meta.accentGold}" stroke="${meta.accentNavy}" stroke-width="2.6" stroke-linejoin="round"/>
+
+      <!-- 2 -> Left edge of Synced Pillar 2 card -->
+      <line x1="392" y1="332" x2="520" y2="332" stroke="#ffffff" stroke-width="7.5" stroke-linecap="round"/>
+      <line x1="392" y1="332" x2="520" y2="332" stroke="${meta.accentNavy}" stroke-width="3.2" stroke-linecap="round"/>
+      <polygon points="532,332 514,322 514,342" fill="${meta.accentGold}" stroke="${meta.accentNavy}" stroke-width="2.6" stroke-linejoin="round"/>
+
+      <!-- 3 -> Left edge of Play Button -->
+      <polyline points="392,566 446,566 446,612 536,612" fill="none" stroke="#ffffff" stroke-width="7.5" stroke-linejoin="round" stroke-linecap="round"/>
+      <polyline points="392,566 446,566 446,612 536,612" fill="none" stroke="${meta.accentNavy}" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <polygon points="548,612 530,602 530,622" fill="${meta.accentGold}" stroke="${meta.accentNavy}" stroke-width="2.6" stroke-linejoin="round"/>
+
+      <!-- 4 -> Right edge of 2-Min Story button -->
+      <line x1="952" y1="69" x2="806" y2="69" stroke="#ffffff" stroke-width="7.5" stroke-linecap="round"/>
+      <line x1="952" y1="69" x2="806" y2="69" stroke="${meta.accentNavy}" stroke-width="3.2" stroke-linecap="round"/>
+      <polygon points="794,69 812,59 812,79" fill="${meta.accentGold}" stroke="${meta.accentNavy}" stroke-width="2.6" stroke-linejoin="round"/>
+
+      <!-- 5 -> Right edge of Live Captions bar -->
+      <polyline points="952,332 898,332 898,569 826,569" fill="none" stroke="#ffffff" stroke-width="7.5" stroke-linejoin="round" stroke-linecap="round"/>
+      <polyline points="952,332 898,332 898,569 826,569" fill="none" stroke="${meta.accentNavy}" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <polygon points="814,569 832,559 832,579" fill="${meta.accentGold}" stroke="${meta.accentNavy}" stroke-width="2.6" stroke-linejoin="round"/>
+
+      <!-- 6 -> Clean route below CC pointing UP into Blurt button -->
+      <polyline points="952,584 898,584 898,642 664,642 664,630" fill="none" stroke="#ffffff" stroke-width="7.5" stroke-linejoin="round" stroke-linecap="round"/>
+      <polyline points="952,584 898,584 898,642 664,642 664,630" fill="none" stroke="${meta.accentNavy}" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <polygon points="664,619 654,636 674,636" fill="${meta.accentGold}" stroke="${meta.accentNavy}" stroke-width="2.6" stroke-linejoin="round"/>
+    </svg>
+  </div>
+
+  <footer class="foot">
+    <div class="foot-left">
+      <div class="foot-qr">${qrSvg(hubUrl)}</div>
+      <div class="foot-txt">
+        <b>Scan to Try ${esc(meta.firstSpreadLabel || 'KT 1.1')} Free Right Now &middot; historystep.co.uk</b>
+        <span>No subscriptions, no apps to download, no logins &mdash; and every page works 100% offline with pen &amp; paper.</span>
+      </div>
+    </div>
+    <div class="foot-badges">
+      <div class="fbadge"><b>${lessonCount} Spreads</b><span>Notes Left &middot; Blurt Right</span></div>
+      <div class="fbadge"><b>120 Quiz Qs</b><span>+ Full Answer Key</span></div>
+      <div class="fbadge"><b>${esc(meta.promoMockBadgeBig || 'Unseen Mock')}</b><span>${esc(meta.promoMockBadgeSub || '+ Grade 9 Models')}</span></div>
+    </div>
+  </footer>
+</div>
+</body>
+</html>`;
+}
+
 async function compileBook(args) {
   const meta = BOOK_META[args.unit];
   if (!meta) {
@@ -6172,29 +7099,49 @@ async function compileBook(args) {
 
   console.log(`[KDP] Preparing 300-DPI cover, monochrome title & interior graphics...`);
   const isCme = meta.unitId === 'cme_new';
+  const isColdWar = meta.unitId === 'gcse_cold_war';
+  const isEee = meta.unitId === 'eee';
   const { colorUri, monoUri } = await prepareCoverImages(meta.coverImage);
+  const { mobileColorUri, mobileMonoUri } = await prepareMobileRecapImages(meta.unitId);
   const sourceAUri = meta.sourceAImage ? await prepareMonoPlate(meta.sourceAImage) : '';
   const practiceSourceAUri = meta.practiceSourceAImage
     ? await prepareMonoPlate(meta.practiceSourceAImage, {
         cropBottomPx: meta.practiceSourceACropBottomPx || 0,
+        cropRect: meta.practiceSourceACropRect || null,
       })
     : '';
-  const atlasUris = isCme ? await prepareCmeAtlasImages(ROOT) : null;
+  const atlasUris = isEee
+    ? await prepareEeeAtlasImages(ROOT)
+    : isColdWar
+      ? await prepareColdWarAtlasImages(ROOT)
+      : isCme
+        ? await prepareCmeAtlasImages(ROOT)
+        : null;
 
-  const pm = isCme ? buildCmePageMap(data.lessons.length) : buildPageMap(data.lessons.length);
+  const pm = isEee
+    ? buildEeePageMap(data.lessons.length)
+    : isColdWar
+      ? buildColdWarPageMap(data.lessons.length)
+      : isCme
+        ? buildCmePageMap(data.lessons.length)
+        : buildPageMap(data.lessons.length);
   const totalPages = pm.totalPages;
   if (totalPages > 110) {
     throw new Error(`Total pages ${totalPages} exceeds UK KDP £2.15 flat-rate ceiling (110p)!`);
   }
-  const quizSections = isCme
-    ? buildCmeQuizSections(ROOT, selectLessonRetrievalQuestions, getQuizPip)
-    : meta.unitId === 'weimar_nazi_germany'
-      ? buildWeimarQuizSections(ROOT, selectLessonRetrievalQuestions, getQuizPip)
-      : buildMedicineQuizSections();
+  const quizSections = isEee
+    ? buildEeeQuizSections(ROOT, selectLessonRetrievalQuestions, getQuizPip)
+    : isColdWar
+      ? buildColdWarQuizSections(ROOT, selectLessonRetrievalQuestions, getQuizPip)
+      : isCme
+        ? buildCmeQuizSections(ROOT, selectLessonRetrievalQuestions, getQuizPip)
+        : meta.unitId === 'weimar_nazi_germany'
+          ? buildWeimarQuizSections(ROOT, selectLessonRetrievalQuestions, getQuizPip)
+          : buildMedicineQuizSections();
   const totalQuizCount = quizSections.reduce((s, sec) => s + sec.questions.length, 0);
   console.log(`[KDP] Built ${quizSections.length} quiz sections (${totalQuizCount} unique questions) · Target: ${totalPages}p`);
 
-  const interiorHtml = buildInteriorHtml({ data, meta, pm, quizSections, backMap, monoUri, sourceAUri, practiceSourceAUri, atlasUris });
+  const interiorHtml = buildInteriorHtml({ data, meta, pm, quizSections, backMap, monoUri, sourceAUri, practiceSourceAUri, atlasUris, mobileMonoUri });
   const { html: coverHtml, dimensions: dims } = buildWrapCoverHtml({ data, meta, colorUri, totalPages });
 
   const tmpDir = path.join(ROOT, 'temp_backups', `kdp_tmp_${meta.unitId}`);
@@ -6345,12 +7292,32 @@ async function compileBook(args) {
         [pm.retest, `p${pm.retest}_retest.png`],
         [pm.whosWho1, `p${pm.whosWho1}_whos_who_1.png`],
         [pm.whosWho2, `p${pm.whosWho2}_whos_who_2.png`],
-        ...(isCme
+        ...(isEee
           ? [
-              [pm.atlasPage, `p${pm.atlasPage}_atlas.png`],
-              [pm.termsPage, `p${pm.termsPage}_terms.png`],
+              [pm.atlasPage1, `p${pm.atlasPage1}_atlas_1.png`],
+              [pm.atlasPage2, `p${pm.atlasPage2}_atlas_2.png`],
+              [pm.matrixPage1, `p${pm.matrixPage1}_matrix_1.png`],
+              [pm.matrixPage2, `p${pm.matrixPage2}_matrix_2.png`],
+              [pm.turningPointsPage, `p${pm.turningPointsPage}_turning_points.png`],
+              [pm.essayLabPage, `p${pm.essayLabPage}_essay_lab.png`],
             ]
-          : []),
+          : isColdWar
+            ? [
+                [pm.atlasPage1, `p${pm.atlasPage1}_atlas_1.png`],
+                [pm.atlasPage2, `p${pm.atlasPage2}_atlas_2.png`],
+                [pm.atlasPage3, `p${pm.atlasPage3}_atlas_3.png`],
+                [pm.summitsPage, `p${pm.summitsPage}_summits_doctrines.png`],
+                [pm.leadersPage, `p${pm.leadersPage}_leaders_wave.png`],
+                [pm.trapsPage, `p${pm.trapsPage}_trap_buster.png`],
+                [pm.recallLab1, `p${pm.recallLab1}_recall_lab_1.png`],
+                [pm.recallLab2, `p${pm.recallLab2}_recall_lab_2.png`],
+              ]
+            : isCme
+              ? [
+                  [pm.atlasPage, `p${pm.atlasPage}_atlas.png`],
+                  [pm.termsPage, `p${pm.termsPage}_terms.png`],
+                ]
+              : []),
         [pm.quizStart, `p${pm.quizStart}_quiz_kt1_1.png`],
         [pm.quizStart + 10, `p${pm.quizStart + 10}_quiz_synoptic_1.png`],
         [pm.examTech, `p${pm.examTech}_exam_technique.png`],
@@ -6359,6 +7326,12 @@ async function compileBook(args) {
         [pm.modelsStart + 1, `p${pm.modelsStart + 1}_models_2.png`],
         [pm.modelsStart + 2, `p${pm.modelsStart + 2}_models_3.png`],
         [pm.modelsStart + 3, `p${pm.modelsStart + 3}_models_4.png`],
+        ...(isEee
+          ? [
+              [pm.modelsStart + 4, `p${pm.modelsStart + 4}_models_5.png`],
+              [pm.modelsStart + 5, `p${pm.modelsStart + 5}_models_6.png`],
+            ]
+          : []),
         [pm.practiceSecA, `p${pm.practiceSecA}_practice_secA.png`],
         [pm.practiceSecB, `p${pm.practiceSecB}_practice_secB.png`],
         [pm.examWriteStart, `p${pm.examWriteStart}_exam_write_1.png`],
@@ -6370,11 +7343,22 @@ async function compileBook(args) {
         [pm.practiceModelsStart + 1, `p${pm.practiceModelsStart + 1}_practice_models_2.png`],
         [pm.practiceModelsStart + 2, `p${pm.practiceModelsStart + 2}_practice_models_3.png`],
         [pm.practiceModelsStart + 3, `p${pm.practiceModelsStart + 3}_practice_models_4.png`],
-        ...(isCme
+        ...(isEee || isColdWar || isCme
           ? [
               [pm.practiceBModelsStart, `p${pm.practiceBModelsStart}_practiceB_models_1.png`],
               [pm.practiceBModelsEnd, `p${pm.practiceBModelsEnd}_practiceB_models_4.png`],
               [pm.practiceBSelfMark, `p${pm.practiceBSelfMark}_practiceB_selfmark.png`],
+              ...(isEee
+                ? [
+                    [pm.countdownPage, `p${pm.countdownPage}_countdown.png`],
+                    [pm.evidenceSheetPage, `p${pm.evidenceSheetPage}_evidence.png`],
+                  ]
+                : isColdWar
+                  ? [
+                      [pm.countdown1, `p${pm.countdown1}_countdown_1.png`],
+                      [pm.countdown2, `p${pm.countdown2}_countdown_2.png`],
+                    ]
+                  : []),
             ]
           : [[pm.practiceModelsEnd, `p${pm.practiceModelsEnd}_practice_models_5.png`]]),
         [pm.selfMark, `p${pm.selfMark}_practice_selfmark.png`],
@@ -6483,6 +7467,28 @@ async function compileBook(args) {
       preferCSSPageSize: true,
     });
     await cPage.close();
+
+    // 2B. EXPORT FULL-COLOUR MARKETING GRAPHIC (Amazon A+ / Social Ads)
+    if (mobileColorUri) {
+      const promoHtml = buildPromoQrGraphicHtml({ meta, mobileColorUri, lessonCount: data.lessons.length });
+      const promoHtmlPath = path.join(tmpDir, 'promo_qr_companion.html');
+      fs.writeFileSync(promoHtmlPath, promoHtml, 'utf8');
+      const pPage = await browser.newPage();
+      await pPage.setViewport({ width: 1440, height: 980, deviceScaleFactor: 2 });
+      await pPage.goto(`file:///${promoHtmlPath.replace(/\\/g, '/')}`, { waitUntil: 'networkidle0' });
+      await pPage.evaluate(() => document.fonts.ready);
+      const promoLocalPath = path.join(tmpDir, 'promo_qr_companion.png');
+      const rawPromo = await pPage.screenshot({ fullPage: false });
+      const cleanPromo = await sharp(rawPromo).png({ compressionLevel: 9 }).toBuffer();
+      fs.writeFileSync(promoLocalPath, cleanPromo);
+      const promoOutPath = path.join(outDir, 'promo_qr_companion.png');
+      fs.writeFileSync(promoOutPath, cleanPromo);
+      if (args.previewDir) {
+        fs.writeFileSync(path.join(args.previewDir, 'promo_qr_companion.png'), cleanPromo);
+      }
+      await pPage.close();
+      console.log(`[KDP] Promo Graphic: ${promoOutPath} (${(cleanPromo.length / 1024).toFixed(0)} KB)`);
+    }
   } finally {
     await browser.close();
   }
@@ -6509,11 +7515,15 @@ async function compileBook(args) {
   }
 
   // 4. WRITE KDP UPLOAD LISTING SHEET
-  const listingMd = isCme
-    ? buildCmeListingSheetMd({ meta, data, dims, interiorFile, coverFile })
-    : meta.unitId === 'weimar_nazi_germany'
-      ? buildWeimarListingSheetMd({ meta, data, dims, interiorFile, coverFile })
-      : buildListingSheetMd({ meta, data, dims, interiorFile, coverFile });
+  const listingMd = isEee
+    ? buildEeeListingSheetMd({ meta, data, dims, interiorFile, coverFile })
+    : isColdWar
+      ? buildColdWarListingSheetMd({ meta, data, dims, interiorFile, coverFile })
+      : isCme
+        ? buildCmeListingSheetMd({ meta, data, dims, interiorFile, coverFile })
+        : meta.unitId === 'weimar_nazi_germany'
+          ? buildWeimarListingSheetMd({ meta, data, dims, interiorFile, coverFile })
+          : buildListingSheetMd({ meta, data, dims, interiorFile, coverFile });
   fs.writeFileSync(listingMdPath, listingMd, 'utf8');
   console.log(`[KDP] Listing sheet: ${listingMdPath}`);
 

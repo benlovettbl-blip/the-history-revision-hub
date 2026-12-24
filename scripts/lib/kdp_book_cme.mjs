@@ -41,7 +41,10 @@ function renderExamLines(count, cls = '') {
 
 export const CME_META = {
   unitId: 'cme_new',
-  slug: 'cme-new',
+  slug: 'conflict-in-the-middle-east',
+  firstSpreadLabel: 'KT 1.0',
+  promoMockBadgeBig: '2 Unseen Mocks',
+  promoMockBadgeSub: '+ 4-Map Atlas',
   mockReviewUrl:
     'https://historystep.co.uk/?view=mock-review&unit=cme_new&papers=p2p&p2p=P5&mp_p2p=kdp_book_unseen_1',
   mockReviewUrl2:
@@ -62,6 +65,15 @@ export const CME_META = {
   examPaper: 'Paper 2: Period Study',
   paperShort: 'Paper 2',
   optionShort: 'Option P5',
+  spineCode: 'P2 · P5',
+  archiveStampRef: 'CATALOGUE REF: HS-P5-1945',
+  archiveStampNote: 'EXAMINER NOTE: CALM, BALANCED & STRICTLY PRE-NOV 1995.',
+  ownerLostLine:
+    'If found, return promptly and neutrally to the owner above before their next mock.',
+  retestCuratorNote:
+    'Curator’s note: Even historians double-check whether UN Resolution 242 was 1967 and Resolution 338 was 1973. Write your tricky ones here.',
+  examinerWarning:
+    'May include calmly weighing both Israeli and Palestinian perspectives in 52 minutes flat.',
   examDuration: '52 mins (of 1h 45m)',
   examDurationLong: '52 Minutes (Paper 2 Period Study)',
   ktCountLabel: '3',

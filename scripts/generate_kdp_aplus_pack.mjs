@@ -1,0 +1,769 @@
+#!/usr/bin/env node
+/**
+ * scripts/generate_kdp_aplus_pack.mjs
+ *
+ * Generates ready-to-upload Amazon KDP A+ Content PNG modules (exact 970 x 600 px)
+ * plus a stitched "From the Publisher" full-page preview and alt-text guide
+ * for HistoryStep GCSE KDP Paperbacks.
+ *
+ * Usage:
+ *   node scripts/generate_kdp_aplus_pack.mjs --unit=edexcel_medicine
+ *   node scripts/generate_kdp_aplus_pack.mjs --unit=weimar_nazi_germany
+ */
+
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { createRequire } from 'node:module';
+
+const require = createRequire(import.meta.url);
+const puppeteer = require('puppeteer');
+const QRCode = require('qrcode');
+const sharp = require('sharp');
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+const ROOT = path.resolve(__dirname, '..');
+const CHROME_PATH = 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe';
+const DEFAULT_OUT_BASE = 'G:\\My Drive\\HistoryStep Exports\\kdp';
+
+const UNITS = {
+  edexcel_medicine: {
+    unitId: 'edexcel_medicine',
+    slug: 'edexcel-medicine',
+    paperPill: 'EDEXCEL GCSE (9–1) · PAPER 1',
+    shortTitle: 'Medicine Through Time',
+    subtitle: 'c1250–present & The British Sector of the Western Front, 1914–18',
+    pages: 104,
+    spreads: 27,
+    ktSpan: 'KT 1–KT 5',
+    previewDir: path.join(ROOT, 'temp_backups', 'kdp_previews_medicine'),
+    otherPreviewDir: path.join(ROOT, 'temp_backups', 'kdp_previews_weimar'),
+    otherTitle: 'Weimar & Nazi Germany (Paper 3)',
+    otherMeta: '96p · 23 Spreads · 120 Quiz Qs · Unseen Mock',
+    shots: {
+      leftSpread: 'p06_spread01_knowledge.png',
+      rightSpread: 'p07_spread01_blurt.png',
+      whosWho: 'p62_whos_who_1.png',
+      quiz: 'p64_quiz_kt1_1.png',
+      mock: 'p82_practice_secA.png',
+      model: 'p78_models_1.png',
+      cover: 'cover_front.png',
+    },
+    altPrefix: 'Edexcel GCSE History Medicine Through Time 1-Min Knowledge and Blurt Revision Book',
+  },
+  weimar_nazi_germany: {
+    unitId: 'weimar_nazi_germany',
+    slug: 'weimar-nazi-germany',
+    paperPill: 'EDEXCEL GCSE (9–1) · PAPER 3',
+    shortTitle: 'Weimar & Nazi Germany',
+    subtitle: '1918–1939 · Option 31 (1HI0/31) · Updated for 2026+ Exams',
+    pages: 96,
+    spreads: 23,
+    ktSpan: 'KT 1–KT 4',
+    previewDir: path.join(ROOT, 'temp_backups', 'kdp_previews_weimar'),
+    otherPreviewDir: path.join(ROOT, 'temp_backups', 'kdp_previews_medicine'),
+    otherTitle: 'Medicine Through Time (Paper 1)',
+    otherMeta: '104p · 27 Spreads · 120 Quiz Qs · Unseen Mock',
+    shots: {
+      leftSpread: 'p06_spread01_knowledge.png',
+      rightSpread: 'p07_spread01_blurt.png',
+      whosWho: 'p54_whos_who_1.png',
+      quiz: 'p56_quiz_kt1_1.png',
+      mock: 'p75_practice_secB.png',
+      model: 'p73_models_4.png',
+      cover: 'cover_front.png',
+    },
+    altPrefix: 'Edexcel GCSE History Weimar and Nazi Germany 1918-39 1-Min Knowledge and Blurt Revision Book',
+  },
+};
+
+function esc(s) {
+  return String(s ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+}
+
+function qrSvg(url) {
+  const qr = QRCode.create(url, { margin: 0, errorCorrectionLevel: 'M' });
+  const size = qr.modules.size;
+  const data = qr.modules.data;
+  let d = '';
+  for (let r = 0; r < size; r++) {
+    for (let c = 0; c < size; c++) {
+      if (data[r * size + c]) d += `M${c},${r}h1v1h-1z`;
+    }
+  }
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1 -1 ${size + 2} ${size + 2}" shape-rendering="crispEdges"><rect x="-1" y="-1" width="${size + 2}" height="${size + 2}" fill="#ffffff"/><path fill="#000000" d="${d}"/></svg>`;
+}
+
+function fontFacesCss() {
+  const fontsDir = 'file:///c:/Projects/the-history-revision-hub/public/fonts';
+  return `
+    @font-face {
+      font-family: 'Lora';
+      src: url('${fontsDir}/lora-normal-latin-_JOuMwr7Iw.woff2') format('woff2');
+      font-weight: 400 700;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: 'Inter';
+      src: url('${fontsDir}/inter-normal-latin-B_l0c06P.woff2') format('woff2');
+      font-weight: 400 800;
+      font-style: normal;
+    }
+  `;
+}
+
+async function toDataUri(absPath, maxWidth = 900) {
+  if (!fs.existsSync(absPath)) throw new Error(`Missing required asset: ${absPath}`);
+  const buf = await sharp(absPath)
+    .resize({ width: maxWidth, fit: 'inside', withoutEnlargement: true })
+    .png({ compressionLevel: 9 })
+    .toBuffer();
+  return `data:image/png;base64,${buf.toString('base64')}`;
+}
+
+function baseCss() {
+  return `
+    ${fontFacesCss()}
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 970px;
+      height: 600px;
+      overflow: hidden;
+      font-family: 'Inter', -apple-system, sans-serif;
+      background: #faf7f0;
+      color: #0f243e;
+    }
+    .canvas {
+      width: 970px;
+      height: 600px;
+      display: flex;
+      flex-direction: column;
+      background: #faf7f0;
+      position: relative;
+    }
+    .mast {
+      background: #0f243e;
+      color: #ffffff;
+      height: 52px;
+      padding: 0 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 4px solid #d9a441;
+      flex-shrink: 0;
+    }
+    .brand { display: flex; align-items: center; gap: 9px; }
+    .brand img { width: 28px; height: 28px; border-radius: 6px; border: 1px solid rgba(217,164,65,0.6); }
+    .brand-word { font-family: 'Lora', Georgia, serif; font-size: 19px; font-weight: 700; color: #fff; }
+    .brand-word span { color: #d9a441; }
+    .pill {
+      background: #d9a441;
+      color: #0f243e;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      padding: 5px 12px;
+      border-radius: 5px;
+      text-transform: uppercase;
+    }
+  `;
+}
+
+// MODULE 1 (970x600): Facing Spread Showcase (Notes Left · Blurt Right)
+function htmlModule1({ cfg, logoUri, leftUri, rightUri }) {
+  return `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><style>
+    ${baseCss()}
+    .hero { text-align: center; padding: 14px 32px 10px; }
+    .kicker {
+      display: inline-block; background: #0f243e; color: #d9a441;
+      font-size: 10px; font-weight: 800; letter-spacing: 0.1em; padding: 3px 12px;
+      border-radius: 99px; margin-bottom: 6px; text-transform: uppercase;
+    }
+    .hero h1 { font-family: 'Lora', Georgia, serif; font-size: 27px; line-height: 1.12; color: #0f243e; margin-bottom: 4px; }
+    .hero p { font-size: 13px; color: #334155; }
+    .book-stage {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 4px 26px 8px;
+      gap: 20px;
+    }
+    .open-book {
+      display: flex;
+      background: #0f243e;
+      padding: 7px;
+      border-radius: 9px;
+      box-shadow: 0 14px 30px rgba(15,36,62,0.22);
+      position: relative;
+    }
+    .pg-wrap {
+      width: 242px;
+      height: 342px;
+      background: #ffffff;
+      overflow: hidden;
+      position: relative;
+    }
+    .pg-wrap img { width: 100%; height: 100%; object-fit: cover; object-position: top center; display: block; }
+    .spine-shadow {
+      width: 10px;
+      background: linear-gradient(90deg, #cbd5e1 0%, #64748b 50%, #cbd5e1 100%);
+    }
+    .pg-tag {
+      position: absolute; bottom: 8px; left: 50%; transform: translateX(-50%);
+      background: rgba(15,36,62,0.92); color: #d9a441;
+      font-size: 9.5px; font-weight: 800; letter-spacing: 0.08em;
+      padding: 3px 10px; border-radius: 99px; white-space: nowrap;
+      border: 1px solid #d9a441;
+    }
+    .steps { width: 356px; display: flex; flex-direction: column; gap: 11px; }
+    .step {
+      background: #ffffff;
+      border: 1.5px solid #0f243e;
+      border-left: 6px solid #d9a441;
+      border-radius: 9px;
+      padding: 11px 14px;
+      box-shadow: 0 4px 12px rgba(15,36,62,0.06);
+    }
+    .step-h { display: flex; align-items: center; gap: 9px; margin-bottom: 4px; }
+    .snum {
+      width: 22px; height: 22px; border-radius: 50%; background: #0f243e; color: #d9a441;
+      font-size: 12px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+    }
+    .step-h b { font-size: 14px; color: #0f243e; }
+    .step p { font-size: 11.8px; line-height: 1.38; color: #334155; }
+    .foot {
+      background: #0f243e; color: #ffffff; height: 40px; padding: 0 28px;
+      border-top: 3px solid #d9a441;
+      display: flex; align-items: center; justify-content: space-between;
+      font-size: 11.5px; font-weight: 700;
+    }
+    .foot span b { color: #d9a441; }
+  </style></head><body>
+  <div class="canvas">
+    <header class="mast">
+      <div class="brand"><img src="${logoUri}"><div class="brand-word">History<span>Step</span></div></div>
+      <div class="pill">${esc(cfg.paperPill)} &middot; ${esc(cfg.shortTitle)}</div>
+    </header>
+    <div class="hero">
+      <div class="kicker">STOP HIGHLIGHTING &middot; START REMEMBERING</div>
+      <h1>Every Topic Is a Matched 2-Page Facing Blurt Spread</h1>
+      <p>${cfg.spreads} facing spreads inside one calm ${cfg.pages}-page A4 paperback &mdash; clear explained notes on the Left, active recall on the Right.</p>
+    </div>
+    <div class="book-stage">
+      <div class="open-book">
+        <div class="pg-wrap"><img src="${leftUri}"><div class="pg-tag">LEFT PAGE &middot; NOTES + QR AUDIO</div></div>
+        <div class="spine-shadow"></div>
+        <div class="pg-wrap"><img src="${rightUri}"><div class="pg-tag">RIGHT PAGE &middot; 8.5mm BLURT SHEET</div></div>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step-h"><span class="snum">1</span><b>Study or Listen (Left Page)</b></div>
+          <p>3 core pillars, 9 explained facts with bolded dates &amp; names, <b>&rarr;</b> causal links, Verdict, and 2 offline Going Deeper stretch clues.</p>
+        </div>
+        <div class="step">
+          <div class="step-h"><span class="snum">2</span><b>Cover &amp; Blurt From Memory (Right)</b></div>
+          <p>Hide the Left Page and write what you remember on spacious <b>8.5&nbsp;mm ruled lines</b>, then tick your Verdict and write a counter-point.</p>
+        </div>
+        <div class="step">
+          <div class="step-h"><span class="snum">3</span><b>Green-Pen Fix &amp; Track Progress</b></div>
+          <p>Uncover immediately, fix gaps in green pen, note weak terms for your Re-Test List, and tick <b>Blurt &middot; Re-test &middot; Ready</b>.</p>
+        </div>
+      </div>
+    </div>
+    <footer class="foot">
+      <span><b>${cfg.spreads} Facing Spreads</b> &middot; ${cfg.spreads * 9} Explained Facts</span>
+      <span><b>Works 100% Offline</b> With Pen &amp; Paper</span>
+      <span><b>Free Studio Audio QR</b> On Every Spread</span>
+    </footer>
+  </div>
+  </body></html>`;
+}
+
+// MODULE 2 (970x600): Free QR Audio & Interactive Blurt App Showcase
+function htmlModule2({ cfg, logoUri, mobileColorUri }) {
+  const hubUrl = `https://historystep.co.uk/${cfg.slug}/?recap=1`;
+  return `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><style>
+    ${baseCss()}
+    .hero { text-align: center; padding: 11px 30px 6px; }
+    .kicker {
+      display: inline-block; background: #0f243e; color: #d9a441;
+      font-size: 9.5px; font-weight: 800; letter-spacing: 0.1em; padding: 3px 11px;
+      border-radius: 99px; margin-bottom: 5px; text-transform: uppercase;
+    }
+    .hero h1 { font-family: 'Lora', Georgia, serif; font-size: 24px; line-height: 1.12; color: #0f243e; margin-bottom: 2px; }
+    .hero p { font-size: 12px; color: #334155; }
+    .stage {
+      position: relative;
+      width: 924px;
+      height: 416px;
+      margin: 2px auto 0;
+    }
+    .card {
+      position: absolute; width: 274px;
+      background: #ffffff; border: 1.5px solid #0f243e; border-radius: 8px;
+      padding: 9px 12px; box-shadow: 0 4px 12px rgba(15,36,62,0.07); z-index: 2;
+    }
+    .cl { left: 0; border-left: 5px solid #d9a441; }
+    .cr { right: 0; border-right: 5px solid #d9a441; }
+    .ch { display: flex; align-items: center; gap: 7px; margin-bottom: 3px; }
+    .num {
+      width: 20px; height: 20px; border-radius: 50%; background: #0f243e; color: #d9a441;
+      font-size: 11px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+    }
+    .ch b { font-size: 12.2px; color: #0f243e; line-height: 1.15; }
+    .card p { font-size: 10.4px; line-height: 1.32; color: #334155; }
+    .phone {
+      position: absolute; left: 357px; top: 2px; width: 210px; height: 412px;
+      background: #0b1220; border-radius: 24px; padding: 14px 8px 11px;
+      display: flex; flex-direction: column; align-items: center;
+      border: 2px solid #1e293b; box-shadow: 0 14px 28px rgba(15,36,62,0.28); z-index: 1;
+    }
+    .notch { position: absolute; top: 5.5px; width: 48px; height: 5px; border-radius: 99px; background: #334155; }
+    .screen { width: 194px; height: 387px; background: #fff; border-radius: 11px; overflow: hidden; }
+    .screen img { width: 100%; height: 100%; object-fit: cover; object-position: top center; display: block; }
+    .homebar { position: absolute; bottom: 4px; width: 58px; height: 3px; border-radius: 99px; background: #64748b; }
+    .ov { position: absolute; inset: 0; width: 924px; height: 416px; z-index: 4; pointer-events: none; }
+    .foot {
+      margin-top: auto; background: #0f243e; color: #ffffff; height: 50px; padding: 0 28px;
+      border-top: 3px solid #d9a441;
+      display: flex; align-items: center; justify-content: space-between;
+    }
+    .fl { display: flex; align-items: center; gap: 11px; }
+    .fqr { width: 38px; height: 38px; background: #fff; padding: 2px; border-radius: 4px; border: 1.5px solid #d9a441; flex-shrink: 0; }
+    .fqr svg { width: 100%; height: 100%; display: block; }
+    .ft b { display: block; font-size: 12.2px; color: #d9a441; }
+    .ft span { font-size: 10.4px; color: #e2e8f0; }
+    .fr { font-size: 11px; font-weight: 800; color: #d9a441; letter-spacing: 0.04em; text-align: right; }
+  </style></head><body>
+  <div class="canvas">
+    <header class="mast">
+      <div class="brand"><img src="${logoUri}"><div class="brand-word">History<span>Step</span></div></div>
+      <div class="pill">FREE STUDIO AUDIO &middot; ZERO LOGINS</div>
+    </header>
+    <div class="hero">
+      <div class="kicker">WHAT MAKES THIS BOOK DIFFERENT FROM EVERY OTHER REVISION GUIDE</div>
+      <h1>Scan Any Page for 1-Min British Studio Audio &amp; Interactive Blurt</h1>
+      <p>Point a phone camera at any Left Page QR code &mdash; zero apps to install, zero accounts, zero subscriptions:</p>
+    </div>
+    <div class="stage">
+      <div class="card cl" style="top: 8px;">
+        <div class="ch"><span class="num">1</span><b>Jump to Any Topic Instantly</b></div>
+        <p>Switch spreads via the dropdown or filter by <b>${esc(cfg.ktSpan)}</b> in one tap.</p>
+      </div>
+      <div class="card cl" style="top: 148px;">
+        <div class="ch"><span class="num">2</span><b>Synced With Every Spread</b></div>
+        <p>All 3 pillars, dates, <b>&rarr;</b> links &amp; Verdict highlight in time with the narrator.</p>
+      </div>
+      <div class="card cl" style="top: 292px;">
+        <div class="ch"><span class="num">3</span><b>1-Min Audio &amp; Speed Control</b></div>
+        <p>Tap <b>Play</b> and pick <b>0.9&times;&ndash;1.25&times;</b> speed &mdash; ideal on the bus or before bed.</p>
+      </div>
+
+      <div class="phone">
+        <div class="notch"></div>
+        <div class="screen"><img src="${mobileColorUri}"></div>
+        <div class="homebar"></div>
+      </div>
+
+      <div class="card cr" style="top: 8px;">
+        <div class="ch"><span class="num">4</span><b>Auto-Next &amp; 2-Min Story</b></div>
+        <p>Leave <b>Auto-Next ON</b> for hands-free listening, or tap <b>2-Min Story</b> for the full story.</p>
+      </div>
+      <div class="card cr" style="top: 148px;">
+        <div class="ch"><span class="num">5</span><b>Live Captions &amp; Stretch</b></div>
+        <p>Follow synced captions word-for-word, or scroll for extra <b>Going Deeper</b> Grade 7&ndash;9 clues.</p>
+      </div>
+      <div class="card cr" style="top: 292px;">
+        <div class="ch"><span class="num">6</span><b>Interactive Blurt Mode</b></div>
+        <p>Tap <b>Blurt</b> to hide key facts on screen and recall aloud anywhere &mdash; tap to reveal!</p>
+      </div>
+
+      <svg class="ov" viewBox="0 0 924 416" xmlns="http://www.w3.org/2000/svg">
+        <!-- 1: screen x=365..559 (w=194), y=16..403 (h=387); yPct=11% -> 58.6 -->
+        <line x1="274" y1="59" x2="364" y2="59" stroke="#fff" stroke-width="5.5" stroke-linecap="round"/>
+        <line x1="274" y1="59" x2="364" y2="59" stroke="#0f243e" stroke-width="2.4" stroke-linecap="round"/>
+        <polygon points="373,59 360,52 360,66" fill="#d9a441" stroke="#0f243e" stroke-width="1.8" stroke-linejoin="round"/>
+
+        <!-- 2: yPct=49% -> 205 -->
+        <line x1="274" y1="205" x2="368" y2="205" stroke="#fff" stroke-width="5.5" stroke-linecap="round"/>
+        <line x1="274" y1="205" x2="368" y2="205" stroke="#0f243e" stroke-width="2.4" stroke-linecap="round"/>
+        <polygon points="377,205 364,198 364,212" fill="#d9a441" stroke="#0f243e" stroke-width="1.8" stroke-linejoin="round"/>
+
+        <!-- 3: Play button yPct=94% -> 379, x=380 -->
+        <polyline points="274,348 318,348 318,379 378,379" fill="none" stroke="#fff" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+        <polyline points="274,348 318,348 318,379 378,379" fill="none" stroke="#0f243e" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="387,379 374,372 374,386" fill="#d9a441" stroke="#0f243e" stroke-width="1.8" stroke-linejoin="round"/>
+
+        <!-- 4: 2-Min Story yPct=6.8% -> 42.3 -->
+        <line x1="650" y1="42" x2="549" y2="42" stroke="#fff" stroke-width="5.5" stroke-linecap="round"/>
+        <line x1="650" y1="42" x2="549" y2="42" stroke="#0f243e" stroke-width="2.4" stroke-linecap="round"/>
+        <polygon points="541,42 554,35 554,49" fill="#d9a441" stroke="#0f243e" stroke-width="1.8" stroke-linejoin="round"/>
+
+        <!-- 5: Live Captions yPct=87% -> 352 -->
+        <polyline points="650,205 606,205 606,352 558,352" fill="none" stroke="#fff" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+        <polyline points="650,205 606,205 606,352 558,352" fill="none" stroke="#0f243e" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="550,352 563,345 563,359" fill="#d9a441" stroke="#0f243e" stroke-width="1.8" stroke-linejoin="round"/>
+
+        <!-- 6: Blurt button route below CC pointing UP cleanly beneath Blurt -->
+        <polyline points="650,358 606,358 606,399 459,399 459,393" fill="none" stroke="#fff" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+        <polyline points="650,358 606,358 606,399 459,399 459,393" fill="none" stroke="#0f243e" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+        <polygon points="459,385 452,396 466,396" fill="#d9a441" stroke="#0f243e" stroke-width="1.8" stroke-linejoin="round"/>
+      </svg>
+    </div>
+    <footer class="foot">
+      <div class="fl">
+        <div class="fqr">${qrSvg(hubUrl)}</div>
+        <div class="ft">
+          <b>Zero Logins &middot; Zero Ads &middot; Works 100% Offline Too</b>
+          <span>Also unlocks 2-Min Stories, extra quizzes &amp; instant Mock Review feedback free at historystep.co.uk.</span>
+        </div>
+      </div>
+      <div class="fr">100% MUSEUM ARCHIVES<br>ZERO AI ARTWORK</div>
+    </footer>
+  </div>
+  </body></html>`;
+}
+
+// MODULE 3 (970x600): Inside the Exam Toolkit (4 Real Interior Page Snapshots)
+function htmlModule3({ cfg, logoUri, quizUri, whosWhoUri, mockUri, modelUri }) {
+  const cards = [
+    { img: quizUri, tag: '120 QUICK-FIRE Qs + KEY', title: 'Tiered Retrieval Quizzes', sub: '1-line & 2-line recall across every Key Topic + Mixed-Topic Challenges + full Answer Key.' },
+    { img: whosWhoUri, tag: '20 FIGURES + 15 DATES', title: 'Who’s Who & Anchor Dates', sub: 'Exact names, dates, breakthroughs & examiner takeaways built to cover and self-test.' },
+    { img: mockUri, tag: '52 MARKS + 8 WRITING PAGES', title: 'Full Unseen Practice Paper', sub: 'Authentic 2026+ exam paper with genuine museum sources + 8 pre-labelled ruled exam pages.' },
+    { img: modelUri, tag: 'LEVEL 4 / GRADE 9 MODELS', title: 'Annotated Worked Answers', sub: 'Calibrated top-band answers showing WHY they score, traps to avoid & live Feedback QR.' },
+  ];
+  return `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><style>
+    ${baseCss()}
+    .hero { text-align: center; padding: 14px 30px 10px; }
+    .hero h1 { font-family: 'Lora', Georgia, serif; font-size: 26px; line-height: 1.12; color: #0f243e; margin-bottom: 4px; }
+    .hero p { font-size: 12.8px; color: #334155; }
+    .grid {
+      flex: 1;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      padding: 6px 26px 14px;
+    }
+    .pcard {
+      background: #ffffff;
+      border: 1.5px solid #0f243e;
+      border-top: 4px solid #d9a441;
+      border-radius: 9px;
+      padding: 9px;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 6px 16px rgba(15,36,62,0.08);
+    }
+    .shot {
+      height: 282px;
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      overflow: hidden;
+      background: #f8fafc;
+      margin-bottom: 9px;
+    }
+    .shot img { width: 100%; height: 100%; object-fit: cover; object-position: top center; display: block; }
+    .tag {
+      display: inline-block; align-self: flex-start;
+      background: #0f243e; color: #d9a441;
+      font-size: 8.5px; font-weight: 800; letter-spacing: 0.06em;
+      padding: 2.5px 7px; border-radius: 4px; margin-bottom: 5px;
+    }
+    .pcard h3 { font-family: 'Lora', Georgia, serif; font-size: 13.5px; color: #0f243e; margin-bottom: 3px; line-height: 1.15; }
+    .pcard p { font-size: 10.3px; line-height: 1.32; color: #334155; }
+    .foot {
+      background: #0f243e; color: #ffffff; height: 38px; padding: 0 28px;
+      border-top: 3px solid #d9a441;
+      display: flex; align-items: center; justify-content: space-between;
+      font-size: 11.5px; font-weight: 700;
+    }
+    .foot b { color: #d9a441; }
+  </style></head><body>
+  <div class="canvas">
+    <header class="mast">
+      <div class="brand"><img src="${logoUri}"><div class="brand-word">History<span>Step</span></div></div>
+      <div class="pill">REAL INTERIOR PAGES &middot; ${cfg.pages} PAGES (A4)</div>
+    </header>
+    <div class="hero">
+      <h1>More Than Notes: Quizzes, Who’s Who, Unseen Mock &amp; Grade 9 Models</h1>
+      <p>Everything needed for ${esc(cfg.shortTitle)} (${esc(cfg.ktSpan)}) inside one structured, non-overwhelming workbook:</p>
+    </div>
+    <div class="grid">
+      ${cards
+        .map(
+          (c) => `
+      <div class="pcard">
+        <div class="shot"><img src="${c.img}"></div>
+        <span class="tag">${c.tag}</span>
+        <h3>${c.title}</h3>
+        <p>${c.sub}</p>
+      </div>`,
+        )
+        .join('')}
+    </div>
+    <footer class="foot">
+      <span>Aligned to <b>Pearson Edexcel GCSE (9–1) 2026+</b></span>
+      <span>Includes <b>Blurt &middot; Re-test &middot; Ready</b> Mastery Tracker &amp; 25-Row Re-Test List</span>
+    </footer>
+  </div>
+  </body></html>`;
+}
+
+// MODULE 4 (970x600): Why HistoryStep + Complete Edexcel Series
+function htmlModule4({ cfg, logoUri, coverUri, otherCoverUri }) {
+  const rows = [
+    ['Matched 2-page Notes Left / Blank Blurt Right spreads', true, false],
+    ['Free 1-Min British Studio Audio QR on every topic (zero logins)', true, false],
+    ['Interactive mobile Hide & Blurt mode + live captions', true, false],
+    ['120 tiered Quick-Fire Quiz questions + complete Answer Key', true, 'Partial'],
+    ['Full Unseen Practice Paper + 8 ruled exam writing pages', true, 'Sold separately'],
+    ['Annotated Level 4 / Grade 9 models + instant Mock Feedback QR', true, false],
+    ['100% genuine museum archives (zero AI-generated artwork)', true, 'Varies'],
+  ];
+  return `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><style>
+    ${baseCss()}
+    .body {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 1.48fr 1fr;
+      gap: 20px;
+      padding: 18px 26px 16px;
+      align-items: stretch;
+    }
+    .col-left, .col-right {
+      background: #ffffff;
+      border: 1.5px solid #0f243e;
+      border-top: 5px solid #d9a441;
+      border-radius: 10px;
+      padding: 16px 18px;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 6px 16px rgba(15,36,62,0.07);
+    }
+    h2 { font-family: 'Lora', Georgia, serif; font-size: 20px; color: #0f243e; margin-bottom: 4px; line-height: 1.15; }
+    .sub { font-size: 11.5px; color: #475569; margin-bottom: 12px; }
+    table { width: 100%; border-collapse: collapse; flex: 1; }
+    th {
+      font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em;
+      padding: 8px 6px; border-bottom: 2px solid #0f243e; text-align: left;
+      background: #f8fafc; color: #0f243e;
+    }
+    th.c, td.c { text-align: center; width: 92px; }
+    td {
+      font-size: 11.4px; line-height: 1.28; padding: 9px 6px;
+      border-bottom: 1px solid #e2e8f0; color: #1e293b; vertical-align: middle;
+    }
+    tr:last-child td { border-bottom: none; }
+    td.hs-col { background: #fdfaf2; font-weight: 800; color: #0f243e; }
+    .chk-yes {
+      display: inline-flex; align-items: center; justify-content: center;
+      width: 22px; height: 22px; border-radius: 50%;
+      background: #0f243e; color: #d9a441; font-size: 13px; font-weight: 800;
+    }
+    .chk-no { color: #94a3b8; font-weight: 700; font-size: 14px; }
+    .chk-txt { font-size: 9.8px; color: #64748b; font-weight: 600; }
+
+    .series-covers {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 14px;
+      margin: 4px 0 12px;
+    }
+    .scard { text-align: center; }
+    .simg {
+      height: 228px; border: 1.5px solid #0f243e; border-radius: 5px;
+      overflow: hidden; box-shadow: 0 8px 18px rgba(15,36,62,0.18);
+      margin-bottom: 7px; background: #fff;
+    }
+    .simg img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .scard b { display: block; font-size: 11.5px; color: #0f243e; line-height: 1.2; }
+    .scard span { display: block; font-size: 9.8px; color: #475569; margin-top: 2px; }
+    .series-note {
+      margin-top: auto;
+      background: #0f243e; color: #ffffff;
+      border-radius: 7px; padding: 10px 12px;
+      border-left: 4px solid #d9a441;
+      font-size: 11px; line-height: 1.38;
+    }
+    .series-note b { color: #d9a441; }
+    .foot {
+      background: #0f243e; color: #ffffff; height: 38px; padding: 0 28px;
+      border-top: 3px solid #d9a441;
+      display: flex; align-items: center; justify-content: space-between;
+      font-size: 11px; color: #cbd5e1;
+    }
+    .foot b { color: #d9a441; }
+  </style></head><body>
+  <div class="canvas">
+    <header class="mast">
+      <div class="brand"><img src="${logoUri}"><div class="brand-word">History<span>Step</span></div></div>
+      <div class="pill">THE COMPLETE GCSE REVISION SERIES</div>
+    </header>
+    <div class="body">
+      <div class="col-left">
+        <h2>Why Students &amp; Parents Choose HistoryStep</h2>
+        <div class="sub">Active recall + audio + exam practice in one book — instead of buying 3 separate guides.</div>
+        <table>
+          <thead>
+            <tr><th>Revision Feature</th><th class="c">HistoryStep</th><th class="c">Typical Guide</th></tr>
+          </thead>
+          <tbody>
+            ${rows
+              .map(
+                ([label, hs, typ]) => `
+              <tr>
+                <td>${label}</td>
+                <td class="c hs-col"><span class="chk-yes">&#x2713;</span></td>
+                <td class="c">${typ === false ? '<span class="chk-no">&times;</span>' : `<span class="chk-txt">${typ}</span>`}</td>
+              </tr>`,
+              )
+              .join('')}
+          </tbody>
+        </table>
+      </div>
+      <div class="col-right">
+        <h2>Collect Your Edexcel Papers</h2>
+        <div class="sub">Matched A4 design, Blurt spreads &amp; free audio across your GCSE History course:</div>
+        <div class="series-covers">
+          <div class="scard">
+            <div class="simg"><img src="${coverUri}"></div>
+            <b>${esc(cfg.shortTitle)}</b>
+            <span>${cfg.pages}p &middot; ${cfg.spreads} Spreads &middot; This Book</span>
+          </div>
+          <div class="scard">
+            <div class="simg"><img src="${otherCoverUri}"></div>
+            <b>${esc(cfg.otherTitle)}</b>
+            <span>${esc(cfg.otherMeta)}</span>
+          </div>
+        </div>
+        <div class="series-note">
+          <b>Expanding Across All Edexcel Units:</b> Conflict in the Middle East, Early Elizabethan England, Superpower Relations &amp; the Cold War, and Crime &amp; Punishment joining the series.
+        </div>
+      </div>
+    </div>
+    <footer class="foot">
+      <span>Independent study guide aligned to <b>Pearson Edexcel GCSE (9–1) History</b> (not endorsed by Pearson/Edexcel).</span>
+      <span><b>historystep.co.uk</b></span>
+    </footer>
+  </div>
+  </body></html>`;
+}
+
+async function buildUnitAPlus(unitId) {
+  const cfg = UNITS[unitId];
+  if (!cfg) throw new Error(`Unsupported unit: ${unitId}`);
+
+  const outDir = path.join(DEFAULT_OUT_BASE, unitId, 'a_plus');
+  const localDir = path.join(ROOT, 'temp_backups', `kdp_aplus_${unitId}`);
+  fs.mkdirSync(outDir, { recursive: true });
+  fs.mkdirSync(localDir, { recursive: true });
+
+  const logoUri = `data:image/svg+xml;base64,${fs.readFileSync(path.join(ROOT, 'public', 'icon-512.svg')).toString('base64')}`;
+  const mobileColorUri = await toDataUri(path.join(ROOT, 'scripts', 'assets', 'kdp', `mobile_recap_${unitId}.png`), 700);
+  const leftUri = await toDataUri(path.join(cfg.previewDir, cfg.shots.leftSpread), 700);
+  const rightUri = await toDataUri(path.join(cfg.previewDir, cfg.shots.rightSpread), 700);
+  const whosWhoUri = await toDataUri(path.join(cfg.previewDir, cfg.shots.whosWho), 600);
+  const quizUri = await toDataUri(path.join(cfg.previewDir, cfg.shots.quiz), 600);
+  const mockUri = await toDataUri(path.join(cfg.previewDir, cfg.shots.mock), 600);
+  const modelUri = await toDataUri(path.join(cfg.previewDir, cfg.shots.model), 600);
+  const coverUri = await toDataUri(path.join(cfg.previewDir, cfg.shots.cover), 600);
+  const otherCoverUri = await toDataUri(path.join(cfg.otherPreviewDir, 'cover_front.png'), 600);
+
+  const modules = [
+    { file: '01_aplus_facing_spread_970x600.png', html: htmlModule1({ cfg, logoUri, leftUri, rightUri }) },
+    { file: '02_aplus_qr_audio_app_970x600.png', html: htmlModule2({ cfg, logoUri, mobileColorUri }) },
+    { file: '03_aplus_inside_pages_970x600.png', html: htmlModule3({ cfg, logoUri, quizUri, whosWhoUri, mockUri, modelUri }) },
+    { file: '04_aplus_comparison_series_970x600.png', html: htmlModule4({ cfg, logoUri, coverUri, otherCoverUri }) },
+  ];
+
+  const browser = await puppeteer.launch({
+    headless: true,
+    executablePath: CHROME_PATH,
+    args: ['--no-sandbox', '--disable-setuid-sandbox'],
+  });
+
+  const renderedBuffers = [];
+  try {
+    const page = await browser.newPage();
+    await page.setViewport({ width: 970, height: 600, deviceScaleFactor: 2 });
+    for (const m of modules) {
+      const htmlPath = path.join(localDir, m.file.replace('.png', '.html'));
+      fs.writeFileSync(htmlPath, m.html, 'utf8');
+      await page.goto(`file:///${htmlPath.replace(/\\/g, '/')}`, { waitUntil: 'networkidle0' });
+      await page.evaluate(() => document.fonts.ready);
+      const raw = await page.screenshot({ fullPage: false });
+      // Resize to exact Amazon KDP A+ 970x600 crisp PNG
+      const exact = await sharp(raw).resize(970, 600, { kernel: sharp.kernel.lanczos3 }).png({ compressionLevel: 9 }).toBuffer();
+      fs.writeFileSync(path.join(localDir, m.file), exact);
+      fs.writeFileSync(path.join(outDir, m.file), exact);
+      renderedBuffers.push(exact);
+      console.log(`[A+] Wrote ${m.file} (970x600, ${(exact.length / 1024).toFixed(0)} KB)`);
+    }
+    await page.close();
+  } finally {
+    await browser.close();
+  }
+
+  // Stitch a realistic Amazon "From the Publisher" vertical preview mockup (970px wide)
+  const gap = 24;
+  const headerH = 54;
+  const totalH = headerH + renderedBuffers.length * 600 + (renderedBuffers.length - 1) * gap + 24;
+  const headerSvg = Buffer.from(
+    `<svg width="970" height="${headerH}" xmlns="http://www.w3.org/2000/svg">
+      <rect width="970" height="${headerH}" fill="#ffffff"/>
+      <text x="16" y="34" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#0f1111">From the Publisher</text>
+      <line x1="0" y1="${headerH - 1}" x2="970" y2="${headerH - 1}" stroke="#e7e7e7" stroke-width="1"/>
+    </svg>`,
+  );
+  const composites = [{ input: headerSvg, left: 0, top: 0 }];
+  renderedBuffers.forEach((buf, idx) => {
+    composites.push({ input: buf, left: 0, top: headerH + 12 + idx * (600 + gap) });
+  });
+  const stitched = await sharp({
+    create: { width: 970, height: totalH, channels: 4, background: { r: 255, g: 255, b: 255, alpha: 1 } },
+  })
+    .composite(composites)
+    .png({ compressionLevel: 9 })
+    .toBuffer();
+
+  fs.writeFileSync(path.join(localDir, 'amazon_aplus_full_preview.png'), stitched);
+  fs.writeFileSync(path.join(outDir, 'amazon_aplus_full_preview.png'), stitched);
+
+  // Write ready-to-paste Amazon KDP A+ Upload Guide + SEO Image Keywords
+  const guide = `# Amazon KDP A+ Content Upload Guide — ${cfg.shortTitle}
+
+> **Ready-to-upload files in this folder:** 4 exact \`970 × 600 px\` PNG modules (zero cropping, zero rejection).
+> **Where to upload in KDP:** Log into KDP → **Marketing** tab → **A+ Content** → **Manage A+ Content** → **Start creating A+ Content** (select **Amazon.co.uk**).
+
+---
+
+## Step-by-Step Upload (Takes 3 Minutes Once Your Book Goes Live)
+
+Click **Add Module** → choose **Standard Image Header With Text** (uses \`970 × 600 px\` image; leave the optional text boxes blank because all typography is already crisply designed inside each graphic!) **four times** in this exact order:
+
+| Slot | Upload File | Exact Image Keywords (Alt-Text, max 100 chars) |
+| :---: | :--- | :--- |
+| **Module 1** | \`01_aplus_facing_spread_970x600.png\` | \`${cfg.altPrefix} facing notes and blank blurt spread\` |
+| **Module 2** | \`02_aplus_qr_audio_app_970x600.png\` | \`Free QR 1-minute British Studio audio and interactive Hide and Blurt app\` |
+| **Module 3** | \`03_aplus_inside_pages_970x600.png\` | \`120 GCSE History quiz questions, Who's Who, unseen mock paper and Grade 9 models\` |
+| **Module 4** | \`04_aplus_comparison_series_970x600.png\` | \`HistoryStep GCSE Edexcel History revision series comparison chart\` |
+
+1. Click **Next: Apply ASINs** → paste your book's **ASIN** (shown on your KDP Bookshelf as soon as it changes from *In review* to *Live*).
+2. Click **Next: Review & Submit** → **Submit for approval** (Amazon normally approves A+ Content within 2–5 working days).
+3. Bonus: You can also drop these exact 4 PNGs straight into **Facebook, Instagram Carousel, and YouTube Community** posts!
+`;
+  fs.writeFileSync(path.join(outDir, 'A_PLUS_UPLOAD_GUIDE.md'), guide, 'utf8');
+  console.log(`[A+] ✅ Complete pack exported to ${outDir}`);
+}
+
+const argUnit = process.argv.find((a) => a.startsWith('--unit='))?.split('=')[1];
+if (argUnit) {
+  await buildUnitAPlus(argUnit);
+} else {
+  await buildUnitAPlus('edexcel_medicine');
+  await buildUnitAPlus('weimar_nazi_germany');
+}

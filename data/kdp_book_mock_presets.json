@@ -214,5 +214,195 @@
         }
       ]
     }
+  ],
+  "gcse_cold_war": [
+    {
+      "id": "kdp_book_unseen_1",
+      "title": "HistoryStep Revision Book: Unseen Practice Paper 2A (p. 60)",
+      "bookPages": "p. 60",
+      "selfMarkPage": "p. 73",
+      "questions": [
+        {
+          "slotId": "p2p_q1a",
+          "slotGroup": "p2p_q1",
+          "stem": "Explain one consequence of the Potsdam Conference (1945).",
+          "lockedLessonId": "lesson_1"
+        },
+        {
+          "slotId": "p2p_q1b",
+          "slotGroup": "p2p_q1",
+          "stem": "Explain one consequence of the Soviet invasion of Afghanistan (1979).",
+          "lockedLessonId": "lesson_10"
+        },
+        {
+          "slotId": "p2p_q2",
+          "slotGroup": "p2p_q2",
+          "stem": "Write a narrative account analysing the key events of the Hungarian Uprising in 1956.",
+          "stimulusHint": "Imre Nagy reforms Khrushchev response Rakosi Secret Speech Operation Whirlwind Warsaw Pact Kadar",
+          "lockedKtId": "key-topic-1",
+          "lockedLessonIds": ["lesson_4"]
+        },
+        {
+          "slotId": "p2p_q3",
+          "slotGroup": "p2p_q3",
+          "stem": "Explain the importance of the Marshall Plan (1947) for the development of the Cold War.",
+          "lockedKtId": "key-topic-1",
+          "lockedLessonIds": ["lesson_2"]
+        },
+        {
+          "slotId": "p2p_q3",
+          "slotGroup": "p2p_q3",
+          "stem": "Explain the importance of the Brezhnev Doctrine (1968) for Soviet control of Eastern Europe.",
+          "lockedKtId": "key-topic-2",
+          "lockedLessonIds": ["lesson_8"]
+        },
+        {
+          "slotId": "p2p_q3",
+          "slotGroup": "p2p_q3",
+          "stem": "Explain the importance of the Strategic Defence Initiative (SDI, 1983) for the end of the Cold War.",
+          "lockedKtId": "key-topic-3",
+          "lockedLessonIds": ["lesson_10", "lesson_11"]
+        }
+      ]
+    },
+    {
+      "id": "kdp_book_unseen_2",
+      "title": "HistoryStep Revision Book: Unseen Practice Paper 2B (p. 74)",
+      "bookPages": "p. 74",
+      "selfMarkPage": "p. 87",
+      "questions": [
+        {
+          "slotId": "p2p_q1a",
+          "slotGroup": "p2p_q1",
+          "stem": "Explain one consequence of the Long and Novikov telegrams (1946).",
+          "lockedLessonId": "lesson_2"
+        },
+        {
+          "slotId": "p2p_q1b",
+          "slotGroup": "p2p_q1",
+          "stem": "Explain one consequence of the Helsinki Accords (1975).",
+          "lockedLessonId": "lesson_9"
+        },
+        {
+          "slotId": "p2p_q2",
+          "slotGroup": "p2p_q2",
+          "stem": "Write a narrative account analysing the key events in the collapse of Soviet control in Eastern Europe and the Soviet Union, 1989–91.",
+          "stimulusHint": "Fall of the Berlin Wall November 1989 August 1991 coup Sinatra Doctrine Solidarity Velvet Revolution German reunification Warsaw Pact Yeltsin CIS",
+          "lockedKtId": "key-topic-3",
+          "lockedLessonIds": ["lesson_12"]
+        },
+        {
+          "slotId": "p2p_q3",
+          "slotGroup": "p2p_q3",
+          "stem": "Explain the importance of the formation of NATO (1949) for the development of the Cold War.",
+          "lockedKtId": "key-topic-1",
+          "lockedLessonIds": ["lesson_3"]
+        },
+        {
+          "slotId": "p2p_q3",
+          "slotGroup": "p2p_q3",
+          "stem": "Explain the importance of the Prague Spring (1968) for relations between the Soviet Union and Eastern Europe.",
+          "lockedKtId": "key-topic-2",
+          "lockedLessonIds": ["lesson_7", "lesson_8"]
+        },
+        {
+          "slotId": "p2p_q3",
+          "slotGroup": "p2p_q3",
+          "stem": "Explain the importance of the Reagan–Gorbachev summit meetings (1985–88) for reducing superpower tensions.",
+          "lockedKtId": "key-topic-3",
+          "lockedLessonIds": ["lesson_11"]
+        }
+      ]
+    }
+  ],
+  "eee": [
+    {
+      "id": "kdp_book_unseen_1",
+      "title": "HistoryStep Revision Book: Unseen Practice Paper 2B — Mock 1 (p. 60)",
+      "bookPages": "p. 60",
+      "selfMarkPage": "p. 73",
+      "questions": [
+        {
+          "slotId": "p2b_q1a",
+          "slotGroup": "p2b_q1",
+          "stem": "Describe one feature of Elizabethan government in 1558.",
+          "lockedLessonId": "lesson_1_1"
+        },
+        {
+          "slotId": "p2b_q1b",
+          "slotGroup": "p2b_q1",
+          "stem": "Describe one feature of Walsingham’s use of spies.",
+          "lockedLessonId": "lesson_2_1"
+        },
+        {
+          "slotId": "p2b_q2",
+          "slotGroup": "p2b_q2",
+          "stem": "Explain why Catholic plots against Elizabeth increased in danger in the years 1569–86.",
+          "stimulusHint": "The Papal Bull of 1570 Ridolfi Throckmorton Babington Plot 1586 Mary Queen of Scots",
+          "lockedKtId": "key-topic-2",
+          "lockedLessonIds": ["lesson_2_1"]
+        },
+        {
+          "slotId": "p2b_q34",
+          "slotGroup": "p2b_q34",
+          "stem": "‘Financial weaknesses were the main problem Elizabeth faced on becoming queen in 1558.’ How far do you agree? Explain your answer.",
+          "stimulusHint": "300000 Crown debt French threat Scotland Auld Alliance Calais legitimacy gender",
+          "lockedKtId": "key-topic-1",
+          "lockedLessonIds": ["lesson_1_1"]
+        },
+        {
+          "slotId": "p2b_q34",
+          "slotGroup": "p2b_q34",
+          "stem": "‘Population growth was the main reason why poverty and vagabondage increased in England in the years 1558–88.’ How far do you agree? Explain your answer.",
+          "stimulusHint": "Rising bread prices Enclosure sheep farming bad harvests Antwerp cloth trade 1572 1576",
+          "lockedKtId": "key-topic-3",
+          "lockedLessonIds": ["lesson_3_2"]
+        }
+      ]
+    },
+    {
+      "id": "kdp_book_unseen_2",
+      "title": "HistoryStep Revision Book: Unseen Practice Paper 2B — Mock 2 (p. 74)",
+      "bookPages": "p. 74",
+      "selfMarkPage": "p. 87",
+      "questions": [
+        {
+          "slotId": "p2b_q1a",
+          "slotGroup": "p2b_q1",
+          "stem": "Describe one feature of the Revolt of the Northern Earls (1569–70).",
+          "lockedLessonId": "lesson_2_1"
+        },
+        {
+          "slotId": "p2b_q1b",
+          "slotGroup": "p2b_q1",
+          "stem": "Describe one feature of new technology on ships and sailing in the years 1558–88.",
+          "lockedLessonId": "lesson_3_3"
+        },
+        {
+          "slotId": "p2b_q2",
+          "slotGroup": "p2b_q2",
+          "stem": "Explain why relations between England and Spain deteriorated in the years 1569–85.",
+          "stimulusHint": "Sir Francis Drake privateering Spanish Netherlands Antwerp Sea Beggars Portugal 1580 Mendoza",
+          "lockedKtId": "key-topic-2",
+          "lockedLessonIds": ["lesson_2_2"]
+        },
+        {
+          "slotId": "p2b_q34",
+          "slotGroup": "p2b_q34",
+          "stem": "‘The Treaty of Nonsuch (1585) was the main reason why open war broke out between England and Spain by 1588.’ How far do you agree? Explain your answer.",
+          "stimulusHint": "Robert Dudley Netherlands Cadiz 1587 Mary Queen of Scots execution 1587",
+          "lockedKtId": "key-topic-2",
+          "lockedLessonIds": ["lesson_2_3", "lesson_2_1"]
+        },
+        {
+          "slotId": "p2b_q34",
+          "slotGroup": "p2b_q34",
+          "stem": "‘Education and leisure changed significantly for most people in early Elizabethan England, 1558–88.’ How far do you agree? Explain your answer.",
+          "stimulusHint": "Grammar schools Purpose-built London theatres The Theatre 1576 literacy rural labourers women",
+          "lockedKtId": "key-topic-3",
+          "lockedLessonIds": ["lesson_3_1"]
+        }
+      ]
+    }
   ]
 }
