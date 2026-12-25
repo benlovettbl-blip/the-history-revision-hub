@@ -1,0 +1,594 @@
+{
+  "unit_id": "warfare_british_society",
+  "board": "edexcel_1hi0",
+  "option_code": "1HI0/12",
+  "unit_title": "Warfare and British society, c1250–present and London and the Second World War, 1939–45",
+  "spec_boundary": "c1250–present",
+  "mocks": [
+    {
+      "id": "warfare_british_society_mock_1",
+      "wave": "1a",
+      "title": "Hub Summative Mock Paper 1: London 1939–40 Shelters & Docks, Falkirk/Agincourt & Weapons vs Reform",
+      "paper_html": "public/units/warfare_british_society/warfare_british_society_mock_1_paper.html",
+      "ms_html": "public/units/warfare_british_society/warfare_british_society_mock_1_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/warfare_british_society/warfare_british_society_mock_1_markscheme.pdf",
+      "total_marks": 52,
+      "spag_marks": 4,
+      "time_label": "1 hour 20 minutes",
+      "marking_overview": "Total is 52 marks (48 content + 4 SPaG on Q5 or Q6). Section A covers London and the Second World War, 1939–45 (16 marks). Section B covers Warfare and British society, c1250–present (36 marks). Mark Q1(a) and Q1(b) independently. Do not compare Sources A and B in Q2(a).",
+      "sections": [
+        {
+          "heading": "Section A: London and the Second World War, 1939–45 (16 Marks)",
+          "sources_reference": [
+            {
+              "label": "Source A",
+              "provenance": "Logbook of an Auxiliary Fire Service officer, Surrey Commercial Docks, Bermondsey, Black Saturday, 7 September 1940.",
+              "excerpt": "At five o’clock three hundred German bombers roared straight up the sunlit Thames bends, tipping high-explosive bombs and magnesium incendiaries over stacked Baltic pine, rubber warehouses, and sugar stores. Heat cracked our hose brass while blazing oil poured off barges into the river, turning the whole East End skyline crimson so night crews steered simply by following the glare from twenty miles outside London."
+            },
+            {
+              "label": "Source B",
+              "provenance": "Stepney resident’s diary describing Tube station platform nights, second week of September 1940.",
+              "excerpt": "Ministers insisted deep Tube platforms must stay clear for trains, yet after three sleepless nights watching street bricks crumble we queued with rolled blankets at Liverpool Street station, bought a 1½d penny platform ticket at the barrier, and refused to climb back up until dawn—laying our children side by side beside the live rail while trains still brushed past."
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "1a",
+              "q_label": "Question 1(a) — Key Feature",
+              "rubric_key": "edexcel_1hi0.p1_q1_feature_2m",
+              "stem": "Describe one feature of the evacuation of London children in September 1939.",
+              "indicative_content": [
+                "Operation Pied Piper moved roughly 600,000 London schoolchildren and mothers away swiftly.",
+                "Children wore cardboard name labels and carried gas-mask boxes at mainline railway stations.",
+                "Special trains carried evacuees to rural reception villages across southern and western England.",
+                "Nearly half drifted back to London during the quiet Phoney War winter of 1939–40."
+              ],
+              "wagoll_paragraphs": [
+                "One feature was Operation Pied Piper’s swift rail evacuation of roughly 600,000 London children and mothers in September 1939. Wearing name labels and carrying gas-mask boxes, evacuees travelled to rural villages, though many returned during the quiet winter."
+              ]
+            },
+            {
+              "q_id": "1b",
+              "q_label": "Question 1(b) — Key Feature",
+              "rubric_key": "edexcel_1hi0.p1_q1_feature_2m",
+              "stem": "Describe one feature of Anderson shelters provided for London households before the Blitz.",
+              "indicative_content": [
+                "Built from six curved corrugated-steel sheets bolted over a shallow back-garden trench.",
+                "Covered with piled earth to absorb bomb blast shockwaves and flying shrapnel splinters.",
+                "Issued free to low-income households without needing deep underground concrete works.",
+                "Flooded regularly in low-lying East End clay soil near the Thames docks."
+              ],
+              "wagoll_paragraphs": [
+                "One feature was their simple curved corrugated-steel sheets bolted over a four-foot garden trench and buried under earth against blast splinters. Although cheap to install, high water tables near East End docks regularly left Anderson shelters flooded ankle-deep."
+              ]
+            },
+            {
+              "q_id": "2a",
+              "q_label": "Question 2(a) — Source Utility (Sources A & B)",
+              "rubric_key": "edexcel_1hi0.p1_q2a_utility_8m",
+              "stem": "How useful are Sources A and B for an enquiry into the impact of bombing on East London docks and early shelter use during September 1940? Explain your answer, using Sources A and B and your knowledge of the historical context.",
+              "indicative_content": [
+                "Source A content: 300 bombers struck Thames bends igniting pine, rubber, and sugar warehouses on 7 September 1940.",
+                "Source A context/NOP: London handled over 40% of UK imports; station logbook is direct operational record, though omits homeless families.",
+                "Source B content: East End families bought 1½d tickets at Liverpool Street to shelter beside live Tube rails.",
+                "Source B context/NOP: flooded Andersons pushed up to 177,000 Londoners into 79 stations, forcing bunks and medical posts.",
+                "Source B limitation: private Stepney diary reflects one family’s nightly experience rather than every London borough."
+              ],
+              "wagoll_paragraphs": [
+                "Source A is very useful for showing the huge scale and danger of the Black Saturday dock raid on 7 September 1940. The logbook describes three hundred German bombers following the Thames bends to ignite pine, rubber, and sugar warehouses, creating flames visible twenty miles away and superheating firefighting brass. Own knowledge confirms London handled over forty per cent of British imports, making Bermondsey and the East End prime targets and starting fifty-seven straight nights of bombing. Written immediately as an operational Auxiliary Fire Service station log, its purpose was accurate reporting to commanders rather than wartime propaganda, though it omits what happened to homeless families outside the docks.",
+                "Source B is also very useful for showing how ordinary Londoners forced officials to accept deep Underground sheltering in September 1940. The diary records Stepney families buying penny-halfpenny platform tickets at Liverpool Street and refusing to leave, sleeping beside live rails despite government warnings about disrupting commuter trains. Own knowledge shows flooded backyard Anderson shelters and weak street surface shelters drove up to one hundred and seventy-seven thousand Londoners into seventy-nine Tube stations, eventually forcing Whitehall to install bunks, toilets, and first-aid posts. Written privately at the time, it captures genuine East End determination honestly, although one family’s diary cannot represent shelter conditions across every part of London."
+              ]
+            },
+            {
+              "q_id": "2b",
+              "q_label": "Question 2(b) — Historic Environment Follow-Up",
+              "rubric_key": "edexcel_1hi0.p1_q2b_followup_4m",
+              "stem": "How could you follow up Source B to find out more about conditions inside London Underground station shelters during the 1940–41 Blitz? In your answer, you must give the question you would ask and the type of source you could use.",
+              "follow_up_prompts": [
+                "1. Detail in Source B that I would follow up:",
+                "2. Question I would ask:",
+                "3. What type of source I could use:",
+                "4. How this might help answer my question:"
+              ],
+              "indicative_content": [
+                "Quote/detail directly from Source B content on platform tickets, live rails, or overnight crowding.",
+                "Enquiry question connecting detail to wider Tube shelter conditions, bunks, sanitation, or health.",
+                "Specific existing record: Ministry of Home Security HO 186, Ministry of Health MH 76, or LPTB stationmaster logs.",
+                "Clear explanation showing exact evidence inside the named archive (bunk dates, capacities, sickness logs)."
+              ],
+              "wagoll_paragraphs": [
+                "Detail: Families bought a 1½d platform ticket at Liverpool Street and laid children beside the live rail.",
+                "Question: How quickly did London officials install tiered bunks, toilets, and nursing posts inside Tube stations after September 1940?",
+                "Type of source: Ministry of Health shelter inspection logs in TNA MH 76 and London Passenger Transport Board stationmaster books.",
+                "How it helps: These contemporary records give exact dates for bunk installation, nightly crowd counts, and public health conditions across London’s seventy-nine shelter stations."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Section B: Warfare and British society, c1250–present (36 Marks incl. 4 SPaG)",
+          "questions": [
+            {
+              "q_id": "3",
+              "q_label": "Question 3 — Similarity / Difference",
+              "rubric_key": "edexcel_1hi0.p1_q3_compare_4m",
+              "stem": "Explain one way in which the impact of warfare on civilians in the medieval period (c1250–c1500) was similar to that in the early modern period (c1500–c1700).",
+              "indicative_content": [
+                "Shared theme: armies drained rural households of food, money, and housing through forced seizures and taxes.",
+                "Medieval detail: royal purveyors seized grain and carts; wool and poll taxes helped spark the 1381 Peasants’ Revolt.",
+                "Early modern detail: 1642–51 Civil Wars brought weekly Monthly Assessments and unpaid free quarter.",
+                "Besieged early modern towns such as Colchester in 1648 endured severe food shortages like medieval towns."
+              ],
+              "wagoll_paragraphs": [
+                "One similarity was that armies in both eras drained rural communities of food and cash through forced seizures and war taxes. Between c1250 and c1500, royal purveyors took grain and carts at cut prices while heavy wool and poll taxes helped trigger the 1381 Peasants’ Revolt. Similarly, during the 1642–51 English Civil Wars, both sides demanded weekly Monthly Assessments, housed hungry troops inside cottages under free quarter without immediate payment, and starved besieged towns like Colchester in 1648."
+              ]
+            },
+            {
+              "q_id": "4",
+              "q_label": "Question 4 — Explain Why",
+              "rubric_key": "edexcel_1hi0.p1_q4_explain_12m",
+              "stem": "Explain why English armies achieved decisive victories at the Battle of Falkirk (1298) and the Battle of Agincourt (1415).",
+              "stimulus_bullets": [
+                "tactical use of the longbow",
+                "choice of terrain and enemy mistakes"
+              ],
+              "indicative_content": [
+                "Rapid firepower of Welsh and English longbowmen loosing 10–15 armour-piercing arrows per minute past 250 yards.",
+                "Weekly Sunday archery laws from the 1285 Statute of Winchester ensured skilled, disciplined bowmen.",
+                "Edward I anchored archers against static Scottish spear schiltrons at Falkirk in 1298.",
+                "Henry V placed 6,000 archers behind sharpened stakes flanked by woods across muddy ploughland at Agincourt.",
+                "Third aspect: serious enemy mistakes—Scottish knights fled early at Falkirk; French nobles jammed front ranks at Agincourt.",
+                "Combined arms discipline under royal commanders turned numerical inferiority into crushing defeat."
+              ],
+              "wagoll_paragraphs": [
+                "One reason English armies achieved decisive victories at Falkirk and Agincourt was the rapid firepower of trained longbowmen. Under royal laws beginning with the 1285 Statute of Winchester, ordinary men practised every Sunday with six-foot yew bows capable of firing ten to fifteen bodkin arrows each minute past two hundred and fifty yards. At Falkirk in 1298, arrows tore gaps through William Wallace’s static spear schiltrons, while at Agincourt in 1415 thick arrow volleys halted heavy French knights before hand-to-hand fighting began. Therefore, tactical longbow use directly caused decisive English victories.",
+                "A second reason was clever royal choice of terrain that multiplied English defensive strength. At Falkirk, Edward I pulled back reckless earls after boggy ground broke their opening cavalry charge, then calmly waited until archers fractured Scottish spear rings before attacking. At Agincourt on 25 October 1415, Henry V placed roughly six thousand archers behind angled wooden stakes between thick woods across waterlogged autumn ploughland, forcing a huge French army into a narrow muddy funnel. Consequently, choosing defensive terrain helped achieve decisive English victories.",
+                "A third reason was serious enemy mistakes and poor leadership among England’s opponents. At Falkirk, Scottish knights fled the field early, leaving Wallace’s infantry helpless without cavalry cover. At Agincourt, quarrelsome French nobles ignored caution and packed heavily armoured men-at-arms too tightly into front lines, charging straight onto sharpened stakes and deep mud where panicked wounded horses trampled friendly troops. As a result, enemy blunders combined with disciplined English command to produce decisive victories at Falkirk and Agincourt."
+              ]
+            },
+            {
+              "q_id": "5",
+              "q_label": "Question 5 (EITHER) — Evaluative Essay (+4 SPaG)",
+              "rubric_key": "edexcel_1hi0.p1_q56_agree_16m_spag",
+              "stem": "‘Changes in weaponry were the main reason why the nature of warfare changed in the period c1700–present.’ How far do you agree? Explain your answer.",
+              "stimulus_bullets": [
+                "Minié rifles, machine guns, tanks and precision weapons",
+                "transport, communications and command reforms"
+              ],
+              "indicative_content": [
+                "1815 Waterloo smoothbore Brown Bess muskets vs 1850s–80s Bessemer steel, Minié rifles, breech-loaders, and Maxim guns.",
+                "20th-century Vickers machine guns, tanks breaking wire on the Western Front, radar, nuclear deterrents, and GPS missiles.",
+                "Counter-argument 1: steam troopships, Balaclava railway, and electric telegraph reshaped logistics and siege supply.",
+                "Counter-argument 2: press exposures and Cardwell’s 1868–81 reforms ended commission purchase, creating professional officers.",
+                "1916 Somme casualties reflected rigid tactics and shell flaws alongside German guns; 2003 Iraq relied on satellite surveillance.",
+                "Sustained verdict weighing battlefield lethality against state supply, command, and communication systems."
+              ],
+              "wagoll_paragraphs": [
+                "I partly agree that changes in weaponry were the main reason the nature of warfare changed between c1700 and the present. New firearms, artillery, and precision weapons transformed combat lethality directly, yet steam transport, communications, and command reforms often decided how armies deployed and controlled those weapons.",
+                "On the one hand, weapon breakthroughs repeatedly forced armies to abandon older tactics. At Waterloo in 1815, soldiers stood upright in close squares firing smoothbore Brown Bess muskets accurate only under one hundred yards. By the 1850s to 1880s, Bessemer steel factories produced conical Minié rifles accurate past nine hundred yards, fast breech-loaders, and Maxim machine guns, forcing troops flat into cover. In the twentieth century, Vickers machine guns firing six hundred rounds a minute helped lock the Somme into deep trenches, tanks crossed barbed wire, radar and nuclear weapons deterred mass invasion, and GPS laser-guided missiles shaped the 2003 Iraq War.",
+                "On the other hand, transport and communications transformed warfare just as deeply by sustaining industrial armies across huge distances. Steam troopships and Britain’s seven-mile Balaclava railway kept heavy siege guns supplied throughout Crimea from 1854 to 1856, while electric telegraphs flashed orders faster than mounted couriers. In 2003, global satellites and live television coverage transformed both intelligence and public scrutiny back home, proving technology went far beyond guns alone.",
+                "A third factor was command and army reform, which determined whether new weapons actually won battles. W.H. Russell’s critical Crimean reports helped push Edward Cardwell’s 1868–81 reforms ending aristocratic commission purchase so trained officers led modern troops. At the Somme in 1916, horrific Day One losses came not only from German machine guns but also from rigid creeping timelines and faulty shell fuzes before better 1918 combined-arms coordination succeeded.",
+                "Overall, judging by what forced immediate tactical shifts on the battlefield, weaponry was the biggest driver of change after 1850. Across the whole period c1700–present, however, new weapons worked alongside industrial transport, instant communications, and professional leadership to reshape how Britain fought wars."
+              ]
+            },
+            {
+              "q_id": "6",
+              "q_label": "Question 6 (OR) — Evaluative Essay (+4 SPaG)",
+              "rubric_key": "edexcel_1hi0.p1_q56_agree_16m_spag",
+              "stem": "‘Edward Cardwell’s army reforms (1868–81) were the most significant turning point in how British soldiers were recruited and trained in the years c1250–present.’ How far do you agree? Explain your answer.",
+              "stimulus_bullets": [
+                "abolishing purchase and introducing short service (1871)",
+                "conscription and the New Model Army"
+              ],
+              "indicative_content": [
+                "Cardwell and Childers reforms 1868–81: ended commission purchase in 1871, bringing competitive officer exams.",
+                "Short service cut enlistment from 21 years to 6 active plus 6 reserve; ended peacetime flogging and branding.",
+                "Earlier breakthrough: 1645 New Model Army removed noble MPs via Self-Denying Ordinance and trained 22,000 paid redcoats.",
+                "1689 Bill of Rights placed standing armies under parliamentary oversight.",
+                "Twentieth-century shift: 1916 Military Service Act ended voluntary tradition, adding women in 1941 and National Service to 1960.",
+                "Sustained verdict comparing professional peacetime army reform against nationwide mass conscription."
+              ],
+              "wagoll_paragraphs": [
+                "I disagree that Edward Cardwell’s reforms were the single biggest turning point in recruitment and training between c1250 and the present. Cardwell modernised Britain’s peacetime volunteer army dramatically after embarrassing Crimean failures, yet the 1645 New Model Army pioneered professional discipline earlier, and mass conscription from 1916 to 1960 transformed recruitment across every social class in the entire nation.",
+                "On the one hand, Cardwell’s 1868–81 reforms thoroughly reshaped Britain’s Victorian standing army. Before 1871, rich nobles bought officer commissions above experienced veterans, while poor privates faced brutal twenty-one-year contracts, branding, and flogging, contributing to Crimean supply disasters and blunders like the Charge of the Light Brigade. Ending purchase in 1871 introduced competitive exams and promotion by merit, short service cut enlistment to six active years plus six reserve, peacetime flogging ended, and linked county regiments built local pride and steadier recruiting across Britain.",
+                "On the other hand, Parliament had already created a permanent, drilled force two centuries earlier during the English Civil War. In 1645, the Self-Denying Ordinance removed aristocratic MPs from top command, letting Sir Thomas Fairfax and Oliver Cromwell build the twenty-two-thousand-strong New Model Army around merit promotion, uniform redcoat drill, and reliable Westminster tax pay. Later, the 1689 Bill of Rights secured lasting parliamentary control over keeping standing troops in peacetime.",
+                "Above all, the twentieth century brought far wider national change than Cardwell’s volunteer reforms could ever achieve. Faced with catastrophic Somme-era losses in 1916, Parliament passed the Military Service Act, compelling millions of ordinary men into uniform rather than relying on volunteers or Pals battalions. In the Second World War, Britain drafted unmarried women from 1941 into radar, anti-aircraft batteries, and factory support, kept peacetime National Service running until 1960, and finally moved to today’s smaller all-professional armed forces.",
+                "Overall, judging by how many British citizens were pulled into uniform and trained, compulsory conscription in 1916 marked a far larger turning point across c1250–present. Cardwell certainly ended old aristocratic abuse inside the peacetime army and raised officer standards, yet mass twentieth-century conscription reshaped recruitment for every household across Britain."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "warfare_british_society_mock_2",
+      "wave": "1a",
+      "title": "Hub Summative Mock Paper 2: London 1940–45 V1/V2 & Morale, Naseby & Wartime Conscription",
+      "paper_html": "public/units/warfare_british_society/warfare_british_society_mock_2_paper.html",
+      "ms_html": "public/units/warfare_british_society/warfare_british_society_mock_2_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/warfare_british_society/warfare_british_society_mock_2_markscheme.pdf",
+      "total_marks": 52,
+      "spag_marks": 4,
+      "time_label": "1 hour 20 minutes",
+      "marking_overview": "Total is 52 marks (48 content + 4 SPaG on Q5 or Q6). Section A covers London and the Second World War, 1939–45 (16 marks). Section B covers Warfare and British society, c1250–present (36 marks). Mark Q1(a) and Q1(b) independently. Do not compare Sources A and B in Q2(a).",
+      "sections": [
+        {
+          "heading": "Section A: London and the Second World War, 1939–45 (16 Marks)",
+          "sources_reference": [
+            {
+              "label": "Source A",
+              "provenance": "Adapted official caption for Fred Morley’s staged Ministry of Information photograph, October 1940.",
+              "excerpt": "Even after Nazi night raiders blasted half a block of shops in central London before dawn, milkman Walter Burford refused to pause his morning round—stepping calmly over smouldering rubble crates in spotless white coat to leave fresh pints on his customers’ doorsteps, proving Londoners remain unbroken and unbowed."
+            },
+            {
+              "label": "Source B",
+              "provenance": "Confidential Mass Observation field report from Stepney and Poplar street queues, September 1940.",
+              "excerpt": "Many East End women openly scoff at upbeat wireless news claiming light local damage when their entire terrace lies in brick dust. Crowds demand deep safe shelters from Whitehall immediately, yet despite sharp bitterness over unequal West End hotels versus flooded backyard Andersons, neighbours keep sharing tea kettles and turning out cleanly for dock shifts."
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "1a",
+              "q_label": "Question 1(a) — Key Feature",
+              "rubric_key": "edexcel_1hi0.p1_q1_feature_2m",
+              "stem": "Describe one feature of German V1 and V2 attacks on London during 1944–45.",
+              "indicative_content": [
+                "Sharp contrast between audible pulse-jet V1 flying bombs and silent supersonic V2 rockets.",
+                "Around 2,400 V1 Doodlebugs sputtered before gliding down; engines cut giving brief warning.",
+                "From September 1944, V2 rockets fell at 3,500 mph without air-raid sirens or warning.",
+                "One V2 killed 168 shoppers inside Deptford’s Woolworths on 25 November 1944."
+              ],
+              "wagoll_paragraphs": [
+                "One feature was the contrast in warning time between V1 flying bombs and silent V2 rockets. Pulse-jet V1 engines cut audibly before diving, whereas supersonic V2 rockets hit Deptford’s Woolworths in November 1944 without warning, killing 168 shoppers."
+              ]
+            },
+            {
+              "q_id": "1b",
+              "q_label": "Question 1(b) — Key Feature",
+              "rubric_key": "edexcel_1hi0.p1_q1_feature_2m",
+              "stem": "Describe one feature of the Bethnal Green Underground shelter disaster (1943).",
+              "indicative_content": [
+                "Britain’s worst single civilian air-raid disaster occurred without an enemy bomb striking.",
+                "On 3 March 1943 a new Z-battery rocket fired loudly during a dark blackout alert.",
+                "Crowds rushing down nineteen narrow unlit steps stumbled over a fallen woman and child.",
+                "173 civilians were crushed to death in the stairway panic."
+              ],
+              "wagoll_paragraphs": [
+                "One feature was panic on an unlit staircase killing 173 civilians on 3 March 1943 without any bomb falling. A loud anti-aircraft rocket startled crowds rushing down nineteen steps, causing a fatal crush behind a fallen woman."
+              ]
+            },
+            {
+              "q_id": "2a",
+              "q_label": "Question 2(a) — Source Utility (Sources A & B)",
+              "rubric_key": "edexcel_1hi0.p1_q2a_utility_8m",
+              "stem": "How useful are Sources A and B for an enquiry into civilian morale and government propaganda and censorship during the Blitz (1940–43)? Explain your answer, using Sources A and B and your knowledge of the historical context.",
+              "indicative_content": [
+                "Source A content: depicts cheerful milkman delivering pints over rubble to show unbroken spirit.",
+                "Source A NOP/context: staged MOI photograph using Fred Morley’s assistant in borrowed coat; censors hid disasters like South Hallsville.",
+                "Source B content: East End women mock upbeat wireless news and complain about unequal West End hotel shelters.",
+                "Source B content: also shows real resilience via shared tea kettles and turning up for dock shifts.",
+                "Source B NOP/context: confidential Mass Observation report avoids propaganda spin, matching Stepney Savoy protests."
+              ],
+              "wagoll_paragraphs": [
+                "Source A is useful for showing how the Ministry of Information used carefully crafted propaganda to steady morale during the Blitz. Its caption portrays milkman Walter Burford calmly climbing smouldering rubble in a spotless white coat to deliver bottles, presenting Londoners as cheerful and unbroken. Own knowledge explains why ministers promoted these upbeat scenes: fearing panic would slow factory output and weaken resolve, officials printed positive posters and used D-Notices to censor severe losses like South Hallsville School in September 1940. Because photographer Fred Morley staged the milkman image using an assistant wearing a borrowed coat, Source A reveals official propaganda aims well, though it is unreliable as raw street reality.",
+                "Source B is very useful for revealing honest working-class views hidden behind official wartime censorship. Writing confidentially, the Mass Observation investigator records Stepney and Poplar women mocking upbeat wireless news and resenting unequal West End hotel shelters beside flooded backyard Andersons, yet still sharing tea and reporting reliably for dock shifts. Own knowledge confirms East Enders protested angrily, marching into the Savoy Hotel shelter in September 1940 to demand deep protection for working families. Because this report stayed confidential rather than being published to raise public morale, its candid evidence gives trustworthy insight into mixed Blitz morale, though it only covers two East End districts in one early month."
+              ]
+            },
+            {
+              "q_id": "2b",
+              "q_label": "Question 2(b) — Historic Environment Follow-Up",
+              "rubric_key": "edexcel_1hi0.p1_q2b_followup_4m",
+              "stem": "How could you follow up Source B to find out more about genuine working-class attitudes toward Blitz news coverage and shelter inequality in 1940–41? In your answer, you must give the question you would ask and the type of source you could use.",
+              "follow_up_prompts": [
+                "1. Detail in Source B that I would follow up:",
+                "2. Question I would ask:",
+                "3. What type of source I could use:",
+                "4. How this might help answer my question:"
+              ],
+              "indicative_content": [
+                "Select direct content quote from Source B about upbeat wireless news or West End hotel inequality.",
+                "Enquiry question measuring how widespread complaints were during autumn 1940 to early 1941.",
+                "Specific archive: Mass Observation Blitz diaries or Home Intelligence weekly morale files in TNA INF 1/292.",
+                "Explain how cross-checking records tracks attitudes and official response over time."
+              ],
+              "wagoll_paragraphs": [
+                "Detail: East End women scoffed at upbeat wireless news claiming light damage while terraces lay in brick dust.",
+                "Question: How widespread were working-class complaints about censored casualty reports and unequal shelters across autumn 1940?",
+                "Type of source: Confidential Mass Observation Blitz diaries and Home Intelligence weekly morale reports in TNA INF 1/292.",
+                "How it helps: Comparing private diaries with weekly intelligence summaries across Stepney, Poplar, and West Ham shows how common resentment stayed and whether new deep shelter policies reduced bitterness."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Section B: Warfare and British society, c1250–present (36 Marks incl. 4 SPaG)",
+          "questions": [
+            {
+              "q_id": "3",
+              "q_label": "Question 3 — Similarity / Difference",
+              "rubric_key": "edexcel_1hi0.p1_q3_compare_4m",
+              "stem": "Explain one way in which infantry combat at the Battle of Waterloo (1815) was different from pitched battles in the medieval period (c1250).",
+              "indicative_content": [
+                "Clear difference: disciplined infantry beat heavy cavalry alone using muskets, bayonets, and hollow squares.",
+                "Medieval c1250: feudal knights charging with lances dominated poorly armed peasant foot levies.",
+                "Waterloo 1815: Wellington formed four-deep bayonet squares along Mont Saint Jean’s reverse slope.",
+                "Musket volleys broke Marshal Ney’s unsupported cavalry charges at close range."
+              ],
+              "wagoll_paragraphs": [
+                "One major difference was that infantry at Waterloo defeated heavy cavalry charges directly using muskets, bayonets, and hollow squares. In c1250, mounted feudal knights using lance charges dominated unprotected peasant foot soldiers armed with spears and bills. By contrast, at Waterloo in June 1815, Wellington’s disciplined redcoats formed four-rank bayonet squares behind Mont Saint Jean’s ridge, breaking Marshal Ney’s repeated cavalry charges with close-range Brown Bess musket volleys."
+              ]
+            },
+            {
+              "q_id": "4",
+              "q_label": "Question 4 — Explain Why",
+              "rubric_key": "edexcel_1hi0.p1_q4_explain_12m",
+              "stem": "Explain why the New Model Army won a decisive victory at the Battle of Naseby (1645).",
+              "stimulus_bullets": [
+                "disciplined organisation of Cromwell’s Ironsides",
+                "Prince Rupert’s cavalry tactics and enemy blunders"
+              ],
+              "indicative_content": [
+                "1645 Self-Denying Ordinance and Westminster taxes built Fairfax’s drilled 14,000-strong New Model Army.",
+                "Cromwell’s 3,600 disciplined Ironsides routed Royalist northern horse and wheeled onto enemy infantry.",
+                "Prince Rupert broke Ireton’s left wing yet chased two miles to loot baggage wagons near Naseby village.",
+                "Leaving Royalist foot stripped of flanking horse cover for an hour cost Charles I the battle.",
+                "Third aspect: Fairfax’s reverse-slope hidden reserves, numerical edge (~14,000 vs ~9,000), and Okey’s dragoons.",
+                "Okey’s dismounted dragoons fired carbines into exposed Royalist flanks behind Sulby Hedges."
+              ],
+              "wagoll_paragraphs": [
+                "One reason the New Model Army won decisively at Naseby in 1645 was the tight discipline and rigorous training of Oliver Cromwell’s Ironsides. Created through the Self-Denying Ordinance and funded reliably by Westminster taxes rather than plunder, Sir Thomas Fairfax’s fourteen-thousand-strong force drilled thoroughly in formation before meeting King Charles. After Cromwell’s three thousand six hundred Ironsides routed Royalist cavalry on the right wing, strict battle discipline kept them together so they reformed cleanly and wheeled back sharply against Charles’s exposed infantry centre. Therefore, Cromwell’s disciplined Ironsides directly caused victory at Naseby.",
+                "A second reason was Prince Rupert’s reckless cavalry tactics and costly Royalist command blunders. Although Rupert smashed Henry Ireton’s Parliamentarian left wing early in the battle, his riders galloped roughly two miles behind enemy lines chasing loot among Parliament’s baggage wagons near Naseby village. That uncontrolled pursuit stripped Royalist foot soldiers of cavalry protection during the most decisive hour of combat, allowing Cromwell’s returning horse to crush them relentlessly from both flanks. Consequently, Rupert’s mistakes helped cause the New Model Army’s victory at Naseby.",
+                "A third reason was clever terrain use, coordinated firepower, and stronger numbers under Sir Thomas Fairfax. Outnumbering the Royalist army by roughly fourteen thousand to nine thousand, Fairfax deliberately hid his second-line reserves safely behind a reverse ridge, surprising advancing Royalists who assumed Parliament’s front line had broken. Meanwhile, Colonel John Okey dismounted dragoons behind Sulby Hedges to pour steady carbine fire directly into the advancing Royalist flank. As a result, smart ground use, firepower, and larger numbers combined with Ironside discipline to destroy Charles’s last main field army at Naseby."
+              ]
+            },
+            {
+              "q_id": "5",
+              "q_label": "Question 5 (EITHER) — Evaluative Essay (+4 SPaG)",
+              "rubric_key": "edexcel_1hi0.p1_q56_agree_16m_spag",
+              "stem": "‘Government conscription was the most important factor changing the experience of civilians in wartime in the period c1900–present.’ How far do you agree? Explain your answer.",
+              "stimulus_bullets": [
+                "Military Service Acts (1916, 1939, 1941)",
+                "rationing, air raids and 24-hour war reporting"
+              ],
+              "indicative_content": [
+                "1916 Military Service Act drafted male civilians; ~16,500 COs faced harsh military tribunals and prison.",
+                "1939–45: smoother draft, fairer civilian CO tribunals, 1941 conscription of unmarried women, National Service to 1960.",
+                "DORA, rationing until 1954, and ~900,000 WWI munitionettes transformed daily home life.",
+                "Zeppelin, Blitz, and V1/V2 raids killed over 60,000 WWII civilians; evacuation, blackouts, and Cold War CND fear.",
+                "Post-1960 volunteer army shifted civilian experience towards 24-hour TV news and the 2003 Iraq protest march.",
+                "Balanced verdict weighing 1916–60 direct compulsion against century-long Total War and media impact."
+              ],
+              "wagoll_paragraphs": [
+                "I partly agree that government conscription was the most important factor changing civilian wartime experience from c1900 to the present. From 1916 to 1960, compulsory drafts pulled millions of ordinary families directly into uniform, yet Total War air raids, nationwide rationing, and later twenty-four-hour war reporting reshaped civilian life across the whole century.",
+                "On the one hand, the Military Service Acts altered millions of private lives directly and permanently. After heavy volunteer losses on the Western Front, the 1916 Act forced male civilians into trenches while roughly sixteen thousand five hundred Conscientious Objectors faced hostile military tribunals and hard labour in Dartmoor Prison. In 1939, smoother conscription paired with fairer civilian tribunals for about sixty thousand objectors, and in 1941 Parliament even drafted unmarried women into radar units and war factories, followed by peacetime National Service continuing until 1960.",
+                "On the other hand, home-front rationing and direct enemy air raids reached every household, including young children and older citizens who were never drafted. Under DORA and wartime controls, governments rationed meat, butter, sugar, clothing, and fuel, keeping some restrictions active until 1954, while nearly nine hundred thousand women entered dangerous munitions factories during the First World War. Even more starkly, Zeppelin raids, the Blitz, and V1 and V2 attacks killed over sixty thousand British civilians in the Second World War, making blackouts, gas masks, and evacuation everyday experiences.",
+                "A third major shift came after 1960 through modern war reporting and instant global media. Once National Service ended, Britain fought with smaller all-volunteer armies, meaning most civilians encountered conflicts such as Iraq in 2003 through live twenty-four-hour television images rather than official draft letters. That vivid coverage sparked intense public debate over truth and morality and brought one million protesters onto London streets before invasion began.",
+                "Overall, judging by how directly the state controlled individual duty between 1916 and 1960, conscription was the sharpest personal shock of the era. Across the entire span from c1900 to the present, however, Total War mobilisation, deadly civilian bombing, and modern television news transformed civilian experience just as widely."
+              ]
+            },
+            {
+              "q_id": "6",
+              "q_label": "Question 6 (OR) — Evaluative Essay (+4 SPaG)",
+              "rubric_key": "edexcel_1hi0.p1_q56_agree_16m_spag",
+              "stem": "‘Army command had the greatest influence on the outcomes of battles in the period c1250–c1700.’ How far do you agree? Explain your answer.",
+              "stimulus_bullets": [
+                "Edward I, Henry V and Oliver Cromwell",
+                "weaponry, discipline and enemy errors"
+              ],
+              "indicative_content": [
+                "Strong command: Edward I controlled cavalry at Falkirk; Henry V chose muddy staked ground at Agincourt.",
+                "Fairfax concealed reserves behind a ridge while Cromwell wheeled disciplined Ironsides at Naseby.",
+                "Weaponry and discipline: Welsh six-foot yew longbows loosed 10–15 arrows per minute; paid indentures from 1327.",
+                "Westminster taxation funded drilled 1645 New Model Army redcoats reliably.",
+                "Enemy errors: Scottish knights fled Falkirk; French nobles jammed Agincourt mud; Rupert chased baggage wagons.",
+                "Balanced verdict showing command unlocked victories using weapons, funding, and rival mistakes."
+              ],
+              "wagoll_paragraphs": [
+                "I partly agree that army command had the greatest influence on battle outcomes between c1250 and c1700. Leaders such as Edward I, Henry V, and Oliver Cromwell repeatedly turned smaller forces into winners through ground choice and tactical restraint, yet reliable weaponry, paid discipline, and glaring enemy blunders gave those commanders the tools they needed to win.",
+                "On the one hand, skilled commanders repeatedly decided key medieval and early modern battles under immense pressure. At Falkirk in 1298, Edward I kept control after eager earls stalled in boggy ground, ordering cavalry aside so archers broke Scottish spear rings. At Agincourt in 1415, Henry V placed six thousand archers behind sharpened stakes flanked by thick woods across slick mud. Likewise, at Naseby in 1645, Sir Thomas Fairfax hid reserves behind a reverse ridge while Oliver Cromwell restrained his Ironsides and wheeled them back onto Royalist foot soldiers instead of chasing fleeing riders.",
+                "On the other hand, weaponry and state-funded discipline underpinned every major English victory across these centuries. Neither Edward I nor Henry V could have halted heavier armoured enemies without trained Welsh and English longbowmen loosing ten to fifteen armour-piercing arrows a minute from six-foot yew bows. By 1645, regular Westminster tax revenues and central administration kept the New Model Army fed, drilled, and reliably paid in uniform redcoats, sustaining battle discipline that earlier feudal levies frequently lacked.",
+                "A third crucial factor was fatal enemy errors handing decisive battles away on the field. At Falkirk, Scottish knights rode off early and left infantry schiltrons exposed without cavalry protection. At Agincourt, rival French nobles refused cautious plans and packed heavy armour too tightly into narrow muddy killing ground. At Naseby, Prince Rupert wasted King Charles’s strongest horse riding two miles behind enemy lines to loot baggage wagons, leaving Royalist infantry helpless.",
+                "Overall, judging by what turned resources into victory on the day, commanders remained the vital spark across c1250–c1700. Still, great generals never won battles alone: superior weapons, steady tax pay, and glaring enemy mistakes mattered just as much in deciding who left the field victorious."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "warfare_british_society_mock_3",
+      "wave": "1a",
+      "title": "Hub Summative Mock Paper 3: London 1940–45 Palace & Dig for Victory, Crimea vs Iraq & CO Attitudes",
+      "paper_html": "public/units/warfare_british_society/warfare_british_society_mock_3_paper.html",
+      "ms_html": "public/units/warfare_british_society/warfare_british_society_mock_3_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/warfare_british_society/warfare_british_society_mock_3_markscheme.pdf",
+      "total_marks": 52,
+      "spag_marks": 4,
+      "time_label": "1 hour 20 minutes",
+      "marking_overview": "Total is 52 marks (48 content + 4 SPaG on Q5 or Q6). Section A covers London and the Second World War, 1939–45 (16 marks). Section B covers Warfare and British society, c1250–present (36 marks). Mark Q1(a) and Q1(b) independently. Do not compare Sources A and B in Q2(a).",
+      "sections": [
+        {
+          "heading": "Section A: London and the Second World War, 1939–45 (16 Marks)",
+          "sources_reference": [
+            {
+              "label": "Source A",
+              "provenance": "1940 report of Lord Horder’s Government Committee inspecting Stepney’s unofficial Mickey’s shelter, Fruit and Wool Exchange.",
+              "excerpt": "Five thousand local men, women, and young children pack these dimly lit concrete arches nightly without ventilation fans or hot stoves. Volunteer marshal \"Mickey\" Davis has whitewashed stone pillars, arranged orderly blanket bays, and enlisted first-aid nurses—showing extraordinary local self-help—yet without immediate Whitehall bunks and inoculation, winter diphtheria threatens disaster."
+            },
+            {
+              "label": "Source B",
+              "provenance": "Survivor testimony, South Hallsville School bombing, Canning Town, West Ham, 10 September 1940.",
+              "excerpt": "Over six hundred bombed-out West Ham neighbours waited on school desks late into Tuesday evening after council buses promised to evacuate us never turned up in the blackout. At 3.45 a.m. a parachute mine detonated straight on the school building, collapsing floors onto sleeping families while rescue teams dug for days; papers reported barely forty-odd dead instead of the hundreds missing."
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "1a",
+              "q_label": "Question 1(a) — Key Feature",
+              "rubric_key": "edexcel_1hi0.p1_q1_feature_2m",
+              "stem": "Describe one feature of the role of the Royal Family and the Cabinet War Rooms in London (1939–45).",
+              "indicative_content": [
+                "Both stayed inside bombed central London to show visible solidarity rather than evacuating.",
+                "Bombs hit Buckingham Palace in September 1940, boosting East End morale.",
+                "Queen Elizabeth remarked she could now look the East End in the face.",
+                "Churchill directed Britain’s war from the reinforced concrete Cabinet War Rooms under Whitehall."
+              ],
+              "wagoll_paragraphs": [
+                "One feature was staying visibly in London during bombing to steady morale. After Buckingham Palace was hit in 1940, the Royal Family remained in the capital while Churchill directed war plans from Whitehall’s reinforced Cabinet War Rooms."
+              ]
+            },
+            {
+              "q_id": "1b",
+              "q_label": "Question 1(b) — Key Feature",
+              "rubric_key": "edexcel_1hi0.p1_q1_feature_2m",
+              "stem": "Describe one feature of how public spaces in London were used for the ‘Dig for Victory’ campaign.",
+              "indicative_content": [
+                "Public parks, squares, and royal grounds were dug up to grow vegetables against U-boat blockades.",
+                "Civilians planted potatoes, onions, and cabbages across Hyde Park and Kensington Gardens.",
+                "Even the dry moat of the Tower of London was farmed for food production.",
+                "East End families grew vegetables on cleared bomb-site plots among terraced streets."
+              ],
+              "wagoll_paragraphs": [
+                "One feature was digging up royal parks and historic sites to grow food against U-boat blockades. Londoners planted potatoes and cabbages across Hyde Park, Kensington Gardens, and even the dry Tower of London moat."
+              ]
+            },
+            {
+              "q_id": "2a",
+              "q_label": "Question 2(a) — Source Utility (Sources A & B)",
+              "rubric_key": "edexcel_1hi0.p1_q2a_utility_8m",
+              "stem": "How useful are Sources A and B for an enquiry into local East End shelter conditions and civilian safety failures during the 1940 Blitz? Explain your answer, using Sources A and B and your knowledge of the historical context.",
+              "indicative_content": [
+                "Source A content: 5,000 packed under arches without fans or stoves; Mickey Davis organised whitewash, bays, and nurses.",
+                "Source A NOP/context: official medical committee report Cmd. 6234 carries strong health credibility; matches Stepney Tenants Defence pressure.",
+                "Source B content: 600+ West Ham families stranded when council buses missed blackout pickup; parachute mine struck school.",
+                "Source B NOP/context: D-Notices masked real casualty totals; survivor testimony captures hidden truth though emotion may blur exact counts.",
+                "Keep Source A and Source B evaluations distinct with no concluding comparison."
+              ],
+              "wagoll_paragraphs": [
+                "Source A is very useful for showing both dangerous overcrowding and grassroots self-help inside East End shelters in late 1940. Lord Horder’s official report records five thousand residents sleeping beneath damp arches without ventilation fans or stoves, while volunteer marshal Mickey Davis whitewashed pillars, organised sleeping bays, and enlisted local nurses. Own knowledge confirms Stepney Tenants Defence activists kept local shelters ordered until public pressure forced Whitehall to install bunks, heating, and winter diphtheria jabs. As an official medical committee inspection written to advise ministers on public health risks, Source A offers reliable physical evidence, though an inspector’s brief visit cannot capture nightly fear among ordinary families.",
+                "Source B is also very useful for exposing deadly council failures and censored headlines during the September 1940 Blitz. The survivor describes over six hundred bombed-out West Ham families stranded inside South Hallsville School after promised evacuation buses never arrived, before a parachute mine collapsed the building while papers printed barely forty deaths. Own knowledge confirms voluntary press censorship and D-Notices played down disasters like South Hallsville and later the Bethnal Green shelter crush to stop panic hurting morale. Although a survivor’s later memory carries deep emotion and estimates missing neighbours loosely, it preserves vital truth about East End safety failures missing from wartime newspapers."
+              ]
+            },
+            {
+              "q_id": "2b",
+              "q_label": "Question 2(b) — Historic Environment Follow-Up",
+              "rubric_key": "edexcel_1hi0.p1_q2b_followup_4m",
+              "stem": "How could you follow up Source A to find out more about how Stepney local councils and volunteer marshals improved shelter health in 1940–41? In your answer, you must give the question you would ask and the type of source you could use.",
+              "follow_up_prompts": [
+                "1. Detail in Source A that I would follow up:",
+                "2. Question I would ask:",
+                "3. What type of source I could use:",
+                "4. How this might help answer my question:"
+              ],
+              "indicative_content": [
+                "Quote/detail directly from Source A about missing ventilation fans, hot stoves, bunks, or winter diphtheria.",
+                "Enquiry question connecting detail to Stepney council and marshal action during winter 1940–41.",
+                "Specific archive: Stepney Borough Council Civil Defence minutes or Ministry of Health circular files in TNA MH 76.",
+                "Explain clearly how expenditure, installation dates, and sickness rates answer the enquiry."
+              ],
+              "wagoll_paragraphs": [
+                "Detail: Without immediate Whitehall bunks and inoculation, winter diphtheria threatened disaster inside crowded Stepney arches.",
+                "Question: When were triple-tier bunks, ventilation fans, and diphtheria jabs installed inside Stepney shelters during winter 1940–41?",
+                "Type of source: Stepney Borough Council Civil Defence minutes at Tower Hamlets Archive paired with Ministry of Health files in TNA MH 76.",
+                "How it helps: Cross-checking council spending orders with official health returns confirms installation dates for stoves, toilets, and fans alongside changing sickness rates across East End shelters."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Section B: Warfare and British society, c1250–present (36 Marks incl. 4 SPaG)",
+          "questions": [
+            {
+              "q_id": "3",
+              "q_label": "Question 3 — Similarity / Difference",
+              "rubric_key": "edexcel_1hi0.p1_q3_compare_4m",
+              "stem": "Explain one way in which war reporting during the Crimean War (1854–56) was different from war reporting during the Iraq War (2003).",
+              "indicative_content": [
+                "Difference in speed, visual realism, and immediate public reaction at home.",
+                "Crimea 1854–56: W.H. Russell telegraphed printed text days late; Roger Fenton took posed glass-plate photos without dead bodies.",
+                "Iraq 2003: embedded 24-hour satellite TV beamed live colour combat and strikes into living rooms.",
+                "Instant footage intensified scrutiny and fuelled a million-strong London anti-war protest."
+              ],
+              "wagoll_paragraphs": [
+                "One clear difference was the speed and visual realism of reports reaching British homes. During the Crimean War from 1854 to 1856, W.H. Russell sent printed telegraph reports to The Times days after battles, while Roger Fenton took posed monochrome photographs avoiding dead soldiers. By contrast, in the 2003 Iraq War, embedded satellite television crews beamed live colour combat footage directly into living rooms, fuelling instant public debate and helping spark a million-strong anti-war march in London."
+              ]
+            },
+            {
+              "q_id": "4",
+              "q_label": "Question 4 — Explain Why",
+              "rubric_key": "edexcel_1hi0.p1_q4_explain_12m",
+              "stem": "Explain why industrial technology transformed British warfare in the period c1700–c1900.",
+              "stimulus_bullets": [
+                "steel mass-production, Minié rifles and breech-loaders",
+                "steam railways and the electric telegraph"
+              ],
+              "indicative_content": [
+                "Bessemer steel mass production replaced fragile iron and hand-crafted flintlock muskets.",
+                "Minié rifles fired accurately past 900 yards; brass breech-loaders let troops reload prone behind cover.",
+                "Steamships and Balaclava’s seven-mile railway delivered heavy siege guns and shells in Crimea continuously.",
+                "Electric telegraph wires sped military orders and carried Russell’s Times exposures straight to London.",
+                "Third aspect: late-century smokeless cordite, percussion shells, and Maxim machine guns ended redcoat lines.",
+                "Together, industry replaced eighteenth-century hand-made battles with mechanised firepower."
+              ],
+              "wagoll_paragraphs": [
+                "One reason industrial technology transformed British warfare between c1700 and c1900 was steel mass-production paired with Minié rifles and brass-cartridge breech-loaders. At Waterloo in 1815, redcoats still fired inaccurate smoothbore Brown Bess muskets effective under one hundred yards. After 1850, Bessemer steelworks and Enfield Royal Small Arms factories mass-produced conical Minié bullets accurate past nine hundred yards and fast breech-loaders letting troops reload rapidly while lying flat in cover instead of standing upright in vulnerable ranks. Therefore, industrial steel manufacturing and new rifles directly transformed British warfare.",
+                "A second reason was steam railways and the electric telegraph transforming supply speed and war communication. Coal-fired steamships and Britain’s seven-mile railway at Balaclava carried heavy siege guns, shells, and timber directly to Crimean battlefields far faster than horse wagons. At the same time, electric telegraph wires carried urgent commands across continents almost instantly, while also sending W.H. Russell’s critical Times dispatches exposing officer blunders and filthy Scutari hospitals straight to angry London voters. Consequently, steam transport and telegraphs transformed how Britain supplied, directed, and judged wars.",
+                "A third reason was late nineteenth-century explosives and automatic weapons ending traditional line formations completely. Smokeless cordite gunpowder hid firing positions from enemies, percussion artillery shells blasted fortified walls cleanly, and Hiram Maxim’s automatic machine gun in the 1880s sprayed hundreds of rounds every minute using recoil power. Combined with vastly faster factory ammunition output, these industrial breakthroughs ended classic upright redcoat lines for good. As a result, mechanised firepower transformed British warfare from hand-crafted eighteenth-century fighting into modern industrial conflict by c1900."
+              ]
+            },
+            {
+              "q_id": "5",
+              "q_label": "Question 5 (EITHER) — Evaluative Essay (+4 SPaG)",
+              "rubric_key": "edexcel_1hi0.p1_q56_agree_16m_spag",
+              "stem": "‘High-tech weaponry was the main reason Britain experienced far fewer military casualties in the Iraq War (2003) than during the Battle of the Somme (1916).’ How far do you agree? Explain your answer.",
+              "stimulus_bullets": [
+                "laser-guided bombs, stealth bombers and satellite drones",
+                "war of attrition on the Somme and professional all-volunteer forces"
+              ],
+              "indicative_content": [
+                "Precision weaponry: GPS navigation, thermal sights, stealth jets, and laser-guided bombs hit targets before troops closed.",
+                "Conventional 2003 invasion saw around 33 British combat fatalities compared with 57,470 casualties on Day One of the Somme.",
+                "1916 attrition: massive Kitchener volunteer army assaulted deep concrete dugouts behind poor shrapnel barrages.",
+                "Vickers machine guns fired 600 rounds a minute across uncut wire; radios and working tanks were absent on Day One.",
+                "Asymmetrical enemy and army type: elite professional coalition fought weakened Iraqi state without air cover, though later IEDs caused losses.",
+                "Sustained verdict balancing precision weapons against war type, enemy strength, and army professionalism."
+              ],
+              "wagoll_paragraphs": [
+                "I partly agree that high-tech weaponry was the main reason British casualties were far lower in Iraq in 2003 than at the Somme in 1916. Precision bombs, stealth aircraft, and surveillance drones reduced close-range danger dramatically, yet fighting an asymmetrical campaign with professional troops mattered just as much as escaping mass industrial attrition.",
+                "On the one hand, precision high-tech weaponry protected British soldiers directly during the 2003 invasion. Satellite GPS guidance, thermal night sights, stealth bombers, and laser-guided missiles knocked out Iraqi command bunkers, air defences, and armoured vehicles from miles away before roughly forty-six thousand British troops advanced, contributing to around thirty-three initial invasion deaths. By contrast, British soldiers attacking on 1 July 1916 lacked wireless radios or working tanks and walked slowly behind faulty shrapnel barrages straight into uncut barbed wire and well-sited Vickers machine guns.",
+                "On the other hand, the fundamental nature of the battle itself differed completely between 1916 and 2003. At the Somme, Britain fought a brutal war of attrition against an equally industrialised German army dug into deep concrete chalk bunkers across twenty-five miles of trenches. On Day One alone Britain suffered fifty-seven thousand four hundred and seventy casualties and roughly four hundred and twenty thousand across the whole battle, only overcoming strong German defences through coordinated 1918 combined-arms tactics.",
+                "A third key factor was the stark difference between the opposing armies and enemies involved. In 1916, Britain relied heavily on hastily trained Kitchener civilian volunteers confronting seasoned German veterans backed by heavy artillery. By 2003, Britain deployed an elite, all-volunteer professional force against a weakened, sanctioned Iraqi state lacking modern air cover or satellite intelligence. Tellingly, once conventional fighting ended, even advanced high-tech drones struggled against hidden street insurgency and improvised roadside bombs across southern Iraq.",
+                "Overall, judging by how modern weapons directly kept British soldiers out of enemy firing lines, high-tech systems clearly cut immediate combat risk in 2003. Across the full comparison, however, escaping an equal-strength war of attrition and deploying experienced professional troops explained the staggering casualty gap just as much as new technology."
+              ]
+            },
+            {
+              "q_id": "6",
+              "q_label": "Question 6 (OR) — Evaluative Essay (+4 SPaG)",
+              "rubric_key": "edexcel_1hi0.p1_q56_agree_16m_spag",
+              "stem": "‘Attitudes in British society toward military recruitment and conscientious objectors changed completely between c1500 and the present.’ How far do you agree? Explain your answer.",
+              "stimulus_bullets": [
+                "compulsory parish musters and 1916 white feathers",
+                "1939 civilian tribunals and post-1960 professional volunteerism"
+              ],
+              "indicative_content": [
+                "Major shift: 1500s–1700s compulsory parish musters, impressment, and Clubmen unrest resented forced service.",
+                "1916 white feathers and harsh military tribunals jailed absolutist COs like Quakers at Dartmoor.",
+                "1939–45: fairer civilian tribunals accepted nearly 60,000 COs into ambulance or farm work; National Service ended 1960.",
+                "Post-1960 democratic dissent: CND nuclear marches and the 2003 million-strong Iraq protest became mainstream.",
+                "Clear continuity: class stigma mocked poor pre-1870 privates; some newspapers still called WWII COs shirkers.",
+                "Balanced verdict showing major legal progress in conscience rights alongside lasting debates over duty."
+              ],
+              "wagoll_paragraphs": [
+                "I partly agree that British attitudes toward recruitment and conscientious objectors changed sharply between c1500 and the present. Legal rights for objectors and the final end of forced peacetime service represent major change, yet class stigma and fierce disagreements balancing patriotic duty against personal conscience showed clear long-term continuity.",
+                "On the one hand, official attitudes toward compulsory service and pacifism shifted dramatically across the twentieth century. Earlier eras relied on Tudor parish musters, pressed sailors, and resented compulsion that provoked Civil War Clubmen protests. In 1916, Britain’s first Military Service Act triggered intense public shaming, where women handed white feathers to civilian men and biased military tribunals sentenced absolutist objectors such as Quakers to Dartmoor hard labour and lost voting rights. By contrast, public sympathy grew noticeably by 1939, leading to fair civilian tribunals permitting nearly sixty thousand objectors into farming, forestry, or ambulance work.",
+                "On the other hand, postwar society abandoned forced recruitment altogether and normalised peaceful anti-war protest. Ending peacetime National Service in 1960 reflected wide public preference for a smaller, trained all-volunteer army rather than drafting young citizens against their will. Massive CND anti-nuclear marches in the late 1950s and the million-strong London protest against the 2003 Iraq War proved that questioning government wars had moved firmly into mainstream democratic life instead of being treated as treason.",
+                "Nevertheless, important continuities persisted beneath those sweeping legal changes across British society. Between 1700 and 1870, wealthier classes regularly dismissed poor enlisted soldiers as rough outcasts until Cardwell abolished twenty-one-year contracts and peacetime flogging. Even during the Second World War, some newspaper letters and angry neighbours still branded conscientious objectors as selfish shirkers living safely while others fought, echoing tense public clashes over national loyalty during the 2003 Iraq War.",
+                "Overall, judging by how British law treated personal conscience and individual rights, change after 1916 was dramatic and unmistakable. Still, public attitudes never changed completely, because heated debates balancing individual morality against national duty have continued across every century from c1500 to today."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,594 @@
+{
+  "unit_id": "migrants_britain",
+  "board": "edexcel_1hi0",
+  "option_code": "1HI0/13",
+  "unit_title": "Migrants in Britain, c800–present and Notting Hill, c1948–c1970",
+  "spec_boundary": "c800–present",
+  "mocks": [
+    {
+      "id": "migrants_britain_mock_1",
+      "wave": "1a",
+      "title": "Hub Summative Mock Paper 1: Notting Hill 1958–59, Sandwich & Canterbury, Migration Causes & Laws",
+      "paper_html": "public/units/migrants_britain/migrants_britain_mock_1_paper.html",
+      "ms_html": "public/units/migrants_britain/migrants_britain_mock_1_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/migrants_britain/migrants_britain_mock_1_markscheme.pdf",
+      "total_marks": 52,
+      "spag_marks": 4,
+      "time_label": "1 hour 20 minutes",
+      "marking_overview": "Total is 52 marks (48 content + 4 SPaG on Q5 or Q6). Section A covers Notting Hill, c1948–c1970 (16 marks). Section B covers Migrants in Britain, c800–present (36 marks). Mark Q1(a) and Q1(b) independently. Do not compare Sources A and B in Q2(a).",
+      "sections": [
+        {
+          "heading": "Section A: Notting Hill, c1948–c1970 (16 Marks)",
+          "sources_reference": [
+            {
+              "label": "Source A",
+              "provenance": "Court report, Kensington News, September 1958, Old Bailey sentencing of nine white youths.",
+              "excerpt": "Passing exemplary sentences of four years’ imprisonment upon each of the nine young men who had set out armed with iron bars, table legs, and leather belts to attack Black residents, Mr Justice Salmon declared from the bench: “Everyone, irrespective of the colour of their skin, is entitled to walk through our streets in peace, with their heads held high...” Outside Notting Hill police stations, however, West Indian witnesses complained that constables had arrested Black householders defending their own doorsteps on Bramley Road."
+            },
+            {
+              "label": "Source B",
+              "provenance": "Claudia Jones editorial, first indoor ‘Caribbean Carnival’ programme, St Pancras Town Hall, West Indian Gazette, January 1959.",
+              "excerpt": "Out of the bitter nights of August and September in Notting Hill, when bricks smashed windows along Blenheim Crescent and families kept watch behind bolted doors, our people have refused either to be driven from London’s streets or to bow our heads in fear. Tonight’s Caribbean Carnival—broadcast across Britain with steelbands, calypso, and costume—celebrates the creative pride and unity of West Indians in Britain, while a portion of every ticket sold goes directly toward the legal defence fines of young West Indians charged during the Notting Hill disturbances."
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "1a",
+              "q_label": "Question 1(a) — Key Feature",
+              "rubric_key": "edexcel_1hi0.p1_q1_feature_2m",
+              "stem": "Describe one feature of All Saints Road as a centre of Caribbean life in Notting Hill in the 1960s.",
+              "indicative_content": [
+                "Cluster of Black-owned social, musical, and food venues serving North Kensington’s Caribbean community.",
+                "Anchored by Frank Crichlow’s Mangrove Restaurant at No. 8 All Saints Road.",
+                "Included barber shops, record stalls, and cafés used by writers, activists, and workers.",
+                "Provided a welcoming daily meeting place amid wider hostility and housing exclusion."
+              ],
+              "wagoll_paragraphs": [
+                "One feature was its Black-owned Caribbean venues serving North Kensington’s community. Anchored by Frank Crichlow’s Mangrove Restaurant at Number 8 alongside record stalls and cafés, All Saints Road hosted local workers, musicians, and activists."
+              ]
+            },
+            {
+              "q_id": "1b",
+              "q_label": "Question 1(b) — Key Feature",
+              "rubric_key": "edexcel_1hi0.p1_q1_feature_2m",
+              "stem": "Describe one feature of the Notting Hill Housing Trust founded in 1963.",
+              "indicative_content": [
+                "Charitable housing trust founded in 1963 by minister Bruce Kenrick.",
+                "Aimed to replace overcrowded Rachman-style multi-occupied slums with decent affordable flats.",
+                "Used charitable donations and council loans to buy decaying Victorian townhouses.",
+                "Rehoused nearly one thousand North Kensington residents at fair rents within five years."
+              ],
+              "wagoll_paragraphs": [
+                "One feature was its charitable mission to replace overcrowded slums with affordable family flats. Founded by Bruce Kenrick in 1963 using donations and loans, the Trust bought decaying townhouses and rehoused nearly one thousand residents."
+              ]
+            },
+            {
+              "q_id": "2a",
+              "q_label": "Question 2(a) — Source Utility (Sources A & B)",
+              "rubric_key": "edexcel_1hi0.p1_q2a_utility_8m",
+              "stem": "How useful are Sources A and B for an enquiry into responses to racial violence in Notting Hill in 1958 and 1959? Explain your answer, using Sources A and B and your knowledge of the historical context.",
+              "indicative_content": [
+                "Source A content: Mr Justice Salmon handed four-year jail terms to nine white attackers while Black witnesses reported unfair arrests.",
+                "Source A NOP/context: local Kensington News court report captures September 1958 reliably; misses May 1959 Kelso Cochrane murder.",
+                "Source B content: January 1959 televised St Pancras Caribbean Carnival raised defence fines and countered hostile stereotypes.",
+                "Source B context: Claudia Jones founded the West Indian Gazette in 1958 and helped start the Notting Hill Carnival tradition.",
+                "Source B limitation: celebratory rally editorial promotes unity and pride purposefully."
+              ],
+              "wagoll_paragraphs": [
+                "Source A is very useful for showing contrasting legal and policing responses straight after the August 1958 riots. The court report quotes Mr Justice Salmon giving four-year prison terms to nine white youths armed with iron bars, declaring equal street safety for all, while noting anger over police arresting Black residents defending doorsteps on Bramley Road. Own knowledge confirms over one hundred and forty people were arrested across four riot nights around Blenheim Crescent and Latimer Road, including many Black self-defenders. As a contemporary Kensington News court report, it reliably records courtroom remarks and local complaints, though its September 1958 date means it misses worsening trust after Kelso Cochrane’s unsolved murder in May 1959.",
+                "Source B is also very useful for showing positive Caribbean community resistance following the 1958 attacks. Claudia Jones describes the televised January 1959 St Pancras Caribbean Carnival celebrating steelbands and calypso while donating ticket money to legal defence fines for arrested Black youths. Own knowledge confirms Jones launched Britain’s first major Black newspaper, the West Indian Gazette, in March 1958 and helped inspire the later outdoor Notting Hill Carnival. Written purposefully as a celebratory rally programme editorial, its proud tone naturally emphasises unity over divisions within the community, yet that exact activist purpose makes it valuable evidence of how Caribbean leaders responded with dignity."
+              ]
+            },
+            {
+              "q_id": "2b",
+              "q_label": "Question 2(b) — Historic Environment Follow-Up",
+              "rubric_key": "edexcel_1hi0.p1_q2b_followup_4m",
+              "stem": "How could you follow up Source A to find out more about how the Metropolitan Police handled the Notting Hill riots of August–September 1958? In your answer, you must give the question you would ask and the type of source you could use.",
+              "follow_up_prompts": [
+                "1. Detail in Source A that I would follow up:",
+                "2. Question I would ask:",
+                "3. What type of source I could use:",
+                "4. How this might help answer my question:"
+              ],
+              "indicative_content": [
+                "Detail from Source A regarding complaints about police arresting Black householders on Bramley Road.",
+                "Enquiry question testing charge patterns or senior police views of racial bias during the 1958 riots.",
+                "Specific archive: Metropolitan Police station charge sheets and Home Office inquiry files, TNA MEPO 2 or HO 325.",
+                "Explain how ethnicity, location, and offence logs test claims of disproportionate charging."
+              ],
+              "wagoll_paragraphs": [
+                "Detail: West Indian witnesses complained that constables arrested Black householders defending their doorsteps on Bramley Road.",
+                "Question: What charges were brought against Black and white detainees at Notting Hill and Harrow Road stations during the 1958 riots?",
+                "Type of source: Metropolitan Police charge sheets and internal Home Office files at The National Archives in MEPO 2 and HO 325.",
+                "How it helps: Charge logs record exact addresses, offences, and witness notes for roughly one hundred and forty arrests, testing whether Black defenders faced unfair charges alongside white attackers."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Section B: Migrants in Britain, c800–present (36 Marks incl. 4 SPaG)",
+          "questions": [
+            {
+              "q_id": "3",
+              "q_label": "Question 3 — Similarity / Difference",
+              "rubric_key": "edexcel_1hi0.p1_q3_compare_4m",
+              "stem": "Explain one way in which the reasons for Viking migration to England (c800–c1066) were different from the reasons for Huguenot migration to England (c1670–c1700).",
+              "indicative_content": [
+                "Clear contrast: armed conquest for farmland and wealth versus peaceful refugees fleeing state religious persecution.",
+                "Viking detail: Great Heathen Army invaded from 865 seeking Danelaw farmland, Danegeld silver, and Jorvik trade.",
+                "Huguenot detail: 40,000–50,000 French Protestants fled Louis XIV’s dragonnades and the 1685 Edict of Fontainebleau.",
+                "Huguenots arrived unarmed seeking sanctuary and religious liberty under Charles II and William III."
+              ],
+              "wagoll_paragraphs": [
+                "One key difference was armed conquest for land versus peaceful flight from religious persecution. Between 865 and 1066, Scandinavian Vikings invaded England through armies like the Great Heathen Army to seize fertile Danelaw farmland, silver Danegeld tribute, and trading hubs like Jorvik. By contrast, forty to fifty thousand French Huguenots arrived unarmed after Louis XIV’s violent dragonnades and the 1685 Edict of Fontainebleau, seeking Protestant safety and religious freedom under Charles II and William III."
+              ]
+            },
+            {
+              "q_id": "4",
+              "q_label": "Question 4 — Explain Why",
+              "rubric_key": "edexcel_1hi0.p1_q4_explain_12m",
+              "stem": "Explain why Flemish and Walloon migrants were able to settle successfully in Sandwich and Canterbury in the sixteenth century.",
+              "stimulus_bullets": [
+                "Letters Patent from Queen Elizabeth I (1561)",
+                "‘new draperies’ and silk weaving"
+              ],
+              "indicative_content": [
+                "Elizabeth I’s 1561 Letters Patent invited Protestant Strangers to revive silted Sandwich harbour.",
+                "Guaranteed Stranger churches, such as Canterbury Cathedral’s crypt, plus self-policing consistory courts.",
+                "New draperies like bays and says plus fine silk weaving revived local trade rather than copying broadcloth.",
+                "Introduced market gardening, Continental dyeing, and trained local English apprentices.",
+                "Third aspect: shared Protestant sympathy escaping Spanish persecution under the Duke of Alba.",
+                "Community poor-relief chests prevented newcomers burdening English parish rates."
+              ],
+              "wagoll_paragraphs": [
+                "One reason Flemish and Walloon migrants settled successfully in Sandwich and Canterbury was active royal backing through Queen Elizabeth I’s July 1561 Letters Patent. Invited by Sandwich’s mayor and William Cecil to revive a harbour choked by silt, initial families quickly grew past two thousand four hundred Strangers in Sandwich and over a third of Canterbury’s population after 1575. Official royal licences allowed newcomers to worship inside their own Dutch and French churches, including Canterbury Cathedral’s crypt, and run internal community courts. Therefore, Elizabeth’s Letters Patent directly enabled successful settlement.",
+                "A second reason was valuable specialist skills in new draperies and silk weaving that brought declining towns fresh prosperity. Instead of merely copying heavy English broadcloth, Flemish and Walloon weavers produced lighter worsted fabrics called bays and says, patterned silk cloth, and profitable market-garden crops such as celery and hops. Their Continental dyeing skills boosted local tax income, trained English apprentices, and revived Sandwich’s weekly cloth market. Consequently, new draperies and silk weaving helped migrants settle successfully without constant economic hostility.",
+                "A third reason was shared Protestant sympathy and disciplined community self-help during Catholic persecution across the Low Countries. Fleeing Philip II’s harsh crackdown and the Duke of Alba’s Council of Troubles in 1567, Strangers earned strong initial goodwill as fellow Protestants facing tyranny. Crucially, their independent churches ran private poor-relief chests so needy newcomers never drained local English parish rates, easing resentment even when town councils restricted some retail shopkeeping. As a result, religious solidarity and disciplined self-help ensured successful Flemish and Walloon settlement."
+              ]
+            },
+            {
+              "q_id": "5",
+              "q_label": "Question 5 (EITHER) — Evaluative Essay (+4 SPaG)",
+              "rubric_key": "edexcel_1hi0.p1_q56_agree_16m_spag",
+              "stem": "‘Economic opportunity was the main reason for migration to Britain in the period c1700–c1900.’ How far do you agree? Explain your answer.",
+              "stimulus_bullets": [
+                "industrialisation and Irish migrants",
+                "persecution of Jews in the Russian Empire"
+              ],
+              "indicative_content": [
+                "Industrial jobs drew Irish navvies, German scientists/clerks, Italian craftsmen, and Lithuanian miners.",
+                "Great Famine 1845–52 pushed over a million starving Irish onto ships for survival, not simply higher wages.",
+                "1881 assassination of Tsar Alexander II triggered pogroms and 1882 May Laws, pushing 120,000+ Jews west.",
+                "Open Victorian border laws between 1826 and 1905 allowed refugees to stay in London’s East End, Leeds, and Manchester.",
+                "Empire trade and coerced migration brought South Asian lascars, Indian ayahs, and enslaved Africans before 1833.",
+                "Balanced verdict contrasting push factors for leaving home against Britain’s economic pull."
+              ],
+              "wagoll_paragraphs": [
+                "I partly agree that economic opportunity was the main reason for migration to Britain between c1700 and c1900. Industrial wages made Britain a powerful magnet for skilled and unskilled European workers, yet famine, violent religious pogroms, and imperial coercion drove the largest refugee and forced arrivals to leave their homelands in the first place.",
+                "On the one hand, Britain’s Industrial Revolution created massive, lasting demand for workers across busy docks, canals, mills, and railways. Hundreds of thousands of Irish navvies dug canals, laid railway lines, and worked Liverpool docks or Lancashire cotton mills chasing steady cash wages. Skilled German clerks, scientists, and sugar-bakers moved to London, Manchester, and Bradford; Italian mosaic makers and street vendors built Clerkenwell’s Little Italy; and Lithuanian miners travelled to Scottish coalfields seeking higher industrial pay than rural farms offered.",
+                "On the other hand, survival crises and violent religious persecution explain why the biggest nineteenth-century waves arrived so suddenly. During Ireland’s Great Famine from 1845 to 1852, potato blight and harsh landlord evictions forced over a million starving families onto crowded coffin ships bound for Liverpool, Glasgow, and Cardiff just to stay alive. Likewise, after Tsar Alexander II’s 1881 murder sparked deadly pogroms and the harsh 1882 May Laws, over one hundred and twenty thousand Jews fled the Russian Empire for London’s East End, Leeds, and Manchester, aided by Britain’s open border policy until 1905.",
+                "A third factor was expanding British Empire trade, political refuge, and brutal human coercion. East India Company shipping brought South Asian lascar sailors and Indian ayahs to British ports, many stranded ashore by unfair contracts and unpaid wages. Earlier in the eighteenth century, transatlantic slavery forced Africans into Britain as unpaid servants until abolition began taking hold, while political freedom sheltered European exiles such as Karl Marx and Giuseppe Mazzini.",
+                "Overall, judging by why desperate people actually left home, famine and violent persecution were just as decisive as wages for Irish and Jewish arrivals. Judging by why migrants specifically chose Britain over rival states, however, industrial economic opportunity and open ports remained the strongest draw across c1700–c1900."
+              ]
+            },
+            {
+              "q_id": "6",
+              "q_label": "Question 6 (OR) — Evaluative Essay (+4 SPaG)",
+              "rubric_key": "edexcel_1hi0.p1_q56_agree_16m_spag",
+              "stem": "‘Government legislation had a mostly negative impact on migrants’ experiences in Britain in the period c1900–present.’ How far do you agree? Explain your answer.",
+              "stimulus_bullets": [
+                "Commonwealth Immigrants Acts (1962, 1968, and 1971)",
+                "Race Relations Acts (1965, 1968, and 1976)"
+              ],
+              "indicative_content": [
+                "Restrictive border laws: 1905 Aliens Act and wartime Enemy Aliens internment in 1914–18 and 1939–40.",
+                "1962, 1968, and 1971 Commonwealth Immigrants Acts introduced vouchers and patrial ancestry rules restricting Black and Asian entry.",
+                "Later Hostile Environment rules caused the Windrush scandal harming settled citizens.",
+                "Positive entry laws: 1938 Kindertransport waivers, 1947 Polish Resettlement Act, 1948 British Nationality Act, 1972 Ugandan Asian support.",
+                "Domestic protection: 1965, 1968, and 1976 Race Relations Acts outlawed public, housing, job, and indirect discrimination.",
+                "Balanced verdict contrasting tighter borders after 1962 against stronger equality laws inside Britain."
+              ],
+              "wagoll_paragraphs": [
+                "I disagree that government legislation had a mostly negative impact on migrants’ experiences between c1900 and the present. Border laws grew increasingly restrictive after 1905 and hurt Commonwealth families deeply, yet citizenship acts, life-saving refugee schemes, and landmark Race Relations statutes transformed everyday rights and legal security for settled communities across Britain.",
+                "On the one hand, immigration laws repeatedly narrowed entry rights and fuelled painful insecurity for newcomers. The 1905 Aliens Act ended Britain’s open Victorian borders, specifically targeting poor Jewish arrivals fleeing persecution, while wartime Enemy Aliens laws interned thousands of German, Austrian, and Italian residents without trials. From the 1960s, the 1962, 1968, and 1971 Commonwealth Immigrants Acts introduced work vouchers and patrial ancestry rules targeting non-white passport-holders, setting a harsh pattern echoed decades later in the Hostile Environment and the Windrush scandal.",
+                "On the other hand, Parliament also passed generous laws enabling sanctuary, postwar rebuilding, and equal British citizenship. Emergency visa waivers in 1938 rescued nearly ten thousand mainly Jewish children through the Kindertransport, and the 1947 Polish Resettlement Act funded homes, English classes, and jobs for roughly one hundred and fifty thousand Polish veterans and families. The 1948 British Nationality Act confirmed full citizenship for Commonwealth arrivals, while the 1972 Uganda Resettlement Board helped twenty-seven thousand expelled Asians settle, followed by European Union freedom of movement from 1973 to 2020.",
+                "Above all, domestic Race Relations laws gave settled migrants vital protection against daily racism in public life. Spurred by brave grassroots campaigns like the 1963 Bristol Bus Boycott, Parliament passed the 1965 Race Relations Act banning public colour bars, the 1968 Act outlawing housing and job discrimination, and the stronger 1976 Act tackling indirect discrimination through the new Commission for Racial Equality.",
+                "Overall, judging by entry rules alone, British legislation grew noticeably harsher after 1962. Judging by the full lives of migrants settled inside Britain across c1900–present, however, citizenship acts, humanitarian rescue schemes, and Race Relations laws balanced restrictive border acts and delivered lasting legal equality."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "migrants_britain_mock_2",
+      "wave": "1a",
+      "title": "Hub Summative Mock Paper 2: Mangrove Nine, Medieval Variation, Religion c1500–1700 & NHS Impact",
+      "paper_html": "public/units/migrants_britain/migrants_britain_mock_2_paper.html",
+      "ms_html": "public/units/migrants_britain/migrants_britain_mock_2_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/migrants_britain/migrants_britain_mock_2_markscheme.pdf",
+      "total_marks": 52,
+      "spag_marks": 4,
+      "time_label": "1 hour 20 minutes",
+      "marking_overview": "Total is 52 marks (48 content + 4 SPaG on Q5 or Q6). Section A covers Notting Hill, c1948–c1970 (16 marks). Section B covers Migrants in Britain, c800–present (36 marks). Mark Q1(a) and Q1(b) independently. Do not compare Sources A and B in Q2(a).",
+      "sections": [
+        {
+          "heading": "Section A: Notting Hill, c1948–c1970 (16 Marks)",
+          "sources_reference": [
+            {
+              "label": "Source A",
+              "provenance": "Leaflet, Action Committee for the Defence of the Mangrove, ahead of 9 August 1970 protest march.",
+              "excerpt": "Twelve times in eighteen months squads of uniformed and plain-clothes officers from Notting Hill Police Station have burst into Frank Crichlow’s Mangrove Restaurant at 8 All Saints Road—turning out diners, searching kitchen pots under “drug warrant” pretexts, and finding nothing! Why do they target the Mangrove? Because on All Saints Road Black working people, writers, and youth meet with dignity instead of bowing to police harassment. March with us openly from All Saints Road past Notting Hill, Notting Dale, and Harrow Road police stations to demand: Hands Off the Mangrove!"
+            },
+            {
+              "label": "Source B",
+              "provenance": "Confidential report by PC Frank Pulley, Notting Hill Police Station, to senior officers (TNA MEPO 2), early 1970.",
+              "excerpt": "No. 8 All Saints Road, trading late at night as the Mangrove Restaurant under Trinidadian proprietor Frank Crichlow, has become a magnet for known West Indian militants, Black Power agitators associated with the British Black Panthers, and undesirable drifters from across North Kensington. Frequent drug raids and licensing objections opposing late-night refreshment renewals have proved necessary to prevent All Saints Road becoming a no-go area beyond police authority."
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "1a",
+              "q_label": "Question 1(a) — Key Feature",
+              "rubric_key": "edexcel_1hi0.p1_q1_feature_2m",
+              "stem": "Describe one feature of landlord Peter Rachman’s housing practices in Notting Hill in the late 1950s.",
+              "indicative_content": [
+                "Exploited the 1957 Rent Act loophole removing rent controls when sitting tenants left.",
+                "Used intimidation including loud parties, cut utilities, and dogs to force out white tenants.",
+                "Subdivided Victorian houses into overcrowded furnished rooms let to excluded Caribbean newcomers.",
+                "Charged inflated rents of £4 to £6 weekly while letting buildings decay."
+              ],
+              "wagoll_paragraphs": [
+                "One feature was exploiting the 1957 Rent Act loophole using intimidation, loud parties, and cut utilities to drive out protected tenants. Rachman then subdivided houses into overcrowded furnished rooms rented at inflated rates to excluded Caribbean newcomers."
+              ]
+            },
+            {
+              "q_id": "1b",
+              "q_label": "Question 1(b) — Key Feature",
+              "rubric_key": "edexcel_1hi0.p1_q1_feature_2m",
+              "stem": "Describe one feature of Caribbean ‘pardner’ (sou-sou) savings schemes in Notting Hill.",
+              "indicative_content": [
+                "Informal rotating savings club created because high-street banks refused mortgages to Black workers.",
+                "Trusted neighbours paid a fixed weekly hand, often £2 to £5, to a community banker.",
+                "Members took turns receiving the full lump-sum draw to gather deposits quickly.",
+                "Helped Caribbean families buy homes around Ladbroke Grove and North Kensington."
+              ],
+              "wagoll_paragraphs": [
+                "One feature was informal rotating community saving bypassing banks refusing mortgages to Black workers. Trusted members paid a weekly hand to a banker, taking turns collecting the full draw for house deposits around Ladbroke Grove."
+              ]
+            },
+            {
+              "q_id": "2a",
+              "q_label": "Question 2(a) — Source Utility (Sources A & B)",
+              "rubric_key": "edexcel_1hi0.p1_q2a_utility_8m",
+              "stem": "How useful are Sources A and B for an enquiry into relations between the Metropolitan Police and the Black community in Notting Hill in 1969 and 1970? Explain your answer, using Sources A and B and your knowledge of the historical context.",
+              "indicative_content": [
+                "Source A content: twelve fruitless drug raids on 8 All Saints Road in eighteen months sparked the 9 August 1970 march.",
+                "Source A NOP/context: activist leaflet uses urgent tone to mobilise marchers, yet zero-drug raid claim matches court records.",
+                "Source B content: PC Frank Pulley labels Mangrove regulars militants, agitators, and undesirable drifters.",
+                "Source B NOP/context: confidential TNA MEPO 2 memo exposes police motives candidly; confirms licensing attacks before 1971 acquittals.",
+                "Separate paragraph for each source with zero overall comparison."
+              ],
+              "wagoll_paragraphs": [
+                "Source A is very useful for showing why police raids turned the Mangrove Restaurant into a civil-rights flashpoint in 1969–70. The leaflet lists twelve fruitless drug raids in eighteen months at 8 All Saints Road and urges marchers past local police stations on 9 August 1970. Own knowledge confirms the Mangrove acted as a vital hub for writers and activists including Darcus Howe and Altheia Jones-LeCointe; when seven hundred officers confronted roughly one hundred and fifty peaceful marchers, clashes led to the Mangrove Nine riot trial. Written to mobilise protest, its urgent language is openly partisan, yet its claim that searches found no drugs matches trial evidence accurately.",
+                "Source B is also very useful because its confidential origin exposes police attitudes behind closed doors. PC Frank Pulley calls diners Black Power agitators and undesirable drifters, admitting repeated drug raids and council licensing objections aimed to stop All Saints Road becoming a no-go area. Own knowledge confirms council officials removed Frank Crichlow’s night licence despite empty searches, and all nine defendants were later acquitted of riot at the 1971 Old Bailey trial where Judge Clarke noted racial hatred on both sides. Because this MEPO 2 memo was written privately for senior officers rather than press publicity, it reveals institutional hostility unusually honestly, though one constable’s view cannot describe every officer."
+              ]
+            },
+            {
+              "q_id": "2b",
+              "q_label": "Question 2(b) — Historic Environment Follow-Up",
+              "rubric_key": "edexcel_1hi0.p1_q2b_followup_4m",
+              "stem": "How could you follow up Source B to find out more about the Mangrove Nine protest and trial of 1970? In your answer, you must give the question you would ask and the type of source you could use.",
+              "follow_up_prompts": [
+                "1. Detail in Source B that I would follow up:",
+                "2. Question I would ask:",
+                "3. What type of source I could use:",
+                "4. How this might help answer my question:"
+              ],
+              "indicative_content": [
+                "Specific quote from Source B on frequent drug raids, licensing objections, or preventing a no-go area.",
+                "Enquiry question testing how courts judged police testimony during the Mangrove Nine trial.",
+                "Specific archive: Old Bailey depositions, defence notes, and Judge Clarke’s summing up in TNA CRIM 1/5261.",
+                "Explain how sworn evidence, verdicts, and judicial remarks answer the question."
+              ],
+              "wagoll_paragraphs": [
+                "Detail: Frequent drug raids and licensing objections were used to stop All Saints Road becoming a no-go area.",
+                "Question: How did the Old Bailey court judge police witness evidence during the Mangrove Nine riot trial?",
+                "Type of source: Old Bailey trial depositions and Judge Edward Clarke’s summing-up notes at The National Archives in CRIM 1/5261.",
+                "How it helps: These court transcripts record sworn police admissions that raids found no drugs, jury acquittals on riot charges, and judicial comments on racial hatred among Notting Hill officers."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Section B: Migrants in Britain, c800–present (36 Marks incl. 4 SPaG)",
+          "questions": [
+            {
+              "q_id": "3",
+              "q_label": "Question 3 — Similarity / Difference",
+              "rubric_key": "edexcel_1hi0.p1_q3_compare_4m",
+              "stem": "Explain one way in which the experience of Jewish migrants in medieval England (c1066–1290) was similar to the experience of Jewish migrants in the East End of London (c1880–1905).",
+              "indicative_content": [
+                "Shared pattern: close urban community self-reliance alongside scapegoating and hostile laws.",
+                "Medieval detail: Jewries around synagogues in London, Lincoln, and Winchester; 1190 York massacre; 1275 Statute of Jewry.",
+                "East End detail: clustered near Whitechapel and Spitalfields synagogues, Yiddish workshops, and Jewish Free School.",
+                "Faced British Brothers’ League anti-alien rallies blaming them for slums ahead of the 1905 Aliens Act."
+              ],
+              "wagoll_paragraphs": [
+                "One similarity was that Jewish communities in both periods combined close urban support with economic and religious scapegoating. In medieval England from c1066 to 1290, Jews lived in urban Jewries around synagogues in London and Lincoln while facing the 1190 York massacre and the restrictive 1275 Statute of Jewry. Similarly, in the late nineteenth-century East End, Russian and Polish Jewish refugees built Whitechapel synagogues and Yiddish schools while facing British Brothers’ League rallies blaming them for crowded slums before the 1905 Aliens Act."
+              ]
+            },
+            {
+              "q_id": "4",
+              "q_label": "Question 4 — Explain Why",
+              "rubric_key": "edexcel_1hi0.p1_q4_explain_12m",
+              "stem": "Explain why the experiences of different migrant groups in medieval England varied so widely in the period c800–c1500.",
+              "stimulus_bullets": [
+                "legal status as royal chattels vs ‘denizens’",
+                "economic competition and guild hostility"
+              ],
+              "indicative_content": [
+                "Normans became the ruling class after 1066; Hanseatic merchants held walled autonomy at the London Steelyard.",
+                "Jews were legally chattels of the King, protected while profitable yet expelled in 1290 once Lombard bankers arrived.",
+                "Christian artisans could buy Letters of Denization granting lifelong property rights and easier assimilation.",
+                "Economic swings sparked guild hostility: Flemings targeted during the 1381 Peasants’ Revolt; Alien Subsidies from 1440.",
+                "Third aspect: religious difference inside Latin Christendom separated Jews from Christian artisans.",
+                "After 1218 Jews faced badge tabulae, guild bans, and Crusade-era violence such as Clifford’s Tower in 1190."
+              ],
+              "wagoll_paragraphs": [
+                "One reason migrant experiences varied widely between c800 and c1500 was differences in royal protection and legal status. After 1066 Normans became England’s ruling elite, and wealthy German Hanseatic traders won walled privileges at the London Steelyard under the 1474 Treaty of Utrecht. By contrast, medieval Jews lived as chattels of the King, protected while royal loans paid taxes, yet stripped of moneylending in 1275 and expelled in 1290 once Italian bankers replaced them, whereas Christian artisans could buy Letters of Denization to hold land. Therefore, legal status caused migrant experiences to vary widely.",
+                "A second reason was shifting economic competition and urban guild hostility. When royal charters welcomed skilled Flemish weavers under Edward III in 1337 to boost cloth exports, Crown officials praised newcomers. Yet local London weavers feared losing wages and jobs, turning jealousy into deadly violence during the 1381 Peasants’ Revolt when rebels killed dozens of Flemings failing the bread and cheese test. Parliament later imposed Alien Subsidies from 1440 on foreign-born householders. Consequently, economic rivalry and guild hostility caused sharp swings in how different migrants were treated.",
+                "A third reason was religious difference in a deeply Catholic society. Christian newcomers such as Flemish weavers, Low Countries brickmakers, and Italian bankers shared Latin worship, enabling intermarriage and smoother assimilation within a generation. By contrast, non-Christian Jews were barred from craft guilds, ordered after 1218 to wear distinguishing badges, and attacked during Crusade-era violence such as the 1190 York massacre at Clifford’s Tower. As a result, religious beliefs alongside law and guild rivalry explain why medieval migrant experiences varied so widely."
+              ]
+            },
+            {
+              "q_id": "5",
+              "q_label": "Question 5 (EITHER) — Evaluative Essay (+4 SPaG)",
+              "rubric_key": "edexcel_1hi0.p1_q56_agree_16m_spag",
+              "stem": "‘Religious change and persecution were the most important factor shaping migration to England in the period c1500–c1700.’ How far do you agree? Explain your answer.",
+              "stimulus_bullets": [
+                "Huguenots and the Edict of Fontainebleau (1685)",
+                "trade, skilled weavers, and global companies"
+              ],
+              "indicative_content": [
+                "Reformation persecution drove Flemish and Walloon Protestants fleeing Alba’s Council of Troubles in the 1560s.",
+                "1685 Edict of Fontainebleau pushed 40,000–50,000 French Huguenots to England aided by William III’s Royal Brief.",
+                "Cromwell’s 1656 informal readmission of Jews blended religious aims with commercial profit.",
+                "Economic pull: Elizabeth’s 1561 Letters Patent demanded new draperies; Vermuyden hired Dutchmen to drain the Fens.",
+                "Non-religious drivers: free Africans like John Blanke and global monopolies like EIC and Royal African Company.",
+                "Balanced verdict contrasting religious push from Europe against economic welcome inside England."
+              ],
+              "wagoll_paragraphs": [
+                "I partly agree that religious change and persecution were the most important factor shaping migration to England between c1500 and c1700. Religious wars across Europe pushed the largest refugee groups across the Channel, yet practical economic demand decided which migrants England welcomed and global trade brought important non-religious arrivals too.",
+                "On the one hand, European religious persecution triggered England’s biggest early modern refugee waves by far. After England turned Protestant, Spanish Catholic repression under the Duke of Alba drove Flemish and Walloon refugees to Sandwich, Canterbury, Norwich, and London throughout the 1560s. Later, Louis XIV’s 1685 Edict of Fontainebleau drove forty to fifty thousand French Huguenots to England, warmly aided by William III’s forty-thousand-pound Royal Brief. Even Oliver Cromwell’s informal readmission of Jews in 1656 mixed Puritan religious hope with practical trade ambitions.",
+                "On the other hand, English rulers welcomed Protestant migrants chiefly because of their rare, profitable economic skills. Elizabeth I’s 1561 Letters Patent required Strangers in Sandwich to teach bays, says, and deep-sea fishing techniques unavailable locally. Charles I hired Dutch engineer Cornelius Vermuyden in 1626 to drain Hatfield Chase and the Great Fen into rich taxable farmland. Likewise, skilled Huguenot masters transformed Spitalfields silk weaving, banknote paper making, watchmaking, and early Bank of England finance under Sir James Houblon.",
+                "A third factor was expanding global trade and secular court links wholly separate from Protestant religious wars. Free Africans such as royal trumpeter John Blanke, salvage diver Jacques Francis, and silk weaver Reasonable Blackman arrived through Iberian ports and royal courts seeking wages. Meanwhile, chartered monopolies including the East India Company from 1600 and the Royal African Company from 1660 brought South Asian lascar sailors and coerced African captives directly through overseas trade, while Romani communities faced harsh secular Egyptians Acts rather than religious conflict.",
+                "Overall, judging by why tens of thousands fled continental Europe, religious persecution was the sharpest single push factor. Judging by why English governments admitted newcomers and reshaped towns, however, economic self-interest and global trade shaped c1500–c1700 migration just as decisively."
+              ]
+            },
+            {
+              "q_id": "6",
+              "q_label": "Question 6 (OR) — Evaluative Essay (+4 SPaG)",
+              "rubric_key": "edexcel_1hi0.p1_q56_agree_16m_spag",
+              "stem": "‘The most significant impact of migrants on British society in the period c1900–present was on public services such as the NHS and transport.’ How far do you agree? Explain your answer.",
+              "stimulus_bullets": [
+                "Caribbean and South Asian staff in the NHS and transport",
+                "anti-racism laws, culture, and urban transformation"
+              ],
+              "indicative_content": [
+                "Post-1948 NHS relied heavily on Caribbean trainee nurses, Irish staff, and South Asian hospital doctors.",
+                "1956 London Transport Barbados recruitment staffed buses and Tube; Sislin Fay Allen became first Black woman PC in 1968.",
+                "Civil-rights activism: 1936 Cable Street, 1963 Bristol Bus Boycott, 1970 Mangrove Nine, 1976–78 Grunwick strike.",
+                "Directly spurred Race Relations Acts of 1965, 1968, and 1976 banning discrimination.",
+                "Urban and cultural renewal: East African Asians rebuilt Leicester’s Belgrave Road; Kindertransport and Polish veterans; EU workers.",
+                "Balanced verdict weighing lifesaving public-service staffing against lasting legal and cultural change."
+              ],
+              "wagoll_paragraphs": [
+                "I partly agree that migrants’ biggest impact on British society since c1900 was sustaining vital public services like the NHS and transport. Commonwealth and European workers kept postwar hospitals and buses running every day, yet courageous migrant activism reshaped British equality law and rebuilt whole urban economies and culture.",
+                "On the one hand, postwar British public services depended directly on active, large-scale overseas recruitment. Launched weeks after HMT Empire Windrush docked in 1948, the new NHS recruited thousands of Caribbean trainee nurses, Irish staff, and South Asian doctors who soon formed around a third of doctors in many industrial hospitals. Similarly, London Transport opened Barbados recruitment offices in 1956 to staff buses and Underground trains, while Sislin Fay Allen broke policing barriers in 1968 as Britain’s first Black female constable.",
+                "On the other hand, grassroots migrant campaigns transformed British law and democracy by challenging everyday racism openly. Jewish and Irish dockers stood united against fascism at Cable Street in 1936, while Paul Stephenson and Roy Hackett’s 1963 Bristol Bus Boycott defeated a local colour bar. Later, the Mangrove Nine exposed police prejudice in court and Jayaben Desai led the determined 1976–78 Grunwick strike. These campaigns pushed Parliament directly to pass the landmark Race Relations Acts of 1965, 1968, and 1976.",
+                "A third lasting impact reshaped Britain’s urban economies, food, music, and wartime survival across generations. Nearly ten thousand Kindertransport refugees and roughly one hundred and fifty thousand Polish veterans aided British society during and after the Second World War. Expelled Ugandan Asians revived Leicester’s struggling hosiery mills and turned Belgrave Road into the thriving Golden Mile after 1972, while Caribbean carnival culture, Asian restaurants, and post-2004 European workers enriched everyday British towns and shops.",
+                "Overall, judging by essential daily care for millions of patients and commuters, staffing the NHS and transport was migrants’ most immediate postwar achievement. Looking across c1900 to the present as a whole, however, equality laws and urban cultural renewal changed British society just as profoundly. Both waves left permanent marks across modern Britain."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "migrants_britain_mock_3",
+      "wave": "1a",
+      "title": "Hub Summative Mock Paper 3: 1963 Housing & Fayre, Bristol Bus Boycott, Hostility & Royal Power",
+      "paper_html": "public/units/migrants_britain/migrants_britain_mock_3_paper.html",
+      "ms_html": "public/units/migrants_britain/migrants_britain_mock_3_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/migrants_britain/migrants_britain_mock_3_markscheme.pdf",
+      "total_marks": 52,
+      "spag_marks": 4,
+      "time_label": "1 hour 20 minutes",
+      "marking_overview": "Total is 52 marks (48 content + 4 SPaG on Q5 or Q6). Section A covers Notting Hill, c1948–c1970 (16 marks). Section B covers Migrants in Britain, c800–present (36 marks). Mark Q1(a) and Q1(b) independently. Do not compare Sources A and B in Q2(a).",
+      "sections": [
+        {
+          "heading": "Section A: Notting Hill, c1948–c1970 (16 Marks)",
+          "sources_reference": [
+            {
+              "label": "Source A",
+              "provenance": "Royal Borough of Kensington Public Health Inspector report on Golborne and Colville terraces, 1963.",
+              "excerpt": "In seventeen consecutive five-storey terraces originally erected for single prosperous households with basement servants, we recorded an average of twenty-six occupants per house divided across nine separately rented rooms. Thirteen of the seventeen houses possessed no fixed bath or hot-water geyser; families queued on half-landings beside coin-slot gas rings, paraffin heaters created acute fire hazards, and damp plaster peeled above children’s beds despite gross weekly rents exceeding twenty-eight pounds per house."
+            },
+            {
+              "label": "Source B",
+              "provenance": "Rhaune Laslett’s account of the first multi-ethnic Notting Hill Neighborhood Children’s Fayre, September 1966.",
+              "excerpt": "People outside North Kensington spoke of Notting Hill only as a place of slum landlords and the 1958 riots, so we invited every community—West Indian, Irish, Ukrainian, Cypriot, and Cockney—to bring music and stalls onto the streets for a week-long Fayre. When Trinidadian pan-player Russell Henderson led his steelband trio playing from Portobello Road down toward Tavistock Square, hundreds of Black and white families danced out of tenement doorways together behind the pans."
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "1a",
+              "q_label": "Question 1(a) — Key Feature",
+              "rubric_key": "edexcel_1hi0.p1_q1_feature_2m",
+              "stem": "Describe one feature of Portobello Road market in post-war Notting Hill.",
+              "indicative_content": [
+                "Adapted rapidly to serve Notting Hill’s diverse post-war migrant populations.",
+                "Joined longstanding Jewish, Irish, and Cockney stalls with Caribbean food sellers.",
+                "Stocked yams, green bananas, saltfish, ackee, and scotch bonnet peppers.",
+                "Helped West Indian households preserve home cooking and everyday community ties."
+              ],
+              "wagoll_paragraphs": [
+                "One feature was adapting stalls beside Jewish, Irish, and Cockney traders to stock Caribbean foods like yams, green bananas, saltfish, and ackee. This let West Indian families buy familiar ingredients easily around Notting Hill."
+              ]
+            },
+            {
+              "q_id": "1b",
+              "q_label": "Question 1(b) — Key Feature",
+              "rubric_key": "edexcel_1hi0.p1_q1_feature_2m",
+              "stem": "Describe one feature of the murder of Kelso Cochrane (May 1959) and its impact on Notting Hill.",
+              "indicative_content": [
+                "Antiguan carpenter Kelso Cochrane was stabbed in an unprovoked racist attack on 17 May 1959.",
+                "Police never arrested or convicted any white attacker for the killing.",
+                "Over 1,200 Black and white mourners walked silently along Ladbroke Grove to his funeral.",
+                "Galvanised local cooperation through the Inter-Racial Friendship Co-ordinating Council."
+              ],
+              "wagoll_paragraphs": [
+                "One feature was peaceful inter-racial unity after the unsolved racist stabbing of Antiguan carpenter Kelso Cochrane in May 1959. Over 1,200 Black and white mourners marched silently along Ladbroke Grove, forming the Inter-Racial Friendship Co-ordinating Council."
+              ]
+            },
+            {
+              "q_id": "2a",
+              "q_label": "Question 2(a) — Source Utility (Sources A & B)",
+              "rubric_key": "edexcel_1hi0.p1_q2a_utility_8m",
+              "stem": "How useful are Sources A and B for an enquiry into housing conditions and community relations in Notting Hill in the 1960s? Explain your answer, using Sources A and B and your knowledge of the historical context.",
+              "indicative_content": [
+                "Source A content: 26 occupants per nine-room house, 13 of 17 lacked baths, paraffin hazards, £28+ rents.",
+                "Source A NOP/context: statutory Kensington health inspection is reliable physical proof; misses five-year council rules and self-help.",
+                "Source B content: 1966 Fayre united West Indian, Irish, Ukrainian, Cypriot, and Cockney families behind Russell Henderson’s steelband.",
+                "Source B context: merged with Claudia Jones’s 1959 carnival tradition to build the annual Notting Hill Carnival.",
+                "Source B limitation: proud founder’s account softens ongoing policing tensions around All Saints Road."
+              ],
+              "wagoll_paragraphs": [
+                "Source A is very useful for showing severe overcrowding inside 1960s Notting Hill houses. The health inspector counts twenty-six people squeezed across nine rented rooms per house, thirteen of seventeen terraces lacking baths or hot water, dangerous paraffin heaters, and weekly rents above twenty-eight pounds. Own knowledge confirms Kensington’s five-year council residency rule and private colour bars trapped Caribbean migrants in expensive furnished rooms exploited by Peter Rachman, spurring Bruce Kenrick’s Notting Hill Housing Trust in 1963. Because this is an official statutory inspection written to record physical health hazards rather than campaign for votes, its measurements are highly reliable, though it misses how tenants supported each other.",
+                "Source B is also very useful for revealing growing cross-community warmth on those exact streets by 1966. Organiser Rhaune Laslett describes inviting West Indian, Irish, Ukrainian, Cypriot, and Cockney neighbours into a week-long Fayre, where Russell Henderson’s steelband led hundreds of Black and white residents dancing from Portobello Road toward Tavistock Square. Own knowledge shows Henderson had already played at Claudia Jones’s 1959 St Pancras Carnival, and blending Jones’s Caribbean tradition with Laslett’s street Fayre created Notting Hill Carnival. Written proudly by the event’s founder, Source B celebrates harmony and plays down continuing police conflict soon exploding around the Mangrove Restaurant, yet captures real community goodwill faithfully."
+              ]
+            },
+            {
+              "q_id": "2b",
+              "q_label": "Question 2(b) — Historic Environment Follow-Up",
+              "rubric_key": "edexcel_1hi0.p1_q2b_followup_4m",
+              "stem": "How could you follow up Source A to find out more about efforts to reform slum housing in Notting Hill in the 1960s? In your answer, you must give the question you would ask and the type of source you could use.",
+              "follow_up_prompts": [
+                "1. Detail in Source A that I would follow up:",
+                "2. Question I would ask:",
+                "3. What type of source I could use:",
+                "4. How this might help answer my question:"
+              ],
+              "indicative_content": [
+                "Direct detail from Source A on missing baths, hot water, coin-slot gas rings, or £28+ rents.",
+                "Enquiry question focusing on charitable conversions or fair-rent rehousing from 1963 to 1970.",
+                "Specific archive: Notting Hill Housing Trust acquisition ledgers and rehousing files at Kensington Local Studies Archive.",
+                "Explain how ledgers quantify houses bought, bathrooms installed, and families rehoused."
+              ],
+              "wagoll_paragraphs": [
+                "Detail: Thirteen of seventeen houses lacked a fixed bath or hot-water geyser despite rents topping twenty-eight pounds weekly.",
+                "Question: How effectively did the Notting Hill Housing Trust buy and convert overcrowded houses into fair-rent flats between 1963 and 1970?",
+                "Type of source: Notting Hill Housing Trust property-acquisition ledgers and rehousing case files at Kensington Local Studies Archive.",
+                "How it helps: These ledgers count exactly how many Golborne and Colville houses were purchased, fitted with bathrooms and kitchens, and let to rehoused families at fair rents by 1970."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Section B: Migrants in Britain, c800–present (36 Marks incl. 4 SPaG)",
+          "questions": [
+            {
+              "q_id": "3",
+              "q_label": "Question 3 — Similarity / Difference",
+              "rubric_key": "edexcel_1hi0.p1_q3_compare_4m",
+              "stem": "Explain one way in which the impact of Viking settlers on York (c866–c1066) was similar to the impact of Asian migrants on Leicester (from 1945).",
+              "indicative_content": [
+                "Shared impact: both revitalised local industry and built thriving international shopping and trade streets.",
+                "Viking York detail: Coppergate workshops made combs, ironwork, beads, and silver coins linked to North Sea trade.",
+                "Asian Leicester detail: after 1972 Ugandan Asians arrived, entrepreneurs bought empty hosiery factories.",
+                "Transformed Belgrave Road into the prosperous Golden Mile of sari shops, jewellers, and restaurants."
+              ],
+              "wagoll_paragraphs": [
+                "One similarity was that both groups revived manufacturing and built lively trading streets with global links. In Viking York from c866 to c1066, settlers turned Coppergate into busy workshops crafting ironwork, bone combs, beads, and silver coins tied to North Sea and Baltic trade. Similarly, in post-1945 Leicester, South and East African Asian migrants, including expelled Ugandan Asians in 1972, bought empty hosiery factories and transformed Belgrave Road into the thriving Golden Mile of sari shops, jewellers, and restaurants."
+              ]
+            },
+            {
+              "q_id": "4",
+              "q_label": "Question 4 — Explain Why",
+              "rubric_key": "edexcel_1hi0.p1_q4_explain_12m",
+              "stem": "Explain why the equal rights campaign in Bristol in 1963 succeeded in ending the colour bar on the city’s buses.",
+              "stimulus_bullets": [
+                "organisation by the West Indian Development Council and Paul Stephenson",
+                "media coverage and national political support"
+              ],
+              "indicative_content": [
+                "Roy Hackett, Owen Henry, Audley Evans, and Prince Rowe led the WIDC alongside spokesperson Paul Stephenson.",
+                "Test interview for Guy Bailey exposed the company’s colour bar clearly; four-month peaceful bus boycott followed.",
+                "Bristol University students marched; Labour leaders Harold Wilson and Tony Benn condemned the policy.",
+                "Sir Learie Constantine intervened as High Commissioner, generating wide national TV and newspaper scrutiny.",
+                "Third aspect: lost fare income plus US civil-rights momentum pushed company and union retreat.",
+                "28 August 1963: manager Ian Patey ended the colour bar; Raghbir Singh became first non-white conductor."
+              ],
+              "wagoll_paragraphs": [
+                "One reason the 1963 Bristol equal rights campaign succeeded was tight, disciplined organisation by the West Indian Development Council and Paul Stephenson. Roy Hackett, Owen Henry, Audley Evans, and Prince Rowe worked with Stephenson to arrange a test interview for qualified Jamaican-born Guy Bailey. When Bristol Omnibus Company abruptly cancelled the interview upon learning Bailey was Black, the council exposed racial discrimination clearly and sustained a peaceful four-month bus boycott across St Pauls. Therefore, organised local leadership directly drove the campaign’s success.",
+                "A second reason was wide media coverage and strong national political backing that embarrassed both the company and union. Bristol University students marched in solidarity, Labour leaders Harold Wilson and Tony Benn spoke out publicly, and Trinidadian High Commissioner Sir Learie Constantine added valuable diplomatic weight. Television and national newspaper stories challenged local Transport and General Workers’ Union excuses that white crews would strike, forcing national union leaders to reject racial bans openly. Consequently, media pressure and political support pushed Bristol towards ending the colour bar.",
+                "A third reason was falling company profits combined with rising international civil-rights momentum. Losing fares along busy inner-city routes worried the state-owned Tilling Group financially, while national union bosses stepped in to override local branch prejudice. On 28 August 1963, the exact day of Martin Luther King’s March on Washington, general manager Ian Patey officially scrapped the colour bar, and Sikh graduate Raghbir Singh soon joined as Bristol’s first non-white bus conductor. As a result, economic pressure and civil-rights momentum completed the campaign’s victory in 1963."
+              ]
+            },
+            {
+              "q_id": "5",
+              "q_label": "Question 5 (EITHER) — Evaluative Essay (+4 SPaG)",
+              "rubric_key": "edexcel_1hi0.p1_q56_agree_16m_spag",
+              "stem": "‘Migrants in nineteenth-century Liverpool and the East End of London faced hostility mainly because of economic competition for jobs and housing.’ How far do you agree? Explain your answer.",
+              "stimulus_bullets": [
+                "casual dock labour and tenements",
+                "anti-Catholic sectarianism and antisemitism"
+              ],
+              "indicative_content": [
+                "Economic spark: Irish famine arrivals crowded Scotland Road cellars competing for casual Liverpool dock shifts.",
+                "120,000+ Jewish refugees crowded Whitechapel and Spitalfields rookeries; 1901 British Brothers’ League targeted sweated wages.",
+                "Liverpool sectarianism: Orange lodges, Protestant preachers, and Punch cartoons attacking Irish Catholics and typhus.",
+                "East End antisemitism: Yiddish signs, Sabbath observance, and false 1888 Whitechapel Leather Apron rumours.",
+                "Charles Booth’s surveys showed Jewish tailors filled distinct ready-made garment work rather than stealing English jobs.",
+                "Balanced verdict contrasting material competition as trigger against religious and press prejudice targeting specific groups."
+              ],
+              "wagoll_paragraphs": [
+                "I partly agree that economic competition for jobs and housing drove hostility in nineteenth-century Liverpool and London’s East End. Fierce pressure over casual wages and crowded slums sparked everyday resentment, yet deep religious sectarianism, ancient antisemitism, and hostile newspapers decided which specific communities took the blame.",
+                "On the one hand, real material competition hit Britain’s poorest urban neighbourhoods extremely hard. After Ireland’s Great Famine began in 1845, hundreds of thousands of desperate arrivals crowded damp Scotland Road cellars in Liverpool and competed at dock gates for casual daily shifts, sparking angry accusations of undercutting wages. Similarly, when over one hundred and twenty thousand Russian and Polish Jews settled across barely two square miles of Whitechapel, Spitalfields, and Stepney after 1881, soaring rents and long hours in small tailoring workshops fuelled the British Brothers’ League campaign of 1901 blaming newcomers for sweated pay.",
+                "On the other hand, job rivalry alone cannot explain why Irish Catholics and Jews faced far harsher abuse than Scottish or German arrivals. In Liverpool, fierce Protestant and Catholic sectarianism grew around Orange lodges and hostile preachers, triggering violent street riots and separate school rows. Meanwhile, Punch cartoons regularly mocked Irish migrants as dangerous rebels or blamed them for spreading typhus during 1847, proving deep cultural and religious prejudice operated far beyond dock wages.",
+                "A third factor in London’s East End was visible cultural difference magnified by ancient antisemitism and sensational press coverage. Yiddish shop signs, Saturday Sabbath observance, and kosher butchers made Jewish refugees stand out easily from English neighbours. During the 1888 Whitechapel murders, newspapers even whipped up false rumours blaming a Jewish Leather Apron suspect, even though Charles Booth’s social survey showed Jewish tailors mostly built a separate ready-made clothing trade rather than taking English factory jobs.",
+                "Overall, judging by what created daily anger among struggling neighbours, scarce housing and casual jobs lit the initial spark. Looking closely at why Irish and Jewish residents specifically suffered organised abuse, however, religious sectarianism, antisemitism, and press scapegoating were equally decisive across both cities."
+              ]
+            },
+            {
+              "q_id": "6",
+              "q_label": "Question 6 (OR) — Evaluative Essay (+4 SPaG)",
+              "rubric_key": "edexcel_1hi0.p1_q56_agree_16m_spag",
+              "stem": "‘Across the period c800–c1700, the attitude of the monarch was the decisive factor determining whether migrants were welcomed in England.’ How far do you agree? Explain your answer.",
+              "stimulus_bullets": [
+                "royal charters, Letters Patent, and the 1290 Expulsion",
+                "local communities, craft guilds, and Parliament"
+              ],
+              "indicative_content": [
+                "Royal power: William I invited Rouen Jews; Henry I protected them; Edward I expelled them in 1290.",
+                "Elizabeth I’s 1561 Letters Patent welcomed Flemings; Cromwell readmitted Jews in 1656; William III aided Huguenots.",
+                "Local backlash overrode kings: 1190 York massacre, 1381 Fleming murders, 1517 Evil May Day apprentice riots.",
+                "Fenlanders sabotaged Vermuyden’s drainage works; Parliament levied 1440 Alien Subsidies and blocked 1709 naturalisation.",
+                "Early conquest era c800–1066: Vikings forced the Danelaw at Wedmore; Normans seized the Crown itself in 1066.",
+                "Balanced verdict contrasting state legal permission with street-level guild economics and religion."
+              ],
+              "wagoll_paragraphs": [
+                "I partly agree that the monarch’s attitude decided whether migrants were welcomed between c800 and c1700. After 1066 royal charters and expulsion orders controlled legal entry into England, yet craft guilds, local riots, Parliament, and early military conquest repeatedly limited or overrode royal wishes on the ground.",
+                "On the one hand, monarchs repeatedly shaped migrant safety directly through royal law and charters. William I invited Rouen Jews after 1066 and Henry I’s charter protected their trade, whereas Edward I’s 1275 Statute of Jewry and 1290 Expulsion ended England’s medieval Jewish community completely. Later, Edward III invited Flemish weavers in 1337, Edward VI chartered London’s Stranger churches in 1550, Elizabeth I issued the 1561 Letters Patent for Sandwich, Cromwell informally readmitted Jews in 1656, and William III backed Huguenot refugees with generous royal briefs.",
+                "On the other hand, local communities and angry craft guilds frequently defied royal protection directly on the streets. Despite charters promising safety, northern mobs killed York’s Jews at Clifford’s Tower in 1190, and resentful London weavers murdered dozens of Flemings during the 1381 Peasants’ Revolt. In 1517, apprentices attacked protected foreign craftsmen during Evil May Day, while Fenland locals smashed Dutch drainage channels built for Charles I by Cornelius Vermuyden throughout the 1630s.",
+                "A third crucial factor was Parliament and early medieval conquest limiting royal freedom completely. Parliament pressured monarchs by passing Alien Subsidies taxing foreign residents from 1440 and later blocked naturalisation plans for poor refugees. Moreover, between c800 and 1066, migration did not depend on English royal welcome at all: Viking armies forced King Alfred to concede the Danelaw in 878, and Duke William conquered England’s throne itself in 1066.",
+                "Overall, judging by formal legal permission to enter and settle after 1066, English monarchs held decisive state power. Judging by everyday safety and genuine welcome inside towns and villages across all nine centuries, however, local guilds, shared religion, Parliament, and military force mattered just as much as the Crown. Neither factor worked alone across this long medieval and early modern span."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,762 @@
+{
+  "unit_id": "cme_new",
+  "board": "edexcel_1hi0",
+  "option_code": "1HI0/P5",
+  "unit_title": "Conflict in the Middle East, 1945–95",
+  "spec_boundary": "1945–95",
+  "mocks": [
+    {
+      "id": "cme_mock_a",
+      "wave": "1a",
+      "title": "Predicted Mock Paper A (Mock Paper 1): 1948–49 War, Gaza Raid & Oslo II",
+      "paper_html": "public/units/cme_new/cme_mock_a.html",
+      "ms_html": "public/units/cme_new/cme_mock_a_mark_scheme.html",
+      "also_write_html": [
+        "public/units/cme_new/cme_mock_a_model_answers.html"
+      ],
+      "pdf_path": "public/pdfs/mocks/cme_new/cme_mock_a_mark_scheme.pdf",
+      "total_marks": 32,
+      "spag_marks": 0,
+      "time_label": "55 minutes",
+      "marking_overview": "Apply positive best-fit marking within the 1945–95 boundary. Zero SPaG marks on Paper 2 Period Study. Mark Q1(a) and Q1(b) independently (4m each). For Q3, candidates choose TWO of three options (16m total); all three options are provided below.",
+      "sections": [
+        {
+          "heading": "Paper 2 Period Study: Conflict in the Middle East, 1945–95 (32 Marks)",
+          "questions": [
+            {
+              "q_id": "1a",
+              "q_label": "Question 1(a) — Consequence",
+              "rubric_key": "edexcel_1hi0.p2p_q1_consequence_4m",
+              "stem": "Explain one consequence of Israeli attacks on Gaza in 1955.",
+              "indicative_content": [
+                "Operation Black Arrow in February 1955 killed thirty-eight Egyptian soldiers and humiliated Nasser’s army.",
+                "Pushed President Nasser to break the Western arms monopoly via the September 1955 Czech Arms Deal.",
+                "Brought over two hundred MiG-15 jets, tanks, and artillery from Czechoslovakia, accelerating the arms race.",
+                "Escalated cross-border fedayeen raids and helped trigger the 1956 Suez Crisis."
+              ],
+              "wagoll_paragraphs": [
+                "One consequence of Israel’s February 1955 Gaza raid was pushing Egyptian President Nasser into the Soviet-backed Czech Arms Deal in September 1955. Killing thirty-eight Egyptian soldiers exposed how poorly equipped Egypt’s army was. Consequently, Nasser bought over two hundred MiG-15 jets, tanks, and artillery from Czechoslovakia, sharply escalating the Middle East arms race."
+              ]
+            },
+            {
+              "q_id": "1b",
+              "q_label": "Question 1(b) — Consequence",
+              "rubric_key": "edexcel_1hi0.p2p_q1_consequence_4m",
+              "stem": "Explain one consequence of the expulsion of the PLO from Jordan in 1970.",
+              "indicative_content": [
+                "Forced Yasser Arafat to move PLO headquarters and thousands of armed fighters into southern Lebanon.",
+                "Cross-border rocket attacks and raids triggered heavy Israeli retaliatory strikes inside Lebanon.",
+                "Destabilised Lebanon’s Christian–Muslim political balance, helping spark the 1975 Lebanese Civil War.",
+                "Led to creation of the Black September group, later carrying out the 1972 Munich Olympics attack."
+              ],
+              "wagoll_paragraphs": [
+                "One consequence of expelling the PLO from Jordan during Black September in 1970 was Yasser Arafat moving PLO headquarters into southern Lebanon. Operating from refugee camps, fighters launched cross-border attacks into northern Israel, sparking retaliatory Israeli strikes. Consequently, armed militias upset Lebanon’s fragile balance between Christians and Muslims, helping ignite the 1975 Lebanese Civil War."
+              ]
+            },
+            {
+              "q_id": "2",
+              "q_label": "Question 2 — Analytical Narrative Account",
+              "rubric_key": "edexcel_1hi0.p2p_q2_narrative_8m",
+              "stem": "Write a narrative account analysing key events of the Arab-Israeli war from 1948 to 1949.",
+              "stimulus_bullets": [
+                "The declaration of the State of Israel, May 1948",
+                "UN-brokered truces"
+              ],
+              "indicative_content": [
+                "14 May 1948: Ben-Gurion declares the State of Israel; five Arab League armies invade the next day.",
+                "Early weeks: Israeli forces outnumbered while Transjordan’s Arab Legion seizes East Jerusalem.",
+                "June 1948: UN mediator Count Bernadotte secures the first of two UN-brokered truces.",
+                "Israel uses truce pauses better, forming the IDF and smuggling vital Czech weapons.",
+                "Arab states fail to coordinate because rivals such as King Abdullah chase separate territorial aims.",
+                "1949 Rhodes Armistice: Israel secures 78% of Palestine; over 700,000 Palestinians become refugees."
+              ],
+              "wagoll_paragraphs": [
+                "The regional war began on 14 May 1948 when David Ben-Gurion issued the declaration of the State of Israel in Tel Aviv as British forces withdrew. The next day, five Arab League armies from Egypt, Transjordan, Syria, Lebanon, and Iraq invaded Palestine intending to overturn the UN Partition Plan. Initially outnumbered and desperately short of heavy weapons, Israeli forces struggled while Transjordan’s well-equipped, British-trained Arab Legion captured East Jerusalem.",
+                "A decisive turning point arrived in June 1948 when UN mediator Count Folke Bernadotte negotiated the first of two UN-brokered truces. Despite a formal international arms embargo, Israel used the pause far more effectively than its rivals. Ben-Gurion merged separate underground militias into the disciplined Israel Defense Forces and smuggled rifles, artillery, and fighter aircraft from Czechoslovakia. Meanwhile, Arab armies stayed badly divided because rival leaders chased conflicting aims, such as King Abdullah wanting control over the West Bank.",
+                "Consequently, when fighting resumed in July and October 1948, the better-equipped IDF seized the initiative across every front, breaking the West Jerusalem siege and clearing the Galilee and Negev Desert. Exhausted Arab states signed separate 1949 Rhodes Armistice agreements mediated by Ralph Bunche. Israel secured seventy-eight per cent of Mandatory Palestine, Jordan annexed the West Bank, Egypt held the Gaza Strip, and over seven hundred thousand Palestinian Arabs became refugees in al-Nakba."
+              ]
+            },
+            {
+              "q_id": "3",
+              "q_label": "Question 3 — Importance (Answer Two of Three Options)",
+              "rubric_key": "edexcel_1hi0.p2p_q3_importance_8m",
+              "stem": "Explain two of the following:",
+              "options": [
+                {
+                  "option_label": "Option 1",
+                  "stem": "The importance of US aid to Israel for the consolidation of the new state in the years 1949–54.",
+                  "indicative_content": [
+                    "1950 Law of Return and airlifts doubled Israel’s Jewish population from 650,000 to over 1.4 million by 1952.",
+                    "Prevented economic collapse during rationing and crowded ma’abarot transit camps.",
+                    "1949 US Export-Import Bank $100 million loan, government grants, and American Jewish donations supplied currency.",
+                    "Funded permanent housing, farming machinery, irrigation, and frontier kibbutzim in Galilee and the Negev.",
+                    "Anchored fragile 1949 armistice lines physically alongside compulsory IDF reserve defence."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, US financial aid was vital for consolidating Israel between 1949 and 1954 because it prevented severe economic collapse during mass immigration. Under the 1950 Law of Return and airlifts such as Operation Magic Carpet, Israel’s Jewish population more than doubled from around six hundred and fifty thousand to over 1.4 million by 1952. Forced to ration food strictly and house newcomers inside canvas ma’abarot transit camps, Israel relied on a hundred-million-dollar US Export-Import Bank loan in 1949, government grants, and private American donations to feed, employ, and resettle immigrant families safely.",
+                    "Second, US aid enabled Israel to turn fragile 1949 armistice borders into permanently settled, defensible frontiers. Paying for permanent concrete homes, farm machinery, irrigation pipes, and new agricultural frontier settlements across the Galilee and Negev moved newcomers out of temporary camps and anchored Israel’s presence firmly on disputed land. Paired with compulsory IDF conscription and rapid citizen reserves, those US-funded farming communities could mobilise swiftly against cross-border raids. Therefore, American funding provided both the economic stability and the secure populated borders Israel needed to survive and consolidate during its earliest years. Without American credit and donations, early Israel would have struggled desperately to absorb newcomers."
+                  ]
+                },
+                {
+                  "option_label": "Option 2",
+                  "stem": "The importance of the Cairo Conference, 1964, for the growth of Fatah and the PLO.",
+                  "indicative_content": [
+                    "January 1964 Arab League summit convened by Nasser created the Palestine Liberation Organization.",
+                    "First Palestinian National Council met in East Jerusalem in May 1964 adopting the National Charter.",
+                    "Established the Palestine Liberation Army, giving Palestinians a formal international political body.",
+                    "Distrust of Nasser’s control pushed Yasser Arafat’s Fatah into independent raids from January 1965.",
+                    "After 1967 defeat and the 1968 Battle of Karameh, Fatah won the PLO chairmanship in 1969."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, the January 1964 Cairo Conference was directly important because it built the formal institutional structure of the Palestine Liberation Organization. Convened by Egyptian President Nasser and the Arab League to coordinate opposition to Israel’s National Water Carrier, the summit led directly to the First Palestinian National Council meeting in East Jerusalem in May 1964 under Ahmad Shukeiri. Adopting the Palestinian National Charter and creating the Palestine Liberation Army gave Palestinians a recognised regional political voice and formal representation rather than treating them purely as helpless refugees.",
+                    "Second, the conference indirectly fuelled the rapid growth of Yasser Arafat’s independent guerrilla movement, Fatah. Arafat deeply distrusted the Cairo-backed PLO, suspecting rival Arab rulers wanted to control Palestinian resistance for their own national interests rather than liberation. Determined to act independently, Fatah launched its first armed raids into Israel in January 1965. When regular Arab armies suffered crushing humiliation in the 1967 Six-Day War while Fatah fighters resisted fiercely at Karameh in 1968, Arafat won the PLO chairmanship in 1969, uniting Fatah’s popular prestige with the structure created at Cairo. Thus, Cairo created the political vessel that Fatah later turned into a mass liberation movement."
+                  ]
+                },
+                {
+                  "option_label": "Option 3",
+                  "stem": "The importance of Oslo II, 1995, for the Middle East peace process.",
+                  "indicative_content": [
+                    "September 1995 accord extended Oslo I beyond Gaza and Jericho across the West Bank.",
+                    "Divided West Bank into Area A, Area B, and Area C, transferring daily self-rule in major towns.",
+                    "Paved the way for Palestinian elections in January 1996 under the Palestinian National Authority.",
+                    "Left over 60% of the West Bank in Area C and postponed Jerusalem, refugees, and settlements.",
+                    "Provoked Hamas bombings and Israeli extremist backlash culminating in Rabin’s November 1995 assassination."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, the Oslo II Accord of September 1995 mattered greatly for the peace process because it delivered the most concrete transfer of land and self-government to Palestinians yet achieved. Expanding Oslo I beyond Gaza and Jericho, it divided the West Bank into Area A under full Palestinian control, Area B under shared security, and Area C under full Israeli military control. Transferring populated towns like Bethlehem, Ramallah, and Nablus and preparing January 1996 Palestinian elections turned diplomatic handshakes into working daily self-rule on the ground for millions of Palestinians.",
+                    "Second, however, Oslo II exposed the fragile limits of peace and sparked violent backlash that nearly destroyed the process. Leaving over sixty per cent of the West Bank in Area C while delaying hard final-status issues such as Jerusalem, refugees, and Israeli settlements angered Palestinian militants, who continued deadly Hamas bombings. Meanwhile, Israeli right-wing extremists fiercely branded Prime Minister Yitzhak Rabin a traitor for trading biblical land. On 4 November 1995, Yigal Amir assassinated Rabin at a Tel Aviv peace rally, robbing the peace process of its key Israeli architect ahead of the 1996 election. Consequently, Oslo II marked both the high point and the tragic stalling of 1990s peacemaking."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cme_mock_b",
+      "wave": "1b",
+      "title": "Predicted Mock Paper B: UAR (1958), Yom Kippur War & Sadat’s Visit to Israel",
+      "paper_html": "public/units/cme_new/cme_mock_b.html",
+      "ms_html": "public/units/cme_new/cme_mock_b_mark_scheme.html",
+      "pdf_path": "public/pdfs/mocks/cme_new/cme_mock_b_mark_scheme.pdf",
+      "total_marks": 32,
+      "spag_marks": 0,
+      "time_label": "55 minutes",
+      "marking_overview": "Apply positive best-fit marking within the 1945–95 boundary. Zero SPaG marks on Paper 2 Period Study. Mark Q1(a) and Q1(b) independently (4m each). For Q3, candidates choose TWO of three options (16m total); all three options are provided below.",
+      "sections": [
+        {
+          "heading": "Paper 2 Period Study: Conflict in the Middle East, 1945–95 (32 Marks)",
+          "questions": [
+            {
+              "q_id": "1a",
+              "q_label": "Question 1(a) — Consequence",
+              "rubric_key": "edexcel_1hi0.p2p_q1_consequence_4m",
+              "stem": "Explain one consequence of the formation of the UAR in 1958.",
+              "indicative_content": [
+                "Merged Egypt and Syria under Nasser, placing unified leadership across Israel’s northern and southern borders.",
+                "Alarmed pro-Western monarchies, prompting Jordan and Iraq to form a short-lived rival Arab Federation.",
+                "Encouraged nationalist officers to overthrow Iraq’s pro-British King Faisal II in July 1958.",
+                "Led Britain and the United States to rush troops into Jordan and Lebanon during summer 1958."
+              ],
+              "wagoll_paragraphs": [
+                "One consequence of forming the United Arab Republic in February 1958 was sharper regional alarm across Israel, pro-Western Arab monarchies, and Western capitals. Uniting Egypt and Syria placed President Nasser’s forces on both Israeli borders and encouraged Iraqi officers to topple pro-British King Faisal II in July 1958. Consequently, Britain and America rushed troops into Jordan and Lebanon to block Nasser’s rising influence."
+              ]
+            },
+            {
+              "q_id": "1b",
+              "q_label": "Question 1(b) — Consequence",
+              "rubric_key": "edexcel_1hi0.p2p_q1_consequence_4m",
+              "stem": "Explain one consequence of the setting up of the Palestinian National Authority.",
+              "indicative_content": [
+                "Created after the 1993 Oslo Accords to govern daily life inside Gaza and parts of the West Bank.",
+                "Placed Yasser Arafat in charge of Palestinian schools, hospitals, local taxes, and a police force.",
+                "Gave Palestinians formal limited self-rule inside populated cities for the first time since 1948.",
+                "Deepened internal splits as Hamas rejected Israel’s existence and staged attacks undermining Arafat."
+              ],
+              "wagoll_paragraphs": [
+                "One consequence of creating the Palestinian National Authority after the 1993 Oslo Accords was giving Palestinians limited self-government inside Gaza and Jericho for the first time. Headed by Yasser Arafat, the authority ran local schools, clinics, taxes, and its own police force. Yet deep divisions soon grew because Hamas rejected Oslo and staged bombings that undermined both Arafat’s credibility and Israeli public trust."
+              ]
+            },
+            {
+              "q_id": "2",
+              "q_label": "Question 2 — Analytical Narrative Account",
+              "rubric_key": "edexcel_1hi0.p2p_q2_narrative_8m",
+              "stem": "Write a narrative account analysing the key events of the Yom Kippur War, 1973, and its aftermath.",
+              "stimulus_bullets": [
+                "the surprise attack on Yom Kippur",
+                "UN Resolution 338"
+              ],
+              "indicative_content": [
+                "6 October 1973: Egypt and Syria launch coordinated surprise attack during Yom Kippur and Ramadan.",
+                "Egypt blasts through Israel’s Bar-Lev Line using water cannons under Soviet SAM missile cover; Syria advances in Golan.",
+                "Massive US weapons airlift ordered by President Nixon helps Israel push Syria back and cross west of the Suez Canal.",
+                "Israel encircles Egypt’s Third Army in Sinai, prompting Soviet intervention threats and US nuclear alert.",
+                "22 October 1973: UN Resolution 338 imposes ceasefire and calls for direct peace negotiations.",
+                "Arab OPEC oil embargo quadruples oil prices, prompting Kissinger’s shuttle diplomacy toward disengagement talks."
+              ],
+              "wagoll_paragraphs": [
+                "On 6 October 1973, Egyptian and Syrian armies launched a coordinated surprise attack on Yom Kippur, catching Israeli commanders badly off guard. Egyptian engineers used high-pressure water cannons to slice through Israel’s fortified Bar-Lev Line across the Suez Canal, sheltered beneath Soviet surface-to-air missiles, while Syrian tanks drove deep into the Golan Heights. Heavy early Israeli tank and aircraft losses shattered the belief that Israel’s military could never be challenged.",
+                "Consequently, President Nixon authorised a huge emergency American airlift of weapons and aircraft so Israeli reserves could turn both fronts around. Israeli forces halted Syria’s advance in the Golan Heights before General Ariel Sharon crossed to the west bank of the Suez Canal, encircling Egypt’s Third Army inside Sinai. As Moscow threatened direct military intervention to rescue Egypt, superpower tension spiked and Washington placed American forces on nuclear alert.",
+                "Fearing wider global war, both superpowers pressed the Security Council to pass UN Resolution 338 on 22 October 1973, ordering a ceasefire and urging direct peace talks. Immediately afterwards, Arab OPEC producers cut supplies and quadrupled oil prices in the 1973 Oil Crisis, squeezing Western economies hard. Therefore, American Secretary of State Henry Kissinger launched urgent shuttle diplomacy, opening disengagement agreements that eventually paved the way for Camp David peace talks."
+              ]
+            },
+            {
+              "q_id": "3",
+              "q_label": "Question 3 — Importance (Answer Two of Three Options)",
+              "rubric_key": "edexcel_1hi0.p2p_q3_importance_8m",
+              "stem": "Explain two of the following:",
+              "options": [
+                {
+                  "option_label": "Option 1",
+                  "stem": "The importance of the refugee status of Palestinian Arabs for Israel's relations with Egypt.",
+                  "indicative_content": [
+                    "Over 200,000 displaced Palestinians crowded into Egyptian-controlled Gaza without citizenship or steady work.",
+                    "Harsh camp poverty fuelled young fighters joining fedayeen raids across southern Israel.",
+                    "Israel blamed Cairo for cross-border attacks and retaliated harshly inside Egyptian territory.",
+                    "February 1955 Gaza Raid killed 38 Egyptian soldiers, humiliating Nasser’s young government.",
+                    "Pushed Nasser into the September 1955 Czech Arms Deal and escalated tension toward the 1956 Suez War."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, Palestinian refugee status mattered deeply for Israel–Egypt relations because displaced families turned Egyptian-ruled Gaza into an unstable armed flashpoint. Following the 1948–49 war, more than two hundred thousand Palestinian refugees crowded into impoverished Gaza camps without citizenship, farmland, or steady livelihoods. Anger and despair encouraged young refugees to join fedayeen fighters slipping across the armistice line to sabotage pipelines, attack border villages, and ambush Israeli patrols. Consequently, the unresolved refugee crisis prevented normal calm along Egypt’s frontier and kept both states hostile throughout the early 1950s.",
+                    "Second, violence growing out of those refugee camps pushed Israeli and Egyptian governments straight into a dangerous escalation cycle under President Nasser. Holding Egypt accountable for cross-border raids, Israel struck an Egyptian army post during the February 1955 Gaza Raid, killing thirty-eight Egyptian soldiers. Humiliated by that devastating blow, Nasser sought modern Soviet weaponry through the September 1955 Czech Arms Deal to restore pride and shield Gaza. Therefore, Palestinian refugee status turned simmering border friction into the open arms race and rising mutual distrust culminating directly in the 1956 Suez War between Israel, Egypt, Britain, and France, reshaping regional rivalries."
+                  ]
+                },
+                {
+                  "option_label": "Option 2",
+                  "stem": "The importance of Syria’s support for Fatah for border tension between Israel and Syria.",
+                  "indicative_content": [
+                    "Radical Ba’ath leaders backed Fatah from 1965 to outshine Egypt’s Nasser as champions of Palestinian liberation.",
+                    "Damascus provided training camps, weapons, money, and radio propaganda for Yasser Arafat’s guerrillas.",
+                    "Fatah fighters raided northern Israel across Jordanian and Lebanese borders to sabotage infrastructure.",
+                    "Israel answered with heavy artillery duels, water-project strikes, and shooting down six Syrian MiGs in April 1967.",
+                    "False Soviet warning of an Israeli invasion drove Egypt into Sinai, turning border tension into the Six-Day War."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, Syria’s backing for Fatah from 1965 onwards sharply increased Israel–Syria border hostility by turning northern frontiers into an active guerrilla front. Radical Ba’ath rulers in Damascus wanted to prove they supported Palestinian resistance more boldly than Egypt’s President Nasser. Accordingly, Syria supplied Yasser Arafat’s Fatah movement with training camps, weapons, funding, and radio broadcasts. From these bases, guerrillas slipped into northern Israel—often through Jordan or Lebanon—to bomb roads, water pipes, and border farms, convincing Israeli leaders Damascus was sponsoring constant undeclared war across the Galilee frontier.",
+                    "Second, Syrian support triggered severe Israeli retaliation that spiralled directly into regional crisis during spring 1967. As Fatah attacks increased sharply across northern villages, Israeli forces hit Syrian military positions and water-diversion works along the Golan Heights, culminating in April 1967 air battles where Israel shot down six Syrian MiG jets. Fearing a wider invasion, Syria relayed alarming intelligence warnings via Moscow to Cairo, prompting Nasser to deploy troops into Sinai and close the Straits of Tiran. Thus, Syrian backing for Fatah turned local clashes into the June 1967 Six-Day War, reshaping regional borders and rivalries permanently across Israel’s northern frontier."
+                  ]
+                },
+                {
+                  "option_label": "Option 3",
+                  "stem": "The importance of Sadat's visit to Israel, 1977, for diplomatic negotiations.",
+                  "indicative_content": [
+                    "November 1977 flight to Jerusalem shattered thirty years of Arab refusal to recognise Israel.",
+                    "Addressed the Knesset directly, overturning the 1967 Khartoum Three Nos through public diplomacy.",
+                    "Offered lasting peace and security in exchange for withdrawal from occupied Arab lands.",
+                    "Pressured Israeli Prime Minister Menachem Begin and US President Jimmy Carter into serious bargaining.",
+                    "Led directly to the 1978 Camp David Accords and 1979 Egypt–Israel Peace Treaty despite Arab isolation."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, Egyptian President Anwar Sadat’s dramatic flight to Jerusalem in November 1977 transformed diplomatic negotiations by shattering nearly thirty years of frozen hostility. Previously, Arab states followed the 1967 Khartoum policy rejecting recognition, negotiation, or peace with Israel. By stepping off his aircraft in Israel and addressing the Knesset directly, Sadat publicly accepted Israel’s right to exist in exchange for returning captured land. That bold move reassured sceptical Israeli voters that diplomacy might achieve genuine security where repeated costly wars had failed since 1948.",
+                    "Second, Sadat’s visit forced reluctant American and Israeli leaders into concrete treaty negotiations. Even though early talks quickly jammed over West Bank settlements and Palestinian self-rule, Sadat’s public goodwill made abandoning peace talks politically damaging for both Washington and Jerusalem. Consequently, President Jimmy Carter invited Sadat and Prime Minister Menachem Begin to Camp David in September 1978, producing the 1979 Egypt–Israel Peace Treaty returning Sinai to Egypt. Although rival Arab states expelled Egypt temporarily from the Arab League, Sadat’s visit broke diplomatic deadlock permanently and secured the Middle East’s first lasting Arab–Israeli peace treaty, setting a lasting precedent for later talks."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cme_mock_c",
+      "wave": "1b",
+      "title": "Predicted Mock Paper C: 1970s Diplomacy, UAR Tension & Arafat at the UN (1974)",
+      "paper_html": "public/units/cme_new/cme_mock_c.html",
+      "ms_html": "public/units/cme_new/cme_mock_c_mark_scheme.html",
+      "pdf_path": "public/pdfs/mocks/cme_new/cme_mock_c_mark_scheme.pdf",
+      "total_marks": 32,
+      "spag_marks": 0,
+      "time_label": "55 minutes",
+      "marking_overview": "Apply positive best-fit marking within the 1945–95 boundary. Zero SPaG marks on Paper 2 Period Study. Mark Q1(a) and Q1(b) independently (4m each). For Q3, candidates choose TWO of three options (16m total); all three options are provided below.",
+      "sections": [
+        {
+          "heading": "Paper 2 Period Study: Conflict in the Middle East, 1945–95 (32 Marks)",
+          "questions": [
+            {
+              "q_id": "1a",
+              "q_label": "Question 1(a) — Consequence",
+              "rubric_key": "edexcel_1hi0.p2p_q1_consequence_4m",
+              "stem": "Explain one consequence of the PFLP airplane hijacks of 1970.",
+              "indicative_content": [
+                "September 1970 PFLP forced international airliners to Dawson’s Field airstrip inside Jordan and destroyed them.",
+                "Public humiliation proved armed Palestinian factions openly challenged King Hussein’s sovereignty.",
+                "King Hussein launched the Black September military crackdown to regain control of Amman.",
+                "Thousands of armed PLO fighters were expelled from Jordan and relocated into southern Lebanon."
+              ],
+              "wagoll_paragraphs": [
+                "One consequence of the September 1970 PFLP airliner hijackings to Dawson’s Field was King Hussein’s bloody Black September crackdown across Jordan. Blowing up three empty jets on Jordanian soil humiliated the monarchy and exposed its loss of control over armed guerrilla groups. Consequently, Hussein’s army drove Yasser Arafat and thousands of PLO fighters out of Jordan, pushing their operations north into southern Lebanon."
+              ]
+            },
+            {
+              "q_id": "1b",
+              "q_label": "Question 1(b) — Consequence",
+              "rubric_key": "edexcel_1hi0.p2p_q1_consequence_4m",
+              "stem": "Explain one consequence of US involvement in the Gulf War (1991).",
+              "indicative_content": [
+                "Arab allies including Egypt, Syria, and Saudi Arabia joined America’s coalition liberating Kuwait from Iraq.",
+                "Washington promised coalition partners a fresh push for Arab–Israeli peace after Iraq’s defeat.",
+                "Having backed Saddam Hussein, the PLO lost crucial Gulf financial aid and regional standing.",
+                "US leverage brought Israel and Arab delegations together at the October 1991 Madrid Peace Conference."
+              ],
+              "wagoll_paragraphs": [
+                "One consequence of American involvement in the 1991 Gulf War was a decisive push toward regional peace talks led by President George H. W. Bush. Having recruited Egypt, Syria, and Saudi Arabia to expel Iraq from Kuwait, Washington owed Arab allies diplomatic action on Palestine. Meanwhile, the PLO’s costly backing for Saddam Hussein cut its Gulf funding, pressing sides toward the October 1991 Madrid Conference."
+              ]
+            },
+            {
+              "q_id": "2",
+              "q_label": "Question 2 — Analytical Narrative Account",
+              "rubric_key": "edexcel_1hi0.p2p_q2_narrative_8m",
+              "stem": "Write a narrative account analysing key developments in diplomatic negotiations in the years 1973–79.",
+              "stimulus_bullets": [
+                "Kissinger and shuttle diplomacy",
+                "Camp David, 1978"
+              ],
+              "indicative_content": [
+                "Late 1973–75: US Secretary of State Henry Kissinger conducts shuttle diplomacy between Cairo, Damascus, and Jerusalem.",
+                "Step-by-step Sinai disengagement deals pull armies apart and reopen the Suez Canal in June 1975.",
+                "Egypt gradually moves away from Soviet reliance toward American-brokered peace.",
+                "November 1977: Sadat breaks stalled diplomacy by flying to Jerusalem and addressing Israel’s Knesset.",
+                "September 1978: President Carter hosts thirteen days of private Camp David negotiations with Sadat and Begin.",
+                "March 1979: Egypt–Israel Peace Treaty signed in Washington, ending thirty years of war despite Arab isolation."
+              ],
+              "wagoll_paragraphs": [
+                "Immediately after the October 1973 Yom Kippur War, American Secretary of State Henry Kissinger launched intense shuttle diplomacy to calm dangerous military standoffs. Flying repeatedly between Cairo, Damascus, and Jerusalem from 1973 to 1975, Kissinger secured step-by-step disengagement agreements pulling Egyptian and Israeli troops apart in Sinai and reopening the Suez Canal in June 1975. Consequently, Egypt turned away from Soviet military backing toward American mediation.",
+                "Nevertheless, wider momentum stalled by 1976 until President Anwar Sadat broke the deadlock dramatically in November 1977 by flying directly to Jerusalem. Speaking inside the Israeli Knesset, Sadat offered peace and formal recognition in return for occupied Sinai. Yet bitter disputes over West Bank Jewish settlements and Palestinian autonomy soon froze direct talks again, prompting President Jimmy Carter to step in personally before negotiations collapsed.",
+                "Accordingly, Carter hosted Sadat and Israeli Prime Minister Menachem Begin at Camp David in September 1978 for thirteen days of tough secluded bargaining. Aided by promises of generous American economic and military aid, both leaders signed the Camp David Accords pledging full Israeli withdrawal from Sinai and loose plans for Palestinian self-rule. As a direct result, Sadat and Begin signed the formal Egypt–Israel Peace Treaty in Washington in March 1979, achieving historic bilateral peace even as angry Arab states isolated Egypt."
+              ]
+            },
+            {
+              "q_id": "3",
+              "q_label": "Question 3 — Importance (Answer Two of Three Options)",
+              "rubric_key": "edexcel_1hi0.p2p_q3_importance_8m",
+              "stem": "Explain two of the following:",
+              "options": [
+                {
+                  "option_label": "Option 1",
+                  "stem": "The importance of the formation of the UAR in 1958 for regional tension in the Middle East.",
+                  "indicative_content": [
+                    "Merged Egypt and Syria under Nasser, turning pan-Arab slogans into real political union.",
+                    "Surrounded Israel on northern and southern frontiers, raising fears of coordinated two-front invasion.",
+                    "Prompted pro-Western monarchies in Jordan and Iraq to create a rival Arab Federation.",
+                    "July 1958 Iraqi coup toppling King Faisal II triggered US Marines in Lebanon and British troops in Jordan.",
+                    "Deepened Arab rivalries and Cold War suspicions even though Syria broke away in 1961."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, creating the United Arab Republic in February 1958 sharpened Middle East tensions by turning Nasser’s pan-Arab unity slogans into a single governed state. Merging Egypt and Syria placed one strongly anti-Western leader simultaneously on Israel’s northern and southern borders, threatening to draw Jordan and Lebanon into the same orbit. Israeli commanders feared a coordinated two-front attack, while rival pro-Western monarchies in Jordan and Iraq hastily joined together inside the competing Arab Federation to slow Nasser’s spreading popularity across the region.",
+                    "Second, the UAR pulled Cold War rivalries deeper into local crises throughout summer 1958. When nationalist officers overthrew Iraq’s pro-British king in July, panic gripped London and Washington that pro-Nasser revolutions might sweep oil-rich allies across the Middle East. In response, American Marines landed in Lebanon and British paratroopers flew into Jordan to defend threatened rulers from collapse. Even though resentment of Egyptian control caused Syria to leave the union in 1961, the UAR left deep, lasting mistrust between Israel, conservative Arab kingdoms, and Western governments, keeping regional diplomacy dangerously volatile for decades afterwards across the whole Middle East. Regional rivalry never cooled quickly."
+                  ]
+                },
+                {
+                  "option_label": "Option 2",
+                  "stem": "The importance of Israel's consolidation of control of the occupied territories for Arab-Israeli relations in the years 1967–73.",
+                  "indicative_content": [
+                    "After June 1967 Israel held Sinai, Golan Heights, West Bank, East Jerusalem, and the Gaza Strip.",
+                    "Announced annexation of East Jerusalem and began early Jewish settlements under the Allon Plan.",
+                    "Placed over one million Palestinians under military rule, signalling reluctance to trade captured land.",
+                    "September 1967 Khartoum Summit answered with the Three Nos ruling out peace, recognition, or talks.",
+                    "Driven frustration fuelled Egypt’s 1969–70 War of Attrition and the 1973 Yom Kippur War."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, Israel’s firm grip on the occupied territories between 1967 and 1973 hardened Arab hostility by shattering hopes for an early land-for-peace deal. Having seized Sinai, the Golan Heights, the West Bank, East Jerusalem, and Gaza in June 1967, Israel annexed East Jerusalem, placed over a million Palestinians under military rule, and began building security-focused Jewish settlements under the Allon Plan. To Arab governments and displaced Palestinians, those physical changes proved Israel intended to keep conquered land rather than withdraw under UN Resolution 242.",
+                    "Second, Israeli consolidation provoked sustained military resistance that wrecked regional calm over the next six years. At the September 1967 Khartoum Summit, Arab leaders issued the defiant Three Nos rejecting peace, recognition, or negotiation with Israel. Determined to force Sinai’s return, Egypt launched the bloody 1969–70 War of Attrition along the Suez Canal against Israel’s Bar-Lev Line, while Palestinian guerrillas turned toward cross-border raids and airliner hijackings. Consequently, entrenching control over captured lands made diplomatic compromise far harder, drove Arab frustration higher, and pushed Egypt and Syria straight toward the October 1973 Yom Kippur War to reverse military defeat and regain pride."
+                  ]
+                },
+                {
+                  "option_label": "Option 3",
+                  "stem": "The importance of Arafat's speech to the UN, 1974, for the international recognition of the Palestinian cause.",
+                  "indicative_content": [
+                    "Followed the Arab League’s Rabat Summit declaring the PLO the sole legitimate representative of Palestinians.",
+                    "November 1974 made Arafat the first leader of a non-state movement invited to address the General Assembly.",
+                    "Olive branch and gun imagery framed Palestinians as seeking national independence rather than simple refugee relief.",
+                    "UN Resolution 3236 affirmed Palestinian self-determination; Resolution 3237 granted PLO Permanent Observer status.",
+                    "Raised global diplomatic standing despite US and Israeli refusal to recognise the organisation."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, Yasser Arafat’s November 1974 address to the United Nations General Assembly transformed global awareness by framing Palestinians as a nation demanding self-determination rather than merely a humanitarian refugee group. Following the Arab League’s Rabat Summit naming the PLO the sole legitimate Palestinian representative, Arafat became the first non-state leader invited to speak before the full Assembly. Offering both an olive branch and a freedom fighter’s gun, he appealed powerfully to newly independent nations and won loud backing from African, Asian, and Soviet-bloc states.",
+                    "Second, the speech immediately produced landmark UN legal recognition for Palestinian nationalism. Days later, the General Assembly passed Resolution 3236 affirming Palestinian rights to independence and sovereignty, alongside Resolution 3237 granting the PLO official Permanent Observer status inside UN chambers. Even though the United States and Israel refused direct talks with Arafat, international standing gave the PLO real diplomatic leverage and weakened rejectionist factions advocating endless violence. Therefore, 1974 placed Palestinian statehood permanently onto the global political agenda and prepared the ground for future peace diplomacy during the 1980s and early 1990s across international summits worldwide. Global legitimacy had shifted decisively."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cme_mock_d",
+      "wave": "1b",
+      "title": "Predicted Mock Paper D: Fatah, 1988–95 Peace Attempts & Camp David (1978)",
+      "paper_html": "public/units/cme_new/cme_mock_d.html",
+      "ms_html": "public/units/cme_new/cme_mock_d_mark_scheme.html",
+      "pdf_path": "public/pdfs/mocks/cme_new/cme_mock_d_mark_scheme.pdf",
+      "total_marks": 32,
+      "spag_marks": 0,
+      "time_label": "55 minutes",
+      "marking_overview": "Apply positive best-fit marking within the 1945–95 boundary. Zero SPaG marks on Paper 2 Period Study. Mark Q1(a) and Q1(b) independently (4m each). For Q3, candidates choose TWO of three options (16m total); all three options are provided below.",
+      "sections": [
+        {
+          "heading": "Paper 2 Period Study: Conflict in the Middle East, 1945–95 (32 Marks)",
+          "questions": [
+            {
+              "q_id": "1a",
+              "q_label": "Question 1(a) — Consequence",
+              "rubric_key": "edexcel_1hi0.p2p_q1_consequence_4m",
+              "stem": "Explain one consequence of Syria’s support for Fatah (1964–67).",
+              "indicative_content": [
+                "Syria provided weapons, camps, and radio broadcasts backing Fatah raids into northern Israel.",
+                "Israel hit back sharply with artillery shelling, air strikes, and raids on water diversion works.",
+                "April 1967 air clashes destroyed six Syrian MiG jets, deepening panic inside Damascus.",
+                "False Soviet warning of an Israeli invasion threat pushed Egypt toward the June 1967 Six-Day War."
+              ],
+              "wagoll_paragraphs": [
+                "One consequence of Syria backing Fatah between 1964 and 1967 was sharply escalating border conflict along the Golan Heights. Because Damascus supplied camps and arms for guerrilla raids inside northern Israel, Israeli jets struck back, shooting down six Syrian MiG fighters in April 1967. Consequently, Syrian panic and alarming Soviet warnings dragged Egypt into Sinai, sparking the Six-Day War."
+              ]
+            },
+            {
+              "q_id": "1b",
+              "q_label": "Question 1(b) — Consequence",
+              "rubric_key": "edexcel_1hi0.p2p_q1_consequence_4m",
+              "stem": "Explain one consequence of the reopening of the Suez Canal, 1975.",
+              "indicative_content": [
+                "Reopened in June 1975 under the US-brokered Sinai II disengagement agreement after eight years closed.",
+                "Restored vital international shipping tolls to President Anwar Sadat’s struggling Egyptian economy.",
+                "Strengthened Egypt’s practical incentive to avoid renewed war with Israel across Sinai.",
+                "Deepened diplomatic trust between Cairo and Washington, paving the way toward Camp David."
+              ],
+              "wagoll_paragraphs": [
+                "One consequence of reopening the Suez Canal in June 1975 under Sinai II was a major boost to Egypt’s cash-strapped economy alongside warmer ties with Washington. Collecting shipping tolls again after eight years of closure gave President Sadat strong financial reasons to preserve the ceasefire. Consequently, Egypt drifted further from Soviet backing and invested deeper trust in American-led peace talks."
+              ]
+            },
+            {
+              "q_id": "2",
+              "q_label": "Question 2 — Analytical Narrative Account",
+              "rubric_key": "edexcel_1hi0.p2p_q2_narrative_8m",
+              "stem": "Write a narrative account analysing attempts at a solution in the years 1988–95.",
+              "stimulus_bullets": [
+                "Arafat's speech at the UN, 1988",
+                "the Oslo Accords, 1993"
+              ],
+              "indicative_content": [
+                "After the First Intifada began in December 1987, diplomacy gained fresh urgency across Washington and Jerusalem.",
+                "December 1988: Arafat addresses the UN in Geneva, accepts Resolutions 242 and 338, and renounces terrorism.",
+                "United States opens its first official diplomatic dialogue with the PLO.",
+                "October 1991 Madrid Peace Conference follows the Gulf War, though formal public talks quickly stall.",
+                "Secret Norwegian back-channel talks lead to the September 1993 Oslo Accords and White House handshake.",
+                "September 1995 Oslo II divides West Bank into Areas A, B, and C, before Rabin’s November assassination stalls peace."
+              ],
+              "wagoll_paragraphs": [
+                "Fresh pressure for peace mounted in 1988 after the First Intifada shook Israeli control across Gaza and the West Bank, proving the occupation could not continue quietly. Consequently, Yasser Arafat spoke before the United Nations General Assembly in Geneva in December 1988, formally accepting Israel’s right to exist, endorsing UN Resolutions 242 and 338, and renouncing terrorism. That historic shift satisfied longstanding American conditions and opened the first official US–PLO diplomatic dialogue.",
+                "Following the 1991 Gulf War, which weakened Iraq and drained PLO funding, President George H. W. Bush convened the Madrid Peace Conference in October 1991. However, public formal talks stalled rapidly over Israeli settlements and Palestinian representation. Seeking a quieter breakthrough away from media glare, Norwegian diplomats hosted secret back-channel negotiations in Oslo between Israeli academics and PLO officials, building genuine working trust across early 1993.",
+                "As a direct result, Yitzhak Rabin and Arafat signed the Oslo Accords on the White House lawn in September 1993, establishing the Palestinian National Authority for limited self-rule in Gaza and Jericho. Building further in September 1995, Oslo II divided the West Bank into Areas A, B, and C ahead of planned elections. Yet continued Hamas bombings, expanding Israeli settlements, and an extremist assassinating Rabin in November 1995 stalled final-status negotiations sharply."
+              ]
+            },
+            {
+              "q_id": "3",
+              "q_label": "Question 3 — Importance (Answer Two of Three Options)",
+              "rubric_key": "edexcel_1hi0.p2p_q3_importance_8m",
+              "stem": "Explain two of the following:",
+              "options": [
+                {
+                  "option_label": "Option 1",
+                  "stem": "The importance of Israeli attacks on Gaza, 1955, for relations between Egypt and Israel.",
+                  "indicative_content": [
+                    "February 1955 Israeli paratrooper raid hit an Egyptian army post in Gaza, killing 38 soldiers.",
+                    "Came in retaliation for cross-border fedayeen raids launched by refugees inside Gaza.",
+                    "Humiliated Nasser’s young government, previously focused heavily on domestic reform.",
+                    "Pushed Egypt into the September 1955 Czech Arms Deal buying over 200 Soviet jets and tanks.",
+                    "Shattered border restraint, prompting Israel’s closer ties to France and the 1956 Suez War."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, Israel’s February 1955 raid on Egyptian-administered Gaza wrecked fragile hopes for calm coexistence between Cairo and Jerusalem. Launched in retaliation for cross-border fedayeen raids, Israeli paratroopers stormed an Egyptian army base and killed thirty-eight Egyptian soldiers in a single night. Previously, President Nasser had concentrated mainly on domestic reforms rather than immediate war with Israel. The sudden military defeat humiliated Egypt’s leadership publicly and convinced Nasser that Israel meant to intimidate Arab neighbours through superior Western-supplied weapons and aggressive border tactics.",
+                    "Second, the Gaza raid drove Egypt–Israel relations straight into a dangerous regional arms race. When Western powers refused to sell Egypt modern arms under the Tripartite Declaration, Nasser signed the September 1955 Czech Arms Deal to purchase over two hundred Soviet-made MiG-15 jets and tanks with Egyptian cotton. Alarmed by Moscow’s rapid entry, Israel forged secret defence partnerships with France, while Nasser boosted support for fedayeen raiders striking southern Israel. Consequently, the 1955 Gaza attack shattered restraint on both sides and led directly toward the 1956 Suez War and deeper Cold War involvement across the Middle East. Any hope of quiet peaceful coexistence vanished entirely."
+                  ]
+                },
+                {
+                  "option_label": "Option 2",
+                  "stem": "The importance of the expulsion of the PLO from Jordan, 1970, for PLO activities in Lebanon.",
+                  "indicative_content": [
+                    "Black September forced Arafat to move PLO headquarters and thousands of fighters into Beirut and southern Lebanon.",
+                    "Weak, divided Lebanese government could not stop the PLO building a state-within-a-state known as Fatahland.",
+                    "Cross-border rocket attacks and the 1978 Coastal Road attack provoked severe Israeli retaliation.",
+                    "Armed PLO presence upset Christian–Muslim balance, fuelling the 1975 Lebanese Civil War.",
+                    "Drew Israel’s 1978 Operation Litani and full 1982 invasion pushing PLO leadership out to Tunis."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, expelling the PLO from Jordan during Black September in 1970 turned Lebanon into the main hub of Palestinian armed and political activity throughout the decade. Forced out by King Hussein’s troops, Yasser Arafat relocated headquarters and thousands of fighters into Beirut and southern Lebanon. Because Lebanon’s government was split carefully between Christian and Muslim communities and lacked a strong national army, the PLO built its own semi-independent zone often called Fatahland, running clinics, schools, taxes, and armed training camps beyond effective Lebanese state control.",
+                    "Second, relocating into Lebanon intensified cross-border violence against Israel and destabilised Lebanese politics catastrophically. From southern camps, fighters launched rockets and deadly raids including the 1978 Coastal Road attack, provoking Israeli retaliation through Operation Litani in 1978 and a full-scale invasion in 1982 that eventually forced PLO leadership out to Tunis. Inside Lebanon itself, armed PLO militias sharpened community tensions and helped ignite the destructive civil war starting in 1975. Therefore, expulsion from Jordan never defeated the PLO; instead, it relocated and escalated Palestinian conflict inside Lebanon for over a decade, reshaping regional warfare across the northern frontier and beyond."
+                  ]
+                },
+                {
+                  "option_label": "Option 3",
+                  "stem": "The importance of US President Carter and Camp David, 1978, for the peace process in the Middle East.",
+                  "indicative_content": [
+                    "Carter kept Sadat and Begin talking during thirteen tense days at Camp David in September 1978.",
+                    "Prevented collapse over tough clashes concerning Sinai airfields, settlements, and Palestinian rights.",
+                    "Offered billions of dollars in American economic and military aid making compromise safe for both leaders.",
+                    "Produced the 1979 Egypt–Israel Peace Treaty, removing the strongest Arab army from war with Israel.",
+                    "Vague Palestinian autonomy terms left West Bank and Gaza issues unresolved and angered rival Arab states."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, President Jimmy Carter’s personal mediation at Camp David in September 1978 turned Sadat’s bold Jerusalem visit into a binding peace treaty. Without Carter isolating Sadat and Israeli Prime Minister Menachem Begin inside the presidential retreat for thirteen tense days, bitter clashes over Sinai airfields, settlements, and Palestinian rights would almost certainly have wrecked talks completely. Acting tirelessly as go-between, Carter offered billions of dollars in American military and economic aid to both nations, lowering the immediate political cost of compromise back home in Cairo and Jerusalem.",
+                    "Second, the Camp David Accords permanently reshaped the regional peace process despite leaving deep gaps unresolved. Most decisively, they produced the March 1979 Egypt–Israel Peace Treaty, removing the largest Arab military from war against Israel and proving captured land could be traded for lasting diplomatic recognition. However, vague wording over Palestinian self-rule disappointed Palestinians and outraged Arab governments, who temporarily expelled Egypt from the Arab League. Still, Carter established the enduring American-led land-for-peace model shaping later Arab–Israeli negotiations throughout the early 1990s, proving determined superpower mediation could achieve real breakthroughs even where regional sides stayed bitterly deadlocked despite fierce opposition."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cme_mock_e",
+      "wave": "1b",
+      "title": "Predicted Mock Paper E: Samu (1966), Oslo II & Egypt’s Foreign Policy (1967–73)",
+      "paper_html": "public/units/cme_new/cme_mock_e.html",
+      "ms_html": "public/units/cme_new/cme_mock_e_mark_scheme.html",
+      "pdf_path": "public/pdfs/mocks/cme_new/cme_mock_e_mark_scheme.pdf",
+      "total_marks": 32,
+      "spag_marks": 0,
+      "time_label": "55 minutes",
+      "marking_overview": "Apply positive best-fit marking within the 1945–95 boundary. Zero SPaG marks on Paper 2 Period Study. Mark Q1(a) and Q1(b) independently (4m each). For Q3, candidates choose TWO of three options (16m total); all three options are provided below.",
+      "sections": [
+        {
+          "heading": "Paper 2 Period Study: Conflict in the Middle East, 1945–95 (32 Marks)",
+          "questions": [
+            {
+              "q_id": "1a",
+              "q_label": "Question 1(a) — Consequence",
+              "rubric_key": "edexcel_1hi0.p2p_q1_consequence_4m",
+              "stem": "Explain one consequence of Israel's raid on Samu, 1966.",
+              "indicative_content": [
+                "November 1966 Israeli raid struck the Jordanian-ruled West Bank village of Samu after a border mine attack.",
+                "Sparked fierce riots and harsh criticism claiming King Hussein failed to protect Palestinian villagers.",
+                "Egyptian and Syrian media mocked Hussein as cowardly for staying cautious toward Israel.",
+                "Pressured Hussein into signing a May 1967 defence pact with Nasser, pulling Jordan into the Six-Day War."
+              ],
+              "wagoll_paragraphs": [
+                "One consequence of Israel’s November 1966 raid on Samu was intense political pressure forcing King Hussein of Jordan toward Egypt. Criticised angrily by Palestinian protesters and mocked on Egyptian and Syrian radio for failing to defend West Bank villages, Hussein dropped cautious restraint. Consequently, he signed a mutual defence pact with Nasser in May 1967 that swiftly dragged Jordan into the Six-Day War."
+              ]
+            },
+            {
+              "q_id": "1b",
+              "q_label": "Question 1(b) — Consequence",
+              "rubric_key": "edexcel_1hi0.p2p_q1_consequence_4m",
+              "stem": "Explain one consequence of Oslo II, 1995.",
+              "indicative_content": [
+                "September 1995 deal carved the West Bank into disconnected Areas A, B, and C.",
+                "Palestinians gained self-rule in major towns inside Area A, while Israel kept over 60 per cent in Area C.",
+                "Delayed final talks on Jerusalem, refugees, and growing Jewish settlements angered Palestinian militants.",
+                "Right-wing Israeli fury at territorial compromise peaked with Yitzhak Rabin’s assassination in November 1995."
+              ],
+              "wagoll_paragraphs": [
+                "One consequence of the September 1995 Oslo II Accord was dividing the West Bank into Areas A, B, and C while sparking violent backlash on both sides. Palestinians won daily self-rule only inside separated urban pockets, while Israel kept control over Area C settlements. Consequently, anger fed both Hamas bombings and Israeli extremist rage culminating in Yitzhak Rabin’s assassination in November 1995."
+              ]
+            },
+            {
+              "q_id": "2",
+              "q_label": "Question 2 — Analytical Narrative Account",
+              "rubric_key": "edexcel_1hi0.p2p_q2_narrative_8m",
+              "stem": "Write a narrative account analysing relations between Egypt and other states in the years 1967–73.",
+              "stimulus_bullets": [
+                "the Suez Canal",
+                "the surprise attack on Yom Kippur"
+              ],
+              "indicative_content": [
+                "After June 1967 defeat, Nasser relied heavily on Soviet weapons, jets, SAM missiles, and roughly 15,000 advisers.",
+                "Closed the Suez Canal and waged the 1969–70 War of Attrition against Israel’s Bar-Lev Line until August 1970 ceasefire.",
+                "Nasser died September 1970; Anwar Sadat grew frustrated when Moscow refused offensive strike aircraft.",
+                "July 1972: Sadat expelled roughly 15,000 Soviet advisers to signal openness to American mediation.",
+                "When Washington stayed indifferent, Sadat aligned with Syria and Saudi Arabia to break the deadlock militarily.",
+                "6 October 1973 surprise attack on Yom Kippur triggers US airlift, OPEC embargo, and shift toward American-brokered talks."
+              ],
+              "wagoll_paragraphs": [
+                "After Egypt’s crushing defeat in the June 1967 Six-Day War, President Nasser relied deeply on Soviet military backing to rebuild shattered forces. Moscow shipped modern MiG fighters, tanks, and SAM missile batteries alongside roughly fifteen thousand military advisers. Consequently, Egypt kept the Suez Canal closed and launched the 1969–70 War of Attrition against Israel’s Bar-Lev Line across the waterway until American mediation arranged an August 1970 ceasefire, leaving Sinai still occupied.",
+                "When Anwar Sadat succeeded Nasser in September 1970, Egyptian foreign relations shifted decisively. Frustrated that Moscow refused offensive aircraft needed to challenge Israel deeply, Sadat expelled roughly fifteen thousand Soviet advisers in July 1972, hoping Washington would notice and push Israel toward withdrawal. Yet American leaders ignored the signal and assumed Egypt lacked strength to fight, prompting Sadat to rebuild close military ties with Syria and secure oil backing from Saudi Arabia.",
+                "Accordingly, Sadat turned to force on 6 October 1973 with the surprise attack on Yom Kippur across the Suez Canal alongside Syria’s offensive into the Golan Heights. Massive American airlifts rescued Israel while Arab OPEC nations imposed an oil embargo on Western states, forcing the United States straight into mediation under Henry Kissinger. By late 1973, Egypt had successfully broken stalemate and shifted from Soviet reliance toward direct American-led diplomacy."
+              ]
+            },
+            {
+              "q_id": "3",
+              "q_label": "Question 3 — Importance (Answer Two of Three Options)",
+              "rubric_key": "edexcel_1hi0.p2p_q3_importance_8m",
+              "stem": "Explain two of the following:",
+              "options": [
+                {
+                  "option_label": "Option 1",
+                  "stem": "The importance of Israel's early relations with Egypt for the stability of the region in the years 1949–54.",
+                  "indicative_content": [
+                    "1949 Rhodes Armistice paused fighting without producing peace treaties, recognition, or agreed borders.",
+                    "Egypt barred Israeli shipping from the Suez Canal and restricted access via the Straits of Tiran.",
+                    "Displaced refugees in Egyptian-controlled Gaza launched border raids into southern Israel.",
+                    "Israel retaliated sharply to deter Arab governments, hardening mistrust under King Farouk and Nasser.",
+                    "Brief optimism around Britain’s 1954 Suez base deal faded quickly, leaving peace dangerously fragile."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, early relations between Israel and Egypt after the 1949 Rhodes Armistice kept the region deeply unstable despite an absence of full-scale war. Although both sides signed a ceasefire, King Farouk and later Gamal Abdel Nasser refused to recognise Israel or negotiate permanent borders, leaving rival armies deployed tensely along Gaza. Furthermore, Egypt barred Israeli ships from using the Suez Canal and restricted routes through the Straits of Tiran toward Eilat, hurting Israel’s young economy and fuelling constant fears of hostile encirclement across the new state.",
+                    "Second, recurring border violence prevented peaceful confidence from taking root between 1949 and 1954. Crowded Palestinian refugees inside Egyptian-controlled Gaza mounted guerrilla raids into southern Israel, and Israeli commanders answered with tough reprisal attacks aimed at forcing Cairo to seal the border. Even when Britain agreed in 1954 to leave its Suez Canal base—raising quiet hopes Nasser might focus strictly on Egypt—deep hostility lingered. Consequently, unresolved blockades and Gaza friction kept regional stability extraordinarily fragile right ahead of the 1955 Gaza Raid and the 1956 Suez War across both borders, ruining chances for lasting post-1949 calm and diplomatic trust."
+                  ]
+                },
+                {
+                  "option_label": "Option 2",
+                  "stem": "The importance of the occupied territories for relations between Israel and the Arab world after the Six Day War, 1967.",
+                  "indicative_content": [
+                    "June 1967 left Israel holding Sinai, Golan Heights, West Bank, East Jerusalem, and Gaza Strip.",
+                    "Gave Israel wide defensive buffers while inflicting deep territorial humiliation across Arab capitals.",
+                    "September 1967 Khartoum Summit answered with the Three Nos rejecting peace, recognition, or talks.",
+                    "Military rule over one million Palestinians plus early settlements hardened Fatah recruitment and resistance.",
+                    "Drove both Egypt’s 1969–70 War of Attrition and the 1973 Yom Kippur War to recover lost land."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, control over the occupied territories after June 1967 created a huge new barrier dividing Israel and neighbouring Arab states. Capturing Sinai, the Golan Heights, the West Bank, East Jerusalem, and Gaza gave Israeli generals wider defensive buffers and strategic warning depth. However, losing East Jerusalem and vast stretches of Arab land inflicted sharp humiliation across Egypt, Syria, and Jordan. In reply, Arab leaders met at Khartoum in September 1967 and declared the defiant Three Nos, ruling out peace, recognition, or direct negotiation with Israel.",
+                    "Second, Israeli military administration inside those territories deepened Palestinian anger and dragged neighbouring armies straight back into war. With over one million Palestinians living without full political rights alongside early Jewish settlements, guerrilla movements like Fatah won fresh recruits and stronger regional sympathy across Arab capitals. Meanwhile, Egypt launched the bloody 1969–70 War of Attrition trying to pressure Israel out of Sinai, and both Egypt and Syria fought the October 1973 Yom Kippur War because diplomacy stalled. Therefore, the occupied territories kept Arab–Israeli hostility firmly entrenched throughout the decade after 1967 and blocked early compromise between rivals and neighbouring states."
+                  ]
+                },
+                {
+                  "option_label": "Option 3",
+                  "stem": "The importance of US involvement in the Gulf War, 1991, for the diplomatic strategy of the PLO.",
+                  "indicative_content": [
+                    "Yasser Arafat backed Saddam Hussein after Iraq invaded Kuwait, alienating rich Gulf Arab donors.",
+                    "US-led coalition victory left Gulf states cutting vital PLO funds and expelling 300,000 Palestinian workers.",
+                    "Bankrupt and isolated, the PLO lost ground inside the occupied territories to rising rival Hamas.",
+                    "Dominant US leverage convened the October 1991 Madrid Peace Conference excluding official PLO delegates.",
+                    "Convinced Arafat armed struggle had stalled, driving secret bargaining that yielded the 1993 Oslo Accords."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, American intervention in the 1991 Gulf War hit the PLO hard and forced Yasser Arafat to rethink his entire political strategy. After Iraq seized Kuwait, Arafat made the costly blunder of siding with Saddam Hussein against the US-led coalition. Once coalition forces liberated Kuwait alongside Egypt, Syria, and Saudi Arabia, furious Gulf rulers slashed crucial subsidies to the PLO and expelled roughly three hundred thousand Palestinian workers. Overnight, the organisation found itself short of cash, isolated regionally, and losing support rapidly to rival Hamas inside Gaza and the West Bank.",
+                    "Second, unmatched American dominance after 1991 narrowed the PLO’s room for armed struggle while opening a tough diplomatic exit. With Soviet backing collapsing fast, Washington held clear leverage to push Israel and Arab states into the October 1991 Madrid Peace Conference. Because Israel barred formal PLO representatives from the room, Palestinians attended only inside a joint Jordanian delegation. Recognising diplomacy was now the sole realistic path back to international relevance, Arafat pivoted sharply toward secret back-channel talks in Norway, leading straight into the 1993 Oslo Accords and historic mutual recognition between both peoples and leaders."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cme_mock_radar",
+      "wave": "1b",
+      "title": "Predicted Radar Mock Paper: Suez Crisis, First Intifada, Camp David & UN 242",
+      "paper_html": "public/units/cme_new/cme_mock_radar.html",
+      "ms_html": "public/units/cme_new/cme_mock_radar_mark_scheme.html",
+      "pdf_path": "public/pdfs/mocks/cme_new/cme_mock_radar_mark_scheme.pdf",
+      "total_marks": 32,
+      "spag_marks": 0,
+      "time_label": "55 minutes",
+      "marking_overview": "Apply positive best-fit marking within the 1945–95 boundary. Zero SPaG marks on Paper 2 Period Study. Mark Q1(a) and Q1(b) independently (4m each). For Q3, candidates choose TWO of three options (16m total); all three options are provided below. Rewritten to match paired student paper verbatim.",
+      "sections": [
+        {
+          "heading": "Paper 2 Period Study: Conflict in the Middle East, 1945–95 (32 Marks)",
+          "questions": [
+            {
+              "q_id": "1a",
+              "q_label": "Question 1(a) — Consequence",
+              "rubric_key": "edexcel_1hi0.p2p_q1_consequence_4m",
+              "stem": "Explain one consequence of the 1956 Suez Crisis for British influence in the Middle East.",
+              "indicative_content": [
+                "Secret collusion with France and Israel destroyed British credibility across Arab capitals and Washington.",
+                "US financial pressure forced Britain to withdraw troops rapidly, exposing inability to act independently.",
+                "Prime Minister Anthony Eden resigned in disgrace in January 1957 amid sharp international criticism.",
+                "Ended Britain’s era as the dominant Middle East power, leaving the USA and USSR leading rivalry."
+              ],
+              "wagoll_paragraphs": [
+                "One consequence of the 1956 Suez Crisis was the rapid collapse of Britain’s standing as the leading Middle East power. Secretly colluding with France and Israel angered President Eisenhower, who applied intense financial pressure until British troops withdrew humiliated. Consequently, Prime Minister Anthony Eden resigned in January 1957, proving Britain could no longer act independently while leaving America and Moscow dominant regionally."
+              ]
+            },
+            {
+              "q_id": "1b",
+              "q_label": "Question 1(b) — Consequence",
+              "rubric_key": "edexcel_1hi0.p2p_q1_consequence_4m",
+              "stem": "Explain one consequence of the First Intifada (1987) for international opinion towards Israel.",
+              "indicative_content": [
+                "Began December 1987 with mass Palestinian strikes, boycotts, and stone-throwing protests across Gaza and West Bank.",
+                "Global television beamed nightly footage of armed Israeli soldiers confronting unarmed teenagers.",
+                "Damaged Israel’s international reputation severely, drawing sharp criticism even from traditional Western allies.",
+                "Boosted worldwide sympathy for Palestinian self-determination and pushed Washington toward urging peace talks."
+              ],
+              "wagoll_paragraphs": [
+                "One consequence of the First Intifada starting in December 1987 was sharp damage to Israel’s image across international opinion. Television broadcasts nightly showed heavily armed Israeli troops firing on stone-throwing Palestinian teenagers during strikes and protests. Consequently, global sympathy swung noticeably toward Palestinian self-determination, drawing criticism even from Western allies and increasing pressure on Jerusalem to enter genuine peace negotiations."
+              ]
+            },
+            {
+              "q_id": "2",
+              "q_label": "Question 2 — Analytical Narrative Account",
+              "rubric_key": "edexcel_1hi0.p2p_q2_narrative_8m",
+              "stem": "Write a narrative account analysing the key events leading to the signing of the Camp David Accords (1978).",
+              "stimulus_bullets": [
+                "Sadat’s historic visit to Jerusalem, 1977",
+                "President Jimmy Carter’s diplomacy at Camp David"
+              ],
+              "indicative_content": [
+                "After the 1973 Yom Kippur War, Kissinger’s Sinai disengagement deals reopened the Suez Canal in 1975 but left wider peace stalled.",
+                "November 1977: Sadat flies to Jerusalem and addresses the Knesset, breaking thirty years of Arab refusal to talk.",
+                "Direct talks between Egypt and Israel soon stall over West Bank settlements and Palestinian autonomy.",
+                "Fearing collapse, President Jimmy Carter invites Sadat and Menachem Begin to Camp David in September 1978.",
+                "Thirteen days of private mediation bridge clashes using promised American military and economic aid.",
+                "17 September 1978: Camp David Accords signed, promising Israeli withdrawal from Sinai and leading to the 1979 treaty."
+              ],
+              "wagoll_paragraphs": [
+                "Following the 1973 Yom Kippur War, Henry Kissinger’s shuttle diplomacy separated Egyptian and Israeli armies in Sinai and reopened the Suez Canal in 1975, yet wider peace remained stalled by 1977. Determined to recover occupied Sinai and rescue Egypt’s struggling economy without another ruinous war, President Anwar Sadat broke thirty years of hostility with his historic visit to Jerusalem in November 1977. Addressing the Israeli Knesset directly, Sadat publicly offered recognition and peace in return for occupied Arab land.",
+                "Although Sadat’s bold gesture won warm attention inside Israel, follow-up talks quickly jammed during early 1978. Prime Minister Menachem Begin refused to yield firm control over West Bank Jewish settlements or promise independent Palestinian statehood, leaving Sadat deeply frustrated and ready to walk away. Seeing a historic opportunity slipping away, American President Jimmy Carter invited both leaders to his secluded Camp David retreat in September 1978.",
+                "Consequently, President Jimmy Carter’s personal diplomacy at Camp David kept negotiations alive across thirteen exhausting days. Moving constantly between separate cabins to defuse furious arguments over Sinai airfields and Palestinian rights, Carter secured compromises by offering billions in American economic and military aid to both nations. As a result, Sadat and Begin signed the Camp David Accords on 17 September 1978, pledging full Israeli withdrawal from Sinai and paving the way directly for the 1979 Egypt–Israel Peace Treaty."
+              ]
+            },
+            {
+              "q_id": "3",
+              "q_label": "Question 3 — Importance (Answer Two of Three Options)",
+              "rubric_key": "edexcel_1hi0.p2p_q3_importance_8m",
+              "stem": "Explain two of the following:",
+              "options": [
+                {
+                  "option_label": "Option 1",
+                  "stem": "The importance of the Yom Kippur War (1973) for the oil crisis and the involvement of the USA and the USSR.",
+                  "indicative_content": [
+                    "Arab OPEC states cut oil output and banned sales to US allies, quadrupling global oil prices.",
+                    "Energy crisis struck Western economies hard, proving oil could act as powerful political leverage.",
+                    "Emergency US airlift rescued Israel while Moscow warned of intervention protecting Egypt’s Third Army.",
+                    "America briefly placed nuclear forces on alert, showing local war nearly sparked superpower conflict.",
+                    "Both rivals backed UN Resolution 338, launching Kissinger’s mediation replacing Cold War stalemate."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, the Yom Kippur War of October 1973 mattered hugely for the oil crisis because Arab OPEC nations turned energy into an effective diplomatic weapon for the first time. Angry at Western military backing for Israel, producers cut oil supplies and embargoed the United States and the Netherlands, quadrupling world crude prices within months. Severe petrol queues, rising inflation, and economic disruption shocked Western capitals, forcing European leaders and Washington to take Arab demands over occupied lands far more seriously than before the fighting began.",
+                    "Second, the war pulled both the United States and the Soviet Union dangerously close to direct armed clash before reshaping regional diplomacy. As massive American airlifts helped Israel encircle Egypt’s Third Army in Sinai, Moscow threatened military intervention to rescue Cairo, prompting Washington to raise nuclear alert levels briefly worldwide. Terrified of accidental superpower war, both governments pressed quickly for UN Resolution 338 on 22 October 1973. Consequently, the crisis moved America into centre stage as chief peace mediator while pushing Soviet influence gradually out of Egypt during the mid-1970s and reshaping both Cold War diplomacy and global energy politics for decades."
+                  ]
+                },
+                {
+                  "option_label": "Option 2",
+                  "stem": "The importance of UN Resolution 242 (1967) for subsequent peace negotiations.",
+                  "indicative_content": [
+                    "Passed unanimously in November 1967 following Israel’s rapid victory in the Six-Day War.",
+                    "Set out the core land-for-peace principle trading captured territories for secure, recognised borders.",
+                    "Deliberately vague wording about territories without saying all allowed opposing legal interpretations.",
+                    "Became the agreed starting text for Camp David, Arafat’s 1988 UN speech, Madrid, and Oslo.",
+                    "Failed to mention Palestinians by name as a nation, referring only to a refugee problem."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, UN Security Council Resolution 242 of November 1967 was vital for later peace negotiations because it introduced the core land-for-peace formula guiding diplomacy for decades. Passed after the Six-Day War, it called on Israel to withdraw armed forces from territories captured in the conflict while recognising every state’s right to live within secure borders free from threats or force. Whenever negotiators later gathered—including at Camp David in 1978, Arafat’s 1988 UN speech, Madrid in 1991, and Oslo—Resolution 242 supplied their shared legal starting point for bargaining.",
+                    "Second, however, deliberate gaps inside Resolution 242 left lasting disputes that repeatedly slowed negotiations. By omitting the word all before occupied territories, drafters won unanimous backing yet let Israel argue it only had to leave some land while Arab states demanded complete withdrawal. Furthermore, treating Palestinians merely as a refugee problem rather than a nation seeking statehood angered Palestinian leaders for twenty years until Arafat’s 1988 shift. Therefore, Resolution 242 simultaneously enabled future peace talks and baked deep unresolved arguments into every round of negotiations across the following three decades of Middle East diplomacy, borders, and armed conflict."
+                  ]
+                },
+                {
+                  "option_label": "Option 3",
+                  "stem": "The importance of Oslo II (1995) for attempts at a solution in the Middle East.",
+                  "indicative_content": [
+                    "September 1995 accord expanded Palestinian self-rule beyond Gaza and Jericho across West Bank towns.",
+                    "Divided West Bank into Area A, Area B, and Area C, setting up January 1996 Palestinian elections.",
+                    "Turned diplomatic promises into practical working self-government across Bethlehem, Ramallah, and Nablus.",
+                    "Left over 60 per cent in Area C and postponed Jerusalem, refugees, borders, and settlements.",
+                    "Triggered Hamas violence and Israeli extremist fury culminating in Yitzhak Rabin’s November 1995 assassination."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, the Oslo II Accord of September 1995 mattered greatly for peace efforts because it delivered the widest real transfer of land and local authority to Palestinians achieved since 1948. Extending Oslo I across the West Bank, it divided land into Area A under full Palestinian control, Area B under shared oversight, and Area C under full Israeli military control. Handing populated towns such as Bethlehem, Ramallah, and Nablus to Palestinian administration ahead of planned January 1996 elections turned earlier handshakes into working daily self-rule across West Bank cities.",
+                    "Second, Oslo II also revealed how fragile and divisive partial peace remained across both societies. Leaving more than sixty per cent of the West Bank inside Area C while delaying hard issues like Jerusalem, refugees, and Israeli settlements angered Palestinian militants, encouraging further deadly Hamas attacks. Inside Israel, right-wing opponents furiously accused Prime Minister Yitzhak Rabin of betraying sacred land and endangering Israeli settlers. On 4 November 1995, extremist Yigal Amir assassinated Rabin at a peace rally, stripping peace efforts of their decisive leader and stalling progress sharply ahead of the tense 1996 elections across Israel and Palestine."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

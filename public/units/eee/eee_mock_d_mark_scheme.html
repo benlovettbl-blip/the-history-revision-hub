@@ -1,486 +1,581 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mock Paper D — Teacher Mark Scheme | The History Revision Hub</title>
+  <meta name="hs-ms-schema" content="canonical-v1">
+  <meta name="hs-ms-board" content="edexcel_1hi0">
+  <meta name="hs-ms-unit" content="eee">
+  <meta name="hs-ms-total-marks" content="32">
+  <meta name="hs-ms-spag-marks" content="0">
+  <title>Hub Summative Mock Paper D: Government &amp; Poor Law, Drake’s Voyage, Armada &amp; Catholic Threat — Teacher Mark Scheme | HistoryStep</title>
   <style>
-    @import url('/fonts/app-fonts.css');
-
-    * {
-      box-sizing: border-box;
-      font-family: 'Open Sans', Arial, sans-serif;
-    }
-
+    *, *::before, *::after { box-sizing: border-box; }
+    @page { size: A4 portrait; margin: 11mm 12mm 13mm 12mm; }
     body {
-      margin: 0;
-      padding: 0;
-      background: #e0e0e0;
-      color: #000;
+      margin: 0 auto;
+      padding: 16px;
+      max-width: 210mm;
+      font-family: 'Inter', -apple-system, 'Segoe UI', Arial, sans-serif;
+      font-size: 8.6pt;
+      line-height: 1.42;
+      color: #0f172a;
+      background: #f1f5f9;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
     }
-
-    .page {
-      width: 210mm;
-      min-height: 297mm;
-      background: white;
-      margin: 20mm auto;
-      padding: 15mm;
-      box-shadow: 0 0 15px rgba(0,0,0,0.2);
-      position: relative;
-      page-break-after: always;
-      display: flex;
-      flex-direction: column;
-    }
-
-    .page:last-of-type {
-      page-break-after: avoid;
-      break-after: avoid;
-    }
-
-    @media print {
-      body { background: white; }
-      .no-print { display: none !important; }
-      .page {
-        margin: 0;
-        padding: 15mm;
-        box-shadow: none;
-        width: 100%;
-        min-height: 100%;
-        page-break-after: always;
-      }
-      .page:last-of-type {
-        page-break-after: avoid !important;
-        break-after: avoid !important;
-      }
-    }
-
-    .top-warning {
-      text-align: center;
-      font-weight: 700;
-      font-size: 13px;
-      margin-bottom: 8px;
-      text-transform: uppercase;
-      letter-spacing: 0.4px;
-      color: #0c4a6e;
-    }
-
-    .edexcel-title {
-      font-size: 24px;
-      font-weight: 800;
-      margin: 10px 0 8px 0;
-      letter-spacing: -0.5px;
-    }
-
-    .exam-header {
-      border: 3px solid #334155;
-      border-radius: 12px;
-      padding: 16px 20px;
+    .no-print {
       display: flex;
       justify-content: space-between;
-      margin-bottom: 16px;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 10px;
     }
-
-    .exam-header-left {
-      flex: 3;
+    .no-print a { color: #0f284e; text-decoration: none; font-weight: 700; font-size: 8.8pt; }
+    .no-print button {
+      background: #0f284e;
+      color: #ffffff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 8.4pt;
+      cursor: pointer;
     }
-
-    .exam-header-right {
-      flex: 1;
-      background: #1e293b;
-      color: white;
-      border-radius: 8px;
-      padding: 10px;
-      text-align: right;
+    .ms-sheet {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 16px 18px;
+    }
+    .ms-header {
+      background: #0f284e;
+      color: #ffffff;
+      border-radius: 5px;
+      padding: 13px 16px;
+      margin-bottom: 10px;
+      border-bottom: 4px solid #991b1b;
       display: flex;
-      flex-direction: column;
-      justify-content: center;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
     }
-
-    .date-text {
-      font-size: 20px;
+    .ms-kicker {
+      font-size: 7pt;
       font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #e2e8f0;
+      margin-bottom: 3px;
+    }
+    .ms-header h1 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 13.8pt;
+      font-weight: 700;
+      line-height: 1.22;
+      margin: 0 0 4px 0;
+      color: #ffffff;
+    }
+    .ms-sub { font-size: 8pt; color: #f1f5f9; }
+    .ms-code-box {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 4px;
+      padding: 6px 10px;
+      text-align: right;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ms-code-val { font-size: 11.5pt; font-weight: 900; line-height: 1.15; }
+    .ms-code-meta { font-size: 7.4pt; color: #f1f5f9; margin-top: 2px; font-weight: 600; }
+    .ms-overview {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #0f284e;
+      border-radius: 4px;
+      padding: 7px 11px;
+      font-size: 7.7pt;
+      color: #334155;
+      margin-bottom: 12px;
+      line-height: 1.38;
+    }
+    .ms-section-bar {
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 8.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 6px 11px;
+      border-radius: 4px;
+      margin: 12px 0 9px 0;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .ms-section-break { margin-top: 14px; }
+    .ms-sources-panel {
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      border-radius: 4px;
+      padding: 8px 11px;
+      margin-bottom: 11px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-panel-kicker {
+      font-size: 7.1pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0f284e;
       margin-bottom: 6px;
     }
-
-    .time-text {
-      font-size: 13.5px;
-      margin-bottom: 14px;
+    .ms-src-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 9px;
+      margin-bottom: 6px;
+      break-inside: avoid;
+      page-break-inside: avoid;
     }
-
-    .subject-title {
-      font-size: 30px;
-      font-weight: 800;
-      margin: 0;
+    .ms-src-card:last-child { margin-bottom: 0; }
+    .ms-src-label { font-size: 7.6pt; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
+    .ms-src-prov { font-weight: 500; color: #475569; font-style: italic; }
+    .ms-src-img-wrap { margin: 4px 0; text-align: center; }
+    .ms-src-img-wrap img { max-width: 100%; max-height: 145px; object-fit: contain; border: 1px solid #cbd5e1; border-radius: 2px; }
+    .ms-src-text { font-family: 'Lora', Georgia, 'Times New Roman', serif; font-size: 7.8pt; line-height: 1.4; color: #1e293b; }
+    .ms-question {
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      background: #ffffff;
     }
-
-    .booklet-title {
-      font-size: 17px;
-      font-weight: 700;
-      margin-top: 5px;
-    }
-
-    .paper-ref-label {
-      font-size: 11px;
-      font-weight: 600;
-      margin-bottom: 2px;
-      text-transform: uppercase;
-    }
-
-    .paper-ref-val {
-      font-size: 24px;
-      font-weight: 800;
-    }
-
-    .ms-badge-banner {
-      border: 2px solid #0284c7;
-      background: #f0f9ff;
-      color: #0c4a6e;
-      border-radius: 10px;
-      padding: 14px 18px;
-      margin-bottom: 20px;
-      font-size: 14px;
-      line-height: 1.5;
-    }
-
-    .instructions-section {
-      font-size: 13.5px;
-      line-height: 1.45;
-      margin-bottom: 14px;
-    }
-
-    .instructions-section h3 {
-      font-size: 16px;
-      margin: 0 0 6px 0;
-    }
-
-    .instructions-section ul {
-      margin: 0;
-      padding-left: 20px;
-    }
-
-    .instructions-section li {
-      margin-bottom: 4px;
-    }
-
-    .footer {
-      margin-top: auto;
+    .ms-keep-together { break-inside: avoid; page-break-inside: avoid; }
+    .q-header {
       display: flex;
       justify-content: space-between;
-      align-items: flex-end;
-      font-size: 12px;
-      padding-top: 10px;
-      border-top: 1px solid #cbd5e1;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 2px solid #0f284e;
+      padding-bottom: 4px;
+      margin-bottom: 7px;
+      break-after: avoid;
+      page-break-after: avoid;
     }
-
-    .turn-over {
+    .q-header h2 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 10.6pt;
       font-weight: 700;
-      font-size: 13px;
+      color: #0f284e;
+      margin: 0;
+    }
+    .marks-badge {
+      background: #991b1b;
+      color: #ffffff;
+      font-size: 7pt;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .q-stem {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3.5px solid #0f284e;
+      padding: 6px 9px;
+      border-radius: 3px;
+      margin-bottom: 7px;
+      line-height: 1.38;
+      break-inside: avoid;
+      break-after: avoid;
+    }
+    .ms-stimulus {
+      font-size: 7.7pt;
+      color: #334155;
+      margin: 0 0 7px 0;
+      padding: 4px 8px;
+      background: #f8fafc;
+      border: 1px dashed #94a3b8;
+      border-radius: 3px;
+    }
+    .ms-followup-stems {
+      border: 1px solid #64748b;
+      border-radius: 3px;
+      overflow: hidden;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      font-weight: 700;
+      color: #1e293b;
+      break-inside: avoid;
+    }
+    .ms-followup-stems div { padding: 3.5px 8px; border-bottom: 1px solid #cbd5e1; background: #f8fafc; }
+    .ms-followup-stems div:last-child { border-bottom: none; }
+    .ms-rubric-table, .ms-spag-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 0 5px 0;
+      font-size: 7.4pt;
+      line-height: 1.32;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-rubric-table th, .ms-spag-table th {
+      background: #0f284e;
+      color: #ffffff;
+      text-align: left;
+      padding: 4px 6px;
+      font-size: 7.1pt;
+      font-weight: 700;
+      border: 1px solid #0f284e;
+    }
+    .ms-rubric-table td, .ms-spag-table td {
+      padding: 4px 6px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+    .ms-lvl { font-weight: 800; white-space: nowrap; color: #0f172a; }
+    .ms-mks { font-weight: 700; text-align: center; white-space: nowrap; color: #0f284e; }
+    .ms-ceiling-note {
+      font-size: 7pt;
+      color: #475569;
+      margin: 0 0 7px 0;
+      line-height: 1.32;
       font-style: italic;
     }
-
-    .hub-logo {
-      font-size: 18px;
-      font-weight: 800;
-      font-family: Georgia, serif;
-    }
-
-    .page-inner {
-      flex: 1;
-      position: relative;
-    }
-
-    .inner-header {
-      text-align: center;
-      font-weight: 700;
-      font-size: 14px;
-      margin-bottom: 18px;
-    }
-
-    .question-block {
-      margin-bottom: 10px;
-    }
-
-    .question-text {
-      font-weight: 700;
-      font-size: 14px;
-      display: flex;
-    }
-
-    .question-num {
-      width: 32px;
-      flex-shrink: 0;
-      font-weight: 800;
-    }
-
-    .bullet-point-box {
-      border: 1px solid #94a3b8;
-      border-radius: 8px;
-      padding: 10px 16px;
-      margin: 10px 0 12px 32px;
-      width: 78%;
+    .ms-indicative {
       background: #f8fafc;
-      font-size: 13px;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 10px;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      line-height: 1.35;
+      break-inside: avoid;
+      page-break-inside: avoid;
     }
-
-    .bullet-point-box ul {
-      margin: 4px 0 0 0;
-      padding-left: 20px;
-    }
-
-    .model-answer-box {
-      color: #0f172a;
-      font-size: 13.5px;
-      line-height: 1.58;
-      margin: 10px 0 18px 0;
-      padding: 14px 16px;
-      background-color: #f0f9ff;
-      border: 1px solid #bae6fd;
-      border-left: 4px solid #0284c7;
-      border-radius: 6px;
-    }
-
-    .model-answer-header {
-      color: #0369a1;
+    .ms-box-label {
+      font-size: 6.9pt;
       font-weight: 800;
-      font-size: 12.5px;
       text-transform: uppercase;
-      letter-spacing: 0.3px;
-      margin-bottom: 8px;
+      letter-spacing: 0.05em;
+      color: #0f284e;
+      margin-bottom: 3px;
     }
-
-    .model-answer-box p {
-      margin: 0 0 10px 0;
+    .ms-indicative ul { margin: 0; padding-left: 15px; }
+    .ms-indicative li { margin-bottom: 2px; }
+    .ms-indicative li:last-child { margin-bottom: 0; }
+    .ms-wagoll {
+      background: #fffdfb;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #991b1b;
+      border-radius: 3px;
+      padding: 8px 11px;
+      margin-bottom: 4px;
+      break-inside: avoid;
+      page-break-inside: avoid;
     }
-
-    .model-answer-box p:last-child {
-      margin-bottom: 0;
+    .ms-wagoll-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 3px;
+      margin-bottom: 5px;
+      gap: 8px;
     }
-
-    .print-button {
-      position: fixed;
-      bottom: 20px;
-      right: 20px;
-      padding: 12px 24px;
-      background-color: #0284c7;
-      color: white;
-      font-size: 15px;
-      font-weight: 700;
-      border: none;
-      border-radius: 8px;
-      cursor: pointer;
-      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
-      z-index: 1000;
+    .ms-wagoll-badge {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #991b1b;
+    }
+    .ms-wagoll-wc { font-size: 6.8pt; font-weight: 700; color: #64748b; white-space: nowrap; }
+    .ms-wagoll-prose {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 8.3pt;
+      line-height: 1.44;
+      color: #1e293b;
+    }
+    .ms-wagoll-prose p { margin: 0 0 6px 0; }
+    .ms-wagoll-prose p:last-child { margin-bottom: 0; }
+    .ms-option-block {
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px dashed #94a3b8;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-option-block:first-of-type { margin-top: 6px; }
+    .ms-option-head {
+      font-size: 8.1pt;
+      color: #0f284e;
+      margin: 0 0 5px 0;
+      line-height: 1.32;
+    }
+    .ms-footer {
+      border-top: 1px solid #cbd5e1;
+      padding-top: 6px;
+      margin-top: 10px;
+      font-size: 6.9pt;
+      color: #475569;
+      text-align: center;
+      line-height: 1.35;
+    }
+    @media print {
+      body { padding: 0; max-width: none; background: #ffffff; }
+      .no-print { display: none !important; }
+      .ms-sheet { border: none; border-radius: 0; padding: 0; }
+      .ms-section-break { page-break-before: auto; break-before: auto; }
     }
   </style>
 </head>
-<body>
-  <button class="print-button no-print" onclick="window.print()">Print Teacher Mark Scheme</button>
-
-  <!-- Page 1: Cover -->
-  <div class="page">
-    <div class="top-warning">Teacher Mark Scheme and Grade 9 Exemplar Responses</div>
-    <div class="edexcel-title">The History Revision Hub &bull; GCSE (9&ndash;1) Practice</div>
-
-    <div class="exam-header">
-      <div class="exam-header-left">
-        <div class="date-text">Hub Summative Mock Paper D &mdash; Mark Scheme</div>
-        <div class="time-text">Paper 2 Booklet B &bull; Total Marks: 32 (0 SPaG marks on Paper 2)</div>
-        <div class="subject-title">History</div>
-        <div class="booklet-title">BOOKLET B4: Early Elizabethan England, 1558&ndash;88</div>
-      </div>
-      <div class="exam-header-right">
-        <div class="paper-ref-label">Syllabus code</div>
-        <div class="paper-ref-val">1HI0/B4</div>
-      </div>
-    </div>
-
-    <div class="ms-badge-banner">
-      <strong>Marking Guidance Overview (1HI0/B4 &bull; 1558&ndash;88 Specification Boundary):</strong><br>
-      All creditworthy historical content must fall strictly within the <strong>1558&ndash;88</strong> specification period (for example, the 1572 Vagabonds Act and 1576 Poor Relief Act rather than post-1588 statutes). Question 1(a) and Question 1(b) are marked independently out of 2 marks each (1 mark for identifying a valid feature + 1 mark for specific supporting factual detail). Question 2 (12 marks) requires three analytical paragraphs including own knowledge beyond the stimulus bullets for Level 4. Questions 3 and 4 (16 marks, answer either Q3 or Q4) assess sustained evaluative judgement with 0 SPaG marks.
-    </div>
-
-    <div class="instructions-section">
-      <h3>Paper D Question Summary</h3>
-      <ul>
-        <li><strong>Question 1(a) [2 marks]:</strong> Describe one feature of Elizabethan government in 1558.</li>
-        <li><strong>Question 1(b) [2 marks]:</strong> Describe one feature of policies towards the poor in early Elizabethan England.</li>
-        <li><strong>Question 2 [12 marks]:</strong> Explain why Drake&rsquo;s circumnavigation of the globe (1577&ndash;1580) was significant.</li>
-        <li><strong>Question 3 [16 marks]:</strong> &ldquo;English naval tactics were the main reason for the defeat of the Spanish Armada.&rdquo; How far do you agree?</li>
-        <li><strong>Question 4 [16 marks]:</strong> &ldquo;The Catholic challenge at home was a greater threat than Spain in the years 1569&ndash;88.&rdquo; How far do you agree?</li>
-      </ul>
-    </div>
-
-    <div class="footer">
-      <div>The History Revision Hub &bull; Independent Practice Mark Scheme (Not endorsed by Pearson Education Ltd)</div>
-      <div style="display:flex; align-items:center; gap:16px;">
-        <span class="turn-over">Turn over &#9654;</span>
-        <span class="hub-logo">The History Revision Hub</span>
-      </div>
-    </div>
+<body data-department-name="The History Department">
+  <div class="no-print">
+    <a href="/?unit=eee&amp;view=mock-exams">&larr; Back to Mock Exams Hub</a>
+    <button type="button" onclick="window.print()">Print / Save A4 PDF</button>
   </div>
 
-  <!-- Page 2: Question 1(a) and 1(b) -->
-  <div class="page">
-    <div class="page-inner">
-      <div class="inner-header">Early Elizabethan England, 1558&ndash;88 &bull; Question 1 (4 Marks)</div>
+  <div class="ms-sheet">
+    <header class="ms-header">
+      <div>
+        <div class="ms-kicker"><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Pearson Edexcel GCSE (9–1) History (1HI0)</div>
+        <h1>Hub Summative Mock Paper D: Government &amp; Poor Law, Drake’s Voyage, Armada &amp; Catholic Threat — Teacher Mark Scheme</h1>
+        <div class="ms-sub">Early Elizabethan England, 1558–88 &bull; Boundary: 1558–88</div>
+      </div>
+      <div class="ms-code-box">
+        <div class="ms-code-val">1HI0/B4</div>
+        <div class="ms-code-meta">32 Marks (0 SPaG)</div>
+        <div class="ms-code-meta">55 minutes</div>
+      </div>
+    </header>
 
-      <div class="question-block">
-        <div class="question-text">
-          <div class="question-num">1</div>
-          <div style="width: 100%;">
-            (a) Describe one feature of Elizabethan government in 1558.
-            <span style="float: right; font-weight: 400; color: #444;">(2)</span>
-          </div>
-        </div>
-      </div>
-      <div class="model-answer-box">
-        <div class="model-answer-header">Teacher Mark Scheme &bull; Grade 9 Exemplar (2 / 2 Marks)</div>
-        <p>One feature was maintaining local law and order as unpaid gentry magistrates. JPs held Quarter Sessions every three months to try crimes and enforce statutes.</p>
-      </div>
-
-      <div class="question-block" style="margin-top: 22px;">
-        <div class="question-text">
-          <div class="question-num"></div>
-          <div style="width: 100%;">
-            (b) Describe one feature of policies towards the poor in early Elizabethan England.
-            <span style="float: right; font-weight: 400; color: #444;">(2)</span>
-          </div>
-        </div>
-      </div>
-      <div class="model-answer-box">
-        <div class="model-answer-header">Teacher Mark Scheme &bull; Grade 9 Exemplar (2 / 2 Marks)</div>
-        <p>One feature was compulsory parish taxation introduced nationally under the 1572 Vagabonds Act for the deserving poor. JPs assessed residents and jailed anyone refusing payment.</p>
-      </div>
-
-      <div style="border-top: 1px solid #cbd5e1; margin-top: 16px; padding-top: 8px; text-align: right; font-weight: 700;">
-        (Total for Question 1 = 4 marks)
-      </div>
+    <div class="ms-overview">
+      <strong>Examiner Marking Principles:</strong> Apply positive best-fit marking strictly within the 1558–88 boundary (use 1572 Vagabonds Act and 1576 Poor Relief Act, not post-1588 statutes). Zero SPaG marks on Paper 2 Booklet B.
     </div>
-    <div class="footer">
-      <div>The History Revision Hub &bull; Mock Paper D Mark Scheme</div>
-      <div class="turn-over">Turn over &#9654;</div>
-    </div>
-  </div>
 
-  <!-- Page 3: Question 2 -->
-  <div class="page">
-    <div class="page-inner">
-      <div class="question-block">
-        <div class="question-text">
-          <div class="question-num">2</div>
-          <div style="width: 100%;">
-            Explain why Drake&rsquo;s circumnavigation of the globe (1577&ndash;1580) was significant.
-            <span style="float: right; font-weight: 400; color: #444;">(12)</span>
-          </div>
-        </div>
-        <div class="bullet-point-box">
-          <em>You <strong>may</strong> use the following in your answer:</em>
+    <section class="ms-section">
+    <div class="ms-section-bar">Paper 2 British Depth Study: Early Elizabethan England, 1558–88 (32 Marks)</div>
+    
+    <article class="ms-question ms-keep-together" data-q-id="1a" data-rubric-key="edexcel_1hi0.p2b_q1_feature_2m">
+      <div class="q-header">
+        <h2>Question 1(a) — Key Feature</h2>
+        <span class="marks-badge">2 Marks &bull; AO1: 2 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Describe one feature of Elizabethan government in 1558.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Key Feature (Depth Study) Marking Grid">
+        <thead><tr><th style="width:14%;">Mark</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-mks">0</td><td>No rewardable material.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-mks">1</td><td>Identifies one valid feature relevant to the question prompt, without supporting detail.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-mks">2</td><td>Identifies one valid feature and adds accurate, specific supporting detail that directly supplements it.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Award 1 mark for identifying a valid feature plus 1 mark for accurate supplementary detail strictly inside the depth-study date boundary. Mark (a) and (b) independently.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
           <ul>
-            <li>Spanish treasure</li>
-            <li>Nova Albion</li>
+            <li>Monarch led through the Privy Council, Parliament, and unpaid local gentry officials.</li>
+            <li>Justices of the Peace kept county law and order without a national police force.</li>
+            <li>JPs met at Quarter Sessions four times yearly to try crimes and enforce royal laws.</li>
+            <li>Lords Lieutenant organised county militias to defend England against rebellion or invasion.</li>
           </ul>
-          <em style="display:block; margin-top:6px;">You <strong>must</strong> also use information of your own.</em>
         </div>
-      </div>
-
-      <div class="model-answer-box">
-        <div class="model-answer-header">Teacher Mark Scheme &bull; Grade 9 Exemplar (12 / 12 Marks)</div>
-        <p>First, Drake&rsquo;s circumnavigation was financially significant because captured Spanish treasure enriched the Crown and wealthy investors. Raiding undefended Pacific ports and seizing the silver galleon <em>Cacafuego</em> in 1579, Drake returned to Plymouth in September 1580 with roughly £400,000 in bullion and spices. Investors earned returns of 4,700%, while Elizabeth&rsquo;s personal share enabled her to clear England&rsquo;s entire royal debt and fund future naval defences.</p>
-        <p>Second, the voyage expanded England&rsquo;s imperial and commercial horizons across North America and Asia. Landing on the Californian coast in June 1579, Drake welcomed local Miwok people and claimed the territory as &lsquo;Nova Albion&rsquo; in Elizabeth&rsquo;s name, directly challenging papal recognition of exclusive Spanish New World rule and inspiring Sir Walter Raleigh&rsquo;s 1580s plans to colonise Virginia. Furthermore, Drake negotiated a valuable spice-trading treaty with the Sultan of Ternate in the Moluccas, encouraging wealthy London merchants to establish joint-stock trading ventures such as the Levant Company.</p>
-        <p>Finally, the circumnavigation severely damaged Anglo-Spanish diplomacy while boosting English maritime prestige. As only the second captain in history to circle the globe, Drake proved English race-built galleons and navigators could master distant oceans. Outraged by Pacific raids, Philip II demanded Drake&rsquo;s execution as a pirate; instead, Elizabeth publicly knighted Drake aboard the <em>Golden Hind</em> at Deptford in April 1581, signalling open defiance that accelerated war.</p>
-      </div>
-
-      <div style="border-top: 1px solid #cbd5e1; margin-top: 14px; padding-top: 8px; text-align: right; font-weight: 700;">
-        (Total for Question 2 = 12 marks)
-      </div>
-    </div>
-    <div class="footer">
-      <div>The History Revision Hub &bull; Mock Paper D Mark Scheme</div>
-      <div class="turn-over">Turn over &#9654;</div>
-    </div>
-  </div>
-
-  <!-- Page 4: Question 3 -->
-  <div class="page">
-    <div class="page-inner">
-      <div style="font-weight: 800; color: #0369a1; font-size: 13px; text-transform: uppercase; margin-bottom: 10px;">Section B Essay Option 1 (Answer Either Question 3 or Question 4)</div>
-      <div class="question-block">
-        <div class="question-text">
-          <div class="question-num">3</div>
-          <div style="width: 100%;">
-            &ldquo;English naval tactics were the main reason for the defeat of the Spanish Armada.&rdquo;<br>
-            <span style="font-weight: 400; font-style: italic;">How far do you agree? Explain your answer.</span>
-            <span style="float: right; font-weight: 400; color: #444;">(16)</span>
+        <div class="ms-wagoll" data-stem-key="edexcel_feature_2" data-marks="2" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 2/2 Marks</span>
+            <span class="ms-wagoll-wc">33 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One feature was unpaid gentry Justices of the Peace enforcing local law and order without a police force. They held Quarter Sessions every three months to try crimes and carry out royal statutes.</p>
           </div>
         </div>
-        <div class="bullet-point-box">
-          <em>You <strong>may</strong> use the following in your answer:</em>
+    </article>
+
+    <article class="ms-question ms-keep-together" data-q-id="1b" data-rubric-key="edexcel_1hi0.p2b_q1_feature_2m">
+      <div class="q-header">
+        <h2>Question 1(b) — Key Feature</h2>
+        <span class="marks-badge">2 Marks &bull; AO1: 2 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Describe one feature of policies towards the poor in early Elizabethan England.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Key Feature (Depth Study) Marking Grid">
+        <thead><tr><th style="width:14%;">Mark</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-mks">0</td><td>No rewardable material.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-mks">1</td><td>Identifies one valid feature relevant to the question prompt, without supporting detail.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-mks">2</td><td>Identifies one valid feature and adds accurate, specific supporting detail that directly supplements it.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Award 1 mark for identifying a valid feature plus 1 mark for accurate supplementary detail strictly inside the depth-study date boundary. Mark (a) and (b) independently.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
           <ul>
-            <li>Fireships</li>
-            <li>The Duke of Medina Sidonia</li>
+            <li>Separated the deserving poor unable to work from able-bodied vagabonds treated harshly.</li>
+            <li>1572 Vagabonds Act introduced a compulsory national parish poor rate.</li>
+            <li>JPs assessed residents and could jail anyone refusing to pay the poor tax.</li>
+            <li>1576 Poor Relief Act ordered towns to supply raw materials for unemployed people to work.</li>
           </ul>
-          <em style="display:block; margin-top:6px;">You <strong>must</strong> also use information of your own.</em>
         </div>
-      </div>
-
-      <div class="model-answer-box">
-        <div class="model-answer-header">Teacher Mark Scheme &bull; Grade 9 Exemplar (16 / 16 Marks)</div>
-        <p>English naval tactics and superior ship design played a decisive role in breaking the Armada&rsquo;s fighting formation. Commanded by Lord Howard, Francis Drake, and John Hawkins, English commanders avoided Spanish grappling and boarding by firing long-range culverin broadsides from faster, weatherly race-built galleons. Crucially, on the night of 6&ndash;7 August 1588, sending eight burning fireships into Calais roads panicked anchored Spanish captains into cutting their cables, shattering their defensive crescent and exposing scattered galleons to devastating close-range English gunfire at Gravelines.</p>
-        <p>However, English tactics succeeded largely because Spanish strategic planning and leadership were deeply flawed. Appointed by Philip II despite lacking naval experience, the Duke of Medina Sidonia had to execute a rigid rendezvous plan linking his 130 ships with the Duke of Parma&rsquo;s 17,000 soldiers in the Netherlands without controlling a single deep-water port. Delayed communications, Dutch Sea Beggar blockades trapping Parma&rsquo;s barges, mismatched cannonballs, and rotting supplies caused by Drake&rsquo;s 1587 Raid on Cadiz crippled Spanish operational effectiveness before Gravelines began.</p>
-        <p>Furthermore, severe Atlantic storms turned tactical setback into catastrophic destruction. Unable to return south through the English Channel against prevailing winds and lacking cut anchors, the battered Armada was driven north around Scotland and Ireland, where gales wrecked dozens of unmapped Spanish vessels along rocky coasts, leaving barely half the fleet to limp home.</p>
-        <p>Overall, I largely agree with the statement. While Philip II&rsquo;s flawed rendezvous plan weakened the expedition and storms destroyed most ships, English fireships at Calais and broadside gunnery at Gravelines were the decisive causes that prevented Parma&rsquo;s army from crossing the Channel.</p>
-      </div>
-
-      <div style="border-top: 1px solid #cbd5e1; margin-top: 14px; padding-top: 8px; text-align: right; font-weight: 700;">
-        (Total for Question 3 = 16 marks)
-      </div>
-    </div>
-    <div class="footer">
-      <div>The History Revision Hub &bull; Mock Paper D Mark Scheme</div>
-      <div class="turn-over">Turn over &#9654;</div>
-    </div>
-  </div>
-
-  <!-- Page 5: Question 4 -->
-  <div class="page">
-    <div class="page-inner">
-      <div style="font-weight: 800; color: #0369a1; font-size: 13px; text-transform: uppercase; margin-bottom: 10px;">Section B Essay Option 2 (Answer Either Question 3 or Question 4)</div>
-      <div class="question-block">
-        <div class="question-text">
-          <div class="question-num">4</div>
-          <div style="width: 100%;">
-            &ldquo;The Catholic challenge at home was a greater threat than Spain in the years 1569&ndash;88.&rdquo;<br>
-            <span style="font-weight: 400; font-style: italic;">How far do you agree? Explain your answer.</span>
-            <span style="float: right; font-weight: 400; color: #444;">(16)</span>
+        <div class="ms-wagoll" data-stem-key="edexcel_feature_2" data-marks="2" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 2/2 Marks</span>
+            <span class="ms-wagoll-wc">32 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One feature was compulsory parish taxation created under the 1572 Vagabonds Act to support the deserving poor. Justices assessed local households and could imprison residents who refused to pay the poor rate.</p>
           </div>
         </div>
-        <div class="bullet-point-box">
-          <em>You <strong>may</strong> use the following in your answer:</em>
+    </article>
+
+    <article class="ms-question" data-q-id="2" data-rubric-key="edexcel_1hi0.p2b_q2_explain_12m">
+      <div class="q-header">
+        <h2>Question 2 — Explain Why</h2>
+        <span class="marks-badge">12 Marks &bull; AO1: 6 marks • AO2: 6 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Explain why Drake's circumnavigation of the globe (1577-1580) was significant.</div>
+      <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> Spanish treasure &bull; Nova Albion <em>(plus information of your own)</em></div>
+      
+      <table class="ms-rubric-table" aria-label="Explain Why (Depth Study) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–3</td><td>Simple or generalised comment on causation; limited, unspecific historical knowledge.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">4–6</td><td>Identifies and describes reasons using accurate detail, but analytical links to the question focus remain implicit.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">7–9</td><td>Explains causes clearly with accurate, relevant knowledge. Note: fewer than three aspects of content caps responses at 8/12.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">10–12</td><td>Analytical explanation with a consistent line of reasoning across at least three distinct aspects, supported by precise, wide-ranging knowledge.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Three-aspect ceiling: fewer than three distinct aspects caps responses at Level 3 (max 8/12). Use three PEEL paragraphs covering both stimulus prompts plus one own-knowledge factor.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
           <ul>
-            <li>Jesuit priests</li>
-            <li>The Netherlands</li>
+            <li>Raided Pacific ports and seized the Cacafuego silver galleon, returning with roughly £400,000.</li>
+            <li>Investor returns hit 4,700%, clearing Elizabeth’s royal debt and funding future naval growth.</li>
+            <li>Claimed Nova Albion in California in June 1579, defying Spain’s monopoly and encouraging Virginia plans.</li>
+            <li>Signed a spice-trading agreement with the Sultan of Ternate in the Moluccas.</li>
+            <li>Third aspect: boosted English maritime prestige as only the second recorded circumnavigation.</li>
+            <li>Elizabeth knighted Drake aboard the Golden Hind in April 1581, infuriating Philip II towards war.</li>
           </ul>
-          <em style="display:block; margin-top:6px;">You <strong>must</strong> also use information of your own.</em>
         </div>
-      </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_12m_explain" data-marks="12" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 12/12 Marks</span>
+            <span class="ms-wagoll-wc">255 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One reason Drake’s circumnavigation was significant was the vast captured Spanish treasure transforming English finances. Raiding unguarded Pacific ports and seizing the silver galleon Cacafuego in 1579, Drake returned to Plymouth in September 1580 carrying roughly four hundred thousand pounds in silver bullion and spices. Private investors earned extraordinary returns near four thousand seven hundred per cent, while Elizabeth’s royal share cleared the Crown’s foreign debt and helped fund urgent naval preparations. Therefore, captured Spanish treasure made Drake’s voyage financially significant for England.</p>
+            <p>A second reason was claiming Nova Albion and opening distant trading links across America and Asia. Landing on the Californian coast in June 1579, Drake met local Miwok people and claimed Nova Albion for Elizabeth, challenging Spain’s exclusive New World claim and inspiring Walter Raleigh’s 1580s Virginia colony. He also agreed a valuable spice treaty with the Sultan of Ternate in the Moluccas, encouraging English merchants towards ambitious overseas joint-stock ventures. Consequently, Nova Albion and new trade ties made Drake’s voyage significant for English imperial ambition.</p>
+            <p>A third reason was boosting English sea prestige while sharpening Anglo-Spanish hostility toward open war. Becoming only the second expedition to circle the globe proved faster English race-built galleons and skilled navigators could cross open oceans safely. Furious over Pacific plunder, King Philip II demanded Drake’s immediate execution as a pirate. Instead, Elizabeth publicly knighted Drake aboard the Golden Hind at Deptford in April 1581, sending a bold message of defiance. As a result, national pride and damaged diplomacy made Drake’s circumnavigation highly significant by 1581.</p>
+          </div>
+        </div>
+    </article>
 
-      <div class="model-answer-box">
-        <div class="model-answer-header">Teacher Mark Scheme &bull; Grade 9 Exemplar (16 / 16 Marks)</div>
-        <p>Domestic Catholic opposition posed an immediate personal danger to Elizabeth because conspirators sought her assassination to crown Mary, Queen of Scots. Following the 1569 Northern Earls&rsquo; Rebellion and the 1570 Papal Bull of Excommunication, missionary seminary priests from Douai and Jesuit priests such as Edmund Campion and Robert Parsons entered England from 1580 to sustain gentry recusancy. Simultaneously, the Ridolfi (1571), Throckmorton (1583), and Babington (1586) plots threatened regicide from within, forcing harsh £20 monthly recusancy fines and treason laws.</p>
-        <p>Nevertheless, domestic Catholic plots proved consistently weak on their own. Most ordinary English Catholics remained loyal to Elizabeth—even in 1569 and 1588—while Sir Francis Walsingham&rsquo;s spy network and codebreakers repeatedly intercepted conspirators before any rising began. Crucially, every major plot after 1570 depended entirely on foreign Catholic troops and funding to stand any realistic chance of overthrowing the Tudor state.</p>
-        <p>By contrast, Spain represented Europe&rsquo;s wealthiest military superpower, backed by New World silver and veteran armies stationed right across the Channel in the Netherlands under Alba and Parma. Once Philip II annexed Portugal in 1580 and signed the 1584 Treaty of Joinville with French Catholics, Spanish expansion threatened English trade and national survival directly, culminating in open war after the 1585 Treaty of Nonsuch and the 130-ship Spanish Armada of 1588.</p>
-        <p>Overall, I firmly disagree with the statement. Although homegrown plotters and Jesuit missionaries created persistent internal anxiety around Elizabeth&rsquo;s personal safety, domestic English Catholics lacked arms and popular backing; only Philip II&rsquo;s veteran Spanish armies in the Netherlands and the 1588 Armada possessed the military strength to conquer Protestant England.</p>
+    <article class="ms-question" data-q-id="3" data-rubric-key="edexcel_1hi0.p2b_q34_agree_16m">
+      <div class="q-header">
+        <h2>Question 3 (EITHER) — Evaluative Essay (0 SPaG)</h2>
+        <span class="marks-badge">16 Marks &bull; AO1: 6 marks • AO2: 10 marks • 0 SPaG</span>
       </div>
+      <div class="q-stem">“English naval tactics were the main reason for the defeat of the Spanish Armada.” How far do you agree? Explain your answer.</div>
+      <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> Fireships &bull; The Duke of Medina Sidonia <em>(plus information of your own)</em></div>
+      
+      <table class="ms-rubric-table" aria-label="Evaluative Judgement Essay (0 SPaG) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–4</td><td>Simple or generalised answer with limited knowledge and little attempt to weigh arguments or reach a judgement.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">5–8</td><td>Describes relevant developments using accurate knowledge; judgement is simple or unsubstantiated.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">9–12</td><td>Explains arguments on both sides with accurate knowledge and a reasoned judgement. Note: fewer than three distinct aspects caps responses at 11/16.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">13–16</td><td>Sustained analytical evaluation weighing at least three distinct aspects and counter-arguments using clear criteria and precise knowledge to reach a justified verdict.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Zero SPaG marks on Paper 2 Booklet B. Fewer than three distinct aspects caps responses at Level 3 (max 11/16). Answer EITHER Question 3 OR Question 4.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>English tactics: Howard, Drake, and Hawkins avoided boarding and fired long-range culverin broadsides.</li>
+            <li>6–7 August 1588: eight burning fireships scattered the Spanish crescent off Calais, forcing cut cables.</li>
+            <li>Gravelines battle prevented Medina Sidonia linking up with Parma’s army across the Channel.</li>
+            <li>Spanish errors: inexperienced Medina Sidonia, rigid rendezvous plan, no deep-water port, Cadiz raid damage.</li>
+            <li>Atlantic storms wrecked fleeing Spanish ships off Scotland and Ireland lacking anchors.</li>
+            <li>Balanced verdict crediting fireships and broadsides as decisive in stopping invasion while storms destroyed the fleet.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_16m_agree" data-marks="16" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 16/16 Marks</span>
+            <span class="ms-wagoll-wc">331 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>I largely agree that English naval tactics were the main reason the Spanish Armada failed to invade England in 1588. Poor Spanish planning and fierce North Atlantic storms caused huge losses, yet English fireships and long-range gunnery directly broke the Armada’s battle formation and stopped Parma’s army crossing the Channel.</p>
+            <p>On the one hand, English naval tactics and faster ship design proved decisive right at the critical moment. Commanded by Lord Howard, Francis Drake, and John Hawkins, swifter race-built galleons stayed upwind firing long-range culverin broadsides rather than letting Spain grapple and board. On the night of 6 August 1588, sending eight burning fireships into Calais roads panicked anchored Spanish captains into cutting their anchor cables. That shattered Spain’s tight crescent formation, letting English ships batter scattered galleons closely at Gravelines.</p>
+            <p>On the other hand, flawed Spanish planning and the inexperienced Duke of Medina Sidonia weakened the fleet long before fighting began. Philip II chose Medina Sidonia despite limited sea command and ordered a rigid plan linking one hundred and thirty ships with the Duke of Parma’s seventeen thousand soldiers without owning a single deep-water Dutch port. Dutch Sea Beggar blockades trapped Parma’s invasion barges, wrong-sized cannonballs wasted firepower, and Drake’s 1587 Raid on Cadiz left rotting food inside green-wood barrels.</p>
+            <p>A third major factor was violent North Atlantic weather turning Spanish retreat into catastrophe. Unable to sail back through the Channel against strong prevailing winds and missing cut anchors, damaged Spanish ships fled north around Scotland and western Ireland. Brutal late-summer gales smashed dozens of galleons onto rocky unmapped shores, leaving barely half the original Armada able to limp slowly back to Spain.</p>
+            <p>Overall, judging by what actually stopped the invasion army landing in August 1588, English fireships and superior gunnery were the decisive cause. Poor Spanish planning created vital weaknesses and fierce storms caused the worst shipwrecks, yet English naval tactics directly defeated the Armada’s mission. English fireships and agile gunnery turned Spanish planning errors into a decisive defeat.</p>
+          </div>
+        </div>
+    </article>
 
-      <div style="border-top: 2px solid #334155; margin-top: 16px; padding-top: 10px; display: flex; justify-content: space-between; font-weight: 800;">
-        <span>(Total for Question 4 = 16 marks)</span>
-        <span>TOTAL FOR BOOKLET B = 32 MARKS</span>
+    <article class="ms-question" data-q-id="4" data-rubric-key="edexcel_1hi0.p2b_q34_agree_16m">
+      <div class="q-header">
+        <h2>Question 4 (OR) — Evaluative Essay (0 SPaG)</h2>
+        <span class="marks-badge">16 Marks &bull; AO1: 6 marks • AO2: 10 marks • 0 SPaG</span>
       </div>
-    </div>
-    <div class="footer">
-      <div>The History Revision Hub &bull; Mock Paper D Mark Scheme</div>
-      <div>End of Booklet B4 Mark Scheme</div>
-    </div>
+      <div class="q-stem">“The Catholic challenge at home was a greater threat than Spain in the years 1569–88.” How far do you agree? Explain your answer.</div>
+      <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> Jesuit priests &bull; The Netherlands <em>(plus information of your own)</em></div>
+      
+      <table class="ms-rubric-table" aria-label="Evaluative Judgement Essay (0 SPaG) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–4</td><td>Simple or generalised answer with limited knowledge and little attempt to weigh arguments or reach a judgement.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">5–8</td><td>Describes relevant developments using accurate knowledge; judgement is simple or unsubstantiated.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">9–12</td><td>Explains arguments on both sides with accurate knowledge and a reasoned judgement. Note: fewer than three distinct aspects caps responses at 11/16.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">13–16</td><td>Sustained analytical evaluation weighing at least three distinct aspects and counter-arguments using clear criteria and precise knowledge to reach a justified verdict.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Zero SPaG marks on Paper 2 Booklet B. Fewer than three distinct aspects caps responses at Level 3 (max 11/16). Answer EITHER Question 3 OR Question 4.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Home threat: 1569 Northern Earls revolt, 1570 Papal Bull, Douai priests, and Jesuits like Campion and Parsons.</li>
+            <li>Ridolfi, Throckmorton, and Babington plots aimed to kill Elizabeth and crown Mary, Queen of Scots.</li>
+            <li>Domestic limits: most English Catholics stayed loyal; Walsingham’s spies caught plots before risings spread.</li>
+            <li>Every major plot relied heavily on foreign Spanish soldiers and silver to succeed.</li>
+            <li>Spanish threat: Europe’s richest power stationed veteran armies right across the Channel in the Netherlands.</li>
+            <li>1580 Portugal takeover, 1584 Treaty of Joinville, 1585 Nonsuch, and the 130-ship Armada of 1588.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_16m_agree" data-marks="16" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 16/16 Marks</span>
+            <span class="ms-wagoll-wc">335 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>I disagree that the Catholic challenge at home was a greater threat than Spain between 1569 and 1588. Domestic plotters and missionary priests endangered Elizabeth personally, yet only Philip II’s veteran armies stationed in the Netherlands and the massive Spanish Armada possessed the real strength to conquer England.</p>
+            <p>On the one hand, domestic Catholicism posed sharp personal danger to the Queen throughout the 1570s and 1580s. After the 1569 Northern Earls rebellion and 1570 Papal Bull, missionary priests from Douai and Jesuits including Edmund Campion and Robert Parsons slipped into England from 1580 keeping Catholic worship alive among wealthy gentry households. Conspiracies such as the Ridolfi, Throckmorton, and Babington plots sought Elizabeth’s assassination to crown Mary, Queen of Scots, forcing harsh twenty-pound monthly recusancy fines and treason statutes.</p>
+            <p>On the other hand, homegrown Catholic resistance stayed far too small and closely watched to topple Elizabeth alone. The clear majority of ordinary English Catholics remained loyal to the Crown even during 1569 and the 1588 Armada. Meanwhile, Sir Francis Walsingham’s intelligence network and codebreakers like Thomas Phelippes uncovered plotters repeatedly before armed rebellions began. Above all, English plotters lacked soldiers and money, depending completely on promises of foreign invasion forces.</p>
+            <p>By contrast, Philip II’s Spain stood directly across the Channel as Europe’s strongest superpower. Backed by steady American silver bullion, Spain kept veteran armies inside the Netherlands under Alva and Parma, threatening vital English cloth trade and security directly. Once Spain absorbed Portugal in 1580 and signed the 1584 Treaty of Joinville with French Catholics, open war erupted through the 1585 Treaty of Nonsuch and culminated in the one hundred and thirty-ship Armada aiming to land Parma’s army on English soil.</p>
+            <p>Overall, judging by realistic military power to overthrow the Protestant state, Spain was unmistakably the greater threat across 1569–88. Domestic plots and Jesuit missionaries worried ministers constantly, yet without Spanish armies waiting in the Netherlands, Catholic opposition at home never possessed the strength to defeat Tudor England. Foreign invasion danger far outweighed scattered domestic conspiracies.</p>
+          </div>
+        </div>
+    </article>
+  </section>
+
+    <footer class="ms-footer">
+      HistoryStep • Independent Practice Resource (aligned to Pearson Edexcel GCSE History 1HI0) • Not affiliated with or endorsed by Pearson Education Ltd.
+    </footer>
   </div>
 </body>
 </html>

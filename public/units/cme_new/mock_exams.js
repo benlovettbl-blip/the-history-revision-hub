@@ -6,9 +6,10 @@ export const mock_exams = [
     total_marks: 32,
     time_minutes: 55,
     paper_pdf_url: '/pdfs/mocks/cme_new/cme_mock_a.pdf',
-    model_answers_pdf_url: '/pdfs/mocks/cme_new/cme_mock_a_model_answers.pdf',
     has_mark_scheme: true,
-    mark_scheme_url: 'cme_mock_a_model_answers.html',
+    mark_scheme_url: 'cme_mock_a_mark_scheme.html',
+    mark_scheme_pdf_url: '/pdfs/mocks/cme_new/cme_mock_a_mark_scheme.pdf',
+    model_answers_pdf_url: '/pdfs/mocks/cme_new/cme_mock_a_mark_scheme.pdf',
     questions: [
       {
         num: '1 (a)',

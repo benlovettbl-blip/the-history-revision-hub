@@ -1,93 +1,581 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Teacher Mark Scheme: Hub Summative Mock Paper 3 — Henry VIII &amp; his Ministers | The History Revision Hub</title>
+  <meta name="hs-ms-schema" content="canonical-v1">
+  <meta name="hs-ms-board" content="edexcel_1hi0">
+  <meta name="hs-ms-unit" content="henry_viii_ministers">
+  <meta name="hs-ms-total-marks" content="32">
+  <meta name="hs-ms-spag-marks" content="0">
+  <title>Hub Summative Mock Paper 3: Wolsey’s Justice Reforms, Causes of the 1536 Uprising, Wolsey’s Fall &amp; Evangelical Change — Teacher Mark Scheme | HistoryStep</title>
   <style>
-    * { box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; }
-    body { margin: 0 auto; padding: 24px; background: #f8fafc; color: #0f172a; max-width: 920px; }
-    .banner { background: linear-gradient(135deg, #7f1d1d 0%, #991b1b 100%); color: white; padding: 22px 24px; border-radius: 10px; margin-bottom: 22px; }
-    .q-card { background: white; border: 1.5px solid #cbd5e1; border-radius: 8px; padding: 20px; margin-bottom: 20px; box-shadow: 0 2px 6px rgba(0,0,0,0.04); }
-    .q-title { font-weight: 800; font-size: 1.08rem; color: #7f1d1d; margin-bottom: 8px; }
-    .clue-box { background: #fef2f2; border-left: 4px solid #dc2626; padding: 10px 14px; border-radius: 4px; font-size: 0.88rem; margin-bottom: 12px; line-height: 1.45; }
-    .radar-tag { display: inline-block; background: #fee2e2; color: #991b1b; border: 1px solid #fecaca; padding: 3px 8px; border-radius: 4px; font-size: 0.76rem; font-weight: 700; margin-bottom: 8px; }
-    .model-box { background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 6px; font-size: 0.91rem; line-height: 1.62; }
-    .level-table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 0.83rem; }
-    .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 7px 10px; text-align: left; }
-    .level-table th { background: #f1f5f9; color: #1e293b; font-weight: 700; }
-    .print-btn { background: #7f1d1d; color: white; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-weight: 600; }
-    @media print { .no-print { display: none !important; } body { padding: 10mm; background: white; max-width: none; } .q-card { box-shadow: none; border: 1px solid #cbd5e1; page-break-inside: avoid; } }
+    *, *::before, *::after { box-sizing: border-box; }
+    @page { size: A4 portrait; margin: 11mm 12mm 13mm 12mm; }
+    body {
+      margin: 0 auto;
+      padding: 16px;
+      max-width: 210mm;
+      font-family: 'Inter', -apple-system, 'Segoe UI', Arial, sans-serif;
+      font-size: 8.6pt;
+      line-height: 1.42;
+      color: #0f172a;
+      background: #f1f5f9;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+    .no-print {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 10px;
+    }
+    .no-print a { color: #0f284e; text-decoration: none; font-weight: 700; font-size: 8.8pt; }
+    .no-print button {
+      background: #0f284e;
+      color: #ffffff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 8.4pt;
+      cursor: pointer;
+    }
+    .ms-sheet {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 16px 18px;
+    }
+    .ms-header {
+      background: #0f284e;
+      color: #ffffff;
+      border-radius: 5px;
+      padding: 13px 16px;
+      margin-bottom: 10px;
+      border-bottom: 4px solid #991b1b;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .ms-kicker {
+      font-size: 7pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #e2e8f0;
+      margin-bottom: 3px;
+    }
+    .ms-header h1 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 13.8pt;
+      font-weight: 700;
+      line-height: 1.22;
+      margin: 0 0 4px 0;
+      color: #ffffff;
+    }
+    .ms-sub { font-size: 8pt; color: #f1f5f9; }
+    .ms-code-box {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 4px;
+      padding: 6px 10px;
+      text-align: right;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ms-code-val { font-size: 11.5pt; font-weight: 900; line-height: 1.15; }
+    .ms-code-meta { font-size: 7.4pt; color: #f1f5f9; margin-top: 2px; font-weight: 600; }
+    .ms-overview {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #0f284e;
+      border-radius: 4px;
+      padding: 7px 11px;
+      font-size: 7.7pt;
+      color: #334155;
+      margin-bottom: 12px;
+      line-height: 1.38;
+    }
+    .ms-section-bar {
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 8.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 6px 11px;
+      border-radius: 4px;
+      margin: 12px 0 9px 0;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .ms-section-break { margin-top: 14px; }
+    .ms-sources-panel {
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      border-radius: 4px;
+      padding: 8px 11px;
+      margin-bottom: 11px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-panel-kicker {
+      font-size: 7.1pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0f284e;
+      margin-bottom: 6px;
+    }
+    .ms-src-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 9px;
+      margin-bottom: 6px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-src-card:last-child { margin-bottom: 0; }
+    .ms-src-label { font-size: 7.6pt; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
+    .ms-src-prov { font-weight: 500; color: #475569; font-style: italic; }
+    .ms-src-img-wrap { margin: 4px 0; text-align: center; }
+    .ms-src-img-wrap img { max-width: 100%; max-height: 145px; object-fit: contain; border: 1px solid #cbd5e1; border-radius: 2px; }
+    .ms-src-text { font-family: 'Lora', Georgia, 'Times New Roman', serif; font-size: 7.8pt; line-height: 1.4; color: #1e293b; }
+    .ms-question {
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      background: #ffffff;
+    }
+    .ms-keep-together { break-inside: avoid; page-break-inside: avoid; }
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 2px solid #0f284e;
+      padding-bottom: 4px;
+      margin-bottom: 7px;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .q-header h2 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 10.6pt;
+      font-weight: 700;
+      color: #0f284e;
+      margin: 0;
+    }
+    .marks-badge {
+      background: #991b1b;
+      color: #ffffff;
+      font-size: 7pt;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .q-stem {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3.5px solid #0f284e;
+      padding: 6px 9px;
+      border-radius: 3px;
+      margin-bottom: 7px;
+      line-height: 1.38;
+      break-inside: avoid;
+      break-after: avoid;
+    }
+    .ms-stimulus {
+      font-size: 7.7pt;
+      color: #334155;
+      margin: 0 0 7px 0;
+      padding: 4px 8px;
+      background: #f8fafc;
+      border: 1px dashed #94a3b8;
+      border-radius: 3px;
+    }
+    .ms-followup-stems {
+      border: 1px solid #64748b;
+      border-radius: 3px;
+      overflow: hidden;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      font-weight: 700;
+      color: #1e293b;
+      break-inside: avoid;
+    }
+    .ms-followup-stems div { padding: 3.5px 8px; border-bottom: 1px solid #cbd5e1; background: #f8fafc; }
+    .ms-followup-stems div:last-child { border-bottom: none; }
+    .ms-rubric-table, .ms-spag-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 0 5px 0;
+      font-size: 7.4pt;
+      line-height: 1.32;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-rubric-table th, .ms-spag-table th {
+      background: #0f284e;
+      color: #ffffff;
+      text-align: left;
+      padding: 4px 6px;
+      font-size: 7.1pt;
+      font-weight: 700;
+      border: 1px solid #0f284e;
+    }
+    .ms-rubric-table td, .ms-spag-table td {
+      padding: 4px 6px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+    .ms-lvl { font-weight: 800; white-space: nowrap; color: #0f172a; }
+    .ms-mks { font-weight: 700; text-align: center; white-space: nowrap; color: #0f284e; }
+    .ms-ceiling-note {
+      font-size: 7pt;
+      color: #475569;
+      margin: 0 0 7px 0;
+      line-height: 1.32;
+      font-style: italic;
+    }
+    .ms-indicative {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 10px;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      line-height: 1.35;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-box-label {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0f284e;
+      margin-bottom: 3px;
+    }
+    .ms-indicative ul { margin: 0; padding-left: 15px; }
+    .ms-indicative li { margin-bottom: 2px; }
+    .ms-indicative li:last-child { margin-bottom: 0; }
+    .ms-wagoll {
+      background: #fffdfb;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #991b1b;
+      border-radius: 3px;
+      padding: 8px 11px;
+      margin-bottom: 4px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-wagoll-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 3px;
+      margin-bottom: 5px;
+      gap: 8px;
+    }
+    .ms-wagoll-badge {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #991b1b;
+    }
+    .ms-wagoll-wc { font-size: 6.8pt; font-weight: 700; color: #64748b; white-space: nowrap; }
+    .ms-wagoll-prose {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 8.3pt;
+      line-height: 1.44;
+      color: #1e293b;
+    }
+    .ms-wagoll-prose p { margin: 0 0 6px 0; }
+    .ms-wagoll-prose p:last-child { margin-bottom: 0; }
+    .ms-option-block {
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px dashed #94a3b8;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-option-block:first-of-type { margin-top: 6px; }
+    .ms-option-head {
+      font-size: 8.1pt;
+      color: #0f284e;
+      margin: 0 0 5px 0;
+      line-height: 1.32;
+    }
+    .ms-footer {
+      border-top: 1px solid #cbd5e1;
+      padding-top: 6px;
+      margin-top: 10px;
+      font-size: 6.9pt;
+      color: #475569;
+      text-align: center;
+      line-height: 1.35;
+    }
+    @media print {
+      body { padding: 0; max-width: none; background: #ffffff; }
+      .no-print { display: none !important; }
+      .ms-sheet { border: none; border-radius: 0; padding: 0; }
+      .ms-section-break { page-break-before: auto; break-before: auto; }
+    }
   </style>
 </head>
-<body>
-  <div class="no-print" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
-    <a href="/?unit=henry_viii_ministers&view=mock-exams" style="color: #991b1b; text-decoration: none; font-weight: bold;">&larr; Back to GCSE Mock Exams Hub</a>
-    <button class="print-btn" onclick="window.print()">Print Teacher Mark Scheme</button>
+<body data-department-name="The History Department">
+  <div class="no-print">
+    <a href="/?unit=henry_viii_ministers&amp;view=mock-exams">&larr; Back to Mock Exams Hub</a>
+    <button type="button" onclick="window.print()">Print / Save A4 PDF</button>
   </div>
 
-  <div class="banner" data-department-name="The History Department">
-    <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #fecaca; font-weight: 700;"><span class="school-brand-target">The History Department</span> &bull; The History Revision Hub Teacher Mark Scheme</div>
-    <h1 style="margin: 6px 0 0 0; font-size: 1.45rem;">Hub Summative Mock Paper 3: Henry VIII &amp; his Ministers, 1509–40</h1>
-    <div style="margin-top: 6px; font-size: 0.9rem; color: #fee2e2;">Pearson Edexcel GCSE Paper 2 Option B3 (1HI0/B3) &bull; 32 Marks Total (Zero SPaG) &bull; Wolsey’s Justice Reforms, Causes of the 1536 Uprising, Wolsey’s Fall &amp; Evangelical Change</div>
-  </div>
+  <div class="ms-sheet">
+    <header class="ms-header">
+      <div>
+        <div class="ms-kicker"><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Pearson Edexcel GCSE (9–1) History (1HI0)</div>
+        <h1>Hub Summative Mock Paper 3: Wolsey’s Justice Reforms, Causes of the 1536 Uprising, Wolsey’s Fall &amp; Evangelical Change — Teacher Mark Scheme</h1>
+        <div class="ms-sub">Henry VIII and his Ministers, 1509–40 &bull; Boundary: 1509–40</div>
+      </div>
+      <div class="ms-code-box">
+        <div class="ms-code-val">1HI0/B3</div>
+        <div class="ms-code-meta">32 Marks (0 SPaG)</div>
+        <div class="ms-code-meta">55 minutes</div>
+      </div>
+    </header>
 
-  <div class="q-card">
-    <div class="radar-tag">Key Topic 1.2: Wolsey’s Domestic Policies — Justice</div>
-    <div class="q-title">1(a)/(b) Describe two features of Wolsey’s reforms to the justice system. [4 Marks]</div>
-    <div class="clue-box"><strong>Target:</strong> AO1 (4 marks: 2 &times; 2 marks). Award 1 mark for identifying each valid feature and a 2nd mark for accurate supporting historical detail.</div>
-    <div class="model-box">
-      <strong>Feature 1 (2 / 2 Marks):</strong><br>One feature was expanding the Court of Star Chamber at Westminster to deliver cheap, impartial equity justice against corrupt nobles and gentry. Under Lord Chancellor Wolsey, Star Chamber’s caseload rose tenfold from roughly 12 cases a year under Henry VII to 120 a year, punishing peers who bribed juries or intimidated neighbours.<br><br>
-      <strong>Feature 2 (2 / 2 Marks):</strong><br>A second feature was championing poorer subjects through the Court of Requests (nicknamed the ‘Poor Men’s Court’), where widows and tenant farmers too poor to afford common-law fees could submit English petitions directly—though immense popularity eventually created severe case backlogs.
+    <div class="ms-overview">
+      <strong>Examiner Marking Principles:</strong> Apply positive best-fit marking strictly within the 1509–40 boundary. Zero SPaG marks on Paper 2 Booklet B3. Mark Q1(a) and Q1(b) independently (2m each). Full mark schemes for both Question 3 and Question 4 are included.
     </div>
-  </div>
 
-  <div class="q-card">
-    <div class="radar-tag">Key Topic 3.4: Reasons for the Pilgrimage of Grace (Autumn 1536)</div>
-    <div class="q-title">2 Explain why the Pilgrimage of Grace broke out in Lincolnshire and northern England in autumn 1536. [12 Marks]</div>
-    <div class="clue-box"><strong>Target:</strong> AO1 (6 marks) &amp; AO2 (6 marks). Responses relying solely on the two stimulus bullets without own knowledge are capped at Level 2 (max 6/12 marks).</div>
-    <table class="level-table">
-      <tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr>
-      <tr><td>Level 4</td><td>10–12</td><td>Analytical explanation of causation consistently directed at the conceptual focus, deploying precise B3 detail and independent own knowledge across 3 coherent aspects.</td></tr>
-      <tr><td>Level 3</td><td>7–9</td><td>Clear causal explanation supported by accurate factual detail beyond the stimulus (capped at 8/12 without own knowledge).</td></tr>
-      <tr><td>Level 2</td><td>4–6</td><td>Some causal explanation or narrative description with implicit links (stimulus cap removed June 2024).</td></tr>
-      <tr><td>Level 1</td><td>1–3</td><td>Simple or generalised assertions of causation with limited factual support.</td></tr>
-    </table>
-    <div class="model-box">
-      <strong>Grade 9 Exemplar Model Answer (Level 4 — 12 / 12 Marks):</strong><br>
-      First, closing ~300 lesser monasteries worth under £200 a year—combined with evangelical parish changes and wild rumours—struck at the spiritual and charitable heart of northern communities. Across sparsely populated northern dales, religious houses provided indispensable traveller lodging, hospital care, poor alms, and purgatory prayers; when royal commissioners arrived alongside July 1536’s Ten Articles (cutting saint’s days), panic erupted at Louth on 1 October 1536 that parish silver chalices would be seized and christenings, weddings, and burials taxed.<br><br>Second, painful economic grievances after wet 1535–36 harvests united northern yeomen and tenant farmers in anger. Peasant families resented landlords fencing off common pasture with sheep enclosures and demanding steep upfront entry fines called gressums on farm leases, right as commissioners arrived simultaneously to collect Cromwell’s rare peacetime 1534 Parliamentary subsidy tax.<br><br>Finally, aristocratic and dynastic hostility toward ‘low-born heretic’ Thomas Cromwell brought vital gentry and noble leadership into the rising. Conservative northern lords such as Lord Darcy of Templehurst resented losing ancient feudal liberties under Cromwell’s 1536 centralising statutes, mourned Queen Catherine’s treatment and June 1536’s bastardisation of Lady Mary, and believed marching under the Five Wounds of Christ would persuade Henry to dismiss ‘evil councillors’ Cromwell, Cranmer, and Rich.
-    </div>
-  </div>
+    <section class="ms-section">
+    <div class="ms-section-bar">Paper 2 British Depth Study: Henry VIII and his Ministers, 1509–40 (32 Marks)</div>
+    
+    <article class="ms-question ms-keep-together" data-q-id="1a" data-rubric-key="edexcel_1hi0.p2b_q1_feature_2m">
+      <div class="q-header">
+        <h2>Question 1(a) — Key Feature</h2>
+        <span class="marks-badge">2 Marks &bull; AO1: 2 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Describe one feature of Wolsey’s reforms to the justice system.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Key Feature (Depth Study) Marking Grid">
+        <thead><tr><th style="width:14%;">Mark</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-mks">0</td><td>No rewardable material.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-mks">1</td><td>Identifies one valid feature relevant to the question prompt, without supporting detail.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-mks">2</td><td>Identifies one valid feature and adds accurate, specific supporting detail that directly supplements it.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Award 1 mark for identifying a valid feature plus 1 mark for accurate supplementary detail strictly inside the depth-study date boundary. Mark (a) and (b) independently.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Expanded the Court of Star Chamber to punish powerful nobles intimidating juries or rioting.</li>
+            <li>Strengthened the Court of Requests offering poorer litigants affordable access to royal justice.</li>
+            <li>Used equity law focused on fairness rather than rigid technical rules in common-law courts.</li>
+            <li>Angered wealthy landowners by challenging local influence while creating heavy case backlogs over time.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_feature_2" data-marks="2" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 2/2 Marks</span>
+            <span class="ms-wagoll-wc">33 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One feature was expanding the Court of Star Chamber to prosecute arrogant nobles. Hearing cases rapidly around fairness rather than strict loopholes, Wolsey punished violent landowners and offered poorer subjects stronger legal protection.</p>
+          </div>
+        </div>
+    </article>
 
-  <div class="q-card">
-    <div class="radar-tag">Key Topic 1.4: Reasons for Cardinal Wolsey’s Fall from Power (1529) &bull; Question 3 [16 Marks — Zero SPaG]</div>
-    <div class="q-title">Question 3 ‘The failure of the divorce proceedings in London (1529) was the main reason for Wolsey’s fall from power.’ How far do you agree? Explain your answer. [16 Marks]</div>
-    <div class="clue-box"><strong>Target:</strong> AO1 (6 marks) &amp; AO2 (10 marks). Note: Paper 2 Booklet B carries <strong>0 SPaG marks</strong>. Responses without own knowledge beyond the stimulus bullets cannot progress above Level 2 (max 8/16 marks).</div>
-    <table class="level-table">
-      <tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr>
-      <tr><td>Level 4</td><td>13–16</td><td>Sustained evaluative judgement applying explicit criteria throughout to weigh the stated factor against counter-factors, supported by precise wide-ranging B3 knowledge.</td></tr>
-      <tr><td>Level 3</td><td>9–12</td><td>Balanced explanation analysing both sides with accurate own knowledge and an overall judgement.</td></tr>
-      <tr><td>Level 2</td><td>5–8</td><td>Some analytical explanation with implicit evaluation (no Level 2 stimulus cap under 2024+ mark schemes; 11/16 Level 3 ceiling applies if &lt;3 aspects).</td></tr>
-      <tr><td>Level 1</td><td>1–4</td><td>Simple or generalised assertions with little supporting detail.</td></tr>
-    </table>
-    <div class="model-box">
-      <strong>Grade 9 Exemplar Model Answer (Level 4 — 16 / 16 Marks):</strong><br>
-      The collapse of the Blackfriars legatine court on 30 July 1529 was the decisive trigger that cost Cardinal Wolsey Henry VIII’s royal protection, yet it only produced swift ruin because fifteen years of domestic grievances and the Boleyn–Norfolk court faction stood ready to destroy him the moment royal favour cracked.<br><br>Compelling evidence proves Blackfriars was the non-negotiable breaking point. Throughout his fifteen-year ministry as ‘alter rex’, Wolsey survived every setback purely because he delivered whatever Henry wanted; by 1527–29 Henry wanted one thing above all—annulment from Catherine of Aragon to marry Anne Boleyn and father a male heir. Once Catherine appealed to Rome, Campeggio adjourned Blackfriars for summer recess on 30 July, and Habsburg-dominated Pope Clement VII recalled the case permanently to Rome, Papal Legate Wolsey became a political liability.<br><br>Closely linked to Blackfriars, Wolsey’s foreign policy lay in complete ruins by August 1529. Having gambled on a French alliance after Pavia (1525) and the Sack of Rome (1527) to free Clement VII from Charles V, Wolsey was humiliated when Francis I and Charles V signed the Peace of Cambrai behind England’s back in August 1529, leaving England isolated with zero diplomatic leverage over Rome.<br><br>Nevertheless, failure abroad need not have meant Praemunire and treason arrest without the relentless court campaign of Anne Boleyn and Wolsey’s aristocratic enemies. Blaming Wolsey personally for stalling her crown, Anne joined her father Wiltshire and uncles/allies the Dukes of Norfolk and Suffolk during the autumn 1529 Grafton progress to block Wolsey seeing Henry and whisper that the Cardinal favoured the Pope—while gentry and peers gladly avenged Star Chamber humiliations, 1517 enclosure prosecutions, and the 1525 Amicable Grant. Overall, noble hatred and Boleyn intrigue sharpened the axe, yet Blackfriars was the main reason because while Henry trusted Wolsey to deliver his will, no faction could touch him.
-    </div>
-  </div>
+    <article class="ms-question ms-keep-together" data-q-id="1b" data-rubric-key="edexcel_1hi0.p2b_q1_feature_2m">
+      <div class="q-header">
+        <h2>Question 1(b) — Key Feature</h2>
+        <span class="marks-badge">2 Marks &bull; AO1: 2 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Describe one feature of the enclosure crisis under Cardinal Wolsey.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Key Feature (Depth Study) Marking Grid">
+        <thead><tr><th style="width:14%;">Mark</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-mks">0</td><td>No rewardable material.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-mks">1</td><td>Identifies one valid feature relevant to the question prompt, without supporting detail.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-mks">2</td><td>Identifies one valid feature and adds accurate, specific supporting detail that directly supplements it.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Award 1 mark for identifying a valid feature plus 1 mark for accurate supplementary detail strictly inside the depth-study date boundary. Mark (a) and (b) independently.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Landlords hedged common fields and switched arable ploughland into sheep pasture for wool profits.</li>
+            <li>Fewer farmworkers were needed for sheep, driving rural unemployment, poverty, and village depopulation.</li>
+            <li>Wolsey launched enclosure inquiries in 1517 and 1518 prosecuting hundreds of wealthy enclosing landlords.</li>
+            <li>Protests from angry MPs and nobles forced Wolsey to soften enforcement during the 1520s.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_feature_2" data-marks="2" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 2/2 Marks</span>
+            <span class="ms-wagoll-wc">34 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One feature was landlords fencing common arable fields to raise profitable sheep. Enclosure cut farm jobs and emptied villages, prompting Wolsey’s 1517 inquiries to prosecute offending landowners before noble opposition forced him to retreat.</p>
+          </div>
+        </div>
+    </article>
 
-  <div class="q-card">
-    <div class="radar-tag">Key Topic 3.2: Impact of the Reformation on the English Church (1534–40) &bull; Question 4 [16 Marks — Zero SPaG]</div>
-    <div class="q-title">Question 4 ‘Between 1536 and 1540, Thomas Cranmer and Thomas Cromwell succeeded in making the Church of England genuinely Protestant.’ How far do you agree? Explain your answer. [16 Marks]</div>
-    <div class="clue-box"><strong>Target:</strong> AO1 (6 marks) &amp; AO2 (10 marks). Mark using the identical 16-mark Level 1–4 tariff above (0 SPaG marks).</div>
-    <div class="model-box">
-      <strong>Grade 9 Exemplar Model Answer (Level 4 — 16 / 16 Marks):</strong><br>
-      Between 1536 and 1539 Archbishop Thomas Cranmer and Vicegerent Thomas Cromwell achieved landmark evangelical breakthroughs—above all chaining an English Great Bible inside every parish church and stripping medieval shrines—yet they failed to make the Church of England genuinely Protestant by 1540 because King Henry VIII enforced core Catholic Mass and celibacy through the 1539 Act of Six Articles.<br><br>On one hand, Cranmer and Cromwell transformed everyday visual piety and access to Scripture dramatically across 9,000 parishes. Doctrinally, July 1536’s Act of Ten Articles explicitly defended only three sacraments as necessary for salvation (Baptism, Eucharist, Penance), questioned purgatory’s certainty, and cut dozens of saint’s days. Practically, Cromwell’s 1536 and 1538 Royal Injunctions attacked relics and pilgrimages as ‘superstition’, snuffed out candles before saints’ statues, carted away St Thomas Becket’s jewelled Canterbury shrine, Dissolved 800 monasteries, and placed the authorised April 1539 English Great Bible (built quietly on Tyndale’s prose) on every parish lectern.<br><br>On the other hand, Henry VIII himself never abandoned orthodox Catholic sacramental theology—proudly keeping his 1521 anti-Lutheran title Defender of the Faith. Already in 1537’s Bishops’ Book, Henry restored the four missing Catholic sacraments, and in November 1538 he personally presided in white satin over the heresy trial and burning of Protestant teacher John Lambert for denying transubstantiation.<br><br>Decisively, June 1539’s conservative Act of Six Articles (‘the whip with six strings’) slammed the brakes on doctrinal Protestantism. Backed by Henry, Norfolk, and Gardiner, it reaffirmed transubstantiation on pain of mandatory burning alongside communion in one kind, private Masses, auricular confession, and clerical celibacy—forcing evangelical bishops Latimer and Shaxton to resign and married Cranmer to send his German wife secretly abroad! Overall, by July 1540 England’s Church stood as a unique hybrid—stripped of monasteries, shrines, and Pope while reading an English Bible, yet strictly Catholic in Latin Mass and sacrament.
-    </div>
-  </div>
+    <article class="ms-question" data-q-id="2" data-rubric-key="edexcel_1hi0.p2b_q2_explain_12m">
+      <div class="q-header">
+        <h2>Question 2 — Explain Why</h2>
+        <span class="marks-badge">12 Marks &bull; AO1: 6 marks • AO2: 6 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Explain why the Pilgrimage of Grace broke out in Lincolnshire and northern England in autumn 1536.</div>
+      <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> the dissolution of the lesser monasteries (1536) &bull; taxation, enclosures, and hatred of Thomas Cromwell <em>(plus information of your own)</em></div>
+      
+      <table class="ms-rubric-table" aria-label="Explain Why (Depth Study) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–3</td><td>Simple or generalised comment on causation; limited, unspecific historical knowledge.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">4–6</td><td>Identifies and describes reasons using accurate detail, but analytical links to the question focus remain implicit.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">7–9</td><td>Explains causes clearly with accurate, relevant knowledge. Note: fewer than three aspects of content caps responses at 8/12.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">10–12</td><td>Analytical explanation with a consistent line of reasoning across at least three distinct aspects, supported by precise, wide-ranging knowledge.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Three-aspect ceiling: fewer than three distinct aspects caps responses at Level 3 (max 8/12). Use three PEEL paragraphs covering both stimulus prompts plus one own-knowledge factor.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Closing roughly 300 lesser monasteries under £200 value stripped poor relief, lodging, and prayer.</li>
+            <li>July 1536 Ten Articles cutting saints’ days sparked fears at Louth of parish chalices being seized.</li>
+            <li>Wild rumours claimed Henry would tax christenings, weddings, burials, and ordinary cattle.</li>
+            <li>Wet 1535–36 harvests sharpened resentment over rising sheep enclosures and steep gressum entry fines.</li>
+            <li>Royal commissioners arrived collecting the rare peacetime 1534 Parliamentary subsidy tax.</li>
+            <li>Conservative lords like Darcy hated low-born Cromwell’s policies and backed the Five Wounds banner.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_12m_explain" data-marks="12" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 12/12 Marks</span>
+            <span class="ms-wagoll-wc">259 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One reason the Pilgrimage of Grace broke out in autumn 1536 was the closure of roughly three hundred lesser monasteries alongside scary religious rumours. Worth under two hundred pounds a year, small northern religious houses supplied vital charity, shelter for travellers, hospital care, and prayers for souls in purgatory. When royal commissioners rode north right after July’s Ten Articles cut local saints’ days, panic erupted at Louth on 1 October 1536 that officials planned to steal parish silver and tax baptisms, weddings, and burials. Therefore, fear for parish faith sparked immediate outrage.</p>
+            <p>A second reason was sharp economic distress worsened by taxation and enclosures after wet harvests in 1535 and 1536. Tenant farmers across Lincolnshire and Yorkshire already resented greedy landlords fencing common grazing land for sheep and demanding steep upfront farm entry fines called gressums. Anger boiled over when government collectors arrived at the very same time seeking instalments of Cromwell’s rare peacetime 1534 Parliamentary subsidy tax. Consequently, hunger, land loss, and fresh taxation united ordinary villagers behind local protest.</p>
+            <p>A third reason was deep aristocratic and political hatred toward low-born Vicegerent Thomas Cromwell. Conservative northern peers such as Lord Darcy resented losing traditional local rights under Cromwell’s centralising 1536 statutes and mourned Queen Catherine and Lady Mary being declared illegitimate. Marching beneath the banner of the Five Wounds of Christ, northern leaders insisted they stayed loyal to Henry VIII while aiming to remove evil councillors such as Cromwell, Cranmer, and Rich. As a result, religious fear, economic pain, and noble resentment fused into a huge northern rising.</p>
+          </div>
+        </div>
+    </article>
 
-  <footer style="margin-top: 18px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 0.76rem; color: #64748b; text-align: center;">
-    Edexcel &amp; Pearson Edexcel are registered trademarks of Pearson Education Ltd. Independent publication authored by The History Revision Hub; not endorsed by Pearson.
-  </footer>
+    <article class="ms-question" data-q-id="3" data-rubric-key="edexcel_1hi0.p2b_q34_agree_16m">
+      <div class="q-header">
+        <h2>Question 3 (EITHER) — Evaluative Essay (0 SPaG)</h2>
+        <span class="marks-badge">16 Marks &bull; AO1: 6 marks • AO2: 10 marks • 0 SPaG</span>
+      </div>
+      <div class="q-stem">‘The failure of the divorce proceedings in London (1529) was the main reason for Wolsey’s fall from power.’ How far do you agree? Explain your answer.</div>
+      <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> failure of the divorce proceedings in London (1529) &bull; the influence of the Boleyns and noble enemies <em>(plus information of your own)</em></div>
+      
+      <table class="ms-rubric-table" aria-label="Evaluative Judgement Essay (0 SPaG) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–4</td><td>Simple or generalised answer with limited knowledge and little attempt to weigh arguments or reach a judgement.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">5–8</td><td>Describes relevant developments using accurate knowledge; judgement is simple or unsubstantiated.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">9–12</td><td>Explains arguments on both sides with accurate knowledge and a reasoned judgement. Note: fewer than three distinct aspects caps responses at 11/16.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">13–16</td><td>Sustained analytical evaluation weighing at least three distinct aspects and counter-arguments using clear criteria and precise knowledge to reach a justified verdict.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Zero SPaG marks on Paper 2 Booklet B. Fewer than three distinct aspects caps responses at Level 3 (max 11/16). Answer EITHER Question 3 OR Question 4.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Wolsey survived fifteen years because he delivered Henry’s wishes until the Blackfriars trial stalled.</li>
+            <li>Campeggio adjourned Blackfriars on 30 July 1529 and Clement VII revoked the case to Rome.</li>
+            <li>Foreign policy collapsed when Francis I and Charles V signed the August 1529 Peace of Cambrai.</li>
+            <li>Anne Boleyn blamed Wolsey for delaying her marriage and joined Norfolk and Suffolk against him.</li>
+            <li>During autumn 1529 at Grafton, noble rivals blocked Wolsey from seeing Henry privately.</li>
+            <li>Long-standing hatred of Star Chamber, enclosures, and the Amicable Grant made enemies eager to strike.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_16m_agree" data-marks="16" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 16/16 Marks</span>
+            <span class="ms-wagoll-wc">337 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>I largely agree that the failure of the London divorce trial in 1529 was the main reason Cardinal Wolsey fell from power. Foreign blunders and fierce Boleyn court intrigue dealt final blows, yet Wolsey survived countless enemies for fifteen years until Blackfriars proved he could no longer deliver Henry VIII’s deepest wish.</p>
+            <p>On the one hand, the collapse of the Blackfriars legatine court on 30 July 1529 shattered Wolsey’s royal shield overnight. Serving since 1515 as almost a second king, Wolsey kept power purely because he gave Henry results. Between 1527 and 1529 Henry wanted one thing above all: an annulment from Catherine of Aragon so he could wed Anne Boleyn and gain a son. Once Catherine appealed to Rome, Cardinal Campeggio adjourned Blackfriars for summer recess, and Pope Clement VII recalled the case back to Italy, Papal Legate Wolsey looked useless.</p>
+            <p>Closely linked to that trial, Wolsey’s foreign policy collapsed completely in August 1529. Having gambled heavily on a French alliance after Pavia and the Sack of Rome to free Pope Clement from Charles V, Wolsey suffered total embarrassment when King Francis I and Charles V made peace directly at Cambrai behind England’s back. Isolated abroad, England lost every ounce of diplomatic leverage over Rome.</p>
+            <p>On the other hand, diplomatic failure might not have destroyed Wolsey so ruthlessly without Anne Boleyn and aristocratic enemies working together. Convinced Wolsey was deliberately stalling her crown, Anne teamed up with her father and rivals such as the Dukes of Norfolk and Suffolk during the autumn 1529 Grafton progress. They blocked Wolsey from speaking privately with Henry and painted him as loyal to Rome rather than England, cheered on by peers still angry over Star Chamber punishments, enclosure probes, and the 1525 Amicable Grant.</p>
+            <p>Overall, judging by what actually removed the King’s protection after fifteen safe years, the failed Blackfriars divorce trial was the main reason for Wolsey’s fall. Nobles and Boleyns sharpened the knife, yet while Wolsey satisfied Henry’s demands no court rival had been able to touch him.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="4" data-rubric-key="edexcel_1hi0.p2b_q34_agree_16m">
+      <div class="q-header">
+        <h2>Question 4 (OR) — Evaluative Essay (0 SPaG)</h2>
+        <span class="marks-badge">16 Marks &bull; AO1: 6 marks • AO2: 10 marks • 0 SPaG</span>
+      </div>
+      <div class="q-stem">‘Between 1536 and 1540, Thomas Cranmer and Thomas Cromwell succeeded in making the Church of England genuinely Protestant.’ How far do you agree? Explain your answer.</div>
+      <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> the Royal Injunctions (1536 and 1538) and the Great Bible (1539) &bull; Henry VIII’s religious beliefs and the Act of Six Articles (1539) <em>(plus information of your own)</em></div>
+      
+      <table class="ms-rubric-table" aria-label="Evaluative Judgement Essay (0 SPaG) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–4</td><td>Simple or generalised answer with limited knowledge and little attempt to weigh arguments or reach a judgement.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">5–8</td><td>Describes relevant developments using accurate knowledge; judgement is simple or unsubstantiated.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">9–12</td><td>Explains arguments on both sides with accurate knowledge and a reasoned judgement. Note: fewer than three distinct aspects caps responses at 11/16.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">13–16</td><td>Sustained analytical evaluation weighing at least three distinct aspects and counter-arguments using clear criteria and precise knowledge to reach a justified verdict.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Zero SPaG marks on Paper 2 Booklet B. Fewer than three distinct aspects caps responses at Level 3 (max 11/16). Answer EITHER Question 3 OR Question 4.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>July 1536 Ten Articles listed only three sacraments directly and cast doubt on purgatory.</li>
+            <li>Cromwell’s 1536 and 1538 Injunctions attacked relics, pilgrimages, candles, and Becket’s shrine.</li>
+            <li>The April 1539 English Great Bible stood inside every parish church, built largely on Tyndale’s work.</li>
+            <li>Henry kept his Defender of the Faith title and restored four Catholic sacraments in 1537’s Bishops’ Book.</li>
+            <li>In November 1538 Henry personally condemned teacher John Lambert to burn over transubstantiation.</li>
+            <li>June 1539’s Act of Six Articles enforced Catholic Mass and celibacy, driving Latimer and Shaxton out.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_16m_agree" data-marks="16" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 16/16 Marks</span>
+            <span class="ms-wagoll-wc">334 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>I disagree that Thomas Cranmer and Thomas Cromwell succeeded in making the Church of England genuinely Protestant by 1540. They pushed forward striking Bible and shrine reforms across parishes, yet Henry VIII kept core Catholic beliefs firmly enforced through the 1539 Act of Six Articles.</p>
+            <p>On the one hand, Cranmer and Cromwell achieved dramatic evangelical changes inside everyday English worship across roughly nine thousand parishes. July 1536’s Ten Articles highlighted only three sacraments as necessary for salvation, questioned purgatory, and cut saints’ days. Cromwell’s Royal Injunctions of 1536 and 1538 condemned relics and pilgrimages as superstition, ordered candles before saints’ statues snuffed out, and smashed St Thomas Becket’s rich Canterbury shrine. Above all, the authorised English Great Bible of April 1539, drawing heavily on William Tyndale’s translation, gave ordinary English congregations direct access to Scripture in their own language.</p>
+            <p>On the other hand, Henry VIII himself never converted to true Protestant belief on the Mass or salvation. Proudly keeping the Defender of the Faith title Pope Leo X had awarded him against Martin Luther in 1521, Henry approved 1537’s Bishops’ Book restoring all seven Catholic sacraments. Even more tellingly, in November 1538 Henry dressed in white satin to judge and condemn Protestant schoolmaster John Lambert to burn at the stake for denying transubstantiation.</p>
+            <p>Decisively, June 1539’s Act of Six Articles halted evangelical reform firmly. Pushed through Parliament with backing from Henry, the Duke of Norfolk, and Bishop Stephen Gardiner, this harsh law reaffirmed transubstantiation on pain of burning alongside communion in one kind, private Masses, confession, and strict clerical celibacy. Known sharply as the whip with six strings, it forced reformist bishops Latimer and Shaxton to resign and pushed married Archbishop Cranmer to send his German wife secretly away from England.</p>
+            <p>Overall, judging by core Christian doctrine rather than church furniture alone, England’s Church was not genuinely Protestant by July 1540. Monasteries, shrines, and the Pope were gone and English Bibles lay open on parish lecterns, yet Henry kept core Catholic teaching strictly alive.</p>
+          </div>
+        </div>
+    </article>
+  </section>
+
+    <footer class="ms-footer">
+      HistoryStep • Independent Practice Resource (aligned to Pearson Edexcel GCSE History 1HI0) • Not affiliated with or endorsed by Pearson Education Ltd.
+    </footer>
+  </div>
 </body>
 </html>

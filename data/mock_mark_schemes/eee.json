@@ -1,0 +1,739 @@
+{
+  "unit_id": "eee",
+  "board": "edexcel_1hi0",
+  "option_code": "1HI0/B4",
+  "unit_title": "Early Elizabethan England, 1558–88",
+  "spec_boundary": "1558–88",
+  "mocks": [
+    {
+      "id": "eee_mock_b",
+      "wave": "1a",
+      "title": "Hub Summative Mock Paper B: Ridolfi & Throckmorton Plots, Spain 1569–85, Northern Earls & Exploration",
+      "paper_html": "public/units/eee/eee_mock_b.html",
+      "ms_html": "public/units/eee/eee_mock_b_mark_scheme.html",
+      "pdf_path": "public/pdfs/mocks/eee/eee_mock_b_mark_scheme.pdf",
+      "total_marks": 32,
+      "spag_marks": 0,
+      "time_label": "55 minutes",
+      "marking_overview": "Apply positive best-fit marking strictly within the 1558–88 boundary. Zero SPaG marks on Paper 2 Booklet B. Mark Q1(a) and Q1(b) independently (2m each). Candidates answer EITHER Question 3 OR Question 4 (16m); full mark schemes for both essays are provided.",
+      "sections": [
+        {
+          "heading": "Paper 2 British Depth Study: Early Elizabethan England, 1558–88 (32 Marks)",
+          "questions": [
+            {
+              "q_id": "1a",
+              "q_label": "Question 1(a) — Key Feature",
+              "rubric_key": "edexcel_1hi0.p2b_q1_feature_2m",
+              "stem": "Describe one feature of the Ridolfi Plot (1571).",
+              "indicative_content": [
+                "Italian banker Roberto Ridolfi carried secret letters linking Philip II, the Pope, and English plotters.",
+                "Planned to murder Elizabeth and place Mary, Queen of Scots, upon the English throne.",
+                "Proposed marrying Mary to the Catholic-leaning Duke of Norfolk backed by Spanish troops.",
+                "William Cecil’s agents uncovered the plot; Norfolk was executed for treason in 1572."
+              ],
+              "wagoll_paragraphs": [
+                "One feature was Roberto Ridolfi’s plot to replace Elizabeth with Mary, Queen of Scots. Mary planned to marry the Duke of Norfolk backed by ten thousand Spanish troops from the Netherlands."
+              ]
+            },
+            {
+              "q_id": "1b",
+              "q_label": "Question 1(b) — Key Feature",
+              "rubric_key": "edexcel_1hi0.p2b_q1_feature_2m",
+              "stem": "Describe one feature of the Throckmorton Plot (1583).",
+              "indicative_content": [
+                "Francis Throckmorton acted as courier between Mary, Queen of Scots, and French and Spanish agents.",
+                "Planned for the French Duke of Guise to invade southern England funded by Philip II.",
+                "Walsingham’s spies tracked Throckmorton, searched his house, and seized Catholic rebel lists.",
+                "Led to Spanish ambassador Mendoza’s expulsion and the 1584 Bond of Association."
+              ],
+              "wagoll_paragraphs": [
+                "One feature was Francis Throckmorton’s plan for the French Duke of Guise to invade using Spanish money. Walsingham’s spies arrested Throckmorton and seized lists of English Catholic sympathisers."
+              ]
+            },
+            {
+              "q_id": "2",
+              "q_label": "Question 2 — Explain Why",
+              "rubric_key": "edexcel_1hi0.p2b_q2_explain_12m",
+              "stem": "Explain why relations with Spain deteriorated in the years 1569–85.",
+              "stimulus_bullets": [
+                "Religious differences",
+                "Francis Drake's attacks on Spanish treasure"
+              ],
+              "indicative_content": [
+                "Devout Catholic Philip II opposed Elizabeth’s 1559 Protestant Church; 1570 Papal Bull deepened mistrust.",
+                "Spain backed Catholic plots like Ridolfi and Throckmorton; ambassador Mendoza expelled in 1584.",
+                "Commercial rivalry: San Juan de Ulúa ambush in 1568 and seizure of Genoese Loan bullion.",
+                "Drake stole £140,000 from the Cacafuego; Elizabeth knighted him on the Golden Hind in April 1581.",
+                "Third aspect: Netherlands crisis—1576 Spanish Fury, William of Orange’s 1584 murder, Treaty of Joinville.",
+                "1585 Treaty of Nonsuch sent Robert Dudley with 7,400 troops, causing open Anglo-Spanish conflict."
+              ],
+              "wagoll_paragraphs": [
+                "One reason relations with Spain deteriorated between 1569 and 1585 was deepening religious differences across Europe. Devoutly Catholic Philip II disliked Elizabeth’s 1559 Protestant settlement, and after Pope Pius V excommunicated Elizabeth in 1570, Spanish agents backed Catholic conspiracies including the 1571 Ridolfi Plot and 1583 Throckmorton Plot to crown Mary, Queen of Scots. When Elizabeth punished seminary priests harshly and expelled Spanish ambassador Mendoza in 1584, official diplomacy broke down completely. Therefore, religious differences directly caused relations with Spain to deteriorate.",
+                "A second reason was Francis Drake’s daring privateering raids on Spanish treasure and ships. Tensions had surged after Spain ambushed Hawkins and Drake at San Juan de Ulúa in 1568 and Elizabeth kept Philip’s Genoese Loan gold sheltering in English ports. During his 1577–80 circumnavigation, Drake plundered roughly one hundred and forty thousand pounds from the silver galleon Cacafuego. When Elizabeth publicly knighted Drake aboard the Golden Hind in April 1581, Philip viewed it as open royal piracy, directly causing relations with Spain to deteriorate.",
+                "A third reason was Spain’s military crackdown inside the Netherlands across the English Channel. Because Antwerp drove vital English cloth exports and Dutch ports threatened invasion, Elizabeth quietly funded Dutch Protestant rebels after the 1576 Spanish Fury. Following the 1584 assassination of William of Orange and the Franco-Spanish Treaty of Joinville, Elizabeth feared facing Spain alone and signed the Treaty of Nonsuch in August 1585, sending Robert Dudley with seven thousand four hundred soldiers. Consequently, Netherlands rivalry turned cold tension into undeclared war and deteriorated relations sharply by 1585."
+              ]
+            },
+            {
+              "q_id": "3",
+              "q_label": "Question 3 (EITHER) — Evaluative Essay (0 SPaG)",
+              "rubric_key": "edexcel_1hi0.p2b_q34_agree_16m",
+              "stem": "“The Revolt of the Northern Earls (1569–70) was a serious threat to Elizabeth.” How far do you agree? Explain your answer.",
+              "stimulus_bullets": [
+                "Mary, Queen of Scots",
+                "Lack of foreign support"
+              ],
+              "indicative_content": [
+                "Serious danger: Northern Earls raised 4,600 men, stormed Durham Cathedral, and celebrated Latin Mass.",
+                "Mary, Queen of Scots offered a living Catholic Tudor claimant intended to marry the Duke of Norfolk.",
+                "Weakness: Philip II feared placing pro-French Mary on the throne, so Alba sent zero Spanish troops.",
+                "Pope Pius V issued excommunication only in February 1570 after the rising had already collapsed.",
+                "Domestic loyalty: most southern Catholics stayed loyal; Cecil moved Mary to Coventry; Sussex scattered rebels.",
+                "Balanced verdict contrasting alarming dynastic symbolism against poor planning and zero foreign aid."
+              ],
+              "wagoll_paragraphs": [
+                "I disagree that the Revolt of the Northern Earls posed a truly serious threat to Elizabeth’s hold on the throne. Mary, Queen of Scots made the rising look alarming, yet lack of foreign support and strong domestic loyalty ensured the rebels never came close to removing the Queen.",
+                "On the one hand, Mary, Queen of Scots gave the 1569 rebellion dangerous political meaning. Angry over losing court influence to William Cecil, the Earls of Northumberland and Westmorland raised roughly four thousand six hundred men, captured Durham Cathedral in November 1569, tore up the English Bible, and held Latin Mass. Planning to free Mary and marry her to Thomas Howard, Duke of Norfolk, gave Catholic rebels a living royal replacement backed by traditional northern nobility.",
+                "On the other hand, lack of foreign support left the rebellion fatally weak before it even fought a royal battle. Although rebels captured Hartlepool hoping Spanish troops would land, King Philip II disliked putting pro-French Mary on England’s throne, so the Duke of Alba sent zero soldiers from the Netherlands. Worse still, Pope Pius V delayed issuing his Papal Bull excommunicating Elizabeth until February 1570, after the revolt had collapsed, leaving English Catholics unsure whether rebellion was justified.",
+                "A third factor limiting the threat was firm royal control and broad domestic loyalty inside England. Most English Catholics across the south and Midlands refused to join the earls, proving local grievances stayed trapped north of the River Tees. William Cecil swiftly shifted Mary south to Coventry beyond rebel reach, while the Earl of Sussex gathered a much larger royal army that sent both earls fleeing into Scotland. Elizabeth then executed roughly four hundred and fifty rebels and strengthened the Council of the North.",
+                "Overall, judging by how close rebels came to overthrowing Elizabeth, the revolt was alarming rather than genuinely dangerous. Mary’s presence foreshadowed later foreign plots, yet without Spanish armies, papal timing, or wide English support, the rising collapsed far too quickly to topple Tudor rule."
+              ]
+            },
+            {
+              "q_id": "4",
+              "q_label": "Question 4 (OR) — Evaluative Essay (0 SPaG)",
+              "rubric_key": "edexcel_1hi0.p2b_q34_agree_16m",
+              "stem": "“The voyages of exploration in Elizabeth's reign were primarily motivated by a desire for wealth.” How far do you agree? Explain your answer.",
+              "stimulus_bullets": [
+                "Trade routes",
+                "Rivalry with Spain"
+              ],
+              "indicative_content": [
+                "Antwerp cloth market disruption forced merchants to seek new overseas trade routes and joint-stock ventures.",
+                "Frobisher searched for a North-West Passage; Drake returned with around £400,000 in Spanish treasure and spices.",
+                "Strategic rivalry: raiding Philip II’s silver fleets weakened Spanish armies fighting in the Netherlands.",
+                "Raleigh’s 1585 Virginia colony sought both raw materials and a privateering base against Spanish convoys.",
+                "Technology and prestige: Mercator’s map, astrolabes, quadrants, faster galleons, and Drake’s Nova Albion claim.",
+                "Sustained verdict showing profit drove investors while Spain and new tools shaped timing."
+              ],
+              "wagoll_paragraphs": [
+                "I largely agree that Elizabethan voyages of exploration were primarily motivated by a desire for wealth. Growing strategic rivalry with Spain and new sailing technology shaped where ships travelled and how safely they crossed oceans, yet private investors risked costly fleets above all for profitable new trade routes and captured Spanish silver.",
+                "On the one hand, the search for profit drove both legitimate trade exploration and aggressive privateering. Religious war in the Netherlands repeatedly damaged England’s vital woollen cloth trade through Antwerp, pushing merchants to open the Eastland and Levant Companies and finance Martin Frobisher’s hunt for a North-West Passage to Asian spices. Privateering offered even richer rewards: Elizabeth and eager court backers funded Francis Drake’s 1577–80 voyage, which returned roughly four hundred thousand pounds in silver bullion and cloves, delivering huge investor dividends and clearing royal foreign debt.",
+                "On the other hand, growing rivalry with Catholic Spain gave exploration an urgent military motive by the 1580s. Striking Philip II’s New World treasure ships starved Spanish armies fighting Protestants in the Netherlands, mixing personal gain tightly with national defence. Likewise, Sir Walter Raleigh’s 1585 Virginia expedition aimed not only to harvest timber, dyes, and wine free of Spanish tariffs, but also to establish a secure North American harbour where English raiders could launch surprise attacks on passing Spanish treasure fleets.",
+                "A third factor was improved ocean navigation and Protestant prestige making long voyages practical and attractive. Mercator’s 1569 world map, more accurate astrolabes and quadrants, and swifter race-built galleons gave captains real confidence across open oceans far from land. Meanwhile, claiming Nova Albion in California in June 1579 let Drake promote Protestant pride and defy Spain’s monopoly claiming the entire Americas.",
+                "Overall, judging by who actually paid for wooden ships and risked heavy financial failure, the pursuit of wealth was the primary motive behind Elizabethan exploration. Strategic conflict with Spain sharpened urgency during the 1580s, and better ships made crossings safer, yet without rich trade routes and treasure profits few expeditions would ever have left English ports."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eee_mock_c",
+      "wave": "1a",
+      "title": "Hub Summative Mock Paper C: Schools & Sport, Babington Plot, 1559 Settlement & Government",
+      "paper_html": "public/units/eee/eee_mock_c.html",
+      "ms_html": "public/units/eee/eee_mock_c_mark_scheme.html",
+      "pdf_path": "public/pdfs/mocks/eee/eee_mock_c_mark_scheme.pdf",
+      "total_marks": 32,
+      "spag_marks": 0,
+      "time_label": "55 minutes",
+      "marking_overview": "Apply positive best-fit marking strictly within the 1558–88 boundary. Zero SPaG marks on Paper 2 Booklet B. Mark Q1(a) and Q1(b) independently (2m each). Full mark schemes for both Q3 and Q4 are included.",
+      "sections": [
+        {
+          "heading": "Paper 2 British Depth Study: Early Elizabethan England, 1558–88 (32 Marks)",
+          "questions": [
+            {
+              "q_id": "1a",
+              "q_label": "Question 1(a) — Key Feature",
+              "rubric_key": "edexcel_1hi0.p2b_q1_feature_2m",
+              "stem": "Describe one feature of education in schools in early Elizabethan England.",
+              "indicative_content": [
+                "Grammar schools expanded for bright boys from gentry, yeoman, and merchant families.",
+                "Taught classical languages including Latin, Greek, and ancient authors.",
+                "Followed strict ten-hour school days beginning early at six in the morning.",
+                "Girls and poor labourers’ children rarely received formal grammar-school education."
+              ],
+              "wagoll_paragraphs": [
+                "One feature was grammar schools teaching a classical curriculum to bright boys from merchant and gentry families. Pupils studied Latin, Greek, and ancient texts during strict ten-hour days starting at six o’clock."
+              ]
+            },
+            {
+              "q_id": "1b",
+              "q_label": "Question 1(b) — Key Feature",
+              "rubric_key": "edexcel_1hi0.p2b_q1_feature_2m",
+              "stem": "Describe one feature of sport and pastimes in early Elizabethan England.",
+              "indicative_content": [
+                "Leisure was sharply divided by social rank between nobility and ordinary labourers.",
+                "Wealthy nobles enjoyed hawking, deer hunting inside private parks, fencing, and real tennis.",
+                "Working men played rough, violent village football with few rules and frequent injuries.",
+                "Spectator blood sports such as bear-baiting and cock-fighting drew large betting crowds."
+              ],
+              "wagoll_paragraphs": [
+                "One feature was exclusive noble pastimes unavailable to poor labourers. Wealthy Elizabethans practised hawking with trained falcons, deer hunting inside private parks, and indoor real tennis to show off status."
+              ]
+            },
+            {
+              "q_id": "2",
+              "q_label": "Question 2 — Explain Why",
+              "rubric_key": "edexcel_1hi0.p2b_q2_explain_12m",
+              "stem": "Explain why the Babington Plot (1586) led to the execution of Mary, Queen of Scots.",
+              "stimulus_bullets": [
+                "Walsingham's spies",
+                "The Act for the Preservation of the Queen's Safety"
+              ],
+              "indicative_content": [
+                "Walsingham’s double agent Gilbert Gifford tracked ciphered beer-barrel letters at Chartley Hall.",
+                "Thomas Phelippes decoded Mary’s July 1586 reply approving six assassins to murder Elizabeth.",
+                "Removed Mary’s plausible deniability that had shielded her during earlier Catholic plots.",
+                "Triggered the 1585 Act for the Preservation of the Queen’s Safety, allowing trial and execution.",
+                "Third aspect: imminent Spanish invasion threat after the 1585 Treaty of Nonsuch made Mary too dangerous.",
+                "Privy Councillors secretly sent the signed warrant to Fotheringhay Castle in February 1587."
+              ],
+              "wagoll_paragraphs": [
+                "One reason the Babington Plot led directly to Mary’s execution was Sir Francis Walsingham’s spy network uncovering solid proof of treason. Using double agent Gilbert Gifford, Walsingham intercepted coded letters smuggled inside beer barrels at Chartley Hall between Mary and Anthony Babington. Codebreaker Thomas Phelippes decrypted Mary’s July 1586 reply explicitly approving six men to murder Elizabeth, ending her earlier claims of innocence from previous Catholic plots. Therefore, Walsingham’s undeniable written evidence directly caused the Babington Plot to lead to Mary’s execution.",
+                "A second reason was relentless pressure from Elizabeth’s Privy Council and Parliament after years of growing danger. Councillors such as William Cecil feared Catholic conspiracies would never stop while a legitimate Tudor claimant stayed alive. Following the 1584 Bond of Association and the 1585 Act for the Preservation of the Queen’s Safety, the law demanded death for any claimant linked to assassination plots. Once commissioners found Mary guilty, councillors urged Elizabeth relentlessly to sign, then secretly dispatched the signed warrant to Fotheringhay Castle before she changed her mind. Consequently, Council pressure turned the plot into execution.",
+                "A third reason was the mounting danger of Spanish invasion across the Channel by 1586–87. With English troops fighting Spain in the Netherlands after the 1585 Treaty of Nonsuch, Philip II was preparing a massive fleet to invade England. Leaving Mary alive gave Spanish soldiers a Catholic queen to place on the throne if Elizabeth died. Removing Mary permanently wrecked Philip’s invasion plans and reassured Protestant England. As a result, foreign war danger combined with Walsingham’s proof and Council resolve to ensure Mary’s execution in February 1587."
+              ]
+            },
+            {
+              "q_id": "3",
+              "q_label": "Question 3 (EITHER) — Evaluative Essay (0 SPaG)",
+              "rubric_key": "edexcel_1hi0.p2b_q34_agree_16m",
+              "stem": "“The religious settlement of 1559 successfully solved the problem of religion in England.” How far do you agree? Explain your answer.",
+              "stimulus_bullets": [
+                "Catholic recusancy",
+                "Puritan opposition"
+              ],
+              "indicative_content": [
+                "Outward success: Supreme Governor title and Middle Way blended Protestant prayer book with traditional ornaments.",
+                "Around 8,000 of 10,000 clergy took the Oath; mild shilling fines encouraged quiet Church Papist conformity.",
+                "Catholic challenge: 1569 Northern Earls revolt, 1570 Papal Bull, Douai priests, and Jesuits like Campion.",
+                "Harsh 1581 fines of £20 a month plus Ridolfi, Throckmorton, and Babington plots showed ongoing danger.",
+                "Puritan opposition: 1566 Vestments Controversy saw 37 London clergy sacked; Grindal suspended in 1577.",
+                "Balanced verdict praising wide majority conformity while recognising persistent minority resistance."
+              ],
+              "wagoll_paragraphs": [
+                "I largely agree that the 1559 Religious Settlement solved the problem of religion well enough to prevent civil war across England. Most ordinary subjects accepted Elizabeth’s compromise quietly for decades, yet determined Catholic plotters, foreign missionaries, and outspoken Puritans meant it never achieved complete religious unity before 1588.",
+                "On the one hand, Elizabeth’s carefully designed Middle Way achieved remarkable outward conformity across most parishes. Naming her Supreme Governor rather than Supreme Head under the Act of Supremacy softened Catholic and foreign anger, while keeping decorated robes beside an English Book of Common Prayer satisfied moderates. Roughly eight thousand of ten thousand parish priests swore loyalty to the Queen, and low initial one-shilling Sunday fines encouraged cautious traditionalists to attend parish church quietly as Church Papists rather than risk open rebellion.",
+                "On the other hand, Catholic recusancy and treason plots proved serious opposition stayed alive throughout her reign. Northern earls rose to restore Latin Mass in 1569, and Pope Pius V’s 1570 Papal Bull freed English Catholics from obeying Elizabeth. From 1574, Douai priests and Jesuits such as Edmund Campion travelled secretly to keep recusancy alive among gentry families, while the Ridolfi, Throckmorton, and Babington plots pushed Parliament to raise monthly fines to twenty pounds in 1581 and treat Catholic priests as traitors.",
+                "A third clear limit came from zealous Puritans challenging the Church from within Protestantism itself. Disliking crucifixes and surplices as popish leftovers, thirty-seven London ministers lost their jobs during the 1566 Vestments Controversy for refusing Archbishop Parker’s orders. Later, Elizabeth suspended Archbishop Edmund Grindal in 1577 after he defended Puritan prophesying meetings, proving deep theological disagreement persisted inside her own church leadership.",
+                "Overall, judging by the bloody religious civil wars tearing apart France and the Netherlands, the 1559 settlement succeeded remarkably well at home. Although loyal Catholic recusants, missionary priests, and vocal Puritans blocked total agreement, Elizabeth won majority outward obedience and preserved domestic religious peace across England for nearly thirty years. Overall, that cautious compromise prevented the violent upheaval gripping neighbouring European kingdoms."
+              ]
+            },
+            {
+              "q_id": "4",
+              "q_label": "Question 4 (OR) — Evaluative Essay (0 SPaG)",
+              "rubric_key": "edexcel_1hi0.p2b_q34_agree_16m",
+              "stem": "“Elizabethan government in 1558 gave the monarch complete control over England.” How far do you agree? Explain your answer.",
+              "stimulus_bullets": [
+                "William Cecil",
+                "Parliament"
+              ],
+              "indicative_content": [
+                "Strong executive: Privy Council trimmed to ~19 trusted ministers directed diplomacy, law, and defence.",
+                "William Cecil drafted policy and managed Parliament; Walsingham later protected Elizabeth through spies.",
+                "Constitutional limits: only Parliament could pass statute laws like 1559 Supremacy or grant war taxes.",
+                "Elizabeth protected her Royal Prerogative closely, barring debates on marriage, religion, or foreign war.",
+                "Local reliance: without a standing army or police, Crown needed unpaid JPs and Lords Lieutenant.",
+                "Sustained verdict showing royal control relied on cooperation with ministers, Parliament, and local gentry."
+              ],
+              "wagoll_paragraphs": [
+                "I disagree that Elizabethan government in 1558 gave the monarch complete control over England. Royal prerogative and a loyal Privy Council handed Elizabeth powerful daily authority in London, yet effective Tudor rule still depended heavily on Parliament for money and statutes and on unpaid local gentry to enforce royal orders.",
+                "On the one hand, the Privy Council and trusted ministers such as William Cecil gave Elizabeth firm central command. Kept deliberately small at around nineteen councillors meeting several times weekly, the Council oversaw foreign policy, royal finance, national defence, and enforcement of the Church Settlement. William Cecil steered government paperwork efficiently and managed bills carefully inside Parliament, while Elizabeth balanced rival favourites at court to prevent any single noble from dominating policy.",
+                "On the other hand, Parliament placed unmistakable practical limits on what Elizabeth could achieve alone. Summoned only thirteen times across her long reign, Parliament alone could pass binding statutes such as the 1559 Religious Settlement or 1572 Vagabonds Act and vote extraordinary tax subsidies needed for war. Although Elizabeth guarded her Royal Prerogative tightly, blocking MPs from debating her marriage, religion, or succession without permission, she still needed parliamentary consent to govern legally and raise emergency funds.",
+                "A third major limit was England’s complete lack of a paid national police force or standing army inside the counties. Keeping public order, raising militia soldiers, collecting poor rates, fixing local wages, and punishing Catholic recusants all rested on unpaid gentry Justices of the Peace and Lords Lieutenant. Without loyal county elites willing to carry out Council instructions across distant shires, royal proclamations meant very little beyond London.",
+                "Overall, judging by how policy was actually made, funded, and carried out on the ground, Elizabeth held immense personal influence but never absolute control. Successful Tudor rule depended on an active partnership combining the monarch and Privy Council under Cecil with Parliament’s laws and taxes plus reliable local county enforcement. Monarchy, Council, Parliament, and local gentry always had to work together for government to function smoothly."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eee_mock_d",
+      "wave": "1a",
+      "title": "Hub Summative Mock Paper D: Government & Poor Law, Drake’s Voyage, Armada & Catholic Threat",
+      "paper_html": "public/units/eee/eee_mock_d.html",
+      "ms_html": "public/units/eee/eee_mock_d_mark_scheme.html",
+      "pdf_path": "public/pdfs/mocks/eee/eee_mock_d_mark_scheme.pdf",
+      "total_marks": 32,
+      "spag_marks": 0,
+      "time_label": "55 minutes",
+      "marking_overview": "Apply positive best-fit marking strictly within the 1558–88 boundary (use 1572 Vagabonds Act and 1576 Poor Relief Act, not post-1588 statutes). Zero SPaG marks on Paper 2 Booklet B.",
+      "sections": [
+        {
+          "heading": "Paper 2 British Depth Study: Early Elizabethan England, 1558–88 (32 Marks)",
+          "questions": [
+            {
+              "q_id": "1a",
+              "q_label": "Question 1(a) — Key Feature",
+              "rubric_key": "edexcel_1hi0.p2b_q1_feature_2m",
+              "stem": "Describe one feature of Elizabethan government in 1558.",
+              "indicative_content": [
+                "Monarch led through the Privy Council, Parliament, and unpaid local gentry officials.",
+                "Justices of the Peace kept county law and order without a national police force.",
+                "JPs met at Quarter Sessions four times yearly to try crimes and enforce royal laws.",
+                "Lords Lieutenant organised county militias to defend England against rebellion or invasion."
+              ],
+              "wagoll_paragraphs": [
+                "One feature was unpaid gentry Justices of the Peace enforcing local law and order without a police force. They held Quarter Sessions every three months to try crimes and carry out royal statutes."
+              ]
+            },
+            {
+              "q_id": "1b",
+              "q_label": "Question 1(b) — Key Feature",
+              "rubric_key": "edexcel_1hi0.p2b_q1_feature_2m",
+              "stem": "Describe one feature of policies towards the poor in early Elizabethan England.",
+              "indicative_content": [
+                "Separated the deserving poor unable to work from able-bodied vagabonds treated harshly.",
+                "1572 Vagabonds Act introduced a compulsory national parish poor rate.",
+                "JPs assessed residents and could jail anyone refusing to pay the poor tax.",
+                "1576 Poor Relief Act ordered towns to supply raw materials for unemployed people to work."
+              ],
+              "wagoll_paragraphs": [
+                "One feature was compulsory parish taxation created under the 1572 Vagabonds Act to support the deserving poor. Justices assessed local households and could imprison residents who refused to pay the poor rate."
+              ]
+            },
+            {
+              "q_id": "2",
+              "q_label": "Question 2 — Explain Why",
+              "rubric_key": "edexcel_1hi0.p2b_q2_explain_12m",
+              "stem": "Explain why Drake's circumnavigation of the globe (1577-1580) was significant.",
+              "stimulus_bullets": [
+                "Spanish treasure",
+                "Nova Albion"
+              ],
+              "indicative_content": [
+                "Raided Pacific ports and seized the Cacafuego silver galleon, returning with roughly £400,000.",
+                "Investor returns hit 4,700%, clearing Elizabeth’s royal debt and funding future naval growth.",
+                "Claimed Nova Albion in California in June 1579, defying Spain’s monopoly and encouraging Virginia plans.",
+                "Signed a spice-trading agreement with the Sultan of Ternate in the Moluccas.",
+                "Third aspect: boosted English maritime prestige as only the second recorded circumnavigation.",
+                "Elizabeth knighted Drake aboard the Golden Hind in April 1581, infuriating Philip II towards war."
+              ],
+              "wagoll_paragraphs": [
+                "One reason Drake’s circumnavigation was significant was the vast captured Spanish treasure transforming English finances. Raiding unguarded Pacific ports and seizing the silver galleon Cacafuego in 1579, Drake returned to Plymouth in September 1580 carrying roughly four hundred thousand pounds in silver bullion and spices. Private investors earned extraordinary returns near four thousand seven hundred per cent, while Elizabeth’s royal share cleared the Crown’s foreign debt and helped fund urgent naval preparations. Therefore, captured Spanish treasure made Drake’s voyage financially significant for England.",
+                "A second reason was claiming Nova Albion and opening distant trading links across America and Asia. Landing on the Californian coast in June 1579, Drake met local Miwok people and claimed Nova Albion for Elizabeth, challenging Spain’s exclusive New World claim and inspiring Walter Raleigh’s 1580s Virginia colony. He also agreed a valuable spice treaty with the Sultan of Ternate in the Moluccas, encouraging English merchants towards ambitious overseas joint-stock ventures. Consequently, Nova Albion and new trade ties made Drake’s voyage significant for English imperial ambition.",
+                "A third reason was boosting English sea prestige while sharpening Anglo-Spanish hostility toward open war. Becoming only the second expedition to circle the globe proved faster English race-built galleons and skilled navigators could cross open oceans safely. Furious over Pacific plunder, King Philip II demanded Drake’s immediate execution as a pirate. Instead, Elizabeth publicly knighted Drake aboard the Golden Hind at Deptford in April 1581, sending a bold message of defiance. As a result, national pride and damaged diplomacy made Drake’s circumnavigation highly significant by 1581."
+              ]
+            },
+            {
+              "q_id": "3",
+              "q_label": "Question 3 (EITHER) — Evaluative Essay (0 SPaG)",
+              "rubric_key": "edexcel_1hi0.p2b_q34_agree_16m",
+              "stem": "“English naval tactics were the main reason for the defeat of the Spanish Armada.” How far do you agree? Explain your answer.",
+              "stimulus_bullets": [
+                "Fireships",
+                "The Duke of Medina Sidonia"
+              ],
+              "indicative_content": [
+                "English tactics: Howard, Drake, and Hawkins avoided boarding and fired long-range culverin broadsides.",
+                "6–7 August 1588: eight burning fireships scattered the Spanish crescent off Calais, forcing cut cables.",
+                "Gravelines battle prevented Medina Sidonia linking up with Parma’s army across the Channel.",
+                "Spanish errors: inexperienced Medina Sidonia, rigid rendezvous plan, no deep-water port, Cadiz raid damage.",
+                "Atlantic storms wrecked fleeing Spanish ships off Scotland and Ireland lacking anchors.",
+                "Balanced verdict crediting fireships and broadsides as decisive in stopping invasion while storms destroyed the fleet."
+              ],
+              "wagoll_paragraphs": [
+                "I largely agree that English naval tactics were the main reason the Spanish Armada failed to invade England in 1588. Poor Spanish planning and fierce North Atlantic storms caused huge losses, yet English fireships and long-range gunnery directly broke the Armada’s battle formation and stopped Parma’s army crossing the Channel.",
+                "On the one hand, English naval tactics and faster ship design proved decisive right at the critical moment. Commanded by Lord Howard, Francis Drake, and John Hawkins, swifter race-built galleons stayed upwind firing long-range culverin broadsides rather than letting Spain grapple and board. On the night of 6 August 1588, sending eight burning fireships into Calais roads panicked anchored Spanish captains into cutting their anchor cables. That shattered Spain’s tight crescent formation, letting English ships batter scattered galleons closely at Gravelines.",
+                "On the other hand, flawed Spanish planning and the inexperienced Duke of Medina Sidonia weakened the fleet long before fighting began. Philip II chose Medina Sidonia despite limited sea command and ordered a rigid plan linking one hundred and thirty ships with the Duke of Parma’s seventeen thousand soldiers without owning a single deep-water Dutch port. Dutch Sea Beggar blockades trapped Parma’s invasion barges, wrong-sized cannonballs wasted firepower, and Drake’s 1587 Raid on Cadiz left rotting food inside green-wood barrels.",
+                "A third major factor was violent North Atlantic weather turning Spanish retreat into catastrophe. Unable to sail back through the Channel against strong prevailing winds and missing cut anchors, damaged Spanish ships fled north around Scotland and western Ireland. Brutal late-summer gales smashed dozens of galleons onto rocky unmapped shores, leaving barely half the original Armada able to limp slowly back to Spain.",
+                "Overall, judging by what actually stopped the invasion army landing in August 1588, English fireships and superior gunnery were the decisive cause. Poor Spanish planning created vital weaknesses and fierce storms caused the worst shipwrecks, yet English naval tactics directly defeated the Armada’s mission. English fireships and agile gunnery turned Spanish planning errors into a decisive defeat."
+              ]
+            },
+            {
+              "q_id": "4",
+              "q_label": "Question 4 (OR) — Evaluative Essay (0 SPaG)",
+              "rubric_key": "edexcel_1hi0.p2b_q34_agree_16m",
+              "stem": "“The Catholic challenge at home was a greater threat than Spain in the years 1569–88.” How far do you agree? Explain your answer.",
+              "stimulus_bullets": [
+                "Jesuit priests",
+                "The Netherlands"
+              ],
+              "indicative_content": [
+                "Home threat: 1569 Northern Earls revolt, 1570 Papal Bull, Douai priests, and Jesuits like Campion and Parsons.",
+                "Ridolfi, Throckmorton, and Babington plots aimed to kill Elizabeth and crown Mary, Queen of Scots.",
+                "Domestic limits: most English Catholics stayed loyal; Walsingham’s spies caught plots before risings spread.",
+                "Every major plot relied heavily on foreign Spanish soldiers and silver to succeed.",
+                "Spanish threat: Europe’s richest power stationed veteran armies right across the Channel in the Netherlands.",
+                "1580 Portugal takeover, 1584 Treaty of Joinville, 1585 Nonsuch, and the 130-ship Armada of 1588."
+              ],
+              "wagoll_paragraphs": [
+                "I disagree that the Catholic challenge at home was a greater threat than Spain between 1569 and 1588. Domestic plotters and missionary priests endangered Elizabeth personally, yet only Philip II’s veteran armies stationed in the Netherlands and the massive Spanish Armada possessed the real strength to conquer England.",
+                "On the one hand, domestic Catholicism posed sharp personal danger to the Queen throughout the 1570s and 1580s. After the 1569 Northern Earls rebellion and 1570 Papal Bull, missionary priests from Douai and Jesuits including Edmund Campion and Robert Parsons slipped into England from 1580 keeping Catholic worship alive among wealthy gentry households. Conspiracies such as the Ridolfi, Throckmorton, and Babington plots sought Elizabeth’s assassination to crown Mary, Queen of Scots, forcing harsh twenty-pound monthly recusancy fines and treason statutes.",
+                "On the other hand, homegrown Catholic resistance stayed far too small and closely watched to topple Elizabeth alone. The clear majority of ordinary English Catholics remained loyal to the Crown even during 1569 and the 1588 Armada. Meanwhile, Sir Francis Walsingham’s intelligence network and codebreakers like Thomas Phelippes uncovered plotters repeatedly before armed rebellions began. Above all, English plotters lacked soldiers and money, depending completely on promises of foreign invasion forces.",
+                "By contrast, Philip II’s Spain stood directly across the Channel as Europe’s strongest superpower. Backed by steady American silver bullion, Spain kept veteran armies inside the Netherlands under Alva and Parma, threatening vital English cloth trade and security directly. Once Spain absorbed Portugal in 1580 and signed the 1584 Treaty of Joinville with French Catholics, open war erupted through the 1585 Treaty of Nonsuch and culminated in the one hundred and thirty-ship Armada aiming to land Parma’s army on English soil.",
+                "Overall, judging by realistic military power to overthrow the Protestant state, Spain was unmistakably the greater threat across 1569–88. Domestic plots and Jesuit missionaries worried ministers constantly, yet without Spanish armies waiting in the Netherlands, Catholic opposition at home never possessed the strength to defeat Tudor England. Foreign invasion danger far outweighed scattered domestic conspiracies."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eee_notebook_1",
+      "wave": "1a",
+      "title": "Hub Predicted Mock Paper 1: Church & Spies, 1559 Settlement, Mary’s Execution & Virginia",
+      "paper_html": "public/units/eee/eee_notebook_1.html",
+      "ms_html": "public/units/eee/eee_notebook_1_mark_scheme.html",
+      "pdf_path": "public/pdfs/mocks/eee/eee_notebook_1_mark_scheme.pdf",
+      "total_marks": 32,
+      "spag_marks": 0,
+      "time_label": "55 minutes",
+      "marking_overview": "Apply positive best-fit marking strictly within the 1558–88 boundary. Zero SPaG marks on Paper 2 Booklet B. Mark Q1(a) and Q1(b) independently (2m each). Full mark schemes for both Q3 and Q4 are included.",
+      "sections": [
+        {
+          "heading": "Paper 2 British Depth Study: Early Elizabethan England, 1558–88 (32 Marks)",
+          "questions": [
+            {
+              "q_id": "1a",
+              "q_label": "Question 1(a) — Key Feature",
+              "rubric_key": "edexcel_1hi0.p2b_q1_feature_2m",
+              "stem": "Describe one feature of the role of the Church of England in early Elizabethan society.",
+              "indicative_content": [
+                "Enforced Elizabeth’s Religious Settlement across local parishes using bishops and churchwardens.",
+                "Royal visitations checked clergy loyalty and confirmed use of the English Book of Common Prayer.",
+                "Preachers read official government messages aloud to mostly illiterate villagers every Sunday.",
+                "Helped run local poor relief, parish registers, and social order via church courts."
+              ],
+              "wagoll_paragraphs": [
+                "One feature was enforcing Elizabeth’s religious laws across parishes through official visitations. Bishops and churchwardens checked clergy loyalty and confirmed every church used the Protestant Book of Common Prayer."
+              ]
+            },
+            {
+              "q_id": "1b",
+              "q_label": "Question 1(b) — Key Feature",
+              "rubric_key": "edexcel_1hi0.p2b_q1_feature_2m",
+              "stem": "Describe one feature of Walsingham and the use of spies.",
+              "indicative_content": [
+                "Intercepted, copied, and decoded secret letters between Catholic conspirators.",
+                "Employed specialist codebreaker Thomas Phelippes to break enemy ciphers.",
+                "Used double agents like Gilbert Gifford to trap Mary inside the Babington Plot.",
+                "Uncovered hidden beer-barrel letters at Chartley Hall proving Mary’s treason in 1586."
+              ],
+              "wagoll_paragraphs": [
+                "One feature was intercepting and decoding secret conspirator letters. Walsingham hired codebreaker Thomas Phelippes, catching Mary, Queen of Scots, approving treason inside beer-barrel letters to Anthony Babington in 1586."
+              ]
+            },
+            {
+              "q_id": "2",
+              "q_label": "Question 2 — Explain Why",
+              "rubric_key": "edexcel_1hi0.p2b_q2_explain_12m",
+              "stem": "Explain why Elizabeth's religious settlement was introduced in 1559.",
+              "stimulus_bullets": [
+                "religious divisions",
+                "the French threat"
+              ],
+              "indicative_content": [
+                "Sharp swings under Edward VI and Mary I left England bitterly split between Catholics and Protestants.",
+                "Middle Way blended English prayer book with traditional robes to prevent religious civil war.",
+                "French threat: war with France, Auld Alliance in Scotland, Mary married to France’s heir.",
+                "Supreme Governor title softened outrage from Pope and Catholic monarchs during weak early years.",
+                "Third aspect: restoring royal authority over clergy and using Sunday sermons for social control.",
+                "Act of Supremacy required loyalty oaths from bishops, priests, and public officials."
+              ],
+              "wagoll_paragraphs": [
+                "One reason Elizabeth’s religious settlement was introduced in 1559 was to calm fierce religious divisions left across England. Following Edward VI’s strict Protestantism and Mary I burning nearly three hundred Protestants, northern counties stayed heavily Catholic while London and the south-east strongly favoured reform. Designing a Middle Way with an English Book of Common Prayer beside traditional robes avoided sparking deadly civil war. Therefore, deep religious divisions directly caused the 1559 religious settlement.",
+                "A second reason was the immediate French threat surrounding England’s borders upon Elizabeth’s accession. England remained at war with Catholic France, French troops stood inside Scotland under Mary of Guise through the Auld Alliance, and Catholic Mary, Queen of Scots, was married to the French heir. Creating a radical Protestant church straight away risked triggering a joint Catholic invasion while England remained poor and militarily weak. Calling herself Supreme Governor instead of Supreme Head softened Catholic anger, so the French threat directly shaped the 1559 settlement.",
+                "A third reason was securing Elizabeth’s own royal power over the Church and ordinary people nationwide. Under Mary I, papal control had returned; the 1559 Act of Supremacy restored royal authority and required every clergyman and official to swear loyalty directly to the Queen. Because parish priests delivered official royal messages every Sunday to mostly illiterate villagers, controlling the Church kept social order strong. Consequently, asserting personal authority combined with domestic divisions and French danger to explain why Elizabeth’s 1559 settlement was introduced. Together, domestic unity, foreign danger, and royal authority pushed Elizabeth toward her cautious 1559 compromise."
+              ]
+            },
+            {
+              "q_id": "3",
+              "q_label": "Question 3 (EITHER) — Evaluative Essay (0 SPaG)",
+              "rubric_key": "edexcel_1hi0.p2b_q34_agree_16m",
+              "stem": "“Walsingham and the use of spies was the main reason for the significance of Mary Queen of Scots’ execution in 1587.” How far do you agree? Explain your answer.",
+              "stimulus_bullets": [
+                "the Babington Plot",
+                "the Catholic challenge"
+              ],
+              "indicative_content": [
+                "Walsingham’s spies exposed the 1586 Babington Plot via Gilbert Gifford’s beer-barrel trap and Phelippes’s decoding.",
+                "Delivered clear written proof overcoming Elizabeth’s long hesitation over killing an anointed queen.",
+                "Catholic challenge: Mary acted as a permanent figurehead through the 1569 revolt, Ridolfi, and Throckmorton plots.",
+                "1570 Papal Bull made replacing Elizabeth a Catholic duty, multiplying domestic and foreign danger.",
+                "Privy Council and Parliament passed the 1584 Bond of Association and 1585 Act, then dispatched the warrant secretly.",
+                "Sustained verdict contrasting spies as immediate trigger against Mary’s lasting Catholic threat."
+              ],
+              "wagoll_paragraphs": [
+                "I partly agree that Walsingham and his spies were the main reason behind Mary, Queen of Scots’ execution in 1587. Spies supplied the decisive legal trigger through the Babington Plot, yet the deeper reason execution mattered so much was Mary’s lasting Catholic claim and determined Privy Council pressure.",
+                "On the one hand, Walsingham’s intelligence network turned years of anxious suspicion into solid legal proof of treason. For eighteen long years, Elizabeth hesitated to execute an anointed cousin and fellow queen. In 1586, however, double agent Gilbert Gifford secretly routed Mary’s beer-barrel letters at Chartley Hall straight to codebreaker Thomas Phelippes. When Mary approved Anthony Babington’s plan to murder Elizabeth in writing, Walsingham finally delivered undeniable evidence forcing a formal treason trial and guilty verdict.",
+                "On the other hand, the wider Catholic challenge explained why Mary had become far too dangerous to spare long before 1586. Since Pope Pius V excommunicated Elizabeth in 1570, Catholic conspirators viewed deposing her as a sacred religious duty. Mary stood at the heart of the 1569 Northern Earls rising, the 1571 Ridolfi Plot, and the 1583 Throckmorton Plot. As long as she lived with a legitimate Tudor claim, both domestic rebels and powerful foreign states like Spain had a ready Catholic replacement.",
+                "A third decisive force was determined pressure from Elizabeth’s Privy Council and Parliament. After Throckmorton and William of Orange’s 1584 murder, councillors drafted the Bond of Association and 1585 Act for the Preservation of the Queen’s Safety to ensure any claimant tied to plots faced death. Once Mary stood convicted, the Council petitioned relentlessly and even secretly sent the signed death warrant to Fotheringhay Castle before Elizabeth could change her mind again.",
+                "Overall, judging by what finally broke Elizabeth’s personal hesitation, Walsingham’s spies were the vital immediate trigger in 1587. Judging by why executing Mary reshaped national security permanently, however, the long-term Catholic challenge and resolute Privy Council resolve were even more fundamental. Both spies and long-term Catholic danger sealed Mary’s fate at Fotheringhay in February 1587."
+              ]
+            },
+            {
+              "q_id": "4",
+              "q_label": "Question 4 (OR) — Evaluative Essay (0 SPaG)",
+              "rubric_key": "edexcel_1hi0.p2b_q34_agree_16m",
+              "stem": "“The drive to expand trade was the main reason for the attempted colonisation of Virginia.” How far do you agree? Explain your answer.",
+              "stimulus_bullets": [
+                "new technology",
+                "the significance of Raleigh"
+              ],
+              "indicative_content": [
+                "Trade drive: Antwerp cloth disruption pushed merchants to seek new markets, timber, fur, and tobacco without Spanish taxes.",
+                "Strategic rivalry: Virginia offered a secure Atlantic base to raid Spanish Caribbean treasure fleets.",
+                "Sir Walter Raleigh secured the 1584 royal patent, raised investor capital, hired Thomas Harriot, and organised ships.",
+                "New technology: larger galleons, compasses, astrolabes, quadrants, and Mercator’s map enabled ocean voyages.",
+                "Balanced verdict contrasting economic demand, anti-Spanish strategy, Raleigh’s drive, and technical enablers."
+              ],
+              "wagoll_paragraphs": [
+                "I partly agree that expanding trade was the main reason for attempting to colonise Virginia in 1585. Economic hardship after losing Antwerp cloth markets drove initial merchant interest, yet Raleigh’s personal organisation and anti-Spanish strategy were equally critical in turning plans into real voyages, while new navigation technology made crossing the Atlantic possible.",
+                "On the one hand, commercial pressures gave English merchants powerful reasons to look west across the Atlantic. Fighting in the Netherlands repeatedly shut the port of Antwerp, threatening England’s vital woollen cloth trade. Merchants hoped Virginia would supply valuable raw materials like timber, dyes, fur, silk, and wine free of Spanish duties while opening new markets for English goods and helping relieve rising home population pressures and unemployment.",
+                "On the other hand, Sir Walter Raleigh’s determined leadership drove the entire Virginia venture forward at court. Granted a royal patent by Elizabeth in 1584, Raleigh persuaded wealthy court investors to risk money, outfitted fleets carefully, and sent mathematician Thomas Harriot to map land and record local resources accurately. Because Elizabeth refused to let her favourite courtier sail himself, Raleigh’s tireless organisation, publicity, and fundraising at court turned vague trade hopes into actual expeditions in 1585 and 1587.",
+                "A third factor was rising strategic hostility towards Spain alongside breakthroughs in ocean sailing technology. By 1585, England stood near open war with Philip II, so Virginia offered a useful naval base close enough to strike Spanish treasure fleets yet far enough north of Florida forts to stay safer. Better race-built galleon designs, magnetic compasses, astrolabes, and quadrants allowed English captains to cross the open ocean reliably instead of hugging European coastlines.",
+                "Overall, judging by what first inspired merchants to support westward ventures, expanding trade supplied the core economic motive for Virginia. Without Raleigh’s fundraising, wartime rivalry against Spain, and stronger ocean-going technology, however, trade hopes alone would never have launched England’s first attempted colony. Trade led the way, supported closely by court leadership, anti-Spanish strategy, and improved sailing skill across the stormy Atlantic."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eee_notebook_2",
+      "wave": "1a",
+      "title": "Hub Predicted Mock Paper 2: 1558 Society, Cadiz Raid, Accession Crises & Northern Earls",
+      "paper_html": "public/units/eee/eee_notebook_2.html",
+      "ms_html": "public/units/eee/eee_notebook_2_mark_scheme.html",
+      "pdf_path": "public/pdfs/mocks/eee/eee_notebook_2_mark_scheme.pdf",
+      "total_marks": 32,
+      "spag_marks": 0,
+      "time_label": "55 minutes",
+      "marking_overview": "Apply positive best-fit marking strictly within the 1558–88 boundary. Zero SPaG marks on Paper 2 Booklet B. Note exact knighting date for Drake: returned September 1580, knighted April 1581.",
+      "sections": [
+        {
+          "heading": "Paper 2 British Depth Study: Early Elizabethan England, 1558–88 (32 Marks)",
+          "questions": [
+            {
+              "q_id": "1a",
+              "q_label": "Question 1(a) — Key Feature",
+              "rubric_key": "edexcel_1hi0.p2b_q1_feature_2m",
+              "stem": "Describe one feature of Elizabethan England in 1558: society and government.",
+              "indicative_content": [
+                "Rigid social hierarchy placed the monarch at the top, followed by nobility, gentry, and labourers.",
+                "People believed God ordered this fixed structure, discouraging rebellion or social climbing.",
+                "Most English people worked the land in rural villages rather than crowded cities.",
+                "Monarchs governed through the Privy Council, Parliament, and unpaid local gentry officials."
+              ],
+              "wagoll_paragraphs": [
+                "One feature was a rigid social hierarchy led by the monarch, nobility, and gentry above ordinary labourers. Society expected every person to obey their fixed rank, preserving order across rural villages."
+              ]
+            },
+            {
+              "q_id": "1b",
+              "q_label": "Question 1(b) — Key Feature",
+              "rubric_key": "edexcel_1hi0.p2b_q1_feature_2m",
+              "stem": "Describe one feature of Drake and the raid on Cadiz: ‘Singeing the King of Spain’s beard’.",
+              "indicative_content": [
+                "Surprise April 1587 raid sailed straight into heavily defended Cadiz harbour.",
+                "Destroyed roughly thirty Spanish warships and supply vessels before sailing out safely.",
+                "Burned thousands of seasoned wooden barrel staves needed to store Armada food and water.",
+                "Delayed the launch of the Spanish Armada by a full year until 1588."
+              ],
+              "wagoll_paragraphs": [
+                "One feature was destroying roughly thirty Spanish ships and thousands of seasoned barrel staves inside Cadiz harbour in April 1587. This forced Spain to use green timber barrels, delaying the Armada by a full year."
+              ]
+            },
+            {
+              "q_id": "2",
+              "q_label": "Question 2 — Explain Why",
+              "rubric_key": "edexcel_1hi0.p2b_q2_explain_12m",
+              "stem": "Explain why Elizabeth faced challenges at home and from abroad upon her accession in 1558.",
+              "stimulus_bullets": [
+                "financial weaknesses",
+                "the French threat"
+              ],
+              "indicative_content": [
+                "Crown debt stood near £300,000 from Mary I’s wars; monarchs expected to live of their own.",
+                "High foreign loan interest near 14% left little money for raising armies or defending borders.",
+                "French threat: war with France, humiliating loss of Calais, and French soldiers in Scotland.",
+                "Auld Alliance linked France to Mary, Queen of Scots, raising risk of two-front Catholic invasion.",
+                "Third aspect: legitimacy and gender—Catholics denied Anne Boleyn’s marriage; patriarchal doubts over a queen.",
+                "Councillors immediately pushed Elizabeth to marry to secure a safe Protestant heir."
+              ],
+              "wagoll_paragraphs": [
+                "One reason Elizabeth faced serious challenges in 1558 was severe financial weakness left behind by Mary I. The Crown carried roughly three hundred thousand pounds of debt alongside expensive foreign loans charging fourteen per cent interest. Because Tudor monarchs were expected to live off their own regular income without routine war taxes, empty coffers stopped Elizabeth funding strong armies or modern border forts, making England look vulnerable to both foreign enemies and domestic rebels. Therefore, financial weaknesses directly caused Elizabeth’s accession challenges.",
+                "A second reason was the urgent French threat surrounding England’s vulnerable borders. England remained locked in a losing war against Catholic France that had just cost Calais, its very last French port. Worse still, French troops stationed inside Scotland under Mary of Guise threatened England’s northern border through the Auld Alliance while Mary, Queen of Scots, carried a rival claim to the English throne. Consequently, Elizabeth feared a two-front Catholic invasion, making the French threat a major cause of her 1558 challenges.",
+                "A third reason was fierce doubts over Elizabeth’s legitimacy and gender inside patriarchal Tudor society. Many English Catholics refused to recognise Henry VIII’s divorce from Catherine of Aragon, viewing Elizabeth as illegitimate and favouring Mary Stuart instead. At the same time, sixteenth-century expectations assumed women could not lead armies or govern firmly without a husband, triggering immediate Privy Council pressure to marry quickly. As a result, legitimacy and gender doubts combined with money troubles and French danger to challenge Elizabeth’s accession in 1558. These overlapping pressures tested Elizabeth sharply during her opening months."
+              ]
+            },
+            {
+              "q_id": "3",
+              "q_label": "Question 3 (EITHER) — Evaluative Essay (0 SPaG)",
+              "rubric_key": "edexcel_1hi0.p2b_q34_agree_16m",
+              "stem": "“Mary, Queen of Scots: her claim to the English throne was the main cause of the Revolt of the Northern Earls, 1569–70.” How far do you agree? Explain your answer.",
+              "stimulus_bullets": [
+                "religious divisions",
+                "the role of the nobility"
+              ],
+              "indicative_content": [
+                "Mary’s 1568 arrival gave rebels a Catholic Tudor figurehead intended to marry the Duke of Norfolk.",
+                "Religious divisions motivated roughly 4,600 ordinary northern troops to restore Latin Mass in Durham Cathedral.",
+                "Nobility grievances: Northumberland lost Warden of the Middle Marches and valuable copper mining income.",
+                "Southern Protestant newcomers like James Pilkington replaced traditional northern Catholic magnates.",
+                "Balanced verdict weighing Mary as vital trigger against deeper northern religious and political anger."
+              ],
+              "wagoll_paragraphs": [
+                "I partly agree that Mary, Queen of Scots’ claim was the main cause of the Revolt of the Northern Earls. Her arrival in England supplied the crucial dynastic trigger for treason, yet deep Catholic religious devotion and angry northern nobles losing local power caused the rising to erupt in November 1569.",
+                "On the one hand, Mary Stuart’s arrival in England during 1568 transformed northern discontent into a serious royal conspiracy. Bearing a legitimate Tudor claim, Mary gave plotters a believable Catholic successor to replace Elizabeth swiftly. Earls Thomas Percy of Northumberland and Charles Neville of Westmorland planned to free Mary and marry her to the Duke of Norfolk, aiming to remove Elizabeth and restore Catholic rule cleanly rather than merely protesting taxes or local officials.",
+                "On the other hand, fierce religious divisions mobilised thousands of ordinary northern followers. Despite Elizabeth’s 1559 Religious Settlement, northern counties remained strongly Catholic and deeply resented Protestant communion tables replacing traditional altars and worship. When roughly four thousand six hundred rebels marched into Durham Cathedral in November 1569, they tore up the English Bible and celebrated Latin Mass openly, proving followers saw the rising as defending their ancestral faith against London’s Protestant government.",
+                "A third powerful cause was the resentment of traditional northern nobility losing influence and wealth under Elizabeth. For generations, northern earls ruled border lands almost independently. Under Elizabeth, William Cecil centralised authority and promoted loyal southern Protestants such as James Pilkington as Bishop of Durham. Northumberland lost his lucrative office as Warden of the Middle Marches and valuable copper mines discovered on his estates, turning noble pride and lost income into open desperation.",
+                "Overall, judging by what turned angry barons into treasonous plotters targeting the English crown, Mary’s claim acted as the essential catalyst. Judging by why thousands of ordinary men actually marched and rebelled across the north, however, deeper Catholic devotion and wounded noble power were the primary causes. Religious faith, lost land, and Mary’s claim united to spark dangerous rebellion."
+              ]
+            },
+            {
+              "q_id": "4",
+              "q_label": "Question 4 (OR) — Evaluative Essay (0 SPaG)",
+              "rubric_key": "edexcel_1hi0.p2b_q34_agree_16m",
+              "stem": "“The actions of Robert Dudley were the main reason for deteriorating relations with Spain in the years 1585–88.” How far do you agree? Explain your answer.",
+              "stimulus_bullets": [
+                "English direct involvement in the Netherlands",
+                "commercial rivalry"
+              ],
+              "indicative_content": [
+                "Dudley accepted Governor-General of the Low Countries in January 1586 against Elizabeth’s orders, insulting Philip II.",
+                "Deeper trigger: August 1585 Treaty of Nonsuch sent 7,400 English troops directly to fight Spain in the Netherlands.",
+                "Followed William of Orange’s 1584 murder and the Franco-Spanish Treaty of Joinville.",
+                "Commercial rivalry: Drake raided Spanish treasure and Elizabeth knighted him aboard the Golden Hind in April 1581.",
+                "1587 Raid on Cadiz destroyed 30 ships, making the 1588 Armada launch unavoidable.",
+                "Sustained verdict contrasting Dudley’s diplomatic blunder against nonsuch intervention and long-term rivalry."
+              ],
+              "wagoll_paragraphs": [
+                "I disagree that Robert Dudley’s actions were the main reason relations with Spain collapsed between 1585 and 1588. Accepting the Dutch title certainly angered Philip II further during 1586, yet direct English intervention through the Treaty of Nonsuch and decades of bitter commercial and religious rivalry had already made full-scale war unavoidable.",
+                "On the one hand, Robert Dudley’s rash political conduct clearly worsened diplomatic fury in 1586. Ordered by Elizabeth to fight strictly defensively, Dudley accepted the grand title Governor-General of the Low Countries from Dutch rebels in January 1586. To Philip II, that provocative gesture suggested Elizabeth was openly claiming Spanish sovereign territory as her own, deepening royal anger while Dudley’s poorly supplied campaigns failed to stop Spanish advances or recapture lost towns.",
+                "On the other hand, Elizabeth’s decision to sign the Treaty of Nonsuch in August 1585 was the real turning point into war. After rebel leader William of Orange was murdered in 1584 and France joined Spain in the Treaty of Joinville, Elizabeth feared Spanish troops controlling every Channel port facing England. Committing seven thousand four hundred English soldiers directly against Philip’s veteran army meant open Anglo-Spanish conflict had already begun months before Dudley made his political blunder.",
+                "A third deep driver was long-running commercial and privateering rivalry across the Atlantic and Europe. English captains such as Francis Drake defied Spain’s trade bans relentlessly, stealing roughly four hundred thousand pounds of treasure before Elizabeth knighted him aboard the Golden Hind in April 1581. When Drake then sailed straight into Cadiz harbour in April 1587 destroying roughly thirty Spanish ships and vital barrel staves, Philip saw direct proof England would never leave his empire alone.",
+                "Overall, judging by what escalated royal anger during 1586, Dudley’s reckless title certainly added diplomatic insult. Judging by what actually caused full-scale war leading directly to the 1588 Armada, however, the Treaty of Nonsuch and bitter commercial rivalry over treasure and trade were far more decisive. Dudley inflamed anger, yet earlier treaties and sea raiding drove the actual drift to war."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eee_notebook_3",
+      "wave": "1a",
+      "title": "Hub Predicted Mock Paper 3: Theatre & Poor Relief, Mary’s Execution, 1559–69 Challenge & Leisure",
+      "paper_html": "public/units/eee/eee_notebook_3.html",
+      "ms_html": "public/units/eee/eee_notebook_3_mark_scheme.html",
+      "pdf_path": "public/pdfs/mocks/eee/eee_notebook_3_mark_scheme.pdf",
+      "total_marks": 32,
+      "spag_marks": 0,
+      "time_label": "55 minutes",
+      "marking_overview": "Apply positive best-fit marking strictly within the 1558–88 boundary. Zero SPaG marks on Paper 2 Booklet B. Note chronological lock: The Theatre (1576), The Curtain (1577), and the Rose (1587) are in boundary (avoid the 1599 Globe).",
+      "sections": [
+        {
+          "heading": "Paper 2 British Depth Study: Early Elizabethan England, 1558–88 (32 Marks)",
+          "questions": [
+            {
+              "q_id": "1a",
+              "q_label": "Question 1(a) — Key Feature",
+              "rubric_key": "edexcel_1hi0.p2b_q1_feature_2m",
+              "stem": "Describe one feature of the theatre in early Elizabethan England.",
+              "indicative_content": [
+                "Purpose-built theatres like The Theatre in 1576 and The Curtain in 1577 opened outside London.",
+                "Affordable across social classes: poor groundlings stood in the open pit for one penny.",
+                "Wealthy nobles and merchants paid extra to sit comfortably inside covered wooden galleries.",
+                "1572 Vagabonds Act encouraged acting companies to gain loyal noble patronage."
+              ],
+              "wagoll_paragraphs": [
+                "One feature was open access across social classes in new venues like The Theatre. Poor groundlings stood in the pit for one penny, while wealthy spectators paid extra for covered wooden galleries."
+              ]
+            },
+            {
+              "q_id": "1b",
+              "q_label": "Question 1(b) — Key Feature",
+              "rubric_key": "edexcel_1hi0.p2b_q1_feature_2m",
+              "stem": "Describe one feature of policies towards the poor in early Elizabethan England.",
+              "indicative_content": [
+                "Treated able-bodied idle beggars severely while helping deserving sick or elderly poor.",
+                "1572 Vagabonds Act punished unlicensed beggars by whipping and boring a hole through the ear.",
+                "Introduced compulsory national poor rates collected in local parishes.",
+                "1576 Poor Relief Act provided raw materials so unemployed workers could earn honest wages."
+              ],
+              "wagoll_paragraphs": [
+                "One feature was harsh physical punishment for unlicensed begging under the 1572 Vagabonds Act. Able-bodied vagrants caught without work could be whipped publicly and burned through the right ear with a hot iron."
+              ]
+            },
+            {
+              "q_id": "2",
+              "q_label": "Question 2 — Explain Why",
+              "rubric_key": "edexcel_1hi0.p2b_q2_explain_12m",
+              "stem": "Explain why Mary, Queen of Scots, was executed in 1587.",
+              "stimulus_bullets": [
+                "the Babington Plot",
+                "the Privy Council"
+              ],
+              "indicative_content": [
+                "1586 Babington Plot intercepted via beer-barrel letters at Chartley Hall by Walsingham and Phelippes.",
+                "Mary’s explicit approval of killing Elizabeth delivered clear written proof of treason.",
+                "Privy Council under Cecil and Walsingham feared Mary endangered the Protestant state.",
+                "1584 Bond of Association and 1585 Act enabled trial; Council sent signed warrant quietly without waiting.",
+                "Third aspect: impending Spanish Armada invasion made sparing a rival Catholic heir too risky.",
+                "Executed at Fotheringhay Castle in February 1587 to remove Philip II’s English figurehead."
+              ],
+              "wagoll_paragraphs": [
+                "One reason Mary, Queen of Scots, was executed in 1587 was her direct involvement in the 1586 Babington Plot. For years Elizabeth hesitated to punish an anointed queen, yet Sir Francis Walsingham intercepted coded beer-barrel letters at Chartley Hall and used codebreaker Thomas Phelippes to reveal Mary explicitly approving Elizabeth’s murder. That undeniable written proof stripped away Mary’s old excuses and justified a formal treason trial. Therefore, the Babington Plot directly caused Mary’s execution in 1587.",
+                "A second reason was relentless pressure from Elizabeth’s Privy Council led by William Cecil and Walsingham. Convinced Mary endangered Protestant England permanently, councillors had backed the 1584 Bond of Association and the 1585 Act for the Preservation of the Queen’s Safety so any guilty claimant could be tried and killed. Once commissioners convicted Mary, councillors begged Elizabeth to sign the death warrant, and when she hesitated, met secretly to dispatch it straight to Fotheringhay Castle. Consequently, the Privy Council directly caused Mary’s execution.",
+                "A third reason was the growing threat of full-scale Spanish invasion by 1587. Fighting in the Netherlands had turned tense diplomacy into open war after the Treaty of Nonsuch, and Philip II was actively assembling warships for his Armada. Councillors knew leaving Mary alive gave invading Spanish troops a legitimate Catholic queen around whom English rebels could rally. Removing her permanently wrecked Philip’s succession plan ahead of battle. As a result, foreign invasion danger combined with Babington proof and Council resolve to cause Mary’s execution in February 1587. Without all three pressures acting together, Elizabeth might have kept hesitating."
+              ]
+            },
+            {
+              "q_id": "3",
+              "q_label": "Question 3 (EITHER) — Evaluative Essay (0 SPaG)",
+              "rubric_key": "edexcel_1hi0.p2b_q34_agree_16m",
+              "stem": "“The nature and extent of the Catholic challenge was a greater threat to Elizabeth's religious settlement than the Puritan challenge in the years 1559–69.” How far do you agree? Explain your answer.",
+              "stimulus_bullets": [
+                "the role of the nobility",
+                "the nature and extent of the Puritan challenge"
+              ],
+              "indicative_content": [
+                "Strictly anchored inside 1559–69 boundary: Northern Earls rising, Douai college founded 1568, low shilling fines.",
+                "Northern nobles commanded loyal tenants, seized Durham Cathedral, held Latin Mass, and plotted with Mary Stuart.",
+                "Puritans protested vestments and crucifixes inside the Church; 37 London clergy sacked in 1566.",
+                "Puritans never rebelled or sought Elizabeth’s overthrow because Catholic alternatives were far worse.",
+                "Recusancy showed quiet resistance across wealthy gentry who paid shilling fines rather than conform.",
+                "Sustained verdict showing Catholic military threat outweighed internal Puritan protest in 1559–69."
+              ],
+              "wagoll_paragraphs": [
+                "I strongly agree that the Catholic challenge posed a greater threat than Puritans to Elizabeth’s religious settlement between 1559 and 1569. Puritans caused awkward arguments inside the new Church of England, yet Catholic nobles commanded armed tenants and launched open rebellion aiming to restore Latin Mass and threaten Tudor rule directly.",
+                "On the one hand, northern Catholic nobility turned religious anger into dangerous military action by 1569. Many powerful northern peers disliked losing court influence and refused to accept Protestant services. Commanding thousands of loyal tenants, the Earls of Northumberland and Westmorland raised roughly four thousand six hundred rebels in November 1569, marched into Durham Cathedral, tore up the English Bible, and held Latin Mass openly while planning to free Mary, Queen of Scots. Unlike internal clerical protests, armed noble revolt risked bringing bloody civil war and foreign intervention.",
+                "On the other hand, Catholic resistance also spread quietly beneath open rebellion through steady recusancy. Wealthy traditionalists paid mild one-shilling Sunday fines rather than attend Protestant parish services, rejecting Elizabeth’s authority as Supreme Governor without risking martyrdom. Meanwhile, William Allen founded Douai seminary in Flanders in 1568 to train young Catholic priests ready to keep the old faith alive in England, building lasting underground opposition by the end of the decade.",
+                "By contrast, the Puritan challenge stayed loud yet strictly loyal inside 1559–69. Radical Protestants hated decorated vestments and crucifixes as Catholic leftovers, prompting thirty-seven London ministers to lose their jobs during Archbishop Parker’s 1566 Vestments Controversy. However, Puritans never armed rebels or plotted to replace Elizabeth, knowing full well a Catholic monarch like Mary Stuart would persecute Protestants ruthlessly.",
+                "Overall, judging by physical danger to Elizabeth’s government and religious settlement during 1559–69, Catholics clearly posed the far greater threat. Puritan protests embarrassed bishops and caused sharp debate, yet only northern Catholic nobles combined faith, feudal troops, and foreign links to launch open armed rebellion. Only northern Catholic nobles posed an armed threat capable of toppling Elizabeth’s settlement inside 1559–69 during that tense decade."
+              ]
+            },
+            {
+              "q_id": "4",
+              "q_label": "Question 4 (OR) — Evaluative Essay (0 SPaG)",
+              "rubric_key": "edexcel_1hi0.p2b_q34_agree_16m",
+              "stem": "“The development of the theatre was the most significant change to leisure in early Elizabethan England.” How far do you agree? Explain your answer.",
+              "stimulus_bullets": [
+                "the groundlings",
+                "sport, pastimes and the theatre"
+              ],
+              "indicative_content": [
+                "New commercial venues inside 1558–88 boundary: The Theatre 1576, The Curtain 1577, and The Rose 1587.",
+                "Groundlings stood for one penny while wealthier guests filled galleries, mixing social ranks.",
+                "1572 Vagabonds Act drove actors under noble patronage, creating lasting London companies.",
+                "Traditional rural leisure stayed largely unchanged: rough football, wrestling, and noble hawking or hunting.",
+                "Blood sports like bear-baiting and cock-fighting stayed hugely popular and rivalled playhouses.",
+                "Balanced verdict contrasting revolutionary urban change in drama with rural continuity."
+              ],
+              "wagoll_paragraphs": [
+                "I partly agree that the theatre was the most significant change to leisure in early Elizabethan England. Purpose-built playhouses created an exciting new urban entertainment industry in London, yet traditional rural sports, violent blood sports, and sharp class divisions remained largely unchanged for most ordinary people outside the capital.",
+                "On the one hand, the rise of permanent theatres truly transformed city entertainment during Elizabeth’s reign. After the 1572 Vagabonds Act forced travelling players to seek noble patronage, wealthy backers built dedicated venues outside London’s city walls including The Theatre in 1576, The Curtain in 1577, and the Rose in 1587. Mixing poor groundlings paying one penny in the open pit beneath wealthier spectators sitting in covered galleries turned secular drama into a vibrant, affordable cultural habit enjoyed across social ranks.",
+                "On the other hand, traditional sport and rural pastimes saw very little change across most English villages. Leisure stayed firmly divided along strict social rank. Nobles and gentry spent fortunes on private hawking, deer hunting, fencing, and indoor real tennis to show off privilege, whereas working labourers played rough village football with few rules and frequent broken bones, alongside wrestling, running, and mandatory archery practice. For rural families far from London, daily fun remained local and traditional.",
+                "A third point of strong continuity was the huge popularity of violent spectator blood sports across every class. Purpose-built arenas hosted brutal bear-baiting and cock-fighting, drawing loud betting crowds and even enjoying Queen Elizabeth’s own enthusiastic approval. At times London authorities closed playhouses on Thursdays specifically so crowds could attend baiting arenas instead, proving brutal animal contests still rivalled drama closely.",
+                "Overall, judging by what was genuinely new and creative in Elizabethan culture, the development of purpose-built theatres stood out as leisure’s biggest breakthrough. Judging by what actually filled spare time for most ordinary people across England, however, older class-divided sports and bear-baiting remained deeply influential. Playhouses created something thrillingly new, even while older blood sports and village games stayed dominant in everyday Tudor life."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

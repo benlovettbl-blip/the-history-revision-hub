@@ -1,93 +1,581 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Teacher Mark Scheme: Hub Summative Mock Paper 1 — King Richard I &amp; King John | The History Revision Hub</title>
+  <meta name="hs-ms-schema" content="canonical-v1">
+  <meta name="hs-ms-board" content="edexcel_1hi0">
+  <meta name="hs-ms-unit" content="richard_and_john">
+  <meta name="hs-ms-total-marks" content="32">
+  <meta name="hs-ms-spag-marks" content="0">
+  <title>Hub Summative Mock Paper 1: Feudal Society, Jewish Communities, Third Crusade Stalemate &amp; Magna Carta — Teacher Mark Scheme | HistoryStep</title>
   <style>
-    * { box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; }
-    body { margin: 0 auto; padding: 24px; background: #f8fafc; color: #0f172a; max-width: 920px; }
-    .banner { background: linear-gradient(135deg, #1e3a8a 0%, #1d4ed8 100%); color: white; padding: 22px 24px; border-radius: 10px; margin-bottom: 22px; }
-    .q-card { background: white; border: 1.5px solid #cbd5e1; border-radius: 8px; padding: 20px; margin-bottom: 20px; box-shadow: 0 2px 6px rgba(0,0,0,0.04); }
-    .q-title { font-weight: 800; font-size: 1.08rem; color: #1e3a8a; margin-bottom: 8px; }
-    .clue-box { background: #eff6ff; border-left: 4px solid #2563eb; padding: 10px 14px; border-radius: 4px; font-size: 0.88rem; margin-bottom: 12px; line-height: 1.45; }
-    .radar-tag { display: inline-block; background: #dbeafe; color: #1e3a8a; border: 1px solid #bfdbfe; padding: 3px 8px; border-radius: 4px; font-size: 0.76rem; font-weight: 700; margin-bottom: 8px; }
-    .model-box { background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 6px; font-size: 0.91rem; line-height: 1.62; }
-    .level-table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 0.83rem; }
-    .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 7px 10px; text-align: left; }
-    .level-table th { background: #f1f5f9; color: #1e293b; font-weight: 700; }
-    .print-btn { background: #1e3a8a; color: white; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-weight: 600; }
-    @media print { .no-print { display: none !important; } body { padding: 10mm; background: white; max-width: none; } .q-card { box-shadow: none; border: 1px solid #cbd5e1; page-break-inside: avoid; } }
+    *, *::before, *::after { box-sizing: border-box; }
+    @page { size: A4 portrait; margin: 11mm 12mm 13mm 12mm; }
+    body {
+      margin: 0 auto;
+      padding: 16px;
+      max-width: 210mm;
+      font-family: 'Inter', -apple-system, 'Segoe UI', Arial, sans-serif;
+      font-size: 8.6pt;
+      line-height: 1.42;
+      color: #0f172a;
+      background: #f1f5f9;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+    .no-print {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 10px;
+    }
+    .no-print a { color: #0f284e; text-decoration: none; font-weight: 700; font-size: 8.8pt; }
+    .no-print button {
+      background: #0f284e;
+      color: #ffffff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 8.4pt;
+      cursor: pointer;
+    }
+    .ms-sheet {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 16px 18px;
+    }
+    .ms-header {
+      background: #0f284e;
+      color: #ffffff;
+      border-radius: 5px;
+      padding: 13px 16px;
+      margin-bottom: 10px;
+      border-bottom: 4px solid #991b1b;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .ms-kicker {
+      font-size: 7pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #e2e8f0;
+      margin-bottom: 3px;
+    }
+    .ms-header h1 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 13.8pt;
+      font-weight: 700;
+      line-height: 1.22;
+      margin: 0 0 4px 0;
+      color: #ffffff;
+    }
+    .ms-sub { font-size: 8pt; color: #f1f5f9; }
+    .ms-code-box {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 4px;
+      padding: 6px 10px;
+      text-align: right;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ms-code-val { font-size: 11.5pt; font-weight: 900; line-height: 1.15; }
+    .ms-code-meta { font-size: 7.4pt; color: #f1f5f9; margin-top: 2px; font-weight: 600; }
+    .ms-overview {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #0f284e;
+      border-radius: 4px;
+      padding: 7px 11px;
+      font-size: 7.7pt;
+      color: #334155;
+      margin-bottom: 12px;
+      line-height: 1.38;
+    }
+    .ms-section-bar {
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 8.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 6px 11px;
+      border-radius: 4px;
+      margin: 12px 0 9px 0;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .ms-section-break { margin-top: 14px; }
+    .ms-sources-panel {
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      border-radius: 4px;
+      padding: 8px 11px;
+      margin-bottom: 11px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-panel-kicker {
+      font-size: 7.1pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0f284e;
+      margin-bottom: 6px;
+    }
+    .ms-src-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 9px;
+      margin-bottom: 6px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-src-card:last-child { margin-bottom: 0; }
+    .ms-src-label { font-size: 7.6pt; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
+    .ms-src-prov { font-weight: 500; color: #475569; font-style: italic; }
+    .ms-src-img-wrap { margin: 4px 0; text-align: center; }
+    .ms-src-img-wrap img { max-width: 100%; max-height: 145px; object-fit: contain; border: 1px solid #cbd5e1; border-radius: 2px; }
+    .ms-src-text { font-family: 'Lora', Georgia, 'Times New Roman', serif; font-size: 7.8pt; line-height: 1.4; color: #1e293b; }
+    .ms-question {
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      background: #ffffff;
+    }
+    .ms-keep-together { break-inside: avoid; page-break-inside: avoid; }
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 2px solid #0f284e;
+      padding-bottom: 4px;
+      margin-bottom: 7px;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .q-header h2 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 10.6pt;
+      font-weight: 700;
+      color: #0f284e;
+      margin: 0;
+    }
+    .marks-badge {
+      background: #991b1b;
+      color: #ffffff;
+      font-size: 7pt;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .q-stem {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3.5px solid #0f284e;
+      padding: 6px 9px;
+      border-radius: 3px;
+      margin-bottom: 7px;
+      line-height: 1.38;
+      break-inside: avoid;
+      break-after: avoid;
+    }
+    .ms-stimulus {
+      font-size: 7.7pt;
+      color: #334155;
+      margin: 0 0 7px 0;
+      padding: 4px 8px;
+      background: #f8fafc;
+      border: 1px dashed #94a3b8;
+      border-radius: 3px;
+    }
+    .ms-followup-stems {
+      border: 1px solid #64748b;
+      border-radius: 3px;
+      overflow: hidden;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      font-weight: 700;
+      color: #1e293b;
+      break-inside: avoid;
+    }
+    .ms-followup-stems div { padding: 3.5px 8px; border-bottom: 1px solid #cbd5e1; background: #f8fafc; }
+    .ms-followup-stems div:last-child { border-bottom: none; }
+    .ms-rubric-table, .ms-spag-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 0 5px 0;
+      font-size: 7.4pt;
+      line-height: 1.32;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-rubric-table th, .ms-spag-table th {
+      background: #0f284e;
+      color: #ffffff;
+      text-align: left;
+      padding: 4px 6px;
+      font-size: 7.1pt;
+      font-weight: 700;
+      border: 1px solid #0f284e;
+    }
+    .ms-rubric-table td, .ms-spag-table td {
+      padding: 4px 6px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+    .ms-lvl { font-weight: 800; white-space: nowrap; color: #0f172a; }
+    .ms-mks { font-weight: 700; text-align: center; white-space: nowrap; color: #0f284e; }
+    .ms-ceiling-note {
+      font-size: 7pt;
+      color: #475569;
+      margin: 0 0 7px 0;
+      line-height: 1.32;
+      font-style: italic;
+    }
+    .ms-indicative {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 10px;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      line-height: 1.35;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-box-label {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0f284e;
+      margin-bottom: 3px;
+    }
+    .ms-indicative ul { margin: 0; padding-left: 15px; }
+    .ms-indicative li { margin-bottom: 2px; }
+    .ms-indicative li:last-child { margin-bottom: 0; }
+    .ms-wagoll {
+      background: #fffdfb;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #991b1b;
+      border-radius: 3px;
+      padding: 8px 11px;
+      margin-bottom: 4px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-wagoll-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 3px;
+      margin-bottom: 5px;
+      gap: 8px;
+    }
+    .ms-wagoll-badge {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #991b1b;
+    }
+    .ms-wagoll-wc { font-size: 6.8pt; font-weight: 700; color: #64748b; white-space: nowrap; }
+    .ms-wagoll-prose {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 8.3pt;
+      line-height: 1.44;
+      color: #1e293b;
+    }
+    .ms-wagoll-prose p { margin: 0 0 6px 0; }
+    .ms-wagoll-prose p:last-child { margin-bottom: 0; }
+    .ms-option-block {
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px dashed #94a3b8;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-option-block:first-of-type { margin-top: 6px; }
+    .ms-option-head {
+      font-size: 8.1pt;
+      color: #0f284e;
+      margin: 0 0 5px 0;
+      line-height: 1.32;
+    }
+    .ms-footer {
+      border-top: 1px solid #cbd5e1;
+      padding-top: 6px;
+      margin-top: 10px;
+      font-size: 6.9pt;
+      color: #475569;
+      text-align: center;
+      line-height: 1.35;
+    }
+    @media print {
+      body { padding: 0; max-width: none; background: #ffffff; }
+      .no-print { display: none !important; }
+      .ms-sheet { border: none; border-radius: 0; padding: 0; }
+      .ms-section-break { page-break-before: auto; break-before: auto; }
+    }
   </style>
 </head>
-<body>
-  <div class="no-print" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
-    <a href="/?unit=richard_and_john&view=mock-exams" style="color: #1e3a8a; text-decoration: none; font-weight: bold;">&larr; Back to GCSE Mock Exams Hub</a>
-    <button class="print-btn" onclick="window.print()">Print Teacher Mark Scheme</button>
+<body data-department-name="The History Department">
+  <div class="no-print">
+    <a href="/?unit=richard_and_john&amp;view=mock-exams">&larr; Back to Mock Exams Hub</a>
+    <button type="button" onclick="window.print()">Print / Save A4 PDF</button>
   </div>
 
-  <div class="banner" data-department-name="The History Department">
-    <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #bfdbfe; font-weight: 700;"><span class="school-brand-target">The History Department</span> &bull; The History Revision Hub Teacher Mark Scheme</div>
-    <h1 style="margin: 6px 0 0 0; font-size: 1.45rem;">Hub Summative Mock Paper 1: King Richard I &amp; King John, 1189&ndash;1216</h1>
-    <div style="margin-top: 6px; font-size: 0.9rem; color: #dbeafe;">Pearson Edexcel GCSE Paper 2 Option B2 (1HI0/B2) &bull; 32 Marks Total (Zero SPaG) &bull; Feudal Society, Jewish Communities, Third Crusade Stalemate &amp; Magna Carta</div>
-  </div>
+  <div class="ms-sheet">
+    <header class="ms-header">
+      <div>
+        <div class="ms-kicker"><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Pearson Edexcel GCSE (9–1) History (1HI0)</div>
+        <h1>Hub Summative Mock Paper 1: Feudal Society, Jewish Communities, Third Crusade Stalemate &amp; Magna Carta — Teacher Mark Scheme</h1>
+        <div class="ms-sub">The reigns of King Richard I and King John, 1189–1216 &bull; Boundary: 1189–1216</div>
+      </div>
+      <div class="ms-code-box">
+        <div class="ms-code-val">1HI0/B2</div>
+        <div class="ms-code-meta">32 Marks (0 SPaG)</div>
+        <div class="ms-code-meta">55 minutes</div>
+      </div>
+    </header>
 
-  <div class="q-card">
-    <div class="radar-tag">Key Topic 1.1: Feudalism &amp; Obligations</div>
-    <div class="q-title">1(a)/(b) Describe two features of feudal duties and forfeiture in England between 1189 and 1216. [4 Marks]</div>
-    <div class="clue-box"><strong>Target:</strong> AO1 (4 marks: 2 &times; 2 marks). Award 1 mark for identifying each valid feature and a 2nd mark for accurate supporting historical detail.</div>
-    <div class="model-box">
-      <strong>Feature 1 (2 / 2 Marks):</strong><br>One feature was knight service performed by around 5,000 mounted knights in return for manors held from tenants-in-chief or the Crown. Barons owed fixed quotas of armed horsemen for forty days’ royal campaign annually, or increasingly paid cash scutage instead.<br><br>
-      <strong>Feature 2 (2 / 2 Marks):</strong><br>A second feature was labour service combined with royal forfeiture. Tied villeins owed two to three days of unpaid week-work plus extra harvest boon-work on their lord’s demesne, while the king enforced loyalty by threatening barons with forfeiture—confiscating lands and castles for treason or unpaid debts.
+    <div class="ms-overview">
+      <strong>Examiner Marking Principles:</strong> Apply positive best-fit marking strictly within the 1189–1216 boundary. Zero SPaG marks on Paper 2 Booklet B2. Mark Q1(a) and Q1(b) independently (2m each). Candidates answer EITHER Question 3 OR Question 4 (16m); full mark schemes for both essays are provided.
     </div>
-  </div>
 
-  <div class="q-card">
-    <div class="radar-tag">Key Topic 1.4: Antisemitism &amp; Crown Exploitation</div>
-    <div class="q-title">2 Explain why Jews in England suffered violence and royal exploitation between 1189 and 1216. [12 Marks]</div>
-    <div class="clue-box"><strong>Target:</strong> AO1 (6 marks) &amp; AO2 (6 marks). Responses relying solely on the two stimulus bullets without own knowledge are capped at Level 2 (max 6/12 marks).</div>
-    <table class="level-table">
-      <tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr>
-      <tr><td>Level 4</td><td>10&ndash;12</td><td>Analytical explanation of causation consistently directed at the conceptual focus, deploying precise B2 detail and independent own knowledge across 3 coherent aspects.</td></tr>
-      <tr><td>Level 3</td><td>7&ndash;9</td><td>Clear causal explanation supported by accurate factual detail beyond the stimulus (capped at 8/12 without own knowledge).</td></tr>
-      <tr><td>Level 2</td><td>4&ndash;6</td><td>Some causal explanation or narrative description with implicit links (max 6/12 if stimulus-only).</td></tr>
-      <tr><td>Level 1</td><td>1&ndash;3</td><td>Simple or generalised assertions of causation with limited factual support.</td></tr>
-    </table>
-    <div class="model-box">
-      <strong>Grade 9 Exemplar Model Answer (Level 4 &mdash; 12 / 12 Marks):</strong><br>
-      Jewish communities in England faced lethal pogroms and ruinous taxation because rising Christian religious prejudice collided with indebtedness among the gentry and aggressive royal exploitation.<br><br>First, religious antisemitism surged sharply during the crusading fever surrounding Richard I’s September 1189 coronation and the launch of the Third Crusade. Ignorant riots began outside Westminster Abbey after Jewish notables bearing gifts were turned away, before spreading to Norwich, Stamford, and Lincoln, culminating at York in March 1190 when 150 Jews perished inside Clifford’s Tower rather than submit to forced baptism. Crucially, religious hatred alone would not have struck so clinically had Christian debtors not exploited the chaos to wipe out IOUs.<br><br>Second, King John transformed legal royal protection into ruthless financial extortion after 1199. Under the Charter of the Jews, Jewish residents counted as the king’s special property (‘royal wards’), barred from owning land yet vital for financing Crown and baronial loans when canon law forbade Christians from usury. Seeking cash after the Interdict, John arrested wealthy Jews across England in 1210 and demanded the catastrophic 66,000-mark Bristol Tallage, torturing dissenters and forcing leading financiers like Isaac of Norwich to pay crippling sums.<br><br>Finally, from my own knowledge, the crown’s own tax machinery exposed Jews directly to public resentment before and after 1190. After Richard Malebisse led indebted Yorkshire nobles to burn debt bonds in York Minster in 1190, Justiciar Hubert Walter created the 1194 Archae—locked public registries copying every Jewish bond so the Exchequer could never lose Crown revenue again. Because royal sheriffs ruthlessly collected defaulted estates and inherited Jewish bonds, borrowers directed burning hostility at the Jewish families collecting on the king’s behalf.
-    </div>
-  </div>
+    <section class="ms-section">
+    <div class="ms-section-bar">Paper 2 British Depth Study: The reigns of King Richard I and King John, 1189–1216 (32 Marks)</div>
+    
+    <article class="ms-question ms-keep-together" data-q-id="1a" data-rubric-key="edexcel_1hi0.p2b_q1_feature_2m">
+      <div class="q-header">
+        <h2>Question 1(a) — Key Feature</h2>
+        <span class="marks-badge">2 Marks &bull; AO1: 2 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Describe one feature of feudal duties and forfeiture in England between 1189 and 1216.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Key Feature (Depth Study) Marking Grid">
+        <thead><tr><th style="width:14%;">Mark</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-mks">0</td><td>No rewardable material.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-mks">1</td><td>Identifies one valid feature relevant to the question prompt, without supporting detail.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-mks">2</td><td>Identifies one valid feature and adds accurate, specific supporting detail that directly supplements it.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Award 1 mark for identifying a valid feature plus 1 mark for accurate supplementary detail strictly inside the depth-study date boundary. Mark (a) and (b) independently.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Barons swore homage and owed forty days of unpaid knight service to the Crown annually.</li>
+            <li>Tenants-in-chief also paid feudal incidents including reliefs, wardships, and marriage fines.</li>
+            <li>King John enforced forfeiture strictly, seizing land from barons who failed to pay or rebelled.</li>
+            <li>Resentment over arbitrary forfeitures and inflated reliefs pushed barons towards Magna Carta in 1215.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_feature_2" data-marks="2" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 2/2 Marks</span>
+            <span class="ms-wagoll-wc">33 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One feature was the Crown’s power to seize land through forfeiture. If barons refused royal knight service or rebelled, kings could confiscate their estates, leaving nobles deeply resentful under King John’s harsh enforcement.</p>
+          </div>
+        </div>
+    </article>
 
-  <div class="q-card">
-    <div class="radar-tag">Key Topic 2.2: The Third Crusade (1189–92) &bull; Question 3 [16 Marks &mdash; Zero SPaG]</div>
-    <div class="q-title">Question 3 ‘The main reason King Richard I failed to recapture Jerusalem during the Third Crusade was Saladin’s leadership.’ How far do you agree? Explain your answer. [16 Marks]</div>
-    <div class="clue-box"><strong>Target:</strong> AO1 (6 marks) &amp; AO2 (10 marks). Note: Paper 2 Booklet B carries <strong>0 SPaG marks</strong>. Responses without own knowledge beyond the stimulus bullets cannot progress above Level 2 (max 8/16 marks).</div>
-    <table class="level-table">
-      <tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr>
-      <tr><td>Level 4</td><td>13&ndash;16</td><td>Sustained evaluative judgement applying explicit criteria throughout to weigh the stated factor against counter-factors, supported by precise wide-ranging B2 knowledge.</td></tr>
-      <tr><td>Level 3</td><td>9&ndash;12</td><td>Balanced explanation analysing both sides with accurate own knowledge and an overall judgement.</td></tr>
-      <tr><td>Level 2</td><td>5&ndash;8</td><td>Some analytical explanation with implicit evaluation (stimulus-only responses capped at 8/16).</td></tr>
-      <tr><td>Level 1</td><td>1&ndash;4</td><td>Simple or generalised assertions with little supporting detail.</td></tr>
-    </table>
-    <div class="model-box">
-      <strong>Grade 9 Exemplar Model Answer (Level 4 &mdash; 16 / 16 Marks):</strong><br>
-      Sultan Saladin’s skilled strategic defence around Jerusalem inflicted severe supply difficulties upon advancing crusaders in 1191–92, yet Richard’s refusal to besiege Jerusalem ultimately stemmed even more from crusader disunity and his accurate military judgement that any captured city could not be held once European armies sailed home.<br><br>Powerful evidence underlines why Saladin’s leadership proved decisive inside Judaea’s hills. Although Saladin lost Acre in July 1191 and suffered cavalry defeat at Arsuf in September, he kept his Ayyubid field army intact, demolished coastal fortresses like Ascalon to deny Richard secure bases, and strengthened Jerusalem’s Tower of David walls. Even more effectively, Saladin ordered a merciless scorched-earth strategy before winter 1191–92: his horsemen poisoned wells, stripped pastures, and harried convoys struggling inland through rainstorms from Jaffa. Consequently, twice halting at Beit Nuba twelve miles shy of Jerusalem, Richard faced dying pack horses, drenched biscuit rations, and soaring siege risks.<br><br>However, divisions among Christian crusader leaders crippled Richard’s strength long before supply lines cracked at Beit Nuba. After bitter quarrels over Conrad of Montferrat and Sicilian gold, French King Philip II Augustus sailed home right after Acre fell in July 1191, taking vital troops and siege engineers, while insulted Duke Leopold V of Austria abandoned the army soon after. Remaining French knights under the Duke of Burgundy still sniped at Richard—refusing co-operation during spring 1192 raids.<br><br>Above all, from my own knowledge, Richard judged rightly that taking Jerusalem would only guarantee a catastrophic defeat months later. As seasoned Knights Templar and Hospitaller advisors warned in June 1192—and with Prince John actively conspiring in England alongside Philip II—once European pilgrim knights returned home, an isolated inland Christian garrison would face immediate encirclement by Saladin’s Egyptian and Syrian armies, just as in 1187. Overall, Saladin’s scorched earth created the immediate tactical barrier, yet Richard’s strategic foresight regarding a weak, departing garrison was the decisive reason he bypassed Jerusalem to secure the coastal Treaty of Jaffa in September 1192.
-    </div>
-  </div>
+    <article class="ms-question ms-keep-together" data-q-id="1b" data-rubric-key="edexcel_1hi0.p2b_q1_feature_2m">
+      <div class="q-header">
+        <h2>Question 1(b) — Key Feature</h2>
+        <span class="marks-badge">2 Marks &bull; AO1: 2 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Describe one feature of medieval town life in England between 1189 and 1216.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Key Feature (Depth Study) Marking Grid">
+        <thead><tr><th style="width:14%;">Mark</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-mks">0</td><td>No rewardable material.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-mks">1</td><td>Identifies one valid feature relevant to the question prompt, without supporting detail.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-mks">2</td><td>Identifies one valid feature and adds accurate, specific supporting detail that directly supplements it.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Award 1 mark for identifying a valid feature plus 1 mark for accurate supplementary detail strictly inside the depth-study date boundary. Mark (a) and (b) independently.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Towns purchased royal charters granting self-government, local courts, and freedom from sheriff interference.</li>
+            <li>Craft and merchant guilds regulated wages, apprenticeship standards, prices, and trade monopolies.</li>
+            <li>Runaway villeins who lived freely inside a chartered town for a year and a day earned liberty.</li>
+            <li>Wooden houses, open waste gutters, and crowded markets raised constant risks of fire and disease.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_feature_2" data-marks="2" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 2/2 Marks</span>
+            <span class="ms-wagoll-wc">33 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One feature was self-government bought through royal charters. Towns paid the king cash to run their own courts and markets free of sheriffs, while merchant guilds strictly controlled prices, quality, and local trade.</p>
+          </div>
+        </div>
+    </article>
 
-  <div class="q-card">
-    <div class="radar-tag">Key Topic 3.3: Magna Carta &amp; Civil War (1215–16) &bull; Question 4 [16 Marks &mdash; Zero SPaG]</div>
-    <div class="q-title">Question 4 ‘Disputes over the main provisions of Magna Carta were the main reason the First Barons’ War broke out in 1215.’ How far do you agree? Explain your answer. [16 Marks]</div>
-    <div class="clue-box"><strong>Target:</strong> AO1 (6 marks) &amp; AO2 (10 marks). Mark using the identical 16-mark Level 1&ndash;4 tariff above (0 SPaG marks).</div>
-    <div class="model-box">
-      <strong>Grade 9 Exemplar Model Answer (Level 4 &mdash; 16 / 16 Marks):</strong><br>
-      Clause 61’s twenty-five-baron enforcement mechanism stripped King John of royal sovereignty in a way no medieval monarch could long tolerate, yet deep mutual bad faith—reinforced by Pope Innocent III’s August 1215 annulment and northern rebels’ determination to depose John—was equally fatal because both sides treated Runnymede merely as a tactical pause.<br><br>Strong evidence supports Clause 61’s central role in wrecking the Runnymede settlement. Designed after decades of broken royal promises, the "security clause" empowered twenty-five elected barons—many of them radical "Army of God" rebels like Robert FitzWalter—to audit John’s governance, seize royal castles, and wage lawful war against the Crown if grievances stayed uncorrected for forty days. To an anointed Angevin king, submitting to armed subjects amounted to constitutional humiliation and perpetual hostage-taking, prompting John to hire Flemish mercenaries silently before Magna Carta’s wax dried.<br><br>Nevertheless, Pope Innocent III’s condemnation and pre-existing baronial suspicion ensured peace had virtually zero chance regardless of individual clauses. Because John had surrendered England as a papal fief at Dover in May 1213, Innocent III viewed Magna Carta as an illegal assault on his royal vassal squeezed under duress—issuing a bull on 24 August 1215 declaring the charter "null and void" and excommunicating rebellious barons. Simultaneously, militant northern barons refused to surrender occupied London, suspicious after John’s record with Arthur of Brittany and Maud de Braose.<br><br>Furthermore, from my own knowledge, the sheer scale of economic and military escalation already in motion in summer 1215 turned local disputes directly into siege warfare. Before autumn, royalist defenders faced open rebellion at Rochester Castle—which John brutally mined with burning pig fat in November 1215—while English rebels crossed an irreversible Rubicon by inviting French Prince Louis to claim the English throne. Overall, Clause 61 gave John his loudest constitutional outrage, yet profound mutual distrust between king and rebels combined with Innocent III’s papal annulment meant civil war erupted primarily because neither side ever intended to compromise permanently.
-    </div>
-  </div>
+    <article class="ms-question" data-q-id="2" data-rubric-key="edexcel_1hi0.p2b_q2_explain_12m">
+      <div class="q-header">
+        <h2>Question 2 — Explain Why</h2>
+        <span class="marks-badge">12 Marks &bull; AO1: 6 marks • AO2: 6 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Explain why Jews in England suffered violence and royal exploitation between 1189 and 1216.</div>
+      <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> antisemitic hostility during the 1189–90 crusading atmosphere &bull; King John’s financial demands, including the 1210 Bristol Tallage <em>(plus information of your own)</em></div>
+      
+      <table class="ms-rubric-table" aria-label="Explain Why (Depth Study) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–3</td><td>Simple or generalised comment on causation; limited, unspecific historical knowledge.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">4–6</td><td>Identifies and describes reasons using accurate detail, but analytical links to the question focus remain implicit.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">7–9</td><td>Explains causes clearly with accurate, relevant knowledge. Note: fewer than three aspects of content caps responses at 8/12.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">10–12</td><td>Analytical explanation with a consistent line of reasoning across at least three distinct aspects, supported by precise, wide-ranging knowledge.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Three-aspect ceiling: fewer than three distinct aspects caps responses at Level 3 (max 8/12). Use three PEEL paragraphs covering both stimulus prompts plus one own-knowledge factor.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Crusading preaching in 1189–90 whipped up anti-Jewish hatred targeting non-Christians at home.</li>
+            <li>Violence broke out at Richard’s September 1189 coronation and culminated in York’s 1190 massacre.</li>
+            <li>Richard Malebisse and indebted Yorkshire nobles burned loan records inside York Minster in 1190.</li>
+            <li>Christian Church law banned usury, pushing Jewish families into royal-regulated moneylending roles.</li>
+            <li>Hubert Walter’s 1194 Archae registries copied bonds so the Crown could collect debts directly.</li>
+            <li>King John arrested wealthy Jews in 1210 demanding the 66,000-mark Bristol Tallage using torture.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_12m_explain" data-marks="12" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 12/12 Marks</span>
+            <span class="ms-wagoll-wc">279 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One reason Jews in England suffered violence between 1189 and 1216 was growing religious hostility during the 1189 to 1190 crusading atmosphere. Preachers calling Christians to liberate Jerusalem from Muslims stirred fierce anger against Jewish communities living in England. Troubles erupted outside Westminster Abbey during Richard I’s September 1189 coronation after Jewish leaders bringing gifts were turned away, before riots spread to Norwich, Stamford, and Lincoln. At York in March 1190, roughly 150 Jews died inside the royal castle tower rather than accept forced baptism. Therefore, crusading prejudice sparked deadly attacks on Jewish families.</p>
+            <p>A second reason was King John’s ruthless financial exploitation, peaking with the 1210 Bristol Tallage. Under the Charter of the Jews, Jewish residents counted as royal property barred from owning farmland yet heavily used to fund loans because Church law forbade Christians from charging interest. Desperate for money during his quarrel with the Pope, John arrested wealthy Jews nationwide in 1210 and demanded the crushing 66,000-mark Bristol Tallage. Financiers such as Isaac of Norwich faced imprisonment and torture until families surrendered cash. Consequently, royal protection turned into open extortion.</p>
+            <p>A third reason was deep local resentment caused by debt records and the Crown’s tax system. Many indebted knights and gentry resented paying loans back and exploited crusading riots to destroy written debts, as Richard Malebisse did inside York Minster in 1190. In response, Justiciar Hubert Walter created locked Archae registries in 1194 storing copies of every Jewish bond so royal officials never lost tax income. Because sheriffs seized estates on defaulted loans, angry borrowers blamed Jewish lenders directly for royal collections. As a result, hatred, royal greed, and debt anger combined to harm Jews badly.</p>
+          </div>
+        </div>
+    </article>
 
-  <footer style="margin-top: 18px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 0.76rem; color: #64748b; text-align: center;">
-    Edexcel &amp; Pearson Edexcel are registered trademarks of Pearson Education Ltd. Independent publication authored by The History Revision Hub; not endorsed by Pearson.
-  </footer>
+    <article class="ms-question" data-q-id="3" data-rubric-key="edexcel_1hi0.p2b_q34_agree_16m">
+      <div class="q-header">
+        <h2>Question 3 (EITHER) — Evaluative Essay (0 SPaG)</h2>
+        <span class="marks-badge">16 Marks &bull; AO1: 6 marks • AO2: 10 marks • 0 SPaG</span>
+      </div>
+      <div class="q-stem">‘The main reason King Richard I failed to recapture Jerusalem during the Third Crusade was Saladin’s leadership.’ How far do you agree? Explain your answer.</div>
+      <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> Saladin’s scorched-earth tactics and defence of Jerusalem &bull; arguments among Christian leaders and concern about holding the city <em>(plus information of your own)</em></div>
+      
+      <table class="ms-rubric-table" aria-label="Evaluative Judgement Essay (0 SPaG) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–4</td><td>Simple or generalised answer with limited knowledge and little attempt to weigh arguments or reach a judgement.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">5–8</td><td>Describes relevant developments using accurate knowledge; judgement is simple or unsubstantiated.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">9–12</td><td>Explains arguments on both sides with accurate knowledge and a reasoned judgement. Note: fewer than three distinct aspects caps responses at 11/16.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">13–16</td><td>Sustained analytical evaluation weighing at least three distinct aspects and counter-arguments using clear criteria and precise knowledge to reach a justified verdict.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Zero SPaG marks on Paper 2 Booklet B. Fewer than three distinct aspects caps responses at Level 3 (max 11/16). Answer EITHER Question 3 OR Question 4.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Saladin kept his field army intact after losing Acre and Arsuf in 1191.</li>
+            <li>Demolishing coastal bases like Ascalon and strengthening Jerusalem’s walls raised siege risks.</li>
+            <li>Scorched-earth tactics poisoned wells, stripped crops, and harassed convoys advancing from Jaffa.</li>
+            <li>Richard halted twice at Beit Nuba twelve miles from Jerusalem facing rain and failing supplies.</li>
+            <li>Philip II of France left after Acre in July 1191 and Leopold of Austria abandoned the campaign.</li>
+            <li>Templar and Hospitaller advisers warned an isolated garrison could not hold Jerusalem after departures.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_16m_agree" data-marks="16" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 16/16 Marks</span>
+            <span class="ms-wagoll-wc">341 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>I partly agree that Saladin’s leadership blocked King Richard I from capturing Jerusalem during the Third Crusade. Scorched-earth tactics around the city caused real supply crises, yet Christian leader quarrels and Richard’s sober judgement that Jerusalem could not be held afterwards were stronger reasons he turned back.</p>
+            <p>On the one hand, Sultan Saladin’s careful leadership created tough military obstacles throughout 1191 and 1192. Although he lost Acre in July 1191 and suffered defeat at Arsuf in September, Saladin preserved his main army instead of gambling everything on one battle. He demolished coastal fortresses such as Ascalon to deny Richard safe bases and strengthened Jerusalem’s walls. Before winter, Saladin’s horsemen poisoned wells, stripped grazing land, and raided slow supply wagons climbing inland from Jaffa. Twice stopping at Beit Nuba just twelve miles short of Jerusalem, Richard’s drenched army ran low on biscuits and pack horses.</p>
+            <p>On the other hand, bitter quarrels among Christian leaders weakened the crusade badly before supplies failed. Disagreements over Sicily and who should rule Jerusalem angered French King Philip II Augustus, who sailed home right after Acre fell in July 1191 with many soldiers and siege engineers. Duke Leopold V of Austria quit soon afterwards following an insult to his banner. The remaining French knights under the Duke of Burgundy still argued bitterly with Richard during spring 1192, spoiling coordinated attacks.</p>
+            <p>Above all, strategic realism convinced Richard that capturing Jerusalem would end in disaster. Experienced Knights Templar and Hospitaller advisers warned in June 1192 that once European pilgrims sailed home, an isolated inland Christian garrison would quickly be surrounded by Saladin’s Egyptian and Syrian armies just like in 1187. Meanwhile, news arrived that Prince John was plotting with Philip II back in England, urgently pulling Richard homewards.</p>
+            <p>Overall, judging by why Richard refused even to attempt a final siege, holding the city mattered more than Saladin’s defence alone. Saladin’s scorched earth made advancing punishingly hard, yet divided crusader leadership and the near-certainty of losing Jerusalem later led Richard to sign the coastal Treaty of Jaffa in September 1192.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="4" data-rubric-key="edexcel_1hi0.p2b_q34_agree_16m">
+      <div class="q-header">
+        <h2>Question 4 (OR) — Evaluative Essay (0 SPaG)</h2>
+        <span class="marks-badge">16 Marks &bull; AO1: 6 marks • AO2: 10 marks • 0 SPaG</span>
+      </div>
+      <div class="q-stem">‘Disputes over the main provisions of Magna Carta were the main reason the First Barons’ War broke out in 1215.’ How far do you agree? Explain your answer.</div>
+      <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> the security committee of twenty-five barons under Clause 61 &bull; Pope Innocent III’s annulment and baronial distrust of King John <em>(plus information of your own)</em></div>
+      
+      <table class="ms-rubric-table" aria-label="Evaluative Judgement Essay (0 SPaG) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–4</td><td>Simple or generalised answer with limited knowledge and little attempt to weigh arguments or reach a judgement.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">5–8</td><td>Describes relevant developments using accurate knowledge; judgement is simple or unsubstantiated.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">9–12</td><td>Explains arguments on both sides with accurate knowledge and a reasoned judgement. Note: fewer than three distinct aspects caps responses at 11/16.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">13–16</td><td>Sustained analytical evaluation weighing at least three distinct aspects and counter-arguments using clear criteria and precise knowledge to reach a justified verdict.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Zero SPaG marks on Paper 2 Booklet B. Fewer than three distinct aspects caps responses at Level 3 (max 11/16). Answer EITHER Question 3 OR Question 4.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Clause 61 created a council of twenty-five barons allowed to seize royal castles over breaches.</li>
+            <li>John saw Clause 61 as a humiliating attack on royal authority and hired mercenaries quietly.</li>
+            <li>Since England was a papal fief from May 1213, Innocent III annulled Magna Carta on 24 August 1215.</li>
+            <li>Pope Innocent III excommunicated rebellious barons, giving John religious backing for war.</li>
+            <li>Northern rebels including Robert FitzWalter distrusted John and refused to hand back London.</li>
+            <li>Siege warfare at Rochester Castle in autumn 1215 turned mistrust into open civil conflict.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_16m_agree" data-marks="16" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 16/16 Marks</span>
+            <span class="ms-wagoll-wc">342 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>I partly agree that disputes over Magna Carta’s main terms helped trigger the First Barons’ War in 1215. Clause 61 angered King John deeply, yet Pope Innocent III’s annulment and years of bitter mutual distrust meant neither side ever truly treated Runnymede as a lasting peace.</p>
+            <p>On the one hand, Clause 61 proved completely unacceptable to an Angevin king. Because barons doubted John’s word after years of broken promises, the security clause created a committee of twenty-five elected barons, including militant leaders such as Robert FitzWalter. If John broke the charter and ignored warnings for forty days, those barons could lawfully seize royal castles and wage war against their king. To John, handing subjects power to discipline the Crown felt like humiliating captivity, prompting him to recruit foreign Flemish mercenaries silently even during summer 1215.</p>
+            <p>On the other hand, Pope Innocent III’s rapid intervention wrecked the charter regardless of single clauses. Since John had surrendered England as a papal fief at Dover in May 1213, Innocent viewed Magna Carta as an illegal revolt forced upon his royal vassal at sword point. On 24 August 1215 the Pope issued a letter declaring the charter null and void and later excommunicated rebel leaders, freeing John from his sworn oath and handing him strong moral justification to take back control by force.</p>
+            <p>Furthermore, deep baronial distrust built up across John’s reign prevented peaceful compromise after June 1215. Radical northern nobles remembered John’s cruelty toward Arthur of Brittany and Maud de Braose, so they refused to return occupied London or demobilise their Army of God. Once royalist defenders clashed with rebels seizing Rochester Castle in autumn 1215, John’s brutal siege using burning pig fat to collapse the keep destroyed any remaining hope of talks and drove rebels to invite French Prince Louis.</p>
+            <p>Overall, judging by how quickly both sides prepared armies after Runnymede, deep distrust and papal annulment mattered even more than Clause 61 alone. Magna Carta’s enforcement terms gave John his strongest complaint, yet mutual bad faith guaranteed civil war broke out by autumn 1215.</p>
+          </div>
+        </div>
+    </article>
+  </section>
+
+    <footer class="ms-footer">
+      HistoryStep • Independent Practice Resource (aligned to Pearson Edexcel GCSE History 1HI0) • Not affiliated with or endorsed by Pearson Education Ltd.
+    </footer>
+  </div>
 </body>
 </html>

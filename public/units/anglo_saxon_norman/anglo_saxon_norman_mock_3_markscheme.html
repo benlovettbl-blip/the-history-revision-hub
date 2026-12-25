@@ -1,93 +1,581 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Teacher Mark Scheme: Hub Summative Mock Paper 3 — Anglo-Saxon &amp; Norman England | The History Revision Hub</title>
+  <meta name="hs-ms-schema" content="canonical-v1">
+  <meta name="hs-ms-board" content="edexcel_1hi0">
+  <meta name="hs-ms-unit" content="anglo_saxon_norman">
+  <meta name="hs-ms-total-marks" content="32">
+  <meta name="hs-ms-spag-marks" content="0">
+  <title>Hub Summative Mock Paper 3: Rising Against Tostig, Berkhamsted, 1075 Earls’ Revolt &amp; Domesday Book — Teacher Mark Scheme | HistoryStep</title>
   <style>
-    * { box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; }
-    body { margin: 0 auto; padding: 24px; background: #f8fafc; color: #0f172a; max-width: 920px; }
-    .banner { background: linear-gradient(135deg, #78350f 0%, #92400e 100%); color: white; padding: 22px 24px; border-radius: 10px; margin-bottom: 22px; }
-    .q-card { background: white; border: 1.5px solid #cbd5e1; border-radius: 8px; padding: 20px; margin-bottom: 20px; box-shadow: 0 2px 6px rgba(0,0,0,0.04); }
-    .q-title { font-weight: 800; font-size: 1.08rem; color: #78350f; margin-bottom: 8px; }
-    .clue-box { background: #fffbeb; border-left: 4px solid #d97706; padding: 10px 14px; border-radius: 4px; font-size: 0.88rem; margin-bottom: 12px; line-height: 1.45; }
-    .radar-tag { display: inline-block; background: #fef3c7; color: #92400e; border: 1px solid #fde68a; padding: 3px 8px; border-radius: 4px; font-size: 0.76rem; font-weight: 700; margin-bottom: 8px; }
-    .model-box { background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 6px; font-size: 0.91rem; line-height: 1.62; }
-    .level-table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 0.83rem; }
-    .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 7px 10px; text-align: left; }
-    .level-table th { background: #f1f5f9; color: #1e293b; font-weight: 700; }
-    .print-btn { background: #78350f; color: white; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-weight: 600; }
-    @media print { .no-print { display: none !important; } body { padding: 10mm; background: white; max-width: none; } .q-card { box-shadow: none; border: 1px solid #cbd5e1; page-break-inside: avoid; } }
+    *, *::before, *::after { box-sizing: border-box; }
+    @page { size: A4 portrait; margin: 11mm 12mm 13mm 12mm; }
+    body {
+      margin: 0 auto;
+      padding: 16px;
+      max-width: 210mm;
+      font-family: 'Inter', -apple-system, 'Segoe UI', Arial, sans-serif;
+      font-size: 8.6pt;
+      line-height: 1.42;
+      color: #0f172a;
+      background: #f1f5f9;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+    .no-print {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 10px;
+    }
+    .no-print a { color: #0f284e; text-decoration: none; font-weight: 700; font-size: 8.8pt; }
+    .no-print button {
+      background: #0f284e;
+      color: #ffffff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 8.4pt;
+      cursor: pointer;
+    }
+    .ms-sheet {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 16px 18px;
+    }
+    .ms-header {
+      background: #0f284e;
+      color: #ffffff;
+      border-radius: 5px;
+      padding: 13px 16px;
+      margin-bottom: 10px;
+      border-bottom: 4px solid #991b1b;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .ms-kicker {
+      font-size: 7pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #e2e8f0;
+      margin-bottom: 3px;
+    }
+    .ms-header h1 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 13.8pt;
+      font-weight: 700;
+      line-height: 1.22;
+      margin: 0 0 4px 0;
+      color: #ffffff;
+    }
+    .ms-sub { font-size: 8pt; color: #f1f5f9; }
+    .ms-code-box {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 4px;
+      padding: 6px 10px;
+      text-align: right;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ms-code-val { font-size: 11.5pt; font-weight: 900; line-height: 1.15; }
+    .ms-code-meta { font-size: 7.4pt; color: #f1f5f9; margin-top: 2px; font-weight: 600; }
+    .ms-overview {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #0f284e;
+      border-radius: 4px;
+      padding: 7px 11px;
+      font-size: 7.7pt;
+      color: #334155;
+      margin-bottom: 12px;
+      line-height: 1.38;
+    }
+    .ms-section-bar {
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 8.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 6px 11px;
+      border-radius: 4px;
+      margin: 12px 0 9px 0;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .ms-section-break { margin-top: 14px; }
+    .ms-sources-panel {
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      border-radius: 4px;
+      padding: 8px 11px;
+      margin-bottom: 11px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-panel-kicker {
+      font-size: 7.1pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0f284e;
+      margin-bottom: 6px;
+    }
+    .ms-src-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 9px;
+      margin-bottom: 6px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-src-card:last-child { margin-bottom: 0; }
+    .ms-src-label { font-size: 7.6pt; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
+    .ms-src-prov { font-weight: 500; color: #475569; font-style: italic; }
+    .ms-src-img-wrap { margin: 4px 0; text-align: center; }
+    .ms-src-img-wrap img { max-width: 100%; max-height: 145px; object-fit: contain; border: 1px solid #cbd5e1; border-radius: 2px; }
+    .ms-src-text { font-family: 'Lora', Georgia, 'Times New Roman', serif; font-size: 7.8pt; line-height: 1.4; color: #1e293b; }
+    .ms-question {
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      background: #ffffff;
+    }
+    .ms-keep-together { break-inside: avoid; page-break-inside: avoid; }
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 2px solid #0f284e;
+      padding-bottom: 4px;
+      margin-bottom: 7px;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .q-header h2 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 10.6pt;
+      font-weight: 700;
+      color: #0f284e;
+      margin: 0;
+    }
+    .marks-badge {
+      background: #991b1b;
+      color: #ffffff;
+      font-size: 7pt;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .q-stem {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3.5px solid #0f284e;
+      padding: 6px 9px;
+      border-radius: 3px;
+      margin-bottom: 7px;
+      line-height: 1.38;
+      break-inside: avoid;
+      break-after: avoid;
+    }
+    .ms-stimulus {
+      font-size: 7.7pt;
+      color: #334155;
+      margin: 0 0 7px 0;
+      padding: 4px 8px;
+      background: #f8fafc;
+      border: 1px dashed #94a3b8;
+      border-radius: 3px;
+    }
+    .ms-followup-stems {
+      border: 1px solid #64748b;
+      border-radius: 3px;
+      overflow: hidden;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      font-weight: 700;
+      color: #1e293b;
+      break-inside: avoid;
+    }
+    .ms-followup-stems div { padding: 3.5px 8px; border-bottom: 1px solid #cbd5e1; background: #f8fafc; }
+    .ms-followup-stems div:last-child { border-bottom: none; }
+    .ms-rubric-table, .ms-spag-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 0 5px 0;
+      font-size: 7.4pt;
+      line-height: 1.32;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-rubric-table th, .ms-spag-table th {
+      background: #0f284e;
+      color: #ffffff;
+      text-align: left;
+      padding: 4px 6px;
+      font-size: 7.1pt;
+      font-weight: 700;
+      border: 1px solid #0f284e;
+    }
+    .ms-rubric-table td, .ms-spag-table td {
+      padding: 4px 6px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+    .ms-lvl { font-weight: 800; white-space: nowrap; color: #0f172a; }
+    .ms-mks { font-weight: 700; text-align: center; white-space: nowrap; color: #0f284e; }
+    .ms-ceiling-note {
+      font-size: 7pt;
+      color: #475569;
+      margin: 0 0 7px 0;
+      line-height: 1.32;
+      font-style: italic;
+    }
+    .ms-indicative {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 10px;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      line-height: 1.35;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-box-label {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0f284e;
+      margin-bottom: 3px;
+    }
+    .ms-indicative ul { margin: 0; padding-left: 15px; }
+    .ms-indicative li { margin-bottom: 2px; }
+    .ms-indicative li:last-child { margin-bottom: 0; }
+    .ms-wagoll {
+      background: #fffdfb;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #991b1b;
+      border-radius: 3px;
+      padding: 8px 11px;
+      margin-bottom: 4px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-wagoll-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 3px;
+      margin-bottom: 5px;
+      gap: 8px;
+    }
+    .ms-wagoll-badge {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #991b1b;
+    }
+    .ms-wagoll-wc { font-size: 6.8pt; font-weight: 700; color: #64748b; white-space: nowrap; }
+    .ms-wagoll-prose {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 8.3pt;
+      line-height: 1.44;
+      color: #1e293b;
+    }
+    .ms-wagoll-prose p { margin: 0 0 6px 0; }
+    .ms-wagoll-prose p:last-child { margin-bottom: 0; }
+    .ms-option-block {
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px dashed #94a3b8;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-option-block:first-of-type { margin-top: 6px; }
+    .ms-option-head {
+      font-size: 8.1pt;
+      color: #0f284e;
+      margin: 0 0 5px 0;
+      line-height: 1.32;
+    }
+    .ms-footer {
+      border-top: 1px solid #cbd5e1;
+      padding-top: 6px;
+      margin-top: 10px;
+      font-size: 6.9pt;
+      color: #475569;
+      text-align: center;
+      line-height: 1.35;
+    }
+    @media print {
+      body { padding: 0; max-width: none; background: #ffffff; }
+      .no-print { display: none !important; }
+      .ms-sheet { border: none; border-radius: 0; padding: 0; }
+      .ms-section-break { page-break-before: auto; break-before: auto; }
+    }
   </style>
 </head>
-<body>
-  <div class="no-print" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
-    <a href="/?unit=anglo_saxon_norman&view=mock-exams" style="color: #92400e; text-decoration: none; font-weight: bold;">&larr; Back to GCSE Mock Exams Hub</a>
-    <button class="print-btn" onclick="window.print()">Print Teacher Mark Scheme</button>
+<body data-department-name="The History Department">
+  <div class="no-print">
+    <a href="/?unit=anglo_saxon_norman&amp;view=mock-exams">&larr; Back to Mock Exams Hub</a>
+    <button type="button" onclick="window.print()">Print / Save A4 PDF</button>
   </div>
 
-  <div class="banner" data-department-name="The History Department">
-    <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #fde68a; font-weight: 700;"><span class="school-brand-target">The History Department</span> &bull; The History Revision Hub Teacher Mark Scheme</div>
-    <h1 style="margin: 6px 0 0 0; font-size: 1.45rem;">Hub Summative Mock Paper 3: Anglo-Saxon &amp; Norman England, c1060–88</h1>
-    <div style="margin-top: 6px; font-size: 0.9rem; color: #fef3c7;">Pearson Edexcel GCSE Paper 2 Option B1 (1HI0/B1) &bull; 32 Marks Total (Zero SPaG) &bull; Rising Against Tostig, Berkhamsted, 1075 Earls’ Revolt &amp; Domesday Book</div>
-  </div>
+  <div class="ms-sheet">
+    <header class="ms-header">
+      <div>
+        <div class="ms-kicker"><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Pearson Edexcel GCSE (9–1) History (1HI0)</div>
+        <h1>Hub Summative Mock Paper 3: Rising Against Tostig, Berkhamsted, 1075 Earls’ Revolt &amp; Domesday Book — Teacher Mark Scheme</h1>
+        <div class="ms-sub">Anglo-Saxon and Norman England, c1060–88 &bull; Boundary: c1060–88</div>
+      </div>
+      <div class="ms-code-box">
+        <div class="ms-code-val">1HI0/B1</div>
+        <div class="ms-code-meta">32 Marks (0 SPaG)</div>
+        <div class="ms-code-meta">55 minutes</div>
+      </div>
+    </header>
 
-  <div class="q-card">
-    <div class="radar-tag">Key Topic 2.4: Revolt of the Earls (1075)</div>
-    <div class="q-title">1(a)/(b) Describe two features of the Revolt of the Earls in 1075. [4 Marks]</div>
-    <div class="clue-box"><strong>Target:</strong> AO1 (4 marks: 2 &times; 2 marks). Award 1 mark for identifying each valid feature and a 2nd mark for accurate supporting historical detail.</div>
-    <div class="model-box">
-      <strong>Feature 1 (2 / 2 Marks):</strong><br>One feature of the 1075 Revolt was its multi-ethnic leadership hatched at the Exning wedding feast. Anglo-Breton Earl Ralph de Gael of East Anglia and Norman Earl Roger de Breteuil of Hereford conspired with the last English earl, Waltheof of Northumbria, while King William was absent in Normandy, hoping for support from a 200-ship Danish fleet.<br><br>
-      <strong>Feature 2 (2 / 2 Marks):</strong><br>A second feature was its swift defeat by Regent Lanfranc and combined Anglo-Norman forces before the Danes arrived. Waltheof confessed the plot to Lanfranc, while English fyrd troops alongside Bishop Wulfstan of Worcester blocked Roger at the River Severn and besieged Ralph’s bride Emma at Norwich Castle.
+    <div class="ms-overview">
+      <strong>Examiner Marking Principles:</strong> Apply positive best-fit marking strictly within the c1060–88 boundary. Zero SPaG marks on Paper 2 Booklet B1. Mark Q1(a) and Q1(b) independently (2m each). Full mark schemes for both Question 3 and Question 4 are included.
     </div>
-  </div>
 
-  <div class="q-card">
-    <div class="radar-tag">Key Topic 1.2: Rising Against Earl Tostig (1065)</div>
-    <div class="q-title">2 Explain why there was a rising against Earl Tostig in 1065. [12 Marks]</div>
-    <div class="clue-box"><strong>Target:</strong> AO1 (6 marks) &amp; AO2 (6 marks). Responses relying solely on the two stimulus bullets without own knowledge are capped at Level 2 (max 6/12 marks).</div>
-    <table class="level-table">
-      <tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr>
-      <tr><td>Level 4</td><td>10–12</td><td>Analytical explanation of causation consistently directed at the conceptual focus, deploying precise B1 detail and independent own knowledge across 3 coherent aspects.</td></tr>
-      <tr><td>Level 3</td><td>7–9</td><td>Clear causal explanation supported by accurate factual detail beyond the stimulus (capped at 8/12 without own knowledge).</td></tr>
-      <tr><td>Level 2</td><td>4–6</td><td>Some causal explanation or narrative description with implicit links (stimulus cap removed June 2024).</td></tr>
-      <tr><td>Level 1</td><td>1–3</td><td>Simple or generalised assertions of causation with limited factual support.</td></tr>
-    </table>
-    <div class="model-box">
-      <strong>Grade 9 Exemplar Model Answer (Level 4 — 12 / 12 Marks):</strong><br>
-      First, Tostig Godwinson provoked deep resentment as a southern West Saxon outsider who ignored Northumbria’s distinct Anglo-Danish laws and imposed heavy geld taxation. Appointed Earl of Northumbria in 1055 after Earl Siward’s death, Tostig spent much of his time at Edward the Confessor’s southern court while overriding traditional northern Danelaw customs and levying far steeper geld assessments than Northumbrian thegns were accustomed to paying.<br><br>Second, Tostig’s use of treacherous political violence shattered trust among leading northern families. Rather than governing by consensus with regional nobles, Tostig had prominent Northumbrian rivals Gospatric and Gamal murdered—reportedly even after promising safe-conduct—convincing northern thegns that no landowner’s life or inheritance was safe under his rule.<br><br>Finally, Tostig’s failure to defend Northumbria against Scottish raids by his personal ally King Malcolm III pushed anger into armed rebellion. When Malcolm ravaged northern England in 1061 while Tostig was away on pilgrimage to Rome, Tostig refused to retaliate; in October 1065 two hundred armed thegns seized York, killed Tostig’s housecarls, outlawed him, and invited Mercian noble Morcar to become their earl.
-    </div>
-  </div>
+    <section class="ms-section">
+    <div class="ms-section-bar">Paper 2 British Depth Study: Anglo-Saxon and Norman England, c1060–88 (32 Marks)</div>
+    
+    <article class="ms-question ms-keep-together" data-q-id="1a" data-rubric-key="edexcel_1hi0.p2b_q1_feature_2m">
+      <div class="q-header">
+        <h2>Question 1(a) — Key Feature</h2>
+        <span class="marks-badge">2 Marks &bull; AO1: 2 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Describe one feature of the Revolt of the Earls in 1075.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Key Feature (Depth Study) Marking Grid">
+        <thead><tr><th style="width:14%;">Mark</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-mks">0</td><td>No rewardable material.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-mks">1</td><td>Identifies one valid feature relevant to the question prompt, without supporting detail.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-mks">2</td><td>Identifies one valid feature and adds accurate, specific supporting detail that directly supplements it.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Award 1 mark for identifying a valid feature plus 1 mark for accurate supplementary detail strictly inside the depth-study date boundary. Mark (a) and (b) independently.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Led by Norman earls Ralph de Gael and Roger de Breteuil alongside English Earl Waltheof.</li>
+            <li>Plotted during Ralph’s forbidden bridal feast at Exning while William was away in Normandy.</li>
+            <li>Backed by promises of a two-hundred-ship Danish fleet that arrived too late to help rebels.</li>
+            <li>Crushed by loyal bishops Wulfstan and Odo plus Archbishop Lanfranc, ending in Waltheof’s execution.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_feature_2" data-marks="2" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 2/2 Marks</span>
+            <span class="ms-wagoll-wc">35 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One feature was rebellion led by Norman earls rather than English rebels. Ralph de Gael and Roger de Breteuil plotted at a wedding feast in 1075, yet loyal bishops and late Danish ships doomed them.</p>
+          </div>
+        </div>
+    </article>
 
-  <div class="q-card">
-    <div class="radar-tag">Key Topic 1.4 &amp; 2.1: Submission of the Earls at Berkhamsted (Late 1066) &bull; Question 3 [16 Marks — Zero SPaG]</div>
-    <div class="q-title">Question 3 ‘William’s brutal devastation was the main reason for the submission of the earls in 1066.’ How far do you agree? Explain your answer. [16 Marks]</div>
-    <div class="clue-box"><strong>Target:</strong> AO1 (6 marks) &amp; AO2 (10 marks). Note: Paper 2 Booklet B carries <strong>0 SPaG marks</strong>. Responses without own knowledge beyond the stimulus bullets cannot progress above Level 2 (max 8/16 marks).</div>
-    <table class="level-table">
-      <tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr>
-      <tr><td>Level 4</td><td>13–16</td><td>Sustained evaluative judgement applying explicit criteria throughout to weigh the stated factor against counter-factors, supported by precise wide-ranging B1 knowledge.</td></tr>
-      <tr><td>Level 3</td><td>9–12</td><td>Balanced explanation analysing both sides with accurate own knowledge and an overall judgement.</td></tr>
-      <tr><td>Level 2</td><td>5–8</td><td>Some analytical explanation with implicit evaluation (no Level 2 stimulus cap under 2024+ mark schemes; 11/16 Level 3 ceiling applies if &lt;3 aspects).</td></tr>
-      <tr><td>Level 1</td><td>1–4</td><td>Simple or generalised assertions with little supporting detail.</td></tr>
-    </table>
-    <div class="model-box">
-      <strong>Grade 9 Exemplar Model Answer (Level 4 — 16 / 16 Marks):</strong><br>
-      William’s calculated devastation along his wide loop around London applied decisive military and economic pressure, yet English leaders submitted at Berkhamsted in December 1066 primarily because Hastings had decapitated English military command, leaving teenager Edgar Aethling and divided earls unable to organise resistance.<br><br>Undoubtedly, William’s post-Hastings campaign combined strategic brilliance with intimidating force. Delayed briefly by dysentery at Dover, William secured Channel supply ports, accepted Canterbury’s surrender, and seized the royal treasury at Winchester from Queen Edith. Rather than storming fortified London Bridge head-on after a sharp skirmish at Southwark, he marched west across the Thames at Wallingford—winning Archbishop Stigand’s submission—and burned villages north-east to Berkhamsted, starving London of supplies and threatening noble estates.<br><br>Equally, however, English resistance crumbled from within due to irreplaceable leadership losses on 14 October. Because King Harold and both adult brothers Gyrth and Leofwine had died alongside their finest housecarls at Hastings, the London Witan elected fourteen-year-old Edgar Aethling—who possessed royal blood yet zero military experience, personal wealth, or armed retinue.<br><br>Furthermore, political hesitation among Earls Edwin and Morcar plus medieval religious beliefs tipped the balance toward accommodation. Having already suffered heavy casualties at Gate Fulford in September, Edwin and Morcar shrank from risking ruin for an untried boy, while churchmen led by Archbishop Ealdred of York feared that resisting a papal-blessed victor meant defying God’s judgement—especially when William promised gracious lordship at Berkhamsted. Overall, William’s scorched encirclement tightened the noose, yet shattered English leadership made surrender unavoidable.
-    </div>
-  </div>
+    <article class="ms-question ms-keep-together" data-q-id="1b" data-rubric-key="edexcel_1hi0.p2b_q1_feature_2m">
+      <div class="q-header">
+        <h2>Question 1(b) — Key Feature</h2>
+        <span class="marks-badge">2 Marks &bull; AO1: 2 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Describe one feature of Norman aristocratic culture in England.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Key Feature (Depth Study) Marking Grid">
+        <thead><tr><th style="width:14%;">Mark</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-mks">0</td><td>No rewardable material.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-mks">1</td><td>Identifies one valid feature relevant to the question prompt, without supporting detail.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-mks">2</td><td>Identifies one valid feature and adds accurate, specific supporting detail that directly supplements it.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Award 1 mark for identifying a valid feature plus 1 mark for accurate supplementary detail strictly inside the depth-study date boundary. Mark (a) and (b) independently.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Norman lords spoke Norman French at court and law courts, distancing rulers from English peasants.</li>
+            <li>Built grand Romanesque stone castles and cathedrals to display wealth, faith, and lasting authority.</li>
+            <li>Followed chivalric ideals stressing martial courage, generous gifts, and pious endowments to monasteries.</li>
+            <li>Passed estates intact to the eldest son through primogeniture rather than dividing land among heirs.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_feature_2" data-marks="2" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 2/2 Marks</span>
+            <span class="ms-wagoll-wc">34 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One feature was the dominant use of Norman French by the ruling elite. Landowners conducted court business, hunts, and law in French while building grand stone castles and passing estates intact to eldest sons.</p>
+          </div>
+        </div>
+    </article>
 
-  <div class="q-card">
-    <div class="radar-tag">Key Topic 3.2: Domesday Survey &amp; Norman Government (1085–86) &bull; Question 4 [16 Marks — Zero SPaG]</div>
-    <div class="q-title">Question 4 ‘The main significance of the Domesday Book (1086) was financial.’ How far do you agree? Explain your answer. [16 Marks]</div>
-    <div class="clue-box"><strong>Target:</strong> AO1 (6 marks) &amp; AO2 (10 marks). Mark using the identical 16-mark Level 1–4 tariff above (0 SPaG marks).</div>
-    <div class="model-box">
-      <strong>Grade 9 Exemplar Model Answer (Level 4 — 16 / 16 Marks):</strong><br>
-      Extracting maximum royal revenue through geld taxation and feudal valuations lay at the heart of King William’s December 1085 Gloucester inquest, yet Domesday Book proved equally significant as a legal title-register settling twenty years of chaotic land seizures and as a military audit culminating in the Oath of Salisbury.<br><br>Financial motives were unmistakably central. Shaken by the costly 1085 invasion threat from King Knut IV of Denmark and Count Robert of Flanders—when billeting thousands of French mercenaries strained royal coffers—William sent commissioners across seven circuits asking how many hides, ploughs, villeins, mills, and fishponds each of 13,418 settlements held in 1066, when granted, and in 1086, plus whether estates could yield more. Exposing hidden tax exemptions and recording exact cash values allowed royal officials to raise heavy geld taxes and price feudal reliefs, wardships, and royal demesne rents accurately.<br><br>Yet Domesday’s legal and political significance was just as transformative. Testified under oath before mixed hundred juries of four Frenchmen and four English villagers, Domesday immortalised the 95 per cent transfer of English land into written Latin law, resolving thousands of bitter boundary and tenure disputes while giving no right of appeal—hence English onlookers nicknamed it ‘Domesday’, like Christ’s Last Judgement.<br><br>Finally, the survey underpinned military security and personal fealty to the Crown. Knowing every tenant-in-chief’s exact land wealth enabled William to summon not only barons but all major sub-tenant landholders to Old Sarum on 1 August 1086 to swear the Oath of Salisbury directly to him above any intermediate lord. Overall, while urgent tax needs triggered the survey, Domesday functioned simultaneously as treasury ledger, supreme legal deed, and feudal security charter.
-    </div>
-  </div>
+    <article class="ms-question" data-q-id="2" data-rubric-key="edexcel_1hi0.p2b_q2_explain_12m">
+      <div class="q-header">
+        <h2>Question 2 — Explain Why</h2>
+        <span class="marks-badge">12 Marks &bull; AO1: 6 marks • AO2: 6 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Explain why there was a rising against Earl Tostig in 1065.</div>
+      <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> taxation and Danelaw customs &bull; assassination of northern nobles <em>(plus information of your own)</em></div>
+      
+      <table class="ms-rubric-table" aria-label="Explain Why (Depth Study) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–3</td><td>Simple or generalised comment on causation; limited, unspecific historical knowledge.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">4–6</td><td>Identifies and describes reasons using accurate detail, but analytical links to the question focus remain implicit.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">7–9</td><td>Explains causes clearly with accurate, relevant knowledge. Note: fewer than three aspects of content caps responses at 8/12.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">10–12</td><td>Analytical explanation with a consistent line of reasoning across at least three distinct aspects, supported by precise, wide-ranging knowledge.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Three-aspect ceiling: fewer than three distinct aspects caps responses at Level 3 (max 8/12). Use three PEEL paragraphs covering both stimulus prompts plus one own-knowledge factor.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>West Saxon outsider Tostig ignored Northumbria’s traditional Danelaw laws after becoming earl in 1055.</li>
+            <li>He imposed heavy geld taxes and spent long periods away at Edward’s southern court.</li>
+            <li>Tostig arranged the treacherous murders of northern nobles including Gospatric and Gamal.</li>
+            <li>Violence convinced northern thegns that their lives, lands, and families were unsafe.</li>
+            <li>Tostig failed to defend Northumbria when his ally King Malcolm III of Scotland raided in 1061.</li>
+            <li>In October 1065 roughly 200 thegns seized York, killed his housecarls, and backed Morcar.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_12m_explain" data-marks="12" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 12/12 Marks</span>
+            <span class="ms-wagoll-wc">253 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One reason there was a rising against Earl Tostig in 1065 was his heavy taxation and disregard for Northumbrian customs. Appointed Earl of Northumbria in 1055 after Earl Siward died, southern West Saxon Tostig spent much of his time at Edward the Confessor’s court rather than governing alongside northern leaders. Worse, he pushed aside long-standing Danelaw laws and imposed much steeper geld taxes than northern communities were used to paying. Therefore, anger over outsider rule and unfair taxation pushed Northumbrians toward open rebellion.</p>
+            <p>A second reason was Tostig’s use of treacherous political murder against rival northern noble families. Instead of winning loyalty through discussion and justice, Tostig ordered the assassination of leading Northumbrian nobles including Gospatric and Gamal, with chroniclers noting betrayal even after promises of safety. Those killings terrified proud northern thegns into believing no landowner’s life or family inheritance stayed secure while Tostig held power. Consequently, his brutal violence shattered trust across the earldom and drove nobles to strike first.</p>
+            <p>A third reason was Tostig’s failure to defend Northumbria against Scottish raids launched by his personal ally King Malcolm III. When Malcolm plundered northern lands in 1061 while Tostig was travelling on pilgrimage to Rome, Tostig refused to take revenge or demand compensation afterwards. Feeling taxed heavily for protection they never received, roughly two hundred armed thegns marched on York in October 1065, killed Tostig’s housecarls, seized his treasury, outlawed him, and invited Mercian noble Morcar to replace him. As a result, failed defence alongside taxation and murder sparked the rising.</p>
+          </div>
+        </div>
+    </article>
 
-  <footer style="margin-top: 18px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 0.76rem; color: #64748b; text-align: center;">
-    Edexcel &amp; Pearson Edexcel are registered trademarks of Pearson Education Ltd. Independent publication authored by The History Revision Hub; not endorsed by Pearson.
-  </footer>
+    <article class="ms-question" data-q-id="3" data-rubric-key="edexcel_1hi0.p2b_q34_agree_16m">
+      <div class="q-header">
+        <h2>Question 3 (EITHER) — Evaluative Essay (0 SPaG)</h2>
+        <span class="marks-badge">16 Marks &bull; AO1: 6 marks • AO2: 10 marks • 0 SPaG</span>
+      </div>
+      <div class="q-stem">‘William’s brutal devastation was the main reason for the submission of the earls in 1066.’ How far do you agree? Explain your answer.</div>
+      <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> harrying around London and seizing Winchester &bull; weaknesses of Edgar Aethling and the surviving earls <em>(plus information of your own)</em></div>
+      
+      <table class="ms-rubric-table" aria-label="Evaluative Judgement Essay (0 SPaG) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–4</td><td>Simple or generalised answer with limited knowledge and little attempt to weigh arguments or reach a judgement.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">5–8</td><td>Describes relevant developments using accurate knowledge; judgement is simple or unsubstantiated.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">9–12</td><td>Explains arguments on both sides with accurate knowledge and a reasoned judgement. Note: fewer than three distinct aspects caps responses at 11/16.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">13–16</td><td>Sustained analytical evaluation weighing at least three distinct aspects and counter-arguments using clear criteria and precise knowledge to reach a justified verdict.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Zero SPaG marks on Paper 2 Booklet B. Fewer than three distinct aspects caps responses at Level 3 (max 11/16). Answer EITHER Question 3 OR Question 4.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>William secured Dover and Canterbury, then seized the royal treasury from Winchester.</li>
+            <li>After a skirmish at Southwark, he circled west across the Thames at Wallingford to Berkhamsted.</li>
+            <li>Harrying villages starved London of supplies and threatened the southern estates of English earls.</li>
+            <li>Hastings killed Harold, Gyrth, Leofwine, and elite housecarls, destroying experienced leadership.</li>
+            <li>Edgar Aethling was roughly fourteen with royal blood yet little wealth, military skill, or retinue.</li>
+            <li>Edwin, Morcar, and churchmen such as Ealdred doubted victory after Gate Fulford and papal blessing.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_16m_agree" data-marks="16" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 16/16 Marks</span>
+            <span class="ms-wagoll-wc">336 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>I disagree that William’s brutal devastation was the main reason the English earls submitted at Berkhamsted in December 1066. Burning villages around London applied crushing pressure, yet the earls surrendered above all because Hastings had destroyed English leadership, leaving young Edgar Aethling and hesitant surviving earls unable to organise another army.</p>
+            <p>On the one hand, William’s post-Hastings march combined smart strategy with harsh destruction. After recovering from dysentery at Dover, he captured key Channel ports, took Canterbury’s surrender, and seized the royal treasury at Winchester from Queen Edith. When London defenders repulsed a skirmish at Southwark, William refused to risk storming fortified London Bridge. Instead, he marched west to cross the Thames at Wallingford, where Archbishop Stigand submitted, then burned villages north-east towards Berkhamsted, cutting London’s food supplies and threatening the personal estates of wavering nobles.</p>
+            <p>On the other hand, English resistance was already crippled from inside after the slaughter at Hastings on 14 October. King Harold, both adult brothers Gyrth and Leofwine, and the finest housecarls lay dead on Senlac Hill. In panic, the London Witan chose teenage Edgar Aethling as king. Although Edgar carried West Saxon royal blood, at roughly fourteen years old he lacked fighting experience, a large landed fortune, or an armed following strong enough to rally the kingdom.</p>
+            <p>Furthermore, political hesitation among Earls Edwin and Morcar alongside medieval religious fears tipped church leaders toward peace. Already battered by heavy losses at Gate Fulford in September, Edwin and Morcar refused to risk their lands fighting for an untried boy. Meanwhile, leading bishops such as Archbishop Ealdred of York worried that continuing to resist a victor backed by the Pope meant defying God’s judgement, especially once William promised fair lordship to men who submitted peacefully.</p>
+            <p>Overall, judging by why resistance folded without a second major battle, shattered English leadership was the main reason for submission at Berkhamsted. William’s encirclement and burning speeded the surrender up, yet without adult leaders or unified will among earls and bishops, England lacked the strength to keep fighting.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="4" data-rubric-key="edexcel_1hi0.p2b_q34_agree_16m">
+      <div class="q-header">
+        <h2>Question 4 (OR) — Evaluative Essay (0 SPaG)</h2>
+        <span class="marks-badge">16 Marks &bull; AO1: 6 marks • AO2: 10 marks • 0 SPaG</span>
+      </div>
+      <div class="q-stem">‘The main significance of the Domesday Book (1086) was financial.’ How far do you agree? Explain your answer.</div>
+      <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> maximising geld tax and feudal reliefs &bull; resolving land disputes and military security <em>(plus information of your own)</em></div>
+      
+      <table class="ms-rubric-table" aria-label="Evaluative Judgement Essay (0 SPaG) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–4</td><td>Simple or generalised answer with limited knowledge and little attempt to weigh arguments or reach a judgement.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">5–8</td><td>Describes relevant developments using accurate knowledge; judgement is simple or unsubstantiated.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">9–12</td><td>Explains arguments on both sides with accurate knowledge and a reasoned judgement. Note: fewer than three distinct aspects caps responses at 11/16.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">13–16</td><td>Sustained analytical evaluation weighing at least three distinct aspects and counter-arguments using clear criteria and precise knowledge to reach a justified verdict.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Zero SPaG marks on Paper 2 Booklet B. Fewer than three distinct aspects caps responses at Level 3 (max 11/16). Answer EITHER Question 3 OR Question 4.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Ordered at Gloucester in December 1085 after invasion threats from Denmark and Flanders strained funds.</li>
+            <li>Seven circuits surveyed 13,418 settlements comparing values in 1066, grant date, and 1086.</li>
+            <li>Exposed hidden exemptions so William raised heavier geld taxes, rents, wardships, and feudal reliefs.</li>
+            <li>Mixed hundred juries of Frenchmen and English villagers gave sworn testimony under oath.</li>
+            <li>Served as a permanent written legal register settling bitter land disputes with zero right of appeal.</li>
+            <li>Helped organise military security and summon major landholders to the August 1086 Oath of Salisbury.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_16m_agree" data-marks="16" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 16/16 Marks</span>
+            <span class="ms-wagoll-wc">340 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>I largely agree that financial motives sparked the Domesday Book in December 1085, yet judging its full significance shows it mattered almost as much for law and military security. Raising geld tax and valuing feudal reliefs drove the survey initially, but Domesday also settled land disputes permanently and backed up the Oath of Salisbury.</p>
+            <p>On the one hand, urgent financial pressure unmistakably drove William’s order at Gloucester. Facing a serious invasion scare in 1085 from King Knut IV of Denmark and Count Robert of Flanders, William had paid huge sums to house and feed thousands of French mercenaries across England. Royal commissioners therefore rode seven survey circuits checking hides, ploughs, villeins, mills, and woodland across 13,418 settlements for 1066, when granted, and 1086, plus whether estates could yield more. Exposing unpaid land and hidden tax breaks helped officials maximise geld tax, royal demesne rents, wardships, and feudal reliefs.</p>
+            <p>On the other hand, Domesday Book served a lasting legal purpose far beyond one tax demand. Twenty years of land seizures, forged claims, and overlapping grants had left thousands of bitter disputes across the shires. By gathering sworn evidence from mixed hundred juries of four Frenchmen and four English villagers, Domesday turned the huge Norman land transfer into permanent written Latin law. Because no one could appeal against its written verdict, stunned English observers nicknamed it Domesday after Christ’s Last Judgement.</p>
+            <p>Finally, the survey strengthened military security and royal authority over the nobility. Knowing exactly who held every manor and how much wealth each lord controlled helped William plan knight quotas efficiently during foreign threats. In August 1086 he summoned not only tenants-in-chief but also major sub-tenant landholders to Old Sarum to swear the Oath of Salisbury directly to the King above every lesser lord.</p>
+            <p>Overall, judging by how the Crown used the book long after the 1085 invasion scare faded, finance was the leading trigger but not its sole significance. Domesday worked simultaneously as a sharp tax ledger, a final legal deed for Norman estates, and a tool of military loyalty.</p>
+          </div>
+        </div>
+    </article>
+  </section>
+
+    <footer class="ms-footer">
+      HistoryStep • Independent Practice Resource (aligned to Pearson Edexcel GCSE History 1HI0) • Not affiliated with or endorsed by Pearson Education Ltd.
+    </footer>
+  </div>
 </body>
 </html>

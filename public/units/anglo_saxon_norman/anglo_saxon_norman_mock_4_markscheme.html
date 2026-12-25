@@ -1,93 +1,581 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Teacher Mark Scheme: Hub Predicted Radar Mock Paper 4 — Anglo-Saxon &amp; Norman England | The History Revision Hub</title>
+  <meta name="hs-ms-schema" content="canonical-v1">
+  <meta name="hs-ms-board" content="edexcel_1hi0">
+  <meta name="hs-ms-unit" content="anglo_saxon_norman">
+  <meta name="hs-ms-total-marks" content="32">
+  <meta name="hs-ms-spag-marks" content="0">
+  <title>Hub Predicted Radar Mock Paper 4: Forest Laws, Sheriffs, Bishop Odo &amp; 1088 — Teacher Mark Scheme | HistoryStep</title>
   <style>
-    * { box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; }
-    body { margin: 0 auto; padding: 24px; background: #f8fafc; color: #0f172a; max-width: 920px; }
-    .banner { background: linear-gradient(135deg, #78350f 0%, #92400e 100%); color: white; padding: 22px 24px; border-radius: 10px; margin-bottom: 22px; }
-    .q-card { background: white; border: 1.5px solid #cbd5e1; border-radius: 8px; padding: 20px; margin-bottom: 20px; box-shadow: 0 2px 6px rgba(0,0,0,0.04); }
-    .q-title { font-weight: 800; font-size: 1.08rem; color: #78350f; margin-bottom: 8px; }
-    .clue-box { background: #fffbeb; border-left: 4px solid #d97706; padding: 10px 14px; border-radius: 4px; font-size: 0.88rem; margin-bottom: 12px; line-height: 1.45; }
-    .radar-tag { display: inline-block; background: #fef3c7; color: #92400e; border: 1px solid #fde68a; padding: 3px 8px; border-radius: 4px; font-size: 0.76rem; font-weight: 700; margin-bottom: 8px; }
-    .model-box { background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 6px; font-size: 0.91rem; line-height: 1.62; }
-    .level-table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 0.83rem; }
-    .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 7px 10px; text-align: left; }
-    .level-table th { background: #f1f5f9; color: #1e293b; font-weight: 700; }
-    .print-btn { background: #78350f; color: white; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-weight: 600; }
-    @media print { .no-print { display: none !important; } body { padding: 10mm; background: white; max-width: none; } .q-card { box-shadow: none; border: 1px solid #cbd5e1; page-break-inside: avoid; } }
+    *, *::before, *::after { box-sizing: border-box; }
+    @page { size: A4 portrait; margin: 11mm 12mm 13mm 12mm; }
+    body {
+      margin: 0 auto;
+      padding: 16px;
+      max-width: 210mm;
+      font-family: 'Inter', -apple-system, 'Segoe UI', Arial, sans-serif;
+      font-size: 8.6pt;
+      line-height: 1.42;
+      color: #0f172a;
+      background: #f1f5f9;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+    .no-print {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 10px;
+    }
+    .no-print a { color: #0f284e; text-decoration: none; font-weight: 700; font-size: 8.8pt; }
+    .no-print button {
+      background: #0f284e;
+      color: #ffffff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 8.4pt;
+      cursor: pointer;
+    }
+    .ms-sheet {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 16px 18px;
+    }
+    .ms-header {
+      background: #0f284e;
+      color: #ffffff;
+      border-radius: 5px;
+      padding: 13px 16px;
+      margin-bottom: 10px;
+      border-bottom: 4px solid #991b1b;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .ms-kicker {
+      font-size: 7pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #e2e8f0;
+      margin-bottom: 3px;
+    }
+    .ms-header h1 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 13.8pt;
+      font-weight: 700;
+      line-height: 1.22;
+      margin: 0 0 4px 0;
+      color: #ffffff;
+    }
+    .ms-sub { font-size: 8pt; color: #f1f5f9; }
+    .ms-code-box {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 4px;
+      padding: 6px 10px;
+      text-align: right;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ms-code-val { font-size: 11.5pt; font-weight: 900; line-height: 1.15; }
+    .ms-code-meta { font-size: 7.4pt; color: #f1f5f9; margin-top: 2px; font-weight: 600; }
+    .ms-overview {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #0f284e;
+      border-radius: 4px;
+      padding: 7px 11px;
+      font-size: 7.7pt;
+      color: #334155;
+      margin-bottom: 12px;
+      line-height: 1.38;
+    }
+    .ms-section-bar {
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 8.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 6px 11px;
+      border-radius: 4px;
+      margin: 12px 0 9px 0;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .ms-section-break { margin-top: 14px; }
+    .ms-sources-panel {
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      border-radius: 4px;
+      padding: 8px 11px;
+      margin-bottom: 11px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-panel-kicker {
+      font-size: 7.1pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0f284e;
+      margin-bottom: 6px;
+    }
+    .ms-src-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 9px;
+      margin-bottom: 6px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-src-card:last-child { margin-bottom: 0; }
+    .ms-src-label { font-size: 7.6pt; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
+    .ms-src-prov { font-weight: 500; color: #475569; font-style: italic; }
+    .ms-src-img-wrap { margin: 4px 0; text-align: center; }
+    .ms-src-img-wrap img { max-width: 100%; max-height: 145px; object-fit: contain; border: 1px solid #cbd5e1; border-radius: 2px; }
+    .ms-src-text { font-family: 'Lora', Georgia, 'Times New Roman', serif; font-size: 7.8pt; line-height: 1.4; color: #1e293b; }
+    .ms-question {
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      background: #ffffff;
+    }
+    .ms-keep-together { break-inside: avoid; page-break-inside: avoid; }
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 2px solid #0f284e;
+      padding-bottom: 4px;
+      margin-bottom: 7px;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .q-header h2 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 10.6pt;
+      font-weight: 700;
+      color: #0f284e;
+      margin: 0;
+    }
+    .marks-badge {
+      background: #991b1b;
+      color: #ffffff;
+      font-size: 7pt;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .q-stem {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3.5px solid #0f284e;
+      padding: 6px 9px;
+      border-radius: 3px;
+      margin-bottom: 7px;
+      line-height: 1.38;
+      break-inside: avoid;
+      break-after: avoid;
+    }
+    .ms-stimulus {
+      font-size: 7.7pt;
+      color: #334155;
+      margin: 0 0 7px 0;
+      padding: 4px 8px;
+      background: #f8fafc;
+      border: 1px dashed #94a3b8;
+      border-radius: 3px;
+    }
+    .ms-followup-stems {
+      border: 1px solid #64748b;
+      border-radius: 3px;
+      overflow: hidden;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      font-weight: 700;
+      color: #1e293b;
+      break-inside: avoid;
+    }
+    .ms-followup-stems div { padding: 3.5px 8px; border-bottom: 1px solid #cbd5e1; background: #f8fafc; }
+    .ms-followup-stems div:last-child { border-bottom: none; }
+    .ms-rubric-table, .ms-spag-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 0 5px 0;
+      font-size: 7.4pt;
+      line-height: 1.32;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-rubric-table th, .ms-spag-table th {
+      background: #0f284e;
+      color: #ffffff;
+      text-align: left;
+      padding: 4px 6px;
+      font-size: 7.1pt;
+      font-weight: 700;
+      border: 1px solid #0f284e;
+    }
+    .ms-rubric-table td, .ms-spag-table td {
+      padding: 4px 6px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+    .ms-lvl { font-weight: 800; white-space: nowrap; color: #0f172a; }
+    .ms-mks { font-weight: 700; text-align: center; white-space: nowrap; color: #0f284e; }
+    .ms-ceiling-note {
+      font-size: 7pt;
+      color: #475569;
+      margin: 0 0 7px 0;
+      line-height: 1.32;
+      font-style: italic;
+    }
+    .ms-indicative {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 10px;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      line-height: 1.35;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-box-label {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0f284e;
+      margin-bottom: 3px;
+    }
+    .ms-indicative ul { margin: 0; padding-left: 15px; }
+    .ms-indicative li { margin-bottom: 2px; }
+    .ms-indicative li:last-child { margin-bottom: 0; }
+    .ms-wagoll {
+      background: #fffdfb;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #991b1b;
+      border-radius: 3px;
+      padding: 8px 11px;
+      margin-bottom: 4px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-wagoll-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 3px;
+      margin-bottom: 5px;
+      gap: 8px;
+    }
+    .ms-wagoll-badge {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #991b1b;
+    }
+    .ms-wagoll-wc { font-size: 6.8pt; font-weight: 700; color: #64748b; white-space: nowrap; }
+    .ms-wagoll-prose {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 8.3pt;
+      line-height: 1.44;
+      color: #1e293b;
+    }
+    .ms-wagoll-prose p { margin: 0 0 6px 0; }
+    .ms-wagoll-prose p:last-child { margin-bottom: 0; }
+    .ms-option-block {
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px dashed #94a3b8;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-option-block:first-of-type { margin-top: 6px; }
+    .ms-option-head {
+      font-size: 8.1pt;
+      color: #0f284e;
+      margin: 0 0 5px 0;
+      line-height: 1.32;
+    }
+    .ms-footer {
+      border-top: 1px solid #cbd5e1;
+      padding-top: 6px;
+      margin-top: 10px;
+      font-size: 6.9pt;
+      color: #475569;
+      text-align: center;
+      line-height: 1.35;
+    }
+    @media print {
+      body { padding: 0; max-width: none; background: #ffffff; }
+      .no-print { display: none !important; }
+      .ms-sheet { border: none; border-radius: 0; padding: 0; }
+      .ms-section-break { page-break-before: auto; break-before: auto; }
+    }
   </style>
 </head>
-<body>
-  <div class="no-print" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
-    <a href="/?unit=anglo_saxon_norman&view=mock-exams" style="color: #92400e; text-decoration: none; font-weight: bold;">&larr; Back to GCSE Mock Exams Hub</a>
-    <button class="print-btn" onclick="window.print()">Print Teacher Mark Scheme</button>
+<body data-department-name="The History Department">
+  <div class="no-print">
+    <a href="/?unit=anglo_saxon_norman&amp;view=mock-exams">&larr; Back to Mock Exams Hub</a>
+    <button type="button" onclick="window.print()">Print / Save A4 PDF</button>
   </div>
 
-  <div class="banner" data-department-name="The History Department">
-    <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #fde68a; font-weight: 700;"><span class="school-brand-target">The History Department</span> &bull; The History Revision Hub Teacher Mark Scheme</div>
-    <h1 style="margin: 6px 0 0 0; font-size: 1.45rem;">Hub Predicted Radar Mock Paper 4: Anglo-Saxon &amp; Norman England, c1060–88</h1>
-    <div style="margin-top: 6px; font-size: 0.9rem; color: #fef3c7;">Pearson Edexcel GCSE Paper 2 Option B1 (1HI0/B1) &bull; 32 Marks Total (Zero SPaG) &bull; High-Yield Specification Targets: Forest Laws, Sheriffs, Bishop Odo &amp; 1088</div>
-  </div>
+  <div class="ms-sheet">
+    <header class="ms-header">
+      <div>
+        <div class="ms-kicker"><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Pearson Edexcel GCSE (9–1) History (1HI0)</div>
+        <h1>Hub Predicted Radar Mock Paper 4: Forest Laws, Sheriffs, Bishop Odo &amp; 1088 — Teacher Mark Scheme</h1>
+        <div class="ms-sub">Anglo-Saxon and Norman England, c1060–88 &bull; Boundary: c1060–88</div>
+      </div>
+      <div class="ms-code-box">
+        <div class="ms-code-val">1HI0/B1</div>
+        <div class="ms-code-meta">32 Marks (0 SPaG)</div>
+        <div class="ms-code-meta">55 minutes</div>
+      </div>
+    </header>
 
-  <div class="q-card">
-    <div class="radar-tag">Key Topic 3.2: Norman Government — The Royal Forest</div>
-    <div class="q-title">1(a)/(b) Describe two features of William I’s Forest laws. [4 Marks]</div>
-    <div class="clue-box"><strong>Target:</strong> AO1 (4 marks: 2 &times; 2 marks). Award 1 mark for identifying each valid feature and a 2nd mark for accurate supporting historical detail.</div>
-    <div class="model-box">
-      <strong>Feature 1 (2 / 2 Marks):</strong><br>One feature of William I’s Forest laws was the vast extension of special royal hunting reserves across roughly eighteen per cent of England, including Hampshire’s New Forest where villages and farms were cleared. Inside royal ‘forest’, special courts protected both ‘venison’ (red, fallow, and roe deer plus wild boar) and ‘vert’ (the trees and undergrowth feeding them).<br><br>
-      <strong>Feature 2 (2 / 2 Marks):</strong><br>A second feature was harsh physical punishment and lucrative fines that applied even on private land inside forest boundaries. Ordinary villagers were banned from carrying bows, keeping un-lawed hunting dogs, or clearing woodland, while poachers caught killing the King’s deer faced blinding, mutilation, or heavy cash fines paid straight into the royal treasury.
+    <div class="ms-overview">
+      <strong>Examiner Marking Principles:</strong> Apply positive best-fit marking strictly within the c1060–88 boundary. Zero SPaG marks on Paper 2 Booklet B1. Mark Q1(a) and Q1(b) independently (2m each). Full mark schemes for both Question 3 and Question 4 are included.
     </div>
-  </div>
 
-  <div class="q-card">
-    <div class="radar-tag">Key Topic 3.3–3.4: Bishop Odo &amp; the Disputed Succession of 1088</div>
-    <div class="q-title">2 Explain why Bishop Odo’s rebellion against King William II (Rufus) failed in 1088. [12 Marks]</div>
-    <div class="clue-box"><strong>Target:</strong> AO1 (6 marks) &amp; AO2 (6 marks). Responses relying solely on the two stimulus bullets without own knowledge are capped at Level 2 (max 6/12 marks).</div>
-    <table class="level-table">
-      <tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr>
-      <tr><td>Level 4</td><td>10–12</td><td>Analytical explanation of causation consistently directed at the conceptual focus, deploying precise B1 detail and independent own knowledge across 3 coherent aspects.</td></tr>
-      <tr><td>Level 3</td><td>7–9</td><td>Clear causal explanation supported by accurate factual detail beyond the stimulus (capped at 8/12 without own knowledge).</td></tr>
-      <tr><td>Level 2</td><td>4–6</td><td>Some causal explanation or narrative description with implicit links (stimulus cap removed June 2024).</td></tr>
-      <tr><td>Level 1</td><td>1–3</td><td>Simple or generalised assertions of causation with limited factual support.</td></tr>
-    </table>
-    <div class="model-box">
-      <strong>Grade 9 Exemplar Model Answer (Level 4 — 12 / 12 Marks):</strong><br>
-      First, King William Rufus moved swiftly upon his father’s September 1087 death to secure England’s levers of legitimacy and cash before rebels could organise. Crossing quickly from Rouen with his dying father’s letter to Archbishop Lanfranc, Rufus won immediate coronation at Westminster alongside control of the royal treasury at Winchester, giving him sacred royal authority, Church backing, and silver to pay loyal garrisons.<br><br>Second, Rufus rallied overwhelming English support—including roughly 30,000 English fyrd militia and English bishops led by Wulfstan of Worcester—by promising fair taxation, honest courts, and relief from harsh Forest abuses. Seeing arrogant Norman barons led by hated former regent Odo of Bayeux as their worst oppressors, English shire levies marched eagerly for Rufus to storm Tonbridge, capture Pevensey after six weeks, and starve Odo out of Rochester Castle when summer heat and flies bred disease inside the walls.<br><br>Finally, Odo’s rebellion collapsed because its figurehead claimant, Duke Robert Curthose, failed to cross the Channel from Normandy. Although cross-Channel magnates such as Odo and Robert of Mortain rebelled precisely to reunite Normandy and England under one pliable ruler, Curthose squandered money, delayed mustering ships, and sent only a tiny advance force intercepted at sea by English sailors—leaving Rochester isolated until Odo surrendered in disgrace and perpetual exile.
-    </div>
-  </div>
+    <section class="ms-section">
+    <div class="ms-section-bar">Paper 2 British Depth Study: Anglo-Saxon and Norman England, c1060–88 (32 Marks)</div>
+    
+    <article class="ms-question ms-keep-together" data-q-id="1a" data-rubric-key="edexcel_1hi0.p2b_q1_feature_2m">
+      <div class="q-header">
+        <h2>Question 1(a) — Key Feature</h2>
+        <span class="marks-badge">2 Marks &bull; AO1: 2 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Describe one feature of William I’s Forest laws.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Key Feature (Depth Study) Marking Grid">
+        <thead><tr><th style="width:14%;">Mark</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-mks">0</td><td>No rewardable material.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-mks">1</td><td>Identifies one valid feature relevant to the question prompt, without supporting detail.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-mks">2</td><td>Identifies one valid feature and adds accurate, specific supporting detail that directly supplements it.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Award 1 mark for identifying a valid feature plus 1 mark for accurate supplementary detail strictly inside the depth-study date boundary. Mark (a) and (b) independently.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Extended royal hunting reserves over wide tracts of woodland, heath, and farming villages.</li>
+            <li>Banned ordinary peasants from hunting deer, carrying bows, or keeping unclipped hunting dogs.</li>
+            <li>Punished offences with harsh fines, blinding, or mutilation, deepening anger across rural England.</li>
+            <li>Created separate Forest courts and royal foresters outside standard shire law.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_feature_2" data-marks="2" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 2/2 Marks</span>
+            <span class="ms-wagoll-wc">34 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One feature was reserving vast woodlands strictly for royal hunting. William’s Forest laws banned peasants from hunting deer, cutting firewood, or keeping unclipped dogs, punishing lawbreakers through separate Forest courts with fines or blinding.</p>
+          </div>
+        </div>
+    </article>
 
-  <div class="q-card">
-    <div class="radar-tag">Key Topic 3.2: Norman Government — Centralisation, Earls &amp; Sheriffs &bull; Question 3 [16 Marks — Zero SPaG]</div>
-    <div class="q-title">Question 3 ‘Norman government under William I relied mainly on keeping Anglo-Saxon institutions rather than introducing changes.’ How far do you agree? Explain your answer. [16 Marks]</div>
-    <div class="clue-box"><strong>Target:</strong> AO1 (6 marks) &amp; AO2 (10 marks). Note: Paper 2 Booklet B carries <strong>0 SPaG marks</strong>. Responses without own knowledge beyond the stimulus bullets cannot progress above Level 2 (max 8/16 marks).</div>
-    <table class="level-table">
-      <tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr>
-      <tr><td>Level 4</td><td>13–16</td><td>Sustained evaluative judgement applying explicit criteria throughout to weigh the stated factor against counter-factors, supported by precise wide-ranging B1 knowledge.</td></tr>
-      <tr><td>Level 3</td><td>9–12</td><td>Balanced explanation analysing both sides with accurate own knowledge and an overall judgement.</td></tr>
-      <tr><td>Level 2</td><td>5–8</td><td>Some analytical explanation with implicit evaluation (no Level 2 stimulus cap under 2024+ mark schemes; 11/16 Level 3 ceiling applies if &lt;3 aspects).</td></tr>
-      <tr><td>Level 1</td><td>1–4</td><td>Simple or generalised assertions with little supporting detail.</td></tr>
-    </table>
-    <div class="model-box">
-      <strong>Grade 9 Exemplar Model Answer (Level 4 — 16 / 16 Marks):</strong><br>
-      William I shrewdly preserved the lucrative administrative machinery of Anglo-Saxon shires, writs, and silver mints, yet Norman government ultimately relied on radical structural changes—replacing great earls with powerful castle-holding baronial sheriffs, feudal tenure, regents, and Latin royal centralisation.<br><br>On one hand, England’s pre-1066 state was already Europe’s most sophisticated tax-raising system, so William kept its core tools intact. Forty shires subdivided into hundreds and ten-man tithings continued policing villages through the hue and cry; royal moneyers still struck high-grade silver pennies on periodic cycles (such as the 1083–86 PAXS issue); hide-based geld taxes were levied even heavier and more frequently than under Edward; and sealed royal writs continued carrying direct Crown orders into shire courts.<br><br>On the other hand, William transformed who wielded local power and removed every counterweight to the Crown. Whereas great Anglo-Saxon earls of Wessex, Mercia, and Northumbria had rivalled Edward the Confessor, William broke up giant earldoms into much smaller units, leaving numerous shires with no earl at all. Consequently, newly appointed Norman sheriffs—such as Picot of Cambridgeshire and Urse d’Abetot of Worcestershire—became unchecked royal enforcers answering only to the King while commanding urban castles, managing the 20 per cent royal demesne, and pocketing surplus tax farms.<br><br>Moreover, cross-Channel rule introduced entirely new Norman instruments of control: regents (Odo, FitzOsbern, and Lanfranc) governing during William’s long absences in Normandy, Latin replacing Old English in royal chancery writs after 1070, harsh Forest laws, the collective murdrum fine protecting Normans, and the 1086 Domesday inquest. Overall, William kept the efficient Anglo-Saxon engine, yet rebuilt its drivers, castles, and centralized royal controls completely.
-    </div>
-  </div>
+    <article class="ms-question ms-keep-together" data-q-id="1b" data-rubric-key="edexcel_1hi0.p2b_q1_feature_2m">
+      <div class="q-header">
+        <h2>Question 1(b) — Key Feature</h2>
+        <span class="marks-badge">2 Marks &bull; AO1: 2 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Describe one feature of the Anglo-Saxon economy in c1060.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Key Feature (Depth Study) Marking Grid">
+        <thead><tr><th style="width:14%;">Mark</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-mks">0</td><td>No rewardable material.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-mks">1</td><td>Identifies one valid feature relevant to the question prompt, without supporting detail.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-mks">2</td><td>Identifies one valid feature and adds accurate, specific supporting detail that directly supplements it.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Award 1 mark for identifying a valid feature plus 1 mark for accurate supplementary detail strictly inside the depth-study date boundary. Mark (a) and (b) independently.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Mostly rural farming economy centred on arable ploughland, sheep pastures, and small open-field villages.</li>
+            <li>Thriving fortified burh market towns handled coin minting, crafts, and regulated local trade.</li>
+            <li>Strong wool and cloth exports linked England closely to Flanders, Scandinavia, and northern Europe.</li>
+            <li>High-value silver penny coinage controlled by the king made tax collection remarkably efficient.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_feature_2" data-marks="2" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 2/2 Marks</span>
+            <span class="ms-wagoll-wc">34 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One feature was a strong royal silver coinage supporting busy burh market towns. Mints across England struck uniform silver pennies, allowing kings to collect taxes efficiently while merchants exported wool and cloth to Flanders.</p>
+          </div>
+        </div>
+    </article>
 
-  <div class="q-card">
-    <div class="radar-tag">Key Topic 1.2–1.3: Causes of the 1066 Succession Crisis &bull; Question 4 [16 Marks — Zero SPaG]</div>
-    <div class="q-title">Question 4 ‘Edward the Confessor’s childlessness was the main reason for the succession crisis of 1066.’ How far do you agree? Explain your answer. [16 Marks]</div>
-    <div class="clue-box"><strong>Target:</strong> AO1 (6 marks) &amp; AO2 (10 marks). Mark using the identical 16-mark Level 1–4 tariff above (0 SPaG marks).</div>
-    <div class="model-box">
-      <strong>Grade 9 Exemplar Model Answer (Level 4 — 16 / 16 Marks):</strong><br>
-      Edward the Confessor’s failure to father a son created the underlying dynastic vacuum on 5 January 1066, yet childlessness only exploded into a three-way military crisis because of Edward’s contradictory promises, Godwin over-mightiness, and exiled Tostig’s alliance with Harald Hardrada.<br><br>Unquestionably, Edward’s childless marriage to Edith of Wessex removed the normal expectation of an undisputed adult royal son. Furthermore, the nearest blood heir of the ancient West Saxon royal line—Edgar Aethling, grandson of Edmund Ironside returned from Hungary in 1057—was only about fourteen years old in January 1066, lacking adult military experience or wealthy estates just when England braced for foreign attack.<br><br>However, Edward’s own political zigzags turned a manageable succession into irreconcilable rival claims. Raised in Normandy until 1041, Edward had reportedly promised the English throne to his cousin Duke William during the Godwins’ 1051–52 exile—a claim reinforced when Harold swore his 1064 relic oath in Normandy—before reversing course on his deathbed on 5 January 1066 by entrusting protection of the kingdom to his brother-in-law Earl Harold.<br><br>Crucially, the ambition and internal split of the House of Godwin made peaceful compromise impossible. Commanding £7,500 of estates across southern England, Harold secured immediate election and coronation by the Witan on 6 January so England had a proven warrior-king, instantly provoking William’s papal-backed invasion fleet. Simultaneously, Harold’s 1065 decision to exile his unpopular brother Tostig from Northumbria drove Tostig to recruit Norwegian warrior-king Harald Hardrada (claiming via a 1038 Harthacnut–Magnus pact). Overall, Edward’s childlessness loaded the crisis, yet contradictory royal promises and Godwin rivalries lit the fuse.
-    </div>
-  </div>
+    <article class="ms-question" data-q-id="2" data-rubric-key="edexcel_1hi0.p2b_q2_explain_12m">
+      <div class="q-header">
+        <h2>Question 2 — Explain Why</h2>
+        <span class="marks-badge">12 Marks &bull; AO1: 6 marks • AO2: 6 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Explain why Bishop Odo’s rebellion against King William II (Rufus) failed in 1088.</div>
+      <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> support from Archbishop Lanfranc and the English fyrd &bull; Duke Robert Curthose’s failure to invade <em>(plus information of your own)</em></div>
+      
+      <table class="ms-rubric-table" aria-label="Explain Why (Depth Study) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–3</td><td>Simple or generalised comment on causation; limited, unspecific historical knowledge.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">4–6</td><td>Identifies and describes reasons using accurate detail, but analytical links to the question focus remain implicit.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">7–9</td><td>Explains causes clearly with accurate, relevant knowledge. Note: fewer than three aspects of content caps responses at 8/12.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">10–12</td><td>Analytical explanation with a consistent line of reasoning across at least three distinct aspects, supported by precise, wide-ranging knowledge.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Three-aspect ceiling: fewer than three distinct aspects caps responses at Level 3 (max 8/12). Use three PEEL paragraphs covering both stimulus prompts plus one own-knowledge factor.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>William Rufus crossed swiftly from Rouen with his dying father’s letter to Archbishop Lanfranc.</li>
+            <li>Early Westminster coronation and Winchester treasury gave Rufus authority, Church backing, and silver.</li>
+            <li>English fyrd militia and Bishop Wulfstan backed Rufus after promises of fairer taxes and Forest relief.</li>
+            <li>Ordinary English subjects hated arrogant Norman rebels led by former regent Odo of Bayeux.</li>
+            <li>Duke Robert Curthose wasted money and failed to send a main invasion fleet from Normandy.</li>
+            <li>Tonbridge and Pevensey fell before summer heat and sickness forced Odo to surrender Rochester.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_12m_explain" data-marks="12" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 12/12 Marks</span>
+            <span class="ms-wagoll-wc">276 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One reason Bishop Odo’s rebellion failed in 1088 was strong support for William Rufus from Archbishop Lanfranc and the English fyrd. Crossing quickly from Rouen after his father’s death in September 1087, Rufus carried a royal letter straight to Lanfranc, winning swift coronation at Westminster and control of the Winchester treasury. Rufus then promised English shire leaders fairer taxes, honest courts, and softer Forest laws. Remembering Odo’s harsh greed as regent, roughly thirty thousand English fyrd militia and bishops like Wulfstan of Worcester rallied eagerly behind Rufus to crush rebellious Norman lords. Therefore, broad English and Church backing outweighed rebel strength.</p>
+            <p>A second reason was Duke Robert Curthose’s failure to invade England from Normandy. Cross-Channel barons including Odo of Bayeux and Robert of Mortain rebelled hoping to reunite Normandy and England under one weak, generous duke rather than risk losing lands on opposite sides of the sea. Yet Curthose squandered silver, delayed gathering ships, and sent only a tiny advance force intercepted at sea by loyal English sailors. Without his presence or reinforcements, rebel garrisons felt deserted. Consequently, Curthose’s inaction destroyed the rebels’ whole strategic plan.</p>
+            <p>A third reason was William Rufus’s decisive military siege campaign against isolated rebel strongholds. Using royal silver from Winchester to pay loyal troops alongside eager English levies, Rufus struck quickly before scattered rebellions could join up. Royal forces stormed Tonbridge Castle, forced Pevensey to surrender after six weeks, and closely besieged Odo inside Rochester Castle. As summer heat and swarms of flies spread disease behind castle walls, starving defenders surrendered and Odo went into permanent exile. As a result, swift leadership alongside English backing and Curthose’s absence ended the rising.</p>
+          </div>
+        </div>
+    </article>
 
-  <footer style="margin-top: 18px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 0.76rem; color: #64748b; text-align: center;">
-    Edexcel &amp; Pearson Edexcel are registered trademarks of Pearson Education Ltd. Independent publication authored by The History Revision Hub; not endorsed by Pearson.
-  </footer>
+    <article class="ms-question" data-q-id="3" data-rubric-key="edexcel_1hi0.p2b_q34_agree_16m">
+      <div class="q-header">
+        <h2>Question 3 (EITHER) — Evaluative Essay (0 SPaG)</h2>
+        <span class="marks-badge">16 Marks &bull; AO1: 6 marks • AO2: 10 marks • 0 SPaG</span>
+      </div>
+      <div class="q-stem">‘Norman government under William I relied mainly on keeping Anglo-Saxon institutions rather than introducing changes.’ How far do you agree? Explain your answer.</div>
+      <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> shires, writs, and the geld tax &bull; castles, Norman sheriffs, and reduced earldoms <em>(plus information of your own)</em></div>
+      
+      <table class="ms-rubric-table" aria-label="Evaluative Judgement Essay (0 SPaG) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–4</td><td>Simple or generalised answer with limited knowledge and little attempt to weigh arguments or reach a judgement.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">5–8</td><td>Describes relevant developments using accurate knowledge; judgement is simple or unsubstantiated.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">9–12</td><td>Explains arguments on both sides with accurate knowledge and a reasoned judgement. Note: fewer than three distinct aspects caps responses at 11/16.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">13–16</td><td>Sustained analytical evaluation weighing at least three distinct aspects and counter-arguments using clear criteria and precise knowledge to reach a justified verdict.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Zero SPaG marks on Paper 2 Booklet B. Fewer than three distinct aspects caps responses at Level 3 (max 11/16). Answer EITHER Question 3 OR Question 4.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>William kept roughly forty shires, hundreds, tithings, and hue and cry policing intact.</li>
+            <li>Anglo-Saxon geld tax, sealed writs, and high-grade silver pennies such as the PAXS issue continued.</li>
+            <li>Giant Anglo-Saxon earldoms were broken into smaller units leaving many shires with no earl.</li>
+            <li>Norman baronial sheriffs controlled urban castles, royal demesne estates, and surplus tax farms.</li>
+            <li>Regents ruled during William’s absences in Normandy and Latin replaced Old English writs after 1070.</li>
+            <li>New Forest laws, murdrum fines protecting Normans, and the 1086 Domesday Book extended royal reach.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_16m_agree" data-marks="16" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 16/16 Marks</span>
+            <span class="ms-wagoll-wc">330 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>I disagree that Norman government relied mainly on keeping Anglo-Saxon institutions unchanged. William I wisely kept England’s efficient shires, writs, and tax system running, yet the way power worked on the ground changed sharply through reduced earldoms, castle-holding Norman sheriffs, and centralised cross-Channel controls.</p>
+            <p>On the one hand, pre-1066 England already ran one of Europe’s best tax and law systems, so William preserved its useful foundations. Roughly forty shires divided into hundreds and ten-man tithings carried on catching offenders through the hue and cry. Royal mints kept striking trusted silver pennies, including the PAXS issue of 1083 to 1086, while hide-based geld taxes were collected even more heavily and regularly than before. Sealed royal writs continued carrying direct Crown orders straight into shire courts nationwide.</p>
+            <p>On the other hand, William transformed who held local power by shrinking earldoms and empowering Norman sheriffs. Giant pre-Conquest earldoms such as Wessex, Mercia, and Northumbria had allowed nobles like the Godwins to challenge kings. William split earldoms into smaller areas and left many shires without any earl at all. In their place, tough Norman sheriffs such as Picot of Cambridgeshire and Urse d’Abetot of Worcestershire became powerful royal enforcers answering straight to the King while commanding urban castles, running royal estates, and pocketing spare tax profits.</p>
+            <p>Moreover, cross-Channel rule forced William to introduce completely new Norman systems alongside older institutions. Long absences in Normandy demanded loyal regents such as Bishop Odo, William FitzOsbern, and Archbishop Lanfranc. After 1070, Latin replaced Old English in royal writs, Forest laws created harsh royal hunting courts, collective murdrum fines punished hundreds where Normans were found dead, and the 1086 Domesday Book surveyed wealth more thoroughly than any earlier English king had managed.</p>
+            <p>Overall, judging by who wielded real authority across the counties, Norman government was defined more by radical changes than by simple continuity. William kept the productive Anglo-Saxon machine in place, yet he replaced its earls, built dominating castles, and tightened every lever of centralised royal power.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="4" data-rubric-key="edexcel_1hi0.p2b_q34_agree_16m">
+      <div class="q-header">
+        <h2>Question 4 (OR) — Evaluative Essay (0 SPaG)</h2>
+        <span class="marks-badge">16 Marks &bull; AO1: 6 marks • AO2: 10 marks • 0 SPaG</span>
+      </div>
+      <div class="q-stem">‘Edward the Confessor’s childlessness was the main reason for the succession crisis of 1066.’ How far do you agree? Explain your answer.</div>
+      <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> death of Edward without an heir (5 January 1066) &bull; rival claims of Harold Godwinson, Duke William, and Harald Hardrada <em>(plus information of your own)</em></div>
+      
+      <table class="ms-rubric-table" aria-label="Evaluative Judgement Essay (0 SPaG) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–4</td><td>Simple or generalised answer with limited knowledge and little attempt to weigh arguments or reach a judgement.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">5–8</td><td>Describes relevant developments using accurate knowledge; judgement is simple or unsubstantiated.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">9–12</td><td>Explains arguments on both sides with accurate knowledge and a reasoned judgement. Note: fewer than three distinct aspects caps responses at 11/16.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">13–16</td><td>Sustained analytical evaluation weighing at least three distinct aspects and counter-arguments using clear criteria and precise knowledge to reach a justified verdict.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Zero SPaG marks on Paper 2 Booklet B. Fewer than three distinct aspects caps responses at Level 3 (max 11/16). Answer EITHER Question 3 OR Question 4.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Edward died on 5 January 1066 with no surviving son from his marriage to Edith of Wessex.</li>
+            <li>Nearest royal blood claimant Edgar Aethling was roughly fourteen and lacked wealth or war experience.</li>
+            <li>Edward’s Norman upbringing and alleged 1051 promise gave Duke William grounds to claim the crown.</li>
+            <li>Harold swore a 1064 relic oath in Normandy yet received Edward’s deathbed blessing and Witan election.</li>
+            <li>Exiled brother Tostig recruited Harald Hardrada, who claimed through a 1038 agreement with Harthacnut.</li>
+            <li>Wealthy Godwin power enabled Harold to seize the throne quickly on 6 January, triggering invasions.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_16m_agree" data-marks="16" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 16/16 Marks</span>
+            <span class="ms-wagoll-wc">330 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>I partly agree that Edward the Confessor’s childlessness started the 1066 succession crisis, yet it was not the main reason fighting erupted. Having no son left an empty throne on 5 January 1066, but contradictory promises, mighty Godwin ambition, and Harald Hardrada’s rival claim turned uncertainty into a three-way war.</p>
+            <p>On the one hand, Edward’s failure to father a son created the dangerous vacuum when he died on 5 January 1066. Had an adult prince survived from his marriage to Edith of Wessex, the Witan would normally have crowned him swiftly without dispute. The closest male relative carrying West Saxon royal blood, Edgar Aethling, had returned from Hungary in 1057 yet stood only around fourteen years old in 1066. Facing Viking and Norman threats, English nobles refused to entrust the kingdom to an untried teenager lacking wealth or warriors.</p>
+            <p>On the other hand, Edward’s shifting promises handed rival foreign rulers powerful excuses to fight for the crown. Raised in Normandy until 1041, Edward reportedly promised England to his cousin Duke William during the Godwins’ 1051 exile, a pledge William later reinforced using Harold’s 1064 relic oath in Normandy. Yet on his deathbed in January 1066, Edward appeared to reverse course by placing the kingdom into his brother-in-law Harold Godwinson’s protection.</p>
+            <p>Crucially, Godwin wealth and fierce family splits lit the fuse on actual invasion. Controlling roughly seven thousand five hundred pounds of estates across southern England, Harold won immediate Witan election and coronation on 6 January, prompting furious Duke William to secure papal backing and gather an armada. Meanwhile, Harold’s 1065 decision to exile his unpopular brother Tostig drove Tostig to join Norwegian king Harald Hardrada, who pressed an old 1038 agreement between Harthacnut and Magnus to launch a massive northern invasion.</p>
+            <p>Overall, judging by what actually pushed rival leaders to cross the sea with armies, childlessness merely opened the door. Edward’s mixed messages, Harold’s rapid coronation, and Tostig’s alliance with Hardrada were the stronger reasons why 1066 exploded into bloodshed.</p>
+          </div>
+        </div>
+    </article>
+  </section>
+
+    <footer class="ms-footer">
+      HistoryStep • Independent Practice Resource (aligned to Pearson Edexcel GCSE History 1HI0) • Not affiliated with or endorsed by Pearson Education Ltd.
+    </footer>
+  </div>
 </body>
 </html>

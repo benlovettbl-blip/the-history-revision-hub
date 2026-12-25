@@ -1,0 +1,597 @@
+{
+  "unit_id": "edexcel_medicine",
+  "board": "edexcel_1hi0",
+  "option_code": "1HI0/11",
+  "unit_title": "Medicine in Britain, c1250–present and The British sector of the Western Front, 1914–18: injuries, treatment and the trenches",
+  "spec_boundary": "c1250–present",
+  "mocks": [
+    {
+      "id": "mock_a_2026_predict",
+      "wave": "1b",
+      "title": "Predicted Mock Paper A: Gas Attacks & PH Hoods, Antibiotics, Jenner & DNA",
+      "paper_html": "public/units/edexcel_medicine/mock_a_2026_predict.html",
+      "ms_html": "public/units/edexcel_medicine/mock_a_2026_predict_mark_scheme.html",
+      "pdf_path": "public/pdfs/mocks/edexcel_medicine/mock_a_2026_predict_mark_scheme.pdf",
+      "total_marks": 52,
+      "spag_marks": 4,
+      "time_label": "1 hour 20 minutes",
+      "marking_overview": "Total is 52 marks (48 content + 4 SPaG on Q5 or Q6). Section A covers The British sector of the Western Front, 1914–18: injuries, treatment and the trenches (16 marks). Section B covers Medicine in Britain, c1250–present (36 marks). Mark Q1(a) and Q1(b) independently. Do not compare Sources A and B in Q2(a).",
+      "sections": [
+        {
+          "heading": "Section A: The British sector of the Western Front, 1914–18 (16 Marks)",
+          "sources_reference": [
+            {
+              "label": "Source A",
+              "provenance": "Clinical extract from an RAMC medical officer logbook at an Advanced Dressing Station (ADS) near Ypres, May 1915.",
+              "excerpt": "“The men were brought in stumbling, clutching their throats and gasping violently for air. Their eyes were severely inflamed and streaming with tears. We immediately began washing out the blinded eyes of the chlorine gas casualties using simple bicarbonate of soda solutions. It provides some relief, but the respiratory damage is profound. Many will not survive the night.”"
+            },
+            {
+              "label": "Source B",
+              "provenance": "Official British War Office photograph taken by Second Lieutenant Ernest Brooks near Ovillers during the Battle of the Somme, July 1916 (Imperial War Museum, IWM Q 3995 / Q 4002).",
+              "image_src": "../../images/med_banner_kt5_3_vickers_gas_helmets.jpg",
+              "excerpt": "Two British Machine Gun Corps soldiers operating a Vickers machine gun inside a shallow muddy pit near Ovillers on the Somme, wearing cloth Phenate-Hexamine (PH) anti-gas hoods tucked into their tunics with circular glass eyepieces and a hanging rubber exhalation valve, while a third soldier wearing a steel helmet stands behind them."
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "1a",
+              "q_label": "Question 1(a) — Key Feature",
+              "rubric_key": "edexcel_1hi0.p1_q1_feature_2m",
+              "stem": "Describe one feature of mobile X-ray units used on the Western Front.",
+              "indicative_content": [
+                "Six mobile X-ray vans operated across the British sector, travelling close to Casualty Clearing Stations.",
+                "Lorry petrol engines powered the X-ray apparatus and darkroom tenting near the front.",
+                "Surgeons took two angled views to locate deep bullets and shrapnel fragments before surgery.",
+                "Fragile glass Crookes tubes overheated quickly and could not show scraps of woollen cloth."
+              ],
+              "wagoll_paragraphs": [
+                "One feature was six mobile X-ray vans serving British Casualty Clearing Stations. Their lorry engines powered equipment locating bullets and shrapnel before operations, though fragile glass tubes overheated fast and missed uniform cloth."
+              ]
+            },
+            {
+              "q_id": "1b",
+              "q_label": "Question 1(b) — Key Feature",
+              "rubric_key": "edexcel_1hi0.p1_q1_feature_2m",
+              "stem": "Describe one feature of trench fever on the Western Front.",
+              "indicative_content": [
+                "Relapsing five-day fever transmitted by body lice sheltering inside woollen uniform seams.",
+                "Symptoms included severe headaches, shivering chills, high fever, and aching shin pains.",
+                "Caused roughly 15% of all Allied sickness cases, keeping soldiers off active duty for weeks.",
+                "Delousing stations, bathhouses, and steam disinfestors reduced cases sharply from 1918."
+              ],
+              "wagoll_paragraphs": [
+                "One feature was a relapsing five-day illness spread by body lice living in woollen uniform seams. It caused bad headaches, chills, and shin pains until bathhouses and steam disinfestors reduced lice from 1918."
+              ]
+            },
+            {
+              "q_id": "2a",
+              "q_label": "Question 2(a) — Source Utility (Sources A & B)",
+              "rubric_key": "edexcel_1hi0.p1_q2a_utility_8m",
+              "stem": "How useful are Sources A and B for an enquiry into the effects of poison gas attacks and the methods used to protect soldiers on the Western Front? Explain your answer, using Sources A and B and your knowledge of the historical context.",
+              "indicative_content": [
+                "Source A content: stumbling men clutching throats, streaming eyes washed with bicarbonate of soda, fatal lung damage.",
+                "Source A context: first chlorine release at Second Ypres in April 1915 caught troops relying on urine-soaked pads.",
+                "Source A provenance: May 1915 private RAMC logbook is candid clinical record, yet misses later phosgene and mustard gas.",
+                "Source B content: Vickers gunners wear tucked-in flannel PH hoods with circular glass eyepieces and rubber valves.",
+                "Source B context/provenance: over 26 million Hypo and PH hoods issued, yet official staged photo hides misting and tearing."
+              ],
+              "wagoll_paragraphs": [
+                "Source A is very useful for showing the cruel effects of chlorine gas and early treatment near Ypres in May 1915. The logbook describes casualties stumbling into an Advanced Dressing Station clutching throats, gasping for air, and having blinded eyes bathed with bicarbonate of soda solution while serious lung damage killed many overnight. Own knowledge confirms Germany first unleashed chlorine gas at Second Ypres in April 1915, catching British troops completely unprepared with only urine- or soda-soaked cotton pads, oxygen cylinders, and rest. Written immediately as a private RAMC medical officer’s record rather than press propaganda, its clinical honesty makes it trustworthy, although its early date prevents it covering deadlier phosgene from December 1915 or blistering mustard gas from July 1917.",
+                "Source B is also very useful for showing improved British anti-gas protection by July 1916. Photographed near Ovillers on the Somme, two machine-gunners wear tucked-in flannel Phenate-Hexamine hoods with round glass eyepieces and a hanging rubber exhalation valve while manning their Vickers gun. Context confirms over twenty-six million chemically treated Hypo and PH hoods were issued across 1915 and 1916, keeping fatal British gas deaths under six thousand despite intense fear. Because Ernest Brooks took an official War Office photograph designed to reassure worried families back home, it hides practical weaknesses: glass lenses misted up in battle and cloth hoods tore in rain, forcing Britain to introduce the Small Box Respirator from August 1916."
+              ]
+            },
+            {
+              "q_id": "2b",
+              "q_label": "Question 2(b) — Historic Environment Follow-Up",
+              "rubric_key": "edexcel_1hi0.p1_q2b_followup_4m",
+              "stem": "How could you follow up Source B to find out more about the methods used to protect British soldiers against poison gas attacks on the Western Front? In your answer, you must give the question you would ask and the type of source you could use.",
+              "follow_up_prompts": [
+                "1. Detail in Source B that I would follow up:",
+                "2. Question I would ask:",
+                "3. What type of source I could use:",
+                "4. How this might help answer my question:"
+              ],
+              "indicative_content": [
+                "Specific Source B detail showing Vickers gunners wearing flannel PH hoods with eyepieces and valves.",
+                "Linked enquiry question comparing PH hood failure rates against the Small Box Respirator.",
+                "Specific existing record: War Office Anti-Gas Department trial reports and Fourth Army RAMC gas returns.",
+                "Clear explanation showing how testing notes and casualty rates prove protective effectiveness."
+              ],
+              "wagoll_paragraphs": [
+                "Detail: Vickers gunners wearing flannel Phenate-Hexamine hoods with circular glass eyepieces and a rubber valve.",
+                "Question: How well did the PH hood protect soldiers against fatal gas attacks compared with the Small Box Respirator introduced from August 1916?",
+                "Type of source: War Office Anti-Gas Department trial reports and Fourth Army RAMC gas-casualty returns from 1916 to 1917.",
+                "How it helps: These records compare lens misting, cloth tearing, and fatal gas rates before and after the Small Box Respirator replaced the PH hood."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Section B: Medicine in Britain, c1250–present (36 Marks incl. 4 SPaG)",
+          "questions": [
+            {
+              "q_id": "3",
+              "q_label": "Question 3 — Similarity / Difference",
+              "rubric_key": "edexcel_1hi0.p1_q3_compare_4m",
+              "stem": "Explain one way in which ideas about the cause of illness in the medieval period (c1250–c1500) were similar to ideas about the cause of illness in the Renaissance period (c1500–c1700).",
+              "indicative_content": [
+                "Shared belief: both eras blamed epidemics on miasma, foul-smelling air rising from rotting waste.",
+                "Medieval 1348 Black Death: Edward III ordered butcher waste cleared off London streets; people sniffed herbs.",
+                "Renaissance 1665 Great Plague: still lacking Germ Theory, authorities blamed foul smells from rubbish and sewers.",
+                "London's Mayor lit coal fires to purify air while plague doctors packed herbs inside beak masks."
+              ],
+              "wagoll_paragraphs": [
+                "One similarity was that both periods blamed deadly epidemics on miasma, meaning bad air rising from rotting filth. During the 1348 Black Death, King Edward III ordered London’s streets cleared of butcher waste and citizens carried sweet-smelling herbs to block poisoned fumes. Similarly, in the 1665 Great Plague, people still knew nothing of Germ Theory, so London’s Mayor ordered coal fires lit along streets to clean the air while plague doctors stuffed spices inside leather beak masks."
+              ]
+            },
+            {
+              "q_id": "4",
+              "q_label": "Question 4 — Explain Why",
+              "rubric_key": "edexcel_1hi0.p1_q4_explain_12m",
+              "stem": "Explain why there was rapid progress in the development and mass production of antibiotics and medicines in the years c1900–present.",
+              "stimulus_bullets": [
+                "Howard Florey and Ernst Chain",
+                "US Government funding and the Second World War"
+              ],
+              "indicative_content": [
+                "Alexander Fleming noticed penicillin killing bacteria in 1928 but never purified or tested it on patients.",
+                "From 1938 Oxford scientists Florey and Chain isolated pure penicillin, curing mice in 1940 and helping Albert Alexander in 1941.",
+                "US government grants funded twenty-one firms building deep-fermentation tanks during the Second World War.",
+                "Output hit 2.3 million doses ready for D-Day Allied troops in June 1944.",
+                "Third aspect: earlier chemical magic bullets — Ehrlich's Salvarsan 606 in 1909 and Domagk's Prontosil in 1932.",
+                "1943 Peoria lab found a stronger melon mould multiplying yields sharply for safe mass production."
+              ],
+              "wagoll_paragraphs": [
+                "One reason for rapid progress in antibiotics and medicines after c1900 was the laboratory teamwork of Howard Florey and Ernst Chain at Oxford University. Although Alexander Fleming spotted penicillin mould killing bacteria in 1928, he lacked resources to purify it or test it safely on living patients. Starting in 1938, Florey and Chain isolated the active chemical, cured infected mice in May 1940, and treated policeman Albert Alexander in 1941. Even though supplies ran short before he recovered completely, they proved penicillin killed deadly bacteria inside the human body. Therefore, their work caused rapid progress by turning a lucky discovery into a working medicine.",
+                "A second reason was massive US Government funding during the Second World War. Bombed British factories focused on making explosives and weapons, so Florey travelled to America in July 1941 seeking industrial backing. Eager to save Allied troops from wound sepsis and gas gangrene, Washington gave huge grants to major drug companies to build deep-fermentation tanks. Output surged from tiny lab flasks to 2.3 million doses ready for D-Day in June 1944. Consequently, wartime funding caused rapid progress by turning penicillin into a mass-produced drug within three years.",
+                "A third reason was earlier magic bullet research paired with better mould strains. Paul Ehrlich’s Salvarsan 606 in 1909 and Gerhard Domagk’s Prontosil in 1932 proved chemicals could hunt specific germs safely inside the body. Then, in 1943, researchers in Peoria, Illinois found a stronger penicillin mould growing on a rotting melon, raising yields far above Fleming’s original sample. As a result, earlier science and stronger strains helped deliver cheap, reliable antibiotics across modern medicine."
+              ]
+            },
+            {
+              "q_id": "5",
+              "q_label": "Question 5 (EITHER) — Evaluative Essay (+4 SPaG)",
+              "rubric_key": "edexcel_1hi0.p1_q56_agree_16m_spag",
+              "stem": "'Edward Jenner's discovery of the smallpox vaccination was the most significant turning point in the prevention of disease in the period c1700–c1900.' How far do you agree? Explain your answer.",
+              "stimulus_bullets": [
+                "inoculation",
+                "the 1875 Public Health Act"
+              ],
+              "indicative_content": [
+                "Inoculation from Turkey used live smallpox pus, sometimes killing healthy patients and spreading outbreaks.",
+                "Jenner's 1796 cowpox vaccine safely protected young James Phipps without risking full smallpox.",
+                "Missing science slowed acceptance: Pasteur published Germ Theory in 1861; doctors feared losing inoculation income.",
+                "Cartoons mocked cow-headed patients until compulsory laws passed in 1853 and strict fines began in 1872.",
+                "Third aspect: 1875 Public Health Act ended laissez-faire government after Snow's 1854 cholera link and Bazalgette's sewers.",
+                "Forced councils to provide clean water, sewers, street cleaning, and Medical Officers of Health nationwide."
+              ],
+              "wagoll_paragraphs": [
+                "I partly agree that Edward Jenner’s smallpox vaccination was the most significant turning point in preventing disease between c1700 and c1900. Jenner invented a safe scientific method that eventually wiped out smallpox, yet public fear held it back for decades while the 1875 Public Health Act prevented far more deaths across crowded towns by tackling dirty water and sewage nationwide.",
+                "On the one hand, Jenner’s 1796 vaccine marked a huge leap beyond risky inoculation. Introduced from Turkey in the early eighteenth century, inoculation scratched live smallpox pus into healthy patients, sometimes causing fatal illness and starting fresh epidemics. When Jenner injected mild cowpox into young James Phipps and showed he resisted smallpox, he proved immunity could be achieved safely without spreading infection. For the first time, medicine had a reliable way to stop a feared killer.",
+                "However, missing scientific proof and fierce opposition sharply slowed Jenner’s immediate impact. Because Louis Pasteur did not publish Germ Theory until 1861, Jenner could not explain why cowpox stopped smallpox. The Royal Society rejected his paper, satirical cartoons showed vaccinated people sprouting cow heads, and doctors profiting from inoculation resisted him strongly. Only when Parliament made vaccination compulsory in 1853 and enforced strict fines from 1872 did national smallpox deaths drop sharply.",
+                "On the other hand, the 1875 Public Health Act created a wider turning point because the British government finally dropped its laissez-faire attitude. Building on John Snow’s 1854 discovery linking Soho cholera to polluted water and Joseph Bazalgette’s London sewer system, the 1875 Act forced every local council to supply clean drinking water, working sewers, rubbish collection, and a Medical Officer of Health. That slashed deaths from cholera, typhoid, and tuberculosis far beyond what one vaccine achieved alone.",
+                "Overall, judging by how quickly and widely ordinary lives were protected across Britain before 1900, the 1875 Public Health Act had the bigger impact. Jenner’s vaccination pioneered safe immunity against one major killer, yet Pasteur’s Germ Theory and strong government health laws delivered the widest prevention of disease across the era."
+              ]
+            },
+            {
+              "q_id": "6",
+              "q_label": "Question 6 (OR) — Evaluative Essay (+4 SPaG)",
+              "rubric_key": "edexcel_1hi0.p1_q56_agree_16m_spag",
+              "stem": "'The discovery of the structure of DNA (1953) was the most significant breakthrough in understanding the causes of illness in the period c1900–present.' How far do you agree? Explain your answer.",
+              "stimulus_bullets": [
+                "James Watson and Francis Crick",
+                "lifestyle factors (e.g. smoking and lung cancer)"
+              ],
+              "indicative_content": [
+                "1953 Cambridge double-helix model by Watson and Crick used Franklin and Wilkins's X-ray Photograph 51.",
+                "Explained inherited illnesses Germ Theory missed; 2003 Human Genome Project mapped faulty genes like cystic fibrosis.",
+                "Lifestyle links: Doll and Hill tracked 40,000 British doctors in 1950 and 1954 proving smoking caused lung cancer.",
+                "Diet, alcohol, and pollution research drove the 1956 Clean Air Act and 2007 indoor smoking ban.",
+                "Third aspect: diagnostic tools — 1930s electron microscopes, blood tests, endoscopes, 1972 CT scanners, and MRI scans.",
+                "Criteria verdict weighing inherited-disease discovery against mass chronic killers and scanning tools."
+              ],
+              "wagoll_paragraphs": [
+                "I partly agree that discovering the structure of DNA in 1953 was the most significant breakthrough in understanding causes of illness since c1900. DNA unlocked genetic medicine for the first time, yet lifestyle studies explained everyday killers affecting far more Britons, and modern scanning machines let doctors spot illness much earlier.",
+                "On the one hand, DNA transformed knowledge of inherited disease that Germ Theory could never explain. In 1953, James Watson and Francis Crick mapped the double-helix model in Cambridge using Rosalind Franklin and Maurice Wilkins’s X-ray image, Photograph 51. That revealed the chemical code passed from parents to children inside every cell. Completed in 2003, the Human Genome Project mapped every human gene, allowing scientists to link faulty genes directly to cystic fibrosis, sickle-cell anaemia, Huntington’s disease, and raised breast cancer risks.",
+                "On the other hand, lifestyle research explained far bigger modern killers across postwar Britain. Once vaccines and antibiotics controlled many infectious diseases after 1945, heart disease and cancer became leading causes of death. In 1950 and 1954, Richard Doll and Austin Bradford Hill proved statistically that smoking caused lung cancer by tracking forty thousand British doctors. Further studies tied heavy drinking, fatty diets, and urban coal smoke to illness, sparking the 1956 Clean Air Act and 2007 public smoking ban that saved millions of lives quickly.",
+                "A third key factor was modern technology enabling scientists and doctors to spot hidden causes clearly. Electron microscopes from the 1930s exposed viruses far too tiny for ordinary lenses, while X-ray equipment made Photograph 51 possible. Later, reliable blood tests, endoscopes, CT scanners from 1972, and MRI machines let doctors detect tumours, strokes, and blocked arteries inside living patients without risky open operations.",
+                "Overall, judging by long-term scientific depth, DNA stands out as the biggest breakthrough for explaining inherited illness. Judging by how many British lives were actually protected between c1900 and today, however, lifestyle research into smoking, diet, and pollution mattered just as much alongside DNA and advanced scanning technology."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mock_b_2026_predict",
+      "wave": "1b",
+      "title": "Predicted Mock Paper B: Trench Wound Care, Medieval Hospitals, Renaissance Stagnation & NHS",
+      "paper_html": "public/units/edexcel_medicine/mock_b_2026_predict.html",
+      "ms_html": "public/units/edexcel_medicine/mock_b_2026_predict_mark_scheme.html",
+      "pdf_path": "public/pdfs/mocks/edexcel_medicine/mock_b_2026_predict_mark_scheme.pdf",
+      "total_marks": 52,
+      "spag_marks": 4,
+      "time_label": "1 hour 20 minutes",
+      "marking_overview": "Total is 52 marks (48 content + 4 SPaG on Q5 or Q6). Section A covers The British sector of the Western Front, 1914–18: injuries, treatment and the trenches (16 marks). Section B covers Medicine in Britain, c1250–present (36 marks). Mark Q1(a) and Q1(b) independently. Do not compare Sources A and B in Q2(a).",
+      "sections": [
+        {
+          "heading": "Section A: The British sector of the Western Front, 1914–18 (16 Marks)",
+          "sources_reference": [
+            {
+              "label": "Source A",
+              "provenance": "Private diary entry from an RAMC surgeon at a Casualty Clearing Station (CCS) near the Somme, August 1916.",
+              "excerpt": "“Gas gangrene is claiming too many of our men with deep shrapnel wounds. Today we fully implemented the Carrel-Dakin method of chemical wound irrigation. By inserting rubber tubes directly into the deep tissue, we can flush the wound continuously with a sterilised salt solution. It is labour-intensive and requires the solution to be mixed fresh, but the reduction in severe infections and subsequent amputations is already noticeable.”"
+            },
+            {
+              "label": "Source B",
+              "provenance": "Official British Army medical directive issued to RAMC units in late 1915.",
+              "excerpt": "“URGENT: PREVENTATIVE MEASURES FOR TETANUS. It is strictly ordered that all stretcher bearers and medical personnel at Regimental Aid Posts must ensure the immediate administration of anti-tetanus serum to any casualty presenting with shrapnel or gunshot wounds. The high concentration of manure in the French soil has led to unacceptable mortality rates from tetanus infection. Immediate injection is mandatory before evacuation down the line.”"
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "1a",
+              "q_label": "Question 1(a) — Key Feature",
+              "rubric_key": "edexcel_1hi0.p1_q1_feature_2m",
+              "stem": "Describe one feature of the Thomas splint used on the Western Front.",
+              "indicative_content": [
+                "Used a padded iron ring and long side bars to pull broken thigh bones straight.",
+                "Kept femur fractures still during rough ambulance journeys across muddy shell-torn tracks.",
+                "Prevented severed bones tearing blood vessels and lowered shock and infection.",
+                "Cut deaths from broken thigh bones from roughly 80% in 1914 to under 20% by 1917."
+              ],
+              "wagoll_paragraphs": [
+                "One feature was a padded iron ring and metal bars keeping broken thigh bones still during transport. This limited bleeding and infection, cutting deaths from 80 per cent in 1914 to under 20 per cent by 1917."
+              ]
+            },
+            {
+              "q_id": "1b",
+              "q_label": "Question 1(b) — Key Feature",
+              "rubric_key": "edexcel_1hi0.p1_q1_feature_2m",
+              "stem": "Describe one feature of communication trenches on the Western Front.",
+              "indicative_content": [
+                "Linked frontline firing trenches rearward to support lines and Regimental Aid Posts.",
+                "Dug in sharp zig-zags to stop enemy fire shooting straight down long sections.",
+                "Often narrow, crowded, and flooded with deep mud during wet Flanders and Somme winters.",
+                "Slowed stretcher bearers awkwardly carrying seriously wounded soldiers back from the firing line."
+              ],
+              "wagoll_paragraphs": [
+                "One feature was linking frontline firing trenches back to support lines and Regimental Aid Posts. Dug in zig-zags against enemy fire, their narrow muddy bends often slowed stretcher bearers carrying wounded soldiers."
+              ]
+            },
+            {
+              "q_id": "2a",
+              "q_label": "Question 2(a) — Source Utility (Sources A & B)",
+              "rubric_key": "edexcel_1hi0.p1_q2a_utility_8m",
+              "stem": "How useful are Sources A and B for an enquiry into the prevention and surgical management of deep wound infections on the Western Front? Explain your answer, using Sources A and B and your knowledge of the historical context.",
+              "indicative_content": [
+                "Source A content: rubber tubes flushed deep shrapnel wounds continuously with fresh sterilised Carrel-Dakin solution.",
+                "Source A context: French manure carried gas gangrene germs; dead flesh needed cutting out before deep flushing.",
+                "Source A provenance: private Somme CCS diary gives candid note on both successes and heavy daily workload.",
+                "Source B content: mandatory anti-tetanus serum injections at Regimental Aid Posts before rearward evacuation.",
+                "Source B context/provenance: serum cut tetanus near zero by 1915–16, though directive hides early 1914 shortages."
+              ],
+              "wagoll_paragraphs": [
+                "Source A is very useful for showing how Casualty Clearing Station surgeons fought gas gangrene during the Somme in August 1916. The surgeon explains pushing rubber tubes straight into deep shrapnel wounds to wash out tissue with freshly mixed Carrel-Dakin salt solution, cutting severe infections and amputations noticeably. Own knowledge confirms northern French farmland was rich in manure containing deadly anaerobic bacteria that simple surface carbolic acid could not reach, forcing doctors to cut away dead flesh and uniform cloth before irrigating deep tissue continuously. Because this was a private diary rather than a glowing official report, it candidly balances real surgical success against the heavy labour needed to prepare fresh liquid every day.",
+                "Source B is also very useful for showing how the British Army organised prevention against tetanus by late 1915. The directive commands stretcher bearers and staff at Regimental Aid Posts to inject anti-tetanus serum into every shrapnel or gunshot casualty before moving them rearward, citing high deaths linked to manured French soil. Context confirms tetanus killed many soldiers during autumn 1914 fighting along the Marne and First Ypres before routine serum drove deaths close to zero by 1915 and 1916, unlike gas gangrene which lacked a cure or vaccine. As an official War Office order, it proves army policy reliably, though strict commands alone cannot show the supply shortages of early 1914."
+              ]
+            },
+            {
+              "q_id": "2b",
+              "q_label": "Question 2(b) — Historic Environment Follow-Up",
+              "rubric_key": "edexcel_1hi0.p1_q2b_followup_4m",
+              "stem": "How could you follow up Source B to find out more about the prevention of deep wound infections on the Western Front? In your answer, you must give the question you would ask and the type of source you could use.",
+              "follow_up_prompts": [
+                "1. Detail in Source B that I would follow up:",
+                "2. Question I would ask:",
+                "3. What type of source I could use:",
+                "4. How this might help answer my question:"
+              ],
+              "indicative_content": [
+                "Direct Source B detail on mandatory anti-tetanus serum injections at Regimental Aid Posts.",
+                "Linked enquiry question measuring how sharply tetanus deaths dropped from 1914 to 1916.",
+                "Specific existing record: War Office RAMC monthly sickness returns for 1914–16 or Official History tables.",
+                "Clear explanation showing how comparing cases per 1,000 wounded proves injection effectiveness."
+              ],
+              "wagoll_paragraphs": [
+                "Detail: Immediate anti-tetanus serum injections ordered for every shrapnel or gunshot casualty at Regimental Aid Posts.",
+                "Question: How sharply did tetanus death rates fall between 1914 and 1916 once routine serum injections became mandatory?",
+                "Type of source: War Office RAMC monthly sickness returns for 1914 to 1916 and Official History of the War medical casualty tables.",
+                "How it helps: Comparing tetanus cases and deaths per thousand wounded men in late 1914 against 1915 and 1916 tests directly how well army injections worked."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Section B: Medicine in Britain, c1250–present (36 Marks incl. 4 SPaG)",
+          "questions": [
+            {
+              "q_id": "3",
+              "q_label": "Question 3 — Similarity / Difference",
+              "rubric_key": "edexcel_1hi0.p1_q3_compare_4m",
+              "stem": "Explain one way in which care in hospitals in the medieval period (c1250–c1500) was different from care in hospitals in the eighteenth and nineteenth centuries (c1700–c1900).",
+              "indicative_content": [
+                "Core difference: spiritual care and rest without doctors vs clinical treatment aiming to cure patients.",
+                "Medieval c1250–c1500: Church-run hospitals like St Bartholomew's offered warm food, sheets, and prayers for the soul.",
+                "Infectious or dying patients were regularly turned away because doctors rarely visited medieval wards.",
+                "Eighteenth and nineteenth centuries: trained doctors and nurses ran cleaner pavilion wards aiming at recovery.",
+                "Florence Nightingale's 1860 school at St Thomas's and Joseph Lister's 1865 carbolic antiseptics cut deaths."
+              ],
+              "wagoll_paragraphs": [
+                "One difference was that medieval hospitals offered spiritual care and rest rather than cures, whereas nineteenth-century hospitals actively treated sick patients. Between c1250 and c1500, Church-run hospitals such as St Bartholomew’s gave poor patients warm broth, clean bedding, and prayers for the soul, rarely calling in doctors. By contrast, by the late 1800s hospitals employed trained surgeons and nurses shaped by Florence Nightingale’s 1860 school at St Thomas’s and Joseph Lister’s 1865 carbolic antiseptics to cure patients safely."
+              ]
+            },
+            {
+              "q_id": "4",
+              "q_label": "Question 4 — Explain Why",
+              "rubric_key": "edexcel_1hi0.p1_q4_explain_12m",
+              "stem": "Explain why medical treatments and daily bedside care remained largely stagnant during the Renaissance period (c1500–c1700), despite new scientific and anatomical discoveries.",
+              "stimulus_bullets": [
+                "William Harvey’s circulation of the blood",
+                "the continuing influence of the Theory of the Four Humours"
+              ],
+              "indicative_content": [
+                "Harvey proved in 1628 the heart pumped blood one way, correcting Galen's liver theory.",
+                "Doctors lacked powerful microscopes, germ knowledge, and safe blood-group transfusions to turn theory into cures.",
+                "Theory of the Four Humours still dominated diagnosis because no working replacement existed yet.",
+                "Even in 1685 royal physicians bled, purged, and blistered dying King Charles II following Galen.",
+                "Third aspect: conservative Royal College of Physicians punished doctors challenging classical teaching.",
+                "Ordinary families could not afford physicians, relying on apothecaries, barber-surgeons, and family herbs."
+              ],
+              "wagoll_paragraphs": [
+                "One reason Renaissance treatments remained stagnant was that major anatomical discoveries could not yet help sick patients in bed. In 1628, William Harvey proved the heart acted as a pump pushing blood around the body in one direction, disproving Galen’s old idea that the liver kept making fresh blood from food. Yet doctors still lacked strong microscopes, knew nothing about germs causing disease, and could not safely transfuse blood without matching blood groups. Therefore, Harvey improved anatomy books and university teaching while leaving everyday bedside treatments stagnant across c1500–c1700.",
+                "A second reason was the continuing grip of the Theory of the Four Humours. With no better proven explanation for sickness, physicians kept blaming fevers on unbalanced blood, phlegm, yellow bile, and black bile, treating them using the Theory of Opposites. Even as late as 1685, royal doctors treated dying King Charles II with heavy bleeding, purging, and painful blistering straight out of ancient teaching. Consequently, clinging to familiar classical ideas kept daily medical care stagnant across the entire Renaissance.",
+                "A third reason was conservative licensing bodies and how ordinary people bought everyday care. The Royal College of Physicians in London defended classical books fiercely and punished members who dared reject Galen’s authority. Meanwhile, most working families could never pay university-trained physicians, relying instead on cheap herbal mixes from apothecaries, barber-surgeons pulling teeth or bleeding veins, and mothers passing down traditional recipes at home. Because ordinary healers worked completely apart from university researchers such as Andreas Vesalius and William Harvey, bedside care stayed largely stagnant between c1500 and c1700."
+              ]
+            },
+            {
+              "q_id": "5",
+              "q_label": "Question 5 (EITHER) — Evaluative Essay (+4 SPaG)",
+              "rubric_key": "edexcel_1hi0.p1_q56_agree_16m_spag",
+              "stem": "'The main reason why medical care and treatment was ineffective during the medieval period (c1250–c1500) was because medical knowledge was based on Galen's ideas.' How far do you agree? Explain your answer.",
+              "stimulus_bullets": [
+                "the Theory of Opposites",
+                "charity hospitals"
+              ],
+              "indicative_content": [
+                "Galen's Theory of Opposites ordered bleeding, purging, and hot-cold cures weakening already sick patients.",
+                "Roman bans left Galen dissecting pigs and apes, creating lasting mistakes about human anatomy.",
+                "Catholic Church ran universities and libraries, copying Galen because his ideas matched Christian creation.",
+                "Church restricted dissection and jailed critics like Roger Bacon around 1277 for urging practical tests.",
+                "Third aspect: over 1,100 charity hospitals gave care not cure, turning away infectious or dying cases.",
+                "Lack of microscopes, germs, anaesthetics, or antiseptics trapped all healers in guesswork."
+              ],
+              "wagoll_paragraphs": [
+                "I partly agree that following Galen’s ideas was the main reason medieval care stayed ineffective between c1250 and c1500. His flawed theories led directly to harmful treatments like heavy bloodletting and purging, yet Catholic Church control froze his books inside universities, charity hospitals prioritised prayer over cures, and missing scientific tools blocked better explanations.",
+                "On the one hand, basing treatment on Galen harmed patients every day. Teaching the Theory of Opposites, Galen claimed excess cold phlegm needed hot pepper while fevers needed bleeding or purging to restore balance. Because Roman law had banned human dissection, Galen dissected pigs and apes, wrongly claiming human jaws held two bones. Medieval doctors faithfully drained blood with leeches and fleams or gave harsh vomiting emetics, dangerously weakening frail patients instead of treating real infections.",
+                "However, the Catholic Church kept Galen’s mistakes alive for centuries. Monks copied his texts inside monastic scriptoria because Galen wrote the body showed purposeful design fitting Christian belief in one God. The Church ran Oxford and Cambridge universities, imprisoned friar Roger Bacon around 1277 for urging practical experiments, and tightly restricted dissections so professors read Galen aloud rather than testing bodies. Any difference spotted inside a corpse was blamed on a deformed criminal rather than Galen’s book.",
+                "Furthermore, England’s roughly eleven hundred charity hospitals focused on care rather than cure, while missing technology blocked progress. Run by monks and nuns, places like St Bartholomew’s offered warmth, broth, clean linen, and prayers for the soul while turning away infectious plague or leprosy cases. Above all, lacking microscopes, doctors could never see bacteria causing the 1348 Black Death, leaving towns blaming God’s anger or miasma while surgeons lacked anaesthetics or antiseptics.",
+                "Overall, judging by what hurt sick patients directly at the bedside, Galen’s mistaken ideas played a major role. Looking deeper at why medieval medicine could not improve across c1250–c1500, however, strict Church control over learning and the complete absence of microscopes and germ theory were the bigger reasons care remained ineffective."
+              ]
+            },
+            {
+              "q_id": "6",
+              "q_label": "Question 6 (OR) — Evaluative Essay (+4 SPaG)",
+              "rubric_key": "edexcel_1hi0.p1_q56_agree_16m_spag",
+              "stem": "'The creation of the NHS in 1948 was the most significant development in care and treatment in the period c1900–present.' How far do you agree? Explain your answer.",
+              "stimulus_bullets": [
+                "high-tech surgery in hospitals",
+                "magic bullets and antibiotics"
+              ],
+              "indicative_content": [
+                "Aneurin Bevan launched the NHS on 5 July 1948, unifying over 2,600 hospitals free at the point of use.",
+                "Unlike the 1911 National Insurance Act, the NHS covered women, children, and elderly citizens equally.",
+                "Magic bullets and antibiotics: Salvarsan 606 in 1909, Prontosil in 1932, and mass-produced penicillin from 1944.",
+                "Antibiotics cut deaths from sepsis, pneumonia, and tuberculosis worldwide, though resistance now poses threats.",
+                "Third aspect: Landsteiner's 1901 blood groups, blood banks, 1954 kidney and 1967 heart transplants, hip replacements.",
+                "Keyhole, laser, and robotic surgery shortened stays and turned fatal organ failure treatable."
+              ],
+              "wagoll_paragraphs": [
+                "I partly agree that launching the NHS in 1948 was the most significant development in care and treatment since c1900. It gave every British citizen equal care without fear of medical bills, yet magic bullets, antibiotics, and high-tech hospital surgery created the actual cures that saved millions of lives worldwide.",
+                "In support of the statement, Aneurin Bevan’s NHS transformed everyday access to care on 5 July 1948. Earlier, Lloyd George’s 1911 National Insurance Act helped low-paid workers only, leaving millions of women, children, and older people unable to afford doctors. Funded through general taxes, the NHS united over twenty-six hundred hospitals, GPs, dentists, opticians, and maternity clinics free at the point of use. Issuing over eight million pairs of glasses in its early years, the service opened proper care to ordinary working families and pushed life expectancy steadily higher.",
+                "On the other hand, magic bullets and antibiotics transformed treatment itself far beyond hospital funding. Paul Ehrlich’s Salvarsan 606 in 1909 and Gerhard Domagk’s Prontosil in 1932 showed chemicals could kill specific germs inside the body safely. Then Howard Florey and Ernst Chain purified Alexander Fleming’s penicillin mould, scaled up by American factories in 1944. Penicillin and newer antibiotics slashed deaths from sepsis, pneumonia, and tuberculosis globally, inside and outside the NHS, even though modern drug resistance creates fresh danger today.",
+                "A third major development was high-tech hospital surgery saving once-hopeless patients. Built upon Karl Landsteiner’s 1901 blood groups, refrigerated blood banks, and safer anaesthetics, surgeons performed kidney transplants from 1954, hip replacements from 1962, and Christiaan Barnard’s first heart transplant in 1967. Later keyhole surgery, lasers, and robotic tools cut shock, infection, and recovery time sharply, turning failing organs and worn joints into treatable conditions.",
+                "Overall, judging by who could finally reach healthcare across Britain, creating the NHS in 1948 transformed everyday care more dramatically than any other reform. Judging by the power to actually cure deadly disease and repair failing bodies, however, antibiotics and high-tech hospital surgery mattered just as much alongside it."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mock_c_2026_predict",
+      "wave": "1b",
+      "title": "Predicted Mock Paper C: Cambrai Blood Depot, Black Death vs 1665, Public Health & Germ Theory",
+      "paper_html": "public/units/edexcel_medicine/mock_c_2026_predict.html",
+      "ms_html": "public/units/edexcel_medicine/mock_c_2026_predict_mark_scheme.html",
+      "pdf_path": "public/pdfs/mocks/edexcel_medicine/mock_c_2026_predict_mark_scheme.pdf",
+      "total_marks": 52,
+      "spag_marks": 4,
+      "time_label": "1 hour 20 minutes",
+      "marking_overview": "Total is 52 marks (48 content + 4 SPaG on Q5 or Q6). Section A covers The British sector of the Western Front, 1914–18: injuries, treatment and the trenches (16 marks). Section B covers Medicine in Britain, c1250–present (36 marks). Do not compare Sources A and B in Q2(a).",
+      "sections": [
+        {
+          "heading": "Section A: The British sector of the Western Front, 1914–18 (16 Marks)",
+          "sources_reference": [
+            {
+              "label": "Source A",
+              "provenance": "Clinical report by Captain Oswald Hope Robertson (US Army Medical Officer attached to British Third Army RAMC), published in the British Medical Journal, June 1918, on the November 1917 Battle of Cambrai.",
+              "excerpt": "“To prepare for the anticipated casualties before the Cambrai offensive, we established a forward blood depot at Casualty Clearing Station No. 48. Twenty-two units of universal Group O blood were collected in advance into sterilised glass bottles containing sodium citrate and dextrose (glucose) solution, packed in insulated wooden ammunition cases with ice and sawdust for up to twenty-six days. During the heavy fighting, we transfused twenty severely wounded British soldiers suffering from extreme haemorrhagic shock who had been judged too weak to survive surgery; eleven made a complete recovery.”"
+            },
+            {
+              "label": "Source B",
+              "provenance": "Official First World War medical equipment photograph (National Museum of Health and Medicine / Otis Historical Archives), 1917–1918.",
+              "image_src": "../../images/med_stage_peyton_rous_blood_storage.jpg",
+              "excerpt": "Graduated glass transfusion bottle marked \"500 C.C. BLOOD\" and \"150 C.C. CITRATE\" with a cork stopper and curved glass tubes, displayed beside an open wooden case of transfusion needles, spare glass connecting tubes mounted on a wooden board, and a compartmentalised wooden \"TRANSFUSION SET\" field carrying chest."
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "1a",
+              "q_label": "Question 1(a) — Key Feature",
+              "rubric_key": "edexcel_1hi0.p1_q1_feature_2m",
+              "stem": "Describe one feature of the work of the RAMC and nurses on the Western Front.",
+              "indicative_content": [
+                "Trained QAIMNS nurses and VAD volunteers staffed Casualty Clearing Stations, base hospitals, and ambulance trains.",
+                "Nurses assisted surgeons, changed dirty wound dressings, checked shock, and kept wards spotless.",
+                "RAMC medical officers sorted casualties by urgency using triage along the evacuation chain.",
+                "Both groups worked exhausting shifts close to shelling during major Western Front offensives."
+              ],
+              "wagoll_paragraphs": [
+                "One feature was trained QAIMNS nurses and VAD volunteers staffing Casualty Clearing Stations, base hospitals, and ambulance trains. They assisted surgery, changed wound dressings, monitored severe shock, and kept hospital wards clean."
+              ]
+            },
+            {
+              "q_id": "1b",
+              "q_label": "Question 1(b) — Key Feature",
+              "rubric_key": "edexcel_1hi0.p1_q1_feature_2m",
+              "stem": "Describe one feature of an aid post on the Western Front.",
+              "indicative_content": [
+                "Regimental Aid Posts sat about 200 yards behind the frontline inside dugouts or ruined cellars.",
+                "Run by a single RAMC medical officer helped by stretcher bearers near communication trenches.",
+                "Offered quick first aid, bandages, morphine, and anti-tetanus injections before rearward evacuation.",
+                "Too cramped and close to enemy shells for complex operations, sending severe cases back."
+              ],
+              "wagoll_paragraphs": [
+                "One feature was siting Regimental Aid Posts roughly 200 yards behind the frontline inside dugouts or cellars. One officer and stretcher bearers gave first aid, morphine, and anti-tetanus shots before sending severe cases back."
+              ]
+            },
+            {
+              "q_id": "2a",
+              "q_label": "Question 2(a) — Source Utility (Sources A & B)",
+              "rubric_key": "edexcel_1hi0.p1_q2a_utility_8m",
+              "stem": "How useful are Sources A and B for an enquiry into the development of techniques for blood transfusion and frontline storage? Explain your answer, using Sources A and B and your knowledge of the historical context.",
+              "indicative_content": [
+                "Source A content: 22 units of universal Group O blood stored in citrate-glucose ice boxes saved 11 of 20 shocked soldiers.",
+                "Source A context: clotting once demanded live donors beside beds, failing during busy CCS battle surges.",
+                "Source A provenance: June 1918 BMJ clinical report shares real data, though 20 cases cannot prove army-wide spread.",
+                "Source B content: bottle marked 500 c.c. blood and 150 c.c. citrate, needle case, spare glass tubes, and wooden chest.",
+                "Source B context/provenance: reflects Lewisohn's 1915 citrate and Rous-Turner's 1916 glucose, though still photo hides ice shortages."
+              ],
+              "wagoll_paragraphs": [
+                "Source A is very useful for showing how stored blood transfusions worked in battle during November 1917. Captain Oswald Robertson reports setting up a forward blood depot at Casualty Clearing Station No. 48 before Cambrai, storing twenty-two units of universal Group O blood in sodium citrate and glucose inside ice-packed boxes for up to twenty-six days, saving eleven of twenty badly shocked soldiers. Own knowledge confirms rapid clotting earlier forced doctors to link live donors directly beside dying patients, which broke down during heavy battle rushes. Published in the British Medical Journal in June 1918 to teach other medical officers, its clinical figures are trustworthy, though twenty patients at one station cannot prove how widely depots operated across the whole army.",
+                "Source B is also very useful because it displays the practical frontline equipment built for safe storage and transport. The photograph shows a graduated glass bottle marked for 500 c.c. of blood and 150 c.c. of citrate fitted with curved glass tubes in a cork stopper, beside a boxed needle set, spare glass tubes, and a wooden carrying chest. Context links this directly to Richard Lewisohn’s 1915 citrate anti-clotting discovery and Francis Rous and Joseph Turner’s 1916 glucose mixture, letting portable kits supply shock wards. As an official medical kit photograph, it proves exact design reliably, though a clean studio shot cannot show the danger if stored blood warmed up when ice ran short during heavy shelling."
+              ]
+            },
+            {
+              "q_id": "2b",
+              "q_label": "Question 2(b) — Historic Environment Follow-Up",
+              "rubric_key": "edexcel_1hi0.p1_q2b_followup_4m",
+              "stem": "How could you follow up Source A to find out more about the effectiveness of stored blood transfusions on the Western Front? In your answer, you must give the question you would ask and the type of source you could use.",
+              "follow_up_prompts": [
+                "1. Detail in Source A that I would follow up:",
+                "2. Question I would ask:",
+                "3. What type of source I could use:",
+                "4. How this might help answer my question:"
+              ],
+              "indicative_content": [
+                "Valid Source A detail quoting 20 severely wounded soldiers transfused with 11 making full recovery.",
+                "Linked enquiry question checking how widely depots spread and whether survival rates rose in 1918.",
+                "Specific existing record: resuscitation ward logs and War Diaries from Third and Fourth Army CCSs in 1918.",
+                "Clear explanation showing how comparing shock survival across stations tests Robertson's small sample."
+              ],
+              "wagoll_paragraphs": [
+                "Detail: Twenty severely wounded British soldiers received stored blood and eleven made a complete recovery.",
+                "Question: How widely were stored blood depots adopted across British Casualty Clearing Stations in 1918, and did overall shock survival rates rise?",
+                "Type of source: Resuscitation ward logs and War Diaries from Third and Fourth Army Casualty Clearing Stations during 1918.",
+                "How it helps: Comparing survival rates across stations with and without blood depots tests whether Robertson’s Cambrai success worked army-wide."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Section B: Medicine in Britain, c1250–present (36 Marks incl. 4 SPaG)",
+          "questions": [
+            {
+              "q_id": "3",
+              "q_label": "Question 3 — Similarity / Difference",
+              "rubric_key": "edexcel_1hi0.p1_q3_compare_4m",
+              "stem": "Explain one way in which methods used to prevent the spread of the Black Death (1348) were similar to methods used to prevent the spread of the Great Plague in London (1665).",
+              "indicative_content": [
+                "Shared method: both outbreaks paired public religious prayer and fasting with street-cleaning orders.",
+                "1348 Black Death: bishops led prayer processions while Edward III ordered filth cleared from London streets.",
+                "1665 Great Plague: Charles II called national fast days to ask God to lift the epidemic.",
+                "London's Mayor paid rakers to remove rubbish and burned coal fires in streets to clear miasma."
+              ],
+              "wagoll_paragraphs": [
+                "One similarity was combining public prayer with street cleaning to try stopping infection. During the 1348 Black Death, bishops ordered fasting and prayer processions to calm God’s anger while King Edward III commanded Londoners to clear rotting waste from streets and waterways. Similarly, in the 1665 Great Plague, King Charles II declared national days of fasting and prayer while London’s Mayor paid rakers to haul away rubbish and lit coal fires to clean bad air."
+              ]
+            },
+            {
+              "q_id": "4",
+              "q_label": "Question 4 — Explain Why",
+              "rubric_key": "edexcel_1hi0.p1_q4_explain_12m",
+              "stem": "Explain why there was rapid progress in public health and the prevention of disease in the modern period (c1900–present).",
+              "stimulus_bullets": [
+                "government lifestyle campaigns",
+                "mass vaccination programmes"
+              ],
+              "indicative_content": [
+                "Free wartime diphtheria vaccine cut yearly deaths from roughly 3,000 down toward zero.",
+                "Under the NHS, mass vaccines followed: polio 1956, tetanus 1961, measles 1968, and MMR 1988.",
+                "Lifestyle proof ended laissez-faire: Clean Air Acts of 1956 and 1968 followed the 1952 Great Smog.",
+                "Tobacco taxes, warning labels, advert bans, and the 2007 indoor smoking ban prevented cancer and heart disease.",
+                "Third aspect: 1930s electron microscopes and lab cell cultures let scientists grow safe viral vaccines.",
+                "Produced Jonas Salk's 1955 polio vaccine and modern HPV jabs against cervical cancer."
+              ],
+              "wagoll_paragraphs": [
+                "One reason for rapid progress in preventing disease since c1900 was free national mass vaccination programmes. During the Second World War, fearing crowded air-raid shelters would spread deadly infection rapidly, ministers launched a free diphtheria campaign cutting annual deaths from roughly three thousand out of fifty thousand cases down near zero. Once the NHS opened in 1948, Britain added polio vaccination in 1956, tetanus in 1961, measles in 1968, and MMR in 1988. Therefore, state-funded vaccination caused rapid progress by wiping out deadly childhood epidemics across Britain.",
+                "A second reason was government lifestyle campaigns and firm public health laws. Scientific proof linking smoking, fatty diets, and coal smoke to cancer and heart disease ended old laissez-faire attitudes completely. After the 1952 Great Smog killed thousands of Londoners, Parliament passed the 1956 and 1968 Clean Air Acts restricting urban coal smoke heavily. Later governments raised tobacco tax, printed packet warnings, banned cigarette adverts, and outlawed indoor public smoking across Britain in 2007. Consequently, strong laws and health campaigns caused rapid progress in preventing modern killer diseases.",
+                "A third reason was breakthrough laboratory science studying tiny viruses clearly. Electron microscopes from the 1930s let researchers view viruses far too small for ordinary glass lenses, while modern cell cultures allowed safe mass production of viral vaccines in factories. That scientific leap produced Jonas Salk’s polio vaccine in 1955 and later the HPV vaccine protecting young women against cervical cancer. As a result, modern virus science gave governments powerful new tools, causing rapid progress in public health and disease prevention from c1900 to today."
+              ]
+            },
+            {
+              "q_id": "5",
+              "q_label": "Question 5 (EITHER) — Evaluative Essay (+4 SPaG)",
+              "rubric_key": "edexcel_1hi0.p1_q56_agree_16m_spag",
+              "stem": "'In the years c1250–c1500, the university-trained physician was the most important person providing care and treatment.' How far do you agree? Explain your answer.",
+              "stimulus_bullets": [
+                "academic medical training",
+                "traditional herbal remedies"
+              ],
+              "indicative_content": [
+                "Physicians studied Latin Galen texts seven to ten years at Oxford, Cambridge, or Paris, charging huge fees.",
+                "Rarely touched patients, reading urine charts and zodiac signs; priced out roughly 95% of medieval people.",
+                "Women in the home gave everyday food, comfort, and herbal recipes using garlic, honey, onions, and wine.",
+                "Modern tests on recipes like Bald's Leechbook show some herbal mixtures had genuine antibacterial action.",
+                "Third aspect: affordable apothecaries mixed cheap spices and herbs; barber-surgeons pulled teeth and bled veins.",
+                "Roughly 1,100 Church charity hospitals gave poor travellers warm beds, clean linen, broth, and prayer."
+              ],
+              "wagoll_paragraphs": [
+                "I strongly disagree that university-trained physicians were the most important people providing care and treatment between c1250 and c1500. Although physicians enjoyed top prestige and large fees, they were far too scarce and expensive for ordinary villagers, meaning women in the home, apothecaries, barber-surgeons, and charity hospitals delivered almost all real everyday care.",
+                "On the one hand, university-trained physicians mattered most to kings, nobles, and wealthy merchants. Studying for seven to ten years at Oxford, Cambridge, or Paris, they read Latin works by Galen and Hippocrates with almost no hands-on practice inspecting sick bodies. Physicians rarely touched patients directly, checking urine charts for colour and smell alongside zodiac signs before ordering bloodletting or expensive remedies. Because their high fees priced out roughly ninety-five per cent of England’s population, however, their reach across everyday medieval life remained very small.",
+                "On the other hand, women in the home provided the true backbone of daily healthcare across villages and towns. Mothers, wives, and local wise women passed down trusted herbal remedies made from garlic, honey, onions, and wine alongside warm meals, clean bedding, and rest. Modern tests on older English recipes like Bald’s Leechbook show some mixtures actually killed real bacteria. For almost every peasant family, home care gave the only affordable, comforting help available during illness.",
+                "Other practical healers also treated far more ordinary patients than physicians ever saw. Apothecaries mixed and sold cheap herbal remedies and spices without charging university fees, while barber-surgeons trained through practical apprenticeships pulled teeth, lanced boils, set broken limbs, and bled veins. Meanwhile, around eleven hundred Church charity hospitals run by monks and nuns offered old, poor, and travelling people clean linen, broth, shelter, and daily prayers for their souls.",
+                "Overall, judging by how many people actually received care and practical treatment across c1250–c1500, I strongly disagree with the statement. Physicians held the highest status, yet their scarce numbers, huge fees, and flawed Galenic books limited them to a tiny elite while women, apothecaries, barber-surgeons, and charity hospitals cared for almost everyone else."
+              ]
+            },
+            {
+              "q_id": "6",
+              "q_label": "Question 6 (OR) — Evaluative Essay (+4 SPaG)",
+              "rubric_key": "edexcel_1hi0.p1_q56_agree_16m_spag",
+              "stem": "'The publication of Louis Pasteur's Germ Theory (1861) was the biggest turning point in understanding the causes of disease in the period c1800–present.' How far do you agree? Explain your answer.",
+              "stimulus_bullets": [
+                "Germ Theory (1861)",
+                "James Watson and Francis Crick mapping DNA (1953)"
+              ],
+              "indicative_content": [
+                "Pasteur's 1861 swan-neck flask tests disproved spontaneous generation and showed airborne germs caused decay.",
+                "Gave Snow's 1854 cholera findings and Lister's 1865 carbolic antiseptics proper scientific proof.",
+                "Robert Koch used agar jelly and dyes to identify anthrax 1876, tuberculosis 1882, and cholera 1883.",
+                "1930s electron microscopes later exposed tiny viruses invisible through nineteenth-century lenses.",
+                "Third aspect: Germ Theory missed inherited and lifestyle diseases solved by DNA 1953 and Doll and Hill 1950–54.",
+                "Criteria verdict showing Germ Theory unlocked lab medicine while Koch, DNA, and lifestyle studies completed it."
+              ],
+              "wagoll_paragraphs": [
+                "I largely agree that Louis Pasteur’s Germ Theory of 1861 was the biggest turning point in understanding causes of disease since c1800. It finally overturned centuries of wrong belief in bad air and spontaneous generation, though Robert Koch turned it into human medical proof while DNA and lifestyle research later explained non-infectious modern killers.",
+                "In support of the statement, Pasteur’s swan-neck flask experiments shattered spontaneous generation permanently. Before 1861, many doctors blamed miasma or insisted rotting meat somehow created microbes automatically, which stopped John Snow’s 1854 Soho cholera map from winning full belief straight away. By proving boiled broth stayed clean until airborne microbes entered, Pasteur revealed real living causes of decay and gave pioneers like Joseph Lister scientific backing to fight deadly surgical sepsis with carbolic acid.",
+                "However, Pasteur alone did not convince sceptical British doctors overnight. Because he was a French chemist studying wine and beer rather than a trained physician, many rejected his claims during the 1860s. Robert Koch changed that during the 1870s and 1880s using solid agar jelly, chemical dyes, and strict laboratory rules to photograph exact bacteria causing anthrax in 1876, tuberculosis in 1882, and cholera in 1883. Decades later, electron microscopes from the 1930s revealed viruses far too tiny for Koch’s glass lenses.",
+                "Furthermore, Germ Theory could never explain inherited disorders or modern lifestyle illnesses affecting postwar Britain. Understanding cystic fibrosis, sickle-cell anaemia, or inherited cancer risks waited for Rosalind Franklin’s X-ray image and James Watson and Francis Crick’s 1953 double-helix DNA model. Meanwhile, in 1950 and 1954, Richard Doll and Austin Bradford Hill proved statistically that smoking caused lung cancer, unlocking clear understanding of chronic modern killers tied to tobacco, poor diet, heavy drinking, and dirty air.",
+                "Overall, judging by how completely one discovery ended centuries of guesswork and launched modern laboratory science, Pasteur’s 1861 Germ Theory remains the single biggest turning point. Still, Koch proved which germs killed humans, and Watson and Crick plus lifestyle studies completed understanding of inherited and non-infectious modern disease."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

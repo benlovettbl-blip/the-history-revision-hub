@@ -1,104 +1,577 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Teacher Mark Scheme: Hub Summative Mock Paper B — The American West | The History Revision Hub</title>
+  <meta name="hs-ms-schema" content="canonical-v1">
+  <meta name="hs-ms-board" content="edexcel_1hi0">
+  <meta name="hs-ms-unit" content="american_west">
+  <meta name="hs-ms-total-marks" content="32">
+  <meta name="hs-ms-spag-marks" content="0">
+  <title>Hub Summative Mock Paper B: 1851 Treaties, Growth of Cattle &amp; Little Bighorn (1876) — Teacher Mark Scheme | HistoryStep</title>
   <style>
-    * { box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; }
-    body { margin: 0 auto; padding: 24px; background: #f8fafc; color: #0f172a; max-width: 920px; }
-    .banner { background: linear-gradient(135deg, #78350f 0%, #92400e 100%); color: white; padding: 22px 24px; border-radius: 10px; margin-bottom: 22px; }
-    .q-card { background: white; border: 1.5px solid #cbd5e1; border-radius: 8px; padding: 20px; margin-bottom: 20px; box-shadow: 0 2px 6px rgba(0,0,0,0.04); }
-    .q-title { font-weight: 800; font-size: 1.1rem; color: #78350f; margin-bottom: 8px; }
-    .clue-box { background: #fffbeb; border-left: 4px solid #d97706; padding: 10px 14px; border-radius: 4px; font-size: 0.88rem; margin-bottom: 12px; }
-    .radar-tag { display: inline-block; background: #fef3c7; color: #92400e; border: 1px solid #fde68a; padding: 3px 8px; border-radius: 4px; font-size: 0.76rem; font-weight: 700; margin-bottom: 8px; }
-    .model-box { background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 6px; font-size: 0.92rem; line-height: 1.62; }
-    .level-table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 0.84rem; }
-    .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 7px 10px; text-align: left; }
-    .level-table th { background: #f1f5f9; color: #1e293b; font-weight: 700; }
-    .print-btn { background: #78350f; color: white; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-weight: 600; }
-    @media print { .no-print { display: none !important; } body { padding: 10mm; background: white; max-width: none; } .q-card { box-shadow: none; border: 1px solid #cbd5e1; page-break-inside: avoid; } }
+    *, *::before, *::after { box-sizing: border-box; }
+    @page { size: A4 portrait; margin: 11mm 12mm 13mm 12mm; }
+    body {
+      margin: 0 auto;
+      padding: 16px;
+      max-width: 210mm;
+      font-family: 'Inter', -apple-system, 'Segoe UI', Arial, sans-serif;
+      font-size: 8.6pt;
+      line-height: 1.42;
+      color: #0f172a;
+      background: #f1f5f9;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+    .no-print {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 10px;
+    }
+    .no-print a { color: #0f284e; text-decoration: none; font-weight: 700; font-size: 8.8pt; }
+    .no-print button {
+      background: #0f284e;
+      color: #ffffff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 8.4pt;
+      cursor: pointer;
+    }
+    .ms-sheet {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 16px 18px;
+    }
+    .ms-header {
+      background: #0f284e;
+      color: #ffffff;
+      border-radius: 5px;
+      padding: 13px 16px;
+      margin-bottom: 10px;
+      border-bottom: 4px solid #991b1b;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .ms-kicker {
+      font-size: 7pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #e2e8f0;
+      margin-bottom: 3px;
+    }
+    .ms-header h1 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 13.8pt;
+      font-weight: 700;
+      line-height: 1.22;
+      margin: 0 0 4px 0;
+      color: #ffffff;
+    }
+    .ms-sub { font-size: 8pt; color: #f1f5f9; }
+    .ms-code-box {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 4px;
+      padding: 6px 10px;
+      text-align: right;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ms-code-val { font-size: 11.5pt; font-weight: 900; line-height: 1.15; }
+    .ms-code-meta { font-size: 7.4pt; color: #f1f5f9; margin-top: 2px; font-weight: 600; }
+    .ms-overview {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #0f284e;
+      border-radius: 4px;
+      padding: 7px 11px;
+      font-size: 7.7pt;
+      color: #334155;
+      margin-bottom: 12px;
+      line-height: 1.38;
+    }
+    .ms-section-bar {
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 8.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 6px 11px;
+      border-radius: 4px;
+      margin: 12px 0 9px 0;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .ms-section-break { margin-top: 14px; }
+    .ms-sources-panel {
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      border-radius: 4px;
+      padding: 8px 11px;
+      margin-bottom: 11px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-panel-kicker {
+      font-size: 7.1pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0f284e;
+      margin-bottom: 6px;
+    }
+    .ms-src-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 9px;
+      margin-bottom: 6px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-src-card:last-child { margin-bottom: 0; }
+    .ms-src-label { font-size: 7.6pt; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
+    .ms-src-prov { font-weight: 500; color: #475569; font-style: italic; }
+    .ms-src-img-wrap { margin: 4px 0; text-align: center; }
+    .ms-src-img-wrap img { max-width: 100%; max-height: 145px; object-fit: contain; border: 1px solid #cbd5e1; border-radius: 2px; }
+    .ms-src-text { font-family: 'Lora', Georgia, 'Times New Roman', serif; font-size: 7.8pt; line-height: 1.4; color: #1e293b; }
+    .ms-question {
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      background: #ffffff;
+    }
+    .ms-keep-together { break-inside: avoid; page-break-inside: avoid; }
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 2px solid #0f284e;
+      padding-bottom: 4px;
+      margin-bottom: 7px;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .q-header h2 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 10.6pt;
+      font-weight: 700;
+      color: #0f284e;
+      margin: 0;
+    }
+    .marks-badge {
+      background: #991b1b;
+      color: #ffffff;
+      font-size: 7pt;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .q-stem {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3.5px solid #0f284e;
+      padding: 6px 9px;
+      border-radius: 3px;
+      margin-bottom: 7px;
+      line-height: 1.38;
+      break-inside: avoid;
+      break-after: avoid;
+    }
+    .ms-stimulus {
+      font-size: 7.7pt;
+      color: #334155;
+      margin: 0 0 7px 0;
+      padding: 4px 8px;
+      background: #f8fafc;
+      border: 1px dashed #94a3b8;
+      border-radius: 3px;
+    }
+    .ms-followup-stems {
+      border: 1px solid #64748b;
+      border-radius: 3px;
+      overflow: hidden;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      font-weight: 700;
+      color: #1e293b;
+      break-inside: avoid;
+    }
+    .ms-followup-stems div { padding: 3.5px 8px; border-bottom: 1px solid #cbd5e1; background: #f8fafc; }
+    .ms-followup-stems div:last-child { border-bottom: none; }
+    .ms-rubric-table, .ms-spag-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 0 5px 0;
+      font-size: 7.4pt;
+      line-height: 1.32;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-rubric-table th, .ms-spag-table th {
+      background: #0f284e;
+      color: #ffffff;
+      text-align: left;
+      padding: 4px 6px;
+      font-size: 7.1pt;
+      font-weight: 700;
+      border: 1px solid #0f284e;
+    }
+    .ms-rubric-table td, .ms-spag-table td {
+      padding: 4px 6px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+    .ms-lvl { font-weight: 800; white-space: nowrap; color: #0f172a; }
+    .ms-mks { font-weight: 700; text-align: center; white-space: nowrap; color: #0f284e; }
+    .ms-ceiling-note {
+      font-size: 7pt;
+      color: #475569;
+      margin: 0 0 7px 0;
+      line-height: 1.32;
+      font-style: italic;
+    }
+    .ms-indicative {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 10px;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      line-height: 1.35;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-box-label {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0f284e;
+      margin-bottom: 3px;
+    }
+    .ms-indicative ul { margin: 0; padding-left: 15px; }
+    .ms-indicative li { margin-bottom: 2px; }
+    .ms-indicative li:last-child { margin-bottom: 0; }
+    .ms-wagoll {
+      background: #fffdfb;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #991b1b;
+      border-radius: 3px;
+      padding: 8px 11px;
+      margin-bottom: 4px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-wagoll-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 3px;
+      margin-bottom: 5px;
+      gap: 8px;
+    }
+    .ms-wagoll-badge {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #991b1b;
+    }
+    .ms-wagoll-wc { font-size: 6.8pt; font-weight: 700; color: #64748b; white-space: nowrap; }
+    .ms-wagoll-prose {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 8.3pt;
+      line-height: 1.44;
+      color: #1e293b;
+    }
+    .ms-wagoll-prose p { margin: 0 0 6px 0; }
+    .ms-wagoll-prose p:last-child { margin-bottom: 0; }
+    .ms-option-block {
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px dashed #94a3b8;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-option-block:first-of-type { margin-top: 6px; }
+    .ms-option-head {
+      font-size: 8.1pt;
+      color: #0f284e;
+      margin: 0 0 5px 0;
+      line-height: 1.32;
+    }
+    .ms-footer {
+      border-top: 1px solid #cbd5e1;
+      padding-top: 6px;
+      margin-top: 10px;
+      font-size: 6.9pt;
+      color: #475569;
+      text-align: center;
+      line-height: 1.35;
+    }
+    @media print {
+      body { padding: 0; max-width: none; background: #ffffff; }
+      .no-print { display: none !important; }
+      .ms-sheet { border: none; border-radius: 0; padding: 0; }
+      .ms-section-break { page-break-before: auto; break-before: auto; }
+    }
   </style>
 </head>
-<body>
-  <div class="no-print" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
-    <a href="/?unit=american_west&view=mock-exams" style="color: #92400e; text-decoration: none; font-weight: bold;">&larr; Back to GCSE Mock Exams Hub</a>
-    <button class="print-btn" onclick="window.print()">Print Teacher Mark Scheme</button>
+<body data-department-name="The History Department">
+  <div class="no-print">
+    <a href="/?unit=american_west&amp;view=mock-exams">&larr; Back to Mock Exams Hub</a>
+    <button type="button" onclick="window.print()">Print / Save A4 PDF</button>
   </div>
 
-  <div class="banner" data-department-name="The History Department">
-    <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #fde68a; font-weight: 700;"><span class="school-brand-target">The History Department</span> &bull; The History Revision Hub Teacher Mark Scheme</div>
-    <h1 style="margin: 6px 0 0 0; font-size: 1.5rem;">Hub Summative Mock Paper B: The American West, c1835–c1895</h1>
-    <div style="margin-top: 6px; font-size: 0.92rem; color: #fef3c7;">Pearson Edexcel GCSE Paper 2 Option P3 (1HI0/P3) &bull; 32 Marks Total &bull; 1851 Treaties, Growth of Cattle &amp; Little Bighorn (1876)</div>
-  </div>
+  <div class="ms-sheet">
+    <header class="ms-header">
+      <div>
+        <div class="ms-kicker"><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Pearson Edexcel GCSE (9–1) History (1HI0)</div>
+        <h1>Hub Summative Mock Paper B: 1851 Treaties, Growth of Cattle &amp; Little Bighorn (1876) — Teacher Mark Scheme</h1>
+        <div class="ms-sub">The American West, c1835–c1895 &bull; Boundary: c1835–c1895</div>
+      </div>
+      <div class="ms-code-box">
+        <div class="ms-code-val">1HI0/P3</div>
+        <div class="ms-code-meta">32 Marks (0 SPaG)</div>
+        <div class="ms-code-meta">55 minutes</div>
+      </div>
+    </header>
 
-  <div class="q-card">
-    <div class="radar-tag">Key Topic 1: US Government Policy (First Fort Laramie Treaty 1851)</div>
-    <div class="q-title">1(a) Explain one consequence of the First Fort Laramie Treaty (1851) for Indigenous peoples of the Plains. [4 Marks]</div>
-    <div class="clue-box"><strong>Target:</strong> AO1 (2 marks) &amp; AO2 (2 marks).<br>
-    <strong>Level 2 (3–4 Marks):</strong> Specific factual explanation analysing ONE clear consequence with accurate contextual support.<br>
-    <strong>Level 1 (1–2 Marks):</strong> Simple or general assertion of a consequence with limited supporting detail.</div>
-    <div class="model-box">
-      <strong>Exemplar Model Answer (Level 2 — 4 Marks):</strong><br>
-      One consequence of the First Fort Laramie Treaty (September 1851) was the loss of unchallenged nomadic sovereignty as fixed territorial boundaries and army forts entered the Great Plains. Although nations were promised $50,000 annual goods annuities for 50 years (cut by the US Senate to 10 years), guaranteeing safe white trail passage and mapped borders laid the groundwork for bounded reservations while English translation gaps and independent warrior bands quickly sparked accusations of treaty-breaking.
+    <div class="ms-overview">
+      <strong>Examiner Marking Principles:</strong> Apply positive best-fit marking within the c1835–c1895 boundary. Zero SPaG marks on Paper 2 Period Study. Mark Q1(a) and Q1(b) independently (4m each). For Q3, candidates answer TWO of the three options (16m total); all three options are provided below.
     </div>
-  </div>
 
-  <div class="q-card">
-    <div class="radar-tag">Key Topic 2: Cattle Trails (Goodnight-Loving Trail 1866)</div>
-    <div class="q-title">1(b) Explain one consequence of Goodnight’s western cattle trail (1866) for the cattle industry. [4 Marks]</div>
-    <div class="clue-box"><strong>Target:</strong> AO1 (2 marks) &amp; AO2 (2 marks). Mark independently out of 4.</div>
-    <div class="model-box">
-      <strong>Exemplar Model Answer (Level 2 — 4 Marks):</strong><br>
-      One consequence of Charles Goodnight and Oliver Loving blazing a 700-mile western trail up the Pecos River to Fort Sumner in 1866 was the opening of lucrative western government beef markets and northern open-range ranching. Selling 2,000 Longhorns for $12,000 to feed starving Navajo and Apache detainees proved Texas cattle could supply US Army posts and reservations, and Goodnight’s 1868 deal with Colorado rancher John Iliff directly launched year-round northern Plains ranching.
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="radar-tag">Key Topic 3: Great Sioux War &amp; Battle of the Little Bighorn (1874–76)</div>
-    <div class="q-title">2. Write a narrative account analysing the key events leading to the Battle of the Little Bighorn in the years 1874–76. [8 Marks]</div>
-    <div class="clue-box"><strong>Target:</strong> AO1 (4 marks) &amp; AO2 (4 marks). Paper 2 Period Study (0 SPaG). 2024+ Three-Aspects Rule: the old 4/8 stimulus cap was abolished in June 2024, but answers covering fewer than 3 distinct aspects of content are capped at Level 2 (max 5/8).</div>
-    <table class="level-table">
-      <tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr>
-      <tr><td>Level 3</td><td>6–8</td><td>Cohesive chronological account analysing beginning, middle developments, and outcome with explicit causal links and rich own knowledge.</td></tr>
-      <tr><td>Level 2</td><td>3–5</td><td>Accurate narrative sequence with some causal explanation and supporting detail.</td></tr>
-      <tr><td>Level 1</td><td>1–2</td><td>Simple descriptive statements lacking clear chronological sequence or causal links.</td></tr>
-    </table>
-    <div class="model-box">
-      <strong>Exemplar Model Answer (Level 3 — 8 Marks):</strong><br>
-      Peace established by the 1868 Second Fort Laramie Treaty collapsed in summer 1874 when Lt Col George Armstrong Custer led 1,000 7th Cavalry soldiers and geologists into Pahá Sápa (the Black Hills) to scout a fort site and publicly reported gold "from the grass roots down". Within months thousands of white prospectors poured illegally into Deadwood, and when Lakota leaders Sitting Bull, Crazy Horse, and Red Cloud refused Washington’s 1875 offer to buy sacred Pahá Sápa for $6 million, President Grant secretly stopped blocking miners and ordered all off-reservation bands to report to agencies by 31 January 1876.<br><br>Deep winter snows made compliance impossible, giving the US Army a pretext to launch a three-column spring 1876 offensive under Generals Gibbon, Crook, and Terry. Instead of surrendering, thousands of Lakota, Northern Cheyenne, and Arapaho families gathered around Sitting Bull—whose Sun Dance vision foretold soldiers falling upside-down into camp—and Crazy Horse halted Crook’s southern column at the Battle of the Rosebud on 17 June 1876.<br><br>Unaware that Crook had retreated or that ~2,000 warriors armed with repeating Winchester rifles were camped along Greasy Grass (the Little Bighorn River), Custer recklessly refused Gatling guns and split his 600-man 7th Cavalry into three detachments on 25 June 1876. While Major Reno’s troopers were driven back onto high bluffs, Crazy Horse and Gall encircled Custer’s 210 men on Last Stand Hill, wiping out Custer’s entire detachment in under an hour—a shock defeat that provoked ruthless US winter retaliation and the 1877 seizure of the Black Hills.
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="radar-tag">Explain Two of Three Options (2 &times; 8 Marks = 16 Marks Total)</div>
-    <div class="q-title">3. Explain two of the following: [16 Marks Total]</div>
-    <div class="clue-box"><strong>Target:</strong> AO1 (8 marks) &amp; AO2 (8 marks) across TWO chosen options (8 marks each: Level 1 = 1–2m, Level 2 = 3–5m, Level 3 = 6–8m).</div>
+    <section class="ms-section">
+    <div class="ms-section-bar">Paper 2 Period Study: The American West, c1835–c1895 (32 Marks)</div>
     
-      <div style="margin-top: 18px; border-top: 1px solid #e2e8f0; padding-top: 14px;">
-        <h3 style="color: #78350f; font-size: 1.02rem; margin-bottom: 6px;">Option A: The importance of the California Gold Rush (1849) for lawlessness in early western settlements. [8 Marks]</h3>
-        <div class="model-box">
-          <strong>Exemplar Model Answer (Level 3 — 8 Marks):</strong><br>
-          First, the sudden arrival of over 100,000 predominantly young, armed male "Forty-Niners" in remote Sierra Nevada gulches overwhelmed tiny federal law-enforcement structures. Because territorial California possessed only a handful of US Marshals and judges separated by days of mountain riding, fierce greed over alluvial claims, heavy saloon drinking, gambling, and stagecoach "road agents" produced chronic claim-jumping and murder rates with virtually no formal police deterrence.<br><br>Second, absent courts drove communities toward racist exclusion and extra-legal vigilantism that undermined constitutional justice. White miners formed rough miners’ courts and lobbied for the 1850 Foreign Miners’ Tax ($20/month) to expel Mexican and Chinese prospectors, while in 1851 and 1856 wealthy San Francisco merchants organised Vigilance Committees that hanged suspects without jury due process—setting a lasting precedent for lynch law across western boomtowns.
-        </div>
+    <article class="ms-question ms-keep-together" data-q-id="1a" data-rubric-key="edexcel_1hi0.p2p_q1_consequence_4m">
+      <div class="q-header">
+        <h2>Question 1(a) — Consequence</h2>
+        <span class="marks-badge">4 Marks &bull; AO1: 2 marks • AO2: 2 marks (0 SPaG)</span>
       </div>
-      <div style="margin-top: 18px; border-top: 1px solid #e2e8f0; padding-top: 14px;">
-        <h3 style="color: #78350f; font-size: 1.02rem; margin-bottom: 6px;">Option B: The importance of new technology (barbed wire, wind pumps, and steel ploughs) for farming on the Plains after 1874. [8 Marks]</h3>
-        <div class="model-box">
-          <strong>Exemplar Model Answer (Level 3 — 8 Marks):</strong><br>
-          First, industrial farm inventions manufactured in eastern factories and delivered by railroad overcame the severe environmental barriers of drought, tough sod, and lack of timber on the Great Plains. John Deere’s steel "sod-buster" plough sliced matted prairie roots without snapping like cast iron, Daniel Halladay’s self-regulating wind pump (and 1880s all-steel windmills) drew deep underground water continuously in high winds, and Joseph Glidden’s cheap twisted barbed wire (1874) enabled families to fence 160-acre crops against roaming cattle without scarce timber.<br><br>Second, barbed wire and mechanical reapers/seed drills reshaped Plains land use and social conflict. Mechanised dry farming with hardy Russian "Turkey Red" winter wheat turned semi-arid Kansas, Nebraska, and Dakota prairies into commercial breadbaskets, while barbed-wire fencing around waterholes provoked fierce range disputes with open-range cattle barons that culminated in fence-cutting clashes and the 1892 Johnson County War.
+      <div class="q-stem">Explain one consequence of the First Fort Laramie Treaty (1851) for Indigenous peoples of the Plains.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Explain One Consequence Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple or generalised statement identifying a consequence, with limited supporting detail or weak explanation of how the event caused it.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Clearly explains one specific consequence with an explicit causal link (showing how the event led to that outcome), backed by accurate historical knowledge.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Mark 1(a) and 1(b) independently out of 4. Consequence means what happened AFTER and AS A RESULT of the event (never causes). Zero SPaG marks on Paper 2.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Assigned fixed territorial boundaries to nations including the Lakota, Cheyenne, Arapaho, and Crow.</li>
+            <li>Permitted the US government to build military forts and protect white migrant trails across tribal lands.</li>
+            <li>Promised $50,000 in annual goods for 50 years, unilaterally reduced by the US Senate to 10 years.</li>
+            <li>Language translation gaps and fixed borders paved the way for future reservation confinement and conflict.</li>
+          </ul>
         </div>
-      </div>
-      <div style="margin-top: 18px; border-top: 1px solid #e2e8f0; padding-top: 14px;">
-        <h3 style="color: #78350f; font-size: 1.02rem; margin-bottom: 6px;">Option C: The importance of the reservation system in the 1870s and 1880s for reducing the power of tribal chiefs. [8 Marks]</h3>
-        <div class="model-box">
-          <strong>Exemplar Model Answer (Level 3 — 8 Marks):</strong><br>
-          First, US Indian Agents deliberately dismantled traditional council governance by bypassing hereditary and war chiefs in ration distribution and policing. Once buffalo extermination forced bands onto shrunken, fragmented reservations, agents issued beef and flour rations directly to individual heads of families rather than through chiefs, and from 1878 recruited uniformed Indigenous men into Agency "Indian Police" forces—turning internal authority over to Washington appointees (as seen when Indian Police arrested and killed Sitting Bull in 1890).<br><br>Second, legal and educational reforms stripped chiefs of judicial, spiritual, and communal land powers. In 1883 the federal government established Courts of Indian Offences that replaced tribal elders’ compensation justice and outlawed medicine men and Sun Dance feasts, followed by the 1887 Dawes General Allotment Act which abolished communal tribal landholding altogether in favour of 160-acre individual family plots.
+        <div class="ms-wagoll" data-stem-key="edexcel_consequence_4" data-marks="4" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 4/4 Marks</span>
+            <span class="ms-wagoll-wc">64 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One consequence of the September 1851 First Fort Laramie Treaty was the erosion of free nomadic movement through fixed territorial boundaries and army forts. Nations were promised fifty thousand dollars in annual supplies for fifty years, later cut by the US Senate to ten. Consequently, agreeing to mapped lands and safe white road corridors laid the groundwork for future reservations and frequent treaty disputes.</p>
+          </div>
         </div>
+    </article>
+
+    <article class="ms-question ms-keep-together" data-q-id="1b" data-rubric-key="edexcel_1hi0.p2p_q1_consequence_4m">
+      <div class="q-header">
+        <h2>Question 1(b) — Consequence</h2>
+        <span class="marks-badge">4 Marks &bull; AO1: 2 marks • AO2: 2 marks (0 SPaG)</span>
       </div>
+      <div class="q-stem">Explain one consequence of Goodnight’s western cattle trail (1866) for the cattle industry.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Explain One Consequence Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple or generalised statement identifying a consequence, with limited supporting detail or weak explanation of how the event caused it.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Clearly explains one specific consequence with an explicit causal link (showing how the event led to that outcome), backed by accurate historical knowledge.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Mark 1(a) and 1(b) independently out of 4. Consequence means what happened AFTER and AS A RESULT of the event (never causes). Zero SPaG marks on Paper 2.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Goodnight and Loving drove 2,000 Longhorns seven hundred miles up the Pecos River to Fort Sumner.</li>
+            <li>Sold beef to feed US Army posts and starving Navajo and Apache detainees for $12,000.</li>
+            <li>Proved Texas ranchers could bypass hostile settled farming states blocking eastern routes.</li>
+            <li>Enabled Goodnight’s 1868 contract with Colorado rancher John Iliff, launching northern open-range ranching.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_consequence_4" data-marks="4" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 4/4 Marks</span>
+            <span class="ms-wagoll-wc">64 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One consequence of Charles Goodnight and Oliver Loving blazing a western trail to Fort Sumner in 1866 was opening lucrative government beef markets and northern Plains ranching. Selling two thousand Longhorns for twelve thousand dollars to supply army posts and reservations proved ranchers could avoid hostile Kansas farmers. Consequently, Goodnight’s 1868 partnership with Colorado rancher John Iliff directly launched year-round northern open-range cattle herds.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="2" data-rubric-key="edexcel_1hi0.p2p_q2_narrative_8m">
+      <div class="q-header">
+        <h2>Question 2 — Analytical Narrative Account</h2>
+        <span class="marks-badge">8 Marks &bull; AO1: 4 marks • AO2: 4 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Write a narrative account analysing the key events leading to the Battle of the Little Bighorn in the years 1874–76.</div>
+      <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> Custer’s expedition to the Black Hills (1874) &bull; the defeat of the 7th Cavalry (June 1876) <em>(plus information of your own)</em></div>
+      
+      <table class="ms-rubric-table" aria-label="Analytical Narrative Account Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple or generalised narrative covering limited events with weak organisation and minimal causal linkage.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–5</td><td>Accurate chronological sequence of events with some relevant detail and emerging causal links, though coverage or analysis may be uneven.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 3</td><td class="ms-mks">6–8</td><td>Cohesive, analytical narrative linking at least three distinct aspects of content from beginning to outcome using explicit cause-and-effect connectives and precise knowledge.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Must cover at least three aspects of content across beginning, turning point, and outcome within the question dates to access Level 3. Write in third person with explicit causal links.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Summer 1874: Custer leads 1,000 soldiers and geologists into sacred Pahá Sápa / Black Hills, violating the 1868 treaty.</li>
+            <li>Reports of gold spark illegal prospectors flooding Deadwood and mining camps across Lakota territory.</li>
+            <li>1875: Lakota leaders refuse Washington’s $6 million offer to buy the Black Hills.</li>
+            <li>President Grant stops excluding miners and orders off-reservation bands to agencies by 31 January 1876.</li>
+            <li>Spring 1876 three-column offensive; Crazy Horse halts General Crook at the Battle of the Rosebud on 17 June.</li>
+            <li>25 June 1876: Custer splits his 7th Cavalry without waiting for reinforcements, leading to total defeat on Last Stand Hill.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_narrative_8" data-marks="8" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 8/8 Marks</span>
+            <span class="ms-wagoll-wc">265 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Peace under the 1868 Second Fort Laramie Treaty broke down in summer 1874 when Lieutenant Colonel George Armstrong Custer led one thousand 7th Cavalry soldiers into sacred Pahá Sápa, also known as the Black Hills, to scout a fort site and reported finding gold. Consequently, thousands of white prospectors poured illegally into mining camps such as Deadwood. When Lakota leaders including Sitting Bull, Crazy Horse, and Red Cloud refused Washington’s 1875 offer to buy the hills for six million dollars, President Grant stopped blocking miners and ordered all off-reservation bands to report to agencies by 31 January 1876.</p>
+            <p>Heavy winter snows made compliance impossible, giving the US Army its excuse to launch a three-column spring offensive led by Generals Gibbon, Crook, and Terry. Instead of surrendering, thousands of Lakota, Northern Cheyenne, and Arapaho families united around Sitting Bull’s leadership along the Little Bighorn River, known to the Lakota as Greasy Grass. On 17 June 1876, Crazy Horse halted General Crook’s southern column at the Battle of the Rosebud, forcing Crook to retreat without warning Terry or Custer.</p>
+            <p>Unaware of Crook’s withdrawal or the huge village ahead, Custer refused slow Gatling guns and pushed ahead rapidly on 25 June 1876. Splitting his six hundred troopers into three separate forces, he sent Major Reno charging into the southern camp while riding north himself. Reno was driven onto high bluffs, leaving Crazy Horse and Gall free to surround Custer’s two hundred and ten men on Last Stand Hill and wipe out his detachment in under an hour, provoking harsh US retaliation and seizure of Pahá Sápa in 1877.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="3" data-rubric-key="edexcel_1hi0.p2p_q3_importance_8m">
+      <div class="q-header">
+        <h2>Question 3 — Importance (Answer Two of Three Options)</h2>
+        <span class="marks-badge">8 Marks &bull; AO1: 4 marks • AO2: 4 marks per option (2 × 8m = 16m, 0 SPaG)</span>
+      </div>
+      <div class="q-stem">Explain two of the following:</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Explain the Importance (2 of 3 Options) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple or generalised statement describing the named event or factor, with limited explanation of why it mattered.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–5</td><td>Explains importance generally or slips into narrative description without consistently tying the impact directly to the second half of the question.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 3</td><td class="ms-mks">6–8</td><td>Analyses clearly what difference the named event or factor made to the exact target in the question, backed by precise knowledge and explicit paragraph links.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Candidates choose TWO of three options (16m total). Mark each chosen option independently out of 8. Focus strictly on what difference X made for Y — avoid drifting into a Q2 story.</div>
+      
+      <div class="ms-option-block">
+          <div class="ms-option-head"><strong>Option A:</strong> The importance of the California Gold Rush (1849) for lawlessness in early western settlements.</div>
+          <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content — Option A</div>
+          <ul>
+            <li>Brought over 100,000 mostly young male miners into remote Sierra Nevada camps within a single year.</li>
+            <li>Weak federal reach meant tiny numbers of US Marshals and judges could not police scattered gulches.</li>
+            <li>Greed over claims, gambling, drinking, and stagecoach robberies drove high murder and claim-jumping rates.</li>
+            <li>Miners’ courts and the 1850 Foreign Miners’ Tax targeted Mexican and Chinese prospectors unfairly.</li>
+            <li>San Francisco Vigilance Committees in 1851 and 1856 hanged suspects without jury trials.</li>
+          </ul>
+        </div>
+          <div class="ms-wagoll" data-stem-key="edexcel_importance_8" data-marks="8" data-option="Option A">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Option A Timed Model Answer • 8/8 Marks</span>
+            <span class="ms-wagoll-wc">190 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>First, the California Gold Rush of 1849 drove widespread lawlessness because over one hundred thousand mostly young, armed men flooded remote mountain valleys far ahead of proper government authority. California possessed only a handful of US Marshals and territorial judges separated by days of hard riding across rugged mountain tracks. Consequently, intense competition over gold claims combined with heavy saloon drinking, gambling, and stagecoach robberies fuelled rampant claim-jumping, brawls, and murders with almost no official police deterrence in booming mining camps across the Sierra Nevada.</p>
+            <p>Second, the absence of trusted courts pushed early western settlements toward racial exclusion and violent vigilante justice. White miners created rough local miners’ courts and backed the 1850 Foreign Miners’ Tax of twenty dollars monthly to drive Mexican and Chinese prospectors from profitable diggings, punishing outsiders harshly without real legal appeal. In larger towns such as San Francisco, wealthy merchants organised Vigilance Committees in 1851 and 1856 that arrested and hanged suspects without jury trials. Therefore, the Gold Rush established lasting western habits of taking the law into private hands long after California statehood arrived in 1850, leaving frontier communities slow to trust formal courts.</p>
+          </div>
+        </div>
+        </div>
+        <div class="ms-option-block">
+          <div class="ms-option-head"><strong>Option B:</strong> The importance of new technology (barbed wire, wind pumps, and steel ploughs) for farming on the Plains after 1874.</div>
+          <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content — Option B</div>
+          <ul>
+            <li>John Deere’s steel plough sliced tough prairie sod that quickly snapped older cast-iron blades.</li>
+            <li>Daniel Halladay’s self-regulating wind pump drew deep underground water reliably across dry prairies.</li>
+            <li>Joseph Glidden’s barbed wire of 1874 offered cheap fencing where timber and stone were absent.</li>
+            <li>Railroads delivered factory-made machinery and hardy Turkey Red winter wheat seed to isolated farms.</li>
+            <li>Fencing waterholes and crops sparked range disputes between homesteaders and cattle barons.</li>
+          </ul>
+        </div>
+          <div class="ms-wagoll" data-stem-key="edexcel_importance_8" data-marks="8" data-option="Option B">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Option B Timed Model Answer • 8/8 Marks</span>
+            <span class="ms-wagoll-wc">189 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>First, new eastern factory inventions delivered by railway made permanent Plains farming possible despite drought, tough grass roots, and scarce timber. John Deere’s smooth steel sod-buster plough sliced deeply through thick matted prairie turf without breaking like cast iron, allowing families to break virgin acres quickly. Meanwhile, Daniel Halladay’s self-regulating wind pump tapped deep underground aquifers steadily even during high winds, and Joseph Glidden’s cheap twisted barbed wire invented in 1874 finally let families protect one-hundred-and-sixty-acre crops from wandering cattle without paying for rare timber fencing brought far from eastern forests.</p>
+            <p>Second, spreading farm technology reshaped Plains land use and intensified western conflict after 1874. Combining barbed wire with mechanical reapers, seed drills, and drought-resistant Turkey Red winter wheat transformed semi-arid Kansas, Nebraska, and Dakota territories into productive commercial grain regions supplying eastern cities. However, wrapping wire fences across open trails and around precious streams angered large open-range cattle companies whose herds needed free winter access to grass and water. As a result, technical success for homesteaders directly triggered bitter fence-cutting disputes and violent clashes lasting into the 1892 Johnson County War, altering western agriculture and settlement patterns permanently.</p>
+          </div>
+        </div>
+        </div>
+        <div class="ms-option-block">
+          <div class="ms-option-head"><strong>Option C:</strong> The importance of the reservation system in the 1870s and 1880s for reducing the power of tribal chiefs.</div>
+          <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content — Option C</div>
+          <ul>
+            <li>Indian Agents bypassed chiefs by issuing beef and flour rations directly to individual heads of families.</li>
+            <li>Recruiting uniformed Indigenous Indian Police from 1878 placed internal enforcement under US control.</li>
+            <li>Courts of Indian Offences established in 1883 replaced elders’ traditional justice and banned Sun Dances.</li>
+            <li>Federal boarding schools removed children from elders to undermine languages, customs, and authority.</li>
+            <li>The 1887 Dawes Act replaced communal tribal landholding with individual 160-acre family allotments.</li>
+          </ul>
+        </div>
+          <div class="ms-wagoll" data-stem-key="edexcel_importance_8" data-marks="8" data-option="Option C">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Option C Timed Model Answer • 8/8 Marks</span>
+            <span class="ms-wagoll-wc">185 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>First, the reservation system deliberately weakened tribal chiefs by stripping away their traditional roles as providers, diplomats, and peacemakers. Once buffalo destruction left bands dependent on government supplies, white Indian Agents refused to hand rations through respected chiefs and instead issued beef and flour directly to individual family heads. From 1878 onwards, agents also recruited uniformed Indigenous officers into Agency Indian Police forces answering to Washington rather than tribal councils, sharply dividing communities and replacing traditional leadership with paid federal appointments who enforced government orders inside camps.</p>
+            <p>Second, legal, educational, and land policies during the 1880s dismantled the spiritual and communal foundations of chiefs’ authority. In 1883, the US government created Courts of Indian Offences that took dispute settlement away from elders and outlawed medicine men, Sun Dance ceremonies, and traditional feasts, while boarding schools distanced children from tribal customs. Finally, the 1887 Dawes General Allotment Act broke communal tribal territories into individual family plots, destroying chiefs’ power to allocate shared hunting and grazing lands. Together, rations, police, courts, schools, and allotment broke collective Indigenous governance across the Plains, leaving agency officials effectively in charge.</p>
+          </div>
+        </div>
+        </div>
+    </article>
+  </section>
+
+    <footer class="ms-footer">
+      HistoryStep • Independent Practice Resource (aligned to Pearson Edexcel GCSE History 1HI0) • Not affiliated with or endorsed by Pearson Education Ltd.
+    </footer>
   </div>
-  <footer style="max-width: 900px; margin: 20px auto 0 auto; padding-top: 10px; border-top: 1px solid #cbd5e1; text-align: center; font-size: 0.72rem; color: #475569;">
-    <strong>The History Revision Hub</strong> &bull; Independent Practice Material &bull; Not endorsed by Pearson Education Ltd.
-  </footer>
 </body>
 </html>

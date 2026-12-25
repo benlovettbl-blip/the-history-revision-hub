@@ -1,152 +1,653 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="UTF-8">
-  <title>Option 30: Russia and the Soviet Union, 1917–41 (russia_soviet_union_mock_radar) — Teacher Mark Scheme | HistoryStep</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="hs-ms-schema" content="canonical-v1">
+  <meta name="hs-ms-board" content="edexcel_1hi0">
+  <meta name="hs-ms-unit" content="russia_soviet_union">
+  <meta name="hs-ms-total-marks" content="52">
+  <meta name="hs-ms-spag-marks" content="4">
+  <title>Predicted Radar Paper: Collectivisation, Five-Year Plans &amp; Daily Life (1924–41) — Teacher Mark Scheme | HistoryStep</title>
   <style>
-    * { box-sizing: border-box; font-family: Arial, Helvetica, sans-serif; }
-    body { margin: 0 auto; padding: 20px; background: #f8fafc; color: #0f172a; max-width: 920px; }
-    .banner { background: #1e3a8a; color: #fff; padding: 18px 22px; border-radius: 8px; margin-bottom: 16px; }
-    .card { background: #fff; border: 1.5px solid #cbd5e1; border-radius: 7px; padding: 14px 18px; margin-bottom: 14px; page-break-inside: avoid; break-inside: avoid; }
-    .q-head { display: flex; justify-content: space-between; align-items: center; border-bottom: 1.5px solid #0f172a; padding-bottom: 5px; margin-bottom: 8px; }
-    .q-title { font-weight: 800; font-size: 0.96rem; color: #0f172a; text-transform: uppercase; }
-    .marks { background: #e2e8f0; color: #0f172a; border: 1px solid #94a3b8; padding: 2px 8px; border-radius: 4px; font-size: 0.78rem; font-weight: 800; }
-    .stem { font-weight: 700; font-size: 0.9rem; margin-bottom: 8px; line-height: 1.4; }
-    .ladder { background: #f1f5f9; border-left: 4px solid #0f172a; padding: 7px 11px; font-size: 0.8rem; line-height: 1.45; margin-bottom: 8px; }
-    .note-box { background: #fffbeb; border-left: 4px solid #b45309; padding: 6px 10px; font-size: 0.78rem; line-height: 1.4; margin-bottom: 8px; color: #451a03; }
-    .wagoll { background: #f8fafc; border: 1px solid #cbd5e1; padding: 10px 14px; border-radius: 5px; font-size: 0.85rem; line-height: 1.54; }
-    .wagoll p { margin: 0 0 8px 0; }
-    .wagoll p:last-child { margin-bottom: 0; }
-    .w-label { font-size: 0.74rem; font-weight: 800; text-transform: uppercase; color: #0f172a; margin-bottom: 5px; }
-    .spag-grid { width: 100%; border-collapse: collapse; font-size: 0.78rem; margin-top: 10px; }
-    .spag-grid th, .spag-grid td { border: 1px solid #cbd5e1; padding: 5px 8px; text-align: left; }
-    .spag-grid th { background: #0f172a; color: #fff; }
-    @page { size: A4 portrait; margin: 12mm 12mm 15mm 12mm; }
-    @media print { .no-print { display: none !important; } body { padding: 0; background: #fff; max-width: none; } }
+    *, *::before, *::after { box-sizing: border-box; }
+    @page { size: A4 portrait; margin: 11mm 12mm 13mm 12mm; }
+    body {
+      margin: 0 auto;
+      padding: 16px;
+      max-width: 210mm;
+      font-family: 'Inter', -apple-system, 'Segoe UI', Arial, sans-serif;
+      font-size: 8.6pt;
+      line-height: 1.42;
+      color: #0f172a;
+      background: #f1f5f9;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+    .no-print {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 10px;
+    }
+    .no-print a { color: #0f284e; text-decoration: none; font-weight: 700; font-size: 8.8pt; }
+    .no-print button {
+      background: #0f284e;
+      color: #ffffff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 8.4pt;
+      cursor: pointer;
+    }
+    .ms-sheet {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 16px 18px;
+    }
+    .ms-header {
+      background: #0f284e;
+      color: #ffffff;
+      border-radius: 5px;
+      padding: 13px 16px;
+      margin-bottom: 10px;
+      border-bottom: 4px solid #991b1b;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .ms-kicker {
+      font-size: 7pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #e2e8f0;
+      margin-bottom: 3px;
+    }
+    .ms-header h1 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 13.8pt;
+      font-weight: 700;
+      line-height: 1.22;
+      margin: 0 0 4px 0;
+      color: #ffffff;
+    }
+    .ms-sub { font-size: 8pt; color: #f1f5f9; }
+    .ms-code-box {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 4px;
+      padding: 6px 10px;
+      text-align: right;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ms-code-val { font-size: 11.5pt; font-weight: 900; line-height: 1.15; }
+    .ms-code-meta { font-size: 7.4pt; color: #f1f5f9; margin-top: 2px; font-weight: 600; }
+    .ms-overview {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #0f284e;
+      border-radius: 4px;
+      padding: 7px 11px;
+      font-size: 7.7pt;
+      color: #334155;
+      margin-bottom: 12px;
+      line-height: 1.38;
+    }
+    .ms-section-bar {
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 8.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 6px 11px;
+      border-radius: 4px;
+      margin: 12px 0 9px 0;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .ms-section-break { margin-top: 14px; }
+    .ms-sources-panel {
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      border-radius: 4px;
+      padding: 8px 11px;
+      margin-bottom: 11px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-panel-kicker {
+      font-size: 7.1pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0f284e;
+      margin-bottom: 6px;
+    }
+    .ms-src-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 9px;
+      margin-bottom: 6px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-src-card:last-child { margin-bottom: 0; }
+    .ms-src-label { font-size: 7.6pt; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
+    .ms-src-prov { font-weight: 500; color: #475569; font-style: italic; }
+    .ms-src-img-wrap { margin: 4px 0; text-align: center; }
+    .ms-src-img-wrap img { max-width: 100%; max-height: 145px; object-fit: contain; border: 1px solid #cbd5e1; border-radius: 2px; }
+    .ms-src-text { font-family: 'Lora', Georgia, 'Times New Roman', serif; font-size: 7.8pt; line-height: 1.4; color: #1e293b; }
+    .ms-question {
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      background: #ffffff;
+    }
+    .ms-keep-together { break-inside: avoid; page-break-inside: avoid; }
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 2px solid #0f284e;
+      padding-bottom: 4px;
+      margin-bottom: 7px;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .q-header h2 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 10.6pt;
+      font-weight: 700;
+      color: #0f284e;
+      margin: 0;
+    }
+    .marks-badge {
+      background: #991b1b;
+      color: #ffffff;
+      font-size: 7pt;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .q-stem {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3.5px solid #0f284e;
+      padding: 6px 9px;
+      border-radius: 3px;
+      margin-bottom: 7px;
+      line-height: 1.38;
+      break-inside: avoid;
+      break-after: avoid;
+    }
+    .ms-stimulus {
+      font-size: 7.7pt;
+      color: #334155;
+      margin: 0 0 7px 0;
+      padding: 4px 8px;
+      background: #f8fafc;
+      border: 1px dashed #94a3b8;
+      border-radius: 3px;
+    }
+    .ms-followup-stems {
+      border: 1px solid #64748b;
+      border-radius: 3px;
+      overflow: hidden;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      font-weight: 700;
+      color: #1e293b;
+      break-inside: avoid;
+    }
+    .ms-followup-stems div { padding: 3.5px 8px; border-bottom: 1px solid #cbd5e1; background: #f8fafc; }
+    .ms-followup-stems div:last-child { border-bottom: none; }
+    .ms-rubric-table, .ms-spag-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 0 5px 0;
+      font-size: 7.4pt;
+      line-height: 1.32;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-rubric-table th, .ms-spag-table th {
+      background: #0f284e;
+      color: #ffffff;
+      text-align: left;
+      padding: 4px 6px;
+      font-size: 7.1pt;
+      font-weight: 700;
+      border: 1px solid #0f284e;
+    }
+    .ms-rubric-table td, .ms-spag-table td {
+      padding: 4px 6px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+    .ms-lvl { font-weight: 800; white-space: nowrap; color: #0f172a; }
+    .ms-mks { font-weight: 700; text-align: center; white-space: nowrap; color: #0f284e; }
+    .ms-ceiling-note {
+      font-size: 7pt;
+      color: #475569;
+      margin: 0 0 7px 0;
+      line-height: 1.32;
+      font-style: italic;
+    }
+    .ms-indicative {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 10px;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      line-height: 1.35;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-box-label {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0f284e;
+      margin-bottom: 3px;
+    }
+    .ms-indicative ul { margin: 0; padding-left: 15px; }
+    .ms-indicative li { margin-bottom: 2px; }
+    .ms-indicative li:last-child { margin-bottom: 0; }
+    .ms-wagoll {
+      background: #fffdfb;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #991b1b;
+      border-radius: 3px;
+      padding: 8px 11px;
+      margin-bottom: 4px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-wagoll-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 3px;
+      margin-bottom: 5px;
+      gap: 8px;
+    }
+    .ms-wagoll-badge {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #991b1b;
+    }
+    .ms-wagoll-wc { font-size: 6.8pt; font-weight: 700; color: #64748b; white-space: nowrap; }
+    .ms-wagoll-prose {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 8.3pt;
+      line-height: 1.44;
+      color: #1e293b;
+    }
+    .ms-wagoll-prose p { margin: 0 0 6px 0; }
+    .ms-wagoll-prose p:last-child { margin-bottom: 0; }
+    .ms-option-block {
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px dashed #94a3b8;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-option-block:first-of-type { margin-top: 6px; }
+    .ms-option-head {
+      font-size: 8.1pt;
+      color: #0f284e;
+      margin: 0 0 5px 0;
+      line-height: 1.32;
+    }
+    .ms-footer {
+      border-top: 1px solid #cbd5e1;
+      padding-top: 6px;
+      margin-top: 10px;
+      font-size: 6.9pt;
+      color: #475569;
+      text-align: center;
+      line-height: 1.35;
+    }
+    @media print {
+      body { padding: 0; max-width: none; background: #ffffff; }
+      .no-print { display: none !important; }
+      .ms-sheet { border: none; border-radius: 0; padding: 0; }
+      .ms-section-break { page-break-before: auto; break-before: auto; }
+    }
   </style>
 </head>
-<body>
-  <div class="no-print" style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
-    <a href="/?unit=russia_soviet_union&view=mock-exams" style="color:#0f172a;text-decoration:none;font-weight:700;">&larr; Back to Mock Exams Hub</a>
-    <button onclick="window.print()" style="background:#0f172a;color:#fff;border:none;padding:8px 14px;border-radius:5px;font-weight:700;cursor:pointer;">Print Mark Scheme</button>
+<body data-department-name="The History Department">
+  <div class="no-print">
+    <a href="/?unit=russia_soviet_union&amp;view=mock-exams">&larr; Back to Mock Exams Hub</a>
+    <button type="button" onclick="window.print()">Print / Save A4 PDF</button>
   </div>
 
-  <div class="banner" data-department-name="The History Department">
-    <div style="font-size: 0.75rem; font-weight: 800; text-transform: uppercase; color: #fde68a; letter-spacing: 0.06em;">
-      <span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Independent Practice Paper (Not endorsed by Pearson Education Ltd)
+  <div class="ms-sheet">
+    <header class="ms-header">
+      <div>
+        <div class="ms-kicker"><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Pearson Edexcel GCSE (9–1) History (1HI0)</div>
+        <h1>Predicted Radar Paper: Collectivisation, Five-Year Plans &amp; Daily Life (1924–41) — Teacher Mark Scheme</h1>
+        <div class="ms-sub">Russia and the Soviet Union, 1917–41 &bull; Boundary: 1917–41</div>
+      </div>
+      <div class="ms-code-box">
+        <div class="ms-code-val">1HI0/30</div>
+        <div class="ms-code-meta">52 Marks (48 Content + 4 SPaG)</div>
+        <div class="ms-code-meta">1 hour 30 minutes</div>
+      </div>
+    </header>
+
+    <div class="ms-overview">
+      <strong>Examiner Marking Principles:</strong> Apply positive best-fit marking across Section A (16 marks) and Section B (36 marks, including 4 SPaG on Question 3d). Zero own knowledge is credited on Question 1; Question 3(b) assesses interpretations only; Question 3(d) requires both interpretations plus comment on how views are conveyed.
     </div>
-    <h1 style="margin: 4px 0; font-size: 1.32rem;">Paper 3 Option 30 Radar Mock Paper: Collectivisation, Five-Year Plans &amp; Daily Life (1924–41) &mdash; Teacher Mark Scheme &amp; Grade 9 WAGOLLs</h1>
-    <div style="font-size: 0.85rem; color: #e2e8f0;">
-      Paper 3 (1HI0/30) &bull; Option 30: Russia and the Soviet Union, 1917–41 &bull; 52 Marks Total (48 + 4 SPaG) &bull; 1 hour 30 minutes
+
+    <section class="ms-section">
+    <div class="ms-section-bar">Section A: Modern Depth Study — Russia and the Soviet Union, 1917–41 (16 Marks)</div>
+    <div class="ms-sources-panel">
+      <div class="ms-panel-kicker">Sources &amp; Interpretations Reference</div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Source A <span class="ms-src-prov">&mdash; Official 1932 construction photograph of the Dnieper Hydroelectric Station, Ukraine (Public Domain).</span></div>
+          <div class="ms-src-img-wrap"><img src="../../images/russia_soviet_union/l14_b2_dnieproges_hydro_dam.jpg" alt="Source A"></div>
+          <div class="ms-src-text">Towering concrete dam buttresses, temporary railway tracks, timber scaffolding, and overhead cranes spanning the Dnieper River.</div>
+        </div>
     </div>
+    <article class="ms-question ms-keep-together" data-q-id="1" data-rubric-key="edexcel_1hi0.p3_q1_inference_4m">
+      <div class="q-header">
+        <h2>Question 1 — Source A Inference</h2>
+        <span class="marks-badge">4 Marks &bull; AO3: 4 marks (2 × 2m, 0 SPaG)</span>
+      </div>
+      <div class="q-stem">Give two things you can infer from Source A about Stalin’s First Five-Year Plan (1928–32).</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Source A Inference Marking Grid">
+        <thead><tr><th style="width:14%;">Element</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">No credit</td><td class="ms-mks">0</td><td>Copies or paraphrases the source without making an inference, or relies on outside knowledge.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Inference</td><td class="ms-mks">1 per</td><td>Valid deduction in the candidate's own words going beyond what is literally stated (up to 2 marks).</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Support</td><td class="ms-mks">1 per</td><td>Relevant short quotation or concrete detail from Source A supporting that inference (up to 2 marks).</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Award 1m for a valid inference in the pupil's own words + 1m for a supporting detail/quote from Source A (twice). Zero credit for own knowledge or provenance.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Valid inference: Stalin’s First Five-Year Plan prioritised enormous heavy-engineering and power projects.</li>
+            <li>Support: photograph displays towering concrete dam buttresses spanning a wide river under construction.</li>
+            <li>Valid inference: builders relied on large-scale industrial equipment and organised rail supply lines on site.</li>
+            <li>Support: photograph shows overhead cranes above the wall alongside temporary railway tracks along the bank.</li>
+            <li>Zero credit for outside knowledge about Magnitogorsk, Gulag labour, or Second Five-Year Plan targets.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_inference_4" data-marks="4" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 4/4 Marks</span>
+            <span class="ms-wagoll-wc">64 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Inference 1: The First Five-Year Plan prioritised gigantic heavy-engineering and electricity projects. Details in the source: Source A shows towering concrete dam buttresses stretching high across the wide Dnieper River.</p>
+            <p>Inference 2: Construction relied on organised transport networks and modern lifting machinery. Details in the source: The photograph shows temporary railway tracks running beside the embankment and heavy overhead cranes mounted above timber scaffolding.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="2" data-rubric-key="edexcel_1hi0.p3_q2_explain_12m">
+      <div class="q-header">
+        <h2>Question 2 — Causation (“Explain why...”)</h2>
+        <span class="marks-badge">12 Marks &bull; AO1: 6 marks • AO2: 6 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Explain why Stalin launched the rapid collectivisation of Soviet agriculture between 1928 and 1933.</div>
+      <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> The grain procurement crisis of 1927–28 and failings of the NEP &bull; Eliminating the kulaks and paying for Five-Year Plan machinery <em>(plus information of your own)</em></div>
+      
+      <table class="ms-rubric-table" aria-label="Explain Why (Modern Depth Study) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–3</td><td>Simple or generalised comment on causation; limited, unspecific historical knowledge.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">4–6</td><td>Identifies and describes relevant reasons using accurate detail, but analytical links remain implicit.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">7–9</td><td>Explains causes clearly using accurate, relevant knowledge. Note: fewer than three aspects of content caps responses at 8/12.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">10–12</td><td>Analytical explanation with a consistent line of reasoning across at least three distinct aspects, supported by precise, wide-ranging knowledge.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Three-aspect ceiling: fewer than three distinct aspects caps responses at Level 3 (max 8/12). Note (Summer 2025+): live Paper 3 offers Q2(a) OR Q2(b) — candidates answer ONE.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>1927–28 grain crisis exposed small strip farms withholding grain when state prices stayed low and goods were scarce.</li>
+            <li>Collective kolkhozy and Motor Tractor Stations aimed to mechanise farming and guarantee steady city bread supplies.</li>
+            <li>Without foreign loans, grain exports paid directly for imported American and German steel-mill machinery.</li>
+            <li>Dekulakisation targeted wealthier peasants as class enemies, deporting nearly two million families to frighten resistance.</li>
+            <li>Third aspect: Marxist ideology distrusted private farming, while attacking NEP let Stalin defeat Bukharin’s Rightists.</li>
+            <li>Collectivisation clamped Communist Party control over rural life despite devastating 1932–33 famine losses.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_12m_explain" data-marks="12" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 12/12 Marks</span>
+            <span class="ms-wagoll-wc">259 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One key reason Stalin launched collectivisation in 1928 was the grain procurement crisis and perceived failures of the NEP. Small peasant strip farms lacked modern tractors and held back grain whenever state buying prices dropped or basic goods like boots ran short. By winter 1927–28, Soviet cities faced bread queues and falling state grain collections, threatening the supply of food to urban factories. Stalin argued that merging tiny private plots into large collective kolkhozy and state sovkhozy served by Motor Tractor Stations would mechanise harvests and place grain securely in state hands for expanding industrial workforces.</p>
+            <p>A second major reason was paying for Five-Year Plan machinery while destroying wealthier kulaks as a rural class. Shut out from Western bank loans, the USSR could buy foreign turbines and steel furnaces only by exporting huge quantities of requisitioned grain. Labelling better-off peasants as greedy kulak enemies, Stalin launched Dekulakisation in late 1929. Red Army units and activist squads seized livestock and deported nearly two million kulak family members in sealed freight cars to Siberia, terrorising remaining villagers into signing collective membership forms.</p>
+            <p>A third reason was Marxist ideology and Stalin’s power struggle inside the Moscow Politburo. Communist doctrine viewed private peasant landholding as dangerous small-scale capitalism blocking a fully socialist economy. By pushing rapid collectivisation in 1928–29, Stalin also exposed Nikolai Bukharin’s moderate defence of the NEP as timid, removing the Right Opposition and cementing Party dominance inside every village. Consequently, ideological ambition, export targets, and political rivalry together drove rapid collectivisation despite the devastating 1932–33 famine across Ukraine and Kazakhstan.</p>
+          </div>
+        </div>
+    </article>
+  </section>
+
+  <section class="ms-section ms-section-break">
+    <div class="ms-section-bar">Section B: Sources &amp; Interpretations — Living Standards, Women &amp; Minorities (36 Marks incl. 4 SPaG)</div>
+    <div class="ms-sources-panel">
+      <div class="ms-panel-kicker">Sources &amp; Interpretations Reference</div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Source B <span class="ms-src-prov">&mdash; Official 1935 photograph at a Moscow Congress (Public Domain).</span></div>
+          <div class="ms-src-img-wrap"><img src="../../images/russia_soviet_union/l16_b1_soviet_women_factory_1930s.jpg" alt="Source B"></div>
+          <div class="ms-src-text">Joseph Stalin applauds celebrated female collective-farm Stakhanovites Maria Demchenko and Pasha Angelina.</div>
+        </div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Source C <span class="ms-src-prov">&mdash; Confidential diplomatic memorandum compiled in Moscow summarising conditions in Urals steel towns and Central Asia, 1937.</span></div>
+          
+          <div class="ms-src-text">“In new factory towns like Magnitogorsk, workers cram entire families into freezing wooden barracks sharing one communal kitchen and single corridor tap per forty people. Bread, boots, and soap vanish from state shops while strict internal passports stop peasants leaving villages freely. Meanwhile, Party orders shut mosques and Orthodox churches alike, punish absenteeism with Gulag camps, and forcibly deport entire Korean and Polish border communities east in sealed freight cars.”</div>
+        </div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Interpretation 1 <span class="ms-src-prov">&mdash; Sheila Fitzpatrick, social history of Stalinism (1999).</span></div>
+          
+          <div class="ms-src-text">“Between 1924 and 1941, rapid industrialisation and cultural expansion transformed opportunities for millions of previously excluded Soviet citizens. Free schooling pushed urban literacy past ninety per cent, state clinics cut infant mortality, women rose to make up forty per cent of industrial and engineering workforces supported by factory creches, and young workers who joined the Stakhanovite movement gained apartments, promotion, and genuine Soviet pride.”</div>
+        </div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Interpretation 2 <span class="ms-src-prov">&mdash; Orlando Figes, history of everyday life under Stalin (2007).</span></div>
+          
+          <div class="ms-src-text">“For the vast majority of Soviet workers, peasants, and non-Russian nationalities, 1928–41 brought falling living standards and tightening state repression. Real urban wages halved, families squeezed into single rooms inside crowded kommunalka flats lacking privacy, internal passports trapped villagers on starving collective farms, the 1936 Family Code pushed traditional motherhood onto overworked women, and ethnic minorities faced ruthless Russification and forced deportation.”</div>
+        </div>
+    </div>
+    <article class="ms-question" data-q-id="3a" data-rubric-key="edexcel_1hi0.p3_q3a_utility_8m">
+      <div class="q-header">
+        <h2>Question 3(a) — Source Utility (Sources B &amp; C)</h2>
+        <span class="marks-badge">8 Marks &bull; AO3: 8 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">How useful are Sources B and C for an enquiry into how far living standards and opportunities changed for Soviet citizens, women and minorities, 1924–41? Explain your answer, using Sources B and C and your knowledge of the historical context.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Source Utility (Sources B &amp; C) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple judgement on usefulness based on undeveloped content comments or generic provenance labels, with minimal contextual link.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–5</td><td>Judgement supported by valid comments on content and/or provenance plus accurate contextual knowledge; may be uneven across Sources B and C.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 3</td><td class="ms-mks">6–8</td><td>Developed judgement on usefulness for BOTH Sources B and C, integrating specific content, active provenance evaluation tied to the enquiry, and precise contextual knowledge.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Best-fit across Content, specific Provenance (Nature, Origin, or Purpose affecting value for the enquiry), and qualitative Own Knowledge. Do NOT compare the two sources or write an overall conclusion.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Source B content: Stalin personally applauds celebrated female pioneers Maria Demchenko and Pasha Angelina at Moscow Congress.</li>
+            <li>Source B provenance/context: official 1935 press showcase ignores double burden and 1936 Family Code restrictions on women.</li>
+            <li>Source C content: describes freezing Magnitogorsk barracks, internal passports, shut mosques, and Korean and Polish deportations.</li>
+            <li>Source C provenance/context: confidential 1937 diplomatic memo offers candid critique, though omits urban literacy and clinic gains.</li>
+            <li>Context: real wages plunged after 1928, literacy reached 94 per cent, and 172,000 Koreans were deported in 1937.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_utility_8" data-marks="8" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 8/8 Marks</span>
+            <span class="ms-wagoll-wc">219 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Source B is useful for showing how the Soviet state publicly promoted exceptional women into visible economic roles during the 1930s. The photograph shows Joseph Stalin applauding female farm pioneers Maria Demchenko and Pasha Angelina in 1935, proving the regime celebrated skilled women tractor drivers and Stakhanovites who shattered output quotas. However, as an official Moscow Congress press photograph designed to glorify Stalinist opportunity, it spotlights two rare celebrities rather than everyday family life. Own knowledge adds that women remained absent from Politburo power and faced heavier domestic burdens after Stalin’s conservative 1936 Family Code banned abortion and tightened divorce.</p>
+            <p>Source C is very useful for revealing the grim living standards and harsh repression endured by ordinary workers and minorities. Compiled privately in 1937 as a confidential diplomatic memorandum in Moscow rather than public newspaper propaganda, its frank tone carries high credibility. It exposes freezing Magnitogorsk barracks with one tap per forty people, missing soap and boots, strict 1932 internal passports trapping peasants on collectives, closed mosques and churches, and forced deportations of Polish and Korean border communities. Although one memo omits genuine gains such as urban literacy reaching ninety-four per cent and new Moscow Metro infrastructure, contextual knowledge confirms real wages fell sharply after 1928 while over one hundred and seventy thousand Koreans were deported eastward in 1937.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question ms-keep-together" data-q-id="3b" data-rubric-key="edexcel_1hi0.p3_q3b_interp_diff_4m">
+      <div class="q-header">
+        <h2>Question 3(b) — Main Difference Between Interpretations</h2>
+        <span class="marks-badge">4 Marks &bull; AO4: 4 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">What is the main difference between these views? Explain your answer, using details from both interpretations.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Main Difference Between Interpretations Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Identifies a vague or surface difference (or quotes contrasting snippets without defining the overall difference of view).</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Clearly defines the main overarching difference of view or emphasis, supported with brief targeted details or quotes from BOTH interpretations.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Refer strictly to Interpretations 1 and 2 (not Sources B/C). Zero marks for provenance or own knowledge.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Core clash: expanding social mobility and modern services versus falling wages, cramped living, and repression.</li>
+            <li>Interpretation 1 highlights “urban literacy past ninety per cent”, factory creches, and women in industry.</li>
+            <li>Interpretation 2 highlights “real urban wages halved”, crowded kommunalka flats, passports, and minority deportations.</li>
+            <li>Zero credit for provenance commentary or own contextual knowledge on Q3(b).</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_interp_diff_4" data-marks="4" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 4/4 Marks</span>
+            <span class="ms-wagoll-wc">76 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>The main difference is whether Soviet policies between 1924 and 1941 broadened real opportunity or worsened hardship and repression. Interpretation 1 stresses social progress, citing “urban literacy past ninety per cent”, state clinics, women reaching “forty per cent” of industrial jobs, and Stakhanovite rewards. By contrast, Interpretation 2 stresses falling living standards and control, noting “real urban wages halved”, cramped kommunalka rooms, internal passports trapping villagers, the restrictive 1936 Family Code, and forced deportations of minorities.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question ms-keep-together" data-q-id="3c" data-rubric-key="edexcel_1hi0.p3_q3c_interp_why_4m">
+      <div class="q-header">
+        <h2>Question 3(c) — Why Interpretations Differ</h2>
+        <span class="marks-badge">4 Marks &bull; AO4: 4 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Suggest one reason why Interpretations 1 and 2 give different views about how far living standards and opportunities changed for Soviet citizens, women and minorities, 1924–41. You may use Sources B and C to help explain your answer.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Why Interpretations Differ Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple matching assertion (such as &quot;Interp 1 used Source B&quot;), repeats Q3(b), or guesses generic author bias/date.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Explains why historians reached different views by explicitly linking specific details from Sources B and C (or differing focus) to the arguments in BOTH interpretations.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Best route for 4/4: link concrete details from Sources B and C directly to the contrasting claims in Interpretations 1 and 2. Generic author bias/nationality claims are capped at Level 1.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Historians reached opposing conclusions because they focused on different social groups and source records.</li>
+            <li>Interpretation 1 aligns with Source B’s showcase of honoured female Stakhanovites and expanding public opportunities.</li>
+            <li>Interpretation 2 aligns with Source C’s confidential report on crowded barracks, passports, and minority deportations.</li>
+            <li>Avoid generic author-bias, nationality, or publication-date guesses, which cap responses at Level 1.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_interp_why_4" data-marks="4" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 4/4 Marks</span>
+            <span class="ms-wagoll-wc">81 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One reason Interpretations 1 and 2 differ is that each historian focuses on different social groups and primary evidence shown in Sources B and C. Interpretation 1 highlights upwardly mobile skilled workers, state childcare, and celebrated female achievers like Maria Demchenko and Pasha Angelina praised beside Stalin in Source B. Interpretation 2 instead concentrates on everyday privation suffered by ordinary labourers, trapped peasants, and border nationalities, matching the grim Magnitogorsk barracks, internal passports, and minority deportations recorded privately in Source C.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="3d" data-rubric-key="edexcel_1hi0.p3_q3d_interp_verdict_16m_spag">
+      <div class="q-header">
+        <h2>Question 3(d) — Evaluative Judgement (Interpretation 2)</h2>
+        <span class="marks-badge">16 Marks + 4 SPaG &bull; AO4: 16 marks • +4 SPaG</span>
+      </div>
+      <div class="q-stem">How far do you agree with Interpretation 2 about how far living standards and opportunities changed for Soviet citizens, women and minorities, 1924–41? Explain your answer, using both interpretations and your knowledge of the historical context.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Evaluate Interpretations (+4 SPaG) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–4</td><td>Simple agreement or disagreement with little supporting detail or surface paraphrase only.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">5–8</td><td>Evaluates mainly one interpretation or uses limited contextual knowledge to support assertions.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">9–12</td><td>Evaluates BOTH interpretations using accurate contextual knowledge and reaches a reasoned judgement, though comment on how views are conveyed may be thin or missing.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">13–16</td><td>Sustained, criteria-led judgement weighing BOTH interpretations with rich own knowledge and explicit explanation of HOW each historian conveys their view (tone, language, or emphasis).</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Level 4 requires evaluating BOTH interpretations with precise own knowledge AND indicating HOW each author conveys their view (tone, language, emphasis, or selection of details). Do NOT critique Sources B &amp; C provenance.</div>
+      <table class="ms-spag-table" aria-label="SPaG Performance Grid (0–4 Marks)">
+        <thead><tr><th style="width:12%;text-align:center;">SPaG</th><th>SPaG Performance Grid (0–4 Marks)</th></tr></thead>
+        <tbody>
+          <tr style="background:#ffffff;"><td class="ms-mks" style="width:12%;">0</td><td>No rewardable material, or response does not meet the threshold criteria for SPaG.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-mks" style="width:12%;">1</td><td>Threshold performance: spelling and punctuation are reasonably accurate and meaning is generally clear, though specialist terms are limited.</td></tr>
+          <tr style="background:#ffffff;"><td class="ms-mks" style="width:12%;">2–3</td><td>Intermediate performance: spelling and punctuation show considerable accuracy, meaning is consistently clear, and a sound range of historical terms is used.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-mks" style="width:12%;">4</td><td>High performance: spelling and punctuation are consistently accurate with effective control of grammar, using a wide range of specialist historical terms naturally.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Orlando Figes conveys hardship through stark phrasing: “squeezed into single rooms” and “tightening state repression”.</li>
+            <li>Evidence for Interp 2: halved urban wages, kommunalki flats, 1932 internal passports, 1936 Family Code, 1937 deportations.</li>
+            <li>Sheila Fitzpatrick conveys mobility through constructive terms: “transformed opportunities” and “genuine Soviet pride”.</li>
+            <li>Evidence for Interp 1: 94 per cent urban literacy, free clinics, women reaching 40 per cent industry and 70 per cent doctors.</li>
+            <li>Balanced verdict: real gains in literacy and female careers existed, yet daily material hardship and repression hit most citizens.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_interp_verdict_16" data-marks="16" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 16/16 (+4 SPaG) Marks</span>
+            <span class="ms-wagoll-wc">362 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>I largely agree with Interpretation 2 that everyday living standards fell sharply and state repression tightened for most Soviet citizens, women, and minorities after 1928, although Interpretation 1 rightly captures real gains in education, healthcare, and career mobility.</p>
+            <p>On the one hand, Interpretation 2 reveals the severe material price hidden behind Five-Year Plan steel statistics. Orlando Figes uses bleak, concrete phrasing such as “squeezed into single rooms” and “tightening state repression” to focus attention on ordinary household misery. Because Gosplan starved shoes, clothing, and housing to fund Magnitogorsk and Dnieproges, real urban wages dropped roughly in half after 1928 while bread queues lengthened. Even in Moscow, families shared crowded kommunalka flats with one kitchen and little privacy, while strict labour laws punished lateness with dismissal or Gulag sentences. After 1932, internal passports barred peasants from leaving starving collective farms, where grain seizures caused devastating famine across Ukraine and Kazakhstan. For women, closing Kollontai’s Zhenotdel in 1930 and passing the 1936 Family Code restricted abortion and divorce, forcing mothers to carry factory shifts plus housework. Meanwhile, ethnic minorities suffered Russification, Hujum veil-burning clashes in Central Asia, closed mosques and churches, and forced deportation of Polish and Korean border communities in 1937.</p>
+            <p>On the other hand, Interpretation 1 explains why many younger citizens still believed Soviet rule brought dramatic progress compared with tsarist poverty. Sheila Fitzpatrick selects positive, forward-looking wording such as “transformed opportunities” and “genuine Soviet pride” to underline real upward mobility. Free compulsory schooling pushed urban literacy past ninety-four per cent by 1939; state clinics, paid holidays, and the marble Moscow Metro improved public services during the mid-1930s. Above all, women entered skilled professions on a remarkable scale, making up forty per cent of industrial workers and seventy per cent of Soviet doctors alongside celebrated Stakhanovites like Pasha Angelina, while mass unemployment vanished during the global Great Depression.</p>
+            <p>Overall, judging by how daily life felt for the majority of families and non-Russian nationalities, Interpretation 2 holds the stronger argument. Literacy drives, clinics, and new female careers clearly reshaped Soviet society, yet falling real wages, cramped kommunalki, passport controls, double burdens, and violent minority deportations outweighed those gains for most citizens by 1941.</p>
+          </div>
+        </div>
+    </article>
+  </section>
+
+    <footer class="ms-footer">
+      HistoryStep • Independent Practice Resource (aligned to Pearson Edexcel GCSE History 1HI0) • Not affiliated with or endorsed by Pearson Education Ltd.
+    </footer>
   </div>
-
-  
-    <div class="card">
-      <div class="q-head">
-        <span class="q-title">Question 1 • Source A Inference</span>
-        <span class="marks">4 Marks (AO3)</span>
-      </div>
-      <div class="stem">Give two things you can infer from Source A about Stalin’s First Five-Year Plan (1928–32).</div>
-      <div class="ladder"><strong>Marking Rule (4 Marks):</strong> Award 1m per valid inference in the pupil’s own words (up to 2m) + 1m per supporting detail quoted or closely referenced from Source A (up to 2m). Zero own knowledge credited.</div>
-      <div class="note-box"><strong>Examiner Standardisation Guidance:</strong> Accept inferences on enormous scale of heavy engineering/power infrastructure and intensive construction transport/equipment (0 own knowledge).</div>
-      <div class="wagoll">
-        <div class="w-label">Grade 9 Exemplar Model Answer:</div>
-        <p><strong>(i) Inference:</strong> Stalin’s Five-Year Plan prioritised gigantic heavy engineering and electricity projects across major rivers. <em>Detail:</em> Source A shows enormous concrete dam buttresses spanning across the river with towering multi-storey structures under construction.</p><p><strong>(ii) Inference:</strong> Industrial building relied on large-scale machinery and organised rail supply lines on site. <em>Detail:</em> The photograph shows cranes hoisted high above the dam wall and curved rail tracks running along the river embankment.</p>
-      </div>
-    </div>
-
-  
-    <div class="card">
-      <div class="q-head">
-        <span class="q-title">Question 2 • Causation (&quot;Explain why...&quot;)</span>
-        <span class="marks">12 Marks (AO1/AO2)</span>
-      </div>
-      <div class="stem">Explain why Stalin launched the rapid collectivisation of Soviet agriculture between 1928 and 1933. Stimulus: The grain procurement crisis of 1927–28 and failings of the NEP · Eliminating the kulaks and paying for Five-Year Plan machinery + own knowledge.</div>
-      <div class="ladder"><strong>Level 1 (1–3m):</strong> Simple/generalised answer. <strong>Level 2 (4–6m):</strong> Explains causes descriptively or relies narrowly on stimulus (max 8m if &lt;3 aspects). <strong>Level 3 (7–9m):</strong> Analytical explanation with specific contextual detail. <strong>Level 4 (10–12m):</strong> Sustained, prioritised causation across 3 distinct aspects (2 stimulus + 1 own) using precise historical knowledge.</div>
-      <div class="note-box"><strong>Examiner Standardisation Guidance:</strong> Develop both stimulus bullets + 3rd distinct factor (ideological socialism in the countryside + defeating Bukharin’s Right Opposition in 1928–29).</div>
-      <div class="wagoll">
-        <div class="w-label">Grade 9 Exemplar Model Answer:</div>
-        <p>First, the 1927–28 grain procurement crisis convinced Stalin that the New Economic Policy (NEP) was failing to feed expanding industrial cities. Although peasant households recovered production after 1921, tiny strip farms lacked tractors and held back grain whenever state prices stayed too low or consumer goods like boots were scarce. By winter 1927–28, cities ran short of bread while state exports collapsed. Stalin believed forcing small farms into large, mechanised collective farms (<em>kolkhozy</em>) and state farms (<em>sovkhozy</em>) supplied by Motor Tractor Stations would finally raise efficiency and place grain reliably in state hands.</p><p>Second, collectivisation was driven both by urgent desire to finance Five-Year Plan machinery and by ruthless determination to destroy the “kulaks” as a class. Lacking foreign loans after 1917, the USSR could only pay for imported German and American steel furnaces by exporting millions of tonnes of requisitioned Soviet grain. Calling wealthier peasant farmers “kulak bloodsuckers”, Stalin launched Dekulakisation in late 1929—seizing livestock, arresting resistance leaders, and deporting nearly two million “kulak” families on cattle trains to Siberian settlements to terrify surviving villagers into signing collective membership forms.</p><p>Finally, rapid collectivisation served Stalin’s ideological and political triumph in Moscow. Marxist theory distrusted private peasant smallholding as petty capitalism blocking true communism, while Stalin weaponised the grain crisis in 1928–29 to defeat Nikolay Bukharin’s moderate defence of the NEP. Turning villages into state-supervised <em>kolkhozy</em> gave Communist Party plenipotentiaries direct control over rural life—even after ruthless grain seizures triggered devastating famine across Ukraine and Kazakhstan in 1932–33.</p>
-      </div>
-    </div>
-
-  
-    <div class="card">
-      <div class="q-head">
-        <span class="q-title">Question 3(a) • Source Utility (Sources B &amp; C)</span>
-        <span class="marks">8 Marks (AO3)</span>
-      </div>
-      <div class="stem">Study Sources B and C. How useful are Sources B and C for an enquiry into how far living standards and opportunities changed for Soviet citizens, women and minorities, 1924–41? Explain your answer, using Sources B and C and your knowledge of the historical context.</div>
-      <div class="ladder"><strong>Level 1 (1–2m):</strong> Simple comments or uncontextualised provenance claims. <strong>Level 2 (3–5m):</strong> Evaluates content/context OR provenance in isolation. <strong>Level 3 (6–8m):</strong> Balanced utility evaluation of BOTH Sources B and C integrating content, specific provenance (Nature/Origin/Purpose affecting value), and precise contextual knowledge. No comparison needed.</div>
-      <div class="note-box"><strong>Examiner Standardisation Guidance:</strong> Evaluate Source B (official Congress photograph celebrating celebrated female Stakhanovites vs narrow regime showcase omitting urban overcrowding &amp; Stalin’s 1936 Family Code conservatism) and Source C (candid confidential diplomatic summary revealing communal living strain, internal passports &amp; minority persecution).</div>
-      <div class="wagoll">
-        <div class="w-label">Grade 9 Exemplar Model Answer:</div>
-        <p>Source B is useful for demonstrating how Soviet state policy actively promoted educated women into public industrial and agricultural prominence during the 1930s. Photographing Joseph Stalin personally applauding celebrated female collective-farm heroines Maria Demchenko and Pasha Angelina in 1935 confirms that the regime rewarded women who drove tractors or broke Stakhanovite output records. However, because it is an official Moscow Congress press shot showcasing two famous state celebrities, it ignores ordinary mothers struggling with heavy factory shifts and zero senior Politburo power—and omits Stalin’s conservative 1936 Family Code banning abortion and tightening divorce after the 1920s freedoms under Zhenotdel.</p><p>Source C provides crucial balance from the opposite angle, revealing severe material hardship and repression across cities and border regions. Compiled privately in 1937 as confidential Moscow diplomatic intelligence rather than anti-Soviet newspaper agitation, its sharp account of overcrowded Magnitogorsk barracks, internal passports restricting peasant movement (1932), consumer shortages, and mass deportations of Korean and Polish minorities carries high credibility. Although one foreign memo overlooks genuine progress in urban literacy (reaching 94 per cent) and new Moscow Metro infrastructure, historical context corroborates that consumer real wages fell sharply after 1928 while over 172,000 Soviet Koreans and tens of thousands of border minorities faced forced deportation by 1937.</p>
-      </div>
-    </div>
-
-  
-    <div class="card">
-      <div class="q-head">
-        <span class="q-title">Question 3(b) • Main Difference Between Interpretations 1 &amp; 2</span>
-        <span class="marks">4 Marks (AO4)</span>
-      </div>
-      <div class="stem">Study Interpretations 1 and 2. They give different views about how far living standards and opportunities changed for Soviet citizens, women and minorities, 1924–41. What is the main difference between these views?</div>
-      <div class="ladder"><strong>Level 1 (1–2m):</strong> Identifies surface difference without supporting detail from both interpretations. <strong>Level 2 (3–4m):</strong> Clearly identifies the fundamental difference of view supported by brief, targeted quotes or details from BOTH Interpretation 1 and Interpretation 2.</div>
-      <div class="note-box"><strong>Examiner Standardisation Guidance:</strong> Contrast social mobility, literacy &amp; female workplace advancement vs collapsed real wages, cramped living, Family Code reversals &amp; minority deportation.</div>
-      <div class="wagoll">
-        <div class="w-label">Grade 9 Exemplar Model Answer:</div>
-        <p>The main difference concerns whether Soviet social changes between 1924 and 1941 expanded opportunities or worsened hardship and control. Interpretation 1 stresses broad social mobility and progress: “urban literacy past ninety per cent”, state clinics, women reaching “forty per cent” of industry and engineering, and rewards for Stakhanovite workers. By contrast, Interpretation 2 argues living standards collapsed: “real urban wages halved”, families endured crowded <em>kommunalka</em> flats, internal passports trapped peasants, and ethnic minorities suffered deportation.</p>
-      </div>
-    </div>
-
-  
-    <div class="card">
-      <div class="q-head">
-        <span class="q-title">Question 3(c) • Why Interpretations 1 &amp; 2 Give Different Views</span>
-        <span class="marks">4 Marks (AO4)</span>
-      </div>
-      <div class="stem">Suggest one reason why Interpretations 1 and 2 give different views about how far living standards and opportunities changed for Soviet citizens, women and minorities, 1924–41. You may use Sources B and C to help explain your answer.</div>
-      <div class="ladder"><strong>Level 1 (1–2m):</strong> Asserts simplistic matching ("Interp 1 used Source B") or guesses author bias. <strong>Level 2 (3–4m):</strong> Clearly explains why the historians reached contrasting views by linking explicit evidence/details from Sources B and C (or differing thematic emphasis) directly to both interpretations.</div>
-      <div class="note-box"><strong>Examiner Standardisation Guidance:</strong> Connect Source B’s Stakhanovite/female pioneer showcase to Interp 1 and Source C’s Magnitogorsk barracks, internal passports &amp; minority deportations to Interp 2.</div>
-      <div class="wagoll">
-        <div class="w-label">Grade 9 Exemplar Model Answer:</div>
-        <p>The two historians give contrasting views because they examine different groups and evidence represented in Sources B and C. Interpretation 1 highlights upwardly mobile skilled workers, state childcare, and celebrated female achievers like Maria Demchenko and Pasha Angelina honoured alongside Stalin in Source B. Interpretation 2 instead centres on the daily privations of ordinary labourers, village families, and persecuted border nationalities, matching the grim living conditions and deportations recorded confidentially in Source C.</p>
-      </div>
-    </div>
-
-  
-    <div class="card">
-      <div class="q-head">
-        <span class="q-title">Question 3(d) • Evaluative Judgement (Interpretation 2)</span>
-        <span class="marks">16 Marks (AO4) + 4 SPaG</span>
-      </div>
-      <div class="stem">How far do you agree with Interpretation 2 about how far living standards and opportunities changed for Soviet citizens, women and minorities, 1924–41? Explain your answer, using both interpretations and your knowledge of the historical context.</div>
-      <div class="ladder"><strong>Level 1 (1–4m):</strong> Simple agreement/rejection. <strong>Level 2 (5–8m):</strong> Limited own knowledge or evaluation of one interpretation. <strong>Level 3 (9–12m):</strong> Evaluates BOTH interpretations using contextual knowledge. <strong>Level 4 (13–16m + 4 SPaG):</strong> Sustained, criteria-led judgement weighing BOTH interpretations with rich own knowledge and explicit comment on HOW each author conveys their argument (tone, selection of detail, or emphasis).</div>
-      <div class="note-box"><strong>Examiner Standardisation Guidance:</strong> Weigh Figes (kommunalki, falling wages, rationing, 1932 passports, 1936 Family Code burden, 1932–33 Ukraine/Kazakhstan famine &amp; minority deportations) against Fitzpatrick (94% literacy, Moscow Metro, free clinics, women reaching 40% workforce/doctors, Stakhanovite advancement).</div>
-      <div class="wagoll">
-        <div class="w-label">Grade 9 Exemplar Model Answer:</div>
-        <p>Interpretation 2 delivers a powerful corrective to Soviet propaganda by exposing the harsh material cost borne by workers, families, and minorities between 1928 and 1941. Orlando Figes chooses bleak, concrete phrasing—“squeezed into single rooms” and “tightening state repression”—to spotlight daily exhaustion beneath Five-Year Plan steel statistics. Because Gosplan starved consumer textiles, shoes, and housing to build Magnitogorsk and Dnieproges, real urban wages plunged roughly fifty per cent after 1928 while queues haunted bread shops. Even in Moscow, families lived inside cramped communal apartments (<em>kommunalki</em>) sharing one kitchen and watching out for informers, while workers late by twenty minutes risked dismissal or Gulag sentences. After 1932 internal passports effectively barred peasants from fleeing starving collectives, where 1932–33 grain seizures killed millions in Ukraine and Kazakhstan. For women, Stalin closed Alexandra Kollontai’s Zhenotdel department in 1930 and passed the 1936 Family Code—outlawing abortion and hiking divorce fees—leaving working wives crushed by a double burden of factory shifts and housework. Meanwhile, Stalin’s “Terror” devastated ethnic minorities through forced <em>Hujum</em> veil-burning campaigns in Central Asia, shutting religious schools, and deporting entire Polish, German, and 172,000 Korean border families eastwards in 1937.</p><p>However, Interpretation 1 reveals why millions still felt loyalty and saw genuine advancement compared with tsarist poverty before 1917. Sheila Fitzpatrick uses constructive, comparative terms—“transformed opportunities” and “genuine Soviet pride”—to capture dramatic structural gains. Free compulsory schooling eradicated adult illiteracy so over 94 per cent of urban citizens could read by 1939; workers enjoyed paid holidays, free factory clinics, and dazzling Moscow Metro marble stations built by 1935. Above all, women seized unprecedented professional roles—comprising 40 per cent of industrial workers, 70 per cent of Soviet doctors, and celebrated engineers or Stakhanovite heroines like Pasha Angelina—while the USSR abolished tsarist unemployment even during the global 1930s Great Depression.</p><p>Overall, I largely agree with Interpretation 2 on everyday material living standards and minority persecution. Stalin undeniably delivered rapid urban literacy, public healthcare, and extraordinary new career mobility for young female professionals and Stakhanovites; yet for most Soviet families and non-Russian minorities, those gains were outweighed by falling wages, cramped <em>kommunalki</em>, passport controls, double domestic burdens, and brutal state repression by 1941.</p>
-      </div>
-    </div>
-
-  <div class="card">
-    <div class="q-head">
-      <span class="q-title">Question 3(d) • SPaG Marking Criteria</span>
-      <span class="marks">Up to 4 Marks</span>
-    </div>
-    <table class="spag-grid">
-      <tr><th>Marks</th><th>Performance Descriptor</th></tr>
-      <tr><td><strong>0</strong></td><td>Nothing written or threshold performance not reached.</td></tr>
-      <tr><td><strong>1</strong></td><td>Reasonably accurate spelling and punctuation; limited specialist historical terminology.</td></tr>
-      <tr><td><strong>2–3</strong></td><td>Considerable accuracy in spelling, punctuation, and grammar; good range of specialist terms used appropriately.</td></tr>
-      <tr><td><strong>4</strong></td><td>High accuracy throughout; wide range of specialist terminology deployed consistently to build sharp historical argument.</td></tr>
-    </table>
-  </div>
-
-  <footer style="text-align: center; font-size: 0.72rem; color: #475569; border-top: 1px solid #cbd5e1; padding-top: 8px; margin-top: 12px;">
-    <strong>HistoryStep</strong> &bull; Independent Practice Material (for Edexcel 1HI0 Paper 3) &bull; Not endorsed by Pearson Education Ltd.
-  </footer>
 </body>
 </html>

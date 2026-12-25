@@ -1,105 +1,732 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="UTF-8">
-  <title>Hub Summative Mock Paper 1 — Teacher Mark Scheme &amp; Grade 9 WAGOLLs (1HI0/13)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="hs-ms-schema" content="canonical-v1">
+  <meta name="hs-ms-board" content="edexcel_1hi0">
+  <meta name="hs-ms-unit" content="migrants_britain">
+  <meta name="hs-ms-total-marks" content="52">
+  <meta name="hs-ms-spag-marks" content="4">
+  <title>Hub Summative Mock Paper 1: Notting Hill 1958–59, Sandwich &amp; Canterbury, Migration Causes &amp; Laws — Teacher Mark Scheme | HistoryStep</title>
   <style>
-    @page { size: A4 portrait; margin: 12mm 14mm; }
-    * { box-sizing: border-box; font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; }
-    body { margin: 0 auto; padding: 0; color: #0f172a; font-size: 9.2pt; line-height: 1.5; }
-    .banner { background: linear-gradient(135deg, #0f766e 0%, #115e59 100%); color: #fff; padding: 18px 22px; border-radius: 8px; margin-bottom: 16px; }
-    .q-card { border: 1.4px solid #cbd5e1; border-radius: 7px; padding: 14px 16px; margin-bottom: 14px; background: #fff; page-break-inside: avoid; break-inside: avoid; }
-    .q-hdr { display: flex; justify-content: space-between; align-items: center; border-bottom: 1.5px solid #e2e8f0; padding-bottom: 6px; margin-bottom: 8px; font-weight: 800; color: #0f766e; text-transform: uppercase; font-size: 8.5pt; }
-    .stem { font-weight: 800; font-size: 9.8pt; color: #0f172a; margin-bottom: 8px; }
-    .rubric { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 7px 11px; font-size: 8.4pt; margin-bottom: 8px; color: #134e4a; }
-    .wagoll { background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 5px; padding: 10px 12px; font-size: 8.9pt; line-height: 1.55; }
-    .wagoll-lbl { font-size: 7.8pt; font-weight: 800; color: #047857; text-transform: uppercase; margin-bottom: 4px; }
+    *, *::before, *::after { box-sizing: border-box; }
+    @page { size: A4 portrait; margin: 11mm 12mm 13mm 12mm; }
+    body {
+      margin: 0 auto;
+      padding: 16px;
+      max-width: 210mm;
+      font-family: 'Inter', -apple-system, 'Segoe UI', Arial, sans-serif;
+      font-size: 8.6pt;
+      line-height: 1.42;
+      color: #0f172a;
+      background: #f1f5f9;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+    .no-print {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 10px;
+    }
+    .no-print a { color: #0f284e; text-decoration: none; font-weight: 700; font-size: 8.8pt; }
+    .no-print button {
+      background: #0f284e;
+      color: #ffffff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 8.4pt;
+      cursor: pointer;
+    }
+    .ms-sheet {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 16px 18px;
+    }
+    .ms-header {
+      background: #0f284e;
+      color: #ffffff;
+      border-radius: 5px;
+      padding: 13px 16px;
+      margin-bottom: 10px;
+      border-bottom: 4px solid #991b1b;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .ms-kicker {
+      font-size: 7pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #e2e8f0;
+      margin-bottom: 3px;
+    }
+    .ms-header h1 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 13.8pt;
+      font-weight: 700;
+      line-height: 1.22;
+      margin: 0 0 4px 0;
+      color: #ffffff;
+    }
+    .ms-sub { font-size: 8pt; color: #f1f5f9; }
+    .ms-code-box {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 4px;
+      padding: 6px 10px;
+      text-align: right;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ms-code-val { font-size: 11.5pt; font-weight: 900; line-height: 1.15; }
+    .ms-code-meta { font-size: 7.4pt; color: #f1f5f9; margin-top: 2px; font-weight: 600; }
+    .ms-overview {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #0f284e;
+      border-radius: 4px;
+      padding: 7px 11px;
+      font-size: 7.7pt;
+      color: #334155;
+      margin-bottom: 12px;
+      line-height: 1.38;
+    }
+    .ms-section-bar {
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 8.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 6px 11px;
+      border-radius: 4px;
+      margin: 12px 0 9px 0;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .ms-section-break { margin-top: 14px; }
+    .ms-sources-panel {
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      border-radius: 4px;
+      padding: 8px 11px;
+      margin-bottom: 11px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-panel-kicker {
+      font-size: 7.1pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0f284e;
+      margin-bottom: 6px;
+    }
+    .ms-src-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 9px;
+      margin-bottom: 6px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-src-card:last-child { margin-bottom: 0; }
+    .ms-src-label { font-size: 7.6pt; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
+    .ms-src-prov { font-weight: 500; color: #475569; font-style: italic; }
+    .ms-src-img-wrap { margin: 4px 0; text-align: center; }
+    .ms-src-img-wrap img { max-width: 100%; max-height: 145px; object-fit: contain; border: 1px solid #cbd5e1; border-radius: 2px; }
+    .ms-src-text { font-family: 'Lora', Georgia, 'Times New Roman', serif; font-size: 7.8pt; line-height: 1.4; color: #1e293b; }
+    .ms-question {
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      background: #ffffff;
+    }
+    .ms-keep-together { break-inside: avoid; page-break-inside: avoid; }
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 2px solid #0f284e;
+      padding-bottom: 4px;
+      margin-bottom: 7px;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .q-header h2 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 10.6pt;
+      font-weight: 700;
+      color: #0f284e;
+      margin: 0;
+    }
+    .marks-badge {
+      background: #991b1b;
+      color: #ffffff;
+      font-size: 7pt;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .q-stem {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3.5px solid #0f284e;
+      padding: 6px 9px;
+      border-radius: 3px;
+      margin-bottom: 7px;
+      line-height: 1.38;
+      break-inside: avoid;
+      break-after: avoid;
+    }
+    .ms-stimulus {
+      font-size: 7.7pt;
+      color: #334155;
+      margin: 0 0 7px 0;
+      padding: 4px 8px;
+      background: #f8fafc;
+      border: 1px dashed #94a3b8;
+      border-radius: 3px;
+    }
+    .ms-followup-stems {
+      border: 1px solid #64748b;
+      border-radius: 3px;
+      overflow: hidden;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      font-weight: 700;
+      color: #1e293b;
+      break-inside: avoid;
+    }
+    .ms-followup-stems div { padding: 3.5px 8px; border-bottom: 1px solid #cbd5e1; background: #f8fafc; }
+    .ms-followup-stems div:last-child { border-bottom: none; }
+    .ms-rubric-table, .ms-spag-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 0 5px 0;
+      font-size: 7.4pt;
+      line-height: 1.32;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-rubric-table th, .ms-spag-table th {
+      background: #0f284e;
+      color: #ffffff;
+      text-align: left;
+      padding: 4px 6px;
+      font-size: 7.1pt;
+      font-weight: 700;
+      border: 1px solid #0f284e;
+    }
+    .ms-rubric-table td, .ms-spag-table td {
+      padding: 4px 6px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+    .ms-lvl { font-weight: 800; white-space: nowrap; color: #0f172a; }
+    .ms-mks { font-weight: 700; text-align: center; white-space: nowrap; color: #0f284e; }
+    .ms-ceiling-note {
+      font-size: 7pt;
+      color: #475569;
+      margin: 0 0 7px 0;
+      line-height: 1.32;
+      font-style: italic;
+    }
+    .ms-indicative {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 10px;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      line-height: 1.35;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-box-label {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0f284e;
+      margin-bottom: 3px;
+    }
+    .ms-indicative ul { margin: 0; padding-left: 15px; }
+    .ms-indicative li { margin-bottom: 2px; }
+    .ms-indicative li:last-child { margin-bottom: 0; }
+    .ms-wagoll {
+      background: #fffdfb;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #991b1b;
+      border-radius: 3px;
+      padding: 8px 11px;
+      margin-bottom: 4px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-wagoll-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 3px;
+      margin-bottom: 5px;
+      gap: 8px;
+    }
+    .ms-wagoll-badge {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #991b1b;
+    }
+    .ms-wagoll-wc { font-size: 6.8pt; font-weight: 700; color: #64748b; white-space: nowrap; }
+    .ms-wagoll-prose {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 8.3pt;
+      line-height: 1.44;
+      color: #1e293b;
+    }
+    .ms-wagoll-prose p { margin: 0 0 6px 0; }
+    .ms-wagoll-prose p:last-child { margin-bottom: 0; }
+    .ms-option-block {
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px dashed #94a3b8;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-option-block:first-of-type { margin-top: 6px; }
+    .ms-option-head {
+      font-size: 8.1pt;
+      color: #0f284e;
+      margin: 0 0 5px 0;
+      line-height: 1.32;
+    }
+    .ms-footer {
+      border-top: 1px solid #cbd5e1;
+      padding-top: 6px;
+      margin-top: 10px;
+      font-size: 6.9pt;
+      color: #475569;
+      text-align: center;
+      line-height: 1.35;
+    }
+    @media print {
+      body { padding: 0; max-width: none; background: #ffffff; }
+      .no-print { display: none !important; }
+      .ms-sheet { border: none; border-radius: 0; padding: 0; }
+      .ms-section-break { page-break-before: auto; break-before: auto; }
+    }
   </style>
 </head>
-<body>
-  <div class="banner" data-department-name="The History Department">
-    <div style="font-size: 7.8pt; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: #99f6e4;">
-      <span class="school-brand-target">The History Department</span> &bull; Pearson Edexcel GCSE History Paper 1 Option 13 (1HI0/13)
-    </div>
-    <h1 style="margin: 4px 0; font-size: 15pt;">Hub Summative Mock Paper 1 — Mark Scheme &amp; Grade 9 WAGOLLs</h1>
-    <div style="font-size: 8.8pt; color: #ccfbf1;">48 Content Marks + 4 SPaG = 52 Marks Total &bull; Section A: Notting Hill (16m) &amp; Section B: Migrants in Britain (36m)</div>
+<body data-department-name="The History Department">
+  <div class="no-print">
+    <a href="/?unit=migrants_britain&amp;view=mock-exams">&larr; Back to Mock Exams Hub</a>
+    <button type="button" onclick="window.print()">Print / Save A4 PDF</button>
   </div>
 
-  <div class="q-card">
-    <div class="q-hdr"><span>Section A &bull; Question 1: Describe Two Features</span><span>4 Marks (2 &times; 2m)</span></div>
-    <div class="rubric">Award 1 mark for identifying a valid feature and 1 mark for supporting specific W11 historical detail on each sub-question.</div>
-    <div class="wagoll">
-      <div class="wagoll-lbl">(a) Describe one feature of All Saints Road as a centre of Caribbean life in Notting Hill in the 1960s. [2 / 2 Marks]</div>
-      <p style="margin: 0 0 8px 0;">One feature of All Saints Road in the 1960s was its cluster of Black-owned social and cultural venues serving North Kensington’s Caribbean community. Anchored by Frank Crichlow’s Mangrove Restaurant at No. 8 alongside barber shops, record stalls, and domino cafés, the street acted as an everyday meeting place for Trinidadian and Jamaican workers, musicians, and writers.</p>
-      <div class="wagoll-lbl">(b) Describe one feature of the Notting Hill Housing Trust founded in 1963. [2 / 2 Marks]</div>
-      <p style="margin: 0;">One feature of the Notting Hill Housing Trust was its charitable mission to replace Rachman-style multi-occupied slums with clean, affordable flats. Founded in 1963 by minister Bruce Kenrick using donations and council loans, the Trust bought overcrowded Victorian townhouses across North Kensington and rehoused nearly 1,000 residents at fair rents within five years.</p>
-    </div>
-  </div>
+  <div class="ms-sheet">
+    <header class="ms-header">
+      <div>
+        <div class="ms-kicker"><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Pearson Edexcel GCSE (9–1) History (1HI0)</div>
+        <h1>Hub Summative Mock Paper 1: Notting Hill 1958–59, Sandwich &amp; Canterbury, Migration Causes &amp; Laws — Teacher Mark Scheme</h1>
+        <div class="ms-sub">Migrants in Britain, c800–present and Notting Hill, c1948–c1970 &bull; Boundary: c800–present</div>
+      </div>
+      <div class="ms-code-box">
+        <div class="ms-code-val">1HI0/13</div>
+        <div class="ms-code-meta">52 Marks (48 Content + 4 SPaG)</div>
+        <div class="ms-code-meta">1 hour 20 minutes</div>
+      </div>
+    </header>
 
-  <div class="q-card">
-    <div class="q-hdr"><span>Section A &bull; Question 2(a): Source Utility (Sources A &amp; B)</span><span>8 Marks (AO3)</span></div>
-    <div class="stem">How useful are Sources A and B for an enquiry into responses to racial violence in Notting Hill in 1958 and 1959?</div>
-    <div class="rubric"><strong>Level 3 (6–8 Marks):</strong> Evaluates the utility of BOTH Sources A and B for the specified enquiry using valid criteria, integrating source content, provenance (nature/origin/purpose), and precise Notting Hill contextual knowledge.</div>
-    <div class="wagoll">
-      <div class="wagoll-lbl">Grade 9 Model Answer (8 / 8 Marks):</div>
-      <div><strong>Source A</strong> is highly useful for an enquiry into responses to racial violence in Notting Hill in 1958–59 because it captures the contrasting judicial and street-level policing responses to the August–September 1958 riots. Its content records Mr Justice Salmon’s landmark four-year Old Bailey prison sentences against nine white ‘Teddy Boy’ attackers armed with iron bars, proclaiming equality under the law, while simultaneously noting Black residents’ anger at Notting Hill police arresting Black householders who defended homes on Bramley Road. From contextual knowledge, over 140 people—roughly two-thirds white, alongside many Black self-defenders carrying protective tools—were arrested across four nights of rioting sparked around Latimer Road and Blenheim Crescent. As a contemporary local <em>Kensington News</em> court report written in September 1958, Source A reliably preserves verbatim Old Bailey sentencing remarks and local grievances, though its September 1958 date means it cannot show how policing trust deteriorated further after Kelso Cochrane’s unsolved murder in May 1959.<br><br><strong>Source B</strong> strongly complements Source A by illuminating how Caribbean leaders and residents organised positive cultural and political resistance rather than remaining passive victims. Claudia Jones explains that the televised January 1959 St Pancras Town Hall ‘Caribbean Carnival’ showcased steelbands and calypso to counter hostile press stereotypes after Blenheim Crescent attacks, while raising money for Black youths’ legal defence fines. Contextual knowledge confirms that Jones had founded Britain’s first major Black newspaper, the <em>West Indian Gazette</em>, in March 1958 and soon helped lead the Inter-Racial Friendship Co-ordinating Council after Kelso Cochrane’s murder. Written purposefully as a celebratory rally editorial, Source B adopts an uplifting, defiant tone on behalf of activist readers, making it invaluable direct evidence of how Black cultural pride laid the foundations for Notting Hill Carnival.</div>
+    <div class="ms-overview">
+      <strong>Examiner Marking Principles:</strong> Total is 52 marks (48 content + 4 SPaG on Q5 or Q6). Section A covers Notting Hill, c1948–c1970 (16 marks). Section B covers Migrants in Britain, c800–present (36 marks). Mark Q1(a) and Q1(b) independently. Do not compare Sources A and B in Q2(a).
     </div>
-  </div>
 
-  <div class="q-card">
-    <div class="q-hdr"><span>Section A &bull; Question 2(b): Follow-Up Investigation Table</span><span>4 Marks (AO3)</span></div>
-    <div class="stem">How could you follow up Source A to find out more about how the Metropolitan Police handled the Notting Hill riots of August–September 1958?</div>
-    <div class="rubric">1m specific detail from Source A + 1m linked enquiry question + 1m specific contemporary archival record + 1m explanation of how it answers the question.</div>
-    <div class="wagoll">
-      <p style="margin: 0 0 4px 0;"><strong>1. Detail in Source A:</strong> “West Indian witnesses complained that constables had arrested Black householders defending their own doorsteps on Bramley Road.”</p>
-      <p style="margin: 0 0 4px 0;"><strong>2. Question I would ask:</strong> What charges were brought against Black and white detainees respectively at Notting Hill and Harrow Road police stations during the August–September 1958 riots, and did senior officers acknowledge racial bias?</p>
-      <p style="margin: 0 0 4px 0;"><strong>3. Type of source to use:</strong> Metropolitan Police Notting Hill Station charge sheets and internal Home Office / Commissioner inquiry files at The National Archives (MEPO 2 / HO 325, August–October 1958).</p>
-      <p style="margin: 0;"><strong>4. How this helps:</strong> MEPO 2 charge logs record the exact ethnicity, street location, alleged offence, and witness statements for all ~140 arrests, allowing a historian to test whether Black residents defending homes were disproportionately charged alongside white attackers.</p>
+    <section class="ms-section">
+    <div class="ms-section-bar">Section A: Notting Hill, c1948–c1970 (16 Marks)</div>
+    <div class="ms-sources-panel">
+      <div class="ms-panel-kicker">Sources &amp; Interpretations Reference</div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Source A <span class="ms-src-prov">&mdash; Court report, Kensington News, September 1958, Old Bailey sentencing of nine white youths.</span></div>
+          
+          <div class="ms-src-text">Passing exemplary sentences of four years’ imprisonment upon each of the nine young men who had set out armed with iron bars, table legs, and leather belts to attack Black residents, Mr Justice Salmon declared from the bench: “Everyone, irrespective of the colour of their skin, is entitled to walk through our streets in peace, with their heads held high...” Outside Notting Hill police stations, however, West Indian witnesses complained that constables had arrested Black householders defending their own doorsteps on Bramley Road.</div>
+        </div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Source B <span class="ms-src-prov">&mdash; Claudia Jones editorial, first indoor ‘Caribbean Carnival’ programme, St Pancras Town Hall, West Indian Gazette, January 1959.</span></div>
+          
+          <div class="ms-src-text">Out of the bitter nights of August and September in Notting Hill, when bricks smashed windows along Blenheim Crescent and families kept watch behind bolted doors, our people have refused either to be driven from London’s streets or to bow our heads in fear. Tonight’s Caribbean Carnival—broadcast across Britain with steelbands, calypso, and costume—celebrates the creative pride and unity of West Indians in Britain, while a portion of every ticket sold goes directly toward the legal defence fines of young West Indians charged during the Notting Hill disturbances.</div>
+        </div>
     </div>
-  </div>
+    <article class="ms-question ms-keep-together" data-q-id="1a" data-rubric-key="edexcel_1hi0.p1_q1_feature_2m">
+      <div class="q-header">
+        <h2>Question 1(a) — Key Feature</h2>
+        <span class="marks-badge">2 Marks &bull; AO1: 2 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Describe one feature of All Saints Road as a centre of Caribbean life in Notting Hill in the 1960s.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Key Feature (Historic Environment) Marking Grid">
+        <thead><tr><th style="width:14%;">Mark</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-mks">0</td><td>No rewardable material.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-mks">1</td><td>Identifies one valid feature relevant to the named site or topic, without supporting detail.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-mks">2</td><td>Identifies one valid feature and adds accurate, specific supporting detail that directly supplements it.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Award 1 mark for identifying a valid feature plus 1 mark for accurate supplementary detail strictly within the Historic Environment boundary. Mark (a) and (b) independently.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Cluster of Black-owned social, musical, and food venues serving North Kensington’s Caribbean community.</li>
+            <li>Anchored by Frank Crichlow’s Mangrove Restaurant at No. 8 All Saints Road.</li>
+            <li>Included barber shops, record stalls, and cafés used by writers, activists, and workers.</li>
+            <li>Provided a welcoming daily meeting place amid wider hostility and housing exclusion.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_feature_2" data-marks="2" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 2/2 Marks</span>
+            <span class="ms-wagoll-wc">34 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One feature was its Black-owned Caribbean venues serving North Kensington’s community. Anchored by Frank Crichlow’s Mangrove Restaurant at Number 8 alongside record stalls and cafés, All Saints Road hosted local workers, musicians, and activists.</p>
+          </div>
+        </div>
+    </article>
 
-  <div class="q-card">
-    <div class="q-hdr"><span>Section B &bull; Question 3: Cross-Period Similarity / Difference</span><span>4 Marks (AO1: 2, AO2: 2)</span></div>
-    <div class="stem">Explain one way in which the reasons for Viking migration to England (c800–c1066) were different from the reasons for Huguenot migration to England (c1670–c1700).</div>
-    <div class="rubric">1–2m generalised comparison; <strong>3–4m:</strong> Explains one clear shared/contrasting category supported by specific historical detail from BOTH named periods.</div>
-    <div class="wagoll">
-      <div class="wagoll-lbl">Grade 9 Model Answer (4 / 4 Marks):</div>
-      <div>One major difference lay between armed territorial conquest for farmland and flight as peaceful refugees from state religious persecution. Between 865 and 1066, Scandinavian Vikings migrated to England primarily through military invasion—beginning with the Great Heathen Army—to seize fertile arable farmland, silver tribute (Danegeld), and North Sea trading hubs across the Danelaw and Jorvik. By contrast, the 40,000–50,000 French Calvinist Huguenots who arrived in late seventeenth-century England came unarmed fleeing violent Catholic persecution under Louis XIV’s dragonnades and the 1685 Edict of Fontainebleau, seeking Protestant religious liberty and royal protection under Charles II and William III.</div>
-    </div>
-  </div>
+    <article class="ms-question ms-keep-together" data-q-id="1b" data-rubric-key="edexcel_1hi0.p1_q1_feature_2m">
+      <div class="q-header">
+        <h2>Question 1(b) — Key Feature</h2>
+        <span class="marks-badge">2 Marks &bull; AO1: 2 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Describe one feature of the Notting Hill Housing Trust founded in 1963.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Key Feature (Historic Environment) Marking Grid">
+        <thead><tr><th style="width:14%;">Mark</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-mks">0</td><td>No rewardable material.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-mks">1</td><td>Identifies one valid feature relevant to the named site or topic, without supporting detail.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-mks">2</td><td>Identifies one valid feature and adds accurate, specific supporting detail that directly supplements it.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Award 1 mark for identifying a valid feature plus 1 mark for accurate supplementary detail strictly within the Historic Environment boundary. Mark (a) and (b) independently.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Charitable housing trust founded in 1963 by minister Bruce Kenrick.</li>
+            <li>Aimed to replace overcrowded Rachman-style multi-occupied slums with decent affordable flats.</li>
+            <li>Used charitable donations and council loans to buy decaying Victorian townhouses.</li>
+            <li>Rehoused nearly one thousand North Kensington residents at fair rents within five years.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_feature_2" data-marks="2" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 2/2 Marks</span>
+            <span class="ms-wagoll-wc">35 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One feature was its charitable mission to replace overcrowded slums with affordable family flats. Founded by Bruce Kenrick in 1963 using donations and loans, the Trust bought decaying townhouses and rehoused nearly one thousand residents.</p>
+          </div>
+        </div>
+    </article>
 
-  <div class="q-card">
-    <div class="q-hdr"><span>Section B &bull; Question 4: Explain Why</span><span>12 Marks (AO1: 6, AO2: 6)</span></div>
-    <div class="stem">Explain why Flemish and Walloon migrants were able to settle successfully in Sandwich and Canterbury in the sixteenth century.</div>
-    <div class="rubric"><strong>Level 4 (10–12 Marks):</strong> Three analytical causal paragraphs consistently directed at the conceptual focus, integrating independent own knowledge beyond the two stimulus bullets (capped at 8/12 if stimulus-only), each ending with a mini-judgement back to the exact question.</div>
-    <div class="wagoll">
-      <div class="wagoll-lbl">Grade 9 Model Answer (12 / 12 Marks):</div>
-      <div>First, deliberate royal and civic backing through Queen Elizabeth I’s July 1561 Letters Patent gave Flemish and Walloon Protestant refugees secure legal status and institutional support from the outset. Invited by Sandwich’s mayor and William Cecil to revive a harbour crippled by silting of the River Wantsum, twenty-five initial households—soon growing above 2,400 ‘Strangers’ in Sandwich and over a third of Canterbury’s population after 1575—received official rights to worship in their own Dutch and French Stranger churches (such as Canterbury Cathedral’s crypt) and run self-policing consistory courts.<br><br>Second, the refugees brought specialist textile skills in ‘new draperies’ (lightweight bays and says) and fine silk weaving that generated prosperity rather than simply competing with existing English crafts. Whereas English weavers produced heavy traditional broadcloth, Flemish and Walloon masters introduced lighter worsted fabrics, market gardening (celery, cabbages, and hops), and Continental dyeing techniques that revived town tax revenues, trained English apprentices, and made Sandwich’s Tuesday cloth market famous across London and Antwerp.<br><br>Finally, shared Protestant solidarity during Philip II of Spain’s persecution in the Low Countries fostered strong initial sympathy and disciplined community self-help. Escaping the Duke of Alba’s ‘Council of Troubles’ (1567), Stranger congregations maintained their own poor-relief chests so impoverished newcomers never burdened English parish rates, diffusing local resentment even when town councils occasionally restricted retail shopkeeping to protect native tradesmen.</div>
-    </div>
-  </div>
+    <article class="ms-question" data-q-id="2a" data-rubric-key="edexcel_1hi0.p1_q2a_utility_8m">
+      <div class="q-header">
+        <h2>Question 2(a) — Source Utility (Sources A &amp; B)</h2>
+        <span class="marks-badge">8 Marks &bull; AO3: 8 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">How useful are Sources A and B for an enquiry into responses to racial violence in Notting Hill in 1958 and 1959? Explain your answer, using Sources A and B and your knowledge of the historical context.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Source Utility (Sources A &amp; B) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple judgement on usefulness based on undeveloped comments about content or generic provenance assertions (such as &quot;it is biased&quot;), with minimal contextual link.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–5</td><td>Judgement on usefulness supported by valid comments on content and/or provenance, using accurate contextual knowledge to evaluate typicality or accuracy; may be uneven across Sources A and B.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 3</td><td class="ms-mks">6–8</td><td>Developed judgement on usefulness for BOTH Sources A and B, integrating specific source content, active provenance evaluation tied to the enquiry, and precise contextual knowledge.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Best-fit across Content, specific Provenance (Nature, Origin, or Purpose affecting value for the enquiry), and qualitative Own Knowledge. Do NOT compare the two sources or add an overall conclusion.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Source A content: Mr Justice Salmon handed four-year jail terms to nine white attackers while Black witnesses reported unfair arrests.</li>
+            <li>Source A NOP/context: local Kensington News court report captures September 1958 reliably; misses May 1959 Kelso Cochrane murder.</li>
+            <li>Source B content: January 1959 televised St Pancras Caribbean Carnival raised defence fines and countered hostile stereotypes.</li>
+            <li>Source B context: Claudia Jones founded the West Indian Gazette in 1958 and helped start the Notting Hill Carnival tradition.</li>
+            <li>Source B limitation: celebratory rally editorial promotes unity and pride purposefully.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_utility_8" data-marks="8" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 8/8 Marks</span>
+            <span class="ms-wagoll-wc">218 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Source A is very useful for showing contrasting legal and policing responses straight after the August 1958 riots. The court report quotes Mr Justice Salmon giving four-year prison terms to nine white youths armed with iron bars, declaring equal street safety for all, while noting anger over police arresting Black residents defending doorsteps on Bramley Road. Own knowledge confirms over one hundred and forty people were arrested across four riot nights around Blenheim Crescent and Latimer Road, including many Black self-defenders. As a contemporary Kensington News court report, it reliably records courtroom remarks and local complaints, though its September 1958 date means it misses worsening trust after Kelso Cochrane’s unsolved murder in May 1959.</p>
+            <p>Source B is also very useful for showing positive Caribbean community resistance following the 1958 attacks. Claudia Jones describes the televised January 1959 St Pancras Caribbean Carnival celebrating steelbands and calypso while donating ticket money to legal defence fines for arrested Black youths. Own knowledge confirms Jones launched Britain’s first major Black newspaper, the West Indian Gazette, in March 1958 and helped inspire the later outdoor Notting Hill Carnival. Written purposefully as a celebratory rally programme editorial, its proud tone naturally emphasises unity over divisions within the community, yet that exact activist purpose makes it valuable evidence of how Caribbean leaders responded with dignity.</p>
+          </div>
+        </div>
+    </article>
 
-  <div class="q-card">
-    <div class="q-hdr"><span>Section B &bull; Question 5 (Option 1): Evaluative Essay</span><span>16 Marks + 4 SPaG = 20 Marks</span></div>
-    <div class="stem">‘Economic opportunity was the main reason for migration to Britain in the period c1700–c1900.’ How far do you agree? Explain your answer.</div>
-    <div class="rubric"><strong>Level 4 (13–16 Marks) + 4 SPaG:</strong> Sustained evaluative argument testing the stated factor against rival factors across the whole named timespan using explicit judgement criteria + accurate specialist terminology.</div>
-    <div class="wagoll">
-      <div class="wagoll-lbl">Grade 9 Model Answer (20 / 20 Marks):</div>
-      <div>Economic opportunity generated by Britain’s Industrial Revolution acted as the overarching magnet drawing millions of workers toward British ports, mills, and railways between 1700 and 1900, yet acute humanitarian catastrophe, religious pogroms, and imperial coercion were equally decisive in forcing migrants to leave home in the first place.<br><br>Unquestionably, Britain’s transformation into the ‘workshop of the world’ created an insatiable demand for labour across docks, canals, coalmines, and urban services. Hundreds of thousands of Irish navvies dug Britain’s canal and railway networks and worked Victorian Liverpool’s docks and Lancashire textile mills; German clerks, scientists, and sugar-bakers settled in London, Manchester, and Bradford; Italian street musicians, terrazzo mosaic craftsmen, and ice-cream vendors established Clerkenwell’s ‘Little Italy’; and Lithuanian miners migrated to Lanarkshire coalfields.<br><br>However, separating economic pull from acute survival crises and violent religious persecution distorts why the two largest nineteenth-century waves arrived when they did. During the Great Famine of 1845–52, potato blight and evictions drove over a million starving Irish men, women, and children onto crowded ‘coffin ships’ bound for Liverpool, Glasgow, and Cardiff purely to stay alive. Likewise, after Tsar Alexander II’s 1881 assassination triggered state-tolerated pogroms and the restrictive 1882 May Laws across the Russian Pale of Settlement, over 120,000 Ashkenazi Jews fled to London’s East End, Leeds, and Manchester primarily for physical safety and religious freedom—enabled by Britain’s open border policy between 1826 and 1905.<br><br>Furthermore, British Empire trade and political refuge operated alongside industrial wages. East India Company and post-1869 Suez steam shipping brought thousands of South Asian lascar seamen and Indian ayahs to British ports—many stranded involuntarily by shipping contracts—while eighteenth-century transatlantic slavery brought Africans as coerced servants before the 1772 Somerset ruling and 1807/1833 abolition, and Victorian political freedom sheltered European revolutionaries Karl Marx and Giuseppe Mazzini. Overall, while violent persecution, famine, and empire triggered departure, Britain’s booming industrial economy and open Victorian ports explained why migrants chose Britain above rival European states.</div>
-    </div>
-  </div>
+    <article class="ms-question ms-keep-together" data-q-id="2b" data-rubric-key="edexcel_1hi0.p1_q2b_followup_4m">
+      <div class="q-header">
+        <h2>Question 2(b) — Historic Environment Follow-Up</h2>
+        <span class="marks-badge">4 Marks &bull; AO3: 4 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">How could you follow up Source A to find out more about how the Metropolitan Police handled the Notting Hill riots of August–September 1958? In your answer, you must give the question you would ask and the type of source you could use.</div>
+      
+      <div class="ms-followup-stems"><div>1. Detail in Source A that I would follow up:</div><div>2. Question I would ask:</div><div>3. What type of source I could use:</div><div>4. How this might help answer my question:</div></div>
+      <table class="ms-rubric-table" aria-label="Historic Environment Follow-Up Marking Grid">
+        <thead><tr><th style="width:14%;">Step</th><th style="width:11%;text-align:center;">Mark</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#ffffff;"><td class="ms-lvl">1. Detail</td><td class="ms-mks">1</td><td>Selects a valid specific detail from the source content relevant to the enquiry focus.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">2. Question</td><td class="ms-mks">1</td><td>Poses a clear historical enquiry question linked directly to the selected detail and wider enquiry.</td></tr>
+          <tr style="background:#ffffff;"><td class="ms-lvl">3. Source</td><td class="ms-mks">1</td><td>Names a specific, already-existing historical source or archival record type suited to answering the question.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">4. How it helps</td><td class="ms-mks">1</td><td>Explains clearly what specific evidence inside the chosen source would help answer the enquiry question.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Four linked 1-mark steps. Part (a) must come from source content (not provenance); Part (c) must name a specific existing archival record (not generic websites or interviews).</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Detail from Source A regarding complaints about police arresting Black householders on Bramley Road.</li>
+            <li>Enquiry question testing charge patterns or senior police views of racial bias during the 1958 riots.</li>
+            <li>Specific archive: Metropolitan Police station charge sheets and Home Office inquiry files, TNA MEPO 2 or HO 325.</li>
+            <li>Explain how ethnicity, location, and offence logs test claims of disproportionate charging.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_followup_4" data-marks="4" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 4/4 Marks</span>
+            <span class="ms-wagoll-wc">88 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Detail: West Indian witnesses complained that constables arrested Black householders defending their doorsteps on Bramley Road.</p>
+            <p>Question: What charges were brought against Black and white detainees at Notting Hill and Harrow Road stations during the 1958 riots?</p>
+            <p>Type of source: Metropolitan Police charge sheets and internal Home Office files at The National Archives in MEPO 2 and HO 325.</p>
+            <p>How it helps: Charge logs record exact addresses, offences, and witness notes for roughly one hundred and forty arrests, testing whether Black defenders faced unfair charges alongside white attackers.</p>
+          </div>
+        </div>
+    </article>
+  </section>
 
-  <div class="q-card">
-    <div class="q-hdr"><span>Section B &bull; Question 6 (Option 2): Evaluative Essay</span><span>16 Marks + 4 SPaG = 20 Marks</span></div>
-    <div class="stem">‘Government legislation had a mostly negative impact on migrants’ experiences in Britain in the period c1900–present.’ How far do you agree? Explain your answer.</div>
-    <div class="rubric"><strong>Level 4 (13–16 Marks) + 4 SPaG:</strong> Sustained evaluative argument testing the stated factor against rival factors across the whole named timespan using explicit judgement criteria + accurate specialist terminology.</div>
-    <div class="wagoll">
-      <div class="wagoll-lbl">Grade 9 Model Answer (20 / 20 Marks):</div>
-      <div>Twentieth-century government legislation repeatedly restricted entry rights and created painful insecurities for migrant communities, yet viewing state law as overwhelmingly negative overlooks landmark nationality, refugee, and Race Relations statutes that guaranteed equal citizenship and outlawed racial discrimination inside Britain.<br><br>On one hand, successive immigration acts from 1905 onward curtailed Britain’s Victorian open-door tradition and increasingly targeted non-white Commonwealth citizens. The 1905 Aliens Act introduced modern border controls aimed at poor Eastern European Jewish arrivals; wartime Enemy Aliens acts interned thousands of German, Austrian, and Italian residents in 1914–18 and 1939–40; and the Commonwealth Immigrants Acts of 1962 and 1968 plus the 1971 Immigration Act introduced employment vouchers and ‘patrial’ ancestry rules that stripped Kenyan and New Commonwealth British passport-holders of automatic settlement—culminating decades later in the ‘Hostile Environment’ Windrush scandal.<br><br>On the other hand, parliamentary legislation also actively enabled mass settlement, wartime sanctuary, and post-war rebuilding. Following 1938 Nazi pogroms, government visa waivers rescued nearly 10,000 children via the Kindertransport; the Polish Resettlement Act 1947 funded housing, education, and jobs for ~150,000 Polish troops and families; the British Nationality Act 1948 recognised 800 million Commonwealth residents as equal Citizens of the UK and Colonies (CUKCs); the Uganda Resettlement Board coordinated sanctuary for 27,000 expelled Ugandan Asians in 1972; and EEC/EU membership (1973–2020), especially the 2004 enlargement decision, granted full work and residence rights to hundreds of thousands of European migrants.<br><br>Crucially, once migrants settled in Britain, domestic Race Relations legislation transformed their everyday legal protection. Spurred by campaigns such as the 1963 Bristol Bus Boycott, Parliament passed the Race Relations Acts of 1965 (banning public-place colour bars and incitement to racial hatred), 1968 (outlawing housing and job discrimination), and 1976 (banning indirect discrimination and creating the Commission for Racial Equality). Overall, while border statutes grew steadily more restrictive after 1962, domestic equality laws and post-war nationality/resettlement acts decisively improved settled migrants’ legal rights and daily security.</div>
-    </div>
-  </div>
+  <section class="ms-section ms-section-break">
+    <div class="ms-section-bar">Section B: Migrants in Britain, c800–present (36 Marks incl. 4 SPaG)</div>
+    
+    <article class="ms-question ms-keep-together" data-q-id="3" data-rubric-key="edexcel_1hi0.p1_q3_compare_4m">
+      <div class="q-header">
+        <h2>Question 3 — Similarity / Difference</h2>
+        <span class="marks-badge">4 Marks &bull; AO1: 2 marks • AO2: 2 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Explain one way in which the reasons for Viking migration to England (c800–c1066) were different from the reasons for Huguenot migration to England (c1670–c1700).</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Similarity or Difference Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple or generalised statement of similarity or difference, or accurate historical detail from only one period without an explained comparison.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Clearly explains one valid similarity or difference (AO2), supported by accurate, specific historical detail from BOTH named periods (AO1).</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> One well-supported comparison earns full 4/4. Accurate detail from only one period caps at Level 1.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Clear contrast: armed conquest for farmland and wealth versus peaceful refugees fleeing state religious persecution.</li>
+            <li>Viking detail: Great Heathen Army invaded from 865 seeking Danelaw farmland, Danegeld silver, and Jorvik trade.</li>
+            <li>Huguenot detail: 40,000–50,000 French Protestants fled Louis XIV’s dragonnades and the 1685 Edict of Fontainebleau.</li>
+            <li>Huguenots arrived unarmed seeking sanctuary and religious liberty under Charles II and William III.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_comparison_4" data-marks="4" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 4/4 Marks</span>
+            <span class="ms-wagoll-wc">75 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One key difference was armed conquest for land versus peaceful flight from religious persecution. Between 865 and 1066, Scandinavian Vikings invaded England through armies like the Great Heathen Army to seize fertile Danelaw farmland, silver Danegeld tribute, and trading hubs like Jorvik. By contrast, forty to fifty thousand French Huguenots arrived unarmed after Louis XIV’s violent dragonnades and the 1685 Edict of Fontainebleau, seeking Protestant safety and religious freedom under Charles II and William III.</p>
+          </div>
+        </div>
+    </article>
 
-  <footer style="margin-top: 14px; border-top: 1px solid #cbd5e1; padding-top: 6px; font-size: 7.4pt; color: #64748b; text-align: center;">
-    Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Limited. Independent commercial publication by The History Revision Hub; not endorsed by Pearson.
-  </footer>
+    <article class="ms-question" data-q-id="4" data-rubric-key="edexcel_1hi0.p1_q4_explain_12m">
+      <div class="q-header">
+        <h2>Question 4 — Explain Why</h2>
+        <span class="marks-badge">12 Marks &bull; AO1: 6 marks • AO2: 6 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Explain why Flemish and Walloon migrants were able to settle successfully in Sandwich and Canterbury in the sixteenth century.</div>
+      <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> Letters Patent from Queen Elizabeth I (1561) &bull; ‘new draperies’ and silk weaving <em>(plus information of your own)</em></div>
+      
+      <table class="ms-rubric-table" aria-label="Explain Why (Causation / Change) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–3</td><td>Simple or generalised comment about causes or change; limited, unspecific historical knowledge.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">4–6</td><td>Identifies and describes relevant reasons using accurate detail, but analytical links back to the question focus remain implicit or underdeveloped.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">7–9</td><td>Explains causes or change clearly using accurate, relevant knowledge. Note: fewer than three aspects of content caps responses at 8/12.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">10–12</td><td>Analytical explanation with a consistent, directed line of reasoning addressing at least three distinct aspects, supported by precise, wide-ranging knowledge.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Three-aspect ceiling: responses addressing fewer than three distinct aspects of content are capped at Level 3 (max 8/12) even if analytical. Use three PEEL paragraphs with explicit wrap-up links.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Elizabeth I’s 1561 Letters Patent invited Protestant Strangers to revive silted Sandwich harbour.</li>
+            <li>Guaranteed Stranger churches, such as Canterbury Cathedral’s crypt, plus self-policing consistory courts.</li>
+            <li>New draperies like bays and says plus fine silk weaving revived local trade rather than copying broadcloth.</li>
+            <li>Introduced market gardening, Continental dyeing, and trained local English apprentices.</li>
+            <li>Third aspect: shared Protestant sympathy escaping Spanish persecution under the Duke of Alba.</li>
+            <li>Community poor-relief chests prevented newcomers burdening English parish rates.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_12m_explain" data-marks="12" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 12/12 Marks</span>
+            <span class="ms-wagoll-wc">255 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One reason Flemish and Walloon migrants settled successfully in Sandwich and Canterbury was active royal backing through Queen Elizabeth I’s July 1561 Letters Patent. Invited by Sandwich’s mayor and William Cecil to revive a harbour choked by silt, initial families quickly grew past two thousand four hundred Strangers in Sandwich and over a third of Canterbury’s population after 1575. Official royal licences allowed newcomers to worship inside their own Dutch and French churches, including Canterbury Cathedral’s crypt, and run internal community courts. Therefore, Elizabeth’s Letters Patent directly enabled successful settlement.</p>
+            <p>A second reason was valuable specialist skills in new draperies and silk weaving that brought declining towns fresh prosperity. Instead of merely copying heavy English broadcloth, Flemish and Walloon weavers produced lighter worsted fabrics called bays and says, patterned silk cloth, and profitable market-garden crops such as celery and hops. Their Continental dyeing skills boosted local tax income, trained English apprentices, and revived Sandwich’s weekly cloth market. Consequently, new draperies and silk weaving helped migrants settle successfully without constant economic hostility.</p>
+            <p>A third reason was shared Protestant sympathy and disciplined community self-help during Catholic persecution across the Low Countries. Fleeing Philip II’s harsh crackdown and the Duke of Alba’s Council of Troubles in 1567, Strangers earned strong initial goodwill as fellow Protestants facing tyranny. Crucially, their independent churches ran private poor-relief chests so needy newcomers never drained local English parish rates, easing resentment even when town councils restricted some retail shopkeeping. As a result, religious solidarity and disciplined self-help ensured successful Flemish and Walloon settlement.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="5" data-rubric-key="edexcel_1hi0.p1_q56_agree_16m_spag">
+      <div class="q-header">
+        <h2>Question 5 (EITHER) — Evaluative Essay (+4 SPaG)</h2>
+        <span class="marks-badge">16 Marks + 4 SPaG &bull; AO1: 6 marks • AO2: 10 marks • +4 SPaG</span>
+      </div>
+      <div class="q-stem">‘Economic opportunity was the main reason for migration to Britain in the period c1700–c1900.’ How far do you agree? Explain your answer.</div>
+      <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> industrialisation and Irish migrants &bull; persecution of Jews in the Russian Empire <em>(plus information of your own)</em></div>
+      
+      <table class="ms-rubric-table" aria-label="Evaluative Judgement Essay (+4 SPaG) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–4</td><td>Simple or generalised answer with limited knowledge and little attempt to weigh arguments or reach a supported judgement.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">5–8</td><td>Describes relevant developments with accurate knowledge; judgement is simple or unsubstantiated and analytical links stay implicit.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">9–12</td><td>Explains arguments on both sides with accurate knowledge and offers a reasoned judgement. Note: fewer than three distinct aspects caps responses at 11/16.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">13–16</td><td>Sustained analytical evaluation weighing at least three distinct aspects and counter-arguments against clear criteria, supported by wide-ranging precise knowledge and a justified verdict.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Three-aspect ceiling: fewer than three distinct aspects caps responses at Level 3 (max 11/16). Answer EITHER Question 5 OR Question 6 (+4 SPaG).</div>
+      <table class="ms-spag-table" aria-label="SPaG Performance Grid (0–4 Marks)">
+        <thead><tr><th style="width:12%;text-align:center;">SPaG</th><th>SPaG Performance Grid (0–4 Marks)</th></tr></thead>
+        <tbody>
+          <tr style="background:#ffffff;"><td class="ms-mks" style="width:12%;">0</td><td>No rewardable material, or response does not meet the threshold criteria for SPaG.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-mks" style="width:12%;">1</td><td>Threshold performance: spelling and punctuation are reasonably accurate and meaning is generally clear, though specialist terms are limited.</td></tr>
+          <tr style="background:#ffffff;"><td class="ms-mks" style="width:12%;">2–3</td><td>Intermediate performance: spelling and punctuation show considerable accuracy, meaning is consistently clear, and a sound range of historical terms is used.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-mks" style="width:12%;">4</td><td>High performance: spelling and punctuation are consistently accurate with effective control of grammar, using a wide range of specialist historical terms naturally.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Industrial jobs drew Irish navvies, German scientists/clerks, Italian craftsmen, and Lithuanian miners.</li>
+            <li>Great Famine 1845–52 pushed over a million starving Irish onto ships for survival, not simply higher wages.</li>
+            <li>1881 assassination of Tsar Alexander II triggered pogroms and 1882 May Laws, pushing 120,000+ Jews west.</li>
+            <li>Open Victorian border laws between 1826 and 1905 allowed refugees to stay in London’s East End, Leeds, and Manchester.</li>
+            <li>Empire trade and coerced migration brought South Asian lascars, Indian ayahs, and enslaved Africans before 1833.</li>
+            <li>Balanced verdict contrasting push factors for leaving home against Britain’s economic pull.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_16m_agree" data-marks="16" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 16/16 (+4 SPaG) Marks</span>
+            <span class="ms-wagoll-wc">346 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>I partly agree that economic opportunity was the main reason for migration to Britain between c1700 and c1900. Industrial wages made Britain a powerful magnet for skilled and unskilled European workers, yet famine, violent religious pogroms, and imperial coercion drove the largest refugee and forced arrivals to leave their homelands in the first place.</p>
+            <p>On the one hand, Britain’s Industrial Revolution created massive, lasting demand for workers across busy docks, canals, mills, and railways. Hundreds of thousands of Irish navvies dug canals, laid railway lines, and worked Liverpool docks or Lancashire cotton mills chasing steady cash wages. Skilled German clerks, scientists, and sugar-bakers moved to London, Manchester, and Bradford; Italian mosaic makers and street vendors built Clerkenwell’s Little Italy; and Lithuanian miners travelled to Scottish coalfields seeking higher industrial pay than rural farms offered.</p>
+            <p>On the other hand, survival crises and violent religious persecution explain why the biggest nineteenth-century waves arrived so suddenly. During Ireland’s Great Famine from 1845 to 1852, potato blight and harsh landlord evictions forced over a million starving families onto crowded coffin ships bound for Liverpool, Glasgow, and Cardiff just to stay alive. Likewise, after Tsar Alexander II’s 1881 murder sparked deadly pogroms and the harsh 1882 May Laws, over one hundred and twenty thousand Jews fled the Russian Empire for London’s East End, Leeds, and Manchester, aided by Britain’s open border policy until 1905.</p>
+            <p>A third factor was expanding British Empire trade, political refuge, and brutal human coercion. East India Company shipping brought South Asian lascar sailors and Indian ayahs to British ports, many stranded ashore by unfair contracts and unpaid wages. Earlier in the eighteenth century, transatlantic slavery forced Africans into Britain as unpaid servants until abolition began taking hold, while political freedom sheltered European exiles such as Karl Marx and Giuseppe Mazzini.</p>
+            <p>Overall, judging by why desperate people actually left home, famine and violent persecution were just as decisive as wages for Irish and Jewish arrivals. Judging by why migrants specifically chose Britain over rival states, however, industrial economic opportunity and open ports remained the strongest draw across c1700–c1900.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="6" data-rubric-key="edexcel_1hi0.p1_q56_agree_16m_spag">
+      <div class="q-header">
+        <h2>Question 6 (OR) — Evaluative Essay (+4 SPaG)</h2>
+        <span class="marks-badge">16 Marks + 4 SPaG &bull; AO1: 6 marks • AO2: 10 marks • +4 SPaG</span>
+      </div>
+      <div class="q-stem">‘Government legislation had a mostly negative impact on migrants’ experiences in Britain in the period c1900–present.’ How far do you agree? Explain your answer.</div>
+      <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> Commonwealth Immigrants Acts (1962, 1968, and 1971) &bull; Race Relations Acts (1965, 1968, and 1976) <em>(plus information of your own)</em></div>
+      
+      <table class="ms-rubric-table" aria-label="Evaluative Judgement Essay (+4 SPaG) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–4</td><td>Simple or generalised answer with limited knowledge and little attempt to weigh arguments or reach a supported judgement.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">5–8</td><td>Describes relevant developments with accurate knowledge; judgement is simple or unsubstantiated and analytical links stay implicit.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">9–12</td><td>Explains arguments on both sides with accurate knowledge and offers a reasoned judgement. Note: fewer than three distinct aspects caps responses at 11/16.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">13–16</td><td>Sustained analytical evaluation weighing at least three distinct aspects and counter-arguments against clear criteria, supported by wide-ranging precise knowledge and a justified verdict.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Three-aspect ceiling: fewer than three distinct aspects caps responses at Level 3 (max 11/16). Answer EITHER Question 5 OR Question 6 (+4 SPaG).</div>
+      <table class="ms-spag-table" aria-label="SPaG Performance Grid (0–4 Marks)">
+        <thead><tr><th style="width:12%;text-align:center;">SPaG</th><th>SPaG Performance Grid (0–4 Marks)</th></tr></thead>
+        <tbody>
+          <tr style="background:#ffffff;"><td class="ms-mks" style="width:12%;">0</td><td>No rewardable material, or response does not meet the threshold criteria for SPaG.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-mks" style="width:12%;">1</td><td>Threshold performance: spelling and punctuation are reasonably accurate and meaning is generally clear, though specialist terms are limited.</td></tr>
+          <tr style="background:#ffffff;"><td class="ms-mks" style="width:12%;">2–3</td><td>Intermediate performance: spelling and punctuation show considerable accuracy, meaning is consistently clear, and a sound range of historical terms is used.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-mks" style="width:12%;">4</td><td>High performance: spelling and punctuation are consistently accurate with effective control of grammar, using a wide range of specialist historical terms naturally.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Restrictive border laws: 1905 Aliens Act and wartime Enemy Aliens internment in 1914–18 and 1939–40.</li>
+            <li>1962, 1968, and 1971 Commonwealth Immigrants Acts introduced vouchers and patrial ancestry rules restricting Black and Asian entry.</li>
+            <li>Later Hostile Environment rules caused the Windrush scandal harming settled citizens.</li>
+            <li>Positive entry laws: 1938 Kindertransport waivers, 1947 Polish Resettlement Act, 1948 British Nationality Act, 1972 Ugandan Asian support.</li>
+            <li>Domestic protection: 1965, 1968, and 1976 Race Relations Acts outlawed public, housing, job, and indirect discrimination.</li>
+            <li>Balanced verdict contrasting tighter borders after 1962 against stronger equality laws inside Britain.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_16m_agree" data-marks="16" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 16/16 (+4 SPaG) Marks</span>
+            <span class="ms-wagoll-wc">330 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>I disagree that government legislation had a mostly negative impact on migrants’ experiences between c1900 and the present. Border laws grew increasingly restrictive after 1905 and hurt Commonwealth families deeply, yet citizenship acts, life-saving refugee schemes, and landmark Race Relations statutes transformed everyday rights and legal security for settled communities across Britain.</p>
+            <p>On the one hand, immigration laws repeatedly narrowed entry rights and fuelled painful insecurity for newcomers. The 1905 Aliens Act ended Britain’s open Victorian borders, specifically targeting poor Jewish arrivals fleeing persecution, while wartime Enemy Aliens laws interned thousands of German, Austrian, and Italian residents without trials. From the 1960s, the 1962, 1968, and 1971 Commonwealth Immigrants Acts introduced work vouchers and patrial ancestry rules targeting non-white passport-holders, setting a harsh pattern echoed decades later in the Hostile Environment and the Windrush scandal.</p>
+            <p>On the other hand, Parliament also passed generous laws enabling sanctuary, postwar rebuilding, and equal British citizenship. Emergency visa waivers in 1938 rescued nearly ten thousand mainly Jewish children through the Kindertransport, and the 1947 Polish Resettlement Act funded homes, English classes, and jobs for roughly one hundred and fifty thousand Polish veterans and families. The 1948 British Nationality Act confirmed full citizenship for Commonwealth arrivals, while the 1972 Uganda Resettlement Board helped twenty-seven thousand expelled Asians settle, followed by European Union freedom of movement from 1973 to 2020.</p>
+            <p>Above all, domestic Race Relations laws gave settled migrants vital protection against daily racism in public life. Spurred by brave grassroots campaigns like the 1963 Bristol Bus Boycott, Parliament passed the 1965 Race Relations Act banning public colour bars, the 1968 Act outlawing housing and job discrimination, and the stronger 1976 Act tackling indirect discrimination through the new Commission for Racial Equality.</p>
+            <p>Overall, judging by entry rules alone, British legislation grew noticeably harsher after 1962. Judging by the full lives of migrants settled inside Britain across c1900–present, however, citizenship acts, humanitarian rescue schemes, and Race Relations laws balanced restrictive border acts and delivered lasting legal equality.</p>
+          </div>
+        </div>
+    </article>
+  </section>
+
+    <footer class="ms-footer">
+      HistoryStep • Independent Practice Resource (aligned to Pearson Edexcel GCSE History 1HI0) • Not affiliated with or endorsed by Pearson Education Ltd.
+    </footer>
+  </div>
 </body>
 </html>

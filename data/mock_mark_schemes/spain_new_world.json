@@ -1,0 +1,509 @@
+{
+  "unit_id": "spain_new_world",
+  "board": "edexcel_1hi0",
+  "option_code": "1HI0/P1",
+  "unit_title": "Spain and the ‘New World’, c1490–c1555",
+  "spec_boundary": "c1490–c1555",
+  "mocks": [
+    {
+      "id": "spain_new_world_mock_a",
+      "wave": "1a",
+      "title": "Hub Summative Mock Paper A: Granada, Cortés’s Conquest of Mexico & Potosí Silver",
+      "paper_html": "public/units/spain_new_world/spain_new_world_mock_a.html",
+      "ms_html": "public/units/spain_new_world/spain_new_world_mock_a_mark_scheme.html",
+      "pdf_path": "public/pdfs/mocks/spain_new_world/spain_new_world_mock_a_mark_scheme.pdf",
+      "total_marks": 32,
+      "spag_marks": 0,
+      "time_label": "55 minutes",
+      "marking_overview": "Apply positive best-fit marking within the c1490–c1555 boundary. Zero SPaG marks on Paper 2 Period Study. Mark Q1(a) and Q1(b) independently (4m each). For Q3, candidates answer TWO of the three options (16m total); full mark schemes are provided for all three options.",
+      "sections": [
+        {
+          "heading": "Paper 2 Period Study: Spain and the ‘New World’, c1490–c1555 (32 Marks)",
+          "questions": [
+            {
+              "q_id": "1a",
+              "q_label": "Question 1(a) — Consequence",
+              "rubric_key": "edexcel_1hi0.p2p_q1_consequence_4m",
+              "stem": "Explain one consequence of the fall of Granada in January 1492 for Spanish exploration.",
+              "indicative_content": [
+                "Ended the Reconquista, freeing royal attention, finances, and court energy for overseas sponsorship.",
+                "Left thousands of battle-trained knights and soldiers eager for land, status, and Catholic expansion.",
+                "Directly enabled Ferdinand and Isabella to approve Columbus’s Capitulations of Santa Fe in April 1492.",
+                "Strengthened religious zeal to spread Christianity beyond Iberia across the Atlantic Ocean."
+              ],
+              "wagoll_paragraphs": [
+                "One consequence of Granada’s surrender in January 1492 was that Spain gained both the royal focus and restless fighters needed to sponsor Atlantic voyages. Centuries of Reconquista warfare ended overnight, leaving thousands of trained soldiers seeking new land, honour, and Catholic conquest overseas. Consequently, Queen Isabella approved Columbus’s Capitulations of Santa Fe in April 1492, launching Spain’s first transatlantic expedition."
+              ]
+            },
+            {
+              "q_id": "1b",
+              "q_label": "Question 1(b) — Consequence",
+              "rubric_key": "edexcel_1hi0.p2p_q1_consequence_4m",
+              "stem": "Explain one consequence of the discovery of silver at Potosí in 1545 for Spain’s economy.",
+              "indicative_content": [
+                "Boosted royal revenue sharply through the royal fifth tax on stamped silver bullion shipped via Seville.",
+                "Funded Charles I’s expensive Habsburg wars against France, the Ottoman Empire, and Protestant princes.",
+                "Triggered severe inflation known as the Price Revolution as coin supply surged faster than Spanish goods.",
+                "Weakened domestic Spanish manufacturing because the Crown bought finished imports from foreign rivals."
+              ],
+              "wagoll_paragraphs": [
+                "One consequence of Potosí’s silver veins was a massive surge in royal income alongside damaging inflation inside Spain. The royal fifth tax delivered twenty per cent of stamped silver bars straight to Madrid, paying for Charles I’s wars across Europe. Yet flooding Spain with coins while local workshops shrank triggered the Price Revolution, doubling and tripling everyday food prices for ordinary families."
+              ]
+            },
+            {
+              "q_id": "2",
+              "q_label": "Question 2 — Analytical Narrative Account",
+              "rubric_key": "edexcel_1hi0.p2p_q2_narrative_8m",
+              "stem": "Write a narrative account analysing the key events in Cortés’s conquest of the Aztec Empire in the years 1519–21.",
+              "stimulus_bullets": [
+                "alliance with Tlaxcala (1519)",
+                "La Noche Triste (June 1520)"
+              ],
+              "indicative_content": [
+                "February 1519: Cortés sails from Cuba without Velázquez’s blessing, founds Veracruz, and scuttles his ships.",
+                "Malintzin translates Maya and Nahuatl, revealing resentment against Aztec tribute among subject states.",
+                "Alliance with Tlaxcala supplies tens of thousands of warriors before the Cholula massacre and entry into Tenochtitlan.",
+                "Alvarado’s Toxcatl massacre sparks Aztec rebellion, Montezuma’s death, and heavy Spanish losses on La Noche Triste in June 1520.",
+                "Smallpox kills around forty per cent of Tenochtitlan’s population, including Emperor Cuitláhuac, weakening defences.",
+                "Thirteen prefabricated brigantines cut Lake Texcoco supplies until Cuauhtémoc surrenders on 13 August 1521."
+              ],
+              "wagoll_paragraphs": [
+                "Hernán Cortés sailed illegally from Cuba in February 1519, founded Veracruz, and scuttled his ships so his five hundred Spaniards had to march inland rather than retreat. Using Malintzin to translate Maya and Nahuatl, he learned that powerful subject city-states hated paying heavy Aztec tribute taxes. Consequently, after hard opening battles, Cortés forged a vital alliance with tens of thousands of Tlaxcalan warriors, crushed Cholula in October 1519, and entered Tenochtitlan as Emperor Montezuma’s uneasy guest.",
+                "Holding Montezuma hostage soon provoked deadly backlash inside the island capital. Placing Catholic symbols inside the Great Temple and Pedro de Alvarado’s brutal massacre during the Toxcatl festival ignited an Aztec uprising in May 1520. After Montezuma died, over six hundred Spaniards and allied fighters drowned fleeing Tenochtitlan’s flooded causeways on La Noche Triste in June 1520, temporarily driving Cortés back to his loyal Tlaxcalan allies to regroup.",
+                "However, European smallpox swept Tenochtitlan later in 1520, killing roughly forty per cent of its population including Emperor Cuitláhuac and shattering Aztec command. Meanwhile, Cortés built thirteen prefabricated brigantines, hauled them over the mountains to Lake Texcoco, and severed the city’s food and fresh water with massive Tlaxcalan forces. Starving and exhausted, Cuauhtémoc surrendered on 13 August 1521, ending the Aztec Empire and enabling Cortés to found the colony of New Spain."
+              ]
+            },
+            {
+              "q_id": "3",
+              "q_label": "Question 3 — Importance (Answer Two of Three Options)",
+              "rubric_key": "edexcel_1hi0.p2p_q3_importance_8m",
+              "stem": "Explain two of the following (8 marks each):",
+              "options": [
+                {
+                  "option_label": "Option A",
+                  "stem": "The importance of the Treaty of Tordesillas (1494) for rivalry between Spain and Portugal.",
+                  "indicative_content": [
+                    "Avoided open war between Catholic Spain and Portugal after King John II disputed Columbus’s 1493 claims.",
+                    "Shifted Pope Alexander VI’s 1493 meridian from 100 to 370 leagues west of the Cape Verde islands.",
+                    "Secured Portugal’s Atlantic wind corridor around Africa to Indian Ocean spice ports.",
+                    "Accidentally placed eastern Brazil inside Portugal’s sphere when Cabral arrived in 1500.",
+                    "Confirmed Spain’s freedom to expand across the Caribbean, Mexico, and Peru without Portuguese naval conflict."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, the Treaty of Tordesillas was vital for rivalry between Spain and Portugal because it prevented open war between two powerful Catholic kingdoms immediately after Columbus returned in 1493. When Pope Alexander VI drew a dividing line one hundred leagues west of Cape Verde, King John II of Portugal warned that the boundary squeezed his African trade route and threatened naval conflict. Moving the line to three hundred and seventy leagues west in June 1494 resolved that immediate Atlantic crisis peacefully and gave Spain freedom to expand across the Caribbean, Mexico, and Peru.",
+                    "Second, the treaty mattered deeply because it fixed long-term global zones of influence that reduced future clashes over newly found territory. Pushing the meridian westward protected Portugal’s safe sailing winds around Africa toward Asian spice ports, while accidentally placing eastern Brazil inside Portugal’s zone when Pedro Álvares Cabral landed in 1500. This meant rival Iberian crowns could build vast separate empires without fighting constantly for the same coastlines. Overall, Tordesillas managed Spain and Portugal’s rivalry through formal diplomacy rather than warfare, shaping South America’s lasting divide between Portuguese Brazil and Spanish-speaking colonies. Both kingdoms broadly respected that boundary for decades afterwards."
+                  ]
+                },
+                {
+                  "option_label": "Option B",
+                  "stem": "The importance of Balboa’s claim over the Pacific (1513) for Spanish exploration.",
+                  "indicative_content": [
+                    "Guided by Indigenous hosts across Panama’s jungle mountains, Balboa reached the South Sea in September 1513.",
+                    "Disproved Columbus’s stubborn belief that Spain had already reached the eastern edge of Asia.",
+                    "Proved the Americas formed a separate landmass standing between two vast oceans.",
+                    "Encouraged Charles I to sponsor Magellan’s 1519–22 voyage seeking a southern strait to Asia.",
+                    "Prompted the founding of Panama City in 1519 as a Pacific shipyard base for Pizarro’s push into Peru."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, Vasco Núñez de Balboa’s September 1513 crossing of Panama was vital for Spanish exploration because it shattered Columbus’s mistaken claim that Spain had reached Asia. Guided by Indigenous hosts through dense jungle mountains, Balboa waded into the South Sea and claimed it for the Spanish Crown. That dramatic sighting proved a vast, uncharted ocean stretched beyond the Americas, forcing Spanish pilots, mapmakers, and royal ministers to realise they had found an entirely new continent standing between Europe and Asia rather than Asia’s eastern doorstep.",
+                    "Second, Balboa’s discovery reoriented Spanish exploration towards westward sea routes and wealthy Pacific coastlines. Confirming that a second great ocean existed encouraged King Charles I to back Ferdinand Magellan’s 1519–22 expedition in search of a southern strait leading to the Spice Islands. Closer to home, Balboa’s route prompted Pedrarias Dávila to found Panama City on the Pacific shore in 1519. Those shipyards supplied the vessels, horses, and experienced pilots Francisco Pizarro used to explore south towards the Inca Empire, making Balboa’s claim a decisive turning point in Spanish overseas exploration. Without that sighting, Spain’s entire Pacific empire would have taken far longer to emerge."
+                  ]
+                },
+                {
+                  "option_label": "Option C",
+                  "stem": "The importance of Bartolomé de las Casas for Spanish government in the 1540s.",
+                  "indicative_content": [
+                    "Former Cuban encomendero turned Dominican friar, giving his criticisms rare insider credibility at court.",
+                    "Presented A Short Account of the Destruction of the Indies to Charles I in 1542 detailing settler brutality.",
+                    "Directly influenced the Crown to issue the New Laws of November 1542 curbing conquistador power.",
+                    "Outlawed new Indigenous enslavement, ended unpaid forced labour, and tried to halt inherited encomiendas.",
+                    "Exposed limits of royal rule when Peruvian settlers revolted under Gonzalo Pizarro, forcing partial repeal."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, Bartolomé de las Casas was important for Spanish government in the 1540s because he forced Madrid’s royal court to confront colonial abuse that ministers could previously ignore. Speaking as a former Cuban encomendero who freed his own Indigenous labourers and became a Dominican friar, he carried rare firsthand moral credibility. Presenting A Short Account of the Destruction of the Indies to Charles I in 1542 supplied vivid eyewitness claims of massacres, overwork, and collapsing populations, turning distant rumours into an urgent crisis for Spain’s royal conscience and imperial lawmaking.",
+                    "Second, his persistent lobbying directly drove the New Laws of November 1542, reshaping Crown policy toward both Indigenous peoples and Spanish settlers. These reforms banned creating new Indigenous slaves, outlawed unpaid forced labour, and ordered inherited encomiendas returned to the Crown after the current owner’s death. Although violent settler revolt in Peru forced Charles I to repeal the inheritance rule to restore order, Las Casas kept justice and firm imperial control at the centre of Madrid’s debates, culminating in lasting legal arguments over Indigenous rights throughout the decade. Even though settlers resisted fiercely, his voice permanently shifted Spanish colonial lawmaking."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spain_new_world_mock_b",
+      "wave": "1a",
+      "title": "Hub Summative Mock Paper B: Santo Domingo, Conquest of Peru & the New Laws (1542)",
+      "paper_html": "public/units/spain_new_world/spain_new_world_mock_b.html",
+      "ms_html": "public/units/spain_new_world/spain_new_world_mock_b_mark_scheme.html",
+      "pdf_path": "public/pdfs/mocks/spain_new_world/spain_new_world_mock_b_mark_scheme.pdf",
+      "total_marks": 32,
+      "spag_marks": 0,
+      "time_label": "55 minutes",
+      "marking_overview": "Apply positive best-fit marking within the c1490–c1555 boundary. Zero SPaG marks on Paper 2 Period Study. Mark Q1(a) and Q1(b) independently (4m each). All three Q3 options are provided below.",
+      "sections": [
+        {
+          "heading": "Paper 2 Period Study: Spain and the ‘New World’, c1490–c1555 (32 Marks)",
+          "questions": [
+            {
+              "q_id": "1a",
+              "q_label": "Question 1(a) — Consequence",
+              "rubric_key": "edexcel_1hi0.p2p_q1_consequence_4m",
+              "stem": "Explain one consequence of the foundation of Santo Domingo in 1496.",
+              "indicative_content": [
+                "Replaced the failed northern outpost of La Isabela with a permanent sheltered southern port.",
+                "Became Spain’s first lasting Caribbean administrative capital with stone buildings and royal courts.",
+                "Unrest against Columbus’s family led Commissioner Bobadilla to arrest Columbus in 1500.",
+                "Allowed Governor Nicolás de Ovando to install direct royal rule and encomienda estates from 1502."
+              ],
+              "wagoll_paragraphs": [
+                "One consequence of founding Santo Domingo was the replacement of Columbus’s chaotic private rule with direct royal government. After angry settlers rebelled against Columbus, Commissioner Bobadilla arrested him in 1500 and King Ferdinand appointed Governor Nicolás de Ovando in 1502. Consequently, stone buildings, royal courts, and encomienda estates made Hispaniola Spain’s first lasting Caribbean capital and governed base."
+              ]
+            },
+            {
+              "q_id": "1b",
+              "q_label": "Question 1(b) — Consequence",
+              "rubric_key": "edexcel_1hi0.p2p_q1_consequence_4m",
+              "stem": "Explain one consequence of the Spanish conquest of Cuba (1511–14).",
+              "indicative_content": [
+                "Crushed Taino resistance under Hatuey and spread encomienda farming across the island.",
+                "Founded new port towns including Santiago and Havana facing the Gulf of Mexico.",
+                "Supplied horses, pigs, cassava bread, and seasoned settlers for mainland expeditions.",
+                "Served directly as Hernán Cortés’s departure point for invading Mexico in February 1519."
+              ],
+              "wagoll_paragraphs": [
+                "One consequence of conquering Cuba was turning the island into Spain’s main springboard for mainland exploration. Once Diego Velázquez crushed Hatuey’s resistance and founded Santiago and Havana, encomienda farms stocked ships with horses, pigs, and cassava bread right opposite Mexico’s Yucatán coast. Therefore, Hernán Cortés launched his 1519 invasion of the Aztec Empire directly from Cuba."
+              ]
+            },
+            {
+              "q_id": "2",
+              "q_label": "Question 2 — Analytical Narrative Account",
+              "rubric_key": "edexcel_1hi0.p2p_q2_narrative_8m",
+              "stem": "Write a narrative account analysing the key events in the Spanish conquest of Peru in the years 1530–37.",
+              "stimulus_bullets": [
+                "the Battle of Cajamarca (1532)",
+                "the Siege of Cuzco (1536–37)"
+              ],
+              "indicative_content": [
+                "December 1530: Pizarro sails from Panama with 168 men while smallpox kills Huayna Capac and fuels civil war.",
+                "Atahuallpa defeats Huascar just before Pizarro marches inland from Tumbes into a divided empire.",
+                "16 November 1532: Cajamarca ambush kills thousands after Friar Valverde’s Bible incident; Atahuallpa captured.",
+                "Despite paying a vast room of gold and silver ransom, Pizarro executes Atahuallpa in July 1533.",
+                "Spaniards occupy Cuzco under puppet ruler Manco Inca, whose humiliation sparks rebellion in 1536.",
+                "Ten-month Siege of Cuzco threatens Spanish collapse until Diego de Almagro’s return breaks it in 1537."
+              ],
+              "wagoll_paragraphs": [
+                "When Francisco Pizarro sailed south from Panama in December 1530 with one hundred and sixty-eight men, European smallpox had already killed Inca Emperor Huayna Capac and sparked a bitter civil war between rival half-brothers Atahuallpa and Huascar. Reaching Tumbes in 1532, Pizarro marched inland across the Andes into a fractured empire right as Atahuallpa defeated Huascar and paused near Cajamarca on his triumphant route towards Cuzco.",
+                "At Cajamarca on 16 November 1532, Pizarro sprang a deadly surprise ambush inside the walled plaza after Atahuallpa rejected Friar Valverde’s Bible. Steel blades, armoured cavalry charges, and cannons killed thousands of unarmed Inca attendants without a single Spanish fatality, leaving the emperor captured. Although Atahuallpa filled a huge room with gold and silver ransom to buy freedom, Pizarro feared a nationwide uprising and executed him in July 1533, then entered Cuzco behind a puppet ruler, Manco Inca.",
+                "Spanish greed and cruelty soon backfired violently across the mountains. Escaping captivity in 1536, Manco Inca seized Sacsayhuamán fortress and besieged Cuzco for ten brutal months, burning thatched roofs and nearly driving Spanish rule out of the Andes. Only Diego de Almagro’s returning expedition broke the siege in 1537, pushing Manco into mountain refuge at Vilcabamba before rival Spanish leaders turned their swords on each other for control of Peru."
+              ]
+            },
+            {
+              "q_id": "3",
+              "q_label": "Question 3 — Importance (Answer Two of Three Options)",
+              "rubric_key": "edexcel_1hi0.p2p_q3_importance_8m",
+              "stem": "Explain two of the following (8 marks each):",
+              "options": [
+                {
+                  "option_label": "Option A",
+                  "stem": "The importance of Magellan’s voyage (1519–22) for Spanish exploration and geography.",
+                  "indicative_content": [
+                    "Located the southern sea strait linking the Atlantic and Pacific oceans in October 1520.",
+                    "Revealed the immense width of the Pacific Ocean, overturning Columbus’s small-Earth calculations.",
+                    "Juan Sebastián Elcano returned the Victoria to Seville in September 1522 completing the first circumnavigation.",
+                    "Delivered valuable cloves proving a westward spice route existed, shaping the 1529 Treaty of Zaragoza.",
+                    "Permanently redrew European world maps showing the Americas separate from Asia."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, Ferdinand Magellan’s expedition was vital for Spanish geography because it proved the Americas stood far apart from Asia and revealed the staggering size of the Pacific Ocean. Sailing through the stormy Strait of Magellan in October 1520, starving crews endured months across uncharted open water before finally reaching Guam and the Philippines in 1521. Their agonising crossing overturned Columbus’s mistaken distance calculations permanently, giving European mapmakers reliable eyewitness proof of how vast the globe really was.",
+                    "Second, the voyage transformed Spanish exploration by completing the first recorded circumnavigation of the world. After Magellan died fighting in the Philippines, Juan Sebastián Elcano steered the battered surviving ship Victoria back to Seville in September 1522 carrying eighteen gaunt sailors and a profitable cargo of cloves. Returning westward proved Spain could physically reach Asian spice ports without rounding Portuguese Africa. Even though the long Pacific route proved too slow for regular spice convoys, it justified Spain’s lasting claim to the Philippines under the 1529 Treaty of Zaragoza and reshaped European ocean navigation for generations. As a result, Magellan and Elcano permanently redrew European maps of the globe and unlocked Spain’s Asian foothold."
+                  ]
+                },
+                {
+                  "option_label": "Option B",
+                  "stem": "The importance of the founding of Panama (1519) for the development of the Spanish Empire.",
+                  "indicative_content": [
+                    "Founded by Pedrarias Dávila in August 1519 as Spain’s first permanent Pacific coast city.",
+                    "Acted as the shipyard and supply depot building vessels for voyages down South America’s coast.",
+                    "Enabled Francisco Pizarro’s expeditions from 1524 onward leading to the conquest of Peru.",
+                    "Connected Pacific silver fleets to Atlantic galleons via the Camino Real mule track across the isthmus.",
+                    "Relied on Indigenous and enslaved African labour, embedding forced labour into imperial trade."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, the founding of Panama City in August 1519 was crucial for the Spanish Empire because it gave Spain an active Pacific shipyard from which to conquer South America. Established by Pedrarias Dávila directly on the Pacific coast, its sheltered harbour built ocean-going ships, trained experienced navigators, and gathered horses and weapons far closer to the Andes than older Caribbean ports. Without Panama acting as a forward launchpad, Francisco Pizarro’s perilous expeditions southwards into the Inca Empire during the 1520s and 1530s would have been virtually impossible to supply or reinforce.",
+                    "Second, Panama developed into the vital economic bridge uniting Spain’s two-ocean empire across the Americas. Silver stamped in Peru travelled north by Pacific ships to Panama City, crossed the narrow jungle isthmus along the paved Camino Real mule track to Nombre de Dios, and loaded onto armed Atlantic galleons bound for Seville. Built and operated through Indigenous and enslaved African labour, this guarded choke-point let Madrid protect bullion shipments across hemispheres and cemented Panama’s central place in Spanish imperial power. That strategic link made Panama one of Spain’s richest and most fiercely defended colonial crossroads."
+                  ]
+                },
+                {
+                  "option_label": "Option C",
+                  "stem": "The importance of the New Laws (1542) for relations between the Spanish Crown and settlers.",
+                  "indicative_content": [
+                    "Charles I issued the New Laws in November 1542 to assert royal authority over rich conquistador families.",
+                    "Banned creating new Indigenous slaves and ended unpaid forced labour on encomiendas.",
+                    "Ordered encomiendas to revert to the Crown instead of passing to settlers’ children.",
+                    "Triggered violent rebellion in Peru where Gonzalo Pizarro killed Viceroy Núñez Vela in 1546.",
+                    "Viceroy Mendoza paused enforcement in Mexico; Charles I repealed the inheritance ban, showing limits of distant rule."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, the New Laws of November 1542 were hugely important for Crown and settler relations because they directly challenged the wealth and independence of powerful conquistador families. By banning new Indigenous slaves, outlawing unpaid forced work, and forbidding settlers from passing encomiendas to their children, Charles I tried to stop private landlords becoming a rival feudal aristocracy across the Atlantic. Settlers who believed their own swords and blood had won Mexico and Peru saw the laws as a sharp royal betrayal of their hard-earned rewards.",
+                    "Second, fierce reactions to the New Laws exposed the strict practical limits of distant Spanish imperial rule. In New Spain, cautious Viceroy Antonio de Mendoza paused the inheritance ban promptly to avoid civil war. In Peru, however, furious encomenderos rallied behind Gonzalo Pizarro, defeated and killed Viceroy Blasco Núñez Vela in 1546, and held the colony in open rebellion until Pedro de la Gasca restored peace in 1548. Because Charles I felt forced to repeal the inheritance rule to win back loyalty, the crisis proved Madrid had to compromise with settlers to keep colonial control. Even after compromise, royal officials strengthened their watch over colonial wealth across Peru and Mexico."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spain_new_world_mock_c",
+      "wave": "1a",
+      "title": "Hub Summative Mock Paper C: Atlantic Claims (1492–94), Tlaxcalans & Seville’s House of Trade",
+      "paper_html": "public/units/spain_new_world/spain_new_world_mock_c.html",
+      "ms_html": "public/units/spain_new_world/spain_new_world_mock_c_mark_scheme.html",
+      "pdf_path": "public/pdfs/mocks/spain_new_world/spain_new_world_mock_c_mark_scheme.pdf",
+      "total_marks": 32,
+      "spag_marks": 0,
+      "time_label": "55 minutes",
+      "marking_overview": "Apply positive best-fit marking within the c1490–c1555 boundary. Zero SPaG marks on Paper 2 Period Study. Mark Q1(a) and Q1(b) independently (4m each). All three Q3 options are provided below.",
+      "sections": [
+        {
+          "heading": "Paper 2 Period Study: Spain and the ‘New World’, c1490–c1555 (32 Marks)",
+          "questions": [
+            {
+              "q_id": "1a",
+              "q_label": "Question 1(a) — Consequence",
+              "rubric_key": "edexcel_1hi0.p2p_q1_consequence_4m",
+              "stem": "Explain one consequence of the discovery of gold on Hispaniola for Taino communities.",
+              "indicative_content": [
+                "Ended early peaceful trade as Columbus demanded harsh quarterly gold tributes from Taino villages.",
+                "Shortfalls punished with violence, mutilation, or enslavement while settlers raided village food stores.",
+                "Forced river panning disrupted farming cycles, leading to hunger and community collapse.",
+                "Combined with smallpox and mistreatment to trigger catastrophic population loss across Hispaniola."
+              ],
+              "wagoll_paragraphs": [
+                "One consequence of discovering gold on Hispaniola was the collapse of peaceful trade into forced labour and brutal violence. Columbus demanded heavy quarterly gold tributes from Taino villages, punishing shortfalls with mutilation or death while armed settlers raided food stores. Combined with European smallpox, forced mining drove steep demographic collapse across Caribbean communities within a single generation."
+              ]
+            },
+            {
+              "q_id": "1b",
+              "q_label": "Question 1(b) — Consequence",
+              "rubric_key": "edexcel_1hi0.p2p_q1_consequence_4m",
+              "stem": "Explain one consequence of appointing the Royal Audiencia in New Spain in 1528.",
+              "indicative_content": [
+                "Curbed Hernán Cortés’s independent political power while Charles I worried conquistadors acted like rival kings.",
+                "Placed trusted royal judges in Mexico City to hear legal appeals and oversee Crown tax collection.",
+                "Replaced unruly conquistador rule with formal colonial institutions answering to Madrid.",
+                "Prepared the administrative structure for Viceroy Antonio de Mendoza’s arrival in 1535."
+              ],
+              "wagoll_paragraphs": [
+                "One consequence of installing the Royal Audiencia in 1528 was curbing Hernán Cortés’s independent political power. Alarmed that victorious conquistadors might carve out rival kingdoms, Charles I sent royal judges to hear appeals, oversee taxes, and govern directly in the Crown’s name. Consequently, private conquest rule gave way to regulated royal government, paving the way for Viceroy Antonio de Mendoza in 1535."
+              ]
+            },
+            {
+              "q_id": "2",
+              "q_label": "Question 2 — Analytical Narrative Account",
+              "rubric_key": "edexcel_1hi0.p2p_q2_narrative_8m",
+              "stem": "Write a narrative account analysing the key events in Spain’s Atlantic claims in the years 1492–94.",
+              "stimulus_bullets": [
+                "Columbus’s departure from Palos (August 1492)",
+                "the Papal Bull (May 1493)"
+              ],
+              "indicative_content": [
+                "April 1492 Capitulations of Santa Fe followed by August departure from Palos with three caravels.",
+                "Canary Islands repairs, trade-wind fears, and false smaller logbook kept to prevent crew mutiny.",
+                "12 October 1492 landfall at Guanahani, wreck of Santa María, and building of Fort La Navidad on Hispaniola.",
+                "March 1493 Lisbon stop triggers dispute with King John II of Portugal citing the 1479 treaty.",
+                "May 1493 Papal Bull Inter Caetera places dividing meridian 100 leagues west of Cape Verde.",
+                "7 June 1494 Treaty of Tordesillas moves line to 370 leagues west, securing peace and Iberian zones."
+              ],
+              "wagoll_paragraphs": [
+                "After signing the Capitulations of Santa Fe in April 1492, Christopher Columbus left Palos in August with three small ships, the Niña, Pinta, and Santa María. Following rudder repairs in the Canary Islands, steady westward trade winds alarmed his crew, pushing Columbus to keep a false smaller logbook to prevent mutiny. On 12 October 1492 he reached Guanahani in the Bahamas, built Fort La Navidad from the wrecked Santa María on Hispaniola, and returned to Europe in early 1493.",
+                "Stopping briefly in Lisbon during March 1493 sparked an immediate diplomatic crisis between Iberia’s rival crowns. King John II argued Columbus’s discoveries fell inside Portugal’s 1479 treaty sphere and prepared warships to protect his Atlantic routes. Seeking to prevent open war between two Catholic kingdoms, Ferdinand and Isabella appealed swiftly to Spanish-born Pope Alexander VI, whose May 1493 Papal Bull drew a dividing line one hundred leagues west of the Cape Verde islands.",
+                "King John II rejected that papal boundary furiously as far too tight for Portuguese ships looping westwards around Africa. Diplomats therefore met at Tordesillas and signed a binding treaty on 7 June 1494, pushing the meridian to three hundred and seventy leagues west of Cape Verde. This compromise ended the crisis peacefully, secured most of the Americas for Spain, and later placed eastern Brazil inside Portugal’s sphere."
+              ]
+            },
+            {
+              "q_id": "3",
+              "q_label": "Question 3 — Importance (Answer Two of Three Options)",
+              "rubric_key": "edexcel_1hi0.p2p_q3_importance_8m",
+              "stem": "Explain two of the following (8 marks each):",
+              "options": [
+                {
+                  "option_label": "Option A",
+                  "stem": "The importance of Malintzin and the Tlaxcalans for Cortés’s expedition to Mexico (1519).",
+                  "indicative_content": [
+                    "Malintzin translated fluently across Maya and Nahuatl alongside Gerónimo de Aguilar’s Spanish.",
+                    "Provided vital political intelligence exposing hatred of heavy Aztec tribute demands.",
+                    "Warned Cortés of danger before Cholula in October 1519, shaping his ruthless response.",
+                    "Tlaxcalans supplied tens of thousands of warriors dwarfing Cortés’s 500 Spaniards.",
+                    "Rescued retreating Spaniards after La Noche Triste and hauled brigantines for the 1521 siege."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, Malintzin was decisive for Cortés’s expedition to Mexico because she gave him the vital communication and political intelligence needed to survive in unfamiliar lands. Translating smoothly between Maya and Nahuatl alongside Spanish interpreter Gerónimo de Aguilar, she allowed Cortés to negotiate complex alliances rather than fight blindly. Crucially, Malintzin revealed that powerful subject states hated paying heavy Aztec tribute taxes, and she warned him of threats around Cholula in October 1519. That insight turned deep local resentment into a weapon isolating Emperor Montezuma long before Spanish cannons reached Tenochtitlan.",
+                    "Second, allying with Tlaxcala supplied the sheer military strength Cortés’s tiny expedition completely lacked on its own. Five hundred Spaniards alone could never conquer Tenochtitlan’s vast island population of roughly two hundred thousand people. After fierce opening clashes, Tlaxcala’s rulers agreed to join Spain against their ancient Aztec enemies, contributing tens of thousands of warriors, porters, and scouts. Loyal Tlaxcalan allies shielded exhausted survivors after La Noche Triste, fed the army while it recovered, and hauled prefabricated brigantines over steep mountains for the 1521 siege, making Spanish victory possible. Together, Indigenous diplomacy and military strength proved as decisive as Spanish steel and horses."
+                  ]
+                },
+                {
+                  "option_label": "Option B",
+                  "stem": "The importance of the founding of La Paz (1548) for Spanish control of Upper Peru.",
+                  "indicative_content": [
+                    "Founded in October 1548 by Alonso de Mendoza after royal forces crushed Gonzalo Pizarro’s revolt.",
+                    "Named Our Lady of Peace to mark the triumph of Crown law over years of settler civil war.",
+                    "Situated in a sheltered canyon with milder climate and fresh water below high Potosí mines.",
+                    "Anchored loyal judges, officials, and church authority in turbulent Upper Peru.",
+                    "Guarded vital llama trains carrying stamped silver bars onward towards Lima, Panama, and Seville."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, Alonso de Mendoza’s founding of Our Lady of Peace, or La Paz, in October 1548 mattered greatly for Spanish control of Upper Peru because it marked the return of royal law after four years of destructive settler civil war. Built straight after Pedro de la Gasca defeated Gonzalo Pizarro’s encomendero rebellion, the loyal new city established Crown courts, parish clergy, and royal officials inside a region previously ruled by quarrelling conquistadors. Symbolically and practically, La Paz proved Madrid would no longer tolerate armed settler defiance on the Andean frontier.",
+                    "Second, La Paz strengthened lasting imperial control by serving as the essential transport hub linking Potosí’s massive silver strikes to Spain’s coastal fleets. Sitting inside a sheltered valley with milder air, reliable crops, and fresh water below Potosí’s freezing mountain peak, the town offered a safe staging post for merchants, royal soldiers, and llama caravans carrying stamped silver bars towards Lima and Panama. Securing that vital corridor protected the Crown’s twenty per cent royal fifth tax and integrated remote Upper Peru tightly into Spain’s global empire. By anchoring royal justice and silver transport together, La Paz stabilised Spain’s richest Andean province."
+                  ]
+                },
+                {
+                  "option_label": "Option C",
+                  "stem": "The importance of Seville’s House of Trade (1503) for governing Spain’s empire.",
+                  "indicative_content": [
+                    "Opened inland in Seville in 1503 safe from coastal pirates to centralise transatlantic shipping.",
+                    "Registered passengers, inspected cargoes, licensed ships, and checked emigrating settlers.",
+                    "Trained pilots and guarded secret navigation charts to protect Spain’s sea monopoly.",
+                    "Collected the twenty per cent royal fifth tax on every gold and silver shipment returning home.",
+                    "Organised armed flota convoys, though its monopoly caused delays, high prices, and foreign smuggling."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, Seville’s House of Trade was vital for governing Spain’s empire because it handed Madrid tight oversight over every ship, sailor, and coin crossing the Atlantic. Founded in 1503 safely inland along the Guadalquivir River away from coastal pirates, it logged licensed emigrants, inspected outgoing cargoes, trained qualified pilots, and guarded secret sea charts. Most importantly, royal clerks weighed incoming gold and silver bullion to collect the king’s twenty per cent royal fifth tax automatically, giving Charles I reliable wealth to fund imperial armies and colonial courts.",
+                    "Second, the House of Trade organised defensive shipping while also exposing structural weaknesses in Spain’s strict trade monopoly. Coordinating armed flota treasure convoys protected American bullion from French and English sea raiders far better than lone merchant vessels sailing unescorted across open water. However, forcing an entire hemisphere’s trade through one narrow inland port drove severe supply shortages and high prices inside the colonies. Those delays encouraged widespread illegal smuggling by rival European traders, showing both the strength and the growing strain of Seville’s centralised governance. Consequently, Seville shaped both the immense riches and the rising administrative pressures of Spain’s Atlantic empire."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spain_new_world_mock_radar",
+      "wave": "1a",
+      "title": "Hub Summative Mock Paper D (Unexamined Radar): Laws of Burgos, Smallpox & Zacatecas/Potosí",
+      "paper_html": "public/units/spain_new_world/spain_new_world_mock_radar.html",
+      "ms_html": "public/units/spain_new_world/spain_new_world_mock_radar_mark_scheme.html",
+      "pdf_path": "public/pdfs/mocks/spain_new_world/spain_new_world_mock_radar_mark_scheme.pdf",
+      "total_marks": 32,
+      "spag_marks": 0,
+      "time_label": "55 minutes",
+      "marking_overview": "Apply positive best-fit marking within the c1490–c1555 boundary. Zero SPaG marks on Paper 2 Period Study. Mark Q1(a) and Q1(b) independently (4m each). All three Q3 options are provided below.",
+      "sections": [
+        {
+          "heading": "Paper 2 Period Study: Spain and the ‘New World’, c1490–c1555 (32 Marks)",
+          "questions": [
+            {
+              "q_id": "1a",
+              "q_label": "Question 1(a) — Consequence",
+              "rubric_key": "edexcel_1hi0.p2p_q1_consequence_4m",
+              "stem": "Explain one consequence of the Laws of Burgos (December 1512) for Indigenous peoples in the Caribbean.",
+              "indicative_content": [
+                "Issued following Friar Antonio de Montesinos’s 1511 sermon condemning settler brutality on Hispaniola.",
+                "Recognised legally that Indigenous peoples deserved Crown protection, rest periods, and food rations.",
+                "Required conversion to Catholicism while moving Indigenous families into regulated Spanish-run villages.",
+                "Weak royal enforcement across the Atlantic meant settlers ignored most limits as populations kept falling."
+              ],
+              "wagoll_paragraphs": [
+                "One consequence of the 1512 Laws of Burgos was establishing the legal principle of Crown protection, yet with very little real improvement in daily life. Sparked by Montesinos’s 1511 sermon, the laws mandated Catholic teaching and limits on harsh work. However, weak royal oversight across the Atlantic let settlers ignore most protections, so Caribbean Indigenous populations kept falling rapidly."
+              ]
+            },
+            {
+              "q_id": "1b",
+              "q_label": "Question 1(b) — Consequence",
+              "rubric_key": "edexcel_1hi0.p2p_q1_consequence_4m",
+              "stem": "Explain one consequence of shrinking Indigenous populations for the transatlantic slave trade.",
+              "indicative_content": [
+                "Disease, violence, and overwork decimated Caribbean and mainland Indigenous labour forces.",
+                "Settlers turned to enslaved Africans to staff sugar plantations, ranches, and colonial mines.",
+                "Madrid sold profitable royal asiento licences authorising merchants to transport captive Africans.",
+                "Accelerated the forced transatlantic shipment of tens of thousands of people by the mid-sixteenth century."
+              ],
+              "wagoll_paragraphs": [
+                "One consequence of steep Indigenous demographic collapse from disease and forced labour was Spain’s massive expansion of the transatlantic slave trade. To keep Caribbean sugar farms, Mexican workshops, and Andean mines running profitably, Madrid sold royal asiento licences to European merchants. Consequently, tens of thousands of enslaved Africans were shipped forcibly across the Atlantic in brutal conditions to replace lost Indigenous workers."
+              ]
+            },
+            {
+              "q_id": "2",
+              "q_label": "Question 2 — Analytical Narrative Account",
+              "rubric_key": "edexcel_1hi0.p2p_q2_narrative_8m",
+              "stem": "Write a narrative account analysing how Spanish rule replaced Aztec power in Mexico in the years 1520–28.",
+              "stimulus_bullets": [
+                "smallpox epidemic in Tenochtitlan (1520)",
+                "building of Mexico City (1521–24)"
+              ],
+              "indicative_content": [
+                "Late 1520: smallpox sweeps Tenochtitlan after La Noche Triste, killing roughly forty per cent including Cuitláhuac.",
+                "Cortés returns with thirteen prefabricated lake brigantines and massive Tlaxcalan forces to blockade food and water.",
+                "13 August 1521: Cuauhtémoc surrenders, formally ending the Aztec Empire.",
+                "Cortés drains canals to build Spanish Mexico City atop demolished Aztec temple ruins.",
+                "Encomiendas reward conquistadors; twelve Franciscan friars arrive in 1524 to convert locals and burn codices.",
+                "1528: wary Crown installs Royal Audiencia judges to replace Cortés’s unchecked private rule."
+              ],
+              "wagoll_paragraphs": [
+                "After La Noche Triste forced Cortés to flee Tenochtitlan in June 1520, European smallpox swept the crowded island capital later that year, killing roughly forty per cent of its inhabitants including Emperor Cuitláhuac and seasoned Aztec captains. Weakened defenders struggled to hold the causeways when Cortés returned with thirteen prefabricated lake brigantines and tens of thousands of Tlaxcalan warriors to sever fresh water aqueducts and block daily food deliveries.",
+                "Exhausted and starving, Emperor Cuauhtémoc finally surrendered Tenochtitlan on 13 August 1521, allowing Cortés to dismantle Aztec authority permanently. Seeking to wipe out old loyalties, Cortés drained and filled central canals to raise Spanish-style Mexico City directly over shattered Aztec temple stones. He rewarded loyal fighters with encomienda land and labour grants, while twelve Franciscan friars arrived in 1524 to convert Indigenous populations, build stone churches, and burn painted sacred codices.",
+                "Yet Spain’s monarchs quickly grew deeply suspicious that Cortés was ruling Mexico like an independent prince beyond royal reach. In 1528, Charles I appointed the Royal Audiencia court of trusted royal judges to hear legal appeals, supervise royal taxes, and curb conquistador independence directly. That institutional transition replaced unstable wartime conquest with the formal, Crown-governed colony of New Spain. By 1528, royal courts and judges had firmly replaced personal conquistador rule across central Mexico."
+              ]
+            },
+            {
+              "q_id": "3",
+              "q_label": "Question 3 — Importance (Answer Two of Three Options)",
+              "rubric_key": "edexcel_1hi0.p2p_q3_importance_8m",
+              "stem": "Explain two of the following (8 marks each):",
+              "options": [
+                {
+                  "option_label": "Option A",
+                  "stem": "The importance of Queen Isabella’s sponsorship for Columbus’s 1492 voyage.",
+                  "indicative_content": [
+                    "Ended seven years of rejections from Portugal, England, France, and skeptical Spanish scholars.",
+                    "Royal treasurer Luis de Santángel helped reassure Isabella that funding costs stayed modest.",
+                    "Capitulations of Santa Fe in April 1492 granted Columbus ships from Palos, royal authority, and promised titles.",
+                    "Linked exploration directly to Castile’s Catholic mission following the January 1492 fall of Granada.",
+                    "Transformed a risky private theory into an official expedition initiating permanent transatlantic contact."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, Queen Isabella’s approval was crucial for Columbus’s 1492 voyage because it finally broke seven years of repeated rejections across rival European courts. Portugal had already backed Bartolomeu Dias sailing around southern Africa, England and France refused funding, and Spanish advisers warned rightly that Columbus’s estimated distance to Asia was badly underestimated. Only when royal treasurer Luis de Santángel persuaded Isabella that the financial risk stayed modest compared with possible spice profits and Catholic expansion did Castile agree to gamble on an unproven western Atlantic route.",
+                    "Second, Isabella’s backing under the Capitulations of Santa Fe in April 1492 gave Columbus the formal legal authority, ships, and strong personal incentive needed to sail into uncharted waters. Castile ordered the port of Palos to supply caravels and experienced crews, while promising Columbus noble titles, hereditary governorship over new lands, and a share of future trade profits. Without Queen Isabella’s royal charter and authority protecting the expedition, Columbus would never have assembled ships or crews capable of reaching the Americas in October 1492. Isabella’s decision therefore turned one bold navigator’s proposal into the start of Spain’s vast American empire."
+                  ]
+                },
+                {
+                  "option_label": "Option B",
+                  "stem": "The importance of smallpox for the Spanish conquests of Mexico and Peru.",
+                  "indicative_content": [
+                    "Indigenous peoples had zero prior immunity to European diseases brought across the Atlantic.",
+                    "In Mexico, smallpox devastated Tenochtitlan in late 1520, killing roughly forty per cent including Cuitláhuac.",
+                    "Weakened Aztec resistance decisively during the crucial pause before Cortés’s 1521 lake siege.",
+                    "In Peru, smallpox killed Emperor Huayna Capac and his heir around 1527, years before Pizarro marched inland.",
+                    "Sparked the destructive Inca civil war between Atahuallpa and Huascar, splitting defences before Cajamarca."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, smallpox mattered hugely in Mexico because it struck Tenochtitlan right during the crucial pause between La Noche Triste in June 1520 and Cortés’s final 1521 siege. Lacking any prior immunity, roughly forty per cent of the crowded city’s population died within months, including Emperor Cuitláhuac and many experienced military captains. Grieving, desperately sick, and stripped of leaders, defenders could not man the stone causeways effectively when Cortés returned with massive Tlaxcalan armies and lake brigantines, allowing Spain to capture a capital far larger than its own small force.",
+                    "Second, smallpox was equally decisive for the conquest of Peru because it shattered Inca unity years before Francisco Pizarro marched inland. Travelling swiftly ahead of Spanish soldiers along Inca mountain roads around 1527, the disease killed Emperor Huayna Capac and his chosen heir. That sudden leadership vacuum triggered a vicious civil war between rival half-brothers Atahuallpa and Huascar that exhausted armies and split loyalties across the Andes. Consequently, when Pizarro reached Cajamarca in November 1532, smallpox had already turned a mighty empire into a deeply vulnerable target. In both empires, epidemic disease magnified Spanish weapons and alliances with devastating speed."
+                  ]
+                },
+                {
+                  "option_label": "Option C",
+                  "stem": "The importance of Zacatecas (1546) and Potosí (1545) for Spain’s European empire.",
+                  "indicative_content": [
+                    "Shifted Spain’s wealth from scarce Caribbean gold into massive industrial silver production.",
+                    "The royal fifth tax delivered twenty per cent of stamped bullion directly to Charles I’s treasury.",
+                    "Financed Habsburg armies fighting France, the Ottoman Empire, and Protestant princes in Europe.",
+                    "Floods of silver coin triggered severe inflation called the Price Revolution across Spain.",
+                    "Reliance on foreign loans and imports weakened Spanish workshops and left the Crown deeply indebted by 1555."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, the twin silver strikes at Potosí in 1545 and Zacatecas in 1546 transformed Spain’s European empire by funding Habsburg military dominance on an enormous scale. Moving rapidly beyond exhausted island gold, stamped silver bars poured into Seville under the Crown’s twenty per cent royal fifth tax. That extraordinary bullion flow paid Charles I’s mercenary armies, Mediterranean warships, and bankers across gruelling conflicts against France, the Ottoman Empire, and German Protestant princes, letting Spain act as Europe’s premier Catholic superpower throughout the mid-sixteenth century.",
+                    "Second, however, American silver created severe structural economic weaknesses inside Spain’s European empire. Because Madrid spent bullion immediately on foreign wars and bought finished cloth, weapons, and timber from rival workshops abroad, domestic Spanish manufacturing shrank rather than growing stronger. Flooding the market with silver coins drove up everyday prices during the Price Revolution, squeezing ordinary families and eroding real wages sharply. Worse still, costly wars outpaced mine output, leaving the Spanish Crown heavily indebted to foreign bankers by 1555 despite owning the richest mines on earth. American bullion therefore financed global power while quietly undermining Spain’s long-term economic strength overseas and at home."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

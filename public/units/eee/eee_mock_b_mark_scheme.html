@@ -1,486 +1,581 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mock Paper B — Teacher Mark Scheme | The History Revision Hub</title>
+  <meta name="hs-ms-schema" content="canonical-v1">
+  <meta name="hs-ms-board" content="edexcel_1hi0">
+  <meta name="hs-ms-unit" content="eee">
+  <meta name="hs-ms-total-marks" content="32">
+  <meta name="hs-ms-spag-marks" content="0">
+  <title>Hub Summative Mock Paper B: Ridolfi &amp; Throckmorton Plots, Spain 1569–85, Northern Earls &amp; Exploration — Teacher Mark Scheme | HistoryStep</title>
   <style>
-    @import url('/fonts/app-fonts.css');
-
-    * {
-      box-sizing: border-box;
-      font-family: 'Open Sans', Arial, sans-serif;
-    }
-
+    *, *::before, *::after { box-sizing: border-box; }
+    @page { size: A4 portrait; margin: 11mm 12mm 13mm 12mm; }
     body {
-      margin: 0;
-      padding: 0;
-      background: #e0e0e0;
-      color: #000;
+      margin: 0 auto;
+      padding: 16px;
+      max-width: 210mm;
+      font-family: 'Inter', -apple-system, 'Segoe UI', Arial, sans-serif;
+      font-size: 8.6pt;
+      line-height: 1.42;
+      color: #0f172a;
+      background: #f1f5f9;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
     }
-
-    .page {
-      width: 210mm;
-      min-height: 297mm;
-      background: white;
-      margin: 20mm auto;
-      padding: 15mm;
-      box-shadow: 0 0 15px rgba(0,0,0,0.2);
-      position: relative;
-      page-break-after: always;
-      display: flex;
-      flex-direction: column;
-    }
-
-    .page:last-of-type {
-      page-break-after: avoid;
-      break-after: avoid;
-    }
-
-    @media print {
-      body { background: white; }
-      .no-print { display: none !important; }
-      .page {
-        margin: 0;
-        padding: 15mm;
-        box-shadow: none;
-        width: 100%;
-        min-height: 100%;
-        page-break-after: always;
-      }
-      .page:last-of-type {
-        page-break-after: avoid !important;
-        break-after: avoid !important;
-      }
-    }
-
-    .top-warning {
-      text-align: center;
-      font-weight: 700;
-      font-size: 13px;
-      margin-bottom: 8px;
-      text-transform: uppercase;
-      letter-spacing: 0.4px;
-      color: #0c4a6e;
-    }
-
-    .edexcel-title {
-      font-size: 24px;
-      font-weight: 800;
-      margin: 10px 0 8px 0;
-      letter-spacing: -0.5px;
-    }
-
-    .exam-header {
-      border: 3px solid #334155;
-      border-radius: 12px;
-      padding: 16px 20px;
+    .no-print {
       display: flex;
       justify-content: space-between;
-      margin-bottom: 16px;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 10px;
     }
-
-    .exam-header-left {
-      flex: 3;
+    .no-print a { color: #0f284e; text-decoration: none; font-weight: 700; font-size: 8.8pt; }
+    .no-print button {
+      background: #0f284e;
+      color: #ffffff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 8.4pt;
+      cursor: pointer;
     }
-
-    .exam-header-right {
-      flex: 1;
-      background: #1e293b;
-      color: white;
-      border-radius: 8px;
-      padding: 10px;
-      text-align: right;
+    .ms-sheet {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 16px 18px;
+    }
+    .ms-header {
+      background: #0f284e;
+      color: #ffffff;
+      border-radius: 5px;
+      padding: 13px 16px;
+      margin-bottom: 10px;
+      border-bottom: 4px solid #991b1b;
       display: flex;
-      flex-direction: column;
-      justify-content: center;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
     }
-
-    .date-text {
-      font-size: 20px;
+    .ms-kicker {
+      font-size: 7pt;
       font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #e2e8f0;
+      margin-bottom: 3px;
+    }
+    .ms-header h1 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 13.8pt;
+      font-weight: 700;
+      line-height: 1.22;
+      margin: 0 0 4px 0;
+      color: #ffffff;
+    }
+    .ms-sub { font-size: 8pt; color: #f1f5f9; }
+    .ms-code-box {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 4px;
+      padding: 6px 10px;
+      text-align: right;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ms-code-val { font-size: 11.5pt; font-weight: 900; line-height: 1.15; }
+    .ms-code-meta { font-size: 7.4pt; color: #f1f5f9; margin-top: 2px; font-weight: 600; }
+    .ms-overview {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #0f284e;
+      border-radius: 4px;
+      padding: 7px 11px;
+      font-size: 7.7pt;
+      color: #334155;
+      margin-bottom: 12px;
+      line-height: 1.38;
+    }
+    .ms-section-bar {
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 8.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 6px 11px;
+      border-radius: 4px;
+      margin: 12px 0 9px 0;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .ms-section-break { margin-top: 14px; }
+    .ms-sources-panel {
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      border-radius: 4px;
+      padding: 8px 11px;
+      margin-bottom: 11px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-panel-kicker {
+      font-size: 7.1pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0f284e;
       margin-bottom: 6px;
     }
-
-    .time-text {
-      font-size: 13.5px;
-      margin-bottom: 14px;
+    .ms-src-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 9px;
+      margin-bottom: 6px;
+      break-inside: avoid;
+      page-break-inside: avoid;
     }
-
-    .subject-title {
-      font-size: 30px;
-      font-weight: 800;
-      margin: 0;
+    .ms-src-card:last-child { margin-bottom: 0; }
+    .ms-src-label { font-size: 7.6pt; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
+    .ms-src-prov { font-weight: 500; color: #475569; font-style: italic; }
+    .ms-src-img-wrap { margin: 4px 0; text-align: center; }
+    .ms-src-img-wrap img { max-width: 100%; max-height: 145px; object-fit: contain; border: 1px solid #cbd5e1; border-radius: 2px; }
+    .ms-src-text { font-family: 'Lora', Georgia, 'Times New Roman', serif; font-size: 7.8pt; line-height: 1.4; color: #1e293b; }
+    .ms-question {
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      background: #ffffff;
     }
-
-    .booklet-title {
-      font-size: 17px;
-      font-weight: 700;
-      margin-top: 5px;
-    }
-
-    .paper-ref-label {
-      font-size: 11px;
-      font-weight: 600;
-      margin-bottom: 2px;
-      text-transform: uppercase;
-    }
-
-    .paper-ref-val {
-      font-size: 24px;
-      font-weight: 800;
-    }
-
-    .ms-badge-banner {
-      border: 2px solid #0284c7;
-      background: #f0f9ff;
-      color: #0c4a6e;
-      border-radius: 10px;
-      padding: 14px 18px;
-      margin-bottom: 20px;
-      font-size: 14px;
-      line-height: 1.5;
-    }
-
-    .instructions-section {
-      font-size: 13.5px;
-      line-height: 1.45;
-      margin-bottom: 14px;
-    }
-
-    .instructions-section h3 {
-      font-size: 16px;
-      margin: 0 0 6px 0;
-    }
-
-    .instructions-section ul {
-      margin: 0;
-      padding-left: 20px;
-    }
-
-    .instructions-section li {
-      margin-bottom: 4px;
-    }
-
-    .footer {
-      margin-top: auto;
+    .ms-keep-together { break-inside: avoid; page-break-inside: avoid; }
+    .q-header {
       display: flex;
       justify-content: space-between;
-      align-items: flex-end;
-      font-size: 12px;
-      padding-top: 10px;
-      border-top: 1px solid #cbd5e1;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 2px solid #0f284e;
+      padding-bottom: 4px;
+      margin-bottom: 7px;
+      break-after: avoid;
+      page-break-after: avoid;
     }
-
-    .turn-over {
+    .q-header h2 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 10.6pt;
       font-weight: 700;
-      font-size: 13px;
+      color: #0f284e;
+      margin: 0;
+    }
+    .marks-badge {
+      background: #991b1b;
+      color: #ffffff;
+      font-size: 7pt;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .q-stem {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3.5px solid #0f284e;
+      padding: 6px 9px;
+      border-radius: 3px;
+      margin-bottom: 7px;
+      line-height: 1.38;
+      break-inside: avoid;
+      break-after: avoid;
+    }
+    .ms-stimulus {
+      font-size: 7.7pt;
+      color: #334155;
+      margin: 0 0 7px 0;
+      padding: 4px 8px;
+      background: #f8fafc;
+      border: 1px dashed #94a3b8;
+      border-radius: 3px;
+    }
+    .ms-followup-stems {
+      border: 1px solid #64748b;
+      border-radius: 3px;
+      overflow: hidden;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      font-weight: 700;
+      color: #1e293b;
+      break-inside: avoid;
+    }
+    .ms-followup-stems div { padding: 3.5px 8px; border-bottom: 1px solid #cbd5e1; background: #f8fafc; }
+    .ms-followup-stems div:last-child { border-bottom: none; }
+    .ms-rubric-table, .ms-spag-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 0 5px 0;
+      font-size: 7.4pt;
+      line-height: 1.32;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-rubric-table th, .ms-spag-table th {
+      background: #0f284e;
+      color: #ffffff;
+      text-align: left;
+      padding: 4px 6px;
+      font-size: 7.1pt;
+      font-weight: 700;
+      border: 1px solid #0f284e;
+    }
+    .ms-rubric-table td, .ms-spag-table td {
+      padding: 4px 6px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+    .ms-lvl { font-weight: 800; white-space: nowrap; color: #0f172a; }
+    .ms-mks { font-weight: 700; text-align: center; white-space: nowrap; color: #0f284e; }
+    .ms-ceiling-note {
+      font-size: 7pt;
+      color: #475569;
+      margin: 0 0 7px 0;
+      line-height: 1.32;
       font-style: italic;
     }
-
-    .hub-logo {
-      font-size: 18px;
-      font-weight: 800;
-      font-family: Georgia, serif;
-    }
-
-    .page-inner {
-      flex: 1;
-      position: relative;
-    }
-
-    .inner-header {
-      text-align: center;
-      font-weight: 700;
-      font-size: 14px;
-      margin-bottom: 18px;
-    }
-
-    .question-block {
-      margin-bottom: 10px;
-    }
-
-    .question-text {
-      font-weight: 700;
-      font-size: 14px;
-      display: flex;
-    }
-
-    .question-num {
-      width: 32px;
-      flex-shrink: 0;
-      font-weight: 800;
-    }
-
-    .bullet-point-box {
-      border: 1px solid #94a3b8;
-      border-radius: 8px;
-      padding: 10px 16px;
-      margin: 10px 0 12px 32px;
-      width: 78%;
+    .ms-indicative {
       background: #f8fafc;
-      font-size: 13px;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 10px;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      line-height: 1.35;
+      break-inside: avoid;
+      page-break-inside: avoid;
     }
-
-    .bullet-point-box ul {
-      margin: 4px 0 0 0;
-      padding-left: 20px;
-    }
-
-    .model-answer-box {
-      color: #0f172a;
-      font-size: 13.5px;
-      line-height: 1.58;
-      margin: 10px 0 18px 0;
-      padding: 14px 16px;
-      background-color: #f0f9ff;
-      border: 1px solid #bae6fd;
-      border-left: 4px solid #0284c7;
-      border-radius: 6px;
-    }
-
-    .model-answer-header {
-      color: #0369a1;
+    .ms-box-label {
+      font-size: 6.9pt;
       font-weight: 800;
-      font-size: 12.5px;
       text-transform: uppercase;
-      letter-spacing: 0.3px;
-      margin-bottom: 8px;
+      letter-spacing: 0.05em;
+      color: #0f284e;
+      margin-bottom: 3px;
     }
-
-    .model-answer-box p {
-      margin: 0 0 10px 0;
+    .ms-indicative ul { margin: 0; padding-left: 15px; }
+    .ms-indicative li { margin-bottom: 2px; }
+    .ms-indicative li:last-child { margin-bottom: 0; }
+    .ms-wagoll {
+      background: #fffdfb;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #991b1b;
+      border-radius: 3px;
+      padding: 8px 11px;
+      margin-bottom: 4px;
+      break-inside: avoid;
+      page-break-inside: avoid;
     }
-
-    .model-answer-box p:last-child {
-      margin-bottom: 0;
+    .ms-wagoll-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 3px;
+      margin-bottom: 5px;
+      gap: 8px;
     }
-
-    .print-button {
-      position: fixed;
-      bottom: 20px;
-      right: 20px;
-      padding: 12px 24px;
-      background-color: #0284c7;
-      color: white;
-      font-size: 15px;
-      font-weight: 700;
-      border: none;
-      border-radius: 8px;
-      cursor: pointer;
-      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
-      z-index: 1000;
+    .ms-wagoll-badge {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #991b1b;
+    }
+    .ms-wagoll-wc { font-size: 6.8pt; font-weight: 700; color: #64748b; white-space: nowrap; }
+    .ms-wagoll-prose {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 8.3pt;
+      line-height: 1.44;
+      color: #1e293b;
+    }
+    .ms-wagoll-prose p { margin: 0 0 6px 0; }
+    .ms-wagoll-prose p:last-child { margin-bottom: 0; }
+    .ms-option-block {
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px dashed #94a3b8;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-option-block:first-of-type { margin-top: 6px; }
+    .ms-option-head {
+      font-size: 8.1pt;
+      color: #0f284e;
+      margin: 0 0 5px 0;
+      line-height: 1.32;
+    }
+    .ms-footer {
+      border-top: 1px solid #cbd5e1;
+      padding-top: 6px;
+      margin-top: 10px;
+      font-size: 6.9pt;
+      color: #475569;
+      text-align: center;
+      line-height: 1.35;
+    }
+    @media print {
+      body { padding: 0; max-width: none; background: #ffffff; }
+      .no-print { display: none !important; }
+      .ms-sheet { border: none; border-radius: 0; padding: 0; }
+      .ms-section-break { page-break-before: auto; break-before: auto; }
     }
   </style>
 </head>
-<body>
-  <button class="print-button no-print" onclick="window.print()">Print Teacher Mark Scheme</button>
-
-  <!-- Page 1: Cover -->
-  <div class="page">
-    <div class="top-warning">Teacher Mark Scheme and Grade 9 Exemplar Responses</div>
-    <div class="edexcel-title">The History Revision Hub &bull; GCSE (9&ndash;1) Practice</div>
-
-    <div class="exam-header">
-      <div class="exam-header-left">
-        <div class="date-text">Hub Summative Mock Paper B &mdash; Mark Scheme</div>
-        <div class="time-text">Paper 2 Booklet B &bull; Total Marks: 32 (0 SPaG marks on Paper 2)</div>
-        <div class="subject-title">History</div>
-        <div class="booklet-title">BOOKLET B4: Early Elizabethan England, 1558&ndash;88</div>
-      </div>
-      <div class="exam-header-right">
-        <div class="paper-ref-label">Syllabus code</div>
-        <div class="paper-ref-val">1HI0/B4</div>
-      </div>
-    </div>
-
-    <div class="ms-badge-banner">
-      <strong>Marking Guidance Overview (1HI0/B4 &bull; 1558&ndash;88 Specification Boundary):</strong><br>
-      All creditworthy historical content must fall strictly within the <strong>1558&ndash;88</strong> specification period. Question 1(a) and Question 1(b) are marked independently out of 2 marks each (1 mark for identifying a valid feature + 1 mark for specific supporting factual detail). Question 2 (12 marks) requires three analytical causation paragraphs including own knowledge beyond the stimulus bullets for Level 4. Questions 3 and 4 (16 marks, answer either Q3 or Q4) assess sustained evaluative judgement across the essay with 0 SPaG marks.
-    </div>
-
-    <div class="instructions-section">
-      <h3>Paper B Question Summary</h3>
-      <ul>
-        <li><strong>Question 1(a) [2 marks]:</strong> Describe one feature of the Ridolfi Plot (1571).</li>
-        <li><strong>Question 1(b) [2 marks]:</strong> Describe one feature of the Throckmorton Plot (1583).</li>
-        <li><strong>Question 2 [12 marks]:</strong> Explain why relations with Spain deteriorated in the years 1569&ndash;85.</li>
-        <li><strong>Question 3 [16 marks]:</strong> &ldquo;The Revolt of the Northern Earls (1569&ndash;70) was a serious threat to Elizabeth.&rdquo; How far do you agree?</li>
-        <li><strong>Question 4 [16 marks]:</strong> &ldquo;The voyages of exploration in Elizabeth&rsquo;s reign were primarily motivated by a desire for wealth.&rdquo; How far do you agree?</li>
-      </ul>
-    </div>
-
-    <div class="footer">
-      <div>The History Revision Hub &bull; Independent Practice Mark Scheme (Not endorsed by Pearson Education Ltd)</div>
-      <div style="display:flex; align-items:center; gap:16px;">
-        <span class="turn-over">Turn over &#9654;</span>
-        <span class="hub-logo">The History Revision Hub</span>
-      </div>
-    </div>
+<body data-department-name="The History Department">
+  <div class="no-print">
+    <a href="/?unit=eee&amp;view=mock-exams">&larr; Back to Mock Exams Hub</a>
+    <button type="button" onclick="window.print()">Print / Save A4 PDF</button>
   </div>
 
-  <!-- Page 2: Question 1(a) and 1(b) -->
-  <div class="page">
-    <div class="page-inner">
-      <div class="inner-header">Early Elizabethan England, 1558&ndash;88 &bull; Question 1 (4 Marks)</div>
+  <div class="ms-sheet">
+    <header class="ms-header">
+      <div>
+        <div class="ms-kicker"><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Pearson Edexcel GCSE (9–1) History (1HI0)</div>
+        <h1>Hub Summative Mock Paper B: Ridolfi &amp; Throckmorton Plots, Spain 1569–85, Northern Earls &amp; Exploration — Teacher Mark Scheme</h1>
+        <div class="ms-sub">Early Elizabethan England, 1558–88 &bull; Boundary: 1558–88</div>
+      </div>
+      <div class="ms-code-box">
+        <div class="ms-code-val">1HI0/B4</div>
+        <div class="ms-code-meta">32 Marks (0 SPaG)</div>
+        <div class="ms-code-meta">55 minutes</div>
+      </div>
+    </header>
 
-      <div class="question-block">
-        <div class="question-text">
-          <div class="question-num">1</div>
-          <div style="width: 100%;">
-            (a) Describe one feature of the Ridolfi Plot (1571).
-            <span style="float: right; font-weight: 400; color: #444;">(2)</span>
-          </div>
-        </div>
-      </div>
-      <div class="model-answer-box">
-        <div class="model-answer-header">Teacher Mark Scheme &bull; Grade 9 Exemplar (2 / 2 Marks)</div>
-        <p>One feature was Roberto Ridolfi&rsquo;s plot to replace Elizabeth with Mary, Queen of Scots. Mary planned to marry the Duke of Norfolk backed by 10,000 Spanish troops.</p>
-      </div>
-
-      <div class="question-block" style="margin-top: 22px;">
-        <div class="question-text">
-          <div class="question-num"></div>
-          <div style="width: 100%;">
-            (b) Describe one feature of the Throckmorton Plot (1583).
-            <span style="float: right; font-weight: 400; color: #444;">(2)</span>
-          </div>
-        </div>
-      </div>
-      <div class="model-answer-box">
-        <div class="model-answer-header">Teacher Mark Scheme &bull; Grade 9 Exemplar (2 / 2 Marks)</div>
-        <p>One feature was Francis Throckmorton&rsquo;s plan for the French Duke of Guise to invade using Spanish money. Walsingham&rsquo;s spies arrested Throckmorton and seized Catholic rebel lists.</p>
-      </div>
-
-      <div style="border-top: 1px solid #cbd5e1; margin-top: 16px; padding-top: 8px; text-align: right; font-weight: 700;">
-        (Total for Question 1 = 4 marks)
-      </div>
+    <div class="ms-overview">
+      <strong>Examiner Marking Principles:</strong> Apply positive best-fit marking strictly within the 1558–88 boundary. Zero SPaG marks on Paper 2 Booklet B. Mark Q1(a) and Q1(b) independently (2m each). Candidates answer EITHER Question 3 OR Question 4 (16m); full mark schemes for both essays are provided.
     </div>
-    <div class="footer">
-      <div>The History Revision Hub &bull; Mock Paper B Mark Scheme</div>
-      <div class="turn-over">Turn over &#9654;</div>
-    </div>
-  </div>
 
-  <!-- Page 3: Question 2 -->
-  <div class="page">
-    <div class="page-inner">
-      <div class="question-block">
-        <div class="question-text">
-          <div class="question-num">2</div>
-          <div style="width: 100%;">
-            Explain why relations with Spain deteriorated in the years 1569&ndash;85.
-            <span style="float: right; font-weight: 400; color: #444;">(12)</span>
-          </div>
-        </div>
-        <div class="bullet-point-box">
-          <em>You <strong>may</strong> use the following in your answer:</em>
+    <section class="ms-section">
+    <div class="ms-section-bar">Paper 2 British Depth Study: Early Elizabethan England, 1558–88 (32 Marks)</div>
+    
+    <article class="ms-question ms-keep-together" data-q-id="1a" data-rubric-key="edexcel_1hi0.p2b_q1_feature_2m">
+      <div class="q-header">
+        <h2>Question 1(a) — Key Feature</h2>
+        <span class="marks-badge">2 Marks &bull; AO1: 2 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Describe one feature of the Ridolfi Plot (1571).</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Key Feature (Depth Study) Marking Grid">
+        <thead><tr><th style="width:14%;">Mark</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-mks">0</td><td>No rewardable material.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-mks">1</td><td>Identifies one valid feature relevant to the question prompt, without supporting detail.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-mks">2</td><td>Identifies one valid feature and adds accurate, specific supporting detail that directly supplements it.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Award 1 mark for identifying a valid feature plus 1 mark for accurate supplementary detail strictly inside the depth-study date boundary. Mark (a) and (b) independently.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
           <ul>
-            <li>Religious differences</li>
-            <li>Francis Drake&rsquo;s attacks on Spanish treasure</li>
+            <li>Italian banker Roberto Ridolfi carried secret letters linking Philip II, the Pope, and English plotters.</li>
+            <li>Planned to murder Elizabeth and place Mary, Queen of Scots, upon the English throne.</li>
+            <li>Proposed marrying Mary to the Catholic-leaning Duke of Norfolk backed by Spanish troops.</li>
+            <li>William Cecil’s agents uncovered the plot; Norfolk was executed for treason in 1572.</li>
           </ul>
-          <em style="display:block; margin-top:6px;">You <strong>must</strong> also use information of your own.</em>
         </div>
-      </div>
-
-      <div class="model-answer-box">
-        <div class="model-answer-header">Teacher Mark Scheme &bull; Grade 9 Exemplar (12 / 12 Marks)</div>
-        <p>Deepening religious hostility steadily poisoned Anglo-Spanish relations after 1568. Devoutly Catholic Philip II resented Elizabeth&rsquo;s 1559 Protestant settlement, and once Pope Pius V excommunicated Elizabeth in 1570, Spain backed Catholic conspiracies to depose her in favour of Mary, Queen of Scots, including the 1571 Ridolfi Plot and 1583 Throckmorton Plot. In retaliation, Elizabeth executed seminary priests and expelled Spanish ambassador Mendoza in 1584, severing formal diplomatic ties.</p>
-        <p>This ideological mistrust escalated through commercial rivalry and Francis Drake&rsquo;s privateering raids on Spanish treasure. Relations fractured in 1568 when Spanish ships ambushed John Hawkins and Drake at San Juan de Ul&uacute;a and Elizabeth seized Philip&rsquo;s Genoese Loan gold sheltering in English ports. During his 1577&ndash;80 circumnavigation, Drake plundered £140,000 from the <em>Cacafuego</em>; when Elizabeth publicly knighted him aboard the <em>Golden Hind</em> in 1581, Philip saw open royal piracy.</p>
-        <p>Finally, Spanish military dominance in the Netherlands turned rivalry into undeclared war by 1585. Because Antwerp controlled English cloth exports and Dutch ports offered invasion launchpads across the Channel, Elizabeth secretly funded Dutch Protestant rebels and hired mercenary armies after the 1576 Spanish Fury. Following the 1584 assassination of rebel leader William of Orange and the Catholic Franco-Spanish Treaty of Joinville, Elizabeth signed the Treaty of Nonsuch in August 1585, dispatching Robert Dudley, Earl of Leicester, with 7,400 English soldiers to fight Spanish rule.</p>
-      </div>
-
-      <div style="border-top: 1px solid #cbd5e1; margin-top: 14px; padding-top: 8px; text-align: right; font-weight: 700;">
-        (Total for Question 2 = 12 marks)
-      </div>
-    </div>
-    <div class="footer">
-      <div>The History Revision Hub &bull; Mock Paper B Mark Scheme</div>
-      <div class="turn-over">Turn over &#9654;</div>
-    </div>
-  </div>
-
-  <!-- Page 4: Question 3 -->
-  <div class="page">
-    <div class="page-inner">
-      <div style="font-weight: 800; color: #0369a1; font-size: 13px; text-transform: uppercase; margin-bottom: 10px;">Section B Essay Option 1 (Answer Either Question 3 or Question 4)</div>
-      <div class="question-block">
-        <div class="question-text">
-          <div class="question-num">3</div>
-          <div style="width: 100%;">
-            &ldquo;The Revolt of the Northern Earls (1569&ndash;70) was a serious threat to Elizabeth.&rdquo;<br>
-            <span style="font-weight: 400; font-style: italic;">How far do you agree? Explain your answer.</span>
-            <span style="float: right; font-weight: 400; color: #444;">(16)</span>
+        <div class="ms-wagoll" data-stem-key="edexcel_feature_2" data-marks="2" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 2/2 Marks</span>
+            <span class="ms-wagoll-wc">31 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One feature was Roberto Ridolfi’s plot to replace Elizabeth with Mary, Queen of Scots. Mary planned to marry the Duke of Norfolk backed by ten thousand Spanish troops from the Netherlands.</p>
           </div>
         </div>
-        <div class="bullet-point-box">
-          <em>You <strong>may</strong> use the following in your answer:</em>
+    </article>
+
+    <article class="ms-question ms-keep-together" data-q-id="1b" data-rubric-key="edexcel_1hi0.p2b_q1_feature_2m">
+      <div class="q-header">
+        <h2>Question 1(b) — Key Feature</h2>
+        <span class="marks-badge">2 Marks &bull; AO1: 2 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Describe one feature of the Throckmorton Plot (1583).</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Key Feature (Depth Study) Marking Grid">
+        <thead><tr><th style="width:14%;">Mark</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-mks">0</td><td>No rewardable material.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-mks">1</td><td>Identifies one valid feature relevant to the question prompt, without supporting detail.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-mks">2</td><td>Identifies one valid feature and adds accurate, specific supporting detail that directly supplements it.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Award 1 mark for identifying a valid feature plus 1 mark for accurate supplementary detail strictly inside the depth-study date boundary. Mark (a) and (b) independently.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
           <ul>
-            <li>Mary, Queen of Scots</li>
-            <li>Lack of foreign support</li>
+            <li>Francis Throckmorton acted as courier between Mary, Queen of Scots, and French and Spanish agents.</li>
+            <li>Planned for the French Duke of Guise to invade southern England funded by Philip II.</li>
+            <li>Walsingham’s spies tracked Throckmorton, searched his house, and seized Catholic rebel lists.</li>
+            <li>Led to Spanish ambassador Mendoza’s expulsion and the 1584 Bond of Association.</li>
           </ul>
-          <em style="display:block; margin-top:6px;">You <strong>must</strong> also use information of your own.</em>
         </div>
-      </div>
-
-      <div class="model-answer-box">
-        <div class="model-answer-header">Teacher Mark Scheme &bull; Grade 9 Exemplar (16 / 16 Marks)</div>
-        <p>On the surface, the 1569 Revolt of the Northern Earls posed a dangerous dynastic and religious challenge because it united discontented Catholic peers behind a living Catholic heir. Resenting their loss of court influence under William Cecil, the Earls of Northumberland and Westmorland raised 4,600 men, stormed Durham Cathedral in November 1569, tore up the English Bible, and celebrated Latin Mass. Crucially, they planned to free Mary, Queen of Scots and marry her to the Duke of Norfolk, threatening Elizabeth with an immediate legitimate successor.</p>
-        <p>However, the rebellion failed to endanger Elizabeth&rsquo;s throne because it lacked decisive foreign support and strategic coordination. Philip II was reluctant to place pro-French Mary on the English throne, so the Duke of Alba sent zero Spanish troops from the Netherlands despite seizing Hartlepool as a landing port. Moreover, Pope Pius V did not issue his Papal Bull excommunicating Elizabeth until February 1570, after the rising had already collapsed, leaving English Catholics uncertain whether rebellion was lawful.</p>
-        <p>Furthermore, overwhelming domestic loyalty and swift royal action kept the revolt isolated north of Teesdale. Most English Catholics, including southern peers and Lancashire gentry, refused to join, while Cecil moved Mary south to Coventry beyond rebel reach and the Earl of Sussex mustered a royal army that forced the earls to flee into Scotland. Executing roughly 450 rebels and placing Henry Hastings over a strengthened Council of the North crushed northern feudal autonomy.</p>
-        <p>Overall, I largely disagree with the statement. Although Mary&rsquo;s presence made the rising ideologically alarming and foreshadowed future papal plots, without Spanish military intervention or wider English support, the poorly led northern rebels never seriously threatened to topple Elizabeth&rsquo;s government.</p>
-      </div>
-
-      <div style="border-top: 1px solid #cbd5e1; margin-top: 14px; padding-top: 8px; text-align: right; font-weight: 700;">
-        (Total for Question 3 = 16 marks)
-      </div>
-    </div>
-    <div class="footer">
-      <div>The History Revision Hub &bull; Mock Paper B Mark Scheme</div>
-      <div class="turn-over">Turn over &#9654;</div>
-    </div>
-  </div>
-
-  <!-- Page 5: Question 4 -->
-  <div class="page">
-    <div class="page-inner">
-      <div style="font-weight: 800; color: #0369a1; font-size: 13px; text-transform: uppercase; margin-bottom: 10px;">Section B Essay Option 2 (Answer Either Question 3 or Question 4)</div>
-      <div class="question-block">
-        <div class="question-text">
-          <div class="question-num">4</div>
-          <div style="width: 100%;">
-            &ldquo;The voyages of exploration in Elizabeth&rsquo;s reign were primarily motivated by a desire for wealth.&rdquo;<br>
-            <span style="font-weight: 400; font-style: italic;">How far do you agree? Explain your answer.</span>
-            <span style="float: right; font-weight: 400; color: #444;">(16)</span>
+        <div class="ms-wagoll" data-stem-key="edexcel_feature_2" data-marks="2" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 2/2 Marks</span>
+            <span class="ms-wagoll-wc">28 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One feature was Francis Throckmorton’s plan for the French Duke of Guise to invade using Spanish money. Walsingham’s spies arrested Throckmorton and seized lists of English Catholic sympathisers.</p>
           </div>
         </div>
-        <div class="bullet-point-box">
-          <em>You <strong>may</strong> use the following in your answer:</em>
+    </article>
+
+    <article class="ms-question" data-q-id="2" data-rubric-key="edexcel_1hi0.p2b_q2_explain_12m">
+      <div class="q-header">
+        <h2>Question 2 — Explain Why</h2>
+        <span class="marks-badge">12 Marks &bull; AO1: 6 marks • AO2: 6 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Explain why relations with Spain deteriorated in the years 1569–85.</div>
+      <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> Religious differences &bull; Francis Drake's attacks on Spanish treasure <em>(plus information of your own)</em></div>
+      
+      <table class="ms-rubric-table" aria-label="Explain Why (Depth Study) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–3</td><td>Simple or generalised comment on causation; limited, unspecific historical knowledge.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">4–6</td><td>Identifies and describes reasons using accurate detail, but analytical links to the question focus remain implicit.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">7–9</td><td>Explains causes clearly with accurate, relevant knowledge. Note: fewer than three aspects of content caps responses at 8/12.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">10–12</td><td>Analytical explanation with a consistent line of reasoning across at least three distinct aspects, supported by precise, wide-ranging knowledge.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Three-aspect ceiling: fewer than three distinct aspects caps responses at Level 3 (max 8/12). Use three PEEL paragraphs covering both stimulus prompts plus one own-knowledge factor.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
           <ul>
-            <li>Trade routes</li>
-            <li>Rivalry with Spain</li>
+            <li>Devout Catholic Philip II opposed Elizabeth’s 1559 Protestant Church; 1570 Papal Bull deepened mistrust.</li>
+            <li>Spain backed Catholic plots like Ridolfi and Throckmorton; ambassador Mendoza expelled in 1584.</li>
+            <li>Commercial rivalry: San Juan de Ulúa ambush in 1568 and seizure of Genoese Loan bullion.</li>
+            <li>Drake stole £140,000 from the Cacafuego; Elizabeth knighted him on the Golden Hind in April 1581.</li>
+            <li>Third aspect: Netherlands crisis—1576 Spanish Fury, William of Orange’s 1584 murder, Treaty of Joinville.</li>
+            <li>1585 Treaty of Nonsuch sent Robert Dudley with 7,400 troops, causing open Anglo-Spanish conflict.</li>
           </ul>
-          <em style="display:block; margin-top:6px;">You <strong>must</strong> also use information of your own.</em>
         </div>
-      </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_12m_explain" data-marks="12" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 12/12 Marks</span>
+            <span class="ms-wagoll-wc">256 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One reason relations with Spain deteriorated between 1569 and 1585 was deepening religious differences across Europe. Devoutly Catholic Philip II disliked Elizabeth’s 1559 Protestant settlement, and after Pope Pius V excommunicated Elizabeth in 1570, Spanish agents backed Catholic conspiracies including the 1571 Ridolfi Plot and 1583 Throckmorton Plot to crown Mary, Queen of Scots. When Elizabeth punished seminary priests harshly and expelled Spanish ambassador Mendoza in 1584, official diplomacy broke down completely. Therefore, religious differences directly caused relations with Spain to deteriorate.</p>
+            <p>A second reason was Francis Drake’s daring privateering raids on Spanish treasure and ships. Tensions had surged after Spain ambushed Hawkins and Drake at San Juan de Ulúa in 1568 and Elizabeth kept Philip’s Genoese Loan gold sheltering in English ports. During his 1577–80 circumnavigation, Drake plundered roughly one hundred and forty thousand pounds from the silver galleon Cacafuego. When Elizabeth publicly knighted Drake aboard the Golden Hind in April 1581, Philip viewed it as open royal piracy, directly causing relations with Spain to deteriorate.</p>
+            <p>A third reason was Spain’s military crackdown inside the Netherlands across the English Channel. Because Antwerp drove vital English cloth exports and Dutch ports threatened invasion, Elizabeth quietly funded Dutch Protestant rebels after the 1576 Spanish Fury. Following the 1584 assassination of William of Orange and the Franco-Spanish Treaty of Joinville, Elizabeth feared facing Spain alone and signed the Treaty of Nonsuch in August 1585, sending Robert Dudley with seven thousand four hundred soldiers. Consequently, Netherlands rivalry turned cold tension into undeclared war and deteriorated relations sharply by 1585.</p>
+          </div>
+        </div>
+    </article>
 
-      <div class="model-answer-box">
-        <div class="model-answer-header">Teacher Mark Scheme &bull; Grade 9 Exemplar (16 / 16 Marks)</div>
-        <p>The desire for commercial profit and plunder was clearly a central driver of Elizabethan exploration. Once conflict in the Netherlands disrupted the Antwerp woollen cloth market, English merchants urgently sought alternative overseas trade routes, founding the Eastland and Levant Companies and funding Martin Frobisher&rsquo;s search for a North-West Passage to Asian spices. Privateering offered even richer returns: courtiers and Elizabeth herself invested in Francis Drake&rsquo;s 1577&ndash;80 voyage, which brought back roughly £400,000 in captured Spanish silver and cloves, yielding enormous dividends that cleared royal debt.</p>
-        <p>Nevertheless, geopolitical and religious rivalry with Catholic Spain increasingly shaped maritime ventures alongside financial gain. Raiding Philip II&rsquo;s New World treasure fleets directly starved Spanish armies fighting Protestants in the Netherlands, blending private profit with national defence. Similarly, Sir Walter Raleigh&rsquo;s 1585 expedition to colonise Virginia aimed not only to source raw materials like timber and wine without Spanish tariffs, but also to establish a secure North American naval base from which English ships could strike Spanish Caribbean convoys.</p>
-        <p>In addition, imperial ambition and scientific progress enabled and encouraged ocean voyages. Navigational advances—including Mercator&rsquo;s 1569 world map, astrolabes, quadrants, and faster, weatherly galleons—gave sailors confidence to cross oceans. Explorers also sought Protestant expansion and royal prestige, shown when Drake claimed Nova Albion in California for Elizabeth in June 1579 to challenge Iberian territorial monopolies.</p>
-        <p>Overall, I largely agree with the statement. Although strategic hostility towards Spain and imperial prestige grew vital by the 1580s, Elizabethan voyages depended entirely on private joint-stock investors who risked ships only because new trade routes and Spanish silver promised substantial wealth.</p>
+    <article class="ms-question" data-q-id="3" data-rubric-key="edexcel_1hi0.p2b_q34_agree_16m">
+      <div class="q-header">
+        <h2>Question 3 (EITHER) — Evaluative Essay (0 SPaG)</h2>
+        <span class="marks-badge">16 Marks &bull; AO1: 6 marks • AO2: 10 marks • 0 SPaG</span>
       </div>
+      <div class="q-stem">“The Revolt of the Northern Earls (1569–70) was a serious threat to Elizabeth.” How far do you agree? Explain your answer.</div>
+      <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> Mary, Queen of Scots &bull; Lack of foreign support <em>(plus information of your own)</em></div>
+      
+      <table class="ms-rubric-table" aria-label="Evaluative Judgement Essay (0 SPaG) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–4</td><td>Simple or generalised answer with limited knowledge and little attempt to weigh arguments or reach a judgement.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">5–8</td><td>Describes relevant developments using accurate knowledge; judgement is simple or unsubstantiated.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">9–12</td><td>Explains arguments on both sides with accurate knowledge and a reasoned judgement. Note: fewer than three distinct aspects caps responses at 11/16.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">13–16</td><td>Sustained analytical evaluation weighing at least three distinct aspects and counter-arguments using clear criteria and precise knowledge to reach a justified verdict.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Zero SPaG marks on Paper 2 Booklet B. Fewer than three distinct aspects caps responses at Level 3 (max 11/16). Answer EITHER Question 3 OR Question 4.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Serious danger: Northern Earls raised 4,600 men, stormed Durham Cathedral, and celebrated Latin Mass.</li>
+            <li>Mary, Queen of Scots offered a living Catholic Tudor claimant intended to marry the Duke of Norfolk.</li>
+            <li>Weakness: Philip II feared placing pro-French Mary on the throne, so Alba sent zero Spanish troops.</li>
+            <li>Pope Pius V issued excommunication only in February 1570 after the rising had already collapsed.</li>
+            <li>Domestic loyalty: most southern Catholics stayed loyal; Cecil moved Mary to Coventry; Sussex scattered rebels.</li>
+            <li>Balanced verdict contrasting alarming dynastic symbolism against poor planning and zero foreign aid.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_16m_agree" data-marks="16" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 16/16 Marks</span>
+            <span class="ms-wagoll-wc">330 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>I disagree that the Revolt of the Northern Earls posed a truly serious threat to Elizabeth’s hold on the throne. Mary, Queen of Scots made the rising look alarming, yet lack of foreign support and strong domestic loyalty ensured the rebels never came close to removing the Queen.</p>
+            <p>On the one hand, Mary, Queen of Scots gave the 1569 rebellion dangerous political meaning. Angry over losing court influence to William Cecil, the Earls of Northumberland and Westmorland raised roughly four thousand six hundred men, captured Durham Cathedral in November 1569, tore up the English Bible, and held Latin Mass. Planning to free Mary and marry her to Thomas Howard, Duke of Norfolk, gave Catholic rebels a living royal replacement backed by traditional northern nobility.</p>
+            <p>On the other hand, lack of foreign support left the rebellion fatally weak before it even fought a royal battle. Although rebels captured Hartlepool hoping Spanish troops would land, King Philip II disliked putting pro-French Mary on England’s throne, so the Duke of Alba sent zero soldiers from the Netherlands. Worse still, Pope Pius V delayed issuing his Papal Bull excommunicating Elizabeth until February 1570, after the revolt had collapsed, leaving English Catholics unsure whether rebellion was justified.</p>
+            <p>A third factor limiting the threat was firm royal control and broad domestic loyalty inside England. Most English Catholics across the south and Midlands refused to join the earls, proving local grievances stayed trapped north of the River Tees. William Cecil swiftly shifted Mary south to Coventry beyond rebel reach, while the Earl of Sussex gathered a much larger royal army that sent both earls fleeing into Scotland. Elizabeth then executed roughly four hundred and fifty rebels and strengthened the Council of the North.</p>
+            <p>Overall, judging by how close rebels came to overthrowing Elizabeth, the revolt was alarming rather than genuinely dangerous. Mary’s presence foreshadowed later foreign plots, yet without Spanish armies, papal timing, or wide English support, the rising collapsed far too quickly to topple Tudor rule.</p>
+          </div>
+        </div>
+    </article>
 
-      <div style="border-top: 2px solid #334155; margin-top: 16px; padding-top: 10px; display: flex; justify-content: space-between; font-weight: 800;">
-        <span>(Total for Question 4 = 16 marks)</span>
-        <span>TOTAL FOR BOOKLET B = 32 MARKS</span>
+    <article class="ms-question" data-q-id="4" data-rubric-key="edexcel_1hi0.p2b_q34_agree_16m">
+      <div class="q-header">
+        <h2>Question 4 (OR) — Evaluative Essay (0 SPaG)</h2>
+        <span class="marks-badge">16 Marks &bull; AO1: 6 marks • AO2: 10 marks • 0 SPaG</span>
       </div>
-    </div>
-    <div class="footer">
-      <div>The History Revision Hub &bull; Mock Paper B Mark Scheme</div>
-      <div>End of Booklet B4 Mark Scheme</div>
-    </div>
+      <div class="q-stem">“The voyages of exploration in Elizabeth's reign were primarily motivated by a desire for wealth.” How far do you agree? Explain your answer.</div>
+      <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> Trade routes &bull; Rivalry with Spain <em>(plus information of your own)</em></div>
+      
+      <table class="ms-rubric-table" aria-label="Evaluative Judgement Essay (0 SPaG) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–4</td><td>Simple or generalised answer with limited knowledge and little attempt to weigh arguments or reach a judgement.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">5–8</td><td>Describes relevant developments using accurate knowledge; judgement is simple or unsubstantiated.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">9–12</td><td>Explains arguments on both sides with accurate knowledge and a reasoned judgement. Note: fewer than three distinct aspects caps responses at 11/16.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">13–16</td><td>Sustained analytical evaluation weighing at least three distinct aspects and counter-arguments using clear criteria and precise knowledge to reach a justified verdict.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Zero SPaG marks on Paper 2 Booklet B. Fewer than three distinct aspects caps responses at Level 3 (max 11/16). Answer EITHER Question 3 OR Question 4.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Antwerp cloth market disruption forced merchants to seek new overseas trade routes and joint-stock ventures.</li>
+            <li>Frobisher searched for a North-West Passage; Drake returned with around £400,000 in Spanish treasure and spices.</li>
+            <li>Strategic rivalry: raiding Philip II’s silver fleets weakened Spanish armies fighting in the Netherlands.</li>
+            <li>Raleigh’s 1585 Virginia colony sought both raw materials and a privateering base against Spanish convoys.</li>
+            <li>Technology and prestige: Mercator’s map, astrolabes, quadrants, faster galleons, and Drake’s Nova Albion claim.</li>
+            <li>Sustained verdict showing profit drove investors while Spain and new tools shaped timing.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_16m_agree" data-marks="16" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 16/16 Marks</span>
+            <span class="ms-wagoll-wc">337 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>I largely agree that Elizabethan voyages of exploration were primarily motivated by a desire for wealth. Growing strategic rivalry with Spain and new sailing technology shaped where ships travelled and how safely they crossed oceans, yet private investors risked costly fleets above all for profitable new trade routes and captured Spanish silver.</p>
+            <p>On the one hand, the search for profit drove both legitimate trade exploration and aggressive privateering. Religious war in the Netherlands repeatedly damaged England’s vital woollen cloth trade through Antwerp, pushing merchants to open the Eastland and Levant Companies and finance Martin Frobisher’s hunt for a North-West Passage to Asian spices. Privateering offered even richer rewards: Elizabeth and eager court backers funded Francis Drake’s 1577–80 voyage, which returned roughly four hundred thousand pounds in silver bullion and cloves, delivering huge investor dividends and clearing royal foreign debt.</p>
+            <p>On the other hand, growing rivalry with Catholic Spain gave exploration an urgent military motive by the 1580s. Striking Philip II’s New World treasure ships starved Spanish armies fighting Protestants in the Netherlands, mixing personal gain tightly with national defence. Likewise, Sir Walter Raleigh’s 1585 Virginia expedition aimed not only to harvest timber, dyes, and wine free of Spanish tariffs, but also to establish a secure North American harbour where English raiders could launch surprise attacks on passing Spanish treasure fleets.</p>
+            <p>A third factor was improved ocean navigation and Protestant prestige making long voyages practical and attractive. Mercator’s 1569 world map, more accurate astrolabes and quadrants, and swifter race-built galleons gave captains real confidence across open oceans far from land. Meanwhile, claiming Nova Albion in California in June 1579 let Drake promote Protestant pride and defy Spain’s monopoly claiming the entire Americas.</p>
+            <p>Overall, judging by who actually paid for wooden ships and risked heavy financial failure, the pursuit of wealth was the primary motive behind Elizabethan exploration. Strategic conflict with Spain sharpened urgency during the 1580s, and better ships made crossings safer, yet without rich trade routes and treasure profits few expeditions would ever have left English ports.</p>
+          </div>
+        </div>
+    </article>
+  </section>
+
+    <footer class="ms-footer">
+      HistoryStep • Independent Practice Resource (aligned to Pearson Edexcel GCSE History 1HI0) • Not affiliated with or endorsed by Pearson Education Ltd.
+    </footer>
   </div>
 </body>
 </html>

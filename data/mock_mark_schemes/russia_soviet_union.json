@@ -1,0 +1,654 @@
+{
+  "unit_id": "russia_soviet_union",
+  "board": "edexcel_1hi0",
+  "option_code": "1HI0/30",
+  "unit_title": "Russia and the Soviet Union, 1917–41",
+  "spec_boundary": "1917–41",
+  "mocks": [
+    {
+      "id": "russia_soviet_union_mock_a",
+      "wave": "1a",
+      "title": "Mock Paper A: The 1917 Revolutions & Bolshevik Seizure of Power",
+      "paper_html": "public/units/russia_soviet_union/russia_soviet_union_mock_a.html",
+      "ms_html": "public/units/russia_soviet_union/russia_soviet_union_mock_a_mark_scheme.html",
+      "pdf_path": "public/pdfs/mocks/russia_soviet_union/russia_soviet_union_mock_a_mark_scheme.pdf",
+      "total_marks": 52,
+      "spag_marks": 4,
+      "time_label": "1 hour 30 minutes",
+      "marking_overview": "Apply positive best-fit marking across Section A (16 marks) and Section B (36 marks, including 4 SPaG on Question 3d). Zero own knowledge is credited on Question 1; Question 3(b) assesses interpretations only; Question 3(d) requires both interpretations plus comment on how views are conveyed.",
+      "sections": [
+        {
+          "heading": "Section A: Modern Depth Study — Russia and the Soviet Union, 1917–41 (16 Marks)",
+          "sources_reference": [
+            {
+              "label": "Source A",
+              "provenance": "Contemporary photograph taken on Nevsky Prospekt, Petrograd, February 1917 (Public Domain).",
+              "image_src": "../../images/russia_soviet_union/l01_b2_womens_day_petrograd.jpg",
+              "excerpt": "Demonstrators marching beside stopped city trams beneath a Russian banner reading “Comrades Workers and Soldiers, Support Our Demands.”"
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "1",
+              "q_label": "Question 1 — Source A Inference",
+              "rubric_key": "edexcel_1hi0.p3_q1_inference_4m",
+              "stem": "Give two things you can infer from Source A about the protests in Petrograd in February 1917.",
+              "indicative_content": [
+                "Valid inference: ordinary women played a central role driving mass demonstrations on Nevsky Prospekt.",
+                "Support: crowds of women in headscarves packing the wide street alongside halted city trams.",
+                "Valid inference: protesters actively sought to win armed soldiers and factory workers onto their side.",
+                "Support: raised banner reading “Comrades Workers and Soldiers, Support Our Demands.”",
+                "Zero credit for outside knowledge about Tsarist abdication, Vyborg factories, or later 1917 events."
+              ],
+              "wagoll_paragraphs": [
+                "Inference 1: Ordinary women played a central role in driving mass protests across Petrograd. Details in the source: Source A shows large crowds of women filling the wide street beside stopped city trams.",
+                "Inference 2: Protest leaders actively tried to win soldiers and male workers onto their side. Details in the source: Demonstrators carry a prominent raised banner reading “Comrades Workers and Soldiers, Support Our Demands.”"
+              ]
+            },
+            {
+              "q_id": "2",
+              "q_label": "Question 2 — Causation (“Explain why...”)",
+              "rubric_key": "edexcel_1hi0.p3_q2_explain_12m",
+              "stem": "Explain why the Provisional Government lost support in Russia between February and October 1917.",
+              "stimulus_bullets": [
+                "Continuation of the First World War and the June Offensive",
+                "‘Dual Control’, Soviet Order Number 1 and the Kornilov Revolt"
+              ],
+              "indicative_content": [
+                "Milyukov’s pledge to keep fighting and Kerensky’s disastrous June Offensive sparked mutinies and desertions.",
+                "Ongoing war drained coal, railways, and wages, fuelling deep war weariness in cities and garrisons.",
+                "Dual Control split power with the Petrograd Soviet; Soviet Order Number 1 weakened officer control.",
+                "August 1917 Kornilov Revolt panicked Kerensky into arming forty thousand Bolshevik Red Guards.",
+                "Third aspect: delayed land reform pushed peasants to seize noble estates illegally across the countryside.",
+                "Urban factory closures and shrinking bread rations pushed workers towards Bolshevik slogans."
+              ],
+              "wagoll_paragraphs": [
+                "One reason the Provisional Government lost support between February and October 1917 was continuing the First World War. Foreign Minister Pavel Milyukov promised Britain and France that Russia would keep fighting, and Alexander Kerensky’s June Offensive collapsed rapidly amid heavy casualties, mutinies, and mass desertions. As families endured soaring prices and fuel shortages while half a million men fled or died, anger turned front-line troops and urban garrisons sharply away from ministers. Therefore, refusing to end the war directly caused the Provisional Government to lose support.",
+                "A second reason was structural weakness caused by Dual Control and the August 1917 Kornilov Revolt. Forced to share authority with the Petrograd Soviet, whose Soviet Order Number 1 stripped officers of unchecked discipline over soldiers, ministers looked helpless whenever Soviet delegates blocked decrees. Worse still, when General Lavr Kornilov marched cavalry towards Petrograd in August, Kerensky panicked and issued forty thousand rifles to freed Bolshevik Red Guards. Defeating Kornilov discredited right-wing generals while leaving armed Bolsheviks ready to act, so Dual Control and Kornilov directly eroded government support.",
+                "A third reason was failing to solve peasant land hunger and daily urban bread shortages. Insisting only an elected Constituent Assembly could legalise land reform, Kadet ministers told villages to wait, prompting peasants to burn manor houses and seize noble estates illegally anyway. Simultaneously, factory lockouts and shrinking daily bread rations pushed hungry workers away from moderate socialists towards Bolshevik promises of immediate peace, bread, and land. Consequently, worsening living standards completed the Provisional Government’s loss of support by October 1917."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Section B: Sources & Interpretations — October 1917 Takeover (36 Marks incl. 4 SPaG)",
+          "sources_reference": [
+            {
+              "label": "Source B",
+              "provenance": "Official group photograph outside the Vulkan engineering works, Petrograd, October 1917 (Public Domain).",
+              "image_src": "../../images/russia_soviet_union/l03_b3_red_guards_factory.jpg",
+              "excerpt": "Armed factory workers holding rifles and machine guns beneath their Red Guard militia banner."
+            },
+            {
+              "label": "Source C",
+              "provenance": "Diary and recollections of a Petrograd garrison soldier near the Smolny Institute, November 1917.",
+              "excerpt": "“Nobody inside our Pavlovsky barracks wanted to die for Kerensky after the failed June Offensive and bread cuts. At the Smolny meetings, Bolshevik speakers shouted Lenin’s clear promises: Peace immediately, Land for the villages, and Bread via the Soviets! Meanwhile our officers sat helplessly behind locked doors; when Trotsky’s Military Revolutionary Committee guards calmly marched across the bridges on 25 October, whole regiments simply stayed in barracks or joined the takeover without firing a shot.”"
+            },
+            {
+              "label": "Interpretation 1",
+              "provenance": "Richard Pipes, history of the Russian Revolution (1995).",
+              "excerpt": "“The October Revolution was not an inevitable mass uprising but a disciplined military coup driven by Lenin’s ruthless determination and Trotsky’s tactical organisation. While rival Mensheviks and Socialist Revolutionaries argued endlessly, Lenin’s April Theses gave Bolsheviks unforgettable slogans and forced hesitating comrades to act, while Trotsky used the Military Revolutionary Committee to seize key bridges, telegraphs, and stations overnight.”"
+            },
+            {
+              "label": "Interpretation 2",
+              "provenance": "Sheila Fitzpatrick, social history of 1917 (1994).",
+              "excerpt": "“Bolshevik triumph in October owed far less to master conspirators than to popular radicalisation and the total collapse of Provisional Government authority. Exhausted workers, starving city crowds, and rebellious garrison soldiers abandoned Kerensky after the June Offensive and Kornilov fiasco, turning the Petrograd Soviet and factory committees decisively leftward so power practically fell into Bolshevik hands.”"
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "3a",
+              "q_label": "Question 3(a) — Source Utility (Sources B & C)",
+              "rubric_key": "edexcel_1hi0.p3_q3a_utility_8m",
+              "stem": "How useful are Sources B and C for an enquiry into the reasons why the Bolsheviks succeeded in seizing power in October 1917? Explain your answer, using Sources B and C and your knowledge of the historical context.",
+              "indicative_content": [
+                "Source B content: shows armed Vulkan factory Red Guards with Maxim machine guns, rifles, and militia banner.",
+                "Source B context/provenance: confirms MRC commanded twenty thousand armed workers, though posed unit photo hides wider public apathy.",
+                "Source C content: garrison soldiers refused to fight for Kerensky after June Offensive losses and bread cuts.",
+                "Source C content: highlights Lenin’s Peace, Bread, and Land slogans rallying troops near the Smolny Institute.",
+                "Source C provenance/context: candid November 1917 barracks recollection matches Kerensky fleeing past neutral regiments, though omits rural unrest."
+              ],
+              "wagoll_paragraphs": [
+                "Source B is very useful for showing the armed readiness that helped the Bolsheviks take Petrograd in October 1917. The photograph shows dozens of uniformed and civilian factory workers at the Vulkan engineering works carrying rifles and machine guns under a painted Red Guard banner, proving they held deadly modern weapons rather than forming an unarmed mob. As an official group photograph taken for unit pride, it is carefully staged and cannot measure wider reluctance across the whole city. However, own knowledge confirms Leon Trotsky’s Military Revolutionary Committee organised twenty thousand armed Red Guards alongside Kronstadt sailors, occupying key bridges and stations smoothly.",
+                "Source C is also very useful for explaining why Petrograd’s army garrison stopped defending the Provisional Government. Written by a garrison soldier in November 1917, the diary recalls barracks refusing to die for Kerensky after the disastrous June Offensive and severe bread cuts, while Bolshevik speakers shouted Lenin’s clear promises of peace, land, and bread. Because it is a personal recollection written straight after events rather than state propaganda, its candid tone makes it trustworthy, though one barracks cannot speak for rural peasants across southern Russia. Own knowledge backs it up closely: when Trotsky’s guards moved overnight, regular regiments stayed neutral and Kerensky fled in a borrowed car."
+              ]
+            },
+            {
+              "q_id": "3b",
+              "q_label": "Question 3(b) — Main Difference Between Interpretations",
+              "rubric_key": "edexcel_1hi0.p3_q3b_interp_diff_4m",
+              "stem": "What is the main difference between these views? Explain your answer, using details from both interpretations.",
+              "indicative_content": [
+                "Core clash: deliberate leadership coup versus government collapse and popular radicalisation.",
+                "Interpretation 1 stresses “disciplined military coup” led by Lenin’s April Theses and Trotsky’s MRC.",
+                "Interpretation 2 stresses “total collapse of Provisional Government authority” after June Offensive and Kornilov.",
+                "Zero credit for provenance commentary or own contextual knowledge on Q3(b)."
+              ],
+              "wagoll_paragraphs": [
+                "The main difference is whether Bolshevik success came from tight party planning or from government collapse and mass anger. Interpretation 1 describes October 1917 as a “disciplined military coup” driven by Lenin’s slogans and Trotsky using the Military Revolutionary Committee to capture bridges, telegraphs, and stations. By contrast, Interpretation 2 argues victory owed far less to conspirators and instead came from “total collapse of Provisional Government authority” as exhausted soldiers and workers pushed the Soviet leftward so power fell into Bolshevik hands."
+              ]
+            },
+            {
+              "q_id": "3c",
+              "q_label": "Question 3(c) — Why Interpretations Differ",
+              "rubric_key": "edexcel_1hi0.p3_q3c_interp_why_4m",
+              "stem": "Suggest one reason why Interpretations 1 and 2 give different views about the reasons why the Bolsheviks succeeded in seizing power in October 1917. You may use Sources B and C to help explain your answer.",
+              "indicative_content": [
+                "Historians reached differing views because they placed weight on different aspects of primary evidence.",
+                "Interpretation 1 aligns with Source B’s armed, organised Red Guard militia drilling under Trotsky’s MRC.",
+                "Interpretation 1 also echoes Source C’s brief reference to Smolny speakers pushing Lenin’s slogans.",
+                "Interpretation 2 aligns with Source C’s wider evidence of starving barracks refusing to fight for Kerensky.",
+                "Avoid generic author bias, nationality, or publication-date guesses (capped at Level 1)."
+              ],
+              "wagoll_paragraphs": [
+                "One reason Interpretations 1 and 2 differ is that each historian gave greater weight to different primary evidence in Sources B and C. Interpretation 1 emphasises armed tactical planning and strong leadership, matching Source B’s photograph of organised, heavily armed Red Guards operating under Trotsky’s banner and Source C’s mention of decisive agitation near the Smolny. Interpretation 2 instead stresses popular exhaustion and crumbling authority seen in Source C, where angry soldiers rejected Kerensky over bread cuts and the failed June Offensive and refused to defend officers."
+              ]
+            },
+            {
+              "q_id": "3d",
+              "q_label": "Question 3(d) — Evaluative Judgement (Interpretation 1)",
+              "rubric_key": "edexcel_1hi0.p3_q3d_interp_verdict_16m_spag",
+              "stem": "How far do you agree with Interpretation 1 about the reasons why the Bolsheviks succeeded in seizing power in October 1917? Explain your answer, using both interpretations and your knowledge of the historical context.",
+              "indicative_content": [
+                "Richard Pipes conveys deliberate control through sharp phrases: “disciplined military coup” and “ruthless determination”.",
+                "Evidence for Interp 1: Lenin’s April Theses, overcoming Zinoviev and Kamenev, Trotsky’s MRC seizing bridges and telegraphs.",
+                "Sheila Fitzpatrick conveys deeper social collapse through phrasing: “power practically fell into Bolshevik hands”.",
+                "Evidence for Interp 2: Dual Control, Soviet Order Number 1, June Offensive failures, inflation, and Kornilov arming Reds.",
+                "Balanced criteria-led verdict: collapse created the opening, yet Lenin and Trotsky turned unrest into a durable takeover."
+              ],
+              "wagoll_paragraphs": [
+                "I partly agree with Interpretation 1 that Lenin and Trotsky’s leadership and organisation decided Bolshevik success in October 1917, though Richard Pipes understates how badly the Provisional Government had already collapsed around them.",
+                "On the one hand, Interpretation 1 gives a strong argument backed by concrete evidence from 1917. Pipes chooses crisp, decisive phrasing such as “disciplined military coup” and “ruthless determination” to highlight tight Bolshevik control while rivals hesitated. Returning to Petrograd in April 1917, Lenin shocked even his own party with the April Theses, refusing cooperation with ministers and offering simple promises of peace, bread, and land plus all power to the Soviets. Even after the July Days setback forced him into hiding, Lenin pressed relentlessly for immediate action and overruled cautious leaders Zinoviev and Kamenev. Equally crucial was Leon Trotsky, chairman of both the Petrograd Soviet and its Military Revolutionary Committee. Trotsky deployed Red Guards and Kronstadt sailors methodically overnight on 24–25 October to capture bridges, railway stations, post offices, and telegraph exchanges before the Congress of Soviets opened.",
+                "On the other hand, Interpretation 2 convincingly shows that Bolshevik planning succeeded so easily only because moderate rule had hollowed out from within. Sheila Fitzpatrick uses broader social phrasing such as “power practically fell into Bolshevik hands” to stress deep popular anger beneath party tactics. Under Dual Control and Soviet Order Number 1, ministers lacked loyal garrison troops from March onwards. Kerensky angered peasants by stalling land reform, alienated soldiers with the disastrous June Offensive, and failed to halt soaring inflation and freezing bread queues. Above all, when General Kornilov marched towards Petrograd in August 1917, Kerensky panicked and handed factory workers forty thousand rifles, arming the exact militias that soon surrounded the Winter Palace.",
+                "Overall, judging by what turned widespread crisis into lasting state power, Interpretation 2 explains why the Provisional Government fell so cheaply, while Interpretation 1 explains why the Bolsheviks specifically seized the prize. Without deep government collapse and mass anger, Trotsky’s guards could never have defeated a loyal army; yet without Lenin’s relentless urgency and Trotsky’s disciplined takeover, popular unrest might easily have ended in confusion rather than Bolshevik rule."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "russia_soviet_union_mock_b",
+      "wave": "1b",
+      "title": "Mock Paper B: Brest-Litovsk, Civil War & Economic Shift (1917–24)",
+      "paper_html": "public/units/russia_soviet_union/russia_soviet_union_mock_b.html",
+      "ms_html": "public/units/russia_soviet_union/russia_soviet_union_mock_b_mark_scheme.html",
+      "pdf_path": "public/pdfs/mocks/russia_soviet_union/russia_soviet_union_mock_b_mark_scheme.pdf",
+      "total_marks": 52,
+      "spag_marks": 4,
+      "time_label": "1 hour 30 minutes",
+      "marking_overview": "Apply positive best-fit marking across Section A (16 marks) and Section B (36 marks, including 4 SPaG on Question 3d). Zero own knowledge is credited on Question 1; Question 3(b) assesses interpretations only; Question 3(d) requires both interpretations plus comment on how views are conveyed.",
+      "sections": [
+        {
+          "heading": "Section A: Modern Depth Study — Russia and the Soviet Union, 1917–41 (16 Marks)",
+          "sources_reference": [
+            {
+              "label": "Source A",
+              "provenance": "Contemporary 1918 British map showing borders fixed by the Treaty of Brest-Litovsk (Public Domain).",
+              "image_src": "../../images/russia_soviet_union/l05_src_a_brest_map_1918.png",
+              "excerpt": "Lands ceded outright across Poland, Lithuania and Riga, hatched territories including Finland, Estonia and Ukraine, and the eastern German line of occupation."
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "1",
+              "q_label": "Question 1 — Source A Inference",
+              "rubric_key": "edexcel_1hi0.p3_q1_inference_4m",
+              "stem": "Give two things you can infer from Source A about the impact of the Treaty of Brest-Litovsk (1918) on Russia.",
+              "indicative_content": [
+                "Valid inference: Russia surrendered vast western territories and major cities across eastern Europe.",
+                "Support: map shades Warsaw, Riga, and Lithuania as ceded and marks Finland, Estonia, and Ukraine as detached.",
+                "Valid inference: the Soviet capital Petrograd became dangerously exposed close to hostile German lines.",
+                "Support: map draws the eastern German line of occupation right beside Petrograd near Narva and Pskov.",
+                "Zero credit for outside knowledge about the Constituent Assembly, Civil War, or Treaty of Versailles."
+              ],
+              "wagoll_paragraphs": [
+                "Inference 1: Russia lost huge western provinces and major cities along its European border. Details in the source: Source A shades Poland, Lithuania, and Riga as ceded outright while marking Finland, Estonia, and Ukraine as detached territories.",
+                "Inference 2: Petrograd became dangerously exposed close to German-controlled lands. Details in the source: The map draws the eastern German occupation limit very close to the city along the western frontier."
+              ]
+            },
+            {
+              "q_id": "2",
+              "q_label": "Question 2 — Causation (“Explain why...”)",
+              "rubric_key": "edexcel_1hi0.p3_q2_explain_12m",
+              "stem": "Explain why Lenin replaced War Communism with the New Economic Policy (NEP) in 1921.",
+              "stimulus_bullets": [
+                "Unpopularity of War Communism and severe peasant resistance",
+                "The Kronstadt Naval Mutiny (March 1921)"
+              ],
+              "indicative_content": [
+                "Forced grain requisitioning led peasants to slaughter livestock, hide harvests, and stage armed rebellions like Tambov.",
+                "Shrinking grain sowings combined with Volga drought in 1921 caused catastrophic famine killing over five million.",
+                "March 1921 Kronstadt Naval Mutiny shocked Lenin because loyal 1917 sailors demanded Soviets without Bolsheviks.",
+                "Red Army crushed Kronstadt with heavy losses, proving coercion alone risked breaking Bolshevik political survival.",
+                "Third aspect: collapsing factory output fell to roughly one-fifth of 1913 levels as hungry workers fled cities.",
+                "NEP substituted a fixed grain tax and small private trade to restore food supply and industrial stability."
+              ],
+              "wagoll_paragraphs": [
+                "One key reason Lenin ended War Communism in 1921 was severe rural hostility and famine caused by forced grain requisitioning. From 1918, armed Cheka and Red Army detachments seized peasant grain surpluses to feed starving towns and soldiers. Angry farmers responded by cutting sown acreage, hiding harvests, and slaughtering livestock rather than feeding the state. When drought struck the Volga basin in 1921, grain reserves vanished and famine killed over five million people, while armed uprisings such as the Tambov Rebellion threatened Bolshevik control across the countryside. Therefore, rural resistance forced Lenin to abandon requisitioning.",
+                "A second crucial trigger was the Kronstadt Naval Mutiny in March 1921. Sailors at the Kronstadt island fortress outside Petrograd had fought fiercely for the Bolsheviks in October 1917, yet in 1921 they rebelled demanding free speech, an end to grain seizures, and Soviets without Bolsheviks. Although Mikhail Tukhachevsky’s Red Army stormed the fortress across melting ice and crushed the rising, the revolt proved even veteran revolutionary allies rejected War Communism. Lenin told the Tenth Party Congress that Kronstadt was a flash lighting up reality, directly driving his tactical economic retreat.",
+                "A third reason was the near-total collapse of urban industry and transport by winter 1920–21. Under War Communism, rigid state nationalisation and hyperinflation wrecked factories until industrial output slumped to around one-fifth of 1913 levels. Starving Petrograd lost half its population as workers fled to villages to barter belongings for bread, crippling rail repairs and coal supplies. Introducing the New Economic Policy replaced grain seizures with a fixed tax, revived small private trade through Nepmen, and gave workers incentives needed to rebuild Russia’s shattered economy and protect Communist rule."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Section B: Sources & Interpretations — Russian Civil War, 1918–21 (36 Marks incl. 4 SPaG)",
+          "sources_reference": [
+            {
+              "label": "Source B",
+              "provenance": "Official RSFSR Red Army recruitment poster by Dmitry Moor, June 1920 (Public Domain).",
+              "image_src": "../../images/russia_soviet_union/l06_src_a_bolshevik_poster_vrangel.jpg",
+              "excerpt": "A pointing Red Army soldier stands in front of red smoking industrial factories beneath the slogan “Have You Volunteered?”"
+            },
+            {
+              "label": "Source C",
+              "provenance": "Confidential dispatch to London from a British military liaison officer attached to Admiral Kolchak’s White Army in Siberia, autumn 1919.",
+              "excerpt": "“Disunity among White generals is fatal. Admiral Kolchak refuses to coordinate his Siberian drive with General Denikin in south Russia, while local Cossack commanders pursue private feuds and steal Allied coats and boots sent from Britain for resale. Worse still, returning White landowners drive peasants off estates seized in 1917, triggering savage partisan raids along our fragile Trans-Siberian railway supply line every week.”"
+            },
+            {
+              "label": "Interpretation 1",
+              "provenance": "Evan Mawdsley, military history of the Russian Civil War (1987).",
+              "excerpt": "“The Bolsheviks triumphed between 1918 and 1921 fundamentally because they controlled Russia’s demographic, railway, and industrial core. Governing around seventy million people across central European Russia gave the Red Army overwhelming manpower, major tsarist weapons factories around Moscow and Petrograd, and radiating inner railway hubs to shuttle troops swiftly against scattered White opponents on distant fringes.”"
+            },
+            {
+              "label": "Interpretation 2",
+              "provenance": "Robert Service, history of the Soviet Union (1997).",
+              "excerpt": "“Material advantages mattered, yet Bolshevik victory depended decisively on Leon Trotsky’s iron transformation of the Red Army and the political suicide of the Whites. From his armoured headquarters train, Trotsky conscripted five million men under harsh commissar supervision and deployed Felix Dzerzhinsky’s Cheka Red Terror ruthlessly, whereas divided White leaders alienated peasants and squandered limited Allied help.”"
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "3a",
+              "q_label": "Question 3(a) — Source Utility (Sources B & C)",
+              "rubric_key": "edexcel_1hi0.p3_q3a_utility_8m",
+              "stem": "How useful are Sources B and C for an enquiry into the reasons for the Bolshevik victory in the Russian Civil War, 1918–21? Explain your answer, using Sources B and C and your knowledge of the historical context.",
+              "indicative_content": [
+                "Source B content: bold pointing soldier urges workers beside red factories with slogan “Have You Volunteered?”.",
+                "Source B provenance/context: official June 1920 RSFSR agitprop hides conscription and desertion, though confirms industrial hub control.",
+                "Source C content: exposes Kolchak and Denikin disunity, stolen British boots, and partisan raids over restored estates.",
+                "Source C provenance/context: confidential autumn 1919 British officer dispatch to London offers frank insider view of White weaknesses.",
+                "Context: Bolsheviks controlled Moscow and Petrograd munitions factories while Whites alienated peasants and lost Allied backing."
+              ],
+              "wagoll_paragraphs": [
+                "Source B is useful for showing how the Bolsheviks used bold visual propaganda to rally urban workers behind the Red Army during the Civil War. Designed by Dmitry Moor in June 1920, the crimson-and-black poster shows a uniformed soldier pointing directly at the viewer against smoking factories, asking “Have You Volunteered?” and linking front-line victory with defending city industry. Because it was official state propaganda issued by the Revolutionary Military Council, its purpose was to inspire loyalty, so it conceals forced peasant conscription, harsh desertion punishments, and severe food shortages. However, own knowledge confirms the Reds genuinely held key munitions factories in Moscow and Petrograd and used agitprop trains effectively across a unified heartland.",
+                "Source C is very useful for revealing the internal divisions and peasant hatred that ruined the White armies. Written privately in autumn 1919 by a British military liaison officer reporting confidentially to London, its candid tone was meant to inform commanders rather than mislead the public, making its criticisms unusually reliable. It accurately exposes how Admiral Kolchak failed to coordinate with General Denikin, local Cossacks stole British supplies, and returning landlords drove peasants into partisan raids along the Trans-Siberian railway. Contextual knowledge strongly backs this up: White hostility towards land reform alienated rural villages, whereas cautious Allied withdrawals after late 1918 left scattered White armies isolated."
+              ]
+            },
+            {
+              "q_id": "3b",
+              "q_label": "Question 3(b) — Main Difference Between Interpretations",
+              "rubric_key": "edexcel_1hi0.p3_q3b_interp_diff_4m",
+              "stem": "What is the main difference between these views? Explain your answer, using details from both interpretations.",
+              "indicative_content": [
+                "Core clash: structural geographic and industrial advantages versus Red leadership discipline and White failures.",
+                "Interpretation 1 highlights control over “seventy million people”, weapons factories, and central “railway hubs”.",
+                "Interpretation 2 stresses Trotsky’s “iron transformation” of five million troops, Cheka terror, and “divided White leaders”.",
+                "Zero credit for provenance commentary or own contextual knowledge on Q3(b)."
+              ],
+              "wagoll_paragraphs": [
+                "The main difference is whether heartland geography and resources or military leadership and White errors won the Civil War. Interpretation 1 argues the Bolsheviks triumphed because they held Russia’s central core, pointing to “seventy million people”, major weapons factories around Moscow and Petrograd, and inner “railway hubs” to move troops swiftly. By contrast, Interpretation 2 stresses human command and opponent blunders, highlighting Trotsky’s “iron transformation” of a five-million-man Red Army backed by Cheka terror while “divided White leaders” lost peasant and Allied support."
+              ]
+            },
+            {
+              "q_id": "3c",
+              "q_label": "Question 3(c) — Why Interpretations Differ",
+              "rubric_key": "edexcel_1hi0.p3_q3c_interp_why_4m",
+              "stem": "Suggest one reason why Interpretations 1 and 2 give different views about the reasons for the Bolshevik victory in the Russian Civil War, 1918–21. You may use Sources B and C to help explain your answer.",
+              "indicative_content": [
+                "Historians reached different conclusions by weighing contrasting primary evidence shown in Sources B and C.",
+                "Interpretation 1 aligns with Source B’s focus on central smoking factories and urban industrial manpower.",
+                "Interpretation 2 aligns with Source C’s insider evidence of White disunity, stolen supplies, and peasant alienation.",
+                "Avoid simplistic author-bias, nationality, or publication-date guesses, which cap responses at Level 1."
+              ],
+              "wagoll_paragraphs": [
+                "One reason Interpretations 1 and 2 differ is that each historian placed greater weight on different primary evidence illustrated in Sources B and C. Interpretation 1 focuses on economic strength, central factories, and transport links, matching Source B’s imagery of smoking industrial plants powering the Red Army’s recruitment campaign. Interpretation 2 instead concentrates on harsh command discipline and fatal White political failures, reflecting Source C’s confidential British report exposing rival commanders Kolchak and Denikin, stolen Allied supplies, and White landlords provoking partisan attacks."
+              ]
+            },
+            {
+              "q_id": "3d",
+              "q_label": "Question 3(d) — Evaluative Judgement (Interpretation 2)",
+              "rubric_key": "edexcel_1hi0.p3_q3d_interp_verdict_16m_spag",
+              "stem": "How far do you agree with Interpretation 2 about the reasons for the Bolshevik victory in the Russian Civil War, 1918–21? Explain your answer, using both interpretations and your knowledge of the historical context.",
+              "indicative_content": [
+                "Robert Service conveys sharp agency through phrases like “iron transformation” and “political suicide”.",
+                "Evidence for Interp 2: Trotsky’s armoured train, 48,000 tsarist officers with commissars, Cheka Red Terror after July 1918.",
+                "White failures: Kolchak, Denikin, and Yudenich uncoordinated; restored noble estates; tired Allies withdrew after 1919.",
+                "Evan Mawdsley conveys structural strength through “demographic, railway, and industrial core”.",
+                "Evidence for Interp 1: 70 million inhabitants, Moscow-Petrograd-Tula munitions plants, radiating railways, War Communism.",
+                "Balanced verdict: geography enabled Red survival, yet Trotsky’s discipline and White blunders decided outright victory."
+              ],
+              "wagoll_paragraphs": [
+                "I mostly agree with Interpretation 2 that Leon Trotsky’s Red Army reforms and deep White political failures decisively secured Bolshevik victory, although Interpretation 1 rightly shows that central geography gave the Reds a vital foundation.",
+                "On the one hand, Interpretation 2 presents a powerful case backed by clear evidence from 1918 to 1921. Robert Service uses stark, decisive phrasing such as “iron transformation” and “political suicide” to stress how contrasts in leadership and political judgement shaped the battlefield. Appointed War Commissar in 1918, Trotsky turned scattered Red Guards into a five-million-man army while travelling across fronts aboard his armoured train. He restored harsh discipline with blocking units and execution for desertion, while conscripting forty-eight thousand former tsarist officers watched closely by loyal Bolshevik commissars. Behind the lines, Felix Dzerzhinsky’s Cheka enforced the Red Terror against plots and strikes, including the July 1918 killing of Tsar Nicholas II and his family at Yekaterinburg. Meanwhile, White generals fought separately without unified aims. Admiral Kolchak in Siberia, General Denikin in south Russia, and General Yudenich near Petrograd failed to coordinate attacks, alienated national minorities by rejecting independence, and enraged peasants by restoring noble landlords, while war-weary British and French troops withdrew gradually after 1919.",
+                "On the other hand, Interpretation 1 highlights structural advantages without which even Trotsky’s energy might have collapsed. Evan Mawdsley uses calm, strategic language such as “demographic, railway, and industrial core” to point out how heavily geography favoured the Reds. Controlling central European Russia gave the Bolsheviks around seventy million people compared with sparsely populated White fringes, plus key imperial arms works around Moscow, Petrograd, and Tula. Equally vital, radiating railways centred on Moscow let Red armies shift troops swiftly between eastern and southern fronts along interior lines, whereas Kolchak depended on one exposed Trans-Siberian track vulnerable to partisan raids.",
+                "Overall, judging by what converted raw survival into total victory, Interpretation 2 is slightly stronger. Holding Russia’s industrial and railway heartland kept the Bolsheviks supplied through War Communism, yet resources alone do not guarantee triumph on multiple fronts. Ultimately, Trotsky’s disciplined military command, ruthless Cheka control, and the White generals’ fatal failure to unite or win peasant loyalty proved decisive in defeating their rivals by 1921."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "russia_soviet_union_mock_c",
+      "wave": "1b",
+      "title": "Mock Paper C: Stalin’s Rise & The Great Terror (1924–41)",
+      "paper_html": "public/units/russia_soviet_union/russia_soviet_union_mock_c.html",
+      "ms_html": "public/units/russia_soviet_union/russia_soviet_union_mock_c_mark_scheme.html",
+      "pdf_path": "public/pdfs/mocks/russia_soviet_union/russia_soviet_union_mock_c_mark_scheme.pdf",
+      "total_marks": 52,
+      "spag_marks": 4,
+      "time_label": "1 hour 30 minutes",
+      "marking_overview": "Apply positive best-fit marking across Section A (16 marks) and Section B (36 marks, including 4 SPaG on Question 3d). Zero own knowledge is credited on Question 1; Question 3(b) assesses interpretations only; Question 3(d) requires both interpretations plus comment on how views are conveyed.",
+      "sections": [
+        {
+          "heading": "Section A: Modern Depth Study — Russia and the Soviet Union, 1917–41 (16 Marks)",
+          "sources_reference": [
+            {
+              "label": "Source A",
+              "provenance": "Unpublished memoir written abroad in the 1930s by a former Bolshevik supporter attending Moscow Party congresses during the 1920s.",
+              "excerpt": "“While Leon Trotsky delivered dazzling theoretical speeches defending Permanent Revolution before restless students, Joseph Stalin worked quietly inside the Secretariat desk. Nobody noticed how Stalin appointed thousands of grateful provincial secretaries to local Party posts until Congress votes arrived. When Trotsky stayed silent over Lenin’s Testament and Zinoviev helped block its publication in 1924, Stalin smiled calmly, adopted moderate ‘Socialism in One Country’, and let his arrogant rivals tear each other down.”"
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "1",
+              "q_label": "Question 1 — Source A Inference",
+              "rubric_key": "edexcel_1hi0.p3_q1_inference_4m",
+              "stem": "Give two things you can infer from Source A about how Stalin defeated his rivals between 1924 and 1927.",
+              "indicative_content": [
+                "Valid inference: Stalin used administrative control over Party appointments to build loyal voting majorities.",
+                "Support: source notes Stalin “appointed thousands of grateful provincial secretaries to local Party posts” before Congress votes.",
+                "Valid inference: Stalin’s opponents damaged themselves through tactical mistakes and political rivalry.",
+                "Support: source explains “Trotsky stayed silent over Lenin’s Testament” while Zinoviev helped suppress its publication.",
+                "Zero credit for outside knowledge about Lenin’s funeral, Triumvirate, or Bukharin’s later removal."
+              ],
+              "wagoll_paragraphs": [
+                "Inference 1: Stalin used control over Communist Party appointments to secure loyal supporters at key votes. Details in the source: Source A says Stalin worked inside the Secretariat and “appointed thousands of grateful provincial secretaries to local Party posts until Congress votes arrived.”",
+                "Inference 2: Stalin’s rivals weakened their own chances through poor tactical choices and divisions. Details in the source: The memoir notes that “Trotsky stayed silent over Lenin’s Testament and Zinoviev helped block its publication in 1924.”"
+              ]
+            },
+            {
+              "q_id": "2",
+              "q_label": "Question 2 — Causation (“Explain why...”)",
+              "rubric_key": "edexcel_1hi0.p3_q2_explain_12m",
+              "stem": "Explain why Stalin emerged as the supreme leader of the USSR between 1924 and 1928.",
+              "stimulus_bullets": [
+                "Stalin’s role as General Secretary of the Communist Party",
+                "‘Socialism in One Country’ versus Trotsky’s ‘Permanent Revolution’"
+              ],
+              "indicative_content": [
+                "General Secretary post let Stalin appoint regional officials, control agendas, and pack Congress voting blocs.",
+                "Lenin Enrolment of 1924–25 added thousands of working-class recruits loyal to Stalin’s patronage network.",
+                "Socialism in One Country appealed to war-weary citizens wanting domestic recovery rather than foreign wars.",
+                "Trotsky’s Permanent Revolution looked risky and reckless to pragmatic Bolsheviks after the Civil War.",
+                "Third aspect: shifting alliances destroyed rivals one by one, removing Trotsky, Zinoviev, Kamenev, then Bukharin.",
+                "Trotsky’s own errors, including missing Lenin’s 1924 funeral, damaged his standing inside the Party."
+              ],
+              "wagoll_paragraphs": [
+                "One central reason Stalin emerged supreme by 1928 was his role as General Secretary of the Communist Party. While rivals dismissed the office as dull paperwork, Stalin controlled Party membership, agendas, and regional promotions. Through the Lenin Enrolment of 1924–25, he recruited hundreds of thousands of young working-class members who owed their jobs directly to his Secretariat. Packing provincial committees guaranteed loyal voting blocks at Party Congresses, allowing Stalin to outvote opponents repeatedly even after Lenin’s Testament warned comrades in 1924 to remove him from that post.",
+                "A second major reason was the superior appeal of Stalin’s slogan Socialism in One Country over Trotsky’s Permanent Revolution. Exhausted by the First World War, Civil War, and famine, ordinary Party members longed for peace, safety, and practical rebuilding inside the USSR. Trotsky’s demand to spread world revolution immediately sounded risky and likely to trigger renewed foreign invasions. By contrast, Stalin sounded calm, realistic, and patriotic, presenting himself as Lenin’s loyal student protecting the revolution at home while casting Trotsky as an arrogant former Menshevik.",
+                "A third reason was Stalin’s skilful use of shifting alliances alongside his rivals’ political blunders. Trotsky damaged his own reputation by missing Lenin’s funeral in January 1924 and leaving Lenin’s Testament unpublished in May 1924. Stalin first joined Zinoviev and Kamenev in a Triumvirate to force Trotsky out as War Commissar in 1925, then allied with Nikolai Bukharin’s moderate Rightists to defeat the United Opposition in 1927. Finally, Stalin turned left over the 1928 grain crisis to sideline Bukharin himself, leaving Stalin unchallenged supreme leader."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Section B: Sources & Interpretations — The Purges and the Great Terror (36 Marks incl. 4 SPaG)",
+          "sources_reference": [
+            {
+              "label": "Source B",
+              "provenance": "Protocol No. 2.23 of the Special NKVD Troika in Kharkiv Oblast, 8 November 1937 (Public Domain).",
+              "image_src": "../../images/russia_soviet_union/l10_b2_moscow_show_trials_1936.jpg",
+              "excerpt": "Summary three-man NKVD commissions sentencing Ukrainian citizen Ivan Kuchuhura-Kucherenko to death by shooting (“RASSTRELYAT”) and confiscation of property under Articles 54-2, 54-8, and 54-11."
+            },
+            {
+              "label": "Source C",
+              "provenance": "Secret report by a foreign correspondent attending the final Moscow Show Trial in the Hall of Columns, March 1938.",
+              "excerpt": "“In the bright courtroom spotlight, Nikolay Bukharin and former NKVD boss Yagoda quietly confessed before foreign journalists to absurd plots: poisoning wells, wrecking coal mines, and spying for Nazi Germany. Yet everyone outside this velvet-draped stage knows the real terror strikes silently at three in the morning—a knock on a factory apartment door, neighbours averting their eyes, and mothers queuing at Butyrka Prison never learning whether husbands were shot or sent to Kolyma.”"
+            },
+            {
+              "label": "Interpretation 1",
+              "provenance": "Robert Conquest, history of the Stalinist purges (1990).",
+              "excerpt": "“The Great Terror of 1934–38 was systematically masterminded from the Kremlin by a deeply suspicious dictator determined to eliminate every rival who remembered Lenin’s leadership. Seizing upon Sergei Kirov’s 1934 assassination as a pretext, Stalin engineered the Moscow Show Trials, decimated the Red Army high command, and personally approved hundreds of NKVD execution lists under Yezhov to cement absolute personal tyranny.”"
+            },
+            {
+              "label": "Interpretation 2",
+              "provenance": "J. Arch Getty, revisionist study of Soviet terror (1985).",
+              "excerpt": "“Stalin did not control every arrest from a master Kremlin script. Fearing foreign war with Nazi Germany and blaming industrial managers for Five-Year Plan breakdowns, Moscow unleashed central quotas in 1937—yet regional Party bosses, ambitious juniors, and hostile neighbours hijacked denunciation drives to settle local scores and seize promoted apartments, spinning the purges violently out of central control.”"
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "3a",
+              "q_label": "Question 3(a) — Source Utility (Sources B & C)",
+              "rubric_key": "edexcel_1hi0.p3_q3a_utility_8m",
+              "stem": "How useful are Sources B and C for an enquiry into the nature and reasons for the Purges and the Great Terror of the 1930s? Explain your answer, using Sources B and C and your knowledge of the historical context.",
+              "indicative_content": [
+                "Source B content: Kharkiv NKVD troika summarily orders execution and property confiscation under catch-all Article 54 charges.",
+                "Source B provenance/context: authentic internal November 1937 death sheet shows provincial terror scale beyond Moscow trials.",
+                "Source C content: contrasts Bukharin’s staged courtroom confessions with 3 am apartment knocks and Butyrka Prison queues.",
+                "Source C provenance/context: covert March 1938 journalist report gives honest eyewitness account, though cannot see distant Gulags.",
+                "Context: NKVD Order 00447 set mass shooting quotas; torture extracted confessions; millions vanished into Arctic camps."
+              ],
+              "wagoll_paragraphs": [
+                "Source B is extremely useful for proving the routine, closed bureaucratic nature of the Great Terror outside Moscow’s famous show trials. Protocol No. 2.23, dated 8 November 1937 during the height of Yezhov’s purge, records a three-man Kharkiv NKVD troika sentencing a Ukrainian citizen to execution by shooting and property seizure under sweeping counter-revolutionary Articles 54-2, 54-8, and 54-11 without a defence lawyer. As an authentic internal police document never meant for foreign propaganda, its provenance gives immense credibility. However, one provincial verdict cannot reveal nationwide arrest totals or Stalin’s motives; own knowledge supplies that NKVD Order 00447 set central shooting and Gulag quotas across every Soviet region.",
+                "Source C is also very useful for showing both theatrical Show Trials and the hidden everyday fear gripping Moscow in 1938. Written secretly by a foreign correspondent attending the final trial in March 1938, its private purpose let the writer speak candidly without facing Soviet censors, contrasting Bukharin and Yagoda’s absurd confessions of Nazi espionage with silent 3 am knocks on factory apartment doors and anxious mothers queuing at Butyrka Prison. One city reporter could not witness remote Arctic camps directly, yet own knowledge confirms that sleep-deprivation torture broke Old Bolshevik defendants while over a million people died or vanished into camps like Kolyma during 1937–38."
+              ]
+            },
+            {
+              "q_id": "3b",
+              "q_label": "Question 3(b) — Main Difference Between Interpretations",
+              "rubric_key": "edexcel_1hi0.p3_q3b_interp_diff_4m",
+              "stem": "What is the main difference between these views? Explain your answer, using details from both interpretations.",
+              "indicative_content": [
+                "Core clash: tightly directed Kremlin dictatorship versus chaotic local pressures spinning quotas out of control.",
+                "Interpretation 1 claims Stalin “systematically masterminded” terror after Kirov’s murder to cement personal tyranny.",
+                "Interpretation 2 claims there was no “master Kremlin script” because regional bosses and neighbours hijacked arrests.",
+                "Zero credit for provenance commentary or own contextual knowledge on Q3(b)."
+              ],
+              "wagoll_paragraphs": [
+                "The main difference is whether Stalin tightly controlled the Great Terror from Moscow or whether local rivalries pushed central campaigns out of control. Interpretation 1 insists the purges were “systematically masterminded from the Kremlin” by a suspicious dictator using Kirov’s murder, Show Trials, and execution lists to destroy rivals. By contrast, Interpretation 2 denies any “master Kremlin script”, arguing war fears and 1937 quotas were hijacked by “regional Party bosses” and neighbours settling grudges, spinning terror beyond central direction."
+              ]
+            },
+            {
+              "q_id": "3c",
+              "q_label": "Question 3(c) — Why Interpretations Differ",
+              "rubric_key": "edexcel_1hi0.p3_q3c_interp_why_4m",
+              "stem": "Suggest one reason why Interpretations 1 and 2 give different views about the nature and reasons for the Purges and the Great Terror of the 1930s. You may use Sources B and C to help explain your answer.",
+              "indicative_content": [
+                "Historians focused on distinct types of evidence representing Moscow elites versus provincial enforcement.",
+                "Interpretation 1 matches Source C’s focus on orchestrated Kremlin Show Trials purging Old Bolsheviks like Bukharin.",
+                "Interpretation 2 matches Source B’s provincial troika bureaucracy sweeping up ordinary citizens across distant oblasts.",
+                "Avoid generic claims about author bias, political background, or publication date, which cap at Level 1."
+              ],
+              "wagoll_paragraphs": [
+                "One reason Interpretations 1 and 2 give different views is that each historian placed weight on different spheres of primary evidence shown in Sources B and C. Interpretation 1 focuses on high-level political theatre directed from Moscow, matching Source C’s eyewitness account of Nikolay Bukharin’s orchestrated 1938 Show Trial in the Hall of Columns. Interpretation 2 instead examines grassroots provincial enforcement and denunciation networks, matching Source B’s closed Kharkiv NKVD troika sentencing ordinary regional citizens under catch-all political articles."
+              ]
+            },
+            {
+              "q_id": "3d",
+              "q_label": "Question 3(d) — Evaluative Judgement (Interpretation 1)",
+              "rubric_key": "edexcel_1hi0.p3_q3d_interp_verdict_16m_spag",
+              "stem": "How far do you agree with Interpretation 1 about the nature and reasons for the Purges and the Great Terror of the 1930s? Explain your answer, using both interpretations and your knowledge of the historical context.",
+              "indicative_content": [
+                "Robert Conquest conveys personal intent via sharp wording: “systematically masterminded” and “cement absolute personal tyranny”.",
+                "Evidence for Interp 1: Kirov murder decree of 1934, 1936–38 Moscow Show Trials, Tukhachevsky purge, Yezhov execution lists.",
+                "J. Arch Getty conveys structural chaos via phrases like “war fears” and “hijacked denunciation drives”.",
+                "Evidence for Interp 2: Nazi and Japanese war anxiety, Gosplan scapegoating since Shakhty, inflated local Order 00447 quotas.",
+                "Balanced criteria-led verdict: local denunciations multiplied victims, yet Stalin initiated, directed, and ended the Terror."
+              ],
+              "wagoll_paragraphs": [
+                "I largely agree with Interpretation 1 that Stalin directed the Great Terror from the Kremlin to cement personal power, though Interpretation 2 adds important explanation for how local fears and rivalries multiplied the arrests far beyond Moscow’s elite.",
+                "On the one hand, Interpretation 1 gives the strongest account of who started and steered the purges between 1934 and 1938. Robert Conquest selects blunt, deliberate wording such as “systematically masterminded” and “cement absolute personal tyranny” to emphasise Stalin’s direct personal command. When popular Leningrad boss Sergei Kirov drew loud applause at the 1934 Party Congress and was murdered that December, Stalin immediately issued the Decree against Terrorist Acts to widen political arrests. Between 1936 and 1938, three staged Moscow Show Trials forced Old Bolshevik veterans including Zinoviev, Kamenev, and Bukharin to confess absurd treason and wrecking plots after beatings and sleep deprivation. In 1937, Stalin also approved purging Marshal Tukhachevsky and much of the senior Red Army command, personally signing hundreds of NKVD death lists under Nikolay Yezhov before halting the mass terror and replacing Yezhov with Lavrentiy Beria in late 1938.",
+                "On the other hand, Interpretation 2 shows persuasively why arrests swept far past rival politicians to engulf ordinary citizens across factories and collective farms. J. Arch Getty uses calmer structural phrasing such as “hijacked denunciation drives” to highlight pressures operating from below. Genuine fear of invasion from Nazi Germany and Japan encouraged Moscow to blame industrial managers and foreign spies for Five-Year Plan breakdowns, continuing scapegoating seen in the 1928 Shakhty trial. Once NKVD Order 00447 issued numerical shooting and Gulag quotas in July 1937, frightened regional secretaries raised local arrest targets to prove loyalty, while coworkers and neighbours denounced rivals to win promotions, claim scarce apartments, or settle old personal grudges.",
+                "Overall, judging by who held ultimate authority to begin, intensify, and stop the killings, Interpretation 1 remains more convincing. Local ambition, economic panic, and genuine fear of foreign war clearly expanded the Great Terror into a nationwide catastrophe sending millions to Gulag camps. Yet without Stalin’s personal suspicion, Kirov decrees, staged Show Trials, and signed NKVD orders, the mass terror of 1937–38 could never have occurred on such a ruthless scale."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "russia_soviet_union_mock_radar",
+      "wave": "1b",
+      "title": "Predicted Radar Paper: Collectivisation, Five-Year Plans & Daily Life (1924–41)",
+      "paper_html": "public/units/russia_soviet_union/russia_soviet_union_mock_radar.html",
+      "ms_html": "public/units/russia_soviet_union/russia_soviet_union_mock_radar_mark_scheme.html",
+      "pdf_path": "public/pdfs/mocks/russia_soviet_union/russia_soviet_union_mock_radar_mark_scheme.pdf",
+      "total_marks": 52,
+      "spag_marks": 4,
+      "time_label": "1 hour 30 minutes",
+      "marking_overview": "Apply positive best-fit marking across Section A (16 marks) and Section B (36 marks, including 4 SPaG on Question 3d). Zero own knowledge is credited on Question 1; Question 3(b) assesses interpretations only; Question 3(d) requires both interpretations plus comment on how views are conveyed.",
+      "sections": [
+        {
+          "heading": "Section A: Modern Depth Study — Russia and the Soviet Union, 1917–41 (16 Marks)",
+          "sources_reference": [
+            {
+              "label": "Source A",
+              "provenance": "Official 1932 construction photograph of the Dnieper Hydroelectric Station, Ukraine (Public Domain).",
+              "image_src": "../../images/russia_soviet_union/l14_b2_dnieproges_hydro_dam.jpg",
+              "excerpt": "Towering concrete dam buttresses, temporary railway tracks, timber scaffolding, and overhead cranes spanning the Dnieper River."
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "1",
+              "q_label": "Question 1 — Source A Inference",
+              "rubric_key": "edexcel_1hi0.p3_q1_inference_4m",
+              "stem": "Give two things you can infer from Source A about Stalin’s First Five-Year Plan (1928–32).",
+              "indicative_content": [
+                "Valid inference: Stalin’s First Five-Year Plan prioritised enormous heavy-engineering and power projects.",
+                "Support: photograph displays towering concrete dam buttresses spanning a wide river under construction.",
+                "Valid inference: builders relied on large-scale industrial equipment and organised rail supply lines on site.",
+                "Support: photograph shows overhead cranes above the wall alongside temporary railway tracks along the bank.",
+                "Zero credit for outside knowledge about Magnitogorsk, Gulag labour, or Second Five-Year Plan targets."
+              ],
+              "wagoll_paragraphs": [
+                "Inference 1: The First Five-Year Plan prioritised gigantic heavy-engineering and electricity projects. Details in the source: Source A shows towering concrete dam buttresses stretching high across the wide Dnieper River.",
+                "Inference 2: Construction relied on organised transport networks and modern lifting machinery. Details in the source: The photograph shows temporary railway tracks running beside the embankment and heavy overhead cranes mounted above timber scaffolding."
+              ]
+            },
+            {
+              "q_id": "2",
+              "q_label": "Question 2 — Causation (“Explain why...”)",
+              "rubric_key": "edexcel_1hi0.p3_q2_explain_12m",
+              "stem": "Explain why Stalin launched the rapid collectivisation of Soviet agriculture between 1928 and 1933.",
+              "stimulus_bullets": [
+                "The grain procurement crisis of 1927–28 and failings of the NEP",
+                "Eliminating the kulaks and paying for Five-Year Plan machinery"
+              ],
+              "indicative_content": [
+                "1927–28 grain crisis exposed small strip farms withholding grain when state prices stayed low and goods were scarce.",
+                "Collective kolkhozy and Motor Tractor Stations aimed to mechanise farming and guarantee steady city bread supplies.",
+                "Without foreign loans, grain exports paid directly for imported American and German steel-mill machinery.",
+                "Dekulakisation targeted wealthier peasants as class enemies, deporting nearly two million families to frighten resistance.",
+                "Third aspect: Marxist ideology distrusted private farming, while attacking NEP let Stalin defeat Bukharin’s Rightists.",
+                "Collectivisation clamped Communist Party control over rural life despite devastating 1932–33 famine losses."
+              ],
+              "wagoll_paragraphs": [
+                "One key reason Stalin launched collectivisation in 1928 was the grain procurement crisis and perceived failures of the NEP. Small peasant strip farms lacked modern tractors and held back grain whenever state buying prices dropped or basic goods like boots ran short. By winter 1927–28, Soviet cities faced bread queues and falling state grain collections, threatening the supply of food to urban factories. Stalin argued that merging tiny private plots into large collective kolkhozy and state sovkhozy served by Motor Tractor Stations would mechanise harvests and place grain securely in state hands for expanding industrial workforces.",
+                "A second major reason was paying for Five-Year Plan machinery while destroying wealthier kulaks as a rural class. Shut out from Western bank loans, the USSR could buy foreign turbines and steel furnaces only by exporting huge quantities of requisitioned grain. Labelling better-off peasants as greedy kulak enemies, Stalin launched Dekulakisation in late 1929. Red Army units and activist squads seized livestock and deported nearly two million kulak family members in sealed freight cars to Siberia, terrorising remaining villagers into signing collective membership forms.",
+                "A third reason was Marxist ideology and Stalin’s power struggle inside the Moscow Politburo. Communist doctrine viewed private peasant landholding as dangerous small-scale capitalism blocking a fully socialist economy. By pushing rapid collectivisation in 1928–29, Stalin also exposed Nikolai Bukharin’s moderate defence of the NEP as timid, removing the Right Opposition and cementing Party dominance inside every village. Consequently, ideological ambition, export targets, and political rivalry together drove rapid collectivisation despite the devastating 1932–33 famine across Ukraine and Kazakhstan."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Section B: Sources & Interpretations — Living Standards, Women & Minorities (36 Marks incl. 4 SPaG)",
+          "sources_reference": [
+            {
+              "label": "Source B",
+              "provenance": "Official 1935 photograph at a Moscow Congress (Public Domain).",
+              "image_src": "../../images/russia_soviet_union/l16_b1_soviet_women_factory_1930s.jpg",
+              "excerpt": "Joseph Stalin applauds celebrated female collective-farm Stakhanovites Maria Demchenko and Pasha Angelina."
+            },
+            {
+              "label": "Source C",
+              "provenance": "Confidential diplomatic memorandum compiled in Moscow summarising conditions in Urals steel towns and Central Asia, 1937.",
+              "excerpt": "“In new factory towns like Magnitogorsk, workers cram entire families into freezing wooden barracks sharing one communal kitchen and single corridor tap per forty people. Bread, boots, and soap vanish from state shops while strict internal passports stop peasants leaving villages freely. Meanwhile, Party orders shut mosques and Orthodox churches alike, punish absenteeism with Gulag camps, and forcibly deport entire Korean and Polish border communities east in sealed freight cars.”"
+            },
+            {
+              "label": "Interpretation 1",
+              "provenance": "Sheila Fitzpatrick, social history of Stalinism (1999).",
+              "excerpt": "“Between 1924 and 1941, rapid industrialisation and cultural expansion transformed opportunities for millions of previously excluded Soviet citizens. Free schooling pushed urban literacy past ninety per cent, state clinics cut infant mortality, women rose to make up forty per cent of industrial and engineering workforces supported by factory creches, and young workers who joined the Stakhanovite movement gained apartments, promotion, and genuine Soviet pride.”"
+            },
+            {
+              "label": "Interpretation 2",
+              "provenance": "Orlando Figes, history of everyday life under Stalin (2007).",
+              "excerpt": "“For the vast majority of Soviet workers, peasants, and non-Russian nationalities, 1928–41 brought falling living standards and tightening state repression. Real urban wages halved, families squeezed into single rooms inside crowded kommunalka flats lacking privacy, internal passports trapped villagers on starving collective farms, the 1936 Family Code pushed traditional motherhood onto overworked women, and ethnic minorities faced ruthless Russification and forced deportation.”"
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "3a",
+              "q_label": "Question 3(a) — Source Utility (Sources B & C)",
+              "rubric_key": "edexcel_1hi0.p3_q3a_utility_8m",
+              "stem": "How useful are Sources B and C for an enquiry into how far living standards and opportunities changed for Soviet citizens, women and minorities, 1924–41? Explain your answer, using Sources B and C and your knowledge of the historical context.",
+              "indicative_content": [
+                "Source B content: Stalin personally applauds celebrated female pioneers Maria Demchenko and Pasha Angelina at Moscow Congress.",
+                "Source B provenance/context: official 1935 press showcase ignores double burden and 1936 Family Code restrictions on women.",
+                "Source C content: describes freezing Magnitogorsk barracks, internal passports, shut mosques, and Korean and Polish deportations.",
+                "Source C provenance/context: confidential 1937 diplomatic memo offers candid critique, though omits urban literacy and clinic gains.",
+                "Context: real wages plunged after 1928, literacy reached 94 per cent, and 172,000 Koreans were deported in 1937."
+              ],
+              "wagoll_paragraphs": [
+                "Source B is useful for showing how the Soviet state publicly promoted exceptional women into visible economic roles during the 1930s. The photograph shows Joseph Stalin applauding female farm pioneers Maria Demchenko and Pasha Angelina in 1935, proving the regime celebrated skilled women tractor drivers and Stakhanovites who shattered output quotas. However, as an official Moscow Congress press photograph designed to glorify Stalinist opportunity, it spotlights two rare celebrities rather than everyday family life. Own knowledge adds that women remained absent from Politburo power and faced heavier domestic burdens after Stalin’s conservative 1936 Family Code banned abortion and tightened divorce.",
+                "Source C is very useful for revealing the grim living standards and harsh repression endured by ordinary workers and minorities. Compiled privately in 1937 as a confidential diplomatic memorandum in Moscow rather than public newspaper propaganda, its frank tone carries high credibility. It exposes freezing Magnitogorsk barracks with one tap per forty people, missing soap and boots, strict 1932 internal passports trapping peasants on collectives, closed mosques and churches, and forced deportations of Polish and Korean border communities. Although one memo omits genuine gains such as urban literacy reaching ninety-four per cent and new Moscow Metro infrastructure, contextual knowledge confirms real wages fell sharply after 1928 while over one hundred and seventy thousand Koreans were deported eastward in 1937."
+              ]
+            },
+            {
+              "q_id": "3b",
+              "q_label": "Question 3(b) — Main Difference Between Interpretations",
+              "rubric_key": "edexcel_1hi0.p3_q3b_interp_diff_4m",
+              "stem": "What is the main difference between these views? Explain your answer, using details from both interpretations.",
+              "indicative_content": [
+                "Core clash: expanding social mobility and modern services versus falling wages, cramped living, and repression.",
+                "Interpretation 1 highlights “urban literacy past ninety per cent”, factory creches, and women in industry.",
+                "Interpretation 2 highlights “real urban wages halved”, crowded kommunalka flats, passports, and minority deportations.",
+                "Zero credit for provenance commentary or own contextual knowledge on Q3(b)."
+              ],
+              "wagoll_paragraphs": [
+                "The main difference is whether Soviet policies between 1924 and 1941 broadened real opportunity or worsened hardship and repression. Interpretation 1 stresses social progress, citing “urban literacy past ninety per cent”, state clinics, women reaching “forty per cent” of industrial jobs, and Stakhanovite rewards. By contrast, Interpretation 2 stresses falling living standards and control, noting “real urban wages halved”, cramped kommunalka rooms, internal passports trapping villagers, the restrictive 1936 Family Code, and forced deportations of minorities."
+              ]
+            },
+            {
+              "q_id": "3c",
+              "q_label": "Question 3(c) — Why Interpretations Differ",
+              "rubric_key": "edexcel_1hi0.p3_q3c_interp_why_4m",
+              "stem": "Suggest one reason why Interpretations 1 and 2 give different views about how far living standards and opportunities changed for Soviet citizens, women and minorities, 1924–41. You may use Sources B and C to help explain your answer.",
+              "indicative_content": [
+                "Historians reached opposing conclusions because they focused on different social groups and source records.",
+                "Interpretation 1 aligns with Source B’s showcase of honoured female Stakhanovites and expanding public opportunities.",
+                "Interpretation 2 aligns with Source C’s confidential report on crowded barracks, passports, and minority deportations.",
+                "Avoid generic author-bias, nationality, or publication-date guesses, which cap responses at Level 1."
+              ],
+              "wagoll_paragraphs": [
+                "One reason Interpretations 1 and 2 differ is that each historian focuses on different social groups and primary evidence shown in Sources B and C. Interpretation 1 highlights upwardly mobile skilled workers, state childcare, and celebrated female achievers like Maria Demchenko and Pasha Angelina praised beside Stalin in Source B. Interpretation 2 instead concentrates on everyday privation suffered by ordinary labourers, trapped peasants, and border nationalities, matching the grim Magnitogorsk barracks, internal passports, and minority deportations recorded privately in Source C."
+              ]
+            },
+            {
+              "q_id": "3d",
+              "q_label": "Question 3(d) — Evaluative Judgement (Interpretation 2)",
+              "rubric_key": "edexcel_1hi0.p3_q3d_interp_verdict_16m_spag",
+              "stem": "How far do you agree with Interpretation 2 about how far living standards and opportunities changed for Soviet citizens, women and minorities, 1924–41? Explain your answer, using both interpretations and your knowledge of the historical context.",
+              "indicative_content": [
+                "Orlando Figes conveys hardship through stark phrasing: “squeezed into single rooms” and “tightening state repression”.",
+                "Evidence for Interp 2: halved urban wages, kommunalki flats, 1932 internal passports, 1936 Family Code, 1937 deportations.",
+                "Sheila Fitzpatrick conveys mobility through constructive terms: “transformed opportunities” and “genuine Soviet pride”.",
+                "Evidence for Interp 1: 94 per cent urban literacy, free clinics, women reaching 40 per cent industry and 70 per cent doctors.",
+                "Balanced verdict: real gains in literacy and female careers existed, yet daily material hardship and repression hit most citizens."
+              ],
+              "wagoll_paragraphs": [
+                "I largely agree with Interpretation 2 that everyday living standards fell sharply and state repression tightened for most Soviet citizens, women, and minorities after 1928, although Interpretation 1 rightly captures real gains in education, healthcare, and career mobility.",
+                "On the one hand, Interpretation 2 reveals the severe material price hidden behind Five-Year Plan steel statistics. Orlando Figes uses bleak, concrete phrasing such as “squeezed into single rooms” and “tightening state repression” to focus attention on ordinary household misery. Because Gosplan starved shoes, clothing, and housing to fund Magnitogorsk and Dnieproges, real urban wages dropped roughly in half after 1928 while bread queues lengthened. Even in Moscow, families shared crowded kommunalka flats with one kitchen and little privacy, while strict labour laws punished lateness with dismissal or Gulag sentences. After 1932, internal passports barred peasants from leaving starving collective farms, where grain seizures caused devastating famine across Ukraine and Kazakhstan. For women, closing Kollontai’s Zhenotdel in 1930 and passing the 1936 Family Code restricted abortion and divorce, forcing mothers to carry factory shifts plus housework. Meanwhile, ethnic minorities suffered Russification, Hujum veil-burning clashes in Central Asia, closed mosques and churches, and forced deportation of Polish and Korean border communities in 1937.",
+                "On the other hand, Interpretation 1 explains why many younger citizens still believed Soviet rule brought dramatic progress compared with tsarist poverty. Sheila Fitzpatrick selects positive, forward-looking wording such as “transformed opportunities” and “genuine Soviet pride” to underline real upward mobility. Free compulsory schooling pushed urban literacy past ninety-four per cent by 1939; state clinics, paid holidays, and the marble Moscow Metro improved public services during the mid-1930s. Above all, women entered skilled professions on a remarkable scale, making up forty per cent of industrial workers and seventy per cent of Soviet doctors alongside celebrated Stakhanovites like Pasha Angelina, while mass unemployment vanished during the global Great Depression.",
+                "Overall, judging by how daily life felt for the majority of families and non-Russian nationalities, Interpretation 2 holds the stronger argument. Literacy drives, clinics, and new female careers clearly reshaped Soviet society, yet falling real wages, cramped kommunalki, passport controls, double burdens, and violent minority deportations outweighed those gains for most citizens by 1941."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

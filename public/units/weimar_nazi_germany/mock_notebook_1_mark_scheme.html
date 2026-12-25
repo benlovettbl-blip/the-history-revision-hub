@@ -1,343 +1,654 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
- <meta charset="UTF-8">
- <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <title>Hub Summative Mock Paper 1 — Mark Scheme | The History Revision Hub</title>
- <style>
-    * {
-      box-sizing: border-box;
-      font-family: 'Open Sans', Arial, sans-serif;
-    }
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="hs-ms-schema" content="canonical-v1">
+  <meta name="hs-ms-board" content="edexcel_1hi0">
+  <meta name="hs-ms-unit" content="weimar_nazi_germany">
+  <meta name="hs-ms-total-marks" content="52">
+  <meta name="hs-ms-spag-marks" content="4">
+  <title>Mock Paper 1: Early Weimar Instability &amp; Persecution of Disabled People (1918–39) — Teacher Mark Scheme | HistoryStep</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    @page { size: A4 portrait; margin: 11mm 12mm 13mm 12mm; }
     body {
-      margin: 0;
-      padding: 0;
-      background: #e0e0e0;
-      color: #000;
+      margin: 0 auto;
+      padding: 16px;
+      max-width: 210mm;
+      font-family: 'Inter', -apple-system, 'Segoe UI', Arial, sans-serif;
+      font-size: 8.6pt;
+      line-height: 1.42;
+      color: #0f172a;
+      background: #f1f5f9;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
     }
-
-   .page {
-      width: 210mm;
-      min-height: 297mm;
-      background: white;
-      margin: 20mm auto;
-      padding: 15mm;
-      box-shadow: 0 0 15px rgba(0,0,0,0.2);
-      position: relative;
-      page-break-after: always;
-      display: flex;
-      flex-direction: column;
-    }
-
-   .page:last-of-type {
-      page-break-after: avoid;
-      break-after: avoid;
-    }
-
-    @media print {
-      body { background: white; }
-     .no-print { display: none !important; }
-     .page {
-        margin: 0;
-        padding: 15mm;
-        box-shadow: none;
-        width: 100%;
-        min-height: 100%;
-        page-break-after: always;
-      }
-     .page:last-of-type {
-        page-break-after: avoid !important;
-        break-after: avoid !important;
-      }
-    }
-
-   .edexcel-title {
-      font-size: 26px;
-      font-weight: 700;
-      margin: 15px 0 5px 0;
-      letter-spacing: -0.5px;
-    }
-
-   .subject-title {
-      font-size: 32px;
-      font-weight: 700;
-      margin: 0;
-    }
-
-   .booklet-title {
-      font-size: 18px;
-      font-weight: 700;
-      margin-top: 5px;
-    }
-
-   .footer {
-      margin-top: auto;
+    .no-print {
       display: flex;
       justify-content: space-between;
-      align-items: flex-end;
-      font-size: 12px;
-      padding-top: 10px;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 10px;
     }
-
-   .turn-over {
+    .no-print a { color: #0f284e; text-decoration: none; font-weight: 700; font-size: 8.8pt; }
+    .no-print button {
+      background: #0f284e;
+      color: #ffffff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 4px;
       font-weight: 700;
-      font-size: 14px;
+      font-size: 8.4pt;
+      cursor: pointer;
+    }
+    .ms-sheet {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 16px 18px;
+    }
+    .ms-header {
+      background: #0f284e;
+      color: #ffffff;
+      border-radius: 5px;
+      padding: 13px 16px;
+      margin-bottom: 10px;
+      border-bottom: 4px solid #991b1b;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .ms-kicker {
+      font-size: 7pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #e2e8f0;
+      margin-bottom: 3px;
+    }
+    .ms-header h1 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 13.8pt;
+      font-weight: 700;
+      line-height: 1.22;
+      margin: 0 0 4px 0;
+      color: #ffffff;
+    }
+    .ms-sub { font-size: 8pt; color: #f1f5f9; }
+    .ms-code-box {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 4px;
+      padding: 6px 10px;
+      text-align: right;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ms-code-val { font-size: 11.5pt; font-weight: 900; line-height: 1.15; }
+    .ms-code-meta { font-size: 7.4pt; color: #f1f5f9; margin-top: 2px; font-weight: 600; }
+    .ms-overview {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #0f284e;
+      border-radius: 4px;
+      padding: 7px 11px;
+      font-size: 7.7pt;
+      color: #334155;
+      margin-bottom: 12px;
+      line-height: 1.38;
+    }
+    .ms-section-bar {
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 8.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 6px 11px;
+      border-radius: 4px;
+      margin: 12px 0 9px 0;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .ms-section-break { margin-top: 14px; }
+    .ms-sources-panel {
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      border-radius: 4px;
+      padding: 8px 11px;
+      margin-bottom: 11px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-panel-kicker {
+      font-size: 7.1pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0f284e;
+      margin-bottom: 6px;
+    }
+    .ms-src-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 9px;
+      margin-bottom: 6px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-src-card:last-child { margin-bottom: 0; }
+    .ms-src-label { font-size: 7.6pt; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
+    .ms-src-prov { font-weight: 500; color: #475569; font-style: italic; }
+    .ms-src-img-wrap { margin: 4px 0; text-align: center; }
+    .ms-src-img-wrap img { max-width: 100%; max-height: 145px; object-fit: contain; border: 1px solid #cbd5e1; border-radius: 2px; }
+    .ms-src-text { font-family: 'Lora', Georgia, 'Times New Roman', serif; font-size: 7.8pt; line-height: 1.4; color: #1e293b; }
+    .ms-question {
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      background: #ffffff;
+    }
+    .ms-keep-together { break-inside: avoid; page-break-inside: avoid; }
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 2px solid #0f284e;
+      padding-bottom: 4px;
+      margin-bottom: 7px;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .q-header h2 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 10.6pt;
+      font-weight: 700;
+      color: #0f284e;
+      margin: 0;
+    }
+    .marks-badge {
+      background: #991b1b;
+      color: #ffffff;
+      font-size: 7pt;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .q-stem {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3.5px solid #0f284e;
+      padding: 6px 9px;
+      border-radius: 3px;
+      margin-bottom: 7px;
+      line-height: 1.38;
+      break-inside: avoid;
+      break-after: avoid;
+    }
+    .ms-stimulus {
+      font-size: 7.7pt;
+      color: #334155;
+      margin: 0 0 7px 0;
+      padding: 4px 8px;
+      background: #f8fafc;
+      border: 1px dashed #94a3b8;
+      border-radius: 3px;
+    }
+    .ms-followup-stems {
+      border: 1px solid #64748b;
+      border-radius: 3px;
+      overflow: hidden;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      font-weight: 700;
+      color: #1e293b;
+      break-inside: avoid;
+    }
+    .ms-followup-stems div { padding: 3.5px 8px; border-bottom: 1px solid #cbd5e1; background: #f8fafc; }
+    .ms-followup-stems div:last-child { border-bottom: none; }
+    .ms-rubric-table, .ms-spag-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 0 5px 0;
+      font-size: 7.4pt;
+      line-height: 1.32;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-rubric-table th, .ms-spag-table th {
+      background: #0f284e;
+      color: #ffffff;
+      text-align: left;
+      padding: 4px 6px;
+      font-size: 7.1pt;
+      font-weight: 700;
+      border: 1px solid #0f284e;
+    }
+    .ms-rubric-table td, .ms-spag-table td {
+      padding: 4px 6px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+    .ms-lvl { font-weight: 800; white-space: nowrap; color: #0f172a; }
+    .ms-mks { font-weight: 700; text-align: center; white-space: nowrap; color: #0f284e; }
+    .ms-ceiling-note {
+      font-size: 7pt;
+      color: #475569;
+      margin: 0 0 7px 0;
+      line-height: 1.32;
       font-style: italic;
     }
-
-   .page-inner {
-      flex: 1;
-      position: relative;
+    .ms-indicative {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 10px;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      line-height: 1.35;
+      break-inside: avoid;
+      page-break-inside: avoid;
     }
-
-   .inner-header {
-      text-align: center;
-      font-weight: 700;
-      font-size: 14px;
-      margin-bottom: 20px;
+    .ms-box-label {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0f284e;
+      margin-bottom: 3px;
     }
-
-   .question-block {
-      margin-bottom: 20px;
+    .ms-indicative ul { margin: 0; padding-left: 15px; }
+    .ms-indicative li { margin-bottom: 2px; }
+    .ms-indicative li:last-child { margin-bottom: 0; }
+    .ms-wagoll {
+      background: #fffdfb;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #991b1b;
+      border-radius: 3px;
+      padding: 8px 11px;
+      margin-bottom: 4px;
+      break-inside: avoid;
+      page-break-inside: avoid;
     }
-
-   .question-text {
-      font-weight: 600;
-      font-size: 14px;
+    .ms-wagoll-meta {
       display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 3px;
+      margin-bottom: 5px;
+      gap: 8px;
     }
-
-   .question-num {
-      width: 35px;
-      flex-shrink: 0;
-      font-weight: 700;
-    }
-
-   .bullet-point-box {
-      border: 1px solid #999;
-      border-radius: 10px;
-      padding: 15px 20px;
-      margin: 15px 0 15px 35px;
-      width: 80%;
-      background: #fff;
-    }
-
-   .bullet-point-box ul {
-      margin: 5px 0 0 0;
-      padding-left: 20px;
-    }
-
-   .source-box {
-      border: 2px solid #000;
-      padding: 15px;
-      margin-bottom: 20px;
-      font-size: 13.5px;
-      line-height: 1.5;
-      background: #fdfdfd;
-      border-radius: 8px;
-    }
-
-   .model-answer {
-      font-size: 13.8px;
-      line-height: 1.58;
+    .ms-wagoll-badge {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
       color: #991b1b;
-      font-weight: 500;
-      padding: 15px 18px;
-      background: #fef2f2;
-      border-left: 4px solid #ef4444;
-      margin-bottom: 20px;
-      border-radius: 0 6px 6px 0;
     }
-
-   .model-answer p {
-      margin: 0 0 10px 0;
+    .ms-wagoll-wc { font-size: 6.8pt; font-weight: 700; color: #64748b; white-space: nowrap; }
+    .ms-wagoll-prose {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 8.3pt;
+      line-height: 1.44;
+      color: #1e293b;
     }
-
-   .model-answer p:last-child {
-      margin-bottom: 0;
+    .ms-wagoll-prose p { margin: 0 0 6px 0; }
+    .ms-wagoll-prose p:last-child { margin-bottom: 0; }
+    .ms-option-block {
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px dashed #94a3b8;
+      break-inside: avoid;
+      page-break-inside: avoid;
     }
-
-   .print-button {
-      position: fixed;
-      bottom: 20px;
-      right: 20px;
-      padding: 15px 30px;
-      background-color: #2563eb;
-      color: white;
-      font-size: 16px;
-      font-weight: bold;
-      border: none;
-      border-radius: 8px;
-      cursor: pointer;
-      box-shadow: 0 4px 6px rgba(0,0,0,0.2);
-      z-index: 1000;
+    .ms-option-block:first-of-type { margin-top: 6px; }
+    .ms-option-head {
+      font-size: 8.1pt;
+      color: #0f284e;
+      margin: 0 0 5px 0;
+      line-height: 1.32;
     }
- 
-   .ms-level-grid { width: 100%; border-collapse: collapse; margin: 10px 0 12px 0; font-family: Arial, Helvetica, sans-serif; font-size: 8.1pt; line-height: 1.32; color: #0f172a; page-break-inside: avoid; break-inside: avoid; }
-   .ms-level-grid caption { caption-side: top; text-align: left; font-weight: 800; font-size: 7.8pt; text-transform: uppercase; letter-spacing: 0.45px; color: #1e3a8a; margin-bottom: 4px; }
-   .ms-level-grid th { background: #0f172a; color: #ffffff; padding: 5px 8px; text-align: left; border: 1px solid #0f172a; font-weight: 700; font-size: 7.9pt; }
-   .ms-level-grid td { border: 1px solid #cbd5e1; padding: 5px 8px; vertical-align: top; background: #ffffff; }
-   .ms-level-grid tr:nth-child(even) td { background: #f8fafc; }
-   .ms-level-grid td.lvl { width: 14%; font-weight: 800; white-space: nowrap; color: #0f172a; }
-   .ms-level-grid td.mks { width: 10%; font-weight: 700; text-align: center; white-space: nowrap; color: #1e3a8a; }
- </style>
+    .ms-footer {
+      border-top: 1px solid #cbd5e1;
+      padding-top: 6px;
+      margin-top: 10px;
+      font-size: 6.9pt;
+      color: #475569;
+      text-align: center;
+      line-height: 1.35;
+    }
+    @media print {
+      body { padding: 0; max-width: none; background: #ffffff; }
+      .no-print { display: none !important; }
+      .ms-sheet { border: none; border-radius: 0; padding: 0; }
+      .ms-section-break { page-break-before: auto; break-before: auto; }
+    }
+  </style>
 </head>
-<body>
- <button class="print-button no-print" onclick="window.print()">Print to PDF</button>
+<body data-department-name="The History Department">
+  <div class="no-print">
+    <a href="/?unit=weimar_nazi_germany&amp;view=mock-exams">&larr; Back to Mock Exams Hub</a>
+    <button type="button" onclick="window.print()">Print / Save A4 PDF</button>
+  </div>
 
- <div class="page">
-    <div class="edexcel-title">The History Revision Hub &bull; GCSE (9&ndash;1) Practice</div>
-    <div class="subject-title">History &mdash; Teacher Mark Scheme</div>
-    <div class="booklet-title">Paper 3: Modern depth study (1HI0/31)</div>
-    <div class="booklet-title" style="font-size: 16px; margin-top: 10px;">Option 31: Weimar and Nazi Germany, 1918&ndash;39</div>
-    <h2 style="color: #b91c1c; text-align: center; margin-top: 40px;">Hub Summative Mock Paper 1 &mdash; Teacher Mark Scheme &amp; Grade 9 Exemplars</h2>
-    <div class="footer">
-      <div>The History Revision Hub &bull; Independent Practice Mark Scheme (Not endorsed by Pearson Education Ltd)</div>
-      <div class="turn-over">Turn over &#9654;</div>
-    </div>
- </div>
-
- <div class="page">
-    <div class="page-inner">
-      <div class="inner-header">SECTION A<br><br>Answer ALL questions in this section.</div>
-      <div class="question-block" style="margin-top: 30px;">
-        <div class="question-text">
-          <div class="question-num">1</div>
-          <div style="width: 100%;">
-            Give two things you can infer from Source A about the new Weimar Constitution.
-            <span style="float: right; font-weight: 400; color: #444;">(4)</span>
-          </div>
-        </div>
-                <table class="ms-level-grid"><caption>Edexcel 1HI0 P3 &bull; Q1 Marking Grid &mdash; Source A Inference (AO3 &bull; 4 Marks)</caption><thead><tr><th>Award</th><th>Marks</th><th>Descriptor</th></tr></thead><tbody><tr><td class="lvl">Inference 1</td><td class="mks">1 + 1</td><td>1 mark for a valid deduction from Source A in own words + 1 mark for a matching quote or detail from Source A.</td></tr><tr><td class="lvl">Inference 2</td><td class="mks">1 + 1</td><td>1 mark for a second distinct deduction from Source A in own words + 1 mark for a matching quote or detail from Source A.</td></tr></tbody></table>
-        <div class="model-answer">
-          <p><strong>(i) What I can infer:</strong> I can infer that the Weimar Constitution faced deep internal political hostility from right-wing conservatives from its very inception.<br>
-          <em>Details in the source that tell me this:</em> Hugo Preuss notes that he listened to debates with &ldquo;real concern, looking at the gentlemen of the Right&rdquo; and feared the nation &ldquo;resists it with every sinew in its body&rdquo;.</p>
-          <p><strong>(ii) What I can infer:</strong> I can infer that many Germans were culturally unaccustomed to parliamentary democracy and still favoured authoritarian rule.<br>
-          <em>Details in the source that tell me this:</em> The source states that &ldquo;Germans cannot shake off their old political timidity and their submissive deference to the authoritarian state&rdquo;.</p>
-        </div>
+  <div class="ms-sheet">
+    <header class="ms-header">
+      <div>
+        <div class="ms-kicker"><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Pearson Edexcel GCSE (9–1) History (1HI0)</div>
+        <h1>Mock Paper 1: Early Weimar Instability &amp; Persecution of Disabled People (1918–39) — Teacher Mark Scheme</h1>
+        <div class="ms-sub">Weimar and Nazi Germany, 1918–39 &bull; Boundary: 1918–39</div>
       </div>
-      <div class="footer">
-        <div>The History Revision Hub &bull; Option 31 Mock Paper 1</div>
-        <div class="turn-over">Turn over &#9654;</div>
+      <div class="ms-code-box">
+        <div class="ms-code-val">1HI0/31</div>
+        <div class="ms-code-meta">52 Marks (48 Content + 4 SPaG)</div>
+        <div class="ms-code-meta">1 hour 30 minutes</div>
       </div>
-    </div>
- </div>
+    </header>
 
- <div class="page">
-    <div class="page-inner">
-      <div class="question-block" style="margin-top: 20px;">
-        <div class="question-text">
-          <div class="question-num">2</div>
-          <div style="width: 100%;">
-            Explain why the Weimar Republic faced significant political instability in the years 1919&ndash;23.
-            <span style="float: right; font-weight: 400; color: #444;">(12)</span>
-          </div>
+    <div class="ms-overview">
+      <strong>Examiner Marking Principles:</strong> Apply positive best-fit marking across Section A (16 marks) and Section B (36 marks, including 4 SPaG on Question 3d). Zero own knowledge is credited on Question 1; Question 3(b) assesses interpretations only; Question 3(d) requires both interpretations plus comment on how views are conveyed.
+    </div>
+
+    <section class="ms-section">
+    <div class="ms-section-bar">Section A: Modern Depth Study — Weimar and Nazi Germany, 1918–39 (16 Marks)</div>
+    <div class="ms-sources-panel">
+      <div class="ms-panel-kicker">Sources &amp; Interpretations Reference</div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Source A <span class="ms-src-prov">&mdash; Speech to the Weimar National Assembly by Hugo Preuss, head of the Constitutional Commission, July 1919.</span></div>
+          
+          <div class="ms-src-text">“I have often listened to the constitutional debates with real concern, looking at the gentlemen of the Right and fearing they might say: ‘Do you hope to give a parliamentary system to a nation like this, which resists it with every sinew in its body?’ One finds suspicion everywhere; Germans cannot shake off their old political timidity and their submissive deference to the authoritarian state.”</div>
         </div>
-        <div class="bullet-point-box">
-          <em>You <strong>may</strong> use the following in your answer:</em>
+    </div>
+    <article class="ms-question ms-keep-together" data-q-id="1" data-rubric-key="edexcel_1hi0.p3_q1_inference_4m">
+      <div class="q-header">
+        <h2>Question 1 — Source A Inference</h2>
+        <span class="marks-badge">4 Marks &bull; AO3: 4 marks (2 × 2m, 0 SPaG)</span>
+      </div>
+      <div class="q-stem">Give two things you can infer from Source A about the new Weimar Constitution.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Source A Inference Marking Grid">
+        <thead><tr><th style="width:14%;">Element</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">No credit</td><td class="ms-mks">0</td><td>Copies or paraphrases the source without making an inference, or relies on outside knowledge.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Inference</td><td class="ms-mks">1 per</td><td>Valid deduction in the candidate's own words going beyond what is literally stated (up to 2 marks).</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Support</td><td class="ms-mks">1 per</td><td>Relevant short quotation or concrete detail from Source A supporting that inference (up to 2 marks).</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Award 1m for a valid inference in the pupil's own words + 1m for a supporting detail/quote from Source A (twice). Zero credit for own knowledge or provenance.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
           <ul>
-            <li>The Treaty of Versailles</li>
-            <li>The Kapp Putsch</li>
+            <li>Valid inference: the new constitution faced deep suspicion and hostility from right-wing politicians.</li>
+            <li>Support: Preuss listened with “real concern, looking at the gentlemen of the Right” fearing total rejection.</li>
+            <li>Valid inference: many Germans were unaccustomed to democracy and still trusted authoritarian rule.</li>
+            <li>Support: source notes “Germans cannot shake off their old political timidity” and “deference to the authoritarian state.”</li>
+            <li>Zero credit for outside knowledge about Article 48, proportional representation, or the Kapp Putsch.</li>
           </ul>
-          <em style="display:block; margin-top:10px;">You <strong>must</strong> also use information of your own.</em>
         </div>
-                <table class="ms-level-grid"><caption>Edexcel 1HI0 P3 &bull; Q2 Level Descriptor Grid &mdash; Explain Why (AO1/AO2 &bull; 12 Marks)</caption><thead><tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr></thead><tbody><tr><td class="lvl">Level 1</td><td class="mks">1&ndash;3</td><td>Simple or generalised comment on causation; limited knowledge without clear links to the outcome.</td></tr><tr><td class="lvl">Level 2</td><td class="mks">4&ndash;6</td><td>Describes relevant reasons with accurate detail, but causal explanation remains implicit or narrative.</td></tr><tr><td class="lvl">Level 3</td><td class="mks">7&ndash;9</td><td>Explains causes clearly with accurate and relevant knowledge. <em>Note (2024+): Responses addressing only two aspects of content are capped at 8/12.</em></td></tr><tr><td class="lvl">Level 4</td><td class="mks">10&ndash;12</td><td>Analytical explanation with a consistent line of reasoning across at least three discrete aspects, backed by precise, wide-ranging knowledge.</td></tr></tbody></table>
-        <div class="model-answer">
-          <p>First, widespread fury over the June 1919 Treaty of Versailles permanently undermined the legitimacy of the new Weimar democracy. Condemned across Germany as a harsh <em>Diktat</em>, the treaty imposed Article 231, the &ldquo;War Guilt&rdquo; clause, £6.6 billion in reparations, and severe territorial losses. Right-wing nationalists exploited this humiliation through the <em>Dolchstosslegende</em>, or &ldquo;stab-in-the-back&rdquo; myth, claiming the undefeated German army had been betrayed by the democratic &ldquo;November Criminals&rdquo; who signed the Armistice, turning millions against the Republic.</p>
-          <p>Second, armed uprisings from both Left and Right exposed the Republic&rsquo;s lack of loyal military authority. After relying on anti-democratic <em>Freikorps</em> paramilitaries to crush the Communist Spartacist Uprising in January 1919, the government faced revolt when it tried to disband those brigades under Versailles limits. In March 1920, Wolfgang Kapp and 5,000 <em>Freikorps</em> seized Berlin in the Kapp Putsch; the regular army, the <em>Reichswehr</em>, refused to fire on them, forcing ministers to flee and rely on a Berlin workers&rsquo; general strike to survive.</p>
-          <p>Finally, sustained right-wing political terrorism and the 1923 crises kept Weimar authority dangerously fragile. Between 1919 and 1922, extremist groups such as Organisation Consul committed 376 political murders—assassinating Armistice signatory Matthias Erzberger in 1921 and Foreign Minister Walther Rathenau in 1922—while sympathetic conservative judges handed down lenient sentences, culminating in Hitler&rsquo;s Munich Putsch during the catastrophic 1923 hyperinflation crisis and demonstrating how deeply armed paramilitaries challenged democratic rule.</p>
-        </div>
-      </div>
-      <div class="footer">
-        <div>The History Revision Hub &bull; Option 31 Mock Paper 1</div>
-        <div class="turn-over">Turn over &#9654;</div>
-      </div>
-    </div>
- </div>
-
- <div class="page">
-    <div class="page-inner">
-      <div class="question-block" style="margin-top: 20px;">
-        <div class="question-text">
-          <div class="question-num">3</div>
-          <div style="width: 100%;">
-            Explain why the German economy recovered in the years 1924&ndash;29 (Additional Revision Question).
-            <span style="float: right; font-weight: 400; color: #444;">(12)</span>
+        <div class="ms-wagoll" data-stem-key="edexcel_inference_4" data-marks="4" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 4/4 Marks</span>
+            <span class="ms-wagoll-wc">77 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Inference 1: The Weimar Constitution faced strong hostility from right-wing conservatives from the very start. Details in the source: Hugo Preuss felt “real concern, looking at the gentlemen of the Right” and feared the nation “resists it with every sinew in its body.”</p>
+            <p>Inference 2: Many Germans were still unused to parliamentary democracy and preferred authoritarian rule. Details in the source: Preuss says citizens keep “their old political timidity and their submissive deference to the authoritarian state.”</p>
           </div>
         </div>
-        <div class="bullet-point-box">
-          <em>You <strong>may</strong> use the following in your answer:</em>
+    </article>
+
+    <article class="ms-question" data-q-id="2" data-rubric-key="edexcel_1hi0.p3_q2_explain_12m">
+      <div class="q-header">
+        <h2>Question 2 — Causation (“Explain why...”)</h2>
+        <span class="marks-badge">12 Marks &bull; AO1: 6 marks • AO2: 6 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Explain why the Weimar Republic faced significant political instability in the years 1919–23.</div>
+      <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> The Treaty of Versailles &bull; The Kapp Putsch <em>(plus information of your own)</em></div>
+      
+      <table class="ms-rubric-table" aria-label="Explain Why (Modern Depth Study) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–3</td><td>Simple or generalised comment on causation; limited, unspecific historical knowledge.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">4–6</td><td>Identifies and describes relevant reasons using accurate detail, but analytical links remain implicit.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">7–9</td><td>Explains causes clearly using accurate, relevant knowledge. Note: fewer than three aspects of content caps responses at 8/12.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">10–12</td><td>Analytical explanation with a consistent line of reasoning across at least three distinct aspects, supported by precise, wide-ranging knowledge.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Three-aspect ceiling: fewer than three distinct aspects caps responses at Level 3 (max 8/12). Note (Summer 2025+): live Paper 3 offers Q2(a) OR Q2(b) — candidates answer ONE.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
           <ul>
-            <li>Gustav Stresemann</li>
-            <li>The Rentenmark</li>
+            <li>June 1919 Treaty of Versailles imposed Article 231 war guilt, £6.6 billion reparations, land loss, and army cuts.</li>
+            <li>Nationalists branded democratic leaders November Criminals via the stab-in-the-back myth, undermining trust.</li>
+            <li>March 1920 Kapp Putsch saw 5,000 Freikorps seize Berlin when ordered to disband under Versailles limits.</li>
+            <li>The Reichswehr refused to fire on Freikorps, forcing ministers to rely on a workers’ general strike.</li>
+            <li>Third aspect: left-wing Spartacist revolt, 376 political murders, lenient judges, and the 1923 Munich Putsch.</li>
+            <li>Economic turmoil from the 1923 Ruhr occupation and hyperinflation deepened extremist anger against democracy.</li>
           </ul>
-          <em style="display:block; margin-top:10px;">You <strong>must</strong> also use information of your own.</em>
         </div>
-                <table class="ms-level-grid"><caption>Edexcel 1HI0 P3 &bull; Q2 Level Descriptor Grid &mdash; Explain Why (AO1/AO2 &bull; 12 Marks)</caption><thead><tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr></thead><tbody><tr><td class="lvl">Level 1</td><td class="mks">1&ndash;3</td><td>Simple or generalised comment on causation; limited knowledge without clear links to the outcome.</td></tr><tr><td class="lvl">Level 2</td><td class="mks">4&ndash;6</td><td>Describes relevant reasons with accurate detail, but causal explanation remains implicit or narrative.</td></tr><tr><td class="lvl">Level 3</td><td class="mks">7&ndash;9</td><td>Explains causes clearly with accurate and relevant knowledge. <em>Note (2024+): Responses addressing only two aspects of content are capped at 8/12.</em></td></tr><tr><td class="lvl">Level 4</td><td class="mks">10&ndash;12</td><td>Analytical explanation with a consistent line of reasoning across at least three discrete aspects, backed by precise, wide-ranging knowledge.</td></tr></tbody></table>
-        <div class="model-answer">
-          <p>First, Gustav Stresemann&rsquo;s decisive currency reform halted the 1923 hyperinflation crisis and restored domestic confidence. Appointed Chancellor in August 1923, Stresemann called off passive resistance in the occupied Ruhr and introduced a strictly limited temporary currency, the <em>Rentenmark</em>, in November 1923, backed by German industrial and agricultural land. Once prices stabilised, he established the independent Reichsbank and introduced the permanent gold-backed <em>Reichsmark</em> in August 1924, providing a secure monetary foundation for trade and savings.</p>
-          <p>Second, the August 1924 Dawes Plan restructured crushing reparations and injected vital American capital into German industry. Negotiated with US banker Charles Dawes, the agreement lowered annual reparations instalments to affordable levels, secured French troop withdrawal from the Ruhr by 1925, and provided an 800-million-gold-mark American loan. Over the next five years, nearly $3 billion in US loans modernised German coal mines, chemical plants, and factories, pushing industrial production past pre-war 1913 levels by 1928.</p>
-          <p>Finally, Stresemann&rsquo;s diplomatic achievements strengthened international trust and eased long-term financial burdens on the German budget. Signing the 1925 Locarno Pact to guarantee western borders and joining the League of Nations in 1926 rehabilitated Germany among Western powers, encouraging further foreign investment and enabling the 1929 Young Plan to cut total reparations to £2 billion payable over 59 years, even though reliance on short-term US credit left Germany &ldquo;dancing on a volcano&rdquo;.</p>
+        <div class="ms-wagoll" data-stem-key="edexcel_12m_explain" data-marks="12" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 12/12 Marks</span>
+            <span class="ms-wagoll-wc">266 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One central reason for Weimar political instability between 1919 and 1923 was fierce anger over the June 1919 Treaty of Versailles. Condemned across Germany as a Diktat, the settlement forced the Republic to accept Article 231 war guilt, £6.6 billion in reparations, deep territorial losses, and a tiny army of one hundred thousand men. Right-wing nationalists twisted this humiliation into the Dolchstosslegende, claiming the undefeated army had been stabbed in the back by the November Criminals who signed the Armistice and the treaty. Therefore, Versailles permanently poisoned millions of voters against democratic rule.</p>
+            <p>A second major reason was armed rebellion from the Right exposed by the March 1920 Kapp Putsch. After relying on anti-democratic Freikorps brigades to crush the Communist Spartacist Uprising in January 1919, Ebert’s government tried to disband those units to obey Versailles limits. Wolfgang Kapp and five thousand Freikorps marched into Berlin and seized power. Crucially, regular army generals refused to fire on fellow veterans, forcing the elected government to flee to Dresden until a workers’ general strike paralysed the capital. Consequently, the Republic looked dangerously weak without reliable military backing.</p>
+            <p>A third reason was violent extremism, biased courts, and severe crisis peaking in 1923. Between 1919 and 1922, right-wing squads such as Organisation Consul murdered three hundred and seventy-six politicians, including Matthias Erzberger and Foreign Minister Walther Rathenau, while conservative judges handed down soft sentences to nationalists. Combined with the 1923 French Ruhr occupation and crippling hyperinflation, public confidence collapsed, encouraging Adolf Hitler’s November 1923 Munich Putsch. Thus, left-wing threats, right-wing terrorism, and economic shock left Weimar democracy deeply fragile throughout 1919–23.</p>
+          </div>
         </div>
-      </div>
-      <div class="footer">
-        <div>The History Revision Hub &bull; Option 31 Mock Paper 1</div>
-        <div class="turn-over">Turn over &#9654;</div>
-      </div>
+    </article>
+  </section>
+
+  <section class="ms-section ms-section-break">
+    <div class="ms-section-bar">Section B: Sources &amp; Interpretations — Persecution of Disabled People, 1933–39 (36 Marks incl. 4 SPaG)</div>
+    <div class="ms-sources-panel">
+      <div class="ms-panel-kicker">Sources &amp; Interpretations Reference</div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Source B <span class="ms-src-prov">&mdash; Secret report written by a local public health official in Saxony, December 1935.</span></div>
+          
+          <div class="ms-src-text">“The implementation of the Law for the Prevention of Hereditarily Diseased Offspring is proceeding smoothly, though we must confront lingering traditional prejudices. In this district, we have processed over eighty applications for compulsory sterilisation this year alone. While some families initially protest out of ignorance, the majority are brought to understand that eliminating hereditary defects is a biological duty to the state. The local courts have been highly cooperative, accepting medical recommendations without delay. However, we require more secure facilities to prevent patients from fleeing before the surgical procedures are completed.”</div>
+        </div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Source C <span class="ms-src-prov">&mdash; Official Nazi propaganda poster published by the Office of Racial Policy in Neues Volk, 1938.</span></div>
+          <div class="ms-src-img-wrap"><img src="../../images/t4_poster.jpg" alt="Source C"></div>
+          <div class="ms-src-text">“60,000 Reichsmarks is what this person suffering from a hereditary defect costs the People’s community during his lifetime. Fellow citizen, that is your money too.”</div>
+        </div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Interpretation 1 <span class="ms-src-prov">&mdash; From a history of racial policy in Nazi Germany, 1933–39, published in 1998.</span></div>
+          
+          <div class="ms-src-text">“The persecution of minorities and disabled people under the Nazi regime was fundamentally driven by a deeply ingrained biological and racial ideology. From the moment they seized power, the Nazis utilized the legal system and public health networks to implement eugenics policies. The German medical profession was highly complicit, willingly submitting thousands of patients for compulsory sterilisation. The general public largely conformed to these measures because they had been thoroughly indoctrinated by racial hygiene propaganda in schools and media. This pseudoscience convinced ordinary citizens that sterilising the disabled was essential to protect the purity of the Aryan gene pool.”</div>
+        </div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Interpretation 2 <span class="ms-src-prov">&mdash; From a historical study of Nazi social policy, 1933–39, published in 2004.</span></div>
+          
+          <div class="ms-src-text">“While racial rhetoric was always present, the driving force behind the escalating persecution of disabled people was economic utility. During the Great Depression, the Nazi state sought to justify its welfare cuts by portraying the vulnerable as a parasitic financial burden on the hard-working taxpayer. Propaganda deliberately targeted the cost of care to build resentment among workers who were themselves enduring long hours and low wages. Active resistance to these policies was minimal because the police state successfully silenced dissent. By combining relentless welfare-cost propaganda with closed Hereditary Health Courts between 1933 and 1939, the regime ensured widespread public passivity while hundreds of thousands of vulnerable citizens were forcibly sterilised.”</div>
+        </div>
     </div>
- </div>
-
- <div class="page">
-    <div class="page-inner">
-      <div class="inner-header">SECTION B<br><br>Enquiry: The persecution of disabled people and minorities in Nazi Germany in the years 1933&ndash;39</div>
-      <div class="source-box">
-        <p style="margin: 0 0 10px 0;"><strong>Source B:</strong> From a secret report written by a local public health official in Saxony, December 1935.<br>
-        &ldquo;The implementation of the Law for the Prevention of Hereditarily Diseased Offspring is proceeding smoothly, though we must confront lingering traditional prejudices. In this district, we have processed over eighty applications for compulsory sterilisation this year alone. While some families initially protest out of ignorance, the majority are brought to understand that eliminating hereditary defects is a biological duty to the state. The local courts have been highly cooperative, accepting medical recommendations without delay. However, we require more secure facilities to prevent patients from fleeing before the surgical procedures are completed.&rdquo;</p>
-
-        <p style="margin: 0 0 10px 0;"><strong>Source C:</strong> An official Nazi propaganda poster published in <em>Neues Volk</em> by the Office of Racial Policy in 1938. The German text translates to: &ldquo;60,000 Reichsmarks is what this person suffering from a hereditary defect costs the People&rsquo;s community during his lifetime. Fellow citizen, that is your money too.&rdquo;</p>
-        <img src="/images/t4_poster.jpg" alt="Neues Volk propaganda poster (1938) showing alleged 60,000 RM lifetime cost of hereditary illness" style="max-width: 260px; height: auto; border: 1px solid #ccc; display: block; margin: 10px auto;">
-
-        <p style="margin: 10px 0;"><strong>Interpretation 1:</strong> From <em>The Nazi State and Society</em> by Dr Julian Kroll, published in 1998.<br>
-        &ldquo;The persecution of minorities and disabled people under the Nazi regime was fundamentally driven by a deeply ingrained biological and racial ideology. From the moment they seized power, the Nazis utilized the legal system and public health networks to implement eugenics policies. The German medical profession was highly complicit, willingly submitting thousands of patients for compulsory sterilisation. The general public largely conformed to these measures because they had been thoroughly indoctrinated by racial hygiene propaganda in schools and media. This pseudoscience convinced ordinary citizens that sterilising the disabled was essential to protect the purity of the Aryan gene pool.&rdquo;</p>
-
-        <p style="margin: 0;"><strong>Interpretation 2:</strong> From <em>The Economics of Terror</em> by Professor Arthur Kitson, published in 2004.<br>
-        &ldquo;While racial rhetoric was always present, the driving force behind the escalating persecution of disabled people in the 1930s was economic utility. Following the Great Depression, the Nazi state sought to justify its welfare cuts by portraying the vulnerable as a parasitic financial burden on the hard-working taxpayer. Propaganda deliberately targeted the cost of care to build resentment among workers who were themselves enduring long hours and frozen wages. Active resistance to these policies was minimal because the police state swiftly silenced dissent and kept compulsory procedures behind closed doors.&rdquo;</p>
+    <article class="ms-question" data-q-id="3a" data-rubric-key="edexcel_1hi0.p3_q3a_utility_8m">
+      <div class="q-header">
+        <h2>Question 3(a) — Source Utility (Sources B &amp; C)</h2>
+        <span class="marks-badge">8 Marks &bull; AO3: 8 marks (0 SPaG)</span>
       </div>
+      <div class="q-stem">How useful are Sources B and C for an enquiry into The persecution of disabled people in Nazi Germany in the years 1933–39? Explain your answer, using Sources B and C and your knowledge of the historical context.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Source Utility (Sources B &amp; C) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple judgement on usefulness based on undeveloped content comments or generic provenance labels, with minimal contextual link.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–5</td><td>Judgement supported by valid comments on content and/or provenance plus accurate contextual knowledge; may be uneven across Sources B and C.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 3</td><td class="ms-mks">6–8</td><td>Developed judgement on usefulness for BOTH Sources B and C, integrating specific content, active provenance evaluation tied to the enquiry, and precise contextual knowledge.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Best-fit across Content, specific Provenance (Nature, Origin, or Purpose affecting value for the enquiry), and qualitative Own Knowledge. Do NOT compare the two sources or write an overall conclusion.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Source B content: over eighty compulsory sterilisation applications processed in one district; courts approve rapidly.</li>
+            <li>Source B provenance: secret December 1935 Saxony official report candidly reveals family protests and fleeing patients.</li>
+            <li>Source B context: July 1933 Sterilisation Law led to over three hundred thousand forced sterilisations by 1939.</li>
+            <li>Source C content: claims one disabled citizen costs sixty thousand Reichsmarks, telling taxpayers it is their money.</li>
+            <li>Source C provenance/context: 1938 NSDAP Office of Racial Policy poster aimed to justify welfare cuts during rearmament.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_utility_8" data-marks="8" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 8/8 Marks</span>
+            <span class="ms-wagoll-wc">215 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Source B is very useful for showing how compulsory sterilisation operated inside local government by 1935. It details over eighty applications processed in a single Saxony district and shows local courts approving medical demands without delay under the Law for the Prevention of Hereditarily Diseased Offspring. Because it was written as a secret report by a public health official in December 1935 rather than public propaganda, its candid tone makes it trustworthy, especially when it admits some families protested and patients tried to flee. Own knowledge confirms that after July 1933, Hereditary Health Courts forcibly sterilised over three hundred thousand people by 1939 for conditions such as hereditary deafness or epilepsy.</p>
+            <p>Source C is also very useful for exposing how Nazi propaganda tried to win public acceptance for persecution. Published in 1938 by the Office of Racial Policy, the poster depicts a disabled man beside a healthy worker and warns citizens that care costs sixty thousand Reichsmarks, adding “that is your money too.” Its clear purpose was to dehumanise disabled people as an expensive drain rather than give an accurate financial picture, so historians cannot trust its figures as neutral fact. However, own knowledge confirms its typicality: school maths problems taught children to calculate asylum costs as Göring’s 1936 Four-Year Plan diverted funds towards rearmament.</p>
+          </div>
+        </div>
+    </article>
 
-      <table class="ms-level-grid"><caption>Edexcel 1HI0 P3 &bull; Q3a Level Descriptor Grid &mdash; Source Utility (AO3 &bull; 8 Marks)</caption><thead><tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr></thead><tbody><tr><td class="lvl">Level 1</td><td class="mks">1&ndash;2</td><td>Simple judgement on utility based on undeveloped comment on content or provenance, or paraphrasing with limited context.</td></tr><tr><td class="lvl">Level 2</td><td class="mks">3&ndash;5</td><td>Judgement on utility given using valid comments on source content and/or provenance, supported by accurate contextual knowledge.</td></tr><tr><td class="lvl">Level 3</td><td class="mks">6&ndash;8</td><td>Developed judgement on utility for BOTH Sources B and C, integrating specific content, reliable provenance evaluation and precise historical context.</td></tr></tbody></table>
-      <div class="model-answer">
-        <p><strong>3(a) Exemplar Answer (8 marks):</strong><br>
-        Source B is highly useful for investigating how Nazi sterilisation policies operated locally between 1933 and 1939. Its content reveals systematic enforcement of the <em>Law for the Prevention of Hereditarily Diseased Offspring</em>, recording over eighty compulsory sterilisations in a single Saxony district and close cooperation from Hereditary Health Courts &ldquo;accepting medical recommendations without delay&rdquo;. Its provenance—a confidential December 1935 report by a Saxony public health official—enhances its value because internal bureaucratic reporting candidly admits family protests and patients attempting to flee, requiring &ldquo;secure facilities&rdquo;. Contextually, after the Sterilisation Law was passed in July 1933, between 300,000 and 400,000 people with conditions such as hereditary deafness, depression, or epilepsy were forcibly sterilised by 1939.</p>
-        <p>Source C is equally useful for showing how Nazi propaganda used economic scapegoating to build public consent for persecuting disabled people. Published in <em>Neues Volk</em> in 1938, the poster contrasts a healthy standing figure with a seated disabled man and claims a person with a hereditary condition &ldquo;costs the People&rsquo;s community 60,000 Reichsmarks&rdquo;, telling taxpayers &ldquo;that is your money too&rdquo;. Originating from the NSDAP Office of Racial Policy, its purpose was to dehumanise disabled citizens as &ldquo;useless eaters&rdquo; draining resources needed for rearmament under the Four-Year Plan, reinforcing mathematics textbook exercises taught across German schools in the late 1930s.</p>
+    <article class="ms-question ms-keep-together" data-q-id="3b" data-rubric-key="edexcel_1hi0.p3_q3b_interp_diff_4m">
+      <div class="q-header">
+        <h2>Question 3(b) — Main Difference Between Interpretations</h2>
+        <span class="marks-badge">4 Marks &bull; AO4: 4 marks (0 SPaG)</span>
       </div>
+      <div class="q-stem">What is the main difference between the views? Explain your answer, using details and information from both interpretations.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Main Difference Between Interpretations Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Identifies a vague or surface difference (or quotes contrasting snippets without defining the overall difference of view).</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Clearly defines the main overarching difference of view or emphasis, supported with brief targeted details or quotes from BOTH interpretations.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Refer strictly to Interpretations 1 and 2 (not Sources B/C). Zero marks for provenance or own knowledge.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Core clash: biological racial eugenics ideology versus economic utility and taxpayer resentment.</li>
+            <li>Interpretation 1 claims persecution protected “the purity of the Aryan gene pool” through indoctrinated doctors and public.</li>
+            <li>Interpretation 2 claims persecution served “economic utility” to justify welfare cuts and silence workers via police terror.</li>
+            <li>Zero credit for provenance commentary or own contextual knowledge on Q3(b).</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_interp_diff_4" data-marks="4" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 4/4 Marks</span>
+            <span class="ms-wagoll-wc">81 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>The main difference is whether Nazi persecution of disabled people was driven mainly by racial ideology or by economic pressure. Interpretation 1 argues policy stemmed from biological eugenics and racial hygiene propaganda convincing doctors and citizens to protect “the purity of the Aryan gene pool.” By contrast, Interpretation 2 claims the main driver was “economic utility,” arguing the state portrayed vulnerable people as a “parasitic financial burden” to justify welfare cuts while relying on the police state to prevent open protest.</p>
+          </div>
+        </div>
+    </article>
 
-      <table class="ms-level-grid"><caption>Edexcel 1HI0 P3 &bull; Q3b Level Descriptor Grid &mdash; How Interpretations Differ (AO4 &bull; 4 Marks)</caption><thead><tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr></thead><tbody><tr><td class="lvl">Level 1</td><td class="mks">1&ndash;2</td><td>Simple or generalised statement of difference, or quotes surface details without defining the overall difference of view.</td></tr><tr><td class="lvl">Level 2</td><td class="mks">3&ndash;4</td><td>Clearly identifies the main difference of view or emphasis between Interpretations 1 and 2, supported by brief details from BOTH.</td></tr></tbody></table>
-      <div class="model-answer">
-        <p><strong>3(b) Exemplar Answer (4 marks):</strong><br>
-        The main difference is that Interpretation 1 argues persecution was driven primarily by racial and biological eugenics ideology widely accepted by an indoctrinated medical profession and public seeking to protect &ldquo;the purity of the Aryan gene pool&rdquo;. By contrast, Interpretation 2 argues persecution was driven mainly by economic utility, portraying disabled citizens as a financial burden to justify post-Depression welfare cuts while relying on police-state intimidation to prevent open dissent.</p>
+    <article class="ms-question ms-keep-together" data-q-id="3c" data-rubric-key="edexcel_1hi0.p3_q3c_interp_why_4m">
+      <div class="q-header">
+        <h2>Question 3(c) — Why Interpretations Differ</h2>
+        <span class="marks-badge">4 Marks &bull; AO4: 4 marks (0 SPaG)</span>
       </div>
+      <div class="q-stem">Suggest one reason why Interpretations 1 and 2 give different views about The persecution of disabled people in Nazi Germany in the years 1933–39. You may use Sources B and C to help explain your answer.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Why Interpretations Differ Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple matching assertion (such as &quot;Interp 1 used Source B&quot;), repeats Q3(b), or guesses generic author bias/date.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Explains why historians reached different views by explicitly linking specific details from Sources B and C (or differing focus) to the arguments in BOTH interpretations.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Best route for 4/4: link concrete details from Sources B and C directly to the contrasting claims in Interpretations 1 and 2. Generic author bias/nationality claims are capped at Level 1.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Historians reached differing interpretations by placing greater weight on different contemporary sources.</li>
+            <li>Interpretation 1 reflects medical and legal evidence like Source B calling sterilisation a “biological duty”.</li>
+            <li>Interpretation 2 reflects financial propaganda like Source C calculating care costs in Reichsmarks for taxpayers.</li>
+            <li>Avoid generic author-bias or publication-date guesses, which cap responses at Level 1.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_interp_why_4" data-marks="4" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 4/4 Marks</span>
+            <span class="ms-wagoll-wc">77 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One reason Interpretations 1 and 2 give different views is that each historian placed greater weight on a different type of primary source. Interpretation 1 draws more heavily on internal medical and court records like Source B, which frames compulsory sterilisation as a “biological duty” backed by compliant doctors eliminating “hereditary defects.” Interpretation 2 instead stresses financial propaganda like Source C, which calculates lifetime care at sixty thousand Reichsmarks to turn struggling German taxpayers against disabled citizens.</p>
+          </div>
+        </div>
+    </article>
 
-      <table class="ms-level-grid"><caption>Edexcel 1HI0 P3 &bull; Q3c Level Descriptor Grid &mdash; Why Interpretations Differ (AO4 &bull; 4 Marks)</caption><thead><tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr></thead><tbody><tr><td class="lvl">Level 1</td><td class="mks">1&ndash;2</td><td>States that historians used different sources or gives a generic comment on author bias/date without linking specific details.</td></tr><tr><td class="lvl">Level 2</td><td class="mks">3&ndash;4</td><td>Clearly explains why historians reached different views by pairing specific details from Sources B and C with matching claims in Interpretations 1 and 2.</td></tr></tbody></table>
-      <div class="model-answer">
-        <p><strong>3(c) Exemplar Answer (4 marks):</strong><br>
-        The interpretations differ because the historians place weight on different types of contemporary evidence. Interpretation 1 gives weight to administrative and medical evidence like Source B, which frames compulsory sterilisation as a pseudo-scientific &ldquo;biological duty&rdquo; against &ldquo;hereditary defects&rdquo; carried out willingly by doctors and courts. Conversely, Interpretation 2 emphasises state propaganda sources like Source C, which explicitly calculate care in Reichsmarks to stir taxpayer resentment against unproductive citizens.</p>
+    <article class="ms-question" data-q-id="3d" data-rubric-key="edexcel_1hi0.p3_q3d_interp_verdict_16m_spag">
+      <div class="q-header">
+        <h2>Question 3(d) — Evaluative Judgement (Interpretation 2)</h2>
+        <span class="marks-badge">16 Marks + 4 SPaG &bull; AO4: 16 marks • +4 SPaG</span>
       </div>
+      <div class="q-stem">How far do you agree with Interpretation 2 about The persecution of disabled people in Nazi Germany in the years 1933–39? Explain your answer, using both interpretations and your knowledge of the historical context.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Evaluate Interpretations (+4 SPaG) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–4</td><td>Simple agreement or disagreement with little supporting detail or surface paraphrase only.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">5–8</td><td>Evaluates mainly one interpretation or uses limited contextual knowledge to support assertions.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">9–12</td><td>Evaluates BOTH interpretations using accurate contextual knowledge and reaches a reasoned judgement, though comment on how views are conveyed may be thin or missing.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">13–16</td><td>Sustained, criteria-led judgement weighing BOTH interpretations with rich own knowledge and explicit explanation of HOW each historian conveys their view (tone, language, or emphasis).</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Level 4 requires evaluating BOTH interpretations with precise own knowledge AND indicating HOW each author conveys their view (tone, language, emphasis, or selection of details). Do NOT critique Sources B &amp; C provenance.</div>
+      <table class="ms-spag-table" aria-label="SPaG Performance Grid (0–4 Marks)">
+        <thead><tr><th style="width:12%;text-align:center;">SPaG</th><th>SPaG Performance Grid (0–4 Marks)</th></tr></thead>
+        <tbody>
+          <tr style="background:#ffffff;"><td class="ms-mks" style="width:12%;">0</td><td>No rewardable material, or response does not meet the threshold criteria for SPaG.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-mks" style="width:12%;">1</td><td>Threshold performance: spelling and punctuation are reasonably accurate and meaning is generally clear, though specialist terms are limited.</td></tr>
+          <tr style="background:#ffffff;"><td class="ms-mks" style="width:12%;">2–3</td><td>Intermediate performance: spelling and punctuation show considerable accuracy, meaning is consistently clear, and a sound range of historical terms is used.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-mks" style="width:12%;">4</td><td>High performance: spelling and punctuation are consistently accurate with effective control of grammar, using a wide range of specialist historical terms naturally.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Interp 2 conveys cynicism via sharp phrases: “economic utility” and “parasitic financial burden”.</li>
+            <li>Evidence for Interp 2: Four-Year Plan rearmament priorities, cut welfare budgets, frozen wages under DAF, police terror.</li>
+            <li>Interp 1 conveys ideological conviction via wording: “deeply ingrained biological and racial ideology”.</li>
+            <li>Evidence for Interp 1: Mein Kampf eugenics, July 1933 Sterilisation Law, Bernhard Rust’s Race Studies curriculum.</li>
+            <li>Broader 1933–39 persecution of Roma, homosexuals, and Jews proves racial ideology outweighed pure cost saving.</li>
+            <li>Balanced verdict: economic arguments shaped propaganda and compliance, yet racial ideology drove the core policy.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_interp_verdict_16" data-marks="16" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 16/16 (+4 SPaG) Marks</span>
+            <span class="ms-wagoll-wc">359 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>I partly agree with Interpretation 2 that economic arguments and police intimidation played a powerful role in shaping persecution of disabled people between 1933 and 1939, although Interpretation 1 identifies the deeper ideological force driving Nazi policy.</p>
+            <p>On the one hand, Interpretation 2 presents a convincing argument grounded in Nazi economic policy and propaganda. The 2004 study uses sharp, cynical phrasing such as “economic utility” and “parasitic financial burden” to expose how the regime targeted ordinary workers’ pockets. After the Great Depression, Hitler prioritised rearmament under Göring’s 1936 Four-Year Plan, squeezing state welfare budgets while Robert Ley’s German Labour Front kept wages low and working hours long. Source C confirms this message directly by warning taxpayers that caring for one hereditarily ill citizen cost sixty thousand Reichsmarks. Combined with closed Hereditary Health Courts and Gestapo terror silencing public critics, financial propaganda helped keep ordinary Germans passive as hundreds of thousands were sterilised.</p>
+            <p>On the other hand, Interpretation 1 shows forcefully that money alone cannot explain Nazi persecution. The 1998 history uses firm, absolute wording such as “deeply ingrained biological and racial ideology” and “pseudoscience” to highlight core Nazi beliefs written years earlier in Mein Kampf. Within six months of Hitler taking power, the July 1933 Law for the Prevention of Hereditarily Diseased Offspring forced over three hundred thousand men and women into sterilisation by 1939. As Source B reveals, doctors and judges enforced measures as a “biological duty,” supported by Bernhard Rust’s schools teaching Race Studies. Moreover, pre-war persecution of other groups proves ideology outweighed savings: between 1933 and 1939, the regime imprisoned Roma, Sinti, and homosexual men under revised Paragraph 175 in camps like Sachsenhausen, passed the 1935 Nuremberg Laws against Jews, and unleashed November 1938 Kristallnacht—destroying productive businesses solely to purify the racial state.</p>
+            <p>Overall, judging by what motivated policy from the start rather than how propaganda sold it to taxpayers, Interpretation 1 is slightly stronger. Economic pressure and fear of the Gestapo clearly reinforced public compliance and shaped posters like Source C. Yet biological racial ideology set the regime’s goals from 1933 onwards, making Interpretation 2 a partial rather than complete explanation of persecution before 1939.</p>
+          </div>
+        </div>
+    </article>
+  </section>
 
-      <table class="ms-level-grid"><caption>Edexcel 1HI0 P3 &bull; Q3d Level Descriptor Grid &mdash; Evaluate Interpretation (AO4 &bull; 16 + 4 SPaG Marks)</caption><thead><tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr></thead><tbody><tr><td class="lvl">Level 1</td><td class="mks">1&ndash;4</td><td>Simple or generalised answer agreeing/disagreeing with limited knowledge and undeveloped reference to interpretations.</td></tr><tr><td class="lvl">Level 2</td><td class="mks">5&ndash;8</td><td>Explains agreement/disagreement using accurate knowledge or details from interpretations, with limited balance or criteria.</td></tr><tr><td class="lvl">Level 3</td><td class="mks">9&ndash;12</td><td>Explains both interpretations using precise contextual knowledge and reaches a reasoned judgement, though balance or criteria may be uneven.</td></tr><tr><td class="lvl">Level 4</td><td class="mks">13&ndash;16</td><td>Sustained, balanced evaluation of BOTH interpretations supported by precise, wide-ranging contextual knowledge and explicit criteria, leading to a justified overall judgement.</td></tr><tr><td class="lvl">SPaG</td><td class="mks">0&ndash;4</td><td><strong>0:</strong> Threshold not met. <strong>1:</strong> Reasonable accuracy, limited specialist terms. <strong>2&ndash;3:</strong> Considerable accuracy, sound range of historical terms. <strong>4:</strong> Consistent accuracy, wide range of specialist terms used effectively.</td></tr></tbody></table>
-      <div class="model-answer">
-        <p><strong>3(d) Exemplar Answer (16 + 4 SPaG marks):</strong><br>
-        Interpretation 2 offers a persuasive explanation that economic utility and financial scapegoating strongly shaped Nazi persecution of disabled people between 1933 and 1939. Recovering from the Great Depression and prioritising rearmament under Göring&rsquo;s 1936 Four-Year Plan, the regime slashed state asylum budgets and branded vulnerable patients &ldquo;useless eaters&rdquo;. Source C directly supports Kitson&rsquo;s view by warning workers that one hereditarily ill citizen cost the <em>Volksgemeinschaft</em> 60,000 Reichsmarks. Under Robert Ley&rsquo;s German Labour Front, the DAF, where strikes were banned and wages frozen while working hours rose, encouraging taxpayers to resent welfare spending helped manufacture outward conformity.</p>
-        <p>However, Interpretation 2 understates the foundational role of racial hygiene ideology highlighted in Interpretation 1. Eugenics formed the core of Hitler&rsquo;s worldview in <em>Mein Kampf</em>, not a mere excuse for budget cuts. Passed in July 1933—within months of Hitler taking power—the <em>Law for the Prevention of Hereditarily Diseased Offspring</em> established Hereditary Health Courts that forcibly sterilised between 300,000 and 400,000 men and women by 1939. As Source B confirms, doctors and judges eagerly enforced &ldquo;biological duty&rdquo;, while Bernhard Rust&rsquo;s Nazified school curriculum made Race Studies compulsory.</p>
-        <p>Furthermore, pre-war persecution across 1933&ndash;39 proves racial purity and police terror outweighed pure financial calculation. Dissent was deterred by the Gestapo and concentration camps, where between 1936 and 1938 the regime interned thousands of Roma and Sinti, homosexual men prosecuted under revised Paragraph 175, and so-called &ldquo;asocials&rdquo; &mdash; including vagrants, alcoholics, and work-shy citizens &mdash; in camps such as Sachsenhausen and Buchenwald. Simultaneously, ideological hatred drove the 1935 Nuremberg Laws stripping German Jews of citizenship and culminated in the November 1938 <em>Kristallnacht</em> pogrom, after which Jews were fined 1 billion Reichsmarks and barred from German economic life—destroying productive businesses solely to purify the racial state.</p>
-        <p>In conclusion, I partially agree with Interpretation 2. Economic propaganda blaming disabled citizens for draining taxpayers&rsquo; money was a cynical weapon used to win public consent and silence sympathy, alongside Gestapo intimidation. Ultimately, however, Interpretation 1 identifies the deeper root cause: biological racial ideology drove Nazi persecution of disabled people and minorities throughout 1933&ndash;39, with economic arguments serving an essentially ideological crusade.</p>
-      </div>
-
-      <div class="footer">
-        <div>The History Revision Hub &bull; Option 31 Mock Paper 1</div>
-        <div>End of Mark Scheme</div>
-      </div>
-    </div>
- </div>
+    <footer class="ms-footer">
+      HistoryStep • Independent Practice Resource (aligned to Pearson Edexcel GCSE History 1HI0) • Not affiliated with or endorsed by Pearson Education Ltd.
+    </footer>
+  </div>
 </body>
 </html>

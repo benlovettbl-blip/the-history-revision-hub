@@ -1,108 +1,653 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
- <meta charset="UTF-8">
- <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <title>Teacher Mark Scheme: Hub Practice Paper 7 | The History Revision Hub</title>
- <style>
-    * { box-sizing: border-box; font-family: 'Open Sans', Arial, sans-serif; }
-    body { margin: 0; padding: 25px; background: #f8fafc; color: #0f172a; max-width: 900px; margin: 0 auto; }
-   .banner { background: linear-gradient(135deg, #1e3a8a 0%, #0f172a 100%); color: white; padding: 25px; border-radius: 10px; margin-bottom: 25px; }
-   .q-card { background: white; border: 1.5px solid #cbd5e1; border-radius: 8px; padding: 20px; margin-bottom: 20px; box-shadow: 0 2px 6px rgba(0,0,0,0.04); }
-   .q-title { font-weight: 800; font-size: 1.1rem; color: #1e3a8a; margin-bottom: 8px; }
-   .clue-box { background: #eff6ff; border-left: 4px solid #3b82f6; padding: 10px 14px; border-radius: 4px; font-size: 0.9rem; margin-bottom: 12px; }
-   .model-box { background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 6px; font-size: 0.95rem; line-height: 1.6; white-space: pre-wrap; }
-   .print-btn { background: #0284c7; color: white; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-weight: 600; margin-bottom: 15px; }
-    @media print {.no-print { display: none !important; } body { padding: 0; background: white; }.q-card { box-shadow: none; border: 1px solid #ccc; page-break-inside: avoid; } }
- 
-   .ms-level-grid { width: 100%; border-collapse: collapse; margin: 10px 0 12px 0; font-family: Arial, Helvetica, sans-serif; font-size: 8.1pt; line-height: 1.32; color: #0f172a; page-break-inside: avoid; break-inside: avoid; }
-   .ms-level-grid caption { caption-side: top; text-align: left; font-weight: 800; font-size: 7.8pt; text-transform: uppercase; letter-spacing: 0.45px; color: #1e3a8a; margin-bottom: 4px; }
-   .ms-level-grid th { background: #0f172a; color: #ffffff; padding: 5px 8px; text-align: left; border: 1px solid #0f172a; font-weight: 700; font-size: 7.9pt; }
-   .ms-level-grid td { border: 1px solid #cbd5e1; padding: 5px 8px; vertical-align: top; background: #ffffff; }
-   .ms-level-grid tr:nth-child(even) td { background: #f8fafc; }
-   .ms-level-grid td.lvl { width: 14%; font-weight: 800; white-space: nowrap; color: #0f172a; }
-   .ms-level-grid td.mks { width: 10%; font-weight: 700; text-align: center; white-space: nowrap; color: #1e3a8a; }
- </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="hs-ms-schema" content="canonical-v1">
+  <meta name="hs-ms-board" content="edexcel_1hi0">
+  <meta name="hs-ms-unit" content="usa">
+  <meta name="hs-ms-total-marks" content="52">
+  <meta name="hs-ms-spag-marks" content="4">
+  <title>Mock Paper 7: Montgomery Boycott &amp; Escalation in Vietnam — Teacher Mark Scheme | HistoryStep</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    @page { size: A4 portrait; margin: 11mm 12mm 13mm 12mm; }
+    body {
+      margin: 0 auto;
+      padding: 16px;
+      max-width: 210mm;
+      font-family: 'Inter', -apple-system, 'Segoe UI', Arial, sans-serif;
+      font-size: 8.6pt;
+      line-height: 1.42;
+      color: #0f172a;
+      background: #f1f5f9;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+    .no-print {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 10px;
+    }
+    .no-print a { color: #0f284e; text-decoration: none; font-weight: 700; font-size: 8.8pt; }
+    .no-print button {
+      background: #0f284e;
+      color: #ffffff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 8.4pt;
+      cursor: pointer;
+    }
+    .ms-sheet {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 16px 18px;
+    }
+    .ms-header {
+      background: #0f284e;
+      color: #ffffff;
+      border-radius: 5px;
+      padding: 13px 16px;
+      margin-bottom: 10px;
+      border-bottom: 4px solid #991b1b;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .ms-kicker {
+      font-size: 7pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #e2e8f0;
+      margin-bottom: 3px;
+    }
+    .ms-header h1 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 13.8pt;
+      font-weight: 700;
+      line-height: 1.22;
+      margin: 0 0 4px 0;
+      color: #ffffff;
+    }
+    .ms-sub { font-size: 8pt; color: #f1f5f9; }
+    .ms-code-box {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 4px;
+      padding: 6px 10px;
+      text-align: right;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ms-code-val { font-size: 11.5pt; font-weight: 900; line-height: 1.15; }
+    .ms-code-meta { font-size: 7.4pt; color: #f1f5f9; margin-top: 2px; font-weight: 600; }
+    .ms-overview {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #0f284e;
+      border-radius: 4px;
+      padding: 7px 11px;
+      font-size: 7.7pt;
+      color: #334155;
+      margin-bottom: 12px;
+      line-height: 1.38;
+    }
+    .ms-section-bar {
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 8.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 6px 11px;
+      border-radius: 4px;
+      margin: 12px 0 9px 0;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .ms-section-break { margin-top: 14px; }
+    .ms-sources-panel {
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      border-radius: 4px;
+      padding: 8px 11px;
+      margin-bottom: 11px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-panel-kicker {
+      font-size: 7.1pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0f284e;
+      margin-bottom: 6px;
+    }
+    .ms-src-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 9px;
+      margin-bottom: 6px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-src-card:last-child { margin-bottom: 0; }
+    .ms-src-label { font-size: 7.6pt; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
+    .ms-src-prov { font-weight: 500; color: #475569; font-style: italic; }
+    .ms-src-img-wrap { margin: 4px 0; text-align: center; }
+    .ms-src-img-wrap img { max-width: 100%; max-height: 145px; object-fit: contain; border: 1px solid #cbd5e1; border-radius: 2px; }
+    .ms-src-text { font-family: 'Lora', Georgia, 'Times New Roman', serif; font-size: 7.8pt; line-height: 1.4; color: #1e293b; }
+    .ms-question {
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      background: #ffffff;
+    }
+    .ms-keep-together { break-inside: avoid; page-break-inside: avoid; }
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 2px solid #0f284e;
+      padding-bottom: 4px;
+      margin-bottom: 7px;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .q-header h2 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 10.6pt;
+      font-weight: 700;
+      color: #0f284e;
+      margin: 0;
+    }
+    .marks-badge {
+      background: #991b1b;
+      color: #ffffff;
+      font-size: 7pt;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .q-stem {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3.5px solid #0f284e;
+      padding: 6px 9px;
+      border-radius: 3px;
+      margin-bottom: 7px;
+      line-height: 1.38;
+      break-inside: avoid;
+      break-after: avoid;
+    }
+    .ms-stimulus {
+      font-size: 7.7pt;
+      color: #334155;
+      margin: 0 0 7px 0;
+      padding: 4px 8px;
+      background: #f8fafc;
+      border: 1px dashed #94a3b8;
+      border-radius: 3px;
+    }
+    .ms-followup-stems {
+      border: 1px solid #64748b;
+      border-radius: 3px;
+      overflow: hidden;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      font-weight: 700;
+      color: #1e293b;
+      break-inside: avoid;
+    }
+    .ms-followup-stems div { padding: 3.5px 8px; border-bottom: 1px solid #cbd5e1; background: #f8fafc; }
+    .ms-followup-stems div:last-child { border-bottom: none; }
+    .ms-rubric-table, .ms-spag-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 0 5px 0;
+      font-size: 7.4pt;
+      line-height: 1.32;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-rubric-table th, .ms-spag-table th {
+      background: #0f284e;
+      color: #ffffff;
+      text-align: left;
+      padding: 4px 6px;
+      font-size: 7.1pt;
+      font-weight: 700;
+      border: 1px solid #0f284e;
+    }
+    .ms-rubric-table td, .ms-spag-table td {
+      padding: 4px 6px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+    .ms-lvl { font-weight: 800; white-space: nowrap; color: #0f172a; }
+    .ms-mks { font-weight: 700; text-align: center; white-space: nowrap; color: #0f284e; }
+    .ms-ceiling-note {
+      font-size: 7pt;
+      color: #475569;
+      margin: 0 0 7px 0;
+      line-height: 1.32;
+      font-style: italic;
+    }
+    .ms-indicative {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 10px;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      line-height: 1.35;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-box-label {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0f284e;
+      margin-bottom: 3px;
+    }
+    .ms-indicative ul { margin: 0; padding-left: 15px; }
+    .ms-indicative li { margin-bottom: 2px; }
+    .ms-indicative li:last-child { margin-bottom: 0; }
+    .ms-wagoll {
+      background: #fffdfb;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #991b1b;
+      border-radius: 3px;
+      padding: 8px 11px;
+      margin-bottom: 4px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-wagoll-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 3px;
+      margin-bottom: 5px;
+      gap: 8px;
+    }
+    .ms-wagoll-badge {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #991b1b;
+    }
+    .ms-wagoll-wc { font-size: 6.8pt; font-weight: 700; color: #64748b; white-space: nowrap; }
+    .ms-wagoll-prose {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 8.3pt;
+      line-height: 1.44;
+      color: #1e293b;
+    }
+    .ms-wagoll-prose p { margin: 0 0 6px 0; }
+    .ms-wagoll-prose p:last-child { margin-bottom: 0; }
+    .ms-option-block {
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px dashed #94a3b8;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-option-block:first-of-type { margin-top: 6px; }
+    .ms-option-head {
+      font-size: 8.1pt;
+      color: #0f284e;
+      margin: 0 0 5px 0;
+      line-height: 1.32;
+    }
+    .ms-footer {
+      border-top: 1px solid #cbd5e1;
+      padding-top: 6px;
+      margin-top: 10px;
+      font-size: 6.9pt;
+      color: #475569;
+      text-align: center;
+      line-height: 1.35;
+    }
+    @media print {
+      body { padding: 0; max-width: none; background: #ffffff; }
+      .no-print { display: none !important; }
+      .ms-sheet { border: none; border-radius: 0; padding: 0; }
+      .ms-section-break { page-break-before: auto; break-before: auto; }
+    }
+  </style>
 </head>
-<body>
- <div class="no-print" style="display: flex; justify-content: space-between; align-items: center;">
-    <a href="/#unit=usa&view=mock-exams" style="color: #0284c7; text-decoration: none; font-weight: bold;">← Back to Mock Exams Hub</a>
-    <button class="print-btn" onclick="window.print()">🖨️ Print Teacher Mark Scheme</button>
- </div>
+<body data-department-name="The History Department">
+  <div class="no-print">
+    <a href="/?unit=usa&amp;view=mock-exams">&larr; Back to Mock Exams Hub</a>
+    <button type="button" onclick="window.print()">Print / Save A4 PDF</button>
+  </div>
 
- <div class="banner">
-    <div style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em; color: #93c5fd; font-weight: 700;">The History Revision Hub &bull; GCSE History Mark Scheme</div>
-    <h1 style="margin: 6px 0 0 0; font-size: 1.6rem;">Hub Practice Paper 7</h1>
-    <div style="margin-top: 6px; font-size: 0.95rem; color: #cbd5e1;">Paper 3: Conflict at Home and Abroad: the USA, 1954–75 (1HI0/33)</div>
- </div>
+  <div class="ms-sheet">
+    <header class="ms-header">
+      <div>
+        <div class="ms-kicker"><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Pearson Edexcel GCSE (9–1) History (1HI0)</div>
+        <h1>Mock Paper 7: Montgomery Boycott &amp; Escalation in Vietnam — Teacher Mark Scheme</h1>
+        <div class="ms-sub">The USA, 1954–75: Conflict at Home and Abroad &bull; Boundary: 1954–75</div>
+      </div>
+      <div class="ms-code-box">
+        <div class="ms-code-val">1HI0/33</div>
+        <div class="ms-code-meta">52 Marks (48 Content + 4 SPaG)</div>
+        <div class="ms-code-meta">1 hour 30 minutes</div>
+      </div>
+    </header>
 
- <!-- Question 1 -->
- <div class="q-card">
-    <div class="q-title">Question 1: Inference from Source A (4 Marks)</div>
-    <div class="clue-box"><strong>Target:</strong> AO3 (4 marks). Award 1 mark for each valid inference, up to 2. Award 1 mark for each corresponding quote/detail, up to 2.</div>
-    <table class="ms-level-grid"><caption>Edexcel 1HI0 P3 &bull; Q1 Marking Grid &mdash; Source A Inference (AO3 &bull; 4 Marks)</caption><thead><tr><th>Award</th><th>Marks</th><th>Descriptor</th></tr></thead><tbody><tr><td class="lvl">Inference 1</td><td class="mks">1 + 1</td><td>1 mark for a valid deduction from Source A in own words + 1 mark for a matching quote or detail from Source A.</td></tr><tr><td class="lvl">Inference 2</td><td class="mks">1 + 1</td><td>1 mark for a second distinct deduction from Source A in own words + 1 mark for a matching quote or detail from Source A.</td></tr></tbody></table>
-    <div class="model-box"><strong>Sample Acceptable Inferences (communist supply lines along the Ho Chi Minh Trail in 1965):</strong>
-• <strong>Inference 1:</strong> The natural jungle terrain effectively hid communist troop movements and supplies from American air detection.
- - <em>Detail from source:</em> "Porters and supply convoys move under dense double-canopy jungle that completely conceals them from our reconnaissance aircraft."
+    <div class="ms-overview">
+      <strong>Examiner Marking Principles:</strong> Apply positive best-fit marking across Section A (16 marks) and Section B (36 marks, including 4 SPaG on Question 3d). Zero own knowledge is credited on Question 1; Question 3(b) assesses interpretations only; Question 3(d) evaluates Interpretation 2 using both interpretations, own knowledge within 1954–75, and how views are conveyed.
+    </div>
 
-• <strong>Inference 2:</strong> US air strikes were unable to stop the sharp increase in supplies moving into South Vietnam.
- - <em>Detail from source:</em> "The flow of communist troops and war supplies along the Ho Chi Minh Trail has escalated sharply... Despite thousands of air strikes, the supply route remains unbroken."</div>
- </div>
+    <section class="ms-section">
+    <div class="ms-section-bar">Section A: Modern Depth Study — The USA, 1954–75 (16 Marks)</div>
+    <div class="ms-sources-panel">
+      <div class="ms-panel-kicker">Sources &amp; Interpretations Reference</div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Source A <span class="ms-src-prov">&mdash; From an American military intelligence report on communist logistics in South Vietnam, 1965.</span></div>
+          
+          <div class="ms-src-text">&quot;The flow of communist troops and war supplies along the Ho Chi Minh Trail has escalated sharply over the past year. Porters and supply convoys move under dense double-canopy jungle that completely conceals them from our reconnaissance aircraft. They transport mortars, ammunition, and medical supplies using reinforced bicycles and pack animals, moving through Laos directly into South Vietnam. Despite thousands of air strikes, the supply route remains unbroken.&quot;</div>
+        </div>
+    </div>
+    <article class="ms-question ms-keep-together" data-q-id="1" data-rubric-key="edexcel_1hi0.p3_q1_inference_4m">
+      <div class="q-header">
+        <h2>Question 1 — Source A Inference</h2>
+        <span class="marks-badge">4 Marks &bull; AO3: 4 marks (2 × 2m, 0 SPaG)</span>
+      </div>
+      <div class="q-stem">Give two things you can infer from Source A about communist supply lines along the Ho Chi Minh Trail in 1965.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Source A Inference Marking Grid">
+        <thead><tr><th style="width:14%;">Element</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">No credit</td><td class="ms-mks">0</td><td>Copies or paraphrases the source without making an inference, or relies on outside knowledge.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Inference</td><td class="ms-mks">1 per</td><td>Valid deduction in the candidate's own words going beyond what is literally stated (up to 2 marks).</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Support</td><td class="ms-mks">1 per</td><td>Relevant short quotation or concrete detail from Source A supporting that inference (up to 2 marks).</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Award 1m for a valid inference in the pupil's own words + 1m for a supporting detail/quote from Source A (twice). Zero credit for own knowledge or provenance.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Valid inference: the trail relied on tough, low-tech transport hidden well enough to dodge American aircraft.</li>
+            <li>Support: porters and convoys carried supplies on reinforced bicycles and pack animals under dense double-canopy jungle.</li>
+            <li>Valid inference: heavy American bombing failed to break communist supply deliveries moving through neighbouring Laos.</li>
+            <li>Support: traffic escalated sharply over the past year, and despite thousands of air strikes the route remained unbroken.</li>
+            <li>Zero credit for outside knowledge about Operation Rolling Thunder, Cambodia, or Soviet aid.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_inference_4" data-marks="4" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 4/4 Marks</span>
+            <span class="ms-wagoll-wc">78 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Inference 1: Natural cover and simple transport helped communist forces stay invisible to US aircraft. Details in the source: Source A reports porters moved mortars, ammunition, and medical supplies on reinforced bicycles and pack animals beneath dense double-canopy jungle concealing them from reconnaissance aircraft.</p>
+            <p>Inference 2: American air power was failing to cut off enemy logistics moving through Laos. Details in the source: Source A notes supply flow escalated sharply and remained unbroken despite thousands of air strikes.</p>
+          </div>
+        </div>
+    </article>
 
- <!-- Question 2 -->
- <div class="q-card">
-    <div class="q-title">Question 2: Causal Explanation (12 Marks)</div>
-    <div class="clue-box"><strong>Target:</strong> AO1/AO2 (12 marks). 2024+ Rule: responses must address at least three discrete aspects of content to reach Level 4 (capped in Level 3 at 8/12 otherwise). Level 4 (10–12 marks): An analytical explanation showing a line of reasoning with clear links to the outcome, supported by accurate, detailed knowledge.</div>
-    <table class="ms-level-grid"><caption>Edexcel 1HI0 P3 &bull; Q2 Level Descriptor Grid &mdash; Explain Why (AO1/AO2 &bull; 12 Marks)</caption><thead><tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr></thead><tbody><tr><td class="lvl">Level 1</td><td class="mks">1&ndash;3</td><td>Simple or generalised comment on causation; limited knowledge without clear links to the outcome.</td></tr><tr><td class="lvl">Level 2</td><td class="mks">4&ndash;6</td><td>Describes relevant reasons with accurate detail, but causal explanation remains implicit or narrative.</td></tr><tr><td class="lvl">Level 3</td><td class="mks">7&ndash;9</td><td>Explains causes clearly with accurate and relevant knowledge. <em>Note (2024+): Responses addressing only two aspects of content are capped at 8/12.</em></td></tr><tr><td class="lvl">Level 4</td><td class="mks">10&ndash;12</td><td>Analytical explanation with a consistent line of reasoning across at least three discrete aspects, backed by precise, wide-ranging knowledge.</td></tr></tbody></table>
-    <div class="model-box">“One reason why the Montgomery Bus Boycott of 1955–56 was successful was the outstanding local organisation by the Montgomery Improvement Association, the MIA.” Instead of using buses, the MIA organised a complex and highly effective <strong>carpool system</strong> involving over 300 vehicles, alongside reduced-fare taxi rides from Black drivers, to ensure that Black workers could still travel to their jobs. This was kickstarted by <strong>Jo Ann Robinson</strong> distributing 35,000 leaflets. <em>Therefore, the boycott was successful because this logistical network allowed the Black community to sustain the boycott for <strong>381 days</strong> without being starved into submission by the city's authorities.</em>
+    <article class="ms-question" data-q-id="2" data-rubric-key="edexcel_1hi0.p3_q2_explain_12m">
+      <div class="q-header">
+        <h2>Question 2 — Causation (“Explain why...”)</h2>
+        <span class="marks-badge">12 Marks &bull; AO1: 6 marks • AO2: 6 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Explain why the Montgomery Bus Boycott (1955–56) was successful.</div>
+      <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> Montgomery Improvement Association (MIA) &bull; US Supreme Court <em>(plus information of your own)</em></div>
+      
+      <table class="ms-rubric-table" aria-label="Explain Why (Modern Depth Study) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–3</td><td>Simple or generalised comment on causation; limited, unspecific historical knowledge.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">4–6</td><td>Identifies and describes relevant reasons using accurate detail, but analytical links remain implicit.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">7–9</td><td>Explains causes clearly using accurate, relevant knowledge. Note: fewer than three aspects of content caps responses at 8/12.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">10–12</td><td>Analytical explanation with a consistent line of reasoning across at least three distinct aspects, supported by precise, wide-ranging knowledge.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Three-aspect ceiling: fewer than three distinct aspects caps responses at Level 3 (max 8/12). Note (Summer 2025+): live Paper 3 offers Q2(a) OR Q2(b) — candidates answer ONE.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Montgomery Improvement Association led by Martin Luther King Jr. organised discipline, morale, and church mass meetings.</li>
+            <li>Alternative carpool network, shared taxis, and walking kept boycott running smoothly for 381 days without collapsing.</li>
+            <li>Economic pressure hurt Montgomery City Lines heavily because Black riders supplied roughly two-thirds of bus fares.</li>
+            <li>Boycotters remained strictly peaceful even after King’s home was bombed, winning national media sympathy.</li>
+            <li>Third aspect: NAACP legal challenge Browder v. Gayle reached the US Supreme Court in November 1956.</li>
+            <li>Court ruling forced permanent desegregation beyond what economic pressure achieved alone.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_12m_explain" data-marks="12" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 12/12 Marks</span>
+            <span class="ms-wagoll-wc">256 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One reason the Montgomery Bus Boycott succeeded was strong organisation by the Montgomery Improvement Association. Formed immediately after Rosa Parks’ arrest on 1 December 1955, the MIA chose Martin Luther King Jr. as president and coordinated hundreds of volunteer drivers into a reliable carpool network, backed by church donations, shared black-owned taxis, and regular evening mass meetings. Sustaining strict discipline for 381 days kept morale high despite arrests, fines, and constant threats, proving ordinary Black residents could replace city buses calmly and reliably without giving in to pressure from local white segregationists.</p>
+            <p>A second reason was the severe financial damage inflicted on the bus company and downtown white merchants. Black citizens made up roughly sixty-five per cent of Montgomery bus passengers, so empty seats quickly pushed Montgomery City Lines near bankruptcy while city-centre shops lost vital weekly trade. Even when city officials harassed carpool drivers with insurance cancellations and Klansmen bombed King’s home, peaceful dignity won sympathetic coverage across Northern newspapers, keeping steady pressure on local authorities and business owners to compromise.</p>
+            <p>A third reason was decisive legal victory at the US Supreme Court. Knowing city leaders refused voluntary desegregation, NAACP lawyers backed a federal court challenge rather than relying on economic leverage alone. In November 1956, the Supreme Court upheld an earlier federal ruling in Browder v. Gayle, declaring Alabama’s bus segregation laws unconstitutional. That final verdict legally ended the deadlock, forcing Montgomery’s buses to integrate lawfully on 21 December 1956, giving the boycott a permanent constitutional triumph that inspired later campaigns across the South.</p>
+          </div>
+        </div>
+    </article>
+  </section>
 
-“Another reason why it was successful was the severe economic pressure the boycott placed on local authorities and businesses.” Because Black Americans made up roughly <strong>70%</strong> of bus riders in Montgomery, their year-long refusal to pay fares threatened the local bus company with bankruptcy and damaged downtown merchants. This solidarity was solidified by the respect for <strong>Rosa Parks</strong>, whose arrest united the community. <em>Therefore, this led to success because the city authorities simply could not afford to maintain segregation if it meant the total financial ruin of their transport system.</em>
+  <section class="ms-section ms-section-break">
+    <div class="ms-section-bar">Section B: Sources &amp; Interpretations — Escalation of US Involvement in Vietnam (36 Marks incl. 4 SPaG)</div>
+    <div class="ms-sources-panel">
+      <div class="ms-panel-kicker">Sources &amp; Interpretations Reference</div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Source B <span class="ms-src-prov">&mdash; From a declassified US National Security memo from 1961 detailing assistance to the government of South Vietnam.</span></div>
+          
+          <div class="ms-src-text">President Kennedy has approved measures to assist President Diem, including: 1. Provision of transport helicopters and air support to South Vietnamese forces. 2. Dispatch of US personnel for aerial reconnaissance. 3. Expanded training programs and equipment delivery. 4. Increased economic assistance. 5. Deployment of military and administrative advisers.</div>
+        </div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Source C <span class="ms-src-prov">&mdash; From President Lyndon B. Johnson's televised address to the nation, July 1965.</span></div>
+          
+          <div class="ms-src-text">I have consulted with General Westmoreland regarding our forces in Vietnam. Today, I ordered additional units to deploy, which will raise our active strength from 74,000 to 125,000 troops. Further forces will be dispatched as required. This expansion will necessitate an increase in monthly draft calls to sustain our military commitments.</div>
+        </div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Interpretation 1 <span class="ms-src-prov">&mdash; From a modern historical study.</span></div>
+          
+          <div class="ms-src-text">The decisions made by the Kennedy administration in 1961 marked a key phase in the escalation of US involvement. The deployment of advisers grew from several hundred to over nine thousand by 1962, alongside a major expansion of military aid. Kennedy also authorized tactical operations involving defoliants, establishing a pattern of direct military support.</div>
+        </div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Interpretation 2 <span class="ms-src-prov">&mdash; From a different historical perspective.</span></div>
+          
+          <div class="ms-src-text">President Johnson was primarily responsible for converting the advisory mission into an active combat war. Following the Gulf of Tonkin incident, he initiated air strikes against North Vietnam and approved plans for a sustained bombing campaign. His deployment of two combat divisions in early 1965 initiated the direct involvement of US ground forces in active fighting.</div>
+        </div>
+    </div>
+    <article class="ms-question" data-q-id="3a" data-rubric-key="edexcel_1hi0.p3_q3a_utility_8m">
+      <div class="q-header">
+        <h2>Question 3(a) — Source Utility (Sources B &amp; C)</h2>
+        <span class="marks-badge">8 Marks &bull; AO3: 8 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">How useful are Sources B and C for an enquiry into Escalation of US involvement in the conflict in Vietnam in the 1960s? Explain your answer, using Sources B and C and your knowledge of the historical context.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Source Utility (Sources B &amp; C) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple judgement on usefulness based on undeveloped content comments or generic provenance labels, with minimal contextual link.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–5</td><td>Judgement supported by valid comments on content and/or provenance plus accurate contextual knowledge; may be uneven across Sources B and C.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 3</td><td class="ms-mks">6–8</td><td>Developed judgement on usefulness for BOTH Sources B and C, integrating specific content, active provenance evaluation tied to the enquiry, and precise contextual knowledge.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Best-fit across Content, specific Provenance (Nature, Origin, or Purpose affecting value for the enquiry), and qualitative Own Knowledge. Do NOT compare the two sources or write an overall conclusion.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Source B content: 1961 memo lists JFK approving helicopters, reconnaissance personnel, training, economic aid, and advisers.</li>
+            <li>Source B provenance/context: declassified US National Security memo gives authentic policy detail matching Kennedy’s rise from ~900 to 16,300 advisers.</li>
+            <li>Source C content: LBJ July 1965 address raises troops from 74,000 to 125,000 and warns monthly draft calls must rise.</li>
+            <li>Source C context: reflects shift to active ground war after Gulf of Tonkin 1964, Marines at Da Nang, and rising combat deployments.</li>
+            <li>Source C provenance limit: televised speech aims to justify war calmly to voters, avoiding discussion of private doubts or bombing scale.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_utility_8" data-marks="8" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 8/8 Marks</span>
+            <span class="ms-wagoll-wc">214 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Source B is very useful for showing how deeply President Kennedy expanded US support before combat troops landed. The 1961 memo lists transport helicopters, aerial reconnaissance personnel, equipment deliveries, economic aid, and military advisers, proving American involvement moved well beyond minor diplomatic backing. Because it is a declassified US National Security memorandum drafted inside government rather than a speech for voters, it accurately records real operational decisions without public propaganda polish or reassurance aimed at voters. Own historical knowledge backs it closely: under Kennedy, advisers jumped from under a thousand in 1961 to roughly eleven thousand in 1962 and over sixteen thousand by November 1963.</p>
+            <p>Source C is very useful for showing the decisive leap into full-scale ground war under President Johnson in 1965. Telling Americans he is lifting troop strength from 74,000 to 125,000 with higher monthly draft calls, Johnson openly commits US combat units after consulting General Westmoreland. Contextual knowledge confirms this followed the August 1964 Gulf of Tonkin Resolution and the first Marines arriving at Da Nang in March 1965, launching rapid escalation toward half a million soldiers by 1968. As a televised national address, however, Source C deliberately uses calm, reassuring wording to steady public nerves, concealing deep White House worries about soaring war costs and fragile South Vietnamese leadership.</p>
+          </div>
+        </div>
+    </article>
 
-“A final reason for its success was the parallel legal strategy that reached the highest courts.” While the boycott applied economic pressure on the streets, the <strong>NAACP</strong> successfully took the case to the federal courts. In 1956, the US Supreme Court upheld the ruling in <strong>Browder v. Gayle</strong>, definitively declaring that segregation on Montgomery buses was unconstitutional based on the precedent set by the <strong>Brown v. Topeka</strong> case. <em>Therefore, the boycott ultimately succeeded because the Supreme Court forced the state of Alabama to legally change its discriminatory laws, overriding local resistance.</em>
+    <article class="ms-question ms-keep-together" data-q-id="3b" data-rubric-key="edexcel_1hi0.p3_q3b_interp_diff_4m">
+      <div class="q-header">
+        <h2>Question 3(b) — Main Difference Between Interpretations</h2>
+        <span class="marks-badge">4 Marks &bull; AO4: 4 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">They give different views about Escalation of US involvement in the conflict in Vietnam in the 1960s. What is the main difference between the views? Explain your answer, using details and information from both interpretations.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Main Difference Between Interpretations Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Identifies a vague or surface difference (or quotes contrasting snippets without defining the overall difference of view).</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Clearly defines the main overarching difference of view or emphasis, supported with brief targeted details or quotes from BOTH interpretations.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Refer strictly to Interpretations 1 and 2 (not Sources B/C). Zero marks for provenance or own knowledge.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Core difference: which president bears main responsibility for escalating America’s role in Vietnam.</li>
+            <li>Interpretation 1 blames Kennedy’s 1961 decisions expanding advisers to over nine thousand, aid, and defoliants.</li>
+            <li>Interpretation 2 blames Johnson for “converting the advisory mission into an active combat war” via bombing and combat divisions.</li>
+            <li>Zero credit on Q3b for naming Sources B or C, provenance, or extra Gulf of Tonkin statistics.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_interp_diff_4" data-marks="4" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 4/4 Marks</span>
+            <span class="ms-wagoll-wc">74 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>The main difference is whether President Kennedy or President Johnson drove the crucial escalation of US involvement. Interpretation 1 highlights Kennedy’s 1961 decisions as a key phase, pointing to advisers passing nine thousand, expanded military aid, and defoliants creating direct military support. By contrast, Interpretation 2 holds Johnson primarily responsible for “converting the advisory mission into an active combat war” through air strikes, sustained bombing, and sending combat divisions into direct fighting in 1965.</p>
+          </div>
+        </div>
+    </article>
 
-In conclusion, the boycott was successful because the sheer economic endurance and organisation of the grassroots movement gave civil rights lawyers the time and leverage needed to win the ultimate legal victory in the Supreme Court.</div>
- </div>
+    <article class="ms-question ms-keep-together" data-q-id="3c" data-rubric-key="edexcel_1hi0.p3_q3c_interp_why_4m">
+      <div class="q-header">
+        <h2>Question 3(c) — Why Interpretations Differ</h2>
+        <span class="marks-badge">4 Marks &bull; AO4: 4 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Suggest one reason why Interpretations 1 and 2 give different views about Escalation of US involvement in the conflict in Vietnam in the 1960s. You may use Sources B and C to help explain your answer.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Why Interpretations Differ Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple matching assertion (such as &quot;Interp 1 used Source B&quot;), repeats Q3(b), or guesses generic author bias/date.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Explains why historians reached different views by explicitly linking specific details from Sources B and C (or differing focus) to the arguments in BOTH interpretations.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Best route for 4/4: link concrete details from Sources B and C directly to the contrasting claims in Interpretations 1 and 2. Generic author bias/nationality claims are capped at Level 1.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Historians reached different judgements by concentrating on sources from different presidencies and years.</li>
+            <li>Interpretation 1 mirrors Source B, the 1961 National Security memo approving helicopters, aid, and advisers under Kennedy.</li>
+            <li>Interpretation 2 mirrors Source C, Johnson’s July 1965 speech expanding active troops to 125,000 and raising draft calls.</li>
+            <li>Both sources document genuine stages of escalation, 1961 advisory buildup versus 1965 combat deployment.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_interp_why_4" data-marks="4" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 4/4 Marks</span>
+            <span class="ms-wagoll-wc">83 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One reason Interpretations 1 and 2 differ is that each historian relied on official evidence from a different stage of escalation. Interpretation 1 reflects Source B, the 1961 National Security memo showing Kennedy approving helicopters, training, aid, and advisers, leading to the view that Kennedy began the key phase of escalation. Interpretation 2 instead matches Source C, Johnson’s July 1965 speech boosting troops from 74,000 to 125,000 with higher draft calls, supporting the claim that Johnson turned an advisory role into active combat.</p>
+          </div>
+        </div>
+    </article>
 
- <!-- Question 3(a) -->
- <div class="q-card">
-    <div class="q-title">Question 3(a): Source Utility (8 Marks)</div>
-    <div class="clue-box"><strong>Target:</strong> AO3 (8 marks). Assess content utility, verify with contextual knowledge, and evaluate provenance reliability and limitations for BOTH sources.</div>
-    <table class="ms-level-grid"><caption>Edexcel 1HI0 P3 &bull; Q3a Level Descriptor Grid &mdash; Source Utility (AO3 &bull; 8 Marks)</caption><thead><tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr></thead><tbody><tr><td class="lvl">Level 1</td><td class="mks">1&ndash;2</td><td>Simple judgement on utility based on undeveloped comment on content or provenance, or paraphrasing with limited context.</td></tr><tr><td class="lvl">Level 2</td><td class="mks">3&ndash;5</td><td>Judgement on utility given using valid comments on source content and/or provenance, supported by accurate contextual knowledge.</td></tr><tr><td class="lvl">Level 3</td><td class="mks">6&ndash;8</td><td>Developed judgement on utility for BOTH Sources B and C, integrating specific content, reliable provenance evaluation and precise historical context.</td></tr></tbody></table>
-    <div class="model-box"><span style="color: blue;"> Source B is highly useful for showing the early stages of US escalation in Vietnam under President Kennedy through military and economic advising. The document details that the USA authorized transport helicopters and air support, dispatch of US personnel for aerial reconnaissance, training programs, and military and administrative advisers. </span> <span style="color: green;"> This content is highly useful because it aligns with my knowledge that Kennedy increased the number of US military advisers from around 800 in 1961 to over 16,000 by 1963, and supplied helicopters to transport South Vietnamese troops, demonstrating a clear step towards direct involvement. </span> <span style="color: purple;"> The provenance of a declassified memo from 1961 makes it extremely useful because it represents the actual, confidential policy decisions of the Kennedy administration at the beginning of the decade, revealing their hidden plans to shore up South Vietnam without the filter of public diplomacy. </span>
+    <article class="ms-question" data-q-id="3d" data-rubric-key="edexcel_1hi0.p3_q3d_interp_verdict_16m_spag">
+      <div class="q-header">
+        <h2>Question 3(d) — Evaluative Judgement (Interpretation 2)</h2>
+        <span class="marks-badge">16 Marks + 4 SPaG &bull; AO4: 16 marks • +4 SPaG</span>
+      </div>
+      <div class="q-stem">How far do you agree with Interpretation 2 about Escalation of US involvement in the conflict in Vietnam in the 1960s? Explain your answer, using both interpretations and your knowledge of the historical context.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Evaluate Interpretations (+4 SPaG) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–4</td><td>Simple agreement or disagreement with little supporting detail or surface paraphrase only.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">5–8</td><td>Evaluates mainly one interpretation or uses limited contextual knowledge to support assertions.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">9–12</td><td>Evaluates BOTH interpretations using accurate contextual knowledge and reaches a reasoned judgement, though comment on how views are conveyed may be thin or missing.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">13–16</td><td>Sustained, criteria-led judgement weighing BOTH interpretations with rich own knowledge and explicit explanation of HOW each historian conveys their view (tone, language, or emphasis).</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Level 4 requires evaluating BOTH interpretations with precise own knowledge AND indicating HOW each author conveys their view (tone, language, emphasis, or selection of details). Do NOT critique Sources B &amp; C provenance.</div>
+      <table class="ms-spag-table" aria-label="SPaG Performance Grid (0–4 Marks)">
+        <thead><tr><th style="width:12%;text-align:center;">SPaG</th><th>SPaG Performance Grid (0–4 Marks)</th></tr></thead>
+        <tbody>
+          <tr style="background:#ffffff;"><td class="ms-mks" style="width:12%;">0</td><td>No rewardable material, or response does not meet the threshold criteria for SPaG.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-mks" style="width:12%;">1</td><td>Threshold performance: spelling and punctuation are reasonably accurate and meaning is generally clear, though specialist terms are limited.</td></tr>
+          <tr style="background:#ffffff;"><td class="ms-mks" style="width:12%;">2–3</td><td>Intermediate performance: spelling and punctuation show considerable accuracy, meaning is consistently clear, and a sound range of historical terms is used.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-mks" style="width:12%;">4</td><td>High performance: spelling and punctuation are consistently accurate with effective control of grammar, using a wide range of specialist historical terms naturally.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Interpretation 2 conveys sharp transformation via phrasing: “primarily responsible” and “converting the advisory mission”.</li>
+            <li>Evidence for Interp 2: Gulf of Tonkin Resolution Aug 1964, Rolling Thunder, Da Nang Marines March 1965, 536,000 troops by 1968.</li>
+            <li>Interpretation 1 conveys earlier commitment via phrasing: “key phase” and “pattern of direct military support”.</li>
+            <li>Evidence for Interp 1: Kennedy advisers rising to 16,300, Strategic Hamlets, Agent Orange Ranch Hand, Diem coup Nov 1963.</li>
+            <li>Verdict: Kennedy laid deep traps and commitments, yet Johnson crossed the decisive threshold into full American ground war.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_interp_verdict_16" data-marks="16" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 16/16 (+4 SPaG) Marks</span>
+            <span class="ms-wagoll-wc">354 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>I largely agree with Interpretation 2 that President Johnson made the decisive step turning Vietnam into a full American war, although Interpretation 1 rightly shows that President Kennedy had already tied American prestige deeply to South Vietnam.</p>
+            <p>Supporting Interpretation 2, strong wording such as “primarily responsible” and “converting the advisory mission into an active combat war” captures the massive scale shift between 1964 and 1965. Accurate evidence confirms this clearly. Using the contested August 1964 Gulf of Tonkin incident, Johnson secured the Gulf of Tonkin Resolution from Congress, giving him sweeping power to escalate without declaring war. By March 1965, Operation Rolling Thunder began sustained bombing of North Vietnam and US Marines waded ashore at Da Nang to guard airbases, soon switching to offensive search-and-destroy missions. Troop numbers exploded from roughly twenty-three thousand at the end of 1964 to over half a million by 1968, accompanied by rising draft calls and heavy combat deaths. That transition transformed Vietnam from limited assistance into a major American conflict.</p>
+            <p>Even so, Interpretation 1 raises a fair qualification by describing 1961 as a “key phase” establishing a “pattern of direct military support”. Before his assassination in November 1963, Kennedy steadily raised adviser numbers from around nine hundred to over sixteen thousand, dispatched American helicopter pilots into combat zones, approved the Strategic Hamlet Program, and authorised Operation Ranch Hand defoliants. Crucially, US tolerance of the November 1963 coup that killed President Diem left Washington deeply responsible for a weak string of unstable, coup-prone Saigon military regimes throughout the mid-1960s. Johnson inherited commitments, advisers, and Cold War credibility pressures that made walking away far harder than starting afresh.</p>
+            <p>Overall, judged by sheer troops, bombing scale, rising casualties, and changing military purpose, Interpretation 2 holds the stronger case. Kennedy dug America much deeper into South Vietnam’s survival and weakened later room to manoeuvre, yet he stopped short of sending draftee combat divisions into open battle; it was President Johnson who crossed the decisive line into full-scale American ground warfare in 1965, committing draftees, sustained heavy bombing, and American prestige on a scale that shaped the next decade of conflict and protest.</p>
+          </div>
+        </div>
+    </article>
+  </section>
 
-<span style="color: blue;"> Source C is highly useful for showing the dramatic transition to large-scale combat operations and the mobilization of the US population under President Johnson. Johnson announces that he has ordered additional units to deploy, raising strength to 125,000 troops, plans to send additional forces as requested by General Westmoreland, and will increase the military draft to support this. </span> <span style="color: green;"> This content's utility is supported by my knowledge that in July 1965, Johnson made the pivotal decision to commit US ground forces to active combat, causing US troop levels to surpass 184,000 by the end of 1965 and peaking at over 536,000 by 1968, backed by draft call-ups. </span> <span style="color: purple;"> The provenance of a public television broadcast to the American people in July 1965 makes the source highly useful for understanding how the president publicly justified this massive expansion of the war, framing it as a necessary response to keep our commitments, though it is limited because it downplays the expected casualties and financial costs of the conflict. </span></div>
- </div>
-
- <!-- Question 3(b) -->
- <div class="q-card">
-    <div class="q-title">Question 3(b): Difference Between Interpretations (4 Marks)</div>
-    <div class="clue-box"><strong>Target:</strong> AO4 (4 marks). Identify the main difference of view, supported by details from both interpretations.</div>
-    <table class="ms-level-grid"><caption>Edexcel 1HI0 P3 &bull; Q3b Level Descriptor Grid &mdash; How Interpretations Differ (AO4 &bull; 4 Marks)</caption><thead><tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr></thead><tbody><tr><td class="lvl">Level 1</td><td class="mks">1&ndash;2</td><td>Simple or generalised statement of difference, or quotes surface details without defining the overall difference of view.</td></tr><tr><td class="lvl">Level 2</td><td class="mks">3&ndash;4</td><td>Clearly identifies the main difference of view or emphasis between Interpretations 1 and 2, supported by brief details from BOTH.</td></tr></tbody></table>
-    <div class="model-box">The main difference is that Interpretation 1 argues that Kennedy's decisions in 1961 were a <strong>"key phase in the escalation"</strong> of US involvement. In contrast, Interpretation 2 argues that President Johnson was <strong>"primarily responsible for converting"</strong> the conflict into an active combat war.</div>
- </div>
-
- <!-- Question 3(c) -->
- <div class="q-card">
-    <div class="q-title">Question 3(c): Reason for Difference in Interpretations (4 Marks)</div>
-    <div class="clue-box"><strong>Target:</strong> AO4 (4 marks). Explain how the historians may have relied on different sources to reach their views.</div>
-    <table class="ms-level-grid"><caption>Edexcel 1HI0 P3 &bull; Q3c Level Descriptor Grid &mdash; Why Interpretations Differ (AO4 &bull; 4 Marks)</caption><thead><tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr></thead><tbody><tr><td class="lvl">Level 1</td><td class="mks">1&ndash;2</td><td>States that historians used different sources or gives a generic comment on author bias/date without linking specific details.</td></tr><tr><td class="lvl">Level 2</td><td class="mks">3&ndash;4</td><td>Clearly explains why historians reached different views by pairing specific details from Sources B and C with matching claims in Interpretations 1 and 2.</td></tr></tbody></table>
-    <div class="model-box">The interpretations differ because the historians have given weight to different sources. Interpretation 1 is supported by Source B, which lists early aid and "military and administrative advisers", leading to the view that Kennedy's 1961 decisions were a <strong>"key phase in the escalation"</strong>. Conversely, Interpretation 2 is supported by Source C, which ordered troop deployments raising strength to "125,000 troops", leading to the view that Johnson was <strong>"primarily responsible for converting"</strong> the war into an active combat war.</div>
- </div>
-
- <!-- Question 3(d) -->
- <div class="q-card">
-    <div class="q-title">Question 3(d): Evaluation of Interpretation (16 Marks + 4 SPaG)</div>
-    <div class="clue-box"><strong>Target:</strong> AO4 (16 marks) + SPaG (4 marks). Level 4 (13–16 marks): Balanced discussion analyzing both interpretations with sustained contextual knowledge, leading to a justified judgment.</div>
-    <table class="ms-level-grid"><caption>Edexcel 1HI0 P3 &bull; Q3d Level Descriptor Grid &mdash; Evaluate Interpretation (AO4 &bull; 16 + 4 SPaG Marks)</caption><thead><tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr></thead><tbody><tr><td class="lvl">Level 1</td><td class="mks">1&ndash;4</td><td>Simple or generalised answer agreeing/disagreeing with limited knowledge and undeveloped reference to interpretations.</td></tr><tr><td class="lvl">Level 2</td><td class="mks">5&ndash;8</td><td>Explains agreement/disagreement using accurate knowledge or details from interpretations, with limited balance or criteria.</td></tr><tr><td class="lvl">Level 3</td><td class="mks">9&ndash;12</td><td>Explains both interpretations using precise contextual knowledge and reaches a reasoned judgement, though balance or criteria may be uneven.</td></tr><tr><td class="lvl">Level 4</td><td class="mks">13&ndash;16</td><td>Sustained, balanced evaluation of BOTH interpretations supported by precise, wide-ranging contextual knowledge and explicit criteria, leading to a justified overall judgement.</td></tr><tr><td class="lvl">SPaG</td><td class="mks">0&ndash;4</td><td><strong>0:</strong> Threshold not met. <strong>1:</strong> Reasonable accuracy, limited specialist terms. <strong>2&ndash;3:</strong> Considerable accuracy, sound range of historical terms. <strong>4:</strong> Consistent accuracy, wide range of specialist terms used effectively.</td></tr></tbody></table>
-    <div class="model-box">I agree to a large extent with Interpretation 2 that President Johnson was the president most responsible for the combat escalation of the war. After the <strong>1964</strong> <strong>Gulf of Tonkin incident</strong>, Johnson secured the Gulf of Tonkin Resolution, which gave him a blank check to wage war. As broadcast in Source C, Johnson ordered additional units to Vietnam, raising fighting strength to <strong>125,000</strong> troops, and increased the number of men called up by the <strong>draft system</strong>. This transformed Vietnam from an advisory mission into an active combat war, supporting Interpretation 2's view that Johnson was <strong>"primarily responsible for converting"</strong> the conflict into an <strong>"active combat war"</strong>.
-
-However, Interpretation 1 is also valid in identifying Kennedy's administration as the initial, critical turning point. As detailed in the declassified memo in Source B, Kennedy approved <strong>transport helicopters</strong>, reconnaissance, and <strong>military and administrative advisers</strong>. Under Kennedy, advisers rose from under 1,000 to over <strong>16,000</strong> by 1963, and he approved the use of chemical defoliants like <strong>Agent Orange</strong>. This supports Interpretation 1's argument that Kennedy's 1961 decisions were a <strong>"key phase in the escalation"</strong> that <strong>"marked a key phase"</strong> in expanding the US role.
-
-<em>Overall, while Kennedy made the crucial decisions that committed the US militarily — as Interpretation 1 argues, it was Johnson who took the decisive step of initiating a direct, large-scale American ground war — as Interpretation 2 argues. Until Johnson deployed combat troops and began bombing North Vietnam, the US role was theoretically advisory. Therefore, Interpretation 2 is the stronger explanation because Johnson's policies fundamentally changed the nature of the conflict into an American war.</em></div>
- </div>
-
- <div style="margin-top: 20px; padding-top: 10px; border-top: 1.5px solid #cbd5e1; text-align: center; font-size: 8pt; color: #475569; line-height: 1.4;">
-    <strong>The History Revision Hub</strong> &bull; Independent Practice Material (for Pearson Edexcel GCSE History (1HI0)) &bull; Not affiliated with or endorsed by Pearson Education Ltd.
- </div>
+    <footer class="ms-footer">
+      HistoryStep • Independent Practice Resource (aligned to Pearson Edexcel GCSE History 1HI0) • Not affiliated with or endorsed by Pearson Education Ltd.
+    </footer>
+  </div>
 </body>
 </html>

@@ -1,104 +1,577 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Teacher Mark Scheme: Hub Summative Mock Paper A — The American West | The History Revision Hub</title>
+  <meta name="hs-ms-schema" content="canonical-v1">
+  <meta name="hs-ms-board" content="edexcel_1hi0">
+  <meta name="hs-ms-unit" content="american_west">
+  <meta name="hs-ms-total-marks" content="32">
+  <meta name="hs-ms-spag-marks" content="0">
+  <title>Hub Summative Mock Paper A: Donner Party, Railroads &amp; Destruction of the Buffalo — Teacher Mark Scheme | HistoryStep</title>
   <style>
-    * { box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; }
-    body { margin: 0 auto; padding: 24px; background: #f8fafc; color: #0f172a; max-width: 920px; }
-    .banner { background: linear-gradient(135deg, #78350f 0%, #92400e 100%); color: white; padding: 22px 24px; border-radius: 10px; margin-bottom: 22px; }
-    .q-card { background: white; border: 1.5px solid #cbd5e1; border-radius: 8px; padding: 20px; margin-bottom: 20px; box-shadow: 0 2px 6px rgba(0,0,0,0.04); }
-    .q-title { font-weight: 800; font-size: 1.1rem; color: #78350f; margin-bottom: 8px; }
-    .clue-box { background: #fffbeb; border-left: 4px solid #d97706; padding: 10px 14px; border-radius: 4px; font-size: 0.88rem; margin-bottom: 12px; }
-    .radar-tag { display: inline-block; background: #fef3c7; color: #92400e; border: 1px solid #fde68a; padding: 3px 8px; border-radius: 4px; font-size: 0.76rem; font-weight: 700; margin-bottom: 8px; }
-    .model-box { background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 6px; font-size: 0.92rem; line-height: 1.62; }
-    .level-table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 0.84rem; }
-    .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 7px 10px; text-align: left; }
-    .level-table th { background: #f1f5f9; color: #1e293b; font-weight: 700; }
-    .print-btn { background: #78350f; color: white; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-weight: 600; }
-    @media print { .no-print { display: none !important; } body { padding: 10mm; background: white; max-width: none; } .q-card { box-shadow: none; border: 1px solid #cbd5e1; page-break-inside: avoid; } }
+    *, *::before, *::after { box-sizing: border-box; }
+    @page { size: A4 portrait; margin: 11mm 12mm 13mm 12mm; }
+    body {
+      margin: 0 auto;
+      padding: 16px;
+      max-width: 210mm;
+      font-family: 'Inter', -apple-system, 'Segoe UI', Arial, sans-serif;
+      font-size: 8.6pt;
+      line-height: 1.42;
+      color: #0f172a;
+      background: #f1f5f9;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+    .no-print {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 10px;
+    }
+    .no-print a { color: #0f284e; text-decoration: none; font-weight: 700; font-size: 8.8pt; }
+    .no-print button {
+      background: #0f284e;
+      color: #ffffff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 8.4pt;
+      cursor: pointer;
+    }
+    .ms-sheet {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 16px 18px;
+    }
+    .ms-header {
+      background: #0f284e;
+      color: #ffffff;
+      border-radius: 5px;
+      padding: 13px 16px;
+      margin-bottom: 10px;
+      border-bottom: 4px solid #991b1b;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .ms-kicker {
+      font-size: 7pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #e2e8f0;
+      margin-bottom: 3px;
+    }
+    .ms-header h1 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 13.8pt;
+      font-weight: 700;
+      line-height: 1.22;
+      margin: 0 0 4px 0;
+      color: #ffffff;
+    }
+    .ms-sub { font-size: 8pt; color: #f1f5f9; }
+    .ms-code-box {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 4px;
+      padding: 6px 10px;
+      text-align: right;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ms-code-val { font-size: 11.5pt; font-weight: 900; line-height: 1.15; }
+    .ms-code-meta { font-size: 7.4pt; color: #f1f5f9; margin-top: 2px; font-weight: 600; }
+    .ms-overview {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #0f284e;
+      border-radius: 4px;
+      padding: 7px 11px;
+      font-size: 7.7pt;
+      color: #334155;
+      margin-bottom: 12px;
+      line-height: 1.38;
+    }
+    .ms-section-bar {
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 8.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 6px 11px;
+      border-radius: 4px;
+      margin: 12px 0 9px 0;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .ms-section-break { margin-top: 14px; }
+    .ms-sources-panel {
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      border-radius: 4px;
+      padding: 8px 11px;
+      margin-bottom: 11px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-panel-kicker {
+      font-size: 7.1pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0f284e;
+      margin-bottom: 6px;
+    }
+    .ms-src-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 9px;
+      margin-bottom: 6px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-src-card:last-child { margin-bottom: 0; }
+    .ms-src-label { font-size: 7.6pt; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
+    .ms-src-prov { font-weight: 500; color: #475569; font-style: italic; }
+    .ms-src-img-wrap { margin: 4px 0; text-align: center; }
+    .ms-src-img-wrap img { max-width: 100%; max-height: 145px; object-fit: contain; border: 1px solid #cbd5e1; border-radius: 2px; }
+    .ms-src-text { font-family: 'Lora', Georgia, 'Times New Roman', serif; font-size: 7.8pt; line-height: 1.4; color: #1e293b; }
+    .ms-question {
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      background: #ffffff;
+    }
+    .ms-keep-together { break-inside: avoid; page-break-inside: avoid; }
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 2px solid #0f284e;
+      padding-bottom: 4px;
+      margin-bottom: 7px;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .q-header h2 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 10.6pt;
+      font-weight: 700;
+      color: #0f284e;
+      margin: 0;
+    }
+    .marks-badge {
+      background: #991b1b;
+      color: #ffffff;
+      font-size: 7pt;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .q-stem {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3.5px solid #0f284e;
+      padding: 6px 9px;
+      border-radius: 3px;
+      margin-bottom: 7px;
+      line-height: 1.38;
+      break-inside: avoid;
+      break-after: avoid;
+    }
+    .ms-stimulus {
+      font-size: 7.7pt;
+      color: #334155;
+      margin: 0 0 7px 0;
+      padding: 4px 8px;
+      background: #f8fafc;
+      border: 1px dashed #94a3b8;
+      border-radius: 3px;
+    }
+    .ms-followup-stems {
+      border: 1px solid #64748b;
+      border-radius: 3px;
+      overflow: hidden;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      font-weight: 700;
+      color: #1e293b;
+      break-inside: avoid;
+    }
+    .ms-followup-stems div { padding: 3.5px 8px; border-bottom: 1px solid #cbd5e1; background: #f8fafc; }
+    .ms-followup-stems div:last-child { border-bottom: none; }
+    .ms-rubric-table, .ms-spag-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 0 5px 0;
+      font-size: 7.4pt;
+      line-height: 1.32;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-rubric-table th, .ms-spag-table th {
+      background: #0f284e;
+      color: #ffffff;
+      text-align: left;
+      padding: 4px 6px;
+      font-size: 7.1pt;
+      font-weight: 700;
+      border: 1px solid #0f284e;
+    }
+    .ms-rubric-table td, .ms-spag-table td {
+      padding: 4px 6px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+    .ms-lvl { font-weight: 800; white-space: nowrap; color: #0f172a; }
+    .ms-mks { font-weight: 700; text-align: center; white-space: nowrap; color: #0f284e; }
+    .ms-ceiling-note {
+      font-size: 7pt;
+      color: #475569;
+      margin: 0 0 7px 0;
+      line-height: 1.32;
+      font-style: italic;
+    }
+    .ms-indicative {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 10px;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      line-height: 1.35;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-box-label {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0f284e;
+      margin-bottom: 3px;
+    }
+    .ms-indicative ul { margin: 0; padding-left: 15px; }
+    .ms-indicative li { margin-bottom: 2px; }
+    .ms-indicative li:last-child { margin-bottom: 0; }
+    .ms-wagoll {
+      background: #fffdfb;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #991b1b;
+      border-radius: 3px;
+      padding: 8px 11px;
+      margin-bottom: 4px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-wagoll-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 3px;
+      margin-bottom: 5px;
+      gap: 8px;
+    }
+    .ms-wagoll-badge {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #991b1b;
+    }
+    .ms-wagoll-wc { font-size: 6.8pt; font-weight: 700; color: #64748b; white-space: nowrap; }
+    .ms-wagoll-prose {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 8.3pt;
+      line-height: 1.44;
+      color: #1e293b;
+    }
+    .ms-wagoll-prose p { margin: 0 0 6px 0; }
+    .ms-wagoll-prose p:last-child { margin-bottom: 0; }
+    .ms-option-block {
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px dashed #94a3b8;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-option-block:first-of-type { margin-top: 6px; }
+    .ms-option-head {
+      font-size: 8.1pt;
+      color: #0f284e;
+      margin: 0 0 5px 0;
+      line-height: 1.32;
+    }
+    .ms-footer {
+      border-top: 1px solid #cbd5e1;
+      padding-top: 6px;
+      margin-top: 10px;
+      font-size: 6.9pt;
+      color: #475569;
+      text-align: center;
+      line-height: 1.35;
+    }
+    @media print {
+      body { padding: 0; max-width: none; background: #ffffff; }
+      .no-print { display: none !important; }
+      .ms-sheet { border: none; border-radius: 0; padding: 0; }
+      .ms-section-break { page-break-before: auto; break-before: auto; }
+    }
   </style>
 </head>
-<body>
-  <div class="no-print" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
-    <a href="/?unit=american_west&view=mock-exams" style="color: #92400e; text-decoration: none; font-weight: bold;">&larr; Back to GCSE Mock Exams Hub</a>
-    <button class="print-btn" onclick="window.print()">Print Teacher Mark Scheme</button>
+<body data-department-name="The History Department">
+  <div class="no-print">
+    <a href="/?unit=american_west&amp;view=mock-exams">&larr; Back to Mock Exams Hub</a>
+    <button type="button" onclick="window.print()">Print / Save A4 PDF</button>
   </div>
 
-  <div class="banner" data-department-name="The History Department">
-    <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #fde68a; font-weight: 700;"><span class="school-brand-target">The History Department</span> &bull; The History Revision Hub Teacher Mark Scheme</div>
-    <h1 style="margin: 6px 0 0 0; font-size: 1.5rem;">Hub Summative Mock Paper A: The American West, c1835–c1895</h1>
-    <div style="margin-top: 6px; font-size: 0.92rem; color: #fef3c7;">Pearson Edexcel GCSE Paper 2 Option P3 (1HI0/P3) &bull; 32 Marks Total &bull; Donner Party, Railroads &amp; Destruction of the Buffalo</div>
-  </div>
+  <div class="ms-sheet">
+    <header class="ms-header">
+      <div>
+        <div class="ms-kicker"><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Pearson Edexcel GCSE (9–1) History (1HI0)</div>
+        <h1>Hub Summative Mock Paper A: Donner Party, Railroads &amp; Destruction of the Buffalo — Teacher Mark Scheme</h1>
+        <div class="ms-sub">The American West, c1835–c1895 &bull; Boundary: c1835–c1895</div>
+      </div>
+      <div class="ms-code-box">
+        <div class="ms-code-val">1HI0/P3</div>
+        <div class="ms-code-meta">32 Marks (0 SPaG)</div>
+        <div class="ms-code-meta">55 minutes</div>
+      </div>
+    </header>
 
-  <div class="q-card">
-    <div class="radar-tag">Key Topic 1: Overland Migration (Donner Party 1846–47)</div>
-    <div class="q-title">1(a) Explain one consequence of the mistakes made by the Donner Party on their journey west in 1846–47. [4 Marks]</div>
-    <div class="clue-box"><strong>Target:</strong> AO1 (2 marks) &amp; AO2 (2 marks).<br>
-    <strong>Level 2 (3–4 Marks):</strong> Specific factual explanation analysing ONE clear consequence with accurate contextual support.<br>
-    <strong>Level 1 (1–2 Marks):</strong> Simple or general assertion of a consequence with limited supporting detail.</div>
-    <div class="model-box">
-      <strong>Exemplar Model Answer (Level 2 — 4 Marks):</strong><br>
-      One consequence of the Donner Party’s decision to leave Fort Bridger late in July 1846 along Lansford Hastings’s untested "Hastings Cutoff" was catastrophic delay and entrapment in the Sierra Nevada mountains. Forced to hack a wagon road through the Wasatch canyons and cross the Great Salt Lake Desert, the group lost a crucial month and was snowed in by early October blizzards at Truckee Lake, where 41 of the 87 travellers died of starvation and cold while future wagon trains stuck strictly to established trails and experienced captains.
+    <div class="ms-overview">
+      <strong>Examiner Marking Principles:</strong> Apply positive best-fit marking within the c1835–c1895 boundary. Zero SPaG marks on Paper 2 Period Study. Mark Q1(a) and Q1(b) independently (4m each). For Q3, candidates answer TWO of the three options (16m total); full mark schemes are provided for all three options.
     </div>
-  </div>
 
-  <div class="q-card">
-    <div class="radar-tag">Key Topic 2: Development of the Plains (Pacific Railroad Act 1862)</div>
-    <div class="q-title">1(b) Explain one consequence of the Pacific Railroad Act (1862). [4 Marks]</div>
-    <div class="clue-box"><strong>Target:</strong> AO1 (2 marks) &amp; AO2 (2 marks). Mark independently out of 4.</div>
-    <div class="model-box">
-      <strong>Exemplar Model Answer (Level 2 — 4 Marks):</strong><br>
-      One consequence of the July 1862 Pacific Railroad Act was rapid mass settlement and economic transformation along the Great Plains rail corridor. By granting the Union Pacific and Central Pacific companies $16,000–$48,000 in federal loans per mile plus over 45 million acres of checkerboard public land alongside the tracks, Congress enabled railroad land bureaus to advertise cheap plots in eastern cities and Europe—bringing hundreds of thousands of farmers west while splitting Plains buffalo herds in two.
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="radar-tag">Key Topic 3: Extermination of the Buffalo (1871–83)</div>
-    <div class="q-title">2. Write a narrative account analysing the key events in the extermination of the buffalo in the years 1871–83. [8 Marks]</div>
-    <div class="clue-box"><strong>Target:</strong> AO1 (4 marks) &amp; AO2 (4 marks). Paper 2 Period Study (0 SPaG). 2024+ Three-Aspects Rule: the old 4/8 stimulus cap was abolished in June 2024, but answers covering fewer than 3 distinct aspects of content are capped at Level 2 (max 5/8).</div>
-    <table class="level-table">
-      <tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr>
-      <tr><td>Level 3</td><td>6–8</td><td>Cohesive chronological account analysing beginning, middle developments, and outcome with explicit causal links and rich own knowledge.</td></tr>
-      <tr><td>Level 2</td><td>3–5</td><td>Accurate narrative sequence with some causal explanation and supporting detail.</td></tr>
-      <tr><td>Level 1</td><td>1–2</td><td>Simple descriptive statements lacking clear chronological sequence or causal links.</td></tr>
-    </table>
-    <div class="model-box">
-      <strong>Exemplar Model Answer (Level 3 — 8 Marks):</strong><br>
-      Until 1870 millions of Plains buffalo remained protected from mass commercial slaughter because their thick, spongy hides were too elastic for industrial leather machinery, though transcontinental railroad construction (completed in 1869) had already split the buffalo into separate northern and southern herds. In 1871, however, eastern and German tanneries perfected a chemical tanning process turning buffalo leather into strong factory drive-belts worth $1 to $3 per hide.<br><br>Consequently, thousands of professional white hide hunters armed with long-range .50-calibre Sharps rifles poured onto the southern Plains along the Santa Fe and Kansas Pacific railroads. Backed by US Army commanders such as General Philip Sheridan—who welcomed hide hunters for destroying the "commissary" of nomadic Cheyenne and Comanche bands—teams slaughtered up to 100 animals a day, leaving carcasses to rot until the entire southern herd was wiped out by 1875.<br><br>Although Lakota resistance briefly shielded northern herds under the 1868 Treaty, Custer’s 1876 defeat at Little Bighorn and the arrival of the Northern Pacific Railroad in 1880–82 opened Montana and Dakota pastures to 5,000 hide hunters. By 1883 the northern herd had been completely destroyed, reducing ~25 million Plains buffalo to fewer than a few hundred survivors and starving every remaining Indigenous nation onto policed government reservations.
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="radar-tag">Explain Two of Three Options (2 &times; 8 Marks = 16 Marks Total)</div>
-    <div class="q-title">3. Explain two of the following: [16 Marks Total]</div>
-    <div class="clue-box"><strong>Target:</strong> AO1 (8 marks) &amp; AO2 (8 marks) across TWO chosen options (8 marks each: Level 1 = 1–2m, Level 2 = 3–5m, Level 3 = 6–8m).</div>
+    <section class="ms-section">
+    <div class="ms-section-bar">Paper 2 Period Study: The American West, c1835–c1895 (32 Marks)</div>
     
-      <div style="margin-top: 18px; border-top: 1px solid #e2e8f0; padding-top: 14px;">
-        <h3 style="color: #78350f; font-size: 1.02rem; margin-bottom: 6px;">Option A: The importance of the Oregon Trail for early migration to the West (1836–49). [8 Marks]</h3>
-        <div class="model-box">
-          <strong>Exemplar Model Answer (Level 3 — 8 Marks):</strong><br>
-          First, the Oregon Trail was vital because it provided the only practical 2,000-mile wheeled wagon route through the Rocky Mountains via the wide, gentle gradient of South Pass. After missionaries Marcus and Narcissa Whitman proved wagons could reach Waiilatpu in 1836 and John C. Frémont published mapped government guidebooks in the early 1840s, farming families bankrupted by the 1837 eastern financial crash could haul ploughs, oxen, and household goods west rather than travelling as lone mountain trappers.<br><br>Second, heavy traffic along the Oregon Trail—surging from the 1843 "Great Migration" of ~900 settlers to over 100,000 Forty-Niners branching toward California in 1849—transformed US territorial politics and Plains relations. Growing American settlement pressured Britain to cede Oregon Territory south of the 49th parallel in 1846, while wagon trains stripping river timber and scattering buffalo herds shattered the 1834 Permanent Indian Frontier and prompted the 1851 Fort Laramie Treaty.
-        </div>
+    <article class="ms-question ms-keep-together" data-q-id="1a" data-rubric-key="edexcel_1hi0.p2p_q1_consequence_4m">
+      <div class="q-header">
+        <h2>Question 1(a) — Consequence</h2>
+        <span class="marks-badge">4 Marks &bull; AO1: 2 marks • AO2: 2 marks (0 SPaG)</span>
       </div>
-      <div style="margin-top: 18px; border-top: 1px solid #e2e8f0; padding-top: 14px;">
-        <h3 style="color: #78350f; font-size: 1.02rem; margin-bottom: 6px;">Option B: The importance of McCoy and Abilene for the development of the cattle industry (1867–72). [8 Marks]</h3>
-        <div class="model-box">
-          <strong>Exemplar Model Answer (Level 3 — 8 Marks):</strong><br>
-          First, Joseph McCoy’s establishment of Abilene, Kansas in 1867 solved the fatal quarantine deadlock blocking Texas ranchers from rich northern beef markets. Because Missouri and eastern Kansas farmers armed themselves to block tick-carrying Texas Longhorns that spread deadly "Texas fever", $4 steers were trapped in Texas until McCoy built 3,000-head pine stockyards, scales, and the Drovers Cottage beside the Kansas Pacific Railroad west of quarantine zones.<br><br>Second, McCoy’s marketing turned the Chisholm Trail Long Drive into a national "Beef Bonanza" while creating the classic frontier cow town. Advertising safe trails to Texas drovers and refrigerated rail links to Chicago meatpackers, Abilene shipped over 1.5 million cattle between 1867 and 1872 ($4 steers fetching $40 north), attracting eastern and British investors into Plains ranching while sparking rowdy cowboy lawlessness that forced gun bans under Thomas Smith and Wild Bill Hickok.
+      <div class="q-stem">Explain one consequence of the mistakes made by the Donner Party on their journey west in 1846–47.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Explain One Consequence Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple or generalised statement identifying a consequence, with limited supporting detail or weak explanation of how the event caused it.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Clearly explains one specific consequence with an explicit causal link (showing how the event led to that outcome), backed by accurate historical knowledge.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Mark 1(a) and 1(b) independently out of 4. Consequence means what happened AFTER and AS A RESULT of the event (never causes). Zero SPaG marks on Paper 2.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Taking the untested Hastings Cutoff delayed the party by nearly a month across Utah deserts.</li>
+            <li>Late arrival trapped 87 migrants in early Sierra Nevada blizzards near Truckee Lake in October 1846.</li>
+            <li>Extreme hunger and freezing conditions killed 41 travellers and drove desperate survivors to cannibalism.</li>
+            <li>Subsequent wagon trains avoided untested shortcuts, kept to mapped trails, and hired experienced guides.</li>
+          </ul>
         </div>
-      </div>
-      <div style="margin-top: 18px; border-top: 1px solid #e2e8f0; padding-top: 14px;">
-        <h3 style="color: #78350f; font-size: 1.02rem; margin-bottom: 6px;">Option C: The importance of the Ghost Dance movement (1890) for relations between the US government and the Lakota Sioux. [8 Marks]</h3>
-        <div class="model-box">
-          <strong>Exemplar Model Answer (Level 3 — 8 Marks):</strong><br>
-          First, the rapid spread of Paiute prophet Wovoka’s peaceful Ghost Dance across Lakota reservations in 1890 reflected acute Indigenous desperation caused by US land seizures and ration cuts, which white Indian Agents misread as an armed uprising. After the 1889 breakup of the Great Sioux Reservation halved Lakota territory and drought ruined crops, starving families danced in painted Ghost Shirts hoping prayer would restore dead relatives and buffalo herds; panicked agents wired Washington for federal troops.<br><br>Second, the US Army’s heavy-handed suppression of the Ghost Dance triggered the killing of Sitting Bull and the Wounded Knee Massacre, permanently ending Plains armed resistance. On 15 December 1890 Reservation Indian Police shot Sitting Bull dead at Standing Rock, and two weeks later on 29 December 1890 the 7th Cavalry surrounded Spotted Elk’s freezing band at Čhaŋkpé Ópi (Wounded Knee Creek), killing over 250 Lakota men, women, and children and cementing total federal reservation control.
+        <div class="ms-wagoll" data-stem-key="edexcel_consequence_4" data-marks="4" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 4/4 Marks</span>
+            <span class="ms-wagoll-wc">62 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One consequence of the Donner Party following Lansford Hastings’s untested shortcut in July 1846 was catastrophic delay and entrapment in the Sierra Nevada mountains. Cutting roads through Wasatch canyons and crossing the Great Salt Lake Desert cost nearly a month. Consequently, October blizzards trapped 87 travellers at Truckee Lake, killing 41 of starvation and warning later wagon trains onto safer mapped trails.</p>
+          </div>
         </div>
+    </article>
+
+    <article class="ms-question ms-keep-together" data-q-id="1b" data-rubric-key="edexcel_1hi0.p2p_q1_consequence_4m">
+      <div class="q-header">
+        <h2>Question 1(b) — Consequence</h2>
+        <span class="marks-badge">4 Marks &bull; AO1: 2 marks • AO2: 2 marks (0 SPaG)</span>
       </div>
+      <div class="q-stem">Explain one consequence of the Pacific Railroad Act (1862).</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Explain One Consequence Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple or generalised statement identifying a consequence, with limited supporting detail or weak explanation of how the event caused it.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Clearly explains one specific consequence with an explicit causal link (showing how the event led to that outcome), backed by accurate historical knowledge.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Mark 1(a) and 1(b) independently out of 4. Consequence means what happened AFTER and AS A RESULT of the event (never causes). Zero SPaG marks on Paper 2.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Provided Union Pacific and Central Pacific companies with federal loans between $16,000 and $48,000 per mile.</li>
+            <li>Granted millions of acres of alternating checkerboard public land alongside the planned tracks.</li>
+            <li>Railroad land bureaus advertised cheap prairie plots across eastern cities and Europe to attract settlers.</li>
+            <li>Transcontinental lines divided Plains buffalo herds into separate northern and southern ranges.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_consequence_4" data-marks="4" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 4/4 Marks</span>
+            <span class="ms-wagoll-wc">64 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One consequence of the 1862 Pacific Railroad Act was rapid mass settlement across the Great Plains rail corridor. By awarding the Union Pacific and Central Pacific generous federal loans and millions of acres of alternating checkerboard land beside the route, Congress let railway land bureaus sell cheap farms to eastern and European migrants. Consequently, towns expanded rapidly while dividing Plains buffalo herds in two.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="2" data-rubric-key="edexcel_1hi0.p2p_q2_narrative_8m">
+      <div class="q-header">
+        <h2>Question 2 — Analytical Narrative Account</h2>
+        <span class="marks-badge">8 Marks &bull; AO1: 4 marks • AO2: 4 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Write a narrative account analysing the key events in the extermination of the buffalo in the years 1871–83.</div>
+      <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> new leather-tanning process (1871) &bull; destruction of the northern herd (1883) <em>(plus information of your own)</em></div>
+      
+      <table class="ms-rubric-table" aria-label="Analytical Narrative Account Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple or generalised narrative covering limited events with weak organisation and minimal causal linkage.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–5</td><td>Accurate chronological sequence of events with some relevant detail and emerging causal links, though coverage or analysis may be uneven.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 3</td><td class="ms-mks">6–8</td><td>Cohesive, analytical narrative linking at least three distinct aspects of content from beginning to outcome using explicit cause-and-effect connectives and precise knowledge.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Must cover at least three aspects of content across beginning, turning point, and outcome within the question dates to access Level 3. Write in third person with explicit causal links.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Before 1871 thick spongy buffalo hides resisted eastern industrial leather machinery, protecting herds from mass hunting.</li>
+            <li>In 1871 eastern and German tanneries perfected a chemical process turning hides into durable factory drive-belts.</li>
+            <li>Professional hide hunters using .50-calibre Sharps rifles arrived along the Santa Fe and Kansas Pacific railroads.</li>
+            <li>US Army commanders such as Philip Sheridan encouraged slaughter to starve Plains nations into submission.</li>
+            <li>Southern herd effectively wiped out by 1875, leaving carcasses to rot across Texas and Kansas plains.</li>
+            <li>Northern Pacific Railroad expansion in 1880–82 opened Dakota and Montana ranges, destroying the northern herd by 1883.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_narrative_8" data-marks="8" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 8/8 Marks</span>
+            <span class="ms-wagoll-wc">229 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Before 1871, millions of Plains buffalo survived large-scale hunting because their thick, spongy hides were unsuitable for eastern industrial leather belts, although the 1869 transcontinental railroad had already split the animals into separate northern and southern herds. In 1871, however, American and German tanneries perfected a new leather-tanning process that converted buffalo hides into strong factory machine belts worth one to three dollars each, creating sudden commercial demand across eastern cities.</p>
+            <p>Consequently, thousands of professional hide hunters armed with accurate .50-calibre Sharps rifles poured onto the southern Plains along the Santa Fe and Kansas Pacific railways. Supported quietly by US Army leaders such as General Philip Sheridan, who viewed buffalo slaughter as a weapon to starve nomadic Cheyenne, Kiowa, and Comanche bands, hunters killed up to one hundred animals daily and left meat rotting on the grass. As a result, the entire southern herd was wiped out by 1875, forcing southern nations onto reservations.</p>
+            <p>Although Lakota victories at the Little Bighorn in 1876 briefly delayed hunters in the north, the Northern Pacific Railroad pushed into Montana and Dakota territories between 1880 and 1882. Roughly five thousand hide hunters moved swiftly along those new tracks, repeating the same industrial slaughter. Therefore, by 1883 the northern herd had also been destroyed, reducing roughly twenty-five million Plains buffalo to a few hundred survivors and depriving Indigenous nations of food, shelter, and independence.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="3" data-rubric-key="edexcel_1hi0.p2p_q3_importance_8m">
+      <div class="q-header">
+        <h2>Question 3 — Importance (Answer Two of Three Options)</h2>
+        <span class="marks-badge">8 Marks &bull; AO1: 4 marks • AO2: 4 marks per option (2 × 8m = 16m, 0 SPaG)</span>
+      </div>
+      <div class="q-stem">Explain two of the following:</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Explain the Importance (2 of 3 Options) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple or generalised statement describing the named event or factor, with limited explanation of why it mattered.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–5</td><td>Explains importance generally or slips into narrative description without consistently tying the impact directly to the second half of the question.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 3</td><td class="ms-mks">6–8</td><td>Analyses clearly what difference the named event or factor made to the exact target in the question, backed by precise knowledge and explicit paragraph links.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Candidates choose TWO of three options (16m total). Mark each chosen option independently out of 8. Focus strictly on what difference X made for Y — avoid drifting into a Q2 story.</div>
+      
+      <div class="ms-option-block">
+          <div class="ms-option-head"><strong>Option A:</strong> The importance of the Oregon Trail for early migration to the West (1836–49).</div>
+          <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content — Option A</div>
+          <ul>
+            <li>Offered a workable two-thousand-mile wheeled wagon route through the Rocky Mountains via gentle South Pass.</li>
+            <li>Marcus and Narcissa Whitman demonstrated wagons could reach Oregon in 1836, encouraging eastern families.</li>
+            <li>John C. Frémont’s mapped government guidebooks in the early 1840s reduced fears of getting lost.</li>
+            <li>Economic hardship after the 1837 depression drove farming families west carrying ploughs and oxen.</li>
+            <li>Heavy traffic surging through the 1843 Great Migration and 1849 Gold Rush pressured Britain and Plains tribes.</li>
+          </ul>
+        </div>
+          <div class="ms-wagoll" data-stem-key="edexcel_importance_8" data-marks="8" data-option="Option A">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Option A Timed Model Answer • 8/8 Marks</span>
+            <span class="ms-wagoll-wc">187 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>First, the Oregon Trail was vital for early migration to the West because it created a reliable two-thousand-mile wheeled route across the Rocky Mountains via the wide, gentle slope of South Pass. After missionaries Marcus and Narcissa Whitman proved wagons could travel westward in 1836 and John C. Frémont published mapped government guidebooks during the early 1840s, entire farming families bankrupted by the 1837 eastern financial crash could migrate together carrying ploughs, seed, and household supplies rather than travelling alone as fur trappers. That mapped corridor turned dangerous exploration into organised family settlement.</p>
+            <p>Second, expanding traffic along the Oregon Trail transformed both American territorial control and life on the Great Plains between 1843 and 1849. Beginning with the 1843 Great Migration of nearly nine hundred settlers and swelling to more than one hundred thousand migrants branching toward California during 1849, sustained movement strengthened US claims and persuaded Britain to sign the 1846 Oregon Treaty at the 49th parallel. However, wagon trains stripped river firewood, trampled pasture, and frightened buffalo herds, undermining the 1834 Permanent Indian Frontier and forcing Washington to negotiate the 1851 First Fort Laramie Treaty.</p>
+          </div>
+        </div>
+        </div>
+        <div class="ms-option-block">
+          <div class="ms-option-head"><strong>Option B:</strong> The importance of McCoy and Abilene for the development of the cattle industry (1867–72).</div>
+          <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content — Option B</div>
+          <ul>
+            <li>Resolved the quarantine crisis caused by eastern Kansas and Missouri farmers blocking tick-carrying Longhorns.</li>
+            <li>Built stockyards for 3,000 cattle, weighing scales, and the Drovers Cottage beside the Kansas Pacific Railway.</li>
+            <li>Turned the Chisholm Trail Long Drive into a profitable supply line fetching up to $40 per steer.</li>
+            <li>Advertised railhead access to Texas ranchers and Chicago meatpackers, shipping over 1.5 million cattle.</li>
+            <li>Created the model frontier cow town, drawing investment while prompting early town policing and gun laws.</li>
+          </ul>
+        </div>
+          <div class="ms-wagoll" data-stem-key="edexcel_importance_8" data-marks="8" data-option="Option B">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Option B Timed Model Answer • 8/8 Marks</span>
+            <span class="ms-wagoll-wc">192 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>First, Joseph McCoy and Abilene were vital for developing the cattle industry because they solved the quarantine barrier trapping cheap four-dollar Texas Longhorns far from northern city markets. Missouri and eastern Kansas farmers had used armed roadblocks to stop diseased Texas herds carrying deadly Texas fever across their farmland. By choosing Abilene west of settled farms beside the Kansas Pacific Railroad in 1867 and building three-thousand-head pine stockyards, weighing scales, and the Drovers Cottage, McCoy linked Texas ranchers directly to Chicago buyers without threatening crop farmers.</p>
+            <p>Second, McCoy’s promotion of Abilene turned the Chisholm Trail Long Drive into a booming national beef industry while shaping the classic frontier cow town. His advertising drew Texas drovers north where steers fetched up to forty dollars each, shipping more than one and a half million cattle eastward between 1867 and 1872. That huge profit lured eastern and British investors onto the Plains and spread railhead towns further west. At the same time, heavy seasonal drinking and shootings forced town leaders to employ marshals such as Thomas Smith and Wild Bill Hickok to curb cowboy disorder. Without Abilene, Texas cattle ranching would have remained economically trapped.</p>
+          </div>
+        </div>
+        </div>
+        <div class="ms-option-block">
+          <div class="ms-option-head"><strong>Option C:</strong> The importance of the Ghost Dance movement (1890) for relations between the US government and the Lakota Sioux.</div>
+          <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content — Option C</div>
+          <ul>
+            <li>Paiute prophet Wovoka preached a peaceful ceremony promising renewal, returned relatives, and restored buffalo.</li>
+            <li>Rapid adoption across Dakota reservations reflected acute hunger, drought, ration cuts, and the 1889 land loss.</li>
+            <li>White Indian Agents misread Ghost Shirts and nightly dances as preparations for armed rebellion.</li>
+            <li>Panicked agency telegrams prompted Washington to send federal cavalry into Lakota reservations.</li>
+            <li>Suppression triggered Sitting Bull’s killing on 15 December 1890 and the Wounded Knee Massacre two weeks later.</li>
+          </ul>
+        </div>
+          <div class="ms-wagoll" data-stem-key="edexcel_importance_8" data-marks="8" data-option="Option C">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Option C Timed Model Answer • 8/8 Marks</span>
+            <span class="ms-wagoll-wc">186 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>First, the Ghost Dance movement of 1890 mattered deeply for US–Lakota relations because it exposed both desperate reservation poverty and deep mutual mistrust between starving families and federal officials. After the 1889 breakup of the Great Sioux Reservation halved Lakota lands and drought ruined crops alongside cut beef rations, many turned to Paiute prophet Wovoka’s peaceful dance hoping prayer would restore dead relatives and lost buffalo. Unfamiliar white Indian Agents completely misread Ghost Shirts and sustained dancing as signs of armed revolt, wiring Washington in panic to demand immediate military intervention.</p>
+            <p>Second, the US government’s violent response to the Ghost Dance shattered remaining Lakota independence and ended armed Plains resistance permanently. Fearing Sitting Bull might lead dancers off Standing Rock, Indian Police moved to arrest him on 15 December 1890 and shot him dead in the ensuing clash. Two weeks later, on 29 December 1890, the 7th Cavalry surrounded Spotted Elk’s freezing followers at Čhaŋkpé Ópi, also known as Wounded Knee Creek, killing over two hundred and fifty Lakota men, women, and children. Consequently, federal officials imposed total reservation control over every aspect of Lakota life.</p>
+          </div>
+        </div>
+        </div>
+    </article>
+  </section>
+
+    <footer class="ms-footer">
+      HistoryStep • Independent Practice Resource (aligned to Pearson Edexcel GCSE History 1HI0) • Not affiliated with or endorsed by Pearson Education Ltd.
+    </footer>
   </div>
-  <footer style="max-width: 900px; margin: 20px auto 0 auto; padding-top: 10px; border-top: 1px solid #cbd5e1; text-align: center; font-size: 0.72rem; color: #475569;">
-    <strong>The History Revision Hub</strong> &bull; Independent Practice Material &bull; Not endorsed by Pearson Education Ltd.
-  </footer>
 </body>
 </html>

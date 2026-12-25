@@ -1,105 +1,732 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="UTF-8">
-  <title>Hub Summative Mock Paper 3 — Teacher Mark Scheme &amp; Grade 9 WAGOLLs (1HI0/13)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="hs-ms-schema" content="canonical-v1">
+  <meta name="hs-ms-board" content="edexcel_1hi0">
+  <meta name="hs-ms-unit" content="migrants_britain">
+  <meta name="hs-ms-total-marks" content="52">
+  <meta name="hs-ms-spag-marks" content="4">
+  <title>Hub Summative Mock Paper 3: 1963 Housing &amp; Fayre, Bristol Bus Boycott, Hostility &amp; Royal Power — Teacher Mark Scheme | HistoryStep</title>
   <style>
-    @page { size: A4 portrait; margin: 12mm 14mm; }
-    * { box-sizing: border-box; font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; }
-    body { margin: 0 auto; padding: 0; color: #0f172a; font-size: 9.2pt; line-height: 1.5; }
-    .banner { background: linear-gradient(135deg, #0f766e 0%, #115e59 100%); color: #fff; padding: 18px 22px; border-radius: 8px; margin-bottom: 16px; }
-    .q-card { border: 1.4px solid #cbd5e1; border-radius: 7px; padding: 14px 16px; margin-bottom: 14px; background: #fff; page-break-inside: avoid; break-inside: avoid; }
-    .q-hdr { display: flex; justify-content: space-between; align-items: center; border-bottom: 1.5px solid #e2e8f0; padding-bottom: 6px; margin-bottom: 8px; font-weight: 800; color: #0f766e; text-transform: uppercase; font-size: 8.5pt; }
-    .stem { font-weight: 800; font-size: 9.8pt; color: #0f172a; margin-bottom: 8px; }
-    .rubric { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 7px 11px; font-size: 8.4pt; margin-bottom: 8px; color: #134e4a; }
-    .wagoll { background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 5px; padding: 10px 12px; font-size: 8.9pt; line-height: 1.55; }
-    .wagoll-lbl { font-size: 7.8pt; font-weight: 800; color: #047857; text-transform: uppercase; margin-bottom: 4px; }
+    *, *::before, *::after { box-sizing: border-box; }
+    @page { size: A4 portrait; margin: 11mm 12mm 13mm 12mm; }
+    body {
+      margin: 0 auto;
+      padding: 16px;
+      max-width: 210mm;
+      font-family: 'Inter', -apple-system, 'Segoe UI', Arial, sans-serif;
+      font-size: 8.6pt;
+      line-height: 1.42;
+      color: #0f172a;
+      background: #f1f5f9;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+    .no-print {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 10px;
+    }
+    .no-print a { color: #0f284e; text-decoration: none; font-weight: 700; font-size: 8.8pt; }
+    .no-print button {
+      background: #0f284e;
+      color: #ffffff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 8.4pt;
+      cursor: pointer;
+    }
+    .ms-sheet {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 16px 18px;
+    }
+    .ms-header {
+      background: #0f284e;
+      color: #ffffff;
+      border-radius: 5px;
+      padding: 13px 16px;
+      margin-bottom: 10px;
+      border-bottom: 4px solid #991b1b;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .ms-kicker {
+      font-size: 7pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #e2e8f0;
+      margin-bottom: 3px;
+    }
+    .ms-header h1 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 13.8pt;
+      font-weight: 700;
+      line-height: 1.22;
+      margin: 0 0 4px 0;
+      color: #ffffff;
+    }
+    .ms-sub { font-size: 8pt; color: #f1f5f9; }
+    .ms-code-box {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 4px;
+      padding: 6px 10px;
+      text-align: right;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ms-code-val { font-size: 11.5pt; font-weight: 900; line-height: 1.15; }
+    .ms-code-meta { font-size: 7.4pt; color: #f1f5f9; margin-top: 2px; font-weight: 600; }
+    .ms-overview {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #0f284e;
+      border-radius: 4px;
+      padding: 7px 11px;
+      font-size: 7.7pt;
+      color: #334155;
+      margin-bottom: 12px;
+      line-height: 1.38;
+    }
+    .ms-section-bar {
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 8.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 6px 11px;
+      border-radius: 4px;
+      margin: 12px 0 9px 0;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .ms-section-break { margin-top: 14px; }
+    .ms-sources-panel {
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      border-radius: 4px;
+      padding: 8px 11px;
+      margin-bottom: 11px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-panel-kicker {
+      font-size: 7.1pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0f284e;
+      margin-bottom: 6px;
+    }
+    .ms-src-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 9px;
+      margin-bottom: 6px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-src-card:last-child { margin-bottom: 0; }
+    .ms-src-label { font-size: 7.6pt; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
+    .ms-src-prov { font-weight: 500; color: #475569; font-style: italic; }
+    .ms-src-img-wrap { margin: 4px 0; text-align: center; }
+    .ms-src-img-wrap img { max-width: 100%; max-height: 145px; object-fit: contain; border: 1px solid #cbd5e1; border-radius: 2px; }
+    .ms-src-text { font-family: 'Lora', Georgia, 'Times New Roman', serif; font-size: 7.8pt; line-height: 1.4; color: #1e293b; }
+    .ms-question {
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      background: #ffffff;
+    }
+    .ms-keep-together { break-inside: avoid; page-break-inside: avoid; }
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 2px solid #0f284e;
+      padding-bottom: 4px;
+      margin-bottom: 7px;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .q-header h2 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 10.6pt;
+      font-weight: 700;
+      color: #0f284e;
+      margin: 0;
+    }
+    .marks-badge {
+      background: #991b1b;
+      color: #ffffff;
+      font-size: 7pt;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .q-stem {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3.5px solid #0f284e;
+      padding: 6px 9px;
+      border-radius: 3px;
+      margin-bottom: 7px;
+      line-height: 1.38;
+      break-inside: avoid;
+      break-after: avoid;
+    }
+    .ms-stimulus {
+      font-size: 7.7pt;
+      color: #334155;
+      margin: 0 0 7px 0;
+      padding: 4px 8px;
+      background: #f8fafc;
+      border: 1px dashed #94a3b8;
+      border-radius: 3px;
+    }
+    .ms-followup-stems {
+      border: 1px solid #64748b;
+      border-radius: 3px;
+      overflow: hidden;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      font-weight: 700;
+      color: #1e293b;
+      break-inside: avoid;
+    }
+    .ms-followup-stems div { padding: 3.5px 8px; border-bottom: 1px solid #cbd5e1; background: #f8fafc; }
+    .ms-followup-stems div:last-child { border-bottom: none; }
+    .ms-rubric-table, .ms-spag-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 0 5px 0;
+      font-size: 7.4pt;
+      line-height: 1.32;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-rubric-table th, .ms-spag-table th {
+      background: #0f284e;
+      color: #ffffff;
+      text-align: left;
+      padding: 4px 6px;
+      font-size: 7.1pt;
+      font-weight: 700;
+      border: 1px solid #0f284e;
+    }
+    .ms-rubric-table td, .ms-spag-table td {
+      padding: 4px 6px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+    .ms-lvl { font-weight: 800; white-space: nowrap; color: #0f172a; }
+    .ms-mks { font-weight: 700; text-align: center; white-space: nowrap; color: #0f284e; }
+    .ms-ceiling-note {
+      font-size: 7pt;
+      color: #475569;
+      margin: 0 0 7px 0;
+      line-height: 1.32;
+      font-style: italic;
+    }
+    .ms-indicative {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 10px;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      line-height: 1.35;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-box-label {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0f284e;
+      margin-bottom: 3px;
+    }
+    .ms-indicative ul { margin: 0; padding-left: 15px; }
+    .ms-indicative li { margin-bottom: 2px; }
+    .ms-indicative li:last-child { margin-bottom: 0; }
+    .ms-wagoll {
+      background: #fffdfb;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #991b1b;
+      border-radius: 3px;
+      padding: 8px 11px;
+      margin-bottom: 4px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-wagoll-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 3px;
+      margin-bottom: 5px;
+      gap: 8px;
+    }
+    .ms-wagoll-badge {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #991b1b;
+    }
+    .ms-wagoll-wc { font-size: 6.8pt; font-weight: 700; color: #64748b; white-space: nowrap; }
+    .ms-wagoll-prose {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 8.3pt;
+      line-height: 1.44;
+      color: #1e293b;
+    }
+    .ms-wagoll-prose p { margin: 0 0 6px 0; }
+    .ms-wagoll-prose p:last-child { margin-bottom: 0; }
+    .ms-option-block {
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px dashed #94a3b8;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-option-block:first-of-type { margin-top: 6px; }
+    .ms-option-head {
+      font-size: 8.1pt;
+      color: #0f284e;
+      margin: 0 0 5px 0;
+      line-height: 1.32;
+    }
+    .ms-footer {
+      border-top: 1px solid #cbd5e1;
+      padding-top: 6px;
+      margin-top: 10px;
+      font-size: 6.9pt;
+      color: #475569;
+      text-align: center;
+      line-height: 1.35;
+    }
+    @media print {
+      body { padding: 0; max-width: none; background: #ffffff; }
+      .no-print { display: none !important; }
+      .ms-sheet { border: none; border-radius: 0; padding: 0; }
+      .ms-section-break { page-break-before: auto; break-before: auto; }
+    }
   </style>
 </head>
-<body>
-  <div class="banner" data-department-name="The History Department">
-    <div style="font-size: 7.8pt; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: #99f6e4;">
-      <span class="school-brand-target">The History Department</span> &bull; Pearson Edexcel GCSE History Paper 1 Option 13 (1HI0/13)
-    </div>
-    <h1 style="margin: 4px 0; font-size: 15pt;">Hub Summative Mock Paper 3 — Mark Scheme &amp; Grade 9 WAGOLLs</h1>
-    <div style="font-size: 8.8pt; color: #ccfbf1;">48 Content Marks + 4 SPaG = 52 Marks Total &bull; Section A: Notting Hill (16m) &amp; Section B: Migrants in Britain (36m)</div>
+<body data-department-name="The History Department">
+  <div class="no-print">
+    <a href="/?unit=migrants_britain&amp;view=mock-exams">&larr; Back to Mock Exams Hub</a>
+    <button type="button" onclick="window.print()">Print / Save A4 PDF</button>
   </div>
 
-  <div class="q-card">
-    <div class="q-hdr"><span>Section A &bull; Question 1: Describe Two Features</span><span>4 Marks (2 &times; 2m)</span></div>
-    <div class="rubric">Award 1 mark for identifying a valid feature and 1 mark for supporting specific W11 historical detail on each sub-question.</div>
-    <div class="wagoll">
-      <div class="wagoll-lbl">(a) Describe one feature of Portobello Road market in post-war Notting Hill. [2 / 2 Marks]</div>
-      <p style="margin: 0 0 8px 0;">One feature of Portobello Road market was its adaptation to serve Notting Hill’s diverse post-war migrant communities. Alongside longstanding Jewish, Irish, and Cockney traders, stalls and nearby grocers began stocking Caribbean yams, green bananas, saltfish, ackee, and scotch bonnet peppers so West Indian families could cook familiar home dishes.</p>
-      <div class="wagoll-lbl">(b) Describe one feature of the murder of Kelso Cochrane (May 1959) and its impact on Notting Hill. [2 / 2 Marks]</div>
-      <p style="margin: 0;">One feature of Kelso Cochrane’s murder on 17 May 1959 was how an unprovoked racist stabbing united North Kensington in peaceful defiance. Although no white attacker was ever convicted of killing the 32-year-old Antiguan carpenter on Southam Street, over 1,200 Black and white mourners marched silently along Ladbroke Grove to Kensal Green Cemetery and formed the Inter-Racial Friendship Co-ordinating Council.</p>
-    </div>
-  </div>
+  <div class="ms-sheet">
+    <header class="ms-header">
+      <div>
+        <div class="ms-kicker"><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Pearson Edexcel GCSE (9–1) History (1HI0)</div>
+        <h1>Hub Summative Mock Paper 3: 1963 Housing &amp; Fayre, Bristol Bus Boycott, Hostility &amp; Royal Power — Teacher Mark Scheme</h1>
+        <div class="ms-sub">Migrants in Britain, c800–present and Notting Hill, c1948–c1970 &bull; Boundary: c800–present</div>
+      </div>
+      <div class="ms-code-box">
+        <div class="ms-code-val">1HI0/13</div>
+        <div class="ms-code-meta">52 Marks (48 Content + 4 SPaG)</div>
+        <div class="ms-code-meta">1 hour 20 minutes</div>
+      </div>
+    </header>
 
-  <div class="q-card">
-    <div class="q-hdr"><span>Section A &bull; Question 2(a): Source Utility (Sources A &amp; B)</span><span>8 Marks (AO3)</span></div>
-    <div class="stem">How useful are Sources A and B for an enquiry into housing conditions and community relations in Notting Hill in the 1960s?</div>
-    <div class="rubric"><strong>Level 3 (6–8 Marks):</strong> Evaluates the utility of BOTH Sources A and B for the specified enquiry using valid criteria, integrating source content, provenance (nature/origin/purpose), and precise Notting Hill contextual knowledge.</div>
-    <div class="wagoll">
-      <div class="wagoll-lbl">Grade 9 Model Answer (8 / 8 Marks):</div>
-      <div><strong>Source A</strong> is highly useful for investigating housing conditions in 1960s Notting Hill because it provides systematic, street-level official evidence of severe overcrowding inside Houses in Multiple Occupation (HMOs). The Kensington Public Health Inspector records an average of twenty-six residents across nine rooms per Victorian terrace in Golborne and Colville, with thirteen of seventeen houses lacking baths or hot water and families relying on dangerous paraffin heaters while landlords extracted £28+ weekly per house. Contextual knowledge explains that Kensington’s five-year council-housing residency rule and private ‘colour bars’ trapped Caribbean migrants inside decontrolled furnished rooms exploited by landlords like Peter Rachman, directly prompting Bruce Kenrick to launch the Notting Hill Housing Trust in 1963. As an official statutory inspection record rather than partisan campaigning, Source A’s physical measurements are highly reliable—though it omits how tenants themselves organised mutual aid.<br><br><strong>Source B</strong> complements Source A by revealing how grassroots cultural initiatives fostered cross-community solidarity across those exact overcrowded streets by 1966. London-born organiser Rhaune Laslett describes launching the multi-ethnic Notting Hill Fayre explicitly to overcome external ‘slum and riot’ stigma, highlighting Trinidadian musician Russell Henderson’s steelband leading hundreds of Caribbean, Irish, Cypriot, and white residents dancing from Portobello Road toward Tavistock Square. From own knowledge, Henderson had already performed at Claudia Jones’s 1959 indoor St Pancras Caribbean Carnival, and merging Jones’s Trinidadian carnival tradition with Laslett’s 1966 street Fayre created the annual outdoor Notting Hill Carnival. Although Laslett writes proudly as the Fayre’s founder—slightly softening ongoing police tensions that soon erupted around the Mangrove Restaurant—together Sources A and B balance grim HMO deprivation with vibrant inter-communal street culture.</div>
+    <div class="ms-overview">
+      <strong>Examiner Marking Principles:</strong> Total is 52 marks (48 content + 4 SPaG on Q5 or Q6). Section A covers Notting Hill, c1948–c1970 (16 marks). Section B covers Migrants in Britain, c800–present (36 marks). Mark Q1(a) and Q1(b) independently. Do not compare Sources A and B in Q2(a).
     </div>
-  </div>
 
-  <div class="q-card">
-    <div class="q-hdr"><span>Section A &bull; Question 2(b): Follow-Up Investigation Table</span><span>4 Marks (AO3)</span></div>
-    <div class="stem">How could you follow up Source A to find out more about efforts to reform slum housing in Notting Hill in the 1960s?</div>
-    <div class="rubric">1m specific detail from Source A + 1m linked enquiry question + 1m specific contemporary archival record + 1m explanation of how it answers the question.</div>
-    <div class="wagoll">
-      <p style="margin: 0 0 4px 0;"><strong>1. Detail in Source A:</strong> “Thirteen of the seventeen houses possessed no fixed bath or hot-water geyser… despite gross weekly rents exceeding twenty-eight pounds per house.”</p>
-      <p style="margin: 0 0 4px 0;"><strong>2. Question I would ask:</strong> How effectively did charitable housing associations such as the Notting Hill Housing Trust purchase and convert overcrowded HMOs into self-contained family flats between 1963 and 1970?</p>
-      <p style="margin: 0 0 4px 0;"><strong>3. Type of source to use:</strong> Notting Hill Housing Trust (NHHT) annual property-acquisition ledgers, conversion accounts, and tenant rehousing case files (1963–70, Kensington Local Studies Archive).</p>
-      <p style="margin: 0;"><strong>4. How this helps:</strong> NHHT ledgers record exact numbers of Colville and Golborne houses bought, bathrooms and kitchens installed, fair weekly rents set, and families rehoused out of multi-occupied rooms by 1970.</p>
+    <section class="ms-section">
+    <div class="ms-section-bar">Section A: Notting Hill, c1948–c1970 (16 Marks)</div>
+    <div class="ms-sources-panel">
+      <div class="ms-panel-kicker">Sources &amp; Interpretations Reference</div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Source A <span class="ms-src-prov">&mdash; Royal Borough of Kensington Public Health Inspector report on Golborne and Colville terraces, 1963.</span></div>
+          
+          <div class="ms-src-text">In seventeen consecutive five-storey terraces originally erected for single prosperous households with basement servants, we recorded an average of twenty-six occupants per house divided across nine separately rented rooms. Thirteen of the seventeen houses possessed no fixed bath or hot-water geyser; families queued on half-landings beside coin-slot gas rings, paraffin heaters created acute fire hazards, and damp plaster peeled above children’s beds despite gross weekly rents exceeding twenty-eight pounds per house.</div>
+        </div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Source B <span class="ms-src-prov">&mdash; Rhaune Laslett’s account of the first multi-ethnic Notting Hill Neighborhood Children’s Fayre, September 1966.</span></div>
+          
+          <div class="ms-src-text">People outside North Kensington spoke of Notting Hill only as a place of slum landlords and the 1958 riots, so we invited every community—West Indian, Irish, Ukrainian, Cypriot, and Cockney—to bring music and stalls onto the streets for a week-long Fayre. When Trinidadian pan-player Russell Henderson led his steelband trio playing from Portobello Road down toward Tavistock Square, hundreds of Black and white families danced out of tenement doorways together behind the pans.</div>
+        </div>
     </div>
-  </div>
+    <article class="ms-question ms-keep-together" data-q-id="1a" data-rubric-key="edexcel_1hi0.p1_q1_feature_2m">
+      <div class="q-header">
+        <h2>Question 1(a) — Key Feature</h2>
+        <span class="marks-badge">2 Marks &bull; AO1: 2 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Describe one feature of Portobello Road market in post-war Notting Hill.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Key Feature (Historic Environment) Marking Grid">
+        <thead><tr><th style="width:14%;">Mark</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-mks">0</td><td>No rewardable material.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-mks">1</td><td>Identifies one valid feature relevant to the named site or topic, without supporting detail.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-mks">2</td><td>Identifies one valid feature and adds accurate, specific supporting detail that directly supplements it.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Award 1 mark for identifying a valid feature plus 1 mark for accurate supplementary detail strictly within the Historic Environment boundary. Mark (a) and (b) independently.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Adapted rapidly to serve Notting Hill’s diverse post-war migrant populations.</li>
+            <li>Joined longstanding Jewish, Irish, and Cockney stalls with Caribbean food sellers.</li>
+            <li>Stocked yams, green bananas, saltfish, ackee, and scotch bonnet peppers.</li>
+            <li>Helped West Indian households preserve home cooking and everyday community ties.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_feature_2" data-marks="2" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 2/2 Marks</span>
+            <span class="ms-wagoll-wc">34 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One feature was adapting stalls beside Jewish, Irish, and Cockney traders to stock Caribbean foods like yams, green bananas, saltfish, and ackee. This let West Indian families buy familiar ingredients easily around Notting Hill.</p>
+          </div>
+        </div>
+    </article>
 
-  <div class="q-card">
-    <div class="q-hdr"><span>Section B &bull; Question 3: Cross-Period Similarity / Difference</span><span>4 Marks (AO1: 2, AO2: 2)</span></div>
-    <div class="stem">Explain one way in which the impact of Viking settlers on York (c866–c1066) was similar to the impact of Asian migrants on Leicester (from 1945).</div>
-    <div class="rubric">1–2m generalised comparison; <strong>3–4m:</strong> Explains one clear shared/contrasting category supported by specific historical detail from BOTH named periods.</div>
-    <div class="wagoll">
-      <div class="wagoll-lbl">Grade 9 Model Answer (4 / 4 Marks):</div>
-      <div>One striking similarity was how both migrant communities revitalised their city’s manufacturing economy and transformed its streetscape into an international trading hub. In Viking York (Jorvik, c866–1066), Scandinavian settlers rebuilt street tenements like Coppergate into thriving workshops producing ironwork, combs, glass beads, and silver coins while linking York to North Sea, Baltic, and Arab trade routes. Similarly, in post-1945 Leicester—especially after expelled Ugandan Asians arrived in 1972—South and East African Asian entrepreneurs bought vacant inner-city hosiery and footwear factories and transformed decaying Belgrave Road into the prosperous ‘Golden Mile’ of sari boutiques, jewellers, and restaurants.</div>
-    </div>
-  </div>
+    <article class="ms-question ms-keep-together" data-q-id="1b" data-rubric-key="edexcel_1hi0.p1_q1_feature_2m">
+      <div class="q-header">
+        <h2>Question 1(b) — Key Feature</h2>
+        <span class="marks-badge">2 Marks &bull; AO1: 2 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Describe one feature of the murder of Kelso Cochrane (May 1959) and its impact on Notting Hill.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Key Feature (Historic Environment) Marking Grid">
+        <thead><tr><th style="width:14%;">Mark</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-mks">0</td><td>No rewardable material.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-mks">1</td><td>Identifies one valid feature relevant to the named site or topic, without supporting detail.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-mks">2</td><td>Identifies one valid feature and adds accurate, specific supporting detail that directly supplements it.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Award 1 mark for identifying a valid feature plus 1 mark for accurate supplementary detail strictly within the Historic Environment boundary. Mark (a) and (b) independently.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Antiguan carpenter Kelso Cochrane was stabbed in an unprovoked racist attack on 17 May 1959.</li>
+            <li>Police never arrested or convicted any white attacker for the killing.</li>
+            <li>Over 1,200 Black and white mourners walked silently along Ladbroke Grove to his funeral.</li>
+            <li>Galvanised local cooperation through the Inter-Racial Friendship Co-ordinating Council.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_feature_2" data-marks="2" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 2/2 Marks</span>
+            <span class="ms-wagoll-wc">36 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One feature was peaceful inter-racial unity after the unsolved racist stabbing of Antiguan carpenter Kelso Cochrane in May 1959. Over 1,200 Black and white mourners marched silently along Ladbroke Grove, forming the Inter-Racial Friendship Co-ordinating Council.</p>
+          </div>
+        </div>
+    </article>
 
-  <div class="q-card">
-    <div class="q-hdr"><span>Section B &bull; Question 4: Explain Why</span><span>12 Marks (AO1: 6, AO2: 6)</span></div>
-    <div class="stem">Explain why the equal rights campaign in Bristol in 1963 succeeded in ending the colour bar on the city’s buses.</div>
-    <div class="rubric"><strong>Level 4 (10–12 Marks):</strong> Three analytical causal paragraphs consistently directed at the conceptual focus, integrating independent own knowledge beyond the two stimulus bullets (capped at 8/12 if stimulus-only), each ending with a mini-judgement back to the exact question.</div>
-    <div class="wagoll">
-      <div class="wagoll-lbl">Grade 9 Model Answer (12 / 12 Marks):</div>
-      <div>First, disciplined grassroots leadership by the West Indian Development Council—Roy Hackett, Owen Henry, Audley Evans, and Prince Rowe—paired with spokesperson Paul Stephenson exposed the colour bar undeniably and sustained four months of united consumer pressure. After Stephenson arranged a test interview for qualified Jamaican-born youth worker Guy Bailey that Bristol Omnibus Company cancelled the moment managers realised Bailey was Black, Caribbean passengers boycotted city buses from April 1963 while St Pauls residents shared lifts, walked to work, and picketed depots peacefully.<br><br>Second, astute mobilisation of local, national, and international figures turned a regional transport dispute into an acute moral embarrassment for both the state-owned Tilling Group and the Transport and General Workers’ Union (TGWU). Bristol University students marched in solidarity, Labour leaders Harold Wilson and Tony Benn publicly condemned racial discrimination, Trinidadian cricketer Sir Learie Constantine intervened as High Commissioner, enabling national television and press coverage that undermined TGWU branch claims that white crews would walk out.<br><br>Finally, economic losses on inner-city routes combined with shifting national civil-rights momentum forced union and company retreat on 28 August 1963—the very day of Martin Luther King’s March on Washington. Faced with falling fare receipts, High Commission diplomacy, and national TGWU pressure overriding local branch prejudice, general manager Ian Patey announced the complete abolition of the colour bar, hiring Sikh graduate Raghbir Singh as Bristol’s first non-white bus conductor weeks later and directly inspiring Harold Wilson’s 1965 Race Relations Act.</div>
-    </div>
-  </div>
+    <article class="ms-question" data-q-id="2a" data-rubric-key="edexcel_1hi0.p1_q2a_utility_8m">
+      <div class="q-header">
+        <h2>Question 2(a) — Source Utility (Sources A &amp; B)</h2>
+        <span class="marks-badge">8 Marks &bull; AO3: 8 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">How useful are Sources A and B for an enquiry into housing conditions and community relations in Notting Hill in the 1960s? Explain your answer, using Sources A and B and your knowledge of the historical context.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Source Utility (Sources A &amp; B) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple judgement on usefulness based on undeveloped comments about content or generic provenance assertions (such as &quot;it is biased&quot;), with minimal contextual link.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–5</td><td>Judgement on usefulness supported by valid comments on content and/or provenance, using accurate contextual knowledge to evaluate typicality or accuracy; may be uneven across Sources A and B.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 3</td><td class="ms-mks">6–8</td><td>Developed judgement on usefulness for BOTH Sources A and B, integrating specific source content, active provenance evaluation tied to the enquiry, and precise contextual knowledge.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Best-fit across Content, specific Provenance (Nature, Origin, or Purpose affecting value for the enquiry), and qualitative Own Knowledge. Do NOT compare the two sources or add an overall conclusion.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Source A content: 26 occupants per nine-room house, 13 of 17 lacked baths, paraffin hazards, £28+ rents.</li>
+            <li>Source A NOP/context: statutory Kensington health inspection is reliable physical proof; misses five-year council rules and self-help.</li>
+            <li>Source B content: 1966 Fayre united West Indian, Irish, Ukrainian, Cypriot, and Cockney families behind Russell Henderson’s steelband.</li>
+            <li>Source B context: merged with Claudia Jones’s 1959 carnival tradition to build the annual Notting Hill Carnival.</li>
+            <li>Source B limitation: proud founder’s account softens ongoing policing tensions around All Saints Road.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_utility_8" data-marks="8" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 8/8 Marks</span>
+            <span class="ms-wagoll-wc">215 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Source A is very useful for showing severe overcrowding inside 1960s Notting Hill houses. The health inspector counts twenty-six people squeezed across nine rented rooms per house, thirteen of seventeen terraces lacking baths or hot water, dangerous paraffin heaters, and weekly rents above twenty-eight pounds. Own knowledge confirms Kensington’s five-year council residency rule and private colour bars trapped Caribbean migrants in expensive furnished rooms exploited by Peter Rachman, spurring Bruce Kenrick’s Notting Hill Housing Trust in 1963. Because this is an official statutory inspection written to record physical health hazards rather than campaign for votes, its measurements are highly reliable, though it misses how tenants supported each other.</p>
+            <p>Source B is also very useful for revealing growing cross-community warmth on those exact streets by 1966. Organiser Rhaune Laslett describes inviting West Indian, Irish, Ukrainian, Cypriot, and Cockney neighbours into a week-long Fayre, where Russell Henderson’s steelband led hundreds of Black and white residents dancing from Portobello Road toward Tavistock Square. Own knowledge shows Henderson had already played at Claudia Jones’s 1959 St Pancras Carnival, and blending Jones’s Caribbean tradition with Laslett’s street Fayre created Notting Hill Carnival. Written proudly by the event’s founder, Source B celebrates harmony and plays down continuing police conflict soon exploding around the Mangrove Restaurant, yet captures real community goodwill faithfully.</p>
+          </div>
+        </div>
+    </article>
 
-  <div class="q-card">
-    <div class="q-hdr"><span>Section B &bull; Question 5 (Option 1): Evaluative Essay</span><span>16 Marks + 4 SPaG = 20 Marks</span></div>
-    <div class="stem">‘Migrants in nineteenth-century Liverpool and the East End of London faced hostility mainly because of economic competition for jobs and housing.’ How far do you agree? Explain your answer.</div>
-    <div class="rubric"><strong>Level 4 (13–16 Marks) + 4 SPaG:</strong> Sustained evaluative argument testing the stated factor against rival factors across the whole named timespan using explicit judgement criteria + accurate specialist terminology.</div>
-    <div class="wagoll">
-      <div class="wagoll-lbl">Grade 9 Model Answer (20 / 20 Marks):</div>
-      <div>Fierce competition for casual wages and scarce working-class housing formed the everyday trigger for anti-migrant resentment in both Victorian Liverpool and late nineteenth-century East London, yet economic grievances only hardened into organised hostility because deep-seated religious sectarianism, antisemitic stereotypes, and sensationalist newspapers framed newcomers as an alien threat.<br><br>Undoubtedly, acute material pressure around docks, workshops, and slum courts fueled friction among Britain’s poorest urban workers. In Liverpool after 1845, hundreds of thousands of impoverished Irish famine arrivals crowded damp Scotland Road cellar dwellings and competed daily at dock gates for casual stevedore shifts, sparking accusations of wage undercutting alongside 1919 port riots later aimed at Black and Chinese sailors. Likewise, when over 120,000 Russian and Polish Jews settled in just two square miles of Whitechapel, Spitalfields, and Stepney after 1881, soaring ‘key-money’ rents in rookeries and long hours in small subdividing tailoring workshops led East End tradesmen and the 1901 British Brothers’ League (45,000 signatures) to blame ‘destitute aliens’ for sweated wages.<br><br>However, economic competition alone cannot account for why Irish Catholics and Ashkenazi Jews suffered far sharper hostility than German clerks or Scottish internal migrants. In Liverpool, entrenched Protestant–Catholic sectarianism imported alongside Orange lodges and Tory Protestant preachers fuelled recurring sectarian riots, separate schooling disputes, and <em>Punch</em> cartoons depicting Irish migrants as simianised Fenian rebels or carriers of ‘Irish typhus’ in 1847.<br><br>Similarly, in London’s East End, linguistic and religious visibility—Yiddish street signs, Saturday Sabbath observance, and kosher butchers—combined with ancient antisemitic prejudices and press hysteria (even falsely blaming Jewish ‘Leather Apron’ suspects during the 1888 Whitechapel murders) despite Charles Booth’s surveys proving Jewish tailors filled a distinct ready-made garment niche rather than stealing English factory jobs. Overall, overcrowded slums and casual labour markets supplied the spark, yet religious, racial, and press prejudice directed blame specifically onto Irish and Jewish neighbours.</div>
-    </div>
-  </div>
+    <article class="ms-question ms-keep-together" data-q-id="2b" data-rubric-key="edexcel_1hi0.p1_q2b_followup_4m">
+      <div class="q-header">
+        <h2>Question 2(b) — Historic Environment Follow-Up</h2>
+        <span class="marks-badge">4 Marks &bull; AO3: 4 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">How could you follow up Source A to find out more about efforts to reform slum housing in Notting Hill in the 1960s? In your answer, you must give the question you would ask and the type of source you could use.</div>
+      
+      <div class="ms-followup-stems"><div>1. Detail in Source A that I would follow up:</div><div>2. Question I would ask:</div><div>3. What type of source I could use:</div><div>4. How this might help answer my question:</div></div>
+      <table class="ms-rubric-table" aria-label="Historic Environment Follow-Up Marking Grid">
+        <thead><tr><th style="width:14%;">Step</th><th style="width:11%;text-align:center;">Mark</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#ffffff;"><td class="ms-lvl">1. Detail</td><td class="ms-mks">1</td><td>Selects a valid specific detail from the source content relevant to the enquiry focus.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">2. Question</td><td class="ms-mks">1</td><td>Poses a clear historical enquiry question linked directly to the selected detail and wider enquiry.</td></tr>
+          <tr style="background:#ffffff;"><td class="ms-lvl">3. Source</td><td class="ms-mks">1</td><td>Names a specific, already-existing historical source or archival record type suited to answering the question.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">4. How it helps</td><td class="ms-mks">1</td><td>Explains clearly what specific evidence inside the chosen source would help answer the enquiry question.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Four linked 1-mark steps. Part (a) must come from source content (not provenance); Part (c) must name a specific existing archival record (not generic websites or interviews).</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Direct detail from Source A on missing baths, hot water, coin-slot gas rings, or £28+ rents.</li>
+            <li>Enquiry question focusing on charitable conversions or fair-rent rehousing from 1963 to 1970.</li>
+            <li>Specific archive: Notting Hill Housing Trust acquisition ledgers and rehousing files at Kensington Local Studies Archive.</li>
+            <li>Explain how ledgers quantify houses bought, bathrooms installed, and families rehoused.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_followup_4" data-marks="4" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 4/4 Marks</span>
+            <span class="ms-wagoll-wc">87 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Detail: Thirteen of seventeen houses lacked a fixed bath or hot-water geyser despite rents topping twenty-eight pounds weekly.</p>
+            <p>Question: How effectively did the Notting Hill Housing Trust buy and convert overcrowded houses into fair-rent flats between 1963 and 1970?</p>
+            <p>Type of source: Notting Hill Housing Trust property-acquisition ledgers and rehousing case files at Kensington Local Studies Archive.</p>
+            <p>How it helps: These ledgers count exactly how many Golborne and Colville houses were purchased, fitted with bathrooms and kitchens, and let to rehoused families at fair rents by 1970.</p>
+          </div>
+        </div>
+    </article>
+  </section>
 
-  <div class="q-card">
-    <div class="q-hdr"><span>Section B &bull; Question 6 (Option 2): Evaluative Essay</span><span>16 Marks + 4 SPaG = 20 Marks</span></div>
-    <div class="stem">‘Across the period c800–c1700, the attitude of the monarch was the decisive factor determining whether migrants were welcomed in England.’ How far do you agree? Explain your answer.</div>
-    <div class="rubric"><strong>Level 4 (13–16 Marks) + 4 SPaG:</strong> Sustained evaluative argument testing the stated factor against rival factors across the whole named timespan using explicit judgement criteria + accurate specialist terminology.</div>
-    <div class="wagoll">
-      <div class="wagoll-lbl">Grade 9 Model Answer (20 / 20 Marks):</div>
-      <div>Across the nine centuries between c800 and c1700, royal prerogative—exercised through charters, invitations, Letters Patent, and expulsion edicts—set the overarching legal framework governing migrant safety, yet local craft guilds, popular xenophobia, religious alignment, and military conquest repeatedly overrode or constrained what monarchs intended.<br><br>On one hand, personal royal decisions could transform a migrant community’s fortunes overnight. William I invited Rouen Jews after 1066 and Henry I’s charter protected their worship and movement, whereas Henry III’s crushing tallages and Edward I’s 1275 Statute of Jewry and 1290 Edict of Expulsion destroyed Anglo-Jewry completely for 366 years. Conversely, Edward III’s 1337 invitation protected Flemish weaver John Kempe; Edward VI’s 1550 charter founded London’s Stranger churches; Elizabeth I’s 1561 Letters Patent settled Flemish and Walloon weavers in Sandwich and Canterbury; Henry VIII personally paid court trumpeter John Blanke; Oliver Cromwell informally readmitted Jews in 1656; and Charles II and William III raised £40,000+ to welcome Huguenot refugees after 1685.<br><br>On the other hand, royal favour frequently failed to shield migrants from violent local hostility, urban guild monopolies, and parliamentary taxation. Despite royal protection, crusading mobs and indebted northern barons massacred York’s Jews at Clifford’s Tower in 1190; despite Edward III’s cloth charters, jealous London weavers slaughtered dozens of Flemings during the 1381 Peasants’ Revolt; London apprentices rioted against protected foreign artisans on Evil May Day (1517); Fenlanders sabotaged Charles I’s Dutch engineer Cornelius Vermuyden in the 1630s; and Parliament forced the Crown to levy Alien Subsidies in 1440 and stalled the 1709 Foreign Protestants Naturalisation Act.<br><br>Furthermore, during the earliest medieval centuries (c800–1066), migration was settled by military force rather than English royal invitation: Viking armies conquered Jorvik and compelled King Alfred to concede the Danelaw at Wedmore (878), before Duke William conquered the English Crown itself in 1066. Overall, after 1066 the monarch’s attitude decided legal entry and survival at state level, yet everyday welcome on the street depended heavily on guild economics and shared religion.</div>
-    </div>
-  </div>
+  <section class="ms-section ms-section-break">
+    <div class="ms-section-bar">Section B: Migrants in Britain, c800–present (36 Marks incl. 4 SPaG)</div>
+    
+    <article class="ms-question ms-keep-together" data-q-id="3" data-rubric-key="edexcel_1hi0.p1_q3_compare_4m">
+      <div class="q-header">
+        <h2>Question 3 — Similarity / Difference</h2>
+        <span class="marks-badge">4 Marks &bull; AO1: 2 marks • AO2: 2 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Explain one way in which the impact of Viking settlers on York (c866–c1066) was similar to the impact of Asian migrants on Leicester (from 1945).</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Similarity or Difference Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple or generalised statement of similarity or difference, or accurate historical detail from only one period without an explained comparison.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Clearly explains one valid similarity or difference (AO2), supported by accurate, specific historical detail from BOTH named periods (AO1).</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> One well-supported comparison earns full 4/4. Accurate detail from only one period caps at Level 1.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Shared impact: both revitalised local industry and built thriving international shopping and trade streets.</li>
+            <li>Viking York detail: Coppergate workshops made combs, ironwork, beads, and silver coins linked to North Sea trade.</li>
+            <li>Asian Leicester detail: after 1972 Ugandan Asians arrived, entrepreneurs bought empty hosiery factories.</li>
+            <li>Transformed Belgrave Road into the prosperous Golden Mile of sari shops, jewellers, and restaurants.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_comparison_4" data-marks="4" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 4/4 Marks</span>
+            <span class="ms-wagoll-wc">79 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One similarity was that both groups revived manufacturing and built lively trading streets with global links. In Viking York from c866 to c1066, settlers turned Coppergate into busy workshops crafting ironwork, bone combs, beads, and silver coins tied to North Sea and Baltic trade. Similarly, in post-1945 Leicester, South and East African Asian migrants, including expelled Ugandan Asians in 1972, bought empty hosiery factories and transformed Belgrave Road into the thriving Golden Mile of sari shops, jewellers, and restaurants.</p>
+          </div>
+        </div>
+    </article>
 
-  <footer style="margin-top: 14px; border-top: 1px solid #cbd5e1; padding-top: 6px; font-size: 7.4pt; color: #64748b; text-align: center;">
-    Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Limited. Independent commercial publication by The History Revision Hub; not endorsed by Pearson.
-  </footer>
+    <article class="ms-question" data-q-id="4" data-rubric-key="edexcel_1hi0.p1_q4_explain_12m">
+      <div class="q-header">
+        <h2>Question 4 — Explain Why</h2>
+        <span class="marks-badge">12 Marks &bull; AO1: 6 marks • AO2: 6 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Explain why the equal rights campaign in Bristol in 1963 succeeded in ending the colour bar on the city’s buses.</div>
+      <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> organisation by the West Indian Development Council and Paul Stephenson &bull; media coverage and national political support <em>(plus information of your own)</em></div>
+      
+      <table class="ms-rubric-table" aria-label="Explain Why (Causation / Change) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–3</td><td>Simple or generalised comment about causes or change; limited, unspecific historical knowledge.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">4–6</td><td>Identifies and describes relevant reasons using accurate detail, but analytical links back to the question focus remain implicit or underdeveloped.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">7–9</td><td>Explains causes or change clearly using accurate, relevant knowledge. Note: fewer than three aspects of content caps responses at 8/12.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">10–12</td><td>Analytical explanation with a consistent, directed line of reasoning addressing at least three distinct aspects, supported by precise, wide-ranging knowledge.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Three-aspect ceiling: responses addressing fewer than three distinct aspects of content are capped at Level 3 (max 8/12) even if analytical. Use three PEEL paragraphs with explicit wrap-up links.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Roy Hackett, Owen Henry, Audley Evans, and Prince Rowe led the WIDC alongside spokesperson Paul Stephenson.</li>
+            <li>Test interview for Guy Bailey exposed the company’s colour bar clearly; four-month peaceful bus boycott followed.</li>
+            <li>Bristol University students marched; Labour leaders Harold Wilson and Tony Benn condemned the policy.</li>
+            <li>Sir Learie Constantine intervened as High Commissioner, generating wide national TV and newspaper scrutiny.</li>
+            <li>Third aspect: lost fare income plus US civil-rights momentum pushed company and union retreat.</li>
+            <li>28 August 1963: manager Ian Patey ended the colour bar; Raghbir Singh became first non-white conductor.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_12m_explain" data-marks="12" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 12/12 Marks</span>
+            <span class="ms-wagoll-wc">254 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One reason the 1963 Bristol equal rights campaign succeeded was tight, disciplined organisation by the West Indian Development Council and Paul Stephenson. Roy Hackett, Owen Henry, Audley Evans, and Prince Rowe worked with Stephenson to arrange a test interview for qualified Jamaican-born Guy Bailey. When Bristol Omnibus Company abruptly cancelled the interview upon learning Bailey was Black, the council exposed racial discrimination clearly and sustained a peaceful four-month bus boycott across St Pauls. Therefore, organised local leadership directly drove the campaign’s success.</p>
+            <p>A second reason was wide media coverage and strong national political backing that embarrassed both the company and union. Bristol University students marched in solidarity, Labour leaders Harold Wilson and Tony Benn spoke out publicly, and Trinidadian High Commissioner Sir Learie Constantine added valuable diplomatic weight. Television and national newspaper stories challenged local Transport and General Workers’ Union excuses that white crews would strike, forcing national union leaders to reject racial bans openly. Consequently, media pressure and political support pushed Bristol towards ending the colour bar.</p>
+            <p>A third reason was falling company profits combined with rising international civil-rights momentum. Losing fares along busy inner-city routes worried the state-owned Tilling Group financially, while national union bosses stepped in to override local branch prejudice. On 28 August 1963, the exact day of Martin Luther King’s March on Washington, general manager Ian Patey officially scrapped the colour bar, and Sikh graduate Raghbir Singh soon joined as Bristol’s first non-white bus conductor. As a result, economic pressure and civil-rights momentum completed the campaign’s victory in 1963.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="5" data-rubric-key="edexcel_1hi0.p1_q56_agree_16m_spag">
+      <div class="q-header">
+        <h2>Question 5 (EITHER) — Evaluative Essay (+4 SPaG)</h2>
+        <span class="marks-badge">16 Marks + 4 SPaG &bull; AO1: 6 marks • AO2: 10 marks • +4 SPaG</span>
+      </div>
+      <div class="q-stem">‘Migrants in nineteenth-century Liverpool and the East End of London faced hostility mainly because of economic competition for jobs and housing.’ How far do you agree? Explain your answer.</div>
+      <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> casual dock labour and tenements &bull; anti-Catholic sectarianism and antisemitism <em>(plus information of your own)</em></div>
+      
+      <table class="ms-rubric-table" aria-label="Evaluative Judgement Essay (+4 SPaG) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–4</td><td>Simple or generalised answer with limited knowledge and little attempt to weigh arguments or reach a supported judgement.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">5–8</td><td>Describes relevant developments with accurate knowledge; judgement is simple or unsubstantiated and analytical links stay implicit.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">9–12</td><td>Explains arguments on both sides with accurate knowledge and offers a reasoned judgement. Note: fewer than three distinct aspects caps responses at 11/16.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">13–16</td><td>Sustained analytical evaluation weighing at least three distinct aspects and counter-arguments against clear criteria, supported by wide-ranging precise knowledge and a justified verdict.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Three-aspect ceiling: fewer than three distinct aspects caps responses at Level 3 (max 11/16). Answer EITHER Question 5 OR Question 6 (+4 SPaG).</div>
+      <table class="ms-spag-table" aria-label="SPaG Performance Grid (0–4 Marks)">
+        <thead><tr><th style="width:12%;text-align:center;">SPaG</th><th>SPaG Performance Grid (0–4 Marks)</th></tr></thead>
+        <tbody>
+          <tr style="background:#ffffff;"><td class="ms-mks" style="width:12%;">0</td><td>No rewardable material, or response does not meet the threshold criteria for SPaG.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-mks" style="width:12%;">1</td><td>Threshold performance: spelling and punctuation are reasonably accurate and meaning is generally clear, though specialist terms are limited.</td></tr>
+          <tr style="background:#ffffff;"><td class="ms-mks" style="width:12%;">2–3</td><td>Intermediate performance: spelling and punctuation show considerable accuracy, meaning is consistently clear, and a sound range of historical terms is used.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-mks" style="width:12%;">4</td><td>High performance: spelling and punctuation are consistently accurate with effective control of grammar, using a wide range of specialist historical terms naturally.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Economic spark: Irish famine arrivals crowded Scotland Road cellars competing for casual Liverpool dock shifts.</li>
+            <li>120,000+ Jewish refugees crowded Whitechapel and Spitalfields rookeries; 1901 British Brothers’ League targeted sweated wages.</li>
+            <li>Liverpool sectarianism: Orange lodges, Protestant preachers, and Punch cartoons attacking Irish Catholics and typhus.</li>
+            <li>East End antisemitism: Yiddish signs, Sabbath observance, and false 1888 Whitechapel Leather Apron rumours.</li>
+            <li>Charles Booth’s surveys showed Jewish tailors filled distinct ready-made garment work rather than stealing English jobs.</li>
+            <li>Balanced verdict contrasting material competition as trigger against religious and press prejudice targeting specific groups.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_16m_agree" data-marks="16" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 16/16 (+4 SPaG) Marks</span>
+            <span class="ms-wagoll-wc">336 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>I partly agree that economic competition for jobs and housing drove hostility in nineteenth-century Liverpool and London’s East End. Fierce pressure over casual wages and crowded slums sparked everyday resentment, yet deep religious sectarianism, ancient antisemitism, and hostile newspapers decided which specific communities took the blame.</p>
+            <p>On the one hand, real material competition hit Britain’s poorest urban neighbourhoods extremely hard. After Ireland’s Great Famine began in 1845, hundreds of thousands of desperate arrivals crowded damp Scotland Road cellars in Liverpool and competed at dock gates for casual daily shifts, sparking angry accusations of undercutting wages. Similarly, when over one hundred and twenty thousand Russian and Polish Jews settled across barely two square miles of Whitechapel, Spitalfields, and Stepney after 1881, soaring rents and long hours in small tailoring workshops fuelled the British Brothers’ League campaign of 1901 blaming newcomers for sweated pay.</p>
+            <p>On the other hand, job rivalry alone cannot explain why Irish Catholics and Jews faced far harsher abuse than Scottish or German arrivals. In Liverpool, fierce Protestant and Catholic sectarianism grew around Orange lodges and hostile preachers, triggering violent street riots and separate school rows. Meanwhile, Punch cartoons regularly mocked Irish migrants as dangerous rebels or blamed them for spreading typhus during 1847, proving deep cultural and religious prejudice operated far beyond dock wages.</p>
+            <p>A third factor in London’s East End was visible cultural difference magnified by ancient antisemitism and sensational press coverage. Yiddish shop signs, Saturday Sabbath observance, and kosher butchers made Jewish refugees stand out easily from English neighbours. During the 1888 Whitechapel murders, newspapers even whipped up false rumours blaming a Jewish Leather Apron suspect, even though Charles Booth’s social survey showed Jewish tailors mostly built a separate ready-made clothing trade rather than taking English factory jobs.</p>
+            <p>Overall, judging by what created daily anger among struggling neighbours, scarce housing and casual jobs lit the initial spark. Looking closely at why Irish and Jewish residents specifically suffered organised abuse, however, religious sectarianism, antisemitism, and press scapegoating were equally decisive across both cities.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="6" data-rubric-key="edexcel_1hi0.p1_q56_agree_16m_spag">
+      <div class="q-header">
+        <h2>Question 6 (OR) — Evaluative Essay (+4 SPaG)</h2>
+        <span class="marks-badge">16 Marks + 4 SPaG &bull; AO1: 6 marks • AO2: 10 marks • +4 SPaG</span>
+      </div>
+      <div class="q-stem">‘Across the period c800–c1700, the attitude of the monarch was the decisive factor determining whether migrants were welcomed in England.’ How far do you agree? Explain your answer.</div>
+      <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> royal charters, Letters Patent, and the 1290 Expulsion &bull; local communities, craft guilds, and Parliament <em>(plus information of your own)</em></div>
+      
+      <table class="ms-rubric-table" aria-label="Evaluative Judgement Essay (+4 SPaG) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–4</td><td>Simple or generalised answer with limited knowledge and little attempt to weigh arguments or reach a supported judgement.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">5–8</td><td>Describes relevant developments with accurate knowledge; judgement is simple or unsubstantiated and analytical links stay implicit.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">9–12</td><td>Explains arguments on both sides with accurate knowledge and offers a reasoned judgement. Note: fewer than three distinct aspects caps responses at 11/16.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">13–16</td><td>Sustained analytical evaluation weighing at least three distinct aspects and counter-arguments against clear criteria, supported by wide-ranging precise knowledge and a justified verdict.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Three-aspect ceiling: fewer than three distinct aspects caps responses at Level 3 (max 11/16). Answer EITHER Question 5 OR Question 6 (+4 SPaG).</div>
+      <table class="ms-spag-table" aria-label="SPaG Performance Grid (0–4 Marks)">
+        <thead><tr><th style="width:12%;text-align:center;">SPaG</th><th>SPaG Performance Grid (0–4 Marks)</th></tr></thead>
+        <tbody>
+          <tr style="background:#ffffff;"><td class="ms-mks" style="width:12%;">0</td><td>No rewardable material, or response does not meet the threshold criteria for SPaG.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-mks" style="width:12%;">1</td><td>Threshold performance: spelling and punctuation are reasonably accurate and meaning is generally clear, though specialist terms are limited.</td></tr>
+          <tr style="background:#ffffff;"><td class="ms-mks" style="width:12%;">2–3</td><td>Intermediate performance: spelling and punctuation show considerable accuracy, meaning is consistently clear, and a sound range of historical terms is used.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-mks" style="width:12%;">4</td><td>High performance: spelling and punctuation are consistently accurate with effective control of grammar, using a wide range of specialist historical terms naturally.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Royal power: William I invited Rouen Jews; Henry I protected them; Edward I expelled them in 1290.</li>
+            <li>Elizabeth I’s 1561 Letters Patent welcomed Flemings; Cromwell readmitted Jews in 1656; William III aided Huguenots.</li>
+            <li>Local backlash overrode kings: 1190 York massacre, 1381 Fleming murders, 1517 Evil May Day apprentice riots.</li>
+            <li>Fenlanders sabotaged Vermuyden’s drainage works; Parliament levied 1440 Alien Subsidies and blocked 1709 naturalisation.</li>
+            <li>Early conquest era c800–1066: Vikings forced the Danelaw at Wedmore; Normans seized the Crown itself in 1066.</li>
+            <li>Balanced verdict contrasting state legal permission with street-level guild economics and religion.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_16m_agree" data-marks="16" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 16/16 (+4 SPaG) Marks</span>
+            <span class="ms-wagoll-wc">336 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>I partly agree that the monarch’s attitude decided whether migrants were welcomed between c800 and c1700. After 1066 royal charters and expulsion orders controlled legal entry into England, yet craft guilds, local riots, Parliament, and early military conquest repeatedly limited or overrode royal wishes on the ground.</p>
+            <p>On the one hand, monarchs repeatedly shaped migrant safety directly through royal law and charters. William I invited Rouen Jews after 1066 and Henry I’s charter protected their trade, whereas Edward I’s 1275 Statute of Jewry and 1290 Expulsion ended England’s medieval Jewish community completely. Later, Edward III invited Flemish weavers in 1337, Edward VI chartered London’s Stranger churches in 1550, Elizabeth I issued the 1561 Letters Patent for Sandwich, Cromwell informally readmitted Jews in 1656, and William III backed Huguenot refugees with generous royal briefs.</p>
+            <p>On the other hand, local communities and angry craft guilds frequently defied royal protection directly on the streets. Despite charters promising safety, northern mobs killed York’s Jews at Clifford’s Tower in 1190, and resentful London weavers murdered dozens of Flemings during the 1381 Peasants’ Revolt. In 1517, apprentices attacked protected foreign craftsmen during Evil May Day, while Fenland locals smashed Dutch drainage channels built for Charles I by Cornelius Vermuyden throughout the 1630s.</p>
+            <p>A third crucial factor was Parliament and early medieval conquest limiting royal freedom completely. Parliament pressured monarchs by passing Alien Subsidies taxing foreign residents from 1440 and later blocked naturalisation plans for poor refugees. Moreover, between c800 and 1066, migration did not depend on English royal welcome at all: Viking armies forced King Alfred to concede the Danelaw in 878, and Duke William conquered England’s throne itself in 1066.</p>
+            <p>Overall, judging by formal legal permission to enter and settle after 1066, English monarchs held decisive state power. Judging by everyday safety and genuine welcome inside towns and villages across all nine centuries, however, local guilds, shared religion, Parliament, and military force mattered just as much as the Crown. Neither factor worked alone across this long medieval and early modern span.</p>
+          </div>
+        </div>
+    </article>
+  </section>
+
+    <footer class="ms-footer">
+      HistoryStep • Independent Practice Resource (aligned to Pearson Edexcel GCSE History 1HI0) • Not affiliated with or endorsed by Pearson Education Ltd.
+    </footer>
+  </div>
 </body>
 </html>

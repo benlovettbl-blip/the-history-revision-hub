@@ -1,0 +1,509 @@
+{
+  "unit_id": "british_america",
+  "board": "edexcel_1hi0",
+  "option_code": "1HI0/P2",
+  "unit_title": "British America, 1713–83: empire and revolution",
+  "spec_boundary": "1713–83",
+  "mocks": [
+    {
+      "id": "british_america_mock_a",
+      "wave": "1a",
+      "title": "Hub Summative Mock Paper A: Piracy, Pontiac’s Rebellion & Saratoga",
+      "paper_html": "public/units/british_america/british_america_mock_a.html",
+      "ms_html": "public/units/british_america/british_america_mock_a_mark_scheme.html",
+      "pdf_path": "public/pdfs/mocks/british_america/british_america_mock_a_mark_scheme.pdf",
+      "total_marks": 32,
+      "spag_marks": 0,
+      "time_label": "55 minutes",
+      "marking_overview": "Apply positive best-fit marking within the 1713–83 boundary. Zero SPaG marks on Paper 2 Period Study. Mark Q1(a) and Q1(b) independently (4m each). All three Q3 options are provided below.",
+      "sections": [
+        {
+          "heading": "Paper 2 Period Study: British America, 1713–83 (32 Marks)",
+          "questions": [
+            {
+              "q_id": "1a",
+              "q_label": "Question 1(a) — Consequence",
+              "rubric_key": "edexcel_1hi0.p2p_q1_consequence_4m",
+              "stem": "Explain one consequence of the suppression of piracy in American waters by the early 1720s.",
+              "indicative_content": [
+                "George I’s 1717 royal pardon split pirate crews while Royal Navy patrols hunted remaining captains.",
+                "Virginia Governor Spotswood funded the November 1718 attack killing Blackbeard at Ocracoke Inlet.",
+                "Major pirate fleets vanished from colonial sea lanes across the Chesapeake and Caribbean.",
+                "Atlantic shipping grew safer with lower insurance costs and steadier colonial tobacco trade."
+              ],
+              "wagoll_paragraphs": [
+                "One consequence of the suppression of piracy was safer Atlantic shipping and steadier colonial trade with Britain. After King George I offered pardons in 1717 and Virginia Governor Spotswood funded the attack that killed Blackbeard at Ocracoke Inlet in November 1718, major pirate fleets disappeared. Consequently, Chesapeake tobacco convoys sailed with lower insurance costs and stronger royal confidence."
+              ]
+            },
+            {
+              "q_id": "1b",
+              "q_label": "Question 1(b) — Consequence",
+              "rubric_key": "edexcel_1hi0.p2p_q1_consequence_4m",
+              "stem": "Explain one consequence of Pontiac’s Rebellion for British policy in North America.",
+              "indicative_content": [
+                "Allied Great Lakes nations captured eight British frontier forts within weeks in 1763.",
+                "Alarmed London ministers about the high financial and human cost of endless frontier wars.",
+                "Produced the Royal Proclamation of October 1763 closing lands west of the Appalachians to settlers.",
+                "Prompted Britain to keep ten thousand troops permanently in America, sparking new colonial taxes."
+              ],
+              "wagoll_paragraphs": [
+                "One consequence of Pontiac’s Rebellion was the Royal Proclamation of October 1763 closing lands west of the Appalachian Mountains to colonial settlement. Seeing allied Great Lakes nations capture eight smaller British forts within weeks alarmed London ministers about the cost of frontier war. Consequently, Britain stationed ten thousand troops permanently in America and began searching for new colonial tax revenue."
+              ]
+            },
+            {
+              "q_id": "2",
+              "q_label": "Question 2 — Analytical Narrative Account",
+              "rubric_key": "edexcel_1hi0.p2p_q2_narrative_8m",
+              "stem": "Write a narrative account analysing the key events in the War of Independence in the years 1776–79.",
+              "stimulus_bullets": [
+                "the Declaration of Independence (1776)",
+                "Saratoga (1777)"
+              ],
+              "indicative_content": [
+                "Early 1776: Thomas Paine’s Common Sense sells over 120,000 copies, swinging opinion toward independence.",
+                "4 July 1776: Congress adopts the Declaration of Independence; Britain captures New York City that summer.",
+                "Washington saves Patriot morale at Trenton and rebuilds discipline under von Steuben at Valley Forge.",
+                "Autumn 1777: Howe sails for Philadelphia instead of meeting Burgoyne along the Hudson.",
+                "17 October 1777: Burgoyne surrenders nearly 6,000 troops at Saratoga, transforming war prospects.",
+                "France signs a formal alliance in February 1778, followed by Spain in 1779, stretching Britain globally."
+              ],
+              "wagoll_paragraphs": [
+                "The conflict turned sharply toward permanent separation in early 1776 when Thomas Paine’s Common Sense mocked hereditary monarchy in plain English and sold over one hundred and twenty thousand copies. Soon afterwards, Congress adopted the Declaration of Independence on 4 July 1776, grounding separation firmly in natural rights and government by consent. However, Britain’s massive fleet seized New York City that summer, pushing George Washington’s ragged army across New Jersey through freezing, demoralising winter retreats.",
+                "Washington saved Patriot morale with a daring surprise raid at Trenton before surviving the bitter winter at Valley Forge, where Baron von Steuben drilled recruits into disciplined Continental soldiers. Meanwhile, in autumn 1777, British General Burgoyne marched south from Canada expecting General Howe to join him along the Hudson River. When Howe sailed for Philadelphia instead, Burgoyne ran out of supplies and surrendered nearly six thousand soldiers at Saratoga on 17 October 1777.",
+                "Saratoga proved the decisive turning point that brought powerful global allies into the war against Britain. Seeing America capture a full royal army, France signed a formal alliance in February 1778, supplying ships, gunpowder, and troops under Rochambeau. Spanish involvement widened the conflict further in 1779 alongside attacks on Gibraltar and the Gulf Coast, stretching British naval power thinly across the globe."
+              ]
+            },
+            {
+              "q_id": "3",
+              "q_label": "Question 3 — Importance (Answer Two of Three Options)",
+              "rubric_key": "edexcel_1hi0.p2p_q3_importance_8m",
+              "stem": "Explain two of the following (8 marks each):",
+              "options": [
+                {
+                  "option_label": "Option A",
+                  "stem": "The importance of expansion and immigration for the pattern of settlement in 1713–41.",
+                  "indicative_content": [
+                    "Colonial population more than doubled from around 360,000 to over 900,000 between 1713 and 1741.",
+                    "Tens of thousands of Scots-Irish and German migrants arrived through busy ports like Philadelphia.",
+                    "Crowded coastal plots pushed newcomers south down the Great Wagon Road into the backcountry.",
+                    "Backcountry settlers clashed with eastern colonial assemblies over taxes, roads, and frontier forts.",
+                    "Expansion encroached directly on Cherokee and Haudenosaunee hunting grounds, driving tension."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, rapid immigration was vital for the pattern of settlement because it pushed British America far beyond its older coastal estates and busy Atlantic port towns. Between 1713 and 1741, tens of thousands of Scots-Irish and German families sailed through ports such as Philadelphia, helping drive colonial population from roughly three hundred and sixty thousand to over nine hundred thousand. As prime coastal plots grew expensive and crowded, land-hungry newcomers moved inland down the Great Wagon Road to clear family farms along the rugged Appalachian backcountry.",
+                    "Second, inland expansion mattered deeply because it sharpened regional, political, and racial divisions across the settled colonies. Poorer frontier settlers demanded roads, forts, and fairer voting seats, frequently clashing with wealthy eastern assemblies reluctant to raise coastal taxes for western defence. At the same time, clearing new farmland pushed white settlement directly onto ancestral hunting grounds claimed by Cherokee and Haudenosaunee nations, fuelling severe border insecurity and retaliation. Consequently, immigration and expansion created a wealthier, far larger, yet much more deeply divided pattern of colonial settlement by 1741. Those regional tensions between western settlers and eastern assemblies persisted right up to the Revolution."
+                  ]
+                },
+                {
+                  "option_label": "Option B",
+                  "stem": "The importance of the Enlightenment for colonial society in the years 1742–64.",
+                  "indicative_content": [
+                    "Spread literacy, reason, and science, supporting over twenty-five colonial newspapers by 1763.",
+                    "Subscription lending libraries allowed ordinary tradesmen to read history, law, and science.",
+                    "Benjamin Franklin modelled civic improvement through printing, invention, and public hospitals.",
+                    "Print culture fostered shared political debate around natural rights and questioning authority.",
+                    "Even after the 1754 Albany Plan failed, shared ideas laid foundations for resisting British taxes."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, Enlightenment ideas transformed colonial society between 1742 and 1764 by expanding public access to knowledge, science, and practical problem-solving far beyond wealthy elites. Rising white literacy supported more than twenty-five busy colonial newspapers by 1763, while subscription lending libraries let ordinary tradesmen and artisans borrow expensive history, law, and philosophy books. Leading figures such as Benjamin Franklin linked printing, practical scientific invention, and civic projects including Philadelphia’s first public hospital and fire company, teaching colonists to value reasoned evidence and improvement over blindly accepting inherited tradition.",
+                    "Second, this growing print culture mattered deeply because it gave colonists living across thirteen separate provinces a shared language for debating government and questioning distant authority. Although colonial assemblies rejected Franklin’s 1754 Albany Plan in order to protect their own local tax powers, newspapers spread Enlightenment ideas of natural rights, consent, and balanced law throughout towns, coffeehouses, and taverns. Consequently, the Enlightenment built the informed, questioning colonial society that later united to challenge Parliament’s direct taxes after 1764. Without cheaper books, lively newspapers, and civic libraries, inter-colonial political debate could never have spread so swiftly throughout all thirteen British colonies."
+                  ]
+                },
+                {
+                  "option_label": "Option C",
+                  "stem": "The importance of Saratoga (1777) for the War of Independence.",
+                  "indicative_content": [
+                    "General Burgoyne surrendered nearly 6,000 professional British soldiers on 17 October 1777.",
+                    "Restored Patriot morale after heavy defeats around New York and the loss of Philadelphia.",
+                    "Proved the Continental Army could capture a regular British army in open campaign.",
+                    "Convinced France to sign formal military and trade alliances in February 1778.",
+                    "Triggered Spanish entry in 1779 and Dutch war in 1780, turning a rebellion into a global conflict."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, Saratoga was hugely important for the War of Independence because it saved Patriot morale right when Britain looked fully capable of crushing the rebellion. After losing both New York and Philadelphia, many colonists feared the Continental Army could never defeat disciplined regular redcoats. General Burgoyne’s surrender of nearly six thousand British soldiers on 17 October 1777 stopped Britain from splitting New England off along the Hudson River and proved American forces could defeat and capture a full royal field army in open campaign.",
+                    "Second, Saratoga mattered decisively because it unlocked the foreign alliances British ministers feared most. Watching the United States capture an entire British army persuaded France to sign a formal military alliance in February 1778, sending loans, gunpowder, troops, and powerful warships. Spanish involvement followed in 1779 alongside attacks on Gibraltar and the Gulf Coast, and the Dutch Republic joined in 1780. Overnight, Saratoga transformed a local colonial rebellion into a global naval war, making outright British victory in North America far harder to achieve. Turning a regional rebellion into a wider European conflict shifted the entire strategic balance permanently against Britain."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "british_america_mock_b",
+      "wave": "1a",
+      "title": "Hub Summative Mock Paper B: Stono Rebellion, Sugar Act & Loyalists",
+      "paper_html": "public/units/british_america/british_america_mock_b.html",
+      "ms_html": "public/units/british_america/british_america_mock_b_mark_scheme.html",
+      "pdf_path": "public/pdfs/mocks/british_america/british_america_mock_b_mark_scheme.pdf",
+      "total_marks": 32,
+      "spag_marks": 0,
+      "time_label": "55 minutes",
+      "marking_overview": "Apply positive best-fit marking within the 1713–83 boundary. Zero SPaG marks on Paper 2 Period Study. Mark Q1(a) and Q1(b) independently (4m each). All three Q3 options are provided below.",
+      "sections": [
+        {
+          "heading": "Paper 2 Period Study: British America, 1713–83 (32 Marks)",
+          "questions": [
+            {
+              "q_id": "1a",
+              "q_label": "Question 1(a) — Consequence",
+              "rubric_key": "edexcel_1hi0.p2p_q1_consequence_4m",
+              "stem": "Explain one consequence of the Stono Rebellion (1739) for the treatment of enslaved people in the Carolinas.",
+              "indicative_content": [
+                "Terrified white planters lost faith in older slave regulations after Jemmy’s uprising.",
+                "South Carolina passed the harsh Negro Act of 1740 restricting daily freedom.",
+                "Outlawed literacy, drums, growing personal food, and unsupervised gatherings.",
+                "Raised heavy import duties on newly enslaved arrivals to slow the growing Black majority."
+              ],
+              "wagoll_paragraphs": [
+                "One consequence of the Stono Rebellion was the passage of South Carolina’s harsh Negro Act of 1740. After Jemmy led roughly eighty to one hundred enslaved fighters south towards Spanish Florida, terrified planters tightened daily policing sharply. Consequently, the new law banned enslaved people from reading, growing food, assembling in groups, or beating drums, while taxing new slave imports heavily."
+              ]
+            },
+            {
+              "q_id": "1b",
+              "q_label": "Question 1(b) — Consequence",
+              "rubric_key": "edexcel_1hi0.p2p_q1_consequence_4m",
+              "stem": "Explain one consequence of opposition to the Sugar Act (1764) for colonial relations with Britain.",
+              "indicative_content": [
+                "Non-jury vice-admiralty courts in Halifax angered merchants facing postwar economic slump.",
+                "Boston merchants organised boycotts halting British luxury imports.",
+                "Nine colonial assemblies submitted formal written protests against parliamentary revenue taxes.",
+                "James Otis popularised warnings against taxation without representation, rehearsing Stamp Act tactics."
+              ],
+              "wagoll_paragraphs": [
+                "One consequence of opposition to the Sugar Act was the spread of organised protests, boycotts, and political slogans across the colonies. Angry over non-jury vice-admiralty courts in Halifax and new revenue duties during a postwar slump, Boston merchants halted luxury imports while nine assemblies petitioned London. Consequently, James Otis’s warning against taxation without representation directly shaped later Stamp Act resistance."
+              ]
+            },
+            {
+              "q_id": "2",
+              "q_label": "Question 2 — Analytical Narrative Account",
+              "rubric_key": "edexcel_1hi0.p2p_q2_narrative_8m",
+              "stem": "Write a narrative account analysing the key events behind slave revolts and colonial fear in the years 1738–41.",
+              "stimulus_bullets": [
+                "the Stono Rebellion (1739)",
+                "the New York Conspiracy (1741)"
+              ],
+              "indicative_content": [
+                "1738: Spanish Florida builds Fort Mose offering freedom and land to escaped Carolina slaves.",
+                "9 September 1739: Kongolese leader Jemmy and roughly twenty fighters seize weapons along the Stono River.",
+                "Nearly one hundred rebels march south until mounted colonial militia kill over forty fighters.",
+                "1740 Negro Act strips literacy, drums, and gatherings while raising import taxes.",
+                "Spring 1741: harsh winter, burglary, and ten New York fires trigger panic around Fort George.",
+                "Mary Burton’s testimony leads courts to execute thirty Black men and four whites and banish seventy."
+              ],
+              "wagoll_paragraphs": [
+                "Colonial anxiety sharpened rapidly in 1738 when Spanish officials built Fort Mose just north of St. Augustine, promising freedom and land to Carolina runaways who converted to Catholicism and served Spain. News travelled swiftly across Lowcountry rice plantations, persuading Kongolese leader Jemmy that genuine liberty lay less than two hundred miles south. On Sunday 9 September 1739, roughly twenty fighters raided weapons along the Stono River and marched south carrying banners and shouting for freedom.",
+                "By afternoon nearly one hundred enslaved rebels had joined the march before mounted white colonial militia surrounded and defeated them in open combat, leaving over twenty colonists and forty enslaved fighters dead. Panicked South Carolina lawmakers answered swiftly with the sweeping Negro Act of 1740, outlawing drums, literacy, self-grown food, and unpaid gatherings while trying to slow the growing Black majority through steep slave import taxes.",
+                "Fear soon crossed northward into New York City in spring 1741 following a bitter winter, a tavern burglary, and ten sudden fires including Fort George. Promised freedom and cash, sixteen-year-old indentured witness Mary Burton accused poor whites, enslaved Africans, and teacher John Ury of plotting massive revolt. Special courts executed thirty Black men and four whites and banished seventy more before magistrates abruptly halted trials once Burton began accusing wealthy city elites."
+              ]
+            },
+            {
+              "q_id": "3",
+              "q_label": "Question 3 — Importance (Answer Two of Three Options)",
+              "rubric_key": "edexcel_1hi0.p2p_q3_importance_8m",
+              "stem": "Explain two of the following (8 marks each):",
+              "options": [
+                {
+                  "option_label": "Option A",
+                  "stem": "The importance of the Atlantic trade triangle for colonial society in 1713–41.",
+                  "indicative_content": [
+                    "Linked Britain, West Africa, and the Americas via cloth, guns, captives, sugar, rice, and tobacco.",
+                    "Drove rapid commercial expansion across ports such as Boston, Philadelphia, and Charleston.",
+                    "Northern colonies built ships and exported provisions directly to Caribbean plantations.",
+                    "Southern assemblies codified harsh racial slave laws denying marriage, property, and literacy.",
+                    "Deeply tied colonial prosperity and daily social hierarchy to forced African labour."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, the Atlantic trade triangle was important for colonial society in 1713–41 because it fuelled massive commercial growth across both northern and southern colonies. British ships exchanged cloth, iron, and guns along West Africa for kidnapped captives, forcing millions across the brutal Middle Passage to labour on Chesapeake tobacco, Carolina rice, and Caribbean sugar estates. Northern merchants grew wealthy building ocean-going ships, milling flour, and hauling timber directly to Caribbean sugar islands, tying every colonial port closely into the expanding Atlantic economy.",
+                    "Second, the trade triangle deeply reshaped colonial law, race relations, and daily social hierarchy across every region. As southern plantations relied more heavily on enslaved Africans who soon formed a clear majority in South Carolina, colonial assemblies wrote strict slave codes stripping enslaved families of legal marriage, land, movement, and literacy. Meanwhile, surging commercial wealth widened the sharp gap between rich coastal planters or merchants and poor white labourers. Consequently, the Atlantic trade triangle did far more than move goods: it cemented racial bondage firmly at the heart of British American society. Every colony from Boston to Charleston depended heavily on wealth generated through that transatlantic system."
+                  ]
+                },
+                {
+                  "option_label": "Option B",
+                  "stem": "The importance of the Sugar Act (1764) for relations between Britain and the colonies.",
+                  "indicative_content": [
+                    "Marked the abrupt end of salutary neglect by raising direct revenue to pay war debts.",
+                    "Lowered molasses duty from 6d to 3d while enforcing stricter naval patrols and paperwork.",
+                    "Paired with the 1764 Currency Act during a sharp postwar economic downturn.",
+                    "Sent accused smugglers to distant non-jury vice-admiralty courts in Halifax.",
+                    "Sparked boycotts and protests from nine assemblies rehearsing tactics used against the Stamp Act."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, the Sugar Act of 1764 was important for Anglo-colonial relations because it marked the abrupt end of decades of salutary neglect. Although George Grenville cut the foreign molasses duty from sixpence to threepence, he openly declared Parliament’s aim of raising direct colonial revenue to pay crippling postwar debts. Enforcing stricter Royal Navy patrols right alongside the 1764 Currency Act struck American ports during a painful economic downturn, convincing colonial merchants that London suddenly valued imperial taxes far more than local colonial prosperity.",
+                    "Second, the Act deepened political mistrust by threatening cherished British legal rights that colonists claimed as free subjects. Accused smugglers could now be dragged before distant non-jury vice-admiralty courts in Halifax, where judges received a personal share of seized cargo. Outraged colonists argued Parliament had attacked both trial by jury and self-taxation without representation. Early petitions from nine assemblies and luxury boycotts in Boston rehearsed the exact tactics and arguments deployed against the Stamp Act just one year later, turning routine trade friction into serious constitutional conflict. That shift convinced growing numbers of colonists that Parliament threatened their traditional rights as free British subjects."
+                  ]
+                },
+                {
+                  "option_label": "Option C",
+                  "stem": "The importance of the War of Independence for Loyalists and Indigenous peoples by 1783.",
+                  "indicative_content": [
+                    "Roughly one in five white colonists faced seized property and hostility as Loyalists.",
+                    "60,000–80,000 Loyalists fled into exile in Canada, Nova Scotia, Britain, and the Caribbean.",
+                    "Over 3,000 freed Black Loyalists evacuated on the Book of Negroes to found Birchtown.",
+                    "Peace of Paris handed land east of the Mississippi to the US without consulting Indigenous allies.",
+                    "Destroyed the 1763 Proclamation Line, opening Ohio and Kentucky to rapid settler dispossession."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, the War of Independence had a devastating impact on Loyalists by 1783 because Patriot victories left supporters of the Crown stripped of safety, homes, and property. Roughly one in five white colonists had backed Britain during the war; despite promises inside the Peace of Paris, state assemblies confiscated estates and rarely repaid losses. Fear of violent revenge forced between sixty thousand and eighty thousand Loyalists into exile across Nova Scotia, Upper Canada, Britain, and the Caribbean. Over three thousand freed Black Loyalists also evacuated via the Book of Negroes to build Birchtown in harsh, underfunded conditions.",
+                    "Second, the war proved catastrophic for Indigenous peoples who had fought beside Britain to defend their ancestral homelands. When signing the Peace of Paris in 1783, British diplomats surrendered all territory east of the Mississippi River to the new United States without even consulting Haudenosaunee or western nations. That sudden abandonment destroyed the 1763 Proclamation Line overnight, opening Ohio and Kentucky to unstoppable settler encroachment and forcing decades of violent dispossession across the expanding frontier. Independent victory therefore brought freedom to Patriots while costing Loyalists and Indigenous allies their land and security."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "british_america_mock_c",
+      "wave": "1a",
+      "title": "Hub Summative Mock Paper C: Great Awakening, Quebec & Boston Massacre",
+      "paper_html": "public/units/british_america/british_america_mock_c.html",
+      "ms_html": "public/units/british_america/british_america_mock_c_mark_scheme.html",
+      "pdf_path": "public/pdfs/mocks/british_america/british_america_mock_c_mark_scheme.pdf",
+      "total_marks": 32,
+      "spag_marks": 0,
+      "time_label": "55 minutes",
+      "marking_overview": "Apply positive best-fit marking within the 1713–83 boundary. Zero SPaG marks on Paper 2 Period Study. Mark Q1(a) and Q1(b) independently (4m each). All three Q3 options are provided below.",
+      "sections": [
+        {
+          "heading": "Paper 2 Period Study: British America, 1713–83 (32 Marks)",
+          "questions": [
+            {
+              "q_id": "1a",
+              "q_label": "Question 1(a) — Consequence",
+              "rubric_key": "edexcel_1hi0.p2p_q1_consequence_4m",
+              "stem": "Explain one consequence of the Great Awakening for colonial churches in the years 1734–50.",
+              "indicative_content": [
+                "Split congregations sharply between traditional Old Light clergy and emotional New Light revivalists.",
+                "George Whitefield’s outdoor crowds of up to 20,000 encouraged ordinary people to seek personal faith.",
+                "Baptist and Methodist churches grew rapidly as worship spread beyond elite parish leaders.",
+                "Weakened the unchallenged local authority of established colonial ministers."
+              ],
+              "wagoll_paragraphs": [
+                "One consequence of the Great Awakening was a sharp split between traditional Old Light clergy and enthusiastic New Light congregations. Travelling preachers such as George Whitefield drew outdoor crowds of up to twenty thousand, urging ordinary people to seek personal faith and judge ministers themselves. Consequently, Baptist and Methodist churches grew rapidly while older established clergy lost unchallenged authority."
+              ]
+            },
+            {
+              "q_id": "1b",
+              "q_label": "Question 1(b) — Consequence",
+              "rubric_key": "edexcel_1hi0.p2p_q1_consequence_4m",
+              "stem": "Explain one consequence of the Boston Massacre (1770) for opposition to British policies.",
+              "indicative_content": [
+                "Five civilians including Crispus Attucks were killed by cornered redcoats on 5 March 1770.",
+                "Paul Revere’s famous engraving spread across the colonies showing unarmed citizens shot deliberately.",
+                "Boosted intercolonial sympathy and outrage against stationing peacetime British troops in towns.",
+                "Even though John Adams won mostly acquittals, trust in British authority collapsed across Massachusetts."
+              ],
+              "wagoll_paragraphs": [
+                "One consequence of the Boston Massacre was a surge in anti-British propaganda uniting colonists across regional borders. When cornered redcoats killed five civilians including Crispus Attucks on 5 March 1770, Paul Revere’s engraving pictured helpless citizens shot in cold blood. Consequently, even though John Adams won mostly acquittals in court, trust in British troops collapsed across Massachusetts and beyond."
+              ]
+            },
+            {
+              "q_id": "2",
+              "q_label": "Question 2 — Analytical Narrative Account",
+              "rubric_key": "edexcel_1hi0.p2p_q2_narrative_8m",
+              "stem": "Write a narrative account analysing the key events in the French and Indian War in the years 1754–63.",
+              "stimulus_bullets": [
+                "early British defeats (1754–57)",
+                "the Treaty of Paris (1763)"
+              ],
+              "indicative_content": [
+                "1754: British and French claims collide in the Ohio River Valley around Fort Duquesne.",
+                "Early defeats: Braddock’s ambush in July 1755 and French capture of Fort William Henry in August 1757.",
+                "Late 1757: William Pitt commits massive borrowed funding and naval blockades to North America.",
+                "October 1758 Treaty of Easton detaches key Indigenous allies from France; Louisbourg falls.",
+                "September 1759: Wolfe captures Quebec on the Plains of Abraham; Montreal surrenders September 1760.",
+                "1763 Treaty of Paris ends French Canada but leaves £130m debt, bolder colonists, and frontier anger."
+              ],
+              "wagoll_paragraphs": [
+                "Conflict erupted in 1754 when rival British and French claims clashed sharply inside the fertile Ohio River Valley around Fort Duquesne. Early British campaigns ended in costly disaster: General Braddock’s rigid marching columns suffered a bloody ambush defeat in July 1755, colonial assemblies argued bitterly over war funding, and French forces captured vital frontier posts including Fort William Henry in August 1757.",
+                "The war shifted dramatically once William Pitt took charge in late 1757 and poured borrowed British wealth straight into North American campaigns. Royal Navy blockades starved New France of troops and powder, while the October 1758 Treaty of Easton detached key Indigenous allies from the French side. Capturing Louisbourg unlocked the St. Lawrence River, setting up Major-General James Wolfe’s bold night climb onto Quebec’s Plains of Abraham in September 1759 to defeat French commander Montcalm.",
+                "With Quebec lost, three converging British armies forced Montreal to seal New France’s complete surrender in September 1760. Finally, the 1763 Treaty of Paris ended French control across Canada and all lands east of the Mississippi River. Yet sweeping imperial victory also created over one hundred and thirty million pounds of national debt, bolder colonial expectations, and alarmed Indigenous nations, sparking fresh imperial crisis within months. Victory against France quickly gave way to sharp arguments between Parliament and its proud American colonies."
+              ]
+            },
+            {
+              "q_id": "3",
+              "q_label": "Question 3 — Importance (Answer Two of Three Options)",
+              "rubric_key": "edexcel_1hi0.p2p_q3_importance_8m",
+              "stem": "Explain two of the following (8 marks each):",
+              "options": [
+                {
+                  "option_label": "Option A",
+                  "stem": "The importance of smuggling and customs revenue for colonial relations with Britain in 1713–41.",
+                  "indicative_content": [
+                    "1733 Molasses Act taxed foreign sugar heavily, encouraging widespread colonial evasion.",
+                    "Merchants bribed poorly paid customs collectors while local juries refused to convict captains.",
+                    "London spent roughly £7,000 yearly running customs offices that raised barely £2,000.",
+                    "Reinforced decades of salutary neglect and light parliamentary oversight.",
+                    "Conditioned merchants to view stricter post-1763 taxes as an attack on customary freedom."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, widespread smuggling mattered deeply for Anglo-colonial relations in 1713–41 because it drained British trade laws of force and turned customs collection into a costly failure. After the 1733 Molasses Act taxed foreign Caribbean sugar heavily, New England rum makers routinely bribed poorly paid customs officers while friendly local juries refused to convict neighbouring ship captains. As a result, London spent roughly seven thousand pounds each year running colonial customs offices that brought back barely two thousand pounds in actual tax revenue.",
+                    "Second, tolerating smuggling reinforced salutary neglect and shaped dangerous expectations for later imperial relations. Because Robert Walpole’s ministry avoided harsh enforcement in order to keep trade profitable and colonists loyal, American merchants grew accustomed to trading freely with minimal interference from Parliament. When British ministers abruptly tightened naval patrols and admiralty courts after 1763 to pay off massive war debt, colonists treated ordinary tax collection as an unbearable attack on customary liberty. Consequently, 1713–41 smuggling habits stored up bitter constitutional friction for the crisis-filled 1760s. Decades of unchecked smuggling therefore made London’s sudden postwar clampdown look harsh, unfair, and deeply suspicious to merchants."
+                  ]
+                },
+                {
+                  "option_label": "Option B",
+                  "stem": "The importance of British victory in the French and Indian War (1754–63) for North America.",
+                  "indicative_content": [
+                    "Ended French imperial power in Canada and handed Britain land east of the Mississippi.",
+                    "Removed the French threat, making American colonists feel safer and less reliant on Britain.",
+                    "Doubled Britain’s national debt past £130 million, forcing ministers to tax colonies directly.",
+                    "Alarmed Indigenous nations over unchecked settler pressure, triggering Pontiac’s Rebellion in 1763.",
+                    "Set off the Royal Proclamation of 1763 closing Appalachian lands to western expansion."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, British victory in 1763 reshaped North America politically by wiping out French rule in Canada and handing Britain all territory east of the Mississippi River under the Treaty of Paris. With their old Catholic enemy removed from northern borders, American colonists felt far safer on the frontier and noticeably less dependent on British soldiers or Royal Navy protection. Instead of strengthening imperial loyalty, sweeping victory boosted colonial self-confidence and sharpened political disagreements whenever London tried to direct local American affairs.",
+                    "Second, victory mattered profoundly because its staggering war bills and vast territorial gains sparked the very crises that fractured the empire within a dozen years. Doubling Britain’s national debt past one hundred and thirty million pounds pushed George Grenville to keep peacetime redcoats in America and pass direct revenue taxes on colonists. Meanwhile, Indigenous nations feared unchecked British settlement once French diplomacy vanished, driving Pontiac’s Rebellion and the Royal Proclamation of 1763. Thus, victory remade North America’s map while sowing immediate conflict among Britain, colonists, and Indigenous nations. Removing the French threat ironically weakened the very imperial bond that had kept thirteen colonies dependent upon Britain."
+                  ]
+                },
+                {
+                  "option_label": "Option C",
+                  "stem": "The importance of the Boston Tea Party (1773) for relations between Britain and the colonies.",
+                  "indicative_content": [
+                    "16 December 1773: activists destroyed East India Company tea protesting tax without consent.",
+                    "Turned political protest into open destruction of valuable British private property.",
+                    "Convinced George III and Lord North that compromise had failed and force was required.",
+                    "Triggered the 1774 Coercive or Intolerable Acts closing Boston Harbour and suspending assemblies.",
+                    "Backfired by uniting twelve colonies inside the First Continental Congress ahead of 1775 fighting."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, the Boston Tea Party of 16 December 1773 mattered sharply for Anglo-colonial relations because it turned legal protest into open destruction of private British property. Dumping chests of valuable East India Company tea into Boston Harbour convinced King George III and Prime Minister Lord North that conciliatory repeal had failed completely. Rather than backing down as Parliament had done over the Stamp Act, British ministers resolved to isolate and punish Massachusetts sternly as an unmistakable warning to every other colony.",
+                    "Second, the Boston Tea Party proved fatal because Britain’s harsh reply backfired dramatically and forged real colonial unity. Parliament’s 1774 Coercive Acts, branded the Intolerable Acts across America, closed Boston Harbour, curtailed Massachusetts self-government, and allowed troops to be housed in towns, while the separate Quebec Act angered western land claimants. Instead of scaring neighbouring provinces into silence, those laws drove twelve colonies to gather at the First Continental Congress in September 1774 to coordinate boycotts and militias, setting a direct path towards Lexington and Concord. Defiance in Boston Harbour thus turned scattered economic complaints into an irreversible political showdown across America right on into open war."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "british_america_mock_d",
+      "wave": "1a",
+      "title": "Hub Summative Mock Paper D: Georgia Ban, Paxton Boys & Yorktown",
+      "paper_html": "public/units/british_america/british_america_mock_d.html",
+      "ms_html": "public/units/british_america/british_america_mock_d_mark_scheme.html",
+      "pdf_path": "public/pdfs/mocks/british_america/british_america_mock_d_mark_scheme.pdf",
+      "total_marks": 32,
+      "spag_marks": 0,
+      "time_label": "55 minutes",
+      "marking_overview": "Apply positive best-fit marking within the 1713–83 boundary. Zero SPaG marks on Paper 2 Period Study. Mark Q1(a) and Q1(b) independently (4m each). All three Q3 options are provided below.",
+      "sections": [
+        {
+          "heading": "Paper 2 Period Study: British America, 1713–83 (32 Marks)",
+          "questions": [
+            {
+              "q_id": "1a",
+              "q_label": "Question 1(a) — Consequence",
+              "rubric_key": "edexcel_1hi0.p2p_q1_consequence_4m",
+              "stem": "Explain one consequence of smuggling for British attempts to collect customs revenue in 1713–41.",
+              "indicative_content": [
+                "Merchants evaded the 1733 Molasses Act by bribing poorly paid colonial customs officials.",
+                "Sympathetic local juries refused to convict neighbouring captains arrested for smuggling.",
+                "Customs collection operated at a loss: around £7,000 spent yearly to collect roughly £2,000.",
+                "Entrenched salutary neglect until Grenville imposed stricter patrols and vice-admiralty courts in 1764."
+              ],
+              "wagoll_paragraphs": [
+                "One consequence of widespread smuggling was that British customs collection ran at a heavy financial loss across colonial ports. Because merchants bribed underpaid officers and friendly local juries acquitted neighbours, London paid roughly seven thousand pounds yearly running customs offices that collected only two thousand pounds. Consequently, salutary neglect deepened until Parliament cracked down firmly in 1764."
+              ]
+            },
+            {
+              "q_id": "1b",
+              "q_label": "Question 1(b) — Consequence",
+              "rubric_key": "edexcel_1hi0.p2p_q1_consequence_4m",
+              "stem": "Explain one consequence of the Peace of Paris (1783) for Indigenous peoples in North America.",
+              "indicative_content": [
+                "Britain ceded all territory east of the Mississippi to the United States without consulting allies.",
+                "Ended British protection and destroyed the 1763 Proclamation Line overnight.",
+                "Opened Ohio Valley and Kentucky homelands to rapid white settler encroachment.",
+                "Left Haudenosaunee and western nations facing dispossession and renewed frontier war."
+              ],
+              "wagoll_paragraphs": [
+                "One consequence of the Peace of Paris was devastating land loss for Britain’s Indigenous allies east of the Mississippi River. London surrendered vast western territories to the United States without consulting Haudenosaunee or Ohio Valley nations. Consequently, the 1763 Proclamation Line vanished overnight and white settlers surged aggressively into Ohio and Kentucky."
+              ]
+            },
+            {
+              "q_id": "2",
+              "q_label": "Question 2 — Analytical Narrative Account",
+              "rubric_key": "edexcel_1hi0.p2p_q2_narrative_8m",
+              "stem": "Write a narrative account analysing the actions of the Paxton Boys in the years 1763–64.",
+              "stimulus_bullets": [
+                "raids during Pontiac’s Rebellion (1763)",
+                "the march on Philadelphia (1764)"
+              ],
+              "indicative_content": [
+                "Late 1763: fear during Pontiac’s Rebellion fuels backcountry anger at Pennsylvania’s Quaker Assembly.",
+                "Scots-Irish frontier settlers resent unequal representation and lack of forts, targeting peaceful neighbours.",
+                "December 1763: Paxton Boys murder six unarmed Conestoga villagers in Lancaster County.",
+                "Two weeks later fifty riders break into Lancaster workhouse killing fourteen surviving men, women, and children.",
+                "February 1764: roughly 250 armed Paxton Boys march on Philadelphia threatening Indigenous converts.",
+                "Benjamin Franklin negotiates peaceful retreat at Germantown; pamphlet war exposes deep ethnic hatred."
+              ],
+              "wagoll_paragraphs": [
+                "The actions of the Paxton Boys began in late 1763 during widespread fear triggered by Pontiac’s Rebellion along the Pennsylvania frontier. Scots-Irish backcountry settlers grew furious with Philadelphia’s pacifist Quaker Assembly, blaming eastern leaders for refusing to build enough defensive forts while holding far more assembly seats than western counties. Misdirecting that violent rage against peaceful neighbours, armed vigilantes targeted local Indigenous Christian converts living quietly nearby.",
+                "In December 1763, the Paxton Boys raided Conestoga village in Lancaster County and murdered six unarmed residents. When local magistrates locked fourteen surviving men, women, and children inside the Lancaster workhouse for safety, fifty armed riders broke inside two weeks later and murdered every person. Because juries and local courts feared backcountry retaliation, nobody was ever convicted of the killings, emboldening further open defiance.",
+                "Roughly two hundred and fifty armed Paxton Boys then marched on Philadelphia in February 1764 to threaten Indigenous converts sheltering inside the city. Panic gripped colonial leaders until Benjamin Franklin rode out to Germantown and persuaded the armed crowd to disperse peacefully by promising a formal hearing for their western grievances. The ensuing pamphlet war exposed deep ethnic and class hatred while proving Pennsylvania’s government could barely enforce the law. Unchecked frontier violence revealed deepening divisions between western backcountry settlers and eastern assembly leaders."
+              ]
+            },
+            {
+              "q_id": "3",
+              "q_label": "Question 3 — Importance (Answer Two of Three Options)",
+              "rubric_key": "edexcel_1hi0.p2p_q3_importance_8m",
+              "stem": "Explain two of the following (8 marks each):",
+              "options": [
+                {
+                  "option_label": "Option A",
+                  "stem": "The importance of the position of enslaved people within colonial society in 1713–41.",
+                  "indicative_content": [
+                    "Enslaved West African labour underpinned Chesapeake tobacco and Carolina wet rice prosperity.",
+                    "Generated huge wealth for both colonial planters and British mercantile port cities.",
+                    "Strict racial slave codes stripped enslaved families of legal marriage, land, and literacy.",
+                    "Fear of growing Black majorities drove armed patrols and harsh punishments.",
+                    "Resistance such as the 1739 Stono Rebellion pushed tighter policing under the 1740 Negro Act."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, the position of enslaved people was crucial for colonial society in 1713–41 because their forced labour underpinned the colonies’ rapid economic expansion. Tobacco estates in the Chesapeake and wet rice plantations in South Carolina relied heavily on kidnapped West Africans whose skilled farming expertise created immense profits for wealthy planters and British merchants alike. Northern port towns also benefited directly by building slave ships, supplying salted fish and grain, and trading rum, making coerced labour a central engine of colonial prosperity across British America.",
+                    "Second, keeping that profitable workforce controlled reshaped colonial laws, politics, and everyday white fear throughout society. Assemblies passed strict slave codes stripping enslaved Africans of legal marriage, property rights, literacy, and free movement, drawing a hard legal line separating free whites from unfree Black communities. Where enslaved populations formed a clear majority, as in South Carolina, determined resistance such as the 1739 Stono Rebellion terrified planters into passing the harsh 1740 Negro Act, showing how deeply slavery moulded colonial law, society, and daily governance. By 1741, race-based slavery stood legally entrenched across southern plantations and closely connected to northern shipping."
+                  ]
+                },
+                {
+                  "option_label": "Option B",
+                  "stem": "The importance of the Stamp Act (1765) for opposition to British policies.",
+                  "indicative_content": [
+                    "Britain’s first direct internal tax affecting legal documents, newspapers, and everyday paper.",
+                    "United nine colonies together in the Stamp Act Congress demanding taxation only by consent.",
+                    "Sons of Liberty intimidated stamp distributors into resigning across major colonial towns.",
+                    "Daughters of Liberty homespun cloth and merchant boycotts hit British trade sharply.",
+                    "Forced repeal in 1766, yet Parliament added the Declaratory Act claiming full supremacy."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, the Stamp Act of 1765 was vital for opposition to British policies because it triggered unprecedented political unity across the colonies. As Britain’s first direct internal tax touching legal papers, newspapers, and playing cards in every province, it angered influential lawyers, printers, merchants, and tavern-goers simultaneously. Nine colonies sent delegates to the Stamp Act Congress to coordinate formal protests, while the Sons of Liberty frightened stamp distributors into resigning, proving Americans could resist Parliament collectively instead of acting as isolated provinces.",
+                    "Second, the crisis mattered deeply because it proved organised economic boycotts could force London to retreat. Colonial merchants halted British imports while Daughters of Liberty spun homespun cloth at home, hurting British manufacturers who lobbied Parliament desperately for relief. Forced repeal in 1766 gave colonists huge confidence in trade boycotts as a powerful political weapon. Yet Parliament paired repeal with the Declaratory Act asserting full power to tax America, ensuring that successful resistance set the stage for even fiercer clashes over the Townshend Duties and tea. Above all, the Stamp Act taught colonists that unified protests and consumer boycotts could bend imperial policy."
+                  ]
+                },
+                {
+                  "option_label": "Option C",
+                  "stem": "The importance of British mistakes for the outcome of the War of Independence (1775–83).",
+                  "indicative_content": [
+                    "Supplying troops across 3,000 miles of ocean took months and slowed British planning.",
+                    "Poor coordination among Howe, Clinton, and Burgoyne caused the 1777 Saratoga surrender.",
+                    "Hiring German Hessian mercenaries alienated undecided colonists inland.",
+                    "Capturing coastal towns failed to pacify rural Patriot militias or secure supply lines.",
+                    "Cornwallis’s Southern Strategy trapped his army at Yorktown in 1781 when French fleets blocked rescue."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, British strategic and logistical mistakes mattered decisively because they wasted Britain’s superior wealth, Royal Navy, and trained armies. Shipping food, powder, and fresh replacements across three thousand miles of Atlantic Ocean took months and left generals acting on outdated London orders. Worse still, rival commanders Howe, Clinton, and Burgoyne failed to coordinate their campaigns properly. When Howe marched on Philadelphia instead of climbing the Hudson River in 1777, Burgoyne ended up stranded and forced to surrender nearly six thousand troops at Saratoga, handing America its vital foreign alliance with France.",
+                    "Second, political and tactical misjudgements steadily pushed undecided colonists towards the Patriot cause and sealed final defeat at Yorktown. Hiring German Hessian mercenaries angered neutral families, while occupying coastal cities failed to control vast rural interiors dominated by local militias. Finally, Cornwallis’s flawed Southern Strategy overestimated Loyalist backing and marched his exhausted army onto the Yorktown peninsula in 1781, where French warships blocked rescue and forced surrender. Together, costly British blunders turned a winnable war into lasting American independence. Every major turning point from Saratoga to Yorktown highlighted how fatally British leaders underestimated distance and colonial resolve."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

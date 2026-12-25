@@ -1,152 +1,653 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="UTF-8">
-  <title>Option 32: Mao’s China, 1945–76 (maos_china_mock_b) — Teacher Mark Scheme | HistoryStep</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="hs-ms-schema" content="canonical-v1">
+  <meta name="hs-ms-board" content="edexcel_1hi0">
+  <meta name="hs-ms-unit" content="maos_china">
+  <meta name="hs-ms-total-marks" content="52">
+  <meta name="hs-ms-spag-marks" content="4">
+  <title>Mock Paper B: Civil War Victory, Five-Year Plan &amp; Great Leap Forward (1945–65) — Teacher Mark Scheme | HistoryStep</title>
   <style>
-    * { box-sizing: border-box; font-family: Arial, Helvetica, sans-serif; }
-    body { margin: 0 auto; padding: 20px; background: #f8fafc; color: #0f172a; max-width: 920px; }
-    .banner { background: #7f1d1d; color: #fff; padding: 18px 22px; border-radius: 8px; margin-bottom: 16px; }
-    .card { background: #fff; border: 1.5px solid #cbd5e1; border-radius: 7px; padding: 14px 18px; margin-bottom: 14px; page-break-inside: avoid; break-inside: avoid; }
-    .q-head { display: flex; justify-content: space-between; align-items: center; border-bottom: 1.5px solid #0f172a; padding-bottom: 5px; margin-bottom: 8px; }
-    .q-title { font-weight: 800; font-size: 0.96rem; color: #0f172a; text-transform: uppercase; }
-    .marks { background: #e2e8f0; color: #0f172a; border: 1px solid #94a3b8; padding: 2px 8px; border-radius: 4px; font-size: 0.78rem; font-weight: 800; }
-    .stem { font-weight: 700; font-size: 0.9rem; margin-bottom: 8px; line-height: 1.4; }
-    .ladder { background: #f1f5f9; border-left: 4px solid #0f172a; padding: 7px 11px; font-size: 0.8rem; line-height: 1.45; margin-bottom: 8px; }
-    .note-box { background: #fffbeb; border-left: 4px solid #b45309; padding: 6px 10px; font-size: 0.78rem; line-height: 1.4; margin-bottom: 8px; color: #451a03; }
-    .wagoll { background: #f8fafc; border: 1px solid #cbd5e1; padding: 10px 14px; border-radius: 5px; font-size: 0.85rem; line-height: 1.54; }
-    .wagoll p { margin: 0 0 8px 0; }
-    .wagoll p:last-child { margin-bottom: 0; }
-    .w-label { font-size: 0.74rem; font-weight: 800; text-transform: uppercase; color: #0f172a; margin-bottom: 5px; }
-    .spag-grid { width: 100%; border-collapse: collapse; font-size: 0.78rem; margin-top: 10px; }
-    .spag-grid th, .spag-grid td { border: 1px solid #cbd5e1; padding: 5px 8px; text-align: left; }
-    .spag-grid th { background: #0f172a; color: #fff; }
-    @page { size: A4 portrait; margin: 12mm 12mm 15mm 12mm; }
-    @media print { .no-print { display: none !important; } body { padding: 0; background: #fff; max-width: none; } }
+    *, *::before, *::after { box-sizing: border-box; }
+    @page { size: A4 portrait; margin: 11mm 12mm 13mm 12mm; }
+    body {
+      margin: 0 auto;
+      padding: 16px;
+      max-width: 210mm;
+      font-family: 'Inter', -apple-system, 'Segoe UI', Arial, sans-serif;
+      font-size: 8.6pt;
+      line-height: 1.42;
+      color: #0f172a;
+      background: #f1f5f9;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+    .no-print {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 10px;
+    }
+    .no-print a { color: #0f284e; text-decoration: none; font-weight: 700; font-size: 8.8pt; }
+    .no-print button {
+      background: #0f284e;
+      color: #ffffff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 8.4pt;
+      cursor: pointer;
+    }
+    .ms-sheet {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 16px 18px;
+    }
+    .ms-header {
+      background: #0f284e;
+      color: #ffffff;
+      border-radius: 5px;
+      padding: 13px 16px;
+      margin-bottom: 10px;
+      border-bottom: 4px solid #991b1b;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .ms-kicker {
+      font-size: 7pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #e2e8f0;
+      margin-bottom: 3px;
+    }
+    .ms-header h1 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 13.8pt;
+      font-weight: 700;
+      line-height: 1.22;
+      margin: 0 0 4px 0;
+      color: #ffffff;
+    }
+    .ms-sub { font-size: 8pt; color: #f1f5f9; }
+    .ms-code-box {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 4px;
+      padding: 6px 10px;
+      text-align: right;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ms-code-val { font-size: 11.5pt; font-weight: 900; line-height: 1.15; }
+    .ms-code-meta { font-size: 7.4pt; color: #f1f5f9; margin-top: 2px; font-weight: 600; }
+    .ms-overview {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #0f284e;
+      border-radius: 4px;
+      padding: 7px 11px;
+      font-size: 7.7pt;
+      color: #334155;
+      margin-bottom: 12px;
+      line-height: 1.38;
+    }
+    .ms-section-bar {
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 8.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 6px 11px;
+      border-radius: 4px;
+      margin: 12px 0 9px 0;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .ms-section-break { margin-top: 14px; }
+    .ms-sources-panel {
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      border-radius: 4px;
+      padding: 8px 11px;
+      margin-bottom: 11px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-panel-kicker {
+      font-size: 7.1pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0f284e;
+      margin-bottom: 6px;
+    }
+    .ms-src-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 9px;
+      margin-bottom: 6px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-src-card:last-child { margin-bottom: 0; }
+    .ms-src-label { font-size: 7.6pt; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
+    .ms-src-prov { font-weight: 500; color: #475569; font-style: italic; }
+    .ms-src-img-wrap { margin: 4px 0; text-align: center; }
+    .ms-src-img-wrap img { max-width: 100%; max-height: 145px; object-fit: contain; border: 1px solid #cbd5e1; border-radius: 2px; }
+    .ms-src-text { font-family: 'Lora', Georgia, 'Times New Roman', serif; font-size: 7.8pt; line-height: 1.4; color: #1e293b; }
+    .ms-question {
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      background: #ffffff;
+    }
+    .ms-keep-together { break-inside: avoid; page-break-inside: avoid; }
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 2px solid #0f284e;
+      padding-bottom: 4px;
+      margin-bottom: 7px;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .q-header h2 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 10.6pt;
+      font-weight: 700;
+      color: #0f284e;
+      margin: 0;
+    }
+    .marks-badge {
+      background: #991b1b;
+      color: #ffffff;
+      font-size: 7pt;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .q-stem {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3.5px solid #0f284e;
+      padding: 6px 9px;
+      border-radius: 3px;
+      margin-bottom: 7px;
+      line-height: 1.38;
+      break-inside: avoid;
+      break-after: avoid;
+    }
+    .ms-stimulus {
+      font-size: 7.7pt;
+      color: #334155;
+      margin: 0 0 7px 0;
+      padding: 4px 8px;
+      background: #f8fafc;
+      border: 1px dashed #94a3b8;
+      border-radius: 3px;
+    }
+    .ms-followup-stems {
+      border: 1px solid #64748b;
+      border-radius: 3px;
+      overflow: hidden;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      font-weight: 700;
+      color: #1e293b;
+      break-inside: avoid;
+    }
+    .ms-followup-stems div { padding: 3.5px 8px; border-bottom: 1px solid #cbd5e1; background: #f8fafc; }
+    .ms-followup-stems div:last-child { border-bottom: none; }
+    .ms-rubric-table, .ms-spag-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 0 5px 0;
+      font-size: 7.4pt;
+      line-height: 1.32;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-rubric-table th, .ms-spag-table th {
+      background: #0f284e;
+      color: #ffffff;
+      text-align: left;
+      padding: 4px 6px;
+      font-size: 7.1pt;
+      font-weight: 700;
+      border: 1px solid #0f284e;
+    }
+    .ms-rubric-table td, .ms-spag-table td {
+      padding: 4px 6px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+    .ms-lvl { font-weight: 800; white-space: nowrap; color: #0f172a; }
+    .ms-mks { font-weight: 700; text-align: center; white-space: nowrap; color: #0f284e; }
+    .ms-ceiling-note {
+      font-size: 7pt;
+      color: #475569;
+      margin: 0 0 7px 0;
+      line-height: 1.32;
+      font-style: italic;
+    }
+    .ms-indicative {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 10px;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      line-height: 1.35;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-box-label {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0f284e;
+      margin-bottom: 3px;
+    }
+    .ms-indicative ul { margin: 0; padding-left: 15px; }
+    .ms-indicative li { margin-bottom: 2px; }
+    .ms-indicative li:last-child { margin-bottom: 0; }
+    .ms-wagoll {
+      background: #fffdfb;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #991b1b;
+      border-radius: 3px;
+      padding: 8px 11px;
+      margin-bottom: 4px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-wagoll-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 3px;
+      margin-bottom: 5px;
+      gap: 8px;
+    }
+    .ms-wagoll-badge {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #991b1b;
+    }
+    .ms-wagoll-wc { font-size: 6.8pt; font-weight: 700; color: #64748b; white-space: nowrap; }
+    .ms-wagoll-prose {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 8.3pt;
+      line-height: 1.44;
+      color: #1e293b;
+    }
+    .ms-wagoll-prose p { margin: 0 0 6px 0; }
+    .ms-wagoll-prose p:last-child { margin-bottom: 0; }
+    .ms-option-block {
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px dashed #94a3b8;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-option-block:first-of-type { margin-top: 6px; }
+    .ms-option-head {
+      font-size: 8.1pt;
+      color: #0f284e;
+      margin: 0 0 5px 0;
+      line-height: 1.32;
+    }
+    .ms-footer {
+      border-top: 1px solid #cbd5e1;
+      padding-top: 6px;
+      margin-top: 10px;
+      font-size: 6.9pt;
+      color: #475569;
+      text-align: center;
+      line-height: 1.35;
+    }
+    @media print {
+      body { padding: 0; max-width: none; background: #ffffff; }
+      .no-print { display: none !important; }
+      .ms-sheet { border: none; border-radius: 0; padding: 0; }
+      .ms-section-break { page-break-before: auto; break-before: auto; }
+    }
   </style>
 </head>
-<body>
-  <div class="no-print" style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
-    <a href="/?unit=maos_china&view=mock-exams" style="color:#0f172a;text-decoration:none;font-weight:700;">&larr; Back to Mock Exams Hub</a>
-    <button onclick="window.print()" style="background:#0f172a;color:#fff;border:none;padding:8px 14px;border-radius:5px;font-weight:700;cursor:pointer;">Print Mark Scheme</button>
+<body data-department-name="The History Department">
+  <div class="no-print">
+    <a href="/?unit=maos_china&amp;view=mock-exams">&larr; Back to Mock Exams Hub</a>
+    <button type="button" onclick="window.print()">Print / Save A4 PDF</button>
   </div>
 
-  <div class="banner" data-department-name="The History Department">
-    <div style="font-size: 0.75rem; font-weight: 800; text-transform: uppercase; color: #fde68a; letter-spacing: 0.06em;">
-      <span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Independent Practice Paper (Not endorsed by Pearson Education Ltd)
+  <div class="ms-sheet">
+    <header class="ms-header">
+      <div>
+        <div class="ms-kicker"><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Pearson Edexcel GCSE (9–1) History (1HI0)</div>
+        <h1>Mock Paper B: Civil War Victory, Five-Year Plan &amp; Great Leap Forward (1945–65) — Teacher Mark Scheme</h1>
+        <div class="ms-sub">Mao’s China, 1945–76 &bull; Boundary: 1945–76</div>
+      </div>
+      <div class="ms-code-box">
+        <div class="ms-code-val">1HI0/32</div>
+        <div class="ms-code-meta">52 Marks (48 Content + 4 SPaG)</div>
+        <div class="ms-code-meta">1 hour 30 minutes</div>
+      </div>
+    </header>
+
+    <div class="ms-overview">
+      <strong>Examiner Marking Principles:</strong> Apply positive best-fit marking across Section A (16 marks) and Section B (36 marks, including 4 SPaG on Question 3d). Zero own knowledge is credited on Question 1; Question 3(b) assesses interpretations only; Question 3(d) requires both interpretations plus comment on how views are conveyed.
     </div>
-    <h1 style="margin: 4px 0; font-size: 1.32rem;">Paper 3 Option 32 Mock Paper B: Civil War Victory, Five-Year Plan &amp; Great Leap Forward (1945–65) &mdash; Teacher Mark Scheme &amp; Grade 9 WAGOLLs</h1>
-    <div style="font-size: 0.85rem; color: #e2e8f0;">
-      Paper 3 (1HI0/32) &bull; Option 32: Mao’s China, 1945–76 &bull; 52 Marks Total (48 + 4 SPaG) &bull; 1 hour 30 minutes
+
+    <section class="ms-section">
+    <div class="ms-section-bar">Section A: Modern Depth Study — Mao’s China, 1945–76 (16 Marks)</div>
+    <div class="ms-sources-panel">
+      <div class="ms-panel-kicker">Sources &amp; Interpretations Reference</div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Source A <span class="ms-src-prov">&mdash; Photograph published in China Pictorial, 1953 (Public Domain).</span></div>
+          <div class="ms-src-img-wrap"><img src="../../images/maos_china/l06_s1_anshan_engineers_ore.jpg" alt="Source A"></div>
+          <div class="ms-src-text">Industrial technicians inspecting iron-ore specimens beside a laboratory microscope at the Anshan Iron and Steel Complex.</div>
+        </div>
     </div>
+    <article class="ms-question ms-keep-together" data-q-id="1" data-rubric-key="edexcel_1hi0.p3_q1_inference_4m">
+      <div class="q-header">
+        <h2>Question 1 — Source A Inference</h2>
+        <span class="marks-badge">4 Marks &bull; AO3: 4 marks (2 × 2m, 0 SPaG)</span>
+      </div>
+      <div class="q-stem">Give two things you can infer from Source A about industrial policy under China’s First Five-Year Plan (1953–57).</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Source A Inference Marking Grid">
+        <thead><tr><th style="width:14%;">Element</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">No credit</td><td class="ms-mks">0</td><td>Copies or paraphrases the source without making an inference, or relies on outside knowledge.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Inference</td><td class="ms-mks">1 per</td><td>Valid deduction in the candidate's own words going beyond what is literally stated (up to 2 marks).</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Support</td><td class="ms-mks">1 per</td><td>Relevant short quotation or concrete detail from Source A supporting that inference (up to 2 marks).</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Award 1m for a valid inference in the pupil's own words + 1m for a supporting detail/quote from Source A (twice). Zero credit for own knowledge or provenance.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Valid inference: the First Five-Year Plan relied on trained scientific testing and technical inspection.</li>
+            <li>Support: photograph shows two technicians inspecting rocks carefully beside a laboratory microscope and taking notes.</li>
+            <li>Valid inference: heavy industry and steel raw materials formed a major national priority.</li>
+            <li>Support: caption and scene show technicians testing iron-ore specimens at the Anshan Iron and Steel Complex.</li>
+            <li>Zero credit for outside knowledge about Soviet advisers, Great Leap Forward, or output targets.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_inference_4" data-marks="4" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 4/4 Marks</span>
+            <span class="ms-wagoll-wc">66 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Inference 1: China’s First Five-Year Plan relied on skilled scientific research and careful quality testing. Details in the source: Source A shows two technicians working beside a laboratory microscope, recording detailed observations of mineral samples.</p>
+            <p>Inference 2: Developing heavy industry and steel production received top priority under the plan. Details in the source: The technicians examine iron-ore rocks specifically for the Anshan Iron and Steel Complex.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="2" data-rubric-key="edexcel_1hi0.p3_q2_explain_12m">
+      <div class="q-header">
+        <h2>Question 2 — Causation (“Explain why...”)</h2>
+        <span class="marks-badge">12 Marks &bull; AO1: 6 marks • AO2: 6 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Explain why the CCP defeated the Guomindang in the Civil War, 1945–49.</div>
+      <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> People’s Liberation Army tactics and Lin Biao’s campaigns in Manchuria &bull; Guomindang hyperinflation and unrest in the towns and cities <em>(plus information of your own)</em></div>
+      
+      <table class="ms-rubric-table" aria-label="Explain Why (Modern Depth Study) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–3</td><td>Simple or generalised comment on causation; limited, unspecific historical knowledge.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">4–6</td><td>Identifies and describes relevant reasons using accurate detail, but analytical links remain implicit.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">7–9</td><td>Explains causes clearly using accurate, relevant knowledge. Note: fewer than three aspects of content caps responses at 8/12.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">10–12</td><td>Analytical explanation with a consistent line of reasoning across at least three distinct aspects, supported by precise, wide-ranging knowledge.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Three-aspect ceiling: fewer than three distinct aspects caps responses at Level 3 (max 8/12). Note (Summer 2025+): live Paper 3 offers Q2(a) OR Q2(b) — candidates answer ONE.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Mao retreated early to avoid pitched losses, turning PLA guerrilla fighters into conventional armies by 1948.</li>
+            <li>Lin Biao’s Manchuria Liaoshen campaign cut railways, trapped 470,000 GMD troops, and captured US artillery.</li>
+            <li>Huaihai battle in late 1948 destroyed Chiang Kai-shek’s core forces, opening Beijing and Nanjing.</li>
+            <li>GMD printed worthless Gold Yuan notes, driving hyperinflation that wiped out urban middle-class savings.</li>
+            <li>Unpaid workers and students staged protests brutally crushed by Nationalist police, ending city loyalty.</li>
+            <li>Third aspect: CCP land reform won peasant porters and recruits, whereas GMD corruption sparked desertions.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_12m_explain" data-marks="12" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 12/12 Marks</span>
+            <span class="ms-wagoll-wc">259 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One key reason the CCP defeated the Guomindang was skilled military leadership and Lin Biao’s campaigns in Manchuria. When Chiang Kai-shek’s larger, US-equipped forces advanced in 1946–47, Mao avoided costly pitched battles and even withdrew from Yan’an to preserve the People’s Liberation Army. By 1948, PLA forces switched smoothly to conventional warfare. In Manchuria, Lin Biao cut railway lifelines during the Liaoshen campaign, trapping four hundred and seventy thousand Nationalist troops inside isolated cities and seizing modern American artillery. Soon after, the Huaihai campaign smashed Chiang’s remaining core armies, clearing the road into central China.</p>
+            <p>A second major reason was Guomindang hyperinflation and spreading anger in towns and cities. Rather than taxing wealthy backers, Chiang printed worthless paper Gold Yuan currency to fund fighting, sending prices spiralling out of control during 1948. Middle-class savings disappeared, merchants hoarded rice, and hungry workers and students marched demanding peace. When Nationalist police beat and shot demonstrators, urban support vanished. Consequently, exhausted city residents welcomed disciplined PLA soldiers entering Shanghai in May 1949 without looting.</p>
+            <p>A third reason was contrasting rural support and troop morale across the countryside. Across northern liberated areas, Communist land reform ended crushing landlord rents, winning millions of grateful peasants to carry grain carts, build bridges, dig trenches, and volunteer as fighters. By contrast, Guomindang officers stole American supplies, tied starving peasant conscripts in ropes to prevent escape, and alienated villagers through looting and forced grain taxes. Therefore, disciplined PLA tactics, economic collapse in GMD cities, and strong rural backing combined decisively to seal Nationalist defeat by October 1949.</p>
+          </div>
+        </div>
+    </article>
+  </section>
+
+  <section class="ms-section ms-section-break">
+    <div class="ms-section-bar">Section B: Sources &amp; Interpretations — Great Leap Forward &amp; Famine, 1958–62 (36 Marks incl. 4 SPaG)</div>
+    <div class="ms-sources-panel">
+      <div class="ms-panel-kicker">Sources &amp; Interpretations Reference</div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Source B <span class="ms-src-prov">&mdash; Contemporary photograph from rural China showing backyard clay blast furnaces, late 1958 (Public Domain).</span></div>
+          <div class="ms-src-img-wrap"><img src="../../images/maos_china/l07_b2_soil_blast_furnaces_1958.jpg" alt="Source B"></div>
+          <div class="ms-src-text">Peasants operating clusters of hand-built mud and brick backyard furnaces connected by timber walkways on hillside terraces.</div>
+        </div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Source C <span class="ms-src-prov">&mdash; Internal CCP inspection report from Xinyang Prefecture, Henan province, late 1960.</span></div>
+          
+          <div class="ms-src-text">“Cadres terrified of being labelled Right-Opportunists reported grain yields three times larger than what actually grew in the fields. State requisition squads seized not only surplus rice but the peasants’ own seed grain to meet Beijing’s paper quotas. Anyone who admitted people were starving in our villages was beaten or branded a counter-revolutionary, while commune canteens shut their doors completely in winter.”</div>
+        </div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Interpretation 1 <span class="ms-src-prov">&mdash; Jung Chang and Jon Halliday, history of modern China (2005).</span></div>
+          
+          <div class="ms-src-text">“Mao alone bore primary responsibility for the catastrophic failure of the Great Leap Forward. Determined to achieve industrial superpower status faster than the USSR, Mao imposed fantasy targets, embraced flawed Soviet Lysenkoist farming theories, and crushed critics like Peng Dehuai at Lushan in 1959—forcing terrified officials to seize peasants’ food even as millions starved.”</div>
+        </div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Interpretation 2 <span class="ms-src-prov">&mdash; Chris Bramall, economic study of China’s Great Leap Forward (2009).</span></div>
+          
+          <div class="ms-src-text">“While central planning targets were deeply flawed, collapse stemmed equally from administrative chaos inside oversized communes and severe external shocks. Untrained village leaders lacked accountants to manage 5,000-household communes, severe droughts and floods struck northern and central grain belts between 1959 and 1961, and Nikita Khrushchev’s sudden 1960 withdrawal of 1,400 Soviet experts paralysed modern industrial projects.”</div>
+        </div>
+    </div>
+    <article class="ms-question" data-q-id="3a" data-rubric-key="edexcel_1hi0.p3_q3a_utility_8m">
+      <div class="q-header">
+        <h2>Question 3(a) — Source Utility (Sources B &amp; C)</h2>
+        <span class="marks-badge">8 Marks &bull; AO3: 8 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">How useful are Sources B and C for an enquiry into the reasons for the failure of the Great Leap Forward and the Great Famine, 1958–62? Explain your answer, using Sources B and C and your knowledge of the historical context.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Source Utility (Sources B &amp; C) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple judgement on usefulness based on undeveloped content comments or generic provenance labels, with minimal contextual link.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–5</td><td>Judgement supported by valid comments on content and/or provenance plus accurate contextual knowledge; may be uneven across Sources B and C.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 3</td><td class="ms-mks">6–8</td><td>Developed judgement on usefulness for BOTH Sources B and C, integrating specific content, active provenance evaluation tied to the enquiry, and precise contextual knowledge.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Best-fit across Content, specific Provenance (Nature, Origin, or Purpose affecting value for the enquiry), and qualitative Own Knowledge. Do NOT compare the two sources or write an overall conclusion.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Source B content: dozens of primitive clay backyard furnaces built on terraced fields pull labourers from harvests.</li>
+            <li>Source B provenance/context: official 1958 photo hides brittle pig iron, melted woks, and wasted orchard fuel.</li>
+            <li>Source C content: terrified Henan cadres triple yield figures, seize seed grain, and beat anyone reporting hunger.</li>
+            <li>Source C provenance/context: confidential late-1960 CCP inspection report gives unusually honest evidence after Lushan.</li>
+            <li>Context: purging Peng Dehuai in July 1959 silenced criticism while around thirty million died in the Great Famine.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_utility_8" data-marks="8" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 8/8 Marks</span>
+            <span class="ms-wagoll-wc">212 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Source B is very useful for showing how mass smelting campaigns disrupted farming across rural China in late 1958. The photograph shows clusters of crude clay backyard furnaces built along hillside terraces, proving fit villagers hauled scrap iron and timber fuel up wooden walkways instead of harvesting autumn grain crops. Because it was taken in 1958 by official state photographers celebrating collective socialist enthusiasm, its purpose hides melted family woks, felled fruit trees, and bitter peasant exhaustion. Own knowledge confirms that diverting tens of millions of farmers produced brittle, unusable pig iron while leaving vital harvests rotting unharvested in fields.</p>
+            <p>Source C is exceptionally useful for revealing how political terror turned poor harvests into mass starvation across China. Written privately in late 1960 as an internal CCP inspection report from Xinyang Prefecture rather than public propaganda, its frank tone carries high credibility when admitting cadres tripled grain figures out of fear, seized peasants’ own seed grain to meet paper quotas, and beat starving villagers who reported hunger. One Henan prefecture cannot measure droughts or Soviet withdrawals elsewhere, yet own knowledge confirms its exact link to Mao’s purge of Defence Minister Peng Dehuai at the July 1959 Lushan Conference, which silenced honest warnings and prolonged ruthless requisitioning as roughly thirty million people starved.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question ms-keep-together" data-q-id="3b" data-rubric-key="edexcel_1hi0.p3_q3b_interp_diff_4m">
+      <div class="q-header">
+        <h2>Question 3(b) — Main Difference Between Interpretations</h2>
+        <span class="marks-badge">4 Marks &bull; AO4: 4 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">What is the main difference between these views? Explain your answer, using details from both interpretations.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Main Difference Between Interpretations Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Identifies a vague or surface difference (or quotes contrasting snippets without defining the overall difference of view).</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Clearly defines the main overarching difference of view or emphasis, supported with brief targeted details or quotes from BOTH interpretations.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Refer strictly to Interpretations 1 and 2 (not Sources B/C). Zero marks for provenance or own knowledge.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Core clash: Mao’s personal political coercion versus administrative chaos, weather shocks, and Soviet withdrawal.</li>
+            <li>Interpretation 1 blames Mao for “fantasy targets”, Lysenkoist farming, and crushing Peng Dehuai at Lushan.</li>
+            <li>Interpretation 2 blames untrained leaders in giant communes, droughts and floods, and departing Soviet experts.</li>
+            <li>Zero credit for provenance commentary or own contextual knowledge on Q3(b).</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_interp_diff_4" data-marks="4" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 4/4 Marks</span>
+            <span class="ms-wagoll-wc">70 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>The main difference is whether Mao’s personal decisions or structural and external crises primarily caused the Great Leap Forward’s collapse. Interpretation 1 insists “Mao alone bore primary responsibility,” citing “fantasy targets,” Lysenkoist farming methods, and crushing Peng Dehuai at Lushan so terrified officials seized peasants’ food. By contrast, Interpretation 2 stresses “administrative chaos” inside untrained five-thousand-household communes, severe droughts and floods across 1959–61, and Khrushchev’s 1960 withdrawal of Soviet experts.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question ms-keep-together" data-q-id="3c" data-rubric-key="edexcel_1hi0.p3_q3c_interp_why_4m">
+      <div class="q-header">
+        <h2>Question 3(c) — Why Interpretations Differ</h2>
+        <span class="marks-badge">4 Marks &bull; AO4: 4 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Suggest one reason why Interpretations 1 and 2 give different views about the reasons for the failure of the Great Leap Forward and the Great Famine, 1958–62. You may use Sources B and C to help explain your answer.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Why Interpretations Differ Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple matching assertion (such as &quot;Interp 1 used Source B&quot;), repeats Q3(b), or guesses generic author bias/date.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Explains why historians reached different views by explicitly linking specific details from Sources B and C (or differing focus) to the arguments in BOTH interpretations.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Best route for 4/4: link concrete details from Sources B and C directly to the contrasting claims in Interpretations 1 and 2. Generic author bias/nationality claims are capped at Level 1.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Historians reach different views by placing greater weight on separate causes visible in Sources B and C.</li>
+            <li>Interpretation 1 aligns with Source C’s proof of terrified cadres faking harvests after Lushan warnings were crushed.</li>
+            <li>Interpretation 2 aligns with Source B’s picture of untrained villagers running primitive backyard schemes inefficiently.</li>
+            <li>Avoid generic author-bias, nationality, or publication-date guesses, which cap responses at Level 1.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_interp_why_4" data-marks="4" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 4/4 Marks</span>
+            <span class="ms-wagoll-wc">82 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One reason Interpretations 1 and 2 differ is that each historian highlights different aspects of the crisis reflected in Sources B and C. Interpretation 1 concentrates on political terror, unrealistic Beijing quotas, and officials lying about harvests out of fear of being branded Right-Opportunists, matching the confidential Xinyang report in Source C. Interpretation 2 instead examines poor local organisation and technical weakness inside rural communes, illustrated by Source B showing peasants leaving fields to operate primitive backyard furnaces without skilled engineering training.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="3d" data-rubric-key="edexcel_1hi0.p3_q3d_interp_verdict_16m_spag">
+      <div class="q-header">
+        <h2>Question 3(d) — Evaluative Judgement (Interpretation 1)</h2>
+        <span class="marks-badge">16 Marks + 4 SPaG &bull; AO4: 16 marks • +4 SPaG</span>
+      </div>
+      <div class="q-stem">How far do you agree with Interpretation 1 about the reasons for the failure of the Great Leap Forward and the Great Famine, 1958–62? Explain your answer, using both interpretations and your knowledge of the historical context.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Evaluate Interpretations (+4 SPaG) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–4</td><td>Simple agreement or disagreement with little supporting detail or surface paraphrase only.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">5–8</td><td>Evaluates mainly one interpretation or uses limited contextual knowledge to support assertions.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">9–12</td><td>Evaluates BOTH interpretations using accurate contextual knowledge and reaches a reasoned judgement, though comment on how views are conveyed may be thin or missing.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">13–16</td><td>Sustained, criteria-led judgement weighing BOTH interpretations with rich own knowledge and explicit explanation of HOW each historian conveys their view (tone, language, or emphasis).</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Level 4 requires evaluating BOTH interpretations with precise own knowledge AND indicating HOW each author conveys their view (tone, language, emphasis, or selection of details). Do NOT critique Sources B &amp; C provenance.</div>
+      <table class="ms-spag-table" aria-label="SPaG Performance Grid (0–4 Marks)">
+        <thead><tr><th style="width:12%;text-align:center;">SPaG</th><th>SPaG Performance Grid (0–4 Marks)</th></tr></thead>
+        <tbody>
+          <tr style="background:#ffffff;"><td class="ms-mks" style="width:12%;">0</td><td>No rewardable material, or response does not meet the threshold criteria for SPaG.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-mks" style="width:12%;">1</td><td>Threshold performance: spelling and punctuation are reasonably accurate and meaning is generally clear, though specialist terms are limited.</td></tr>
+          <tr style="background:#ffffff;"><td class="ms-mks" style="width:12%;">2–3</td><td>Intermediate performance: spelling and punctuation show considerable accuracy, meaning is consistently clear, and a sound range of historical terms is used.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-mks" style="width:12%;">4</td><td>High performance: spelling and punctuation are consistently accurate with effective control of grammar, using a wide range of specialist historical terms naturally.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Chang and Halliday convey blame through blunt phrasing: “fantasy targets” and “crushed critics”.</li>
+            <li>Evidence for Interp 1: 26,000 communes, Lysenkoist deep ploughing, backyard steel waste, Lushan purge of Peng Dehuai.</li>
+            <li>Chris Bramall conveys systemic limits via calmer wording: “administrative chaos” and “external shocks”.</li>
+            <li>Evidence for Interp 2: no trained accountants, Yellow River droughts and Yangtze floods, July 1960 Soviet pullout.</li>
+            <li>Balanced verdict: weather and Soviet withdrawal worsened disruption, yet Mao’s Lushan purge caused mass death.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_interp_verdict_16" data-marks="16" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 16/16 (+4 SPaG) Marks</span>
+            <span class="ms-wagoll-wc">354 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>I largely agree with Interpretation 1 that Mao’s personal ideological choices and ruthless silencing of critics turned flawed economic plans into a catastrophic famine, although Interpretation 2 identifies real organisational and external shocks that deepened the crisis.</p>
+            <p>On the one hand, Interpretation 1 gives a powerful account of why policies failed so brutally between 1958 and 1962. Jung Chang and Jon Halliday use sharp, accusatory language such as “fantasy targets” and “crushed critics” to pin blame firmly on Beijing’s top leader. Determined to overtake Britain and match the USSR rapidly, Mao merged cooperatives into twenty-six thousand huge people’s communes in 1958, banning private plots and pushing free eating in communal canteens. He championed Trofim Lysenko’s faulty close-planting and deep-ploughing schemes, damaging soil fertility, while diverting tens of millions of farm labourers into backyard furnaces making worthless pig iron. Most critically, when Defence Minister Peng Dehuai raised quiet evidence of starvation at the July 1959 Lushan Conference, Mao branded him a traitor and launched an anti-rightist purge. As Source C confirms, terrified leaders such as Henan’s Wu Zhipu inflated harvest claims and continued seizing seed grain even as millions died.</p>
+            <p>On the other hand, Interpretation 2 provides helpful balance by stressing practical breakdowns beyond Mao’s speeches. Chris Bramall selects cooler, analytical wording such as “administrative chaos” and “external shocks” to explain wider strain. Rapidly formed five-thousand-household communes lacked trained accountants, grain depots, or clear incentives once individual pay disappeared. Severe Yellow River droughts and Yangtze floods damaged harvests between 1959 and 1961. Simultaneously, the worsening Sino-Soviet split prompted Nikita Khrushchev to withdraw fourteen hundred Soviet advisers in July 1960 and cancel industrial contracts, halting modern dams and steel plants just as loan repayments came due.</p>
+            <p>Overall, judging by what transformed falling yields into roughly thirty million starvation deaths, Interpretation 1 carries stronger weight. Bad weather, untrained bookkeeping, and the Soviet pullout clearly worsened shortages across China. Yet droughts alone did not keep grain exports moving overseas or stop starving families cooking at home. Only Mao’s refusal to face reality after Lushan prolonged disaster until Liu Shaoqi and Deng Xiaoping finally reversed commune policy in 1962.</p>
+          </div>
+        </div>
+    </article>
+  </section>
+
+    <footer class="ms-footer">
+      HistoryStep • Independent Practice Resource (aligned to Pearson Edexcel GCSE History 1HI0) • Not affiliated with or endorsed by Pearson Education Ltd.
+    </footer>
   </div>
-
-  
-    <div class="card">
-      <div class="q-head">
-        <span class="q-title">Question 1 • Source A Inference</span>
-        <span class="marks">4 Marks (AO3)</span>
-      </div>
-      <div class="stem">Give two things you can infer from Source A about industrial policy under China’s First Five-Year Plan (1953–57).</div>
-      <div class="ladder"><strong>Marking Rule (4 Marks):</strong> Award 1m per valid inference in the pupil’s own words (up to 2m) + 1m per supporting detail quoted or closely referenced from Source A (up to 2m). Zero own knowledge credited.</div>
-      <div class="note-box"><strong>Examiner Standardisation Guidance:</strong> Accept inferences about scientific/technical testing and priority on raw heavy-industry minerals like iron ore (0 own knowledge).</div>
-      <div class="wagoll">
-        <div class="w-label">Grade 9 Exemplar Model Answer:</div>
-        <p><strong>(i) Inference:</strong> China’s First Five-Year Plan relied on trained scientific testing and careful technical inspection rather than guesswork. <em>Detail:</em> The photograph shows two technicians working closely beside a laboratory microscope and writing detailed notes while inspecting mineral specimens.</p><p><strong>(ii) Inference:</strong> Building heavy industry and metal production was a top national priority in the mid-1950s. <em>Detail:</em> Source A shows technicians testing “iron-ore specimens at Anshan” for steel production.</p>
-      </div>
-    </div>
-
-  
-    <div class="card">
-      <div class="q-head">
-        <span class="q-title">Question 2 • Causation (&quot;Explain why...&quot;)</span>
-        <span class="marks">12 Marks (AO1/AO2)</span>
-      </div>
-      <div class="stem">Explain why the CCP defeated the Guomindang in the Civil War, 1945–49. Stimulus: People’s Liberation Army tactics and Lin Biao’s campaigns in Manchuria · Guomindang hyperinflation and unrest in the towns and cities + own knowledge.</div>
-      <div class="ladder"><strong>Level 1 (1–3m):</strong> Simple/generalised answer. <strong>Level 2 (4–6m):</strong> Explains causes descriptively or relies narrowly on stimulus (max 8m if &lt;3 aspects). <strong>Level 3 (7–9m):</strong> Analytical explanation with specific contextual detail. <strong>Level 4 (10–12m):</strong> Sustained, prioritised causation across 3 distinct aspects (2 stimulus + 1 own) using precise historical knowledge.</div>
-      <div class="note-box"><strong>Examiner Standardisation Guidance:</strong> Must develop both stimulus bullets + a distinct 3rd factor (e.g. peasant land reform support/CCP leadership vs GMD corruption &amp; forced conscription).</div>
-      <div class="wagoll">
-        <div class="w-label">Grade 9 Exemplar Model Answer:</div>
-        <p>One decisive reason for CCP victory was the tactical brilliance of Mao Zedong and commanders like Lin Biao in turning the People’s Liberation Army (PLA) from guerrilla fighters into conventional winners. When Chiang Kai-shek’s larger, US-armed Nationalist forces captured cities across northern China in 1946–47, Mao avoided costly pitched defences and even abandoned Yan’an temporarily to preserve his troops. In Manchuria during 1948, Lin Biao cut railway links, trapped 470,000 Guomindang troops inside isolated cities in the Liaoshen campaign, and captured modern American artillery. By the Huaihai campaign (November 1948–January 1949), disciplined PLA armies encircled and destroyed Chiang’s remaining core divisions, clearing the road south to Beijing and Nanjing.</p><p>A second vital cause was Guomindang economic mismanagement and hyperinflation, which sparked fatal unrest in the towns and cities. To pay war expenses without taxing rich supporters, Chiang’s government printed worthless paper Gold Yuan notes, sending prices soaring hundreds of times in 1948. Urban middle-class savings evaporated, shopkeepers hoarded rice, and unpaid factory workers and university students staged angry strikes and anti-war marches—only to be beaten or shot by Nationalist secret police. When disciplined PLA troops entered Shanghai in May 1949 without looting, exhausted townspeople welcomed stability.</p><p>Finally, Mao won crucial rural backing through popular land reform and strict troop discipline, whereas Chiang’s brutal methods destroyed Nationalist morale. Across northern liberated areas, the PLA abolished crushing landlord rents, mobilising millions of grateful peasants to carry ammunition, pull grain carts, and fight. By contrast, Guomindang officers dragged starving peasant conscripts in ropes, embezzled American supplies, and watched whole divisions desert to the Communists, making defeat irreversible by October 1949.</p>
-      </div>
-    </div>
-
-  
-    <div class="card">
-      <div class="q-head">
-        <span class="q-title">Question 3(a) • Source Utility (Sources B &amp; C)</span>
-        <span class="marks">8 Marks (AO3)</span>
-      </div>
-      <div class="stem">Study Sources B and C. How useful are Sources B and C for an enquiry into the reasons for the failure of the Great Leap Forward and the Great Famine, 1958–62? Explain your answer, using Sources B and C and your knowledge of the historical context.</div>
-      <div class="ladder"><strong>Level 1 (1–2m):</strong> Simple comments or uncontextualised provenance claims. <strong>Level 2 (3–5m):</strong> Evaluates content/context OR provenance in isolation. <strong>Level 3 (6–8m):</strong> Balanced utility evaluation of BOTH Sources B and C integrating content, specific provenance (Nature/Origin/Purpose affecting value), and precise contextual knowledge. No comparison needed.</div>
-      <div class="note-box"><strong>Examiner Standardisation Guidance:</strong> Evaluate Source B (visual scale of backyard smelting/wasted rural labour/propaganda limits) and Source C (confidential inspection confession of terror &amp; quota lies post-Lushan).</div>
-      <div class="wagoll">
-        <div class="w-label">Grade 9 Exemplar Model Answer:</div>
-        <p>Source B is highly useful for illustrating how impractical mass mobilisation sabotaged agricultural output in 1958. The photograph visually captures dozens of crude mud and brick backyard furnaces packed across hillside fields, showing fit labourers climbing timber walkways with heavy baskets instead of harvesting autumn grain. Although an official 1958 photograph was taken by state photographers to celebrate collective socialist enthusiasm—hiding peasant exhaustion, melted family woks, and the fact that smelted metal was brittle, unusable “pig iron”—it directly confirms historical context that pulling 90 million farmers into primitive steel-making and felling fruit orchards wasted vital labour, fuel, and tools.</p><p>Source C adds invaluable insider proof of how political fear transformed these economic mistakes into mass starvation by 1960. Written as a confidential late-1960 CCP inspection report from devastated Xinyang Prefecture rather than public propaganda, its frank admission that cadres tripled harvest claims out of terror and seized family seed grain gives unusually reliable evidence of state-enforced famine. Historical context confirms that Mao’s purge of Defence Minister Peng Dehuai at the July 1959 Lushan Conference silenced all honest warnings of hunger, leading terrified officials to enforce absurd quotas, abolish private plots inside 26,000 oversized people’s communes, and export scarce food abroad while thirty million Chinese perished.</p>
-      </div>
-    </div>
-
-  
-    <div class="card">
-      <div class="q-head">
-        <span class="q-title">Question 3(b) • Main Difference Between Interpretations 1 &amp; 2</span>
-        <span class="marks">4 Marks (AO4)</span>
-      </div>
-      <div class="stem">Study Interpretations 1 and 2. They give different views about the reasons for the failure of the Great Leap Forward and the Great Famine, 1958–62. What is the main difference between these views?</div>
-      <div class="ladder"><strong>Level 1 (1–2m):</strong> Identifies surface difference without supporting detail from both interpretations. <strong>Level 2 (3–4m):</strong> Clearly identifies the fundamental difference of view supported by brief, targeted quotes or details from BOTH Interpretation 1 and Interpretation 2.</div>
-      <div class="note-box"><strong>Examiner Standardisation Guidance:</strong> Award 3–4m for identifying personal political responsibility of Mao vs structural commune management &amp; external shocks (weather/Soviet withdrawal).</div>
-      <div class="wagoll">
-        <div class="w-label">Grade 9 Exemplar Model Answer:</div>
-        <p>The main difference is whether personal political coercion by Mao or administrative and external crises primarily doomed the Great Leap Forward. Interpretation 1 places blame squarely on Mao for imposing “fantasy targets”, adopting Lysenkoist methods, and purging critics like Peng Dehuai so food continued to be seized. Interpretation 2 argues failure resulted just as much from inexperienced management inside giant communes, severe droughts and floods (1959–61), and the 1960 withdrawal of 1,400 Soviet specialists.</p>
-      </div>
-    </div>
-
-  
-    <div class="card">
-      <div class="q-head">
-        <span class="q-title">Question 3(c) • Why Interpretations 1 &amp; 2 Give Different Views</span>
-        <span class="marks">4 Marks (AO4)</span>
-      </div>
-      <div class="stem">Suggest one reason why Interpretations 1 and 2 give different views about the reasons for the failure of the Great Leap Forward and the Great Famine, 1958–62. You may use Sources B and C to help explain your answer.</div>
-      <div class="ladder"><strong>Level 1 (1–2m):</strong> Asserts simplistic matching ("Interp 1 used Source B") or guesses author bias. <strong>Level 2 (3–4m):</strong> Clearly explains why the historians reached contrasting views by linking explicit evidence/details from Sources B and C (or differing thematic emphasis) directly to both interpretations.</div>
-      <div class="note-box"><strong>Examiner Standardisation Guidance:</strong> Connect Source C (political terror/Lushan quotas) to Interp 1 and Source B (untrained mass commune labour/technical weakness) to Interp 2.</div>
-      <div class="wagoll">
-        <div class="w-label">Grade 9 Exemplar Model Answer:</div>
-        <p>The two historians give different views because they focused on contrasting elements of the crisis visible in Sources B and C. Interpretation 1 focuses on political coercion, impossible Beijing targets, and cadres falsifying grain yields out of fear of being branded “Right-Opportunists”—matching the confidential Xinyang report in Source C. Interpretation 2 instead examines grassroots organisational and technical weaknesses across rural communes, reflected in Source B’s picture of peasants abandoning farming to run primitive backyard furnaces without skilled training.</p>
-      </div>
-    </div>
-
-  
-    <div class="card">
-      <div class="q-head">
-        <span class="q-title">Question 3(d) • Evaluative Judgement (Interpretation 1)</span>
-        <span class="marks">16 Marks (AO4) + 4 SPaG</span>
-      </div>
-      <div class="stem">How far do you agree with Interpretation 1 about the reasons for the failure of the Great Leap Forward and the Great Famine, 1958–62? Explain your answer, using both interpretations and your knowledge of the historical context.</div>
-      <div class="ladder"><strong>Level 1 (1–4m):</strong> Simple agreement/rejection. <strong>Level 2 (5–8m):</strong> Limited own knowledge or evaluation of one interpretation. <strong>Level 3 (9–12m):</strong> Evaluates BOTH interpretations using contextual knowledge. <strong>Level 4 (13–16m + 4 SPaG):</strong> Sustained, criteria-led judgement weighing BOTH interpretations with rich own knowledge and explicit comment on HOW each author conveys their argument (tone, selection of detail, or emphasis).</div>
-      <div class="note-box"><strong>Examiner Standardisation Guidance:</strong> Evaluate both Chang/Halliday (Mao’s personal responsibility, Lushan, Lysenkoism) and Bramall (weather, untrained commune accounts, 1960 Sino-Soviet split), analysing tone &amp; delivering clear judgement.</div>
-      <div class="wagoll">
-        <div class="w-label">Grade 9 Exemplar Model Answer:</div>
-        <p>Interpretation 1 carries decisive weight in explaining why economic miscalculations escalated into the devastating Great Famine of 1959–62. Chang and Halliday use sharp, accusatory language—“fantasy targets” and “crushed critics”—to spotlight Mao’s direct political culpability. Seeking to surpass Khrushchev’s Soviet Union and overtake Britain in fifteen years, Mao rejected the cautious technical planning of the First Five-Year Plan (1953–57) and forced 750,000 cooperatives into 26,000 giant people’s communes in 1958, abolishing private plots and urging free eating in communal canteens. Worse still, Mao imposed Trofim Lysenko’s untested close-planting and deep-ploughing slogans, ruining topsoil, and wasted sixty million tonnes of rural grain-harvest labour on backyard furnaces producing brittle iron. Crucially, when Marshal Peng Dehuai presented sober evidence of rural starvation at the 1959 Lushan Conference, Mao accused him of forming an anti-party clique and launched an “anti-rightist” purge—frightening provincial leaders like Wu Zhipu in Henan into inflating crop statistics and exporting grain abroad while peasants starved to death.</p><p>Nevertheless, Interpretation 2 provides vital balance by showing that structural weaknesses and external disasters compounded Mao’s ideological rigidity. Chris Bramall’s more analytical phrasing—“administrative chaos” and “external shocks”—points to forces beyond Beijing speeches. Rapidly formed communes merged up to 5,000 households overnight without trained bookkeepers, grain stores, or agronomists, eroding work incentives when food distribution ignored individual effort. Simultaneously, genuine natural calamities struck key agricultural provinces: prolonged Yellow River droughts parched northern wheatlands in 1959–60 while severe Yangtze floods drowned southern rice harvests. On top of rural distress, the widening Sino-Soviet split prompted Khrushchev to pull out 1,400 Soviet engineers in July 1960 and tear up 250 factory contracts, leaving major steelworks and dams half-finished right as heavy Soviet loan repayments fell due.</p><p>Overall, I largely agree with Interpretation 1. Although severe weather, inexperienced commune bookkeeping, and Khrushchev’s 1960 withdrawal worsened economic disruption across China, droughts alone did not kill thirty million citizens. Only Mao’s ideological stubbornness in ignoring Lushan warnings in 1959—and ruthlessly punishing cadres who told the truth—kept failed communes, food seizures, and grain exports operating long after starvation became undeniable, until Liu Shaoqi and Deng Xiaoping finally rescued output in 1962.</p>
-      </div>
-    </div>
-
-  <div class="card">
-    <div class="q-head">
-      <span class="q-title">Question 3(d) • SPaG Marking Criteria</span>
-      <span class="marks">Up to 4 Marks</span>
-    </div>
-    <table class="spag-grid">
-      <tr><th>Marks</th><th>Performance Descriptor</th></tr>
-      <tr><td><strong>0</strong></td><td>Nothing written or threshold performance not reached.</td></tr>
-      <tr><td><strong>1</strong></td><td>Reasonably accurate spelling and punctuation; limited specialist historical terminology.</td></tr>
-      <tr><td><strong>2–3</strong></td><td>Considerable accuracy in spelling, punctuation, and grammar; good range of specialist terms used appropriately.</td></tr>
-      <tr><td><strong>4</strong></td><td>High accuracy throughout; wide range of specialist terminology deployed consistently to build sharp historical argument.</td></tr>
-    </table>
-  </div>
-
-  <footer style="text-align: center; font-size: 0.72rem; color: #475569; border-top: 1px solid #cbd5e1; padding-top: 8px; margin-top: 12px;">
-    <strong>HistoryStep</strong> &bull; Independent Practice Material (for Edexcel 1HI0 Paper 3) &bull; Not endorsed by Pearson Education Ltd.
-  </footer>
 </body>
 </html>

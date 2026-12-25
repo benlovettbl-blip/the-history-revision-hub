@@ -1,0 +1,497 @@
+{
+  "unit_id": "henry_viii_ministers",
+  "board": "edexcel_1hi0",
+  "option_code": "1HI0/B3",
+  "unit_title": "Henry VIII and his Ministers, 1509–40",
+  "spec_boundary": "1509–40",
+  "mocks": [
+    {
+      "id": "henry_viii_ministers_mock_1",
+      "wave": "1b",
+      "title": "Hub Summative Mock Paper 1: English Society in 1509, the Amicable Grant, Cromwell’s Annulment & Monastic Beneficiaries",
+      "paper_html": "public/units/henry_viii_ministers/henry_viii_ministers_mock_1_paper.html",
+      "ms_html": "public/units/henry_viii_ministers/henry_viii_ministers_mock_1_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/henry_viii_ministers/henry_viii_ministers_mock_1_markscheme.pdf",
+      "total_marks": 32,
+      "spag_marks": 0,
+      "time_label": "55 minutes",
+      "marking_overview": "Apply positive best-fit marking strictly within the 1509–40 boundary. Zero SPaG marks on Paper 2 Booklet B3. Mark Q1(a) and Q1(b) independently (2m each). Candidates answer EITHER Question 3 OR Question 4 (16m); full mark schemes for both essays are provided.",
+      "sections": [
+        {
+          "heading": "Paper 2 British Depth Study: Henry VIII and his Ministers, 1509–40 (32 Marks)",
+          "questions": [
+            {
+              "q_id": "1a",
+              "q_label": "Question 1(a) — Key Feature",
+              "rubric_key": "edexcel_1hi0.p2b_q1_feature_2m",
+              "stem": "Describe one feature of English society in 1509.",
+              "indicative_content": [
+                "Strictly hierarchical social ladder running from monarch and nobles down through gentry to labourers.",
+                "Over ninety per cent of England’s population lived in rural villages tied to farming seasons.",
+                "Strong Catholic Church shaped weekly parish worship, schooling, charity, and local community festivals.",
+                "Little social mobility existed, though thriving merchants and educated lawyers slowly rose into the gentry."
+              ],
+              "wagoll_paragraphs": [
+                "One feature was a rigid social hierarchy governed by land and birth. Over ninety per cent of English people lived in farming villages, showing deference to nobles, gentry, and the parish Catholic Church."
+              ]
+            },
+            {
+              "q_id": "1b",
+              "q_label": "Question 1(b) — Key Feature",
+              "rubric_key": "edexcel_1hi0.p2b_q1_feature_2m",
+              "stem": "Describe one feature of the Eltham Ordinances (1526).",
+              "indicative_content": [
+                "Introduced by Cardinal Wolsey to cut wasteful royal household spending and streamline administration.",
+                "Reduced the number of Henry VIII’s gentlemen serving inside the Privy Chamber.",
+                "Replaced loyal young minions with older trusted councillors, tightening Wolsey’s political hold at court.",
+                "Improved palace hygiene, kitchen discipline, and reliable accounting for daily royal meals."
+              ],
+              "wagoll_paragraphs": [
+                "One feature was Cardinal Wolsey’s attempt to cut royal household waste and curb court rivals. The 1526 ordinances trimmed Privy Chamber staffing, tightened kitchen accounts, and quietly weakened young favourites threatening Wolsey’s influence."
+              ]
+            },
+            {
+              "q_id": "2",
+              "q_label": "Question 2 — Explain Why",
+              "rubric_key": "edexcel_1hi0.p2b_q2_explain_12m",
+              "stem": "Explain why there was strong opposition to the Amicable Grant in 1525.",
+              "stimulus_bullets": [
+                "unparliamentary taxation and unpaid forced loans",
+                "unemployment in the cloth trade at Lavenham"
+              ],
+              "indicative_content": [
+                "Wolsey demanded one-sixth of lay property and one-third of clerical wealth without Parliament.",
+                "A punishing ten-week deadline followed £322,000 in subsidies and £260,000 in unpaid 1522–23 loans.",
+                "Taxpayers argued bypassing Parliament violated ancient English rights and drained household coin.",
+                "Suffolk clothiers could not pay wages, causing mass unemployment across East Anglian cloth towns.",
+                "About 4,000 clothworkers gathered at Lavenham, naming Poverty and Necessity as their leaders.",
+                "Subjects saw no defensive danger justifying war in France; Norfolk and Suffolk urged cancellation."
+              ],
+              "wagoll_paragraphs": [
+                "One reason there was fierce opposition to the Amicable Grant in 1525 was unparliamentary taxation coming straight after unpaid forced loans. Cardinal Wolsey demanded up to one-sixth of lay property and one-third of clerical wealth within a harsh ten-week deadline without calling Parliament for consent. Coming right on top of 322,000 pounds in subsidies and 260,000 pounds in forced loans from 1522 and 1523 that the Crown still had not repaid, gentry, merchants, and clergy angrily protested that bypassing Parliament broke traditional English liberties and emptied household purses. Therefore, unfair taxes without consent ignited wide anger.",
+                "A second reason was sudden unemployment and hardship across the East Anglian woollen cloth trade, peaking at Lavenham in May 1525. Forced to raise cash quickly for Wolsey’s demand, Suffolk clothiers could no longer pay weekly wages to local spinners, weavers, and fullers. Roughly four thousand unarmed clothworkers protested at Lavenham, where spokesman John Grene told the Duke of Norfolk that their true leader was Poverty and his cousin was Necessity. Consequently, economic ruin pushed hungry workers directly into open resistance.",
+                "A third reason was that ordinary taxpayers and even nobles saw no emergency justifying another expensive French war. Although Emperor Charles V’s victory at Pavia tempted Henry VIII to invade France for personal glory, England faced zero threat of invasion from abroad. Worried about wider revolt across Kent, Essex, and Cambridgeshire, the Dukes of Norfolk and Suffolk pleaded for mercy rather than crushing protesters violently. Facing stubborn refusal across the country, Henry cancelled the Grant completely. As a result, tax resentment, job losses, and an unpopular war combined to defeat Wolsey’s demand."
+              ]
+            },
+            {
+              "q_id": "3",
+              "q_label": "Question 3 (EITHER) — Evaluative Essay (0 SPaG)",
+              "rubric_key": "edexcel_1hi0.p2b_q34_agree_16m",
+              "stem": "‘Thomas Cromwell’s skill in managing Parliament was the main reason why Henry VIII secured his annulment from Catherine of Aragon by May 1533.’ How far do you agree? Explain your answer.",
+              "stimulus_bullets": [
+                "the Act in Restraint of Appeals (March 1533)",
+                "Anne Boleyn’s pregnancy and Archbishop Thomas Cranmer"
+              ],
+              "indicative_content": [
+                "Cromwell shifted final marriage authority from Rome to King-in-Parliament through statute law.",
+                "Supplication Against the Ordinaries and Submission of the Clergy in 1532 weakened Church independence.",
+                "The March 1533 Act in Restraint of Appeals declared England an empire, banning appeals to Rome.",
+                "Anne Boleyn’s pregnancy and secret January 1533 wedding set a strict nine-month deadline.",
+                "Archbishop William Warham died in August 1532, clearing the path for reformist Thomas Cranmer.",
+                "Cranmer held court at Dunstable Priory and ruled Henry’s 1509 marriage void on 23 May 1533."
+              ],
+              "wagoll_paragraphs": [
+                "I largely agree that Thomas Cromwell’s skill in managing Parliament was the main reason Henry VIII secured his annulment by May 1533. Anne Boleyn’s pregnancy forced sudden speed and Archbishop Thomas Cranmer gave the formal ruling, yet Cromwell forged the vital statutes that finally freed England from papal control.",
+                "On the one hand, Cromwell’s clever use of Parliament succeeded where Wolsey, Norfolk, and Thomas More had stalled since 1529. Realising Pope Clement VII feared offending Emperor Charles V, Cromwell steered final power over marriage from Rome straight to King-in-Parliament. He pushed through the 1532 Supplication Against the Ordinaries to force the Submission of the Clergy, threatened papal annates payments, and drafted the landmark March 1533 Act in Restraint of Appeals. Claiming this realm of England stood as an empire, that statute outlawed appeals to Rome and shielded English courts permanently.",
+                "On the other hand, parliamentary skill moved so decisively only because Anne Boleyn’s pregnancy gave Henry an urgent deadline. Having already read arguments for royal supremacy inside the 1530 Collectanea Satis Copiosa, Henry married pregnant Anne secretly on 25 January 1533. Without a valid annulment before September’s birth, his longed-for royal heir would be born illegitimate in law, driving the King to demand rapid, decisive action that spring.",
+                "Equally crucial was Archbishop Thomas Cranmer stepping into Canterbury at exactly the right moment. Conservative Archbishop William Warham’s death in August 1532 let Henry promote reformist Cambridge scholar Cranmer, consecrated with papal bulls in March 1533. Freed from Roman appeals under Cromwell’s new statute, Cranmer opened a swift Church court at Dunstable Priory in May 1533, declared non-attending Catherine in contempt, and pronounced the 1509 marriage completely void on 23 May.",
+                "Overall, judging by what actually broke four years of stubborn Roman deadlock, Cromwell’s parliamentary management was the main reason the annulment succeeded by May 1533. Anne’s pregnancy supplied urgent timing and Cranmer spoke the courtroom verdict, yet neither King nor Archbishop possessed secure legal authority to ignore Rome until Cromwell wrote the laws."
+              ]
+            },
+            {
+              "q_id": "4",
+              "q_label": "Question 4 (OR) — Evaluative Essay (0 SPaG)",
+              "rubric_key": "edexcel_1hi0.p2b_q34_agree_16m",
+              "stem": "‘The gentry were the main group who benefited from the Dissolution of the Monasteries by 1540.’ How far do you agree? Explain your answer.",
+              "stimulus_bullets": [
+                "purchases of monastic estates by gentry families",
+                "financial and political gains made by King Henry VIII"
+              ],
+              "indicative_content": [
+                "Monasteries held nearly a quarter of cultivated English land before 1536 closures began.",
+                "Through the Court of Augmentations, gentry buyers such as William Sharington bought estates cheaply.",
+                "Owning ex-monastic land boosted gentry wealth, local JP status, and opposition to returning to Rome.",
+                "By 1540 Henry had closed over 800 houses, seizing plate, lead, bells, and doubling Crown income.",
+                "Monastic windfalls funded Channel stone forts at Deal and Walmer during the 1538–39 invasion scare.",
+                "Senior peers such as Norfolk, Suffolk, Russell, and Richard Rich also gained rich monastic manors."
+              ],
+              "wagoll_paragraphs": [
+                "I disagree that the gentry were the main group benefiting from the Dissolution of the Monasteries by 1540. County gentry families certainly gained valuable estates and lasting local influence, yet King Henry VIII captured the largest immediate prize in cash, income, security, and political control during those five years.",
+                "On the one hand, ambitious gentry families, lawyers, and merchants profited noticeably through leases and land sales. Before closures began in 1536, monasteries owned nearly a quarter of farmed English soil. Selling or leasing lands through Cromwell’s Court of Augmentations allowed county families such as Sir William Sharington, who bought Lacock Abbey for 783 pounds in 1540, to expand estates sharply, turn cloisters into grand homes, collect former tithes, and grow stronger as Justices of the Peace. Better still, buying Church property gave gentry families a firm personal stake against restoring papal rule.",
+                "On the other hand, by 1540 King Henry VIII stood unmistakably as the biggest direct winner. Closing over eight hundred religious houses flooded the Crown with silver plate, lead roofs, bells melted for cannon, and rising rents that pushed annual royal income past 250,000 pounds. Henry spent monastic money urgently on stone coastal forts at Deal and Walmer during the 1538 to 1539 invasion scare, crushed monastic criticism of his Royal Supremacy, and gained a permanent lay majority in the House of Lords once around thirty abbots disappeared.",
+                "Leading noble peers also claimed enormous shares alongside Henry by 1540. Royal favourites and council allies including Charles Brandon Duke of Suffolk, Thomas Howard Duke of Norfolk, John Russell, and Court of Augmentations head Sir Richard Rich snapped up dozens of prime abbeys and manors before later dividing or reselling parcels onward to county gentry.",
+                "Overall, judging strictly up to 1540 rather than later decades, King Henry VIII gained far more than the gentry alone. County buyers enjoyed steady rises in status and started a major land shift, yet the Crown collected the greatest wealth, forts, and political strength by 1540."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "henry_viii_ministers_mock_2",
+      "wave": "1b",
+      "title": "Hub Summative Mock Paper 2: Cloth of Gold, Annulment Deadlock, Cromwell’s Government Reforms & Catholic Opposition",
+      "paper_html": "public/units/henry_viii_ministers/henry_viii_ministers_mock_2_paper.html",
+      "ms_html": "public/units/henry_viii_ministers/henry_viii_ministers_mock_2_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/henry_viii_ministers/henry_viii_ministers_mock_2_markscheme.pdf",
+      "total_marks": 32,
+      "spag_marks": 0,
+      "time_label": "55 minutes",
+      "marking_overview": "Apply positive best-fit marking strictly within the 1509–40 boundary. Zero SPaG marks on Paper 2 Booklet B3. Mark Q1(a) and Q1(b) independently (2m each). Full mark schemes for both Question 3 and Question 4 are included.",
+      "sections": [
+        {
+          "heading": "Paper 2 British Depth Study: Henry VIII and his Ministers, 1509–40 (32 Marks)",
+          "questions": [
+            {
+              "q_id": "1a",
+              "q_label": "Question 1(a) — Key Feature",
+              "rubric_key": "edexcel_1hi0.p2b_q1_feature_2m",
+              "stem": "Describe one feature of the Field of the Cloth of Gold (1520).",
+              "indicative_content": [
+                "Lavish eighteen-day diplomatic meeting in June 1520 near Calais between Henry VIII and Francis I.",
+                "Thousands of silk tents, a temporary glass palace, and wine fountains showcased Tudor wealth.",
+                "Included jousting tournaments, wrestling, banquets, and feasts choreographed closely by Cardinal Wolsey.",
+                "Achieved almost no lasting peace because England soon allied with Emperor Charles V instead."
+              ],
+              "wagoll_paragraphs": [
+                "One feature was its dazzling display of Tudor and French wealth near Calais in 1520. Temporary palaces, silk tents, and tournaments cost fortunes over eighteen days yet produced almost no lasting diplomatic peace."
+              ]
+            },
+            {
+              "q_id": "1b",
+              "q_label": "Question 1(b) — Key Feature",
+              "rubric_key": "edexcel_1hi0.p2b_q1_feature_2m",
+              "stem": "Describe one feature of the Treaty of London (1518).",
+              "indicative_content": [
+                "Negotiated by Cardinal Wolsey as a universal non-aggression pact across major European kingdoms.",
+                "Signed individually by over twenty rulers including England, France, Spain, and the Holy Roman Empire.",
+                "Required signatories to defend any member attacked by another European Christian power.",
+                "Boosted Henry VIII’s prestige as Europe’s peacemaker, though rivalries quickly broke the truce by 1521."
+              ],
+              "wagoll_paragraphs": [
+                "One feature was its pledge of universal peace signed by over twenty European states. Engineered by Wolsey in 1518, the pact promised mutual defence against aggression and briefly placed Henry VIII at Europe’s diplomatic centre."
+              ]
+            },
+            {
+              "q_id": "2",
+              "q_label": "Question 2 — Explain Why",
+              "rubric_key": "edexcel_1hi0.p2b_q2_explain_12m",
+              "stem": "Explain why Henry VIII failed to gain a papal annulment of his marriage to Catherine of Aragon by 1529.",
+              "stimulus_bullets": [
+                "Queen Catherine of Aragon’s opposition",
+                "Emperor Charles V and Pope Clement VII"
+              ],
+              "indicative_content": [
+                "Catherine fought bravely to defend her honour as lawful queen and Princess Mary’s succession rights.",
+                "At Blackfriars on 21 June 1529, she swore her marriage to Arthur stayed unconsummated and appealed to Rome.",
+                "Catherine cited Deuteronomy 25:5 against Henry’s reliance on Leviticus to weaken his biblical claim.",
+                "Imperial troops of Charles V, Catherine’s nephew, sacked Rome in May 1527 trapping Pope Clement VII.",
+                "Cardinal Campeggio delayed Blackfriars proceedings before Clement recalled the case to Rome in July 1529.",
+                "Pope Julius II’s 1503 dispensation and domestic sympathy led by Bishop John Fisher blocked Wolsey."
+              ],
+              "wagoll_paragraphs": [
+                "One reason Henry VIII failed to win a papal annulment by 1529 was Queen Catherine of Aragon’s determined opposition. Refusing Wolsey’s request to enter a nunnery, which would have declared Princess Mary illegitimate, Catherine defended her honour and her daughter’s claim tightly. At the Blackfriars court on 21 June 1529, she knelt dramatically before Henry swearing her brief teenage marriage to Prince Arthur had never been consummated. She countered Henry’s Leviticus text with Deuteronomy and launched a formal appeal straight to Rome. Therefore, Catherine’s fierce resistance blocked any quick courtroom victory.",
+                "A second reason was European power politics tying Pope Clement VII to Emperor Charles V. Because Charles V was Catherine’s loyal nephew and his Imperial soldiers had sacked Rome in May 1527, Clement remained practically a prisoner inside the Emperor’s grip. Further French defeats and the June 1529 Treaty of Barcelona ensured Clement dared never insult Charles by annulling his aunt’s marriage. Sent from Rome, aged Cardinal Campeggio dragged out hearings before Clement revoked the whole case back to Rome in July 1529. Consequently, Habsburg dominance made papal consent impossible.",
+                "A third reason was weakness inside Henry’s legal argument alongside strong sympathy for Catherine at home. Pope Julius II had already granted a special 1503 dispensation allowing Henry to wed his brother’s widow, and canon lawyers disliked overturning a previous pope’s decree. Inside England, Bishop John Fisher stood up openly at Blackfriars arguing he would die defending Catherine’s marriage, while London women cheered her loyally in the streets. As a result, Catherine’s resolve, Charles V’s hold over Clement VII, and legal doubts together defeated Henry’s campaign by 1529."
+              ]
+            },
+            {
+              "q_id": "3",
+              "q_label": "Question 3 (EITHER) — Evaluative Essay (0 SPaG)",
+              "rubric_key": "edexcel_1hi0.p2b_q34_agree_16m",
+              "stem": "‘The creation of specialised financial courts was the most important change in royal government under Thomas Cromwell between 1534 and 1540.’ How far do you agree? Explain your answer.",
+              "stimulus_bullets": [
+                "the Court of Augmentations (1536)",
+                "reform of the Privy Council and use of Parliament"
+              ],
+              "indicative_content": [
+                "First Fruits and Tenths plus dissolved monastic lands pushed Crown income from ~£100,000 past £250,000.",
+                "The 1536 Court of Augmentations, First Fruits court, and 1540 Court of Wards brought professional audits.",
+                "Cromwell trimmed the sprawling fifty-member Royal Council into a focused twenty-man Privy Council.",
+                "By 1540 the Privy Council kept its own clerk and minute book, outliving Cromwell’s own fall.",
+                "Regional control grew via the 1536 Laws in Wales Act and the reorganised 1537 Council of the North.",
+                "Seven Reformation Parliament sessions passed 137 statutes, making King-in-Parliament supreme."
+              ],
+              "wagoll_paragraphs": [
+                "I disagree that specialised financial courts were the most important change in royal government under Thomas Cromwell between 1534 and 1540. The Court of Augmentations handled huge new Tudor wealth skillfully, yet transforming the Privy Council and elevating statute law through King-in-Parliament reshaped how England was governed permanently.",
+                "On the one hand, Cromwell’s financial courts solved a major administrative crisis cleanly. Redirected Church taxes such as First Fruits and Tenths alongside dissolved monastic lands pushed ordinary Crown revenue from around one hundred thousand pounds past two hundred and fifty thousand pounds a year. Informal royal household accounting inside the King’s Privy Chamber could never track such vast sums accurately. Creating salaried statutory courts, above all the 1536 Court of Augmentations led by Sir Richard Rich plus the 1540 Court of Wards, introduced regular audits and permanent treasurers who did not rely on one favourite minister.",
+                "On the other hand, reshaping the Privy Council revolutionised daily executive government across the kingdom. Cromwell replaced a noisy, fifty-strong honorary Royal Council with a streamlined Privy Council of roughly twenty trusted working administrators and lawyers. Equipped by 1540 with its own clerk and formal minute book, this focused body governed so efficiently alongside regional reforms like the 1536 Laws in Wales Act and 1537 Council of the North that after Cromwell fell in 1540 Henry never appointed another Chief Minister.",
+                "Most important of all, Cromwell transformed Parliament into England’s supreme law-making engine. Across seven sessions of the Reformation Parliament between 1529 and 1536, 137 statutes proved that nothing in English life, from papal authority and succession to Church land and treason, stood beyond law passed by King, Lords, and Commons. Removing roughly thirty abbots also gave lay nobles a lasting majority inside the House of Lords.",
+                "Overall, judging by long-term impact upon the English constitution and daily rule, Parliament and the Privy Council mattered more than financial courts alone. Augmentations managed monastic riches effectively, yet Cromwell’s council and statute-based monarchy built the lasting Tudor state."
+              ]
+            },
+            {
+              "q_id": "4",
+              "q_label": "Question 4 (OR) — Evaluative Essay (0 SPaG)",
+              "rubric_key": "edexcel_1hi0.p2b_q34_agree_16m",
+              "stem": "‘Opposition inside England to the Break with Rome between 1533 and 1535 posed very little threat to Henry VIII.’ How far do you agree? Explain your answer.",
+              "stimulus_bullets": [
+                "Elizabeth Barton (the Nun of Kent)",
+                "Sir Thomas More, Bishop John Fisher, and Cromwell’s treason laws"
+              ],
+              "indicative_content": [
+                "Twenty-five of twenty-six English bishops swore the 1534 Oath; Catherine refused to back armed revolt.",
+                "Familiar Latin Mass and candles stayed unchanged across parishes in 1534–35, limiting lay anger.",
+                "Elizabeth Barton drew wide popular attention prophesying Henry’s downfall if he wed Anne Boleyn.",
+                "Barton met friars, Carthusians, and Bishop Fisher before execution via Attainder in April 1534.",
+                "Sir Thomas More, Bishop Fisher, and eighteen Carthusians threatened Henry’s moral standing abroad.",
+                "Cromwell needed the 1534 Oath of Succession and Treason Act to force spoken obedience."
+              ],
+              "wagoll_paragraphs": [
+                "I partly agree that opposition inside England between 1533 and 1535 never came close to removing Henry VIII by armed force. Most subjects stayed quiet and almost all bishops obeyed, yet Cromwell still needed harsh oaths, Attainders, and treason executions to stop respected critics like Elizabeth Barton, John Fisher, and Thomas More inspiring wider unrest.",
+                "On the one hand, early opposition remained fragmented, peaceful, and tightly contained. Out of twenty-six English bishops, twenty-five swore the 1534 Oath accepting Henry’s changes, leaving elderly Bishop Fisher completely isolated. Queen Catherine herself conscientiously rejected hints from Imperial ambassador Chapuys to support armed rebellion lest civil war endanger Princess Mary. Inside roughly nine thousand village churches, familiar Latin Mass, seven sacraments, and saints’ candles stayed untouched in 1534 and 1535, giving ordinary people little cause to rise until monastery closures struck in 1536.",
+                "On the other hand, Elizabeth Barton, known as the Nun of Kent, posed a real popular danger in 1533 and 1534. Speaking plain English instead of scholarly Latin, Barton prophesied God would strike Henry down if he married Anne Boleyn. Her printed warnings reached humble villagers, friars, London Carthusians, and even Bishop Fisher. Fearing her influence could unite ordinary anger with noble critics, Cromwell humiliated her publicly at St Paul’s Cross, destroyed her books, and had her hanged through an Act of Attainder in April 1534.",
+                "Similarly, principled resistance from Sir Thomas More, Bishop Fisher, and austere Carthusian monks wounded Henry’s moral reputation across Europe. Rather than risk defiant silence spreading, Cromwell steered the compulsory 1534 Oath of Succession and November 1534 Treason Act, turning malicious spoken words into capital treason. Eighteen Carthusian monks, Fisher in June 1535, and More in July 1535 died on the scaffold, terrifying hesitant clergy into silent conformity.",
+                "Overall, judging by how fiercely Cromwell reacted with new treason statutes and high-profile executions, domestic opposition posed more moral and political threat than armed danger. It failed to shake Henry’s throne chiefly because swift repression silenced its leaders before they could unite."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "henry_viii_ministers_mock_3",
+      "wave": "1b",
+      "title": "Hub Summative Mock Paper 3: Wolsey’s Justice Reforms, Causes of the 1536 Uprising, Wolsey’s Fall & Evangelical Change",
+      "paper_html": "public/units/henry_viii_ministers/henry_viii_ministers_mock_3_paper.html",
+      "ms_html": "public/units/henry_viii_ministers/henry_viii_ministers_mock_3_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/henry_viii_ministers/henry_viii_ministers_mock_3_markscheme.pdf",
+      "total_marks": 32,
+      "spag_marks": 0,
+      "time_label": "55 minutes",
+      "marking_overview": "Apply positive best-fit marking strictly within the 1509–40 boundary. Zero SPaG marks on Paper 2 Booklet B3. Mark Q1(a) and Q1(b) independently (2m each). Full mark schemes for both Question 3 and Question 4 are included.",
+      "sections": [
+        {
+          "heading": "Paper 2 British Depth Study: Henry VIII and his Ministers, 1509–40 (32 Marks)",
+          "questions": [
+            {
+              "q_id": "1a",
+              "q_label": "Question 1(a) — Key Feature",
+              "rubric_key": "edexcel_1hi0.p2b_q1_feature_2m",
+              "stem": "Describe one feature of Wolsey’s reforms to the justice system.",
+              "indicative_content": [
+                "Expanded the Court of Star Chamber to punish powerful nobles intimidating juries or rioting.",
+                "Strengthened the Court of Requests offering poorer litigants affordable access to royal justice.",
+                "Used equity law focused on fairness rather than rigid technical rules in common-law courts.",
+                "Angered wealthy landowners by challenging local influence while creating heavy case backlogs over time."
+              ],
+              "wagoll_paragraphs": [
+                "One feature was expanding the Court of Star Chamber to prosecute arrogant nobles. Hearing cases rapidly around fairness rather than strict loopholes, Wolsey punished violent landowners and offered poorer subjects stronger legal protection."
+              ]
+            },
+            {
+              "q_id": "1b",
+              "q_label": "Question 1(b) — Key Feature",
+              "rubric_key": "edexcel_1hi0.p2b_q1_feature_2m",
+              "stem": "Describe one feature of the enclosure crisis under Cardinal Wolsey.",
+              "indicative_content": [
+                "Landlords hedged common fields and switched arable ploughland into sheep pasture for wool profits.",
+                "Fewer farmworkers were needed for sheep, driving rural unemployment, poverty, and village depopulation.",
+                "Wolsey launched enclosure inquiries in 1517 and 1518 prosecuting hundreds of wealthy enclosing landlords.",
+                "Protests from angry MPs and nobles forced Wolsey to soften enforcement during the 1520s."
+              ],
+              "wagoll_paragraphs": [
+                "One feature was landlords fencing common arable fields to raise profitable sheep. Enclosure cut farm jobs and emptied villages, prompting Wolsey’s 1517 inquiries to prosecute offending landowners before noble opposition forced him to retreat."
+              ]
+            },
+            {
+              "q_id": "2",
+              "q_label": "Question 2 — Explain Why",
+              "rubric_key": "edexcel_1hi0.p2b_q2_explain_12m",
+              "stem": "Explain why the Pilgrimage of Grace broke out in Lincolnshire and northern England in autumn 1536.",
+              "stimulus_bullets": [
+                "the dissolution of the lesser monasteries (1536)",
+                "taxation, enclosures, and hatred of Thomas Cromwell"
+              ],
+              "indicative_content": [
+                "Closing roughly 300 lesser monasteries under £200 value stripped poor relief, lodging, and prayer.",
+                "July 1536 Ten Articles cutting saints’ days sparked fears at Louth of parish chalices being seized.",
+                "Wild rumours claimed Henry would tax christenings, weddings, burials, and ordinary cattle.",
+                "Wet 1535–36 harvests sharpened resentment over rising sheep enclosures and steep gressum entry fines.",
+                "Royal commissioners arrived collecting the rare peacetime 1534 Parliamentary subsidy tax.",
+                "Conservative lords like Darcy hated low-born Cromwell’s policies and backed the Five Wounds banner."
+              ],
+              "wagoll_paragraphs": [
+                "One reason the Pilgrimage of Grace broke out in autumn 1536 was the closure of roughly three hundred lesser monasteries alongside scary religious rumours. Worth under two hundred pounds a year, small northern religious houses supplied vital charity, shelter for travellers, hospital care, and prayers for souls in purgatory. When royal commissioners rode north right after July’s Ten Articles cut local saints’ days, panic erupted at Louth on 1 October 1536 that officials planned to steal parish silver and tax baptisms, weddings, and burials. Therefore, fear for parish faith sparked immediate outrage.",
+                "A second reason was sharp economic distress worsened by taxation and enclosures after wet harvests in 1535 and 1536. Tenant farmers across Lincolnshire and Yorkshire already resented greedy landlords fencing common grazing land for sheep and demanding steep upfront farm entry fines called gressums. Anger boiled over when government collectors arrived at the very same time seeking instalments of Cromwell’s rare peacetime 1534 Parliamentary subsidy tax. Consequently, hunger, land loss, and fresh taxation united ordinary villagers behind local protest.",
+                "A third reason was deep aristocratic and political hatred toward low-born Vicegerent Thomas Cromwell. Conservative northern peers such as Lord Darcy resented losing traditional local rights under Cromwell’s centralising 1536 statutes and mourned Queen Catherine and Lady Mary being declared illegitimate. Marching beneath the banner of the Five Wounds of Christ, northern leaders insisted they stayed loyal to Henry VIII while aiming to remove evil councillors such as Cromwell, Cranmer, and Rich. As a result, religious fear, economic pain, and noble resentment fused into a huge northern rising."
+              ]
+            },
+            {
+              "q_id": "3",
+              "q_label": "Question 3 (EITHER) — Evaluative Essay (0 SPaG)",
+              "rubric_key": "edexcel_1hi0.p2b_q34_agree_16m",
+              "stem": "‘The failure of the divorce proceedings in London (1529) was the main reason for Wolsey’s fall from power.’ How far do you agree? Explain your answer.",
+              "stimulus_bullets": [
+                "failure of the divorce proceedings in London (1529)",
+                "the influence of the Boleyns and noble enemies"
+              ],
+              "indicative_content": [
+                "Wolsey survived fifteen years because he delivered Henry’s wishes until the Blackfriars trial stalled.",
+                "Campeggio adjourned Blackfriars on 30 July 1529 and Clement VII revoked the case to Rome.",
+                "Foreign policy collapsed when Francis I and Charles V signed the August 1529 Peace of Cambrai.",
+                "Anne Boleyn blamed Wolsey for delaying her marriage and joined Norfolk and Suffolk against him.",
+                "During autumn 1529 at Grafton, noble rivals blocked Wolsey from seeing Henry privately.",
+                "Long-standing hatred of Star Chamber, enclosures, and the Amicable Grant made enemies eager to strike."
+              ],
+              "wagoll_paragraphs": [
+                "I largely agree that the failure of the London divorce trial in 1529 was the main reason Cardinal Wolsey fell from power. Foreign blunders and fierce Boleyn court intrigue dealt final blows, yet Wolsey survived countless enemies for fifteen years until Blackfriars proved he could no longer deliver Henry VIII’s deepest wish.",
+                "On the one hand, the collapse of the Blackfriars legatine court on 30 July 1529 shattered Wolsey’s royal shield overnight. Serving since 1515 as almost a second king, Wolsey kept power purely because he gave Henry results. Between 1527 and 1529 Henry wanted one thing above all: an annulment from Catherine of Aragon so he could wed Anne Boleyn and gain a son. Once Catherine appealed to Rome, Cardinal Campeggio adjourned Blackfriars for summer recess, and Pope Clement VII recalled the case back to Italy, Papal Legate Wolsey looked useless.",
+                "Closely linked to that trial, Wolsey’s foreign policy collapsed completely in August 1529. Having gambled heavily on a French alliance after Pavia and the Sack of Rome to free Pope Clement from Charles V, Wolsey suffered total embarrassment when King Francis I and Charles V made peace directly at Cambrai behind England’s back. Isolated abroad, England lost every ounce of diplomatic leverage over Rome.",
+                "On the other hand, diplomatic failure might not have destroyed Wolsey so ruthlessly without Anne Boleyn and aristocratic enemies working together. Convinced Wolsey was deliberately stalling her crown, Anne teamed up with her father and rivals such as the Dukes of Norfolk and Suffolk during the autumn 1529 Grafton progress. They blocked Wolsey from speaking privately with Henry and painted him as loyal to Rome rather than England, cheered on by peers still angry over Star Chamber punishments, enclosure probes, and the 1525 Amicable Grant.",
+                "Overall, judging by what actually removed the King’s protection after fifteen safe years, the failed Blackfriars divorce trial was the main reason for Wolsey’s fall. Nobles and Boleyns sharpened the knife, yet while Wolsey satisfied Henry’s demands no court rival had been able to touch him."
+              ]
+            },
+            {
+              "q_id": "4",
+              "q_label": "Question 4 (OR) — Evaluative Essay (0 SPaG)",
+              "rubric_key": "edexcel_1hi0.p2b_q34_agree_16m",
+              "stem": "‘Between 1536 and 1540, Thomas Cranmer and Thomas Cromwell succeeded in making the Church of England genuinely Protestant.’ How far do you agree? Explain your answer.",
+              "stimulus_bullets": [
+                "the Royal Injunctions (1536 and 1538) and the Great Bible (1539)",
+                "Henry VIII’s religious beliefs and the Act of Six Articles (1539)"
+              ],
+              "indicative_content": [
+                "July 1536 Ten Articles listed only three sacraments directly and cast doubt on purgatory.",
+                "Cromwell’s 1536 and 1538 Injunctions attacked relics, pilgrimages, candles, and Becket’s shrine.",
+                "The April 1539 English Great Bible stood inside every parish church, built largely on Tyndale’s work.",
+                "Henry kept his Defender of the Faith title and restored four Catholic sacraments in 1537’s Bishops’ Book.",
+                "In November 1538 Henry personally condemned teacher John Lambert to burn over transubstantiation.",
+                "June 1539’s Act of Six Articles enforced Catholic Mass and celibacy, driving Latimer and Shaxton out."
+              ],
+              "wagoll_paragraphs": [
+                "I disagree that Thomas Cranmer and Thomas Cromwell succeeded in making the Church of England genuinely Protestant by 1540. They pushed forward striking Bible and shrine reforms across parishes, yet Henry VIII kept core Catholic beliefs firmly enforced through the 1539 Act of Six Articles.",
+                "On the one hand, Cranmer and Cromwell achieved dramatic evangelical changes inside everyday English worship across roughly nine thousand parishes. July 1536’s Ten Articles highlighted only three sacraments as necessary for salvation, questioned purgatory, and cut saints’ days. Cromwell’s Royal Injunctions of 1536 and 1538 condemned relics and pilgrimages as superstition, ordered candles before saints’ statues snuffed out, and smashed St Thomas Becket’s rich Canterbury shrine. Above all, the authorised English Great Bible of April 1539, drawing heavily on William Tyndale’s translation, gave ordinary English congregations direct access to Scripture in their own language.",
+                "On the other hand, Henry VIII himself never converted to true Protestant belief on the Mass or salvation. Proudly keeping the Defender of the Faith title Pope Leo X had awarded him against Martin Luther in 1521, Henry approved 1537’s Bishops’ Book restoring all seven Catholic sacraments. Even more tellingly, in November 1538 Henry dressed in white satin to judge and condemn Protestant schoolmaster John Lambert to burn at the stake for denying transubstantiation.",
+                "Decisively, June 1539’s Act of Six Articles halted evangelical reform firmly. Pushed through Parliament with backing from Henry, the Duke of Norfolk, and Bishop Stephen Gardiner, this harsh law reaffirmed transubstantiation on pain of burning alongside communion in one kind, private Masses, confession, and strict clerical celibacy. Known sharply as the whip with six strings, it forced reformist bishops Latimer and Shaxton to resign and pushed married Archbishop Cranmer to send his German wife secretly away from England.",
+                "Overall, judging by core Christian doctrine rather than church furniture alone, England’s Church was not genuinely Protestant by July 1540. Monasteries, shrines, and the Pope were gone and English Bibles lay open on parish lecterns, yet Henry kept core Catholic teaching strictly alive."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "henry_viii_ministers_mock_4",
+      "wave": "1b",
+      "title": "Hub Predicted Radar Mock Paper 4: High-Yield Specification Targets: 1535 Visitations, Break with Rome, 1536 Defeat & 1540 Fall",
+      "paper_html": "public/units/henry_viii_ministers/henry_viii_ministers_mock_4_paper.html",
+      "ms_html": "public/units/henry_viii_ministers/henry_viii_ministers_mock_4_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/henry_viii_ministers/henry_viii_ministers_mock_4_markscheme.pdf",
+      "total_marks": 32,
+      "spag_marks": 0,
+      "time_label": "55 minutes",
+      "marking_overview": "Apply positive best-fit marking strictly within the 1509–40 boundary. Zero SPaG marks on Paper 2 Booklet B3. Mark Q1(a) and Q1(b) independently (2m each). Full mark schemes for both Question 3 and Question 4 are included.",
+      "sections": [
+        {
+          "heading": "Paper 2 British Depth Study: Henry VIII and his Ministers, 1509–40 (32 Marks)",
+          "questions": [
+            {
+              "q_id": "1a",
+              "q_label": "Question 1(a) — Key Feature",
+              "rubric_key": "edexcel_1hi0.p2b_q1_feature_2m",
+              "stem": "Describe one feature of Thomas Cromwell’s monastic visitation commissions in 1535.",
+              "indicative_content": [
+                "Commissioners surveyed English monastic wealth in the Valor Ecclesiasticus, valuing lands above £160,000 yearly.",
+                "Inspectors toured houses recording corruption, broken vows, lax discipline, and fake religious relics.",
+                "Fast rushed visits deliberately gathered hostile evidence justifying Parliament’s dissolution bills.",
+                "Findings formed the Comperta reports presented straight to MPs passing the 1536 Suppression Act."
+              ],
+              "wagoll_paragraphs": [
+                "One feature was inspecting monasteries to catalogue both wealth and alleged misconduct. Cromwell’s visitors compiled the Valor Ecclesiasticus and rushed reports exposing broken vows, handing Henry VIII evidence supporting the 1536 dissolution bill."
+              ]
+            },
+            {
+              "q_id": "1b",
+              "q_label": "Question 1(b) — Key Feature",
+              "rubric_key": "edexcel_1hi0.p2b_q1_feature_2m",
+              "stem": "Describe one feature of the Act of Succession (1534).",
+              "indicative_content": [
+                "Declared Henry VIII’s marriage to Catherine of Aragon invalid and Princess Mary illegitimate.",
+                "Recognised children born to Queen Anne Boleyn, including Elizabeth, as lawful royal heirs.",
+                "Required subjects to swear an oath accepting the Act and rejecting papal authority.",
+                "Refusing the oath risked imprisonment for treason, leading directly to Thomas More’s execution."
+              ],
+              "wagoll_paragraphs": [
+                "One feature was disinheriting Princess Mary in favour of Anne Boleyn’s children as royal heirs. Passed in 1534, the Act also forced leading subjects to swear an oath risking treason if they refused."
+              ]
+            },
+            {
+              "q_id": "2",
+              "q_label": "Question 2 — Explain Why",
+              "rubric_key": "edexcel_1hi0.p2b_q2_explain_12m",
+              "stem": "Explain why Henry VIII’s campaign against the Pope and the Catholic Church escalated into a permanent Break with Rome between 1529 and 1534.",
+              "stimulus_bullets": [
+                "the need for an annulment and legitimate male heir",
+                "imperial kingship ideas and Church wealth"
+              ],
+              "indicative_content": [
+                "Between 1529 and 1532 Henry tried pressure like probate-fee caps and conditional Annates threats.",
+                "Anne Boleyn’s late 1532 pregnancy made waiting on Rome impossible, forcing 1533–34 statutes.",
+                "The 1530 Collectanea Satis Copiosa taught Henry English kings ruled like emperors under God alone.",
+                "Clergy paid £118,840 in 1531 while 1534 First Fruits shifted £40,000 yearly to the Crown.",
+                "Thomas Cromwell tapped lay anticlerical anger inside the House of Commons left after Richard Hunne.",
+                "Acts of Appeals, Succession, and Supremacy severed papal power over England permanently by 1534."
+              ],
+              "wagoll_paragraphs": [
+                "One reason Henry’s campaign turned into a permanent Break with Rome was the urgent need for an annulment and legitimate male heir. Between 1529 and early 1532, Henry hoped gradual threats such as cutting probate fees and holding back annates payments would scare Pope Clement VII into yielding. However, once Anne Boleyn fell pregnant late in 1532 and married Henry secretly in January 1533, delay risked a bastardised heir. That tight clock pushed Henry straight toward permanent statutes including the 1533 Appeals Act and the 1534 Succession and Supremacy Acts. Therefore, dynastic urgency turned pressure into separation.",
+                "A second reason was exciting new ideas of imperial kingship alongside tempting Church wealth. Presented in 1530 with the Collectanea Satis Copiosa compiled by Cranmer and Foxe, Henry accepted historic claims that English kings answered solely to God inside their own realm. At the same time, cash rewards strengthened his resolve: in 1531 he fined English clergy 118,840 pounds for backing Wolsey, and the 1534 First Fruits and Tenths Act shifted roughly forty thousand pounds each year directly from Rome to the Crown. Consequently, power and money pulled Henry further from the Pope.",
+                "A third reason was Thomas Cromwell harnessing genuine anticlerical anger inside the House of Commons. London lawyers and gentry MPs had long disliked greedy church court fees, pluralism, and clerical privilege remembered since Richard Hunne’s suspicious prison death in 1514. Cromwell guided that frustration through the 1532 Supplication Against the Ordinaries and later Reformation statutes, binding King and Parliament together. As a result, royal urgency, imperial ideas, Church riches, and Commons resentment made the Break with Rome permanent by 1534."
+              ]
+            },
+            {
+              "q_id": "3",
+              "q_label": "Question 3 (EITHER) — Evaluative Essay (0 SPaG)",
+              "rubric_key": "edexcel_1hi0.p2b_q34_agree_16m",
+              "stem": "‘Robert Aske’s trust in King Henry VIII’s promises was the main reason why the Pilgrimage of Grace failed in 1536–37.’ How far do you agree? Explain your answer.",
+              "stimulus_bullets": [
+                "Robert Aske’s leadership and the Doncaster truce (December 1536)",
+                "the role of the Duke of Norfolk and Bigod’s rising (January 1537)"
+              ],
+              "indicative_content": [
+                "Aske commanded 30,000–40,000 disciplined rebels against roughly 8,000 royal troops at Doncaster.",
+                "Believing only evil councillors misled Henry, Aske accepted the 6 December Doncaster verbal truce.",
+                "Disbanding his army and travelling south for Christmas threw away the rebels’ military leverage.",
+                "Duke of Norfolk stalled on Henry’s orders, promising pardons and a York Parliament until winter passed.",
+                "Sir Francis Bigod’s rash January 1537 rising gave Henry the legal excuse to break the truce.",
+                "Lincolnshire collapsed early in October and loyal southern peers helped hang roughly 178 rebels."
+              ],
+              "wagoll_paragraphs": [
+                "I largely agree that Robert Aske’s trust in King Henry VIII’s promises was the main reason the Pilgrimage of Grace failed. The Duke of Norfolk’s trickery and Sir Francis Bigod’s rising delivered the final blows in 1537, yet none of that could have succeeded if Aske had not disbanded his far stronger army first.",
+                "On the one hand, Aske’s naive faith in royal honour surrendered overwhelming military strength without fighting. By late October 1536 he led roughly thirty to forty thousand disciplined northern men holding York and Pontefract Castle against barely eight thousand royal troops at Doncaster Bridge. Because his Pilgrim Oath swore loyalty to Henry himself and blamed evil councillors like Cromwell, Aske refused to march on weakly defended London. On 6 December 1536 he accepted Norfolk’s verbal promises of a pardon, a northern Parliament, and a pause in abbey closures, tore off his Five Wounds badge, sent men home, and spent Christmas flattered at Henry’s court.",
+                "On the other hand, Norfolk’s ruthless stalling tactics and Bigod’s rash January 1537 rising actively destroyed the truce. Acting on Henry’s secret letters to promise anything needed until snow scattered the rebels, Norfolk bought crucial weeks without shedding royal blood. When suspicious knight Sir Francis Bigod led roughly one thousand men against Hull and Scarborough in January 1537, Henry seized the exact excuse he wanted to declare the December pardon broken forever.",
+                "Furthermore, poor unity between regions and firm southern loyalty isolated the north fatally. Lincolnshire’s ten thousand protesters had already surrendered back on 18 October before Yorkshire marched properly, while loyal southern nobles supplied troops and funds so Norfolk could return under martial law in spring 1537, executing roughly 178 rebels including Lord Darcy and Robert Aske himself.",
+                "Overall, judging by what cost the rebels their sole real power over the King, Aske’s misplaced trust mattered most. Norfolk laid a clever trap and Bigod stepped right into it, yet once thirty thousand armed Pilgrims walked home in December, failure became almost certain."
+              ]
+            },
+            {
+              "q_id": "4",
+              "q_label": "Question 4 (OR) — Evaluative Essay (0 SPaG)",
+              "rubric_key": "edexcel_1hi0.p2b_q34_agree_16m",
+              "stem": "‘The Duke of Norfolk and conservative court faction were more important than the Cleves marriage in causing Thomas Cromwell’s fall in 1540.’ How far do you agree? Explain your answer.",
+              "stimulus_bullets": [
+                "the Duke of Norfolk, Bishop Gardiner, and heresy charges",
+                "Henry VIII’s reaction to Anne of Cleves (1540)"
+              ],
+              "indicative_content": [
+                "After the 1539 Six Articles, Norfolk and Gardiner plotted to remove low-born evangelical Cromwell.",
+                "Conservative suppers at Winchester Palace and heresy claims over Calais turned Henry suspicious.",
+                "Cromwell was arrested on 10 June 1540 and condemned without trial via an Act of Attainder.",
+                "Yet Henry still created Cromwell Earl of Essex in April 1540 while the Cleves plan appeared useful.",
+                "Henry disliked Anne of Cleves at Rochester on 1 January 1540, souring trust in Cromwell’s advice.",
+                "Spring quarrels between Charles V and Francis I made the unwanted Cleves alliance pointless by June."
+              ],
+              "wagoll_paragraphs": [
+                "I disagree that the Duke of Norfolk and conservative court faction were more important than the Cleves marriage in causing Thomas Cromwell’s fall in 1540. Norfolk and Bishop Gardiner supplied the lethal heresy charges and arrest, yet they only broke through once Anne of Cleves shattered Henry VIII’s trust in his minister.",
+                "On the one hand, Norfolk and conservative rivals played a ruthless, skillful game during spring and summer 1540. Energised by the Catholic June 1539 Act of Six Articles, Norfolk and Bishop Stephen Gardiner hated Cromwell’s evangelical faith and humble background. Copying tactics used to topple Wolsey and Anne Boleyn, they arranged court suppers at Winchester Palace introducing Henry to young Catherine Howard and fed the orthodox King claims that Cromwell shielded Sacramentarian heretics inside English Calais. On 10 June 1540 Norfolk ripped the St George medal from Cromwell’s neck, and an Act of Attainder condemned him without trial.",
+                "On the other hand, conservative plotting achieved little while Cromwell stayed useful to the King. Proof lies in Henry making Cromwell Earl of Essex as late as 18 April 1540, showing royal confidence had not vanished altogether yet. What steadily cracked Cromwell’s shield was his disastrous handling of the Anne of Cleves match.",
+                "After the 1538 Truce of Nice raised Catholic invasion fears, Cromwell urged a German Protestant alliance using Hans Holbein’s flattering portrait of Anne. When disguised Henry visited Anne at Rochester on 1 January 1540, disappointment turned quickly into anger. Forced through an unconsummated wedding on 6 January, Henry grew furious once Charles V and Francis I began quarrelling again that spring, turning the hated German tie diplomatically pointless. Tellingly, Henry kept Cromwell alive in the Tower solely to write testimony for the 9 July Cleves annulment before executing him on 28 July.",
+                "Overall, judging by what first stripped away Henry’s royal protection, the Cleves marriage mattered more than Norfolk’s faction alone. Conservative enemies supplied the deadly weapon of heresy charges, yet the Cleves fiasco handed them their chance by turning Henry bitterly against his chief minister."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

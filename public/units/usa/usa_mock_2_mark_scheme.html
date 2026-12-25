@@ -1,106 +1,653 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
- <meta charset="UTF-8">
- <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <title>Teacher Mark Scheme: Hub Practice Paper 2 | The History Revision Hub</title>
- <style>
-    * { box-sizing: border-box; font-family: 'Open Sans', Arial, sans-serif; }
-    body { margin: 0; padding: 25px; background: #f8fafc; color: #0f172a; max-width: 900px; margin: 0 auto; }
-   .banner { background: linear-gradient(135deg, #1e3a8a 0%, #0f172a 100%); color: white; padding: 25px; border-radius: 10px; margin-bottom: 25px; }
-   .q-card { background: white; border: 1.5px solid #cbd5e1; border-radius: 8px; padding: 20px; margin-bottom: 20px; box-shadow: 0 2px 6px rgba(0,0,0,0.04); }
-   .q-title { font-weight: 800; font-size: 1.1rem; color: #1e3a8a; margin-bottom: 8px; }
-   .clue-box { background: #eff6ff; border-left: 4px solid #3b82f6; padding: 10px 14px; border-radius: 4px; font-size: 0.9rem; margin-bottom: 12px; }
-   .model-box { background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 6px; font-size: 0.95rem; line-height: 1.6; white-space: pre-wrap; }
-   .print-btn { background: #0284c7; color: white; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-weight: 600; margin-bottom: 15px; }
-    @media print {.no-print { display: none !important; } body { padding: 0; background: white; }.q-card { box-shadow: none; border: 1px solid #ccc; page-break-inside: avoid; } }
- 
-   .ms-level-grid { width: 100%; border-collapse: collapse; margin: 10px 0 12px 0; font-family: Arial, Helvetica, sans-serif; font-size: 8.1pt; line-height: 1.32; color: #0f172a; page-break-inside: avoid; break-inside: avoid; }
-   .ms-level-grid caption { caption-side: top; text-align: left; font-weight: 800; font-size: 7.8pt; text-transform: uppercase; letter-spacing: 0.45px; color: #1e3a8a; margin-bottom: 4px; }
-   .ms-level-grid th { background: #0f172a; color: #ffffff; padding: 5px 8px; text-align: left; border: 1px solid #0f172a; font-weight: 700; font-size: 7.9pt; }
-   .ms-level-grid td { border: 1px solid #cbd5e1; padding: 5px 8px; vertical-align: top; background: #ffffff; }
-   .ms-level-grid tr:nth-child(even) td { background: #f8fafc; }
-   .ms-level-grid td.lvl { width: 14%; font-weight: 800; white-space: nowrap; color: #0f172a; }
-   .ms-level-grid td.mks { width: 10%; font-weight: 700; text-align: center; white-space: nowrap; color: #1e3a8a; }
- </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="hs-ms-schema" content="canonical-v1">
+  <meta name="hs-ms-board" content="edexcel_1hi0">
+  <meta name="hs-ms-unit" content="usa">
+  <meta name="hs-ms-total-marks" content="52">
+  <meta name="hs-ms-spag-marks" content="4">
+  <title>Mock Paper 2: Little Rock, Nixon’s Vietnam &amp; the 1964–65 Acts — Teacher Mark Scheme | HistoryStep</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    @page { size: A4 portrait; margin: 11mm 12mm 13mm 12mm; }
+    body {
+      margin: 0 auto;
+      padding: 16px;
+      max-width: 210mm;
+      font-family: 'Inter', -apple-system, 'Segoe UI', Arial, sans-serif;
+      font-size: 8.6pt;
+      line-height: 1.42;
+      color: #0f172a;
+      background: #f1f5f9;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+    .no-print {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 10px;
+    }
+    .no-print a { color: #0f284e; text-decoration: none; font-weight: 700; font-size: 8.8pt; }
+    .no-print button {
+      background: #0f284e;
+      color: #ffffff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 8.4pt;
+      cursor: pointer;
+    }
+    .ms-sheet {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 16px 18px;
+    }
+    .ms-header {
+      background: #0f284e;
+      color: #ffffff;
+      border-radius: 5px;
+      padding: 13px 16px;
+      margin-bottom: 10px;
+      border-bottom: 4px solid #991b1b;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .ms-kicker {
+      font-size: 7pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #e2e8f0;
+      margin-bottom: 3px;
+    }
+    .ms-header h1 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 13.8pt;
+      font-weight: 700;
+      line-height: 1.22;
+      margin: 0 0 4px 0;
+      color: #ffffff;
+    }
+    .ms-sub { font-size: 8pt; color: #f1f5f9; }
+    .ms-code-box {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 4px;
+      padding: 6px 10px;
+      text-align: right;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ms-code-val { font-size: 11.5pt; font-weight: 900; line-height: 1.15; }
+    .ms-code-meta { font-size: 7.4pt; color: #f1f5f9; margin-top: 2px; font-weight: 600; }
+    .ms-overview {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #0f284e;
+      border-radius: 4px;
+      padding: 7px 11px;
+      font-size: 7.7pt;
+      color: #334155;
+      margin-bottom: 12px;
+      line-height: 1.38;
+    }
+    .ms-section-bar {
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 8.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 6px 11px;
+      border-radius: 4px;
+      margin: 12px 0 9px 0;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .ms-section-break { margin-top: 14px; }
+    .ms-sources-panel {
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      border-radius: 4px;
+      padding: 8px 11px;
+      margin-bottom: 11px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-panel-kicker {
+      font-size: 7.1pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0f284e;
+      margin-bottom: 6px;
+    }
+    .ms-src-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 9px;
+      margin-bottom: 6px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-src-card:last-child { margin-bottom: 0; }
+    .ms-src-label { font-size: 7.6pt; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
+    .ms-src-prov { font-weight: 500; color: #475569; font-style: italic; }
+    .ms-src-img-wrap { margin: 4px 0; text-align: center; }
+    .ms-src-img-wrap img { max-width: 100%; max-height: 145px; object-fit: contain; border: 1px solid #cbd5e1; border-radius: 2px; }
+    .ms-src-text { font-family: 'Lora', Georgia, 'Times New Roman', serif; font-size: 7.8pt; line-height: 1.4; color: #1e293b; }
+    .ms-question {
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      background: #ffffff;
+    }
+    .ms-keep-together { break-inside: avoid; page-break-inside: avoid; }
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 2px solid #0f284e;
+      padding-bottom: 4px;
+      margin-bottom: 7px;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .q-header h2 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 10.6pt;
+      font-weight: 700;
+      color: #0f284e;
+      margin: 0;
+    }
+    .marks-badge {
+      background: #991b1b;
+      color: #ffffff;
+      font-size: 7pt;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .q-stem {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3.5px solid #0f284e;
+      padding: 6px 9px;
+      border-radius: 3px;
+      margin-bottom: 7px;
+      line-height: 1.38;
+      break-inside: avoid;
+      break-after: avoid;
+    }
+    .ms-stimulus {
+      font-size: 7.7pt;
+      color: #334155;
+      margin: 0 0 7px 0;
+      padding: 4px 8px;
+      background: #f8fafc;
+      border: 1px dashed #94a3b8;
+      border-radius: 3px;
+    }
+    .ms-followup-stems {
+      border: 1px solid #64748b;
+      border-radius: 3px;
+      overflow: hidden;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      font-weight: 700;
+      color: #1e293b;
+      break-inside: avoid;
+    }
+    .ms-followup-stems div { padding: 3.5px 8px; border-bottom: 1px solid #cbd5e1; background: #f8fafc; }
+    .ms-followup-stems div:last-child { border-bottom: none; }
+    .ms-rubric-table, .ms-spag-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 0 5px 0;
+      font-size: 7.4pt;
+      line-height: 1.32;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-rubric-table th, .ms-spag-table th {
+      background: #0f284e;
+      color: #ffffff;
+      text-align: left;
+      padding: 4px 6px;
+      font-size: 7.1pt;
+      font-weight: 700;
+      border: 1px solid #0f284e;
+    }
+    .ms-rubric-table td, .ms-spag-table td {
+      padding: 4px 6px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+    .ms-lvl { font-weight: 800; white-space: nowrap; color: #0f172a; }
+    .ms-mks { font-weight: 700; text-align: center; white-space: nowrap; color: #0f284e; }
+    .ms-ceiling-note {
+      font-size: 7pt;
+      color: #475569;
+      margin: 0 0 7px 0;
+      line-height: 1.32;
+      font-style: italic;
+    }
+    .ms-indicative {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 10px;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      line-height: 1.35;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-box-label {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0f284e;
+      margin-bottom: 3px;
+    }
+    .ms-indicative ul { margin: 0; padding-left: 15px; }
+    .ms-indicative li { margin-bottom: 2px; }
+    .ms-indicative li:last-child { margin-bottom: 0; }
+    .ms-wagoll {
+      background: #fffdfb;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #991b1b;
+      border-radius: 3px;
+      padding: 8px 11px;
+      margin-bottom: 4px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-wagoll-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 3px;
+      margin-bottom: 5px;
+      gap: 8px;
+    }
+    .ms-wagoll-badge {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #991b1b;
+    }
+    .ms-wagoll-wc { font-size: 6.8pt; font-weight: 700; color: #64748b; white-space: nowrap; }
+    .ms-wagoll-prose {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 8.3pt;
+      line-height: 1.44;
+      color: #1e293b;
+    }
+    .ms-wagoll-prose p { margin: 0 0 6px 0; }
+    .ms-wagoll-prose p:last-child { margin-bottom: 0; }
+    .ms-option-block {
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px dashed #94a3b8;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-option-block:first-of-type { margin-top: 6px; }
+    .ms-option-head {
+      font-size: 8.1pt;
+      color: #0f284e;
+      margin: 0 0 5px 0;
+      line-height: 1.32;
+    }
+    .ms-footer {
+      border-top: 1px solid #cbd5e1;
+      padding-top: 6px;
+      margin-top: 10px;
+      font-size: 6.9pt;
+      color: #475569;
+      text-align: center;
+      line-height: 1.35;
+    }
+    @media print {
+      body { padding: 0; max-width: none; background: #ffffff; }
+      .no-print { display: none !important; }
+      .ms-sheet { border: none; border-radius: 0; padding: 0; }
+      .ms-section-break { page-break-before: auto; break-before: auto; }
+    }
+  </style>
 </head>
-<body>
- <div class="no-print" style="display: flex; justify-content: space-between; align-items: center;">
-    <a href="/#unit=usa&view=mock-exams" style="color: #0284c7; text-decoration: none; font-weight: bold;">← Back to Mock Exams Hub</a>
-    <button class="print-btn" onclick="window.print()">🖨️ Print Teacher Mark Scheme</button>
- </div>
+<body data-department-name="The History Department">
+  <div class="no-print">
+    <a href="/?unit=usa&amp;view=mock-exams">&larr; Back to Mock Exams Hub</a>
+    <button type="button" onclick="window.print()">Print / Save A4 PDF</button>
+  </div>
 
- <div class="banner">
-    <div style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em; color: #93c5fd; font-weight: 700;">The History Revision Hub &bull; GCSE History Mark Scheme</div>
-    <h1 style="margin: 6px 0 0 0; font-size: 1.6rem;">Hub Practice Paper 2</h1>
-    <div style="margin-top: 6px; font-size: 0.95rem; color: #cbd5e1;">Paper 3: Conflict at Home and Abroad: the USA, 1954–75 (1HI0/33)</div>
- </div>
+  <div class="ms-sheet">
+    <header class="ms-header">
+      <div>
+        <div class="ms-kicker"><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Pearson Edexcel GCSE (9–1) History (1HI0)</div>
+        <h1>Mock Paper 2: Little Rock, Nixon’s Vietnam &amp; the 1964–65 Acts — Teacher Mark Scheme</h1>
+        <div class="ms-sub">The USA, 1954–75: Conflict at Home and Abroad &bull; Boundary: 1954–75</div>
+      </div>
+      <div class="ms-code-box">
+        <div class="ms-code-val">1HI0/33</div>
+        <div class="ms-code-meta">52 Marks (48 Content + 4 SPaG)</div>
+        <div class="ms-code-meta">1 hour 30 minutes</div>
+      </div>
+    </header>
 
- <!-- Question 1 -->
- <div class="q-card">
-    <div class="q-title">Question 1: Inference from Source A (4 Marks)</div>
-    <div class="clue-box"><strong>Target:</strong> AO3 (4 marks). Award 1 mark for each valid inference, up to 2. Award 1 mark for each corresponding quote/detail, up to 2.</div>
-    <table class="ms-level-grid"><caption>Edexcel 1HI0 P3 &bull; Q1 Marking Grid &mdash; Source A Inference (AO3 &bull; 4 Marks)</caption><thead><tr><th>Award</th><th>Marks</th><th>Descriptor</th></tr></thead><tbody><tr><td class="lvl">Inference 1</td><td class="mks">1 + 1</td><td>1 mark for a valid deduction from Source A in own words + 1 mark for a matching quote or detail from Source A.</td></tr><tr><td class="lvl">Inference 2</td><td class="mks">1 + 1</td><td>1 mark for a second distinct deduction from Source A in own words + 1 mark for a matching quote or detail from Source A.</td></tr></tbody></table>
-    <div class="model-box"><strong>Sample Acceptable Inferences (the situation at Central High School, Little Rock, in September 1957):</strong>
-• <strong>Inference 1:</strong> The local municipal police were completely unable to control the violent mob outside the school.
- - <em>Detail from source:</em> "A hostile crowd of more than a thousand protesters has gathered outside the high school... Municipal police forces are insufficient to maintain order."
+    <div class="ms-overview">
+      <strong>Examiner Marking Principles:</strong> Apply positive best-fit marking across Section A (16 marks) and Section B (36 marks, including 4 SPaG on Question 3d). Zero own knowledge is credited on Question 1; Question 3(b) assesses interpretations only; Question 3(d) evaluates Interpretation 2 using both interpretations, own knowledge within 1954–75, and how views are conveyed.
+    </div>
 
-• <strong>Inference 2:</strong> The state governor was deliberately obstructing desegregation and refusing to protect the students.
- - <em>Detail from source:</em> "The governor has declined to intervene and appears to condone the obstruction. We cannot guarantee the safety of the Black students."</div>
- </div>
+    <section class="ms-section">
+    <div class="ms-section-bar">Section A: Modern Depth Study — The USA, 1954–75 (16 Marks)</div>
+    <div class="ms-sources-panel">
+      <div class="ms-panel-kicker">Sources &amp; Interpretations Reference</div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Source A <span class="ms-src-prov">&mdash; From an urgent telegram from the Mayor of Little Rock to President Eisenhower, September 1957.</span></div>
+          
+          <div class="ms-src-text">Local conditions have deteriorated rapidly. A hostile crowd of more than a thousand protesters has gathered outside the high school, presenting an imminent threat of violence. Municipal police forces are insufficient to maintain order. The governor has declined to intervene and appears to condone the obstruction. We cannot guarantee the safety of the Black students.</div>
+        </div>
+    </div>
+    <article class="ms-question ms-keep-together" data-q-id="1" data-rubric-key="edexcel_1hi0.p3_q1_inference_4m">
+      <div class="q-header">
+        <h2>Question 1 — Source A Inference</h2>
+        <span class="marks-badge">4 Marks &bull; AO3: 4 marks (2 × 2m, 0 SPaG)</span>
+      </div>
+      <div class="q-stem">Give two things you can infer from Source A about the situation at Central High School, Little Rock, in September 1957.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Source A Inference Marking Grid">
+        <thead><tr><th style="width:14%;">Element</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">No credit</td><td class="ms-mks">0</td><td>Copies or paraphrases the source without making an inference, or relies on outside knowledge.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Inference</td><td class="ms-mks">1 per</td><td>Valid deduction in the candidate's own words going beyond what is literally stated (up to 2 marks).</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Support</td><td class="ms-mks">1 per</td><td>Relevant short quotation or concrete detail from Source A supporting that inference (up to 2 marks).</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Award 1m for a valid inference in the pupil's own words + 1m for a supporting detail/quote from Source A (twice). Zero credit for own knowledge or provenance.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Valid inference: local police were overwhelmed and unable to control the angry crowd outside Central High.</li>
+            <li>Support: over a thousand hostile protesters gathered and municipal police forces were insufficient to maintain order.</li>
+            <li>Valid inference: the state governor refused to enforce calm and seemed supportive of blocking integration.</li>
+            <li>Support: the mayor writes the governor declined to intervene and appears to condone the obstruction.</li>
+            <li>Zero credit for outside knowledge naming Governor Orval Faubus, the 101st Airborne Division, or Elizabeth Eckford.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_inference_4" data-marks="4" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 4/4 Marks</span>
+            <span class="ms-wagoll-wc">79 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Inference 1: Local police could not handle the dangerous crowd outside the school. Details in the source: Source A reports over a thousand hostile protesters presenting an imminent threat of violence and warns municipal police forces are insufficient to maintain order.</p>
+            <p>Inference 2: State leadership sided with the obstruction rather than protecting Black students. Details in the source: Source A says the governor declined to intervene and appears to condone the obstruction, leaving the mayor unable to guarantee safety.</p>
+          </div>
+        </div>
+    </article>
 
- <!-- Question 2 -->
- <div class="q-card">
-    <div class="q-title">Question 2: Causal Explanation (12 Marks)</div>
-    <div class="clue-box"><strong>Target:</strong> AO1/AO2 (12 marks). 2024+ Rule: responses must address at least three discrete aspects of content to reach Level 4 (capped in Level 3 at 8/12 otherwise). Level 4 (10–12 marks): An analytical explanation showing a line of reasoning with clear links to the outcome, supported by accurate, detailed knowledge.</div>
-    <table class="ms-level-grid"><caption>Edexcel 1HI0 P3 &bull; Q2 Level Descriptor Grid &mdash; Explain Why (AO1/AO2 &bull; 12 Marks)</caption><thead><tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr></thead><tbody><tr><td class="lvl">Level 1</td><td class="mks">1&ndash;3</td><td>Simple or generalised comment on causation; limited knowledge without clear links to the outcome.</td></tr><tr><td class="lvl">Level 2</td><td class="mks">4&ndash;6</td><td>Describes relevant reasons with accurate detail, but causal explanation remains implicit or narrative.</td></tr><tr><td class="lvl">Level 3</td><td class="mks">7&ndash;9</td><td>Explains causes clearly with accurate and relevant knowledge. <em>Note (2024+): Responses addressing only two aspects of content are capped at 8/12.</em></td></tr><tr><td class="lvl">Level 4</td><td class="mks">10&ndash;12</td><td>Analytical explanation with a consistent line of reasoning across at least three discrete aspects, backed by precise, wide-ranging knowledge.</td></tr></tbody></table>
-    <div class="model-box">“One reason why US involvement in the Vietnam War changed under President Nixon was the implementation of Vietnamisation to withdraw US troops.” Under the <strong>Nixon Doctrine</strong>, Nixon began the systematic withdrawal of US ground troops, reducing forces from over 500,000 to under 25,000 by 1972, while training the South Vietnamese army. This policy was designed to appease domestic anti-war sentiment by reducing US casualties. <em>Therefore, Vietnamisation was a primary cause of why US involvement in the Vietnam War changed under President Nixon because it marked the transition of the US role from active ground combat to an advisory and supportive capacity.</em>
+    <article class="ms-question" data-q-id="2" data-rubric-key="edexcel_1hi0.p3_q2_explain_12m">
+      <div class="q-header">
+        <h2>Question 2 — Causation (“Explain why...”)</h2>
+        <span class="marks-badge">12 Marks &bull; AO1: 6 marks • AO2: 6 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Explain why US involvement in the Vietnam War changed under President Nixon.</div>
+      <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> Vietnamisation &bull; The Nixon Doctrine <em>(plus information of your own)</em></div>
+      
+      <table class="ms-rubric-table" aria-label="Explain Why (Modern Depth Study) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–3</td><td>Simple or generalised comment on causation; limited, unspecific historical knowledge.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">4–6</td><td>Identifies and describes relevant reasons using accurate detail, but analytical links remain implicit.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">7–9</td><td>Explains causes clearly using accurate, relevant knowledge. Note: fewer than three aspects of content caps responses at 8/12.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">10–12</td><td>Analytical explanation with a consistent line of reasoning across at least three distinct aspects, supported by precise, wide-ranging knowledge.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Three-aspect ceiling: fewer than three distinct aspects caps responses at Level 3 (max 8/12). Note (Summer 2025+): live Paper 3 offers Q2(a) OR Q2(b) — candidates answer ONE.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Nixon Doctrine and Vietnamisation shifted ground fighting onto South Vietnamese ARVN forces.</li>
+            <li>US troops fell from over five hundred thousand in 1969 to under twenty-five thousand by late 1972.</li>
+            <li>Domestic anti-war pressure exploded after My Lai exposure 1969, Kent State 1970, and Pentagon Papers 1971.</li>
+            <li>Credibility gap and high casualties made sustaining large US combat forces politically impossible.</li>
+            <li>Third aspect: Nixon escalated air war and regional strikes to protect withdrawal and pressure Hanoi.</li>
+            <li>Incursions into Cambodia 1970 and Laos 1971 plus Linebacker bombings aimed to cut the Ho Chi Minh Trail.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_12m_explain" data-marks="12" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 12/12 Marks</span>
+            <span class="ms-wagoll-wc">271 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One reason US involvement changed under President Nixon was his introduction of Vietnamisation under the 1969 Nixon Doctrine. Promising peace with honour, Nixon planned to hand active ground combat over to the Army of the Republic of Vietnam while supplying weapons, money, and training instead of American infantry. Troop numbers fell steadily from over five hundred thousand in early 1969 to under twenty-five thousand by late 1972. Consequently, Vietnamisation reshaped America’s role directly from fighting the ground war itself to backing South Vietnamese allies while reducing US casualties.</p>
+            <p>A second reason was fierce domestic opposition that made continued mass deployment politically unsustainable. Public trust shattered further after Seymour Hersh exposed the My Lai Massacre in November 1969, National Guard troops killed four students at Kent State University in May 1970, and the Pentagon Papers leaked in 1971 revealing years of official deception. Massive moratorium marches and congressional limits pushed Nixon to speed up withdrawals so anger at home would not wreck his presidency or re-election hopes in 1972. Thus, anti-war pressure directly forced Washington to scale back ground commitments.</p>
+            <p>A third reason was Nixon’s strategic switch toward secret bombing, regional incursions, and heavy air power. Hoping to disrupt the Ho Chi Minh Trail and force Hanoi into talks without risking American infantry, he approved the 1970 invasion of Cambodia, backed South Vietnam’s 1971 drive into Laos, and unleashed Operations Linebacker I and II against North Vietnam in 1972. Combined with diplomatic outreach to China and the Soviet Union, this shifted military effort from jungle patrols to devastating aerial bombardment, fundamentally altering how the USA waged the war between 1969 and 1973.</p>
+          </div>
+        </div>
+    </article>
+  </section>
 
-“A second reason why US involvement in the Vietnam War changed under President Nixon was that intense domestic anti-war protests and political pressure forced a change in policy.” Events like the exposure of the <strong>My Lai Massacre</strong> in 1969, the <strong>Kent State</strong> shootings in 1970, and the leaking of the <strong>Pentagon Papers</strong> in 1971 destroyed public trust. The resulting credibility gap made it politically impossible for Nixon to maintain large-scale US ground involvement. <em>Therefore, domestic political unrest was a decisive cause of why US involvement in the Vietnam War changed under President Nixon because it forced the administration to accelerate troop withdrawals to prevent political collapse at home.</em>
+  <section class="ms-section ms-section-break">
+    <div class="ms-section-bar">Section B: Sources &amp; Interpretations — Achievements of the Civil Rights Movement, 1964–65 (36 Marks incl. 4 SPaG)</div>
+    <div class="ms-sources-panel">
+      <div class="ms-panel-kicker">Sources &amp; Interpretations Reference</div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Source B <span class="ms-src-prov">&mdash; From President Lyndon B. Johnson's address to the American people upon signing the Civil Rights Act, 2 July 1964.</span></div>
+          
+          <div class="ms-src-text">&quot;This Civil Rights Act is a challenge to all of us to go to work in our communities and our states, in our homes and in our churches, to eliminate the last vestiges of injustice and discrimination. Its purpose is not to punish. Its purpose is not to divide, but to end division. We believe that all persons are created equal. Yet many are denied equal treatment. Those who are equal before God shall now also be equal in the polling booths, in the classrooms, in the factories, and in hotels, restaurants, movie theaters, and other places that provide service to the public.&quot;</div>
+        </div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Source C <span class="ms-src-prov">&mdash; From a retrospective radio interview with civil rights leader John Lewis in 2009, reflecting on the Selma marches of March 1965.</span></div>
+          
+          <div class="ms-src-text">On March 7, roughly 600 peaceful demonstrators set off from Selma. Upon reaching the bridge, state troopers blocked our path and deployed tear gas. I was struck on the head by a trooper's baton and lost consciousness. The shocking violence of 'Bloody Sunday' prompted President Johnson to address a joint session of Congress, where he introduced voting rights legislation. Shortly after, we marched again with numbers growing to 25,000 by the time we reached Montgomery. This mass protest compelled Congress to pass the Voting Rights Act.</div>
+        </div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Interpretation 1 <span class="ms-src-prov">&mdash; From a modern historical study.</span></div>
+          
+          <div class="ms-src-text">The 1964 Civil Rights Act represents one of the most comprehensive pieces of legislation in the nation's history. It outlawed discrimination in employment, banned segregation in public accommodations, and empowered the federal government to withhold funding from segregated state programs. The bill was proposed following major demonstrations in Birmingham, and public support intensified after the March on Washington.</div>
+        </div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Interpretation 2 <span class="ms-src-prov">&mdash; From a different historical perspective.</span></div>
+          
+          <div class="ms-src-text">The Voting Rights Act of 1965, passed shortly after the Selma campaign, was a transformative milestone for the movement. By outlawing literacy tests and authorizing federal oversight of voter registration in the South, the Act dismantled the political structures of Jim Crow. This legislation finally gave Black Southerners access to the ballot box, enabling genuine democracy in the region.</div>
+        </div>
+    </div>
+    <article class="ms-question" data-q-id="3a" data-rubric-key="edexcel_1hi0.p3_q3a_utility_8m">
+      <div class="q-header">
+        <h2>Question 3(a) — Source Utility (Sources B &amp; C)</h2>
+        <span class="marks-badge">8 Marks &bull; AO3: 8 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">How useful are Sources B and C for an enquiry into Achievements of the civil rights movement in the years 1964–65? Explain your answer, using Sources B and C and your knowledge of the historical context.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Source Utility (Sources B &amp; C) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple judgement on usefulness based on undeveloped content comments or generic provenance labels, with minimal contextual link.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–5</td><td>Judgement supported by valid comments on content and/or provenance plus accurate contextual knowledge; may be uneven across Sources B and C.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 3</td><td class="ms-mks">6–8</td><td>Developed judgement on usefulness for BOTH Sources B and C, integrating specific content, active provenance evaluation tied to the enquiry, and precise contextual knowledge.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Best-fit across Content, specific Provenance (Nature, Origin, or Purpose affecting value for the enquiry), and qualitative Own Knowledge. Do NOT compare the two sources or write an overall conclusion.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Source B content: LBJ’s 2 July 1964 speech promises equal treatment in polls, classrooms, factories, hotels, and restaurants.</li>
+            <li>Source B provenance/context: formal televised signing address presents unity, masking fierce Southern Democrat resistance and weak voting enforcement.</li>
+            <li>Source C content: John Lewis recalls 600 peaceful Selma marchers attacked with tear gas and batons, prompting Johnson’s bill.</li>
+            <li>Source C context: reflects Bloody Sunday on Edmund Pettus Bridge, LBJ’s We Shall Overcome speech, and 25,000 reaching Montgomery.</li>
+            <li>Source C provenance limit: recorded in 2009 over forty years later, so wording may polish memory while keeping eyewitness power.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_utility_8" data-marks="8" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 8/8 Marks</span>
+            <span class="ms-wagoll-wc">219 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Source B is very useful for showing the broad legal scope and federal ambition of the Civil Rights Act of 1964. In his televised signing address, President Lyndon B. Johnson declares that Black Americans must be equal in classrooms, factories, hotels, restaurants, and movie theatres, accurately capturing how the Act outlawed public segregation and workplace discrimination. Because it is a formal national speech delivered immediately upon signing on 2 July 1964, it reveals how the White House framed civil rights as ending national division rather than punishing the South. However, its unifying tone deliberately softens bitter congressional opposition from Southern Democrats and skips over the fact that voting hurdles still persisted afterwards.</p>
+            <p>Source C is very useful for linking grassroots protest directly to the Voting Rights Act of 1965. John Lewis describes six hundred peaceful demonstrators facing tear gas and baton blows at Selma before President Johnson addressed Congress and twenty-five thousand marchers reached Montgomery, matching historical reality closely. Own knowledge confirms Bloody Sunday on 7 March 1965 shocked television viewers, prompting Johnson’s We Shall Overcome speech and the Act signed in August 1965. As a 2009 radio interview with a key eyewitness, Source C offers vivid first-hand insight into physical sacrifice, though recording more than forty years later introduces the risk of smoothed hindsight focused on triumphant momentum.</p>
+          </div>
+        </div>
+    </article>
 
-“A third reason why US involvement in the Vietnam War changed under President Nixon was that Nixon shifted the military focus toward aggressive air campaigns.” Nixon ordered the invasion of neutral Cambodia in 1970 and Laos in 1971, and launched Operation <strong>Linebacker</strong> bombings on Hanoi. These operations aimed to disrupt the Ho Chi Minh Trail and force North Vietnam to negotiate, protecting withdrawing US forces. <em>Therefore, this military shift to air campaigns was a key cause of why US involvement in the Vietnam War changed under President Nixon because it replaced American ground combat casualties with heavy air power and regional incursions.</em></div>
- </div>
+    <article class="ms-question ms-keep-together" data-q-id="3b" data-rubric-key="edexcel_1hi0.p3_q3b_interp_diff_4m">
+      <div class="q-header">
+        <h2>Question 3(b) — Main Difference Between Interpretations</h2>
+        <span class="marks-badge">4 Marks &bull; AO4: 4 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">They give different views about Achievements of the civil rights movement in the years 1964–65. What is the main difference between the views? Explain your answer, using details and information from both interpretations.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Main Difference Between Interpretations Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Identifies a vague or surface difference (or quotes contrasting snippets without defining the overall difference of view).</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Clearly defines the main overarching difference of view or emphasis, supported with brief targeted details or quotes from BOTH interpretations.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Refer strictly to Interpretations 1 and 2 (not Sources B/C). Zero marks for provenance or own knowledge.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Core difference: which landmark law formed the movement’s greatest breakthrough in 1964–65.</li>
+            <li>Interpretation 1 champions the 1964 Civil Rights Act as “one of the most comprehensive pieces of legislation”.</li>
+            <li>Interpretation 2 champions the 1965 Voting Rights Act as the “transformative milestone” bringing genuine democracy.</li>
+            <li>Zero credit for referencing Sources B or C, provenance, or extra statistical context on Q3b.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_interp_diff_4" data-marks="4" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 4/4 Marks</span>
+            <span class="ms-wagoll-wc">80 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>The main difference is which federal law represented the greater achievement of 1964–65. Interpretation 1 highlights the Civil Rights Act of 1964 as “one of the most comprehensive pieces of legislation” because it banned public segregation, ended employment discrimination, and withheld funds from segregated state programmes. By contrast, Interpretation 2 elevates the Voting Rights Act of 1965 as the “transformative milestone” because outlawing literacy tests and adding federal oversight finally dismantled Jim Crow’s political grip and opened the ballot box.</p>
+          </div>
+        </div>
+    </article>
 
- <!-- Question 3(a) -->
- <div class="q-card">
-    <div class="q-title">Question 3(a): Source Utility (8 Marks)</div>
-    <div class="clue-box"><strong>Target:</strong> AO3 (8 marks). Assess content utility, verify with contextual knowledge, and evaluate provenance reliability and limitations for BOTH sources.</div>
-    <table class="ms-level-grid"><caption>Edexcel 1HI0 P3 &bull; Q3a Level Descriptor Grid &mdash; Source Utility (AO3 &bull; 8 Marks)</caption><thead><tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr></thead><tbody><tr><td class="lvl">Level 1</td><td class="mks">1&ndash;2</td><td>Simple judgement on utility based on undeveloped comment on content or provenance, or paraphrasing with limited context.</td></tr><tr><td class="lvl">Level 2</td><td class="mks">3&ndash;5</td><td>Judgement on utility given using valid comments on source content and/or provenance, supported by accurate contextual knowledge.</td></tr><tr><td class="lvl">Level 3</td><td class="mks">6&ndash;8</td><td>Developed judgement on utility for BOTH Sources B and C, integrating specific content, reliable provenance evaluation and precise historical context.</td></tr></tbody></table>
-    <div class="model-box"><span style="color: blue;"> Source B is highly useful for showing the achievement of the 1964 Civil Rights Act as a collaborative success between the federal government and civil rights leaders. The photograph captures President Johnson shaking hands with Martin Luther King Jr. and presenting him with the pen used to sign the bill into law, surrounded by other activists. </span> <span style="color: green;"> This utility is supported by my knowledge that the NAACP and SCLC lobbied intensely for the bill, and King's national campaign, including the March on Washington, was instrumental in creating the public pressure that enabled Johnson to push the act through Congress. </span> <span style="color: purple;"> The provenance of a photograph published on the front pages of national newspapers in July 1964 makes the source highly useful for demonstrating how this historic milestone was presented to the public, symbolizing a unified, official victory for racial justice. However, it is limited because it is a staged publicity event that conceals the deep political resistance from Southern Democrats and the fact that the Act did not immediately resolve voting disenfranchisement. </span>
+    <article class="ms-question ms-keep-together" data-q-id="3c" data-rubric-key="edexcel_1hi0.p3_q3c_interp_why_4m">
+      <div class="q-header">
+        <h2>Question 3(c) — Why Interpretations Differ</h2>
+        <span class="marks-badge">4 Marks &bull; AO4: 4 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Suggest one reason why Interpretations 1 and 2 give different views about Achievements of the civil rights movement in the years 1964–65. You may use Sources B and C to help explain your answer.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Why Interpretations Differ Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple matching assertion (such as &quot;Interp 1 used Source B&quot;), repeats Q3(b), or guesses generic author bias/date.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Explains why historians reached different views by explicitly linking specific details from Sources B and C (or differing focus) to the arguments in BOTH interpretations.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Best route for 4/4: link concrete details from Sources B and C directly to the contrasting claims in Interpretations 1 and 2. Generic author bias/nationality claims are capped at Level 1.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Each historian placed greater emphasis on a different law and matching piece of primary evidence.</li>
+            <li>Interpretation 1 mirrors Source B, LBJ’s signing speech covering classrooms, factories, hotels, and restaurants.</li>
+            <li>Interpretation 2 mirrors Source C, John Lewis’s Selma testimony driving voting rights legislation through Congress.</li>
+            <li>Both sources highlight genuine achievements from consecutive years rather than contradicting each other factually.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_interp_why_4" data-marks="4" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 4/4 Marks</span>
+            <span class="ms-wagoll-wc">89 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One reason Interpretations 1 and 2 differ is that each historian gave greater weight to a different source documenting consecutive victories. Interpretation 1 aligns with Source B, President Johnson’s 1964 speech promising equality in classrooms, factories, hotels, and restaurants, supporting the claim that the Civil Rights Act was “one of the most comprehensive pieces of legislation”. Interpretation 2 instead matches Source C, John Lewis’s account of Bloody Sunday forcing Johnson and Congress to pass voting rights laws, leading to the view that the 1965 Act was the “transformative milestone”.</p>
+          </div>
+        </div>
+    </article>
 
-<span style="color: blue;"> Source C is highly useful for showing the direct correlation between non-violent protests in Selma and the passage of the Voting Rights Act of 1965. John Lewis describes being brutally attacked by Alabama state police on 'Bloody Sunday', and notes how this violence shocked President Johnson into introducing the bill to Congress, culminating in a triumphant march of 25,000 people to Montgomery. </span> <span style="color: green;"> This content is highly useful because it is supported by my knowledge that the national outrage over the police brutality at the Edmund Pettus Bridge forced federal action, leading Johnson to deliver his 'We Shall Overcome' speech and pass the Voting Rights Act of 1965. </span> <span style="color: purple;"> The provenance of a first-hand radio interview in 2009 by John Lewis, who was a leading activist at the scene, increases its utility by providing a direct, personal account of the physical sacrifice and strategic success of the marchers. However, as an interview recorded over 40 years later, it may reflect a polished, commemorative reflection of the event's history rather than the immediate tension and fear felt by the participants in 1965. </span></div>
- </div>
+    <article class="ms-question" data-q-id="3d" data-rubric-key="edexcel_1hi0.p3_q3d_interp_verdict_16m_spag">
+      <div class="q-header">
+        <h2>Question 3(d) — Evaluative Judgement (Interpretation 2)</h2>
+        <span class="marks-badge">16 Marks + 4 SPaG &bull; AO4: 16 marks • +4 SPaG</span>
+      </div>
+      <div class="q-stem">How far do you agree with Interpretation 2 about Achievements of the civil rights movement in the years 1964–65? Explain your answer, using both interpretations and your knowledge of the historical context.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Evaluate Interpretations (+4 SPaG) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–4</td><td>Simple agreement or disagreement with little supporting detail or surface paraphrase only.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">5–8</td><td>Evaluates mainly one interpretation or uses limited contextual knowledge to support assertions.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">9–12</td><td>Evaluates BOTH interpretations using accurate contextual knowledge and reaches a reasoned judgement, though comment on how views are conveyed may be thin or missing.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">13–16</td><td>Sustained, criteria-led judgement weighing BOTH interpretations with rich own knowledge and explicit explanation of HOW each historian conveys their view (tone, language, or emphasis).</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Level 4 requires evaluating BOTH interpretations with precise own knowledge AND indicating HOW each author conveys their view (tone, language, emphasis, or selection of details). Do NOT critique Sources B &amp; C provenance.</div>
+      <table class="ms-spag-table" aria-label="SPaG Performance Grid (0–4 Marks)">
+        <thead><tr><th style="width:12%;text-align:center;">SPaG</th><th>SPaG Performance Grid (0–4 Marks)</th></tr></thead>
+        <tbody>
+          <tr style="background:#ffffff;"><td class="ms-mks" style="width:12%;">0</td><td>No rewardable material, or response does not meet the threshold criteria for SPaG.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-mks" style="width:12%;">1</td><td>Threshold performance: spelling and punctuation are reasonably accurate and meaning is generally clear, though specialist terms are limited.</td></tr>
+          <tr style="background:#ffffff;"><td class="ms-mks" style="width:12%;">2–3</td><td>Intermediate performance: spelling and punctuation show considerable accuracy, meaning is consistently clear, and a sound range of historical terms is used.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-mks" style="width:12%;">4</td><td>High performance: spelling and punctuation are consistently accurate with effective control of grammar, using a wide range of specialist historical terms naturally.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Interpretation 2 conveys decisive political rupture using phrases: “transformative milestone” and “genuine democracy”.</li>
+            <li>Evidence for Interp 2: Selma march, banning literacy tests, federal registrars, Mississippi Black registration jumping past 59% by 1968.</li>
+            <li>Interpretation 1 conveys sweeping legal breadth via phrases: “most comprehensive” and withholding federal funding.</li>
+            <li>Evidence for Interp 1: Birmingham 1963, March on Washington, Title VI funding leverage, EEOC, desegregating public venues.</li>
+            <li>Balanced verdict: 1964 transformed daily public life, yet 1965 secured political power to defend and expand those rights.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_interp_verdict_16" data-marks="16" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 16/16 (+4 SPaG) Marks</span>
+            <span class="ms-wagoll-wc">355 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>I largely agree with Interpretation 2 that the Voting Rights Act of 1965 was the decisive breakthrough of these two years, although Interpretation 1 rightly underlines how wide-ranging the Civil Rights Act of 1964 proved across everyday American life.</p>
+            <p>Supporting Interpretation 2, its emphatic language describes the 1965 Act as a “transformative milestone” that brought “genuine democracy”, stressing lasting political power over symbolic equality. Contextual evidence backs that claim strongly. Following the brutal televised beating of marchers at Selma’s Edmund Pettus Bridge in March 1965, Congress outlawed arbitrary literacy tests and sent federal registrars into resistant Southern counties where turnout had stayed artificially depressed for decades. The statistical transformation was immediate and measurable: in Mississippi, Black voter registration surged from under seven per cent in 1964 to nearly sixty per cent by 1968. Across the South, new voters began electing Black sheriffs, mayors, and state legislators, stripping segregationists of their unchallenged grip over local courts and budgets. Without the vote, earlier reforms remained fragile gifts granted by Washington.</p>
+            <p>Even so, Interpretation 1 gives an impressive case for the Civil Rights Act of 1964, using sweeping wording like “one of the most comprehensive pieces of legislation” to spotlight social and economic reach. Driven forward by the Birmingham campaign, the March on Washington, and President Johnson’s relentless lobbying after Kennedy’s assassination, the 1964 Act banned segregation across hotels, restaurants, parks, and theatres, outlawed workplace discrimination, and created the Equal Employment Opportunity Commission. Crucially, empowering Washington to withhold federal funds forced thousands of reluctant Southern school districts to begin desegregating far faster than court injunctions ever achieved. For families humiliated daily by whites-only signs and barred jobs, 1964 reshaped ordinary routines overnight, whereas voting rights alone did not automatically open factory jobs or end Northern housing bias.</p>
+            <p>Overall, judged by which measure secured durable power to defend every other gain, Interpretation 2 carries slightly greater weight. The 1964 Act smashed the visible machinery of legal segregation, making life fairer almost immediately, yet only the 1965 Voting Rights Act handed Black Southerners the democratic lever needed to lock those gains in place and punish officials who defied the law.</p>
+          </div>
+        </div>
+    </article>
+  </section>
 
- <!-- Question 3(b) -->
- <div class="q-card">
-    <div class="q-title">Question 3(b): Difference Between Interpretations (4 Marks)</div>
-    <div class="clue-box"><strong>Target:</strong> AO4 (4 marks). Identify the main difference of view, supported by details from both interpretations.</div>
-    <table class="ms-level-grid"><caption>Edexcel 1HI0 P3 &bull; Q3b Level Descriptor Grid &mdash; How Interpretations Differ (AO4 &bull; 4 Marks)</caption><thead><tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr></thead><tbody><tr><td class="lvl">Level 1</td><td class="mks">1&ndash;2</td><td>Simple or generalised statement of difference, or quotes surface details without defining the overall difference of view.</td></tr><tr><td class="lvl">Level 2</td><td class="mks">3&ndash;4</td><td>Clearly identifies the main difference of view or emphasis between Interpretations 1 and 2, supported by brief details from BOTH.</td></tr></tbody></table>
-    <div class="model-box">The main difference is that Interpretation 1 argues that the Civil Rights Act of 1964 was the primary achievement of the movement, describing it as <strong>"one of the most comprehensive pieces of legislation"</strong> because it banned segregation. In contrast, Interpretation 2 argues that the Voting Rights Act of 1965 was the <strong>"transformative milestone"</strong> because it ended the Jim Crow era by banning literacy tests.</div>
- </div>
-
- <!-- Question 3(c) -->
- <div class="q-card">
-    <div class="q-title">Question 3(c): Reason for Difference in Interpretations (4 Marks)</div>
-    <div class="clue-box"><strong>Target:</strong> AO4 (4 marks). Explain how the historians may have relied on different sources to reach their views.</div>
-    <table class="ms-level-grid"><caption>Edexcel 1HI0 P3 &bull; Q3c Level Descriptor Grid &mdash; Why Interpretations Differ (AO4 &bull; 4 Marks)</caption><thead><tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr></thead><tbody><tr><td class="lvl">Level 1</td><td class="mks">1&ndash;2</td><td>States that historians used different sources or gives a generic comment on author bias/date without linking specific details.</td></tr><tr><td class="lvl">Level 2</td><td class="mks">3&ndash;4</td><td>Clearly explains why historians reached different views by pairing specific details from Sources B and C with matching claims in Interpretations 1 and 2.</td></tr></tbody></table>
-    <div class="model-box">The interpretations differ because the historians have given weight to different sources. Interpretation 1 is supported by Source B, which shows President Johnson presenting a pen to Martin Luther King Jr., leading to the view that the Civil Rights Act of 1964 was <strong>"one of the most comprehensive pieces of legislation"</strong>. Conversely, Interpretation 2 is supported by Source C, which details how the marchers on the bridge forced the government's hand, leading to the view that the Voting Rights Act of 1965 was the <strong>"transformative milestone"</strong>.</div>
- </div>
-
- <!-- Question 3(d) -->
- <div class="q-card">
-    <div class="q-title">Question 3(d): Evaluation of Interpretation (16 Marks + 4 SPaG)</div>
-    <div class="clue-box"><strong>Target:</strong> AO4 (16 marks) + SPaG (4 marks). Level 4 (13–16 marks): Balanced discussion analyzing both interpretations with sustained contextual knowledge, leading to a justified judgment.</div>
-    <table class="ms-level-grid"><caption>Edexcel 1HI0 P3 &bull; Q3d Level Descriptor Grid &mdash; Evaluate Interpretation (AO4 &bull; 16 + 4 SPaG Marks)</caption><thead><tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr></thead><tbody><tr><td class="lvl">Level 1</td><td class="mks">1&ndash;4</td><td>Simple or generalised answer agreeing/disagreeing with limited knowledge and undeveloped reference to interpretations.</td></tr><tr><td class="lvl">Level 2</td><td class="mks">5&ndash;8</td><td>Explains agreement/disagreement using accurate knowledge or details from interpretations, with limited balance or criteria.</td></tr><tr><td class="lvl">Level 3</td><td class="mks">9&ndash;12</td><td>Explains both interpretations using precise contextual knowledge and reaches a reasoned judgement, though balance or criteria may be uneven.</td></tr><tr><td class="lvl">Level 4</td><td class="mks">13&ndash;16</td><td>Sustained, balanced evaluation of BOTH interpretations supported by precise, wide-ranging contextual knowledge and explicit criteria, leading to a justified overall judgement.</td></tr><tr><td class="lvl">SPaG</td><td class="mks">0&ndash;4</td><td><strong>0:</strong> Threshold not met. <strong>1:</strong> Reasonable accuracy, limited specialist terms. <strong>2&ndash;3:</strong> Considerable accuracy, sound range of historical terms. <strong>4:</strong> Consistent accuracy, wide range of specialist terms used effectively.</td></tr></tbody></table>
-    <div class="model-box">I agree to a large extent with Interpretation 2 that the Voting Rights Act of 1965 was the movement's greatest achievement. My own knowledge confirms that the Act banned the arbitrary <strong>literacy tests</strong> used to exclude Black voters, and sent federal registrars to the South. This transformed the political landscape: in Mississippi, Black registration surged from under <strong>7%</strong> in 1964 to over <strong>59%</strong> by 1968, which ended the total political exclusion of Jim Crow. This supports Interpretation 2's argument that the Act was a <strong>"transformative milestone"</strong> that <strong>"dismantled the political structures of Jim Crow"</strong>.
-
-However, Interpretation 1 is also valid in identifying the immense significance of the Civil Rights Act of 1964. As shown in Source B, this landmark bill was signed following intense pressure, including the <strong>March on Washington</strong>. The Act banned segregation in public accommodations and outlawed discrimination in employment, establishing the principle of federal protection. It also empowered the federal government to <strong>withhold funding</strong> from segregated state programs, which successfully pressured Southern states to comply. This matches Interpretation 1's view that the 1964 Act was <strong>"one of the most comprehensive pieces of legislation"</strong> in US history.
-
-<em>Overall, while the 1964 Act was a massive victory for social desegregation, the 1965 Voting Rights Act was the ultimate achievement because it gave Black Americans the political power to defend their rights. Without the vote, the social gains of 1964 could not be legally enforced or protected at the local level.</em></div>
- </div>
-
- <div style="margin-top: 20px; padding-top: 10px; border-top: 1.5px solid #cbd5e1; text-align: center; font-size: 8pt; color: #475569; line-height: 1.4;">
-    <strong>The History Revision Hub</strong> &bull; Independent Practice Material (for Pearson Edexcel GCSE History (1HI0)) &bull; Not affiliated with or endorsed by Pearson Education Ltd.
- </div>
+    <footer class="ms-footer">
+      HistoryStep • Independent Practice Resource (aligned to Pearson Edexcel GCSE History 1HI0) • Not affiliated with or endorsed by Pearson Education Ltd.
+    </footer>
+  </div>
 </body>
 </html>

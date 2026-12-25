@@ -1,93 +1,581 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Teacher Mark Scheme: Hub Predicted Radar Mock Paper 4 — Henry VIII &amp; his Ministers | The History Revision Hub</title>
+  <meta name="hs-ms-schema" content="canonical-v1">
+  <meta name="hs-ms-board" content="edexcel_1hi0">
+  <meta name="hs-ms-unit" content="henry_viii_ministers">
+  <meta name="hs-ms-total-marks" content="32">
+  <meta name="hs-ms-spag-marks" content="0">
+  <title>Hub Predicted Radar Mock Paper 4: High-Yield Specification Targets: 1535 Visitations, Break with Rome, 1536 Defeat &amp; 1540 Fall — Teacher Mark Scheme | HistoryStep</title>
   <style>
-    * { box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; }
-    body { margin: 0 auto; padding: 24px; background: #f8fafc; color: #0f172a; max-width: 920px; }
-    .banner { background: linear-gradient(135deg, #7f1d1d 0%, #991b1b 100%); color: white; padding: 22px 24px; border-radius: 10px; margin-bottom: 22px; }
-    .q-card { background: white; border: 1.5px solid #cbd5e1; border-radius: 8px; padding: 20px; margin-bottom: 20px; box-shadow: 0 2px 6px rgba(0,0,0,0.04); }
-    .q-title { font-weight: 800; font-size: 1.08rem; color: #7f1d1d; margin-bottom: 8px; }
-    .clue-box { background: #fef2f2; border-left: 4px solid #dc2626; padding: 10px 14px; border-radius: 4px; font-size: 0.88rem; margin-bottom: 12px; line-height: 1.45; }
-    .radar-tag { display: inline-block; background: #fee2e2; color: #991b1b; border: 1px solid #fecaca; padding: 3px 8px; border-radius: 4px; font-size: 0.76rem; font-weight: 700; margin-bottom: 8px; }
-    .model-box { background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 6px; font-size: 0.91rem; line-height: 1.62; }
-    .level-table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 0.83rem; }
-    .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 7px 10px; text-align: left; }
-    .level-table th { background: #f1f5f9; color: #1e293b; font-weight: 700; }
-    .print-btn { background: #7f1d1d; color: white; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-weight: 600; }
-    @media print { .no-print { display: none !important; } body { padding: 10mm; background: white; max-width: none; } .q-card { box-shadow: none; border: 1px solid #cbd5e1; page-break-inside: avoid; } }
+    *, *::before, *::after { box-sizing: border-box; }
+    @page { size: A4 portrait; margin: 11mm 12mm 13mm 12mm; }
+    body {
+      margin: 0 auto;
+      padding: 16px;
+      max-width: 210mm;
+      font-family: 'Inter', -apple-system, 'Segoe UI', Arial, sans-serif;
+      font-size: 8.6pt;
+      line-height: 1.42;
+      color: #0f172a;
+      background: #f1f5f9;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+    .no-print {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 10px;
+    }
+    .no-print a { color: #0f284e; text-decoration: none; font-weight: 700; font-size: 8.8pt; }
+    .no-print button {
+      background: #0f284e;
+      color: #ffffff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 8.4pt;
+      cursor: pointer;
+    }
+    .ms-sheet {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 16px 18px;
+    }
+    .ms-header {
+      background: #0f284e;
+      color: #ffffff;
+      border-radius: 5px;
+      padding: 13px 16px;
+      margin-bottom: 10px;
+      border-bottom: 4px solid #991b1b;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .ms-kicker {
+      font-size: 7pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #e2e8f0;
+      margin-bottom: 3px;
+    }
+    .ms-header h1 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 13.8pt;
+      font-weight: 700;
+      line-height: 1.22;
+      margin: 0 0 4px 0;
+      color: #ffffff;
+    }
+    .ms-sub { font-size: 8pt; color: #f1f5f9; }
+    .ms-code-box {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 4px;
+      padding: 6px 10px;
+      text-align: right;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ms-code-val { font-size: 11.5pt; font-weight: 900; line-height: 1.15; }
+    .ms-code-meta { font-size: 7.4pt; color: #f1f5f9; margin-top: 2px; font-weight: 600; }
+    .ms-overview {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #0f284e;
+      border-radius: 4px;
+      padding: 7px 11px;
+      font-size: 7.7pt;
+      color: #334155;
+      margin-bottom: 12px;
+      line-height: 1.38;
+    }
+    .ms-section-bar {
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 8.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 6px 11px;
+      border-radius: 4px;
+      margin: 12px 0 9px 0;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .ms-section-break { margin-top: 14px; }
+    .ms-sources-panel {
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      border-radius: 4px;
+      padding: 8px 11px;
+      margin-bottom: 11px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-panel-kicker {
+      font-size: 7.1pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0f284e;
+      margin-bottom: 6px;
+    }
+    .ms-src-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 9px;
+      margin-bottom: 6px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-src-card:last-child { margin-bottom: 0; }
+    .ms-src-label { font-size: 7.6pt; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
+    .ms-src-prov { font-weight: 500; color: #475569; font-style: italic; }
+    .ms-src-img-wrap { margin: 4px 0; text-align: center; }
+    .ms-src-img-wrap img { max-width: 100%; max-height: 145px; object-fit: contain; border: 1px solid #cbd5e1; border-radius: 2px; }
+    .ms-src-text { font-family: 'Lora', Georgia, 'Times New Roman', serif; font-size: 7.8pt; line-height: 1.4; color: #1e293b; }
+    .ms-question {
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      background: #ffffff;
+    }
+    .ms-keep-together { break-inside: avoid; page-break-inside: avoid; }
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 2px solid #0f284e;
+      padding-bottom: 4px;
+      margin-bottom: 7px;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .q-header h2 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 10.6pt;
+      font-weight: 700;
+      color: #0f284e;
+      margin: 0;
+    }
+    .marks-badge {
+      background: #991b1b;
+      color: #ffffff;
+      font-size: 7pt;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .q-stem {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3.5px solid #0f284e;
+      padding: 6px 9px;
+      border-radius: 3px;
+      margin-bottom: 7px;
+      line-height: 1.38;
+      break-inside: avoid;
+      break-after: avoid;
+    }
+    .ms-stimulus {
+      font-size: 7.7pt;
+      color: #334155;
+      margin: 0 0 7px 0;
+      padding: 4px 8px;
+      background: #f8fafc;
+      border: 1px dashed #94a3b8;
+      border-radius: 3px;
+    }
+    .ms-followup-stems {
+      border: 1px solid #64748b;
+      border-radius: 3px;
+      overflow: hidden;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      font-weight: 700;
+      color: #1e293b;
+      break-inside: avoid;
+    }
+    .ms-followup-stems div { padding: 3.5px 8px; border-bottom: 1px solid #cbd5e1; background: #f8fafc; }
+    .ms-followup-stems div:last-child { border-bottom: none; }
+    .ms-rubric-table, .ms-spag-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 0 5px 0;
+      font-size: 7.4pt;
+      line-height: 1.32;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-rubric-table th, .ms-spag-table th {
+      background: #0f284e;
+      color: #ffffff;
+      text-align: left;
+      padding: 4px 6px;
+      font-size: 7.1pt;
+      font-weight: 700;
+      border: 1px solid #0f284e;
+    }
+    .ms-rubric-table td, .ms-spag-table td {
+      padding: 4px 6px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+    .ms-lvl { font-weight: 800; white-space: nowrap; color: #0f172a; }
+    .ms-mks { font-weight: 700; text-align: center; white-space: nowrap; color: #0f284e; }
+    .ms-ceiling-note {
+      font-size: 7pt;
+      color: #475569;
+      margin: 0 0 7px 0;
+      line-height: 1.32;
+      font-style: italic;
+    }
+    .ms-indicative {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 10px;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      line-height: 1.35;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-box-label {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0f284e;
+      margin-bottom: 3px;
+    }
+    .ms-indicative ul { margin: 0; padding-left: 15px; }
+    .ms-indicative li { margin-bottom: 2px; }
+    .ms-indicative li:last-child { margin-bottom: 0; }
+    .ms-wagoll {
+      background: #fffdfb;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #991b1b;
+      border-radius: 3px;
+      padding: 8px 11px;
+      margin-bottom: 4px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-wagoll-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 3px;
+      margin-bottom: 5px;
+      gap: 8px;
+    }
+    .ms-wagoll-badge {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #991b1b;
+    }
+    .ms-wagoll-wc { font-size: 6.8pt; font-weight: 700; color: #64748b; white-space: nowrap; }
+    .ms-wagoll-prose {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 8.3pt;
+      line-height: 1.44;
+      color: #1e293b;
+    }
+    .ms-wagoll-prose p { margin: 0 0 6px 0; }
+    .ms-wagoll-prose p:last-child { margin-bottom: 0; }
+    .ms-option-block {
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px dashed #94a3b8;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-option-block:first-of-type { margin-top: 6px; }
+    .ms-option-head {
+      font-size: 8.1pt;
+      color: #0f284e;
+      margin: 0 0 5px 0;
+      line-height: 1.32;
+    }
+    .ms-footer {
+      border-top: 1px solid #cbd5e1;
+      padding-top: 6px;
+      margin-top: 10px;
+      font-size: 6.9pt;
+      color: #475569;
+      text-align: center;
+      line-height: 1.35;
+    }
+    @media print {
+      body { padding: 0; max-width: none; background: #ffffff; }
+      .no-print { display: none !important; }
+      .ms-sheet { border: none; border-radius: 0; padding: 0; }
+      .ms-section-break { page-break-before: auto; break-before: auto; }
+    }
   </style>
 </head>
-<body>
-  <div class="no-print" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
-    <a href="/?unit=henry_viii_ministers&view=mock-exams" style="color: #991b1b; text-decoration: none; font-weight: bold;">&larr; Back to GCSE Mock Exams Hub</a>
-    <button class="print-btn" onclick="window.print()">Print Teacher Mark Scheme</button>
+<body data-department-name="The History Department">
+  <div class="no-print">
+    <a href="/?unit=henry_viii_ministers&amp;view=mock-exams">&larr; Back to Mock Exams Hub</a>
+    <button type="button" onclick="window.print()">Print / Save A4 PDF</button>
   </div>
 
-  <div class="banner" data-department-name="The History Department">
-    <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #fecaca; font-weight: 700;"><span class="school-brand-target">The History Department</span> &bull; The History Revision Hub Teacher Mark Scheme</div>
-    <h1 style="margin: 6px 0 0 0; font-size: 1.45rem;">Hub Predicted Radar Mock Paper 4: Henry VIII &amp; his Ministers, 1509–40</h1>
-    <div style="margin-top: 6px; font-size: 0.9rem; color: #fee2e2;">Pearson Edexcel GCSE Paper 2 Option B3 (1HI0/B3) &bull; 32 Marks Total (Zero SPaG) &bull; High-Yield Specification Targets: 1535 Visitations, Break with Rome, 1536 Defeat &amp; 1540 Fall</div>
-  </div>
+  <div class="ms-sheet">
+    <header class="ms-header">
+      <div>
+        <div class="ms-kicker"><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Pearson Edexcel GCSE (9–1) History (1HI0)</div>
+        <h1>Hub Predicted Radar Mock Paper 4: High-Yield Specification Targets: 1535 Visitations, Break with Rome, 1536 Defeat &amp; 1540 Fall — Teacher Mark Scheme</h1>
+        <div class="ms-sub">Henry VIII and his Ministers, 1509–40 &bull; Boundary: 1509–40</div>
+      </div>
+      <div class="ms-code-box">
+        <div class="ms-code-val">1HI0/B3</div>
+        <div class="ms-code-meta">32 Marks (0 SPaG)</div>
+        <div class="ms-code-meta">55 minutes</div>
+      </div>
+    </header>
 
-  <div class="q-card">
-    <div class="radar-tag">Key Topic 3.3: Cromwell’s Monastic Commissions of 1535</div>
-    <div class="q-title">1(a)/(b) Describe two features of Thomas Cromwell’s monastic visitation commissions in 1535. [4 Marks]</div>
-    <div class="clue-box"><strong>Target:</strong> AO1 (4 marks: 2 &times; 2 marks). Award 1 mark for identifying each valid feature and a 2nd mark for accurate supporting historical detail.</div>
-    <div class="model-box">
-      <strong>Feature 1 (2 / 2 Marks):</strong><br>One feature was the rapid whirlwind inspection carried out in autumn 1535 under Vicegerent Cromwell’s authority by aggressive royal lawyers Dr Richard Layton and Dr Thomas Legh, who galloped round dozens of monasteries in weeks asking leading questions to uncover scandal.<br><br>
-      <strong>Feature 2 (2 / 2 Marks):</strong><br>A second feature was compiling the biased dossier known as the Compendium Compertorum (‘Summary of Findings’), which alleged widespread sexual immorality, broken vows, and ‘superstitious’ fake relics (such as vials of the Virgin’s milk) to persuade MPs to pass the March 1536 Dissolution Act.
+    <div class="ms-overview">
+      <strong>Examiner Marking Principles:</strong> Apply positive best-fit marking strictly within the 1509–40 boundary. Zero SPaG marks on Paper 2 Booklet B3. Mark Q1(a) and Q1(b) independently (2m each). Full mark schemes for both Question 3 and Question 4 are included.
     </div>
-  </div>
 
-  <div class="q-card">
-    <div class="radar-tag">Key Topic 3.1: Reasons for Henry’s Campaign Against the Pope &amp; Break with Rome (1529–34)</div>
-    <div class="q-title">2 Explain why Henry VIII’s campaign against the Pope and the Catholic Church escalated into a permanent Break with Rome between 1529 and 1534. [12 Marks]</div>
-    <div class="clue-box"><strong>Target:</strong> AO1 (6 marks) &amp; AO2 (6 marks). Responses relying solely on the two stimulus bullets without own knowledge are capped at Level 2 (max 6/12 marks).</div>
-    <table class="level-table">
-      <tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr>
-      <tr><td>Level 4</td><td>10–12</td><td>Analytical explanation of causation consistently directed at the conceptual focus, deploying precise B3 detail and independent own knowledge across 3 coherent aspects.</td></tr>
-      <tr><td>Level 3</td><td>7–9</td><td>Clear causal explanation supported by accurate factual detail beyond the stimulus (capped at 8/12 without own knowledge).</td></tr>
-      <tr><td>Level 2</td><td>4–6</td><td>Some causal explanation or narrative description with implicit links (stimulus cap removed June 2024).</td></tr>
-      <tr><td>Level 1</td><td>1–3</td><td>Simple or generalised assertions of causation with limited factual support.</td></tr>
-    </table>
-    <div class="model-box">
-      <strong>Grade 9 Exemplar Model Answer (Level 4 — 12 / 12 Marks):</strong><br>
-      First, the dynastic urgency of securing an annulment and legitimate male heir—sharpened when Anne Boleyn became pregnant in late 1532—turned diplomatic pressure into irreversible statutory severance. Initially between 1529 and early 1532 (such as capping probate fees and passing the conditional Restraint of Annates), Henry hoped financial blackmail might bully Habsburg-trapped Pope Clement VII into yielding; once Anne married Henry secretly in January 1533 while carrying a child, waiting on Rome became impossible, forcing March 1533’s Appeals Act and 1534’s Succession and Supremacy Acts.<br><br>Second, new intellectual arguments for imperial kingship and tempting clerical wealth convinced Henry that governing the English Church belonged rightfully—and profitably—to the Crown. Presented with Cranmer and Foxe’s 1530 Collectanea Satis Copiosa, Henry embraced the claim that English kings answered to God alone as emperors inside their realm, while fining the clergy £118,840 in 1531 and redirecting £40,000 a year in First Fruits and Tenths (1534) enriched a cash-hungry monarchy.<br><br>Finally, beyond the prompts, Thomas Cromwell’s parliamentary skill harnessed existing lay anticlericalism in the House of Commons to turn royal grievances into binding statute law. London lawyers and MPs—long resentful of high burial fees, pluralism, and clerical court abuses remembered from Richard Hunne’s 1514 prison death—eagerly backed the 1532 Supplication Against the Ordinaries and 1534 Supremacy statutes.
-    </div>
-  </div>
+    <section class="ms-section">
+    <div class="ms-section-bar">Paper 2 British Depth Study: Henry VIII and his Ministers, 1509–40 (32 Marks)</div>
+    
+    <article class="ms-question ms-keep-together" data-q-id="1a" data-rubric-key="edexcel_1hi0.p2b_q1_feature_2m">
+      <div class="q-header">
+        <h2>Question 1(a) — Key Feature</h2>
+        <span class="marks-badge">2 Marks &bull; AO1: 2 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Describe one feature of Thomas Cromwell’s monastic visitation commissions in 1535.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Key Feature (Depth Study) Marking Grid">
+        <thead><tr><th style="width:14%;">Mark</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-mks">0</td><td>No rewardable material.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-mks">1</td><td>Identifies one valid feature relevant to the question prompt, without supporting detail.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-mks">2</td><td>Identifies one valid feature and adds accurate, specific supporting detail that directly supplements it.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Award 1 mark for identifying a valid feature plus 1 mark for accurate supplementary detail strictly inside the depth-study date boundary. Mark (a) and (b) independently.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Commissioners surveyed English monastic wealth in the Valor Ecclesiasticus, valuing lands above £160,000 yearly.</li>
+            <li>Inspectors toured houses recording corruption, broken vows, lax discipline, and fake religious relics.</li>
+            <li>Fast rushed visits deliberately gathered hostile evidence justifying Parliament’s dissolution bills.</li>
+            <li>Findings formed the Comperta reports presented straight to MPs passing the 1536 Suppression Act.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_feature_2" data-marks="2" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 2/2 Marks</span>
+            <span class="ms-wagoll-wc">33 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One feature was inspecting monasteries to catalogue both wealth and alleged misconduct. Cromwell’s visitors compiled the Valor Ecclesiasticus and rushed reports exposing broken vows, handing Henry VIII evidence supporting the 1536 dissolution bill.</p>
+          </div>
+        </div>
+    </article>
 
-  <div class="q-card">
-    <div class="radar-tag">Key Topic 3.4: Failure of the Pilgrimage of Grace (1536–37) &bull; Question 3 [16 Marks — Zero SPaG]</div>
-    <div class="q-title">Question 3 ‘Robert Aske’s trust in King Henry VIII’s promises was the main reason why the Pilgrimage of Grace failed in 1536–37.’ How far do you agree? Explain your answer. [16 Marks]</div>
-    <div class="clue-box"><strong>Target:</strong> AO1 (6 marks) &amp; AO2 (10 marks). Note: Paper 2 Booklet B carries <strong>0 SPaG marks</strong>. Responses without own knowledge beyond the stimulus bullets cannot progress above Level 2 (max 8/16 marks).</div>
-    <table class="level-table">
-      <tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr>
-      <tr><td>Level 4</td><td>13–16</td><td>Sustained evaluative judgement applying explicit criteria throughout to weigh the stated factor against counter-factors, supported by precise wide-ranging B3 knowledge.</td></tr>
-      <tr><td>Level 3</td><td>9–12</td><td>Balanced explanation analysing both sides with accurate own knowledge and an overall judgement.</td></tr>
-      <tr><td>Level 2</td><td>5–8</td><td>Some analytical explanation with implicit evaluation (no Level 2 stimulus cap under 2024+ mark schemes; 11/16 Level 3 ceiling applies if &lt;3 aspects).</td></tr>
-      <tr><td>Level 1</td><td>1–4</td><td>Simple or generalised assertions with little supporting detail.</td></tr>
-    </table>
-    <div class="model-box">
-      <strong>Grade 9 Exemplar Model Answer (Level 4 — 16 / 16 Marks):</strong><br>
-      Chief Captain Robert Aske’s sincere conservative faith in his anointed King’s honour fatally surrendered the Pilgrims’ overwhelming four-to-one military advantage in December 1536, yet that mistake only proved lethal alongside the Duke of Norfolk’s ruthless duplicity, Sir Francis Bigod’s January 1537 rising, and southern England’s loyalty to the Crown.<br><br>Unquestionably, Aske’s political naivety threw away a position of near-certain military victory. By late October 1536 Aske commanded 30,000–40,000 disciplined northern men holding York and Pontefract Castle against barely 8,000 royal levies at Doncaster Bridge. Because Aske’s Pilgrim Oath swore loyalty to Henry’s person and blamed only ‘evil councillors’ like Cromwell, he refused to march south when London lay exposed, accepted Norfolk’s 6 December Doncaster verbal pledges (pardon, York Parliament, abbey pause), tore off his Five Wounds badge to disband the host, and let Henry flatter him at Whitehall over Christmas.<br><br>Equally essential, however, was the Duke of Norfolk’s ice-cold stalling diplomacy followed by Sir Francis Bigod’s premature January 1537 rising. Acting on Henry’s secret orders to promise anything necessary until winter dispersed the rebels, Norfolk outmanoeuvred Aske without losing a soldier—and when suspicious knight Sir Francis Bigod raised 1,000 men against Hull and Scarborough in January 1537, Bigod handed Henry the exact legal pretext needed to tear up the Doncaster pardon.<br><br>Furthermore, from my own knowledge, strategic fragmentation between Lincolnshire and Yorkshire and total lack of southern noble support doomed northern resistance once disarmed. Lincolnshire’s 10,000 rebels collapsed by 18 October before Yorkshire marched, while loyal southern peers gave Henry reinforcements so Norfolk could return under martial law in spring 1537 to hang ~178 rebels including Darcy and Aske. Overall, Norfolk’s trap and Bigod’s rising delivered the final blow, yet Aske’s trust in Henry was the main reason because once 30,000 armed Pilgrims walked home in December, the rebellion’s sole lever of power vanished forever.
-    </div>
-  </div>
+    <article class="ms-question ms-keep-together" data-q-id="1b" data-rubric-key="edexcel_1hi0.p2b_q1_feature_2m">
+      <div class="q-header">
+        <h2>Question 1(b) — Key Feature</h2>
+        <span class="marks-badge">2 Marks &bull; AO1: 2 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Describe one feature of the Act of Succession (1534).</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Key Feature (Depth Study) Marking Grid">
+        <thead><tr><th style="width:14%;">Mark</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-mks">0</td><td>No rewardable material.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-mks">1</td><td>Identifies one valid feature relevant to the question prompt, without supporting detail.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-mks">2</td><td>Identifies one valid feature and adds accurate, specific supporting detail that directly supplements it.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Award 1 mark for identifying a valid feature plus 1 mark for accurate supplementary detail strictly inside the depth-study date boundary. Mark (a) and (b) independently.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Declared Henry VIII’s marriage to Catherine of Aragon invalid and Princess Mary illegitimate.</li>
+            <li>Recognised children born to Queen Anne Boleyn, including Elizabeth, as lawful royal heirs.</li>
+            <li>Required subjects to swear an oath accepting the Act and rejecting papal authority.</li>
+            <li>Refusing the oath risked imprisonment for treason, leading directly to Thomas More’s execution.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_feature_2" data-marks="2" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 2/2 Marks</span>
+            <span class="ms-wagoll-wc">33 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One feature was disinheriting Princess Mary in favour of Anne Boleyn’s children as royal heirs. Passed in 1534, the Act also forced leading subjects to swear an oath risking treason if they refused.</p>
+          </div>
+        </div>
+    </article>
 
-  <div class="q-card">
-    <div class="radar-tag">Key Topic 2.4: Fall of Thomas Cromwell (1540) &bull; Question 4 [16 Marks — Zero SPaG]</div>
-    <div class="q-title">Question 4 ‘The Duke of Norfolk and conservative court faction were more important than the Cleves marriage in causing Thomas Cromwell’s fall in 1540.’ How far do you agree? Explain your answer. [16 Marks]</div>
-    <div class="clue-box"><strong>Target:</strong> AO1 (6 marks) &amp; AO2 (10 marks). Mark using the identical 16-mark Level 1–4 tariff above (0 SPaG marks).</div>
-    <div class="model-box">
-      <strong>Grade 9 Exemplar Model Answer (Level 4 — 16 / 16 Marks):</strong><br>
-      The Duke of Norfolk, Bishop Stephen Gardiner, and conservative religious rivals engineered the lethal heresy trap and June 1540 arrest that sent Thomas Cromwell to the block, yet the humiliating collapse of the Anne of Cleves marriage was ultimately more important because Norfolk’s faction had failed to touch Cromwell until Rochester shattered Henry VIII’s trust in his Chief Minister.<br><br>Powerful evidence highlights the ruthless skill of Norfolk and court conservatives in spring–summer 1540. Having already pushed through the Catholic June 1539 Act of Six Articles, Norfolk and Gardiner hated ‘low-born’ evangelical Vicegerent Cromwell. Replaying his exact 1529 Anne Boleyn tactic, Norfolk and Gardiner hosted conservative court suppers at Winchester Palace to turn Henry against Cromwell, fed the orthodox King dossiers accusing Cromwell of shielding Sacramentarian heretics in English Calais, tore the St George medal from Cromwell’s neck on 10 June, and used an Act of Attainder to deny him a trial.<br><br>Crucially, however, conservative plotting had got nowhere while Cromwell still solved Henry’s problems—proven when Henry created Cromwell Earl of Essex as late as April 1540! What stripped away Cromwell’s royal shield was the personal and diplomatic fiasco of Anne of Cleves.<br><br>Having promoted the October 1539 Cleves alliance via Holbein’s portrait after the 1538 Truce of Nice, Cromwell bore direct blame when disguised Henry humiliated himself before startled Anne at Rochester on 1 January 1540 (‘I like her not!’). Forced into an unconsummated wedding on 6 January—only for Charles V and Francis I to quarrel again by spring, making the hated German alliance diplomatically useless—furious Henry wanted out of the Cleves union and suspected Cromwell of dragging his feet. Tellingly, Henry kept Cromwell alive in the Tower solely to write Cleves annulment testimony (9 July) and regretted killing his ‘most faithful servant’ within months! Overall, Norfolk supplied the fatal heresy dagger, but the Cleves marriage unlocked the door by destroying Henry’s confidence in Cromwell first.
-    </div>
-  </div>
+    <article class="ms-question" data-q-id="2" data-rubric-key="edexcel_1hi0.p2b_q2_explain_12m">
+      <div class="q-header">
+        <h2>Question 2 — Explain Why</h2>
+        <span class="marks-badge">12 Marks &bull; AO1: 6 marks • AO2: 6 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Explain why Henry VIII’s campaign against the Pope and the Catholic Church escalated into a permanent Break with Rome between 1529 and 1534.</div>
+      <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> the need for an annulment and legitimate male heir &bull; imperial kingship ideas and Church wealth <em>(plus information of your own)</em></div>
+      
+      <table class="ms-rubric-table" aria-label="Explain Why (Depth Study) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–3</td><td>Simple or generalised comment on causation; limited, unspecific historical knowledge.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">4–6</td><td>Identifies and describes reasons using accurate detail, but analytical links to the question focus remain implicit.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">7–9</td><td>Explains causes clearly with accurate, relevant knowledge. Note: fewer than three aspects of content caps responses at 8/12.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">10–12</td><td>Analytical explanation with a consistent line of reasoning across at least three distinct aspects, supported by precise, wide-ranging knowledge.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Three-aspect ceiling: fewer than three distinct aspects caps responses at Level 3 (max 8/12). Use three PEEL paragraphs covering both stimulus prompts plus one own-knowledge factor.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Between 1529 and 1532 Henry tried pressure like probate-fee caps and conditional Annates threats.</li>
+            <li>Anne Boleyn’s late 1532 pregnancy made waiting on Rome impossible, forcing 1533–34 statutes.</li>
+            <li>The 1530 Collectanea Satis Copiosa taught Henry English kings ruled like emperors under God alone.</li>
+            <li>Clergy paid £118,840 in 1531 while 1534 First Fruits shifted £40,000 yearly to the Crown.</li>
+            <li>Thomas Cromwell tapped lay anticlerical anger inside the House of Commons left after Richard Hunne.</li>
+            <li>Acts of Appeals, Succession, and Supremacy severed papal power over England permanently by 1534.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_12m_explain" data-marks="12" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 12/12 Marks</span>
+            <span class="ms-wagoll-wc">270 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One reason Henry’s campaign turned into a permanent Break with Rome was the urgent need for an annulment and legitimate male heir. Between 1529 and early 1532, Henry hoped gradual threats such as cutting probate fees and holding back annates payments would scare Pope Clement VII into yielding. However, once Anne Boleyn fell pregnant late in 1532 and married Henry secretly in January 1533, delay risked a bastardised heir. That tight clock pushed Henry straight toward permanent statutes including the 1533 Appeals Act and the 1534 Succession and Supremacy Acts. Therefore, dynastic urgency turned pressure into separation.</p>
+            <p>A second reason was exciting new ideas of imperial kingship alongside tempting Church wealth. Presented in 1530 with the Collectanea Satis Copiosa compiled by Cranmer and Foxe, Henry accepted historic claims that English kings answered solely to God inside their own realm. At the same time, cash rewards strengthened his resolve: in 1531 he fined English clergy 118,840 pounds for backing Wolsey, and the 1534 First Fruits and Tenths Act shifted roughly forty thousand pounds each year directly from Rome to the Crown. Consequently, power and money pulled Henry further from the Pope.</p>
+            <p>A third reason was Thomas Cromwell harnessing genuine anticlerical anger inside the House of Commons. London lawyers and gentry MPs had long disliked greedy church court fees, pluralism, and clerical privilege remembered since Richard Hunne’s suspicious prison death in 1514. Cromwell guided that frustration through the 1532 Supplication Against the Ordinaries and later Reformation statutes, binding King and Parliament together. As a result, royal urgency, imperial ideas, Church riches, and Commons resentment made the Break with Rome permanent by 1534.</p>
+          </div>
+        </div>
+    </article>
 
-  <footer style="margin-top: 18px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 0.76rem; color: #64748b; text-align: center;">
-    Edexcel &amp; Pearson Edexcel are registered trademarks of Pearson Education Ltd. Independent publication authored by The History Revision Hub; not endorsed by Pearson.
-  </footer>
+    <article class="ms-question" data-q-id="3" data-rubric-key="edexcel_1hi0.p2b_q34_agree_16m">
+      <div class="q-header">
+        <h2>Question 3 (EITHER) — Evaluative Essay (0 SPaG)</h2>
+        <span class="marks-badge">16 Marks &bull; AO1: 6 marks • AO2: 10 marks • 0 SPaG</span>
+      </div>
+      <div class="q-stem">‘Robert Aske’s trust in King Henry VIII’s promises was the main reason why the Pilgrimage of Grace failed in 1536–37.’ How far do you agree? Explain your answer.</div>
+      <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> Robert Aske’s leadership and the Doncaster truce (December 1536) &bull; the role of the Duke of Norfolk and Bigod’s rising (January 1537) <em>(plus information of your own)</em></div>
+      
+      <table class="ms-rubric-table" aria-label="Evaluative Judgement Essay (0 SPaG) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–4</td><td>Simple or generalised answer with limited knowledge and little attempt to weigh arguments or reach a judgement.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">5–8</td><td>Describes relevant developments using accurate knowledge; judgement is simple or unsubstantiated.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">9–12</td><td>Explains arguments on both sides with accurate knowledge and a reasoned judgement. Note: fewer than three distinct aspects caps responses at 11/16.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">13–16</td><td>Sustained analytical evaluation weighing at least three distinct aspects and counter-arguments using clear criteria and precise knowledge to reach a justified verdict.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Zero SPaG marks on Paper 2 Booklet B. Fewer than three distinct aspects caps responses at Level 3 (max 11/16). Answer EITHER Question 3 OR Question 4.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Aske commanded 30,000–40,000 disciplined rebels against roughly 8,000 royal troops at Doncaster.</li>
+            <li>Believing only evil councillors misled Henry, Aske accepted the 6 December Doncaster verbal truce.</li>
+            <li>Disbanding his army and travelling south for Christmas threw away the rebels’ military leverage.</li>
+            <li>Duke of Norfolk stalled on Henry’s orders, promising pardons and a York Parliament until winter passed.</li>
+            <li>Sir Francis Bigod’s rash January 1537 rising gave Henry the legal excuse to break the truce.</li>
+            <li>Lincolnshire collapsed early in October and loyal southern peers helped hang roughly 178 rebels.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_16m_agree" data-marks="16" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 16/16 Marks</span>
+            <span class="ms-wagoll-wc">331 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>I largely agree that Robert Aske’s trust in King Henry VIII’s promises was the main reason the Pilgrimage of Grace failed. The Duke of Norfolk’s trickery and Sir Francis Bigod’s rising delivered the final blows in 1537, yet none of that could have succeeded if Aske had not disbanded his far stronger army first.</p>
+            <p>On the one hand, Aske’s naive faith in royal honour surrendered overwhelming military strength without fighting. By late October 1536 he led roughly thirty to forty thousand disciplined northern men holding York and Pontefract Castle against barely eight thousand royal troops at Doncaster Bridge. Because his Pilgrim Oath swore loyalty to Henry himself and blamed evil councillors like Cromwell, Aske refused to march on weakly defended London. On 6 December 1536 he accepted Norfolk’s verbal promises of a pardon, a northern Parliament, and a pause in abbey closures, tore off his Five Wounds badge, sent men home, and spent Christmas flattered at Henry’s court.</p>
+            <p>On the other hand, Norfolk’s ruthless stalling tactics and Bigod’s rash January 1537 rising actively destroyed the truce. Acting on Henry’s secret letters to promise anything needed until snow scattered the rebels, Norfolk bought crucial weeks without shedding royal blood. When suspicious knight Sir Francis Bigod led roughly one thousand men against Hull and Scarborough in January 1537, Henry seized the exact excuse he wanted to declare the December pardon broken forever.</p>
+            <p>Furthermore, poor unity between regions and firm southern loyalty isolated the north fatally. Lincolnshire’s ten thousand protesters had already surrendered back on 18 October before Yorkshire marched properly, while loyal southern nobles supplied troops and funds so Norfolk could return under martial law in spring 1537, executing roughly 178 rebels including Lord Darcy and Robert Aske himself.</p>
+            <p>Overall, judging by what cost the rebels their sole real power over the King, Aske’s misplaced trust mattered most. Norfolk laid a clever trap and Bigod stepped right into it, yet once thirty thousand armed Pilgrims walked home in December, failure became almost certain.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="4" data-rubric-key="edexcel_1hi0.p2b_q34_agree_16m">
+      <div class="q-header">
+        <h2>Question 4 (OR) — Evaluative Essay (0 SPaG)</h2>
+        <span class="marks-badge">16 Marks &bull; AO1: 6 marks • AO2: 10 marks • 0 SPaG</span>
+      </div>
+      <div class="q-stem">‘The Duke of Norfolk and conservative court faction were more important than the Cleves marriage in causing Thomas Cromwell’s fall in 1540.’ How far do you agree? Explain your answer.</div>
+      <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> the Duke of Norfolk, Bishop Gardiner, and heresy charges &bull; Henry VIII’s reaction to Anne of Cleves (1540) <em>(plus information of your own)</em></div>
+      
+      <table class="ms-rubric-table" aria-label="Evaluative Judgement Essay (0 SPaG) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–4</td><td>Simple or generalised answer with limited knowledge and little attempt to weigh arguments or reach a judgement.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">5–8</td><td>Describes relevant developments using accurate knowledge; judgement is simple or unsubstantiated.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">9–12</td><td>Explains arguments on both sides with accurate knowledge and a reasoned judgement. Note: fewer than three distinct aspects caps responses at 11/16.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">13–16</td><td>Sustained analytical evaluation weighing at least three distinct aspects and counter-arguments using clear criteria and precise knowledge to reach a justified verdict.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Zero SPaG marks on Paper 2 Booklet B. Fewer than three distinct aspects caps responses at Level 3 (max 11/16). Answer EITHER Question 3 OR Question 4.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>After the 1539 Six Articles, Norfolk and Gardiner plotted to remove low-born evangelical Cromwell.</li>
+            <li>Conservative suppers at Winchester Palace and heresy claims over Calais turned Henry suspicious.</li>
+            <li>Cromwell was arrested on 10 June 1540 and condemned without trial via an Act of Attainder.</li>
+            <li>Yet Henry still created Cromwell Earl of Essex in April 1540 while the Cleves plan appeared useful.</li>
+            <li>Henry disliked Anne of Cleves at Rochester on 1 January 1540, souring trust in Cromwell’s advice.</li>
+            <li>Spring quarrels between Charles V and Francis I made the unwanted Cleves alliance pointless by June.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_16m_agree" data-marks="16" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 16/16 Marks</span>
+            <span class="ms-wagoll-wc">339 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>I disagree that the Duke of Norfolk and conservative court faction were more important than the Cleves marriage in causing Thomas Cromwell’s fall in 1540. Norfolk and Bishop Gardiner supplied the lethal heresy charges and arrest, yet they only broke through once Anne of Cleves shattered Henry VIII’s trust in his minister.</p>
+            <p>On the one hand, Norfolk and conservative rivals played a ruthless, skillful game during spring and summer 1540. Energised by the Catholic June 1539 Act of Six Articles, Norfolk and Bishop Stephen Gardiner hated Cromwell’s evangelical faith and humble background. Copying tactics used to topple Wolsey and Anne Boleyn, they arranged court suppers at Winchester Palace introducing Henry to young Catherine Howard and fed the orthodox King claims that Cromwell shielded Sacramentarian heretics inside English Calais. On 10 June 1540 Norfolk ripped the St George medal from Cromwell’s neck, and an Act of Attainder condemned him without trial.</p>
+            <p>On the other hand, conservative plotting achieved little while Cromwell stayed useful to the King. Proof lies in Henry making Cromwell Earl of Essex as late as 18 April 1540, showing royal confidence had not vanished altogether yet. What steadily cracked Cromwell’s shield was his disastrous handling of the Anne of Cleves match.</p>
+            <p>After the 1538 Truce of Nice raised Catholic invasion fears, Cromwell urged a German Protestant alliance using Hans Holbein’s flattering portrait of Anne. When disguised Henry visited Anne at Rochester on 1 January 1540, disappointment turned quickly into anger. Forced through an unconsummated wedding on 6 January, Henry grew furious once Charles V and Francis I began quarrelling again that spring, turning the hated German tie diplomatically pointless. Tellingly, Henry kept Cromwell alive in the Tower solely to write testimony for the 9 July Cleves annulment before executing him on 28 July.</p>
+            <p>Overall, judging by what first stripped away Henry’s royal protection, the Cleves marriage mattered more than Norfolk’s faction alone. Conservative enemies supplied the deadly weapon of heresy charges, yet the Cleves fiasco handed them their chance by turning Henry bitterly against his chief minister.</p>
+          </div>
+        </div>
+    </article>
+  </section>
+
+    <footer class="ms-footer">
+      HistoryStep • Independent Practice Resource (aligned to Pearson Edexcel GCSE History 1HI0) • Not affiliated with or endorsed by Pearson Education Ltd.
+    </footer>
+  </div>
 </body>
 </html>

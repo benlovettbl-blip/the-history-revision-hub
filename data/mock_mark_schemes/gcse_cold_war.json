@@ -1,0 +1,509 @@
+{
+  "unit_id": "gcse_cold_war",
+  "board": "edexcel_1hi0",
+  "option_code": "1HI0/P4",
+  "unit_title": "Superpower Relations and the Cold War, 1941–91",
+  "spec_boundary": "1941–91",
+  "mocks": [
+    {
+      "id": "gcse_cold_war_mock_a",
+      "wave": "1b",
+      "title": "Hub Summative Mock Paper A: Truman Doctrine, Berlin Crisis & Cuban Missile Crisis",
+      "paper_html": "public/units/gcse_cold_war/gcse_cold_war_mock_a.html",
+      "ms_html": "public/units/gcse_cold_war/gcse_cold_war_mock_a_mark_scheme.html",
+      "pdf_path": "public/pdfs/mocks/gcse_cold_war/gcse_cold_war_mock_a_mark_scheme.pdf",
+      "total_marks": 32,
+      "spag_marks": 0,
+      "time_label": "55 minutes",
+      "marking_overview": "Apply positive best-fit marking within the 1941–91 boundary. Zero SPaG marks on Paper 2 Period Study. Mark Q1(a) and Q1(b) independently (4m each). For Q3, candidates answer TWO of the three options (16m total); full mark schemes are provided for all three options.",
+      "sections": [
+        {
+          "heading": "Paper 2 Period Study: Superpower Relations and the Cold War, 1941–91 (32 Marks)",
+          "questions": [
+            {
+              "q_id": "1a",
+              "q_label": "Question 1(a) — Consequence",
+              "rubric_key": "edexcel_1hi0.p2p_q1_consequence_4m",
+              "stem": "Explain one consequence of the Truman Doctrine (1947).",
+              "indicative_content": [
+                "Ended American peacetime isolationism by committing the USA to active global containment of communism.",
+                "Pledged $400 million in US economic and military aid to support Greece and Turkey against communist pressure.",
+                "Paved the way directly for the 1948 Marshall Plan and the 1949 creation of NATO.",
+                "Convinced Stalin the USA wanted to encircle Soviet influence, prompting Cominform later in 1947."
+              ],
+              "wagoll_paragraphs": [
+                "One consequence of the March 1947 Truman Doctrine was that the United States abandoned peacetime isolationism and committed itself to containing communism worldwide. Pledging four hundred million dollars in aid to Greece and Turkey marked open rivalry with Moscow. Consequently, Washington moved swiftly toward the 1948 Marshall Plan and NATO, while Stalin responded by tightening Eastern European control through Cominform."
+              ]
+            },
+            {
+              "q_id": "1b",
+              "q_label": "Question 1(b) — Consequence",
+              "rubric_key": "edexcel_1hi0.p2p_q1_consequence_4m",
+              "stem": "Explain one consequence of the construction of the Berlin Wall (1961).",
+              "indicative_content": [
+                "Halted the massive refugee drain of over 2.7 million skilled East Germans fleeing westward between 1949 and 1961.",
+                "Stabilised Walter Ulbricht’s East German regime and eased Khrushchev’s urgent pressure over West Berlin.",
+                "Reduced immediate danger of superpower war by fixing the border physically across divided Berlin.",
+                "Handed Western powers a lasting propaganda symbol showing communism had to fence in its own people."
+              ],
+              "wagoll_paragraphs": [
+                "One consequence of building the Berlin Wall in August 1961 was halting the huge loss of skilled workers leaving East Germany. Since 1949, over 2.7 million East Germans had crossed openly through West Berlin, weakening Walter Ulbricht’s economy. Sealing the border stabilised communist control and eased immediate war tension, though it gave Western leaders a powerful propaganda symbol dividing Europe visibly."
+              ]
+            },
+            {
+              "q_id": "2",
+              "q_label": "Question 2 — Analytical Narrative Account",
+              "rubric_key": "edexcel_1hi0.p2p_q2_narrative_8m",
+              "stem": "Write a narrative account analysing the key events of the Berlin Crisis, 1948–49.",
+              "stimulus_bullets": [
+                "The introduction of the Deutschmark in West Berlin",
+                "The Berlin Airlift"
+              ],
+              "indicative_content": [
+                "Early 1948: USA, Britain, and France combine zones into Trizonia and introduce the Deutschmark in June 1948.",
+                "Stalin fears a stronger, reunited West Germany and opposes the new currency inside West Berlin.",
+                "24 June 1948: Soviet forces blockade all road, rail, and canal links into West Berlin.",
+                "President Truman refuses to break through by force and launches the Berlin Airlift alongside Britain.",
+                "Over 277,000 flights deliver more than 2.3 million tons of food, coal, and medicine across eleven months.",
+                "12 May 1949: Stalin lifts the blockade; West and East Germany separate formally while NATO forms in April 1949."
+              ],
+              "wagoll_paragraphs": [
+                "Tension escalated rapidly in early 1948 when the United States, Britain, and France merged their occupation zones into Trizonia and introduced a stable new currency, the Deutschmark, across western zones and West Berlin in June 1948. Joseph Stalin viewed this currency reform as a direct threat to Soviet security and a breach of four-power control, fearing a prosperous, reunited West Germany aligned closely against Moscow.",
+                "Consequently, on 24 June 1948 Stalin cut every road, rail, and canal link into West Berlin, hoping food and fuel shortages would force the Western Allies to abandon the city. Rather than driving armoured convoys down blocked highways and risking a third world war, President Truman and British leaders launched the Berlin Airlift. Over eleven months, Allied pilots flew more than two hundred and seventy-seven thousand sorties down narrow air corridors, delivering over 2.3 million tons of coal, medicine, and food to keep two and a half million citizens alive.",
+                "As a result, the blockade became a major propaganda triumph for Western determination and forced Stalin to admit defeat on 12 May 1949 by reopening land routes. Crucially, the crisis accelerated the permanent partition of Europe. Western allies founded NATO in April 1949 and created the Federal Republic of Germany in May, prompting Stalin to establish the German Democratic Republic later that year and lock both blocs into armed rivalry."
+              ]
+            },
+            {
+              "q_id": "3",
+              "q_label": "Question 3 — Importance (Answer Two of Three Options)",
+              "rubric_key": "edexcel_1hi0.p2p_q3_importance_8m",
+              "stem": "Explain two of the following:",
+              "options": [
+                {
+                  "option_label": "Option A",
+                  "stem": "The importance of the Cuban Missile Crisis (1962) for relations between the superpowers.",
+                  "indicative_content": [
+                    "Brought the USA and USSR closer to nuclear war than at any previous point in the Cold War.",
+                    "Showed slow telegram messages created dangerous risks of accidental escalation during crises.",
+                    "Led directly to the June 1963 Moscow–Washington Hotline for rapid leader-to-leader communication.",
+                    "Encouraged the August 1963 Partial Test Ban Treaty halting atmospheric, underwater, and space nuclear tests.",
+                    "Marked the start of cautious crisis management, though both sides kept expanding missile arsenals."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, the Cuban Missile Crisis of October 1962 was vital for superpower relations because coming dangerously close to nuclear war forced Washington and Moscow to build safer crisis communication. During the thirteen-day standoff, delays in formal diplomatic telegrams and the shooting down of an American U-2 spy plane risked catastrophic miscalculation. Consequently, President Kennedy and Premier Khrushchev installed the direct Moscow–Washington Hotline in June 1963, giving Kremlin and White House leaders instant teletype contact so future disputes could be managed quickly before spinning out of control into accidental nuclear conflict.",
+                    "Second, the shock of Cuba created the first real step toward formal arms control agreements between rival nuclear powers. Determined to lower rising tension and limit radioactive fallout risks after seeing how fragile deterrence had become, the United States, Britain, and the Soviet Union signed the Partial Test Ban Treaty in August 1963. Banning nuclear tests in the atmosphere, underwater, and outer space eased immediate Cold War fears and paved the way for later non-proliferation talks. Although nuclear rivalry continued heavily underneath, the crisis transformed relations by proving both superpowers valued mutual survival above total victory."
+                  ]
+                },
+                {
+                  "option_label": "Option B",
+                  "stem": "The importance of the Helsinki Accords (1975) for international security.",
+                  "indicative_content": [
+                    "Signed in August 1975 by 35 nations including the USA, USSR, and European states at détente’s peak.",
+                    "Basket 1 accepted post-1945 European borders as fixed, easing territorial conflict fears in Central Europe.",
+                    "Recognised East Germany and Western ties across divided Europe while expanding trade under Basket 2.",
+                    "Basket 3 committed signatories to respect basic human rights, speech, and cross-border movement.",
+                    "Dissident groups such as Charter 77 used Basket 3 to challenge communist governments peacefully."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, the Helsinki Accords of August 1975 mattered greatly for international security because thirty-five nations formally stabilised Europe’s disputed post-war frontiers. Under Basket 1, the United States, Soviet Union, and European states accepted existing borders as unchangeable by force, reassuring Moscow that Western powers acknowledged the division of Germany and Eastern Europe after decades of diplomatic tension. Alongside Basket 2 pledges promoting trade, travel, and scientific contact, formal border acceptance sharply reduced the danger of sudden armed clashes breaking out over Central European territory during the height of détente.",
+                    "Second, Helsinki reshaped long-term security inside Europe by tying international stability directly to human rights commitments under Basket 3. Signatories promised to protect freedom of thought, religion, movement, and information across both blocs. Although Soviet leaders treated these promises as harmless paperwork, Western states and Eastern European activists—such as Czechoslovakia’s Charter 77 and Moscow watch groups—used the Accords publicly to hold communist regimes to signed international standards. Consequently, Helsinki both calmed border tensions in the 1970s and steadily weakened authoritarian governments from inside through sustained peaceful civic pressure across the bloc, proving human rights had become central to European security."
+                  ]
+                },
+                {
+                  "option_label": "Option C",
+                  "stem": "The importance of the Soviet invasion of Afghanistan (1979) for détente.",
+                  "indicative_content": [
+                    "December 1979 Soviet entry into Afghanistan destroyed the superpower trust built during the 1970s.",
+                    "President Carter issued the January 1980 Carter Doctrine promising force to defend the Persian Gulf.",
+                    "Carter withdrew SALT 2 from Senate ratification, cut grain and tech sales, and led the 1980 Moscow Olympic boycott.",
+                    "CIA Operation Cyclone armed Afghan mujahideen fighters, turning Afghanistan into a costly proxy war.",
+                    "Accelerated Ronald Reagan’s 1980 election victory and launched confrontational Second Cold War rearmament."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, the Soviet invasion of Afghanistan in December 1979 destroyed détente because it shattered American confidence in peaceful superpower cooperation. Seeing Soviet tanks cross into a non-aligned neighbour near vital Persian Gulf oil routes convinced President Jimmy Carter that Moscow aimed at aggressive expansion rather than stable parity. Carter immediately responded with the January 1980 Carter Doctrine pledging military defence of the Gulf, withdrew the SALT 2 arms treaty from Senate approval, halted grain and technology exports, and organised a sixty-five-nation boycott of the 1980 Moscow Olympics.",
+                    "Second, the invasion replaced diplomacy with active proxy warfare and confrontational politics that started the Second Cold War. Through Operation Cyclone, the CIA supplied advanced weapons and funding to Afghan mujahideen rebels fighting Soviet troops across rugged mountain valleys, dragging Moscow into a draining decade-long conflict that drained troops and morale. Meanwhile, collapsing trust weakened supporters of compromise inside Washington and helped propel Ronald Reagan to the presidency in November 1980. Therefore, Afghanistan decisively ended 1970s détente and pushed both superpowers straight back into heavy arms racing, stalled treaties, and hostile public rhetoric for the next five years."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gcse_cold_war_mock_b",
+      "wave": "1b",
+      "title": "Predicted Mock Paper B: Crises & Flashpoints (Eastern Europe, Cuba & SDI)",
+      "paper_html": "public/units/gcse_cold_war/gcse_cold_war_mock_b.html",
+      "ms_html": "public/units/gcse_cold_war/gcse_cold_war_mock_b_mark_scheme.html",
+      "pdf_path": "public/pdfs/mocks/gcse_cold_war/gcse_cold_war_mock_b_mark_scheme.pdf",
+      "total_marks": 32,
+      "spag_marks": 0,
+      "time_label": "55 minutes",
+      "marking_overview": "Apply positive best-fit marking within the 1941–91 boundary. Zero SPaG marks on Paper 2 Period Study. Mark Q1(a) and Q1(b) independently (4m each). For Q3, candidates answer TWO of the three options (16m total); all three options are provided below.",
+      "sections": [
+        {
+          "heading": "Paper 2 Period Study: Superpower Relations and the Cold War, 1941–91 (32 Marks)",
+          "questions": [
+            {
+              "q_id": "1a",
+              "q_label": "Question 1(a) — Consequence",
+              "rubric_key": "edexcel_1hi0.p2p_q1_consequence_4m",
+              "stem": "Explain one consequence of the Soviet takeover of Eastern Europe (1945–48).",
+              "indicative_content": [
+                "Stalin installed loyal communist governments across Poland, Romania, Bulgaria, Hungary, and Czechoslovakia by 1948.",
+                "Broke wartime Yalta promises for free democratic elections across liberated Eastern Europe.",
+                "Prompted Churchill’s March 1946 Iron Curtain speech warning Western publics of Soviet expansion.",
+                "Pushed President Truman toward active containment policies including the 1947 Truman Doctrine and Marshall Plan."
+              ],
+              "wagoll_paragraphs": [
+                "One consequence of the Soviet takeover of Eastern Europe between 1945 and 1948 was deep Western alarm that permanently divided Europe into hostile blocs. Using salami tactics, rigged elections, and purges, Stalin imposed loyal communist regimes across Poland, Hungary, Romania, Bulgaria, and Czechoslovakia. Consequently, Western leaders saw Yalta promises broken, prompting Churchill’s 1946 Iron Curtain speech and active American containment policies."
+              ]
+            },
+            {
+              "q_id": "1b",
+              "q_label": "Question 1(b) — Consequence",
+              "rubric_key": "edexcel_1hi0.p2p_q1_consequence_4m",
+              "stem": "Explain one consequence of the Prague Spring (1968).",
+              "indicative_content": [
+                "Alexander Dubček’s reforms ended censorship and allowed greater political debate inside Czechoslovakia.",
+                "On 20 August 1968 roughly 500,000 Warsaw Pact troops invaded Czechoslovakia to crush the reforms.",
+                "Leonid Brezhnev announced the Brezhnev Doctrine claiming Moscow could intervene in any threatened socialist state.",
+                "Ended hopes for peaceful reform across Eastern Europe while angering China and Western European communists."
+              ],
+              "wagoll_paragraphs": [
+                "One consequence of the 1968 Prague Spring was the Warsaw Pact invasion and announcement of the Brezhnev Doctrine. Fearing Alexander Dubček’s press freedoms and political reforms would weaken communist control, Moscow sent half a million troops into Czechoslovakia in August 1968. Consequently, Leonid Brezhnev declared the USSR could intervene militarily in any satellite state threatening one-party rule, silencing regional reform."
+              ]
+            },
+            {
+              "q_id": "2",
+              "q_label": "Question 2 — Analytical Narrative Account",
+              "rubric_key": "edexcel_1hi0.p2p_q2_narrative_8m",
+              "stem": "Write a narrative account analysing the key events of the Cuban Missile Crisis, 1962.",
+              "stimulus_bullets": [
+                "The discovery of Soviet missile sites by US U-2 spy planes",
+                "The US naval blockade of Cuba"
+              ],
+              "indicative_content": [
+                "After the failed 1961 Bay of Pigs invasion, Khrushchev secretly shipped nuclear missiles to protect Cuba in 1962.",
+                "14 October 1962: US U-2 spy plane photographs Soviet missile launch sites under construction near San Cristóbal.",
+                "Kennedy gathers EXCOMM advisers to weigh immediate airstrikes, full invasion, or a sea blockade.",
+                "22 October 1962: Kennedy announces a US naval quarantine around Cuba and raises military alert levels.",
+                "27 October: Soviet air defences shoot down an American U-2 over Cuba, pushing tensions to peak danger.",
+                "Secret Robert Kennedy and Dobrynin talks end crisis: Soviet missiles leave Cuba; USA pledges no invasion and removes Turkish Jupiter missiles quietly."
+              ],
+              "wagoll_paragraphs": [
+                "Following the failed CIA-backed Bay of Pigs invasion in April 1961, Fidel Castro sought Soviet military protection. Consequently, in summer 1962 Nikita Khrushchev secretly shipped medium- and intermediate-range nuclear missiles to Cuba to deter another American attack and narrow the US lead in long-range missiles. The crisis erupted on 14 October 1962 when an American U-2 spy plane photographed Soviet launch sites being built near San Cristóbal, able to strike major US cities within minutes.",
+                "In response, President John F. Kennedy convened his EXCOMM advisory group to choose between bombing the sites, invading Cuba, or blocking further shipments. Seeking firm pressure without triggering immediate nuclear war, Kennedy addressed the nation on 22 October and imposed a US naval blockade, described officially as a quarantine, around Cuba while raising American forces to DEFCON 2. As Soviet cargo ships approached the line, worldwide fears of nuclear destruction surged.",
+                "Tensions peaked on 27 October when a Soviet missile battery shot down an American U-2 reconnaissance plane over Cuba, killing the pilot. However, urgent back-channel talks between Robert Kennedy and Soviet Ambassador Anatoly Dobrynin averted disaster. Khrushchev agreed to dismantle and remove Soviet missiles under UN oversight, while Kennedy promised publicly never to invade Cuba and agreed secretly to withdraw US Jupiter missiles from Turkey, leading directly toward the 1963 Hotline."
+              ]
+            },
+            {
+              "q_id": "3",
+              "q_label": "Question 3 — Importance (Answer Two of Three Options)",
+              "rubric_key": "edexcel_1hi0.p2p_q3_importance_8m",
+              "stem": "Explain two of the following:",
+              "options": [
+                {
+                  "option_label": "Option A",
+                  "stem": "The importance of the Potsdam Conference (1945) for relations between the USA and the Soviet Union.",
+                  "indicative_content": [
+                    "July–August 1945 meeting replaced Roosevelt with tougher, more suspicious President Harry Truman.",
+                    "Successful Trinity atomic bomb test encouraged Truman to hint at overwhelming US nuclear power to Stalin.",
+                    "Deepened Stalin’s suspicion, accelerating Moscow’s own secret race to build an atomic bomb.",
+                    "Sharp clashes over German reparations ended with separate zonal extraction rather than unified recovery.",
+                    "Failed to resolve Soviet control over Poland, exposing wartime alliance unity collapsing after Germany’s defeat."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, the Potsdam Conference of July and August 1945 damaged US–Soviet relations deeply because leadership changes and atomic weapons replaced wartime cooperation with open mistrust. Franklin Roosevelt had died, leaving President Harry Truman far less willing to compromise with Stalin over Poland and Eastern Europe. When Truman learned of the successful Trinity atomic bomb test and hinted at a devastating new weapon, Stalin felt bullied rather than intimidated. Consequently, atomic diplomacy convinced Moscow the United States intended to dominate post-war Europe and pushed Soviet scientists to accelerate their own bomb programme.",
+                    "Second, Potsdam locked the former allies into structural disagreements that directly shaped Germany’s lasting division. Although leaders confirmed dividing Germany and Berlin into four occupation zones, Truman refused Stalin’s demand for twenty billion dollars in heavy reparations from all zones, agreeing only that each power take reparations from its own zone. That compromise ensured western and eastern German economies developed rapidly along clashing capitalist and communist lines. Without a shared wartime enemy after Hitler’s surrender, Potsdam exposed irreconcilable political goals and moved both superpowers firmly toward lasting Cold War rivalry across divided Europe after 1945."
+                  ]
+                },
+                {
+                  "option_label": "Option B",
+                  "stem": "The importance of the Brezhnev Doctrine (1968) for Soviet control of Eastern Europe.",
+                  "indicative_content": [
+                    "Stated individual socialist states’ sovereignty remained secondary to collective Warsaw Pact survival.",
+                    "Justified military intervention anywhere communist one-party rule faced internal democratic threats.",
+                    "Crushed hopes of gradual reform across Eastern Europe for two decades, enforcing rigid obedience.",
+                    "Damaged Moscow’s standing among Western communist parties, China, and independent-minded Romania.",
+                    "Revealed Soviet dominance depended on military fear, collapsing rapidly once Gorbachev abandoned it in 1989."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, the Brezhnev Doctrine of 1968 was crucial for Soviet control of Eastern Europe because it established an unmistakable threat of armed invasion against any reform movement. Declaring that individual socialist nations could not threaten the wider communist bloc, Moscow claimed the right to intervene whenever one-party rule appeared endangered. Following the crushing of Czechoslovakia’s Prague Spring and Gustav Husák’s strict controls, the doctrine extinguished hopes for democratic socialism across Poland, Hungary, and East Germany, keeping satellite leaders loyal to Soviet wishes through fear for twenty years.",
+                    "Second, although the doctrine preserved short-term Soviet dominance, it exposed severe long-term weakness in communist rule across the bloc. Repressing fellow socialist citizens angered Western European communist parties and drew fierce condemnation from China and Romania, isolating Moscow politically inside its own international movement. Worse still, relying on tank threats prevented Eastern European economies from reforming safely to meet ordinary citizens’ everyday needs. Consequently, the moment Mikhail Gorbachev dropped the Brezhnev Doctrine during 1989, every Soviet-backed regime fell rapidly, proving Moscow’s control had rested solely on military force rather than genuine popular consent among its peoples across Eastern Europe."
+                  ]
+                },
+                {
+                  "option_label": "Option C",
+                  "stem": "The importance of Ronald Reagan's Strategic Defense Initiative (SDI, 1983) for the arms race.",
+                  "indicative_content": [
+                    "Announced March 1983, proposing space-based lasers and satellites to intercept incoming Soviet missiles.",
+                    "Threatened Mutually Assured Destruction by potentially shielding the USA against Soviet retaliation.",
+                    "Sparked severe strategic alarm in Moscow, where leaders feared America wanted first-strike superiority.",
+                    "Exposed Soviet economic weakness, already spending roughly a fifth of national output on defence.",
+                    "Convinced Mikhail Gorbachev the USSR could not outspend US technology, driving 1985–87 disarmament talks."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, Ronald Reagan’s March 1983 Strategic Defense Initiative transformed the arms race by undermining Mutually Assured Destruction, the balance that had limited direct nuclear conflict since the 1960s. Popularly nicknamed Star Wars, SDI proposed orbiting satellites and laser systems capable of shooting down incoming Soviet ballistic missiles before they reached American soil. Even though the shield remained scientifically unproven, Soviet leaders feared it would cancel out their retaliatory deterrent and hand Washington a dangerous first-strike advantage, triggering intense strategic alarm across the Kremlin.",
+                    "Second, SDI forced the Soviet Union to confront overwhelming economic and technological limits inside the arms race. With Soviet industry stagnating badly and heavy military spending draining everyday goods from shops, Moscow lacked the advanced computing power and wealth needed to build a matching orbital shield or dramatically enlarge its missile fleet. Consequently, when Mikhail Gorbachev took power in 1985, he recognised the Soviet economy could not survive a fresh high-technology contest. SDI therefore pressured Moscow back to summits at Geneva, Reykjavik, and Washington, accelerating the landmark 1987 INF disarmament treaty and lowering global nuclear tension considerably before the decade ended. Without SDI, arms reduction talks would have moved far more slowly."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gcse_cold_war_mock_c",
+      "wave": "1b",
+      "title": "Predicted Mock Paper C: Détente & Summit Diplomacy (1956–89)",
+      "paper_html": "public/units/gcse_cold_war/gcse_cold_war_mock_c.html",
+      "ms_html": "public/units/gcse_cold_war/gcse_cold_war_mock_c_mark_scheme.html",
+      "pdf_path": "public/pdfs/mocks/gcse_cold_war/gcse_cold_war_mock_c_mark_scheme.pdf",
+      "total_marks": 32,
+      "spag_marks": 0,
+      "time_label": "55 minutes",
+      "marking_overview": "Apply positive best-fit marking within the 1941–91 boundary. Zero SPaG marks on Paper 2 Period Study. Mark Q1(a) and Q1(b) independently (4m each). For Q3, candidates answer TWO of the three options (16m total); all three options are provided below.",
+      "sections": [
+        {
+          "heading": "Paper 2 Period Study: Superpower Relations and the Cold War, 1941–91 (32 Marks)",
+          "questions": [
+            {
+              "q_id": "1a",
+              "q_label": "Question 1(a) — Consequence",
+              "rubric_key": "edexcel_1hi0.p2p_q1_consequence_4m",
+              "stem": "Explain one consequence of the Hungarian Uprising (1956).",
+              "indicative_content": [
+                "Imre Nagy announced withdrawal from the Warsaw Pact and neutrality, prompting Soviet tanks into Budapest.",
+                "Fighting killed thousands of Hungarians, drove roughly 200,000 refugees west, and ended with Nagy’s execution.",
+                "Distracted by the Suez Crisis and fearing nuclear war, Western powers sent zero military help.",
+                "Confirmed Eastern Europe remained firmly inside Moscow’s sphere, discouraging other satellite revolts."
+              ],
+              "wagoll_paragraphs": [
+                "One consequence of the November 1956 Hungarian Uprising was proving Western nations would not use military force to free Soviet satellite states. After Imre Nagy announced leaving the Warsaw Pact, Soviet tanks crushed resistance, killing thousands, driving roughly two hundred thousand refugees west, and later executing Nagy. Because NATO refused to risk nuclear war during the Suez Crisis, Eastern Europe stayed firmly under Moscow’s control."
+              ]
+            },
+            {
+              "q_id": "1b",
+              "q_label": "Question 1(b) — Consequence",
+              "rubric_key": "edexcel_1hi0.p2p_q1_consequence_4m",
+              "stem": "Explain one consequence of the INF Treaty (1987).",
+              "indicative_content": [
+                "Signed by Reagan and Gorbachev in December 1987, eliminating all ground-launched missiles ranging 500–5,500 kilometres.",
+                "Removed an entire class of nuclear weapons for the first time, destroying 2,692 missiles including Pershing II and SS-20s.",
+                "Introduced groundbreaking on-site mutual inspections, building genuine practical trust between rival militaries.",
+                "Sharply lowered immediate tactical nuclear war danger across Europe and encouraged further arms cuts."
+              ],
+              "wagoll_paragraphs": [
+                "One consequence of the December 1987 Intermediate-Range Nuclear Forces Treaty was the complete elimination of an entire class of nuclear weapons for the first time. Reagan and Gorbachev agreed to scrap 2,692 ground-launched missiles ranging between 500 and 5,500 kilometres, including American Pershing II and Soviet SS-20 systems. Allowing mutual on-site inspections sharply reduced European war fears and built practical trust ending the arms race."
+              ]
+            },
+            {
+              "q_id": "2",
+              "q_label": "Question 2 — Analytical Narrative Account",
+              "rubric_key": "edexcel_1hi0.p2p_q2_narrative_8m",
+              "stem": "Write a narrative account analysing the development of détente between 1969 and 1979.",
+              "stimulus_bullets": [
+                "The signing of the SALT 1 treaty (1972)",
+                "The Helsinki Accords (1975)"
+              ],
+              "indicative_content": [
+                "Late 1960s pressures: US costs in Vietnam War and Soviet economic strain plus 1969 border clashes with China.",
+                "February 1972: Nixon visits China, using triangular diplomacy to encourage Moscow toward negotiation.",
+                "May 1972: Nixon and Brezhnev sign SALT 1 in Moscow capping ICBM and SLBM totals and ABM sites.",
+                "August 1975: 35 nations sign the Helsinki Accords recognising borders, trade, and Basket 3 human rights.",
+                "June 1979: Carter and Brezhnev sign SALT 2 in Vienna aiming for tighter missile limits.",
+                "December 1979: Soviet invasion of Afghanistan freezes Senate approval of SALT 2 and destroys détente."
+              ],
+              "wagoll_paragraphs": [
+                "By 1969, both superpowers held strong economic and strategic reasons to reduce Cold War tension. The United States faced heavy financial costs and public protest over Vietnam, while the Soviet Union struggled with stagnant living standards and dangerous border clashes with Communist China. Using triangular diplomacy, President Richard Nixon visited Beijing in February 1972, pushing Moscow to improve ties with Washington rather than face diplomatic isolation.",
+                "Consequently, Nixon travelled to Moscow in May 1972 and signed the landmark SALT 1 agreement with Leonid Brezhnev. This treaty capped intercontinental and submarine-launched ballistic missiles while limiting anti-ballistic missile sites, signalling that both rivals accepted rough nuclear balance. Building on that momentum, thirty-five nations gathered in August 1975 to sign the Helsinki Accords, accepting post-war European borders under Basket 1, expanding trade under Basket 2, and promising human rights freedoms under Basket 3.",
+                "Nevertheless, cooperation remained fragile outside Europe even as President Jimmy Carter and Brezhnev signed SALT 2 in Vienna in June 1979 to lower missile ceilings further. Continued superpower rivalry across Africa and Asia had already strained trust in the United States Congress, and in December 1979 the Soviet invasion of Afghanistan ended détente completely. As a result, Carter withdrew SALT 2 from Senate approval and cut trade ties, shifting relations sharply from summit cooperation back toward open confrontation."
+              ]
+            },
+            {
+              "q_id": "3",
+              "q_label": "Question 3 — Importance (Answer Two of Three Options)",
+              "rubric_key": "edexcel_1hi0.p2p_q3_importance_8m",
+              "stem": "Explain two of the following:",
+              "options": [
+                {
+                  "option_label": "Option A",
+                  "stem": "The importance of the Marshall Plan (1947) for the economic recovery of Western Europe.",
+                  "indicative_content": [
+                    "Europe faced ruined factories, coal shortages, food rationing, and strong communist party votes in France and Italy.",
+                    "Between 1948 and 1952 the USA pumped over $13 billion in grants, machinery, and fuel into sixteen nations.",
+                    "Revived industrial and farm output by more than a third, lifting rationing and restoring trade confidence.",
+                    "Reduced poverty that had fuelled domestic support for pro-Soviet communist parties across Western Europe.",
+                    "Stalin rejected aid as dollar imperialism, barring Eastern Europe and deepening the continent’s economic divide."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, the Marshall Plan announced in 1947 was vital for Western European economic recovery because it provided the urgent cash and machinery shattered economies could not raise alone. Post-war Britain, France, Italy, and West Germany suffered severe food shortages, broken transport links, and empty treasuries that threatened social collapse and communist election gains. Between 1948 and 1952, Washington supplied over thirteen billion dollars in grants, fuel, raw materials, and farm equipment across sixteen western nations, boosting output by roughly thirty-five per cent and ending chronic rationing.",
+                    "Second, Marshall Aid shaped lasting recovery by tying Western Europe into stable American-backed trade while drawing a hard economic border against the East. By encouraging cooperation among western recipients, American dollars restored business confidence, supported strong currency reform in western Germany, and anchored decades of steady post-war growth. Meanwhile, Stalin dismissed the programme as dollar imperialism and banned Poland and Czechoslovakia from joining, founding Comecon in 1949 instead. Thus, the Marshall Plan rebuilt Western Europe’s prosperity rapidly while cementing two separate economic systems and deepening Europe’s lasting Cold War divide for forty years between West and East. Prosperity helped contain domestic communist movements effectively."
+                  ]
+                },
+                {
+                  "option_label": "Option B",
+                  "stem": "The importance of summit meetings between Reagan and Gorbachev (1985–88) for the end of the Cold War.",
+                  "indicative_content": [
+                    "Four summits replaced hostile rhetoric and frozen silence with regular direct personal negotiation.",
+                    "Geneva in November 1985 declared jointly that nuclear war could never be won and must not be fought.",
+                    "Reykjavik in October 1986 stalled over SDI yet proved both sides contemplated sweeping nuclear cuts.",
+                    "Washington in December 1987 produced the historic INF Treaty scrapping intermediate-range missiles.",
+                    "Moscow in May 1988 saw Reagan drop the evil empire label, signalling lasting mutual trust."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, the summit meetings between Ronald Reagan and Mikhail Gorbachev from 1985 to 1988 were decisive for ending the Cold War because face-to-face diplomacy replaced deep ideological hostility with personal trust. At Geneva in November 1985, both leaders agreed publicly that a nuclear war could never be won and must never be fought, softening years of aggressive Second Cold War language. Although the October 1986 Reykjavik Summit collapsed over Reagan’s refusal to abandon SDI, it revealed both superpowers were seriously willing to negotiate dramatic missile reductions.",
+                    "Second, those meetings turned improved mood into binding arms cuts and safer political change across Europe. At the December 1987 Washington Summit, Reagan and Gorbachev signed the INF Treaty removing an entire class of ground-launched nuclear missiles with strict mutual on-site inspections. When Reagan visited Moscow in May 1988 and stated he no longer saw the Soviet Union as an evil empire, genuine hostility had visibly faded. That reassurance helped Gorbachev pursue domestic reform and step back from Eastern Europe without fearing an opportunistic American attack on Moscow, accelerating the peaceful end of Cold War tension across Europe. Summit diplomacy proved personal trust mattered deeply."
+                  ]
+                },
+                {
+                  "option_label": "Option C",
+                  "stem": "The importance of the fall of the Berlin Wall (1989) for the collapse of Soviet control in Eastern Europe.",
+                  "indicative_content": [
+                    "Wall had stood since 1961 as the starkest physical symbol of communist dictatorship and division.",
+                    "On 9 November 1989 Günter Schabowski’s press blunder sent thousands of East Berliners through open gates.",
+                    "Border guards lacked orders to shoot, proving East Germany’s regime had lost coercive control.",
+                    "Gorbachev refused to send Soviet tanks, enforcing his Sinatra Doctrine of non-intervention.",
+                    "Triggered rapid peaceful and violent collapses across Czechoslovakia, Bulgaria, and Romania plus 1990 German reunification."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, the fall of the Berlin Wall on 9 November 1989 shattered Soviet control in Eastern Europe because it destroyed the most visible symbol of communist power overnight. Built in 1961 to trap citizens inside East Germany, the barrier represented Moscow’s grip across the entire continent. When East German spokesman Günter Schabowski mistakenly announced immediate border openings on television, huge crowds flooded checkpoints like Bornholmer Straße. Receiving no orders to open fire, guards stood aside as Berliners tore down concrete slabs, proving communist authorities no longer commanded fear or obedience.",
+                    "Second, Gorbachev’s refusal to send Soviet tanks in November 1989 confirmed the Sinatra Doctrine publicly and unleashed an unstoppable chain reaction across the Warsaw Pact. Seeing East Germany’s regime crumble peacefully without Soviet interference encouraged mass protests elsewhere within weeks across neighbouring states. Czechoslovakia’s Velvet Revolution ended communist rule, Bulgaria forced leadership changes, and Romania’s dictator Nicolae Ceaușescu was overthrown and executed in December. Soon afterwards, German reunification in October 1990 sealed the complete collapse of Moscow’s forty-year satellite empire across Central and Eastern Europe, ending Cold War division across the continent and transforming European politics."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gcse_cold_war_mock_radar",
+      "wave": "1b",
+      "title": "Predicted Radar Mock Paper: Tehran, Second Cold War & Warsaw Pact Dissolution",
+      "paper_html": "public/units/gcse_cold_war/gcse_cold_war_mock_radar.html",
+      "ms_html": "public/units/gcse_cold_war/gcse_cold_war_mock_radar_mark_scheme.html",
+      "pdf_path": "public/pdfs/mocks/gcse_cold_war/gcse_cold_war_mock_radar_mark_scheme.pdf",
+      "total_marks": 32,
+      "spag_marks": 0,
+      "time_label": "55 minutes",
+      "marking_overview": "Apply positive best-fit marking within the 1941–91 boundary. Zero SPaG marks on Paper 2 Period Study. Mark Q1(a) and Q1(b) independently (4m each). For Q3, candidates answer TWO of the three options (16m total); all three options are provided below.",
+      "sections": [
+        {
+          "heading": "Paper 2 Period Study: Superpower Relations and the Cold War, 1941–91 (32 Marks)",
+          "questions": [
+            {
+              "q_id": "1a",
+              "q_label": "Question 1(a) — Consequence",
+              "rubric_key": "edexcel_1hi0.p2p_q1_consequence_4m",
+              "stem": "Explain one consequence of the Tehran Conference (1943).",
+              "indicative_content": [
+                "First Big Three meeting between Roosevelt, Churchill, and Stalin held in November 1943.",
+                "Western Allies agreed to open a Second Front in France rather than attacking through the Balkans.",
+                "Stalin promised a simultaneous Eastern Front offensive and to join the war against Japan later.",
+                "Ensured the Soviet Red Army pushed deeply into Eastern Europe, shaping post-war Soviet influence."
+              ],
+              "wagoll_paragraphs": [
+                "One consequence of the November 1943 Tehran Conference was confirming Western plans to invade France while leaving Eastern Europe open to the Red Army. Churchill and Roosevelt pledged a Second Front in Western Europe, launched in June 1944, while Stalin promised a major offensive eastwards. Consequently, Soviet forces liberated Central and Eastern Europe alone, creating the territorial basis for Moscow’s post-war sphere of influence."
+              ]
+            },
+            {
+              "q_id": "1b",
+              "q_label": "Question 1(b) — Consequence",
+              "rubric_key": "edexcel_1hi0.p2p_q1_consequence_4m",
+              "stem": "Explain one consequence of the dissolution of the Warsaw Pact (1991).",
+              "indicative_content": [
+                "Formed in 1955, the Warsaw Pact dissolved formally in July 1991 after democratic revolutions swept Eastern Europe.",
+                "Ended Soviet military alliances and removed Moscow’s defensive buffer zone protecting western borders.",
+                "Prompted remaining Soviet troops to withdraw completely from former satellite states.",
+                "Left the Soviet Union militarily isolated inside Europe as NATO remained intact."
+              ],
+              "wagoll_paragraphs": [
+                "One consequence of dissolving the Warsaw Pact in July 1991 was ending Moscow’s forty-year military buffer across Eastern Europe. Founded in 1955 to enforce bloc loyalty and counter NATO, the alliance collapsed once democratic governments in Poland, Hungary, and Czechoslovakia demanded Soviet troop withdrawals. Consequently, the Soviet Union lost military control over Central Europe while NATO survived intact as Europe’s dominant alliance."
+              ]
+            },
+            {
+              "q_id": "2",
+              "q_label": "Question 2 — Analytical Narrative Account",
+              "rubric_key": "edexcel_1hi0.p2p_q2_narrative_8m",
+              "stem": "Write a narrative account analysing superpower relations during the 'Second Cold War', 1979–85.",
+              "stimulus_bullets": [
+                "The US boycott of the Moscow Olympic Games (1980)",
+                "The announcement of the Strategic Defense Initiative (1983)"
+              ],
+              "indicative_content": [
+                "December 1979 Soviet invasion of Afghanistan ended détente, shelved SALT 2, and sparked Carter’s 1980 Moscow Olympic boycott.",
+                "Ronald Reagan’s 1980 election brought sharp US defence spending increases and evil empire rhetoric in 1983.",
+                "March 1983: SDI announcement threatened Soviet nuclear deterrence by proposing space-based missile defence.",
+                "September 1983: Soviet jet shot down Korean Air Lines Flight 007, killing 269 civilians and hardening outrage.",
+                "November 1983: NATO exercise Able Archer 83 briefly frightened Soviet leaders into fearing an imminent strike.",
+                "1984 Soviet boycott of Los Angeles Olympics; March 1985 arrival of Mikhail Gorbachev opened path to talks."
+              ],
+              "wagoll_paragraphs": [
+                "The Second Cold War began in December 1979 when Soviet forces invaded Afghanistan, convincing President Jimmy Carter that détente had collapsed. In response, Carter pulled SALT 2 from Senate approval, restricted trade, and led a sixty-five-nation US boycott of the 1980 Moscow Olympic Games. Consequently, sporting ties, trade, and arms control all froze sharply while distrust returned to levels unseen since the early 1960s.",
+                "Superpower hostility deepened further after Ronald Reagan entered the White House in 1981, boosting military spending heavily and describing the USSR as an evil empire. In March 1983, Reagan announced the Strategic Defense Initiative, proposing space-based lasers and satellites to intercept Soviet missiles and threatening Moscow’s nuclear deterrent. Mutual fear peaked later that year when Soviet fighters shot down Korean Air Lines Flight 007 in September and NATO’s realistic Able Archer 83 war game briefly convinced ageing Kremlin leaders that a Western nuclear strike was imminent.",
+                "In retaliation for Moscow, the Soviet bloc boycotted the 1984 Los Angeles Olympic Games, leaving relations frozen publicly. Beneath the surface, however, surging American military technology placed severe strain on the sluggish Soviet economy. When Mikhail Gorbachev became Soviet leader in March 1985, he recognised Moscow could not sustain escalating confrontation, creating the decisive opening for renewed summit talks later that year."
+              ]
+            },
+            {
+              "q_id": "3",
+              "q_label": "Question 3 — Importance (Answer Two of Three Options)",
+              "rubric_key": "edexcel_1hi0.p2p_q3_importance_8m",
+              "stem": "Explain two of the following:",
+              "options": [
+                {
+                  "option_label": "Option A",
+                  "stem": "The importance of the creation of NATO (1949) for superpower tensions.",
+                  "indicative_content": [
+                    "Signed in April 1949 by twelve Western nations shocked by the Berlin Blockade and 1948 Czech coup.",
+                    "Article 5 promised an attack on one member counted as an attack on all twelve states.",
+                    "First peacetime US military alliance outside the Americas, committing US troops and nuclear power permanently.",
+                    "Deepened Soviet fears of Western encirclement and threatened security around Eastern Europe.",
+                    "Led Moscow to form the rival Warsaw Pact in May 1955 after West Germany entered NATO."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, forming NATO in April 1949 sharply raised superpower tensions because it transformed political disagreement into a permanent peacetime military alliance across Europe. Alarmed by Stalin’s 1948 Prague coup and the Berlin Blockade, twelve Western nations including the United States, Britain, Canada, and France signed the treaty. Under Article 5, any armed attack on one member counted as an attack on all. For the first time in peacetime, Washington committed ground forces and nuclear deterrence permanently to Western Europe, signalling that Soviet expansion would meet united military resistance.",
+                    "Second, NATO fuelled dangerous mutual suspicion by confirming Soviet fears of hostile capitalist encirclement. Rather than viewing the alliance as defensive, Stalin interpreted American bases and troops stationed in Europe as a direct threat to Soviet borders and buffer states. That anxiety intensified dramatically in May 1955 when a rearmed West Germany joined NATO, pushing Moscow to establish the rival Warsaw Pact uniting seven Eastern European armies under Soviet command. Consequently, creating NATO split Europe cleanly into two heavily armed military camps locked into lasting nuclear deterrence and escalating arms competition throughout the Cold War until 1991."
+                  ]
+                },
+                {
+                  "option_label": "Option B",
+                  "stem": "The importance of the Camp David and Vienna summit meetings (1959–61) for the status of Berlin.",
+                  "indicative_content": [
+                    "November 1958 Khrushchev ultimatum demanded Western troops leave West Berlin within six months.",
+                    "September 1959 Camp David talks calmed tension temporarily as Khrushchev withdrew his deadline.",
+                    "May 1960 U-2 spy plane incident wrecked the follow-up Paris Summit before Berlin talks began.",
+                    "June 1961 Vienna Summit saw Khrushchev confront new President Kennedy and revive the six-month ultimatum.",
+                    "Kennedy’s firm refusal and rising East German escapes led directly to the Berlin Wall in August 1961."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, the Camp David Summit of September 1959 mattered for Berlin because it briefly eased Khrushchev’s aggressive November 1958 ultimatum demanding Western armies leave the city within six months. Meeting President Eisenhower face-to-face in America, Khrushchev withdrew his strict deadline and agreed to further four-power talks, raising cautious hope for a negotiated settlement. However, that fragile progress collapsed before the Paris Summit in May 1960 when Soviet missiles shot down Gary Powers’s American U-2 spy plane, ensuring Berlin’s disputed status remained dangerously unresolved.",
+                    "Second, the June 1961 Vienna Summit pushed Berlin directly into physical division. Judging newly elected President John F. Kennedy weak after the failed Bay of Pigs invasion, Khrushchev angrily revived his six-month threat over West Berlin to test American resolve. Kennedy stood completely firm, reaffirming American defence rights and boosting US military spending sharply in response. Caught between Western resolve and forty thousand East Germans still fleeing monthly through open checkpoints, Khrushchev abandoned trying to force the West out and instead ordered East German troops to build the Berlin Wall in August 1961, sealing the divided city for twenty-eight years. Direct summit deadlock thus reshaped Berlin physically."
+                  ]
+                },
+                {
+                  "option_label": "Option C",
+                  "stem": "The importance of Mikhail Gorbachev's policies of Glasnost and Perestroika for the Soviet Union.",
+                  "indicative_content": [
+                    "Introduced after 1985 to revive a stagnant Soviet command economy without ending communist leadership.",
+                    "Perestroika allowed limited private enterprise and decentralisation but disrupted state planning and caused shortages.",
+                    "Food queues, rising prices, and strikes damaged citizens’ remaining confidence in communist economic management.",
+                    "Glasnost opened press and speech freedoms, exposing Stalin’s purges, Chernobyl cover-ups, and Party corruption.",
+                    "Emboldened Baltic, Ukrainian, and Georgian independence movements, accelerating the USSR’s December 1991 collapse."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, Mikhail Gorbachev’s economic policy of Perestroika weakened the Soviet Union severely because partial reforms wrecked central state planning without replacing it with a working market. Introduced after 1985 to rescue falling productivity through small private cooperatives and looser factory controls, Perestroika instead created empty shop shelves, sharp price rises, and widespread miners’ strikes. Rather than restoring living standards and pride in socialism, economic disruption destroyed ordinary citizens’ faith that the Communist Party could feed or govern the country effectively.",
+                    "Second, Glasnost transformed growing economic anger into unstoppable political breakdown across the Soviet Union. Allowing open press criticism, honest history, and public debate was meant to pressure conservative officials to support reform. Instead, newspapers exposed horrific truths about Stalin’s purges, Chernobyl cover-ups, and corrupt elite lifestyles, fatally damaging Party authority. Worse still for Moscow, open speech enabled long-suppressed nationalist movements inside the Baltic states, Ukraine, and Georgia to demand full independence openly. Combined with Gorbachev’s refusal to crush protests with tanks, both policies directly accelerated the Soviet Union’s political collapse in December 1991, ending Soviet rule permanently across fifteen new independent states. Reform therefore dismantled the system it tried saving."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

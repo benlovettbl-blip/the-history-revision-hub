@@ -1,93 +1,581 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Teacher Mark Scheme: Hub Summative Mock Paper 3 — King Richard I &amp; King John | The History Revision Hub</title>
+  <meta name="hs-ms-schema" content="canonical-v1">
+  <meta name="hs-ms-board" content="edexcel_1hi0">
+  <meta name="hs-ms-unit" content="richard_and_john">
+  <meta name="hs-ms-total-marks" content="32">
+  <meta name="hs-ms-spag-marks" content="0">
+  <title>Hub Summative Mock Paper 3: Third Crusade Army, Chateau Gaillard, 1204–15 Baronial Revolt &amp; Regency of 1216 — Teacher Mark Scheme | HistoryStep</title>
   <style>
-    * { box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; }
-    body { margin: 0 auto; padding: 24px; background: #f8fafc; color: #0f172a; max-width: 920px; }
-    .banner { background: linear-gradient(135deg, #1e3a8a 0%, #1d4ed8 100%); color: white; padding: 22px 24px; border-radius: 10px; margin-bottom: 22px; }
-    .q-card { background: white; border: 1.5px solid #cbd5e1; border-radius: 8px; padding: 20px; margin-bottom: 20px; box-shadow: 0 2px 6px rgba(0,0,0,0.04); }
-    .q-title { font-weight: 800; font-size: 1.08rem; color: #1e3a8a; margin-bottom: 8px; }
-    .clue-box { background: #eff6ff; border-left: 4px solid #2563eb; padding: 10px 14px; border-radius: 4px; font-size: 0.88rem; margin-bottom: 12px; line-height: 1.45; }
-    .radar-tag { display: inline-block; background: #dbeafe; color: #1e3a8a; border: 1px solid #bfdbfe; padding: 3px 8px; border-radius: 4px; font-size: 0.76rem; font-weight: 700; margin-bottom: 8px; }
-    .model-box { background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 6px; font-size: 0.91rem; line-height: 1.62; }
-    .level-table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 0.83rem; }
-    .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 7px 10px; text-align: left; }
-    .level-table th { background: #f1f5f9; color: #1e293b; font-weight: 700; }
-    .print-btn { background: #1e3a8a; color: white; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-weight: 600; }
-    @media print { .no-print { display: none !important; } body { padding: 10mm; background: white; max-width: none; } .q-card { box-shadow: none; border: 1px solid #cbd5e1; page-break-inside: avoid; } }
+    *, *::before, *::after { box-sizing: border-box; }
+    @page { size: A4 portrait; margin: 11mm 12mm 13mm 12mm; }
+    body {
+      margin: 0 auto;
+      padding: 16px;
+      max-width: 210mm;
+      font-family: 'Inter', -apple-system, 'Segoe UI', Arial, sans-serif;
+      font-size: 8.6pt;
+      line-height: 1.42;
+      color: #0f172a;
+      background: #f1f5f9;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+    .no-print {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 10px;
+    }
+    .no-print a { color: #0f284e; text-decoration: none; font-weight: 700; font-size: 8.8pt; }
+    .no-print button {
+      background: #0f284e;
+      color: #ffffff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 8.4pt;
+      cursor: pointer;
+    }
+    .ms-sheet {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 16px 18px;
+    }
+    .ms-header {
+      background: #0f284e;
+      color: #ffffff;
+      border-radius: 5px;
+      padding: 13px 16px;
+      margin-bottom: 10px;
+      border-bottom: 4px solid #991b1b;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .ms-kicker {
+      font-size: 7pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #e2e8f0;
+      margin-bottom: 3px;
+    }
+    .ms-header h1 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 13.8pt;
+      font-weight: 700;
+      line-height: 1.22;
+      margin: 0 0 4px 0;
+      color: #ffffff;
+    }
+    .ms-sub { font-size: 8pt; color: #f1f5f9; }
+    .ms-code-box {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 4px;
+      padding: 6px 10px;
+      text-align: right;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ms-code-val { font-size: 11.5pt; font-weight: 900; line-height: 1.15; }
+    .ms-code-meta { font-size: 7.4pt; color: #f1f5f9; margin-top: 2px; font-weight: 600; }
+    .ms-overview {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #0f284e;
+      border-radius: 4px;
+      padding: 7px 11px;
+      font-size: 7.7pt;
+      color: #334155;
+      margin-bottom: 12px;
+      line-height: 1.38;
+    }
+    .ms-section-bar {
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 8.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 6px 11px;
+      border-radius: 4px;
+      margin: 12px 0 9px 0;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .ms-section-break { margin-top: 14px; }
+    .ms-sources-panel {
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      border-radius: 4px;
+      padding: 8px 11px;
+      margin-bottom: 11px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-panel-kicker {
+      font-size: 7.1pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0f284e;
+      margin-bottom: 6px;
+    }
+    .ms-src-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 9px;
+      margin-bottom: 6px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-src-card:last-child { margin-bottom: 0; }
+    .ms-src-label { font-size: 7.6pt; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
+    .ms-src-prov { font-weight: 500; color: #475569; font-style: italic; }
+    .ms-src-img-wrap { margin: 4px 0; text-align: center; }
+    .ms-src-img-wrap img { max-width: 100%; max-height: 145px; object-fit: contain; border: 1px solid #cbd5e1; border-radius: 2px; }
+    .ms-src-text { font-family: 'Lora', Georgia, 'Times New Roman', serif; font-size: 7.8pt; line-height: 1.4; color: #1e293b; }
+    .ms-question {
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      background: #ffffff;
+    }
+    .ms-keep-together { break-inside: avoid; page-break-inside: avoid; }
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 2px solid #0f284e;
+      padding-bottom: 4px;
+      margin-bottom: 7px;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .q-header h2 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 10.6pt;
+      font-weight: 700;
+      color: #0f284e;
+      margin: 0;
+    }
+    .marks-badge {
+      background: #991b1b;
+      color: #ffffff;
+      font-size: 7pt;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .q-stem {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3.5px solid #0f284e;
+      padding: 6px 9px;
+      border-radius: 3px;
+      margin-bottom: 7px;
+      line-height: 1.38;
+      break-inside: avoid;
+      break-after: avoid;
+    }
+    .ms-stimulus {
+      font-size: 7.7pt;
+      color: #334155;
+      margin: 0 0 7px 0;
+      padding: 4px 8px;
+      background: #f8fafc;
+      border: 1px dashed #94a3b8;
+      border-radius: 3px;
+    }
+    .ms-followup-stems {
+      border: 1px solid #64748b;
+      border-radius: 3px;
+      overflow: hidden;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      font-weight: 700;
+      color: #1e293b;
+      break-inside: avoid;
+    }
+    .ms-followup-stems div { padding: 3.5px 8px; border-bottom: 1px solid #cbd5e1; background: #f8fafc; }
+    .ms-followup-stems div:last-child { border-bottom: none; }
+    .ms-rubric-table, .ms-spag-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 0 5px 0;
+      font-size: 7.4pt;
+      line-height: 1.32;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-rubric-table th, .ms-spag-table th {
+      background: #0f284e;
+      color: #ffffff;
+      text-align: left;
+      padding: 4px 6px;
+      font-size: 7.1pt;
+      font-weight: 700;
+      border: 1px solid #0f284e;
+    }
+    .ms-rubric-table td, .ms-spag-table td {
+      padding: 4px 6px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+    .ms-lvl { font-weight: 800; white-space: nowrap; color: #0f172a; }
+    .ms-mks { font-weight: 700; text-align: center; white-space: nowrap; color: #0f284e; }
+    .ms-ceiling-note {
+      font-size: 7pt;
+      color: #475569;
+      margin: 0 0 7px 0;
+      line-height: 1.32;
+      font-style: italic;
+    }
+    .ms-indicative {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 10px;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      line-height: 1.35;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-box-label {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0f284e;
+      margin-bottom: 3px;
+    }
+    .ms-indicative ul { margin: 0; padding-left: 15px; }
+    .ms-indicative li { margin-bottom: 2px; }
+    .ms-indicative li:last-child { margin-bottom: 0; }
+    .ms-wagoll {
+      background: #fffdfb;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #991b1b;
+      border-radius: 3px;
+      padding: 8px 11px;
+      margin-bottom: 4px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-wagoll-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 3px;
+      margin-bottom: 5px;
+      gap: 8px;
+    }
+    .ms-wagoll-badge {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #991b1b;
+    }
+    .ms-wagoll-wc { font-size: 6.8pt; font-weight: 700; color: #64748b; white-space: nowrap; }
+    .ms-wagoll-prose {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 8.3pt;
+      line-height: 1.44;
+      color: #1e293b;
+    }
+    .ms-wagoll-prose p { margin: 0 0 6px 0; }
+    .ms-wagoll-prose p:last-child { margin-bottom: 0; }
+    .ms-option-block {
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px dashed #94a3b8;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-option-block:first-of-type { margin-top: 6px; }
+    .ms-option-head {
+      font-size: 8.1pt;
+      color: #0f284e;
+      margin: 0 0 5px 0;
+      line-height: 1.32;
+    }
+    .ms-footer {
+      border-top: 1px solid #cbd5e1;
+      padding-top: 6px;
+      margin-top: 10px;
+      font-size: 6.9pt;
+      color: #475569;
+      text-align: center;
+      line-height: 1.35;
+    }
+    @media print {
+      body { padding: 0; max-width: none; background: #ffffff; }
+      .no-print { display: none !important; }
+      .ms-sheet { border: none; border-radius: 0; padding: 0; }
+      .ms-section-break { page-break-before: auto; break-before: auto; }
+    }
   </style>
 </head>
-<body>
-  <div class="no-print" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
-    <a href="/?unit=richard_and_john&view=mock-exams" style="color: #1e3a8a; text-decoration: none; font-weight: bold;">&larr; Back to GCSE Mock Exams Hub</a>
-    <button class="print-btn" onclick="window.print()">Print Teacher Mark Scheme</button>
+<body data-department-name="The History Department">
+  <div class="no-print">
+    <a href="/?unit=richard_and_john&amp;view=mock-exams">&larr; Back to Mock Exams Hub</a>
+    <button type="button" onclick="window.print()">Print / Save A4 PDF</button>
   </div>
 
-  <div class="banner" data-department-name="The History Department">
-    <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #bfdbfe; font-weight: 700;"><span class="school-brand-target">The History Department</span> &bull; The History Revision Hub Teacher Mark Scheme</div>
-    <h1 style="margin: 6px 0 0 0; font-size: 1.45rem;">Hub Summative Mock Paper 3: King Richard I &amp; King John, 1189&ndash;1216</h1>
-    <div style="margin-top: 6px; font-size: 0.9rem; color: #dbeafe;">Pearson Edexcel GCSE Paper 2 Option B2 (1HI0/B2) &bull; 32 Marks Total (Zero SPaG) &bull; Third Crusade Army, Chateau Gaillard, 1204–15 Baronial Revolt &amp; Regency of 1216</div>
-  </div>
+  <div class="ms-sheet">
+    <header class="ms-header">
+      <div>
+        <div class="ms-kicker"><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Pearson Edexcel GCSE (9–1) History (1HI0)</div>
+        <h1>Hub Summative Mock Paper 3: Third Crusade Army, Chateau Gaillard, 1204–15 Baronial Revolt &amp; Regency of 1216 — Teacher Mark Scheme</h1>
+        <div class="ms-sub">The reigns of King Richard I and King John, 1189–1216 &bull; Boundary: 1189–1216</div>
+      </div>
+      <div class="ms-code-box">
+        <div class="ms-code-val">1HI0/B2</div>
+        <div class="ms-code-meta">32 Marks (0 SPaG)</div>
+        <div class="ms-code-meta">55 minutes</div>
+      </div>
+    </header>
 
-  <div class="q-card">
-    <div class="radar-tag">Key Topic 1.3: Royal Government Under John</div>
-    <div class="q-title">1(a)/(b) Describe two features of how King John’s presence in England changed royal government after 1204. [4 Marks]</div>
-    <div class="clue-box"><strong>Target:</strong> AO1 (4 marks: 2 &times; 2 marks). Award 1 mark for identifying each valid feature and a 2nd mark for accurate supporting historical detail.</div>
-    <div class="model-box">
-      <strong>Feature 1 (2 / 2 Marks):</strong><br>One feature was constant royal travelling and direct supervision of courts: unlike absent Richard, John accompanied judicial Eyres personally through counties, selling costly writs, forest exemptions, and royal pardons directly into the King’s Chamber.<br><br>
-      <strong>Feature 2 (2 / 2 Marks):</strong><br>A second feature was harsher exploitation of sheriffs and Poitevin favourites: replacing some trusted English officials with foreign mercenaries like Peter des Roches and Engelard de Cigogné, John demanded steep annual sheriff ‘increments’ and crushed debtors with arbitrary fines.
+    <div class="ms-overview">
+      <strong>Examiner Marking Principles:</strong> Apply positive best-fit marking strictly within the 1189–1216 boundary. Zero SPaG marks on Paper 2 Booklet B2. Mark Q1(a) and Q1(b) independently (2m each). Full mark schemes for both Question 3 and Question 4 are included.
     </div>
-  </div>
 
-  <div class="q-card">
-    <div class="radar-tag">Key Topic 2.4: Fortress Normandy (1196–98)</div>
-    <div class="q-title">2 Explain why King Richard I built Chateau Gaillard between 1196 and 1198 and why it fell to Philip II in 1204. [12 Marks]</div>
-    <div class="clue-box"><strong>Target:</strong> AO1 (6 marks) &amp; AO2 (6 marks). Responses relying solely on the two stimulus bullets without own knowledge are capped at Level 2 (max 6/12 marks).</div>
-    <table class="level-table">
-      <tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr>
-      <tr><td>Level 4</td><td>10&ndash;12</td><td>Analytical explanation of causation consistently directed at the conceptual focus, deploying precise B2 detail and independent own knowledge across 3 coherent aspects.</td></tr>
-      <tr><td>Level 3</td><td>7&ndash;9</td><td>Clear causal explanation supported by accurate factual detail beyond the stimulus (capped at 8/12 without own knowledge).</td></tr>
-      <tr><td>Level 2</td><td>4&ndash;6</td><td>Some causal explanation or narrative description with implicit links (max 6/12 if stimulus-only).</td></tr>
-      <tr><td>Level 1</td><td>1&ndash;3</td><td>Simple or generalised assertions of causation with limited factual support.</td></tr>
-    </table>
-    <div class="model-box">
-      <strong>Grade 9 Exemplar Model Answer (Level 4 &mdash; 12 / 12 Marks):</strong><br>
-      Richard built Château Gaillard to shield Rouen against French river attacks using advanced crusader engineering, yet it fell in March 1204 when Philip II sustained an eight-month siege while demoralised King John failed to relieve the garrison.<br><br>First, following his 1194 release, Richard identified Les Andelys on a steep cliff loop above the River Seine as the indispensable bottleneck protecting Normandy’s capital Rouen after Philip seized border castles like Gisors. Pouring £12,000–£20,000 into completing the fortress in barely two years (1196–98), Richard combined lessons from Outremer: three concentric rings of ditches and courtyards, curved fluted donjon walls deflecting catapult stones, and overhanging stone machicolations for dropping scalding missiles.<br><br>Second, Château Gaillard fell in 1203–04 not because stone architecture failed, but because Philip II sealed off every lifeline during an eight-month river blockade. Cutting river chain booms and fortifying nearby meadows with wooden palisades after autumn 1203, Philip starved Constable Roger de Lacy’s garrison—forcing de Lacy to expel 400 screaming civilians—before French miners crept through a chapel latrine chute to open the outer and inner baileys by 6 March 1204.<br><br>Finally, from my own knowledge, King John’s political isolation after Prince Arthur’s 1203 murder prevented any English rescue force reaching Les Andelys. A brief amphibious attack across the Seine stalled clumsily in August 1203, and rather than rallying loyal barons for a field relief, John fled back to England in December 1203—leaving brave Roger de Lacy stranded until Normandy capitulated.
-    </div>
-  </div>
+    <section class="ms-section">
+    <div class="ms-section-bar">Paper 2 British Depth Study: The reigns of King Richard I and King John, 1189–1216 (32 Marks)</div>
+    
+    <article class="ms-question ms-keep-together" data-q-id="1a" data-rubric-key="edexcel_1hi0.p2b_q1_feature_2m">
+      <div class="q-header">
+        <h2>Question 1(a) — Key Feature</h2>
+        <span class="marks-badge">2 Marks &bull; AO1: 2 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Describe one feature of how King John’s presence in England changed royal government after 1204.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Key Feature (Depth Study) Marking Grid">
+        <thead><tr><th style="width:14%;">Mark</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-mks">0</td><td>No rewardable material.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-mks">1</td><td>Identifies one valid feature relevant to the question prompt, without supporting detail.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-mks">2</td><td>Identifies one valid feature and adds accurate, specific supporting detail that directly supplements it.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Award 1 mark for identifying a valid feature plus 1 mark for accurate supplementary detail strictly inside the depth-study date boundary. Mark (a) and (b) independently.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Unlike absentee Richard, John stayed permanently in England after losing Normandy in 1204.</li>
+            <li>He travelled constantly across shires holding royal courts personally and auditing local sheriffs.</li>
+            <li>Closer royal oversight raised justice revenue but irritated barons accustomed to ruling freely.</li>
+            <li>John expanded permanent Chancery and Exchequer records to track every debt and royal fine.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_feature_2" data-marks="2" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 2/2 Marks</span>
+            <span class="ms-wagoll-wc">34 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One feature was John’s constant personal oversight of royal justice and sheriffs. Remaining in England after 1204, John travelled across shires hearing cases himself, raising court income while angering barons used to greater independence.</p>
+          </div>
+        </div>
+    </article>
 
-  <div class="q-card">
-    <div class="radar-tag">Key Topic 3.2: Collapse of Crown–Baron Relations (1204–15) &bull; Question 3 [16 Marks &mdash; Zero SPaG]</div>
-    <div class="q-title">Question 3 ‘Military defeat at Bouvines in 1214 was more important than King John’s financial demands in causing the 1215 baronial rebellion.’ How far do you agree? Explain your answer. [16 Marks]</div>
-    <div class="clue-box"><strong>Target:</strong> AO1 (6 marks) &amp; AO2 (10 marks). Note: Paper 2 Booklet B carries <strong>0 SPaG marks</strong>. Responses without own knowledge beyond the stimulus bullets cannot progress above Level 2 (max 8/16 marks).</div>
-    <table class="level-table">
-      <tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr>
-      <tr><td>Level 4</td><td>13&ndash;16</td><td>Sustained evaluative judgement applying explicit criteria throughout to weigh the stated factor against counter-factors, supported by precise wide-ranging B2 knowledge.</td></tr>
-      <tr><td>Level 3</td><td>9&ndash;12</td><td>Balanced explanation analysing both sides with accurate own knowledge and an overall judgement.</td></tr>
-      <tr><td>Level 2</td><td>5&ndash;8</td><td>Some analytical explanation with implicit evaluation (stimulus-only responses capped at 8/16).</td></tr>
-      <tr><td>Level 1</td><td>1&ndash;4</td><td>Simple or generalised assertions with little supporting detail.</td></tr>
-    </table>
-    <div class="model-box">
-      <strong>Grade 9 Exemplar Model Answer (Level 4 &mdash; 16 / 16 Marks):</strong><br>
-      The crushing defeat at Bouvines in July 1214 proved the decisive immediate trigger that united rebellious barons around armed action, yet John’s ten-year financial extortion and arbitrary cruelty were more fundamental causes because they had created widespread anger and distrust long before 1214.<br><br>Strong evidence confirms Bouvines’ decisive role as the spark for 1215 revolt. Having bled England white for a grand two-pronged alliance against France—costing roughly 200,000 marks raised from scutages, Church confiscations, and Jews—John himself fled at Roche-au-Moine while Philip II Augustus annihilated Otto IV’s Anglo-Flemish coalition at Bouvines on 27 July 1214. Returning empty-handed, John suffered a humiliating tax strike when northern barons openly refused his fresh 1214 Poitou scutage.<br><br>Equally clear, however, is that Bouvines fell on explosive dry tinder soaked by a decade of relentless fiscal exploitation since 1204. Rather than sharing war losses or consulting peers, John demanded eleven scutages in sixteen years, charged ruinous inheritance reliefs (such as 7,000 marks from Nicholas de Stuteville), raised sheriff increments, and imposed the national 1207 Thirteenth—convincing barons John used England purely as a war-chest.<br><br>Moreover, from my own knowledge, arbitrary cruelty toward noble families turned fiscal anger into mortal fear even before 1214. Starving Maud de Braose and her son at Windsor in 1210 over unpaid debts, demanding barons’ children as hostages, and advancing greedy Poitevin mercenaries alienated peers—proven when rebels already plotted John’s assassination in 1212. Overall, Bouvines snapped baronial patience by proving taxes bought defeat rather than Normandy, yet financial extortion and arbitrary power built the coalition that marched on London in May 1215.
-    </div>
-  </div>
+    <article class="ms-question ms-keep-together" data-q-id="1b" data-rubric-key="edexcel_1hi0.p2b_q1_feature_2m">
+      <div class="q-header">
+        <h2>Question 1(b) — Key Feature</h2>
+        <span class="marks-badge">2 Marks &bull; AO1: 2 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Describe one feature of knight service in England between 1189 and 1216.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Key Feature (Depth Study) Marking Grid">
+        <thead><tr><th style="width:14%;">Mark</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-mks">0</td><td>No rewardable material.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-mks">1</td><td>Identifies one valid feature relevant to the question prompt, without supporting detail.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-mks">2</td><td>Identifies one valid feature and adds accurate, specific supporting detail that directly supplements it.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Award 1 mark for identifying a valid feature plus 1 mark for accurate supplementary detail strictly inside the depth-study date boundary. Mark (a) and (b) independently.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Tenants-in-chief owed the king a fixed quota of armoured knights for forty days yearly.</li>
+            <li>Barons increasingly paid scutage cash fines instead of supplying soldiers in person.</li>
+            <li>Knights fought with chainmail, kites or heater shields, lances, and expensive trained warhorses.</li>
+            <li>Shorter forty-day limits struggled to sustain long overseas wars in Normandy or during Crusades.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_feature_2" data-marks="2" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 2/2 Marks</span>
+            <span class="ms-wagoll-wc">32 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One feature was the annual quota of forty days’ military service owed by tenants-in-chief. Because overseas wars lasted longer, kings increasingly accepted cash payments called scutage to hire paid mercenary troops instead.</p>
+          </div>
+        </div>
+    </article>
 
-  <div class="q-card">
-    <div class="radar-tag">Key Topic 3.4: 1216 Succession &amp; William Marshal &bull; Question 4 [16 Marks &mdash; Zero SPaG]</div>
-    <div class="q-title">Question 4 ‘William Marshal’s Bristol reissue of Magna Carta was the main reason England rejected Prince Louis’s invasion by late 1216.’ How far do you agree? Explain your answer. [16 Marks]</div>
-    <div class="clue-box"><strong>Target:</strong> AO1 (6 marks) &amp; AO2 (10 marks). Mark using the identical 16-mark Level 1&ndash;4 tariff above (0 SPaG marks).</div>
-    <div class="model-box">
-      <strong>Grade 9 Exemplar Model Answer (Level 4 &mdash; 16 / 16 Marks):</strong><br>
-      Reissuing Magna Carta at Bristol in November 1216 gave William Marshal the crucial political weapon that fractured Prince Louis’s baronial alliance, though that conciliation only became decisive alongside King John’s death in October 1216 and royalist military victories at Lincoln and Sandwich in 1217.<br><br>Powerful evidence demonstrates the political genius of Marshal’s Bristol Charter. Crowned hastily at Gloucester Abbey on 28 October 1216 with his mother’s gold circlet, young Henry III inherited a kingdom half-occupied by French Prince Louis and rebel English lords. Serving as veteran "Rector" (Protector) alongside Papal Legate Guala, Marshal reissued Magna Carta on 12 November 1216—dropping controversial Clause 61 yet guaranteeing traditional baronial liberties—which removed rebels’ remaining moral excuse to obey a foreign Capetian prince.<br><br>Equally essential, however, was King John’s unexpected death at Newark Castle on 18–19 October 1216 after losing his baggage train crossing the Wash. English barons had invited Louis largely out of deep personal hatred and terror of John’s cruelty; once an innocent nine-year-old child wore the crown, French arrogance inside Louis’s camp looked far more threatening than loyal English regents.<br><br>Finally, from my own knowledge, sharp steel settled the civil war in summer 1217 where parchment left diehard rebels stubborn. Castellan Nicola de la Haye held Lincoln Castle heroically until seventy-year-old William Marshal stormed Lincoln’s streets in the May 1217 "Fair of Lincoln", before Hubert de Burgh’s ships crippled Eustace the Monk’s French supply fleet off Sandwich in August 1217—forcing Louis to abandon England under the Treaty of Lambeth. Overall, John’s death opened the door and Lincoln/Sandwich sealed victory, yet Marshal’s Bristol Charter was pivotal in peeling English barons back to Henry III.
-    </div>
-  </div>
+    <article class="ms-question" data-q-id="2" data-rubric-key="edexcel_1hi0.p2b_q2_explain_12m">
+      <div class="q-header">
+        <h2>Question 2 — Explain Why</h2>
+        <span class="marks-badge">12 Marks &bull; AO1: 6 marks • AO2: 6 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Explain why King Richard I built Chateau Gaillard between 1196 and 1198 and why it fell to Philip II in 1204.</div>
+      <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> innovative concentric stone engineering overlooking the Seine &bull; eight-month blockade and King John’s failure to relieve the castle <em>(plus information of your own)</em></div>
+      
+      <table class="ms-rubric-table" aria-label="Explain Why (Depth Study) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–3</td><td>Simple or generalised comment on causation; limited, unspecific historical knowledge.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">4–6</td><td>Identifies and describes reasons using accurate detail, but analytical links to the question focus remain implicit.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">7–9</td><td>Explains causes clearly with accurate, relevant knowledge. Note: fewer than three aspects of content caps responses at 8/12.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">10–12</td><td>Analytical explanation with a consistent line of reasoning across at least three distinct aspects, supported by precise, wide-ranging knowledge.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Three-aspect ceiling: fewer than three distinct aspects caps responses at Level 3 (max 8/12). Use three PEEL paragraphs covering both stimulus prompts plus one own-knowledge factor.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>After Philip seized border forts like Gisors, Rouen needed a powerful barrier on the Seine.</li>
+            <li>Richard spent roughly £12,000–£20,000 at Les Andelys using concentric walls and curved fluted towers.</li>
+            <li>Overhanging stone machicolations let defenders drop rocks and scalding pitch onto attackers.</li>
+            <li>Philip II used river chains and wooden palisades during an eight-month siege from autumn 1203.</li>
+            <li>Roger de Lacy expelled around 400 starving townspeople before miners entered through a latrine chute.</li>
+            <li>John’s failed August 1203 river attack and return to England left the garrison isolated.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_12m_explain" data-marks="12" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 12/12 Marks</span>
+            <span class="ms-wagoll-wc">281 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One reason Richard I built Château Gaillard between 1196 and 1198 was to shield Rouen using advanced concentric stone engineering after his return from captivity. King Philip II had already seized frontier forts such as Gisors, leaving Normandy’s capital exposed along the River Seine. Spending roughly twelve to twenty thousand pounds at Les Andelys, Richard applied lessons learnt in the Holy Land to complete the fortress in only two years. Three rings of walls and ditches, curved fluted tower stones designed to deflect catapult rocks, and overhanging machicolations for dropping missiles made it nearly unbeatable by direct assault. Therefore, advanced design aimed to halt French river invasions.</p>
+            <p>A second reason Château Gaillard fell in March 1204 was Philip II’s patient eight-month blockade that starved the garrison out. Knowing storming stone cliffs would kill thousands, Philip cut river supply chains, surrounded the meadows with wooden palisades, and dug siege lines from autumn 1203. Trapped Constable Roger de Lacy ran so short of food he forced roughly four hundred hungry civilians out into the ditches. Eventually, French soldiers crept up a chapel latrine chute to open the inner gates on 6 March 1204. Consequently, relentless starvation broke a fortress direct force struggled to crack.</p>
+            <p>A third reason it fell was King John’s political isolation and failure to relieve the garrison. After the likely murder of Arthur in 1203 cost him Breton and Norman trust, John lacked loyal barons willing to risk a major field battle. A clumsy river rescue attempt stalled in August 1203, and by December John sailed back to England instead of fighting on. As a result, brilliant engineering protected Rouen only while a strong leader stayed behind to rescue it.</p>
+          </div>
+        </div>
+    </article>
 
-  <footer style="margin-top: 18px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 0.76rem; color: #64748b; text-align: center;">
-    Edexcel &amp; Pearson Edexcel are registered trademarks of Pearson Education Ltd. Independent publication authored by The History Revision Hub; not endorsed by Pearson.
-  </footer>
+    <article class="ms-question" data-q-id="3" data-rubric-key="edexcel_1hi0.p2b_q34_agree_16m">
+      <div class="q-header">
+        <h2>Question 3 (EITHER) — Evaluative Essay (0 SPaG)</h2>
+        <span class="marks-badge">16 Marks &bull; AO1: 6 marks • AO2: 10 marks • 0 SPaG</span>
+      </div>
+      <div class="q-stem">‘Military defeat at Bouvines in 1214 was more important than King John’s financial demands in causing the 1215 baronial rebellion.’ How far do you agree? Explain your answer.</div>
+      <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> Philip II’s triumph at the Battle of Bouvines (July 1214) &bull; eleven scutages, feudal reliefs, and arbitrary power <em>(plus information of your own)</em></div>
+      
+      <table class="ms-rubric-table" aria-label="Evaluative Judgement Essay (0 SPaG) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–4</td><td>Simple or generalised answer with limited knowledge and little attempt to weigh arguments or reach a judgement.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">5–8</td><td>Describes relevant developments using accurate knowledge; judgement is simple or unsubstantiated.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">9–12</td><td>Explains arguments on both sides with accurate knowledge and a reasoned judgement. Note: fewer than three distinct aspects caps responses at 11/16.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">13–16</td><td>Sustained analytical evaluation weighing at least three distinct aspects and counter-arguments using clear criteria and precise knowledge to reach a justified verdict.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Zero SPaG marks on Paper 2 Booklet B. Fewer than three distinct aspects caps responses at Level 3 (max 11/16). Answer EITHER Question 3 OR Question 4.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>John poured roughly 200,000 marks into a grand 1214 coalition aiming to win back Normandy.</li>
+            <li>Philip II crushed Otto IV’s allied army at Bouvines on 27 July 1214 while John fled Roche-au-Moine.</li>
+            <li>Northern barons refused John’s fresh 1214 Poitou scutage, turning failure into open defiance.</li>
+            <li>Since 1204 John levied eleven scutages total across his reign, harsh reliefs, and the 1207 Thirteenth.</li>
+            <li>High inheritance fees such as 7,000 marks from Nicholas de Stuteville drained noble wealth.</li>
+            <li>Arbitrary cruelty including Maud de Braose’s starvation in 1210 triggered the 1212 murder plot.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_16m_agree" data-marks="16" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 16/16 Marks</span>
+            <span class="ms-wagoll-wc">334 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>I disagree that military defeat at Bouvines in July 1214 was more important than King John’s financial demands in causing the 1215 rebellion. Bouvines acted as the immediate trigger that sparked open refusal, yet a decade of heavy taxes and arbitrary royal cruelty built the baronial coalition long before 1214.</p>
+            <p>On the one hand, Bouvines gave angry nobles a sudden breaking point. John spent roughly two hundred thousand marks drawn from scutages, Church seizures, and Jews to build a grand alliance attacking France from two sides. Instead, John fled from Roche-au-Moine while Philip II shattered Emperor Otto IV’s coalition army at Bouvines on 27 July 1214. Returning defeated and penniless, John demanded yet another Poitou scutage. Northern barons flatly refused to pay, proving defeat had wrecked his remaining military prestige.</p>
+            <p>On the other hand, Bouvines only struck so hard because relentless financial demands had exhausted noble patience since 1204. Without consulting barons properly or winning back French lands, John collected eleven scutages during his reign, imposed the 1207 Thirteenth, raised sheriff payments, and charged crushing inheritance reliefs such as seven thousand marks from Nicholas de Stuteville. Many lords concluded John treated England simply as a private war-chest rather than a kingdom governed by custom and fair law.</p>
+            <p>Moreover, John’s arbitrary cruelty toward noble families turned financial anger into genuine terror well before Bouvines happened. Starving Maud de Braose and her son to death at Windsor in 1210 over unpaid debts, demanding nobles’ children as loyalty hostages, and promoting greedy foreign mercenaries such as Engelard de Cigogné convinced barons no family stayed safe. Remarkably, northern peers had already plotted to assassinate John back in 1212, proving deep opposition existed two full years before Bouvines.</p>
+            <p>Overall, judging by long-term causes versus immediate sparks, financial exploitation and arbitrary power mattered far more than Bouvines alone. Defeat in July 1214 gave rebels the courage to say no together, yet ten years of harsh taxes and deep fear created the angry army that marched into London in May 1215.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="4" data-rubric-key="edexcel_1hi0.p2b_q34_agree_16m">
+      <div class="q-header">
+        <h2>Question 4 (OR) — Evaluative Essay (0 SPaG)</h2>
+        <span class="marks-badge">16 Marks &bull; AO1: 6 marks • AO2: 10 marks • 0 SPaG</span>
+      </div>
+      <div class="q-stem">‘William Marshal’s Bristol reissue of Magna Carta was the main reason England rejected Prince Louis’s invasion by late 1216.’ How far do you agree? Explain your answer.</div>
+      <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> reissuing Magna Carta in November 1216 for nine-year-old Henry III &bull; King John’s death and Papal Legate Guala’s crusader rally <em>(plus information of your own)</em></div>
+      
+      <table class="ms-rubric-table" aria-label="Evaluative Judgement Essay (0 SPaG) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–4</td><td>Simple or generalised answer with limited knowledge and little attempt to weigh arguments or reach a judgement.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">5–8</td><td>Describes relevant developments using accurate knowledge; judgement is simple or unsubstantiated.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">9–12</td><td>Explains arguments on both sides with accurate knowledge and a reasoned judgement. Note: fewer than three distinct aspects caps responses at 11/16.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">13–16</td><td>Sustained analytical evaluation weighing at least three distinct aspects and counter-arguments using clear criteria and precise knowledge to reach a justified verdict.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Zero SPaG marks on Paper 2 Booklet B. Fewer than three distinct aspects caps responses at Level 3 (max 11/16). Answer EITHER Question 3 OR Question 4.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Marshal reissued Magna Carta at Bristol on 12 November 1216 without the hated Clause 61.</li>
+            <li>Promising traditional liberties gave English rebels a face-saving reason to leave Prince Louis.</li>
+            <li>King John died at Newark Castle on 18–19 October 1216 after losing his baggage across the Wash.</li>
+            <li>Nine-year-old Henry III was crowned at Gloucester on 28 October 1216, removing personal hatred.</li>
+            <li>Papal Legate Guala declared war against Louis a holy crusade and excommunicated his supporters.</li>
+            <li>Stubborn royalist defence of Dover and Lincoln Castles blocked Louis from securing total victory.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_16m_agree" data-marks="16" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 16/16 Marks</span>
+            <span class="ms-wagoll-wc">341 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>I largely agree that William Marshal’s Bristol reissue of Magna Carta played a central part in turning England against Prince Louis by late 1216. King John’s death opened the door and Papal Legate Guala brought vital Church pressure, yet reissuing the charter directly gave English rebels a trusted reason to back young Henry III.</p>
+            <p>On the one hand, the Bristol reissue on 12 November 1216 was a masterstroke of political reconciliation. Appointed Protector of nine-year-old King Henry III after his hurried Gloucester coronation on 28 October, veteran knight William Marshal reissued Magna Carta in the boy king’s name. Dropping the unworkable Clause 61 while confirming fair feudal reliefs, justice, and liberties reassured moderate barons. Rebels no longer needed a French prince to defend English law, peeling wary nobles steadily away from Louis’s camp during winter 1216.</p>
+            <p>On the other hand, that political offer worked only because King John’s unexpected death at Newark Castle on 18 to 19 October 1216 removed the main reason barons had rebelled. Having lost his treasure wagons crossing the Wash, John died hated and distrusted by half the nobility. Replacing a cruel adult tyrant with an innocent nine-year-old child suddenly made supporting a foreign Capetian invader feel disloyal and dangerous, especially once French nobles started expecting English estates as rewards.</p>
+            <p>Equally vital by late 1216 was Papal Legate Guala’s crusading campaign alongside stubborn royalist castle defences. Guala crowned Henry with papal authority, excommunicated Louis’s followers, and gave royalist soldiers white crusader crosses, turning resistance into a sacred duty. Meanwhile, Hubert de Burgh held Dover Castle against French siege engines and Nicola de la Haye defended Lincoln Castle fiercely, denying Louis full control of England before winter closed in and setting up royalist victory the next year.</p>
+            <p>Overall, judging by how quickly rebel morale shifted after October 1216, John’s death made peace possible while Marshal’s Bristol charter actually rebuilt trust. Guala’s crusade and strong castle garrisons kept the war alive, yet reissuing Magna Carta was the strongest reason wavering English lords began rejecting Prince Louis by late 1216.</p>
+          </div>
+        </div>
+    </article>
+  </section>
+
+    <footer class="ms-footer">
+      HistoryStep • Independent Practice Resource (aligned to Pearson Edexcel GCSE History 1HI0) • Not affiliated with or endorsed by Pearson Education Ltd.
+    </footer>
+  </div>
 </body>
 </html>

@@ -1,106 +1,653 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
- <meta charset="UTF-8">
- <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <title>Teacher Mark Scheme: Hub Practice Paper 3 | The History Revision Hub</title>
- <style>
-    * { box-sizing: border-box; font-family: 'Open Sans', Arial, sans-serif; }
-    body { margin: 0; padding: 25px; background: #f8fafc; color: #0f172a; max-width: 900px; margin: 0 auto; }
-   .banner { background: linear-gradient(135deg, #1e3a8a 0%, #0f172a 100%); color: white; padding: 25px; border-radius: 10px; margin-bottom: 25px; }
-   .q-card { background: white; border: 1.5px solid #cbd5e1; border-radius: 8px; padding: 20px; margin-bottom: 20px; box-shadow: 0 2px 6px rgba(0,0,0,0.04); }
-   .q-title { font-weight: 800; font-size: 1.1rem; color: #1e3a8a; margin-bottom: 8px; }
-   .clue-box { background: #eff6ff; border-left: 4px solid #3b82f6; padding: 10px 14px; border-radius: 4px; font-size: 0.9rem; margin-bottom: 12px; }
-   .model-box { background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 6px; font-size: 0.95rem; line-height: 1.6; white-space: pre-wrap; }
-   .print-btn { background: #0284c7; color: white; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-weight: 600; margin-bottom: 15px; }
-    @media print {.no-print { display: none !important; } body { padding: 0; background: white; }.q-card { box-shadow: none; border: 1px solid #ccc; page-break-inside: avoid; } }
- 
-   .ms-level-grid { width: 100%; border-collapse: collapse; margin: 10px 0 12px 0; font-family: Arial, Helvetica, sans-serif; font-size: 8.1pt; line-height: 1.32; color: #0f172a; page-break-inside: avoid; break-inside: avoid; }
-   .ms-level-grid caption { caption-side: top; text-align: left; font-weight: 800; font-size: 7.8pt; text-transform: uppercase; letter-spacing: 0.45px; color: #1e3a8a; margin-bottom: 4px; }
-   .ms-level-grid th { background: #0f172a; color: #ffffff; padding: 5px 8px; text-align: left; border: 1px solid #0f172a; font-weight: 700; font-size: 7.9pt; }
-   .ms-level-grid td { border: 1px solid #cbd5e1; padding: 5px 8px; vertical-align: top; background: #ffffff; }
-   .ms-level-grid tr:nth-child(even) td { background: #f8fafc; }
-   .ms-level-grid td.lvl { width: 14%; font-weight: 800; white-space: nowrap; color: #0f172a; }
-   .ms-level-grid td.mks { width: 10%; font-weight: 700; text-align: center; white-space: nowrap; color: #1e3a8a; }
- </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="hs-ms-schema" content="canonical-v1">
+  <meta name="hs-ms-board" content="edexcel_1hi0">
+  <meta name="hs-ms-unit" content="usa">
+  <meta name="hs-ms-total-marks" content="52">
+  <meta name="hs-ms-spag-marks" content="4">
+  <title>Mock Paper 3: 1954–60 Growth &amp; Vietnam Air War / Morale — Teacher Mark Scheme | HistoryStep</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    @page { size: A4 portrait; margin: 11mm 12mm 13mm 12mm; }
+    body {
+      margin: 0 auto;
+      padding: 16px;
+      max-width: 210mm;
+      font-family: 'Inter', -apple-system, 'Segoe UI', Arial, sans-serif;
+      font-size: 8.6pt;
+      line-height: 1.42;
+      color: #0f172a;
+      background: #f1f5f9;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+    .no-print {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 10px;
+    }
+    .no-print a { color: #0f284e; text-decoration: none; font-weight: 700; font-size: 8.8pt; }
+    .no-print button {
+      background: #0f284e;
+      color: #ffffff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 8.4pt;
+      cursor: pointer;
+    }
+    .ms-sheet {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 16px 18px;
+    }
+    .ms-header {
+      background: #0f284e;
+      color: #ffffff;
+      border-radius: 5px;
+      padding: 13px 16px;
+      margin-bottom: 10px;
+      border-bottom: 4px solid #991b1b;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .ms-kicker {
+      font-size: 7pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #e2e8f0;
+      margin-bottom: 3px;
+    }
+    .ms-header h1 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 13.8pt;
+      font-weight: 700;
+      line-height: 1.22;
+      margin: 0 0 4px 0;
+      color: #ffffff;
+    }
+    .ms-sub { font-size: 8pt; color: #f1f5f9; }
+    .ms-code-box {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 4px;
+      padding: 6px 10px;
+      text-align: right;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ms-code-val { font-size: 11.5pt; font-weight: 900; line-height: 1.15; }
+    .ms-code-meta { font-size: 7.4pt; color: #f1f5f9; margin-top: 2px; font-weight: 600; }
+    .ms-overview {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #0f284e;
+      border-radius: 4px;
+      padding: 7px 11px;
+      font-size: 7.7pt;
+      color: #334155;
+      margin-bottom: 12px;
+      line-height: 1.38;
+    }
+    .ms-section-bar {
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 8.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 6px 11px;
+      border-radius: 4px;
+      margin: 12px 0 9px 0;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .ms-section-break { margin-top: 14px; }
+    .ms-sources-panel {
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      border-radius: 4px;
+      padding: 8px 11px;
+      margin-bottom: 11px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-panel-kicker {
+      font-size: 7.1pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0f284e;
+      margin-bottom: 6px;
+    }
+    .ms-src-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 9px;
+      margin-bottom: 6px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-src-card:last-child { margin-bottom: 0; }
+    .ms-src-label { font-size: 7.6pt; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
+    .ms-src-prov { font-weight: 500; color: #475569; font-style: italic; }
+    .ms-src-img-wrap { margin: 4px 0; text-align: center; }
+    .ms-src-img-wrap img { max-width: 100%; max-height: 145px; object-fit: contain; border: 1px solid #cbd5e1; border-radius: 2px; }
+    .ms-src-text { font-family: 'Lora', Georgia, 'Times New Roman', serif; font-size: 7.8pt; line-height: 1.4; color: #1e293b; }
+    .ms-question {
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      background: #ffffff;
+    }
+    .ms-keep-together { break-inside: avoid; page-break-inside: avoid; }
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 2px solid #0f284e;
+      padding-bottom: 4px;
+      margin-bottom: 7px;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .q-header h2 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 10.6pt;
+      font-weight: 700;
+      color: #0f284e;
+      margin: 0;
+    }
+    .marks-badge {
+      background: #991b1b;
+      color: #ffffff;
+      font-size: 7pt;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .q-stem {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3.5px solid #0f284e;
+      padding: 6px 9px;
+      border-radius: 3px;
+      margin-bottom: 7px;
+      line-height: 1.38;
+      break-inside: avoid;
+      break-after: avoid;
+    }
+    .ms-stimulus {
+      font-size: 7.7pt;
+      color: #334155;
+      margin: 0 0 7px 0;
+      padding: 4px 8px;
+      background: #f8fafc;
+      border: 1px dashed #94a3b8;
+      border-radius: 3px;
+    }
+    .ms-followup-stems {
+      border: 1px solid #64748b;
+      border-radius: 3px;
+      overflow: hidden;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      font-weight: 700;
+      color: #1e293b;
+      break-inside: avoid;
+    }
+    .ms-followup-stems div { padding: 3.5px 8px; border-bottom: 1px solid #cbd5e1; background: #f8fafc; }
+    .ms-followup-stems div:last-child { border-bottom: none; }
+    .ms-rubric-table, .ms-spag-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 0 5px 0;
+      font-size: 7.4pt;
+      line-height: 1.32;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-rubric-table th, .ms-spag-table th {
+      background: #0f284e;
+      color: #ffffff;
+      text-align: left;
+      padding: 4px 6px;
+      font-size: 7.1pt;
+      font-weight: 700;
+      border: 1px solid #0f284e;
+    }
+    .ms-rubric-table td, .ms-spag-table td {
+      padding: 4px 6px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+    .ms-lvl { font-weight: 800; white-space: nowrap; color: #0f172a; }
+    .ms-mks { font-weight: 700; text-align: center; white-space: nowrap; color: #0f284e; }
+    .ms-ceiling-note {
+      font-size: 7pt;
+      color: #475569;
+      margin: 0 0 7px 0;
+      line-height: 1.32;
+      font-style: italic;
+    }
+    .ms-indicative {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 10px;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      line-height: 1.35;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-box-label {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0f284e;
+      margin-bottom: 3px;
+    }
+    .ms-indicative ul { margin: 0; padding-left: 15px; }
+    .ms-indicative li { margin-bottom: 2px; }
+    .ms-indicative li:last-child { margin-bottom: 0; }
+    .ms-wagoll {
+      background: #fffdfb;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #991b1b;
+      border-radius: 3px;
+      padding: 8px 11px;
+      margin-bottom: 4px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-wagoll-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 3px;
+      margin-bottom: 5px;
+      gap: 8px;
+    }
+    .ms-wagoll-badge {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #991b1b;
+    }
+    .ms-wagoll-wc { font-size: 6.8pt; font-weight: 700; color: #64748b; white-space: nowrap; }
+    .ms-wagoll-prose {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 8.3pt;
+      line-height: 1.44;
+      color: #1e293b;
+    }
+    .ms-wagoll-prose p { margin: 0 0 6px 0; }
+    .ms-wagoll-prose p:last-child { margin-bottom: 0; }
+    .ms-option-block {
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px dashed #94a3b8;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-option-block:first-of-type { margin-top: 6px; }
+    .ms-option-head {
+      font-size: 8.1pt;
+      color: #0f284e;
+      margin: 0 0 5px 0;
+      line-height: 1.32;
+    }
+    .ms-footer {
+      border-top: 1px solid #cbd5e1;
+      padding-top: 6px;
+      margin-top: 10px;
+      font-size: 6.9pt;
+      color: #475569;
+      text-align: center;
+      line-height: 1.35;
+    }
+    @media print {
+      body { padding: 0; max-width: none; background: #ffffff; }
+      .no-print { display: none !important; }
+      .ms-sheet { border: none; border-radius: 0; padding: 0; }
+      .ms-section-break { page-break-before: auto; break-before: auto; }
+    }
+  </style>
 </head>
-<body>
- <div class="no-print" style="display: flex; justify-content: space-between; align-items: center;">
-    <a href="/#unit=usa&view=mock-exams" style="color: #0284c7; text-decoration: none; font-weight: bold;">← Back to Mock Exams Hub</a>
-    <button class="print-btn" onclick="window.print()">🖨️ Print Teacher Mark Scheme</button>
- </div>
+<body data-department-name="The History Department">
+  <div class="no-print">
+    <a href="/?unit=usa&amp;view=mock-exams">&larr; Back to Mock Exams Hub</a>
+    <button type="button" onclick="window.print()">Print / Save A4 PDF</button>
+  </div>
 
- <div class="banner">
-    <div style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em; color: #93c5fd; font-weight: 700;">The History Revision Hub &bull; GCSE History Mark Scheme</div>
-    <h1 style="margin: 6px 0 0 0; font-size: 1.6rem;">Hub Practice Paper 3</h1>
-    <div style="margin-top: 6px; font-size: 0.95rem; color: #cbd5e1;">Paper 3: Conflict at Home and Abroad: the USA, 1954–75 (1HI0/33)</div>
- </div>
+  <div class="ms-sheet">
+    <header class="ms-header">
+      <div>
+        <div class="ms-kicker"><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Pearson Edexcel GCSE (9–1) History (1HI0)</div>
+        <h1>Mock Paper 3: 1954–60 Growth &amp; Vietnam Air War / Morale — Teacher Mark Scheme</h1>
+        <div class="ms-sub">The USA, 1954–75: Conflict at Home and Abroad &bull; Boundary: 1954–75</div>
+      </div>
+      <div class="ms-code-box">
+        <div class="ms-code-val">1HI0/33</div>
+        <div class="ms-code-meta">52 Marks (48 Content + 4 SPaG)</div>
+        <div class="ms-code-meta">1 hour 30 minutes</div>
+      </div>
+    </header>
 
- <!-- Question 1 -->
- <div class="q-card">
-    <div class="q-title">Question 1: Inference from Source A (4 Marks)</div>
-    <div class="clue-box"><strong>Target:</strong> AO3 (4 marks). Award 1 mark for each valid inference, up to 2. Award 1 mark for each corresponding quote/detail, up to 2.</div>
-    <table class="ms-level-grid"><caption>Edexcel 1HI0 P3 &bull; Q1 Marking Grid &mdash; Source A Inference (AO3 &bull; 4 Marks)</caption><thead><tr><th>Award</th><th>Marks</th><th>Descriptor</th></tr></thead><tbody><tr><td class="lvl">Inference 1</td><td class="mks">1 + 1</td><td>1 mark for a valid deduction from Source A in own words + 1 mark for a matching quote or detail from Source A.</td></tr><tr><td class="lvl">Inference 2</td><td class="mks">1 + 1</td><td>1 mark for a second distinct deduction from Source A in own words + 1 mark for a matching quote or detail from Source A.</td></tr></tbody></table>
-    <div class="model-box"><strong>Sample Acceptable Inferences (the March on Washington (1963)):</strong>
-• <strong>Inference 1:</strong> The march was a massive, disciplined demonstration that brought together a diverse coalition of Americans.
- - <em>Detail from source:</em> "More than 200,000 Americans, black and white, gathered peacefully... uniting religious leaders, labor unionists, students, and citizens from every corner of the country..."
+    <div class="ms-overview">
+      <strong>Examiner Marking Principles:</strong> Apply positive best-fit marking across Section A (16 marks) and Section B (36 marks, including 4 SPaG on Question 3d). Zero own knowledge is credited on Question 1; Question 3(b) assesses interpretations only; Question 3(d) evaluates Interpretation 2 using both interpretations, own knowledge within 1954–75, and how views are conveyed.
+    </div>
 
-• <strong>Inference 2:</strong> The march was aimed directly at demanding immediate political action on civil rights and economic opportunities.
- - <em>Detail from source:</em> "carrying banners demanding equal rights, integrated schools, and decent jobs... in a single unified appeal to Congress and the nation."</div>
- </div>
+    <section class="ms-section">
+    <div class="ms-section-bar">Section A: Modern Depth Study — The USA, 1954–75 (16 Marks)</div>
+    <div class="ms-sources-panel">
+      <div class="ms-panel-kicker">Sources &amp; Interpretations Reference</div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Source A <span class="ms-src-prov">&mdash; From a report in The New York Times, 29 August 1963, describing the March on Washington for Jobs and Freedom.</span></div>
+          
+          <div class="ms-src-text">&quot;More than 200,000 Americans, black and white, gathered peacefully in the shadow of the Lincoln Memorial today. They walked arm in arm down Constitution Avenue, singing freedom songs and carrying banners demanding equal rights, integrated schools, and decent jobs. The massive gathering was completely disciplined and orderly, uniting religious leaders, labor unionists, students, and citizens from every corner of the country in a single unified appeal to Congress and the nation.&quot;</div>
+        </div>
+    </div>
+    <article class="ms-question ms-keep-together" data-q-id="1" data-rubric-key="edexcel_1hi0.p3_q1_inference_4m">
+      <div class="q-header">
+        <h2>Question 1 — Source A Inference</h2>
+        <span class="marks-badge">4 Marks &bull; AO3: 4 marks (2 × 2m, 0 SPaG)</span>
+      </div>
+      <div class="q-stem">Give two things you can infer from Source A about the March on Washington (1963).</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Source A Inference Marking Grid">
+        <thead><tr><th style="width:14%;">Element</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">No credit</td><td class="ms-mks">0</td><td>Copies or paraphrases the source without making an inference, or relies on outside knowledge.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Inference</td><td class="ms-mks">1 per</td><td>Valid deduction in the candidate's own words going beyond what is literally stated (up to 2 marks).</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Support</td><td class="ms-mks">1 per</td><td>Relevant short quotation or concrete detail from Source A supporting that inference (up to 2 marks).</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Award 1m for a valid inference in the pupil's own words + 1m for a supporting detail/quote from Source A (twice). Zero credit for own knowledge or provenance.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Valid inference: the march attracted broad cross-racial and nationwide support across different social groups.</li>
+            <li>Support: over 200,000 Black and white Americans, religious leaders, unionists, and students came from every corner.</li>
+            <li>Valid inference: organisers ran the demonstration with careful peace, unity, and self-control.</li>
+            <li>Support: the report describes them walking peacefully arm in arm, completely disciplined and orderly.</li>
+            <li>Zero credit for outside knowledge about Martin Luther King’s I Have a Dream speech or President Kennedy.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_inference_4" data-marks="4" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 4/4 Marks</span>
+            <span class="ms-wagoll-wc">82 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Inference 1: The March on Washington united a wide coalition across race, occupation, and region. Details in the source: Source A states more than 200,000 Black and white Americans joined religious leaders, labour unionists, and students from every corner of the country.</p>
+            <p>Inference 2: Demonstrators kept strict peaceful self-control to appeal responsibly to lawmakers. Details in the source: Source A reports they walked peacefully arm in arm, singing freedom songs, and remained completely disciplined and orderly in a unified appeal to Congress.</p>
+          </div>
+        </div>
+    </article>
 
- <!-- Question 2 -->
- <div class="q-card">
-    <div class="q-title">Question 2: Causal Explanation (12 Marks)</div>
-    <div class="clue-box"><strong>Target:</strong> AO1/AO2 (12 marks). 2024+ Rule: responses must address at least three discrete aspects of content to reach Level 4 (capped in Level 3 at 8/12 otherwise). Level 4 (10–12 marks): An analytical explanation showing a line of reasoning with clear links to the outcome, supported by accurate, detailed knowledge.</div>
-    <table class="ms-level-grid"><caption>Edexcel 1HI0 P3 &bull; Q2 Level Descriptor Grid &mdash; Explain Why (AO1/AO2 &bull; 12 Marks)</caption><thead><tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr></thead><tbody><tr><td class="lvl">Level 1</td><td class="mks">1&ndash;3</td><td>Simple or generalised comment on causation; limited knowledge without clear links to the outcome.</td></tr><tr><td class="lvl">Level 2</td><td class="mks">4&ndash;6</td><td>Describes relevant reasons with accurate detail, but causal explanation remains implicit or narrative.</td></tr><tr><td class="lvl">Level 3</td><td class="mks">7&ndash;9</td><td>Explains causes clearly with accurate and relevant knowledge. <em>Note (2024+): Responses addressing only two aspects of content are capped at 8/12.</em></td></tr><tr><td class="lvl">Level 4</td><td class="mks">10&ndash;12</td><td>Analytical explanation with a consistent line of reasoning across at least three discrete aspects, backed by precise, wide-ranging knowledge.</td></tr></tbody></table>
-    <div class="model-box">“One reason why the civil rights movement grew in the years 1954–60 was the legal breakthrough of the Brown v. Topeka decision, which gave activists constitutional backing.” In 1954, the Supreme Court ruled that school segregation was unconstitutional. This historic victory proved that the legal foundation of Jim Crow could be dismantled, giving Black Americans the confidence to launch active campaigns. <em>Therefore, the Brown ruling was a primary cause of the movement's growth because it provided the legal precedent and hope needed to inspire local communities to organize protests.</em>
+    <article class="ms-question" data-q-id="2" data-rubric-key="edexcel_1hi0.p3_q2_explain_12m">
+      <div class="q-header">
+        <h2>Question 2 — Causation (“Explain why...”)</h2>
+        <span class="marks-badge">12 Marks &bull; AO1: 6 marks • AO2: 6 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Explain why the civil rights movement grew in the years 1954–60.</div>
+      <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> the Montgomery Bus Boycott (1955–56) &bull; civil rights legislation <em>(plus information of your own)</em></div>
+      
+      <table class="ms-rubric-table" aria-label="Explain Why (Modern Depth Study) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–3</td><td>Simple or generalised comment on causation; limited, unspecific historical knowledge.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">4–6</td><td>Identifies and describes relevant reasons using accurate detail, but analytical links remain implicit.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">7–9</td><td>Explains causes clearly using accurate, relevant knowledge. Note: fewer than three aspects of content caps responses at 8/12.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">10–12</td><td>Analytical explanation with a consistent line of reasoning across at least three distinct aspects, supported by precise, wide-ranging knowledge.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Three-aspect ceiling: fewer than three distinct aspects caps responses at Level 3 (max 8/12). Note (Summer 2025+): live Paper 3 offers Q2(a) OR Q2(b) — candidates answer ONE.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Montgomery Bus Boycott 1955–56 proved organised peaceful protest could break segregation after 381 days.</li>
+            <li>Emergence of Martin Luther King Jr., MIA carpools, and SCLC in 1957 gave movement lasting national leadership.</li>
+            <li>Civil Rights Act 1957 and 1960 signalled federal willingness to monitor voting rights despite Senate dilution.</li>
+            <li>Browder v. Gayle 1956 and Brown 1954 gave activists strong legal precedents encouraging further challenges.</li>
+            <li>Third aspect: televised clashes like Little Rock 1957 won Northern sympathy and international Cold War pressure.</li>
+            <li>Greensboro sit-ins and SNCC formation in 1960 drew thousands of energetic students into direct action.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_12m_explain" data-marks="12" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 12/12 Marks</span>
+            <span class="ms-wagoll-wc">252 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One reason the civil rights movement grew between 1954 and 1960 was the inspiring victory of the Montgomery Bus Boycott. Following Rosa Parks’ arrest in December 1955, Black residents boycotted city buses for 381 days, sustained by community carpools and the Montgomery Improvement Association under Martin Luther King Jr. When the Supreme Court ruled bus segregation unconstitutional in Browder v. Gayle, activists across the South saw that disciplined economic pressure worked, prompting the creation of the SCLC in 1957 to coordinate future campaigns.</p>
+            <p>A second reason was modest but encouraging civil rights legislation from Washington. After decades of silence, Congress passed the Civil Rights Act of 1957, establishing the Civil Rights Commission to investigate voter suppression, followed by the Civil Rights Act of 1960 strengthening federal inspection of registration records. Although Southern senators weakened both laws through filibusters and amendments, their passage proved federal leaders could no longer ignore Black demands completely, raising expectations and drawing more cautious citizens into organised campaigns.</p>
+            <p>A third reason was rising youth activism alongside nationwide media coverage of segregationist backlash. When President Eisenhower sent the 101st Airborne to protect the Little Rock Nine in September 1957, television footage exposed violent mobs to Northern homes and embarrassed Washington during the Cold War. Soon afterwards, four Black students launched the Greensboro sit-in in February 1960, sparking copycat protests across dozens of Southern cities and creating SNCC in April 1960. Together, successful boycotts, federal laws, energetic student leadership, and televised confrontation expanded the civil rights movement dramatically by 1960.</p>
+          </div>
+        </div>
+    </article>
+  </section>
 
-“A second reason why the civil rights movement grew in the years 1954–60 was the success and organization of the Montgomery Bus Boycott.” Triggered by <strong>Rosa Parks</strong>' arrest, the Montgomery Improvement Association, or MIA, led by Martin Luther King Jr., organized a <strong>381-day</strong> boycott of the city's segregated buses. By setting up a highly coordinated <strong>carpool system</strong> and sustained economic pressure, they forced the bus company into financial crisis until the Supreme Court ruled bus segregation unconstitutional. <em>Therefore, the Montgomery Bus Boycott was a crucial cause of the movement's growth because it demonstrated that unified grassroots non-violent direct action could achieve concrete victories, providing a template for future protests.</em>
+  <section class="ms-section ms-section-break">
+    <div class="ms-section-bar">Section B: Sources &amp; Interpretations — US Military Tactics &amp; Soldier Morale in Vietnam (36 Marks incl. 4 SPaG)</div>
+    <div class="ms-sources-panel">
+      <div class="ms-panel-kicker">Sources &amp; Interpretations Reference</div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Source B <span class="ms-src-prov">&mdash; From classified US military intelligence assessments on Operation Rolling Thunder, compiled in 1966 and declassified in 1993.</span></div>
+          
+          <div class="ms-src-text">March 1966: Despite intensive air operations against North Vietnam, communist forces have successfully increased the flow of personnel and material into the South. Hanoi remains committed to supporting the insurgency, and air strikes have failed to significantly impede their supply lines. September 1966: Air operations targeting transportation corridors have intensified. Nevertheless, we see no evidence of a major disruption in the flow of logistics to southern insurgents, and the strikes have not diminished the adversary's resolve.</div>
+        </div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Source C <span class="ms-src-prov">&mdash; From a broadcast interview with a US Army veteran in 1981, recalling his service in Vietnam during 1971–72.</span></div>
+          
+          <div class="ms-src-text">Morale in our unit decayed steadily. Substance abuse was rampant, and interpersonal conflicts were common. Relations with officers were tense; we had one incompetent commander who panicked under fire. Ultimately, a soldier assassinated him by throwing a fragmentation grenade into his quarters. No investigation followed because most felt it was warranted. It felt like we were fighting ourselves as much as the enemy.</div>
+        </div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Interpretation 1 <span class="ms-src-prov">&mdash; From a modern historical study.</span></div>
+          
+          <div class="ms-src-text">US planners believed that sustained bombing would force Hanoi to abandon the conflict. However, the air campaign failed to halt the flow of troops and supplies to the South. Vietnamese repair crews quickly reconstructed damaged infrastructure or utilized alternative routes. Consequently, the reliance on air power was insufficient to break the communist insurgency's logistics.</div>
+        </div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Interpretation 2 <span class="ms-src-prov">&mdash; From a different historical perspective.</span></div>
+          
+          <div class="ms-src-text">While early US forces consisted largely of motivated volunteers, the growing reliance on conscription altered the army's composition. Many draftees resented their service and questioned the war's purpose. This decline in discipline manifested in widespread drug abuse, insubordination, and instances of violence against officers. High desertion rates reflected a broader loss of belief in the military mission.</div>
+        </div>
+    </div>
+    <article class="ms-question" data-q-id="3a" data-rubric-key="edexcel_1hi0.p3_q3a_utility_8m">
+      <div class="q-header">
+        <h2>Question 3(a) — Source Utility (Sources B &amp; C)</h2>
+        <span class="marks-badge">8 Marks &bull; AO3: 8 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">How useful are Sources B and C for an enquiry into US military tactics and soldier morale during the Vietnam War? Explain your answer, using Sources B and C and your knowledge of the historical context.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Source Utility (Sources B &amp; C) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple judgement on usefulness based on undeveloped content comments or generic provenance labels, with minimal contextual link.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–5</td><td>Judgement supported by valid comments on content and/or provenance plus accurate contextual knowledge; may be uneven across Sources B and C.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 3</td><td class="ms-mks">6–8</td><td>Developed judgement on usefulness for BOTH Sources B and C, integrating specific content, active provenance evaluation tied to the enquiry, and precise contextual knowledge.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Best-fit across Content, specific Provenance (Nature, Origin, or Purpose affecting value for the enquiry), and qualitative Own Knowledge. Do NOT compare the two sources or write an overall conclusion.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Source B content: March and September 1966 reports admit bombing failed to curb personnel, supplies, or Hanoi’s resolve.</li>
+            <li>Source B provenance/context: classified US intelligence declassified in 1993 offers candid failure assessment matching Rolling Thunder.</li>
+            <li>Source C content: veteran describes rampant drug abuse, unit tension, and fragging an incompetent officer with no investigation.</li>
+            <li>Source C context: accurately illustrates morale collapse in 1971–72 as drafts, anti-war sentiment, and Vietnamisation drained purpose.</li>
+            <li>Source C provenance limit: 1981 broadcast covers one late-war unit, so it exaggerates conditions if applied to 1965 volunteers.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_utility_8" data-marks="8" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 8/8 Marks</span>
+            <span class="ms-wagoll-wc">212 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Source B is very useful for revealing why US bombing tactics failed early in the Vietnam War. The intelligence logs admit in both March and September 1966 that heavier air strikes failed to cut supply flows or weaken North Vietnam’s resolve. Because these were classified US military assessments hidden until 1993, authors had no reason to spin victories for television audiences, making their blunt tone highly trustworthy. Contextual knowledge supports this completely: Operation Rolling Thunder dropped more bombs than the Allies used across Europe in the Second World War, yet jungle cover, dispersed workshops, and Ho Chi Minh Trail bypasses kept Vietcong units supplied steadily.</p>
+            <p>Source C is very useful for showing severe morale breakdown among American troops by 1971–72. The veteran recalls widespread drug use, racial and personal tension, and a soldier killing an incompetent commander with a fragmentation grenade without triggering an investigation. As a 1981 broadcast interview with an eyewitness, it delivers raw human testimony unavailable in tidy Pentagon charts, though one disillusioned soldier’s story cannot represent every unit across the whole war, especially motivated volunteers in 1965. Own knowledge confirms hundreds of reported fragging incidents, rising heroin use, and falling discipline during late-war Vietnamisation as soldiers asked why they risked dying in a war Washington was already exiting.</p>
+          </div>
+        </div>
+    </article>
 
-“A third reason why the civil rights movement grew in the years 1954–60 was the passage of the first federal civil rights laws in decades.” The <strong>Civil Rights Act of 1957</strong>, pushed by Senator Lyndon B. Johnson, established a Civil Rights Commission and a new division in the Department of Justice to protect voting rights. While the bill was watered down and only increased Southern Black registration by <strong>3%</strong>, it was the first civil rights legislation passed since Reconstruction. <em>Therefore, this legislation was a key cause of the movement's growth because it signaled that the federal government was beginning to accept its responsibility to protect Black citizens, encouraging activists to keep campaigning.</em></div>
- </div>
+    <article class="ms-question ms-keep-together" data-q-id="3b" data-rubric-key="edexcel_1hi0.p3_q3b_interp_diff_4m">
+      <div class="q-header">
+        <h2>Question 3(b) — Main Difference Between Interpretations</h2>
+        <span class="marks-badge">4 Marks &bull; AO4: 4 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">They give different views about US military tactics and soldier morale during the Vietnam War. What is the main difference between the views? Explain your answer, using details and information from both interpretations.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Main Difference Between Interpretations Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Identifies a vague or surface difference (or quotes contrasting snippets without defining the overall difference of view).</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Clearly defines the main overarching difference of view or emphasis, supported with brief targeted details or quotes from BOTH interpretations.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Refer strictly to Interpretations 1 and 2 (not Sources B/C). Zero marks for provenance or own knowledge.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Core difference: whether US setbacks stemmed from failed bombing strategy or collapsing troop morale.</li>
+            <li>Interpretation 1 blames Operation Rolling Thunder failing to halt communist logistics or break Hanoi’s resolve.</li>
+            <li>Interpretation 2 blames conscription breeding drug abuse, insubordination, officer attacks, and desertion.</li>
+            <li>Zero credit on Q3b for naming Sources B or C, provenance, or extra contextual dates.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_interp_diff_4" data-marks="4" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 4/4 Marks</span>
+            <span class="ms-wagoll-wc">72 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>The main difference is whether US military weakness came primarily from ineffective bombing tactics or collapsing soldier discipline. Interpretation 1 focuses on air strategy, arguing sustained bombing failed to cut logistics because repair crews rebuilt routes quickly and could not stop supplies flowing south. By contrast, Interpretation 2 stresses internal morale decay, arguing heavy reliance on conscription created resentful draftees marked by drug abuse, insubordination, violence against officers, and high desertion rates.</p>
+          </div>
+        </div>
+    </article>
 
- <!-- Question 3(a) -->
- <div class="q-card">
-    <div class="q-title">Question 3(a): Source Utility (8 Marks)</div>
-    <div class="clue-box"><strong>Target:</strong> AO3 (8 marks). Assess content utility, verify with contextual knowledge, and evaluate provenance reliability and limitations for BOTH sources.</div>
-    <table class="ms-level-grid"><caption>Edexcel 1HI0 P3 &bull; Q3a Level Descriptor Grid &mdash; Source Utility (AO3 &bull; 8 Marks)</caption><thead><tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr></thead><tbody><tr><td class="lvl">Level 1</td><td class="mks">1&ndash;2</td><td>Simple judgement on utility based on undeveloped comment on content or provenance, or paraphrasing with limited context.</td></tr><tr><td class="lvl">Level 2</td><td class="mks">3&ndash;5</td><td>Judgement on utility given using valid comments on source content and/or provenance, supported by accurate contextual knowledge.</td></tr><tr><td class="lvl">Level 3</td><td class="mks">6&ndash;8</td><td>Developed judgement on utility for BOTH Sources B and C, integrating specific content, reliable provenance evaluation and precise historical context.</td></tr></tbody></table>
-    <div class="model-box"><span style="color: blue;"> Source B is highly useful for showing the strategic failure of the US bombing campaign to disrupt communist logistics. The declassified report states that despite intensive air operations under Operation Rolling Thunder, Hanoi successfully increased the flow of troops and supplies, and that strikes failed to impede their supply lines or resolve. </span> <span style="color: green;"> This content's utility is supported by my knowledge that the Vietcong and NVA adapted to the bombing by using underground tunnels, operating at night, and quickly repairing the Ho Chi Minh Trail using thousands of volunteers, which allowed them to keep fighting. </span> <span style="color: purple;"> The provenance of a secret military intelligence document from 1966 increases its usefulness because it represents the candid, private assessments of US command. Free from the need to present a positive view to the public, it reveals the early recognition of military failure, making it a highly reliable record of tactical deadlock. </span>
+    <article class="ms-question ms-keep-together" data-q-id="3c" data-rubric-key="edexcel_1hi0.p3_q3c_interp_why_4m">
+      <div class="q-header">
+        <h2>Question 3(c) — Why Interpretations Differ</h2>
+        <span class="marks-badge">4 Marks &bull; AO4: 4 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Suggest one reason why Interpretations 1 and 2 give different views about US military tactics and soldier morale during the Vietnam War. You may use Sources B and C to help explain your answer.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Why Interpretations Differ Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple matching assertion (such as &quot;Interp 1 used Source B&quot;), repeats Q3(b), or guesses generic author bias/date.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Explains why historians reached different views by explicitly linking specific details from Sources B and C (or differing focus) to the arguments in BOTH interpretations.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Best route for 4/4: link concrete details from Sources B and C directly to the contrasting claims in Interpretations 1 and 2. Generic author bias/nationality claims are capped at Level 1.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Historians drew different conclusions because each relied primarily on a different type of primary source.</li>
+            <li>Interpretation 1 matches Source B, the 1966 intelligence report tracking Rolling Thunder bombing and supply routes.</li>
+            <li>Interpretation 2 matches Source C, the 1981 veteran interview describing drugs, tension, and fragging in 1971–72.</li>
+            <li>Different phases of the war also feature across the two sources, 1966 versus 1971–72.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_interp_why_4" data-marks="4" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 4/4 Marks</span>
+            <span class="ms-wagoll-wc">80 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One reason Interpretations 1 and 2 differ is that each historian placed weight on different primary evidence from contrasting stages of the war. Interpretation 1 echoes Source B, a 1966 intelligence report showing air strikes failing to slow personnel or supplies moving south, leading to the view that bombing could not break communist logistics. Interpretation 2 reflects Source C, a veteran recalling drug abuse, hatred of officers, and fragging in 1971–72, supporting the claim that conscription wrecked morale and discipline.</p>
+          </div>
+        </div>
+    </article>
 
-<span style="color: blue;"> Source C is highly useful for demonstrating the severe decline in US troop morale and combat discipline by the late stages of the war. The veteran describes rampant substance abuse, insubordination, and the assassination of an incompetent officer, a practice known as fragging, using a grenade, indicating that the army was fighting itself. </span> <span style="color: green;"> This content is verified by my knowledge that the US military faced a crisis of discipline after 1969, with hundreds of reported cases of fragging, widespread heroin use affecting up to 15% of soldiers, and general refusal to engage in combat, which undermined operational effectiveness. </span> <span style="color: purple;"> The provenance of a retrospective television interview in 1981 by a combat veteran gives it high utility by providing an authentic, personal account of the internal collapse of the US army. However, it is limited because it represents a single soldier's experience in a specific unit and might be influenced by the post-war media narrative of the traumatized veteran. </span></div>
- </div>
+    <article class="ms-question" data-q-id="3d" data-rubric-key="edexcel_1hi0.p3_q3d_interp_verdict_16m_spag">
+      <div class="q-header">
+        <h2>Question 3(d) — Evaluative Judgement (Interpretation 2)</h2>
+        <span class="marks-badge">16 Marks + 4 SPaG &bull; AO4: 16 marks • +4 SPaG</span>
+      </div>
+      <div class="q-stem">How far do you agree with Interpretation 2 about US military tactics and soldier morale during the Vietnam War? Explain your answer, using both interpretations and your knowledge of the historical context.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Evaluate Interpretations (+4 SPaG) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–4</td><td>Simple agreement or disagreement with little supporting detail or surface paraphrase only.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">5–8</td><td>Evaluates mainly one interpretation or uses limited contextual knowledge to support assertions.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">9–12</td><td>Evaluates BOTH interpretations using accurate contextual knowledge and reaches a reasoned judgement, though comment on how views are conveyed may be thin or missing.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">13–16</td><td>Sustained, criteria-led judgement weighing BOTH interpretations with rich own knowledge and explicit explanation of HOW each historian conveys their view (tone, language, or emphasis).</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Level 4 requires evaluating BOTH interpretations with precise own knowledge AND indicating HOW each author conveys their view (tone, language, emphasis, or selection of details). Do NOT critique Sources B &amp; C provenance.</div>
+      <table class="ms-spag-table" aria-label="SPaG Performance Grid (0–4 Marks)">
+        <thead><tr><th style="width:12%;text-align:center;">SPaG</th><th>SPaG Performance Grid (0–4 Marks)</th></tr></thead>
+        <tbody>
+          <tr style="background:#ffffff;"><td class="ms-mks" style="width:12%;">0</td><td>No rewardable material, or response does not meet the threshold criteria for SPaG.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-mks" style="width:12%;">1</td><td>Threshold performance: spelling and punctuation are reasonably accurate and meaning is generally clear, though specialist terms are limited.</td></tr>
+          <tr style="background:#ffffff;"><td class="ms-mks" style="width:12%;">2–3</td><td>Intermediate performance: spelling and punctuation show considerable accuracy, meaning is consistently clear, and a sound range of historical terms is used.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-mks" style="width:12%;">4</td><td>High performance: spelling and punctuation are consistently accurate with effective control of grammar, using a wide range of specialist historical terms naturally.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Interpretation 2 conveys internal decay via phrases: “resented their service” and “loss of belief”.</li>
+            <li>Evidence for Interp 2: draft growth after 1965, heroin/marijuana use, fragging attacks, desertion surging after 1968.</li>
+            <li>Interpretation 1 conveys strategic futility via phrasing: “insufficient to break” and rapid Vietnamese repair crews.</li>
+            <li>Evidence for Interp 1: Operation Rolling Thunder 1965–68, Ho Chi Minh Trail, Soviet/Chinese aid, underground tunnels.</li>
+            <li>Balanced verdict: failed tactics in 1965–68 created an unwinnable grind that then destroyed troop morale in 1969–72.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_interp_verdict_16" data-marks="16" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 16/16 (+4 SPaG) Marks</span>
+            <span class="ms-wagoll-wc">350 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>I partly agree with Interpretation 2 that collapsing morale and draftee resentment severely damaged US forces in Vietnam, though it overlooks how strategic failures like unsuccessful bombing created that despair in the first place.</p>
+            <p>Interpretation 2 highlights human breakdown convincingly through sharp phrases such as “resented their service”, “widespread drug abuse”, and “broader loss of belief in the military mission”. That language accurately mirrors conditions during the second half of the war. As deployments surged past half a million troops, Washington depended heavily on drafted young men serving twelve-month tours, disproportionately drawn from working-class and Black neighbourhoods while wealthier students used college deferments. After the 1968 Tet Offensive shattered claims of imminent victory, and especially once Nixon announced phased withdrawals under Vietnamisation, soldiers saw little point risking their lives just to hand ground over. Drug use climbed steeply, desertion rates rose sharply, and official military records documented hundreds of fragging attacks against officers. An army losing confidence in its mission struggled to execute dangerous patrols.</p>
+            <p>However, Interpretation 1 exposes a deeper root problem by choosing sober strategic phrasing such as “failed to halt” and “insufficient to break the communist insurgency’s logistics”. Long before morale fractured badly, US military tactics failed against a resilient enemy. Operation Rolling Thunder ran from 1965 to 1968, dropping vast tonnages on bridges, rail lines, and fuel depots across North Vietnam, yet Soviet and Chinese arms kept arriving via Haiphong while thousands of labourers repaired bomb craters overnight along the Ho Chi Minh Trail. Even volunteer units in 1965 and 1966 could not stop infiltration into South Vietnam or distinguish Vietcong guerrillas from rural villagers. Heavy air power and search-and-destroy sweeps inflicted casualties without cutting off Hanoi’s capacity to fight.</p>
+            <p>Overall, judged by cause and timing, Interpretation 1 explains why US strategy stalled early on, while Interpretation 2 explains why the army fractured late in the war. Poor morale alone did not defeat America in 1965 when troops stayed motivated and eager to fight; instead, failed bombing, resilient supply trails, and guerrilla deadlock gradually turned a confident, well-equipped force into a cynical, exhausted army by 1971.</p>
+          </div>
+        </div>
+    </article>
+  </section>
 
- <!-- Question 3(b) -->
- <div class="q-card">
-    <div class="q-title">Question 3(b): Difference Between Interpretations (4 Marks)</div>
-    <div class="clue-box"><strong>Target:</strong> AO4 (4 marks). Identify the main difference of view, supported by details from both interpretations.</div>
-    <table class="ms-level-grid"><caption>Edexcel 1HI0 P3 &bull; Q3b Level Descriptor Grid &mdash; How Interpretations Differ (AO4 &bull; 4 Marks)</caption><thead><tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr></thead><tbody><tr><td class="lvl">Level 1</td><td class="mks">1&ndash;2</td><td>Simple or generalised statement of difference, or quotes surface details without defining the overall difference of view.</td></tr><tr><td class="lvl">Level 2</td><td class="mks">3&ndash;4</td><td>Clearly identifies the main difference of view or emphasis between Interpretations 1 and 2, supported by brief details from BOTH.</td></tr></tbody></table>
-    <div class="model-box">The main difference is that Interpretation 1 argues that the US failed because the <strong>"air campaign failed to halt the flow"</strong> of enemy supplies. In contrast, Interpretation 2 argues that the failure was due to the internal collapse of the US army, citing how conscription led to a <strong>"decline in discipline"</strong>, drug abuse, and insubordination.</div>
- </div>
-
- <!-- Question 3(c) -->
- <div class="q-card">
-    <div class="q-title">Question 3(c): Reason for Difference in Interpretations (4 Marks)</div>
-    <div class="clue-box"><strong>Target:</strong> AO4 (4 marks). Explain how the historians may have relied on different sources to reach their views.</div>
-    <table class="ms-level-grid"><caption>Edexcel 1HI0 P3 &bull; Q3c Level Descriptor Grid &mdash; Why Interpretations Differ (AO4 &bull; 4 Marks)</caption><thead><tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr></thead><tbody><tr><td class="lvl">Level 1</td><td class="mks">1&ndash;2</td><td>States that historians used different sources or gives a generic comment on author bias/date without linking specific details.</td></tr><tr><td class="lvl">Level 2</td><td class="mks">3&ndash;4</td><td>Clearly explains why historians reached different views by pairing specific details from Sources B and C with matching claims in Interpretations 1 and 2.</td></tr></tbody></table>
-    <div class="model-box">The interpretations differ because the historians have focused on different aspects of the war. Interpretation 1 is supported by Source B, which reports that air strikes failed to "significantly impede their supply lines", leading to the view that the <strong>"air campaign failed to halt the flow"</strong> of logistics. Conversely, Interpretation 2 is supported by Source C, which details how "morale in our unit decayed steadily" and describes the fragging of an officer, leading to the view that the US military suffered from a <strong>"decline in discipline"</strong>.</div>
- </div>
-
- <!-- Question 3(d) -->
- <div class="q-card">
-    <div class="q-title">Question 3(d): Evaluation of Interpretation (16 Marks + 4 SPaG)</div>
-    <div class="clue-box"><strong>Target:</strong> AO4 (16 marks) + SPaG (4 marks). Level 4 (13–16 marks): Balanced discussion analyzing both interpretations with sustained contextual knowledge, leading to a justified judgment.</div>
-    <table class="ms-level-grid"><caption>Edexcel 1HI0 P3 &bull; Q3d Level Descriptor Grid &mdash; Evaluate Interpretation (AO4 &bull; 16 + 4 SPaG Marks)</caption><thead><tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr></thead><tbody><tr><td class="lvl">Level 1</td><td class="mks">1&ndash;4</td><td>Simple or generalised answer agreeing/disagreeing with limited knowledge and undeveloped reference to interpretations.</td></tr><tr><td class="lvl">Level 2</td><td class="mks">5&ndash;8</td><td>Explains agreement/disagreement using accurate knowledge or details from interpretations, with limited balance or criteria.</td></tr><tr><td class="lvl">Level 3</td><td class="mks">9&ndash;12</td><td>Explains both interpretations using precise contextual knowledge and reaches a reasoned judgement, though balance or criteria may be uneven.</td></tr><tr><td class="lvl">Level 4</td><td class="mks">13&ndash;16</td><td>Sustained, balanced evaluation of BOTH interpretations supported by precise, wide-ranging contextual knowledge and explicit criteria, leading to a justified overall judgement.</td></tr><tr><td class="lvl">SPaG</td><td class="mks">0&ndash;4</td><td><strong>0:</strong> Threshold not met. <strong>1:</strong> Reasonable accuracy, limited specialist terms. <strong>2&ndash;3:</strong> Considerable accuracy, sound range of historical terms. <strong>4:</strong> Consistent accuracy, wide range of specialist terms used effectively.</td></tr></tbody></table>
-    <div class="model-box">I agree to a moderate extent with Interpretation 2 that internal military collapse was a major cause of the US failure. My own knowledge confirms that the <strong>draft system</strong> conscripted young, unwilling men, and the <strong>one-year tour</strong> of duty meant units lacked cohesion and experience. By 1971, drug use was a major problem, and there were over <strong>500</strong> cases of <strong>fragging</strong>, where soldiers murdered their own officers, showing a complete breakdown of command. As Source C notes, <strong>morale in our unit decayed steadily</strong> until it felt like they were <strong>fighting ourselves</strong>. This supports Interpretation 2's view that the <strong>"decline in discipline"</strong> and loss of belief in the mission made defeat inevitable.
-
-However, Interpretation 1 is also valid in showing that the military strategy itself was flawed from the start. The US relied heavily on bombing campaigns like Operation <strong>Rolling Thunder</strong>, dropping more bombs on Vietnam than in all of World War II. Yet, as Source B shows, this air war failed to disrupt the <strong>Ho Chi Minh Trail</strong> because the North Vietnamese used primitive, labor-intensive repair methods. This confirms Interpretation 1's claim that the <strong>"reliance on air power was insufficient"</strong> because it was a conventional strategy used against a decentralized guerrilla force.
-
-<em>Overall, while the air war's strategic failure — as Interpretation 1 argues — created a prolonged stalemate, it was the resulting collapse of troop morale and discipline — as Interpretation 2 argues — that made it impossible for the US to continue. The draft and the high casualties of search-and-destroy missions destroyed the army's combat capability, forcing Nixon to withdraw troops. Therefore, the internal collapse was the decisive factor that ended US involvement.</em></div>
- </div>
-
- <div style="margin-top: 20px; padding-top: 10px; border-top: 1.5px solid #cbd5e1; text-align: center; font-size: 8pt; color: #475569; line-height: 1.4;">
-    <strong>The History Revision Hub</strong> &bull; Independent Practice Material (for Pearson Edexcel GCSE History (1HI0)) &bull; Not affiliated with or endorsed by Pearson Education Ltd.
- </div>
+    <footer class="ms-footer">
+      HistoryStep • Independent Practice Resource (aligned to Pearson Edexcel GCSE History 1HI0) • Not affiliated with or endorsed by Pearson Education Ltd.
+    </footer>
+  </div>
 </body>
 </html>

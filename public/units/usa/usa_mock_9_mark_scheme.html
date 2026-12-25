@@ -1,106 +1,653 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
- <meta charset="UTF-8">
- <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <title>Teacher Mark Scheme: Best Guess Mock Exam 8: Non-Violent Direct Action and the Birmingham Campaign (1960–63) | The History Revision Hub</title>
- <style>
-    * { box-sizing: border-box; font-family: 'Open Sans', Arial, sans-serif; }
-    body { margin: 0; padding: 25px; background: #f8fafc; color: #0f172a; max-width: 900px; margin: 0 auto; }
-   .banner { background: linear-gradient(135deg, #1e3a8a 0%, #0f172a 100%); color: white; padding: 25px; border-radius: 10px; margin-bottom: 25px; }
-   .q-card { background: white; border: 1.5px solid #cbd5e1; border-radius: 8px; padding: 20px; margin-bottom: 20px; box-shadow: 0 2px 6px rgba(0,0,0,0.04); }
-   .q-title { font-weight: 800; font-size: 1.1rem; color: #1e3a8a; margin-bottom: 8px; }
-   .clue-box { background: #eff6ff; border-left: 4px solid #3b82f6; padding: 10px 14px; border-radius: 4px; font-size: 0.9rem; margin-bottom: 12px; }
-   .model-box { background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 6px; font-size: 0.95rem; line-height: 1.6; white-space: pre-wrap; }
-   .print-btn { background: #0284c7; color: white; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-weight: 600; margin-bottom: 15px; }
-    @media print {.no-print { display: none !important; } body { padding: 0; background: white; }.q-card { box-shadow: none; border: 1px solid #ccc; page-break-inside: avoid; } }
- 
-   .ms-level-grid { width: 100%; border-collapse: collapse; margin: 10px 0 12px 0; font-family: Arial, Helvetica, sans-serif; font-size: 8.1pt; line-height: 1.32; color: #0f172a; page-break-inside: avoid; break-inside: avoid; }
-   .ms-level-grid caption { caption-side: top; text-align: left; font-weight: 800; font-size: 7.8pt; text-transform: uppercase; letter-spacing: 0.45px; color: #1e3a8a; margin-bottom: 4px; }
-   .ms-level-grid th { background: #0f172a; color: #ffffff; padding: 5px 8px; text-align: left; border: 1px solid #0f172a; font-weight: 700; font-size: 7.9pt; }
-   .ms-level-grid td { border: 1px solid #cbd5e1; padding: 5px 8px; vertical-align: top; background: #ffffff; }
-   .ms-level-grid tr:nth-child(even) td { background: #f8fafc; }
-   .ms-level-grid td.lvl { width: 14%; font-weight: 800; white-space: nowrap; color: #0f172a; }
-   .ms-level-grid td.mks { width: 10%; font-weight: 700; text-align: center; white-space: nowrap; color: #1e3a8a; }
- </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="hs-ms-schema" content="canonical-v1">
+  <meta name="hs-ms-board" content="edexcel_1hi0">
+  <meta name="hs-ms-unit" content="usa">
+  <meta name="hs-ms-total-marks" content="52">
+  <meta name="hs-ms-spag-marks" content="4">
+  <title>Mock Paper 9: The Birmingham Campaign (1963) — Teacher Mark Scheme | HistoryStep</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    @page { size: A4 portrait; margin: 11mm 12mm 13mm 12mm; }
+    body {
+      margin: 0 auto;
+      padding: 16px;
+      max-width: 210mm;
+      font-family: 'Inter', -apple-system, 'Segoe UI', Arial, sans-serif;
+      font-size: 8.6pt;
+      line-height: 1.42;
+      color: #0f172a;
+      background: #f1f5f9;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+    .no-print {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 10px;
+    }
+    .no-print a { color: #0f284e; text-decoration: none; font-weight: 700; font-size: 8.8pt; }
+    .no-print button {
+      background: #0f284e;
+      color: #ffffff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 8.4pt;
+      cursor: pointer;
+    }
+    .ms-sheet {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 16px 18px;
+    }
+    .ms-header {
+      background: #0f284e;
+      color: #ffffff;
+      border-radius: 5px;
+      padding: 13px 16px;
+      margin-bottom: 10px;
+      border-bottom: 4px solid #991b1b;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .ms-kicker {
+      font-size: 7pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #e2e8f0;
+      margin-bottom: 3px;
+    }
+    .ms-header h1 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 13.8pt;
+      font-weight: 700;
+      line-height: 1.22;
+      margin: 0 0 4px 0;
+      color: #ffffff;
+    }
+    .ms-sub { font-size: 8pt; color: #f1f5f9; }
+    .ms-code-box {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 4px;
+      padding: 6px 10px;
+      text-align: right;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ms-code-val { font-size: 11.5pt; font-weight: 900; line-height: 1.15; }
+    .ms-code-meta { font-size: 7.4pt; color: #f1f5f9; margin-top: 2px; font-weight: 600; }
+    .ms-overview {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #0f284e;
+      border-radius: 4px;
+      padding: 7px 11px;
+      font-size: 7.7pt;
+      color: #334155;
+      margin-bottom: 12px;
+      line-height: 1.38;
+    }
+    .ms-section-bar {
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 8.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 6px 11px;
+      border-radius: 4px;
+      margin: 12px 0 9px 0;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .ms-section-break { margin-top: 14px; }
+    .ms-sources-panel {
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      border-radius: 4px;
+      padding: 8px 11px;
+      margin-bottom: 11px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-panel-kicker {
+      font-size: 7.1pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0f284e;
+      margin-bottom: 6px;
+    }
+    .ms-src-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 9px;
+      margin-bottom: 6px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-src-card:last-child { margin-bottom: 0; }
+    .ms-src-label { font-size: 7.6pt; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
+    .ms-src-prov { font-weight: 500; color: #475569; font-style: italic; }
+    .ms-src-img-wrap { margin: 4px 0; text-align: center; }
+    .ms-src-img-wrap img { max-width: 100%; max-height: 145px; object-fit: contain; border: 1px solid #cbd5e1; border-radius: 2px; }
+    .ms-src-text { font-family: 'Lora', Georgia, 'Times New Roman', serif; font-size: 7.8pt; line-height: 1.4; color: #1e293b; }
+    .ms-question {
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      background: #ffffff;
+    }
+    .ms-keep-together { break-inside: avoid; page-break-inside: avoid; }
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 2px solid #0f284e;
+      padding-bottom: 4px;
+      margin-bottom: 7px;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .q-header h2 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 10.6pt;
+      font-weight: 700;
+      color: #0f284e;
+      margin: 0;
+    }
+    .marks-badge {
+      background: #991b1b;
+      color: #ffffff;
+      font-size: 7pt;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .q-stem {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3.5px solid #0f284e;
+      padding: 6px 9px;
+      border-radius: 3px;
+      margin-bottom: 7px;
+      line-height: 1.38;
+      break-inside: avoid;
+      break-after: avoid;
+    }
+    .ms-stimulus {
+      font-size: 7.7pt;
+      color: #334155;
+      margin: 0 0 7px 0;
+      padding: 4px 8px;
+      background: #f8fafc;
+      border: 1px dashed #94a3b8;
+      border-radius: 3px;
+    }
+    .ms-followup-stems {
+      border: 1px solid #64748b;
+      border-radius: 3px;
+      overflow: hidden;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      font-weight: 700;
+      color: #1e293b;
+      break-inside: avoid;
+    }
+    .ms-followup-stems div { padding: 3.5px 8px; border-bottom: 1px solid #cbd5e1; background: #f8fafc; }
+    .ms-followup-stems div:last-child { border-bottom: none; }
+    .ms-rubric-table, .ms-spag-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 0 5px 0;
+      font-size: 7.4pt;
+      line-height: 1.32;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-rubric-table th, .ms-spag-table th {
+      background: #0f284e;
+      color: #ffffff;
+      text-align: left;
+      padding: 4px 6px;
+      font-size: 7.1pt;
+      font-weight: 700;
+      border: 1px solid #0f284e;
+    }
+    .ms-rubric-table td, .ms-spag-table td {
+      padding: 4px 6px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+    .ms-lvl { font-weight: 800; white-space: nowrap; color: #0f172a; }
+    .ms-mks { font-weight: 700; text-align: center; white-space: nowrap; color: #0f284e; }
+    .ms-ceiling-note {
+      font-size: 7pt;
+      color: #475569;
+      margin: 0 0 7px 0;
+      line-height: 1.32;
+      font-style: italic;
+    }
+    .ms-indicative {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 10px;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      line-height: 1.35;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-box-label {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0f284e;
+      margin-bottom: 3px;
+    }
+    .ms-indicative ul { margin: 0; padding-left: 15px; }
+    .ms-indicative li { margin-bottom: 2px; }
+    .ms-indicative li:last-child { margin-bottom: 0; }
+    .ms-wagoll {
+      background: #fffdfb;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #991b1b;
+      border-radius: 3px;
+      padding: 8px 11px;
+      margin-bottom: 4px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-wagoll-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 3px;
+      margin-bottom: 5px;
+      gap: 8px;
+    }
+    .ms-wagoll-badge {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #991b1b;
+    }
+    .ms-wagoll-wc { font-size: 6.8pt; font-weight: 700; color: #64748b; white-space: nowrap; }
+    .ms-wagoll-prose {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 8.3pt;
+      line-height: 1.44;
+      color: #1e293b;
+    }
+    .ms-wagoll-prose p { margin: 0 0 6px 0; }
+    .ms-wagoll-prose p:last-child { margin-bottom: 0; }
+    .ms-option-block {
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px dashed #94a3b8;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-option-block:first-of-type { margin-top: 6px; }
+    .ms-option-head {
+      font-size: 8.1pt;
+      color: #0f284e;
+      margin: 0 0 5px 0;
+      line-height: 1.32;
+    }
+    .ms-footer {
+      border-top: 1px solid #cbd5e1;
+      padding-top: 6px;
+      margin-top: 10px;
+      font-size: 6.9pt;
+      color: #475569;
+      text-align: center;
+      line-height: 1.35;
+    }
+    @media print {
+      body { padding: 0; max-width: none; background: #ffffff; }
+      .no-print { display: none !important; }
+      .ms-sheet { border: none; border-radius: 0; padding: 0; }
+      .ms-section-break { page-break-before: auto; break-before: auto; }
+    }
+  </style>
 </head>
-<body>
- <div class="no-print" style="display: flex; justify-content: space-between; align-items: center;">
-    <a href="/#unit=usa&view=mock-exams" style="color: #0284c7; text-decoration: none; font-weight: bold;">← Back to Mock Exams Hub</a>
-    <button class="print-btn" onclick="window.print()">🖨️ Print Teacher Mark Scheme</button>
- </div>
+<body data-department-name="The History Department">
+  <div class="no-print">
+    <a href="/?unit=usa&amp;view=mock-exams">&larr; Back to Mock Exams Hub</a>
+    <button type="button" onclick="window.print()">Print / Save A4 PDF</button>
+  </div>
 
- <div class="banner">
-    <div style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em; color: #93c5fd; font-weight: 700;">The History Revision Hub &bull; GCSE History Mark Scheme</div>
-    <h1 style="margin: 6px 0 0 0; font-size: 1.6rem;">Best Guess Mock Exam 8: Non-Violent Direct Action and the Birmingham Campaign (1960–63)</h1>
-    <div style="margin-top: 6px; font-size: 0.95rem; color: #cbd5e1;">Paper 3: Conflict at Home and Abroad: the USA, 1954–75 (1HI0/33)</div>
- </div>
+  <div class="ms-sheet">
+    <header class="ms-header">
+      <div>
+        <div class="ms-kicker"><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Pearson Edexcel GCSE (9–1) History (1HI0)</div>
+        <h1>Mock Paper 9: The Birmingham Campaign (1963) — Teacher Mark Scheme</h1>
+        <div class="ms-sub">The USA, 1954–75: Conflict at Home and Abroad &bull; Boundary: 1954–75</div>
+      </div>
+      <div class="ms-code-box">
+        <div class="ms-code-val">1HI0/33</div>
+        <div class="ms-code-meta">52 Marks (48 Content + 4 SPaG)</div>
+        <div class="ms-code-meta">1 hour 30 minutes</div>
+      </div>
+    </header>
 
- <!-- Question 1 -->
- <div class="q-card">
-    <div class="q-title">Question 1: Inference from Source A (4 Marks)</div>
-    <div class="clue-box"><strong>Target:</strong> AO3 (4 marks). Award 1 mark for each valid inference, up to 2. Award 1 mark for each corresponding quote/detail, up to 2.</div>
-    <table class="ms-level-grid"><caption>Edexcel 1HI0 P3 &bull; Q1 Marking Grid &mdash; Source A Inference (AO3 &bull; 4 Marks)</caption><thead><tr><th>Award</th><th>Marks</th><th>Descriptor</th></tr></thead><tbody><tr><td class="lvl">Inference 1</td><td class="mks">1 + 1</td><td>1 mark for a valid deduction from Source A in own words + 1 mark for a matching quote or detail from Source A.</td></tr><tr><td class="lvl">Inference 2</td><td class="mks">1 + 1</td><td>1 mark for a second distinct deduction from Source A in own words + 1 mark for a matching quote or detail from Source A.</td></tr></tbody></table>
-    <div class="model-box"><strong>Sample Acceptable Inferences (the response of the police to civil rights demonstrators in Birmingham in May 1963):</strong>
-• <strong>Inference 1:</strong> Police authorities used extreme, violent force against peaceful child demonstrators.
- - <em>Detail from source:</em> "Police Commissioner Bull Connor ordered his men to turn high-pressure fire hoses on them. The water was so powerful it knocked them off their feet and ripped their clothes."
+    <div class="ms-overview">
+      <strong>Examiner Marking Principles:</strong> Apply positive best-fit marking across Section A (16 marks) and Section B (36 marks, including 4 SPaG on Question 3d). Zero own knowledge is credited on Question 1; Question 3(b) assesses interpretations only; Question 3(d) evaluates Interpretation 2 using both interpretations, own knowledge within 1954–75, and how views are conveyed.
+    </div>
 
-• <strong>Inference 2:</strong> The violent police retaliation was exposed publicly to a national audience via the media.
- - <em>Detail from source:</em> "The sounds of screaming children and barking dogs filled the air, all captured on television cameras."</div>
- </div>
+    <section class="ms-section">
+    <div class="ms-section-bar">Section A: Modern Depth Study — The USA, 1954–75 (16 Marks)</div>
+    <div class="ms-sources-panel">
+      <div class="ms-panel-kicker">Sources &amp; Interpretations Reference</div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Source A <span class="ms-src-prov">&mdash; From a report by a journalist who witnessed the civil rights demonstrations in Birmingham, Alabama, May 1963.</span></div>
+          
+          <div class="ms-src-text">We saw hundreds of young schoolchildren marching peacefully down the street. Police Commissioner Bull Connor ordered his men to turn high-pressure fire hoses on them. The water was so powerful it knocked them off their feet and ripped their clothes. Then, they released police dogs that bit several children. The sounds of screaming children and barking dogs filled the air, all captured on television cameras.</div>
+        </div>
+    </div>
+    <article class="ms-question ms-keep-together" data-q-id="1" data-rubric-key="edexcel_1hi0.p3_q1_inference_4m">
+      <div class="q-header">
+        <h2>Question 1 — Source A Inference</h2>
+        <span class="marks-badge">4 Marks &bull; AO3: 4 marks (2 × 2m, 0 SPaG)</span>
+      </div>
+      <div class="q-stem">Give two things you can infer from Source A about the response of the police to civil rights demonstrators in Birmingham in May 1963.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Source A Inference Marking Grid">
+        <thead><tr><th style="width:14%;">Element</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">No credit</td><td class="ms-mks">0</td><td>Copies or paraphrases the source without making an inference, or relies on outside knowledge.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Inference</td><td class="ms-mks">1 per</td><td>Valid deduction in the candidate's own words going beyond what is literally stated (up to 2 marks).</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Support</td><td class="ms-mks">1 per</td><td>Relevant short quotation or concrete detail from Source A supporting that inference (up to 2 marks).</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Award 1m for a valid inference in the pupil's own words + 1m for a supporting detail/quote from Source A (twice). Zero credit for own knowledge or provenance.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Valid inference: police used brutal, excessive violence deliberately against peaceful young marchers.</li>
+            <li>Support: Commissioner Bull Connor ordered high-pressure fire hoses knocking children over and released dogs that bit them.</li>
+            <li>Valid inference: the harsh clash unfolded publicly before cameras, magnifying the shock beyond Birmingham.</li>
+            <li>Support: screaming children and barking dogs were all captured on television cameras.</li>
+            <li>Zero credit for outside knowledge naming President Kennedy, the Children’s Crusade organisers, or Civil Rights Act.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_inference_4" data-marks="4" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 4/4 Marks</span>
+            <span class="ms-wagoll-wc">72 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Inference 1: Police reacted with extreme brutality even though the demonstrators were peaceful schoolchildren. Details in the source: Source A notes Bull Connor turned high-pressure fire hoses on children, knocking them down and ripping clothes, then released dogs that bit several.</p>
+            <p>Inference 2: Police failed to hide their violent crackdown from national publicity. Details in the source: Source A states the screaming children and barking dogs were all captured on television cameras.</p>
+          </div>
+        </div>
+    </article>
 
- <!-- Question 2 -->
- <div class="q-card">
-    <div class="q-title">Question 2: Causal Explanation (12 Marks)</div>
-    <div class="clue-box"><strong>Target:</strong> AO1/AO2 (12 marks). 2024+ Rule: responses must address at least three discrete aspects of content to reach Level 4 (capped in Level 3 at 8/12 otherwise). Level 4 (10–12 marks): An analytical explanation showing a line of reasoning with clear links to the outcome, supported by accurate, detailed knowledge.</div>
-    <table class="ms-level-grid"><caption>Edexcel 1HI0 P3 &bull; Q2 Level Descriptor Grid &mdash; Explain Why (AO1/AO2 &bull; 12 Marks)</caption><thead><tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr></thead><tbody><tr><td class="lvl">Level 1</td><td class="mks">1&ndash;3</td><td>Simple or generalised comment on causation; limited knowledge without clear links to the outcome.</td></tr><tr><td class="lvl">Level 2</td><td class="mks">4&ndash;6</td><td>Describes relevant reasons with accurate detail, but causal explanation remains implicit or narrative.</td></tr><tr><td class="lvl">Level 3</td><td class="mks">7&ndash;9</td><td>Explains causes clearly with accurate and relevant knowledge. <em>Note (2024+): Responses addressing only two aspects of content are capped at 8/12.</em></td></tr><tr><td class="lvl">Level 4</td><td class="mks">10&ndash;12</td><td>Analytical explanation with a consistent line of reasoning across at least three discrete aspects, backed by precise, wide-ranging knowledge.</td></tr></tbody></table>
-    <div class="model-box">“One reason why the 1963 Birmingham Campaign was launched was that Birmingham was widely known as the most segregated city in America.” The local SCLC and Alabama Christian Movement for Human Rights had tried to negotiate with local merchants, but white businesses refused to desegregate lunch counters or hire Black workers, and local authorities banned all protests. <em>Therefore, segregation and the failure of negotiations were a primary cause of why the Birmingham Campaign was launched, as SCLC realized direct action was the only way to break the stalemate.</em>
+    <article class="ms-question" data-q-id="2" data-rubric-key="edexcel_1hi0.p3_q2_explain_12m">
+      <div class="q-header">
+        <h2>Question 2 — Causation (“Explain why...”)</h2>
+        <span class="marks-badge">12 Marks &bull; AO1: 6 marks • AO2: 6 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Explain why the Birmingham Campaign (1963) was launched.</div>
+      <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> Project C (Confrontation) &bull; Police Commissioner Bull Connor <em>(plus information of your own)</em></div>
+      
+      <table class="ms-rubric-table" aria-label="Explain Why (Modern Depth Study) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–3</td><td>Simple or generalised comment on causation; limited, unspecific historical knowledge.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">4–6</td><td>Identifies and describes relevant reasons using accurate detail, but analytical links remain implicit.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">7–9</td><td>Explains causes clearly using accurate, relevant knowledge. Note: fewer than three aspects of content caps responses at 8/12.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">10–12</td><td>Analytical explanation with a consistent line of reasoning across at least three distinct aspects, supported by precise, wide-ranging knowledge.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Three-aspect ceiling: fewer than three distinct aspects caps responses at Level 3 (max 8/12). Note (Summer 2025+): live Paper 3 offers Q2(a) OR Q2(b) — candidates answer ONE.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Project C Confrontation designed by SCLC and Fred Shuttlesworth’s ACMHR to provoke peaceful crisis.</li>
+            <li>After Albany 1961–62 stalled because police chief stayed calm, King needed dramatic televised contrast.</li>
+            <li>Police Commissioner Bull Connor reliably responded aggressively, guaranteeing national press and federal pressure.</li>
+            <li>Birmingham was America’s most segregated major city, nicknamed Bombingham after repeated KKK attacks.</li>
+            <li>Third aspect: economic boycotts targeted downtown white businesses refusing to desegregate or hire Black clerks.</li>
+            <li>King wanted President Kennedy to stop hesitating and introduce strong federal civil rights legislation.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_12m_explain" data-marks="12" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 12/12 Marks</span>
+            <span class="ms-wagoll-wc">260 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One reason the Birmingham Campaign was launched in 1963 was the strategic plan behind Project C, or Confrontation. Following the disappointing Albany campaign of 1961–62, where Police Chief Laurie Pritchett avoided televised violence and stalled progress quietly, Martin Luther King Jr. and Fred Shuttlesworth deliberately picked a city where peaceful marches, lunch-counter sit-ins, and downtown boycotts would trigger an unmistakable crisis. By combining moral protest with economic pressure against white merchants, SCLC aimed to force reluctant white business leaders into direct negotiation rather than letting city authorities ignore peaceful marchers behind closed jail doors.</p>
+            <p>A second reason was the predictable brutality of Public Safety Commissioner Bull Connor. Known nationwide for aggressive defence of segregation, Connor had closed public parks rather than integrate them and openly tolerated violent white extremism. Civil rights leaders judged correctly that confronting Connor peacefully before newspaper photographers and evening television crews would expose the cruelty of Jim Crow to millions of Americans and shame President Kennedy into dropping his cautious approach.</p>
+            <p>A third reason was Birmingham’s extreme everyday repression and the urgent push for national law. Heavily segregated across jobs, shops, schools, and lunch counters, the city faced dozens of unsolved anti-Black bombings that earned it the grim nickname Bombingham. Local Black workers earned far less than white colleagues and risked beatings or dismissal for protesting. Activists hoped a visible breakthrough in America’s toughest segregationist stronghold would break local deadlock nationwide and compel Washington to pass meaningful federal civil rights legislation guaranteeing equal public access across the entire United States, not merely in one Alabama city.</p>
+          </div>
+        </div>
+    </article>
+  </section>
 
-“A second reason why the 1963 Birmingham Campaign was launched was to implement 'Project C' — standing for Confrontation — to provoke a federal response.” The organizers, led by SCLC, designed a strategy of public demonstrations to provoke a violent reaction from the notorious segregationist <strong>Police Commissioner Bull Connor</strong>. They knew Connor's aggressive methods would expose the brutality of Southern racism. <em>Therefore, Project C was a key cause of why the Birmingham Campaign was launched, because it aimed to force federal intervention by creating a public crisis that Washington could not ignore.</em>
+  <section class="ms-section ms-section-break">
+    <div class="ms-section-bar">Section B: Sources &amp; Interpretations — Significance of the Birmingham Campaign, 1963 (36 Marks incl. 4 SPaG)</div>
+    <div class="ms-sources-panel">
+      <div class="ms-panel-kicker">Sources &amp; Interpretations Reference</div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Source B <span class="ms-src-prov">&mdash; From a letter written by Martin Luther King Jr. while imprisoned in Birmingham Jail, April 1963.</span></div>
+          
+          <div class="ms-src-text">We did not create this tension in Birmingham; we merely brought to the surface a tension that was already alive. For years, our people have been told to 'Wait!' But this 'Wait' has almost always meant 'Never.' Non-violent direct action seeks to create such a crisis and establish such a creative tension that a community which has constantly refused to negotiate is forced to confront the issue.</div>
+        </div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Source C <span class="ms-src-prov">&mdash; From a statement by Albert Boutwell, the newly elected moderate Mayor of Birmingham, published in a local newspaper, May 1963.</span></div>
+          
+          <div class="ms-src-text">These outside agitators have come to Birmingham just as we were starting to make progress on our own. Their demonstrations are ill-timed and have caused unnecessary chaos, hurting our local merchants. The integration of our department stores and lunch counters cannot be forced overnight by street mobs. We need calm discussion between local leaders, not racial confrontation.</div>
+        </div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Interpretation 1 <span class="ms-src-prov">&mdash; From a modern historical study.</span></div>
+          
+          <div class="ms-src-text">The Birmingham campaign was a brilliant tactical victory that transformed the civil rights movement. By deliberately provoking Connor's brutal response, King created shocking television footage that horrified the global public. This media coverage put immense moral pressure on President Kennedy, forcing his administration to abandon its cautious approach and draft the landmark civil rights legislation that became the Civil Rights Act of 1964.</div>
+        </div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Interpretation 2 <span class="ms-src-prov">&mdash; From a different historical perspective.</span></div>
+          
+          <div class="ms-src-text">While Birmingham was a public relations success, its immediate achievements on the ground were highly limited. The local agreement signed to end the marches did very little to desegregate the city or improve the lives of poor Black residents, who still faced poverty and discrimination. Indeed, the campaign triggered a violent white backlash, including the bombing of the Sixteenth Street Baptist Church, which showed that segregationists remained undefeated.</div>
+        </div>
+    </div>
+    <article class="ms-question" data-q-id="3a" data-rubric-key="edexcel_1hi0.p3_q3a_utility_8m">
+      <div class="q-header">
+        <h2>Question 3(a) — Source Utility (Sources B &amp; C)</h2>
+        <span class="marks-badge">8 Marks &bull; AO3: 8 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">How useful are Sources B and C for an enquiry into The significance of the Birmingham Campaign (1963)? Explain your answer, using Sources B and C and your knowledge of the historical context.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Source Utility (Sources B &amp; C) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple judgement on usefulness based on undeveloped content comments or generic provenance labels, with minimal contextual link.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–5</td><td>Judgement supported by valid comments on content and/or provenance plus accurate contextual knowledge; may be uneven across Sources B and C.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 3</td><td class="ms-mks">6–8</td><td>Developed judgement on usefulness for BOTH Sources B and C, integrating specific content, active provenance evaluation tied to the enquiry, and precise contextual knowledge.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Best-fit across Content, specific Provenance (Nature, Origin, or Purpose affecting value for the enquiry), and qualitative Own Knowledge. Do NOT compare the two sources or write an overall conclusion.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Source B content: King explains non-violent direct action builds creative tension forcing communities to stop saying Wait.</li>
+            <li>Source B provenance/context: April 1963 Letter from Birmingham Jail defended tactics against moderate white clergy criticism.</li>
+            <li>Source C content: Mayor Albert Boutwell blames outside agitators for chaos, harming shops, and urges calm talks.</li>
+            <li>Source C context: reflects moderate white delay tactics and resistance immediately after Connor’s televised crackdown.</li>
+            <li>Source C provenance limit: May 1963 newspaper statement by city mayor aims to calm business backlash and downplays segregationist injustice.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_utility_8" data-marks="8" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 8/8 Marks</span>
+            <span class="ms-wagoll-wc">230 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Source B is very useful for showing the strategic thinking and moral purpose behind the Birmingham campaign. Writing from Birmingham Jail, King argues Black citizens had been told to wait for years and that non-violent direct action creates creative tension forcing stubborn communities to negotiate honestly. Because it is a genuine contemporary letter addressed directly to sceptical white clergy in April 1963, it reveals exactly how SCLC answered accusations of stirring trouble while keeping moral authority intact. Contextual knowledge confirms the letter became a defining civil rights text that strengthened support before the May Children’s Crusade marches drew national outrage. However, defending non-violent protest naturally presents activists in their finest moral light and minimises local disagreements over involving children.</p>
+            <p>Source C is very useful for illustrating the white resistance and cautious pushback King faced even from moderate officials. Newly elected Mayor Albert Boutwell calls demonstrators outside agitators hurting local merchants and argues desegregation cannot happen overnight on the streets. Own knowledge backs this: business leaders feared lost sales during spring boycotts, yet many white moderates still resisted rapid change and blamed civil rights activists rather than segregation itself. As a public statement in a local newspaper in May 1963, however, Source C deliberately defends city pride and paints marches as street mobs to reassure cautious white voters, protect city trade, and downplay decades of harsh Jim Crow discrimination across Birmingham.</p>
+          </div>
+        </div>
+    </article>
 
-“A third reason why the 1963 Birmingham Campaign was launched was to capture national media and television coverage to win public support.” Activists knew that visual media would shock the northern public and international community. When Connor used high-pressure water <strong>hoses</strong> and attack dogs against child marchers, the images were broadcast worldwide, generating massive moral outrage. <em>Therefore, the strategic use of media exposure was a decisive cause of why the Birmingham Campaign was launched, because it mobilized national opinion and forced President Kennedy to draft the Civil Rights Act.</em></div>
- </div>
+    <article class="ms-question ms-keep-together" data-q-id="3b" data-rubric-key="edexcel_1hi0.p3_q3b_interp_diff_4m">
+      <div class="q-header">
+        <h2>Question 3(b) — Main Difference Between Interpretations</h2>
+        <span class="marks-badge">4 Marks &bull; AO4: 4 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">They give different views about The significance of the Birmingham Campaign (1963). What is the main difference between the views? Explain your answer, using details and information from both interpretations.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Main Difference Between Interpretations Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Identifies a vague or surface difference (or quotes contrasting snippets without defining the overall difference of view).</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Clearly defines the main overarching difference of view or emphasis, supported with brief targeted details or quotes from BOTH interpretations.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Refer strictly to Interpretations 1 and 2 (not Sources B/C). Zero marks for provenance or own knowledge.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Core clash: whether Birmingham was a decisive national triumph or delivered limited local change with fierce backlash.</li>
+            <li>Interpretation 1 calls it a “brilliant tactical victory” forcing Kennedy to draft the Civil Rights Act of 1964.</li>
+            <li>Interpretation 2 says “immediate achievements on the ground were highly limited” and notes violent white backlash.</li>
+            <li>Zero credit on Q3b for naming Sources B or C, provenance, or extra bombing casualties.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_interp_diff_4" data-marks="4" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 4/4 Marks</span>
+            <span class="ms-wagoll-wc">71 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>The main difference is whether the Birmingham Campaign succeeded dramatically or brought disappointing local results. Interpretation 1 praises it as a “brilliant tactical victory” because shocking television footage of Connor forced President Kennedy to draft landmark civil rights laws leading to the 1964 Act. By contrast, Interpretation 2 argues “immediate achievements on the ground were highly limited” since poverty and discrimination continued and violent backlash struck the Sixteenth Street Baptist Church.</p>
+          </div>
+        </div>
+    </article>
 
- <!-- Question 3(a) -->
- <div class="q-card">
-    <div class="q-title">Question 3(a): Source Utility (8 Marks)</div>
-    <div class="clue-box"><strong>Target:</strong> AO3 (8 marks). Assess content utility, verify with contextual knowledge, and evaluate provenance reliability and limitations for BOTH sources.</div>
-    <table class="ms-level-grid"><caption>Edexcel 1HI0 P3 &bull; Q3a Level Descriptor Grid &mdash; Source Utility (AO3 &bull; 8 Marks)</caption><thead><tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr></thead><tbody><tr><td class="lvl">Level 1</td><td class="mks">1&ndash;2</td><td>Simple judgement on utility based on undeveloped comment on content or provenance, or paraphrasing with limited context.</td></tr><tr><td class="lvl">Level 2</td><td class="mks">3&ndash;5</td><td>Judgement on utility given using valid comments on source content and/or provenance, supported by accurate contextual knowledge.</td></tr><tr><td class="lvl">Level 3</td><td class="mks">6&ndash;8</td><td>Developed judgement on utility for BOTH Sources B and C, integrating specific content, reliable provenance evaluation and precise historical context.</td></tr></tbody></table>
-    <div class="model-box"><span style="color: blue;"> Source B is highly useful for explaining the strategic philosophy of non-violent direct action during the Birmingham campaign. King explains that they did not create the tension, but rather brought it to the surface, and that direct action was necessary to create a "creative tension" that forces a community to negotiate. </span> <span style="color: green;"> This content is highly useful because it is supported by my knowledge that King and the SCLC deliberately chose Birmingham in 1963 to force integration after local merchants broke previous promises, showing that the letter accurately outlines their tactical intent. </span> <span style="color: purple;"> The provenance of a letter written by MLK while imprisoned in Birmingham Jail in April 1963 makes it extremely useful. As a key leader of the movement writing in the midst of the campaign, it represents an authentic, high-stakes defense of their methods against critics, although it naturally downplays any tactical divisions within the civil rights leadership. </span>
+    <article class="ms-question ms-keep-together" data-q-id="3c" data-rubric-key="edexcel_1hi0.p3_q3c_interp_why_4m">
+      <div class="q-header">
+        <h2>Question 3(c) — Why Interpretations Differ</h2>
+        <span class="marks-badge">4 Marks &bull; AO4: 4 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Suggest one reason why Interpretations 1 and 2 give different views about The significance of the Birmingham Campaign (1963). You may use Sources B and C to help explain your answer.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Why Interpretations Differ Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple matching assertion (such as &quot;Interp 1 used Source B&quot;), repeats Q3(b), or guesses generic author bias/date.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Explains why historians reached different views by explicitly linking specific details from Sources B and C (or differing focus) to the arguments in BOTH interpretations.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Best route for 4/4: link concrete details from Sources B and C directly to the contrasting claims in Interpretations 1 and 2. Generic author bias/nationality claims are capped at Level 1.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Historians reached opposing conclusions by measuring different types of outcomes and weighing different evidence.</li>
+            <li>Interpretation 1 reflects Source B’s planned creative tension aimed at forcing national negotiation and attention.</li>
+            <li>Interpretation 2 echoes Source C’s hostile local climate showing entrenched resistance against rapid street integration.</li>
+            <li>Focusing on Washington legislation versus immediate Birmingham conditions produces contrasting judgements.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_interp_why_4" data-marks="4" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 4/4 Marks</span>
+            <span class="ms-wagoll-wc">75 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One reason Interpretations 1 and 2 differ is that each historian weighed contrasting aspects of the primary evidence from 1963. Interpretation 1 mirrors Source B, where King explains non-violent action was meant to force confrontation and negotiation, matching the claim of a “brilliant tactical victory” pushing Kennedy to act. Interpretation 2 echoes Source C, Mayor Boutwell’s complaint about chaos and demand for slower change, highlighting stubborn local resistance that left immediate city conditions largely unchanged.</p>
+          </div>
+        </div>
+    </article>
 
-<span style="color: blue;"> Source C is highly useful for demonstrating the opposition and arguments used by local white authorities against the marches. Mayor Boutwell claims that "outside agitators" have caused "unnecessary chaos" and that integration cannot be forced overnight by "street mobs," advocating for calm local discussion instead. </span> <span style="color: green;"> This content's utility is supported by my knowledge that white moderates in Birmingham, including local clergy, criticized King's timing and methods, arguing that the protests disrupted progress and polarized the city, which verifies that the Mayor's complaints were representative of local white political opinion. </span> <span style="color: purple;"> The provenance of a public statement by the newly elected moderate Mayor in May 1963 makes the source very useful because it captures the official segregationist and moderate white resistance at the height of the crisis. However, it is limited because it minimizes the systemic violence and bombings that Black residents faced, framing the conflict purely as a disturbance of the peace. </span></div>
- </div>
+    <article class="ms-question" data-q-id="3d" data-rubric-key="edexcel_1hi0.p3_q3d_interp_verdict_16m_spag">
+      <div class="q-header">
+        <h2>Question 3(d) — Evaluative Judgement (Interpretation 2)</h2>
+        <span class="marks-badge">16 Marks + 4 SPaG &bull; AO4: 16 marks • +4 SPaG</span>
+      </div>
+      <div class="q-stem">How far do you agree with Interpretation 2 about The significance of the Birmingham Campaign (1963)? Explain your answer, using both interpretations and your knowledge of the historical context.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Evaluate Interpretations (+4 SPaG) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–4</td><td>Simple agreement or disagreement with little supporting detail or surface paraphrase only.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">5–8</td><td>Evaluates mainly one interpretation or uses limited contextual knowledge to support assertions.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">9–12</td><td>Evaluates BOTH interpretations using accurate contextual knowledge and reaches a reasoned judgement, though comment on how views are conveyed may be thin or missing.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">13–16</td><td>Sustained, criteria-led judgement weighing BOTH interpretations with rich own knowledge and explicit explanation of HOW each historian conveys their view (tone, language, or emphasis).</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Level 4 requires evaluating BOTH interpretations with precise own knowledge AND indicating HOW each author conveys their view (tone, language, emphasis, or selection of details). Do NOT critique Sources B &amp; C provenance.</div>
+      <table class="ms-spag-table" aria-label="SPaG Performance Grid (0–4 Marks)">
+        <thead><tr><th style="width:12%;text-align:center;">SPaG</th><th>SPaG Performance Grid (0–4 Marks)</th></tr></thead>
+        <tbody>
+          <tr style="background:#ffffff;"><td class="ms-mks" style="width:12%;">0</td><td>No rewardable material, or response does not meet the threshold criteria for SPaG.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-mks" style="width:12%;">1</td><td>Threshold performance: spelling and punctuation are reasonably accurate and meaning is generally clear, though specialist terms are limited.</td></tr>
+          <tr style="background:#ffffff;"><td class="ms-mks" style="width:12%;">2–3</td><td>Intermediate performance: spelling and punctuation show considerable accuracy, meaning is consistently clear, and a sound range of historical terms is used.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-mks" style="width:12%;">4</td><td>High performance: spelling and punctuation are consistently accurate with effective control of grammar, using a wide range of specialist historical terms naturally.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Interpretation 2 conveys sober realism via phrases: “highly limited” and “segregationists remained undefeated”.</li>
+            <li>Evidence for Interp 2: May 1963 agreement stalled slowly, ongoing poverty, Sept 1963 Sixteenth Street Baptist Church bombing killing four girls.</li>
+            <li>Interpretation 1 conveys national breakthrough via phrasing: “brilliant tactical victory” and “immense moral pressure”.</li>
+            <li>Evidence for Interp 1: Connor’s hoses/dogs on TV, JFK June 1963 speech, international Cold War shame, Civil Rights Act 1964.</li>
+            <li>Verdict: local life changed slowly amidst terrible violence, yet Birmingham’s national impact makes Interp 1 stronger overall.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_interp_verdict_16" data-marks="16" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 16/16 (+4 SPaG) Marks</span>
+            <span class="ms-wagoll-wc">366 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>I only partly agree with Interpretation 2 that Birmingham achieved very little in the short term, because although local conditions stayed harsh and violent, the campaign’s national impact proved far more decisive as Interpretation 1 argues.</p>
+            <p>Interpretation 2 uses restrained, sceptical phrasing such as “immediate achievements on the ground were highly limited” and “segregationists remained undefeated” to keep focus on ordinary Black residents inside Alabama. Accurate contextual facts support this caution sharply. Although downtown merchants signed a May 1963 truce promising to desegregate lunch counters, drinking fountains, and fitting rooms while promoting Black employees within ninety days, compliance dragged slowly and better-paid white-collar jobs stayed tightly closed. Worse still, fierce backlash struck immediately afterwards: the Gaston Motel where King stayed was bombed, and on 15 September 1963 Klansmen bombed the Sixteenth Street Baptist Church, murdering four young girls attending Sunday school. For grieving families in Birmingham, daily safety had plainly not arrived.</p>
+            <p>Yet Interpretation 1 captures the bigger historical turning point using confident wording like “brilliant tactical victory” and “transformed the civil rights movement”. King’s deliberate strategy worked exactly as intended on national screens. Shocking images of fire hoses and police dogs attacking unarmed schoolchildren outraged Northern voters and handed Soviet critics propaganda gold during the Cold War. Facing acute moral and diplomatic pressure, President Kennedy abandoned hesitation in June 1963, going on national television to call civil rights a moral issue and submitting the sweeping bill that became the landmark Civil Rights Act of 1964. Even Birmingham’s church bombing deepened public horror rather than stopping reform.</p>
+            <p>Overall, judged purely by immediate equality inside Birmingham during 1963 itself, Interpretation 2 rightly warns against celebrating too early while segregationists kept bombing churches and stalling jobs. However, judged by nationwide significance across the entire 1954–75 period, Interpretation 1 carries far greater weight: Birmingham exposed the brutal daily reality of Jim Crow to millions of viewers, forced a reluctant federal government off the sidelines, and unlocked the landmark Civil Rights Act of 1964, which outlawed public segregation and workplace discrimination nationwide. By choosing Birmingham deliberately for television cameras, King ensured that even ruthless local resistance and slow enforcement turned into a massive strategic victory for civil rights across America.</p>
+          </div>
+        </div>
+    </article>
+  </section>
 
- <!-- Question 3(b) -->
- <div class="q-card">
-    <div class="q-title">Question 3(b): Difference Between Interpretations (4 Marks)</div>
-    <div class="clue-box"><strong>Target:</strong> AO4 (4 marks). Identify the main difference of view, supported by details from both interpretations.</div>
-    <table class="ms-level-grid"><caption>Edexcel 1HI0 P3 &bull; Q3b Level Descriptor Grid &mdash; How Interpretations Differ (AO4 &bull; 4 Marks)</caption><thead><tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr></thead><tbody><tr><td class="lvl">Level 1</td><td class="mks">1&ndash;2</td><td>Simple or generalised statement of difference, or quotes surface details without defining the overall difference of view.</td></tr><tr><td class="lvl">Level 2</td><td class="mks">3&ndash;4</td><td>Clearly identifies the main difference of view or emphasis between Interpretations 1 and 2, supported by brief details from BOTH.</td></tr></tbody></table>
-    <div class="model-box">The main difference is that Interpretation 1 views the Birmingham campaign as a <strong>"brilliant tactical victory"</strong> that successfully forced the federal government to draft the Civil Rights Act of 1964. In contrast, Interpretation 2 argues that its <strong>"immediate achievements on the ground were highly limited"</strong> and triggered a violent white backlash.</div>
- </div>
-
- <!-- Question 3(c) -->
- <div class="q-card">
-    <div class="q-title">Question 3(c): Reason for Difference in Interpretations (4 Marks)</div>
-    <div class="clue-box"><strong>Target:</strong> AO4 (4 marks). Explain how the historians may have relied on different sources to reach their views.</div>
-    <table class="ms-level-grid"><caption>Edexcel 1HI0 P3 &bull; Q3c Level Descriptor Grid &mdash; Why Interpretations Differ (AO4 &bull; 4 Marks)</caption><thead><tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr></thead><tbody><tr><td class="lvl">Level 1</td><td class="mks">1&ndash;2</td><td>States that historians used different sources or gives a generic comment on author bias/date without linking specific details.</td></tr><tr><td class="lvl">Level 2</td><td class="mks">3&ndash;4</td><td>Clearly explains why historians reached different views by pairing specific details from Sources B and C with matching claims in Interpretations 1 and 2.</td></tr></tbody></table>
-    <div class="model-box">The interpretations differ because the historians have given weight to different sources. Interpretation 1 is supported by Source B, which states that direct action seeks to force a community that has refused to negotiate to "confront the issue", leading to the view that the campaign was a <strong>"brilliant tactical victory"</strong>. Conversely, Interpretation 2 is supported by Source C, which states that the marches caused "unnecessary chaos, hurting our local merchants", leading to the view that its <strong>"immediate achievements on the ground were highly limited"</strong>.</div>
- </div>
-
- <!-- Question 3(d) -->
- <div class="q-card">
-    <div class="q-title">Question 3(d): Evaluation of Interpretation (16 Marks + 4 SPaG)</div>
-    <div class="clue-box"><strong>Target:</strong> AO4 (16 marks) + SPaG (4 marks). Level 4 (13–16 marks): Balanced discussion analyzing both interpretations with sustained contextual knowledge, leading to a justified judgment.</div>
-    <table class="ms-level-grid"><caption>Edexcel 1HI0 P3 &bull; Q3d Level Descriptor Grid &mdash; Evaluate Interpretation (AO4 &bull; 16 + 4 SPaG Marks)</caption><thead><tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr></thead><tbody><tr><td class="lvl">Level 1</td><td class="mks">1&ndash;4</td><td>Simple or generalised answer agreeing/disagreeing with limited knowledge and undeveloped reference to interpretations.</td></tr><tr><td class="lvl">Level 2</td><td class="mks">5&ndash;8</td><td>Explains agreement/disagreement using accurate knowledge or details from interpretations, with limited balance or criteria.</td></tr><tr><td class="lvl">Level 3</td><td class="mks">9&ndash;12</td><td>Explains both interpretations using precise contextual knowledge and reaches a reasoned judgement, though balance or criteria may be uneven.</td></tr><tr><td class="lvl">Level 4</td><td class="mks">13&ndash;16</td><td>Sustained, balanced evaluation of BOTH interpretations supported by precise, wide-ranging contextual knowledge and explicit criteria, leading to a justified overall judgement.</td></tr><tr><td class="lvl">SPaG</td><td class="mks">0&ndash;4</td><td><strong>0:</strong> Threshold not met. <strong>1:</strong> Reasonable accuracy, limited specialist terms. <strong>2&ndash;3:</strong> Considerable accuracy, sound range of historical terms. <strong>4:</strong> Consistent accuracy, wide range of specialist terms used effectively.</td></tr></tbody></table>
-    <div class="model-box">I agree to a large extent with Interpretation 1 that the Birmingham campaign was a highly significant victory that transformed the civil rights struggle. By using children in the marches, the SCLC provoked <strong>Bull Connor</strong> into deploying fire hoses and police dogs, as described in Source A's shocking report of water <strong>knocking them off their feet</strong>. The resulting television footage shocked the nation and put immense pressure on the federal government. President Kennedy declared that Birmingham had forced the administration to act, leading directly to his June 1963 address and the drafting of the Civil Rights Bill. This supports Interpretation 1's claim that the campaign was a <strong>"brilliant tactical victory"</strong> that forced the drafting of the <strong>Civil Rights Act of 1964</strong>.
-
-However, Interpretation 2 is also valid in highlighting that the immediate local impact was limited and met with violent resistance. The actual local desegregation agreement was minimal, and department store integration did not solve systemic housing and employment poverty. As Source C shows, white residents resented the marches, calling them <strong>ill-timed</strong> and causing <strong>unnecessary chaos</strong>. Furthermore, the campaign sparked a wave of segregationist violence, culminating in the KKK bombing of the <strong>Sixteenth Street</strong> Baptist Church in September 1963, which killed four young girls. This confirms Interpretation 2's view that local progress was <strong>"highly limited"</strong> and provoked <strong>"violent white backlash"</strong>.
-
-<em>Overall, while the local gains in Birmingham itself were slow and met with white terror — as Interpretation 2 argues, the campaign's national significance was monumental. It succeeded because it nationalized the crisis, turning civil rights into a moral issue that forced the federal government to pass the Civil Rights Act of 1964 — as Interpretation 1 argues.</em></div>
- </div>
-
- <div style="margin-top: 20px; padding-top: 10px; border-top: 1.5px solid #cbd5e1; text-align: center; font-size: 8pt; color: #475569; line-height: 1.4;">
-    <strong>The History Revision Hub</strong> &bull; Independent Practice Material (for Pearson Edexcel GCSE History (1HI0)) &bull; Not affiliated with or endorsed by Pearson Education Ltd.
- </div>
+    <footer class="ms-footer">
+      HistoryStep • Independent Practice Resource (aligned to Pearson Edexcel GCSE History 1HI0) • Not affiliated with or endorsed by Pearson Education Ltd.
+    </footer>
+  </div>
 </body>
 </html>

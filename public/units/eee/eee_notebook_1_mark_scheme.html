@@ -1,425 +1,580 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>NotebookLM Best Guess Paper 1 | The History Revision Hub</title>
+  <meta name="hs-ms-schema" content="canonical-v1">
+  <meta name="hs-ms-board" content="edexcel_1hi0">
+  <meta name="hs-ms-unit" content="eee">
+  <meta name="hs-ms-total-marks" content="32">
+  <meta name="hs-ms-spag-marks" content="0">
+  <title>Hub Predicted Mock Paper 1: Church &amp; Spies, 1559 Settlement, Mary’s Execution &amp; Virginia — Teacher Mark Scheme | HistoryStep</title>
   <style>
-    @import url('/fonts/app-fonts.css');
-    
-    * {
-      box-sizing: border-box;
-      font-family: 'Open Sans', Arial, sans-serif;
-    }
-    
+    *, *::before, *::after { box-sizing: border-box; }
+    @page { size: A4 portrait; margin: 11mm 12mm 13mm 12mm; }
     body {
-      margin: 0;
-      padding: 0;
-      background: #e0e0e0;
-      color: #000;
+      margin: 0 auto;
+      padding: 16px;
+      max-width: 210mm;
+      font-family: 'Inter', -apple-system, 'Segoe UI', Arial, sans-serif;
+      font-size: 8.6pt;
+      line-height: 1.42;
+      color: #0f172a;
+      background: #f1f5f9;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
     }
-
-    .page {
-      width: 210mm;
-      min-height: 297mm;
-      background: white;
-      margin: 20mm auto;
-      padding: 15mm;
-      box-shadow: 0 0 15px rgba(0,0,0,0.2);
-      position: relative;
-      page-break-after: always;
-      display: flex;
-      flex-direction: column;
-    }
-
-    @media print {
-      body { background: white; }
-      .page {
-        margin: 0;
-        padding: 15mm;
-        box-shadow: none;
-        width: 100%;
-        min-height: 100%;
-        page-break-after: always;
-      }
-    }
-
-    /* Cover Page Styles */
-    .top-warning {
-      text-align: center;
-      font-weight: 600;
-      font-size: 13px;
-      margin-bottom: 5px;
-    }
-    
-    .cover-box {
-      border: 3px solid #666;
-      border-radius: 15px;
-      padding: 15px 20px;
-      margin-bottom: 20px;
-    }
-    .candidate-info {
-      display: flex;
-      gap: 15px;
-      margin-bottom: 15px;
-    }
-    .candidate-info:last-child {
-      margin-bottom: 0;
-    }
-    .input-label {
-      font-size: 13px;
-      margin-bottom: 4px;
-    }
-    .input-box {
-      border: 2px solid #666;
-      border-radius: 5px;
-      height: 35px;
-      background: white;
-    }
-    .char-box {
-      border: 2px solid #666;
-      border-radius: 5px;
-      height: 35px;
-      width: 25px;
-      display: inline-block;
-      background: white;
-      margin-right: 2px;
-    }
-    
-    .edexcel-title {
-      font-size: 26px;
-      font-weight: 700;
-      margin: 15px 0 5px 0;
-      letter-spacing: -0.5px;
-    }
-
-    .exam-header {
-      border: 3px solid #666;
-      border-radius: 15px;
-      padding: 15px 20px;
+    .no-print {
       display: flex;
       justify-content: space-between;
-      margin-bottom: 15px;
-    }
-    
-    .exam-header-left {
-      flex: 3;
-    }
-    .exam-header-right {
-      flex: 1;
-      background: #555;
-      color: white;
-      border-radius: 10px;
-      padding: 10px;
-      text-align: right;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-    }
-
-    .date-text {
-      font-size: 24px;
-      font-weight: 700;
-      margin-bottom: 10px;
-    }
-    
-    .time-text {
-      font-size: 14px;
-      margin-bottom: 20px;
-    }
-    
-    .subject-title {
-      font-size: 32px;
-      font-weight: 700;
-      margin: 0;
-    }
-    
-    .booklet-title {
-      font-size: 18px;
-      font-weight: 700;
-      margin-top: 5px;
-    }
-
-    .paper-ref-label {
-      font-size: 12px;
-      font-weight: 600;
-      margin-bottom: 2px;
-    }
-    .paper-ref-val {
-      font-size: 28px;
-      font-weight: 700;
-    }
-
-    .must-have-box {
-      border: 3px solid #666;
-      border-radius: 15px;
-      padding: 15px 20px;
-      margin-bottom: 25px;
-      display: flex;
-      justify-content: space-between;
-    }
-    .total-marks-box {
-      border: 3px solid #666;
-      border-radius: 10px;
-      width: 80px;
-      display: flex;
       align-items: center;
-      justify-content: center;
-      font-size: 12px;
-      font-weight: 600;
-      text-align: center;
+      margin-bottom: 12px;
+      gap: 10px;
     }
-
-    .instructions-section {
-      font-size: 14px;
-      line-height: 1.4;
-      margin-bottom: 15px;
+    .no-print a { color: #0f284e; text-decoration: none; font-weight: 700; font-size: 8.8pt; }
+    .no-print button {
+      background: #0f284e;
+      color: #ffffff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 8.4pt;
+      cursor: pointer;
     }
-    .instructions-section h3 {
-      font-size: 18px;
-      margin: 0 0 10px 0;
+    .ms-sheet {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 16px 18px;
     }
-    .instructions-section ul {
-      margin: 0;
-      padding-left: 20px;
-    }
-    .instructions-section li {
-      margin-bottom: 4px;
-    }
-
-    .footer {
-      margin-top: auto;
+    .ms-header {
+      background: #0f284e;
+      color: #ffffff;
+      border-radius: 5px;
+      padding: 13px 16px;
+      margin-bottom: 10px;
+      border-bottom: 4px solid #991b1b;
       display: flex;
       justify-content: space-between;
-      align-items: flex-end;
-      font-size: 12px;
+      align-items: flex-start;
+      gap: 14px;
     }
-    .turn-over {
+    .ms-kicker {
+      font-size: 7pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #e2e8f0;
+      margin-bottom: 3px;
+    }
+    .ms-header h1 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 13.8pt;
       font-weight: 700;
-      font-size: 14px;
+      line-height: 1.22;
+      margin: 0 0 4px 0;
+      color: #ffffff;
+    }
+    .ms-sub { font-size: 8pt; color: #f1f5f9; }
+    .ms-code-box {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 4px;
+      padding: 6px 10px;
+      text-align: right;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ms-code-val { font-size: 11.5pt; font-weight: 900; line-height: 1.15; }
+    .ms-code-meta { font-size: 7.4pt; color: #f1f5f9; margin-top: 2px; font-weight: 600; }
+    .ms-overview {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #0f284e;
+      border-radius: 4px;
+      padding: 7px 11px;
+      font-size: 7.7pt;
+      color: #334155;
+      margin-bottom: 12px;
+      line-height: 1.38;
+    }
+    .ms-section-bar {
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 8.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 6px 11px;
+      border-radius: 4px;
+      margin: 12px 0 9px 0;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .ms-section-break { margin-top: 14px; }
+    .ms-sources-panel {
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      border-radius: 4px;
+      padding: 8px 11px;
+      margin-bottom: 11px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-panel-kicker {
+      font-size: 7.1pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0f284e;
+      margin-bottom: 6px;
+    }
+    .ms-src-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 9px;
+      margin-bottom: 6px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-src-card:last-child { margin-bottom: 0; }
+    .ms-src-label { font-size: 7.6pt; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
+    .ms-src-prov { font-weight: 500; color: #475569; font-style: italic; }
+    .ms-src-img-wrap { margin: 4px 0; text-align: center; }
+    .ms-src-img-wrap img { max-width: 100%; max-height: 145px; object-fit: contain; border: 1px solid #cbd5e1; border-radius: 2px; }
+    .ms-src-text { font-family: 'Lora', Georgia, 'Times New Roman', serif; font-size: 7.8pt; line-height: 1.4; color: #1e293b; }
+    .ms-question {
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      background: #ffffff;
+    }
+    .ms-keep-together { break-inside: avoid; page-break-inside: avoid; }
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 2px solid #0f284e;
+      padding-bottom: 4px;
+      margin-bottom: 7px;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .q-header h2 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 10.6pt;
+      font-weight: 700;
+      color: #0f284e;
+      margin: 0;
+    }
+    .marks-badge {
+      background: #991b1b;
+      color: #ffffff;
+      font-size: 7pt;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .q-stem {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3.5px solid #0f284e;
+      padding: 6px 9px;
+      border-radius: 3px;
+      margin-bottom: 7px;
+      line-height: 1.38;
+      break-inside: avoid;
+      break-after: avoid;
+    }
+    .ms-stimulus {
+      font-size: 7.7pt;
+      color: #334155;
+      margin: 0 0 7px 0;
+      padding: 4px 8px;
+      background: #f8fafc;
+      border: 1px dashed #94a3b8;
+      border-radius: 3px;
+    }
+    .ms-followup-stems {
+      border: 1px solid #64748b;
+      border-radius: 3px;
+      overflow: hidden;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      font-weight: 700;
+      color: #1e293b;
+      break-inside: avoid;
+    }
+    .ms-followup-stems div { padding: 3.5px 8px; border-bottom: 1px solid #cbd5e1; background: #f8fafc; }
+    .ms-followup-stems div:last-child { border-bottom: none; }
+    .ms-rubric-table, .ms-spag-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 0 5px 0;
+      font-size: 7.4pt;
+      line-height: 1.32;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-rubric-table th, .ms-spag-table th {
+      background: #0f284e;
+      color: #ffffff;
+      text-align: left;
+      padding: 4px 6px;
+      font-size: 7.1pt;
+      font-weight: 700;
+      border: 1px solid #0f284e;
+    }
+    .ms-rubric-table td, .ms-spag-table td {
+      padding: 4px 6px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+    .ms-lvl { font-weight: 800; white-space: nowrap; color: #0f172a; }
+    .ms-mks { font-weight: 700; text-align: center; white-space: nowrap; color: #0f284e; }
+    .ms-ceiling-note {
+      font-size: 7pt;
+      color: #475569;
+      margin: 0 0 7px 0;
+      line-height: 1.32;
       font-style: italic;
     }
-    .pearson-logo {
-      font-size: 24px;
-      font-weight: 700;
-      font-family: serif;
+    .ms-indicative {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 10px;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      line-height: 1.35;
+      break-inside: avoid;
+      page-break-inside: avoid;
     }
-
-    /* Inner Page Styles */
-    .page-inner {
-      flex: 1;
-      position: relative;
+    .ms-box-label {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0f284e;
+      margin-bottom: 3px;
     }
-
-    .inner-header {
-      text-align: center;
-      font-weight: 700;
-      font-size: 14px;
-      margin-bottom: 20px;
+    .ms-indicative ul { margin: 0; padding-left: 15px; }
+    .ms-indicative li { margin-bottom: 2px; }
+    .ms-indicative li:last-child { margin-bottom: 0; }
+    .ms-wagoll {
+      background: #fffdfb;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #991b1b;
+      border-radius: 3px;
+      padding: 8px 11px;
+      margin-bottom: 4px;
+      break-inside: avoid;
+      page-break-inside: avoid;
     }
-
-    .question-block {
-      margin-bottom: 10px;
-    }
-    .question-text {
-      font-weight: 600;
-      font-size: 14px;
+    .ms-wagoll-meta {
       display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 3px;
+      margin-bottom: 5px;
+      gap: 8px;
     }
-    .question-num {
-      width: 35px;
-      flex-shrink: 0;
-      font-weight: 700;
+    .ms-wagoll-badge {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #991b1b;
     }
-    .marks {
-      text-align: right;
-      font-weight: 400;
-      font-size: 14px;
-      color: #444;
-      margin-top: 5px;
+    .ms-wagoll-wc { font-size: 6.8pt; font-weight: 700; color: #64748b; white-space: nowrap; }
+    .ms-wagoll-prose {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 8.3pt;
+      line-height: 1.44;
+      color: #1e293b;
     }
-
-    /* Dotted Lines for Handwriting */
-    .dotted-line {
-      border-bottom: 1.5px dotted #999;
-      height: 28px;
-      width: 100%;
+    .ms-wagoll-prose p { margin: 0 0 6px 0; }
+    .ms-wagoll-prose p:last-child { margin-bottom: 0; }
+    .ms-option-block {
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px dashed #94a3b8;
+      break-inside: avoid;
+      page-break-inside: avoid;
     }
-
-    .bullet-point-box {
-      border: 1px solid #999;
-      border-radius: 10px;
-      padding: 15px 20px;
-      margin: 15px 0 15px 35px;
-      width: 70%;
-      background: #fff;
+    .ms-option-block:first-of-type { margin-top: 6px; }
+    .ms-option-head {
+      font-size: 8.1pt;
+      color: #0f284e;
+      margin: 0 0 5px 0;
+      line-height: 1.32;
     }
-    .bullet-point-box ul {
-      margin: 5px 0 0 0;
-      padding-left: 20px;
+    .ms-footer {
+      border-top: 1px solid #cbd5e1;
+      padding-top: 6px;
+      margin-top: 10px;
+      font-size: 6.9pt;
+      color: #475569;
+      text-align: center;
+      line-height: 1.35;
     }
-    
-    .indicate-choice {
-      font-weight: 600;
-      font-size: 14px;
-      margin: 10px 0 20px 0;
-      border: 1px solid #ccc;
-      padding: 15px;
-      border-radius: 8px;
-    }
-
-    .checkbox-inline {
-      display: inline-block;
-      width: 16px;
-      height: 16px;
-      border: 1px solid #000;
-      vertical-align: middle;
-      margin-left: 5px;
-      margin-right: 20px;
+    @media print {
+      body { padding: 0; max-width: none; background: #ffffff; }
+      .no-print { display: none !important; }
+      .ms-sheet { border: none; border-radius: 0; padding: 0; }
+      .ms-section-break { page-break-before: auto; break-before: auto; }
     }
   </style>
 </head>
-<body>
+<body data-department-name="The History Department">
+  <div class="no-print">
+    <a href="/?unit=eee&amp;view=mock-exams">&larr; Back to Mock Exams Hub</a>
+    <button type="button" onclick="window.print()">Print / Save A4 PDF</button>
+  </div>
 
-  <!-- Cover Page -->
-  <div class="page">
-    <div class="top-warning">
-      Please check the examination details below before entering your candidate information
+  <div class="ms-sheet">
+    <header class="ms-header">
+      <div>
+        <div class="ms-kicker"><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Pearson Edexcel GCSE (9–1) History (1HI0)</div>
+        <h1>Hub Predicted Mock Paper 1: Church &amp; Spies, 1559 Settlement, Mary’s Execution &amp; Virginia — Teacher Mark Scheme</h1>
+        <div class="ms-sub">Early Elizabethan England, 1558–88 &bull; Boundary: 1558–88</div>
+      </div>
+      <div class="ms-code-box">
+        <div class="ms-code-val">1HI0/B4</div>
+        <div class="ms-code-meta">32 Marks (0 SPaG)</div>
+        <div class="ms-code-meta">55 minutes</div>
+      </div>
+    </header>
+
+    <div class="ms-overview">
+      <strong>Examiner Marking Principles:</strong> Apply positive best-fit marking strictly within the 1558–88 boundary. Zero SPaG marks on Paper 2 Booklet B. Mark Q1(a) and Q1(b) independently (2m each). Full mark schemes for both Q3 and Q4 are included.
     </div>
+
+    <section class="ms-section">
+    <div class="ms-section-bar">Paper 2 British Depth Study: Early Elizabethan England, 1558–88 (32 Marks)</div>
     
-    <div class="cover-box">
-      <div class="candidate-info">
-        <div style="flex: 2;">
-          <div class="input-label">Candidate surname</div>
-          <div class="input-box"></div>
-        </div>
-        <div style="flex: 1.5;">
-          <div class="input-label">Other names</div>
-          <div class="input-box"></div>
-        </div>
+    <article class="ms-question ms-keep-together" data-q-id="1a" data-rubric-key="edexcel_1hi0.p2b_q1_feature_2m">
+      <div class="q-header">
+        <h2>Question 1(a) — Key Feature</h2>
+        <span class="marks-badge">2 Marks &bull; AO1: 2 marks (0 SPaG)</span>
       </div>
-      <div class="candidate-info">
-        <div style="flex: 1;">
-          <div class="input-label">Centre Number</div>
-          <div>
-            <div class="char-box"></div><div class="char-box"></div><div class="char-box"></div><div class="char-box"></div><div class="char-box"></div>
-          </div>
-        </div>
-        <div style="flex: 1;">
-          <div class="input-label">Candidate Number</div>
-          <div>
-            <div class="char-box"></div><div class="char-box"></div><div class="char-box"></div><div class="char-box"></div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="edexcel-title">The History Revision Hub &bull; GCSE (9–1) Practice</div>
-
-    <div class="exam-header">
-      <div class="exam-header-left">
-        <div class="date-text">Hub Summative Mock Paper</div>
-        <div class="time-text">Morning (Time: 1 hour 50 minutes -<br>total time for <strong>both</strong> booklets)</div>
-        <div class="subject-title">History</div>
-        <div class="booklet-title">BOOKLET B4: Early Elizabethan England, 1558-88</div>
-      </div>
-      <div class="exam-header-right">
-        <div class="paper-ref-label">Paper<br>reference</div>
-        <div class="paper-ref-val">1HI0/B4 (Paper 2)</div>
-      </div>
-    </div>
-
-    <div style="display: flex; gap: 10px;">
-      <div class="must-have-box" style="flex: 1;">
-        <div>
-          <strong>You must have:</strong><br>
-          The corresponding booklet P.
-        </div>
-      </div>
-      <div class="total-marks-box">
-        Total Marks
-      </div>
-    </div>
-
-    <div class="instructions-section">
-      <h3>Instructions</h3>
-      <ul>
-        <li>Use <strong>black</strong> ink or ball-point pen.</li>
-        <li><strong>Fill in the boxes</strong> at the top of this page with your name,<br>centre number and candidate number.</li>
-        <li>There are two booklets in this question paper. <strong>This is booklet B.</strong></li>
-        <li>Answer questions 1(a), 1(b), 2 and <strong>either 3 or 4</strong> in this booklet.</li>
-        <li>Check you have the corresponding booklet P.</li>
-        <li>Answer the questions in the spaces provided<br><em>- there may be more space than you need.</em></li>
-      </ul>
-    </div>
-
-    <div class="instructions-section">
-      <h3>Information</h3>
-      <ul>
-        <li>The total mark for this booklet is 32.</li>
-        <li>The total time for <strong>both</strong> booklets is 1 hour 50 minutes.</li>
-        <li>The marks for <strong>each</strong> question are shown in brackets<br><em>- use this as a guide as to how much time to spend on each question.</em></li>
-        <li><strong>Do not forget to complete booklet P.</strong></li>
-      </ul>
-    </div>
-
-    <div class="instructions-section">
-      <h3>Advice</h3>
-      <ul>
-        <li>Read each question carefully before you start to answer it.</li>
-        <li>Try to divide your time equally between each booklet of the question paper.</li>
-        <li>Check your answers if you have time at the end.</li>
-      </ul>
-    </div>
-
-    <div class="footer">
-      <div>&copy; The History Revision Hub &bull; Independent Practice Paper (Not endorsed by Pearson)</div>
+      <div class="q-stem">Describe one feature of the role of the Church of England in early Elizabethan society.</div>
       
-      <div style="display:flex; align-items:center; gap:20px;">
-        <span class="turn-over">Turn over &#9654;</span>
-        <span class="pearson-logo">History Revision Hub</span>
+      
+      <table class="ms-rubric-table" aria-label="Key Feature (Depth Study) Marking Grid">
+        <thead><tr><th style="width:14%;">Mark</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-mks">0</td><td>No rewardable material.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-mks">1</td><td>Identifies one valid feature relevant to the question prompt, without supporting detail.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-mks">2</td><td>Identifies one valid feature and adds accurate, specific supporting detail that directly supplements it.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Award 1 mark for identifying a valid feature plus 1 mark for accurate supplementary detail strictly inside the depth-study date boundary. Mark (a) and (b) independently.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Enforced Elizabeth’s Religious Settlement across local parishes using bishops and churchwardens.</li>
+            <li>Royal visitations checked clergy loyalty and confirmed use of the English Book of Common Prayer.</li>
+            <li>Preachers read official government messages aloud to mostly illiterate villagers every Sunday.</li>
+            <li>Helped run local poor relief, parish registers, and social order via church courts.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_feature_2" data-marks="2" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 2/2 Marks</span>
+            <span class="ms-wagoll-wc">29 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One feature was enforcing Elizabeth’s religious laws across parishes through official visitations. Bishops and churchwardens checked clergy loyalty and confirmed every church used the Protestant Book of Common Prayer.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question ms-keep-together" data-q-id="1b" data-rubric-key="edexcel_1hi0.p2b_q1_feature_2m">
+      <div class="q-header">
+        <h2>Question 1(b) — Key Feature</h2>
+        <span class="marks-badge">2 Marks &bull; AO1: 2 marks (0 SPaG)</span>
       </div>
-    </div>
+      <div class="q-stem">Describe one feature of Walsingham and the use of spies.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Key Feature (Depth Study) Marking Grid">
+        <thead><tr><th style="width:14%;">Mark</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-mks">0</td><td>No rewardable material.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-mks">1</td><td>Identifies one valid feature relevant to the question prompt, without supporting detail.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-mks">2</td><td>Identifies one valid feature and adds accurate, specific supporting detail that directly supplements it.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Award 1 mark for identifying a valid feature plus 1 mark for accurate supplementary detail strictly inside the depth-study date boundary. Mark (a) and (b) independently.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Intercepted, copied, and decoded secret letters between Catholic conspirators.</li>
+            <li>Employed specialist codebreaker Thomas Phelippes to break enemy ciphers.</li>
+            <li>Used double agents like Gilbert Gifford to trap Mary inside the Babington Plot.</li>
+            <li>Uncovered hidden beer-barrel letters at Chartley Hall proving Mary’s treason in 1586.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_feature_2" data-marks="2" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 2/2 Marks</span>
+            <span class="ms-wagoll-wc">29 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One feature was intercepting and decoding secret conspirator letters. Walsingham hired codebreaker Thomas Phelippes, catching Mary, Queen of Scots, approving treason inside beer-barrel letters to Anthony Babington in 1586.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="2" data-rubric-key="edexcel_1hi0.p2b_q2_explain_12m">
+      <div class="q-header">
+        <h2>Question 2 — Explain Why</h2>
+        <span class="marks-badge">12 Marks &bull; AO1: 6 marks • AO2: 6 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Explain why Elizabeth's religious settlement was introduced in 1559.</div>
+      <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> religious divisions &bull; the French threat <em>(plus information of your own)</em></div>
+      
+      <table class="ms-rubric-table" aria-label="Explain Why (Depth Study) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–3</td><td>Simple or generalised comment on causation; limited, unspecific historical knowledge.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">4–6</td><td>Identifies and describes reasons using accurate detail, but analytical links to the question focus remain implicit.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">7–9</td><td>Explains causes clearly with accurate, relevant knowledge. Note: fewer than three aspects of content caps responses at 8/12.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">10–12</td><td>Analytical explanation with a consistent line of reasoning across at least three distinct aspects, supported by precise, wide-ranging knowledge.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Three-aspect ceiling: fewer than three distinct aspects caps responses at Level 3 (max 8/12). Use three PEEL paragraphs covering both stimulus prompts plus one own-knowledge factor.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Sharp swings under Edward VI and Mary I left England bitterly split between Catholics and Protestants.</li>
+            <li>Middle Way blended English prayer book with traditional robes to prevent religious civil war.</li>
+            <li>French threat: war with France, Auld Alliance in Scotland, Mary married to France’s heir.</li>
+            <li>Supreme Governor title softened outrage from Pope and Catholic monarchs during weak early years.</li>
+            <li>Third aspect: restoring royal authority over clergy and using Sunday sermons for social control.</li>
+            <li>Act of Supremacy required loyalty oaths from bishops, priests, and public officials.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_12m_explain" data-marks="12" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 12/12 Marks</span>
+            <span class="ms-wagoll-wc">257 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One reason Elizabeth’s religious settlement was introduced in 1559 was to calm fierce religious divisions left across England. Following Edward VI’s strict Protestantism and Mary I burning nearly three hundred Protestants, northern counties stayed heavily Catholic while London and the south-east strongly favoured reform. Designing a Middle Way with an English Book of Common Prayer beside traditional robes avoided sparking deadly civil war. Therefore, deep religious divisions directly caused the 1559 religious settlement.</p>
+            <p>A second reason was the immediate French threat surrounding England’s borders upon Elizabeth’s accession. England remained at war with Catholic France, French troops stood inside Scotland under Mary of Guise through the Auld Alliance, and Catholic Mary, Queen of Scots, was married to the French heir. Creating a radical Protestant church straight away risked triggering a joint Catholic invasion while England remained poor and militarily weak. Calling herself Supreme Governor instead of Supreme Head softened Catholic anger, so the French threat directly shaped the 1559 settlement.</p>
+            <p>A third reason was securing Elizabeth’s own royal power over the Church and ordinary people nationwide. Under Mary I, papal control had returned; the 1559 Act of Supremacy restored royal authority and required every clergyman and official to swear loyalty directly to the Queen. Because parish priests delivered official royal messages every Sunday to mostly illiterate villagers, controlling the Church kept social order strong. Consequently, asserting personal authority combined with domestic divisions and French danger to explain why Elizabeth’s 1559 settlement was introduced. Together, domestic unity, foreign danger, and royal authority pushed Elizabeth toward her cautious 1559 compromise.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="3" data-rubric-key="edexcel_1hi0.p2b_q34_agree_16m">
+      <div class="q-header">
+        <h2>Question 3 (EITHER) — Evaluative Essay (0 SPaG)</h2>
+        <span class="marks-badge">16 Marks &bull; AO1: 6 marks • AO2: 10 marks • 0 SPaG</span>
+      </div>
+      <div class="q-stem">“Walsingham and the use of spies was the main reason for the significance of Mary Queen of Scots’ execution in 1587.” How far do you agree? Explain your answer.</div>
+      <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> the Babington Plot &bull; the Catholic challenge <em>(plus information of your own)</em></div>
+      
+      <table class="ms-rubric-table" aria-label="Evaluative Judgement Essay (0 SPaG) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–4</td><td>Simple or generalised answer with limited knowledge and little attempt to weigh arguments or reach a judgement.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">5–8</td><td>Describes relevant developments using accurate knowledge; judgement is simple or unsubstantiated.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">9–12</td><td>Explains arguments on both sides with accurate knowledge and a reasoned judgement. Note: fewer than three distinct aspects caps responses at 11/16.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">13–16</td><td>Sustained analytical evaluation weighing at least three distinct aspects and counter-arguments using clear criteria and precise knowledge to reach a justified verdict.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Zero SPaG marks on Paper 2 Booklet B. Fewer than three distinct aspects caps responses at Level 3 (max 11/16). Answer EITHER Question 3 OR Question 4.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Walsingham’s spies exposed the 1586 Babington Plot via Gilbert Gifford’s beer-barrel trap and Phelippes’s decoding.</li>
+            <li>Delivered clear written proof overcoming Elizabeth’s long hesitation over killing an anointed queen.</li>
+            <li>Catholic challenge: Mary acted as a permanent figurehead through the 1569 revolt, Ridolfi, and Throckmorton plots.</li>
+            <li>1570 Papal Bull made replacing Elizabeth a Catholic duty, multiplying domestic and foreign danger.</li>
+            <li>Privy Council and Parliament passed the 1584 Bond of Association and 1585 Act, then dispatched the warrant secretly.</li>
+            <li>Sustained verdict contrasting spies as immediate trigger against Mary’s lasting Catholic threat.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_16m_agree" data-marks="16" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 16/16 Marks</span>
+            <span class="ms-wagoll-wc">334 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>I partly agree that Walsingham and his spies were the main reason behind Mary, Queen of Scots’ execution in 1587. Spies supplied the decisive legal trigger through the Babington Plot, yet the deeper reason execution mattered so much was Mary’s lasting Catholic claim and determined Privy Council pressure.</p>
+            <p>On the one hand, Walsingham’s intelligence network turned years of anxious suspicion into solid legal proof of treason. For eighteen long years, Elizabeth hesitated to execute an anointed cousin and fellow queen. In 1586, however, double agent Gilbert Gifford secretly routed Mary’s beer-barrel letters at Chartley Hall straight to codebreaker Thomas Phelippes. When Mary approved Anthony Babington’s plan to murder Elizabeth in writing, Walsingham finally delivered undeniable evidence forcing a formal treason trial and guilty verdict.</p>
+            <p>On the other hand, the wider Catholic challenge explained why Mary had become far too dangerous to spare long before 1586. Since Pope Pius V excommunicated Elizabeth in 1570, Catholic conspirators viewed deposing her as a sacred religious duty. Mary stood at the heart of the 1569 Northern Earls rising, the 1571 Ridolfi Plot, and the 1583 Throckmorton Plot. As long as she lived with a legitimate Tudor claim, both domestic rebels and powerful foreign states like Spain had a ready Catholic replacement.</p>
+            <p>A third decisive force was determined pressure from Elizabeth’s Privy Council and Parliament. After Throckmorton and William of Orange’s 1584 murder, councillors drafted the Bond of Association and 1585 Act for the Preservation of the Queen’s Safety to ensure any claimant tied to plots faced death. Once Mary stood convicted, the Council petitioned relentlessly and even secretly sent the signed death warrant to Fotheringhay Castle before Elizabeth could change her mind again.</p>
+            <p>Overall, judging by what finally broke Elizabeth’s personal hesitation, Walsingham’s spies were the vital immediate trigger in 1587. Judging by why executing Mary reshaped national security permanently, however, the long-term Catholic challenge and resolute Privy Council resolve were even more fundamental. Both spies and long-term Catholic danger sealed Mary’s fate at Fotheringhay in February 1587.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="4" data-rubric-key="edexcel_1hi0.p2b_q34_agree_16m">
+      <div class="q-header">
+        <h2>Question 4 (OR) — Evaluative Essay (0 SPaG)</h2>
+        <span class="marks-badge">16 Marks &bull; AO1: 6 marks • AO2: 10 marks • 0 SPaG</span>
+      </div>
+      <div class="q-stem">“The drive to expand trade was the main reason for the attempted colonisation of Virginia.” How far do you agree? Explain your answer.</div>
+      <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> new technology &bull; the significance of Raleigh <em>(plus information of your own)</em></div>
+      
+      <table class="ms-rubric-table" aria-label="Evaluative Judgement Essay (0 SPaG) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–4</td><td>Simple or generalised answer with limited knowledge and little attempt to weigh arguments or reach a judgement.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">5–8</td><td>Describes relevant developments using accurate knowledge; judgement is simple or unsubstantiated.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">9–12</td><td>Explains arguments on both sides with accurate knowledge and a reasoned judgement. Note: fewer than three distinct aspects caps responses at 11/16.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">13–16</td><td>Sustained analytical evaluation weighing at least three distinct aspects and counter-arguments using clear criteria and precise knowledge to reach a justified verdict.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Zero SPaG marks on Paper 2 Booklet B. Fewer than three distinct aspects caps responses at Level 3 (max 11/16). Answer EITHER Question 3 OR Question 4.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Trade drive: Antwerp cloth disruption pushed merchants to seek new markets, timber, fur, and tobacco without Spanish taxes.</li>
+            <li>Strategic rivalry: Virginia offered a secure Atlantic base to raid Spanish Caribbean treasure fleets.</li>
+            <li>Sir Walter Raleigh secured the 1584 royal patent, raised investor capital, hired Thomas Harriot, and organised ships.</li>
+            <li>New technology: larger galleons, compasses, astrolabes, quadrants, and Mercator’s map enabled ocean voyages.</li>
+            <li>Balanced verdict contrasting economic demand, anti-Spanish strategy, Raleigh’s drive, and technical enablers.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_16m_agree" data-marks="16" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 16/16 Marks</span>
+            <span class="ms-wagoll-wc">333 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>I partly agree that expanding trade was the main reason for attempting to colonise Virginia in 1585. Economic hardship after losing Antwerp cloth markets drove initial merchant interest, yet Raleigh’s personal organisation and anti-Spanish strategy were equally critical in turning plans into real voyages, while new navigation technology made crossing the Atlantic possible.</p>
+            <p>On the one hand, commercial pressures gave English merchants powerful reasons to look west across the Atlantic. Fighting in the Netherlands repeatedly shut the port of Antwerp, threatening England’s vital woollen cloth trade. Merchants hoped Virginia would supply valuable raw materials like timber, dyes, fur, silk, and wine free of Spanish duties while opening new markets for English goods and helping relieve rising home population pressures and unemployment.</p>
+            <p>On the other hand, Sir Walter Raleigh’s determined leadership drove the entire Virginia venture forward at court. Granted a royal patent by Elizabeth in 1584, Raleigh persuaded wealthy court investors to risk money, outfitted fleets carefully, and sent mathematician Thomas Harriot to map land and record local resources accurately. Because Elizabeth refused to let her favourite courtier sail himself, Raleigh’s tireless organisation, publicity, and fundraising at court turned vague trade hopes into actual expeditions in 1585 and 1587.</p>
+            <p>A third factor was rising strategic hostility towards Spain alongside breakthroughs in ocean sailing technology. By 1585, England stood near open war with Philip II, so Virginia offered a useful naval base close enough to strike Spanish treasure fleets yet far enough north of Florida forts to stay safer. Better race-built galleon designs, magnetic compasses, astrolabes, and quadrants allowed English captains to cross the open ocean reliably instead of hugging European coastlines.</p>
+            <p>Overall, judging by what first inspired merchants to support westward ventures, expanding trade supplied the core economic motive for Virginia. Without Raleigh’s fundraising, wartime rivalry against Spain, and stronger ocean-going technology, however, trade hopes alone would never have launched England’s first attempted colony. Trade led the way, supported closely by court leadership, anti-Spanish strategy, and improved sailing skill across the stormy Atlantic.</p>
+          </div>
+        </div>
+    </article>
+  </section>
+
+    <footer class="ms-footer">
+      HistoryStep • Independent Practice Resource (aligned to Pearson Edexcel GCSE History 1HI0) • Not affiliated with or endorsed by Pearson Education Ltd.
+    </footer>
   </div>
-
-  <div class="page"><div class="page-inner"><div class="inner-header">Early Elizabethan England, 1558-88<br><br>Answer Question 1(a), Question 1(b), Question 2 and EITHER Question 3 OR Question 4.</div><div class="question-block">  <div class="question-text">    <div class="question-num">1</div>    <div style="width: 100%;">      (a) Describe one feature of the role of the Church of England in early Elizabethan society.      <span style="float: right; font-weight: 400; color: #444;">(2)</span>    </div>  </div></div><div style="color: #0369a1; font-family: 'Comic Sans MS', cursive, sans-serif; font-size: 16px; line-height: 1.6; white-space: pre-wrap; margin-top: 15px; margin-bottom: 30px; padding: 10px; background-color: #f0f9ff; border-radius: 8px;"><strong>Teacher Mark Scheme Model Answer:</strong><br>One key feature was the enforcement of Elizabeth's religious laws and social control. For example, churchwardens and bishops conducted official "visitations" to inspect parishes, ensuring that all clergy took the oath of loyalty to the Queen and that the Protestant Book of Common Prayer was being strictly used.</div><div style="height:30px;"></div><div class="question-block">  <div class="question-text">    <div class="question-num"></div>    <div style="width: 100%;">      (b) Describe one feature of Walsingham and the use of spies.      <span style="float: right; font-weight: 400; color: #444;">(2)</span>    </div>  </div></div><div style="color: #0369a1; font-family: 'Comic Sans MS', cursive, sans-serif; font-size: 16px; line-height: 1.6; white-space: pre-wrap; margin-top: 15px; margin-bottom: 30px; padding: 10px; background-color: #f0f9ff; border-radius: 8px;"><strong>Teacher Mark Scheme Model Answer:</strong><br>One feature was the interception and decoding of secret correspondence. Walsingham employed a specialist codebreaker named Thomas Phelippes to decipher letters sent by conspirators, which allowed the spy network to catch Mary, Queen of Scots, sending coded letters inside beer barrels to Anthony Babington in 1586.</div><div style="border-top: 1px solid #ccc; margin-top: 20px; padding-top: 10px; text-align: right; font-weight: bold;">(Total for Question 1 = 4 marks)</div></div><div class="footer"><div></div><div></div></div></div><div class="page"><div class="page-inner"><div class="question-block">  <div class="question-text">    <div class="question-num">2</div>    <div style="width: 100%;">      Explain why Elizabeth's religious settlement was introduced in 1559.      <span style="float: right; font-weight: 400; color: #444;">(12)</span>    </div>  </div>  <div class="bullet-point-box">    <em>You <strong>may</strong> use the following in your answer:</em>    <ul><li>religious divisions</li><li>the French threat</li>    </ul>    <em style="display:block; margin-top:10px;">You <strong>must</strong> also use information of your own.</em>  </div></div><div style="color: #0369a1; font-family: 'Comic Sans MS', cursive, sans-serif; font-size: 16px; line-height: 1.6; white-space: pre-wrap; margin-top: 15px; margin-bottom: 30px; padding: 10px; background-color: #f0f9ff; border-radius: 8px;"><strong>Teacher Mark Scheme Model Answer:</strong><br>Elizabeth introduced her religious settlement in 1559 primarily to heal the intense **religious divisions** that had fractured England. Following the reigns of Edward VI, who established a strict Protestant church, and Mary I, who violently restored Catholicism by burning almost 300 Protestants, England was deeply split. The north remained heavily Catholic, while London and the south-east were increasingly Protestant. Elizabeth recognised that a failure to find a compromise would likely spark a religious civil war. Consequently, she designed her "Middle Way" to pacify both sides: she kept traditional Catholic elements, such as highly decorated vestments and crucifixes to appease the Catholics, while introducing a Protestant Book of Common Prayer in English to satisfy Protestants. This compromise was essential to secure domestic peace.
-
-Secondly, Elizabeth was forced to introduce the religious settlement due to the immediate geopolitical **French threat**. At her accession in 1558, England was at war with France, and the French had strong influence in Scotland through the 'Auld Alliance'. Mary, Queen of Scots—a devout Catholic with a strong claim to the English throne—was married to the heir to the French throne. If Elizabeth had established a radical, aggressive Protestant church immediately, she risked provoking a joint invasion from Catholic France and Scotland. By establishing a compromise settlement and designating herself "Supreme Governor" rather than "Supreme Head" of the Church (appeasing the Pope and Catholic monarchs by not claiming spiritual headship), Elizabeth minimised the threat of foreign intervention while England was financially weak and militarily vulnerable.
-
-Finally, the settlement was introduced to firmly establish **Elizabeth’s personal royal authority** and reclaim control from Rome, a factor she achieved through her own political calculations. Under Mary I, the Pope’s authority over the English Church had been restored. Elizabeth needed to reclaim the crown’s power over religious matters and secure the loyalty of the clergy. The Act of Supremacy (1559) forced all public officials and clergy to swear an oath of loyalty to Elizabeth. This was a vital political tool because the Church of England was a massive engine of state power: priests delivered the Queen’s messages to the illiterate population every Sunday, ensuring social control and maintaining the 'Great Chain of Being'. The settlement was therefore introduced as much for political survival as it was for religious peace.</div><div style="border-top: 1px solid #ccc; margin-top: 20px; padding-top: 10px; text-align: right; font-weight: bold;">(Total for Question 2 = 12 marks)</div></div><div class="footer"><div></div><div class="turn-over">Turn over &#9654;</div></div></div><div class="page"><div class="page-inner"><div style="text-align:center; font-weight:bold; margin-bottom: 20px;">Answer EITHER Question 3 OR Question 4.</div><div style="font-weight:bold; margin-bottom:10px;">EITHER</div><div class="question-block">  <div class="question-text">    <div class="question-num">3</div>    <div style="width: 100%;">      ‘Walsingham and the use of spies was the main reason for the significance of Mary Queen of Scots’ execution in 1587.’<br><br>How far do you agree? Explain your answer.    </div>  </div>  <div class="bullet-point-box">    <em>You <strong>may</strong> use the following in your answer:</em>    <ul><li>the Babington Plot</li><li>the Catholic challenge</li>    </ul>    <em style="display:block; margin-top:10px;">You <strong>must</strong> also use information of your own.</em>  </div></div><div style="border-top: 1px solid #ccc; margin-top: 20px; padding-top: 10px; text-align: right; font-weight: bold;">(Total for Question 3 = 16 marks)</div><div style="font-weight:bold; margin:20px 0 10px 0;">OR</div><div class="question-block">  <div class="question-text">    <div class="question-num">4</div>    <div style="width: 100%;">      ‘The drive to expand trade was the main reason for the attempted colonisation of Virginia.’<br><br>How far do you agree? Explain your answer.    </div>  </div>  <div class="bullet-point-box">    <em>You <strong>may</strong> use the following in your answer:</em>    <ul><li>new technology</li><li>the significance of Raleigh</li>    </ul>    <em style="display:block; margin-top:10px;">You <strong>must</strong> also use information of your own.</em>  </div></div><div style="border-top: 1px solid #ccc; margin-top: 20px; padding-top: 10px; text-align: right; font-weight: bold;">(Total for Question 4 = 16 marks)</div></div><div class="footer"><div></div><div></div></div></div><div class="page"><div class="page-inner"><div class="indicate-choice">  Indicate which question you are answering by marking a cross in the box <span style="font-weight:900;">&#9746;</span>. If you change your mind, put a line through the box <span style="font-weight:900;">&#9746;</span> and then indicate your new question with a cross <span style="font-weight:900;">&#9746;</span>.<br><br>  Chosen question number:   <span style="margin-left: 10px;">Question 3</span> <div class="checkbox-inline"></div>  Question 4 <div class="checkbox-inline"></div></div><div class="dotted-line"></div><div class="dotted-line"></div><div class="dotted-line"></div><div class="dotted-line"></div><div class="dotted-line"></div><div class="dotted-line"></div><div class="dotted-line"></div><div class="dotted-line"></div><div class="dotted-line"></div><div class="dotted-line"></div><div class="dotted-line"></div><div class="dotted-line"></div><div class="dotted-line"></div><div class="dotted-line"></div><div class="dotted-line"></div><div class="dotted-line"></div><div class="dotted-line"></div><div class="dotted-line"></div><div class="dotted-line"></div><div class="dotted-line"></div></div><div class="footer"><div></div><div class="turn-over">Turn over &#9654;</div></div></div><div class="page"><div class="page-inner"><div style="color: #0369a1; font-family: 'Comic Sans MS', cursive, sans-serif; font-size: 16px; line-height: 1.6; white-space: pre-wrap; margin-top: 15px; margin-bottom: 30px; padding: 10px; background-color: #f0f9ff; border-radius: 8px;"><strong>Teacher Mark Scheme (Question 3):</strong><br>**Sir Francis Walsingham's** intelligence network was undoubtedly a highly significant factor in bringing about the execution of Mary, Queen of Scots, but it was not the sole reason. While Walsingham provided the concrete legal proof of treason needed to justify executing an anointed monarch, the execution was ultimately caused by Mary's continuous, existential threat to Elizabeth’s throne, which was driven by her strong dynastic claim and the broader international Catholic threat.
-
-On the one hand, Walsingham’s espionage was the immediate trigger for the execution because it successfully exposed **the Babington Plot** of 1586. Mary had been kept under house arrest in England for 18 years, during which Elizabeth had repeatedly refused to execute her due to her belief in the Divine Right of Kings. However, Walsingham used a double agent, Gilbert Gifford, to set up a secure letter-routing system using beer barrels. This was a trap; every letter sent between Anthony Babington and Mary Stuart was intercepted, copied, and decoded by Walsingham's cryptographer, Thomas Phelippes. When Mary wrote a letter explicitly approving the assassination of Elizabeth, Walsingham had the irrefutable evidence he needed. This letter provided the legal justification that forced Elizabeth's Privy Council to demand Mary's trial and subsequent execution in February 1587.
-
-On the other hand, the wider **Catholic challenge** was a more fundamental, long-term cause of Mary's execution. As long as Mary lived, she was a constant figurehead for Catholic rebellion. Since the Pope had excommunicated Elizabeth in 1570, English Catholics were released from their allegiance to her, making any plot to replace Elizabeth with Mary a holy duty. Mary was directly involved in, or the inspiration for, the Revolt of the Northern Earls (1569), the Ridolfi Plot (1571), and the Throckmorton Plot (1583). The northern nobility, led by the Earls of Northumberland and Westmorland, rose in rebellion specifically to restore Catholicism and put Mary on the throne. It was this relentless, existential danger to the Protestant state—not just the spies' discovery of the letters—that convinced Elizabeth’s ministers that "as long as there is life in her, there is hope in them."
-
-Furthermore, the execution was driven by the changing political attitudes of Elizabeth’s **Privy Council and Parliament**, who actively worked to force Elizabeth's hand. Following the Throckmorton Plot and the assassination of the Dutch Protestant leader William of Orange in 1584, Elizabeth’s advisors were terrified that she would be murdered next, leaving England to descend into Catholic chaos. To counter this, they drafted the Bond of Association (1584), which stated that if Elizabeth were assassinated, anyone who benefited from her death (i.e., Mary) would be executed. Parliament repeatedly petitioned Elizabeth to sign Mary’s death warrant, viewing her continued survival as a betrayal of her Protestant subjects. When the Babington Plot confirmed Mary’s treason, the Privy Council immediately pushed the death warrant through, even sending it to be carried out behind Elizabeth’s back once she had signed it.
-
-In conclusion, I partially agree with the statement. Walsingham's use of spies was the decisive *catalyst* for the execution because his decryption of the Babington correspondence provided the absolute legal proof required to overcome Elizabeth's dynastic hesitation. However, the *primary* reason Mary was executed was her status as a permanent, living Catholic claimant. Had Mary not possessed a legitimate claim to the Tudor crown and the backing of Catholic Europe, the plots would not have had any chance of success, and her execution would not have been politically necessary.</div></div></div><div class="page"><div class="page-inner"><div style="color: #0369a1; font-family: 'Comic Sans MS', cursive, sans-serif; font-size: 16px; line-height: 1.6; white-space: pre-wrap; margin-top: 15px; margin-bottom: 30px; padding: 10px; background-color: #f0f9ff; border-radius: 8px;"><strong>Teacher Mark Scheme (Question 4):</strong><br>The attempted colonisation of Virginia in 1585 was driven by a complex mixture of economic, strategic, and political factors. While the **drive to expand trade** and break Spain’s commercial monopoly was a major economic motive, the strategic desire to establish a military outpost to attack Spain, combined with the personal ambition and organisation of **Sir Walter Raleigh**, were more critical in transforming these plans into an actual expedition.
-
-On the one hand, the drive to expand trade was a highly significant cause of the colonisation attempt. Historically, England’s economy relied heavily on exporting woollen cloth to Europe through the port of Antwerp. However, when Spain crushed the Dutch Revolt, Antwerp was closed to English merchants, causing a major economic crisis. English merchants desperately needed to find new markets and raw materials. Virginia was believed to be rich in valuable resources, including timber, fur, and tobacco. By colonising North America, England hoped to establish self-sufficiency, import luxury goods directly without paying high Spanish taxes, and find new consumer markets for English wool, thereby reviving the nation's wealth.
-
-On the other hand, the strategic, military motivation of creating a naval base against Spain was arguably more pressing. By 1585, England and Spain were on the brink of war. Elizabeth and her advisors knew that England could not match Spain's massive army, so they aimed to weaken Spain financially by attacking its silver-carrying treasure fleets sailing from the Americas. Virginia was located in a perfect strategic position: far enough north to be safe from Spanish bases in Florida, but close enough to the Caribbean to allow English privateers, such as Sir Francis Drake, to raid Spanish ships and then retreat safely to a secure English port to unload their stolen riches.
-
-Furthermore, the colonisation attempt would never have occurred without **the significance of Raleigh**. Raleigh was a wealthy courtier who was granted a royal patent by Queen Elizabeth in 1584 to explore and colonise "heathen lands". Raleigh acted as the essential organiser: he raised the vast sums of money needed by promoting the colony to investors, oversaw the building and outfitting of the ships, and carefully selected the colonists, including the mathematician Thomas Harriot to navigate and map the territory. Although Elizabeth refused to let Raleigh sail himself because she could not risk losing her favourite courtier, his political influence and financial backing were the engines behind the entire enterprise.
-
-Finally, the colonisation attempt was made possible by **new technology**. During Elizabeth's reign, ship design had progressed significantly: the development of the "galleon" provided English sailors with larger, faster, and more stable ships capable of surviving the treacherous Atlantic crossing while carrying heavy cannons and extensive supplies. This was supported by navigational advancements, including the widespread use of the magnetic compass, the astrolabe, and the quadrant, which allowed navigators to accurately calculate their latitude at sea. Without these technical breakthroughs, Raleigh's plans would have remained a physical impossibility.
-
-In conclusion, I partially agree with the statement. The drive to expand trade provided the initial economic justification for the expedition, particularly after the collapse of the Antwerp cloth trade. However, the strategic need to establish a military naval base to disrupt Spanish shipping as war loomed was the primary geopolitical motivator. Raleigh's unique ability to secure investment and royal support was the practical mechanism that turned this strategic dream into reality.</div></div></div><div class="page"><div class="page-inner"><div style="border-top: 2px solid #ccc; margin-top: 20px; padding-top: 10px; text-align: right; font-weight: bold;">TOTAL FOR BOOKLET B = 32 MARKS</div></div></div>
-
-  <!-- End of booklet -->
-  <div class="page">
-    <div class="page-inner" style="display:flex; justify-content:center; align-items:center;">
-       <div style="text-align:center; font-weight:bold; font-size: 16px;">
-           PLEASE ENSURE YOU ALSO COMPLETE BOOKLET P.
-       </div>
-    </div>
-  </div>
-  <div class="page">
-    <div class="page-inner" style="display:flex; flex-direction:column; justify-content:center; align-items:center;">
-       <div style="text-align:center; font-weight:bold; font-size: 16px;">BLANK PAGE</div>
-       <div style="text-align:center; font-weight:bold; font-size: 16px; margin-top:20px;">DO NOT WRITE ON THIS PAGE</div>
-    </div>
-  </div>
-
 </body>
 </html>

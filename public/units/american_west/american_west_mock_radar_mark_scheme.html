@@ -1,104 +1,577 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Teacher Mark Scheme: Hub Predicted Radar Mock Paper — The American West | The History Revision Hub</title>
+  <meta name="hs-ms-schema" content="canonical-v1">
+  <meta name="hs-ms-board" content="edexcel_1hi0">
+  <meta name="hs-ms-unit" content="american_west">
+  <meta name="hs-ms-total-marks" content="32">
+  <meta name="hs-ms-spag-marks" content="0">
+  <title>Hub Predicted Radar Mock Paper: Exodusters, Timber Culture &amp; Dawes Act — Teacher Mark Scheme | HistoryStep</title>
   <style>
-    * { box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; }
-    body { margin: 0 auto; padding: 24px; background: #f8fafc; color: #0f172a; max-width: 920px; }
-    .banner { background: linear-gradient(135deg, #78350f 0%, #92400e 100%); color: white; padding: 22px 24px; border-radius: 10px; margin-bottom: 22px; }
-    .q-card { background: white; border: 1.5px solid #cbd5e1; border-radius: 8px; padding: 20px; margin-bottom: 20px; box-shadow: 0 2px 6px rgba(0,0,0,0.04); }
-    .q-title { font-weight: 800; font-size: 1.1rem; color: #78350f; margin-bottom: 8px; }
-    .clue-box { background: #fffbeb; border-left: 4px solid #d97706; padding: 10px 14px; border-radius: 4px; font-size: 0.88rem; margin-bottom: 12px; }
-    .radar-tag { display: inline-block; background: #fef3c7; color: #92400e; border: 1px solid #fde68a; padding: 3px 8px; border-radius: 4px; font-size: 0.76rem; font-weight: 700; margin-bottom: 8px; }
-    .model-box { background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 6px; font-size: 0.92rem; line-height: 1.62; }
-    .level-table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 0.84rem; }
-    .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 7px 10px; text-align: left; }
-    .level-table th { background: #f1f5f9; color: #1e293b; font-weight: 700; }
-    .print-btn { background: #78350f; color: white; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-weight: 600; }
-    @media print { .no-print { display: none !important; } body { padding: 10mm; background: white; max-width: none; } .q-card { box-shadow: none; border: 1px solid #cbd5e1; page-break-inside: avoid; } }
+    *, *::before, *::after { box-sizing: border-box; }
+    @page { size: A4 portrait; margin: 11mm 12mm 13mm 12mm; }
+    body {
+      margin: 0 auto;
+      padding: 16px;
+      max-width: 210mm;
+      font-family: 'Inter', -apple-system, 'Segoe UI', Arial, sans-serif;
+      font-size: 8.6pt;
+      line-height: 1.42;
+      color: #0f172a;
+      background: #f1f5f9;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+    .no-print {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 10px;
+    }
+    .no-print a { color: #0f284e; text-decoration: none; font-weight: 700; font-size: 8.8pt; }
+    .no-print button {
+      background: #0f284e;
+      color: #ffffff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 8.4pt;
+      cursor: pointer;
+    }
+    .ms-sheet {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 16px 18px;
+    }
+    .ms-header {
+      background: #0f284e;
+      color: #ffffff;
+      border-radius: 5px;
+      padding: 13px 16px;
+      margin-bottom: 10px;
+      border-bottom: 4px solid #991b1b;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .ms-kicker {
+      font-size: 7pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #e2e8f0;
+      margin-bottom: 3px;
+    }
+    .ms-header h1 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 13.8pt;
+      font-weight: 700;
+      line-height: 1.22;
+      margin: 0 0 4px 0;
+      color: #ffffff;
+    }
+    .ms-sub { font-size: 8pt; color: #f1f5f9; }
+    .ms-code-box {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 4px;
+      padding: 6px 10px;
+      text-align: right;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ms-code-val { font-size: 11.5pt; font-weight: 900; line-height: 1.15; }
+    .ms-code-meta { font-size: 7.4pt; color: #f1f5f9; margin-top: 2px; font-weight: 600; }
+    .ms-overview {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #0f284e;
+      border-radius: 4px;
+      padding: 7px 11px;
+      font-size: 7.7pt;
+      color: #334155;
+      margin-bottom: 12px;
+      line-height: 1.38;
+    }
+    .ms-section-bar {
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 8.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 6px 11px;
+      border-radius: 4px;
+      margin: 12px 0 9px 0;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .ms-section-break { margin-top: 14px; }
+    .ms-sources-panel {
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      border-radius: 4px;
+      padding: 8px 11px;
+      margin-bottom: 11px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-panel-kicker {
+      font-size: 7.1pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0f284e;
+      margin-bottom: 6px;
+    }
+    .ms-src-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 9px;
+      margin-bottom: 6px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-src-card:last-child { margin-bottom: 0; }
+    .ms-src-label { font-size: 7.6pt; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
+    .ms-src-prov { font-weight: 500; color: #475569; font-style: italic; }
+    .ms-src-img-wrap { margin: 4px 0; text-align: center; }
+    .ms-src-img-wrap img { max-width: 100%; max-height: 145px; object-fit: contain; border: 1px solid #cbd5e1; border-radius: 2px; }
+    .ms-src-text { font-family: 'Lora', Georgia, 'Times New Roman', serif; font-size: 7.8pt; line-height: 1.4; color: #1e293b; }
+    .ms-question {
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      background: #ffffff;
+    }
+    .ms-keep-together { break-inside: avoid; page-break-inside: avoid; }
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 2px solid #0f284e;
+      padding-bottom: 4px;
+      margin-bottom: 7px;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .q-header h2 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 10.6pt;
+      font-weight: 700;
+      color: #0f284e;
+      margin: 0;
+    }
+    .marks-badge {
+      background: #991b1b;
+      color: #ffffff;
+      font-size: 7pt;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .q-stem {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3.5px solid #0f284e;
+      padding: 6px 9px;
+      border-radius: 3px;
+      margin-bottom: 7px;
+      line-height: 1.38;
+      break-inside: avoid;
+      break-after: avoid;
+    }
+    .ms-stimulus {
+      font-size: 7.7pt;
+      color: #334155;
+      margin: 0 0 7px 0;
+      padding: 4px 8px;
+      background: #f8fafc;
+      border: 1px dashed #94a3b8;
+      border-radius: 3px;
+    }
+    .ms-followup-stems {
+      border: 1px solid #64748b;
+      border-radius: 3px;
+      overflow: hidden;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      font-weight: 700;
+      color: #1e293b;
+      break-inside: avoid;
+    }
+    .ms-followup-stems div { padding: 3.5px 8px; border-bottom: 1px solid #cbd5e1; background: #f8fafc; }
+    .ms-followup-stems div:last-child { border-bottom: none; }
+    .ms-rubric-table, .ms-spag-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 0 5px 0;
+      font-size: 7.4pt;
+      line-height: 1.32;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-rubric-table th, .ms-spag-table th {
+      background: #0f284e;
+      color: #ffffff;
+      text-align: left;
+      padding: 4px 6px;
+      font-size: 7.1pt;
+      font-weight: 700;
+      border: 1px solid #0f284e;
+    }
+    .ms-rubric-table td, .ms-spag-table td {
+      padding: 4px 6px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+    .ms-lvl { font-weight: 800; white-space: nowrap; color: #0f172a; }
+    .ms-mks { font-weight: 700; text-align: center; white-space: nowrap; color: #0f284e; }
+    .ms-ceiling-note {
+      font-size: 7pt;
+      color: #475569;
+      margin: 0 0 7px 0;
+      line-height: 1.32;
+      font-style: italic;
+    }
+    .ms-indicative {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 10px;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      line-height: 1.35;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-box-label {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0f284e;
+      margin-bottom: 3px;
+    }
+    .ms-indicative ul { margin: 0; padding-left: 15px; }
+    .ms-indicative li { margin-bottom: 2px; }
+    .ms-indicative li:last-child { margin-bottom: 0; }
+    .ms-wagoll {
+      background: #fffdfb;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #991b1b;
+      border-radius: 3px;
+      padding: 8px 11px;
+      margin-bottom: 4px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-wagoll-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 3px;
+      margin-bottom: 5px;
+      gap: 8px;
+    }
+    .ms-wagoll-badge {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #991b1b;
+    }
+    .ms-wagoll-wc { font-size: 6.8pt; font-weight: 700; color: #64748b; white-space: nowrap; }
+    .ms-wagoll-prose {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 8.3pt;
+      line-height: 1.44;
+      color: #1e293b;
+    }
+    .ms-wagoll-prose p { margin: 0 0 6px 0; }
+    .ms-wagoll-prose p:last-child { margin-bottom: 0; }
+    .ms-option-block {
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px dashed #94a3b8;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-option-block:first-of-type { margin-top: 6px; }
+    .ms-option-head {
+      font-size: 8.1pt;
+      color: #0f284e;
+      margin: 0 0 5px 0;
+      line-height: 1.32;
+    }
+    .ms-footer {
+      border-top: 1px solid #cbd5e1;
+      padding-top: 6px;
+      margin-top: 10px;
+      font-size: 6.9pt;
+      color: #475569;
+      text-align: center;
+      line-height: 1.35;
+    }
+    @media print {
+      body { padding: 0; max-width: none; background: #ffffff; }
+      .no-print { display: none !important; }
+      .ms-sheet { border: none; border-radius: 0; padding: 0; }
+      .ms-section-break { page-break-before: auto; break-before: auto; }
+    }
   </style>
 </head>
-<body>
-  <div class="no-print" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
-    <a href="/?unit=american_west&view=mock-exams" style="color: #92400e; text-decoration: none; font-weight: bold;">&larr; Back to GCSE Mock Exams Hub</a>
-    <button class="print-btn" onclick="window.print()">Print Teacher Mark Scheme</button>
+<body data-department-name="The History Department">
+  <div class="no-print">
+    <a href="/?unit=american_west&amp;view=mock-exams">&larr; Back to Mock Exams Hub</a>
+    <button type="button" onclick="window.print()">Print / Save A4 PDF</button>
   </div>
 
-  <div class="banner" data-department-name="The History Department">
-    <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #fde68a; font-weight: 700;"><span class="school-brand-target">The History Department</span> &bull; The History Revision Hub Teacher Mark Scheme</div>
-    <h1 style="margin: 6px 0 0 0; font-size: 1.5rem;">Hub Predicted Radar Mock Paper: The American West, c1835–c1895</h1>
-    <div style="margin-top: 6px; font-size: 0.92rem; color: #fef3c7;">Pearson Edexcel GCSE Paper 2 Option P3 (1HI0/P3) &bull; 32 Marks Total &bull; High-Yield Specification Targets: Exodusters, Timber Culture &amp; Dawes Act</div>
-  </div>
+  <div class="ms-sheet">
+    <header class="ms-header">
+      <div>
+        <div class="ms-kicker"><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Pearson Edexcel GCSE (9–1) History (1HI0)</div>
+        <h1>Hub Predicted Radar Mock Paper: Exodusters, Timber Culture &amp; Dawes Act — Teacher Mark Scheme</h1>
+        <div class="ms-sub">The American West, c1835–c1895 &bull; Boundary: c1835–c1895</div>
+      </div>
+      <div class="ms-code-box">
+        <div class="ms-code-val">1HI0/P3</div>
+        <div class="ms-code-meta">32 Marks (0 SPaG)</div>
+        <div class="ms-code-meta">55 minutes</div>
+      </div>
+    </header>
 
-  <div class="q-card">
-    <div class="radar-tag">Key Topic 2: Homesteading Legislation (Timber Culture Act 1873)</div>
-    <div class="q-title">1(a) Explain one consequence of the Timber Culture Act (1873) for homesteaders on the Plains. [4 Marks]</div>
-    <div class="clue-box"><strong>Target:</strong> AO1 (2 marks) &amp; AO2 (2 marks).<br>
-    <strong>Level 2 (3–4 Marks):</strong> Specific factual explanation analysing ONE clear consequence with accurate contextual support.<br>
-    <strong>Level 1 (1–2 Marks):</strong> Simple or general assertion of a consequence with limited supporting detail.</div>
-    <div class="model-box">
-      <strong>Exemplar Model Answer (Level 2 — 4 Marks):</strong><br>
-      One consequence of the March 1873 Timber Culture Act was that homesteaders could claim an extra 160 acres of public land free of charge if they planted trees across 40 acres (later reduced to 10 acres in 1878). Doubling family holdings from 160 to 320 acres made semi-arid Plains grain farming far more economically viable while providing windbreaks and firewood, though land speculators also abused claims despite high sapling death rates in dry prairies.
+    <div class="ms-overview">
+      <strong>Examiner Marking Principles:</strong> Apply positive best-fit marking within the c1835–c1895 boundary. Zero SPaG marks on Paper 2 Period Study. Mark Q1(a) and Q1(b) independently (4m each). For Q3, candidates answer TWO of the three options (16m total); all three options are provided below.
     </div>
-  </div>
 
-  <div class="q-card">
-    <div class="radar-tag">Key Topic 3: Changes in Ranching (Winter of 1886–87)</div>
-    <div class="q-title">1(b) Explain one consequence of the winter of 1886–87 for cowboys’ lives and work. [4 Marks]</div>
-    <div class="clue-box"><strong>Target:</strong> AO1 (2 marks) &amp; AO2 (2 marks). Mark independently out of 4.</div>
-    <div class="model-box">
-      <strong>Exemplar Model Answer (Level 2 — 4 Marks):</strong><br>
-      One consequence of the freezing 1886–87 "Great Die-Up" winter ending open-range ranching was the transformation of cowboys from seasonal free-roaming trail riders into year-round fenced ranch labourers. Employed on smaller fenced Hereford ranches in bunkhouses under strict rules banning drinking and gambling, cowboys spent their days mending miles of barbed wire, maintaining wind pumps, harvesting winter hay, and patrolling boundary "drift" fences.
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="radar-tag">Key Topic 3: Settlement Growth — The Exoduster Movement (1877–80)</div>
-    <div class="q-title">2. Write a narrative account analysing the key events of the Exoduster movement in the years 1877–80. [8 Marks]</div>
-    <div class="clue-box"><strong>Target:</strong> AO1 (4 marks) &amp; AO2 (4 marks). Paper 2 Period Study (0 SPaG). 2024+ Three-Aspects Rule: the old 4/8 stimulus cap was abolished in June 2024, but answers covering fewer than 3 distinct aspects of content are capped at Level 2 (max 5/8).</div>
-    <table class="level-table">
-      <tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr>
-      <tr><td>Level 3</td><td>6–8</td><td>Cohesive chronological account analysing beginning, middle developments, and outcome with explicit causal links and rich own knowledge.</td></tr>
-      <tr><td>Level 2</td><td>3–5</td><td>Accurate narrative sequence with some causal explanation and supporting detail.</td></tr>
-      <tr><td>Level 1</td><td>1–2</td><td>Simple descriptive statements lacking clear chronological sequence or causal links.</td></tr>
-    </table>
-    <div class="model-box">
-      <strong>Exemplar Model Answer (Level 3 — 8 Marks):</strong><br>
-      Following the withdrawal of federal troops from the American South at the end of Reconstruction in 1877, formerly enslaved African Americans faced violent Ku Klux Klan intimidation, voting disenfranchisement, and exploitative white sharecropping debt. Inspired by former enslaved cabinetmaker Benjamin "Pap" Singleton—who promoted "free Kansas" (John Brown’s abolitionist state) where Black citizens could claim 160 acres under the Homestead Act—pioneers founded the all-Black prairie town of Nicodemus in western Kansas in 1877.<br><br>In spring 1879 false rumours spread across Mississippi and Louisiana that the federal government was giving every Black family free passage, 40 acres, and a mule in Kansas, triggering a sudden mass "Exodus" of ~40,000 "Exodusters" up the Mississippi and Missouri rivers. However, white steamboat captains stranded destitute families on riverbanks and many arrived in Kansas towns like Wyandotte penniless, stricken with yellow-fever scares, and discovering the best watered lowland plots had already been bought up from railroads.<br><br>In response, Republican Kansas Governor John St John organised the Kansas Freedmen’s Relief Association in 1879, raising donations, temporary barracks, rations, and seed to help thousands settle upland farms and find town wages despite fierce local white hostility. By 1880 word of harsh dry-farming conditions and poverty reached the South, slowing mass migration, though over 43,000 Black settlers remained in Kansas owning 20,000+ acres.
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="radar-tag">Explain Two of Three Options (2 &times; 8 Marks = 16 Marks Total)</div>
-    <div class="q-title">3. Explain two of the following: [16 Marks Total]</div>
-    <div class="clue-box"><strong>Target:</strong> AO1 (8 marks) &amp; AO2 (8 marks) across TWO chosen options (8 marks each: Level 1 = 1–2m, Level 2 = 3–5m, Level 3 = 6–8m).</div>
+    <section class="ms-section">
+    <div class="ms-section-bar">Paper 2 Period Study: The American West, c1835–c1895 (32 Marks)</div>
     
-      <div style="margin-top: 18px; border-top: 1px solid #e2e8f0; padding-top: 14px;">
-        <h3 style="color: #78350f; font-size: 1.02rem; margin-bottom: 6px;">Option A: The importance of the annexation of Texas, Oregon, and the Mexican Cession (1845–48) for US policy toward Indigenous peoples. [8 Marks]</h3>
-        <div class="model-box">
-          <strong>Exemplar Model Answer (Level 3 — 8 Marks):</strong><br>
-          First, acquiring Texas (1845), Oregon Territory (1846), and California/the Southwest from Mexico (1848) made the 1834 "Permanent Indian Frontier" geographically obsolete overnight. Previously, the Great Plains formed the western outer border of the United States; after 1848 Indigenous Plains homelands sat directly in the middle of American territory separating eastern states from Pacific ports and California goldfields.<br><br>Second, the resulting surge of white overland travellers forced Washington to pivot from separation to concentration and assimilation. To protect trails without fighting costly wars across 2,000 miles, Congress passed the February 1851 Indian Appropriations Act funding bounded reservations and negotiated the September 1851 First Fort Laramie Treaty mapping fixed tribal territories and army road corridors.
-        </div>
+    <article class="ms-question ms-keep-together" data-q-id="1a" data-rubric-key="edexcel_1hi0.p2p_q1_consequence_4m">
+      <div class="q-header">
+        <h2>Question 1(a) — Consequence</h2>
+        <span class="marks-badge">4 Marks &bull; AO1: 2 marks • AO2: 2 marks (0 SPaG)</span>
       </div>
-      <div style="margin-top: 18px; border-top: 1px solid #e2e8f0; padding-top: 14px;">
-        <h3 style="color: #78350f; font-size: 1.02rem; margin-bottom: 6px;">Option B: The importance of railroad crime and cow-town gun ordinances for law enforcement on the Plains in the 1860s and 1870s. [8 Marks]</h3>
-        <div class="model-box">
-          <strong>Exemplar Model Answer (Level 3 — 8 Marks):</strong><br>
-          First, booming transcontinental railroads and mobile "Hell on Wheels" construction camps created fast, cross-border crimes—most famously the Reno Gang’s 1866 train robberies and later James-Younger raids—that local county sheriffs could not pursue across county or state lines. Consequently, railroad and express companies hired private national detectives from the Pinkerton Agency, introducing telegraph tracking, mugshot files, and relentless cross-state pursuit.<br><br>Second, seasonal cowboy violence in Kansas railheads like Abilene, Wichita, and Dodge City prompted towns to pioneer preventative municipal policing through strict gun-carry ordinances. Although early marshals such as Thomas Smith (killed 1870) and Wild Bill Hickok (sacked 1871) struggled to balance saloon profits against shootings, checking guns at town limits alongside growing family settlement and federal circuit courts steadily curbed cow-town disorder by 1876.
+      <div class="q-stem">Explain one consequence of the Timber Culture Act (1873) for homesteaders on the Plains.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Explain One Consequence Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple or generalised statement identifying a consequence, with limited supporting detail or weak explanation of how the event caused it.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Clearly explains one specific consequence with an explicit causal link (showing how the event led to that outcome), backed by accurate historical knowledge.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Mark 1(a) and 1(b) independently out of 4. Consequence means what happened AFTER and AS A RESULT of the event (never causes). Zero SPaG marks on Paper 2.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Offered an extra 160 acres free if settlers planted trees on 40 acres, lowered to 10 acres in 1878.</li>
+            <li>Doubled viable farm size from 160 to 320 acres, improving grain incomes in dry western regions.</li>
+            <li>Planted shelterbelts offered useful windbreaks against prairie erosion and future firewood supplies.</li>
+            <li>High sapling failure in dry soils meant land speculators also abused claims before completing planting.</li>
+          </ul>
         </div>
-      </div>
-      <div style="margin-top: 18px; border-top: 1px solid #e2e8f0; padding-top: 14px;">
-        <h3 style="color: #78350f; font-size: 1.02rem; margin-bottom: 6px;">Option C: The importance of the Dawes Act (1887) for Indigenous peoples of the Plains. [8 Marks]</h3>
-        <div class="model-box">
-          <strong>Exemplar Model Answer (Level 3 — 8 Marks):</strong><br>
-          First, the February 1887 Dawes Act struck at the heart of communal Indigenous society by breaking tribal reservations into individual plots (160 acres per family head, 80 per single adult). Modelled on the white Homestead Act, Congress intended allotment and US citizenship to turn nomadic hunters into self-supporting Christian family farmers while ending tribal chiefs’ collective authority over land.<br><br>Second, in practice the Dawes Act caused catastrophic Indigenous dispossession and poverty across the West. Because arid 160-acre plots could not support dry farming without capital—and all unassigned reservation land was declared "surplus" and sold off to white settlers and railroads—Indigenous peoples lost over half of their 138 million acres between 1887 and 1900, leaving families impoverished and dependent.
+        <div class="ms-wagoll" data-stem-key="edexcel_consequence_4" data-marks="4" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 4/4 Marks</span>
+            <span class="ms-wagoll-wc">63 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One consequence of the March 1873 Timber Culture Act was allowing homesteaders to claim an extra one hundred and sixty acres free if they planted trees across forty acres, lowered to ten in 1878. Doubling family farms to three hundred and twenty acres improved income in dry prairies and built windbreaks, though harsh droughts killed saplings and encouraged land speculators to abuse claims.</p>
+          </div>
         </div>
+    </article>
+
+    <article class="ms-question ms-keep-together" data-q-id="1b" data-rubric-key="edexcel_1hi0.p2p_q1_consequence_4m">
+      <div class="q-header">
+        <h2>Question 1(b) — Consequence</h2>
+        <span class="marks-badge">4 Marks &bull; AO1: 2 marks • AO2: 2 marks (0 SPaG)</span>
       </div>
+      <div class="q-stem">Explain one consequence of the winter of 1886–87 for cowboys’ lives and work.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Explain One Consequence Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple or generalised statement identifying a consequence, with limited supporting detail or weak explanation of how the event caused it.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Clearly explains one specific consequence with an explicit causal link (showing how the event led to that outcome), backed by accurate historical knowledge.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Mark 1(a) and 1(b) independently out of 4. Consequence means what happened AFTER and AS A RESULT of the event (never causes). Zero SPaG marks on Paper 2.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Freezing blizzards killed vast open-range herds, forcing surviving ranches onto smaller fenced pastures.</li>
+            <li>Cowboys stopped seasonal long drives and became lower-paid year-round ranch labourers.</li>
+            <li>Daily duties shifted toward mending barbed wire, fixing wind pumps, harvesting hay, and patrolling drift fences.</li>
+            <li>Shared bunkhouse contracts imposed stricter employer rules banning drinking, gambling, and carrying guns.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_consequence_4" data-marks="4" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 4/4 Marks</span>
+            <span class="ms-wagoll-wc">59 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One consequence of the severe winter of 1886–87 ending open-range ranching was turning cowboys from free-roaming seasonal trail drivers into year-round fenced ranch hands. Living in company bunkhouses under strict rules banning drinking and gambling, cowboys spent days mending barbed wire, repairing wind pumps, harvesting winter hay, and patrolling drift fences rather than driving herds north along dusty trails.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="2" data-rubric-key="edexcel_1hi0.p2p_q2_narrative_8m">
+      <div class="q-header">
+        <h2>Question 2 — Analytical Narrative Account</h2>
+        <span class="marks-badge">8 Marks &bull; AO1: 4 marks • AO2: 4 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Write a narrative account analysing the key events of the Exoduster movement in the years 1877–80.</div>
+      <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> the founding of Nicodemus, Kansas (1877) &bull; mass migration and the Freedmen’s Relief Association (1879) <em>(plus information of your own)</em></div>
+      
+      <table class="ms-rubric-table" aria-label="Analytical Narrative Account Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple or generalised narrative covering limited events with weak organisation and minimal causal linkage.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–5</td><td>Accurate chronological sequence of events with some relevant detail and emerging causal links, though coverage or analysis may be uneven.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 3</td><td class="ms-mks">6–8</td><td>Cohesive, analytical narrative linking at least three distinct aspects of content from beginning to outcome using explicit cause-and-effect connectives and precise knowledge.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Must cover at least three aspects of content across beginning, turning point, and outcome within the question dates to access Level 3. Write in third person with explicit causal links.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>End of Reconstruction in 1877 withdrew federal troops, leaving Black Southerners exposed to Klan terror and debt.</li>
+            <li>Benjamin Pap Singleton promoted Kansas as a free state where families could claim 160-acre homesteads.</li>
+            <li>Pioneers founded the all-Black town of Nicodemus in western Kansas during 1877 despite harsh prairie soil.</li>
+            <li>Spring 1879 rumours of free government passage and land sparked roughly forty thousand Exodusters moving north.</li>
+            <li>White steamboat captains stranded poor travellers; towns like Wyandotte faced overcrowding and yellow-fever fears.</li>
+            <li>Governor John St John’s Kansas Freedmen’s Relief Association supplied aid; by 1880 migration slowed, leaving 43,000 Black Kansans.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_narrative_8" data-marks="8" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 8/8 Marks</span>
+            <span class="ms-wagoll-wc">223 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>When federal troops withdrew from the American South as Reconstruction ended in 1877, formerly enslaved African Americans faced violent Ku Klux Klan attacks, lost voting rights, and trapping sharecropping debts. Inspired by Benjamin Pap Singleton, who promoted Kansas as a free state where Black citizens could claim one-hundred-and-sixty-acre homesteads, pioneers travelled west and founded the all-Black prairie community of Nicodemus, Kansas, in 1877, proving independent settlement was achievable despite tough dry soil.</p>
+            <p>Subsequently, in spring 1879, false rumours swept Mississippi and Louisiana claiming Washington was offering every Black family free passage, forty acres, and a mule in Kansas. Consequently, a sudden mass migration brought roughly forty thousand Exodusters north along the Mississippi and Missouri rivers. Yet hostile white steamboat captains stranded desperate travellers along riverbanks, and many reached towns such as Wyandotte penniless, weak from illness fears, and shocked to discover the finest watered farmland had already been sold by railroad companies.</p>
+            <p>In response, Republican Kansas Governor John St John created the Kansas Freedmen’s Relief Association during 1879, raising donations to provide temporary barracks, food, tools, and seed while finding town jobs despite bitter white resentment. By 1880, letters warning of harsh winters, drought, and poverty slowed fresh arrivals from the South. Even so, over forty-three thousand Black settlers remained across Kansas, owning more than twenty thousand acres and establishing lasting independent communities.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="3" data-rubric-key="edexcel_1hi0.p2p_q3_importance_8m">
+      <div class="q-header">
+        <h2>Question 3 — Importance (Answer Two of Three Options)</h2>
+        <span class="marks-badge">8 Marks &bull; AO1: 4 marks • AO2: 4 marks per option (2 × 8m = 16m, 0 SPaG)</span>
+      </div>
+      <div class="q-stem">Explain two of the following:</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Explain the Importance (2 of 3 Options) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple or generalised statement describing the named event or factor, with limited explanation of why it mattered.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–5</td><td>Explains importance generally or slips into narrative description without consistently tying the impact directly to the second half of the question.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 3</td><td class="ms-mks">6–8</td><td>Analyses clearly what difference the named event or factor made to the exact target in the question, backed by precise knowledge and explicit paragraph links.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Candidates choose TWO of three options (16m total). Mark each chosen option independently out of 8. Focus strictly on what difference X made for Y — avoid drifting into a Q2 story.</div>
+      
+      <div class="ms-option-block">
+          <div class="ms-option-head"><strong>Option A:</strong> The importance of the annexation of Texas, Oregon, and the Mexican Cession (1845–48) for US policy toward Indigenous peoples.</div>
+          <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content — Option A</div>
+          <ul>
+            <li>Texas in 1845, Oregon in 1846, and the Mexican Cession in 1848 expanded US borders to the Pacific.</li>
+            <li>Overturned the 1834 Permanent Indian Frontier, placing Plains homelands directly inside US territory.</li>
+            <li>Surging overland migration to Oregon farms and California goldfields threatened trail safety.</li>
+            <li>Congress passed the February 1851 Indian Appropriations Act funding bounded reservations.</li>
+            <li>September 1851 First Fort Laramie Treaty replaced separation with mapped tribal boundaries and army forts.</li>
+          </ul>
+        </div>
+          <div class="ms-wagoll" data-stem-key="edexcel_importance_8" data-marks="8" data-option="Option A">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Option A Timed Model Answer • 8/8 Marks</span>
+            <span class="ms-wagoll-wc">185 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>First, acquiring Texas in 1845, Oregon Territory in 1846, and the Mexican Cession including California in 1848 destroyed the geographic logic of the 1834 Permanent Indian Frontier overnight. Before 1845, Washington treated the Great Plains as an outer border separating eastern American states from foreign territory to the west. Once US borders stretched across the continent to the Pacific coast, sovereign Indigenous homelands suddenly sat right inside the centre of the United States between settled eastern states and booming western ports and newly discovered California goldfields.</p>
+            <p>Second, that massive expansion forced federal leaders to abandon permanent separation in favour of concentration, treaties, and bounded reservations. Because thousands of overland migrants now crossed the Plains annually, fighting full-scale wars across two thousand miles of trails appeared impossibly expensive for Washington’s small army. Congress therefore passed the February 1851 Indian Appropriations Act to pay for bounded reservations, followed quickly by the September 1851 First Fort Laramie Treaty assigning fixed tribal areas and US Army road corridors. Thus, annexations between 1845 and 1848 directly triggered the federal reservation policy governing the next four decades across the Great Plains.</p>
+          </div>
+        </div>
+        </div>
+        <div class="ms-option-block">
+          <div class="ms-option-head"><strong>Option B:</strong> The importance of railroad crime and cow-town gun ordinances for law enforcement on the Plains in the 1860s and 1870s.</div>
+          <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content — Option B</div>
+          <ul>
+            <li>Fast rail lines and Hell on Wheels construction camps produced mobile cross-border robberies.</li>
+            <li>Reno Gang train holdups in 1866 and James-Younger raids outran county sheriffs limited by local borders.</li>
+            <li>Companies hired private Pinkerton detectives using telegraphs, files, and nationwide pursuit.</li>
+            <li>Kansas cow towns like Abilene, Wichita, and Dodge City introduced strict gun-check ordinances.</li>
+            <li>Early marshals such as Thomas Smith and Wild Bill Hickok faced violent pushback before towns stabilised.</li>
+          </ul>
+        </div>
+          <div class="ms-wagoll" data-stem-key="edexcel_importance_8" data-marks="8" data-option="Option B">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Option B Timed Model Answer • 8/8 Marks</span>
+            <span class="ms-wagoll-wc">185 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>First, booming railroad construction and mobile Hell on Wheels camps transformed Plains crime by introducing fast, cross-border robberies well beyond local sheriffs’ legal reach. Gangs such as the Reno brothers in 1866 and later the James-Younger gang robbed express trains carrying payroll cash and vanished rapidly across county or state borders where elected local officers held no authority. Consequently, railway and express companies hired private detectives from the Pinkerton Agency, bringing telegraph alerts, criminal files, and persistent interstate pursuit that laid practical foundations for modern national policing across the West.</p>
+            <p>Second, seasonal cowboy bloodshed inside Kansas railheads such as Abilene, Wichita, and Dodge City drove towns to test strict preventative rules. Local councils passed gun-check ordinances forbidding visitors from carrying revolvers inside town limits, hiring tough marshals including Thomas Smith, killed on duty in 1870, and Wild Bill Hickok, dismissed in 1871. Balancing lucrative saloon profits against residents’ safety remained difficult, yet gun bans alongside incoming farming families, newspapers, and federal circuit courts steadily brought tighter everyday order to Plains towns by the late 1870s. Together, private detectives and municipal gun laws reshaped western policing.</p>
+          </div>
+        </div>
+        </div>
+        <div class="ms-option-block">
+          <div class="ms-option-head"><strong>Option C:</strong> The importance of the Dawes Act (1887) for Indigenous peoples of the Plains.</div>
+          <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content — Option C</div>
+          <ul>
+            <li>Divided communal reservations into private plots of 160 acres per family head and 80 per single adult.</li>
+            <li>Intended to force assimilation into farming life, Christianity, and US citizenship under white rules.</li>
+            <li>Declared unassigned reservation acreage surplus land opened immediately to white settlers and railroads.</li>
+            <li>Dry 160-acre plots lacked water, tools, and capital, pushing many families into crushing poverty.</li>
+            <li>Eroded tribal councils, shared hunting traditions, and millions of acres of Indigenous land by 1895.</li>
+          </ul>
+        </div>
+          <div class="ms-wagoll" data-stem-key="edexcel_importance_8" data-marks="8" data-option="Option C">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Option C Timed Model Answer • 8/8 Marks</span>
+            <span class="ms-wagoll-wc">188 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>First, the February 1887 Dawes Act directly attacked the communal culture, economy, and survival structures of Plains nations. Copying the white Homestead Act, Congress broke shared reservations into private allotments granting one hundred and sixty acres to each family head and eighty acres to single adults, tying eventual US citizenship to abandoning tribal customs and living apart. Lawmakers aimed to convert collective hunters and herders into individual Christian farmers while deliberately shattering chiefs’ authority to hold and manage land together for the whole nation.</p>
+            <p>Second, in daily reality the Dawes Act caused severe dispossession and worsening poverty across the West during the late 1880s and early 1890s. Semi-arid one-hundred-and-sixty-acre plots were far too small for successful dry farming without machinery, irrigation, or credit, leaving desperate families forced to sell or lease plots cheaply to white buyers. Worse still, Washington labelled every remaining acre surplus land and opened it directly to white homesteaders and railways. Consequently, Indigenous peoples lost tens of millions of acres by 1895, deepening lasting economic dependence on government rations and strict federal agency control. In practice, allotment ruined tribal independence rather than delivering promised prosperity.</p>
+          </div>
+        </div>
+        </div>
+    </article>
+  </section>
+
+    <footer class="ms-footer">
+      HistoryStep • Independent Practice Resource (aligned to Pearson Edexcel GCSE History 1HI0) • Not affiliated with or endorsed by Pearson Education Ltd.
+    </footer>
   </div>
-  <footer style="max-width: 900px; margin: 20px auto 0 auto; padding-top: 10px; border-top: 1px solid #cbd5e1; text-align: center; font-size: 0.72rem; color: #475569;">
-    <strong>The History Revision Hub</strong> &bull; Independent Practice Material &bull; Not endorsed by Pearson Education Ltd.
-  </footer>
 </body>
 </html>

@@ -1,343 +1,653 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
- <meta charset="UTF-8">
- <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <title>Hub Summative Mock Paper 3 — Mark Scheme | The History Revision Hub</title>
- <style>
-    * {
-      box-sizing: border-box;
-      font-family: 'Open Sans', Arial, sans-serif;
-    }
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="hs-ms-schema" content="canonical-v1">
+  <meta name="hs-ms-board" content="edexcel_1hi0">
+  <meta name="hs-ms-unit" content="weimar_nazi_germany">
+  <meta name="hs-ms-total-marks" content="52">
+  <meta name="hs-ms-spag-marks" content="4">
+  <title>Mock Paper 3: End of the Kaiser &amp; Nazi Youth Policies (1918–39) — Teacher Mark Scheme | HistoryStep</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    @page { size: A4 portrait; margin: 11mm 12mm 13mm 12mm; }
     body {
-      margin: 0;
-      padding: 0;
-      background: #e0e0e0;
-      color: #000;
+      margin: 0 auto;
+      padding: 16px;
+      max-width: 210mm;
+      font-family: 'Inter', -apple-system, 'Segoe UI', Arial, sans-serif;
+      font-size: 8.6pt;
+      line-height: 1.42;
+      color: #0f172a;
+      background: #f1f5f9;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
     }
-
-   .page {
-      width: 210mm;
-      min-height: 297mm;
-      background: white;
-      margin: 20mm auto;
-      padding: 15mm;
-      box-shadow: 0 0 15px rgba(0,0,0,0.2);
-      position: relative;
-      page-break-after: always;
-      display: flex;
-      flex-direction: column;
-    }
-
-   .page:last-of-type {
-      page-break-after: avoid;
-      break-after: avoid;
-    }
-
-    @media print {
-      body { background: white; }
-     .no-print { display: none !important; }
-     .page {
-        margin: 0;
-        padding: 15mm;
-        box-shadow: none;
-        width: 100%;
-        min-height: 100%;
-        page-break-after: always;
-      }
-     .page:last-of-type {
-        page-break-after: avoid !important;
-        break-after: avoid !important;
-      }
-    }
-
-   .edexcel-title {
-      font-size: 26px;
-      font-weight: 700;
-      margin: 15px 0 5px 0;
-      letter-spacing: -0.5px;
-    }
-
-   .subject-title {
-      font-size: 32px;
-      font-weight: 700;
-      margin: 0;
-    }
-
-   .booklet-title {
-      font-size: 18px;
-      font-weight: 700;
-      margin-top: 5px;
-    }
-
-   .footer {
-      margin-top: auto;
+    .no-print {
       display: flex;
       justify-content: space-between;
-      align-items: flex-end;
-      font-size: 12px;
-      padding-top: 10px;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 10px;
     }
-
-   .turn-over {
+    .no-print a { color: #0f284e; text-decoration: none; font-weight: 700; font-size: 8.8pt; }
+    .no-print button {
+      background: #0f284e;
+      color: #ffffff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 4px;
       font-weight: 700;
-      font-size: 14px;
+      font-size: 8.4pt;
+      cursor: pointer;
+    }
+    .ms-sheet {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 16px 18px;
+    }
+    .ms-header {
+      background: #0f284e;
+      color: #ffffff;
+      border-radius: 5px;
+      padding: 13px 16px;
+      margin-bottom: 10px;
+      border-bottom: 4px solid #991b1b;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .ms-kicker {
+      font-size: 7pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #e2e8f0;
+      margin-bottom: 3px;
+    }
+    .ms-header h1 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 13.8pt;
+      font-weight: 700;
+      line-height: 1.22;
+      margin: 0 0 4px 0;
+      color: #ffffff;
+    }
+    .ms-sub { font-size: 8pt; color: #f1f5f9; }
+    .ms-code-box {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 4px;
+      padding: 6px 10px;
+      text-align: right;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ms-code-val { font-size: 11.5pt; font-weight: 900; line-height: 1.15; }
+    .ms-code-meta { font-size: 7.4pt; color: #f1f5f9; margin-top: 2px; font-weight: 600; }
+    .ms-overview {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #0f284e;
+      border-radius: 4px;
+      padding: 7px 11px;
+      font-size: 7.7pt;
+      color: #334155;
+      margin-bottom: 12px;
+      line-height: 1.38;
+    }
+    .ms-section-bar {
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 8.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 6px 11px;
+      border-radius: 4px;
+      margin: 12px 0 9px 0;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .ms-section-break { margin-top: 14px; }
+    .ms-sources-panel {
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      border-radius: 4px;
+      padding: 8px 11px;
+      margin-bottom: 11px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-panel-kicker {
+      font-size: 7.1pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0f284e;
+      margin-bottom: 6px;
+    }
+    .ms-src-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 9px;
+      margin-bottom: 6px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-src-card:last-child { margin-bottom: 0; }
+    .ms-src-label { font-size: 7.6pt; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
+    .ms-src-prov { font-weight: 500; color: #475569; font-style: italic; }
+    .ms-src-img-wrap { margin: 4px 0; text-align: center; }
+    .ms-src-img-wrap img { max-width: 100%; max-height: 145px; object-fit: contain; border: 1px solid #cbd5e1; border-radius: 2px; }
+    .ms-src-text { font-family: 'Lora', Georgia, 'Times New Roman', serif; font-size: 7.8pt; line-height: 1.4; color: #1e293b; }
+    .ms-question {
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      background: #ffffff;
+    }
+    .ms-keep-together { break-inside: avoid; page-break-inside: avoid; }
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 2px solid #0f284e;
+      padding-bottom: 4px;
+      margin-bottom: 7px;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .q-header h2 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 10.6pt;
+      font-weight: 700;
+      color: #0f284e;
+      margin: 0;
+    }
+    .marks-badge {
+      background: #991b1b;
+      color: #ffffff;
+      font-size: 7pt;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .q-stem {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3.5px solid #0f284e;
+      padding: 6px 9px;
+      border-radius: 3px;
+      margin-bottom: 7px;
+      line-height: 1.38;
+      break-inside: avoid;
+      break-after: avoid;
+    }
+    .ms-stimulus {
+      font-size: 7.7pt;
+      color: #334155;
+      margin: 0 0 7px 0;
+      padding: 4px 8px;
+      background: #f8fafc;
+      border: 1px dashed #94a3b8;
+      border-radius: 3px;
+    }
+    .ms-followup-stems {
+      border: 1px solid #64748b;
+      border-radius: 3px;
+      overflow: hidden;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      font-weight: 700;
+      color: #1e293b;
+      break-inside: avoid;
+    }
+    .ms-followup-stems div { padding: 3.5px 8px; border-bottom: 1px solid #cbd5e1; background: #f8fafc; }
+    .ms-followup-stems div:last-child { border-bottom: none; }
+    .ms-rubric-table, .ms-spag-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 0 5px 0;
+      font-size: 7.4pt;
+      line-height: 1.32;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-rubric-table th, .ms-spag-table th {
+      background: #0f284e;
+      color: #ffffff;
+      text-align: left;
+      padding: 4px 6px;
+      font-size: 7.1pt;
+      font-weight: 700;
+      border: 1px solid #0f284e;
+    }
+    .ms-rubric-table td, .ms-spag-table td {
+      padding: 4px 6px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+    .ms-lvl { font-weight: 800; white-space: nowrap; color: #0f172a; }
+    .ms-mks { font-weight: 700; text-align: center; white-space: nowrap; color: #0f284e; }
+    .ms-ceiling-note {
+      font-size: 7pt;
+      color: #475569;
+      margin: 0 0 7px 0;
+      line-height: 1.32;
       font-style: italic;
     }
-
-   .page-inner {
-      flex: 1;
-      position: relative;
+    .ms-indicative {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 10px;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      line-height: 1.35;
+      break-inside: avoid;
+      page-break-inside: avoid;
     }
-
-   .inner-header {
-      text-align: center;
-      font-weight: 700;
-      font-size: 14px;
-      margin-bottom: 20px;
+    .ms-box-label {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0f284e;
+      margin-bottom: 3px;
     }
-
-   .question-block {
-      margin-bottom: 20px;
+    .ms-indicative ul { margin: 0; padding-left: 15px; }
+    .ms-indicative li { margin-bottom: 2px; }
+    .ms-indicative li:last-child { margin-bottom: 0; }
+    .ms-wagoll {
+      background: #fffdfb;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #991b1b;
+      border-radius: 3px;
+      padding: 8px 11px;
+      margin-bottom: 4px;
+      break-inside: avoid;
+      page-break-inside: avoid;
     }
-
-   .question-text {
-      font-weight: 600;
-      font-size: 14px;
+    .ms-wagoll-meta {
       display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 3px;
+      margin-bottom: 5px;
+      gap: 8px;
     }
-
-   .question-num {
-      width: 35px;
-      flex-shrink: 0;
-      font-weight: 700;
-    }
-
-   .bullet-point-box {
-      border: 1px solid #999;
-      border-radius: 10px;
-      padding: 15px 20px;
-      margin: 15px 0 15px 35px;
-      width: 80%;
-      background: #fff;
-    }
-
-   .bullet-point-box ul {
-      margin: 5px 0 0 0;
-      padding-left: 20px;
-    }
-
-   .source-box {
-      border: 2px solid #000;
-      padding: 15px;
-      margin-bottom: 20px;
-      font-size: 13.5px;
-      line-height: 1.5;
-      background: #fdfdfd;
-      border-radius: 8px;
-    }
-
-   .model-answer {
-      font-size: 13.8px;
-      line-height: 1.58;
+    .ms-wagoll-badge {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
       color: #991b1b;
-      font-weight: 500;
-      padding: 15px 18px;
-      background: #fef2f2;
-      border-left: 4px solid #ef4444;
-      margin-bottom: 20px;
-      border-radius: 0 6px 6px 0;
     }
-
-   .model-answer p {
-      margin: 0 0 10px 0;
+    .ms-wagoll-wc { font-size: 6.8pt; font-weight: 700; color: #64748b; white-space: nowrap; }
+    .ms-wagoll-prose {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 8.3pt;
+      line-height: 1.44;
+      color: #1e293b;
     }
-
-   .model-answer p:last-child {
-      margin-bottom: 0;
+    .ms-wagoll-prose p { margin: 0 0 6px 0; }
+    .ms-wagoll-prose p:last-child { margin-bottom: 0; }
+    .ms-option-block {
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px dashed #94a3b8;
+      break-inside: avoid;
+      page-break-inside: avoid;
     }
-
-   .print-button {
-      position: fixed;
-      bottom: 20px;
-      right: 20px;
-      padding: 15px 30px;
-      background-color: #2563eb;
-      color: white;
-      font-size: 16px;
-      font-weight: bold;
-      border: none;
-      border-radius: 8px;
-      cursor: pointer;
-      box-shadow: 0 4px 6px rgba(0,0,0,0.2);
-      z-index: 1000;
+    .ms-option-block:first-of-type { margin-top: 6px; }
+    .ms-option-head {
+      font-size: 8.1pt;
+      color: #0f284e;
+      margin: 0 0 5px 0;
+      line-height: 1.32;
     }
- 
-   .ms-level-grid { width: 100%; border-collapse: collapse; margin: 10px 0 12px 0; font-family: Arial, Helvetica, sans-serif; font-size: 8.1pt; line-height: 1.32; color: #0f172a; page-break-inside: avoid; break-inside: avoid; }
-   .ms-level-grid caption { caption-side: top; text-align: left; font-weight: 800; font-size: 7.8pt; text-transform: uppercase; letter-spacing: 0.45px; color: #1e3a8a; margin-bottom: 4px; }
-   .ms-level-grid th { background: #0f172a; color: #ffffff; padding: 5px 8px; text-align: left; border: 1px solid #0f172a; font-weight: 700; font-size: 7.9pt; }
-   .ms-level-grid td { border: 1px solid #cbd5e1; padding: 5px 8px; vertical-align: top; background: #ffffff; }
-   .ms-level-grid tr:nth-child(even) td { background: #f8fafc; }
-   .ms-level-grid td.lvl { width: 14%; font-weight: 800; white-space: nowrap; color: #0f172a; }
-   .ms-level-grid td.mks { width: 10%; font-weight: 700; text-align: center; white-space: nowrap; color: #1e3a8a; }
- </style>
+    .ms-footer {
+      border-top: 1px solid #cbd5e1;
+      padding-top: 6px;
+      margin-top: 10px;
+      font-size: 6.9pt;
+      color: #475569;
+      text-align: center;
+      line-height: 1.35;
+    }
+    @media print {
+      body { padding: 0; max-width: none; background: #ffffff; }
+      .no-print { display: none !important; }
+      .ms-sheet { border: none; border-radius: 0; padding: 0; }
+      .ms-section-break { page-break-before: auto; break-before: auto; }
+    }
+  </style>
 </head>
-<body>
- <button class="print-button no-print" onclick="window.print()">Print to PDF</button>
+<body data-department-name="The History Department">
+  <div class="no-print">
+    <a href="/?unit=weimar_nazi_germany&amp;view=mock-exams">&larr; Back to Mock Exams Hub</a>
+    <button type="button" onclick="window.print()">Print / Save A4 PDF</button>
+  </div>
 
- <div class="page">
-    <div class="edexcel-title">The History Revision Hub &bull; GCSE (9&ndash;1) Practice</div>
-    <div class="subject-title">History &mdash; Teacher Mark Scheme</div>
-    <div class="booklet-title">Paper 3: Modern depth study (1HI0/31)</div>
-    <div class="booklet-title" style="font-size: 16px; margin-top: 10px;">Option 31: Weimar and Nazi Germany, 1918&ndash;39</div>
-    <h2 style="color: #b91c1c; text-align: center; margin-top: 40px;">Hub Summative Mock Paper 3 &mdash; Teacher Mark Scheme &amp; Grade 9 Exemplars</h2>
-    <div class="footer">
-      <div>The History Revision Hub &bull; Independent Practice Mark Scheme (Not endorsed by Pearson Education Ltd)</div>
-      <div class="turn-over">Turn over &#9654;</div>
-    </div>
- </div>
-
- <div class="page">
-    <div class="page-inner">
-      <div class="inner-header">SECTION A<br><br>Answer ALL questions in this section.</div>
-      <div class="question-block" style="margin-top: 30px;">
-        <div class="question-text">
-          <div class="question-num">1</div>
-          <div style="width: 100%;">
-            Give two things you can infer from Source A about the situation in Germany in November 1918.
-            <span style="float: right; font-weight: 400; color: #444;">(4)</span>
-          </div>
-        </div>
-                <table class="ms-level-grid"><caption>Edexcel 1HI0 P3 &bull; Q1 Marking Grid &mdash; Source A Inference (AO3 &bull; 4 Marks)</caption><thead><tr><th>Award</th><th>Marks</th><th>Descriptor</th></tr></thead><tbody><tr><td class="lvl">Inference 1</td><td class="mks">1 + 1</td><td>1 mark for a valid deduction from Source A in own words + 1 mark for a matching quote or detail from Source A.</td></tr><tr><td class="lvl">Inference 2</td><td class="mks">1 + 1</td><td>1 mark for a second distinct deduction from Source A in own words + 1 mark for a matching quote or detail from Source A.</td></tr></tbody></table>
-        <div class="model-answer">
-          <p><strong>(i) What I can infer:</strong> I can infer that four years of total war had left German civilians physically exhausted and starving.<br>
-          <em>Details in the source that tell me this:</em> Jan Smuts describes the German population as &ldquo;broken, starving, and despairing from sheer nervous exhaustion&rdquo;.</p>
-          <p><strong>(ii) What I can infer:</strong> I can infer that the Kaiser&rsquo;s flight created a dangerous power vacuum and revolutionary disorder across German cities.<br>
-          <em>Details in the source that tell me this:</em> The source states that &ldquo;the Kaiser has fled, leaving no authority behind&rdquo; while &ldquo;armed workers&rsquo; and soldiers&rsquo; councils are taking over the municipal buildings&rdquo;.</p>
-        </div>
+  <div class="ms-sheet">
+    <header class="ms-header">
+      <div>
+        <div class="ms-kicker"><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Pearson Edexcel GCSE (9–1) History (1HI0)</div>
+        <h1>Mock Paper 3: End of the Kaiser &amp; Nazi Youth Policies (1918–39) — Teacher Mark Scheme</h1>
+        <div class="ms-sub">Weimar and Nazi Germany, 1918–39 &bull; Boundary: 1918–39</div>
       </div>
-      <div class="footer">
-        <div>The History Revision Hub &bull; Option 31 Mock Paper 3</div>
-        <div class="turn-over">Turn over &#9654;</div>
+      <div class="ms-code-box">
+        <div class="ms-code-val">1HI0/31</div>
+        <div class="ms-code-meta">52 Marks (48 Content + 4 SPaG)</div>
+        <div class="ms-code-meta">1 hour 30 minutes</div>
       </div>
-    </div>
- </div>
+    </header>
 
- <div class="page">
-    <div class="page-inner">
-      <div class="question-block" style="margin-top: 20px;">
-        <div class="question-text">
-          <div class="question-num">2</div>
-          <div style="width: 100%;">
-            Explain why there was political unrest and the abdication of the Kaiser at the end of the War in 1918.
-            <span style="float: right; font-weight: 400; color: #444;">(12)</span>
-          </div>
+    <div class="ms-overview">
+      <strong>Examiner Marking Principles:</strong> Apply positive best-fit marking across Section A (16 marks) and Section B (36 marks, including 4 SPaG on Question 3d). Zero own knowledge is credited on Question 1; Question 3(b) assesses interpretations only; Question 3(d) requires both interpretations plus comment on how views are conveyed.
+    </div>
+
+    <section class="ms-section">
+    <div class="ms-section-bar">Section A: Modern Depth Study — Weimar and Nazi Germany, 1918–39 (16 Marks)</div>
+    <div class="ms-sources-panel">
+      <div class="ms-panel-kicker">Sources &amp; Interpretations Reference</div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Source A <span class="ms-src-prov">&mdash; Papers of Jan Smuts, a South African politician who visited Berlin in late November 1918.</span></div>
+          
+          <div class="ms-src-text">“The motherland of our European civilisation lies in complete ruins, exhausted by the most terrible struggle in history, with its peoples broken, starving, and despairing from sheer nervous exhaustion, mechanically struggling forward along the paths of anarchy and civil war. The Kaiser has fled, leaving no authority behind. Armed workers’ and soldiers’ councils are taking over the municipal buildings, and the provisional government has no real power to maintain order.”</div>
         </div>
-        <div class="bullet-point-box">
-          <em>You <strong>may</strong> use the following in your answer:</em>
+    </div>
+    <article class="ms-question ms-keep-together" data-q-id="1" data-rubric-key="edexcel_1hi0.p3_q1_inference_4m">
+      <div class="q-header">
+        <h2>Question 1 — Source A Inference</h2>
+        <span class="marks-badge">4 Marks &bull; AO3: 4 marks (2 × 2m, 0 SPaG)</span>
+      </div>
+      <div class="q-stem">Give two things you can infer from Source A about the situation in Germany in November 1918.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Source A Inference Marking Grid">
+        <thead><tr><th style="width:14%;">Element</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">No credit</td><td class="ms-mks">0</td><td>Copies or paraphrases the source without making an inference, or relies on outside knowledge.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Inference</td><td class="ms-mks">1 per</td><td>Valid deduction in the candidate's own words going beyond what is literally stated (up to 2 marks).</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Support</td><td class="ms-mks">1 per</td><td>Relevant short quotation or concrete detail from Source A supporting that inference (up to 2 marks).</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Award 1m for a valid inference in the pupil's own words + 1m for a supporting detail/quote from Source A (twice). Zero credit for own knowledge or provenance.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
           <ul>
-            <li>Military defeat / the blockade</li>
-            <li>The Kiel Mutiny</li>
+            <li>Valid inference: German civilians were physically broken and suffering severe hunger by November 1918.</li>
+            <li>Support: Smuts describes the people as “broken, starving, and despairing from sheer nervous exhaustion.”</li>
+            <li>Valid inference: the Kaiser’s departure created a dangerous power vacuum and revolutionary disorder.</li>
+            <li>Support: source notes “the Kaiser has fled, leaving no authority behind” while armed councils took buildings.</li>
+            <li>Zero credit for outside knowledge about Kiel Mutiny, Treaty of Versailles, or Spartacist Uprising.</li>
           </ul>
-          <em style="display:block; margin-top:10px;">You <strong>must</strong> also use information of your own.</em>
         </div>
-                <table class="ms-level-grid"><caption>Edexcel 1HI0 P3 &bull; Q2 Level Descriptor Grid &mdash; Explain Why (AO1/AO2 &bull; 12 Marks)</caption><thead><tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr></thead><tbody><tr><td class="lvl">Level 1</td><td class="mks">1&ndash;3</td><td>Simple or generalised comment on causation; limited knowledge without clear links to the outcome.</td></tr><tr><td class="lvl">Level 2</td><td class="mks">4&ndash;6</td><td>Describes relevant reasons with accurate detail, but causal explanation remains implicit or narrative.</td></tr><tr><td class="lvl">Level 3</td><td class="mks">7&ndash;9</td><td>Explains causes clearly with accurate and relevant knowledge. <em>Note (2024+): Responses addressing only two aspects of content are capped at 8/12.</em></td></tr><tr><td class="lvl">Level 4</td><td class="mks">10&ndash;12</td><td>Analytical explanation with a consistent line of reasoning across at least three discrete aspects, backed by precise, wide-ranging knowledge.</td></tr></tbody></table>
-        <div class="model-answer">
-          <p>First, imminent military defeat on the Western Front shattered public trust in the Kaiser&rsquo;s autocratic government. After the Spring 1918 Ludendorff Offensive stalled and Allied armies backed by two million fresh American soldiers pushed German forces into retreat, Generals Hindenburg and Ludendorff admitted on 29 September that the war was lost. Urging Kaiser Wilhelm II to appoint Prince Max of Baden over a parliamentary government to seek Allied armistice terms shocked civilians misled by victory propaganda.</p>
-          <p>Second, acute wartime starvation caused by the British naval blockade turned civilian exhaustion into anger against imperial elites. Blocking food, fuel, and fertiliser imports since 1914, the blockade reduced rations to turnips and ersatz bread, causing roughly 750,000 civilian deaths from malnutrition and disease alongside the deadly 1918 influenza outbreak. Meanwhile, Woodrow Wilson insisted the Allies would negotiate peace only if the Kaiser abdicated, convincing millions that Wilhelm personally obstructed peace.</p>
-          <p>Finally, the Kiel Mutiny on 28&ndash;30 October 1918 ignited nationwide revolution from below. When German naval commanders ordered a suicidal final battle against the British Grand Fleet, 40,000 sailors and dockworkers at Wilhelmshaven and Kiel mutinied and formed armed workers&rsquo; and soldiers&rsquo; councils that spread rapidly across Hamburg, Munich, and Berlin. Fearing a Bolshevik-style communist revolution, Social Democrat leader Friedrich Ebert demanded Kaiser Wilhelm&rsquo;s abdication on 9 November 1918, ending the monarchy and proclaiming the Republic.</p>
-        </div>
-      </div>
-      <div class="footer">
-        <div>The History Revision Hub &bull; Option 31 Mock Paper 3</div>
-        <div class="turn-over">Turn over &#9654;</div>
-      </div>
-    </div>
- </div>
-
- <div class="page">
-    <div class="page-inner">
-      <div class="question-block" style="margin-top: 20px;">
-        <div class="question-text">
-          <div class="question-num">3</div>
-          <div style="width: 100%;">
-            Explain why the German economy collapsed into hyperinflation in 1923 (Additional Revision Question).
-            <span style="float: right; font-weight: 400; color: #444;">(12)</span>
+        <div class="ms-wagoll" data-stem-key="edexcel_inference_4" data-marks="4" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 4/4 Marks</span>
+            <span class="ms-wagoll-wc">72 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Inference 1: Ordinary Germans were suffering extreme exhaustion and hunger at the end of the war. Details in the source: Jan Smuts calls the population “broken, starving, and despairing from sheer nervous exhaustion.”</p>
+            <p>Inference 2: Central authority collapsed into revolutionary unrest after the Kaiser left. Details in the source: The source states “the Kaiser has fled, leaving no authority behind” and “armed workers’ and soldiers’ councils are taking over the municipal buildings.”</p>
           </div>
         </div>
-        <div class="bullet-point-box">
-          <em>You <strong>may</strong> use the following in your answer:</em>
+    </article>
+
+    <article class="ms-question" data-q-id="2" data-rubric-key="edexcel_1hi0.p3_q2_explain_12m">
+      <div class="q-header">
+        <h2>Question 2 — Causation (“Explain why...”)</h2>
+        <span class="marks-badge">12 Marks &bull; AO1: 6 marks • AO2: 6 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Explain why there was political unrest and the abdication of the Kaiser at the end of the War in 1918.</div>
+      <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> Military defeat / the blockade &bull; The Kiel Mutiny <em>(plus information of your own)</em></div>
+      
+      <table class="ms-rubric-table" aria-label="Explain Why (Modern Depth Study) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–3</td><td>Simple or generalised comment on causation; limited, unspecific historical knowledge.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">4–6</td><td>Identifies and describes relevant reasons using accurate detail, but analytical links remain implicit.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">7–9</td><td>Explains causes clearly using accurate, relevant knowledge. Note: fewer than three aspects of content caps responses at 8/12.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">10–12</td><td>Analytical explanation with a consistent line of reasoning across at least three distinct aspects, supported by precise, wide-ranging knowledge.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Three-aspect ceiling: fewer than three distinct aspects caps responses at Level 3 (max 8/12). Note (Summer 2025+): live Paper 3 offers Q2(a) OR Q2(b) — candidates answer ONE.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
           <ul>
-            <li>Reparations</li>
-            <li>The French occupation of the Ruhr</li>
+            <li>Failed Spring 1918 Ludendorff Offensive and two million US troops forced Hindenburg to admit defeat.</li>
+            <li>British naval blockade cut food imports, contributing to roughly 750,000 civilian deaths from hunger and illness.</li>
+            <li>Naval mutiny at Wilhelmshaven spread to Kiel on 3–4 November 1918, forming armed sailors’ councils.</li>
+            <li>Revolutionary councils spread rapidly across Hamburg, Munich, and Berlin, breaking imperial obedience.</li>
+            <li>Third aspect: Woodrow Wilson insisted Allies would not deal with the Kaiser, pushing elites towards abdication.</li>
+            <li>Fearing Bolshevik revolution, Ebert and Prince Max pushed Wilhelm II out on 9 November 1918.</li>
           </ul>
-          <em style="display:block; margin-top:10px;">You <strong>must</strong> also use information of your own.</em>
         </div>
-                <table class="ms-level-grid"><caption>Edexcel 1HI0 P3 &bull; Q2 Level Descriptor Grid &mdash; Explain Why (AO1/AO2 &bull; 12 Marks)</caption><thead><tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr></thead><tbody><tr><td class="lvl">Level 1</td><td class="mks">1&ndash;3</td><td>Simple or generalised comment on causation; limited knowledge without clear links to the outcome.</td></tr><tr><td class="lvl">Level 2</td><td class="mks">4&ndash;6</td><td>Describes relevant reasons with accurate detail, but causal explanation remains implicit or narrative.</td></tr><tr><td class="lvl">Level 3</td><td class="mks">7&ndash;9</td><td>Explains causes clearly with accurate and relevant knowledge. <em>Note (2024+): Responses addressing only two aspects of content are capped at 8/12.</em></td></tr><tr><td class="lvl">Level 4</td><td class="mks">10&ndash;12</td><td>Analytical explanation with a consistent line of reasoning across at least three discrete aspects, backed by precise, wide-ranging knowledge.</td></tr></tbody></table>
-        <div class="model-answer">
-          <p>First, crippling wartime debt and the 1921 reparations bill weakened the German mark before 1923 began. Because the Kaiser&rsquo;s government had funded the First World War through borrowing rather than taxation, the Weimar Republic inherited massive debt alongside Versailles territorial losses in Alsace-Lorraine and Upper Silesia that stripped vital coal and iron reserves. Once the Allies fixed reparations at £6.6 billion in May 1921, Berlin printed paper marks to buy foreign currency, triggering steady inflation by 1922.</p>
-          <p>Second, the Franco-Belgian occupation of the Ruhr in January 1923 paralysed Germany&rsquo;s industrial wealth. After Germany missed scheduled coal and telegraph-pole deliveries, 60,000 French and Belgian soldiers marched into the Ruhr—which produced 80% of Germany&rsquo;s coal, iron, and steel—to seize resources directly. Militarily restricted to 100,000 troops under Versailles, Chancellor Wilhelm Cuno ordered Ruhr workers into &ldquo;passive resistance&rdquo;, halting industrial output and starving the government of tax and export revenues.</p>
-          <p>Finally, the Weimar government&rsquo;s decision to print unbacked banknotes to fund striking Ruhr workers&rsquo; wages and import foreign coal turned inflation into catastrophic hyperinflation. Operating 300 paper mills and 2,000 printing presses day and night while Ruhr factories stood idle destroyed domestic and international confidence in the currency; as worthless paper marks chased scarce food, a loaf of bread reached 200 billion marks by November 1923, wiping out middle-class life savings.</p>
+        <div class="ms-wagoll" data-stem-key="edexcel_12m_explain" data-marks="12" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 12/12 Marks</span>
+            <span class="ms-wagoll-wc">258 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One key reason for unrest and abdication in 1918 was imminent military defeat alongside severe suffering from the British naval blockade. After Germany’s Spring 1918 offensive stalled and fresh American troops strengthened Allied attacks on the Western Front, Generals Hindenburg and Ludendorff admitted in September that the war was lost. Meanwhile, Britain’s naval blockade had starved German cities since 1914, reducing rations to turnips and contributing to around seven hundred and fifty thousand civilian deaths from malnutrition and disease alongside the 1918 influenza outbreak. Therefore, hungry civilians lost faith in victory propaganda and turned angrily against imperial leaders.</p>
+            <p>A second immediate trigger was the Kiel Mutiny sparking nationwide revolution. In late October 1918, naval commanders ordered ships out from Wilhelmshaven for a hopeless final battle against the Royal Navy. Sailors refused to fight, and mutiny spread to Kiel on 3 and 4 November 1918, where sailors and dockworkers freed comrades and formed armed workers’ and soldiers’ councils. Within days, similar councils took over Hamburg, Munich, and Berlin, stripping the Kaiser’s officials of control and turning protests into open revolution.</p>
+            <p>A third reason was Allied peace demands combined with moderate politicians fearing a Bolshevik-style takeover. President Woodrow Wilson made clear that peace talks required democratic reform and the removal of Kaiser Wilhelm II, convincing ordinary citizens that Wilhelm personally blocked an end to fighting. On 9 November 1918, fearing extreme communists would seize Berlin streets, Prince Max of Baden announced the Kaiser’s abdication and handed power to Social Democrat Friedrich Ebert to proclaim a republic and negotiate an armistice.</p>
+          </div>
         </div>
-      </div>
-      <div class="footer">
-        <div>The History Revision Hub &bull; Option 31 Mock Paper 3</div>
-        <div class="turn-over">Turn over &#9654;</div>
-      </div>
+    </article>
+  </section>
+
+  <section class="ms-section ms-section-break">
+    <div class="ms-section-bar">Section B: Sources &amp; Interpretations — Success of Nazi Youth Policies, 1933–39 (36 Marks incl. 4 SPaG)</div>
+    <div class="ms-sources-panel">
+      <div class="ms-panel-kicker">Sources &amp; Interpretations Reference</div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Source B <span class="ms-src-prov">&mdash; Photograph showing members of the League of German Maidens (BDM) during rural farm service, c. 1937.</span></div>
+          <div class="ms-src-img-wrap"><img src="../../images/bdm_domestic_skills.jpg" alt="Source B"></div>
+          <div class="ms-src-text">Uniformed BDM girls carrying wooden hay pitchforks during compulsory rural agricultural service on a German farm.</div>
+        </div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Source C <span class="ms-src-prov">&mdash; Secret report by the Social Democratic Party in exile (SOPADE), 1938.</span></div>
+          
+          <div class="ms-src-text">“We must report that enthusiasm for the Hitler Youth is declining rapidly. Now that membership has been made compulsory, the teenagers view the meetings as a boring chore rather than an exciting adventure. The boys are highly rebellious against the military drill and the constant marching in the mud. In this district, usually only a third of the group appears for roll-call. At evening meetings, it is a great event if 20 turn up out of 80, but usually there are only about 10 or 12. The youth leaders, who are barely older than the members, act with arrogance, which causes deep resentment. Many parents are secretly supporting their children’s absenteeism to protect them from this mind-numbing militarism.”</div>
+        </div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Interpretation 1 <span class="ms-src-prov">&mdash; Dr. Klaus Fischer, Indoctrinating a Generation (1995).</span></div>
+          
+          <div class="ms-src-text">“The Nazi regime was highly successful in achieving its primary aim of controlling and brainwashing the minds of the younger generation. By coordinating both the school curriculum and leisure time, the state successfully isolated children from traditional family and religious influences. The Hitler Youth and the BDM met strong emotional needs for community, adventure, and belonging among teenagers. The constant physical training, ideological lectures, and military drilling successfully produced a generation of fanatical, loyal supporters of Adolf Hitler. Even when the war broke out, this indoctrination ensured that young Germans conformed and fought with unmatched fanaticism, proving that the Nazification of the youth was a complete success.”</div>
+        </div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Interpretation 2 <span class="ms-src-prov">&mdash; Dr. Arno Kitson, Youth and Rebellion in the Third Reich (2001).</span></div>
+          
+          <div class="ms-src-text">“The Nazification of German youth was only a superficial success that masked growing boredom, resentment, and active rebellion. While the regime succeeded in forcing millions of teenagers into its youth organisations through compulsory membership laws in 1936, it failed to win their hearts and minds. As the 1930s progressed, the Hitler Youth became increasingly militarized, and the exciting camping trips were replaced by repetitive, grueling military drill. This led to massive absenteeism, passive non-conformity, and the rise of illegal, breakaway youth groups like the Edelweiss Pirates and the Swing Youth. These groups deliberately rejected Nazi discipline, proving that the regime’s youth policies had failed to secure total control.”</div>
+        </div>
     </div>
- </div>
-
- <div class="page">
-    <div class="page-inner">
-      <div class="inner-header">SECTION B<br><br>Enquiry: The success of Nazi youth policies in the years 1933&ndash;39</div>
-      <div class="source-box">
-        <p style="margin: 0 0 10px 0;"><strong>Source B:</strong> A photograph showing members of the League of German Maidens (BDM) carrying wooden pitchforks during rural agricultural and domestic service on a farm, 1937.</p>
-        <img src="/images/bdm_domestic_skills.jpg" alt="BDM girls carrying pitchforks across a farmyard during rural service" style="max-width: 300px; height: auto; border: 1px solid #ccc; display: block; margin: 10px auto;">
-
-        <p style="margin: 10px 0;"><strong>Source C:</strong> From a secret report by the Social Democratic Party in exile (SOPADE), 1938.<br>
-        &ldquo;We must report that enthusiasm for the Hitler Youth is declining rapidly. Now that membership has been made compulsory, the teenagers view the meetings as a boring chore rather than an exciting adventure. The boys are highly rebellious against the military drill and the constant marching in the mud. In this district, usually only a third of the group appears for roll-call. At evening meetings, it is a great event if 20 turn up out of 80, but usually there are only about 10 or 12. The youth leaders, who are barely older than the members, act with arrogance, which causes deep resentment. Many parents are secretly supporting their children&rsquo;s absenteeism to protect them from this mind-numbing militarism.&rdquo;</p>
-
-        <p style="margin: 0 0 10px 0;"><strong>Interpretation 1:</strong> From <em>Indoctrinating a Generation</em> by Dr Klaus Fischer, published in 1995.<br>
-        &ldquo;The Nazi regime was highly successful in achieving its primary aim of controlling and brainwashing the minds of the younger generation. By coordinating both the school curriculum and leisure time, the state successfully isolated children from traditional family and religious influences. The Hitler Youth and the BDM met strong emotional needs for community, adventure, and belonging among teenagers. The constant physical training, ideological lectures, and military drilling successfully produced a generation of fanatical, loyal supporters of Adolf Hitler by 1939.&rdquo;</p>
-
-        <p style="margin: 0;"><strong>Interpretation 2:</strong> From <em>Youth and Rebellion in the Third Reich</em> by Dr Arno Kitson, published in 2001.<br>
-        &ldquo;The Nazification of German youth was only a superficial success that masked growing boredom, resentment, and active rebellion. While the regime succeeded in forcing millions of teenagers into its youth organisations through compulsory membership laws in 1936, it failed to win their hearts and minds. As the 1930s progressed, the Hitler Youth became increasingly militarized, and the exciting camping trips were replaced by repetitive, grueling military drill. This led to massive absenteeism, passive non-conformity, and the rise of illegal, breakaway youth groups like the Edelweiss Pirates and the Swing Youth. These groups deliberately rejected Nazi discipline, proving that the regime&rsquo;s youth policies had failed to secure total control.&rdquo;</p>
+    <article class="ms-question" data-q-id="3a" data-rubric-key="edexcel_1hi0.p3_q3a_utility_8m">
+      <div class="q-header">
+        <h2>Question 3(a) — Source Utility (Sources B &amp; C)</h2>
+        <span class="marks-badge">8 Marks &bull; AO3: 8 marks (0 SPaG)</span>
       </div>
+      <div class="q-stem">How useful are Sources B and C for an enquiry into The success of Nazi youth policies in the years 1933–39? Explain your answer, using Sources B and C and your knowledge of the historical context.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Source Utility (Sources B &amp; C) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple judgement on usefulness based on undeveloped content comments or generic provenance labels, with minimal contextual link.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–5</td><td>Judgement supported by valid comments on content and/or provenance plus accurate contextual knowledge; may be uneven across Sources B and C.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 3</td><td class="ms-mks">6–8</td><td>Developed judgement on usefulness for BOTH Sources B and C, integrating specific content, active provenance evaluation tied to the enquiry, and precise contextual knowledge.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Best-fit across Content, specific Provenance (Nature, Origin, or Purpose affecting value for the enquiry), and qualitative Own Knowledge. Do NOT compare the two sources or write an overall conclusion.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Source B content: uniformed BDM girls carry pitchforks on rural farm service, showing physical training aims.</li>
+            <li>Source B provenance: official c. 1937 staged photo projects cheerful unity, hiding private dislike of farm chores.</li>
+            <li>Source B context: BDM prepared girls for motherhood and duty under Kinder, Küche, Kirche alongside Landjahr work.</li>
+            <li>Source C content: attendance drops to ten or twenty out of eighty due to mud marching and arrogant leaders.</li>
+            <li>Source C provenance/context: secret 1938 SOPADE report exposes hidden discontent after December 1936 compulsory law.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_utility_8" data-marks="8" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 8/8 Marks</span>
+            <span class="ms-wagoll-wc">211 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Source B is useful for showing Nazi aims for girls inside the League of German Maidens during the late 1930s. The photograph shows uniformed BDM teenagers walking in step carrying wooden hay pitchforks beside farm buildings, demonstrating how the regime promoted healthy outdoor labour and rural Landjahr service alongside domestic skills for future mothers under Kinder, Küche, Kirche. However, as an official photograph taken around 1937 to advertise cheerful unity and Volksgemeinschaft duty, it is clearly staged and conceals middle-class girls who resented exhausting farm chores or missed rival church and Scout clubs banned after 1933.</p>
+            <p>Source C is also very useful for revealing hidden youth boredom and truancy after membership became compulsory under the December 1936 Hitler Youth Law. Compiled in 1938 by underground Social Democratic informants, this secret report notes barely ten to twenty boys out of eighty attended evening meetings because teenagers hated endless marching in the mud and arrogant older squad leaders, backed quietly by protective parents. Because SOPADE wrote privately from exile rather than under Nazi censorship, it uncovers discontent hidden from official press photos, though exiled socialists naturally emphasised signs of anti-Nazi resistance. Own knowledge confirms this growing dissatisfaction drove many working-class teenagers towards defiant groups such as the Edelweiss Pirates by the late 1930s.</p>
+          </div>
+        </div>
+    </article>
 
-      <table class="ms-level-grid"><caption>Edexcel 1HI0 P3 &bull; Q3a Level Descriptor Grid &mdash; Source Utility (AO3 &bull; 8 Marks)</caption><thead><tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr></thead><tbody><tr><td class="lvl">Level 1</td><td class="mks">1&ndash;2</td><td>Simple judgement on utility based on undeveloped comment on content or provenance, or paraphrasing with limited context.</td></tr><tr><td class="lvl">Level 2</td><td class="mks">3&ndash;5</td><td>Judgement on utility given using valid comments on source content and/or provenance, supported by accurate contextual knowledge.</td></tr><tr><td class="lvl">Level 3</td><td class="mks">6&ndash;8</td><td>Developed judgement on utility for BOTH Sources B and C, integrating specific content, reliable provenance evaluation and precise historical context.</td></tr></tbody></table>
-      <div class="model-answer">
-        <p><strong>3(a) Exemplar Answer (8 marks):</strong><br>
-        Source B is useful for investigating Nazi aims for young women in the League of German Maidens, the BDM. The photograph shows uniformed BDM teenagers smiling in step across a farmyard carrying wooden hay pitchforks beside brick barns, illustrating how the regime trained girls in healthy physical labour and rural <em>Landjahr</em> farm service alongside domestic duties to prepare future mothers under the &ldquo;Three Ks&rdquo; &mdash; <em>Kinder, K&uuml;che, Kirche</em>. However, as an official 1937 photograph staged to project cheerful unity and rural <em>Volksgemeinschaft</em> duty, it conceals private grumbling among middle-class girls who disliked exhausting farm chores.</p>
-        <p>Source C is highly useful for exposing youth non-conformity after Hitler Youth membership became compulsory under the December 1936 Hitler Youth Law. Its content details sharp drops in attendance—only 10 to 20 boys attending out of 80—driven by exhausting &ldquo;marching in the mud&rdquo;, arrogant teenage squad leaders, and quiet parental backing for truancy. Compiled covertly in 1938 by underground Social Democratic SOPADE informants inside Germany, its provenance offers candid evidence hidden by Goebbels&rsquo;s press censorship, even if exiled socialists eagerly highlighted anti-Nazi discontent.</p>
+    <article class="ms-question ms-keep-together" data-q-id="3b" data-rubric-key="edexcel_1hi0.p3_q3b_interp_diff_4m">
+      <div class="q-header">
+        <h2>Question 3(b) — Main Difference Between Interpretations</h2>
+        <span class="marks-badge">4 Marks &bull; AO4: 4 marks (0 SPaG)</span>
       </div>
+      <div class="q-stem">What is the main difference between the views? Explain your answer, using details and information from both interpretations.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Main Difference Between Interpretations Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Identifies a vague or surface difference (or quotes contrasting snippets without defining the overall difference of view).</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Clearly defines the main overarching difference of view or emphasis, supported with brief targeted details or quotes from BOTH interpretations.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Refer strictly to Interpretations 1 and 2 (not Sources B/C). Zero marks for provenance or own knowledge.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Core clash: complete indoctrination of loyal supporters versus superficial compliance masked by boredom and rebellion.</li>
+            <li>Interpretation 1 claims control of schools and leisure produced “fanatical, loyal supporters of Adolf Hitler.”</li>
+            <li>Interpretation 2 claims compulsory drill caused “massive absenteeism” and illegal groups like Edelweiss Pirates.</li>
+            <li>Zero credit for provenance commentary or own contextual knowledge on Q3(b).</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_interp_diff_4" data-marks="4" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 4/4 Marks</span>
+            <span class="ms-wagoll-wc">76 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>The main difference is whether Nazi youth policies won deep loyalty or achieved only shallow control undermined by growing rebellion. Interpretation 1 argues the regime achieved “a complete success,” coordinating schools and leisure to raise a generation of “fanatical, loyal supporters of Adolf Hitler.” By contrast, Interpretation 2 calls Nazification “only a superficial success,” arguing compulsory military drill after 1936 produced “massive absenteeism” and breakaway groups like the Edelweiss Pirates and Swing Youth rejecting Nazi discipline.</p>
+          </div>
+        </div>
+    </article>
 
-      <table class="ms-level-grid"><caption>Edexcel 1HI0 P3 &bull; Q3b Level Descriptor Grid &mdash; How Interpretations Differ (AO4 &bull; 4 Marks)</caption><thead><tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr></thead><tbody><tr><td class="lvl">Level 1</td><td class="mks">1&ndash;2</td><td>Simple or generalised statement of difference, or quotes surface details without defining the overall difference of view.</td></tr><tr><td class="lvl">Level 2</td><td class="mks">3&ndash;4</td><td>Clearly identifies the main difference of view or emphasis between Interpretations 1 and 2, supported by brief details from BOTH.</td></tr></tbody></table>
-      <div class="model-answer">
-        <p><strong>3(b) Exemplar Answer (4 marks):</strong><br>
-        The main difference is that Interpretation 1 argues Nazi youth policies succeeded in indoctrinating German teenagers into loyal, fanatical followers of Hitler by controlling both schooling and leisure. In contrast, Interpretation 2 argues Nazification achieved only superficial outward compliance, asserting that compulsory military drill bred widespread boredom, truancy, and rebellious youth subcultures such as the Edelweiss Pirates and Swing Youth.</p>
+    <article class="ms-question ms-keep-together" data-q-id="3c" data-rubric-key="edexcel_1hi0.p3_q3c_interp_why_4m">
+      <div class="q-header">
+        <h2>Question 3(c) — Why Interpretations Differ</h2>
+        <span class="marks-badge">4 Marks &bull; AO4: 4 marks (0 SPaG)</span>
       </div>
+      <div class="q-stem">Suggest one reason why Interpretations 1 and 2 give different views about The success of Nazi youth policies in the years 1933–39. You may use Sources B and C to help explain your answer.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Why Interpretations Differ Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple matching assertion (such as &quot;Interp 1 used Source B&quot;), repeats Q3(b), or guesses generic author bias/date.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Explains why historians reached different views by explicitly linking specific details from Sources B and C (or differing focus) to the arguments in BOTH interpretations.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Best route for 4/4: link concrete details from Sources B and C directly to the contrasting claims in Interpretations 1 and 2. Generic author bias/nationality claims are capped at Level 1.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Historians reached opposing conclusions by weighting contrasting types of primary evidence.</li>
+            <li>Interpretation 1 aligns with visual official evidence like Source B projecting disciplined, enthusiastic BDM unity.</li>
+            <li>Interpretation 2 aligns with underground SOPADE intelligence like Source C detailing truancy and dislike of drill.</li>
+            <li>Avoid generic author-bias or publication-date guesses, which cap responses at Level 1.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_interp_why_4" data-marks="4" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 4/4 Marks</span>
+            <span class="ms-wagoll-wc">73 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One reason Interpretations 1 and 2 give different views is that each historian places weight on contrasting primary sources. Interpretation 1 draws more heavily on official records and celebratory images like Source B, where uniformed BDM girls appear healthy, united, and eager to serve Germany together. Interpretation 2 instead focuses on underground reports like Source C, which capture plummeting evening attendance, resentment towards arrogant youth leaders, and teenagers turning against compulsory military drill.</p>
+          </div>
+        </div>
+    </article>
 
-      <table class="ms-level-grid"><caption>Edexcel 1HI0 P3 &bull; Q3c Level Descriptor Grid &mdash; Why Interpretations Differ (AO4 &bull; 4 Marks)</caption><thead><tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr></thead><tbody><tr><td class="lvl">Level 1</td><td class="mks">1&ndash;2</td><td>States that historians used different sources or gives a generic comment on author bias/date without linking specific details.</td></tr><tr><td class="lvl">Level 2</td><td class="mks">3&ndash;4</td><td>Clearly explains why historians reached different views by pairing specific details from Sources B and C with matching claims in Interpretations 1 and 2.</td></tr></tbody></table>
-      <div class="model-answer">
-        <p><strong>3(c) Exemplar Answer (4 marks):</strong><br>
-        The interpretations differ because the historians weigh contrasting primary sources. Interpretation 1 places weight on official youth records and visual evidence like Source B, where uniformed BDM girls appear healthy, comradeship-driven, and committed to national service. Conversely, Interpretation 2 relies on underground intelligence reports like Source C, which document low evening roll-calls and teenager resentment toward compulsory military drill.</p>
+    <article class="ms-question" data-q-id="3d" data-rubric-key="edexcel_1hi0.p3_q3d_interp_verdict_16m_spag">
+      <div class="q-header">
+        <h2>Question 3(d) — Evaluative Judgement (Interpretation 2)</h2>
+        <span class="marks-badge">16 Marks + 4 SPaG &bull; AO4: 16 marks • +4 SPaG</span>
       </div>
+      <div class="q-stem">How far do you agree with Interpretation 2 about The success of Nazi youth policies in the years 1933–39? Explain your answer, using both interpretations and your knowledge of the historical context.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Evaluate Interpretations (+4 SPaG) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–4</td><td>Simple agreement or disagreement with little supporting detail or surface paraphrase only.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">5–8</td><td>Evaluates mainly one interpretation or uses limited contextual knowledge to support assertions.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">9–12</td><td>Evaluates BOTH interpretations using accurate contextual knowledge and reaches a reasoned judgement, though comment on how views are conveyed may be thin or missing.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">13–16</td><td>Sustained, criteria-led judgement weighing BOTH interpretations with rich own knowledge and explicit explanation of HOW each historian conveys their view (tone, language, or emphasis).</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Level 4 requires evaluating BOTH interpretations with precise own knowledge AND indicating HOW each author conveys their view (tone, language, emphasis, or selection of details). Do NOT critique Sources B &amp; C provenance.</div>
+      <table class="ms-spag-table" aria-label="SPaG Performance Grid (0–4 Marks)">
+        <thead><tr><th style="width:12%;text-align:center;">SPaG</th><th>SPaG Performance Grid (0–4 Marks)</th></tr></thead>
+        <tbody>
+          <tr style="background:#ffffff;"><td class="ms-mks" style="width:12%;">0</td><td>No rewardable material, or response does not meet the threshold criteria for SPaG.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-mks" style="width:12%;">1</td><td>Threshold performance: spelling and punctuation are reasonably accurate and meaning is generally clear, though specialist terms are limited.</td></tr>
+          <tr style="background:#ffffff;"><td class="ms-mks" style="width:12%;">2–3</td><td>Intermediate performance: spelling and punctuation show considerable accuracy, meaning is consistently clear, and a sound range of historical terms is used.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-mks" style="width:12%;">4</td><td>High performance: spelling and punctuation are consistently accurate with effective control of grammar, using a wide range of specialist historical terms naturally.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Arno Kitson conveys disillusionment via phrasing: “only a superficial success” and “repetitive, grueling military drill”.</li>
+            <li>Evidence for Interp 2: December 1936 Hitler Youth Law, 1939 decree, Edelweiss Pirates, and urban Swing Youth.</li>
+            <li>Klaus Fischer conveys conformity via firm wording: “controlling and brainwashing” and “complete success”.</li>
+            <li>Evidence for Interp 1: over seven million members by 1939, 97 per cent teachers in Nazi League, Race Studies.</li>
+            <li>Balanced verdict: subcultures disproved total control, yet schooling and youth groups still moulded most teenagers.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_interp_verdict_16" data-marks="16" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 16/16 (+4 SPaG) Marks</span>
+            <span class="ms-wagoll-wc">365 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>I partly agree with Interpretation 2 that compulsory Hitler Youth rules bred growing boredom and visible rebellion by 1939, though Interpretation 1 remains convincing that Nazi schooling and youth leagues still shaped the vast majority of German teenagers.</p>
+            <p>On the one hand, Interpretation 2 convincingly highlights cracks beneath official Nazi rallies. Dr. Arno Kitson uses sceptical, deflationary phrasing such as “only a superficial success” and “repetitive, grueling military drill” to reveal declining enthusiasm once choice disappeared. After Baldur von Schirach banned Scout and church clubs, the December 1936 Hitler Youth Law and March 1939 decree forced teenagers to attend. Early campfires and sport gave way to rifle practice and long lectures. As Source C documents, arrogant young leaders and constant marching triggered widespread absenteeism. Moreover, independent subcultures directly defied Nazi discipline: working-class Edelweiss Pirates in Cologne and Düsseldorf camped freely, sang mocking songs, and ambushed Hitler Youth patrols, while richer Swing Youth in Hamburg wore British and American clothes and danced to banned jazz records.</p>
+            <p>On the other hand, Interpretation 1 shows rightly that rebels were still a small minority compared with millions who fitted in or felt proud to belong. Dr. Klaus Fischer uses forceful language such as “controlling and brainwashing” and “complete success” to emphasise total coordination across daily life. Membership jumped from around one hundred thousand in 1932 to over seven million by 1939, reinforced every weekday by Bernhard Rust’s Nazified classrooms. Ninety-seven per cent of teachers joined the Nazi Teachers’ League, rewriting maths, biology, and history lessons around racial purity and loyalty to Hitler. For many boys and BDM girls pictured in Source B, uniforms, hiking camps, and comradeship offered excitement and belonging that weakened parental and church influence.</p>
+            <p>Overall, judging success by whether Hitler won total, unchallenged obedience rather than broad everyday conformity, Interpretation 2 disproves Interpretation 1’s claim of a complete triumph. Compulsory military drill after 1936 clearly alienated many youths, damaged genuine enthusiasm, and fostered stubborn subcultures like the Edelweiss Pirates and Swing Youth before 1939. Yet because Nazified schools and mandatory youth leagues reinforced each other every day across over seven million teenagers, Nazi policies still achieved substantial control over the generation growing up during the 1930s.</p>
+          </div>
+        </div>
+    </article>
+  </section>
 
-      <table class="ms-level-grid"><caption>Edexcel 1HI0 P3 &bull; Q3d Level Descriptor Grid &mdash; Evaluate Interpretation (AO4 &bull; 16 + 4 SPaG Marks)</caption><thead><tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr></thead><tbody><tr><td class="lvl">Level 1</td><td class="mks">1&ndash;4</td><td>Simple or generalised answer agreeing/disagreeing with limited knowledge and undeveloped reference to interpretations.</td></tr><tr><td class="lvl">Level 2</td><td class="mks">5&ndash;8</td><td>Explains agreement/disagreement using accurate knowledge or details from interpretations, with limited balance or criteria.</td></tr><tr><td class="lvl">Level 3</td><td class="mks">9&ndash;12</td><td>Explains both interpretations using precise contextual knowledge and reaches a reasoned judgement, though balance or criteria may be uneven.</td></tr><tr><td class="lvl">Level 4</td><td class="mks">13&ndash;16</td><td>Sustained, balanced evaluation of BOTH interpretations supported by precise, wide-ranging contextual knowledge and explicit criteria, leading to a justified overall judgement.</td></tr><tr><td class="lvl">SPaG</td><td class="mks">0&ndash;4</td><td><strong>0:</strong> Threshold not met. <strong>1:</strong> Reasonable accuracy, limited specialist terms. <strong>2&ndash;3:</strong> Considerable accuracy, sound range of historical terms. <strong>4:</strong> Consistent accuracy, wide range of specialist terms used effectively.</td></tr></tbody></table>
-      <div class="model-answer">
-        <p><strong>3(d) Exemplar Answer (16 + 4 SPaG marks):</strong><br>
-        Interpretation 2 makes a strong case that compulsory Nazification bred growing youth alienation and open non-conformity by the late 1930s. After Baldur von Schirach banned rival church and Scout groups and the December 1936 Hitler Youth Law, reinforced by the March 1939 decree, made membership mandatory, early campfires and hiking gave way to relentless rifle drill and ideological lectures. As Source C shows, arrogant young leaders and &ldquo;marching in the mud&rdquo; provoked widespread truancy, with barely a fraction of boys attending evening meetings.</p>
-        <p>Moreover, active youth counter-cultures cited in Interpretation 2 prove the regime never achieved total ideological control before 1939. Working-class teenagers in western industrial cities such as Cologne and D&uuml;sseldorf formed gangs known as the Edelweiss Pirates, including the Navajos, wearing checked shirts and edelweiss badges, camping freely at weekends, singing parodies of Nazi songs, and ambushing Hitler Youth patrols. Meanwhile, affluent urban teenagers in Hamburg and Berlin joined the Swing Youth, growing their hair long, wearing British and American fashion, and dancing to banned &ldquo;degenerate&rdquo; jazz music.</p>
-        <p>Nevertheless, Interpretation 1 provides an essential corrective because non-conformist groups represented a small minority compared with millions of committed or compliant youths. Membership rose from roughly 100,000 in 1932 to over seven million by 1939, reinforced daily through Bernhard Rust&rsquo;s Nazified schools where 97% of teachers joined the Nazi Teachers&rsquo; League and textbooks taught racial eugenics, history, and physical fitness. As Source B suggests, summer camps, uniforms, and status genuinely excited millions of boys and BDM girls who idolised Hitler and occasionally reported anti-Nazi remarks by parents or priests.</p>
-        <p>In conclusion, I partially agree with Interpretation 2. Heavy-handed compulsion and military drilling after 1936 clearly eroded genuine enthusiasm and sparked rebellious subcultures like the Edelweiss Pirates and Swing Youth, disproving total control; yet Interpretation 1 remains convincing for the majority, as dual control over classrooms and youth leagues successfully moulded millions of German youths by 1939.</p>
-      </div>
-
-      <div class="footer">
-        <div>The History Revision Hub &bull; Option 31 Mock Paper 3</div>
-        <div>End of Mark Scheme</div>
-      </div>
-    </div>
- </div>
+    <footer class="ms-footer">
+      HistoryStep • Independent Practice Resource (aligned to Pearson Edexcel GCSE History 1HI0) • Not affiliated with or endorsed by Pearson Education Ltd.
+    </footer>
+  </div>
 </body>
 </html>

@@ -1,343 +1,653 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
- <meta charset="UTF-8">
- <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <title>Hub Summative Mock Paper 2 — Mark Scheme | The History Revision Hub</title>
- <style>
-    * {
-      box-sizing: border-box;
-      font-family: 'Open Sans', Arial, sans-serif;
-    }
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="hs-ms-schema" content="canonical-v1">
+  <meta name="hs-ms-board" content="edexcel_1hi0">
+  <meta name="hs-ms-unit" content="weimar_nazi_germany">
+  <meta name="hs-ms-total-marks" content="52">
+  <meta name="hs-ms-spag-marks" content="4">
+  <title>Mock Paper 2: Weimar Culture &amp; Religious Opposition (1918–39) — Teacher Mark Scheme | HistoryStep</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    @page { size: A4 portrait; margin: 11mm 12mm 13mm 12mm; }
     body {
-      margin: 0;
-      padding: 0;
-      background: #e0e0e0;
-      color: #000;
+      margin: 0 auto;
+      padding: 16px;
+      max-width: 210mm;
+      font-family: 'Inter', -apple-system, 'Segoe UI', Arial, sans-serif;
+      font-size: 8.6pt;
+      line-height: 1.42;
+      color: #0f172a;
+      background: #f1f5f9;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
     }
-
-   .page {
-      width: 210mm;
-      min-height: 297mm;
-      background: white;
-      margin: 20mm auto;
-      padding: 15mm;
-      box-shadow: 0 0 15px rgba(0,0,0,0.2);
-      position: relative;
-      page-break-after: always;
-      display: flex;
-      flex-direction: column;
-    }
-
-   .page:last-of-type {
-      page-break-after: avoid;
-      break-after: avoid;
-    }
-
-    @media print {
-      body { background: white; }
-     .no-print { display: none !important; }
-     .page {
-        margin: 0;
-        padding: 15mm;
-        box-shadow: none;
-        width: 100%;
-        min-height: 100%;
-        page-break-after: always;
-      }
-     .page:last-of-type {
-        page-break-after: avoid !important;
-        break-after: avoid !important;
-      }
-    }
-
-   .edexcel-title {
-      font-size: 26px;
-      font-weight: 700;
-      margin: 15px 0 5px 0;
-      letter-spacing: -0.5px;
-    }
-
-   .subject-title {
-      font-size: 32px;
-      font-weight: 700;
-      margin: 0;
-    }
-
-   .booklet-title {
-      font-size: 18px;
-      font-weight: 700;
-      margin-top: 5px;
-    }
-
-   .footer {
-      margin-top: auto;
+    .no-print {
       display: flex;
       justify-content: space-between;
-      align-items: flex-end;
-      font-size: 12px;
-      padding-top: 10px;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 10px;
     }
-
-   .turn-over {
+    .no-print a { color: #0f284e; text-decoration: none; font-weight: 700; font-size: 8.8pt; }
+    .no-print button {
+      background: #0f284e;
+      color: #ffffff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 4px;
       font-weight: 700;
-      font-size: 14px;
+      font-size: 8.4pt;
+      cursor: pointer;
+    }
+    .ms-sheet {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 16px 18px;
+    }
+    .ms-header {
+      background: #0f284e;
+      color: #ffffff;
+      border-radius: 5px;
+      padding: 13px 16px;
+      margin-bottom: 10px;
+      border-bottom: 4px solid #991b1b;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .ms-kicker {
+      font-size: 7pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #e2e8f0;
+      margin-bottom: 3px;
+    }
+    .ms-header h1 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 13.8pt;
+      font-weight: 700;
+      line-height: 1.22;
+      margin: 0 0 4px 0;
+      color: #ffffff;
+    }
+    .ms-sub { font-size: 8pt; color: #f1f5f9; }
+    .ms-code-box {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 4px;
+      padding: 6px 10px;
+      text-align: right;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ms-code-val { font-size: 11.5pt; font-weight: 900; line-height: 1.15; }
+    .ms-code-meta { font-size: 7.4pt; color: #f1f5f9; margin-top: 2px; font-weight: 600; }
+    .ms-overview {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #0f284e;
+      border-radius: 4px;
+      padding: 7px 11px;
+      font-size: 7.7pt;
+      color: #334155;
+      margin-bottom: 12px;
+      line-height: 1.38;
+    }
+    .ms-section-bar {
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 8.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 6px 11px;
+      border-radius: 4px;
+      margin: 12px 0 9px 0;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .ms-section-break { margin-top: 14px; }
+    .ms-sources-panel {
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      border-radius: 4px;
+      padding: 8px 11px;
+      margin-bottom: 11px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-panel-kicker {
+      font-size: 7.1pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0f284e;
+      margin-bottom: 6px;
+    }
+    .ms-src-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 9px;
+      margin-bottom: 6px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-src-card:last-child { margin-bottom: 0; }
+    .ms-src-label { font-size: 7.6pt; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
+    .ms-src-prov { font-weight: 500; color: #475569; font-style: italic; }
+    .ms-src-img-wrap { margin: 4px 0; text-align: center; }
+    .ms-src-img-wrap img { max-width: 100%; max-height: 145px; object-fit: contain; border: 1px solid #cbd5e1; border-radius: 2px; }
+    .ms-src-text { font-family: 'Lora', Georgia, 'Times New Roman', serif; font-size: 7.8pt; line-height: 1.4; color: #1e293b; }
+    .ms-question {
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      background: #ffffff;
+    }
+    .ms-keep-together { break-inside: avoid; page-break-inside: avoid; }
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 2px solid #0f284e;
+      padding-bottom: 4px;
+      margin-bottom: 7px;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .q-header h2 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 10.6pt;
+      font-weight: 700;
+      color: #0f284e;
+      margin: 0;
+    }
+    .marks-badge {
+      background: #991b1b;
+      color: #ffffff;
+      font-size: 7pt;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .q-stem {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3.5px solid #0f284e;
+      padding: 6px 9px;
+      border-radius: 3px;
+      margin-bottom: 7px;
+      line-height: 1.38;
+      break-inside: avoid;
+      break-after: avoid;
+    }
+    .ms-stimulus {
+      font-size: 7.7pt;
+      color: #334155;
+      margin: 0 0 7px 0;
+      padding: 4px 8px;
+      background: #f8fafc;
+      border: 1px dashed #94a3b8;
+      border-radius: 3px;
+    }
+    .ms-followup-stems {
+      border: 1px solid #64748b;
+      border-radius: 3px;
+      overflow: hidden;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      font-weight: 700;
+      color: #1e293b;
+      break-inside: avoid;
+    }
+    .ms-followup-stems div { padding: 3.5px 8px; border-bottom: 1px solid #cbd5e1; background: #f8fafc; }
+    .ms-followup-stems div:last-child { border-bottom: none; }
+    .ms-rubric-table, .ms-spag-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 0 5px 0;
+      font-size: 7.4pt;
+      line-height: 1.32;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-rubric-table th, .ms-spag-table th {
+      background: #0f284e;
+      color: #ffffff;
+      text-align: left;
+      padding: 4px 6px;
+      font-size: 7.1pt;
+      font-weight: 700;
+      border: 1px solid #0f284e;
+    }
+    .ms-rubric-table td, .ms-spag-table td {
+      padding: 4px 6px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+    .ms-lvl { font-weight: 800; white-space: nowrap; color: #0f172a; }
+    .ms-mks { font-weight: 700; text-align: center; white-space: nowrap; color: #0f284e; }
+    .ms-ceiling-note {
+      font-size: 7pt;
+      color: #475569;
+      margin: 0 0 7px 0;
+      line-height: 1.32;
       font-style: italic;
     }
-
-   .page-inner {
-      flex: 1;
-      position: relative;
+    .ms-indicative {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 10px;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      line-height: 1.35;
+      break-inside: avoid;
+      page-break-inside: avoid;
     }
-
-   .inner-header {
-      text-align: center;
-      font-weight: 700;
-      font-size: 14px;
-      margin-bottom: 20px;
+    .ms-box-label {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0f284e;
+      margin-bottom: 3px;
     }
-
-   .question-block {
-      margin-bottom: 20px;
+    .ms-indicative ul { margin: 0; padding-left: 15px; }
+    .ms-indicative li { margin-bottom: 2px; }
+    .ms-indicative li:last-child { margin-bottom: 0; }
+    .ms-wagoll {
+      background: #fffdfb;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #991b1b;
+      border-radius: 3px;
+      padding: 8px 11px;
+      margin-bottom: 4px;
+      break-inside: avoid;
+      page-break-inside: avoid;
     }
-
-   .question-text {
-      font-weight: 600;
-      font-size: 14px;
+    .ms-wagoll-meta {
       display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 3px;
+      margin-bottom: 5px;
+      gap: 8px;
     }
-
-   .question-num {
-      width: 35px;
-      flex-shrink: 0;
-      font-weight: 700;
-    }
-
-   .bullet-point-box {
-      border: 1px solid #999;
-      border-radius: 10px;
-      padding: 15px 20px;
-      margin: 15px 0 15px 35px;
-      width: 80%;
-      background: #fff;
-    }
-
-   .bullet-point-box ul {
-      margin: 5px 0 0 0;
-      padding-left: 20px;
-    }
-
-   .source-box {
-      border: 2px solid #000;
-      padding: 15px;
-      margin-bottom: 20px;
-      font-size: 13.5px;
-      line-height: 1.5;
-      background: #fdfdfd;
-      border-radius: 8px;
-    }
-
-   .model-answer {
-      font-size: 13.8px;
-      line-height: 1.58;
+    .ms-wagoll-badge {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
       color: #991b1b;
-      font-weight: 500;
-      padding: 15px 18px;
-      background: #fef2f2;
-      border-left: 4px solid #ef4444;
-      margin-bottom: 20px;
-      border-radius: 0 6px 6px 0;
     }
-
-   .model-answer p {
-      margin: 0 0 10px 0;
+    .ms-wagoll-wc { font-size: 6.8pt; font-weight: 700; color: #64748b; white-space: nowrap; }
+    .ms-wagoll-prose {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 8.3pt;
+      line-height: 1.44;
+      color: #1e293b;
     }
-
-   .model-answer p:last-child {
-      margin-bottom: 0;
+    .ms-wagoll-prose p { margin: 0 0 6px 0; }
+    .ms-wagoll-prose p:last-child { margin-bottom: 0; }
+    .ms-option-block {
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px dashed #94a3b8;
+      break-inside: avoid;
+      page-break-inside: avoid;
     }
-
-   .print-button {
-      position: fixed;
-      bottom: 20px;
-      right: 20px;
-      padding: 15px 30px;
-      background-color: #2563eb;
-      color: white;
-      font-size: 16px;
-      font-weight: bold;
-      border: none;
-      border-radius: 8px;
-      cursor: pointer;
-      box-shadow: 0 4px 6px rgba(0,0,0,0.2);
-      z-index: 1000;
+    .ms-option-block:first-of-type { margin-top: 6px; }
+    .ms-option-head {
+      font-size: 8.1pt;
+      color: #0f284e;
+      margin: 0 0 5px 0;
+      line-height: 1.32;
     }
- 
-   .ms-level-grid { width: 100%; border-collapse: collapse; margin: 10px 0 12px 0; font-family: Arial, Helvetica, sans-serif; font-size: 8.1pt; line-height: 1.32; color: #0f172a; page-break-inside: avoid; break-inside: avoid; }
-   .ms-level-grid caption { caption-side: top; text-align: left; font-weight: 800; font-size: 7.8pt; text-transform: uppercase; letter-spacing: 0.45px; color: #1e3a8a; margin-bottom: 4px; }
-   .ms-level-grid th { background: #0f172a; color: #ffffff; padding: 5px 8px; text-align: left; border: 1px solid #0f172a; font-weight: 700; font-size: 7.9pt; }
-   .ms-level-grid td { border: 1px solid #cbd5e1; padding: 5px 8px; vertical-align: top; background: #ffffff; }
-   .ms-level-grid tr:nth-child(even) td { background: #f8fafc; }
-   .ms-level-grid td.lvl { width: 14%; font-weight: 800; white-space: nowrap; color: #0f172a; }
-   .ms-level-grid td.mks { width: 10%; font-weight: 700; text-align: center; white-space: nowrap; color: #1e3a8a; }
- </style>
+    .ms-footer {
+      border-top: 1px solid #cbd5e1;
+      padding-top: 6px;
+      margin-top: 10px;
+      font-size: 6.9pt;
+      color: #475569;
+      text-align: center;
+      line-height: 1.35;
+    }
+    @media print {
+      body { padding: 0; max-width: none; background: #ffffff; }
+      .no-print { display: none !important; }
+      .ms-sheet { border: none; border-radius: 0; padding: 0; }
+      .ms-section-break { page-break-before: auto; break-before: auto; }
+    }
+  </style>
 </head>
-<body>
- <button class="print-button no-print" onclick="window.print()">Print to PDF</button>
+<body data-department-name="The History Department">
+  <div class="no-print">
+    <a href="/?unit=weimar_nazi_germany&amp;view=mock-exams">&larr; Back to Mock Exams Hub</a>
+    <button type="button" onclick="window.print()">Print / Save A4 PDF</button>
+  </div>
 
- <div class="page">
-    <div class="edexcel-title">The History Revision Hub &bull; GCSE (9&ndash;1) Practice</div>
-    <div class="subject-title">History &mdash; Teacher Mark Scheme</div>
-    <div class="booklet-title">Paper 3: Modern depth study (1HI0/31)</div>
-    <div class="booklet-title" style="font-size: 16px; margin-top: 10px;">Option 31: Weimar and Nazi Germany, 1918&ndash;39</div>
-    <h2 style="color: #b91c1c; text-align: center; margin-top: 40px;">Hub Summative Mock Paper 2 &mdash; Teacher Mark Scheme &amp; Grade 9 Exemplars</h2>
-    <div class="footer">
-      <div>The History Revision Hub &bull; Independent Practice Mark Scheme (Not endorsed by Pearson Education Ltd)</div>
-      <div class="turn-over">Turn over &#9654;</div>
-    </div>
- </div>
-
- <div class="page">
-    <div class="page-inner">
-      <div class="inner-header">SECTION A<br><br>Answer ALL questions in this section.</div>
-      <div class="question-block" style="margin-top: 30px;">
-        <div class="question-text">
-          <div class="question-num">1</div>
-          <div style="width: 100%;">
-            Give two things you can infer from Source A about cultural changes in the Weimar Republic.
-            <span style="float: right; font-weight: 400; color: #444;">(4)</span>
-          </div>
-        </div>
-                <table class="ms-level-grid"><caption>Edexcel 1HI0 P3 &bull; Q1 Marking Grid &mdash; Source A Inference (AO3 &bull; 4 Marks)</caption><thead><tr><th>Award</th><th>Marks</th><th>Descriptor</th></tr></thead><tbody><tr><td class="lvl">Inference 1</td><td class="mks">1 + 1</td><td>1 mark for a valid deduction from Source A in own words + 1 mark for a matching quote or detail from Source A.</td></tr><tr><td class="lvl">Inference 2</td><td class="mks">1 + 1</td><td>1 mark for a second distinct deduction from Source A in own words + 1 mark for a matching quote or detail from Source A.</td></tr></tbody></table>
-        <div class="model-answer">
-          <p><strong>(i) What I can infer:</strong> I can infer that Weimar cultural changes provoked fierce resentment among conservative Germans, who viewed modernism as moral decay.<br>
-          <em>Details in the source that tell me this:</em> The author condemns paintings by Dix and Grosz as &ldquo;disgusting, distorted&rdquo; and calls the period &ldquo;an age of moral decline and the death of German culture&rdquo;.</p>
-          <p><strong>(ii) What I can infer:</strong> I can infer that the democratic Weimar Constitution legally protected artistic experimentation against censorship.<br>
-          <em>Details in the source that tell me this:</em> When the author objected, colleagues reminded him &ldquo;that this is &lsquo;freedom of expression&rsquo; guaranteed by our new constitution&rdquo;.</p>
-        </div>
+  <div class="ms-sheet">
+    <header class="ms-header">
+      <div>
+        <div class="ms-kicker"><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Pearson Edexcel GCSE (9–1) History (1HI0)</div>
+        <h1>Mock Paper 2: Weimar Culture &amp; Religious Opposition (1918–39) — Teacher Mark Scheme</h1>
+        <div class="ms-sub">Weimar and Nazi Germany, 1918–39 &bull; Boundary: 1918–39</div>
       </div>
-      <div class="footer">
-        <div>The History Revision Hub &bull; Option 31 Mock Paper 2</div>
-        <div class="turn-over">Turn over &#9654;</div>
+      <div class="ms-code-box">
+        <div class="ms-code-val">1HI0/31</div>
+        <div class="ms-code-meta">52 Marks (48 Content + 4 SPaG)</div>
+        <div class="ms-code-meta">1 hour 30 minutes</div>
       </div>
-    </div>
- </div>
+    </header>
 
- <div class="page">
-    <div class="page-inner">
-      <div class="question-block" style="margin-top: 20px;">
-        <div class="question-text">
-          <div class="question-num">2</div>
-          <div style="width: 100%;">
-            Explain why there was a &ldquo;Golden Age&rdquo; of cultural development in Weimar Germany in the years 1924&ndash;29.
-            <span style="float: right; font-weight: 400; color: #444;">(12)</span>
-          </div>
+    <div class="ms-overview">
+      <strong>Examiner Marking Principles:</strong> Apply positive best-fit marking across Section A (16 marks) and Section B (36 marks, including 4 SPaG on Question 3d). Zero own knowledge is credited on Question 1; Question 3(b) assesses interpretations only; Question 3(d) requires both interpretations plus comment on how views are conveyed.
+    </div>
+
+    <section class="ms-section">
+    <div class="ms-section-bar">Section A: Modern Depth Study — Weimar and Nazi Germany, 1918–39 (16 Marks)</div>
+    <div class="ms-sources-panel">
+      <div class="ms-panel-kicker">Sources &amp; Interpretations Reference</div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Source A <span class="ms-src-prov">&mdash; Letter written by a traditionalist schoolmaster, Bernhard Rust, living in Hanover, October 1927.</span></div>
+          
+          <div class="ms-src-text">“This city, once so quiet, is now infested with modernism. The women cut their hair like boys, wear painted faces, and smoke openly in the cafés. At the local gallery, the beautiful landscapes have been replaced by disgusting, distorted paintings by Dix and Grosz, which highlight only the dirt and depravity of our nation. The local theater is presenting plays that mock our traditional German values. When I speak out, my colleagues tell me that this is ‘freedom of expression’ guaranteed by our new constitution. If this is the ‘Golden Age’ that Stresemann speaks of, it is an age of moral decline and the death of German culture.”</div>
         </div>
-        <div class="bullet-point-box">
-          <em>You <strong>may</strong> use the following in your answer:</em>
+    </div>
+    <article class="ms-question ms-keep-together" data-q-id="1" data-rubric-key="edexcel_1hi0.p3_q1_inference_4m">
+      <div class="q-header">
+        <h2>Question 1 — Source A Inference</h2>
+        <span class="marks-badge">4 Marks &bull; AO3: 4 marks (2 × 2m, 0 SPaG)</span>
+      </div>
+      <div class="q-stem">Give two things you can infer from Source A about cultural changes in the Weimar Republic.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Source A Inference Marking Grid">
+        <thead><tr><th style="width:14%;">Element</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">No credit</td><td class="ms-mks">0</td><td>Copies or paraphrases the source without making an inference, or relies on outside knowledge.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Inference</td><td class="ms-mks">1 per</td><td>Valid deduction in the candidate's own words going beyond what is literally stated (up to 2 marks).</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Support</td><td class="ms-mks">1 per</td><td>Relevant short quotation or concrete detail from Source A supporting that inference (up to 2 marks).</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Award 1m for a valid inference in the pupil's own words + 1m for a supporting detail/quote from Source A (twice). Zero credit for own knowledge or provenance.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
           <ul>
-            <li>Expressionism</li>
-            <li>The Bauhaus school</li>
+            <li>Valid inference: bold modern culture angered traditional conservatives who saw it as moral decay.</li>
+            <li>Support: author calls Dix and Grosz paintings “disgusting, distorted” and warns of “the death of German culture.”</li>
+            <li>Valid inference: the Weimar Constitution legally protected new forms of artistic freedom against censorship.</li>
+            <li>Support: colleagues tell the author “this is ‘freedom of expression’ guaranteed by our new constitution.”</li>
+            <li>Zero credit for outside knowledge about Bauhaus, Metropolis, or Nazi book burnings.</li>
           </ul>
-          <em style="display:block; margin-top:10px;">You <strong>must</strong> also use information of your own.</em>
         </div>
-                <table class="ms-level-grid"><caption>Edexcel 1HI0 P3 &bull; Q2 Level Descriptor Grid &mdash; Explain Why (AO1/AO2 &bull; 12 Marks)</caption><thead><tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr></thead><tbody><tr><td class="lvl">Level 1</td><td class="mks">1&ndash;3</td><td>Simple or generalised comment on causation; limited knowledge without clear links to the outcome.</td></tr><tr><td class="lvl">Level 2</td><td class="mks">4&ndash;6</td><td>Describes relevant reasons with accurate detail, but causal explanation remains implicit or narrative.</td></tr><tr><td class="lvl">Level 3</td><td class="mks">7&ndash;9</td><td>Explains causes clearly with accurate and relevant knowledge. <em>Note (2024+): Responses addressing only two aspects of content are capped at 8/12.</em></td></tr><tr><td class="lvl">Level 4</td><td class="mks">10&ndash;12</td><td>Analytical explanation with a consistent line of reasoning across at least three discrete aspects, backed by precise, wide-ranging knowledge.</td></tr></tbody></table>
-        <div class="model-answer">
-          <p>First, the abolition of imperial censorship under the democratic Weimar Constitution unlocked unprecedented creative freedom. Whereas the Kaiser&rsquo;s regime had policed theatre and publishing to enforce patriotic conformity, the new constitution guaranteed freedom of speech and artistic expression. Freed from state censorship, playwrights such as Bertolt Brecht and Erwin Piscator staged bold political satire, turning Berlin&rsquo;s cabarets, galleries, and stages into Europe&rsquo;s leading experimental hub.</p>
-          <p>Second, radical movements in Expressionism, New Objectivity, and modernist architecture transformed how Germans depicted modern society. Rejecting romanticised pre-war painting, artists Otto Dix and George Grosz exposed crippled war veterans, urban poverty, and middle-class hypocrisy with unflinching realism. Equally influential was the Bauhaus design school, founded by Walter Gropius in Weimar in 1919 before relocating to Dessau in 1925, which replaced ornate imperial decoration with functional steel, glass, and concrete geometry.</p>
-          <p>Finally, post-1924 economic recovery under Gustav Stresemann and the Dawes Plan provided both the public funding and urban audiences needed for cultural innovation. Stabilised currency under the <em>Reichsmark</em> and 800 million gold marks in American loans enabled municipal councils and Prussia&rsquo;s democratic authorities to subsidise public theatres, opera houses, art galleries, and modernist housing estates. Meanwhile, rising real wages and shorter working hours gave city dwellers disposable income for cabaret, radio, and mass cinema, fuelling UFA studios and Fritz Lang&rsquo;s pioneering 1927 science-fiction film <em>Metropolis</em>.</p>
-        </div>
-      </div>
-      <div class="footer">
-        <div>The History Revision Hub &bull; Option 31 Mock Paper 2</div>
-        <div class="turn-over">Turn over &#9654;</div>
-      </div>
-    </div>
- </div>
-
- <div class="page">
-    <div class="page-inner">
-      <div class="question-block" style="margin-top: 20px;">
-        <div class="question-text">
-          <div class="question-num">3</div>
-          <div style="width: 100%;">
-            Explain why the Nazi Party was reorganised in the years 1924&ndash;28 (Additional Revision Question).
-            <span style="float: right; font-weight: 400; color: #444;">(12)</span>
+        <div class="ms-wagoll" data-stem-key="edexcel_inference_4" data-marks="4" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 4/4 Marks</span>
+            <span class="ms-wagoll-wc">74 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Inference 1: Cultural changes angered traditionalists who saw modern art and fashions as moral decline. Details in the source: The author condemns works by Dix and Grosz as “disgusting, distorted paintings” and calls it “an age of moral decline.”</p>
+            <p>Inference 2: New artistic freedom was protected by Weimar law despite criticism. Details in the source: His colleagues remind him that modern plays and art are “guaranteed by our new constitution” under freedom of expression.</p>
           </div>
         </div>
-        <div class="bullet-point-box">
-          <em>You <strong>may</strong> use the following in your answer:</em>
+    </article>
+
+    <article class="ms-question" data-q-id="2" data-rubric-key="edexcel_1hi0.p3_q2_explain_12m">
+      <div class="q-header">
+        <h2>Question 2 — Causation (“Explain why...”)</h2>
+        <span class="marks-badge">12 Marks &bull; AO1: 6 marks • AO2: 6 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Explain why there was a &quot;Golden Age&quot; of cultural development in Weimar Germany in the years 1924–29.</div>
+      <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> Expressionism &bull; The Bauhaus school <em>(plus information of your own)</em></div>
+      
+      <table class="ms-rubric-table" aria-label="Explain Why (Modern Depth Study) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–3</td><td>Simple or generalised comment on causation; limited, unspecific historical knowledge.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">4–6</td><td>Identifies and describes relevant reasons using accurate detail, but analytical links remain implicit.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">7–9</td><td>Explains causes clearly using accurate, relevant knowledge. Note: fewer than three aspects of content caps responses at 8/12.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">10–12</td><td>Analytical explanation with a consistent line of reasoning across at least three distinct aspects, supported by precise, wide-ranging knowledge.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Three-aspect ceiling: fewer than three distinct aspects caps responses at Level 3 (max 8/12). Note (Summer 2025+): live Paper 3 offers Q2(a) OR Q2(b) — candidates answer ONE.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
           <ul>
-            <li>Landsberg Prison / Mein Kampf</li>
-            <li>Gauleiters</li>
+            <li>Abolition of Kaiser’s strict censorship freed playwrights like Bertolt Brecht to stage political satire openly.</li>
+            <li>Expressionism and New Objectivity artists such as Otto Dix and George Grosz captured grim post-war reality.</li>
+            <li>Walter Gropius’s Bauhaus design school in Weimar and Dessau pioneered functional glass, steel, and concrete.</li>
+            <li>Third aspect: Stresemann’s Rentenmark, Dawes Plan US loans, and rising wages funded museums and cinema.</li>
+            <li>State and municipal grants backed UFA studios and Fritz Lang’s 1927 science-fiction film Metropolis.</li>
           </ul>
-          <em style="display:block; margin-top:10px;">You <strong>must</strong> also use information of your own.</em>
         </div>
-                <table class="ms-level-grid"><caption>Edexcel 1HI0 P3 &bull; Q2 Level Descriptor Grid &mdash; Explain Why (AO1/AO2 &bull; 12 Marks)</caption><thead><tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr></thead><tbody><tr><td class="lvl">Level 1</td><td class="mks">1&ndash;3</td><td>Simple or generalised comment on causation; limited knowledge without clear links to the outcome.</td></tr><tr><td class="lvl">Level 2</td><td class="mks">4&ndash;6</td><td>Describes relevant reasons with accurate detail, but causal explanation remains implicit or narrative.</td></tr><tr><td class="lvl">Level 3</td><td class="mks">7&ndash;9</td><td>Explains causes clearly with accurate and relevant knowledge. <em>Note (2024+): Responses addressing only two aspects of content are capped at 8/12.</em></td></tr><tr><td class="lvl">Level 4</td><td class="mks">10&ndash;12</td><td>Analytical explanation with a consistent line of reasoning across at least three discrete aspects, backed by precise, wide-ranging knowledge.</td></tr></tbody></table>
-        <div class="model-answer">
-          <p>First, the failure of the November 1923 Munich Putsch convinced Hitler that the Nazi Party had to abandon armed revolt in favour of winning power legally. While serving nine months in Landsberg Prison and dictating <em>Mein Kampf</em>, Hitler recognised that the NSDAP could never overthrow the Weimar state while the <em>Reichswehr</em> and police backed the government. Competing in national Reichstag elections after the party ban was lifted in February 1925 required turning a Bavarian paramilitary group into a disciplined electoral machine.</p>
-          <p>Second, campaigning nationwide demanded a centralised party bureaucracy capable of reaching voters across every region. Operating from Munich&rsquo;s Brown House headquarters with Philipp Bouhler as secretary and Franz Xaver Schwarz as treasurer, Hitler divided Germany into 35 regional <em>Gaue</em> matching Reichstag electoral districts, each run by a loyal <em>Gauleiter</em>. Simultaneously, he founded the Hitler Youth, Nazi Women&rsquo;s League, and in 1925 the black-shirted SS, or <em>Schutzstaffel</em>, as an obedient personal guard counterbalancing the unruly SA.</p>
-          <p>Finally, Hitler reorganised the party to crush ideological divisions between northern and southern branches that threatened to split the movement. Northern leaders under Gregor Strasser emphasised anti-capitalist, socialist points of the 25-Point Programme, whereas Hitler prioritised nationalism and antisemitism to court business donors. Summoning the February 1926 Bamberg Conference, Hitler defeated Strasser&rsquo;s socialist wing, won over Joseph Goebbels as Berlin <em>Gauleiter</em>, and enforced absolute obedience under the <em>F&uuml;hrerprinzip</em>.</p>
+        <div class="ms-wagoll" data-stem-key="edexcel_12m_explain" data-marks="12" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 12/12 Marks</span>
+            <span class="ms-wagoll-wc">266 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One reason for the Weimar cultural boom between 1924 and 1929 was the freedom unlocked by ending imperial censorship and encouraging Expressionism. Unlike the Kaiser’s police, the Weimar Constitution guaranteed freedom of speech and artistic expression. Artists seized that freedom to paint harsh, honest scenes of modern Germany rather than patriotic myths. Expressionist and New Objectivity painters such as Otto Dix and George Grosz showed injured war veterans, poverty, and greedy elites in sharp, unflinching style, while playwrights like Bertolt Brecht satirised society on Berlin stages. Therefore, constitutional freedom and Expressionism directly powered bold cultural innovation.</p>
+            <p>A second reason was the pioneering influence of the Bauhaus school in design and architecture. Founded by Walter Gropius in Weimar in 1919 before moving to Dessau in 1925, the Bauhaus rejected ornate imperial palaces in favour of clean, practical lines using glass, steel, and concrete. Its teachers combined fine art with everyday craft, designing affordable chairs, lamps, and public housing estates suited to modern industrial cities. Consequently, Bauhaus ideas gave Germany worldwide influence across architecture and design during the late 1920s.</p>
+            <p>A third reason was economic recovery under Gustav Stresemann after 1924. Stabilising the currency with the Rentenmark and Reichsmark, backed by eight hundred million gold marks in American Dawes Plan loans, restored confidence and raised real wages in towns. City councils gained budgets to subsidise public galleries, opera houses, and theatres, while urban workers had spare cash and shorter hours for radio, cabaret, and mass cinema. That prosperity supported UFA film studios and landmark productions such as Fritz Lang’s 1927 science-fiction masterpiece Metropolis, sustaining Weimar’s cultural Golden Age.</p>
+          </div>
         </div>
-      </div>
-      <div class="footer">
-        <div>The History Revision Hub &bull; Option 31 Mock Paper 2</div>
-        <div class="turn-over">Turn over &#9654;</div>
-      </div>
+    </article>
+  </section>
+
+  <section class="ms-section ms-section-break">
+    <div class="ms-section-bar">Section B: Sources &amp; Interpretations — Religious Opposition, 1933–39 (36 Marks incl. 4 SPaG)</div>
+    <div class="ms-sources-panel">
+      <div class="ms-panel-kicker">Sources &amp; Interpretations Reference</div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Source B <span class="ms-src-prov">&mdash; Secret Gestapo report on religious attitudes in Upper Bavaria, July 1937.</span></div>
+          
+          <div class="ms-src-text">“We must report that the influence of the Catholic Church on the rural population remains unbroken. The Nazi spirit cannot penetrate these districts because the local population is entirely under the influence of the priests. These people prefer to believe what the priests say from the pulpit rather than the words of our best party speakers. When our officials attempted to remove crucifixes from the local schoolrooms, women gathered in protest, and we had to restore them to prevent civil unrest. The Concordat prevents us from making direct arrests of these priests during church services, which they exploit to spread subtle criticisms of the government’s youth policies.”</div>
+        </div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Source C <span class="ms-src-prov">&mdash; Sermon preached by Pastor Martin Niemöller in Berlin, June 1937.</span></div>
+          
+          <div class="ms-src-text">“We have no more desire than our fathers to stand in judgment over our rulers, but we must obey God rather than men. Our brother pastors are being arrested because they spoke the truth. The government’s Reich Church seeks to replace the Cross of Christ with the Swastika, and to force our children into youth organisations that teach them to worship a man. We are told that if we remain silent, the Church will have peace. But I say to you, a silent Church is a dead Church. We must speak out, even if it leads us to the concentration camps.”</div>
+        </div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Interpretation 1 <span class="ms-src-prov">&mdash; Dr. Elizabeth Wilmott, The Third Reich (1997).</span></div>
+          
+          <div class="ms-src-text">“The Christian Churches in Germany were largely successful in resisting the Nazi regime’s attempts to achieve total control over religious life. Despite intense pressure, both the Catholic and Protestant Churches prevented the total Nazification of their institutions. The Concordat of 1933 protected the Catholic Church’s independence, and when Hitler broke this agreement, the Pope’s encyclical Mit Brennender Sorge was successfully read in churches across the nation, showing the limits of Nazi power. In the Protestant Church, the Confessing Church led a brave struggle that prevented Ludwig Müller’s Reich Church from dominating German Protestants, proving that religious faith remained a powerful barrier to totalitarian control.”</div>
+        </div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Interpretation 2 <span class="ms-src-prov">&mdash; Professor Richard Bessel, Coercion and Consent (2004).</span></div>
+          
+          <div class="ms-src-text">“Christian opposition to the Nazi regime was extremely limited, defensive, and ultimately failed to challenge the wider atrocities of the state. The vast majority of church leaders conformed to the regime because they shared Hitler’s hatred of communism and feared the destruction of their institutions. When pastors like Niemöller spoke out, their protests were strictly limited to defending church independence and religious education; they did not protest against the police state, the banning of political parties, or the persecution of the Jews. The state successfully neutralized the churches through selective terror, arresting outspoken individuals while leaving the broader, compliant institutions intact.”</div>
+        </div>
     </div>
- </div>
-
- <div class="page">
-    <div class="page-inner">
-      <div class="inner-header">SECTION B<br><br>Enquiry: Religious opposition to the Nazi regime in the years 1933&ndash;39</div>
-      <div class="source-box">
-        <p style="margin: 0 0 10px 0;"><strong>Source B:</strong> From a secret Gestapo report on religious attitudes in Upper Bavaria, July 1937.<br>
-        &ldquo;We must report that the influence of the Catholic Church on the rural population remains unbroken. The Nazi spirit cannot penetrate these districts because the local population is entirely under the influence of the priests. These people prefer to believe what the priests say from the pulpit rather than the words of our best party speakers. When our officials attempted to remove crucifixes from the local schoolrooms, women gathered in protest, and we had to restore them to prevent civil unrest. The Concordat prevents us from making direct arrests of these priests during church services, which they exploit to spread subtle criticisms of the government&rsquo;s youth policies.&rdquo;</p>
-
-        <p style="margin: 0 0 10px 0;"><strong>Source C:</strong> From a sermon preached by Pastor Martin Niem&ouml;ller in Berlin, June 1937.<br>
-        &ldquo;We have no more desire than our fathers to stand in judgment over our rulers, but we must obey God rather than men. Our brother pastors are being arrested because they spoke the truth. The government&rsquo;s Reich Church seeks to replace the Cross of Christ with the Swastika, and to force our children into youth organisations that teach them to worship a man. We are told that if we remain silent, the Church will have peace. But I say to you, a silent Church is a dead Church. We must speak out, even if it leads us to the concentration camps.&rdquo;</p>
-
-        <p style="margin: 0 0 10px 0;"><strong>Interpretation 1:</strong> From <em>The Third Reich</em> by Dr Elizabeth Wilmott, published in 1997.<br>
-        &ldquo;The Christian Churches in Germany were largely successful in resisting the Nazi regime&rsquo;s attempts to achieve total control over religious life. Despite intense pressure, both the Catholic and Protestant Churches prevented the total Nazification of their institutions. The Concordat of 1933 protected the Catholic Church&rsquo;s independence, and when Hitler broke this agreement, the Pope&rsquo;s encyclical <em>Mit brennender Sorge</em> was successfully read in churches across the nation, showing the limits of Nazi power. In the Protestant Church, the Confessing Church led a brave struggle that prevented Ludwig M&uuml;ller&rsquo;s Reich Church from dominating German Protestants, proving that religious faith remained a powerful barrier to totalitarian control.&rdquo;</p>
-
-        <p style="margin: 0;"><strong>Interpretation 2:</strong> From <em>Coercion and Consent</em> by Professor Richard Bessel, published in 2004.<br>
-        &ldquo;Christian opposition to the Nazi regime was extremely limited, defensive, and ultimately failed to challenge the wider atrocities of the state. The vast majority of church leaders conformed to the regime because they shared Hitler&rsquo;s hatred of communism and feared the destruction of their institutions. When pastors like Niem&ouml;ller spoke out, their protests were strictly limited to defending church independence and religious education; they did not protest against the police state, the banning of political parties, or the persecution of the Jews. The state successfully neutralized the churches through selective terror, arresting outspoken individuals while leaving the broader, compliant institutions intact.&rdquo;</p>
+    <article class="ms-question" data-q-id="3a" data-rubric-key="edexcel_1hi0.p3_q3a_utility_8m">
+      <div class="q-header">
+        <h2>Question 3(a) — Source Utility (Sources B &amp; C)</h2>
+        <span class="marks-badge">8 Marks &bull; AO3: 8 marks (0 SPaG)</span>
       </div>
+      <div class="q-stem">How useful are Sources B and C for an enquiry into Religious opposition to the Nazi regime in the years 1933–39? Explain your answer, using Sources B and C and your knowledge of the historical context.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Source Utility (Sources B &amp; C) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple judgement on usefulness based on undeveloped content comments or generic provenance labels, with minimal contextual link.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–5</td><td>Judgement supported by valid comments on content and/or provenance plus accurate contextual knowledge; may be uneven across Sources B and C.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 3</td><td class="ms-mks">6–8</td><td>Developed judgement on usefulness for BOTH Sources B and C, integrating specific content, active provenance evaluation tied to the enquiry, and precise contextual knowledge.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Best-fit across Content, specific Provenance (Nature, Origin, or Purpose affecting value for the enquiry), and qualitative Own Knowledge. Do NOT compare the two sources or write an overall conclusion.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Source B content: rural Bavaria resists Nazi speakers; women force officials to restore schoolroom crucifixes.</li>
+            <li>Source B provenance: secret July 1937 Gestapo report candidly admits Nazi frustration rather than hiding dissent.</li>
+            <li>Source B context: Hitler broke the 1933 Concordat by closing Catholic schools and arresting harassing priests.</li>
+            <li>Source C content: Niemöller defies the Reich Church replacing the Cross with the Swastika, risking camp arrest.</li>
+            <li>Source C provenance/context: June 1937 Berlin sermon matches six thousand Confessing pastors and Niemöller’s arrest.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_utility_8" data-marks="8" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 8/8 Marks</span>
+            <span class="ms-wagoll-wc">212 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Source B is very useful for showing strong rural Catholic loyalty and everyday resistance in southern Germany. It reveals that Upper Bavarian villagers trusted priests above Nazi speakers and that women protested until officials restored crucifixes to local schoolrooms. Because it is a confidential Gestapo report from July 1937 rather than public propaganda, its honest admission that Nazi influence “cannot penetrate” strengthens its reliability. One rural district cannot speak for all Germany, yet own knowledge confirms Hitler repeatedly breached the July 1933 Concordat by shutting Catholic schools and youth groups, provoking widespread anger across Catholic communities.</p>
+            <p>Source C is equally useful for showing the courage and specific motives behind Protestant opposition. Preached in Berlin in June 1937, Pastor Martin Niemöller refuses to let Ludwig Müller’s Reich Church “replace the Cross of Christ with the Swastika” and warns congregations that “a silent Church is a dead Church.” Spoken publicly from the pulpit by a founder of the Confessing Church, its bold tone clearly reveals spiritual defiance against Nazi interference in Christian teaching and youth, though it speaks only for outspoken dissenters rather than compliant clergy. Own knowledge verifies the real danger: roughly six thousand pastors joined the Confessing Church, and Gestapo agents arrested Niemöller in July 1937, sending him to Sachsenhausen and Dachau.</p>
+          </div>
+        </div>
+    </article>
 
-      <table class="ms-level-grid"><caption>Edexcel 1HI0 P3 &bull; Q3a Level Descriptor Grid &mdash; Source Utility (AO3 &bull; 8 Marks)</caption><thead><tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr></thead><tbody><tr><td class="lvl">Level 1</td><td class="mks">1&ndash;2</td><td>Simple judgement on utility based on undeveloped comment on content or provenance, or paraphrasing with limited context.</td></tr><tr><td class="lvl">Level 2</td><td class="mks">3&ndash;5</td><td>Judgement on utility given using valid comments on source content and/or provenance, supported by accurate contextual knowledge.</td></tr><tr><td class="lvl">Level 3</td><td class="mks">6&ndash;8</td><td>Developed judgement on utility for BOTH Sources B and C, integrating specific content, reliable provenance evaluation and precise historical context.</td></tr></tbody></table>
-      <div class="model-answer">
-        <p><strong>3(a) Exemplar Answer (8 marks):</strong><br>
-        Source B is highly useful for evaluating the strength of Catholic loyalty and resistance in rural regions. Its content reveals that in Upper Bavaria &ldquo;the Nazi spirit cannot penetrate&rdquo; because villagers trusted local priests over party speakers, and women&rsquo;s protests forced Nazi officials to restore schoolroom crucifixes. Its provenance—a confidential Gestapo intelligence report from July 1937—greatly increases its utility, providing an unvarnished admission of Nazi frustration rather than public propaganda. Contextually, although Hitler signed the July 1933 Concordat with the Vatican, by 1937 the regime was closing Catholic schools and harassing Catholic Youth groups, making this clash highly representative of Catholic communities.</p>
-        <p>Source C is equally useful for examining the motives and courage of Protestant opposition. In his June 1937 Berlin sermon, Pastor Martin Niem&ouml;ller condemns the pro-Nazi Reich Church for attempting to &ldquo;replace the Cross of Christ with the Swastika&rdquo; and indoctrinate children into worshipping Hitler. Delivered openly from his Dahlem pulpit by the co-founder of the Confessing Church, the sermon demonstrates clerical willingness to risk imprisonment rather than accept theological Nazification. Contextually, roughly 6,000 Protestant pastors joined the Confessing Church, and Niem&ouml;ller himself was arrested by the Gestapo in July 1937 and sent to Sachsenhausen and Dachau concentration camps, confirming the danger he described.</p>
+    <article class="ms-question ms-keep-together" data-q-id="3b" data-rubric-key="edexcel_1hi0.p3_q3b_interp_diff_4m">
+      <div class="q-header">
+        <h2>Question 3(b) — Main Difference Between Interpretations</h2>
+        <span class="marks-badge">4 Marks &bull; AO4: 4 marks (0 SPaG)</span>
       </div>
+      <div class="q-stem">What is the main difference between the views? Explain your answer, using details and information from both interpretations.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Main Difference Between Interpretations Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Identifies a vague or surface difference (or quotes contrasting snippets without defining the overall difference of view).</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Clearly defines the main overarching difference of view or emphasis, supported with brief targeted details or quotes from BOTH interpretations.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Refer strictly to Interpretations 1 and 2 (not Sources B/C). Zero marks for provenance or own knowledge.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Core clash: successful resistance preserving independence versus narrow, defensive compliance failing to stop atrocities.</li>
+            <li>Interpretation 1 highlights the Concordat, Mit Brennender Sorge, and Confessing Church blocking total Nazification.</li>
+            <li>Interpretation 2 argues most leaders conformed out of anti-communism and stayed silent on wider state terror.</li>
+            <li>Zero credit for provenance commentary or own contextual knowledge on Q3(b).</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_interp_diff_4" data-marks="4" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 4/4 Marks</span>
+            <span class="ms-wagoll-wc">77 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>The main difference is whether Germany’s Christian churches effectively resisted Nazi control or largely conformed and failed to oppose the dictatorship. Interpretation 1 argues both churches remained “a powerful barrier to totalitarian control,” pointing to the Pope’s encyclical Mit Brennender Sorge and the Confessing Church stopping Ludwig Müller’s Reich Church. By contrast, Interpretation 2 contends opposition was “extremely limited, defensive,” noting leaders shared Hitler’s anti-communism and never protested against the police state, banned parties, or Jewish persecution.</p>
+          </div>
+        </div>
+    </article>
 
-      <table class="ms-level-grid"><caption>Edexcel 1HI0 P3 &bull; Q3b Level Descriptor Grid &mdash; How Interpretations Differ (AO4 &bull; 4 Marks)</caption><thead><tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr></thead><tbody><tr><td class="lvl">Level 1</td><td class="mks">1&ndash;2</td><td>Simple or generalised statement of difference, or quotes surface details without defining the overall difference of view.</td></tr><tr><td class="lvl">Level 2</td><td class="mks">3&ndash;4</td><td>Clearly identifies the main difference of view or emphasis between Interpretations 1 and 2, supported by brief details from BOTH.</td></tr></tbody></table>
-      <div class="model-answer">
-        <p><strong>3(b) Exemplar Answer (4 marks):</strong><br>
-        The main difference is that Interpretation 1 argues the Christian Churches largely succeeded in resisting total Nazi control, preserving their doctrinal and institutional independence through the Confessing Church and the Pope&rsquo;s encyclical <em>Mit brennender Sorge</em>. In contrast, Interpretation 2 argues Christian opposition was narrow, defensive, and ineffective, claiming most clergy conformed out of anti-communism and defended only church autonomy rather than opposing wider political terror or antisemitism.</p>
+    <article class="ms-question ms-keep-together" data-q-id="3c" data-rubric-key="edexcel_1hi0.p3_q3c_interp_why_4m">
+      <div class="q-header">
+        <h2>Question 3(c) — Why Interpretations Differ</h2>
+        <span class="marks-badge">4 Marks &bull; AO4: 4 marks (0 SPaG)</span>
       </div>
+      <div class="q-stem">Suggest one reason why Interpretations 1 and 2 give different views about Religious opposition to the Nazi regime in the years 1933–39. You may use Sources B and C to help explain your answer.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Why Interpretations Differ Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple matching assertion (such as &quot;Interp 1 used Source B&quot;), repeats Q3(b), or guesses generic author bias/date.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Explains why historians reached different views by explicitly linking specific details from Sources B and C (or differing focus) to the arguments in BOTH interpretations.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Best route for 4/4: link concrete details from Sources B and C directly to the contrasting claims in Interpretations 1 and 2. Generic author bias/nationality claims are capped at Level 1.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Historians judge religious opposition differently by weighting separate evidence visible in Sources B and C.</li>
+            <li>Interpretation 1 aligns with Source B’s local Catholics defending crucifixes and resisting Nazi youth propaganda.</li>
+            <li>Interpretation 2 aligns with Source C’s statement that pastors had no wish “to stand in judgment over our rulers.”</li>
+            <li>Avoid generic claims about author bias, nationality, or publication date, which cap at Level 1.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_interp_why_4" data-marks="4" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 4/4 Marks</span>
+            <span class="ms-wagoll-wc">80 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One reason Interpretations 1 and 2 differ is that each historian measures resistance using different evidence from Sources B and C. Interpretation 1 emphasises church survival and local defiance, matching Source B where Bavarian Catholics forced Nazi officials to restore schoolroom crucifixes and ignored Party speakers. Interpretation 2 instead tests whether clergy challenged the wider dictatorship, matching Source C where Niemöller explicitly declares pastors have no wish “to stand in judgment over our rulers” outside defending church faith and youth.</p>
+          </div>
+        </div>
+    </article>
 
-      <table class="ms-level-grid"><caption>Edexcel 1HI0 P3 &bull; Q3c Level Descriptor Grid &mdash; Why Interpretations Differ (AO4 &bull; 4 Marks)</caption><thead><tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr></thead><tbody><tr><td class="lvl">Level 1</td><td class="mks">1&ndash;2</td><td>States that historians used different sources or gives a generic comment on author bias/date without linking specific details.</td></tr><tr><td class="lvl">Level 2</td><td class="mks">3&ndash;4</td><td>Clearly explains why historians reached different views by pairing specific details from Sources B and C with matching claims in Interpretations 1 and 2.</td></tr></tbody></table>
-      <div class="model-answer">
-        <p><strong>3(c) Exemplar Answer (4 marks):</strong><br>
-        The interpretations differ because the historians focus on different criteria of resistance and weigh contrasting evidence. Interpretation 1 emphasises institutional survival, supported by evidence like Source B showing rural Catholics forcing officials to restore crucifixes and resisting Nazi speakers. Conversely, Interpretation 2 judges opposition by whether churches challenged the wider dictatorship, supported by Source C where Niem&ouml;ller explicitly states pastors had no desire &ldquo;to stand in judgment over our rulers&rdquo; beyond defending church doctrine and Christian youth.</p>
+    <article class="ms-question" data-q-id="3d" data-rubric-key="edexcel_1hi0.p3_q3d_interp_verdict_16m_spag">
+      <div class="q-header">
+        <h2>Question 3(d) — Evaluative Judgement (Interpretation 2)</h2>
+        <span class="marks-badge">16 Marks + 4 SPaG &bull; AO4: 16 marks • +4 SPaG</span>
       </div>
+      <div class="q-stem">How far do you agree with Interpretation 2 about Religious opposition to the Nazi regime in the years 1933–39? Explain your answer, using both interpretations and your knowledge of the historical context.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Evaluate Interpretations (+4 SPaG) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–4</td><td>Simple agreement or disagreement with little supporting detail or surface paraphrase only.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">5–8</td><td>Evaluates mainly one interpretation or uses limited contextual knowledge to support assertions.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">9–12</td><td>Evaluates BOTH interpretations using accurate contextual knowledge and reaches a reasoned judgement, though comment on how views are conveyed may be thin or missing.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">13–16</td><td>Sustained, criteria-led judgement weighing BOTH interpretations with rich own knowledge and explicit explanation of HOW each historian conveys their view (tone, language, or emphasis).</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Level 4 requires evaluating BOTH interpretations with precise own knowledge AND indicating HOW each author conveys their view (tone, language, emphasis, or selection of details). Do NOT critique Sources B &amp; C provenance.</div>
+      <table class="ms-spag-table" aria-label="SPaG Performance Grid (0–4 Marks)">
+        <thead><tr><th style="width:12%;text-align:center;">SPaG</th><th>SPaG Performance Grid (0–4 Marks)</th></tr></thead>
+        <tbody>
+          <tr style="background:#ffffff;"><td class="ms-mks" style="width:12%;">0</td><td>No rewardable material, or response does not meet the threshold criteria for SPaG.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-mks" style="width:12%;">1</td><td>Threshold performance: spelling and punctuation are reasonably accurate and meaning is generally clear, though specialist terms are limited.</td></tr>
+          <tr style="background:#ffffff;"><td class="ms-mks" style="width:12%;">2–3</td><td>Intermediate performance: spelling and punctuation show considerable accuracy, meaning is consistently clear, and a sound range of historical terms is used.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-mks" style="width:12%;">4</td><td>High performance: spelling and punctuation are consistently accurate with effective control of grammar, using a wide range of specialist historical terms naturally.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Richard Bessel conveys limited impact through crisp words: “extremely limited, defensive” and “selective terror”.</li>
+            <li>Evidence for Interp 2: shared anti-communism, 1933 Concordat dissolving Centre Party, silence on 1935 Nuremberg Laws.</li>
+            <li>Elizabeth Wilmott conveys spiritual strength via phrasing: “brave struggle” and “powerful barrier to totalitarian control”.</li>
+            <li>Evidence for Interp 1: Pastors’ Emergency League, six thousand Confessing pastors, Pope’s 1937 Mit Brennender Sorge.</li>
+            <li>Gestapo arrested over eight hundred Confessing pastors and harassed hundreds of Catholic priests before 1939.</li>
+            <li>Balanced verdict: churches blocked full Nazification of worship, yet largely complied politically with Hitler’s state.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_interp_verdict_16" data-marks="16" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 16/16 (+4 SPaG) Marks</span>
+            <span class="ms-wagoll-wc">350 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>I largely agree with Interpretation 2 that Christian opposition between 1933 and 1939 remained narrow, defensive, and unable to challenge wider Nazi crimes, though Interpretation 1 rightly shows that churches blocked total Nazification of worship.</p>
+            <p>On the one hand, Interpretation 2 offers a convincing judgement supported by clear historical evidence. Professor Richard Bessel selects sharp, sceptical phrasing such as “extremely limited, defensive” and “selective terror” to expose the gap between protecting pulpits and opposing dictatorship. In 1933, many Catholic and Protestant leaders welcomed Hitler’s pledge to crush communism and defend morality. The Vatican signed the July 1933 Concordat, trading the Catholic Centre Party’s political voice for promised church freedom. Even in Source B, Bavarian women resisted removing crucifixes and Nazi youth interference rather than protesting banned trade unions or concentration camps. Similarly, official church hierarchies stayed publicly silent over the 1935 Nuremberg Laws and the November 1938 Kristallnacht pogrom, while over eight hundred Confessing pastors and hundreds of Catholic priests faced arrest, fines, or staged trials to deter bolder defiance.</p>
+            <p>On the other hand, Interpretation 1 shows why historians still credit the churches with meaningful spiritual resistance. Dr. Elizabeth Wilmott uses respectful, resolute terms such as “brave struggle” and “powerful barrier to totalitarian control” to highlight real limits on Gleichschaltung. When Reich Bishop Ludwig Müller pushed the Aryan Paragraph into Protestant churches, Martin Niemöller and Dietrich Bonhoeffer formed the Pastors’ Emergency League and the Confessing Church in 1934, winning around six thousand pastors away from the pro-Nazi Reich Church. Likewise, after Hitler broke the Concordat by closing Catholic schools and arresting clergy, Pope Pius XI smuggled his 1937 encyclical Mit Brennender Sorge into Germany, read openly from pulpits nationwide to condemn Nazi treaty breaches and racial worship.</p>
+            <p>Overall, judging opposition by whether it threatened Nazi political power or defended persecuted minorities, Interpretation 2 carries greater weight. Brave dissenters saved Christian worship from total takeover, and isolated figures like Bonhoeffer looked further ahead. Yet because both major churches acted mainly to protect their own institutions while accepting Hitler’s dictatorship outside the churchyard, they never mounted a serious political challenge before 1939.</p>
+          </div>
+        </div>
+    </article>
+  </section>
 
-      <table class="ms-level-grid"><caption>Edexcel 1HI0 P3 &bull; Q3d Level Descriptor Grid &mdash; Evaluate Interpretation (AO4 &bull; 16 + 4 SPaG Marks)</caption><thead><tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr></thead><tbody><tr><td class="lvl">Level 1</td><td class="mks">1&ndash;4</td><td>Simple or generalised answer agreeing/disagreeing with limited knowledge and undeveloped reference to interpretations.</td></tr><tr><td class="lvl">Level 2</td><td class="mks">5&ndash;8</td><td>Explains agreement/disagreement using accurate knowledge or details from interpretations, with limited balance or criteria.</td></tr><tr><td class="lvl">Level 3</td><td class="mks">9&ndash;12</td><td>Explains both interpretations using precise contextual knowledge and reaches a reasoned judgement, though balance or criteria may be uneven.</td></tr><tr><td class="lvl">Level 4</td><td class="mks">13&ndash;16</td><td>Sustained, balanced evaluation of BOTH interpretations supported by precise, wide-ranging contextual knowledge and explicit criteria, leading to a justified overall judgement.</td></tr><tr><td class="lvl">SPaG</td><td class="mks">0&ndash;4</td><td><strong>0:</strong> Threshold not met. <strong>1:</strong> Reasonable accuracy, limited specialist terms. <strong>2&ndash;3:</strong> Considerable accuracy, sound range of historical terms. <strong>4:</strong> Consistent accuracy, wide range of specialist terms used effectively.</td></tr></tbody></table>
-      <div class="model-answer">
-        <p><strong>3(d) Exemplar Answer (16 + 4 SPaG marks):</strong><br>
-        Interpretation 2 presents a convincing argument that Christian opposition between 1933 and 1939 was narrow, defensive, and politically compliant toward the Nazi dictatorship. When Hitler became Chancellor in January 1933, many Protestant and Catholic leaders welcomed his promise to crush atheistic communism and restore traditional morality. That shared ground led the Vatican to sign the July 1933 Concordat, trading Catholic withdrawal from politics and the dissolution of the Centre Party for promised religious autonomy. Even where friction erupted, as in Source B, protests centred on defending local crucifixes and church schooling rather than challenging the abolition of trade unions or democracy.</p>
-        <p>Nevertheless, Interpretation 1 rightly highlights that both denominations blocked Hitler&rsquo;s goal of total ideological coordination known as <em>Gleichschaltung</em>. When Reich Bishop Ludwig M&uuml;ller tried to Nazify Protestantism and ban pastors of Jewish descent under the Aryan Paragraph, Martin Niem&ouml;ller and Dietrich Bonhoeffer formed the Pastors&rsquo; Emergency League and the Confessing Church in 1934, winning around 6,000 pastors away from the Reich Church. Likewise, after Nazis harassed priests and shut Catholic youth leagues, Pope Pius XI smuggled his 1937 encyclical <em>Mit brennender Sorge</em>, meaning &ldquo;With Burning Concern&rdquo;, into Germany to be read from pulpits nationwide, condemning Nazi treaty breaches and racial idolatry.</p>
-        <p>Yet Interpretation 2 remains stronger overall because selective Gestapo terror contained outspoken dissidents while institutional hierarchies stayed silent over Nazi racial crimes. Over 800 Confessing Church pastors were arrested and four hundred Catholic priests were imprisoned in Dachau&rsquo;s Priest Block, deterring wider defiance. Crucially, Niem&ouml;ller himself initially voted Nazi, and neither official church hierarchy publicly condemned the 1935 Nuremberg Laws or the November 1938 <em>Kristallnacht</em> synagogue burnings; radicals like Bonhoeffer who opposed the regime politically remained isolated exceptions.</p>
-        <p>In conclusion, while Interpretation 1 justly credits brave Christians with preventing total Nazification of church worship, I largely agree with Interpretation 2. Because church resistance remained strictly defensive of its own pulpits and silent toward the police state and Jewish persecution, it never threatened Hitler&rsquo;s rule.</p>
-      </div>
-
-      <div class="footer">
-        <div>The History Revision Hub &bull; Option 31 Mock Paper 2</div>
-        <div>End of Mark Scheme</div>
-      </div>
-    </div>
- </div>
+    <footer class="ms-footer">
+      HistoryStep • Independent Practice Resource (aligned to Pearson Edexcel GCSE History 1HI0) • Not affiliated with or endorsed by Pearson Education Ltd.
+    </footer>
+  </div>
 </body>
 </html>

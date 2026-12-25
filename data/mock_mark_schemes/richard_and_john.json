@@ -1,0 +1,497 @@
+{
+  "unit_id": "richard_and_john",
+  "board": "edexcel_1hi0",
+  "option_code": "1HI0/B2",
+  "unit_title": "The reigns of King Richard I and King John, 1189–1216",
+  "spec_boundary": "1189–1216",
+  "mocks": [
+    {
+      "id": "richard_and_john_mock_1",
+      "wave": "1b",
+      "title": "Hub Summative Mock Paper 1: Feudal Society, Jewish Communities, Third Crusade Stalemate & Magna Carta",
+      "paper_html": "public/units/richard_and_john/richard_and_john_mock_1_paper.html",
+      "ms_html": "public/units/richard_and_john/richard_and_john_mock_1_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/richard_and_john/richard_and_john_mock_1_markscheme.pdf",
+      "total_marks": 32,
+      "spag_marks": 0,
+      "time_label": "55 minutes",
+      "marking_overview": "Apply positive best-fit marking strictly within the 1189–1216 boundary. Zero SPaG marks on Paper 2 Booklet B2. Mark Q1(a) and Q1(b) independently (2m each). Candidates answer EITHER Question 3 OR Question 4 (16m); full mark schemes for both essays are provided.",
+      "sections": [
+        {
+          "heading": "Paper 2 British Depth Study: The reigns of King Richard I and King John, 1189–1216 (32 Marks)",
+          "questions": [
+            {
+              "q_id": "1a",
+              "q_label": "Question 1(a) — Key Feature",
+              "rubric_key": "edexcel_1hi0.p2b_q1_feature_2m",
+              "stem": "Describe one feature of feudal duties and forfeiture in England between 1189 and 1216.",
+              "indicative_content": [
+                "Barons swore homage and owed forty days of unpaid knight service to the Crown annually.",
+                "Tenants-in-chief also paid feudal incidents including reliefs, wardships, and marriage fines.",
+                "King John enforced forfeiture strictly, seizing land from barons who failed to pay or rebelled.",
+                "Resentment over arbitrary forfeitures and inflated reliefs pushed barons towards Magna Carta in 1215."
+              ],
+              "wagoll_paragraphs": [
+                "One feature was the Crown’s power to seize land through forfeiture. If barons refused royal knight service or rebelled, kings could confiscate their estates, leaving nobles deeply resentful under King John’s harsh enforcement."
+              ]
+            },
+            {
+              "q_id": "1b",
+              "q_label": "Question 1(b) — Key Feature",
+              "rubric_key": "edexcel_1hi0.p2b_q1_feature_2m",
+              "stem": "Describe one feature of medieval town life in England between 1189 and 1216.",
+              "indicative_content": [
+                "Towns purchased royal charters granting self-government, local courts, and freedom from sheriff interference.",
+                "Craft and merchant guilds regulated wages, apprenticeship standards, prices, and trade monopolies.",
+                "Runaway villeins who lived freely inside a chartered town for a year and a day earned liberty.",
+                "Wooden houses, open waste gutters, and crowded markets raised constant risks of fire and disease."
+              ],
+              "wagoll_paragraphs": [
+                "One feature was self-government bought through royal charters. Towns paid the king cash to run their own courts and markets free of sheriffs, while merchant guilds strictly controlled prices, quality, and local trade."
+              ]
+            },
+            {
+              "q_id": "2",
+              "q_label": "Question 2 — Explain Why",
+              "rubric_key": "edexcel_1hi0.p2b_q2_explain_12m",
+              "stem": "Explain why Jews in England suffered violence and royal exploitation between 1189 and 1216.",
+              "stimulus_bullets": [
+                "antisemitic hostility during the 1189–90 crusading atmosphere",
+                "King John’s financial demands, including the 1210 Bristol Tallage"
+              ],
+              "indicative_content": [
+                "Crusading preaching in 1189–90 whipped up anti-Jewish hatred targeting non-Christians at home.",
+                "Violence broke out at Richard’s September 1189 coronation and culminated in York’s 1190 massacre.",
+                "Richard Malebisse and indebted Yorkshire nobles burned loan records inside York Minster in 1190.",
+                "Christian Church law banned usury, pushing Jewish families into royal-regulated moneylending roles.",
+                "Hubert Walter’s 1194 Archae registries copied bonds so the Crown could collect debts directly.",
+                "King John arrested wealthy Jews in 1210 demanding the 66,000-mark Bristol Tallage using torture."
+              ],
+              "wagoll_paragraphs": [
+                "One reason Jews in England suffered violence between 1189 and 1216 was growing religious hostility during the 1189 to 1190 crusading atmosphere. Preachers calling Christians to liberate Jerusalem from Muslims stirred fierce anger against Jewish communities living in England. Troubles erupted outside Westminster Abbey during Richard I’s September 1189 coronation after Jewish leaders bringing gifts were turned away, before riots spread to Norwich, Stamford, and Lincoln. At York in March 1190, roughly 150 Jews died inside the royal castle tower rather than accept forced baptism. Therefore, crusading prejudice sparked deadly attacks on Jewish families.",
+                "A second reason was King John’s ruthless financial exploitation, peaking with the 1210 Bristol Tallage. Under the Charter of the Jews, Jewish residents counted as royal property barred from owning farmland yet heavily used to fund loans because Church law forbade Christians from charging interest. Desperate for money during his quarrel with the Pope, John arrested wealthy Jews nationwide in 1210 and demanded the crushing 66,000-mark Bristol Tallage. Financiers such as Isaac of Norwich faced imprisonment and torture until families surrendered cash. Consequently, royal protection turned into open extortion.",
+                "A third reason was deep local resentment caused by debt records and the Crown’s tax system. Many indebted knights and gentry resented paying loans back and exploited crusading riots to destroy written debts, as Richard Malebisse did inside York Minster in 1190. In response, Justiciar Hubert Walter created locked Archae registries in 1194 storing copies of every Jewish bond so royal officials never lost tax income. Because sheriffs seized estates on defaulted loans, angry borrowers blamed Jewish lenders directly for royal collections. As a result, hatred, royal greed, and debt anger combined to harm Jews badly."
+              ]
+            },
+            {
+              "q_id": "3",
+              "q_label": "Question 3 (EITHER) — Evaluative Essay (0 SPaG)",
+              "rubric_key": "edexcel_1hi0.p2b_q34_agree_16m",
+              "stem": "‘The main reason King Richard I failed to recapture Jerusalem during the Third Crusade was Saladin’s leadership.’ How far do you agree? Explain your answer.",
+              "stimulus_bullets": [
+                "Saladin’s scorched-earth tactics and defence of Jerusalem",
+                "arguments among Christian leaders and concern about holding the city"
+              ],
+              "indicative_content": [
+                "Saladin kept his field army intact after losing Acre and Arsuf in 1191.",
+                "Demolishing coastal bases like Ascalon and strengthening Jerusalem’s walls raised siege risks.",
+                "Scorched-earth tactics poisoned wells, stripped crops, and harassed convoys advancing from Jaffa.",
+                "Richard halted twice at Beit Nuba twelve miles from Jerusalem facing rain and failing supplies.",
+                "Philip II of France left after Acre in July 1191 and Leopold of Austria abandoned the campaign.",
+                "Templar and Hospitaller advisers warned an isolated garrison could not hold Jerusalem after departures."
+              ],
+              "wagoll_paragraphs": [
+                "I partly agree that Saladin’s leadership blocked King Richard I from capturing Jerusalem during the Third Crusade. Scorched-earth tactics around the city caused real supply crises, yet Christian leader quarrels and Richard’s sober judgement that Jerusalem could not be held afterwards were stronger reasons he turned back.",
+                "On the one hand, Sultan Saladin’s careful leadership created tough military obstacles throughout 1191 and 1192. Although he lost Acre in July 1191 and suffered defeat at Arsuf in September, Saladin preserved his main army instead of gambling everything on one battle. He demolished coastal fortresses such as Ascalon to deny Richard safe bases and strengthened Jerusalem’s walls. Before winter, Saladin’s horsemen poisoned wells, stripped grazing land, and raided slow supply wagons climbing inland from Jaffa. Twice stopping at Beit Nuba just twelve miles short of Jerusalem, Richard’s drenched army ran low on biscuits and pack horses.",
+                "On the other hand, bitter quarrels among Christian leaders weakened the crusade badly before supplies failed. Disagreements over Sicily and who should rule Jerusalem angered French King Philip II Augustus, who sailed home right after Acre fell in July 1191 with many soldiers and siege engineers. Duke Leopold V of Austria quit soon afterwards following an insult to his banner. The remaining French knights under the Duke of Burgundy still argued bitterly with Richard during spring 1192, spoiling coordinated attacks.",
+                "Above all, strategic realism convinced Richard that capturing Jerusalem would end in disaster. Experienced Knights Templar and Hospitaller advisers warned in June 1192 that once European pilgrims sailed home, an isolated inland Christian garrison would quickly be surrounded by Saladin’s Egyptian and Syrian armies just like in 1187. Meanwhile, news arrived that Prince John was plotting with Philip II back in England, urgently pulling Richard homewards.",
+                "Overall, judging by why Richard refused even to attempt a final siege, holding the city mattered more than Saladin’s defence alone. Saladin’s scorched earth made advancing punishingly hard, yet divided crusader leadership and the near-certainty of losing Jerusalem later led Richard to sign the coastal Treaty of Jaffa in September 1192."
+              ]
+            },
+            {
+              "q_id": "4",
+              "q_label": "Question 4 (OR) — Evaluative Essay (0 SPaG)",
+              "rubric_key": "edexcel_1hi0.p2b_q34_agree_16m",
+              "stem": "‘Disputes over the main provisions of Magna Carta were the main reason the First Barons’ War broke out in 1215.’ How far do you agree? Explain your answer.",
+              "stimulus_bullets": [
+                "the security committee of twenty-five barons under Clause 61",
+                "Pope Innocent III’s annulment and baronial distrust of King John"
+              ],
+              "indicative_content": [
+                "Clause 61 created a council of twenty-five barons allowed to seize royal castles over breaches.",
+                "John saw Clause 61 as a humiliating attack on royal authority and hired mercenaries quietly.",
+                "Since England was a papal fief from May 1213, Innocent III annulled Magna Carta on 24 August 1215.",
+                "Pope Innocent III excommunicated rebellious barons, giving John religious backing for war.",
+                "Northern rebels including Robert FitzWalter distrusted John and refused to hand back London.",
+                "Siege warfare at Rochester Castle in autumn 1215 turned mistrust into open civil conflict."
+              ],
+              "wagoll_paragraphs": [
+                "I partly agree that disputes over Magna Carta’s main terms helped trigger the First Barons’ War in 1215. Clause 61 angered King John deeply, yet Pope Innocent III’s annulment and years of bitter mutual distrust meant neither side ever truly treated Runnymede as a lasting peace.",
+                "On the one hand, Clause 61 proved completely unacceptable to an Angevin king. Because barons doubted John’s word after years of broken promises, the security clause created a committee of twenty-five elected barons, including militant leaders such as Robert FitzWalter. If John broke the charter and ignored warnings for forty days, those barons could lawfully seize royal castles and wage war against their king. To John, handing subjects power to discipline the Crown felt like humiliating captivity, prompting him to recruit foreign Flemish mercenaries silently even during summer 1215.",
+                "On the other hand, Pope Innocent III’s rapid intervention wrecked the charter regardless of single clauses. Since John had surrendered England as a papal fief at Dover in May 1213, Innocent viewed Magna Carta as an illegal revolt forced upon his royal vassal at sword point. On 24 August 1215 the Pope issued a letter declaring the charter null and void and later excommunicated rebel leaders, freeing John from his sworn oath and handing him strong moral justification to take back control by force.",
+                "Furthermore, deep baronial distrust built up across John’s reign prevented peaceful compromise after June 1215. Radical northern nobles remembered John’s cruelty toward Arthur of Brittany and Maud de Braose, so they refused to return occupied London or demobilise their Army of God. Once royalist defenders clashed with rebels seizing Rochester Castle in autumn 1215, John’s brutal siege using burning pig fat to collapse the keep destroyed any remaining hope of talks and drove rebels to invite French Prince Louis.",
+                "Overall, judging by how quickly both sides prepared armies after Runnymede, deep distrust and papal annulment mattered even more than Clause 61 alone. Magna Carta’s enforcement terms gave John his strongest complaint, yet mutual bad faith guaranteed civil war broke out by autumn 1215."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "richard_and_john_mock_2",
+      "wave": "1b",
+      "title": "Hub Summative Mock Paper 2: Richard’s Ransom, Loss of Normandy (1204), Papal Interdict & Baronial Revolt",
+      "paper_html": "public/units/richard_and_john/richard_and_john_mock_2_paper.html",
+      "ms_html": "public/units/richard_and_john/richard_and_john_mock_2_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/richard_and_john/richard_and_john_mock_2_markscheme.pdf",
+      "total_marks": 32,
+      "spag_marks": 0,
+      "time_label": "55 minutes",
+      "marking_overview": "Apply positive best-fit marking strictly within the 1189–1216 boundary. Zero SPaG marks on Paper 2 Booklet B2. Mark Q1(a) and Q1(b) independently (2m each). Full mark schemes for both Question 3 and Question 4 are included.",
+      "sections": [
+        {
+          "heading": "Paper 2 British Depth Study: The reigns of King Richard I and King John, 1189–1216 (32 Marks)",
+          "questions": [
+            {
+              "q_id": "1a",
+              "q_label": "Question 1(a) — Key Feature",
+              "rubric_key": "edexcel_1hi0.p2b_q1_feature_2m",
+              "stem": "Describe one feature of how England paid King Richard I’s 150,000-mark ransom.",
+              "indicative_content": [
+                "Royal officials levied a massive twenty-five per cent tax on movable goods and annual incomes.",
+                "Churches surrendered gold and silver plate, chalices, and crosses to boost royal coin totals.",
+                "Heavy scutage, carucage land charges, and feudal tallages squeezed barons, towns, and peasants alike.",
+                "Royal clerks collected silver across shires to ship instalments eastwards and free Richard in 1194."
+              ],
+              "wagoll_paragraphs": [
+                "One feature was a heavy tax of one quarter on movable property and incomes. Churches also melted down silver chalices and plate so royal clerks could gather silver instalments releasing Richard in February 1194."
+              ]
+            },
+            {
+              "q_id": "1b",
+              "q_label": "Question 1(b) — Key Feature",
+              "rubric_key": "edexcel_1hi0.p2b_q1_feature_2m",
+              "stem": "Describe one feature of the Battle of Arsuf (1191).",
+              "indicative_content": [
+                "Fought on 7 September 1191 as Richard marched his Crusader army southwards toward Jaffa.",
+                "Richard maintained tight defensive infantry ranks shielding knights beside the Mediterranean coast.",
+                "Saladin launched repeated horse-archer attacks attempting to provoke a reckless Crusader charge.",
+                "A timed heavy cavalry countercharge drove Saladin back and protected the army’s road to Jaffa."
+              ],
+              "wagoll_paragraphs": [
+                "One feature was Richard’s tight defensive march formation against Saladin’s horse archers. Infantry shielded knights along the coast on 7 September 1191 before a heavy cavalry charge scattered Saladin’s army near Arsuf."
+              ]
+            },
+            {
+              "q_id": "2",
+              "q_label": "Question 2 — Explain Why",
+              "rubric_key": "edexcel_1hi0.p2b_q2_explain_12m",
+              "stem": "Explain why King John eventually submitted and reconciled with Innocent III in 1213.",
+              "stimulus_bullets": [
+                "fear of a French crusade led by King Philip II",
+                "domestic baronial plots and the five-year Papal Interdict"
+              ],
+              "indicative_content": [
+                "After ignoring the 1208 Interdict and 1209 Excommunication, John faced papal deposition in 1212–13.",
+                "Philip II gathered ships and knights at Boulogne to launch a pope-backed French crusade.",
+                "John knew divided England risked defeat by France after already losing Normandy in 1204.",
+                "Locked churches and unburied dead during the Interdict drained public morale and noble loyalty.",
+                "In 1212 northern barons including FitzWalter and de Vesci plotted to murder or betray John.",
+                "Surrendering England to legate Pandulf as a papal fief for 1,000 marks turned Innocent into an ally."
+              ],
+              "wagoll_paragraphs": [
+                "One reason King John submitted to Pope Innocent III in 1213 was acute fear of a French crusade led by King Philip II. Having resisted the March 1208 Interdict and his personal November 1209 Excommunication, John watched Innocent invite Capetian France to depose him and invade England. Philip II eagerly gathered ships and soldiers at Boulogne. Having already lost Normandy to Philip in 1204, John knew his weakened, divided realm struggled to defeat a massive French army blessed by the Pope. Therefore, foreign invasion danger forced John toward peace.",
+                "A second reason was rising domestic baronial disloyalty after five exhausting years of the Papal Interdict. Seeing parish churches locked, bells stilled, and dead relatives buried outside sacred ground stirred quiet anger across every class. Worse still, John’s 1212 Welsh expedition collapsed suddenly when spies uncovered the Plot of 1212, led by northern peers Robert FitzWalter and Eustace de Vesci, aiming to kill John or hand him over to Welsh enemies. Unable to trust his own feudal levy under a papal curse, John realised fighting both barons and France risked losing his crown. Consequently, internal plots sharpened his urge to reconcile.",
+                "A third reason was the clever diplomatic reward offered by surrendering to papal legate Pandulf at Dover on 15 May 1213. By accepting Stephen Langton as Archbishop of Canterbury and handing England and Ireland to the Pope as a papal fief for an annual 1,000-mark tribute, John instantly transformed England into protected Church land. Innocent III ordered Philip II to halt his invasion fleet and became John’s loyal backer ahead of the 1214 Poitou war. As a result, John traded humiliation for immediate survival."
+              ]
+            },
+            {
+              "q_id": "3",
+              "q_label": "Question 3 (EITHER) — Evaluative Essay (0 SPaG)",
+              "rubric_key": "edexcel_1hi0.p2b_q34_agree_16m",
+              "stem": "‘Financial exhaustion after Richard I’s reign was more important than King John’s mistakes in causing the loss of Normandy in 1204.’ How far do you agree? Explain your answer.",
+              "stimulus_bullets": [
+                "high royal debts and English resistance to French war taxes",
+                "John’s marriage to Isabella of Angoulême and the murder of Arthur"
+              ],
+              "indicative_content": [
+                "Richard’s 150,000-mark ransom and spending on Château Gaillard strained English finances heavily.",
+                "French King Philip II boosted his royal income after 1198 until France outspent John on sieges.",
+                "John signed the 1200 Treaty of Le Goulet, accepting Philip’s legal overlordship and paying 20,000 marks.",
+                "Marrying Isabella of Angoulême angered Hugh de Lusignan, who appealed lawfully to Paris.",
+                "Arthur of Brittany’s capture at Mirebeau in 1202 ended in his likely murder at Rouen in 1203.",
+                "John failed to relieve Roger de Lacy during the eight-month siege of Château Gaillard."
+              ],
+              "wagoll_paragraphs": [
+                "I disagree that financial exhaustion after Richard I’s reign was more important than King John’s own mistakes in causing the loss of Normandy in 1204. High debts and rising French wealth tilted the odds against England, yet John’s marriage blunder, cruelty toward prisoners, and abandonment of Château Gaillard destroyed baronial loyalty far faster.",
+                "On the one hand, John clearly inherited serious financial strain in 1199. Raising Richard’s massive 150,000-mark ransom and spending roughly twelve to twenty thousand pounds building Château Gaillard left English taxpayers exhausted and reluctant to fund fresh overseas wars. Meanwhile, French King Philip II Augustus reformed his royal revenues until Paris outspent the Angevin treasury, letting France pay for an eight-month siege without running out of silver.",
+                "On the other hand, money shortages never forced Norman castles to surrender without a fight; John’s political blunders wrecked his own alliances first. Under the 1200 Treaty of Le Goulet, John foolishly recognised Philip as legal overlord of his French lands and paid twenty thousand marks for peace. Months later, John married twelve-year-old Isabella of Angoulême, who was betrothed to Hugh de Lusignan, without offering fair compensation. That insult handed angry Poitevin nobles lawful reason to appeal directly to King Philip’s court in Paris.",
+                "Worse still, John threw away military victory after rescuing Queen Eleanor and capturing Arthur of Brittany at Mirebeau in July 1202. Instead of winning hearts through mercy, John starved captured knights at Corfe and oversaw young Arthur’s mysterious disappearance at Rouen around April 1203. Shocked Breton and Norman barons deserted straight to Philip. When brave Constable Roger de Lacy ran out of food inside Château Gaillard during early 1204, John abandoned Normandy and sailed home to England rather than launch a real relief.",
+                "Overall, judging by why strong stone fortresses gave up so rapidly between 1202 and 1204, John’s personal errors mattered far more than inherited debt. Richard’s spending created real pressure, yet John lost Normandy because nobles refused to fight and die for a lord they distrusted."
+              ]
+            },
+            {
+              "q_id": "4",
+              "q_label": "Question 4 (OR) — Evaluative Essay (0 SPaG)",
+              "rubric_key": "edexcel_1hi0.p2b_q34_agree_16m",
+              "stem": "‘King Richard I was a far more successful king of England than King John.’ How far do you agree? Explain your answer.",
+              "stimulus_bullets": [
+                "Richard’s military reputation, crusading prestige, and delegation to Hubert Walter",
+                "John’s hands-on legal supervision compared with the loss of Normandy and Magna Carta"
+              ],
+              "indicative_content": [
+                "Richard spent only about six months in England yet won high praise as a chivalric war leader.",
+                "He captured Acre, beat Saladin at Arsuf, crushed John’s 1194 revolt, and built Château Gaillard.",
+                "Chief Justiciar Hubert Walter ran peaceful courts, knights of the peace, and 1194 Archae registries.",
+                "Critics note Richard sold royal offices in 1189, drained wealth via his ransom, and left no direct heir.",
+                "John supervised Shire Eyres closely, tightened Exchequer audits, and built naval docks at Portsmouth.",
+                "Loss of Normandy in 1204, the Interdict, Bouvines, cruelty, and civil war doomed John’s kingship."
+              ],
+              "wagoll_paragraphs": [
+                "I largely agree that King Richard I was a far more successful king of England than King John. Judged by medieval standards of warfare, prestige, and keeping baronial trust, Richard excelled while leaving Hubert Walter to run government smoothly, whereas John worked harder on daily administration yet suffered catastrophic defeat and revolt.",
+                "On the one hand, Richard delivered almost everything twelfth-century barons admired in a ruler. Although he spent roughly six months of his ten-year reign inside England, medieval peers respected strong chivalric warriors who defended lands and honour. Richard won towering fame at Acre and Arsuf, easily crushed John’s 1194 rebellion, celebrated a proud second crown-wearing at Winchester, and safeguarded Normandy through Château Gaillard. Back home, his wise choice of Archbishop Hubert Walter ensured steady courts, reliable knights of the peace, locked Archae debt registries, and calm governance across the shires.",
+                "On the other hand, Richard had genuine flaws while John showed real talent in everyday royal business. Treating England largely as a war-chest, Richard sold sheriffdoms and charters in 1189, joking he would sell London if he found a buyer, burdened subjects with his 150,000-mark ransom, and died suddenly in 1199 without a legitimate son. By contrast, John travelled constantly hearing Shire Eyre cases personally, sharpened Exchequer checks, created naval docks at Portsmouth, and raised sixty thousand pounds cleanly through the 1207 Thirteenth.",
+                "Crucially, however, a medieval king’s highest duty was preserving lands, law, and noble loyalty, areas where John collapsed completely. His likely murder of Arthur in 1203, starvation of Maud de Braose and her son in 1210, five-year quarrel with Pope Innocent III, loss of Normandy in 1204, crushing defeat at Bouvines in 1214, and open civil war following Magna Carta destroyed respect for royal justice across England.",
+                "Overall, judging by lasting military success, peace at home, and noble respect, Richard was clearly the more successful king. He bled England heavily for crusades and ransom, yet handed his brother a strong, intact empire that John steadily broke apart within a decade."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "richard_and_john_mock_3",
+      "wave": "1b",
+      "title": "Hub Summative Mock Paper 3: Third Crusade Army, Chateau Gaillard, 1204–15 Baronial Revolt & Regency of 1216",
+      "paper_html": "public/units/richard_and_john/richard_and_john_mock_3_paper.html",
+      "ms_html": "public/units/richard_and_john/richard_and_john_mock_3_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/richard_and_john/richard_and_john_mock_3_markscheme.pdf",
+      "total_marks": 32,
+      "spag_marks": 0,
+      "time_label": "55 minutes",
+      "marking_overview": "Apply positive best-fit marking strictly within the 1189–1216 boundary. Zero SPaG marks on Paper 2 Booklet B2. Mark Q1(a) and Q1(b) independently (2m each). Full mark schemes for both Question 3 and Question 4 are included.",
+      "sections": [
+        {
+          "heading": "Paper 2 British Depth Study: The reigns of King Richard I and King John, 1189–1216 (32 Marks)",
+          "questions": [
+            {
+              "q_id": "1a",
+              "q_label": "Question 1(a) — Key Feature",
+              "rubric_key": "edexcel_1hi0.p2b_q1_feature_2m",
+              "stem": "Describe one feature of how King John’s presence in England changed royal government after 1204.",
+              "indicative_content": [
+                "Unlike absentee Richard, John stayed permanently in England after losing Normandy in 1204.",
+                "He travelled constantly across shires holding royal courts personally and auditing local sheriffs.",
+                "Closer royal oversight raised justice revenue but irritated barons accustomed to ruling freely.",
+                "John expanded permanent Chancery and Exchequer records to track every debt and royal fine."
+              ],
+              "wagoll_paragraphs": [
+                "One feature was John’s constant personal oversight of royal justice and sheriffs. Remaining in England after 1204, John travelled across shires hearing cases himself, raising court income while angering barons used to greater independence."
+              ]
+            },
+            {
+              "q_id": "1b",
+              "q_label": "Question 1(b) — Key Feature",
+              "rubric_key": "edexcel_1hi0.p2b_q1_feature_2m",
+              "stem": "Describe one feature of knight service in England between 1189 and 1216.",
+              "indicative_content": [
+                "Tenants-in-chief owed the king a fixed quota of armoured knights for forty days yearly.",
+                "Barons increasingly paid scutage cash fines instead of supplying soldiers in person.",
+                "Knights fought with chainmail, kites or heater shields, lances, and expensive trained warhorses.",
+                "Shorter forty-day limits struggled to sustain long overseas wars in Normandy or during Crusades."
+              ],
+              "wagoll_paragraphs": [
+                "One feature was the annual quota of forty days’ military service owed by tenants-in-chief. Because overseas wars lasted longer, kings increasingly accepted cash payments called scutage to hire paid mercenary troops instead."
+              ]
+            },
+            {
+              "q_id": "2",
+              "q_label": "Question 2 — Explain Why",
+              "rubric_key": "edexcel_1hi0.p2b_q2_explain_12m",
+              "stem": "Explain why King Richard I built Chateau Gaillard between 1196 and 1198 and why it fell to Philip II in 1204.",
+              "stimulus_bullets": [
+                "innovative concentric stone engineering overlooking the Seine",
+                "eight-month blockade and King John’s failure to relieve the castle"
+              ],
+              "indicative_content": [
+                "After Philip seized border forts like Gisors, Rouen needed a powerful barrier on the Seine.",
+                "Richard spent roughly £12,000–£20,000 at Les Andelys using concentric walls and curved fluted towers.",
+                "Overhanging stone machicolations let defenders drop rocks and scalding pitch onto attackers.",
+                "Philip II used river chains and wooden palisades during an eight-month siege from autumn 1203.",
+                "Roger de Lacy expelled around 400 starving townspeople before miners entered through a latrine chute.",
+                "John’s failed August 1203 river attack and return to England left the garrison isolated."
+              ],
+              "wagoll_paragraphs": [
+                "One reason Richard I built Château Gaillard between 1196 and 1198 was to shield Rouen using advanced concentric stone engineering after his return from captivity. King Philip II had already seized frontier forts such as Gisors, leaving Normandy’s capital exposed along the River Seine. Spending roughly twelve to twenty thousand pounds at Les Andelys, Richard applied lessons learnt in the Holy Land to complete the fortress in only two years. Three rings of walls and ditches, curved fluted tower stones designed to deflect catapult rocks, and overhanging machicolations for dropping missiles made it nearly unbeatable by direct assault. Therefore, advanced design aimed to halt French river invasions.",
+                "A second reason Château Gaillard fell in March 1204 was Philip II’s patient eight-month blockade that starved the garrison out. Knowing storming stone cliffs would kill thousands, Philip cut river supply chains, surrounded the meadows with wooden palisades, and dug siege lines from autumn 1203. Trapped Constable Roger de Lacy ran so short of food he forced roughly four hundred hungry civilians out into the ditches. Eventually, French soldiers crept up a chapel latrine chute to open the inner gates on 6 March 1204. Consequently, relentless starvation broke a fortress direct force struggled to crack.",
+                "A third reason it fell was King John’s political isolation and failure to relieve the garrison. After the likely murder of Arthur in 1203 cost him Breton and Norman trust, John lacked loyal barons willing to risk a major field battle. A clumsy river rescue attempt stalled in August 1203, and by December John sailed back to England instead of fighting on. As a result, brilliant engineering protected Rouen only while a strong leader stayed behind to rescue it."
+              ]
+            },
+            {
+              "q_id": "3",
+              "q_label": "Question 3 (EITHER) — Evaluative Essay (0 SPaG)",
+              "rubric_key": "edexcel_1hi0.p2b_q34_agree_16m",
+              "stem": "‘Military defeat at Bouvines in 1214 was more important than King John’s financial demands in causing the 1215 baronial rebellion.’ How far do you agree? Explain your answer.",
+              "stimulus_bullets": [
+                "Philip II’s triumph at the Battle of Bouvines (July 1214)",
+                "eleven scutages, feudal reliefs, and arbitrary power"
+              ],
+              "indicative_content": [
+                "John poured roughly 200,000 marks into a grand 1214 coalition aiming to win back Normandy.",
+                "Philip II crushed Otto IV’s allied army at Bouvines on 27 July 1214 while John fled Roche-au-Moine.",
+                "Northern barons refused John’s fresh 1214 Poitou scutage, turning failure into open defiance.",
+                "Since 1204 John levied eleven scutages total across his reign, harsh reliefs, and the 1207 Thirteenth.",
+                "High inheritance fees such as 7,000 marks from Nicholas de Stuteville drained noble wealth.",
+                "Arbitrary cruelty including Maud de Braose’s starvation in 1210 triggered the 1212 murder plot."
+              ],
+              "wagoll_paragraphs": [
+                "I disagree that military defeat at Bouvines in July 1214 was more important than King John’s financial demands in causing the 1215 rebellion. Bouvines acted as the immediate trigger that sparked open refusal, yet a decade of heavy taxes and arbitrary royal cruelty built the baronial coalition long before 1214.",
+                "On the one hand, Bouvines gave angry nobles a sudden breaking point. John spent roughly two hundred thousand marks drawn from scutages, Church seizures, and Jews to build a grand alliance attacking France from two sides. Instead, John fled from Roche-au-Moine while Philip II shattered Emperor Otto IV’s coalition army at Bouvines on 27 July 1214. Returning defeated and penniless, John demanded yet another Poitou scutage. Northern barons flatly refused to pay, proving defeat had wrecked his remaining military prestige.",
+                "On the other hand, Bouvines only struck so hard because relentless financial demands had exhausted noble patience since 1204. Without consulting barons properly or winning back French lands, John collected eleven scutages during his reign, imposed the 1207 Thirteenth, raised sheriff payments, and charged crushing inheritance reliefs such as seven thousand marks from Nicholas de Stuteville. Many lords concluded John treated England simply as a private war-chest rather than a kingdom governed by custom and fair law.",
+                "Moreover, John’s arbitrary cruelty toward noble families turned financial anger into genuine terror well before Bouvines happened. Starving Maud de Braose and her son to death at Windsor in 1210 over unpaid debts, demanding nobles’ children as loyalty hostages, and promoting greedy foreign mercenaries such as Engelard de Cigogné convinced barons no family stayed safe. Remarkably, northern peers had already plotted to assassinate John back in 1212, proving deep opposition existed two full years before Bouvines.",
+                "Overall, judging by long-term causes versus immediate sparks, financial exploitation and arbitrary power mattered far more than Bouvines alone. Defeat in July 1214 gave rebels the courage to say no together, yet ten years of harsh taxes and deep fear created the angry army that marched into London in May 1215."
+              ]
+            },
+            {
+              "q_id": "4",
+              "q_label": "Question 4 (OR) — Evaluative Essay (0 SPaG)",
+              "rubric_key": "edexcel_1hi0.p2b_q34_agree_16m",
+              "stem": "‘William Marshal’s Bristol reissue of Magna Carta was the main reason England rejected Prince Louis’s invasion by late 1216.’ How far do you agree? Explain your answer.",
+              "stimulus_bullets": [
+                "reissuing Magna Carta in November 1216 for nine-year-old Henry III",
+                "King John’s death and Papal Legate Guala’s crusader rally"
+              ],
+              "indicative_content": [
+                "Marshal reissued Magna Carta at Bristol on 12 November 1216 without the hated Clause 61.",
+                "Promising traditional liberties gave English rebels a face-saving reason to leave Prince Louis.",
+                "King John died at Newark Castle on 18–19 October 1216 after losing his baggage across the Wash.",
+                "Nine-year-old Henry III was crowned at Gloucester on 28 October 1216, removing personal hatred.",
+                "Papal Legate Guala declared war against Louis a holy crusade and excommunicated his supporters.",
+                "Stubborn royalist defence of Dover and Lincoln Castles blocked Louis from securing total victory."
+              ],
+              "wagoll_paragraphs": [
+                "I largely agree that William Marshal’s Bristol reissue of Magna Carta played a central part in turning England against Prince Louis by late 1216. King John’s death opened the door and Papal Legate Guala brought vital Church pressure, yet reissuing the charter directly gave English rebels a trusted reason to back young Henry III.",
+                "On the one hand, the Bristol reissue on 12 November 1216 was a masterstroke of political reconciliation. Appointed Protector of nine-year-old King Henry III after his hurried Gloucester coronation on 28 October, veteran knight William Marshal reissued Magna Carta in the boy king’s name. Dropping the unworkable Clause 61 while confirming fair feudal reliefs, justice, and liberties reassured moderate barons. Rebels no longer needed a French prince to defend English law, peeling wary nobles steadily away from Louis’s camp during winter 1216.",
+                "On the other hand, that political offer worked only because King John’s unexpected death at Newark Castle on 18 to 19 October 1216 removed the main reason barons had rebelled. Having lost his treasure wagons crossing the Wash, John died hated and distrusted by half the nobility. Replacing a cruel adult tyrant with an innocent nine-year-old child suddenly made supporting a foreign Capetian invader feel disloyal and dangerous, especially once French nobles started expecting English estates as rewards.",
+                "Equally vital by late 1216 was Papal Legate Guala’s crusading campaign alongside stubborn royalist castle defences. Guala crowned Henry with papal authority, excommunicated Louis’s followers, and gave royalist soldiers white crusader crosses, turning resistance into a sacred duty. Meanwhile, Hubert de Burgh held Dover Castle against French siege engines and Nicola de la Haye defended Lincoln Castle fiercely, denying Louis full control of England before winter closed in and setting up royalist victory the next year.",
+                "Overall, judging by how quickly rebel morale shifted after October 1216, John’s death made peace possible while Marshal’s Bristol charter actually rebuilt trust. Guala’s crusade and strong castle garrisons kept the war alive, yet reissuing Magna Carta was the strongest reason wavering English lords began rejecting Prince Louis by late 1216."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "richard_and_john_mock_4",
+      "wave": "1b",
+      "title": "Hub Summative Mock Paper 4: Crusade Motives, Interdict Impact, Magna Carta Clauses & Barons’ War",
+      "paper_html": "public/units/richard_and_john/richard_and_john_mock_4_paper.html",
+      "ms_html": "public/units/richard_and_john/richard_and_john_mock_4_markscheme.html",
+      "pdf_path": "public/pdfs/mocks/richard_and_john/richard_and_john_mock_4_markscheme.pdf",
+      "total_marks": 32,
+      "spag_marks": 0,
+      "time_label": "55 minutes",
+      "marking_overview": "Apply positive best-fit marking strictly within the 1189–1216 boundary. Zero SPaG marks on Paper 2 Booklet B2. Mark Q1(a) and Q1(b) independently (2m each). Full mark schemes for both Question 3 and Question 4 are included.",
+      "sections": [
+        {
+          "heading": "Paper 2 British Depth Study: The reigns of King Richard I and King John, 1189–1216 (32 Marks)",
+          "questions": [
+            {
+              "q_id": "1a",
+              "q_label": "Question 1(a) — Key Feature",
+              "rubric_key": "edexcel_1hi0.p2b_q1_feature_2m",
+              "stem": "Describe one feature of why people in England took the cross for the Third Crusade in 1188–90.",
+              "indicative_content": [
+                "Pope Gregory VIII issued Audita Tremendi promising full remission of sins to Crusader pilgrims.",
+                "Loss of Jerusalem at Hattin in 1187 shocked Christian Europe and spurred religious duty.",
+                "Knights sought martial honour, adventure, and spiritual reward following King Richard’s personal lead.",
+                "Crusaders received royal protection shielding their family lands and debts while fighting abroad."
+              ],
+              "wagoll_paragraphs": [
+                "One feature was the Pope’s promise of full forgiveness of sins for Crusaders. Following Jerusalem’s fall in 1187, knights and ordinary pilgrims took the cross seeking salvation, honour, and legal protection for family estates."
+              ]
+            },
+            {
+              "q_id": "1b",
+              "q_label": "Question 1(b) — Key Feature",
+              "rubric_key": "edexcel_1hi0.p2b_q1_feature_2m",
+              "stem": "Describe one feature of the capture of Acre (1191).",
+              "indicative_content": [
+                "Acre was besieged for nearly two years before Richard arrived in June 1191 with fresh troops.",
+                "Crusaders deployed massive stone-throwing trebuchets and sappers undermining the city’s thick walls.",
+                "Richard negotiated alongside Philip II of France, giving Christian forces a vital deep-water supply port.",
+                "Saladin’s garrison surrendered on 12 July 1191, yielding ships, siege stores, and thousands of prisoners."
+              ],
+              "wagoll_paragraphs": [
+                "One feature was the relentless siege using stone-throwing trebuchets and wall undermining. Richard’s arrival in June 1191 broke the deadlock, forcing Acre’s garrison to surrender and securing a vital Crusader supply port."
+              ]
+            },
+            {
+              "q_id": "2",
+              "q_label": "Question 2 — Explain Why",
+              "rubric_key": "edexcel_1hi0.p2b_q2_explain_12m",
+              "stem": "Explain how the Interdict and King John’s reaction affected English life between 1208 and 1213.",
+              "stimulus_bullets": [
+                "closure of churches and suspension of sacraments across parishes",
+                "John’s seizure of Church lands and bishoprics"
+              ],
+              "indicative_content": [
+                "From March 1208 to 1213, nearly all churches closed with bells silent and public Mass suspended.",
+                "Marriages moved outside to church porches while corpses were buried in unmarked unconsecrated ground.",
+                "Ordinary parishioners feared losing eternal salvation without regular sacraments and confession.",
+                "All bishops except Winchester’s Peter des Roches fled England into exile in France.",
+                "John seized Canterbury, Lincoln, and abbey estates, taking roughly £100,000 over five years.",
+                "John’s November 1209 Excommunication weakened elite loyalty and encouraged French and baronial threats."
+              ],
+              "wagoll_paragraphs": [
+                "One way the Interdict affected English life between 1208 and 1213 was closing parish churches and halting vital sacraments. Ordered by Pope Innocent III in March 1208, church doors locked, bells fell silent, and public Mass ended across England and Wales. For devout villagers convinced eternal salvation depended on Christian rites, weddings shifted outside to church porches while dead relatives were barred from consecrated churchyards and buried silently in ditches or open fields. Therefore, the Interdict brought daily fear and deep grief to ordinary communities across the whole realm.",
+                "A second way came through King John’s angry seizure of Church lands and wealthy bishoprics. When every bishop except Peter des Roches of Winchester fled abroad, John branded resistant clerics traitors and confiscated income from archbishoprics such as Canterbury, rich bishoprics like Lincoln, and hundreds of monasteries. Over five years John pocketed roughly one hundred thousand pounds in seized Church wealth, funding mercenaries and foreign allies while squeezing clerical tenants hard. Consequently, a religious quarrel turned into massive royal profit at the Church’s expense.",
+                "A third effect was spreading anxiety among nobles and royal servants after John’s personal Excommunication in November 1209. Although stubborn John ignored the papal ban at first, serving an outcast king placed loyal administrators, sheriffs, and churchmen in a painful moral trap. Combined with five years without regular worship, shrinking trust left England isolated right as Philip II prepared a French invasion and northern peers planned John’s removal in 1212. As a result, John’s harsh reaction deepened both spiritual suffering and serious political crisis."
+              ]
+            },
+            {
+              "q_id": "3",
+              "q_label": "Question 3 (EITHER) — Evaluative Essay (0 SPaG)",
+              "rubric_key": "edexcel_1hi0.p2b_q34_agree_16m",
+              "stem": "‘King John’s quarrel with the Papacy damaged his authority more severely than his financial impositions.’ How far do you agree? Explain your answer.",
+              "stimulus_bullets": [
+                "the 1208–13 Interdict, Excommunication, and surrender as a papal fief",
+                "scutages, feudal reliefs, the 1207 Thirteenth, and Jewish tallages"
+              ],
+              "indicative_content": [
+                "Quarrel over Stephen Langton led to the 1208 Interdict, 1209 Excommunication, and French invasion threat.",
+                "Surrendering England as a papal fief at Dover in May 1213 humiliated John with a 1,000-mark tribute.",
+                "Yet reconciliation turned Innocent III into an ally who later annulled Magna Carta in August 1215.",
+                "Financial pressure hit barons directly: eleven scutages, 1207 Thirteenth, and steep inheritance reliefs.",
+                "The 1210 Bristol Tallage crushed Jewish financiers while sheriff increments squeezed counties.",
+                "Magna Carta clauses capping reliefs, scutages, and justice sales showed money mattered most."
+              ],
+              "wagoll_paragraphs": [
+                "I disagree that King John’s quarrel with the Papacy damaged his authority more severely than his financial impositions. The dispute with Innocent III brought sharp humiliation in 1213, yet John escaped that crisis diplomatically, whereas relentless taxes turned barons permanently against him and sparked the 1215 rebellion.",
+                "On the one hand, the papal quarrel damaged John’s moral standing badly between 1208 and 1213. Refusing Stephen Langton as Archbishop of Canterbury triggered the five-year Interdict, personal Excommunication in 1209, and papal permission for Philip II to launch a French crusade. To avoid losing his crown, John knelt before legate Pandulf at Dover in May 1213, turning England into a papal fief owing one thousand marks yearly. Seeing an English king surrender sovereignty to Rome looked deeply humiliating to proud contemporaries.",
+                "On the other hand, John actually flipped that papal defeat into a shrewd diplomatic win. Once reconciled, Pope Innocent III halted Philip’s invasion fleet and later proved John’s strongest defender by annulling Magna Carta in August 1215 and excommunicating rebellious barons. Moreover, confiscating bishoprics had actually brought John roughly one hundred thousand pounds during the Interdict, helping pay foreign soldiers rather than bankrupting his treasury.",
+                "By contrast, John’s heavy financial impositions caused lasting resentment among the very nobles and townsfolk whose support he needed. Eleven scutages during his reign, massive inheritance reliefs reaching seven to ten thousand marks, the national 1207 Thirteenth, harsh sheriff increments, and the brutal 1210 Bristol Tallage squeezed wealth across England right as wars failed in Normandy and Bouvines. Tellingly, Magna Carta targeted financial abuses repeatedly, capping reliefs in Clause 2, restricting scutage without counsel in Clause 12, and banning the sale of justice in Clause 40.",
+                "Overall, judging by lasting damage leading straight into open civil war, financial impositions hurt John far more deeply than his clash with the Papacy. He patched up his quarrel with Rome successfully by 1213, yet he never regained baronial trust across England after years of ruthless, unchallenged royal taxation and broken feudal custom."
+              ]
+            },
+            {
+              "q_id": "4",
+              "q_label": "Question 4 (OR) — Evaluative Essay (0 SPaG)",
+              "rubric_key": "edexcel_1hi0.p2b_q34_agree_16m",
+              "stem": "‘Prince Louis’s invasion nearly conquered England mainly because rebellious English barons hated King John.’ How far do you agree? Explain your answer.",
+              "stimulus_bullets": [
+                "rebel barons offering the English crown after Magna Carta failed",
+                "Louis’s military strength, French knightly support, and London’s backing"
+              ],
+              "indicative_content": [
+                "Barons concluded John would never keep Magna Carta after papal annulment and Rochester’s siege.",
+                "Remembering cruelty toward Maud de Braose, rebels renounced homage and invited French Prince Louis.",
+                "Louis landed unopposed at Thanet in May 1216 bringing disciplined French knights and siege gear.",
+                "Wealthy London merchants, Winchester, and over half of England’s shires fell under Louis’s control.",
+                "Stubborn royalists Hubert de Burgh at Dover and Nicola de la Haye at Lincoln stopped total defeat.",
+                "After John died in October 1216, hatred vanished and barons drifted back toward young Henry III."
+              ],
+              "wagoll_paragraphs": [
+                "I largely agree that rebellious English barons hating King John was the main reason Prince Louis nearly conquered England in 1216. Disciplined French knights and wealthy London gave Louis strong power on the ground, yet hatred of John alone persuaded proud English nobles to back a foreign Capetian invader.",
+                "On the one hand, bitter hatred and fear of John drove rebels to take the drastic step of inviting a French prince. Having witnessed John starve Maud de Braose in 1210, tear up Magna Carta within weeks, win papal annulment, and bombard Rochester Castle with Flemish mercenaries in November 1215, militant peers such as Robert FitzWalter decided peace with John was impossible. Despite traditional distrust of France, rebel lords renounced homage and offered England’s crown to Philip II’s son Louis rather than submit to John again.",
+                "On the other hand, Louis came remarkably close to conquest because he brought real military strength and wealthy allies. Landing unopposed at Thanet in May 1216 after storms scattered John’s fleet, Louis marched straight into rebel-held London, gaining rich merchant taxes, experienced French knights, and heavy siege engines. Winchester and several eastern castles quickly opened their gates, leaving Louis holding over half of England’s shires by summer 1216 while royalists retreated westwards.",
+                "Even so, stubborn royalist resistance and events right after John’s death proved hatred of John was the glue holding Louis’s coalition together. Hubert de Burgh defended Dover Castle’s cliff tunnels throughout summer 1216 while Nicola de la Haye guarded Lincoln Castle, slowing Louis’s advance. Once John died at Newark in October 1216 and William Marshal reissued Magna Carta at Bristol for nine-year-old Henry III, angry English lords rapidly lost any reason to obey a French ruler.",
+                "Overall, judging by why English nobles ever crossed the line into backing France and why support melted once John died, hatred of King John was the main reason Louis came so close. French ships and London cash gave him weapons, yet John’s own unpopularity handed him the kingdom’s heartland."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

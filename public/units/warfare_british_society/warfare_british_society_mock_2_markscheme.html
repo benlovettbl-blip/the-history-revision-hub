@@ -1,155 +1,732 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="UTF-8">
-  <title>Hub Summative Mock Paper 2 Mark Scheme &amp; Grade 9 WAGOLLs — Warfare &amp; British Society</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="hs-ms-schema" content="canonical-v1">
+  <meta name="hs-ms-board" content="edexcel_1hi0">
+  <meta name="hs-ms-unit" content="warfare_british_society">
+  <meta name="hs-ms-total-marks" content="52">
+  <meta name="hs-ms-spag-marks" content="4">
+  <title>Hub Summative Mock Paper 2: London 1940–45 V1/V2 &amp; Morale, Naseby &amp; Wartime Conscription — Teacher Mark Scheme | HistoryStep</title>
   <style>
-    @page { size: A4; margin: 12mm 14mm; }
-    * { box-sizing: border-box; }
+    *, *::before, *::after { box-sizing: border-box; }
+    @page { size: A4 portrait; margin: 11mm 12mm 13mm 12mm; }
     body {
-      font-family: Arial, Helvetica, sans-serif;
-      color: #0f172a;
+      margin: 0 auto;
+      padding: 16px;
+      max-width: 210mm;
+      font-family: 'Inter', -apple-system, 'Segoe UI', Arial, sans-serif;
+      font-size: 8.6pt;
       line-height: 1.42;
-      font-size: 9pt;
-      margin: 0;
-      padding: 0;
+      color: #0f172a;
+      background: #f1f5f9;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
     }
-    .ms-header {
-      background: #0f172a;
-      color: #fff;
-      padding: 12px 16px;
-      border-radius: 6px;
-      margin-bottom: 12px;
+    .no-print {
       display: flex;
       justify-content: space-between;
       align-items: center;
+      margin-bottom: 12px;
+      gap: 10px;
     }
-    .q-card {
-      border: 1.5px solid #cbd5e1;
+    .no-print a { color: #0f284e; text-decoration: none; font-weight: 700; font-size: 8.8pt; }
+    .no-print button {
+      background: #0f284e;
+      color: #ffffff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 8.4pt;
+      cursor: pointer;
+    }
+    .ms-sheet {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
       border-radius: 6px;
-      padding: 10px 14px;
-      margin-bottom: 11px;
-      page-break-inside: avoid;
-      break-inside: avoid;
+      padding: 16px 18px;
     }
-    .q-hdr {
+    .ms-header {
+      background: #0f284e;
+      color: #ffffff;
+      border-radius: 5px;
+      padding: 13px 16px;
+      margin-bottom: 10px;
+      border-bottom: 4px solid #991b1b;
       display: flex;
       justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .ms-kicker {
+      font-size: 7pt;
       font-weight: 800;
-      font-size: 9.5pt;
-      color: #1e293b;
-      border-bottom: 1px solid #cbd5e1;
-      padding-bottom: 4px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #e2e8f0;
+      margin-bottom: 3px;
+    }
+    .ms-header h1 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 13.8pt;
+      font-weight: 700;
+      line-height: 1.22;
+      margin: 0 0 4px 0;
+      color: #ffffff;
+    }
+    .ms-sub { font-size: 8pt; color: #f1f5f9; }
+    .ms-code-box {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 4px;
+      padding: 6px 10px;
+      text-align: right;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ms-code-val { font-size: 11.5pt; font-weight: 900; line-height: 1.15; }
+    .ms-code-meta { font-size: 7.4pt; color: #f1f5f9; margin-top: 2px; font-weight: 600; }
+    .ms-overview {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #0f284e;
+      border-radius: 4px;
+      padding: 7px 11px;
+      font-size: 7.7pt;
+      color: #334155;
+      margin-bottom: 12px;
+      line-height: 1.38;
+    }
+    .ms-section-bar {
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 8.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 6px 11px;
+      border-radius: 4px;
+      margin: 12px 0 9px 0;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .ms-section-break { margin-top: 14px; }
+    .ms-sources-panel {
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      border-radius: 4px;
+      padding: 8px 11px;
+      margin-bottom: 11px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-panel-kicker {
+      font-size: 7.1pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0f284e;
       margin-bottom: 6px;
     }
-    .stem { font-weight: 700; margin-bottom: 6px; font-style: italic; color: #334155; }
-    .rubric {
-      background: #f8fafc;
-      border-left: 3.5px solid #334155;
-      padding: 5px 9px;
-      font-size: 8.4pt;
+    .ms-src-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 9px;
+      margin-bottom: 6px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-src-card:last-child { margin-bottom: 0; }
+    .ms-src-label { font-size: 7.6pt; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
+    .ms-src-prov { font-weight: 500; color: #475569; font-style: italic; }
+    .ms-src-img-wrap { margin: 4px 0; text-align: center; }
+    .ms-src-img-wrap img { max-width: 100%; max-height: 145px; object-fit: contain; border: 1px solid #cbd5e1; border-radius: 2px; }
+    .ms-src-text { font-family: 'Lora', Georgia, 'Times New Roman', serif; font-size: 7.8pt; line-height: 1.4; color: #1e293b; }
+    .ms-question {
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      background: #ffffff;
+    }
+    .ms-keep-together { break-inside: avoid; page-break-inside: avoid; }
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 2px solid #0f284e;
+      padding-bottom: 4px;
       margin-bottom: 7px;
+      break-after: avoid;
+      page-break-after: avoid;
     }
-    .wagoll {
-      background: #f0fdf4;
-      border: 1px solid #bbf7d0;
-      border-radius: 4px;
-      padding: 8px 10px;
-      font-size: 8.8pt;
+    .q-header h2 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 10.6pt;
+      font-weight: 700;
+      color: #0f284e;
+      margin: 0;
+    }
+    .marks-badge {
+      background: #991b1b;
+      color: #ffffff;
+      font-size: 7pt;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .q-stem {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3.5px solid #0f284e;
+      padding: 6px 9px;
+      border-radius: 3px;
+      margin-bottom: 7px;
+      line-height: 1.38;
+      break-inside: avoid;
+      break-after: avoid;
+    }
+    .ms-stimulus {
+      font-size: 7.7pt;
+      color: #334155;
+      margin: 0 0 7px 0;
+      padding: 4px 8px;
+      background: #f8fafc;
+      border: 1px dashed #94a3b8;
+      border-radius: 3px;
+    }
+    .ms-followup-stems {
+      border: 1px solid #64748b;
+      border-radius: 3px;
+      overflow: hidden;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      font-weight: 700;
+      color: #1e293b;
+      break-inside: avoid;
+    }
+    .ms-followup-stems div { padding: 3.5px 8px; border-bottom: 1px solid #cbd5e1; background: #f8fafc; }
+    .ms-followup-stems div:last-child { border-bottom: none; }
+    .ms-rubric-table, .ms-spag-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 0 5px 0;
+      font-size: 7.4pt;
+      line-height: 1.32;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-rubric-table th, .ms-spag-table th {
+      background: #0f284e;
+      color: #ffffff;
+      text-align: left;
+      padding: 4px 6px;
+      font-size: 7.1pt;
+      font-weight: 700;
+      border: 1px solid #0f284e;
+    }
+    .ms-rubric-table td, .ms-spag-table td {
+      padding: 4px 6px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+    .ms-lvl { font-weight: 800; white-space: nowrap; color: #0f172a; }
+    .ms-mks { font-weight: 700; text-align: center; white-space: nowrap; color: #0f284e; }
+    .ms-ceiling-note {
+      font-size: 7pt;
+      color: #475569;
+      margin: 0 0 7px 0;
+      line-height: 1.32;
+      font-style: italic;
+    }
+    .ms-indicative {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 10px;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      line-height: 1.35;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-box-label {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0f284e;
+      margin-bottom: 3px;
+    }
+    .ms-indicative ul { margin: 0; padding-left: 15px; }
+    .ms-indicative li { margin-bottom: 2px; }
+    .ms-indicative li:last-child { margin-bottom: 0; }
+    .ms-wagoll {
+      background: #fffdfb;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #991b1b;
+      border-radius: 3px;
+      padding: 8px 11px;
+      margin-bottom: 4px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-wagoll-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 3px;
+      margin-bottom: 5px;
+      gap: 8px;
+    }
+    .ms-wagoll-badge {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #991b1b;
+    }
+    .ms-wagoll-wc { font-size: 6.8pt; font-weight: 700; color: #64748b; white-space: nowrap; }
+    .ms-wagoll-prose {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 8.3pt;
       line-height: 1.44;
+      color: #1e293b;
     }
-    .wagoll-lbl { font-weight: 800; color: #166534; font-size: 8.2pt; text-transform: uppercase; margin-bottom: 3px; }
+    .ms-wagoll-prose p { margin: 0 0 6px 0; }
+    .ms-wagoll-prose p:last-child { margin-bottom: 0; }
+    .ms-option-block {
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px dashed #94a3b8;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-option-block:first-of-type { margin-top: 6px; }
+    .ms-option-head {
+      font-size: 8.1pt;
+      color: #0f284e;
+      margin: 0 0 5px 0;
+      line-height: 1.32;
+    }
+    .ms-footer {
+      border-top: 1px solid #cbd5e1;
+      padding-top: 6px;
+      margin-top: 10px;
+      font-size: 6.9pt;
+      color: #475569;
+      text-align: center;
+      line-height: 1.35;
+    }
+    @media print {
+      body { padding: 0; max-width: none; background: #ffffff; }
+      .no-print { display: none !important; }
+      .ms-sheet { border: none; border-radius: 0; padding: 0; }
+      .ms-section-break { page-break-before: auto; break-before: auto; }
+    }
   </style>
 </head>
-<body>
-  <div class="ms-header" data-department-name="The History Department">
-    <div>
-      <div style="font-size: 8pt; font-weight: 700; letter-spacing: 0.7px; text-transform: uppercase; color: #cbd5e1;">
-        <span class="school-brand-target">The History Department</span> &bull; Teacher Mark Scheme &amp; Grade 9 WAGOLL Pack
+<body data-department-name="The History Department">
+  <div class="no-print">
+    <a href="/?unit=warfare_british_society&amp;view=mock-exams">&larr; Back to Mock Exams Hub</a>
+    <button type="button" onclick="window.print()">Print / Save A4 PDF</button>
+  </div>
+
+  <div class="ms-sheet">
+    <header class="ms-header">
+      <div>
+        <div class="ms-kicker"><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Pearson Edexcel GCSE (9–1) History (1HI0)</div>
+        <h1>Hub Summative Mock Paper 2: London 1940–45 V1/V2 &amp; Morale, Naseby &amp; Wartime Conscription — Teacher Mark Scheme</h1>
+        <div class="ms-sub">Warfare and British society, c1250–present and London and the Second World War, 1939–45 &bull; Boundary: c1250–present</div>
       </div>
-      <div style="font-size: 13pt; font-weight: 900; margin-top: 2px;">Hub Summative Mock Paper 2: Warfare and British society, c1250–present</div>
-      <div style="font-size: 8.5pt; color: #cbd5e1;">London 1940–45 V1/V2 &amp; Morale, Medieval vs Waterloo Tactics, Naseby &amp; Wartime Conscription</div>
-    </div>
-    <div style="text-align: right; font-weight: 900; font-size: 11pt;">
-      1HI0/12<br><span style="font-size: 8pt; font-weight: 600;">56 Marks</span>
-    </div>
-  </div>
+      <div class="ms-code-box">
+        <div class="ms-code-val">1HI0/12</div>
+        <div class="ms-code-meta">52 Marks (48 Content + 4 SPaG)</div>
+        <div class="ms-code-meta">1 hour 20 minutes</div>
+      </div>
+    </header>
 
-  <div class="q-card">
-    <div class="q-hdr"><span>Section A &bull; Question 1: Describe Two Features</span><span>4 Marks (2 + 2)</span></div>
-    <div class="rubric"><strong>1 mark</strong> per valid feature identified + <strong>1 mark</strong> for accurate London WWII supporting detail (awarded independently for (a) and (b)).</div>
-    <div class="wagoll">
-      <div class="wagoll-lbl">(a) Describe one feature of German V1 and V2 attacks on London during 1944–45. [2 / 2 Marks]</div>
-      <p style="margin: 0 0 8px 0;">One feature was the sharp difference in warning time between unmanned V1 &quot;Doodlebug&quot; flying bombs and supersonic V2 rockets. Beginning in June 1944, ~2,400 pulse-jet V1s sputtered audibly before cutting engines and gliding down, whereas from 8 September 1944, 3,500 mph V2s plunged silently from the stratosphere without sirens—killing 168 shoppers inside Deptford’s Woolworths on 25 November 1944.</p>
-      <div class="wagoll-lbl">(b) Describe one feature of the Bethnal Green Underground shelter disaster (1943). [2 / 2 Marks]</div>
-      <p style="margin: 0;">One feature of the Bethnal Green disaster on 3 March 1943 was how sudden panic in a unlit staircase caused Britain’s worst single civilian air-raid loss without any enemy bomb falling. When a new Z-battery anti-aircraft rocket fired noisily in Victoria Park during a blackout alert, crowds surging down nineteen narrow steps stumbled over a fallen woman holding a child—crushing 173 people to death.</p>
+    <div class="ms-overview">
+      <strong>Examiner Marking Principles:</strong> Total is 52 marks (48 content + 4 SPaG on Q5 or Q6). Section A covers London and the Second World War, 1939–45 (16 marks). Section B covers Warfare and British society, c1250–present (36 marks). Mark Q1(a) and Q1(b) independently. Do not compare Sources A and B in Q2(a).
     </div>
-  </div>
 
-  <div class="q-card">
-    <div class="q-hdr"><span>Section A &bull; Question 2(a): Source Utility (Sources A &amp; B)</span><span>8 Marks (AO3)</span></div>
-    <div class="stem">How useful are Sources A and B for an enquiry into civilian morale and government propaganda and censorship during the Blitz (1940–43)?</div>
-    <div class="rubric"><strong>Level 3 (6–8 Marks):</strong> Evaluates the utility of BOTH Sources A and B for the specified enquiry using valid criteria, integrating source content, provenance (nature/origin/purpose), and precise London WWII contextual knowledge.</div>
-    <div class="wagoll">
-      <div class="wagoll-lbl">Grade 9 Model Answer (8 / 8 Marks):</div>
-      <div><strong>Source A</strong> is useful for revealing how the Ministry of Information (MOI) constructed uplifting propaganda to project cheerful "Blitz Spirit" at home and in America. Its content presents a calm London milkman stepping across smoking rubble in clean coat to deliver bottles, framing daily duty as unbroken civilian courage. Own knowledge explains why Whitehall needed such images: ministers feared mass panic would collapse factory output, so MOI posters ("Keep Calm and Carry On") and D-Notices censored fatal casualties like South Hallsville School (1940) while photographer Fred Morley’s famous milkman shot was actually carefully posed using an assistant wearing a borrowed coat—limiting its value as raw street reality.<br><br><strong>Source B</strong> is exceptionally valuable because it exposes authentic public scepticism behind official censorship alongside genuine community resilience. Writing confidentially for Mass Observation, the Stepney investigator records East End women angrily mocking optimistic BBC news and demanding deep shelters over unfair West End comfort—yet still sharing kettles and turning up for dock shifts. Contextual knowledge confirms that Bethnal Greeners also hated class inequality during the early Blitz, as when Stepney protesters marched into the Savoy Hotel shelter demanding protection, forcing officials to upgrade Tube bunks and Mickey’s shelter. Because Mass Observation reports stayed confidential rather than published for propaganda, Source B offers highly reliable balance beside Source A’s staged MOI message.</div>
+    <section class="ms-section">
+    <div class="ms-section-bar">Section A: London and the Second World War, 1939–45 (16 Marks)</div>
+    <div class="ms-sources-panel">
+      <div class="ms-panel-kicker">Sources &amp; Interpretations Reference</div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Source A <span class="ms-src-prov">&mdash; Adapted official caption for Fred Morley’s staged Ministry of Information photograph, October 1940.</span></div>
+          
+          <div class="ms-src-text">Even after Nazi night raiders blasted half a block of shops in central London before dawn, milkman Walter Burford refused to pause his morning round—stepping calmly over smouldering rubble crates in spotless white coat to leave fresh pints on his customers’ doorsteps, proving Londoners remain unbroken and unbowed.</div>
+        </div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Source B <span class="ms-src-prov">&mdash; Confidential Mass Observation field report from Stepney and Poplar street queues, September 1940.</span></div>
+          
+          <div class="ms-src-text">Many East End women openly scoff at upbeat wireless news claiming light local damage when their entire terrace lies in brick dust. Crowds demand deep safe shelters from Whitehall immediately, yet despite sharp bitterness over unequal West End hotels versus flooded backyard Andersons, neighbours keep sharing tea kettles and turning out cleanly for dock shifts.</div>
+        </div>
     </div>
-  </div>
+    <article class="ms-question ms-keep-together" data-q-id="1a" data-rubric-key="edexcel_1hi0.p1_q1_feature_2m">
+      <div class="q-header">
+        <h2>Question 1(a) — Key Feature</h2>
+        <span class="marks-badge">2 Marks &bull; AO1: 2 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Describe one feature of German V1 and V2 attacks on London during 1944–45.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Key Feature (Historic Environment) Marking Grid">
+        <thead><tr><th style="width:14%;">Mark</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-mks">0</td><td>No rewardable material.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-mks">1</td><td>Identifies one valid feature relevant to the named site or topic, without supporting detail.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-mks">2</td><td>Identifies one valid feature and adds accurate, specific supporting detail that directly supplements it.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Award 1 mark for identifying a valid feature plus 1 mark for accurate supplementary detail strictly within the Historic Environment boundary. Mark (a) and (b) independently.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Sharp contrast between audible pulse-jet V1 flying bombs and silent supersonic V2 rockets.</li>
+            <li>Around 2,400 V1 Doodlebugs sputtered before gliding down; engines cut giving brief warning.</li>
+            <li>From September 1944, V2 rockets fell at 3,500 mph without air-raid sirens or warning.</li>
+            <li>One V2 killed 168 shoppers inside Deptford’s Woolworths on 25 November 1944.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_feature_2" data-marks="2" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 2/2 Marks</span>
+            <span class="ms-wagoll-wc">38 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One feature was the contrast in warning time between V1 flying bombs and silent V2 rockets. Pulse-jet V1 engines cut audibly before diving, whereas supersonic V2 rockets hit Deptford’s Woolworths in November 1944 without warning, killing 168 shoppers.</p>
+          </div>
+        </div>
+    </article>
 
-  <div class="q-card">
-    <div class="q-hdr"><span>Section A &bull; Question 2(b): Follow-Up Investigation Table</span><span>4 Marks (AO3)</span></div>
-    <div class="stem">How could you follow up Source B to find out more about genuine working-class attitudes toward Blitz news coverage and shelter inequality in 1940–41?</div>
-    <div class="rubric">1m specific detail from Source B + 1m linked enquiry question + 1m specific contemporary archival record + 1m explanation of how it answers the question.</div>
-    <div class="wagoll">
-      <p style="margin: 0 0 4px 0;"><strong>1. Detail in Source B:</strong> “Many East End women openly scoff at upbeat wireless news claiming light local damage when their entire terrace lies in brick dust.”</p>
-      <p style="margin: 0 0 4px 0;"><strong>2. Question I would ask:</strong> How widespread were East End complaints about censored casualty reports and unequal hotel versus street shelter provision across September–November 1940?</p>
-      <p style="margin: 0 0 4px 0;"><strong>3. Type of source to use:</strong> Confidential Mass Observation Blitz diaries and Home Intelligence weekly morale reports (University of Sussex Mass Observation Archive / TNA INF 1/292).</p>
-      <p style="margin: 0;"><strong>4. How this helps:</strong> Comparing daily Home Intelligence summaries with unedited Mass Observation diaries across Stepney, Poplar, and West Ham measures how far anger remained common and whether deep shelter reforms eased bitterness.</p>
-    </div>
-  </div>
+    <article class="ms-question ms-keep-together" data-q-id="1b" data-rubric-key="edexcel_1hi0.p1_q1_feature_2m">
+      <div class="q-header">
+        <h2>Question 1(b) — Key Feature</h2>
+        <span class="marks-badge">2 Marks &bull; AO1: 2 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Describe one feature of the Bethnal Green Underground shelter disaster (1943).</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Key Feature (Historic Environment) Marking Grid">
+        <thead><tr><th style="width:14%;">Mark</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-mks">0</td><td>No rewardable material.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-mks">1</td><td>Identifies one valid feature relevant to the named site or topic, without supporting detail.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-mks">2</td><td>Identifies one valid feature and adds accurate, specific supporting detail that directly supplements it.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Award 1 mark for identifying a valid feature plus 1 mark for accurate supplementary detail strictly within the Historic Environment boundary. Mark (a) and (b) independently.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Britain’s worst single civilian air-raid disaster occurred without an enemy bomb striking.</li>
+            <li>On 3 March 1943 a new Z-battery rocket fired loudly during a dark blackout alert.</li>
+            <li>Crowds rushing down nineteen narrow unlit steps stumbled over a fallen woman and child.</li>
+            <li>173 civilians were crushed to death in the stairway panic.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_feature_2" data-marks="2" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 2/2 Marks</span>
+            <span class="ms-wagoll-wc">37 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One feature was panic on an unlit staircase killing 173 civilians on 3 March 1943 without any bomb falling. A loud anti-aircraft rocket startled crowds rushing down nineteen steps, causing a fatal crush behind a fallen woman.</p>
+          </div>
+        </div>
+    </article>
 
-  <div class="q-card">
-    <div class="q-hdr"><span>Section B &bull; Question 3: Cross-Period Similarity / Difference</span><span>4 Marks (AO1: 2, AO2: 2)</span></div>
-    <div class="stem">Explain one way in which infantry combat at the Battle of Waterloo (1815) was different from pitched battles in the medieval period (c1250).</div>
-    <div class="rubric">1–2m generalised comparison; <strong>3–4m:</strong> Explains one clear shared/contrasting category supported by specific historical detail from BOTH named periods.</div>
-    <div class="wagoll">
-      <div class="wagoll-lbl">Grade 9 Model Answer (4 / 4 Marks):</div>
-      <div>One major difference was that disciplined infantry at Waterloo repelled heavy cavalry charges themselves using smoothbore muskets, bayonets, and hollow four-rank squares rather than relying on mounted knights or longbows. In c1250, heavy feudal horsemen using lance shock charges dominated unprotected peasant levies armed with simple spears and bills. By contrast, at Waterloo in June 1815, Wellington’s infantry formed four-deep bayonet &quot;hedgehogs&quot; along Mont Saint Jean’s reverse slope, shooting down Marshal Ney’s unsupported cavalry charges at close range with Brown Bess muskets.</div>
-    </div>
-  </div>
+    <article class="ms-question" data-q-id="2a" data-rubric-key="edexcel_1hi0.p1_q2a_utility_8m">
+      <div class="q-header">
+        <h2>Question 2(a) — Source Utility (Sources A &amp; B)</h2>
+        <span class="marks-badge">8 Marks &bull; AO3: 8 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">How useful are Sources A and B for an enquiry into civilian morale and government propaganda and censorship during the Blitz (1940–43)? Explain your answer, using Sources A and B and your knowledge of the historical context.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Source Utility (Sources A &amp; B) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple judgement on usefulness based on undeveloped comments about content or generic provenance assertions (such as &quot;it is biased&quot;), with minimal contextual link.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–5</td><td>Judgement on usefulness supported by valid comments on content and/or provenance, using accurate contextual knowledge to evaluate typicality or accuracy; may be uneven across Sources A and B.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 3</td><td class="ms-mks">6–8</td><td>Developed judgement on usefulness for BOTH Sources A and B, integrating specific source content, active provenance evaluation tied to the enquiry, and precise contextual knowledge.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Best-fit across Content, specific Provenance (Nature, Origin, or Purpose affecting value for the enquiry), and qualitative Own Knowledge. Do NOT compare the two sources or add an overall conclusion.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Source A content: depicts cheerful milkman delivering pints over rubble to show unbroken spirit.</li>
+            <li>Source A NOP/context: staged MOI photograph using Fred Morley’s assistant in borrowed coat; censors hid disasters like South Hallsville.</li>
+            <li>Source B content: East End women mock upbeat wireless news and complain about unequal West End hotel shelters.</li>
+            <li>Source B content: also shows real resilience via shared tea kettles and turning up for dock shifts.</li>
+            <li>Source B NOP/context: confidential Mass Observation report avoids propaganda spin, matching Stepney Savoy protests.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_utility_8" data-marks="8" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 8/8 Marks</span>
+            <span class="ms-wagoll-wc">220 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Source A is useful for showing how the Ministry of Information used carefully crafted propaganda to steady morale during the Blitz. Its caption portrays milkman Walter Burford calmly climbing smouldering rubble in a spotless white coat to deliver bottles, presenting Londoners as cheerful and unbroken. Own knowledge explains why ministers promoted these upbeat scenes: fearing panic would slow factory output and weaken resolve, officials printed positive posters and used D-Notices to censor severe losses like South Hallsville School in September 1940. Because photographer Fred Morley staged the milkman image using an assistant wearing a borrowed coat, Source A reveals official propaganda aims well, though it is unreliable as raw street reality.</p>
+            <p>Source B is very useful for revealing honest working-class views hidden behind official wartime censorship. Writing confidentially, the Mass Observation investigator records Stepney and Poplar women mocking upbeat wireless news and resenting unequal West End hotel shelters beside flooded backyard Andersons, yet still sharing tea and reporting reliably for dock shifts. Own knowledge confirms East Enders protested angrily, marching into the Savoy Hotel shelter in September 1940 to demand deep protection for working families. Because this report stayed confidential rather than being published to raise public morale, its candid evidence gives trustworthy insight into mixed Blitz morale, though it only covers two East End districts in one early month.</p>
+          </div>
+        </div>
+    </article>
 
-  <div class="q-card">
-    <div class="q-hdr"><span>Section B &bull; Question 4: Explain Why</span><span>12 Marks (AO1: 6, AO2: 6)</span></div>
-    <div class="stem">Explain why the New Model Army won a decisive victory at the Battle of Naseby (1645).</div>
-    <div class="rubric"><strong>Level 4 (10–12 Marks):</strong> Three analytical causal paragraphs consistently directed at the conceptual focus, integrating independent own knowledge beyond the two stimulus bullets (capped at 8/12 if stimulus-only), each ending with a mini-judgement back to the exact question.</div>
-    <div class="wagoll">
-      <div class="wagoll-lbl">Grade 9 Model Answer (12 / 12 Marks):</div>
-      <div>First, superior professional preparation and the tight battlefield discipline of <strong>Cromwell’s Ironsides</strong> turned crisis into crushing victory. Created through the 1645 Self-Denying Ordinance and central Westminster taxation, Sir Thomas Fairfax’s 14,000-man redcoat force had drilled thoroughly before Naseby. When Oliver Cromwell’s 3,600 Ironsides routed Royalist northern horse on Parliament’s right wing, strict drill kept them together to wheel sharply onto Charles’s exposed infantry centre.<br><br>Second, <strong>Prince Rupert’s cavalry tactics</strong> squandered King Charles’s strongest striking arm at the decisive hour. After breaking Henry Ireton’s Parliamentarian left wing, Rupert’s excited Royalist horsemen galloped roughly two miles behind enemy lines to loot baggage wagons near Naseby village—leaving their hard-pressed Royalist infantry totally stripped of flanking horse cover for an entire critical hour.<br><br>Finally, smart terrain use and firepower coordination under Fairfax sealed the battle. Concealing second-line reserves safely behind a reverse ridge protected Parliament’s centre after initial Royalist pushes, while Colonel John Okey’s dragoons dismounted behind Sulby Hedges to pour flanking carbine fire onto Royalists. Combined with holding roughly 14,000 troops against ~9,000 Royalists, tighter Parliamentarian control destroyed the King’s last main field army.</div>
-    </div>
-  </div>
+    <article class="ms-question ms-keep-together" data-q-id="2b" data-rubric-key="edexcel_1hi0.p1_q2b_followup_4m">
+      <div class="q-header">
+        <h2>Question 2(b) — Historic Environment Follow-Up</h2>
+        <span class="marks-badge">4 Marks &bull; AO3: 4 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">How could you follow up Source B to find out more about genuine working-class attitudes toward Blitz news coverage and shelter inequality in 1940–41? In your answer, you must give the question you would ask and the type of source you could use.</div>
+      
+      <div class="ms-followup-stems"><div>1. Detail in Source B that I would follow up:</div><div>2. Question I would ask:</div><div>3. What type of source I could use:</div><div>4. How this might help answer my question:</div></div>
+      <table class="ms-rubric-table" aria-label="Historic Environment Follow-Up Marking Grid">
+        <thead><tr><th style="width:14%;">Step</th><th style="width:11%;text-align:center;">Mark</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#ffffff;"><td class="ms-lvl">1. Detail</td><td class="ms-mks">1</td><td>Selects a valid specific detail from the source content relevant to the enquiry focus.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">2. Question</td><td class="ms-mks">1</td><td>Poses a clear historical enquiry question linked directly to the selected detail and wider enquiry.</td></tr>
+          <tr style="background:#ffffff;"><td class="ms-lvl">3. Source</td><td class="ms-mks">1</td><td>Names a specific, already-existing historical source or archival record type suited to answering the question.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">4. How it helps</td><td class="ms-mks">1</td><td>Explains clearly what specific evidence inside the chosen source would help answer the enquiry question.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Four linked 1-mark steps. Part (a) must come from source content (not provenance); Part (c) must name a specific existing archival record (not generic websites or interviews).</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Select direct content quote from Source B about upbeat wireless news or West End hotel inequality.</li>
+            <li>Enquiry question measuring how widespread complaints were during autumn 1940 to early 1941.</li>
+            <li>Specific archive: Mass Observation Blitz diaries or Home Intelligence weekly morale files in TNA INF 1/292.</li>
+            <li>Explain how cross-checking records tracks attitudes and official response over time.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_followup_4" data-marks="4" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 4/4 Marks</span>
+            <span class="ms-wagoll-wc">81 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Detail: East End women scoffed at upbeat wireless news claiming light damage while terraces lay in brick dust.</p>
+            <p>Question: How widespread were working-class complaints about censored casualty reports and unequal shelters across autumn 1940?</p>
+            <p>Type of source: Confidential Mass Observation Blitz diaries and Home Intelligence weekly morale reports in TNA INF 1/292.</p>
+            <p>How it helps: Comparing private diaries with weekly intelligence summaries across Stepney, Poplar, and West Ham shows how common resentment stayed and whether new deep shelter policies reduced bitterness.</p>
+          </div>
+        </div>
+    </article>
+  </section>
 
-  <div class="q-card">
-    <div class="q-hdr"><span>Section B &bull; Question 5 (Option 1): Evaluative Essay</span><span>16 Marks + 4 SPaG = 20 Marks</span></div>
-    <div class="stem">‘Government conscription was the most important factor changing the experience of civilians in wartime in the period c1900–present.’ How far do you agree? Explain your answer.</div>
-    <div class="rubric"><strong>Level 4 (13–16 Marks) + 4 SPaG:</strong> Sustained evaluative argument testing the stated factor against rival factors across the whole named timespan using explicit judgement criteria + accurate specialist terminology.</div>
-    <div class="wagoll">
-      <div class="wagoll-lbl">Grade 9 Model Answer (20 / 20 Marks):</div>
-      <div>Compulsory state conscription transformed millions of ordinary civilian households from 1916 to 1960—including young men, women from 1941, and Conscientious Objectors—yet direct enemy air raids, strict Home Front rationing under DORA, and modern uncensored television coverage reshaped daily civilian life just as deeply across c1900–present.<br><br>Unquestionably, legal conscription pulled every family into state military service. Following massive volunteer losses on the Western Front, the 1916 Military Service Act drafted male civilians into trenches while ~16,500 Conscientious Objectors faced hostile military tribunals and brutal hard labour in Dartmoor Prison. In the Second World War, smoother 1939 conscription paired with fairer civilian CO tribunals (~60,000 COs) and the historic 1941 conscription of unmarried women into ATS radar units and war factories, followed by peacetime National Service until 1960.<br><br>However, civilians remaining at home faced equally sweeping upheaval through DORA, rationing, and direct aerial bombardment. Both World Wars suspended laissez-faire freedoms: rationing coupons controlled meat, butter, sugar, clothing, and fuel until 1954; nearly 900,000 WWI "munitionettes" risked TNT poisoning; and Enemy Zeppelin, Blitz, and V1/V2 raids killed over 60,000 British civilians in WWII—normalising gas masks, evacuation, and blackouts—followed after 1945 by Cold War nuclear fallout fear and CND marches.<br><br>Furthermore, since ending National Service in 1960, Britain fought with smaller all-volunteer forces, meaning most civilians experienced wars like Iraq (2003) via instant 24-hour television footage sparking a million-strong London protest march rather than draft cards. Overall, conscription redefined civilian duty between 1916 and 1960, while Total War home mobilisation and media reshaped society across the whole century.</div>
-    </div>
-  </div>
+  <section class="ms-section ms-section-break">
+    <div class="ms-section-bar">Section B: Warfare and British society, c1250–present (36 Marks incl. 4 SPaG)</div>
+    
+    <article class="ms-question ms-keep-together" data-q-id="3" data-rubric-key="edexcel_1hi0.p1_q3_compare_4m">
+      <div class="q-header">
+        <h2>Question 3 — Similarity / Difference</h2>
+        <span class="marks-badge">4 Marks &bull; AO1: 2 marks • AO2: 2 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Explain one way in which infantry combat at the Battle of Waterloo (1815) was different from pitched battles in the medieval period (c1250).</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Similarity or Difference Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple or generalised statement of similarity or difference, or accurate historical detail from only one period without an explained comparison.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Clearly explains one valid similarity or difference (AO2), supported by accurate, specific historical detail from BOTH named periods (AO1).</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> One well-supported comparison earns full 4/4. Accurate detail from only one period caps at Level 1.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Clear difference: disciplined infantry beat heavy cavalry alone using muskets, bayonets, and hollow squares.</li>
+            <li>Medieval c1250: feudal knights charging with lances dominated poorly armed peasant foot levies.</li>
+            <li>Waterloo 1815: Wellington formed four-deep bayonet squares along Mont Saint Jean’s reverse slope.</li>
+            <li>Musket volleys broke Marshal Ney’s unsupported cavalry charges at close range.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_comparison_4" data-marks="4" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 4/4 Marks</span>
+            <span class="ms-wagoll-wc">68 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One major difference was that infantry at Waterloo defeated heavy cavalry charges directly using muskets, bayonets, and hollow squares. In c1250, mounted feudal knights using lance charges dominated unprotected peasant foot soldiers armed with spears and bills. By contrast, at Waterloo in June 1815, Wellington’s disciplined redcoats formed four-rank bayonet squares behind Mont Saint Jean’s ridge, breaking Marshal Ney’s repeated cavalry charges with close-range Brown Bess musket volleys.</p>
+          </div>
+        </div>
+    </article>
 
-  <div class="q-card">
-    <div class="q-hdr"><span>Section B &bull; Question 6 (Option 2): Evaluative Essay</span><span>16 Marks + 4 SPaG = 20 Marks</span></div>
-    <div class="stem">‘Army command had the greatest influence on the outcomes of battles in the period c1250–c1700.’ How far do you agree? Explain your answer.</div>
-    <div class="rubric"><strong>Level 4 (13–16 Marks) + 4 SPaG:</strong> Sustained evaluative argument testing the stated factor against rival factors across the whole named timespan using explicit judgement criteria + accurate specialist terminology.</div>
-    <div class="wagoll">
-      <div class="wagoll-lbl">Grade 9 Model Answer (20 / 20 Marks):</div>
-      <div>Outstanding commanders such as Edward I, Henry V, and Oliver Cromwell repeatedly dictated victory between c1250 and c1700 through ground choice and tactical patience, yet they only succeeded because reliable weapons systems, central state pay, and serious enemy blunders gave them decisive tools to exploit.<br><br>On one hand, individual leadership repeatedly reversed inferior numbers on medieval and early modern fields. At Falkirk (1298), Edward I kept cool tactical control after reckless earls faltered in boggy ground, drawing cavalry clear so archers broke William Wallace’s schiltrons. At Agincourt (1415), Henry V survived Harfleur’s dysentery retreat and carefully sited his 6,000 archers behind sharpened stakes flanked by woods on slick mud. Likewise, at Naseby (1645), Sir Thomas Fairfax hid infantry reserves behind a ridge while Oliver Cromwell’s iron restraint wheeled his Ironsides back onto Royalist foot instead of chasing fleeing horse.<br><br>On the other side, superior weaponry, financial infrastructure, and rival mistakes were equally critical. Neither Edward I nor Henry V could have won without Welsh six-foot yew longbows shooting 10–15 bodkins per minute—nor without paid indenture contracts (from 1327) and Westminster taxes funding the 1645 New Model Army so soldiers stayed drilled and fed. Moreover, Scottish knights deserting Wallace at Falkirk, proud French nobles crushing themselves into Agincourt mud, and Prince Rupert looting Fairfax’s baggage train at Naseby handed victories away.<br><br>Overall, weaponry and state funding built winning armies by c1700, yet decisive commanders remained the vital spark turning good soldiers and ground into historic victories.</div>
-    </div>
-  </div>
+    <article class="ms-question" data-q-id="4" data-rubric-key="edexcel_1hi0.p1_q4_explain_12m">
+      <div class="q-header">
+        <h2>Question 4 — Explain Why</h2>
+        <span class="marks-badge">12 Marks &bull; AO1: 6 marks • AO2: 6 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Explain why the New Model Army won a decisive victory at the Battle of Naseby (1645).</div>
+      <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> disciplined organisation of Cromwell’s Ironsides &bull; Prince Rupert’s cavalry tactics and enemy blunders <em>(plus information of your own)</em></div>
+      
+      <table class="ms-rubric-table" aria-label="Explain Why (Causation / Change) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–3</td><td>Simple or generalised comment about causes or change; limited, unspecific historical knowledge.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">4–6</td><td>Identifies and describes relevant reasons using accurate detail, but analytical links back to the question focus remain implicit or underdeveloped.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">7–9</td><td>Explains causes or change clearly using accurate, relevant knowledge. Note: fewer than three aspects of content caps responses at 8/12.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">10–12</td><td>Analytical explanation with a consistent, directed line of reasoning addressing at least three distinct aspects, supported by precise, wide-ranging knowledge.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Three-aspect ceiling: responses addressing fewer than three distinct aspects of content are capped at Level 3 (max 8/12) even if analytical. Use three PEEL paragraphs with explicit wrap-up links.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>1645 Self-Denying Ordinance and Westminster taxes built Fairfax’s drilled 14,000-strong New Model Army.</li>
+            <li>Cromwell’s 3,600 disciplined Ironsides routed Royalist northern horse and wheeled onto enemy infantry.</li>
+            <li>Prince Rupert broke Ireton’s left wing yet chased two miles to loot baggage wagons near Naseby village.</li>
+            <li>Leaving Royalist foot stripped of flanking horse cover for an hour cost Charles I the battle.</li>
+            <li>Third aspect: Fairfax’s reverse-slope hidden reserves, numerical edge (~14,000 vs ~9,000), and Okey’s dragoons.</li>
+            <li>Okey’s dismounted dragoons fired carbines into exposed Royalist flanks behind Sulby Hedges.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_12m_explain" data-marks="12" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 12/12 Marks</span>
+            <span class="ms-wagoll-wc">267 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One reason the New Model Army won decisively at Naseby in 1645 was the tight discipline and rigorous training of Oliver Cromwell’s Ironsides. Created through the Self-Denying Ordinance and funded reliably by Westminster taxes rather than plunder, Sir Thomas Fairfax’s fourteen-thousand-strong force drilled thoroughly in formation before meeting King Charles. After Cromwell’s three thousand six hundred Ironsides routed Royalist cavalry on the right wing, strict battle discipline kept them together so they reformed cleanly and wheeled back sharply against Charles’s exposed infantry centre. Therefore, Cromwell’s disciplined Ironsides directly caused victory at Naseby.</p>
+            <p>A second reason was Prince Rupert’s reckless cavalry tactics and costly Royalist command blunders. Although Rupert smashed Henry Ireton’s Parliamentarian left wing early in the battle, his riders galloped roughly two miles behind enemy lines chasing loot among Parliament’s baggage wagons near Naseby village. That uncontrolled pursuit stripped Royalist foot soldiers of cavalry protection during the most decisive hour of combat, allowing Cromwell’s returning horse to crush them relentlessly from both flanks. Consequently, Rupert’s mistakes helped cause the New Model Army’s victory at Naseby.</p>
+            <p>A third reason was clever terrain use, coordinated firepower, and stronger numbers under Sir Thomas Fairfax. Outnumbering the Royalist army by roughly fourteen thousand to nine thousand, Fairfax deliberately hid his second-line reserves safely behind a reverse ridge, surprising advancing Royalists who assumed Parliament’s front line had broken. Meanwhile, Colonel John Okey dismounted dragoons behind Sulby Hedges to pour steady carbine fire directly into the advancing Royalist flank. As a result, smart ground use, firepower, and larger numbers combined with Ironside discipline to destroy Charles’s last main field army at Naseby.</p>
+          </div>
+        </div>
+    </article>
 
-  <footer style="margin-top: 14px; border-top: 1px solid #cbd5e1; padding-top: 6px; font-size: 7.4pt; color: #64748b; text-align: center;">
-    Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Limited. Independent commercial publication by The History Revision Hub; not endorsed by Pearson.
-  </footer>
+    <article class="ms-question" data-q-id="5" data-rubric-key="edexcel_1hi0.p1_q56_agree_16m_spag">
+      <div class="q-header">
+        <h2>Question 5 (EITHER) — Evaluative Essay (+4 SPaG)</h2>
+        <span class="marks-badge">16 Marks + 4 SPaG &bull; AO1: 6 marks • AO2: 10 marks • +4 SPaG</span>
+      </div>
+      <div class="q-stem">‘Government conscription was the most important factor changing the experience of civilians in wartime in the period c1900–present.’ How far do you agree? Explain your answer.</div>
+      <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> Military Service Acts (1916, 1939, 1941) &bull; rationing, air raids and 24-hour war reporting <em>(plus information of your own)</em></div>
+      
+      <table class="ms-rubric-table" aria-label="Evaluative Judgement Essay (+4 SPaG) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–4</td><td>Simple or generalised answer with limited knowledge and little attempt to weigh arguments or reach a supported judgement.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">5–8</td><td>Describes relevant developments with accurate knowledge; judgement is simple or unsubstantiated and analytical links stay implicit.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">9–12</td><td>Explains arguments on both sides with accurate knowledge and offers a reasoned judgement. Note: fewer than three distinct aspects caps responses at 11/16.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">13–16</td><td>Sustained analytical evaluation weighing at least three distinct aspects and counter-arguments against clear criteria, supported by wide-ranging precise knowledge and a justified verdict.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Three-aspect ceiling: fewer than three distinct aspects caps responses at Level 3 (max 11/16). Answer EITHER Question 5 OR Question 6 (+4 SPaG).</div>
+      <table class="ms-spag-table" aria-label="SPaG Performance Grid (0–4 Marks)">
+        <thead><tr><th style="width:12%;text-align:center;">SPaG</th><th>SPaG Performance Grid (0–4 Marks)</th></tr></thead>
+        <tbody>
+          <tr style="background:#ffffff;"><td class="ms-mks" style="width:12%;">0</td><td>No rewardable material, or response does not meet the threshold criteria for SPaG.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-mks" style="width:12%;">1</td><td>Threshold performance: spelling and punctuation are reasonably accurate and meaning is generally clear, though specialist terms are limited.</td></tr>
+          <tr style="background:#ffffff;"><td class="ms-mks" style="width:12%;">2–3</td><td>Intermediate performance: spelling and punctuation show considerable accuracy, meaning is consistently clear, and a sound range of historical terms is used.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-mks" style="width:12%;">4</td><td>High performance: spelling and punctuation are consistently accurate with effective control of grammar, using a wide range of specialist historical terms naturally.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>1916 Military Service Act drafted male civilians; ~16,500 COs faced harsh military tribunals and prison.</li>
+            <li>1939–45: smoother draft, fairer civilian CO tribunals, 1941 conscription of unmarried women, National Service to 1960.</li>
+            <li>DORA, rationing until 1954, and ~900,000 WWI munitionettes transformed daily home life.</li>
+            <li>Zeppelin, Blitz, and V1/V2 raids killed over 60,000 WWII civilians; evacuation, blackouts, and Cold War CND fear.</li>
+            <li>Post-1960 volunteer army shifted civilian experience towards 24-hour TV news and the 2003 Iraq protest march.</li>
+            <li>Balanced verdict weighing 1916–60 direct compulsion against century-long Total War and media impact.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_16m_agree" data-marks="16" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 16/16 (+4 SPaG) Marks</span>
+            <span class="ms-wagoll-wc">344 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>I partly agree that government conscription was the most important factor changing civilian wartime experience from c1900 to the present. From 1916 to 1960, compulsory drafts pulled millions of ordinary families directly into uniform, yet Total War air raids, nationwide rationing, and later twenty-four-hour war reporting reshaped civilian life across the whole century.</p>
+            <p>On the one hand, the Military Service Acts altered millions of private lives directly and permanently. After heavy volunteer losses on the Western Front, the 1916 Act forced male civilians into trenches while roughly sixteen thousand five hundred Conscientious Objectors faced hostile military tribunals and hard labour in Dartmoor Prison. In 1939, smoother conscription paired with fairer civilian tribunals for about sixty thousand objectors, and in 1941 Parliament even drafted unmarried women into radar units and war factories, followed by peacetime National Service continuing until 1960.</p>
+            <p>On the other hand, home-front rationing and direct enemy air raids reached every household, including young children and older citizens who were never drafted. Under DORA and wartime controls, governments rationed meat, butter, sugar, clothing, and fuel, keeping some restrictions active until 1954, while nearly nine hundred thousand women entered dangerous munitions factories during the First World War. Even more starkly, Zeppelin raids, the Blitz, and V1 and V2 attacks killed over sixty thousand British civilians in the Second World War, making blackouts, gas masks, and evacuation everyday experiences.</p>
+            <p>A third major shift came after 1960 through modern war reporting and instant global media. Once National Service ended, Britain fought with smaller all-volunteer armies, meaning most civilians encountered conflicts such as Iraq in 2003 through live twenty-four-hour television images rather than official draft letters. That vivid coverage sparked intense public debate over truth and morality and brought one million protesters onto London streets before invasion began.</p>
+            <p>Overall, judging by how directly the state controlled individual duty between 1916 and 1960, conscription was the sharpest personal shock of the era. Across the entire span from c1900 to the present, however, Total War mobilisation, deadly civilian bombing, and modern television news transformed civilian experience just as widely.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="6" data-rubric-key="edexcel_1hi0.p1_q56_agree_16m_spag">
+      <div class="q-header">
+        <h2>Question 6 (OR) — Evaluative Essay (+4 SPaG)</h2>
+        <span class="marks-badge">16 Marks + 4 SPaG &bull; AO1: 6 marks • AO2: 10 marks • +4 SPaG</span>
+      </div>
+      <div class="q-stem">‘Army command had the greatest influence on the outcomes of battles in the period c1250–c1700.’ How far do you agree? Explain your answer.</div>
+      <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> Edward I, Henry V and Oliver Cromwell &bull; weaponry, discipline and enemy errors <em>(plus information of your own)</em></div>
+      
+      <table class="ms-rubric-table" aria-label="Evaluative Judgement Essay (+4 SPaG) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–4</td><td>Simple or generalised answer with limited knowledge and little attempt to weigh arguments or reach a supported judgement.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">5–8</td><td>Describes relevant developments with accurate knowledge; judgement is simple or unsubstantiated and analytical links stay implicit.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">9–12</td><td>Explains arguments on both sides with accurate knowledge and offers a reasoned judgement. Note: fewer than three distinct aspects caps responses at 11/16.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">13–16</td><td>Sustained analytical evaluation weighing at least three distinct aspects and counter-arguments against clear criteria, supported by wide-ranging precise knowledge and a justified verdict.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Three-aspect ceiling: fewer than three distinct aspects caps responses at Level 3 (max 11/16). Answer EITHER Question 5 OR Question 6 (+4 SPaG).</div>
+      <table class="ms-spag-table" aria-label="SPaG Performance Grid (0–4 Marks)">
+        <thead><tr><th style="width:12%;text-align:center;">SPaG</th><th>SPaG Performance Grid (0–4 Marks)</th></tr></thead>
+        <tbody>
+          <tr style="background:#ffffff;"><td class="ms-mks" style="width:12%;">0</td><td>No rewardable material, or response does not meet the threshold criteria for SPaG.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-mks" style="width:12%;">1</td><td>Threshold performance: spelling and punctuation are reasonably accurate and meaning is generally clear, though specialist terms are limited.</td></tr>
+          <tr style="background:#ffffff;"><td class="ms-mks" style="width:12%;">2–3</td><td>Intermediate performance: spelling and punctuation show considerable accuracy, meaning is consistently clear, and a sound range of historical terms is used.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-mks" style="width:12%;">4</td><td>High performance: spelling and punctuation are consistently accurate with effective control of grammar, using a wide range of specialist historical terms naturally.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Strong command: Edward I controlled cavalry at Falkirk; Henry V chose muddy staked ground at Agincourt.</li>
+            <li>Fairfax concealed reserves behind a ridge while Cromwell wheeled disciplined Ironsides at Naseby.</li>
+            <li>Weaponry and discipline: Welsh six-foot yew longbows loosed 10–15 arrows per minute; paid indentures from 1327.</li>
+            <li>Westminster taxation funded drilled 1645 New Model Army redcoats reliably.</li>
+            <li>Enemy errors: Scottish knights fled Falkirk; French nobles jammed Agincourt mud; Rupert chased baggage wagons.</li>
+            <li>Balanced verdict showing command unlocked victories using weapons, funding, and rival mistakes.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_16m_agree" data-marks="16" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 16/16 (+4 SPaG) Marks</span>
+            <span class="ms-wagoll-wc">345 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>I partly agree that army command had the greatest influence on battle outcomes between c1250 and c1700. Leaders such as Edward I, Henry V, and Oliver Cromwell repeatedly turned smaller forces into winners through ground choice and tactical restraint, yet reliable weaponry, paid discipline, and glaring enemy blunders gave those commanders the tools they needed to win.</p>
+            <p>On the one hand, skilled commanders repeatedly decided key medieval and early modern battles under immense pressure. At Falkirk in 1298, Edward I kept control after eager earls stalled in boggy ground, ordering cavalry aside so archers broke Scottish spear rings. At Agincourt in 1415, Henry V placed six thousand archers behind sharpened stakes flanked by thick woods across slick mud. Likewise, at Naseby in 1645, Sir Thomas Fairfax hid reserves behind a reverse ridge while Oliver Cromwell restrained his Ironsides and wheeled them back onto Royalist foot soldiers instead of chasing fleeing riders.</p>
+            <p>On the other hand, weaponry and state-funded discipline underpinned every major English victory across these centuries. Neither Edward I nor Henry V could have halted heavier armoured enemies without trained Welsh and English longbowmen loosing ten to fifteen armour-piercing arrows a minute from six-foot yew bows. By 1645, regular Westminster tax revenues and central administration kept the New Model Army fed, drilled, and reliably paid in uniform redcoats, sustaining battle discipline that earlier feudal levies frequently lacked.</p>
+            <p>A third crucial factor was fatal enemy errors handing decisive battles away on the field. At Falkirk, Scottish knights rode off early and left infantry schiltrons exposed without cavalry protection. At Agincourt, rival French nobles refused cautious plans and packed heavy armour too tightly into narrow muddy killing ground. At Naseby, Prince Rupert wasted King Charles’s strongest horse riding two miles behind enemy lines to loot baggage wagons, leaving Royalist infantry helpless.</p>
+            <p>Overall, judging by what turned resources into victory on the day, commanders remained the vital spark across c1250–c1700. Still, great generals never won battles alone: superior weapons, steady tax pay, and glaring enemy mistakes mattered just as much in deciding who left the field victorious.</p>
+          </div>
+        </div>
+    </article>
+  </section>
+
+    <footer class="ms-footer">
+      HistoryStep • Independent Practice Resource (aligned to Pearson Edexcel GCSE History 1HI0) • Not affiliated with or endorsed by Pearson Education Ltd.
+    </footer>
+  </div>
 </body>
 </html>

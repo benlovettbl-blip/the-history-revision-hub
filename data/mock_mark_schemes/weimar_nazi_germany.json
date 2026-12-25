@@ -1,0 +1,489 @@
+{
+  "unit_id": "weimar_nazi_germany",
+  "board": "edexcel_1hi0",
+  "option_code": "1HI0/31",
+  "unit_title": "Weimar and Nazi Germany, 1918–39",
+  "spec_boundary": "1918–39",
+  "mocks": [
+    {
+      "id": "mock_notebook_1",
+      "wave": "1b",
+      "title": "Mock Paper 1: Early Weimar Instability & Persecution of Disabled People (1918–39)",
+      "paper_html": "public/units/weimar_nazi_germany/mock_notebook_1.html",
+      "ms_html": "public/units/weimar_nazi_germany/mock_notebook_1_mark_scheme.html",
+      "pdf_path": "public/pdfs/mocks/weimar_nazi_germany/mock_notebook_1_mark_scheme.pdf",
+      "total_marks": 52,
+      "spag_marks": 4,
+      "time_label": "1 hour 30 minutes",
+      "marking_overview": "Apply positive best-fit marking across Section A (16 marks) and Section B (36 marks, including 4 SPaG on Question 3d). Zero own knowledge is credited on Question 1; Question 3(b) assesses interpretations only; Question 3(d) requires both interpretations plus comment on how views are conveyed.",
+      "sections": [
+        {
+          "heading": "Section A: Modern Depth Study — Weimar and Nazi Germany, 1918–39 (16 Marks)",
+          "sources_reference": [
+            {
+              "label": "Source A",
+              "provenance": "Speech to the Weimar National Assembly by Hugo Preuss, head of the Constitutional Commission, July 1919.",
+              "excerpt": "“I have often listened to the constitutional debates with real concern, looking at the gentlemen of the Right and fearing they might say: ‘Do you hope to give a parliamentary system to a nation like this, which resists it with every sinew in its body?’ One finds suspicion everywhere; Germans cannot shake off their old political timidity and their submissive deference to the authoritarian state.”"
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "1",
+              "q_label": "Question 1 — Source A Inference",
+              "rubric_key": "edexcel_1hi0.p3_q1_inference_4m",
+              "stem": "Give two things you can infer from Source A about the new Weimar Constitution.",
+              "indicative_content": [
+                "Valid inference: the new constitution faced deep suspicion and hostility from right-wing politicians.",
+                "Support: Preuss listened with “real concern, looking at the gentlemen of the Right” fearing total rejection.",
+                "Valid inference: many Germans were unaccustomed to democracy and still trusted authoritarian rule.",
+                "Support: source notes “Germans cannot shake off their old political timidity” and “deference to the authoritarian state.”",
+                "Zero credit for outside knowledge about Article 48, proportional representation, or the Kapp Putsch."
+              ],
+              "wagoll_paragraphs": [
+                "Inference 1: The Weimar Constitution faced strong hostility from right-wing conservatives from the very start. Details in the source: Hugo Preuss felt “real concern, looking at the gentlemen of the Right” and feared the nation “resists it with every sinew in its body.”",
+                "Inference 2: Many Germans were still unused to parliamentary democracy and preferred authoritarian rule. Details in the source: Preuss says citizens keep “their old political timidity and their submissive deference to the authoritarian state.”"
+              ]
+            },
+            {
+              "q_id": "2",
+              "q_label": "Question 2 — Causation (“Explain why...”)",
+              "rubric_key": "edexcel_1hi0.p3_q2_explain_12m",
+              "stem": "Explain why the Weimar Republic faced significant political instability in the years 1919–23.",
+              "stimulus_bullets": [
+                "The Treaty of Versailles",
+                "The Kapp Putsch"
+              ],
+              "indicative_content": [
+                "June 1919 Treaty of Versailles imposed Article 231 war guilt, £6.6 billion reparations, land loss, and army cuts.",
+                "Nationalists branded democratic leaders November Criminals via the stab-in-the-back myth, undermining trust.",
+                "March 1920 Kapp Putsch saw 5,000 Freikorps seize Berlin when ordered to disband under Versailles limits.",
+                "The Reichswehr refused to fire on Freikorps, forcing ministers to rely on a workers’ general strike.",
+                "Third aspect: left-wing Spartacist revolt, 376 political murders, lenient judges, and the 1923 Munich Putsch.",
+                "Economic turmoil from the 1923 Ruhr occupation and hyperinflation deepened extremist anger against democracy."
+              ],
+              "wagoll_paragraphs": [
+                "One central reason for Weimar political instability between 1919 and 1923 was fierce anger over the June 1919 Treaty of Versailles. Condemned across Germany as a Diktat, the settlement forced the Republic to accept Article 231 war guilt, £6.6 billion in reparations, deep territorial losses, and a tiny army of one hundred thousand men. Right-wing nationalists twisted this humiliation into the Dolchstosslegende, claiming the undefeated army had been stabbed in the back by the November Criminals who signed the Armistice and the treaty. Therefore, Versailles permanently poisoned millions of voters against democratic rule.",
+                "A second major reason was armed rebellion from the Right exposed by the March 1920 Kapp Putsch. After relying on anti-democratic Freikorps brigades to crush the Communist Spartacist Uprising in January 1919, Ebert’s government tried to disband those units to obey Versailles limits. Wolfgang Kapp and five thousand Freikorps marched into Berlin and seized power. Crucially, regular army generals refused to fire on fellow veterans, forcing the elected government to flee to Dresden until a workers’ general strike paralysed the capital. Consequently, the Republic looked dangerously weak without reliable military backing.",
+                "A third reason was violent extremism, biased courts, and severe crisis peaking in 1923. Between 1919 and 1922, right-wing squads such as Organisation Consul murdered three hundred and seventy-six politicians, including Matthias Erzberger and Foreign Minister Walther Rathenau, while conservative judges handed down soft sentences to nationalists. Combined with the 1923 French Ruhr occupation and crippling hyperinflation, public confidence collapsed, encouraging Adolf Hitler’s November 1923 Munich Putsch. Thus, left-wing threats, right-wing terrorism, and economic shock left Weimar democracy deeply fragile throughout 1919–23."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Section B: Sources & Interpretations — Persecution of Disabled People, 1933–39 (36 Marks incl. 4 SPaG)",
+          "sources_reference": [
+            {
+              "label": "Source B",
+              "provenance": "Secret report written by a local public health official in Saxony, December 1935.",
+              "excerpt": "“The implementation of the Law for the Prevention of Hereditarily Diseased Offspring is proceeding smoothly, though we must confront lingering traditional prejudices. In this district, we have processed over eighty applications for compulsory sterilisation this year alone. While some families initially protest out of ignorance, the majority are brought to understand that eliminating hereditary defects is a biological duty to the state. The local courts have been highly cooperative, accepting medical recommendations without delay. However, we require more secure facilities to prevent patients from fleeing before the surgical procedures are completed.”"
+            },
+            {
+              "label": "Source C",
+              "provenance": "Official Nazi propaganda poster published by the Office of Racial Policy in Neues Volk, 1938.",
+              "image_src": "../../images/t4_poster.jpg",
+              "excerpt": "“60,000 Reichsmarks is what this person suffering from a hereditary defect costs the People’s community during his lifetime. Fellow citizen, that is your money too.”"
+            },
+            {
+              "label": "Interpretation 1",
+              "provenance": "From a history of racial policy in Nazi Germany, 1933–39, published in 1998.",
+              "excerpt": "“The persecution of minorities and disabled people under the Nazi regime was fundamentally driven by a deeply ingrained biological and racial ideology. From the moment they seized power, the Nazis utilized the legal system and public health networks to implement eugenics policies. The German medical profession was highly complicit, willingly submitting thousands of patients for compulsory sterilisation. The general public largely conformed to these measures because they had been thoroughly indoctrinated by racial hygiene propaganda in schools and media. This pseudoscience convinced ordinary citizens that sterilising the disabled was essential to protect the purity of the Aryan gene pool.”"
+            },
+            {
+              "label": "Interpretation 2",
+              "provenance": "From a historical study of Nazi social policy, 1933–39, published in 2004.",
+              "excerpt": "“While racial rhetoric was always present, the driving force behind the escalating persecution of disabled people was economic utility. During the Great Depression, the Nazi state sought to justify its welfare cuts by portraying the vulnerable as a parasitic financial burden on the hard-working taxpayer. Propaganda deliberately targeted the cost of care to build resentment among workers who were themselves enduring long hours and low wages. Active resistance to these policies was minimal because the police state successfully silenced dissent. By combining relentless welfare-cost propaganda with closed Hereditary Health Courts between 1933 and 1939, the regime ensured widespread public passivity while hundreds of thousands of vulnerable citizens were forcibly sterilised.”"
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "3a",
+              "q_label": "Question 3(a) — Source Utility (Sources B & C)",
+              "rubric_key": "edexcel_1hi0.p3_q3a_utility_8m",
+              "stem": "How useful are Sources B and C for an enquiry into The persecution of disabled people in Nazi Germany in the years 1933–39? Explain your answer, using Sources B and C and your knowledge of the historical context.",
+              "indicative_content": [
+                "Source B content: over eighty compulsory sterilisation applications processed in one district; courts approve rapidly.",
+                "Source B provenance: secret December 1935 Saxony official report candidly reveals family protests and fleeing patients.",
+                "Source B context: July 1933 Sterilisation Law led to over three hundred thousand forced sterilisations by 1939.",
+                "Source C content: claims one disabled citizen costs sixty thousand Reichsmarks, telling taxpayers it is their money.",
+                "Source C provenance/context: 1938 NSDAP Office of Racial Policy poster aimed to justify welfare cuts during rearmament."
+              ],
+              "wagoll_paragraphs": [
+                "Source B is very useful for showing how compulsory sterilisation operated inside local government by 1935. It details over eighty applications processed in a single Saxony district and shows local courts approving medical demands without delay under the Law for the Prevention of Hereditarily Diseased Offspring. Because it was written as a secret report by a public health official in December 1935 rather than public propaganda, its candid tone makes it trustworthy, especially when it admits some families protested and patients tried to flee. Own knowledge confirms that after July 1933, Hereditary Health Courts forcibly sterilised over three hundred thousand people by 1939 for conditions such as hereditary deafness or epilepsy.",
+                "Source C is also very useful for exposing how Nazi propaganda tried to win public acceptance for persecution. Published in 1938 by the Office of Racial Policy, the poster depicts a disabled man beside a healthy worker and warns citizens that care costs sixty thousand Reichsmarks, adding “that is your money too.” Its clear purpose was to dehumanise disabled people as an expensive drain rather than give an accurate financial picture, so historians cannot trust its figures as neutral fact. However, own knowledge confirms its typicality: school maths problems taught children to calculate asylum costs as Göring’s 1936 Four-Year Plan diverted funds towards rearmament."
+              ]
+            },
+            {
+              "q_id": "3b",
+              "q_label": "Question 3(b) — Main Difference Between Interpretations",
+              "rubric_key": "edexcel_1hi0.p3_q3b_interp_diff_4m",
+              "stem": "What is the main difference between the views? Explain your answer, using details and information from both interpretations.",
+              "indicative_content": [
+                "Core clash: biological racial eugenics ideology versus economic utility and taxpayer resentment.",
+                "Interpretation 1 claims persecution protected “the purity of the Aryan gene pool” through indoctrinated doctors and public.",
+                "Interpretation 2 claims persecution served “economic utility” to justify welfare cuts and silence workers via police terror.",
+                "Zero credit for provenance commentary or own contextual knowledge on Q3(b)."
+              ],
+              "wagoll_paragraphs": [
+                "The main difference is whether Nazi persecution of disabled people was driven mainly by racial ideology or by economic pressure. Interpretation 1 argues policy stemmed from biological eugenics and racial hygiene propaganda convincing doctors and citizens to protect “the purity of the Aryan gene pool.” By contrast, Interpretation 2 claims the main driver was “economic utility,” arguing the state portrayed vulnerable people as a “parasitic financial burden” to justify welfare cuts while relying on the police state to prevent open protest."
+              ]
+            },
+            {
+              "q_id": "3c",
+              "q_label": "Question 3(c) — Why Interpretations Differ",
+              "rubric_key": "edexcel_1hi0.p3_q3c_interp_why_4m",
+              "stem": "Suggest one reason why Interpretations 1 and 2 give different views about The persecution of disabled people in Nazi Germany in the years 1933–39. You may use Sources B and C to help explain your answer.",
+              "indicative_content": [
+                "Historians reached differing interpretations by placing greater weight on different contemporary sources.",
+                "Interpretation 1 reflects medical and legal evidence like Source B calling sterilisation a “biological duty”.",
+                "Interpretation 2 reflects financial propaganda like Source C calculating care costs in Reichsmarks for taxpayers.",
+                "Avoid generic author-bias or publication-date guesses, which cap responses at Level 1."
+              ],
+              "wagoll_paragraphs": [
+                "One reason Interpretations 1 and 2 give different views is that each historian placed greater weight on a different type of primary source. Interpretation 1 draws more heavily on internal medical and court records like Source B, which frames compulsory sterilisation as a “biological duty” backed by compliant doctors eliminating “hereditary defects.” Interpretation 2 instead stresses financial propaganda like Source C, which calculates lifetime care at sixty thousand Reichsmarks to turn struggling German taxpayers against disabled citizens."
+              ]
+            },
+            {
+              "q_id": "3d",
+              "q_label": "Question 3(d) — Evaluative Judgement (Interpretation 2)",
+              "rubric_key": "edexcel_1hi0.p3_q3d_interp_verdict_16m_spag",
+              "stem": "How far do you agree with Interpretation 2 about The persecution of disabled people in Nazi Germany in the years 1933–39? Explain your answer, using both interpretations and your knowledge of the historical context.",
+              "indicative_content": [
+                "Interp 2 conveys cynicism via sharp phrases: “economic utility” and “parasitic financial burden”.",
+                "Evidence for Interp 2: Four-Year Plan rearmament priorities, cut welfare budgets, frozen wages under DAF, police terror.",
+                "Interp 1 conveys ideological conviction via wording: “deeply ingrained biological and racial ideology”.",
+                "Evidence for Interp 1: Mein Kampf eugenics, July 1933 Sterilisation Law, Bernhard Rust’s Race Studies curriculum.",
+                "Broader 1933–39 persecution of Roma, homosexuals, and Jews proves racial ideology outweighed pure cost saving.",
+                "Balanced verdict: economic arguments shaped propaganda and compliance, yet racial ideology drove the core policy."
+              ],
+              "wagoll_paragraphs": [
+                "I partly agree with Interpretation 2 that economic arguments and police intimidation played a powerful role in shaping persecution of disabled people between 1933 and 1939, although Interpretation 1 identifies the deeper ideological force driving Nazi policy.",
+                "On the one hand, Interpretation 2 presents a convincing argument grounded in Nazi economic policy and propaganda. The 2004 study uses sharp, cynical phrasing such as “economic utility” and “parasitic financial burden” to expose how the regime targeted ordinary workers’ pockets. After the Great Depression, Hitler prioritised rearmament under Göring’s 1936 Four-Year Plan, squeezing state welfare budgets while Robert Ley’s German Labour Front kept wages low and working hours long. Source C confirms this message directly by warning taxpayers that caring for one hereditarily ill citizen cost sixty thousand Reichsmarks. Combined with closed Hereditary Health Courts and Gestapo terror silencing public critics, financial propaganda helped keep ordinary Germans passive as hundreds of thousands were sterilised.",
+                "On the other hand, Interpretation 1 shows forcefully that money alone cannot explain Nazi persecution. The 1998 history uses firm, absolute wording such as “deeply ingrained biological and racial ideology” and “pseudoscience” to highlight core Nazi beliefs written years earlier in Mein Kampf. Within six months of Hitler taking power, the July 1933 Law for the Prevention of Hereditarily Diseased Offspring forced over three hundred thousand men and women into sterilisation by 1939. As Source B reveals, doctors and judges enforced measures as a “biological duty,” supported by Bernhard Rust’s schools teaching Race Studies. Moreover, pre-war persecution of other groups proves ideology outweighed savings: between 1933 and 1939, the regime imprisoned Roma, Sinti, and homosexual men under revised Paragraph 175 in camps like Sachsenhausen, passed the 1935 Nuremberg Laws against Jews, and unleashed November 1938 Kristallnacht—destroying productive businesses solely to purify the racial state.",
+                "Overall, judging by what motivated policy from the start rather than how propaganda sold it to taxpayers, Interpretation 1 is slightly stronger. Economic pressure and fear of the Gestapo clearly reinforced public compliance and shaped posters like Source C. Yet biological racial ideology set the regime’s goals from 1933 onwards, making Interpretation 2 a partial rather than complete explanation of persecution before 1939."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mock_notebook_2",
+      "wave": "1b",
+      "title": "Mock Paper 2: Weimar Culture & Religious Opposition (1918–39)",
+      "paper_html": "public/units/weimar_nazi_germany/mock_notebook_2.html",
+      "ms_html": "public/units/weimar_nazi_germany/mock_notebook_2_mark_scheme.html",
+      "pdf_path": "public/pdfs/mocks/weimar_nazi_germany/mock_notebook_2_mark_scheme.pdf",
+      "total_marks": 52,
+      "spag_marks": 4,
+      "time_label": "1 hour 30 minutes",
+      "marking_overview": "Apply positive best-fit marking across Section A (16 marks) and Section B (36 marks, including 4 SPaG on Question 3d). Zero own knowledge is credited on Question 1; Question 3(b) assesses interpretations only; Question 3(d) requires both interpretations plus comment on how views are conveyed.",
+      "sections": [
+        {
+          "heading": "Section A: Modern Depth Study — Weimar and Nazi Germany, 1918–39 (16 Marks)",
+          "sources_reference": [
+            {
+              "label": "Source A",
+              "provenance": "Letter written by a traditionalist schoolmaster, Bernhard Rust, living in Hanover, October 1927.",
+              "excerpt": "“This city, once so quiet, is now infested with modernism. The women cut their hair like boys, wear painted faces, and smoke openly in the cafés. At the local gallery, the beautiful landscapes have been replaced by disgusting, distorted paintings by Dix and Grosz, which highlight only the dirt and depravity of our nation. The local theater is presenting plays that mock our traditional German values. When I speak out, my colleagues tell me that this is ‘freedom of expression’ guaranteed by our new constitution. If this is the ‘Golden Age’ that Stresemann speaks of, it is an age of moral decline and the death of German culture.”"
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "1",
+              "q_label": "Question 1 — Source A Inference",
+              "rubric_key": "edexcel_1hi0.p3_q1_inference_4m",
+              "stem": "Give two things you can infer from Source A about cultural changes in the Weimar Republic.",
+              "indicative_content": [
+                "Valid inference: bold modern culture angered traditional conservatives who saw it as moral decay.",
+                "Support: author calls Dix and Grosz paintings “disgusting, distorted” and warns of “the death of German culture.”",
+                "Valid inference: the Weimar Constitution legally protected new forms of artistic freedom against censorship.",
+                "Support: colleagues tell the author “this is ‘freedom of expression’ guaranteed by our new constitution.”",
+                "Zero credit for outside knowledge about Bauhaus, Metropolis, or Nazi book burnings."
+              ],
+              "wagoll_paragraphs": [
+                "Inference 1: Cultural changes angered traditionalists who saw modern art and fashions as moral decline. Details in the source: The author condemns works by Dix and Grosz as “disgusting, distorted paintings” and calls it “an age of moral decline.”",
+                "Inference 2: New artistic freedom was protected by Weimar law despite criticism. Details in the source: His colleagues remind him that modern plays and art are “guaranteed by our new constitution” under freedom of expression."
+              ]
+            },
+            {
+              "q_id": "2",
+              "q_label": "Question 2 — Causation (“Explain why...”)",
+              "rubric_key": "edexcel_1hi0.p3_q2_explain_12m",
+              "stem": "Explain why there was a \"Golden Age\" of cultural development in Weimar Germany in the years 1924–29.",
+              "stimulus_bullets": [
+                "Expressionism",
+                "The Bauhaus school"
+              ],
+              "indicative_content": [
+                "Abolition of Kaiser’s strict censorship freed playwrights like Bertolt Brecht to stage political satire openly.",
+                "Expressionism and New Objectivity artists such as Otto Dix and George Grosz captured grim post-war reality.",
+                "Walter Gropius’s Bauhaus design school in Weimar and Dessau pioneered functional glass, steel, and concrete.",
+                "Third aspect: Stresemann’s Rentenmark, Dawes Plan US loans, and rising wages funded museums and cinema.",
+                "State and municipal grants backed UFA studios and Fritz Lang’s 1927 science-fiction film Metropolis."
+              ],
+              "wagoll_paragraphs": [
+                "One reason for the Weimar cultural boom between 1924 and 1929 was the freedom unlocked by ending imperial censorship and encouraging Expressionism. Unlike the Kaiser’s police, the Weimar Constitution guaranteed freedom of speech and artistic expression. Artists seized that freedom to paint harsh, honest scenes of modern Germany rather than patriotic myths. Expressionist and New Objectivity painters such as Otto Dix and George Grosz showed injured war veterans, poverty, and greedy elites in sharp, unflinching style, while playwrights like Bertolt Brecht satirised society on Berlin stages. Therefore, constitutional freedom and Expressionism directly powered bold cultural innovation.",
+                "A second reason was the pioneering influence of the Bauhaus school in design and architecture. Founded by Walter Gropius in Weimar in 1919 before moving to Dessau in 1925, the Bauhaus rejected ornate imperial palaces in favour of clean, practical lines using glass, steel, and concrete. Its teachers combined fine art with everyday craft, designing affordable chairs, lamps, and public housing estates suited to modern industrial cities. Consequently, Bauhaus ideas gave Germany worldwide influence across architecture and design during the late 1920s.",
+                "A third reason was economic recovery under Gustav Stresemann after 1924. Stabilising the currency with the Rentenmark and Reichsmark, backed by eight hundred million gold marks in American Dawes Plan loans, restored confidence and raised real wages in towns. City councils gained budgets to subsidise public galleries, opera houses, and theatres, while urban workers had spare cash and shorter hours for radio, cabaret, and mass cinema. That prosperity supported UFA film studios and landmark productions such as Fritz Lang’s 1927 science-fiction masterpiece Metropolis, sustaining Weimar’s cultural Golden Age."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Section B: Sources & Interpretations — Religious Opposition, 1933–39 (36 Marks incl. 4 SPaG)",
+          "sources_reference": [
+            {
+              "label": "Source B",
+              "provenance": "Secret Gestapo report on religious attitudes in Upper Bavaria, July 1937.",
+              "excerpt": "“We must report that the influence of the Catholic Church on the rural population remains unbroken. The Nazi spirit cannot penetrate these districts because the local population is entirely under the influence of the priests. These people prefer to believe what the priests say from the pulpit rather than the words of our best party speakers. When our officials attempted to remove crucifixes from the local schoolrooms, women gathered in protest, and we had to restore them to prevent civil unrest. The Concordat prevents us from making direct arrests of these priests during church services, which they exploit to spread subtle criticisms of the government’s youth policies.”"
+            },
+            {
+              "label": "Source C",
+              "provenance": "Sermon preached by Pastor Martin Niemöller in Berlin, June 1937.",
+              "excerpt": "“We have no more desire than our fathers to stand in judgment over our rulers, but we must obey God rather than men. Our brother pastors are being arrested because they spoke the truth. The government’s Reich Church seeks to replace the Cross of Christ with the Swastika, and to force our children into youth organisations that teach them to worship a man. We are told that if we remain silent, the Church will have peace. But I say to you, a silent Church is a dead Church. We must speak out, even if it leads us to the concentration camps.”"
+            },
+            {
+              "label": "Interpretation 1",
+              "provenance": "Dr. Elizabeth Wilmott, The Third Reich (1997).",
+              "excerpt": "“The Christian Churches in Germany were largely successful in resisting the Nazi regime’s attempts to achieve total control over religious life. Despite intense pressure, both the Catholic and Protestant Churches prevented the total Nazification of their institutions. The Concordat of 1933 protected the Catholic Church’s independence, and when Hitler broke this agreement, the Pope’s encyclical Mit Brennender Sorge was successfully read in churches across the nation, showing the limits of Nazi power. In the Protestant Church, the Confessing Church led a brave struggle that prevented Ludwig Müller’s Reich Church from dominating German Protestants, proving that religious faith remained a powerful barrier to totalitarian control.”"
+            },
+            {
+              "label": "Interpretation 2",
+              "provenance": "Professor Richard Bessel, Coercion and Consent (2004).",
+              "excerpt": "“Christian opposition to the Nazi regime was extremely limited, defensive, and ultimately failed to challenge the wider atrocities of the state. The vast majority of church leaders conformed to the regime because they shared Hitler’s hatred of communism and feared the destruction of their institutions. When pastors like Niemöller spoke out, their protests were strictly limited to defending church independence and religious education; they did not protest against the police state, the banning of political parties, or the persecution of the Jews. The state successfully neutralized the churches through selective terror, arresting outspoken individuals while leaving the broader, compliant institutions intact.”"
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "3a",
+              "q_label": "Question 3(a) — Source Utility (Sources B & C)",
+              "rubric_key": "edexcel_1hi0.p3_q3a_utility_8m",
+              "stem": "How useful are Sources B and C for an enquiry into Religious opposition to the Nazi regime in the years 1933–39? Explain your answer, using Sources B and C and your knowledge of the historical context.",
+              "indicative_content": [
+                "Source B content: rural Bavaria resists Nazi speakers; women force officials to restore schoolroom crucifixes.",
+                "Source B provenance: secret July 1937 Gestapo report candidly admits Nazi frustration rather than hiding dissent.",
+                "Source B context: Hitler broke the 1933 Concordat by closing Catholic schools and arresting harassing priests.",
+                "Source C content: Niemöller defies the Reich Church replacing the Cross with the Swastika, risking camp arrest.",
+                "Source C provenance/context: June 1937 Berlin sermon matches six thousand Confessing pastors and Niemöller’s arrest."
+              ],
+              "wagoll_paragraphs": [
+                "Source B is very useful for showing strong rural Catholic loyalty and everyday resistance in southern Germany. It reveals that Upper Bavarian villagers trusted priests above Nazi speakers and that women protested until officials restored crucifixes to local schoolrooms. Because it is a confidential Gestapo report from July 1937 rather than public propaganda, its honest admission that Nazi influence “cannot penetrate” strengthens its reliability. One rural district cannot speak for all Germany, yet own knowledge confirms Hitler repeatedly breached the July 1933 Concordat by shutting Catholic schools and youth groups, provoking widespread anger across Catholic communities.",
+                "Source C is equally useful for showing the courage and specific motives behind Protestant opposition. Preached in Berlin in June 1937, Pastor Martin Niemöller refuses to let Ludwig Müller’s Reich Church “replace the Cross of Christ with the Swastika” and warns congregations that “a silent Church is a dead Church.” Spoken publicly from the pulpit by a founder of the Confessing Church, its bold tone clearly reveals spiritual defiance against Nazi interference in Christian teaching and youth, though it speaks only for outspoken dissenters rather than compliant clergy. Own knowledge verifies the real danger: roughly six thousand pastors joined the Confessing Church, and Gestapo agents arrested Niemöller in July 1937, sending him to Sachsenhausen and Dachau."
+              ]
+            },
+            {
+              "q_id": "3b",
+              "q_label": "Question 3(b) — Main Difference Between Interpretations",
+              "rubric_key": "edexcel_1hi0.p3_q3b_interp_diff_4m",
+              "stem": "What is the main difference between the views? Explain your answer, using details and information from both interpretations.",
+              "indicative_content": [
+                "Core clash: successful resistance preserving independence versus narrow, defensive compliance failing to stop atrocities.",
+                "Interpretation 1 highlights the Concordat, Mit Brennender Sorge, and Confessing Church blocking total Nazification.",
+                "Interpretation 2 argues most leaders conformed out of anti-communism and stayed silent on wider state terror.",
+                "Zero credit for provenance commentary or own contextual knowledge on Q3(b)."
+              ],
+              "wagoll_paragraphs": [
+                "The main difference is whether Germany’s Christian churches effectively resisted Nazi control or largely conformed and failed to oppose the dictatorship. Interpretation 1 argues both churches remained “a powerful barrier to totalitarian control,” pointing to the Pope’s encyclical Mit Brennender Sorge and the Confessing Church stopping Ludwig Müller’s Reich Church. By contrast, Interpretation 2 contends opposition was “extremely limited, defensive,” noting leaders shared Hitler’s anti-communism and never protested against the police state, banned parties, or Jewish persecution."
+              ]
+            },
+            {
+              "q_id": "3c",
+              "q_label": "Question 3(c) — Why Interpretations Differ",
+              "rubric_key": "edexcel_1hi0.p3_q3c_interp_why_4m",
+              "stem": "Suggest one reason why Interpretations 1 and 2 give different views about Religious opposition to the Nazi regime in the years 1933–39. You may use Sources B and C to help explain your answer.",
+              "indicative_content": [
+                "Historians judge religious opposition differently by weighting separate evidence visible in Sources B and C.",
+                "Interpretation 1 aligns with Source B’s local Catholics defending crucifixes and resisting Nazi youth propaganda.",
+                "Interpretation 2 aligns with Source C’s statement that pastors had no wish “to stand in judgment over our rulers.”",
+                "Avoid generic claims about author bias, nationality, or publication date, which cap at Level 1."
+              ],
+              "wagoll_paragraphs": [
+                "One reason Interpretations 1 and 2 differ is that each historian measures resistance using different evidence from Sources B and C. Interpretation 1 emphasises church survival and local defiance, matching Source B where Bavarian Catholics forced Nazi officials to restore schoolroom crucifixes and ignored Party speakers. Interpretation 2 instead tests whether clergy challenged the wider dictatorship, matching Source C where Niemöller explicitly declares pastors have no wish “to stand in judgment over our rulers” outside defending church faith and youth."
+              ]
+            },
+            {
+              "q_id": "3d",
+              "q_label": "Question 3(d) — Evaluative Judgement (Interpretation 2)",
+              "rubric_key": "edexcel_1hi0.p3_q3d_interp_verdict_16m_spag",
+              "stem": "How far do you agree with Interpretation 2 about Religious opposition to the Nazi regime in the years 1933–39? Explain your answer, using both interpretations and your knowledge of the historical context.",
+              "indicative_content": [
+                "Richard Bessel conveys limited impact through crisp words: “extremely limited, defensive” and “selective terror”.",
+                "Evidence for Interp 2: shared anti-communism, 1933 Concordat dissolving Centre Party, silence on 1935 Nuremberg Laws.",
+                "Elizabeth Wilmott conveys spiritual strength via phrasing: “brave struggle” and “powerful barrier to totalitarian control”.",
+                "Evidence for Interp 1: Pastors’ Emergency League, six thousand Confessing pastors, Pope’s 1937 Mit Brennender Sorge.",
+                "Gestapo arrested over eight hundred Confessing pastors and harassed hundreds of Catholic priests before 1939.",
+                "Balanced verdict: churches blocked full Nazification of worship, yet largely complied politically with Hitler’s state."
+              ],
+              "wagoll_paragraphs": [
+                "I largely agree with Interpretation 2 that Christian opposition between 1933 and 1939 remained narrow, defensive, and unable to challenge wider Nazi crimes, though Interpretation 1 rightly shows that churches blocked total Nazification of worship.",
+                "On the one hand, Interpretation 2 offers a convincing judgement supported by clear historical evidence. Professor Richard Bessel selects sharp, sceptical phrasing such as “extremely limited, defensive” and “selective terror” to expose the gap between protecting pulpits and opposing dictatorship. In 1933, many Catholic and Protestant leaders welcomed Hitler’s pledge to crush communism and defend morality. The Vatican signed the July 1933 Concordat, trading the Catholic Centre Party’s political voice for promised church freedom. Even in Source B, Bavarian women resisted removing crucifixes and Nazi youth interference rather than protesting banned trade unions or concentration camps. Similarly, official church hierarchies stayed publicly silent over the 1935 Nuremberg Laws and the November 1938 Kristallnacht pogrom, while over eight hundred Confessing pastors and hundreds of Catholic priests faced arrest, fines, or staged trials to deter bolder defiance.",
+                "On the other hand, Interpretation 1 shows why historians still credit the churches with meaningful spiritual resistance. Dr. Elizabeth Wilmott uses respectful, resolute terms such as “brave struggle” and “powerful barrier to totalitarian control” to highlight real limits on Gleichschaltung. When Reich Bishop Ludwig Müller pushed the Aryan Paragraph into Protestant churches, Martin Niemöller and Dietrich Bonhoeffer formed the Pastors’ Emergency League and the Confessing Church in 1934, winning around six thousand pastors away from the pro-Nazi Reich Church. Likewise, after Hitler broke the Concordat by closing Catholic schools and arresting clergy, Pope Pius XI smuggled his 1937 encyclical Mit Brennender Sorge into Germany, read openly from pulpits nationwide to condemn Nazi treaty breaches and racial worship.",
+                "Overall, judging opposition by whether it threatened Nazi political power or defended persecuted minorities, Interpretation 2 carries greater weight. Brave dissenters saved Christian worship from total takeover, and isolated figures like Bonhoeffer looked further ahead. Yet because both major churches acted mainly to protect their own institutions while accepting Hitler’s dictatorship outside the churchyard, they never mounted a serious political challenge before 1939."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mock_notebook_3",
+      "wave": "1b",
+      "title": "Mock Paper 3: End of the Kaiser & Nazi Youth Policies (1918–39)",
+      "paper_html": "public/units/weimar_nazi_germany/mock_notebook_3.html",
+      "ms_html": "public/units/weimar_nazi_germany/mock_notebook_3_mark_scheme.html",
+      "pdf_path": "public/pdfs/mocks/weimar_nazi_germany/mock_notebook_3_mark_scheme.pdf",
+      "total_marks": 52,
+      "spag_marks": 4,
+      "time_label": "1 hour 30 minutes",
+      "marking_overview": "Apply positive best-fit marking across Section A (16 marks) and Section B (36 marks, including 4 SPaG on Question 3d). Zero own knowledge is credited on Question 1; Question 3(b) assesses interpretations only; Question 3(d) requires both interpretations plus comment on how views are conveyed.",
+      "sections": [
+        {
+          "heading": "Section A: Modern Depth Study — Weimar and Nazi Germany, 1918–39 (16 Marks)",
+          "sources_reference": [
+            {
+              "label": "Source A",
+              "provenance": "Papers of Jan Smuts, a South African politician who visited Berlin in late November 1918.",
+              "excerpt": "“The motherland of our European civilisation lies in complete ruins, exhausted by the most terrible struggle in history, with its peoples broken, starving, and despairing from sheer nervous exhaustion, mechanically struggling forward along the paths of anarchy and civil war. The Kaiser has fled, leaving no authority behind. Armed workers’ and soldiers’ councils are taking over the municipal buildings, and the provisional government has no real power to maintain order.”"
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "1",
+              "q_label": "Question 1 — Source A Inference",
+              "rubric_key": "edexcel_1hi0.p3_q1_inference_4m",
+              "stem": "Give two things you can infer from Source A about the situation in Germany in November 1918.",
+              "indicative_content": [
+                "Valid inference: German civilians were physically broken and suffering severe hunger by November 1918.",
+                "Support: Smuts describes the people as “broken, starving, and despairing from sheer nervous exhaustion.”",
+                "Valid inference: the Kaiser’s departure created a dangerous power vacuum and revolutionary disorder.",
+                "Support: source notes “the Kaiser has fled, leaving no authority behind” while armed councils took buildings.",
+                "Zero credit for outside knowledge about Kiel Mutiny, Treaty of Versailles, or Spartacist Uprising."
+              ],
+              "wagoll_paragraphs": [
+                "Inference 1: Ordinary Germans were suffering extreme exhaustion and hunger at the end of the war. Details in the source: Jan Smuts calls the population “broken, starving, and despairing from sheer nervous exhaustion.”",
+                "Inference 2: Central authority collapsed into revolutionary unrest after the Kaiser left. Details in the source: The source states “the Kaiser has fled, leaving no authority behind” and “armed workers’ and soldiers’ councils are taking over the municipal buildings.”"
+              ]
+            },
+            {
+              "q_id": "2",
+              "q_label": "Question 2 — Causation (“Explain why...”)",
+              "rubric_key": "edexcel_1hi0.p3_q2_explain_12m",
+              "stem": "Explain why there was political unrest and the abdication of the Kaiser at the end of the War in 1918.",
+              "stimulus_bullets": [
+                "Military defeat / the blockade",
+                "The Kiel Mutiny"
+              ],
+              "indicative_content": [
+                "Failed Spring 1918 Ludendorff Offensive and two million US troops forced Hindenburg to admit defeat.",
+                "British naval blockade cut food imports, contributing to roughly 750,000 civilian deaths from hunger and illness.",
+                "Naval mutiny at Wilhelmshaven spread to Kiel on 3–4 November 1918, forming armed sailors’ councils.",
+                "Revolutionary councils spread rapidly across Hamburg, Munich, and Berlin, breaking imperial obedience.",
+                "Third aspect: Woodrow Wilson insisted Allies would not deal with the Kaiser, pushing elites towards abdication.",
+                "Fearing Bolshevik revolution, Ebert and Prince Max pushed Wilhelm II out on 9 November 1918."
+              ],
+              "wagoll_paragraphs": [
+                "One key reason for unrest and abdication in 1918 was imminent military defeat alongside severe suffering from the British naval blockade. After Germany’s Spring 1918 offensive stalled and fresh American troops strengthened Allied attacks on the Western Front, Generals Hindenburg and Ludendorff admitted in September that the war was lost. Meanwhile, Britain’s naval blockade had starved German cities since 1914, reducing rations to turnips and contributing to around seven hundred and fifty thousand civilian deaths from malnutrition and disease alongside the 1918 influenza outbreak. Therefore, hungry civilians lost faith in victory propaganda and turned angrily against imperial leaders.",
+                "A second immediate trigger was the Kiel Mutiny sparking nationwide revolution. In late October 1918, naval commanders ordered ships out from Wilhelmshaven for a hopeless final battle against the Royal Navy. Sailors refused to fight, and mutiny spread to Kiel on 3 and 4 November 1918, where sailors and dockworkers freed comrades and formed armed workers’ and soldiers’ councils. Within days, similar councils took over Hamburg, Munich, and Berlin, stripping the Kaiser’s officials of control and turning protests into open revolution.",
+                "A third reason was Allied peace demands combined with moderate politicians fearing a Bolshevik-style takeover. President Woodrow Wilson made clear that peace talks required democratic reform and the removal of Kaiser Wilhelm II, convincing ordinary citizens that Wilhelm personally blocked an end to fighting. On 9 November 1918, fearing extreme communists would seize Berlin streets, Prince Max of Baden announced the Kaiser’s abdication and handed power to Social Democrat Friedrich Ebert to proclaim a republic and negotiate an armistice."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Section B: Sources & Interpretations — Success of Nazi Youth Policies, 1933–39 (36 Marks incl. 4 SPaG)",
+          "sources_reference": [
+            {
+              "label": "Source B",
+              "provenance": "Photograph showing members of the League of German Maidens (BDM) during rural farm service, c. 1937.",
+              "image_src": "../../images/bdm_domestic_skills.jpg",
+              "excerpt": "Uniformed BDM girls carrying wooden hay pitchforks during compulsory rural agricultural service on a German farm."
+            },
+            {
+              "label": "Source C",
+              "provenance": "Secret report by the Social Democratic Party in exile (SOPADE), 1938.",
+              "excerpt": "“We must report that enthusiasm for the Hitler Youth is declining rapidly. Now that membership has been made compulsory, the teenagers view the meetings as a boring chore rather than an exciting adventure. The boys are highly rebellious against the military drill and the constant marching in the mud. In this district, usually only a third of the group appears for roll-call. At evening meetings, it is a great event if 20 turn up out of 80, but usually there are only about 10 or 12. The youth leaders, who are barely older than the members, act with arrogance, which causes deep resentment. Many parents are secretly supporting their children’s absenteeism to protect them from this mind-numbing militarism.”"
+            },
+            {
+              "label": "Interpretation 1",
+              "provenance": "Dr. Klaus Fischer, Indoctrinating a Generation (1995).",
+              "excerpt": "“The Nazi regime was highly successful in achieving its primary aim of controlling and brainwashing the minds of the younger generation. By coordinating both the school curriculum and leisure time, the state successfully isolated children from traditional family and religious influences. The Hitler Youth and the BDM met strong emotional needs for community, adventure, and belonging among teenagers. The constant physical training, ideological lectures, and military drilling successfully produced a generation of fanatical, loyal supporters of Adolf Hitler. Even when the war broke out, this indoctrination ensured that young Germans conformed and fought with unmatched fanaticism, proving that the Nazification of the youth was a complete success.”"
+            },
+            {
+              "label": "Interpretation 2",
+              "provenance": "Dr. Arno Kitson, Youth and Rebellion in the Third Reich (2001).",
+              "excerpt": "“The Nazification of German youth was only a superficial success that masked growing boredom, resentment, and active rebellion. While the regime succeeded in forcing millions of teenagers into its youth organisations through compulsory membership laws in 1936, it failed to win their hearts and minds. As the 1930s progressed, the Hitler Youth became increasingly militarized, and the exciting camping trips were replaced by repetitive, grueling military drill. This led to massive absenteeism, passive non-conformity, and the rise of illegal, breakaway youth groups like the Edelweiss Pirates and the Swing Youth. These groups deliberately rejected Nazi discipline, proving that the regime’s youth policies had failed to secure total control.”"
+            }
+          ],
+          "questions": [
+            {
+              "q_id": "3a",
+              "q_label": "Question 3(a) — Source Utility (Sources B & C)",
+              "rubric_key": "edexcel_1hi0.p3_q3a_utility_8m",
+              "stem": "How useful are Sources B and C for an enquiry into The success of Nazi youth policies in the years 1933–39? Explain your answer, using Sources B and C and your knowledge of the historical context.",
+              "indicative_content": [
+                "Source B content: uniformed BDM girls carry pitchforks on rural farm service, showing physical training aims.",
+                "Source B provenance: official c. 1937 staged photo projects cheerful unity, hiding private dislike of farm chores.",
+                "Source B context: BDM prepared girls for motherhood and duty under Kinder, Küche, Kirche alongside Landjahr work.",
+                "Source C content: attendance drops to ten or twenty out of eighty due to mud marching and arrogant leaders.",
+                "Source C provenance/context: secret 1938 SOPADE report exposes hidden discontent after December 1936 compulsory law."
+              ],
+              "wagoll_paragraphs": [
+                "Source B is useful for showing Nazi aims for girls inside the League of German Maidens during the late 1930s. The photograph shows uniformed BDM teenagers walking in step carrying wooden hay pitchforks beside farm buildings, demonstrating how the regime promoted healthy outdoor labour and rural Landjahr service alongside domestic skills for future mothers under Kinder, Küche, Kirche. However, as an official photograph taken around 1937 to advertise cheerful unity and Volksgemeinschaft duty, it is clearly staged and conceals middle-class girls who resented exhausting farm chores or missed rival church and Scout clubs banned after 1933.",
+                "Source C is also very useful for revealing hidden youth boredom and truancy after membership became compulsory under the December 1936 Hitler Youth Law. Compiled in 1938 by underground Social Democratic informants, this secret report notes barely ten to twenty boys out of eighty attended evening meetings because teenagers hated endless marching in the mud and arrogant older squad leaders, backed quietly by protective parents. Because SOPADE wrote privately from exile rather than under Nazi censorship, it uncovers discontent hidden from official press photos, though exiled socialists naturally emphasised signs of anti-Nazi resistance. Own knowledge confirms this growing dissatisfaction drove many working-class teenagers towards defiant groups such as the Edelweiss Pirates by the late 1930s."
+              ]
+            },
+            {
+              "q_id": "3b",
+              "q_label": "Question 3(b) — Main Difference Between Interpretations",
+              "rubric_key": "edexcel_1hi0.p3_q3b_interp_diff_4m",
+              "stem": "What is the main difference between the views? Explain your answer, using details and information from both interpretations.",
+              "indicative_content": [
+                "Core clash: complete indoctrination of loyal supporters versus superficial compliance masked by boredom and rebellion.",
+                "Interpretation 1 claims control of schools and leisure produced “fanatical, loyal supporters of Adolf Hitler.”",
+                "Interpretation 2 claims compulsory drill caused “massive absenteeism” and illegal groups like Edelweiss Pirates.",
+                "Zero credit for provenance commentary or own contextual knowledge on Q3(b)."
+              ],
+              "wagoll_paragraphs": [
+                "The main difference is whether Nazi youth policies won deep loyalty or achieved only shallow control undermined by growing rebellion. Interpretation 1 argues the regime achieved “a complete success,” coordinating schools and leisure to raise a generation of “fanatical, loyal supporters of Adolf Hitler.” By contrast, Interpretation 2 calls Nazification “only a superficial success,” arguing compulsory military drill after 1936 produced “massive absenteeism” and breakaway groups like the Edelweiss Pirates and Swing Youth rejecting Nazi discipline."
+              ]
+            },
+            {
+              "q_id": "3c",
+              "q_label": "Question 3(c) — Why Interpretations Differ",
+              "rubric_key": "edexcel_1hi0.p3_q3c_interp_why_4m",
+              "stem": "Suggest one reason why Interpretations 1 and 2 give different views about The success of Nazi youth policies in the years 1933–39. You may use Sources B and C to help explain your answer.",
+              "indicative_content": [
+                "Historians reached opposing conclusions by weighting contrasting types of primary evidence.",
+                "Interpretation 1 aligns with visual official evidence like Source B projecting disciplined, enthusiastic BDM unity.",
+                "Interpretation 2 aligns with underground SOPADE intelligence like Source C detailing truancy and dislike of drill.",
+                "Avoid generic author-bias or publication-date guesses, which cap responses at Level 1."
+              ],
+              "wagoll_paragraphs": [
+                "One reason Interpretations 1 and 2 give different views is that each historian places weight on contrasting primary sources. Interpretation 1 draws more heavily on official records and celebratory images like Source B, where uniformed BDM girls appear healthy, united, and eager to serve Germany together. Interpretation 2 instead focuses on underground reports like Source C, which capture plummeting evening attendance, resentment towards arrogant youth leaders, and teenagers turning against compulsory military drill."
+              ]
+            },
+            {
+              "q_id": "3d",
+              "q_label": "Question 3(d) — Evaluative Judgement (Interpretation 2)",
+              "rubric_key": "edexcel_1hi0.p3_q3d_interp_verdict_16m_spag",
+              "stem": "How far do you agree with Interpretation 2 about The success of Nazi youth policies in the years 1933–39? Explain your answer, using both interpretations and your knowledge of the historical context.",
+              "indicative_content": [
+                "Arno Kitson conveys disillusionment via phrasing: “only a superficial success” and “repetitive, grueling military drill”.",
+                "Evidence for Interp 2: December 1936 Hitler Youth Law, 1939 decree, Edelweiss Pirates, and urban Swing Youth.",
+                "Klaus Fischer conveys conformity via firm wording: “controlling and brainwashing” and “complete success”.",
+                "Evidence for Interp 1: over seven million members by 1939, 97 per cent teachers in Nazi League, Race Studies.",
+                "Balanced verdict: subcultures disproved total control, yet schooling and youth groups still moulded most teenagers."
+              ],
+              "wagoll_paragraphs": [
+                "I partly agree with Interpretation 2 that compulsory Hitler Youth rules bred growing boredom and visible rebellion by 1939, though Interpretation 1 remains convincing that Nazi schooling and youth leagues still shaped the vast majority of German teenagers.",
+                "On the one hand, Interpretation 2 convincingly highlights cracks beneath official Nazi rallies. Dr. Arno Kitson uses sceptical, deflationary phrasing such as “only a superficial success” and “repetitive, grueling military drill” to reveal declining enthusiasm once choice disappeared. After Baldur von Schirach banned Scout and church clubs, the December 1936 Hitler Youth Law and March 1939 decree forced teenagers to attend. Early campfires and sport gave way to rifle practice and long lectures. As Source C documents, arrogant young leaders and constant marching triggered widespread absenteeism. Moreover, independent subcultures directly defied Nazi discipline: working-class Edelweiss Pirates in Cologne and Düsseldorf camped freely, sang mocking songs, and ambushed Hitler Youth patrols, while richer Swing Youth in Hamburg wore British and American clothes and danced to banned jazz records.",
+                "On the other hand, Interpretation 1 shows rightly that rebels were still a small minority compared with millions who fitted in or felt proud to belong. Dr. Klaus Fischer uses forceful language such as “controlling and brainwashing” and “complete success” to emphasise total coordination across daily life. Membership jumped from around one hundred thousand in 1932 to over seven million by 1939, reinforced every weekday by Bernhard Rust’s Nazified classrooms. Ninety-seven per cent of teachers joined the Nazi Teachers’ League, rewriting maths, biology, and history lessons around racial purity and loyalty to Hitler. For many boys and BDM girls pictured in Source B, uniforms, hiking camps, and comradeship offered excitement and belonging that weakened parental and church influence.",
+                "Overall, judging success by whether Hitler won total, unchallenged obedience rather than broad everyday conformity, Interpretation 2 disproves Interpretation 1’s claim of a complete triumph. Compulsory military drill after 1936 clearly alienated many youths, damaged genuine enthusiasm, and fostered stubborn subcultures like the Edelweiss Pirates and Swing Youth before 1939. Yet because Nazified schools and mandatory youth leagues reinforced each other every day across over seven million teenagers, Nazi policies still achieved substantial control over the generation growing up during the 1930s."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

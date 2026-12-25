@@ -1,486 +1,581 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mock Paper C — Teacher Mark Scheme | The History Revision Hub</title>
+  <meta name="hs-ms-schema" content="canonical-v1">
+  <meta name="hs-ms-board" content="edexcel_1hi0">
+  <meta name="hs-ms-unit" content="eee">
+  <meta name="hs-ms-total-marks" content="32">
+  <meta name="hs-ms-spag-marks" content="0">
+  <title>Hub Summative Mock Paper C: Schools &amp; Sport, Babington Plot, 1559 Settlement &amp; Government — Teacher Mark Scheme | HistoryStep</title>
   <style>
-    @import url('/fonts/app-fonts.css');
-
-    * {
-      box-sizing: border-box;
-      font-family: 'Open Sans', Arial, sans-serif;
-    }
-
+    *, *::before, *::after { box-sizing: border-box; }
+    @page { size: A4 portrait; margin: 11mm 12mm 13mm 12mm; }
     body {
-      margin: 0;
-      padding: 0;
-      background: #e0e0e0;
-      color: #000;
+      margin: 0 auto;
+      padding: 16px;
+      max-width: 210mm;
+      font-family: 'Inter', -apple-system, 'Segoe UI', Arial, sans-serif;
+      font-size: 8.6pt;
+      line-height: 1.42;
+      color: #0f172a;
+      background: #f1f5f9;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
     }
-
-    .page {
-      width: 210mm;
-      min-height: 297mm;
-      background: white;
-      margin: 20mm auto;
-      padding: 15mm;
-      box-shadow: 0 0 15px rgba(0,0,0,0.2);
-      position: relative;
-      page-break-after: always;
-      display: flex;
-      flex-direction: column;
-    }
-
-    .page:last-of-type {
-      page-break-after: avoid;
-      break-after: avoid;
-    }
-
-    @media print {
-      body { background: white; }
-      .no-print { display: none !important; }
-      .page {
-        margin: 0;
-        padding: 15mm;
-        box-shadow: none;
-        width: 100%;
-        min-height: 100%;
-        page-break-after: always;
-      }
-      .page:last-of-type {
-        page-break-after: avoid !important;
-        break-after: avoid !important;
-      }
-    }
-
-    .top-warning {
-      text-align: center;
-      font-weight: 700;
-      font-size: 13px;
-      margin-bottom: 8px;
-      text-transform: uppercase;
-      letter-spacing: 0.4px;
-      color: #0c4a6e;
-    }
-
-    .edexcel-title {
-      font-size: 24px;
-      font-weight: 800;
-      margin: 10px 0 8px 0;
-      letter-spacing: -0.5px;
-    }
-
-    .exam-header {
-      border: 3px solid #334155;
-      border-radius: 12px;
-      padding: 16px 20px;
+    .no-print {
       display: flex;
       justify-content: space-between;
-      margin-bottom: 16px;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 10px;
     }
-
-    .exam-header-left {
-      flex: 3;
+    .no-print a { color: #0f284e; text-decoration: none; font-weight: 700; font-size: 8.8pt; }
+    .no-print button {
+      background: #0f284e;
+      color: #ffffff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 8.4pt;
+      cursor: pointer;
     }
-
-    .exam-header-right {
-      flex: 1;
-      background: #1e293b;
-      color: white;
-      border-radius: 8px;
-      padding: 10px;
-      text-align: right;
+    .ms-sheet {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 16px 18px;
+    }
+    .ms-header {
+      background: #0f284e;
+      color: #ffffff;
+      border-radius: 5px;
+      padding: 13px 16px;
+      margin-bottom: 10px;
+      border-bottom: 4px solid #991b1b;
       display: flex;
-      flex-direction: column;
-      justify-content: center;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
     }
-
-    .date-text {
-      font-size: 20px;
+    .ms-kicker {
+      font-size: 7pt;
       font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #e2e8f0;
+      margin-bottom: 3px;
+    }
+    .ms-header h1 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 13.8pt;
+      font-weight: 700;
+      line-height: 1.22;
+      margin: 0 0 4px 0;
+      color: #ffffff;
+    }
+    .ms-sub { font-size: 8pt; color: #f1f5f9; }
+    .ms-code-box {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 4px;
+      padding: 6px 10px;
+      text-align: right;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ms-code-val { font-size: 11.5pt; font-weight: 900; line-height: 1.15; }
+    .ms-code-meta { font-size: 7.4pt; color: #f1f5f9; margin-top: 2px; font-weight: 600; }
+    .ms-overview {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #0f284e;
+      border-radius: 4px;
+      padding: 7px 11px;
+      font-size: 7.7pt;
+      color: #334155;
+      margin-bottom: 12px;
+      line-height: 1.38;
+    }
+    .ms-section-bar {
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 8.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 6px 11px;
+      border-radius: 4px;
+      margin: 12px 0 9px 0;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .ms-section-break { margin-top: 14px; }
+    .ms-sources-panel {
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      border-radius: 4px;
+      padding: 8px 11px;
+      margin-bottom: 11px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-panel-kicker {
+      font-size: 7.1pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0f284e;
       margin-bottom: 6px;
     }
-
-    .time-text {
-      font-size: 13.5px;
-      margin-bottom: 14px;
+    .ms-src-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 9px;
+      margin-bottom: 6px;
+      break-inside: avoid;
+      page-break-inside: avoid;
     }
-
-    .subject-title {
-      font-size: 30px;
-      font-weight: 800;
-      margin: 0;
+    .ms-src-card:last-child { margin-bottom: 0; }
+    .ms-src-label { font-size: 7.6pt; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
+    .ms-src-prov { font-weight: 500; color: #475569; font-style: italic; }
+    .ms-src-img-wrap { margin: 4px 0; text-align: center; }
+    .ms-src-img-wrap img { max-width: 100%; max-height: 145px; object-fit: contain; border: 1px solid #cbd5e1; border-radius: 2px; }
+    .ms-src-text { font-family: 'Lora', Georgia, 'Times New Roman', serif; font-size: 7.8pt; line-height: 1.4; color: #1e293b; }
+    .ms-question {
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      background: #ffffff;
     }
-
-    .booklet-title {
-      font-size: 17px;
-      font-weight: 700;
-      margin-top: 5px;
-    }
-
-    .paper-ref-label {
-      font-size: 11px;
-      font-weight: 600;
-      margin-bottom: 2px;
-      text-transform: uppercase;
-    }
-
-    .paper-ref-val {
-      font-size: 24px;
-      font-weight: 800;
-    }
-
-    .ms-badge-banner {
-      border: 2px solid #0284c7;
-      background: #f0f9ff;
-      color: #0c4a6e;
-      border-radius: 10px;
-      padding: 14px 18px;
-      margin-bottom: 20px;
-      font-size: 14px;
-      line-height: 1.5;
-    }
-
-    .instructions-section {
-      font-size: 13.5px;
-      line-height: 1.45;
-      margin-bottom: 14px;
-    }
-
-    .instructions-section h3 {
-      font-size: 16px;
-      margin: 0 0 6px 0;
-    }
-
-    .instructions-section ul {
-      margin: 0;
-      padding-left: 20px;
-    }
-
-    .instructions-section li {
-      margin-bottom: 4px;
-    }
-
-    .footer {
-      margin-top: auto;
+    .ms-keep-together { break-inside: avoid; page-break-inside: avoid; }
+    .q-header {
       display: flex;
       justify-content: space-between;
-      align-items: flex-end;
-      font-size: 12px;
-      padding-top: 10px;
-      border-top: 1px solid #cbd5e1;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 2px solid #0f284e;
+      padding-bottom: 4px;
+      margin-bottom: 7px;
+      break-after: avoid;
+      page-break-after: avoid;
     }
-
-    .turn-over {
+    .q-header h2 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 10.6pt;
       font-weight: 700;
-      font-size: 13px;
+      color: #0f284e;
+      margin: 0;
+    }
+    .marks-badge {
+      background: #991b1b;
+      color: #ffffff;
+      font-size: 7pt;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .q-stem {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3.5px solid #0f284e;
+      padding: 6px 9px;
+      border-radius: 3px;
+      margin-bottom: 7px;
+      line-height: 1.38;
+      break-inside: avoid;
+      break-after: avoid;
+    }
+    .ms-stimulus {
+      font-size: 7.7pt;
+      color: #334155;
+      margin: 0 0 7px 0;
+      padding: 4px 8px;
+      background: #f8fafc;
+      border: 1px dashed #94a3b8;
+      border-radius: 3px;
+    }
+    .ms-followup-stems {
+      border: 1px solid #64748b;
+      border-radius: 3px;
+      overflow: hidden;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      font-weight: 700;
+      color: #1e293b;
+      break-inside: avoid;
+    }
+    .ms-followup-stems div { padding: 3.5px 8px; border-bottom: 1px solid #cbd5e1; background: #f8fafc; }
+    .ms-followup-stems div:last-child { border-bottom: none; }
+    .ms-rubric-table, .ms-spag-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 0 5px 0;
+      font-size: 7.4pt;
+      line-height: 1.32;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-rubric-table th, .ms-spag-table th {
+      background: #0f284e;
+      color: #ffffff;
+      text-align: left;
+      padding: 4px 6px;
+      font-size: 7.1pt;
+      font-weight: 700;
+      border: 1px solid #0f284e;
+    }
+    .ms-rubric-table td, .ms-spag-table td {
+      padding: 4px 6px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+    .ms-lvl { font-weight: 800; white-space: nowrap; color: #0f172a; }
+    .ms-mks { font-weight: 700; text-align: center; white-space: nowrap; color: #0f284e; }
+    .ms-ceiling-note {
+      font-size: 7pt;
+      color: #475569;
+      margin: 0 0 7px 0;
+      line-height: 1.32;
       font-style: italic;
     }
-
-    .hub-logo {
-      font-size: 18px;
-      font-weight: 800;
-      font-family: Georgia, serif;
-    }
-
-    .page-inner {
-      flex: 1;
-      position: relative;
-    }
-
-    .inner-header {
-      text-align: center;
-      font-weight: 700;
-      font-size: 14px;
-      margin-bottom: 18px;
-    }
-
-    .question-block {
-      margin-bottom: 10px;
-    }
-
-    .question-text {
-      font-weight: 700;
-      font-size: 14px;
-      display: flex;
-    }
-
-    .question-num {
-      width: 32px;
-      flex-shrink: 0;
-      font-weight: 800;
-    }
-
-    .bullet-point-box {
-      border: 1px solid #94a3b8;
-      border-radius: 8px;
-      padding: 10px 16px;
-      margin: 10px 0 12px 32px;
-      width: 78%;
+    .ms-indicative {
       background: #f8fafc;
-      font-size: 13px;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 10px;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      line-height: 1.35;
+      break-inside: avoid;
+      page-break-inside: avoid;
     }
-
-    .bullet-point-box ul {
-      margin: 4px 0 0 0;
-      padding-left: 20px;
-    }
-
-    .model-answer-box {
-      color: #0f172a;
-      font-size: 13.5px;
-      line-height: 1.58;
-      margin: 10px 0 18px 0;
-      padding: 14px 16px;
-      background-color: #f0f9ff;
-      border: 1px solid #bae6fd;
-      border-left: 4px solid #0284c7;
-      border-radius: 6px;
-    }
-
-    .model-answer-header {
-      color: #0369a1;
+    .ms-box-label {
+      font-size: 6.9pt;
       font-weight: 800;
-      font-size: 12.5px;
       text-transform: uppercase;
-      letter-spacing: 0.3px;
-      margin-bottom: 8px;
+      letter-spacing: 0.05em;
+      color: #0f284e;
+      margin-bottom: 3px;
     }
-
-    .model-answer-box p {
-      margin: 0 0 10px 0;
+    .ms-indicative ul { margin: 0; padding-left: 15px; }
+    .ms-indicative li { margin-bottom: 2px; }
+    .ms-indicative li:last-child { margin-bottom: 0; }
+    .ms-wagoll {
+      background: #fffdfb;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #991b1b;
+      border-radius: 3px;
+      padding: 8px 11px;
+      margin-bottom: 4px;
+      break-inside: avoid;
+      page-break-inside: avoid;
     }
-
-    .model-answer-box p:last-child {
-      margin-bottom: 0;
+    .ms-wagoll-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 3px;
+      margin-bottom: 5px;
+      gap: 8px;
     }
-
-    .print-button {
-      position: fixed;
-      bottom: 20px;
-      right: 20px;
-      padding: 12px 24px;
-      background-color: #0284c7;
-      color: white;
-      font-size: 15px;
-      font-weight: 700;
-      border: none;
-      border-radius: 8px;
-      cursor: pointer;
-      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
-      z-index: 1000;
+    .ms-wagoll-badge {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #991b1b;
+    }
+    .ms-wagoll-wc { font-size: 6.8pt; font-weight: 700; color: #64748b; white-space: nowrap; }
+    .ms-wagoll-prose {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 8.3pt;
+      line-height: 1.44;
+      color: #1e293b;
+    }
+    .ms-wagoll-prose p { margin: 0 0 6px 0; }
+    .ms-wagoll-prose p:last-child { margin-bottom: 0; }
+    .ms-option-block {
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px dashed #94a3b8;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-option-block:first-of-type { margin-top: 6px; }
+    .ms-option-head {
+      font-size: 8.1pt;
+      color: #0f284e;
+      margin: 0 0 5px 0;
+      line-height: 1.32;
+    }
+    .ms-footer {
+      border-top: 1px solid #cbd5e1;
+      padding-top: 6px;
+      margin-top: 10px;
+      font-size: 6.9pt;
+      color: #475569;
+      text-align: center;
+      line-height: 1.35;
+    }
+    @media print {
+      body { padding: 0; max-width: none; background: #ffffff; }
+      .no-print { display: none !important; }
+      .ms-sheet { border: none; border-radius: 0; padding: 0; }
+      .ms-section-break { page-break-before: auto; break-before: auto; }
     }
   </style>
 </head>
-<body>
-  <button class="print-button no-print" onclick="window.print()">Print Teacher Mark Scheme</button>
-
-  <!-- Page 1: Cover -->
-  <div class="page">
-    <div class="top-warning">Teacher Mark Scheme and Grade 9 Exemplar Responses</div>
-    <div class="edexcel-title">The History Revision Hub &bull; GCSE (9&ndash;1) Practice</div>
-
-    <div class="exam-header">
-      <div class="exam-header-left">
-        <div class="date-text">Hub Summative Mock Paper C &mdash; Mark Scheme</div>
-        <div class="time-text">Paper 2 Booklet B &bull; Total Marks: 32 (0 SPaG marks on Paper 2)</div>
-        <div class="subject-title">History</div>
-        <div class="booklet-title">BOOKLET B4: Early Elizabethan England, 1558&ndash;88</div>
-      </div>
-      <div class="exam-header-right">
-        <div class="paper-ref-label">Syllabus code</div>
-        <div class="paper-ref-val">1HI0/B4</div>
-      </div>
-    </div>
-
-    <div class="ms-badge-banner">
-      <strong>Marking Guidance Overview (1HI0/B4 &bull; 1558&ndash;88 Specification Boundary):</strong><br>
-      All creditworthy historical content must fall strictly within the <strong>1558&ndash;88</strong> specification period. Question 1(a) and Question 1(b) are marked independently out of 2 marks each (1 mark for identifying a valid feature + 1 mark for specific supporting factual detail). Question 2 (12 marks) requires three analytical causation paragraphs including own knowledge beyond the stimulus bullets for Level 4. Questions 3 and 4 (16 marks, answer either Q3 or Q4) assess sustained evaluative judgement across the essay with 0 SPaG marks.
-    </div>
-
-    <div class="instructions-section">
-      <h3>Paper C Question Summary</h3>
-      <ul>
-        <li><strong>Question 1(a) [2 marks]:</strong> Describe one feature of education in schools in early Elizabethan England.</li>
-        <li><strong>Question 1(b) [2 marks]:</strong> Describe one feature of sport and pastimes in early Elizabethan England.</li>
-        <li><strong>Question 2 [12 marks]:</strong> Explain why the Babington Plot (1586) led to the execution of Mary, Queen of Scots.</li>
-        <li><strong>Question 3 [16 marks]:</strong> &ldquo;The religious settlement of 1559 successfully solved the problem of religion in England.&rdquo; How far do you agree?</li>
-        <li><strong>Question 4 [16 marks]:</strong> &ldquo;Elizabethan government in 1558 gave the monarch complete control over England.&rdquo; How far do you agree?</li>
-      </ul>
-    </div>
-
-    <div class="footer">
-      <div>The History Revision Hub &bull; Independent Practice Mark Scheme (Not endorsed by Pearson Education Ltd)</div>
-      <div style="display:flex; align-items:center; gap:16px;">
-        <span class="turn-over">Turn over &#9654;</span>
-        <span class="hub-logo">The History Revision Hub</span>
-      </div>
-    </div>
+<body data-department-name="The History Department">
+  <div class="no-print">
+    <a href="/?unit=eee&amp;view=mock-exams">&larr; Back to Mock Exams Hub</a>
+    <button type="button" onclick="window.print()">Print / Save A4 PDF</button>
   </div>
 
-  <!-- Page 2: Question 1(a) and 1(b) -->
-  <div class="page">
-    <div class="page-inner">
-      <div class="inner-header">Early Elizabethan England, 1558&ndash;88 &bull; Question 1 (4 Marks)</div>
+  <div class="ms-sheet">
+    <header class="ms-header">
+      <div>
+        <div class="ms-kicker"><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Pearson Edexcel GCSE (9–1) History (1HI0)</div>
+        <h1>Hub Summative Mock Paper C: Schools &amp; Sport, Babington Plot, 1559 Settlement &amp; Government — Teacher Mark Scheme</h1>
+        <div class="ms-sub">Early Elizabethan England, 1558–88 &bull; Boundary: 1558–88</div>
+      </div>
+      <div class="ms-code-box">
+        <div class="ms-code-val">1HI0/B4</div>
+        <div class="ms-code-meta">32 Marks (0 SPaG)</div>
+        <div class="ms-code-meta">55 minutes</div>
+      </div>
+    </header>
 
-      <div class="question-block">
-        <div class="question-text">
-          <div class="question-num">1</div>
-          <div style="width: 100%;">
-            (a) Describe one feature of education in schools in early Elizabethan England.
-            <span style="float: right; font-weight: 400; color: #444;">(2)</span>
-          </div>
-        </div>
-      </div>
-      <div class="model-answer-box">
-        <div class="model-answer-header">Teacher Mark Scheme &bull; Grade 9 Exemplar (2 / 2 Marks)</div>
-        <p>One feature was a classical curriculum provided for bright boys from gentry and merchant families. Pupils studied Latin, Greek, and ancient authors during strict ten-hour days starting at 6 a.m.</p>
-      </div>
-
-      <div class="question-block" style="margin-top: 22px;">
-        <div class="question-text">
-          <div class="question-num"></div>
-          <div style="width: 100%;">
-            (b) Describe one feature of sport and pastimes in early Elizabethan England.
-            <span style="float: right; font-weight: 400; color: #444;">(2)</span>
-          </div>
-        </div>
-      </div>
-      <div class="model-answer-box">
-        <div class="model-answer-header">Teacher Mark Scheme &bull; Grade 9 Exemplar (2 / 2 Marks)</div>
-        <p>One feature was exclusive aristocratic sports unavailable to labourers. Wealthy nobles practised hawking with trained falcons, deer hunting inside private parks, and indoor real tennis.</p>
-      </div>
-
-      <div style="border-top: 1px solid #cbd5e1; margin-top: 16px; padding-top: 8px; text-align: right; font-weight: 700;">
-        (Total for Question 1 = 4 marks)
-      </div>
+    <div class="ms-overview">
+      <strong>Examiner Marking Principles:</strong> Apply positive best-fit marking strictly within the 1558–88 boundary. Zero SPaG marks on Paper 2 Booklet B. Mark Q1(a) and Q1(b) independently (2m each). Full mark schemes for both Q3 and Q4 are included.
     </div>
-    <div class="footer">
-      <div>The History Revision Hub &bull; Mock Paper C Mark Scheme</div>
-      <div class="turn-over">Turn over &#9654;</div>
-    </div>
-  </div>
 
-  <!-- Page 3: Question 2 -->
-  <div class="page">
-    <div class="page-inner">
-      <div class="question-block">
-        <div class="question-text">
-          <div class="question-num">2</div>
-          <div style="width: 100%;">
-            Explain why the Babington Plot (1586) led to the execution of Mary, Queen of Scots.
-            <span style="float: right; font-weight: 400; color: #444;">(12)</span>
-          </div>
-        </div>
-        <div class="bullet-point-box">
-          <em>You <strong>may</strong> use the following in your answer:</em>
+    <section class="ms-section">
+    <div class="ms-section-bar">Paper 2 British Depth Study: Early Elizabethan England, 1558–88 (32 Marks)</div>
+    
+    <article class="ms-question ms-keep-together" data-q-id="1a" data-rubric-key="edexcel_1hi0.p2b_q1_feature_2m">
+      <div class="q-header">
+        <h2>Question 1(a) — Key Feature</h2>
+        <span class="marks-badge">2 Marks &bull; AO1: 2 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Describe one feature of education in schools in early Elizabethan England.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Key Feature (Depth Study) Marking Grid">
+        <thead><tr><th style="width:14%;">Mark</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-mks">0</td><td>No rewardable material.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-mks">1</td><td>Identifies one valid feature relevant to the question prompt, without supporting detail.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-mks">2</td><td>Identifies one valid feature and adds accurate, specific supporting detail that directly supplements it.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Award 1 mark for identifying a valid feature plus 1 mark for accurate supplementary detail strictly inside the depth-study date boundary. Mark (a) and (b) independently.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
           <ul>
-            <li>Walsingham&rsquo;s spies</li>
-            <li>The Act for the Preservation of the Queen&rsquo;s Safety</li>
+            <li>Grammar schools expanded for bright boys from gentry, yeoman, and merchant families.</li>
+            <li>Taught classical languages including Latin, Greek, and ancient authors.</li>
+            <li>Followed strict ten-hour school days beginning early at six in the morning.</li>
+            <li>Girls and poor labourers’ children rarely received formal grammar-school education.</li>
           </ul>
-          <em style="display:block; margin-top:6px;">You <strong>must</strong> also use information of your own.</em>
         </div>
-      </div>
-
-      <div class="model-answer-box">
-        <div class="model-answer-header">Teacher Mark Scheme &bull; Grade 9 Exemplar (12 / 12 Marks)</div>
-        <p>First, Sir Francis Walsingham&rsquo;s intelligence network produced irrefutable written proof of Mary&rsquo;s personal treason. Using double agent Gilbert Gifford, Walsingham monitored ciphered letters smuggled inside beer barrels at Chartley Hall between Mary and Catholic conspirator Anthony Babington. Cryptographer Thomas Phelippes decoded Mary&rsquo;s July 1586 reply explicitly endorsing six gentlemen to assassinate Elizabeth, removing the plausible deniability that had shielded Mary during earlier plots.</p>
-        <p>Crucially, this intercepted evidence activated the 1585 Act for the Preservation of the Queen&rsquo;s Safety. Passed by Parliament after the Bond of Association, this statute stipulated that if anyone plotted against Elizabeth&rsquo;s life, a special commission would investigate and exclude any guilty claimant from the succession, rendering them liable to execution. Tried under this exact law in October 1586, Mary was convicted of high treason, leaving Elizabeth with dwindling legal grounds to delay.</p>
-        <p>Finally, the imminent danger of foreign Catholic invasion in 1586&ndash;87 forced Elizabeth and her Privy Council to eliminate Mary permanently as a living Catholic figurehead. England was already at war with Spain in the Netherlands following the 1585 Treaty of Nonsuch, and Babington&rsquo;s plot relied on 60,000 foreign troops led by the Duke of Guise and backed by Philip II, who was actively assembling his Armada. Terrified of a Catholic rising, Privy Councillors secretly dispatched the signed warrant to execute Mary at Fotheringhay Castle in February 1587.</p>
-      </div>
-
-      <div style="border-top: 1px solid #cbd5e1; margin-top: 14px; padding-top: 8px; text-align: right; font-weight: 700;">
-        (Total for Question 2 = 12 marks)
-      </div>
-    </div>
-    <div class="footer">
-      <div>The History Revision Hub &bull; Mock Paper C Mark Scheme</div>
-      <div class="turn-over">Turn over &#9654;</div>
-    </div>
-  </div>
-
-  <!-- Page 4: Question 3 -->
-  <div class="page">
-    <div class="page-inner">
-      <div style="font-weight: 800; color: #0369a1; font-size: 13px; text-transform: uppercase; margin-bottom: 10px;">Section B Essay Option 1 (Answer Either Question 3 or Question 4)</div>
-      <div class="question-block">
-        <div class="question-text">
-          <div class="question-num">3</div>
-          <div style="width: 100%;">
-            &ldquo;The religious settlement of 1559 successfully solved the problem of religion in England.&rdquo;<br>
-            <span style="font-weight: 400; font-style: italic;">How far do you agree? Explain your answer.</span>
-            <span style="float: right; font-weight: 400; color: #444;">(16)</span>
+        <div class="ms-wagoll" data-stem-key="edexcel_feature_2" data-marks="2" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 2/2 Marks</span>
+            <span class="ms-wagoll-wc">32 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One feature was grammar schools teaching a classical curriculum to bright boys from merchant and gentry families. Pupils studied Latin, Greek, and ancient texts during strict ten-hour days starting at six o’clock.</p>
           </div>
         </div>
-        <div class="bullet-point-box">
-          <em>You <strong>may</strong> use the following in your answer:</em>
+    </article>
+
+    <article class="ms-question ms-keep-together" data-q-id="1b" data-rubric-key="edexcel_1hi0.p2b_q1_feature_2m">
+      <div class="q-header">
+        <h2>Question 1(b) — Key Feature</h2>
+        <span class="marks-badge">2 Marks &bull; AO1: 2 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Describe one feature of sport and pastimes in early Elizabethan England.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Key Feature (Depth Study) Marking Grid">
+        <thead><tr><th style="width:14%;">Mark</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-mks">0</td><td>No rewardable material.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-mks">1</td><td>Identifies one valid feature relevant to the question prompt, without supporting detail.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-mks">2</td><td>Identifies one valid feature and adds accurate, specific supporting detail that directly supplements it.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Award 1 mark for identifying a valid feature plus 1 mark for accurate supplementary detail strictly inside the depth-study date boundary. Mark (a) and (b) independently.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
           <ul>
-            <li>Catholic recusancy</li>
-            <li>Puritan opposition</li>
+            <li>Leisure was sharply divided by social rank between nobility and ordinary labourers.</li>
+            <li>Wealthy nobles enjoyed hawking, deer hunting inside private parks, fencing, and real tennis.</li>
+            <li>Working men played rough, violent village football with few rules and frequent injuries.</li>
+            <li>Spectator blood sports such as bear-baiting and cock-fighting drew large betting crowds.</li>
           </ul>
-          <em style="display:block; margin-top:6px;">You <strong>must</strong> also use information of your own.</em>
         </div>
-      </div>
-
-      <div class="model-answer-box">
-        <div class="model-answer-header">Teacher Mark Scheme &bull; Grade 9 Exemplar (16 / 16 Marks)</div>
-        <p>In securing broad outward conformity and preventing religious civil war, the 1559 Religious Settlement achieved remarkable domestic stability. By naming Elizabeth &lsquo;Supreme Governor&rsquo; under the Act of Supremacy and blending a Protestant English Book of Common Prayer with traditional clerical ornaments under the Act of Uniformity, her &lsquo;Middle Way&rsquo; satisfied moderates. Around 8,000 of roughly 10,000 parish clergy swore the Oath of Supremacy, while mild initial shilling fines allowed most traditionalists to conform quietly as Church Papists.</p>
-        <p>However, persistent Catholic recusancy and Counter-Reformation plots prove the settlement did not permanently resolve Catholic opposition. Northern nobles rebelled to restore Latin Mass in 1569, and Pope Pius V&rsquo;s 1570 Papal Bull turned obedience to Elizabeth into heresy. From 1574, Douai seminary priests and Jesuits such as Edmund Campion arrived secretly to sustain recusancy among wealthy gentry, forcing Parliament to raise recusancy fines to £20 a month in 1581 and treat Catholic priests as traitors during the Ridolfi, Throckmorton, and Babington plots.</p>
-        <p>Simultaneously, zealous Puritans challenged the settlement from within Protestantism because they viewed vestments and crucifixes as &lsquo;popish&rsquo; remnants. Thirty-seven London ministers lost their livings during the 1566 Vestments Controversy for refusing Archbishop Parker&rsquo;s Book of Advertisements, while Elizabeth had to suspend Archbishop Edmund Grindal in 1577 when he refused to ban Puritan &lsquo;prophesyings&rsquo;.</p>
-        <p>Overall, I largely agree with the statement. Although militant Catholic plotters and vocal Puritan clergy prevented complete religious consensus before 1588, the 1559 settlement won the loyal obedience of the overwhelming majority of ordinary English subjects and spared England the bloody religious wars tearing apart contemporary Europe.</p>
-      </div>
-
-      <div style="border-top: 1px solid #cbd5e1; margin-top: 14px; padding-top: 8px; text-align: right; font-weight: 700;">
-        (Total for Question 3 = 16 marks)
-      </div>
-    </div>
-    <div class="footer">
-      <div>The History Revision Hub &bull; Mock Paper C Mark Scheme</div>
-      <div class="turn-over">Turn over &#9654;</div>
-    </div>
-  </div>
-
-  <!-- Page 5: Question 4 -->
-  <div class="page">
-    <div class="page-inner">
-      <div style="font-weight: 800; color: #0369a1; font-size: 13px; text-transform: uppercase; margin-bottom: 10px;">Section B Essay Option 2 (Answer Either Question 3 or Question 4)</div>
-      <div class="question-block">
-        <div class="question-text">
-          <div class="question-num">4</div>
-          <div style="width: 100%;">
-            &ldquo;Elizabethan government in 1558 gave the monarch complete control over England.&rdquo;<br>
-            <span style="font-weight: 400; font-style: italic;">How far do you agree? Explain your answer.</span>
-            <span style="float: right; font-weight: 400; color: #444;">(16)</span>
+        <div class="ms-wagoll" data-stem-key="edexcel_feature_2" data-marks="2" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 2/2 Marks</span>
+            <span class="ms-wagoll-wc">30 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One feature was exclusive noble pastimes unavailable to poor labourers. Wealthy Elizabethans practised hawking with trained falcons, deer hunting inside private parks, and indoor real tennis to show off status.</p>
           </div>
         </div>
-        <div class="bullet-point-box">
-          <em>You <strong>may</strong> use the following in your answer:</em>
+    </article>
+
+    <article class="ms-question" data-q-id="2" data-rubric-key="edexcel_1hi0.p2b_q2_explain_12m">
+      <div class="q-header">
+        <h2>Question 2 — Explain Why</h2>
+        <span class="marks-badge">12 Marks &bull; AO1: 6 marks • AO2: 6 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Explain why the Babington Plot (1586) led to the execution of Mary, Queen of Scots.</div>
+      <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> Walsingham's spies &bull; The Act for the Preservation of the Queen's Safety <em>(plus information of your own)</em></div>
+      
+      <table class="ms-rubric-table" aria-label="Explain Why (Depth Study) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–3</td><td>Simple or generalised comment on causation; limited, unspecific historical knowledge.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">4–6</td><td>Identifies and describes reasons using accurate detail, but analytical links to the question focus remain implicit.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">7–9</td><td>Explains causes clearly with accurate, relevant knowledge. Note: fewer than three aspects of content caps responses at 8/12.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">10–12</td><td>Analytical explanation with a consistent line of reasoning across at least three distinct aspects, supported by precise, wide-ranging knowledge.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Three-aspect ceiling: fewer than three distinct aspects caps responses at Level 3 (max 8/12). Use three PEEL paragraphs covering both stimulus prompts plus one own-knowledge factor.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
           <ul>
-            <li>William Cecil</li>
-            <li>Parliament</li>
+            <li>Walsingham’s double agent Gilbert Gifford tracked ciphered beer-barrel letters at Chartley Hall.</li>
+            <li>Thomas Phelippes decoded Mary’s July 1586 reply approving six assassins to murder Elizabeth.</li>
+            <li>Removed Mary’s plausible deniability that had shielded her during earlier Catholic plots.</li>
+            <li>Triggered the 1585 Act for the Preservation of the Queen’s Safety, allowing trial and execution.</li>
+            <li>Third aspect: imminent Spanish invasion threat after the 1585 Treaty of Nonsuch made Mary too dangerous.</li>
+            <li>Privy Councillors secretly sent the signed warrant to Fotheringhay Castle in February 1587.</li>
           </ul>
-          <em style="display:block; margin-top:6px;">You <strong>must</strong> also use information of your own.</em>
         </div>
-      </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_12m_explain" data-marks="12" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 12/12 Marks</span>
+            <span class="ms-wagoll-wc">265 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One reason the Babington Plot led directly to Mary’s execution was Sir Francis Walsingham’s spy network uncovering solid proof of treason. Using double agent Gilbert Gifford, Walsingham intercepted coded letters smuggled inside beer barrels at Chartley Hall between Mary and Anthony Babington. Codebreaker Thomas Phelippes decrypted Mary’s July 1586 reply explicitly approving six men to murder Elizabeth, ending her earlier claims of innocence from previous Catholic plots. Therefore, Walsingham’s undeniable written evidence directly caused the Babington Plot to lead to Mary’s execution.</p>
+            <p>A second reason was relentless pressure from Elizabeth’s Privy Council and Parliament after years of growing danger. Councillors such as William Cecil feared Catholic conspiracies would never stop while a legitimate Tudor claimant stayed alive. Following the 1584 Bond of Association and the 1585 Act for the Preservation of the Queen’s Safety, the law demanded death for any claimant linked to assassination plots. Once commissioners found Mary guilty, councillors urged Elizabeth relentlessly to sign, then secretly dispatched the signed warrant to Fotheringhay Castle before she changed her mind. Consequently, Council pressure turned the plot into execution.</p>
+            <p>A third reason was the mounting danger of Spanish invasion across the Channel by 1586–87. With English troops fighting Spain in the Netherlands after the 1585 Treaty of Nonsuch, Philip II was preparing a massive fleet to invade England. Leaving Mary alive gave Spanish soldiers a Catholic queen to place on the throne if Elizabeth died. Removing Mary permanently wrecked Philip’s invasion plans and reassured Protestant England. As a result, foreign war danger combined with Walsingham’s proof and Council resolve to ensure Mary’s execution in February 1587.</p>
+          </div>
+        </div>
+    </article>
 
-      <div class="model-answer-box">
-        <div class="model-answer-header">Teacher Mark Scheme &bull; Grade 9 Exemplar (16 / 16 Marks)</div>
-        <p>The Privy Council gave Elizabeth strong central authority over day-to-day Elizabethan government. Slimmed down to roughly nineteen trusted ministers meeting several times a week, it directed foreign diplomacy, finance, military defence, and enforcement of the Religious Settlement. Indispensable administrators such as Secretary of State William Cecil (Lord Burghley) drafted royal policy and managed parliamentary business, while Sir Francis Walsingham ran the espionage network that uncovered the Throckmorton and Babington plots to save Elizabeth&rsquo;s life.</p>
-        <p>Nevertheless, Elizabethan government in 1558 never gave the monarch complete control because critical constitutional functions required Parliament. Although summoned only thirteen times across her reign, solely Parliament could enact binding statutes—such as the 1559 Acts of Supremacy and Uniformity or the 1572 Vagabonds Act—and grant extraordinary taxation subsidies needed to fund war against Spain. Even so, Elizabeth strictly guarded her Royal Prerogative, forbidding MPs from debating marriage, religion, or foreign policy.</p>
-        <p>Furthermore, lacking a standing army or paid police force, royal rule across the counties relied heavily on local unpaid officials and court patronage. Lords Lieutenant mustered county militias against invasion threats, while hundreds of gentry Justices of the Peace enforced the poor rate, fixed wages, and punished recusants locally. Above all stood Elizabeth herself, who deliberately balanced rival councillors like Cecil and Robert Dudley to retain personal direction over court factions.</p>
-        <p>Overall, I disagree that Elizabethan government in 1558 gave the monarch complete control. While the Privy Council under Cecil and Walsingham was Elizabeth&rsquo;s indispensable executive instrument, effective Tudor government depended on an interlocking partnership combining royal prerogative and Council administration with Parliamentary taxation and statute law alongside local JP enforcement.</p>
+    <article class="ms-question" data-q-id="3" data-rubric-key="edexcel_1hi0.p2b_q34_agree_16m">
+      <div class="q-header">
+        <h2>Question 3 (EITHER) — Evaluative Essay (0 SPaG)</h2>
+        <span class="marks-badge">16 Marks &bull; AO1: 6 marks • AO2: 10 marks • 0 SPaG</span>
       </div>
+      <div class="q-stem">“The religious settlement of 1559 successfully solved the problem of religion in England.” How far do you agree? Explain your answer.</div>
+      <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> Catholic recusancy &bull; Puritan opposition <em>(plus information of your own)</em></div>
+      
+      <table class="ms-rubric-table" aria-label="Evaluative Judgement Essay (0 SPaG) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–4</td><td>Simple or generalised answer with limited knowledge and little attempt to weigh arguments or reach a judgement.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">5–8</td><td>Describes relevant developments using accurate knowledge; judgement is simple or unsubstantiated.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">9–12</td><td>Explains arguments on both sides with accurate knowledge and a reasoned judgement. Note: fewer than three distinct aspects caps responses at 11/16.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">13–16</td><td>Sustained analytical evaluation weighing at least three distinct aspects and counter-arguments using clear criteria and precise knowledge to reach a justified verdict.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Zero SPaG marks on Paper 2 Booklet B. Fewer than three distinct aspects caps responses at Level 3 (max 11/16). Answer EITHER Question 3 OR Question 4.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Outward success: Supreme Governor title and Middle Way blended Protestant prayer book with traditional ornaments.</li>
+            <li>Around 8,000 of 10,000 clergy took the Oath; mild shilling fines encouraged quiet Church Papist conformity.</li>
+            <li>Catholic challenge: 1569 Northern Earls revolt, 1570 Papal Bull, Douai priests, and Jesuits like Campion.</li>
+            <li>Harsh 1581 fines of £20 a month plus Ridolfi, Throckmorton, and Babington plots showed ongoing danger.</li>
+            <li>Puritan opposition: 1566 Vestments Controversy saw 37 London clergy sacked; Grindal suspended in 1577.</li>
+            <li>Balanced verdict praising wide majority conformity while recognising persistent minority resistance.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_16m_agree" data-marks="16" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 16/16 Marks</span>
+            <span class="ms-wagoll-wc">336 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>I largely agree that the 1559 Religious Settlement solved the problem of religion well enough to prevent civil war across England. Most ordinary subjects accepted Elizabeth’s compromise quietly for decades, yet determined Catholic plotters, foreign missionaries, and outspoken Puritans meant it never achieved complete religious unity before 1588.</p>
+            <p>On the one hand, Elizabeth’s carefully designed Middle Way achieved remarkable outward conformity across most parishes. Naming her Supreme Governor rather than Supreme Head under the Act of Supremacy softened Catholic and foreign anger, while keeping decorated robes beside an English Book of Common Prayer satisfied moderates. Roughly eight thousand of ten thousand parish priests swore loyalty to the Queen, and low initial one-shilling Sunday fines encouraged cautious traditionalists to attend parish church quietly as Church Papists rather than risk open rebellion.</p>
+            <p>On the other hand, Catholic recusancy and treason plots proved serious opposition stayed alive throughout her reign. Northern earls rose to restore Latin Mass in 1569, and Pope Pius V’s 1570 Papal Bull freed English Catholics from obeying Elizabeth. From 1574, Douai priests and Jesuits such as Edmund Campion travelled secretly to keep recusancy alive among gentry families, while the Ridolfi, Throckmorton, and Babington plots pushed Parliament to raise monthly fines to twenty pounds in 1581 and treat Catholic priests as traitors.</p>
+            <p>A third clear limit came from zealous Puritans challenging the Church from within Protestantism itself. Disliking crucifixes and surplices as popish leftovers, thirty-seven London ministers lost their jobs during the 1566 Vestments Controversy for refusing Archbishop Parker’s orders. Later, Elizabeth suspended Archbishop Edmund Grindal in 1577 after he defended Puritan prophesying meetings, proving deep theological disagreement persisted inside her own church leadership.</p>
+            <p>Overall, judging by the bloody religious civil wars tearing apart France and the Netherlands, the 1559 settlement succeeded remarkably well at home. Although loyal Catholic recusants, missionary priests, and vocal Puritans blocked total agreement, Elizabeth won majority outward obedience and preserved domestic religious peace across England for nearly thirty years. Overall, that cautious compromise prevented the violent upheaval gripping neighbouring European kingdoms.</p>
+          </div>
+        </div>
+    </article>
 
-      <div style="border-top: 2px solid #334155; margin-top: 16px; padding-top: 10px; display: flex; justify-content: space-between; font-weight: 800;">
-        <span>(Total for Question 4 = 16 marks)</span>
-        <span>TOTAL FOR BOOKLET B = 32 MARKS</span>
+    <article class="ms-question" data-q-id="4" data-rubric-key="edexcel_1hi0.p2b_q34_agree_16m">
+      <div class="q-header">
+        <h2>Question 4 (OR) — Evaluative Essay (0 SPaG)</h2>
+        <span class="marks-badge">16 Marks &bull; AO1: 6 marks • AO2: 10 marks • 0 SPaG</span>
       </div>
-    </div>
-    <div class="footer">
-      <div>The History Revision Hub &bull; Mock Paper C Mark Scheme</div>
-      <div>End of Booklet B4 Mark Scheme</div>
-    </div>
+      <div class="q-stem">“Elizabethan government in 1558 gave the monarch complete control over England.” How far do you agree? Explain your answer.</div>
+      <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> William Cecil &bull; Parliament <em>(plus information of your own)</em></div>
+      
+      <table class="ms-rubric-table" aria-label="Evaluative Judgement Essay (0 SPaG) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–4</td><td>Simple or generalised answer with limited knowledge and little attempt to weigh arguments or reach a judgement.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">5–8</td><td>Describes relevant developments using accurate knowledge; judgement is simple or unsubstantiated.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">9–12</td><td>Explains arguments on both sides with accurate knowledge and a reasoned judgement. Note: fewer than three distinct aspects caps responses at 11/16.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">13–16</td><td>Sustained analytical evaluation weighing at least three distinct aspects and counter-arguments using clear criteria and precise knowledge to reach a justified verdict.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Zero SPaG marks on Paper 2 Booklet B. Fewer than three distinct aspects caps responses at Level 3 (max 11/16). Answer EITHER Question 3 OR Question 4.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Strong executive: Privy Council trimmed to ~19 trusted ministers directed diplomacy, law, and defence.</li>
+            <li>William Cecil drafted policy and managed Parliament; Walsingham later protected Elizabeth through spies.</li>
+            <li>Constitutional limits: only Parliament could pass statute laws like 1559 Supremacy or grant war taxes.</li>
+            <li>Elizabeth protected her Royal Prerogative closely, barring debates on marriage, religion, or foreign war.</li>
+            <li>Local reliance: without a standing army or police, Crown needed unpaid JPs and Lords Lieutenant.</li>
+            <li>Sustained verdict showing royal control relied on cooperation with ministers, Parliament, and local gentry.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_16m_agree" data-marks="16" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 16/16 Marks</span>
+            <span class="ms-wagoll-wc">333 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>I disagree that Elizabethan government in 1558 gave the monarch complete control over England. Royal prerogative and a loyal Privy Council handed Elizabeth powerful daily authority in London, yet effective Tudor rule still depended heavily on Parliament for money and statutes and on unpaid local gentry to enforce royal orders.</p>
+            <p>On the one hand, the Privy Council and trusted ministers such as William Cecil gave Elizabeth firm central command. Kept deliberately small at around nineteen councillors meeting several times weekly, the Council oversaw foreign policy, royal finance, national defence, and enforcement of the Church Settlement. William Cecil steered government paperwork efficiently and managed bills carefully inside Parliament, while Elizabeth balanced rival favourites at court to prevent any single noble from dominating policy.</p>
+            <p>On the other hand, Parliament placed unmistakable practical limits on what Elizabeth could achieve alone. Summoned only thirteen times across her long reign, Parliament alone could pass binding statutes such as the 1559 Religious Settlement or 1572 Vagabonds Act and vote extraordinary tax subsidies needed for war. Although Elizabeth guarded her Royal Prerogative tightly, blocking MPs from debating her marriage, religion, or succession without permission, she still needed parliamentary consent to govern legally and raise emergency funds.</p>
+            <p>A third major limit was England’s complete lack of a paid national police force or standing army inside the counties. Keeping public order, raising militia soldiers, collecting poor rates, fixing local wages, and punishing Catholic recusants all rested on unpaid gentry Justices of the Peace and Lords Lieutenant. Without loyal county elites willing to carry out Council instructions across distant shires, royal proclamations meant very little beyond London.</p>
+            <p>Overall, judging by how policy was actually made, funded, and carried out on the ground, Elizabeth held immense personal influence but never absolute control. Successful Tudor rule depended on an active partnership combining the monarch and Privy Council under Cecil with Parliament’s laws and taxes plus reliable local county enforcement. Monarchy, Council, Parliament, and local gentry always had to work together for government to function smoothly.</p>
+          </div>
+        </div>
+    </article>
+  </section>
+
+    <footer class="ms-footer">
+      HistoryStep • Independent Practice Resource (aligned to Pearson Edexcel GCSE History 1HI0) • Not affiliated with or endorsed by Pearson Education Ltd.
+    </footer>
   </div>
 </body>
 </html>

@@ -1,106 +1,653 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
- <meta charset="UTF-8">
- <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <title>Teacher Mark Scheme: Hub Practice Paper 5 | The History Revision Hub</title>
- <style>
-    * { box-sizing: border-box; font-family: 'Open Sans', Arial, sans-serif; }
-    body { margin: 0; padding: 25px; background: #f8fafc; color: #0f172a; max-width: 900px; margin: 0 auto; }
-   .banner { background: linear-gradient(135deg, #1e3a8a 0%, #0f172a 100%); color: white; padding: 25px; border-radius: 10px; margin-bottom: 25px; }
-   .q-card { background: white; border: 1.5px solid #cbd5e1; border-radius: 8px; padding: 20px; margin-bottom: 20px; box-shadow: 0 2px 6px rgba(0,0,0,0.04); }
-   .q-title { font-weight: 800; font-size: 1.1rem; color: #1e3a8a; margin-bottom: 8px; }
-   .clue-box { background: #eff6ff; border-left: 4px solid #3b82f6; padding: 10px 14px; border-radius: 4px; font-size: 0.9rem; margin-bottom: 12px; }
-   .model-box { background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 6px; font-size: 0.95rem; line-height: 1.6; white-space: pre-wrap; }
-   .print-btn { background: #0284c7; color: white; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-weight: 600; margin-bottom: 15px; }
-    @media print {.no-print { display: none !important; } body { padding: 0; background: white; }.q-card { box-shadow: none; border: 1px solid #ccc; page-break-inside: avoid; } }
- 
-   .ms-level-grid { width: 100%; border-collapse: collapse; margin: 10px 0 12px 0; font-family: Arial, Helvetica, sans-serif; font-size: 8.1pt; line-height: 1.32; color: #0f172a; page-break-inside: avoid; break-inside: avoid; }
-   .ms-level-grid caption { caption-side: top; text-align: left; font-weight: 800; font-size: 7.8pt; text-transform: uppercase; letter-spacing: 0.45px; color: #1e3a8a; margin-bottom: 4px; }
-   .ms-level-grid th { background: #0f172a; color: #ffffff; padding: 5px 8px; text-align: left; border: 1px solid #0f172a; font-weight: 700; font-size: 7.9pt; }
-   .ms-level-grid td { border: 1px solid #cbd5e1; padding: 5px 8px; vertical-align: top; background: #ffffff; }
-   .ms-level-grid tr:nth-child(even) td { background: #f8fafc; }
-   .ms-level-grid td.lvl { width: 14%; font-weight: 800; white-space: nowrap; color: #0f172a; }
-   .ms-level-grid td.mks { width: 10%; font-weight: 700; text-align: center; white-space: nowrap; color: #1e3a8a; }
- </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="hs-ms-schema" content="canonical-v1">
+  <meta name="hs-ms-board" content="edexcel_1hi0">
+  <meta name="hs-ms-unit" content="usa">
+  <meta name="hs-ms-total-marks" content="52">
+  <meta name="hs-ms-spag-marks" content="4">
+  <title>Mock Paper 5: Peace Negotiations &amp; the Freedom Summer (1964) — Teacher Mark Scheme | HistoryStep</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    @page { size: A4 portrait; margin: 11mm 12mm 13mm 12mm; }
+    body {
+      margin: 0 auto;
+      padding: 16px;
+      max-width: 210mm;
+      font-family: 'Inter', -apple-system, 'Segoe UI', Arial, sans-serif;
+      font-size: 8.6pt;
+      line-height: 1.42;
+      color: #0f172a;
+      background: #f1f5f9;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+    .no-print {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 10px;
+    }
+    .no-print a { color: #0f284e; text-decoration: none; font-weight: 700; font-size: 8.8pt; }
+    .no-print button {
+      background: #0f284e;
+      color: #ffffff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 8.4pt;
+      cursor: pointer;
+    }
+    .ms-sheet {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 16px 18px;
+    }
+    .ms-header {
+      background: #0f284e;
+      color: #ffffff;
+      border-radius: 5px;
+      padding: 13px 16px;
+      margin-bottom: 10px;
+      border-bottom: 4px solid #991b1b;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .ms-kicker {
+      font-size: 7pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #e2e8f0;
+      margin-bottom: 3px;
+    }
+    .ms-header h1 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 13.8pt;
+      font-weight: 700;
+      line-height: 1.22;
+      margin: 0 0 4px 0;
+      color: #ffffff;
+    }
+    .ms-sub { font-size: 8pt; color: #f1f5f9; }
+    .ms-code-box {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 4px;
+      padding: 6px 10px;
+      text-align: right;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ms-code-val { font-size: 11.5pt; font-weight: 900; line-height: 1.15; }
+    .ms-code-meta { font-size: 7.4pt; color: #f1f5f9; margin-top: 2px; font-weight: 600; }
+    .ms-overview {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #0f284e;
+      border-radius: 4px;
+      padding: 7px 11px;
+      font-size: 7.7pt;
+      color: #334155;
+      margin-bottom: 12px;
+      line-height: 1.38;
+    }
+    .ms-section-bar {
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 8.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 6px 11px;
+      border-radius: 4px;
+      margin: 12px 0 9px 0;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .ms-section-break { margin-top: 14px; }
+    .ms-sources-panel {
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      border-radius: 4px;
+      padding: 8px 11px;
+      margin-bottom: 11px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-panel-kicker {
+      font-size: 7.1pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0f284e;
+      margin-bottom: 6px;
+    }
+    .ms-src-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 9px;
+      margin-bottom: 6px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-src-card:last-child { margin-bottom: 0; }
+    .ms-src-label { font-size: 7.6pt; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
+    .ms-src-prov { font-weight: 500; color: #475569; font-style: italic; }
+    .ms-src-img-wrap { margin: 4px 0; text-align: center; }
+    .ms-src-img-wrap img { max-width: 100%; max-height: 145px; object-fit: contain; border: 1px solid #cbd5e1; border-radius: 2px; }
+    .ms-src-text { font-family: 'Lora', Georgia, 'Times New Roman', serif; font-size: 7.8pt; line-height: 1.4; color: #1e293b; }
+    .ms-question {
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      background: #ffffff;
+    }
+    .ms-keep-together { break-inside: avoid; page-break-inside: avoid; }
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 2px solid #0f284e;
+      padding-bottom: 4px;
+      margin-bottom: 7px;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .q-header h2 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 10.6pt;
+      font-weight: 700;
+      color: #0f284e;
+      margin: 0;
+    }
+    .marks-badge {
+      background: #991b1b;
+      color: #ffffff;
+      font-size: 7pt;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .q-stem {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3.5px solid #0f284e;
+      padding: 6px 9px;
+      border-radius: 3px;
+      margin-bottom: 7px;
+      line-height: 1.38;
+      break-inside: avoid;
+      break-after: avoid;
+    }
+    .ms-stimulus {
+      font-size: 7.7pt;
+      color: #334155;
+      margin: 0 0 7px 0;
+      padding: 4px 8px;
+      background: #f8fafc;
+      border: 1px dashed #94a3b8;
+      border-radius: 3px;
+    }
+    .ms-followup-stems {
+      border: 1px solid #64748b;
+      border-radius: 3px;
+      overflow: hidden;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      font-weight: 700;
+      color: #1e293b;
+      break-inside: avoid;
+    }
+    .ms-followup-stems div { padding: 3.5px 8px; border-bottom: 1px solid #cbd5e1; background: #f8fafc; }
+    .ms-followup-stems div:last-child { border-bottom: none; }
+    .ms-rubric-table, .ms-spag-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 0 5px 0;
+      font-size: 7.4pt;
+      line-height: 1.32;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-rubric-table th, .ms-spag-table th {
+      background: #0f284e;
+      color: #ffffff;
+      text-align: left;
+      padding: 4px 6px;
+      font-size: 7.1pt;
+      font-weight: 700;
+      border: 1px solid #0f284e;
+    }
+    .ms-rubric-table td, .ms-spag-table td {
+      padding: 4px 6px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+    .ms-lvl { font-weight: 800; white-space: nowrap; color: #0f172a; }
+    .ms-mks { font-weight: 700; text-align: center; white-space: nowrap; color: #0f284e; }
+    .ms-ceiling-note {
+      font-size: 7pt;
+      color: #475569;
+      margin: 0 0 7px 0;
+      line-height: 1.32;
+      font-style: italic;
+    }
+    .ms-indicative {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 10px;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      line-height: 1.35;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-box-label {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0f284e;
+      margin-bottom: 3px;
+    }
+    .ms-indicative ul { margin: 0; padding-left: 15px; }
+    .ms-indicative li { margin-bottom: 2px; }
+    .ms-indicative li:last-child { margin-bottom: 0; }
+    .ms-wagoll {
+      background: #fffdfb;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #991b1b;
+      border-radius: 3px;
+      padding: 8px 11px;
+      margin-bottom: 4px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-wagoll-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 3px;
+      margin-bottom: 5px;
+      gap: 8px;
+    }
+    .ms-wagoll-badge {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #991b1b;
+    }
+    .ms-wagoll-wc { font-size: 6.8pt; font-weight: 700; color: #64748b; white-space: nowrap; }
+    .ms-wagoll-prose {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 8.3pt;
+      line-height: 1.44;
+      color: #1e293b;
+    }
+    .ms-wagoll-prose p { margin: 0 0 6px 0; }
+    .ms-wagoll-prose p:last-child { margin-bottom: 0; }
+    .ms-option-block {
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px dashed #94a3b8;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-option-block:first-of-type { margin-top: 6px; }
+    .ms-option-head {
+      font-size: 8.1pt;
+      color: #0f284e;
+      margin: 0 0 5px 0;
+      line-height: 1.32;
+    }
+    .ms-footer {
+      border-top: 1px solid #cbd5e1;
+      padding-top: 6px;
+      margin-top: 10px;
+      font-size: 6.9pt;
+      color: #475569;
+      text-align: center;
+      line-height: 1.35;
+    }
+    @media print {
+      body { padding: 0; max-width: none; background: #ffffff; }
+      .no-print { display: none !important; }
+      .ms-sheet { border: none; border-radius: 0; padding: 0; }
+      .ms-section-break { page-break-before: auto; break-before: auto; }
+    }
+  </style>
 </head>
-<body>
- <div class="no-print" style="display: flex; justify-content: space-between; align-items: center;">
-    <a href="/#unit=usa&view=mock-exams" style="color: #0284c7; text-decoration: none; font-weight: bold;">← Back to Mock Exams Hub</a>
-    <button class="print-btn" onclick="window.print()">🖨️ Print Teacher Mark Scheme</button>
- </div>
+<body data-department-name="The History Department">
+  <div class="no-print">
+    <a href="/?unit=usa&amp;view=mock-exams">&larr; Back to Mock Exams Hub</a>
+    <button type="button" onclick="window.print()">Print / Save A4 PDF</button>
+  </div>
 
- <div class="banner">
-    <div style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em; color: #93c5fd; font-weight: 700;">The History Revision Hub &bull; GCSE History Mark Scheme</div>
-    <h1 style="margin: 6px 0 0 0; font-size: 1.6rem;">Hub Practice Paper 5</h1>
-    <div style="margin-top: 6px; font-size: 0.95rem; color: #cbd5e1;">Paper 3: Conflict at Home and Abroad: the USA, 1954–75 (1HI0/33)</div>
- </div>
+  <div class="ms-sheet">
+    <header class="ms-header">
+      <div>
+        <div class="ms-kicker"><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Pearson Edexcel GCSE (9–1) History (1HI0)</div>
+        <h1>Mock Paper 5: Peace Negotiations &amp; the Freedom Summer (1964) — Teacher Mark Scheme</h1>
+        <div class="ms-sub">The USA, 1954–75: Conflict at Home and Abroad &bull; Boundary: 1954–75</div>
+      </div>
+      <div class="ms-code-box">
+        <div class="ms-code-val">1HI0/33</div>
+        <div class="ms-code-meta">52 Marks (48 Content + 4 SPaG)</div>
+        <div class="ms-code-meta">1 hour 30 minutes</div>
+      </div>
+    </header>
 
- <!-- Question 1 -->
- <div class="q-card">
-    <div class="q-title">Question 1: Inference from Source A (4 Marks)</div>
-    <div class="clue-box"><strong>Target:</strong> AO3 (4 marks). Award 1 mark for each valid inference, up to 2. Award 1 mark for each corresponding quote/detail, up to 2.</div>
-    <table class="ms-level-grid"><caption>Edexcel 1HI0 P3 &bull; Q1 Marking Grid &mdash; Source A Inference (AO3 &bull; 4 Marks)</caption><thead><tr><th>Award</th><th>Marks</th><th>Descriptor</th></tr></thead><tbody><tr><td class="lvl">Inference 1</td><td class="mks">1 + 1</td><td>1 mark for a valid deduction from Source A in own words + 1 mark for a matching quote or detail from Source A.</td></tr><tr><td class="lvl">Inference 2</td><td class="mks">1 + 1</td><td>1 mark for a second distinct deduction from Source A in own words + 1 mark for a matching quote or detail from Source A.</td></tr></tbody></table>
-    <div class="model-box"><strong>Sample Acceptable Inferences (the Strategic Hamlet Program in South Vietnam in 1962):</strong>
-• <strong>Inference 1:</strong> The forced relocation of rural peasants caused widespread resentment against the South Vietnamese government.
- - <em>Detail from source:</em> "alienates the rural population. Peasants resent being relocated from their traditional lands."
+    <div class="ms-overview">
+      <strong>Examiner Marking Principles:</strong> Apply positive best-fit marking across Section A (16 marks) and Section B (36 marks, including 4 SPaG on Question 3d). Zero own knowledge is credited on Question 1; Question 3(b) assesses interpretations only; Question 3(d) evaluates Interpretation 2 using both interpretations, own knowledge within 1954–75, and how views are conveyed.
+    </div>
 
-• <strong>Inference 2:</strong> The program backfired by driving hostile villagers into secretly supporting the Vietcong.
- - <em>Detail from source:</em> "Consequently, many villagers secretly cooperate with the Vietcong due to their hostility toward the resettlement program."</div>
- </div>
+    <section class="ms-section">
+    <div class="ms-section-bar">Section A: Modern Depth Study — The USA, 1954–75 (16 Marks)</div>
+    <div class="ms-sources-panel">
+      <div class="ms-panel-kicker">Sources &amp; Interpretations Reference</div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Source A <span class="ms-src-prov">&mdash; From an official report by a US military liaison in Saigon, 1962.</span></div>
+          
+          <div class="ms-src-text">The fortified hamlets are secured with barbed wire and trenches, which deters insurgent entry but alienates the rural population. Peasants resent being relocated from their traditional lands. Consequently, many villagers secretly cooperate with the Vietcong due to their hostility toward the resettlement program.</div>
+        </div>
+    </div>
+    <article class="ms-question ms-keep-together" data-q-id="1" data-rubric-key="edexcel_1hi0.p3_q1_inference_4m">
+      <div class="q-header">
+        <h2>Question 1 — Source A Inference</h2>
+        <span class="marks-badge">4 Marks &bull; AO3: 4 marks (2 × 2m, 0 SPaG)</span>
+      </div>
+      <div class="q-stem">Give two things you can infer from Source A about the Strategic Hamlet Program in South Vietnam in 1962.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Source A Inference Marking Grid">
+        <thead><tr><th style="width:14%;">Element</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">No credit</td><td class="ms-mks">0</td><td>Copies or paraphrases the source without making an inference, or relies on outside knowledge.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Inference</td><td class="ms-mks">1 per</td><td>Valid deduction in the candidate's own words going beyond what is literally stated (up to 2 marks).</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Support</td><td class="ms-mks">1 per</td><td>Relevant short quotation or concrete detail from Source A supporting that inference (up to 2 marks).</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Award 1m for a valid inference in the pupil's own words + 1m for a supporting detail/quote from Source A (twice). Zero credit for own knowledge or provenance.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Valid inference: defences kept fighters out physically but drove local peasants emotionally against the government.</li>
+            <li>Support: barbed wire and trenches deterred insurgent entry, yet forced relocation alienated the rural population.</li>
+            <li>Valid inference: resentment caused the resettlement policy to backfire by boosting hidden support for the Vietcong.</li>
+            <li>Support: villagers resented leaving traditional lands and secretly cooperated with the Vietcong out of hostility.</li>
+            <li>Zero credit for outside knowledge naming President Diem, ARVN corruption, or ancestor graves.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_inference_4" data-marks="4" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 4/4 Marks</span>
+            <span class="ms-wagoll-wc">78 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Inference 1: The Strategic Hamlet Program succeeded slightly as a physical barrier but failed to win peasant loyalty. Details in the source: Source A notes barbed wire and trenches deterred insurgent entry while alienating the rural population who resented relocation from traditional lands.</p>
+            <p>Inference 2: Harsh resettlement actively backfired by helping the enemy recruit secret help inside villages. Details in the source: Source A states many villagers secretly cooperated with the Vietcong because of hostility toward the program.</p>
+          </div>
+        </div>
+    </article>
 
- <!-- Question 2 -->
- <div class="q-card">
-    <div class="q-title">Question 2: Causal Explanation (12 Marks)</div>
-    <div class="clue-box"><strong>Target:</strong> AO1/AO2 (12 marks). 2024+ Rule: responses must address at least three discrete aspects of content to reach Level 4 (capped in Level 3 at 8/12 otherwise). Level 4 (10–12 marks): An analytical explanation showing a line of reasoning with clear links to the outcome, supported by accurate, detailed knowledge.</div>
-    <table class="ms-level-grid"><caption>Edexcel 1HI0 P3 &bull; Q2 Level Descriptor Grid &mdash; Explain Why (AO1/AO2 &bull; 12 Marks)</caption><thead><tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr></thead><tbody><tr><td class="lvl">Level 1</td><td class="mks">1&ndash;3</td><td>Simple or generalised comment on causation; limited knowledge without clear links to the outcome.</td></tr><tr><td class="lvl">Level 2</td><td class="mks">4&ndash;6</td><td>Describes relevant reasons with accurate detail, but causal explanation remains implicit or narrative.</td></tr><tr><td class="lvl">Level 3</td><td class="mks">7&ndash;9</td><td>Explains causes clearly with accurate and relevant knowledge. <em>Note (2024+): Responses addressing only two aspects of content are capped at 8/12.</em></td></tr><tr><td class="lvl">Level 4</td><td class="mks">10&ndash;12</td><td>Analytical explanation with a consistent line of reasoning across at least three discrete aspects, backed by precise, wide-ranging knowledge.</td></tr></tbody></table>
-    <div class="model-box">“One reason why the USA was involved in the 1972–73 peace negotiations about the war in Vietnam was President Nixon's need to implement Vietnamisation and fulfill his election promises.” Nixon was elected in 1968 after promising to achieve 'peace with honour'. His policy of <strong>Vietnamisation</strong> aimed to withdraw US troops while training and equipping South Vietnamese forces to defend themselves, ending direct US combat involvement. <em>Therefore, Nixon's political commitment to the American electorate was a primary reason why the USA was involved in the 1972–73 peace negotiations about the war in Vietnam because a negotiated treaty was the only way to withdraw troops honorably.</em>
+    <article class="ms-question" data-q-id="2" data-rubric-key="edexcel_1hi0.p3_q2_explain_12m">
+      <div class="q-header">
+        <h2>Question 2 — Causation (“Explain why...”)</h2>
+        <span class="marks-badge">12 Marks &bull; AO1: 6 marks • AO2: 6 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Explain why the USA was involved in the peace negotiations (1972–73) about the war in Vietnam.</div>
+      <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> Vietnamisation &bull; the Ho Chi Minh Trail <em>(plus information of your own)</em></div>
+      
+      <table class="ms-rubric-table" aria-label="Explain Why (Modern Depth Study) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–3</td><td>Simple or generalised comment on causation; limited, unspecific historical knowledge.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">4–6</td><td>Identifies and describes relevant reasons using accurate detail, but analytical links remain implicit.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">7–9</td><td>Explains causes clearly using accurate, relevant knowledge. Note: fewer than three aspects of content caps responses at 8/12.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">10–12</td><td>Analytical explanation with a consistent line of reasoning across at least three distinct aspects, supported by precise, wide-ranging knowledge.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Three-aspect ceiling: fewer than three distinct aspects caps responses at Level 3 (max 8/12). Note (Summer 2025+): live Paper 3 offers Q2(a) OR Q2(b) — candidates answer ONE.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Vietnamisation reduced US ground troops below 25,000 by 1972, pushing Washington to negotiate safe exit and POW return.</li>
+            <li>Domestic anti-war backlash, congressional funding limits, and Nixon 1972 election goals demanded ending active war.</li>
+            <li>Ho Chi Minh Trail stayed open despite Cambodia 1970 and Laos 1971 strikes, proving military victory was out of reach.</li>
+            <li>North Vietnam launched the 1972 Easter Offensive, forcing talks backed by Linebacker bombing and stalemate.</li>
+            <li>Third aspect: Nixon’s détente with China and the Soviet Union isolated Hanoi diplomatically and pressured compromise.</li>
+            <li>Paris talks sought peace with honour keeping Saigon alive briefly while freeing American prisoners.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_12m_explain" data-marks="12" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 12/12 Marks</span>
+            <span class="ms-wagoll-wc">253 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One reason the USA engaged in peace negotiations in 1972–73 was the reality of Vietnamisation alongside intense pressure at home. By late 1972, Nixon had withdrawn most ground troops, leaving fewer than twenty-five thousand Americans in South Vietnam while Congress threatened to cut war funding. Anti-war protests, revelations of atrocities, and the 1972 presidential election made a negotiated settlement essential to bring home American prisoners of war safely and claim peace with honour. Thus, domestic politics and phased withdrawal pushed Washington toward the Paris table.</p>
+            <p>A second reason was America’s inability to shut down the Ho Chi Minh Trail and force outright defeat. Despite fierce bombing and cross-border raids into Cambodia in 1970 and Laos in 1971, North Vietnamese supply routes kept moving men and weapons south. When Hanoi launched the massive Easter Offensive in spring 1972, South Vietnamese forces survived only with heavy US air support. Realising bombing alone could not seal the Ho Chi Minh Trail indefinitely, Nixon used Operations Linebacker I and II to force bargaining leverage rather than total surrender.</p>
+            <p>A third reason was shifting Cold War diplomacy giving Washington new room to negotiate. Nixon’s historic visits to China in February 1972 and Moscow in May 1972 exploited the split between communist rivals, pressuring Beijing and the Soviet Union to urge Hanoi toward compromise in exchange for trade and détente. Henry Kissinger and Le Duc Tho could therefore hammer out terms leading to the Paris Peace Accords in January 1973, ending direct US combat involvement while saving face internationally.</p>
+          </div>
+        </div>
+    </article>
+  </section>
 
-“A second reason why the USA was involved in the 1972–73 peace negotiations about the war in Vietnam was that the USA realized that a military victory was impossible due to the resilience of communist supply routes.” Despite massive bombing campaigns like Operation Linebacker, the Vietcong and North Vietnamese Army continued to receive supplies along the <strong>Ho Chi Minh Trail</strong> through Cambodia and Laos. The trail's resilience meant that US military power could not force a communist surrender, resulting in a prolonged deadlock. <em>Therefore, the failure to sever communist lines of supply was a key reason why the USA was involved in the 1972–73 peace negotiations about the war in Vietnam because it forced the Nixon administration to accept that a diplomatic settlement was the only realistic exit.</em>
+  <section class="ms-section ms-section-break">
+    <div class="ms-section-bar">Section B: Sources &amp; Interpretations — The Freedom Summer, 1964 (36 Marks incl. 4 SPaG)</div>
+    <div class="ms-sources-panel">
+      <div class="ms-panel-kicker">Sources &amp; Interpretations Reference</div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Source B <span class="ms-src-prov">&mdash; From an interview with Lenray Gandy in 2015, reflecting on his childhood attendance at a Mississippi Freedom School in 1964.</span></div>
+          
+          <div class="ms-src-text">That summer transformed our community in Mississippi. It made us realize we had constitutional rights. The northern volunteers initiated an important shift, encouraging us to organize our own protests and boycotts. We viewed those volunteers as activists for freedom, and it inspired us to join the campaign ourselves.</div>
+        </div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Source C <span class="ms-src-prov">&mdash; From security logs compiled by Freedom Summer organizers in June 1964, detailing opposition encountered by volunteers.</span></div>
+          
+          <div class="ms-src-text">June 16: Philadelphia. School building intended for Freedom classes destroyed by fire. June 21: Brandon. Church facility bombed. McComb. Dwellings of two civil rights workers damaged by explosives. June 22: Clarksdale. Four volunteers detained by police during voter registration drive; released after several hours. June 23: Philadelphia. Burned vehicle located; three volunteers reported missing. June 25: Ruleville. Local church burned. Itta Bena. Two organizers threatened by local residents and ordered to leave town.</div>
+        </div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Interpretation 1 <span class="ms-src-prov">&mdash; From a modern historical study.</span></div>
+          
+          <div class="ms-src-text">The Freedom Summer campaign achieved significant educational outcomes. Organizers established over forty Freedom Schools, serving thousands of local Black students with a curriculum focusing on literacy and African American history. These schools aimed to develop local leadership to sustain the movement. Additionally, voter registration classes prepared thousands of residents to apply for voting rights.</div>
+        </div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Interpretation 2 <span class="ms-src-prov">&mdash; From a different historical perspective.</span></div>
+          
+          <div class="ms-src-text">For many participants, the Freedom Summer was characterized by violence and disappointment. Activists faced numerous arrests, physical assaults, and several deaths, while actual voter registration gains were minimal. Furthermore, the influx of white volunteers from northern universities created internal tensions, as some Black organizers resented their prominent leadership roles.</div>
+        </div>
+    </div>
+    <article class="ms-question" data-q-id="3a" data-rubric-key="edexcel_1hi0.p3_q3a_utility_8m">
+      <div class="q-header">
+        <h2>Question 3(a) — Source Utility (Sources B &amp; C)</h2>
+        <span class="marks-badge">8 Marks &bull; AO3: 8 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">How useful are Sources B and C for an enquiry into The Freedom Summer (1964)? Explain your answer, using Sources B and C and your knowledge of the historical context.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Source Utility (Sources B &amp; C) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple judgement on usefulness based on undeveloped content comments or generic provenance labels, with minimal contextual link.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–5</td><td>Judgement supported by valid comments on content and/or provenance plus accurate contextual knowledge; may be uneven across Sources B and C.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 3</td><td class="ms-mks">6–8</td><td>Developed judgement on usefulness for BOTH Sources B and C, integrating specific content, active provenance evaluation tied to the enquiry, and precise contextual knowledge.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Best-fit across Content, specific Provenance (Nature, Origin, or Purpose affecting value for the enquiry), and qualitative Own Knowledge. Do NOT compare the two sources or write an overall conclusion.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Source B content: Lenray Gandy recalls Freedom School taught constitutional rights and inspired local protests and boycotts.</li>
+            <li>Source B provenance/context: 2015 childhood reflection shows long-term empowerment across forty-plus Freedom Schools, though nostalgic hindsight.</li>
+            <li>Source C content: June 1964 security logs record burned school, bombed church, police arrests, and three missing volunteers.</li>
+            <li>Source C context: reflects murders of Chaney, Goodman, and Schwerner plus KKK terror blocking voter drives.</li>
+            <li>Source C provenance limit: compiled straight away for organiser safety, so captures danger clearly but leaves out teaching gains.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_utility_8" data-marks="8" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 8/8 Marks</span>
+            <span class="ms-wagoll-wc">214 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Source B is very useful for showing the empowering local impact of Mississippi Freedom Schools in 1964. Lenray Gandy recalls that northern volunteers helped his community realise their constitutional rights and encouraged young residents to run their own protests and boycotts. Historical context backs this up: civil rights organisers established over forty Freedom Schools teaching Black history, literacy, and leadership to more than three thousand students across Mississippi. As a 2015 interview looking back over fifty years, Gandy’s warm tone shows how deeply the summer shaped one child’s memory, although hindsight may soften the internal arguments and everyday terror volunteers actually endured.</p>
+            <p>Source C is very useful for documenting the violent white backlash confronting Freedom Summer activists in June 1964. The chronological security log lists an arson attack on a Freedom School, a church bombing in Brandon, damaged homes in McComb, police detentions in Clarksdale, and three missing volunteers beside a burned car. Own knowledge confirms this refers to the abduction and murder of James Chaney, Andrew Goodman, and Michael Schwerner near Philadelphia, Mississippi, alongside dozens of bombings and assaults throughout the summer. Because organisers compiled the log immediately to track active threats, its factual detail is sharp and unpolished, though focusing purely on danger means it omits the classroom successes achieved despite violence.</p>
+          </div>
+        </div>
+    </article>
 
-“A third reason why the USA was involved in the 1972–73 peace negotiations about the war in Vietnam was the immense economic burden of the conflict and changing global relations.” The war cost the USA over <strong>$100 billion</strong>, causing high inflation. At the same time, Nixon pursued a policy of <strong>détente</strong> with the Soviet Union and rapprochement with China, hoping to pressure North Vietnam to negotiate. <em>Therefore, financial pressures and the pursuit of détente were vital reasons why the USA was involved in the 1972–73 peace negotiations about the war in Vietnam because they made ending the war highly desirable for US global strategy.</em></div>
- </div>
+    <article class="ms-question ms-keep-together" data-q-id="3b" data-rubric-key="edexcel_1hi0.p3_q3b_interp_diff_4m">
+      <div class="q-header">
+        <h2>Question 3(b) — Main Difference Between Interpretations</h2>
+        <span class="marks-badge">4 Marks &bull; AO4: 4 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">They give different views about The Freedom Summer (1964). What is the main difference between the views? Explain your answer, using details and information from both interpretations.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Main Difference Between Interpretations Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Identifies a vague or surface difference (or quotes contrasting snippets without defining the overall difference of view).</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Clearly defines the main overarching difference of view or emphasis, supported with brief targeted details or quotes from BOTH interpretations.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Refer strictly to Interpretations 1 and 2 (not Sources B/C). Zero marks for provenance or own knowledge.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Core contrast: educational empowerment and local leadership versus violent repression, disappointment, and internal tension.</li>
+            <li>Interpretation 1 stresses “significant educational outcomes” across “over forty Freedom Schools” building local leadership.</li>
+            <li>Interpretation 2 stresses “violence and disappointment”, “minimal” voter gains, and tension over white volunteers.</li>
+            <li>Zero credit on Q3b for provenance comments, citing Sources B or C, or outside statistics.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_interp_diff_4" data-marks="4" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 4/4 Marks</span>
+            <span class="ms-wagoll-wc">67 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>The main difference is whether Freedom Summer is viewed as an educational success or a violent disappointment. Interpretation 1 highlights “significant educational outcomes”, explaining that over forty Freedom Schools taught literacy and Black history while training local leaders and preparing residents to register. By contrast, Interpretation 2 describes “violence and disappointment”, noting arrests, assaults, deaths, “minimal” voter registration gains, and friction caused by prominent northern white volunteers.</p>
+          </div>
+        </div>
+    </article>
 
- <!-- Question 3(a) -->
- <div class="q-card">
-    <div class="q-title">Question 3(a): Source Utility (8 Marks)</div>
-    <div class="clue-box"><strong>Target:</strong> AO3 (8 marks). Assess content utility, verify with contextual knowledge, and evaluate provenance reliability and limitations for BOTH sources.</div>
-    <table class="ms-level-grid"><caption>Edexcel 1HI0 P3 &bull; Q3a Level Descriptor Grid &mdash; Source Utility (AO3 &bull; 8 Marks)</caption><thead><tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr></thead><tbody><tr><td class="lvl">Level 1</td><td class="mks">1&ndash;2</td><td>Simple judgement on utility based on undeveloped comment on content or provenance, or paraphrasing with limited context.</td></tr><tr><td class="lvl">Level 2</td><td class="mks">3&ndash;5</td><td>Judgement on utility given using valid comments on source content and/or provenance, supported by accurate contextual knowledge.</td></tr><tr><td class="lvl">Level 3</td><td class="mks">6&ndash;8</td><td>Developed judgement on utility for BOTH Sources B and C, integrating specific content, reliable provenance evaluation and precise historical context.</td></tr></tbody></table>
-    <div class="model-box"><span style="color: blue;"> Source B is highly useful for demonstrating the positive, empowering impact of the Freedom Summer on local Black communities in Mississippi. Gandy recalls that the campaign was a "turning point" that made local residents realize they "had constitutional rights" and inspired them to stage their own boycotts and protests. </span> <span style="color: green;"> This content is highly useful because it is supported by my knowledge that the SNCC and CORE volunteers established 30 Freedom Schools throughout Mississippi, which educated over 3,000 Black children and adults, fostering grassroots political awareness and self-determination. </span> <span style="color: purple;"> The provenance of a recollection from a local Black resident who attended a Freedom School as a child in 1964 increases its usefulness because it provides a first-hand perspective of the psychological empowerment experienced by the local population. However, it was recorded in 2015, meaning it may be influenced by decades of hindsight and the heroic narrative of the civil rights movement, which could gloss over the immediate fear and divisions at the time. </span>
+    <article class="ms-question ms-keep-together" data-q-id="3c" data-rubric-key="edexcel_1hi0.p3_q3c_interp_why_4m">
+      <div class="q-header">
+        <h2>Question 3(c) — Why Interpretations Differ</h2>
+        <span class="marks-badge">4 Marks &bull; AO4: 4 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Suggest one reason why Interpretations 1 and 2 give different views about The Freedom Summer (1964). You may use Sources B and C to help explain your answer.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Why Interpretations Differ Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple matching assertion (such as &quot;Interp 1 used Source B&quot;), repeats Q3(b), or guesses generic author bias/date.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Explains why historians reached different views by explicitly linking specific details from Sources B and C (or differing focus) to the arguments in BOTH interpretations.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Best route for 4/4: link concrete details from Sources B and C directly to the contrasting claims in Interpretations 1 and 2. Generic author bias/nationality claims are capped at Level 1.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Each historian selected different evidence showcasing either classroom empowerment or violent white backlash.</li>
+            <li>Interpretation 1 aligns with Source B, Lenray Gandy remembering Freedom Schools awakening local constitutional rights.</li>
+            <li>Interpretation 2 aligns with Source C, June 1964 security logs recording bombs, arson, arrests, and missing workers.</li>
+            <li>Differing focus explains why the same 1964 campaign appears hopeful in one account and bleak in another.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_interp_why_4" data-marks="4" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 4/4 Marks</span>
+            <span class="ms-wagoll-wc">75 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One reason Interpretations 1 and 2 differ is that each historian weighed contrasting evidence from the same Mississippi campaign. Interpretation 1 reflects Source B, where Lenray Gandy praised Freedom Schools for inspiring local communities to organise protests and claim constitutional rights, supporting the view of “significant educational outcomes”. Interpretation 2 instead matches Source C, the June 1964 security log recording church bombings, arson, arrests, and three missing volunteers, reinforcing the picture of “violence and disappointment”.</p>
+          </div>
+        </div>
+    </article>
 
-<span style="color: blue;"> Source C is highly useful for showing the extreme violence, intimidation, and state-level opposition faced by civil rights volunteers. The log records numerous incidents of white hostility, including the firebombing of churches and homes of activists, arrests of volunteers, and the disappearance of three civil rights workers in Philadelphia whose car was found burned. </span> <span style="color: green;"> This content's utility is verified by my knowledge that the KKK, local police, and White Citizens' Councils worked together to terrorize volunteers, most famously shown by the murder of James Chaney, Andrew Goodman, and Michael Schwerner in Philadelphia, Mississippi, in June 1964, confirming the high level of danger. </span> <span style="color: purple;"> The provenance makes the source extremely useful because it is a contemporary record compiled by the organizers of the Freedom Summer during June 1964. This represents an immediate, accurate, and unembellished log of events designed for internal security and to alert the federal government, making it a highly reliable record of the systematic violence they suffered. </span></div>
- </div>
+    <article class="ms-question" data-q-id="3d" data-rubric-key="edexcel_1hi0.p3_q3d_interp_verdict_16m_spag">
+      <div class="q-header">
+        <h2>Question 3(d) — Evaluative Judgement (Interpretation 2)</h2>
+        <span class="marks-badge">16 Marks + 4 SPaG &bull; AO4: 16 marks • +4 SPaG</span>
+      </div>
+      <div class="q-stem">How far do you agree with Interpretation 2 about The Freedom Summer (1964)? Explain your answer, using both interpretations and your knowledge of the historical context.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Evaluate Interpretations (+4 SPaG) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–4</td><td>Simple agreement or disagreement with little supporting detail or surface paraphrase only.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">5–8</td><td>Evaluates mainly one interpretation or uses limited contextual knowledge to support assertions.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">9–12</td><td>Evaluates BOTH interpretations using accurate contextual knowledge and reaches a reasoned judgement, though comment on how views are conveyed may be thin or missing.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">13–16</td><td>Sustained, criteria-led judgement weighing BOTH interpretations with rich own knowledge and explicit explanation of HOW each historian conveys their view (tone, language, or emphasis).</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Level 4 requires evaluating BOTH interpretations with precise own knowledge AND indicating HOW each author conveys their view (tone, language, emphasis, or selection of details). Do NOT critique Sources B &amp; C provenance.</div>
+      <table class="ms-spag-table" aria-label="SPaG Performance Grid (0–4 Marks)">
+        <thead><tr><th style="width:12%;text-align:center;">SPaG</th><th>SPaG Performance Grid (0–4 Marks)</th></tr></thead>
+        <tbody>
+          <tr style="background:#ffffff;"><td class="ms-mks" style="width:12%;">0</td><td>No rewardable material, or response does not meet the threshold criteria for SPaG.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-mks" style="width:12%;">1</td><td>Threshold performance: spelling and punctuation are reasonably accurate and meaning is generally clear, though specialist terms are limited.</td></tr>
+          <tr style="background:#ffffff;"><td class="ms-mks" style="width:12%;">2–3</td><td>Intermediate performance: spelling and punctuation show considerable accuracy, meaning is consistently clear, and a sound range of historical terms is used.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-mks" style="width:12%;">4</td><td>High performance: spelling and punctuation are consistently accurate with effective control of grammar, using a wide range of specialist historical terms naturally.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Interpretation 2 conveys bitter cost via phrasing: “violence and disappointment” and “minimal” registration gains.</li>
+            <li>Evidence for Interp 2: Chaney, Goodman, Schwerner murders, over 1,000 arrests, ~1,200 registered out of 17,000 applicants, white-Black tensions.</li>
+            <li>Interpretation 1 conveys lasting empowerment via phrases: “significant educational outcomes” and “develop local leadership”.</li>
+            <li>Evidence for Interp 1: 40+ Freedom Schools, ~3,000 students, voter clinics, national outrage aiding Voting Rights Act 1965.</li>
+            <li>Verdict: short-term numbers back Interp 2, yet educational growth and televised murder outraged America and hastened 1965.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_interp_verdict_16" data-marks="16" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 16/16 (+4 SPaG) Marks</span>
+            <span class="ms-wagoll-wc">359 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>I partly agree with Interpretation 2 that Freedom Summer brought severe violence, disappointing registration numbers, and internal strain, although it understates the lasting educational strength and political momentum stressed in Interpretation 1.</p>
+            <p>Supporting Interpretation 2, sober wording like “violence and disappointment” and “minimal” gains reflects the brutal short-term record accurately. White segregationists, police, and the Ku Klux Klan responded furiously across Mississippi. More than thirty Black churches and buildings were bombed or burned, over a thousand activists faced arrest, and in June 1964 Klansmen murdered civil rights workers James Chaney, Andrew Goodman, and Michael Schwerner. Against that terror, roughly seventeen thousand Black citizens attempted to register, yet local registrars accepted only around twelve hundred new voters. Internally, cracks also widened inside SNCC: some veteran Black organisers resented wealthy white northern students receiving greater press attention and dominating meetings, helping fuel later Black Power impatience. Measured purely by ballots secured in summer 1964, disappointment was real.</p>
+            <p>However, Interpretation 1 captures enduring successes using constructive phrases such as “significant educational outcomes” and “develop local leadership”. Organisers opened over forty Freedom Schools serving more than three thousand students who studied Black history, literacy, journalism, and constitutional rights often censored in segregated public classrooms. Those schools trained local teenagers, parents, and ministers to run boycotts and voter drives long after northern students went home in August. Moreover, the Mississippi Freedom Democratic Party challenged the all-white state delegation openly at the Democratic convention in Atlantic City, gaining huge national television attention while public horror over the three murdered volunteers kept federal pressure alive, helping build decisive support for the Voting Rights Act signed the very next year.</p>
+            <p>Overall, judged strictly by immediate ballot-box totals and physical suffering during 1964 itself, Interpretation 2 offers the sharper assessment of what participants faced. Yet judged across the next twelve months, Interpretation 1 explains why Freedom Summer still mattered deeply: Freedom Schools built courageous grassroots leaders, while Mississippi’s brutal backlash shocked the watching nation and helped force Washington to abolish arbitrary literacy tests under the Voting Rights Act of 1965. Also, the courage shown by Black families refusing to back down inspired future campaigns across the Deep South.</p>
+          </div>
+        </div>
+    </article>
+  </section>
 
- <!-- Question 3(b) -->
- <div class="q-card">
-    <div class="q-title">Question 3(b): Difference Between Interpretations (4 Marks)</div>
-    <div class="clue-box"><strong>Target:</strong> AO4 (4 marks). Identify the main difference of view, supported by details from both interpretations.</div>
-    <table class="ms-level-grid"><caption>Edexcel 1HI0 P3 &bull; Q3b Level Descriptor Grid &mdash; How Interpretations Differ (AO4 &bull; 4 Marks)</caption><thead><tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr></thead><tbody><tr><td class="lvl">Level 1</td><td class="mks">1&ndash;2</td><td>Simple or generalised statement of difference, or quotes surface details without defining the overall difference of view.</td></tr><tr><td class="lvl">Level 2</td><td class="mks">3&ndash;4</td><td>Clearly identifies the main difference of view or emphasis between Interpretations 1 and 2, supported by brief details from BOTH.</td></tr></tbody></table>
-    <div class="model-box">The main difference is that Interpretation 1 argues that the Freedom Summer <strong>"achieved significant educational outcomes"</strong>, such as setting up Freedom Schools and developing leadership. In contrast, Interpretation 2 argues the campaign was characterized by <strong>"violence and disappointment"</strong> due to arrests, low voter registration, and racial division.</div>
- </div>
-
- <!-- Question 3(c) -->
- <div class="q-card">
-    <div class="q-title">Question 3(c): Reason for Difference in Interpretations (4 Marks)</div>
-    <div class="clue-box"><strong>Target:</strong> AO4 (4 marks). Explain how the historians may have relied on different sources to reach their views.</div>
-    <table class="ms-level-grid"><caption>Edexcel 1HI0 P3 &bull; Q3c Level Descriptor Grid &mdash; Why Interpretations Differ (AO4 &bull; 4 Marks)</caption><thead><tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr></thead><tbody><tr><td class="lvl">Level 1</td><td class="mks">1&ndash;2</td><td>States that historians used different sources or gives a generic comment on author bias/date without linking specific details.</td></tr><tr><td class="lvl">Level 2</td><td class="mks">3&ndash;4</td><td>Clearly explains why historians reached different views by pairing specific details from Sources B and C with matching claims in Interpretations 1 and 2.</td></tr></tbody></table>
-    <div class="model-box">The interpretations differ because the historians have given weight to different sources. Interpretation 1 is supported by Source B, which states that "the northern volunteers initiated an important shift", leading to the view that the campaign <strong>"achieved significant educational outcomes"</strong> such as Freedom Schools. Conversely, Interpretation 2 is supported by Source C, which lists how "dwellings of two civil rights workers damaged" and churches were firebombed, leading to the view that the campaign was characterized by <strong>"violence and disappointment"</strong>.</div>
- </div>
-
- <!-- Question 3(d) -->
- <div class="q-card">
-    <div class="q-title">Question 3(d): Evaluation of Interpretation (16 Marks + 4 SPaG)</div>
-    <div class="clue-box"><strong>Target:</strong> AO4 (16 marks) + SPaG (4 marks). Level 4 (13–16 marks): Balanced discussion analyzing both interpretations with sustained contextual knowledge, leading to a justified judgment.</div>
-    <table class="ms-level-grid"><caption>Edexcel 1HI0 P3 &bull; Q3d Level Descriptor Grid &mdash; Evaluate Interpretation (AO4 &bull; 16 + 4 SPaG Marks)</caption><thead><tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr></thead><tbody><tr><td class="lvl">Level 1</td><td class="mks">1&ndash;4</td><td>Simple or generalised answer agreeing/disagreeing with limited knowledge and undeveloped reference to interpretations.</td></tr><tr><td class="lvl">Level 2</td><td class="mks">5&ndash;8</td><td>Explains agreement/disagreement using accurate knowledge or details from interpretations, with limited balance or criteria.</td></tr><tr><td class="lvl">Level 3</td><td class="mks">9&ndash;12</td><td>Explains both interpretations using precise contextual knowledge and reaches a reasoned judgement, though balance or criteria may be uneven.</td></tr><tr><td class="lvl">Level 4</td><td class="mks">13&ndash;16</td><td>Sustained, balanced evaluation of BOTH interpretations supported by precise, wide-ranging contextual knowledge and explicit criteria, leading to a justified overall judgement.</td></tr><tr><td class="lvl">SPaG</td><td class="mks">0&ndash;4</td><td><strong>0:</strong> Threshold not met. <strong>1:</strong> Reasonable accuracy, limited specialist terms. <strong>2&ndash;3:</strong> Considerable accuracy, sound range of historical terms. <strong>4:</strong> Consistent accuracy, wide range of specialist terms used effectively.</td></tr></tbody></table>
-    <div class="model-box">I agree to a large extent with Interpretation 2 that the Freedom Summer was characterized by violence and disappointment. Over <strong>1,000</strong> northern volunteers, mostly white, came to Mississippi, which provoked extreme white supremacist violence. As logged in Source C, civil rights workers faced constant terror: <strong>15 people</strong> were killed, dozens of churches were bombed, and hundreds were arrested, including the <strong>damage of dwellings</strong> and the disappearance of activists in Philadelphia. Furthermore, of the 17,000 Black Americans who tried to register, only about <strong>1,600</strong> were successful due to local registrar obstruction. This supports Interpretation 2's argument that the campaign was a <strong>"bitter experience"</strong> that <strong>"caused deep divisions"</strong> between Black activists and white volunteers.
-
-However, Interpretation 1 is also valid in identifying key achievements. The campaign established <strong>41 Freedom Schools</strong> which taught reading, math, and Black history to over <strong>3,000</strong> children. As Lenray Gandy recalls in Source B, the campaign was a <strong>turning point</strong> that inspired local residents to stage boycotts and protests. The national pressure also directly contributed to the passing of the <strong>Voting Rights Act of 1965</strong>, which outlawed literacy tests and transformed southern politics. This supports Interpretation 1's view that the campaign <strong>"achieved significant educational outcomes"</strong> and developed <strong>"local leadership"</strong> so that campaigning could continue.
-
-<em>Overall, while the internal trauma of the campaign — as Interpretation 2 argues — did lead to a split, accelerating the rise of <strong>Black Power</strong> and the expulsion of whites from SNCC in 1966. Yet, while the summer was a 'bitter experience', it was a crucial catalyst that forced federal intervention, meaning its long-term achievements — as Interpretation 1 argues — ultimately outweighed its immediate failures.</em></div>
- </div>
-
- <div style="margin-top: 20px; padding-top: 10px; border-top: 1.5px solid #cbd5e1; text-align: center; font-size: 8pt; color: #475569; line-height: 1.4;">
-    <strong>The History Revision Hub</strong> &bull; Independent Practice Material (for Pearson Edexcel GCSE History (1HI0)) &bull; Not affiliated with or endorsed by Pearson Education Ltd.
- </div>
+    <footer class="ms-footer">
+      HistoryStep • Independent Practice Resource (aligned to Pearson Edexcel GCSE History 1HI0) • Not affiliated with or endorsed by Pearson Education Ltd.
+    </footer>
+  </div>
 </body>
 </html>

@@ -1,152 +1,653 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="UTF-8">
-  <title>Option 32: Mao’s China, 1945–76 (maos_china_mock_a) — Teacher Mark Scheme | HistoryStep</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="hs-ms-schema" content="canonical-v1">
+  <meta name="hs-ms-board" content="edexcel_1hi0">
+  <meta name="hs-ms-unit" content="maos_china">
+  <meta name="hs-ms-total-marks" content="52">
+  <meta name="hs-ms-spag-marks" content="4">
+  <title>Mock Paper A: Civil War, Consolidating Rule &amp; Hundred Flowers (1945–57) — Teacher Mark Scheme | HistoryStep</title>
   <style>
-    * { box-sizing: border-box; font-family: Arial, Helvetica, sans-serif; }
-    body { margin: 0 auto; padding: 20px; background: #f8fafc; color: #0f172a; max-width: 920px; }
-    .banner { background: #7f1d1d; color: #fff; padding: 18px 22px; border-radius: 8px; margin-bottom: 16px; }
-    .card { background: #fff; border: 1.5px solid #cbd5e1; border-radius: 7px; padding: 14px 18px; margin-bottom: 14px; page-break-inside: avoid; break-inside: avoid; }
-    .q-head { display: flex; justify-content: space-between; align-items: center; border-bottom: 1.5px solid #0f172a; padding-bottom: 5px; margin-bottom: 8px; }
-    .q-title { font-weight: 800; font-size: 0.96rem; color: #0f172a; text-transform: uppercase; }
-    .marks { background: #e2e8f0; color: #0f172a; border: 1px solid #94a3b8; padding: 2px 8px; border-radius: 4px; font-size: 0.78rem; font-weight: 800; }
-    .stem { font-weight: 700; font-size: 0.9rem; margin-bottom: 8px; line-height: 1.4; }
-    .ladder { background: #f1f5f9; border-left: 4px solid #0f172a; padding: 7px 11px; font-size: 0.8rem; line-height: 1.45; margin-bottom: 8px; }
-    .note-box { background: #fffbeb; border-left: 4px solid #b45309; padding: 6px 10px; font-size: 0.78rem; line-height: 1.4; margin-bottom: 8px; color: #451a03; }
-    .wagoll { background: #f8fafc; border: 1px solid #cbd5e1; padding: 10px 14px; border-radius: 5px; font-size: 0.85rem; line-height: 1.54; }
-    .wagoll p { margin: 0 0 8px 0; }
-    .wagoll p:last-child { margin-bottom: 0; }
-    .w-label { font-size: 0.74rem; font-weight: 800; text-transform: uppercase; color: #0f172a; margin-bottom: 5px; }
-    .spag-grid { width: 100%; border-collapse: collapse; font-size: 0.78rem; margin-top: 10px; }
-    .spag-grid th, .spag-grid td { border: 1px solid #cbd5e1; padding: 5px 8px; text-align: left; }
-    .spag-grid th { background: #0f172a; color: #fff; }
-    @page { size: A4 portrait; margin: 12mm 12mm 15mm 12mm; }
-    @media print { .no-print { display: none !important; } body { padding: 0; background: #fff; max-width: none; } }
+    *, *::before, *::after { box-sizing: border-box; }
+    @page { size: A4 portrait; margin: 11mm 12mm 13mm 12mm; }
+    body {
+      margin: 0 auto;
+      padding: 16px;
+      max-width: 210mm;
+      font-family: 'Inter', -apple-system, 'Segoe UI', Arial, sans-serif;
+      font-size: 8.6pt;
+      line-height: 1.42;
+      color: #0f172a;
+      background: #f1f5f9;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+    .no-print {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 10px;
+    }
+    .no-print a { color: #0f284e; text-decoration: none; font-weight: 700; font-size: 8.8pt; }
+    .no-print button {
+      background: #0f284e;
+      color: #ffffff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 8.4pt;
+      cursor: pointer;
+    }
+    .ms-sheet {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 16px 18px;
+    }
+    .ms-header {
+      background: #0f284e;
+      color: #ffffff;
+      border-radius: 5px;
+      padding: 13px 16px;
+      margin-bottom: 10px;
+      border-bottom: 4px solid #991b1b;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .ms-kicker {
+      font-size: 7pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #e2e8f0;
+      margin-bottom: 3px;
+    }
+    .ms-header h1 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 13.8pt;
+      font-weight: 700;
+      line-height: 1.22;
+      margin: 0 0 4px 0;
+      color: #ffffff;
+    }
+    .ms-sub { font-size: 8pt; color: #f1f5f9; }
+    .ms-code-box {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 4px;
+      padding: 6px 10px;
+      text-align: right;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ms-code-val { font-size: 11.5pt; font-weight: 900; line-height: 1.15; }
+    .ms-code-meta { font-size: 7.4pt; color: #f1f5f9; margin-top: 2px; font-weight: 600; }
+    .ms-overview {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #0f284e;
+      border-radius: 4px;
+      padding: 7px 11px;
+      font-size: 7.7pt;
+      color: #334155;
+      margin-bottom: 12px;
+      line-height: 1.38;
+    }
+    .ms-section-bar {
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 8.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 6px 11px;
+      border-radius: 4px;
+      margin: 12px 0 9px 0;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .ms-section-break { margin-top: 14px; }
+    .ms-sources-panel {
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      border-radius: 4px;
+      padding: 8px 11px;
+      margin-bottom: 11px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-panel-kicker {
+      font-size: 7.1pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0f284e;
+      margin-bottom: 6px;
+    }
+    .ms-src-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 9px;
+      margin-bottom: 6px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-src-card:last-child { margin-bottom: 0; }
+    .ms-src-label { font-size: 7.6pt; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
+    .ms-src-prov { font-weight: 500; color: #475569; font-style: italic; }
+    .ms-src-img-wrap { margin: 4px 0; text-align: center; }
+    .ms-src-img-wrap img { max-width: 100%; max-height: 145px; object-fit: contain; border: 1px solid #cbd5e1; border-radius: 2px; }
+    .ms-src-text { font-family: 'Lora', Georgia, 'Times New Roman', serif; font-size: 7.8pt; line-height: 1.4; color: #1e293b; }
+    .ms-question {
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      background: #ffffff;
+    }
+    .ms-keep-together { break-inside: avoid; page-break-inside: avoid; }
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 2px solid #0f284e;
+      padding-bottom: 4px;
+      margin-bottom: 7px;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .q-header h2 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 10.6pt;
+      font-weight: 700;
+      color: #0f284e;
+      margin: 0;
+    }
+    .marks-badge {
+      background: #991b1b;
+      color: #ffffff;
+      font-size: 7pt;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .q-stem {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3.5px solid #0f284e;
+      padding: 6px 9px;
+      border-radius: 3px;
+      margin-bottom: 7px;
+      line-height: 1.38;
+      break-inside: avoid;
+      break-after: avoid;
+    }
+    .ms-stimulus {
+      font-size: 7.7pt;
+      color: #334155;
+      margin: 0 0 7px 0;
+      padding: 4px 8px;
+      background: #f8fafc;
+      border: 1px dashed #94a3b8;
+      border-radius: 3px;
+    }
+    .ms-followup-stems {
+      border: 1px solid #64748b;
+      border-radius: 3px;
+      overflow: hidden;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      font-weight: 700;
+      color: #1e293b;
+      break-inside: avoid;
+    }
+    .ms-followup-stems div { padding: 3.5px 8px; border-bottom: 1px solid #cbd5e1; background: #f8fafc; }
+    .ms-followup-stems div:last-child { border-bottom: none; }
+    .ms-rubric-table, .ms-spag-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 0 5px 0;
+      font-size: 7.4pt;
+      line-height: 1.32;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-rubric-table th, .ms-spag-table th {
+      background: #0f284e;
+      color: #ffffff;
+      text-align: left;
+      padding: 4px 6px;
+      font-size: 7.1pt;
+      font-weight: 700;
+      border: 1px solid #0f284e;
+    }
+    .ms-rubric-table td, .ms-spag-table td {
+      padding: 4px 6px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+    .ms-lvl { font-weight: 800; white-space: nowrap; color: #0f172a; }
+    .ms-mks { font-weight: 700; text-align: center; white-space: nowrap; color: #0f284e; }
+    .ms-ceiling-note {
+      font-size: 7pt;
+      color: #475569;
+      margin: 0 0 7px 0;
+      line-height: 1.32;
+      font-style: italic;
+    }
+    .ms-indicative {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 10px;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      line-height: 1.35;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-box-label {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0f284e;
+      margin-bottom: 3px;
+    }
+    .ms-indicative ul { margin: 0; padding-left: 15px; }
+    .ms-indicative li { margin-bottom: 2px; }
+    .ms-indicative li:last-child { margin-bottom: 0; }
+    .ms-wagoll {
+      background: #fffdfb;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #991b1b;
+      border-radius: 3px;
+      padding: 8px 11px;
+      margin-bottom: 4px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-wagoll-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 3px;
+      margin-bottom: 5px;
+      gap: 8px;
+    }
+    .ms-wagoll-badge {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #991b1b;
+    }
+    .ms-wagoll-wc { font-size: 6.8pt; font-weight: 700; color: #64748b; white-space: nowrap; }
+    .ms-wagoll-prose {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 8.3pt;
+      line-height: 1.44;
+      color: #1e293b;
+    }
+    .ms-wagoll-prose p { margin: 0 0 6px 0; }
+    .ms-wagoll-prose p:last-child { margin-bottom: 0; }
+    .ms-option-block {
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px dashed #94a3b8;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-option-block:first-of-type { margin-top: 6px; }
+    .ms-option-head {
+      font-size: 8.1pt;
+      color: #0f284e;
+      margin: 0 0 5px 0;
+      line-height: 1.32;
+    }
+    .ms-footer {
+      border-top: 1px solid #cbd5e1;
+      padding-top: 6px;
+      margin-top: 10px;
+      font-size: 6.9pt;
+      color: #475569;
+      text-align: center;
+      line-height: 1.35;
+    }
+    @media print {
+      body { padding: 0; max-width: none; background: #ffffff; }
+      .no-print { display: none !important; }
+      .ms-sheet { border: none; border-radius: 0; padding: 0; }
+      .ms-section-break { page-break-before: auto; break-before: auto; }
+    }
   </style>
 </head>
-<body>
-  <div class="no-print" style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
-    <a href="/?unit=maos_china&view=mock-exams" style="color:#0f172a;text-decoration:none;font-weight:700;">&larr; Back to Mock Exams Hub</a>
-    <button onclick="window.print()" style="background:#0f172a;color:#fff;border:none;padding:8px 14px;border-radius:5px;font-weight:700;cursor:pointer;">Print Mark Scheme</button>
+<body data-department-name="The History Department">
+  <div class="no-print">
+    <a href="/?unit=maos_china&amp;view=mock-exams">&larr; Back to Mock Exams Hub</a>
+    <button type="button" onclick="window.print()">Print / Save A4 PDF</button>
   </div>
 
-  <div class="banner" data-department-name="The History Department">
-    <div style="font-size: 0.75rem; font-weight: 800; text-transform: uppercase; color: #fde68a; letter-spacing: 0.06em;">
-      <span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Independent Practice Paper (Not endorsed by Pearson Education Ltd)
+  <div class="ms-sheet">
+    <header class="ms-header">
+      <div>
+        <div class="ms-kicker"><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Pearson Edexcel GCSE (9–1) History (1HI0)</div>
+        <h1>Mock Paper A: Civil War, Consolidating Rule &amp; Hundred Flowers (1945–57) — Teacher Mark Scheme</h1>
+        <div class="ms-sub">Mao’s China, 1945–76 &bull; Boundary: 1945–76</div>
+      </div>
+      <div class="ms-code-box">
+        <div class="ms-code-val">1HI0/32</div>
+        <div class="ms-code-meta">52 Marks (48 Content + 4 SPaG)</div>
+        <div class="ms-code-meta">1 hour 30 minutes</div>
+      </div>
+    </header>
+
+    <div class="ms-overview">
+      <strong>Examiner Marking Principles:</strong> Apply positive best-fit marking across Section A (16 marks) and Section B (36 marks, including 4 SPaG on Question 3d). Zero own knowledge is credited on Question 1; Question 3(b) assesses interpretations only; Question 3(d) requires both interpretations plus comment on how views are conveyed.
     </div>
-    <h1 style="margin: 4px 0; font-size: 1.32rem;">Paper 3 Option 32 Mock Paper A: Civil War, Consolidating Rule &amp; Hundred Flowers (1945–57) &mdash; Teacher Mark Scheme &amp; Grade 9 WAGOLLs</h1>
-    <div style="font-size: 0.85rem; color: #e2e8f0;">
-      Paper 3 (1HI0/32) &bull; Option 32: Mao’s China, 1945–76 &bull; 52 Marks Total (48 + 4 SPaG) &bull; 1 hour 30 minutes
+
+    <section class="ms-section">
+    <div class="ms-section-bar">Section A: Modern Depth Study — Mao’s China, 1945–76 (16 Marks)</div>
+    <div class="ms-sources-panel">
+      <div class="ms-panel-kicker">Sources &amp; Interpretations Reference</div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Source A <span class="ms-src-prov">&mdash; Transcript recorded on campus in Beijing during the Hundred Flowers campaign, May 1957.</span></div>
+          
+          <div class="ms-src-text">“When the Communist Party urged us to let a hundred flowers bloom, we hoped officials would finally listen. Instead, every factory, university department, and street committee is run by Party secretaries who know nothing of science or literature yet punish anyone who questions their orders. Ordinary lecturers whisper behind closed doors because praising Soviet textbooks brings promotion while honest debate invites an accusation of disloyalty.”</div>
+        </div>
     </div>
+    <article class="ms-question ms-keep-together" data-q-id="1" data-rubric-key="edexcel_1hi0.p3_q1_inference_4m">
+      <div class="q-header">
+        <h2>Question 1 — Source A Inference</h2>
+        <span class="marks-badge">4 Marks &bull; AO3: 4 marks (2 × 2m, 0 SPaG)</span>
+      </div>
+      <div class="q-stem">Give two things you can infer from Source A about how the Chinese Communist Party governed China in 1957.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Source A Inference Marking Grid">
+        <thead><tr><th style="width:14%;">Element</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">No credit</td><td class="ms-mks">0</td><td>Copies or paraphrases the source without making an inference, or relies on outside knowledge.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Inference</td><td class="ms-mks">1 per</td><td>Valid deduction in the candidate's own words going beyond what is literally stated (up to 2 marks).</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Support</td><td class="ms-mks">1 per</td><td>Relevant short quotation or concrete detail from Source A supporting that inference (up to 2 marks).</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Award 1m for a valid inference in the pupil's own words + 1m for a supporting detail/quote from Source A (twice). Zero credit for own knowledge or provenance.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Valid inference: unqualified Party officials controlled daily workplaces, universities, and streets closely.</li>
+            <li>Support: source states “every factory, university department, and street committee is run by Party secretaries who know nothing of science.”</li>
+            <li>Valid inference: citizens lived in fear of political punishment for voicing honest disagreement.</li>
+            <li>Support: lecturers “whisper behind closed doors” because “honest debate invites an accusation of disloyalty.”</li>
+            <li>Zero credit for outside knowledge about Hungary 1956, Anti-Rightist purges, or labour camps.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_inference_4" data-marks="4" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 4/4 Marks</span>
+            <span class="ms-wagoll-wc">75 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Inference 1: Unqualified Party officials exercised tight control over everyday institutions across China. Details in the source: Source A explains that “every factory, university department, and street committee is run by Party secretaries who know nothing of science or literature.”</p>
+            <p>Inference 2: People were frightened to speak openly because questioning leaders brought political danger. Details in the source: The speaker notes “ordinary lecturers whisper behind closed doors” since “honest debate invites an accusation of disloyalty.”</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="2" data-rubric-key="edexcel_1hi0.p3_q2_explain_12m">
+      <div class="q-header">
+        <h2>Question 2 — Causation (“Explain why...”)</h2>
+        <span class="marks-badge">12 Marks &bull; AO1: 6 marks • AO2: 6 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Explain why Mao launched the Hundred Flowers campaign in 1956–57 and then reversed it with the Anti-Rightist purge.</div>
+      <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> Fear of anti-communist uprisings in Hungary and Eastern Europe (1956) &bull; Harsh student and intellectual criticism of CCP rule in spring 1957 <em>(plus information of your own)</em></div>
+      
+      <table class="ms-rubric-table" aria-label="Explain Why (Modern Depth Study) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–3</td><td>Simple or generalised comment on causation; limited, unspecific historical knowledge.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">4–6</td><td>Identifies and describes relevant reasons using accurate detail, but analytical links remain implicit.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">7–9</td><td>Explains causes clearly using accurate, relevant knowledge. Note: fewer than three aspects of content caps responses at 8/12.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">10–12</td><td>Analytical explanation with a consistent line of reasoning across at least three distinct aspects, supported by precise, wide-ranging knowledge.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Three-aspect ceiling: fewer than three distinct aspects caps responses at Level 3 (max 8/12). Note (Summer 2025+): live Paper 3 offers Q2(a) OR Q2(b) — candidates answer ONE.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Khrushchev’s 1956 secret speech and the Hungarian Uprising worried Mao about arrogant Chinese cadres.</li>
+            <li>Inviting gentle criticism aimed to fix petty corruption and keep engineers loyal to economic planning.</li>
+            <li>In May 1957, Peking University dazibao posters and Democratic League critics attacked one-party CCP rule.</li>
+            <li>Mao reacted furiously to attacks on socialism itself, unleashing the June 1957 Anti-Rightist purge.</li>
+            <li>Third aspect: Liu Shaoqi and Deng Xiaoping feared public criticism threatened Party unity and ministry control.</li>
+            <li>Branding over five hundred thousand people Rightists restored strict obedience before the Great Leap Forward.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_12m_explain" data-marks="12" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 12/12 Marks</span>
+            <span class="ms-wagoll-wc">261 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One key reason Mao launched the Hundred Flowers campaign was fear of anti-communist unrest echoing the 1956 Hungarian Uprising. After Nikita Khrushchev condemned Stalin in February 1956 and angry crowds rebelled against Soviet-backed regimes in Poland and Hungary, Mao worried that smug, rigid Party officials could spark similar protests inside China. Inviting educated citizens to let a hundred flowers bloom was meant to expose minor local corruption, vent frustration safely, and keep skilled engineers cooperating with the First Five-Year Plan. Therefore, foreign unrest initially pushed Mao towards limited openness.</p>
+            <p>A second decisive reason explaining the sudden June 1957 reversal was the unexpected ferocity of criticism in spring 1957. Instead of mild complaints about petty officials, Peking University students hung big-character dazibao posters condemning the CCP as a privileged one-party dictatorship, while newspapers and Democratic League leaders demanded free elections and an end to censorship. Feeling personally betrayed by attacks on Communist rule itself, Mao swung swiftly into the Anti-Rightist purge. Consequently, over five hundred thousand teachers, writers, and intellectuals were branded Rightists and silenced through labour camps or dismissal.</p>
+            <p>A third reason involved leadership resistance and the urge to safeguard Communist Party authority. Senior leaders including Liu Shaoqi and Deng Xiaoping disliked letting outsiders question ministry officials in public, fearing embarrassment would fracture Party discipline. Launching the Anti-Rightist crackdown restored unity at the top, asserted Mao’s unchallenged dominance over cautious colleagues, and enforced tight obedience just months before the Great Leap Forward began. Thus, foreign warning signs triggered the campaign, while fierce domestic criticism and Party self-defence drove its brutal reversal.</p>
+          </div>
+        </div>
+    </article>
+  </section>
+
+  <section class="ms-section ms-section-break">
+    <div class="ms-section-bar">Section B: Sources &amp; Interpretations — CCP Consolidation, 1949–54 (36 Marks incl. 4 SPaG)</div>
+    <div class="ms-sources-panel">
+      <div class="ms-panel-kicker">Sources &amp; Interpretations Reference</div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Source B <span class="ms-src-prov">&mdash; Photograph taken inside Shanghai’s Daxin Machine Works during the Five Antis campaign, 1952 (Public Domain).</span></div>
+          <div class="ms-src-img-wrap"><img src="../../images/maos_china/l03_s4_shanghai_daxin_factory_1952.jpg" alt="Source B"></div>
+          <div class="ms-src-text">Workers and officials inspecting heavy industrial castings beside an anti-bribery wall poster during state scrutiny.</div>
+        </div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Source C <span class="ms-src-prov">&mdash; Private diary of a British resident living in Shanghai, March 1952.</span></div>
+          
+          <div class="ms-src-text">“Every lane now has its neighbourhood street committee checking who visits each house and demanding self-criticism confessions. Loudspeaker vans blast slogans condemning bribery and counter-revolutionaries until midnight. Last week two former factory managers in our district committed suicide rather than face another screaming struggle session, while frightened merchants handed over their ledgers and family gold willingly to Party cadres to prove loyalty.”</div>
+        </div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Interpretation 1 <span class="ms-src-prov">&mdash; Jonathan Fenby, history of modern China (2008).</span></div>
+          
+          <div class="ms-src-text">“Mao consolidated Communist power between 1949 and 1954 above all through organised state terror and relentless mass campaigns. After defeating the Guomindang in 1949, the CCP hunted down suspected traitors in the 1951 Campaign to Suppress Counter-revolutionaries, smashed independent Party officials and capitalists in the Three Antis and Five Antis drives, and locked society inside neighbourhood committees and Laogai prison camps.”</div>
+        </div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Interpretation 2 <span class="ms-src-prov">&mdash; Maurice Meisner, study of the early People’s Republic (1999).</span></div>
+          
+          <div class="ms-src-text">“Fear alone could never have unified a war-torn nation of five hundred million people so rapidly. The CCP secured genuine authority between 1949 and 1954 because Mao’s disciplined government ended decades of runaway inflation, cleared foreign humiliations, redistributed landlords’ fields to poor peasants, and drew enthusiastic citizens into mass organisations, literacy drives, and national reconstruction.”</div>
+        </div>
+    </div>
+    <article class="ms-question" data-q-id="3a" data-rubric-key="edexcel_1hi0.p3_q3a_utility_8m">
+      <div class="q-header">
+        <h2>Question 3(a) — Source Utility (Sources B &amp; C)</h2>
+        <span class="marks-badge">8 Marks &bull; AO3: 8 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">How useful are Sources B and C for an enquiry into how the Chinese Communist Party consolidated its hold on power, 1949–54? Explain your answer, using Sources B and C and your knowledge of the historical context.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Source Utility (Sources B &amp; C) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple judgement on usefulness based on undeveloped content comments or generic provenance labels, with minimal contextual link.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–5</td><td>Judgement supported by valid comments on content and/or provenance plus accurate contextual knowledge; may be uneven across Sources B and C.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 3</td><td class="ms-mks">6–8</td><td>Developed judgement on usefulness for BOTH Sources B and C, integrating specific content, active provenance evaluation tied to the enquiry, and precise contextual knowledge.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Best-fit across Content, specific Provenance (Nature, Origin, or Purpose affecting value for the enquiry), and qualitative Own Knowledge. Do NOT compare the two sources or write an overall conclusion.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Source B content: cadres and workers inspect Shanghai castings under anti-bribery posters during the 1952 Five Antis drive.</li>
+            <li>Source B provenance/context: official factory photo hides terror, yet confirms state fines hit 76 per cent of Shanghai firms.</li>
+            <li>Source C content: street committees monitor homes, loudspeakers blast slogans, and managers commit suicide over struggle sessions.</li>
+            <li>Source C provenance/context: private March 1952 British diary is candid on urban fear, though omits rural land reform support.</li>
+            <li>Context: 1951 Campaign to Suppress Counter-revolutionaries executed over seven hundred thousand suspected opponents.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_utility_8" data-marks="8" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 8/8 Marks</span>
+            <span class="ms-wagoll-wc">216 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Source B is useful for showing how the CCP brought private city industry under tight supervision during the 1952 Five Antis campaign. The photograph captures officials and workers inspecting heavy machine castings inside Shanghai’s Daxin works beside an anti-bribery poster, demonstrating how Party work teams used workplace scrutiny to break business owners’ independence. Because it was an approved industrial photograph recording official campaign progress, it leaves out the fear and humiliation faced by former owners. Own knowledge confirms that the Three Antis in 1951 and Five Antis in 1952 fined seventy-six per cent of Shanghai private firms heavily, forcing urban capitalists to accept state control.</p>
+            <p>Source C is very useful for uncovering the grassroots surveillance and psychological intimidation behind CCP consolidation in Chinese cities. Written privately in March 1952 by a British resident in Shanghai, its uncensored diary origin makes its stark description unusually trustworthy: street committees tracked visitors, loudspeakers blasted slogans late at night, terrified merchants surrendered family gold, and two managers took their own lives rather than endure another struggle session. One city eyewitness cannot measure genuine rural popularity across northern villages benefiting from the 1950 Agrarian Reform Law, yet own knowledge backs its account of urban repression alongside the Campaign to Suppress Counter-revolutionaries, which executed over seven hundred thousand suspected enemies during 1951–52.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question ms-keep-together" data-q-id="3b" data-rubric-key="edexcel_1hi0.p3_q3b_interp_diff_4m">
+      <div class="q-header">
+        <h2>Question 3(b) — Main Difference Between Interpretations</h2>
+        <span class="marks-badge">4 Marks &bull; AO4: 4 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">What is the main difference between these views? Explain your answer, using details from both interpretations.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Main Difference Between Interpretations Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Identifies a vague or surface difference (or quotes contrasting snippets without defining the overall difference of view).</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Clearly defines the main overarching difference of view or emphasis, supported with brief targeted details or quotes from BOTH interpretations.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Refer strictly to Interpretations 1 and 2 (not Sources B/C). Zero marks for provenance or own knowledge.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Core clash: organised state terror and surveillance versus popular legitimacy built through practical reforms.</li>
+            <li>Interpretation 1 stresses “organised state terror”, purges, neighbourhood committees, and Laogai prison camps.</li>
+            <li>Interpretation 2 claims “fear alone” was insufficient, stressing ending inflation, land reform, and literacy drives.</li>
+            <li>Zero credit for provenance commentary or own contextual knowledge on Q3(b).</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_interp_diff_4" data-marks="4" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 4/4 Marks</span>
+            <span class="ms-wagoll-wc">81 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>The main difference is whether the CCP secured control primarily through fear and repression or through popular support gained by practical reform. Interpretation 1 insists Mao held power “above all through organised state terror,” citing executions of traitors, the Three Antis and Five Antis drives, and Laogai prison camps. By contrast, Interpretation 2 argues “fear alone” could not unify five hundred million people, highlighting how the CCP ended “runaway inflation,” redistributed landlords’ land, and drew citizens into literacy drives and reconstruction.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question ms-keep-together" data-q-id="3c" data-rubric-key="edexcel_1hi0.p3_q3c_interp_why_4m">
+      <div class="q-header">
+        <h2>Question 3(c) — Why Interpretations Differ</h2>
+        <span class="marks-badge">4 Marks &bull; AO4: 4 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Suggest one reason why Interpretations 1 and 2 give different views about how the Chinese Communist Party consolidated its hold on power, 1949–54. You may use Sources B and C to help explain your answer.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Why Interpretations Differ Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple matching assertion (such as &quot;Interp 1 used Source B&quot;), repeats Q3(b), or guesses generic author bias/date.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Explains why historians reached different views by explicitly linking specific details from Sources B and C (or differing focus) to the arguments in BOTH interpretations.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Best route for 4/4: link concrete details from Sources B and C directly to the contrasting claims in Interpretations 1 and 2. Generic author bias/nationality claims are capped at Level 1.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Historians reach opposing conclusions by focusing on different spheres of primary evidence.</li>
+            <li>Interpretation 1 matches Sources B and C showing urban Five Antis scrutiny, street committees, and manager suicides.</li>
+            <li>Interpretation 2 draws on wider rural reform and economic stabilisation evidence absent from 1952 Shanghai sources.</li>
+            <li>Avoid generic author-bias, nationality, or publication-date guesses, which cap responses at Level 1.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_interp_why_4" data-marks="4" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 4/4 Marks</span>
+            <span class="ms-wagoll-wc">84 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One reason Interpretations 1 and 2 give different views is that each historian focuses on contrasting primary evidence and groups. Interpretation 1 reflects coercive urban campaigns visible directly in Sources B and C, including Party teams inspecting Shanghai factories in 1952, street committees tracking visitors, loudspeaker propaganda, and terrified managers committing suicide. Interpretation 2 instead examines wider evidence of economic stabilisation and rural land reform across five hundred million Chinese citizens, perspectives outside Sources B and C’s narrow focus on urban crackdown in 1952.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="3d" data-rubric-key="edexcel_1hi0.p3_q3d_interp_verdict_16m_spag">
+      <div class="q-header">
+        <h2>Question 3(d) — Evaluative Judgement (Interpretation 1)</h2>
+        <span class="marks-badge">16 Marks + 4 SPaG &bull; AO4: 16 marks • +4 SPaG</span>
+      </div>
+      <div class="q-stem">How far do you agree with Interpretation 1 about how the Chinese Communist Party consolidated its hold on power, 1949–54? Explain your answer, using both interpretations and your knowledge of the historical context.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Evaluate Interpretations (+4 SPaG) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–4</td><td>Simple agreement or disagreement with little supporting detail or surface paraphrase only.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">5–8</td><td>Evaluates mainly one interpretation or uses limited contextual knowledge to support assertions.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">9–12</td><td>Evaluates BOTH interpretations using accurate contextual knowledge and reaches a reasoned judgement, though comment on how views are conveyed may be thin or missing.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">13–16</td><td>Sustained, criteria-led judgement weighing BOTH interpretations with rich own knowledge and explicit explanation of HOW each historian conveys their view (tone, language, or emphasis).</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Level 4 requires evaluating BOTH interpretations with precise own knowledge AND indicating HOW each author conveys their view (tone, language, emphasis, or selection of details). Do NOT critique Sources B &amp; C provenance.</div>
+      <table class="ms-spag-table" aria-label="SPaG Performance Grid (0–4 Marks)">
+        <thead><tr><th style="width:12%;text-align:center;">SPaG</th><th>SPaG Performance Grid (0–4 Marks)</th></tr></thead>
+        <tbody>
+          <tr style="background:#ffffff;"><td class="ms-mks" style="width:12%;">0</td><td>No rewardable material, or response does not meet the threshold criteria for SPaG.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-mks" style="width:12%;">1</td><td>Threshold performance: spelling and punctuation are reasonably accurate and meaning is generally clear, though specialist terms are limited.</td></tr>
+          <tr style="background:#ffffff;"><td class="ms-mks" style="width:12%;">2–3</td><td>Intermediate performance: spelling and punctuation show considerable accuracy, meaning is consistently clear, and a sound range of historical terms is used.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-mks" style="width:12%;">4</td><td>High performance: spelling and punctuation are consistently accurate with effective control of grammar, using a wide range of specialist historical terms naturally.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Jonathan Fenby conveys ruthless force through phrases: “organised state terror” and “hunted down”.</li>
+            <li>Evidence for Interp 1: danwei work units, 1951 executions of 700,000, Three Antis, Five Antis, Laogai camps.</li>
+            <li>Maurice Meisner conveys constructive legitimacy via terms: “ended decades of runaway inflation” and “enthusiastic citizens”.</li>
+            <li>Evidence for Interp 2: Renminbi stability, 1950 Agrarian Reform Law, 1950 Marriage Law, Korean War patriotism.</li>
+            <li>Balanced verdict: terror broke urban rivals, yet practical reforms and pride built lasting nationwide authority.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_interp_verdict_16" data-marks="16" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 16/16 (+4 SPaG) Marks</span>
+            <span class="ms-wagoll-wc">357 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>I partly agree with Interpretation 1 that organised terror and relentless campaigns broke opposition rapidly between 1949 and 1954, though Interpretation 2 rightly argues that practical reforms and genuine popularity were equally essential to unifying China.</p>
+            <p>On the one hand, Interpretation 1 gives a strong explanation of how the CCP crushed potential rivals inside cities and Party ranks. Jonathan Fenby uses forceful, uncompromising phrasing such as “organised state terror” and “hunted down” to stress systematic repression. Soon after October 1949, the regime introduced the danwei work-unit structure, household registration, and neighbourhood street committees that monitored citizens daily. During the 1951 Campaign to Suppress Counter-revolutionaries, intensified by the Korean War, over seven hundred thousand suspected traitors and former Guomindang supporters were executed. Likewise, the Three Antis purge in 1951 disciplined corrupt cadres while the Five Antis campaign in 1952 crushed private capitalists through crippling fines and public struggle sessions, backed by forced-labour Laogai camps. Sources B and C confirm directly how closely urban factories and lanes were policed.</p>
+            <p>On the other hand, Interpretation 2 reveals that terror alone cannot explain rapid nationwide stability. Maurice Meisner writes in calmer, constructive wording such as “ended decades of runaway inflation” and “enthusiastic citizens” to spotlight positive achievements after years of civil war. Unlike corrupt Nationalist soldiers, disciplined People’s Liberation Army troops restored honest administration and launched the Renminbi, halting hyperinflation by 1951. In rural villages, the June 1950 Agrarian Reform Law handed roughly forty per cent of farmland to three hundred million poor peasants, tying village majorities to Communist rule despite brutal landlord trials. Furthermore, the 1950 Marriage Law banned child brides and concubinage, while fighting the United States in Korea sparked fierce patriotic pride behind Mao.</p>
+            <p>Overall, judging by what secured durable power across five hundred million people rather than merely silencing city critics, terror and consent worked closely together throughout 1949–54. Coercive campaigns, public struggle sessions, Laogai camps, and the 1954 Constitution destroyed class enemies and blocked open dissent across urban China. Yet ending inflation, redistributing landlords’ farmland, passing the 1950 Marriage Law, and restoring national pride persuaded millions of ordinary citizens that Communist authority offered order and fairness.</p>
+          </div>
+        </div>
+    </article>
+  </section>
+
+    <footer class="ms-footer">
+      HistoryStep • Independent Practice Resource (aligned to Pearson Edexcel GCSE History 1HI0) • Not affiliated with or endorsed by Pearson Education Ltd.
+    </footer>
   </div>
-
-  
-    <div class="card">
-      <div class="q-head">
-        <span class="q-title">Question 1 • Source A Inference</span>
-        <span class="marks">4 Marks (AO3)</span>
-      </div>
-      <div class="stem">Give two things you can infer from Source A about how the Chinese Communist Party governed China in 1957.</div>
-      <div class="ladder"><strong>Marking Rule (4 Marks):</strong> Award 1m per valid inference in the pupil’s own words (up to 2m) + 1m per supporting detail quoted or closely referenced from Source A (up to 2m). Zero own knowledge credited.</div>
-      <div class="note-box"><strong>Examiner Standardisation Guidance:</strong> Accept inferences supported by quotes on inexperienced Party control and fear of political punishment (0 own knowledge).</div>
-      <div class="wagoll">
-        <div class="w-label">Grade 9 Exemplar Model Answer:</div>
-        <p><strong>(i) Inference:</strong> Party officials exercised rigid control over education and workplaces even when they lacked specialist expertise. <em>Detail:</em> Source A notes that “every factory, university department, and street committee is run by Party secretaries who know nothing of science or literature yet punish anyone who questions their orders.”</p><p><strong>(ii) Inference:</strong> Critics were afraid to speak openly because questioning CCP officials carried political danger. <em>Detail:</em> The speaker states that “Ordinary lecturers whisper behind closed doors” because “honest debate invites an accusation of disloyalty.”</p>
-      </div>
-    </div>
-
-  
-    <div class="card">
-      <div class="q-head">
-        <span class="q-title">Question 2 • Causation (&quot;Explain why...&quot;)</span>
-        <span class="marks">12 Marks (AO1/AO2)</span>
-      </div>
-      <div class="stem">Explain why Mao launched the Hundred Flowers campaign in 1956–57 and then reversed it with the Anti-Rightist purge. Stimulus: Fear of anti-communist uprisings in Hungary and Eastern Europe (1956) · Harsh student and intellectual criticism of CCP rule in spring 1957 + own knowledge.</div>
-      <div class="ladder"><strong>Level 1 (1–3m):</strong> Simple/generalised answer. <strong>Level 2 (4–6m):</strong> Explains causes descriptively or relies narrowly on stimulus (max 8m if &lt;3 aspects). <strong>Level 3 (7–9m):</strong> Analytical explanation with specific contextual detail. <strong>Level 4 (10–12m):</strong> Sustained, prioritised causation across 3 distinct aspects (2 stimulus + 1 own) using precise historical knowledge.</div>
-      <div class="note-box"><strong>Examiner Standardisation Guidance:</strong> Reward 3 distinct developed factors covering fear of Soviet-style unrest, Mao’s surprise/trap over sweeping attacks on Party monopoly, and Liu/Deng/Party bureaucracy self-defence.</div>
-      <div class="wagoll">
-        <div class="w-label">Grade 9 Exemplar Model Answer:</div>
-        <p>One major reason Mao launched the Hundred Flowers campaign in 1956 was his fear that authoritarian Party bureaucracy might provoke anti-communist unrest in China like the 1956 Hungarian Uprising. After Nikita Khrushchev denounced Stalin’s purges in February 1956 and Polish and Hungarian protesters rebelled against rigid Soviet control, Mao worried that Chinese cadres were growing arrogant and detached from urban intellectuals and workers. By urging intellectuals to “let a hundred flowers bloom, a hundred schools of thought contend” in February 1957, Mao hoped mild, constructive criticism would expose petty local corruption and keep educated technicians loyal to the Five-Year Plan. Therefore, foreign unrest initially convinced Mao to open limited debate to strengthen Communist legitimacy.</p><p>However, the unexpected ferocity of criticism during May–June 1957 directly caused Mao to reverse course and unleash the Anti-Rightist campaign. Rather than offering gentle suggestions, university students at Peking University pasted <em>dazibao</em> posters accusing the CCP of creating a privileged one-party dictatorship, while newspapers and Democratic League figures called for free elections and an end to Party censorship. Mao felt personally betrayed when speakers attacked socialism itself rather than minor officials. Launching the Anti-Rightist purge in June 1957 enabled Mao to denounce over 500,000 intellectuals as bourgeois traitors, silence opposition voices, and reimpose strict ideological obedience.</p><p>Finally, resistance inside the CCP leadership also shaped both the launch and the swift reversal. Senior leaders like Liu Shaoqi and Deng Xiaoping disliked exposing Party mistakes in public, while intellectuals’ complaints threatened CCP control over ministries and universities. Turning criticism into the Anti-Rightist crackdown restored unity inside the Party hierarchy by demonstrating Mao’s decisive authority over both intellectuals and cautious colleagues, ensuring total CCP dominance before the Great Leap Forward began.</p>
-      </div>
-    </div>
-
-  
-    <div class="card">
-      <div class="q-head">
-        <span class="q-title">Question 3(a) • Source Utility (Sources B &amp; C)</span>
-        <span class="marks">8 Marks (AO3)</span>
-      </div>
-      <div class="stem">Study Sources B and C. How useful are Sources B and C for an enquiry into how the Chinese Communist Party consolidated its hold on power, 1949–54? Explain your answer, using Sources B and C and your knowledge of the historical context.</div>
-      <div class="ladder"><strong>Level 1 (1–2m):</strong> Simple comments or uncontextualised provenance claims. <strong>Level 2 (3–5m):</strong> Evaluates content/context OR provenance in isolation. <strong>Level 3 (6–8m):</strong> Balanced utility evaluation of BOTH Sources B and C integrating content, specific provenance (Nature/Origin/Purpose affecting value), and precise contextual knowledge. No comparison needed.</div>
-      <div class="note-box"><strong>Examiner Standardisation Guidance:</strong> Balance Shanghai state inspection/work-team control (Source B) with eyewitness terror, danwei/street committees &amp; forced compliance (Source C), plus NOP and own knowledge.</div>
-      <div class="wagoll">
-        <div class="w-label">Grade 9 Exemplar Model Answer:</div>
-        <p>Source B is useful for showing how the CCP extended its authority into private urban industry during the 1952 Five Antis campaign. The photograph captures industrial managers and workers under close inspection inside Shanghai’s Daxin Machine Works with an anti-corruption poster visibly displayed on the wall, illustrating how the regime mobilised class struggle and workplace supervision to break the independence of city capitalists. Because it was an archival industrial photograph selected to document approved campaign progress, it omits the fear and coercion felt by factory owners; yet contextual knowledge confirms that the Three Antis (1951) and Five Antis (1952) campaigns forced 76% of Shanghai businesses to pay crippling fines, bringing private industry firmly under state control.</p><p>Source C is exceptionally useful for revealing the psychological terror and grassroots surveillance behind CCP consolidation in cities. Writing a private contemporary diary in March 1952, a foreign Shanghai observer candidly describes neighbourhood street committees tracking visitors, relentless loudspeaker propaganda, and factory managers driven to suicide by public struggle sessions. Although one Shanghai resident’s diary cannot measure genuine rural popularity created by land reform across northern villages, its private, uncensored origin makes it highly credible evidence of urban intimidation—complementing context on the Campaign to Suppress Counter-revolutionaries (1951–52), which executed over 700,000 suspected opponents and embedded fear alongside democratic centralism.</p>
-      </div>
-    </div>
-
-  
-    <div class="card">
-      <div class="q-head">
-        <span class="q-title">Question 3(b) • Main Difference Between Interpretations 1 &amp; 2</span>
-        <span class="marks">4 Marks (AO4)</span>
-      </div>
-      <div class="stem">Study Interpretations 1 and 2. They give different views about how the Chinese Communist Party consolidated its hold on power, 1949–54. What is the main difference between these views?</div>
-      <div class="ladder"><strong>Level 1 (1–2m):</strong> Identifies surface difference without supporting detail from both interpretations. <strong>Level 2 (3–4m):</strong> Clearly identifies the fundamental difference of view supported by brief, targeted quotes or details from BOTH Interpretation 1 and Interpretation 2.</div>
-      <div class="note-box"><strong>Examiner Standardisation Guidance:</strong> Award 3–4m for identifying coerced terror vs genuine popularity/economic stabilisation supported by brief quotes from both.</div>
-      <div class="wagoll">
-        <div class="w-label">Grade 9 Exemplar Model Answer:</div>
-        <p>The main difference between the two interpretations concerns whether the CCP consolidated power through fear and repression or through genuine popular support. Interpretation 1 argues the regime held power “above all through organised state terror”, highlighting executions of suspected traitors, the Three Antis and Five Antis purges, and <em>Laogai</em> prison camps. By contrast, Interpretation 2 contends “fear alone” cannot explain rapid stability, crediting popularity gained by ending “runaway inflation”, redistributing land, and uniting citizens behind national reconstruction.</p>
-      </div>
-    </div>
-
-  
-    <div class="card">
-      <div class="q-head">
-        <span class="q-title">Question 3(c) • Why Interpretations 1 &amp; 2 Give Different Views</span>
-        <span class="marks">4 Marks (AO4)</span>
-      </div>
-      <div class="stem">Suggest one reason why Interpretations 1 and 2 give different views about how the Chinese Communist Party consolidated its hold on power, 1949–54. You may use Sources B and C to help explain your answer.</div>
-      <div class="ladder"><strong>Level 1 (1–2m):</strong> Asserts simplistic matching ("Interp 1 used Source B") or guesses author bias. <strong>Level 2 (3–4m):</strong> Clearly explains why the historians reached contrasting views by linking explicit evidence/details from Sources B and C (or differing thematic emphasis) directly to both interpretations.</div>
-      <div class="note-box"><strong>Examiner Standardisation Guidance:</strong> Link Sources B &amp; C directly to each interpretation’s evidence base and historical focus.</div>
-      <div class="wagoll">
-        <div class="w-label">Grade 9 Exemplar Model Answer:</div>
-        <p>The interpretations differ because the historians placed weight on contrasting types of primary evidence. Interpretation 1 focuses on coercive urban campaigns and surveillance—matching Source B’s evidence of state inspectors entering Shanghai factories during the Five Antis drive and Source C’s private eyewitness record of street committees, public struggle sessions, and suicides. Interpretation 2 instead concentrates on wider social popularity and economic recovery across China’s vast countryside—perspectives absent from Sources B and C’s narrow focus on 1952 Shanghai campaigns.</p>
-      </div>
-    </div>
-
-  
-    <div class="card">
-      <div class="q-head">
-        <span class="q-title">Question 3(d) • Evaluative Judgement (Interpretation 1)</span>
-        <span class="marks">16 Marks (AO4) + 4 SPaG</span>
-      </div>
-      <div class="stem">How far do you agree with Interpretation 1 about how the Chinese Communist Party consolidated its hold on power, 1949–54? Explain your answer, using both interpretations and your knowledge of the historical context.</div>
-      <div class="ladder"><strong>Level 1 (1–4m):</strong> Simple agreement/rejection. <strong>Level 2 (5–8m):</strong> Limited own knowledge or evaluation of one interpretation. <strong>Level 3 (9–12m):</strong> Evaluates BOTH interpretations using contextual knowledge. <strong>Level 4 (13–16m + 4 SPaG):</strong> Sustained, criteria-led judgement weighing BOTH interpretations with rich own knowledge and explicit comment on HOW each author conveys their argument (tone, selection of detail, or emphasis).</div>
-      <div class="note-box"><strong>Examiner Standardisation Guidance:</strong> Test both Fenby (terror/surveillance) and Meisner (legitimacy/reforms/nationalism) with rich own knowledge + explicit comment on how tone/wording conveys each view.</div>
-      <div class="wagoll">
-        <div class="w-label">Grade 9 Exemplar Model Answer:</div>
-        <p>Interpretation 1 offers a compelling explanation for how Mao crushed organised resistance inside China’s towns and cities between 1949 and 1954. Jonathan Fenby uses forceful, uncompromising nouns such as “organised state terror” and “hunted down” to underline the systematic nature of CCP repression. After proclaiming the People’s Republic in October 1949, Mao’s new regime set up the <em>danwei</em> (work-unit) and household registration systems alongside neighbourhood street committees that monitored citizens’ daily movements. During the 1951 Campaign to Suppress Counter-revolutionaries—intensified during the Korean War—at least 700,000 former Guomindang officials, landlords, and secret society members were executed, often after public denunciations. Similarly, the Three Antis (1951) purged corrupt Party cadres while the Five Antis (1952) targeted private business owners through heavy fines and humiliating struggle sessions, sending thousands of political prisoners to forced-labour <em>Laogai</em> camps. Terror clearly broke urban opposition within three years.</p><p>However, Interpretation 2 reveals a crucial truth that Fenby’s language obscures: terror would have failed without widespread positive support built through practical reform and disciplined governance. Maurice Meisner writes in measured, sociological terms—“ended decades of runaway inflation” and “enthusiastic citizens”—to stress constructive state-building alongside coercion. Unlike Chiang Kai-shek’s corrupt Guomindang, Mao’s honest People’s Liberation Army troops earned respect in cities like Shanghai by paying fair prices and stabilising the new Renminbi currency, halting hyperinflation by 1951. In the countryside, the June 1950 Agrarian Reform Law transferred roughly 40 per cent of China’s cultivated land to 300 million poor peasants, binding village majorities directly to Communist survival even when landlord trials turned brutal. Moreover, the 1950 Marriage Law liberated young women from arranged marriages and concubinage, while the Korean War (1950–53) rallied fierce patriotic pride behind Mao for standing up to the United States.</p><p>Overall, I partly agree with Interpretation 1, though terror and consent operated as two blades of the same strategy. Violent mass campaigns like the Three Antis, Five Antis, and <em>Laogai</em> system destroyed the CCP’s class enemies and silenced potential dissent under democratic centralism and the 1954 Constitution. Yet the Communist Party consolidated durable control across five hundred million people just as much because ending inflation, redistributing land, and restoring national pride persuaded millions of ordinary Chinese that life after 1949 was fairer and more orderly than under the Guomindang.</p>
-      </div>
-    </div>
-
-  <div class="card">
-    <div class="q-head">
-      <span class="q-title">Question 3(d) • SPaG Marking Criteria</span>
-      <span class="marks">Up to 4 Marks</span>
-    </div>
-    <table class="spag-grid">
-      <tr><th>Marks</th><th>Performance Descriptor</th></tr>
-      <tr><td><strong>0</strong></td><td>Nothing written or threshold performance not reached.</td></tr>
-      <tr><td><strong>1</strong></td><td>Reasonably accurate spelling and punctuation; limited specialist historical terminology.</td></tr>
-      <tr><td><strong>2–3</strong></td><td>Considerable accuracy in spelling, punctuation, and grammar; good range of specialist terms used appropriately.</td></tr>
-      <tr><td><strong>4</strong></td><td>High accuracy throughout; wide range of specialist terminology deployed consistently to build sharp historical argument.</td></tr>
-    </table>
-  </div>
-
-  <footer style="text-align: center; font-size: 0.72rem; color: #475569; border-top: 1px solid #cbd5e1; padding-top: 8px; margin-top: 12px;">
-    <strong>HistoryStep</strong> &bull; Independent Practice Material (for Edexcel 1HI0 Paper 3) &bull; Not endorsed by Pearson Education Ltd.
-  </footer>
 </body>
 </html>

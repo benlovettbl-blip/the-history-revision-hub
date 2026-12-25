@@ -1,0 +1,4070 @@
+{
+  "schema_version": 1,
+  "last_updated": "2026-12-24",
+  "purpose": "Central single source of truth for GCSE/IGCSE exam-board mark-scheme descriptor tables, SPaG grids, cross-board bleed bans, non-endorsement disclaimers, and the 43-unit summative mock registry.",
+  "boards": {
+    "edexcel_1hi0": {
+      "display_name": "Pearson Edexcel GCSE (9–1) History (1HI0)",
+      "short_name": "Edexcel 1HI0",
+      "disclaimer": "HistoryStep • Independent Practice Resource (aligned to Pearson Edexcel GCSE History 1HI0) • Not affiliated with or endorsed by Pearson Education Ltd.",
+      "accent_hex": "#0f284e",
+      "badge_hex": "#991b1b",
+      "banned_cross_board_patterns": [
+        {
+          "label": "aqa_8145_code",
+          "regex": "\\b8145\\b"
+        },
+        {
+          "label": "aqa_name",
+          "regex": "\\bAQA\\b"
+        },
+        {
+          "label": "ocr_j198_code",
+          "regex": "\\bJ198\\b"
+        },
+        {
+          "label": "ocr_name",
+          "regex": "\\bOCR\\b"
+        },
+        {
+          "label": "cie_0470_code",
+          "regex": "\\b0470\\b"
+        },
+        {
+          "label": "edexcel_4hi1_code",
+          "regex": "\\b4HI1\\b"
+        }
+      ],
+      "spag_table": {
+        "title": "SPaG Performance Grid (0–4 Marks)",
+        "max_marks": 4,
+        "columns": [
+          "Marks",
+          "Performance Descriptor"
+        ],
+        "rows": [
+          {
+            "marks": "0",
+            "descriptor": "No rewardable material, or response does not meet the threshold criteria for SPaG."
+          },
+          {
+            "marks": "1",
+            "descriptor": "Threshold performance: spelling and punctuation are reasonably accurate and meaning is generally clear, though specialist terms are limited."
+          },
+          {
+            "marks": "2–3",
+            "descriptor": "Intermediate performance: spelling and punctuation show considerable accuracy, meaning is consistently clear, and a sound range of historical terms is used."
+          },
+          {
+            "marks": "4",
+            "descriptor": "High performance: spelling and punctuation are consistently accurate with effective control of grammar, using a wide range of specialist historical terms naturally."
+          }
+        ]
+      }
+    },
+    "aqa_8145": {
+      "display_name": "AQA GCSE (9–1) History (8145)",
+      "short_name": "AQA 8145",
+      "disclaimer": "HistoryStep • Independent Practice Resource (aligned to AQA GCSE History 8145) • Not affiliated with or endorsed by AQA.",
+      "accent_hex": "#1e3a5f",
+      "badge_hex": "#7f1d1d",
+      "banned_cross_board_patterns": [
+        {
+          "label": "edexcel_2x2_rule",
+          "regex": "Marking Rule \\(2\\s*[x×]\\s*2m\\)"
+        },
+        {
+          "label": "edexcel_1hi0_code",
+          "regex": "\\b1HI0\\b"
+        },
+        {
+          "label": "pearson_name",
+          "regex": "\\bPearson\\b"
+        },
+        {
+          "label": "ocr_j198_code",
+          "regex": "\\bJ198\\b"
+        },
+        {
+          "label": "cie_0470_code",
+          "regex": "\\b0470\\b"
+        },
+        {
+          "label": "edexcel_4hi1_code",
+          "regex": "\\b4HI1\\b"
+        }
+      ],
+      "spag_table": {
+        "title": "SPaG Performance Grid (0–4 Marks)",
+        "max_marks": 4,
+        "columns": [
+          "Marks",
+          "Performance Descriptor"
+        ],
+        "rows": [
+          {
+            "marks": "0",
+            "descriptor": "No rewardable material, or performance does not reach the threshold standard for SPaG."
+          },
+          {
+            "marks": "1",
+            "descriptor": "Threshold performance: reasonably accurate spelling and punctuation; rules of grammar used with some control and a limited range of specialist terms."
+          },
+          {
+            "marks": "2–3",
+            "descriptor": "Intermediate performance: considerable accuracy in spelling and punctuation; effective control of grammar and a good range of specialist historical terms."
+          },
+          {
+            "marks": "4",
+            "descriptor": "High performance: consistent accuracy in spelling and punctuation; sustained control of grammar and a wide range of specialist terms used precisely."
+          }
+        ]
+      }
+    },
+    "ocr_j198": {
+      "display_name": "OCR GCSE (9–1) Ancient History (J198)",
+      "short_name": "OCR J198",
+      "disclaimer": "HistoryStep • Independent Practice Resource (aligned to OCR GCSE Ancient History J198) • Not affiliated with or endorsed by OCR.",
+      "accent_hex": "#14532d",
+      "badge_hex": "#065f46",
+      "banned_cross_board_patterns": [
+        {
+          "label": "edexcel_1hi0_code",
+          "regex": "\\b1HI0\\b"
+        },
+        {
+          "label": "aqa_8145_code",
+          "regex": "\\b8145\\b"
+        },
+        {
+          "label": "aqa_name",
+          "regex": "\\bAQA\\b"
+        },
+        {
+          "label": "pearson_name",
+          "regex": "\\bPearson\\b"
+        },
+        {
+          "label": "cie_0470_code",
+          "regex": "\\b0470\\b"
+        },
+        {
+          "label": "edexcel_4hi1_code",
+          "regex": "\\b4HI1\\b"
+        }
+      ],
+      "spag_table": {
+        "title": "SPaG Performance Grid — Period Study Q5* Only (0–5 Marks)",
+        "max_marks": 5,
+        "columns": [
+          "Marks",
+          "Performance Descriptor"
+        ],
+        "rows": [
+          {
+            "marks": "0",
+            "descriptor": "No rewardable material, or response does not meet the threshold criteria for SPaG."
+          },
+          {
+            "marks": "1",
+            "descriptor": "Threshold performance: reasonably accurate spelling and punctuation with limited specialist ancient history terminology."
+          },
+          {
+            "marks": "2–3",
+            "descriptor": "Intermediate performance: considerable accuracy across spelling, punctuation, and grammar with a sound range of accurate specialist terms and ancient names."
+          },
+          {
+            "marks": "4–5",
+            "descriptor": "High performance: consistent accuracy throughout with assured grammar and a wide range of specialist classical terminology used accurately and purposefully."
+          }
+        ]
+      }
+    },
+    "cie_0470": {
+      "display_name": "Cambridge IGCSE History (0470/0977)",
+      "short_name": "Cambridge 0470",
+      "disclaimer": "HistoryStep • Independent Practice Resource (aligned to Cambridge IGCSE History 0470/0977) • Not affiliated with or endorsed by Cambridge International Education.",
+      "accent_hex": "#115e59",
+      "badge_hex": "#0f766e",
+      "banned_cross_board_patterns": [
+        {
+          "label": "edexcel_1hi0_code",
+          "regex": "\\b1HI0\\b"
+        },
+        {
+          "label": "aqa_8145_code",
+          "regex": "\\b8145\\b"
+        },
+        {
+          "label": "aqa_name",
+          "regex": "\\bAQA\\b"
+        },
+        {
+          "label": "ocr_j198_code",
+          "regex": "\\bJ198\\b"
+        },
+        {
+          "label": "edexcel_4hi1_code",
+          "regex": "\\b4HI1\\b"
+        },
+        {
+          "label": "pearson_name",
+          "regex": "\\bPearson\\b"
+        },
+        {
+          "label": "spag_bleed",
+          "regex": "\\+\\s*[45]\\s*SPaG"
+        }
+      ],
+      "spag_table": null
+    },
+    "edexcel_4hi1": {
+      "display_name": "Pearson Edexcel International GCSE History (4HI1)",
+      "short_name": "Edexcel 4HI1",
+      "disclaimer": "HistoryStep • Independent Practice Resource (aligned to Pearson Edexcel International GCSE History 4HI1) • Not affiliated with or endorsed by Pearson Education Ltd.",
+      "accent_hex": "#1e3a8a",
+      "badge_hex": "#1d4ed8",
+      "banned_cross_board_patterns": [
+        {
+          "label": "edexcel_1hi0_code",
+          "regex": "\\b1HI0\\b"
+        },
+        {
+          "label": "aqa_8145_code",
+          "regex": "\\b8145\\b"
+        },
+        {
+          "label": "aqa_name",
+          "regex": "\\bAQA\\b"
+        },
+        {
+          "label": "ocr_j198_code",
+          "regex": "\\bJ198\\b"
+        },
+        {
+          "label": "cie_0470_code",
+          "regex": "\\b0470\\b"
+        },
+        {
+          "label": "spag_bleed",
+          "regex": "\\+\\s*[45]\\s*SPaG"
+        }
+      ],
+      "spag_table": null
+    }
+  },
+  "rubrics": {
+    "edexcel_1hi0.p1_q1_feature_2m": {
+      "id": "edexcel_1hi0.p1_q1_feature_2m",
+      "board": "edexcel_1hi0",
+      "paper_type": "P1",
+      "title": "Key Feature (Historic Environment)",
+      "marks": 2,
+      "spag_marks": 0,
+      "ao_summary": "AO1: 2 marks (0 SPaG)",
+      "memory_bank_group": "stems",
+      "memory_bank_stem": "edexcel_feature_2",
+      "marking_mode": "point_marked",
+      "ceiling_note": "Award 1 mark for identifying a valid feature plus 1 mark for accurate supplementary detail strictly within the Historic Environment boundary. Mark (a) and (b) independently.",
+      "columns": [
+        "Mark",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "0",
+          "marks": "0",
+          "descriptor": "No rewardable material."
+        },
+        {
+          "label": "1",
+          "marks": "1",
+          "descriptor": "Identifies one valid feature relevant to the named site or topic, without supporting detail."
+        },
+        {
+          "label": "2",
+          "marks": "2",
+          "descriptor": "Identifies one valid feature and adds accurate, specific supporting detail that directly supplements it."
+        }
+      ]
+    },
+    "edexcel_1hi0.p1_q2a_utility_8m": {
+      "id": "edexcel_1hi0.p1_q2a_utility_8m",
+      "board": "edexcel_1hi0",
+      "paper_type": "P1",
+      "title": "Source Utility (Sources A & B)",
+      "marks": 8,
+      "spag_marks": 0,
+      "ao_summary": "AO3: 8 marks (0 SPaG)",
+      "memory_bank_group": "stems",
+      "memory_bank_stem": "edexcel_utility_8",
+      "marking_mode": "level_of_response",
+      "max_paragraphs": 2,
+      "ceiling_note": "Best-fit across Content, specific Provenance (Nature, Origin, or Purpose affecting value for the enquiry), and qualitative Own Knowledge. Do NOT compare the two sources or add an overall conclusion.",
+      "columns": [
+        "Level",
+        "Marks",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "Level 1",
+          "marks": "1–2",
+          "descriptor": "Simple judgement on usefulness based on undeveloped comments about content or generic provenance assertions (such as \"it is biased\"), with minimal contextual link."
+        },
+        {
+          "label": "Level 2",
+          "marks": "3–5",
+          "descriptor": "Judgement on usefulness supported by valid comments on content and/or provenance, using accurate contextual knowledge to evaluate typicality or accuracy; may be uneven across Sources A and B."
+        },
+        {
+          "label": "Level 3",
+          "marks": "6–8",
+          "descriptor": "Developed judgement on usefulness for BOTH Sources A and B, integrating specific source content, active provenance evaluation tied to the enquiry, and precise contextual knowledge."
+        }
+      ]
+    },
+    "edexcel_1hi0.p1_q2b_followup_4m": {
+      "id": "edexcel_1hi0.p1_q2b_followup_4m",
+      "board": "edexcel_1hi0",
+      "paper_type": "P1",
+      "title": "Historic Environment Follow-Up",
+      "marks": 4,
+      "spag_marks": 0,
+      "ao_summary": "AO3: 4 marks (0 SPaG)",
+      "memory_bank_group": "stems",
+      "memory_bank_stem": "edexcel_followup_4",
+      "marking_mode": "point_marked",
+      "ceiling_note": "Four linked 1-mark steps. Part (a) must come from source content (not provenance); Part (c) must name a specific existing archival record (not generic websites or interviews).",
+      "columns": [
+        "Step",
+        "Mark",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "1. Detail",
+          "marks": "1",
+          "descriptor": "Selects a valid specific detail from the source content relevant to the enquiry focus."
+        },
+        {
+          "label": "2. Question",
+          "marks": "1",
+          "descriptor": "Poses a clear historical enquiry question linked directly to the selected detail and wider enquiry."
+        },
+        {
+          "label": "3. Source",
+          "marks": "1",
+          "descriptor": "Names a specific, already-existing historical source or archival record type suited to answering the question."
+        },
+        {
+          "label": "4. How it helps",
+          "marks": "1",
+          "descriptor": "Explains clearly what specific evidence inside the chosen source would help answer the enquiry question."
+        }
+      ]
+    },
+    "edexcel_1hi0.p1_q3_compare_4m": {
+      "id": "edexcel_1hi0.p1_q3_compare_4m",
+      "board": "edexcel_1hi0",
+      "paper_type": "P1",
+      "title": "Similarity or Difference",
+      "marks": 4,
+      "spag_marks": 0,
+      "ao_summary": "AO1: 2 marks • AO2: 2 marks (0 SPaG)",
+      "memory_bank_group": "stems",
+      "memory_bank_stem": "edexcel_comparison_4",
+      "marking_mode": "level_of_response",
+      "ceiling_note": "One well-supported comparison earns full 4/4. Accurate detail from only one period caps at Level 1.",
+      "columns": [
+        "Level",
+        "Marks",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "Level 1",
+          "marks": "1–2",
+          "descriptor": "Simple or generalised statement of similarity or difference, or accurate historical detail from only one period without an explained comparison."
+        },
+        {
+          "label": "Level 2",
+          "marks": "3–4",
+          "descriptor": "Clearly explains one valid similarity or difference (AO2), supported by accurate, specific historical detail from BOTH named periods (AO1)."
+        }
+      ]
+    },
+    "edexcel_1hi0.p1_q4_explain_12m": {
+      "id": "edexcel_1hi0.p1_q4_explain_12m",
+      "board": "edexcel_1hi0",
+      "paper_type": "P1",
+      "title": "Explain Why (Causation / Change)",
+      "marks": 12,
+      "spag_marks": 0,
+      "ao_summary": "AO1: 6 marks • AO2: 6 marks (0 SPaG)",
+      "memory_bank_group": "stems",
+      "memory_bank_stem": "edexcel_12m_explain",
+      "marking_mode": "level_of_response",
+      "ceiling_note": "Three-aspect ceiling: responses addressing fewer than three distinct aspects of content are capped at Level 3 (max 8/12) even if analytical. Use three PEEL paragraphs with explicit wrap-up links.",
+      "columns": [
+        "Level",
+        "Marks",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "Level 1",
+          "marks": "1–3",
+          "descriptor": "Simple or generalised comment about causes or change; limited, unspecific historical knowledge."
+        },
+        {
+          "label": "Level 2",
+          "marks": "4–6",
+          "descriptor": "Identifies and describes relevant reasons using accurate detail, but analytical links back to the question focus remain implicit or underdeveloped."
+        },
+        {
+          "label": "Level 3",
+          "marks": "7–9",
+          "descriptor": "Explains causes or change clearly using accurate, relevant knowledge. Note: fewer than three aspects of content caps responses at 8/12."
+        },
+        {
+          "label": "Level 4",
+          "marks": "10–12",
+          "descriptor": "Analytical explanation with a consistent, directed line of reasoning addressing at least three distinct aspects, supported by precise, wide-ranging knowledge."
+        }
+      ]
+    },
+    "edexcel_1hi0.p1_q56_agree_16m_spag": {
+      "id": "edexcel_1hi0.p1_q56_agree_16m_spag",
+      "board": "edexcel_1hi0",
+      "paper_type": "P1",
+      "title": "Evaluative Judgement Essay (+4 SPaG)",
+      "marks": 16,
+      "spag_marks": 4,
+      "ao_summary": "AO1: 6 marks • AO2: 10 marks • +4 SPaG",
+      "memory_bank_group": "stems",
+      "memory_bank_stem": "edexcel_16m_agree",
+      "marking_mode": "level_of_response",
+      "ceiling_note": "Three-aspect ceiling: fewer than three distinct aspects caps responses at Level 3 (max 11/16). Answer EITHER Question 5 OR Question 6 (+4 SPaG).",
+      "columns": [
+        "Level",
+        "Marks",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "Level 1",
+          "marks": "1–4",
+          "descriptor": "Simple or generalised answer with limited knowledge and little attempt to weigh arguments or reach a supported judgement."
+        },
+        {
+          "label": "Level 2",
+          "marks": "5–8",
+          "descriptor": "Describes relevant developments with accurate knowledge; judgement is simple or unsubstantiated and analytical links stay implicit."
+        },
+        {
+          "label": "Level 3",
+          "marks": "9–12",
+          "descriptor": "Explains arguments on both sides with accurate knowledge and offers a reasoned judgement. Note: fewer than three distinct aspects caps responses at 11/16."
+        },
+        {
+          "label": "Level 4",
+          "marks": "13–16",
+          "descriptor": "Sustained analytical evaluation weighing at least three distinct aspects and counter-arguments against clear criteria, supported by wide-ranging precise knowledge and a justified verdict."
+        }
+      ]
+    },
+    "edexcel_1hi0.p2p_q1_consequence_4m": {
+      "id": "edexcel_1hi0.p2p_q1_consequence_4m",
+      "board": "edexcel_1hi0",
+      "paper_type": "P2P",
+      "title": "Explain One Consequence",
+      "marks": 4,
+      "spag_marks": 0,
+      "ao_summary": "AO1: 2 marks • AO2: 2 marks (0 SPaG)",
+      "memory_bank_group": "stems",
+      "memory_bank_stem": "edexcel_consequence_4",
+      "marking_mode": "level_of_response",
+      "ceiling_note": "Mark 1(a) and 1(b) independently out of 4. Consequence means what happened AFTER and AS A RESULT of the event (never causes). Zero SPaG marks on Paper 2.",
+      "columns": [
+        "Level",
+        "Marks",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "Level 1",
+          "marks": "1–2",
+          "descriptor": "Simple or generalised statement identifying a consequence, with limited supporting detail or weak explanation of how the event caused it."
+        },
+        {
+          "label": "Level 2",
+          "marks": "3–4",
+          "descriptor": "Clearly explains one specific consequence with an explicit causal link (showing how the event led to that outcome), backed by accurate historical knowledge."
+        }
+      ]
+    },
+    "edexcel_1hi0.p2p_q2_narrative_8m": {
+      "id": "edexcel_1hi0.p2p_q2_narrative_8m",
+      "board": "edexcel_1hi0",
+      "paper_type": "P2P",
+      "title": "Analytical Narrative Account",
+      "marks": 8,
+      "spag_marks": 0,
+      "ao_summary": "AO1: 4 marks • AO2: 4 marks (0 SPaG)",
+      "memory_bank_group": "stems",
+      "memory_bank_stem": "edexcel_narrative_8",
+      "marking_mode": "level_of_response",
+      "ceiling_note": "Must cover at least three aspects of content across beginning, turning point, and outcome within the question dates to access Level 3. Write in third person with explicit causal links.",
+      "columns": [
+        "Level",
+        "Marks",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "Level 1",
+          "marks": "1–2",
+          "descriptor": "Simple or generalised narrative covering limited events with weak organisation and minimal causal linkage."
+        },
+        {
+          "label": "Level 2",
+          "marks": "3–5",
+          "descriptor": "Accurate chronological sequence of events with some relevant detail and emerging causal links, though coverage or analysis may be uneven."
+        },
+        {
+          "label": "Level 3",
+          "marks": "6–8",
+          "descriptor": "Cohesive, analytical narrative linking at least three distinct aspects of content from beginning to outcome using explicit cause-and-effect connectives and precise knowledge."
+        }
+      ]
+    },
+    "edexcel_1hi0.p2p_q3_importance_8m": {
+      "id": "edexcel_1hi0.p2p_q3_importance_8m",
+      "board": "edexcel_1hi0",
+      "paper_type": "P2P",
+      "title": "Explain the Importance (2 of 3 Options)",
+      "marks": 8,
+      "spag_marks": 0,
+      "ao_summary": "AO1: 4 marks • AO2: 4 marks per option (2 × 8m = 16m, 0 SPaG)",
+      "memory_bank_group": "stems",
+      "memory_bank_stem": "edexcel_importance_8",
+      "marking_mode": "level_of_response",
+      "ceiling_note": "Candidates choose TWO of three options (16m total). Mark each chosen option independently out of 8. Focus strictly on what difference X made for Y — avoid drifting into a Q2 story.",
+      "columns": [
+        "Level",
+        "Marks",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "Level 1",
+          "marks": "1–2",
+          "descriptor": "Simple or generalised statement describing the named event or factor, with limited explanation of why it mattered."
+        },
+        {
+          "label": "Level 2",
+          "marks": "3–5",
+          "descriptor": "Explains importance generally or slips into narrative description without consistently tying the impact directly to the second half of the question."
+        },
+        {
+          "label": "Level 3",
+          "marks": "6–8",
+          "descriptor": "Analyses clearly what difference the named event or factor made to the exact target in the question, backed by precise knowledge and explicit paragraph links."
+        }
+      ]
+    },
+    "edexcel_1hi0.p2b_q1_feature_2m": {
+      "id": "edexcel_1hi0.p2b_q1_feature_2m",
+      "board": "edexcel_1hi0",
+      "paper_type": "P2B",
+      "title": "Key Feature (Depth Study)",
+      "marks": 2,
+      "spag_marks": 0,
+      "ao_summary": "AO1: 2 marks (0 SPaG)",
+      "memory_bank_group": "stems",
+      "memory_bank_stem": "edexcel_feature_2",
+      "marking_mode": "point_marked",
+      "ceiling_note": "Award 1 mark for identifying a valid feature plus 1 mark for accurate supplementary detail strictly inside the depth-study date boundary. Mark (a) and (b) independently.",
+      "columns": [
+        "Mark",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "0",
+          "marks": "0",
+          "descriptor": "No rewardable material."
+        },
+        {
+          "label": "1",
+          "marks": "1",
+          "descriptor": "Identifies one valid feature relevant to the question prompt, without supporting detail."
+        },
+        {
+          "label": "2",
+          "marks": "2",
+          "descriptor": "Identifies one valid feature and adds accurate, specific supporting detail that directly supplements it."
+        }
+      ]
+    },
+    "edexcel_1hi0.p2b_q1_features_4m": {
+      "id": "edexcel_1hi0.p2b_q1_features_4m",
+      "board": "edexcel_1hi0",
+      "paper_type": "P2B",
+      "title": "Describe Two Features (Combined)",
+      "marks": 4,
+      "spag_marks": 0,
+      "ao_summary": "AO1: 4 marks (2 × 2m, 0 SPaG)",
+      "memory_bank_group": "stems",
+      "memory_bank_stem": "edexcel_feature_2",
+      "word_envelope_override": {
+        "min": 50,
+        "max": 75
+      },
+      "marking_mode": "point_marked",
+      "ceiling_note": "Mark each feature independently out of 2 (1m valid feature + 1m accurate supporting detail). Zero SPaG marks.",
+      "columns": [
+        "Mark",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "0",
+          "marks": "0",
+          "descriptor": "No rewardable material."
+        },
+        {
+          "label": "1",
+          "marks": "1",
+          "descriptor": "One valid feature identified without supporting detail."
+        },
+        {
+          "label": "2",
+          "marks": "2",
+          "descriptor": "One valid feature plus supporting detail, OR two unsupported features."
+        },
+        {
+          "label": "3–4",
+          "marks": "3–4",
+          "descriptor": "Two valid features identified with accurate supporting detail for one (3m) or both (4m)."
+        }
+      ]
+    },
+    "edexcel_1hi0.p2b_q2_explain_12m": {
+      "id": "edexcel_1hi0.p2b_q2_explain_12m",
+      "board": "edexcel_1hi0",
+      "paper_type": "P2B",
+      "title": "Explain Why (Depth Study)",
+      "marks": 12,
+      "spag_marks": 0,
+      "ao_summary": "AO1: 6 marks • AO2: 6 marks (0 SPaG)",
+      "memory_bank_group": "stems",
+      "memory_bank_stem": "edexcel_12m_explain",
+      "marking_mode": "level_of_response",
+      "ceiling_note": "Three-aspect ceiling: fewer than three distinct aspects caps responses at Level 3 (max 8/12). Use three PEEL paragraphs covering both stimulus prompts plus one own-knowledge factor.",
+      "columns": [
+        "Level",
+        "Marks",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "Level 1",
+          "marks": "1–3",
+          "descriptor": "Simple or generalised comment on causation; limited, unspecific historical knowledge."
+        },
+        {
+          "label": "Level 2",
+          "marks": "4–6",
+          "descriptor": "Identifies and describes reasons using accurate detail, but analytical links to the question focus remain implicit."
+        },
+        {
+          "label": "Level 3",
+          "marks": "7–9",
+          "descriptor": "Explains causes clearly with accurate, relevant knowledge. Note: fewer than three aspects of content caps responses at 8/12."
+        },
+        {
+          "label": "Level 4",
+          "marks": "10–12",
+          "descriptor": "Analytical explanation with a consistent line of reasoning across at least three distinct aspects, supported by precise, wide-ranging knowledge."
+        }
+      ]
+    },
+    "edexcel_1hi0.p2b_q34_agree_16m": {
+      "id": "edexcel_1hi0.p2b_q34_agree_16m",
+      "board": "edexcel_1hi0",
+      "paper_type": "P2B",
+      "title": "Evaluative Judgement Essay (0 SPaG)",
+      "marks": 16,
+      "spag_marks": 0,
+      "ao_summary": "AO1: 6 marks • AO2: 10 marks • 0 SPaG",
+      "memory_bank_group": "stems",
+      "memory_bank_stem": "edexcel_16m_agree",
+      "marking_mode": "level_of_response",
+      "ceiling_note": "Zero SPaG marks on Paper 2 Booklet B. Fewer than three distinct aspects caps responses at Level 3 (max 11/16). Answer EITHER Question 3 OR Question 4.",
+      "columns": [
+        "Level",
+        "Marks",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "Level 1",
+          "marks": "1–4",
+          "descriptor": "Simple or generalised answer with limited knowledge and little attempt to weigh arguments or reach a judgement."
+        },
+        {
+          "label": "Level 2",
+          "marks": "5–8",
+          "descriptor": "Describes relevant developments using accurate knowledge; judgement is simple or unsubstantiated."
+        },
+        {
+          "label": "Level 3",
+          "marks": "9–12",
+          "descriptor": "Explains arguments on both sides with accurate knowledge and a reasoned judgement. Note: fewer than three distinct aspects caps responses at 11/16."
+        },
+        {
+          "label": "Level 4",
+          "marks": "13–16",
+          "descriptor": "Sustained analytical evaluation weighing at least three distinct aspects and counter-arguments using clear criteria and precise knowledge to reach a justified verdict."
+        }
+      ]
+    },
+    "edexcel_1hi0.p3_q1_inference_4m": {
+      "id": "edexcel_1hi0.p3_q1_inference_4m",
+      "board": "edexcel_1hi0",
+      "paper_type": "P3",
+      "title": "Source A Inference",
+      "marks": 4,
+      "spag_marks": 0,
+      "ao_summary": "AO3: 4 marks (2 × 2m, 0 SPaG)",
+      "memory_bank_group": "stems",
+      "memory_bank_stem": "edexcel_inference_4",
+      "marking_mode": "point_marked",
+      "ceiling_note": "Award 1m for a valid inference in the pupil's own words + 1m for a supporting detail/quote from Source A (twice). Zero credit for own knowledge or provenance.",
+      "columns": [
+        "Element",
+        "Marks",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "No credit",
+          "marks": "0",
+          "descriptor": "Copies or paraphrases the source without making an inference, or relies on outside knowledge."
+        },
+        {
+          "label": "Inference",
+          "marks": "1 per",
+          "descriptor": "Valid deduction in the candidate's own words going beyond what is literally stated (up to 2 marks)."
+        },
+        {
+          "label": "Support",
+          "marks": "1 per",
+          "descriptor": "Relevant short quotation or concrete detail from Source A supporting that inference (up to 2 marks)."
+        }
+      ]
+    },
+    "edexcel_1hi0.p3_q2_explain_12m": {
+      "id": "edexcel_1hi0.p3_q2_explain_12m",
+      "board": "edexcel_1hi0",
+      "paper_type": "P3",
+      "title": "Explain Why (Modern Depth Study)",
+      "marks": 12,
+      "spag_marks": 0,
+      "ao_summary": "AO1: 6 marks • AO2: 6 marks (0 SPaG)",
+      "memory_bank_group": "stems",
+      "memory_bank_stem": "edexcel_12m_explain",
+      "marking_mode": "level_of_response",
+      "ceiling_note": "Three-aspect ceiling: fewer than three distinct aspects caps responses at Level 3 (max 8/12). Note (Summer 2025+): live Paper 3 offers Q2(a) OR Q2(b) — candidates answer ONE.",
+      "columns": [
+        "Level",
+        "Marks",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "Level 1",
+          "marks": "1–3",
+          "descriptor": "Simple or generalised comment on causation; limited, unspecific historical knowledge."
+        },
+        {
+          "label": "Level 2",
+          "marks": "4–6",
+          "descriptor": "Identifies and describes relevant reasons using accurate detail, but analytical links remain implicit."
+        },
+        {
+          "label": "Level 3",
+          "marks": "7–9",
+          "descriptor": "Explains causes clearly using accurate, relevant knowledge. Note: fewer than three aspects of content caps responses at 8/12."
+        },
+        {
+          "label": "Level 4",
+          "marks": "10–12",
+          "descriptor": "Analytical explanation with a consistent line of reasoning across at least three distinct aspects, supported by precise, wide-ranging knowledge."
+        }
+      ]
+    },
+    "edexcel_1hi0.p3_q3a_utility_8m": {
+      "id": "edexcel_1hi0.p3_q3a_utility_8m",
+      "board": "edexcel_1hi0",
+      "paper_type": "P3",
+      "title": "Source Utility (Sources B & C)",
+      "marks": 8,
+      "spag_marks": 0,
+      "ao_summary": "AO3: 8 marks (0 SPaG)",
+      "memory_bank_group": "stems",
+      "memory_bank_stem": "edexcel_utility_8",
+      "marking_mode": "level_of_response",
+      "max_paragraphs": 2,
+      "ceiling_note": "Best-fit across Content, specific Provenance (Nature, Origin, or Purpose affecting value for the enquiry), and qualitative Own Knowledge. Do NOT compare the two sources or write an overall conclusion.",
+      "columns": [
+        "Level",
+        "Marks",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "Level 1",
+          "marks": "1–2",
+          "descriptor": "Simple judgement on usefulness based on undeveloped content comments or generic provenance labels, with minimal contextual link."
+        },
+        {
+          "label": "Level 2",
+          "marks": "3–5",
+          "descriptor": "Judgement supported by valid comments on content and/or provenance plus accurate contextual knowledge; may be uneven across Sources B and C."
+        },
+        {
+          "label": "Level 3",
+          "marks": "6–8",
+          "descriptor": "Developed judgement on usefulness for BOTH Sources B and C, integrating specific content, active provenance evaluation tied to the enquiry, and precise contextual knowledge."
+        }
+      ]
+    },
+    "edexcel_1hi0.p3_q3b_interp_diff_4m": {
+      "id": "edexcel_1hi0.p3_q3b_interp_diff_4m",
+      "board": "edexcel_1hi0",
+      "paper_type": "P3",
+      "title": "Main Difference Between Interpretations",
+      "marks": 4,
+      "spag_marks": 0,
+      "ao_summary": "AO4: 4 marks (0 SPaG)",
+      "memory_bank_group": "stems",
+      "memory_bank_stem": "edexcel_interp_diff_4",
+      "marking_mode": "level_of_response",
+      "ceiling_note": "Refer strictly to Interpretations 1 and 2 (not Sources B/C). Zero marks for provenance or own knowledge.",
+      "columns": [
+        "Level",
+        "Marks",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "Level 1",
+          "marks": "1–2",
+          "descriptor": "Identifies a vague or surface difference (or quotes contrasting snippets without defining the overall difference of view)."
+        },
+        {
+          "label": "Level 2",
+          "marks": "3–4",
+          "descriptor": "Clearly defines the main overarching difference of view or emphasis, supported with brief targeted details or quotes from BOTH interpretations."
+        }
+      ]
+    },
+    "edexcel_1hi0.p3_q3c_interp_why_4m": {
+      "id": "edexcel_1hi0.p3_q3c_interp_why_4m",
+      "board": "edexcel_1hi0",
+      "paper_type": "P3",
+      "title": "Why Interpretations Differ",
+      "marks": 4,
+      "spag_marks": 0,
+      "ao_summary": "AO4: 4 marks (0 SPaG)",
+      "memory_bank_group": "stems",
+      "memory_bank_stem": "edexcel_interp_why_4",
+      "marking_mode": "level_of_response",
+      "ceiling_note": "Best route for 4/4: link concrete details from Sources B and C directly to the contrasting claims in Interpretations 1 and 2. Generic author bias/nationality claims are capped at Level 1.",
+      "columns": [
+        "Level",
+        "Marks",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "Level 1",
+          "marks": "1–2",
+          "descriptor": "Simple matching assertion (such as \"Interp 1 used Source B\"), repeats Q3(b), or guesses generic author bias/date."
+        },
+        {
+          "label": "Level 2",
+          "marks": "3–4",
+          "descriptor": "Explains why historians reached different views by explicitly linking specific details from Sources B and C (or differing focus) to the arguments in BOTH interpretations."
+        }
+      ]
+    },
+    "edexcel_1hi0.p3_q3d_interp_verdict_16m_spag": {
+      "id": "edexcel_1hi0.p3_q3d_interp_verdict_16m_spag",
+      "board": "edexcel_1hi0",
+      "paper_type": "P3",
+      "title": "Evaluate Interpretations (+4 SPaG)",
+      "marks": 16,
+      "spag_marks": 4,
+      "ao_summary": "AO4: 16 marks • +4 SPaG",
+      "memory_bank_group": "stems",
+      "memory_bank_stem": "edexcel_interp_verdict_16",
+      "marking_mode": "level_of_response",
+      "ceiling_note": "Level 4 requires evaluating BOTH interpretations with precise own knowledge AND indicating HOW each author conveys their view (tone, language, emphasis, or selection of details). Do NOT critique Sources B & C provenance.",
+      "columns": [
+        "Level",
+        "Marks",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "Level 1",
+          "marks": "1–4",
+          "descriptor": "Simple agreement or disagreement with little supporting detail or surface paraphrase only."
+        },
+        {
+          "label": "Level 2",
+          "marks": "5–8",
+          "descriptor": "Evaluates mainly one interpretation or uses limited contextual knowledge to support assertions."
+        },
+        {
+          "label": "Level 3",
+          "marks": "9–12",
+          "descriptor": "Evaluates BOTH interpretations using accurate contextual knowledge and reaches a reasoned judgement, though comment on how views are conveyed may be thin or missing."
+        },
+        {
+          "label": "Level 4",
+          "marks": "13–16",
+          "descriptor": "Sustained, criteria-led judgement weighing BOTH interpretations with rich own knowledge and explicit explanation of HOW each historian conveys their view (tone, language, or emphasis)."
+        }
+      ]
+    },
+    "aqa_8145.p1a_q1_interp_diff_4m": {
+      "id": "aqa_8145.p1a_q1_interp_diff_4m",
+      "board": "aqa_8145",
+      "paper_type": "1A",
+      "title": "How Interpretations Differ (Content)",
+      "marks": 4,
+      "spag_marks": 0,
+      "ao_summary": "AO4a/b: 4 marks (0 SPaG)",
+      "memory_bank_group": "aqa_stems",
+      "memory_bank_stem": "aqa_interp_diff_4",
+      "marking_mode": "level_of_response",
+      "ceiling_note": "Zero marks for provenance commentary on 1A Q1 — focus strictly on HOW the content of Interpretations A and B differs.",
+      "columns": [
+        "Level",
+        "Marks",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "Level 1",
+          "marks": "1–2",
+          "descriptor": "Basic analysis describing surface differences or summarising each interpretation separately without explicit contrast."
+        },
+        {
+          "label": "Level 2",
+          "marks": "3–4",
+          "descriptor": "Developed analysis contrasting the underlying clash of views directly using short supporting quotes or details from both interpretations."
+        }
+      ]
+    },
+    "aqa_8145.p1a_q2_interp_why_4m": {
+      "id": "aqa_8145.p1a_q2_interp_why_4m",
+      "board": "aqa_8145",
+      "paper_type": "1A",
+      "title": "Why Interpretations Differ (Provenance)",
+      "marks": 4,
+      "spag_marks": 0,
+      "ao_summary": "AO4a/c: 4 marks (0 SPaG)",
+      "memory_bank_group": "aqa_stems",
+      "memory_bank_stem": "aqa_interp_why_4",
+      "marking_mode": "level_of_response",
+      "ceiling_note": "Focus 100% on author background, time, place, purpose, and audience — do NOT repeat content differences from Q1.",
+      "columns": [
+        "Level",
+        "Marks",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "Level 1",
+          "marks": "1–2",
+          "descriptor": "Simple comment on who wrote the interpretations or generic remarks about bias without linking provenance to viewpoint."
+        },
+        {
+          "label": "Level 2",
+          "marks": "3–4",
+          "descriptor": "Developed explanation connecting each author's specific role, date, purpose, or audience directly to why their views differ."
+        }
+      ]
+    },
+    "aqa_8145.p1a_q3_convincing_8m": {
+      "id": "aqa_8145.p1a_q3_convincing_8m",
+      "board": "aqa_8145",
+      "paper_type": "1A",
+      "title": "Which Interpretation Is More Convincing",
+      "marks": 8,
+      "spag_marks": 0,
+      "ao_summary": "AO4a/d: 8 marks (0 SPaG)",
+      "memory_bank_group": "aqa_stems",
+      "memory_bank_stem": "aqa_interp_convincing_8",
+      "marking_mode": "level_of_response",
+      "ceiling_note": "Provenance is NOT credited on 1A Q3 — test claims strictly with contextual knowledge. Evaluating only one interpretation caps at Level 2 (4/8).",
+      "columns": [
+        "Level",
+        "Marks",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "Level 1",
+          "marks": "1–2",
+          "descriptor": "Basic assertion of convincingness with minimal relevant contextual detail."
+        },
+        {
+          "label": "Level 2",
+          "marks": "3–4",
+          "descriptor": "Simple evaluation using accurate contextual knowledge to test mainly one interpretation (capped at 4/8)."
+        },
+        {
+          "label": "Level 3",
+          "marks": "5–6",
+          "descriptor": "Developed contextual evaluation of BOTH interpretations with a supported overall judgement."
+        },
+        {
+          "label": "Level 4",
+          "marks": "7–8",
+          "descriptor": "Complex contextual evaluation testing BOTH interpretations against precise knowledge and weighing their relationship for a sustained verdict."
+        }
+      ]
+    },
+    "aqa_8145.p1a_q4_describe_4m": {
+      "id": "aqa_8145.p1a_q4_describe_4m",
+      "board": "aqa_8145",
+      "paper_type": "1A",
+      "title": "Describe Two Problems / Features",
+      "marks": 4,
+      "spag_marks": 0,
+      "ao_summary": "AO1a/b: 4 marks (Levels of Response • 0 SPaG)",
+      "memory_bank_group": "aqa_stems",
+      "memory_bank_stem": "aqa_describe_4",
+      "marking_mode": "level_of_response",
+      "ceiling_note": "AQA 1A Q4 is marked by Levels of Response (NOT point-marked). Discussing only one problem or feature caps responses at Level 1 (max 2/4).",
+      "columns": [
+        "Level",
+        "Marks",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "Level 1",
+          "marks": "1–2",
+          "descriptor": "Basic knowledge demonstrating understanding of one problem or feature with simple supporting detail (hard cap at 2/4 for one item)."
+        },
+        {
+          "label": "Level 2",
+          "marks": "3–4",
+          "descriptor": "Developed knowledge identifying and describing TWO distinct problems or features with accurate, specific historical detail."
+        }
+      ]
+    },
+    "aqa_8145.p1a_q5_in_what_ways_8m": {
+      "id": "aqa_8145.p1a_q5_in_what_ways_8m",
+      "board": "aqa_8145",
+      "paper_type": "1A",
+      "title": "In What Ways Were Lives Affected",
+      "marks": 8,
+      "spag_marks": 0,
+      "ao_summary": "AO1: 4 marks • AO2: 4 marks (0 SPaG)",
+      "memory_bank_group": "aqa_stems",
+      "memory_bank_stem": "aqa_in_what_ways_8",
+      "marking_mode": "level_of_response",
+      "ceiling_note": "Focus on impact and change across the named dates (writing purely about causes scores 0). Covering only one change caps at Level 2 (4/8).",
+      "columns": [
+        "Level",
+        "Marks",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "Level 1",
+          "marks": "1–2",
+          "descriptor": "Basic description of life or events with minimal explanation of impact."
+        },
+        {
+          "label": "Level 2",
+          "marks": "3–4",
+          "descriptor": "Simple explanation describing one clear area of change or impact with relevant detail."
+        },
+        {
+          "label": "Level 3",
+          "marks": "5–6",
+          "descriptor": "Developed explanation analysing two or more distinct ways lives were affected with accurate knowledge."
+        },
+        {
+          "label": "Level 4",
+          "marks": "7–8",
+          "descriptor": "Complex explanation analysing multiple impacts alongside differences across social groups, time periods, or unintended consequences."
+        }
+      ]
+    },
+    "aqa_8145.p1a_q6_two_bullets_12m": {
+      "id": "aqa_8145.p1a_q6_two_bullets_12m",
+      "board": "aqa_8145",
+      "paper_type": "1A",
+      "title": "Which Bullet Was the Greater Reason",
+      "marks": 12,
+      "spag_marks": 0,
+      "ao_summary": "AO1: 6 marks • AO2: 6 marks (0 SPaG)",
+      "memory_bank_group": "aqa_stems",
+      "memory_bank_stem": "aqa_two_bullets_12",
+      "marking_mode": "level_of_response",
+      "ceiling_note": "0 SPaG marks on 1A Q6. Addressing only one printed bullet caps at Level 2. Top level requires analysing how both bullets interacted.",
+      "columns": [
+        "Level",
+        "Marks",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "Level 1",
+          "marks": "1–3",
+          "descriptor": "Basic description of one or both bullets with minimal explanation of why they mattered."
+        },
+        {
+          "label": "Level 2",
+          "marks": "4–6",
+          "descriptor": "Simple explanation covering mainly one bullet or describing both without comparative reasoning."
+        },
+        {
+          "label": "Level 3",
+          "marks": "7–9",
+          "descriptor": "Developed explanation analysing BOTH bullets with accurate detail and a supported judgement."
+        },
+        {
+          "label": "Level 4",
+          "marks": "10–12",
+          "descriptor": "Complex comparative evaluation weighing how both bullets interacted across the period to reach a sustained, yardstick-led judgement."
+        }
+      ]
+    },
+    "aqa_8145.p1b_q1_source_know_4m": {
+      "id": "aqa_8145.p1b_q1_source_know_4m",
+      "board": "aqa_8145",
+      "paper_type": "1B",
+      "title": "How Do You Know (Source A)",
+      "marks": 4,
+      "spag_marks": 0,
+      "ao_summary": "AO3a: 4 marks (0 SPaG)",
+      "memory_bank_group": "aqa_stems",
+      "memory_bank_stem": "aqa_source_know_4",
+      "marking_mode": "level_of_response",
+      "ceiling_note": "Content and/or provenance credited when supported by accurate contextual knowledge. Surface description alone caps at Level 1.",
+      "columns": [
+        "Level",
+        "Marks",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "Level 1",
+          "marks": "1–2",
+          "descriptor": "Simple analysis describing surface detail from Source A without contextual explanation."
+        },
+        {
+          "label": "Level 2",
+          "marks": "3–4",
+          "descriptor": "Developed analysis linking specific content and/or provenance in Source A directly to accurate contextual knowledge."
+        }
+      ]
+    },
+    "aqa_8145.p1b_q2_utility_12m": {
+      "id": "aqa_8145.p1b_q2_utility_12m",
+      "board": "aqa_8145",
+      "paper_type": "1B",
+      "title": "Source Utility (Sources B & C)",
+      "marks": 12,
+      "spag_marks": 0,
+      "ao_summary": "AO3a/b: 12 marks (0 SPaG)",
+      "memory_bank_group": "aqa_stems",
+      "memory_bank_stem": "aqa_utility_12",
+      "marking_mode": "level_of_response",
+      "ceiling_note": "Level 4 requires BOTH content AND specific provenance/motive tied to contextual knowledge across Sources B and C, rewarding evaluation as a pair.",
+      "columns": [
+        "Level",
+        "Marks",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "Level 1",
+          "marks": "1–3",
+          "descriptor": "Basic comments on source content or generic assertions about bias without context."
+        },
+        {
+          "label": "Level 2",
+          "marks": "4–6",
+          "descriptor": "Simple evaluation addressing content or provenance of one or both sources with basic context."
+        },
+        {
+          "label": "Level 3",
+          "marks": "7–9",
+          "descriptor": "Developed evaluation addressing content and provenance of both sources with accurate contextual knowledge."
+        },
+        {
+          "label": "Level 4",
+          "marks": "10–12",
+          "descriptor": "Complex evaluation integrating content, specific provenance/purpose, and context across Sources B and C and weighing their combined utility as a pair."
+        }
+      ]
+    },
+    "aqa_8145.p1b_q3_account_8m": {
+      "id": "aqa_8145.p1b_q3_account_8m",
+      "board": "aqa_8145",
+      "paper_type": "1B",
+      "title": "Write an Account",
+      "marks": 8,
+      "spag_marks": 0,
+      "ao_summary": "AO1: 4 marks • AO2: 4 marks (0 SPaG)",
+      "memory_bank_group": "aqa_stems",
+      "memory_bank_stem": "aqa_account_8",
+      "marking_mode": "level_of_response",
+      "ceiling_note": "Requires cause-and-consequence escalation across at least two stages — avoid flat chronological storytelling.",
+      "columns": [
+        "Level",
+        "Marks",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "Level 1",
+          "marks": "1–2",
+          "descriptor": "Basic recall of isolated events with minimal sequence or causal explanation."
+        },
+        {
+          "label": "Level 2",
+          "marks": "3–4",
+          "descriptor": "Simple narrative sequencing accurate events with limited links explaining how one stage escalated the crisis."
+        },
+        {
+          "label": "Level 3",
+          "marks": "5–6",
+          "descriptor": "Developed analytical account clearly linking causes and consequences across two stages."
+        },
+        {
+          "label": "Level 4",
+          "marks": "7–8",
+          "descriptor": "Complex analytical sequence showing how interconnected events escalated into a wider crisis or turning point."
+        }
+      ]
+    },
+    "aqa_8145.p1b_q4_essay_16m_spag": {
+      "id": "aqa_8145.p1b_q4_essay_16m_spag",
+      "board": "aqa_8145",
+      "paper_type": "1B",
+      "title": "Evaluative Essay (+4 SPaG)",
+      "marks": 16,
+      "spag_marks": 4,
+      "ao_summary": "AO1: 8 marks • AO2: 8 marks • +4 SPaG",
+      "memory_bank_group": "aqa_stems",
+      "memory_bank_stem": "aqa_essay_16_spag",
+      "marking_mode": "level_of_response",
+      "ceiling_note": "Carries +4 SPaG marks. Level 4 requires weighing how causes interacted or triggered one another to reach a sustained judgement.",
+      "columns": [
+        "Level",
+        "Marks",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "Level 1",
+          "marks": "1–4",
+          "descriptor": "Basic statement of agreement or disagreement with limited factual detail."
+        },
+        {
+          "label": "Level 2",
+          "marks": "5–8",
+          "descriptor": "Simple explanation mainly covering the named factor or listing factors without sustained comparison."
+        },
+        {
+          "label": "Level 3",
+          "marks": "9–12",
+          "descriptor": "Developed explanation evaluating the named factor against at least one rival factor with a supported judgement."
+        },
+        {
+          "label": "Level 4",
+          "marks": "13–16",
+          "descriptor": "Complex evaluation weaving links and interactions across multiple factors to reach a sustained, substantiated verdict."
+        }
+      ]
+    },
+    "aqa_8145.p2a_q1_utility_8m": {
+      "id": "aqa_8145.p2a_q1_utility_8m",
+      "board": "aqa_8145",
+      "paper_type": "2A",
+      "title": "Source Utility (Source A)",
+      "marks": 8,
+      "spag_marks": 0,
+      "ao_summary": "AO3a/b: 8 marks (0 SPaG)",
+      "memory_bank_group": "aqa_stems",
+      "memory_bank_stem": "aqa_utility_8",
+      "marking_mode": "level_of_response",
+      "ceiling_note": "Level 4 requires BOTH content AND specific provenance linked to wider contextual knowledge.",
+      "columns": [
+        "Level",
+        "Marks",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "Level 1",
+          "marks": "1–2",
+          "descriptor": "Basic statements describing details from Source A or undeveloped assertions about provenance."
+        },
+        {
+          "label": "Level 2",
+          "marks": "3–4",
+          "descriptor": "Simple evaluation of content or provenance with basic contextual support."
+        },
+        {
+          "label": "Level 3",
+          "marks": "5–6",
+          "descriptor": "Developed evaluation explaining how content and/or provenance makes Source A useful with relevant context."
+        },
+        {
+          "label": "Level 4",
+          "marks": "7–8",
+          "descriptor": "Complex evaluation integrating both content and specific provenance in context for a reasoned judgement on utility."
+        }
+      ]
+    },
+    "aqa_8145.p2a_q2_significance_8m": {
+      "id": "aqa_8145.p2a_q2_significance_8m",
+      "board": "aqa_8145",
+      "paper_type": "2A",
+      "title": "Significance",
+      "marks": 8,
+      "spag_marks": 0,
+      "ao_summary": "AO1: 2 marks • AO2: 6 marks (0 SPaG)",
+      "memory_bank_group": "aqa_stems",
+      "memory_bank_stem": "aqa_significance_8",
+      "marking_mode": "level_of_response",
+      "ceiling_note": "Weighted 75% AO2 — avoid chronological biography; analyse short-term and long-term significance.",
+      "columns": [
+        "Level",
+        "Marks",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "Level 1",
+          "marks": "1–2",
+          "descriptor": "Basic narrative or descriptive recall without explaining significance."
+        },
+        {
+          "label": "Level 2",
+          "marks": "3–4",
+          "descriptor": "Simple explanation identifying one area of impact or short-term significance."
+        },
+        {
+          "label": "Level 3",
+          "marks": "5–6",
+          "descriptor": "Developed explanation analysing two or more aspects of significance directly tied to the prompt."
+        },
+        {
+          "label": "Level 4",
+          "marks": "7–8",
+          "descriptor": "Complex explanation linking short-term impact at the time with broader long-term significance over time."
+        }
+      ]
+    },
+    "aqa_8145.p2a_q3_compare_8m": {
+      "id": "aqa_8145.p2a_q3_compare_8m",
+      "board": "aqa_8145",
+      "paper_type": "2A",
+      "title": "Compare Two Events",
+      "marks": 8,
+      "spag_marks": 0,
+      "ao_summary": "AO1: 4 marks • AO2: 4 marks (0 SPaG)",
+      "memory_bank_group": "aqa_stems",
+      "memory_bank_stem": "aqa_compare_8",
+      "marking_mode": "level_of_response",
+      "ceiling_note": "Only one developed similarity or difference caps responses at Level 2 (max 4/8).",
+      "columns": [
+        "Level",
+        "Marks",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "Level 1",
+          "marks": "1–2",
+          "descriptor": "Basic claim of similarity or difference, or separate descriptions with no comparison."
+        },
+        {
+          "label": "Level 2",
+          "marks": "3–4",
+          "descriptor": "Simple comparison developing one similarity or difference directly (capped at 4/8)."
+        },
+        {
+          "label": "Level 3",
+          "marks": "5–6",
+          "descriptor": "Developed comparison explaining two explicit similarities or differences across both periods."
+        },
+        {
+          "label": "Level 4",
+          "marks": "7–8",
+          "descriptor": "Complex comparison developing two thematic points anchored in the broader context of both eras."
+        }
+      ]
+    },
+    "aqa_8145.p2a_q4_factors_16m_spag": {
+      "id": "aqa_8145.p2a_q4_factors_16m_spag",
+      "board": "aqa_8145",
+      "paper_type": "2A",
+      "title": "Thematic Factors Essay (+4 SPaG)",
+      "marks": 16,
+      "spag_marks": 4,
+      "ao_summary": "AO1: 8 marks • AO2: 8 marks • +4 SPaG",
+      "memory_bank_group": "aqa_stems",
+      "memory_bank_stem": "aqa_factors_16_spag",
+      "marking_mode": "level_of_response",
+      "ceiling_note": "Carries +4 SPaG marks. Full Level 4 requires examples from at least two chronological eras with factor interactions woven throughout.",
+      "columns": [
+        "Level",
+        "Marks",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "Level 1",
+          "marks": "1–4",
+          "descriptor": "Basic description of the named factor with minimal explanation across time."
+        },
+        {
+          "label": "Level 2",
+          "marks": "5–8",
+          "descriptor": "Simple explanation covering the named factor or listing factors descriptively."
+        },
+        {
+          "label": "Level 3",
+          "marks": "9–12",
+          "descriptor": "Developed explanation weighing the named factor against rival factors across time with a reasoned judgement."
+        },
+        {
+          "label": "Level 4",
+          "marks": "13–16",
+          "descriptor": "Complex evaluation weaving links between factors across at least two specification eras to sustain a justified verdict."
+        }
+      ]
+    },
+    "aqa_8145.p2b_q1_interpretation_8m": {
+      "id": "aqa_8145.p2b_q1_interpretation_8m",
+      "board": "aqa_8145",
+      "paper_type": "2B",
+      "title": "How Convincing Is the Interpretation",
+      "marks": 8,
+      "spag_marks": 0,
+      "ao_summary": "AO4a/d: 8 marks (0 SPaG)",
+      "memory_bank_group": "aqa_stems",
+      "memory_bank_stem": "aqa_interpretation_8",
+      "marking_mode": "level_of_response",
+      "ceiling_note": "Zero marks for provenance on 2B Q1. Testing only one claim caps at Level 2 (4/8).",
+      "columns": [
+        "Level",
+        "Marks",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "Level 1",
+          "marks": "1–2",
+          "descriptor": "Basic comment repeating the interpretation with minimal contextual testing."
+        },
+        {
+          "label": "Level 2",
+          "marks": "3–4",
+          "descriptor": "Simple evaluation testing mainly one aspect with accurate contextual detail (capped at 4/8)."
+        },
+        {
+          "label": "Level 3",
+          "marks": "5–6",
+          "descriptor": "Developed evaluation testing multiple claims with accurate knowledge and a clear verdict."
+        },
+        {
+          "label": "Level 4",
+          "marks": "7–8",
+          "descriptor": "Complex evaluation balancing convincing claims against limits or exaggerations using precise knowledge for a sustained verdict."
+        }
+      ]
+    },
+    "aqa_8145.p2b_q2_importance_8m": {
+      "id": "aqa_8145.p2b_q2_importance_8m",
+      "board": "aqa_8145",
+      "paper_type": "2B",
+      "title": "Explain What Was Important",
+      "marks": 8,
+      "spag_marks": 0,
+      "ao_summary": "AO1: 4 marks • AO2: 4 marks (0 SPaG)",
+      "memory_bank_group": "aqa_stems",
+      "memory_bank_stem": "aqa_importance_8",
+      "marking_mode": "level_of_response",
+      "ceiling_note": "Focus on consequences (\"what difference it made\"). Developing only one consequence caps at Level 2 (4/8).",
+      "columns": [
+        "Level",
+        "Marks",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "Level 1",
+          "marks": "1–2",
+          "descriptor": "Basic description of the event or issue without explaining consequences."
+        },
+        {
+          "label": "Level 2",
+          "marks": "3–4",
+          "descriptor": "Simple explanation of one consequence tied to basic supporting detail."
+        },
+        {
+          "label": "Level 3",
+          "marks": "5–6",
+          "descriptor": "Developed explanation analysing two or more concrete consequences."
+        },
+        {
+          "label": "Level 4",
+          "marks": "7–8",
+          "descriptor": "Complex explanation linking multiple consequences directly to the wider context of the reign."
+        }
+      ]
+    },
+    "aqa_8145.p2b_q3_account_8m": {
+      "id": "aqa_8145.p2b_q3_account_8m",
+      "board": "aqa_8145",
+      "paper_type": "2B",
+      "title": "Write an Account (Depth Study)",
+      "marks": 8,
+      "spag_marks": 0,
+      "ao_summary": "AO1: 4 marks • AO2: 4 marks (0 SPaG)",
+      "memory_bank_group": "aqa_stems",
+      "memory_bank_stem": "aqa_account_8",
+      "marking_mode": "level_of_response",
+      "ceiling_note": "Show causal progression across two or more stages — avoid flat narration.",
+      "columns": [
+        "Level",
+        "Marks",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "Level 1",
+          "marks": "1–2",
+          "descriptor": "Basic recall of isolated events with weak sequence."
+        },
+        {
+          "label": "Level 2",
+          "marks": "3–4",
+          "descriptor": "Simple narrative sequencing accurate events with limited causal links."
+        },
+        {
+          "label": "Level 3",
+          "marks": "5–6",
+          "descriptor": "Developed analytical account explaining cause-and-consequence escalation across stages."
+        },
+        {
+          "label": "Level 4",
+          "marks": "7–8",
+          "descriptor": "Complex analytical sequence showing how stages interacted to drive wider change or crisis."
+        }
+      ]
+    },
+    "aqa_8145.p2b_q4_historic_env_16m": {
+      "id": "aqa_8145.p2b_q4_historic_env_16m",
+      "board": "aqa_8145",
+      "paper_type": "2B",
+      "title": "Historic Environment Essay (0 SPaG)",
+      "marks": 16,
+      "spag_marks": 0,
+      "ao_summary": "AO1: 8 marks • AO2: 8 marks • 0 SPaG",
+      "memory_bank_group": "aqa_stems",
+      "memory_bank_stem": "aqa_historic_env_16",
+      "marking_mode": "level_of_response",
+      "ceiling_note": "Zero SPaG marks on 2B Q4. Sparse site-specific knowledge caps at Level 1; weave concrete Historic Environment details throughout.",
+      "columns": [
+        "Level",
+        "Marks",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "Level 1",
+          "marks": "1–4",
+          "descriptor": "Basic response with sparse site-specific knowledge and weak analytical focus."
+        },
+        {
+          "label": "Level 2",
+          "marks": "5–8",
+          "descriptor": "Simple explanation describing relevant site details without sustained comparison of factors."
+        },
+        {
+          "label": "Level 3",
+          "marks": "9–12",
+          "descriptor": "Developed explanation integrating specific site evidence across the named factor and alternatives with a reasoned judgement."
+        },
+        {
+          "label": "Level 4",
+          "marks": "13–16",
+          "descriptor": "Complex evaluation embedding site design, function, location, and context throughout interacting factors to reach a sustained verdict."
+        }
+      ]
+    },
+    "ocr_j198.period_q1_discrete_4m": {
+      "id": "ocr_j198.period_q1_discrete_4m",
+      "board": "ocr_j198",
+      "paper_type": "Period",
+      "title": "Discrete Factual Recall",
+      "marks": 4,
+      "spag_marks": 0,
+      "ao_summary": "AO1: 4 marks (0 SPaG)",
+      "memory_bank_group": "ocr_stems",
+      "memory_bank_stem": "ocr_discrete_4",
+      "marking_mode": "point_marked",
+      "ceiling_note": "1 mark per verified fact. Contradictory guessed additions cancel an otherwise correct mark. Accept recognisable phonetic spellings of ancient names.",
+      "columns": [
+        "Mark",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "0",
+          "marks": "0",
+          "descriptor": "No rewardable factual material or contradicted answer."
+        },
+        {
+          "label": "1–4",
+          "marks": "1–4",
+          "descriptor": "Award 1 mark per accurate historical fact matching each sub-question requirement (up to 4 marks total)."
+        }
+      ]
+    },
+    "ocr_j198.period_q2_outline_6m": {
+      "id": "ocr_j198.period_q2_outline_6m",
+      "board": "ocr_j198",
+      "paper_type": "Period",
+      "title": "Period Outline",
+      "marks": 6,
+      "spag_marks": 0,
+      "ao_summary": "AO1: 6 marks (0 SPaG)",
+      "memory_bank_group": "ocr_stems",
+      "memory_bank_stem": "ocr_outline_6",
+      "marking_mode": "level_of_response",
+      "ceiling_note": "Must be continuous prose — bullet-point lists cap below Level 3. Three developed features earn 6/6.",
+      "columns": [
+        "Level",
+        "Marks",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "Level 1",
+          "marks": "1–2",
+          "descriptor": "Basic, generalised outline with limited accurate detail or list-style recall."
+        },
+        {
+          "label": "Level 2",
+          "marks": "3–4",
+          "descriptor": "Clear outline describing relevant events or features with accurate supporting detail."
+        },
+        {
+          "label": "Level 3",
+          "marks": "5–6",
+          "descriptor": "Detailed continuous-prose outline developing three distinct features anchored in accurate names, events, and BC dates."
+        }
+      ]
+    },
+    "ocr_j198.period_q3_passage_10m": {
+      "id": "ocr_j198.period_q3_passage_10m",
+      "board": "ocr_j198",
+      "paper_type": "Period",
+      "title": "What Can We Learn (Passage A + Knowledge)",
+      "marks": 10,
+      "spag_marks": 0,
+      "ao_summary": "AO1: 5 marks • AO3 Limb 1: 5 marks (0 SPaG)",
+      "memory_bank_group": "ocr_stems",
+      "memory_bank_stem": "ocr_passage_10",
+      "marking_mode": "level_of_response",
+      "ceiling_note": "CRITICAL FIREWALL (per OCR J198 audit): Period Study Q3 asks \"what can we learn\" using Passage A + own knowledge. ZERO reliability/provenance evaluation is credited.",
+      "columns": [
+        "Level",
+        "Marks",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "Level 1",
+          "marks": "1–2",
+          "descriptor": "Simple description copying surface details from Passage A with minimal own knowledge."
+        },
+        {
+          "label": "Level 2",
+          "marks": "3–4",
+          "descriptor": "Identifies basic points from Passage A with limited supporting context or separates source and knowledge."
+        },
+        {
+          "label": "Level 3",
+          "marks": "5–6",
+          "descriptor": "Explains what can be learned using relevant Passage A quotes supported by sound contextual knowledge."
+        },
+        {
+          "label": "Level 4",
+          "marks": "7–8",
+          "descriptor": "Well-developed integrated response weaving multiple Passage A details with accurate, detailed ancient knowledge."
+        },
+        {
+          "label": "Level 5",
+          "marks": "9–10",
+          "descriptor": "Thorough, fully integrated explanation drawing details from start, middle, and end of Passage A seamlessly expanded with exact AO1 knowledge."
+        }
+      ]
+    },
+    "ocr_j198.period_q4_passage_15m": {
+      "id": "ocr_j198.period_q4_passage_15m",
+      "board": "ocr_j198",
+      "paper_type": "Period",
+      "title": "Second-Order Analysis (Passage A + Knowledge)",
+      "marks": 15,
+      "spag_marks": 0,
+      "ao_summary": "AO1: 5 • AO2: 5 • AO3 Limb 1: 5 (0 SPaG)",
+      "memory_bank_group": "ocr_stems",
+      "memory_bank_stem": "ocr_passage_15",
+      "marking_mode": "level_of_response",
+      "ceiling_note": "CRITICAL FIREWALL: Period Study Q4 assesses second-order concepts (change/continuity, causation, similarity/difference) — NOT source reliability/accuracy.",
+      "columns": [
+        "Level",
+        "Marks",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "Level 1",
+          "marks": "1–3",
+          "descriptor": "Simple assertions with minimal use of Passage A or contextual knowledge."
+        },
+        {
+          "label": "Level 2",
+          "marks": "4–6",
+          "descriptor": "Basic narrative or surface source references with implicit second-order explanation."
+        },
+        {
+          "label": "Level 3",
+          "marks": "7–9",
+          "descriptor": "Sound explanation using Passage A details and accurate knowledge to address the second-order concept."
+        },
+        {
+          "label": "Level 4",
+          "marks": "10–12",
+          "descriptor": "Strong thematic analysis integrating start/middle/end Passage A evidence with precise AO1 and explicit AO2 judgements."
+        },
+        {
+          "label": "Level 5",
+          "marks": "13–15",
+          "descriptor": "Sustained, balanced thematic evaluation seamlessly combining Passage A details, rich AO1 knowledge, and sharp second-order AO2 judgement."
+        }
+      ]
+    },
+    "ocr_j198.period_q5_essay_20m_spag": {
+      "id": "ocr_j198.period_q5_essay_20m_spag",
+      "board": "ocr_j198",
+      "paper_type": "Period",
+      "title": "Period Study Evaluative Essay (+5 SPaG)",
+      "marks": 20,
+      "spag_marks": 5,
+      "ao_summary": "AO1: 10 marks • AO2: 10 marks • +5 SPaG",
+      "memory_bank_group": "ocr_stems",
+      "memory_bank_stem": "ocr_period_essay_20",
+      "marking_mode": "level_of_response",
+      "ceiling_note": "ONLY OCR J198 question carrying +5 SPaG marks. Compare deeply across rulers/eras rather than writing chronological narrative.",
+      "columns": [
+        "Level",
+        "Marks",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "Level 1",
+          "marks": "1–4",
+          "descriptor": "Simple assertions with limited factual knowledge and no real line of argument."
+        },
+        {
+          "label": "Level 2",
+          "marks": "5–8",
+          "descriptor": "Basic descriptive or chronological account with minimal evaluation or comparison."
+        },
+        {
+          "label": "Level 3",
+          "marks": "9–12",
+          "descriptor": "Relevant explanation addressing both sides with accurate detail and an emerging judgement."
+        },
+        {
+          "label": "Level 4",
+          "marks": "13–16",
+          "descriptor": "Developed thematic evaluation comparing kings or eras with strong AO1 evidence and a supported conclusion."
+        },
+        {
+          "label": "Level 5",
+          "marks": "17–20",
+          "descriptor": "Sustained, criteria-led comparative evaluation weighing multiple rulers/eras and themes with precise ancient evidence to reach a thoroughly justified verdict."
+        }
+      ]
+    },
+    "ocr_j198.depth_discrete_5m": {
+      "id": "ocr_j198.depth_discrete_5m",
+      "board": "ocr_j198",
+      "paper_type": "Depth",
+      "title": "Depth Study Discrete Recall",
+      "marks": 5,
+      "spag_marks": 0,
+      "ao_summary": "AO1: 5 marks (0 SPaG)",
+      "memory_bank_group": "ocr_stems",
+      "memory_bank_stem": "ocr_discrete_5",
+      "marking_mode": "point_marked",
+      "ceiling_note": "1 mark per verified fact across short sub-questions. Avoid guessed wrong additions.",
+      "columns": [
+        "Mark",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "0",
+          "marks": "0",
+          "descriptor": "No rewardable factual material or contradicted answer."
+        },
+        {
+          "label": "1–5",
+          "marks": "1–5",
+          "descriptor": "Award 1 mark per accurate historical fact matching each sub-question requirement (up to 5 marks total)."
+        }
+      ]
+    },
+    "ocr_j198.depth_source_learn_5m": {
+      "id": "ocr_j198.depth_source_learn_5m",
+      "board": "ocr_j198",
+      "paper_type": "Depth",
+      "title": "What Can We Learn From the Source",
+      "marks": 5,
+      "spag_marks": 0,
+      "ao_summary": "AO3 Limb 1: 5 marks (0 SPaG)",
+      "memory_bank_group": "ocr_stems",
+      "memory_bank_stem": "ocr_source_learn_5",
+      "marking_mode": "level_of_response",
+      "ceiling_note": "Pure AO3 Limb 1 from the stimulus only — do NOT evaluate reliability or accuracy here.",
+      "columns": [
+        "Level",
+        "Marks",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "Level 1",
+          "marks": "1–2",
+          "descriptor": "Literal description or paraphrase with minimal historical inference."
+        },
+        {
+          "label": "Level 2",
+          "marks": "3–4",
+          "descriptor": "Makes valid inferences supported by specific details from the source."
+        },
+        {
+          "label": "Level 3",
+          "marks": "5",
+          "descriptor": "Clear, developed inference chains drawn from multiple parts of the written or visual source."
+        }
+      ]
+    },
+    "ocr_j198.depth_source_accuracy_5m": {
+      "id": "ocr_j198.depth_source_accuracy_5m",
+      "board": "ocr_j198",
+      "paper_type": "Depth",
+      "title": "How Accurate Is the Source / Passage",
+      "marks": 5,
+      "spag_marks": 0,
+      "ao_summary": "AO3 Limb 2: 5 marks (0 SPaG)",
+      "memory_bank_group": "ocr_stems",
+      "memory_bank_stem": "ocr_source_accuracy_5",
+      "marking_mode": "level_of_response",
+      "ceiling_note": "Weigh medium, genre, date, and purpose against prescribed ancient sources — avoid generic bias clichés.",
+      "columns": [
+        "Level",
+        "Marks",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "Level 1",
+          "marks": "1–2",
+          "descriptor": "Simple assertion about reliability/bias without contextual cross-checking."
+        },
+        {
+          "label": "Level 2",
+          "marks": "3–4",
+          "descriptor": "Explains strengths or limitations using specific source context or prescribed evidence."
+        },
+        {
+          "label": "Level 3",
+          "marks": "5",
+          "descriptor": "Balanced evaluation weighing both strengths and limitations via medium/purpose and prescribed cross-references to reach a clear verdict."
+        }
+      ]
+    },
+    "ocr_j198.depth_explain_10m": {
+      "id": "ocr_j198.depth_explain_10m",
+      "board": "ocr_j198",
+      "paper_type": "Depth",
+      "title": "Depth Study Explanation",
+      "marks": 10,
+      "spag_marks": 0,
+      "ao_summary": "AO1: 5 marks • AO2: 5 marks (0 SPaG)",
+      "memory_bank_group": "ocr_stems",
+      "memory_bank_stem": "ocr_depth_explain_10",
+      "marking_mode": "level_of_response",
+      "ceiling_note": "Zero marks for source reliability on Q9/14/19 — focus strictly on AO1 knowledge and AO2 explanation.",
+      "columns": [
+        "Level",
+        "Marks",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "Level 1",
+          "marks": "1–2",
+          "descriptor": "Simple statements with limited accurate knowledge."
+        },
+        {
+          "label": "Level 2",
+          "marks": "3–4",
+          "descriptor": "Describes relevant details with implicit explanation."
+        },
+        {
+          "label": "Level 3",
+          "marks": "5–6",
+          "descriptor": "Explains one or two relevant areas clearly with sound supporting detail."
+        },
+        {
+          "label": "Level 4",
+          "marks": "7–8",
+          "descriptor": "Developed analytical explanation across two or three well-evidenced areas."
+        },
+        {
+          "label": "Level 5",
+          "marks": "9–10",
+          "descriptor": "Thorough, direct explanation across three distinct areas anchored in precise ancient detail."
+        }
+      ]
+    },
+    "ocr_j198.depth_essay_20m": {
+      "id": "ocr_j198.depth_essay_20m",
+      "board": "ocr_j198",
+      "paper_type": "Depth",
+      "title": "Depth Study Evaluative Essay (0 SPaG)",
+      "marks": 20,
+      "spag_marks": 0,
+      "ao_summary": "AO1: 5 • AO2: 5 • AO3: 10 (0 SPaG)",
+      "memory_bank_group": "ocr_stems",
+      "memory_bank_stem": "ocr_depth_essay_20",
+      "marking_mode": "level_of_response",
+      "ceiling_note": "Zero SPaG marks on Depth Study Q10/15/20*. Half of all marks (10/20) are AO3 — omitting contextual comparison of prescribed ancient sources caps scripts in Level 2/3.",
+      "columns": [
+        "Level",
+        "Marks",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "Level 1",
+          "marks": "1–4",
+          "descriptor": "Simple assertions with minimal ancient knowledge or source reference."
+        },
+        {
+          "label": "Level 2",
+          "marks": "5–8",
+          "descriptor": "Descriptive narrative with limited AO2 evaluation or uncontextualised source mentions."
+        },
+        {
+          "label": "Level 3",
+          "marks": "9–12",
+          "descriptor": "Explains arguments with accurate knowledge and some source evaluation, though integration or balance is uneven."
+        },
+        {
+          "label": "Level 4",
+          "marks": "13–16",
+          "descriptor": "Strong balanced analysis integrating prescribed ancient source comparisons with precise AO1 and AO2 reasoning."
+        },
+        {
+          "label": "Level 5",
+          "marks": "17–20",
+          "descriptor": "Sustained thematic evaluation weaving AO1, AO2, and critical comparison of two or more prescribed ancient sources from memory throughout to reach a justified verdict."
+        }
+      ]
+    },
+    "cie_0470.p1a_describe_4m": {
+      "id": "cie_0470.p1a_describe_4m",
+      "board": "cie_0470",
+      "paper_type": "P1",
+      "title": "Part (a) Recall & Describe",
+      "marks": 4,
+      "spag_marks": 0,
+      "ao_summary": "AO1: 4 marks (0 SPaG)",
+      "memory_bank_group": "cie_stems",
+      "memory_bank_stem": "cie_p1_describe_4",
+      "marking_mode": "point_marked",
+      "ceiling_note": "Zero SPaG marks on Cambridge IGCSE History. 1 mark per valid factual point (max 4).",
+      "columns": [
+        "Mark",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "0",
+          "marks": "0",
+          "descriptor": "No rewardable material."
+        },
+        {
+          "label": "1–4",
+          "marks": "1–4",
+          "descriptor": "1 mark for each relevant factual point; award 1 extra mark for clearly developed supporting detail (max 4)."
+        }
+      ]
+    },
+    "cie_0470.p1b_explain_6m": {
+      "id": "cie_0470.p1b_explain_6m",
+      "board": "cie_0470",
+      "paper_type": "P1",
+      "title": "Part (b) Explain Why",
+      "marks": 6,
+      "spag_marks": 0,
+      "ao_summary": "AO1 + AO2: 6 marks (0 SPaG)",
+      "memory_bank_group": "cie_stems",
+      "memory_bank_stem": "cie_p1_explain_6",
+      "marking_mode": "level_of_response",
+      "ceiling_note": "Pure narrative caps at Level 2 (3/6). Explain two distinct causes with explicit links to the outcome.",
+      "columns": [
+        "Level",
+        "Marks",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "Level 1",
+          "marks": "1",
+          "descriptor": "General valid comment with minimal supporting detail."
+        },
+        {
+          "label": "Level 2",
+          "marks": "2–3",
+          "descriptor": "Identifies reasons or narrates events without explaining why they led to the outcome."
+        },
+        {
+          "label": "Level 3",
+          "marks": "4–5",
+          "descriptor": "Explains one reason well or two reasons briefly with accurate knowledge."
+        },
+        {
+          "label": "Level 4",
+          "marks": "6",
+          "descriptor": "Explains TWO distinct reasons thoroughly with precise detail and explicit causal links."
+        }
+      ]
+    },
+    "cie_0470.p1c_agree_10m": {
+      "id": "cie_0470.p1c_agree_10m",
+      "board": "cie_0470",
+      "paper_type": "P1",
+      "title": "Part (c) How Far Do You Agree?",
+      "marks": 10,
+      "spag_marks": 0,
+      "ao_summary": "AO1 + AO2: 10 marks (0 SPaG)",
+      "memory_bank_group": "cie_stems",
+      "memory_bank_stem": "cie_p1_agree_10",
+      "marking_mode": "level_of_response",
+      "ceiling_note": "One-sided answers cap at Level 3 (max 6/10). Level 5 requires a substantiated judgement weighing both sides.",
+      "columns": [
+        "Level",
+        "Marks",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "Level 1",
+          "marks": "1",
+          "descriptor": "General unsupported assertion."
+        },
+        {
+          "label": "Level 2",
+          "marks": "2–3",
+          "descriptor": "Identifies arguments or describes events without explanation."
+        },
+        {
+          "label": "Level 3",
+          "marks": "4–6",
+          "descriptor": "Explains ONE side well with supporting evidence (hard cap at 6/10)."
+        },
+        {
+          "label": "Level 4",
+          "marks": "7–9",
+          "descriptor": "Explains BOTH sides of the argument with specific historical evidence."
+        },
+        {
+          "label": "Level 5",
+          "marks": "10",
+          "descriptor": "Explains both sides and reaches a substantiated judgement evaluating \"how far\"."
+        }
+      ]
+    },
+    "cie_0470.p2_source_7m": {
+      "id": "cie_0470.p2_source_7m",
+      "board": "cie_0470",
+      "paper_type": "P2",
+      "title": "Document Source Question",
+      "marks": 8,
+      "spag_marks": 0,
+      "ao_summary": "AO3: 7–8 marks (0 SPaG)",
+      "memory_bank_group": "cie_stems",
+      "memory_bank_stem": "cie_p2_source_7",
+      "marking_mode": "level_of_response",
+      "ceiling_note": "Anchor deductions in short source quotes paired with provenance/purpose and historical context.",
+      "columns": [
+        "Level",
+        "Marks",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "Level 1",
+          "marks": "1–2",
+          "descriptor": "Surface paraphrase or copying from the source."
+        },
+        {
+          "label": "Level 2",
+          "marks": "3–4",
+          "descriptor": "Valid inference or comparison supported by source detail."
+        },
+        {
+          "label": "Level 3",
+          "marks": "5–6",
+          "descriptor": "Explains message, purpose, or comparison integrating contextual knowledge."
+        },
+        {
+          "label": "Level 4",
+          "marks": "7–8",
+          "descriptor": "Developed evaluation combining specific source evidence, provenance/purpose, and precise historical context."
+        }
+      ]
+    },
+    "cie_0470.p2_hypothesis_9m": {
+      "id": "cie_0470.p2_hypothesis_9m",
+      "board": "cie_0470",
+      "paper_type": "P2",
+      "title": "Synoptic Hypothesis Evaluation",
+      "marks": 12,
+      "spag_marks": 0,
+      "ao_summary": "AO3: 9–12 marks (0 SPaG)",
+      "memory_bank_group": "cie_stems",
+      "memory_bank_stem": "cie_p2_hypothesis_9",
+      "marking_mode": "level_of_response",
+      "ceiling_note": "Sort ALL provided sources into supporting vs challenging evidence with quotes and reliability checks.",
+      "columns": [
+        "Level",
+        "Marks",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "Level 1",
+          "marks": "1–2",
+          "descriptor": "Unsupported assertion or paraphrase of a single source."
+        },
+        {
+          "label": "Level 2",
+          "marks": "3–5",
+          "descriptor": "Addresses only one side of the hypothesis using selected sources."
+        },
+        {
+          "label": "Level 3",
+          "marks": "6–8",
+          "descriptor": "Uses sources both FOR and AGAINST the hypothesis with explicit quotes."
+        },
+        {
+          "label": "Level 4",
+          "marks": "9–10",
+          "descriptor": "Uses all provided sources on both sides, weighing source context or reliability."
+        },
+        {
+          "label": "Level 5",
+          "marks": "11–12",
+          "descriptor": "Comprehensive synoptic evaluation testing ALL sources with critical provenance checks and a reasoned verdict."
+        }
+      ]
+    },
+    "cie_0470.p4a_account_15m": {
+      "id": "cie_0470.p4a_account_15m",
+      "board": "cie_0470",
+      "paper_type": "P4",
+      "title": "Paper 4 Part (a) Account",
+      "marks": 15,
+      "spag_marks": 0,
+      "ao_summary": "AO1: 15 marks (0 SPaG)",
+      "memory_bank_group": "cie_stems",
+      "memory_bank_stem": "cie_p4_account_15",
+      "marking_mode": "level_of_response",
+      "ceiling_note": "Logically sequenced factual narrative targeting the exact prompt focus.",
+      "columns": [
+        "Level",
+        "Marks",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "Level 1",
+          "marks": "1–3",
+          "descriptor": "Fragmented or general statements with weak historical accuracy."
+        },
+        {
+          "label": "Level 2",
+          "marks": "4–7",
+          "descriptor": "Basic narrative with limited precision or missing key stages."
+        },
+        {
+          "label": "Level 3",
+          "marks": "8–11",
+          "descriptor": "Sound, sequenced account covering main events with relevant accurate detail."
+        },
+        {
+          "label": "Level 4",
+          "marks": "12–15",
+          "descriptor": "Rich, tightly focused, logically sequenced account demonstrating secure depth and factual precision."
+        }
+      ]
+    },
+    "cie_0470.p4b_discuss_25m": {
+      "id": "cie_0470.p4b_discuss_25m",
+      "board": "cie_0470",
+      "paper_type": "P4",
+      "title": "Paper 4 Part (b) Discuss",
+      "marks": 25,
+      "spag_marks": 0,
+      "ao_summary": "AO2: 25 marks (0 SPaG)",
+      "memory_bank_group": "cie_stems",
+      "memory_bank_stem": "cie_p4_discuss_25",
+      "marking_mode": "level_of_response",
+      "ceiling_note": "Single-facet responses are capped at Level 3 (max 15/25). Explore multiple facets with a sustained judgement.",
+      "columns": [
+        "Level",
+        "Marks",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "Level 1",
+          "marks": "1–5",
+          "descriptor": "Unsupported assertions or vague descriptive points."
+        },
+        {
+          "label": "Level 2",
+          "marks": "6–10",
+          "descriptor": "Descriptive coverage with minimal analysis or evaluation."
+        },
+        {
+          "label": "Level 3",
+          "marks": "11–15",
+          "descriptor": "Explains one facet clearly, or touches multiple facets unevenly (cap 15/25 for single facet)."
+        },
+        {
+          "label": "Level 4",
+          "marks": "16–20",
+          "descriptor": "Analyses multiple facets with precise evidence and clear comparative reasoning."
+        },
+        {
+          "label": "Level 5",
+          "marks": "21–25",
+          "descriptor": "Sustained, balanced multi-facet evaluation with incisive evidence and a rigorously justified verdict."
+        }
+      ]
+    },
+    "edexcel_4hi1.p1a_impression_6m": {
+      "id": "edexcel_4hi1.p1a_impression_6m",
+      "board": "edexcel_4hi1",
+      "paper_type": "P1",
+      "title": "Part (a) Extract Impression",
+      "marks": 6,
+      "spag_marks": 0,
+      "ao_summary": "AO4/AO3: 6 marks (0 SPaG)",
+      "memory_bank_group": "igcse_edexcel_stems",
+      "memory_bank_stem": "igcse_edexcel_impression_6",
+      "marking_mode": "level_of_response",
+      "ceiling_note": "Zero SPaG marks on 4HI1. Use only the provided extract — zero credit for own knowledge.",
+      "columns": [
+        "Level",
+        "Marks",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "Level 1",
+          "marks": "1–2",
+          "descriptor": "Simple or generalised statements mainly paraphrasing the extract."
+        },
+        {
+          "label": "Level 2",
+          "marks": "3–4",
+          "descriptor": "Explains an impression backed by quotes with some comment on tone or language."
+        },
+        {
+          "label": "Level 3",
+          "marks": "5",
+          "descriptor": "Analyses how tone, language choices, and content selection convey an overall impression."
+        },
+        {
+          "label": "Level 4",
+          "marks": "6",
+          "descriptor": "Sustained analysis integrating tone, specific wording, and selection/omissions for a sharply justified impression."
+        }
+      ]
+    },
+    "edexcel_4hi1.p1b_effects_8m": {
+      "id": "edexcel_4hi1.p1b_effects_8m",
+      "board": "edexcel_4hi1",
+      "paper_type": "P1",
+      "title": "Part (b) Explain Two Effects",
+      "marks": 8,
+      "spag_marks": 0,
+      "ao_summary": "AO1: 4 marks • AO2: 4 marks (0 SPaG)",
+      "memory_bank_group": "igcse_edexcel_stems",
+      "memory_bank_stem": "igcse_edexcel_effects_8",
+      "marking_mode": "level_of_response",
+      "ceiling_note": "Explaining only one effect caps responses at Level 2 (max 4/8).",
+      "columns": [
+        "Level",
+        "Marks",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "Level 1",
+          "marks": "1–2",
+          "descriptor": "Simple comments about effects with limited historical detail."
+        },
+        {
+          "label": "Level 2",
+          "marks": "3–4",
+          "descriptor": "Describes effects or explains only ONE effect clearly (capped at 4/8)."
+        },
+        {
+          "label": "Level 3",
+          "marks": "5–6",
+          "descriptor": "Explains TWO distinct effects with clear causal links and accurate context."
+        },
+        {
+          "label": "Level 4",
+          "marks": "7–8",
+          "descriptor": "Developed explanation of TWO distinct effects supported by precise evidence."
+        }
+      ]
+    },
+    "edexcel_4hi1.p1c_essay_16m": {
+      "id": "edexcel_4hi1.p1c_essay_16m",
+      "board": "edexcel_4hi1",
+      "paper_type": "P1",
+      "title": "Part (c) Evaluation Essay (EITHER/OR)",
+      "marks": 16,
+      "spag_marks": 0,
+      "ao_summary": "AO1: 6 marks • AO2: 10 marks (0 SPaG)",
+      "memory_bank_group": "igcse_edexcel_stems",
+      "memory_bank_stem": "igcse_edexcel_essay_16",
+      "marking_mode": "level_of_response",
+      "ceiling_note": "Zero SPaG marks on 4HI1. Answer EITHER (c)(i) OR (c)(ii). Three aspects required for top Level 4.",
+      "columns": [
+        "Level",
+        "Marks",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "Level 1",
+          "marks": "1–4",
+          "descriptor": "Simple or generalised statements with limited accurate knowledge."
+        },
+        {
+          "label": "Level 2",
+          "marks": "5–8",
+          "descriptor": "Describes events or offers basic explanations with limited balance."
+        },
+        {
+          "label": "Level 3",
+          "marks": "9–12",
+          "descriptor": "Explains arguments across two or more aspects with an emerging judgement."
+        },
+        {
+          "label": "Level 4",
+          "marks": "13–16",
+          "descriptor": "Sustained balanced evaluation across at least three distinct aspects with clear criteria and justified verdict."
+        }
+      ]
+    },
+    "edexcel_4hi1.p2a_features_6m": {
+      "id": "edexcel_4hi1.p2a_features_6m",
+      "board": "edexcel_4hi1",
+      "paper_type": "P2A",
+      "title": "Part (a) Describe Two Features",
+      "marks": 6,
+      "spag_marks": 0,
+      "ao_summary": "AO1: 6 marks (0 SPaG)",
+      "memory_bank_group": "igcse_edexcel_stems",
+      "memory_bank_stem": "igcse_edexcel_features_6",
+      "marking_mode": "level_of_response",
+      "ceiling_note": "Describing only one feature caps responses at 3/6.",
+      "columns": [
+        "Level",
+        "Marks",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "Level 1",
+          "marks": "1–2",
+          "descriptor": "Simple general statements about the topic."
+        },
+        {
+          "label": "Level 2",
+          "marks": "3–4",
+          "descriptor": "Describes two features with limited detail, or develops only one feature (cap 3/6)."
+        },
+        {
+          "label": "Level 3",
+          "marks": "5–6",
+          "descriptor": "Clearly explains TWO distinct features backed by accurate contextual knowledge."
+        }
+      ]
+    },
+    "edexcel_4hi1.p2a_crossref_8m": {
+      "id": "edexcel_4hi1.p2a_crossref_8m",
+      "board": "edexcel_4hi1",
+      "paper_type": "P2A",
+      "title": "Part (b) Cross-Reference Sources",
+      "marks": 8,
+      "spag_marks": 0,
+      "ao_summary": "AO3: 8 marks (0 SPaG)",
+      "memory_bank_group": "igcse_edexcel_stems",
+      "memory_bank_stem": "igcse_edexcel_crossref_8",
+      "marking_mode": "level_of_response",
+      "ceiling_note": "Must explicitly identify BOTH agreement and difference to access 5+ marks.",
+      "columns": [
+        "Level",
+        "Marks",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "Level 1",
+          "marks": "1–2",
+          "descriptor": "Summarises sources separately without cross-referencing."
+        },
+        {
+          "label": "Level 2",
+          "marks": "3–4",
+          "descriptor": "Compares sources on surface agreement or difference only."
+        },
+        {
+          "label": "Level 3",
+          "marks": "5–6",
+          "descriptor": "Cross-references both agreement AND difference with supporting details."
+        },
+        {
+          "label": "Level 4",
+          "marks": "7–8",
+          "descriptor": "Evaluates extent of support using explicit agreement, difference, and source precision."
+        }
+      ]
+    },
+    "edexcel_4hi1.p2a_interp_16m": {
+      "id": "edexcel_4hi1.p2a_interp_16m",
+      "board": "edexcel_4hi1",
+      "paper_type": "P2A",
+      "title": "Part (c) Evaluate Interpretation",
+      "marks": 16,
+      "spag_marks": 0,
+      "ao_summary": "AO3: 10 marks • AO4: 6 marks (0 SPaG)",
+      "memory_bank_group": "igcse_edexcel_stems",
+      "memory_bank_stem": "igcse_edexcel_interp_16",
+      "marking_mode": "level_of_response",
+      "ceiling_note": "Integrate sources, extract, and contextual knowledge directly.",
+      "columns": [
+        "Level",
+        "Marks",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "Level 1",
+          "marks": "1–4",
+          "descriptor": "Paraphrases extract with limited context."
+        },
+        {
+          "label": "Level 2",
+          "marks": "5–8",
+          "descriptor": "Uses sources or context unevenly with simple judgement."
+        },
+        {
+          "label": "Level 3",
+          "marks": "9–12",
+          "descriptor": "Evaluates interpretation using sources and contextual knowledge clearly."
+        },
+        {
+          "label": "Level 4",
+          "marks": "13–16",
+          "descriptor": "Sustained evaluation integrating provided sources and precise context for a justified verdict."
+        }
+      ]
+    },
+    "edexcel_4hi1.p2b_compare_6m": {
+      "id": "edexcel_4hi1.p2b_compare_6m",
+      "board": "edexcel_4hi1",
+      "paper_type": "P2B",
+      "title": "Part (a) Explain Two Similarities/Differences",
+      "marks": 6,
+      "spag_marks": 0,
+      "ao_summary": "AO1: 2 marks • AO2: 4 marks (0 SPaG)",
+      "memory_bank_group": "igcse_edexcel_stems",
+      "memory_bank_stem": "igcse_edexcel_compare_6",
+      "marking_mode": "level_of_response",
+      "ceiling_note": "One comparison alone caps at 3/6. Every comparison must cite both named eras.",
+      "columns": [
+        "Level",
+        "Marks",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "Level 1",
+          "marks": "1–2",
+          "descriptor": "Simple general claim without comparative detail."
+        },
+        {
+          "label": "Level 2",
+          "marks": "3–4",
+          "descriptor": "One developed comparison, or weak detail on the second named era (cap 3/6 for one)."
+        },
+        {
+          "label": "Level 3",
+          "marks": "5–6",
+          "descriptor": "TWO explicit comparisons backed by accurate facts from BOTH named periods."
+        }
+      ]
+    },
+    "edexcel_4hi1.p2b_causes_8m": {
+      "id": "edexcel_4hi1.p2b_causes_8m",
+      "board": "edexcel_4hi1",
+      "paper_type": "P2B",
+      "title": "Part (b) Explain Two Causes",
+      "marks": 8,
+      "spag_marks": 0,
+      "ao_summary": "AO1: 4 marks • AO2: 4 marks (0 SPaG)",
+      "memory_bank_group": "igcse_edexcel_stems",
+      "memory_bank_stem": "igcse_edexcel_causes_8",
+      "marking_mode": "level_of_response",
+      "ceiling_note": "One cause alone is capped at Level 2 (max 4/8).",
+      "columns": [
+        "Level",
+        "Marks",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "Level 1",
+          "marks": "1–2",
+          "descriptor": "Simple narrative assertion with minimal detail."
+        },
+        {
+          "label": "Level 2",
+          "marks": "3–4",
+          "descriptor": "Describes causes or explains only ONE cause fully (cap 4/8)."
+        },
+        {
+          "label": "Level 3",
+          "marks": "5–6",
+          "descriptor": "Explains TWO distinct causes with clear links to the outcome."
+        },
+        {
+          "label": "Level 4",
+          "marks": "7–8",
+          "descriptor": "Developed analysis explaining how TWO distinct causes drove the outcome with precise knowledge."
+        }
+      ]
+    },
+    "edexcel_4hi1.p2b_essay_16m": {
+      "id": "edexcel_4hi1.p2b_essay_16m",
+      "board": "edexcel_4hi1",
+      "paper_type": "P2B",
+      "title": "Part (c) Thematic Essay",
+      "marks": 16,
+      "spag_marks": 0,
+      "ao_summary": "AO1: 6 marks • AO2: 10 marks (0 SPaG)",
+      "memory_bank_group": "igcse_edexcel_stems",
+      "memory_bank_stem": "igcse_edexcel_essay_16",
+      "marking_mode": "level_of_response",
+      "ceiling_note": "Zero SPaG marks on 4HI1. Three distinct aspects required for top Level 4.",
+      "columns": [
+        "Level",
+        "Marks",
+        "Performance Descriptor"
+      ],
+      "rows": [
+        {
+          "label": "Level 1",
+          "marks": "1–4",
+          "descriptor": "Simple assertions with limited factual support."
+        },
+        {
+          "label": "Level 2",
+          "marks": "5–8",
+          "descriptor": "Describes relevant developments with limited balance."
+        },
+        {
+          "label": "Level 3",
+          "marks": "9–12",
+          "descriptor": "Explains arguments across two or more aspects with an emerging judgement."
+        },
+        {
+          "label": "Level 4",
+          "marks": "13–16",
+          "descriptor": "Sustained evaluation across at least three distinct aspects with clear criteria and a justified verdict."
+        }
+      ]
+    }
+  },
+  "units": {
+    "crime_punishment": {
+      "board": "edexcel_1hi0",
+      "option_code": "1HI0/10",
+      "paper_archetype": "P1",
+      "expected_total_marks": 52,
+      "spag_marks": 4,
+      "time_minutes": 80,
+      "wave": "1b",
+      "mocks": [
+        {
+          "id": "mock_a_2026_predict",
+          "paper_html": "public/units/crime_punishment/mock_a_2026_predict.html",
+          "ms_html": "public/units/crime_punishment/mock_a_2026_predict_mark_scheme.html",
+          "pdf_path": "public/pdfs/mocks/crime_punishment/mock_a_2026_predict_mark_scheme.pdf"
+        },
+        {
+          "id": "mock_b_2026_predict",
+          "paper_html": "public/units/crime_punishment/mock_b_2026_predict.html",
+          "ms_html": "public/units/crime_punishment/mock_b_2026_predict_mark_scheme.html",
+          "pdf_path": "public/pdfs/mocks/crime_punishment/mock_b_2026_predict_mark_scheme.pdf"
+        },
+        {
+          "id": "mock_c_2026_predict",
+          "paper_html": "public/units/crime_punishment/mock_c_2026_predict.html",
+          "ms_html": "public/units/crime_punishment/mock_c_2026_predict_mark_scheme.html",
+          "pdf_path": "public/pdfs/mocks/crime_punishment/mock_c_2026_predict_mark_scheme.pdf"
+        },
+        {
+          "id": "mock_radar_2026_predict",
+          "paper_html": "public/units/crime_punishment/mock_radar_2026_predict.html",
+          "ms_html": "public/units/crime_punishment/mock_radar_2026_predict_mark_scheme.html",
+          "pdf_path": "public/pdfs/mocks/crime_punishment/mock_radar_2026_predict_mark_scheme.pdf"
+        }
+      ]
+    },
+    "edexcel_medicine": {
+      "board": "edexcel_1hi0",
+      "option_code": "1HI0/11",
+      "paper_archetype": "P1",
+      "expected_total_marks": 52,
+      "spag_marks": 4,
+      "time_minutes": 80,
+      "wave": "1b",
+      "mocks": [
+        {
+          "id": "mock_a_2026_predict",
+          "paper_html": "public/units/edexcel_medicine/mock_a_2026_predict.html",
+          "ms_html": "public/units/edexcel_medicine/mock_a_2026_predict_mark_scheme.html",
+          "pdf_path": "public/pdfs/mocks/edexcel_medicine/mock_a_2026_predict_mark_scheme.pdf"
+        },
+        {
+          "id": "mock_b_2026_predict",
+          "paper_html": "public/units/edexcel_medicine/mock_b_2026_predict.html",
+          "ms_html": "public/units/edexcel_medicine/mock_b_2026_predict_mark_scheme.html",
+          "pdf_path": "public/pdfs/mocks/edexcel_medicine/mock_b_2026_predict_mark_scheme.pdf"
+        },
+        {
+          "id": "mock_c_2026_predict",
+          "paper_html": "public/units/edexcel_medicine/mock_c_2026_predict.html",
+          "ms_html": "public/units/edexcel_medicine/mock_c_2026_predict_mark_scheme.html",
+          "pdf_path": "public/pdfs/mocks/edexcel_medicine/mock_c_2026_predict_mark_scheme.pdf"
+        }
+      ]
+    },
+    "warfare_british_society": {
+      "board": "edexcel_1hi0",
+      "option_code": "1HI0/12",
+      "paper_archetype": "P1",
+      "expected_total_marks": 52,
+      "spag_marks": 4,
+      "time_minutes": 80,
+      "wave": "1a",
+      "mocks": [
+        {
+          "id": "warfare_british_society_mock_1",
+          "paper_html": "public/units/warfare_british_society/warfare_british_society_mock_1_paper.html",
+          "ms_html": "public/units/warfare_british_society/warfare_british_society_mock_1_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/warfare_british_society/warfare_british_society_mock_1_markscheme.pdf"
+        },
+        {
+          "id": "warfare_british_society_mock_2",
+          "paper_html": "public/units/warfare_british_society/warfare_british_society_mock_2_paper.html",
+          "ms_html": "public/units/warfare_british_society/warfare_british_society_mock_2_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/warfare_british_society/warfare_british_society_mock_2_markscheme.pdf"
+        },
+        {
+          "id": "warfare_british_society_mock_3",
+          "paper_html": "public/units/warfare_british_society/warfare_british_society_mock_3_paper.html",
+          "ms_html": "public/units/warfare_british_society/warfare_british_society_mock_3_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/warfare_british_society/warfare_british_society_mock_3_markscheme.pdf"
+        }
+      ]
+    },
+    "migrants_britain": {
+      "board": "edexcel_1hi0",
+      "option_code": "1HI0/13",
+      "paper_archetype": "P1",
+      "expected_total_marks": 52,
+      "spag_marks": 4,
+      "time_minutes": 80,
+      "wave": "1a",
+      "mocks": [
+        {
+          "id": "migrants_britain_mock_1",
+          "paper_html": "public/units/migrants_britain/migrants_britain_mock_1_paper.html",
+          "ms_html": "public/units/migrants_britain/migrants_britain_mock_1_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/migrants_britain/migrants_britain_mock_1_markscheme.pdf"
+        },
+        {
+          "id": "migrants_britain_mock_2",
+          "paper_html": "public/units/migrants_britain/migrants_britain_mock_2_paper.html",
+          "ms_html": "public/units/migrants_britain/migrants_britain_mock_2_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/migrants_britain/migrants_britain_mock_2_markscheme.pdf"
+        },
+        {
+          "id": "migrants_britain_mock_3",
+          "paper_html": "public/units/migrants_britain/migrants_britain_mock_3_paper.html",
+          "ms_html": "public/units/migrants_britain/migrants_britain_mock_3_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/migrants_britain/migrants_britain_mock_3_markscheme.pdf"
+        }
+      ]
+    },
+    "spain_new_world": {
+      "board": "edexcel_1hi0",
+      "option_code": "1HI0/P1",
+      "paper_archetype": "P2P",
+      "expected_total_marks": 32,
+      "spag_marks": 0,
+      "time_minutes": 55,
+      "wave": "1a",
+      "mocks": [
+        {
+          "id": "spain_new_world_mock_a",
+          "paper_html": "public/units/spain_new_world/spain_new_world_mock_a.html",
+          "ms_html": "public/units/spain_new_world/spain_new_world_mock_a_mark_scheme.html",
+          "pdf_path": "public/pdfs/mocks/spain_new_world/spain_new_world_mock_a_mark_scheme.pdf"
+        },
+        {
+          "id": "spain_new_world_mock_b",
+          "paper_html": "public/units/spain_new_world/spain_new_world_mock_b.html",
+          "ms_html": "public/units/spain_new_world/spain_new_world_mock_b_mark_scheme.html",
+          "pdf_path": "public/pdfs/mocks/spain_new_world/spain_new_world_mock_b_mark_scheme.pdf"
+        },
+        {
+          "id": "spain_new_world_mock_c",
+          "paper_html": "public/units/spain_new_world/spain_new_world_mock_c.html",
+          "ms_html": "public/units/spain_new_world/spain_new_world_mock_c_mark_scheme.html",
+          "pdf_path": "public/pdfs/mocks/spain_new_world/spain_new_world_mock_c_mark_scheme.pdf"
+        },
+        {
+          "id": "spain_new_world_mock_radar",
+          "paper_html": "public/units/spain_new_world/spain_new_world_mock_radar.html",
+          "ms_html": "public/units/spain_new_world/spain_new_world_mock_radar_mark_scheme.html",
+          "pdf_path": "public/pdfs/mocks/spain_new_world/spain_new_world_mock_radar_mark_scheme.pdf"
+        }
+      ]
+    },
+    "british_america": {
+      "board": "edexcel_1hi0",
+      "option_code": "1HI0/P2",
+      "paper_archetype": "P2P",
+      "expected_total_marks": 32,
+      "spag_marks": 0,
+      "time_minutes": 55,
+      "wave": "1a",
+      "mocks": [
+        {
+          "id": "british_america_mock_a",
+          "paper_html": "public/units/british_america/british_america_mock_a.html",
+          "ms_html": "public/units/british_america/british_america_mock_a_mark_scheme.html",
+          "pdf_path": "public/pdfs/mocks/british_america/british_america_mock_a_mark_scheme.pdf"
+        },
+        {
+          "id": "british_america_mock_b",
+          "paper_html": "public/units/british_america/british_america_mock_b.html",
+          "ms_html": "public/units/british_america/british_america_mock_b_mark_scheme.html",
+          "pdf_path": "public/pdfs/mocks/british_america/british_america_mock_b_mark_scheme.pdf"
+        },
+        {
+          "id": "british_america_mock_c",
+          "paper_html": "public/units/british_america/british_america_mock_c.html",
+          "ms_html": "public/units/british_america/british_america_mock_c_mark_scheme.html",
+          "pdf_path": "public/pdfs/mocks/british_america/british_america_mock_c_mark_scheme.pdf"
+        },
+        {
+          "id": "british_america_mock_d",
+          "paper_html": "public/units/british_america/british_america_mock_d.html",
+          "ms_html": "public/units/british_america/british_america_mock_d_mark_scheme.html",
+          "pdf_path": "public/pdfs/mocks/british_america/british_america_mock_d_mark_scheme.pdf"
+        }
+      ]
+    },
+    "american_west": {
+      "board": "edexcel_1hi0",
+      "option_code": "1HI0/P3",
+      "paper_archetype": "P2P",
+      "expected_total_marks": 32,
+      "spag_marks": 0,
+      "time_minutes": 55,
+      "wave": "1b",
+      "mocks": [
+        {
+          "id": "american_west_mock_a",
+          "paper_html": "public/units/american_west/american_west_mock_a.html",
+          "ms_html": "public/units/american_west/american_west_mock_a_mark_scheme.html",
+          "pdf_path": "public/pdfs/mocks/american_west/american_west_mock_a_mark_scheme.pdf"
+        },
+        {
+          "id": "american_west_mock_b",
+          "paper_html": "public/units/american_west/american_west_mock_b.html",
+          "ms_html": "public/units/american_west/american_west_mock_b_mark_scheme.html",
+          "pdf_path": "public/pdfs/mocks/american_west/american_west_mock_b_mark_scheme.pdf"
+        },
+        {
+          "id": "american_west_mock_c",
+          "paper_html": "public/units/american_west/american_west_mock_c.html",
+          "ms_html": "public/units/american_west/american_west_mock_c_mark_scheme.html",
+          "pdf_path": "public/pdfs/mocks/american_west/american_west_mock_c_mark_scheme.pdf"
+        },
+        {
+          "id": "american_west_mock_radar",
+          "paper_html": "public/units/american_west/american_west_mock_radar.html",
+          "ms_html": "public/units/american_west/american_west_mock_radar_mark_scheme.html",
+          "pdf_path": "public/pdfs/mocks/american_west/american_west_mock_radar_mark_scheme.pdf"
+        }
+      ]
+    },
+    "gcse_cold_war": {
+      "board": "edexcel_1hi0",
+      "option_code": "1HI0/P4",
+      "paper_archetype": "P2P",
+      "expected_total_marks": 32,
+      "spag_marks": 0,
+      "time_minutes": 55,
+      "wave": "1b",
+      "mocks": [
+        {
+          "id": "gcse_cold_war_mock_a",
+          "paper_html": "public/units/gcse_cold_war/gcse_cold_war_mock_a.html",
+          "ms_html": "public/units/gcse_cold_war/gcse_cold_war_mock_a_mark_scheme.html",
+          "pdf_path": "public/pdfs/mocks/gcse_cold_war/gcse_cold_war_mock_a_mark_scheme.pdf"
+        },
+        {
+          "id": "gcse_cold_war_mock_b",
+          "paper_html": "public/units/gcse_cold_war/gcse_cold_war_mock_b.html",
+          "ms_html": "public/units/gcse_cold_war/gcse_cold_war_mock_b_mark_scheme.html",
+          "pdf_path": "public/pdfs/mocks/gcse_cold_war/gcse_cold_war_mock_b_mark_scheme.pdf"
+        },
+        {
+          "id": "gcse_cold_war_mock_c",
+          "paper_html": "public/units/gcse_cold_war/gcse_cold_war_mock_c.html",
+          "ms_html": "public/units/gcse_cold_war/gcse_cold_war_mock_c_mark_scheme.html",
+          "pdf_path": "public/pdfs/mocks/gcse_cold_war/gcse_cold_war_mock_c_mark_scheme.pdf"
+        },
+        {
+          "id": "gcse_cold_war_mock_radar",
+          "paper_html": "public/units/gcse_cold_war/gcse_cold_war_mock_radar.html",
+          "ms_html": "public/units/gcse_cold_war/gcse_cold_war_mock_radar_mark_scheme.html",
+          "pdf_path": "public/pdfs/mocks/gcse_cold_war/gcse_cold_war_mock_radar_mark_scheme.pdf"
+        }
+      ]
+    },
+    "cme_new": {
+      "board": "edexcel_1hi0",
+      "option_code": "1HI0/P5",
+      "paper_archetype": "P2P",
+      "expected_total_marks": 32,
+      "spag_marks": 0,
+      "time_minutes": 55,
+      "wave": "1b",
+      "mocks": [
+        {
+          "id": "cme_mock_a",
+          "wave": "1a",
+          "paper_html": "public/units/cme_new/cme_mock_a.html",
+          "ms_html": "public/units/cme_new/cme_mock_a_mark_scheme.html",
+          "pdf_path": "public/pdfs/mocks/cme_new/cme_mock_a_mark_scheme.pdf"
+        },
+        {
+          "id": "cme_mock_b",
+          "paper_html": "public/units/cme_new/cme_mock_b.html",
+          "ms_html": "public/units/cme_new/cme_mock_b_mark_scheme.html",
+          "pdf_path": "public/pdfs/mocks/cme_new/cme_mock_b_mark_scheme.pdf"
+        },
+        {
+          "id": "cme_mock_c",
+          "paper_html": "public/units/cme_new/cme_mock_c.html",
+          "ms_html": "public/units/cme_new/cme_mock_c_mark_scheme.html",
+          "pdf_path": "public/pdfs/mocks/cme_new/cme_mock_c_mark_scheme.pdf"
+        },
+        {
+          "id": "cme_mock_d",
+          "paper_html": "public/units/cme_new/cme_mock_d.html",
+          "ms_html": "public/units/cme_new/cme_mock_d_mark_scheme.html",
+          "pdf_path": "public/pdfs/mocks/cme_new/cme_mock_d_mark_scheme.pdf"
+        },
+        {
+          "id": "cme_mock_e",
+          "paper_html": "public/units/cme_new/cme_mock_e.html",
+          "ms_html": "public/units/cme_new/cme_mock_e_mark_scheme.html",
+          "pdf_path": "public/pdfs/mocks/cme_new/cme_mock_e_mark_scheme.pdf"
+        },
+        {
+          "id": "cme_mock_radar",
+          "paper_html": "public/units/cme_new/cme_mock_radar.html",
+          "ms_html": "public/units/cme_new/cme_mock_radar_mark_scheme.html",
+          "pdf_path": "public/pdfs/mocks/cme_new/cme_mock_radar_mark_scheme.pdf"
+        }
+      ]
+    },
+    "anglo_saxon_norman": {
+      "board": "edexcel_1hi0",
+      "option_code": "1HI0/B1",
+      "paper_archetype": "P2B",
+      "expected_total_marks": 32,
+      "spag_marks": 0,
+      "time_minutes": 55,
+      "wave": "1b",
+      "mocks": [
+        {
+          "id": "anglo_saxon_norman_mock_1",
+          "paper_html": "public/units/anglo_saxon_norman/anglo_saxon_norman_mock_1_paper.html",
+          "ms_html": "public/units/anglo_saxon_norman/anglo_saxon_norman_mock_1_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/anglo_saxon_norman/anglo_saxon_norman_mock_1_markscheme.pdf"
+        },
+        {
+          "id": "anglo_saxon_norman_mock_2",
+          "paper_html": "public/units/anglo_saxon_norman/anglo_saxon_norman_mock_2_paper.html",
+          "ms_html": "public/units/anglo_saxon_norman/anglo_saxon_norman_mock_2_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/anglo_saxon_norman/anglo_saxon_norman_mock_2_markscheme.pdf"
+        },
+        {
+          "id": "anglo_saxon_norman_mock_3",
+          "paper_html": "public/units/anglo_saxon_norman/anglo_saxon_norman_mock_3_paper.html",
+          "ms_html": "public/units/anglo_saxon_norman/anglo_saxon_norman_mock_3_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/anglo_saxon_norman/anglo_saxon_norman_mock_3_markscheme.pdf"
+        },
+        {
+          "id": "anglo_saxon_norman_mock_4",
+          "paper_html": "public/units/anglo_saxon_norman/anglo_saxon_norman_mock_4_paper.html",
+          "ms_html": "public/units/anglo_saxon_norman/anglo_saxon_norman_mock_4_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/anglo_saxon_norman/anglo_saxon_norman_mock_4_markscheme.pdf"
+        }
+      ]
+    },
+    "richard_and_john": {
+      "board": "edexcel_1hi0",
+      "option_code": "1HI0/B2",
+      "paper_archetype": "P2B",
+      "expected_total_marks": 32,
+      "spag_marks": 0,
+      "time_minutes": 55,
+      "wave": "1b",
+      "mocks": [
+        {
+          "id": "richard_and_john_mock_1",
+          "paper_html": "public/units/richard_and_john/richard_and_john_mock_1_paper.html",
+          "ms_html": "public/units/richard_and_john/richard_and_john_mock_1_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/richard_and_john/richard_and_john_mock_1_markscheme.pdf"
+        },
+        {
+          "id": "richard_and_john_mock_2",
+          "paper_html": "public/units/richard_and_john/richard_and_john_mock_2_paper.html",
+          "ms_html": "public/units/richard_and_john/richard_and_john_mock_2_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/richard_and_john/richard_and_john_mock_2_markscheme.pdf"
+        },
+        {
+          "id": "richard_and_john_mock_3",
+          "paper_html": "public/units/richard_and_john/richard_and_john_mock_3_paper.html",
+          "ms_html": "public/units/richard_and_john/richard_and_john_mock_3_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/richard_and_john/richard_and_john_mock_3_markscheme.pdf"
+        },
+        {
+          "id": "richard_and_john_mock_4",
+          "paper_html": "public/units/richard_and_john/richard_and_john_mock_4_paper.html",
+          "ms_html": "public/units/richard_and_john/richard_and_john_mock_4_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/richard_and_john/richard_and_john_mock_4_markscheme.pdf"
+        }
+      ]
+    },
+    "henry_viii_ministers": {
+      "board": "edexcel_1hi0",
+      "option_code": "1HI0/B3",
+      "paper_archetype": "P2B",
+      "expected_total_marks": 32,
+      "spag_marks": 0,
+      "time_minutes": 55,
+      "wave": "1b",
+      "mocks": [
+        {
+          "id": "henry_viii_ministers_mock_1",
+          "paper_html": "public/units/henry_viii_ministers/henry_viii_ministers_mock_1_paper.html",
+          "ms_html": "public/units/henry_viii_ministers/henry_viii_ministers_mock_1_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/henry_viii_ministers/henry_viii_ministers_mock_1_markscheme.pdf"
+        },
+        {
+          "id": "henry_viii_ministers_mock_2",
+          "paper_html": "public/units/henry_viii_ministers/henry_viii_ministers_mock_2_paper.html",
+          "ms_html": "public/units/henry_viii_ministers/henry_viii_ministers_mock_2_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/henry_viii_ministers/henry_viii_ministers_mock_2_markscheme.pdf"
+        },
+        {
+          "id": "henry_viii_ministers_mock_3",
+          "paper_html": "public/units/henry_viii_ministers/henry_viii_ministers_mock_3_paper.html",
+          "ms_html": "public/units/henry_viii_ministers/henry_viii_ministers_mock_3_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/henry_viii_ministers/henry_viii_ministers_mock_3_markscheme.pdf"
+        },
+        {
+          "id": "henry_viii_ministers_mock_4",
+          "paper_html": "public/units/henry_viii_ministers/henry_viii_ministers_mock_4_paper.html",
+          "ms_html": "public/units/henry_viii_ministers/henry_viii_ministers_mock_4_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/henry_viii_ministers/henry_viii_ministers_mock_4_markscheme.pdf"
+        }
+      ]
+    },
+    "eee": {
+      "board": "edexcel_1hi0",
+      "option_code": "1HI0/B4",
+      "paper_archetype": "P2B",
+      "expected_total_marks": 32,
+      "spag_marks": 0,
+      "time_minutes": 55,
+      "wave": "1a",
+      "mocks": [
+        {
+          "id": "eee_mock_b",
+          "paper_html": "public/units/eee/eee_mock_b.html",
+          "ms_html": "public/units/eee/eee_mock_b_mark_scheme.html",
+          "pdf_path": "public/pdfs/mocks/eee/eee_mock_b_mark_scheme.pdf"
+        },
+        {
+          "id": "eee_mock_c",
+          "paper_html": "public/units/eee/eee_mock_c.html",
+          "ms_html": "public/units/eee/eee_mock_c_mark_scheme.html",
+          "pdf_path": "public/pdfs/mocks/eee/eee_mock_c_mark_scheme.pdf"
+        },
+        {
+          "id": "eee_mock_d",
+          "paper_html": "public/units/eee/eee_mock_d.html",
+          "ms_html": "public/units/eee/eee_mock_d_mark_scheme.html",
+          "pdf_path": "public/pdfs/mocks/eee/eee_mock_d_mark_scheme.pdf"
+        },
+        {
+          "id": "eee_notebook_1",
+          "paper_html": "public/units/eee/eee_notebook_1.html",
+          "ms_html": "public/units/eee/eee_notebook_1_mark_scheme.html",
+          "pdf_path": "public/pdfs/mocks/eee/eee_notebook_1_mark_scheme.pdf"
+        },
+        {
+          "id": "eee_notebook_2",
+          "paper_html": "public/units/eee/eee_notebook_2.html",
+          "ms_html": "public/units/eee/eee_notebook_2_mark_scheme.html",
+          "pdf_path": "public/pdfs/mocks/eee/eee_notebook_2_mark_scheme.pdf"
+        },
+        {
+          "id": "eee_notebook_3",
+          "paper_html": "public/units/eee/eee_notebook_3.html",
+          "ms_html": "public/units/eee/eee_notebook_3_mark_scheme.html",
+          "pdf_path": "public/pdfs/mocks/eee/eee_notebook_3_mark_scheme.pdf"
+        }
+      ]
+    },
+    "russia_soviet_union": {
+      "board": "edexcel_1hi0",
+      "option_code": "1HI0/30",
+      "paper_archetype": "P3",
+      "expected_total_marks": 52,
+      "spag_marks": 4,
+      "time_minutes": 90,
+      "wave": "1b",
+      "mocks": [
+        {
+          "id": "russia_soviet_union_mock_a",
+          "wave": "1a",
+          "paper_html": "public/units/russia_soviet_union/russia_soviet_union_mock_a.html",
+          "ms_html": "public/units/russia_soviet_union/russia_soviet_union_mock_a_mark_scheme.html",
+          "pdf_path": "public/pdfs/mocks/russia_soviet_union/russia_soviet_union_mock_a_mark_scheme.pdf"
+        },
+        {
+          "id": "russia_soviet_union_mock_b",
+          "paper_html": "public/units/russia_soviet_union/russia_soviet_union_mock_b.html",
+          "ms_html": "public/units/russia_soviet_union/russia_soviet_union_mock_b_mark_scheme.html",
+          "pdf_path": "public/pdfs/mocks/russia_soviet_union/russia_soviet_union_mock_b_mark_scheme.pdf"
+        },
+        {
+          "id": "russia_soviet_union_mock_c",
+          "paper_html": "public/units/russia_soviet_union/russia_soviet_union_mock_c.html",
+          "ms_html": "public/units/russia_soviet_union/russia_soviet_union_mock_c_mark_scheme.html",
+          "pdf_path": "public/pdfs/mocks/russia_soviet_union/russia_soviet_union_mock_c_mark_scheme.pdf"
+        },
+        {
+          "id": "russia_soviet_union_mock_radar",
+          "paper_html": "public/units/russia_soviet_union/russia_soviet_union_mock_radar.html",
+          "ms_html": "public/units/russia_soviet_union/russia_soviet_union_mock_radar_mark_scheme.html",
+          "pdf_path": "public/pdfs/mocks/russia_soviet_union/russia_soviet_union_mock_radar_mark_scheme.pdf"
+        }
+      ]
+    },
+    "weimar_nazi_germany": {
+      "board": "edexcel_1hi0",
+      "option_code": "1HI0/31",
+      "paper_archetype": "P3",
+      "expected_total_marks": 52,
+      "spag_marks": 4,
+      "time_minutes": 90,
+      "wave": "1b",
+      "mocks": [
+        {
+          "id": "mock_notebook_1",
+          "paper_html": "public/units/weimar_nazi_germany/mock_notebook_1.html",
+          "ms_html": "public/units/weimar_nazi_germany/mock_notebook_1_mark_scheme.html",
+          "pdf_path": "public/pdfs/mocks/weimar_nazi_germany/mock_notebook_1_mark_scheme.pdf"
+        },
+        {
+          "id": "mock_notebook_2",
+          "paper_html": "public/units/weimar_nazi_germany/mock_notebook_2.html",
+          "ms_html": "public/units/weimar_nazi_germany/mock_notebook_2_mark_scheme.html",
+          "pdf_path": "public/pdfs/mocks/weimar_nazi_germany/mock_notebook_2_mark_scheme.pdf"
+        },
+        {
+          "id": "mock_notebook_3",
+          "paper_html": "public/units/weimar_nazi_germany/mock_notebook_3.html",
+          "ms_html": "public/units/weimar_nazi_germany/mock_notebook_3_mark_scheme.html",
+          "pdf_path": "public/pdfs/mocks/weimar_nazi_germany/mock_notebook_3_mark_scheme.pdf"
+        }
+      ]
+    },
+    "maos_china": {
+      "board": "edexcel_1hi0",
+      "option_code": "1HI0/32",
+      "paper_archetype": "P3",
+      "expected_total_marks": 52,
+      "spag_marks": 4,
+      "time_minutes": 90,
+      "wave": "1b",
+      "mocks": [
+        {
+          "id": "maos_china_mock_a",
+          "paper_html": "public/units/maos_china/maos_china_mock_a.html",
+          "ms_html": "public/units/maos_china/maos_china_mock_a_mark_scheme.html",
+          "pdf_path": "public/pdfs/mocks/maos_china/maos_china_mock_a_mark_scheme.pdf"
+        },
+        {
+          "id": "maos_china_mock_b",
+          "paper_html": "public/units/maos_china/maos_china_mock_b.html",
+          "ms_html": "public/units/maos_china/maos_china_mock_b_mark_scheme.html",
+          "pdf_path": "public/pdfs/mocks/maos_china/maos_china_mock_b_mark_scheme.pdf"
+        },
+        {
+          "id": "maos_china_mock_c",
+          "paper_html": "public/units/maos_china/maos_china_mock_c.html",
+          "ms_html": "public/units/maos_china/maos_china_mock_c_mark_scheme.html",
+          "pdf_path": "public/pdfs/mocks/maos_china/maos_china_mock_c_mark_scheme.pdf"
+        },
+        {
+          "id": "maos_china_mock_radar",
+          "paper_html": "public/units/maos_china/maos_china_mock_radar.html",
+          "ms_html": "public/units/maos_china/maos_china_mock_radar_mark_scheme.html",
+          "pdf_path": "public/pdfs/mocks/maos_china/maos_china_mock_radar_mark_scheme.pdf"
+        }
+      ]
+    },
+    "usa": {
+      "board": "edexcel_1hi0",
+      "option_code": "1HI0/33",
+      "paper_archetype": "P3",
+      "expected_total_marks": 52,
+      "spag_marks": 4,
+      "time_minutes": 90,
+      "wave": "1b",
+      "mocks": [
+        {
+          "id": "usa_mock_1",
+          "paper_html": "public/units/usa/usa_mock_1.html",
+          "ms_html": "public/units/usa/usa_mock_1_mark_scheme.html",
+          "pdf_path": "public/pdfs/mocks/usa/usa_mock_1_mark_scheme.pdf"
+        },
+        {
+          "id": "usa_mock_2",
+          "paper_html": "public/units/usa/usa_mock_2.html",
+          "ms_html": "public/units/usa/usa_mock_2_mark_scheme.html",
+          "pdf_path": "public/pdfs/mocks/usa/usa_mock_2_mark_scheme.pdf"
+        },
+        {
+          "id": "usa_mock_3",
+          "paper_html": "public/units/usa/usa_mock_3.html",
+          "ms_html": "public/units/usa/usa_mock_3_mark_scheme.html",
+          "pdf_path": "public/pdfs/mocks/usa/usa_mock_3_mark_scheme.pdf"
+        },
+        {
+          "id": "usa_mock_4",
+          "paper_html": "public/units/usa/usa_mock_4.html",
+          "ms_html": "public/units/usa/usa_mock_4_mark_scheme.html",
+          "pdf_path": "public/pdfs/mocks/usa/usa_mock_4_mark_scheme.pdf"
+        },
+        {
+          "id": "usa_mock_5",
+          "paper_html": "public/units/usa/usa_mock_5.html",
+          "ms_html": "public/units/usa/usa_mock_5_mark_scheme.html",
+          "pdf_path": "public/pdfs/mocks/usa/usa_mock_5_mark_scheme.pdf"
+        },
+        {
+          "id": "usa_mock_6",
+          "paper_html": "public/units/usa/usa_mock_6.html",
+          "ms_html": "public/units/usa/usa_mock_6_mark_scheme.html",
+          "pdf_path": "public/pdfs/mocks/usa/usa_mock_6_mark_scheme.pdf"
+        },
+        {
+          "id": "usa_mock_7",
+          "paper_html": "public/units/usa/usa_mock_7.html",
+          "ms_html": "public/units/usa/usa_mock_7_mark_scheme.html",
+          "pdf_path": "public/pdfs/mocks/usa/usa_mock_7_mark_scheme.pdf"
+        },
+        {
+          "id": "usa_mock_8",
+          "paper_html": "public/units/usa/usa_mock_8.html",
+          "ms_html": "public/units/usa/usa_mock_8_mark_scheme.html",
+          "pdf_path": "public/pdfs/mocks/usa/usa_mock_8_mark_scheme.pdf"
+        },
+        {
+          "id": "usa_mock_9",
+          "paper_html": "public/units/usa/usa_mock_9.html",
+          "ms_html": "public/units/usa/usa_mock_9_mark_scheme.html",
+          "pdf_path": "public/pdfs/mocks/usa/usa_mock_9_mark_scheme.pdf"
+        },
+        {
+          "id": "usa_mock_10",
+          "paper_html": "public/units/usa/usa_mock_10.html",
+          "ms_html": "public/units/usa/usa_mock_10_mark_scheme.html",
+          "pdf_path": "public/pdfs/mocks/usa/usa_mock_10_mark_scheme.pdf"
+        },
+        {
+          "id": "usa_mock_11",
+          "paper_html": "public/units/usa/usa_mock_11.html",
+          "ms_html": "public/units/usa/usa_mock_11_mark_scheme.html",
+          "pdf_path": "public/pdfs/mocks/usa/usa_mock_11_mark_scheme.pdf"
+        },
+        {
+          "id": "usa_mock_12",
+          "paper_html": "public/units/usa/usa_mock_12.html",
+          "ms_html": "public/units/usa/usa_mock_12_mark_scheme.html",
+          "pdf_path": "public/pdfs/mocks/usa/usa_mock_12_mark_scheme.pdf"
+        },
+        {
+          "id": "usa_mock_13",
+          "paper_html": "public/units/usa/usa_mock_13.html",
+          "ms_html": "public/units/usa/usa_mock_13_mark_scheme.html",
+          "pdf_path": "public/pdfs/mocks/usa/usa_mock_13_mark_scheme.pdf"
+        }
+      ]
+    },
+    "aqa_germany": {
+      "board": "aqa_8145",
+      "option_code": "8145/1A/B",
+      "paper_archetype": "1A",
+      "expected_total_marks": 40,
+      "spag_marks": 0,
+      "time_minutes": 60,
+      "wave": "2",
+      "mocks": [
+        {
+          "id": "aqa_germany_mock_1",
+          "paper_html": "public/units/aqa_germany/aqa_germany_mock_1_paper.html",
+          "ms_html": "public/units/aqa_germany/aqa_germany_mock_1_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/aqa_germany/aqa_germany_mock_1_markscheme.pdf"
+        },
+        {
+          "id": "aqa_germany_mock_2",
+          "paper_html": "public/units/aqa_germany/aqa_germany_mock_2_paper.html",
+          "ms_html": "public/units/aqa_germany/aqa_germany_mock_2_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/aqa_germany/aqa_germany_mock_2_markscheme.pdf"
+        },
+        {
+          "id": "aqa_germany_mock_3",
+          "paper_html": "public/units/aqa_germany/aqa_germany_mock_3_paper.html",
+          "ms_html": "public/units/aqa_germany/aqa_germany_mock_3_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/aqa_germany/aqa_germany_mock_3_markscheme.pdf"
+        }
+      ]
+    },
+    "aqa_america_opportunity": {
+      "board": "aqa_8145",
+      "option_code": "8145/1A/D",
+      "paper_archetype": "1A",
+      "expected_total_marks": 40,
+      "spag_marks": 0,
+      "time_minutes": 60,
+      "wave": "2",
+      "mocks": [
+        {
+          "id": "aqa_america_opportunity_mock_1",
+          "paper_html": "public/units/aqa_america_opportunity/aqa_america_opportunity_mock_1_paper.html",
+          "ms_html": "public/units/aqa_america_opportunity/aqa_america_opportunity_mock_1_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/aqa_america_opportunity/aqa_america_opportunity_mock_1_markscheme.pdf"
+        },
+        {
+          "id": "aqa_america_opportunity_mock_2",
+          "paper_html": "public/units/aqa_america_opportunity/aqa_america_opportunity_mock_2_paper.html",
+          "ms_html": "public/units/aqa_america_opportunity/aqa_america_opportunity_mock_2_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/aqa_america_opportunity/aqa_america_opportunity_mock_2_markscheme.pdf"
+        },
+        {
+          "id": "aqa_america_opportunity_mock_3",
+          "paper_html": "public/units/aqa_america_opportunity/aqa_america_opportunity_mock_3_paper.html",
+          "ms_html": "public/units/aqa_america_opportunity/aqa_america_opportunity_mock_3_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/aqa_america_opportunity/aqa_america_opportunity_mock_3_markscheme.pdf"
+        }
+      ]
+    },
+    "aqa_conflict_ww1": {
+      "board": "aqa_8145",
+      "option_code": "8145/1B/A",
+      "paper_archetype": "1B",
+      "expected_total_marks": 44,
+      "spag_marks": 4,
+      "time_minutes": 60,
+      "wave": "2",
+      "mocks": [
+        {
+          "id": "aqa_conflict_ww1_mock_1",
+          "paper_html": "public/units/aqa_conflict_ww1/aqa_conflict_ww1_mock_1_paper.html",
+          "ms_html": "public/units/aqa_conflict_ww1/aqa_conflict_ww1_mock_1_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/aqa_conflict_ww1/aqa_conflict_ww1_mock_1_markscheme.pdf"
+        },
+        {
+          "id": "aqa_conflict_ww1_mock_2",
+          "paper_html": "public/units/aqa_conflict_ww1/aqa_conflict_ww1_mock_2_paper.html",
+          "ms_html": "public/units/aqa_conflict_ww1/aqa_conflict_ww1_mock_2_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/aqa_conflict_ww1/aqa_conflict_ww1_mock_2_markscheme.pdf"
+        },
+        {
+          "id": "aqa_conflict_ww1_mock_3",
+          "paper_html": "public/units/aqa_conflict_ww1/aqa_conflict_ww1_mock_3_paper.html",
+          "ms_html": "public/units/aqa_conflict_ww1/aqa_conflict_ww1_mock_3_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/aqa_conflict_ww1/aqa_conflict_ww1_mock_3_markscheme.pdf"
+        }
+      ]
+    },
+    "aqa_conflict_interwar": {
+      "board": "aqa_8145",
+      "option_code": "8145/1B/B",
+      "paper_archetype": "1B",
+      "expected_total_marks": 44,
+      "spag_marks": 4,
+      "time_minutes": 60,
+      "wave": "2",
+      "mocks": [
+        {
+          "id": "aqa_conflict_interwar_mock_1",
+          "paper_html": "public/units/aqa_conflict_interwar/aqa_conflict_interwar_mock_1_paper.html",
+          "ms_html": "public/units/aqa_conflict_interwar/aqa_conflict_interwar_mock_1_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/aqa_conflict_interwar/aqa_conflict_interwar_mock_1_markscheme.pdf"
+        },
+        {
+          "id": "aqa_conflict_interwar_mock_2",
+          "paper_html": "public/units/aqa_conflict_interwar/aqa_conflict_interwar_mock_2_paper.html",
+          "ms_html": "public/units/aqa_conflict_interwar/aqa_conflict_interwar_mock_2_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/aqa_conflict_interwar/aqa_conflict_interwar_mock_2_markscheme.pdf"
+        },
+        {
+          "id": "aqa_conflict_interwar_mock_3",
+          "paper_html": "public/units/aqa_conflict_interwar/aqa_conflict_interwar_mock_3_paper.html",
+          "ms_html": "public/units/aqa_conflict_interwar/aqa_conflict_interwar_mock_3_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/aqa_conflict_interwar/aqa_conflict_interwar_mock_3_markscheme.pdf"
+        }
+      ]
+    },
+    "aqa_cold_war": {
+      "board": "aqa_8145",
+      "option_code": "8145/1B/C",
+      "paper_archetype": "1B",
+      "expected_total_marks": 44,
+      "spag_marks": 4,
+      "time_minutes": 60,
+      "wave": "2",
+      "mocks": [
+        {
+          "id": "aqa_cold_war_mock_1",
+          "paper_html": "public/units/aqa_cold_war/aqa_cold_war_mock_1_paper.html",
+          "ms_html": "public/units/aqa_cold_war/aqa_cold_war_mock_1_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/aqa_cold_war/aqa_cold_war_mock_1_markscheme.pdf"
+        },
+        {
+          "id": "aqa_cold_war_mock_2",
+          "paper_html": "public/units/aqa_cold_war/aqa_cold_war_mock_2_paper.html",
+          "ms_html": "public/units/aqa_cold_war/aqa_cold_war_mock_2_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/aqa_cold_war/aqa_cold_war_mock_2_markscheme.pdf"
+        },
+        {
+          "id": "aqa_cold_war_mock_3",
+          "paper_html": "public/units/aqa_cold_war/aqa_cold_war_mock_3_paper.html",
+          "ms_html": "public/units/aqa_cold_war/aqa_cold_war_mock_3_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/aqa_cold_war/aqa_cold_war_mock_3_markscheme.pdf"
+        }
+      ]
+    },
+    "aqa_conflict_asia": {
+      "board": "aqa_8145",
+      "option_code": "8145/1B/D",
+      "paper_archetype": "1B",
+      "expected_total_marks": 44,
+      "spag_marks": 4,
+      "time_minutes": 60,
+      "wave": "2",
+      "mocks": [
+        {
+          "id": "aqa_conflict_asia_mock_1",
+          "paper_html": "public/units/aqa_conflict_asia/aqa_conflict_asia_mock_1_paper.html",
+          "ms_html": "public/units/aqa_conflict_asia/aqa_conflict_asia_mock_1_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/aqa_conflict_asia/aqa_conflict_asia_mock_1_markscheme.pdf"
+        },
+        {
+          "id": "aqa_conflict_asia_mock_2",
+          "paper_html": "public/units/aqa_conflict_asia/aqa_conflict_asia_mock_2_paper.html",
+          "ms_html": "public/units/aqa_conflict_asia/aqa_conflict_asia_mock_2_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/aqa_conflict_asia/aqa_conflict_asia_mock_2_markscheme.pdf"
+        },
+        {
+          "id": "aqa_conflict_asia_mock_3",
+          "paper_html": "public/units/aqa_conflict_asia/aqa_conflict_asia_mock_3_paper.html",
+          "ms_html": "public/units/aqa_conflict_asia/aqa_conflict_asia_mock_3_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/aqa_conflict_asia/aqa_conflict_asia_mock_3_markscheme.pdf"
+        }
+      ]
+    },
+    "aqa_health_people": {
+      "board": "aqa_8145",
+      "option_code": "8145/2A/A",
+      "paper_archetype": "2A",
+      "expected_total_marks": 44,
+      "spag_marks": 4,
+      "time_minutes": 60,
+      "wave": "2",
+      "mocks": [
+        {
+          "id": "aqa_health_people_mock_1",
+          "paper_html": "public/units/aqa_health_people/aqa_health_people_mock_1_paper.html",
+          "ms_html": "public/units/aqa_health_people/aqa_health_people_mock_1_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/aqa_health_people/aqa_health_people_mock_1_markscheme.pdf"
+        },
+        {
+          "id": "aqa_health_people_mock_2",
+          "paper_html": "public/units/aqa_health_people/aqa_health_people_mock_2_paper.html",
+          "ms_html": "public/units/aqa_health_people/aqa_health_people_mock_2_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/aqa_health_people/aqa_health_people_mock_2_markscheme.pdf"
+        },
+        {
+          "id": "aqa_health_people_mock_3",
+          "paper_html": "public/units/aqa_health_people/aqa_health_people_mock_3_paper.html",
+          "ms_html": "public/units/aqa_health_people/aqa_health_people_mock_3_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/aqa_health_people/aqa_health_people_mock_3_markscheme.pdf"
+        }
+      ]
+    },
+    "aqa_power_people": {
+      "board": "aqa_8145",
+      "option_code": "8145/2A/B",
+      "paper_archetype": "2A",
+      "expected_total_marks": 44,
+      "spag_marks": 4,
+      "time_minutes": 60,
+      "wave": "2",
+      "mocks": [
+        {
+          "id": "aqa_power_people_mock_1",
+          "paper_html": "public/units/aqa_power_people/aqa_power_people_mock_1_paper.html",
+          "ms_html": "public/units/aqa_power_people/aqa_power_people_mock_1_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/aqa_power_people/aqa_power_people_mock_1_markscheme.pdf"
+        },
+        {
+          "id": "aqa_power_people_mock_2",
+          "paper_html": "public/units/aqa_power_people/aqa_power_people_mock_2_paper.html",
+          "ms_html": "public/units/aqa_power_people/aqa_power_people_mock_2_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/aqa_power_people/aqa_power_people_mock_2_markscheme.pdf"
+        },
+        {
+          "id": "aqa_power_people_mock_3",
+          "paper_html": "public/units/aqa_power_people/aqa_power_people_mock_3_paper.html",
+          "ms_html": "public/units/aqa_power_people/aqa_power_people_mock_3_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/aqa_power_people/aqa_power_people_mock_3_markscheme.pdf"
+        }
+      ]
+    },
+    "aqa_migration_empires": {
+      "board": "aqa_8145",
+      "option_code": "8145/2A/C",
+      "paper_archetype": "2A",
+      "expected_total_marks": 44,
+      "spag_marks": 4,
+      "time_minutes": 60,
+      "wave": "2",
+      "mocks": [
+        {
+          "id": "aqa_migration_empires_mock_1",
+          "paper_html": "public/units/aqa_migration_empires/aqa_migration_empires_mock_1_paper.html",
+          "ms_html": "public/units/aqa_migration_empires/aqa_migration_empires_mock_1_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/aqa_migration_empires/aqa_migration_empires_mock_1_markscheme.pdf"
+        },
+        {
+          "id": "aqa_migration_empires_mock_2",
+          "paper_html": "public/units/aqa_migration_empires/aqa_migration_empires_mock_2_paper.html",
+          "ms_html": "public/units/aqa_migration_empires/aqa_migration_empires_mock_2_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/aqa_migration_empires/aqa_migration_empires_mock_2_markscheme.pdf"
+        },
+        {
+          "id": "aqa_migration_empires_mock_3",
+          "paper_html": "public/units/aqa_migration_empires/aqa_migration_empires_mock_3_paper.html",
+          "ms_html": "public/units/aqa_migration_empires/aqa_migration_empires_mock_3_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/aqa_migration_empires/aqa_migration_empires_mock_3_markscheme.pdf"
+        }
+      ]
+    },
+    "aqa_norman_england": {
+      "board": "aqa_8145",
+      "option_code": "8145/2B/A",
+      "paper_archetype": "2B",
+      "expected_total_marks": 40,
+      "spag_marks": 0,
+      "time_minutes": 60,
+      "wave": "2",
+      "mocks": [
+        {
+          "id": "aqa_norman_england_mock_1",
+          "paper_html": "public/units/aqa_norman_england/aqa_norman_england_mock_1_paper.html",
+          "ms_html": "public/units/aqa_norman_england/aqa_norman_england_mock_1_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/aqa_norman_england/aqa_norman_england_mock_1_markscheme.pdf"
+        },
+        {
+          "id": "aqa_norman_england_mock_2",
+          "paper_html": "public/units/aqa_norman_england/aqa_norman_england_mock_2_paper.html",
+          "ms_html": "public/units/aqa_norman_england/aqa_norman_england_mock_2_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/aqa_norman_england/aqa_norman_england_mock_2_markscheme.pdf"
+        },
+        {
+          "id": "aqa_norman_england_mock_3",
+          "paper_html": "public/units/aqa_norman_england/aqa_norman_england_mock_3_paper.html",
+          "ms_html": "public/units/aqa_norman_england/aqa_norman_england_mock_3_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/aqa_norman_england/aqa_norman_england_mock_3_markscheme.pdf"
+        }
+      ]
+    },
+    "aqa_elizabethan_england": {
+      "board": "aqa_8145",
+      "option_code": "8145/2B/C",
+      "paper_archetype": "2B",
+      "expected_total_marks": 40,
+      "spag_marks": 0,
+      "time_minutes": 60,
+      "wave": "2",
+      "mocks": [
+        {
+          "id": "aqa_elizabethan_england_mock_1",
+          "paper_html": "public/units/aqa_elizabethan_england/aqa_elizabethan_england_mock_1_paper.html",
+          "ms_html": "public/units/aqa_elizabethan_england/aqa_elizabethan_england_mock_1_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/aqa_elizabethan_england/aqa_elizabethan_england_mock_1_markscheme.pdf"
+        },
+        {
+          "id": "aqa_elizabethan_england_mock_2",
+          "paper_html": "public/units/aqa_elizabethan_england/aqa_elizabethan_england_mock_2_paper.html",
+          "ms_html": "public/units/aqa_elizabethan_england/aqa_elizabethan_england_mock_2_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/aqa_elizabethan_england/aqa_elizabethan_england_mock_2_markscheme.pdf"
+        },
+        {
+          "id": "aqa_elizabethan_england_mock_3",
+          "paper_html": "public/units/aqa_elizabethan_england/aqa_elizabethan_england_mock_3_paper.html",
+          "ms_html": "public/units/aqa_elizabethan_england/aqa_elizabethan_england_mock_3_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/aqa_elizabethan_england/aqa_elizabethan_england_mock_3_markscheme.pdf"
+        }
+      ]
+    },
+    "ocr_persian_empire": {
+      "board": "ocr_j198",
+      "option_code": "J198/01-A",
+      "paper_archetype": "Period",
+      "expected_total_marks": 60,
+      "spag_marks": 5,
+      "time_minutes": 66,
+      "wave": "2",
+      "mocks": [
+        {
+          "id": "ocr_persian_empire_mock_1",
+          "paper_html": "public/units/ocr_persian_empire/ocr_persian_empire_mock_1_paper.html",
+          "ms_html": "public/units/ocr_persian_empire/ocr_persian_empire_mock_1_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/ocr_persian_empire/ocr_persian_empire_mock_1_markscheme.pdf"
+        },
+        {
+          "id": "ocr_persian_empire_mock_2",
+          "paper_html": "public/units/ocr_persian_empire/ocr_persian_empire_mock_2_paper.html",
+          "ms_html": "public/units/ocr_persian_empire/ocr_persian_empire_mock_2_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/ocr_persian_empire/ocr_persian_empire_mock_2_markscheme.pdf"
+        },
+        {
+          "id": "ocr_persian_empire_mock_3",
+          "paper_html": "public/units/ocr_persian_empire/ocr_persian_empire_mock_3_paper.html",
+          "ms_html": "public/units/ocr_persian_empire/ocr_persian_empire_mock_3_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/ocr_persian_empire/ocr_persian_empire_mock_3_markscheme.pdf"
+        }
+      ]
+    },
+    "ocr_foundations_of_rome": {
+      "board": "ocr_j198",
+      "option_code": "J198/02-A",
+      "paper_archetype": "Period",
+      "expected_total_marks": 60,
+      "spag_marks": 5,
+      "time_minutes": 66,
+      "wave": "2",
+      "mocks": [
+        {
+          "id": "ocr_foundations_of_rome_mock_1",
+          "paper_html": "public/units/ocr_foundations_of_rome/ocr_foundations_of_rome_mock_1_paper.html",
+          "ms_html": "public/units/ocr_foundations_of_rome/ocr_foundations_of_rome_mock_1_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/ocr_foundations_of_rome/ocr_foundations_of_rome_mock_1_markscheme.pdf"
+        },
+        {
+          "id": "ocr_foundations_of_rome_mock_2",
+          "paper_html": "public/units/ocr_foundations_of_rome/ocr_foundations_of_rome_mock_2_paper.html",
+          "ms_html": "public/units/ocr_foundations_of_rome/ocr_foundations_of_rome_mock_2_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/ocr_foundations_of_rome/ocr_foundations_of_rome_mock_2_markscheme.pdf"
+        },
+        {
+          "id": "ocr_foundations_of_rome_mock_3",
+          "paper_html": "public/units/ocr_foundations_of_rome/ocr_foundations_of_rome_mock_3_paper.html",
+          "ms_html": "public/units/ocr_foundations_of_rome/ocr_foundations_of_rome_mock_3_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/ocr_foundations_of_rome/ocr_foundations_of_rome_mock_3_markscheme.pdf"
+        }
+      ]
+    },
+    "ocr_alexander": {
+      "board": "ocr_j198",
+      "option_code": "J198/01-D",
+      "paper_archetype": "Depth",
+      "expected_total_marks": 45,
+      "spag_marks": 0,
+      "time_minutes": 54,
+      "wave": "2",
+      "mocks": [
+        {
+          "id": "ocr_alexander_mock_1",
+          "paper_html": "public/units/ocr_alexander/ocr_alexander_mock_1_paper.html",
+          "ms_html": "public/units/ocr_alexander/ocr_alexander_mock_1_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/ocr_alexander/ocr_alexander_mock_1_markscheme.pdf"
+        },
+        {
+          "id": "ocr_alexander_mock_2",
+          "paper_html": "public/units/ocr_alexander/ocr_alexander_mock_2_paper.html",
+          "ms_html": "public/units/ocr_alexander/ocr_alexander_mock_2_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/ocr_alexander/ocr_alexander_mock_2_markscheme.pdf"
+        },
+        {
+          "id": "ocr_alexander_mock_3",
+          "paper_html": "public/units/ocr_alexander/ocr_alexander_mock_3_paper.html",
+          "ms_html": "public/units/ocr_alexander/ocr_alexander_mock_3_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/ocr_alexander/ocr_alexander_mock_3_markscheme.pdf"
+        }
+      ]
+    },
+    "ocr_cleopatra": {
+      "board": "ocr_j198",
+      "option_code": "J198/02-C",
+      "paper_archetype": "Depth",
+      "expected_total_marks": 45,
+      "spag_marks": 0,
+      "time_minutes": 54,
+      "wave": "2",
+      "mocks": [
+        {
+          "id": "ocr_cleopatra_mock_1",
+          "paper_html": "public/units/ocr_cleopatra/ocr_cleopatra_mock_1_paper.html",
+          "ms_html": "public/units/ocr_cleopatra/ocr_cleopatra_mock_1_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/ocr_cleopatra/ocr_cleopatra_mock_1_markscheme.pdf"
+        },
+        {
+          "id": "ocr_cleopatra_mock_2",
+          "paper_html": "public/units/ocr_cleopatra/ocr_cleopatra_mock_2_paper.html",
+          "ms_html": "public/units/ocr_cleopatra/ocr_cleopatra_mock_2_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/ocr_cleopatra/ocr_cleopatra_mock_2_markscheme.pdf"
+        },
+        {
+          "id": "ocr_cleopatra_mock_3",
+          "paper_html": "public/units/ocr_cleopatra/ocr_cleopatra_mock_3_paper.html",
+          "ms_html": "public/units/ocr_cleopatra/ocr_cleopatra_mock_3_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/ocr_cleopatra/ocr_cleopatra_mock_3_markscheme.pdf"
+        }
+      ]
+    },
+    "cie_20c_core": {
+      "board": "cie_0470",
+      "option_code": "0470/0977",
+      "paper_archetype": "Core",
+      "expected_total_marks": 60,
+      "spag_marks": 0,
+      "time_minutes": 120,
+      "wave": "2",
+      "mocks": [
+        {
+          "id": "mock_1",
+          "expected_total_marks": 60,
+          "paper_html": "public/units/cie_20c_core/mocks/mock_1_paper.html",
+          "ms_html": "public/units/cie_20c_core/mocks/mock_1_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/cie_20c_core/cie_20c_core_mock_1_markscheme.pdf"
+        },
+        {
+          "id": "mock_2",
+          "expected_total_marks": 40,
+          "paper_html": "public/units/cie_20c_core/mocks/mock_2_paper.html",
+          "ms_html": "public/units/cie_20c_core/mocks/mock_2_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/cie_20c_core/cie_20c_core_mock_2_markscheme.pdf"
+        },
+        {
+          "id": "mock_3",
+          "expected_total_marks": 40,
+          "paper_html": "public/units/cie_20c_core/mocks/mock_3_paper.html",
+          "ms_html": "public/units/cie_20c_core/mocks/mock_3_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/cie_20c_core/cie_20c_core_mock_3_markscheme.pdf"
+        }
+      ]
+    },
+    "cie_germany": {
+      "board": "cie_0470",
+      "option_code": "0470/0977",
+      "paper_archetype": "Depth",
+      "expected_total_marks": 20,
+      "spag_marks": 0,
+      "time_minutes": 60,
+      "wave": "2",
+      "mocks": [
+        {
+          "id": "cie_germany_mock_1",
+          "expected_total_marks": 20,
+          "paper_html": "public/units/cie_germany/mocks/cie_germany_mock_1_paper.html",
+          "ms_html": "public/units/cie_germany/mocks/cie_germany_mock_1_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/cie_germany/cie_germany_mock_1_markscheme.pdf"
+        },
+        {
+          "id": "cie_germany_mock_2",
+          "expected_total_marks": 20,
+          "paper_html": "public/units/cie_germany/mocks/cie_germany_mock_2_paper.html",
+          "ms_html": "public/units/cie_germany/mocks/cie_germany_mock_2_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/cie_germany/cie_germany_mock_2_markscheme.pdf"
+        },
+        {
+          "id": "cie_germany_mock_3",
+          "expected_total_marks": 40,
+          "paper_html": "public/units/cie_germany/mocks/cie_germany_mock_3_paper.html",
+          "ms_html": "public/units/cie_germany/mocks/cie_germany_mock_3_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/cie_germany/cie_germany_mock_3_markscheme.pdf"
+        }
+      ]
+    },
+    "cie_russia": {
+      "board": "cie_0470",
+      "option_code": "0470/0977",
+      "paper_archetype": "Depth",
+      "expected_total_marks": 20,
+      "spag_marks": 0,
+      "time_minutes": 60,
+      "wave": "2",
+      "mocks": [
+        {
+          "id": "cie_russia_mock_1",
+          "expected_total_marks": 20,
+          "paper_html": "public/units/cie_russia/mocks/cie_russia_mock_1_paper.html",
+          "ms_html": "public/units/cie_russia/mocks/cie_russia_mock_1_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/cie_russia/cie_russia_mock_1_markscheme.pdf"
+        },
+        {
+          "id": "cie_russia_mock_2",
+          "expected_total_marks": 20,
+          "paper_html": "public/units/cie_russia/mocks/cie_russia_mock_2_paper.html",
+          "ms_html": "public/units/cie_russia/mocks/cie_russia_mock_2_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/cie_russia/cie_russia_mock_2_markscheme.pdf"
+        },
+        {
+          "id": "cie_russia_mock_3",
+          "expected_total_marks": 40,
+          "paper_html": "public/units/cie_russia/mocks/cie_russia_mock_3_paper.html",
+          "ms_html": "public/units/cie_russia/mocks/cie_russia_mock_3_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/cie_russia/cie_russia_mock_3_markscheme.pdf"
+        }
+      ]
+    },
+    "cie_usa": {
+      "board": "cie_0470",
+      "option_code": "0470/0977",
+      "paper_archetype": "Depth",
+      "expected_total_marks": 20,
+      "spag_marks": 0,
+      "time_minutes": 60,
+      "wave": "2",
+      "mocks": [
+        {
+          "id": "cie_usa_mock_1",
+          "expected_total_marks": 20,
+          "paper_html": "public/units/cie_usa/mocks/cie_usa_mock_1_paper.html",
+          "ms_html": "public/units/cie_usa/mocks/cie_usa_mock_1_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/cie_usa/cie_usa_mock_1_markscheme.pdf"
+        },
+        {
+          "id": "cie_usa_mock_2",
+          "expected_total_marks": 20,
+          "paper_html": "public/units/cie_usa/mocks/cie_usa_mock_2_paper.html",
+          "ms_html": "public/units/cie_usa/mocks/cie_usa_mock_2_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/cie_usa/cie_usa_mock_2_markscheme.pdf"
+        },
+        {
+          "id": "cie_usa_mock_3",
+          "expected_total_marks": 40,
+          "paper_html": "public/units/cie_usa/mocks/cie_usa_mock_3_paper.html",
+          "ms_html": "public/units/cie_usa/mocks/cie_usa_mock_3_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/cie_usa/cie_usa_mock_3_markscheme.pdf"
+        }
+      ]
+    },
+    "cie_ww1": {
+      "board": "cie_0470",
+      "option_code": "0470/0977",
+      "paper_archetype": "Depth",
+      "expected_total_marks": 20,
+      "spag_marks": 0,
+      "time_minutes": 60,
+      "wave": "2",
+      "mocks": [
+        {
+          "id": "cie_ww1_mock_1",
+          "expected_total_marks": 20,
+          "paper_html": "public/units/cie_ww1/mocks/cie_ww1_mock_1_paper.html",
+          "ms_html": "public/units/cie_ww1/mocks/cie_ww1_mock_1_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/cie_ww1/cie_ww1_mock_1_markscheme.pdf"
+        },
+        {
+          "id": "cie_ww1_mock_2",
+          "expected_total_marks": 20,
+          "paper_html": "public/units/cie_ww1/mocks/cie_ww1_mock_2_paper.html",
+          "ms_html": "public/units/cie_ww1/mocks/cie_ww1_mock_2_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/cie_ww1/cie_ww1_mock_2_markscheme.pdf"
+        },
+        {
+          "id": "cie_ww1_mock_3",
+          "expected_total_marks": 40,
+          "paper_html": "public/units/cie_ww1/mocks/cie_ww1_mock_3_paper.html",
+          "ms_html": "public/units/cie_ww1/mocks/cie_ww1_mock_3_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/cie_ww1/cie_ww1_mock_3_markscheme.pdf"
+        }
+      ]
+    },
+    "igcse_edexcel_germany": {
+      "board": "edexcel_4hi1",
+      "option_code": "4HI1/01 Opt 3",
+      "paper_archetype": "P1",
+      "expected_total_marks": 30,
+      "spag_marks": 0,
+      "time_minutes": 45,
+      "wave": "2",
+      "mocks": [
+        {
+          "id": "igcse_edexcel_germany_mock_1",
+          "paper_html": "public/units/igcse_edexcel_germany/mocks/igcse_edexcel_germany_mock_1_paper.html",
+          "ms_html": "public/units/igcse_edexcel_germany/mocks/igcse_edexcel_germany_mock_1_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/igcse_edexcel_germany/igcse_edexcel_germany_mock_1_markscheme.pdf"
+        },
+        {
+          "id": "igcse_edexcel_germany_mock_2",
+          "paper_html": "public/units/igcse_edexcel_germany/mocks/igcse_edexcel_germany_mock_2_paper.html",
+          "ms_html": "public/units/igcse_edexcel_germany/mocks/igcse_edexcel_germany_mock_2_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/igcse_edexcel_germany/igcse_edexcel_germany_mock_2_markscheme.pdf"
+        },
+        {
+          "id": "igcse_edexcel_germany_mock_3",
+          "paper_html": "public/units/igcse_edexcel_germany/mocks/igcse_edexcel_germany_mock_3_paper.html",
+          "ms_html": "public/units/igcse_edexcel_germany/mocks/igcse_edexcel_germany_mock_3_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/igcse_edexcel_germany/igcse_edexcel_germany_mock_3_markscheme.pdf"
+        }
+      ]
+    },
+    "igcse_edexcel_cold_war": {
+      "board": "edexcel_4hi1",
+      "option_code": "4HI1/01 Opt 6",
+      "paper_archetype": "P1",
+      "expected_total_marks": 30,
+      "spag_marks": 0,
+      "time_minutes": 45,
+      "wave": "2",
+      "mocks": [
+        {
+          "id": "igcse_edexcel_cold_war_mock_1",
+          "paper_html": "public/units/igcse_edexcel_cold_war/mocks/igcse_edexcel_cold_war_mock_1_paper.html",
+          "ms_html": "public/units/igcse_edexcel_cold_war/mocks/igcse_edexcel_cold_war_mock_1_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/igcse_edexcel_cold_war/igcse_edexcel_cold_war_mock_1_markscheme.pdf"
+        },
+        {
+          "id": "igcse_edexcel_cold_war_mock_2",
+          "paper_html": "public/units/igcse_edexcel_cold_war/mocks/igcse_edexcel_cold_war_mock_2_paper.html",
+          "ms_html": "public/units/igcse_edexcel_cold_war/mocks/igcse_edexcel_cold_war_mock_2_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/igcse_edexcel_cold_war/igcse_edexcel_cold_war_mock_2_markscheme.pdf"
+        },
+        {
+          "id": "igcse_edexcel_cold_war_mock_3",
+          "paper_html": "public/units/igcse_edexcel_cold_war/mocks/igcse_edexcel_cold_war_mock_3_paper.html",
+          "ms_html": "public/units/igcse_edexcel_cold_war/mocks/igcse_edexcel_cold_war_mock_3_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/igcse_edexcel_cold_war/igcse_edexcel_cold_war_mock_3_markscheme.pdf"
+        }
+      ]
+    },
+    "igcse_edexcel_ussr": {
+      "board": "edexcel_4hi1",
+      "option_code": "4HI1/01 Opt 4",
+      "paper_archetype": "P1",
+      "expected_total_marks": 30,
+      "spag_marks": 0,
+      "time_minutes": 45,
+      "wave": "2",
+      "mocks": [
+        {
+          "id": "igcse_edexcel_ussr_mock_1",
+          "paper_html": "public/units/igcse_edexcel_ussr/mocks/igcse_edexcel_ussr_mock_1_paper.html",
+          "ms_html": "public/units/igcse_edexcel_ussr/mocks/igcse_edexcel_ussr_mock_1_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/igcse_edexcel_ussr/igcse_edexcel_ussr_mock_1_markscheme.pdf"
+        },
+        {
+          "id": "igcse_edexcel_ussr_mock_2",
+          "paper_html": "public/units/igcse_edexcel_ussr/mocks/igcse_edexcel_ussr_mock_2_paper.html",
+          "ms_html": "public/units/igcse_edexcel_ussr/mocks/igcse_edexcel_ussr_mock_2_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/igcse_edexcel_ussr/igcse_edexcel_ussr_mock_2_markscheme.pdf"
+        },
+        {
+          "id": "igcse_edexcel_ussr_mock_3",
+          "paper_html": "public/units/igcse_edexcel_ussr/mocks/igcse_edexcel_ussr_mock_3_paper.html",
+          "ms_html": "public/units/igcse_edexcel_ussr/mocks/igcse_edexcel_ussr_mock_3_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/igcse_edexcel_ussr/igcse_edexcel_ussr_mock_3_markscheme.pdf"
+        }
+      ]
+    },
+    "igcse_edexcel_usa": {
+      "board": "edexcel_4hi1",
+      "option_code": "4HI1/02 Opt A",
+      "paper_archetype": "P2A",
+      "expected_total_marks": 30,
+      "spag_marks": 0,
+      "time_minutes": 45,
+      "wave": "2",
+      "mocks": [
+        {
+          "id": "igcse_edexcel_usa_mock_1",
+          "paper_html": "public/units/igcse_edexcel_usa/mocks/igcse_edexcel_usa_mock_1_paper.html",
+          "ms_html": "public/units/igcse_edexcel_usa/mocks/igcse_edexcel_usa_mock_1_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/igcse_edexcel_usa/igcse_edexcel_usa_mock_1_markscheme.pdf"
+        },
+        {
+          "id": "igcse_edexcel_usa_mock_2",
+          "paper_html": "public/units/igcse_edexcel_usa/mocks/igcse_edexcel_usa_mock_2_paper.html",
+          "ms_html": "public/units/igcse_edexcel_usa/mocks/igcse_edexcel_usa_mock_2_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/igcse_edexcel_usa/igcse_edexcel_usa_mock_2_markscheme.pdf"
+        },
+        {
+          "id": "igcse_edexcel_usa_mock_3",
+          "paper_html": "public/units/igcse_edexcel_usa/mocks/igcse_edexcel_usa_mock_3_paper.html",
+          "ms_html": "public/units/igcse_edexcel_usa/mocks/igcse_edexcel_usa_mock_3_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/igcse_edexcel_usa/igcse_edexcel_usa_mock_3_markscheme.pdf"
+        }
+      ]
+    },
+    "igcse_edexcel_medicine": {
+      "board": "edexcel_4hi1",
+      "option_code": "4HI1/02 Opt B",
+      "paper_archetype": "P2B",
+      "expected_total_marks": 30,
+      "spag_marks": 0,
+      "time_minutes": 45,
+      "wave": "2",
+      "mocks": [
+        {
+          "id": "igcse_edexcel_medicine_mock_1",
+          "paper_html": "public/units/igcse_edexcel_medicine/mocks/igcse_edexcel_medicine_mock_1_paper.html",
+          "ms_html": "public/units/igcse_edexcel_medicine/mocks/igcse_edexcel_medicine_mock_1_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/igcse_edexcel_medicine/igcse_edexcel_medicine_mock_1_markscheme.pdf"
+        },
+        {
+          "id": "igcse_edexcel_medicine_mock_2",
+          "paper_html": "public/units/igcse_edexcel_medicine/mocks/igcse_edexcel_medicine_mock_2_paper.html",
+          "ms_html": "public/units/igcse_edexcel_medicine/mocks/igcse_edexcel_medicine_mock_2_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/igcse_edexcel_medicine/igcse_edexcel_medicine_mock_2_markscheme.pdf"
+        },
+        {
+          "id": "igcse_edexcel_medicine_mock_3",
+          "paper_html": "public/units/igcse_edexcel_medicine/mocks/igcse_edexcel_medicine_mock_3_paper.html",
+          "ms_html": "public/units/igcse_edexcel_medicine/mocks/igcse_edexcel_medicine_mock_3_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/igcse_edexcel_medicine/igcse_edexcel_medicine_mock_3_markscheme.pdf"
+        }
+      ]
+    },
+    "igcse_edexcel_ww1": {
+      "board": "edexcel_4hi1",
+      "option_code": "4HI1/02 Opt A",
+      "paper_archetype": "P2A",
+      "expected_total_marks": 30,
+      "spag_marks": 0,
+      "time_minutes": 45,
+      "wave": "2",
+      "mocks": [
+        {
+          "id": "igcse_edexcel_ww1_mock_1",
+          "paper_html": "public/units/igcse_edexcel_ww1/mocks/igcse_edexcel_ww1_mock_1_paper.html",
+          "ms_html": "public/units/igcse_edexcel_ww1/mocks/igcse_edexcel_ww1_mock_1_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/igcse_edexcel_ww1/igcse_edexcel_ww1_mock_1_markscheme.pdf"
+        },
+        {
+          "id": "igcse_edexcel_ww1_mock_2",
+          "paper_html": "public/units/igcse_edexcel_ww1/mocks/igcse_edexcel_ww1_mock_2_paper.html",
+          "ms_html": "public/units/igcse_edexcel_ww1/mocks/igcse_edexcel_ww1_mock_2_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/igcse_edexcel_ww1/igcse_edexcel_ww1_mock_2_markscheme.pdf"
+        },
+        {
+          "id": "igcse_edexcel_ww1_mock_3",
+          "paper_html": "public/units/igcse_edexcel_ww1/mocks/igcse_edexcel_ww1_mock_3_paper.html",
+          "ms_html": "public/units/igcse_edexcel_ww1/mocks/igcse_edexcel_ww1_mock_3_markscheme.html",
+          "pdf_path": "public/pdfs/mocks/igcse_edexcel_ww1/igcse_edexcel_ww1_mock_3_markscheme.pdf"
+        }
+      ]
+    }
+  }
+}

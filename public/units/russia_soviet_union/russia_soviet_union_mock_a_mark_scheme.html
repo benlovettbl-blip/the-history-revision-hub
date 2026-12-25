@@ -1,152 +1,654 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="UTF-8">
-  <title>Option 30: Russia and the Soviet Union, 1917–41 (russia_soviet_union_mock_a) — Teacher Mark Scheme | HistoryStep</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="hs-ms-schema" content="canonical-v1">
+  <meta name="hs-ms-board" content="edexcel_1hi0">
+  <meta name="hs-ms-unit" content="russia_soviet_union">
+  <meta name="hs-ms-total-marks" content="52">
+  <meta name="hs-ms-spag-marks" content="4">
+  <title>Mock Paper A: The 1917 Revolutions &amp; Bolshevik Seizure of Power — Teacher Mark Scheme | HistoryStep</title>
   <style>
-    * { box-sizing: border-box; font-family: Arial, Helvetica, sans-serif; }
-    body { margin: 0 auto; padding: 20px; background: #f8fafc; color: #0f172a; max-width: 920px; }
-    .banner { background: #1e3a8a; color: #fff; padding: 18px 22px; border-radius: 8px; margin-bottom: 16px; }
-    .card { background: #fff; border: 1.5px solid #cbd5e1; border-radius: 7px; padding: 14px 18px; margin-bottom: 14px; page-break-inside: avoid; break-inside: avoid; }
-    .q-head { display: flex; justify-content: space-between; align-items: center; border-bottom: 1.5px solid #0f172a; padding-bottom: 5px; margin-bottom: 8px; }
-    .q-title { font-weight: 800; font-size: 0.96rem; color: #0f172a; text-transform: uppercase; }
-    .marks { background: #e2e8f0; color: #0f172a; border: 1px solid #94a3b8; padding: 2px 8px; border-radius: 4px; font-size: 0.78rem; font-weight: 800; }
-    .stem { font-weight: 700; font-size: 0.9rem; margin-bottom: 8px; line-height: 1.4; }
-    .ladder { background: #f1f5f9; border-left: 4px solid #0f172a; padding: 7px 11px; font-size: 0.8rem; line-height: 1.45; margin-bottom: 8px; }
-    .note-box { background: #fffbeb; border-left: 4px solid #b45309; padding: 6px 10px; font-size: 0.78rem; line-height: 1.4; margin-bottom: 8px; color: #451a03; }
-    .wagoll { background: #f8fafc; border: 1px solid #cbd5e1; padding: 10px 14px; border-radius: 5px; font-size: 0.85rem; line-height: 1.54; }
-    .wagoll p { margin: 0 0 8px 0; }
-    .wagoll p:last-child { margin-bottom: 0; }
-    .w-label { font-size: 0.74rem; font-weight: 800; text-transform: uppercase; color: #0f172a; margin-bottom: 5px; }
-    .spag-grid { width: 100%; border-collapse: collapse; font-size: 0.78rem; margin-top: 10px; }
-    .spag-grid th, .spag-grid td { border: 1px solid #cbd5e1; padding: 5px 8px; text-align: left; }
-    .spag-grid th { background: #0f172a; color: #fff; }
-    @page { size: A4 portrait; margin: 12mm 12mm 15mm 12mm; }
-    @media print { .no-print { display: none !important; } body { padding: 0; background: #fff; max-width: none; } }
+    *, *::before, *::after { box-sizing: border-box; }
+    @page { size: A4 portrait; margin: 11mm 12mm 13mm 12mm; }
+    body {
+      margin: 0 auto;
+      padding: 16px;
+      max-width: 210mm;
+      font-family: 'Inter', -apple-system, 'Segoe UI', Arial, sans-serif;
+      font-size: 8.6pt;
+      line-height: 1.42;
+      color: #0f172a;
+      background: #f1f5f9;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+    .no-print {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 10px;
+    }
+    .no-print a { color: #0f284e; text-decoration: none; font-weight: 700; font-size: 8.8pt; }
+    .no-print button {
+      background: #0f284e;
+      color: #ffffff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 8.4pt;
+      cursor: pointer;
+    }
+    .ms-sheet {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 16px 18px;
+    }
+    .ms-header {
+      background: #0f284e;
+      color: #ffffff;
+      border-radius: 5px;
+      padding: 13px 16px;
+      margin-bottom: 10px;
+      border-bottom: 4px solid #991b1b;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .ms-kicker {
+      font-size: 7pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #e2e8f0;
+      margin-bottom: 3px;
+    }
+    .ms-header h1 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 13.8pt;
+      font-weight: 700;
+      line-height: 1.22;
+      margin: 0 0 4px 0;
+      color: #ffffff;
+    }
+    .ms-sub { font-size: 8pt; color: #f1f5f9; }
+    .ms-code-box {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 4px;
+      padding: 6px 10px;
+      text-align: right;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ms-code-val { font-size: 11.5pt; font-weight: 900; line-height: 1.15; }
+    .ms-code-meta { font-size: 7.4pt; color: #f1f5f9; margin-top: 2px; font-weight: 600; }
+    .ms-overview {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #0f284e;
+      border-radius: 4px;
+      padding: 7px 11px;
+      font-size: 7.7pt;
+      color: #334155;
+      margin-bottom: 12px;
+      line-height: 1.38;
+    }
+    .ms-section-bar {
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 8.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 6px 11px;
+      border-radius: 4px;
+      margin: 12px 0 9px 0;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .ms-section-break { margin-top: 14px; }
+    .ms-sources-panel {
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      border-radius: 4px;
+      padding: 8px 11px;
+      margin-bottom: 11px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-panel-kicker {
+      font-size: 7.1pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0f284e;
+      margin-bottom: 6px;
+    }
+    .ms-src-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 9px;
+      margin-bottom: 6px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-src-card:last-child { margin-bottom: 0; }
+    .ms-src-label { font-size: 7.6pt; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
+    .ms-src-prov { font-weight: 500; color: #475569; font-style: italic; }
+    .ms-src-img-wrap { margin: 4px 0; text-align: center; }
+    .ms-src-img-wrap img { max-width: 100%; max-height: 145px; object-fit: contain; border: 1px solid #cbd5e1; border-radius: 2px; }
+    .ms-src-text { font-family: 'Lora', Georgia, 'Times New Roman', serif; font-size: 7.8pt; line-height: 1.4; color: #1e293b; }
+    .ms-question {
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      background: #ffffff;
+    }
+    .ms-keep-together { break-inside: avoid; page-break-inside: avoid; }
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 2px solid #0f284e;
+      padding-bottom: 4px;
+      margin-bottom: 7px;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .q-header h2 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 10.6pt;
+      font-weight: 700;
+      color: #0f284e;
+      margin: 0;
+    }
+    .marks-badge {
+      background: #991b1b;
+      color: #ffffff;
+      font-size: 7pt;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .q-stem {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3.5px solid #0f284e;
+      padding: 6px 9px;
+      border-radius: 3px;
+      margin-bottom: 7px;
+      line-height: 1.38;
+      break-inside: avoid;
+      break-after: avoid;
+    }
+    .ms-stimulus {
+      font-size: 7.7pt;
+      color: #334155;
+      margin: 0 0 7px 0;
+      padding: 4px 8px;
+      background: #f8fafc;
+      border: 1px dashed #94a3b8;
+      border-radius: 3px;
+    }
+    .ms-followup-stems {
+      border: 1px solid #64748b;
+      border-radius: 3px;
+      overflow: hidden;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      font-weight: 700;
+      color: #1e293b;
+      break-inside: avoid;
+    }
+    .ms-followup-stems div { padding: 3.5px 8px; border-bottom: 1px solid #cbd5e1; background: #f8fafc; }
+    .ms-followup-stems div:last-child { border-bottom: none; }
+    .ms-rubric-table, .ms-spag-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 0 5px 0;
+      font-size: 7.4pt;
+      line-height: 1.32;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-rubric-table th, .ms-spag-table th {
+      background: #0f284e;
+      color: #ffffff;
+      text-align: left;
+      padding: 4px 6px;
+      font-size: 7.1pt;
+      font-weight: 700;
+      border: 1px solid #0f284e;
+    }
+    .ms-rubric-table td, .ms-spag-table td {
+      padding: 4px 6px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+    .ms-lvl { font-weight: 800; white-space: nowrap; color: #0f172a; }
+    .ms-mks { font-weight: 700; text-align: center; white-space: nowrap; color: #0f284e; }
+    .ms-ceiling-note {
+      font-size: 7pt;
+      color: #475569;
+      margin: 0 0 7px 0;
+      line-height: 1.32;
+      font-style: italic;
+    }
+    .ms-indicative {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 10px;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      line-height: 1.35;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-box-label {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0f284e;
+      margin-bottom: 3px;
+    }
+    .ms-indicative ul { margin: 0; padding-left: 15px; }
+    .ms-indicative li { margin-bottom: 2px; }
+    .ms-indicative li:last-child { margin-bottom: 0; }
+    .ms-wagoll {
+      background: #fffdfb;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #991b1b;
+      border-radius: 3px;
+      padding: 8px 11px;
+      margin-bottom: 4px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-wagoll-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 3px;
+      margin-bottom: 5px;
+      gap: 8px;
+    }
+    .ms-wagoll-badge {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #991b1b;
+    }
+    .ms-wagoll-wc { font-size: 6.8pt; font-weight: 700; color: #64748b; white-space: nowrap; }
+    .ms-wagoll-prose {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 8.3pt;
+      line-height: 1.44;
+      color: #1e293b;
+    }
+    .ms-wagoll-prose p { margin: 0 0 6px 0; }
+    .ms-wagoll-prose p:last-child { margin-bottom: 0; }
+    .ms-option-block {
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px dashed #94a3b8;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-option-block:first-of-type { margin-top: 6px; }
+    .ms-option-head {
+      font-size: 8.1pt;
+      color: #0f284e;
+      margin: 0 0 5px 0;
+      line-height: 1.32;
+    }
+    .ms-footer {
+      border-top: 1px solid #cbd5e1;
+      padding-top: 6px;
+      margin-top: 10px;
+      font-size: 6.9pt;
+      color: #475569;
+      text-align: center;
+      line-height: 1.35;
+    }
+    @media print {
+      body { padding: 0; max-width: none; background: #ffffff; }
+      .no-print { display: none !important; }
+      .ms-sheet { border: none; border-radius: 0; padding: 0; }
+      .ms-section-break { page-break-before: auto; break-before: auto; }
+    }
   </style>
 </head>
-<body>
-  <div class="no-print" style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
-    <a href="/?unit=russia_soviet_union&view=mock-exams" style="color:#0f172a;text-decoration:none;font-weight:700;">&larr; Back to Mock Exams Hub</a>
-    <button onclick="window.print()" style="background:#0f172a;color:#fff;border:none;padding:8px 14px;border-radius:5px;font-weight:700;cursor:pointer;">Print Mark Scheme</button>
+<body data-department-name="The History Department">
+  <div class="no-print">
+    <a href="/?unit=russia_soviet_union&amp;view=mock-exams">&larr; Back to Mock Exams Hub</a>
+    <button type="button" onclick="window.print()">Print / Save A4 PDF</button>
   </div>
 
-  <div class="banner" data-department-name="The History Department">
-    <div style="font-size: 0.75rem; font-weight: 800; text-transform: uppercase; color: #fde68a; letter-spacing: 0.06em;">
-      <span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Independent Practice Paper (Not endorsed by Pearson Education Ltd)
+  <div class="ms-sheet">
+    <header class="ms-header">
+      <div>
+        <div class="ms-kicker"><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Pearson Edexcel GCSE (9–1) History (1HI0)</div>
+        <h1>Mock Paper A: The 1917 Revolutions &amp; Bolshevik Seizure of Power — Teacher Mark Scheme</h1>
+        <div class="ms-sub">Russia and the Soviet Union, 1917–41 &bull; Boundary: 1917–41</div>
+      </div>
+      <div class="ms-code-box">
+        <div class="ms-code-val">1HI0/30</div>
+        <div class="ms-code-meta">52 Marks (48 Content + 4 SPaG)</div>
+        <div class="ms-code-meta">1 hour 30 minutes</div>
+      </div>
+    </header>
+
+    <div class="ms-overview">
+      <strong>Examiner Marking Principles:</strong> Apply positive best-fit marking across Section A (16 marks) and Section B (36 marks, including 4 SPaG on Question 3d). Zero own knowledge is credited on Question 1; Question 3(b) assesses interpretations only; Question 3(d) requires both interpretations plus comment on how views are conveyed.
     </div>
-    <h1 style="margin: 4px 0; font-size: 1.32rem;">Paper 3 Option 30 Mock Paper A: The 1917 Revolutions &amp; Bolshevik Seizure of Power &mdash; Teacher Mark Scheme &amp; Grade 9 WAGOLLs</h1>
-    <div style="font-size: 0.85rem; color: #e2e8f0;">
-      Paper 3 (1HI0/30) &bull; Option 30: Russia and the Soviet Union, 1917–41 &bull; 52 Marks Total (48 + 4 SPaG) &bull; 1 hour 30 minutes
+
+    <section class="ms-section">
+    <div class="ms-section-bar">Section A: Modern Depth Study — Russia and the Soviet Union, 1917–41 (16 Marks)</div>
+    <div class="ms-sources-panel">
+      <div class="ms-panel-kicker">Sources &amp; Interpretations Reference</div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Source A <span class="ms-src-prov">&mdash; Contemporary photograph taken on Nevsky Prospekt, Petrograd, February 1917 (Public Domain).</span></div>
+          <div class="ms-src-img-wrap"><img src="../../images/russia_soviet_union/l01_b2_womens_day_petrograd.jpg" alt="Source A"></div>
+          <div class="ms-src-text">Demonstrators marching beside stopped city trams beneath a Russian banner reading “Comrades Workers and Soldiers, Support Our Demands.”</div>
+        </div>
     </div>
+    <article class="ms-question ms-keep-together" data-q-id="1" data-rubric-key="edexcel_1hi0.p3_q1_inference_4m">
+      <div class="q-header">
+        <h2>Question 1 — Source A Inference</h2>
+        <span class="marks-badge">4 Marks &bull; AO3: 4 marks (2 × 2m, 0 SPaG)</span>
+      </div>
+      <div class="q-stem">Give two things you can infer from Source A about the protests in Petrograd in February 1917.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Source A Inference Marking Grid">
+        <thead><tr><th style="width:14%;">Element</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">No credit</td><td class="ms-mks">0</td><td>Copies or paraphrases the source without making an inference, or relies on outside knowledge.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Inference</td><td class="ms-mks">1 per</td><td>Valid deduction in the candidate's own words going beyond what is literally stated (up to 2 marks).</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Support</td><td class="ms-mks">1 per</td><td>Relevant short quotation or concrete detail from Source A supporting that inference (up to 2 marks).</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Award 1m for a valid inference in the pupil's own words + 1m for a supporting detail/quote from Source A (twice). Zero credit for own knowledge or provenance.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Valid inference: ordinary women played a central role driving mass demonstrations on Nevsky Prospekt.</li>
+            <li>Support: crowds of women in headscarves packing the wide street alongside halted city trams.</li>
+            <li>Valid inference: protesters actively sought to win armed soldiers and factory workers onto their side.</li>
+            <li>Support: raised banner reading “Comrades Workers and Soldiers, Support Our Demands.”</li>
+            <li>Zero credit for outside knowledge about Tsarist abdication, Vyborg factories, or later 1917 events.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_inference_4" data-marks="4" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 4/4 Marks</span>
+            <span class="ms-wagoll-wc">66 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Inference 1: Ordinary women played a central role in driving mass protests across Petrograd. Details in the source: Source A shows large crowds of women filling the wide street beside stopped city trams.</p>
+            <p>Inference 2: Protest leaders actively tried to win soldiers and male workers onto their side. Details in the source: Demonstrators carry a prominent raised banner reading “Comrades Workers and Soldiers, Support Our Demands.”</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="2" data-rubric-key="edexcel_1hi0.p3_q2_explain_12m">
+      <div class="q-header">
+        <h2>Question 2 — Causation (“Explain why...”)</h2>
+        <span class="marks-badge">12 Marks &bull; AO1: 6 marks • AO2: 6 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Explain why the Provisional Government lost support in Russia between February and October 1917.</div>
+      <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> Continuation of the First World War and the June Offensive &bull; ‘Dual Control’, Soviet Order Number 1 and the Kornilov Revolt <em>(plus information of your own)</em></div>
+      
+      <table class="ms-rubric-table" aria-label="Explain Why (Modern Depth Study) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–3</td><td>Simple or generalised comment on causation; limited, unspecific historical knowledge.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">4–6</td><td>Identifies and describes relevant reasons using accurate detail, but analytical links remain implicit.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">7–9</td><td>Explains causes clearly using accurate, relevant knowledge. Note: fewer than three aspects of content caps responses at 8/12.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">10–12</td><td>Analytical explanation with a consistent line of reasoning across at least three distinct aspects, supported by precise, wide-ranging knowledge.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Three-aspect ceiling: fewer than three distinct aspects caps responses at Level 3 (max 8/12). Note (Summer 2025+): live Paper 3 offers Q2(a) OR Q2(b) — candidates answer ONE.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Milyukov’s pledge to keep fighting and Kerensky’s disastrous June Offensive sparked mutinies and desertions.</li>
+            <li>Ongoing war drained coal, railways, and wages, fuelling deep war weariness in cities and garrisons.</li>
+            <li>Dual Control split power with the Petrograd Soviet; Soviet Order Number 1 weakened officer control.</li>
+            <li>August 1917 Kornilov Revolt panicked Kerensky into arming forty thousand Bolshevik Red Guards.</li>
+            <li>Third aspect: delayed land reform pushed peasants to seize noble estates illegally across the countryside.</li>
+            <li>Urban factory closures and shrinking bread rations pushed workers towards Bolshevik slogans.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_12m_explain" data-marks="12" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 12/12 Marks</span>
+            <span class="ms-wagoll-wc">256 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One reason the Provisional Government lost support between February and October 1917 was continuing the First World War. Foreign Minister Pavel Milyukov promised Britain and France that Russia would keep fighting, and Alexander Kerensky’s June Offensive collapsed rapidly amid heavy casualties, mutinies, and mass desertions. As families endured soaring prices and fuel shortages while half a million men fled or died, anger turned front-line troops and urban garrisons sharply away from ministers. Therefore, refusing to end the war directly caused the Provisional Government to lose support.</p>
+            <p>A second reason was structural weakness caused by Dual Control and the August 1917 Kornilov Revolt. Forced to share authority with the Petrograd Soviet, whose Soviet Order Number 1 stripped officers of unchecked discipline over soldiers, ministers looked helpless whenever Soviet delegates blocked decrees. Worse still, when General Lavr Kornilov marched cavalry towards Petrograd in August, Kerensky panicked and issued forty thousand rifles to freed Bolshevik Red Guards. Defeating Kornilov discredited right-wing generals while leaving armed Bolsheviks ready to act, so Dual Control and Kornilov directly eroded government support.</p>
+            <p>A third reason was failing to solve peasant land hunger and daily urban bread shortages. Insisting only an elected Constituent Assembly could legalise land reform, Kadet ministers told villages to wait, prompting peasants to burn manor houses and seize noble estates illegally anyway. Simultaneously, factory lockouts and shrinking daily bread rations pushed hungry workers away from moderate socialists towards Bolshevik promises of immediate peace, bread, and land. Consequently, worsening living standards completed the Provisional Government’s loss of support by October 1917.</p>
+          </div>
+        </div>
+    </article>
+  </section>
+
+  <section class="ms-section ms-section-break">
+    <div class="ms-section-bar">Section B: Sources &amp; Interpretations — October 1917 Takeover (36 Marks incl. 4 SPaG)</div>
+    <div class="ms-sources-panel">
+      <div class="ms-panel-kicker">Sources &amp; Interpretations Reference</div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Source B <span class="ms-src-prov">&mdash; Official group photograph outside the Vulkan engineering works, Petrograd, October 1917 (Public Domain).</span></div>
+          <div class="ms-src-img-wrap"><img src="../../images/russia_soviet_union/l03_b3_red_guards_factory.jpg" alt="Source B"></div>
+          <div class="ms-src-text">Armed factory workers holding rifles and machine guns beneath their Red Guard militia banner.</div>
+        </div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Source C <span class="ms-src-prov">&mdash; Diary and recollections of a Petrograd garrison soldier near the Smolny Institute, November 1917.</span></div>
+          
+          <div class="ms-src-text">“Nobody inside our Pavlovsky barracks wanted to die for Kerensky after the failed June Offensive and bread cuts. At the Smolny meetings, Bolshevik speakers shouted Lenin’s clear promises: Peace immediately, Land for the villages, and Bread via the Soviets! Meanwhile our officers sat helplessly behind locked doors; when Trotsky’s Military Revolutionary Committee guards calmly marched across the bridges on 25 October, whole regiments simply stayed in barracks or joined the takeover without firing a shot.”</div>
+        </div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Interpretation 1 <span class="ms-src-prov">&mdash; Richard Pipes, history of the Russian Revolution (1995).</span></div>
+          
+          <div class="ms-src-text">“The October Revolution was not an inevitable mass uprising but a disciplined military coup driven by Lenin’s ruthless determination and Trotsky’s tactical organisation. While rival Mensheviks and Socialist Revolutionaries argued endlessly, Lenin’s April Theses gave Bolsheviks unforgettable slogans and forced hesitating comrades to act, while Trotsky used the Military Revolutionary Committee to seize key bridges, telegraphs, and stations overnight.”</div>
+        </div>
+      <div class="ms-src-card">
+          <div class="ms-src-label">Interpretation 2 <span class="ms-src-prov">&mdash; Sheila Fitzpatrick, social history of 1917 (1994).</span></div>
+          
+          <div class="ms-src-text">“Bolshevik triumph in October owed far less to master conspirators than to popular radicalisation and the total collapse of Provisional Government authority. Exhausted workers, starving city crowds, and rebellious garrison soldiers abandoned Kerensky after the June Offensive and Kornilov fiasco, turning the Petrograd Soviet and factory committees decisively leftward so power practically fell into Bolshevik hands.”</div>
+        </div>
+    </div>
+    <article class="ms-question" data-q-id="3a" data-rubric-key="edexcel_1hi0.p3_q3a_utility_8m">
+      <div class="q-header">
+        <h2>Question 3(a) — Source Utility (Sources B &amp; C)</h2>
+        <span class="marks-badge">8 Marks &bull; AO3: 8 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">How useful are Sources B and C for an enquiry into the reasons why the Bolsheviks succeeded in seizing power in October 1917? Explain your answer, using Sources B and C and your knowledge of the historical context.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Source Utility (Sources B &amp; C) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple judgement on usefulness based on undeveloped content comments or generic provenance labels, with minimal contextual link.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–5</td><td>Judgement supported by valid comments on content and/or provenance plus accurate contextual knowledge; may be uneven across Sources B and C.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 3</td><td class="ms-mks">6–8</td><td>Developed judgement on usefulness for BOTH Sources B and C, integrating specific content, active provenance evaluation tied to the enquiry, and precise contextual knowledge.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Best-fit across Content, specific Provenance (Nature, Origin, or Purpose affecting value for the enquiry), and qualitative Own Knowledge. Do NOT compare the two sources or write an overall conclusion.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Source B content: shows armed Vulkan factory Red Guards with Maxim machine guns, rifles, and militia banner.</li>
+            <li>Source B context/provenance: confirms MRC commanded twenty thousand armed workers, though posed unit photo hides wider public apathy.</li>
+            <li>Source C content: garrison soldiers refused to fight for Kerensky after June Offensive losses and bread cuts.</li>
+            <li>Source C content: highlights Lenin’s Peace, Bread, and Land slogans rallying troops near the Smolny Institute.</li>
+            <li>Source C provenance/context: candid November 1917 barracks recollection matches Kerensky fleeing past neutral regiments, though omits rural unrest.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_utility_8" data-marks="8" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 8/8 Marks</span>
+            <span class="ms-wagoll-wc">211 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>Source B is very useful for showing the armed readiness that helped the Bolsheviks take Petrograd in October 1917. The photograph shows dozens of uniformed and civilian factory workers at the Vulkan engineering works carrying rifles and machine guns under a painted Red Guard banner, proving they held deadly modern weapons rather than forming an unarmed mob. As an official group photograph taken for unit pride, it is carefully staged and cannot measure wider reluctance across the whole city. However, own knowledge confirms Leon Trotsky’s Military Revolutionary Committee organised twenty thousand armed Red Guards alongside Kronstadt sailors, occupying key bridges and stations smoothly.</p>
+            <p>Source C is also very useful for explaining why Petrograd’s army garrison stopped defending the Provisional Government. Written by a garrison soldier in November 1917, the diary recalls barracks refusing to die for Kerensky after the disastrous June Offensive and severe bread cuts, while Bolshevik speakers shouted Lenin’s clear promises of peace, land, and bread. Because it is a personal recollection written straight after events rather than state propaganda, its candid tone makes it trustworthy, though one barracks cannot speak for rural peasants across southern Russia. Own knowledge backs it up closely: when Trotsky’s guards moved overnight, regular regiments stayed neutral and Kerensky fled in a borrowed car.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question ms-keep-together" data-q-id="3b" data-rubric-key="edexcel_1hi0.p3_q3b_interp_diff_4m">
+      <div class="q-header">
+        <h2>Question 3(b) — Main Difference Between Interpretations</h2>
+        <span class="marks-badge">4 Marks &bull; AO4: 4 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">What is the main difference between these views? Explain your answer, using details from both interpretations.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Main Difference Between Interpretations Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Identifies a vague or surface difference (or quotes contrasting snippets without defining the overall difference of view).</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Clearly defines the main overarching difference of view or emphasis, supported with brief targeted details or quotes from BOTH interpretations.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Refer strictly to Interpretations 1 and 2 (not Sources B/C). Zero marks for provenance or own knowledge.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Core clash: deliberate leadership coup versus government collapse and popular radicalisation.</li>
+            <li>Interpretation 1 stresses “disciplined military coup” led by Lenin’s April Theses and Trotsky’s MRC.</li>
+            <li>Interpretation 2 stresses “total collapse of Provisional Government authority” after June Offensive and Kornilov.</li>
+            <li>Zero credit for provenance commentary or own contextual knowledge on Q3(b).</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_interp_diff_4" data-marks="4" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 4/4 Marks</span>
+            <span class="ms-wagoll-wc">82 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>The main difference is whether Bolshevik success came from tight party planning or from government collapse and mass anger. Interpretation 1 describes October 1917 as a “disciplined military coup” driven by Lenin’s slogans and Trotsky using the Military Revolutionary Committee to capture bridges, telegraphs, and stations. By contrast, Interpretation 2 argues victory owed far less to conspirators and instead came from “total collapse of Provisional Government authority” as exhausted soldiers and workers pushed the Soviet leftward so power fell into Bolshevik hands.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question ms-keep-together" data-q-id="3c" data-rubric-key="edexcel_1hi0.p3_q3c_interp_why_4m">
+      <div class="q-header">
+        <h2>Question 3(c) — Why Interpretations Differ</h2>
+        <span class="marks-badge">4 Marks &bull; AO4: 4 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Suggest one reason why Interpretations 1 and 2 give different views about the reasons why the Bolsheviks succeeded in seizing power in October 1917. You may use Sources B and C to help explain your answer.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Why Interpretations Differ Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–2</td><td>Simple matching assertion (such as &quot;Interp 1 used Source B&quot;), repeats Q3(b), or guesses generic author bias/date.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">3–4</td><td>Explains why historians reached different views by explicitly linking specific details from Sources B and C (or differing focus) to the arguments in BOTH interpretations.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Best route for 4/4: link concrete details from Sources B and C directly to the contrasting claims in Interpretations 1 and 2. Generic author bias/nationality claims are capped at Level 1.</div>
+      
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Historians reached differing views because they placed weight on different aspects of primary evidence.</li>
+            <li>Interpretation 1 aligns with Source B’s armed, organised Red Guard militia drilling under Trotsky’s MRC.</li>
+            <li>Interpretation 1 also echoes Source C’s brief reference to Smolny speakers pushing Lenin’s slogans.</li>
+            <li>Interpretation 2 aligns with Source C’s wider evidence of starving barracks refusing to fight for Kerensky.</li>
+            <li>Avoid generic author bias, nationality, or publication-date guesses (capped at Level 1).</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_interp_why_4" data-marks="4" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 4/4 Marks</span>
+            <span class="ms-wagoll-wc">87 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One reason Interpretations 1 and 2 differ is that each historian gave greater weight to different primary evidence in Sources B and C. Interpretation 1 emphasises armed tactical planning and strong leadership, matching Source B’s photograph of organised, heavily armed Red Guards operating under Trotsky’s banner and Source C’s mention of decisive agitation near the Smolny. Interpretation 2 instead stresses popular exhaustion and crumbling authority seen in Source C, where angry soldiers rejected Kerensky over bread cuts and the failed June Offensive and refused to defend officers.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="3d" data-rubric-key="edexcel_1hi0.p3_q3d_interp_verdict_16m_spag">
+      <div class="q-header">
+        <h2>Question 3(d) — Evaluative Judgement (Interpretation 1)</h2>
+        <span class="marks-badge">16 Marks + 4 SPaG &bull; AO4: 16 marks • +4 SPaG</span>
+      </div>
+      <div class="q-stem">How far do you agree with Interpretation 1 about the reasons why the Bolsheviks succeeded in seizing power in October 1917? Explain your answer, using both interpretations and your knowledge of the historical context.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Evaluate Interpretations (+4 SPaG) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–4</td><td>Simple agreement or disagreement with little supporting detail or surface paraphrase only.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">5–8</td><td>Evaluates mainly one interpretation or uses limited contextual knowledge to support assertions.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">9–12</td><td>Evaluates BOTH interpretations using accurate contextual knowledge and reaches a reasoned judgement, though comment on how views are conveyed may be thin or missing.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">13–16</td><td>Sustained, criteria-led judgement weighing BOTH interpretations with rich own knowledge and explicit explanation of HOW each historian conveys their view (tone, language, or emphasis).</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Level 4 requires evaluating BOTH interpretations with precise own knowledge AND indicating HOW each author conveys their view (tone, language, emphasis, or selection of details). Do NOT critique Sources B &amp; C provenance.</div>
+      <table class="ms-spag-table" aria-label="SPaG Performance Grid (0–4 Marks)">
+        <thead><tr><th style="width:12%;text-align:center;">SPaG</th><th>SPaG Performance Grid (0–4 Marks)</th></tr></thead>
+        <tbody>
+          <tr style="background:#ffffff;"><td class="ms-mks" style="width:12%;">0</td><td>No rewardable material, or response does not meet the threshold criteria for SPaG.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-mks" style="width:12%;">1</td><td>Threshold performance: spelling and punctuation are reasonably accurate and meaning is generally clear, though specialist terms are limited.</td></tr>
+          <tr style="background:#ffffff;"><td class="ms-mks" style="width:12%;">2–3</td><td>Intermediate performance: spelling and punctuation show considerable accuracy, meaning is consistently clear, and a sound range of historical terms is used.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-mks" style="width:12%;">4</td><td>High performance: spelling and punctuation are consistently accurate with effective control of grammar, using a wide range of specialist historical terms naturally.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-indicative" data-indicative-count="5">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Richard Pipes conveys deliberate control through sharp phrases: “disciplined military coup” and “ruthless determination”.</li>
+            <li>Evidence for Interp 1: Lenin’s April Theses, overcoming Zinoviev and Kamenev, Trotsky’s MRC seizing bridges and telegraphs.</li>
+            <li>Sheila Fitzpatrick conveys deeper social collapse through phrasing: “power practically fell into Bolshevik hands”.</li>
+            <li>Evidence for Interp 2: Dual Control, Soviet Order Number 1, June Offensive failures, inflation, and Kornilov arming Reds.</li>
+            <li>Balanced criteria-led verdict: collapse created the opening, yet Lenin and Trotsky turned unrest into a durable takeover.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_interp_verdict_16" data-marks="16" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 16/16 (+4 SPaG) Marks</span>
+            <span class="ms-wagoll-wc">356 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>I partly agree with Interpretation 1 that Lenin and Trotsky’s leadership and organisation decided Bolshevik success in October 1917, though Richard Pipes understates how badly the Provisional Government had already collapsed around them.</p>
+            <p>On the one hand, Interpretation 1 gives a strong argument backed by concrete evidence from 1917. Pipes chooses crisp, decisive phrasing such as “disciplined military coup” and “ruthless determination” to highlight tight Bolshevik control while rivals hesitated. Returning to Petrograd in April 1917, Lenin shocked even his own party with the April Theses, refusing cooperation with ministers and offering simple promises of peace, bread, and land plus all power to the Soviets. Even after the July Days setback forced him into hiding, Lenin pressed relentlessly for immediate action and overruled cautious leaders Zinoviev and Kamenev. Equally crucial was Leon Trotsky, chairman of both the Petrograd Soviet and its Military Revolutionary Committee. Trotsky deployed Red Guards and Kronstadt sailors methodically overnight on 24–25 October to capture bridges, railway stations, post offices, and telegraph exchanges before the Congress of Soviets opened.</p>
+            <p>On the other hand, Interpretation 2 convincingly shows that Bolshevik planning succeeded so easily only because moderate rule had hollowed out from within. Sheila Fitzpatrick uses broader social phrasing such as “power practically fell into Bolshevik hands” to stress deep popular anger beneath party tactics. Under Dual Control and Soviet Order Number 1, ministers lacked loyal garrison troops from March onwards. Kerensky angered peasants by stalling land reform, alienated soldiers with the disastrous June Offensive, and failed to halt soaring inflation and freezing bread queues. Above all, when General Kornilov marched towards Petrograd in August 1917, Kerensky panicked and handed factory workers forty thousand rifles, arming the exact militias that soon surrounded the Winter Palace.</p>
+            <p>Overall, judging by what turned widespread crisis into lasting state power, Interpretation 2 explains why the Provisional Government fell so cheaply, while Interpretation 1 explains why the Bolsheviks specifically seized the prize. Without deep government collapse and mass anger, Trotsky’s guards could never have defeated a loyal army; yet without Lenin’s relentless urgency and Trotsky’s disciplined takeover, popular unrest might easily have ended in confusion rather than Bolshevik rule.</p>
+          </div>
+        </div>
+    </article>
+  </section>
+
+    <footer class="ms-footer">
+      HistoryStep • Independent Practice Resource (aligned to Pearson Edexcel GCSE History 1HI0) • Not affiliated with or endorsed by Pearson Education Ltd.
+    </footer>
   </div>
-
-  
-    <div class="card">
-      <div class="q-head">
-        <span class="q-title">Question 1 • Source A Inference</span>
-        <span class="marks">4 Marks (AO3)</span>
-      </div>
-      <div class="stem">Give two things you can infer from Source A about the protests in Petrograd in February 1917.</div>
-      <div class="ladder"><strong>Marking Rule (4 Marks):</strong> Award 1m per valid inference in the pupil’s own words (up to 2m) + 1m per supporting detail quoted or closely referenced from Source A (up to 2m). Zero own knowledge credited.</div>
-      <div class="note-box"><strong>Examiner Standardisation Guidance:</strong> Accept inferences supported by visual/banner details on women’s leadership and attempts to win soldiers’ support (0 own knowledge).</div>
-      <div class="wagoll">
-        <div class="w-label">Grade 9 Exemplar Model Answer:</div>
-        <p><strong>(i) Inference:</strong> Ordinary working-class women played a central role in mobilising mass street demonstrations across central Petrograd. <em>Detail:</em> Source A shows crowds of women in headscarves packing the wide street alongside halted city trams during International Women’s Day protests.</p><p><strong>(ii) Inference:</strong> Protest leaders actively appealed for armed soldiers and male factory workers to join their movement. <em>Detail:</em> Demonstrators carry a prominent raised Russian banner reading “Comrades Workers and Soldiers, Support Our Demands.”</p>
-      </div>
-    </div>
-
-  
-    <div class="card">
-      <div class="q-head">
-        <span class="q-title">Question 2 • Causation (&quot;Explain why...&quot;)</span>
-        <span class="marks">12 Marks (AO1/AO2)</span>
-      </div>
-      <div class="stem">Explain why the Provisional Government lost support in Russia between February and October 1917. Stimulus: Continuation of the First World War and the June Offensive · ‘Dual Control’, Soviet Order Number 1 and the Kornilov Revolt + own knowledge.</div>
-      <div class="ladder"><strong>Level 1 (1–3m):</strong> Simple/generalised answer. <strong>Level 2 (4–6m):</strong> Explains causes descriptively or relies narrowly on stimulus (max 8m if &lt;3 aspects). <strong>Level 3 (7–9m):</strong> Analytical explanation with specific contextual detail. <strong>Level 4 (10–12m):</strong> Sustained, prioritised causation across 3 distinct aspects (2 stimulus + 1 own) using precise historical knowledge.</div>
-      <div class="note-box"><strong>Examiner Standardisation Guidance:</strong> Develop both stimulus bullets plus a distinct 3rd factor (delayed land redistribution &amp; urban bread/inflation crisis).</div>
-      <div class="wagoll">
-        <div class="w-label">Grade 9 Exemplar Model Answer:</div>
-        <p>First, the Provisional Government fatally alienated front-line soldiers and townspeople by continuing an exhausting, unpopular First World War. Foreign Minister Pavel Milyukov promised Britain and France that Russia would fight on to victory, and Alexander Kerensky’s disastrous June Offensive against Germany collapsed within days amid heavy losses, mass mutinies, and desertions. Because families endured rising inflation and severe coal shortages while half a million men died or fled in summer 1917, deep war weariness turned army garrisons sharply against Kerensky’s coalition.</p><p>Second, structural weakness created by “Dual Control” and the August 1917 Kornilov Revolt wrecked Kerensky’s remaining authority. Forced to share Petrograd with the Petrograd Soviet—whose Soviet Order Number 1 stripped officers of unchecked discipline over garrison troops—ministers looked helpless whenever Soviet delegates vetoed government decrees. Worse still, when army commander General Lavr Kornilov marched cavalry toward Petrograd in August 1917, Kerensky panicked and issued 40,000 rifles to freed Bolshevik Red Guards. Defeating Kornilov discredited right-wing generals while leaving armed Bolshevik militias ready to strike inside the capital.</p><p>Finally, failing to solve peasant land hunger and daily urban bread shortages guaranteed opposition across countryside and factories alike. Insisting that only an elected Constituent Assembly could legalise land reform, middle-class Kadet ministers ordered rural villages to wait—prompting peasants to burn manor houses and seize nobles’ estates illegally anyway. Simultaneously, factory lockouts and shrinking daily bread rations drove hungry workers away from Mensheviks and Socialist Revolutionaries toward Bolshevik promises of immediate land, workers’ control, and peace.</p>
-      </div>
-    </div>
-
-  
-    <div class="card">
-      <div class="q-head">
-        <span class="q-title">Question 3(a) • Source Utility (Sources B &amp; C)</span>
-        <span class="marks">8 Marks (AO3)</span>
-      </div>
-      <div class="stem">Study Sources B and C. How useful are Sources B and C for an enquiry into the reasons why the Bolsheviks succeeded in seizing power in October 1917? Explain your answer, using Sources B and C and your knowledge of the historical context.</div>
-      <div class="ladder"><strong>Level 1 (1–2m):</strong> Simple comments or uncontextualised provenance claims. <strong>Level 2 (3–5m):</strong> Evaluates content/context OR provenance in isolation. <strong>Level 3 (6–8m):</strong> Balanced utility evaluation of BOTH Sources B and C integrating content, specific provenance (Nature/Origin/Purpose affecting value), and precise contextual knowledge. No comparison needed.</div>
-      <div class="note-box"><strong>Examiner Standardisation Guidance:</strong> Integrate Source B (visual proof of armed Vulkan Red Guards &amp; MRC organisation vs staged unit photo limits) and Source C (candid garrison soldier insight into soldier morale, Lenin’s slogans &amp; Provisional Government isolation).</div>
-      <div class="wagoll">
-        <div class="w-label">Grade 9 Exemplar Model Answer:</div>
-        <p>Source B is very useful for showing the armed military readiness that enabled the Bolsheviks to seize Petrograd cleanly in October 1917. Visually, this photograph displays dozens of uniformed and civilian factory workers at the Vulkan engineering works armed with Maxim machine guns, revolvers, and long rifles beneath a bold painted Red Guard banner—proving workers held deadly modern weaponry rather than unorganised street mobs. Because a staged unit portrait naturally celebrates militia pride and cannot show overall reluctance across Petrograd’s wider population, historians cross-check context confirming Leon Trotsky’s Military Revolutionary Committee (MRC) commanded 20,000 armed Red Guards alongside Kronstadt sailors, seizing bridges and railway hubs smoothly.</p><p>Source C adds vital insight from the garrison troops whose neutrality decided the October takeover. Recorded in November 1917 by an ordinary Petrograd soldier immediately after events, it candidly reveals how Kerensky lost army loyalty following the June Offensive and shrinking bread rations, while Lenin’s punchy April Theses slogans (“Peace, Bread, and Land”) rallied soldiers inside the Smolny Institute. Although one barracks recollection omits rural peasant revolts across southern provinces, its informal testimony accurately verifies historical context: with regular regiments refusing to defend the Winter Palace against MRC guards, Kerensky fled in a borrowed car leaving military cadets isolated.</p>
-      </div>
-    </div>
-
-  
-    <div class="card">
-      <div class="q-head">
-        <span class="q-title">Question 3(b) • Main Difference Between Interpretations 1 &amp; 2</span>
-        <span class="marks">4 Marks (AO4)</span>
-      </div>
-      <div class="stem">Study Interpretations 1 and 2. They give different views about the reasons why the Bolsheviks succeeded in seizing power in October 1917. What is the main difference between these views?</div>
-      <div class="ladder"><strong>Level 1 (1–2m):</strong> Identifies surface difference without supporting detail from both interpretations. <strong>Level 2 (3–4m):</strong> Clearly identifies the fundamental difference of view supported by brief, targeted quotes or details from BOTH Interpretation 1 and Interpretation 2.</div>
-      <div class="note-box"><strong>Examiner Standardisation Guidance:</strong> Identify organised coup leadership by Lenin &amp; Trotsky vs structural Provisional Government collapse and popular radicalisation.</div>
-      <div class="wagoll">
-        <div class="w-label">Grade 9 Exemplar Model Answer:</div>
-        <p>The main difference concerns whether Bolshevik victory came from deliberate party organisation or from government collapse and radicalised mass sentiment. Interpretation 1 describes October 1917 as a “disciplined military coup” achieved by Lenin’s leadership and Trotsky’s Military Revolutionary Committee seizing key buildings. By contrast, Interpretation 2 contends Bolshevik triumph stemmed primarily from “total collapse of Provisional Government authority” after the June Offensive and Kornilov crisis pushed workers and soldiers leftward.</p>
-      </div>
-    </div>
-
-  
-    <div class="card">
-      <div class="q-head">
-        <span class="q-title">Question 3(c) • Why Interpretations 1 &amp; 2 Give Different Views</span>
-        <span class="marks">4 Marks (AO4)</span>
-      </div>
-      <div class="stem">Suggest one reason why Interpretations 1 and 2 give different views about the reasons why the Bolsheviks succeeded in seizing power in October 1917. You may use Sources B and C to help explain your answer.</div>
-      <div class="ladder"><strong>Level 1 (1–2m):</strong> Asserts simplistic matching ("Interp 1 used Source B") or guesses author bias. <strong>Level 2 (3–4m):</strong> Clearly explains why the historians reached contrasting views by linking explicit evidence/details from Sources B and C (or differing thematic emphasis) directly to both interpretations.</div>
-      <div class="note-box"><strong>Examiner Standardisation Guidance:</strong> Link Source B (armed MRC Red Guard readiness) to Interp 1 and Source C (garrison refusal to fight for Kerensky + war/bread anger) to Interp 2.</div>
-      <div class="wagoll">
-        <div class="w-label">Grade 9 Exemplar Model Answer:</div>
-        <p>The interpretations differ because each historian placed different emphasis on the primary evidence in Sources B and C. Interpretation 1 highlights armed tactical preparation and centralised Bolshevik leadership—matching Source B’s evidence of heavily armed Red Guard militias drilled under Trotsky’s Military Revolutionary Committee and Source C’s mention of decisive agitation at the Smolny. Interpretation 2 instead concentrates on Kerensky’s crumbling military support and soldier exhaustion seen across Source C, where entire regiments refused to defend the Provisional Government.</p>
-      </div>
-    </div>
-
-  
-    <div class="card">
-      <div class="q-head">
-        <span class="q-title">Question 3(d) • Evaluative Judgement (Interpretation 1)</span>
-        <span class="marks">16 Marks (AO4) + 4 SPaG</span>
-      </div>
-      <div class="stem">How far do you agree with Interpretation 1 about the reasons why the Bolsheviks succeeded in seizing power in October 1917? Explain your answer, using both interpretations and your knowledge of the historical context.</div>
-      <div class="ladder"><strong>Level 1 (1–4m):</strong> Simple agreement/rejection. <strong>Level 2 (5–8m):</strong> Limited own knowledge or evaluation of one interpretation. <strong>Level 3 (9–12m):</strong> Evaluates BOTH interpretations using contextual knowledge. <strong>Level 4 (13–16m + 4 SPaG):</strong> Sustained, criteria-led judgement weighing BOTH interpretations with rich own knowledge and explicit comment on HOW each author conveys their argument (tone, selection of detail, or emphasis).</div>
-      <div class="note-box"><strong>Examiner Standardisation Guidance:</strong> Weigh Pipes (Lenin’s April Theses, overcoming Zinoviev/Kamenev, Trotsky’s MRC seizing bridges/telegraphs/Aurora) against Fitzpatrick (Dual Control, June Offensive, Kornilov arming Reds, peasant/worker desperation).</div>
-      <div class="wagoll">
-        <div class="w-label">Grade 9 Exemplar Model Answer:</div>
-        <p>Interpretation 1 presents a persuasive case that Lenin and Trotsky’s political drive and organisational discipline proved indispensable on 24–25 October 1917. Richard Pipes selects decisive, clinical terms—“disciplined military coup” and “ruthless determination”—to portray Bolshevik leadership acting purposefully while democratic rivals hesitated. Returning from exile to the Finland Station in April 1917, Lenin stunned even fellow Bolsheviks with his April Theses, halting cooperation with the Provisional Government and offering war-weary citizens an unmistakable rallying cry: “Peace, Bread and Land” and “All Power to the Soviets”. Even after the July Days fiasco forced Lenin briefly into Finland, he pressed relentlessly for immediate insurrection in October and overruled cautious Central Committee opponents Zinoviev and Kamenev. Equally decisive was Leon Trotsky: using his authority as chairman of both the Petrograd Soviet and its Military Revolutionary Committee, Trotsky deployed Red Guards and cruiser <em>Aurora</em> sailors methodically to occupy river bridges, telegraph exchanges, post offices, and railway termini before the Second All-Russian Congress of Soviets convened.</p><p>However, Interpretation 2 convincingly shows that Trotsky’s Red Guards could never have toppled a resilient state so cheaply without widespread popular radicalisation and Provisional Government self-destruction. Sheila Fitzpatrick’s broader social phrasing—“power practically fell into Bolshevik hands”—highlights deep structural collapse beneath Lenin’s tactics. Under Dual Control and Soviet Order Number 1, ministers governed without dependable garrison command from March onwards. Kerensky alienated millions across villages and towns by stalling land reform for a distant Constituent Assembly, persisting in the catastrophic June Offensive, and failing to curb 300 per cent inflation in freezing bread queues. Crucially, when General Kornilov’s August march panicked Kerensky into releasing jailed Bolsheviks and handing factory workers 40,000 rifles, he armed the exact militias that later encircled the Winter Palace—leaving ministers nearly defenceless.</p><p>Overall, I partly agree with Interpretation 1. Provisional Government blunders and deep economic desperation hollowed out moderate authority in Petrograd by autumn 1917, explaining why Menshevik and Kadet support collapsed rapidly. Yet without Lenin’s urgent April Theses vision and Trotsky’s disciplined Military Revolutionary Committee timing the October seizure right before November elections, popular unrest might easily have dissolved into brief chaos rather than producing a durable Bolshevik regime.</p>
-      </div>
-    </div>
-
-  <div class="card">
-    <div class="q-head">
-      <span class="q-title">Question 3(d) • SPaG Marking Criteria</span>
-      <span class="marks">Up to 4 Marks</span>
-    </div>
-    <table class="spag-grid">
-      <tr><th>Marks</th><th>Performance Descriptor</th></tr>
-      <tr><td><strong>0</strong></td><td>Nothing written or threshold performance not reached.</td></tr>
-      <tr><td><strong>1</strong></td><td>Reasonably accurate spelling and punctuation; limited specialist historical terminology.</td></tr>
-      <tr><td><strong>2–3</strong></td><td>Considerable accuracy in spelling, punctuation, and grammar; good range of specialist terms used appropriately.</td></tr>
-      <tr><td><strong>4</strong></td><td>High accuracy throughout; wide range of specialist terminology deployed consistently to build sharp historical argument.</td></tr>
-    </table>
-  </div>
-
-  <footer style="text-align: center; font-size: 0.72rem; color: #475569; border-top: 1px solid #cbd5e1; padding-top: 8px; margin-top: 12px;">
-    <strong>HistoryStep</strong> &bull; Independent Practice Material (for Edexcel 1HI0 Paper 3) &bull; Not endorsed by Pearson Education Ltd.
-  </footer>
 </body>
 </html>

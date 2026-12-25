@@ -1,93 +1,581 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Teacher Mark Scheme: Hub Summative Mock Paper 2 — Anglo-Saxon &amp; Norman England | The History Revision Hub</title>
+  <meta name="hs-ms-schema" content="canonical-v1">
+  <meta name="hs-ms-board" content="edexcel_1hi0">
+  <meta name="hs-ms-unit" content="anglo_saxon_norman">
+  <meta name="hs-ms-total-marks" content="32">
+  <meta name="hs-ms-spag-marks" content="0">
+  <title>Hub Summative Mock Paper 2: 1064 Normandy Embassy, Marcher Earldoms, Harrying of the North &amp; Lanfranc — Teacher Mark Scheme | HistoryStep</title>
   <style>
-    * { box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; }
-    body { margin: 0 auto; padding: 24px; background: #f8fafc; color: #0f172a; max-width: 920px; }
-    .banner { background: linear-gradient(135deg, #78350f 0%, #92400e 100%); color: white; padding: 22px 24px; border-radius: 10px; margin-bottom: 22px; }
-    .q-card { background: white; border: 1.5px solid #cbd5e1; border-radius: 8px; padding: 20px; margin-bottom: 20px; box-shadow: 0 2px 6px rgba(0,0,0,0.04); }
-    .q-title { font-weight: 800; font-size: 1.08rem; color: #78350f; margin-bottom: 8px; }
-    .clue-box { background: #fffbeb; border-left: 4px solid #d97706; padding: 10px 14px; border-radius: 4px; font-size: 0.88rem; margin-bottom: 12px; line-height: 1.45; }
-    .radar-tag { display: inline-block; background: #fef3c7; color: #92400e; border: 1px solid #fde68a; padding: 3px 8px; border-radius: 4px; font-size: 0.76rem; font-weight: 700; margin-bottom: 8px; }
-    .model-box { background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 6px; font-size: 0.91rem; line-height: 1.62; }
-    .level-table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 0.83rem; }
-    .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 7px 10px; text-align: left; }
-    .level-table th { background: #f1f5f9; color: #1e293b; font-weight: 700; }
-    .print-btn { background: #78350f; color: white; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-weight: 600; }
-    @media print { .no-print { display: none !important; } body { padding: 10mm; background: white; max-width: none; } .q-card { box-shadow: none; border: 1px solid #cbd5e1; page-break-inside: avoid; } }
+    *, *::before, *::after { box-sizing: border-box; }
+    @page { size: A4 portrait; margin: 11mm 12mm 13mm 12mm; }
+    body {
+      margin: 0 auto;
+      padding: 16px;
+      max-width: 210mm;
+      font-family: 'Inter', -apple-system, 'Segoe UI', Arial, sans-serif;
+      font-size: 8.6pt;
+      line-height: 1.42;
+      color: #0f172a;
+      background: #f1f5f9;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+    .no-print {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 10px;
+    }
+    .no-print a { color: #0f284e; text-decoration: none; font-weight: 700; font-size: 8.8pt; }
+    .no-print button {
+      background: #0f284e;
+      color: #ffffff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 8.4pt;
+      cursor: pointer;
+    }
+    .ms-sheet {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 16px 18px;
+    }
+    .ms-header {
+      background: #0f284e;
+      color: #ffffff;
+      border-radius: 5px;
+      padding: 13px 16px;
+      margin-bottom: 10px;
+      border-bottom: 4px solid #991b1b;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .ms-kicker {
+      font-size: 7pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #e2e8f0;
+      margin-bottom: 3px;
+    }
+    .ms-header h1 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 13.8pt;
+      font-weight: 700;
+      line-height: 1.22;
+      margin: 0 0 4px 0;
+      color: #ffffff;
+    }
+    .ms-sub { font-size: 8pt; color: #f1f5f9; }
+    .ms-code-box {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 4px;
+      padding: 6px 10px;
+      text-align: right;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ms-code-val { font-size: 11.5pt; font-weight: 900; line-height: 1.15; }
+    .ms-code-meta { font-size: 7.4pt; color: #f1f5f9; margin-top: 2px; font-weight: 600; }
+    .ms-overview {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #0f284e;
+      border-radius: 4px;
+      padding: 7px 11px;
+      font-size: 7.7pt;
+      color: #334155;
+      margin-bottom: 12px;
+      line-height: 1.38;
+    }
+    .ms-section-bar {
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 8.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 6px 11px;
+      border-radius: 4px;
+      margin: 12px 0 9px 0;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .ms-section-break { margin-top: 14px; }
+    .ms-sources-panel {
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      border-radius: 4px;
+      padding: 8px 11px;
+      margin-bottom: 11px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-panel-kicker {
+      font-size: 7.1pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0f284e;
+      margin-bottom: 6px;
+    }
+    .ms-src-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 9px;
+      margin-bottom: 6px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-src-card:last-child { margin-bottom: 0; }
+    .ms-src-label { font-size: 7.6pt; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
+    .ms-src-prov { font-weight: 500; color: #475569; font-style: italic; }
+    .ms-src-img-wrap { margin: 4px 0; text-align: center; }
+    .ms-src-img-wrap img { max-width: 100%; max-height: 145px; object-fit: contain; border: 1px solid #cbd5e1; border-radius: 2px; }
+    .ms-src-text { font-family: 'Lora', Georgia, 'Times New Roman', serif; font-size: 7.8pt; line-height: 1.4; color: #1e293b; }
+    .ms-question {
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      background: #ffffff;
+    }
+    .ms-keep-together { break-inside: avoid; page-break-inside: avoid; }
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 2px solid #0f284e;
+      padding-bottom: 4px;
+      margin-bottom: 7px;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .q-header h2 {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 10.6pt;
+      font-weight: 700;
+      color: #0f284e;
+      margin: 0;
+    }
+    .marks-badge {
+      background: #991b1b;
+      color: #ffffff;
+      font-size: 7pt;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .q-stem {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3.5px solid #0f284e;
+      padding: 6px 9px;
+      border-radius: 3px;
+      margin-bottom: 7px;
+      line-height: 1.38;
+      break-inside: avoid;
+      break-after: avoid;
+    }
+    .ms-stimulus {
+      font-size: 7.7pt;
+      color: #334155;
+      margin: 0 0 7px 0;
+      padding: 4px 8px;
+      background: #f8fafc;
+      border: 1px dashed #94a3b8;
+      border-radius: 3px;
+    }
+    .ms-followup-stems {
+      border: 1px solid #64748b;
+      border-radius: 3px;
+      overflow: hidden;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      font-weight: 700;
+      color: #1e293b;
+      break-inside: avoid;
+    }
+    .ms-followup-stems div { padding: 3.5px 8px; border-bottom: 1px solid #cbd5e1; background: #f8fafc; }
+    .ms-followup-stems div:last-child { border-bottom: none; }
+    .ms-rubric-table, .ms-spag-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 0 5px 0;
+      font-size: 7.4pt;
+      line-height: 1.32;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-rubric-table th, .ms-spag-table th {
+      background: #0f284e;
+      color: #ffffff;
+      text-align: left;
+      padding: 4px 6px;
+      font-size: 7.1pt;
+      font-weight: 700;
+      border: 1px solid #0f284e;
+    }
+    .ms-rubric-table td, .ms-spag-table td {
+      padding: 4px 6px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+    .ms-lvl { font-weight: 800; white-space: nowrap; color: #0f172a; }
+    .ms-mks { font-weight: 700; text-align: center; white-space: nowrap; color: #0f284e; }
+    .ms-ceiling-note {
+      font-size: 7pt;
+      color: #475569;
+      margin: 0 0 7px 0;
+      line-height: 1.32;
+      font-style: italic;
+    }
+    .ms-indicative {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 3px;
+      padding: 6px 10px;
+      margin: 0 0 7px 0;
+      font-size: 7.6pt;
+      line-height: 1.35;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-box-label {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0f284e;
+      margin-bottom: 3px;
+    }
+    .ms-indicative ul { margin: 0; padding-left: 15px; }
+    .ms-indicative li { margin-bottom: 2px; }
+    .ms-indicative li:last-child { margin-bottom: 0; }
+    .ms-wagoll {
+      background: #fffdfb;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #991b1b;
+      border-radius: 3px;
+      padding: 8px 11px;
+      margin-bottom: 4px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-wagoll-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 3px;
+      margin-bottom: 5px;
+      gap: 8px;
+    }
+    .ms-wagoll-badge {
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #991b1b;
+    }
+    .ms-wagoll-wc { font-size: 6.8pt; font-weight: 700; color: #64748b; white-space: nowrap; }
+    .ms-wagoll-prose {
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-size: 8.3pt;
+      line-height: 1.44;
+      color: #1e293b;
+    }
+    .ms-wagoll-prose p { margin: 0 0 6px 0; }
+    .ms-wagoll-prose p:last-child { margin-bottom: 0; }
+    .ms-option-block {
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px dashed #94a3b8;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .ms-option-block:first-of-type { margin-top: 6px; }
+    .ms-option-head {
+      font-size: 8.1pt;
+      color: #0f284e;
+      margin: 0 0 5px 0;
+      line-height: 1.32;
+    }
+    .ms-footer {
+      border-top: 1px solid #cbd5e1;
+      padding-top: 6px;
+      margin-top: 10px;
+      font-size: 6.9pt;
+      color: #475569;
+      text-align: center;
+      line-height: 1.35;
+    }
+    @media print {
+      body { padding: 0; max-width: none; background: #ffffff; }
+      .no-print { display: none !important; }
+      .ms-sheet { border: none; border-radius: 0; padding: 0; }
+      .ms-section-break { page-break-before: auto; break-before: auto; }
+    }
   </style>
 </head>
-<body>
-  <div class="no-print" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
-    <a href="/?unit=anglo_saxon_norman&view=mock-exams" style="color: #92400e; text-decoration: none; font-weight: bold;">&larr; Back to GCSE Mock Exams Hub</a>
-    <button class="print-btn" onclick="window.print()">Print Teacher Mark Scheme</button>
+<body data-department-name="The History Department">
+  <div class="no-print">
+    <a href="/?unit=anglo_saxon_norman&amp;view=mock-exams">&larr; Back to Mock Exams Hub</a>
+    <button type="button" onclick="window.print()">Print / Save A4 PDF</button>
   </div>
 
-  <div class="banner" data-department-name="The History Department">
-    <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #fde68a; font-weight: 700;"><span class="school-brand-target">The History Department</span> &bull; The History Revision Hub Teacher Mark Scheme</div>
-    <h1 style="margin: 6px 0 0 0; font-size: 1.45rem;">Hub Summative Mock Paper 2: Anglo-Saxon &amp; Norman England, c1060–88</h1>
-    <div style="margin-top: 6px; font-size: 0.9rem; color: #fef3c7;">Pearson Edexcel GCSE Paper 2 Option B1 (1HI0/B1) &bull; 32 Marks Total (Zero SPaG) &bull; 1064 Normandy Embassy, Marcher Earldoms, Harrying of the North &amp; Lanfranc</div>
-  </div>
+  <div class="ms-sheet">
+    <header class="ms-header">
+      <div>
+        <div class="ms-kicker"><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Pearson Edexcel GCSE (9–1) History (1HI0)</div>
+        <h1>Hub Summative Mock Paper 2: 1064 Normandy Embassy, Marcher Earldoms, Harrying of the North &amp; Lanfranc — Teacher Mark Scheme</h1>
+        <div class="ms-sub">Anglo-Saxon and Norman England, c1060–88 &bull; Boundary: c1060–88</div>
+      </div>
+      <div class="ms-code-box">
+        <div class="ms-code-val">1HI0/B1</div>
+        <div class="ms-code-meta">32 Marks (0 SPaG)</div>
+        <div class="ms-code-meta">55 minutes</div>
+      </div>
+    </header>
 
-  <div class="q-card">
-    <div class="radar-tag">Key Topic 1.2: Harold Godwinson’s Embassy to Normandy (1064)</div>
-    <div class="q-title">1(a)/(b) Describe two features of Harold Godwinson’s embassy to Normandy in 1064. [4 Marks]</div>
-    <div class="clue-box"><strong>Target:</strong> AO1 (4 marks: 2 &times; 2 marks). Award 1 mark for identifying each valid feature and a 2nd mark for accurate supporting historical detail.</div>
-    <div class="model-box">
-      <strong>Feature 1 (2 / 2 Marks):</strong><br>One feature of the 1064 embassy was Harold’s capture in Ponthieu and joint military campaign with Duke William. Blown ashore by Channel storms and held prisoner by Count Guy of Ponthieu, Harold was rescued on William’s orders, fought bravely alongside him against Conan of Brittany, and received Norman arms and armour.<br><br>
-      <strong>Feature 2 (2 / 2 Marks):</strong><br>A second feature was Harold’s public oath sworn over sacred Christian relics. As shown on the Bayeux Tapestry, Harold placed both hands upon two reliquary altars and swore to uphold William’s claim to succeed Edward the Confessor—allowing William to brand Harold a perjurer before Pope Alexander II in 1066.
+    <div class="ms-overview">
+      <strong>Examiner Marking Principles:</strong> Apply positive best-fit marking strictly within the c1060–88 boundary. Zero SPaG marks on Paper 2 Booklet B1. Mark Q1(a) and Q1(b) independently (2m each). Full mark schemes for both Question 3 and Question 4 are included.
     </div>
-  </div>
 
-  <div class="q-card">
-    <div class="radar-tag">Key Topic 2.1: Securing the Kingdom — Marcher Earldoms &amp; Castles (1066–68)</div>
-    <div class="q-title">2 Explain why the creation of the Marcher earldoms and castle building were important for securing William I’s control of England. [12 Marks]</div>
-    <div class="clue-box"><strong>Target:</strong> AO1 (6 marks) &amp; AO2 (6 marks). Responses relying solely on the two stimulus bullets without own knowledge are capped at Level 2 (max 6/12 marks).</div>
-    <table class="level-table">
-      <tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr>
-      <tr><td>Level 4</td><td>10–12</td><td>Analytical explanation of causation consistently directed at the conceptual focus, deploying precise B1 detail and independent own knowledge across 3 coherent aspects.</td></tr>
-      <tr><td>Level 3</td><td>7–9</td><td>Clear causal explanation supported by accurate factual detail beyond the stimulus (capped at 8/12 without own knowledge).</td></tr>
-      <tr><td>Level 2</td><td>4–6</td><td>Some causal explanation or narrative description with implicit links (stimulus cap removed June 2024).</td></tr>
-      <tr><td>Level 1</td><td>1–3</td><td>Simple or generalised assertions of causation with limited factual support.</td></tr>
-    </table>
-    <div class="model-box">
-      <strong>Grade 9 Exemplar Model Answer (Level 4 — 12 / 12 Marks):</strong><br>
-      First, creating the three compact Marcher earldoms of Chester (Hugh d’Avranches), Shrewsbury (Roger de Montgomery), and Hereford (William FitzOsbern) neutralised raids across the volatile Welsh border while rewarding William’s most trusted Norman companions. Unlike vast Anglo-Saxon earldoms that could rival the Crown, Marcher earldoms were geographically compact yet enjoyed special frontier powers: Marcher earls kept shire court profits, controlled their own sheriffs, paid no royal geld tax so revenues funded defence, and held licence to build castles rapidly without prior royal permission.<br><br>Second, the physical design of motte-and-bailey castles allowed tiny Norman garrisons to dominate large hostile populations quickly and cheaply. Raised earthen mottes topped by timber keeps and wooden palisades above deep ditches could be thrown up in weeks using conscripted local English labour, while enclosed outer baileys stabled warhorses, smithies, and supplies so mounted knights could sally out swiftly to crush trouble across surrounding shires.<br><br>Finally, castles delivered an unmistakable psychological and administrative revolution compared with communal Anglo-Saxon burhs. Whereas burhs had sheltered whole towns against Viking raids, urban castles at London, York, Lincoln, and Warwick demolished hundreds of English houses to tower directly over subject townsfolk, serving simultaneously as sheriff headquarters, tax treasuries, and prisons.
-    </div>
-  </div>
+    <section class="ms-section">
+    <div class="ms-section-bar">Paper 2 British Depth Study: Anglo-Saxon and Norman England, c1060–88 (32 Marks)</div>
+    
+    <article class="ms-question ms-keep-together" data-q-id="1a" data-rubric-key="edexcel_1hi0.p2b_q1_feature_2m">
+      <div class="q-header">
+        <h2>Question 1(a) — Key Feature</h2>
+        <span class="marks-badge">2 Marks &bull; AO1: 2 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Describe one feature of Harold Godwinson’s embassy to Normandy in 1064.</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Key Feature (Depth Study) Marking Grid">
+        <thead><tr><th style="width:14%;">Mark</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-mks">0</td><td>No rewardable material.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-mks">1</td><td>Identifies one valid feature relevant to the question prompt, without supporting detail.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-mks">2</td><td>Identifies one valid feature and adds accurate, specific supporting detail that directly supplements it.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Award 1 mark for identifying a valid feature plus 1 mark for accurate supplementary detail strictly inside the depth-study date boundary. Mark (a) and (b) independently.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Harold sailed to Normandy on King Edward’s business and fell into Count Guy of Ponthieu’s hands.</li>
+            <li>Duke William rescued Harold, campaigned beside him in Brittany, and gave him arms and armour.</li>
+            <li>Norman accounts claimed Harold swore a solemn oath on sacred relics backing William’s English claim.</li>
+            <li>English chroniclers later disputed Norman propaganda, stressing Harold acted under duress while held hostage.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_feature_2" data-marks="2" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 2/2 Marks</span>
+            <span class="ms-wagoll-wc">34 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One feature was Harold’s alleged oath on sacred relics at Bayeux. Norman sources claimed Harold swore to support Duke William’s claim to England, though Harold later argued he acted under pressure as a captive.</p>
+          </div>
+        </div>
+    </article>
 
-  <div class="q-card">
-    <div class="radar-tag">Key Topic 2.3: Legacy of Resistance — Harrying &amp; Landownership (1069–87) &bull; Question 3 [16 Marks — Zero SPaG]</div>
-    <div class="q-title">Question 3 ‘The Harrying of the North (1069–70) had a greater impact on securing William I’s hold on England than changes in landownership.’ How far do you agree? Explain your answer. [16 Marks]</div>
-    <div class="clue-box"><strong>Target:</strong> AO1 (6 marks) &amp; AO2 (10 marks). Note: Paper 2 Booklet B carries <strong>0 SPaG marks</strong>. Responses without own knowledge beyond the stimulus bullets cannot progress above Level 2 (max 8/16 marks).</div>
-    <table class="level-table">
-      <tr><th>Level</th><th>Marks</th><th>Descriptor</th></tr>
-      <tr><td>Level 4</td><td>13–16</td><td>Sustained evaluative judgement applying explicit criteria throughout to weigh the stated factor against counter-factors, supported by precise wide-ranging B1 knowledge.</td></tr>
-      <tr><td>Level 3</td><td>9–12</td><td>Balanced explanation analysing both sides with accurate own knowledge and an overall judgement.</td></tr>
-      <tr><td>Level 2</td><td>5–8</td><td>Some analytical explanation with implicit evaluation (no Level 2 stimulus cap under 2024+ mark schemes; 11/16 Level 3 ceiling applies if &lt;3 aspects).</td></tr>
-      <tr><td>Level 1</td><td>1–4</td><td>Simple or generalised assertions with little supporting detail.</td></tr>
-    </table>
-    <div class="model-box">
-      <strong>Grade 9 Exemplar Model Answer (Level 4 — 16 / 16 Marks):</strong><br>
-      The winter Harrying of the North in 1069–70 permanently shattered Anglo-Danish rebellion north of the Humber through catastrophic physical destruction, yet the nationwide transfer of landownership from Anglo-Saxon thegns to conditional Norman tenants-in-chief had the deeper, more enduring impact on securing every shire of England down to 1087.<br><br>Unquestionably, the Harrying solved William’s gravest military emergency after rebels and 240 Danish ships wiped out 3,000 Normans at York in September 1069. Ordering columns to burn crops, seed-corn, livestock, and farm tools across freezing winter months triggered famine in which chronicler Orderic Vitalis estimated up to 100,000 perished and starving refugees walked south to Evesham Abbey. Even sixteen years later in the 1086 Domesday Book, roughly 60 per cent of Yorkshire holdings stood recorded as uncultivated ‘waste’, removing any northern supply base for future rebellions or Viking landings.<br><br>However, scorched earth was regionally confined to northern shires, whereas the revolution in landownership dismantled Anglo-Saxon rebel capacity across the entire kingdom. Invoking forfeiture against all who fought at Hastings or joined 1068–71 risings, William dispossessed over 4,000 English thegns so Anglo-Saxon elite landholding collapsed from nearly 100 per cent in 1066 to under 5 per cent by 1086.<br><br>More fundamentally, replacing independent Saxon bookland with conditional feudal tenure bound ~190 new Norman barons directly to royal survival. Every tenant-in-chief held scattered estates across multiple shires—preventing compact regional powerbases as seen when the 1075 Revolt of the Earls fizzled out—and owed knight service, feudal reliefs, and loyalty on pain of instant forfeiture. Overall, while the Harrying crushed northern separatism by terror, land transfer embedded loyal Norman garrisons and self-policing lordship across every hundred in England.
-    </div>
-  </div>
+    <article class="ms-question ms-keep-together" data-q-id="1b" data-rubric-key="edexcel_1hi0.p2b_q1_feature_2m">
+      <div class="q-header">
+        <h2>Question 1(b) — Key Feature</h2>
+        <span class="marks-badge">2 Marks &bull; AO1: 2 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Describe one feature of the Battle of Gate Fulford (1066).</div>
+      
+      
+      <table class="ms-rubric-table" aria-label="Key Feature (Depth Study) Marking Grid">
+        <thead><tr><th style="width:14%;">Mark</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-mks">0</td><td>No rewardable material.</td></tr>
+          <tr style="background:#f8fafc;"><td class="ms-mks">1</td><td>Identifies one valid feature relevant to the question prompt, without supporting detail.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-mks">2</td><td>Identifies one valid feature and adds accurate, specific supporting detail that directly supplements it.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Award 1 mark for identifying a valid feature plus 1 mark for accurate supplementary detail strictly inside the depth-study date boundary. Mark (a) and (b) independently.</div>
+      
+      <div class="ms-indicative" data-indicative-count="4">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Fought on 20 September 1066 near York between northern earls Edwin and Morcar and Harald Hardrada.</li>
+            <li>English earls marched outside York’s walls instead of defending the fortified city until Harold arrived.</li>
+            <li>Tostig and Hardrada trapped English troops against marshy ground and a ditch flanking the River Ouse.</li>
+            <li>Heavy English casualties forced York to surrender hostages and weakened northern forces before Hastings.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_feature_2" data-marks="2" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 2/2 Marks</span>
+            <span class="ms-wagoll-wc">34 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One feature was the English earls choosing to fight outside York’s strong walls. Edwin and Morcar confronted Harald Hardrada beside marshy ditches on 20 September 1066, suffering heavy losses that forced York to surrender.</p>
+          </div>
+        </div>
+    </article>
 
-  <div class="q-card">
-    <div class="radar-tag">Key Topic 3.1 &amp; 3.3: Lanfranc’s Church Reforms &amp; Normanisation (1070–88) &bull; Question 4 [16 Marks — Zero SPaG]</div>
-    <div class="q-title">Question 4 ‘Lanfranc’s reforms of the English Church were aimed mainly at strengthening royal control rather than improving spiritual standards.’ How far do you agree? Explain your answer. [16 Marks]</div>
-    <div class="clue-box"><strong>Target:</strong> AO1 (6 marks) &amp; AO2 (10 marks). Mark using the identical 16-mark Level 1–4 tariff above (0 SPaG marks).</div>
-    <div class="model-box">
-      <strong>Grade 9 Exemplar Model Answer (Level 4 — 16 / 16 Marks):</strong><br>
-      Archbishop Lanfranc’s reorganisation of the English Church after 1070 served as an indispensable pillar of Norman royal control across every parish and bishopric, yet reducing his work solely to political domination ignores his genuine papal-inspired commitment to monastic discipline, clerical celibacy, and canon law.<br><br>On one hand, Lanfranc’s reforms powerfully reinforced William I’s political and military grip on conquered England. After papal legates deposed pluralist Archbishop Stigand in 1070, Anglo-Saxon prelates were steadily replaced until by 1087 Bishop Wulfstan of Worcester stood as the sole surviving English bishop; new Norman bishops and abbots were feudal tenants-in-chief owing knight quotas and overseeing monumental Romanesque stone cathedrals at Canterbury, Durham, and Lincoln alongside castles. Moving rural sees to fortified urban centres (such as Dorchester to Lincoln and Selsey to Chichester), asserting Canterbury’s primacy over York, and acting as loyal regent who excommunicated rebel earls in 1075 directly protected the Crown.<br><br>On the other hand, Lanfranc was a distinguished Benedictine scholar from Bec whose synods at Winchester (1070, 1076) and London (1075) tackled genuine spiritual abuses criticised across Europe. He outlawed simony (buying Church offices) and pluralism, banned future clerical marriage while pragmatically letting existing married rural priests stay in post, revised monastic constitutions, and multiplied archdeacons to enforce parish discipline.<br><br>Crucially, creating separate spiritual Church courts in 1076 removed moral and clerical cases from secular hundred courts so canon law operated more consistently, even as William and Lanfranc guarded royal supremacy by requiring royal consent before papal letters or excommunications took effect. Overall, for both William and Lanfranc spiritual purity and obedient Norman hierarchy were inseparable halves of one reform vision: godly canon order and royal security reinforced each other.
-    </div>
-  </div>
+    <article class="ms-question" data-q-id="2" data-rubric-key="edexcel_1hi0.p2b_q2_explain_12m">
+      <div class="q-header">
+        <h2>Question 2 — Explain Why</h2>
+        <span class="marks-badge">12 Marks &bull; AO1: 6 marks • AO2: 6 marks (0 SPaG)</span>
+      </div>
+      <div class="q-stem">Explain why the creation of the Marcher earldoms and castle building were important for securing William I’s control of England.</div>
+      <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> Chester, Shrewsbury, and Hereford &bull; features of motte-and-bailey castles <em>(plus information of your own)</em></div>
+      
+      <table class="ms-rubric-table" aria-label="Explain Why (Depth Study) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–3</td><td>Simple or generalised comment on causation; limited, unspecific historical knowledge.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">4–6</td><td>Identifies and describes reasons using accurate detail, but analytical links to the question focus remain implicit.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">7–9</td><td>Explains causes clearly with accurate, relevant knowledge. Note: fewer than three aspects of content caps responses at 8/12.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">10–12</td><td>Analytical explanation with a consistent line of reasoning across at least three distinct aspects, supported by precise, wide-ranging knowledge.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Three-aspect ceiling: fewer than three distinct aspects caps responses at Level 3 (max 8/12). Use three PEEL paragraphs covering both stimulus prompts plus one own-knowledge factor.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Compact Marcher earldoms at Chester, Shrewsbury, and Hereford defended the volatile Welsh border.</li>
+            <li>Trusted earls Hugh d’Avranches, Roger de Montgomery, and William FitzOsbern received special frontier powers.</li>
+            <li>Marcher earls kept tax revenues, appointed sheriffs, and built castles without waiting for royal permission.</li>
+            <li>Motte-and-bailey castles went up rapidly using forced English labour with earthen mottes and timber keeps.</li>
+            <li>Outer baileys sheltered warhorses, supplies, and mounted knights able to strike trouble quickly.</li>
+            <li>Urban castles demolished houses to serve as sheriff headquarters, tax stores, and intimidating prisons.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_12m_explain" data-marks="12" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 12/12 Marks</span>
+            <span class="ms-wagoll-wc">262 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>One reason the Marcher earldoms were important for securing England was that they protected the dangerous Welsh border while rewarding William’s most loyal companions. Compact earldoms at Chester under Hugh d’Avranches, Shrewsbury under Roger de Montgomery, and Hereford under William FitzOsbern were far smaller than giant Anglo-Saxon earldoms, stopping any earl from rivalling the King. To stop Welsh raids swiftly, William granted special powers letting Marcher earls keep shire court profits, control their own sheriffs, avoid royal geld tax, and build castles without prior permission. Therefore, Marcher earldoms secured a fragile frontier firmly.</p>
+            <p>A second reason was the military design of motte-and-bailey castles allowing tiny Norman garrisons to control hostile shires quickly. Built in just weeks using forced English labour, each castle combined a steep earthen motte topped with a wooden keep and palisade overlooking an enclosed lower bailey surrounded by deep ditches. The bailey sheltered warhorses, smithies, and food stores so small groups of mailed knights stayed safe against sudden attacks and could ride out rapidly to crush unrest. Consequently, motte-and-bailey design multiplied Norman fighting strength.</p>
+            <p>A third reason was the administrative and psychological grip urban castles established inside major English towns. Unlike communal Anglo-Saxon burhs designed to shield townsfolk from Viking raiders, Norman castles built inside London, York, Lincoln, and Warwick cleared dozens or hundreds of English houses to tower visibly over conquered streets. Each stronghold doubled as a sheriff’s headquarters, royal treasury, and prison, reminding English residents daily that Norman rule was permanent. As a result, frontier earldoms and castles together fastened tight military and political control across England.</p>
+          </div>
+        </div>
+    </article>
 
-  <footer style="margin-top: 18px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 0.76rem; color: #64748b; text-align: center;">
-    Edexcel &amp; Pearson Edexcel are registered trademarks of Pearson Education Ltd. Independent publication authored by The History Revision Hub; not endorsed by Pearson.
-  </footer>
+    <article class="ms-question" data-q-id="3" data-rubric-key="edexcel_1hi0.p2b_q34_agree_16m">
+      <div class="q-header">
+        <h2>Question 3 (EITHER) — Evaluative Essay (0 SPaG)</h2>
+        <span class="marks-badge">16 Marks &bull; AO1: 6 marks • AO2: 10 marks • 0 SPaG</span>
+      </div>
+      <div class="q-stem">‘The Harrying of the North (1069–70) had a greater impact on securing William I’s hold on England than changes in landownership.’ How far do you agree? Explain your answer.</div>
+      <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> destruction and waste in Yorkshire &bull; forfeiture and Norman tenants-in-chief <em>(plus information of your own)</em></div>
+      
+      <table class="ms-rubric-table" aria-label="Evaluative Judgement Essay (0 SPaG) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–4</td><td>Simple or generalised answer with limited knowledge and little attempt to weigh arguments or reach a judgement.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">5–8</td><td>Describes relevant developments using accurate knowledge; judgement is simple or unsubstantiated.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">9–12</td><td>Explains arguments on both sides with accurate knowledge and a reasoned judgement. Note: fewer than three distinct aspects caps responses at 11/16.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">13–16</td><td>Sustained analytical evaluation weighing at least three distinct aspects and counter-arguments using clear criteria and precise knowledge to reach a justified verdict.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Zero SPaG marks on Paper 2 Booklet B. Fewer than three distinct aspects caps responses at Level 3 (max 11/16). Answer EITHER Question 3 OR Question 4.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>In September 1069 northern rebels and 240 Danish ships killed around 3,000 Normans at York.</li>
+            <li>Winter burning of crops, ploughs, and herds caused mass famine; Orderic Vitalis cited 100,000 dead.</li>
+            <li>By Domesday in 1086 roughly 60 per cent of Yorkshire holdings still lay recorded as waste.</li>
+            <li>Harrying struck mainly northern shires, whereas land transfers affected every county across England.</li>
+            <li>Over 4,000 English thegns forfeited estates so English noble landholding fell below 5 per cent by 1086.</li>
+            <li>Scattered fiefs held by ~190 Norman tenants-in-chief bound barons loyally through homage and knight service.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_16m_agree" data-marks="16" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 16/16 Marks</span>
+            <span class="ms-wagoll-wc">343 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>I disagree that the Harrying of the North had a greater impact on securing William I’s hold on England than changes in landownership. The winter devastation of 1069 to 1070 permanently crushed northern rebellion through terror, yet transferring nearly all English estates to Norman tenants-in-chief secured every shire of the kingdom permanently down to 1087.</p>
+            <p>On the one hand, the Harrying solved William’s most dangerous regional emergency. After English rebels joined roughly 240 Danish ships to wipe out three thousand Normans at York in September 1069, William marched north through freezing winter weather. Soldiers burnt villages, grain stores, seed-corn, cattle, and plough-teams from the Humber to the Tees. Chronicler Orderic Vitalis later estimated up to one hundred thousand perished from starvation as desperate refugees fled south towards Evesham. Even sixteen years later, the 1086 Domesday Book recorded roughly sixty per cent of Yorkshire as uncultivated waste, destroying any supply base for future northern risings or Danish landings.</p>
+            <p>On the other hand, scorched earth was confined largely to northern counties, whereas land forfeiture dismantled Anglo-Saxon power across the whole realm. Claiming all land belonged to him after 1066, William confiscated estates from every thegn who fought at Hastings or supported the rebellions of 1068 to 1071. Over four thousand Anglo-Saxon landowners lost their inheritance, driving English elite landholding from almost all the country in 1066 down to under five per cent by 1086.</p>
+            <p>Moreover, conditional feudal tenure locked William’s new Norman barons into defending his throne across every county. Roughly 190 tenants-in-chief received scattered manors spread across several shires rather than one giant earldom, making regional revolts far harder to launch, as the quick collapse of the 1075 Revolt of the Earls proved. Every lord owed sworn homage, knight service, and financial reliefs under threat of instant forfeiture for treason.</p>
+            <p>Overall, judging by both geographic reach and lasting stability, changes in landownership mattered more than the Harrying of the North. Terror silenced Yorkshire swiftly, yet replacing the entire English ruling class with scattered, loyal Norman landholders ensured William governed securely from Kent to Northumberland.</p>
+          </div>
+        </div>
+    </article>
+
+    <article class="ms-question" data-q-id="4" data-rubric-key="edexcel_1hi0.p2b_q34_agree_16m">
+      <div class="q-header">
+        <h2>Question 4 (OR) — Evaluative Essay (0 SPaG)</h2>
+        <span class="marks-badge">16 Marks &bull; AO1: 6 marks • AO2: 10 marks • 0 SPaG</span>
+      </div>
+      <div class="q-stem">‘Lanfranc’s reforms of the English Church were aimed mainly at strengthening royal control rather than improving spiritual standards.’ How far do you agree? Explain your answer.</div>
+      <div class="ms-stimulus"><strong>You may use the following in your answer:</strong> replacing Anglo-Saxon bishops and abbots &bull; synods, celibacy, and Church courts <em>(plus information of your own)</em></div>
+      
+      <table class="ms-rubric-table" aria-label="Evaluative Judgement Essay (0 SPaG) Marking Grid">
+        <thead><tr><th style="width:14%;">Level</th><th style="width:11%;text-align:center;">Marks</th><th>Performance Descriptor</th></tr></thead>
+        <tbody>
+          <tr style="background:#f8fafc;"><td class="ms-lvl">Level 1</td><td class="ms-mks">1–4</td><td>Simple or generalised answer with limited knowledge and little attempt to weigh arguments or reach a judgement.</td></tr>
+          <tr style="background:#fffbeb;"><td class="ms-lvl">Level 2</td><td class="ms-mks">5–8</td><td>Describes relevant developments using accurate knowledge; judgement is simple or unsubstantiated.</td></tr>
+          <tr style="background:#f0f9ff;"><td class="ms-lvl">Level 3</td><td class="ms-mks">9–12</td><td>Explains arguments on both sides with accurate knowledge and a reasoned judgement. Note: fewer than three distinct aspects caps responses at 11/16.</td></tr>
+          <tr style="background:#f0fdf4;"><td class="ms-lvl">Level 4</td><td class="ms-mks">13–16</td><td>Sustained analytical evaluation weighing at least three distinct aspects and counter-arguments using clear criteria and precise knowledge to reach a justified verdict.</td></tr>
+        </tbody>
+      </table>
+      <div class="ms-ceiling-note"><strong>Marking Rule:</strong> Zero SPaG marks on Paper 2 Booklet B. Fewer than three distinct aspects caps responses at Level 3 (max 11/16). Answer EITHER Question 3 OR Question 4.</div>
+      
+      <div class="ms-indicative" data-indicative-count="6">
+          <div class="ms-box-label">Indicative Content</div>
+          <ul>
+            <li>Papal legates deposed Stigand in 1070; by 1087 Bishop Wulfstan of Worcester was the sole English bishop.</li>
+            <li>Norman bishops and abbots held land as tenants-in-chief owing knight quotas and building stone cathedrals.</li>
+            <li>Sees moved from villages to fortified towns like Lincoln and Chichester while Canterbury claimed primacy.</li>
+            <li>Lanfranc acted as loyal regent and helped crush and excommunicate rebel earls in 1075.</li>
+            <li>Synods at Winchester and London banned simony, pluralism, and future clerical marriage.</li>
+            <li>Separate Church courts in 1076 upheld canon law, while William vetted papal letters entering England.</li>
+          </ul>
+        </div>
+        <div class="ms-wagoll" data-stem-key="edexcel_16m_agree" data-marks="16" data-option="">
+          <div class="ms-wagoll-meta">
+            <span class="ms-wagoll-badge">Top-Band Timed Model Answer • 16/16 Marks</span>
+            <span class="ms-wagoll-wc">342 words</span>
+          </div>
+          <div class="ms-wagoll-prose">
+            <p>I partly agree that Lanfranc’s reforms strengthened royal control, yet they were not aimed solely at political domination. Replacing Anglo-Saxon church leaders and tying bishops into feudal service clearly boosted William I’s security, but Lanfranc also pushed genuine spiritual reform in line with European Church standards.</p>
+            <p>On the one hand, many of Lanfranc’s structural changes served Norman political and military needs directly. After papal legates removed corrupt Archbishop Stigand in 1070, Anglo-Saxon bishops and abbots were steadily replaced until by 1087 Bishop Wulfstan of Worcester stood as the only surviving English bishop. New Norman churchmen acted as royal tenants-in-chief owing knight quotas and built huge stone Romanesque cathedrals at Canterbury, Durham, and Lincoln beside castles. Moving sees from quiet villages into fortified towns such as Dorchester to Lincoln and Selsey to Chichester tightened oversight, while Lanfranc’s role as regent during the 1075 revolt protected the Crown directly.</p>
+            <p>On the other hand, Lanfranc was a respected Benedictine scholar from Bec who worked sincerely to raise moral and spiritual standards. Through Church synods at Winchester in 1070 and 1076 and at London in 1075, he outlawed simony, pluralism, and the sale of holy offices. He also banned future priests from marrying while showing practical sense by letting existing married country clergy remain in post, revised monastic rules to sharpen discipline, and appointed more archdeacons to inspect parish churches regularly.</p>
+            <p>Furthermore, the creation of separate spiritual Church courts in 1076 highlighted how closely reform and royal oversight walked together. Removing moral and clerical cases from ordinary hundred courts let canon law run more consistently across England. At the same time, William guarded royal supremacy firmly by insisting that no papal letters entered England and no royal baron faced excommunication without the King’s prior consent.</p>
+            <p>Overall, judging by both his political loyalty and his European monastic agenda, Lanfranc viewed royal security and spiritual reform as two halves of the same goal. Replacing English bishops gave William reliable Norman pillars of rule, yet synods, celibacy rules, and Church courts show genuine religious improvement mattered just as strongly.</p>
+          </div>
+        </div>
+    </article>
+  </section>
+
+    <footer class="ms-footer">
+      HistoryStep • Independent Practice Resource (aligned to Pearson Edexcel GCSE History 1HI0) • Not affiliated with or endorsed by Pearson Education Ltd.
+    </footer>
+  </div>
 </body>
 </html>

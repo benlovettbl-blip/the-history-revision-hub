@@ -1,0 +1,509 @@
+{
+  "unit_id": "american_west",
+  "board": "edexcel_1hi0",
+  "option_code": "1HI0/P3",
+  "unit_title": "The American West, c1835–c1895",
+  "spec_boundary": "c1835–c1895",
+  "mocks": [
+    {
+      "id": "american_west_mock_a",
+      "wave": "1b",
+      "title": "Hub Summative Mock Paper A: Donner Party, Railroads & Destruction of the Buffalo",
+      "paper_html": "public/units/american_west/american_west_mock_a.html",
+      "ms_html": "public/units/american_west/american_west_mock_a_mark_scheme.html",
+      "pdf_path": "public/pdfs/mocks/american_west/american_west_mock_a_mark_scheme.pdf",
+      "total_marks": 32,
+      "spag_marks": 0,
+      "time_label": "55 minutes",
+      "marking_overview": "Apply positive best-fit marking within the c1835–c1895 boundary. Zero SPaG marks on Paper 2 Period Study. Mark Q1(a) and Q1(b) independently (4m each). For Q3, candidates answer TWO of the three options (16m total); full mark schemes are provided for all three options.",
+      "sections": [
+        {
+          "heading": "Paper 2 Period Study: The American West, c1835–c1895 (32 Marks)",
+          "questions": [
+            {
+              "q_id": "1a",
+              "q_label": "Question 1(a) — Consequence",
+              "rubric_key": "edexcel_1hi0.p2p_q1_consequence_4m",
+              "stem": "Explain one consequence of the mistakes made by the Donner Party on their journey west in 1846–47.",
+              "indicative_content": [
+                "Taking the untested Hastings Cutoff delayed the party by nearly a month across Utah deserts.",
+                "Late arrival trapped 87 migrants in early Sierra Nevada blizzards near Truckee Lake in October 1846.",
+                "Extreme hunger and freezing conditions killed 41 travellers and drove desperate survivors to cannibalism.",
+                "Subsequent wagon trains avoided untested shortcuts, kept to mapped trails, and hired experienced guides."
+              ],
+              "wagoll_paragraphs": [
+                "One consequence of the Donner Party following Lansford Hastings’s untested shortcut in July 1846 was catastrophic delay and entrapment in the Sierra Nevada mountains. Cutting roads through Wasatch canyons and crossing the Great Salt Lake Desert cost nearly a month. Consequently, October blizzards trapped 87 travellers at Truckee Lake, killing 41 of starvation and warning later wagon trains onto safer mapped trails."
+              ]
+            },
+            {
+              "q_id": "1b",
+              "q_label": "Question 1(b) — Consequence",
+              "rubric_key": "edexcel_1hi0.p2p_q1_consequence_4m",
+              "stem": "Explain one consequence of the Pacific Railroad Act (1862).",
+              "indicative_content": [
+                "Provided Union Pacific and Central Pacific companies with federal loans between $16,000 and $48,000 per mile.",
+                "Granted millions of acres of alternating checkerboard public land alongside the planned tracks.",
+                "Railroad land bureaus advertised cheap prairie plots across eastern cities and Europe to attract settlers.",
+                "Transcontinental lines divided Plains buffalo herds into separate northern and southern ranges."
+              ],
+              "wagoll_paragraphs": [
+                "One consequence of the 1862 Pacific Railroad Act was rapid mass settlement across the Great Plains rail corridor. By awarding the Union Pacific and Central Pacific generous federal loans and millions of acres of alternating checkerboard land beside the route, Congress let railway land bureaus sell cheap farms to eastern and European migrants. Consequently, towns expanded rapidly while dividing Plains buffalo herds in two."
+              ]
+            },
+            {
+              "q_id": "2",
+              "q_label": "Question 2 — Analytical Narrative Account",
+              "rubric_key": "edexcel_1hi0.p2p_q2_narrative_8m",
+              "stem": "Write a narrative account analysing the key events in the extermination of the buffalo in the years 1871–83.",
+              "stimulus_bullets": [
+                "new leather-tanning process (1871)",
+                "destruction of the northern herd (1883)"
+              ],
+              "indicative_content": [
+                "Before 1871 thick spongy buffalo hides resisted eastern industrial leather machinery, protecting herds from mass hunting.",
+                "In 1871 eastern and German tanneries perfected a chemical process turning hides into durable factory drive-belts.",
+                "Professional hide hunters using .50-calibre Sharps rifles arrived along the Santa Fe and Kansas Pacific railroads.",
+                "US Army commanders such as Philip Sheridan encouraged slaughter to starve Plains nations into submission.",
+                "Southern herd effectively wiped out by 1875, leaving carcasses to rot across Texas and Kansas plains.",
+                "Northern Pacific Railroad expansion in 1880–82 opened Dakota and Montana ranges, destroying the northern herd by 1883."
+              ],
+              "wagoll_paragraphs": [
+                "Before 1871, millions of Plains buffalo survived large-scale hunting because their thick, spongy hides were unsuitable for eastern industrial leather belts, although the 1869 transcontinental railroad had already split the animals into separate northern and southern herds. In 1871, however, American and German tanneries perfected a new leather-tanning process that converted buffalo hides into strong factory machine belts worth one to three dollars each, creating sudden commercial demand across eastern cities.",
+                "Consequently, thousands of professional hide hunters armed with accurate .50-calibre Sharps rifles poured onto the southern Plains along the Santa Fe and Kansas Pacific railways. Supported quietly by US Army leaders such as General Philip Sheridan, who viewed buffalo slaughter as a weapon to starve nomadic Cheyenne, Kiowa, and Comanche bands, hunters killed up to one hundred animals daily and left meat rotting on the grass. As a result, the entire southern herd was wiped out by 1875, forcing southern nations onto reservations.",
+                "Although Lakota victories at the Little Bighorn in 1876 briefly delayed hunters in the north, the Northern Pacific Railroad pushed into Montana and Dakota territories between 1880 and 1882. Roughly five thousand hide hunters moved swiftly along those new tracks, repeating the same industrial slaughter. Therefore, by 1883 the northern herd had also been destroyed, reducing roughly twenty-five million Plains buffalo to a few hundred survivors and depriving Indigenous nations of food, shelter, and independence."
+              ]
+            },
+            {
+              "q_id": "3",
+              "q_label": "Question 3 — Importance (Answer Two of Three Options)",
+              "rubric_key": "edexcel_1hi0.p2p_q3_importance_8m",
+              "stem": "Explain two of the following:",
+              "options": [
+                {
+                  "option_label": "Option A",
+                  "stem": "The importance of the Oregon Trail for early migration to the West (1836–49).",
+                  "indicative_content": [
+                    "Offered a workable two-thousand-mile wheeled wagon route through the Rocky Mountains via gentle South Pass.",
+                    "Marcus and Narcissa Whitman demonstrated wagons could reach Oregon in 1836, encouraging eastern families.",
+                    "John C. Frémont’s mapped government guidebooks in the early 1840s reduced fears of getting lost.",
+                    "Economic hardship after the 1837 depression drove farming families west carrying ploughs and oxen.",
+                    "Heavy traffic surging through the 1843 Great Migration and 1849 Gold Rush pressured Britain and Plains tribes."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, the Oregon Trail was vital for early migration to the West because it created a reliable two-thousand-mile wheeled route across the Rocky Mountains via the wide, gentle slope of South Pass. After missionaries Marcus and Narcissa Whitman proved wagons could travel westward in 1836 and John C. Frémont published mapped government guidebooks during the early 1840s, entire farming families bankrupted by the 1837 eastern financial crash could migrate together carrying ploughs, seed, and household supplies rather than travelling alone as fur trappers. That mapped corridor turned dangerous exploration into organised family settlement.",
+                    "Second, expanding traffic along the Oregon Trail transformed both American territorial control and life on the Great Plains between 1843 and 1849. Beginning with the 1843 Great Migration of nearly nine hundred settlers and swelling to more than one hundred thousand migrants branching toward California during 1849, sustained movement strengthened US claims and persuaded Britain to sign the 1846 Oregon Treaty at the 49th parallel. However, wagon trains stripped river firewood, trampled pasture, and frightened buffalo herds, undermining the 1834 Permanent Indian Frontier and forcing Washington to negotiate the 1851 First Fort Laramie Treaty."
+                  ]
+                },
+                {
+                  "option_label": "Option B",
+                  "stem": "The importance of McCoy and Abilene for the development of the cattle industry (1867–72).",
+                  "indicative_content": [
+                    "Resolved the quarantine crisis caused by eastern Kansas and Missouri farmers blocking tick-carrying Longhorns.",
+                    "Built stockyards for 3,000 cattle, weighing scales, and the Drovers Cottage beside the Kansas Pacific Railway.",
+                    "Turned the Chisholm Trail Long Drive into a profitable supply line fetching up to $40 per steer.",
+                    "Advertised railhead access to Texas ranchers and Chicago meatpackers, shipping over 1.5 million cattle.",
+                    "Created the model frontier cow town, drawing investment while prompting early town policing and gun laws."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, Joseph McCoy and Abilene were vital for developing the cattle industry because they solved the quarantine barrier trapping cheap four-dollar Texas Longhorns far from northern city markets. Missouri and eastern Kansas farmers had used armed roadblocks to stop diseased Texas herds carrying deadly Texas fever across their farmland. By choosing Abilene west of settled farms beside the Kansas Pacific Railroad in 1867 and building three-thousand-head pine stockyards, weighing scales, and the Drovers Cottage, McCoy linked Texas ranchers directly to Chicago buyers without threatening crop farmers.",
+                    "Second, McCoy’s promotion of Abilene turned the Chisholm Trail Long Drive into a booming national beef industry while shaping the classic frontier cow town. His advertising drew Texas drovers north where steers fetched up to forty dollars each, shipping more than one and a half million cattle eastward between 1867 and 1872. That huge profit lured eastern and British investors onto the Plains and spread railhead towns further west. At the same time, heavy seasonal drinking and shootings forced town leaders to employ marshals such as Thomas Smith and Wild Bill Hickok to curb cowboy disorder. Without Abilene, Texas cattle ranching would have remained economically trapped."
+                  ]
+                },
+                {
+                  "option_label": "Option C",
+                  "stem": "The importance of the Ghost Dance movement (1890) for relations between the US government and the Lakota Sioux.",
+                  "indicative_content": [
+                    "Paiute prophet Wovoka preached a peaceful ceremony promising renewal, returned relatives, and restored buffalo.",
+                    "Rapid adoption across Dakota reservations reflected acute hunger, drought, ration cuts, and the 1889 land loss.",
+                    "White Indian Agents misread Ghost Shirts and nightly dances as preparations for armed rebellion.",
+                    "Panicked agency telegrams prompted Washington to send federal cavalry into Lakota reservations.",
+                    "Suppression triggered Sitting Bull’s killing on 15 December 1890 and the Wounded Knee Massacre two weeks later."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, the Ghost Dance movement of 1890 mattered deeply for US–Lakota relations because it exposed both desperate reservation poverty and deep mutual mistrust between starving families and federal officials. After the 1889 breakup of the Great Sioux Reservation halved Lakota lands and drought ruined crops alongside cut beef rations, many turned to Paiute prophet Wovoka’s peaceful dance hoping prayer would restore dead relatives and lost buffalo. Unfamiliar white Indian Agents completely misread Ghost Shirts and sustained dancing as signs of armed revolt, wiring Washington in panic to demand immediate military intervention.",
+                    "Second, the US government’s violent response to the Ghost Dance shattered remaining Lakota independence and ended armed Plains resistance permanently. Fearing Sitting Bull might lead dancers off Standing Rock, Indian Police moved to arrest him on 15 December 1890 and shot him dead in the ensuing clash. Two weeks later, on 29 December 1890, the 7th Cavalry surrounded Spotted Elk’s freezing followers at Čhaŋkpé Ópi, also known as Wounded Knee Creek, killing over two hundred and fifty Lakota men, women, and children. Consequently, federal officials imposed total reservation control over every aspect of Lakota life."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "american_west_mock_b",
+      "wave": "1b",
+      "title": "Hub Summative Mock Paper B: 1851 Treaties, Growth of Cattle & Little Bighorn (1876)",
+      "paper_html": "public/units/american_west/american_west_mock_b.html",
+      "ms_html": "public/units/american_west/american_west_mock_b_mark_scheme.html",
+      "pdf_path": "public/pdfs/mocks/american_west/american_west_mock_b_mark_scheme.pdf",
+      "total_marks": 32,
+      "spag_marks": 0,
+      "time_label": "55 minutes",
+      "marking_overview": "Apply positive best-fit marking within the c1835–c1895 boundary. Zero SPaG marks on Paper 2 Period Study. Mark Q1(a) and Q1(b) independently (4m each). For Q3, candidates answer TWO of the three options (16m total); all three options are provided below.",
+      "sections": [
+        {
+          "heading": "Paper 2 Period Study: The American West, c1835–c1895 (32 Marks)",
+          "questions": [
+            {
+              "q_id": "1a",
+              "q_label": "Question 1(a) — Consequence",
+              "rubric_key": "edexcel_1hi0.p2p_q1_consequence_4m",
+              "stem": "Explain one consequence of the First Fort Laramie Treaty (1851) for Indigenous peoples of the Plains.",
+              "indicative_content": [
+                "Assigned fixed territorial boundaries to nations including the Lakota, Cheyenne, Arapaho, and Crow.",
+                "Permitted the US government to build military forts and protect white migrant trails across tribal lands.",
+                "Promised $50,000 in annual goods for 50 years, unilaterally reduced by the US Senate to 10 years.",
+                "Language translation gaps and fixed borders paved the way for future reservation confinement and conflict."
+              ],
+              "wagoll_paragraphs": [
+                "One consequence of the September 1851 First Fort Laramie Treaty was the erosion of free nomadic movement through fixed territorial boundaries and army forts. Nations were promised fifty thousand dollars in annual supplies for fifty years, later cut by the US Senate to ten. Consequently, agreeing to mapped lands and safe white road corridors laid the groundwork for future reservations and frequent treaty disputes."
+              ]
+            },
+            {
+              "q_id": "1b",
+              "q_label": "Question 1(b) — Consequence",
+              "rubric_key": "edexcel_1hi0.p2p_q1_consequence_4m",
+              "stem": "Explain one consequence of Goodnight’s western cattle trail (1866) for the cattle industry.",
+              "indicative_content": [
+                "Goodnight and Loving drove 2,000 Longhorns seven hundred miles up the Pecos River to Fort Sumner.",
+                "Sold beef to feed US Army posts and starving Navajo and Apache detainees for $12,000.",
+                "Proved Texas ranchers could bypass hostile settled farming states blocking eastern routes.",
+                "Enabled Goodnight’s 1868 contract with Colorado rancher John Iliff, launching northern open-range ranching."
+              ],
+              "wagoll_paragraphs": [
+                "One consequence of Charles Goodnight and Oliver Loving blazing a western trail to Fort Sumner in 1866 was opening lucrative government beef markets and northern Plains ranching. Selling two thousand Longhorns for twelve thousand dollars to supply army posts and reservations proved ranchers could avoid hostile Kansas farmers. Consequently, Goodnight’s 1868 partnership with Colorado rancher John Iliff directly launched year-round northern open-range cattle herds."
+              ]
+            },
+            {
+              "q_id": "2",
+              "q_label": "Question 2 — Analytical Narrative Account",
+              "rubric_key": "edexcel_1hi0.p2p_q2_narrative_8m",
+              "stem": "Write a narrative account analysing the key events leading to the Battle of the Little Bighorn in the years 1874–76.",
+              "stimulus_bullets": [
+                "Custer’s expedition to the Black Hills (1874)",
+                "the defeat of the 7th Cavalry (June 1876)"
+              ],
+              "indicative_content": [
+                "Summer 1874: Custer leads 1,000 soldiers and geologists into sacred Pahá Sápa / Black Hills, violating the 1868 treaty.",
+                "Reports of gold spark illegal prospectors flooding Deadwood and mining camps across Lakota territory.",
+                "1875: Lakota leaders refuse Washington’s $6 million offer to buy the Black Hills.",
+                "President Grant stops excluding miners and orders off-reservation bands to agencies by 31 January 1876.",
+                "Spring 1876 three-column offensive; Crazy Horse halts General Crook at the Battle of the Rosebud on 17 June.",
+                "25 June 1876: Custer splits his 7th Cavalry without waiting for reinforcements, leading to total defeat on Last Stand Hill."
+              ],
+              "wagoll_paragraphs": [
+                "Peace under the 1868 Second Fort Laramie Treaty broke down in summer 1874 when Lieutenant Colonel George Armstrong Custer led one thousand 7th Cavalry soldiers into sacred Pahá Sápa, also known as the Black Hills, to scout a fort site and reported finding gold. Consequently, thousands of white prospectors poured illegally into mining camps such as Deadwood. When Lakota leaders including Sitting Bull, Crazy Horse, and Red Cloud refused Washington’s 1875 offer to buy the hills for six million dollars, President Grant stopped blocking miners and ordered all off-reservation bands to report to agencies by 31 January 1876.",
+                "Heavy winter snows made compliance impossible, giving the US Army its excuse to launch a three-column spring offensive led by Generals Gibbon, Crook, and Terry. Instead of surrendering, thousands of Lakota, Northern Cheyenne, and Arapaho families united around Sitting Bull’s leadership along the Little Bighorn River, known to the Lakota as Greasy Grass. On 17 June 1876, Crazy Horse halted General Crook’s southern column at the Battle of the Rosebud, forcing Crook to retreat without warning Terry or Custer.",
+                "Unaware of Crook’s withdrawal or the huge village ahead, Custer refused slow Gatling guns and pushed ahead rapidly on 25 June 1876. Splitting his six hundred troopers into three separate forces, he sent Major Reno charging into the southern camp while riding north himself. Reno was driven onto high bluffs, leaving Crazy Horse and Gall free to surround Custer’s two hundred and ten men on Last Stand Hill and wipe out his detachment in under an hour, provoking harsh US retaliation and seizure of Pahá Sápa in 1877."
+              ]
+            },
+            {
+              "q_id": "3",
+              "q_label": "Question 3 — Importance (Answer Two of Three Options)",
+              "rubric_key": "edexcel_1hi0.p2p_q3_importance_8m",
+              "stem": "Explain two of the following:",
+              "options": [
+                {
+                  "option_label": "Option A",
+                  "stem": "The importance of the California Gold Rush (1849) for lawlessness in early western settlements.",
+                  "indicative_content": [
+                    "Brought over 100,000 mostly young male miners into remote Sierra Nevada camps within a single year.",
+                    "Weak federal reach meant tiny numbers of US Marshals and judges could not police scattered gulches.",
+                    "Greed over claims, gambling, drinking, and stagecoach robberies drove high murder and claim-jumping rates.",
+                    "Miners’ courts and the 1850 Foreign Miners’ Tax targeted Mexican and Chinese prospectors unfairly.",
+                    "San Francisco Vigilance Committees in 1851 and 1856 hanged suspects without jury trials."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, the California Gold Rush of 1849 drove widespread lawlessness because over one hundred thousand mostly young, armed men flooded remote mountain valleys far ahead of proper government authority. California possessed only a handful of US Marshals and territorial judges separated by days of hard riding across rugged mountain tracks. Consequently, intense competition over gold claims combined with heavy saloon drinking, gambling, and stagecoach robberies fuelled rampant claim-jumping, brawls, and murders with almost no official police deterrence in booming mining camps across the Sierra Nevada.",
+                    "Second, the absence of trusted courts pushed early western settlements toward racial exclusion and violent vigilante justice. White miners created rough local miners’ courts and backed the 1850 Foreign Miners’ Tax of twenty dollars monthly to drive Mexican and Chinese prospectors from profitable diggings, punishing outsiders harshly without real legal appeal. In larger towns such as San Francisco, wealthy merchants organised Vigilance Committees in 1851 and 1856 that arrested and hanged suspects without jury trials. Therefore, the Gold Rush established lasting western habits of taking the law into private hands long after California statehood arrived in 1850, leaving frontier communities slow to trust formal courts."
+                  ]
+                },
+                {
+                  "option_label": "Option B",
+                  "stem": "The importance of new technology (barbed wire, wind pumps, and steel ploughs) for farming on the Plains after 1874.",
+                  "indicative_content": [
+                    "John Deere’s steel plough sliced tough prairie sod that quickly snapped older cast-iron blades.",
+                    "Daniel Halladay’s self-regulating wind pump drew deep underground water reliably across dry prairies.",
+                    "Joseph Glidden’s barbed wire of 1874 offered cheap fencing where timber and stone were absent.",
+                    "Railroads delivered factory-made machinery and hardy Turkey Red winter wheat seed to isolated farms.",
+                    "Fencing waterholes and crops sparked range disputes between homesteaders and cattle barons."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, new eastern factory inventions delivered by railway made permanent Plains farming possible despite drought, tough grass roots, and scarce timber. John Deere’s smooth steel sod-buster plough sliced deeply through thick matted prairie turf without breaking like cast iron, allowing families to break virgin acres quickly. Meanwhile, Daniel Halladay’s self-regulating wind pump tapped deep underground aquifers steadily even during high winds, and Joseph Glidden’s cheap twisted barbed wire invented in 1874 finally let families protect one-hundred-and-sixty-acre crops from wandering cattle without paying for rare timber fencing brought far from eastern forests.",
+                    "Second, spreading farm technology reshaped Plains land use and intensified western conflict after 1874. Combining barbed wire with mechanical reapers, seed drills, and drought-resistant Turkey Red winter wheat transformed semi-arid Kansas, Nebraska, and Dakota territories into productive commercial grain regions supplying eastern cities. However, wrapping wire fences across open trails and around precious streams angered large open-range cattle companies whose herds needed free winter access to grass and water. As a result, technical success for homesteaders directly triggered bitter fence-cutting disputes and violent clashes lasting into the 1892 Johnson County War, altering western agriculture and settlement patterns permanently."
+                  ]
+                },
+                {
+                  "option_label": "Option C",
+                  "stem": "The importance of the reservation system in the 1870s and 1880s for reducing the power of tribal chiefs.",
+                  "indicative_content": [
+                    "Indian Agents bypassed chiefs by issuing beef and flour rations directly to individual heads of families.",
+                    "Recruiting uniformed Indigenous Indian Police from 1878 placed internal enforcement under US control.",
+                    "Courts of Indian Offences established in 1883 replaced elders’ traditional justice and banned Sun Dances.",
+                    "Federal boarding schools removed children from elders to undermine languages, customs, and authority.",
+                    "The 1887 Dawes Act replaced communal tribal landholding with individual 160-acre family allotments."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, the reservation system deliberately weakened tribal chiefs by stripping away their traditional roles as providers, diplomats, and peacemakers. Once buffalo destruction left bands dependent on government supplies, white Indian Agents refused to hand rations through respected chiefs and instead issued beef and flour directly to individual family heads. From 1878 onwards, agents also recruited uniformed Indigenous officers into Agency Indian Police forces answering to Washington rather than tribal councils, sharply dividing communities and replacing traditional leadership with paid federal appointments who enforced government orders inside camps.",
+                    "Second, legal, educational, and land policies during the 1880s dismantled the spiritual and communal foundations of chiefs’ authority. In 1883, the US government created Courts of Indian Offences that took dispute settlement away from elders and outlawed medicine men, Sun Dance ceremonies, and traditional feasts, while boarding schools distanced children from tribal customs. Finally, the 1887 Dawes General Allotment Act broke communal tribal territories into individual family plots, destroying chiefs’ power to allocate shared hunting and grazing lands. Together, rations, police, courts, schools, and allotment broke collective Indigenous governance across the Plains, leaving agency officials effectively in charge."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "american_west_mock_c",
+      "wave": "1b",
+      "title": "Hub Summative Mock Paper C: Mormon Migration, Red Cloud’s War & Johnson County (1892)",
+      "paper_html": "public/units/american_west/american_west_mock_c.html",
+      "ms_html": "public/units/american_west/american_west_mock_c_mark_scheme.html",
+      "pdf_path": "public/pdfs/mocks/american_west/american_west_mock_c_mark_scheme.pdf",
+      "total_marks": 32,
+      "spag_marks": 0,
+      "time_label": "55 minutes",
+      "marking_overview": "Apply positive best-fit marking within the c1835–c1895 boundary. Zero SPaG marks on Paper 2 Period Study. Mark Q1(a) and Q1(b) independently (4m each). For Q3, candidates answer TWO of the three options (16m total); all three options are provided below.",
+      "sections": [
+        {
+          "heading": "Paper 2 Period Study: The American West, c1835–c1895 (32 Marks)",
+          "questions": [
+            {
+              "q_id": "1a",
+              "q_label": "Question 1(a) — Consequence",
+              "rubric_key": "edexcel_1hi0.p2p_q1_consequence_4m",
+              "stem": "Explain one consequence of Mormon organisation during the Mormon migration (1846–47).",
+              "indicative_content": [
+                "Brigham Young halted sixteen thousand migrants at Winter Quarters beside the Missouri River to build log cabins and store food.",
+                "Travellers were organised into disciplined companies of hundreds, fifties, and tens under chosen captains.",
+                "An April 1847 Pioneer Band marked waterholes, built ferries, and planted early crops ahead of main parties.",
+                "Careful planning produced low mortality compared with disastrous trains such as the 1846 Donner Party."
+              ],
+              "wagoll_paragraphs": [
+                "One consequence of Brigham Young’s strict Mormon organisation at Winter Quarters in 1846–47 was a remarkably safe, low-casualty journey to the Great Salt Lake. Dividing sixteen thousand followers into companies of hundreds, fifties, and tens—and sending an April 1847 Pioneer Band ahead to build ferries, map waterholes, and plant crops—kept families supplied. Consequently, thousands crossed thirteen hundred miles safely and settled Utah successfully."
+              ]
+            },
+            {
+              "q_id": "1b",
+              "q_label": "Question 1(b) — Consequence",
+              "rubric_key": "edexcel_1hi0.p2p_q1_consequence_4m",
+              "stem": "Explain one consequence of the Second Fort Laramie Treaty (1868).",
+              "indicative_content": [
+                "US Army abandoned Forts Reno, Phil Kearny, and C.F. Smith along the Bozeman Trail after Lakota resistance.",
+                "Recognised exclusive Sioux ownership of the Great Sioux Reservation, including sacred Pahá Sápa / Black Hills.",
+                "Promised federal rations, schooling, and farming tools in return for ending raids on railroads.",
+                "Deepened splits between agency leaders like Red Cloud and non-treaty leaders such as Sitting Bull and Crazy Horse."
+              ],
+              "wagoll_paragraphs": [
+                "One consequence of the 1868 Second Fort Laramie Treaty was a rare US military retreat alongside deeper divisions among Lakota bands. Forced to close Forts Reno, Phil Kearny, and C.F. Smith along the Bozeman Trail, Washington recognised exclusive Sioux ownership of the Great Sioux Reservation including sacred Pahá Sápa, also known as the Black Hills. However, while Red Cloud accepted agency peace, Sitting Bull and Crazy Horse rejected fixed borders."
+              ]
+            },
+            {
+              "q_id": "2",
+              "q_label": "Question 2 — Analytical Narrative Account",
+              "rubric_key": "edexcel_1hi0.p2p_q2_narrative_8m",
+              "stem": "Write a narrative account analysing the key events of conflict between cattle ranchers and homesteaders leading to the Johnson County War (1886–92).",
+              "stimulus_bullets": [
+                "the lynching of Ella Watson and Jim Averell (1889)",
+                "the attack on the KC Ranch (April 1892)"
+              ],
+              "indicative_content": [
+                "Severe winter of 1886–87 bankrupted big open-range ranches inside the Wyoming Stock Growers Association.",
+                "Cattle barons blamed small homesteaders fencing waterholes and branding maverick calves for rising losses.",
+                "Johnson County juries made up of small farmers repeatedly acquitted neighbours accused of cattle rustling.",
+                "July 1889: wealthy ranchers falsely accused and hanged homesteaders Ella Watson and Jim Averell without trial.",
+                "Smallholders organised the Northern Wyoming Farmers and Stock Growers’ Association for a rival 1892 round-up.",
+                "April 1892: WSGA Invaders hired Texas gunmen, attacked KC Ranch killing Nate Champion, then faced siege at TA Ranch until cavalry rescue."
+              ],
+              "wagoll_paragraphs": [
+                "Conflict in Wyoming sharpened after the brutal winter of 1886–87, known as the Great Die-Up, ruined wealthy open-range cattle companies belonging to the Wyoming Stock Growers Association. Furious that small homesteaders and independent ranchers were fencing scarce streams under the Homestead Act and claiming unbranded maverick calves, association barons accused them of cattle rustling. Yet when suspects reached court, local Johnson County juries packed with sympathetic smallholders repeatedly found them not guilty, persuading big ranchers that formal law had failed them.",
+                "Consequently, wealthy ranchers turned to terror in July 1889 by falsely accusing homesteaders Ella Watson and Jim Averell of stealing cattle and hanging both from a tree without trial. Rather than frightening settlers away, the lynching provoked furious anger across northern Wyoming. When the Stock Growers Association banned smaller operators from state round-ups, Johnson County farmers founded their own rival Northern Wyoming Farmers and Stock Growers’ Association and announced an early spring round-up for 1892.",
+                "Determined to destroy that challenge with quiet support from Wyoming’s acting governor, powerful barons hired twenty-two Texas gunmen armed with a seventy-name death list and invaded Johnson County in April 1892. Cutting telegraph lines, the fifty-strong force attacked the KC Ranch on 9 April, where Nate Champion held them off alone all day before being burned out and shot. His stand gave passing witnesses time to warn Sheriff Red Angus in Buffalo, who led roughly three hundred armed townspeople to besiege the invaders at the TA Ranch until US Cavalry rescued them and barons’ lawyers exhausted county funds."
+              ]
+            },
+            {
+              "q_id": "3",
+              "q_label": "Question 3 — Importance (Answer Two of Three Options)",
+              "rubric_key": "edexcel_1hi0.p2p_q3_importance_8m",
+              "stem": "Explain two of the following:",
+              "options": [
+                {
+                  "option_label": "Option A",
+                  "stem": "The importance of Red Cloud’s leadership for Lakota success along the Bozeman Trail (1866–68).",
+                  "indicative_content": [
+                    "Walked out of June 1866 Fort Laramie talks when troops arrived secretly to build forts on Lakota land.",
+                    "United roughly 3,000 Lakota, Northern Cheyenne, and Arapaho warriors across traditional band rivalries.",
+                    "Sustained winter fighting unity far longer than typical autumn dispersal for hunting camps.",
+                    "Used guerrilla siege tactics attacking woodcutters and supply wagons rather than costly frontal charges.",
+                    "December 1866 Fetterman ambush wiped out 81 soldiers, forcing Washington into the 1868 treaty retreat."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, Red Cloud’s decisive diplomacy and coalition leadership were vital for Lakota success because they forged rare unity across rival Plains bands. Seeing in June 1866 that federal commissioners at Fort Laramie were secretly moving Colonel Carrington’s soldiers to construct forts along John Bozeman’s illegal Montana gold road, Red Cloud refused government gifts and walked out of talks. By rallying roughly three thousand Lakota, Northern Cheyenne, and Arapaho warriors—including Crazy Horse and Sitting Bull—he maintained coordinated military pressure far beyond normal seasonal autumn hunting dispersal.",
+                    "Second, Red Cloud’s disciplined siege tactics neutralised superior US Army rifles and log stockades without wasting warrior lives. Rather than launching reckless direct assaults on Fort Phil Kearny, his fighters harassed wood-gathering details, stampeded army mules, and severed overland supply trains across two harsh years. Most decisively, Crazy Horse lured Captain William Fetterman’s eighty-one soldiers into an overwhelming ambush in December 1866. Paralysing traffic along the Bozeman Trail while Washington prioritised building the Union Pacific Railroad forced the government to sign the 1868 Second Fort Laramie Treaty and abandon all three forts, delivering a rare Plains victory shaped directly by Red Cloud’s strategy."
+                  ]
+                },
+                {
+                  "option_label": "Option B",
+                  "stem": "The importance of Billy the Kid and the gunfight at the OK Corral (1881) for problems of law and order in the West.",
+                  "indicative_content": [
+                    "Billy the Kid’s gang grew directly out of the 1878 Lincoln County War between rival economic factions.",
+                    "Sheriff Brady and territorial courts in New Mexico sided openly with the Murphy-Dolan monopoly.",
+                    "In Tombstone, town-backed Earp marshals clashed with rural rancher Cowboys over politics and robberies.",
+                    "Earp killings on 26 October 1881 provoked revenge shootings and Wyatt Earp’s illegal 1882 Vendetta Ride.",
+                    "Both cases showed partisan gunfighters deepened bloodshed until towns demanded professional law enforcement."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, both Billy the Kid in New Mexico and the 1881 OK Corral shootout in Tombstone showed that frontier disorder grew from bitter economic and political factions rather than lone criminals. Billy the Kid emerged during the 1878 Lincoln County War, where the powerful Murphy-Dolan cattle ring controlled Sheriff Brady and territorial judges against rival ranchers and merchants. Similarly, Tombstone’s clash pitted town-business marshals from the Earp family against rural rancher Cowboys led by the Clantons and McLaurys over stagecoach robberies and local elections, proving frontier justice was rarely neutral or independent.",
+                    "Second, both episodes proved that hiring tough gunfighter-lawmen frequently worsened violence instead of restoring lasting peace. Although Sheriff Pat Garrett finally hunted down and shot Billy the Kid in July 1881, the Earps and Doc Holliday killing three Cowboys on 26 October 1881 triggered ambushes wounding Virgil and murdering Morgan Earp. Wyatt Earp then responded with an illegal 1882 revenge campaign across Arizona Territory. Seeing lawmen act like private feuders alarmed town investors and pushed growing western communities to replace gunfighters with salaried, accountable courts and professional police forces by the later 1880s."
+                  ]
+                },
+                {
+                  "option_label": "Option C",
+                  "stem": "The importance of the Oklahoma Land Rush of 1893 for the closure of the ‘Indian Frontier’.",
+                  "indicative_content": [
+                    "Opened more than six million acres of the Cherokee Outlet in September 1893 after the 1889 Unassigned Lands rush.",
+                    "One hundred thousand settlers raced at noon to claim forty-two thousand 160-acre homestead plots.",
+                    "Forced sales after the 1887 Dawes Act ended Indian Territory’s status as a protected relocation homeland.",
+                    "Overnight tent cities such as Enid and Perry rapidly gained banks, railways, and county courthouses.",
+                    "Confirmed the US Census Bureau’s 1890 finding that no continuous settlement frontier remained."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, the Cherokee Outlet Land Rush of 16 September 1893 was crucial for closing the Indian Frontier because it ended Indian Territory’s long survival as a separate homeland for relocated nations. Building directly on the April 1889 opening of two million Unassigned Lands acres, federal pressure tied to Boomer lobbyists and Dawes-era allotment forced Indigenous nations to sell grazing leases across more than six million acres. When one hundred thousand settlers surged forward at noon to claim forty-two thousand homestead plots, remaining Indigenous communal autonomy across the southern Plains effectively vanished within a single afternoon.",
+                    "Second, rapid settlement after the 1893 rush gave unmistakable visual proof to the US Census Bureau’s 1890 declaration that America’s continuous frontier line had closed. Overnight tent settlements including Enid and Perry gained banks, newspapers, rail depots, and courthouses within hours of the starting signal. Far from empty wilderness, the last major block of Plains land reserved since the 1830s was now mapped, fenced, farmed, and linked by railroad into the national economy. Therefore, Oklahoma marked the symbolic and physical end of the western frontier era for both white settlers and displaced Indigenous nations."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "american_west_mock_radar",
+      "wave": "1b",
+      "title": "Hub Predicted Radar Mock Paper: Exodusters, Timber Culture & Dawes Act",
+      "paper_html": "public/units/american_west/american_west_mock_radar.html",
+      "ms_html": "public/units/american_west/american_west_mock_radar_mark_scheme.html",
+      "pdf_path": "public/pdfs/mocks/american_west/american_west_mock_radar_mark_scheme.pdf",
+      "total_marks": 32,
+      "spag_marks": 0,
+      "time_label": "55 minutes",
+      "marking_overview": "Apply positive best-fit marking within the c1835–c1895 boundary. Zero SPaG marks on Paper 2 Period Study. Mark Q1(a) and Q1(b) independently (4m each). For Q3, candidates answer TWO of the three options (16m total); all three options are provided below.",
+      "sections": [
+        {
+          "heading": "Paper 2 Period Study: The American West, c1835–c1895 (32 Marks)",
+          "questions": [
+            {
+              "q_id": "1a",
+              "q_label": "Question 1(a) — Consequence",
+              "rubric_key": "edexcel_1hi0.p2p_q1_consequence_4m",
+              "stem": "Explain one consequence of the Timber Culture Act (1873) for homesteaders on the Plains.",
+              "indicative_content": [
+                "Offered an extra 160 acres free if settlers planted trees on 40 acres, lowered to 10 acres in 1878.",
+                "Doubled viable farm size from 160 to 320 acres, improving grain incomes in dry western regions.",
+                "Planted shelterbelts offered useful windbreaks against prairie erosion and future firewood supplies.",
+                "High sapling failure in dry soils meant land speculators also abused claims before completing planting."
+              ],
+              "wagoll_paragraphs": [
+                "One consequence of the March 1873 Timber Culture Act was allowing homesteaders to claim an extra one hundred and sixty acres free if they planted trees across forty acres, lowered to ten in 1878. Doubling family farms to three hundred and twenty acres improved income in dry prairies and built windbreaks, though harsh droughts killed saplings and encouraged land speculators to abuse claims."
+              ]
+            },
+            {
+              "q_id": "1b",
+              "q_label": "Question 1(b) — Consequence",
+              "rubric_key": "edexcel_1hi0.p2p_q1_consequence_4m",
+              "stem": "Explain one consequence of the winter of 1886–87 for cowboys’ lives and work.",
+              "indicative_content": [
+                "Freezing blizzards killed vast open-range herds, forcing surviving ranches onto smaller fenced pastures.",
+                "Cowboys stopped seasonal long drives and became lower-paid year-round ranch labourers.",
+                "Daily duties shifted toward mending barbed wire, fixing wind pumps, harvesting hay, and patrolling drift fences.",
+                "Shared bunkhouse contracts imposed stricter employer rules banning drinking, gambling, and carrying guns."
+              ],
+              "wagoll_paragraphs": [
+                "One consequence of the severe winter of 1886–87 ending open-range ranching was turning cowboys from free-roaming seasonal trail drivers into year-round fenced ranch hands. Living in company bunkhouses under strict rules banning drinking and gambling, cowboys spent days mending barbed wire, repairing wind pumps, harvesting winter hay, and patrolling drift fences rather than driving herds north along dusty trails."
+              ]
+            },
+            {
+              "q_id": "2",
+              "q_label": "Question 2 — Analytical Narrative Account",
+              "rubric_key": "edexcel_1hi0.p2p_q2_narrative_8m",
+              "stem": "Write a narrative account analysing the key events of the Exoduster movement in the years 1877–80.",
+              "stimulus_bullets": [
+                "the founding of Nicodemus, Kansas (1877)",
+                "mass migration and the Freedmen’s Relief Association (1879)"
+              ],
+              "indicative_content": [
+                "End of Reconstruction in 1877 withdrew federal troops, leaving Black Southerners exposed to Klan terror and debt.",
+                "Benjamin Pap Singleton promoted Kansas as a free state where families could claim 160-acre homesteads.",
+                "Pioneers founded the all-Black town of Nicodemus in western Kansas during 1877 despite harsh prairie soil.",
+                "Spring 1879 rumours of free government passage and land sparked roughly forty thousand Exodusters moving north.",
+                "White steamboat captains stranded poor travellers; towns like Wyandotte faced overcrowding and yellow-fever fears.",
+                "Governor John St John’s Kansas Freedmen’s Relief Association supplied aid; by 1880 migration slowed, leaving 43,000 Black Kansans."
+              ],
+              "wagoll_paragraphs": [
+                "When federal troops withdrew from the American South as Reconstruction ended in 1877, formerly enslaved African Americans faced violent Ku Klux Klan attacks, lost voting rights, and trapping sharecropping debts. Inspired by Benjamin Pap Singleton, who promoted Kansas as a free state where Black citizens could claim one-hundred-and-sixty-acre homesteads, pioneers travelled west and founded the all-Black prairie community of Nicodemus, Kansas, in 1877, proving independent settlement was achievable despite tough dry soil.",
+                "Subsequently, in spring 1879, false rumours swept Mississippi and Louisiana claiming Washington was offering every Black family free passage, forty acres, and a mule in Kansas. Consequently, a sudden mass migration brought roughly forty thousand Exodusters north along the Mississippi and Missouri rivers. Yet hostile white steamboat captains stranded desperate travellers along riverbanks, and many reached towns such as Wyandotte penniless, weak from illness fears, and shocked to discover the finest watered farmland had already been sold by railroad companies.",
+                "In response, Republican Kansas Governor John St John created the Kansas Freedmen’s Relief Association during 1879, raising donations to provide temporary barracks, food, tools, and seed while finding town jobs despite bitter white resentment. By 1880, letters warning of harsh winters, drought, and poverty slowed fresh arrivals from the South. Even so, over forty-three thousand Black settlers remained across Kansas, owning more than twenty thousand acres and establishing lasting independent communities."
+              ]
+            },
+            {
+              "q_id": "3",
+              "q_label": "Question 3 — Importance (Answer Two of Three Options)",
+              "rubric_key": "edexcel_1hi0.p2p_q3_importance_8m",
+              "stem": "Explain two of the following:",
+              "options": [
+                {
+                  "option_label": "Option A",
+                  "stem": "The importance of the annexation of Texas, Oregon, and the Mexican Cession (1845–48) for US policy toward Indigenous peoples.",
+                  "indicative_content": [
+                    "Texas in 1845, Oregon in 1846, and the Mexican Cession in 1848 expanded US borders to the Pacific.",
+                    "Overturned the 1834 Permanent Indian Frontier, placing Plains homelands directly inside US territory.",
+                    "Surging overland migration to Oregon farms and California goldfields threatened trail safety.",
+                    "Congress passed the February 1851 Indian Appropriations Act funding bounded reservations.",
+                    "September 1851 First Fort Laramie Treaty replaced separation with mapped tribal boundaries and army forts."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, acquiring Texas in 1845, Oregon Territory in 1846, and the Mexican Cession including California in 1848 destroyed the geographic logic of the 1834 Permanent Indian Frontier overnight. Before 1845, Washington treated the Great Plains as an outer border separating eastern American states from foreign territory to the west. Once US borders stretched across the continent to the Pacific coast, sovereign Indigenous homelands suddenly sat right inside the centre of the United States between settled eastern states and booming western ports and newly discovered California goldfields.",
+                    "Second, that massive expansion forced federal leaders to abandon permanent separation in favour of concentration, treaties, and bounded reservations. Because thousands of overland migrants now crossed the Plains annually, fighting full-scale wars across two thousand miles of trails appeared impossibly expensive for Washington’s small army. Congress therefore passed the February 1851 Indian Appropriations Act to pay for bounded reservations, followed quickly by the September 1851 First Fort Laramie Treaty assigning fixed tribal areas and US Army road corridors. Thus, annexations between 1845 and 1848 directly triggered the federal reservation policy governing the next four decades across the Great Plains."
+                  ]
+                },
+                {
+                  "option_label": "Option B",
+                  "stem": "The importance of railroad crime and cow-town gun ordinances for law enforcement on the Plains in the 1860s and 1870s.",
+                  "indicative_content": [
+                    "Fast rail lines and Hell on Wheels construction camps produced mobile cross-border robberies.",
+                    "Reno Gang train holdups in 1866 and James-Younger raids outran county sheriffs limited by local borders.",
+                    "Companies hired private Pinkerton detectives using telegraphs, files, and nationwide pursuit.",
+                    "Kansas cow towns like Abilene, Wichita, and Dodge City introduced strict gun-check ordinances.",
+                    "Early marshals such as Thomas Smith and Wild Bill Hickok faced violent pushback before towns stabilised."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, booming railroad construction and mobile Hell on Wheels camps transformed Plains crime by introducing fast, cross-border robberies well beyond local sheriffs’ legal reach. Gangs such as the Reno brothers in 1866 and later the James-Younger gang robbed express trains carrying payroll cash and vanished rapidly across county or state borders where elected local officers held no authority. Consequently, railway and express companies hired private detectives from the Pinkerton Agency, bringing telegraph alerts, criminal files, and persistent interstate pursuit that laid practical foundations for modern national policing across the West.",
+                    "Second, seasonal cowboy bloodshed inside Kansas railheads such as Abilene, Wichita, and Dodge City drove towns to test strict preventative rules. Local councils passed gun-check ordinances forbidding visitors from carrying revolvers inside town limits, hiring tough marshals including Thomas Smith, killed on duty in 1870, and Wild Bill Hickok, dismissed in 1871. Balancing lucrative saloon profits against residents’ safety remained difficult, yet gun bans alongside incoming farming families, newspapers, and federal circuit courts steadily brought tighter everyday order to Plains towns by the late 1870s. Together, private detectives and municipal gun laws reshaped western policing."
+                  ]
+                },
+                {
+                  "option_label": "Option C",
+                  "stem": "The importance of the Dawes Act (1887) for Indigenous peoples of the Plains.",
+                  "indicative_content": [
+                    "Divided communal reservations into private plots of 160 acres per family head and 80 per single adult.",
+                    "Intended to force assimilation into farming life, Christianity, and US citizenship under white rules.",
+                    "Declared unassigned reservation acreage surplus land opened immediately to white settlers and railroads.",
+                    "Dry 160-acre plots lacked water, tools, and capital, pushing many families into crushing poverty.",
+                    "Eroded tribal councils, shared hunting traditions, and millions of acres of Indigenous land by 1895."
+                  ],
+                  "wagoll_paragraphs": [
+                    "First, the February 1887 Dawes Act directly attacked the communal culture, economy, and survival structures of Plains nations. Copying the white Homestead Act, Congress broke shared reservations into private allotments granting one hundred and sixty acres to each family head and eighty acres to single adults, tying eventual US citizenship to abandoning tribal customs and living apart. Lawmakers aimed to convert collective hunters and herders into individual Christian farmers while deliberately shattering chiefs’ authority to hold and manage land together for the whole nation.",
+                    "Second, in daily reality the Dawes Act caused severe dispossession and worsening poverty across the West during the late 1880s and early 1890s. Semi-arid one-hundred-and-sixty-acre plots were far too small for successful dry farming without machinery, irrigation, or credit, leaving desperate families forced to sell or lease plots cheaply to white buyers. Worse still, Washington labelled every remaining acre surplus land and opened it directly to white homesteaders and railways. Consequently, Indigenous peoples lost tens of millions of acres by 1895, deepening lasting economic dependence on government rations and strict federal agency control. In practice, allotment ruined tribal independence rather than delivering promised prosperity."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
